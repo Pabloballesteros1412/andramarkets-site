@@ -675,7 +675,7 @@ a.nav__btn{display:inline-flex}
 .atom__name:hover::after,.atom__name:focus-visible::after{transform:scaleX(1)}
 .atom__sub{margin:12px 0 0}
 @media (max-width:899px){
-  .atoms.is-live{display:block;overflow:hidden;margin-inline:-20px;padding-inline:20px}
+  .atoms.is-live{display:block;overflow:hidden;margin-inline:max(-20px,calc(-1 * var(--gutter)));padding-inline:min(20px,var(--gutter))}
   .atom+.atom{margin-top:56px}
   .atom__stage{height:min(84vw,360px)}
   .atom__tool{max-width:6.75rem;font-size:.75rem}
