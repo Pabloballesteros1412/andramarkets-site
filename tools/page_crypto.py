@@ -168,7 +168,6 @@ def landing(site, d, when, trade, nw):
       </div>
       <nav aria-label="The sections of Crypto"><ol class="ch__list">{items}</ol></nav>
     </section>
-    <p class="report__src ch__src">CoinGecko, Coin Metrics, Deribit, mempool.space and DefiLlama, {when}. The Earth: Solar System Scope (CC BY 4.0), from NASA imagery.</p>
   </div>
 </main>"""
     return site.shell(title="Crypto: Andra Markets", desc="Where the coins trade, what they are worth and how their networks run.",

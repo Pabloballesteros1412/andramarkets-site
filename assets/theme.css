@@ -807,7 +807,7 @@ a.nav__btn{display:inline-flex}
 /* Crypto's front (crypto/): the Earth in the middle, the seven sections either side of it by name alone, all in one tone (owner, 28 Nov 2026) */
 .chp .wrap{max-width:none}.ch{position:relative}.ch .page__title{text-align:center;margin:0}
 .ch__list{list-style:none;margin:0;padding:0}.ch__list a{display:block;padding:10px 0;text-decoration:none;font-size:1.5rem;font-weight:400;letter-spacing:-.02em;color:var(--ink-head);opacity:.82;transition:opacity .2s}
-.ch__list a:hover,.ch__list a:focus-visible{opacity:1}.ch__src{text-align:center;margin-top:24px}
+.ch__list a:hover,.ch__list a:focus-visible{opacity:1}
 @media (min-width:900px){.ch{height:clamp(600px,calc(100vh - 190px),900px)}
 .cg.ch__globe{position:absolute;left:24%;right:24%;top:96px;bottom:12px;width:auto;height:auto;margin:0}
 .ch nav{position:absolute;left:max(0px,calc(50% - 664px));right:max(0px,calc(50% - 664px));top:96px;bottom:0;display:flex;align-items:center;pointer-events:none}
