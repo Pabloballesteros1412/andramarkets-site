@@ -1220,7 +1220,9 @@ def page(notes, cal):
         # and the header start hidden; the full sequence once per visit, a short one after that.
         # If the scene never starts they are shown after four seconds.
         head=(f'\n<link rel="preload" href="assets/horse-particles.webp?v={ver("horse-particles.webp")}" as="image" type="image/webp">'
-              f'\n<script>{HOME_BOOT}</script>'),
+              f'\n<script>{HOME_BOOT}</script>'
+              # without JavaScript nothing lights the statement's words as it scrolls by: shown lit
+              '\n<noscript><style>.statement .w{color:var(--ink)}</style></noscript>'),
     )
 
 
@@ -1250,7 +1252,7 @@ def dashboards_index():
                 else f'<p class="dash-tile__sub">{desc}</p>')
         return (f'<li class="dash-tile reveal" data-cat="{cat}" style="--i:{i % 3}">'
                 f'<a href="{DASH_PAGES[key][0]}/" class="dash-tile__link">'
-                f'<div class="dash-tile__top"><h3>{name}</h3><span class="dash-tile__go">{icon("arrow-up-right")}</span></div>'
+                f'<div class="dash-tile__top"><h3 aria-level="2">{name}</h3><span class="dash-tile__go">{icon("arrow-up-right")}</span></div>'
                 f'<div class="dash-tile__read">{lead}</div>{figure}'
                 f'<p class="dash-tile__src">{src}</p></a></li>')
 
@@ -6464,7 +6466,7 @@ def careers_page():
                    if r.get("sub") else "")
             bl = "".join(f"<li>{esc(b)}</li>" for b in r.get("bullets", []))
             rows += f'<div class="cv__row"><b>{esc(r["left"])}</b>{right}</div>{sub}<ul>{bl}</ul>'
-        cv_rows += f'<div class="cv__sec"><h4>{esc(sec["title"])}</h4>{rows}</div>'
+        cv_rows += f'<div class="cv__sec"><h4 aria-level="3">{esc(sec["title"])}</h4>{rows}</div>'
     cv_rules = "".join(f"<li>{esc(x)}</li>" for x in cv["rules"])
     n = c["networking"]
     steps = "".join(f"<li>{esc(x)}</li>" for x in n["steps"])
