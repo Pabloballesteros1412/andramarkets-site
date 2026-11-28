@@ -3657,6 +3657,12 @@ DATA_SOURCES = [
      "daily returns before 1988 (from 1988 the S&amp;P 500 Total Return index from Yahoo Finance), and 10-year "
      "Treasury returns before 1953.",
      "Simulators", "At most once a day, at deploy"),
+    # The Crypto globe's pictures are CC BY 4.0, which asks for credit: given here since the Crypto
+    # front no longer carries a source line (owner, 28 Nov 2026); Where it trades still credits them.
+    ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
+     "The Earth's surface, clouds and city lights on the Crypto globe, from NASA imagery, under "
+     '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
+     "Crypto", "Fixed pictures"),
     ("Andra Markets", "../methodology/",
      "The risk score, watchlist breadth and dispersion, and the FOMC meeting probabilities, calculated from the figures above.",
      "Close notes, dashboards", "With each close note"),
