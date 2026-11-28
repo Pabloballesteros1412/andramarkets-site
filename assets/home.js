@@ -95,7 +95,7 @@
   // The shapes, in the order of the page (owner, 28 Nov 2026): 0 the horse, 1 Markets, 2 Research, 3 Hedge Fund Data,
   // 4 Tools, 5 Careers, 6 the close. The shader works out only 0 to 4 and the close (its sixth slot): the groups'
   // figures are drawn, not made of particles, so Careers needs no slot of its own.
-  // the light of each: the horse, Markets (violet), Research (gold), Hedge Fund Data (Jupiter's sand), Tools (white), Careers (blue), the close
+  // the light of each: the horse, Markets (violet), Research (gold), Hedge Fund Data (Saturn's sand), Tools (white), Careers (blue), the close
   var COLS = [[1, 1, 1], [0.8, 0.7, 1], [1, 0.82, 0.56], [1, 0.9, 0.78], [1, 1, 1], [0.5, 0.72, 1], [1, 1, 1]];
   function q4(n) { var v = n * 0.4142135623730951; return v - Math.floor(v); }
   // Each group's picture has a form of its own, in its map's colour (owner, 20 and 21 Nov 2026): Markets a globe
@@ -220,9 +220,9 @@
     var d = Math.min(2, window.devicePixelRatio || 1), w = Math.round(W * d), h = Math.round(H * d); if (fc.width !== w || fc.height !== h) { fc.width = w; fc.height = h; }
     fx.setTransform(1, 0, 0, 1, 0, 0); fx.clearRect(0, 0, w, h); fx.globalCompositeOperation = "lighter";
     var X0 = (cxN * 0.5 + 0.5) * w, Y0 = (0.5 - cyN * 0.5) * h, R = obj * h * 0.5 * 2.75 / 3.4; FL = d * Math.max(0.8, Math.min(1.5, R / (330 * d)));
-    if (JUP && JUP.css && wts[3] < 0.01) { JUP.css = ""; JUP.c.style.display = "none"; }
+    if (SAT && SAT.css && wts[3] < 0.01) { SAT.css = ""; SAT.c.style.display = "none"; }
     for (var n = 1; n <= 5; n++) { var al = wts[n]; if (al < 0.01) continue; FA = al * al * intro; FC = TINT[n]; var S = R * (0.94 + 0.06 * al);
-      if (n === 1) drawGlobe(t, X0, Y0, S * 0.84); else if (n === 2) drawFlat(BURST, t, X0, Y0, S * 0.98, 0.3); else if (n === 3) drawJupiter(t, X0, Y0, S); else if (n === 4) drawCandles(t, X0, Y0, S); else drawTowers(t, X0, Y0, S); }
+      if (n === 1) drawGlobe(t, X0, Y0, S * 0.84); else if (n === 2) drawFlat(BURST, t, X0, Y0, S * 0.98, 0.3); else if (n === 3) drawSaturn(t, X0, Y0, S); else if (n === 4) drawCandles(t, X0, Y0, S); else drawTowers(t, X0, Y0, S); }
   }
   function drawFlat(F, t, X0, Y0, S, base) {
     var P = F.k.map(function (k, i2) { var fl = k[2] ? 0.012 : 0.02; return [X0 + (k[0] + Math.sin(t * 0.42 + k[3] * 2) * fl) * S, Y0 - (k[1] + Math.cos(t * 0.36 + k[3] * 3) * fl) * S]; });
@@ -310,43 +310,50 @@
   addEventListener("pointermove", function (e) { pt[0] = (e.clientX / innerWidth) * 2 - 1; pt[1] = -((e.clientY / innerHeight) * 2 - 1); }, { passive: true });
 
   var jump = null, night = 0, st = document.querySelector(".statement"), words = [].slice.call(document.querySelectorAll(".statement .w"));
-  // Hedge Fund Data (owner, 28 Nov 2026: "Jupiter, ultra-realistic"): the planet itself. A map of its real cloud tops
-  // (assets/jupiter.jpg, Solar System Scope from NASA imagery, CC BY 4.0; credited on the Data sources page) wrapped on
-  // a flattened sphere in a small WebGL canvas of its own: lit from one side with a soft terminator, darker at the
-  // limb, turning on its tilted axis, with the shadow of a moon crossing it. Its canvas stands beside the figures' own, so it
+  // Hedge Fund Data (owner, 28 Nov 2026: Saturn, ultra-realistic): the planet itself, with its rings. A map of its real
+  // cloud tops and the brightness of its rings from the planet outwards (assets/saturn.jpg, assets/saturn-ring.png:
+  // Solar System Scope from NASA imagery, CC BY 4.0; credited on the Data sources page), worked out a pixel at a
+  // time in a small WebGL canvas of its own: a ball flattened at the poles and the plane of the rings, whichever is
+  // nearer; lit from one side, darker at the limb, the planet's shadow falling across the rings behind it and the
+  // rings' shadow across the planet. It turns slowly. Its canvas stands beside the figures' own, unblended, so it
   // hides the stars behind it. Nothing is asked for until the planet is first needed.
-  var JUP = null;
-  function jupiter() {
-    var c = document.createElement("canvas"), g = c.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: false }); JUP = { ok: false, c: c, g: g, css: "" }; if (!g) return;
-    // the figures' canvas is blended as light over the stars; a planet is solid, so its canvas stands beside it, unblended
+  var SAT = null;
+  function saturn() {
+    var c = document.createElement("canvas"), g = c.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: false }); SAT = { ok: 0, c: c, g: g, css: "" }; if (!g) return;
     c.id = "planet"; c.setAttribute("aria-hidden", "true"); c.style.cssText = "position:fixed;pointer-events:none;display:none"; fc.parentNode.insertBefore(c, fc.nextSibling);
     var vs = "attribute vec2 a; varying vec2 p; void main(){ p=a; gl_Position=vec4(a,0.0,1.0); }";
-    var fs = ["precision highp float; varying vec2 p; uniform sampler2D T; uniform float uRot,uPx,uMoon; uniform vec2 uTilt;",
-      "void main(){ vec2 q=vec2(p.x,p.y/0.935)/0.97; float r2=dot(q,q); if(r2>1.0){ gl_FragColor=vec4(0.0); return; }",   // flattened at the poles, as it is
-      "  vec3 n=vec3(q,sqrt(1.0-r2)); vec3 L=normalize(vec3(-0.62,0.22,0.75)); float d=clamp(dot(n,L)*1.12+0.1,0.0,1.0);",
-      "  float c=cos(uTilt.x),s=sin(uTilt.x); vec3 m=vec3(c*n.x+s*n.y,-s*n.x+c*n.y,n.z); c=cos(uTilt.y); s=sin(uTilt.y); m=vec3(m.x,c*m.y-s*m.z,s*m.y+c*m.z);",
-      "  vec2 uv=vec2(atan(m.x,m.z)/6.2831853+uRot,0.5-asin(clamp(m.y,-1.0,1.0))/3.1415927);",
-      "  vec3 col=texture2D(T,uv).rgb; col=pow(col,vec3(1.12))*1.06; float g2=dot(col,vec3(0.3,0.59,0.11)); col=mix(vec3(g2),col,1.12);",
-      "  col*=pow(d,0.85)*mix(0.5,1.0,pow(n.z,0.4));",                                                                    // the terminator, and the limb
-      "  float sh=smoothstep(0.036,0.02,length(q-vec2(uMoon,-0.16))); col*=1.0-0.88*sh*step(abs(uMoon),0.95);",          // a moon's shadow
-      "  col+=vec3(1.0,0.86,0.7)*pow(1.0-n.z,5.0)*0.1*d;",
-      "  float al=smoothstep(1.0,1.0-2.5*uPx,sqrt(r2)); gl_FragColor=vec4(col*al,al); }"].join("\n");
-    function sh2(t, src) { var o = g.createShader(t); g.shaderSource(o, src); g.compileShader(o); return o; }
+    var fs = ["precision highp float; varying vec2 p; uniform sampler2D T,Tr; uniform float uRot,uPx; uniform vec2 uTilt;",
+      "const float R=0.42, F=0.902, R0=1.2, R1=2.3;",                                                    // its radius in the picture, its flattening, and where the rings start and end, in radii
+      "vec3 toP(vec3 v){ float c=cos(uTilt.x),s=sin(uTilt.x); v=vec3(c*v.x+s*v.y,-s*v.x+c*v.y,v.z); c=cos(uTilt.y); s=sin(uTilt.y); return vec3(v.x,c*v.y-s*v.z,s*v.y+c*v.z); }",
+      "vec4 ring(float r){ if(r<R0||r>R1) return vec4(0.0); return texture2D(Tr,vec2((r-R0)/(R1-R0),0.5)); }",
+      "vec4 shade(vec2 q){ vec3 o=toP(vec3(q,4.0)), d=toP(vec3(0.0,0.0,-1.0)), L=toP(normalize(vec3(-0.66,0.3,0.69)));",
+      "  vec3 os=vec3(o.x,o.y/F,o.z), ds=vec3(d.x,d.y/F,d.z); float a=dot(ds,ds), b=dot(os,ds), dc=b*b-a*(dot(os,os)-R*R); float ts=dc>0.0?(-b-sqrt(dc))/a:-1.0;",
+      "  float tr=-o.y/d.y; vec3 pr=o+d*tr; vec4 k=ring(length(pr.xz)/R); vec3 rc=k.rgb*1.04;",
+      "  if(k.a>0.0){ vec3 o2=vec3(pr.x,pr.y/F,pr.z), l2=vec3(L.x,L.y/F,L.z); float a2=dot(l2,l2), b2=dot(o2,l2), d2=b2*b2-a2*(dot(o2,o2)-R*R); rc*=1.0-0.94*smoothstep(0.0,0.0035,d2)*step(b2,0.0); }",   // the planet's shadow on the rings
+      "  if(ts<0.0) return vec4(rc*k.a,k.a);",
+      "  vec3 P=o+d*ts, n=normalize(vec3(P.x,P.y/(F*F),P.z)); float dl=clamp(dot(n,L)*1.1+0.08,0.0,1.0);",
+      "  vec3 col=texture2D(T,vec2(atan(P.x,P.z)/6.2831853+uRot,0.5-asin(clamp(P.y/(R*F),-1.0,1.0))/3.1415927)).rgb; col=pow(col,vec3(1.08))*1.05;",
+      "  col*=pow(dl,0.85)*mix(0.5,1.0,pow(max(dot(n,-d),0.0),0.4));",
+      "  float tl=-P.y/L.y; if(tl>0.0){ vec3 s2=P+L*tl; col*=1.0-0.78*ring(length(s2.xz)/R).a; }",       // the rings' shadow on the planet
+      "  col+=vec3(1.0,0.9,0.74)*pow(1.0-max(dot(n,-d),0.0),5.0)*0.08*dl;",
+      "  if(k.a>0.0&&tr<ts) col=mix(col,rc,k.a);",                                                       // the rings in front of it
+      "  return vec4(col,1.0); }",
+      "void main(){ vec4 s=vec4(0.0); for(int i=0;i<2;i++) for(int j=0;j<2;j++) s+=shade(p+(vec2(float(i),float(j))-0.5)*uPx); gl_FragColor=s*0.25; }"].join("\n");
+    function sh2(t, src) { var o = g.createShader(t); g.shaderSource(o, src); g.compileShader(o); if (!g.getShaderParameter(o, g.COMPILE_STATUS)) console.error(g.getShaderInfoLog(o)); return o; }
     var pg = g.createProgram(); g.attachShader(pg, sh2(g.VERTEX_SHADER, vs)); g.attachShader(pg, sh2(g.FRAGMENT_SHADER, fs)); g.linkProgram(pg); if (!g.getProgramParameter(pg, g.LINK_STATUS)) return; g.useProgram(pg);
     var bf = g.createBuffer(); g.bindBuffer(g.ARRAY_BUFFER, bf); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), g.STATIC_DRAW); var la = g.getAttribLocation(pg, "a"); g.enableVertexAttribArray(la); g.vertexAttribPointer(la, 2, g.FLOAT, false, 0, 0);
-    JUP.u = { rot: g.getUniformLocation(pg, "uRot"), px: g.getUniformLocation(pg, "uPx"), moon: g.getUniformLocation(pg, "uMoon"), tilt: g.getUniformLocation(pg, "uTilt") };
-    var im = new Image(); im.onload = function () { var tx = g.createTexture(); g.bindTexture(g.TEXTURE_2D, tx); g.texImage2D(g.TEXTURE_2D, 0, g.RGB, g.RGB, g.UNSIGNED_BYTE, im); g.generateMipmap(g.TEXTURE_2D);
-      g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, g.LINEAR_MIPMAP_LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MAG_FILTER, g.LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_S, g.REPEAT); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE);
-      var an = g.getExtension("EXT_texture_filter_anisotropic"); if (an) g.texParameterf(g.TEXTURE_2D, an.TEXTURE_MAX_ANISOTROPY_EXT, Math.min(8, g.getParameter(an.MAX_TEXTURE_MAX_ANISOTROPY_EXT))); JUP.ok = true; };
-    im.src = DATA.jupiter;
+    SAT.u = { rot: g.getUniformLocation(pg, "uRot"), px: g.getUniformLocation(pg, "uPx"), tilt: g.getUniformLocation(pg, "uTilt") }; g.uniform1i(g.getUniformLocation(pg, "T"), 0); g.uniform1i(g.getUniformLocation(pg, "Tr"), 1);
+    function tex(src, unit, fmt, wrap) { var im = new Image(); im.onload = function () { g.activeTexture(g.TEXTURE0 + unit); var tx = g.createTexture(); g.bindTexture(g.TEXTURE_2D, tx); g.texImage2D(g.TEXTURE_2D, 0, fmt, fmt, g.UNSIGNED_BYTE, im); g.generateMipmap(g.TEXTURE_2D);
+      g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, g.LINEAR_MIPMAP_LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MAG_FILTER, g.LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_S, wrap); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE); SAT.ok++; }; im.src = src; }
+    tex(DATA.saturn, 0, g.RGB, g.REPEAT); tex(DATA.ring, 1, g.RGBA, g.CLAMP_TO_EDGE);
   }
-  function drawJupiter(t, X0, Y0, S) {
-    if (!JUP) jupiter(); var D = Math.round(1.3 * S), px = Math.max(64, Math.min(1400, D)); fglow(X0, Y0, 0.86 * S, 0.07);
-    if (!JUP.ok) return; var g = JUP.g, c = JUP.c; if (c.width !== px) { c.width = c.height = px; g.viewport(0, 0, px, px); }
-    g.uniform1f(JUP.u.rot, t * 0.006 + 0.56 + ptr[0] * 0.03); g.uniform1f(JUP.u.px, 2 / px); g.uniform1f(JUP.u.moon, ((t * 0.012 + 0.3) % 1) * 3.2 - 1.6); g.uniform2f(JUP.u.tilt, 0.19, 0.06 - ptr[1] * 0.04);
+  function drawSaturn(t, X0, Y0, S) {
+    if (!SAT) saturn(); var D = Math.round(2.05 * S), px = Math.max(64, Math.min(1500, D)); fglow(X0, Y0, 0.7 * S, 0.06);
+    if (SAT.ok < 2) return; var g = SAT.g, c = SAT.c; if (c.width !== px) { c.width = c.height = px; g.viewport(0, 0, px, px); }
+    g.uniform1f(SAT.u.rot, t * 0.006 + 0.2 + ptr[0] * 0.03); g.uniform1f(SAT.u.px, 1 / px); g.uniform2f(SAT.u.tilt, 0.24, -0.4 + ptr[1] * 0.04);
     g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); g.drawArrays(g.TRIANGLE_STRIP, 0, 4);
     var k = W / fc.width, css = "left:" + ((X0 - D / 2) * k).toFixed(1) + "px;top:" + ((Y0 - D / 2) * k).toFixed(1) + "px;width:" + (D * k).toFixed(1) + "px;height:" + (D * k).toFixed(1) + "px;opacity:" + Math.min(1, FA).toFixed(3);
-    if (css !== JUP.css) { JUP.css = css; c.style.cssText = "position:fixed;pointer-events:none;display:block;" + css; }
+    if (css !== SAT.css) { SAT.css = css; c.style.cssText = "position:fixed;pointer-events:none;display:block;" + css; }
   }
   var onNow = [], litN = -1, actNow = -1, ids = secs.map(function (s) { return "#" + s.id; }), rotA = new Float32Array(12), offA = new Float32Array(18), onA = new Float32Array(6), LOC = null;
   size();
