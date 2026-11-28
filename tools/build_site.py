@@ -1163,8 +1163,9 @@ HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N
              "research": "What happened and why, after every close.", "careers": "For students breaking into markets.",
              "crypto": "Where the coins trade, and what they are worth.",
              "hedge-fund-data": "What ships, jets, satellites, filings, bets and readers show."}
-# The shape the homepage's dust takes behind each group (assets/home.js); a group not named here has none.
-HOME_SHAPE = {"markets": 1, "tools": 2, "research": 3, "careers": 4}
+# The figure behind each group on the homepage, numbered in the order of the page (assets/home.js: 0 is the horse,
+# 6 the close); a group not named here has none.
+HOME_SHAPE = {"markets": 1, "research": 2, "hedge-fund-data": 3, "tools": 4, "careers": 5}
 HOME_ARROW = ('<svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" '
               'stroke="currentColor" stroke-width="1"/></svg>')
 
@@ -1201,7 +1202,7 @@ def page(notes, cal):
 <div class="tv tv--tape" data-tv="tape" data-tv-defer><div class="tv__frame" role="group" aria-label="Live quotes, from TradingView"></div></div>
 <a class="home-tape__hit" href="live-markets/" tabindex="-1" aria-hidden="true"></a></div></section>
 <section class="sec statement" id="record" data-shape="0"><p class="state">{words}</p></section>
-{groups}<section class="sec sec--end" id="contact" data-shape="5"><div class="sec__in"><h2>On the record, every trading day.</h2>
+{groups}<section class="sec sec--end" id="contact" data-shape="6"><div class="sec__in"><h2>On the record, every trading day.</h2>
 <a class="go" href="contact/">Contact us{HOME_ARROW}</a></div>
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="legal/">For information only. Not investment advice.</a> &middot; <a href="privacy/">Privacy and cookies</a></span></footer></section>
 </main>
