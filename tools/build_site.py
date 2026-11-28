@@ -7136,6 +7136,9 @@ def csp_policy(page_html):
     counted = f'src="{BEACON_SRC}"' in page_html
     # TradingView's widgets, only on a page that mounts them (Live Markets and the homepage's tape).
     live = TV_MARK in page_html
+    # Connections' panel on the screens of Hedge Fund Data frames TradingView's chart of its subject; it loads
+    # no script of TradingView's, so only frame-src opens.
+    framed = live or "assets/connections.js" in page_html
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
     # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
     maps = sorted(set(re.findall(r"https://[a-z0-9.-]+", html.unescape(m.group(1))))
@@ -7151,7 +7154,7 @@ def csp_policy(page_html):
         "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "")
         + "".join(f" {h}" for h in maps),
         *(["worker-src blob:", "child-src blob:"] if maps else []),
-        *([f"frame-src {TV_FRAMES}"] if live else []),
+        *([f"frame-src {TV_FRAMES}"] if framed else []),
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self'",

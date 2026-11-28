@@ -175,6 +175,7 @@ function selectVessel(i, fly) {
 
 let range = 90;
 function selectCp(c, fly) {
+  document.documentElement.dataset.cx = "cp:" + c.name; /* what Connections opens on (assets/connections.js) */
   selC = c; selV = null; marksSel(); map.getSource("sel")?.setData({type: "FeatureCollection", features: []}); map.getSource("trail")?.setData({type: "FeatureCollection", features: []});
   const tt = c.mix.reduce((s, x) => s + x, 0) || 1, names = ["Tankers", "Container", "Dry bulk", "Other cargo"], cols = ["#ffb048", "#5ce1ff", "#f2f3f3", "#aeb6bb"];
   show(`<div class="hd"><p class="tag">Chokepoint</p><h2>${c.name}</h2><p class="sub">${dm(c.lat, "N", "S")}  ${dm(c.lon, "E", "W")}</p></div>

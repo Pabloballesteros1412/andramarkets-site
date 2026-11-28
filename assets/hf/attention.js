@@ -58,7 +58,7 @@ function side() { const day = DAYS[cur], vis = V(), rk = vis.sort((a, b) => b.x[
   $("rk").querySelectorAll("button").forEach(b => b.onclick = () => { const s = S.find(x => x.k === b.dataset.k); sel = sel === s ? null : s; draw(); reveal(); }); }
 function go(i) { cur = ordCur = clamp(i, N - win, N - 1); wall(); side(); }
 function reveal() { const R = rows(), i = R.indexOf(sel), wl = $("wl"), rh = $("wall")._rh || 22; if (i < 0) return; const y = i * rh; if (y < wl.scrollTop + 20 || y > wl.scrollTop + wl.clientHeight - 110) wl.scrollTop = Math.max(0, y - wl.clientHeight / 2); }
-function draw() { ordCur = cur;
+function draw() { ordCur = cur; document.documentElement.dataset.cx = sel ? "wk:" + sel.k : ""; /* what Connections opens on (assets/connections.js) */
   $("grp").innerHTML = `<button data-g="" aria-pressed="${!flt.g}">All<em>${S.length}</em></button>` + GROUPS.map(g => `<button data-g="${esc(g)}" aria-pressed="${flt.g === g}"><i style="background:${gcol(g)}"></i>${esc(g)}<em>${S.filter(s => s.g === g).length}</em></button>`).join("");
   $("grp").querySelectorAll("button").forEach(b => b.onclick = () => { flt.g = b.dataset.g || null; $("wl").scrollTop = 0; draw(); });
   $("meta").innerHTML = `English Wikipedia, readers a day. ${S.length} subjects, ${dM(DAYS[0])} ${DAYS[0].slice(0, 4)} to <b>${dS(D.last)}</b>.`;

@@ -67,7 +67,8 @@ let counted = {};
 const kpi = (lead, a) => $("kpis").innerHTML = `<div class="k lead"><b id="leadn">${lead[0]}</b><p>${lead[1]}</p></div>` + a.map(([l, v, s]) => `<div class="k"><label>${l}</label><b>${v}</b><small>${s}</small></div>`).join("");
 const fbar = (v, mx, txt) => `<span class="fb"><u><s style="width:${clamp(v / mx * 100, 0, 100)}%"></s></u>${txt}</span>`;
 
-function draw() { document.querySelectorAll("[data-m]").forEach(b => b.setAttribute("aria-pressed", b.dataset.m === mode)); const s = sort[mode];
+function draw() { document.documentElement.dataset.cx = mode === "ins" && sel.ins ? "tk:" + sel.ins : ""; /* what Connections opens on (assets/connections.js) */
+  document.querySelectorAll("[data-m]").forEach(b => b.setAttribute("aria-pressed", b.dataset.m === mode)); const s = sort[mode];
   if (mode === "ins") { const TX = D.trades.filter(x => (!flt.role || x.roles.includes(flt.role)) && (!flt.side || x.k === flt.side)); CO = mkCO(TX); { const T = TX; const B = T.filter(t => t.k === "P"), S = T.filter(t => t.k === "S"), sb = sum(B), ss = sum(S), top = B.filter(t => t.roles.some(CS)), nbuy = CO.filter(c => c.net > 0).length, nsell = CO.filter(c => c.net < 0).length, CL = CO.filter(c => c.cluster);
     $("ttl").textContent = "Insider transactions"; $("q").placeholder = "Ticker or company"; $("meta").innerHTML = `SEC Form 4, open-market trades, <b>${dM(TF)} to ${dS(TT)}</b>. ${T.length.toLocaleString("en-US")} transactions at ${CO.length} issuers.`;
     kpi([`<span class="${sb - ss >= 0 ? "up" : "dn"}">${usd(sb - ss, true)}</span>`, `Insiders sold ${usd(ss)} of their own companies' shares and bought ${usd(sb)}. Selling is routine. Buying is the rarer signal.`],

@@ -409,6 +409,8 @@
     var share = isShare(symbol);
     [].forEach.call(document.querySelectorAll("[data-tv-share]"), function (el) { el.hidden = !share; });
     [].forEach.call(document.querySelectorAll("[data-tv-no-share]"), function (el) { el.hidden = share; });
+    // Connections, under the chart, follows the symbol (assets/connections.js).
+    document.dispatchEvent(new CustomEvent("andra:symbol", { detail: symbol }));
   }
   setSymbol(CFG.chart.symbol, false);
 

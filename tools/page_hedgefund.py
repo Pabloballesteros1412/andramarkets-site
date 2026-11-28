@@ -268,6 +268,9 @@ def index(site):
 
 def pages(site):
     out = {f"{GROUP}/": index(site)}
+    # Connections: every screen opens the same panel on what the rest of the site shows (tools/connections.py).
+    import connections
+    cx = connections.write(site)
     for slug, name, desc, build, styles, scripts in SECTIONS:
         path = f"{GROUP}/{slug}/"
         data = build(site)
@@ -286,5 +289,6 @@ def pages(site):
             head += f'\n<meta name="hf-tiles" content="{html.escape(json.dumps(tiles(), separators=(",", ":")), quote=True)}">'
         out[path] = site.shell(title=f"{name}: Andra Markets", desc=desc, body=(HERE / "hf" / f"{slug}.html").read_text(encoding="utf-8"),
                                home="../../", base="../../", path=path, nav=False, footer=False, scene=False, head=head,
-                               bare=(*styles, f"hf/{slug}.css"), scripts=(*scripts, f"hf/{slug}.js"))
+                               bare=(*styles, f"hf/{slug}.css", *(["connections.css"] if cx else [])),
+                               scripts=(*scripts, f"hf/{slug}.js", *(["connections.js"] if cx else [])))
     return out

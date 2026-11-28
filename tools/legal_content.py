@@ -7,8 +7,8 @@ cookie, a vendor or the newsletter changes, change the privacy policy too.
 Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
-LEGAL_UPDATED = "2026-11-25"
-PRIVACY_UPDATED = "2026-11-11"
+LEGAL_UPDATED = "2026-11-28"
+PRIVACY_UPDATED = "2026-11-28"
 
 LEGAL = [
     ("publisher", "Who publishes this site",
@@ -104,7 +104,8 @@ LEGAL = [
     ("links", "Links to other websites",
      "<p>The site links to third-party websites, such as data publishers and the Andra Markets pages on "
      "LinkedIn and TikTok. The only third-party content it embeds is TradingView's market widgets, on the "
-     "Live Markets page and in the tape on the home page. Andra Markets is not responsible for "
+     "Live Markets page, in the tape on the home page and, when you open it, in the Connections panel of "
+     "the Hedge Fund Data screens. Andra Markets is not responsible for "
      "the content or practices of other websites, which are governed by their own terms.</p>"),
 
     ("liability", "Limitation of liability",
@@ -180,7 +181,10 @@ PRIVACY = [
      "address, your browser and device type and the address of the page, and may keep its own cookies or "
      "storage inside its frames, under <a href=\"https://www.tradingview.com/privacy-policy/\" "
      "rel=\"noopener nofollow\">TradingView's privacy policy</a>. Andra Markets sends TradingView nothing "
-     "about you and cannot read what its frames keep. No other page loads anything from TradingView.</li>"
+     "about you and cannot read what its frames keep. The screens of Hedge Fund Data load one TradingView "
+     "chart, in a frame, only when you open their Connections panel, and it is removed when you close the "
+     "panel; for a company, that panel also asks the data service above for the week's headlines by "
+     "ticker. No other page loads anything from TradingView.</li>"
      "</ul>"
      "<p>Apart from the services named here, nothing loads from third-party networks: the site's fonts, "
      "scripts and images are served from the site itself, and no other third-party player, feed or widget "
