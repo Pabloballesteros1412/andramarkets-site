@@ -2,22 +2,25 @@
    six agents travelling over it, bundles of light falling from each agent to the places of the sections it feeds,
    and the eight sections on a line at the foot. The sections are links in the page; this draws the rest. The small
    series come from the page's JSON (tools/page_hedgefund.py), the world from landing-world.js. Where a section
-   lands on the map is a place chosen for the picture, set west to east in the order of the sections: it is not
-   where its figures come from. */
+   lands on the map is a real place of its own figures, named beside HOT below. */
 (function () {
 "use strict";
 if (!document.getElementById("hf-landing")) return;
 const S = JSON.parse(document.getElementById("hf-landing").textContent), root = document.querySelector(".ls"), cv = document.getElementById("cv"), row = document.getElementById("row"), still = matchMedia("(prefers-reduced-motion: reduce)").matches, TAU = Math.PI * 2;
 const COL = ["236,240,244", "250,221,176", "250,194,137", "250,167,155", "250,154,191", "220,175,252", "174,190,252", "152,222,252"];
 // the agents: where each starts (x across, y up, z away) and the sections it feeds
-const SRC = [{n: "AIS", p: [-4.8, 2.7, 1.2], to: [0]}, {n: "Orbit", p: [-2.9, 3.8, 2.6], to: [1, 0, 7]}, {n: "Flight", p: [-.3, 3.2, -.5], to: [2]},
-  {n: "Crowd", p: [2.0, 3.8, 2.3], to: [3, 4]}, {n: "Filings", p: [3.9, 3.1, 1.0], to: [6, 5, 4]}, {n: "Grid", p: [5.0, 2.4, 1.0], to: [7]}];
+const SRC = [{n: "AIS", p: [4.4, 2.7, 0.6], to: [0]}, {n: "Orbit", p: [2.2, 3.8, 2.2], to: [1, 0, 7]}, {n: "Flight", p: [0.3, 3.0, 2.8], to: [2]},
+  {n: "Crowd", p: [-5.0, 3.1, 1.6], to: [3, 4]}, {n: "Filings", p: [-1.9, 3.9, 2.4], to: [6, 5, 4]}, {n: "Grid", p: [-3.5, 2.3, 0.2], to: [7]}];
 const rnd = (a => () => (a = (a * 16807) % 2147483647) / 2147483647)(9);
 const tiles = [...row.querySelectorAll(".ls__t")]; tiles.forEach((a, i) => { a.style.setProperty("--c", `rgb(${COL[i]})`); a.appendChild(document.createElement("canvas")); a.onpointerenter = a.onfocus = () => set(i); a.onpointerleave = a.onblur = () => set(-1); });
 const slabs = SRC.map(o => { const d = document.createElement("div"); d.className = "ls__src"; d.innerHTML = `<i>Agent 0${SRC.indexOf(o) + 1}</i><b>${o.n}</b>`; document.getElementById("srcs").appendChild(d); return d; });
 const STR = []; SRC.forEach((o, si) => o.to.forEach((ti, j) => { for (let k = 0; k < (j ? 12 : 24); k++) STR.push({si, ti, a: rnd() * 2 - 1, b: rnd() * 2 - 1, c: rnd() * 2 - 1, e: rnd() * 2 - 1, w: rnd() < .12 ? 1.3 : .55, al: .06 + rnd() * .22, ph: rnd()}); }));
-// where each section lands on the map, as fractions of it
-const HOT = [[0.1722, 0.6618], [0.3333, 0.3529], [0.2944, 0.7132], [0.5, 0.7941], [0.6556, 0.6029], [0.7028, 0.5515], [0.7889, 0.4191], [0.8861, 0.6765]], LAND = (window.HFWORLD || {}).land || [], COAST = (window.HFWORLD || {}).coast || [];
+// Where each section lands on the map, as fractions of it: a real place of its own figures (owner, 28 Nov 2026).
+// Ships the Strait of Malacca, a chokepoint it counts; From orbit the oilfields of Basra, whose flares it watches;
+// Jets Farnborough, an airfield it follows; Attention San Francisco, home of Wikipedia's foundation; Predictions
+// New York, where Kalshi and Polymarket are; Positioning Chicago, where its futures trade; Insiders Washington,
+// where the SEC takes the filings; Power Austin, where the Texas grid is run.
+const HOT = [[0.7806, 0.4301], [0.6319, 0.6360], [0.4978, 0.7888], [0.1599, 0.6895], [0.2944, 0.7111], [0.2566, 0.7197], [0.2860, 0.6978], [0.2285, 0.6343]], LAND = (window.HFWORLD || {}).land || [], COAST = (window.HFWORLD || {}).coast || [];
 const DUST = Array.from({length: 900}, () => { const k = Math.floor(rnd() * 8), p = HOT[k]; return [p[0] + (rnd() + rnd() + rnd() - 1.5) * .05, p[1] + (rnd() + rnd() + rnd() - 1.5) * .13, k, rnd(), rnd() * TAU]; });
 const PULSE = .42, GW = 12.5, GD = 6.6, G3 = (u, v) => [(u - .5) * GW, 0, (v - .5) * GD + .6];
 let W = 0, H = 0, d = 1, hot = -1, G = null, lit = new Float32Array(8).fill(1), t0 = performance.now(), yaw = 0, pit = .5, ty = 0, tp = .5;
