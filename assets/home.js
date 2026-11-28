@@ -95,8 +95,8 @@
   // The shapes, in the order of the page (owner, 28 Nov 2026): 0 the horse, 1 Markets, 2 Research, 3 Hedge Fund Data,
   // 4 Tools, 5 Careers, 6 the close. The shader works out only 0 to 4 and the close (its sixth slot): the groups'
   // figures are drawn, not made of particles, so Careers needs no slot of its own.
-  // the light of each: the horse, Markets (violet), Research (gold), Hedge Fund Data (pale teal), Tools (white), Careers (blue), the close
-  var COLS = [[1, 1, 1], [0.8, 0.7, 1], [1, 0.82, 0.56], [0.7, 0.95, 0.9], [1, 1, 1], [0.5, 0.72, 1], [1, 1, 1]];
+  // the light of each: the horse, Markets (violet), Research (gold), Hedge Fund Data (Jupiter's sand), Tools (white), Careers (blue), the close
+  var COLS = [[1, 1, 1], [0.8, 0.7, 1], [1, 0.82, 0.56], [1, 0.9, 0.78], [1, 1, 1], [0.5, 0.72, 1], [1, 1, 1]];
   function q4(n) { var v = n * 0.4142135623730951; return v - Math.floor(v); }
   // Each group's picture has a form of its own, in its map's colour (owner, 20 and 21 Nov 2026): Markets a globe
   // of knots and arcs, Tools the reel's tree on both sides of a bottleneck, Research a burst from one core,
@@ -176,7 +176,7 @@
   // with the site): ropes of fine strands, knots of light with a flare, light travelling along. Markets a globe of
   // knots and arcs, Tools the reel's tree on both sides of a bottleneck, Research a burst, Careers the web.
   var fc = document.createElement("canvas"), fx = fc.getContext("2d"); fc.id = "figs"; fc.setAttribute("aria-hidden", "true"); cv.parentNode.insertBefore(fc, cv.nextSibling);
-  var TINT = [null, ["208,190,255", "172,144,255", "132,104,255"], ["255,214,150", "255,190,110", "255,160,70"], ["214,246,238", "150,232,214", "96,208,190"], ["226,236,252", "215,230,255", "190,215,255"], ["120,185,255", "60,140,255", "30,100,255"]];
+  var TINT = [null, ["208,190,255", "172,144,255", "132,104,255"], ["255,214,150", "255,190,110", "255,160,70"], ["255,238,216", "236,196,150", "190,140,100"], ["226,236,252", "215,230,255", "190,215,255"], ["120,185,255", "60,140,255", "30,100,255"]];
   var fseed = 5, FC, FA = 1, FL = 1; function fr() { fseed = (fseed * 16807) % 2147483647; return fseed / 2147483647; }
   function fstr(n) { var a = []; for (var i = 0; i < n; i++) a.push({ r: Math.sqrt(fr()), tw: (fr() - 0.5) * 1.4, ph: fr() * 6.28, sp: 0.5 + fr() }); return a; }
   function fglow(x, y, r, a) { a *= FA; var g = fx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, "rgba(255,255,255," + a.toFixed(3) + ")"); g.addColorStop(0.25, "rgba(" + FC[1] + "," + (a * 0.45).toFixed(3) + ")"); g.addColorStop(1, "rgba(" + FC[2] + ",0)"); fx.fillStyle = g; fx.fillRect(x - r, y - r, r * 2, r * 2); }
@@ -220,8 +220,9 @@
     var d = Math.min(2, window.devicePixelRatio || 1), w = Math.round(W * d), h = Math.round(H * d); if (fc.width !== w || fc.height !== h) { fc.width = w; fc.height = h; }
     fx.setTransform(1, 0, 0, 1, 0, 0); fx.clearRect(0, 0, w, h); fx.globalCompositeOperation = "lighter";
     var X0 = (cxN * 0.5 + 0.5) * w, Y0 = (0.5 - cyN * 0.5) * h, R = obj * h * 0.5 * 2.75 / 3.4; FL = d * Math.max(0.8, Math.min(1.5, R / (330 * d)));
+    if (JUP && JUP.css && wts[3] < 0.01) { JUP.css = ""; JUP.c.style.display = "none"; }
     for (var n = 1; n <= 5; n++) { var al = wts[n]; if (al < 0.01) continue; FA = al * al * intro; FC = TINT[n]; var S = R * (0.94 + 0.06 * al);
-      if (n === 1) drawGlobe(t, X0, Y0, S * 0.84); else if (n === 2) drawFlat(BURST, t, X0, Y0, S * 0.98, 0.3); else if (n === 3) drawAgent(t, X0, Y0, S); else if (n === 4) drawCandles(t, X0, Y0, S); else drawTowers(t, X0, Y0, S); }
+      if (n === 1) drawGlobe(t, X0, Y0, S * 0.84); else if (n === 2) drawFlat(BURST, t, X0, Y0, S * 0.98, 0.3); else if (n === 3) drawJupiter(t, X0, Y0, S); else if (n === 4) drawCandles(t, X0, Y0, S); else drawTowers(t, X0, Y0, S); }
   }
   function drawFlat(F, t, X0, Y0, S, base) {
     var P = F.k.map(function (k, i2) { var fl = k[2] ? 0.012 : 0.02; return [X0 + (k[0] + Math.sin(t * 0.42 + k[3] * 2) * fl) * S, Y0 - (k[1] + Math.cos(t * 0.36 + k[3] * 3) * fl) * S]; });
@@ -309,31 +310,43 @@
   addEventListener("pointermove", function (e) { pt[0] = (e.clientX / innerWidth) * 2 - 1; pt[1] = -((e.clientY / innerHeight) * 2 - 1); }, { passive: true });
 
   var jump = null, night = 0, st = document.querySelector(".statement"), words = [].slice.call(document.querySelectorAll(".statement .w"));
-  // Hedge Fund Data (owner, 28 Nov 2026): an agent, the one of the group's own page (assets/hf/landing.js), large. A
-  // point of light inside three thin rings that turn, a graduated dial round it with an arc that sweeps as it reads,
-  // a plumb line to the ground under it, and three ropes of light falling to where its figures land.
-  var AGENT = { st: [fstr(26), fstr(22), fstr(22)], land: [[-0.52, 0.16], [0.1, 0.34], [0.56, -0.12]] };
-  function drawAgent(t, X0, Y0, S) {
-    var a = Math.sin(t * 0.13) * 0.35 + ptr[0] * 0.4, ca = Math.cos(a), sa = Math.sin(a), b = 0.36 - ptr[1] * 0.08, cb = Math.cos(b), sb = Math.sin(b), R = 0.3, cy0 = 0.26 + Math.sin(t * 0.6) * 0.012, gy = -0.6, k, r;
-    function P(x, y, z) { var x1 = x * ca + z * sa, z1 = -x * sa + z * ca, y1 = y * cb - z1 * sb, z2 = y * sb + z1 * cb, f = 1 / (1 - z2 * 0.16); return [X0 + x1 * S * f, Y0 - y1 * S * f, f]; }
-    function loop(fn, n, alpha, w, c) { fx.strokeStyle = c || col(alpha); fx.lineWidth = w * FL; fx.beginPath(); for (var q = 0; q <= n; q++) { var e = fn(q / n * 6.2832); q ? fx.lineTo(e[0], e[1]) : fx.moveTo(e[0], e[1]); } fx.stroke(); }
-    var C = P(0, cy0, 0), G = P(0, gy, 0);
-    // the ground it reads: two rings, one that widens and fades, and where each rope lands
-    loop(function (th) { return P(Math.cos(th) * 0.78, gy, Math.sin(th) * 0.78); }, 72, 0.16, 0.7); loop(function (th) { return P(Math.cos(th) * 0.3, gy, Math.sin(th) * 0.3); }, 48, 0.4, 0.8, "rgba(" + FC[1] + "," + (0.5 * FA).toFixed(3) + ")");
-    var pu = (t * 0.22) % 1; loop(function (th) { return P(Math.cos(th) * (0.3 + pu * 0.48), gy, Math.sin(th) * (0.3 + pu * 0.48)); }, 64, 0, 0.8, "rgba(" + FC[1] + "," + ((1 - pu) * 0.45 * FA).toFixed(3) + ")");
-    fx.setLineDash([2 * FL, 4 * FL]); fx.strokeStyle = col(0.45); fx.lineWidth = 0.9 * FL; var Bt = P(0, cy0 - R * 1.1, 0); fx.beginPath(); fx.moveTo(Bt[0], Bt[1]); fx.lineTo(G[0], G[1]); fx.stroke(); fx.setLineDash([]);
-    AGENT.land.forEach(function (L, n2) { var E = P(L[0], gy, L[1]), M = P(L[0] * 0.5, (cy0 + gy) / 2 + 0.1, L[1] * 0.5 + 0.12 * (n2 - 1)); frope(Bt[0], Bt[1], E[0], E[1], [M[0], M[1]], AGENT.st[n2], 0.055 * S, 0.42, t, 2, n2 + 1);
-      loop(function (th) { return P(L[0] + Math.cos(th) * 0.06, gy, L[1] + Math.sin(th) * 0.06); }, 24, 0.7, 0.8); fglow(E[0], E[1], 0.05 * S, 0.3); });
-    // the dial: a ring, its graduations, and the arc that sweeps
-    fglow(C[0], C[1], R * 2.1 * S, 0.1);
-    loop(function (th) { return P(Math.cos(th) * R * 1.55, cy0, Math.sin(th) * R * 1.55); }, 96, 0.3, 0.8);
-    fx.strokeStyle = col(0.3); fx.lineWidth = 0.8 * FL; fx.beginPath(); for (k = 0; k < 72; k++) { var th = k / 72 * 6.2832, q0 = P(Math.cos(th) * R * 1.55, cy0, Math.sin(th) * R * 1.55), q1 = P(Math.cos(th) * R * (k % 6 ? 1.61 : 1.72), cy0, Math.sin(th) * R * (k % 6 ? 1.61 : 1.72)); fx.moveTo(q0[0], q0[1]); fx.lineTo(q1[0], q1[1]); } fx.stroke();
-    var sw = t * 0.5; fx.strokeStyle = "rgba(" + FC[1] + "," + (0.95 * FA).toFixed(3) + ")"; fx.lineWidth = 1.8 * FL; fx.beginPath(); for (k = 0; k <= 20; k++) { var e2 = P(Math.cos(sw + k / 20 * 1.1) * R * 1.55, cy0, Math.sin(sw + k / 20 * 1.1) * R * 1.55); k ? fx.lineTo(e2[0], e2[1]) : fx.moveTo(e2[0], e2[1]); } fx.stroke();
-    // the three rings, each on its own axis, and the point that goes round each
-    for (r = 0; r < 3; r++) { var ax = r * 2.1 + 0.4, tl = 0.5 + r * 0.9 + t * (0.2 + r * 0.09) * (r % 2 ? -1 : 1), c1 = Math.cos(ax), s1 = Math.sin(ax), c2 = Math.cos(tl), s2 = Math.sin(tl), rr = R * (1 - r * 0.2);
-      var pt = function (th) { var x = Math.cos(th) * rr, y = Math.sin(th) * rr; return P(x * c1 - y * s2 * s1, cy0 + y * c2, x * s1 + y * s2 * c1); };
-      loop(pt, 80, r ? 0.5 : 0.85, r ? 0.9 : 1.1); var d0 = pt(t * (0.9 + r * 0.3) + r * 2); fglow(d0[0], d0[1], 0.022 * S, 0.9); }
-    fknot(C[0], C[1], 0.024 * S, 1, t, 1.3, 1);
+  // Hedge Fund Data (owner, 28 Nov 2026: "Jupiter, ultra-realistic"): the planet itself. A map of its real cloud tops
+  // (assets/jupiter.jpg, Solar System Scope from NASA imagery, CC BY 4.0; credited on the Data sources page) wrapped on
+  // a flattened sphere in a small WebGL canvas of its own: lit from one side with a soft terminator, darker at the
+  // limb, turning on its tilted axis, with the shadow of a moon crossing it. Its canvas stands beside the figures' own, so it
+  // hides the stars behind it. Nothing is asked for until the planet is first needed.
+  var JUP = null;
+  function jupiter() {
+    var c = document.createElement("canvas"), g = c.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: false }); JUP = { ok: false, c: c, g: g, css: "" }; if (!g) return;
+    // the figures' canvas is blended as light over the stars; a planet is solid, so its canvas stands beside it, unblended
+    c.id = "planet"; c.setAttribute("aria-hidden", "true"); c.style.cssText = "position:fixed;pointer-events:none;display:none"; fc.parentNode.insertBefore(c, fc.nextSibling);
+    var vs = "attribute vec2 a; varying vec2 p; void main(){ p=a; gl_Position=vec4(a,0.0,1.0); }";
+    var fs = ["precision highp float; varying vec2 p; uniform sampler2D T; uniform float uRot,uPx,uMoon; uniform vec2 uTilt;",
+      "void main(){ vec2 q=vec2(p.x,p.y/0.935)/0.97; float r2=dot(q,q); if(r2>1.0){ gl_FragColor=vec4(0.0); return; }",   // flattened at the poles, as it is
+      "  vec3 n=vec3(q,sqrt(1.0-r2)); vec3 L=normalize(vec3(-0.62,0.22,0.75)); float d=clamp(dot(n,L)*1.12+0.1,0.0,1.0);",
+      "  float c=cos(uTilt.x),s=sin(uTilt.x); vec3 m=vec3(c*n.x+s*n.y,-s*n.x+c*n.y,n.z); c=cos(uTilt.y); s=sin(uTilt.y); m=vec3(m.x,c*m.y-s*m.z,s*m.y+c*m.z);",
+      "  vec2 uv=vec2(atan(m.x,m.z)/6.2831853+uRot,0.5-asin(clamp(m.y,-1.0,1.0))/3.1415927);",
+      "  vec3 col=texture2D(T,uv).rgb; col=pow(col,vec3(1.12))*1.06; float g2=dot(col,vec3(0.3,0.59,0.11)); col=mix(vec3(g2),col,1.12);",
+      "  col*=pow(d,0.85)*mix(0.5,1.0,pow(n.z,0.4));",                                                                    // the terminator, and the limb
+      "  float sh=smoothstep(0.036,0.02,length(q-vec2(uMoon,-0.16))); col*=1.0-0.88*sh*step(abs(uMoon),0.95);",          // a moon's shadow
+      "  col+=vec3(1.0,0.86,0.7)*pow(1.0-n.z,5.0)*0.1*d;",
+      "  float al=smoothstep(1.0,1.0-2.5*uPx,sqrt(r2)); gl_FragColor=vec4(col*al,al); }"].join("\n");
+    function sh2(t, src) { var o = g.createShader(t); g.shaderSource(o, src); g.compileShader(o); return o; }
+    var pg = g.createProgram(); g.attachShader(pg, sh2(g.VERTEX_SHADER, vs)); g.attachShader(pg, sh2(g.FRAGMENT_SHADER, fs)); g.linkProgram(pg); if (!g.getProgramParameter(pg, g.LINK_STATUS)) return; g.useProgram(pg);
+    var bf = g.createBuffer(); g.bindBuffer(g.ARRAY_BUFFER, bf); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), g.STATIC_DRAW); var la = g.getAttribLocation(pg, "a"); g.enableVertexAttribArray(la); g.vertexAttribPointer(la, 2, g.FLOAT, false, 0, 0);
+    JUP.u = { rot: g.getUniformLocation(pg, "uRot"), px: g.getUniformLocation(pg, "uPx"), moon: g.getUniformLocation(pg, "uMoon"), tilt: g.getUniformLocation(pg, "uTilt") };
+    var im = new Image(); im.onload = function () { var tx = g.createTexture(); g.bindTexture(g.TEXTURE_2D, tx); g.texImage2D(g.TEXTURE_2D, 0, g.RGB, g.RGB, g.UNSIGNED_BYTE, im); g.generateMipmap(g.TEXTURE_2D);
+      g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, g.LINEAR_MIPMAP_LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MAG_FILTER, g.LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_S, g.REPEAT); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE);
+      var an = g.getExtension("EXT_texture_filter_anisotropic"); if (an) g.texParameterf(g.TEXTURE_2D, an.TEXTURE_MAX_ANISOTROPY_EXT, Math.min(8, g.getParameter(an.MAX_TEXTURE_MAX_ANISOTROPY_EXT))); JUP.ok = true; };
+    im.src = DATA.jupiter;
+  }
+  function drawJupiter(t, X0, Y0, S) {
+    if (!JUP) jupiter(); var D = Math.round(1.3 * S), px = Math.max(64, Math.min(1400, D)); fglow(X0, Y0, 0.86 * S, 0.07);
+    if (!JUP.ok) return; var g = JUP.g, c = JUP.c; if (c.width !== px) { c.width = c.height = px; g.viewport(0, 0, px, px); }
+    g.uniform1f(JUP.u.rot, t * 0.006 + 0.56 + ptr[0] * 0.03); g.uniform1f(JUP.u.px, 2 / px); g.uniform1f(JUP.u.moon, ((t * 0.012 + 0.3) % 1) * 3.2 - 1.6); g.uniform2f(JUP.u.tilt, 0.19, 0.06 - ptr[1] * 0.04);
+    g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); g.drawArrays(g.TRIANGLE_STRIP, 0, 4);
+    var k = W / fc.width, css = "left:" + ((X0 - D / 2) * k).toFixed(1) + "px;top:" + ((Y0 - D / 2) * k).toFixed(1) + "px;width:" + (D * k).toFixed(1) + "px;height:" + (D * k).toFixed(1) + "px;opacity:" + Math.min(1, FA).toFixed(3);
+    if (css !== JUP.css) { JUP.css = css; c.style.cssText = "position:fixed;pointer-events:none;display:block;" + css; }
   }
   var onNow = [], litN = -1, actNow = -1, ids = secs.map(function (s) { return "#" + s.id; }), rotA = new Float32Array(12), offA = new Float32Array(18), onA = new Float32Array(6), LOC = null;
   size();

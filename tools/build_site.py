@@ -1177,7 +1177,8 @@ def page(notes, cal):
     spx = [n["closes"]["spx"]["last"] for n in sorted(notes, key=lambda n: n["date"])
            if (n.get("closes") or {}).get("spx", {}).get("last")]
     data = {"spx": spx or [0, 0],
-            "horse": f'assets/horse-particles.webp?v={ver("horse-particles.webp")}'}
+            "horse": f'assets/horse-particles.webp?v={ver("horse-particles.webp")}',
+            "jupiter": f'assets/jupiter.jpg?v={ver("jupiter.jpg")}'}
     groups = "".join(
         f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>{name}</h2>'
         f'<p class="copy">{HOME_COPY[key]}</p><ul class="links">'
@@ -3605,6 +3606,12 @@ DATA_SOURCES = [
      "broker's indicative price.",
      "Live Markets, the tape on the home page",
      "Live, in your browser"),
+    ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
+     "The map of Jupiter's cloud tops wrapped on the planet on the home page: a picture, not data. Made by Solar "
+     "System Scope from NASA imagery, with gaps filled in by its authors, and used under the Creative Commons "
+     "Attribution 4.0 licence; Andra Markets lights and turns it but does not alter the map.",
+     "The home page, the figure of Hedge Fund Data",
+     "A fixed picture"),
     ("Yahoo Finance", "https://finance.yahoo.com/",
      "Closing prices of equity indices, sector ETFs, volatility indices, currencies, commodity futures, credit ETFs, "
      "digital assets and the watchlist stocks; CBOT fed funds futures and the Cboe Treasury yield indices; earnings "
