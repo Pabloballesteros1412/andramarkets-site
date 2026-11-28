@@ -36,7 +36,7 @@ function plane(size) { const c = document.createElement("canvas"); c.width = c.h
 const TL = JSON.parse(document.querySelector('meta[name="hf-tiles"]').content);
 const STYLE = {version: 8, sources: {
     sat: {type: "raster", tiles: [TL.sat], tileSize: 256, maxzoom: TL.z, attribution: TL.att},
-    ref: {type: "raster", tiles: [TL.ref || TL.sat], tileSize: 256, maxzoom: TL.z}},
+    ref: {type: "raster", tiles: [TL.ref || TL.sat], tileSize: TL.rs || 256, maxzoom: TL.z}},
   layers: [{id: "bg", type: "background", paint: {"background-color": "#000"}}, {id: "sat", type: "raster", source: "sat", paint: {"raster-brightness-max": .7, "raster-saturation": -.25}},
     {id: "ref", type: "raster", source: "ref", paint: {"raster-opacity": .6}}, {id: "dark", type: "raster", source: "sat", layout: {visibility: "none"}, paint: {"raster-saturation": -1, "raster-brightness-max": .3, "raster-contrast": .25}}]};
 if (!TL.ref) { delete STYLE.sources.ref; const rl = STYLE.layers.find(l => l.id === "ref"); rl.source = "sat"; rl.paint = {"raster-opacity": 0}; }  // no places layer without a key: the layer stays, empty, so the switches still find it

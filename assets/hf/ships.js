@@ -59,7 +59,7 @@ function icon(size, moving) {
 const TL = JSON.parse(document.querySelector('meta[name="hf-tiles"]').content);
 const STYLE = {version: 8, sources: {
     sat: {type: "raster", tiles: [TL.sat], tileSize: 256, maxzoom: TL.z, attribution: TL.att},
-    ref: {type: "raster", tiles: [TL.ref || TL.sat], tileSize: 256, maxzoom: TL.z}},
+    ref: {type: "raster", tiles: [TL.ref || TL.sat], tileSize: TL.rs || 256, maxzoom: TL.z}},
   layers: [{id: "bg", type: "background", paint: {"background-color": "#000"}},
     {id: "sat", type: "raster", source: "sat", paint: {"raster-brightness-max": .78, "raster-saturation": -.15}},
     {id: "ref", type: "raster", source: "ref", paint: {"raster-opacity": .6}}, {id: "dark", type: "raster", source: "sat", layout: {visibility: "none"}, paint: {"raster-saturation": -1, "raster-brightness-max": .3, "raster-contrast": .25}}]};

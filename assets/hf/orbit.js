@@ -25,7 +25,7 @@ const TL = JSON.parse(document.querySelector('meta[name="hf-tiles"]').content);
 const STYLE = {version: 8, sources: {
     night: {type: "raster", tiles: [gibs], tileSize: 256, maxzoom: 8, attribution: "NASA Black Marble (GIBS)"},
     sat: {type: "raster", tiles: [TL.sat], tileSize: 256, maxzoom: TL.z, attribution: TL.att},
-    ref: {type: "raster", tiles: [TL.ref || TL.sat], tileSize: 256, maxzoom: TL.z}},
+    ref: {type: "raster", tiles: [TL.ref || TL.sat], tileSize: TL.rs || 256, maxzoom: TL.z}},
   layers: [{id: "bg", type: "background", paint: {"background-color": "#000"}},
     {id: "night", type: "raster", source: "night", paint: {"raster-brightness-max": 1, "raster-contrast": .15}},
     {id: "sat", type: "raster", source: "sat", layout: {visibility: "none"}, paint: {"raster-brightness-max": .6, "raster-saturation": -.3}}, {id: "dark", type: "raster", source: "sat", layout: {visibility: "none"}, paint: {"raster-saturation": -1, "raster-brightness-max": .3, "raster-contrast": .25}},

@@ -150,7 +150,11 @@ def tiles():
     if key:
         base = "https://ibasemaps-api.arcgis.com/arcgis/rest/services/"
         return {"sat": f"{base}World_Imagery/MapServer/tile/{{z}}/{{y}}/{{x}}?token={key}", "z": 18, "att": "Imagery Esri, Maxar, Earthstar Geographics",
-                "ref": f"{base}Reference/World_Boundaries_and_Places/MapServer/tile/{{z}}/{{y}}/{{x}}?token={key}"}
+                # Place names and borders: the labels of the static basemap tiles service, clear 512px tiles to lay over
+                # the imagery. (The old Reference/World_Boundaries_and_Places path answers 404 for these keys; checked
+                # with the owner's key on 28 Nov 2026.) This service checks the key's referrers; the imagery one does not.
+                "ref": "https://static-map-tiles-api.arcgis.com/arcgis/rest/services/static-basemap-tiles-service/v1/arcgis/imagery/labels"
+                       f"/static/tile/{{z}}/{{y}}/{{x}}?token={key}", "rs": 512}
     return {"sat": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_ShadedRelief_Bathymetry/default/2004-08-01/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg",
             "z": 8, "att": "NASA Blue Marble (GIBS)", "ref": None}
 
