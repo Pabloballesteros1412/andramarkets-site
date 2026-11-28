@@ -221,7 +221,7 @@
     fx.setTransform(1, 0, 0, 1, 0, 0); fx.clearRect(0, 0, w, h); fx.globalCompositeOperation = "lighter";
     var X0 = (cxN * 0.5 + 0.5) * w, Y0 = (0.5 - cyN * 0.5) * h, R = obj * h * 0.5 * 2.75 / 3.4; FL = d * Math.max(0.8, Math.min(1.5, R / (330 * d)));
     for (var n = 1; n <= 5; n++) { var al = wts[n]; if (al < 0.01) continue; FA = al * al * intro; FC = TINT[n]; var S = R * (0.94 + 0.06 * al);
-      if (n === 1) drawGlobe(t, X0, Y0, S * 0.84); else if (n === 2) drawFlat(BURST, t, X0, Y0, S * 0.98, 0.3); else if (n === 3) drawBuilding(t, X0, Y0, S * 0.98); else if (n === 4) drawCandles(t, X0, Y0, S); else drawTowers(t, X0, Y0, S); }
+      if (n === 1) drawGlobe(t, X0, Y0, S * 0.84); else if (n === 2) drawFlat(BURST, t, X0, Y0, S * 0.98, 0.3); else if (n === 3) drawAgent(t, X0, Y0, S); else if (n === 4) drawCandles(t, X0, Y0, S); else drawTowers(t, X0, Y0, S); }
   }
   function drawFlat(F, t, X0, Y0, S, base) {
     var P = F.k.map(function (k, i2) { var fl = k[2] ? 0.012 : 0.02; return [X0 + (k[0] + Math.sin(t * 0.42 + k[3] * 2) * fl) * S, Y0 - (k[1] + Math.cos(t * 0.36 + k[3] * 3) * fl) * S]; });
@@ -309,33 +309,31 @@
   addEventListener("pointermove", function (e) { pt[0] = (e.clientX / innerWidth) * 2 - 1; pt[1] = -((e.clientY / innerHeight) * 2 - 1); }, { passive: true });
 
   var jump = null, night = 0, st = document.querySelector(".statement"), words = [].slice.call(document.querySelectorAll(".statement .w"));
-  // Hedge Fund Data (owner, 28 Nov 2026): one building in three dimensions, made of particles alone, and drawn as a
-  // solid thing: a tower on a podium with setbacks, a crown and a mast. Every particle is a window or a piece of
-  // stone on one of its faces and knows which way that face looks, so the far faces are hidden, the face turned to
-  // the light is the brighter, and the lit windows read as rooms. It stands on a square of paving and turns slowly.
-  var BUILD = (function () { var P = [], k;
-    // each body: half-width, half-depth, foot, top, and the half-width and half-depth it narrows to
-    var bodies = [[0.27, 0.22, -0.66, -0.57, 0.27, 0.22], [0.165, 0.135, -0.57, 0.3, 0.165, 0.135], [0.135, 0.11, 0.3, 0.45, 0.135, 0.11], [0.105, 0.085, 0.45, 0.57, 0.105, 0.085], [0.074, 0.06, 0.57, 0.65, 0.074, 0.06], [0.074, 0.06, 0.65, 0.73, 0.02, 0.02]];
-    bodies.forEach(function (T, bi) { var fl = Math.max(2, Math.round((T[3] - T[2]) / 0.0155)), f, c, face, crown = bi === 5, pod = bi === 0;
-      for (f = 0; f <= fl; f++) { var v = f / fl, y = T[2] + (T[3] - T[2]) * v, hw = T[0] + (T[4] - T[0]) * v, hd = T[1] + (T[5] - T[1]) * v, rim = f === fl || (f === 0 && !pod);
-        for (face = 0; face < 4; face++) { var half = face % 2 ? hd : hw, cols = Math.max(3, Math.round(half * 2 / 0.0125)), dark = fr() < 0.1;   // a floor with its lights out
-          for (c = 0; c <= cols; c++) { var u = c / cols * 2 - 1, corner = c === 0 || c === cols, pier = !corner && c % 4 === 0, a = u * half;
-            var x = face === 0 ? a : face === 1 ? hw : face === 2 ? -a : -hw, z = face === 0 ? hd : face === 1 ? -a : face === 2 ? -hd : a;
-            var stone = corner || rim || pier || crown, lit = !stone && !dark && fr() < (pod ? 0.75 : 0.34), al = corner || rim ? 0.95 : pier ? 0.6 : crown ? 0.7 : lit ? 0.85 + fr() * 0.15 : 0.13 + fr() * 0.08;
-            P.push([x, y, z, al, lit && fr() < 0.12 ? 1 + fr() * 6 : 0, corner || rim ? 1.15 : lit ? 1.1 : 0.9, face === 0 ? 0 : face === 1 ? 1 : face === 2 ? 0 : -1, face === 0 ? 1 : face === 2 ? -1 : 0, lit ? 1 : 0]); } } }
-      if (!crown) for (k = 0; k < 700 * T[0] * T[1] / 0.06; k++) P.push([(fr() * 2 - 1) * T[0], T[3], (fr() * 2 - 1) * T[1], 0.2 + fr() * 0.12, 0, 0.9, 0, 0, 0]); });   // each roof and terrace
-    for (k = 0; k < 110; k++) P.push([0, 0.73 + k / 110 * 0.21, 0, 0.85, 0, k > 104 ? 1.3 : 0.9, 0, 0, 0]);                                             // the mast
-    for (var gx = -12; gx <= 12; gx++) for (var gz = -12; gz <= 12; gz++) { var X = gx * 0.07, Z = gz * 0.07, rr = Math.sqrt(X * X + Z * Z); if (rr > 0.86 || (Math.abs(X) < 0.27 && Math.abs(Z) < 0.22)) continue;   // the paving
-      for (k = 0; k < 5; k++) { P.push([X + k * 0.014, -0.66, Z, 0.26 * (1 - rr / 0.9), 0, 0.8, 0, 0, 0]); P.push([X, -0.66, Z + k * 0.014, 0.26 * (1 - rr / 0.9), 0, 0.8, 0, 0, 0]); } }
-    return P; })();
-  function drawBuilding(t, X0, Y0, S) {
-    var a = t * 0.11 + 0.62 + ptr[0] * 0.45, ca = Math.cos(a), sa = Math.sin(a), b = 0.17 - ptr[1] * 0.06, cb = Math.cos(b), sb = Math.sin(b), sz = 1.55 * FL, i2, q;
-    for (i2 = 0; i2 < BUILD.length; i2++) { q = BUILD[i2]; var faced = q[6] !== 0 || q[7] !== 0, nz = -q[6] * sa + q[7] * ca; if (faced && nz < 0.03) continue;       // a face turned away is not seen
-      var x1 = q[0] * ca + q[2] * sa, z1 = -q[0] * sa + q[2] * ca, y1 = q[1] * cb - z1 * sb, z2 = q[1] * sb + z1 * cb, f = 1 / (1 - z2 * 0.3);
-      var nx = q[6] * ca + q[7] * sa, sun = faced ? 0.42 + 0.58 * Math.max(0, nx * 0.75 + nz * 0.66) : 1, graze = faced ? Math.min(1, nz * 3.2) : 1;                // lit from the right; a face seen edge-on thins out
-      var al = q[3] * (q[8] ? 0.6 + 0.4 * sun : sun) * graze * (q[4] ? 0.6 + 0.4 * Math.sin(t * 0.6 + q[4]) : 1), s3 = sz * q[5] * f;
-      fx.fillStyle = "rgba(" + (q[8] ? "255,250,236" : FC[q[5] > 1.12 ? 0 : 1]) + "," + (FA * Math.min(1, al)).toFixed(3) + ")"; fx.fillRect(X0 + x1 * S * f - s3 / 2, Y0 - (y1 - 0.12) * S * f - s3 / 2, s3, s3 * (faced ? 1.25 : 1)); }
-    var top = 0.94 * cb, tf = 1 / (1 - 0.94 * sb * 0.3); fglow(X0, Y0 - (top - 0.12) * S * tf, 0.028 * S, 0.5 + 0.35 * Math.sin(t * 1.3));                           // the light on the mast
+  // Hedge Fund Data (owner, 28 Nov 2026): an agent, the one of the group's own page (assets/hf/landing.js), large. A
+  // point of light inside three thin rings that turn, a graduated dial round it with an arc that sweeps as it reads,
+  // a plumb line to the ground under it, and three ropes of light falling to where its figures land.
+  var AGENT = { st: [fstr(26), fstr(22), fstr(22)], land: [[-0.52, 0.16], [0.1, 0.34], [0.56, -0.12]] };
+  function drawAgent(t, X0, Y0, S) {
+    var a = Math.sin(t * 0.13) * 0.35 + ptr[0] * 0.4, ca = Math.cos(a), sa = Math.sin(a), b = 0.36 - ptr[1] * 0.08, cb = Math.cos(b), sb = Math.sin(b), R = 0.3, cy0 = 0.26 + Math.sin(t * 0.6) * 0.012, gy = -0.6, k, r;
+    function P(x, y, z) { var x1 = x * ca + z * sa, z1 = -x * sa + z * ca, y1 = y * cb - z1 * sb, z2 = y * sb + z1 * cb, f = 1 / (1 - z2 * 0.16); return [X0 + x1 * S * f, Y0 - y1 * S * f, f]; }
+    function loop(fn, n, alpha, w, c) { fx.strokeStyle = c || col(alpha); fx.lineWidth = w * FL; fx.beginPath(); for (var q = 0; q <= n; q++) { var e = fn(q / n * 6.2832); q ? fx.lineTo(e[0], e[1]) : fx.moveTo(e[0], e[1]); } fx.stroke(); }
+    var C = P(0, cy0, 0), G = P(0, gy, 0);
+    // the ground it reads: two rings, one that widens and fades, and where each rope lands
+    loop(function (th) { return P(Math.cos(th) * 0.78, gy, Math.sin(th) * 0.78); }, 72, 0.16, 0.7); loop(function (th) { return P(Math.cos(th) * 0.3, gy, Math.sin(th) * 0.3); }, 48, 0.4, 0.8, "rgba(" + FC[1] + "," + (0.5 * FA).toFixed(3) + ")");
+    var pu = (t * 0.22) % 1; loop(function (th) { return P(Math.cos(th) * (0.3 + pu * 0.48), gy, Math.sin(th) * (0.3 + pu * 0.48)); }, 64, 0, 0.8, "rgba(" + FC[1] + "," + ((1 - pu) * 0.45 * FA).toFixed(3) + ")");
+    fx.setLineDash([2 * FL, 4 * FL]); fx.strokeStyle = col(0.45); fx.lineWidth = 0.9 * FL; var Bt = P(0, cy0 - R * 1.1, 0); fx.beginPath(); fx.moveTo(Bt[0], Bt[1]); fx.lineTo(G[0], G[1]); fx.stroke(); fx.setLineDash([]);
+    AGENT.land.forEach(function (L, n2) { var E = P(L[0], gy, L[1]), M = P(L[0] * 0.5, (cy0 + gy) / 2 + 0.1, L[1] * 0.5 + 0.12 * (n2 - 1)); frope(Bt[0], Bt[1], E[0], E[1], [M[0], M[1]], AGENT.st[n2], 0.055 * S, 0.42, t, 2, n2 + 1);
+      loop(function (th) { return P(L[0] + Math.cos(th) * 0.06, gy, L[1] + Math.sin(th) * 0.06); }, 24, 0.7, 0.8); fglow(E[0], E[1], 0.05 * S, 0.3); });
+    // the dial: a ring, its graduations, and the arc that sweeps
+    fglow(C[0], C[1], R * 2.1 * S, 0.1);
+    loop(function (th) { return P(Math.cos(th) * R * 1.55, cy0, Math.sin(th) * R * 1.55); }, 96, 0.3, 0.8);
+    fx.strokeStyle = col(0.3); fx.lineWidth = 0.8 * FL; fx.beginPath(); for (k = 0; k < 72; k++) { var th = k / 72 * 6.2832, q0 = P(Math.cos(th) * R * 1.55, cy0, Math.sin(th) * R * 1.55), q1 = P(Math.cos(th) * R * (k % 6 ? 1.61 : 1.72), cy0, Math.sin(th) * R * (k % 6 ? 1.61 : 1.72)); fx.moveTo(q0[0], q0[1]); fx.lineTo(q1[0], q1[1]); } fx.stroke();
+    var sw = t * 0.5; fx.strokeStyle = "rgba(" + FC[1] + "," + (0.95 * FA).toFixed(3) + ")"; fx.lineWidth = 1.8 * FL; fx.beginPath(); for (k = 0; k <= 20; k++) { var e2 = P(Math.cos(sw + k / 20 * 1.1) * R * 1.55, cy0, Math.sin(sw + k / 20 * 1.1) * R * 1.55); k ? fx.lineTo(e2[0], e2[1]) : fx.moveTo(e2[0], e2[1]); } fx.stroke();
+    // the three rings, each on its own axis, and the point that goes round each
+    for (r = 0; r < 3; r++) { var ax = r * 2.1 + 0.4, tl = 0.5 + r * 0.9 + t * (0.2 + r * 0.09) * (r % 2 ? -1 : 1), c1 = Math.cos(ax), s1 = Math.sin(ax), c2 = Math.cos(tl), s2 = Math.sin(tl), rr = R * (1 - r * 0.2);
+      var pt = function (th) { var x = Math.cos(th) * rr, y = Math.sin(th) * rr; return P(x * c1 - y * s2 * s1, cy0 + y * c2, x * s1 + y * s2 * c1); };
+      loop(pt, 80, r ? 0.5 : 0.85, r ? 0.9 : 1.1); var d0 = pt(t * (0.9 + r * 0.3) + r * 2); fglow(d0[0], d0[1], 0.022 * S, 0.9); }
+    fknot(C[0], C[1], 0.024 * S, 1, t, 1.3, 1);
   }
   var onNow = [], litN = -1, actNow = -1, ids = secs.map(function (s) { return "#" + s.id; }), rotA = new Float32Array(12), offA = new Float32Array(18), onA = new Float32Array(6), LOC = null;
   size();
