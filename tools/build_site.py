@@ -1161,7 +1161,10 @@ LAB_N, SIM_N = 11, 9
 TOOLS_N = NUM_WORD[LAB_N + SIM_N]
 HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N} tools that run in your browser.",
              "research": "What happened and why, after every close.", "careers": "For students breaking into markets.",
-             "crypto": "Where the coins trade, and what they are worth."}
+             "crypto": "Where the coins trade, and what they are worth.",
+             "hedge-fund-data": "What ships, jets, satellites, filings, bets and readers show."}
+# The shape the homepage's dust takes behind each group (assets/home.js); a group not named here has none.
+HOME_SHAPE = {"markets": 1, "tools": 2, "research": 3, "careers": 4}
 HOME_ARROW = ('<svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" '
               'stroke="currentColor" stroke-width="1"/></svg>')
 
@@ -1175,11 +1178,11 @@ def page(notes, cal):
     data = {"spx": spx or [0, 0],
             "horse": f'assets/horse-particles.webp?v={ver("horse-particles.webp")}'}
     groups = "".join(
-        f'<section class="sec sec--l" id="{key}" data-shape="{i + 1 if i < 4 else 0}"><div class="sec__in"><h2>{name}</h2>'
+        f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>{name}</h2>'
         f'<p class="copy">{HOME_COPY[key]}</p><ul class="links">'
         + "".join(f'<li><a href="{href}">{label}</a></li>' for label, href, _ in
                   (((GROUP_MAPS[key][1], GROUP_MAPS[key][0], ""),) if key in GROUP_MAPS else links)) + "</ul></div></section>\n"
-        for i, (key, name, _, links) in enumerate(NAV_GROUPS))
+        for key, name, _, links in NAV_GROUPS)
     menu = "".join(f'<a href="#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     words = " ".join(f'<span class="w">{w}</span>' for w in
                      "What moved, and why. Every trading day, after the New York close.".split())
@@ -1379,6 +1382,7 @@ CO_FOLLOWED = {"us": "the 900 companies of the S&amp;P 500 and the S&amp;P MidCa
                "europe": "the 600 companies of the STOXX Europe 600",
                "asia": "the 600 largest companies in the six Asian markets"}
 
+# In the order of the menu (owner, 28 Nov 2026): Markets, Research, Hedge Fund Data, Tools, Crypto, Careers.
 NAV_GROUPS = (
     ("markets", "Markets", "Prices, rates and what is coming, with each figure's source and date.", (
         ("Live Markets", "live-markets/", "Live quotes, charts and heatmaps, by TradingView."),
@@ -1388,13 +1392,6 @@ NAV_GROUPS = (
         ("World", "world/", "Fifty markets compared on the same scale."),
         ("FX", "fx/", "The dollar and thirty-nine currencies against it."),
         ("Companies", "companies/", f"Earnings and figures for {CO_TOTAL} companies."))),
-    ("tools", "Tools", f"{TOOLS_N} tools and simulators that run in your browser.", (
-        ("Options", "lab/options/", "The payoff at expiry and Black-Scholes with its Greeks."),
-        ("Bonds", "lab/bonds/", "Price, duration and convexity; yield to maturity."),
-        ("Risk &amp; portfolio", "lab/risk-and-portfolio/", "Correlation, the efficient frontier, position size and VaR."),
-        ("Valuation &amp; growth", "lab/valuation-and-growth/", "Discounted cash flow, compound growth, real return."),
-        ("Market replays", "simulators/market-replays/", "The Trading Simulator and the Panic Test, on real history."),
-        ("Strategy games", "simulators/strategy-games/", "Guess the Fed and the Portfolio Builder."))),
     ("research", "Research", "What happened and why, on the record.", (
         ("Daily note", "reports/", "One note every US trading day, after the close."),
         ("Research Library", "research/", "Weekly reviews and longer research, as PDFs."),
@@ -1402,6 +1399,28 @@ NAV_GROUPS = (
         ("Central banks", "central-banks/", "The Fed, ECB, BoE and BoJ: rates, last moves, next meetings."),
         ("Recession watch", "recession-watch/", "The curve, the Sahm rule, claims, credit and conditions."),
         ("Market history", "market-history/", "The S&amp;P 500 since 1928, episode by episode."))),
+    # A sixth group (owner, 28 Nov 2026), third in the menu: alternative data, each kind on its own full screen.
+    ("hedge-fund-data", "Hedge Fund Data", "What ships, jets, satellites, filings, bets and readers show.", (
+        ("Ships", "hedge-fund-data/ships/", "Vessels at sea, and the transits of the world's chokepoints."),
+        ("From orbit", "hedge-fund-data/orbit/", "Fires, gas flares and night lights, seen by satellite."),
+        ("Jets", "hedge-fund-data/jets/", "Business jets in the air, and the airfields they use."),
+        ("Attention", "hedge-fund-data/attention/", "What people are reading on Wikipedia, against its normal."),
+        ("Predictions", "hedge-fund-data/predictions/", "What Polymarket and Kalshi price, and how it moved."),
+        ("Positioning", "hedge-fund-data/positioning/", "Speculators in futures, and short selling by share."),
+        ("Insiders", "hedge-fund-data/insiders/", "Insiders' open-market trades and federal contracts."),
+        ("Power", "hedge-fund-data/power/", "Electricity demand by grid, and air passengers by day."))),
+    ("tools", "Tools", f"{TOOLS_N} tools and simulators that run in your browser.", (
+        ("Options", "lab/options/", "The payoff at expiry and Black-Scholes with its Greeks."),
+        ("Bonds", "lab/bonds/", "Price, duration and convexity; yield to maturity."),
+        ("Risk &amp; portfolio", "lab/risk-and-portfolio/", "Correlation, the efficient frontier, position size and VaR."),
+        ("Valuation &amp; growth", "lab/valuation-and-growth/", "Discounted cash flow, compound growth, real return."),
+        ("Market replays", "simulators/market-replays/", "The Trading Simulator and the Panic Test, on real history."),
+        ("Strategy games", "simulators/strategy-games/", "Guess the Fed and the Portfolio Builder."))),
+    # A fifth group (owner, 27 Nov 2026). One section so far: where the day's trading is registered, and the hundred largest coins.
+    ("crypto", "Crypto", "Where the coins trade, and what they are worth.", (
+        ("Where it trades", "crypto/", "The real Earth with the day's trading by country."),
+        ("Prices", "crypto/prices/", "The hundred largest coins: their shares, their moves and their last seven days."),
+        ("Bitcoin", "crypto/bitcoin/", "The price since 2010, its four halvings and every great fall."),)),
     ("careers", "Careers", "For students breaking into markets.", (
         ("Interview prep", "interview-prep/", "This week's markets and the questions interviewers ask."),
         ("Interview simulator", "interview-simulator/", "A timed mock interview, answered aloud, scored by topic."),
@@ -1409,11 +1428,6 @@ NAV_GROUPS = (
         ("Recruiting calendar", "recruiting-calendar/", "When US firms open and close applications."),
         ("Firms", "firms/", "The banks, boutiques and funds that hire, and for what."),
         ("Application tracker", "application-tracker/", "Your applications, deadlines and contacts, kept in your browser."))),
-    # A fifth group (owner, 27 Nov 2026). One section so far: where the day's trading is registered, and the hundred largest coins.
-    ("crypto", "Crypto", "Where the coins trade, and what they are worth.", (
-        ("Where it trades", "crypto/", "The real Earth with the day's trading by country."),
-        ("Prices", "crypto/prices/", "The hundred largest coins: their shares, their moves and their last seven days."),
-        ("Bitcoin", "crypto/bitcoin/", "The price since 2010, its four halvings and every great fall."),)),
 )
 
 
@@ -1455,7 +1469,8 @@ GROUP_MAPS = {"markets": ("markets/", "All markets, on one map"),
               "tools": ("tools-map/", "All tools, on one map"),
               "research": ("research-map/", "All research, on one map"),
               "careers": ("careers/", "Everything for a career in markets, on one map"),
-              "crypto": ("crypto/", "Where the day's trading is registered, on the real Earth")}
+              "crypto": ("crypto/", "Where the day's trading is registered, on the real Earth"),
+              "hedge-fund-data": ("hedge-fund-data/", "Eight kinds of alternative data, on one map of the world")}
 
 
 def nav_chart(href):
@@ -1538,10 +1553,11 @@ def site_footer(home, base):
     </div>
     <nav class="foot__nav foot__nav--groups" aria-label="Footer">
       <div class="foot__group"><p class="foot__gt">Markets</p><a href="{base}markets/">All markets</a></div>
-      <div class="foot__group"><p class="foot__gt">Tools</p><a href="{base}tools-map/">All tools</a></div>
       <div class="foot__group"><p class="foot__gt">Research</p><a href="{base}research-map/">All research</a></div>
-      <div class="foot__group"><p class="foot__gt">Careers</p><a href="{base}careers/">All of Careers</a></div>
+      <div class="foot__group"><p class="foot__gt">Hedge Fund Data</p><a href="{base}hedge-fund-data/">All eight screens</a></div>
+      <div class="foot__group"><p class="foot__gt">Tools</p><a href="{base}tools-map/">All tools</a></div>
       <div class="foot__group"><p class="foot__gt">Crypto</p><a href="{base}crypto/">Where it trades</a><a href="{base}crypto/prices/">Prices</a><a href="{base}crypto/bitcoin/">Bitcoin</a></div>
+      <div class="foot__group"><p class="foot__gt">Careers</p><a href="{base}careers/">All of Careers</a></div>
       <div class="foot__group"><p class="foot__gt">Andra Markets</p><a href="{base}methodology/">Methodology</a><a href="{base}sources/">Data sources</a><a href="{base}legal/">Legal notice</a><a href="{base}privacy/">Privacy and cookies</a></div>
     </nav>
     <ul class="foot__social" aria-label="Andra Markets on social media">
