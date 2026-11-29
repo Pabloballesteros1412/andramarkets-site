@@ -53,6 +53,7 @@ def pages(site):
       </div>
       <p class="tv__by"><a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank">Track all markets on TradingView</a></p>
     </section>
+    <section class="lm-sec cx cx-root" data-cx-inline aria-label="Connections: what the rest of Andra Markets shows about the symbol in the chart" hidden></section>
     <section class="lm-sec reveal" aria-labelledby="lm-about">
       <div class="lm-sec__head"><h2 id="lm-about">In the chart</h2><p data-tv-no-share>Choose a share above to see its figures, its profile and its news here.</p></div>
       {slot("info", "The symbol in the chart", ' data-tv-follow')}
@@ -120,5 +121,6 @@ def pages(site):
         title="Live Markets: Andra Markets",
         desc="Live quotes and charts for indices, shares, currencies, commodities, bonds and crypto, with movers, "
              "heatmaps, a screener and each company's figures. Market data by TradingView.",
-        body=body, home="../", base="../", path="live-markets/", scripts=(CONFIG, "markets.js"),
-        head=f'\n<link rel="stylesheet" href="../assets/markets.css?v={site.ver("markets.css")}">')}
+        body=body, home="../", base="../", path="live-markets/", scripts=(CONFIG, "markets.js", "connections.js"),
+        head=f'\n<link rel="stylesheet" href="../assets/markets.css?v={site.ver("markets.css")}">'
+             f'<link rel="stylesheet" href="../assets/connections.css?v={site.ver("connections.css")}">')}

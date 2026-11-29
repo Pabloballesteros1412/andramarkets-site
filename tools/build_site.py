@@ -64,6 +64,7 @@ CRYPTO_PUBLIC = os.environ.get("CRYPTO_HIDE") != "1"
 import page_interview_simulator  # noqa: E402
 import page_firms  # noqa: E402
 import page_application_tracker  # noqa: E402
+import page_hedgefund  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT
@@ -1164,7 +1165,11 @@ LAB_N, SIM_N = 11, 9
 TOOLS_N = NUM_WORD[LAB_N + SIM_N]
 HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N} tools that run in your browser.",
              "research": "What happened and why, after every close.", "careers": "For students breaking into markets.",
-             "crypto": "Where the coins trade, what they are worth and how their networks run."}
+             "crypto": "Where the coins trade, what they are worth and how their networks run.",
+             "hedge-fund-data": "What ships, jets, satellites, filings, bets and readers show."}
+# The figure behind each group on the homepage, numbered in the order of the page (assets/home.js: 0 is the horse,
+# 7 the close); a group not named here has none.
+HOME_SHAPE = {"markets": 1, "research": 2, "hedge-fund-data": 3, "tools": 4, "crypto": 5, "careers": 6}
 HOME_ARROW = ('<svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" '
               'stroke="currentColor" stroke-width="1"/></svg>')
 
@@ -1177,13 +1182,14 @@ def page(notes, cal):
            if (n.get("closes") or {}).get("spx", {}).get("last")]
     data = {"spx": spx or [0, 0],
             "horse": f'assets/horse-particles.webp?v={ver("horse-particles.webp")}',
-            "sign": f'assets/crypto-sign.webp?v={ver("crypto-sign.webp")}' if CRYPTO_PUBLIC else ""}
+            "sign": f'assets/crypto-sign.webp?v={ver("crypto-sign.webp")}' if CRYPTO_PUBLIC else "",
+            "saturn": f'assets/saturn.jpg?v={ver("saturn.jpg")}', "ring": f'assets/saturn-ring.png?v={ver("saturn-ring.png")}'}
     groups = "".join(
-        f'<section class="sec sec--l" id="{key}" data-shape="{i + 1 if i < 5 else 0}"><div class="sec__in"><h2>{name}</h2>'
+        f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>{name}</h2>'
         f'<p class="copy">{HOME_COPY[key]}</p><ul class="links">'
         + "".join(f'<li><a href="{href}">{label}</a></li>' for label, href, _ in
                   (((GROUP_MAPS[key][1], GROUP_MAPS[key][0], ""),) if key in GROUP_MAPS else links)) + "</ul></div></section>\n"
-        for i, (key, name, _, links) in enumerate(NAV_GROUPS))
+        for key, name, _, links in NAV_GROUPS)
     menu = "".join(f'<a href="#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     words = " ".join(f'<span class="w">{w}</span>' for w in
                      "What moved, and why. Every trading day, after the New York close.".split())
@@ -1202,7 +1208,7 @@ def page(notes, cal):
 <div class="tv tv--tape" data-tv="tape" data-tv-defer><div class="tv__frame" role="group" aria-label="Live quotes, from TradingView"></div></div>
 <a class="home-tape__hit" href="live-markets/" tabindex="-1" aria-hidden="true"></a></div></section>
 <section class="sec statement" id="record" data-shape="0"><p class="state">{words}</p></section>
-{groups}<section class="sec sec--end" id="contact" data-shape="6"><div class="sec__in"><h2>On the record, every trading day.</h2>
+{groups}<section class="sec sec--end" id="contact" data-shape="7"><div class="sec__in"><h2>On the record, every trading day.</h2>
 <a class="go" href="contact/">Contact us{HOME_ARROW}</a></div>
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="legal/">For information only. Not investment advice.</a> &middot; <a href="privacy/">Privacy and cookies</a></span></footer></section>
 </main>
@@ -1385,6 +1391,7 @@ CO_FOLLOWED = {"us": "the 900 companies of the S&amp;P 500 and the S&amp;P MidCa
                "europe": "the 600 companies of the STOXX Europe 600",
                "asia": "the 600 largest companies in the six Asian markets"}
 
+# In the order of the menu (owner, 28 Nov 2026): Markets, Research, Hedge Fund Data, Tools, Crypto, Careers.
 NAV_GROUPS = (
     ("markets", "Markets", "Prices, rates and what is coming, with each figure's source and date.", (
         ("Live Markets", "live-markets/", "Live quotes, charts and heatmaps, by TradingView."),
@@ -1394,13 +1401,6 @@ NAV_GROUPS = (
         ("World", "world/", "Fifty markets compared on the same scale."),
         ("FX", "fx/", "The dollar and thirty-nine currencies against it."),
         ("Companies", "companies/", f"Earnings and figures for {CO_TOTAL} companies."))),
-    ("tools", "Tools", f"{TOOLS_N} tools and simulators that run in your browser.", (
-        ("Options", "lab/options/", "The payoff at expiry and Black-Scholes with its Greeks."),
-        ("Bonds", "lab/bonds/", "Price, duration and convexity; yield to maturity."),
-        ("Risk &amp; portfolio", "lab/risk-and-portfolio/", "Correlation, the efficient frontier, position size and VaR."),
-        ("Valuation &amp; growth", "lab/valuation-and-growth/", "Discounted cash flow, compound growth, real return."),
-        ("Market replays", "simulators/market-replays/", "The Trading Simulator and the Panic Test, on real history."),
-        ("Strategy games", "simulators/strategy-games/", "Guess the Fed and the Portfolio Builder."))),
     ("research", "Research", "What happened and why, on the record.", (
         ("Daily note", "reports/", "One note every US trading day, after the close."),
         ("Research Library", "research/", "Weekly reviews and longer research, as PDFs."),
@@ -1408,13 +1408,23 @@ NAV_GROUPS = (
         ("Central banks", "central-banks/", "The Fed, ECB, BoE and BoJ: rates, last moves, next meetings."),
         ("Recession watch", "recession-watch/", "The curve, the Sahm rule, claims, credit and conditions."),
         ("Market history", "market-history/", "The S&amp;P 500 since 1928, episode by episode."))),
-    ("careers", "Careers", "For students breaking into markets.", (
-        ("Interview prep", "interview-prep/", "This week's markets and the questions interviewers ask."),
-        ("Interview simulator", "interview-simulator/", "A timed mock interview, answered aloud, scored by topic."),
-        ("Break into Wall Street", "break-into-wall-street/", "Roles, CV, networking, technicals, visas."),
-        ("Recruiting calendar", "recruiting-calendar/", "When US firms open and close applications."),
-        ("Firms", "firms/", "The banks, boutiques and funds that hire, and for what."),
-        ("Application tracker", "application-tracker/", "Your applications, deadlines and contacts, kept in your browser."))),
+    # A sixth group (owner, 28 Nov 2026), third in the menu: alternative data, each kind on its own full screen.
+    ("hedge-fund-data", "Hedge Fund Data", "What ships, jets, satellites, filings, bets and readers show.", (
+        ("Ships", "hedge-fund-data/ships/", "Vessels at sea, and the transits of the world's chokepoints."),
+        ("From orbit", "hedge-fund-data/orbit/", "Fires, gas flares and night lights, seen by satellite."),
+        ("Jets", "hedge-fund-data/jets/", "Business jets in the air, and the airfields they use."),
+        ("Attention", "hedge-fund-data/attention/", "What people are reading on Wikipedia, against its normal."),
+        ("Predictions", "hedge-fund-data/predictions/", "What Polymarket and Kalshi price, and how it moved."),
+        ("Positioning", "hedge-fund-data/positioning/", "Speculators in futures, and short selling by share."),
+        ("Insiders", "hedge-fund-data/insiders/", "Insiders' open-market trades and federal contracts."),
+        ("Power", "hedge-fund-data/power/", "Electricity demand by grid, and air passengers by day."))),
+    ("tools", "Tools", f"{TOOLS_N} tools and simulators that run in your browser.", (
+        ("Options", "lab/options/", "The payoff at expiry and Black-Scholes with its Greeks."),
+        ("Bonds", "lab/bonds/", "Price, duration and convexity; yield to maturity."),
+        ("Risk &amp; portfolio", "lab/risk-and-portfolio/", "Correlation, the efficient frontier, position size and VaR."),
+        ("Valuation &amp; growth", "lab/valuation-and-growth/", "Discounted cash flow, compound growth, real return."),
+        ("Market replays", "simulators/market-replays/", "The Trading Simulator and the Panic Test, on real history."),
+        ("Strategy games", "simulators/strategy-games/", "Guess the Fed and the Portfolio Builder."))),
     # A fifth group (owner, 27 Nov 2026). One section so far: where the day's trading is registered, and the hundred largest coins.
     ("crypto", "Crypto", "Where the coins trade, and what they are worth.", (
         ("Where it trades", "crypto/exchanges/", "The real Earth with the day's trading by country."),
@@ -1423,6 +1433,13 @@ NAV_GROUPS = (
         ("Derivatives", "crypto/derivatives/", "The swing the market expects, funding, futures and options."),
         ("Network", "crypto/network/", "Lightning on the Earth, the hashrate, miners and fees."),
         ("Stablecoins &amp; DeFi", "crypto/stablecoins/", "The dollars on blockchains and the money at work there."),)),
+    ("careers", "Careers", "For students breaking into markets.", (
+        ("Interview prep", "interview-prep/", "This week's markets and the questions interviewers ask."),
+        ("Interview simulator", "interview-simulator/", "A timed mock interview, answered aloud, scored by topic."),
+        ("Break into Wall Street", "break-into-wall-street/", "Roles, CV, networking, technicals, visas."),
+        ("Recruiting calendar", "recruiting-calendar/", "When US firms open and close applications."),
+        ("Firms", "firms/", "The banks, boutiques and funds that hire, and for what."),
+        ("Application tracker", "application-tracker/", "Your applications, deadlines and contacts, kept in your browser."))),
 )
 if not CRYPTO_PUBLIC:
     NAV_GROUPS = tuple(g for g in NAV_GROUPS if g[0] != "crypto")
@@ -1469,7 +1486,8 @@ GROUP_MAPS = {"markets": ("markets/", "All markets, on one map"),
               "tools": ("tools-map/", "All tools, on one map"),
               "research": ("research-map/", "All research, on one map"),
               "careers": ("careers/", "Everything for a career in markets, on one map"),
-              "crypto": ("crypto/", "All of Crypto, around the Earth")}
+              "crypto": ("crypto/", "All of Crypto, around the Earth"),
+              "hedge-fund-data": ("hedge-fund-data/", "Eight kinds of alternative data, on one map of the world")}
 
 
 def nav_chart(href):
@@ -1552,10 +1570,11 @@ def site_footer(home, base):
     </div>
     <nav class="foot__nav foot__nav--groups" aria-label="Footer">
       <div class="foot__group"><p class="foot__gt">Markets</p><a href="{base}markets/">All markets</a></div>
-      <div class="foot__group"><p class="foot__gt">Tools</p><a href="{base}tools-map/">All tools</a></div>
       <div class="foot__group"><p class="foot__gt">Research</p><a href="{base}research-map/">All research</a></div>
-      <div class="foot__group"><p class="foot__gt">Careers</p><a href="{base}careers/">All of Careers</a></div>
+      <div class="foot__group"><p class="foot__gt">Hedge Fund Data</p><a href="{base}hedge-fund-data/">All eight screens</a></div>
+      <div class="foot__group"><p class="foot__gt">Tools</p><a href="{base}tools-map/">All tools</a></div>
       {CRYPTO_FOOT.format(base=base) if CRYPTO_PUBLIC else ""}
+      <div class="foot__group"><p class="foot__gt">Careers</p><a href="{base}careers/">All of Careers</a></div>
       <div class="foot__group"><p class="foot__gt">Andra Markets</p><a href="{base}methodology/">Methodology</a><a href="{base}sources/">Data sources</a><a href="{base}legal/">Legal notice</a><a href="{base}privacy/">Privacy and cookies</a></div>
     </nav>
     <ul class="foot__social" aria-label="Andra Markets on social media">
@@ -3602,6 +3621,12 @@ DATA_SOURCES = [
      "broker's indicative price.",
      "Live Markets, the tape on the home page",
      "Live, in your browser"),
+    ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
+     "The map of Saturn's cloud tops and the brightness of its rings, wrapped on the planet on the home page: a picture, not data. Made by Solar "
+     "System Scope from NASA imagery, with gaps filled in by its authors, and used under the Creative Commons "
+     "Attribution 4.0 licence; Andra Markets lights and turns it, and keeps of the rings only their brightness from the planet outwards.",
+     "The home page, the figure of Hedge Fund Data",
+     "A fixed picture"),
     ("Yahoo Finance", "https://finance.yahoo.com/",
      "Closing prices of equity indices, sector ETFs, volatility indices, currencies, commodity futures, credit ETFs, "
      "digital assets and the watchlist stocks; CBOT fed funds futures and the Cboe Treasury yield indices; earnings "
@@ -6950,7 +6975,7 @@ def write_discovery(notes, library):
 # Section pages built in their own modules (tools/page_*.py), each returning
 # {output path: page HTML}: the Research and Careers sections added on 1 Nov 2026.
 PAGE_MODULES = (page_live_markets, page_chart_of_the_day, page_central_banks, page_recession_watch, page_market_history,
-                page_interview_simulator, page_firms, page_application_tracker, page_crypto)
+                page_interview_simulator, page_firms, page_application_tracker, page_crypto, page_hedgefund)
 
 
 def main():
@@ -7107,7 +7132,8 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "contact", "tools-map", "research-map", "markets", "live-markets")
+             "interview-simulator", "firms", "application-tracker", "contact", "tools-map", "research-map", "markets", "live-markets",
+             "hedge-fund-data")
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.
 DATA_SCRIPTS = ("application/json", "application/ld+json")
@@ -7164,16 +7190,25 @@ def csp_policy(page_html):
     counted = f'src="{BEACON_SRC}"' in page_html
     # TradingView's widgets, only on a page that mounts them (Live Markets and the homepage's tape).
     live = TV_MARK in page_html
+    # Connections' panel on the screens of Hedge Fund Data frames TradingView's chart of its subject; it loads
+    # no script of TradingView's, so only frame-src opens.
+    framed = live or "assets/connections.js" in page_html
+    # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
+    # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
+    maps = sorted(set(re.findall(r"https://[a-z0-9.-]+", html.unescape(m.group(1))))
+                  | {"https://gibs.earthdata.nasa.gov"}) if (m := re.search(r'<meta name="hf-tiles" content="([^"]*)">', page_html)) else []
     return "; ".join([
         "default-src 'self'",
         # Third-party scripts by exact path, not their whole host.
         " ".join(["script-src 'self'"] + ([BEACON_SRC] if counted else [])
                  + ([TV_SCRIPTS] if live else []) + inline_hashes(page_html)),
         "style-src 'self' 'unsafe-inline'",
-        "img-src 'self' data: blob:",
+        "img-src 'self' data: blob:" + "".join(f" {h}" for h in maps),
         "font-src 'self'",
-        "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else ""),
-        *([f"frame-src {TV_FRAMES}"] if live else []),
+        "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "")
+        + "".join(f" {h}" for h in maps),
+        *(["worker-src blob:", "child-src blob:"] if maps else []),
+        *([f"frame-src {TV_FRAMES}"] if framed else []),
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self'",
