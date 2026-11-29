@@ -13,8 +13,12 @@ Run by .github/workflows/hedgefund-data.yml. Writes .cache/hf/jets.json
     history    the counts above at every sample for 14 days, and a daily
                figure (the day's average) for 400 days.
 
-Only types and counts are kept: no owner, operator or registrant, and no
-person is named (DESIGN.md: no personal names). Aircraft whose owners asked
+Only types and counts are published: no owner, operator or registrant, and no
+person is named (DESIGN.md: no personal names). So that a jet heard at one
+sample can stay on the map until the next ones (owner, 29 Nov 2026: more jets
+on the map), the cache keeps each business jet's 24-bit transponder address
+with its last position for six hours, under "seen". The address is used only
+to know it is the same aircraft; it never leaves the cache and no page gets it. Aircraft whose owners asked
 for them not to be shown (FAA LADD, PIA) are not in OpenSky's public feed.
 
     python3 tools/jets_data.py
@@ -50,6 +54,7 @@ DB_BUCKET = "https://s3.opensky-network.org/data-samples"
 DB_FALLBACK = ["https://s3.opensky-network.org/data-samples/metadata/aircraftDatabase.csv",
                "https://opensky-network.org/datasets/metadata/aircraftDatabase.csv"]
 DB_DAYS = 30  # the type table is rebuilt once a month
+SEEN_HOURS = 6  # a business jet stays on the map this long after it was last heard
 
 # ICAO type designators of business jets (Gulfstream, Bombardier, Dassault,
 # Embraer, Cessna Citation, Learjet, Hawker, Pilatus PC-24, HondaJet, Cirrus Vision).
@@ -168,7 +173,7 @@ def snapshot(tok, types):
     states = d.get("states") or []
     if not states:
         raise ValueError("OpenSky returned no aircraft")
-    airborne, by_region, jets, others, hubs = 0, {}, [], [], {h[0]: 0 for h in HUBS}
+    airborne, by_region, jets, ids, others, hubs = 0, {}, [], [], [], {h[0]: 0 for h in HUBS}
     for s in states:
         icao, lon, lat, baro, ground, vel, track, geo = s[0], s[5], s[6], s[7], s[8], s[9], s[10], s[13]
         if lat is None or lon is None:
@@ -185,11 +190,12 @@ def snapshot(tok, types):
         alt = geo if geo is not None else baro
         jets.append([round(lon, 3), round(lat, 3), t, None if alt is None else round(alt), bool(ground),
                      None if vel is None else round(vel * 1.94384), None if track is None else round(track)])
+        ids.append(icao.lower())
         for code, _, hlat, hlon in HUBS:
             if (ground or (alt is not None and alt < HUB_ALT)) and km(lat, lon, hlat, hlon) <= HUB_KM:
                 hubs[code] += 1
     return {"time": d.get("time"), "aircraft": len(states), "airborne": airborne, "by_region": by_region,
-            "bizjets": len(jets), "bizjets_airborne": sum(1 for j in jets if not j[4]), "hubs": hubs, "jets": jets, "others": others}
+            "bizjets": len(jets), "bizjets_airborne": sum(1 for j in jets if not j[4]), "hubs": hubs, "jets": jets, "others": others}, ids
 
 
 def main():
@@ -197,7 +203,7 @@ def main():
     try:
         types = type_table(load(TYPES))
         save(TYPES, types)
-        snap = snapshot(token(), types["types"])
+        snap, ids = snapshot(token(), types["types"])
     except Exception as e:  # noqa: BLE001
         log(f"Jets failed, keeping the last copy: {type(e).__name__}: {e}", "warning")
         return 0 if old else 1
@@ -214,9 +220,14 @@ def main():
     cut = (dt.date.fromisoformat(day) - dt.timedelta(days=KEEP_DAILY_DAYS)).isoformat()
     hist["daily"] = {k: v for k, v in hist["daily"].items() if k >= cut}
 
-    out = {"schema": SCHEMA, "fetched": iso(now_utc()), "source": "The OpenSky Network (opensky-network.org)",
+    # Every business jet heard in the last SEEN_HOURS, where it was last heard (see the note at the top).
+    seen = {k: v for k, v in (old.get("seen") or {}).items() if v[7] >= t - SEEN_HOURS * 3600}
+    for icao, j in zip(ids, snap["jets"]):
+        seen[icao] = j + [t]
+    out = {"schema": SCHEMA, "fetched": iso(now_utc()), "source": "The OpenSky Network (opensky-network.org)", "seen": seen,
            "hubs": [{"code": c, "name": n, "lat": la, "lon": lo} for c, n, la, lo in HUBS], "latest": snap, "history": hist}
     save(CACHE, out)
+    log(f"Jets: {len(seen)} business jets heard in {SEEN_HOURS} hours, {len(snap['others'])} other aircraft in the air")
     log(f"Jets: {snap['aircraft']} aircraft, {snap['airborne']} airborne, {snap['bizjets']} business jets "
         f"({snap['bizjets_airborne']} airborne); hubs {snap['hubs']}")
     return 0

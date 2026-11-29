@@ -138,12 +138,25 @@ jobs:
           path: .cache/hf
           key: hf-${{ github.run_id }}-${{ github.run_attempt }}
       # A copy of the figures for building the pages against, kept one day; not on the schedule.
+      # The copy leaves out the jets' transponder addresses (jets.json "seen"): they are for the cache alone.
+      - name: Prepare the copy
+        if: ${{ always() && github.event_name != 'schedule' }}
+        run: |
+          mkdir -p hf-copy && cp -r .cache/hf/. hf-copy/ 2>/dev/null || true
+          python3 - <<'EOF'
+          import json, pathlib
+          f = pathlib.Path("hf-copy/jets.json")
+          if f.exists():
+              d = json.loads(f.read_text())
+              d["seen"] = {str(i): v for i, v in enumerate((d.get("seen") or {}).values())}
+              f.write_text(json.dumps(d, separators=(",", ":")))
+          EOF
       - name: Keep a copy for the page build
         if: ${{ always() && github.event_name != 'schedule' }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: hf-data
-          path: .cache/hf
+          path: hf-copy
           include-hidden-files: true
           retention-days: 1
       - name: Summary

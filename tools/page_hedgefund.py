@@ -127,7 +127,11 @@ def jets(site):
     la, hi = d.get("latest") or {}, d.get("history") or {}
     if len(la.get("jets") or []) < 20:
         return None
-    return {"time": la["time"], "aircraft": la["aircraft"], "airborne": la["airborne"], "by_region": la["by_region"], "jets": la["jets"], "others": la.get("others") or [],
+    # Each jet with the minutes since it was last heard (0: in the latest sample). The transponder address the cache
+    # keys them by stays in the cache.
+    t = la.get("time") or 0
+    seen = [v[:7] + [max(0, round((t - v[7]) / 60))] for v in (d.get("seen") or {}).values()] or [j + [0] for j in la["jets"]]
+    return {"time": la["time"], "aircraft": la["aircraft"], "airborne": la["airborne"], "by_region": la["by_region"], "jets": seen, "others": la.get("others") or [],
             "hubs": d["hubs"], "hubnow": la["hubs"], "daily": hi.get("daily") or {}, "samples": [x[:5] for x in hi.get("samples") or []]}
 
 
