@@ -42,6 +42,8 @@ on:
         required: false
       FRED_API_KEY:
         required: false
+      ARCGIS_API_KEY:
+        required: false
 
 permissions:
   contents: read

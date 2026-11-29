@@ -80,7 +80,10 @@ LEGAL = [
      "Markets and a link to the source. You may not reproduce, republish, sell or redistribute the content, "
      "scrape it systematically or use it to train machine learning models without written permission.</p>"
      "<p>Third-party data remain the property of their providers. Company names, tickers and logos belong "
-     "to their owners and are used only to identify the companies.</p>"),
+     "to their owners and are used only to identify the companies.</p>"
+     "<p>The Inter and Schibsted Grotesk typefaces are used under the SIL Open Font License 1.1, MapLibre GL "
+     "JS under the BSD 3-Clause licence, and parts of the interface derive from BEUI by Saurabh Chauhan "
+     "under the MIT licence; the licence texts are published with the site's assets.</p>"),
 
     ("us", "Users in the United States",
      "<p>Andra Markets is not registered as an investment adviser with the SEC or any state. Its content is "
@@ -145,6 +148,8 @@ PRIVACY = [
      "practice cards and your best score in the mental maths drill on the technical training pages.</li>"
      "<li><b>andra-sim-games</b>, <b>andra-panic-games</b> and <b>andra-fed-games</b> (local storage): your "
      "last results in the simulators, so you can compare your games.</li>"
+     "<li><b>andra-quiz-</b> followed by the game (local storage): your last results in the question games, "
+     "such as Name the crash.</li>"
      "<li><b>andra-isim</b> (local storage): your progress and results in the Interview simulator, so you "
      "can resume an interview and see how you did by topic.</li>"
      "<li><b>andra-tool-map</b> (local storage): where you left the sections on the Tools map, if you "
@@ -161,8 +166,8 @@ PRIVACY = [
      "</ul>"
      "<p>Storage that is strictly necessary for a service you request is exempt from consent under Article "
      "22.2 of the LSSI, so the site shows no cookie banner. You can clear it in your browser settings at "
-     "any time; the site keeps working, and only your theme, progress, results and tracker entries are "
-     "reset.</p>"),
+     "any time; the site keeps working, and only your progress, results, saved layouts, paper fund and "
+     "tracker entries are reset.</p>"),
 
     ("hosting", "Hosting and service providers",
      "<ul class=\"ruled\">"
@@ -172,9 +177,10 @@ PRIVACY = [
      "<li><b>Gmail</b> (Google) hosts the Andra Markets mailbox: if you write to us, your message and "
      "address are stored there, under Google's privacy policy.</li>"
      "<li><b>Cloudflare Workers</b> (Cloudflare, Inc., United States) runs the Andra Markets data service "
-     "behind the company pages. When you look up a company, the ticker is passed to Finnhub and Financial "
-     "Modeling Prep to fetch its figures; no personal data is sent to them. Cloudflare processes your IP "
-     "address to deliver the response and protect the service.</li>"
+     "behind the company pages. When you look up a company, the ticker or the words you type in the search "
+     "box are passed to Finnhub and Financial Modeling Prep to fetch its figures; no personal data is sent "
+     "to them. Cloudflare processes your IP address to deliver the response and to limit excessive "
+     "requests; Andra Markets keeps no log of it.</li>"
      "<li><b>TradingView</b> (TradingView, Inc., United States) supplies the live quotes, charts, "
      "heatmaps, company figures, screener, quotes table, world economy map and headlines on the <a href=\"../live-markets/\">Live Markets</a> page and the tape of quotes on the "
      "home page. They are TradingView's own widgets, loaded from TradingView into frames on those two "
@@ -241,7 +247,7 @@ PRIVACY_ANALYTICS = {
         "totals, such as how many times a page was viewed, which site visitors came from and from which "
         "countries, never who you are.</p>"),
     "hosting": (
-        "deliver the response and protect the service.</li>",
+        "requests; Andra Markets keeps no log of it.</li>",
         "<li><b>Cloudflare Web Analytics</b> (Cloudflare, Inc., United States) counts the site's visits. When "
         "a page opens, a small script from Cloudflare sends it the page's address, the address of the page "
         "you came from, your browser and device type and how long the page took to load. Cloudflare uses "

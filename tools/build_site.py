@@ -7146,6 +7146,7 @@ TV_MARK = "assets/markets.js"
 TV_SCRIPTS = "https://s3.tradingview.com/external-embedding/ https://widgets.tradingview-widget.com"
 TV_FRAMES = "https://www.tradingview-widget.com https://s.tradingview.com https://widgets.tradingview-widget.com"
 CSP_META = re.compile(r'<meta http-equiv="Content-Security-Policy" content="[^"]*">\n?')
+REFERRER_META = re.compile(r'<meta name="referrer" content="[^"]*">\n?')
 
 
 def known_inline(body):
@@ -7217,9 +7218,10 @@ def csp_policy(page_html):
 
 def with_csp(page_html):
     """The page with its policy as the first tag after <meta charset>, so it covers every script."""
-    page_html = CSP_META.sub("", page_html)
+    page_html = REFERRER_META.sub("", CSP_META.sub("", page_html))
     policy = csp_policy(page_html)  # quotes are single, base64 has no markup: safe in the attribute as is
-    tag = f'<meta http-equiv="Content-Security-Policy" content="{policy}">\n'
+    tag = (f'<meta http-equiv="Content-Security-Policy" content="{policy}">\n'
+           '<meta name="referrer" content="strict-origin-when-cross-origin">\n')
     anchor = re.search(r"<meta charset=[^>]*>\n?", page_html, re.I) or re.search(r"<head[^>]*>\n?", page_html, re.I)
     if not anchor:
         return page_html
