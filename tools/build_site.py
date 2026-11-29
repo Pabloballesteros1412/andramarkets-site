@@ -57,6 +57,10 @@ import page_live_markets  # noqa: E402
 import page_recession_watch  # noqa: E402
 import page_market_history  # noqa: E402
 import page_crypto  # noqa: E402
+
+# Crypto is on the site (owner, 28 Nov 2026, with the group's seven sections and its front built). CRYPTO_HIDE=1
+# builds without it: no Crypto pages, and the menu, homepage, footer and search leave the group out.
+CRYPTO_PUBLIC = os.environ.get("CRYPTO_HIDE") != "1"
 import page_interview_simulator  # noqa: E402
 import page_firms  # noqa: E402
 import page_application_tracker  # noqa: E402
@@ -1161,11 +1165,11 @@ LAB_N, SIM_N = 11, 9
 TOOLS_N = NUM_WORD[LAB_N + SIM_N]
 HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N} tools that run in your browser.",
              "research": "What happened and why, after every close.", "careers": "For students breaking into markets.",
-             "crypto": "Where the coins trade, and what they are worth.",
+             "crypto": "Where the coins trade, what they are worth and how their networks run.",
              "hedge-fund-data": "What ships, jets, satellites, filings, bets and readers show."}
 # The figure behind each group on the homepage, numbered in the order of the page (assets/home.js: 0 is the horse,
-# 6 the close); a group not named here has none.
-HOME_SHAPE = {"markets": 1, "research": 2, "hedge-fund-data": 3, "tools": 4, "careers": 5}
+# 7 the close); a group not named here has none.
+HOME_SHAPE = {"markets": 1, "research": 2, "hedge-fund-data": 3, "tools": 4, "crypto": 5, "careers": 6}
 HOME_ARROW = ('<svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" '
               'stroke="currentColor" stroke-width="1"/></svg>')
 
@@ -1178,6 +1182,7 @@ def page(notes, cal):
            if (n.get("closes") or {}).get("spx", {}).get("last")]
     data = {"spx": spx or [0, 0],
             "horse": f'assets/horse-particles.webp?v={ver("horse-particles.webp")}',
+            "sign": f'assets/crypto-sign.webp?v={ver("crypto-sign.webp")}' if CRYPTO_PUBLIC else "",
             "saturn": f'assets/saturn.jpg?v={ver("saturn.jpg")}', "ring": f'assets/saturn-ring.png?v={ver("saturn-ring.png")}'}
     groups = "".join(
         f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>{name}</h2>'
@@ -1203,7 +1208,7 @@ def page(notes, cal):
 <div class="tv tv--tape" data-tv="tape" data-tv-defer><div class="tv__frame" role="group" aria-label="Live quotes, from TradingView"></div></div>
 <a class="home-tape__hit" href="live-markets/" tabindex="-1" aria-hidden="true"></a></div></section>
 <section class="sec statement" id="record" data-shape="0"><p class="state">{words}</p></section>
-{groups}<section class="sec sec--end" id="contact" data-shape="6"><div class="sec__in"><h2>On the record, every trading day.</h2>
+{groups}<section class="sec sec--end" id="contact" data-shape="7"><div class="sec__in"><h2>On the record, every trading day.</h2>
 <a class="go" href="contact/">Contact us{HOME_ARROW}</a></div>
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="legal/">For information only. Not investment advice.</a> &middot; <a href="privacy/">Privacy and cookies</a></span></footer></section>
 </main>
@@ -1221,7 +1226,9 @@ def page(notes, cal):
         # and the header start hidden; the full sequence once per visit, a short one after that.
         # If the scene never starts they are shown after four seconds.
         head=(f'\n<link rel="preload" href="assets/horse-particles.webp?v={ver("horse-particles.webp")}" as="image" type="image/webp">'
-              f'\n<script>{HOME_BOOT}</script>'),
+              f'\n<script>{HOME_BOOT}</script>'
+              # without JavaScript nothing lights the statement's words as it scrolls by: shown lit
+              '\n<noscript><style>.statement .w{color:var(--ink)}</style></noscript>'),
     )
 
 
@@ -1251,7 +1258,7 @@ def dashboards_index():
                 else f'<p class="dash-tile__sub">{desc}</p>')
         return (f'<li class="dash-tile reveal" data-cat="{cat}" style="--i:{i % 3}">'
                 f'<a href="{DASH_PAGES[key][0]}/" class="dash-tile__link">'
-                f'<div class="dash-tile__top"><h3>{name}</h3><span class="dash-tile__go">{icon("arrow-up-right")}</span></div>'
+                f'<div class="dash-tile__top"><h3 aria-level="2">{name}</h3><span class="dash-tile__go">{icon("arrow-up-right")}</span></div>'
                 f'<div class="dash-tile__read">{lead}</div>{figure}'
                 f'<p class="dash-tile__src">{src}</p></a></li>')
 
@@ -1420,9 +1427,12 @@ NAV_GROUPS = (
         ("Strategy games", "simulators/strategy-games/", "Guess the Fed and the Portfolio Builder."))),
     # A fifth group (owner, 27 Nov 2026). One section so far: where the day's trading is registered, and the hundred largest coins.
     ("crypto", "Crypto", "Where the coins trade, and what they are worth.", (
-        ("Where it trades", "crypto/", "The real Earth with the day's trading by country."),
+        ("Where it trades", "crypto/exchanges/", "The real Earth with the day's trading by country."),
         ("Prices", "crypto/prices/", "The hundred largest coins: their shares, their moves and their last seven days."),
-        ("Bitcoin", "crypto/bitcoin/", "The price since 2010, its four halvings and every great fall."),)),
+        ("Bitcoin", "crypto/bitcoin/", "The price since 2010, its halvings and falls, and how it has done beside the markets."),
+        ("Derivatives", "crypto/derivatives/", "The swing the market expects, funding, futures and options."),
+        ("Network", "crypto/network/", "Lightning on the Earth, the hashrate, miners and fees."),
+        ("Stablecoins &amp; DeFi", "crypto/stablecoins/", "The dollars on blockchains and the money at work there."),)),
     ("careers", "Careers", "For students breaking into markets.", (
         ("Interview prep", "interview-prep/", "This week's markets and the questions interviewers ask."),
         ("Interview simulator", "interview-simulator/", "A timed mock interview, answered aloud, scored by topic."),
@@ -1431,6 +1441,8 @@ NAV_GROUPS = (
         ("Firms", "firms/", "The banks, boutiques and funds that hire, and for what."),
         ("Application tracker", "application-tracker/", "Your applications, deadlines and contacts, kept in your browser."))),
 )
+if not CRYPTO_PUBLIC:
+    NAV_GROUPS = tuple(g for g in NAV_GROUPS if g[0] != "crypto")
 
 
 # A small chart drawn beside each section in the open menu (owner-approved, 1 Nov 2026): a
@@ -1467,11 +1479,14 @@ NAV_CHARTS = {
 
 
 # The menu's groups that are one map each: group key -> (the map's address, its link on the homepage).
+CRYPTO_FOOT = ('<div class="foot__group"><p class="foot__gt">Crypto</p><a href="{base}crypto/exchanges/">Where it trades</a>'
+               '<a href="{base}crypto/prices/">Prices</a><a href="{base}crypto/bitcoin/">Bitcoin</a><a href="{base}crypto/derivatives/">Derivatives</a><a href="{base}crypto/network/">Network</a><a href="{base}crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>')
+
 GROUP_MAPS = {"markets": ("markets/", "All markets, on one map"),
               "tools": ("tools-map/", "All tools, on one map"),
               "research": ("research-map/", "All research, on one map"),
               "careers": ("careers/", "Everything for a career in markets, on one map"),
-              "crypto": ("crypto/", "Where the day's trading is registered, on the real Earth"),
+              "crypto": ("crypto/", "All of Crypto, around the Earth"),
               "hedge-fund-data": ("hedge-fund-data/", "Eight kinds of alternative data, on one map of the world")}
 
 
@@ -1558,7 +1573,7 @@ def site_footer(home, base):
       <div class="foot__group"><p class="foot__gt">Research</p><a href="{base}research-map/">All research</a></div>
       <div class="foot__group"><p class="foot__gt">Hedge Fund Data</p><a href="{base}hedge-fund-data/">All eight screens</a></div>
       <div class="foot__group"><p class="foot__gt">Tools</p><a href="{base}tools-map/">All tools</a></div>
-      <div class="foot__group"><p class="foot__gt">Crypto</p><a href="{base}crypto/">Where it trades</a><a href="{base}crypto/prices/">Prices</a><a href="{base}crypto/bitcoin/">Bitcoin</a></div>
+      {CRYPTO_FOOT.format(base=base) if CRYPTO_PUBLIC else ""}
       <div class="foot__group"><p class="foot__gt">Careers</p><a href="{base}careers/">All of Careers</a></div>
       <div class="foot__group"><p class="foot__gt">Andra Markets</p><a href="{base}methodology/">Methodology</a><a href="{base}sources/">Data sources</a><a href="{base}legal/">Legal notice</a><a href="{base}privacy/">Privacy and cookies</a></div>
     </nav>
@@ -3667,6 +3682,12 @@ DATA_SOURCES = [
      "daily returns before 1988 (from 1988 the S&amp;P 500 Total Return index from Yahoo Finance), and 10-year "
      "Treasury returns before 1953.",
      "Simulators", "At most once a day, at deploy"),
+    # The Crypto globe's pictures are CC BY 4.0, which asks for credit: given here since the Crypto
+    # front no longer carries a source line (owner, 28 Nov 2026); Where it trades still credits them.
+    ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
+     "The Earth's surface, clouds and city lights on the Crypto globe, from NASA imagery, under "
+     '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
+     "Crypto", "Fixed pictures"),
     ("Andra Markets", "../methodology/",
      "The risk score, watchlist breadth and dispersion, and the FOMC meeting probabilities, calculated from the figures above.",
      "Close notes, dashboards", "With each close note"),
@@ -6476,7 +6497,7 @@ def careers_page():
                    if r.get("sub") else "")
             bl = "".join(f"<li>{esc(b)}</li>" for b in r.get("bullets", []))
             rows += f'<div class="cv__row"><b>{esc(r["left"])}</b>{right}</div>{sub}<ul>{bl}</ul>'
-        cv_rows += f'<div class="cv__sec"><h4>{esc(sec["title"])}</h4>{rows}</div>'
+        cv_rows += f'<div class="cv__sec"><h4 aria-level="3">{esc(sec["title"])}</h4>{rows}</div>'
     cv_rules = "".join(f"<li>{esc(x)}</li>" for x in cv["rules"])
     n = c["networking"]
     steps = "".join(f"<li>{esc(x)}</li>" for x in n["steps"])
@@ -6828,8 +6849,12 @@ SEARCH_PAGES = [
     ("Higher or lower", "simulators/higher-or-lower/", "Simulators"),
     ("Lump sum or drip", "simulators/lump-sum-or-drip/", "Simulators"),
     ("Crypto", "crypto/", "Page"),
+    ("Where crypto trades", "crypto/exchanges/", "Page"),
     ("Crypto prices", "crypto/prices/", "Page"),
     ("Bitcoin", "crypto/bitcoin/", "Page"),
+    ("Crypto derivatives", "crypto/derivatives/", "Page"),
+    ("Bitcoin network", "crypto/network/", "Page"),
+    ("Stablecoins and DeFi", "crypto/stablecoins/", "Page"),
     ("Companies", "companies/", "Page"),
     ("Economic calendar", "calendar/", "Page"),
     ("World markets", "world/", "Page"),
@@ -6869,8 +6894,11 @@ def search_index(notes, companies=None, library=()):
                       "u": f"break-into-wall-street/technicals/{t['slug']}/",
                       "k": t["short"] + " interview questions " + " ".join(e["title"] for e in t["essentials"])})
     for title, url, meta in SEARCH_PAGES:
+        if url.startswith("crypto/") and not CRYPTO_PUBLIC:
+            continue
         items.append({"g": "Pages", "t": title, "m": meta, "u": url, "k": SEARCH_PAGE_TERMS.get(url, "")})
-    items += [x for x in page_crypto.search_items(sys.modules[__name__]) if x["u"] != "crypto/bitcoin/"]
+    if CRYPTO_PUBLIC:
+        items += [x for x in page_crypto.search_items(sys.modules[__name__]) if x["u"] != "crypto/bitcoin/"]
     for e in page_market_history.episodes():
         items.append({"g": "Pages", "t": e["title"], "m": f"Market history, {e['years']}",
                       "u": f"market-history/{e['slug']}/", "k": e["text"]})
@@ -7075,6 +7103,8 @@ def main():
                 shutil.copyfile(logo, folder / f"logo{logo.suffix}")
         print(f"wrote {len(companies['order'])} company pages")
     for mod in PAGE_MODULES:
+        if mod is page_crypto and not CRYPTO_PUBLIC:
+            continue
         for path, html_out in mod.pages(sys.modules[__name__]).items():
             (OUT / path).mkdir(parents=True, exist_ok=True)
             (OUT / path / "index.html").write_text(html_out)

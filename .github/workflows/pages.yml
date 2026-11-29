@@ -373,7 +373,7 @@ jobs:
           cp -r fed-rates careers break-into-wall-street _site/
           cp -r recruiting-calendar interview-simulator firms application-tracker _site/
           cp -r chart-of-the-day central-banks recession-watch market-history _site/
-          cp -r crypto _site/
+          if [ -d crypto ]; then cp -r crypto _site/; fi   # not built when CRYPTO_HIDE=1
           cp -r hedge-fund-data _site/
           cp -r profile _site/
           # Search engines and feed readers: written only when SITE_URL is set.
