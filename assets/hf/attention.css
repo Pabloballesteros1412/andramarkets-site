@@ -125,3 +125,4 @@ tbody tr.on td:first-child{box-shadow:inset 2px 0 0 var(--up)!important}
 .side{display:flex;flex-direction:column;gap:0}
 @media (max-width:1000px){.body{grid-template-columns:minmax(0,1fr)}.main{height:78vh}.side{height:560px}html,body{overflow:auto}.app{height:auto;grid-template-rows:auto 28px auto auto}}
 @media (max-width:860px){.side{grid-template-rows:none!important}.ctl span{display:none}}
+.legal a{color:inherit;text-decoration:underline;text-underline-offset:2px}

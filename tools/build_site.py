@@ -3688,6 +3688,83 @@ DATA_SOURCES = [
      "The Earth's surface, clouds and city lights on the Crypto globe, from NASA imagery, under "
      '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
      "Crypto", "Fixed pictures"),
+    # Crypto (tools/crypto_data.py) and Hedge Fund Data (tools/*_data.py, hedgefund-data.yml): each
+    # screen credits its source where it is read; listed here as well so this page is complete.
+    ("CoinGecko", "https://www.coingecko.com/",
+     "Data provided by CoinGecko: prices, market values and their changes for the largest coins, the whole "
+     "market's value and Bitcoin's share of it, the exchanges each coin trades on and their 24-hour volumes, "
+     "and the last year of daily closes for coins Coin Metrics does not cover.",
+     "Crypto", "At every deploy"),
+    ("Coin Metrics", "https://coinmetrics.io/community-network-data/",
+     "Bitcoin's daily closing price since July 2010, and other coins' daily closes, active addresses, "
+     "transactions and supply, from Coin Metrics Community Data under "
+     '<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.',
+     "Crypto, Bitcoin", "At every deploy"),
+    ("mempool.space", "https://mempool.space/",
+     "Bitcoin's network: block height, hashrate, difficulty, mining pools, fees, the transaction queue and "
+     "the Lightning network.",
+     "Crypto: Bitcoin, Network", "At every deploy"),
+    ("Deribit", "https://www.deribit.com/",
+     "Bitcoin derivatives: the DVOL volatility index, the perpetual's funding rate, futures and options.",
+     "Crypto: Derivatives", "At every deploy"),
+    ("DefiLlama", "https://defillama.com/",
+     "Stablecoin supply and decentralised finance figures.",
+     "Crypto: Stablecoins &amp; DeFi", "At every deploy"),
+    ("Polymarket", "https://polymarket.com/",
+     "Public market data: the most traded open markets on economic and political questions, the probability "
+     "each outcome is priced at, its daily change and volume. Shown as data only, not as an invitation to trade.",
+     "Hedge Fund Data: Prediction markets", "Every 30 minutes"),
+    ("Kalshi", "https://kalshi.com/",
+     "Public market data: the most traded open markets on economic and political questions, the probability "
+     "each outcome is priced at, its daily change and volume. Shown as data only, not as an invitation to trade.",
+     "Hedge Fund Data: Prediction markets", "Every 30 minutes"),
+    ("The OpenSky Network", "https://opensky-network.org/",
+     "Aircraft heard by OpenSky's receivers: how many are airborne, and business jets by type at the airfields "
+     "where business aviation gathers. Only types and counts are shown; no owner or operator.",
+     "Hedge Fund Data: Jets", "Every 30 minutes"),
+    ("aisstream.io", "https://aisstream.io/",
+     "Vessel positions from the global AIS stream, each where it was last heard.",
+     "Hedge Fund Data: Ships", "Every 30 minutes"),
+    ("IMF PortWatch", "https://portwatch.imf.org/",
+     "Daily transit calls through the world's shipping chokepoints, by vessel type.",
+     "Hedge Fund Data: Ships", "Every 30 minutes"),
+    ("NASA FIRMS", "https://firms.modaps.eosdis.nasa.gov/",
+     "Heat anomalies detected by the VIIRS instruments on NASA and NOAA satellites in the last 24 hours: "
+     "fires, gas flares and industrial heat.",
+     "Hedge Fund Data: From orbit", "Every three hours"),
+    ("NASA Black Marble", "https://blackmarble.gsfc.nasa.gov/",
+     "Monthly night-time lights (VNP46A3, snow-free composite) over factory belts, capitals and oil fields.",
+     "Hedge Fund Data: From orbit", "Once a day"),
+    ("NASA GIBS", "https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api",
+     "The Blue Marble picture of the Earth under the maps when Esri imagery is not available.",
+     "Hedge Fund Data: Ships, Jets, From orbit", "Fixed pictures"),
+    ("Esri", "https://www.esri.com/",
+     "Satellite imagery and place names under the maps: imagery Esri, Maxar, Earthstar Geographics.",
+     "Hedge Fund Data: Ships, Jets, From orbit", "Live, in your browser"),
+    ("U.S. Energy Information Administration", "https://www.eia.gov/electricity/gridmonitor/",
+     "Electricity demand from the Hourly Electric Grid Monitor: the lower 48 states and the largest grids, "
+     "daily for three years and hourly for the last 14 days.",
+     "Hedge Fund Data: Power and passengers", "A few times a day"),
+    ("Transportation Security Administration", "https://www.tsa.gov/travel/passenger-volumes",
+     "People screened at US airport checkpoints each day.",
+     "Hedge Fund Data: Power and passengers", "A few times a day"),
+    ("CFTC", "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+     "The Commitments of Traders: speculators' long, short and net positions in the main futures markets, "
+     "for three years.",
+     "Hedge Fund Data: Positioning, Connections", "Every 30 minutes; the CFTC publishes each Friday for the Tuesday before"),
+    ("FINRA", "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data",
+     "Daily short sale volume in US listed shares from the Reg SHO files, for the last 30 trading days.",
+     "Hedge Fund Data: Positioning, Connections", "Every 30 minutes"),
+    ("SEC EDGAR", "https://www.sec.gov/edgar/search/",
+     "Open-market purchases and sales reported on Form 4 in the last 45 days, by the insider's role; no "
+     "insider is named.",
+     "Hedge Fund Data: Insiders", "Every 30 minutes"),
+    ("USAspending.gov", "https://www.usaspending.gov/",
+     "US federal contract actions of $10 million or more in the last 45 days (FPDS).",
+     "Hedge Fund Data: Insiders (Government contracts)", "Every 30 minutes"),
+    ("Wikimedia pageviews", "https://wikimedia.org/api/rest_v1/",
+     "Daily views of English Wikipedia articles on companies and market subjects, people only, for 400 days.",
+     "Hedge Fund Data: Attention", "Once a day"),
     ("Andra Markets", "../methodology/",
      "The risk score, watchlist breadth and dispersion, and the FOMC meeting probabilities, calculated from the figures above.",
      "Close notes, dashboards", "With each close note"),

@@ -7,15 +7,15 @@ cookie, a vendor or the newsletter changes, change the privacy policy too.
 Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
-LEGAL_UPDATED = "2026-11-28"
-PRIVACY_UPDATED = "2026-11-28"
+LEGAL_UPDATED = "2026-11-29"
+PRIVACY_UPDATED = "2026-11-29"
 
 LEGAL = [
     ("publisher", "Who publishes this site",
-     "<p>This website is published by Andra Markets, based in Spain. Contact: <a href=\"mailto:andramarkets@gmail.com\">andramarkets@gmail.com</a>.</p>"
+     "<p>This website is published by Pablo Ballesteros S&aacute;nchez, based in Spain, under the name Andra Markets. Contact: <a href=\"mailto:andramarkets@gmail.com\">andramarkets@gmail.com</a>.</p>"
      "<p>Andra Markets is a non-commercial publication: it has no income, sells nothing and carries no "
      "advertising, sponsorship or affiliate links. When it starts any economic activity, such as a paid "
-     "subscription, this notice will identify the company that runs it, as Article 10 of Spanish Law "
+     "subscription, this notice will give the full identification details of the person or company that runs it, as Article 10 of Spanish Law "
      "34/2002 on information society services and electronic commerce (LSSI) requires.</p>"
      "<p>Andra Markets publishes market research: daily close notes, weekly market reviews, research "
      "reports, dashboards, an economic calendar, interactive tools and educational material.</p>"),
@@ -45,6 +45,11 @@ LEGAL = [
      "explains the process.</p>"
      "<p>Illustrations in research reports may be generated with AI tools; each report says so in its "
      "methodology. They are artwork, not photographs, and do not depict real events.</p>"
+     "<p>Andra Markets has no research team. Any content signed or described as by &ldquo;the desk&rdquo;, "
+     "&ldquo;the desk view&rdquo;, &ldquo;Global Markets Research&rdquo;, an analyst, a strategist or a "
+     "similar team or role, including handwritten-style notes and highlights in reports, is generated with "
+     "artificial intelligence. It does not come from a human desk or analyst, and it is published under the "
+     "editorial responsibility of Andra Markets.</p>"
      "<p>Interview Prep model answers, Break into Wall Street and the technical training pages are "
      "educational. Lab tools, simulators, backtests and diagrams marked Illustrative are hypothetical and "
      "are not a record of any real portfolio.</p>"),

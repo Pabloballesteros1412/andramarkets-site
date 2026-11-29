@@ -91,3 +91,4 @@ button,input{font:inherit;color:inherit;background:none;border:0}button{cursor:p
 @media (max-width:1180px){.grid{grid-template-columns:400px minmax(0,1fr)}.grid .pane:last-child{display:none}}
 @media (max-width:760px){html,body{overflow:auto}.desk{height:auto;grid-template-rows:auto 30px auto auto}.cmd{flex-wrap:wrap;gap:6px 18px;padding:10px 16px}.cmd .fn{display:none}.cmd .ttl{border:0;padding:0}.cmd input{width:100%}.grid{grid-template-columns:minmax(0,1fr)}.pane{border-right:0}.pane.blot{height:52vh;order:2;border-top:1px solid var(--line-2)}.map{height:280px;margin:0 16px 6px}.ld{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 46px 46px;padding:0 16px}.ld .x{display:none}.px b{font-size:44px}.tk-h{padding:6px 16px 16px}.tk-h h1{font-size:22px}.bl{padding:0 16px}.status{display:none}}
 @media (prefers-reduced-motion:reduce){.tape div,.cmd .live i{animation:none}}
+.legal a{color:inherit;text-decoration:underline;text-underline-offset:2px}

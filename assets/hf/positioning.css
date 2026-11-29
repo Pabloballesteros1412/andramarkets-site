@@ -64,3 +64,4 @@ button,input{font:inherit;color:inherit;background:none;border:0}button{cursor:p
 @media (max-width:860px){html,body{overflow:auto}.app{height:auto;grid-template-rows:auto;padding:0 8px 8px}.bar{flex-wrap:wrap;gap:8px 14px;padding:10px 4px;white-space:normal}.bar .fn{display:none}.bar .ttl{border:0;padding:0}
   .kpis{grid-template-columns:1fr 1fr}.k:nth-child(n+4){display:block}.k{height:104px}.r1,.r2{grid-template-columns:minmax(0,1fr)}.r1 .p{height:520px}.r2 .p{height:320px}.sm{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){.bar .live{animation:none}}
+.legal a{color:inherit;text-decoration:underline;text-underline-offset:2px}
