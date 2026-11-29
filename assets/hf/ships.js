@@ -97,10 +97,10 @@ const ro = document.getElementById("ro");
 const readout = ll => ro.textContent = `${ll ? dm(ll.lat, "N", "S") + "  " + dm(ll.lng, "E", "W") + "    " : ""}zoom ${map.getZoom().toFixed(1)}`;
 map.on("mousemove", e => readout(e.lngLat)); map.on("zoom", () => readout(null)); readout(null);
 
-document.querySelectorAll("[data-base]").forEach(b => b.onclick = () => {
+document.querySelectorAll("button[data-base]").forEach(b => b.onclick = () => {
   const sat = b.dataset.base === "sat"; ["sat", "ref"].forEach(l => map.setLayoutProperty(l, "visibility", sat ? "visible" : "none"));
   map.setLayoutProperty("dark", "visibility", sat ? "none" : "visible");
-  document.querySelectorAll("[data-base]").forEach(x => x.setAttribute("aria-pressed", x === b));
+  document.querySelectorAll("button[data-base]").forEach(x => x.setAttribute("aria-pressed", x === b));
 });
 
 // ---- vessel type filters ----

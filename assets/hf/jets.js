@@ -62,7 +62,7 @@ map.on("load", () => {
 map.on("moveend", inView);
 const ro = document.getElementById("ro"); const readout = ll => ro.textContent = `${ll ? dm(ll.lat, "N", "S") + "  " + dm(ll.lng, "E", "W") + "    " : ""}zoom ${map.getZoom().toFixed(1)}`;
 map.on("mousemove", e => readout(e.lngLat)); map.on("zoom", () => readout(null)); readout(null);
-document.querySelectorAll("[data-base]").forEach(b => b.onclick = () => { const sat = b.dataset.base === "sat"; ["sat", "ref"].forEach(l => map.setLayoutProperty(l, "visibility", sat ? "visible" : "none")); map.setLayoutProperty("dark", "visibility", sat ? "none" : "visible"); document.querySelectorAll("[data-base]").forEach(x => x.setAttribute("aria-pressed", x === b)); });
+document.querySelectorAll("button[data-base]").forEach(b => b.onclick = () => { const sat = b.dataset.base === "sat"; ["sat", "ref"].forEach(l => map.setLayoutProperty(l, "visibility", sat ? "visible" : "none")); map.setLayoutProperty("dark", "visibility", sat ? "none" : "visible"); document.querySelectorAll("button[data-base]").forEach(x => x.setAttribute("aria-pressed", x === b)); });
 function kinds() { const el = document.getElementById("kinds"); el.innerHTML = MAKERS.map((k, i) => `<button aria-pressed="${on[i]}" data-k="${i}"><i style="background:${MCOL[i]}"></i>${k} <b>${counts[i]}</b></button>`).join("");
   el.querySelectorAll("button").forEach(b => b.onclick = () => { const i = +b.dataset.k; on[i] = !on[i]; b.setAttribute("aria-pressed", on[i]); map.setFilter("jets", ["in", ["get", "k"], ["literal", on.map((v, j) => v ? j : -1).filter(j => j >= 0)]]); inView(); }); }
 // jets within 50 km of an airfield and below 3,000 m, or on the ground: arriving, leaving or parked
