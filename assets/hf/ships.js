@@ -97,10 +97,10 @@ const ro = document.getElementById("ro");
 const readout = ll => ro.textContent = `${ll ? dm(ll.lat, "N", "S") + "  " + dm(ll.lng, "E", "W") + "    " : ""}zoom ${map.getZoom().toFixed(1)}`;
 map.on("mousemove", e => readout(e.lngLat)); map.on("zoom", () => readout(null)); readout(null);
 
-document.querySelectorAll("[data-base]").forEach(b => b.onclick = () => {
+document.querySelectorAll("button[data-base]").forEach(b => b.onclick = () => {
   const sat = b.dataset.base === "sat"; ["sat", "ref"].forEach(l => map.setLayoutProperty(l, "visibility", sat ? "visible" : "none"));
   map.setLayoutProperty("dark", "visibility", sat ? "none" : "visible");
-  document.querySelectorAll("[data-base]").forEach(x => x.setAttribute("aria-pressed", x === b));
+  document.querySelectorAll("button[data-base]").forEach(x => x.setAttribute("aria-pressed", x === b));
 });
 
 // ---- vessel type filters ----
@@ -168,7 +168,7 @@ function selectVessel(i, fly) {
     <div class="g2" style="border-top:0"><div><span>Speed</span><b>${v[3] != null ? v[3].toFixed(1) + " <small>kn</small>" : "[n/a]"}</b></div><div><span>Course</span><b>${v[2] != null ? Math.round(v[2]) + "°" : "[n/a]"}</b></div>
     <div><span>Destination, as sent</span><b style="font-size:15px">${esc(v[6] || "[not sent]")}</b></div><div><span>Length</span><b>${v[7] ? v[7] + " <small>m</small>" : "[n/a]"}</b></div>
     <div><span>Last heard</span><b style="font-size:14px">${age}</b></div><div><span>Track held</span><b>${tr.length} <small>position${tr.length === 1 ? "" : "s"}</small></b></div></div>
-    <p class="src">AIS from aisstream.io. A vessel is drawn where it was last heard and is never moved between samples; its dashed track joins the positions held, up to six over six hours. Name and destination are what the crew typed into the transponder.</p>`);
+    <p class="src">AIS from aisstream.io. A vessel is drawn where it was last heard and is never moved between samples; its dashed track joins the positions held, up to six over twelve hours. Name and destination are what the crew typed into the transponder.</p>`);
   if (fly) map.flyTo({center: [v[0], v[1]], zoom: Math.max(map.getZoom(), 9), duration: reduce ? 0 : 1600, essential: true});
   inView(); listCp();
 }
