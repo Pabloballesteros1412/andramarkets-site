@@ -56,7 +56,8 @@ DB_DAYS = 30  # the type table is rebuilt once a month
 BIZ = set("""GLF2 GLF3 GLF4 GLF5 GLF6 GLF7 GA5C GA6C GA7C GA8C G150 G280 GALX ASTR
 GLEX GL5T GL7T GL8T CL30 CL35 CL60 E35L E50P E55P E545 E550 LJ31 LJ35 LJ40 LJ45 LJ55 LJ60 LJ70 LJ75
 F2TH F900 FA10 FA20 FA50 FA6X FA7X FA8X C25A C25B C25C C25M C500 C501 C510 C525 C526 C550 C551 C560
-C56X C650 C680 C68A C700 C750 H25A H25B H25C HA4T BE40 PRM1 HDJT PC24 SF50 EA50""".split())
+C56X C650 C680 C68A C700 C750 H25A H25B H25C HA4T BE40 PRM1 HDJT PC24 SF50 EA50
+GA4C C55B LJ24 LJ25 LJ28 LJ36 WW24 SBR1 SBR2 MU30 BE4W SJ30 S601 FA5X""".split())
 
 # Airfields where business aviation gathers: (code, name, lat, lon). Counted within 15 km, on the ground or below 3,000 m.
 HUBS = [("KTEB", "Teterboro", 40.850, -74.061), ("KHPN", "White Plains", 41.067, -73.708),
@@ -167,7 +168,7 @@ def snapshot(tok, types):
     states = d.get("states") or []
     if not states:
         raise ValueError("OpenSky returned no aircraft")
-    airborne, by_region, jets, hubs = 0, {}, [], {h[0]: 0 for h in HUBS}
+    airborne, by_region, jets, others, hubs = 0, {}, [], [], {h[0]: 0 for h in HUBS}
     for s in states:
         icao, lon, lat, baro, ground, vel, track, geo = s[0], s[5], s[6], s[7], s[8], s[9], s[10], s[13]
         if lat is None or lon is None:
@@ -178,6 +179,8 @@ def snapshot(tok, types):
             by_region[r] = by_region.get(r, 0) + 1
         t = types.get((icao or "").lower())
         if not t:
+            if not ground:  # every other aircraft in the air: a place and nothing else, for the map's background
+                others.append([round(lon, 2), round(lat, 2)])
             continue
         alt = geo if geo is not None else baro
         jets.append([round(lon, 3), round(lat, 3), t, None if alt is None else round(alt), bool(ground),
@@ -186,7 +189,7 @@ def snapshot(tok, types):
             if (ground or (alt is not None and alt < HUB_ALT)) and km(lat, lon, hlat, hlon) <= HUB_KM:
                 hubs[code] += 1
     return {"time": d.get("time"), "aircraft": len(states), "airborne": airborne, "by_region": by_region,
-            "bizjets": len(jets), "bizjets_airborne": sum(1 for j in jets if not j[4]), "hubs": hubs, "jets": jets}
+            "bizjets": len(jets), "bizjets_airborne": sum(1 for j in jets if not j[4]), "hubs": hubs, "jets": jets, "others": others}
 
 
 def main():

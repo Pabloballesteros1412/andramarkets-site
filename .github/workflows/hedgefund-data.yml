@@ -6,7 +6,7 @@ name: Hedge Fund Data
 # restore the same cache once the pages exist.
 #
 #   Ships (tools/ships_data.py): IMF PortWatch chokepoint transits (no key) and
-#   a 150-second sample of the global AIS stream from aisstream.io
+#   a 300-second sample of the global AIS stream from aisstream.io
 #   (AISSTREAM_API_KEY), merged with the samples before it.
 #   Prediction markets (tools/predictions_data.py): Polymarket and Kalshi, no key.
 #   Jets (tools/jets_data.py): every aircraft OpenSky hears, the business jets
@@ -80,10 +80,10 @@ jobs:
           restore-keys: hf-
       - name: Ships
         continue-on-error: true
-        timeout-minutes: 7
+        timeout-minutes: 10
         env:
           AISSTREAM_API_KEY: ${{ secrets.AISSTREAM_API_KEY }}
-        run: python3 tools/ships_data.py --seconds 150
+        run: python3 tools/ships_data.py --seconds 300
       - name: Prediction markets
         continue-on-error: true
         timeout-minutes: 4

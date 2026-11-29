@@ -10,7 +10,7 @@ Run by .github/workflows/hedgefund-data.yml. Writes, in the Actions cache
         ais         where each vessel was last seen: one sample of the global
                     AIS stream from aisstream.io, merged with the samples
                     before it. A vessel keeps its last six positions as a trail
-                    and drops out six hours after it was last heard. Nothing
+                    and drops out twelve hours after it was last heard. Nothing
                     is ever moved between samples.
     .cache/hf/ships_static.json what each vessel says about itself (type, name,
                     call sign, IMO, size, destination), kept for 30 days, since
@@ -52,7 +52,7 @@ PW_DAYS = 400
 PW_FIELDS = ["n_total", "n_tanker", "n_container", "n_dry_bulk", "n_general_cargo", "n_roro", "capacity"]
 
 AIS_URL = "wss://stream.aisstream.io/v0/stream"
-KEEP_HOURS = 6        # a vessel not heard for this long leaves the map
+KEEP_HOURS = 12       # a vessel not heard for this long leaves the map (6 until 29 Nov 2026; the owner asked for more ships)
 TRAIL = 6             # positions kept per vessel, newest last
 STATIC_DAYS = 30
 MAX_MSGS = 2_000_000  # a guard on one sample, far above a normal one

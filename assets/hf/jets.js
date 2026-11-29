@@ -27,7 +27,7 @@ document.getElementById("s-air").textContent = J.filter(j => !j.ground).length.t
 document.getElementById("s-lr").textContent = J.filter(j => !j.ground && j.lr).length.toLocaleString("en-US");
 document.getElementById("s-all").textContent = D.airborne.toLocaleString("en-US");
 const day = Object.keys(D.daily).sort().pop(), dd = D.daily[day];
-document.getElementById("foot").textContent = `The OpenSky Network, sampled ${when.toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"})} ${hhmm} UTC. Jets are told by their type, from OpenSky's aircraft database. No owner, operator or person is recorded.`;
+document.getElementById("foot").textContent = `The OpenSky Network, sampled ${when.toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"})} ${hhmm} UTC. Jets are told by their type, from OpenSky's aircraft database; the faint points are every other aircraft in the air. No owner, operator or person is recorded.`;
 
 function plane(size) { const c = document.createElement("canvas"); c.width = c.height = size; const g = c.getContext("2d"), s = size; g.fillStyle = "#fff"; g.beginPath();
   g.moveTo(s * .5, s * .04); g.lineTo(s * .57, s * .36); g.lineTo(s * .96, s * .58); g.lineTo(s * .96, s * .66); g.lineTo(s * .57, s * .58); g.lineTo(s * .55, s * .82); g.lineTo(s * .7, s * .92); g.lineTo(s * .7, s * .97); g.lineTo(s * .5, s * .92);
@@ -47,6 +47,9 @@ const pop = new maplibregl.Popup({closeButton: false, closeOnClick: false, offse
 let selJ = null, selH = null; const marks = new Map();
 map.on("load", () => {
   map.addImage("plane", plane(40), {sdf: true});
+  // every other aircraft in the air, as faint points under the jets: the sky the jets fly in
+  map.addSource("others", {type: "geojson", data: {type: "MultiPoint", coordinates: D.others || []}});
+  map.addLayer({id: "others", type: "circle", source: "others", paint: {"circle-radius": ["interpolate", ["linear"], ["zoom"], 1, .9, 5, 1.7, 9, 3], "circle-color": "#f2f3f3", "circle-opacity": ["interpolate", ["linear"], ["zoom"], 1, .34, 6, .5]}});
   map.addSource("jets", {type: "geojson", data: {type: "FeatureCollection", features: J.map((j, i) => ({type: "Feature", geometry: {type: "Point", coordinates: [j.lon, j.lat]}, properties: {i, k: j.k, trk: j.trk ?? 0, lr: j.lr, g: j.ground ? 1 : 0}}))}});
   map.addSource("sel", {type: "geojson", data: {type: "FeatureCollection", features: []}});
   map.addLayer({id: "sel", type: "circle", source: "sel", paint: {"circle-radius": 20, "circle-color": "rgba(255,255,255,.08)", "circle-stroke-color": "#fff", "circle-stroke-width": 2}});

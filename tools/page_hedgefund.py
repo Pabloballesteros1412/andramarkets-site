@@ -127,7 +127,7 @@ def jets(site):
     la, hi = d.get("latest") or {}, d.get("history") or {}
     if len(la.get("jets") or []) < 20:
         return None
-    return {"time": la["time"], "aircraft": la["aircraft"], "airborne": la["airborne"], "by_region": la["by_region"], "jets": la["jets"],
+    return {"time": la["time"], "aircraft": la["aircraft"], "airborne": la["airborne"], "by_region": la["by_region"], "jets": la["jets"], "others": la.get("others") or [],
             "hubs": d["hubs"], "hubnow": la["hubs"], "daily": hi.get("daily") or {}, "samples": [x[:5] for x in hi.get("samples") or []]}
 
 
