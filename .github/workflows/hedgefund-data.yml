@@ -80,7 +80,7 @@ jobs:
           restore-keys: hf-
       - name: Ships
         continue-on-error: true
-        timeout-minutes: 5
+        timeout-minutes: 7
         env:
           AISSTREAM_API_KEY: ${{ secrets.AISSTREAM_API_KEY }}
         run: python3 tools/ships_data.py --seconds 150
