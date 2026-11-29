@@ -51,7 +51,7 @@ map.on("load", () => {
   map.addImage("plane", plane(40), {sdf: true});
   // every other aircraft in the air, as faint points under the jets: the sky the jets fly in
   map.addSource("others", {type: "geojson", data: {type: "MultiPoint", coordinates: D.others || []}});
-  map.addLayer({id: "others", type: "circle", source: "others", paint: {"circle-radius": ["interpolate", ["linear"], ["zoom"], 1, .9, 5, 1.7, 9, 3], "circle-color": "#f2f3f3", "circle-opacity": ["interpolate", ["linear"], ["zoom"], 1, .34, 6, .5]}});
+  map.addLayer({id: "others", type: "circle", source: "others", paint: {"circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 1.1, 5, 1.9, 9, 3], "circle-color": "#f2f3f3", "circle-opacity": ["interpolate", ["linear"], ["zoom"], 1, .5, 6, .62]}});
   map.addSource("jets", {type: "geojson", data: {type: "FeatureCollection", features: J.map((j, i) => ({type: "Feature", geometry: {type: "Point", coordinates: [j.lon, j.lat]}, properties: {i, k: j.k, trk: j.trk ?? 0, lr: j.lr, g: j.ground ? 1 : 0, a: j.age ? 1 : 0}}))}});
   map.addSource("sel", {type: "geojson", data: {type: "FeatureCollection", features: []}});
   map.addLayer({id: "sel", type: "circle", source: "sel", paint: {"circle-radius": 20, "circle-color": "rgba(255,255,255,.08)", "circle-stroke-color": "#fff", "circle-stroke-width": 2}});
