@@ -41,7 +41,10 @@ from dashboard_data import get, log  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache" / "hf" / "orbit.json"
 SCHEMA = "andra.orbit/1"
-FIRMS = "https://firms.modaps.eosdis.nasa.gov/api/area/csv/{key}/{source}/world/1"
+# The last number is a count of calendar days in UTC, today included: asked for 1 just after midnight UTC, FIRMS
+# answers with a header and no rows (it did so on 29 Nov 2026 at 01:23). Two days are asked for and the last 24
+# hours kept.
+FIRMS = "https://firms.modaps.eosdis.nasa.gov/api/area/csv/{key}/{source}/world/2"
 SOURCES = ["VIIRS_NOAA20_NRT", "VIIRS_NOAA21_NRT", "VIIRS_SNPP_NRT"]
 TOP_POINTS, KEEP_DAYS, REFRESH_HOURS = 4000, 400, 3
 # (key, the page's name, why it matters, west, south, east, north)
@@ -74,6 +77,7 @@ def now_utc():
 
 def thermal(key, old):
     pts, said = {}, []
+    since = (now_utc() - dt.timedelta(hours=24)).strftime("%Y-%m-%d %H%M")
     for src in SOURCES:
         try:
             raw = get(FIRMS.format(key=key, source=src), limit=200 * 1024 * 1024).decode("utf-8", "replace")
@@ -89,6 +93,8 @@ def thermal(key, old):
             except (KeyError, ValueError):
                 continue
             if (r.get("confidence") or "").lower() in ("l", "low"):
+                continue
+            if f"{r.get('acq_date')} {str(r.get('acq_time') or '').zfill(4)}" < since:  # older than 24 hours
                 continue
             # The satellites overlap: one place seen twice in the same hour is one detection.
             k = (round(lat, 2), round(lon, 2), r.get("acq_date"), (r.get("acq_time") or "")[:2])
