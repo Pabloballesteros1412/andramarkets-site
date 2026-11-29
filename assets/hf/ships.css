@@ -119,11 +119,12 @@ button{cursor:pointer}
 .pop b{display:block;color:var(--ink);font-weight:600;font-size:13.5px}
 .pop .maplibregl-popup-tip{display:none}
 
-@media (max-width:1100px){.top .opt{display:none}}
+@media (max-width:1620px){.top .fall{display:none}.search input{width:150px}}  /* so the bar never pushes Connections off its end */
+@media (max-width:1400px){.top .opt{display:none}}
 @media (max-width:760px){
   .top{left:0;right:0;top:0;height:46px;border-left:0;border-right:0;border-top:0;overflow-x:auto}
   .top .stat:not(.live),.search{display:none}
-  .left{left:0;right:0;top:auto;bottom:0;width:auto;height:42vh;border-left:0;border-right:0;border-bottom:0}
+  .left{left:0;right:0;top:auto;bottom:0;width:auto;height:50vh;border-left:0;border-right:0;border-bottom:0}
   .card{left:0;right:0;top:auto;bottom:0;width:auto;max-height:62vh;border-left:0;border-right:0;border-bottom:0;z-index:6}
   .ro{display:none}
 }

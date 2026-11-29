@@ -13,21 +13,23 @@ F2TH:[2,"Dassault Falcon 2000",0],F900:[2,"Dassault Falcon 900",1],FA10:[2,"Dass
 E35L:[3,"Embraer Legacy 600 / 650",0],E50P:[3,"Embraer Phenom 100",0],E55P:[3,"Embraer Phenom 300",0],E545:[3,"Embraer Praetor 500",0],E550:[3,"Embraer Praetor 600",0],
 C25A:[4,"Citation CJ2",0],C25B:[4,"Citation CJ3",0],C25C:[4,"Citation CJ4",0],C25M:[4,"Citation M2",0],C500:[4,"Citation I",0],C501:[4,"Citation I/SP",0],C510:[4,"Citation Mustang",0],C525:[4,"Citation CJ1",0],C526:[4,"Citation Jet",0],C550:[4,"Citation II / Bravo",0],C551:[4,"Citation II/SP",0],C560:[4,"Citation V / Encore",0],C56X:[4,"Citation Excel / XLS",0],C650:[4,"Citation III / VII",0],C680:[4,"Citation Sovereign",0],C68A:[4,"Citation Latitude",0],C700:[4,"Citation Longitude",0],C750:[4,"Citation X",0],
 H25A:[5,"Hawker 125",0],H25B:[5,"Hawker 800",0],H25C:[5,"Hawker 1000",0],HA4T:[5,"Hawker 4000",0],BE40:[5,"Beechjet 400",0],PRM1:[5,"Beechcraft Premier I",0],HDJT:[5,"HondaJet",0],PC24:[5,"Pilatus PC-24",0],SF50:[5,"Cirrus Vision Jet",0],EA50:[5,"Eclipse 500",0]};
-const J = D.jets.map(j => { const t = T[j[2]] || [5, j[2], 0]; return {lon: j[0], lat: j[1], code: j[2], k: t[0], model: t[1], lr: t[2], alt: j[3], ground: j[4], kn: j[5], trk: j[6]}; });
+const J = D.jets.map(j => { const t = T[j[2]] || [5, j[2], 0]; return {lon: j[0], lat: j[1], code: j[2], k: t[0], model: t[1], lr: t[2], alt: j[3], ground: j[4], kn: j[5], trk: j[6], age: j[7] || 0}; });
+// A jet with an age was not in the latest sample: it stays, fainter, where it was last heard. The counts are of the latest sample.
+const NOW = J.filter(j => !j.age);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const dm = (v, p, n) => { const a = Math.abs(v), d = Math.floor(a), m = (a - d) * 60; return `${d}\u00b0${m.toFixed(2).padStart(5, "0")}\u2032${v >= 0 ? p : n}`; };
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, phone = () => innerWidth <= 760;
 const ft = m => m == null ? null : Math.round(m * 3.28084 / 100) * 100;
 const when = new Date(D.time * 1000), hhmm = when.toISOString().slice(11, 16);
 const km = (a, b, c, d) => { const p = Math.PI / 180, x = Math.sin((c - a) * p / 2) ** 2 + Math.cos(a * p) * Math.cos(c * p) * Math.sin((d - b) * p / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
-const counts = MAKERS.map((_, k) => J.filter(j => j.k === k).length), on = MAKERS.map(() => true);
+const counts = MAKERS.map((_, k) => NOW.filter(j => j.k === k).length), on = MAKERS.map(() => true);
 document.getElementById("s-age").textContent = hhmm + " UTC";
-document.getElementById("s-n").textContent = J.length.toLocaleString("en-US");
-document.getElementById("s-air").textContent = J.filter(j => !j.ground).length.toLocaleString("en-US");
-document.getElementById("s-lr").textContent = J.filter(j => !j.ground && j.lr).length.toLocaleString("en-US");
+document.getElementById("s-n").textContent = NOW.length.toLocaleString("en-US");
+document.getElementById("s-air").textContent = NOW.filter(j => !j.ground).length.toLocaleString("en-US");
+document.getElementById("s-lr").textContent = NOW.filter(j => !j.ground && j.lr).length.toLocaleString("en-US");
 document.getElementById("s-all").textContent = D.airborne.toLocaleString("en-US");
 const day = Object.keys(D.daily).sort().pop(), dd = D.daily[day];
-document.getElementById("foot").textContent = `The OpenSky Network, sampled ${when.toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"})} ${hhmm} UTC. Jets are told by their type, from OpenSky's aircraft database. No owner, operator or person is recorded.`;
+document.getElementById("foot").textContent = `The OpenSky Network, sampled ${when.toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"})} ${hhmm} UTC. Jets are told by their type, from OpenSky's aircraft database; the faint points are every other aircraft in the air. A jet not heard in the latest sample stays, fainter, where it was last heard, for six hours; the counts are of the latest sample. No owner, operator or person is recorded.`;
 
 function plane(size) { const c = document.createElement("canvas"); c.width = c.height = size; const g = c.getContext("2d"), s = size; g.fillStyle = "#fff"; g.beginPath();
   g.moveTo(s * .5, s * .04); g.lineTo(s * .57, s * .36); g.lineTo(s * .96, s * .58); g.lineTo(s * .96, s * .66); g.lineTo(s * .57, s * .58); g.lineTo(s * .55, s * .82); g.lineTo(s * .7, s * .92); g.lineTo(s * .7, s * .97); g.lineTo(s * .5, s * .92);
@@ -40,21 +42,24 @@ const STYLE = {version: 8, sources: {
   layers: [{id: "bg", type: "background", paint: {"background-color": "#000"}}, {id: "sat", type: "raster", source: "sat", paint: {"raster-brightness-max": .7, "raster-saturation": -.25}},
     {id: "ref", type: "raster", source: "ref", paint: {"raster-opacity": .6}}, {id: "dark", type: "raster", source: "sat", layout: {visibility: "none"}, paint: {"raster-saturation": -1, "raster-brightness-max": .3, "raster-contrast": .25}}]};
 if (!TL.ref) { delete STYLE.sources.ref; const rl = STYLE.layers.find(l => l.id === "ref"); rl.source = "sat"; rl.paint = {"raster-opacity": 0}; }  // no places layer without a key: the layer stays, empty, so the switches still find it
-const map = new maplibregl.Map({container: "map", style: STYLE, center: phone() ? [-90, 38] : [-70, 38], zoom: phone() ? 2.2 : 3.1, minZoom: 1.2, maxZoom: 16, attributionControl: false, dragRotate: false, pitchWithRotate: false});
+const map = new maplibregl.Map({container: "map", style: STYLE, center: phone() ? [-85, 38] : [-56, 43], zoom: phone() ? 2.2 : 2.7, minZoom: 1.2, maxZoom: 16, attributionControl: false, dragRotate: false, pitchWithRotate: false});
 map.touchZoomRotate.disableRotation();
 map.addControl(new maplibregl.NavigationControl({showCompass: false}), "bottom-right"); map.addControl(new maplibregl.ScaleControl({unit: "nautical"}), "bottom-right"); map.addControl(new maplibregl.AttributionControl({compact: true}), "bottom-right");
 const pop = new maplibregl.Popup({closeButton: false, closeOnClick: false, offset: 14, className: "pop"});
 let selJ = null, selH = null; const marks = new Map();
 map.on("load", () => {
   map.addImage("plane", plane(40), {sdf: true});
-  map.addSource("jets", {type: "geojson", data: {type: "FeatureCollection", features: J.map((j, i) => ({type: "Feature", geometry: {type: "Point", coordinates: [j.lon, j.lat]}, properties: {i, k: j.k, trk: j.trk ?? 0, lr: j.lr, g: j.ground ? 1 : 0}}))}});
+  // every other aircraft in the air, as faint points under the jets: the sky the jets fly in
+  map.addSource("others", {type: "geojson", data: {type: "MultiPoint", coordinates: D.others || []}});
+  map.addLayer({id: "others", type: "circle", source: "others", paint: {"circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 1.1, 5, 1.9, 9, 3], "circle-color": "#f2f3f3", "circle-opacity": ["interpolate", ["linear"], ["zoom"], 1, .5, 6, .62]}});
+  map.addSource("jets", {type: "geojson", data: {type: "FeatureCollection", features: J.map((j, i) => ({type: "Feature", geometry: {type: "Point", coordinates: [j.lon, j.lat]}, properties: {i, k: j.k, trk: j.trk ?? 0, lr: j.lr, g: j.ground ? 1 : 0, a: j.age ? 1 : 0}}))}});
   map.addSource("sel", {type: "geojson", data: {type: "FeatureCollection", features: []}});
   map.addLayer({id: "sel", type: "circle", source: "sel", paint: {"circle-radius": 20, "circle-color": "rgba(255,255,255,.08)", "circle-stroke-color": "#fff", "circle-stroke-width": 2}});
   map.addLayer({id: "jets", type: "symbol", source: "jets", layout: {"icon-image": "plane", "icon-rotate": ["get", "trk"], "icon-rotation-alignment": "map", "icon-allow-overlap": true, "icon-ignore-placement": true, "symbol-sort-key": ["get", "lr"],
       "icon-size": ["interpolate", ["linear"], ["zoom"], 1, ["case", ["==", ["get", "lr"], 1], .42, .32], 5, ["case", ["==", ["get", "lr"], 1], .68, .52], 9, ["case", ["==", ["get", "lr"], 1], .95, .75]]},
-    paint: {"icon-color": ["match", ["get", "k"], ...MCOL.flatMap((c, i) => [i, c]), "#888"], "icon-opacity": ["case", ["==", ["get", "g"], 1], .55, 1], "icon-halo-color": "rgba(0,0,0,.9)", "icon-halo-width": 1.4}});
+    paint: {"icon-color": ["match", ["get", "k"], ...MCOL.flatMap((c, i) => [i, c]), "#888"], "icon-opacity": ["case", ["==", ["get", "a"], 1], .42, ["==", ["get", "g"], 1], .55, 1], "icon-halo-color": "rgba(0,0,0,.9)", "icon-halo-width": 1.4}});
   map.on("mouseenter", "jets", () => map.getCanvas().style.cursor = "pointer"); map.on("mouseleave", "jets", () => { map.getCanvas().style.cursor = ""; pop.remove(); });
-  map.on("mousemove", "jets", e => { const j = J[e.features[0].properties.i]; pop.setLngLat([j.lon, j.lat]).setHTML(`<b>${esc(j.model)}</b>${j.ground ? "On the ground" : (ft(j.alt) ?? "?").toLocaleString("en-US") + " ft, " + (j.kn ?? "?") + " kn"}`).addTo(map); });
+  map.on("mousemove", "jets", e => { const j = J[e.features[0].properties.i]; pop.setLngLat([j.lon, j.lat]).setHTML(`<b>${esc(j.model)}</b>${j.ground ? "On the ground" : (ft(j.alt) ?? "?").toLocaleString("en-US") + " ft, " + (j.kn ?? "?") + " kn"}${j.age ? "<br>Last heard " + (j.age >= 90 ? Math.round(j.age / 60) + " h" : j.age + " min") + " before this sample" : ""}`).addTo(map); });
   map.on("click", "jets", e => { e.originalEvent.stopPropagation(); selectJet(e.features[0].properties.i, false); });
   for (const h of D.hubs) { const el = document.createElement("div"); el.className = "cpm hub show"; el.innerHTML = `<b role="button" tabindex="0" aria-label="${h.name}"></b><span>${h.name}<em>${hubJets(h).length}</em></span>`; el.onclick = e => { e.stopPropagation(); selectHub(h, true); }; new maplibregl.Marker({element: el}).setLngLat([h.lon, h.lat]).addTo(map); marks.set(h.code, el); }
   kinds(); inView();
@@ -62,7 +67,7 @@ map.on("load", () => {
 map.on("moveend", inView);
 const ro = document.getElementById("ro"); const readout = ll => ro.textContent = `${ll ? dm(ll.lat, "N", "S") + "  " + dm(ll.lng, "E", "W") + "    " : ""}zoom ${map.getZoom().toFixed(1)}`;
 map.on("mousemove", e => readout(e.lngLat)); map.on("zoom", () => readout(null)); readout(null);
-document.querySelectorAll("[data-base]").forEach(b => b.onclick = () => { const sat = b.dataset.base === "sat"; ["sat", "ref"].forEach(l => map.setLayoutProperty(l, "visibility", sat ? "visible" : "none")); map.setLayoutProperty("dark", "visibility", sat ? "none" : "visible"); document.querySelectorAll("[data-base]").forEach(x => x.setAttribute("aria-pressed", x === b)); });
+document.querySelectorAll("button[data-base]").forEach(b => b.onclick = () => { const sat = b.dataset.base === "sat"; ["sat", "ref"].forEach(l => map.setLayoutProperty(l, "visibility", sat ? "visible" : "none")); map.setLayoutProperty("dark", "visibility", sat ? "none" : "visible"); document.querySelectorAll("button[data-base]").forEach(x => x.setAttribute("aria-pressed", x === b)); });
 function kinds() { const el = document.getElementById("kinds"); el.innerHTML = MAKERS.map((k, i) => `<button aria-pressed="${on[i]}" data-k="${i}"><i style="background:${MCOL[i]}"></i>${k} <b>${counts[i]}</b></button>`).join("");
   el.querySelectorAll("button").forEach(b => b.onclick = () => { const i = +b.dataset.k; on[i] = !on[i]; b.setAttribute("aria-pressed", on[i]); map.setFilter("jets", ["in", ["get", "k"], ["literal", on.map((v, j) => v ? j : -1).filter(j => j >= 0)]]); inView(); }); }
 // jets within 50 km of an airfield and below 3,000 m, or on the ground: arriving, leaving or parked

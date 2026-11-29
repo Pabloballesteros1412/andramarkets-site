@@ -52,7 +52,7 @@ map.on("load", () => {
 });
 const ro = document.getElementById("ro"); const readout = ll => ro.textContent = `${ll ? dm(ll.lat, "N", "S") + "  " + dm(ll.lng, "E", "W") + "    " : ""}zoom ${map.getZoom().toFixed(1)}`;
 map.on("mousemove", e => readout(e.lngLat)); map.on("zoom", () => readout(null)); readout(null);
-document.querySelectorAll("[data-base]").forEach(b => b.onclick = () => { for (const l of ["night", "sat", "dark"]) map.setLayoutProperty(l, "visibility", l === b.dataset.base ? "visible" : "none"); document.querySelectorAll("[data-base]").forEach(x => x.setAttribute("aria-pressed", x === b)); });
+document.querySelectorAll("button[data-base]").forEach(b => b.onclick = () => { for (const l of ["night", "sat", "dark"]) map.setLayoutProperty(l, "visibility", l === b.dataset.base ? "visible" : "none"); document.querySelectorAll("button[data-base]").forEach(x => x.setAttribute("aria-pressed", x === b)); });
 document.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => { mode = b.dataset.mode; sel = null; card.classList.remove("show"); document.querySelectorAll("[data-mode]").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); });
 
 function render() {
