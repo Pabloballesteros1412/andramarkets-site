@@ -218,7 +218,16 @@ def ais(prev, static_db, seconds):
     if not key:
         raise ValueError("AISSTREAM_API_KEY is not set")
     started = now_utc()
-    pos, static, n = asyncio.run(sample(key, seconds))
+    # aisstream sometimes leaves the opening handshake unanswered; a second or third knock usually gets in.
+    for attempt in range(3):
+        try:
+            pos, static, n = asyncio.run(sample(key, seconds))
+            break
+        except (TimeoutError, OSError) as e:
+            if attempt == 2:
+                raise
+            log(f"AIS: {type(e).__name__}: {e}; trying again", "warning")
+            time.sleep(10)
     if not pos:
         raise ValueError(f"aisstream: {n} messages and no positions")
     now = int(time.time())

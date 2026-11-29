@@ -73,7 +73,7 @@ def now_utc():
 
 
 def thermal(key, old):
-    pts = {}
+    pts, said = {}, []
     for src in SOURCES:
         try:
             raw = get(FIRMS.format(key=key, source=src), limit=200 * 1024 * 1024).decode("utf-8", "replace")
@@ -82,6 +82,7 @@ def thermal(key, old):
             continue
         if raw.lstrip().lower().startswith(("invalid", "error", "<")):
             raise ValueError(f"FIRMS {src}: {raw[:120].strip()}")
+        said.append(f"{src}: {len(raw)} bytes, {raw[:90].strip()!r}")  # what it answered, for when nothing is read
         for r in csv.DictReader(io.StringIO(raw)):
             try:
                 lat, lon, frp = float(r["latitude"]), float(r["longitude"]), float(r.get("frp") or 0)
@@ -94,7 +95,8 @@ def thermal(key, old):
             if k not in pts or frp > pts[k][2]:
                 pts[k] = [round(lon, 4), round(lat, 4), round(frp, 1), r.get("acq_date"), r.get("acq_time"), r.get("daynight")]
     if not pts:
-        raise ValueError("FIRMS returned no detections")
+        # A header and no rows, or a sentence in place of the file (a limit reached, a service paused): say which.
+        raise ValueError("FIRMS returned no detections; " + ("; ".join(said) or "no source answered"))
     points = list(pts.values())
     regions = {}
     for key_, name, why, w, s, e, n in REGIONS:
