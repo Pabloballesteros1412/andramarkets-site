@@ -4306,7 +4306,9 @@ def fx_page(a, newer, older):
 </main>"""
     return shell(title=f"{esc(a['headline'])}: Andra Markets FX analysis, {day_med(a['day'])}",
                  desc=esc(a["standfirst"] or f"The Andra Markets FX analysis for {day_long(a['day'])}."),
-                 body=body, home="../../", base="../../", path=f"fx/{a['date']}/")
+                 body=body, home="../../", base="../../", path=f"fx/{a['date']}/", published=a["date"],
+                 ld=ld_article(a["headline"], a["standfirst"] or f"The Andra Markets FX analysis for {day_long(a['day'])}.",
+                               a["date"], f"fx/{a['date']}/"))
 
 
 FX_RANGES = ["1M", "3M", "6M", "1Y"]
@@ -6800,7 +6802,7 @@ def live_page(companies):
     return shell(
         title="Companies: Andra Markets",
         desc="Any US-listed company: the live price, five years of results, margins, multiples, peers and news.",
-        body=body, home="../../", base="../../", path="companies/live/", scripts=("profile.js",))
+        body=body, home="../../", base="../../", path="companies/live/", scripts=("profile.js",), index=False)
 
 
 def profile_redirect():
