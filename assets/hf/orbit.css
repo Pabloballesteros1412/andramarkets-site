@@ -141,3 +141,4 @@ button{cursor:pointer}
 .months b{font-weight:500;color:var(--ink);font-size:12px;font-variant-numeric:tabular-nums}
 .hot div{display:grid;grid-template-columns:1fr auto;font-size:12.5px;padding:6px 16px;border-bottom:1px solid var(--line);color:var(--ink-2);font-variant-numeric:tabular-nums}.hot b{color:#ffcf7a;font-weight:500}
 .mode{gap:14px}
+.legal a{color:inherit;text-decoration:underline;text-underline-offset:2px}

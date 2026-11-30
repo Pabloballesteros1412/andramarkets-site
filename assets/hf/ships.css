@@ -129,3 +129,4 @@ button{cursor:pointer}
   .ro{display:none}
 }
 @media (prefers-reduced-motion:reduce){.live i,.cpm.is-on::after,.card.show{animation:none}}
+.legal a{color:inherit;text-decoration:underline;text-underline-offset:2px}
