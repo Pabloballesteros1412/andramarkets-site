@@ -237,3 +237,20 @@ jobs:
           except Exception as e:
               print(f"- Night lights: {e}")
           EOF
+
+  # Publish what was just collected: the quick rebuild (pages.yml with strip_only), on main only.
+  # GitHub starts scheduled runs late or not at all on this repository (the hourly rebuild in
+  # market-strip.yml did not fire once on the night of 29-30 Nov 2026), so the screens follow the
+  # collector instead of waiting for their own schedule.
+  publish:
+    needs: collect
+    if: ${{ always() && github.ref == 'refs/heads/main' && github.event_name != 'push' }}
+    uses: ./.github/workflows/pages.yml
+    with:
+      strip_only: true
+    secrets:
+      FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

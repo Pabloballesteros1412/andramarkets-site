@@ -71,7 +71,7 @@ document.querySelectorAll("button[data-base]").forEach(b => b.onclick = () => { 
 function kinds() { const el = document.getElementById("kinds"); el.innerHTML = MAKERS.map((k, i) => `<button aria-pressed="${on[i]}" data-k="${i}"><i style="background:${MCOL[i]}"></i>${k} <b>${counts[i]}</b></button>`).join("");
   el.querySelectorAll("button").forEach(b => b.onclick = () => { const i = +b.dataset.k; on[i] = !on[i]; b.setAttribute("aria-pressed", on[i]); map.setFilter("jets", ["in", ["get", "k"], ["literal", on.map((v, j) => v ? j : -1).filter(j => j >= 0)]]); inView(); }); }
 // jets within 50 km of an airfield and below 3,000 m, or on the ground: arriving, leaving or parked
-function hubJets(h) { return J.map((j, i) => [j, i]).filter(([j]) => km(j.lat, j.lon, h.lat, h.lon) <= 50 && (j.ground || (j.alt ?? 1e9) < 3000)); }
+function hubJets(h) { return J.map((j, i) => [j, i]).filter(([j]) => !j.age && km(j.lat, j.lon, h.lat, h.lon) <= 50 && (j.ground || (j.alt ?? 1e9) < 3000)); }
 function listHubs() { const rows = D.hubs.map(h => [h, hubJets(h).length, (dd.hubs || {})[h.code]]).sort((a, b) => b[1] - a[1]); const el = document.getElementById("list-cp");
   el.innerHTML = `<p class="note">Business jets within 50 km of each airfield and below 10,000 ft: arriving, leaving or on the ground with the transponder on.</p><div class="lh"><span>Airfield</span><span>Now</span><span>Day's avg, 15 km</span></div>` + rows.map(([h, n, a]) =>
     `<button class="row${selH === h ? " is-on" : ""}" data-c="${h.code}"><span class="n">${h.name}<span class="s">${h.code}</span></span><span class="r">${n}</span><span class="r dim">${a == null ? "[n/a]" : a.toFixed(1)}</span></button>`).join("");
