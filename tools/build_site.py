@@ -1131,6 +1131,8 @@ VIEW_TRANSITION = "@media (prefers-reduced-motion: no-preference){@view-transiti
 # simply fades. The expect link holds the first frame until main is parsed, title included.
 MOVE_BOOT = (
     "addEventListener('pagereveal',function(e){var v=e.viewTransition;if(!v)return;"
+    # a transition cut short (a second click, a map's own navigation) rejects ready: not an error
+    "v.ready.catch(function(){});"
     "v.types.add('enter');var n=null;"
     "try{n=JSON.parse(sessionStorage.getItem('andra-move'));sessionStorage.removeItem('andra-move')}catch(x){}"
     "if(!n||!(Date.now()-n.at<8000))return;if(n.back)v.types.add('back');"
@@ -1717,6 +1719,45 @@ def watch_redirect():
             f'<script>location.replace("../");</script>')
     return shell(title="Andra Markets", desc="Videos are no longer on this site.",
                  body=body, home="../", base="../", path="watch/", scene=False, index=False)
+
+
+# The page GitHub Pages serves for any address that does not exist (owner-approved
+# sketch, 30 Nov 2026): the inner-page look, a way into search and six ways back
+# in. Served at every depth, so every address in it starts from the root.
+NOT_FOUND_LINKS = (("Home", "Markets, tools and research", ""),
+                   ("Close notes", "The daily US market close", "reports/"),
+                   ("Calendar", "Economic releases and earnings", "calendar/"),
+                   ("Dashboards", "Rates, credit, volatility and more", "dashboards/"),
+                   ("Companies", "2,100 listed companies", "companies/"),
+                   ("Lab", "Calculators that run in your browser", "lab/"))
+
+
+def not_found_page():
+    links = "".join(f'<li><a href="/{u}"><span class="note-list__title">{t}</span><span class="note-list__desc">{d}</span>'
+                    f'{icon("arrow-right")}</a></li>' for t, d, u in NOT_FOUND_LINKS)
+    body = (f'<main id="main" class="page"><div class="wrap"><header class="page__head">'
+            f'<h1 class="page__title">This page does not exist</h1>'
+            f'<p class="lede">The address may be mistyped, or the page has moved. Search the site, or start from one of these.</p>'
+            f'</header><div class="page__body">'
+            f'<p data-open-search hidden><button class="link" type="button">Search the site {icon("arrow-right")}</button></p>'
+            f'<ol class="note-list">{links}</ol></div></div></main>')
+    return shell(title="Page not found: Andra Markets", desc="This page does not exist.",
+                 body=body, home="/", base="/", path="404.html", index=False)
+
+
+# Notes re-dated after publication: old session date -> right one. The run of
+# Saturday 3 Oct 2026 reported Friday 2 Oct's session (its closes and curve are
+# Friday's), so it lives under 2 Oct; old links follow it there.
+MOVED_NOTES = {"2026-10-03": "2026-10-02"}
+
+
+def moved_note_redirect(section, new):
+    """A note's old address in section (reports/ or chart-of-the-day/) sends readers to its new one."""
+    body = (f'<main id="main" class="page"><div class="wrap"><header class="page__head"><h1 class="page__title">Andra Markets</h1>'
+            f'<p class="lede">This page has moved. Go to <a class="link" href="../{new}/">the {new} edition</a>.</p></header></div></main>'
+            f'<script>location.replace("../{new}/");</script>')
+    return shell(title="Andra Markets", desc="This page has moved.",
+                 body=body, home="../../", base="../../", path=f"{section}{new}/", scene=False, index=False)
 
 
 # Lab tools: (slug, data-tool, title, description, how it works, assumptions).
@@ -3241,7 +3282,8 @@ def methodology():
            "is on the <a href=\"../calendar/#cl-src\">calendar page</a>.</p>")}
       {sec("limits", "Limits",
            ruled([
-               "No consensus forecasts: there is no reliable free source, so the calendar shows Previous and Actual only.",
+               "No consensus forecasts for economic releases: there is no reliable free source, so they show Previous and Actual only. "
+               "Earnings show the analysts' average EPS estimate from Yahoo Finance against the reported EPS.",
                "Breadth covers the Andra Markets watchlist of US large caps, not the whole market.",
                "Price changes leave out dividends. Futures roll to the next contract near expiry, which can add a small jump.",
                "Economic figures are revised after release. Dashboards show the latest vintage; the calendar's Actual is the first print.",
@@ -3630,7 +3672,7 @@ DATA_SOURCES = [
     ("Yahoo Finance", "https://finance.yahoo.com/",
      "Closing prices of equity indices, sector ETFs, volatility indices, currencies, commodity futures, credit ETFs, "
      "digital assets and the watchlist stocks; CBOT fed funds futures and the Cboe Treasury yield indices; earnings "
-     "dates, diluted EPS and market caps.",
+     "dates, reported EPS and analysts' EPS estimates, diluted EPS and market caps.",
      "Close notes, dashboards, Fed &amp; Rates, World, FX, calendar earnings, company pages, Simulators, "
      "Market history (S&amp;P 500 daily closes since 1927, ^GSPC)",
      "After each US close for the notes; at every deploy for the dashboards; every 15 minutes while the NYSE is "
@@ -3789,7 +3831,7 @@ def sources_page():
           <li>Every figure is dated and sourced, or it is a placeholder. Nothing is estimated to fill a gap.</li>
           <li>Each instrument is taken at its own official close.</li>
           <li>When a source fails, its last good figures stay up with their own date until the next good read.</li>
-          <li>No consensus forecasts: there is no reliable free source.</li>
+          <li>No consensus forecasts for economic releases: there is no reliable free source. Earnings carry the analysts' average EPS estimate from Yahoo Finance.</li>
         </ul>
         <p>How the figures become reports is in the <a href="../methodology/">methodology</a>. Data may be delayed or wrong: see the <a href="../legal/#data">legal notice</a>.</p>
       </section>
@@ -4303,7 +4345,8 @@ def fx_globe(rows):
         out.append({"iso": "dxy", "tag": "USD", "name": "US dollar", "geo": ["USA"], "lon": -98, "lat": 39, "ref": True,
                     "index": f'Dollar index {fx_level(d.get("last"), d.get("dec", 2))}', "d1": d.get("d1"),
                     "rows": [["Day", d.get("d1"), 2], ["Week", d.get("w1"), 2], ["Month", d.get("m1"), 1], ["Year", d.get("ytd"), 1]]})
-    return {"markets": out, "links": [], "goto": "fx-row-{id}", "hint": "Point at a country; a click goes to its pair in the table below.",
+    dates = [r["date"] for r in rows if r.get("date")]
+    return {"markets": out, "links": [], "asof": max(dates) if dates else "", "goto": "fx-row-{id}", "hint": "Point at a country; a click goes to its pair in the table below.",
             "tex": {k: f"{n}?v={ver(n)}" for k, n in (("day", "earth-day.jpg"), ("night", "earth-night.jpg"), ("topo", "earth-relief.jpg"))}}
 
 
@@ -4654,7 +4697,7 @@ def cal_row(e, sources, now):
         actual = ""
     if kind == "earnings":
         actual += cal_reaction(e, now)
-    label = "Year ago" if kind == "earnings" else "Previous"
+    label = "Estimate" if kind == "earnings" else "Previous"
     type_label = dict(CAL_TYPES)[kind]
     title = esc(e["title"])
     if e.get("url") and kind != "earnings":
@@ -4723,13 +4766,15 @@ def cal_sources_section(cal):
     return (f'<section class="cl__sources" aria-labelledby="cl-src"><h2 id="cl-src">Sources</h2>'
             f"<p>Every date and time comes from the publisher's own schedule, and every actual figure links to its "
             f"release. Previous is the last published figure; Actual is the first print, taken within a week of the "
-            f"release. No consensus forecasts: no free source is reliable enough. When a source fails, its last good "
+            f"release. No consensus forecasts for economic releases: no free source is reliable enough. When a source fails, its last good "
             f"copy stays, with its date.</p>"
             f"<p>Earnings are the next report of the companies of the S&amp;P 500 and the S&amp;P MidCap 400 (members from State "
             f"Street's SPY and MDY holdings), of the STOXX Europe 600 (members from iShares' holdings of its STOXX Europe 600 "
             f"ETF) and of the {MARKET_N['asia']} largest listed in Japan, Taiwan, South Korea, Hong Kong, mainland China and India, one "
-            f"listing each, ranked by market cap in dollars. Market caps, dates and diluted EPS from Yahoo Finance; EPS "
-            f"in the company's reporting currency, only when Yahoo has it. An estimated date is always marked as "
+            f"listing each, ranked by market cap in dollars. Market caps, dates and EPS from Yahoo Finance: for earnings, "
+            f"Previous is the analysts' average EPS estimate for the quarter and Actual the EPS the company reports, on "
+            f"its own adjusted basis, there on the day of the release; both in the company's reporting currency, only "
+            f"when Yahoo has them. An estimated date is always marked as "
             f"estimated, and a report time Yahoo does not give, or gives exactly on the market close, is never guessed. "
             f"The report type is read from the periods the company publishes EPS for, and left out when unclear. First "
             f"session is the stock's close-to-close move on the first full session after the report (the next session "
@@ -5260,7 +5305,7 @@ def co_ahead(cal, t, base):
         elif when:
             bits.append(f"Reports {when}")
         if e.get("previous"):
-            bits.append(f"a year earlier: {esc(e['previous'])}" + (f", {esc(e['prev_period'])}" if e.get("prev_period") else ""))
+            bits.append(f"analysts' estimate: {esc(e['previous'].replace('Est. ', ''))}" + (f", {esc(e['prev_period'])}" if e.get("prev_period") else ""))
         link = calendar_link(cal, d)
         title = "Quarterly results"
         if link:
@@ -5952,7 +5997,7 @@ def et_stamp(iso_time):
 
 def meeting_short(iso_day):
     d = dt.date.fromisoformat(iso_day)
-    return f"{d:%b} {d:%y}"
+    return f"{d:%b} '{d:%y}"  # "Dec '26": "Dec 26" read as a day
 
 
 def meeting_days(m):
@@ -6967,7 +7012,10 @@ def search_index(notes, companies=None, library=()):
         items.append({"g": "Reports", "t": r["title"], "m": f"{LIB_TYPE_NAME[r['type']]}, {day_med(r['day'])}",
                       "u": f"research/pdf/{r['slug']}.pdf", "k": r["summary"] + " " + " ".join(r["tags"])})
     for slug, _, title, desc, _, _ in LAB_TOOLS:
-        items.append({"g": "Pages", "t": title, "m": "Lab", "u": f"lab/{slug}/", "k": desc + " calculator"})
+        # the slug carries the short names readers type ("dcf"); a few more by hand
+        extra = {"yield-to-maturity": "ytm", "position-sizing": "var", "black-scholes": "greeks"}.get(slug, "")
+        items.append({"g": "Pages", "t": title, "m": "Lab", "u": f"lab/{slug}/",
+                      "k": f'{desc} calculator {slug.replace("-", " ")} {extra}'.strip()})
     for t in load_technicals():
         items.append({"g": "Pages", "t": html.unescape(t["name"]), "m": "Technical preparation",
                       "u": f"break-into-wall-street/technicals/{t['slug']}/",
@@ -7068,6 +7116,11 @@ def main():
     (OUT / "dashboards" / "index.html").write_text(dashboards_index())
     (OUT / "watch").mkdir(exist_ok=True)
     (OUT / "watch" / "index.html").write_text(watch_redirect())
+    (OUT / "404.html").write_text(not_found_page())
+    for old_day, new_day in MOVED_NOTES.items():
+        for section in ("reports/", "chart-of-the-day/"):
+            (OUT / section / old_day).mkdir(parents=True, exist_ok=True)
+            (OUT / section / old_day / "index.html").write_text(moved_note_redirect(section, new_day))
     (OUT / "fed-rates").mkdir(exist_ok=True)
     (OUT / "fed-rates" / "index.html").write_text(fedrates_page(load_fedrates()))
     (OUT / "break-into-wall-street").mkdir(exist_ok=True)
@@ -7212,7 +7265,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
              "interview-simulator", "firms", "application-tracker", "contact", "tools-map", "research-map", "markets", "live-markets",
-             "hedge-fund-data")
+             "hedge-fund-data", "404.html")
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.
 DATA_SCRIPTS = ("application/json", "application/ld+json")

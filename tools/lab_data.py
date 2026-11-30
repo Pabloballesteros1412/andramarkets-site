@@ -95,6 +95,8 @@ def closes(symbol, start):
     end = ((meta.get("currentTradingPeriod") or {}).get("regular") or {}).get("end")
     if end and time.time() < end + 1800:
         out.pop(dt.datetime.fromtimestamp(end + offset, dt.timezone.utc).date().isoformat(), None)
+    # No weekend sessions: Yahoo dates the Sunday-evening FX reopen on the weekend.
+    out = {d: c for d, c in out.items() if dt.date.fromisoformat(d).weekday() < 5}
     if len(out) < 40:
         raise ValueError(f"{symbol}: only {len(out)} closes")
     cur = meta.get("currency")

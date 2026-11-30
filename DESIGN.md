@@ -350,6 +350,9 @@ Dashboard tiles, question cards and the chart of the day's figure carry one `--r
 - **From one section to another:** a view transition across pages (`VIEW_TRANSITION`, type `section`; Chrome, Edge and Safari, others change page as before). The header keeps its place, the page going fades and the next one rises into place; from the open menu, the section's name flies into the new page's title. `assets/site.js` leaves `andra-move` in `sessionStorage` for it.
 - **Fallbacks:** reduced motion, a link opened in a new tab or window, and a PDF all go straight to the page.
 
+### Page not found (`404.html`, owner-approved sketch, 30 Nov 2026)
+- GitHub Pages serves it for any address that does not exist, at any depth, so every address in it starts from the root (`base="/"`). The inner-page look: the title "This page does not exist", a lede, "Search the site" (a word with an arrow, a `button.link` with no box, shown only with JS, which opens the header's search), then six hairline rows from `note-list` (title, a line of description, arrow): Home, Close notes, Calendar, Dashboards, Companies, Lab. Kept out of the sitemap.
+
 ### The horse
 - **Brand mark:** the transparent mark (`assets/andra-mark-dark.png`) beside the wordmark in the header and the footer, and on the homepage's header. Height one line of the wordmark, width auto.
 - **Homepage:** the engraving, formed from particles and then shown as itself, beside the statement (see Homepage). It is the only place the horse is shown large.

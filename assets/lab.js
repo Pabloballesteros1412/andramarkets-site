@@ -71,8 +71,17 @@
       var l = page.querySelector('label[for="' + b.id + '"]');
       return l ? l.firstChild.textContent.trim() : b.id;
     });
-    status.textContent = "Check " + names.join(", ") + ": each must be within its range.";
+    var ranges = Array.prototype.map.call(bad, function (b) { return b.min + " to " + b.max; });
+    status.textContent = "Check " + names.map(function (n, i) { return n + " (" + ranges[i] + ")"; }).join(", ") +
+      ". The results show again once every input is in range.";
+    clearOut();
     return true;
+  }
+  // An old result left on screen would read as the answer to the new inputs.
+  function clearOut() {
+    if (result) result.innerHTML = "";
+    if (plot) Array.prototype.forEach.call(plot.querySelectorAll("svg"), function (s) { s.remove(); });
+    if (readout) readout.textContent = "";
   }
 
   // Round tick values inside [lo, hi]: steps of 1, 2, 2.5 or 5 times a power of ten.
@@ -284,6 +293,7 @@
     if (st.two && k2 <= k1) {
       document.getElementById("o-k2").setAttribute("aria-invalid", "true");
       status.textContent = "The higher strike must be above the lower strike.";
+      clearOut();
       return;
     }
     var T = days / 365, r = rate / 100, s = vol / 100;
@@ -508,6 +518,7 @@
     var lo = -5, hi = 60;
     if (bondPrice(100, cpn, hi, years, f).price > price || bondPrice(100, cpn, lo, years, f).price < price) {
       status.textContent = "No yield between −5% and 60% gives that price. Check the price.";
+      clearOut();
       return;
     }
     for (var k = 0; k < 100; k++) {
@@ -598,6 +609,7 @@
     if (gt >= r) {
       document.getElementById("d-gt").setAttribute("aria-invalid", "true");
       status.textContent = "Growth after year 10 must be below the discount rate, or the value is infinite.";
+      clearOut();
       return;
     }
     var xs = [], flows = [], pvs = [], c = fcf, pv = 0;
@@ -638,6 +650,7 @@
     if (stop >= entry) {
       document.getElementById("v-stop").setAttribute("aria-invalid", "true");
       status.textContent = "The stop must be below the entry price (a long position).";
+      clearOut();
       return;
     }
     var atRisk = acct * risk / 100, shares = Math.floor(atRisk / (entry - stop));
@@ -694,7 +707,7 @@
       ["Value, money of the day", num(end, 0), "After " + years + " year" + (years === 1 ? "" : "s")],
       ["Value, today's money", num(endReal, 0), "What it can buy at today's prices"],
       ["Purchasing power lost", num(end - endReal, 0), end > 0 ? num((1 - endReal / end) * 100, 0) + "% of the end value" : ""],
-      ["Prices after " + years + " years", "×" + num(Math.pow(1 + inf / 100, years), 2), "At " + num(inf, 1) + "% a year"],
+      ["Prices after " + years + " year" + (years === 1 ? "" : "s"), "×" + num(Math.pow(1 + inf / 100, years), 2), "At " + num(inf, 1) + "% a year"],
     ]);
     draw({
       xs: xs,
@@ -949,6 +962,7 @@
     });
     if (!tot) {
       status.textContent = "Give at least one company a weight above zero.";
+      clearOut();
       return;
     }
     if (custom && Math.abs(tot - 100) > 0.05) status.textContent = "Weights add to " + num(tot, 1) + "%: scaled to 100%.";

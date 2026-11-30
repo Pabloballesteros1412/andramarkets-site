@@ -18,6 +18,11 @@ on:
     - cron: "52 16 * * 1-5"
     # After the Tokyo close (3:30 pm JST, 06:30 UTC all year).
     - cron: "52 6 * * 1-5"
+    # Outside those hours, every hour, so the Hedge Fund Data screens (collected every
+    # half hour into the cache) are never more than about 90 minutes old: weekday
+    # nights, and all weekend (owner, 29 Nov 2026).
+    - cron: "41 0-12,22-23 * * 1-5"
+    - cron: "41 * * * 0,6"
   workflow_dispatch:
 
 permissions:
@@ -47,6 +52,7 @@ jobs:
         run: |
           case "$SCHEDULE" in
             "") echo "due=true" >> "$GITHUB_OUTPUT" ;;  # run by hand
+            "41 0-12,22-23 * * 1-5"|"41 * * * 0,6") echo "due=true" >> "$GITHUB_OUTPUT" ;;  # the hourly rebuild
             "52 16 * * 1-5") python3 tools/strip_data.py --due europe >> "$GITHUB_OUTPUT" ;;
             "52 6 * * 1-5") python3 tools/strip_data.py --due asia >> "$GITHUB_OUTPUT" ;;
             *) python3 tools/strip_data.py --due us >> "$GITHUB_OUTPUT" ;;

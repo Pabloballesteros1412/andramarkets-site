@@ -279,6 +279,11 @@ jobs:
           restore-keys: crypto-
       - name: Fetch crypto
         if: ${{ !inputs.strip_only }}
+        # CoinGecko's public limit can hold this step for hours (30 Nov: still running after 40 minutes, against
+        # about 15 normally), and the whole site waits behind it. Past 25 minutes the deploy goes on with the
+        # last copy restored above.
+        timeout-minutes: 25
+        continue-on-error: true
         run: python3 tools/crypto_data.py
       - name: Save crypto
         if: ${{ !inputs.strip_only }}
@@ -364,7 +369,7 @@ jobs:
       - name: Stage site
         run: |
           mkdir _site
-          cp -r index.html methodology reports dashboards calendar assets _site/
+          cp -r index.html 404.html methodology reports dashboards calendar assets _site/
           if [ -d companies ]; then cp -r companies _site/; fi
           cp -r watch _site/
           cp -r learn _site/

@@ -252,6 +252,9 @@
     page.querySelector(".pa__out").classList.remove("is-empty");
     var msg = "";
     if (mode === "w" && Math.abs(tot - 100) > 0.05) msg = "The weights add up to " + num(tot, tot % 1 ? 1 : 0) + "%. The figures treat them as shares of the whole, scaled to 100%.";
+    var neg = picked.filter(function (h) { return h.v < 0; });
+    if (neg.length) msg += (msg ? " " : "") + "Short positions are not modelled: " + neg.map(function (h) { return by[h.s].n; }).join(", ") +
+      " counted as zero.";
     if (win === "3Y" && latest >= 0 && latest < cs.length && first > 30) msg += (msg ? " " : "") + cs[latest].n + " has prices only from " + dayLabel(axisDate(first)) + ", so the period starts there.";
     status.textContent = msg;
 

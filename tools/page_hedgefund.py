@@ -49,6 +49,27 @@ def predictions(site):
     return {"fetched": {k: v["fetched"] for k, v in d["venues"].items()}, "ev": ev} if len(ev) >= 20 else None
 
 
+def federal_holidays(year):
+    """US federal holidays (as observed), the days the CFTC is shut."""
+    def nth(month, wd, n):  # n-th weekday of the month; n=-1 is the last
+        d = dt.date(year, month, 1) if n > 0 else dt.date(year + month // 12, month % 12 + 1, 1) - dt.timedelta(days=7)
+        return d + dt.timedelta(days=(wd - d.weekday()) % 7 + 7 * (n - 1 if n > 0 else 0))
+    def obs(d):
+        return d - dt.timedelta(days=1) if d.weekday() == 5 else d + dt.timedelta(days=1) if d.weekday() == 6 else d
+    return {obs(dt.date(year, 1, 1)), nth(1, 0, 3), nth(2, 0, 3), nth(5, 0, -1), obs(dt.date(year, 6, 19)),
+            obs(dt.date(year, 7, 4)), nth(9, 0, 1), nth(10, 0, 2), obs(dt.date(year, 11, 11)), nth(11, 3, 4),
+            obs(dt.date(year, 12, 25))}
+
+
+def cot_release(tuesday):
+    """When the CFTC publishes the report on positions held on this Tuesday: the Friday after, or the Monday
+    after that when a federal holiday falls in the week (as in Thanksgiving week)."""
+    mon = tuesday - dt.timedelta(days=tuesday.weekday()) + dt.timedelta(days=7)
+    week = [tuesday + dt.timedelta(days=i) for i in range(-1, 4)]
+    hol = federal_holidays(tuesday.year) | federal_holidays(tuesday.year + 1)
+    return mon if any(d in hol for d in week) else tuesday + dt.timedelta(days=3)
+
+
 def positioning(site):
     d = cache(site, "positioning.json") or {}
     cot, sh = d.get("cot") or {}, d.get("short") or {}
@@ -59,7 +80,8 @@ def positioning(site):
     for k, v in sh["shares"].items():
         by = {x[0]: x[1] for x in v["series"]}
         shares[k] = {"r": [by.get(x) for x in dates], "v": v["series"][-1][2], "a": v["avg"]}
-    return {"asof": cot["as_of"], "dates": dates, "mkt": [m[1] for m in sh["market"]], "sh": shares,
+    nxt = cot_release(dt.date.fromisoformat(cot["as_of"]) + dt.timedelta(days=7))
+    return {"asof": cot["as_of"], "next": nxt.isoformat(), "dates": dates, "mkt": [m[1] for m in sh["market"]], "sh": shares,
             "cot": [{"n": c["name"], "g": c["group"], "p": c["percentile_3y"], "w": [x[:6] for x in c["weeks"]]} for c in cot["contracts"]]}
 
 
@@ -204,7 +226,7 @@ def tile_orbit(d):
 
 
 def tile_jets(d):
-    return f'{len(d["jets"]):,}', "business jets tracked", "bars", sorted(d["by_region"].values(), reverse=True), "Aircraft by region, now"
+    return f'{sum(1 for j in d["jets"] if not j[7]):,}', "business jets heard now", "bars", sorted(d["by_region"].values(), reverse=True), "Aircraft by region, now"
 
 
 def tile_attention(d):
