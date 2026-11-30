@@ -3258,7 +3258,8 @@ def methodology():
            "is on the <a href=\"../calendar/#cl-src\">calendar page</a>.</p>")}
       {sec("limits", "Limits",
            ruled([
-               "No consensus forecasts: there is no reliable free source, so the calendar shows Previous and Actual only.",
+               "No consensus forecasts for economic releases: there is no reliable free source, so they show Previous and Actual only. "
+               "Earnings show the analysts' average EPS estimate from Yahoo Finance against the reported EPS.",
                "Breadth covers the Andra Markets watchlist of US large caps, not the whole market.",
                "Price changes leave out dividends. Futures roll to the next contract near expiry, which can add a small jump.",
                "Economic figures are revised after release. Dashboards show the latest vintage; the calendar's Actual is the first print.",
@@ -3647,7 +3648,7 @@ DATA_SOURCES = [
     ("Yahoo Finance", "https://finance.yahoo.com/",
      "Closing prices of equity indices, sector ETFs, volatility indices, currencies, commodity futures, credit ETFs, "
      "digital assets and the watchlist stocks; CBOT fed funds futures and the Cboe Treasury yield indices; earnings "
-     "dates, diluted EPS and market caps.",
+     "dates, reported EPS and analysts' EPS estimates, diluted EPS and market caps.",
      "Close notes, dashboards, Fed &amp; Rates, World, FX, calendar earnings, company pages, Simulators, "
      "Market history (S&amp;P 500 daily closes since 1927, ^GSPC)",
      "After each US close for the notes; at every deploy for the dashboards; every 15 minutes while the NYSE is "
@@ -3729,7 +3730,7 @@ def sources_page():
           <li>Every figure is dated and sourced, or it is a placeholder. Nothing is estimated to fill a gap.</li>
           <li>Each instrument is taken at its own official close.</li>
           <li>When a source fails, its last good figures stay up with their own date until the next good read.</li>
-          <li>No consensus forecasts: there is no reliable free source.</li>
+          <li>No consensus forecasts for economic releases: there is no reliable free source. Earnings carry the analysts' average EPS estimate from Yahoo Finance.</li>
         </ul>
         <p>How the figures become reports is in the <a href="../methodology/">methodology</a>. Data may be delayed or wrong: see the <a href="../legal/#data">legal notice</a>.</p>
       </section>
@@ -4593,7 +4594,7 @@ def cal_row(e, sources, now):
         actual = ""
     if kind == "earnings":
         actual += cal_reaction(e, now)
-    label = "Year ago" if kind == "earnings" else "Previous"
+    label = "Estimate" if kind == "earnings" else "Previous"
     type_label = dict(CAL_TYPES)[kind]
     title = esc(e["title"])
     if e.get("url") and kind != "earnings":
@@ -4662,13 +4663,15 @@ def cal_sources_section(cal):
     return (f'<section class="cl__sources" aria-labelledby="cl-src"><h2 id="cl-src">Sources</h2>'
             f"<p>Every date and time comes from the publisher's own schedule, and every actual figure links to its "
             f"release. Previous is the last published figure; Actual is the first print, taken within a week of the "
-            f"release. No consensus forecasts: no free source is reliable enough. When a source fails, its last good "
+            f"release. No consensus forecasts for economic releases: no free source is reliable enough. When a source fails, its last good "
             f"copy stays, with its date.</p>"
             f"<p>Earnings are the next report of the companies of the S&amp;P 500 and the S&amp;P MidCap 400 (members from State "
             f"Street's SPY and MDY holdings), of the STOXX Europe 600 (members from iShares' holdings of its STOXX Europe 600 "
             f"ETF) and of the {MARKET_N['asia']} largest listed in Japan, Taiwan, South Korea, Hong Kong, mainland China and India, one "
-            f"listing each, ranked by market cap in dollars. Market caps, dates and diluted EPS from Yahoo Finance; EPS "
-            f"in the company's reporting currency, only when Yahoo has it. An estimated date is always marked as "
+            f"listing each, ranked by market cap in dollars. Market caps, dates and EPS from Yahoo Finance: for earnings, "
+            f"Previous is the analysts' average EPS estimate for the quarter and Actual the EPS the company reports, on "
+            f"its own adjusted basis, there on the day of the release; both in the company's reporting currency, only "
+            f"when Yahoo has them. An estimated date is always marked as "
             f"estimated, and a report time Yahoo does not give, or gives exactly on the market close, is never guessed. "
             f"The report type is read from the periods the company publishes EPS for, and left out when unclear. First "
             f"session is the stock's close-to-close move on the first full session after the report (the next session "
@@ -5199,7 +5202,7 @@ def co_ahead(cal, t, base):
         elif when:
             bits.append(f"Reports {when}")
         if e.get("previous"):
-            bits.append(f"a year earlier: {esc(e['previous'])}" + (f", {esc(e['prev_period'])}" if e.get("prev_period") else ""))
+            bits.append(f"analysts' estimate: {esc(e['previous'].replace('Est. ', ''))}" + (f", {esc(e['prev_period'])}" if e.get("prev_period") else ""))
         link = calendar_link(cal, d)
         title = "Quarterly results"
         if link:
