@@ -279,6 +279,16 @@ ul {
   text-decoration-color: var(--rule-strong);
 }
 
+/* A link that acts in the page (the page not found's "Search the site"): a word, no box. */
+button.link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-family: inherit;
+  cursor: pointer;
+}
+
 .link .icon {
   transition: transform 200ms var(--ease-out);
 }
@@ -3515,7 +3525,8 @@ html.js .nav__group.is-open .nav__intro > :nth-child(2) {
 
 /* Close note archive and report pages (DESIGN.md: Note archive, Report page) */
 
-.note-list time {
+.note-list time,
+.note-list__desc {
   color: var(--ink-2);
   font-variant-numeric: tabular-nums;
 }
@@ -3999,7 +4010,8 @@ html.js .nav__group.is-open .nav__intro > :nth-child(2) {
 }
 
 @media (max-width: 640px) {
-  .note-list a > time {
+  .note-list a > time,
+  .note-list a > .note-list__desc {
     font-size: 0.8125rem;
   }
   .report__share .btn {

@@ -968,3 +968,11 @@
     document.execCommand("insertText", false, e.data.replace(/,/g, "."));
   }, true);
 })();
+
+// "Search the site" on the page not found opens the header's search.
+(function () {
+  var p = document.querySelector("[data-open-search]"), btn = document.querySelector(".search-btn");
+  if (!p || !btn) return;
+  p.hidden = false;
+  p.querySelector("button").addEventListener("click", function () { btn.click(); });
+})();

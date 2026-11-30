@@ -1721,6 +1721,30 @@ def watch_redirect():
                  body=body, home="../", base="../", path="watch/", scene=False, index=False)
 
 
+# The page GitHub Pages serves for any address that does not exist (owner-approved
+# sketch, 30 Nov 2026): the inner-page look, a way into search and six ways back
+# in. Served at every depth, so every address in it starts from the root.
+NOT_FOUND_LINKS = (("Home", "Markets, tools and research", ""),
+                   ("Close notes", "The daily US market close", "reports/"),
+                   ("Calendar", "Economic releases and earnings", "calendar/"),
+                   ("Dashboards", "Rates, credit, volatility and more", "dashboards/"),
+                   ("Companies", "2,100 listed companies", "companies/"),
+                   ("Lab", "Calculators that run in your browser", "lab/"))
+
+
+def not_found_page():
+    links = "".join(f'<li><a href="/{u}"><span class="note-list__title">{t}</span><span class="note-list__desc">{d}</span>'
+                    f'{icon("arrow-right")}</a></li>' for t, d, u in NOT_FOUND_LINKS)
+    body = (f'<main id="main" class="page"><div class="wrap"><header class="page__head">'
+            f'<h1 class="page__title">This page does not exist</h1>'
+            f'<p class="lede">The address may be mistyped, or the page has moved. Search the site, or start from one of these.</p>'
+            f'</header><div class="page__body">'
+            f'<p data-open-search hidden><button class="link" type="button">Search the site {icon("arrow-right")}</button></p>'
+            f'<ol class="note-list">{links}</ol></div></div></main>')
+    return shell(title="Page not found: Andra Markets", desc="This page does not exist.",
+                 body=body, home="/", base="/", path="404.html", index=False)
+
+
 # Notes re-dated after publication: old session date -> right one. The run of
 # Saturday 3 Oct 2026 reported Friday 2 Oct's session (its closes and curve are
 # Friday's), so it lives under 2 Oct; old links follow it there.
@@ -7013,6 +7037,7 @@ def main():
     (OUT / "dashboards" / "index.html").write_text(dashboards_index())
     (OUT / "watch").mkdir(exist_ok=True)
     (OUT / "watch" / "index.html").write_text(watch_redirect())
+    (OUT / "404.html").write_text(not_found_page())
     for old_day, new_day in MOVED_NOTES.items():
         for section in ("reports/", "chart-of-the-day/"):
             (OUT / section / old_day).mkdir(parents=True, exist_ok=True)
@@ -7161,7 +7186,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
              "interview-simulator", "firms", "application-tracker", "contact", "tools-map", "research-map", "markets", "live-markets",
-             "hedge-fund-data")
+             "hedge-fund-data", "404.html")
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.
 DATA_SCRIPTS = ("application/json", "application/ld+json")
