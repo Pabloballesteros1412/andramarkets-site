@@ -259,11 +259,22 @@ def moves(closes):
     return out
 
 
+# Pegged currencies: (low, high) of the band. Yahoo's feed for some Gulf pegs
+# carries prints far off the peg (USD/SAR at 3.63, USD/QAR jumping between 3.64
+# and 3.51), which would show as moves that never happened, so they are dropped.
+PEGS = {"SAR=X": (3.73, 3.77), "QAR=X": (3.62, 3.66), "AED=X": (3.66, 3.68), "HKD=X": (7.75, 7.85)}
+
+
 def market(cache):
     rows, bad, hist = {}, [], {}
     for key, name, sym, group, quote, dec in PAIRS:
         try:
             closes = yahoo(sym, "2y")
+            if sym in PEGS:
+                lo, hi = PEGS[sym]
+                closes = [(d, c) for d, c in closes if lo <= c <= hi]
+                if not closes:
+                    raise ValueError("no close inside the peg band")
             rows[key] = {"name": name, "group": group, "quote": quote, "dec": dec, **moves(closes)}
             hist[key] = closes
         except Exception as e:  # noqa: BLE001  a pair keeps its last row and history

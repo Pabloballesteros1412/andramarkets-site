@@ -348,6 +348,33 @@ def pdf_checks(pdf, hold):
     return edition, figure_check
 
 
+def prior_session(day):
+    d = day - dt.timedelta(days=1)
+    while nyse.is_trading_day(d) is False:
+        d -= dt.timedelta(days=1)
+    return d
+
+
+def expected_lag(facts, key, day):
+    """True for an off-session print whose date is off by design, which the note
+    states: FRED publishes the Treasury curve, real yields and breakevens the
+    next morning, so they carry the prior session's date; crypto trades round
+    the clock and is dated a day either side of the New York session."""
+    for block in ("treasury_curve", "breakevens", "digital"):
+        rows = facts.get(block) if isinstance(facts.get(block), list) else []
+        row = next((r for r in rows if isinstance(r, dict) and r.get("key") == key), None)
+        if row is None:
+            continue
+        try:
+            printed = dt.date.fromisoformat(str(row.get("date"))[:10])
+        except ValueError:
+            return False
+        if block == "digital":
+            return abs((printed - day).days) <= 1
+        return printed == prior_session(day)
+    return False
+
+
 def check(stamp, files, artifact, today):
     """Build the note record. Returns (record, hold_reasons) or raises Rejected."""
     try:
@@ -423,7 +450,9 @@ def check(stamp, files, artifact, today):
     if off is not None and not isinstance(off, list):
         hold.append("The facts file's series_off_session is not a list, so the "
                     "print dates could not be confirmed.")
-    elif off:
+    else:
+        off = [k for k in (off or []) if not expected_lag(facts, k, day)]
+    if off:
         keys = ", ".join(clean_text(str(k))[:20] for k in off)
         hold.append(f"Prints from another session: {keys} "
                     f"{'is' if len(off) == 1 else 'are'} not dated {day}, so the note would mix dates.")

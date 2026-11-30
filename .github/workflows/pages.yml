@@ -362,7 +362,7 @@ jobs:
       - name: Stage site
         run: |
           mkdir _site
-          cp -r index.html methodology reports dashboards calendar assets _site/
+          cp -r index.html 404.html methodology reports dashboards calendar assets _site/
           if [ -d companies ]; then cp -r companies _site/; fi
           cp -r watch _site/
           cp -r learn _site/

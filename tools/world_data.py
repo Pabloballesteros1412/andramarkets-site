@@ -38,7 +38,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dashboard_data import log, yahoo  # noqa: E402
+from dashboard_data import log, months_back, yahoo  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache" / "world" / "world.json"
@@ -202,7 +202,7 @@ def market_figures(m):
     weeks = [by.get(on_or_before(friday - dt.timedelta(weeks=k))) for k in range(52, -1, -1)]
     if all(weeks):
         out["wk"] = {"v": 0, "date": friday.isoformat(), "r": [round(math.log(b / a), 5) for a, b in zip(weeks, weeks[1:])]}
-    m1 = on_or_before(last_d - dt.timedelta(days=30))
+    m1 = on_or_before(months_back(last_d, 1))  # as the dashboards count a month
     ye = on_or_before(dt.date(last_d.year - 1, 12, 31))
     if m1:
         out["ret1m"] = {"v": round((last / by[m1] - 1) * 100, 2), "date": last_d.isoformat(), "from": m1.isoformat()}

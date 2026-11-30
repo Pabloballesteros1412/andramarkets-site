@@ -28,6 +28,7 @@ import datetime as dt
 import html
 import io
 import json
+import math
 import os
 import re
 import sys
@@ -1427,6 +1428,28 @@ class Yahoo:
         return sorted(out["quarterlyDilutedEPS"]), sorted(out["annualDilutedEPS"]), cur
 
 
+    def eps_adjusted(self, symbol):
+        """([(fiscal quarter end, adjusted EPS, analysts' estimate)], the estimate for the
+        quarter to be reported next, currency), from the company's own earnings releases
+        as Yahoo carries them: the figures the market compares on the day."""
+        r = self.json(f"https://query2.finance.yahoo.com/v10/finance/quoteSummary/{urllib.parse.quote(symbol)}"
+                      "?modules=earnings")["quoteSummary"]["result"][0].get("earnings") or {}
+        chart = r.get("earningsChart") or {}
+
+        def raw(x):
+            x = x.get("raw") if isinstance(x, dict) else x
+            return float(x) if isinstance(x, (int, float)) and math.isfinite(x) else None
+        rows = []
+        for q in chart.get("quarterly") or []:
+            end = q.get("periodEndDate")
+            end = end.get("fmt") if isinstance(end, dict) else end
+            try:
+                rows.append((dt.date.fromisoformat(str(end)[:10]), raw(q.get("actual")), raw(q.get("estimate"))))
+            except ValueError:
+                continue
+        return sorted(rows), raw(chart.get("currentQuarterEstimate")), r.get("financialCurrency")
+
+
 def company(name):
     """One key per company across share classes ('Alphabet Inc.' for GOOGL and GOOG)."""
     return re.sub(r"\b(class [a-z]|cl [a-z]|inc|corp|corporation|co|plc|ltd|limited|new|ag|se|sa|nv|asa|ab)\b|[^a-z0-9 ]",
@@ -1886,15 +1909,6 @@ def quarter_ends(obs):
     return ends
 
 
-def near(obs, day, days):
-    hits = [(abs((d - day).days), d, v) for d, v in obs if abs((d - day).days) <= days]
-    return min(hits)[1:] if hits else None
-
-
-def year_before(d):
-    return d.replace(year=d.year - 1) if not (d.month == 2 and d.day == 29) else d - dt.timedelta(days=366)
-
-
 def period_end(day, fye_month):
     """The fiscal period a report on day covers: the last quarter end (in the
     company's fiscal calendar) at least ten days before it."""
@@ -1946,15 +1960,26 @@ class Budget:
         return True
 
 
+EPS_BASIS = "adjusted"  # events filled on the older basis (year-ago GAAP EPS) are read again
+
+
 def earnings_values(events, yahoo, now, budget=None):
-    """Report type, year-ago diluted EPS, and the reported figure once Yahoo has it,
-    in the company's reporting currency. A report still ahead that already has
-    its year-ago figure is not asked again: that figure does not change. The
-    longest-waiting reports go first."""
+    """Report type, the analysts' EPS estimate for the quarter reported, and the
+    company's EPS for it once reported (owner, 30 Nov 2026: estimate against
+    actual, both on the company's adjusted basis, which Yahoo has on the day of
+    the release; the diluted GAAP figure waits weeks for the filing). In the
+    company's reporting currency. A report still ahead that has its estimate is
+    asked again only every three days. The longest-waiting reports go first."""
     budget = budget or Budget(YAHOO_BUDGET)
     todo = []
     for e in events:
-        if e.get("kind") != "earnings" or "actual" in e:
+        if e.get("kind") != "earnings":
+            continue
+        if e.get("eps_basis") != EPS_BASIS:
+            for k in ("previous", "prev_period", "actual", "actual_seen", "eps_seen"):
+                e.pop(k, None)
+            e["eps_basis"] = EPS_BASIS
+        if "actual" in e:
             continue
         day = dt.date.fromisoformat(e.get("local_day") or e["date"])
         if (now.date() - day).days > 21:
@@ -1968,30 +1993,32 @@ def earnings_values(events, yahoo, now, budget=None):
         if not budget.spend():
             continue
         try:
-            qobs, aobs, cur = yahoo.eps(e["ticker"])
+            if not e.get("report_type"):
+                qobs, aobs, _ = yahoo.eps(e["ticker"])
+                fye = aobs[-1][0].month if aobs else (qobs[-1][0].month if qobs else 12)
+                kind = report_type(qobs, aobs, period_end(day, fye))
+                if kind:
+                    e["report_type"] = kind
+                if not budget.spend():
+                    continue
+            rows, ahead, cur = yahoo.eps_adjusted(e["ticker"])
         except Exception as err:  # noqa: BLE001
             log(f"eps {e['ticker']}: {type(err).__name__}: {err}", "warning")
             continue
         e["eps_seen"] = now.date().isoformat()
-        fye = aobs[-1][0].month if aobs else (qobs[-1][0].month if qobs else 12)
-        end = period_end(day, fye)
-        kind = report_type(qobs, aobs, end)
-        if kind:
-            e["report_type"] = kind
+        if e.get("report_type") in ("Half-year results", "Trading update"):
+            continue  # Yahoo holds no half-year or interim EPS
         code = cur or e.get("currency") or ""
         cur = "" if e.get("market", "us") == "us" else f" {code}".rstrip()
         dec = 0 if code == "KRW" else 2
-        series, label = (aobs, "year") if kind == "Full-year results" and not qobs else (qobs, "quarter")
-        if kind in ("Half-year results", "Trading update") or not end:
-            continue  # Yahoo holds no half-year or interim EPS
-        ago = near(series, year_before(end), 20)
-        if ago:
-            e["previous"] = f"EPS {unsigned(ago[1], dec)}{cur}"
-            e["prev_period"] = f"{label} to {cal.month_abbr[ago[0].month]} {ago[0].year}"
-        if now.date() >= day:
-            got = near(series, end, 10)
-            if got:
-                e["actual"], e["actual_seen"] = f"EPS {unsigned(got[1], dec)}{cur}", now.isoformat(timespec="seconds")
+        # The quarter this report covers: the last one Yahoo lists that ended 10 to 120 days before it.
+        row = next((r for r in reversed(rows) if dt.timedelta(days=10) <= day - r[0] <= dt.timedelta(days=120)), None)
+        estimate = row[2] if row else ahead
+        if estimate is not None:
+            e["previous"] = f"Est. EPS {unsigned(estimate, dec)}{cur}"
+            e["prev_period"] = f"quarter to {cal.month_abbr[row[0].month]} {row[0].year}" if row else ""
+        if now.date() >= day and row and row[1] is not None:
+            e["actual"], e["actual_seen"] = f"EPS {unsigned(row[1], dec)}{cur}", now.isoformat(timespec="seconds")
 
 
 def first_session(closes, day, timing):
@@ -2155,8 +2182,8 @@ def main():
 
 def keep_results(events, path):
     """A lasting record of reported results, for a simulator to come (Earnings reaction; owner, 25 Nov 2026): the
-    calendar drops an event a few weeks after its date, so each earnings event that has its EPS, the EPS of the same
-    quarter a year before and its first-session move is copied to .cache/calendar/results.json, kept by the same
+    calendar drops an event a few weeks after its date, so each earnings event that has its EPS, the analysts' estimate
+    for it (before 30 Nov 2026, eps_basis absent: the diluted EPS of the same quarter a year before) and its first-session move is copied to .cache/calendar/results.json, kept by the same
     workflow cache. Never published; a failure here never stops the fetch."""
     try:
         try:
@@ -2166,7 +2193,7 @@ def keep_results(events, path):
         for e in events.values():
             if e.get("kind") == "earnings" and e.get("actual") and e.get("previous") and (e.get("reaction") or {}).get("move") is not None:
                 kept[e["id"]] = {k: e.get(k) for k in ("company", "ticker", "country", "market", "date", "actual", "previous",
-                                                       "prev_period", "report_type", "reaction")}
+                                                       "prev_period", "report_type", "reaction", "eps_basis")}
         path.write_text(json.dumps(kept, indent=1, sort_keys=True), encoding="utf-8")
         print(f"{len(kept)} reported results on record")
     except Exception as e:  # noqa: BLE001
