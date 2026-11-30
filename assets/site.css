@@ -6800,6 +6800,8 @@ html:not(.js) .pw-js { display: none; }
 }
 
 .sim-intro > div {
+  width: 100%;
+  min-width: 0;
   max-width: 34rem;
   padding: clamp(20px, 3vw, 32px);
   background: color-mix(in srgb, var(--ground) 92%, transparent);
@@ -8434,3 +8436,8 @@ a.cb-bank .icon { width: 0.9em; height: 0.9em; transition: transform 200ms var(-
 }
 
 /* ==== end Application tracker ==== */
+
+/* A long call to action wraps on a phone instead of widening the page. */
+.mh__acts .btn {
+  white-space: normal;
+}

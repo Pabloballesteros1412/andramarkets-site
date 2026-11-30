@@ -1131,6 +1131,8 @@ VIEW_TRANSITION = "@media (prefers-reduced-motion: no-preference){@view-transiti
 # simply fades. The expect link holds the first frame until main is parsed, title included.
 MOVE_BOOT = (
     "addEventListener('pagereveal',function(e){var v=e.viewTransition;if(!v)return;"
+    # a transition cut short (a second click, a map's own navigation) rejects ready: not an error
+    "v.ready.catch(function(){});"
     "v.types.add('enter');var n=null;"
     "try{n=JSON.parse(sessionStorage.getItem('andra-move'));sessionStorage.removeItem('andra-move')}catch(x){}"
     "if(!n||!(Date.now()-n.at<8000))return;if(n.back)v.types.add('back');"
@@ -6904,7 +6906,10 @@ def search_index(notes, companies=None, library=()):
         items.append({"g": "Reports", "t": r["title"], "m": f"{LIB_TYPE_NAME[r['type']]}, {day_med(r['day'])}",
                       "u": f"research/pdf/{r['slug']}.pdf", "k": r["summary"] + " " + " ".join(r["tags"])})
     for slug, _, title, desc, _, _ in LAB_TOOLS:
-        items.append({"g": "Pages", "t": title, "m": "Lab", "u": f"lab/{slug}/", "k": desc + " calculator"})
+        # the slug carries the short names readers type ("dcf"); a few more by hand
+        extra = {"yield-to-maturity": "ytm", "position-sizing": "var", "black-scholes": "greeks"}.get(slug, "")
+        items.append({"g": "Pages", "t": title, "m": "Lab", "u": f"lab/{slug}/",
+                      "k": f'{desc} calculator {slug.replace("-", " ")} {extra}'.strip()})
     for t in load_technicals():
         items.append({"g": "Pages", "t": html.unescape(t["name"]), "m": "Technical preparation",
                       "u": f"break-into-wall-street/technicals/{t['slug']}/",

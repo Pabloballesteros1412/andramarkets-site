@@ -957,3 +957,14 @@
   // after every page script has wired its filters
   window.addEventListener("load", function () { window.setTimeout(go, 0); });
 })();
+
+// A decimal comma in a number field ("1,5") reads as a point. Left alone,
+// Chromium drops the comma and keeps 15, ten times what was meant.
+(function () {
+  document.addEventListener("beforeinput", function (e) {
+    var t = e.target;
+    if (!t || t.type !== "number" || !e.data || e.data.indexOf(",") < 0) return;
+    e.preventDefault();
+    document.execCommand("insertText", false, e.data.replace(/,/g, "."));
+  }, true);
+})();
