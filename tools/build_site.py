@@ -1719,6 +1719,21 @@ def watch_redirect():
                  body=body, home="../", base="../", path="watch/", scene=False, index=False)
 
 
+# Notes re-dated after publication: old session date -> right one. The run of
+# Saturday 3 Oct 2026 reported Friday 2 Oct's session (its closes and curve are
+# Friday's), so it lives under 2 Oct; old links follow it there.
+MOVED_NOTES = {"2026-10-03": "2026-10-02"}
+
+
+def moved_note_redirect(section, new):
+    """A note's old address in section (reports/ or chart-of-the-day/) sends readers to its new one."""
+    body = (f'<main id="main" class="page"><div class="wrap"><header class="page__head"><h1 class="page__title">Andra Markets</h1>'
+            f'<p class="lede">This page has moved. Go to <a class="link" href="../{new}/">the {new} edition</a>.</p></header></div></main>'
+            f'<script>location.replace("../{new}/");</script>')
+    return shell(title="Andra Markets", desc="This page has moved.",
+                 body=body, home="../../", base="../../", path=f"{section}{new}/", scene=False, index=False)
+
+
 # Lab tools: (slug, data-tool, title, description, how it works, assumptions).
 # Calculated by assets/lab.js in the browser: nothing leaves it.
 # The Lab and the Simulators in the six themes of the Tools menu (owner-approved,
@@ -4226,7 +4241,8 @@ def fx_globe(rows):
         out.append({"iso": "dxy", "tag": "USD", "name": "US dollar", "geo": ["USA"], "lon": -98, "lat": 39, "ref": True,
                     "index": f'Dollar index {fx_level(d.get("last"), d.get("dec", 2))}', "d1": d.get("d1"),
                     "rows": [["Day", d.get("d1"), 2], ["Week", d.get("w1"), 2], ["Month", d.get("m1"), 1], ["Year", d.get("ytd"), 1]]})
-    return {"markets": out, "links": [], "goto": "fx-row-{id}", "hint": "Point at a country; a click goes to its pair in the table below.",
+    dates = [r["date"] for r in rows if r.get("date")]
+    return {"markets": out, "links": [], "asof": max(dates) if dates else "", "goto": "fx-row-{id}", "hint": "Point at a country; a click goes to its pair in the table below.",
             "tex": {k: f"{n}?v={ver(n)}" for k, n in (("day", "earth-day.jpg"), ("night", "earth-night.jpg"), ("topo", "earth-relief.jpg"))}}
 
 
@@ -5873,7 +5889,7 @@ def et_stamp(iso_time):
 
 def meeting_short(iso_day):
     d = dt.date.fromisoformat(iso_day)
-    return f"{d:%b} {d:%y}"
+    return f"{d:%b} '{d:%y}"  # "Dec '26": "Dec 26" read as a day
 
 
 def meeting_days(m):
@@ -6989,6 +7005,10 @@ def main():
     (OUT / "dashboards" / "index.html").write_text(dashboards_index())
     (OUT / "watch").mkdir(exist_ok=True)
     (OUT / "watch" / "index.html").write_text(watch_redirect())
+    for old_day, new_day in MOVED_NOTES.items():
+        for section in ("reports/", "chart-of-the-day/"):
+            (OUT / section / old_day).mkdir(parents=True, exist_ok=True)
+            (OUT / section / old_day / "index.html").write_text(moved_note_redirect(section, new_day))
     (OUT / "fed-rates").mkdir(exist_ok=True)
     (OUT / "fed-rates" / "index.html").write_text(fedrates_page(load_fedrates()))
     (OUT / "break-into-wall-street").mkdir(exist_ok=True)
