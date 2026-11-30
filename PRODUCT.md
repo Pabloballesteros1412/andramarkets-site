@@ -118,8 +118,11 @@ record. The daily note is one module among others, not the centrepiece.
   S&P 500 and the S&P MidCap 400. Dates from each publisher's own schedule; times in New York and
   Madrid; Previous and Actual from FRED, Eurostat, the ECB, the ONS, the Bank
   of England and TreasuryDirect, each Actual linked to its release. No
-  consensus forecasts (no reliable free source). Earnings: SPY and MDY holdings for
-  membership, Yahoo Finance for market cap, dates and diluted EPS; an estimated
+  consensus forecasts for economic releases (no reliable free source). Earnings: SPY
+  and MDY holdings for membership, Yahoo Finance for market cap, dates and EPS: the
+  analysts' average estimate against the EPS the company reports on its own adjusted
+  basis, there on the day (owner, 30 Nov 2026; until then the diluted EPS a year
+  before against the diluted EPS, which waited weeks for the filing); an estimated
   date is never shown as confirmed and a report time Yahoo does not give is
   never guessed. A failing source keeps its last good copy with its date.
   Close notes link to their session's events from the calendar's first week.

@@ -305,7 +305,9 @@
     var meta = $("pf-qmeta"), fresh = Date.now() / 1000 - d.time < 15 * 60;
     meta.textContent = "";
     var exch = F && F.profile.exchange ? F.profile.exchange : main.getAttribute("data-exchange");
-    var when = (fresh ? "Live, " : "Last price " + etDay(d.time) + ", ") + etTime(d.time) + " ET. " + T + (exch ? ", " + exch : "") + ". Finnhub.";
+    // Finnhub stamps a closed session's last price 4:00 pm ET even on a half day
+    // (1:00 pm close), so an old price gives its day only.
+    var when = (fresh ? "Live, " + etTime(d.time) + " ET. " : "Last price at the close of " + etDay(d.time) + ". ") + T + (exch ? ", " + exch : "") + ". Finnhub.";
     // One text run: the meta line is a flex row with gaps between its children.
     meta.appendChild(fresh ? h("span", { "class": "pf-live" }, when) : document.createTextNode(when));
     state(quotePart, "ok");

@@ -49,7 +49,9 @@
     now = new Date();
     var doy = Math.floor((now - Date.UTC(now.getUTCFullYear(), 0, 0)) / 864e5), decl = -23.44 * Math.cos(TAU * (doy + 10) / 365), lon = -((now.getUTCHours() + now.getUTCMinutes() / 60) - 12) * 15;
     SUN = vec(lon, decl); OPEN = MK.map(function (m) { return !!D.hours && isOpen(m.iso, now); });
-    stats.textContent = N + " markets · " + OPEN.filter(Boolean).length + " trading now · " + ("0" + now.getUTCHours()).slice(-2) + ":" + ("0" + now.getUTCMinutes()).slice(-2) + " UTC · closes to " + D.asof;
+    var asof = /^\d{4}-\d\d-\d\d$/.test(D.asof || "") ? new Date(D.asof + "T12:00:00Z") : null;
+    stats.textContent = N + " markets · " + (D.hours ? OPEN.filter(Boolean).length + " trading now · " : "") + ("0" + now.getUTCHours()).slice(-2) + ":" + ("0" + now.getUTCMinutes()).slice(-2) + " UTC" +
+      (asof ? " · closes to " + asof.getUTCDate() + " " + "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ")[asof.getUTCMonth()] : "");
   }
   function proj(p) { var x = p[0] * cosY + p[2] * sinY, z = -p[0] * sinY + p[2] * cosY, y = p[1] * cosX - z * sinX, zz = p[1] * sinX + z * cosX, f = 1 / (1 + PERSP - zz * PERSP); return [S.cx + x * S.rad * f, S.cy - y * S.rad * f, zz, f]; }
   function label(text, x, y, align, color, size) { var c = S.c; c.font = "300 " + ((size || 10) + 2) + "px " + MONO; c.textAlign = align || "left"; c.fillStyle = color; if ("letterSpacing" in c) c.letterSpacing = "0.1px"; c.fillText(String(text), x, y); }
