@@ -204,7 +204,7 @@ def tile_orbit(d):
 
 
 def tile_jets(d):
-    return f'{len(d["jets"]):,}', "business jets tracked", "bars", sorted(d["by_region"].values(), reverse=True), "Aircraft by region, now"
+    return f'{sum(1 for j in d["jets"] if not j[7]):,}', "business jets heard now", "bars", sorted(d["by_region"].values(), reverse=True), "Aircraft by region, now"
 
 
 def tile_attention(d):
