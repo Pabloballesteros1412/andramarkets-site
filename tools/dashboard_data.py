@@ -77,7 +77,9 @@ def get(url, headers=None, limit=MAX_JSON):
     with _OPENER.open(req, timeout=40) as r:
         raw = r.read(limit + 1)
     if len(raw) > limit:
-        raise ValueError(f"{url}: response too large")
+        # Only the host: the path or query may carry a key (FRED api_key, the FIRMS map key),
+        # and this message ends up in the public Actions log.
+        raise ValueError(f"{urllib.parse.urlsplit(url).hostname}: response too large")
     return raw
 
 

@@ -77,7 +77,9 @@ def fetch(url, data=None, headers=None, ua=BROWSER, cookies=None):
                 continue
             raise
         if len(raw) > MAX:
-            raise ValueError(f"{url}: response too large")
+            # Only the host: the path or query may carry a key (FRED api_key, the FIRMS map key),
+            # and this message ends up in the public Actions log.
+            raise ValueError(f"{urllib.parse.urlsplit(url).hostname}: response too large")
         return raw
     raise last
 
