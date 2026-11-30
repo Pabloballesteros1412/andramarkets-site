@@ -56,6 +56,7 @@ jobs:
     secrets:
       AGENT_ARTIFACTS_TOKEN: ${{ secrets.AGENT_ARTIFACTS_TOKEN }}
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+      ARCGIS_API_KEY: ${{ secrets.ARCGIS_API_KEY }}
     permissions:
       contents: read
       pages: write

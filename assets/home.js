@@ -217,7 +217,8 @@
       for (k = 0; k < cols * rows; k++) win.push(fr() < 0.42 ? fr() * 6.28 : -1); a.push({ x: x, w: w, h: h, cols: cols, rows: rows, win: win, top: fr() < 0.3 ? 1 : fr() < 0.5 ? 2 : 0, back: 0 }); x += w + 0.012 + fr() * 0.02; }
     var tall = 0; a.forEach(function (z, n2) { if (Math.abs(z.x + z.w / 2) < Math.abs(a[tall].x + a[tall].w / 2)) tall = n2; }); a[tall].h = 1.0; a[tall].top = 3; a[tall].rows = 22; a[tall].win = []; for (k = 0; k < a[tall].cols * 22; k++) a[tall].win.push(fr() < 0.5 ? fr() * 6.28 : -1);
     var b = []; for (x = -0.9; x < 0.85; x += 0.13 + fr() * 0.1) b.push({ x: x, w: 0.1 + fr() * 0.07, h: 0.3 + fr() * 0.45 }); a.back = b; a.st = fstr(30); return a; })();
-  var SIGN = new Image(); if (DATA.sign) SIGN.src = DATA.sign;
+  // Crypto's picture is drawn five screens down: fetched once the page is idle, so it never competes with the horse.
+  var SIGN = new Image(); if (DATA.sign) (window.requestIdleCallback || function (f) { window.setTimeout(f, 1500); })(function () { SIGN.src = DATA.sign; if (SIGN.decode) SIGN.decode().catch(function () {}); }, { timeout: 4000 });
   function figs(t, wts, cxN, cyN, obj, intro) {
     var d = Math.min(2, window.devicePixelRatio || 1), w = Math.round(W * d), h = Math.round(H * d); if (fc.width !== w || fc.height !== h) { fc.width = w; fc.height = h; }
     fx.setTransform(1, 0, 0, 1, 0, 0); fx.clearRect(0, 0, w, h); fx.globalCompositeOperation = "lighter";

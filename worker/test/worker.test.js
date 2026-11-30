@@ -4,7 +4,7 @@ import { test, beforeEach } from "node:test";
 import assert from "node:assert/strict";
 import worker, { _test } from "../src/index.js";
 
-const ORIGIN = "https://pabloballesteros1412.github.io";
+const ORIGIN = "https://andramarkets.com";
 const FAKE_FINNHUB = "finnhub-test-key";
 const FAKE_FMP = "fmp-test-key";
 let calls, routes, store;

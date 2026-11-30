@@ -24,7 +24,7 @@ document.getElementById("s-n").textContent = E.reduce((s, e) => s + e.o.length, 
 document.getElementById("s-vol").textContent = "$" + usd(E.reduce((s, e) => s + e.v24, 0));
 const adv = E.filter(e => (e.lead.d ?? 0) > .05).length, dec = E.filter(e => (e.lead.d ?? 0) < -.05).length;
 document.getElementById("s-ad").innerHTML = `<span class="up">${adv}</span> / <span class="dn">${dec}</span>`;
-document.getElementById("status").innerHTML = `<span>Polymarket and Kalshi, public market data</span><span>Last: the price of a Yes share, read as a probability in percent</span><span>Day: points</span><span>Daily history since ${f0.toISOString().slice(0, 10)}</span><span>Not a forecast by Andra Markets</span>`;
+document.getElementById("status").innerHTML = `<span class="legal">Not investment advice &middot; <a href="../../legal/">Legal notice</a> &middot; <a href="../../privacy/">Privacy</a></span><span>Polymarket and Kalshi, public market data</span><span>Last: the price of a Yes share, read as a probability in percent</span><span>Day: points</span><span>Daily history since ${f0.toISOString().slice(0, 10)}</span><span>Not a forecast by Andra Markets</span>`;
 
 const movers = E.flatMap(e => e.o.filter(o => o.d != null && o.v24 >= 2000 && o.p > .02 && o.p < .98).map(o => ({e, o}))).sort((a, b) => Math.abs(b.o.d) - Math.abs(a.o.d)).slice(0, 40);
 const tape = [...E].sort((a, b) => b.v24 - a.v24).slice(0, 40).map(e => `<span>${esc(e.t.length > 34 ? e.t.slice(0, 33) + "\u2026" : e.t)} <b>${px(e.lead.p)}</b> ${chg(e.lead.d)}</span>`).join("");
@@ -36,14 +36,14 @@ document.querySelectorAll(".mv").forEach(b => b.onclick = () => pick(movers[+b.d
 const K = [["Fed hikes in Dec", /^fed decision in dec/i, /hike 25|25 bps increase/i], ["Fed holds in Jan", /^fed decision in jan/i, /maintain|no change/i], ["US recession this year", /recession this year/i, null], ["US recession in 2027", /recession in 2027/i, null],
   ["Unemployment, Nov, lead", /unemployment in november/i, null], ["CPI, Nov, lead", /^cpi in november/i, null], ["S&P at year end, lead", /s&p close price end of 2026/i, null], ["GDP, Q4, lead", /gdp growth in q4/i, null]];
 document.getElementById("kpis").innerHTML = K.map(([name, re, ore], i) => { const e = E.filter(e => re.test(e.t)).sort((a, b) => b.v24 - a.v24)[0]; if (!e) return ""; const o = (ore && e.o.find(o => ore.test(o.l))) || e.lead;
-  return `<button class="kpi" data-id="${e.id}"><span>${name}${ore ? "" : e.o.length > 1 ? ": " + esc(o.l) : ""}</span><b>${px(o.p)}</b><i>${chg(o.d)}</i></button>`; }).join("");
+  return `<button class="kpi" data-id="${esc(e.id)}"><span>${name}${ore ? "" : e.o.length > 1 ? ": " + esc(o.l) : ""}</span><b>${px(o.p)}</b><i>${chg(o.d)}</i></button>`; }).join("");
 document.querySelectorAll(".kpi").forEach(b => b.onclick = () => pick(E.find(e => e.id === b.dataset.id)));
 
 function cats() { const el = document.getElementById("cats"); el.innerHTML = `<button aria-pressed="${cat < 0}" data-c="-1">All</button>` + CATS.map((c, i) => `<button aria-pressed="${cat === i}" data-c="${i}">${LONG[i]}</button>`).join("");
   el.querySelectorAll("button").forEach(b => b.onclick = () => { cat = +b.dataset.c; cats(); blot(); map(); }); }
 function blot() { const rows = view(); document.getElementById("b-n").textContent = rows.length + " questions, most traded first";
   document.getElementById("blot").innerHTML = `<div class="bl h"><span>Question</span><span>Leads</span><span class="r">Last</span><span class="r">Day</span><span class="r">Traded</span></div>` + rows.map(e =>
-    `<button class="bl${e === sel ? " on" : ""}" data-id="${e.id}" title="${esc(e.t)}"><span class="tk">${esc(e.t)}</span><span class="nm">${esc(e.lead.l)}</span><span class="r">${px(e.lead.p)}</span><span class="r">${chg(e.lead.d)}</span><span class="r dim">${usd(e.v24)}</span></button>`).join("");
+    `<button class="bl${e === sel ? " on" : ""}" data-id="${esc(e.id)}" title="${esc(e.t)}"><span class="tk">${esc(e.t)}</span><span class="nm">${esc(e.lead.l)}</span><span class="r">${px(e.lead.p)}</span><span class="r">${chg(e.lead.d)}</span><span class="r dim">${usd(e.v24)}</span></button>`).join("");
   document.querySelectorAll("#blot .bl:not(.h)").forEach(b => b.onclick = () => pick(E.find(e => e.id === b.dataset.id))); }
 
 // squarified treemap
@@ -60,7 +60,7 @@ function map() { const el = document.getElementById("map"), W = el.clientWidth, 
   el.innerHTML = squarify(items, 0, 0, W, H).map(({it, x, y, w, h}) => { const e = it.e, d = e.lead.d ?? 0, k = Math.min(1, Math.abs(d) / 6);
     const bg = Math.abs(d) < .05 ? "linear-gradient(160deg,#181c1f,#111416)" : d > 0 ? `linear-gradient(160deg,rgb(${Math.round(12 + 6 * k)},${Math.round(58 + 78 * k)},${Math.round(42 + 44 * k)}),rgb(8,${Math.round(36 + 46 * k)},${Math.round(27 + 26 * k)}))` : `linear-gradient(160deg,rgb(${Math.round(78 + 104 * k)},${Math.round(26 + 14 * k)},${Math.round(31 + 16 * k)}),rgb(${Math.round(48 + 66 * k)},17,${Math.round(21 + 8 * k)}))`;
     const big = w > 150 && h > 80, small = w < 62 || h < 34;
-    return `<button class="tile${big ? " big" : ""}${e === sel ? " on" : ""}" data-id="${e.id}" title="${esc(e.t)}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${bg}"><b>${esc(e.tk)}</b>${small ? "" : `<em>${esc(h > 62 ? e.t : e.lead.l)}</em>`}${h < 30 ? "" : `<i>${px(e.lead.p)} ${d ? (d > 0 ? "+" : "−") + Math.abs(d).toFixed(1) : ""}</i>`}</button>`; }).join("");
+    return `<button class="tile${big ? " big" : ""}${e === sel ? " on" : ""}" data-id="${esc(e.id)}" title="${esc(e.t)}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${bg}"><b>${esc(e.tk)}</b>${small ? "" : `<em>${esc(h > 62 ? e.t : e.lead.l)}</em>`}${h < 30 ? "" : `<i>${px(e.lead.p)} ${d ? (d > 0 ? "+" : "−") + Math.abs(d).toFixed(1) : ""}</i>`}</button>`; }).join("");
   el.querySelectorAll(".tile").forEach(b => b.onclick = () => pick(E.find(e => e.id === b.dataset.id))); }
 function fed() { const rows = E.filter(e => e.v === "Kalshi" && /^fed decision in/i.test(e.t)).sort((a, b) => (a.end || "").localeCompare(b.end || "")).slice(0, 8); if (!rows.length) return "";
   const cols = ["Cut >25bps", "Cut 25bps", "Fed maintains rate", "Hike 25bps", "Hike >25bps"], names = ["Cut, over 25", "Cut 25", "Hold", "Raise 25", "Raise, over 25"];
