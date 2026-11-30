@@ -492,6 +492,11 @@ def yahoo(symbol, rng="6mo"):
     now = dt.datetime.now(dt.timezone.utc).timestamp()
     if end and now < end + 1800:
         out.pop(local(end), None)
+    # Only crypto has weekend sessions. Yahoo dates the Sunday-evening reopen
+    # of futures and FX (and sometimes a stray Bovespa print) on the weekend,
+    # and that intraday price would pass for a close.
+    if not symbol.endswith("-USD"):
+        out = {d: c for d, c in out.items() if d.weekday() < 5}
     if not out:
         raise ValueError(f"{symbol}: no closes")
     return sorted(out.items())

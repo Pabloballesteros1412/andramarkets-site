@@ -315,7 +315,7 @@
       },
       read: function (i) {
         var out = "<b>After the " + p.meetings[i] + " meeting</b>: expected " + p.now[i].toFixed(2) + "%";
-        if (s[1] && p.ago[i] != null) out += ", " + p.ago_label.toLowerCase() + " " + p.ago[i].toFixed(2) + "%";
+        if (s[1] && p.ago[i] != null) out += ", " + p.ago_label.charAt(0).toLowerCase() + p.ago_label.slice(1) + " " + p.ago[i].toFixed(2) + "%";
         if (p.ref != null) {
           var bp = Math.round((p.now[i] - p.ref) * 100);
           out += ', <span class="' + (bp > 0 ? "mv--up" : bp < 0 ? "mv--down" : "") + '">' + signed(bp, 0, "bp") + "</span> from today";

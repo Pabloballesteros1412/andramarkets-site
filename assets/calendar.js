@@ -23,6 +23,15 @@
     th.textContent = (on ? "Today, " : "") + th.getAttribute("data-label");
   });
 
+  // ISO day arithmetic at noon UTC, clear of any daylight-saving edge.
+  function isoPlus(day, n) {
+    var d = new Date(day + "T12:00:00Z");
+    d.setUTCDate(d.getUTCDate() + n);
+    return d.toISOString().slice(0, 10);
+  }
+  function monday(day) {
+    return isoPlus(day, -((new Date(day + "T12:00:00Z").getUTCDay() + 6) % 7));
+  }
   function weekOf(day) {
     var match = null;
     tabs.forEach(function (t) {
@@ -60,7 +69,7 @@
     if (empty) empty.hidden = shown > 0;
     if (status) {
       var span = state.week ? " this week" : "";
-      if (state.week && tabs.length && tabs[0].getAttribute("data-week") !== state.week) span = " that week";
+      if (state.week && state.week !== monday(today)) span = " that week";
       status.textContent = shown === total
         ? "Showing all " + total + " events" + span
         : "Showing " + shown + " of " + total + " events" + span;
@@ -72,6 +81,12 @@
     var target = location.hash.match(/^#d-(\d{4}-\d{2}-\d{2})$/);
     var start = (target && weekOf(target[1])) || weekOf(today);
     if (tabs.length) {
+      // The labels were written when the page was built; name the weeks from today.
+      var now = monday(today), next = isoPlus(now, 7), last = isoPlus(now, -7);
+      tabs.forEach(function (t) {
+        var w = t.getAttribute("data-week"), base = t.textContent.replace(/^(Last|This|Next) week, /, "");
+        t.textContent = (w === now ? "This week, " : w === next ? "Next week, " : w === last ? "Last week, " : "") + base;
+      });
       var first = tabs.filter(function (t) { return t.getAttribute("data-week") === start; })[0] || tabs[0];
       press(tabs, first);
       state.week = first.getAttribute("data-week");
