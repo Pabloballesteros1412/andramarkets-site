@@ -130,7 +130,7 @@ jobs:
         with:
           path: .cache/lab
           key: lab-${{ github.run_id }}-${{ github.run_attempt }}
-      # The Simulators' history (tools/sim_data.py): four markets from Yahoo,
+      # The Simulators' history (tools/sim_data.py): eight markets from Yahoo,
       # FRED for Guess the Fed and the bonds; each set fetched at most once a
       # day, a failed one keeps its last good copy.
       - name: Restore simulator history
