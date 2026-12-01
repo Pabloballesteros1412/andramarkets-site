@@ -33,7 +33,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 
 /* terminal grid */
 .term{max-width:1600px;margin:0 auto;padding:0 24px 40px;display:grid;
-  grid-template-columns:minmax(0,1fr) 340px;grid-template-areas:"head head" "chart ticket" "blotter ticket";
+  grid-template-columns:minmax(0,1fr) 340px;grid-template-areas:"head head" "wire wire" "chart ticket" "blotter ticket";
   column-gap:0}
 .head{grid-area:head;display:flex;align-items:flex-end;gap:40px;padding:22px 0 18px;border-bottom:1px solid var(--rule-strong);flex-wrap:wrap}
 .sym{display:flex;flex-direction:column;gap:4px;min-width:220px}
@@ -147,6 +147,46 @@ td.muted{color:var(--ink-3)}
 .reveal{font-size:.9375rem;color:var(--ink);margin-top:14px}
 
 /* phone */
+/* the desk: brand bar, wire, toast, status bar */
+.desk{max-width:1600px;margin:0 auto;padding:16px 24px 4px;display:flex;align-items:center;gap:18px;font-size:.8125rem;color:var(--ink-2);flex-wrap:wrap}
+.desk__brand{display:flex;align-items:center;gap:12px;color:var(--ink);font-weight:600;letter-spacing:.24em;font-size:.8125rem;text-decoration:none}
+.desk__brand img{height:28px;width:auto;display:block}
+.desk__name{padding-left:18px;border-left:1px solid var(--rule-strong)}
+.desk .grow{flex:1}
+.desk__st{display:flex;align-items:center;gap:8px}
+.desk__st i{width:7px;height:7px;border-radius:50%;background:var(--ink-3)}
+.desk__st.live i{background:var(--ink);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+.desk__who b{color:var(--ink);font-weight:600}
+.wire{grid-area:wire;display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--rule);font-size:.8125rem;min-width:0}
+.wire .k{font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);flex:none}
+.wire__last{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink);min-width:0}
+.wire__last .t{color:var(--ink-3);margin-right:10px}
+.wire__last.new{animation:wirein .5s var(--ease-out)}
+@keyframes wirein{from{opacity:0;transform:translateY(4px)}}
+.wirelist{list-style:none;margin:0;padding:0;max-height:300px;overflow:auto}
+.wirelist li{display:grid;grid-template-columns:76px 84px 1fr;gap:8px;padding:9px 8px;border-bottom:1px solid var(--rule);font-size:.8125rem;line-height:1.45}
+.wirelist .src{color:var(--ink-3)}
+.wirelist .muted{color:var(--ink-3)}
+.toast{position:fixed;right:24px;bottom:52px;background:#050606;border:1px solid var(--rule-strong);padding:12px 16px;font-size:.8125rem;z-index:30;opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s var(--ease-out);pointer-events:none;max-width:min(360px,calc(100vw - 32px))}
+.toast.on{opacity:1;transform:none}
+.toast b{display:block;font-weight:600;margin-bottom:2px}
+.toast span{color:var(--ink-2)}
+.statusbar{position:fixed;left:0;right:0;bottom:0;height:34px;display:flex;gap:22px;align-items:center;padding:0 24px;font-size:.75rem;color:var(--ink-3);background:rgba(0,0,0,.92);border-top:1px solid var(--rule);z-index:6;white-space:nowrap;overflow:hidden}
+.statusbar kbd{font:inherit;font-size:.6875rem;color:var(--ink-2);border:1px solid var(--rule-strong);padding:1px 6px;margin-right:5px}
+.statusbar .grow{flex:1}
+body{padding-bottom:34px}
+#start::before,#end::before{content:"";position:absolute;inset:0;background:url("../../andra-horse.png") center/auto 118% no-repeat;mix-blend-mode:screen;opacity:.3;pointer-events:none}
+.overlay>div{position:relative}
+.eyebrow{font-size:.6875rem!important;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-2)!important;margin:0 0 14px!important}
+.trader{display:inline-flex;align-items:baseline;gap:12px;font-size:.8125rem;color:var(--ink-3);margin:2px 0 14px}
+.trader input{font:inherit;font-size:.9375rem;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--rule-strong);padding:4px 2px;width:200px;text-align:center}
+.trader input:focus{outline:none;border-bottom-color:var(--ink)}
+.term:not(.live) .plot{height:clamp(520px,68vh,660px)}
+.rev__for{grid-column:1/-1;font-size:.8125rem;color:var(--ink-2);margin:0;display:flex;align-items:center;gap:10px}
+.rev__for img{height:20px}
+.rev__rec{font-size:.875rem;color:var(--ink-2);margin:14px 0 0;line-height:1.5}
+.rev__rec b{color:var(--ink);font-weight:600}
 /* indicators */
 .ind{position:relative}
 .ind__btn{display:flex;align-items:center;gap:6px;font-size:.8125rem;color:var(--ink-2);padding:6px 10px}
@@ -176,9 +216,17 @@ td.muted{color:var(--ink-3)}
 .subs canvas{display:block;width:100%}
 .plot,.subs{cursor:crosshair}
 @media (max-width:900px){
-  .term{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "chart" "ticket" "blotter";padding:0 16px 120px}
+  .term{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "wire" "chart" "ticket" "blotter";padding:0 16px 120px}
+  .statusbar{display:none}
+  body{padding-bottom:0}
+  .desk{padding:14px 16px 0;gap:10px 14px}
+  .desk__name{display:none}
+  .toast{right:16px;left:16px;bottom:92px}
+  .wirelist li{grid-template-columns:64px 1fr}
+  .wirelist .src{display:none}
+  .term:not(.live) .plot{height:560px}
   #tab-orders{overflow-x:auto}
-  #tab-orders table{min-width:520px}
+  #tab-orders table{min-width:620px}
   .dock:not(.on){display:none}
   .chart,.blotter{border-right:0;padding-right:0}
   .ticket{padding-left:0}
@@ -201,9 +249,17 @@ td.muted{color:var(--ink-3)}
 </style>
 </head>
 <body>
-<div class="prop"><span><b>Proposal, 1 Dec 2026:</b> the Trading Simulator as a broker. Mock only, synthetic seeded prices.</span><span>Space buys or sells all · P pauses · 1–4 change speed</span></div>
+<div class="prop"><span><b>Proposal, 1 Dec 2026:</b> the Trading Simulator as a broker. Mock only, synthetic seeded prices.</span><span>docs/proposals/trading-sim-broker.html</span></div>
+<div class="desk">
+  <a class="desk__brand" href="#"><img src="../../assets/andra-mark-dark.png" alt=""><span>ANDRA MARKETS</span></a>
+  <span class="desk__name">Paper Trading Desk</span>
+  <span class="grow"></span>
+  <span class="desk__st" id="st"><i></i><span id="stTxt">Pre-market</span></span>
+  <span class="desk__who"><span id="rank">Analyst</span> · <b id="who">Unnamed trader</b></span>
+</div>
 
 <main class="term" id="term">
+  <div class="wire" aria-live="off"><span class="k">Desk wire</span><span class="wire__last" id="wireLast">Waiting for the opening bell.</span></div>
   <!-- instrument header -->
   <header class="head">
     <div class="sym">
@@ -265,11 +321,13 @@ td.muted{color:var(--ink-3)}
       <div class="vals" id="vals"></div>
       <div class="overlay" id="start">
         <div>
+          <p class="eyebrow">Andra Markets · Paper trading desk</p>
           <h1><span id="lenTitle">Two hidden years</span> of the S&amp;P 500</h1>
-          <p>You get $10,000 of paper money, fully invested like the Index. Buy and sell as often as you like. Finish ahead of the Index.</p>
+          <p>The desk gives you $10,000 of paper money, fully invested like the Index, and a mandate. Trade it as you see fit.</p>
+          <label class="trader">Trader <input id="trader" maxlength="24" placeholder="Your name" autocomplete="off" spellcheck="false"></label>
           <div class="chips seg" id="lenChips" aria-label="Length"><button data-len="6">6 months</button><button data-len="24">2 years</button><button data-len="60">5 years</button><button data-len="120">10 years</button></div>
           <p class="lenNote" id="lenNote"></p>
-          <div class="chips seg" id="goalChips" aria-label="Goal"><button data-goal="beat">Beat the Index</button><button data-goal="safe">Beat it, never 15% down</button><button data-goal="calm">Beat it in 10 orders</button><button data-goal="free">Free play</button></div>
+          <div class="chips seg" id="goalChips" aria-label="Mandate"><button data-goal="beat">Beat the Index</button><button data-goal="safe">Beat it, never 15% down</button><button data-goal="calm">Beat it in 10 orders</button><button data-goal="free">Free play</button></div>
           <div class="chips seg"><button aria-pressed="true">Today's challenge</button><button aria-pressed="false">Random period</button></div>
           <div class="chips seg"><button aria-pressed="true">S&amp;P 500</button><button aria-pressed="false">Nasdaq</button><button aria-pressed="false">Euro Stoxx 50</button><button aria-pressed="false">Nikkei 225</button></div>
           <button class="go" id="go">Open the market</button>
@@ -343,19 +401,23 @@ td.muted{color:var(--ink-3)}
   <section class="blotter" aria-label="Orders">
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="true" data-tab="orders">Orders<span class="cnt num" id="nOrd">1</span></button>
+      <button role="tab" aria-selected="false" data-tab="wire">Wire<span class="cnt num" id="nWire"></span></button>
       <button role="tab" aria-selected="false" data-tab="stats">Performance</button>
-      <button role="tab" aria-selected="false" data-tab="review" id="revTab" hidden>Review</button>
+      <button role="tab" aria-selected="false" data-tab="review" id="revTab" hidden>Desk review</button>
     </div>
     <div id="tab-orders">
-      <table><thead><tr><th>When</th><th>Side</th><th class="r">Units</th><th class="r">Price</th><th class="r">Value</th><th class="r">Result</th></tr></thead><tbody id="ord"></tbody></table>
+      <table><thead><tr><th>Order</th><th>When</th><th>Side</th><th class="r">Units</th><th class="r">Price</th><th class="r">Value</th><th class="r">Result</th></tr></thead><tbody id="ord"></tbody></table>
     </div>
     <div id="tab-stats" hidden>
       <table><tbody id="perf"></tbody></table>
     </div>
+    <div id="tab-wire" hidden><ul class="wirelist" id="wl"></ul></div>
     <div id="tab-review" hidden></div>
   </section>
 </main>
 
+<div class="toast" id="toast" role="status"></div>
+<div class="statusbar"><span>Connected: Andra paper desk</span><span><kbd>Space</kbd>sell all or buy back</span><span><kbd>P</kbd>pause</span><span><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd>speed</span><span class="grow"></span><span>Daily closes · fills at the close · no fees · paper money</span></div>
 <div class="dock"><button class="b" id="dbuy">Buy all</button><button class="s" id="dsell">Sell all</button></div>
 
 <script>
@@ -410,11 +472,11 @@ const OSC=[
 let on=new Set(['sma50','rsi']);
 try{const v=JSON.parse(localStorage.getItem('andra-sim-ind'));if(Array.isArray(v))on=new Set(v)}catch(e){}
 let hoverI=null,hoverX=null,view=null;
-const GOALS={beat:'Beat the Index',safe:'Beat the Index with a deepest fall under 15%',calm:'Beat the Index in 10 orders or fewer',free:'Free play'};
+const GOALS={beat:'Beat the Index',safe:'Beat the Index, never more than 15% down',calm:'Beat the Index in 10 orders or fewer',free:'Free play'};
 let goal='beat';try{const g=new URLSearchParams(location.search).get('goal');if(GOALS[g])goal=g}catch(e){}
 function myDD(){let pk=-1,m=0;eqHist.forEach(v=>{pk=Math.max(pk,v);m=Math.min(m,v/pk-1)});return m*100}
 function goalState(){const ahead=equity()>bm(day),dd=myDD(),n=orders.length-1;
-  if(goal==='free')return {ok:null,txt:'No goal: trade as you like'};
+  if(goal==='free')return {ok:null,txt:'No mandate: trade as you like'};
   if(goal==='safe'){if(dd<=-15)return {ok:false,txt:`Missed: your deepest fall is ${fmt(Math.abs(dd),1)}%`};return {ok:ahead,txt:(ahead?'On track':'Behind the Index')+` · deepest fall ${fmt(Math.abs(dd),1)}% of 15%`}}
   if(goal==='calm'){if(n>10)return {ok:false,txt:`Missed: ${n} orders, the limit is 10`};return {ok:ahead,txt:(ahead?'On track':'Behind the Index')+` · ${n} of 10 orders`}}
   return {ok:ahead,txt:ahead?'On track':'Behind the Index'}}
@@ -427,7 +489,7 @@ const cls=(el,n,d=2)=>{const r=+n.toFixed(d);el.classList.toggle('up',r>0);el.cl
 
 let day=0,units=CAP/START,cash=0,avg=START,realised=0,playing=false,paused=false,speed=1,acc=0,last=0;
 let side='buy',pct=100,type='candle',range=0,showBm=true,showEq=true;
-const expHist=[1],eqHist=[CAP],orders=[{d:0,side:'Buy',u:units,p:START,v:CAP,res:null}];
+const expHist=[1],eqHist=[CAP],orders=[{id:'AM-0001',d:0,side:'Buy',u:units,p:START,v:CAP,res:null}];let oid=1;
 const bm=d=>CAP*px[d]/START;
 const equity=()=>cash+units*px[day];
 
@@ -436,12 +498,48 @@ function order(s,p){
   const price=px[day],eq=equity();
   if(s==='buy'){const v=Math.min(cash,eq*p/100);if(v<1)return;const u=v/price;avg=(avg*units+price*u)/(units+u);units+=u;cash-=v;orders.unshift({d:day,side:'Buy',u,p:price,v,res:null})}
   else{const u=Math.min(units,(eq*p/100)/price);if(u*price<1)return;const res=(price-avg)*u;realised+=res;units-=u;cash+=u*price;if(units<1e-9){units=0}orders.unshift({d:day,side:'Sell',u,p:price,v:u*price,res})}
+  const o=orders[0];o.id='AM-'+String(++oid).padStart(4,'0');
+  say('Fills',`${o.id} filled: ${o.side==='Buy'?'bought':'sold'} ${fmt(o.u,3)} SPX at ${fmt(o.p)}.`);
+  toast(`Order ${o.id} filled`,`${o.side==='Buy'?'Bought':'Sold'} ${fmt(o.u,3)} SPX at ${fmt(o.p)} · ${usd(o.v)}`);
   renderOrders(true);paint();
 }
+// the desk wire: lines written from the price itself, so nothing gives the period away
+const wire=[],lastW={};
+const stamp=d=>`M${Math.floor(d/21)+1} D${d%21+1}`;
+function say(src,html,key,gap=21){if(key){if(lastW[key]!=null&&day-lastW[key]<gap)return;lastW[key]=day}wire.unshift({d:day,src,html});renderWire(true)}
+function renderWire(isNew){const w=wire[0],el=$('wireLast');el.innerHTML=w?`<span class="t num">${stamp(w.d)}</span>${w.html}`:'Waiting for the opening bell.';
+  if(isNew){el.classList.remove('new');void el.offsetWidth;el.classList.add('new')}
+  $('nWire').textContent=wire.length||'';$('wl').innerHTML=wire.slice(0,120).map(x=>`<li><span class="muted num">${stamp(x.d)}</span><span class="src">${x.src}</span><span>${x.html}</span></li>`).join('')}
+let toastT;function toast(t,b){const el=$('toast');el.innerHTML=`<b>${t}</b><span>${b}</span>`;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),2600)}
+function news(){const d=day,c=px[d],ch=(c/px[d-1]-1)*100;
+  if(ch<=-3)say('Wire',`Heavy selling: SPX falls ${mv(ch)} on the day.`,'bigdn',5);
+  if(ch>=3)say('Wire',`Sharp rally: SPX gains ${mv(ch)} on the day.`,'bigup',5);
+  if(d>=63){let h=-1e9,l=1e9;for(let i=d-63;i<d;i++){h=Math.max(h,px[i]);l=Math.min(l,px[i])}
+    if(c>h)say('Wire','SPX closes at a three-month high.','hi',42);if(c<l)say('Wire','SPX closes at a three-month low.','lo',42)}
+  const dd=I.dd[d],pd=I.dd[d-1];
+  if(dd<=-10&&pd>-10)say('Wire',`SPX is now ${mv(dd)} from its high: a correction.`,'corr',126);
+  if(dd<=-20&&pd>-20)say('Wire',`SPX is ${mv(dd)} from its high: a bear market.`,'bear',126);
+  if(dd===0&&lastW.corr!=null&&!(lastW.rec>lastW.corr)){say('Wire','SPX is back at its high for the period.');lastW.rec=d}
+  const a=I.sma50,b=I.sma200;
+  if(a[d]>b[d]&&a[d-1]<=b[d-1])say('Wire','Golden cross: the 50-day average moves above the 200-day.','gx',21);
+  if(a[d]<b[d]&&a[d-1]>=b[d-1])say('Wire','Death cross: the 50-day average falls below the 200-day.','dx',21);
+  if(I.rsi[d]>70&&I.rsi[d-1]<=70)say('Wire',`Momentum is stretched: RSI at ${fmt(I.rsi[d],0)}.`,'ob',21);
+  if(I.rsi[d]<30&&I.rsi[d-1]>=30)say('Wire',`Oversold: RSI at ${fmt(I.rsi[d],0)}.`,'os',21);
+  if(d%21===20){const m0=Math.max(0,d-21);say('Desk',`Month ${Math.floor(d/21)+1} closes. SPX ${mv((c/px[m0]-1)*100)} on the month, your book ${mv((eqHist[d]/eqHist[m0]-1)*100)}.`)}
+  if(goal==='safe'){const m=myDD();if(m<=-10&&!lastW.r10){lastW.r10=1;say('Risk desk',`You are ${mv(m)} from your high. Your limit is 15%.`)}if(m<=-15&&!lastW.r15){lastW.r15=1;say('Risk desk','Limit breached: the mandate is lost. Trade on for the record.')}}
+  if(goal==='calm'&&orders.length-1>10&&!lastW.c10){lastW.c10=1;say('Risk desk','More than 10 orders: the mandate is lost. Trade on for the record.')}
+}
+// trader, rank and record (kept in this browser)
+const RANKS=[[0,'Analyst'],[2,'Associate'],[5,'Vice President'],[9,'Director'],[14,'Managing Director'],[20,'Partner']];
+let rec={games:0,met:0},trader='';
+try{const r=JSON.parse(localStorage.getItem('andra-sim-record'));if(r&&r.games>=0)rec=r;trader=localStorage.getItem('andra-sim-trader')||''}catch(e){}
+const rankOf=m=>RANKS.filter(r=>m>=r[0]).pop()[1];
+function whoami(){$('rank').textContent=rankOf(rec.met);$('who').textContent=trader||'Unnamed trader'}
+function setSt(t,live){$('stTxt').textContent=t;$('st').classList.toggle('live',!!live)}
 
 function renderOrders(flash){
   $('nOrd').textContent=orders.length;
-  $('ord').innerHTML=orders.map((o,i)=>`<tr${flash&&i===0?' class="flash"':''}><td class="muted num">Month ${Math.floor(o.d/21)+1}, day ${o.d%21+1}</td><td>${o.side}</td><td class="r num">${fmt(o.u,3)}</td><td class="r num">${fmt(o.p)}</td><td class="r num">${usd(o.v)}</td><td class="r num ${o.res==null?'muted':o.res>0.005?'up':o.res<-0.005?'down':''}">${o.res==null?'—':(o.res>=0.005?'+':o.res<=-0.005?'−':'')+'$'+fmt(Math.abs(o.res))}</td></tr>`).join('');
+  $('ord').innerHTML=orders.map((o,i)=>`<tr${flash&&i===0?' class="flash"':''}><td class="muted num">${o.id}</td><td class="muted num">Month ${Math.floor(o.d/21)+1}, day ${o.d%21+1}</td><td>${o.side}</td><td class="r num">${fmt(o.u,3)}</td><td class="r num">${fmt(o.p)}</td><td class="r num">${usd(o.v)}</td><td class="r num ${o.res==null?'muted':o.res>0.005?'up':o.res<-0.005?'down':''}">${o.res==null?'—':(o.res>=0.005?'+':o.res<=-0.005?'−':'')+'$'+fmt(Math.abs(o.res))}</td></tr>`).join('');
 }
 
 function paint(){
@@ -469,7 +567,7 @@ function paint(){
   $('preview').textContent=fill<1?(side==='buy'?'No cash to buy with: you are fully invested.':'Nothing to sell: you are all in cash.'):`${side==='buy'?'Buy':'Sell'} ${fmt(fill/p,3)} units at about ${fmt(p)}. Market order, filled at the day's close.`;
   $('submit').disabled=fill<1||!playing;$('submit').firstChild.textContent=(side==='buy'?'Buy ':'Sell ');
   $('qbuy').disabled=$('dbuy').disabled=cash<1;$('qsell').disabled=$('dsell').disabled=units*p<1;
-  const gs=goalState();$('goalLine').innerHTML=`<span>Goal: <b>${GOALS[goal]}</b></span><span>${gs.txt}</span>`;
+  const gs=goalState();$('goalLine').innerHTML=`<span>Mandate: <b>${GOALS[goal]}</b></span><span>${gs.txt}</span>`;
   perf();draw();
 }
 
@@ -583,7 +681,7 @@ buildMenu();
 
 function tick(t){
   if(!playing)return;
-  if(!paused){acc+=(t-last)/1000*6*speed;while(acc>=1&&day<DAYS-1){acc-=1;cash*=1+CASH_Y;day++;eqHist.push(equity());expHist.push(units*px[day]/equity())}if(day>=DAYS-1){finish();return}paint()}
+  if(!paused){acc+=(t-last)/1000*6*speed;while(acc>=1&&day<DAYS-1){acc-=1;cash*=1+CASH_Y;day++;eqHist.push(equity());expHist.push(units*px[day]/equity());news()}if(day>=DAYS-1){finish();return}paint()}
   last=t;requestAnimationFrame(tick);
 }
 function finish(){
@@ -593,14 +691,17 @@ function finish(){
   $('revealTxt').innerHTML='You traded <b>[period]</b>: <b>[episode name]</b>. (The real build names the hidden years here.)';
   $('endTxt').innerHTML=`You finished <span class="${pts>0.05?'up':pts<-0.05?'down':''}">${sgn(pts,1,' pts')}</span> against the Index, with ${orders.length-1} order${orders.length===2?'':'s'}.`;
   const gs=goalState(),won=goal==='free'?null:gs.ok&&equity()>bm(day);
-  $('goalEnd').textContent=goal==='free'?'Free play: no goal this time.':(won?'Goal met: ':'Goal missed: ')+GOALS[goal].toLowerCase()+'.';
-  review(won);$('revTab').hidden=false;
+  $('goalEnd').textContent=goal==='free'?'Free play: no mandate this time.':(won?'Mandate met: ':'Mandate missed: ')+GOALS[goal].toLowerCase()+'.';
+  setSt('Market closed');say('Desk','Closing bell.');
+  const before=rankOf(rec.met);if(goal!=='free'){rec.games++;if(won)rec.met++;try{localStorage.setItem('andra-sim-record',JSON.stringify(rec))}catch(e){}}
+  const after=rankOf(rec.met);whoami();if(after!==before)toast('Promoted',`The desk makes you ${after}.`);
+  review(won,before!==after);$('revTab').hidden=false;
   $('end').hidden=false;
 }
 const when=d=>MONTHS>24?`year ${Math.floor(d/252)+1}, month ${Math.floor(d/21)%12+1}`:`month ${Math.floor(d/21)+1}`;
 const mv=(n,d=1,suf='%')=>`<span class="${+n.toFixed(d)>0?'up':+n.toFixed(d)<0?'down':''}">${sgn(n,d,suf)}</span>`;
 const usdMv=n=>{const r=+n.toFixed(2);return `<span class="${r>0?'up':r<0?'down':''}">${r>0?'+':r<0?'−':''}$${fmt(Math.abs(n))}</span>`};
-function review(won){
+function review(won,promoted){
   const eq=equity(),b=bm(day),sells=orders.filter(o=>o.side==='Sell'),wins=sells.filter(o=>o.res>0),loss=sells.filter(o=>o.res<=0);
   const inMkt=expHist.filter(x=>x>.5).length/expHist.length*100;
   let bpk=-1,bdd=0;for(let i=0;i<=day;i++){const v=bm(i);bpk=Math.max(bpk,v);bdd=Math.min(bdd,v/bpk-1)}
@@ -620,8 +721,9 @@ function review(won){
   const oc=(outIdx-1)*100;if(inMkt<95&&Math.abs(oc)>3)out.push([`While you were in cash the Index moved ${mv(oc)}.`,oc>0?'Time out of the market cost you more than the falls you avoided.':'Your time in cash spared you a fall.']);
   if(orders.length-1>20)out.push([`You placed ${orders.length-1} orders.`,'Trading often rarely beats buying and holding; each switch is another chance to be wrong.']);
   if(!out.length)out.push(['You held on through the whole period.','Buying and holding is the benchmark every active strategy has to beat.']);
-  $('tab-review').innerHTML=`<div class="rev"><div><h3>Goal</h3><p class="rev__goal">${goal==='free'?'Free play':(won?'Met':'Missed')}</p><p>${GOALS[goal]}.</p><h3>Your game against the Index</h3><table><tbody>${rows.map(([k,v])=>`<tr><td class="muted">${k}</td><td class="r num">${v}</td></tr>`).join('')}</tbody></table></div>
-  <div><h3>What to take from it</h3><ol class="lessons">${out.slice(0,4).map(([a,t])=>`<li><span>${a}<span class="t">${t}</span></span></li>`).join('')}</ol></div></div>`;
+  const nx=RANKS.find(r=>r[0]>rec.met);
+  $('tab-review').innerHTML=`<div class="rev"><p class="rev__for"><img src="../../assets/andra-mark-dark.png" alt="">Desk review for ${trader||'an unnamed trader'}, ${rankOf(rec.met)} · Andra Markets paper trading desk</p><div><h3>Mandate</h3><p class="rev__goal">${goal==='free'?'Free play':(won?'Met':'Missed')}</p><p>${GOALS[goal]}.</p><h3>Your game against the Index</h3><table><tbody>${rows.map(([k,v])=>`<tr><td class="muted">${k}</td><td class="r num">${v}</td></tr>`).join('')}</tbody></table><h3 style="margin-top:20px">Your record at the desk</h3><p class="rev__rec">${promoted?`<b>Promoted to ${rankOf(rec.met)}.</b> `:''}Mandates met: <b>${rec.met} of ${rec.games}</b>. Rank: <b>${rankOf(rec.met)}</b>${nx?`; ${nx[0]-rec.met} more for ${nx[1]}`:''}.</p></div>
+  <div><h3>What the desk would tell you</h3><ol class="lessons">${out.slice(0,4).map(([a,t])=>`<li><span>${a}<span class="t">${t}</span></span></li>`).join('')}</ol></div></div>`;
 }
 $('toReview').onclick=()=>{$('revTab').click();$('revTab').scrollIntoView({behavior:'smooth',block:'start'})};
 
@@ -636,14 +738,14 @@ document.querySelectorAll('[data-side]').forEach(b=>b.onclick=()=>{side=b.datase
 document.querySelectorAll('[data-pct]').forEach(b=>b.onclick=()=>{pct=+b.dataset.pct;press('[data-pct]',b);paint()});
 document.querySelectorAll('.overlay .seg').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))));
 const pauseBtn=$('pause');
-const togglePause=()=>{paused=!paused;pauseBtn.setAttribute('aria-label',paused?'Play':'Pause');pauseBtn.innerHTML=paused?'<svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6z"/></svg>':'<svg viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg>'};
+const togglePause=()=>{paused=!paused;if(playing)setSt(paused?'Paused':'Market open',!paused);pauseBtn.setAttribute('aria-label',paused?'Play':'Pause');pauseBtn.innerHTML=paused?'<svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6z"/></svg>':'<svg viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg>'};
 pauseBtn.onclick=togglePause;
 $('submit').onclick=()=>order(side,pct);
 $('qbuy').onclick=$('dbuy').onclick=()=>order('buy',100);
 $('qsell').onclick=$('dsell').onclick=()=>order('sell',100);
-$('go').onclick=()=>{$('start').hidden=true;$('term').classList.add('live');document.querySelector('.dock').classList.add('on');playing=true;last=performance.now();requestAnimationFrame(tick)};
+$('go').onclick=()=>{$('start').hidden=true;setSt('Market open',true);say('Desk',`Opening bell. Your mandate: ${GOALS[goal].toLowerCase()}.`);$('term').classList.add('live');document.querySelector('.dock').classList.add('on');playing=true;last=performance.now();requestAnimationFrame(tick)};
 $('again').onclick=()=>location.reload();
-document.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x===b));['orders','stats','review'].forEach(t=>$('tab-'+t).hidden=b.dataset.tab!==t)});
+document.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x===b));['orders','wire','stats','review'].forEach(t=>$('tab-'+t).hidden=b.dataset.tab!==t)});
 addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;
   if(e.code==='Space'){e.preventDefault();if(!playing&&!$('start').hidden){$('go').click();return}order(units*px[day]>1?'sell':'buy',100)}
   else if(e.key==='Enter'&&playing&&document.activeElement===document.body){order(side,pct)}
@@ -656,6 +758,9 @@ $('lenTitle').textContent=LENS[MONTHS];$('symName').textContent='S&P 500, rebase
 $('lenNote').textContent={6:'About 30 seconds at 1×.',24:'About a minute and a half at 1×.',60:'About 3½ minutes at 1×: several cycles, room for a strategy.',120:'About 7 minutes at 1×: a full decade, bull and bear markets.'}[MONTHS];
 document.querySelectorAll('[data-len]').forEach(b=>{b.setAttribute('aria-pressed',+b.dataset.len===MONTHS);b.onclick=e=>{e.stopPropagation();const u=new URL(location.href);u.searchParams.set('len',b.dataset.len);location.href=u.toString()}});
 document.querySelectorAll('[data-goal]').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.goal===goal);b.onclick=e=>{e.stopPropagation();goal=b.dataset.goal;document.querySelectorAll('[data-goal]').forEach(x=>x.setAttribute('aria-pressed',x===b));try{const u=new URL(location.href);u.searchParams.set('goal',goal);history.replaceState(null,'',u)}catch(err){}paint()}});
+$('trader').value=trader;$('trader').oninput=e=>{trader=e.target.value.trim();try{localStorage.setItem('andra-sim-trader',trader)}catch(err){}whoami()};
+$('trader').onkeydown=e=>{if(e.key==='Enter')$('go').click()};
+whoami();
 renderOrders();paint();
 })();
 </script>
