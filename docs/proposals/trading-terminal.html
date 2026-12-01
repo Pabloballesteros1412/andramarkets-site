@@ -10,13 +10,13 @@
      shorts and 2x margin, volume. Prices, volume, depth and prints here are synthetic and seeded;
      the real build would read daily open, high, low, close and volume from Yahoo.
      Proposed exceptions to DESIGN.md, for the owner to approve: panels with their own ground,
-     an amber accent (as on the crypto pages), an indicator palette, green and red on Buy and Sell. -->
+     an indicator palette, green and red on Buy and Sell. -->
 <style>
 @font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
 :root{
   --font:"Inter","Helvetica Neue",Arial,sans-serif;
   --ground:#000;--panel:#07080a;--panel-2:#0d0f11;--ink:#f2f3f3;--ink-2:#a3a8aa;--ink-3:#8a9093;
-  --line:#1c1f22;--line-2:#2b2f33;--amber:#ffb048;
+  --line:#1c1f22;--line-2:#2b2f33;--amber:#f2f3f3;
   --up:#1fd27a;--down:#ff4b52;--up-bg:rgba(31,210,122,.14);--down-bg:rgba(255,75,82,.14);
   --ease-out:cubic-bezier(.23,1,.32,1);
 }
@@ -391,8 +391,8 @@ function ind(k){if(IC[k])return IC[k];const A=D[k].all,a=A.c,N=TOT,sl=x=>x.slice
     bbU:sl(s20.map((m,i)=>m==null?null:m+2*sd[i])),bbL:sl(s20.map((m,i)=>m==null?null:m-2*sd[i])),donH:sl(hh(20)),donL:sl(ll(20)),
     rsi:sl(rsi),macd:sl(macd),sig:sl(sig),hist:sl(macd.map((v,i)=>v-sig[i])),stK:sl(stK),stD:sl(stD),atr:sl(atr),
     vma:sl(roll(20,(p,q)=>mean(A.v,p,q))),dd:g.c.map((v,i)=>{pk=Math.max(pk,g.h[i]);return (v/pk-1)*100})}}
-const OVL=[{k:'vol',n:'Volume',p:'with 20-day average',c:'#6c7275'},{k:'sma20',n:'SMA',p:'20',c:'#5aa9ff'},{k:'sma50',n:'SMA',p:'50',c:'#ffb048'},{k:'sma200',n:'SMA',p:'200',c:'#b48cff'},{k:'ema21',n:'EMA',p:'21',c:'#4fd1d9'},{k:'bb',n:'Bollinger Bands',p:'20, 2',c:'#9aa8ff'},{k:'don',n:'Donchian channel',p:'20',c:'#f2f3f3',d:[5,3]},{k:'fib',n:'Fibonacci retracement',p:'high to low',c:'#6c7275',d:[1,2]}];
-const OSC=[{k:'rsi',n:'RSI',p:'14',c:'#b48cff'},{k:'macd',n:'MACD',p:'12, 26, 9',c:'#5aa9ff'},{k:'stoch',n:'Stochastic',p:'14, 3',c:'#4fd1d9'},{k:'atr',n:'ATR',p:'14',c:'#ffb048'},{k:'ddp',n:'Drawdown',p:'from the high',c:'#ff4b52'}];
+const OVL=[{k:'vol',n:'Volume',p:'with 20-day average',c:'#6c7275'},{k:'sma20',n:'SMA',p:'20',c:'#5aa9ff'},{k:'sma50',n:'SMA',p:'50',c:'#e8d45c'},{k:'sma200',n:'SMA',p:'200',c:'#b48cff'},{k:'ema21',n:'EMA',p:'21',c:'#4fd1d9'},{k:'bb',n:'Bollinger Bands',p:'20, 2',c:'#9aa8ff'},{k:'don',n:'Donchian channel',p:'20',c:'#f2f3f3',d:[5,3]},{k:'fib',n:'Fibonacci retracement',p:'high to low',c:'#6c7275',d:[1,2]}];
+const OSC=[{k:'rsi',n:'RSI',p:'14',c:'#b48cff'},{k:'macd',n:'MACD',p:'12, 26, 9',c:'#5aa9ff'},{k:'stoch',n:'Stochastic',p:'14, 3',c:'#4fd1d9'},{k:'atr',n:'ATR',p:'14',c:'#e8d45c'},{k:'ddp',n:'Drawdown',p:'from the high',c:'#ff4b52'}];
 let on=new Set(['vol']);try{const v=JSON.parse(localStorage.getItem('andra-term-ind'));if(Array.isArray(v))on=new Set(v)}catch(e){}
 const saveInd=()=>{try{localStorage.setItem('andra-term-ind',JSON.stringify([...on]))}catch(e){}};
 
@@ -488,7 +488,7 @@ function draw(){
   fills.forEach(f=>{if(f.k!==sel||f.d<startI)return;const x=X(f.d),y=Y(f.price);ctx.fillStyle=f.sd>0?'#1fd27a':'#ff4b52';ctx.beginPath();if(f.sd>0){ctx.moveTo(x,y+5);ctx.lineTo(x-4,y+12);ctx.lineTo(x+4,y+12)}else{ctx.moveTo(x,y-5);ctx.lineTo(x-4,y-12);ctx.lineTo(x+4,y-12)}ctx.fill()});
   const hl=(v,col,txt,dash)=>{if(v==null||v<lo||v>hi)return;const y=Math.round(Y(v))+.5;ctx.strokeStyle=col;ctx.lineWidth=1;ctx.setLineDash(dash);ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(pw,y);ctx.stroke();ctx.setLineDash([]);ctx.font='600 10px Inter, sans-serif';const w=ctx.measureText(txt).width+10;ctx.fillStyle='#000';ctx.fillRect(pw-w-4,y-8,w,16);ctx.strokeRect(pw-w-4+.5,y-8+.5,w-1,15);ctx.fillStyle=col;ctx.textAlign='left';ctx.textBaseline='middle';ctx.fillText(txt,pw-w+1,y+.5)};
   if(q.u){const pl=q.u*(p-q.avg);hl(q.avg,'#f2f3f3',`${q.u>0?'LONG':'SHORT'} ${fmt(Math.abs(q.u))} @ ${fmt(q.avg)}  ${usdS(pl)}`,[6,3]);hl(q.sl,'#ff4b52','SL '+fmt(q.sl||0),[2,3]);hl(q.tp,'#1fd27a','TP '+fmt(q.tp||0),[2,3])}
-  WO.forEach(o=>{if(o.k===sel)hl(o.price,'#ffb048',`${o.sd>0?'BUY':'SELL'} ${o.ot} ${fmt(o.q)} @ ${fmt(o.price)}`,[4,3])});
+  WO.forEach(o=>{if(o.k===sel)hl(o.price,'#a3a8aa',`${o.sd>0?'BUY':'SELL'} ${o.ot} ${fmt(o.q)} @ ${fmt(o.price)}`,[4,3])});
   // last price
   {const pc=prevC(sel,last),y=Math.round(Y(p))+.5,col=p>pc?'#1fd27a':p<pc?'#ff4b52':'#f2f3f3';ctx.setLineDash([2,3]);ctx.strokeStyle=col;ctx.globalAlpha=.7;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(pw,y);ctx.stroke();ctx.setLineDash([]);ctx.globalAlpha=1;ctx.fillStyle='#f2f3f3';ctx.fillRect(pw+1,y-9,PADR-1,18);ctx.fillStyle='#000';ctx.font='600 11px Inter, sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';ctx.fillText(fmt(p),pw+7,y+.5)}
   if(hoverI!=null){const x=Math.round(X(hoverI))+.5;ctx.strokeStyle='rgba(242,243,243,.3)';ctx.setLineDash([3,3]);ctx.beginPath();ctx.moveTo(x,padT);ctx.lineTo(x,padT+ph);ctx.stroke();ctx.setLineDash([])}
@@ -508,9 +508,9 @@ function drawSubs(I,done){
   list.forEach((o,j)=>{const top=j*PANE,t=top+22,b=top+PANE-6;g.strokeStyle='#1c1f22';g.lineWidth=1;g.beginPath();g.moveTo(0,top+.5);g.lineTo(W,top+.5);g.stroke();
     let lo=0,hi=100,lines=[],guides=[],label=o.n+' '+o.p,vt='';const mx=(arr,f)=>{let m=f?Infinity:-Infinity;for(let i=startI;i<=done;i++)if(arr[i]!=null)m=f?Math.min(m,arr[i]):Math.max(m,arr[i]);return isFinite(m)?m:0};
     if(o.k==='rsi'){guides=[30,70];lines=[[I.rsi,o.c,[]]];vt=I.rsi[at]==null?'':I.rsi[at].toFixed(1)}
-    if(o.k==='stoch'){guides=[20,80];lines=[[I.stK,o.c,[]],[I.stD,'#ffb048',[]]];vt=(I.stK[at]??0).toFixed(1)+'  %D '+(I.stD[at]??0).toFixed(1)}
+    if(o.k==='stoch'){guides=[20,80];lines=[[I.stK,o.c,[]],[I.stD,'#e8d45c',[]]];vt=(I.stK[at]??0).toFixed(1)+'  %D '+(I.stD[at]??0).toFixed(1)}
     if(o.k==='atr'){hi=mx(I.atr)*1.15||1;lines=[[I.atr,o.c,[]]];vt=I.atr[at]==null?'':fmt(I.atr[at])}
-    if(o.k==='macd'){const a=Math.max(Math.abs(mx(I.macd)),Math.abs(mx(I.macd,1)),Math.abs(mx(I.sig)),Math.abs(mx(I.sig,1)))*1.15||1;lo=-a;hi=a;guides=[0];lines=[[I.macd,o.c,[]],[I.sig,'#ffb048',[]]];vt=fmt(I.macd[at]??0)+'  signal '+fmt(I.sig[at]??0)}
+    if(o.k==='macd'){const a=Math.max(Math.abs(mx(I.macd)),Math.abs(mx(I.macd,1)),Math.abs(mx(I.sig)),Math.abs(mx(I.sig,1)))*1.15||1;lo=-a;hi=a;guides=[0];lines=[[I.macd,o.c,[]],[I.sig,'#e8d45c',[]]];vt=fmt(I.macd[at]??0)+'  signal '+fmt(I.sig[at]??0)}
     if(o.k==='ddp'){lo=Math.min(-1,mx(I.dd,1)*1.15);hi=0;guides=[0];vt=sgn(I.dd[at]??0,1,'%')}
     const Y=v=>t+(1-(v-lo)/(hi-lo))*(b-t);g.font='400 10px Inter, sans-serif';g.textBaseline='middle';g.textAlign='left';
     guides.forEach(v=>{const y=Math.round(Y(v))+.5;g.strokeStyle='rgba(242,243,243,.08)';g.beginPath();g.moveTo(0,y);g.lineTo(pw,y);g.stroke();g.fillStyle='#6c7275';g.fillText(String(v),pw+8,y)});
