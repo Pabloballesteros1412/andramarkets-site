@@ -93,7 +93,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .submit{margin-top:16px;width:100%;height:52px;background:var(--btn-bg);color:var(--btn-fg);font-weight:650;font-size:.9375rem;display:flex;align-items:center;justify-content:center;gap:10px;transition:background .15s,transform .12s var(--ease-out)}
 .submit:hover{background:var(--btn-hover)}
 .submit:active{transform:scale(.98)}
-.submit:disabled{background:none;color:var(--ink-3);border:1px solid var(--rule);cursor:default;transform:none}
+.submit:disabled,.submit:disabled:hover{background:none;color:var(--ink-3);border:1px solid var(--rule);cursor:default;transform:none}
 .submit:disabled kbd{border-color:var(--rule)}
 .quick button:disabled{opacity:.35;cursor:default}
 .submit kbd{font:inherit;font-size:.6875rem;font-weight:600;border:1px solid rgba(0,0,0,.35);padding:2px 7px}
@@ -128,6 +128,7 @@ td.muted{color:var(--ink-3)}
 .overlay p{color:var(--ink-2);max-width:44ch;margin:0 auto 18px;line-height:1.5}
 .overlay .chips{display:flex;justify-content:center;gap:4px;margin-bottom:10px}
 .overlay .go{display:inline-flex;height:48px;padding:0 28px;align-items:center;background:var(--btn-bg);color:#000;font-weight:650;margin-top:10px}
+.lenNote{font-size:.8125rem;color:var(--ink-3)!important;margin:0 auto 12px!important}
 .verdict{font-size:clamp(3.5rem,8vw,6.5rem);font-weight:700;letter-spacing:-.045em;line-height:1}
 .reveal{font-size:.9375rem;color:var(--ink);margin-top:14px}
 
@@ -249,8 +250,10 @@ td.muted{color:var(--ink-3)}
       <div class="vals" id="vals"></div>
       <div class="overlay" id="start">
         <div>
-          <h1>Two hidden years of the S&amp;P 500</h1>
+          <h1><span id="lenTitle">Two hidden years</span> of the S&amp;P 500</h1>
           <p>You get $10,000 of paper money, fully invested like the Index. Buy and sell as often as you like. Finish ahead of the Index.</p>
+          <div class="chips seg" id="lenChips" aria-label="Length"><button data-len="6">6 months</button><button data-len="24">2 years</button><button data-len="60">5 years</button><button data-len="120">10 years</button></div>
+          <p class="lenNote" id="lenNote"></p>
           <div class="chips seg"><button aria-pressed="true">Today's challenge</button><button aria-pressed="false">Random period</button></div>
           <div class="chips seg"><button aria-pressed="true">S&amp;P 500</button><button aria-pressed="false">Nasdaq</button><button aria-pressed="false">Euro Stoxx 50</button><button aria-pressed="false">Nikkei 225</button></div>
           <button class="go" id="go">Open the market</button>
@@ -267,7 +270,7 @@ td.muted{color:var(--ink-3)}
     </div>
     <div class="subs" id="subs" hidden><canvas id="cv2"></canvas></div>
     <div class="progress"><i id="prog"></i></div>
-    <div class="legend"><span>SPX (rebased), weekly candles</span><span class="bm">Index, buy and hold</span><span class="eq">My equity</span></div>
+    <div class="legend"><span id="candleKey">SPX (rebased), weekly candles</span><span class="bm">Index, buy and hold</span><span class="eq">My equity</span></div>
   </section>
 
   <!-- ticket -->
@@ -337,13 +340,18 @@ td.muted{color:var(--ink-3)}
 
 <script>
 (()=>{
-const DAYS=504, START=1000, CAP=10000, CASH_Y=0.02/252;
+// game length from ?len= (months); the start screen's Length chips reload with it
+const LENS={6:'Six hidden months',24:'Two hidden years',60:'Five hidden years',120:'Ten hidden years'};
+let MONTHS=24;try{const q=+new URLSearchParams(location.search).get('len');if(LENS[q])MONTHS=q}catch(e){}
+const DAYS=MONTHS*21, START=1000, CAP=10000, CASH_Y=0.02/252;
 // seeded synthetic path: a rally, a sharp fall, a recovery (illustrative only)
 let seed=20261201;const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
 const gauss=()=>{let u=0,v=0;while(!u)u=rnd();while(!v)v=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)};
 // 260 sessions before the game so a 200-day average is ready on day 1 (the real data has them)
 const W0=260,all=[START];
-for(let i=1;i<W0+DAYS;i++){const k=i-W0;const drift=k<0?.0005:k<180?.0009:k<300?-.0024:.0013;const vol=k>=180&&k<300?.017:.009;all.push(all[i-1]*Math.exp(drift+vol*gauss()))}
+// regimes of 3 to 14 months: bull, chop or bear, so long games have several cycles
+let rg=0,drift=.0005,vol=.009;
+for(let i=1;i<W0+DAYS;i++){if(i>=W0&&i>=rg){rg=i+63+Math.floor(rnd()*230);const r=rnd();[drift,vol]=r<.5?[.0009,.009]:r<.75?[.0001,.011]:[-.0022,.017]}all.push(all[i-1]*Math.exp(drift+vol*gauss()))}
 {const b=all[W0];for(let i=0;i<all.length;i++)all[i]=all[i]/b*START}
 const px=all.slice(W0);
 
@@ -381,7 +389,7 @@ const OSC=[
   {k:'vol',n:'Volatility',p:'20-day, a year'},{k:'ddp',n:'Drawdown',p:'from the high'}];
 let on=new Set(['sma50','rsi']);
 try{const v=JSON.parse(localStorage.getItem('andra-sim-ind'));if(Array.isArray(v))on=new Set(v)}catch(e){}
-let hoverI=null,view=null;
+let hoverI=null,hoverX=null,view=null;
 const $=id=>document.getElementById(id);
 const fmt=(n,d=2)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const usd=n=>(n<0?'−':'')+'$'+fmt(Math.abs(n));
@@ -416,7 +424,7 @@ function paint(){
   const seen=px.slice(0,day+1),hi=Math.max(...seen),lo=Math.min(...seen);
   $('hi').textContent=fmt(hi);$('lo').textContent=fmt(lo);
   const dd=(p/hi-1)*100;$('dd').textContent=sgn(dd,1,'%');cls($('dd'),dd,1);
-  $('clock').textContent=`Month ${Math.min(24,Math.floor(day/21)+1)} of 24`;
+  $('clock').textContent=MONTHS>24?`Year ${Math.floor(day/252)+1}, month ${Math.floor(day/21)%12+1} of ${MONTHS/12} years`:`Month ${Math.min(MONTHS,Math.floor(day/21)+1)} of ${MONTHS}`;
   $('prog').style.width=(day/(DAYS-1)*100)+'%';
   $('eq').textContent=usd(eq);$('bmv').textContent=usd(b);$('cash').textContent=usd(cash);
   const inv=units*p/eq*100;$('inv').textContent=fmt(inv,0)+'%';
@@ -452,6 +460,7 @@ function draw(){
   const padT=OVL.some(o=>on.has(o.k))?62:36,padB=26,pw=W-PADR,ph=H-padT-padB;
   const end=day,startI=range?Math.max(0,end-range):0,span=range||DAYS;
   const X=i=>(i-startI)/(span-1)*pw;view={startI,span,pw,end,X};
+  hoverI=hoverX==null||hoverX<0||hoverX>pw?null:Math.max(startI,Math.min(end,Math.round(startI+hoverX/pw*(span-1))));
   const toPx=v=>v/CAP*START;
   let lo=Infinity,hi=-Infinity;const inc=v=>{if(v!=null){lo=Math.min(lo,v);hi=Math.max(hi,v)}};
   for(let i=startI;i<=end;i++){inc(px[i]);if(showEq)inc(toPx(eqHist[i]));if(on.has('bb')){inc(I.bbU[i]);inc(I.bbL[i])}}
@@ -461,7 +470,7 @@ function draw(){
   const step=Math.pow(10,Math.floor(Math.log10((hi-lo)/4)));const st=[1,2,2.5,5,10].map(k=>k*step).find(q=>(hi-lo)/q<=6);
   for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st){const y=Math.round(Y(v))+.5;ctx.strokeStyle='rgba(242,243,243,.07)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(pw,y);ctx.stroke();ctx.fillStyle='#74797c';ctx.textAlign='left';ctx.fillText(fmt(v,0),pw+10,y)}
   ctx.textAlign='center';ctx.textBaseline='alphabetic';
-  for(let mth=0;mth<=24;mth+=range&&range<=126?1:3){const i=mth*21;if(i<startI||i>startI+span)continue;ctx.fillStyle='#74797c';ctx.fillText('M'+(mth+1),X(i),H-6)}
+  {const vis=span/21,stp=vis<=7?1:vis<=26?3:vis<=62?6:12;for(let mth=0;mth<=MONTHS;mth+=stp){const i=mth*21;if(i<startI||i>startI+span)continue;ctx.fillStyle='#74797c';ctx.fillText(MONTHS>24&&mth%12===0?'Y'+(mth/12+1):'M'+(mth+1),X(i),H-6)}}
   // Bollinger fill sits behind the price
   if(on.has('bb')){ctx.fillStyle='rgba(242,243,243,.04)';ctx.beginPath();let f=true;for(let i=startI;i<=end;i++){if(I.bbU[i]==null)continue;f?ctx.moveTo(X(i),Y(I.bbU[i])):ctx.lineTo(X(i),Y(I.bbU[i]));f=false}for(let i=end;i>=startI;i--){if(I.bbL[i]!=null)ctx.lineTo(X(i),Y(I.bbL[i]))}ctx.fill()}
   // Fibonacci levels between the high and the low seen so far
@@ -470,7 +479,7 @@ function draw(){
     [0,.236,.382,.5,.618,.786,1].forEach(r=>{const v=down?l+(h-l)*r:h-(h-l)*r,y=Math.round(Y(v))+.5;if(y<padT||y>padT+ph)return;ctx.strokeStyle='rgba(242,243,243,.28)';ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(pw,y);ctx.stroke();ctx.fillStyle='#74797c';ctx.fillText((r*100).toFixed(1)+'%  '+fmt(v),4,y-2)});ctx.setLineDash([])}
   if(showBm){ctx.setLineDash([4,4]);ctx.strokeStyle='#74797c';ctx.lineWidth=1.2;path(ctx,px,X,Y,startI,end);ctx.setLineDash([])}
   if(type==='candle'){
-    const g=5,first=Math.floor(startI/g)*g;const cw=Math.max(2,g/(span-1)*pw*.62);
+    const g=span>1300?21:span>600?10:5;$('candleKey').textContent='SPX (rebased), '+(g===21?'monthly':g===10?'two-week':'weekly')+' candles';const first=Math.floor(startI/g)*g;const cw=Math.max(2,g/(span-1)*pw*.62);
     for(let q=first;q<=end;q+=g){const e=Math.min(end,q+g-1),o=px[Math.max(0,q-1)],c=px[e];let h=-Infinity,l=Infinity;for(let i=Math.max(q,startI);i<=e;i++){h=Math.max(h,px[i]);l=Math.min(l,px[i])}h=Math.max(h,o);l=Math.min(l,o);
       const x=X(Math.max(startI,q)+(e-q)/2),col=c>=o?'#1fd27a':'#ff4b52';
       ctx.strokeStyle=col;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(Math.round(x)+.5,Y(h));ctx.lineTo(Math.round(x)+.5,Y(l));ctx.stroke();
@@ -523,8 +532,8 @@ function drawSubs(){
     if(hoverI!=null){const x=Math.round(X(hoverI))+.5;g.strokeStyle='rgba(242,243,243,.35)';g.setLineDash([3,3]);g.beginPath();g.moveTo(x,t);g.lineTo(x,b);g.stroke();g.setLineDash([])}
   });
 }
-function hover(e){if(!view)return;const r=cv.getBoundingClientRect(),x=e.clientX-r.left;if(x<0||x>view.pw){hoverI=null}else{hoverI=Math.max(view.startI,Math.min(view.end,Math.round(view.startI+x/view.pw*(view.span-1))))}draw()}
-['plot','subs'].forEach(id=>{$(id).addEventListener('pointermove',hover);$(id).addEventListener('pointerleave',()=>{hoverI=null;draw()})});
+function hover(e){hoverX=e.clientX-cv.getBoundingClientRect().left;draw()}
+['plot','subs'].forEach(id=>{$(id).addEventListener('pointermove',hover);$(id).addEventListener('pointerleave',()=>{hoverX=null;draw()})});
 // indicator menu
 function buildMenu(){
   const row=o=>`<label class="ind__row"><input type="checkbox" data-ind="${o.k}"${on.has(o.k)?' checked':''}><span>${o.n}</span><span class="p">${o.p}</span></label>`;
@@ -581,6 +590,10 @@ addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;
   else if('1234'.includes(e.key)&&e.key)setSpeed([.5,1,2,4]['1234'.indexOf(e.key)]);
 });
 addEventListener('resize',draw);
+const yrs=MONTHS>=24?['','','two','','','five','','','','','ten'][MONTHS/12]+' hidden years':'six hidden months';
+$('lenTitle').textContent=LENS[MONTHS];$('symName').textContent='S&P 500, rebased to 1,000 · '+yrs;
+$('lenNote').textContent={6:'About 30 seconds at 1×.',24:'About a minute and a half at 1×.',60:'About 3½ minutes at 1×: several cycles, room for a strategy.',120:'About 7 minutes at 1×: a full decade, bull and bear markets.'}[MONTHS];
+document.querySelectorAll('[data-len]').forEach(b=>{b.setAttribute('aria-pressed',+b.dataset.len===MONTHS);b.onclick=e=>{e.stopPropagation();const u=new URL(location.href);u.searchParams.set('len',b.dataset.len);location.href=u.toString()}});
 renderOrders();paint();
 })();
 </script>
