@@ -26,6 +26,15 @@
         "value": "inter",
         "createdAt": "2026-12-01T22:20:07.606Z",
         "reason": "DESIGN.md: owner's change 27 Nov 2026 makes Inter the site's only face"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          "docs/proposals/trading-terminal.html"
+        ],
+        "createdAt": "2026-12-01T23:10:11.463Z",
+        "reason": "user chose the dense pro terminal direction (AskUserQuestion, 1 Dec 2026): 11-12px data text is the look"
       }
     ]
   },
