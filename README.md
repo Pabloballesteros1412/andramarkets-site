@@ -58,7 +58,7 @@ tools, an economic calendar, a daily close note, a research library, interview p
 - `assets/tools-map.js`: the Tools map (`tools-map/`), which replaced the six section pages (their addresses redirect to it). It lays the page's nested list of sections and tools out over a canvas: six section knots in a ring joined by ropes of fine strands, each section's tools hanging off it, light travelling along all of them. Sections can be dragged with a mouse or pen and their places are kept in the browser (`andra-tool-map`); on a narrow screen two fingers enlarge the map and one moves it; without the script the list stays a list. The Markets map (`markets/`, in violet), the Research map (`research-map/`, in warm gold) and the Careers map (`careers/`, in electric blue) are drawn by the same script from its own list: six sections, each a link to its page, with the parts of it a reader goes to. A part whose address names a filter (`firms/#boutiques`) arrives with that filter chosen (`assets/site.js`).
 - `assets/lens.js`: figures drawn as fields of fine lines on a canvas. The portfolio analyser uses its ring: the holdings round a circle, each pair joined by a band of strands as thick as their correlation.
 - `tools/lab_data.py`: fetches the daily closes and dollar rates behind the Lab's portfolio analyser and risk and correlation tool at deploy time (below).
-- `assets/terminal.js`, `assets/terminal.css`: the paper trading terminal behind the Trading Simulator and the Panic Test (`simulators/trading-simulator/`, `simulators/panic-test/`; DESIGN.md, The terminal). Its markup is `terminal_page()` in `tools/build_site.py`; `docs/proposals/trading-terminal.html` is the mock the owner approved, kept for reference with made-up prices.
+- `assets/terminal.js`, `assets/terminal.css`: the paper trading terminal behind the Trading Simulator, Trade the History and the Panic Test (`simulators/trading-simulator/`, `simulators/trade-the-history/`, `simulators/panic-test/`; DESIGN.md, The terminal). Its markup is `terminal_page()` in `tools/build_site.py`; `docs/proposals/trading-terminal.html` is the mock the owner approved, kept for reference with made-up prices.
 - `assets/fed-game.js`, `assets/portfolio-game.js`, `tools/sim_data.py`, `tools/sim_content.py`: Guess the Fed and the Portfolio Builder, the Simulators' history fetched at deploy time and the historical episodes the games reveal (below).
 - `assets/calendar.js`: the calendar's week tabs, filters and today mark.
 - `assets/profile.js`, `worker/`: the live company data on the Companies pages (search, live price, news, analysts, other US companies) and the Cloudflare Worker it reads from (below).
@@ -681,7 +681,29 @@ pending". Cash earns a flat 2% a year in every simulator. The episodes revealed
 at the end of a game are in `tools/sim_content.py`, one list per region (US,
 Japan, Europe), each covering every month of its history without gaps.
 
-The terminal (Trading Simulator, Panic Test) plays those `ohlc` sets. A session
+- `intra-sp500.json` and seven more (`intra-nasdaq`, `intra-dow`,
+  `intra-russell`, `intra-gold`, `intra-oil`, `intra-eurusd`, `intra-bitcoin`):
+  five-minute bars from Yahoo (`^GSPC`, `^IXIC`, `^DJI`, `^RUT`, `GC=F`, `CL=F`,
+  `EURUSD=X`, `BTC-USD`) within the hours of the US session, for the Trading
+  Simulator. Yahoo serves only the last 60 days at this detail, so each run
+  lays the new bars over the ones already in `.cache/sim/` and the archive
+  grows from the first run on (40,000 bars a market at most, about two years).
+  These sets are fetched on every run, not once a day. If the workflow's cache
+  is ever lost, the archive starts again from the last 60 days.
+
+The Trading Simulator plays one session from the `intra` sets: a New York
+day of the S&P 500 with 70 five-minute bars or more (78 in a whole session;
+early closes are left out), and every other market with bars for at least 60%
+of them. Today's challenge is drawn, by the date, from the sessions at least
+five days old, so it is the same all day whatever the archive did; a link
+with `?g=YYYY-MM-DD` opens that session. Its rules are the terminal's, below,
+with a bar where they say a session: interest and the cost of borrowing count
+a 78th of a day's for each bar, day orders do not expire before the bell, and
+every position is closed at the last price. A link to the Trading Simulator
+with a length, a market or a start before 2020 was made for the game that is
+now Trade the History, and is sent there.
+
+The terminal's two other games (Trade the History, Panic Test) play those `ohlc` sets. A session
 is a run of the S&P 500's trading days (the Panic Test: of the market picked),
 and every market whose history covers the run is on the watchlist; a day a
 market was shut repeats its last close. Today's challenge is two years drawn
@@ -711,6 +733,7 @@ size against the account, their length and their side, on random days and
 markets. Beating 900 of them reads Skill, anything less Luck; that test counts
 the trades' results after commissions, not interest. Before the period is
 named the player is asked which years it was, among four. Sessions played are kept in
-`localStorage` (`andra-term-games`, `andra-term-panic`), the indicators chosen in
+`localStorage` (`andra-term-intra` for the Trading Simulator, `andra-term-games`
+for Trade the History, `andra-term-panic`), the indicators chosen in
 `andra-term-ind`, Auto-pause in `andra-term-autopause`. The clock runs from a
 session every 20 seconds to 25 sessions a second.

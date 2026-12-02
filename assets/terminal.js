@@ -7,7 +7,11 @@
 "use strict";
 const root=document.getElementById('term'),cfgEl=document.getElementById('term-config');
 if(!root||!cfgEl)return;
-const CFG=JSON.parse(cfgEl.textContent),PANIC=CFG.game==='panic';
+const CFG=JSON.parse(cfgEl.textContent),PANIC=CFG.game==='panic',INTRA=CFG.game==='intra';
+// INTRA: the Trading Simulator, one session of the US market in five-minute bars. A step of the clock is then a
+// bar, not a day: DAYS counts the session's bars, DATES holds each bar's start.
+// Links made before 2 Dec 2026 point here with a start day or a length: those games are Trade the History's now.
+if(INTRA){const q=new URLSearchParams(location.search),g=q.get('g');if(q.get('len')||q.get('m')||(g&&g<'2020')){location.replace('../trade-the-history/'+location.search);return}}
 const BASE=(document.querySelector('.term-page')||root).getAttribute('data-base')||'../../';
 const $=n=>root.querySelector('[data-t="'+n+'"]'),TP=n=>root.querySelector('[data-tp="'+n+'"]');
 const fmt=(n,d=2)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
@@ -24,7 +28,13 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const LENS={6:'Six hidden months',24:'Two hidden years',36:'Three hidden years',60:'Five hidden years',120:'Ten hidden years'};
 const CAP=100000,MAXLEV=2,RATE=0.02/252,BORROW=0.01/252,HALF=0.0001,SLIP=0.0003,COMM=0.0002;
 const REAL_FROM='1962-01-02'; // the S&P 500 has opens, highs and lows from here; games are drawn from then on
-const STORE=PANIC?'andra-term-panic':'andra-term-games';
+const STORE=PANIC?'andra-term-panic':INTRA?'andra-term-intra':'andra-term-games';
+const ETD=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}),ETT=new Intl.DateTimeFormat('en-GB',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}),ETL=new Intl.DateTimeFormat('en-GB',{timeZone:'America/New_York',weekday:'long',day:'numeric',month:'long',year:'numeric'}),ETS=new Intl.DateTimeFormat('en-GB',{timeZone:'America/New_York',weekday:'short',day:'numeric',month:'short'});
+const etDay=ms=>ETD.format(ms),etTime=ms=>ETT.format(ms),AT=INTRA?'at':'on',STEPS=INTRA?78:1; // interest is by the day: a bar earns a 78th of it
+let SESS=[],sessI=0;
+// whole sessions among the bars: runs of one New York day with 70 bars or more (an early close has fewer)
+function sessions(R){const out=[];let i=0;while(i<R.t.length){const d=etDay(R.t[i]);let j=i;while(j<R.t.length&&etDay(R.t[j])===d)j++;if(j-i>=70)out.push({i,n:j-i,day:d,t:R.t[i]});i=j}return out}
+function cover(r,R,start){let q=0,hit=0;for(let i=start;i<start+DAYS;i++){while(q<r.t.length&&r.t[q]<R.t[i])q++;if(q<r.t.length&&r.t[q]===R.t[i])hit++}return hit/DAYS}
 const MONTHN=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const params=new URLSearchParams(location.search);
 const MK={};CFG.markets.forEach(m=>MK[m.key]=m);
@@ -43,10 +53,10 @@ function saveGame(g){const all=loadGames();all.unshift(g);try{localStorage.setIt
 // A market's packed history: closes as integers, the open, high and low as their distance from the close.
 function unpack(d){const c=d.c.split(','),o=d.o.split(','),h=d.h.split(','),l=d.l.split(','),v=d.v.split(','),n=c.length;
   const R={t:new Float64Array(n),o:new Float64Array(n),h:new Float64Array(n),l:new Float64Array(n),c:new Float64Array(n),v:new Float64Array(n)};
-  let t=Date.parse(d.first+'T00:00:00Z');
-  for(let i=0;i<n;i++){if(i)t+=parseInt(d.gaps.charAt(i-1),36)*864e5;const ci=+c[i];R.t[i]=t;R.c[i]=ci/d.scale;R.o[i]=(ci+ +o[i])/d.scale;R.h[i]=(ci+ +h[i])/d.scale;R.l[i]=(ci+ +l[i])/d.scale;R.v[i]=+v[i]*d.vscale}
+  const dts=d.dt?d.dt.split(','):null;let t=dts?d.first*1000:Date.parse(d.first+'T00:00:00Z');
+  for(let i=0;i<n;i++){if(i)t+=dts?+dts[i-1]*6e4:parseInt(d.gaps.charAt(i-1),36)*864e5;const ci=+c[i];R.t[i]=t;R.c[i]=ci/d.scale;R.o[i]=(ci+ +o[i])/d.scale;R.h[i]=(ci+ +h[i])/d.scale;R.l[i]=(ci+ +l[i])/d.scale;R.v[i]=+v[i]*d.vscale}
   return R}
-function loadRaw(key){return new Promise((res,rej)=>{if(RAW[key])return res(RAW[key]);const name='ohlc-'+key,done=()=>res(RAW[key]=unpack(window.ANDRA_SIMDATA[name]));
+function loadRaw(key){return new Promise((res,rej)=>{if(RAW[key])return res(RAW[key]);const name=MK[key].set||'ohlc-'+key,done=()=>res(RAW[key]=unpack(window.ANDRA_SIMDATA[name]));
   if(window.ANDRA_SIMDATA&&window.ANDRA_SIMDATA[name])return done();
   const sc=document.createElement('script');sc.src=BASE+'assets/'+MK[key].file;sc.onload=done;sc.onerror=()=>rej(new Error(key));document.head.appendChild(sc)})}
 // the first session on or after a day, or -1
@@ -101,7 +111,7 @@ const DRAW={};
 let side=1,otype='MKT',tif='GTC',type='candle',tf=0,vSpan=126,follow=true,vStart=0,cmp='',layout=1,minis=[];
 let tool='cursor',draft=null,selDraw=-1,drag=null,hoverX=null,hoverY=null,hoverI=null,view=null,lines=[],sound=true,pend=null,dirty=true;
 const LAST=()=>over?DAYS-1:day;
-const prevC=(k,d)=>d>0?D[k].c[d-1]:D[k].pc0;
+const prevC=(k,d)=>d>0?D[k].c[d-1]:D[k].pc0,refC=(k,d)=>INTRA?D[k].pc0:prevC(k,d);
 // a session's path: open, then the day's low and high in the order that fits its close
 function pathP(k,d,f){const g=D[k],o=g.o[d],c=g.c[d],a=c>=o?g.l[d]:g.h[d],b=c>=o?g.h[d]:g.l[d],pt=[[0,o],[.28,a],[.72,b],[1,c]];
   for(let i=1;i<4;i++)if(f<=pt[i][0]){const t=(f-pt[i-1][0])/(pt[i][0]-pt[i-1][0]);return pt[i-1][1]+(pt[i][1]-pt[i-1][1])*t}return c}
@@ -112,8 +122,8 @@ const gross=()=>SY.reduce((t,s)=>t+Math.abs(P[s.k].u)*px(s.k),0);
 const openPL=()=>SY.reduce((t,s)=>t+P[s.k].u*(px(s.k)-P[s.k].avg),0);
 const bmAt=i=>CAP*D[BM].c[i]/D[BM].o[0],bmNow=()=>CAP*px(BM)/D[BM].o[0];
 let revealed=false;const shortDay=d=>d.getUTCDate()+' '+MONTHN[d.getUTCMonth()].slice(0,3)+' '+d.getUTCFullYear();
-const when=d=>revealed&&DATES[d]?shortDay(DATES[d]):MONTHS>24?`Y${Math.floor(d/252)+1} M${Math.floor(d/21)%12+1} D${d%21+1}`:`M${Math.floor(d/21)+1} D${d%21+1}`;
-const hhmm=()=>{const m=570+Math.floor(frac*390);return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
+const when=d=>INTRA&&DATES[d]?etTime(DATES[d].getTime()):revealed&&DATES[d]?shortDay(DATES[d]):MONTHS>24?`Y${Math.floor(d/252)+1} M${Math.floor(d/21)%12+1} D${d%21+1}`:`M${Math.floor(d/21)+1} D${d%21+1}`;
+const hhmm=()=>{if(INTRA&&DATES[day])return etTime(DATES[day].getTime()+Math.min(.999,frac)*3e5);const m=570+Math.floor(frac*390);return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
 
 // ---------- sound and messages ----------
 let actx;function beep(f=880,d=.08,n=1){if(!sound)return;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();for(let i=0;i<n;i++){const o=actx.createOscillator(),g=actx.createGain(),t=actx.currentTime+i*.12;o.frequency.value=f*(1+i*.25);g.gain.setValueAtTime(.05,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(actx.destination);o.start(t);o.stop(t+d)}}catch(e){}}
@@ -158,8 +168,8 @@ function check(){
   const g=gross(),eq=equity();if(g>0){maxLev=Math.max(maxLev,g/eq);if(eq/g<.25){called=true;toast('MARGIN CALL','Equity under 25% of your positions: everything was closed.',true);beep(200,.3);flatten()}}
 }
 function endDay(){
-  const i0=cash*RATE,short=SY.reduce((t,s)=>t+Math.max(0,-P[s.k].u)*px(s.k),0)*BORROW;cash+=i0-short;fin+=i0-short;
-  const nDay=WO.filter(o=>o.tif==='DAY').length;if(nDay){for(let i=WO.length-1;i>=0;i--)if(WO[i].tif==='DAY')WO.splice(i,1);dirty=true;toast('Day orders expired',`${nDay} order${nDay>1?'s':''} cancelled at the close.`)}
+  const i0=cash*RATE/STEPS,short=SY.reduce((t,s)=>t+Math.max(0,-P[s.k].u)*px(s.k),0)*BORROW/STEPS;cash+=i0-short;fin+=i0-short;
+  const nDay=INTRA?0:WO.filter(o=>o.tif==='DAY').length;if(nDay){for(let i=WO.length-1;i>=0;i--)if(WO[i].tif==='DAY')WO.splice(i,1);dirty=true;toast('Day orders expired',`${nDay} order${nDay>1?'s':''} cancelled at the close.`)}
   eqHist.push(equity());expHist.push(gross()/equity());day++;frac=0;if(day>=DAYS){day=DAYS-1;frac=1;finish()}}
 // With Auto-pause on, the clock stops at the moment something of yours happens: a fill you were waiting for, or an alert.
 let hold=false,autoPause=false;try{autoPause=localStorage.getItem('andra-term-autopause')==='1'}catch(e){}
@@ -192,14 +202,15 @@ function draw(){
   const stp=Math.pow(10,Math.floor(Math.log10((hi-lo)/4))),st=[1,2,2.5,5,10].map(z=>z*stp).find(z=>(hi-lo)/z<=7),ad=st>=1?0:Math.min(DP[k],Math.max(1,Math.ceil(-Math.log10(st))+1));
   for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st){const y=Math.round(Y(v))+.5;ctx.strokeStyle='rgba(242,243,243,.06)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(pw,y);ctx.stroke();ctx.fillStyle='#8a9093';ctx.textAlign='left';ctx.fillText(fmt(v,ad),pw+8,y)}
   ctx.textAlign='center';ctx.textBaseline='alphabetic';
-  if(revealed){const vis=span/21,ms=vis<=7?1:vis<=26?3:vis<=62?6:12;for(let i=Math.max(1,startI);i<startI+span&&i<DAYS;i++){const a=DATES[i],b=DATES[i-1];if(a.getUTCMonth()===b.getUTCMonth()||(a.getUTCFullYear()*12+a.getUTCMonth())%ms)continue;const x=Math.round(X(i)-pw/span/2)+.5;ctx.strokeStyle='rgba(242,243,243,.05)';ctx.beginPath();ctx.moveTo(x,padT);ctx.lineTo(x,padT+ph);ctx.stroke();ctx.fillStyle='#8a9093';ctx.fillText(ms>=12?String(a.getUTCFullYear()):MONTHN[a.getUTCMonth()].slice(0,3)+' '+String(a.getUTCFullYear()).slice(2),x+18,H-5)}}
+  if(INTRA){const every=span<=30?30:60;for(let i=Math.max(0,startI);i<startI+span&&i<DAYS;i++){const hm=etTime(DATES[i].getTime());if((+hm.slice(0,2)*60+ +hm.slice(3))%every)continue;const x=Math.round(X(i)-pw/span/2)+.5;ctx.strokeStyle='rgba(242,243,243,.05)';ctx.beginPath();ctx.moveTo(x,padT);ctx.lineTo(x,padT+ph);ctx.stroke();ctx.fillStyle='#8a9093';ctx.fillText(hm,x+16,H-5)}}
+  else if(revealed){const vis=span/21,ms=vis<=7?1:vis<=26?3:vis<=62?6:12;for(let i=Math.max(1,startI);i<startI+span&&i<DAYS;i++){const a=DATES[i],b=DATES[i-1];if(a.getUTCMonth()===b.getUTCMonth()||(a.getUTCFullYear()*12+a.getUTCMonth())%ms)continue;const x=Math.round(X(i)-pw/span/2)+.5;ctx.strokeStyle='rgba(242,243,243,.05)';ctx.beginPath();ctx.moveTo(x,padT);ctx.lineTo(x,padT+ph);ctx.stroke();ctx.fillStyle='#8a9093';ctx.fillText(ms>=12?String(a.getUTCFullYear()):MONTHN[a.getUTCMonth()].slice(0,3)+' '+String(a.getUTCFullYear()).slice(2),x+18,H-5)}}
   else{const vis=span/21,ms=vis<=3?0:vis<=7?1:vis<=26?3:vis<=62?6:12;if(ms)for(let mth=0;mth<=MONTHS;mth+=ms){const i=mth*21;if(i<startI||i>=startI+span)continue;const x=Math.round(X(i)-pw/span/2)+.5;ctx.strokeStyle='rgba(242,243,243,.05)';ctx.beginPath();ctx.moveTo(x,padT);ctx.lineTo(x,padT+ph);ctx.stroke();ctx.fillStyle='#8a9093';ctx.fillText(MONTHS>24&&mth%12===0?'Y'+(mth/12+1):'M'+(mth+1),x+12,H-5)}
    else for(let i=Math.ceil(startI/5)*5;i<startI+span&&i<DAYS;i+=5){ctx.fillStyle='#8a9093';ctx.fillText('D'+(i+1),X(i),H-5)}}
   ctx.save();ctx.beginPath();ctx.rect(0,padT-6,pw,ph+8);ctx.clip();
   if(on.has('bb')){ctx.fillStyle='rgba(154,168,255,.07)';ctx.beginPath();let b=true;for(let i=startI;i<=done;i++){if(I.bbU[i]==null)continue;b?ctx.moveTo(X(i),Y(I.bbU[i])):ctx.lineTo(X(i),Y(I.bbU[i]));b=false}for(let i=done;i>=startI;i--)if(I.bbL[i]!=null)ctx.lineTo(X(i),Y(I.bbL[i]));ctx.fill()}
   if(on.has('fib')){let h=-Infinity,l=Infinity,hI=0,lI=0;for(let i=0;i<=last;i++){if(S.H(i)>h){h=S.H(i);hI=i}if(S.L(i)<l){l=S.L(i);lI=i}}const dn=hI<lI;ctx.setLineDash([1,2]);ctx.font='400 10px Inter, sans-serif';ctx.textAlign='left';
     [0,.236,.382,.5,.618,.786,1].forEach(r=>{const v=dn?l+(h-l)*r:h-(h-l)*r,y=Math.round(Y(v))+.5;ctx.strokeStyle='rgba(242,243,243,.25)';ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(pw,y);ctx.stroke();ctx.fillStyle='#8a9093';ctx.fillText((r*100).toFixed(1)+'%',4,y-3)});ctx.setLineDash([])}
-  const G=tf||autoG(span);$('tfSeg').title=(G===1?'Daily':G===5?'Weekly':G===10?'Two-week':'Monthly')+' candles';
+  const G=tf||autoG(span);$('tfSeg').title=INTRA?(G*5)+'-minute candles':(G===1?'Daily':G===5?'Weekly':G===10?'Two-week':'Monthly')+' candles';
   const B=bars(S,vp,G);B.forEach(b=>b.x=(X(b.a)+X(b.e))/2);const cw=Math.max(1.5,G/span*pw*.68);
   if(vOn){const vm=Math.max(...B.map(b=>b.v),1),vb=padT+ph,vh=ph*.17;B.forEach(b=>{ctx.fillStyle=b.c>=b.o?'rgba(31,210,122,.32)':'rgba(255,75,82,.32)';const hgt=b.v/vm*vh;ctx.fillRect(b.x-cw/2,vb-hgt,cw,hgt)});
     if(G===1){ctx.strokeStyle='rgba(242,243,243,.45)';ctx.lineWidth=1;line(ctx,I.vma,X,v=>vb-v/vm*vh,startI,done)}}
@@ -318,18 +329,19 @@ function syncRange(){root.querySelectorAll('[data-range]').forEach(b=>b.setAttri
 // ---------- panels ----------
 let lastUi=0,prints=[],lastPrint=0,curTab='pos';
 function ui(now){
-  if(!ready)return;const k=sel,p=px(k),g=D[k],last=LAST(),pc=prevC(k,last),eq=equity(),gr=gross(),bm=bmNow(),f=v=>F(k,v);
-  const tq=SY.map(s=>{const v=px(s.k),c=(v/prevC(s.k,last)-1)*100;return `<button class="tq" data-sym="${s.k}"><b>${s.k}</b><span>${F(s.k,v)}</span>${mv(c)}</button>`}).join('');const many=SY.length>4,tp=$('tape');tp.innerHTML=many?tq+tq:tq;tp.classList.toggle('still',!many);
-  let grp='';$('wl').innerHTML=SY.map(s=>{const v=px(s.k),c=(v/prevC(s.k,last)-1)*100,u=P[s.k].u,h=s.g!==grp?`<tr class="grp"><td colspan="3">${grp=s.g}</td></tr>`:'';return `${h}<tr data-sym="${s.k}" aria-current="${s.k===k}" title="${s.n}"><td><span class="s">${s.k}</span>${u?`<span class="pos">${u>0?'L':'S'}</span>`:''}</td><td class="rt">${F(s.k,v)}</td><td class="rt">${mv(c)}</td></tr>`}).join('');
-  const [lh,ll]=liveHL(k),I=ind(k),di=Math.max(0,last-1);
+  if(!ready)return;const k=sel,p=px(k),g=D[k],last=LAST(),pc=refC(k,last),eq=equity(),gr=gross(),bm=bmNow(),f=v=>F(k,v);
+  const tq=SY.map(s=>{const v=px(s.k),c=(v/refC(s.k,last)-1)*100;return `<button class="tq" data-sym="${s.k}"><b>${s.k}</b><span>${F(s.k,v)}</span>${mv(c)}</button>`}).join('');const many=SY.length>4,tp=$('tape');tp.innerHTML=many?tq+tq:tq;tp.classList.toggle('still',!many);
+  let grp='';$('wl').innerHTML=SY.map(s=>{const v=px(s.k),c=(v/refC(s.k,last)-1)*100,u=P[s.k].u,h=s.g!==grp?`<tr class="grp"><td colspan="3">${grp=s.g}</td></tr>`:'';return `${h}<tr data-sym="${s.k}" aria-current="${s.k===k}" title="${s.n}"><td><span class="s">${s.k}</span>${u?`<span class="pos">${u>0?'L':'S'}</span>`:''}</td><td class="rt">${F(s.k,v)}</td><td class="rt">${mv(c)}</td></tr>`}).join('');
+  const [lh,ll]=liveHL(k),I=ind(k),di=Math.max(0,last-1);let qo=g.o[last],qh=lh,ql=ll,qv=over?g.v[last]:g.v[last]*frac;
+  if(INTRA){qo=g.o[0];for(let i=0;i<last;i++){qh=Math.max(qh,g.h[i]);ql=Math.min(ql,g.l[i]);qv+=g.v[i]}}
   $('qSym').textContent=NAME[k];
-  $('quote').innerHTML=[['Last',f(p)],['Change',mv((p/pc-1)*100)],['Open',f(g.o[last])],['High',f(lh)],['Low',f(ll)],['Prev close',f(pc)],['Volume',kfmt(over?g.v[last]:g.v[last]*frac)],['ATR 14',I.atr[di]==null?'—':f(I.atr[di])],['From high',mv(I.dd[di]??0,1)]].map(([a,v])=>`<dt>${a}</dt><dd>${v}</dd>`).join('');
-  $('rng').style.left=(lh>ll?(p-ll)/(lh-ll)*100:50)+'%';
-  $('eq').textContent=usd(eq);const lev=eq>0?gr/eq:0,dayPL=eq-(eqHist.length?eqHist[eqHist.length-1]:CAP),op=openPL();
+  $('quote').innerHTML=[['Last',f(p)],['Change',mv((p/pc-1)*100)],['Open',f(qo)],['High',f(qh)],['Low',f(ql)],['Prev close',f(pc)],['Volume',kfmt(qv)],['ATR 14',I.atr[di]==null?'—':f(I.atr[di])],['From high',mv(I.dd[di]??0,1)]].map(([a,v])=>`<dt>${a}</dt><dd>${v}</dd>`).join('');
+  $('rng').style.left=(qh>ql?(p-ql)/(qh-ql)*100:50)+'%';
+  $('eq').textContent=usd(eq);const lev=eq>0?gr/eq:0,dayPL=INTRA?eq-CAP:eq-(eqHist.length?eqHist[eqHist.length-1]:CAP),op=openPL();
   $('acct').innerHTML=[['Cash',usd(cash)],['Buying power',usd(Math.max(0,MAXLEV*eq-gr))],['Leverage',fmt(lev)+'×'],['Day P&L',mvU(dayPL)],['Open P&L',mvU(op)],['Realised',mvU(realised)],['Costs',usd(fees-Math.min(0,fin))],['Return',mv((eq/CAP-1)*100)],[BMLAB,mv((bm/CAP-1)*100)]].map(([a,v])=>`<dt>${a}</dt><dd>${v}</dd>`).join('');
   $('lev').style.width=Math.min(100,lev/MAXLEV*100)+'%';$('levBar').classList.toggle('hot',lev>1.5);
   $('stEq').textContent=usd(eq);$('stDay').innerHTML=mvU(dayPL);$('stOpen').innerHTML=mvU(op);$('stBm').innerHTML=mv((eq-bm)/CAP*100,1,' pts');
-  $('clk').textContent=over?'Market closed':!playing?'Pre-market':`${paused?'Paused · ':''}${when(day)} of ${MONTHS>24?MONTHS/12+' years':MONTHS+' months'} · ${hhmm()}`;$('clock').classList.toggle('live',playing&&!paused&&!over);
+  $('clk').textContent=over?'Market closed':!playing?'Pre-market':INTRA?`${paused?'Paused · ':''}${hhmm()} New York · bar ${day+1} of ${DAYS}`:`${paused?'Paused · ':''}${when(day)} of ${MONTHS>24?MONTHS/12+' years':MONTHS+' months'} · ${hhmm()}`;$('clock').classList.toggle('live',playing&&!paused&&!over);
   $('chSym').textContent=k;$('tkSym').textContent=k;
   const bid=p*(1-HALF),ask=p*(1+HALF);$('bid').textContent=f(bid);$('ask').textContent=f(ask);
   // depth and prints: invented around the live price
@@ -344,8 +356,8 @@ function ui(now){
   ticket();
   if(dirty){dirty=false;
     $('nOrd').textContent=WO.length||'';TP('ord').innerHTML=WO.length?`<table class="tgr"><thead><tr><th>Order</th><th>Placed</th><th>Market</th><th>Side</th><th>Type</th><th class="rt">Qty</th><th class="rt">Price</th><th>Valid</th><th>OCO</th><th></th></tr></thead><tbody>${WO.map((o,i)=>`<tr><td class="mut">${o.id}</td><td class="mut">${when(o.d)}</td><td><b>${o.k}</b></td><td>${o.sd>0?'Buy':'Sell'}</td><td>${OTN[o.ot]}${o.ot==='STL'?' → '+F(o.k,o.limit):o.ot==='TRL'?' by '+F(o.k,o.dist):''}</td><td class="rt">${fmt(o.q)}</td><td class="rt">${F(o.k,o.price)}</td><td>${o.tif}</td><td>${o.oco?'Yes':'—'}</td><td class="rt"><button class="x" data-cancel="${i}">Cancel</button></td></tr>`).join('')}</tbody></table>`:'<p class="empty">No working orders. Limit, stop and trailing orders wait here until the price reaches them; drag their line on the chart to change the price.</p>';
-    $('nFil').textContent=fills.length||'';TP('fil').innerHTML=fills.length?`<table class="tgr"><thead><tr><th>Order</th><th>When</th><th>Market</th><th>Side</th><th>Type</th><th class="rt">Qty</th><th class="rt">Price</th><th class="rt">Value</th><th class="rt">Fee</th><th class="rt">Result</th></tr></thead><tbody>${fills.map(x=>`<tr><td class="mut">${x.id}</td><td class="mut">${when(x.d)} ${x.t}</td><td><b>${x.k}</b></td><td>${x.sd>0?'Buy':'Sell'}</td><td>${x.tag}</td><td class="rt">${fmt(x.q)}</td><td class="rt">${F(x.k,x.price)}</td><td class="rt">${usd(x.q*x.price,0)}</td><td class="rt">${usd(x.fee)}</td><td class="rt">${x.res==null?'—':mvU(x.res)}</td></tr>`).join('')}</tbody></table>`:'<p class="empty">No fills yet.</p>';
-    $('nTrd').textContent=trades.length||'';TP('trd').innerHTML=trades.length?`<table class="tgr"><thead><tr><th>Market</th><th>Side</th><th class="rt">Qty</th><th class="rt">Entry</th><th class="rt">Exit</th><th>Opened</th><th class="rt">Days</th><th>Exit by</th><th class="rt">Result</th><th>Journal</th></tr></thead><tbody>${trades.map((t,i)=>`<tr><td><b>${t.k}</b></td><td><span class="${t.sd>0?'tagL':'tagS'}">${t.sd>0?'LONG':'SHORT'}</span></td><td class="rt">${fmt(t.q)}</td><td class="rt">${F(t.k,t.entry)}</td><td class="rt">${F(t.k,t.exit)}</td><td class="mut">${when(t.d0)}</td><td class="rt">${t.d1-t.d0}</td><td>${t.how}</td><td class="rt">${mvU(t.res)}</td><td><input data-note="${i}" value="${esc(t.note)}" placeholder="Why did you take it? What did you learn?" maxlength="120"></td></tr>`).join('')}</tbody></table>`:'<p class="empty">Closed trades land here with their result and your note. Write why you took each one: the review reads them back to you.</p>'}
+    $('nFil').textContent=fills.length||'';TP('fil').innerHTML=fills.length?`<table class="tgr"><thead><tr><th>Order</th><th>When</th><th>Market</th><th>Side</th><th>Type</th><th class="rt">Qty</th><th class="rt">Price</th><th class="rt">Value</th><th class="rt">Fee</th><th class="rt">Result</th></tr></thead><tbody>${fills.map(x=>`<tr><td class="mut">${x.id}</td><td class="mut">${INTRA?x.t:when(x.d)+' '+x.t}</td><td><b>${x.k}</b></td><td>${x.sd>0?'Buy':'Sell'}</td><td>${x.tag}</td><td class="rt">${fmt(x.q)}</td><td class="rt">${F(x.k,x.price)}</td><td class="rt">${usd(x.q*x.price,0)}</td><td class="rt">${usd(x.fee)}</td><td class="rt">${x.res==null?'—':mvU(x.res)}</td></tr>`).join('')}</tbody></table>`:'<p class="empty">No fills yet.</p>';
+    $('nTrd').textContent=trades.length||'';TP('trd').innerHTML=trades.length?`<table class="tgr"><thead><tr><th>Market</th><th>Side</th><th class="rt">Qty</th><th class="rt">Entry</th><th class="rt">Exit</th><th>Opened</th><th class="rt">${INTRA?'Bars':'Days'}</th><th>Exit by</th><th class="rt">Result</th><th>Journal</th></tr></thead><tbody>${trades.map((t,i)=>`<tr><td><b>${t.k}</b></td><td><span class="${t.sd>0?'tagL':'tagS'}">${t.sd>0?'LONG':'SHORT'}</span></td><td class="rt">${fmt(t.q)}</td><td class="rt">${F(t.k,t.entry)}</td><td class="rt">${F(t.k,t.exit)}</td><td class="mut">${when(t.d0)}</td><td class="rt">${t.d1-t.d0}</td><td>${t.how}</td><td class="rt">${mvU(t.res)}</td><td><input data-note="${i}" value="${esc(t.note)}" placeholder="Why did you take it? What did you learn?" maxlength="120"></td></tr>`).join('')}</tbody></table>`:'<p class="empty">Closed trades land here with their result and your note. Write why you took each one: the review reads them back to you.</p>'}
 }
 function drawAcct(){const c=$('cvA'),g=c.getContext('2d'),W=c.clientWidth,H=c.clientHeight;if(!W||!H)return;fit(c,g,W,H);
   const e=[CAP,...eqHist,equity()],b=[CAP];for(let i=0;i<eqHist.length;i++)b.push(bmAt(i));b.push(bmNow());
@@ -394,9 +406,9 @@ function rivals(eq){
   const c=D[BM].c,o0=D[BM].o[0],ma=ind(BM).sma200,rr=(k,i)=>i?D[k].c[i]/D[k].c[i-1]-1:D[k].c[0]/D[k].o[0]-1;
   const run=f=>{let v=CAP,pk=CAP,dd=0;for(let i=0;i<DAYS;i++){v*=1+f(i);pk=Math.max(pk,v);dd=Math.min(dd,v/pk-1)}return {ret:(v/CAP-1)*100,dd:dd*100}};
   let pk=-1,dd=0;[CAP,...eqHist].forEach(v=>{pk=Math.max(pk,v);dd=Math.min(dd,v/pk-1)});
-  const list=[{n:'You',you:true,ret:(eq/CAP-1)*100,dd:dd*100},Object.assign({n:PANIC?'Holding on':'Holding the S&P 500'},run(i=>rr(BM,i)))];
-  let was=true;list.push(Object.assign({n:'The 200-day rule',h:'In the market while it closed above its 200-day average the day before, in cash at 2% a year while below'},
-    run(i=>{const inM=i===0||ma[i-1]==null||c[i-1]>=ma[i-1],cost=inM!==was?.0003:0;was=inM;return (inM?rr(BM,i):RATE)-cost})));
+  const list=[{n:'You',you:true,ret:(eq/CAP-1)*100,dd:dd*100},Object.assign({n:PANIC?'Holding on':INTRA?'Holding the S&P 500 from the open':'Holding the S&P 500'},run(i=>rr(BM,i)))];
+  let was=true;list.push(Object.assign({n:INTRA?'The 200-bar rule':'The 200-day rule',h:INTRA?'In the market while the bar before closed above the average of the last 200 bars, in cash while below':'In the market while it closed above its 200-day average the day before, in cash at 2% a year while below'},
+    run(i=>{const inM=i===0||ma[i-1]==null||c[i-1]>=ma[i-1],cost=inM!==was?.0003:0;was=inM;return (inM?rr(BM,i):RATE/STEPS)-cost})));
   if(SY.length>1)list.push(Object.assign({n:`${SY.length} markets in equal parts`,h:'Every market on the watchlist, a share each, rebalanced every session'},run(i=>SY.reduce((t,x)=>t+rr(x.k,i),0)/SY.length)));
   const mine=trades.filter(t=>!(PANIC&&t.d0===0&&t.k===BM&&t.how==='CLOSE'));let luck=null;
   if(!PANIC&&mine.length){const you=(trades.reduce((t,x)=>t+x.res,0)-fees)/CAP*100,vals=[];
@@ -420,7 +432,7 @@ function buildEvents(){EVT=[];const at=m=>{const t=Date.parse(m+'-01T00:00:00Z')
 function marksOf(k){if(MARKS[k])return MARKS[k];const g=D[k];let hi=0,lo=0,up=1,dn=1;const ch=i=>g.c[i]/g.c[i-1]-1;
   for(let i=1;i<DAYS;i++){if(g.c[i]>g.c[hi])hi=i;if(g.c[i]<g.c[lo])lo=i;if(ch(i)>ch(up))up=i;if(ch(i)<ch(dn))dn=i}
   return MARKS[k]=[{i:hi,top:true,txt:`High ${when(hi)} · ${fmt(g.c[hi]/g.f,DP[k])}`},{i:lo,top:false,txt:`Low ${when(lo)} · ${fmt(g.c[lo]/g.f,DP[k])}`},
-    {i:up,top:true,txt:`Best day ${when(up)} ${sgn(ch(up)*100,1,'%')}`},{i:dn,top:false,txt:`Worst day ${when(dn)} ${sgn(ch(dn)*100,1,'%')}`}]}
+    {i:up,top:true,txt:`${INTRA?'Sharpest rise':'Best day'} ${when(up)} ${sgn(ch(up)*100,INTRA?2:1,'%')}`},{i:dn,top:false,txt:`${INTRA?'Sharpest fall':'Worst day'} ${when(dn)} ${sgn(ch(dn)*100,INTRA?2:1,'%')}`}]}
 function drawReveal(S,X,Y,startI,ve,pw,padT,pH){ctx.save();ctx.font='500 10px Inter, sans-serif';ctx.textBaseline='middle';
   EVT.forEach((e,n)=>{if(e.i<startI||e.i>ve)return;const x=Math.round(X(e.i))+.5,y=padT+8+(n%2)*13;if(e.i>0){ctx.strokeStyle='rgba(242,243,243,.3)';ctx.setLineDash([3,3]);ctx.beginPath();ctx.moveTo(x,padT);ctx.lineTo(x,padT+pH);ctx.stroke();ctx.setLineDash([])}
     const w=ctx.measureText(e.txt).width+10,lx=Math.min(x+3,pw-w-2);ctx.fillStyle='#000';ctx.fillRect(lx,y-7,w,14);ctx.fillStyle='#f2f3f3';ctx.textAlign='left';ctx.fillText(e.txt,lx+5,y+.5)});
@@ -429,20 +441,20 @@ function drawReveal(S,X,Y,startI,ve,pw,padT,pH){ctx.save();ctx.font='500 10px In
   ctx.restore()}
 function finish(){WO.length=0;alerts.length=0;const acted=fills.filter(x=>x.tag!=='OPEN').length;SY.forEach(s=>{if(P[s.k].u)closePos(s.k,'CLOSE',D[s.k].c[DAYS-1])});over=true;playing=false;dirty=true;
   const eq=equity(),bm=bmAt(DAYS-1),pts=(eq-bm)/CAP*100,ret=(eq/CAP-1)*100,from=DATES[0],to=DATES[DAYS-1],name=MK[primary].name,pkD=PANIC?new Date(rawP.t[crash.peak]):null;
-  const ep=episodeFor(PANIC?pkD:from,PANIC?new Date(rawP.t[crash.low]):to),period=PANIC?monthYear(pkD):monthYear(from)+' to '+monthYear(to),G=rivals(eq);
+  const ep=episodeFor(PANIC?pkD:from,PANIC?new Date(rawP.t[crash.low]):to),period=PANIC?monthYear(pkD):INTRA?ETL.format(from):monthYear(from)+' to '+monthYear(to),G=rivals(eq);
   let word='';
   if(PANIC){word=!acted?'Steady':pts>.05?'Well timed':pts<-.05?'Panic':'Even';$('endRes').textContent=word;
     $('endSum').innerHTML=`You finished ${Math.abs(pts)<.05?'level with holding on':mv(pts,1,' pts')+(pts>0?' ahead of holding on':' behind holding on')}${acted?'':': you never sold'}.`}
   else{word=G.luck?G.luck.word:'';$('endRes').innerHTML=mv(ret);
     $('endSum').innerHTML=`You close at ${usd(eq,0)}: ${mv(pts,1,' pts')} against holding the S&amp;P 500, which returned ${mv((bm/CAP-1)*100)}.`}
-  const games=saveGame({t:Date.now(),mode,market:primary,day:todayIso(),from:iso(PANIC?pkD:from),to:iso(to),len:MONTHS,pts:+pts.toFixed(1),ret:+ret.toFixed(1),v:word});
+  const games=saveGame({t:Date.now(),mode,market:primary,day:todayIso(),from:INTRA?etDay(from.getTime()):iso(PANIC?pkD:from),to:INTRA?etDay(to.getTime()):iso(to),len:MONTHS,pts:+pts.toFixed(1),ret:+ret.toFixed(1),v:word});
   const R={ep,period,pts,ret,word,games,name,G,eq,bm};
   // which years were these? one right answer among three from other times
-  const y0=(PANIC?pkD:from).getUTCFullYear(),lab=y=>PANIC?String(y):y+'–'+String(y+Math.round(MONTHS/12)).slice(2),first=new Date(rawP.t[0]).getUTCFullYear()+1,lastY=new Date(rawP.t[rawP.t.length-1]).getUTCFullYear()-Math.ceil(MONTHS/12);
+  const y0=INTRA?sessI:(PANIC?pkD:from).getUTCFullYear(),lab=y=>INTRA?ETS.format(SESS[y].t):PANIC?String(y):y+'–'+String(y+Math.round(MONTHS/12)).slice(2),first=new Date(rawP.t[0]).getUTCFullYear()+1,lastY=new Date(rawP.t[rawP.t.length-1]).getUTCFullYear()-Math.ceil(MONTHS/12);
   const pool=PANIC?crashes(rawP).map(x=>new Date(rawP.t[x.peak]).getUTCFullYear()):[],ys=[y0];let tries=0;
-  while(ys.length<4&&tries++<400){const y=pool.length&&tries<60?pool[Math.floor(Math.random()*pool.length)]:first+Math.floor(Math.random()*(lastY-first+1));if(ys.every(z=>Math.abs(z-y)>=(PANIC?2:5)))ys.push(y)}
-  ys.sort((x,y)=>x-y);$('guessQ').textContent=PANIC?'Before you read on: which crash was this? It began in…':MONTHS<12?'Before you read on: which year was this?':'Before you read on: which years were these?';
-  $('guessOpts').innerHTML=ys.map(y=>`<button type="button" data-guess="${y}">${MONTHS<12&&!PANIC?y:lab(y)}</button>`).join('');
+  while(ys.length<4&&tries++<400){const y=INTRA?Math.floor(Math.random()*SESS.length):pool.length&&tries<60?pool[Math.floor(Math.random()*pool.length)]:first+Math.floor(Math.random()*(lastY-first+1));if(ys.every(z=>Math.abs(z-y)>=(INTRA?1:PANIC?2:5)))ys.push(y)}
+  ys.sort((x,y)=>x-y);$('guessQ').textContent=INTRA?'Before you read on: which day was this?':PANIC?'Before you read on: which crash was this? It began in…':MONTHS<12?'Before you read on: which year was this?':'Before you read on: which years were these?';
+  $('guessOpts').innerHTML=ys.map(y=>`<button type="button" data-guess="${y}">${!INTRA&&MONTHS<12&&!PANIC?y:lab(y)}</button>`).join('');
   const done=pick=>{if(revealed)return;const right=pick===y0;root.querySelectorAll('[data-guess]').forEach(b=>{b.disabled=true;b.classList.add(+b.dataset.guess===y0?'right':+b.dataset.guess===pick?'wrong':'off')});reveal(R,pick==null?null:right)};
   root.querySelectorAll('[data-guess]').forEach(b=>b.onclick=()=>done(+b.dataset.guess));$('guessSkip').onclick=()=>done(null);
   $('guess').hidden=false;$('endMore').hidden=true;$('end').hidden=false;frame0();const er=$('endRes');if(er.focus)er.focus({preventScroll:true})}
@@ -451,36 +463,39 @@ function reveal(R,right){revealed=true;R.right=right;
   const L=R.G.luck,ep=R.ep;$('guessSkip').hidden=true;$('guessQ').textContent=right==null?'':right?'Right.':'Not quite.';
   $('endTxt').innerHTML=`${PANIC?'This was':'You traded'} <b>${R.period}</b>${ep?': '+esc(ep.title):''}.`+(L?` <b>${L.word}</b>: your trades beat ${L.below.toLocaleString('en-US')} of 1,000 random traders who traded as often, as long and as large.`:'');
   $('endMore').hidden=false;$('tag').textContent=R.period;vSpan=DAYS;follow=true;syncRange();buildEvents();dirty=true;review(R.eq,R.bm,R);$('revTab').hidden=false;frame0()}
+// the session in its real figures, once it is named
+function sessLine(){const g=D[BM],f=g.f,o=g.o[0]/f,c=g.c[DAYS-1]/f;let h=-Infinity,l=Infinity;for(let i=0;i<DAYS;i++){h=Math.max(h,g.h[i]);l=Math.min(l,g.l[i])}
+  return `<p>The S&amp;P 500 opened at ${fmt(o)} and closed at ${fmt(c)}, ${mv((c/o-1)*100)} on the session and ${mv((g.c[DAYS-1]/g.pc0-1)*100)} on the close before, between ${fmt(l/f)} and ${fmt(h/f)}.</p>`}
 function review(eq,bm,R){
   const LK=R.G.luck;
   const w=trades.filter(t=>t.res>0),l=trades.filter(t=>t.res<=0),av=a=>a.length?a.reduce((t,x)=>t+x.res,0)/a.length:0;
   let pk=-1,dd=0;eqHist.forEach(v=>{pk=Math.max(pk,v);dd=Math.min(dd,v/pk-1)});let bpk=-1,bdd=0;for(let i=0;i<DAYS;i++){const v=D[BM].c[i];bpk=Math.max(bpk,v);bdd=Math.min(bdd,v/bpk-1)}
   const inM=expHist.filter(x=>x>.05).length/Math.max(1,expHist.length)*100,noted=trades.filter(t=>t.note).length;
   const rows=[['Your return',mv((eq/CAP-1)*100)],[BMLAB,mv((bm/CAP-1)*100)],['Your deepest fall',mv(dd*100,1)],[(PANIC?'The market':'S&P 500')+"'s deepest fall",mv(bdd*100,1)],['Highest leverage',fmt(maxLev)+'×'],['Time with a position',fmt(inM,0)+'%'],['Closed trades',trades.length?`${w.length} of ${trades.length} at a gain`:'—'],['Average gain / loss',trades.length?`${w.length?mvU(av(w)):'—'} / ${l.length?mvU(av(l)):'—'}`:'—'],['Commissions',usd(fees)],['Interest and borrow',mvU(fin)]];
-  const L=[];trades.forEach(t=>{const g=D[t.k],e=Math.min(DAYS-1,t.d1+42),after=(g.c[e]/t.exit-1)*100*t.sd,r=ind(t.k).rsi[Math.max(0,t.d0-1)],nt=t.note?` Your note: “${esc(t.note)}”.`:'';
+  const L=[];trades.forEach(t=>{const g=D[t.k],e=Math.min(DAYS-1,t.d1+(INTRA?12:42)),after=(g.c[e]/t.exit-1)*100*t.sd,r=ind(t.k).rsi[Math.max(0,t.d0-1)],nt=t.note?` Your note: “${esc(t.note)}”.`:'';
     if(t.how==='CLOSE')return;
-    if(t.res<0&&after>6)L.push([after,`You closed your ${t.k} ${t.sd>0?'long':'short'} on ${when(t.d1)} at a loss of ${mvU(t.res)}, and it then moved ${mv(after,1)} your way in two months.${nt}`,t.how==='SL'?'A stop set too tight gets hit by ordinary noise: compare its distance with the ATR.':'Closing after the move against you often locks in the loss just before it turns.']);
-    if(t.res>0&&after<-6)L.push([-after,`You closed your ${t.k} ${t.sd>0?'long':'short'} on ${when(t.d1)} for ${mvU(t.res)}, before it moved ${mv(after,1)} against that side.${nt}`,'Good exit: this is where the result comes from.']);
-    if(t.sd>0&&r>70&&t.res<0&&!(PANIC&&t.d0===0&&t.k===BM))L.push([4,`You bought ${t.k} on ${when(t.d0)} with the RSI at ${fmt(r,0)} and lost ${mvU(t.res)}.${nt}`,'An RSI above 70 says the market is stretched: buying there carries extra risk.'])});
+    if(t.res<0&&after>6)L.push([after,`You closed your ${t.k} ${t.sd>0?'long':'short'} ${AT} ${when(t.d1)} at a loss of ${mvU(t.res)}, and it then moved ${mv(after,1)} your way ${INTRA?'within the hour':'in two months'}.${nt}`,t.how==='SL'?'A stop set too tight gets hit by ordinary noise: compare its distance with the ATR.':'Closing after the move against you often locks in the loss just before it turns.']);
+    if(t.res>0&&after<-6)L.push([-after,`You closed your ${t.k} ${t.sd>0?'long':'short'} ${AT} ${when(t.d1)} for ${mvU(t.res)}, before it moved ${mv(after,1)} against that side.${nt}`,'Good exit: this is where the result comes from.']);
+    if(t.sd>0&&r>70&&t.res<0&&!(PANIC&&t.d0===0&&t.k===BM))L.push([4,`You bought ${t.k} ${AT} ${when(t.d0)} with the RSI at ${fmt(r,0)} and lost ${mvU(t.res)}.${nt}`,'An RSI above 70 says the market is stretched: buying there carries extra risk.'])});
   L.sort((a,b)=>b[0]-a[0]);const out=L.slice(0,4).map(x=>[x[1],x[2]]);
   if(called)out.unshift(['You had a margin call.','Leverage turns a normal fall into a forced sale at the worst moment. Size positions so a 20% move cannot close you out.']);
   if(maxLev>1.5&&!called)out.push([`You ran up to ${fmt(maxLev)}× leverage.`,'It magnifies losses as much as gains: check what your deepest fall would have been at 1×.']);
   if(fees>CAP*.01)out.push([`You paid ${usd(fees)} in commissions.`,'Every order costs the spread and a fee. Trading often rarely beats holding.']);
   if(trades.length>2&&!noted)out.push(['You wrote no journal notes.','A line on why you took each trade is the fastest way to see your own patterns.']);
   if(!out.length)out.push(PANIC?[trades.length?'Nothing stood out in your trades.':'You held on through the whole fall.',trades.length?'Compare when you sold with where the low came: the Account tab draws both lines.':'Holding on is the benchmark every sale has to beat, and most sales in a crash do not.']
-    :[trades.length?'Nothing stood out in your trades.':'You never closed a trade.',trades.length?'Try a longer session, or work a stop and a target on each position.':'Holding cash earned 2% a year. The benchmark is buying the S&P 500 on day one.']);
+    :[trades.length?'Nothing stood out in your trades.':'You never closed a trade.',trades.length?(INTRA?'Try a slower clock, or work a stop and a target on each position.':'Try a longer session, or work a stop and a target on each position.'):'Holding cash earned 2% a year. The benchmark is buying the S&P 500 '+(INTRA?'at the opening bell':'on day one')+'.']);
   // the hidden period, named
   const ep=R.ep,links=(ep?ep.links:[]).map(x=>`<a href="${BASE}${x[1]}">${esc(x[0])}</a>`).join(' · ');
   let fall='';if(PANIC){const c=rawP,pkD=new Date(c.t[crash.peak]),back=crash.back>=0?new Date(c.t[crash.back]):null,yrs=back?(back-pkD)/(365.25*864e5):0;
     fall=`<p><b>From its record on ${longDay(pkD)} the ${esc(R.name)} fell ${Math.abs(Math.round(crash.fall*100))}% by ${monthYear(new Date(c.t[crash.low]))}${back?` and regained its record in ${monthYear(back)}, ${yrs<1.5?Math.max(1,Math.round(yrs*12))+' months':String(Math.round(yrs*10)/10).replace(/\.0$/,'')+' years'} later`:' and has not regained it yet'}.</b> Prices only.</p>`}
-  const link=location.origin+location.pathname+'?g='+R.games[0].from+'&m='+primary+(PANIC||MONTHS===24?'':'&len='+MONTHS);
+  const link=location.origin+location.pathname+'?g='+R.games[0].from+(INTRA?'':'&m='+primary+(PANIC||MONTHS===24?'':'&len='+MONTHS));
   const text=PANIC?`Panic Test by Andra Markets: ${R.word}. I finished ${sgn(R.pts,1,' pts')} against holding on through a hidden ${R.name} crash. Could you hold on?`
-    :`Trading Simulator by Andra Markets, ${mode==='daily'?'daily challenge '+longDay(new Date()):LENS[MONTHS].toLowerCase()}: ${sgn(R.ret,1,'%')} on a paper $100,000, ${sgn(R.pts,1,' pts')} against holding the S&P 500. Can you beat it?`;
+    :`Trading Simulator by Andra Markets, ${mode==='daily'?'daily challenge '+longDay(new Date()):(INTRA?'one hidden session':LENS[MONTHS].toLowerCase())}: ${sgn(R.ret,1,'%')} on a paper $100,000, ${sgn(R.pts,1,' pts')} against holding the S&P 500. Can you beat it?`;
   const rec=R.games.reduce((m,x)=>!m||x.pts>m.pts?x:m,null);
-  const hist=R.games.slice(0,8).map(x=>{const d=new Date(x.t);return `<tr><td class="mut">${d.getDate()} ${MONTHN[d.getMonth()].slice(0,3)}</td><td>${esc((MK[x.market]||MK[primary]).name)}</td><td>${x.from.slice(0,4)}${PANIC?'':'–'+x.to.slice(2,4)}</td><td class="rt">${PANIC?esc(x.v||''):mv(x.ret,1)}</td><td class="rt">${mv(x.pts,1,' pts')}</td></tr>`}).join('');
-  TP('rev').innerHTML=`<div class="rev"><div class="rev__top"><h3>${PANIC?'The crash':'The hidden period'}</h3><p class="rev__per">${PANIC?'This was ':'You traded '}${R.period}${ep?': '+esc(ep.title):''}.</p>${fall}${ep?`<p>${esc(ep.text)}</p>`:''}${links?`<p class="rev__links">${links}</p>`:''}</div>
+  const hist=R.games.slice(0,8).map(x=>{const d=new Date(x.t);return `<tr><td class="mut">${d.getDate()} ${MONTHN[d.getMonth()].slice(0,3)}</td><td>${esc((MK[x.market]||MK[primary]).name)}</td><td>${INTRA?x.from:x.from.slice(0,4)+(PANIC?'':'–'+x.to.slice(2,4))}</td><td class="rt">${PANIC?esc(x.v||''):mv(x.ret,1)}</td><td class="rt">${mv(x.pts,1,' pts')}</td></tr>`}).join('');
+  TP('rev').innerHTML=`<div class="rev"><div class="rev__top"><h3>${PANIC?'The crash':INTRA?'The hidden session':'The hidden period'}</h3><p class="rev__per">${PANIC?'This was ':'You traded '}${R.period}${ep?': '+esc(ep.title):''}.</p>${fall}${ep?`<p>${esc(ep.text)}</p>`:''}${INTRA?sessLine():''}${links?`<p class="rev__links">${links}</p>`:''}</div>
   <div>${LK?`<h3>Skill or luck</h3><p class="rev__word">${LK.word}</p><p class="rev__luck">Your trades made ${mv(LK.you,1)} of the account after costs. 1,000 random traders took the same trades again, with your sizes, your holding times and your sides, on random days and markets: they made between ${mv(LK.vals[0],1)} and ${mv(LK.vals[999],1)}, and you beat ${LK.below.toLocaleString('en-US')} of them. ${LK.word==='Skill'?'Beating nine in ten is more than chance usually gives.':'Chance alone does this well or better more than one time in ten.'}</p><canvas class="rev__hist" data-t="luckCv" role="img" aria-label="What 1,000 random traders made, and where you stand"></canvas>`:''}<h3>Your session against ${PANIC?'holding on':'holding the S&amp;P 500'}</h3><table><tbody>${rows.map(([a,v])=>`<tr><td class="mut">${a}</td><td class="rt">${v}</td></tr>`).join('')}</tbody></table></div>
-  <div><h3>Rivals on the same days</h3><table class="rev__riv"><thead><tr><th>Who</th><th class="rt">Return</th><th class="rt">Deepest fall</th></tr></thead><tbody>${R.G.list.map(x=>`<tr${x.you?' class="you"':''}><td${x.h?` title="${esc(x.h)}"`:''}>${esc(x.n)}</td><td class="rt">${mv(x.ret,1)}</td><td class="rt">${x.dd==null?'—':mv(x.dd,1)}</td></tr>`).join('')}</tbody></table>${R.right==null?'':`<p class="mut">${R.right?'You named the period before it was shown.':'You did not name the period.'} ${R.games.filter(x=>x.g).length} of ${R.games.filter(x=>x.g!=null).length} named so far.</p>`}
+  <div><h3>Rivals on the same ${INTRA?'session':'days'}</h3><table class="rev__riv"><thead><tr><th>Who</th><th class="rt">Return</th><th class="rt">Deepest fall</th></tr></thead><tbody>${R.G.list.map(x=>`<tr${x.you?' class="you"':''}><td${x.h?` title="${esc(x.h)}"`:''}>${esc(x.n)}</td><td class="rt">${mv(x.ret,1)}</td><td class="rt">${x.dd==null?'—':mv(x.dd,1)}</td></tr>`).join('')}</tbody></table>${R.right==null?'':`<p class="mut">${R.right?'You named the period before it was shown.':'You did not name the period.'} ${R.games.filter(x=>x.g).length} of ${R.games.filter(x=>x.g!=null).length} named so far.</p>`}
   <h3>What to take from it</h3><ol>${out.slice(0,5).map(([a,t])=>`<li><span>${a}<small>${t}</small></span></li>`).join('')}</ol>
   <h3>Share</h3><p class="rev__share">${esc(text)}</p><p class="rev__btns"><a target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(link)}">LinkedIn</a><a target="_blank" rel="noopener" href="https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(link)}">X</a><a target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(text+' '+link)}">WhatsApp</a><button type="button" data-copy="${esc(link)}">Copy link</button><span class="mut" data-t="copied" role="status"></span></p>
   <h3>Your sessions</h3><table><thead><tr><th>Date</th><th>Market</th><th>${PANIC?'Crash':'Period'}</th><th class="rt">${PANIC?'Result':'Return'}</th><th class="rt">Against ${PANIC?'holding on':'the S&amp;P 500'}</th></tr></thead><tbody>${hist}</tbody></table>
@@ -553,6 +568,9 @@ addEventListener('resize',frame0);
 // ---------- opening a session ----------
 const NOTE={6:'About a minute at 2 sessions a second; six minutes at a session every 3 seconds.',24:'About four minutes at 2 sessions a second; faster with 6 or 25, slower to watch each session.',60:'About ten minutes at 2 sessions a second: several cycles.',120:'A full decade: use 6 or 25 sessions a second between decisions.'};
 function intro(){
+  if(INTRA){root.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===(mode==='daily'?'daily':'random')));
+    $('lenNote').textContent=(mode==='daily'?'The same session for everyone today. ':mode==='shared'?'A session someone shared with you. ':'')+'78 five-minute bars: about two and a half minutes at a bar every 2 seconds, four at a bar every 3.';
+    $('tag').textContent=mode==='daily'?'Daily challenge, '+longDay(new Date()):mode==='shared'?'Shared session':'Random session';return}
   if(PANIC){root.querySelectorAll('[data-market]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.market===primary));$('pName').textContent='the '+MK[primary].name;
     $('tag').textContent='A hidden crash · '+MK[primary].name;$('lenNote').textContent='Three years from the record high, about six minutes at 2 sessions a second.';return}
   const m=mode==='daily'?24:lenSel;$('lenTitle').textContent=LENS[m];
@@ -570,28 +588,35 @@ async function begin(){
     const R=rawP=await loadRaw(primary);let start=-1;
     if(PANIC){const list=crashes(R),g=params.get('g'),sh=g?indexOfDate(R,g):-1,last=loadGames()[0],avoid=last&&last.market===primary?indexOfDate(R,last.from):-1,pool=list.filter(c=>c.peak!==avoid);
       crash=list.find(c=>c.peak===sh)||pool[Math.floor(Math.random()*pool.length)]||list[0];start=crash.peak+1;MONTHS=36;DAYS=Math.min(756,R.t.length-start)}
+    else if(INTRA){SESS=sessions(R);if(!SESS.length)throw new Error('no sessions');let si=-1;
+      if(mode==='shared'){si=SESS.findIndex(x=>x.day===params.get('g'));if(si<0)mode='random'}
+      // today's challenge is drawn from sessions at least five days old: the draw then depends on the date alone, not on when the archive last grew
+      if(mode==='daily'){const cut=iso(new Date(Date.now()-5*864e5)),old=SESS.filter(x=>x.day<=cut).length||SESS.length;si=Math.floor(rng(hash('andra-intra-'+todayIso()))()*old)}
+      else if(mode==='random')si=Math.floor(Math.random()*SESS.length);
+      sessI=si;start=SESS[si].i;DAYS=SESS[si].n;MONTHS=0}
     else{MONTHS=mode==='daily'?24:lenSel;DAYS=MONTHS*21;const lo=Math.max(1,indexOfDate(R,REAL_FROM)),hiS=R.t.length-DAYS;
       if(mode==='shared'){start=indexOfDate(R,params.get('g'));if(start<1||start>hiS)mode='random'}
       if(mode==='daily')start=lo+Math.floor(rng(hash('andra-term-'+todayIso()))()*(hiS-lo+1));
       else if(mode==='random')start=lo+Math.floor(Math.random()*(hiS-lo+1))}
     W0=Math.min(260,start);TOT=W0+DAYS;
     const t0=R.t[start],t1=R.t[start+DAYS-1],T=d=>Date.parse(d+'T00:00:00Z');
-    const keys=CFG.markets.filter(m=>m.key===primary||(T(m.first)<=t0&&T(m.last)>=t1)).map(m=>m.key);
+    const keys=CFG.markets.filter(m=>m.key===primary||INTRA||(T(m.first)<=t0&&T(m.last)>=t1)).map(m=>m.key);
     const raws=await Promise.all(keys.map(k=>loadRaw(k).catch(()=>null)));
     DATES=[];for(let i=start;i<start+DAYS;i++)DATES.push(new Date(R.t[i]));
-    SY=[];keys.forEach((k,j)=>{if(raws[j])SY.push(align(k,raws[j],R,start))});
+    SY=[];keys.forEach((k,j)=>{if(raws[j]&&(!INTRA||k===primary||cover(raws[j],R,start)>=.6))SY.push(align(k,raws[j],R,start))});
     BM=MK[primary].sym;const want=MK[params.get('m')];sel=!PANIC&&want&&D[want.sym]?want.sym:BM;
     SY.forEach(x=>{P[x.k]={u:0,avg:0,sl:null,tp:null,trail:null,d0:0,note:''};DRAW[x.k]=[]});
     minis=SY.map(x=>x.k).filter(k=>k!==sel).slice(0,3);
     $('cmpSel').innerHTML='<option value="">Compare</option>'+SY.map(x=>`<option value="${x.k}">vs ${x.k}</option>`).join('');
     $('stBmLab').textContent=PANIC?'vs holding on':'vs S&P 500 held';
     if(PANIC){const o=D[BM].o[0];P[BM].u=CAP/o;P[BM].avg=o;cash=0;fills.unshift({id:'AM-0000',d:0,t:'09:30',k:BM,sd:1,q:CAP/o,price:o,tag:'OPEN',res:null,fee:0})}
-    intro();$('lenNote').textContent='';ready=true;sizeQty();$('start').hidden=true;playing=true;lastT=performance.now();beep(660,.12,2);syncRange();frame0();requestAnimationFrame(frame)
+    intro();$('lenNote').textContent='';ready=true;sizeQty();if(INTRA)vSpan=DAYS;$('start').hidden=true;playing=true;lastT=performance.now();beep(660,.12,2);syncRange();frame0();requestAnimationFrame(frame)
   }catch(e){opening=false;$('lenNote').textContent="The market's history did not load. Try again later."}
 }
 $('go').onclick=begin;
 $('again').onclick=()=>{location.href=location.pathname+(PANIC?'?m='+primary:'')};
 $('toRev').onclick=()=>{$('end').hidden=true;tab('rev');frame0()};
+if(INTRA)setSpeed(.5); // a bar every two seconds to start: a session then lasts two and a half minutes
 menu();intro();
 // a mouse click leaves no focus on a button, so the keys keep their meaning
 root.addEventListener('pointerup',e=>{const b=e.target.closest('button');if(b&&e.pointerType==='mouse')setTimeout(()=>b.blur(),0)});

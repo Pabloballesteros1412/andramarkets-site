@@ -1162,8 +1162,8 @@ PROFILE_REDIRECT_JS = ("var t=new URLSearchParams(location.search).get('t');"
 
 
 # How many tools and simulators there are, in words (kept in step with LAB_N and SIM_N below, which the build checks).
-NUM_WORD = {5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten", 16: "Sixteen", 17: "Seventeen", 18: "Eighteen", 19: "Nineteen", 20: "Twenty"}
-LAB_N, SIM_N = 11, 9
+NUM_WORD = {5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten", 16: "Sixteen", 17: "Seventeen", 18: "Eighteen", 19: "Nineteen", 20: "Twenty", 21: "Twenty-one"}
+LAB_N, SIM_N = 11, 10
 TOOLS_N = NUM_WORD[LAB_N + SIM_N]
 HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N} tools that run in your browser.",
              "research": "What happened and why, after every close.", "careers": "For students breaking into markets.",
@@ -1425,7 +1425,7 @@ NAV_GROUPS = (
         ("Bonds", "lab/bonds/", "Price, duration and convexity; yield to maturity."),
         ("Risk &amp; portfolio", "lab/risk-and-portfolio/", "Correlation, the efficient frontier, position size and VaR."),
         ("Valuation &amp; growth", "lab/valuation-and-growth/", "Discounted cash flow, compound growth, real return."),
-        ("Market replays", "simulators/market-replays/", "The Trading Simulator and the Panic Test, on real history."),
+        ("Market replays", "simulators/market-replays/", "The Trading Simulator, Trade the History and the Panic Test, on real markets."),
         ("Strategy games", "simulators/strategy-games/", "Guess the Fed and the Portfolio Builder."))),
     # A fifth group (owner, 27 Nov 2026). One section so far: where the day's trading is registered, and the hundred largest coins.
     ("crypto", "Crypto", "Where the coins trade, and what they are worth.", (
@@ -1781,8 +1781,8 @@ TOOL_THEMES = (
      "A business valued from its cash flows, a sum compounding at a steady return, and what a return is worth after "
      "inflation and tax.", ("dcf", "compound-growth", "real-return")),
     ("replays", "simulators/market-replays/", "Market replays",
-     "Real market history, played day by day: two hidden years to trade, and one of the great crashes to sit through.",
-     ("trading-simulator", "panic-test", "name-the-crash")),
+     "Real markets, replayed: a hidden session to day-trade, hidden years of history to trade through, and one of the great crashes to sit through.",
+     ("trading-simulator", "trade-the-history", "panic-test", "name-the-crash")),
     ("games", "simulators/strategy-games/", "Strategy games",
      "Run a paper long-short fund of your own, call the Fed's next move from the figures it had, and take a "
      "portfolio of stocks, bonds and cash through ten hidden years.", ("your-fund", "guess-the-fed", "portfolio-builder", "recession-call", "higher-or-lower", "lump-sum-or-drip")),
@@ -2637,14 +2637,18 @@ def lab_index():
 
 SIM_CACHE = ROOT / ".cache" / "sim"
 SIM_DAYS = 504  # two years of trading days
-SIM_DESC = ("A paper trading terminal on hidden years of real market history: $100,000, eight markets, long or "
-            "short. See if you can beat simply holding the S&amp;P 500.")
+SIM_DESC = ("A paper trading terminal on real market data: one hidden session to day-trade, bar by bar, or hidden "
+            "years of history to trade through. $100,000, long or short, against simply holding the S&amp;P 500.")
 # (key, name, what the returns include)
 SIM_MARKETS = [("sp500", "S&amp;P 500", "with dividends"), ("nasdaq", "Nasdaq Composite", "price only"),
                ("stoxx50", "Euro Stoxx 50", "price only"), ("nikkei", "Nikkei 225", "price only")]
 SIMULATORS = [
-    ("trading-simulator", "Trading Simulator", SIM_DESC + " Limit, stop and trailing orders, margin, drawing tools and "
-     "indicators. A daily challenge, the same for everyone, or any stretch from six months to ten years."),
+    ("trading-simulator", "Trading Simulator", "Day-trade one real session of the US market, hidden, in five-minute bars from "
+     "the opening bell to the close: $100,000 of paper money, indices, gold, oil, the euro and bitcoin, long or short with "
+     "margin, limit, stop and trailing orders. A daily challenge, the same session for everyone, or any session on record."),
+    ("trade-the-history", "Trade the History", "The same terminal on hidden years of real market history, a day at a time: "
+     "$100,000, up to eight markets, long or short. A daily challenge of two years, or any stretch from six months to ten "
+     "years; at the close the years are named and your trades set against rules and chance."),
     ("panic-test", "Panic Test", "The same terminal, fully invested at the last high before one of the great crashes, "
      "without knowing which. Sell when you can't take any more, buy back when you are ready, and see what panic costs."),
     ("guess-the-fed", "Guess the Fed", "Ten hidden months from the Fed's history since 1983. With the figures it had, "
@@ -2775,11 +2779,47 @@ def term_market(key):
     return {"file": file, "first": days[0], "last": days[-1]}
 
 
+# The Trading Simulator's markets: one real US session in five-minute bars (owner, 2 Dec 2026: trading is
+# done within a day; the years of daily bars moved to Trade the History). Same fields as TERM_MARKETS.
+INTRA_MARKETS = [("sp500", "SPX", "S&amp;P 500", "Indices", 1000, 2), ("nasdaq", "NDX", "Nasdaq Composite", "Indices", 2500, 2),
+                 ("dow", "DJI", "Dow Jones Industrial Average", "Indices", 5000, 2), ("russell", "RUT", "Russell 2000", "Indices", 800, 2),
+                 ("gold", "XAU", "Gold", "Commodities", 1500, 2), ("oil", "WTI", "Crude oil", "Commodities", 60, 2),
+                 ("eurusd", "EURUSD", "Euro / US dollar", "Currencies", 1.1, 4), ("bitcoin", "BTC", "Bitcoin", "Crypto", 30000, 2)]
+INTRA_MIN_BARS = 70   # a whole session has 78 five-minute bars; early closes are left out
+INTRA_MIN_SESSIONS = 5
+
+
+def intra_market(key):
+    """A market's five-minute bars packed as term_market packs days, with each bar's start as the
+    minutes since the bar before ("dt"). The S&P 500's count of whole sessions comes with it."""
+    rec = sim_load(f"intra-{key}")
+    rows = (rec or {}).get("rows") or []
+    if len(rows) < 500:
+        return None
+    low = min(r[4] for r in rows)
+    scale = 10 ** max(0, 4 - math.floor(math.log10(low)))  # five figures: a five-minute move is small
+    vols = sorted(r[5] for r in rows if r[5] > 0)
+    vscale = 10 ** max(0, math.floor(math.log10(vols[len(vols) // 2])) - 3) if vols else 1
+    c = [round(r[4] * scale) for r in rows]
+    part = lambda j: ",".join(str(round(r[j] * scale) - ci) for r, ci in zip(rows, c))
+    file = sim_write(f"intra-{key}", {"first": rows[0][0], "dt": ",".join(str((b[0] - a[0]) // 60) for a, b in zip(rows, rows[1:])),
+                                      "scale": scale, "vscale": vscale, "c": ",".join(map(str, c)), "o": part(1), "h": part(2),
+                                      "l": part(3), "v": ",".join(str(round(r[5] / vscale)) for r in rows)})
+    ny = ZoneInfo("America/New_York")
+    per_day = {}
+    for r in rows:
+        d = dt.datetime.fromtimestamp(r[0], ny).date()
+        per_day[d] = per_day.get(d, 0) + 1
+    whole = sorted(d for d, n in per_day.items() if n >= INTRA_MIN_BARS)
+    return {"file": file, "first": min(per_day), "last": max(per_day), "sessions": len(whole)}
+
+
 def sim_data():
     markets = {k: sim_market(k) for k, _, _ in SIM_MARKETS}
     term = {k: term_market(k) for k, *_ in TERM_MARKETS}
+    intra = {k: intra_market(k) for k, *_ in INTRA_MARKETS}
     return {"markets": {k: v for k, v in markets.items() if v}, "portfolio": sim_portfolio(), "fed": sim_fed(),
-            "term": {k: v for k, v in term.items() if v}}
+            "term": {k: v for k, v in term.items() if v}, "intra": {k: v for k, v in intra.items() if v}}
 
 
 def sim_walk(seed=11, n=SIM_DAYS):
@@ -2836,7 +2876,7 @@ def sim_home():
           <h2 class="section-title" id="sim-title">Simulators</h2>
           <p class="lede">{SIM_DESC}</p>
           <div class="sim-home__btns"><a class="btn" href="simulators/trading-simulator/">Play today's challenge {icon("arrow-right")}</a><a class="btn btn--ghost" href="simulators/">All simulators</a></div>
-          <p class="sim-home__meta">Also: the Panic Test, Guess the Fed and the Portfolio Builder. Real market history, played in your browser. The chart here is an illustration.</p>
+          <p class="sim-home__meta">Also: Trade the History, the Panic Test, Guess the Fed and the Portfolio Builder. Real markets, played in your browser. The chart here is an illustration.</p>
         </div>
         <a class="sim-home__art reveal" href="simulators/trading-simulator/" style="--i:1" aria-label="Open the Trading Simulator">
           <div class="sim-stage">{sim_horse("")}{chart}</div>
@@ -2848,7 +2888,8 @@ def sim_home():
 """
 
 
-SIM_SOURCES = {"trading-simulator": "Daily prices and volume of eight markets: four indices, gold, oil, the euro and bitcoin",
+SIM_SOURCES = {"trading-simulator": "Five-minute bars of the US session in eight markets: four indices, gold, oil, the euro and bitcoin",
+               "trade-the-history": "Daily prices and volume of eight markets: four indices, gold, oil, the euro and bitcoin",
                "panic-test": "Every fall of 25% or more on record in the S&amp;P 500, Nasdaq, Euro Stoxx 50 and Nikkei",
                "guess-the-fed": "FRED: CPI, unemployment, the Fed's target and the 2-year yield",
                "name-the-crash": "S&amp;P 500 daily closes since 1928, the falls of Market history",
@@ -2918,26 +2959,63 @@ TERM_TOOLS = (("cursor", "Cursor: drag to move the chart, wheel to zoom, drag an
 
 
 def terminal_page(kind, sim):
-    """The Trading Simulator and the Panic Test: one paper trading terminal (assets/terminal.js,
+    """The Trading Simulator (kind "intra": one session in five-minute bars), Trade the History ("trading":
+    years of daily bars) and the Panic Test ("panic"): one paper trading terminal (assets/terminal.js,
     assets/terminal.css; DESIGN.md, The terminal)."""
-    slug, name, desc = next(x for x in SIMULATORS if x[0] == ("trading-simulator" if kind == "trading" else "panic-test"))
-    term = sim.get("term") or {}
+    intra = kind == "intra"
+    slug, name, desc = next(x for x in SIMULATORS if x[0] == {"intra": "trading-simulator", "trading": "trade-the-history", "panic": "panic-test"}[kind])
+    term = sim.get("intra" if intra else "term") or {}
     from sim_content import MARKET_EPISODES
     markets = [{"key": k, "sym": sym, "name": html.unescape(n), "group": g, "base": base, "dp": dp, "file": term[k]["file"],
-                "first": term[k]["first"].isoformat(), "last": term[k]["last"].isoformat()}
-               for k, sym, n, g, base, dp in TERM_MARKETS if k in term]
-    ok = "sp500" in term
-    episodes = {k: [{"from": a, "to": b, "title": t, "text": x, "links": [[l, u] for l, u in links]}
-                    for a, b, t, x, links in MARKET_EPISODES[k]] for k in TERM_PANIC if k in term}
-    src = "; ".join(f"{m['name']} from {m['first'][:4]}" for m in markets)
-    config = json.dumps({"game": kind, "markets": markets, "episodes": episodes, "panic": [k for k in TERM_PANIC if k in term],
-                         "src": f"Yahoo Finance daily open, high, low, close and volume: {src}"},
+                "set": ("intra-" if intra else "ohlc-") + k, "first": term[k]["first"].isoformat(), "last": term[k]["last"].isoformat()}
+               for k, sym, n, g, base, dp in (INTRA_MARKETS if intra else TERM_MARKETS) if k in term]
+    ok = "sp500" in term and (not intra or term["sp500"]["sessions"] >= INTRA_MIN_SESSIONS)
+    episodes = {} if intra else {k: [{"from": a, "to": b, "title": t, "text": x, "links": [[l, u] for l, u in links]}
+                                     for a, b, t, x, links in MARKET_EPISODES[k]] for k in TERM_PANIC if k in term}
+    if intra and ok:
+        src_line = (f"Yahoo Finance five-minute bars of the US session, {term['sp500']['sessions']} whole sessions from "
+                    f"{day_med(term['sp500']['first'])} to {day_med(term['sp500']['last'])}; a few more with every update")
+        src = src_line
+    else:
+        src = "; ".join(f"{m['name']} from {m['first'][:4]}" for m in markets)
+        src_line = f"Yahoo Finance daily open, high, low, close and volume: {src}"
+    config = json.dumps({"game": kind, "markets": markets, "episodes": episodes, "panic": [] if intra else [k for k in TERM_PANIC if k in term],
+                         "src": src_line},
                         separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
+    unit = "bar" if intra else "session"
     theme, theme_name = TOOL_THEME_OF[slug]
     tools = "".join("<hr>" if t is None else
                     f'<button type="button" data-tool="{t[0]}" aria-pressed="{"true" if t[0] == "cursor" else "false"}" title="{t[1]}" aria-label="{t[1].split(":")[0]}">'
                     f'<svg viewBox="0 0 16 16" aria-hidden="true">{t[2]}</svg></button>' for t in TERM_TOOLS)
-    if kind == "trading":
+    if intra:
+        intro = """<p class="eb">Paper trading terminal</p>
+              <h2>$100,000. One real session. Five minutes a bar.</h2>
+              <p>A hidden day of the US market, from the opening bell to the close. Indices, gold, oil, the euro and bitcoin, long or short with up to 2× margin. Everything is closed at the bell: can you end the day ahead of simply holding the S&amp;P 500?</p>
+              <div class="seg" role="group" aria-label="Game" data-t="modes"><button type="button" data-mode="daily" aria-pressed="true">Today's challenge</button><button type="button" data-mode="random" aria-pressed="false">Random session</button></div>"""
+        how = [("You get $100,000 of paper money at the opening bell of one real session of the US market, 9:30 to 16:00 New York "
+                "time, without being told which day it is. The chart moves in five-minute bars, 78 to the session. Every market "
+                "with bars that day is on the watchlist: the S&amp;P 500, the Nasdaq, the Dow, the Russell 2000, gold, crude oil, "
+                "the euro and bitcoin. Prices are rebased, each market to the same level every game, so the day does not give "
+                "itself away. Today's challenge is the same session for everyone."),
+               ("Buy or sell any market, long or short, up to twice your equity. Orders: market, limit, stop, stop-limit and "
+                "trailing stop, with a stop loss and a take profit, and OCO. Lines for your orders, stops, targets and alerts "
+                "sit on the chart and can be dragged. If your equity falls under 25% of your positions, a margin call closes "
+                "everything. At the closing bell every position is closed at the last price."),
+               ("Each bar runs from its open through its low and high to its close, in the order that fits the bar; orders fill "
+                "when that path reaches them. The depth of market and the time and sales are made up around the price and say "
+                "so. The sessions are the ones Yahoo Finance still serves in five-minute bars, the last sixty days when the "
+                "simulator began, and every update of the site adds the new ones: older days have no free record at this detail. "
+                "Days when the market closed early are left out."),
+               ("Costs: a spread of 2 basis points, 0.02% commission with a $1 minimum, 0.03% slippage on stops. At the close "
+                "you are asked which day it was; then a review sets your session against holding the S&amp;P 500 from the open, "
+                "a 200-bar rule, every market in equal parts and 1,000 random traders who take your trades again at random "
+                "times: beat 900 of them and it was skill."),
+               ("Keys: space pauses, the right arrow steps one bar, B and S pick the side, Enter sends the order, F flattens, "
+                "X gives the chart the screen, C opens the command line, 1 to 6 set the speed, from a bar every 20 seconds to 25 "
+                "a second. With Auto-pause on, the clock stops whenever a working order, a stop or a target fills or an alert "
+                "goes off. To trade years of history a day at a time, see Trade the History. For information and education "
+                "only. Not investment advice.")]
+    elif kind == "trading":
         intro = """<p class="eb">Paper trading terminal</p>
               <h2>$100,000. Up to eight markets. <span data-t="lenTitle">Two hidden years</span>.</h2>
               <p>Go long or short with up to 2× margin, work limit, stop and trailing orders, and try to beat simply holding the S&amp;P 500. Nobody tells you which years these are until the close.</p>
@@ -2981,22 +3059,27 @@ def terminal_page(kind, sim):
                 "2% a year on cash and margin. Before 1962 the S&amp;P 500 has closes only, so the chart of the older crashes "
                 "has candles without wicks."),
                "Keys: space pauses, the right arrow steps one session, F sells everything, 1 to 6 set the speed. Auto-pause stops the clock when an order fills. For information and education only. Not investment advice."]
+    tf_btns = "".join(f'<button type="button" data-tf="{n}" aria-pressed="false">{t}</button>'
+                      for n, t in (((1, "5m"), (3, "15m"), (12, "1h")) if intra else ((1, "D"), (5, "W"), (21, "M"))))
+    range_btns = "".join(f'<button type="button" data-range="{n}"{" aria-pressed=" + chr(34) + "true" + chr(34) if on else ""}>{t}</button>'
+                         for n, t, on in (((12, "1H", False), (24, "2H", False), (39, "Half", False), (0, "Day", True)) if intra
+                                          else ((42, "2M", False), (126, "6M", True), (252, "1Y", False), (0, "All", False))))
     inner = f"""<div class="term" id="term" data-game="{kind}">
   <header class="top">
     <div class="tbrand"><h1>{name}</h1><em data-t="tag"></em></div>
     <div class="ttape"><div class="ttape__in" data-t="tape"></div></div>
     <div class="clock" data-t="clock"><i class="tdot"></i><span data-t="clk">Pre-market</span></div>
     <div class="ctl">
-      <div class="seg" role="group" aria-label="Speed"><button type="button" data-sp="0.05" aria-pressed="false" title="A session every 20 seconds">20s</button><button type="button" data-sp="0.3333" aria-pressed="false" title="A session every 3 seconds">3s</button><button type="button" data-sp="0.5" aria-pressed="false" title="A session every 2 seconds">2s</button><button type="button" data-sp="2" aria-pressed="true" title="2 sessions a second">2/s</button><button type="button" data-sp="6" aria-pressed="false" title="6 sessions a second">6/s</button><button type="button" data-sp="25" aria-pressed="false" title="25 sessions a second">25/s</button></div>
-      <button type="button" class="kbtn" data-t="step" title="Advance one session (right arrow)">Step</button>
+      <div class="seg" role="group" aria-label="Speed"><button type="button" data-sp="0.05" aria-pressed="false" title="A {unit} every 20 seconds">20s</button><button type="button" data-sp="0.3333" aria-pressed="false" title="A {unit} every 3 seconds">3s</button><button type="button" data-sp="0.5" aria-pressed="false" title="A {unit} every 2 seconds">2s</button><button type="button" data-sp="2" aria-pressed="true" title="2 {unit}s a second">2/s</button><button type="button" data-sp="6" aria-pressed="false" title="6 {unit}s a second">6/s</button><button type="button" data-sp="25" aria-pressed="false" title="25 {unit}s a second">25/s</button></div>
+      <button type="button" class="kbtn" data-t="step" title="Advance one {unit} (right arrow)">Step</button>
       <button type="button" class="kbtn" data-t="pause" title="Pause or resume (Space)">Pause</button>
       <button type="button" class="kbtn" data-t="ap" aria-pressed="false" title="Pause when a working order, a stop or a target fills, or an alert goes off">Auto-pause</button>
       <button type="button" class="kbtn" data-t="snd" aria-pressed="true" title="Sound on fills and alerts">Sound</button>
     </div>
   </header>
-  <div class="cmd"><label for="term-cmd">AM&gt;</label><input id="term-cmd" data-t="cmd" autocomplete="off" spellcheck="false" placeholder="buy 20 · sell 10 lmt 1012.50 · short 5 ndx · stop 990 · trail 15 · alert 1050 · close · flat · xau    then Enter"><span data-t="cmdMsg">Press C to type a command</span></div>
+  <div class="cmd"><label for="term-cmd">AM&gt;</label><input id="term-cmd" data-t="cmd" autocomplete="off" spellcheck="false" placeholder="buy 20 · sell 10 lmt 1012.50 · short 5 ndx · stop 990 · trail 2 · alert 1005 · close · flat · xau    then Enter"><span data-t="cmdMsg">Press C to type a command</span></div>
   <aside class="left">
-    <section class="pn"><div class="phd">Watchlist <span>one hidden period</span></div><table class="wl"><tbody data-t="wl"></tbody></table></section>
+    <section class="pn"><div class="phd">Watchlist <span>one hidden {"session" if intra else "period"}</span></div><table class="wl"><tbody data-t="wl"></tbody></table></section>
     <section class="pn"><div class="phd">Quote <span data-t="qSym"></span></div><dl class="kv" data-t="quote"></dl><div class="rng" title="Where the price sits in the session's range"><i data-t="rng"></i></div></section>
     <section class="pn"><div class="phd">Account <span>paper · 2× margin</span></div><div class="big" data-t="eq"></div><dl class="kv" data-t="acct"></dl><div class="lev" data-t="levBar" title="Leverage used, of 2×"><i data-t="lev"></i></div></section>
   </aside>
@@ -3005,9 +3088,9 @@ def terminal_page(kind, sim):
       <span class="sy" data-t="chSym"></span>
       <div class="tb" role="group" aria-label="Chart type"><button type="button" data-type="candle" aria-pressed="true">Candles</button><button type="button" data-type="line" aria-pressed="false">Line</button></div>
       <span class="sep"></span>
-      <div class="tb" role="group" aria-label="Candle length" data-t="tfSeg"><button type="button" data-tf="0" aria-pressed="true" title="Candle length follows the zoom">Auto</button><button type="button" data-tf="1" aria-pressed="false">D</button><button type="button" data-tf="5" aria-pressed="false">W</button><button type="button" data-tf="21" aria-pressed="false">M</button></div>
+      <div class="tb" role="group" aria-label="Candle length" data-t="tfSeg"><button type="button" data-tf="0" aria-pressed="true" title="Candle length follows the zoom">Auto</button>{tf_btns}</div>
       <span class="sep"></span>
-      <div class="tb" role="group" aria-label="Range"><button type="button" data-range="42">2M</button><button type="button" data-range="126" aria-pressed="true">6M</button><button type="button" data-range="252">1Y</button><button type="button" data-range="0">All</button><button type="button" data-t="live" aria-pressed="true" title="Follow the latest session (double-click the chart)">Live</button></div>
+      <div class="tb" role="group" aria-label="Range">{range_btns}<button type="button" data-t="live" aria-pressed="true" title="Follow the latest {unit} (double-click the chart)">Live</button></div>
       <span class="sep"></span>
       <div class="ind"><div class="tb"><button type="button" data-t="indBtn" aria-expanded="false">Indicators <span data-t="indN"></span></button></div>
         <div class="ind__pop" data-t="indPop" hidden><p class="ind__h">On the price</p><div data-t="indOvl"></div><p class="ind__h">Below the chart</p><div data-t="indOsc"></div>
@@ -3104,7 +3187,7 @@ def terminal_page(kind, sim):
 <div class="wrap term-below">
   <p class="dd__crumbs"><a href="{theme}">{theme_name}</a> <span aria-hidden="true">/</span> {name}</p>
   {sim_more("How it works", how)}
-  <p class="term-src">{html.escape(src and "Yahoo Finance daily open, high, low, close and volume. " + src + ".")} Calculated in your browser; your sessions stay on your device.</p>
+  <p class="term-src">{html.escape(src_line)}. Calculated in your browser; your sessions stay on your device.</p>
   <noscript><p class="dd__pending">This simulator runs in your browser and needs JavaScript.</p></noscript>
 </div>
 <script type="application/json" id="term-config">{config}</script>"""
@@ -7152,6 +7235,7 @@ SEARCH_PAGES = [
     ("Market replays", "simulators/market-replays/", "Tools"),
     ("Strategy games", "simulators/strategy-games/", "Tools"),
     ("Trading Simulator", "simulators/trading-simulator/", "Simulators"),
+    ("Trade the History", "simulators/trade-the-history/", "Simulators"),
     ("Panic Test", "simulators/panic-test/", "Simulators"),
     ("Guess the Fed", "simulators/guess-the-fed/", "Simulators"),
     ("Portfolio Builder", "simulators/portfolio-builder/", "Simulators"),
@@ -7349,7 +7433,8 @@ def main():
     sim = sim_data()
     (OUT / "simulators").mkdir(exist_ok=True)
     (OUT / "simulators" / "index.html").write_text(sim_index(sim))
-    for slug, make in (("trading-simulator", lambda: terminal_page("trading", sim)),
+    for slug, make in (("trading-simulator", lambda: terminal_page("intra", sim)),
+                       ("trade-the-history", lambda: terminal_page("trading", sim)),
                        ("panic-test", lambda: terminal_page("panic", sim)),
                        ("guess-the-fed", lambda: sim_fed_page(sim)),
                        ("portfolio-builder", lambda: sim_portfolio_page(sim)),

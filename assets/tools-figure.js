@@ -86,7 +86,9 @@
       return family(function (p, x) { return Math.pow(1 + p * 0.115, x * 30); }, 7 / 11.5); }],
     "real-return": ["7% a year for thirty years, before and after inflation · 48 rates, 0% to 9%", function () {
       return family(function (p, x) { return Math.pow(1.07 / (1 + p * 0.09), x * 30); }, 0, 2.5 / 9); }],
-    "trading-simulator": ["Illustrative · 48 ways two years might go, and the one you get", function () {
+    "trading-simulator": ["Illustrative · 48 ways a session might go, and the one you get", function () {
+      return paths(11, 120, 0.012, 0.0004, null, [0.95]); }],
+    "trade-the-history": ["Illustrative · 48 ways two years might go, and the one you get", function () {
       return paths(3, 120, 0.03, 0.002, null, [0.95]); }],
     "panic-test": ["Illustrative · 48 crashes and what came after", function () {
       return paths(5, 120, 0.014, 0, function (t, j) { var d = 0.25 + (j * 37 % 20) / 60; return t < 0.4 ? -0.056 * d : t < 0.5 ? -0.004 : 0.018 * d; }, [0.95]); }],
