@@ -15,6 +15,8 @@ html.signed:not(.acct-ready) .acct{visibility:hidden}
 .acct .go[disabled]{opacity:.5;cursor:default}
 .acct-copy{margin:22px auto 0;max-width:30em;font-size:clamp(1rem,1.3vw,1.1875rem);font-weight:300;color:var(--ink-2);overflow-wrap:anywhere}
 .acct-note{margin:18px auto 0;max-width:36em;font-size:.8125rem;font-weight:300;letter-spacing:.02em;color:var(--ink-3)}
+/* what the address is for, where it is asked (the create screen) */
+.acct-note--law{margin-top:6px}.acct-note--law a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule-strong);text-decoration-thickness:1px;text-underline-offset:.22em}.acct-note--law a:hover{color:var(--ink)}
 .acct-links{list-style:none;margin:40px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px clamp(28px,4vw,56px)}
 .acct-links a{font-size:1.0625rem;font-weight:300;color:var(--ink-2);transition:color .3s}
 .acct-links a:hover{color:var(--ink)}
