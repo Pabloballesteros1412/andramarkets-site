@@ -21,6 +21,13 @@ per data set to .cache/sim/, which build_site.py packs into assets/simdata-*.js:
                   (GS2). Needs FRED_API_KEY.
     bonds.json    the monthly 10-year Treasury yield for the Portfolio Builder:
                   Shiller's long rate, replaced by FRED GS10 from 1953.
+    ohlc-<market>.json
+                  each session's open, high, low, close and volume for the eight
+                  markets of the terminal behind the Trading Simulator and the
+                  Panic Test: ^GSPC, ^IXIC, ^STOXX50E, ^N225, gold (GC=F), crude
+                  oil (CL=F), EURUSD=X and BTC-USD. Prices only, as Yahoo has
+                  them: before 1962 the S&P 500 has closes alone (open, high and
+                  low equal the close) and no volume before 1950.
 
 Each set is fetched at most once a day and on its own: a failed fetch keeps
 its last good copy (restored by the workflow's cache). Nothing here is
@@ -79,6 +86,42 @@ def yahoo(symbol, start):
     if end and time.time() < end + 1800 and out:
         out.pop(max(out))  # today's session is not closed yet
     return out
+
+
+def yahoo_ohlc(symbol, start):
+    """[[session date, open, high, low, close, volume]] for a Yahoo symbol, oldest
+    first, sessions still trading left out. A missing open, high or low takes the
+    close, and the high and low are widened to hold the open and the close."""
+    q = urllib.parse.urlencode({"period1": int(dt.datetime(start.year, start.month, start.day, tzinfo=dt.timezone.utc).timestamp()),
+                                "period2": int(time.time()) + 86400, "interval": "1d"})
+    res = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?{q}"))["chart"]["result"][0]
+    meta = res["meta"]
+    offset = meta.get("gmtoffset") or 0
+    quote = res["indicators"]["quote"][0]
+    ok = lambda v: v is not None and math.isfinite(v) and v > 0
+    rows = {}
+    for t, o, h, l, c, v in zip(res.get("timestamp") or [], quote["open"], quote["high"], quote["low"], quote["close"], quote["volume"]):
+        if not ok(c):
+            continue
+        o = o if ok(o) else c
+        h = max(h if ok(h) else c, o, c)
+        l = min(l if ok(l) else c, o, c)
+        if h > c * 1.5 or l < c / 1.5:  # a bad print: keep the session, drop its range
+            o = h = l = c
+        rows[dt.datetime.fromtimestamp(t + offset, dt.timezone.utc).date().isoformat()] = [o, h, l, c, int(v) if ok(v) else 0]
+    end = ((meta.get("currentTradingPeriod") or {}).get("regular") or {}).get("end")
+    if end and time.time() < end + 1800 and rows:
+        rows.pop(max(rows))  # today's session is not closed yet
+    return [[d] + rows[d] for d in sorted(rows)]
+
+
+def ohlc(symbol, start, min_days):
+    def build():
+        rows = yahoo_ohlc(symbol, start)
+        if len(rows) < min_days:
+            raise ValueError(f"{symbol} history too short: {len(rows)} sessions")
+        return {"first": rows[0][0], "rows": [[d] + [float(f"{x:.6g}") for x in r[:4]] + [r[4]] for d, *r in rows]}
+    return build
 
 
 def shiller_dividends():
@@ -167,6 +210,15 @@ SETS = {
     "nikkei": price_returns("^N225", dt.date(1965, 1, 1), 10000),
     "fed": build_fed,
     "bonds": build_bonds,
+    # The terminal's eight markets (build_site.py: TERM_MARKETS).
+    "ohlc-sp500": ohlc("^GSPC", dt.date(1927, 12, 1), 20000),
+    "ohlc-nasdaq": ohlc("^IXIC", dt.date(1971, 1, 1), 10000),
+    "ohlc-stoxx50": ohlc("^STOXX50E", dt.date(1986, 1, 1), 2500),
+    "ohlc-nikkei": ohlc("^N225", dt.date(1965, 1, 1), 10000),
+    "ohlc-gold": ohlc("GC=F", dt.date(1999, 1, 1), 4000),
+    "ohlc-oil": ohlc("CL=F", dt.date(1999, 1, 1), 4000),
+    "ohlc-eurusd": ohlc("EURUSD=X", dt.date(1999, 1, 1), 4000),
+    "ohlc-bitcoin": ohlc("BTC-USD", dt.date(2010, 1, 1), 2500),
 }
 
 
