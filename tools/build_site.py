@@ -1169,6 +1169,10 @@ HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N
              "research": "What happened and why, after every close.", "careers": "For students breaking into markets.",
              "crypto": "Where the coins trade, what they are worth and how their networks run.",
              "hedge-fund-data": "What ships, jets, satellites, filings, bets and readers show."}
+# Links a group's section on the homepage carries under the one to its map (owner, 2 Dec 2026: the two trading
+# simulators straight from the homepage).
+HOME_MORE = {"tools": (("Trading Simulator", "simulators/trading-simulator/", ""),
+                       ("Trade the History", "simulators/trade-the-history/", ""))}
 # The figure behind each group on the homepage, numbered in the order of the page (assets/home.js: 0 is the horse,
 # 7 the close); a group not named here has none.
 HOME_SHAPE = {"markets": 1, "research": 2, "hedge-fund-data": 3, "tools": 4, "crypto": 5, "careers": 6}
@@ -1190,7 +1194,7 @@ def page(notes, cal):
         f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>{name}</h2>'
         f'<p class="copy">{HOME_COPY[key]}</p><ul class="links">'
         + "".join(f'<li><a href="{href}">{label}</a></li>' for label, href, _ in
-                  (((GROUP_MAPS[key][1], GROUP_MAPS[key][0], ""),) if key in GROUP_MAPS else links)) + "</ul></div></section>\n"
+                  (((GROUP_MAPS[key][1], GROUP_MAPS[key][0], ""),) + HOME_MORE.get(key, ()) if key in GROUP_MAPS else links)) + "</ul></div></section>\n"
         for key, name, _, links in NAV_GROUPS)
     menu = "".join(f'<a href="#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     words = " ".join(f'<span class="w">{w}</span>' for w in
