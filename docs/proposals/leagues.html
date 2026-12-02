@@ -11,10 +11,11 @@
      player on it, a podium, each player's five sessions as bars, places gained and lost, a countdown, and
      the glow of Your fund's heat map on the promotion and relegation places. Red and green stay on what
      rises or falls: points, places, and the two zones (a new exception to approve). Every name and figure
-     is made up. -->
+     is made up. Third pass (owner): the first three wear gold, silver and bronze instead of green, and a
+     player can share the place they finished in on social networks. -->
 <style>
 @font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#8a8f92;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52;--g:31,210,122;--r:255,75,82}
+:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#8a8f92;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52;--g:31,210,122;--r:255,75,82;--gold:245,197,66;--silver:205,211,217;--bronze:214,134,62}
 *{box-sizing:border-box}
 html{background:#000}
 body{margin:0;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),#000 url("../../assets/space.webp") center top/cover fixed}
@@ -88,8 +89,11 @@ td,dd,.num{font-variant-numeric:tabular-nums}
 .podium{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:16px;border-bottom:1px solid var(--rule-strong)}
 .podium div{position:relative;padding:20px 22px 22px;border-left:1px solid var(--rule);overflow:hidden}
 .podium div:first-child{border-left:0;padding-left:0}
-.podium div::before{content:"";position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(to top,rgba(var(--g),.3),rgba(var(--g),0))}
-.podium div:nth-child(2)::before{height:52%;opacity:.75}.podium div:nth-child(3)::before{height:38%;opacity:.55}
+.podium div{--m:var(--gold)}.podium div:nth-child(2){--m:var(--silver)}.podium div:nth-child(3){--m:var(--bronze)}
+.podium div::before{content:"";position:absolute;left:0;right:0;bottom:0;height:72%;background:linear-gradient(to top,rgba(var(--m),.42),rgba(var(--m),0))}
+.podium div::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:rgb(var(--m))}
+.podium div:nth-child(2)::before{height:56%}.podium div:nth-child(3)::before{height:44%}
+.podium .n{color:rgb(var(--m))!important}
 .podium div>*{position:relative}
 .podium .n{font-size:4.5rem;font-weight:800;letter-spacing:-.05em;line-height:.9;color:var(--ink)}
 .podium .who{font-size:1.125rem;font-weight:600;margin-top:10px}
@@ -103,9 +107,12 @@ td.pos{width:44px;font-weight:600;padding-left:10px}
 td.mv{width:54px;font-size:.8125rem}
 tr.pro{background:linear-gradient(to right,rgba(var(--g),.26),rgba(var(--g),.04) 75%)}
 tr.rel{background:linear-gradient(to right,rgba(var(--r),.26),rgba(var(--r),.04) 75%)}
+tr.m1{background:linear-gradient(to right,rgba(var(--gold),.34),rgba(var(--gold),.04) 75%)}tr.m2{background:linear-gradient(to right,rgba(var(--silver),.28),rgba(var(--silver),.03) 75%)}tr.m3{background:linear-gradient(to right,rgba(var(--bronze),.32),rgba(var(--bronze),.04) 75%)}
+tr.m1 td.pos{color:rgb(var(--gold))}tr.m2 td.pos{color:rgb(var(--silver))}tr.m3 td.pos{color:rgb(var(--bronze))}
 tr.me{background:rgba(242,243,243,.1)}
 tr.pro.me{background:linear-gradient(to right,rgba(var(--g),.4),rgba(242,243,243,.12) 75%)}
 tr.me td:first-child{box-shadow:inset 3px 0 #fff}
+tr.m2.me{background:linear-gradient(to right,rgba(var(--silver),.4),rgba(242,243,243,.12) 75%)}
 tr.me .who{font-weight:700}
 tr.zone td{padding:8px 10px;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--rule-strong);background:none}
 .bars{display:inline-flex;align-items:center;gap:3px;height:26px;vertical-align:middle}
@@ -134,6 +141,18 @@ tr.zone td{padding:8px 10px;font-size:.75rem;letter-spacing:.1em;text-transform:
 .fld input:focus{outline:0;border-bottom-color:var(--ink)}
 .invite{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:.875rem;color:var(--ink-2)}
 .invite code{font-family:inherit;font-size:.875rem;color:var(--ink);border-bottom:1px solid var(--rule-strong);padding-bottom:2px}
+.dlg{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.78);display:grid;place-items:start center;padding:6vh 16px;overflow:auto}
+.box{width:min(680px,100%);background:#0b0c0e;border:1px solid var(--rule-strong);padding:26px 28px}
+.card{position:relative;overflow:hidden;aspect-ratio:1200/630;margin-top:14px;padding:6% 7%;background:#000 url("../../assets/space.webp") center/cover;border:1px solid var(--rule)}
+.card::before{content:"";position:absolute;left:-10%;right:-10%;bottom:0;height:55%;background:radial-gradient(60% 100% at 40% 100%,rgba(var(--g),.45),rgba(var(--g),.08) 60%,transparent 80%)}
+.card>*{position:relative}
+.card img{position:absolute;right:6%;top:9%}
+.card .c1{font-size:.8125rem;color:var(--ink-2)}
+.card .c2{font-size:clamp(3.5rem,13vw,6.5rem);font-weight:800;letter-spacing:-.055em;line-height:1;margin-top:4%}
+.card .c2 small{font-size:1.25rem;font-weight:500;letter-spacing:0;color:var(--ink-2)}
+.card .c3{font-size:1.25rem;font-weight:600;margin-top:1%}
+.card .c4{font-size:.8125rem;color:var(--ink-2);position:absolute;left:7%;bottom:8%}
+.net{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 svg.race{display:block;width:100%;height:260px;margin-top:14px;border-bottom:1px solid var(--rule)}
 .note{font-size:.8125rem;color:var(--ink-3);margin-top:28px;max-width:80ch}
 @media (max-width:900px){.wrap{padding:20px 16px 72px}.hero{grid-template-columns:1fr}.side{text-align:left}.figs{grid-template-columns:repeat(2,1fr)}.cols,.lg{grid-template-columns:1fr;gap:28px}.hide-s{display:none}.podium .n{font-size:3rem}.podium div{padding:14px 10px 16px}.track .tag small{display:none}}
@@ -153,6 +172,7 @@ svg.race{display:block;width:100%;height:260px;margin-top:14px;border-bottom:1px
       <div class="clock" id="clock">06:42:10</div>
       <p>until today's session closes</p>
       <a class="btn" href="#">Play today's session</a>
+      <p style="margin:14px 0 0"><button class="lnk" data-share>Share your place</button></p>
     </div>
   </header>
 
@@ -263,6 +283,22 @@ svg.race{display:block;width:100%;height:260px;margin-top:14px;border-bottom:1px
     <p class="para"><b>Your name.</b> You choose a public name the first time you play. Your email address is never shown.</p>
   </div>
 
+  <div class="dlg" id="share" hidden>
+    <div class="box" role="dialog" aria-label="Share your place">
+      <div class="sh" style="margin-top:0"><h2>Share your place</h2><span class="grow"></span><button class="lnk" data-share>Close</button></div>
+      <div class="card">
+        <img src="../../andra-horse.png" alt="" width="54" height="54">
+        <p class="c1">Andra Markets Leagues · week 49</p>
+        <p class="c2">4th <small>of 30</small></p>
+        <p class="c3">Canter · <span class="up">+6.4</span> points against the market</p>
+        <p class="c4"><span class="up">▲</span> in the promotion places to Gallop &nbsp;·&nbsp; pablo_b &nbsp;·&nbsp; andramarkets.com/leagues</p>
+      </div>
+      <div class="chips" role="group" aria-label="Card" style="margin-top:14px"><button aria-pressed="true">This week</button><button aria-pressed="false">Today's session</button><button aria-pressed="false">The year</button><button aria-pressed="false">Desk 4, Canary Wharf</button></div>
+      <div class="net"><button class="btn btn--line">X</button><button class="btn btn--line">LinkedIn</button><button class="btn btn--line">WhatsApp</button><button class="btn btn--line">Telegram</button><button class="btn btn--line">Copy link</button><button class="btn btn--line">Save image</button></div>
+      <p class="note" style="margin-top:16px">The card shows your public name, your place and your points. Nothing is posted for you: each button opens that network with the text and the link ready.</p>
+    </div>
+  </div>
+
   <p class="note">Paper money and a game: no prize, nothing to buy, and not advice. Playing a daily session needs a free account so that each person has one attempt.</p>
 </div>
 <script>
@@ -280,7 +316,7 @@ svg.race{display:block;width:100%;height:260px;margin-top:14px;border-bottom:1px
     var me=n==="you",played=me?3:(i%7===0?2:i%5===0?4:3),d=daily(wk[i],i,played),today=me||i%4===1?null:d[d.length-1];
     if(i===5)rows+='<tr class="zone"><td colspan="6"><span class="up">▲ Up to Gallop</span> above this line</td></tr>';
     if(i===25)rows+='<tr class="zone"><td colspan="6"><span class="dn">▼ Down to Trot</span> below this line</td></tr>';
-    rows+='<tr class="'+(i<5?"pro ":i>24?"rel ":"")+(me?"me":"")+'"><td class="pos">'+(i+1)+'</td><td class="mv">'+mv(mvs[i])+'</td><td class="who">'+(me?"You (pablo_b)":n)+'</td><td class="hide-s">'+bars(d)+'</td><td class="rt">'+(today===null?'<span class="mut">—</span>':sg(today))+'</td><td class="rt"><b style="font-weight:600">'+sg(wk[i])+"</b></td></tr>";
+    rows+='<tr class="'+(i<3?"m"+(i+1)+" ":i<5?"pro ":i>24?"rel ":"")+(me?"me":"")+'"><td class="pos">'+(i+1)+'</td><td class="mv">'+mv(mvs[i])+'</td><td class="who">'+(me?"You (pablo_b)":n)+'</td><td class="hide-s">'+bars(d)+'</td><td class="rt">'+(today===null?'<span class="mut">—</span>':sg(today))+'</td><td class="rt"><b style="font-weight:600">'+sg(wk[i])+"</b></td></tr>";
   });
   document.getElementById("divT").innerHTML=rows;
   function podium(el,list){document.getElementById(el).innerHTML=list.map(function(r,i){return '<div><span class="n">'+(i+1)+'</span><p class="who">'+r[0]+'</p><p class="pts">'+sg(r[1])+"</p></div>";}).join("");}
@@ -302,15 +338,16 @@ svg.race{display:block;width:100%;height:260px;margin-top:14px;border-bottom:1px
   all("day");
   // a private league: the week as a race of lines (cumulative points after each session played)
   var pv=[["Marta","Gallop",[2.1,5.0,4.4,8.1],1],["You (pablo_b)","Canter",[1.9,6.8,6.4],1],["Tomás","Trot",[3.0,2.2,4.9,4.0],-2],["Dev","Walk",[-0.5,0.6,1.2],0],["Sofía","Trot",[1.1,0.4],0],["Rui","Walk",[0.8,-1.4,-0.2,-0.9],1],["Hannah","Walk",[-1.8],-1],["Jorge","Walk",[-1.0,-2.2,-3.7],0],["Elif","Walk",[],0]];
-  document.getElementById("privT").innerHTML=pv.map(function(r,i){var me=r[0].indexOf("You")===0,c=r[2],d=c.map(function(v,k){return v-(k?c[k-1]:0);});return '<tr class="'+(me?"me":"")+'"><td class="pos">'+(i+1)+'</td><td class="mv">'+mv(r[3])+'</td><td class="who">'+r[0]+'</td><td class="hide-s mut">'+r[1]+'</td><td class="hide-s">'+bars(d)+'</td><td class="rt"><b style="font-weight:600">'+(c.length?sg(c[c.length-1]):'<span class="mut">—</span>')+"</b></td></tr>";}).join("");
+  document.getElementById("privT").innerHTML=pv.map(function(r,i){var me=r[0].indexOf("You")===0,c=r[2],d=c.map(function(v,k){return v-(k?c[k-1]:0);});return '<tr class="'+(i<3?"m"+(i+1)+" ":"")+(me?"me":"")+'"><td class="pos">'+(i+1)+'</td><td class="mv">'+mv(r[3])+'</td><td class="who">'+r[0]+'</td><td class="hide-s mut">'+r[1]+'</td><td class="hide-s">'+bars(d)+'</td><td class="rt"><b style="font-weight:600">'+(c.length?sg(c[c.length-1]):'<span class="mut">—</span>')+"</b></td></tr>";}).join("");
   var W=800,H=260,px=function(k){return 40+k*(W-170)/4;},py=function(v){return 24+(9-v)/14*(H-56);},s='<line x1="40" x2="'+(W-130)+'" y1="'+py(0)+'" y2="'+py(0)+'" stroke="rgba(242,243,243,.26)" stroke-dasharray="4 4"/>';
   ["Mon","Tue","Wed","Thu","Fri"].forEach(function(d,k){s+='<text x="'+px(k)+'" y="'+(H-6)+'" fill="#8a8f92" font-size="13" text-anchor="middle">'+d+"</text>";});
-  pv.forEach(function(r,i){var c=r[2];if(!c.length)return;var me=i===1,lead=i===0,col=me?"#fff":lead?"#1fd27a":"rgba(242,243,243,.32)";
+  pv.forEach(function(r,i){var c=r[2];if(!c.length)return;var me=i===1,lead=i===0,col=me?"#fff":lead?"#f5c542":"rgba(242,243,243,.32)";
     s+='<polyline fill="none" points="'+c.map(function(v,k){return px(k)+","+py(v);}).join(" ")+'" stroke="'+col+'" stroke-width="'+(me?3:lead?2:1.2)+'" stroke-linejoin="round"/>';
-    var k=c.length-1;s+='<circle cx="'+px(k)+'" cy="'+py(c[k])+'" r="'+(me?6:3.5)+'" fill="'+(me?"#fff":lead?"#1fd27a":"#8a8f92")+'"/>';
-    if(me||lead||i===2)s+='<text x="'+(px(k)+12)+'" y="'+(py(c[k])+(i===2?16:4))+'" fill="'+(me?"#fff":lead?"#1fd27a":"#a3a8aa")+'" font-size="14" font-weight="'+(me?700:400)+'">'+(me?"You":r[0])+"</text>";});
+    var k=c.length-1;s+='<circle cx="'+px(k)+'" cy="'+py(c[k])+'" r="'+(me?6:3.5)+'" fill="'+(me?"#fff":lead?"#f5c542":"#8a8f92")+'"/>';
+    if(me||lead||i===2)s+='<text x="'+(px(k)+12)+'" y="'+(py(c[k])+(i===2?16:4))+'" fill="'+(me?"#fff":lead?"#f5c542":"#a3a8aa")+'" font-size="14" font-weight="'+(me?700:400)+'">'+(me?"You":r[0])+"</text>";});
   document.getElementById("race").innerHTML=s;
   document.addEventListener("click",function(e){
+    var sh=e.target.closest("[data-share]");if(sh){var D=document.getElementById("share");D.hidden=!D.hidden;return;}
     var t=e.target.closest("[data-t],[data-per]");if(!t)return;
     if(t.dataset.t){document.querySelectorAll("[data-t]").forEach(function(b){b.setAttribute("aria-selected",b===t?"true":"false");});document.querySelectorAll("[data-p]").forEach(function(p){p.hidden=p.dataset.p!==t.dataset.t;});}
     else{document.querySelectorAll("[data-per]").forEach(function(b){b.setAttribute("aria-pressed",b===t?"true":"false");});all(t.dataset.per);}
