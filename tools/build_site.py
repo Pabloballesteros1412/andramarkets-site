@@ -132,10 +132,11 @@ BEACON_REPORT = "https://cloudflareinsights.com"  # where the beacon sends the c
 
 # The cookie notice (owner-approved mock, 2 Dec 2026): assets/consent.js asks on every page
 # before anything that may keep another company's cookies is loaded (TradingView's widgets,
-# Google Analytics). Google Analytics is off until the repository variable GA_ID names a
-# property ("G-..." from Google Analytics: Admin, Data streams); the id is public. Without
-# it the notice and the privacy policy speak of TradingView alone (privacy_sections()).
-GA_ID = os.environ.get("GA_ID", "").strip()
+# Google Analytics). GA_ID is the site's Google Analytics property (owner, 2 Dec 2026; "G-..."
+# from Google Analytics: Admin, Data streams); the id is public. The repository variable
+# GA_ID points the site at another property. With no id at all the notice and the privacy
+# policy speak of TradingView alone (privacy_sections()).
+GA_ID = os.environ.get("GA_ID", "").strip() or "G-WCE2TNGWQR"
 if GA_ID and not re.fullmatch(r"G-[A-Z0-9]{4,16}", GA_ID):
     sys.exit("GA_ID is not a Google Analytics measurement id (G- and capital letters and digits)")
 GA_SCRIPT = "https://www.googletagmanager.com/gtag/js"
