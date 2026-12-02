@@ -146,8 +146,14 @@ PRIVACY = [
      "<p>Your address is used only for the account: one email to confirm the address when you create the "
      "account, and one each time you ask to reset your password. It is not used for a newsletter or for "
      "marketing, and it is not shared or sold.</p>"
-     "<p>You can delete your account at any time on the account page (Delete my account). The account and "
-     "its email address are then removed at once.</p>"),
+     "<p>If you play in the <a href=\"../leagues/\">leagues</a>, you choose a public name, and we keep it with "
+     "the score of each league session you send, your division and the leagues you start or join. Other "
+     "players see your public name, your division and your scores in the tables; your email address is "
+     "never shown. To score a session, the trades you made in it are sent to the server and checked; the "
+     "trades themselves are not kept.</p>"
+     "<p>You can delete your account at any time on the account page (Delete my account). The account, "
+     "its email address and, if you played in the leagues, your public name and your scores are then "
+     "removed at once.</p>"),
 
     ("collect", "What we collect",
      "<p>Very little. The site has no advertising and no tracking pixels, and Andra Markets "
@@ -215,7 +221,9 @@ PRIVACY = [
      "<li><b>Supabase</b> (Supabase, Inc., United States) keeps the accounts, on servers in Europe: the "
      "email address of each account, its password as a hash, when it was created and when it last signed "
      "in. It also sends the emails that confirm an address and reset a password. When you sign in, your browser connects to it and it processes your IP address to "
-     "answer and to limit excessive requests. Nothing is sent to it unless you use the account page.</li>"
+     "answer and to limit excessive requests. It also keeps and serves the leagues: the public names, "
+     "scores and tables, which your browser asks it for when you open the Leagues page or play a league "
+     "session. Nothing is sent to it unless you use the account page, the Leagues page or the league session of the Trading Simulator.</li>"
      "<li><b>Cloudflare Workers</b> (Cloudflare, Inc., United States) runs the Andra Markets data service "
      "behind the company pages. When you look up a company, the ticker or the words you type in the search "
      "box are passed to Finnhub and Financial Modeling Prep to fetch its figures; no personal data is sent "

@@ -279,6 +279,13 @@
   function today() { return axisIndex(F.d); }
   // A company's return in US dollars over the axis days a+1..b.
   function ret(c, a, b) { var t = 0; for (var k = Math.max(a + 1, 0); k <= b; k++) t += usd(c, k); return Math.exp(t / 1e4) - 1; }
+  // A company's move at its own last close, in US dollars. The fund is marked at the last close in
+  // New York; a market that has not closed for that day yet would show only its currency's move.
+  function day(c, k) {
+    var o = own(c), j = k;
+    while (j > k - 6 && isNaN(o[j])) j--;
+    return isNaN(o[j]) ? ret(c, k - 1, k) : Math.exp(usd(c, j) / 1e4) - 1;
+  }
   function exposure() {
     var V = value(), L = 0, S = 0;
     F.lots.forEach(function (l) { if (l.v > 0) L += l.v; else S -= l.v; });
@@ -320,25 +327,66 @@
              ann: n ? Math.pow(N[n] / N[0], 252 / n) - 1 : 0 };
   }
 
-  /* Logos: the ones the company pages publish. One too dark to read on black is shown in white. */
-  var kind = {};
+  /* Logos: the ones the company pages publish. One that comes on a solid ground (a white or a coloured
+     square) has that ground cut away here, in the browser, and is cropped to its mark; one too dark to
+     read on black is shown in white. */
+  var kind = {}, cutSrc = {};
   function logo(s) {
     var c = by[s];
     if (!c || !c.g) return '<span class="yf-nolg"></span>';
-    return '<img class="yf-lg' + (kind[s] === "mono" ? " yf-mono" : "") + '" data-lg="' + esc(s) + '" src="' + BASE + "companies/" + esc(s.toLowerCase().replace(/\./g, "-")) + "/logo." + c.g + '" alt="" loading="lazy">';
+    return '<img class="yf-lg' + (kind[s] === "mono" ? " yf-mono" : "") + '" data-lg="' + esc(s) + '" src="' + (cutSrc[s] || BASE + "companies/" + esc(s.toLowerCase().replace(/\./g, "-")) + "/logo." + c.g) + '" alt="" loading="lazy">';
+  }
+  // The ground's colour when at least three corners are opaque and alike; null for a logo with no ground.
+  function ground(d, W, H) {
+    var n = 0, r = 0, g = 0, b = 0, cs = [0, W - 1, (H - 1) * W, H * W - 1];
+    cs.forEach(function (j) { if (d[j * 4 + 3] > 200) { n++; r += d[j * 4]; g += d[j * 4 + 1]; b += d[j * 4 + 2]; } });
+    if (n < 3) return null;
+    r /= n; g /= n; b /= n;
+    return cs.every(function (j) { return d[j * 4 + 3] <= 200 || Math.abs(d[j * 4] - r) + Math.abs(d[j * 4 + 1] - g) + Math.abs(d[j * 4 + 2] - b) < 60; }) ? [r, g, b] : null;
+  }
+  // Clears the ground from the edges inwards (so a white shape inside the mark stays) and softens the rim.
+  function cutOut(d, W, H, k) {
+    var seen = new Uint8Array(W * H), st = [], x, y;
+    for (x = 0; x < W; x++) st.push(x, 0, x, H - 1);
+    for (y = 0; y < H; y++) st.push(0, y, W - 1, y);
+    while (st.length) {
+      y = st.pop(); x = st.pop();
+      if (x < 0 || y < 0 || x >= W || y >= H) continue;
+      var j = y * W + x, i = j * 4;
+      if (seen[j]) continue;
+      var far = Math.abs(d[i] - k[0]) + Math.abs(d[i + 1] - k[1]) + Math.abs(d[i + 2] - k[2]);
+      if (far > 120) continue;
+      seen[j] = 1; d[i + 3] = far < 36 ? 0 : Math.round(d[i + 3] * (far - 36) / 84);
+      if (far < 60) st.push(x + 1, y, x - 1, y, x, y + 1, x, y - 1);
+    }
   }
   page.addEventListener("load", function (e) {
     var im = e.target, s = im.getAttribute && im.getAttribute("data-lg");
     if (!s || kind[s]) return;
     try {
-      var W = 80, H = Math.max(1, Math.round(80 * (im.naturalHeight || 1) / (im.naturalWidth || 1))), cv = document.createElement("canvas");
+      var nw = im.naturalWidth || 80, nh = im.naturalHeight || 80, f = Math.min(1, 160 / Math.max(nw, nh)), W = Math.max(1, Math.round(nw * f)), H = Math.max(1, Math.round(nh * f)), cv = document.createElement("canvas");
       cv.width = W; cv.height = H;
       var g = cv.getContext("2d"); g.drawImage(im, 0, 0, W, H);
-      var d = g.getImageData(0, 0, W, H).data, n = 0, lum = 0;
-      for (var i = 0; i < d.length; i += 4) if (d[i + 3] > 40) { n++; lum += (0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]) / 255; }
-      kind[s] = n / (W * H) > 0.8 ? "solid" : n && lum / n < 0.38 ? "mono" : "keep";
+      var D = g.getImageData(0, 0, W, H), d = D.data, k = ground(d, W, H), n = 0, lum = 0, x0 = W, y0 = H, x1 = -1, y1 = -1;
+      if (k) cutOut(d, W, H, k);
+      for (var j = 0; j < W * H; j++) if (d[j * 4 + 3] > 40) {
+        var x = j % W, y = (j - x) / W;
+        if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y;
+        n++; lum += (0.2126 * d[j * 4] + 0.7152 * d[j * 4 + 1] + 0.0722 * d[j * 4 + 2]) / 255;
+      }
+      kind[s] = n && lum / n < 0.38 ? "mono" : "keep";
+      // A ground that took the whole picture with it (a mark in the ground's own colour) is left as it came.
+      if (k && n > W * H * 0.02 && x1 >= x0) {
+        g.putImageData(D, 0, 0);
+        var o = document.createElement("canvas"); o.width = x1 - x0 + 1; o.height = y1 - y0 + 1;
+        o.getContext("2d").drawImage(cv, x0, y0, o.width, o.height, 0, 0, o.width, o.height);
+        cutSrc[s] = o.toDataURL("image/png");
+      } else if (k) kind[s] = "keep";
     } catch (err) { kind[s] = "keep"; }
-    if (kind[s] === "mono") all('img[data-lg="' + s + '"]').forEach(function (x) { x.classList.add("yf-mono"); });
+    all('img[data-lg="' + s + '"]').forEach(function (x) {
+      if (kind[s] === "mono") x.classList.add("yf-mono");
+      if (cutSrc[s] && x.getAttribute("src") !== cutSrc[s]) x.src = cutSrc[s];
+    });
   }, true);
   page.addEventListener("error", function (e) { if (e.target.getAttribute && e.target.getAttribute("data-lg")) e.target.outerHTML = '<span class="yf-nolg"></span>'; }, true);
 
@@ -427,7 +475,7 @@
   function moveOf(l) {
     var c = by[l.s], k = today(), sg = l.v > 0 ? 1 : -1;
     if (hm === "pos" || !c) return gainOf(l);
-    return ret(c, hm === "day" ? k - 1 : Math.max(axisIndex(l.opened), k - 21), k) * sg;
+    return (hm === "day" ? day(c, k) : ret(c, Math.max(axisIndex(l.opened), k - 21), k)) * sg;
   }
   function heat() {
     var el = $("heat"), W = el.clientWidth, H = el.clientHeight;
@@ -490,7 +538,7 @@
       rows.forEach(function (l) {
         var c = by[l.s], gain = l.v - l.cost, busy = F.orders.some(function (o) { return o.s === l.s && (o.side === "close" || o.side === "trim"); });
         body += '<tr><td><button type="button" class="yf-posn" data-sym="' + esc(l.s) + '">' + logo(l.s) + "<span><b>" + esc(l.s) + '</b><span class="yf-nm">' + esc(nameOf(l.s)) + (c ? "" : " · no longer followed") + "</span></span></button></td>" +
-          '<td class="yf-rt">' + pct(Math.abs(l.v) / V, 1) + '</td><td class="yf-rt">' + money(Math.abs(l.v)) + '</td><td class="yf-rt">' + (c ? mvp(ret(c, k - 1, k) * g[0], 2) : DASH) + '</td><td class="yf-rt">' + mv(money(gain, true)) + '</td><td class="yf-rt">' + mvp(gainOf(l)) +
+          '<td class="yf-rt">' + pct(Math.abs(l.v) / V, 1) + '</td><td class="yf-rt">' + money(Math.abs(l.v)) + '</td><td class="yf-rt">' + (c ? mvp(day(c, k) * g[0], 2) : DASH) + '</td><td class="yf-rt">' + mv(money(gain, true)) + '</td><td class="yf-rt">' + mvp(gainOf(l)) +
           '</td><td class="yf-rt yf-mut">' + (l.sl ? "stop " + pct(l.sl, 0) : "") + (l.sl && l.tp ? " · " : "") + (l.tp ? "target " + pct(l.tp, 0) : "") + (!l.sl && !l.tp ? DASH : "") +
           '</td><td><input type="text" data-th="' + esc(l.s) + '" value="' + esc(l.th || "") + '" maxlength="160" placeholder="Thesis: why you hold it" aria-label="Thesis for ' + esc(nameOf(l.s)) + '"></td><td class="yf-rt">' +
           (busy ? '<span class="yf-mut">Order waiting</span>' : '<button type="button" class="yf-lnk" data-trim="' + esc(l.s) + '">Half</button> &nbsp; <button type="button" class="yf-lnk" data-close="' + esc(l.s) + '">Close</button>') + "</td></tr>";
@@ -554,7 +602,7 @@
     $("uni").innerHTML = list.map(function (c) {
       var have = data[c.m] && (c.u === "USD" || data.fx);
       if (!have) { missing[c.m] = 1; if (c.u !== "USD") missing.fx = 1; }
-      return '<button type="button" data-sym="' + esc(c.s) + '" aria-current="' + (sel === c.s) + '">' + logo(c.s) + "<span><b>" + esc(c.s) + "</b>" + (held[c.s] ? ' <span class="yf-mut">· ' + held[c.s] + "</span>" : "") + "<small>" + esc(c.n) + '</small></span><span class="yf-rt">' + (have ? mvp(ret(c, k - 1, k), 2) : DASH) + "<small>" + esc(c.c) + "</small></span></button>";
+      return '<button type="button" data-sym="' + esc(c.s) + '" aria-current="' + (sel === c.s) + '">' + logo(c.s) + "<span><b>" + esc(c.s) + "</b>" + (held[c.s] ? ' <span class="yf-mut">· ' + held[c.s] + "</span>" : "") + "<small>" + esc(c.n) + '</small></span><span class="yf-rt">' + (have ? mvp(day(c, k), 2) : DASH) + "<small>" + esc(c.c) + "</small></span></button>";
     }).join("") || '<p class="yf-mut" style="padding:14px 0">No company the site follows matches.</p>';
     var keys = Object.keys(missing).filter(function (x) { return P.files[x] && !data[x]; });
     if (keys.length) { var left = keys.length; keys.forEach(function (x) { load(x, function () { if (--left === 0 && tab === "trade") renderList(); }); }); }
@@ -576,7 +624,7 @@
       for (var d = a0; d <= k; d++) { v.push(ret(c, a0, d)); months.push(axisIso(Math.max(d, 0)).slice(0, 7)); }
       var up = v[v.length - 1] >= 0;
       $("tkLogo").innerHTML = logo(c.s); $("tkName").textContent = c.n; $("tkMeta").textContent = c.s + " · " + (c.k || c.c);
-      $("tkPx").innerHTML = mvp(ret(c, k - 1, k), 2) + "<small>at the last close, in US dollars · " + signed(v[v.length - 1] * 100, 1, "%") + " in six months</small>";
+      $("tkPx").innerHTML = mvp(day(c, k), 2) + "<small>at its last close, in US dollars · " + signed(v[v.length - 1] * 100, 1, "%") + " in six months</small>";
       chart($("cvD"), { n: v.length - 1, series: [{ v: v, c: up ? UP : DOWN, w: 2.2, fill: up ? "rgba(31,210,122,.28)" : "rgba(255,75,82,.28)" }], month: function (i) { return months[i]; } });
       var busy = F.orders.some(function (o) { return o.s === c.s; });
       $("tkHave").innerHTML = l ? "You are " + (l.v > 0 ? "long " : "short ") + money(Math.abs(l.v)) + ", " + pct(Math.abs(l.v) / value(), 1) + " of the fund, " + mv(money(l.v - l.cost, true)) + " since " + dayLabel(l.opened) + "." +

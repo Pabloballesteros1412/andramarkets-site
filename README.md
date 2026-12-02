@@ -500,8 +500,38 @@ not write it anywhere in this repo.
 
 The session is kept in the reader's browser (`localStorage`, `andra-session`).
 Every page's head reads it before the first paint to say "Account" instead of
-"Sign in" in the header. An account is the sign-in alone for now: the tools
-still keep their data in the browser (PRODUCT.md, Accounts).
+"Sign in" in the header. Besides the sign-in, an account is what the leagues
+need (below); the other tools still keep their data in the browser
+(PRODUCT.md, Accounts).
+
+### Leagues
+
+`leagues/` (`leagues_page()` in `tools/build_site.py`, `assets/leagues.js`,
+`assets/leagues.css`) and the league session of the Trading Simulator
+(`?league=1`, `assets/terminal.js`) share `assets/league-api.js`, which keeps
+the reader's token fresh and calls the server. The server is two things in the
+same Supabase project, both already applied:
+
+- **The database** (`docs/leagues.sql`): nine `league_*` tables with row level
+  security on and no policy, and the functions the pages call
+  (`league_state`, `league_table`, `league_mine`, `league_set_handle`,
+  `league_create`, `league_join`, `league_leave`, `league_recode`). The week
+  opens itself: the first call of a new week closes the one before
+  (`league_ensure_week`: places, promotion, relegation) and seats the bots.
+  There is no scheduled job.
+- **The Edge Function `league`** (`supabase/functions/league/index.ts`,
+  deployed with JWT verification off because it checks the token itself):
+  `start` draws the day's session and notes that the reader began it; `submit`
+  replays the reader's fills over the session's bars and writes the score. It
+  reads the bars from the live site (`assets/simdata-intra-<market>.js`; the
+  variable `LEAGUE_SITE` overrides the address) and copies the terminal's
+  arithmetic: a change to how `assets/terminal.js` fills an order, charges a
+  cost or rebases a market must be made in both.
+
+To change either, edit the file and apply it again (the SQL in the SQL Editor;
+the function with `supabase functions deploy league --no-verify-jwt`).
+Deleting an account removes its player, scores and leagues (the tables hang
+from `auth.users`).
 
 ### One-time setup (Supabase web UI)
 
