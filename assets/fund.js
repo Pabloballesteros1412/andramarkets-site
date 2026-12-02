@@ -279,6 +279,13 @@
   function today() { return axisIndex(F.d); }
   // A company's return in US dollars over the axis days a+1..b.
   function ret(c, a, b) { var t = 0; for (var k = Math.max(a + 1, 0); k <= b; k++) t += usd(c, k); return Math.exp(t / 1e4) - 1; }
+  // A company's move at its own last close, in US dollars. The fund is marked at the last close in
+  // New York; a market that has not closed for that day yet would show only its currency's move.
+  function day(c, k) {
+    var o = own(c), j = k;
+    while (j > k - 6 && isNaN(o[j])) j--;
+    return isNaN(o[j]) ? ret(c, k - 1, k) : Math.exp(usd(c, j) / 1e4) - 1;
+  }
   function exposure() {
     var V = value(), L = 0, S = 0;
     F.lots.forEach(function (l) { if (l.v > 0) L += l.v; else S -= l.v; });
@@ -427,7 +434,7 @@
   function moveOf(l) {
     var c = by[l.s], k = today(), sg = l.v > 0 ? 1 : -1;
     if (hm === "pos" || !c) return gainOf(l);
-    return ret(c, hm === "day" ? k - 1 : Math.max(axisIndex(l.opened), k - 21), k) * sg;
+    return (hm === "day" ? day(c, k) : ret(c, Math.max(axisIndex(l.opened), k - 21), k)) * sg;
   }
   function heat() {
     var el = $("heat"), W = el.clientWidth, H = el.clientHeight;
@@ -490,7 +497,7 @@
       rows.forEach(function (l) {
         var c = by[l.s], gain = l.v - l.cost, busy = F.orders.some(function (o) { return o.s === l.s && (o.side === "close" || o.side === "trim"); });
         body += '<tr><td><button type="button" class="yf-posn" data-sym="' + esc(l.s) + '">' + logo(l.s) + "<span><b>" + esc(l.s) + '</b><span class="yf-nm">' + esc(nameOf(l.s)) + (c ? "" : " · no longer followed") + "</span></span></button></td>" +
-          '<td class="yf-rt">' + pct(Math.abs(l.v) / V, 1) + '</td><td class="yf-rt">' + money(Math.abs(l.v)) + '</td><td class="yf-rt">' + (c ? mvp(ret(c, k - 1, k) * g[0], 2) : DASH) + '</td><td class="yf-rt">' + mv(money(gain, true)) + '</td><td class="yf-rt">' + mvp(gainOf(l)) +
+          '<td class="yf-rt">' + pct(Math.abs(l.v) / V, 1) + '</td><td class="yf-rt">' + money(Math.abs(l.v)) + '</td><td class="yf-rt">' + (c ? mvp(day(c, k) * g[0], 2) : DASH) + '</td><td class="yf-rt">' + mv(money(gain, true)) + '</td><td class="yf-rt">' + mvp(gainOf(l)) +
           '</td><td class="yf-rt yf-mut">' + (l.sl ? "stop " + pct(l.sl, 0) : "") + (l.sl && l.tp ? " · " : "") + (l.tp ? "target " + pct(l.tp, 0) : "") + (!l.sl && !l.tp ? DASH : "") +
           '</td><td><input type="text" data-th="' + esc(l.s) + '" value="' + esc(l.th || "") + '" maxlength="160" placeholder="Thesis: why you hold it" aria-label="Thesis for ' + esc(nameOf(l.s)) + '"></td><td class="yf-rt">' +
           (busy ? '<span class="yf-mut">Order waiting</span>' : '<button type="button" class="yf-lnk" data-trim="' + esc(l.s) + '">Half</button> &nbsp; <button type="button" class="yf-lnk" data-close="' + esc(l.s) + '">Close</button>') + "</td></tr>";
@@ -554,7 +561,7 @@
     $("uni").innerHTML = list.map(function (c) {
       var have = data[c.m] && (c.u === "USD" || data.fx);
       if (!have) { missing[c.m] = 1; if (c.u !== "USD") missing.fx = 1; }
-      return '<button type="button" data-sym="' + esc(c.s) + '" aria-current="' + (sel === c.s) + '">' + logo(c.s) + "<span><b>" + esc(c.s) + "</b>" + (held[c.s] ? ' <span class="yf-mut">· ' + held[c.s] + "</span>" : "") + "<small>" + esc(c.n) + '</small></span><span class="yf-rt">' + (have ? mvp(ret(c, k - 1, k), 2) : DASH) + "<small>" + esc(c.c) + "</small></span></button>";
+      return '<button type="button" data-sym="' + esc(c.s) + '" aria-current="' + (sel === c.s) + '">' + logo(c.s) + "<span><b>" + esc(c.s) + "</b>" + (held[c.s] ? ' <span class="yf-mut">· ' + held[c.s] + "</span>" : "") + "<small>" + esc(c.n) + '</small></span><span class="yf-rt">' + (have ? mvp(day(c, k), 2) : DASH) + "<small>" + esc(c.c) + "</small></span></button>";
     }).join("") || '<p class="yf-mut" style="padding:14px 0">No company the site follows matches.</p>';
     var keys = Object.keys(missing).filter(function (x) { return P.files[x] && !data[x]; });
     if (keys.length) { var left = keys.length; keys.forEach(function (x) { load(x, function () { if (--left === 0 && tab === "trade") renderList(); }); }); }
@@ -576,7 +583,7 @@
       for (var d = a0; d <= k; d++) { v.push(ret(c, a0, d)); months.push(axisIso(Math.max(d, 0)).slice(0, 7)); }
       var up = v[v.length - 1] >= 0;
       $("tkLogo").innerHTML = logo(c.s); $("tkName").textContent = c.n; $("tkMeta").textContent = c.s + " · " + (c.k || c.c);
-      $("tkPx").innerHTML = mvp(ret(c, k - 1, k), 2) + "<small>at the last close, in US dollars · " + signed(v[v.length - 1] * 100, 1, "%") + " in six months</small>";
+      $("tkPx").innerHTML = mvp(day(c, k), 2) + "<small>at its last close, in US dollars · " + signed(v[v.length - 1] * 100, 1, "%") + " in six months</small>";
       chart($("cvD"), { n: v.length - 1, series: [{ v: v, c: up ? UP : DOWN, w: 2.2, fill: up ? "rgba(31,210,122,.28)" : "rgba(255,75,82,.28)" }], month: function (i) { return months[i]; } });
       var busy = F.orders.some(function (o) { return o.s === c.s; });
       $("tkHave").innerHTML = l ? "You are " + (l.v > 0 ? "long " : "short ") + money(Math.abs(l.v)) + ", " + pct(Math.abs(l.v) / value(), 1) + " of the fund, " + mv(money(l.v - l.cost, true)) + " since " + dayLabel(l.opened) + "." +
