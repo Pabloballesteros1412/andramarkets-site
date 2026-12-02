@@ -488,8 +488,10 @@ secret and run **Deploy profile API** again. Tests: `cd worker && npm test`.
 
 ## Accounts
 
-Readers sign in on `account/` with a link sent to their email; there are no
-passwords. The accounts are kept by **Supabase Auth** (project `andramarkets`,
+Readers create an account on `account/` with an email address and a password,
+and sign in with them. Two emails exist: one to confirm the address of a new
+account, one to reset a forgotten password; both carry a link back to
+`account/`. The accounts are kept by **Supabase Auth** (project `andramarkets`,
 Europe). `assets/account.js` calls its API from the browser, with no library;
 `tools/build_site.py` holds the project's address and its **publishable** key
 (`SUPABASE_URL`, `SUPABASE_KEY`; both are public, and repository variables of
@@ -517,9 +519,13 @@ still keep their data in the browser (PRODUCT.md, Accounts).
    real sender (Resend, Brevo or similar) there, and name it in the privacy
    policy (`tools/legal_content.py`, Hosting and service providers) if it is
    not Supabase itself.
-4. Optional: **Authentication, Emails, Templates.** The "Magic Link" and
-   "Confirm signup" emails are Supabase's defaults; put the Andra Markets
+4. Optional: **Authentication, Emails, Templates.** The "Confirm signup" and
+   "Reset password" emails are Supabase's defaults; put the Andra Markets
    name and wording on both.
+5. Leave **Authentication, Sign In / Providers, Email, Confirm email** on (the
+   default): without it anyone could open an account with somebody else's
+   address. The page asks for 8 characters or more; set the same minimum
+   there (**Minimum password length**), where the default is 6.
 
 ## FRED API key
 
