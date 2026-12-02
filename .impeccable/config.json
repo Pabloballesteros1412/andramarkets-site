@@ -89,6 +89,15 @@
         ],
         "createdAt": "2026-12-02T10:43:49.608Z",
         "reason": "same dense terminal the owner approved (DESIGN.md, The terminal): 11-12px data text"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/proposals/your-fund-terminal.html"
+        ],
+        "createdAt": "2026-12-02T10:45:04.106Z",
+        "reason": "same dense terminal the owner approved (DESIGN.md, The terminal): tight rows and small controls are the look"
       }
     ]
   },
