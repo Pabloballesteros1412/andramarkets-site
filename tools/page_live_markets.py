@@ -37,6 +37,7 @@ def pages(site):
     <header class="page__head">
       <h1 class="page__title">Live Markets</h1>
       <p class="lede">Indices, shares, currencies, commodities, bonds and crypto as they trade, on TradingView's charts.</p>
+      <p class="tv-ask">The quotes and charts on this page are TradingView's, which may set its own cookies. <button type="button" data-ck-allow="tv">Show them</button></p>
     </header>
     <section class="lm-minis-sec" aria-label="The day so far">
       <div class="lm-minis" data-tv-minis></div>

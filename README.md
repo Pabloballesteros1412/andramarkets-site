@@ -658,11 +658,28 @@ Pages → Custom domain**, set `SITE_URL`, and add the domain to
 then run **Deploy profile API** once. Submit `https://<domain>/sitemap.xml`
 in Google Search Console and Bing Webmaster Tools.
 
+## Cookie notice and Google Analytics
+
+`assets/consent.js` (owner-approved mock, 2 Dec 2026) asks on every page, on the first
+visit, before anything that may keep another company's cookies is loaded: a line at the
+foot of the screen with Accept, Decline and Choose, and the screen "Cookies." behind
+Choose and behind "Cookie settings" in every footer. The answer is kept in local storage
+(`andra-consent`) for twelve months. Until the reader allows "Live quotes",
+`assets/markets.js` and `assets/connections.js` load nothing from TradingView.
+
+Google Analytics is off until the repository variable `GA_ID` holds a measurement id
+(`G-...`, from Google Analytics: **Admin, Data streams**; it is public). With it the
+notice gains the line "Measurement", the script is loaded only for readers who allow it,
+the Content Security Policy admits Google, and the privacy policy describes it
+(`PRIVACY_GA` in `tools/legal_content.py`). Advertising and campaign pixels are not built:
+when one is added, give it a line in `LINES` in `consent.js`, load it only on that
+consent, and describe it in the privacy policy and the legal notice first.
+
 ## Visit count (Cloudflare Web Analytics)
 
 The site counts its visits with Cloudflare Web Analytics (owner's choice, 9 Nov
-2026): no cookies and nothing kept in the visitor's browser, so the site still
-needs no cookie banner. It turns on with the repository variable
+2026): no cookies and nothing kept in the visitor's browser, so it needs no consent
+and the cookie notice (below) does not ask about it. It turns on with the repository variable
 `CF_ANALYTICS_TOKEN` (**Settings → Secrets and variables → Actions →
 Variables**). To get the token, go to Cloudflare, **Analytics & Logs → Web
 Analytics → Add a site**, enter `andramarkets.com`, and copy the token from

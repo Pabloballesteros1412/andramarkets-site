@@ -181,14 +181,29 @@ PRIVACY = [
      "<li><b>andra-tracker</b> (local storage): the applications you add to the Application tracker, with "
      "their dates, status, next steps, notes and any contacts you type in. You can export them to a file, "
      "import that file again, or delete them in the tracker or in your browser.</li>"
+     "<li><b>andra-consent</b> (local storage): your answer to the cookie notice and its date, so you are "
+     "not asked again on every page. The answer lasts twelve months; then the notice asks again.</li>"
      "<li><b>andra-arrive</b>, <b>andra-move</b> and <b>andra-opened</b> (session storage): how you moved to "
      "another page and whether the homepage's opening has already played, so pages follow one another "
      "smoothly and the opening is not repeated in full. They are deleted when you close the tab.</li>"
      "</ul>"
-     "<p>Storage that is strictly necessary for a service you request is exempt from consent under Article "
-     "22.2 of the LSSI, so the site shows no cookie banner. You can clear it in your browser settings at "
-     "any time; the site keeps working, and only your progress, results, saved layouts, paper fund and "
-     "tracker entries are reset.</p>"),
+     "<p>Everything in this list is strictly necessary for a service you request, which Article 22.2 of "
+     "Spanish Law 34/2002 (LSSI) exempts from consent. You can clear it in your browser settings at any "
+     "time; the site keeps working, and only your progress, results, saved layouts, paper fund, tracker "
+     "entries and your answer to the cookie notice are reset.</p>"
+     "<p><b>What needs your consent.</b> Content that may keep cookies which are not necessary is not "
+     "exempt, so the site asks first. On your first visit a notice at the foot of the screen offers "
+     "Accept, Decline and Choose, with the same weight, and nothing below is loaded until you allow "
+     "it:</p>"
+     "<ul class=\"ruled\">"
+     "<li><b>Live quotes</b>: TradingView's widgets, which may keep TradingView's own cookies or storage "
+     "inside their frames (see Hosting and service providers, below). Until you allow them no page "
+     "connects to TradingView, and the places where its quotes and charts would be stay empty.</li>"
+     "</ul>"
+     "<p>Declining costs you nothing else: every other page and tool works the same. You can change your "
+     "answer at any time under <a href=\"#storage\" data-ck-open>Cookie settings</a>, at the foot of every "
+     "page, as easily as you gave it. Turning something off takes it out of the page you are on at "
+     "once.</p>"),
 
     ("hosting", "Hosting and service providers",
      "<ul class=\"ruled\">"
@@ -209,12 +224,12 @@ PRIVACY = [
      "<li><b>TradingView</b> (TradingView, Inc., United States) supplies the live quotes, charts, "
      "heatmaps, company figures, screener, quotes table, world economy map and headlines on the <a href=\"../live-markets/\">Live Markets</a> page and the tape of quotes on the "
      "home page. They are TradingView's own widgets, loaded from TradingView into frames on those two "
-     "pages: when you open either page your browser connects to TradingView, which receives your IP "
+     "pages, and only once you have allowed Live quotes in the cookie notice: your browser then connects to TradingView when you open either page, and it receives your IP "
      "address, your browser and device type and the address of the page, and may keep its own cookies or "
      "storage inside its frames, under <a href=\"https://www.tradingview.com/privacy-policy/\" "
      "rel=\"noopener nofollow\">TradingView's privacy policy</a>. Andra Markets sends TradingView nothing "
      "about you and cannot read what its frames keep. The screens of Hedge Fund Data load one TradingView "
-     "chart, in a frame, only when you open their Connections panel, and it is removed when you close the "
+     "chart, in a frame, only when you open their Connections panel and have allowed Live quotes, and it is removed when you close the "
      "panel; for a company, that panel also asks the data service above for the week's headlines by "
      "ticker. No other page loads anything from TradingView.</li>"
      "<li><b>NASA and Esri</b> supply the satellite imagery under the maps of the Hedge Fund Data screens "
@@ -238,7 +253,9 @@ PRIVACY = [
      "us, your message is used only to reply, on the same legitimate interest of answering you, and is "
      "deleted within 12 months of the last message, unless it is needed for a legal claim. If you open an "
      "account, your email address is processed to provide the account you asked for (Article 6(1)(b) "
-     "GDPR) and kept until you delete the account. Writing to us and opening an account are "
+     "GDPR) and kept until you delete the account. What the cookie notice asks about is loaded only "
+     "with your consent (Article 6(1)(a) GDPR and Article 22.2 of the LSSI), which you can withdraw at any "
+     "time under Cookie settings. Writing to us and opening an account are "
      "voluntary: they are the only ways you give us personal data. No decision about you is made by automated "
      "means and no profile of you is built. Providers in the United States receive data under the "
      "safeguards they offer, such as the EU-US Data Privacy Framework or standard contractual "
@@ -285,4 +302,41 @@ PRIVACY_ANALYTICS = {
         "for the periods their own policies set.",
         " The count of visits rests on the same basis: the legitimate interest of knowing, in totals, how "
         "many people read the site and which pages."),
+}
+
+
+
+# Google Analytics, described only when the cookie notice offers it (build_site.py, GA_ID):
+# section id -> [(the text as it stands without it, the text with it)]. They are applied after
+# PRIVACY_ANALYTICS; the build stops if one of the old texts is gone.
+PRIVACY_GA = {
+    "collect": [(
+        "<p>Very little. The site has no advertising and no tracking pixels, and Andra Markets "
+        "sets no cookies.</p>",
+        "<p>Very little. The site has no advertising and no advertising pixels, and Andra Markets sets "
+        "cookies only for the measurement of visits, and only if you allow it (see Cookies and storage, "
+        "below).</p>")],
+    "storage": [(
+        "<p>Andra Markets sets no cookies. A few features",
+        "<p>Andra Markets sets cookies only if you allow Measurement in the cookie notice (see What needs "
+        "your consent, below). Besides those, a few features"), (
+        "would be stay empty.</li>",
+        "would be stay empty.</li>"
+        "<li><b>Measurement</b>: Google Analytics. If you allow it, a script from Google sets the cookies "
+        "<b>_ga</b> and <b>_ga_</b> followed by the site's identifier, which hold a random number that tells "
+        "one browser from another and last up to two years, and reports to Google the pages you open, the "
+        "page you came from, your browser and device type and your approximate location. It shows us how "
+        "many readers come back, how they arrive and which pages they read. We send Google nothing from "
+        "your account, and its signals for advertising and for personalised advertising are switched off. "
+        "If you turn Measurement off, these cookies are deleted.</li>")],
+    "hosting": [(
+        "<li><b>TradingView</b> (TradingView, Inc., United States) supplies",
+        "<li><b>Google Analytics</b> (Google Ireland Limited, Ireland; Google LLC, United States) measures "
+        "the site's visits, only if you allow Measurement in the cookie notice. Your browser then connects "
+        "to Google, which receives your IP address to deliver the script and to place the visit roughly on "
+        "the map; Google states that Analytics does not log or store IP addresses. The measurements are "
+        "kept for at most 14 months, under <a href=\"https://policies.google.com/privacy\" "
+        "rel=\"noopener nofollow\">Google's privacy policy</a>. Without your consent no page connects to "
+        "Google Analytics.</li>"
+        "<li><b>TradingView</b> (TradingView, Inc., United States) supplies")],
 }
