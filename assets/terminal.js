@@ -149,18 +149,20 @@ function check(){
     if(o.ot==='LMT'&&(sd>0?p<=o.price:p>=o.price))at=o.price;
     if((o.ot==='STP'||o.ot==='TRL')&&(sd>0?p>=o.price:p<=o.price))at=p*(1+sd*SLIP);
     if(o.ot==='STL'&&(sd>0?p>=o.price:p<=o.price)){o.ot='LMT';o.price=o.limit;dirty=true;continue}
-    if(at!=null){WO.splice(WO.indexOf(o),1);fill(o.k,sd,o.q,at,o.ot,o)}}
+    if(at!=null){WO.splice(WO.indexOf(o),1);if(fill(o.k,sd,o.q,at,o.ot,o))hold=true}}
   SY.forEach(s=>{const q=P[s.k];if(!q.u)return;const p=px(s.k),L=q.u>0;
     if(q.trail){const n=L?p-q.trail:p+q.trail;q.sl=q.sl==null?n:L?Math.max(q.sl,n):Math.min(q.sl,n)}
-    if(q.sl&&(L?p<=q.sl:p>=q.sl))closePos(s.k,'SL',p*(1-Math.sign(q.u)*SLIP));else if(q.tp&&(L?p>=q.tp:p<=q.tp))closePos(s.k,'TP',q.tp)});
-  for(let i=alerts.length-1;i>=0;i--){const a=alerts[i],p=px(a.k);if(a.up?p>=a.price:p<=a.price){alerts.splice(i,1);toast('Price alert',`${a.k} ${a.up?'rose to':'fell to'} ${F(a.k,a.price)}.`);beep(1040,.1,2)}}
+    if(q.sl&&(L?p<=q.sl:p>=q.sl)){closePos(s.k,'SL',p*(1-Math.sign(q.u)*SLIP));hold=true}else if(q.tp&&(L?p>=q.tp:p<=q.tp)){closePos(s.k,'TP',q.tp);hold=true}});
+  for(let i=alerts.length-1;i>=0;i--){const a=alerts[i],p=px(a.k);if(a.up?p>=a.price:p<=a.price){alerts.splice(i,1);toast('Price alert',`${a.k} ${a.up?'rose to':'fell to'} ${F(a.k,a.price)}.`);beep(1040,.1,2);hold=true}}
   const g=gross(),eq=equity();if(g>0){maxLev=Math.max(maxLev,g/eq);if(eq/g<.25){called=true;toast('MARGIN CALL','Equity under 25% of your positions: everything was closed.',true);beep(200,.3);flatten()}}
 }
 function endDay(){
   const i0=cash*RATE,short=SY.reduce((t,s)=>t+Math.max(0,-P[s.k].u)*px(s.k),0)*BORROW;cash+=i0-short;fin+=i0-short;
   const nDay=WO.filter(o=>o.tif==='DAY').length;if(nDay){for(let i=WO.length-1;i>=0;i--)if(WO[i].tif==='DAY')WO.splice(i,1);dirty=true;toast('Day orders expired',`${nDay} order${nDay>1?'s':''} cancelled at the close.`)}
   eqHist.push(equity());expHist.push(gross()/equity());day++;frac=0;if(day>=DAYS){day=DAYS-1;frac=1;finish()}}
-function advance(dt){let rem=dt;while(rem>1e-9&&!over){const st=Math.min(rem,.04,1-frac);frac+=st;rem-=st;check();if(frac>=1-1e-9)endDay()}}
+// With Auto-pause on, the clock stops at the moment something of yours happens: a fill you were waiting for, or an alert.
+let hold=false,autoPause=false;try{autoPause=localStorage.getItem('andra-term-autopause')==='1'}catch(e){}
+function advance(dt){let rem=dt;hold=false;while(rem>1e-9&&!over&&!(hold&&autoPause)){const st=Math.min(rem,.04,1-frac);frac+=st;rem-=st;check();if(frac>=1-1e-9)endDay()}}
 
 // ---------- chart ----------
 const cv=$('cv'),ctx=cv.getContext('2d'),cv2=$('cv2'),ctx2=cv2.getContext('2d'),PADR=76,PANE=92;
@@ -375,7 +377,7 @@ const sizeQty=()=>{const v=equity()*.2/px(sel);$('qty').value=v>=100?String(Math
 function pick(k){if(!D[k]||k===sel)return;const j=minis.indexOf(k);if(j>=0)minis[j]=sel;sel=k;selDraw=-1;draft=null;sizeQty();if(otype!=='MKT')setType(otype);dirty=true;frame0()}
 
 // ---------- loop ----------
-function frame(t){if(playing&&!over){if(!paused)advance(Math.min(.25,(t-lastT)/1000)*speed);lastT=t;if(!over){draw();if(t-lastUi>110){lastUi=t;ui(t)}}requestAnimationFrame(frame)}}
+function frame(t){if(playing&&!over){if(!paused){advance(Math.min(.25,(t-lastT)/1000)*speed);if(hold&&autoPause&&!over)setPause(true)}lastT=t;if(!over){draw();if(t-lastUi>110){lastUi=t;ui(t)}}requestAnimationFrame(frame)}}
 function frame0(){draw();ui(performance.now())}
 function episodeFor(from,to){let best=null,most=-1;const a=from.getUTCFullYear()*12+from.getUTCMonth(),b=to.getUTCFullYear()*12+to.getUTCMonth();
   (CFG.episodes[primary]||[]).forEach(e=>{const ea=+e.from.slice(0,4)*12+ +e.from.slice(5,7)-1,eb=+e.to.slice(0,4)*12+ +e.to.slice(5,7)-1,o=Math.min(b,eb)-Math.max(a,ea);if(o>most){most=o;best=e}});return best}
@@ -439,6 +441,7 @@ root.querySelectorAll('[data-sp]').forEach(b=>b.onclick=()=>setSpeed(+b.dataset.
 const setPause=v=>{if(!ready)return;paused=v;$('pause').textContent=v?'Resume':'Pause';frame0()};
 $('pause').onclick=()=>setPause(!paused);
 $('step').onclick=()=>{if(!playing||over)return;setPause(true);advance(1-frac);frame0()};
+$('ap').setAttribute('aria-pressed',autoPause);$('ap').onclick=()=>{autoPause=!autoPause;$('ap').setAttribute('aria-pressed',autoPause);try{localStorage.setItem('andra-term-autopause',autoPause?'1':'0')}catch(e){}};
 $('snd').onclick=()=>{sound=!sound;$('snd').setAttribute('aria-pressed',sound);if(sound)beep()};
 root.querySelectorAll('[data-type]').forEach(b=>b.onclick=()=>{type=b.dataset.type;root.querySelectorAll('[data-type]').forEach(x=>x.setAttribute('aria-pressed',x===b));frame0()});
 root.querySelectorAll('[data-tf]').forEach(b=>b.onclick=()=>{tf=+b.dataset.tf;root.querySelectorAll('[data-tf]').forEach(x=>x.setAttribute('aria-pressed',x===b));frame0()});
@@ -483,10 +486,10 @@ addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea')||!$(
   else if(e.key==='Delete'||e.key==='Backspace'){if(selDraw>=0)delDraw()}
   else if(e.key==='Escape')setTool('cursor')
   else if(e.key==='Enter'&&playing)send();
-  else if('1234'.includes(e.key))setSpeed([.5,2,6,25]['1234'.indexOf(e.key)])});
+  else if('123456'.includes(e.key))setSpeed([.05,.3333,.5,2,6,25]['123456'.indexOf(e.key)])});
 addEventListener('resize',frame0);
 // ---------- opening a session ----------
-const NOTE={6:'About a minute at 2 sessions a second.',24:'About four minutes at 2 sessions a second; faster with 6 or 25.',60:'About ten minutes at 2 sessions a second: several cycles.',120:'A full decade: use 6 or 25 sessions a second between decisions.'};
+const NOTE={6:'About a minute at 2 sessions a second; six minutes at a session every 3 seconds.',24:'About four minutes at 2 sessions a second; faster with 6 or 25, slower to watch each session.',60:'About ten minutes at 2 sessions a second: several cycles.',120:'A full decade: use 6 or 25 sessions a second between decisions.'};
 function intro(){
   if(PANIC){root.querySelectorAll('[data-market]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.market===primary));$('pName').textContent='the '+MK[primary].name;
     $('tag').textContent='A hidden crash · '+MK[primary].name;$('lenNote').textContent='Three years from the record high, about six minutes at 2 sessions a second.';return}

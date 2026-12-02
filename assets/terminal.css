@@ -314,6 +314,7 @@
 .term kbd{font-family:inherit;background:none}
 @media (max-width:1100px){
   .term,.term.max{height:auto}
+  .term [data-t="ap"]{display:none}
   .term .rev{grid-template-columns:1fr}
   .term.rev-open .blot{height:auto;max-height:none}
 }

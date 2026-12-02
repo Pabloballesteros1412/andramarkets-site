@@ -2959,7 +2959,7 @@ def terminal_page(kind, sim):
                 "on cash and paid on margin, 1% a year to borrow for shorts. Prices leave out dividends, for you and for the "
                 "benchmark alike. At the close a review sets your session against holding the S&amp;P 500 and reads your trades back."),
                ("Keys: space pauses, the right arrow steps one session, B and S pick the side, Enter sends the order, F flattens, "
-                "X gives the chart the screen, C opens the command line, 1 to 4 set the speed. For information and education "
+                "X gives the chart the screen, C opens the command line, 1 to 6 set the speed, from a session every 20 seconds to 25 a second. With Auto-pause on, the clock stops whenever a working order, a stop or a target fills or an alert goes off. For information and education "
                 "only. Not investment advice.")]
     else:
         chips = "".join(f'<button type="button" data-market="{m["key"]}" aria-pressed="{"true" if i == 0 else "false"}">{html.escape(m["name"].replace(" Composite", ""))}</button>'
@@ -2977,17 +2977,17 @@ def terminal_page(kind, sim):
                ("Prices leave out dividends. Costs and rules are the Trading Simulator's: a 2 basis point spread, 0.02% commission, "
                 "2% a year on cash and margin. Before 1962 the S&amp;P 500 has closes only, so the chart of the older crashes "
                 "has candles without wicks."),
-               "Keys: space pauses, the right arrow steps one session, F sells everything. For information and education only. Not investment advice."]
+               "Keys: space pauses, the right arrow steps one session, F sells everything, 1 to 6 set the speed. Auto-pause stops the clock when an order fills. For information and education only. Not investment advice."]
     inner = f"""<div class="term" id="term" data-game="{kind}">
   <header class="top">
     <div class="tbrand"><h1>{name}</h1><em data-t="tag"></em></div>
     <div class="ttape"><div class="ttape__in" data-t="tape"></div></div>
     <div class="clock" data-t="clock"><i class="tdot"></i><span data-t="clk">Pre-market</span></div>
     <div class="ctl">
-      <span class="mut">Sessions/s</span>
-      <div class="seg" role="group" aria-label="Speed, sessions a second"><button type="button" data-sp="0.5" aria-pressed="false">½</button><button type="button" data-sp="2" aria-pressed="true">2</button><button type="button" data-sp="6" aria-pressed="false">6</button><button type="button" data-sp="25" aria-pressed="false">25</button></div>
+      <div class="seg" role="group" aria-label="Speed"><button type="button" data-sp="0.05" aria-pressed="false" title="A session every 20 seconds">20s</button><button type="button" data-sp="0.3333" aria-pressed="false" title="A session every 3 seconds">3s</button><button type="button" data-sp="0.5" aria-pressed="false" title="A session every 2 seconds">2s</button><button type="button" data-sp="2" aria-pressed="true" title="2 sessions a second">2/s</button><button type="button" data-sp="6" aria-pressed="false" title="6 sessions a second">6/s</button><button type="button" data-sp="25" aria-pressed="false" title="25 sessions a second">25/s</button></div>
       <button type="button" class="kbtn" data-t="step" title="Advance one session (right arrow)">Step</button>
       <button type="button" class="kbtn" data-t="pause" title="Pause or resume (Space)">Pause</button>
+      <button type="button" class="kbtn" data-t="ap" aria-pressed="false" title="Pause when a working order, a stop or a target fills, or an alert goes off">Auto-pause</button>
       <button type="button" class="kbtn" data-t="snd" aria-pressed="true" title="Sound on fills and alerts">Sound</button>
     </div>
   </header>

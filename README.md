@@ -703,4 +703,5 @@ is the same $100,000 in the S&P 500 (the Panic Test: in the market picked),
 never sold, without dividends. The depth of market and the time and sales are
 invented around the price and labelled simulated. Sessions played are kept in
 `localStorage` (`andra-term-games`, `andra-term-panic`), the indicators chosen in
-`andra-term-ind`.
+`andra-term-ind`, Auto-pause in `andra-term-autopause`. The clock runs from a
+session every 20 seconds to 25 sessions a second.
