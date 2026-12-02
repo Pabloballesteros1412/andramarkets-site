@@ -2492,8 +2492,13 @@ FUND_HOW = (
     "The fund starts with $1,000,000 of paper money on the day you start it. A trade buys a company or sells it short, "
     "for an amount in dollars or a share of the fund. It is filled at the company's next close after you place it, not "
     "at the last one, so that a move you have already seen cannot be bought; until then it waits as a pending order "
-    "you can cancel. Buying more of a company you hold adds to the position; a position is closed whole, also at "
-    "the next close.",
+    "you can cancel. Buying more of a company you hold adds to the position; a position is closed whole or by half, "
+    "also at the next close.",
+    "An order can also wait for a move: once the company has fallen, or risen, by a percentage you set since you "
+    "placed it, it is filled at that close. A position can carry a stop loss and a take profit, each a percentage of "
+    "what you paid: the first close that takes its gain or loss past one closes it. The fund works from daily returns, "
+    "not prices, so all of these are percentages, checked once a day. Each position can carry a thesis, a line on why "
+    "you hold it.",
     "Every position is marked each day at its dividend-adjusted close, turned into US dollars at that day's rate. A "
     "short gains what the shares lose and loses what they gain. The value of the fund is its cash plus its longs less "
     "its shorts. The return is the change in that value since the start, beside the S&amp;P 500 and the MSCI World "
@@ -2502,6 +2507,13 @@ FUND_HOW = (
     "rate taken off; the deepest fall is the largest drop from a high to a later low; beta is the fund's sensitivity "
     "to the S&amp;P 500. Those four need twenty sessions before they are shown. Long and short exposure are the "
     "positions' values as a share of the fund; net is one less the other, gross the two together.",
+    "The heat map draws every position as a tile as large as its weight, lit green or red by its move in the fund's "
+    "favour at the last close, over a month or since you bought it: a short is green when the share fell. In Fund "
+    "set-up you name the fund and set four limits of your own, on the largest position, the largest sector, gross and "
+    "net exposure. They do not block a trade: the Overview and the ticket say when one is passed. You also choose the "
+    "fees its figures can be shown after, a share of assets each year and a share of gains above the fund's last "
+    "high, as a real fund charges its investors; the fund itself is never charged. The tear sheet is the fund on one "
+    "page, to print.",
 )
 FUND_LIMITS = (
     "No dealing costs, no cost of borrowing the shares you short, no interest on cash and no margin calls. Gross "
@@ -2515,79 +2527,109 @@ FUND_LIMITS = (
 
 
 def fund_page(risk):
-    """Your fund (simulators/your-fund/, owner-approved mock, 11 Nov 2026): a paper long-short
-    fund the reader runs, kept in the browser. assets/fund.js marks it from the same daily
-    returns as the portfolio analyser."""
+    """Your fund (simulators/your-fund/; owner-approved mock, 2 Dec 2026: docs/proposals/your-fund-terminal.html):
+    a paper long-short fund the reader runs. assets/fund.js marks it from the same daily returns as the portfolio
+    analyser and draws the page; assets/fund.css styles it (DESIGN.md, Your fund)."""
     slug, name, desc = next(x for x in SIMULATORS if x[0] == "your-fund")
     data = pf_data(risk)
     theme, theme_name = TOOL_THEME_OF[slug]
     others = "".join(f'<a class="link" href="../{x[0]}/">{x[1]} {icon("arrow-right")}</a>' for x in SIMULATORS if x[0] != slug)
     if data:
         from lab_data import WORLD
-        cfg = {"companies": data["companies"], "files": data["files"], "asof": data["asof"], "bench": PF_BENCH,
+        companies = []
+        for c in data["companies"]:
+            logo = None if co_slug(c["s"]) == "live" else co_logo(c["s"])  # the logo its company page publishes
+            companies.append(dict(c, g=logo.suffix[1:]) if logo else c)
+        cfg = {"companies": companies, "files": data["files"], "asof": data["asof"], "bench": PF_BENCH,
                "world": WORLD if WORLD in risk["_extra"] else "", "start": FUND_START, "gross": FUND_GROSS}
         payload = json.dumps(cfg, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
         asof = day_med(dt.date.fromisoformat(data["asof"]))
-        tool = f"""<div class="fd" hidden>
-      <section class="fd-new" aria-labelledby="fd-h-new" hidden>
-        <h2 class="pa__h" id="fd-h-new">Start your fund<small>It begins with $1,000,000 of paper money at the latest close. Give it a name.</small></h2>
-        <form class="fd-newform"><div class="fd-field"><label for="fd-name">Name of the fund</label><div class="fd-in"><input id="fd-name" type="text" maxlength="40" autocomplete="off" placeholder="Your fund"></div></div>
-          <button class="btn" type="submit">Start the fund</button>
-          <button class="co-reset" type="button" data-fd="import">Import a copy</button></form>
+        chips = lambda attr, items: "".join(f'<button type="button" {attr}="{v}" aria-pressed="{"true" if on else "false"}">{t}</button>' for v, t, on in items)
+        tool = f"""<div class="yf" data-yf="root" hidden>
+      <section class="yf-new" data-yf="new" aria-labelledby="yf-h-new" hidden>
+        <h2 id="yf-h-new">Start your fund</h2>
+        <p>It begins with $1,000,000 of paper money at the latest close. Give it a name.</p>
+        <form data-yf="newform"><label class="visually-hidden" for="yf-newname">Name of the fund</label>
+          <input id="yf-newname" data-yf="newname" type="text" maxlength="40" autocomplete="off" placeholder="Your fund">
+          <button class="yf-btn" type="submit">Start the fund</button><button class="yf-lnk" type="button" data-act="import">Import a copy</button></form>
       </section>
-      <div class="fd-run" hidden>
-        <section class="fd-top" aria-labelledby="fd-h-rec">
-          <div class="fd-row"><p class="fd-name"><b></b><span></span></p><h2 class="visually-hidden" id="fd-h-rec">The record</h2><p class="fd-period"></p></div>
-          <ul class="fd-kpis" aria-live="polite"></ul>
-        </section>
-        <section class="fd-band" aria-labelledby="fd-h-nav">
-          <div class="fd-band__h"><h2 class="pa__h" id="fd-h-nav">Value of the fund<small>Starting at 100, against the S&amp;P 500 and the MSCI World. Each ring is a trade.</small></h2>
-            <p class="key"><span><i class="k-solid"></i>Your fund</span><span><i class="k-dash"></i>S&amp;P 500</span><span class="fd-key-w"><i class="fd-k-dot"></i>MSCI World</span></p></div>
-          <figure class="pa-fig"><div class="pa-plot fd-plot" role="img" tabindex="0" aria-label="Value of the fund. Use the arrow keys to read each day."></div>
-            <figcaption><p class="dd__read fd-read" aria-live="polite"></p></figcaption></figure>
-        </section>
-        <div class="fd-cols fd-band">
-          <section aria-labelledby="fd-h-trade">
-            <h2 class="pa__h" id="fd-h-trade">New trade<small>Filled at the company's next close, in US dollars.</small></h2>
-            {lab_chips("side", "Side", [("buy", "Buy"), ("short", "Short")], "buy")}
-            <div class="lt-pick"><label for="fd-find">Company</label>
-              <input id="fd-find" type="search" autocomplete="off" spellcheck="false" placeholder="Name or ticker" role="combobox" aria-expanded="false" aria-controls="fd-opts" aria-autocomplete="list">
-              <ul class="lt-opts" id="fd-opts" role="listbox" aria-label="Matching companies" hidden></ul></div>
-            <div class="fd-two">
-              <div class="fd-field"><label for="fd-amt">Amount</label><div class="fd-in"><span aria-hidden="true">$</span><input id="fd-amt" type="number" inputmode="decimal" min="0" step="1000"></div></div>
-              <div class="fd-field"><label for="fd-pct">Or share of the fund</label><div class="fd-in"><input id="fd-pct" type="number" inputmode="decimal" min="0" step="0.5"><span aria-hidden="true">%</span></div></div>
+      <div data-yf="run" hidden>
+        <div class="yf-hd"><div><h2 data-yf="name"></h2><p class="yf-sub" data-yf="sub"></p></div>
+          <div class="yf-acts"><button type="button" class="yf-lnk" data-act="setup">Fund set-up</button><button type="button" class="yf-lnk" data-act="sheet">Tear sheet</button><button type="button" class="yf-btn" data-act="trade">New trade</button></div></div>
+        <dl class="yf-figs" data-yf="figs" aria-live="polite"></dl>
+        <div class="yf-tabs" role="tablist" aria-label="Your fund">
+          <button type="button" role="tab" data-tab="overview" aria-selected="true">Overview</button><button type="button" role="tab" data-tab="trade" aria-selected="false">Trade</button><button type="button" role="tab" data-tab="book" aria-selected="false">Portfolio<span class="yf-cnt" data-yf="nBook"></span></button><button type="button" role="tab" data-tab="analysis" aria-selected="false">Analysis</button></div>
+        <p class="yf-status" role="status" aria-live="polite"></p>
+
+        <div data-pg="overview">
+          <section class="yf-sec" aria-labelledby="yf-h-map">
+            <div class="yf-sh"><h3 id="yf-h-map">The portfolio</h3><p data-yf="heatSub"></p><span class="yf-grow"></span>
+              <div class="yf-chips" role="group" aria-label="Colour by">{chips("data-hm", (("day", "Last close", True), ("month", "A month", False), ("pos", "Since you bought", False)))}</div></div>
+            <div class="yf-heatwrap"><div class="yf-heat" data-yf="heat"></div></div>
+            <p class="yf-key"><span data-yf="keyLo"></span><i></i><span data-yf="keyHi"></span><span>· A tile is as large as the position's weight. For a short, green means the share fell. Choose a tile to trade it.</span></p>
+          </section>
+          <section class="yf-sec yf-cols">
+            <div>
+              <div class="yf-sh"><h3>Value of the fund</h3><span class="yf-grow"></span>
+                <div class="yf-chips" role="group" aria-label="Figures">{chips("data-fee", (("0", "Before fees", True), ("1", "After fees", False)))}</div>
+                <div class="yf-chips" role="group" aria-label="Range">{chips("data-range", (("21", "1M", False), ("63", "3M", False), ("126", "6M", False), ("0", "Since the start", True)))}</div></div>
+              <div class="yf-plot" data-yf="plot"><canvas data-yf="cv" role="img" aria-label="The fund's return against the S&amp;P 500 and the MSCI World"></canvas></div>
+              <p class="yf-read" data-yf="read"></p>
             </div>
-            <p class="fd-est"></p>
-            <button class="btn fd-place" type="button">Place trade</button>
-            <p class="lt-status pa-status fd-status" role="status" aria-live="polite"></p>
-          </section>
-          <section aria-labelledby="fd-h-book">
-            <h2 class="pa__h" id="fd-h-book">The book<small>What the fund holds now, and each position's gain or loss since you opened it.</small></h2>
-            <div class="fd-orders"></div>
-            <div class="fd-tabwrap"><table class="fd-tab fd-book"><thead><tr><th scope="col">Position</th><th scope="col" class="fd-wide">Opened</th><th scope="col">Value</th><th scope="col" class="fd-wide">Of the fund</th><th scope="col" colspan="2">Gain or loss</th><th scope="col"><span class="visually-hidden">Close</span></th></tr></thead><tbody></tbody></table></div>
+            <div><div class="yf-sh"><h3>Exposure</h3></div><div class="yf-ex" data-yf="expo"></div></div>
           </section>
         </div>
-        <div class="fd-cols fd-band">
-          <section aria-labelledby="fd-h-exp">
-            <h2 class="pa__h" id="fd-h-exp">Exposure<small>How much of the fund is at work, and in which direction.</small></h2>
-            <ul class="fd-cells fd-expo"></ul>
-            <div class="fd-gauge" aria-hidden="true"><em></em><i class="fd-gauge__s"></i><i class="fd-gauge__l"></i></div>
-            <p class="fd-gl" aria-hidden="true"><span>100% short</span><span>200% long</span></p>
-          </section>
-          <section aria-labelledby="fd-h-attr">
-            <h2 class="pa__h" id="fd-h-attr">Where the result came from<small>Gains and losses so far, open and closed.</small></h2>
-            <ul class="fd-cells fd-attr"></ul>
+
+        <div data-pg="trade" hidden>
+          <section class="yf-sec yf-trade">
+            <div><div class="yf-sh"><h3>Companies</h3><p data-yf="uniN"></p></div>
+              <label class="visually-hidden" for="yf-find">Find a company</label><input class="yf-find" id="yf-find" data-yf="find" type="text" autocomplete="off" spellcheck="false" placeholder="Find a company">
+              <div class="yf-list" data-yf="uni"></div></div>
+            <div>
+              <p class="yf-empty" data-yf="tkNone">Choose a company at the left to see it and trade it.</p>
+              <div class="yf-tk" data-yf="tk" hidden>
+                <div>
+                  <div class="yf-thead"><span data-yf="tkLogo"></span><div><h3 data-yf="tkName"></h3><p class="yf-mut" data-yf="tkMeta" style="font-size:.875rem;margin:0"></p></div></div>
+                  <p class="yf-px" data-yf="tkPx"></p>
+                  <div class="yf-mini"><canvas data-yf="cvD" role="img" aria-label="The company's return over the last six months, in US dollars"></canvas></div>
+                  <p class="yf-have" data-yf="tkHave"></p>
+                </div>
+                <div>
+                  <div class="yf-fld"><span>Trade</span><div class="yf-chips" role="group" aria-label="Side">{chips("data-side", (("buy", "Buy", True), ("short", "Short", False)))}</div></div>
+                  <div class="yf-two"><div class="yf-fld"><label for="yf-size">Size, % of the fund</label><input id="yf-size" data-yf="size" type="text" inputmode="decimal" value="5"></div>
+                    <div class="yf-fld"><label for="yf-trig">Filled</label><select id="yf-trig" data-yf="trig"><option value="">At its next close</option><option value="fall">Once it has fallen</option><option value="rise">Once it has risen</option></select></div></div>
+                  <div class="yf-fld" data-yf="byRow" hidden><label for="yf-by">By how much, %</label><input id="yf-by" data-yf="by" type="text" inputmode="decimal" value="5"></div>
+                  <div class="yf-two"><div class="yf-fld"><label for="yf-sl">Stop loss, % (optional)</label><input id="yf-sl" data-yf="sl" type="text" inputmode="decimal"></div>
+                    <div class="yf-fld"><label for="yf-tp">Take profit, % (optional)</label><input id="yf-tp" data-yf="tp" type="text" inputmode="decimal"></div></div>
+                  <div class="yf-fld"><label for="yf-th">Thesis: why this position?</label><textarea id="yf-th" data-yf="th" maxlength="160"></textarea></div>
+                  <dl class="yf-sum" data-yf="sum"></dl>
+                  <p class="yf-warn" data-yf="warn"></p>
+                  <button type="button" class="yf-btn" data-yf="go" data-act="place">Buy</button>
+                </div>
+              </div>
+            </div>
           </section>
         </div>
-        <section class="fd-band" aria-labelledby="fd-h-log">
-          <h2 class="pa__h" id="fd-h-log">Trade log<small>Every trade, in order. Nothing can be edited after the fact.</small></h2>
-          <div class="fd-tabwrap"><table class="fd-tab fd-log"><thead><tr><th scope="col">Date</th><th scope="col">Trade</th><th scope="col">Amount</th><th scope="col">Result</th></tr></thead><tbody></tbody></table></div>
-          <div class="fd-acts"><button class="co-reset" type="button" data-fd="export">Export a copy</button><button class="co-reset" type="button" data-fd="import">Import</button><button class="co-reset" type="button" data-fd="reset">Start a new fund</button></div>
-          <p class="lt-status pa-status fd-foot" role="status" aria-live="polite"></p>
-          <p class="report__src">Yahoo Finance daily closes and dollar rates to {asof}, marked in your browser. Paper money: an Andra Markets simulator, not a recommendation.</p>
-        </section>
+
+        <div data-pg="book" hidden>
+          <section class="yf-sec"><div class="yf-sh"><h3>Positions</h3><p>Choose a company to trade it. A thesis is saved as you type.</p></div>
+            <div class="yf-scroll"><table><thead><tr><th scope="col">Position</th><th scope="col" class="yf-rt">Weight</th><th scope="col" class="yf-rt">Value</th><th scope="col" class="yf-rt">Last close</th><th scope="col" class="yf-rt">Gain or loss</th><th scope="col" class="yf-rt">Since bought</th><th scope="col" class="yf-rt">Stop, target</th><th scope="col" class="yf-thc">Thesis</th><th scope="col"></th></tr></thead><tbody data-yf="pos"></tbody></table></div></section>
+          <section class="yf-sec"><div class="yf-sh"><h3>Orders waiting</h3><p data-yf="sOrd"></p></div><div class="yf-scroll" data-yf="ord"></div></section>
+          <section class="yf-sec"><div class="yf-sh"><h3>Trade log</h3><p data-yf="sLog"></p></div><div class="yf-scroll" data-yf="log"></div>
+            <div class="yf-tools"><button type="button" class="yf-lnk" data-act="export">Export a copy</button><button type="button" class="yf-lnk" data-act="import">Import</button><button type="button" class="yf-lnk" data-act="reset">Start a new fund</button></div></section>
+        </div>
+
+        <div data-pg="analysis" hidden>
+          <section class="yf-sec"><div class="yf-sh"><h3>Where the result came from</h3><p>By company, open and closed, in points of the fund's return.</p></div><div class="yf-bars" data-yf="att"></div>
+            <div class="yf-sh" style="margin-top:30px"><h3>By side</h3></div><div class="yf-bars" data-yf="sides"></div></section>
+          <section class="yf-sec"><div class="yf-sh"><h3>Month by month</h3><p>Against the S&amp;P 500.</p></div><div class="yf-scroll" data-yf="mon"></div></section>
+          <section class="yf-sec"><div class="yf-sh"><h3>Risk</h3></div><div data-yf="risk"></div><div class="yf-scroll" data-yf="corr" style="margin-top:22px"></div></section>
+          <section class="yf-sec"><div class="yf-sh"><h3>Fees</h3></div><div data-yf="fees"></div></section>
+        </div>
+        <p class="report__src">Yahoo Finance daily closes and dollar rates to {asof}, marked in your browser. Paper money: an Andra Markets simulator, not a recommendation.</p>
       </div>
-      <input class="fd-file" type="file" accept="application/json,.json" hidden>
+      <div class="yf-dlg" data-yf="dlg" hidden></div>
+      <input class="yf-file" type="file" accept="application/json,.json" hidden>
       <script type="application/json" id="fd-data">{payload}</script>
     </div>
     <noscript><p class="dd__pending">This simulator runs in your browser and needs JavaScript.</p></noscript>"""
@@ -2612,7 +2654,8 @@ def fund_page(risk):
   </div>
 </main>"""
     return shell(title=f"{name}: Andra Markets", desc=desc, body=body, home="../../", base="../../",
-                 path=f"simulators/{slug}/", scripts=("fund.js",) if data else ())
+                 path=f"simulators/{slug}/", scripts=("fund.js",) if data else (),
+                 head=f'\n<link rel="stylesheet" href="../../assets/fund.css?v={ver("fund.css")}">' if data else "")
 
 
 def lab_row(slug, to=""):
