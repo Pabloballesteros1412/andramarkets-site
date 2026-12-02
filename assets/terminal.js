@@ -157,7 +157,8 @@ function flatten(){if(!ready)return;WO.length=0;SY.forEach(s=>closePos(s.k));dir
 function check(){
   for(let i=WO.length-1;i>=0;i--){const o=WO[i],p=px(o.k),sd=o.sd;let at=null;
     if(o.ot==='TRL'){o.price=sd<0?Math.max(o.price,p-o.dist):Math.min(o.price,p+o.dist)}
-    if(o.ot==='LMT'&&(sd>0?p<=o.price:p>=o.price))at=o.price;
+    // a limit fills at its price, or at the market when the market is already better (a stop-limit just turned into a limit)
+    if(o.ot==='LMT'&&(sd>0?p<=o.price:p>=o.price))at=sd>0?Math.min(o.price,p*(1+HALF)):Math.max(o.price,p*(1-HALF));
     if((o.ot==='STP'||o.ot==='TRL')&&(sd>0?p>=o.price:p<=o.price))at=p*(1+sd*SLIP);
     if(o.ot==='STL'&&(sd>0?p>=o.price:p<=o.price)){o.ot='LMT';o.price=o.limit;dirty=true;continue}
     if(at!=null){WO.splice(WO.indexOf(o),1);if(fill(o.k,sd,o.q,at,o.ot,o))hold=true}}

@@ -337,3 +337,6 @@
 .term .rev__riv{margin-bottom:4px}
 .term .rev__riv .you td{color:var(--ink);font-weight:700}
 .term .rev__riv td[title]{text-decoration:underline dotted var(--ink-3);text-underline-offset:3px;cursor:help}
+/* the read-out over the chart wraps on a narrow screen instead of pushing the page sideways */
+.term .vals .head{flex-wrap:wrap;gap:2px 10px}
+.term .plot{overflow:hidden}
