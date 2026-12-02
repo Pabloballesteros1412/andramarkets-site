@@ -21,7 +21,7 @@ import math
 import re
 
 DATA = ("history", "sp500.json")
-SIM = "simulators/trading-simulator/"
+SIM = "simulators/trade-the-history/"
 
 # Where an episode's text measures its fall from a peak in the episode before, or to
 # a low in the episode after, the figures follow the text: (search the peak from,
@@ -214,7 +214,7 @@ def method_section(sim_href, sid="mh-how"):
             f"after, the figures do too: {MEASURED_AS}. Months are calendar months, rounded. Back at the peak is "
             f"the first close at or above the peak's close.</p>"
             f"<p>The text of each episode is the one the "
-            f'<a href="{sim_href}">Trading Simulator</a> shows at the end of a game. '
+            f'<a href="{sim_href}">Trade the History</a> simulator shows at the end of a game. '
             f"For information only. Not investment advice.</p></section>")
 
 
@@ -354,11 +354,11 @@ def episode_page(site, eps, i, rows, m):
         scripts = ()
     start = sim_start(e)
     play = (f'<section aria-labelledby="mh-play"><h2 id="mh-play">Play it</h2>'
-            f"<p>The Trading Simulator replays two years of the S&amp;P 500 from {start:%B %Y}, day by day: stay "
-            f"invested or move to cash, and finish ahead of the index if you can. The game counts dividends, so its "
-            f"figures differ from the price figures here.</p>"
+            f"<p>Trade the History replays two years from {start:%B %Y}, day by day, on a paper trading terminal: "
+            f"$100,000, the S&amp;P 500 and the other markets that traded then, long or short. Finish ahead of simply "
+            f"holding the index if you can.</p>"
             f'<p class="mh__acts"><a class="btn" href="../../{SIM}?m=sp500&amp;g={start.isoformat()}">'
-            f'Play these years in the Trading Simulator {site.icon("arrow-right")}</a></p></section>')
+            f'Play these years in Trade the History {site.icon("arrow-right")}</a></p></section>')
     related = ""
     if e["links"]:
         related = (f'<section aria-labelledby="mh-rel"><h2 id="mh-rel">On Andra Markets</h2><ul class="mh-rel">'

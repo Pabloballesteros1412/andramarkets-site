@@ -177,7 +177,7 @@ record. The daily note is one module among others, not the centrepiece.
   its figures, a quote from the note, the link to the note and Share; an
   archive by date. Nothing beyond the note's figures and words.
 - Market history (`market-history/`, owner-approved sketch, 1 Nov 2026): the
-  Trading Simulator's 36 US episodes since 1928, each with the S&P 500 from
+  36 US episodes of Trade the History (the Trading Simulator until 2 Dec 2026) since 1928, each with the S&P 500 from
   peak to low and back, its fall, months to the low and to recover, the text
   as reviewed for the simulator, and a link to play it. S&P 500 daily closes,
   price only, Yahoo Finance ^GSPC, fetched at deploy.
