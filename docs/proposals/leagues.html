@@ -5,14 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Proposal: Leagues</title>
-<!-- Design proposal, 2 Dec 2026. Mock only: not linked from any real page, and nothing here is saved.
-     The owner asked for leagues on the Trading Simulator's daily challenge: divisions with promotion and
-     relegation, and private leagues among friends; the score is points against the market and the server
-     recomputes every result. The site's own look: black ground, hairlines, no panels, Inter. Red and green
-     only on signed figures. Every name and figure is made up. -->
+<!-- Design proposal, 2 Dec 2026, second pass. Mock only: not linked from any real page, nothing is saved.
+     The owner on the first pass: "muy soso". So the page now reads as a race: divisions named after a
+     horse's gaits (Walk, Trot, Canter, Gallop, and Andra at the top), the week drawn as a track with every
+     player on it, a podium, each player's five sessions as bars, places gained and lost, a countdown, and
+     the glow of Your fund's heat map on the promotion and relegation places. Red and green stay on what
+     rises or falls: points, places, and the two zones (a new exception to approve). Every name and figure
+     is made up. -->
 <style>
 @font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#8a8f92;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52}
+:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#8a8f92;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52;--g:31,210,122;--r:255,75,82}
 *{box-sizing:border-box}
 html{background:#000}
 body{margin:0;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),#000 url("../../assets/space.webp") center top/cover fixed}
@@ -27,22 +29,37 @@ td,dd,.num{font-variant-numeric:tabular-nums}
 .crumbs{font-size:.8125rem;color:var(--ink-3)}
 .lnk{color:var(--ink-2);text-decoration:underline 1px var(--rule-strong);text-underline-offset:.25em;font-size:.875rem}
 .lnk:hover{color:var(--ink);text-decoration-color:var(--ink)}
-.hd{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:36px 0 22px;border-bottom:1px solid var(--rule-strong)}
-.hd h1{font-size:clamp(2rem,4vw,3.25rem);font-weight:700;letter-spacing:-.038em;line-height:1.02;color:var(--ink-head)}
-.hd .sub{font-size:.875rem;color:var(--ink-3);margin-top:10px;max-width:62ch}
-.btn{display:inline-flex;align-items:center;height:44px;padding:0 22px;background:var(--ink);color:#000;font-weight:600;font-size:.9375rem;text-decoration:none}
+.btn{display:inline-flex;align-items:center;height:48px;padding:0 26px;background:var(--ink);color:#000;font-weight:600;font-size:1rem;text-decoration:none}
 .btn:hover{background:#fff}
-.btn--line{background:none;color:var(--ink);border:1px solid var(--rule-strong)}
+.btn--line{height:44px;background:none;color:var(--ink);border:1px solid var(--rule-strong);font-size:.9375rem}
 .btn--line:hover{background:none;border-color:var(--ink)}
-.figs{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;padding:26px 0 30px;border-bottom:1px solid var(--rule)}
+
+/* Hero: the division, large, over a horizon of light */
+.hero{position:relative;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end;padding:44px 0 34px;border-bottom:1px solid var(--rule-strong);overflow:hidden}
+.hero::before{content:"";position:absolute;left:-10%;right:-10%;bottom:-1px;height:170px;background:radial-gradient(60% 100% at 30% 100%,rgba(var(--g),.34),rgba(var(--g),.08) 55%,transparent 75%);pointer-events:none}
+.hero>*{position:relative}
+.eyebrow{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.hero h1{font-size:clamp(3.5rem,10vw,8.5rem);font-weight:800;letter-spacing:-.055em;line-height:.9;color:var(--ink);margin-top:10px}
+.hero h1 small{font-size:1.25rem;font-weight:500;letter-spacing:-.01em;color:var(--ink-2);margin-left:.9rem;vertical-align:top}
+.hero .sub{font-size:1.0625rem;color:var(--ink-2);margin-top:18px;max-width:54ch}
+.hero .sub b{color:var(--ink);font-weight:600}
+.side{text-align:right}
+.clock{font-size:clamp(1.75rem,3.4vw,2.75rem);font-weight:300;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.side p{font-size:.8125rem;color:var(--ink-3);margin:2px 0 16px}
+
+.figs{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;padding:24px 0 28px;border-bottom:1px solid var(--rule)}
 .figs dt{font-size:.8125rem;color:var(--ink-3)}
 .figs dd{font-size:clamp(1.375rem,2.2vw,2rem);font-weight:300;letter-spacing:-.02em;line-height:1.15;margin-top:4px}
 .figs small{display:block;font-size:.8125rem;color:var(--ink-3);font-weight:400;letter-spacing:0;margin-top:4px}
+.flame{display:inline-flex;gap:3px;vertical-align:.12em;margin-left:8px}
+.flame i{width:5px;height:16px;background:var(--ink);display:block}
+.flame i:nth-child(n+8){background:none;border:1px solid var(--ink-3)}
+
 .tabs{display:flex;gap:6px;border-bottom:1px solid var(--rule-strong);margin-top:6px;overflow-x:auto}
 .tabs button{padding:16px 18px 14px;font-size:1.0625rem;font-weight:600;color:var(--ink-3);border-bottom:2px solid transparent;white-space:nowrap}
 .tabs button:hover{color:var(--ink)}
 .tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
-.sh{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin:34px 0 6px}
+.sh{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin:38px 0 6px}
 .sh h2{font-size:1.375rem;font-weight:600;letter-spacing:-.02em;color:var(--ink-head)}
 .sh p{font-size:.875rem;color:var(--ink-3)}
 .sh .grow{flex:1}
@@ -50,56 +67,102 @@ td,dd,.num{font-variant-numeric:tabular-nums}
 .chips button{font-size:.8125rem;color:var(--ink-3);padding:5px 10px;border-bottom:1px solid transparent}
 .chips button:hover{color:var(--ink)}
 .chips button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
-.para{font-size:.9375rem;color:var(--ink-2);max-width:70ch;margin-top:8px}
+.para{font-size:.9375rem;color:var(--ink-2);max-width:70ch;margin-top:10px}
+
+/* The track: every player of the group placed by the week's points */
+.track{position:relative;overflow:hidden;height:150px;margin-top:18px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.track .zone{position:absolute;top:0;bottom:0}
+.track .zdn{left:0;background:linear-gradient(to right,rgba(var(--r),.34),rgba(var(--r),0))}
+.track .zup{right:0;background:linear-gradient(to left,rgba(var(--g),.38),rgba(var(--g),0))}
+.track .zl{position:absolute;top:10px;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase}
+.track .line{position:absolute;top:0;bottom:0;width:1px;background:var(--rule-strong)}
+.track .zero{position:absolute;top:0;bottom:0;border-left:1px dashed var(--rule-strong)}
+.track .dot{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--ink-2);transform:translate(-50%,-50%);opacity:.75}
+.track .dot.me{width:16px;height:16px;background:#fff;opacity:1;box-shadow:0 0 0 5px rgba(255,255,255,.14),0 0 26px 6px rgba(255,255,255,.5)}
+.track .tag{position:absolute;transform:translate(-50%,0);font-size:.8125rem;font-weight:600;white-space:nowrap}
+.track .tag small{display:block;font-size:.8125rem;font-weight:400;color:var(--ink-2);text-align:center}
+.axis{display:flex;justify-content:space-between;font-size:.8125rem;color:var(--ink-3);margin-top:8px}
+.gap{font-size:1.0625rem;margin-top:16px;color:var(--ink-2)}
+.gap b{color:var(--ink);font-weight:600}
+
+/* Podium */
+.podium{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:16px;border-bottom:1px solid var(--rule-strong)}
+.podium div{position:relative;padding:20px 22px 22px;border-left:1px solid var(--rule);overflow:hidden}
+.podium div:first-child{border-left:0;padding-left:0}
+.podium div::before{content:"";position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(to top,rgba(var(--g),.3),rgba(var(--g),0))}
+.podium div:nth-child(2)::before{height:52%;opacity:.75}.podium div:nth-child(3)::before{height:38%;opacity:.55}
+.podium div>*{position:relative}
+.podium .n{font-size:4.5rem;font-weight:800;letter-spacing:-.05em;line-height:.9;color:var(--ink)}
+.podium .who{font-size:1.125rem;font-weight:600;margin-top:10px}
+.podium .pts{font-size:1.75rem;font-weight:300;letter-spacing:-.02em}
+
 table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.9375rem}
 th{font-size:.8125rem;font-weight:400;color:var(--ink-3);text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--rule-strong)}
-td{padding:11px 12px 11px 0;border-bottom:1px solid var(--rule)}
-th.rt,td.rt{text-align:right;padding-right:0;padding-left:12px}
-td.pos{width:52px;color:var(--ink-3)}
-tr.me td{background:rgba(242,243,243,.06)}
-tr.me td:first-child{box-shadow:inset 2px 0 var(--ink);padding-left:10px}
-tr.me .who{font-weight:600}
-tr.zone td{padding:7px 0;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);border-bottom:1px solid var(--rule-strong)}
-.days{display:inline-flex;gap:4px;vertical-align:middle}
-.days i{width:8px;height:8px;border:1px solid var(--ink-3);display:inline-block}
-.days i.on{background:var(--ink);border-color:var(--ink)}
-.cols{display:grid;grid-template-columns:1.6fr 1fr;gap:56px}
-.ladder{list-style:none;padding:0;margin:14px 0 0;border-top:1px solid var(--rule)}
-.ladder li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule);font-size:.9375rem;color:var(--ink-3)}
-.ladder li.on{color:var(--ink);font-weight:600;box-shadow:inset 2px 0 var(--ink);padding-left:12px}
-.ladder small{font-weight:400;color:var(--ink-3);font-size:.8125rem}
+td{padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:middle}
+th.rt,td.rt{text-align:right;padding-right:10px;padding-left:12px}
+td.pos{width:44px;font-weight:600;padding-left:10px}
+td.mv{width:54px;font-size:.8125rem}
+tr.pro{background:linear-gradient(to right,rgba(var(--g),.26),rgba(var(--g),.04) 75%)}
+tr.rel{background:linear-gradient(to right,rgba(var(--r),.26),rgba(var(--r),.04) 75%)}
+tr.me{background:rgba(242,243,243,.1)}
+tr.pro.me{background:linear-gradient(to right,rgba(var(--g),.4),rgba(242,243,243,.12) 75%)}
+tr.me td:first-child{box-shadow:inset 3px 0 #fff}
+tr.me .who{font-weight:700}
+tr.zone td{padding:8px 10px;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--rule-strong);background:none}
+.bars{display:inline-flex;align-items:center;gap:3px;height:26px;vertical-align:middle}
+.bars i{width:7px;display:block;align-self:center;border-radius:1px}
+.bars i.u{background:var(--up-text)}.bars i.d{background:var(--down-text)}
+.bars i.x{height:2px!important;background:var(--ink-3);margin:0!important}
+
+.cols{display:grid;grid-template-columns:1.7fr 1fr;gap:56px}
+.ladder{list-style:none;padding:0;margin:14px 0 0}
+.ladder li{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:12px;padding:13px 0 13px 14px;border-bottom:1px solid var(--rule);color:var(--ink-3);border-left:3px solid transparent}
+.ladder li b{font-size:1.25rem;font-weight:700;letter-spacing:-.02em}
+.ladder li small{font-size:.8125rem}
+.ladder li:nth-child(1) b{font-size:2rem}.ladder li:nth-child(2) b{font-size:1.75rem}.ladder li:nth-child(3) b{font-size:1.5rem}.ladder li:nth-child(4) b{font-size:1.25rem}.ladder li:nth-child(5) b{font-size:1.0625rem}
+.ladder li.on{color:var(--ink);border-left-color:#fff;background:linear-gradient(to right,rgba(242,243,243,.12),transparent)}
+.ladder li.done{color:var(--ink-2)}
+
 .lg{display:grid;grid-template-columns:300px 1fr;gap:56px;margin-top:8px}
 .lglist{border-top:1px solid var(--rule);margin-top:14px}
 .lglist button{display:grid;grid-template-columns:1fr auto;gap:12px;width:100%;text-align:left;padding:13px 8px 13px 0;border-bottom:1px solid var(--rule);font-size:.9375rem}
 .lglist button small{display:block;color:var(--ink-3);font-size:.8125rem}
-.lglist button[aria-current="true"]{box-shadow:inset 2px 0 var(--ink);padding-left:12px;background:rgba(242,243,243,.05)}
+.lglist button b{font-size:1.5rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.lglist button[aria-current="true"]{box-shadow:inset 3px 0 #fff;padding-left:14px;background:rgba(242,243,243,.07)}
 .fld{display:block;margin-top:22px}
 .fld span{display:block;font-size:.8125rem;color:var(--ink-3)}
 .fld input{width:100%;height:44px;background:none;border:0;border-bottom:1px solid var(--rule-strong);font-size:1rem;padding:0}
 .fld input:focus{outline:0;border-bottom-color:var(--ink)}
 .invite{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:.875rem;color:var(--ink-2)}
 .invite code{font-family:inherit;font-size:.875rem;color:var(--ink);border-bottom:1px solid var(--rule-strong);padding-bottom:2px}
+svg.race{display:block;width:100%;height:260px;margin-top:14px;border-bottom:1px solid var(--rule)}
 .note{font-size:.8125rem;color:var(--ink-3);margin-top:28px;max-width:80ch}
-@media (max-width:900px){.wrap{padding:20px 16px 72px}.figs{grid-template-columns:repeat(2,1fr)}.cols,.lg{grid-template-columns:1fr;gap:28px}.hide-s{display:none}}
+@media (max-width:900px){.wrap{padding:20px 16px 72px}.hero{grid-template-columns:1fr}.side{text-align:left}.figs{grid-template-columns:repeat(2,1fr)}.cols,.lg{grid-template-columns:1fr;gap:28px}.hide-s{display:none}.podium .n{font-size:3rem}.podium div{padding:14px 10px 16px}.track .tag small{display:none}}
+@media (prefers-reduced-motion:no-preference){.track .dot.me{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(255,255,255,.08),0 0 34px 10px rgba(255,255,255,.6)}}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <p class="crumbs">Tools / Simulators / Trading Simulator / Leagues &nbsp;·&nbsp; design proposal, every name and figure made up</p>
 
-  <header class="hd">
+  <header class="hero">
     <div>
-      <h1>Leagues</h1>
-      <p class="sub">One hidden session a day, the same for everyone, one attempt each. Your score is how many points you beat that session's market by. Week 49, 30 Nov to 4 Dec 2026.</p>
+      <p class="eyebrow">Week 49 · your division</p>
+      <h1>Canter<small>3 of 5</small></h1>
+      <p class="sub">You are <b>4th of 30</b> and inside the promotion places. Hold them until Friday's close and you go up to <b>Gallop</b>.</p>
     </div>
-    <a class="btn" href="#">Play today's session</a>
+    <div class="side">
+      <div class="clock" id="clock">06:42:10</div>
+      <p>until today's session closes</p>
+      <a class="btn" href="#">Play today's session</a>
+    </div>
   </header>
 
   <dl class="figs">
-    <div><dt>Your division</dt><dd>Division 3</dd><small>group 14 of 22</small></div>
-    <div><dt>Place this week</dt><dd>4th <span class="mut" style="font-size:1rem">of 30</span></dd><small>in the promotion places</small></div>
     <div><dt>Points this week</dt><dd class="up">+6.4</dd><small>three sessions played</small></div>
-    <div><dt>Today</dt><dd>Not played</dd><small>closes at midnight, New York</small></div>
+    <div><dt>Place</dt><dd>4th <span class="up" style="font-size:1rem">▲ 3</span></dd><small>since yesterday</small></div>
+    <div><dt>Streak</dt><dd>7 days<span class="flame" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></dd><small>your best is 12</small></div>
+    <div><dt>Best session</dt><dd class="up">+4.9</dd><small>Tuesday, 6th of 4,180 that day</small></div>
     <div><dt>This year</dt><dd class="up">+41.8</dd><small>312th of 4,180</small></div>
   </dl>
 
@@ -112,31 +175,38 @@ tr.zone td{padding:7px 0;font-size:.75rem;letter-spacing:.08em;text-transform:up
 
   <!-- Your division -->
   <div data-p="div">
+    <div class="sh"><h2>The week so far</h2><p>Canter, group 14 · 30 players, placed by their points</p></div>
+    <div class="track" id="track"></div>
+    <div class="axis"><span>−12 points</span><span>the market, 0</span><span>+15 points</span></div>
+    <p class="gap">You are <b class="up">+1.2</b> clear of 6th place, and <b>2.5</b> behind 3rd.</p>
+
     <div class="cols">
       <div>
-        <div class="sh"><h2>Division 3, group 14</h2><p>30 players · the week ends on Friday's close</p></div>
+        <div class="sh"><h2>The podium</h2></div>
+        <div class="podium" id="podium"></div>
+        <div class="sh"><h2>The table</h2><p>the bars are each player's sessions, Monday to Friday</p></div>
         <table>
-          <thead><tr><th></th><th>Player</th><th class="hide-s">Mon to Fri</th><th class="rt">Today</th><th class="rt">Week</th></tr></thead>
+          <thead><tr><th></th><th></th><th>Player</th><th class="hide-s">Sessions</th><th class="rt">Today</th><th class="rt">Week</th></tr></thead>
           <tbody id="divT"></tbody>
         </table>
       </div>
       <div>
         <div class="sh"><h2>The ladder</h2></div>
         <ol class="ladder">
-          <li>Division 1 <small>the top 120 players</small></li>
-          <li>Division 2 <small>12 groups</small></li>
-          <li class="on">Division 3 <small>22 groups · you</small></li>
-          <li>Division 4 <small>41 groups</small></li>
-          <li>Division 5 <small>everyone starts here</small></li>
+          <li><b>Andra</b><small>the top 120 players</small></li>
+          <li><b>Gallop</b><small>12 groups</small></li>
+          <li class="on"><b>Canter</b><small>22 groups · you are here</small></li>
+          <li class="done"><b>Trot</b><small>41 groups · you left it in week 48</small></li>
+          <li class="done"><b>Walk</b><small>everyone starts here</small></li>
         </ol>
-        <p class="para">Each Friday the first five of every group go up a division and the last five go down. Your week counts your best four sessions of five, so one missed day costs nothing.</p>
+        <p class="para">Each Friday the first five of every group go up and the last five go down. Your week counts your best four sessions of five, so one missed day costs nothing.</p>
         <div class="sh"><h2>Your last weeks</h2></div>
         <table>
           <thead><tr><th>Week</th><th>Division</th><th class="rt">Place</th><th class="rt">Points</th></tr></thead>
           <tbody>
-            <tr><td>48</td><td>Division 4</td><td class="rt">2nd, went up</td><td class="rt up">+9.1</td></tr>
-            <tr><td>47</td><td>Division 4</td><td class="rt">11th</td><td class="rt up">+1.2</td></tr>
-            <tr><td>46</td><td>Division 4</td><td class="rt">17th</td><td class="rt dn">−2.6</td></tr>
+            <tr class="pro"><td style="padding-left:10px">48</td><td>Trot</td><td class="rt">2nd <span class="up">▲ went up</span></td><td class="rt up">+9.1</td></tr>
+            <tr><td style="padding-left:10px">47</td><td>Trot</td><td class="rt">11th</td><td class="rt up">+1.2</td></tr>
+            <tr><td style="padding-left:10px">46</td><td>Trot</td><td class="rt">17th</td><td class="rt dn">−2.6</td></tr>
           </tbody>
         </table>
       </div>
@@ -145,10 +215,11 @@ tr.zone td{padding:7px 0;font-size:.75rem;letter-spacing:.08em;text-transform:up
 
   <!-- Everyone -->
   <div data-p="all" hidden>
-    <div class="sh"><h2>Everyone</h2><p id="allN">4,180 players this year</p><span class="grow"></span>
+    <div class="sh"><h2>Everyone</h2><p>4,180 players this year</p><span class="grow"></span>
       <div class="chips" role="group" aria-label="Period"><button aria-pressed="true" data-per="day">Today</button><button aria-pressed="false" data-per="month">December</button><button aria-pressed="false" data-per="year">2026</button></div></div>
+    <div class="podium" id="podiumAll"></div>
     <table>
-      <thead><tr><th></th><th>Player</th><th class="hide-s">Division</th><th class="rt hide-s">Sessions</th><th class="rt">Points</th></tr></thead>
+      <thead><tr><th></th><th></th><th>Player</th><th class="hide-s">Division</th><th class="rt hide-s">Sessions</th><th class="rt">Points</th></tr></thead>
       <tbody id="allT"></tbody>
     </table>
     <p class="para">The month and the year add up every daily session you played. Today's table opens to you once you have played, so nobody sees a score before trading the session.</p>
@@ -160,9 +231,9 @@ tr.zone td{padding:7px 0;font-size:.75rem;letter-spacing:.08em;text-transform:up
       <div>
         <div class="sh"><h2>Your leagues</h2></div>
         <div class="lglist">
-          <button aria-current="true"><span>Desk 4, Canary Wharf<small>9 players · you are 2nd</small></span><span class="up">+6.4</span></button>
-          <button><span>LSE Finance Society<small>37 players · you are 12th</small></span><span class="up">+6.4</span></button>
-          <button><span>Los del máster<small>5 players · you are 1st</small></span><span class="up">+6.4</span></button>
+          <button aria-current="true"><span>Desk 4, Canary Wharf<small>9 players</small></span><b>2nd</b></button>
+          <button><span>LSE Finance Society<small>37 players</small></span><b>12th</b></button>
+          <button><span>Los del máster<small>5 players</small></span><b>1st</b></button>
         </div>
         <label class="fld"><span>Start a league</span><input type="text" placeholder="Its name" maxlength="40"></label>
         <p style="margin-top:14px"><button class="btn btn--line">Create it</button></p>
@@ -172,8 +243,10 @@ tr.zone td{padding:7px 0;font-size:.75rem;letter-spacing:.08em;text-transform:up
         <div class="sh"><h2>Desk 4, Canary Wharf</h2><p>9 players · started by you</p><span class="grow"></span>
           <div class="chips" role="group" aria-label="Period"><button aria-pressed="false">Today</button><button aria-pressed="true">Week</button><button aria-pressed="false">Month</button><button aria-pressed="false">Year</button></div></div>
         <div class="invite"><span>Invite with this link:</span><code>andramarkets.com/leagues/?join=K7Q2-MXRD</code><button class="lnk">Copy</button><button class="lnk">New code</button></div>
+        <svg class="race" id="race" viewBox="0 0 800 260" role="img" aria-label="The week in this league: each player's points day by day"></svg>
+        <p class="gap">Marta leads you by <b>1.7</b>. You passed Tomás on Wednesday.</p>
         <table>
-          <thead><tr><th></th><th>Player</th><th class="hide-s">Division</th><th class="hide-s">Mon to Fri</th><th class="rt">Week</th></tr></thead>
+          <thead><tr><th></th><th></th><th>Player</th><th class="hide-s">Division</th><th class="hide-s">Sessions</th><th class="rt">Week</th></tr></thead>
           <tbody id="privT"></tbody>
         </table>
         <p style="margin-top:18px"><button class="lnk">Leave this league</button></p>
@@ -187,7 +260,7 @@ tr.zone td{padding:7px 0;font-size:.75rem;letter-spacing:.08em;text-transform:up
     <p class="para"><b>The session.</b> Every day one real session of the US market is drawn, hidden and rebased, the same for everyone. You trade it once in the Trading Simulator: 78 five-minute bars, a paper $100,000.</p>
     <p class="para"><b>The score.</b> Your return on the session less the market's own, in points. Holding the market from the open to the close scores 0. Borrowing more does not help by itself: it adds to losses as much as to gains.</p>
     <p class="para"><b>The check.</b> The simulator sends your orders, not your result. The server replays them over the session's real bars and writes the score itself.</p>
-    <p class="para"><b>Divisions.</b> Five of them. Each week you are placed in a group of 30 in your division; on Friday the first five go up and the last five go down. A week counts your best four sessions.</p>
+    <p class="para"><b>Divisions.</b> Five, named after a horse's gaits: Walk, Trot, Canter, Gallop, and Andra at the top. Each week you are placed in a group of 30; on Friday the first five go up and the last five go down. A week counts your best four sessions.</p>
     <p class="para"><b>Your leagues.</b> Start one, send the link, and the same scores make a table among you: today, the week, the month, the year. Up to 50 players a league, as many leagues as you like.</p>
     <p class="para"><b>Your name.</b> You choose a public name the first time you play. Your email address is never shown.</p>
   </div>
@@ -196,31 +269,56 @@ tr.zone td{padding:7px 0;font-size:.75rem;letter-spacing:.08em;text-transform:up
 </div>
 <script>
 (function(){
-  var names=["quietalpha","m.okafor","deltaone","Ines R.","longgamma","th_eo","basis_point","Saanvi","carry_trade","you","vol_seller","Kasper","nine_to_five","Aiko T.","contango","bid_ask","Lucía","macro_tourist","theta_gang","Emeka","flat_book","P. Lindqvist","duration","Noor","stop_hunt","Yuki","mean_revert","Zofia","oversold","last_look"];
+  var order=["quietalpha","m.okafor","deltaone","you","longgamma","th_eo","basis_point","Saanvi","carry_trade","Ines R.","vol_seller","Kasper","nine_to_five","Aiko T.","contango","bid_ask","Lucía","macro_tourist","theta_gang","Emeka","flat_book","P. Lindqvist","duration","Noor","stop_hunt","Yuki","mean_revert","Zofia","oversold","last_look"];
   var wk=[14.2,11.7,8.9,6.4,6.1,5.2,4.4,3.9,3.1,2.8,2.2,1.9,1.4,0.8,0.3,-0.2,-0.6,-1.1,-1.5,-2.0,-2.4,-2.9,-3.3,-4.0,-4.6,-5.5,-6.1,-7.4,-8.8,-11.3];
+  var mvs=[0,1,-1,3,-2,2,0,4,-1,-3,1,0,2,-2,0,1,-1,0,3,-4,0,1,-1,0,2,-2,0,-1,1,0];
   function sg(v){return '<span class="'+(v>0?"up":v<0?"dn":"")+'">'+(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(1)+"</span>";}
-  function days(n){var h='<span class="days" aria-label="'+n+' of 5 sessions played">';for(var i=0;i<5;i++)h+='<i class="'+(i<n?"on":"")+'"></i>';return h+"</span>";}
-  var order=names.slice();order[3]="you";order[9]="Ines R.";
-  var h="";
+  function mv(n){return n>0?'<span class="up">▲ '+n+"</span>":n<0?'<span class="dn">▼ '+(-n)+"</span>":'<span class="mut">–</span>';}
+  // five sessions as bars: the played ones split the week's points unevenly, the rest a flat tick
+  function daily(total,i,played){var w=[0.5,0.2,0.3,0.15,0.25],a=[],s=0;for(var k=0;k<played;k++){var x=w[(k+i)%5]*(k===1&&i%3===0?-0.35:1);a.push(x);s+=x;}return a.map(function(x){return total*x/(s||1);});}
+  function bars(d){var m=Math.max.apply(null,d.map(Math.abs).concat([2])),h='<span class="bars">';for(var k=0;k<5;k++){if(k>=d.length){h+='<i class="x"></i>';continue;}var px=Math.max(3,Math.round(Math.abs(d[k])/m*13));h+='<i class="'+(d[k]>=0?"u":"d")+'" style="height:'+px+"px;margin-"+(d[k]>=0?"bottom":"top")+":"+px+'px"></i>';}return h+"</span>";}
+  var rows="";
   order.forEach(function(n,i){
-    if(i===5)h+='<tr class="zone"><td colspan="5">↑ Up to Division 2</td></tr>';
-    if(i===25)h+='<tr class="zone"><td colspan="5">↓ Down to Division 4</td></tr>';
-    var me=n==="you",played=me?3:(i%7===0?2:i%5===0?4:3),today=me?null:(i%4===1?null:(wk[i]/3+((i*7)%5-2)*0.4));
-    h+='<tr class="'+(me?"me":"")+'"><td class="pos">'+(i+1)+'</td><td class="who">'+(me?"You (pablo_b)":n)+'</td><td class="hide-s">'+days(played)+'</td><td class="rt">'+(today===null?'<span class="mut">—</span>':sg(today))+'</td><td class="rt">'+sg(wk[i])+"</td></tr>";
+    var me=n==="you",played=me?3:(i%7===0?2:i%5===0?4:3),d=daily(wk[i],i,played),today=me||i%4===1?null:d[d.length-1];
+    if(i===5)rows+='<tr class="zone"><td colspan="6"><span class="up">▲ Up to Gallop</span> above this line</td></tr>';
+    if(i===25)rows+='<tr class="zone"><td colspan="6"><span class="dn">▼ Down to Trot</span> below this line</td></tr>';
+    rows+='<tr class="'+(i<5?"pro ":i>24?"rel ":"")+(me?"me":"")+'"><td class="pos">'+(i+1)+'</td><td class="mv">'+mv(mvs[i])+'</td><td class="who">'+(me?"You (pablo_b)":n)+'</td><td class="hide-s">'+bars(d)+'</td><td class="rt">'+(today===null?'<span class="mut">—</span>':sg(today))+'</td><td class="rt"><b style="font-weight:600">'+sg(wk[i])+"</b></td></tr>";
   });
-  document.getElementById("divT").innerHTML=h;
-  var sets={day:[["gamma_ray","Division 1",1,7.8],["Ines R.","Division 3",1,6.9],["m.okafor","Division 2",1,6.2],["tape_reader","Division 1",1,5.7],["Saanvi","Division 3",1,5.1],["quietalpha","Division 3",1,4.9],["Henrik","Division 4",1,4.4],["deltaone","Division 3",1,4.0]],
-    month:[["gamma_ray","Division 1",2,13.1],["tape_reader","Division 1",2,11.4],["quietalpha","Division 3",2,10.2],["m.okafor","Division 2",2,9.0],["Wen","Division 1",2,8.3],["Ines R.","Division 3",2,7.7],["Henrik","Division 4",1,4.4],["You (pablo_b)","Division 3",1,3.9]],
-    year:[["tape_reader","Division 1",231,412.6],["gamma_ray","Division 1",240,398.2],["Wen","Division 1",219,355.0],["Oluwaseun","Division 1",236,341.9],["m.okafor","Division 2",201,288.4],["first_hour","Division 1",228,280.7],["Camille","Division 2",190,263.3],["quietalpha","Division 3",177,214.8]]};
-  function all(per){document.getElementById("allT").innerHTML=sets[per].map(function(r,i){var me=r[0].indexOf("You")===0;return '<tr class="'+(me?"me":"")+'"><td class="pos">'+(i+1)+'</td><td class="who">'+r[0]+'</td><td class="hide-s mut">'+r[1]+'</td><td class="rt hide-s">'+r[2]+'</td><td class="rt">'+sg(r[3])+"</td></tr>";}).join("")+(per==="year"?'<tr class="zone"><td colspan="5">…</td></tr><tr class="me"><td class="pos">312</td><td class="who">You (pablo_b)</td><td class="hide-s mut">Division 3</td><td class="rt hide-s">64</td><td class="rt">'+sg(41.8)+"</td></tr>":"");}
+  document.getElementById("divT").innerHTML=rows;
+  function podium(el,list){document.getElementById(el).innerHTML=list.map(function(r,i){return '<div><span class="n">'+(i+1)+'</span><p class="who">'+r[0]+'</p><p class="pts">'+sg(r[1])+"</p></div>";}).join("");}
+  podium("podium",[[order[0],wk[0]],[order[1],wk[1]],[order[2],wk[2]]]);
+  // the track
+  var lo=-12,hi=15,T=document.getElementById("track"),X=function(v){return (v-lo)/(hi-lo)*100;};
+  var cut5=(wk[4]+wk[5])/2,cut25=(wk[24]+wk[25])/2,h='<div class="zone zdn" style="width:'+X(cut25)+'%"></div><div class="zone zup" style="width:'+(100-X(cut5))+'%"></div>'+
+    '<div class="line" style="left:'+X(cut25)+'%"></div><div class="line" style="left:'+X(cut5)+'%"></div><div class="zero" style="left:'+X(0)+'%"></div>'+
+    '<span class="zl dn" style="left:10px">▼ Down to Trot</span><span class="zl up" style="right:10px">Up to Gallop ▲</span>';
+  wk.forEach(function(v,i){var me=order[i]==="you",y=me?50:28+((i*37)%11)*7;h+='<span class="dot'+(me?" me":"")+'" style="left:'+X(v)+"%;top:"+y+'%" title="'+order[i]+" "+v+'"></span>';});
+  h+='<span class="tag" style="left:'+X(6.4)+'%;top:62%">You<small>4th · +6.4</small></span><span class="tag mut" style="left:'+X(14.2)+'%;top:62%;font-weight:400">quietalpha<small>1st</small></span>';
+  T.innerHTML=h;
+  // everyone
+  var sets={day:[["gamma_ray","Andra",1,7.8,0],["Ines R.","Canter",1,6.9,0],["m.okafor","Gallop",1,6.2,0],["tape_reader","Andra",1,5.7,0],["Saanvi","Canter",1,5.1,0],["quietalpha","Canter",1,4.9,0],["Henrik","Trot",1,4.4,0],["deltaone","Canter",1,4.0,0]],
+    month:[["gamma_ray","Andra",2,13.1,2],["tape_reader","Andra",2,11.4,-1],["quietalpha","Canter",2,10.2,5],["m.okafor","Gallop",2,9.0,1],["Wen","Andra",2,8.3,-3],["Ines R.","Canter",2,7.7,12],["Henrik","Trot",1,4.4,30],["You (pablo_b)","Canter",1,3.9,-2]],
+    year:[["tape_reader","Andra",231,412.6,0],["gamma_ray","Andra",240,398.2,0],["Wen","Andra",219,355.0,1],["Oluwaseun","Andra",236,341.9,-1],["m.okafor","Gallop",201,288.4,0],["first_hour","Andra",228,280.7,2],["Camille","Gallop",190,263.3,-1],["quietalpha","Canter",177,214.8,-1]]};
+  function all(per){var s=sets[per];podium("podiumAll",s.slice(0,3).map(function(r){return [r[0],r[3]];}));
+    document.getElementById("allT").innerHTML=s.slice(3).map(function(r,i){var me=r[0].indexOf("You")===0;return '<tr class="'+(me?"me":"")+'"><td class="pos">'+(i+4)+'</td><td class="mv">'+mv(r[4])+'</td><td class="who">'+r[0]+'</td><td class="hide-s mut">'+r[1]+'</td><td class="rt hide-s">'+r[2]+'</td><td class="rt"><b style="font-weight:600">'+sg(r[3])+"</b></td></tr>";}).join("")+(per==="year"?'<tr class="zone"><td colspan="6">…</td></tr><tr class="me"><td class="pos">312</td><td class="mv">'+mv(18)+'</td><td class="who">You (pablo_b)</td><td class="hide-s mut">Canter</td><td class="rt hide-s">64</td><td class="rt"><b style="font-weight:600">'+sg(41.8)+"</b></td></tr>":"");}
   all("day");
-  var pv=[["Marta","Division 2",4,8.1],["You (pablo_b)","Division 3",3,6.4],["Tomás","Division 4",5,4.0],["Dev","Division 5",3,1.2],["Sofía","Division 4",2,0.4],["Rui","Division 5",4,-0.9],["Hannah","Division 5",1,-1.8],["Jorge","Division 5",3,-3.7],["Elif","Division 5",0,0]];
-  document.getElementById("privT").innerHTML=pv.map(function(r,i){var me=r[0].indexOf("You")===0;return '<tr class="'+(me?"me":"")+'"><td class="pos">'+(i+1)+'</td><td class="who">'+r[0]+'</td><td class="hide-s mut">'+r[1]+'</td><td class="hide-s">'+days(r[2])+'</td><td class="rt">'+(r[2]?sg(r[3]):'<span class="mut">—</span>')+"</td></tr>";}).join("");
+  // a private league: the week as a race of lines (cumulative points after each session played)
+  var pv=[["Marta","Gallop",[2.1,5.0,4.4,8.1],1],["You (pablo_b)","Canter",[1.9,6.8,6.4],1],["Tomás","Trot",[3.0,2.2,4.9,4.0],-2],["Dev","Walk",[-0.5,0.6,1.2],0],["Sofía","Trot",[1.1,0.4],0],["Rui","Walk",[0.8,-1.4,-0.2,-0.9],1],["Hannah","Walk",[-1.8],-1],["Jorge","Walk",[-1.0,-2.2,-3.7],0],["Elif","Walk",[],0]];
+  document.getElementById("privT").innerHTML=pv.map(function(r,i){var me=r[0].indexOf("You")===0,c=r[2],d=c.map(function(v,k){return v-(k?c[k-1]:0);});return '<tr class="'+(me?"me":"")+'"><td class="pos">'+(i+1)+'</td><td class="mv">'+mv(r[3])+'</td><td class="who">'+r[0]+'</td><td class="hide-s mut">'+r[1]+'</td><td class="hide-s">'+bars(d)+'</td><td class="rt"><b style="font-weight:600">'+(c.length?sg(c[c.length-1]):'<span class="mut">—</span>')+"</b></td></tr>";}).join("");
+  var W=800,H=260,px=function(k){return 40+k*(W-170)/4;},py=function(v){return 24+(9-v)/14*(H-56);},s='<line x1="40" x2="'+(W-130)+'" y1="'+py(0)+'" y2="'+py(0)+'" stroke="rgba(242,243,243,.26)" stroke-dasharray="4 4"/>';
+  ["Mon","Tue","Wed","Thu","Fri"].forEach(function(d,k){s+='<text x="'+px(k)+'" y="'+(H-6)+'" fill="#8a8f92" font-size="13" text-anchor="middle">'+d+"</text>";});
+  pv.forEach(function(r,i){var c=r[2];if(!c.length)return;var me=i===1,lead=i===0,col=me?"#fff":lead?"#1fd27a":"rgba(242,243,243,.32)";
+    s+='<polyline fill="none" points="'+c.map(function(v,k){return px(k)+","+py(v);}).join(" ")+'" stroke="'+col+'" stroke-width="'+(me?3:lead?2:1.2)+'" stroke-linejoin="round"/>';
+    var k=c.length-1;s+='<circle cx="'+px(k)+'" cy="'+py(c[k])+'" r="'+(me?6:3.5)+'" fill="'+(me?"#fff":lead?"#1fd27a":"#8a8f92")+'"/>';
+    if(me||lead||i===2)s+='<text x="'+(px(k)+12)+'" y="'+(py(c[k])+(i===2?16:4))+'" fill="'+(me?"#fff":lead?"#1fd27a":"#a3a8aa")+'" font-size="14" font-weight="'+(me?700:400)+'">'+(me?"You":r[0])+"</text>";});
+  document.getElementById("race").innerHTML=s;
   document.addEventListener("click",function(e){
     var t=e.target.closest("[data-t],[data-per]");if(!t)return;
     if(t.dataset.t){document.querySelectorAll("[data-t]").forEach(function(b){b.setAttribute("aria-selected",b===t?"true":"false");});document.querySelectorAll("[data-p]").forEach(function(p){p.hidden=p.dataset.p!==t.dataset.t;});}
     else{document.querySelectorAll("[data-per]").forEach(function(b){b.setAttribute("aria-pressed",b===t?"true":"false");});all(t.dataset.per);}
   });
+  var left=6*3600+42*60+10,ck=document.getElementById("clock");
+  setInterval(function(){left=Math.max(0,left-1);var p=function(n){return (n<10?"0":"")+n;};ck.textContent=p(Math.floor(left/3600))+":"+p(Math.floor(left%3600/60))+":"+p(left%60);},1000);
 })();
 </script>
 </body>
