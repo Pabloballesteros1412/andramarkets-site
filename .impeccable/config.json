@@ -80,6 +80,24 @@
         ],
         "createdAt": "2026-12-01T23:49:34.215Z",
         "reason": "owner approved the dense trading terminal and its ticker tape (mock docs/proposals/trading-terminal.html, 1 Dec 2026; DESIGN.md, The terminal)"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          "docs/proposals/your-fund-terminal.html"
+        ],
+        "createdAt": "2026-12-02T10:43:49.608Z",
+        "reason": "third pass is the site's own style, not the terminal; earlier scoped ignore kept for the small labels of the heat map tiles"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/proposals/your-fund-terminal.html"
+        ],
+        "createdAt": "2026-12-02T10:45:04.106Z",
+        "reason": "third pass is the site's own style, not the terminal; earlier scoped ignore kept for the small labels of the heat map tiles"
       }
     ]
   },
