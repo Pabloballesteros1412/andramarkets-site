@@ -9,10 +9,11 @@
      The owner on the first two: the terminal's look is wrong for the fund, the layout busy, the charts and
      figures too loud; and it wants an example portfolio with a heat map. So: the site's own look (black
      ground, hairlines, no panels), one calm page, quiet charts and light figures, and a heat map of the
-     portfolio at its centre. Every company, price and trade here is made up and seeded. -->
+     portfolio at its centre. Fourth pass (owner: far more vivid colour, company logos, and the four sections of the second pass back):
+     Overview, Trade, Portfolio, Analysis. The companies and logos are real; every price and trade is made up. -->
 <style>
 @font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#74797c;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52;--heat-up:62,150,112;--heat-down:190,84,88}
+:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#74797c;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52;--heat-up:31,210,122;--heat-down:255,75,82;--blue:#4da3ff;--violet:#b78cff}
 *{box-sizing:border-box}
 html{background:#000}
 body{margin:0;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),#000 url("../../assets/space.webp") center top/cover fixed}
@@ -121,17 +122,48 @@ details>div{padding:0 0 28px}
 .foot{font-size:.8125rem;color:var(--ink-3);padding-top:26px;max-width:70ch}
 @media (max-width:900px){.wrap{padding:20px 16px 72px}.figs{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr;gap:32px}.heat{height:460px}.bars div{grid-template-columns:96px 1fr 60px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.lg{height:26px;width:60px;object-fit:contain;display:block;flex:none;background:#fff;padding:5px 7px;box-sizing:border-box}
+.tile .lg{height:28px;width:68px;margin-bottom:8px}
+.tile.s .lg{height:20px;width:46px;padding:3px 5px;margin-bottom:4px}
+.tile.hot{color:#000}.tile.hot .nm,.tile.hot .wt{color:rgba(0,0,0,.66)}
+.tile .mv{font-weight:500}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--rule-strong);margin-top:6px}
+.tabs button{padding:16px 18px 14px;font-size:1rem;font-weight:600;color:var(--ink-3);border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.tabs .cnt{font-weight:400;color:var(--ink-3);margin-left:7px}
+.trade{display:grid;grid-template-columns:340px minmax(0,1fr);gap:56px}
+.list{max-height:640px;overflow:auto;margin-top:14px;border-top:1px solid var(--rule)}
+.list button{display:grid;grid-template-columns:60px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;padding:11px 8px 11px 0;border-bottom:1px solid var(--rule);font-size:.9375rem}
+.list button:hover,.list button[aria-current="true"]{background:rgba(242,243,243,.05)}
+.list button[aria-current="true"]{box-shadow:inset 2px 0 var(--ink);padding-left:10px}
+.list small{display:block;color:var(--ink-3);font-size:.8125rem}
+.ticket .tk{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px}
+.ticket .thead{display:flex;align-items:center;gap:18px}
+.ticket .thead .lg{height:56px;width:120px;padding:10px 14px}
+.ticket h2{font-size:2rem;font-weight:700;letter-spacing:-.03em}
+.ticket .px{font-size:2.25rem;font-weight:300;letter-spacing:-.02em;margin-top:18px}
+.ticket .px small{font-size:.9375rem;margin-left:10px}
+.ticket .mini{height:300px;position:relative;margin:16px 0 8px}
+.ticket .mini canvas{position:absolute;inset:0;width:100%;height:100%}
+.ticket .btn{width:100%;margin-top:20px}
+.ticket .btn.buy{background:var(--up-text)}.ticket .btn.sell{background:var(--down-text)}
+.posn{display:flex;align-items:center;gap:12px}
+.bars .p{background:var(--up-text)}.bars .n{background:var(--down-text)}
+@media (max-width:900px){.trade,.ticket .tk{grid-template-columns:1fr;gap:28px}.list{max-height:300px}.tabs{overflow-x:auto}.tabs button{padding:14px 12px 12px;white-space:nowrap}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <p class="crumbs"><span>Strategy games / Your fund</span><span class="grow"></span><span>Mock: made-up companies and prices.</span><button class="lnk" id="next">Next close</button><button class="lnk" id="next5">Five closes on</button></p>
+  <p class="crumbs"><span>Strategy games / Your fund</span><span class="grow"></span><span>Mock: real companies and logos, made-up prices.</span><button class="lnk" id="next">Next close</button><button class="lnk" id="next5">Five closes on</button></p>
   <header class="hd">
     <div><h1 id="fName"></h1><p class="sub" id="fSub"></p></div>
     <div class="acts"><button class="lnk" id="bNote">Saved in your account</button><button class="btn" id="bTrade">New trade</button></div>
   </header>
   <dl class="figs" id="figs"></dl>
 
+  <nav class="tabs" role="tablist" aria-label="Your fund"><button role="tab" data-page="overview" aria-selected="true">Overview</button><button role="tab" data-page="trade" aria-selected="false">Trade</button><button role="tab" data-page="book" aria-selected="false">Portfolio<span class="cnt" id="nBook"></span></button><button role="tab" data-page="analysis" aria-selected="false">Analysis</button></nav>
+  <div data-pg="overview">
   <section>
     <div class="sh"><h2>The portfolio</h2><p id="heatSub"></p><span class="grow"></span>
       <div class="chips" role="group" aria-label="Colour by"><button data-hm="day" aria-pressed="true">Today</button><button data-hm="month" aria-pressed="false">A month</button><button data-hm="pos" aria-pressed="false">Since you bought</button></div></div>
@@ -152,27 +184,17 @@ details>div{padding:0 0 28px}
     </div>
   </section>
 
-  <section>
-    <div class="sh"><h2>Positions</h2><p id="posSub"></p></div>
-    <div class="scroll"><table><thead><tr><th>Position</th><th class="rt">Weight</th><th class="rt">Value</th><th class="rt">Today</th><th class="rt">Gain or loss</th><th class="rt">Since bought</th><th class="rt">Held</th><th style="padding-left:28px">Thesis</th></tr></thead><tbody id="pos"></tbody></table></div>
-  </section>
-
-  <details id="dOrd"><summary>Orders waiting <span id="sOrd"></span></summary><div class="scroll" id="ord"></div></details>
-  <details><summary>Where the result came from <span>by position, in points of the fund's return</span></summary><div><div class="bars" id="att"></div></div></details>
-  <details><summary>Month by month <span>against the S&amp;P 500</span></summary><div class="scroll" id="mon"></div></details>
-  <details><summary>Risk <span id="sRisk"></span></summary><div id="risk"></div></details>
-  <details><summary>Trade log <span id="sLog"></span></summary><div class="scroll" id="log"></div></details>
-  <p class="foot">Paper money: a simulator, not a fund and not a recommendation. Orders fill at the company's next close, never at one already known. Andra Markets suggests no trades: every position is your own choice.</p>
-</div>
-
-<div class="scrim" id="scrim" hidden></div>
-<aside class="drawer" id="drawer" hidden aria-label="New trade">
-  <button class="lnk x" id="dX">Close</button>
-  <h2 id="dT"></h2><p class="mut" id="dN" style="font-size:.875rem"></p>
-  <div class="fld"><label for="dCo">Company</label><select id="dCo"></select></div>
-  <p class="px"><span id="dPx"></span><small id="dCh"></small></p>
-  <div class="mini"><canvas id="cvD"></canvas></div>
-  <p class="mut" style="font-size:.8125rem" id="dHave"></p>
+  </div>
+  <div data-pg="trade" hidden>
+    <section class="trade">
+      <div><div class="sh"><h2>Companies</h2><p id="uniN"></p></div><div class="fld" style="margin-top:0"><input id="find" placeholder="Find a company" autocomplete="off" aria-label="Find a company"></div><div class="list" id="uni"></div></div>
+      <div class="ticket" id="drawer"><select id="dCo" hidden></select>
+        <div class="tk"><div>
+          <div class="thead"><span id="dLogo"></span><div><h2 id="dT"></h2><p class="mut" id="dN" style="font-size:.875rem"></p></div></div>
+          <p class="px"><span id="dPx"></span><small id="dCh"></small></p>
+          <div class="mini"><canvas id="cvD"></canvas></div>
+          <p class="mut" style="font-size:.8125rem" id="dHave"></p>
+        </div><div>
   <div class="fld"><span>Trade</span><div class="chips" role="group"><button data-side="1" aria-pressed="true">Buy</button><button data-side="-1" aria-pressed="false">Sell or short</button></div></div>
   <div class="two"><div class="fld"><label for="dSize">Size, % of the fund</label><input id="dSize" inputmode="decimal" value="5"></div>
     <div class="fld"><label for="dType">Filled</label><select id="dType"><option value="MOC">At the next close</option><option value="LMT">At a limit price</option><option value="STP">At a stop price</option></select></div></div>
@@ -182,7 +204,24 @@ details>div{padding:0 0 28px}
   <dl class="sum" id="dSum"></dl>
   <p class="warn" id="dWarn"></p>
   <button class="btn" id="dGo"></button>
-</aside>
+
+        </div></div>
+      </div>
+    </section>
+  </div>
+  <div data-pg="book" hidden>
+    <section><div class="sh"><h2>Positions</h2><p id="posSub"></p></div>
+      <div class="scroll"><table><thead><tr><th>Position</th><th class="rt">Weight</th><th class="rt">Value</th><th class="rt">Today</th><th class="rt">Gain or loss</th><th class="rt">Since bought</th><th class="rt">Held</th><th style="padding-left:28px">Thesis</th></tr></thead><tbody id="pos"></tbody></table></div></section>
+    <section><div class="sh"><h2>Orders waiting</h2><p id="sOrd"></p></div><div class="scroll" id="ord"></div></section>
+    <section><div class="sh"><h2>Trade log</h2><p id="sLog"></p></div><div class="scroll" id="log"></div></section>
+  </div>
+  <div data-pg="analysis" hidden>
+    <section><div class="sh"><h2>Where the result came from</h2><p>By position, in points of the fund's return.</p></div><div class="bars" id="att"></div></section>
+    <section><div class="sh"><h2>Month by month</h2><p>Against the S&amp;P 500.</p></div><div class="scroll" id="mon"></div></section>
+    <section><div class="sh"><h2>Risk</h2><p id="sRisk"></p></div><div id="risk"></div></section>
+  </div>
+  <p class="foot">Paper money: a simulator, not a fund and not a recommendation. Orders fill at the company's next close, never at one already known. Andra Markets suggests no trades: every position is your own choice.</p>
+</div>
 
 <script>
 (()=>{
@@ -199,17 +238,13 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 let seed=20261202;const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
 const gauss=()=>{let u=0,v=0;while(!u)u=rnd();while(!v)v=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)};
 const T=300,START=60,CAP=1e6;
-const SEC=['Technology','Health care','Financials','Consumer','Industrials','Energy','Utilities'];
-const NAMES=[['NVDA','Northvale Devices',0],['MSFT','Meridian Software',0],['AAPL','Alder Apple Systems',0],['ASML','Aster Lithography',0],['ADBE','Adobe Ridge',0],['CRM','Crestmark',0],
- ['LLY','Lillyfield Pharma',1],['NVO','Nordvik Health',1],['PFE','Pfenner Labs',1],['UNH','Unity Health Group',1],['ISRG','Insight Surgical',1],
- ['JPM','Juniper Morgan Bank',2],['GS','Goldstone Partners',2],['HSBA','Harbour & Shanghai Bank',2],['ALV','Alvar Insurance',2],['V','Vantage Payments',2],
- ['AMZN','Amazonia Retail',3],['MC','Maison Clément',3],['KO','Koala Beverages',3],['NKE','Nikel Sportswear',3],['TSLA','Tessel Motors',3],['MCD','McDermot Foods',3],
- ['CAT','Caterham Machinery',4],['SIE','Siegel Works',4],['AIR','Airbridge Aerospace',4],['UPS','Union Parcel',4],['DE','Deerfield Equipment',4],
- ['XOM','Exon Marsh Energy',5],['SHEL','Shellby Energy',5],['TTE','Totalis',5],['SLB','Schlumber Field',5],
- ['NEE','NextEra Grid',6],['IBE','Iberia Power',6],['ENEL','Enelia',6],['DUK','Dukeland Utilities',6],['NG','National Grange',6]];
+const SEC=["Technology", "Health care", "Financials", "Consumer discretionary", "Consumer staples", "Industrials", "Energy", "Utilities"];
+// real companies the site follows, with the logos it already publishes; the prices below are still made up
+const NAMES=[["NVDA", "Nvidia", 0, "nvda", "svg"], ["MSFT", "Microsoft", 0, "msft", "svg"], ["AAPL", "Apple", 0, "aapl", "svg"], ["ASML", "ASML", 0, "asml-as", "png"], ["ADBE", "Adobe", 0, "adbe", "svg"], ["CRM", "Salesforce", 0, "crm", "svg"], ["LLY", "Eli Lilly", 1, "lly", "svg"], ["PFE", "Pfizer", 1, "pfe", "svg"], ["UNH", "UnitedHealth", 1, "unh", "svg"], ["ISRG", "Intuitive Surgical", 1, "isrg", "svg"], ["JPM", "JPMorgan Chase", 2, "jpm", "svg"], ["GS", "Goldman Sachs", 2, "gs", "svg"], ["HSBA", "HSBC", 2, "hsba-l", "png"], ["ALV", "Allianz", 2, "alv-de", "png"], ["V", "Visa", 2, "v", "svg"], ["AMZN", "Amazon", 3, "amzn", "svg"], ["MC", "LVMH", 3, "mc-pa", "png"], ["KO", "Coca-Cola", 4, "ko", "svg"], ["NKE", "Nike", 3, "nke", "svg"], ["TSLA", "Tesla", 3, "tsla", "svg"], ["MCD", "McDonald's", 3, "mcd", "svg"], ["CAT", "Caterpillar", 5, "cat", "svg"], ["SIE", "Siemens", 5, "sie-de", "png"], ["AIR", "Airbus", 5, "air-pa", "png"], ["UPS", "UPS", 5, "ups", "svg"], ["DE", "Deere", 5, "de", "png"], ["XOM", "ExxonMobil", 6, "xom", "svg"], ["SHEL", "Shell", 6, "shel-l", ""], ["TTE", "TotalEnergies", 6, "tte-pa", "png"], ["SLB", "SLB", 6, "slb", "svg"], ["NEE", "NextEra Energy", 7, "nee", "svg"], ["IBE", "Iberdrola", 7, "ibe-mc", "png"], ["ENEL", "Enel", 7, "enel-mi", "png"], ["DUK", "Duke Energy", 7, "duk", "svg"], ["NG", "National Grid", 7, "ng-l", "png"]];
 const mkt=[0],wld=[0],sf=SEC.map(()=>[0]);
 for(let i=1;i<T;i++){const reg=i<150?.0007:i<205?-.0012:.0009;mkt.push(reg+.009*gauss());wld.push(.75*mkt[i]+.004*gauss());sf.forEach(a=>a.push(.006*gauss()))}
-const CO=NAMES.map(([s,n,sec])=>{const beta=.6+rnd()*1.0,idv=.009+rnd()*.012,drift=(rnd()-.45)*.0009,p=[30+rnd()*400];for(let i=1;i<T;i++)p.push(p[i-1]*Math.exp(beta*mkt[i]+.7*sf[sec][i]+drift+idv*gauss()));return {s,n,sec,p}});
+const CO=NAMES.map(([s,n,sec,slug,ext])=>{const beta=.6+rnd()*1.0,idv=.009+rnd()*.012,drift=(rnd()-.45)*.0009,p=[30+rnd()*400];for(let i=1;i<T;i++)p.push(p[i-1]*Math.exp(beta*mkt[i]+.7*sf[sec][i]+drift+idv*gauss()));return {s,n,sec,p,slug,ext}});
+const logo=s=>{const c=BY[s];return c.ext?`<img class="lg" src="https://andramarkets.com/companies/${c.slug}/logo.${c.ext}" alt="" loading="lazy" onerror="this.remove()">`:''};
 const BY={};CO.forEach(c=>BY[c.s]=c);
 const idx=r=>{const o=[100];for(let i=1;i<T;i++)o.push(o[i-1]*Math.exp(r[i]));return o},SPX=idx(mkt),MSCI=idx(wld);
 // the made-up calendar: weekdays back from 1 Dec 2026
@@ -268,7 +303,7 @@ function chart(c,opt){const g=c.getContext('2d'),[W,H]=fit(c,g),a=opt.a,b=opt.b,
   if(!opt.bare){g.font='300 12px Inter, sans-serif';g.textBaseline='middle';const st0=Math.pow(10,Math.floor(Math.log10((hi-lo)/3))),st=[1,2,5,10].map(z=>z*st0).find(z=>(hi-lo)/z<=5);
     for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st){const y=Math.round(Y(v))+.5;g.strokeStyle=v===0?'rgba(242,243,243,.26)':'rgba(242,243,243,.07)';g.beginPath();g.moveTo(0,y);g.lineTo(pw,y);g.stroke();g.fillStyle='#74797c';g.textAlign='right';g.fillText((v>0?'+':v<0?'−':'')+Math.abs(v)+'%',W,y)}
     g.textBaseline='alphabetic';g.textAlign='left';let lm=DAYS[a].getUTCMonth();const few=b-a<80;for(let d=a+1;d<=b;d++){const m=DAYS[d].getUTCMonth();if(m===lm)continue;lm=m;if(!few&&m%2)continue;g.fillStyle='#74797c';g.fillText(MON[m]+(m===0?' '+DAYS[d].getUTCFullYear():''),X(d),H-4)}}
-  opt.series.slice().reverse().forEach(s=>{g.strokeStyle=s.c;g.lineWidth=s.w;g.setLineDash(s.d||[]);g.beginPath();for(let d=a;d<=b;d++)d===a?g.moveTo(X(d),Y(s.f(d))):g.lineTo(X(d),Y(s.f(d)));g.stroke();g.setLineDash([])});
+  opt.series.slice().reverse().forEach(s=>{if(s.fill){const gr=g.createLinearGradient(0,6,0,6+ph);gr.addColorStop(0,s.fill);gr.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gr;g.beginPath();for(let d=a;d<=b;d++)d===a?g.moveTo(X(d),Y(s.f(d))):g.lineTo(X(d),Y(s.f(d)));g.lineTo(X(b),6+ph);g.lineTo(X(a),6+ph);g.fill()}g.strokeStyle=s.c;g.lineWidth=s.w;g.setLineDash(s.d||[]);g.beginPath();for(let d=a;d<=b;d++)d===a?g.moveTo(X(d),Y(s.f(d))):g.lineTo(X(d),Y(s.f(d)));g.stroke();g.setLineDash([])});
   if(opt.hover!=null){const x=Math.round(X(opt.hover))+.5;g.strokeStyle='rgba(242,243,243,.26)';g.setLineDash([2,3]);g.beginPath();g.moveTo(x,6);g.lineTo(x,6+ph);g.stroke();g.setLineDash([])}
   return {a,b,pw}}
 // squarified treemap: [{it,x,y,w,h}] for items with a value v, largest first
@@ -279,29 +314,32 @@ function treemap(items,x,y,w,h){const out=[],rest=items.slice();let total=rest.r
     if(horiz){x+=rw;w-=rw}else{y+=rw;h-=rw}total-=sum}
   return out}
 
-let hm='day',geo=null,dSide=1;
+let hm='day',geo=null,dSide=1;page='overview';
+function go(pg){page=pg;document.querySelectorAll('[data-pg]').forEach(x=>x.hidden=x.dataset.pg!==pg);document.querySelectorAll('[data-page]').forEach(x=>x.setAttribute('aria-selected',x.dataset.page===pg));render()}
+function universe(){const q=$('find').value.trim().toLowerCase(),L=CO.filter(c=>!q||c.s.toLowerCase().includes(q)||c.n.toLowerCase().includes(q));$('uniN').textContent=L.length+' of the companies the site follows';
+  $('uni').innerHTML=L.map(c=>{const ch=(c.p[cur]/c.p[cur-1]-1)*100,p=F.pos[c.s];return `<button data-s="${c.s}" aria-current="${c.s===sel}">${logo(c.s)||'<span></span>'}<span><b style="font-weight:600">${c.s}</b>${p?` <span class="mut">· ${p.u>0?'long':'short'}</span>`:''}<small>${esc(c.n)}</small></span><span class="rt">${fmt(c.p[cur])}<small>${mv(ch)}</small></span></button>`}).join('')||'<p class="mut" style="padding:14px 0">No company matches.</p>'}
 const sorted=()=>Object.keys(F.pos).sort((x,y)=>Math.abs(F.pos[y].u*P(y))-Math.abs(F.pos[x].u*P(x)));
 // a position's move in your favour: a short gains when the share falls
 function moveOf(s){const p=F.pos[s],sg=Math.sign(p.u),px=P(s);return hm==='day'?(px/P(s,cur-1)-1)*100*sg:hm==='month'?(px/P(s,Math.max(p.d0,cur-21))-1)*100*sg:(px/p.cost-1)*100*sg}
-function heat(){const el=$('heat'),W=el.clientWidth,H=el.clientHeight,n=nav(),ks=sorted(),mk=s=>({s,v:Math.abs(F.pos[s].u*P(s))/n*100}),L=ks.filter(s=>F.pos[s].u>0).map(mk),S=ks.filter(s=>F.pos[s].u<0).map(mk),cash=Math.max(0,F.cash/n*100);
+function heat(){const el=$('heat'),W=el.clientWidth,H=el.clientHeight;if(!W)return;const n=nav(),ks=sorted(),mk=s=>({s,v:Math.abs(F.pos[s].u*P(s))/n*100}),L=ks.filter(s=>F.pos[s].u>0).map(mk),S=ks.filter(s=>F.pos[s].u<0).map(mk),cash=Math.max(0,F.cash/n*100);
   const tl=L.reduce((t,i)=>t+i.v,0),ts=S.reduce((t,i)=>t+i.v,0),cw=Math.min(cash,14),all=tl+ts+cw||1,gap=10,use=W-gap*2,wl=use*tl/all,ws=use*ts/all,wc=use*cw/all;
   const scale=hm==='day'?3:hm==='month'?12:40,phone=W<600;let h='';
   const tiles=(items,x0,w,lab)=>{if(!items.length||w<2)return;h+=`<span class="heat__lab" style="left:${x0}px">${lab}</span>`;
-    treemap(items,x0,0,w,H).forEach(t=>{const s=t.it.s,m=moveOf(s),al=Math.min(.62,.1+Math.abs(m)/scale*.52),sz=t.w<54||t.h<34?'xs':t.w<96||t.h<72?'s':'';
-      h+=`<button class="tile ${sz}" data-s="${s}" style="left:${t.x}px;top:${t.y}px;width:${t.w}px;height:${t.h}px;background:linear-gradient(rgba(${+m.toFixed(2)===0?'242,243,243':m>0?'var(--heat-up)':'var(--heat-down)'},${+m.toFixed(2)===0?.06:al}) 0 0),#050607" title="${esc(BY[s].n)}: ${fmt(t.it.v,1)}% of the fund, ${sgn(m,1,'%')}"><span><b>${s}</b><span class="nm">${esc(BY[s].n)}</span></span><span><span class="mv">${sgn(m,1,'%')}</span> <span class="wt">${fmt(t.it.v,1)}%</span></span></button>`})};
+    treemap(items,x0,0,w,H).forEach(t=>{const s=t.it.s,m=moveOf(s),al=Math.min(.95,.22+Math.abs(m)/scale*.73),sz=t.w<54||t.h<34?'xs':t.w<96||t.h<72?'s':'';
+      h+=`<button class="tile ${sz}${al>.6?' hot':''}" data-s="${s}" style="left:${t.x}px;top:${t.y}px;width:${t.w}px;height:${t.h}px;background:linear-gradient(rgba(${+m.toFixed(2)===0?'242,243,243':m>0?'var(--heat-up)':'var(--heat-down)'},${+m.toFixed(2)===0?.06:al}) 0 0),#050607" title="${esc(BY[s].n)}: ${fmt(t.it.v,1)}% of the fund, ${sgn(m,1,'%')}"><span>${logo(s)}<b>${s}</b><span class="nm">${esc(BY[s].n)}</span></span><span><span class="mv">${sgn(m,1,'%')}</span> <span class="wt">${fmt(t.it.v,1)}%</span></span></button>`})};
   tiles(L,0,wl,`Longs ${fmt(tl,0)}%`);tiles(S,wl+gap,ws,`Shorts ${fmt(ts,0)}%`);
   if(wc>2)h+=`<span class="heat__lab" style="left:${wl+ws+gap*2}px">Cash ${fmt(cash,0)}%</span><div class="tile${wc<96?' s':''}" style="left:${wl+ws+gap*2}px;top:0;width:${wc}px;height:${H}px;background:linear-gradient(rgba(242,243,243,.05) 0 0),#050607"><span><b>Cash</b><span class="nm">US dollars</span></span><span><span class="mv">${usd(F.cash)}</span></span></div>`;
   el.innerHTML=h;$('keyLo').textContent='−'+scale+'%';$('keyHi').textContent='+'+scale+'%';
   $('heatSub').textContent=`${ks.length} positions: ${L.length} long, ${S.length} short.`}
 function drawFund(hover){const a=range?Math.max(START,cur-range):START,b0=a===START?CAP:F.nav[a],s0=SPX[a===START?START-1:a],w0=MSCI[a===START?START-1:a],fN=d=>(F.nav[d]/b0-1)*100,fS=d=>(SPX[d]/s0-1)*100,fW=d=>(MSCI[d]/w0-1)*100,at=hover??cur;
-  geo=chart($('cv'),{a,b:cur,hover,series:[{f:fN,c:'#f2f3f3',w:1.6},{f:fS,c:'#74797c',w:1.2,d:[5,4]},{f:fW,c:'#a3a8aa',w:1.2,d:[1,3]}]});
-  $('read').innerHTML=`<span class="mut">${dstr(at)}</span><span><i style="border-color:#f2f3f3"></i>${esc(F.name)} ${mv(fN(at),1)}</span><span><i style="border-color:#74797c;border-top-style:dashed"></i>S&amp;P 500 ${mv(fS(at),1)}</span><span><i style="border-color:#a3a8aa;border-top-style:dotted"></i>MSCI World ${mv(fW(at),1)}</span>`}
+  geo=chart($('cv'),{a,b:cur,hover,series:[{f:fN,c:'#ffffff',w:2.4,fill:'rgba(255,255,255,.16)'},{f:fS,c:'#4da3ff',w:1.8},{f:fW,c:'#b78cff',w:1.8}]});
+  $('read').innerHTML=`<span class="mut">${dstr(at)}</span><span><i style="border-color:#f2f3f3"></i>${esc(F.name)} ${mv(fN(at),1)}</span><span><i style="border-color:#4da3ff;border-top-width:2px"></i>S&amp;P 500 ${mv(fS(at),1)}</span><span><i style="border-color:#b78cff;border-top-width:2px"></i>MSCI World ${mv(fW(at),1)}</span>`}
 function render(){const n=nav(),S=stats(),e=exposure(),ks=sorted(),d1=(n/F.nav[cur-1]-1)*100,tot=(n/CAP-1)*100,vs=(n/CAP-SPX[cur]/SPX[START-1])*100;
   $('fName').textContent=F.name;$('fSub').textContent=`Your fund · started ${dstr(START)} with $1,000,000 of paper money · marked at the close of ${dstr(cur)}`;
   $('figs').innerHTML=[['Value',usd(n),mv(d1)+' today'],['Return',mv(tot,1),'since the start'],['Against the S&P 500',mv(vs,1,' pts'),'S&P 500 '+sgn((SPX[cur]/SPX[START-1]-1)*100,1,'%')],['Sharpe ratio',fmt(S.sharpe),'return for the risk taken'],['Volatility',fmt(S.vol,1)+'%','a year'],['Deepest fall',mv(S.dd,1),'from a high to a low']].map(([a,v,t])=>`<div><dt>${a}</dt><dd>${v}<small>${t}</small></dd></div>`).join('');
   heat();drawFund(null);
   const L=limits();$('expo').innerHTML=[['Long',e.l,200,fmt(e.l,0)+'%',''],['Short',e.s,200,fmt(e.s,0)+'%',''],['Gross: longs plus shorts',L[0][1],L[0][2],fmt(L[0][1],0)+'%','your limit '+L[0][2]+'%'],['Net: longs less shorts',L[1][1],L[1][2],sgn(e.n,0,'%'),'your limit ±'+L[1][2]+'%'],['Largest position',L[2][1],L[2][2],L[2][3].split(' of ')[0],'your limit '+L[2][2]+'%'],['Largest sector',L[3][1],L[3][2],L[3][3].split(' of ')[0],'your limit '+L[3][2]+'%']].map(([a,v,m,t,nt])=>`<div class="${nt&&v>m?'over':''}"><span>${a}</span><em>${t}</em><i><b style="width:${Math.min(100,v/m*100)}%"></b></i>${nt?`<span class="note">${v>m?'Over '+nt:nt}</span>`:''}</div>`).join('');
-  const row=s=>{const p=F.pos[s],px=P(s),v=p.u*px,pl=p.u*(px-p.cost),sg=Math.sign(p.u);return `<tr data-s="${s}"><td><b style="font-weight:600">${s}</b><span class="nm">${esc(BY[s].n)}</span></td><td class="rt">${fmt(Math.abs(v)/n*100,1)}%</td><td class="rt">${usd(Math.abs(v))}</td><td class="rt">${mv((px/P(s,cur-1)-1)*100*sg)}</td><td class="rt"><span class="${cl(pl,0)}">${(Math.round(pl)>0?'+':Math.round(pl)<0?'−':'')+'$'+fmt(Math.abs(pl),0)}</span></td><td class="rt">${mv((px/p.cost-1)*100*sg,1)}</td><td class="rt mut">${cur-p.d0} days</td><td class="mut" style="padding-left:28px">${esc(p.note||'')}</td></tr>`};
+  const row=s=>{const p=F.pos[s],px=P(s),v=p.u*px,pl=p.u*(px-p.cost),sg=Math.sign(p.u);return `<tr data-s="${s}"><td><span class="posn">${logo(s)}<span><b style="font-weight:600">${s}</b><span class="nm">${esc(BY[s].n)}</span></span></span></td><td class="rt">${fmt(Math.abs(v)/n*100,1)}%</td><td class="rt">${usd(Math.abs(v))}</td><td class="rt">${mv((px/P(s,cur-1)-1)*100*sg)}</td><td class="rt"><span class="${cl(pl,0)}">${(Math.round(pl)>0?'+':Math.round(pl)<0?'−':'')+'$'+fmt(Math.abs(pl),0)}</span></td><td class="rt">${mv((px/p.cost-1)*100*sg,1)}</td><td class="rt mut">${cur-p.d0} days</td><td class="mut" style="padding-left:28px">${esc(p.note||'')}</td></tr>`};
   const lg=ks.filter(s=>F.pos[s].u>0),sh=ks.filter(s=>F.pos[s].u<0);
   $('pos').innerHTML=`<tr class="grp"><td colspan="8">Longs</td></tr>${lg.map(row).join('')}<tr class="grp"><td colspan="8">Shorts</td></tr>${sh.map(row).join('')}<tr class="grp"><td colspan="8">Cash</td></tr><tr><td>US dollars</td><td class="rt">${fmt(F.cash/n*100,1)}%</td><td class="rt">${usd(F.cash)}</td><td colspan="5"></td></tr>`;
   $('posSub').textContent='Choose a row to trade the position.';
@@ -315,27 +353,26 @@ function render(){const n=nav(),S=stats(),e=exposure(),ks=sorted(),d1=(n/F.nav[c
   $('risk').innerHTML=`<p style="max-width:66ch;color:var(--ink-2)">The fund has moved ${fmt(S.beta)} for every 1 the S&amp;P 500 moved, with a volatility of ${fmt(S.vol,1)}% a year. On 19 days in 20 its loss in a day has stayed under ${usd(S.varD)}. Its five largest positions are ${fmt(ks.slice(0,5).reduce((t,s)=>t+Math.abs(F.pos[s].u*P(s)),0)/n*100,0)}% of the fund.</p>`;
   $('sLog').textContent=F.log.length+' trades';
   $('log').innerHTML=`<table><thead><tr><th>Date</th><th>Company</th><th>Trade</th><th class="rt">Shares</th><th class="rt">Price</th><th class="rt">Amount</th><th class="rt">Result</th></tr></thead><tbody>${F.log.map(x=>`<tr><td class="mut">${dstr(x.d)}</td><td>${x.s}</td><td>${x.res==null?(x.sd>0?'Bought':'Sold short'):(x.sd>0?'Bought back':'Sold')}${x.how!=='MOC'&&x.how?' · '+x.how:''}</td><td class="rt">${fmt(x.q,0)}</td><td class="rt">${fmt(x.px)}</td><td class="rt">${usd(x.q*x.px)}</td><td class="rt">${x.res==null?'—':mvU(x.res)}</td></tr>`).join('')}</tbody></table>`;
-  if(!$('drawer').hidden)drawer()}
+  $('nBook').textContent=ks.length;if(page==='trade'){universe();drawer()}}
 // ---------- the trade drawer ----------
-function openDrawer(s){if(s)sel=s;$('dCo').value=sel;$('drawer').hidden=$('scrim').hidden=false;$('dOpx').value=P(sel).toFixed(2);drawer();$('dSize').focus()}
-function closeDrawer(){$('drawer').hidden=$('scrim').hidden=true}
+function openDrawer(s){if(s)sel=s;$('dOpx').value=P(sel).toFixed(2);go('trade');scrollTo({top:$('drawer').getBoundingClientRect().top+scrollY-120,behavior:'smooth'})}
+function closeDrawer(){}
 function drawer(){const c=BY[sel],px=P(sel),n=nav(),p=F.pos[sel],ch=(px/P(sel,cur-1)-1)*100,pct=parseFloat($('dSize').value)||0,ot=$('dType').value,have=(p?p.u*px:0)/n*100,w=pct*dSide,after=have+w;
-  $('dT').textContent=c.s;$('dN').textContent=c.n+' · '+SEC[c.sec];$('dPx').textContent=fmt(px);$('dCh').innerHTML=mv(ch)+' <span class="mut">at the last close</span>';
-  chart($('cvD'),{a:Math.max(0,cur-126),b:cur,bare:true,series:[{f:d=>c.p[d],c:'#f2f3f3',w:1.4}]});
+  $('dLogo').innerHTML=logo(sel);$('dT').textContent=c.n;$('dN').textContent=c.s+' · '+SEC[c.sec];$('dPx').textContent=fmt(px);$('dCh').innerHTML=mv(ch)+' <span class="mut">at the last close</span>';
+  {const a0=Math.max(1,cur-126),up=c.p[cur]>=c.p[a0];chart($('cvD'),{a:a0,b:cur,series:[{f:d=>(c.p[d]/c.p[a0]-1)*100,c:up?'#1fd27a':'#ff4b52',w:2.2,fill:up?'rgba(31,210,122,.28)':'rgba(255,75,82,.28)'}]})}
   $('dHave').textContent=p?`You are ${p.u>0?'long':'short'} ${fmt(Math.abs(have),1)}% of the fund, bought at ${fmt(p.cost)}. The line is its last six months.`:'You hold none. The line is its last six months.';
   $('dPxRow').hidden=ot==='MOC';const L=limits({s:sel,w}),bad=L.filter(([a,v,m])=>v>m);
   $('dSum').innerHTML=[['Order',usd(pct/100*n)+', about '+fmt(pct/100*n/px,0)+' shares'],['Position after',Math.abs(after)<.05?'none':(after>0?'Long ':'Short ')+fmt(Math.abs(after),1)+'% of the fund'],['Gross exposure after',fmt(L[0][1],0)+'%']].map(([a,v])=>`<dt>${a}</dt><dd>${v}</dd>`).join('');
   $('dWarn').className='warn'+(bad.length?'':' ok');$('dWarn').textContent=bad.length?'Over your own limit: '+bad.map(x=>x[0].toLowerCase()+', '+x[3]).join('; ')+'. You can still place it.':'Within your limits.';
-  $('dGo').textContent=`${dSide>0?'Buy':have>0&&after>=0?'Sell':'Short'} ${c.s}, ${fmt(pct,1)}% of the fund`;$('dGo').disabled=!pct;
+  $('dGo').textContent=`${dSide>0?'Buy':have>0&&after>=0?'Sell':'Short'} ${c.s}, ${fmt(pct,1)}% of the fund`;$('dGo').disabled=!pct;$('dGo').className='btn '+(dSide>0?'buy':'sell');
   document.querySelectorAll('[data-side]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.side===dSide))}
 $('dCo').innerHTML=CO.map(c=>`<option value="${c.s}">${c.s} · ${esc(c.n)}</option>`).join('');
 $('dCo').onchange=e=>{sel=e.target.value;$('dOpx').value=P(sel).toFixed(2);drawer()};
 ['dSize','dSl','dTp','dOpx'].forEach(id=>$(id).oninput=drawer);$('dType').onchange=drawer;
 document.querySelectorAll('[data-side]').forEach(b=>b.onclick=()=>{dSide=+b.dataset.side;drawer()});
-$('dGo').onclick=()=>{const pct=parseFloat($('dSize').value)||0,ot=$('dType').value;F.orders.unshift({id:++oid,s:sel,sd:dSide,q:pct/100*nav()/P(sel),ot,px:ot==='MOC'?null:parseFloat($('dOpx').value)||P(sel),sl:parseFloat($('dSl').value)||null,tp:parseFloat($('dTp').value)||null,note:$('dNote').value.trim(),placed:cur});$('dNote').value='';closeDrawer();$('dOrd').open=true;render();$('dOrd').scrollIntoView({behavior:'smooth',block:'center'})};
-$('dX').onclick=$('scrim').onclick=closeDrawer;$('bTrade').onclick=()=>openDrawer();
-addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
-document.addEventListener('click',e=>{const t=e.target.closest('[data-s],[data-cancel]');if(!t)return;if(t.dataset.cancel){F.orders.splice(+t.dataset.cancel,1);render()}else openDrawer(t.dataset.s)});
+$('dGo').onclick=()=>{const pct=parseFloat($('dSize').value)||0,ot=$('dType').value;F.orders.unshift({id:++oid,s:sel,sd:dSide,q:pct/100*nav()/P(sel),ot,px:ot==='MOC'?null:parseFloat($('dOpx').value)||P(sel),sl:parseFloat($('dSl').value)||null,tp:parseFloat($('dTp').value)||null,note:$('dNote').value.trim(),placed:cur});$('dNote').value='';go('book');$('ord').scrollIntoView({behavior:'smooth',block:'center'})};
+$('bTrade').onclick=()=>openDrawer();$('find').oninput=universe;document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));
+document.addEventListener('click',e=>{const t=e.target.closest('[data-s],[data-cancel]');if(!t)return;if(t.dataset.cancel){F.orders.splice(+t.dataset.cancel,1);render()}else if(page==='trade'){sel=t.dataset.s;$('dOpx').value=P(sel).toFixed(2);render()}else openDrawer(t.dataset.s)});
 document.querySelectorAll('[data-hm]').forEach(b=>b.onclick=()=>{hm=b.dataset.hm;document.querySelectorAll('[data-hm]').forEach(x=>x.setAttribute('aria-pressed',x===b));heat()});
 document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{range=+b.dataset.r;document.querySelectorAll('[data-r]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawFund(null)});
 $('plot').addEventListener('pointermove',e=>{if(!geo)return;const x=e.clientX-$('plot').getBoundingClientRect().left;drawFund(x>geo.pw?null:Math.max(geo.a,Math.min(geo.b,Math.round(geo.a+x/geo.pw*(geo.b-geo.a)))))});
