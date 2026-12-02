@@ -2600,6 +2600,7 @@ def fund_page(risk):
           <section class="yf-sec yf-trade">
             <div><div class="yf-sh"><h3>Companies</h3><p data-yf="uniN"></p></div>
               <label class="visually-hidden" for="yf-find">Find a company</label><input class="yf-find" id="yf-find" data-yf="find" type="text" autocomplete="off" spellcheck="false" placeholder="Find a company">
+              <div class="yf-chips yf-mkts" role="group" aria-label="Market">{chips("data-mkt", (("all", "All", True),) + tuple((m, l, False) for m, l in RISK_MARKETS))}</div>
               <div class="yf-list" data-yf="uni"></div></div>
             <div>
               <p class="yf-empty" data-yf="tkNone">Choose a company at the left to see it and trade it.</p>
