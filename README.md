@@ -701,7 +701,16 @@ year to borrow for shorts; buying power is twice equity, and a margin call
 closes everything when equity falls under 25% of the positions. The benchmark
 is the same $100,000 in the S&P 500 (the Panic Test: in the market picked),
 never sold, without dividends. The depth of market and the time and sales are
-invented around the price and labelled simulated. Sessions played are kept in
+invented around the price and labelled simulated. At the close the session is
+set against rivals on the same days: holding the benchmark; the 200-day rule
+(in the benchmark while it closed above its 200-day average the day before, in
+cash at 2% a year while below, 0.03% a switch); every market on the watchlist
+in equal parts, rebalanced each session; and, in the Trading Simulator, 1,000
+random traders who each take the player's closed trades again, with their
+size against the account, their length and their side, on random days and
+markets. Beating 900 of them reads Skill, anything less Luck; that test counts
+the trades' results after commissions, not interest. Before the period is
+named the player is asked which years it was, among four. Sessions played are kept in
 `localStorage` (`andra-term-games`, `andra-term-panic`), the indicators chosen in
 `andra-term-ind`, Auto-pause in `andra-term-autopause`. The clock runs from a
 session every 20 seconds to 25 sessions a second.

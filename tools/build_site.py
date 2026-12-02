@@ -2957,7 +2957,9 @@ def terminal_page(kind, sim):
                 "there is no volume before 1950."),
                ("Costs: a spread of 2 basis points, 0.02% commission with a $1 minimum, 0.03% slippage on stops, 2% a year earned "
                 "on cash and paid on margin, 1% a year to borrow for shorts. Prices leave out dividends, for you and for the "
-                "benchmark alike. At the close a review sets your session against holding the S&amp;P 500 and reads your trades back."),
+                "benchmark alike. At the close you are asked which years these were; then the chart shows its real dates and a review sets "
+                "your session against holding the S&amp;P 500, a 200-day rule, every market in equal parts and 1,000 random traders "
+                "who take your trades again on random days: beat 900 of them and it was skill."),
                ("Keys: space pauses, the right arrow steps one session, B and S pick the side, Enter sends the order, F flattens, "
                 "X gives the chart the screen, C opens the command line, 1 to 6 set the speed, from a session every 20 seconds to 25 a second. With Auto-pause on, the clock stops whenever a working order, a stop or a target fills or an alert goes off. For information and education "
                 "only. Not investment advice.")]
@@ -2972,8 +2974,9 @@ def terminal_page(kind, sim):
                 "fall of 25% or more on record. You are not told which. The terminal runs forward for three years. Sell when "
                 "you can't take any more and buy back when you are ready, as often as you like, with every order type of the "
                 "Trading Simulator. The other markets that traded then are on the watchlist too."),
-               ("Your rival is holding on: the same $100,000, never sold. At the close you see what your decisions cost or earned, "
-                "how deep the fall went and how long the market took to regain its high."),
+               ("Your rival is holding on: the same $100,000, never sold. At the close you are asked which crash it was; then you see "
+                "what your decisions cost or earned, how deep the fall went, how long the market took to regain its high, and what "
+                "a 200-day rule would have done."),
                ("Prices leave out dividends. Costs and rules are the Trading Simulator's: a 2 basis point spread, 0.02% commission, "
                 "2% a year on cash and margin. Before 1962 the S&amp;P 500 has closes only, so the chart of the older crashes "
                 "has candles without wicks."),
@@ -3031,8 +3034,10 @@ def terminal_page(kind, sim):
             <div class="ov" data-t="end" hidden><div>
               <p class="eb">Closing bell</p>
               <div class="res" data-t="endRes" id="term-end" tabindex="-1"></div>
-              <p data-t="endTxt"></p>
-              <button type="button" class="start" data-t="again">New session</button><button type="button" class="start" data-t="toRev">Read the review</button>
+              <p data-t="endSum"></p>
+              <div class="guess" data-t="guess"><p data-t="guessQ"></p><div class="seg" data-t="guessOpts"></div><button type="button" class="gskip" data-t="guessSkip">Just tell me</button></div>
+              <div data-t="endMore" hidden><p data-t="endTxt"></p>
+              <button type="button" class="start" data-t="again">New session</button><button type="button" class="start" data-t="toRev">Read the review</button></div>
             </div></div>
           </div>
           <div class="subs" data-t="subs" hidden><canvas data-t="cv2" aria-hidden="true"></canvas></div>
