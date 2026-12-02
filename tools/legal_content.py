@@ -8,7 +8,7 @@ Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
 LEGAL_UPDATED = "2026-11-29"
-PRIVACY_UPDATED = "2026-11-29"
+PRIVACY_UPDATED = "2026-12-02"
 
 LEGAL = [
     ("publisher", "Who publishes this site",
@@ -137,18 +137,32 @@ PRIVACY = [
      "<a href=\"mailto:andramarkets@gmail.com\">andramarkets@gmail.com</a>. The site collects almost no "
      "personal data (see below).</p>"),
 
+    ("account", "Your account",
+     "<p>An account is optional: every page and tool on the site works without one. If you open one on the "
+     "<a href=\"../account/\">account page</a>, we keep the email address you give, the date the account "
+     "was created and the last time you signed in. We ask for nothing else: no name, no password and no "
+     "payment details.</p>"
+     "<p>Your address is used only to sign you in: each time you ask, we send it an email with a link, and "
+     "nothing else. It is not used for a newsletter or for marketing, and it is not shared or sold.</p>"
+     "<p>You can delete your account at any time on the account page (Delete my account). The account and "
+     "its email address are then removed at once.</p>"),
+
     ("collect", "What we collect",
-     "<p>Very little. The site has no accounts, no advertising and no tracking pixels, and Andra Markets "
+     "<p>Very little. The site has no advertising and no tracking pixels, and Andra Markets "
      "sets no cookies.</p>"
-     "<p>The site does not collect email addresses. If a newsletter launches, this policy will name the "
+     "<p>The site collects an email address only if you open an account (see Your account, above). If a newsletter launches, this policy will name the "
      "newsletter platform and explain how your address is used before any address is collected.</p>"),
 
     ("storage", "Cookies and storage on your device",
      "<p>Andra Markets sets no cookies. A few features keep a small note in your browser's storage so they "
-     "work as you expect. Each one stays on your device, is never sent to us or to anyone else and is used "
-     "only for the feature you are using. Only the Application tracker can hold personal details, and only "
-     "those you type into it:</p>"
+     "work as you expect. Each one stays on your device and is used only for the feature you are using. "
+     "None is sent to us or to anyone else, except the sign-in note of an account, which your browser "
+     "presents to the accounts service to show that you are signed in. Besides that note, only the "
+     "Application tracker can hold personal details, and only those you type into it:</p>"
      "<ul class=\"ruled\">"
+     "<li><b>andra-session</b> (local storage): only if you sign in to an account. It keeps you signed in "
+     "on this device: your email address and the keys of your session. Signing out or deleting the "
+     "account removes it.</li>"
      "<li><b>andra-tq-</b> and <b>andra-md-</b> followed by the topic (local storage): your progress on the "
      "practice cards and your best score in the mental maths drill on the technical training pages.</li>"
      "<li><b>andra-sim-games</b>, <b>andra-panic-games</b> and <b>andra-fed-games</b> (local storage): your "
@@ -181,6 +195,10 @@ PRIVACY = [
      "GitHub's privacy statement.</li>"
      "<li><b>Gmail</b> (Google) hosts the Andra Markets mailbox: if you write to us, your message and "
      "address are stored there, under Google's privacy policy.</li>"
+     "<li><b>Supabase</b> (Supabase, Inc., United States) keeps the accounts, on servers in Europe: the "
+     "email address of each account, when it was created and when it last signed in. It also sends the "
+     "sign-in emails. When you sign in, your browser connects to it and it processes your IP address to "
+     "answer and to limit excessive requests. Nothing is sent to it unless you use the account page.</li>"
      "<li><b>Cloudflare Workers</b> (Cloudflare, Inc., United States) runs the Andra Markets data service "
      "behind the company pages. When you look up a company, the ticker or the words you type in the search "
      "box are passed to Finnhub and Financial Modeling Prep to fetch its figures; no personal data is sent "
@@ -216,8 +234,10 @@ PRIVACY = [
      "<p>Server data is processed for the legitimate interest of delivering a secure website (Article "
      "6(1)(f) GDPR), and kept by the providers above for the periods their own policies set. If you email "
      "us, your message is used only to reply, on the same legitimate interest of answering you, and is "
-     "deleted within 12 months of the last message, unless it is needed for a legal claim. Writing to us is "
-     "voluntary: it is the only way you give us personal data. No decision about you is made by automated "
+     "deleted within 12 months of the last message, unless it is needed for a legal claim. If you open an "
+     "account, your email address is processed to provide the account you asked for (Article 6(1)(b) "
+     "GDPR) and kept until you delete the account. Writing to us and opening an account are "
+     "voluntary: they are the only ways you give us personal data. No decision about you is made by automated "
      "means and no profile of you is built. Providers in the United States receive data under the "
      "safeguards they offer, such as the EU-US Data Privacy Framework or standard contractual "
      "clauses.</p>"),

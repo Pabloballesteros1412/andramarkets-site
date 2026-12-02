@@ -350,6 +350,15 @@ Dashboard tiles, question cards and the chart of the day's figure carry one `--r
 - **From one section to another:** a view transition across pages (`VIEW_TRANSITION`, type `section`; Chrome, Edge and Safari, others change page as before). The header keeps its place, the page going fades and the next one rises into place; from the open menu, the section's name flies into the new page's title. `assets/site.js` leaves `andra-move` in `sessionStorage` for it.
 - **Fallbacks:** reduced motion, a link opened in a new tab or window, and a PDF all go straight to the page.
 
+### Account (`account/`, owner-approved mock, 2 Dec 2026)
+- **One screen in the homepage's language** (`home.css`, `account.css`), not an inner page: the homepage's bar, a headline centred over the horizon of light, and at the foot the copyright on the left and Privacy and cookies on the right. No rules, no columns, no footer. The owner turned down a first sketch built as an inner page ("mucho mas clean, inspirate en la portada").
+- **The horizon** is the homepage's first screen, still (`assets/horizon.js`): no particles, no opening. Without WebGL the words stand on the space.
+- **Four screens, one at a time** (`assets/account.js`), each a headline with a full stop or a question mark: "Sign in." (one field, Email, centred on a 1px line 340px wide, placeholder in ink-3; the action Continue; one line in ink-3 at 0.8125rem: "No password. We email you a link; the first one creates your account."), "Check your email." (a line in ink-2 with the address; Send it again; "Use another email" as quiet words), "Your account." (the address in ink-2; four plain links at 1.0625rem/300 in ink-2: Application tracker, Your fund, Trading Simulator, Interview simulator; Sign out) and "Delete your account?" (a line in ink-2; Delete it; "Keep it" as quiet words). Messages replace the ink-3 line.
+- **Actions** are the homepage's `.go`: uppercase words and the long arrow. One per screen.
+- **Delete my account** sits in the foot line, before Privacy and cookies, only when signed in.
+- **In the header, everywhere:** one more word after Contact: "Sign in", or "Account" for a signed-in reader (set in the page's head before the first paint, so it never flickers). On the homepage and the account page it is the last word of the bar and of the phone menu; on inner pages it follows Contact us in the bar and in the footer.
+- On phones the four links stack. The page is kept out of search engines and the sitemap.
+
 ### Page not found (`404.html`, owner-approved sketch, 30 Nov 2026)
 - GitHub Pages serves it for any address that does not exist, at any depth, so every address in it starts from the root (`base="/"`). The inner-page look: the title "This page does not exist", a lede, "Search the site" (a word with an arrow, a `button.link` with no box, shown only with JS, which opens the header's search), then six hairline rows from `note-list` (title, a line of description, arrow): Home, Close notes, Calendar, Dashboards, Companies, Lab. Kept out of the sitemap.
 

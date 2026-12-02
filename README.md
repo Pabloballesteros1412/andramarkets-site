@@ -486,6 +486,41 @@ GitHub Pages address. Optional: bind a KV namespace `STALE`
 good answer, marked with its date. To change a key, update the repository
 secret and run **Deploy profile API** again. Tests: `cd worker && npm test`.
 
+## Accounts
+
+Readers sign in on `account/` with a link sent to their email; there are no
+passwords. The accounts are kept by **Supabase Auth** (project `andramarkets`,
+Europe). `assets/account.js` calls its API from the browser, with no library;
+`tools/build_site.py` holds the project's address and its **publishable** key
+(`SUPABASE_URL`, `SUPABASE_KEY`; both are public, and repository variables of
+the same names override them). The secret key is never used by the site: do
+not write it anywhere in this repo.
+
+The session is kept in the reader's browser (`localStorage`, `andra-session`).
+Every page's head reads it before the first paint to say "Account" instead of
+"Sign in" in the header. An account is the sign-in alone for now: the tools
+still keep their data in the browser (PRODUCT.md, Accounts).
+
+### One-time setup (Supabase web UI)
+
+1. **Authentication, URL Configuration.** Set **Site URL** to the address of
+   the account page on the live site (for example
+   `https://<your-domain>/account/`) and add the same address under
+   **Redirect URLs**. The emailed link sends the reader back there; an address
+   that is not listed is refused and the reader lands on Supabase's default.
+2. **SQL Editor.** Paste `docs/accounts.sql` and run it once. It adds the
+   function behind "Delete my account". Until it runs, that button answers
+   "We could not delete it" and nothing is deleted.
+3. **Authentication, Emails, SMTP Settings.** Supabase's built-in sender is
+   for testing only: it delivers to the project's own team members and only a
+   few messages an hour. Before telling readers about accounts, connect a
+   real sender (Resend, Brevo or similar) there, and name it in the privacy
+   policy (`tools/legal_content.py`, Hosting and service providers) if it is
+   not Supabase itself.
+4. Optional: **Authentication, Emails, Templates.** The "Magic Link" and
+   "Confirm signup" emails are Supabase's defaults; put the Andra Markets
+   name and wording on both.
+
 ## FRED API key
 
 The dashboards, the calendar, Central banks and Recession watch read FRED through its official API

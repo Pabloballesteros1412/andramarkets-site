@@ -282,8 +282,17 @@ never committed here, apart from the Research Library's report PDFs; they stay i
   paper fund, kept in their browser, and the site suggests no trade in it.
 
 Delivery and payments run on a newsletter platform (Substack, Beehiiv or
-Ghost, not chosen yet), linked from the site. No custom accounts, logins or
-payments on this site.
+Ghost, not chosen yet), linked from the site. No payments on this site.
+
+### Accounts (owner, 2 Dec 2026)
+
+Readers can open a free account on `account/` and sign in with a link sent to
+their email (no password). This replaces the earlier rule of "no custom
+accounts or logins on this site". Nothing on the site requires an account.
+For now an account is the sign-in alone: what a reader keeps in the tools
+(tracker, fund, games) still lives in their browser. Keeping those in the
+account, so they follow the reader across devices, is the next step and not
+built yet. Accounts are kept by Supabase Auth (README, Accounts).
 
 An on-demand equity research agent is a possible later tier. Not planned now.
 
