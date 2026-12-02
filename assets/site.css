@@ -1113,6 +1113,17 @@ html.js .nav__group.is-open .nav__intro > :nth-child(2) {
   flex: none;
 }
 
+/* The account link beside it (owner, 2 Dec 2026): "Sign in", or "Account" for a signed-in
+   reader (html.signed, set in the page's head before the first paint). */
+.acct-in,
+html.signed .acct-out {
+  display: none;
+}
+
+html.signed .acct-in {
+  display: inline;
+}
+
 
 .foot__contact {
   margin-top: 20px;

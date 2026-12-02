@@ -78,7 +78,11 @@ h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
 .sheet{position:fixed;inset:0;z-index:19;display:flex;flex-direction:column;justify-content:center;gap:20px;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px));background:#000;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s}
 .sheet.open{opacity:1;visibility:visible}
 .sheet a{font-size:2.5rem;font-weight:300;letter-spacing:-.035em;line-height:1.1}
-.sheet a:last-child{margin-top:18px;font-size:1rem;letter-spacing:.02em;color:var(--ink-2)}
+/* the two small links at its foot: Contact us and the account */
+.sheet a:nth-last-child(-n+2){font-size:1rem;letter-spacing:.02em;color:var(--ink-2)}
+.sheet a:nth-last-child(2){margin-top:18px}
+/* the account link: "Sign in", or "Account" for a signed-in reader (html.signed, set in the head) */
+.acct-in,html.signed .acct-out{display:none}html.signed .acct-in{display:inline}
 @media(min-width:861px){.sheet{display:none}}
 @media(max-width:860px){.menu-btn{display:block}.sec:not(.sec--hero):not(.sec--end){padding-block:96px 88px}.state{padding-bottom:88px}}
 @media(prefers-reduced-motion:reduce){.sheet{transition:none}}
