@@ -80,6 +80,15 @@
         ],
         "createdAt": "2026-12-01T23:49:34.215Z",
         "reason": "owner approved the dense trading terminal and its ticker tape (mock docs/proposals/trading-terminal.html, 1 Dec 2026; DESIGN.md, The terminal)"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          "docs/proposals/your-fund-terminal.html"
+        ],
+        "createdAt": "2026-12-02T10:43:49.608Z",
+        "reason": "same dense terminal the owner approved (DESIGN.md, The terminal): 11-12px data text"
       }
     ]
   },
