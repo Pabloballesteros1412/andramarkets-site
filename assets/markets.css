@@ -128,3 +128,9 @@
 .home-tape__go:focus-visible{outline:1px solid var(--ink,#f2f3f3);outline-offset:-6px}
 @media (max-width:640px){.home-tape{height:52px}.home-tape__go{padding-right:16px;letter-spacing:.1em}.home-tape__go .arr{display:none}.home-tape .tv{-webkit-mask:linear-gradient(90deg,transparent,#000 36px);mask:linear-gradient(90deg,transparent,#000 36px)}}
 @media (prefers-reduced-motion:reduce){.home-tape{transition:none}}
+/* Until the reader allows TradingView in the cookie notice (assets/consent.js; html.ck-tv is set
+   before the first paint), its places are put away and one phrase offers to show them. */
+html:not(.ck-tv) .tv{display:none}
+.tv-ask{margin:26px 0 0;font-size:1rem;font-weight:300;line-height:1.5;color:var(--ink-2,#a3a8aa)}
+.tv-ask button{font:inherit;color:var(--ink,#f2f3f3);background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule-strong,rgba(242,243,243,.26));text-decoration-thickness:1px;text-underline-offset:.22em}
+html.ck-tv .tv-ask{display:none}

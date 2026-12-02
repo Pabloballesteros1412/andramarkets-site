@@ -353,6 +353,7 @@ jobs:
           # Cloudflare Web Analytics' token (public): every page counts its visits,
           # with no cookies, and the privacy policy says so. Empty: nothing is counted.
           CF_ANALYTICS_TOKEN: ${{ vars.CF_ANALYTICS_TOKEN }}
+          GA_ID: ${{ vars.GA_ID }}
           # The basemap of Hedge Fund Data's maps: an ArcGIS key (public in the page by
           # nature, scoped to this site at developers.arcgis.com). Empty: NASA Blue Marble.
           ARCGIS_API_KEY: ${{ secrets.ARCGIS_API_KEY }}
@@ -367,6 +368,7 @@ jobs:
           # goes for the visit count and CF_ANALYTICS_TOKEN.
           SITE_URL: ${{ vars.SITE_URL }}
           CF_ANALYTICS_TOKEN: ${{ vars.CF_ANALYTICS_TOKEN }}
+          GA_ID: ${{ vars.GA_ID }}
         run: python3 tools/check_site.py
       # Publish only the public site, never repo docs, briefs, data or tooling.
       - name: Stage site
