@@ -327,25 +327,66 @@
              ann: n ? Math.pow(N[n] / N[0], 252 / n) - 1 : 0 };
   }
 
-  /* Logos: the ones the company pages publish. One too dark to read on black is shown in white. */
-  var kind = {};
+  /* Logos: the ones the company pages publish. One that comes on a solid ground (a white or a coloured
+     square) has that ground cut away here, in the browser, and is cropped to its mark; one too dark to
+     read on black is shown in white. */
+  var kind = {}, cutSrc = {};
   function logo(s) {
     var c = by[s];
     if (!c || !c.g) return '<span class="yf-nolg"></span>';
-    return '<img class="yf-lg' + (kind[s] === "mono" ? " yf-mono" : "") + '" data-lg="' + esc(s) + '" src="' + BASE + "companies/" + esc(s.toLowerCase().replace(/\./g, "-")) + "/logo." + c.g + '" alt="" loading="lazy">';
+    return '<img class="yf-lg' + (kind[s] === "mono" ? " yf-mono" : "") + '" data-lg="' + esc(s) + '" src="' + (cutSrc[s] || BASE + "companies/" + esc(s.toLowerCase().replace(/\./g, "-")) + "/logo." + c.g) + '" alt="" loading="lazy">';
+  }
+  // The ground's colour when at least three corners are opaque and alike; null for a logo with no ground.
+  function ground(d, W, H) {
+    var n = 0, r = 0, g = 0, b = 0, cs = [0, W - 1, (H - 1) * W, H * W - 1];
+    cs.forEach(function (j) { if (d[j * 4 + 3] > 200) { n++; r += d[j * 4]; g += d[j * 4 + 1]; b += d[j * 4 + 2]; } });
+    if (n < 3) return null;
+    r /= n; g /= n; b /= n;
+    return cs.every(function (j) { return d[j * 4 + 3] <= 200 || Math.abs(d[j * 4] - r) + Math.abs(d[j * 4 + 1] - g) + Math.abs(d[j * 4 + 2] - b) < 60; }) ? [r, g, b] : null;
+  }
+  // Clears the ground from the edges inwards (so a white shape inside the mark stays) and softens the rim.
+  function cutOut(d, W, H, k) {
+    var seen = new Uint8Array(W * H), st = [], x, y;
+    for (x = 0; x < W; x++) st.push(x, 0, x, H - 1);
+    for (y = 0; y < H; y++) st.push(0, y, W - 1, y);
+    while (st.length) {
+      y = st.pop(); x = st.pop();
+      if (x < 0 || y < 0 || x >= W || y >= H) continue;
+      var j = y * W + x, i = j * 4;
+      if (seen[j]) continue;
+      var far = Math.abs(d[i] - k[0]) + Math.abs(d[i + 1] - k[1]) + Math.abs(d[i + 2] - k[2]);
+      if (far > 120) continue;
+      seen[j] = 1; d[i + 3] = far < 36 ? 0 : Math.round(d[i + 3] * (far - 36) / 84);
+      if (far < 60) st.push(x + 1, y, x - 1, y, x, y + 1, x, y - 1);
+    }
   }
   page.addEventListener("load", function (e) {
     var im = e.target, s = im.getAttribute && im.getAttribute("data-lg");
     if (!s || kind[s]) return;
     try {
-      var W = 80, H = Math.max(1, Math.round(80 * (im.naturalHeight || 1) / (im.naturalWidth || 1))), cv = document.createElement("canvas");
+      var nw = im.naturalWidth || 80, nh = im.naturalHeight || 80, f = Math.min(1, 160 / Math.max(nw, nh)), W = Math.max(1, Math.round(nw * f)), H = Math.max(1, Math.round(nh * f)), cv = document.createElement("canvas");
       cv.width = W; cv.height = H;
       var g = cv.getContext("2d"); g.drawImage(im, 0, 0, W, H);
-      var d = g.getImageData(0, 0, W, H).data, n = 0, lum = 0;
-      for (var i = 0; i < d.length; i += 4) if (d[i + 3] > 40) { n++; lum += (0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]) / 255; }
-      kind[s] = n / (W * H) > 0.8 ? "solid" : n && lum / n < 0.38 ? "mono" : "keep";
+      var D = g.getImageData(0, 0, W, H), d = D.data, k = ground(d, W, H), n = 0, lum = 0, x0 = W, y0 = H, x1 = -1, y1 = -1;
+      if (k) cutOut(d, W, H, k);
+      for (var j = 0; j < W * H; j++) if (d[j * 4 + 3] > 40) {
+        var x = j % W, y = (j - x) / W;
+        if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y;
+        n++; lum += (0.2126 * d[j * 4] + 0.7152 * d[j * 4 + 1] + 0.0722 * d[j * 4 + 2]) / 255;
+      }
+      kind[s] = n && lum / n < 0.38 ? "mono" : "keep";
+      // A ground that took the whole picture with it (a mark in the ground's own colour) is left as it came.
+      if (k && n > W * H * 0.02 && x1 >= x0) {
+        g.putImageData(D, 0, 0);
+        var o = document.createElement("canvas"); o.width = x1 - x0 + 1; o.height = y1 - y0 + 1;
+        o.getContext("2d").drawImage(cv, x0, y0, o.width, o.height, 0, 0, o.width, o.height);
+        cutSrc[s] = o.toDataURL("image/png");
+      } else if (k) kind[s] = "keep";
     } catch (err) { kind[s] = "keep"; }
-    if (kind[s] === "mono") all('img[data-lg="' + s + '"]').forEach(function (x) { x.classList.add("yf-mono"); });
+    all('img[data-lg="' + s + '"]').forEach(function (x) {
+      if (kind[s] === "mono") x.classList.add("yf-mono");
+      if (cutSrc[s] && x.getAttribute("src") !== cutSrc[s]) x.src = cutSrc[s];
+    });
   }, true);
   page.addEventListener("error", function (e) { if (e.target.getAttribute && e.target.getAttribute("data-lg")) e.target.outerHTML = '<span class="yf-nolg"></span>'; }, true);
 
