@@ -115,7 +115,8 @@ div.yf-tile{cursor:default}
 /* trade */
 .yf-trade{display:grid;grid-template-columns:340px minmax(0,1fr);gap:56px}
 .yf-find{width:100%;background:none;color:var(--ink);font-size:1.0625rem;padding:6px 0}
-.yf-list{max-height:640px;overflow:auto;margin-top:14px;border-top:1px solid var(--rule)}
+.yf-mkts{margin-top:12px}
+.yf-list{max-height:640px;overflow:auto;margin-top:10px;border-top:1px solid var(--rule)}
 .yf-list button{display:grid;grid-template-columns:60px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;padding:11px 8px 11px 0;border:0;border-bottom:1px solid var(--rule);font-size:.9375rem;background:none;color:var(--ink);cursor:pointer;font-family:inherit}
 .yf-list button:hover,.yf-list button[aria-current="true"]{background:rgba(242,243,243,.05)}
 .yf-list button[aria-current="true"]{box-shadow:inset 2px 0 var(--ink);padding-left:10px}
