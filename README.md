@@ -58,7 +58,8 @@ tools, an economic calendar, a daily close note, a research library, interview p
 - `assets/tools-map.js`: the Tools map (`tools-map/`), which replaced the six section pages (their addresses redirect to it). It lays the page's nested list of sections and tools out over a canvas: six section knots in a ring joined by ropes of fine strands, each section's tools hanging off it, light travelling along all of them. Sections can be dragged with a mouse or pen and their places are kept in the browser (`andra-tool-map`); on a narrow screen two fingers enlarge the map and one moves it; without the script the list stays a list. The Markets map (`markets/`, in violet), the Research map (`research-map/`, in warm gold) and the Careers map (`careers/`, in electric blue) are drawn by the same script from its own list: six sections, each a link to its page, with the parts of it a reader goes to. A part whose address names a filter (`firms/#boutiques`) arrives with that filter chosen (`assets/site.js`).
 - `assets/lens.js`: figures drawn as fields of fine lines on a canvas. The portfolio analyser uses its ring: the holdings round a circle, each pair joined by a band of strands as thick as their correlation.
 - `tools/lab_data.py`: fetches the daily closes and dollar rates behind the Lab's portfolio analyser and risk and correlation tool at deploy time (below).
-- `assets/sim.js`, `assets/fed-game.js`, `assets/portfolio-game.js`, `tools/sim_data.py`, `tools/sim_content.py`: four of the five Simulators (`simulators/`), their history fetched at deploy time and the historical episodes they reveal (below).
+- `assets/terminal.js`, `assets/terminal.css`: the paper trading terminal behind the Trading Simulator and the Panic Test (`simulators/trading-simulator/`, `simulators/panic-test/`; DESIGN.md, The terminal). Its markup is `terminal_page()` in `tools/build_site.py`; `docs/proposals/trading-terminal.html` is the mock the owner approved, kept for reference with made-up prices.
+- `assets/fed-game.js`, `assets/portfolio-game.js`, `tools/sim_data.py`, `tools/sim_content.py`: Guess the Fed and the Portfolio Builder, the Simulators' history fetched at deploy time and the historical episodes the games reveal (below).
 - `assets/calendar.js`: the calendar's week tabs, filters and today mark.
 - `assets/profile.js`, `worker/`: the live company data on the Companies pages (search, live price, news, analysts, other US companies) and the Cloudflare Worker it reads from (below).
 - `tools/make_mark.py`: makes the transparent header and footer marks from `andra-horse.png`.
@@ -667,8 +668,39 @@ fails):
 - `bonds.json`: the monthly 10-year Treasury yield (Shiller, then FRED GS10
   from 1953), turned into bond returns for the Portfolio Builder.
 
+- `ohlc-sp500.json` and seven more (`ohlc-nasdaq`, `ohlc-stoxx50`, `ohlc-nikkei`,
+  `ohlc-gold`, `ohlc-oil`, `ohlc-eurusd`, `ohlc-bitcoin`): each session's open,
+  high, low, close and volume from Yahoo (`^GSPC`, `^IXIC`, `^STOXX50E`, `^N225`,
+  `GC=F`, `CL=F`, `EURUSD=X`, `BTC-USD`), for the terminal. Prices only. The
+  S&P 500 has closes alone before 1962 and no volume before 1950; gold and oil
+  start in 2000, the euro in 2003, bitcoin in 2014.
+
 `build_site.py` packs them into `assets/simdata-<set>.js` (scripts, since the
 deploy refuses JSON files); a page whose data is missing shows "Data
 pending". Cash earns a flat 2% a year in every simulator. The episodes revealed
 at the end of a game are in `tools/sim_content.py`, one list per region (US,
 Japan, Europe), each covering every month of its history without gaps.
+
+The terminal (Trading Simulator, Panic Test) plays those `ohlc` sets. A session
+is a run of the S&P 500's trading days (the Panic Test: of the market picked),
+and every market whose history covers the run is on the watchlist; a day a
+market was shut repeats its last close. Today's challenge is two years drawn
+from 1962 on, the same for everyone that day; a random period is 6 months to 10
+years from 1962 on; a link with `?g=YYYY-MM-DD` starts at that day, in any year
+(Market history's "Play it" links do). The Panic Test starts the day after a
+record close that a fall of 25% or more followed, and runs three years. So that
+a period does not give itself away, each market is rebased to a fixed level at
+the start (`TERM_MARKETS` in `build_site.py`), volume is scaled so its median is
+1M, and sessions are numbered, not dated. Within a session the price runs from
+the open through the low and the high to the close, low first on a day that
+closed up and high first on one that closed down; orders fill when that path
+reaches them. A session with a close only (the S&P 500 before 1962) opens at
+the close before. Costs: a spread of 2 basis points, 0.02% commission with a $1
+minimum, 0.03% slippage on stop orders, 2% a year on cash and on margin, 1% a
+year to borrow for shorts; buying power is twice equity, and a margin call
+closes everything when equity falls under 25% of the positions. The benchmark
+is the same $100,000 in the S&P 500 (the Panic Test: in the market picked),
+never sold, without dividends. The depth of market and the time and sales are
+invented around the price and labelled simulated. Sessions played are kept in
+`localStorage` (`andra-term-games`, `andra-term-panic`), the indicators chosen in
+`andra-term-ind`.

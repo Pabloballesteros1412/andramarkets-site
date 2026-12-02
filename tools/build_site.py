@@ -2637,16 +2637,16 @@ def lab_index():
 
 SIM_CACHE = ROOT / ".cache" / "sim"
 SIM_DAYS = 504  # two years of trading days
-SIM_DESC = ("Two hidden years of the S&amp;P 500, played day by day. Stay in or move to cash, and see if you can "
-            "beat the Index.")
+SIM_DESC = ("A paper trading terminal on hidden years of real market history: $100,000, eight markets, long or "
+            "short. See if you can beat simply holding the S&amp;P 500.")
 # (key, name, what the returns include)
 SIM_MARKETS = [("sp500", "S&amp;P 500", "with dividends"), ("nasdaq", "Nasdaq Composite", "price only"),
                ("stoxx50", "Euro Stoxx 50", "price only"), ("nikkei", "Nikkei 225", "price only")]
 SIMULATORS = [
-    ("trading-simulator", "Trading Simulator", SIM_DESC.replace("S&amp;P 500", "S&amp;P 500, Nasdaq, Euro Stoxx 50 or Nikkei")
-     + " A daily challenge, the same for everyone, or any two years on record."),
-    ("panic-test", "Panic Test", "Start at the last high before one of the great crashes, without knowing which. Sell "
-     "when you can't take any more, buy back when you are ready, and see what panic costs."),
+    ("trading-simulator", "Trading Simulator", SIM_DESC + " Limit, stop and trailing orders, margin, drawing tools and "
+     "indicators. A daily challenge, the same for everyone, or any stretch from six months to ten years."),
+    ("panic-test", "Panic Test", "The same terminal, fully invested at the last high before one of the great crashes, "
+     "without knowing which. Sell when you can't take any more, buy back when you are ready, and see what panic costs."),
     ("guess-the-fed", "Guess the Fed", "Ten hidden months from the Fed's history since 1983. With the figures it had, "
      "will it cut, hold or hike?"),
     ("portfolio-builder", "Portfolio Builder", "Split $10,000 between US stocks, bonds and cash and run it through ten "
@@ -2739,9 +2739,47 @@ def sim_fed():
     return {"file": sim_write("fed", {"rows": rows}), "first": rows[0][0], "last": rows[-1][0]}
 
 
+# The terminal behind the Trading Simulator and the Panic Test (assets/terminal.js; owner-approved
+# mock, 1 Dec 2026). (key, ticker, name, group, the level its price is rebased to, decimals.)
+# A hidden period must not show its era, so every market is rebased to the same level each game.
+TERM_MARKETS = [("sp500", "SPX", "S&amp;P 500", "Indices", 1000, 2), ("nasdaq", "NDX", "Nasdaq Composite", "Indices", 2500, 2),
+                ("stoxx50", "SX5E", "Euro Stoxx 50", "Indices", 3000, 2), ("nikkei", "N225", "Nikkei 225", "Indices", 20000, 2),
+                ("gold", "XAU", "Gold", "Commodities", 1500, 2), ("oil", "WTI", "Crude oil", "Commodities", 60, 2),
+                ("eurusd", "EURUSD", "Euro / US dollar", "Currencies", 1.1, 4), ("bitcoin", "BTC", "Bitcoin", "Crypto", 30000, 2)]
+TERM_PANIC = ("sp500", "nasdaq", "stoxx50", "nikkei")  # the Panic Test's crashes come from these, as before
+B36 = "0123456789abcdefghijklmnopqrstuvwxyz"
+
+
+def term_market(key):
+    """A market's daily open, high, low, close and volume packed small: the first session,
+    each next session's gap in days as one base-36 character, the close as an integer in
+    units of 1/scale, the open, high and low as their distance from the close in the same
+    units, and the volume in units of vscale. None until tools/sim_data.py has fetched it."""
+    rec = sim_load(f"ohlc-{key}")
+    rows = (rec or {}).get("rows") or []
+    if len(rows) < SIM_DAYS * 3:
+        return None
+    days = [dt.date.fromisoformat(r[0]) for r in rows]
+    gaps = [(b - a).days for a, b in zip(days, days[1:])]
+    if max(gaps) > 35:
+        return None
+    low = min(r[4] for r in rows)
+    scale = 10 ** max(0, 3 - math.floor(math.log10(low)))  # the lowest close keeps four figures
+    vols = sorted(r[5] for r in rows if r[5] > 0)
+    vscale = 10 ** max(0, math.floor(math.log10(vols[len(vols) // 2])) - 3) if vols else 1
+    c = [round(r[4] * scale) for r in rows]
+    part = lambda j: ",".join(str(round(r[j] * scale) - ci) for r, ci in zip(rows, c))
+    file = sim_write(f"ohlc-{key}", {"first": rows[0][0], "gaps": "".join(B36[g] for g in gaps), "scale": scale, "vscale": vscale,
+                                     "c": ",".join(map(str, c)), "o": part(1), "h": part(2), "l": part(3),
+                                     "v": ",".join(str(round(r[5] / vscale)) for r in rows)})
+    return {"file": file, "first": days[0], "last": days[-1]}
+
+
 def sim_data():
     markets = {k: sim_market(k) for k, _, _ in SIM_MARKETS}
-    return {"markets": {k: v for k, v in markets.items() if v}, "portfolio": sim_portfolio(), "fed": sim_fed()}
+    term = {k: term_market(k) for k, *_ in TERM_MARKETS}
+    return {"markets": {k: v for k, v in markets.items() if v}, "portfolio": sim_portfolio(), "fed": sim_fed(),
+            "term": {k: v for k, v in term.items() if v}}
 
 
 def sim_walk(seed=11, n=SIM_DAYS):
@@ -2759,7 +2797,7 @@ def sim_walk(seed=11, n=SIM_DAYS):
 
 
 def sim_chart_svg(idx, you, cash, label):
-    """The game chart, drawn the way assets/sim.js draws it: your line heavy in
+    """The homepage's illustrative chart (the look of the first chart games): your line heavy in
     the market and light in cash, cash stretches as labelled bands."""
     w, h, pad, n = 640, 300, 10, len(idx)
     lo, hi = min(idx + you) * 0.96, max(idx + you) * 1.03
@@ -2798,7 +2836,7 @@ def sim_home():
           <h2 class="section-title" id="sim-title">Simulators</h2>
           <p class="lede">{SIM_DESC}</p>
           <div class="sim-home__btns"><a class="btn" href="simulators/trading-simulator/">Play today's challenge {icon("arrow-right")}</a><a class="btn btn--ghost" href="simulators/">All simulators</a></div>
-          <p class="sim-home__meta">Also: the Panic Test, Guess the Fed and the Portfolio Builder. Real market history, played in your browser.</p>
+          <p class="sim-home__meta">Also: the Panic Test, Guess the Fed and the Portfolio Builder. Real market history, played in your browser. The chart here is an illustration.</p>
         </div>
         <a class="sim-home__art reveal" href="simulators/trading-simulator/" style="--i:1" aria-label="Open the Trading Simulator">
           <div class="sim-stage">{sim_horse("")}{chart}</div>
@@ -2810,8 +2848,8 @@ def sim_home():
 """
 
 
-SIM_SOURCES = {"trading-simulator": "S&amp;P 500 with dividends since 1928; Nasdaq, Euro Stoxx 50 and Nikkei prices",
-               "panic-test": "Every fall of 25% or more on record, in the same four markets",
+SIM_SOURCES = {"trading-simulator": "Daily prices and volume of eight markets: four indices, gold, oil, the euro and bitcoin",
+               "panic-test": "Every fall of 25% or more on record in the S&amp;P 500, Nasdaq, Euro Stoxx 50 and Nikkei",
                "guess-the-fed": "FRED: CPI, unemployment, the Fed's target and the 2-year yield",
                "name-the-crash": "S&amp;P 500 daily closes since 1928, the falls of Market history",
                "recession-call": "FRED: the yield curve, the Sahm rule, jobless claims; NBER recession dates",
@@ -2868,64 +2906,209 @@ def sim_shell_page(slug, name, desc, body_inner, scripts, data_ok):
                  home="../../", base="../../", path=f"simulators/{slug}/", scripts=scripts)
 
 
-def sim_game_page(kind, sim):
-    """The Trading Simulator and the Panic Test: one chart game (assets/sim.js)."""
-    slug, name, desc = next(s for s in SIMULATORS if s[0] == ("trading-simulator" if kind == "trading" else "panic-test"))
+TERM_TOOLS = (("cursor", "Cursor: drag to move the chart, wheel to zoom, drag an order line to change it", '<path d="M3 2l9 5-4 1.5L6.5 13z"/>'),
+              ("trend", "Trend line: two clicks", '<path d="M2 13L14 3"/><circle cx="2.5" cy="12.5" r="1.3"/><circle cx="13.5" cy="3.5" r="1.3"/>'),
+              ("hline", "Horizontal line: one click", '<path d="M1 8h14"/><circle cx="8" cy="8" r="1.3"/>'),
+              ("chan", "Channel: two clicks for the line, a third for its width", '<path d="M1 11L11 2M5 14L15 5"/>'),
+              ("fib", "Fibonacci retracement: two clicks", '<path d="M1 3h14M1 6.5h14M1 9h14M1 13h14"/>'),
+              ("rect", "Rectangle: two clicks", '<rect x="2.5" y="4" width="11" height="8"/>'),
+              ("text", "Text: click, type, Enter", '<path d="M3 4V3h10v1M8 3v10M6 13h4"/>'),
+              None,
+              ("alert", "Price alert: one click", '<path d="M4 11V7a4 4 0 018 0v4l1 1.5H3zM6.5 14h3"/>'))
+
+
+def terminal_page(kind, sim):
+    """The Trading Simulator and the Panic Test: one paper trading terminal (assets/terminal.js,
+    assets/terminal.css; DESIGN.md, The terminal)."""
+    slug, name, desc = next(x for x in SIMULATORS if x[0] == ("trading-simulator" if kind == "trading" else "panic-test"))
+    term = sim.get("term") or {}
     from sim_content import MARKET_EPISODES
-    markets = [{"key": k, "name": html.unescape(n), "note": note, "file": sim["markets"][k]["file"]}
-               for k, n, note in SIM_MARKETS if k in sim["markets"]]
+    markets = [{"key": k, "sym": sym, "name": html.unescape(n), "group": g, "base": base, "dp": dp, "file": term[k]["file"],
+                "first": term[k]["first"].isoformat(), "last": term[k]["last"].isoformat()}
+               for k, sym, n, g, base, dp in TERM_MARKETS if k in term]
+    ok = "sp500" in term
     episodes = {k: [{"from": a, "to": b, "title": t, "text": x, "links": [[l, u] for l, u in links]}
-                    for a, b, t, x, links in MARKET_EPISODES[k]] for k in sim["markets"]}
-    src = "; ".join(f"{html.unescape(n)}: Yahoo Finance, {sim['markets'][k]['first'].year} to {day_med(sim['markets'][k]['last'])}"
-                    for k, n, _ in SIM_MARKETS if k in sim["markets"])
-    config = json.dumps({"game": kind, "markets": markets, "episodes": episodes, "src": src},
+                    for a, b, t, x, links in MARKET_EPISODES[k]] for k in TERM_PANIC if k in term}
+    src = "; ".join(f"{m['name']} from {m['first'][:4]}" for m in markets)
+    config = json.dumps({"game": kind, "markets": markets, "episodes": episodes, "panic": [k for k in TERM_PANIC if k in term],
+                         "src": f"Yahoo Finance daily open, high, low, close and volume: {src}"},
                         separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
-    rival = "The Index" if kind == "trading" else "Holding on"
+    theme, theme_name = TOOL_THEME_OF[slug]
+    tools = "".join("<hr>" if t is None else
+                    f'<button type="button" data-tool="{t[0]}" aria-pressed="{"true" if t[0] == "cursor" else "false"}" title="{t[1]}" aria-label="{t[1].split(":")[0]}">'
+                    f'<svg viewBox="0 0 16 16" aria-hidden="true">{t[2]}</svg></button>' for t in TERM_TOOLS)
     if kind == "trading":
-        how = [("You start with $10,000 in the market on the first day of a two-year stretch picked from its history, "
-                "without being told which. The chart moves forward one trading day at a time. Press the button, or the "
-                "space bar, to go to cash or back into the market, as often as you like. Your rival, the Index, buys "
-                "on the first day and never sells."),
-               ("Your line is heavy while you are in the market and light while you are in cash; cash stretches are "
-                "shaded, and the strip under the chart shows your whole game at a glance."),
-               ("The S&amp;P 500 includes dividends: the S&amp;P 500 Total Return index from 1988 and Robert Shiller's "
-                "monthly dividends before that. The Nasdaq, the Euro Stoxx 50 and the Nikkei are prices only. Cash earns "
-                "a flat 2% a year. A switch takes effect from the next day's close. No fees, no taxes."),
-               ("At the end, 1,000 random players who were invested for the same number of days and traded as often as "
-                "you show whether your result was skill or luck: beat 90% of them and it was skill."),
-               "Keys: space to switch, P to pause, 1 to 4 for the speed. For information and education only. Not investment advice."]
+        intro = """<p class="eb">Paper trading terminal</p>
+              <h2>$100,000. Up to eight markets. <span data-t="lenTitle">Two hidden years</span>.</h2>
+              <p>Go long or short with up to 2× margin, work limit, stop and trailing orders, and try to beat simply holding the S&amp;P 500. Nobody tells you which years these are until the close.</p>
+              <div class="seg" role="group" aria-label="Game" data-t="modes"><button type="button" data-mode="daily" aria-pressed="true">Today's challenge</button><button type="button" data-mode="random" aria-pressed="false">Random period</button></div>
+              <div class="seg" role="group" aria-label="Length" data-t="lens"><button type="button" data-len="6">6 months</button><button type="button" data-len="24">2 years</button><button type="button" data-len="60">5 years</button><button type="button" data-len="120">10 years</button></div>"""
+        how = [("You get $100,000 of paper money on the first day of a stretch picked from market history since 1962, without being "
+                "told which. Every market that traded through those years is on the watchlist: up to four indices, gold, crude oil, "
+                "the euro and bitcoin. Prices are rebased, each market to the same level every game, and dates are replaced by "
+                "month and day numbers, so nothing gives the years away. Today's challenge is the same two years for everyone."),
+               ("Buy or sell any market, long or short, up to twice your equity. Orders: market, limit, stop, stop-limit and "
+                "trailing stop, with a stop loss and a take profit, good till cancelled or for the session, and OCO. Lines for "
+                "your orders, stops, targets and alerts sit on the chart and can be dragged. If your equity falls under 25% of "
+                "your positions, a margin call closes everything."),
+               ("Each session runs from its open through its low and high to its close, in the order that fits the day; orders fill "
+                "when that path reaches them. The depth of market and the time and sales are made up around the price and say so: "
+                "the history is daily. Before 1962 the S&amp;P 500 has closes only, so a session opens at the close before; "
+                "there is no volume before 1950."),
+               ("Costs: a spread of 2 basis points, 0.02% commission with a $1 minimum, 0.03% slippage on stops, 2% a year earned "
+                "on cash and paid on margin, 1% a year to borrow for shorts. Prices leave out dividends, for you and for the "
+                "benchmark alike. At the close a review sets your session against holding the S&amp;P 500 and reads your trades back."),
+               ("Keys: space pauses, the right arrow steps one session, B and S pick the side, Enter sends the order, F flattens, "
+                "X gives the chart the screen, C opens the command line, 1 to 4 set the speed. For information and education "
+                "only. Not investment advice.")]
     else:
-        how = [("You hold $10,000 at the last high before one of the great falls of the market you pick: every fall of "
-                "25% or more on record. You are not told which. The chart moves forward one trading day at a time, for "
-                "three years. Sell when you can't take any more and buy back when you are ready, as often as you like."),
-               ("Your rival is holding on: the same $10,000, never sold. At the end you see what your decisions cost or "
-                "earned, how deep the fall went and how long the market took to regain its high."),
-               ("Returns follow the same rules as the Trading Simulator: the S&amp;P 500 with dividends, the other "
-                "markets prices only; money out of the market earns a flat 2% a year."),
-               "Keys: space to sell or buy back, P to pause, 1 to 4 for the speed. For information and education only. Not investment advice."]
-    pause_icon = '<svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg>'
-    market_chips = "".join(f'<button type="button" class="chip" data-market="{m["key"]}" aria-pressed="{"true" if i == 0 else "false"}">'
-                           f'{html.escape(m["name"].replace(" Composite", ""))}</button>' for i, m in enumerate(markets))
-    inner = f"""<div class="sim-play">
-    {sim_head(name, 'data-sim="tag"')}
-    <div class="sim-top"><p class="sim-gap"><span data-sim="gap">0.0 pts</span><small data-sim="gap-sub"></small></p>
-      <p class="sim-month"><span data-sim="month"></span><small data-sim="since"></small></p></div>
-    <div class="sim-stage sim-stage--game">{sim_horse("../../")}<svg class="sim-svg" viewBox="0 0 640 300" preserveAspectRatio="none" role="img" aria-label="Your money against {rival.lower()}" data-sim="chart"></svg><div class="sim-ylabs" aria-hidden="true" data-sim="ylabs"></div><div data-sim="marks"></div>
-      <div class="sim-intro" data-sim="intro"><div><h2 data-sim="intro-title"></h2><p data-sim="intro-text"></p>
-        <div class="filters sim-intro__modes" role="group" aria-label="Game" data-sim="modes" hidden><button type="button" class="chip" data-mode="daily" aria-pressed="true">Today's challenge</button><button type="button" class="chip" data-mode="random" aria-pressed="false">Random period</button></div>
-        <div class="filters sim-intro__markets" role="group" aria-label="Market" data-sim="markets">{market_chips}</div>
-        <button class="btn sim-start" type="button" data-sim="start">Start {icon("arrow-right")}</button>
-        <p class="sim-intro__note" data-sim="intro-note"></p></div></div>
+        chips = "".join(f'<button type="button" data-market="{m["key"]}" aria-pressed="{"true" if i == 0 else "false"}">{html.escape(m["name"].replace(" Composite", ""))}</button>'
+                        for i, m in enumerate(x for x in markets if x["key"] in TERM_PANIC))
+        intro = f"""<p class="eb">Panic Test</p>
+              <h2>A crash is coming.</h2>
+              <p>You hold $100,000 in <span data-t="pName">the S&amp;P 500</span> at its last high before one of its great falls. You won't know which. Sell when you can't take any more, buy back when you are ready. Can you beat simply holding on?</p>
+              <div class="seg" role="group" aria-label="Market" data-t="pmk">{chips}</div>"""
+        how = [("You hold $100,000 in the market you pick, bought at its last record close before one of its great falls: every "
+                "fall of 25% or more on record. You are not told which. The terminal runs forward for three years. Sell when "
+                "you can't take any more and buy back when you are ready, as often as you like, with every order type of the "
+                "Trading Simulator. The other markets that traded then are on the watchlist too."),
+               ("Your rival is holding on: the same $100,000, never sold. At the close you see what your decisions cost or earned, "
+                "how deep the fall went and how long the market took to regain its high."),
+               ("Prices leave out dividends. Costs and rules are the Trading Simulator's: a 2 basis point spread, 0.02% commission, "
+                "2% a year on cash and margin. Before 1962 the S&amp;P 500 has closes only, so the chart of the older crashes "
+                "has candles without wicks."),
+               "Keys: space pauses, the right arrow steps one session, F sells everything. For information and education only. Not investment advice."]
+    inner = f"""<div class="term" id="term" data-game="{kind}">
+  <header class="top">
+    <div class="tbrand"><h1>{name}</h1><em data-t="tag"></em></div>
+    <div class="ttape"><div class="ttape__in" data-t="tape"></div></div>
+    <div class="clock" data-t="clock"><i class="tdot"></i><span data-t="clk">Pre-market</span></div>
+    <div class="ctl">
+      <span class="mut">Sessions/s</span>
+      <div class="seg" role="group" aria-label="Speed, sessions a second"><button type="button" data-sp="0.5" aria-pressed="false">½</button><button type="button" data-sp="2" aria-pressed="true">2</button><button type="button" data-sp="6" aria-pressed="false">6</button><button type="button" data-sp="25" aria-pressed="false">25</button></div>
+      <button type="button" class="kbtn" data-t="step" title="Advance one session (right arrow)">Step</button>
+      <button type="button" class="kbtn" data-t="pause" title="Pause or resume (Space)">Pause</button>
+      <button type="button" class="kbtn" data-t="snd" aria-pressed="true" title="Sound on fills and alerts">Sound</button>
     </div>
-    <div class="sim-ribbon" aria-hidden="true" data-sim="ribbon"></div>
-    {SIM_KEY.format(rival=rival, extra="").replace('<p class="key sim-key">', '<p class="key sim-key" data-sim="key">').replace("You, in cash", "You, in cash" if kind == "trading" else "You, sold")}
-    <div class="sim-row" data-sim="row" hidden><button class="btn sim-go" type="button" data-sim="go"><span></span><kbd>Space</kbd></button><button class="btn btn--ghost sim-sq" type="button" data-sim="speed" aria-label="Speed, 1x">1x</button><button class="btn btn--ghost sim-sq" type="button" data-sim="pause" aria-label="Pause">{pause_icon}</button></div>
-    <p class="visually-hidden" aria-live="polite" data-sim="live"></p>
-    {sim_more("How it works", how)}
+  </header>
+  <div class="cmd"><label for="term-cmd">AM&gt;</label><input id="term-cmd" data-t="cmd" autocomplete="off" spellcheck="false" placeholder="buy 20 · sell 10 lmt 1012.50 · short 5 ndx · stop 990 · trail 15 · alert 1050 · close · flat · xau    then Enter"><span data-t="cmdMsg">Press C to type a command</span></div>
+  <aside class="left">
+    <section class="pn"><div class="phd">Watchlist <span>one hidden period</span></div><table class="wl"><tbody data-t="wl"></tbody></table></section>
+    <section class="pn"><div class="phd">Quote <span data-t="qSym"></span></div><dl class="kv" data-t="quote"></dl><div class="rng" title="Where the price sits in the session's range"><i data-t="rng"></i></div></section>
+    <section class="pn"><div class="phd">Account <span>paper · 2× margin</span></div><div class="big" data-t="eq"></div><dl class="kv" data-t="acct"></dl><div class="lev" data-t="levBar" title="Leverage used, of 2×"><i data-t="lev"></i></div></section>
+  </aside>
+  <div class="mid">
+    <div class="tools">
+      <span class="sy" data-t="chSym"></span>
+      <div class="tb" role="group" aria-label="Chart type"><button type="button" data-type="candle" aria-pressed="true">Candles</button><button type="button" data-type="line" aria-pressed="false">Line</button></div>
+      <span class="sep"></span>
+      <div class="tb" role="group" aria-label="Candle length" data-t="tfSeg"><button type="button" data-tf="0" aria-pressed="true" title="Candle length follows the zoom">Auto</button><button type="button" data-tf="1" aria-pressed="false">D</button><button type="button" data-tf="5" aria-pressed="false">W</button><button type="button" data-tf="21" aria-pressed="false">M</button></div>
+      <span class="sep"></span>
+      <div class="tb" role="group" aria-label="Range"><button type="button" data-range="42">2M</button><button type="button" data-range="126" aria-pressed="true">6M</button><button type="button" data-range="252">1Y</button><button type="button" data-range="0">All</button><button type="button" data-t="live" aria-pressed="true" title="Follow the latest session (double-click the chart)">Live</button></div>
+      <span class="sep"></span>
+      <div class="ind"><div class="tb"><button type="button" data-t="indBtn" aria-expanded="false">Indicators <span data-t="indN"></span></button></div>
+        <div class="ind__pop" data-t="indPop" hidden><p class="ind__h">On the price</p><div data-t="indOvl"></div><p class="ind__h">Below the chart</p><div data-t="indOsc"></div>
+          <div class="ind__foot"><button type="button" data-t="indNone">Hide all</button><button type="button" data-t="indDef">Volume only</button></div></div>
+      </div>
+      <select data-t="cmpSel" aria-label="Compare with another market"></select>
+      <span class="grow"></span>
+      <div class="tb lay" role="group" aria-label="Charts on screen"><button type="button" data-lay="1" aria-pressed="true" title="One chart">1</button><button type="button" data-lay="2" aria-pressed="false" title="Two charts">2</button><button type="button" data-lay="4" aria-pressed="false" title="Four charts">4</button></div>
+      <div class="tb"><button type="button" data-t="max" aria-pressed="false" title="Give the chart the whole terminal (X)">Big</button></div>
+    </div>
+    <div class="chartrow">
+      <div class="dt" role="group" aria-label="Drawing tools">{tools}<hr><button type="button" data-t="delDraw" title="Delete the selected drawing (Delete), or all of this market's drawings" aria-label="Delete drawing"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4h10M6 4V2.5h4V4M4.5 4l.7 9.5h5.6l.7-9.5"/></svg></button></div>
+      <div class="charts" data-t="charts" data-n="1">
+        <div class="cell">
+          <div class="plot" data-t="plot">
+            <canvas data-t="cv" role="img" aria-label="Price chart of the selected market"></canvas>
+            <div class="vals" data-t="vals"></div>
+            <input data-t="txtIn" hidden maxlength="40" placeholder="Text, then Enter" autocomplete="off" aria-label="Text for the chart">
+            <div class="ov" data-t="start"><div>
+              {intro}
+              <p class="len" data-t="lenNote"></p>
+              <button type="button" class="start" data-t="go">Open the market</button>
+            </div></div>
+            <div class="ov" data-t="end" hidden><div>
+              <p class="eb">Closing bell</p>
+              <div class="res" data-t="endRes" id="term-end" tabindex="-1"></div>
+              <p data-t="endTxt"></p>
+              <button type="button" class="start" data-t="again">New session</button><button type="button" class="start" data-t="toRev">Read the review</button>
+            </div></div>
+          </div>
+          <div class="subs" data-t="subs" hidden><canvas data-t="cv2" aria-hidden="true"></canvas></div>
+        </div>
+        <div class="cell mini" data-mini="0"><div class="mhd"></div><div class="mc"><canvas aria-hidden="true"></canvas></div></div>
+        <div class="cell mini" data-mini="1"><div class="mhd"></div><div class="mc"><canvas aria-hidden="true"></canvas></div></div>
+        <div class="cell mini" data-mini="2"><div class="mhd"></div><div class="mc"><canvas aria-hidden="true"></canvas></div></div>
+      </div>
+    </div>
+    <div class="blot">
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" aria-selected="true" data-tab="pos">Positions<span class="cnt" data-t="nPos"></span></button>
+        <button type="button" role="tab" aria-selected="false" data-tab="ord">Orders<span class="cnt" data-t="nOrd"></span></button>
+        <button type="button" role="tab" aria-selected="false" data-tab="fil">Fills<span class="cnt" data-t="nFil"></span></button>
+        <button type="button" role="tab" aria-selected="false" data-tab="trd">Trades &amp; journal<span class="cnt" data-t="nTrd"></span></button>
+        <button type="button" role="tab" aria-selected="false" data-tab="acc">Account</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="rev" data-t="revTab" hidden>Review</button>
+        <span class="grow"></span>
+        <button type="button" class="act" data-t="csv" title="Download your trades and fills as a CSV file">Export CSV</button>
+        <button type="button" class="act" data-t="flat" title="Close every position and cancel every order (F)">Flatten all</button>
+      </div>
+      <div class="tp" data-tp="pos"></div><div class="tp" data-tp="ord" hidden></div><div class="tp" data-tp="fil" hidden></div><div class="tp" data-tp="trd" hidden></div>
+      <div class="tp" data-tp="acc" hidden><div class="acct"><div class="mc"><canvas data-t="cvA" role="img" aria-label="Your account against the benchmark"></canvas></div><dl class="kv" data-t="accKv"></dl></div></div>
+      <div class="tp" data-tp="rev" hidden></div>
+    </div>
   </div>
-  <section class="sim-final" aria-labelledby="sim-final-title" hidden></section>
-  <script type="application/json" id="sim-config">{config}</script>"""
-    return sim_shell_page(slug, name, desc, inner, ("sim.js",), bool(markets))
+  <aside class="book">
+    <section class="pn dom"><div class="phd">Depth <span>simulated</span></div><div data-t="dom"></div></section>
+    <section class="pn pn--fill"><div class="phd">Time &amp; sales <span>simulated</span></div><div class="tsl" data-t="ts"></div></section>
+  </aside>
+  <aside class="tick">
+    <section class="pn"><div class="phd">Order ticket <span data-t="tkSym"></span></div>
+      <div class="ba"><button type="button" class="sell" data-t="bSell" aria-pressed="false"><small>SELL · BID</small><b data-t="bid"></b></button><button type="button" class="buy" data-t="bBuy" aria-pressed="true"><small>BUY · ASK</small><b data-t="ask"></b></button></div>
+      <div class="form">
+        <div class="types" role="group" aria-label="Order type"><button type="button" data-ot="MKT" aria-pressed="true" title="Market">MKT</button><button type="button" data-ot="LMT" aria-pressed="false" title="Limit">LMT</button><button type="button" data-ot="STP" aria-pressed="false" title="Stop">STP</button><button type="button" data-ot="STL" aria-pressed="false" title="Stop-limit">STP-L</button><button type="button" data-ot="TRL" aria-pressed="false" title="Trailing stop">TRAIL</button></div>
+        <label class="fl"><span>Quantity</span><input data-t="qty" inputmode="decimal" value="20"></label>
+        <div class="qk"><button type="button" data-q="25">25%</button><button type="button" data-q="50">50%</button><button type="button" data-q="100">100%</button><button type="button" data-q="200">200%</button></div>
+        <label class="fl"><span data-t="pxLab">Price</span><input data-t="opx" inputmode="decimal" disabled placeholder="market"></label>
+        <label class="fl" data-t="olmRow" hidden><span>Limit price</span><input data-t="olm" inputmode="decimal"></label>
+        <label class="fl"><span>Stop loss</span><input data-t="osl" inputmode="decimal" placeholder="none"></label>
+        <label class="fl"><span>Take profit</span><input data-t="otp" inputmode="decimal" placeholder="none"></label>
+        <div class="opts">
+          <div class="seg" role="group" aria-label="Time in force"><button type="button" data-tif="GTC" aria-pressed="true" title="Good till cancelled">GTC</button><button type="button" data-tif="DAY" aria-pressed="false" title="Cancelled at the session's close">DAY</button></div>
+          <label title="When this order fills, cancel your other OCO orders in this market"><input type="checkbox" data-t="oco">OCO</label>
+          <label title="Send orders without the confirmation window"><input type="checkbox" data-t="one">One-click</label>
+        </div>
+        <dl class="sum" data-t="sum"></dl>
+        <div class="err" data-t="err" role="status"></div>
+        <button type="button" class="go buy" data-t="send">Buy</button>
+      </div>
+    </section>
+    <p class="tnote">Paper money: a simulator, not a broker and not a recommendation. Depth and prints are made up around the day's real range. Costs: a 2 basis point spread, 0.02% commission ($1 minimum), 0.03% slippage on stops, 2% a year on cash and margin, 1% a year to borrow for shorts.</p>
+  </aside>
+  <footer class="stat"><span data-t="stAcc">Paper account AM-DEMO</span><span>Equity <b data-t="stEq"></b></span><span>Day <b data-t="stDay"></b></span><span>Open <b data-t="stOpen"></b></span><span><span data-t="stBmLab">vs S&amp;P 500 held</span> <b data-t="stBm"></b></span><span class="grow"></span><span class="keys"><kbd>Space</kbd>pause <kbd>→</kbd>step <kbd>B</kbd><kbd>S</kbd>side <kbd>F</kbd>flatten <kbd>X</kbd>big <kbd>Del</kbd>drawing <kbd>C</kbd>command</span></footer>
+  <div class="toast" data-t="toast" role="status"></div>
+  <div class="dlg" data-t="dlg" hidden><div class="dlg__box" role="dialog" aria-modal="true" aria-labelledby="term-dlg-t">
+    <div class="phd">Confirm order <span>paper</span></div>
+    <div class="dlg__t" id="term-dlg-t" data-t="dlgT"></div>
+    <dl class="sum" data-t="dlgSum"></dl>
+    <label class="fl"><span>Journal: why this trade? (optional)</span><input data-t="dlgNote" maxlength="120" autocomplete="off"></label>
+    <div class="dlg__b"><button type="button" data-t="dlgNo">Cancel</button><button type="button" class="ok" data-t="dlgOk">Confirm</button></div>
+  </div></div>
+</div>
+<div class="wrap term-below">
+  <p class="dd__crumbs"><a href="{theme}">{theme_name}</a> <span aria-hidden="true">/</span> {name}</p>
+  {sim_more("How it works", how)}
+  <p class="term-src">{html.escape(src and "Yahoo Finance daily open, high, low, close and volume. " + src + ".")} Calculated in your browser; your sessions stay on your device.</p>
+  <noscript><p class="dd__pending">This simulator runs in your browser and needs JavaScript.</p></noscript>
+</div>
+<script type="application/json" id="term-config">{config}</script>"""
+    if not ok:
+        return sim_shell_page(slug, name, desc, "", (), False)
+    body = f'<main id="main" class="term-page" data-base="../../">\n{inner}\n</main>'
+    return shell(title=f"{name}: Andra Markets Simulators", desc=html.unescape(re.sub("<[^>]+>", "", desc)), body=body,
+                 home="../../", base="../../", path=f"simulators/{slug}/", scripts=("terminal.js",),
+                 head=f'\n<link rel="stylesheet" href="../../assets/terminal.css?v={ver("terminal.css")}">')
 
 
 def sim_fed_page(sim):
@@ -7161,8 +7344,8 @@ def main():
     sim = sim_data()
     (OUT / "simulators").mkdir(exist_ok=True)
     (OUT / "simulators" / "index.html").write_text(sim_index(sim))
-    for slug, make in (("trading-simulator", lambda: sim_game_page("trading", sim)),
-                       ("panic-test", lambda: sim_game_page("panic", sim)),
+    for slug, make in (("trading-simulator", lambda: terminal_page("trading", sim)),
+                       ("panic-test", lambda: terminal_page("panic", sim)),
                        ("guess-the-fed", lambda: sim_fed_page(sim)),
                        ("portfolio-builder", lambda: sim_portfolio_page(sim)),
                        ("your-fund", lambda: fund_page(risk)),
