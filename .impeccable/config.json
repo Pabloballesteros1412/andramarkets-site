@@ -88,7 +88,7 @@
           "docs/proposals/your-fund-terminal.html"
         ],
         "createdAt": "2026-12-02T10:43:49.608Z",
-        "reason": "same dense terminal the owner approved (DESIGN.md, The terminal): 11-12px data text"
+        "reason": "third pass is the site's own style, not the terminal; earlier scoped ignore kept for the small labels of the heat map tiles"
       },
       {
         "rule": "cramped-padding",
@@ -97,7 +97,7 @@
           "docs/proposals/your-fund-terminal.html"
         ],
         "createdAt": "2026-12-02T10:45:04.106Z",
-        "reason": "same dense terminal the owner approved (DESIGN.md, The terminal): tight rows and small controls are the look"
+        "reason": "third pass is the site's own style, not the terminal; earlier scoped ignore kept for the small labels of the heat map tiles"
       }
     ]
   },
