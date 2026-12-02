@@ -106,7 +106,9 @@ div.yf-tile{cursor:default}
 .yf-bars .yf-t i{position:absolute;top:0;bottom:0}
 .yf-bars .yf-p{left:50%;background:var(--up-text)}.yf-bars .yf-n{right:50%;background:var(--down-text)}
 .yf-corr{width:auto!important}
-.yf-corr td,.yf-corr th{width:64px;height:34px;text-align:center!important;padding:0!important;border:0!important;font-size:.8125rem}
+.yf-corr{border-collapse:collapse}
+.yf-corr td,.yf-corr th{width:68px;height:44px;text-align:center!important;padding:0!important;border:0!important;font-size:.8125rem}
+.yf-corr td{border:1px solid #000!important;font-weight:500;color:var(--ink)}
 .yf-para{max-width:66ch;color:var(--ink-2)}
 .yf-para+.yf-para{margin-top:10px}
 
