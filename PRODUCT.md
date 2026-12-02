@@ -286,8 +286,11 @@ Ghost, not chosen yet), linked from the site. No payments on this site.
 
 ### Accounts (owner, 2 Dec 2026)
 
-Readers can open a free account on `account/` and sign in with a link sent to
-their email (no password). This replaces the earlier rule of "no custom
+Readers can open a free account on `account/` with an email address and a
+password (owner, 2 Dec 2026: "un sistema de iniciar sesion de toda la vida";
+the first version, a link by email and no password, lasted a few hours). The
+address is confirmed once with a link sent by email, and a forgotten password
+is reset the same way. This replaces the earlier rule of "no custom
 accounts or logins on this site". Nothing on the site requires an account.
 For now an account is the sign-in alone: what a reader keeps in the tools
 (tracker, fund, games) still lives in their browser. Keeping those in the
