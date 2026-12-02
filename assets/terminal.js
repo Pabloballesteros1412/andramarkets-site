@@ -369,8 +369,10 @@ function submit(o){const e=place(o);$('err').textContent=e||'';if(!e){$('osl').v
 function send(){const o=build(),e=valid(o);$('err').textContent=e;if(e)return;if($('one').checked){submit(o);return}
   pend=o;const p=px(o.k),val=o.q*(o.price||p);$('dlgT').textContent=descr(o);
   $('dlgSum').innerHTML=[['Market',`${o.k} · ${NAME[o.k]}`],['Type',OTN[o.ot]+(o.ot==='STL'?', limit '+F(o.k,o.limit):'')],['Estimated value',usd(val,0)],['Commission',usd(Math.max(1,val*COMM))],['Stop loss / take profit',`${o.sl?F(o.k,o.sl):'none'} / ${o.tp?F(o.k,o.tp):'none'}`],['Valid',o.tif==='DAY'?'This session only':'Until cancelled'],['OCO',o.oco?'Yes':'No']].map(([a,v])=>`<dt>${a}</dt><dd>${v}</dd>`).join('');
-  $('dlgOk').className='ok '+(o.sd>0?'buy':'sell');$('dlgNote').value='';$('dlg').hidden=false;setTimeout(()=>$('dlgNote').focus(),0)}
-const closeDlg=ok=>{$('dlg').hidden=true;const o=pend;pend=null;if(ok&&o){o.note=$('dlgNote').value.trim();submit(o)}};
+  $('dlgOk').className='ok '+(o.sd>0?'buy':'sell');$('dlgNote').value='';// the clock waits while the order is read and confirmed: the price on the window is the price you get
+  dlgHeld=!paused;if(dlgHeld)setPause(true);$('dlg').hidden=false;setTimeout(()=>$('dlgNote').focus(),0)}
+let dlgHeld=false;
+const closeDlg=ok=>{$('dlg').hidden=true;const o=pend;pend=null;if(ok&&o){o.note=$('dlgNote').value.trim();submit(o)}if(dlgHeld){dlgHeld=false;setPause(false)}};
 $('dlgOk').onclick=()=>closeDlg(true);$('dlgNo').onclick=()=>closeDlg(false);
 $('dlg').addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Enter')closeDlg(true);else if(e.key==='Escape')closeDlg(false)});
 const sizeQty=()=>{const v=equity()*.2/px(sel);$('qty').value=v>=100?String(Math.round(v)):v.toFixed(2)};
