@@ -221,7 +221,11 @@
     el.classList.remove("is-mounted", "is-ready", "is-failed");
   }
 
+  // Nothing of TradingView's is loaded until the reader allows it (assets/consent.js).
+  function allowed() { return !!(window.AndraConsent && window.AndraConsent.has("tv")); }
+
   function mount(el) {
+    if (!allowed()) return;
     var build = BUILD[el.getAttribute("data-tv")];
     var frame = el.querySelector(".tv__frame");
     if (!build || !frame) return;
@@ -303,6 +307,7 @@
   var deferred = slots.filter(function (el) { return el.hasAttribute("data-tv-defer"); });
   // The extra charts are mounted when the reader asks for them (the layout chips), not on scroll.
   var watched = slots.filter(function (el) { return deferred.indexOf(el) < 0 && !el.hasAttribute("data-tv-chart-n"); });
+  function start() {
   if (deferred.length) {
     var later = function () { setTimeout(function () { deferred.forEach(mount); }, 1400); };
     if (document.readyState === "complete") later(); else window.addEventListener("load", later);
@@ -324,6 +329,13 @@
   } else {
     watched.forEach(mount);
   }
+  }
+  if (allowed()) start();
+  else document.addEventListener("andra-consent", function go() {
+    if (!allowed()) return;
+    document.removeEventListener("andra-consent", go);
+    start();
+  });
 
   // The page's theme changed: every mounted widget is built again in it.
   var current = theme();

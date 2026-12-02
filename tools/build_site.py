@@ -49,7 +49,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nyse  # noqa: E402
 from calendar_data import MOVES as CAL_MOVES, SOURCES as CAL_SOURCES  # noqa: E402
-from legal_content import LEGAL, LEGAL_UPDATED, PRIVACY, PRIVACY_ANALYTICS, PRIVACY_UPDATED  # noqa: E402
+from legal_content import LEGAL, LEGAL_UPDATED, PRIVACY, PRIVACY_ANALYTICS, PRIVACY_GA, PRIVACY_UPDATED  # noqa: E402
 from world_data import AXES as WORLD_AXES, MARKETS as WORLD_MARKETS  # noqa: E402
 import page_chart_of_the_day  # noqa: E402
 import page_central_banks  # noqa: E402
@@ -116,8 +116,8 @@ SUPABASE_KEY = (os.environ.get("SUPABASE_KEY", "").strip()
 ACCOUNT_WORDS = '<span class="acct-out">Sign in</span><span class="acct-in">Account</span>'
 
 # Cloudflare Web Analytics (owner's choice, 9 Nov 2026): a count of visits that sets no
-# cookies and keeps nothing in the visitor's browser, so the site still needs no cookie
-# banner. The token is public (every page carries it). Set it with the repository variable
+# cookies and keeps nothing in the visitor's browser, so it needs no consent and the cookie
+# notice does not ask about it. The token is public (every page carries it). Set it with the repository variable
 # CF_ANALYTICS_TOKEN (Cloudflare: Analytics & Logs, Web Analytics, Add a site); the whole
 # snippet Cloudflare shows is accepted too. Without it no page carries the beacon and the
 # privacy policy says the site counts nothing (privacy_page()).
@@ -129,6 +129,17 @@ if _cf and not re.fullmatch(r"[0-9A-Za-z]{16,64}", _cf):
 ANALYTICS_TOKEN = _cf
 BEACON_SRC = "https://static.cloudflareinsights.com/beacon.min.js"
 BEACON_REPORT = "https://cloudflareinsights.com"  # where the beacon sends the count (CSP connect-src)
+
+# The cookie notice (owner-approved mock, 2 Dec 2026): assets/consent.js asks on every page
+# before anything that may keep another company's cookies is loaded (TradingView's widgets,
+# Google Analytics). Google Analytics is off until the repository variable GA_ID names a
+# property ("G-..." from Google Analytics: Admin, Data streams); the id is public. Without
+# it the notice and the privacy policy speak of TradingView alone (privacy_sections()).
+GA_ID = os.environ.get("GA_ID", "").strip()
+if GA_ID and not re.fullmatch(r"G-[A-Z0-9]{4,16}", GA_ID):
+    sys.exit("GA_ID is not a Google Analytics measurement id (G- and capital letters and digits)")
+GA_SCRIPT = "https://www.googletagmanager.com/gtag/js"
+GA_REPORT = "https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com"
 
 
 # Chart helpers ---------------------------------------------------------------
@@ -1116,6 +1127,9 @@ THEME_BOOT = (
     "var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#000000'})();"
     # a signed-in reader (assets/account.js keeps the session): the header says Account, not Sign in
     "try{if(localStorage.getItem('andra-session'))document.documentElement.classList.add('signed')}catch(e){}"
+    # a reader who allowed TradingView's widgets in the cookie notice (assets/consent.js)
+    "try{var c=JSON.parse(localStorage.getItem('andra-consent'));"
+    "if(c&&c.tv&&Date.now()-c.at<31536e6)document.documentElement.classList.add('ck-tv')}catch(e){}"
 )
 
 # Moving between pages. Leaving the homepage, its scene scales up and goes dark
@@ -1230,7 +1244,7 @@ def page(notes, cal):
 <section class="sec statement" id="record" data-shape="0"><p class="state">{words}</p></section>
 {groups}<section class="sec sec--end" id="contact" data-shape="7"><div class="sec__in"><h2>On the record, every trading day.</h2>
 <a class="go" href="contact/">Contact us{HOME_ARROW}</a></div>
-<footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="legal/">For information only. Not investment advice.</a> &middot; <a href="privacy/">Privacy and cookies</a></span></footer></section>
+<footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="legal/">For information only. Not investment advice.</a> &middot; <a href="privacy/">Privacy and cookies</a> &middot; <a href="privacy/#storage" data-ck-open>Cookie settings</a></span></footer></section>
 </main>
 <script type="application/json" id="home-data">{json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")}</script>""",
         home="",
@@ -1597,7 +1611,7 @@ def site_footer(home, base):
       <div class="foot__group"><p class="foot__gt">Tools</p><a href="{base}tools-map/">All tools</a></div>
       {CRYPTO_FOOT.format(base=base) if CRYPTO_PUBLIC else ""}
       <div class="foot__group"><p class="foot__gt">Careers</p><a href="{base}careers/">All of Careers</a></div>
-      <div class="foot__group"><p class="foot__gt">Andra Markets</p><a href="{base}methodology/">Methodology</a><a href="{base}sources/">Data sources</a><a href="{base}legal/">Legal notice</a><a href="{base}privacy/">Privacy and cookies</a></div>
+      <div class="foot__group"><p class="foot__gt">Andra Markets</p><a href="{base}methodology/">Methodology</a><a href="{base}sources/">Data sources</a><a href="{base}legal/">Legal notice</a><a href="{base}privacy/">Privacy and cookies</a><a href="{base}privacy/#storage" data-ck-open>Cookie settings</a></div>
     </nav>
     <ul class="foot__social" aria-label="Andra Markets on social media">
 {social_links}
@@ -1712,7 +1726,7 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
 {"".join(f'<link rel="stylesheet" href="{base}assets/{c}?v={ver(c)}">' for c in (bare or ("site.css", "theme.css")))}{head}
 {SPECULATION}
 </head>
-<body data-base="{base}"{' class="has-scene"' if scene else ""}>
+<body data-base="{base}"{f' data-ga="{GA_ID}"' if GA_ID else ""}{' class="has-scene"' if scene else ""}>
 {scene_html}{"" if bare else sprite()}
 <a class="skip" href="#main">Skip to content</a>
 
@@ -1722,7 +1736,7 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
 
 {site_footer(home, base) if footer else ""}
 
-{"" if bare else f'<script src="{base}assets/site.js?v={ver("site.js")}" defer></script><script src="{base}assets/space.js?v={ver("space.js")}" defer></script>'}{"".join(f'<script src="{base}assets/{js}?v={ver(js)}" defer></script>' for js in scripts)}{beacon}
+<script src="{base}assets/consent.js?v={ver("consent.js")}" defer></script>{"" if bare else f'<script src="{base}assets/site.js?v={ver("site.js")}" defer></script><script src="{base}assets/space.js?v={ver("space.js")}" defer></script>'}{"".join(f'<script src="{base}assets/{js}?v={ver(js)}" defer></script>' for js in scripts)}{beacon}
 </body>
 </html>
 """
@@ -4209,23 +4223,31 @@ def legal_page():
 
 def privacy_sections():
     """The privacy policy as the site runs: Cloudflare's visit count is described only when
-    the pages carry its beacon (ANALYTICS_TOKEN)."""
-    if not ANALYTICS_TOKEN:
-        return PRIVACY
+    the pages carry its beacon (ANALYTICS_TOKEN), and Google Analytics only when the cookie
+    notice offers it (GA_ID)."""
     out = []
     for key, heading, text in PRIVACY:
-        if key in PRIVACY_ANALYTICS:
+        # each (old, new): old must be there once, so the policy cannot drift from these texts
+        swaps = []
+        if ANALYTICS_TOKEN and key in PRIVACY_ANALYTICS:
             anchor, add = PRIVACY_ANALYTICS[key]
-            if text.count(anchor) != 1:
-                sys.exit(f"legal_content.PRIVACY_ANALYTICS: '{anchor}' is not once in the '{key}' section")
-            text = text.replace(anchor, anchor + add)
+            swaps.append((anchor, anchor + add))
+        if GA_ID:
+            swaps += PRIVACY_GA.get(key, [])
+        for old, new in swaps:
+            if text.count(old) != 1:
+                sys.exit(f"legal_content: '{old}' is not once in the '{key}' section of the privacy policy")
+            text = text.replace(old, new)
         out.append((key, heading, text))
     return out
 
 
 def privacy_page():
-    lede = ("Andra Markets collects almost nothing: an email address if you open an account, no advertising, no "
-            "cookies of its own, and only a count of visits that does not identify you." if ANALYTICS_TOKEN else
+    counted = ", and only a count of visits that does not identify you" if ANALYTICS_TOKEN else ""
+    lede = (f"Andra Markets collects very little: an email address if you open an account, no advertising, and "
+            f"cookies only for the measurement you allow{counted}." if GA_ID else
+            f"Andra Markets collects almost nothing: an email address if you open an account, no advertising, no "
+            f"cookies of its own{counted}." if ANALYTICS_TOKEN else
             "Andra Markets collects almost nothing: an email address if you open an account, no analytics, no advertising and no cookies of its own.")
     return legal_doc("privacy", "Privacy and cookies", lede,
                      privacy_sections(), PRIVACY_UPDATED,
@@ -4286,7 +4308,7 @@ def account_page():
 <p class="acct-note" role="status"></p>
 <p class="acct-row"><button class="acct-quiet" type="button" data-go="account">Keep it</button></p></div>
 </div>
-<footer class="foot"><span>&copy; {year} Andra Markets</span><span><button type="button" id="acct-del" hidden>Delete my account &middot;&nbsp;</button><a href="../privacy/">Privacy and cookies</a></span></footer></section>
+<footer class="foot"><span>&copy; {year} Andra Markets</span><span><button type="button" id="acct-del" hidden>Delete my account &middot;&nbsp;</button><a href="../privacy/">Privacy and cookies</a> &middot; <a href="../privacy/#storage" data-ck-open>Cookie settings</a></span></footer></section>
 </main>""",
         home="../", base="../", path="account/", scripts=("space.js", "horizon.js", "account.js"),
         nav=False, footer=False, scene=False, index=False, bare=("home.css", "account.css"))
@@ -7719,6 +7741,8 @@ def csp_policy(page_html):
     api_origin = f"{api.scheme}://{api.netloc}" if api.scheme in ("http", "https") and api.netloc else ""
     # Cloudflare's visit count, only on a page that carries its beacon (shell()).
     counted = f'src="{BEACON_SRC}"' in page_html
+    # Google Analytics, which assets/consent.js loads once the reader allows it (GA_ID).
+    measured = bool(GA_ID) and "assets/consent.js" in page_html
     # TradingView's widgets, only on a page that mounts them (Live Markets and the homepage's tape).
     live = TV_MARK in page_html
     # Connections' panel on the screens of Hedge Fund Data frames TradingView's chart of its subject; it loads
@@ -7733,12 +7757,12 @@ def csp_policy(page_html):
     return "; ".join([
         "default-src 'self'",
         # Third-party scripts by exact path, not their whole host.
-        " ".join(["script-src 'self'"] + ([BEACON_SRC] if counted else [])
+        " ".join(["script-src 'self'"] + ([BEACON_SRC] if counted else []) + ([GA_SCRIPT] if measured else [])
                  + ([TV_SCRIPTS] if live else []) + inline_hashes(page_html)),
         "style-src 'self' 'unsafe-inline'",
-        "img-src 'self' data: blob:" + "".join(f" {h}" for h in maps),
+        "img-src 'self' data: blob:" + (f" {GA_REPORT}" if measured else "") + "".join(f" {h}" for h in maps),
         "font-src 'self'",
-        "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "") + accounts
+        "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "") + (f" {GA_REPORT}" if measured else "") + accounts
         + "".join(f" {h}" for h in maps),
         *(["worker-src blob:", "child-src blob:"] if maps else []),
         *([f"frame-src {TV_FRAMES}"] if framed else []),
