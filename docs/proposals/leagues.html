@@ -11,11 +11,12 @@
      player on it, a podium, each player's five sessions as bars, places gained and lost, a countdown, and
      the glow of Your fund's heat map on the promotion and relegation places. Red and green stay on what
      rises or falls: points, places, and the two zones (a new exception to approve). Every name and figure
-     is made up. Third pass (owner): the first three wear gold, silver and bronze instead of green, and a
+     is made up. Fourth pass (owner): a true podium, first in the middle, and the metals quiet.
+     Third pass (owner): the first three wear gold, silver and bronze instead of green, and a
      player can share the place they finished in on social networks. -->
 <style>
 @font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#8a8f92;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52;--g:31,210,122;--r:255,75,82;--gold:245,197,66;--silver:205,211,217;--bronze:214,134,62}
+:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#8a8f92;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52;--g:31,210,122;--r:255,75,82;--gold:206,184,128;--silver:178,184,190;--bronze:172,136,108}
 *{box-sizing:border-box}
 html{background:#000}
 body{margin:0;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),#000 url("../../assets/space.webp") center top/cover fixed}
@@ -85,19 +86,16 @@ td,dd,.num{font-variant-numeric:tabular-nums}
 .gap{font-size:1.0625rem;margin-top:16px;color:var(--ink-2)}
 .gap b{color:var(--ink);font-weight:600}
 
-/* Podium */
-.podium{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:16px;border-bottom:1px solid var(--rule-strong)}
-.podium div{position:relative;padding:20px 22px 22px;border-left:1px solid var(--rule);overflow:hidden}
-.podium div:first-child{border-left:0}
-.podium div{--m:var(--gold)}.podium div:nth-child(2){--m:var(--silver)}.podium div:nth-child(3){--m:var(--bronze)}
-.podium div::before{content:"";position:absolute;left:0;right:0;bottom:0;height:72%;background:linear-gradient(to top,rgba(var(--m),.42),rgba(var(--m),0))}
-.podium div::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:rgb(var(--m))}
-.podium div:nth-child(2)::before{height:56%}.podium div:nth-child(3)::before{height:44%}
-.podium .n{color:rgb(var(--m))!important}
-.podium div>*{position:relative}
-.podium .n{font-size:4.5rem;font-weight:800;letter-spacing:-.05em;line-height:.9;color:var(--ink)}
-.podium .who{font-size:1.125rem;font-weight:600;margin-top:10px}
-.podium .pts{font-size:1.75rem;font-weight:300;letter-spacing:-.02em}
+/* Podium: second, first, third; the winner in the middle on the highest step. Quiet metals. */
+.podium{display:grid;grid-template-columns:repeat(3,1fr);align-items:end;gap:10px;margin-top:22px;border-bottom:1px solid var(--rule-strong)}
+.podium>div{--m:var(--silver);--h:104px;text-align:center}
+.podium>div.p1{--m:var(--gold);--h:150px}.podium>div.p3{--m:var(--bronze);--h:74px}
+.podium .who{font-size:1.0625rem;font-weight:600;padding:0 8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.podium .p1 .who{font-size:1.25rem}
+.podium .pts{font-size:1.375rem;font-weight:300;letter-spacing:-.02em;margin:2px 0 12px}
+.podium .step{height:var(--h);display:grid;place-items:center;border-top:2px solid rgba(var(--m),.9);background:linear-gradient(to bottom,rgba(var(--m),.2),rgba(var(--m),.04))}
+.podium .n{font-size:3.25rem;font-weight:800;letter-spacing:-.05em;line-height:1;color:rgb(var(--m))}
+.podium .p1 .n{font-size:4.75rem}.podium .p3 .n{font-size:2.5rem}
 
 table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.9375rem}
 th{font-size:.8125rem;font-weight:400;color:var(--ink-3);text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--rule-strong)}
@@ -107,12 +105,13 @@ td.pos{width:44px;font-weight:600;padding-left:10px}
 td.mv{width:54px;font-size:.8125rem}
 tr.pro{background:linear-gradient(to right,rgba(var(--g),.26),rgba(var(--g),.04) 75%)}
 tr.rel{background:linear-gradient(to right,rgba(var(--r),.26),rgba(var(--r),.04) 75%)}
-tr.m1{background:linear-gradient(to right,rgba(var(--gold),.34),rgba(var(--gold),.04) 75%)}tr.m2{background:linear-gradient(to right,rgba(var(--silver),.28),rgba(var(--silver),.03) 75%)}tr.m3{background:linear-gradient(to right,rgba(var(--bronze),.32),rgba(var(--bronze),.04) 75%)}
-tr.m1 td.pos{color:rgb(var(--gold))}tr.m2 td.pos{color:rgb(var(--silver))}tr.m3 td.pos{color:rgb(var(--bronze))}
+tr.m1{--m:var(--gold)}tr.m2{--m:var(--silver)}tr.m3{--m:var(--bronze)}
+tr.m1 td:first-child,tr.m2 td:first-child,tr.m3 td:first-child{box-shadow:inset 2px 0 rgb(var(--m))}
+tr.m1 td.pos,tr.m2 td.pos,tr.m3 td.pos{color:rgb(var(--m))}
 tr.me{background:rgba(242,243,243,.1)}
 tr.pro.me{background:linear-gradient(to right,rgba(var(--g),.4),rgba(242,243,243,.12) 75%)}
 tr.me td:first-child{box-shadow:inset 3px 0 #fff}
-tr.m2.me{background:linear-gradient(to right,rgba(var(--silver),.4),rgba(242,243,243,.12) 75%)}
+
 tr.me .who{font-weight:700}
 tr.zone td{padding:8px 10px;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--rule-strong);background:none}
 .bars{display:inline-flex;align-items:center;gap:3px;height:26px;vertical-align:middle}
@@ -155,7 +154,7 @@ tr.zone td{padding:8px 10px;font-size:.75rem;letter-spacing:.1em;text-transform:
 .net{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 svg.race{display:block;width:100%;height:260px;margin-top:14px;border-bottom:1px solid var(--rule)}
 .note{font-size:.8125rem;color:var(--ink-3);margin-top:28px;max-width:80ch}
-@media (max-width:900px){.wrap{padding:20px 16px 72px}.hero{grid-template-columns:1fr}.side{text-align:left}.figs{grid-template-columns:repeat(2,1fr)}.cols,.lg{grid-template-columns:1fr;gap:28px}.hide-s{display:none}.podium .n{font-size:3rem}.podium div{padding:14px 12px 16px}.track .tag small{display:none}}
+@media (max-width:900px){.wrap{padding:20px 16px 72px}.hero{grid-template-columns:1fr}.side{text-align:left}.figs{grid-template-columns:repeat(2,1fr)}.cols,.lg{grid-template-columns:1fr;gap:28px}.hide-s{display:none}.podium .p1 .n{font-size:3.25rem}.podium .n{font-size:2.5rem}.track .tag small{display:none}}
 @media (prefers-reduced-motion:no-preference){.track .dot.me{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(255,255,255,.08),0 0 34px 10px rgba(255,255,255,.6)}}}
 </style>
 </head>
@@ -319,7 +318,7 @@ svg.race{display:block;width:100%;height:260px;margin-top:14px;border-bottom:1px
     rows+='<tr class="'+(i<3?"m"+(i+1)+" ":i<5?"pro ":i>24?"rel ":"")+(me?"me":"")+'"><td class="pos">'+(i+1)+'</td><td class="mv">'+mv(mvs[i])+'</td><td class="who">'+(me?"You (pablo_b)":n)+'</td><td class="hide-s">'+bars(d)+'</td><td class="rt">'+(today===null?'<span class="mut">—</span>':sg(today))+'</td><td class="rt"><b style="font-weight:600">'+sg(wk[i])+"</b></td></tr>";
   });
   document.getElementById("divT").innerHTML=rows;
-  function podium(el,list){document.getElementById(el).innerHTML=list.map(function(r,i){return '<div><span class="n">'+(i+1)+'</span><p class="who">'+r[0]+'</p><p class="pts">'+sg(r[1])+"</p></div>";}).join("");}
+  function podium(el,list){document.getElementById(el).innerHTML=[1,0,2].map(function(i){var r=list[i];return '<div class="p'+(i+1)+'"><p class="who">'+r[0]+'</p><p class="pts">'+sg(r[1])+'</p><div class="step"><span class="n">'+(i+1)+"</span></div></div>";}).join("");}
   podium("podium",[[order[0],wk[0]],[order[1],wk[1]],[order[2],wk[2]]]);
   // the track
   var lo=-12,hi=15,T=document.getElementById("track"),X=function(v){return (v-lo)/(hi-lo)*100;};
@@ -341,10 +340,10 @@ svg.race{display:block;width:100%;height:260px;margin-top:14px;border-bottom:1px
   document.getElementById("privT").innerHTML=pv.map(function(r,i){var me=r[0].indexOf("You")===0,c=r[2],d=c.map(function(v,k){return v-(k?c[k-1]:0);});return '<tr class="'+(i<3?"m"+(i+1)+" ":"")+(me?"me":"")+'"><td class="pos">'+(i+1)+'</td><td class="mv">'+mv(r[3])+'</td><td class="who">'+r[0]+'</td><td class="hide-s mut">'+r[1]+'</td><td class="hide-s">'+bars(d)+'</td><td class="rt"><b style="font-weight:600">'+(c.length?sg(c[c.length-1]):'<span class="mut">—</span>')+"</b></td></tr>";}).join("");
   var W=800,H=260,px=function(k){return 40+k*(W-170)/4;},py=function(v){return 24+(9-v)/14*(H-56);},s='<line x1="40" x2="'+(W-130)+'" y1="'+py(0)+'" y2="'+py(0)+'" stroke="rgba(242,243,243,.26)" stroke-dasharray="4 4"/>';
   ["Mon","Tue","Wed","Thu","Fri"].forEach(function(d,k){s+='<text x="'+px(k)+'" y="'+(H-6)+'" fill="#8a8f92" font-size="13" text-anchor="middle">'+d+"</text>";});
-  pv.forEach(function(r,i){var c=r[2];if(!c.length)return;var me=i===1,lead=i===0,col=me?"#fff":lead?"#f5c542":"rgba(242,243,243,.32)";
+  pv.forEach(function(r,i){var c=r[2];if(!c.length)return;var me=i===1,lead=i===0,col=me?"#fff":lead?"#ceb880":"rgba(242,243,243,.32)";
     s+='<polyline fill="none" points="'+c.map(function(v,k){return px(k)+","+py(v);}).join(" ")+'" stroke="'+col+'" stroke-width="'+(me?3:lead?2:1.2)+'" stroke-linejoin="round"/>';
-    var k=c.length-1;s+='<circle cx="'+px(k)+'" cy="'+py(c[k])+'" r="'+(me?6:3.5)+'" fill="'+(me?"#fff":lead?"#f5c542":"#8a8f92")+'"/>';
-    if(me||lead||i===2)s+='<text x="'+(px(k)+12)+'" y="'+(py(c[k])+(i===2?16:4))+'" fill="'+(me?"#fff":lead?"#f5c542":"#a3a8aa")+'" font-size="14" font-weight="'+(me?700:400)+'">'+(me?"You":r[0])+"</text>";});
+    var k=c.length-1;s+='<circle cx="'+px(k)+'" cy="'+py(c[k])+'" r="'+(me?6:3.5)+'" fill="'+(me?"#fff":lead?"#ceb880":"#8a8f92")+'"/>';
+    if(me||lead||i===2)s+='<text x="'+(px(k)+12)+'" y="'+(py(c[k])+(i===2?16:4))+'" fill="'+(me?"#fff":lead?"#ceb880":"#a3a8aa")+'" font-size="14" font-weight="'+(me?700:400)+'">'+(me?"You":r[0])+"</text>";});
   document.getElementById("race").innerHTML=s;
   document.addEventListener("click",function(e){
     var sh=e.target.closest("[data-share]");if(sh){var D=document.getElementById("share");D.hidden=!D.hidden;return;}
