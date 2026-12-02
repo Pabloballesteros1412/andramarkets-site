@@ -140,10 +140,12 @@ PRIVACY = [
     ("account", "Your account",
      "<p>An account is optional: every page and tool on the site works without one. If you open one on the "
      "<a href=\"../account/\">account page</a>, we keep the email address you give, the date the account "
-     "was created and the last time you signed in. We ask for nothing else: no name, no password and no "
-     "payment details.</p>"
-     "<p>Your address is used only to sign you in: each time you ask, we send it an email with a link, and "
-     "nothing else. It is not used for a newsletter or for marketing, and it is not shared or sold.</p>"
+     "was created and the last time you signed in, and your password in a scrambled form (a hash) from "
+     "which it cannot be read, by us or by anyone else. We ask for nothing else: no name and no payment "
+     "details.</p>"
+     "<p>Your address is used only for the account: one email to confirm the address when you create the "
+     "account, and one each time you ask to reset your password. It is not used for a newsletter or for "
+     "marketing, and it is not shared or sold.</p>"
      "<p>You can delete your account at any time on the account page (Delete my account). The account and "
      "its email address are then removed at once.</p>"),
 
@@ -196,8 +198,8 @@ PRIVACY = [
      "<li><b>Gmail</b> (Google) hosts the Andra Markets mailbox: if you write to us, your message and "
      "address are stored there, under Google's privacy policy.</li>"
      "<li><b>Supabase</b> (Supabase, Inc., United States) keeps the accounts, on servers in Europe: the "
-     "email address of each account, when it was created and when it last signed in. It also sends the "
-     "sign-in emails. When you sign in, your browser connects to it and it processes your IP address to "
+     "email address of each account, its password as a hash, when it was created and when it last signed "
+     "in. It also sends the emails that confirm an address and reset a password. When you sign in, your browser connects to it and it processes your IP address to "
      "answer and to limit excessive requests. Nothing is sent to it unless you use the account page.</li>"
      "<li><b>Cloudflare Workers</b> (Cloudflare, Inc., United States) runs the Andra Markets data service "
      "behind the company pages. When you look up a company, the ticker or the words you type in the search "

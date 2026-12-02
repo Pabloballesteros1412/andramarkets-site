@@ -4196,7 +4196,7 @@ def account_page():
     year = dt.datetime.now(dt.timezone.utc).year
     return shell(
         title="Sign in: Andra Markets",
-        desc="Sign in to Andra Markets with a link sent to your email.",
+        desc="Sign in to your Andra Markets account, or create one.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="../" aria-label="Andra Markets, home"><img src="../assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
 <nav class="nav" aria-label="Sections">{menu}<a href="../contact/">Contact</a><a href="./" aria-current="page">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
@@ -4204,21 +4204,39 @@ def account_page():
 <main id="main">
 <section class="sec sec--hero"><div class="sec__in acct" id="acct" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}">
 <h1 tabindex="-1">Sign in.</h1>
-<div data-view="signin"><form class="acct-form" novalidate><input class="acct-field" type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" autocapitalize="none" spellcheck="false" required>
-<button class="go" type="submit">Continue{HOME_ARROW}</button></form>
-<p class="acct-note" role="status">No password. We email you a link; the first one creates your account.</p>
+<div data-view="signin"><form class="acct-form" data-form="signin" novalidate>
+<input class="acct-field" type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+<input class="acct-field" type="password" name="password" placeholder="Password" aria-label="Password" autocomplete="current-password" required>
+<button class="go" type="submit">Sign in{HOME_ARROW}</button></form>
+<p class="acct-note" role="status"></p>
+<p class="acct-row"><button class="acct-quiet" type="button" data-go="create">Create an account</button><button class="acct-quiet" type="button" data-go="forgot">Forgot your password?</button></p>
 <noscript><p class="acct-note">Signing in needs JavaScript.</p></noscript></div>
-<div data-view="sent" hidden><p class="acct-copy">We sent a link to <span data-email></span>. Open it on this device.</p>
+<div data-view="create" hidden><form class="acct-form" data-form="create" novalidate>
+<input class="acct-field" type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+<input class="acct-field" type="password" name="password" placeholder="Password" aria-label="Password" autocomplete="new-password" minlength="8" required>
+<button class="go" type="submit">Create account{HOME_ARROW}</button></form>
+<p class="acct-note" role="status">At least 8 characters.</p>
+<p class="acct-row"><button class="acct-quiet" type="button" data-go="signin">I already have an account</button></p></div>
+<div data-view="forgot" hidden><form class="acct-form" data-form="forgot" novalidate>
+<input class="acct-field" type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+<button class="go" type="submit">Send the link{HOME_ARROW}</button></form>
+<p class="acct-note" role="status">We email you a link to choose a new one.</p>
+<p class="acct-row"><button class="acct-quiet" type="button" data-go="signin">Back to sign in</button></p></div>
+<div data-view="sent" hidden><p class="acct-copy">We sent a link to <span data-email></span>. <span data-why></span></p>
 <button class="go" type="button" data-act="again">Send it again{HOME_ARROW}</button>
-<button class="acct-quiet" type="button" data-act="other">Use another email</button>
-<p class="acct-note" role="status"></p></div>
+<p class="acct-note" role="status"></p>
+<p class="acct-row"><button class="acct-quiet" type="button" data-go="signin">Back to sign in</button></p></div>
+<div data-view="newpw" hidden><form class="acct-form" data-form="newpw" novalidate>
+<input class="acct-field" type="password" name="password" placeholder="New password" aria-label="New password" autocomplete="new-password" minlength="8" required>
+<button class="go" type="submit">Save it{HOME_ARROW}</button></form>
+<p class="acct-note" role="status">At least 8 characters.</p></div>
 <div data-view="account" hidden><p class="acct-copy" data-email></p>
 <ul class="acct-links">{things}</ul>
 <button class="go" type="button" data-act="out">Sign out{HOME_ARROW}</button></div>
 <div data-view="delete" hidden><p class="acct-copy">Your account and its email address are removed for good. What you keep in this browser stays here.</p>
 <button class="go" type="button" data-act="delete">Delete it{HOME_ARROW}</button>
-<button class="acct-quiet" type="button" data-act="keep">Keep it</button>
-<p class="acct-note" role="status"></p></div>
+<p class="acct-note" role="status"></p>
+<p class="acct-row"><button class="acct-quiet" type="button" data-go="account">Keep it</button></p></div>
 </div>
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><button type="button" id="acct-del" hidden>Delete my account &middot;&nbsp;</button><a href="../privacy/">Privacy and cookies</a></span></footer></section>
 </main>""",
