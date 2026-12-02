@@ -265,7 +265,7 @@
   /* What the page shows ------------------------------------------------------- */
 
   var UP = "#1fd27a", DOWN = "#ff4b52", BLUE = "#4da3ff", VIOLET = "#b78cff";
-  var tab = "overview", range = 0, fees = false, hm = "day", sel = null, side = "buy", geo = null, listTerm = "";
+  var tab = "overview", range = 0, fees = false, hm = "day", sel = null, side = "buy", geo = null, listTerm = "", listMkt = "all", listN = 60;
   function $(n) { return q('[data-yf="' + n + '"]'); }
   function all(sel2) { return Array.prototype.slice.call(page.querySelectorAll(sel2)); }
   function signed(v, dec, unit) {
@@ -545,10 +545,12 @@
   function renderList() {
     var term = listTerm.toLowerCase(), held = {}, list;
     F.lots.forEach(function (l) { held[l.s] = l.v > 0 ? "long" : "short"; });
-    if (term) list = P.companies.filter(function (c) { return c.n.toLowerCase().indexOf(term) >= 0 || c.s.toLowerCase().indexOf(term) === 0; }).slice(0, 40);
-    else list = F.lots.map(function (l) { return by[l.s]; }).filter(Boolean).concat(P.companies.filter(function (c) { return !held[c.s]; }).slice(0, 40 - F.lots.length));
-    var k = today(), missing = {};
-    $("uniN").textContent = term ? list.length + (list.length === 40 ? " or more match" : " match") : P.companies.length.toLocaleString("en-US") + " companies the site follows";
+    var inMkt = function (c) { return listMkt === "all" || c.m === listMkt; };
+    if (term) list = P.companies.filter(function (c) { return inMkt(c) && (c.n.toLowerCase().indexOf(term) >= 0 || c.s.toLowerCase().indexOf(term) === 0); });
+    else list = F.lots.map(function (l) { return by[l.s]; }).filter(function (c) { return c && inMkt(c); }).concat(P.companies.filter(function (c) { return !held[c.s] && inMkt(c); }));
+    var k = today(), missing = {}, total = list.length;
+    list = list.slice(0, listN);
+    $("uniN").textContent = total.toLocaleString("en-US") + (term ? " match" : total === 1 ? " company" : " companies");
     $("uni").innerHTML = list.map(function (c) {
       var have = data[c.m] && (c.u === "USD" || data.fx);
       if (!have) { missing[c.m] = 1; if (c.u !== "USD") missing.fx = 1; }
@@ -557,6 +559,11 @@
     var keys = Object.keys(missing).filter(function (x) { return P.files[x] && !data[x]; });
     if (keys.length) { var left = keys.length; keys.forEach(function (x) { load(x, function () { if (--left === 0 && tab === "trade") renderList(); }); }); }
   }
+  if ($("uni")) $("uni").addEventListener("scroll", function () {
+    var u = this;
+    if (u.scrollTop + u.clientHeight < u.scrollHeight - 400 || u.querySelectorAll("button").length < listN) return;
+    var y = u.scrollTop; listN += 80; renderList(); u.scrollTop = y;
+  }, { passive: true });
   function amount() { var p = parseFloat($("size").value); return isFinite(p) && p > 0 ? Math.round(p / 100 * value() / 100) * 100 : 0; }
   function renderTicket() {
     var c = by[sel];
@@ -689,7 +696,7 @@
   }
   var armed = false;
   page.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-tab],[data-sym],[data-trim],[data-close],[data-cancel],[data-range],[data-fee],[data-hm],[data-side],[data-act],[data-dlg]");
+    var t = e.target.closest("[data-tab],[data-mkt],[data-sym],[data-trim],[data-close],[data-cancel],[data-range],[data-fee],[data-hm],[data-side],[data-act],[data-dlg]");
     if (!t) return;
     function a(n) { return t.getAttribute(n); }
     if (a("data-act") !== "reset") armed = false;
@@ -700,6 +707,7 @@
     else if (a("data-cancel")) { F.orders.splice(+a("data-cancel"), 1); write(); render(); say("Order cancelled."); }
     else if (a("data-range") != null) { range = +a("data-range"); all("[data-range]").forEach(function (b) { b.setAttribute("aria-pressed", b === t ? "true" : "false"); }); drawFund(null); }
     else if (a("data-fee") != null) { fees = a("data-fee") === "1"; all("[data-fee]").forEach(function (b) { b.setAttribute("aria-pressed", b === t ? "true" : "false"); }); render(); }
+    else if (a("data-mkt")) { listMkt = a("data-mkt"); listN = 60; all("[data-mkt]").forEach(function (b) { b.setAttribute("aria-pressed", b === t ? "true" : "false"); }); renderList(); $("uni").scrollTop = 0; }
     else if (a("data-hm")) { hm = a("data-hm"); all("[data-hm]").forEach(function (b) { b.setAttribute("aria-pressed", b === t ? "true" : "false"); }); heat(); }
     else if (a("data-side")) { side = a("data-side"); renderTicket(); }
     else if (a("data-dlg")) { if (a("data-dlg") === "save") saveSetup(); else if (a("data-dlg") === "print") window.print(); else $("dlg").hidden = true; }
@@ -717,7 +725,7 @@
   page.addEventListener("input", function (e) {
     var t = e.target, th = t.getAttribute("data-th");
     if (th) { var l = lot(th); if (l) { l.th = t.value.slice(0, 160); write(); } }
-    else if (t === $("find")) { listTerm = t.value.trim(); renderList(); }
+    else if (t === $("find")) { listTerm = t.value.trim(); listN = 60; renderList(); $("uni").scrollTop = 0; }
     else if (t.closest('[data-yf="tk"]')) renderTicket();
   });
   page.addEventListener("change", function (e) { if (e.target === $("trig")) renderTicket(); });
