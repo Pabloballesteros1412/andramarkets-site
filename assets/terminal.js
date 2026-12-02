@@ -39,7 +39,8 @@ const MONTHN=['January','February','March','April','May','June','July','August',
 const params=new URLSearchParams(location.search);
 const MK={};CFG.markets.forEach(m=>MK[m.key]=m);
 let MONTHS=24,DAYS=504,W0=0,TOT=0,SY=[],BM='SPX',BMLAB=PANIC?'Holding on':'S&P 500 held',DATES=[],ready=false,crash=null,rawP=null;
-let mode=PANIC?'crash':params.get('g')?'shared':'daily',lenSel=LENS[+params.get('len')]&&+params.get('len')!==36?+params.get('len'):24;
+const LG=window.AndraLeague,LEAGUE=INTRA&&LG&&LG.ready; // the league session: the day's draw comes from the server, and so does the score
+let mode=PANIC?'crash':params.get('g')?'shared':LEAGUE&&params.get('league')?'league':'daily',lenSel=LENS[+params.get('len')]&&+params.get('len')!==36?+params.get('len'):24;
 let primary=PANIC?(CFG.panic.includes(params.get('m'))?params.get('m'):CFG.panic[0]):'sp500';
 const DP={},NAME={},D={},RAW={};
 const F=(k,v)=>fmt(v,DP[k]);
@@ -448,6 +449,7 @@ function finish(){WO.length=0;alerts.length=0;const acted=fills.filter(x=>x.tag!
     $('endSum').innerHTML=`You finished ${Math.abs(pts)<.05?'level with holding on':mv(pts,1,' pts')+(pts>0?' ahead of holding on':' behind holding on')}${acted?'':': you never sold'}.`}
   else{word=G.luck?G.luck.word:'';$('endRes').innerHTML=mv(ret);
     $('endSum').innerHTML=`You close at ${usd(eq,0)}: ${mv(pts,1,' pts')} against holding the S&amp;P 500, which returned ${mv((bm/CAP-1)*100)}.`}
+  if(mode==='league')leagueSend();
   const games=saveGame({t:Date.now(),mode,market:primary,day:todayIso(),from:INTRA?etDay(from.getTime()):iso(PANIC?pkD:from),to:INTRA?etDay(to.getTime()):iso(to),len:MONTHS,pts:+pts.toFixed(1),ret:+ret.toFixed(1),v:word});
   const R={ep,period,pts,ret,word,games,name,G,eq,bm};
   // which years were these? one right answer among three from other times
@@ -569,9 +571,10 @@ addEventListener('resize',frame0);
 // ---------- opening a session ----------
 const NOTE={6:'About a minute at 2 sessions a second; six minutes at a session every 3 seconds.',24:'About four minutes at 2 sessions a second; faster with 6 or 25, slower to watch each session.',60:'About ten minutes at 2 sessions a second: several cycles.',120:'A full decade: use 6 or 25 sessions a second between decisions.'};
 function intro(){
-  if(INTRA){root.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===(mode==='daily'?'daily':'random')));
-    $('lenNote').textContent=(mode==='daily'?'The same session for everyone today. ':mode==='shared'?'A session someone shared with you. ':'')+'78 five-minute bars: about two and a half minutes at a bar every 2 seconds, four at a bar every 3.';
-    $('tag').textContent=mode==='daily'?'Daily challenge, '+longDay(new Date()):mode==='shared'?'Shared session':'Random session';return}
+  if(INTRA){root.querySelectorAll('[data-mode]').forEach(b=>{b.hidden=b.dataset.mode==='league'&&!LEAGUE;b.setAttribute('aria-pressed',b.dataset.mode===(mode==='daily'||mode==='league'?mode:'random'))});
+    $('lenNote').textContent=mode==='league'?(LG.signed()?'The league session: the same for everyone today, one attempt, scored against the market. Once you start, send it within 90 minutes.':'Sign in on the Account page to play the league session.')
+      :(mode==='daily'?'The same session for everyone today. ':mode==='shared'?'A session someone shared with you. ':'')+'78 five-minute bars: about two and a half minutes at a bar every 2 seconds, four at a bar every 3.';
+    $('tag').textContent=mode==='league'?'League session':mode==='daily'?'Daily challenge, '+longDay(new Date()):mode==='shared'?'Shared session':'Random session';return}
   if(PANIC){root.querySelectorAll('[data-market]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.market===primary));$('pName').textContent='the '+MK[primary].name;
     $('tag').textContent='A hidden crash · '+MK[primary].name;$('lenNote').textContent='Three years from the record high, about six minutes at 2 sessions a second.';return}
   const m=mode==='daily'?24:lenSel;$('lenTitle').textContent=LENS[m];
@@ -583,14 +586,28 @@ root.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{if(ready)return;m
 root.querySelectorAll('[data-len]').forEach(b=>b.onclick=()=>{if(ready)return;lenSel=+b.dataset.len;if(mode!=='shared'||!params.get('g'))mode=lenSel===24&&mode==='daily'?'daily':'random';intro()});
 root.querySelectorAll('[data-market]').forEach(b=>b.onclick=()=>{if(ready)return;primary=b.dataset.market;params.delete('g');intro()});
 let opening=false;
+const LG_WHY={signin:'Sign in on the Account page to play the league session.',name:'Choose your public name on the Leagues page first.',closed:'The league rests at the weekend: the next session is on Monday.',
+  played:'You have played today\'s league session. The next one opens at midnight, New York time.',late:'Today\'s league session was started more than 90 minutes ago and can no longer be sent.',
+  offline:'No connection. Try again.',server:'The league did not answer. Try again in a moment.'};
+// The league session is over: the fills go to the server, which replays them over the session's bars and writes the score.
+function leagueSend(){const el=$('endSum'),p=document.createElement('span');p.className='lgres';p.textContent=' Sending your session to the league…';el.appendChild(p);
+  const list=fills.slice().reverse().map(f=>({d:f.d,k:f.k,sd:f.sd,q:f.q,price:f.price,tag:f.tag}));
+  LG.play({action:'submit',fills:list}).then(a=>{
+    p.innerHTML=a.ok?` League: ${mv(+a.points,2,' pts')} against the market, checked by the server. <a href="${BASE}leagues/">See your place</a>.`
+      :' '+esc(a.error==='played'?'This league session was already sent.':a.error==='late'?LG_WHY.late:a.error==='price'||a.error==='power'||a.error==='order'||a.error==='size'||a.error==='market'||a.error==='result'?'The league could not confirm this session, so it was not scored.':'The league did not answer: your session was not scored. Reload this page within the 90 minutes to try again.')})}
 async function begin(){
   if(opening||ready)return;opening=true;$('lenNote').textContent="Loading the market's history…";
+  let lgDay=null;
+  if(mode==='league'){const a=await LG.play({action:'start'});
+    if(a.error){opening=false;$('lenNote').textContent=LG_WHY[a.error]||LG_WHY.server;return}
+    lgDay=a.session}
   try{
     const R=rawP=await loadRaw(primary);let start=-1;
     if(PANIC){const list=crashes(R),g=params.get('g'),sh=g?indexOfDate(R,g):-1,last=loadGames()[0],avoid=last&&last.market===primary?indexOfDate(R,last.from):-1,pool=list.filter(c=>c.peak!==avoid);
       crash=list.find(c=>c.peak===sh)||pool[Math.floor(Math.random()*pool.length)]||list[0];start=crash.peak+1;MONTHS=36;DAYS=Math.min(756,R.t.length-start)}
     else if(INTRA){SESS=sessions(R);if(!SESS.length)throw new Error('no sessions');let si=-1;
       if(mode==='shared'){si=SESS.findIndex(x=>x.day===params.get('g'));if(si<0)mode='random'}
+      if(mode==='league'){si=SESS.findIndex(x=>x.day===lgDay);if(si<0)throw new Error('league session')}
       // today's challenge is drawn from sessions at least five days old: the draw then depends on the date alone, not on when the archive last grew
       if(mode==='daily'){const cut=iso(new Date(Date.now()-5*864e5)),old=SESS.filter(x=>x.day<=cut).length||SESS.length;si=Math.floor(rng(hash('andra-intra-'+todayIso()))()*old)}
       else if(mode==='random')si=Math.floor(Math.random()*SESS.length);

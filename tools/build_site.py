@@ -1200,7 +1200,8 @@ HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N
 # Links a group's section on the homepage carries under the one to its map (owner, 2 Dec 2026: the two trading
 # simulators straight from the homepage).
 HOME_MORE = {"tools": (("Trading Simulator", "simulators/trading-simulator/", ""),
-                       ("Trade the History", "simulators/trade-the-history/", ""))}
+                       ("Trade the History", "simulators/trade-the-history/", ""),
+                       ("Leagues", "leagues/", ""))}
 # The figure behind each group on the homepage, numbered in the order of the page (assets/home.js: 0 is the horse,
 # 7 the close); a group not named here has none.
 HOME_SHAPE = {"markets": 1, "research": 2, "hedge-fund-data": 3, "tools": 4, "crypto": 5, "careers": 6}
@@ -2991,7 +2992,7 @@ def sim_index(sim):
   <div class="wrap">
     <header class="page__head">
       <h1 class="page__title">Simulators</h1>
-      <p class="lede">Play through real market history and test your decisions. Every simulator runs in your browser; your results stay on your device.</p>
+      <p class="lede">Play through real market history and test your decisions. Every simulator runs in your browser; your results stay on your device. The Trading Simulator's daily session is also played as <a href="../leagues/">a league</a>.</p>
     </header>
     {rows}
   </div>
@@ -3069,7 +3070,7 @@ def terminal_page(kind, sim):
         intro = """<p class="eb">Paper trading terminal</p>
               <h2>$100,000. One real session. Five minutes a bar.</h2>
               <p>A hidden day of the US market, from the opening bell to the close. Indices, gold, oil, the euro and bitcoin, long or short with up to 2× margin. Everything is closed at the bell: can you end the day ahead of simply holding the S&amp;P 500?</p>
-              <div class="seg" role="group" aria-label="Game" data-t="modes"><button type="button" data-mode="daily" aria-pressed="true">Today's challenge</button><button type="button" data-mode="random" aria-pressed="false">Random session</button></div>"""
+              <div class="seg" role="group" aria-label="Game" data-t="modes"><button type="button" data-mode="daily" aria-pressed="true">Today's challenge</button><button type="button" data-mode="random" aria-pressed="false">Random session</button><button type="button" data-mode="league" aria-pressed="false" hidden>League session</button></div>"""
         how = [("You get $100,000 of paper money at the opening bell of one real session of the US market, 9:30 to 16:00 New York "
                 "time, without being told which day it is. The chart moves in five-minute bars, 78 to the session. Every market "
                 "with bars that day is on the watchlist: the S&amp;P 500, the Nasdaq, the Dow, the Russell 2000, gold, crude oil, "
@@ -3271,10 +3272,147 @@ def terminal_page(kind, sim):
 <script type="application/json" id="term-config">{config}</script>"""
     if not ok:
         return sim_shell_page(slug, name, desc, "", (), False)
-    body = f'<main id="main" class="term-page" data-base="../../">\n{inner}\n</main>'
+    # the Trading Simulator also plays the day's league session (leagues/): assets/league-api.js talks to the server
+    league = f' data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}"' if intra else ""
+    body = f'<main id="main" class="term-page" data-base="../../"{league}>\n{inner}\n</main>'
     return shell(title=f"{name}: Andra Markets Simulators", desc=html.unescape(re.sub("<[^>]+>", "", desc)), body=body,
-                 home="../../", base="../../", path=f"simulators/{slug}/", scripts=("terminal.js",),
+                 home="../../", base="../../", path=f"simulators/{slug}/", scripts=("league-api.js", "terminal.js") if intra else ("terminal.js",),
                  head=f'\n<link rel="stylesheet" href="../../assets/terminal.css?v={ver("terminal.css")}">')
+
+
+LEAGUE_DIVISIONS = ("Andra", "Gallop", "Canter", "Trot", "Walk")  # 1 to 5, the top first: a horse's gaits
+
+
+def leagues_page():
+    """Leagues (leagues/; owner-approved mock, 2 Dec 2026: docs/proposals/leagues.html): divisions with
+    promotion and relegation on the Trading Simulator's daily session, everyone's tables, leagues among
+    friends and a card to share a place. assets/leagues.js draws it from the database's league functions
+    (docs/leagues.sql) through assets/league-api.js; assets/leagues.css styles it (DESIGN.md, Leagues)."""
+    chips = lambda attr, items: "".join(f'<button type="button" {attr}="{v}" aria-pressed="{"true" if on else "false"}">{t}</button>' for v, t, on in items)
+    gaits = ", ".join(reversed(LEAGUE_DIVISIONS[1:]))
+    body = f"""<main id="main" class="sim-page" data-base="../">
+  <div class="wrap">
+    <div class="lg" id="lg" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}" data-play="../simulators/trading-simulator/?league=1" data-account="../account/" data-horse="../andra-horse.png" data-space="../assets/space.webp">
+      <p class="dd__crumbs"><a href="../tools-map/">Tools</a> <span aria-hidden="true">/</span> <a href="../simulators/trading-simulator/">Trading Simulator</a> <span aria-hidden="true">/</span> Leagues</p>
+      <header class="lg-hero">
+        <div>
+          <h1 data-l="div">Leagues</h1>
+          <p class="lg-sub" data-l="sub">One hidden session of the market a day, the same for everyone, one attempt each. Your score is how many points you beat that session's market by.</p>
+        </div>
+        <div class="lg-side">
+          <div class="lg-clock" data-l="clock"></div>
+          <p data-l="clockNote"></p>
+          <a class="lg-btn" data-l="play" href="../account/">Sign in to play</a>
+          <p class="lg-share"><button type="button" class="lg-lnk" data-act="share" hidden>Share your place</button></p>
+        </div>
+      </header>
+      <p class="lg-status" data-l="status" role="status"></p>
+      <section class="lg-name" id="lg-name" data-l="name" aria-labelledby="lg-h-name" hidden>
+        <h2 id="lg-h-name">Choose your public name</h2>
+        <p>It is the name the tables show. Your email address is never shown. 3 to 20 letters, figures, dots or underscores.</p>
+        <form class="lg-row" data-form="name"><label class="lg-fld"><span>Public name</span><input type="text" name="handle" maxlength="20" autocomplete="off" spellcheck="false" required></label><button type="submit" class="lg-btn lg-btn--line">Take your seat</button></form>
+      </section>
+      <dl class="lg-figs" data-l="figs" hidden></dl>
+      <div class="lg-tabs" role="tablist" aria-label="Leagues">
+        <button type="button" role="tab" data-tab="div" aria-selected="true">Your division</button>
+        <button type="button" role="tab" data-tab="all" aria-selected="false">Everyone</button>
+        <button type="button" role="tab" data-tab="priv" aria-selected="false">Your leagues</button>
+        <button type="button" role="tab" data-tab="rules" aria-selected="false">How it works</button>
+      </div>
+
+      <div data-pane="div">
+        <div class="lg-sh"><h2>The week so far</h2><p><span data-l="divH"></span> · <span data-l="divP"></span></p></div>
+        <div class="lg-track" data-l="track" hidden></div>
+        <div class="lg-axis" data-l="axis" hidden></div>
+        <p class="lg-gap" data-l="gap" hidden></p>
+        <div class="lg-cols">
+          <div>
+            <div class="lg-podium" data-l="podium" hidden></div>
+            <div class="lg-sh"><h2>The table</h2><p>the bars are each player's sessions, Monday to Friday</p></div>
+            <table>
+              <thead><tr><th scope="col"><span class="visually-hidden">Place</span></th><th scope="col"><span class="visually-hidden">Places gained or lost</span></th><th scope="col">Player</th><th scope="col" class="lg-hide">Sessions</th><th scope="col" class="lg-rt">Today</th><th scope="col" class="lg-rt">Week</th></tr></thead>
+              <tbody data-l="divT"></tbody>
+            </table>
+            <p class="lg-note" data-l="divNote"></p>
+          </div>
+          <div>
+            <div class="lg-sh"><h2>The ladder</h2></div>
+            <ol class="lg-ladder" data-l="ladder"></ol>
+            <p class="lg-para">When a week closes, the first five of every group go up a division and the last five go down. Your week counts your best four sessions of five, so one missed day costs nothing.</p>
+            <div data-l="histWrap" hidden>
+              <div class="lg-sh"><h2>Your last weeks</h2></div>
+              <table><thead><tr><th scope="col">Week</th><th scope="col">Division</th><th scope="col" class="lg-rt">Place</th><th scope="col" class="lg-rt">Points</th></tr></thead><tbody data-l="hist"></tbody></table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div data-pane="all" hidden>
+        <div class="lg-sh"><h2>Everyone</h2><p data-l="allN"></p><span class="lg-grow"></span>
+          <div class="lg-chips" role="group" aria-label="Period">{chips("data-per", (("day", "Today", True), ("month", "This month", False), ("year", "This year", False)))}</div></div>
+        <div class="lg-podium" data-l="podiumAll" hidden></div>
+        <table>
+          <thead><tr><th scope="col"><span class="visually-hidden">Place</span></th><th scope="col">Player</th><th scope="col" class="lg-hide">Division</th><th scope="col" class="lg-rt lg-hide">Sessions</th><th scope="col" class="lg-rt">Points</th></tr></thead>
+          <tbody data-l="allT"></tbody>
+        </table>
+        <p class="lg-para">The month and the year add up every daily session played. Today's table opens to you once you have played, so nobody sees a score before trading the session.</p>
+      </div>
+
+      <div data-pane="priv" hidden>
+        <p class="lg-para" data-l="privNeed" hidden></p>
+        <div class="lg-priv" data-l="privBody" hidden>
+          <div>
+            <div class="lg-sh"><h2>Your leagues</h2></div>
+            <div class="lg-list" data-l="list"></div>
+            <form data-form="create"><label class="lg-fld"><span>Start a league</span><input type="text" name="name" placeholder="Its name" maxlength="40" required></label>
+              <p style="margin-top:14px"><button type="submit" class="lg-btn lg-btn--line">Create it</button></p></form>
+            <form data-form="join"><label class="lg-fld"><span>Join one</span><input type="text" name="code" placeholder="Invitation code" maxlength="12" autocomplete="off" spellcheck="false" required></label>
+              <p style="margin-top:14px"><button type="submit" class="lg-btn lg-btn--line">Join</button></p></form>
+          </div>
+          <div data-l="view" hidden>
+            <div class="lg-sh"><h2 data-l="viewH"></h2><p data-l="viewP"></p><span class="lg-grow"></span>
+              <div class="lg-chips" role="group" aria-label="Period">{chips("data-lper", (("day", "Today", False), ("week", "Week", True), ("month", "Month", False), ("year", "Year", False)))}</div></div>
+            <div class="lg-invite"><span>Invite with this link:</span><code data-l="invite"></code><button type="button" class="lg-lnk" data-act="copyInvite">Copy</button><button type="button" class="lg-lnk" data-act="recode" hidden>New code</button></div>
+            <svg class="lg-race" data-l="race" viewBox="0 0 800 260" role="img" aria-label="The week in this league: each player's points day by day" hidden></svg>
+            <p class="lg-gap" data-l="viewGap" hidden></p>
+            <table>
+              <thead><tr><th scope="col"><span class="visually-hidden">Place</span></th><th scope="col">Player</th><th scope="col" class="lg-hide">Division</th><th scope="col" class="lg-hide">Sessions</th><th scope="col" class="lg-rt">Points</th></tr></thead>
+              <tbody data-l="viewT"></tbody>
+            </table>
+            <p style="margin-top:18px"><button type="button" class="lg-lnk" data-act="leave">Leave this league</button></p>
+          </div>
+        </div>
+      </div>
+
+      <div data-pane="rules" hidden>
+        <div class="lg-sh"><h2>How it works</h2></div>
+        <p class="lg-para"><b>The session.</b> Every weekday one real session of the US market is drawn, hidden and rebased, the same for everyone. You trade it once in the <a class="lg-lnk" href="../simulators/trading-simulator/?league=1">Trading Simulator</a>: five-minute bars from the opening bell to the close, a paper $100,000.</p>
+        <p class="lg-para"><b>The score.</b> Your return on the session less the S&amp;P 500's own, in points. Holding the index from the open to the close scores 0. Borrowing more does not help by itself: it adds to losses as much as to gains.</p>
+        <p class="lg-para"><b>The check.</b> The simulator sends your trades, not your result. The server replays them over the session's real bars, refuses a trade at a price that bar never saw, and writes the score itself. Once you start a session you have 90 minutes to send it.</p>
+        <p class="lg-para"><b>Divisions.</b> Five, named after a horse's gaits: {gaits}, and {LEAGUE_DIVISIONS[0]} at the top. Each week you sit in a group of 30. A week runs Monday to Friday and counts your best four sessions; when it closes, the first five go up and the last five go down.</p>
+        <p class="lg-para"><b>Bots.</b> A group always has 30 seats. The ones no player has taken are held by bots, marked "bot" wherever they appear: they score a little above or below the market each day, and one leaves each time a player joins the group.</p>
+        <p class="lg-para"><b>Your leagues.</b> Start one, send the link, and the same scores make a table among you: today, the week, the month, the year. Up to 50 players a league.</p>
+        <p class="lg-para"><b>Your name.</b> You choose a public name the first time. Your email address is never shown, and deleting your account on the Account page removes your name and your scores.</p>
+      </div>
+
+      <div class="lg-dlg" data-l="share" hidden>
+        <div class="lg-box" role="dialog" aria-modal="true" aria-labelledby="lg-h-share">
+          <div class="lg-sh"><h2 id="lg-h-share">Share your place</h2><span class="lg-grow"></span><button type="button" class="lg-lnk" data-act="share">Close</button></div>
+          <canvas class="lg-card" data-l="card" width="1200" height="630" role="img"></canvas>
+          <div class="lg-chips" role="group" aria-label="Card" style="margin-top:14px">{chips("data-share", (("week", "This week", True), ("year", "The year", False), ("league", "Your league", False)))}</div>
+          <div class="lg-net"><a class="lg-btn lg-btn--line" data-l="netX" target="_blank" rel="noopener">X</a><a class="lg-btn lg-btn--line" data-l="netLi" target="_blank" rel="noopener">LinkedIn</a><a class="lg-btn lg-btn--line" data-l="netWa" target="_blank" rel="noopener">WhatsApp</a><a class="lg-btn lg-btn--line" data-l="netTg" target="_blank" rel="noopener">Telegram</a><button type="button" class="lg-btn lg-btn--line" data-act="copy">Copy text and link</button><button type="button" class="lg-btn lg-btn--line" data-act="save">Save image</button></div>
+          <p class="lg-note">The card shows your public name, your place and your points. Nothing is posted for you: each button opens that network with the text and the link ready. For Instagram or TikTok, save the image and post it there.</p>
+        </div>
+      </div>
+      <p class="lg-note">Paper money and a game: no prize, nothing to buy, and not advice.</p>
+      <noscript><p class="dd__pending">The leagues need JavaScript.</p></noscript>
+    </div>
+  </div>
+</main>"""
+    return shell(title="Leagues: Andra Markets", desc="The Trading Simulator's daily session as a league: five divisions with promotion and relegation every week, "
+                 "tables for the day, the month and the year, and leagues among friends.", body=body,
+                 home="../", base="../", path="leagues/", scripts=("league-api.js", "leagues.js"),
+                 head=f'\n<link rel="stylesheet" href="../assets/leagues.css?v={ver("leagues.css")}">')
 
 
 def sim_fed_page(sim):
@@ -7618,7 +7756,7 @@ def main():
         shutil.copyfile(r["pdf"], research_dir / "pdf" / f"{r['slug']}.pdf")
     for slug, make in (("interview-prep", lambda: interview_page(notes)), ("sources", sources_page),
                        ("legal", legal_page), ("privacy", privacy_page), ("contact", contact_page),
-                       ("account", account_page)):
+                       ("account", account_page), ("leagues", leagues_page)):
         (OUT / slug).mkdir(exist_ok=True)
         (OUT / slug / "index.html").write_text(make())
     for i, rec in enumerate(notes):
@@ -7749,7 +7887,7 @@ def csp_policy(page_html):
     # no script of TradingView's, so only frame-src opens.
     framed = live or "assets/connections.js" in page_html
     # The account page (assets/account.js) calls Supabase, where the accounts are kept.
-    accounts = f" {SUPABASE_URL}" if "assets/account.js" in page_html else ""
+    accounts = f" {SUPABASE_URL}" if "assets/account.js" in page_html or "assets/league-api.js" in page_html else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
     # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
     maps = sorted(set(re.findall(r"https://[a-z0-9.-]+", html.unescape(m.group(1))))
