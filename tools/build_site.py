@@ -103,6 +103,18 @@ SITE_URL = os.environ.get("SITE_URL", "").strip().rstrip("/")
 PROFILE_API = (os.environ.get("PROFILE_API", "").strip()
                or "https://andra-profile-api.pabloballesteros141.workers.dev").rstrip("/")
 
+# Accounts (owner, 2 Dec 2026): readers sign in on account/ with a link sent by email. The
+# accounts are kept by Supabase Auth (a project in the EU); assets/account.js calls it from
+# the browser. Both values are public: the key is the project's publishable key, made to be
+# shipped in pages (the secret key is never used by the site and must never be written here).
+# The repository variables SUPABASE_URL and SUPABASE_KEY override them at deploy time.
+SUPABASE_URL = (os.environ.get("SUPABASE_URL", "").strip()
+                or "https://dykflnzntjqfrkiickfl.supabase.co").rstrip("/")
+SUPABASE_KEY = (os.environ.get("SUPABASE_KEY", "").strip()
+                or "sb_publishable_kztY8CEl3PeBheWcl-69Gw_AqJYFYvk")
+# The header's link to account/: "Sign in", or "Account" once THEME_BOOT has found a session.
+ACCOUNT_WORDS = '<span class="acct-out">Sign in</span><span class="acct-in">Account</span>'
+
 # Cloudflare Web Analytics (owner's choice, 9 Nov 2026): a count of visits that sets no
 # cookies and keeps nothing in the visitor's browser, so the site still needs no cookie
 # banner. The token is public (every page carries it). Set it with the repository variable
@@ -1102,6 +1114,8 @@ THEME_BOOT = (
     "(function(){var t='dark';"
     "document.documentElement.setAttribute('data-theme',t);"
     "var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#000000'})();"
+    # a signed-in reader (assets/account.js keeps the session): the header says Account, not Sign in
+    "try{if(localStorage.getItem('andra-session'))document.documentElement.classList.add('signed')}catch(e){}"
 )
 
 # Moving between pages. Leaving the homepage, its scene scales up and goes dark
@@ -1201,8 +1215,8 @@ def page(notes, cal):
         desc="Andra Markets is a markets research platform: dashboards, quant tools, an economic calendar, a daily close note, research and a guide to breaking into Wall Street.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="#top" aria-label="Andra Markets, home"><img src="assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
-<nav class="nav" aria-label="Sections">{menu}<a href="contact/">Contact</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
-<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="contact/">Contact us</a></nav>
+<nav class="nav" aria-label="Sections">{menu}<a href="contact/">Contact</a><a href="account/">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a></nav>
 <nav class="rail" aria-label="Page sections"><a href="#top" aria-label="Top"></a><a href="#record" aria-label="The record"></a>{"".join(f'<a href="#{key}" aria-label="{name}"></a>' for key, name, _, _ in NAV_GROUPS)}<a href="#contact" aria-label="Contact"></a></nav>
 <main id="main">
 <section class="sec sec--hero" id="top" data-shape="0"><div class="sec__in"><h1>Markets, on the record.</h1></div>
@@ -1550,6 +1564,7 @@ def site_header(home, base, nav=True):
     {search}
     {legal}
     {contact}
+    <a class="btn btn--sm btn--ghost contact-btn" href="{base}account/">{ACCOUNT_WORDS}</a>
     {menu_btn}
   </div>
 </header>"""
@@ -1569,6 +1584,7 @@ def site_footer(home, base):
       </a>
       <p>Research on US and global markets.</p>
       <a class="btn btn--sm btn--ghost foot__contact" href="{base}contact/">Contact us</a>
+      <a class="btn btn--sm btn--ghost foot__contact" href="{base}account/">{ACCOUNT_WORDS}</a>
     </div>
     <nav class="foot__nav foot__nav--groups" aria-label="Footer">
       <div class="foot__group"><p class="foot__gt">Markets</p><a href="{base}markets/">All markets</a></div>
@@ -4160,12 +4176,54 @@ def privacy_sections():
 
 
 def privacy_page():
-    lede = ("Andra Markets collects almost nothing: no accounts, no advertising, no cookies of its own, and only "
-            "a count of visits that does not identify you." if ANALYTICS_TOKEN else
-            "Andra Markets collects almost nothing: no accounts, no analytics, no advertising and no cookies of its own.")
+    lede = ("Andra Markets collects almost nothing: an email address if you open an account, no advertising, no "
+            "cookies of its own, and only a count of visits that does not identify you." if ANALYTICS_TOKEN else
+            "Andra Markets collects almost nothing: an email address if you open an account, no analytics, no advertising and no cookies of its own.")
     return legal_doc("privacy", "Privacy and cookies", lede,
                      privacy_sections(), PRIVACY_UPDATED,
                      "How Andra Markets handles personal data and cookies: what is stored, which providers serve the site, and your rights.")
+
+
+def account_page():
+    """Sign in and the reader's account (account/, owner-approved mock, 2 Dec 2026): one screen
+    in the homepage's language, a headline over the horizon of light (assets/horizon.js) and,
+    signed out, one field. assets/account.js shows one of four screens: sign in, check your
+    email, the account, and the question before deleting it. Kept out of search engines."""
+    menu = "".join(f'<a href="../#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
+    things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
+        ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
+        ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/")))
+    year = dt.datetime.now(dt.timezone.utc).year
+    return shell(
+        title="Sign in: Andra Markets",
+        desc="Sign in to Andra Markets with a link sent to your email.",
+        body=f"""<canvas id="scene" aria-hidden="true"></canvas>
+<header class="bar"><a class="brand" href="../" aria-label="Andra Markets, home"><img src="../assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
+<nav class="nav" aria-label="Sections">{menu}<a href="../contact/">Contact</a><a href="./" aria-current="page">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="../contact/">Contact us</a><a href="./">{ACCOUNT_WORDS}</a></nav>
+<main id="main">
+<section class="sec sec--hero"><div class="sec__in acct" id="acct" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}">
+<h1 tabindex="-1">Sign in.</h1>
+<div data-view="signin"><form class="acct-form" novalidate><input class="acct-field" type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" autocapitalize="none" spellcheck="false" required>
+<button class="go" type="submit">Continue{HOME_ARROW}</button></form>
+<p class="acct-note" role="status">No password. We email you a link; the first one creates your account.</p>
+<noscript><p class="acct-note">Signing in needs JavaScript.</p></noscript></div>
+<div data-view="sent" hidden><p class="acct-copy">We sent a link to <span data-email></span>. Open it on this device.</p>
+<button class="go" type="button" data-act="again">Send it again{HOME_ARROW}</button>
+<button class="acct-quiet" type="button" data-act="other">Use another email</button>
+<p class="acct-note" role="status"></p></div>
+<div data-view="account" hidden><p class="acct-copy" data-email></p>
+<ul class="acct-links">{things}</ul>
+<button class="go" type="button" data-act="out">Sign out{HOME_ARROW}</button></div>
+<div data-view="delete" hidden><p class="acct-copy">Your account and its email address are removed for good. What you keep in this browser stays here.</p>
+<button class="go" type="button" data-act="delete">Delete it{HOME_ARROW}</button>
+<button class="acct-quiet" type="button" data-act="keep">Keep it</button>
+<p class="acct-note" role="status"></p></div>
+</div>
+<footer class="foot"><span>&copy; {year} Andra Markets</span><span><button type="button" id="acct-del" hidden>Delete my account &middot;&nbsp;</button><a href="../privacy/">Privacy and cookies</a></span></footer></section>
+</main>""",
+        home="../", base="../", path="account/", scripts=("space.js", "horizon.js", "account.js"),
+        nav=False, footer=False, scene=False, index=False, bare=("home.css", "account.css"))
 
 
 def contact_page():
@@ -7471,7 +7529,8 @@ def main():
     for r in library:
         shutil.copyfile(r["pdf"], research_dir / "pdf" / f"{r['slug']}.pdf")
     for slug, make in (("interview-prep", lambda: interview_page(notes)), ("sources", sources_page),
-                       ("legal", legal_page), ("privacy", privacy_page), ("contact", contact_page)):
+                       ("legal", legal_page), ("privacy", privacy_page), ("contact", contact_page),
+                       ("account", account_page)):
         (OUT / slug).mkdir(exist_ok=True)
         (OUT / slug / "index.html").write_text(make())
     for i, rec in enumerate(notes):
@@ -7537,7 +7596,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "contact", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "contact", "account", "tools-map", "research-map", "markets", "live-markets",
              "hedge-fund-data", "404.html")
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.
@@ -7599,6 +7658,8 @@ def csp_policy(page_html):
     # Connections' panel on the screens of Hedge Fund Data frames TradingView's chart of its subject; it loads
     # no script of TradingView's, so only frame-src opens.
     framed = live or "assets/connections.js" in page_html
+    # The account page (assets/account.js) calls Supabase, where the accounts are kept.
+    accounts = f" {SUPABASE_URL}" if "assets/account.js" in page_html else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
     # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
     maps = sorted(set(re.findall(r"https://[a-z0-9.-]+", html.unescape(m.group(1))))
@@ -7611,7 +7672,7 @@ def csp_policy(page_html):
         "style-src 'self' 'unsafe-inline'",
         "img-src 'self' data: blob:" + "".join(f" {h}" for h in maps),
         "font-src 'self'",
-        "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "")
+        "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "") + accounts
         + "".join(f" {h}" for h in maps),
         *(["worker-src blob:", "child-src blob:"] if maps else []),
         *([f"frame-src {TV_FRAMES}"] if framed else []),
