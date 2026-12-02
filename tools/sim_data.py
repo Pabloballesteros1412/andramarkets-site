@@ -28,6 +28,14 @@ per data set to .cache/sim/, which build_site.py packs into assets/simdata-*.js:
                   oil (CL=F), EURUSD=X and BTC-USD. Prices only, as Yahoo has
                   them: before 1962 the S&P 500 has closes alone (open, high and
                   low equal the close) and no volume before 1950.
+    intra-<market>.json
+                  five-minute bars (open, high, low, close, volume) for the
+                  Trading Simulator, which plays one real session: ^GSPC, ^IXIC,
+                  ^DJI, ^RUT, GC=F, CL=F, EURUSD=X and BTC-USD. Yahoo serves the
+                  last 60 days of them; each run adds the new bars to the ones
+                  already kept, so the archive of sessions grows from the first
+                  run on (INTRA_KEEP bars at most). Only bars inside the hours
+                  of the US session are kept.
 
 Each set is fetched at most once a day and on its own: a failed fetch keeps
 its last good copy (restored by the workflow's cache). Nothing here is
@@ -121,6 +129,48 @@ def ohlc(symbol, start, min_days):
         if len(rows) < min_days:
             raise ValueError(f"{symbol} history too short: {len(rows)} sessions")
         return {"first": rows[0][0], "rows": [[d] + [float(f"{x:.6g}") for x in r[:4]] + [r[4]] for d, *r in rows]}
+    return build
+
+
+INTRA_KEEP = 40000  # about two years of five-minute bars of the US session
+
+
+def yahoo_intraday(symbol):
+    """[[bar start (epoch seconds), open, high, low, close, volume]] for the last 60 days of
+    five-minute bars, oldest first, within 13:00 to 21:30 UTC on weekdays (the US session in
+    either half of the year, with room on both sides)."""
+    res = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?interval=5m&range=60d"))["chart"]["result"][0]
+    quote = res["indicators"]["quote"][0]
+    ok = lambda v: v is not None and math.isfinite(v) and v > 0
+    rows = []
+    for t, o, h, l, c, v in zip(res.get("timestamp") or [], quote["open"], quote["high"], quote["low"], quote["close"], quote["volume"]):
+        when = dt.datetime.fromtimestamp(t, dt.timezone.utc)
+        if not ok(c) or t % 300 or when.weekday() > 4 or not 13 * 60 <= when.hour * 60 + when.minute < 21 * 60 + 30:
+            continue
+        o = o if ok(o) else c
+        h = max(h if ok(h) else c, o, c)
+        l = min(l if ok(l) else c, o, c)
+        if h > c * 1.2 or l < c / 1.2:  # a bad print
+            o = h = l = c
+        rows.append([t] + [float(f"{x:.7g}") for x in (o, h, l, c)] + [int(v) if ok(v) else 0])
+    return rows
+
+
+def intraday(name, symbol):
+    """The bars already kept in .cache/sim/<name>.json, with Yahoo's last 60 days laid over them."""
+    def build():
+        try:
+            old = json.loads((CACHE / f"{name}.json").read_text(encoding="utf-8")).get("rows") or []
+        except (OSError, ValueError):
+            old = []
+        rows = {r[0]: r for r in old}
+        new = yahoo_intraday(symbol)
+        if len(new) < 500:
+            raise ValueError(f"{symbol} five-minute history too short: {len(new)} bars")
+        # the bar still forming is left out: it would be kept with its half-made figures
+        rows.update({r[0]: r for r in new if r[0] + 300 <= time.time()})
+        keep = [rows[t] for t in sorted(rows)][-INTRA_KEEP:]
+        return {"first": keep[0][0], "rows": keep}
     return build
 
 
@@ -219,6 +269,10 @@ SETS = {
     "ohlc-oil": ohlc("CL=F", dt.date(1999, 1, 1), 4000),
     "ohlc-eurusd": ohlc("EURUSD=X", dt.date(1999, 1, 1), 4000),
     "ohlc-bitcoin": ohlc("BTC-USD", dt.date(2010, 1, 1), 2500),
+    # The Trading Simulator's sessions (build_site.py: INTRA_MARKETS).
+    **{f"intra-{k}": intraday(f"intra-{k}", sym) for k, sym in (
+        ("sp500", "^GSPC"), ("nasdaq", "^IXIC"), ("dow", "^DJI"), ("russell", "^RUT"),
+        ("gold", "GC=F"), ("oil", "CL=F"), ("eurusd", "EURUSD=X"), ("bitcoin", "BTC-USD"))},
 }
 
 
@@ -232,7 +286,7 @@ def main():
             old = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             old = None
-        if old and old.get("fetched") == today:
+        if old and old.get("fetched") == today and not name.startswith("intra-"):
             continue
         try:
             data = build()

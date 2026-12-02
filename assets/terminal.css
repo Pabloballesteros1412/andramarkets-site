@@ -314,7 +314,26 @@
 .term kbd{font-family:inherit;background:none}
 @media (max-width:1100px){
   .term,.term.max{height:auto}
+  .term [data-t="ap"]{display:none}
   .term .rev{grid-template-columns:1fr}
   .term.rev-open .blot{height:auto;max-height:none}
 }
 .term .ttape__in.still{animation:none}
+
+/* the close: the guess, then skill or luck and the rivals */
+.term .guess{margin:0 0 14px}
+.term .guess p{font-size:13px;color:var(--ink);margin:0 0 10px}
+.term .guess .seg{justify-content:center;margin-bottom:10px}
+.term .guess .seg button{padding:8px 16px;font-size:13px;color:var(--ink-2)}
+.term .guess .seg button.right{color:#000;background:var(--ink);border-color:var(--ink)}
+.term .guess .seg button.wrong{color:var(--ink-3);text-decoration:line-through}
+.term .guess .seg button.off{color:var(--ink-3)}
+.term .guess .seg button:disabled{cursor:default}
+.term .guess .gskip{color:var(--ink-3);text-decoration:underline;text-underline-offset:3px}
+.term .guess .gskip:hover{color:var(--ink)}
+.term .rev__word{font-size:26px;font-weight:700;letter-spacing:-.03em;line-height:1.1;color:var(--ink)}
+.term .rev__luck{color:var(--ink-2);line-height:1.5;margin-top:4px}
+.term .rev__hist{display:block;width:100%;height:78px;margin:8px 0 2px}
+.term .rev__riv{margin-bottom:4px}
+.term .rev__riv .you td{color:var(--ink);font-weight:700}
+.term .rev__riv td[title]{text-decoration:underline dotted var(--ink-3);text-underline-offset:3px;cursor:help}
