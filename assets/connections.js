@@ -56,7 +56,10 @@ function subjectHere() { const k = document.documentElement.dataset.cx; return (
 function show(id) { const t = CX.subjects[id]; if (!t) return; cur = id;
   if (inline) { inline.hidden = false; inline.innerHTML = `<div class="cx__head"><h2>${esc(t.title)}: what the rest of Andra Markets shows</h2><p>${dayY(CX.asof)}. Each section leads to its own page.</p></div>${nav(t)}<div id="cx-alt"></div>${monitor(t)}${companies(t)}<div class="cx-two"><div>${research(t)}</div><div>${markets(t)}</div></div>${news(t)}${FOOT}`; wire(inline, id); return; }
   panel.querySelector(".cx-dr__in").innerHTML = `<h2>${esc(t.title)}</h2><p class="cx-sub">What the rest of Andra Markets shows, ${dayY(CX.asof)}</p>${chooser(id)}<div class="cx-chart"><p>${esc(t.tvn || t.title)}: TradingView's chart loads here</p></div><p class="cx-by"><a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank">${esc(t.tvn || t.title)}, chart by TradingView</a></p>${nav(t)}<div id="cx-alt"></div>${monitor(t)}${companies(t)}${research(t)}${markets(t)}${news(t)}${FOOT}`;
-  const box = panel.querySelector(".cx-chart"), f = document.createElement("iframe"); f.title = "TradingView chart of " + (t.tvn || t.title); f.loading = "lazy"; f.referrerPolicy = "no-referrer";
+  const box = panel.querySelector(".cx-chart");
+  // TradingView's chart only for a reader who allowed it in the cookie notice (assets/consent.js)
+  if (!(window.AndraConsent && AndraConsent.has("tv"))) { box.innerHTML = `<p>The chart is TradingView's, which may set its own cookies. <a href="${base}privacy/#storage" data-ck-allow="tv">Show it</a></p>`; wire(panel, id); panel.scrollTop = 0; return; }
+  const f = document.createElement("iframe"); f.title = "TradingView chart of " + (t.tvn || t.title); f.loading = "lazy"; f.referrerPolicy = "no-referrer";
   f.src = "https://s.tradingview.com/widgetembed/?symbol=" + encodeURIComponent(t.tv) + "&interval=D&theme=dark&style=2&hide_top_toolbar=1&hide_legend=0&saveimage=0&locale=en"; f.onload = () => { const p = box.querySelector("p"); if (p) p.hidden = true; }; box.appendChild(f);
   wire(panel, id); panel.scrollTop = 0; }
 
