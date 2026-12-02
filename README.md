@@ -667,9 +667,10 @@ Choose and behind "Cookie settings" in every footer. The answer is kept in local
 (`andra-consent`) for twelve months. Until the reader allows "Live quotes",
 `assets/markets.js` and `assets/connections.js` load nothing from TradingView.
 
-Google Analytics is off until the repository variable `GA_ID` holds a measurement id
-(`G-...`, from Google Analytics: **Admin, Data streams**; it is public). With it the
-notice gains the line "Measurement", the script is loaded only for readers who allow it,
+Google Analytics measures the site for readers who allow it (owner, 2 Dec 2026). Its
+measurement id (`G-...`, from Google Analytics: **Admin, Data streams**; it is public) is
+`GA_ID` in `tools/build_site.py`; the repository variable `GA_ID` points the site at another
+property. With an id the notice gains the line "Measurement", the script is loaded only for readers who allow it,
 the Content Security Policy admits Google, and the privacy policy describes it
 (`PRIVACY_GA` in `tools/legal_content.py`). Advertising and campaign pixels are not built:
 when one is added, give it a line in `LINES` in `consent.js`, load it only on that
