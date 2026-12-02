@@ -63,7 +63,7 @@ h2{font-size:1.375rem;font-weight:600;letter-spacing:-.02em;color:var(--ink-head
 .heat__lab{position:absolute;top:-22px;font-size:.8125rem;color:var(--ink-3)}
 .heatwrap{padding-top:22px}
 .key{display:flex;align-items:center;gap:10px;font-size:.8125rem;color:var(--ink-3);margin-top:12px;flex-wrap:wrap}
-.key i{display:inline-block;width:120px;height:8px;background:linear-gradient(90deg,rgb(214,48,58),rgb(30,33,38) 50%,rgb(22,163,84))}
+.key i{display:inline-block;width:120px;height:8px;background:linear-gradient(90deg,rgba(214,48,58,.72),#07080a 50%,rgba(22,163,84,.72))}
 .cols{display:grid;grid-template-columns:7fr 4fr;gap:56px}
 .plot{position:relative;height:320px}
 .plot canvas{position:absolute;inset:0;width:100%;height:100%}
@@ -169,8 +169,7 @@ details>div{padding:0 0 28px}
   <div data-pg="overview">
   <section>
     <div class="sh"><h2>The portfolio</h2><p id="heatSub"></p><span class="grow"></span>
-      <div class="chips" role="group" aria-label="Look of the map (mock only: choose one)"><button data-look="solid" aria-pressed="true">Solid</button><button data-look="glow" aria-pressed="false">Glow</button><button data-look="line" aria-pressed="false">Lines</button></div><span class="sep"></span>
-      <div class="chips" role="group" aria-label="Colour by"><button data-hm="day" aria-pressed="true">Today</button><button data-hm="month" aria-pressed="false">A month</button><button data-hm="pos" aria-pressed="false">Since you bought</button></div></div>
+            <div class="chips" role="group" aria-label="Colour by"><button data-hm="day" aria-pressed="true">Today</button><button data-hm="month" aria-pressed="false">A month</button><button data-hm="pos" aria-pressed="false">Since you bought</button></div></div>
     <div class="heatwrap"><div class="heat" id="heat"></div></div>
     <p class="key"><span id="keyLo"></span><i></i><span id="keyHi"></span><span>· A tile is as large as the position's weight. For a short, green means the share fell. Choose a tile to trade it.</span></p>
   </section>
@@ -319,7 +318,7 @@ function treemap(items,x,y,w,h){const out=[],rest=items.slice();let total=rest.r
     if(horiz){x+=rw;w-=rw}else{y+=rw;h-=rw}total-=sum}
   return out}
 
-let hm='day',look='solid',geo=null,dSide=1;page='overview';
+let hm='day',geo=null,dSide=1;const look='glow'; // the owner's choice of three, 2 Dec 2026page='overview';
 function go(pg){page=pg;document.querySelectorAll('[data-pg]').forEach(x=>x.hidden=x.dataset.pg!==pg);document.querySelectorAll('[data-page]').forEach(x=>x.setAttribute('aria-selected',x.dataset.page===pg));render()}
 function universe(){const q=$('find').value.trim().toLowerCase(),L=CO.filter(c=>!q||c.s.toLowerCase().includes(q)||c.n.toLowerCase().includes(q));$('uniN').textContent=L.length+' of the companies the site follows';
   $('uni').innerHTML=L.map(c=>{const ch=(c.p[cur]/c.p[cur-1]-1)*100,p=F.pos[c.s];return `<button data-s="${c.s}" aria-current="${c.s===sel}">${logo(c.s)||'<span></span>'}<span><b style="font-weight:600">${c.s}</b>${p?` <span class="mut">· ${p.u>0?'long':'short'}</span>`:''}<small>${esc(c.n)}</small></span><span class="rt">${fmt(c.p[cur])}<small>${mv(ch)}</small></span></button>`}).join('')||'<p class="mut" style="padding:14px 0">No company matches.</p>'}
@@ -382,7 +381,6 @@ document.querySelectorAll('[data-side]').forEach(b=>b.onclick=()=>{dSide=+b.data
 $('dGo').onclick=()=>{const pct=parseFloat($('dSize').value)||0,ot=$('dType').value;F.orders.unshift({id:++oid,s:sel,sd:dSide,q:pct/100*nav()/P(sel),ot,px:ot==='MOC'?null:parseFloat($('dOpx').value)||P(sel),sl:parseFloat($('dSl').value)||null,tp:parseFloat($('dTp').value)||null,note:$('dNote').value.trim(),placed:cur});$('dNote').value='';go('book');$('ord').scrollIntoView({behavior:'smooth',block:'center'})};
 $('bTrade').onclick=()=>openDrawer();$('find').oninput=universe;document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));
 document.addEventListener('click',e=>{const t=e.target.closest('[data-s],[data-cancel]');if(!t)return;if(t.dataset.cancel){F.orders.splice(+t.dataset.cancel,1);render()}else if(page==='trade'){sel=t.dataset.s;$('dOpx').value=P(sel).toFixed(2);render()}else openDrawer(t.dataset.s)});
-document.querySelectorAll('[data-look]').forEach(b=>b.onclick=()=>{look=b.dataset.look;document.querySelectorAll('[data-look]').forEach(x=>x.setAttribute('aria-pressed',x===b));heat()});
 document.querySelectorAll('[data-hm]').forEach(b=>b.onclick=()=>{hm=b.dataset.hm;document.querySelectorAll('[data-hm]').forEach(x=>x.setAttribute('aria-pressed',x===b));heat()});
 document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{range=+b.dataset.r;document.querySelectorAll('[data-r]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawFund(null)});
 $('plot').addEventListener('pointermove',e=>{if(!geo)return;const x=e.clientX-$('plot').getBoundingClientRect().left;drawFund(x>geo.pw?null:Math.max(geo.a,Math.min(geo.b,Math.round(geo.a+x/geo.pw*(geo.b-geo.a)))))});
