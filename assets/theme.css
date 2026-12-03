@@ -866,3 +866,5 @@ a.nav__btn{display:inline-flex}
 .cc-days ol{margin:0;padding:0;list-style:none}.cc-days li{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
 .co .up{color:var(--up-text)}.co .down{color:var(--down-text)}
 @media (max-width:699px){.pe-row{grid-template-columns:96px 1fr 70px;gap:10px}.cc-days{grid-template-columns:1fr;gap:16px}.cc-cal{font-size:.625rem}}
+/* a dashboard's head: no rule under it (owner, 3 Dec 2026; its source and date are in the Source section below) */
+.dboard .page__head{border-bottom:0;padding-bottom:0}

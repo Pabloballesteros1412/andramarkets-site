@@ -909,13 +909,12 @@ def dashboard_page(key, cat, name, desc, source, rec):
     more_how = f"<p>{extra_how}</p>" if rec and extra_how else ""
     if not rec:
         more_src = ""
-    body = f"""<main id="main" class="page dd"{data_attrs}>
+    body = f"""<main id="main" class="page dd dboard"{data_attrs}>
   <div class="wrap dd__grid">
     <header class="page__head dd__head">
       {crumbs}
       <h1 class="page__title">{name}</h1>
       <p class="lede">{desc}</p>
-      <p class="note__meta">{meta}</p>
     </header>
     <section class="dd__main" aria-label="Chart">{figure}</section>
     {side}
