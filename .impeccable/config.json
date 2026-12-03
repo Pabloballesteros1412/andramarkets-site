@@ -98,6 +98,24 @@
         ],
         "createdAt": "2026-12-02T10:45:04.106Z",
         "reason": "third pass is the site's own style, not the terminal; earlier scoped ignore kept for the small labels of the heat map tiles"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "docs/proposals/analyzer/analyzer.css"
+        ],
+        "createdAt": "2026-12-03T22:45:14.822Z",
+        "reason": "owner's reference video (andra_analyzer_intel_v4.mp4), which the owner asked to match exactly, puts a 4px category bar on each finding row"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "docs/proposals/analyzer/analyzer.css"
+        ],
+        "createdAt": "2026-12-03T22:45:14.833Z",
+        "reason": "the flagged rule is the category tab underline (no border-radius on it), copied from the owner's reference video the owner asked to match exactly"
       }
     ]
   },
