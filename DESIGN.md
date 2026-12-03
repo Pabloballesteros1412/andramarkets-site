@@ -222,7 +222,7 @@ On black, `#1fd27a` and `#ff4b52` pass WCAG AA as text, so the figure and chart 
 
 ## Typography
 
-**Font:** Inter (with Helvetica Neue, Arial, sans-serif), for everything. Owner's change, 27 Nov 2026: Inter replaces Geist (and Geist Mono) for all text on the site, weights unchanged.
+**Font:** Inter (with Helvetica Neue, Arial, sans-serif), for everything. Owner's change, 27 Nov 2026: Inter replaces Geist (and Geist Mono) for all text on the site, weights unchanged. Kept on 3 Dec 2026: shown the site set in Schibsted Grotesk, IBM Plex Sans and IBM Plex Mono with white left-aligned heads and flat black inner pages (`docs/proposals/type-refresh.html`), the owner chose the look as it is ("me gusta más como está ahora").
 
 **Character:** One face, bold headlines over regular text (owner's change, 27 Nov 2026; it replaces the light weights). Titles are 700 with tight negative tracking, section and list headings 600, running text 400.
 
