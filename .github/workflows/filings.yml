@@ -1,0 +1,103 @@
+name: Filing Crawler data
+
+# Reads new 10-K, 10-Q, 20-F and 13F filings from SEC EDGAR for the Filing Crawler
+# (scripts/filings/run.py), once a week, and commits the JSON under data/filings/.
+# Only filings whose accession number is not yet in data/filings/index.json are read,
+# so a week without new filings costs a few submissions requests and no Claude call.
+#
+# Secrets: SEC_CONTACT_EMAIL (the contact the SEC requires in the User-Agent, already
+# used by Hedge Fund Data's insiders) and ANTHROPIC_API_KEY (one Claude call per
+# company filing; 13F findings are computed without it).
+#
+# On a branch other than main, a push that changes the pipeline reads Intel's 10-K
+# alone and keeps the result as an artifact for a day, without committing.
+
+on:
+  schedule:
+    # Mondays 06:41 UTC: off the hour, after the weekend's filings are indexed.
+    - cron: "41 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Tickers to read (comma-separated; F<cik> for a manager). Empty: all."
+        required: false
+        default: ""
+      force:
+        description: "Read filings already in the index again"
+        type: boolean
+        default: false
+  push:
+    branches-ignore: [main]
+    paths:
+      - "scripts/filings/**"
+      - ".github/workflows/filings.yml"
+
+permissions: {}
+
+concurrency:
+  group: filings
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.event_name == 'push' && github.ref || 'main' }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Install the HTML reader and the Claude SDK
+        run: pip install lxml==6.1.3 anthropic==2.16.0
+      - name: Read new filings
+        env:
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ONLY: ${{ github.event_name == 'push' && 'INTC' || inputs.only }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: |
+          args="--workers 4"
+          if [ -n "$ONLY" ]; then args="$args --only $ONLY"; fi
+          if [ "${{ github.event_name }}" = "push" ]; then args="$args --no-funds --force"; fi
+          python3 scripts/filings/run.py $args $FORCE
+      - name: Keep the test result
+        if: ${{ github.event_name == 'push' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: filings-test
+          path: data/filings
+          retention-days: 1
+      - name: Commit
+        id: commit
+        if: ${{ github.event_name != 'push' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/filings
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new filings."
+          else
+            n=$(git diff --cached --name-only -- 'data/filings/*/*.json' | wc -l)
+            git commit -m "Filing Crawler: $n filings read from EDGAR"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  # A push made by a workflow does not start other workflows: deploy from here.
+  deploy:
+    needs: read
+    if: ${{ needs.read.outputs.changed == 'true' }}
+    uses: ./.github/workflows/pages.yml
+    secrets:
+      FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
