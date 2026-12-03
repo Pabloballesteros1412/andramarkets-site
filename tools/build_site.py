@@ -5152,21 +5152,25 @@ def fx_index(fx):
     lede = ("The dollar, the G10 majors and thirty more currencies: a daily analysis after the US close, "
             "with every figure checked, and the latest moves." if items else
             "The dollar, the G10 majors and thirty more currencies, with their latest moves.")
-    body = f"""<main id="main" class="page fx-index">
+    # The page in tabs, as a company's page is (owner, 3 Dec 2026: "para fx haces lo mismo que con companies")
+    parts = ([("latest", "Latest analysis", latest)] if latest else []) + [("currencies", "Currencies", market or '<p class="dd__pending">Data pending</p>')] \
+        + ([("charts", "Charts", fx_charts(fx))] if fx else []) + ([("archive", "Every analysis", archive_html)] if archive_html else [])
+    fx_tabs = "".join(f'<button type="button" role="tab" id="pg-tab-{k}" aria-controls="pg-{k}" aria-selected="{"true" if n == 0 else "false"}" data-tab="{k}">{lab}</button>'
+                      for n, (k, lab, _) in enumerate(parts))
+    fx_panes = "".join(f'<div class="pg-pane" id="pg-{k}" role="tabpanel" data-tab="{k}"{"" if n == 0 else " hidden"}>{html_}</div>' for n, (k, _, html_) in enumerate(parts))
+    body = f"""<main id="main" class="page fx-index pgtabs">
   <div class="wrap">
     <header class="page__head">
       <h1 class="page__title">FX</h1>
       <p class="lede">{lede}</p>
       {earth}
     </header>
-    {latest}
-    {market or '<p class="dd__pending">Data pending</p>'}
-    {fx_charts(fx) if fx else ""}
-    {archive_html}
+    {'<nav class="pg-tabs" role="tablist" aria-label="Sections of FX">' + fx_tabs + '</nav>' if len(parts) > 1 else ""}
+    {fx_panes}
   </div>
 </main>"""
     return shell(title="FX: Andra Markets", desc=lede, body=body, home="../", base="../", path="fx/",
-                 scripts=(("fx.js",) if fx and fx.get("hist") else ()) + (("earth-geo.js", "earth.js") if rows else ()))
+                 scripts=(("fx.js",) if fx and fx.get("hist") else ()) + (("earth-geo.js", "earth.js") if rows else ()) + ("page-tabs.js",))
 
 
 # Calendar ---------------------------------------------------------------------
@@ -6827,7 +6831,10 @@ def fedrates_page(d):
     night = json.dumps({"night": f'../assets/us-night.jpg?v={ver("us-night.jpg")}', "day": f'../assets/earth-day.jpg?v={ver("earth-day.jpg")}',
                         "box": [-172, -28, -2, 80], "next": upcoming[0]["decision"] if upcoming else None, "goto": "fr-policy"},
                        separators=(",", ":")).replace("<", "\\u003c")
-    body = f"""<main id="main" class="page dd fr">
+    fr_tabs = "".join(f'<button type="button" role="tab" id="pg-tab-{k}" aria-controls="pg-{k}" aria-selected="{"true" if k == "policy" else "false"}" data-tab="{k}">{lab}</button>'
+                      for k, lab in (("policy", "Policy rate"), ("odds", "Next meetings"), ("curve", "Treasury curve"), ("macro", "Inflation and jobs"),
+                                     ("real", "Real yields"), ("about", "How it works")))
+    body = f"""<main id="main" class="page dd fr pgtabs">
   <div class="wrap dd__grid">
     <header class="page__head dd__head">
       <h1 class="page__title">Fed &amp; Rates</h1>
@@ -6840,23 +6847,28 @@ def fedrates_page(d):
         <script type="application/json">{night}</script>
       </div>
     </header>
+    <nav class="pg-tabs" role="tablist" aria-label="Sections of Fed &amp; Rates">{fr_tabs}</nav>
     <div class="dd__main fr__main">
-      <div class="fr__range dd__ctl"><div class="dd__cgroup"><span class="cl__glabel" id="fr-range-l">Range, for the charts over time</span>
+      <div class="fr__range dd__ctl pg-range"><div class="dd__cgroup"><span class="cl__glabel" id="fr-range-l">Range, for the charts over time</span>
         <div class="filters dd__ranges" role="group" aria-labelledby="fr-range-l">{ranges}</div></div></div>
-      {policy}{odds_p}{curve_p}{spreads}{macro}{real}
-    </div>
-    {side}
-    <div class="page__body dd__text">
+      <div class="pg-pane" id="pg-policy" role="tabpanel" data-tab="policy">{policy}</div>
+      <div class="pg-pane" id="pg-odds" role="tabpanel" data-tab="odds" hidden>{odds_p}</div>
+      <div class="pg-pane" id="pg-curve" role="tabpanel" data-tab="curve" data-ranged hidden>{curve_p}{spreads}</div>
+      <div class="pg-pane" id="pg-macro" role="tabpanel" data-tab="macro" data-ranged hidden>{macro}</div>
+      <div class="pg-pane" id="pg-real" role="tabpanel" data-tab="real" data-ranged hidden>{real}</div>
+      <div class="pg-pane" id="pg-about" role="tabpanel" data-tab="about" hidden><div class="page__body dd__text">
       <section aria-labelledby="fr-how"><h2 id="fr-how">How to read it</h2><p>The FOMC sets a target range for the overnight rate eight times a year. Fed funds futures settle on the average effective rate in their month, so the change from one month to the next shows what the market expects each meeting to do. A curve whose short end sits above its long end is inverted: both spreads above turned negative before most US recessions since the 1970s, with long and variable lags. The real yield is what a Treasury pays after inflation; the breakeven is the inflation rate at which inflation-protected and ordinary Treasuries pay the same.</p></section>
       <section aria-labelledby="fr-src"><h2 id="fr-src">Sources and method</h2><p>Treasury par yields and real yields from the US Treasury, with FRED as backup; FRED posts the curve a day later, so the Treasury's figures come first. Spreads, the fed funds rate, inflation, unemployment and breakevens from FRED. The target range from the Federal Reserve via FRED and the FOMC calendar from the Federal Reserve. Meeting probabilities are an Andra Markets calculation from CBOT 30-day fed funds futures, following the method CME Group publishes: each contract settles on its month's average effective rate, so the rate after a meeting is the month's implied rate with the days before the decision taken out. Futures carry a risk premium, so they are a guide to expectations, not a forecast. The futures and the intraday yield points refresh every 15 minutes while the NYSE is open; the rest once a day. Series older than two years are shown one point a week.</p><p>The night view at the top: night lights from Solar System Scope (CC BY 4.0), made from NASA imagery; the ground from NASA's Blue Marble. FOMC votes follow the committee's yearly rotation among the Reserve Banks.</p><p>For information only. Not investment advice.</p></section>
+    </div></div>
     </div>
+    {side}
   </div>
 </main>
 <script type="application/json" id="fr-data">{payload}</script>"""
     return shell(title="Fed &amp; Rates: Andra Markets",
                  desc="The Fed's policy rate and FOMC dates, meeting probabilities from fed funds futures, the Treasury curve, "
                       "2s10s and 3m10y spreads, inflation, unemployment and real rates. By Andra Markets.",
-                 body=body, home="../", base="../", path="fed-rates/", scripts=("fedrates.js", "fed-night.js"))
+                 body=body, home="../", base="../", path="fed-rates/", scripts=("fedrates.js", "fed-night.js", "page-tabs.js"))
 
 
 def moved_redirect(path, to, title, text):
