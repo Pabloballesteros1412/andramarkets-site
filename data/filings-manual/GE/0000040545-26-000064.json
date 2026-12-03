@@ -1,0 +1,237 @@
+{
+ "findings": [
+  {
+   "value": "$14,118M",
+   "label": "Q3 2026 total revenue, against $12,181M a year earlier",
+   "category": "capital",
+   "phrase": "Total revenue 14,118 12,181 39,859 33,138",
+   "page": 5,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "+16%",
+   "label": "Q3 2026 total revenue growth on a year earlier, up $1.9B",
+   "category": "capital",
+   "phrase": "total revenue increased $1.9 billion, or 16%",
+   "page": 5,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "$2.32",
+   "label": "Q3 2026 diluted EPS from continuing operations, against $2.04",
+   "category": "capital",
+   "phrase": "Continuing EPS 2.32 2.04 6.44 5.73",
+   "page": 5,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "+36%",
+   "label": "Q3 2026 Adjusted EPS of $2.25, change on a year earlier",
+   "category": "capital",
+   "phrase": "Adjusted EPS* was $2.25, an increase of 36%.",
+   "page": 5,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "22.5%",
+   "label": "Q3 2026 operating profit margin (non-GAAP), up 220 basis points",
+   "category": "capital",
+   "phrase": "operating profit margin* was 22.5%, an increase of 220 basis points",
+   "page": 5,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "$212,084M",
+   "label": "Total remaining performance obligation (order backlog) at 30 Sep 2026",
+   "category": "products",
+   "phrase": "Total RPO 212,084 190,564",
+   "page": 5,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "1,000",
+   "label": "IndiGo MOU for more than 1,000 LEAP-1A engines, the largest LEAP agreement",
+   "category": "products",
+   "phrase": "more than 1,000 LEAP-1A engines, the largest LEAP agreement",
+   "page": 6,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "300",
+   "label": "Turkish Airlines agreement for up to 300 LEAP-1B engines for its 737MAX fleet",
+   "category": "products",
+   "phrase": "Turkish Airlines for up to 300 LEAP-1B engines",
+   "page": 6,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "+26%",
+   "label": "Rise in LEAP engine deliveries in the first nine months of 2026",
+   "category": "products",
+   "phrase": "LEAP engine deliveries increases of 25% and 26%, respectively",
+   "page": 6,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "$2,887M",
+   "label": "Q3 2026 Commercial Engines & Services segment profit, against $2,384M",
+   "category": "capital",
+   "phrase": "Segment profit 2,887 2,384 7,899 6,501",
+   "page": 6,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "RISE",
+   "label": "First airport test bed for RISE technologies, focused on Open Fan",
+   "category": "tech",
+   "phrase": "world’s first airport test bed for RISE technologies",
+   "page": 6,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "HPT",
+   "label": "LEAP 1-B durability kit with upgraded HPT blade certified",
+   "category": "tech",
+   "phrase": "including the upgraded HPT blade",
+   "page": 6,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "+22%",
+   "label": "Defense & Propulsion Technologies backlog growth since 31 Dec 2025",
+   "category": "products",
+   "phrase": "RPO increased $5.6 billion, or 22%",
+   "page": 7,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "T408-GE-400",
+   "label": "NAVAIR contract for engines on the Marine Corps CH-53K helicopter",
+   "category": "products",
+   "phrase": "awarded a NAVAIR contract to supply T408-GE-400 engines",
+   "page": 7,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "−$210M",
+   "label": "Q3 2026 run-off insurance loss, against a $361M profit a year earlier",
+   "category": "risk",
+   "phrase": "Insurance profit (loss) (Note 12) (210) 361 91 714",
+   "page": 8,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "$11.75B",
+   "label": "Agreed price to acquire Consolidated Precision Products (CPP)",
+   "category": "stakes",
+   "phrase": "with a purchase price of $11.75 billion",
+   "page": 4,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1B",
+   "label": "Planned 2026 investment in U.S. manufacturing, with 5,000 U.S. hires",
+   "category": "tech",
+   "phrase": "planning to invest $1 billion in U.S. manufacturing",
+   "page": 4,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "$4.0B",
+   "label": "Shares repurchased in 2026 to date (11.9 million shares)",
+   "category": "capital",
+   "phrase": "we repurchased 11.9 million shares for $4.0 billion",
+   "page": 9,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$19.3B",
+   "label": "Consolidated total borrowings at 30 Sep 2026, down from $20.5B",
+   "category": "capital",
+   "phrase": "Consolidated total borrowings were $19.3 billion",
+   "page": 9,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$6,728M",
+   "label": "Free cash flow (non-GAAP) for the first nine months of 2026",
+   "category": "capital",
+   "phrase": "Free cash flow (FCF) (Non-GAAP) 6,728 5,933",
+   "page": 14,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "$1,658M",
+   "label": "Estimated total losses from Bank BPH borrower litigation in Poland",
+   "category": "risk",
+   "phrase": "borrower litigation at Bank BPH was $1,658 million",
+   "page": 19,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "2016-2020",
+   "label": "Years of U.S. tax returns under IRS audit; added taxes may be asserted",
+   "category": "risk",
+   "phrase": "auditing our consolidated U.S. income tax returns for 2016-2020",
+   "page": 27,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "$5,400M",
+   "label": "GE Vernova obligations backed by GE Aerospace credit support",
+   "category": "risk",
+   "phrase": "credit support to be approximately $5,400 million, a 92% reduction",
+   "page": 31,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "$122M",
+   "label": "Q3 2026 unrealized gain on the investment in BETA Technologies",
+   "category": "stakes",
+   "phrase": "our investment in BETA Technologies, Inc. for the three",
+   "page": 28,
+   "section": "",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "LEAP",
+  "LEAP-1A",
+  "LEAP-1B",
+  "GENx",
+  "GE9X",
+  "CFM56",
+  "T408-GE-400",
+  "F404",
+  "F414"
+ ],
+ "technologies": [
+  "Open Fan",
+  "RISE",
+  "FLIGHT DECK"
+ ]
+}

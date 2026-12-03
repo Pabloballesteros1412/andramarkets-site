@@ -1,0 +1,31 @@
+{
+  "findings": [
+    {"value": "1,965M", "label": "Common shares outstanding on 30 Sep 2026 (1,965,421,686)", "category": "capital", "phrase": "There were 1,965,421,686 shares of the company’s common stock outstanding", "page": 1, "section": "", "kind": "neutral"},
+    {"value": "$65,237M", "label": "Q3 2026 sales and other operating revenues, against $48,169M a year earlier", "category": "capital", "phrase": "Sales and other operating revenues 65,237 48,169 179,992 138,645", "page": 3, "section": "1", "kind": "pos"},
+    {"value": "$9.9B", "label": "Q3 2026 net income attributable to Chevron, against $3.5B a year earlier", "category": "capital", "phrase": "third quarter 2026 was $9.9 billion", "page": 27, "section": "2", "kind": "pos"},
+    {"value": "$5.06", "label": "Q3 2026 diluted earnings per share, against $1.82 a year earlier", "category": "capital", "phrase": "$5.06 per share — diluted", "page": 27, "section": "2", "kind": "pos"},
+    {"value": "$41.2B", "label": "Operating cash flow, first nine months of 2026, against $23.2B a year earlier", "category": "capital", "phrase": "in the first nine months of 2026 was $41.2 billion", "page": 41, "section": "2", "kind": "pos"},
+    {"value": "$28,549M", "label": "Free cash flow, first nine months of 2026, against $11,067M a year earlier", "category": "capital", "phrase": "Free Cash Flow 28,549 11,067", "page": 43, "section": "2", "kind": "pos"},
+    {"value": "$12.6B", "label": "Capital expenditures, first nine months of 2026", "category": "capital", "phrase": "Capital expenditures totaled $12.6 billion in the first nine months", "page": 41, "section": "2", "kind": "neutral"},
+    {"value": "$33.5B", "label": "Total debt and finance leases at 30 Sep 2026, down from $40.8B at year-end", "category": "capital", "phrase": "total debt and finance lease liabilities were $33.5 billion", "page": 41, "section": "2", "kind": "pos"},
+    {"value": "$2.5-$3.0B", "label": "Expected share repurchases in Q4 2026", "category": "capital", "phrase": "fourth quarter 2026 to be between $2.5-$3.0 billion", "page": 42, "section": "2", "kind": "neutral"},
+    {"value": "−$1,965M", "label": "Q3 2026 loss on commodity derivatives, against −$38M a year earlier", "category": "risk", "phrase": "Total (1,965) (38) (4,709) (166)", "page": 22, "section": "1", "kind": "neg"},
+    {"value": "−$1.6B", "label": "Unfavorable timing effects in Q3 2026 as prices rose in September", "category": "risk", "phrase": "unfavorable effects of $1.6 billion in the third quarter", "page": 30, "section": "2", "kind": "neg"},
+    {"value": "$600M", "label": "Annual after-tax earnings change for each $1 move in Brent", "category": "risk", "phrase": "cash flow sensitivity is approximately $600 million", "page": 31, "section": "2", "kind": "neutral"},
+    {"value": "$744.6M", "label": "Jury award to Plaquemines Parish against Chevron in the Rozel coastal case", "category": "risk", "phrase": "a jury in a Louisiana state court awarded Plaquemines Parish $744.6 million", "page": 18, "section": "1", "kind": "neg"},
+    {"value": "35", "label": "Climate change lawsuits naming Chevron entities as codefendants", "category": "risk", "phrase": "codefendants in 35 separate lawsuits", "page": 17, "section": "1", "kind": "neg"},
+    {"value": "17%", "label": "Share of nine-month 2026 production in OPEC+ member countries", "category": "risk", "phrase": "About 17 percent of the company’s net oil-equivalent production", "page": 32, "section": "2", "kind": "neutral"},
+    {"value": "$3-4B", "label": "Expected after-tax loss on the Hess Midstream restructuring", "category": "stakes", "phrase": "after-tax loss of approximately $3-4 billion", "page": 26, "section": "1", "kind": "neg"},
+    {"value": "−50%", "label": "Expected cut in Bakken midstream costs from the Hess Midstream deal", "category": "stakes", "phrase": "reducing midstream costs by approximately 50 percent and increasing", "page": 33, "section": "2", "kind": "pos"},
+    {"value": "50%", "label": "Chevron's equity interest in Tengizchevroil (TCO) in Kazakhstan", "category": "stakes", "phrase": "Chevron has a 50 percent equity ownership interest in Tengizchevroil", "page": 11, "section": "1", "kind": "neutral"},
+    {"value": "50%", "label": "Interest in Singapore Refining Company agreed to be sold, closing in 2027", "category": "stakes", "phrase": "sell the company’s 50 percent interest in the Singapore Refining Company", "page": 29, "section": "2", "kind": "neutral"},
+    {"value": "Venezuela", "label": "Venezuelan joint ventures moved to equity accounting from 1 Sep 2026", "category": "stakes", "phrase": "the company began applying the equity method of accounting", "page": 30, "section": "2", "kind": "neutral"},
+    {"value": "+10%", "label": "Nine-month 2026 output averaged 3.97M barrels a day, up on a year earlier", "category": "products", "phrase": "averaged 3.97 million barrels per day, up 10 percent", "page": 32, "section": "2", "kind": "pos"},
+    {"value": "$4.9B", "label": "Q3 2026 downstream earnings, against $1.1B a year earlier", "category": "products", "phrase": "Downstream earnings in third quarter 2026 were $4.9 billion", "page": 27, "section": "2", "kind": "pos"},
+    {"value": "−9%", "label": "Q3 2026 international refined product sales, hit by Middle East disruption", "category": "products", "phrase": "down 129,000 barrels per day, or 9 percent", "page": 36, "section": "2", "kind": "neg"},
+    {"value": "Destrehan", "label": "New Bunge Chevron Ag Renewables oilseed-processing plant started production", "category": "tech", "phrase": "oilseed-processing facility in Destrehan, Louisiana", "page": 33, "section": "2", "kind": "pos"}
+  ],
+  "competitors": [],
+  "products": ["gasoline", "diesel", "jet fuel", "lubricants", "fuel oil", "fuel and lubricant additives", "petrochemicals", "renewable fuels", "LNG"],
+  "technologies": ["carbon capture and storage", "artificial intelligence"]
+}

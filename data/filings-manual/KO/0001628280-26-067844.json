@@ -1,0 +1,237 @@
+{
+ "findings": [
+  {
+   "value": "$13,380M",
+   "label": "Q3 2026 net operating revenues, up 7% on a year earlier",
+   "category": "capital",
+   "phrase": "net operating revenues were $13,380 million",
+   "page": 37,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+13%",
+   "label": "Nine-month 2026 operating income growth, to $13,496M",
+   "category": "capital",
+   "phrase": "an increase of $1,575 million, or 13%",
+   "page": 41,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "63.2%",
+   "label": "Q3 2026 gross profit margin, up from 61.5% a year earlier",
+   "category": "capital",
+   "phrase": "Our gross profit margin increased to 63.2%",
+   "page": 39,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$4,009M",
+   "label": "Q3 2026 net income attributable to shareowners, vs $3,696M",
+   "category": "capital",
+   "phrase": "Net Income Attributable to Shareowners of The Coca-Cola Company",
+   "page": 2,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$0.93",
+   "label": "Q3 2026 diluted earnings per share, vs $0.86 a year earlier",
+   "category": "capital",
+   "phrase": "Diluted Net Income Per Share1",
+   "page": 2,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$12,471M",
+   "label": "Nine-month operating cash flow, vs $3,652M a year earlier",
+   "category": "capital",
+   "phrase": "Net cash provided by operating activities during the nine months",
+   "page": 46,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$2.2B",
+   "label": "Expected 2026 capital expenditures",
+   "category": "capital",
+   "phrase": "expect 2026 capital expenditures to be approximately $2.2 billion",
+   "page": 45,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$16.6B",
+   "label": "Cash, short-term investments and marketable securities at Oct 2, 2026",
+   "category": "capital",
+   "phrase": "and marketable securities totaled $16.6 billion",
+   "page": 44,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$36,623M",
+   "label": "Long-term debt at Oct 2, 2026, down from $42,119M at end of 2025",
+   "category": "capital",
+   "phrase": "Long-term debt 36,623 42,119",
+   "page": 4,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$0.53",
+   "label": "Quarterly dividend per share approved in October 2026",
+   "category": "capital",
+   "phrase": "regular quarterly dividend of $0.53 per share",
+   "page": 47,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$787M",
+   "label": "Nine-month buybacks: 10.0 million shares at an average $78.77",
+   "category": "capital",
+   "phrase": "for a total cost of $787 million",
+   "page": 47,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$14B",
+   "label": "Possible extra IRS tax and interest for 2010-2025 if the company loses",
+   "category": "risk",
+   "phrase": "could be approximately $14 billion as of December 31, 2025",
+   "page": 50,
+   "section": "II.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$6.0B",
+   "label": "Tax deposit paid to the IRS in 2024 that may not be refunded",
+   "category": "risk",
+   "phrase": "the applicable portion or all of the $6.0 billion it paid",
+   "page": 50,
+   "section": "II.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$538M",
+   "label": "Tax reserve for the IRS transfer pricing dispute at Oct 2, 2026",
+   "category": "risk",
+   "phrase": "we updated our tax reserve as of October 2, 2026 to",
+   "page": 18,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "+3.8%",
+   "label": "Rise in 2026 effective tax rate if the IRS method is applied",
+   "category": "risk",
+   "phrase": "effective tax rate by approximately 3.8%",
+   "page": 18,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$2,440M",
+   "label": "BodyArmor trademark carrying value, at risk of further impairment",
+   "category": "risk",
+   "phrase": "The remaining carrying value of the trademark is $2,440 million",
+   "page": 33,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "Baltimore",
+   "label": "City appealing dismissal of its plastic packaging lawsuit",
+   "category": "risk",
+   "phrase": "the plaintiff filed a notice of appeal as to all claims",
+   "page": 50,
+   "section": "II.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "BodyArmor",
+   "label": "Sports drink brand facing an intensifying competitive environment",
+   "category": "rivals",
+   "phrase": "an intensifying competitive environment",
+   "page": 33,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "25%",
+   "label": "Remaining Africa bottling stake that CCHBC holds an option to buy",
+   "category": "stakes",
+   "phrase": "acquire the Company’s remaining 25% ownership interest",
+   "page": 7,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "Myanmar",
+   "label": "Singapore, Malaysia and Myanmar bottling put up for sale; closing mid 2027",
+   "category": "stakes",
+   "phrase": "bottling operations in Singapore, Malaysia and Myanmar",
+   "page": 7,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$112M",
+   "label": "Nine-month additional investment in an equity method investee in Japan",
+   "category": "stakes",
+   "phrase": "included additional investments of $112 million and $54 million",
+   "page": 7,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "+25%",
+   "label": "Q3 2026 Latin America revenue growth",
+   "category": "products",
+   "phrase": "Latin America 8 7 9 — 25",
+   "page": 37,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+5%",
+   "label": "Q3 2026 worldwide unit case volume growth",
+   "category": "products",
+   "phrase": "worldwide concentrate sales volume increased 6% and unit case volume increased 5%",
+   "page": 36,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+17%",
+   "label": "Q3 2026 unit case volume growth in India and Southwest Asia",
+   "category": "products",
+   "phrase": "17% growth in the India and Southwest Asia operating unit",
+   "page": 36,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "−5%",
+   "label": "Q3 2026 unit case volume change in Japan and South Korea",
+   "category": "products",
+   "phrase": "a 5% decline in the Japan and South Korea operating unit",
+   "page": 36,
+   "section": "I.2",
+   "kind": "neg"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Trademark Coca-Cola",
+  "BodyArmor",
+  "fairlife",
+  "Costa"
+ ],
+ "technologies": []
+}

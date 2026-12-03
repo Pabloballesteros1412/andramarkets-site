@@ -1,0 +1,249 @@
+{
+ "findings": [
+  {
+   "value": "$23.3B",
+   "label": "Q1 FY2027 net sales (quarter to Sep 30, 2026), up 4.0% on a year earlier",
+   "category": "capital",
+   "phrase": "Net sales for the quarter increased 4.0% to $23.3 billion.",
+   "page": 16,
+   "section": "2",
+   "kind": "pos"
+  },
+  {
+   "value": "+4.0%",
+   "label": "Organic sales growth in the quarter",
+   "category": "capital",
+   "phrase": "organic sales also increased 4.0%.",
+   "page": 16,
+   "section": "2",
+   "kind": "pos"
+  },
+  {
+   "value": "$1.97",
+   "label": "Diluted EPS for the quarter, up 1% from $1.95",
+   "category": "capital",
+   "phrase": "Diluted EPS increased 1% to $1.97.",
+   "page": 15,
+   "section": "2",
+   "kind": "pos"
+  },
+  {
+   "value": "$2.00",
+   "label": "Core EPS for the quarter (excluding incremental restructuring), up 1%",
+   "category": "capital",
+   "phrase": "excluding charges for incremental restructuring, increased 1% to $2.00.",
+   "page": 15,
+   "section": "2",
+   "kind": "pos"
+  },
+  {
+   "value": "−160 bps",
+   "label": "Gross margin fell 160 basis points to 49.8% of net sales",
+   "category": "capital",
+   "phrase": "Gross margin decreased 160 basis points to 49.8% of net sales",
+   "page": 16,
+   "section": "2",
+   "kind": "neg"
+  },
+  {
+   "value": "25.5%",
+   "label": "Operating margin, down 70 basis points on a year earlier",
+   "category": "capital",
+   "phrase": "Operating margin decreased 70 basis points to 25.5%",
+   "page": 17,
+   "section": "2",
+   "kind": "neg"
+  },
+  {
+   "value": "$4.4B",
+   "label": "Free cash flow in the quarter; productivity 93% of net earnings",
+   "category": "capital",
+   "phrase": "less capital expenditures, was $4.4 billion.",
+   "page": 15,
+   "section": "2",
+   "kind": "pos"
+  },
+  {
+   "value": "$1,366M",
+   "label": "Capital expenditures in the quarter, against $1,200M a year earlier",
+   "category": "capital",
+   "phrase": "Capital expenditures (1,366) (1,200)",
+   "page": 5,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$17,028M",
+   "label": "Debt due within one year at Sep 30, 2026, up from $11,296M in June",
+   "category": "capital",
+   "phrase": "Debt due within one year 17,028 11,296",
+   "page": 3,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "$15,365M",
+   "label": "Cash and cash equivalents at Sep 30, 2026, up from $9,942M in June",
+   "category": "capital",
+   "phrase": "Cash and cash equivalents 15,365 9,942",
+   "page": 3,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$12.5B",
+   "label": "Current liabilities exceeded current assets at Sep 30, 2026",
+   "category": "risk",
+   "phrase": "our current liabilities exceeded current assets by $12.5 billion.",
+   "page": 20,
+   "section": "2",
+   "kind": "neg"
+  },
+  {
+   "value": "$5.0B",
+   "label": "Expected direct share repurchases in fiscal 2027",
+   "category": "capital",
+   "phrase": "at a value of approximately $5.0 billion in fiscal year 2027,",
+   "page": 23,
+   "section": "II.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.0885",
+   "label": "Quarterly dividend per common share, against $1.0568 a year earlier",
+   "category": "capital",
+   "phrase": "Dividends and dividend equivalents ($1.0885 per share):",
+   "page": 4,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "$3.9B",
+   "label": "All-cash acquisition of Thorne supplements brand completed Oct 1, 2026",
+   "category": "stakes",
+   "phrase": "for $3.9 billion in an all-cash transaction.",
+   "page": 12,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$12.8B",
+   "label": "Carrying value of the Gillette intangible asset, flagged as impairment-prone",
+   "category": "risk",
+   "phrase": "the Gillette indefinite-lived intangible asset was $12.8 billion.",
+   "page": 8,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "7,000",
+   "label": "Up to 7,000 non-manufacturing overhead jobs to be cut by end of fiscal 2027",
+   "category": "risk",
+   "phrase": "a reduction of up to 7,000 non-manufacturing overhead personnel",
+   "page": 15,
+   "section": "2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$192M",
+   "label": "Before-tax restructuring charges in the quarter",
+   "category": "capital",
+   "phrase": "the Company incurred total before tax restructuring charges of $192,",
+   "page": 12,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "21%",
+   "label": "Share of fiscal 2026 net sales from five largest international markets",
+   "category": "risk",
+   "phrase": "collectively comprised approximately 21% of our net sales in fiscal 2026.",
+   "page": 15,
+   "section": "2",
+   "kind": "neutral"
+  },
+  {
+   "value": "1%",
+   "label": "Russia business share of net sales, earnings and net assets",
+   "category": "risk",
+   "phrase": "Our Russia business accounted for 1% of consolidated net sales,",
+   "page": 15,
+   "section": "2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$6.5B",
+   "label": "Amount owed to suppliers in Supply Chain Finance program at Sep 30, 2026",
+   "category": "risk",
+   "phrase": "included in Accounts payable was approximately $6.5 billion",
+   "page": 11,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "120 bps",
+   "label": "Gross margin gain from manufacturing productivity savings",
+   "category": "tech",
+   "phrase": "120 basis points of manufacturing productivity savings,",
+   "page": 17,
+   "section": "2",
+   "kind": "pos"
+  },
+  {
+   "value": "+6%",
+   "label": "Beauty net sales growth to $4.4B, led by SK-II mix and volume",
+   "category": "products",
+   "phrase": "Beauty net sales increased 6% to $4.4 billion,",
+   "page": 18,
+   "section": "2",
+   "kind": "pos"
+  },
+  {
+   "value": "$8.2B",
+   "label": "Fabric & Home Care net sales, up 4%; now includes Habitat Care",
+   "category": "products",
+   "phrase": "Fabric & Home Care net sales increased 4% to $8.2 billion",
+   "page": 19,
+   "section": "2",
+   "kind": "pos"
+  },
+  {
+   "value": "40%",
+   "label": "Baby Care organic sales growth in Greater China, above 40%",
+   "category": "products",
+   "phrase": "driven by a more than 40% increase in Greater China",
+   "page": 19,
+   "section": "2",
+   "kind": "pos"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Head & Shoulders",
+  "Herbal Essences",
+  "Pantene",
+  "Olay",
+  "SK-II",
+  "Old Spice",
+  "Secret",
+  "Braun",
+  "Gillette",
+  "Venus",
+  "Crest",
+  "Oral-B",
+  "Metamucil",
+  "Pepto-Bismol",
+  "Vicks",
+  "Ariel",
+  "Downy",
+  "Tide",
+  "Dawn",
+  "Febreze",
+  "Swiffer",
+  "Pampers",
+  "Always",
+  "Charmin",
+  "Thorne"
+ ],
+ "technologies": []
+}

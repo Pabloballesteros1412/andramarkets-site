@@ -1,0 +1,259 @@
+{
+ "findings": [
+  {
+   "value": "$371.8B",
+   "label": "Market value of voting stock held by non-affiliates, 1 Aug 2025",
+   "category": "capital",
+   "phrase": "held by non-affiliates of the registrant on August 1, 2025",
+   "page": 1,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$164.7B",
+   "label": "Net sales in fiscal 2025",
+   "category": "capital",
+   "phrase": "We reported net sales of $164.7 billion in fiscal 2025.",
+   "page": 28,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "+3.2%",
+   "label": "Fiscal 2025 net sales growth, up $5.2B despite a 52-week year",
+   "category": "capital",
+   "phrase": "Net sales for fiscal 2025 increased $5.2 billion, or 3.2%,",
+   "page": 29,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "−4.6%",
+   "label": "Diluted EPS change in fiscal 2025, to $14.23 from $14.91",
+   "category": "capital",
+   "phrase": "Diluted earnings per share (4) $14.23 $14.91 $15.11",
+   "page": 29,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "$16.3B",
+   "label": "Cash flow from operations in fiscal 2025",
+   "category": "capital",
+   "phrase": "we generated $16.3 billion of cash flow from operations",
+   "page": 28,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$4B",
+   "label": "Planned capital expenditures for fiscal 2026, about 2.5% of sales",
+   "category": "capital",
+   "phrase": "We plan to invest approximately $4 billion back into our business",
+   "page": 32,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "+1.3%",
+   "label": "Quarterly dividend raise announced February 2026, to $2.33 a share",
+   "category": "capital",
+   "phrase": "a 1.3% increase in our quarterly cash dividend to $2.33 per share.",
+   "page": 28,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$48.8B",
+   "label": "Senior notes outstanding at 1 Feb 2026, $4.6B due within 12 months",
+   "category": "capital",
+   "phrase": "aggregate principal amount of senior notes outstanding of $48.8 billion,",
+   "page": 32,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "25.7%",
+   "label": "Return on invested capital in fiscal 2025, down from 31.3%",
+   "category": "capital",
+   "phrase": "Our ROIC was 25.7% for fiscal 2025 and 31.3% for fiscal 2024.",
+   "page": 28,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "$5.5B",
+   "label": "Total cash paid for GMS, including repayment of GMS debt",
+   "category": "stakes",
+   "phrase": "aggregate cash consideration totaling approximately $5.5 billion,",
+   "page": 28,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$110",
+   "label": "Cash tender price per GMS share; deal closed 4 Sep 2025",
+   "category": "stakes",
+   "phrase": "all outstanding shares of GMS common stock for $110 per share.",
+   "page": 28,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$6.3B",
+   "label": "Incremental fiscal 2025 net sales from the SRS and GMS acquisitions",
+   "category": "stakes",
+   "phrase": "these acquisitions contributed approximately $6.3 billion of incremental net sales",
+   "page": 29,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "+0.3%",
+   "label": "Comparable sales change in fiscal 2025",
+   "category": "products",
+   "phrase": "Total comparable sales increased 0.3% in fiscal 2025,",
+   "page": 30,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "15.9%",
+   "label": "Online sales share of net sales in fiscal 2025, up 8.7%",
+   "category": "products",
+   "phrase": "Online sales represented 15.9% of net sales during fiscal 2025",
+   "page": 30,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$12,717M",
+   "label": "SRS (incl. GMS) net sales in fiscal 2025, up from $6,406M",
+   "category": "products",
+   "phrase": "Other net sales (1) 12,717 6,406 —",
+   "page": 52,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "2,359",
+   "label": "Total store count at 1 Feb 2026 after 12 openings",
+   "category": "products",
+   "phrase": "resulting in a total store count of 2,359 at February 1, 2026.",
+   "page": 28,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "AI",
+   "label": "AI-powered tools for customers, including Magic Apron",
+   "category": "tech",
+   "phrase": "offering new AI-powered customer-facing tools such as Magic ApronTM,",
+   "page": 5,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "50%",
+   "label": "Share of U.S. online orders fulfilled through a store in fiscal 2025",
+   "category": "tech",
+   "phrase": "approximately 50% of our U.S. online orders were fulfilled through a store.",
+   "page": 6,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "80",
+   "label": "New stores planned over five years, goal to be met in fiscal 2027",
+   "category": "tech",
+   "phrase": "a plan to open approximately 80 new stores over a five-year period",
+   "page": 5,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "TARIFFS",
+   "label": "Supreme Court ruling on IEEPA tariffs adds uncertainty to tariff regime",
+   "category": "risk",
+   "phrase": "Following the recent U.S. Supreme Court decision that struck down tariffs",
+   "page": 21,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "TURNOVER",
+   "label": "High rates and home prices kept housing turnover historically low",
+   "category": "risk",
+   "phrase": "historically low levels of housing turnover,",
+   "page": 20,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "$54M",
+   "label": "Added annual interest expense from a one-point rise in floating rates",
+   "category": "risk",
+   "phrase": "increase our annual interest expense by approximately $54 million.",
+   "page": 35,
+   "section": "7A",
+   "kind": "neg"
+  },
+  {
+   "value": "$1.7M",
+   "label": "EPA stipulated penalties under the 2021 lead-safe consent decree, now ended",
+   "category": "risk",
+   "phrase": "The aggregate amount of stipulated penalties paid to the EPA",
+   "page": 25,
+   "section": "3",
+   "kind": "neutral"
+  },
+  {
+   "value": "LARGEST",
+   "label": "Describes itself as the world's largest home improvement retailer",
+   "category": "rivals",
+   "phrase": "is the world’s largest home improvement retailer based on net sales",
+   "page": 1,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "156.25",
+   "label": "Value of $100 in HD stock over five years, vs 164.12 for S&P 500 Retail",
+   "category": "rivals",
+   "phrase": "The Home Depot 100.00 138.17 122.37 141.11 167.62 156.25",
+   "page": 26,
+   "section": "5",
+   "kind": "neg"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "HDX",
+  "Husky",
+  "Hampton Bay",
+  "Home Decorators Collection",
+  "Glacier Bay",
+  "Vigoro",
+  "Everbilt",
+  "Lifeproof",
+  "Pro Xtra",
+  "Pro Trade Credit",
+  "Magic Apron",
+  "Blueprint Takeoffs Tool",
+  "Material List Builder",
+  "FDC Relay",
+  "BOPIS",
+  "BOSS",
+  "BODFS",
+  "BORIS"
+ ],
+ "technologies": [
+  "Computer Vision",
+  "Sidekick",
+  "hdPhone",
+  "machine learning",
+  "NIST Cybersecurity Framework",
+  "generative AI",
+  "agentic AI"
+ ]
+}

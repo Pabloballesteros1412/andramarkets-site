@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {"value": "$713.2B", "label": "Total revenues in fiscal 2026 (year to 31 Jan 2026)", "category": "capital", "phrase": "we generated total revenues of $713.2 billion", "page": 6, "section": "1", "kind": "pos"},
+    {"value": "$22.3B", "label": "Consolidated net income in fiscal 2026, against $20.2B a year earlier", "category": "capital", "phrase": "we reported $22.3 billion and $20.2 billion of consolidated net income", "page": 39, "section": "7", "kind": "pos"},
+    {"value": "$2.73", "label": "Diluted EPS in fiscal 2026, against $2.41 in fiscal 2025", "category": "capital", "phrase": "(\"EPS\") was $2.73, $2.41 and $1.91 for fiscal 2026", "page": 39, "section": "7", "kind": "pos"},
+    {"value": "$41,565M", "label": "Net cash from operating activities in fiscal 2026, up from $36,443M", "category": "capital", "phrase": "Net cash provided by operating activities 41,565 36,443 35,726", "page": 56, "section": "8", "kind": "pos"},
+    {"value": "$25-27B", "label": "Projected capital expenditures for fiscal 2027", "category": "capital", "phrase": "we project capital expenditures will be approximately $25 billion", "page": 42, "section": "7", "kind": "neutral"},
+    {"value": "$30.0B", "label": "New share repurchase authorization approved in February 2026", "category": "capital", "phrase": "the Board of Directors approved a new $30.0 billion share repurchase authorization", "page": 31, "section": "5", "kind": "pos"},
+    {"value": "$0.99", "label": "Fiscal 2027 annual dividend per share, up from $0.94", "category": "capital", "phrase": "the fiscal 2027 annual dividend of $0.99 per share", "page": 44, "section": "7", "kind": "pos"},
+    {"value": "CHINA", "label": "Most U.S. imports come from China, Mexico, Vietnam, India and Canada", "category": "risk", "phrase": "with most of our imports coming from China, Mexico, Vietnam", "page": 33, "section": "7", "kind": "neutral"},
+    {"value": "+$0.9B", "label": "Rise in self-insured general liability claims expense in the U.S., fiscal 2026", "category": "risk", "phrase": "self-insured general liability claims expense in the U.S. of approximately $0.9 billion", "page": 38, "section": "7", "kind": "neg"},
+    {"value": "230", "label": "Cases with claims against Walmart in the opioid multidistrict litigation", "category": "risk", "phrase": "includes approximately 230 cases with claims against the Company", "page": 30, "section": "3", "kind": "neg"},
+    {"value": "$100M", "label": "Judgment agreed with the FTC and states over the Spark Driver platform", "category": "risk", "phrase": "agreed to entry of a judgment of $100 million", "page": 75, "section": "3", "kind": "neg"},
+    {"value": "−$2.8B", "label": "Hit to fiscal 2026 net sales from currency exchange rates", "category": "risk", "phrase": "Net sales were negatively impacted by $2.8 billion", "page": 38, "section": "7", "kind": "neg"},
+    {"value": "192", "label": "Distribution facilities in the U.S. network", "category": "tech", "phrase": "we utilize a network of 192 distribution facilities", "page": 9, "section": "1", "kind": "neutral"},
+    {"value": "$16,468M", "label": "Fiscal 2026 U.S. capex on supply chain, technology and customer initiatives", "category": "tech", "phrase": "Supply chain, customer-facing initiatives, technology and other 16,468 14,603", "page": 36, "section": "7", "kind": "neutral"},
+    {"value": "8,400", "label": "Locations worldwide offering pickup or delivery", "category": "tech", "phrase": "pickup or delivery services at over 8,400 locations globally", "page": 6, "section": "1", "kind": "pos"},
+    {"value": "73%", "label": "Walmart's stake in PhonePe at 31 Jan 2026, down from about 84%", "category": "stakes", "phrase": "to approximately 73% as of January 31, 2026", "page": 64, "section": "8", "kind": "neutral"},
+    {"value": "$0.7B", "label": "Charge for PhonePe share-based pay changes ahead of a possible IPO", "category": "stakes", "phrase": "a charge of $0.7 billion related to PhonePe's modification", "page": 40, "section": "7", "kind": "neg"},
+    {"value": "$4.5B", "label": "Fair value of equity investments measured on a recurring basis", "category": "stakes", "phrase": "the fair value of these investments was $4.5 billion", "page": 47, "section": "7A", "kind": "neutral"},
+    {"value": "SOCIAL", "label": "Social commerce platforms listed among the businesses Walmart competes with", "category": "rivals", "phrase": "gasoline stations and social commerce platforms", "page": 9, "section": "1", "kind": "neutral"},
+    {"value": "272.28", "label": "$100 in Walmart stock (Feb 2021) by FY2026; retail index reached 164.12", "category": "rivals", "phrase": "Walmart Inc. 100.00 101.10 105.67 123.22 222.20 272.28", "page": 31, "section": "5", "kind": "pos"},
+    {"value": "68%", "label": "Walmart U.S. share of fiscal 2026 net sales ($483.0B)", "category": "products", "phrase": "representing 68% of our fiscal 2026 consolidated net sales", "page": 7, "section": "1", "kind": "neutral"},
+    {"value": "+4.3%", "label": "Walmart U.S. comparable sales growth in fiscal 2026", "category": "products", "phrase": "Walmart U.S. comparable sales increased 4.3% and 4.8%", "page": 34, "section": "7", "kind": "pos"},
+    {"value": "$99.6B", "label": "Walmart U.S. eCommerce net sales in fiscal 2026, up from $79.3B", "category": "products", "phrase": "approximately $99.6 billion, $79.3 billion and $65.4 billion related to eCommerce", "page": 78, "section": "3", "kind": "pos"},
+    {"value": "$24,623M", "label": "Net sales in China in fiscal 2026, up from $19,975M", "category": "products", "phrase": "China 24,623 19,975 17,011", "page": 79, "section": "3", "kind": "pos"},
+    {"value": "+8.7%", "label": "Sam's Club U.S. membership and other income growth in fiscal 2026", "category": "products", "phrase": "Membership and other income increased 8.7% and 13.3%", "page": 41, "section": "7", "kind": "pos"}
+  ],
+  "competitors": [],
+  "products": ["Walmart+", "Sam's Club", "Walmart Neighborhood Market", "Great Value", "Equate", "Member's Mark", "Marketside", "onn.", "George", "Mainstays", "Parent's Choice", "Sam's Choice", "bettergoods", "Aurrera", "Lider", "Flipkart", "PhonePe", "Spark Driver", "OnePay", "VIZIO", "Scan & Go", "Just Go", "Sam's Cash", "Walmart Academy", "Live Better U"],
+  "technologies": ["AI", "NIST-CSF", "Site-to-Store", "supply chain automation", "agentic platforms"]
+}
