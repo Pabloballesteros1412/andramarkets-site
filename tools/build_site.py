@@ -4425,6 +4425,7 @@ def account_page():
 <input class="acct-field" type="password" name="password" placeholder="Password" aria-label="Password" autocomplete="new-password" minlength="8" required>
 <button class="go" type="submit">Create account{HOME_ARROW}</button></form>
 <p class="acct-note" role="status">At least 8 characters.</p>
+<p class="acct-note acct-note--law">Your email is used only for your account. <a href="../privacy/#account">Privacy and cookies</a></p>
 <p class="acct-row"><button class="acct-quiet" type="button" data-go="signin">I already have an account</button></p></div>
 <div data-view="forgot" hidden><form class="acct-form" data-form="forgot" novalidate>
 <input class="acct-field" type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="username" autocapitalize="none" spellcheck="false" required>
