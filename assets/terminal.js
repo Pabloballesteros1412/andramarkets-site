@@ -128,8 +128,8 @@ function pathP(k,d,f){const g=D[k],o=g.o[d],c=g.c[d],a=c>=o?g.l[d]:g.h[d],b=c>=o
   for(let i=1;i<4;i++)if(f<=pt[i][0]){const t=(f-pt[i-1][0])/(pt[i][0]-pt[i-1][0]);return pt[i-1][1]+(pt[i][1]-pt[i-1][1])*t}return c}
 const px=k=>over?D[k].c[DAYS-1]:pathP(k,day,frac);
 function liveHL(k){if(over)return [D[k].h[DAYS-1],D[k].l[DAYS-1]];const g=D[k],o=g.o[day],c=g.c[day],p=px(k),a=c>=o?g.l[day]:g.h[day],b=c>=o?g.h[day]:g.l[day],v=[o,p];if(frac>=.28)v.push(a);if(frac>=.72)v.push(b);return [Math.max(...v),Math.min(...v)]}
-const equity=()=>cash+SY.reduce((t,s)=>t+P[s.k].u*px(s.k),0);
-const gross=()=>SY.reduce((t,s)=>t+Math.abs(P[s.k].u)*px(s.k),0);
+const equity=()=>cash+SY.reduce((t,s)=>t+P[s.k].u*px(s.k),0)+(DV.length?dvValue():0);
+const gross=()=>SY.reduce((t,s)=>t+Math.abs(P[s.k].u)*px(s.k),0)+(DV.length?dvGross():0);
 const openPL=()=>SY.reduce((t,s)=>t+P[s.k].u*(px(s.k)-P[s.k].avg),0);
 const bmAt=i=>CAP*D[BM].c[i]/D[BM].o[0],bmNow=()=>CAP*px(BM)/D[BM].o[0];
 let revealed=false;const shortDay=d=>d.getUTCDate()+' '+MONTHN[d.getUTCMonth()].slice(0,3)+' '+d.getUTCFullYear();
@@ -165,7 +165,7 @@ function place(o){
   o.id='W-'+String(++wid).padStart(4,'0');o.d=day;WO.unshift(o);dirty=true;
   toast('Order working',`${sd>0?'Buy':'Sell'} ${fmt(o.q)} ${o.k} ${OTN[o.ot]} ${F(o.k,o.price)}`);beep(520,.05);return ''}
 function closePos(k,tag='MKT',at,part=1){const p=P[k];if(!p.u)return;const sd=-Math.sign(p.u);fill(k,sd,Math.abs(p.u)*part,at||px(k)*(1+sd*HALF),tag)}
-function flatten(){if(!ready)return;WO.length=0;SY.forEach(s=>closePos(s.k));dirty=true}
+function flatten(){if(!ready)return;WO.length=0;SY.forEach(s=>closePos(s.k));if(DV.length)dvCloseAll(false);dirty=true}
 function check(){
   for(let i=WO.length-1;i>=0;i--){const o=WO[i],p=px(o.k),sd=o.sd;let at=null;if(LIVE&&P[o.k].busy)continue;
     if(o.ot==='TRL'){o.price=sd<0?Math.max(o.price,p-o.dist):Math.min(o.price,p+o.dist)}
@@ -399,14 +399,14 @@ function ui(now){
   $('dom').innerHTML=A.slice().reverse().map(r=>`<div class="row ra"><i style="width:${r[2]/mxc*100}%"></i><span>${f(r[0])}</span><span>${kfmt(r[1])}</span></div>`).join('')+`<div class="sp">${f(p)}<span>spread ${f(ask-bid)}</span></div>`+B.map(r=>`<div class="row rb"><i style="width:${r[2]/mxc*100}%"></i><span>${f(r[0])}</span><span>${kfmt(r[1])}</span></div>`).join('');
   if(playing&&!paused&&!over){const n=1+Math.floor(Math.random()*3);for(let i=0;i<n;i++){const pr=p+(Math.floor(Math.random()*3)-1)*tk;prints.unshift({t:hhmm()+':'+String(Math.floor(Math.random()*60)).padStart(2,'0'),p:pr,s:Math.round(Math.exp(Math.random()*3)*20),d:pr>lastPrint?1:pr<lastPrint?-1:0});lastPrint=pr}prints.length=Math.min(prints.length,40)}
   $('ts').innerHTML=prints.map(r=>`<div class="row"><span>${r.t}</span><span class="${r.d>0?'tup':r.d<0?'tdn':''}">${f(r.p)}</span><span>${r.s}</span></div>`).join('');
-  const pos=SY.filter(s=>P[s.k].u);$('nPos').textContent=pos.length||'';
-  if(curTab==='pos')TP('pos').innerHTML=pos.length?`<table class="tgr"><thead><tr><th>Market</th><th>Side</th><th class="rt">Qty</th><th class="rt">Avg</th><th class="rt">Last</th><th class="rt">P&amp;L</th><th class="rt">%</th><th class="rt">Stop</th><th class="rt">Target</th><th></th></tr></thead><tbody>${pos.map(s=>{const q=P[s.k],v=px(s.k),pl=q.u*(v-q.avg);return `<tr><td><b>${s.k}</b></td><td><span class="${q.u>0?'tagL':'tagS'}">${q.u>0?'LONG':'SHORT'}</span></td><td class="rt">${fmt(Math.abs(q.u))}</td><td class="rt">${F(s.k,q.avg)}</td><td class="rt">${F(s.k,v)}</td><td class="rt">${mvU(pl)}</td><td class="rt">${mv((v/q.avg-1)*100*Math.sign(q.u))}</td><td class="rt">${q.sl?F(s.k,q.sl)+(q.trail?' ↟':''):'—'}</td><td class="rt">${q.tp?F(s.k,q.tp):'—'}</td><td class="rt"><button class="x" data-half="${s.k}" title="Close half">½</button><button class="x" data-close="${s.k}">Close</button></td></tr>`}).join('')}</tbody></table>`:'<p class="empty">No open positions. Pick a market, set a quantity, and buy or sell: selling with no position opens a short.</p>';
+  const pos=SY.filter(s=>P[s.k].u);$('nPos').textContent=(pos.length+DV.length)||'';
+  if(curTab==='pos')TP('pos').innerHTML=pos.length?`<table class="tgr"><thead><tr><th>Market</th><th>Side</th><th class="rt">Qty</th><th class="rt">Avg</th><th class="rt">Last</th><th class="rt">P&amp;L</th><th class="rt">%</th><th class="rt">Stop</th><th class="rt">Target</th><th></th></tr></thead><tbody>${pos.map(s=>{const q=P[s.k],v=px(s.k),pl=q.u*(v-q.avg);return `<tr><td><b>${s.k}</b></td><td><span class="${q.u>0?'tagL':'tagS'}">${q.u>0?'LONG':'SHORT'}</span></td><td class="rt">${fmt(Math.abs(q.u))}</td><td class="rt">${F(s.k,q.avg)}</td><td class="rt">${F(s.k,v)}</td><td class="rt">${mvU(pl)}</td><td class="rt">${mv((v/q.avg-1)*100*Math.sign(q.u))}</td><td class="rt">${q.sl?F(s.k,q.sl)+(q.trail?' ↟':''):'—'}</td><td class="rt">${q.tp?F(s.k,q.tp):'—'}</td><td class="rt"><button class="x" data-half="${s.k}" title="Close half">½</button><button class="x" data-close="${s.k}">Close</button></td></tr>`}).join('')}</tbody></table>`:(DV.length?'':'<p class="empty">No open positions. Pick a market, set a quantity, and buy or sell: selling with no position opens a short.</p>');if(curTab==='pos'&&DV.length)TP('pos').insertAdjacentHTML('beforeend',dvPosHtml());if(curTab==='opt'||curTab==='fut')dvRender();
   if(CAL.length)calTick();
   if(curTab==='acc')drawAcct();
   ticket();
   if(dirty){dirty=false;
     $('nOrd').textContent=WO.length||'';TP('ord').innerHTML=WO.length?`<table class="tgr"><thead><tr><th>Order</th><th>Placed</th><th>Market</th><th>Side</th><th>Type</th><th class="rt">Qty</th><th class="rt">Price</th><th>Valid</th><th>OCO</th><th></th></tr></thead><tbody>${WO.map((o,i)=>`<tr><td class="mut">${o.id}</td><td class="mut">${when(o.d)}</td><td><b>${o.k}</b></td><td>${o.sd>0?'Buy':'Sell'}</td><td>${OTN[o.ot]}${o.ot==='STL'?' → '+F(o.k,o.limit):o.ot==='TRL'?' by '+F(o.k,o.dist):''}</td><td class="rt">${fmt(o.q)}</td><td class="rt">${F(o.k,o.price)}</td><td>${o.tif}</td><td>${o.oco?'Yes':'—'}</td><td class="rt"><button class="x" data-cancel="${i}">Cancel</button></td></tr>`).join('')}</tbody></table>`:'<p class="empty">No working orders. Limit, stop and trailing orders wait here until the price reaches them; drag their line on the chart to change the price.</p>';
-    $('nFil').textContent=fills.length||'';TP('fil').innerHTML=fills.length?`<table class="tgr"><thead><tr><th>Order</th><th>When</th><th>Market</th><th>Side</th><th>Type</th><th class="rt">Qty</th><th class="rt">Price</th><th class="rt">Value</th><th class="rt">Fee</th><th class="rt" title="What the spread and any slippage cost against the last price">Spread, slip</th><th class="rt">Result</th></tr></thead><tbody>${fills.map(x=>`<tr><td class="mut">${x.id}</td><td class="mut">${INTRA?x.t:when(x.d)+' '+x.t}</td><td><b>${x.k}</b></td><td>${x.sd>0?'Buy':'Sell'}</td><td>${x.tag}</td><td class="rt">${fmt(x.q)}</td><td class="rt">${F(x.k,x.price)}</td><td class="rt">${usd(x.q*x.price,0)}</td><td class="rt">${usd(x.fee)}</td><td class="rt mut">${x.slip==null?'—':usd(x.slip)}</td><td class="rt">${x.res==null?'—':mvU(x.res)}</td></tr>`).join('')}</tbody></table>`:'<p class="empty">No fills yet.</p>';
+    $('nFil').textContent=fills.length||'';TP('fil').innerHTML=fills.length?`<table class="tgr"><thead><tr><th>Order</th><th>When</th><th>Market</th><th>Side</th><th>Type</th><th class="rt">Qty</th><th class="rt">Price</th><th class="rt">Value</th><th class="rt">Fee</th><th class="rt" title="What the spread and any slippage cost against the last price">Spread, slip</th><th class="rt">Result</th></tr></thead><tbody>${fills.map(x=>`<tr><td class="mut">${x.id}</td><td class="mut">${INTRA?x.t:when(x.d)+' '+x.t}</td><td><b>${x.k}</b></td><td>${x.sd>0?'Buy':'Sell'}</td><td>${x.tag}</td><td class="rt">${fmt(x.q)}</td><td class="rt">${F(x.k,x.price)}</td><td class="rt">${usd(x.q*x.price*(x.m||1),0)}</td><td class="rt">${usd(x.fee)}</td><td class="rt mut">${x.slip==null?'—':usd(x.slip)}</td><td class="rt">${x.res==null?'—':mvU(x.res)}</td></tr>`).join('')}</tbody></table>`:'<p class="empty">No fills yet.</p>';
     $('nTrd').textContent=trades.length||'';TP('trd').innerHTML=trades.length?`<table class="tgr"><thead><tr><th>Market</th><th>Side</th><th class="rt">Qty</th><th class="rt">Entry</th><th class="rt">Exit</th><th>Opened</th><th class="rt">${INTRA?'Bars':'Days'}</th><th>Exit by</th><th class="rt">Result</th><th>Journal</th></tr></thead><tbody>${trades.map((t,i)=>`<tr><td><b>${t.k}</b></td><td><span class="${t.sd>0?'tagL':'tagS'}">${t.sd>0?'LONG':'SHORT'}</span></td><td class="rt">${fmt(t.q)}</td><td class="rt">${F(t.k,t.entry)}</td><td class="rt">${F(t.k,t.exit)}</td><td class="mut">${when(t.d0)}</td><td class="rt">${t.d1-t.d0}</td><td>${t.how}</td><td class="rt">${mvU(t.res)}</td><td><input data-note="${i}" value="${esc(t.note)}" placeholder="Why did you take it? What did you learn?" maxlength="120"></td></tr>`).join('')}</tbody></table>`:'<p class="empty">Closed trades land here with their result and your note. Write why you took each one: the review reads them back to you.</p>'}
 }
 // the day's calendar (invented sessions): a word before the news that matters, the figure when it comes out
@@ -503,7 +503,7 @@ function drawReveal(S,X,Y,startI,ve,pw,padT,pH){ctx.save();ctx.font='500 10px In
   marksOf(sel).forEach(m=>{if(m.i<startI||m.i>ve)return;const x=X(m.i),y=Y(m.top?S.H(m.i):S.L(m.i)),ty=y+(m.top?-13:13),w=ctx.measureText(m.txt).width+8,lx=Math.max(2,Math.min(x-w/2,pw-w-2));
     ctx.strokeStyle=C('#a3a8aa');ctx.beginPath();ctx.moveTo(x,y+(m.top?-2:2));ctx.lineTo(x,ty+(m.top?6:-6));ctx.stroke();ctx.fillStyle=C('rgba(0,0,0,.85)');ctx.fillRect(lx,ty-7,w,14);ctx.fillStyle=C('#a3a8aa');ctx.textAlign='left';ctx.fillText(m.txt,lx+4,ty+.5)});
   ctx.restore()}
-function finish(){WO.length=0;alerts.length=0;const acted=fills.filter(x=>x.tag!=='OPEN').length;lgLocal=true;SY.forEach(s=>{if(P[s.k].u)closePos(s.k,'CLOSE',D[s.k].c[DAYS-1])});lgLocal=false;over=true;playing=false;dirty=true;
+function finish(){WO.length=0;alerts.length=0;const acted=fills.filter(x=>x.tag!=='OPEN').length;lgLocal=true;SY.forEach(s=>{if(P[s.k].u)closePos(s.k,'CLOSE',D[s.k].c[DAYS-1])});if(DV.length)dvCloseAll(true);lgLocal=false;over=true;playing=false;dirty=true;
   const eq=equity(),bm=bmAt(DAYS-1),pts=(eq-bm)/CAP*100,ret=(eq/CAP-1)*100,from=DATES[0],to=DATES[DAYS-1],name=MK[primary].name,pkD=PANIC?new Date(rawP.t[crash.peak]):null;
   const ep=INV?null:episodeFor(PANIC?pkD:from,PANIC?new Date(rawP.t[crash.low]):to),period=PANIC?monthYear(pkD):INV?'an invented session':INTRA?ETL.format(from):monthYear(from)+' to '+monthYear(to),G=rivals(eq);
   let word='';
@@ -559,7 +559,7 @@ function review(eq,bm,R){
   let pk=-1,dd=0;eqHist.forEach(v=>{pk=Math.max(pk,v);dd=Math.min(dd,v/pk-1)});let bpk=-1,bdd=0;for(let i=0;i<DAYS;i++){const v=D[BM].c[i];bpk=Math.max(bpk,v);bdd=Math.min(bdd,v/bpk-1)}
   const inM=expHist.filter(x=>x>.05).length/Math.max(1,expHist.length)*100,noted=trades.filter(t=>t.note).length;
   const rows=[['Your return',mv((eq/CAP-1)*100)],[BMLAB,mv((bm/CAP-1)*100)],['Your deepest fall',mv(dd*100,1)],[(PANIC?'The market':'S&P 500')+"'s deepest fall",mv(bdd*100,1)],['Highest leverage',fmt(maxLev)+'×'],['Time with a position',fmt(inM,0)+'%'],['Closed trades',trades.length?`${w.length} of ${trades.length} at a gain`:'—'],['Average gain / loss',trades.length?`${w.length?mvU(av(w)):'—'} / ${l.length?mvU(av(l)):'—'}`:'—'],['Commissions',usd(fees)],['Interest and borrow',mvU(fin)]];
-  const L=[];trades.forEach(t=>{const g=D[t.k],e=Math.min(DAYS-1,t.d1+(INTRA?12:42)),after=(g.c[e]/t.exit-1)*100*t.sd,r=ind(t.k).rsi[Math.max(0,t.d0-1)],nt=t.note?` Your note: “${esc(t.note)}”.`:'';
+  const L=[];trades.forEach(t=>{if(!D[t.k])return;const g=D[t.k],e=Math.min(DAYS-1,t.d1+(INTRA?12:42)),after=(g.c[e]/t.exit-1)*100*t.sd,r=ind(t.k).rsi[Math.max(0,t.d0-1)],nt=t.note?` Your note: “${esc(t.note)}”.`:'';
     if(t.how==='CLOSE')return;
     if(t.res<0&&after>6)L.push([after,`You closed your ${t.k} ${t.sd>0?'long':'short'} ${AT} ${when(t.d1)} at a loss of ${mvU(t.res)}, and it then moved ${mv(after,1)} your way ${INTRA?'within the hour':'in two months'}.${nt}`,t.how==='SL'?'A stop set too tight gets hit by ordinary noise: compare its distance with the ATR.':'Closing after the move against you often locks in the loss just before it turns.']);
     if(t.res>0&&after<-6)L.push([-after,`You closed your ${t.k} ${t.sd>0?'long':'short'} ${AT} ${when(t.d1)} for ${mvU(t.res)}, before it moved ${mv(after,1)} against that side.${nt}`,'Good exit: this is where the result comes from.']);
@@ -593,8 +593,91 @@ function exportCsv(){const q=s=>`"${String(s).replace(/"/g,'""')}"`,rows=[['kind
   fills.slice().reverse().forEach(x=>rows.push(['fill',x.k,x.sd>0?'buy':'sell',x.q.toFixed(2),x.price.toFixed(DP[x.k]),'',when(x.d)+' '+x.t,'','',x.tag,x.fee.toFixed(2),x.res==null?'':x.res.toFixed(2),'']));
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([rows.map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv'}));a.download='andra-terminal-session.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('Exported',`${trades.length} trades and ${fills.length} fills.`)}
 
+// ---------- options and futures (owner-approved mock, 3 Dec 2026: docs/proposals/terminal-pro.html) ----------
+// Options on any market of the session, priced from the session itself: Black-Scholes on the volatility of the last
+// hour, with a smile, expiring at today's close, on Friday or in a month; a hundred units a contract. Futures on the
+// S&P 500 and the Nasdaq with their multiplier and margin. Marked at the mid; traded at the bid or the ask; closed
+// at the bell (today's options at what they are worth at the close, the rest at their price then). Not in the
+// league, whose score the server works out from the instruments it hands out.
+const DV=[],DVX={today:0,fri:2,mon:21},DVN={today:'Today',fri:'Friday',mon:'Next month'},FUT={SPX:{m:50,n:'S&P 500 future'},NDX:{m:20,n:'Nasdaq future'}},OM=100,OFEE=.65,FFEE=2.25;
+let dvU='SPX',dvEx='today',dvSel=null,dvOn=false;
+const ncdf=x=>{const t=1/(1+.2316419*Math.abs(x)),d=.3989423*Math.exp(-x*x/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p};
+function dvVol(k){const c=D[k].c,i=Math.max(1,Math.min(DAYS-1,Math.floor(day))),r=[];for(let j=Math.max(1,i-59);j<=i;j++)r.push(Math.log(c[j]/c[j-1]));
+  if(r.length<5)return .2;const m=r.reduce((a,b)=>a+b,0)/r.length,sd=Math.sqrt(r.reduce((a,b)=>a+(b-m)**2,0)/(r.length-1));return Math.min(1.2,Math.max(.1,sd*Math.sqrt(390/BMIN*252)))}
+const dvT=ex=>(Math.max(over?0:1,(DAYS-day-frac)*BMIN)/390+DVX[ex])/252;
+const dvIV=(k,K,S)=>{const m=Math.log(K/S);return dvVol(k)*(1+3*Math.abs(m)+(m<0?4*-m:0))};
+function bs(S,K,T,v,cp){if(T<=0)return {price:Math.max(0,cp==='C'?S-K:K-S),delta:cp==='C'?(S>K?1:0):(S<K?-1:0),gamma:0,theta:0,vega:0};
+  const sd=v*Math.sqrt(T),d1=(Math.log(S/K)+sd*sd/2)/sd,d2=d1-sd,c=S*ncdf(d1)-K*ncdf(d2),pdf=Math.exp(-d1*d1/2)/2.5066282746;
+  return {price:Math.max(0,cp==='C'?c:c-S+K),delta:cp==='C'?ncdf(d1):ncdf(d1)-1,gamma:pdf/(S*sd),theta:-S*pdf*v/(2*Math.sqrt(T))/252,vega:S*pdf*Math.sqrt(T)/100}}
+const fPx=k=>px(k)*(1+.045*18/365); // a December contract: the index and a little carry
+function oq(c){const S=px(c.u),T=c.t==='F'?0:dvT(c.ex),iv=dvIV(c.u,c.K,S),g=bs(S,c.K,T,iv,c.t),hs=Math.max(.01,g.price*.03,S*.00002);return {...g,iv,mid:g.price,bid:Math.max(0,g.price-hs),ask:g.price+hs}}
+const dvKey=c=>c.t==='F'?'F:'+c.u:[c.u,c.ex,c.t,c.K].join(':');
+const dvName=c=>c.t==='F'?FUT[c.u].n:`${c.u} ${fmt(c.K,c.K<10?2:c.K%1?1:0)} ${c.t==='C'?'call':'put'}, ${DVN[c.ex].toLowerCase()}`;
+const dvMark=c=>c.t==='F'?fPx(c.u):oq(c).mid;
+function dvValue(){return DV.reduce((t,p)=>t+(p.t==='F'?(fPx(p.u)-p.avg)*p.q*p.m:p.q*dvMark(p)*p.m),0)}
+function dvGross(){return DV.reduce((t,p)=>t+(p.t==='F'?Math.abs(p.q)*fPx(p.u)*p.m:p.q>0?p.q*dvMark(p)*p.m:-p.q*p.m*px(p.u)*.15),0)}
+function niceStep(x){const e=Math.pow(10,Math.floor(Math.log10(x)));for(const f of [1,2,2.5,5,10])if(f*e>=x)return f*e;return 10*e}
+// one trade of n contracts at the bid or the ask (or at `at`, at the close)
+function dvTrade(c,sd,n,at,tag){if(!ready||(!over&&(!playing))&&at==null)return;n=Math.round(n);if(!(n>0))return;
+  const isF=c.t==='F',m=isF?FUT[c.u].m:OM,mid=isF?fPx(c.u):oq(c).mid,price=at!=null?at:isF?mid*(1+sd*HALF):sd>0?oq(c).ask:oq(c).bid;
+  const key=dvKey(c);let p=DV.find(x=>x.key===key);const u0=p?p.q:0,u1=u0+sd*n;
+  if(at==null&&Math.abs(u1)>Math.abs(u0)){const eq=equity(),add=isF?n*mid*m:sd>0?n*price*m:n*m*px(c.u)*.15;if(gross()+add>MAXLEV*eq+1){toast('Order rejected',`Not enough buying power for ${n} ${dvName(c)}.`,true);beep(220,.15);return}}
+  const fee=n*(isF?FFEE:OFEE),label=isF?c.u+' fut':`${c.u} ${c.K}${c.t}`;DP[label]=DP[c.u]||2;let res=null;
+  if(!p){p={...c,key,q:0,avg:0,m,d0:day,label};DV.push(p)}
+  if(!u0||Math.sign(u0)===sd){p.avg=(p.avg*Math.abs(u0)+price*n)/(Math.abs(u0)+n);if(!u0)p.d0=day}
+  else{const cq=Math.min(n,Math.abs(u0));res=(price-p.avg)*cq*Math.sign(u0)*m;realised+=res;if(isF)cash+=res;
+    trades.unshift({k:label,sd:Math.sign(u0),q:cq,entry:p.avg,exit:price,d0:p.d0,d1:Math.min(day,DAYS-1),res,note:'',how:tag||'MKT',w:cq*p.avg*m/Math.max(1,equity()),dv:true});
+    if(n>Math.abs(u0)){p.avg=price;p.d0=day}}
+  if(!isF)cash-=sd*n*price*m;cash-=fee;fees+=fee;p.q=u1;if(!p.q)DV.splice(DV.indexOf(p),1);
+  const id='AM-'+String(++oid).padStart(4,'0');fills.unshift({id,d:Math.min(day,DAYS-1),t:hhmm(),k:label,sd,q:n,price,tag:tag||(isF?'FUT':'OPT'),res,fee,m,slip:Math.abs(price-mid)*n*m});
+  if(!over)toast(`${id} filled`,`${sd>0?'Bought':'Sold'} ${n} ${dvName(c)} at ${F(c.u,price)}`);beep(sd>0?880:660);dirty=true;dvDirty=true}
+function dvCloseAll(close){DV.slice().forEach(p=>{let at=null;if(close){const S=D[p.u].c[DAYS-1];at=p.t==='F'?S*(1+.045*18/365):p.ex==='today'?Math.max(0,p.t==='C'?S-p.K:p.K-S):dvMark(p)}
+  dvTrade(p,-Math.sign(p.q),Math.abs(p.q),at,close?(p.t!=='F'&&p.ex==='today'?'EXPIRY':'CLOSE'):'MKT')})}
+// the two tabs
+let dvDirty=true,dvLast=0;
+function dvSetup(){dvOn=INTRA&&!LIVE&&!PANIC;$('optTab').hidden=$('futTab').hidden=!dvOn;if(!dvOn)return;
+  dvU=D.SPX?'SPX':sel;
+  TP('opt').innerHTML=`<div class="dvbar"><label>On <select data-t="dvU">${SY.map(s=>`<option value="${s.k}"${s.k===dvU?' selected':''}>${s.k}</option>`).join('')}</select></label>
+    <div class="seg" role="group" aria-label="Expiry">${Object.keys(DVN).map(e=>`<button type="button" data-dvex="${e}" aria-pressed="${e===dvEx}">${DVN[e]}</button>`).join('')}</div>
+    <label>Contracts <input data-t="dvQ" inputmode="numeric" value="1"></label><span class="mut" data-t="dvInfo"></span></div>
+    <div class="dvgrid"><table class="tgr chain"><thead><tr><th class="rt">Delta</th><th class="rt">IV</th><th class="rt">Bid</th><th class="rt">Ask</th><th class="k">Calls · strike · puts</th><th class="rt">Bid</th><th class="rt">Ask</th><th class="rt">IV</th><th class="rt">Delta</th></tr></thead><tbody data-t="dvChain"></tbody></table>
+    <div class="dvside" data-t="dvSide"></div></div><p class="calsrc">Click a bid to sell, an ask to buy, a strike to look at it. A contract is 100 units. Priced from this session's own moves; marked at the middle of bid and ask. Today's options settle at the close bell; the rest are sold at their price then.</p>`;
+  TP('fut').innerHTML=`<div class="dvbar"><label>Contracts <input data-t="fuQ" inputmode="numeric" value="1"></label><span class="mut">Futures on the indices: a point is worth the multiplier. Margin is 6% of what a contract controls; it counts against your buying power.</span></div>
+    <table class="tgr"><thead><tr><th>Future</th><th class="rt">Price</th><th class="rt">Index</th><th class="rt">A point is worth</th><th class="rt">Controls</th><th class="rt">Margin a contract</th><th class="rt">Your position</th><th class="rt">Open P&amp;L</th><th></th></tr></thead><tbody data-t="fuBody"></tbody></table>`;
+  $('dvU').onchange=e=>{dvU=e.target.value;dvSel=null;dvDirty=true;dvRender(true)};
+  TP('opt').addEventListener('click',e=>{const b=e.target.closest('[data-dvex]');if(b){dvEx=b.dataset.dvex;TP('opt').querySelectorAll('[data-dvex]').forEach(x=>x.setAttribute('aria-pressed',x===b));dvSel=null;dvRender(true)}});
+  // prices move under the pointer ten times a second: act on the press, not on the click
+  TP('opt').addEventListener('pointerdown',e=>{const b=e.target.closest('[data-dvk]');if(!b)return;e.preventDefault();const c={t:b.dataset.dvt,u:dvU,ex:dvEx,K:+b.dataset.dvk};dvSel={t:c.t,K:c.K};
+    const q=Math.max(1,Math.round(+$('dvQ').value||1));if(b.dataset.dvs)dvTrade(c,+b.dataset.dvs,q);dvRender(true)});
+  TP('fut').addEventListener('pointerdown',e=>{const b=e.target.closest('[data-fus]');if(!b)return;e.preventDefault();dvTrade({t:'F',u:b.dataset.fuu},+b.dataset.fus,Math.max(1,Math.round(+$('fuQ').value||1)));dvRender(true)});
+  TP('pos').addEventListener('pointerdown',e=>{const b=e.target.closest('[data-dvclose]');if(!b)return;e.preventDefault();const p=DV.find(x=>x.key===b.dataset.dvclose);if(p)dvTrade(p,-Math.sign(p.q),Math.abs(p.q));dirty=true})}
+function dvRender(force){if(!dvOn||!ready)return;const now=performance.now();if(!force&&now-dvLast<400)return;dvLast=now;
+  if(curTab==='opt'){const S=px(dvU),st=niceStep(S*.005),atm=Math.round(S/st)*st,ks=[];for(let i=-4;i<=4;i++)ks.push(+(atm+i*st).toFixed(4));
+    if(!dvSel||!ks.includes(dvSel.K))dvSel={t:dvSel?dvSel.t:'C',K:atm};const dp=DP[dvU]>2?DP[dvU]:2,f2=v=>fmt(v,dp);
+    $('dvInfo').textContent=`${dvU} ${F(dvU,S)} · volatility ${fmt(dvVol(dvU)*100,1)}% · ${DVN[dvEx].toLowerCase()}`;
+    $('dvChain').innerHTML=ks.map(K=>{const c=oq({t:'C',u:dvU,ex:dvEx,K}),p=oq({t:'P',u:dvU,ex:dvEx,K}),sc=dvSel.K===K;
+      return `<tr class="${K<=S?'itmc':'itmp'}${Math.abs(K-atm)<1e-9?' atm':''}"><td class="rt">${fmt(c.delta)}</td><td class="rt mut">${fmt(c.iv*100,1)}%</td><td class="rt q" data-dvk="${K}" data-dvt="C" data-dvs="-1">${f2(c.bid)}</td><td class="rt q" data-dvk="${K}" data-dvt="C" data-dvs="1">${f2(c.ask)}</td>
+        <td class="k${sc?' sel':''}" data-dvk="${K}" data-dvt="${dvSel.t}">${fmt(K,K%1?1:0)}</td><td class="rt q" data-dvk="${K}" data-dvt="P" data-dvs="-1">${f2(p.bid)}</td><td class="rt q" data-dvk="${K}" data-dvt="P" data-dvs="1">${f2(p.ask)}</td><td class="rt mut">${fmt(p.iv*100,1)}%</td><td class="rt">${fmt(p.delta)}</td></tr>`}).join('');
+    const c={t:dvSel.t,u:dvU,ex:dvEx,K:dvSel.K},g=oq(c),n=Math.max(1,Math.round(+$('dvQ').value||1)),cost=g.ask*OM*n,be=c.t==='C'?c.K+g.ask:c.K-g.ask,mine=DV.find(x=>x.key===dvKey(c));
+    $('dvSide').innerHTML=`<div class="seg" role="group" aria-label="Call or put"><button type="button" data-dvk="${c.K}" data-dvt="C" aria-pressed="${c.t==='C'}">Call</button><button type="button" data-dvk="${c.K}" data-dvt="P" aria-pressed="${c.t==='P'}">Put</button></div>
+      <h4>${dvName(c)}</h4>${payoff(c,g,n)}
+      <dl class="kv"><dt>Delta</dt><dd>${fmt(g.delta)}</dd><dt>Gamma</dt><dd>${fmt(g.gamma,3)}</dd><dt>Theta a day</dt><dd>${fmt(g.theta*OM*n,0)}</dd><dt>Vega a point</dt><dd>${fmt(g.vega*OM*n,0)}</dd><dt>Breakeven</dt><dd>${F(dvU,be)}</dd><dt>Yours</dt><dd>${mine?(mine.q>0?'Long ':'Short ')+Math.abs(mine.q):'—'}</dd></dl>
+      <div class="dvbtn"><button type="button" class="go buy" data-dvk="${c.K}" data-dvt="${c.t}" data-dvs="1">Buy ${n} at ${f2(g.ask)} · ${usd(cost,0)}</button><button type="button" class="go sell" data-dvk="${c.K}" data-dvt="${c.t}" data-dvs="-1">Sell ${n} at ${f2(g.bid)}</button></div>`}
+  if(curTab==='fut')$('fuBody').innerHTML=Object.keys(FUT).filter(k=>D[k]).map(k=>{const f=fPx(k),m=FUT[k].m,p=DV.find(x=>x.key==='F:'+k);
+    return `<tr><td><b>${FUT[k].n}</b> <span class="mut">December</span></td><td class="rt">${F(k,f)}</td><td class="rt mut">${F(k,px(k))}</td><td class="rt">${usd(m,0)}</td><td class="rt">${usd(f*m,0)}</td><td class="rt">${usd(f*m*.06,0)}</td><td class="rt">${p?(p.q>0?'Long ':'Short ')+Math.abs(p.q):'—'}</td><td class="rt">${p?mvU((f-p.avg)*p.q*m):'—'}</td>
+      <td class="rt"><button type="button" class="kbtn fb" data-fuu="${k}" data-fus="1">Buy</button> <button type="button" class="kbtn fs" data-fuu="${k}" data-fus="-1">Sell</button></td></tr>`}).join('')}
+// what the option is worth at expiry (solid) and now (dashed), for n contracts bought at the ask
+function payoff(c,g,n){const S=px(c.u),lo=S*.95,hi=S*1.05,W=300,H=90,N=60,prem=g.ask,pts=[],now=[];let mn=Infinity,mx=-Infinity;
+  for(let i=0;i<=N;i++){const s=lo+(hi-lo)*i/N,v=(Math.max(0,c.t==='C'?s-c.K:c.K-s)-prem)*OM*n,w=(bs(s,c.K,dvT(c.ex),dvIV(c.u,c.K,s),c.t).price-prem)*OM*n;pts.push([s,v]);now.push([s,w]);mn=Math.min(mn,v,w);mx=Math.max(mx,v,w)}
+  const X=s=>8+(s-lo)/(hi-lo)*(W-16),Y=v=>10+(mx-v)/((mx-mn)||1)*(H-24),pl=a=>a.map(([s,v])=>X(s).toFixed(1)+','+Y(v).toFixed(1)).join(' ');
+  const maxGain=c.t==='P'?(c.K-prem)*OM*n:null;
+  return `<svg class="pay" viewBox="0 0 ${W} ${H}" role="img" aria-label="What the option is worth at expiry"><line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" class="z"/><line x1="${X(S)}" x2="${X(S)}" y1="4" y2="${H-8}" class="now"/>
+    <polyline points="${pl(now)}" class="dash"/><polyline points="${pl(pts)}" class="exp"/><text x="6" y="${H-2}" class="tdn">−${usd(prem*OM*n,0)} at most</text><text x="${W-6}" y="12" text-anchor="end" class="tup">${maxGain==null?'+ no ceiling':'+'+usd(maxGain,0)+' at most'}</text></svg>`}
+function dvPosHtml(){if(!DV.length)return '';return `<table class="tgr"><thead><tr><th>Option or future</th><th>Side</th><th class="rt">Contracts</th><th class="rt">Avg</th><th class="rt">Now</th><th class="rt">P&amp;L</th><th></th></tr></thead><tbody>${DV.map(p=>{const v=dvMark(p),pl=(v-p.avg)*p.q*p.m;
+  return `<tr><td><b>${esc(dvName(p))}</b></td><td><span class="${p.q>0?'tagL':'tagS'}">${p.q>0?'LONG':'SHORT'}</span></td><td class="rt">${Math.abs(p.q)}</td><td class="rt">${F(p.u,p.avg)}</td><td class="rt">${F(p.u,v)}</td><td class="rt">${mvU(pl)}</td><td class="rt"><button type="button" class="act" data-dvclose="${p.key}">Close</button></td></tr>`}).join('')}</tbody></table>`}
+
 // ---------- wiring ----------
-let lastLuck=null;const tab=t=>{curTab=t;if(t==='cal'){TP('cal').dataset.m='';setTimeout(calTick,0)}root.classList.toggle('rev-open',t==='rev');if(t==='rev'&&lastLuck)setTimeout(()=>{const hc=$('luckCv');if(hc)drawLuck(hc,lastLuck)},0);root.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.tab===t));['pos','ord','fil','trd','acc','cal','rev'].forEach(z=>TP(z).hidden=z!==t)};
+let lastLuck=null;const tab=t=>{curTab=t;if(t==='cal'){TP('cal').dataset.m='';setTimeout(calTick,0)}root.classList.toggle('rev-open',t==='rev');root.classList.toggle('dv-open',t==='opt');frame0();if(t==='rev'&&lastLuck)setTimeout(()=>{const hc=$('luckCv');if(hc)drawLuck(hc,lastLuck)},0);root.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.tab===t));['pos','ord','fil','trd','acc','cal','opt','fut','rev'].forEach(z=>TP(z).hidden=z!==t);if(t==='opt'||t==='fut')setTimeout(()=>dvRender(true),0)};
 TP('rev').addEventListener('click',e=>{const b=e.target.closest('[data-revchart]');if(!b)return;tab('pos');pick(b.dataset.revchart);const d=root.querySelector('[data-range="0"]');if(d)d.click();frame0()});
 const setMax=v=>{root.classList.toggle('max',v);$('max').setAttribute('aria-pressed',v);frame0()};
 root.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>{if(root.classList.contains('max'))setMax(false);tab(b.dataset.tab);frame0()});
@@ -775,7 +858,7 @@ async function begin(){
     $('cmpSel').innerHTML='<option value="">Compare</option>'+SY.map(x=>`<option value="${x.k}">vs ${x.k}</option>`).join('');
     $('stBmLab').textContent=PANIC?'vs holding on':'vs S&P 500 held';
     if(PANIC){const o=D[BM].o[0];P[BM].u=CAP/o;P[BM].avg=o;cash=0;fills.unshift({id:'AM-0000',d:0,t:'09:30',k:BM,sd:1,q:CAP/o,price:o,tag:'OPEN',res:null,fee:0})}
-    intro();$('lenNote').textContent='';ready=true;sizeQty();if(INTRA)vSpan=DAYS;loadLayout();$('start').hidden=true;playing=true;lastT=performance.now();beep(660,.12,2);syncRange();frame0();requestAnimationFrame(frame);if(LIVE)lgRun(lg)
+    intro();$('lenNote').textContent='';ready=true;sizeQty();if(INTRA)vSpan=DAYS;loadLayout();dvSetup();$('start').hidden=true;playing=true;lastT=performance.now();beep(660,.12,2);syncRange();frame0();requestAnimationFrame(frame);if(LIVE)lgRun(lg)
   }catch(e){opening=false;$('lenNote').textContent="The market's history did not load. Try again later."}
 }
 $('go').onclick=begin;

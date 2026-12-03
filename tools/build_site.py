@@ -3223,6 +3223,8 @@ def terminal_page(kind, sim):
         <button type="button" role="tab" aria-selected="false" data-tab="trd">Trades &amp; journal<span class="cnt" data-t="nTrd"></span></button>
         <button type="button" role="tab" aria-selected="false" data-tab="acc">Account</button>
         <button type="button" role="tab" aria-selected="false" data-tab="cal" data-t="calTab" hidden>Calendar</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="opt" data-t="optTab" hidden>Options</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="fut" data-t="futTab" hidden>Futures</button>
         <button type="button" role="tab" aria-selected="false" data-tab="rev" data-t="revTab" hidden>Review</button>
         <span class="grow"></span>
         <button type="button" class="act" data-t="csv" title="Download your trades and fills as a CSV file">Export CSV</button>
@@ -3230,7 +3232,7 @@ def terminal_page(kind, sim):
       </div>
       <div class="tp" data-tp="pos"></div><div class="tp" data-tp="ord" hidden></div><div class="tp" data-tp="fil" hidden></div><div class="tp" data-tp="trd" hidden></div>
       <div class="tp" data-tp="acc" hidden><div class="acct"><div class="mc"><canvas data-t="cvA" role="img" aria-label="Your account against the benchmark"></canvas></div><dl class="kv" data-t="accKv"></dl></div></div>
-      <div class="tp" data-tp="cal" hidden></div><div class="tp" data-tp="rev" hidden></div>
+      <div class="tp" data-tp="cal" hidden></div><div class="tp" data-tp="opt" hidden></div><div class="tp" data-tp="fut" hidden></div><div class="tp" data-tp="rev" hidden></div>
     </div>
   </div>
   <aside class="book">

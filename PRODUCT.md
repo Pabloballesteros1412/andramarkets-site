@@ -327,6 +327,8 @@ month is a season, and Honours names the first three people of each month and
 year. The player who starts a league can expel a member; an administrator can
 shut a player out of the leagues, which deletes their scores.
 
+Since 3 Dec 2026 the terminal also has (owner: "añade absolutamente todo eso", from the list of what a trader would miss): a key for every action with a list behind `?`; a layout that comes back; a ruler, hidden drawings and alerts that pause; VWAP, a volume profile and Ichimoku; a first target that closes part of a position, Stop to breakeven, and the cost of spread and slippage on each fill; a real-time speed (six and a half hours, as in the market) and one-minute candles in an invented session; a calendar of invented news in invented and league sessions, built from the day's own shock and turn, so it tells when news comes and never which way it goes (the league's server sends the times at the start and each figure at its minute); the session's numbers in the review (won, average win and loss, profit factor, drawdown, losing run, hold, costs, by hour, by market); and options (Black-Scholes on the session's own volatility, with a smile) and index futures, in the Trading Simulator only, closed at the bell.
+
 The Trading Simulator also plays invented sessions alone ("Invented session"):
 the same generator, drawn in the browser, for the eight markets and fifty
 large companies with made-up prices. The tickers are real names; the page says
