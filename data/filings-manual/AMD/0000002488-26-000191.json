@@ -1,29 +1,244 @@
-{"findings": [
-{"value": "$13.4B", "label": "Q3 2026 net revenue, up 45% on Q3 2025", "category": "capital", "phrase": "September 26, 2026 was $13.4 billion, a 45% increase", "page": 26, "section": "I.2", "kind": "pos"},
-{"value": "54%", "label": "Q3 2026 gross margin, against 52% a year earlier", "category": "capital", "phrase": "September 26, 2026 was 54% compared to gross margin of 52%", "page": 26, "section": "I.2", "kind": "pos"},
-{"value": "$2.4B", "label": "Q3 2026 net income, against $1.2B a year earlier", "category": "capital", "phrase": "September 26, 2026 was $2.4 billion compared to net income", "page": 26, "section": "I.2", "kind": "pos"},
-{"value": "$15.8B", "label": "Cash, equivalents and short-term investments at Sept 26, 2026", "category": "capital", "phrase": "short-term investments were $15.8 billion compared to $10.6 billion", "page": 26, "section": "I.2", "kind": "pos"},
-{"value": "$6.5B", "label": "Operating cash flow in the first nine months of 2026", "category": "capital", "phrase": "we generated $6.5 billion of cash from operating activities", "page": 26, "section": "I.2", "kind": "pos"},
-{"value": "$4.75B", "label": "Senior notes issued in August 2026", "category": "capital", "phrase": "we issued $4.75 billion in aggregate principal amount of senior notes", "page": 27, "section": "I.2", "kind": "neutral"},
-{"value": "$7.1B", "label": "Total debt principal at Sept 26, 2026, up from $3.3B at end of 2025", "category": "capital", "phrase": "the aggregate principal amount of our debt was $7.1 billion", "page": 31, "section": "I.2", "kind": "neutral"},
-{"value": "$1.1B", "label": "Warrant liability fair value change that cut Q3 2026 other income", "category": "capital", "phrase": "change in fair value of warrant liability of $1.1 billion", "page": 31, "section": "I.2", "kind": "neg"},
-{"value": "$48.8B", "label": "Unconditional purchase commitments for operations at Sept 26, 2026", "category": "risk", "phrase": "unconditional commitments related to our operations were $48.8 billion", "page": 32, "section": "I.2", "kind": "neutral"},
-{"value": "$13.3B", "label": "Data center leases not yet begun that AMD expects to pass to partners", "category": "risk", "phrase": "expect to assign or sublease to commercial partners were $13.3 billion", "page": 32, "section": "I.2", "kind": "neg"},
-{"value": "$8.5B", "label": "Maximum future payments under guarantees of partners' lease and debt", "category": "risk", "phrase": "future payments under our guarantees was $8.5 billion", "page": 32, "section": "I.2", "kind": "neg"},
-{"value": "25%", "label": "US tariff on MI325 chips licensed for China, due on inspection import", "category": "risk", "phrase": "will be subject to a 25% tariff upon importation", "page": 46, "section": "II.1A", "kind": "neg"},
-{"value": "Venice", "label": "EPYC Venice CPUs among products barred from China without a licence", "category": "risk", "phrase": "certain AMD EPYC™ “Venice” CPUs and certain AMD Versal™ FPGAs", "page": 51, "section": "II.1A", "kind": "neg"},
-{"value": "320M", "label": "AMD shares OpenAI and Meta warrants can be exercised for, combined", "category": "stakes", "phrase": "exercisable for up to a combined 320 million shares", "page": 63, "section": "II.1A", "kind": "neutral"},
-{"value": "Taalas", "label": "Agreed in Aug-Sept 2026 to buy Taalas and World Labs, closing in Q4", "category": "stakes", "phrase": "definitive agreements to acquire Taalas Inc. and World Labs Technologies", "page": 27, "section": "I.2", "kind": "neutral"},
-{"value": "$1.0B", "label": "Invested in a public company's equity offering in October 2026", "category": "stakes", "phrase": "we invested $1.0 billion in an equity offering of a public company", "page": 32, "section": "I.2", "kind": "neutral"},
-{"value": "+97%", "label": "Q3 2026 Data Center revenue growth, to $8.5B", "category": "products", "phrase": "September 26, 2026 increased by 97%", "page": 28, "section": "I.2", "kind": "pos"},
-{"value": "−40%", "label": "Q3 2026 Gaming revenue change, to $0.8B, on lower semi-custom sales", "category": "products", "phrase": "decreased by 40% compared to net revenue of $1.3 billion", "page": 29, "section": "I.2", "kind": "neg"},
-{"value": "+29%", "label": "Q3 2026 Embedded revenue growth, to $1.1B", "category": "products", "phrase": "September 26, 2026 increased by 29%", "page": 29, "section": "I.2", "kind": "pos"},
-{"value": "MI450", "label": "Instinct GPU series launched, a driver of Q3 2026 Data Center growth", "category": "products", "phrase": "the launch of our AMD Instinct™ MI450 Series GPUs", "page": 26, "section": "I.2", "kind": "pos"},
-{"value": "$2.8B", "label": "Q3 2026 R&D spending, up 31% on a year earlier", "category": "tech", "phrase": "R&D expenses of $2.8 billion for the three months", "page": 30, "section": "I.2", "kind": "neutral"},
-{"value": "Helios", "label": "Rack-scale design AMD licenses to customers but does not build or sell", "category": "tech", "phrase": "we do not manufacture or sell the completed Helios rack-scale solutions", "page": 40, "section": "II.1A", "kind": "neutral"},
-{"value": "Nvidia", "label": "Uses its data center GPU position and software ecosystem against AMD", "category": "rivals", "phrase": "Nvidia Corporation (Nvidia) leverages its market position", "page": 37, "section": "II.1A", "kind": "neg"},
-{"value": "Intel", "label": "Prices aggressively and targets AMD customers with incentives", "category": "rivals", "phrase": "Intel Corporation (Intel) uses its microprocessor market position", "page": 37, "section": "II.1A", "kind": "neg"}
-],
-"competitors": ["Intel", "Nvidia"],
-"products": ["AMD EPYC", "AMD Instinct MI450", "AMD Instinct MI308", "AMD Instinct MI325", "EPYC Venice", "AMD Versal", "Helios", "Ryzen", "Ryzen AI", "Radeon"],
-"technologies": ["x86", "Arm", "Zen", "7 nm", "SI", "custom AI accelerators", "rack-scale systems", "GPU compute capacity"]}
+{
+ "findings": [
+  {
+   "value": "$13.4B",
+   "label": "Q3 2026 net revenue, up 45% on Q3 2025",
+   "category": "capital",
+   "phrase": "September 26, 2026 was $13.4 billion, a 45% increase",
+   "page": 26,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "54%",
+   "label": "Q3 2026 gross margin, against 52% a year earlier",
+   "category": "capital",
+   "phrase": "September 26, 2026 was 54% compared to gross margin of 52%",
+   "page": 26,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$2.4B",
+   "label": "Q3 2026 net income, against $1.2B a year earlier",
+   "category": "capital",
+   "phrase": "September 26, 2026 was $2.4 billion compared to net income",
+   "page": 26,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$15.8B",
+   "label": "Cash, equivalents and short-term investments at Sept 26, 2026",
+   "category": "capital",
+   "phrase": "short-term investments were $15.8 billion compared to $10.6 billion",
+   "page": 26,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$6.5B",
+   "label": "Operating cash flow in the first nine months of 2026",
+   "category": "capital",
+   "phrase": "we generated $6.5 billion of cash from operating activities",
+   "page": 26,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$4.75B",
+   "label": "Senior notes issued in August 2026",
+   "category": "capital",
+   "phrase": "we issued $4.75 billion in aggregate principal amount of senior notes",
+   "page": 27,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$7.1B",
+   "label": "Total debt principal at Sept 26, 2026, up from $3.3B at end of 2025",
+   "category": "capital",
+   "phrase": "the aggregate principal amount of our debt was $7.1 billion",
+   "page": 31,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.1B",
+   "label": "Warrant liability fair value change that cut Q3 2026 other income",
+   "category": "capital",
+   "phrase": "change in fair value of warrant liability of $1.1 billion",
+   "page": 31,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$48.8B",
+   "label": "Unconditional purchase commitments for operations at Sept 26, 2026",
+   "category": "risk",
+   "phrase": "unconditional commitments related to our operations were $48.8 billion",
+   "page": 32,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$13.3B",
+   "label": "Data center leases not yet begun that AMD expects to pass to partners",
+   "category": "risk",
+   "phrase": "expect to assign or sublease to commercial partners were $13.3 billion",
+   "page": 32,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$8.5B",
+   "label": "Maximum future payments under guarantees of partners' lease and debt",
+   "category": "risk",
+   "phrase": "future payments under our guarantees was $8.5 billion",
+   "page": 32,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "25%",
+   "label": "US tariff on MI325 chips licensed for China, due on inspection import",
+   "category": "risk",
+   "phrase": "will be subject to a 25% tariff upon importation",
+   "page": 46,
+   "section": "II.1A",
+   "kind": "neg"
+  },
+  {
+   "value": "Venice",
+   "label": "EPYC Venice CPUs among products barred from China without a licence",
+   "category": "risk",
+   "phrase": "certain AMD EPYC™ “Venice” CPUs and certain AMD Versal™ FPGAs",
+   "page": 51,
+   "section": "II.1A",
+   "kind": "neg"
+  },
+  {
+   "value": "320M",
+   "label": "AMD shares OpenAI and Meta warrants can be exercised for, combined",
+   "category": "stakes",
+   "phrase": "exercisable for up to a combined 320 million shares",
+   "page": 63,
+   "section": "II.1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "Taalas",
+   "label": "Agreed in Aug-Sept 2026 to buy Taalas and World Labs, closing in Q4",
+   "category": "stakes",
+   "phrase": "definitive agreements to acquire Taalas Inc. and World Labs Technologies",
+   "page": 27,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.0B",
+   "label": "Invested in a public company's equity offering in October 2026",
+   "category": "stakes",
+   "phrase": "we invested $1.0 billion in an equity offering of a public company",
+   "page": 32,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "+97%",
+   "label": "Q3 2026 Data Center revenue growth, to $8.5B",
+   "category": "products",
+   "phrase": "September 26, 2026 increased by 97%",
+   "page": 28,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "−40%",
+   "label": "Q3 2026 Gaming revenue change, to $0.8B, on lower semi-custom sales",
+   "category": "products",
+   "phrase": "decreased by 40% compared to net revenue of $1.3 billion",
+   "page": 29,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "+29%",
+   "label": "Q3 2026 Embedded revenue growth, to $1.1B",
+   "category": "products",
+   "phrase": "September 26, 2026 increased by 29%",
+   "page": 29,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "MI450",
+   "label": "Instinct GPU series launched, a driver of Q3 2026 Data Center growth",
+   "category": "products",
+   "phrase": "the launch of our AMD Instinct™ MI450 Series GPUs",
+   "page": 26,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$2.8B",
+   "label": "Q3 2026 R&D spending, up 31% on a year earlier",
+   "category": "tech",
+   "phrase": "R&D expenses of $2.8 billion for the three months",
+   "page": 30,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "Helios",
+   "label": "Rack-scale design AMD licenses to customers but does not build or sell",
+   "category": "tech",
+   "phrase": "we do not manufacture or sell the completed Helios rack-scale solutions",
+   "page": 40,
+   "section": "II.1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "Nvidia",
+   "label": "Uses its data center GPU position and software ecosystem against AMD",
+   "category": "rivals",
+   "phrase": "Nvidia Corporation (Nvidia) leverages its market position",
+   "page": 37,
+   "section": "II.1A",
+   "kind": "neg"
+  },
+  {
+   "value": "Intel",
+   "label": "Prices aggressively and targets AMD customers with incentives",
+   "category": "rivals",
+   "phrase": "Intel Corporation (Intel) uses its microprocessor market position",
+   "page": 37,
+   "section": "II.1A",
+   "kind": "neg"
+  }
+ ],
+ "competitors": [
+  "Intel",
+  "Nvidia"
+ ],
+ "products": [
+  "AMD EPYC",
+  "AMD Instinct MI450",
+  "AMD Instinct MI308",
+  "AMD Instinct MI325",
+  "Venice",
+  "AMD Versal",
+  "Helios",
+  "Ryzen",
+  "Ryzen AI",
+  "Radeon"
+ ],
+ "technologies": [
+  "x86",
+  "Arm",
+  "Zen",
+  "7 nm",
+  "custom AI accelerators",
+  "rack-scale systems"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "findings": [
+  {"value": "+5.7%", "label": "Total net sales growth in 2025 versus 2024", "category": "capital", "phrase": "2025 vs. 2024 5.7 0.7 4.8 0.2", "page": 26, "section": "7", "kind": "pos"},
+  {"value": "18.2%", "label": "Operating margin in 2025, up from 16.3% in 2024", "category": "capital", "phrase": "increased in 2025 to 18.2 percent from 16.3 percent", "page": 22, "section": "7", "kind": "pos"},
+  {"value": "52.6%", "label": "Gross profit margin in 2025, up from 50.9% in 2024", "category": "capital", "phrase": "Gross profit margins were 52.6 percent of net sales in 2025", "page": 29, "section": "7", "kind": "pos"},
+  {"value": "$9.6B", "label": "Net cash from operating activities in 2025, up from $8.6B", "category": "capital", "phrase": "Net cash from operating activities amounted to $9.6 billion", "page": 35, "section": "7", "kind": "pos"},
+  {"value": "$12.9B", "label": "Consolidated debt at the end of 2025, before the Exact Sciences deal", "category": "capital", "phrase": "Abbott's consolidated indebtedness was approximately $12.9 billion", "page": 10, "section": "1A", "kind": "neutral"},
+  {"value": "$0.63", "label": "Quarterly dividend from February 2026, raised 6.8% from $0.59", "category": "capital", "phrase": "increased the company’s quarterly dividend by 6.8 percent to $0.63 per share", "page": 23, "section": "7", "kind": "pos"},
+  {"value": "$6.7B", "label": "Buyback authorization left under the 2024 program at end of 2025", "category": "capital", "phrase": "$6.7 billion remains available for repurchase under the 2024 repurchase program", "page": 35, "section": "7", "kind": "neutral"},
+  {"value": "$20B", "label": "Planned borrowings to fund the Exact Sciences acquisition", "category": "risk", "phrase": "fund the Exact Sciences acquisition with approximately $20 billion of borrowings", "page": 10, "section": "1A", "kind": "neg"},
+  {"value": "61%", "label": "Share of 2025 net sales made outside the U.S.", "category": "risk", "phrase": "sales outside of the U.S. making up approximately 61 percent", "page": 12, "section": "1A", "kind": "neutral"},
+  {"value": "1,760", "label": "Preterm infant formula (NEC) lawsuits pending at 31 Jan 2026", "category": "risk", "phrase": "there were 1,760 lawsuits pending in federal and state courts", "page": 18, "section": "3", "kind": "neg"},
+  {"value": "$495M", "label": "Missouri jury award in a July 2024 NEC trial, under appeal", "category": "risk", "phrase": "a jury in a Missouri state court awarded a plaintiff $495 million", "page": 18, "section": "3", "kind": "neg"},
+  {"value": "Sturgis", "label": "DOJ joined a False Claims Act suit over the Sturgis formula plant", "category": "risk", "phrase": "products at its facility in Sturgis, Michigan", "page": 18, "section": "3", "kind": "neg"},
+  {"value": "$443M", "label": "IRS deficiency notice for the 2020 tax year, contested in Tax Court", "category": "risk", "phrase": "assessing an additional $443 million of income tax", "page": 31, "section": "7", "kind": "neg"},
+  {"value": "$413M", "label": "Malaysian tax assessment for 2023, upheld by Penang High Court", "category": "risk", "phrase": "Abbott received a $413 million tax assessment from the Malaysian tax authorities", "page": 31, "section": "7", "kind": "neg"},
+  {"value": "$7.6B", "label": "Continuous glucose monitor sales in 2025, up from $6.4B", "category": "products", "phrase": "CGM sales totaled $7.6 billion in 2025", "page": 29, "section": "7", "kind": "pos"},
+  {"value": "+11.9%", "label": "Medical Devices sales growth in 2025, excluding currency", "category": "products", "phrase": "Medical Devices segment sales grew 11.9 percent in 2025", "page": 29, "section": "7", "kind": "pos"},
+  {"value": "−4.5%", "label": "Diagnostics sales change in 2025, excluding currency", "category": "products", "phrase": "Diagnostics segment, sales decreased 4.5 percent in 2025", "page": 23, "section": "7", "kind": "neg"},
+  {"value": "−18.0%", "label": "Rapid Diagnostics sales change in 2025, excluding currency", "category": "products", "phrase": "Rapid Diagnostics sales decreased 18.0 percent in 2025", "page": 29, "section": "7", "kind": "neg"},
+  {"value": "$297M", "label": "COVID-19 testing sales in 2025, down from $747M in 2024", "category": "products", "phrase": "COVID-19 testing-related sales totaled $297 million in 2025", "page": 26, "section": "7", "kind": "neg"},
+  {"value": "Volt", "label": "FDA approval and CE Mark for the Volt pulsed field ablation system", "category": "products", "phrase": "approval and CE Mark for the Volt™ Pulsed Field Ablation", "page": 22, "section": "7", "kind": "pos"},
+  {"value": "$2.9B", "label": "Research and development spending in 2025, up from $2.8B", "category": "tech", "phrase": "Research and development (R&D) expenses were $2.9 billion in 2025", "page": 29, "section": "7", "kind": "neutral"},
+  {"value": "7%", "label": "R&D spending target as a share of 2026 sales", "category": "tech", "phrase": "targeted at approximately 7 percent of total Abbott sales in 2026", "page": 34, "section": "7", "kind": "neutral"},
+  {"value": "$2.2B", "label": "Capital spending in 2025, mainly plants, R&D sites and IT", "category": "tech", "phrase": "Capital expenditures of $2.2 billion in 2025, 2024, and 2023", "page": 36, "section": "7", "kind": "neutral"},
+  {"value": "$21B", "label": "Equity value of the pending Exact Sciences acquisition", "category": "stakes", "phrase": "representing a total equity value of approximately $21 billion", "page": 22, "section": "7", "kind": "neutral"},
+  {"value": "$105", "label": "Cash price per Exact Sciences share; enterprise value about $23B", "category": "stakes", "phrase": "Abbott will pay $105 per common share in cash", "page": 22, "section": "7", "kind": "neutral"}
+ ],
+ "competitors": [],
+ "products": ["FreeStyle Libre", "Lingo", "Alinity", "ARCHITECT", "MitraClip", "TriClip", "Navitor", "Aveir", "Volt", "TactiFlex", "CardioMEMS", "HeartMate", "XIENCE", "Similac", "Ensure", "Glucerna", "PediaSure", "Pedialyte", "Creon", "Duphaston", "Influvac", "BinaxNOW", "ID NOW", "i-STAT", "Tendyne"],
+ "technologies": ["Pulsed Field Ablation", "continuous glucose monitoring", "polymerase chain reaction", "leadless pacemaker", "BurstDR", "MultiPoint", "deep brain stimulation", "intracardiac echocardiography", "biosimilars", "Multi-Link Vision"]
+}
