@@ -163,10 +163,12 @@ Deno.serve(async (req) => {
       }
       if (done) return json({ error: "played", points: +done.points }, 400);
       if (dow === 0 || dow === 6) return json({ error: "closed" }, 400);
-      await seedOf(day, true);
+      const seed0 = (await seedOf(day, true))!;
+      // the day's calendar: when the news comes, not what it says (the figures come with the bars, at their minute)
+      const cal = Gen.calendar(Gen.regime(await stream(seed0, "day", 64))).map((e: { m: number; n: string; w: number; exp: string | null; prev: string | null }) => ({ m: e.m, n: e.n, w: e.w, exp: e.exp, prev: e.prev }));
       if (began && released >= N) { const out = await settle(player.id, day); return json({ error: "played", points: out?.points }, 400); }
       if (!began) await db.from("league_starts").insert({ player_id: player.id, day });
-      return json({ day, dt: DT, n: began ? released : 1, fills: began ? await fillsOf(player.id, day) : [] });
+      return json({ day, dt: DT, n: began ? released : 1, fills: began ? await fillsOf(player.id, day) : [], cal });
     }
     if (!began) return json({ error: "nostart" }, 400);
     const seed = await seedOf(day, false);
@@ -176,7 +178,8 @@ Deno.serve(async (req) => {
     if (body.action === "bars") {
       const from = Math.max(0, Math.min(N, Math.floor(+body.from) || 0)), bars = [];
       for (let i = from; i < released; i++) bars.push(row(S, i));
-      return json({ from, n: released, bars, wait: released >= N ? 0 : Math.max(60, t0 + released * DT - Date.now() + 40) });
+      const news = Gen.calendar(Gen.regime(await stream(seed, "day", 64))).filter((e: { m: number }) => e.m < released).map((e: { m: number; act: string | null }) => ({ m: e.m, act: e.act }));
+      return json({ from, n: released, bars, news, wait: released >= N ? 0 : Math.max(60, t0 + released * DT - Date.now() + 40) });
     }
     if (body.action === "order") {
       const k = String(body.k), sd = +body.sd, q = +body.q, m = released; // the first minute nobody has seen

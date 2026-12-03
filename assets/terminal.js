@@ -34,7 +34,7 @@ const etDay=ms=>ETD.format(ms),etTime=ms=>ETT.format(ms),AT=INTRA?'at':'on';let 
 // An invented session (assets/session-gen.js): a day that never happened, in one-minute bars, for the eight markets and fifty
 // companies. INV: one is on. LIVE: it is the league's, drawn by the server and handed out a minute at a time; `have` counts
 // the bars received, the clock follows them and every order is filled by the server. BMIN: the minutes in a bar.
-const GEN=window.AndraGen;let INV=false,LIVE=false,BMIN=5,SPM=1,have=0,lgDT=1200,lgLocal=false,invSeed=0;
+const GEN=window.AndraGen;let CAL=[],INV=false,LIVE=false,BMIN=5,SPM=1,have=0,lgDT=1200,lgLocal=false,invSeed=0;
 let SESS=[],sessI=0;
 // whole sessions among the bars: runs of one New York day with 70 bars or more (an early close has fewer)
 function sessions(R){const out=[];let i=0;while(i<R.t.length){const d=etDay(R.t[i]);let j=i;while(j<R.t.length&&etDay(R.t[j])===d)j++;if(j-i>=70)out.push({i,n:j-i,day:d,t:R.t[i]});i=j}return out}
@@ -250,6 +250,10 @@ function draw(){
   if(on.has('vwap')){ctx.setLineDash([3,3]);ctx.lineWidth=1;ctx.strokeStyle=C('#5aa9ff');line(ctx,I.vwU,X,Y,startI,done);line(ctx,I.vwL,X,Y,startI,done);ctx.setLineDash([])}
   OVL.forEach(o=>{if(!on.has(o.k)||o.k==='fib'||o.k==='vol'||o.k==='vp'||o.k==='ichi')return;ctx.strokeStyle=C(o.c);ctx.lineWidth=1.3;ctx.setLineDash(o.d||[]);if(o.k==='bb'){line(ctx,I.bbU,X,Y,startI,done);line(ctx,I.bbL,X,Y,startI,done)}else if(o.k==='don'){line(ctx,I.donH,X,Y,startI,done);line(ctx,I.donL,X,Y,startI,done)}else line(ctx,I[o.k],X,Y,startI,done);ctx.setLineDash([])});
   drawings(X,Y,pw);
+  if(CAL.length&&INV&&k===sel){ctx.font='500 10px Inter, sans-serif';ctx.textBaseline='middle';ctx.textAlign='left';
+    let rEdge=-1e9,row=0;CAL.forEach(e=>{if(e.m<startI||e.m>ve)return;const x=Math.round(X(e.m))+.5,lab=CSH[e.n]||e.n,w=ctx.measureText(lab).width+10;row=x<rEdge+4?row+1:0;rEdge=Math.max(rEdge,x+w);const fy=padT+2+row*17;
+      ctx.strokeStyle=C('rgba(242,243,243,.25)');ctx.setLineDash([2,3]);ctx.beginPath();ctx.moveTo(x,padT);ctx.lineTo(x,padT+ph);ctx.stroke();ctx.setLineDash([]);
+      ctx.fillStyle=C('#f2f3f3');ctx.fillRect(x,fy,w,15);ctx.fillStyle=C('#000');ctx.fillText(lab,x+5,fy+8)})}
   fills.forEach(fl=>{if(fl.k!==k||fl.d<startI||fl.d>ve)return;const x=X(fl.d),y=Y(fl.price);ctx.fillStyle=fl.sd>0?KU:KD;ctx.beginPath();if(fl.sd>0){ctx.moveTo(x,y+5);ctx.lineTo(x-4,y+12);ctx.lineTo(x+4,y+12)}else{ctx.moveTo(x,y-5);ctx.lineTo(x-4,y-12);ctx.lineTo(x+4,y-12)}ctx.fill()});
   ctx.restore();
   if(revealed)drawReveal(S,X,Y,startI,ve,pw,padT,pH);
@@ -397,6 +401,7 @@ function ui(now){
   $('ts').innerHTML=prints.map(r=>`<div class="row"><span>${r.t}</span><span class="${r.d>0?'tup':r.d<0?'tdn':''}">${f(r.p)}</span><span>${r.s}</span></div>`).join('');
   const pos=SY.filter(s=>P[s.k].u);$('nPos').textContent=pos.length||'';
   if(curTab==='pos')TP('pos').innerHTML=pos.length?`<table class="tgr"><thead><tr><th>Market</th><th>Side</th><th class="rt">Qty</th><th class="rt">Avg</th><th class="rt">Last</th><th class="rt">P&amp;L</th><th class="rt">%</th><th class="rt">Stop</th><th class="rt">Target</th><th></th></tr></thead><tbody>${pos.map(s=>{const q=P[s.k],v=px(s.k),pl=q.u*(v-q.avg);return `<tr><td><b>${s.k}</b></td><td><span class="${q.u>0?'tagL':'tagS'}">${q.u>0?'LONG':'SHORT'}</span></td><td class="rt">${fmt(Math.abs(q.u))}</td><td class="rt">${F(s.k,q.avg)}</td><td class="rt">${F(s.k,v)}</td><td class="rt">${mvU(pl)}</td><td class="rt">${mv((v/q.avg-1)*100*Math.sign(q.u))}</td><td class="rt">${q.sl?F(s.k,q.sl)+(q.trail?' ↟':''):'—'}</td><td class="rt">${q.tp?F(s.k,q.tp):'—'}</td><td class="rt"><button class="x" data-half="${s.k}" title="Close half">½</button><button class="x" data-close="${s.k}">Close</button></td></tr>`}).join('')}</tbody></table>`:'<p class="empty">No open positions. Pick a market, set a quantity, and buy or sell: selling with no position opens a short.</p>';
+  if(CAL.length)calTick();
   if(curTab==='acc')drawAcct();
   ticket();
   if(dirty){dirty=false;
@@ -404,6 +409,16 @@ function ui(now){
     $('nFil').textContent=fills.length||'';TP('fil').innerHTML=fills.length?`<table class="tgr"><thead><tr><th>Order</th><th>When</th><th>Market</th><th>Side</th><th>Type</th><th class="rt">Qty</th><th class="rt">Price</th><th class="rt">Value</th><th class="rt">Fee</th><th class="rt">Result</th></tr></thead><tbody>${fills.map(x=>`<tr><td class="mut">${x.id}</td><td class="mut">${INTRA?x.t:when(x.d)+' '+x.t}</td><td><b>${x.k}</b></td><td>${x.sd>0?'Buy':'Sell'}</td><td>${x.tag}</td><td class="rt">${fmt(x.q)}</td><td class="rt">${F(x.k,x.price)}</td><td class="rt">${usd(x.q*x.price,0)}</td><td class="rt">${usd(x.fee)}</td><td class="rt">${x.res==null?'—':mvU(x.res)}</td></tr>`).join('')}</tbody></table>`:'<p class="empty">No fills yet.</p>';
     $('nTrd').textContent=trades.length||'';TP('trd').innerHTML=trades.length?`<table class="tgr"><thead><tr><th>Market</th><th>Side</th><th class="rt">Qty</th><th class="rt">Entry</th><th class="rt">Exit</th><th>Opened</th><th class="rt">${INTRA?'Bars':'Days'}</th><th>Exit by</th><th class="rt">Result</th><th>Journal</th></tr></thead><tbody>${trades.map((t,i)=>`<tr><td><b>${t.k}</b></td><td><span class="${t.sd>0?'tagL':'tagS'}">${t.sd>0?'LONG':'SHORT'}</span></td><td class="rt">${fmt(t.q)}</td><td class="rt">${F(t.k,t.entry)}</td><td class="rt">${F(t.k,t.exit)}</td><td class="mut">${when(t.d0)}</td><td class="rt">${t.d1-t.d0}</td><td>${t.how}</td><td class="rt">${mvU(t.res)}</td><td><input data-note="${i}" value="${esc(t.note)}" placeholder="Why did you take it? What did you learn?" maxlength="120"></td></tr>`).join('')}</tbody></table>`:'<p class="empty">Closed trades land here with their result and your note. Write why you took each one: the review reads them back to you.</p>'}
 }
+// the day's calendar (invented sessions): a word before the news that matters, the figure when it comes out
+const CSH={'Factory activity (PMI)':'PMI','Consumer confidence':'Confidence','Jobless claims':'Claims','Retail sales, month':'Retail','Consumer prices, year':'CPI','Housing starts':'Housing','Treasury auction, 10 years':'Auction','Services activity (PMI)':'Services','Factory orders, month':'Orders','Central bank minutes':'Minutes'};
+const calClock=m=>{const t=570+m;return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
+function calTick(){if(!ready)return;const cur=Math.floor(LAST());let ch=false;
+  CAL.forEach(e=>{if(!LIVE&&e.act==null&&cur>=e.m){e.act=e.real==null?'':e.real}
+    if(!e.warned&&e.w>=2&&cur>=e.m-5&&cur<e.m&&playing&&!over){e.warned=true;toast('In five minutes',`${e.n} at ${calClock(e.m)}`)}
+    if(e.act!=null&&!e.told){e.told=true;ch=true;if(cur-e.m<3&&!over)toast(e.n,e.act?`${e.act}, expected ${e.exp}`:'Out now');beep(880,.06)}});
+  if(curTab==='cal'&&(ch||TP('cal').dataset.m!==String(cur))){TP('cal').dataset.m=cur;
+    TP('cal').innerHTML=`<table class="tgr"><thead><tr><th>Time</th><th>Release</th><th>Weight</th><th class="rt">Expected</th><th class="rt">Previous</th><th class="rt">Actual</th><th></th></tr></thead><tbody>${CAL.map(e=>{const left=e.m-cur;
+      return `<tr${left>0&&left<=10?' class="calnext"':''}><td>${calClock(e.m)}</td><td>${e.n}</td><td class="calw">${'●'.repeat(e.w)}<i>${'●'.repeat(3-e.w)}</i></td><td class="rt">${e.exp??'—'}</td><td class="rt">${e.prev??'—'}</td><td class="rt"><b>${e.act==null?'—':e.act||'—'}</b></td><td class="mut">${e.act!=null?'out':left<=60?'in '+left+' min':'later'}</td></tr>`}).join('')}</tbody></table><p class="calsrc">Invented, like the day's prices: when each release comes is known, not what it says or which of them the market will care about.</p>`}}
 function drawAcct(){const c=$('cvA'),g=c.getContext('2d'),W=c.clientWidth,H=c.clientHeight;if(!W||!H)return;fit(c,g,W,H);
   const e=[CAP,...eqHist,equity()],b=[CAP];for(let i=0;i<eqHist.length;i++)b.push(bmAt(i));b.push(bmNow());
   const lo=Math.min(...e,...b),hi=Math.max(...e,...b),pad=(hi-lo)*.1||100,pw=W-70,X=i=>e.length<2?0:i/(e.length-1)*pw,Y=v=>8+(1-(v-(lo-pad))/((hi+pad)-(lo-pad)))*(H-16);
@@ -558,7 +573,7 @@ function exportCsv(){const q=s=>`"${String(s).replace(/"/g,'""')}"`,rows=[['kind
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([rows.map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv'}));a.download='andra-terminal-session.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('Exported',`${trades.length} trades and ${fills.length} fills.`)}
 
 // ---------- wiring ----------
-let lastLuck=null;const tab=t=>{curTab=t;root.classList.toggle('rev-open',t==='rev');if(t==='rev'&&lastLuck)setTimeout(()=>{const hc=$('luckCv');if(hc)drawLuck(hc,lastLuck)},0);root.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.tab===t));['pos','ord','fil','trd','acc','rev'].forEach(z=>TP(z).hidden=z!==t)};
+let lastLuck=null;const tab=t=>{curTab=t;if(t==='cal'){TP('cal').dataset.m='';setTimeout(calTick,0)}root.classList.toggle('rev-open',t==='rev');if(t==='rev'&&lastLuck)setTimeout(()=>{const hc=$('luckCv');if(hc)drawLuck(hc,lastLuck)},0);root.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.tab===t));['pos','ord','fil','trd','acc','cal','rev'].forEach(z=>TP(z).hidden=z!==t)};
 const setMax=v=>{root.classList.toggle('max',v);$('max').setAttribute('aria-pressed',v);frame0()};
 root.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>{if(root.classList.contains('max'))setMax(false);tab(b.dataset.tab);frame0()});
 root.addEventListener('click',e=>{const cp=e.target.closest('[data-copy]');if(cp){const done=m=>{const c=$('copied');if(c)c.textContent=m};try{navigator.clipboard.writeText(cp.dataset.copy).then(()=>done('Link copied'),()=>done('Copy the address from the browser bar'))}catch(err){done('Copy the address from the browser bar')}return}
@@ -672,6 +687,7 @@ const LG_WHY={signin:'Sign in on the Account page to play the league session.',n
 // come from the server, so the day starts flat at each instrument's base price and is written in as they arrive.
 function invSetup(lg){INV=true;root.querySelectorAll('[data-inv]').forEach(b=>b.hidden=false);LIVE=!!lg;BMIN=1;SPM=5;STEPS=390;DAYS=GEN.N;MONTHS=0;W0=200;TOT=W0+DAYS;root.classList.toggle('live',LIVE);root.classList.add('inv');
   const g=params.get('g')||'';invSeed=LIVE?hash('andra-league-'+lg.day):/^inv-\d+$/.test(g)?+g.slice(4)>>>0:Math.floor(Math.random()*4294967296);
+  if(!lg)CAL=GEN.calendar(GEN.regime(GEN.mulberry(invSeed))).map(e=>({...e,real:e.act,act:null}));else if(lg.cal)CAL=lg.cal.map(e=>({...e,act:null}));$('calTab').hidden=!CAL.length;
   const warm=GEN.warm(GEN.mulberry(hash('w'+invSeed))),S=LIVE?null:GEN.session(GEN.mulberry(invSeed),GEN.mulberry(hash('p'+invSeed)));
   const t0=Date.parse('2026-01-05T14:30:00Z');DATES=[];for(let i=0;i<DAYS;i++)DATES.push(new Date(t0+i*6e4));
   SY=[];GEN.UNI.forEach(u=>{const w=warm[u.k],s=S?S[u.k]:null,mk=x=>{const a=x==='v'?w.v.map(v=>v*500):w[x].slice();for(let i=0;i<DAYS;i++)a.push(x==='v'?(s?s.v[i]*500:0):s?s[x][i]:u.base);return a};
@@ -686,7 +702,7 @@ function setBar(i,row){if(i<0||i>=DAYS)return;GEN.UNI.forEach((u,j)=>{const b=ro
 // runs through what has already happened, with the fills the server holds.
 async function lgRun(lg){let first=true;
   while(LIVE&&!over&&have<DAYS){const a=await LG.play({action:'bars',from:have});
-    if(a&&a.bars){a.bars.forEach((row,j)=>setBar(a.from+j,row));have=a.from+a.bars.length;dirty=true;
+    if(a&&a.bars){(a.news||[]).forEach(x=>{const e=CAL.find(c=>c.m===x.m);if(e&&e.act==null)e.act=x.act==null?'':x.act});a.bars.forEach((row,j)=>setBar(a.from+j,row));have=a.from+a.bars.length;dirty=true;
       if(first){first=false;if(lg.fills&&lg.fills.length||have>3){lgLocal=true;(lg.fills||[]).forEach(f=>{const to=Math.min(f.bar,have-1)-(day+frac);if(to>0)advance(to);fill(f.k,f.sd,+f.q,+f.price,'MKT',{srv:true})});lgLocal=false;const to=have-1-(day+frac);if(to>0)advance(to)}}}
     else if(a&&a.error&&a.error!=='offline'&&a.error!=='server'){toast('League',LG_WHY[a.error]||'The session stopped.',true);return}
     await new Promise(r=>setTimeout(r,Math.max(120,a&&a.wait!=null?a.wait:lgDT)))}}

@@ -365,3 +365,7 @@
 .term .kcols kbd,.term .kq kbd{font:inherit;font-size:11px;border:1px solid var(--line-2);padding:1px 6px;color:var(--ink-2);border-radius:2px}
 .term .kq{color:var(--ink-2)}.term .kq:hover{color:var(--ink)}
 @media (max-width:760px){.term .kcols{grid-template-columns:1fr}}
+/* the invented calendar */
+.term .calw{letter-spacing:2px;color:var(--ink)}.term .calw i{font-style:normal;color:var(--line-2)}
+.term tr.calnext td{background:var(--panel-2)}
+.term .calsrc{color:var(--ink-3);padding:8px 10px;margin:0}
