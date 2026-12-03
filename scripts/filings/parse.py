@@ -175,13 +175,36 @@ class Walker:
                     self.emit(joined, tr, row=not heading_row, cells=len(cells))
         elif tag in BLOCK and not has_block_child(el):
             self.emit(el.text_content(), el)
+        elif tag in BLOCK:
+            # A block that mixes block children (a heading set as a table, say) with loose
+            # inline text: each run of inline text between the blocks is a paragraph of its own.
+            run, run_el = [], [None]
+
+            def flush():
+                if run:
+                    self.emit(" ".join(run), run_el[0] if run_el[0] is not None else el)
+                run.clear(); run_el[0] = None
+
+            if el.text and el.text.strip():
+                run.append(el.text)
+            for c in el:
+                if not isinstance(c.tag, str) or is_hidden(c):
+                    pass
+                elif c.tag.lower() in BLOCK or c.tag.lower() in ("table", "hr") or has_block_child(c):
+                    flush()
+                    self.walk(c)
+                else:
+                    t = c.text_content()
+                    if t.strip():
+                        run.append(t)
+                        if run_el[0] is None:
+                            run_el[0] = c
+                if c.tail and c.tail.strip():
+                    run.append(c.tail)
+            flush()
         else:
-            if el.text and el.text.strip() and tag in BLOCK:
-                self.emit(el.text, el)
             for c in el:
                 self.walk(c)
-                if c.tail and c.tail.strip() and tag in BLOCK:
-                    self.emit(c.tail, el)
         if page_box or "page-break-after:always" in st or "break-after:page" in st:
             self.brk()
 
