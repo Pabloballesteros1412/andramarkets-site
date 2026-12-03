@@ -6113,6 +6113,11 @@ def company_page(t, data, cal):
                   f' data-exchange="{esc(rec.get("exchange") or "")}"') if live else ""
     ids = (lambda k: f' id="pf-{k}"') if live else (lambda k: "")
     s_live = pf_news_analysts(esc(name)) if live else ""
+    tab_list = [("overview", "Overview"), ("valuation", "Valuation"), ("income", "Income"), ("balance", "Balance and cash"),
+                ("price", "Price and risk")] + ([("news", "News and analysts")] if live else []) + [("ahead", "Ahead"), ("memo", "Memo")]
+    tabs_html = "".join(f'<button type="button" role="tab" id="co-tab-{k}" aria-controls="co-pane-{k}" aria-selected="{"true" if k == "overview" else "false"}" data-tab="{k}">{lab}</button>'
+                        for k, lab in tab_list)
+    news_pane = (f'<div class="co-pane" id="co-pane-news" role="tabpanel" data-tab="news" hidden><div class="co-split">{s_live}</div></div>' if live else "")
     body = f"""<main id="main" class="page dd co" data-co{live_attrs}>
   <div class="wrap dd__grid">
     <header class="page__head dd__head{" co-head--logo" if logo_html else ""}">
@@ -6127,60 +6132,85 @@ def company_page(t, data, cal):
         <p class="co-acts__status" role="status" aria-live="polite"></p>
       </div>
     </header>
-    <aside class="report__side dd__side" aria-labelledby="side-title">
-      <h2 class="report__side-title" id="side-title">Key figures</h2>
-      <ul class="kpi">{"".join(kp)}</ul>
-      <p class="report__src">Yahoo Finance: annual report for the year to {fy}, balance sheet at {fy_label(rec["bs_date"]) if rec.get("bs_date") else fy}, close of {day_med(d)}.</p>
-    </aside>
-    <div class="page__body co__body dd__main">
-      <section aria-labelledby="co-peers-t">
-        <h2 id="co-peers-t">Against its peers</h2>
-        <p>{peers_lede}</p>
-        <div class="co-chart" id="co-peers"></div>
-        <p class="co-read" id="co-peers-read" aria-live="polite"></p>
-        <p class="co-src">Yahoo Finance, {day_med(d)}. P/E on the last four quarters' diluted EPS; revenue growth and operating margin for each company's last fiscal year; debt to equity at the last balance sheet; dividend yield on the last 12 months' dividends.</p>
-      </section>
-      <section aria-labelledby="co-val-t">
-        <h2 id="co-val-t">Valuation</h2>
-        {val}
-      </section>
-      {s_pe}
-      <section aria-labelledby="co-flow-t">
-        <h2 id="co-flow-t">Where revenue goes</h2>
-        {flow_sec}
-      </section>
-      {s_years}
-      {s_q}
-      {s_cash}
-      {s_bs}
-      {s_sh}
-      {s_ret}
-      <section aria-labelledby="co-ctx-t">
-        <h2 id="co-ctx-t">Against the market</h2>
-        <p>{esc(name)} and the {bench_name} over the past year, both rebased to 100, each in its own currency.{spx_note}</p>
-        <div class="co-chart" id="co-ctx"></div>
-        <p class="key"><span><i class="k-solid"></i>{esc(name)}</span><span><i class="k-dash"></i>{bench_name}</span></p>
-        <p class="co-read" id="co-ctx-read" aria-live="polite"></p>
-        <p class="co-src">Yahoo Finance, daily closes to {day_med(d)}.</p>
-      </section>
-      {s_risk}
-      {s_live}
-      <section aria-labelledby="co-memo-t">
-        <h2 id="co-memo-t">Investment memo</h2>
-        <div class="co-gate">
-          <p>Coming with the Andra Markets subscription: a full memo on {esc(name)}, written for professionals.</p>
-          <ul>
-            <li>The thesis and what would change it</li>
-            <li>Segment by segment, with the model's full workings</li>
-            <li>Three scenarios with their assumptions</li>
-            <li>What to watch at the next results</li>
-          </ul>
+    <nav class="co-tabs" role="tablist" aria-label="Sections of this company's page">{tabs_html}</nav>
+    <div class="page__body co__body co-panes">
+      <div class="co-pane" id="co-pane-overview" role="tabpanel" data-tab="overview">
+        <div class="co-split">
+          <section aria-labelledby="co-peers-t">
+            <h2 id="co-peers-t">Against its peers</h2>
+            <p>{peers_lede}</p>
+            <div class="co-chart" id="co-peers"></div>
+            <p class="co-read" id="co-peers-read" aria-live="polite"></p>
+            <p class="co-src">Yahoo Finance, {day_med(d)}. P/E on the last four quarters' diluted EPS; revenue growth and operating margin for each company's last fiscal year; debt to equity at the last balance sheet; dividend yield on the last 12 months' dividends.</p>
+          </section>
+          <aside class="report__side" aria-labelledby="side-title">
+            <h2 class="report__side-title" id="side-title">Key figures</h2>
+            <ul class="kpi">{"".join(kp)}</ul>
+            <p class="report__src">Yahoo Finance: annual report for the year to {fy}, balance sheet at {fy_label(rec["bs_date"]) if rec.get("bs_date") else fy}, close of {day_med(d)}.</p>
+          </aside>
         </div>
-      </section>
-      <section aria-labelledby="co-ahead-t">
-        <h2 id="co-ahead-t">Ahead</h2>
-        {co_ahead(cal, t, base)}
-      </section>
+      </div>
+      <div class="co-pane" id="co-pane-valuation" role="tabpanel" data-tab="valuation" hidden>
+        <div class="co-split">
+          {s_pe}
+          <section aria-labelledby="co-val-t">
+            <h2 id="co-val-t">Valuation</h2>
+            {val}
+          </section>
+        </div>
+      </div>
+      <div class="co-pane" id="co-pane-income" role="tabpanel" data-tab="income" hidden>
+        <div class="co-two">
+          {s_years}
+          {s_q}
+          <section class="co-wide" aria-labelledby="co-flow-t">
+            <h2 id="co-flow-t">Where revenue goes</h2>
+            {flow_sec}
+          </section>
+        </div>
+      </div>
+      <div class="co-pane" id="co-pane-balance" role="tabpanel" data-tab="balance" hidden>
+        <div class="co-two">
+          {s_cash}
+          {s_bs}
+          {s_sh}
+        </div>
+      </div>
+      <div class="co-pane" id="co-pane-price" role="tabpanel" data-tab="price" hidden>
+        <div class="co-two">
+          <section aria-labelledby="co-ctx-t">
+            <h2 id="co-ctx-t">Against the market</h2>
+            <p>{esc(name)} and the {bench_name} over the past year, both rebased to 100, each in its own currency.{spx_note}</p>
+            <div class="co-chart" id="co-ctx"></div>
+            <p class="key"><span><i class="k-solid"></i>{esc(name)}</span><span><i class="k-dash"></i>{bench_name}</span></p>
+            <p class="co-read" id="co-ctx-read" aria-live="polite"></p>
+            <p class="co-src">Yahoo Finance, daily closes to {day_med(d)}.</p>
+          </section>
+          {s_ret}
+          {s_risk}
+        </div>
+      </div>
+      {news_pane}
+      <div class="co-pane" id="co-pane-ahead" role="tabpanel" data-tab="ahead" hidden>
+        <section aria-labelledby="co-ahead-t">
+          <h2 id="co-ahead-t">Ahead</h2>
+          {co_ahead(cal, t, base)}
+        </section>
+      </div>
+      <div class="co-pane" id="co-pane-memo" role="tabpanel" data-tab="memo" hidden>
+        <section aria-labelledby="co-memo-t">
+          <h2 id="co-memo-t">Investment memo</h2>
+          <div class="co-gate">
+            <p>Coming with the Andra Markets subscription: a full memo on {esc(name)}, written for professionals.</p>
+            <ul>
+              <li>The thesis and what would change it</li>
+              <li>Segment by segment, with the model's full workings</li>
+              <li>Three scenarios with their assumptions</li>
+              <li>What to watch at the next results</li>
+            </ul>
+          </div>
+        </section>
+      </div>
       <p class="co-legal">For information only. Not investment advice.</p>
     </div>
   </div>
