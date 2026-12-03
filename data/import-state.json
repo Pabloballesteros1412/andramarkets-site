@@ -670,6 +670,34 @@
       "status": "held",
       "v": 2
     },
+    "15658352752": {
+      "created_at": "2026-12-02T22:05:01Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 46980950457,
+      "status": "rejected",
+      "v": 2
+    },
+    "15661584087": {
+      "created_at": "2026-12-02T22:32:56Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 46985729050,
+      "status": "rejected",
+      "v": 2
+    },
+    "15662463306": {
+      "created_at": "2026-12-02T22:47:55Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 46986702021,
+      "status": "rejected",
+      "v": 2
+    },
+    "15667987893": {
+      "created_at": "2026-12-02T23:55:50Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 46998287903,
+      "status": "rejected",
+      "v": 2
+    },
     "9427841672": {
       "created_at": "2026-08-20T23:06:56Z",
       "date": "2026-08-20",
