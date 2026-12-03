@@ -533,6 +533,26 @@ function reveal(R,right){revealed=true;R.right=right;
 // the session in its real figures, once it is named
 function sessLine(){const g=D[BM],f=g.f,o=g.o[0]/f,c=g.c[DAYS-1]/f;let h=-Infinity,l=Infinity;for(let i=0;i<DAYS;i++){h=Math.max(h,g.h[i]);l=Math.min(l,g.l[i])}
   return `<p>The S&amp;P 500 opened at ${fmt(o)} and closed at ${fmt(c)}, ${mv((c/o-1)*100)} on the session and ${mv((g.c[DAYS-1]/g.pc0-1)*100)} on the close before, between ${fmt(l/f)} and ${fmt(h/f)}.</p>`}
+// How you traded (owner-approved mock, 3 Dec 2026): the session's numbers when the bell rings
+function statsBlock(){if(!trades.length)return '';
+  const T=trades.slice().sort((a,b)=>a.d1-b.d1),w=T.filter(t=>t.res>0),l=T.filter(t=>t.res<=0),sum=a=>a.reduce((x,t)=>x+t.res,0),
+    gw=sum(w),gl=-sum(l),pf=gl>0?gw/gl:null,net=sum(T);let run=0,worst=0;T.forEach(t=>{run=t.res<=0?run+1:0;worst=Math.max(worst,run)});
+  let pk=-Infinity,dd=0;[CAP,...eqHist].forEach(v=>{pk=Math.max(pk,v);dd=Math.min(dd,v-pk)});
+  const hold=T.reduce((x,t)=>x+(t.d1-t.d0),0)/T.length,holdS=INTRA?(()=>{const m=Math.round(hold*BMIN);return m>=60?Math.floor(m/60)+' h '+(m%60)+' min':m+' min'})():fmt(hold,0)+' sessions';
+  const tile=(a,v)=>`<div><small>${a}</small><b>${v}</b></div>`;
+  let html=`<h3>How you traded</h3><div class="rstats">${[tile('Result of the trades',mvU(net)),tile('Trades',T.length),tile('Won',fmt(w.length/T.length*100,0)+'% <span class="mut">'+w.length+' of '+T.length+'</span>'),
+    tile('Average win',w.length?mvU(gw/w.length):'—'),tile('Average loss',l.length?mvU(-gl/l.length):'—'),tile('Profit factor',pf==null?'—':fmt(pf)),
+    tile('Deepest drawdown',mvU(dd)),tile('Longest losing run',worst),tile('Average hold',holdS),tile('Paid in commissions',mvU(-fees))].join('')}</div>`;
+  if(INTRA){const H=[['9:30',0,30],['10:00',30,90],['11:00',90,150],['12:00',150,210],['13:00',210,270],['14:00',270,330],['15:00',330,390]],v=H.map(h=>sum(T.filter(t=>{const m=t.d1*BMIN;return m>=h[1]&&m<h[2]})));
+    const mx=Math.max(1,...v.map(Math.abs)),bw=26,gap=16,W=H.length*(bw+gap)+20,z=78;
+    html+=`<div class="rstats2"><div><h4>By the hour the trade was closed</h4><svg viewBox="0 0 ${W} 170" style="max-width:${W}px" role="img" aria-label="Result by hour">${v.map((x,i)=>{const h=Math.abs(x)/mx*58,X0=14+i*(bw+gap),y=x>=0?z-h:z,c=x>=0?KU:KD;
+      return (x?`<rect x="${X0}" y="${y}" width="${bw}" height="${Math.max(1,h)}" fill="${c}"/><text x="${X0+bw/2}" y="${x>=0?y-6:y+h+14}" text-anchor="middle" class="${x>=0?'tup':'tdn'}">${usdS(x)}</text>`:'')+`<text x="${X0+bw/2}" y="164" text-anchor="middle" class="mut">${H[i][0]}</text>`}).join('')}<line x1="4" x2="${W-4}" y1="${z}" y2="${z}" stroke="currentColor" opacity=".2"/></svg></div>`}
+  else html+='<div class="rstats2"><div></div>';
+  const ks=[...new Set(T.map(t=>t.k))].map(k=>{const a=T.filter(t=>t.k===k);return [k,a.length,a.filter(t=>t.res>0).length/a.length*100,sum(a)]}).sort((a,b)=>b[3]-a[3]);
+  const top=ks.slice().sort((a,b)=>b[1]-a[1])[0][0];
+  html+=`<div><h4>By market</h4><table><thead><tr><th>Market</th><th class="rt">Trades</th><th class="rt">Won</th><th class="rt">Result</th></tr></thead><tbody>${ks.map(x=>`<tr><td>${x[0]}</td><td class="rt">${x[1]}</td><td class="rt">${fmt(x[2],0)}%</td><td class="rt">${mvU(x[3])}</td></tr>`).join('')}</tbody></table>
+    <p><button type="button" class="kbtn" data-revchart="${top}">Review ${top} on the chart</button> <span class="mut">every buy and sell marked where it happened</span></p></div></div>`;
+  return html}
 function review(eq,bm,R){
   const LK=R.G.luck;
   const w=trades.filter(t=>t.res>0),l=trades.filter(t=>t.res<=0),av=a=>a.length?a.reduce((t,x)=>t+x.res,0)/a.length:0;
@@ -563,6 +583,7 @@ function review(eq,bm,R){
   TP('rev').innerHTML=`<div class="rev"><div class="rev__top"><h3>${PANIC?'The crash':INTRA?'The hidden session':'The hidden period'}</h3><p class="rev__per">${PANIC?'This was ':'You traded '}${R.period}${ep?': '+esc(ep.title):''}.</p>${fall}${ep?`<p>${esc(ep.text)}</p>`:''}${INV?'<p>Every price of this session was made up: a day that never happened, drawn minute by minute.</p>':INTRA?sessLine():''}${links?`<p class="rev__links">${links}</p>`:''}</div>
   <div>${LK?`<h3>Skill or luck</h3><p class="rev__word">${LK.word}</p><p class="rev__luck">Your trades made ${mv(LK.you,1)} of the account after costs. 1,000 random traders took the same trades again, with your sizes, your holding times and your sides, on random days and markets: they made between ${mv(LK.vals[0],1)} and ${mv(LK.vals[999],1)}, and you beat ${LK.below.toLocaleString('en-US')} of them. ${LK.word==='Skill'?'Beating nine in ten is more than chance usually gives.':'Chance alone does this well or better more than one time in ten.'}</p><canvas class="rev__hist" data-t="luckCv" role="img" aria-label="What 1,000 random traders made, and where you stand"></canvas>`:''}<h3>Your session against ${PANIC?'holding on':'holding the S&amp;P 500'}</h3><table><tbody>${rows.map(([a,v])=>`<tr><td class="mut">${a}</td><td class="rt">${v}</td></tr>`).join('')}</tbody></table></div>
   <div><h3>Rivals on the same ${INTRA?'session':'days'}</h3><table class="rev__riv"><thead><tr><th>Who</th><th class="rt">Return</th><th class="rt">Deepest fall</th></tr></thead><tbody>${R.G.list.map(x=>`<tr${x.you?' class="you"':''}><td${x.h?` title="${esc(x.h)}"`:''}>${esc(x.n)}</td><td class="rt">${mv(x.ret,1)}</td><td class="rt">${x.dd==null?'—':mv(x.dd,1)}</td></tr>`).join('')}</tbody></table>${R.right==null?'':`<p class="mut">${R.right?'You named the period before it was shown.':'You did not name the period.'} ${R.games.filter(x=>x.g).length} of ${R.games.filter(x=>x.g!=null).length} named so far.</p>`}
+${statsBlock()}
   <h3>What to take from it</h3><ol>${out.slice(0,5).map(([a,t])=>`<li><span>${a}<small>${t}</small></span></li>`).join('')}</ol>
   <h3>Share</h3><p class="rev__share">${esc(text)}</p><p class="rev__btns"><a target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(link)}">LinkedIn</a><a target="_blank" rel="noopener" href="https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(link)}">X</a><a target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(text+' '+link)}">WhatsApp</a><button type="button" data-copy="${esc(link)}">Copy link</button><span class="mut" data-t="copied" role="status"></span></p>
   <h3>Your sessions</h3><table><thead><tr><th>Date</th><th>Market</th><th>${PANIC?'Crash':'Period'}</th><th class="rt">${PANIC?'Result':'Return'}</th><th class="rt">Against ${PANIC?'holding on':'the S&amp;P 500'}</th></tr></thead><tbody>${hist}</tbody></table>
@@ -574,6 +595,7 @@ function exportCsv(){const q=s=>`"${String(s).replace(/"/g,'""')}"`,rows=[['kind
 
 // ---------- wiring ----------
 let lastLuck=null;const tab=t=>{curTab=t;if(t==='cal'){TP('cal').dataset.m='';setTimeout(calTick,0)}root.classList.toggle('rev-open',t==='rev');if(t==='rev'&&lastLuck)setTimeout(()=>{const hc=$('luckCv');if(hc)drawLuck(hc,lastLuck)},0);root.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.tab===t));['pos','ord','fil','trd','acc','cal','rev'].forEach(z=>TP(z).hidden=z!==t)};
+TP('rev').addEventListener('click',e=>{const b=e.target.closest('[data-revchart]');if(!b)return;tab('pos');pick(b.dataset.revchart);const d=root.querySelector('[data-range="0"]');if(d)d.click();frame0()});
 const setMax=v=>{root.classList.toggle('max',v);$('max').setAttribute('aria-pressed',v);frame0()};
 root.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>{if(root.classList.contains('max'))setMax(false);tab(b.dataset.tab);frame0()});
 root.addEventListener('click',e=>{const cp=e.target.closest('[data-copy]');if(cp){const done=m=>{const c=$('copied');if(c)c.textContent=m};try{navigator.clipboard.writeText(cp.dataset.copy).then(()=>done('Link copied'),()=>done('Copy the address from the browser bar'))}catch(err){done('Copy the address from the browser bar')}return}
