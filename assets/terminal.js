@@ -616,7 +616,7 @@ const LG_WHY={signin:'Sign in on the Account page to play the league session.',n
 // An invented session: the eight markets and fifty companies of assets/session-gen.js, 200 minutes of the afternoon before
 // (for the averages) and 390 one-minute bars. Played alone, the whole day is drawn here from a number; in the league the bars
 // come from the server, so the day starts flat at each instrument's base price and is written in as they arrive.
-function invSetup(lg){INV=true;LIVE=!!lg;BMIN=1;SPM=5;STEPS=390;DAYS=GEN.N;MONTHS=0;W0=200;TOT=W0+DAYS;root.classList.toggle('live',LIVE);root.classList.add('inv');
+function invSetup(lg){INV=true;root.querySelectorAll('[data-inv]').forEach(b=>b.hidden=false);LIVE=!!lg;BMIN=1;SPM=5;STEPS=390;DAYS=GEN.N;MONTHS=0;W0=200;TOT=W0+DAYS;root.classList.toggle('live',LIVE);root.classList.add('inv');
   const g=params.get('g')||'';invSeed=LIVE?hash('andra-league-'+lg.day):/^inv-\d+$/.test(g)?+g.slice(4)>>>0:Math.floor(Math.random()*4294967296);
   const warm=GEN.warm(GEN.mulberry(hash('w'+invSeed))),S=LIVE?null:GEN.session(GEN.mulberry(invSeed),GEN.mulberry(hash('p'+invSeed)));
   const t0=Date.parse('2026-01-05T14:30:00Z');DATES=[];for(let i=0;i<DAYS;i++)DATES.push(new Date(t0+i*6e4));

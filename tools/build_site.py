@@ -3141,6 +3141,9 @@ def terminal_page(kind, sim):
                "Keys: space pauses, the right arrow steps one session, F sells everything, 1 to 6 set the speed. Auto-pause stops the clock when an order fills. For information and education only. Not investment advice."]
     tf_btns = "".join(f'<button type="button" data-tf="{n}" aria-pressed="false">{t}</button>'
                       for n, t in (((1, "5m"), (3, "15m"), (12, "1h")) if intra else ((1, "D"), (5, "W"), (21, "M"))))
+    if intra:  # one-minute candles: only an invented session has one-minute bars (owner, 3 Dec 2026)
+        tf_btns = '<button type="button" data-tf="0.2" data-inv hidden aria-pressed="false">1m</button>' + tf_btns
+    rt_btn = ('<button type="button" data-sp="0.0033333" aria-pressed="false" title="A five-minute candle every five minutes, as in the market: the session lasts six and a half hours">Real time</button>' if intra else "")
     range_btns = "".join(f'<button type="button" data-range="{n}"{" aria-pressed=" + chr(34) + "true" + chr(34) if on else ""}>{t}</button>'
                          for n, t, on in (((12, "1H", False), (24, "2H", False), (39, "Half", False), (0, "Day", True)) if intra
                                           else ((42, "2M", False), (126, "6M", True), (252, "1Y", False), (0, "All", False))))
@@ -3150,7 +3153,7 @@ def terminal_page(kind, sim):
     <div class="ttape"><div class="ttape__in" data-t="tape"></div></div>
     <div class="clock" data-t="clock"><i class="tdot"></i><span data-t="clk">Pre-market</span></div>
     <div class="ctl">
-      <div class="seg" role="group" aria-label="Speed"><button type="button" data-sp="0.05" aria-pressed="false" title="A {unit} every 20 seconds">20s</button><button type="button" data-sp="0.2" aria-pressed="false" title="A {unit} every 5 seconds">5s</button><button type="button" data-sp="0.3333" aria-pressed="false" title="A {unit} every 3 seconds">3s</button><button type="button" data-sp="0.5" aria-pressed="false" title="A {unit} every 2 seconds">2s</button><button type="button" data-sp="2" aria-pressed="true" title="2 {unit}s a second">2/s</button><button type="button" data-sp="6" aria-pressed="false" title="6 {unit}s a second">6/s</button><button type="button" data-sp="25" aria-pressed="false" title="25 {unit}s a second">25/s</button></div>
+      <div class="seg" role="group" aria-label="Speed">{rt_btn}<button type="button" data-sp="0.05" aria-pressed="false" title="A {unit} every 20 seconds">20s</button><button type="button" data-sp="0.2" aria-pressed="false" title="A {unit} every 5 seconds">5s</button><button type="button" data-sp="0.3333" aria-pressed="false" title="A {unit} every 3 seconds">3s</button><button type="button" data-sp="0.5" aria-pressed="false" title="A {unit} every 2 seconds">2s</button><button type="button" data-sp="2" aria-pressed="true" title="2 {unit}s a second">2/s</button><button type="button" data-sp="6" aria-pressed="false" title="6 {unit}s a second">6/s</button><button type="button" data-sp="25" aria-pressed="false" title="25 {unit}s a second">25/s</button></div>
       <button type="button" class="kbtn" data-t="step" title="Advance one {unit} (right arrow)">Step</button>
       <button type="button" class="kbtn" data-t="pause" title="Pause or resume (Space)">Pause</button>
       <button type="button" class="kbtn" data-t="ap" aria-pressed="false" title="Pause when a working order, a stop or a target fills, or an alert goes off">Auto-pause</button>
