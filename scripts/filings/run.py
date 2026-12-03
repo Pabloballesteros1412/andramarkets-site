@@ -14,6 +14,7 @@ findings are computed without it).
 import argparse
 import datetime as dt
 import json
+import os
 import sys
 import threading
 import traceback
@@ -220,6 +221,10 @@ def main():
                     jobs.append((ent, f, None))
     if args.limit:
         jobs = jobs[:args.limit]
+    if not args.dry_run and not os.environ.get("ANTHROPIC_API_KEY") and any(e["kind"] == "company" for e, _, _ in jobs):
+        log("ANTHROPIC_API_KEY is not set: company filings are skipped (13F reports need no key). "
+            "Add it as a repository secret to read them.")
+        jobs = [j for j in jobs if j[0]["kind"] == "fund"]
     log(f"{len(jobs)} new filings to read")
 
     def one(job):
