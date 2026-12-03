@@ -3179,6 +3179,7 @@ def terminal_page(kind, sim):
       <select data-t="cmpSel" aria-label="Compare with another market"></select>
       <span class="grow"></span>
       <div class="tb lay" role="group" aria-label="Charts on screen"><button type="button" data-lay="1" aria-pressed="true" title="One chart">1</button><button type="button" data-lay="2" aria-pressed="false" title="Two charts">2</button><button type="button" data-lay="4" aria-pressed="false" title="Four charts">4</button></div>
+      <div class="tb"><button type="button" data-t="lightBtn" aria-pressed="true" title="A light chart or a dark one">Light</button></div>
       <div class="tb"><button type="button" data-t="max" aria-pressed="false" title="Give the chart the whole terminal (X)">Big</button></div>
     </div>
     <div class="chartrow">
