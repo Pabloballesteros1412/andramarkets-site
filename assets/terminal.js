@@ -311,7 +311,8 @@ $('plot').addEventListener('pointerdown',e=>{if(e.target!==cv||!view||!ready||e.
   if(tool==='text'){const t=$('txtIn');t.hidden=false;t.style.left=Math.min(x,view.pw-170)+'px';t.style.top=(y-12)+'px';t.value='';t.dataset.i=pt.i;t.dataset.v=pt.v;setTimeout(()=>t.focus(),0);return}
   if(tool!=='cursor'){draft=draft||{t:tool,pts:[]};draft.pts.push(pt);draft.cur=null;if(draft.pts.length>=NEED[tool]){DRAW[sel].push({t:draft.t,pts:draft.pts});selDraw=DRAW[sel].length-1;setTool('cursor')}redraw();return}
   cv.setPointerCapture(e.pointerId);
-  const ln=lines.find(l=>Math.abs(l.y-y)<6);if(ln){drag={kind:'line',ln};return}
+  // a finger needs more room than a mouse to take hold of a line: the nearest one within reach
+  const reach=e.pointerType==='mouse'?6:20,ln=lines.filter(l=>Math.abs(l.y-y)<reach).sort((p,q)=>Math.abs(p.y-y)-Math.abs(q.y-y))[0];if(ln){drag={kind:'line',ln};return}
   selDraw=hitDraw(x,y);drag={kind:'pan',x0:x,s0:view.startI,moved:false};redraw()});
 $('plot').addEventListener('pointermove',e=>{const {x,y}=where(e);hoverX=x;hoverY=y;
   if(drag&&view){if(drag.kind==='line'){const v=view.vOf(y),l=drag.ln;if(l.kind==='wo'||l.kind==='al')l.ref.price=v;else if(l.kind==='sl'){l.ref.sl=v;l.ref.trail=null}else l.ref.tp=v;drag.moved=true;dirty=true}
