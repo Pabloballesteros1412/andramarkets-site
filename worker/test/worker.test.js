@@ -256,3 +256,15 @@ test("helpers", () => {
   assert.equal(_test.titleCase("NVR INC"), "NVR Inc");
   assert.equal(_test.titleCase("Already Mixed"), "Already Mixed");
 });
+
+test("a shared place in the leagues is a page with the player's card, for anyone", async () => {
+  const res = await worker.fetch(new Request("https://api.test/l/pablo_b"), env(), ctx());
+  assert.equal(res.status, 200);
+  assert.match(res.headers.get("Content-Type"), /text\/html/);
+  const html = await res.text();
+  assert.match(html, /property="og:image" content="https:\/\/[^"]+league-card\?u=pablo_b"/);
+  assert.match(html, /url=https:\/\/andramarkets\.com\/leagues\/\?p=pablo_b/);
+  // a name that could carry markup is not a share page: it falls through to the API's own answer
+  const bad = await worker.fetch(new Request("https://api.test/l/%3Cscript%3E"), env(), ctx());
+  assert.notEqual(bad.status, 200);
+});

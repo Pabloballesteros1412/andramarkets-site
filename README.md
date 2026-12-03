@@ -519,17 +519,37 @@ same Supabase project, both already applied:
   opens itself: the first call of a new week closes the one before
   (`league_ensure_week`: places, promotion, relegation) and seats the bots.
   There is no scheduled job.
-- **The Edge Function `league`** (`supabase/functions/league/index.ts`,
-  deployed with JWT verification off because it checks the token itself):
-  `start` draws the day's session and notes that the reader began it; `submit`
-  replays the reader's fills over the session's bars and writes the score. It
-  reads the bars from the live site (`assets/simdata-intra-<market>.js`; the
-  variable `LEAGUE_SITE` overrides the address) and copies the terminal's
-  arithmetic: a change to how `assets/terminal.js` fills an order, charges a
-  cost or rebases a market must be made in both.
+- **The Edge Function `league`** (`supabase/functions/league/`, deployed with
+  JWT verification off because it checks the token itself). It draws each
+  player's session from the day's secret (`league_days.seed`, which only the
+  function can read) with `session-gen.js`, a copy of the site's
+  `assets/session-gen.js`: **the two files must stay the same**, and both are
+  deployed together. Its actions: `start`, `bars` (the minutes released so
+  far), `order` (a fill at the server's price, kept in `league_fills`),
+  `finish` (the score), `replay` (a finished session to watch) and `peek` (the
+  whole session, for an account listed in `league_admins`). The costs and the
+  interest are the terminal's own: a change to them in `assets/terminal.js`
+  must be made in the function too.
+- **Administrators** are the rows of `league_admins` (a user id each). Add one
+  in the SQL Editor: `insert into public.league_admins select id from
+  auth.users where email = '...'`.
+- **Sharing a place:** the Leagues page shares the week's place through the
+  Worker (`worker/src/index.js`, route `/l/<public name>`): a small page whose
+  preview on a social network is the player's card, and which sends a reader on
+  to their record. The card is drawn by a second Edge Function, `league-card`
+  (`supabase/functions/league-card/`, JWT verification off, open to anyone):
+  `card.js` lays it out, the same card as the page's "Share your place", and
+  it is rendered to a PNG with the site's `assets/league-card.jpg` and
+  `assets/fonts/inter-latin-<weight>.ttf` (fixed-weight copies of the site's
+  Inter, made with fontTools; the OFL is beside them).
 
 To change either, edit the file and apply it again (the SQL in the SQL Editor;
-the function with `supabase functions deploy league --no-verify-jwt`).
+the function with `supabase functions deploy league --no-verify-jwt`, after
+copying `assets/session-gen.js` beside its `index.ts`).
+
+A league session calls the function about 200 times (the bars are asked for as
+they are released). Supabase's free plan allows 500,000 calls a month: about
+2,500 sessions.
 Deleting an account removes its player, scores and leagues (the tables hang
 from `auth.users`).
 

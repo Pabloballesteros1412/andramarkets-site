@@ -36,8 +36,31 @@ const YEARS = 5;
 const CACHE_VERSION = "v2";
 const HEAVY_ROUTES = new Set(["fundamentals", "peers"]);
 
+// The page behind a shared place: its title, its description and its image (drawn by the leagues'
+// Edge Function "league-card" for that player), and a move to the player's record on the site.
+const LEAGUE_SITE = "https://andramarkets.com";
+const LEAGUE_CARD = "https://dykflnzntjqfrkiickfl.supabase.co/functions/v1/league-card";
+function leagueShare(handle, env) {
+  const site = (env.LEAGUE_SITE || LEAGUE_SITE).replace(/\/$/, ""), to = `${site}/leagues/?p=${encodeURIComponent(handle)}`;
+  const img = `${env.LEAGUE_CARD || LEAGUE_CARD}?u=${encodeURIComponent(handle)}`, title = `${handle} in the Andra Markets Leagues`;
+  const desc = "Their place this week in the Andra Markets Leagues: one invented session of the market a day, scored against the market.";
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${title}</title>
+<meta name="description" content="${desc}"><meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Andra Markets"><meta property="og:title" content="${title}">
+<meta property="og:description" content="${desc}"><meta property="og:url" content="${to}">
+<meta property="og:image" content="${img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${desc}"><meta name="twitter:image" content="${img}">
+<meta http-equiv="refresh" content="0;url=${to}"><link rel="canonical" href="${to}"></head>
+<body><p><a href="${to}">${title}</a></p></body></html>`;
+  return new Response(html, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=300", "Content-Security-Policy": "default-src 'none'; img-src https:" } });
+}
+
 export default {
   async fetch(request, env, ctx) {
+    // A shared place in the leagues (README, Leagues): a page for the preview a social network shows
+    // of the link, which then sends the reader on to the Leagues page. Open to anyone.
+    const share = request.method === "GET" && new URL(request.url).pathname.match(/^\/l\/([A-Za-z0-9_.]{3,20})\/?$/);
+    if (share) return leagueShare(share[1], env);
     const origin = request.headers.get("Origin") || "";
     const cors = corsHeaders(origin, env);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });

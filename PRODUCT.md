@@ -302,20 +302,34 @@ built yet. Accounts are kept by Supabase Auth (README, Accounts).
 ### Leagues (owner, 2 Dec 2026)
 
 The first thing an account is for. The Trading Simulator's session of the day
-is played as a league on `leagues/`: one hidden session each weekday, the same
-for everyone, one attempt each, scored in points against the S&P 500 held from
-the open to the close. Five divisions named after a horse's gaits (Walk, Trot,
+is played as a league on `leagues/`: one session each weekday, one attempt
+each, scored in points against the S&P 500 held from the open to the close.
+Since 3 Dec 2026 the session is invented by the server (owner: "que no se
+pueda mirar la sesión antes de operarla"): the same kind of day for everyone,
+a path of its own for each player. Five divisions named after a horse's gaits (Walk, Trot,
 Canter, Gallop and Andra at the top), groups of 30, a week from Monday to
 Friday that counts the best four sessions; when a week closes the first five
 of a group go up and the last five go down. Tables for the day, the month and
 the year; leagues among friends by invitation (up to 50); a card to share a
 place on social networks. No prize and nothing to buy.
 
-The server writes every score: the simulator sends the trades, and the server
-replays them over the session's real bars. This stops an invented result. It
-does not stop a player from reading the session's bars before trading them,
-because the site publishes the bars the simulator draws: serving the bars one
-at a time from the server would close that, and is not built.
+Nobody can read a session before trading it (owner, 3 Dec 2026). The server
+draws each player's session from a secret and hands it out a minute at a time,
+at its own pace (about four minutes, no pause); it fills every order itself,
+at the open of the first minute not yet handed out, and works the score out
+from its own fills. A second account gets a different path. An administrator
+(the owner's account, `league_admins`) can see a session whole.
+
+Every player has a record (sessions, weeks, honours) that anyone can open; a
+finished session can be watched trade by trade once its league day is over; a
+month is a season, and Honours names the first three people of each month and
+year. The player who starts a league can expel a member; an administrator can
+shut a player out of the leagues, which deletes their scores.
+
+The Trading Simulator also plays invented sessions alone ("Invented session"):
+the same generator, drawn in the browser, for the eight markets and fifty
+large companies with made-up prices. The tickers are real names; the page says
+that the prices never happened.
 
 Empty seats are held by bots so a table is never empty (owner: "llénalo de
 bots al principio"). They are marked "bot" wherever they appear and the rules
