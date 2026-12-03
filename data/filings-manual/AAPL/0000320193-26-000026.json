@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {"value": "$478,834M", "label": "Fiscal 2026 total net sales, up 15% from $416,161M in 2025", "category": "capital", "phrase": "Total net sales 478,834 15 416,161 6 391,035", "page": 27, "section": "7", "kind": "pos"},
+    {"value": "48.8%", "label": "Fiscal 2026 total gross margin percentage, up from 46.9% in 2025", "category": "capital", "phrase": "Total gross margin percentage 48.8 46.9 46.2", "page": 29, "section": "7", "kind": "pos"},
+    {"value": "$136.9B", "label": "Cash, cash equivalents and marketable securities at 26 Sep 2026", "category": "capital", "phrase": "which totaled $136.9 billion as of September 26, 2026", "page": 30, "section": "7", "kind": "neutral"},
+    {"value": "$78.7B", "label": "Fixed-rate notes outstanding, $10.0B of it due within 12 months", "category": "capital", "phrase": "aggregate principal amount of $78.7 billion", "page": 30, "section": "7", "kind": "neutral"},
+    {"value": "$85.8B", "label": "Common stock repurchased during fiscal 2026", "category": "capital", "phrase": "the Company repurchased $85.8 billion of its common stock", "page": 30, "section": "7", "kind": "neutral"},
+    {"value": "$100B", "label": "New share repurchase program announced in April 2026", "category": "capital", "phrase": "a new share repurchase program of up to $100 billion", "page": 30, "section": "7", "kind": "neutral"},
+    {"value": "$89.7B", "label": "Manufacturing purchase obligations, $82.7B payable within 12 months", "category": "capital", "phrase": "manufacturing purchase obligations of $89.7 billion", "page": 30, "section": "7", "kind": "neutral"},
+    {"value": "$254,098M", "label": "Fiscal 2026 iPhone net sales, up 21% on higher sales of Pro models", "category": "products", "phrase": "iPhone 254,098 21 209,586 4 201,183", "page": 28, "section": "7", "kind": "pos"},
+    {"value": "$123,301M", "label": "Fiscal 2026 Services net sales, up 13%", "category": "products", "phrase": "Services (1) 123,301 13 109,158 14 96,169", "page": 28, "section": "7", "kind": "pos"},
+    {"value": "+28%", "label": "Greater China net sales growth in fiscal 2026, to $82,378M", "category": "products", "phrase": "Greater China 82,378 28 64,377 (4) 66,952", "page": 27, "section": "7", "kind": "pos"},
+    {"value": "60%", "label": "Share of 2026 net sales made through indirect distribution channels", "category": "products", "phrase": "accounted for approximately 60% of total net sales", "page": 4, "section": "1", "kind": "neutral"},
+    {"value": "iPhone Duo", "label": "New iPhone line announced in the fourth quarter of fiscal 2026", "category": "products", "phrase": "iPhone Duo, iPhone 18 Pro Max and iPhone 18 Pro", "page": 26, "section": "7", "kind": "neutral"},
+    {"value": "€500M", "label": "EU fine under the Digital Markets Act Article 5(4) probe, under appeal", "category": "risk", "phrase": "the Commission fined the Company €500 million", "page": 22, "section": "3", "kind": "neg"},
+    {"value": "10%", "label": "Maximum DMA fine in the Article 6(4) probe, as a share of worldwide sales", "category": "risk", "phrase": "may impose fines up to 10% of the Company’s annual", "page": 22, "section": "3", "kind": "neg"},
+    {"value": "Epic Games", "label": "Supreme Court agreed in June 2026 to review the Epic Games contempt ruling", "category": "risk", "phrase": "the Supreme Court granted the Company’s petition", "page": 23, "section": "3", "kind": "neutral"},
+    {"value": "DOJ", "label": "Civil antitrust lawsuit alleging smartphone monopolization", "category": "risk", "phrase": "filed a civil antitrust lawsuit in the U.S. District Court", "page": 23, "section": "3", "kind": "neg"},
+    {"value": "Google", "label": "Search licensing revenue exposed to remedies in the Google antitrust case", "category": "risk", "phrase": "licensing arrangements with Google LLC (“Google”)", "page": 19, "section": "1A", "kind": "neg"},
+    {"value": "memory", "label": "Supply constraints and rising costs expected to intensify for memory", "category": "risk", "phrase": "expects these trends to intensify for memory and storage components", "page": 26, "section": "7", "kind": "neg"},
+    {"value": "+32%", "label": "Fiscal 2026 R&D expense growth, to $45,765M, driven by AI infrastructure", "category": "tech", "phrase": "Research and development 45,765 32 34,550 10 31,370", "page": 29, "section": "7", "kind": "neutral"},
+    {"value": "Siri AI", "label": "Siri AI announced in the third quarter of fiscal 2026", "category": "tech", "phrase": "Siri AI", "page": 26, "section": "7", "kind": "neutral"},
+    {"value": "macOS 27", "label": "New operating system releases announced in the third quarter of 2026", "category": "tech", "phrase": "iOS 27, macOS 27 Golden Gate, iPadOS 27", "page": 26, "section": "7", "kind": "neutral"},
+    {"value": "Android", "label": "Competing platform for smartphones, tablets and wearables", "category": "rivals", "phrase": "such as Android for smartphones, tablets and wearables", "page": 12, "section": "1A", "kind": "neutral"},
+    {"value": "Windows", "label": "Competing platform for personal computers and tablets", "category": "rivals", "phrase": "Windows for personal computers and tablets", "page": 12, "section": "1A", "kind": "neutral"},
+    {"value": "Xbox", "label": "Gaming platforms named as competitors, with PlayStation and Nintendo", "category": "rivals", "phrase": "PlayStation, Nintendo and Xbox for gaming platforms", "page": 12, "section": "1A", "kind": "neutral"},
+    {"value": "Ireland", "label": "Country, with Singapore, where a number of Apple subsidiaries are organized", "category": "stakes", "phrase": "including Ireland and Singapore, where a number of", "page": 21, "section": "1A", "kind": "neutral"}
+  ],
+  "competitors": ["Android", "Windows", "PlayStation", "Nintendo", "Xbox"],
+  "products": ["iPhone", "iPhone Duo", "iPhone 18 Pro", "iPhone 18 Pro Max", "iPhone Air", "iPhone 17", "iPhone 17e", "Mac", "MacBook Neo", "MacBook Air", "MacBook Pro", "iMac", "Mac mini", "Mac Studio", "iPad", "iPad Pro", "Apple Watch", "AirPods", "Beats", "Apple Vision Pro", "Apple HomeView", "App Store", "AppleCare", "Apple Music", "Apple Pay"],
+  "technologies": ["iOS", "macOS", "iPadOS", "watchOS", "visionOS", "tvOS", "Apple Intelligence", "Siri AI", "PROLED XDR Display", "multifactor authentication", "Safari"]
+}
