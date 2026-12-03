@@ -111,7 +111,7 @@
   // alone and draws nothing from the session's own numbers, so sessions already played stay as they were.
   // The news that moves the market is the regime's own shock, at its minute, with a surprise on the side the
   // market takes; a central bank's minutes come at the minute a trend day turns; the rest are releases that
-  // come and go without the market caring. Each event: {m: minute from 9:30, n: name, w: weight 1 to 3,
+  // come and go without the market caring, some of them weighty on paper. Each event: {m: minute from 9:30, n: name, w: weight 1 to 3,
   // exp, prev, act: strings or null}. Who reads it learns when news comes, never which way it goes.
   var REL = [ // name, higher is good for shares (1) or bad (-1), usual level, its spread, decimals, unit
     ["Factory activity (PMI)", 1, 50.4, 1.1, 1, ""], ["Consumer confidence", 1, 101, 3.2, 1, ""], ["Jobless claims", -1, 221, 11, 0, "K"],
@@ -128,12 +128,14 @@
       ev.push({ m: m, n: R[0], w: w, exp: num(exp, R[4], R[5]), prev: num(prev, R[4], R[5]), act: num(act, R[4], R[5]) }); taken.push(m);
     }
     if (G.news) rel(G.news.at, Math.abs(G.news.size) > 0.6 * G.vol ? 3 : 2, G.news.size > 0 ? 1 : -1, true);
-    if (G.turn >= 0) { ev.push({ m: G.turn, n: "Central bank minutes", w: 3, exp: null, prev: null, act: null }); taken.push(G.turn); }
+    // minutes come on days that turn, and on some that do not, so their presence tells nothing
+    var mins = G.turn >= 0 ? G.turn : r() < 0.35 ? 120 + Math.floor(r() * 180) : -1;
+    if (mins >= 0) { ev.push({ m: mins, n: "Central bank minutes", w: 3, exp: null, prev: null, act: null }); taken.push(mins); }
     var slots = [15, 30, 60, 90, 120, 150, 210, 240, 270, 300], k = 3 + (r() < 0.5 ? 1 : 0);
-    for (var t = 0; ev.length < k + (G.news ? 1 : 0) + (G.turn >= 0 ? 1 : 0) && t < 40; t++) {
+    for (var t = 0; ev.length < k + (G.news ? 1 : 0) + (mins >= 0 ? 1 : 0) && t < 40; t++) {
       var m = slots[Math.floor(r() * slots.length)], near = false;
       for (var j = 0; j < taken.length; j++) if (Math.abs(taken[j] - m) < 12) near = true;
-      if (!near) rel(m, r() < 0.35 ? 2 : 1, 0, false);
+      if (!near) { var wr = r(); rel(m, wr < 0.15 ? 3 : wr < 0.5 ? 2 : 1, 0, false); } // a release that matters on paper, and does not
     }
     return ev.sort(function (a, b) { return a.m - b.m; });
   }
