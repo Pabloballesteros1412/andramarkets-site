@@ -186,8 +186,9 @@ function advance(dt){let rem=dt;hold=false;while(rem>1e-9&&!over&&!(hold&&autoPa
 const cv=$('cv'),ctx=cv.getContext('2d'),cv2=$('cv2'),ctx2=cv2.getContext('2d'),PADR=76,PANE=92;
 // The chart has two grounds (owner, 3 Dec 2026): light, as on TradingView, which it opens with, and the terminal's own dark.
 // The drawing code names the dark colours; C() gives each its counterpart on the light ground.
-const LT={'rgba(242,243,243,.08)':'rgba(19,23,34,.08)','rgba(242,243,243,.03)':'rgba(19,23,34,.04)','rgba(0,0,0,.85)':'rgba(255,255,255,.9)','#8a9093':'#787b86','#f2f3f3':'#131722','rgba(242,243,243,.05)':'#eef0f4','rgba(242,243,243,.06)':'#eef0f4','#1fd27a':'#089981','#ff4b52':'#f23645','#000':'#fff','rgba(31,210,122,.32)':'rgba(8,153,129,.4)','rgba(255,75,82,.32)':'rgba(242,54,69,.4)','#2b2f33':'#e0e3eb','#a3a8aa':'#5d606b','#e8d45c':'#b8860b','rgba(242,243,243,.3)':'rgba(19,23,34,.35)','rgba(242,243,243,.25)':'rgba(19,23,34,.3)','rgba(242,243,243,.45)':'rgba(19,23,34,.5)','#1c1f22':'#e0e3eb','#5aa9ff':'#2962ff','#b48cff':'#7e57c2','#4fd1d9':'#0097a7','#9aa8ff':'#5c6bc0','rgba(154,168,255,.07)':'rgba(92,107,192,.1)'};
-let light=true;try{light=localStorage.getItem('andra-term-chart')!=='dark'}catch(e){}
+const LT={'rgba(242,243,243,.08)':'rgba(19,23,34,.08)','rgba(242,243,243,.03)':'rgba(19,23,34,.04)','rgba(0,0,0,.85)':'rgba(255,255,255,.9)','#8a9093':'#787b86','#f2f3f3':'#131722','rgba(242,243,243,.05)':'#eef0f4','rgba(242,243,243,.06)':'#eef0f4','#1fd27a':'#00773b','#ff4b52':'#d01c25','#000':'#fff','rgba(31,210,122,.32)':'rgba(22,163,84,.42)','rgba(255,75,82,.32)':'rgba(214,48,58,.42)','#2b2f33':'#e0e3eb','#a3a8aa':'#5d606b','#e8d45c':'#b8860b','rgba(242,243,243,.3)':'rgba(19,23,34,.35)','rgba(242,243,243,.25)':'rgba(19,23,34,.3)','rgba(242,243,243,.45)':'rgba(19,23,34,.5)','#1c1f22':'#e0e3eb','#5aa9ff':'#2962ff','#b48cff':'#7e57c2','#4fd1d9':'#0097a7','#9aa8ff':'#5c6bc0','rgba(154,168,255,.07)':'rgba(92,107,192,.1)'};
+// Candles, volume and fills wear Your fund's heat-map green and red on both grounds (owner, 3 Dec 2026); text keeps colours that pass AA.
+const KU='#16a354',KD='#d6303a';let light=true;try{light=localStorage.getItem('andra-term-chart')!=='dark'}catch(e){}
 const C=x=>light?(LT[x]||x):x;
 function fit(c,g,W,H){const dpr=window.devicePixelRatio||1;if(c.width!==Math.round(W*dpr)||c.height!==Math.round(H*dpr)){c.width=Math.round(W*dpr);c.height=Math.round(H*dpr)}g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H)}
 function line(g,arr,X,Y,a,b){let st=false;g.beginPath();for(let i=a;i<=b;i++){const v=arr[i];if(v==null){st=false;continue}st?g.lineTo(X(i),Y(v)):g.moveTo(X(i),Y(v));st=true}g.stroke()}
@@ -224,19 +225,19 @@ function draw(){
     [0,.236,.382,.5,.618,.786,1].forEach(r=>{const v=dn?l+(h-l)*r:h-(h-l)*r,y=Math.round(Y(v))+.5;ctx.strokeStyle=C('rgba(242,243,243,.25)');ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(pw,y);ctx.stroke();ctx.fillStyle=C('#8a9093');ctx.fillText((r*100).toFixed(1)+'%',4,y-3)});ctx.setLineDash([])}
   const G=tf?tf*SPM:autoG(span);$('tfSeg').title=INTRA?(G*BMIN)+'-minute candles':(G===1?'Daily':G===5?'Weekly':G===10?'Two-week':'Monthly')+' candles';
   const B=bars(S,vp,G);B.forEach(b=>b.x=(X(b.a)+X(b.e))/2);const cw=Math.max(1.5,G/span*pw*.68);
-  if(vOn){const vm=Math.max(...B.map(b=>b.v),1),vb=padT+ph,vh=ph*.17;B.forEach(b=>{ctx.fillStyle=b.c>=b.o?C('rgba(31,210,122,.32)'):C('rgba(255,75,82,.32)');const hgt=b.v/vm*vh;ctx.fillRect(b.x-cw/2,vb-hgt,cw,hgt)});
+  if(vOn){const vm=Math.max(...B.map(b=>b.v),1),vb=padT+ph,vh=ph*.17;B.forEach(b=>{ctx.fillStyle=b.c>=b.o?'rgba(22,163,84,.42)':'rgba(214,48,58,.42)';const hgt=b.v/vm*vh;ctx.fillRect(b.x-cw/2,vb-hgt,cw,hgt)});
     if(G===1){ctx.strokeStyle=C('rgba(242,243,243,.45)');ctx.lineWidth=1;line(ctx,I.vma,X,v=>vb-v/vm*vh,startI,done)}}
-  if(type==='candle')B.forEach(b=>{const col=b.c>=b.o?C('#1fd27a'):C('#ff4b52'),x=Math.round(b.x)+.5;ctx.strokeStyle=col;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x,Y(b.h));ctx.lineTo(x,Y(b.l));ctx.stroke();const top=Y(Math.max(b.o,b.c));ctx.fillStyle=col;ctx.fillRect(b.x-cw/2,top,cw,Math.max(1,Y(Math.min(b.o,b.c))-top))});
+  if(type==='candle')B.forEach(b=>{const col=b.c>=b.o?KU:KD,x=Math.round(b.x)+.5;ctx.strokeStyle=col;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x,Y(b.h));ctx.lineTo(x,Y(b.l));ctx.stroke();const top=Y(Math.max(b.o,b.c));ctx.fillStyle=col;ctx.fillRect(b.x-cw/2,top,cw,Math.max(1,Y(Math.min(b.o,b.c))-top))});
   else{ctx.strokeStyle=C('#f2f3f3');ctx.lineWidth=1.5;ctx.beginPath();for(let i=startI;i<=ve;i++)i===startI?ctx.moveTo(X(i),Y(S.C(i))):ctx.lineTo(X(i),Y(S.C(i)));ctx.stroke()}
   if(cmpF){ctx.strokeStyle=C('#a3a8aa');ctx.lineWidth=1.3;ctx.beginPath();for(let i=startI;i<=ve;i++)i===startI?ctx.moveTo(X(i),Y(cmpF(i))):ctx.lineTo(X(i),Y(cmpF(i)));ctx.stroke();ctx.fillStyle=C('#a3a8aa');ctx.font='600 10px Inter, sans-serif';ctx.textAlign='left';ctx.fillText(cmp,Math.min(pw-40,X(ve)+6),Y(cmpF(ve))+3)}
   OVL.forEach(o=>{if(!on.has(o.k)||o.k==='fib'||o.k==='vol')return;ctx.strokeStyle=C(o.c);ctx.lineWidth=1.3;ctx.setLineDash(o.d||[]);if(o.k==='bb'){line(ctx,I.bbU,X,Y,startI,done);line(ctx,I.bbL,X,Y,startI,done)}else if(o.k==='don'){line(ctx,I.donH,X,Y,startI,done);line(ctx,I.donL,X,Y,startI,done)}else line(ctx,I[o.k],X,Y,startI,done);ctx.setLineDash([])});
   drawings(X,Y,pw);
-  fills.forEach(fl=>{if(fl.k!==k||fl.d<startI||fl.d>ve)return;const x=X(fl.d),y=Y(fl.price);ctx.fillStyle=fl.sd>0?C('#1fd27a'):C('#ff4b52');ctx.beginPath();if(fl.sd>0){ctx.moveTo(x,y+5);ctx.lineTo(x-4,y+12);ctx.lineTo(x+4,y+12)}else{ctx.moveTo(x,y-5);ctx.lineTo(x-4,y-12);ctx.lineTo(x+4,y-12)}ctx.fill()});
+  fills.forEach(fl=>{if(fl.k!==k||fl.d<startI||fl.d>ve)return;const x=X(fl.d),y=Y(fl.price);ctx.fillStyle=fl.sd>0?KU:KD;ctx.beginPath();if(fl.sd>0){ctx.moveTo(x,y+5);ctx.lineTo(x-4,y+12);ctx.lineTo(x+4,y+12)}else{ctx.moveTo(x,y-5);ctx.lineTo(x-4,y-12);ctx.lineTo(x+4,y-12)}ctx.fill()});
   ctx.restore();
   if(revealed)drawReveal(S,X,Y,startI,ve,pw,padT,pH);
   // an open position with a target or a stop is a box from the bar it was opened: the room to the target, the room to the stop
   if(q.u&&(q.sl||q.tp)){const x0=Math.max(0,X(q.d0)-pw/span/2),zone=(v,col)=>{if(!v)return;const y0=Y(q.avg),y1=Y(Math.max(lo,Math.min(hi,v)));ctx.fillStyle=col;ctx.fillRect(x0,Math.min(y0,y1),pw-x0,Math.abs(y1-y0))};
-    zone(q.tp,light?'rgba(41,98,255,.18)':'rgba(77,163,255,.16)');zone(q.sl,light?'rgba(242,54,69,.18)':'rgba(255,75,82,.16)')}
+    zone(q.tp,light?'rgba(41,98,255,.18)':'rgba(77,163,255,.16)');zone(q.sl,light?'rgba(214,48,58,.16)':'rgba(214,48,58,.18)')}
   // position, stops, working orders and alerts: lines you can drag
   lines=[];
   const hl=(v,col,txt,dash,kind,ref)=>{if(v==null||v<lo||v>hi)return;const y=Math.round(Y(v))+.5;ctx.strokeStyle=col;ctx.lineWidth=1;ctx.setLineDash(dash);ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(pw,y);ctx.stroke();ctx.setLineDash([]);ctx.font='600 10px Inter, sans-serif';const w=ctx.measureText(txt).width+10;ctx.fillStyle=C('#000');ctx.fillRect(pw-w-4,y-8,w,16);ctx.strokeRect(pw-w-4+.5,y-8+.5,w-1,15);ctx.fillStyle=col;ctx.textAlign='left';ctx.textBaseline='middle';ctx.fillText(txt,pw-w+1,y+.5);if(kind)lines.push({y,kind,ref})};
@@ -259,7 +260,7 @@ function draw(){
 function drawMini(el,k,vp){const c=el.querySelector('canvas'),g=c.getContext('2d'),W=c.clientWidth,H=c.clientHeight;if(!W||!H)return;fit(c,g,W,H);
   const S=series(k),pw=W-66,padT=8,ph=H-padT-8,X=i=>(i-vp.startI+.5)/vp.span*pw;let lo=Infinity,hi=-Infinity;for(let i=vp.startI;i<=vp.ve;i++){hi=Math.max(hi,S.H(i));lo=Math.min(lo,S.L(i))}const m=(hi-lo)*.08||1;lo-=m;hi+=m;const Y=v=>padT+(1-(v-lo)/(hi-lo))*ph;
   const G=tf||autoG(vp.span),B=bars(S,vp,G),cw=Math.max(1.2,G/vp.span*pw*.66);
-  B.forEach(b=>{const col=b.c>=b.o?C('#1fd27a'):C('#ff4b52'),x=(X(b.a)+X(b.e))/2,xr=Math.round(x)+.5;g.strokeStyle=col;g.lineWidth=1;g.beginPath();g.moveTo(xr,Y(b.h));g.lineTo(xr,Y(b.l));g.stroke();const top=Y(Math.max(b.o,b.c));g.fillStyle=col;g.fillRect(x-cw/2,top,cw,Math.max(1,Y(Math.min(b.o,b.c))-top))});
+  B.forEach(b=>{const col=b.c>=b.o?KU:KD,x=(X(b.a)+X(b.e))/2,xr=Math.round(x)+.5;g.strokeStyle=col;g.lineWidth=1;g.beginPath();g.moveTo(xr,Y(b.h));g.lineTo(xr,Y(b.l));g.stroke();const top=Y(Math.max(b.o,b.c));g.fillStyle=col;g.fillRect(x-cw/2,top,cw,Math.max(1,Y(Math.min(b.o,b.c))-top))});
   const q=P[k];if(q.u&&q.avg>lo&&q.avg<hi){const y=Math.round(Y(q.avg))+.5;g.strokeStyle=C('#f2f3f3');g.setLineDash([6,3]);g.beginPath();g.moveTo(0,y);g.lineTo(pw,y);g.stroke();g.setLineDash([])}
   const y=Math.round(Y(S.p))+.5;g.fillStyle=C('#f2f3f3');g.fillRect(pw+1,y-8,65,16);g.fillStyle=C('#000');g.font='600 10px Inter, sans-serif';g.textBaseline='middle';g.fillText(F(k,S.p),pw+5,y+.5);
   const c2=(S.p/prevC(k,vp.last)-1)*100;el.querySelector('.mhd').innerHTML=`<b>${k}</b><span>${F(k,S.p)}</span>${mv(c2)}<span class="mut">click to open</span>`}
@@ -278,8 +279,8 @@ function drawSubs(I,done){
     guides.forEach(v=>{const y=Math.round(Y(v))+.5;g.strokeStyle=C('rgba(242,243,243,.08)');g.beginPath();g.moveTo(0,y);g.lineTo(pw,y);g.stroke();g.fillStyle=C('#8a9093');g.fillText(String(v),pw+8,y)});
     g.save();g.beginPath();g.rect(0,top+1,pw,PANE-2);g.clip();
     if(o.k==='rsi'){g.fillStyle=C('rgba(242,243,243,.03)');g.fillRect(0,Y(100),pw,Y(70)-Y(100));g.fillRect(0,Y(30),pw,Y(0)-Y(30))}
-    if(o.k==='macd'){const bw=Math.max(1,pw/view.span*.6);for(let i=startI;i<=done;i++){const v=I.hist[i],y0=Y(0),y1=Y(v);g.fillStyle=v>=0?'rgba(31,210,122,.5)':'rgba(255,75,82,.5)';g.fillRect(X(i)-bw/2,Math.min(y0,y1),bw,Math.max(1,Math.abs(y1-y0)))}}
-    if(o.k==='ddp'&&done>=startI){g.fillStyle='rgba(255,75,82,.14)';g.beginPath();g.moveTo(X(startI),Y(0));for(let i=startI;i<=done;i++)g.lineTo(X(i),Y(I.dd[i]));g.lineTo(X(done),Y(0));g.fill();ls=[[I.dd,o.c]]}
+    if(o.k==='macd'){const bw=Math.max(1,pw/view.span*.6);for(let i=startI;i<=done;i++){const v=I.hist[i],y0=Y(0),y1=Y(v);g.fillStyle=v>=0?'rgba(22,163,84,.6)':'rgba(214,48,58,.6)';g.fillRect(X(i)-bw/2,Math.min(y0,y1),bw,Math.max(1,Math.abs(y1-y0)))}}
+    if(o.k==='ddp'&&done>=startI){g.fillStyle='rgba(214,48,58,.16)';g.beginPath();g.moveTo(X(startI),Y(0));for(let i=startI;i<=done;i++)g.lineTo(X(i),Y(I.dd[i]));g.lineTo(X(done),Y(0));g.fill();ls=[[I.dd,o.c]]}
     ls.forEach(([arr,c])=>{g.strokeStyle=c;g.lineWidth=1.3;line(g,arr,X,Y,startI,done)});g.restore();
     g.font='500 11px Inter, sans-serif';g.textBaseline='alphabetic';g.fillStyle=C('#8a9093');g.fillText(label,8,top+15);const lw=g.measureText(label).width;g.fillStyle=o.k==='ddp'?C('#ff4b52'):C('#f2f3f3');g.fillText(vt,lw+16,top+15);
     if(hoverI!=null){const x=Math.round(X(hoverI))+.5;g.strokeStyle=C('rgba(242,243,243,.3)');g.setLineDash([3,3]);g.beginPath();g.moveTo(x,t);g.lineTo(x,b);g.stroke();g.setLineDash([])}});
