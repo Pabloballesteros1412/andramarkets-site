@@ -48,7 +48,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .cr-found .l{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cr-found .w{color:var(--ink-3);font-size:.6875rem;letter-spacing:.06em;white-space:nowrap}
 @keyframes rowIn{from{opacity:0;transform:translateY(-6px)}}
-.cr-advice{position:absolute;right:clamp(12px,3vw,32px);bottom:6px;margin:0;font-size:.6875rem;color:var(--ink-3)}
+.cr-advice{position:absolute;right:clamp(12px,3vw,32px);bottom:6px;margin:0;font-size:.75rem;color:var(--ink-3)}
 
 /* ---------- Stage and the filing's pages ---------- */
 .cr-stage{position:fixed;inset:var(--panel-h) 0 0 0;overflow:hidden;background:#000}
@@ -59,7 +59,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .cr-sheet p{margin:0 0 .85em}
 .cr-sheet p.h{font-weight:700;color:var(--co,#141414);font-size:16.5px;margin:1.1em 0 .45em;line-height:1.3}
 .cr-sheet p.r{font-size:13px;color:#3a3a3a;border-top:1px solid #e6e6e6;padding-top:3px;margin:0}
-.cr-gap{max-width:760px;margin:0 auto 18px;text-align:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.cr-gap{max-width:760px;margin:0 auto 18px;text-align:center;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
 .cr-canvas{position:fixed;inset:0;width:100vw;height:100vh;z-index:4;pointer-events:none}
 
 /* Mini terminal */
@@ -126,7 +126,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
   .cr-tabs{gap:2px 12px;font-size:.6875rem}
   .cr-found li{grid-template-columns:4.4rem 1fr;gap:8px;font-size:.75rem;line-height:18px}
   .cr-found .w{display:none}
-  .cr-advice{position:static;margin-top:2px;font-size:.6875rem}
+  .cr-advice{position:static;margin-top:2px;font-size:.75rem}
   .cr-world{padding:16px 6px 60vh}
   .cr-sheet{padding:30px 18px 30px;font-size:13.5px;line-height:1.58}
   .cr-sheet__sec{left:18px;top:10px}
