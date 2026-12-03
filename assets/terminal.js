@@ -34,7 +34,7 @@ const etDay=ms=>ETD.format(ms),etTime=ms=>ETT.format(ms),AT=INTRA?'at':'on';let 
 // An invented session (assets/session-gen.js): a day that never happened, in one-minute bars, for the eight markets and fifty
 // companies. INV: one is on. LIVE: it is the league's, drawn by the server and handed out a minute at a time; `have` counts
 // the bars received, the clock follows them and every order is filled by the server. BMIN: the minutes in a bar.
-const GEN=window.AndraGen;let INV=false,LIVE=false,BMIN=5,SPM=1,have=0,lgDT=600,lgLocal=false,invSeed=0;
+const GEN=window.AndraGen;let INV=false,LIVE=false,BMIN=5,SPM=1,have=0,lgDT=1200,lgLocal=false,invSeed=0;
 let SESS=[],sessI=0;
 // whole sessions among the bars: runs of one New York day with 70 bars or more (an early close has fewer)
 function sessions(R){const out=[];let i=0;while(i<R.t.length){const d=etDay(R.t[i]);let j=i;while(j<R.t.length&&etDay(R.t[j])===d)j++;if(j-i>=70)out.push({i,n:j-i,day:d,t:R.t[i]});i=j}return out}
@@ -584,7 +584,7 @@ addEventListener('resize',frame0);
 const NOTE={6:'About a minute at 2 sessions a second; six minutes at a session every 3 seconds.',24:'About four minutes at 2 sessions a second; faster with 6 or 25, slower to watch each session.',60:'About ten minutes at 2 sessions a second: several cycles.',120:'A full decade: use 6 or 25 sessions a second between decisions.'};
 function intro(){
   if(INTRA){root.querySelectorAll('[data-mode]').forEach(b=>{b.hidden=b.dataset.mode==='league'&&!LEAGUE;if(b.dataset.mode==='invented')b.hidden=!GEN;b.setAttribute('aria-pressed',b.dataset.mode===(mode==='daily'||mode==='league'||mode==='invented'?mode:'random'))});
-    $('lenNote').textContent=mode==='league'?(LG.signed()?'The league session: an invented day the server draws for you alone, a minute at a time. It runs at its own pace, about four minutes, with no pause. Every order is filled by the server at the open of the next minute. One attempt.':'Sign in on the Account page to play the league session.')
+    $('lenNote').textContent=mode==='league'?(LG.signed()?'The league session: an invented day the server draws for you alone, a minute at a time. It runs at its own pace, a candle every six seconds and about eight minutes in all, with no pause. Every order is filled by the server at the open of the next minute. One attempt.':'Sign in on the Account page to play the league session.')
       :mode==='invented'?'An invented day: prices that never happened, for the eight markets and fifty companies. 390 one-minute bars, as many days as you like.'
       :(mode==='daily'?'The same session for everyone today. ':mode==='shared'?'A session someone shared with you. ':'')+'78 five-minute bars: about two and a half minutes at a bar every 2 seconds, four at a bar every 3.';
     $('tag').textContent=mode==='league'?'League session':mode==='invented'?'Invented session':mode==='daily'?'Daily challenge, '+longDay(new Date()):mode==='shared'?'Shared session':'Random session';return}
@@ -612,7 +612,7 @@ function invSetup(lg){INV=true;LIVE=!!lg;BMIN=1;SPM=5;STEPS=390;DAYS=GEN.N;MONTH
   SY=[];GEN.UNI.forEach(u=>{const w=warm[u.k],s=S?S[u.k]:null,mk=x=>{const a=x==='v'?w.v.map(v=>v*500):w[x].slice();for(let i=0;i<DAYS;i++)a.push(x==='v'?(s?s.v[i]*500:0):s?s[x][i]:u.base);return a};
     const all={o:mk('o'),h:mk('h'),l:mk('l'),c:mk('c'),v:mk('v')};
     D[u.k]={f:1,all,o:all.o.slice(W0),h:all.h.slice(W0),l:all.l.slice(W0),c:all.c.slice(W0),v:all.v.slice(W0),pc0:u.base};DP[u.k]=u.dp;NAME[u.k]=u.n;SY.push({k:u.k,n:u.n,g:u.g,key:u.k})});
-  have=LIVE?0:DAYS;if(LIVE)lgDT=lg.dt||600}
+  have=LIVE?0:DAYS;if(LIVE)lgDT=lg.dt||1200;else setSpeed(.2)} // alone, an invented session opens at a candle every five seconds
 // one bar of every instrument, as the server sends it: [[open, high, low, close, volume], ...] in the order of GEN.UNI
 function setBar(i,row){if(i<0||i>=DAYS)return;GEN.UNI.forEach((u,j)=>{const b=row[j],g=D[u.k];if(!b)return;['o','h','l','c','v'].forEach((x,n)=>{const v=x==='v'?b[n]*500:b[n];g[x][i]=v;g.all[x][W0+i]=v});
     for(let n=i+1;n<DAYS&&n<i+3;n++)['o','h','l','c'].forEach(x=>{g[x][n]=b[3];g.all[x][W0+n]=b[3]})});

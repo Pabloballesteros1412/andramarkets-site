@@ -20,7 +20,7 @@ import "./session-gen.js";
 
 // deno-lint-ignore no-explicit-any
 const Gen = (globalThis as any).AndraGen;
-const N: number = Gen.N, DT = 600; // 390 minutes, one every 0.6 seconds: a session lasts about four minutes
+const N: number = Gen.N, DT = 1200; // 390 minutes, one every 1.2 seconds: a five-minute candle takes six seconds, a session about eight minutes
 const CAP = 100000, MAXLEV = 2, RATE = 0.02 / 252, BORROW = 0.01 / 252, HALF = 0.0001, COMM = 0.0002;
 const UNI: { k: string; dp: number }[] = Gen.UNI;
 const IDX: Record<string, number> = Object.fromEntries(UNI.map((u, i) => [u.k, i]));

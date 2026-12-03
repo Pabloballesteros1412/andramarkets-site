@@ -315,7 +315,8 @@ place on social networks. No prize and nothing to buy.
 
 Nobody can read a session before trading it (owner, 3 Dec 2026). The server
 draws each player's session from a secret and hands it out a minute at a time,
-at its own pace (about four minutes, no pause); it fills every order itself,
+at its own pace (a candle every six seconds, about eight minutes, no pause;
+owner, 3 Dec 2026: the first pace, four minutes, was too fast); it fills every order itself,
 at the open of the first minute not yet handed out, and works the score out
 from its own fills. A second account gets a different path. An administrator
 (the owner's account, `league_admins`) can see a session whole.
