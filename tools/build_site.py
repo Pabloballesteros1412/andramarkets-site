@@ -909,13 +909,12 @@ def dashboard_page(key, cat, name, desc, source, rec):
     more_how = f"<p>{extra_how}</p>" if rec and extra_how else ""
     if not rec:
         more_src = ""
-    body = f"""<main id="main" class="page dd"{data_attrs}>
+    body = f"""<main id="main" class="page dd dboard"{data_attrs}>
   <div class="wrap dd__grid">
     <header class="page__head dd__head">
       {crumbs}
       <h1 class="page__title">{name}</h1>
       <p class="lede">{desc}</p>
-      <p class="note__meta">{meta}</p>
     </header>
     <section class="dd__main" aria-label="Chart">{figure}</section>
     {side}
@@ -1200,9 +1199,7 @@ HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N
              "hedge-fund-data": "What ships, jets, satellites, filings, bets and readers show."}
 # Links a group's section on the homepage carries under the one to its map (owner, 2 Dec 2026: the two trading
 # simulators straight from the homepage).
-HOME_MORE = {"tools": (("Trading Simulator", "simulators/trading-simulator/", ""),
-                       ("Trade the History", "simulators/trade-the-history/", ""),
-                       ("Leagues", "leagues/", ""))}
+HOME_MORE = {}  # (owner, 3 Dec 2026: the names under Tools taken off the homepage; Leagues has its place on the Tools map)
 # The figure behind each group on the homepage, numbered in the order of the page (assets/home.js: 0 is the horse,
 # 7 the close); a group not named here has none.
 HOME_SHAPE = {"markets": 1, "research": 2, "hedge-fund-data": 3, "tools": 4, "crypto": 5, "careers": 6}
@@ -1222,7 +1219,7 @@ def page(notes, cal):
             "saturn": f'assets/saturn.jpg?v={ver("saturn.jpg")}', "ring": f'assets/saturn-ring.png?v={ver("saturn-ring.png")}'}
     groups = "".join(
         f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>{name}</h2>'
-        f'<p class="copy">{HOME_COPY[key]}</p><ul class="links">'
+        f'<ul class="links">'  # no sentence under the name (owner, 3 Dec 2026: only what can be pressed)
         + "".join(f'<li><a href="{href}">{label}</a></li>' for label, href, _ in
                   (((GROUP_MAPS[key][1], GROUP_MAPS[key][0], ""),) + HOME_MORE.get(key, ()) if key in GROUP_MAPS else links)) + "</ul></div></section>\n"
         for key, name, _, links in NAV_GROUPS)
@@ -1846,19 +1843,27 @@ def tools_map_page():
             return f'<li><a href="../lab/{slug}/">{next(t for t in LAB_TOOLS if t[0] == slug)[2]}</a></li>'
         return f'<li><a href="../simulators/{slug}/">{next(x for x in SIMULATORS if x[0] == slug)[1]}</a></li>'
 
-    def atom(key, name, noun, themes):
+    def atom(key, name, noun, themes, extra=""):
         n = sum(len(slugs) for _, _, slugs in themes)
         inner = "".join(f'<li data-key="{k}"><span class="atoms__theme">{label}</span><ol>{"".join(tool(x) for x in slugs)}</ol></li>'
                         for k, label, slugs in themes)
+        more = ", leagues" if extra else ""
         return (f'<li><a class="atoms__name" href="../{key}/">{name}</a>'
-                f'<p class="atoms__sub">{n} {noun}: {", ".join(label.lower() for _, label, _ in themes)}</p><ol>{inner}</ol></li>')
-    groups = atom("lab", "Lab", "tools", LAB_GROUPS) + atom("simulators", "Simulators", "simulators", SIM_GROUPS)
+                f'<p class="atoms__sub">{n} {noun}: {", ".join(label.lower() for _, label, _ in themes)}{more}</p><ol>{inner}{extra}</ol></li>')
+    # Leagues, an orbit of the Simulators atom (owner, 3 Dec 2026: "añade una sección dentro del grupo tools que sea
+    # leagues", then "tiene que ir en el mismo átomo que simulator"): the daily session and the league's tabs
+    leagues = ('<li data-key="leagues"><span class="atoms__theme">Leagues</span><ol>' + "".join(
+        f'<li><a href="../{h}">{t}</a></li>' for t, h in (("Today's session", "simulators/trading-simulator/?league=1"), ("Divisions", "leagues/"),
+                                                          ("Everyone", "leagues/?tab=all"), ("Private leagues", "leagues/?tab=priv"),
+                                                          ("Honours", "leagues/?tab=hon"))) + '</ol></li>')
+    groups = atom("lab", "Lab", "tools", LAB_GROUPS) + atom("simulators", "Simulators", "simulators", SIM_GROUPS, leagues)
+
     total = sum(len(t[4]) for t in TOOL_THEMES)
     body = f"""<main id="main" class="page">
   <div class="wrap">
     <header class="page__head">
       <h1 class="page__title">Tools</h1>
-      <p class="lede">{total} tools and simulators that run in your browser.</p>
+      <p class="lede">{total} tools and simulators that run in your browser, and the leagues.</p>
     </header>
     <nav class="atoms" aria-label="Tools"><ol>{groups}</ol></nav>
   </div>
@@ -5147,21 +5152,25 @@ def fx_index(fx):
     lede = ("The dollar, the G10 majors and thirty more currencies: a daily analysis after the US close, "
             "with every figure checked, and the latest moves." if items else
             "The dollar, the G10 majors and thirty more currencies, with their latest moves.")
-    body = f"""<main id="main" class="page fx-index">
+    # The page in tabs, as a company's page is (owner, 3 Dec 2026: "para fx haces lo mismo que con companies")
+    parts = ([("latest", "Latest analysis", latest)] if latest else []) + [("currencies", "Currencies", market or '<p class="dd__pending">Data pending</p>')] \
+        + ([("charts", "Charts", fx_charts(fx))] if fx else []) + ([("archive", "Every analysis", archive_html)] if archive_html else [])
+    fx_tabs = "".join(f'<button type="button" role="tab" id="pg-tab-{k}" aria-controls="pg-{k}" aria-selected="{"true" if n == 0 else "false"}" data-tab="{k}">{lab}</button>'
+                      for n, (k, lab, _) in enumerate(parts))
+    fx_panes = "".join(f'<div class="pg-pane" id="pg-{k}" role="tabpanel" data-tab="{k}"{"" if n == 0 else " hidden"}>{html_}</div>' for n, (k, _, html_) in enumerate(parts))
+    body = f"""<main id="main" class="page fx-index pgtabs">
   <div class="wrap">
     <header class="page__head">
       <h1 class="page__title">FX</h1>
       <p class="lede">{lede}</p>
       {earth}
     </header>
-    {latest}
-    {market or '<p class="dd__pending">Data pending</p>'}
-    {fx_charts(fx) if fx else ""}
-    {archive_html}
+    {'<nav class="pg-tabs" role="tablist" aria-label="Sections of FX">' + fx_tabs + '</nav>' if len(parts) > 1 else ""}
+    {fx_panes}
   </div>
 </main>"""
     return shell(title="FX: Andra Markets", desc=lede, body=body, home="../", base="../", path="fx/",
-                 scripts=(("fx.js",) if fx and fx.get("hist") else ()) + (("earth-geo.js", "earth.js") if rows else ()))
+                 scripts=(("fx.js",) if fx and fx.get("hist") else ()) + (("earth-geo.js", "earth.js") if rows else ()) + ("page-tabs.js",))
 
 
 # Calendar ---------------------------------------------------------------------
@@ -6108,6 +6117,11 @@ def company_page(t, data, cal):
                   f' data-exchange="{esc(rec.get("exchange") or "")}"') if live else ""
     ids = (lambda k: f' id="pf-{k}"') if live else (lambda k: "")
     s_live = pf_news_analysts(esc(name)) if live else ""
+    tab_list = [("overview", "Overview"), ("valuation", "Valuation"), ("income", "Income"), ("balance", "Balance and cash"),
+                ("price", "Price and risk")] + ([("news", "News and analysts")] if live else []) + [("ahead", "Ahead"), ("memo", "Memo")]
+    tabs_html = "".join(f'<button type="button" role="tab" id="co-tab-{k}" aria-controls="co-pane-{k}" aria-selected="{"true" if k == "overview" else "false"}" data-tab="{k}">{lab}</button>'
+                        for k, lab in tab_list)
+    news_pane = (f'<div class="co-pane" id="co-pane-news" role="tabpanel" data-tab="news" hidden><div class="co-split">{s_live}</div></div>' if live else "")
     body = f"""<main id="main" class="page dd co" data-co{live_attrs}>
   <div class="wrap dd__grid">
     <header class="page__head dd__head{" co-head--logo" if logo_html else ""}">
@@ -6122,60 +6136,85 @@ def company_page(t, data, cal):
         <p class="co-acts__status" role="status" aria-live="polite"></p>
       </div>
     </header>
-    <aside class="report__side dd__side" aria-labelledby="side-title">
-      <h2 class="report__side-title" id="side-title">Key figures</h2>
-      <ul class="kpi">{"".join(kp)}</ul>
-      <p class="report__src">Yahoo Finance: annual report for the year to {fy}, balance sheet at {fy_label(rec["bs_date"]) if rec.get("bs_date") else fy}, close of {day_med(d)}.</p>
-    </aside>
-    <div class="page__body co__body dd__main">
-      <section aria-labelledby="co-peers-t">
-        <h2 id="co-peers-t">Against its peers</h2>
-        <p>{peers_lede}</p>
-        <div class="co-chart" id="co-peers"></div>
-        <p class="co-read" id="co-peers-read" aria-live="polite"></p>
-        <p class="co-src">Yahoo Finance, {day_med(d)}. P/E on the last four quarters' diluted EPS; revenue growth and operating margin for each company's last fiscal year; debt to equity at the last balance sheet; dividend yield on the last 12 months' dividends.</p>
-      </section>
-      <section aria-labelledby="co-val-t">
-        <h2 id="co-val-t">Valuation</h2>
-        {val}
-      </section>
-      {s_pe}
-      <section aria-labelledby="co-flow-t">
-        <h2 id="co-flow-t">Where revenue goes</h2>
-        {flow_sec}
-      </section>
-      {s_years}
-      {s_q}
-      {s_cash}
-      {s_bs}
-      {s_sh}
-      {s_ret}
-      <section aria-labelledby="co-ctx-t">
-        <h2 id="co-ctx-t">Against the market</h2>
-        <p>{esc(name)} and the {bench_name} over the past year, both rebased to 100, each in its own currency.{spx_note}</p>
-        <div class="co-chart" id="co-ctx"></div>
-        <p class="key"><span><i class="k-solid"></i>{esc(name)}</span><span><i class="k-dash"></i>{bench_name}</span></p>
-        <p class="co-read" id="co-ctx-read" aria-live="polite"></p>
-        <p class="co-src">Yahoo Finance, daily closes to {day_med(d)}.</p>
-      </section>
-      {s_risk}
-      {s_live}
-      <section aria-labelledby="co-memo-t">
-        <h2 id="co-memo-t">Investment memo</h2>
-        <div class="co-gate">
-          <p>Coming with the Andra Markets subscription: a full memo on {esc(name)}, written for professionals.</p>
-          <ul>
-            <li>The thesis and what would change it</li>
-            <li>Segment by segment, with the model's full workings</li>
-            <li>Three scenarios with their assumptions</li>
-            <li>What to watch at the next results</li>
-          </ul>
+    <nav class="co-tabs" role="tablist" aria-label="Sections of this company's page">{tabs_html}</nav>
+    <div class="page__body co__body co-panes">
+      <div class="co-pane" id="co-pane-overview" role="tabpanel" data-tab="overview">
+        <div class="co-split">
+          <section aria-labelledby="co-peers-t">
+            <h2 id="co-peers-t">Against its peers</h2>
+            <p>{peers_lede}</p>
+            <div class="co-chart" id="co-peers"></div>
+            <p class="co-read" id="co-peers-read" aria-live="polite"></p>
+            <p class="co-src">Yahoo Finance, {day_med(d)}. P/E on the last four quarters' diluted EPS; revenue growth and operating margin for each company's last fiscal year; debt to equity at the last balance sheet; dividend yield on the last 12 months' dividends.</p>
+          </section>
+          <aside class="report__side" aria-labelledby="side-title">
+            <h2 class="report__side-title" id="side-title">Key figures</h2>
+            <ul class="kpi">{"".join(kp)}</ul>
+            <p class="report__src">Yahoo Finance: annual report for the year to {fy}, balance sheet at {fy_label(rec["bs_date"]) if rec.get("bs_date") else fy}, close of {day_med(d)}.</p>
+          </aside>
         </div>
-      </section>
-      <section aria-labelledby="co-ahead-t">
-        <h2 id="co-ahead-t">Ahead</h2>
-        {co_ahead(cal, t, base)}
-      </section>
+      </div>
+      <div class="co-pane" id="co-pane-valuation" role="tabpanel" data-tab="valuation" hidden>
+        <div class="co-split">
+          {s_pe}
+          <section aria-labelledby="co-val-t">
+            <h2 id="co-val-t">Valuation</h2>
+            {val}
+          </section>
+        </div>
+      </div>
+      <div class="co-pane" id="co-pane-income" role="tabpanel" data-tab="income" hidden>
+        <div class="co-two">
+          {s_years}
+          {s_q}
+          <section class="co-wide" aria-labelledby="co-flow-t">
+            <h2 id="co-flow-t">Where revenue goes</h2>
+            {flow_sec}
+          </section>
+        </div>
+      </div>
+      <div class="co-pane" id="co-pane-balance" role="tabpanel" data-tab="balance" hidden>
+        <div class="co-two">
+          {s_cash}
+          {s_bs}
+          {s_sh}
+        </div>
+      </div>
+      <div class="co-pane" id="co-pane-price" role="tabpanel" data-tab="price" hidden>
+        <div class="co-two">
+          <section aria-labelledby="co-ctx-t">
+            <h2 id="co-ctx-t">Against the market</h2>
+            <p>{esc(name)} and the {bench_name} over the past year, both rebased to 100, each in its own currency.{spx_note}</p>
+            <div class="co-chart" id="co-ctx"></div>
+            <p class="key"><span><i class="k-solid"></i>{esc(name)}</span><span><i class="k-dash"></i>{bench_name}</span></p>
+            <p class="co-read" id="co-ctx-read" aria-live="polite"></p>
+            <p class="co-src">Yahoo Finance, daily closes to {day_med(d)}.</p>
+          </section>
+          {s_ret}
+          {s_risk}
+        </div>
+      </div>
+      {news_pane}
+      <div class="co-pane" id="co-pane-ahead" role="tabpanel" data-tab="ahead" hidden>
+        <section aria-labelledby="co-ahead-t">
+          <h2 id="co-ahead-t">Ahead</h2>
+          {co_ahead(cal, t, base)}
+        </section>
+      </div>
+      <div class="co-pane" id="co-pane-memo" role="tabpanel" data-tab="memo" hidden>
+        <section aria-labelledby="co-memo-t">
+          <h2 id="co-memo-t">Investment memo</h2>
+          <div class="co-gate">
+            <p>Coming with the Andra Markets subscription: a full memo on {esc(name)}, written for professionals.</p>
+            <ul>
+              <li>The thesis and what would change it</li>
+              <li>Segment by segment, with the model's full workings</li>
+              <li>Three scenarios with their assumptions</li>
+              <li>What to watch at the next results</li>
+            </ul>
+          </div>
+        </section>
+      </div>
       <p class="co-legal">For information only. Not investment advice.</p>
     </div>
   </div>
@@ -6298,7 +6337,7 @@ def companies_index(data):
       <p class="lede">{CO_TOTAL} companies: the S&amp;P 500 and the S&amp;P MidCap 400, the STOXX Europe 600 and the {MARKET_N['asia']} largest across the six Asian markets, the companies the earnings calendar follows, ranked by market value in dollars. Each has a page with its valuation, its peers, where its revenue goes and how the shares have done against the market. Search finds any other US-listed company too.</p>
     </header>
     <section class="co-globe" aria-labelledby="co-globe-h" hidden>
-      <div class="lens-h"><h2 class="visually-hidden" id="co-globe-h">The companies as a globe</h2><p class="lens-read" aria-live="polite"></p><p class="lens-stats"></p></div>
+      <div class="lens-h"><h2 class="visually-hidden" id="co-globe-h">The companies as a globe</h2><p class="lens-read" aria-live="polite"></p></div>
       <canvas class="lens" role="img" aria-label="A turning globe of the companies below, grouped by sector."></canvas>
       <script type="application/json" id="globe-data">{globe}</script>
     </section>
@@ -6792,7 +6831,10 @@ def fedrates_page(d):
     night = json.dumps({"night": f'../assets/us-night.jpg?v={ver("us-night.jpg")}', "day": f'../assets/earth-day.jpg?v={ver("earth-day.jpg")}',
                         "box": [-172, -28, -2, 80], "next": upcoming[0]["decision"] if upcoming else None, "goto": "fr-policy"},
                        separators=(",", ":")).replace("<", "\\u003c")
-    body = f"""<main id="main" class="page dd fr">
+    fr_tabs = "".join(f'<button type="button" role="tab" id="pg-tab-{k}" aria-controls="pg-{k}" aria-selected="{"true" if k == "policy" else "false"}" data-tab="{k}">{lab}</button>'
+                      for k, lab in (("policy", "Policy rate"), ("odds", "Next meetings"), ("curve", "Treasury curve"), ("macro", "Inflation and jobs"),
+                                     ("real", "Real yields"), ("about", "How it works")))
+    body = f"""<main id="main" class="page dd fr pgtabs">
   <div class="wrap dd__grid">
     <header class="page__head dd__head">
       <h1 class="page__title">Fed &amp; Rates</h1>
@@ -6805,23 +6847,28 @@ def fedrates_page(d):
         <script type="application/json">{night}</script>
       </div>
     </header>
+    <nav class="pg-tabs" role="tablist" aria-label="Sections of Fed &amp; Rates">{fr_tabs}</nav>
     <div class="dd__main fr__main">
-      <div class="fr__range dd__ctl"><div class="dd__cgroup"><span class="cl__glabel" id="fr-range-l">Range, for the charts over time</span>
+      <div class="fr__range dd__ctl pg-range"><div class="dd__cgroup"><span class="cl__glabel" id="fr-range-l">Range, for the charts over time</span>
         <div class="filters dd__ranges" role="group" aria-labelledby="fr-range-l">{ranges}</div></div></div>
-      {policy}{odds_p}{curve_p}{spreads}{macro}{real}
-    </div>
-    {side}
-    <div class="page__body dd__text">
+      <div class="pg-pane" id="pg-policy" role="tabpanel" data-tab="policy">{policy}</div>
+      <div class="pg-pane" id="pg-odds" role="tabpanel" data-tab="odds" hidden>{odds_p}</div>
+      <div class="pg-pane" id="pg-curve" role="tabpanel" data-tab="curve" data-ranged hidden>{curve_p}{spreads}</div>
+      <div class="pg-pane" id="pg-macro" role="tabpanel" data-tab="macro" data-ranged hidden>{macro}</div>
+      <div class="pg-pane" id="pg-real" role="tabpanel" data-tab="real" data-ranged hidden>{real}</div>
+      <div class="pg-pane" id="pg-about" role="tabpanel" data-tab="about" hidden><div class="page__body dd__text">
       <section aria-labelledby="fr-how"><h2 id="fr-how">How to read it</h2><p>The FOMC sets a target range for the overnight rate eight times a year. Fed funds futures settle on the average effective rate in their month, so the change from one month to the next shows what the market expects each meeting to do. A curve whose short end sits above its long end is inverted: both spreads above turned negative before most US recessions since the 1970s, with long and variable lags. The real yield is what a Treasury pays after inflation; the breakeven is the inflation rate at which inflation-protected and ordinary Treasuries pay the same.</p></section>
       <section aria-labelledby="fr-src"><h2 id="fr-src">Sources and method</h2><p>Treasury par yields and real yields from the US Treasury, with FRED as backup; FRED posts the curve a day later, so the Treasury's figures come first. Spreads, the fed funds rate, inflation, unemployment and breakevens from FRED. The target range from the Federal Reserve via FRED and the FOMC calendar from the Federal Reserve. Meeting probabilities are an Andra Markets calculation from CBOT 30-day fed funds futures, following the method CME Group publishes: each contract settles on its month's average effective rate, so the rate after a meeting is the month's implied rate with the days before the decision taken out. Futures carry a risk premium, so they are a guide to expectations, not a forecast. The futures and the intraday yield points refresh every 15 minutes while the NYSE is open; the rest once a day. Series older than two years are shown one point a week.</p><p>The night view at the top: night lights from Solar System Scope (CC BY 4.0), made from NASA imagery; the ground from NASA's Blue Marble. FOMC votes follow the committee's yearly rotation among the Reserve Banks.</p><p>For information only. Not investment advice.</p></section>
+    </div></div>
     </div>
+    {side}
   </div>
 </main>
 <script type="application/json" id="fr-data">{payload}</script>"""
     return shell(title="Fed &amp; Rates: Andra Markets",
                  desc="The Fed's policy rate and FOMC dates, meeting probabilities from fed funds futures, the Treasury curve, "
                       "2s10s and 3m10y spreads, inflation, unemployment and real rates. By Andra Markets.",
-                 body=body, home="../", base="../", path="fed-rates/", scripts=("fedrates.js", "fed-night.js"))
+                 body=body, home="../", base="../", path="fed-rates/", scripts=("fedrates.js", "fed-night.js", "page-tabs.js"))
 
 
 def moved_redirect(path, to, title, text):

@@ -230,7 +230,7 @@
   }
   function say() {
     var f = hover >= 0 ? hover : held;
-    if (f < 0) { read.innerHTML = "Last session · <b>" + UPS + "</b> rose · <b>" + DOWNS + "</b> fell · point at a company, click to open its page"; return; }
+    if (f < 0) { read.innerHTML = ""; return; }   // nothing written until a company is pointed at (owner, 3 Dec 2026)
     var c = CO[f], ties = mine[f].map(function (n) { var l = LINKS[n]; return [l[0] === f ? l[1] : l[0], l[2]]; }).sort(function (a, b) { return b[1] - a[1]; });
     read.innerHTML = "<b>" + esc(c[NAME]) + "</b> · " + esc(SEC[c[SECT]]) + ' · <span class="mv ' + (c[MOVE] >= 0 ? "mv--up" : "mv--down") + '">' + pct(c[MOVE]) + "</span>" +
       (ties.length ? " · moves with " + ties.slice(0, 4).map(function (x) { return esc(CO[x[0]][TICK]) + " " + (x[1] / 100).toFixed(2); }).join(", ") : " · no close companion") +
@@ -291,7 +291,6 @@
   }, { rootMargin: "60px" }).observe(cv);
 
   box.hidden = false;
-  stats.textContent = N.toLocaleString("en-US") + " companies · " + SEC.length + " sectors · " + LINKS.length.toLocaleString("en-US") + " ties · weekly returns, " + D.weeks + " weeks";
   cv.setAttribute("aria-label", "A turning globe of the " + N + " companies below, grouped by sector, with arcs between those whose weekly returns move together. " + UPS + " rose and " + DOWNS + " fell in the last session. Every company is also in the table under it.");
   cv.style.cursor = "grab";
   size(); lastW = cv.clientWidth; say();
