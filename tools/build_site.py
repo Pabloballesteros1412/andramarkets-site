@@ -1844,21 +1844,21 @@ def tools_map_page():
             return f'<li><a href="../lab/{slug}/">{next(t for t in LAB_TOOLS if t[0] == slug)[2]}</a></li>'
         return f'<li><a href="../simulators/{slug}/">{next(x for x in SIMULATORS if x[0] == slug)[1]}</a></li>'
 
-    def atom(key, name, noun, themes):
+    def atom(key, name, noun, themes, extra=""):
         n = sum(len(slugs) for _, _, slugs in themes)
         inner = "".join(f'<li data-key="{k}"><span class="atoms__theme">{label}</span><ol>{"".join(tool(x) for x in slugs)}</ol></li>'
                         for k, label, slugs in themes)
+        more = ", leagues" if extra else ""
         return (f'<li><a class="atoms__name" href="../{key}/">{name}</a>'
-                f'<p class="atoms__sub">{n} {noun}: {", ".join(label.lower() for _, label, _ in themes)}</p><ol>{inner}</ol></li>')
-    groups = atom("lab", "Lab", "tools", LAB_GROUPS) + atom("simulators", "Simulators", "simulators", SIM_GROUPS)
-    # Leagues, the third atom (owner, 3 Dec 2026: "añade una sección dentro del grupo tools que sea leagues"):
-    # its divisions on one orbit, the ways to play on the other
-    divs = "".join(f'<li><a href="../leagues/">{d}</a></li>' for d in LEAGUE_DIVISIONS)
-    play = "".join(f'<li><a href="../{h}">{n}</a></li>' for n, h in (("Today's session", "simulators/trading-simulator/?league=1"),
-                   ("Everyone", "leagues/?tab=all"), ("Private leagues", "leagues/?tab=priv"), ("Honours", "leagues/?tab=hon"), ("Your record", "leagues/?tab=rec")))
-    groups += (f'<li><a class="atoms__name" href="../leagues/">Leagues</a><p class="atoms__sub">Five divisions, a session a day: '
-               f'divisions, play</p><ol><li data-key="divisions"><span class="atoms__theme">Divisions</span><ol>{divs}</ol></li>'
-               f'<li data-key="play"><span class="atoms__theme">Play</span><ol>{play}</ol></li></ol></li>')
+                f'<p class="atoms__sub">{n} {noun}: {", ".join(label.lower() for _, label, _ in themes)}{more}</p><ol>{inner}{extra}</ol></li>')
+    # Leagues, an orbit of the Simulators atom (owner, 3 Dec 2026: "añade una sección dentro del grupo tools que sea
+    # leagues", then "tiene que ir en el mismo átomo que simulator"): the daily session and the league's tabs
+    leagues = ('<li data-key="leagues"><span class="atoms__theme">Leagues</span><ol>' + "".join(
+        f'<li><a href="../{h}">{t}</a></li>' for t, h in (("Today's session", "simulators/trading-simulator/?league=1"), ("Divisions", "leagues/"),
+                                                          ("Everyone", "leagues/?tab=all"), ("Private leagues", "leagues/?tab=priv"),
+                                                          ("Honours", "leagues/?tab=hon"))) + '</ol></li>')
+    groups = atom("lab", "Lab", "tools", LAB_GROUPS) + atom("simulators", "Simulators", "simulators", SIM_GROUPS, leagues)
+
     total = sum(len(t[4]) for t in TOOL_THEMES)
     body = f"""<main id="main" class="page">
   <div class="wrap">
