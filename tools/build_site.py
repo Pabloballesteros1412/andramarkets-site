@@ -3293,7 +3293,7 @@ def leagues_page():
     gaits = ", ".join(reversed(LEAGUE_DIVISIONS[1:]))
     body = f"""<main id="main" class="sim-page" data-base="../">
   <div class="wrap">
-    <div class="lg" id="lg" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}" data-play="../simulators/trading-simulator/?league=1" data-account="../account/" data-horse="../andra-horse.png" data-space="../assets/space.webp">
+    <div class="lg" id="lg" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}" data-play="../simulators/trading-simulator/?league=1" data-account="../account/" data-horse="../andra-horse.png" data-space="../assets/space.webp" data-share-api="{esc(PROFILE_API)}">
       <p class="dd__crumbs"><a href="../tools-map/">Tools</a> <span aria-hidden="true">/</span> <a href="../simulators/trading-simulator/">Trading Simulator</a> <span aria-hidden="true">/</span> Leagues</p>
       <header class="lg-hero">
         <div>
@@ -3433,38 +3433,6 @@ def leagues_page():
                  "tables for the day, the month and the year, and leagues among friends.", body=body,
                  home="../", base="../", path="leagues/", scripts=("league-api.js", "leagues.js"),
                  head=f'\n<link rel="stylesheet" href="../assets/leagues.css?v={ver("leagues.css")}">')
-
-
-def league_share_pages():
-    """leagues/s/<division>-<place>/: one small page for each place of each division, with its own share
-    image (tools/og_league.py), which sends the reader on to leagues/. A player shares the link to their
-    place from the Leagues page, so that the preview on a social network shows it. Skipped without Pillow."""
-    try:
-        import og_league
-    except Exception as e:  # noqa: BLE001  (a share image never stops the build)
-        print(f"league share pages skipped ({type(e).__name__}: {e})")
-        return 0
-    n = 0
-    for i, name in enumerate(LEAGUE_DIVISIONS, 1):
-        for place in range(1, 31):
-            slug = f"{name.lower()}-{place}"
-            zone = "up" if place <= 5 and i > 1 else "down" if place > 25 and i < 5 else ""
-            try:
-                og_league.render(name, place, 30, zone, OUT / "leagues" / "s" / slug / "og.jpg",
-                                 above=LEAGUE_DIVISIONS[i - 2] if i > 1 else "", below=LEAGUE_DIVISIONS[i] if i < 5 else "")
-            except Exception as e:  # noqa: BLE001
-                print(f"league share pages skipped ({type(e).__name__}: {e})")
-                return n
-            what = f"{og_league.ordinal(place)} of 30 in {name}"
-            body = (f'<main id="main" class="page"><div class="wrap"><header class="page__head"><h1 class="page__title">{what}</h1>'
-                    f'<p class="lede">A place in the week&#39;s table of the Andra Markets Leagues. <a class="link" href="../../">See the Leagues</a>.</p></header></div></main>'
-                    '<script>location.replace("../../");</script>')
-            (OUT / "leagues" / "s" / slug / "index.html").write_text(shell(
-                title=f"{what}: Andra Markets Leagues", desc=f"{what} this week, in the Andra Markets Leagues: the Trading Simulator's daily session as a league.",
-                body=body, home="../../../", base="../../../", path=f"leagues/s/{slug}/", scene=False, index=False,
-                og=(f"leagues/s/{slug}/og.jpg", f"{what} in the Andra Markets Leagues, over a field of stars.")))
-            n += 1
-    return n
 
 
 def sim_fed_page(sim):
@@ -7812,7 +7780,6 @@ def main():
                        ("account", account_page), ("leagues", leagues_page)):
         (OUT / slug).mkdir(exist_ok=True)
         (OUT / slug / "index.html").write_text(make())
-    league_share_pages()
     for i, rec in enumerate(notes):
         newer = notes[i - 1] if i > 0 else None
         older = notes[i + 1] if i + 1 < len(notes) else None

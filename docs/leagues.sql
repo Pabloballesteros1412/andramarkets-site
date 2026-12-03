@@ -536,3 +536,23 @@ revoke execute on function public.league_is_admin(), public.league_extra(), publ
   public.league_expel(uuid, text), public.league_admin_ban(text, boolean) from public, anon, authenticated;
 grant execute on function public.league_extra(), public.league_profile(text), public.league_honours() to anon, authenticated;
 grant execute on function public.league_expel(uuid, text), public.league_admin_ban(text, boolean) to authenticated;
+
+-- A player's place this week, for the share card (the Edge Function "league-card" draws it).
+create or replace function public.league_card(h text) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare p public.league_players; w date := date_trunc('week', public.league_today())::date; s public.league_groups; r record;
+begin
+  select * into p from public.league_players where handle_key = lower(btrim(coalesce(h, ''))) and not bot and not banned;
+  if p.id is null then return null; end if;
+  select * into s from public.league_groups where week = w and player_id = p.id;
+  if s.player_id is null then
+    return jsonb_build_object('handle', p.handle, 'division', p.division, 'place', 0, 'of', 30, 'pts', 0, 'played', 0, 'week', extract(week from w)::int);
+  end if;
+  select t.place, t.n, t.pts, t.played into r from (
+    select g.player_id, x.pts, x.played, row_number() over (order by (x.played > 0) desc, x.pts desc, q.created_at, q.id) place, count(*) over () n
+    from public.league_groups g join public.league_week_table(w, w + 6) x on x.player_id = g.player_id join public.league_players q on q.id = g.player_id
+    where g.week = w and g.division = s.division and g.grp = s.grp) t where t.player_id = p.id;
+  return jsonb_build_object('handle', p.handle, 'division', s.division, 'place', r.place, 'of', r.n, 'pts', r.pts, 'played', r.played, 'week', extract(week from w)::int);
+end $$;
+revoke execute on function public.league_card(text) from public, anon, authenticated;
+grant execute on function public.league_card(text) to service_role;

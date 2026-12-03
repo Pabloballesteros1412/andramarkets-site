@@ -6,10 +6,10 @@
   var root = document.getElementById("lg"), L = window.AndraLeague;
   if (!root || !L || !L.ready) return;
   var DIV = { 1: "Andra", 2: "Gallop", 3: "Canter", 4: "Trot", 5: "Walk" }, MINUS = "−", DASH = "—";
-  var PLAY = root.getAttribute("data-play"), ACCOUNT = root.getAttribute("data-account"), HORSE = root.getAttribute("data-horse"), SPACE = root.getAttribute("data-space");
+  var PLAY = root.getAttribute("data-play"), ACCOUNT = root.getAttribute("data-account"), HORSE = root.getAttribute("data-horse"), SPACE = root.getAttribute("data-space"), SHARE = root.getAttribute("data-share-api") || "";
   var X = { admin: false, banned: false, winner: null }, PROF = null, HON = null, REP = null, repSym = "SPX";
   var S = null, tab = "div", per = "day", lper = "week", lid = null, MINE = null, ALL = null, shareKind = "week";
-  var params = new URLSearchParams(location.search), joinCode = params.get("join");
+  var params = new URLSearchParams(location.search), joinCode = params.get("join"), openProf = params.get("p");
 
   function $(n) { return root.querySelector('[data-l="' + n + '"]'); }
   function all(q) { return [].slice.call(root.querySelectorAll(q)); }
@@ -355,8 +355,8 @@
       b.setAttribute("aria-pressed", k === shareKind ? "true" : "false");
     });
     drawCard().then(function (d) {
-      // the week's place has a page of its own, whose preview on a network shows the place and the division
-      var me = mine(), url = location.origin + location.pathname + (shareKind === "week" && me && me.place <= 30 ? "s/" + DIV[S.group.division].toLowerCase() + "-" + me.place + "/" : ""), t = encodeURIComponent(d.text), u = encodeURIComponent(url);
+      // the week's place is shared through a short link whose preview on a network is this card, drawn by the server
+      var url = shareKind === "week" && SHARE ? SHARE + "/l/" + encodeURIComponent(S.player.handle) : location.origin + location.pathname, t = encodeURIComponent(d.text), u = encodeURIComponent(url);
       $("netX").href = "https://twitter.com/intent/tweet?text=" + t + "&url=" + u;
       $("netLi").href = "https://www.linkedin.com/sharing/share-offsite/?url=" + u;
       $("netWa").href = "https://wa.me/?text=" + encodeURIComponent(d.text + " " + url);
@@ -386,6 +386,7 @@
     return L.rpc("league_state", {}).then(function (a) {
       if (!a || a.error || !a.group) { $("sub").textContent = why(a || {}); return; }
       S = a; root.classList.add("lg-ready"); render();
+      if (openProf) { var op = openProf; openProf = null; go("rec"); loadProfile(op); }
       L.rpc("league_extra", {}).then(function (x) { if (x && !x.error) { X = x; render(); if (X.banned) status(WHY.banned); } });
       // a session started and never finished (a closed tab) is scored by the server once its time has run out
       if (S.player && S.today && S.today.started && !S.today.played && !load.asked) { load.asked = true; L.play({ action: "finish" }).then(function (f) { if (f && f.ok) load(); }); }

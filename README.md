@@ -533,9 +533,15 @@ same Supabase project, both already applied:
 - **Administrators** are the rows of `league_admins` (a user id each). Add one
   in the SQL Editor: `insert into public.league_admins select id from
   auth.users where email = '...'`.
-- **Share pages:** the build writes `leagues/s/<division>-<place>/` (150 small
-  pages, each with its own image from `tools/og_league.py`) so that a shared
-  place shows in a network's preview.
+- **Sharing a place:** the Leagues page shares the week's place through the
+  Worker (`worker/src/index.js`, route `/l/<public name>`): a small page whose
+  preview on a social network is the player's card, and which sends a reader on
+  to their record. The card is drawn by a second Edge Function, `league-card`
+  (`supabase/functions/league-card/`, JWT verification off, open to anyone):
+  `card.js` lays it out, the same card as the page's "Share your place", and
+  it is rendered to a PNG with the site's `assets/league-card.jpg` and
+  `assets/fonts/inter-latin-<weight>.ttf` (fixed-weight copies of the site's
+  Inter, made with fontTools; the OFL is beside them).
 
 To change either, edit the file and apply it again (the SQL in the SQL Editor;
 the function with `supabase functions deploy league --no-verify-jwt`, after
