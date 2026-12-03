@@ -64,3 +64,6 @@ __pycache__/
 # esbuild for the deploy-time minify (tools/minify/package.json)
 tools/minify/node_modules/
 /hedge-fund-data/
+
+# Filing text written for manual reading (scripts/filings/run.py --manual).
+/data/filings-manual/_text/
