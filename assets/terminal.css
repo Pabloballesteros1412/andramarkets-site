@@ -347,3 +347,9 @@
 .term.inv .left{overflow:hidden}
 .term.inv .left .pn:first-child{flex:1 1 0;min-height:150px;overflow:auto}
 .term.inv .left .pn:first-child .phd{position:sticky;top:0;z-index:1}
+/* the chart on a light ground (owner, 3 Dec 2026; DESIGN.md, The terminal): the plot, its read-out, the indicator panes and the small charts */
+.term.chart-light .plot,.term.chart-light .subs,.term.chart-light .mini{background:#fff}
+.term.chart-light .vals,.term.chart-light .vals .head,.term.chart-light .vals .head b,.term.chart-light .vals span{color:#131722}
+.term.chart-light .vals .tup{color:#089981}.term.chart-light .vals .tdn{color:#f23645}
+.term.chart-light .mini .mhd,.term.chart-light .mini .mhd b,.term.chart-light .mini .mhd span{color:#131722}
+.term.chart-light .mini .mhd .tup{color:#089981}.term.chart-light .mini .mhd .tdn{color:#f23645}.term.chart-light .mini .mhd .mut{color:#787b86}
