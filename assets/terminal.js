@@ -148,13 +148,13 @@ function fill(k,sd,q,price,tag,o={}){
   if(!o.srv&&Math.abs(u1)>Math.abs(p.u)+1e-9&&g1>MAXLEV*eq+1){toast('Order rejected',`${k}: not enough buying power for ${fmt(q)}.`,true);beep(220,.15);return false}
   let res=null;const fee=Math.max(1,q*price*COMM);
   if(p.u===0||Math.sign(p.u)===sd){if(p.u===0){p.d0=day;p.note=o.note||''}p.avg=(p.avg*Math.abs(p.u)+price*q)/(Math.abs(p.u)+q)}
-  else{const c=Math.min(q,Math.abs(p.u));res=(price-p.avg)*c*Math.sign(p.u);realised+=res;trades.unshift({k,sd:Math.sign(p.u),q:c,entry:p.avg,exit:price,d0:p.d0,d1:day,res,note:p.note||'',how:tag,w:c*p.avg/Math.max(1,eq)});if(q>Math.abs(p.u)+1e-9){p.avg=price;p.d0=day;p.note=o.note||'';p.sl=p.tp=p.trail=null}}
+  else{const c=Math.min(q,Math.abs(p.u));res=(price-p.avg)*c*Math.sign(p.u);realised+=res;trades.unshift({k,sd:Math.sign(p.u),q:c,entry:p.avg,exit:price,d0:p.d0,d1:day,res,note:p.note||'',how:tag,w:c*p.avg/Math.max(1,eq)});if(q>Math.abs(p.u)+1e-9){p.avg=price;p.d0=day;p.note=o.note||'';p.sl=p.tp=p.tp1=p.trail=null}}
   p.u=Math.abs(u1)<1e-9?0:u1;cash-=sd*q*price+fee;fees+=fee;
-  if(p.u===0){p.avg=0;p.sl=p.tp=p.trail=null}else if(Math.sign(p.u)===sd){if(o.sl)p.sl=o.sl;if(o.tp)p.tp=o.tp}
+  if(p.u===0){p.avg=0;p.sl=p.tp=p.tp1=p.trail=null}else if(Math.sign(p.u)===sd){if(o.sl)p.sl=o.sl;if(o.tp)p.tp=o.tp;if(o.tp1){p.tp1=o.tp1;p.tp1p=o.tp1p||.5}}
   if(o.oco)for(let i=WO.length-1;i>=0;i--)if(WO[i].k===k&&WO[i].oco&&WO[i]!==o)WO.splice(i,1);
   const id='AM-'+String(++oid).padStart(4,'0');
-  fills.unshift({id,d:day,t:hhmm(),k,sd,q,price,tag,res,fee});
-  toast(`${id} filled`,`${sd>0?'Bought':'Sold'} ${fmt(q)} ${k} at ${F(k,price)}${tag!=='MKT'?' · '+tag:''}`);beep(sd>0?880:660);dirty=true;return true}
+  const mid=px(k),slip=Math.max(0,(price-mid)*sd)*q;fills.unshift({id,d:day,t:hhmm(),k,sd,q,price,tag,res,fee,slip});
+  toast(`${id} filled`,`${sd>0?'Bought':'Sold'} ${fmt(q)} ${k} at ${F(k,price)}${tag!=='MKT'?' · '+tag:''}${slip>0?` · ${F(k,Math.abs(price-mid))} from the last price`:''}`);beep(sd>0?880:660);dirty=true;return true}
 function place(o){
   if(!playing||over)return 'The market is closed.';
   const p=px(o.k),sd=o.sd,rej='Rejected: not enough buying power.';
@@ -176,7 +176,7 @@ function check(){
     if(at!=null){WO.splice(WO.indexOf(o),1);if(fill(o.k,sd,o.q,at,o.ot,o))hold=true}}
   SY.forEach(s=>{const q=P[s.k];if(!q.u)return;const p=px(s.k),L=q.u>0;
     if(q.trail){const n=L?p-q.trail:p+q.trail;q.sl=q.sl==null?n:L?Math.max(q.sl,n):Math.min(q.sl,n)}
-    if(q.sl&&(L?p<=q.sl:p>=q.sl)){closePos(s.k,'SL',p*(1-Math.sign(q.u)*SLIP));hold=true}else if(q.tp&&(L?p>=q.tp:p<=q.tp)){closePos(s.k,'TP',q.tp);hold=true}});
+    if(q.sl&&(L?p<=q.sl:p>=q.sl)){closePos(s.k,'SL',p*(1-Math.sign(q.u)*SLIP));hold=true}else if(q.tp1&&(L?p>=q.tp1:p<=q.tp1)){const part=q.tp1p||.5,at=q.tp1;q.tp1=null;closePos(s.k,'TP1',at,part);hold=true}else if(q.tp&&(L?p>=q.tp:p<=q.tp)){closePos(s.k,'TP',q.tp);hold=true}});
   for(let i=alerts.length-1;i>=0;i--){const a=alerts[i],p=px(a.k);if(a.up?p>=a.price:p<=a.price){alerts.splice(i,1);toast('Price alert',`${a.k} ${a.up?'rose to':'fell to'} ${F(a.k,a.price)}.`);beep(1040,.1,2);hold=true;alertHit=true}}
   const g=gross(),eq=equity();if(g>0){maxLev=Math.max(maxLev,g/eq);if(eq/g<.25){called=true;toast('MARGIN CALL','Equity under 25% of your positions: everything was closed.',true);beep(200,.3);flatten()}}
 }
@@ -263,7 +263,7 @@ function draw(){
   // position, stops, working orders and alerts: lines you can drag
   lines=[];
   const hl=(v,col,txt,dash,kind,ref)=>{if(v==null||v<lo||v>hi)return;const y=Math.round(Y(v))+.5;ctx.strokeStyle=col;ctx.lineWidth=1;ctx.setLineDash(dash);ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(pw,y);ctx.stroke();ctx.setLineDash([]);ctx.font='600 10px Inter, sans-serif';const w=ctx.measureText(txt).width+10;ctx.fillStyle=C('#000');ctx.fillRect(pw-w-4,y-8,w,16);ctx.strokeRect(pw-w-4+.5,y-8+.5,w-1,15);ctx.fillStyle=col;ctx.textAlign='left';ctx.textBaseline='middle';ctx.fillText(txt,pw-w+1,y+.5);if(kind)lines.push({y,kind,ref})};
-  if(q.u){hl(q.avg,C('#f2f3f3'),`${q.u>0?'LONG':'SHORT'} ${fmt(Math.abs(q.u))} @ ${f(q.avg)}  ${usdS(q.u*(p-q.avg))}`,[6,3]);hl(q.sl,C('#ff4b52'),(q.trail?'TRAIL ':'SL ')+f(q.sl||0),[2,3],'sl',q);hl(q.tp,C('#1fd27a'),'TP '+f(q.tp||0),[2,3],'tp',q)}
+  if(q.u){hl(q.avg,C('#f2f3f3'),`${q.u>0?'LONG':'SHORT'} ${fmt(Math.abs(q.u))} @ ${f(q.avg)}  ${usdS(q.u*(p-q.avg))}`,[6,3]);hl(q.sl,C('#ff4b52'),(q.trail?'TRAIL ':'SL ')+f(q.sl||0),[2,3],'sl',q);hl(q.tp,C('#1fd27a'),'TP '+f(q.tp||0),[2,3],'tp',q);if(q.tp1)hl(q.tp1,C('#1fd27a'),`TP1 ${Math.round((q.tp1p||.5)*100)}% `+f(q.tp1),[2,3],'tp1',q)}
   WO.forEach(o=>{if(o.k===k)hl(o.price,C('#a3a8aa'),`${o.sd>0?'BUY':'SELL'} ${o.ot==='STL'?'STP-L':o.ot==='TRL'?'TRAIL':o.ot} ${fmt(o.q)} @ ${f(o.price)}`,[4,3],o.ot==='TRL'?null:'wo',o)});
   alerts.forEach(a=>{if(a.k===k)hl(a.price,C('#e8d45c'),'ALERT '+f(a.price),[1,3],'al',a)});
   // the price now: its tag on the price axis alone, with no line across the chart (owner, 2 Dec 2026)
@@ -355,13 +355,13 @@ $('plot').addEventListener('pointerdown',e=>{if(e.target!==cv||!view||!ready||e.
   const reach=e.pointerType==='mouse'?6:20,ln=lines.filter(l=>Math.abs(l.y-y)<reach).sort((p,q)=>Math.abs(p.y-y)-Math.abs(q.y-y))[0];if(ln){drag={kind:'line',ln};return}
   selDraw=hitDraw(x,y);drag={kind:'pan',x0:x,s0:view.startI,moved:false};redraw()});
 $('plot').addEventListener('pointermove',e=>{const {x,y}=where(e);hoverX=x;hoverY=y;
-  if(drag&&view){if(drag.kind==='line'){const v=view.vOf(y),l=drag.ln;if(l.kind==='wo'||l.kind==='al')l.ref.price=v;else if(l.kind==='sl'){l.ref.sl=v;l.ref.trail=null}else l.ref.tp=v;drag.moved=true;dirty=true}
+  if(drag&&view){if(drag.kind==='line'){const v=view.vOf(y),l=drag.ln;if(l.kind==='wo'||l.kind==='al')l.ref.price=v;else if(l.kind==='sl'){l.ref.sl=v;l.ref.trail=null}else if(l.kind==='tp1')l.ref.tp1=v;else l.ref.tp=v;drag.moved=true;dirty=true}
     else{const dx=x-drag.x0;if(Math.abs(dx)>3)drag.moved=true;if(drag.moved){follow=false;vStart=drag.s0-dx/view.pw*view.span;syncRange()}}}
   if(draft&&view)draft.cur={i:view.iOf(x),v:view.vOf(y)};
   if(tool==='cursor'&&!drag)$('plot').style.cursor=lines.some(l=>Math.abs(l.y-y)<6)&&x<(view?view.pw:0)?'ns-resize':'crosshair';
   redraw()});
 const endDrag=e=>{if(!drag)return;const {x,y}=where(e);
-  if(drag.kind==='line'&&drag.moved){const l=drag.ln;if(l.kind==='al')l.ref.up=l.ref.price>px(sel);toast('Moved',`${l.kind==='sl'?'Stop loss':l.kind==='tp'?'Take profit':l.kind==='al'?'Alert':'Order'} now at ${F(sel,l.kind==='sl'?l.ref.sl:l.kind==='tp'?l.ref.tp:l.ref.price)}`)}
+  if(drag.kind==='line'&&drag.moved){const l=drag.ln;if(l.kind==='al')l.ref.up=l.ref.price>px(sel);toast('Moved',`${l.kind==='sl'?'Stop loss':l.kind==='tp'?'Take profit':l.kind==='tp1'?'First target':l.kind==='al'?'Alert':'Order'} now at ${F(sel,l.kind==='sl'?l.ref.sl:l.kind==='tp'?l.ref.tp:l.kind==='tp1'?l.ref.tp1:l.ref.price)}`)}
   if(drag.kind==='pan'&&!drag.moved&&selDraw<0&&otype!=='MKT'&&otype!=='TRL'&&view&&x<view.pw){$('opx').value=view.vOf(y).toFixed(DP[sel]);ticket()}
   drag=null;redraw()};
 $('plot').addEventListener('pointerup',endDrag);$('plot').addEventListener('pointercancel',()=>{drag=null});
@@ -406,7 +406,7 @@ function ui(now){
   ticket();
   if(dirty){dirty=false;
     $('nOrd').textContent=WO.length||'';TP('ord').innerHTML=WO.length?`<table class="tgr"><thead><tr><th>Order</th><th>Placed</th><th>Market</th><th>Side</th><th>Type</th><th class="rt">Qty</th><th class="rt">Price</th><th>Valid</th><th>OCO</th><th></th></tr></thead><tbody>${WO.map((o,i)=>`<tr><td class="mut">${o.id}</td><td class="mut">${when(o.d)}</td><td><b>${o.k}</b></td><td>${o.sd>0?'Buy':'Sell'}</td><td>${OTN[o.ot]}${o.ot==='STL'?' → '+F(o.k,o.limit):o.ot==='TRL'?' by '+F(o.k,o.dist):''}</td><td class="rt">${fmt(o.q)}</td><td class="rt">${F(o.k,o.price)}</td><td>${o.tif}</td><td>${o.oco?'Yes':'—'}</td><td class="rt"><button class="x" data-cancel="${i}">Cancel</button></td></tr>`).join('')}</tbody></table>`:'<p class="empty">No working orders. Limit, stop and trailing orders wait here until the price reaches them; drag their line on the chart to change the price.</p>';
-    $('nFil').textContent=fills.length||'';TP('fil').innerHTML=fills.length?`<table class="tgr"><thead><tr><th>Order</th><th>When</th><th>Market</th><th>Side</th><th>Type</th><th class="rt">Qty</th><th class="rt">Price</th><th class="rt">Value</th><th class="rt">Fee</th><th class="rt">Result</th></tr></thead><tbody>${fills.map(x=>`<tr><td class="mut">${x.id}</td><td class="mut">${INTRA?x.t:when(x.d)+' '+x.t}</td><td><b>${x.k}</b></td><td>${x.sd>0?'Buy':'Sell'}</td><td>${x.tag}</td><td class="rt">${fmt(x.q)}</td><td class="rt">${F(x.k,x.price)}</td><td class="rt">${usd(x.q*x.price,0)}</td><td class="rt">${usd(x.fee)}</td><td class="rt">${x.res==null?'—':mvU(x.res)}</td></tr>`).join('')}</tbody></table>`:'<p class="empty">No fills yet.</p>';
+    $('nFil').textContent=fills.length||'';TP('fil').innerHTML=fills.length?`<table class="tgr"><thead><tr><th>Order</th><th>When</th><th>Market</th><th>Side</th><th>Type</th><th class="rt">Qty</th><th class="rt">Price</th><th class="rt">Value</th><th class="rt">Fee</th><th class="rt" title="What the spread and any slippage cost against the last price">Spread, slip</th><th class="rt">Result</th></tr></thead><tbody>${fills.map(x=>`<tr><td class="mut">${x.id}</td><td class="mut">${INTRA?x.t:when(x.d)+' '+x.t}</td><td><b>${x.k}</b></td><td>${x.sd>0?'Buy':'Sell'}</td><td>${x.tag}</td><td class="rt">${fmt(x.q)}</td><td class="rt">${F(x.k,x.price)}</td><td class="rt">${usd(x.q*x.price,0)}</td><td class="rt">${usd(x.fee)}</td><td class="rt mut">${x.slip==null?'—':usd(x.slip)}</td><td class="rt">${x.res==null?'—':mvU(x.res)}</td></tr>`).join('')}</tbody></table>`:'<p class="empty">No fills yet.</p>';
     $('nTrd').textContent=trades.length||'';TP('trd').innerHTML=trades.length?`<table class="tgr"><thead><tr><th>Market</th><th>Side</th><th class="rt">Qty</th><th class="rt">Entry</th><th class="rt">Exit</th><th>Opened</th><th class="rt">${INTRA?'Bars':'Days'}</th><th>Exit by</th><th class="rt">Result</th><th>Journal</th></tr></thead><tbody>${trades.map((t,i)=>`<tr><td><b>${t.k}</b></td><td><span class="${t.sd>0?'tagL':'tagS'}">${t.sd>0?'LONG':'SHORT'}</span></td><td class="rt">${fmt(t.q)}</td><td class="rt">${F(t.k,t.entry)}</td><td class="rt">${F(t.k,t.exit)}</td><td class="mut">${when(t.d0)}</td><td class="rt">${t.d1-t.d0}</td><td>${t.how}</td><td class="rt">${mvU(t.res)}</td><td><input data-note="${i}" value="${esc(t.note)}" placeholder="Why did you take it? What did you learn?" maxlength="120"></td></tr>`).join('')}</tbody></table>`:'<p class="empty">Closed trades land here with their result and your note. Write why you took each one: the review reads them back to you.</p>'}
 }
 // the day's calendar (invented sessions): a word before the news that matters, the figure when it comes out
@@ -429,7 +429,7 @@ function drawAcct(){const c=$('cvA'),g=c.getContext('2d'),W=c.clientWidth,H=c.cl
   let pk=-1,dd=0;e.forEach(v=>{pk=Math.max(pk,v);dd=Math.min(dd,v/pk-1)});const w=trades.filter(t=>t.res>0).length;
   $('accKv').innerHTML=[['Equity',usd(e[e.length-1])],['Deepest fall',mv(dd*100,1)],['Commissions',usd(fees)],['Interest and borrow',mvU(fin)],['Closed trades',trades.length?`${w} of ${trades.length} at a gain`:'—'],['Highest leverage',fmt(maxLev)+'×']].map(([a,v])=>`<dt>${a}</dt><dd>${v}</dd>`).join('')}
 function num(id){const v=parseFloat($(id).value.replace(/,/g,''));return isFinite(v)&&v>0?v:null}
-function build(){const a=num('opx'),o={k:sel,sd:side,q:num('qty'),ot:otype,tif,oco:$('oco').checked,sl:num('osl'),tp:num('otp')};if(otype==='TRL')o.dist=a;else if(otype!=='MKT')o.price=a;if(otype==='STL')o.limit=num('olm');return o}
+function build(){const a=num('opx'),o={k:sel,sd:side,q:num('qty'),ot:otype,tif,oco:$('oco').checked,sl:num('osl'),tp:num('otp'),tp1:num('otp1'),tp1p:+$('otp1p').value/100};if(otype==='TRL')o.dist=a;else if(otype!=='MKT')o.price=a;if(otype==='STL')o.limit=num('olm');return o}
 function valid(o){if(!playing||over)return 'The market is closed.';if(!(o.q>0))return 'Enter a quantity.';if(o.ot==='TRL'&&!(o.dist>0))return 'Enter the trailing distance.';if(o.ot!=='MKT'&&o.ot!=='TRL'&&!(o.price>0))return 'Enter a price.';if(o.ot==='STL'&&!(o.limit>0))return 'Enter the limit price.';return ''}
 const descr=o=>`${o.sd>0?'Buy':'Sell'} ${fmt(o.q||0)} ${o.k} ${o.ot==='MKT'?'at market':o.ot==='TRL'?'trailing by '+(o.dist?F(o.k,o.dist):''):OTN[o.ot]+' '+(o.price?F(o.k,o.price):'')}`;
 function ticket(){
@@ -440,7 +440,7 @@ function ticket(){
 function setType(t){if(!ready)return;otype=t;root.querySelectorAll('[data-ot]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ot===t));$('opx').disabled=t==='MKT';$('olmRow').hidden=t!=='STL';
   $('pxLab').textContent={MKT:'Price',LMT:'Limit price',STP:'Stop price',STL:'Stop price',TRL:'Trail by'}[t];const p=px(sel);
   $('opx').value=t==='MKT'?'':t==='TRL'?(ind(sel).atr[Math.max(0,LAST()-1)]*2||p*.02).toFixed(DP[sel]):p.toFixed(DP[sel]);if(t==='STL')$('olm').value=p.toFixed(DP[sel]);$('opx').placeholder=t==='MKT'?'market':''}
-function submit(o){const e=place(o);$('err').textContent=e||'';if(!e){$('osl').value='';$('otp').value=''}frame0()}
+function submit(o){const e=place(o);$('err').textContent=e||'';if(!e){$('osl').value='';$('otp').value='';$('otp1').value=''}frame0()}
 function send(){sendO(build())}
 function sendO(o){const e=valid(o);$('err').textContent=e;if(e)return;if($('one').checked){submit(o);return}
   pend=o;const p=px(o.k),val=o.q*(o.price||p);$('dlgT').textContent=descr(o);
@@ -650,6 +650,8 @@ function saveLayout(){if(!ready)return;const o={one:$('one').checked};LAYA.forEa
 function loadLayout(){let o=null;try{o=JSON.parse(localStorage.getItem(LAYK))}catch(e){}if(!o)return;
   LAYA.forEach(a=>{if(o[a]==null||(a==='sp'&&LIVE))return;const b=root.querySelector(`[data-${a}="${o[a]}"]:not([hidden])`);if(b&&b.getAttribute('aria-pressed')!=='true')b.click()});if(o.one!=null)$('one').checked=o.one}
 root.addEventListener('click',e=>{if(e.target===$('one')||e.target.closest(LAYA.map(a=>`[data-${a}]`).join(',')))setTimeout(saveLayout,0)});
+function breakeven(){const q=P[sel];if(!ready||!q||!q.u){toast('No position',`Nothing open in ${sel}`);return}q.sl=q.avg;q.trail=null;toast('Stop to breakeven',`${sel} stop at ${F(sel,q.avg)}`);dirty=true;frame0()}
+$('beBtn').onclick=breakeven;
 // the keys (owner-approved mock, 3 Dec 2026): ? lists them all
 const keysOpen=v=>{$('keysOv').hidden=!v;if(v)$('keysX').focus()};
 $('keysBtn').onclick=()=>keysOpen(true);$('keysX').onclick=()=>keysOpen(false);
@@ -671,7 +673,7 @@ addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea')||!$(
   else if(k==='b')keyOrder(1);else if(k==='s')keyOrder(-1)
   else if(k==='x'){flatten();toast('Closed','Every position closed and every order cancelled');frame0()}
   else if(k==='c'){if(WO.length){WO.length=0;toast('Cancelled','Every working order');dirty=true;frame0()}}
-  else if(k==='e'){const q=P[sel];if(ready&&q&&q.u){q.sl=q.avg;q.trail=null;toast('Stop to breakeven',`${sel} stop at ${F(sel,q.avg)}`);dirty=true;frame0()}}
+  else if(k==='e')breakeven()
   else if(k==='r'){const q=P[sel];if(ready&&q&&q.u)keyOrder(-Math.sign(q.u),Math.abs(q.u)*2)}
   else if(k==='t')setTool('trend');else if(k==='h')setTool('hline');else if(k==='f')setTool('fib');else if(k==='m')setTool('ruler');else if(k==='g')setTool('rect')
   else if(k==='l')setLight(!light)

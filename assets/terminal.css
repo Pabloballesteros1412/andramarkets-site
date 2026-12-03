@@ -378,3 +378,8 @@
 .term .rstats2 h4{font-size:11px;color:var(--ink-3);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}
 .term .rstats2 svg{width:100%;height:auto;display:block;color:var(--ink)}
 .term .rstats2 svg text{font:500 11px Inter,sans-serif;fill:currentColor}.term .rstats2 svg .tup{fill:var(--up)}.term .rstats2 svg .tdn{fill:var(--down)}.term .rstats2 svg .mut{fill:var(--ink-3)}
+/* the first target and breakeven in the ticket */
+.term .fl2{display:flex;gap:4px;min-width:0}.term .fl2 input{min-width:0;flex:1}
+.term .fl2 select{background:var(--panel-2);border:1px solid var(--line-2);color:var(--ink-2);padding:0 4px}
+.term .tick .be{width:100%;margin:2px 0 6px;display:flex;justify-content:center;gap:8px;align-items:center}
+.term .tick .be kbd{font:inherit;font-size:11px;border:1px solid var(--line-2);padding:0 5px;color:var(--ink-3)}

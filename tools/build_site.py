@@ -3247,12 +3247,14 @@ def terminal_page(kind, sim):
         <label class="fl"><span data-t="pxLab">Price</span><input data-t="opx" inputmode="decimal" disabled placeholder="market"></label>
         <label class="fl" data-t="olmRow" hidden><span>Limit price</span><input data-t="olm" inputmode="decimal"></label>
         <label class="fl"><span>Stop loss</span><input data-t="osl" inputmode="decimal" placeholder="none"></label>
+        <label class="fl"><span>First target</span><span class="fl2"><input data-t="otp1" inputmode="decimal" placeholder="none" aria-label="First target price"><select data-t="otp1p" aria-label="Part closed at the first target"><option value="25">25%</option><option value="50" selected>50%</option><option value="75">75%</option></select></span></label>
         <label class="fl"><span>Take profit</span><input data-t="otp" inputmode="decimal" placeholder="none"></label>
         <div class="opts">
           <div class="seg" role="group" aria-label="Time in force"><button type="button" data-tif="GTC" aria-pressed="true" title="Good till cancelled">GTC</button><button type="button" data-tif="DAY" aria-pressed="false" title="Cancelled at the session's close">DAY</button></div>
           <label title="When this order fills, cancel your other OCO orders in this market"><input type="checkbox" data-t="oco">OCO</label>
           <label title="Send orders without the confirmation window"><input type="checkbox" data-t="one">One-click</label>
         </div>
+        <button type="button" class="kbtn be" data-t="beBtn" title="Move the stop of this market's position to its entry price (E)">Stop to breakeven <kbd>E</kbd></button>
         <dl class="sum" data-t="sum"></dl>
         <div class="err" data-t="err" role="status"></div>
         <button type="button" class="go buy" data-t="send">Buy</button>
