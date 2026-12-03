@@ -3033,6 +3033,7 @@ TERM_TOOLS = (("cursor", "Cursor: drag to move the chart, wheel to zoom, drag an
               ("chan", "Channel: two clicks for the line, a third for its width", '<path d="M1 11L11 2M5 14L15 5"/>'),
               ("fib", "Fibonacci retracement: two clicks", '<path d="M1 3h14M1 6.5h14M1 9h14M1 13h14"/>'),
               ("rect", "Rectangle: two clicks", '<rect x="2.5" y="4" width="11" height="8"/>'),
+              ("ruler", "Ruler: two clicks, or M: the move in points, percent, bars and time", '<path d="M2 11L11 2l3 3-9 9z"/><path d="M5 8l1.5 1.5M7 6l1 1M9 4l1.5 1.5"/>'),
               ("text", "Text: click, type, Enter", '<path d="M3 4V3h10v1M8 3v10M6 13h4"/>'),
               None,
               ("alert", "Price alert: one click", '<path d="M4 11V7a4 4 0 018 0v4l1 1.5H3zM6.5 14h3"/>'))
@@ -3090,9 +3091,9 @@ def terminal_page(kind, sim):
                 "you are asked which day it was; then a review sets your session against holding the S&amp;P 500 from the open, "
                 "a 200-bar rule, every market in equal parts and 1,000 random traders who take your trades again at random "
                 "times: beat 900 of them and it was skill."),
-               ("Keys: space pauses, the right arrow steps one bar, B and S pick the side, Enter sends the order, F flattens, "
-                "X gives the chart the screen, C opens the command line, 1 to 6 set the speed, from a bar every 20 seconds to 25 "
-                "a second. With Auto-pause on, the clock stops whenever a working order, a stop or a target fills or an alert "
+               ("Keys: press ? for the full list. Space pauses, the right arrow steps one bar, B buys and S sells at market, X closes everything, "
+                "C cancels every order, E moves the stop to breakeven, T, H, F, M and G draw, Z gives the chart the screen, / opens the command line, 1 to 8 set the speed. "
+                " With Auto-pause on, the clock stops whenever a working order, a stop or a target fills or an alert "
                 "goes off. To trade years of history a day at a time, see Trade the History. For information and education "
                 "only. Not investment advice.")]
     elif kind == "trading":
@@ -3118,8 +3119,8 @@ def terminal_page(kind, sim):
                 "benchmark alike. At the close you are asked which years these were; then the chart shows its real dates and a review sets "
                 "your session against holding the S&amp;P 500, a 200-day rule, every market in equal parts and 1,000 random traders "
                 "who take your trades again on random days: beat 900 of them and it was skill."),
-               ("Keys: space pauses, the right arrow steps one session, B and S pick the side, Enter sends the order, F flattens, "
-                "X gives the chart the screen, C opens the command line, 1 to 6 set the speed, from a session every 20 seconds to 25 a second. With Auto-pause on, the clock stops whenever a working order, a stop or a target fills or an alert goes off. For information and education "
+               ("Keys: press ? for the full list. Space pauses, the right arrow steps one session, B buys and S sells at market, X closes everything, "
+                "C cancels every order, E moves the stop to breakeven, T, H, F, M and G draw, Z gives the chart the screen, / opens the command line, 1 to 7 set the speed. With Auto-pause on, the clock stops whenever a working order, a stop or a target fills or an alert goes off. For information and education "
                 "only. Not investment advice.")]
     else:
         chips = "".join(f'<button type="button" data-market="{m["key"]}" aria-pressed="{"true" if i == 0 else "false"}">{html.escape(m["name"].replace(" Composite", ""))}</button>'
@@ -3138,9 +3139,12 @@ def terminal_page(kind, sim):
                ("Prices leave out dividends. Costs and rules are the Trading Simulator's: a 2 basis point spread, 0.02% commission, "
                 "2% a year on cash and margin. Before 1962 the S&amp;P 500 has closes only, so the chart of the older crashes "
                 "has candles without wicks."),
-               "Keys: space pauses, the right arrow steps one session, F sells everything, 1 to 6 set the speed. Auto-pause stops the clock when an order fills. For information and education only. Not investment advice."]
+               "Keys: press ? for the full list. Space pauses, the right arrow steps one session, X sells everything, 1 to 7 set the speed. Auto-pause stops the clock when an order fills. For information and education only. Not investment advice."]
     tf_btns = "".join(f'<button type="button" data-tf="{n}" aria-pressed="false">{t}</button>'
                       for n, t in (((1, "5m"), (3, "15m"), (12, "1h")) if intra else ((1, "D"), (5, "W"), (21, "M"))))
+    if intra:  # one-minute candles: only an invented session has one-minute bars (owner, 3 Dec 2026)
+        tf_btns = '<button type="button" data-tf="0.2" data-inv hidden aria-pressed="false">1m</button>' + tf_btns
+    rt_btn = ('<button type="button" data-sp="0.0033333" aria-pressed="false" title="A five-minute candle every five minutes, as in the market: the session lasts six and a half hours">Real time</button>' if intra else "")
     range_btns = "".join(f'<button type="button" data-range="{n}"{" aria-pressed=" + chr(34) + "true" + chr(34) if on else ""}>{t}</button>'
                          for n, t, on in (((12, "1H", False), (24, "2H", False), (39, "Half", False), (0, "Day", True)) if intra
                                           else ((42, "2M", False), (126, "6M", True), (252, "1Y", False), (0, "All", False))))
@@ -3150,14 +3154,14 @@ def terminal_page(kind, sim):
     <div class="ttape"><div class="ttape__in" data-t="tape"></div></div>
     <div class="clock" data-t="clock"><i class="tdot"></i><span data-t="clk">Pre-market</span></div>
     <div class="ctl">
-      <div class="seg" role="group" aria-label="Speed"><button type="button" data-sp="0.05" aria-pressed="false" title="A {unit} every 20 seconds">20s</button><button type="button" data-sp="0.2" aria-pressed="false" title="A {unit} every 5 seconds">5s</button><button type="button" data-sp="0.3333" aria-pressed="false" title="A {unit} every 3 seconds">3s</button><button type="button" data-sp="0.5" aria-pressed="false" title="A {unit} every 2 seconds">2s</button><button type="button" data-sp="2" aria-pressed="true" title="2 {unit}s a second">2/s</button><button type="button" data-sp="6" aria-pressed="false" title="6 {unit}s a second">6/s</button><button type="button" data-sp="25" aria-pressed="false" title="25 {unit}s a second">25/s</button></div>
+      <div class="seg" role="group" aria-label="Speed">{rt_btn}<button type="button" data-sp="0.05" aria-pressed="false" title="A {unit} every 20 seconds">20s</button><button type="button" data-sp="0.2" aria-pressed="false" title="A {unit} every 5 seconds">5s</button><button type="button" data-sp="0.3333" aria-pressed="false" title="A {unit} every 3 seconds">3s</button><button type="button" data-sp="0.5" aria-pressed="false" title="A {unit} every 2 seconds">2s</button><button type="button" data-sp="2" aria-pressed="true" title="2 {unit}s a second">2/s</button><button type="button" data-sp="6" aria-pressed="false" title="6 {unit}s a second">6/s</button><button type="button" data-sp="25" aria-pressed="false" title="25 {unit}s a second">25/s</button></div>
       <button type="button" class="kbtn" data-t="step" title="Advance one {unit} (right arrow)">Step</button>
       <button type="button" class="kbtn" data-t="pause" title="Pause or resume (Space)">Pause</button>
       <button type="button" class="kbtn" data-t="ap" aria-pressed="false" title="Pause when a working order, a stop or a target fills, or an alert goes off">Auto-pause</button>
       <button type="button" class="kbtn" data-t="snd" aria-pressed="true" title="Sound on fills and alerts">Sound</button>
     </div>
   </header>
-  <div class="cmd"><label for="term-cmd">AM&gt;</label><input id="term-cmd" data-t="cmd" autocomplete="off" spellcheck="false" placeholder="buy 20 · sell 10 lmt 1012.50 · short 5 ndx · stop 990 · trail 2 · alert 1005 · close · flat · xau    then Enter"><span data-t="cmdMsg">Press C to type a command</span></div>
+  <div class="cmd"><label for="term-cmd">AM&gt;</label><input id="term-cmd" data-t="cmd" autocomplete="off" spellcheck="false" placeholder="buy 20 · sell 10 lmt 1012.50 · short 5 ndx · stop 990 · trail 2 · alert 1005 · close · flat · xau    then Enter"><span data-t="cmdMsg">Press / to type a command, ? for every key</span></div>
   <aside class="left">
     <section class="pn"><div class="phd">Watchlist <span>one hidden {"session" if intra else "period"}</span></div><table class="wl"><tbody data-t="wl"></tbody></table></section>
     <section class="pn"><div class="phd">Quote <span data-t="qSym"></span></div><dl class="kv" data-t="quote"></dl><div class="rng" title="Where the price sits in the session's range"><i data-t="rng"></i></div></section>
@@ -3183,7 +3187,7 @@ def terminal_page(kind, sim):
       <div class="tb"><button type="button" data-t="max" aria-pressed="false" title="Give the chart the whole terminal (X)">Big</button></div>
     </div>
     <div class="chartrow">
-      <div class="dt" role="group" aria-label="Drawing tools">{tools}<hr><button type="button" data-t="delDraw" title="Delete the selected drawing (Delete), or all of this market's drawings" aria-label="Delete drawing"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4h10M6 4V2.5h4V4M4.5 4l.7 9.5h5.6l.7-9.5"/></svg></button></div>
+      <div class="dt" role="group" aria-label="Drawing tools">{tools}<hr><button type="button" data-t="hideDraw" aria-pressed="false" title="Hide the drawings, or show them again" aria-label="Hide drawings"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8s2.5-5 7-5 7 5 7 5-2.5 5-7 5-7-5-7-5z"/><circle cx="8" cy="8" r="2"/></svg></button><button type="button" data-t="delDraw" title="Delete the selected drawing (Delete), or all of this market's drawings" aria-label="Delete drawing"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4h10M6 4V2.5h4V4M4.5 4l.7 9.5h5.6l.7-9.5"/></svg></button></div>
       <div class="charts" data-t="charts" data-n="1">
         <div class="cell">
           <div class="plot" data-t="plot">
@@ -3218,14 +3222,17 @@ def terminal_page(kind, sim):
         <button type="button" role="tab" aria-selected="false" data-tab="fil">Fills<span class="cnt" data-t="nFil"></span></button>
         <button type="button" role="tab" aria-selected="false" data-tab="trd">Trades &amp; journal<span class="cnt" data-t="nTrd"></span></button>
         <button type="button" role="tab" aria-selected="false" data-tab="acc">Account</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="cal" data-t="calTab" hidden>Calendar</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="opt" data-t="optTab" hidden>Options</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="fut" data-t="futTab" hidden>Futures</button>
         <button type="button" role="tab" aria-selected="false" data-tab="rev" data-t="revTab" hidden>Review</button>
         <span class="grow"></span>
         <button type="button" class="act" data-t="csv" title="Download your trades and fills as a CSV file">Export CSV</button>
-        <button type="button" class="act" data-t="flat" title="Close every position and cancel every order (F)">Flatten all</button>
+        <button type="button" class="act" data-t="flat" title="Close every position and cancel every order (X)">Flatten all</button>
       </div>
       <div class="tp" data-tp="pos"></div><div class="tp" data-tp="ord" hidden></div><div class="tp" data-tp="fil" hidden></div><div class="tp" data-tp="trd" hidden></div>
       <div class="tp" data-tp="acc" hidden><div class="acct"><div class="mc"><canvas data-t="cvA" role="img" aria-label="Your account against the benchmark"></canvas></div><dl class="kv" data-t="accKv"></dl></div></div>
-      <div class="tp" data-tp="rev" hidden></div>
+      <div class="tp" data-tp="cal" hidden></div><div class="tp" data-tp="opt" hidden></div><div class="tp" data-tp="fut" hidden></div><div class="tp" data-tp="rev" hidden></div>
     </div>
   </div>
   <aside class="book">
@@ -3242,12 +3249,14 @@ def terminal_page(kind, sim):
         <label class="fl"><span data-t="pxLab">Price</span><input data-t="opx" inputmode="decimal" disabled placeholder="market"></label>
         <label class="fl" data-t="olmRow" hidden><span>Limit price</span><input data-t="olm" inputmode="decimal"></label>
         <label class="fl"><span>Stop loss</span><input data-t="osl" inputmode="decimal" placeholder="none"></label>
+        <label class="fl"><span>First target</span><span class="fl2"><input data-t="otp1" inputmode="decimal" placeholder="none" aria-label="First target price"><select data-t="otp1p" aria-label="Part closed at the first target"><option value="25">25%</option><option value="50" selected>50%</option><option value="75">75%</option></select></span></label>
         <label class="fl"><span>Take profit</span><input data-t="otp" inputmode="decimal" placeholder="none"></label>
         <div class="opts">
           <div class="seg" role="group" aria-label="Time in force"><button type="button" data-tif="GTC" aria-pressed="true" title="Good till cancelled">GTC</button><button type="button" data-tif="DAY" aria-pressed="false" title="Cancelled at the session's close">DAY</button></div>
           <label title="When this order fills, cancel your other OCO orders in this market"><input type="checkbox" data-t="oco">OCO</label>
           <label title="Send orders without the confirmation window"><input type="checkbox" data-t="one">One-click</label>
         </div>
+        <button type="button" class="kbtn be" data-t="beBtn" title="Move the stop of this market's position to its entry price (E)">Stop to breakeven <kbd>E</kbd></button>
         <dl class="sum" data-t="sum"></dl>
         <div class="err" data-t="err" role="status"></div>
         <button type="button" class="go buy" data-t="send">Buy</button>
@@ -3255,7 +3264,14 @@ def terminal_page(kind, sim):
     </section>
     <p class="tnote">Paper money: a simulator, not a broker and not a recommendation. Depth and prints are made up around the day's real range. Costs: a 2 basis point spread, 0.02% commission ($1 minimum), 0.03% slippage on stops, 2% a year on cash and margin, 1% a year to borrow for shorts.</p>
   </aside>
-  <footer class="stat"><span data-t="stAcc">Paper account AM-DEMO</span><span>Equity <b data-t="stEq"></b></span><span>Day <b data-t="stDay"></b></span><span>Open <b data-t="stOpen"></b></span><span><span data-t="stBmLab">vs S&amp;P 500 held</span> <b data-t="stBm"></b></span><span class="grow"></span><span class="keys"><kbd>Space</kbd>pause <kbd>→</kbd>step <kbd>B</kbd><kbd>S</kbd>side <kbd>F</kbd>flatten <kbd>X</kbd>big <kbd>Del</kbd>drawing <kbd>C</kbd>command</span></footer>
+  <footer class="stat"><span data-t="stAcc">Paper account AM-DEMO</span><span>Equity <b data-t="stEq"></b></span><span>Day <b data-t="stDay"></b></span><span>Open <b data-t="stOpen"></b></span><span><span data-t="stBmLab">vs S&amp;P 500 held</span> <b data-t="stBm"></b></span><span class="grow"></span><span class="keys"><kbd>Space</kbd>pause <kbd>→</kbd>step <kbd>B</kbd>buy <kbd>S</kbd>sell <kbd>X</kbd>close all <kbd>E</kbd>breakeven <kbd>Z</kbd>big <kbd>/</kbd>command <button type="button" class="kq" data-t="keysBtn"><kbd>?</kbd>all keys</button></span></footer>
+  <div class="keysov" data-t="keysOv" hidden role="dialog" aria-modal="true" aria-label="Keyboard">
+    <div class="kbox"><div class="ph">KEYBOARD <span class="mut">Esc or ? to close</span><span class="grow"></span><button type="button" class="kbtn" data-t="keysX">Close</button></div>
+      <div class="kcols">
+        <div><h3>TRADE</h3><p><span>Buy at market</span><kbd>B</kbd></p><p><span>Sell at market</span><kbd>S</kbd></p><p><span>Close everything</span><kbd>X</kbd></p><p><span>Cancel all orders</span><kbd>C</kbd></p><p><span>Stop to breakeven</span><kbd>E</kbd></p><p><span>Reverse the position</span><kbd>R</kbd></p><p><span>Quantity up, down</span><span><kbd>↑</kbd> <kbd>↓</kbd></span></p><p><span>Send the ticket</span><kbd>Enter</kbd></p></div>
+        <div><h3>DRAW</h3><p><span>Trend line</span><kbd>T</kbd></p><p><span>Horizontal line</span><kbd>H</kbd></p><p><span>Fibonacci</span><kbd>F</kbd></p><p><span>Ruler</span><kbd>M</kbd></p><p><span>Rectangle</span><kbd>G</kbd></p><p><span>Undo the last drawing</span><kbd>Ctrl Z</kbd></p><p><span>Delete the drawing chosen</span><kbd>Del</kbd></p><p><span>Back to the cursor</span><kbd>Esc</kbd></p></div>
+        <div><h3>SESSION</h3><p><span>Pause, play</span><kbd>Space</kbd></p><p><span>One candle forward</span><kbd>→</kbd></p><p><span>Speed, slow to fast</span><span><kbd>1</kbd> … <kbd>8</kbd></span></p><p><span>Light or dark chart</span><kbd>L</kbd></p><p><span>Next market</span><kbd>N</kbd></p><p><span>Full screen chart</span><kbd>Z</kbd></p><p><span>Command line</span><kbd>/</kbd></p><p><span>This list</span><kbd>?</kbd></p></div>
+      </div></div></div>
   <div class="toast" data-t="toast" role="status"></div>
   <div class="dlg" data-t="dlg" hidden><div class="dlg__box" role="dialog" aria-modal="true" aria-labelledby="term-dlg-t">
     <div class="phd">Confirm order <span>paper</span></div>
