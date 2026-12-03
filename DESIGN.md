@@ -296,6 +296,7 @@ Icons are Phosphor-style 256-unit SVG paths in an inline sprite (`warning-circle
 ## Components
 
 ### Homepage
+Since 3 Dec 2026 (owner: "quita las frases explicativas debajo de los nombres, deja solo lo pulsable") a group's screen on the homepage is its name and its links, with no sentence between them.
 `page()` in `tools/build_site.py`, `assets/home.css`, `assets/home.js`. The page does not load `site.css` or `site.js`. A fixed WebGL canvas fills the screen, over the space of the inner pages (see Elevation), and full-screen sections scroll over it.
 
 1. **Top.** "Markets, on the record." centred above a curved horizon: a thin line of white light with a soft flare at its centre. Nothing else.

@@ -1220,7 +1220,7 @@ def page(notes, cal):
             "saturn": f'assets/saturn.jpg?v={ver("saturn.jpg")}', "ring": f'assets/saturn-ring.png?v={ver("saturn-ring.png")}'}
     groups = "".join(
         f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>{name}</h2>'
-        f'<p class="copy">{HOME_COPY[key]}</p><ul class="links">'
+        f'<ul class="links">'  # no sentence under the name (owner, 3 Dec 2026: only what can be pressed)
         + "".join(f'<li><a href="{href}">{label}</a></li>' for label, href, _ in
                   (((GROUP_MAPS[key][1], GROUP_MAPS[key][0], ""),) + HOME_MORE.get(key, ()) if key in GROUP_MAPS else links)) + "</ul></div></section>\n"
         for key, name, _, links in NAV_GROUPS)
