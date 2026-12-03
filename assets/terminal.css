@@ -353,3 +353,15 @@
 .term.chart-light .vals .tup{color:#00773b}.term.chart-light .vals .tdn{color:#d01c25}
 .term.chart-light .mini .mhd,.term.chart-light .mini .mhd b,.term.chart-light .mini .mhd span{color:#131722}
 .term.chart-light .mini .mhd .tup{color:#00773b}.term.chart-light .mini .mhd .tdn{color:#d01c25}.term.chart-light .mini .mhd .mut{color:#787b86}
+
+/* the keyboard list (owner-approved mock, 3 Dec 2026: docs/proposals/terminal-pro.html) */
+.term .keysov{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);display:grid;place-items:center;padding:24px}
+.term .kbox{background:var(--panel);border:1px solid var(--line-2);width:min(980px,100%);max-height:100%;overflow:auto}
+.term .kbox .ph{display:flex;align-items:center;gap:10px;height:36px;padding:0 12px;border-bottom:1px solid var(--line);font-weight:600;letter-spacing:.06em;font-size:11px}
+.term .kbox .ph .mut{font-weight:400;letter-spacing:0}.term .kbox .grow{flex:1}
+.term .kcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;padding:12px 16px 18px}
+.term .kcols h3{font-size:11px;color:var(--ink-3);font-weight:600;letter-spacing:.08em;margin:8px 0 6px}
+.term .kcols p{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
+.term .kcols kbd,.term .kq kbd{font:inherit;font-size:11px;border:1px solid var(--line-2);padding:1px 6px;color:var(--ink-2);border-radius:2px}
+.term .kq{color:var(--ink-2)}.term .kq:hover{color:var(--ink)}
+@media (max-width:760px){.term .kcols{grid-template-columns:1fr}}
