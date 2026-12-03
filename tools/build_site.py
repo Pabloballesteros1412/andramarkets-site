@@ -3071,7 +3071,7 @@ def terminal_page(kind, sim):
         intro = """<p class="eb">Paper trading terminal</p>
               <h2>$100,000. One real session. Five minutes a bar.</h2>
               <p>A hidden day of the US market, from the opening bell to the close. Indices, gold, oil, the euro and bitcoin, long or short with up to 2× margin. Everything is closed at the bell: can you end the day ahead of simply holding the S&amp;P 500?</p>
-              <div class="seg" role="group" aria-label="Game" data-t="modes"><button type="button" data-mode="daily" aria-pressed="true">Today's challenge</button><button type="button" data-mode="random" aria-pressed="false">Random session</button><button type="button" data-mode="league" aria-pressed="false" hidden>League session</button></div>"""
+              <div class="seg" role="group" aria-label="Game" data-t="modes"><button type="button" data-mode="daily" aria-pressed="true">Today's challenge</button><button type="button" data-mode="random" aria-pressed="false">Random session</button><button type="button" data-mode="invented" aria-pressed="false" hidden>Invented session</button><button type="button" data-mode="league" aria-pressed="false" hidden>League session</button></div>"""
         how = [("You get $100,000 of paper money at the opening bell of one real session of the US market, 9:30 to 16:00 New York "
                 "time, without being told which day it is. The chart moves in five-minute bars, 78 to the session. Every market "
                 "with bars that day is on the watchlist: the S&amp;P 500, the Nasdaq, the Dow, the Russell 2000, gold, crude oil, "
@@ -3277,7 +3277,7 @@ def terminal_page(kind, sim):
     league = f' data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}"' if intra else ""
     body = f'<main id="main" class="term-page" data-base="../../"{league}>\n{inner}\n</main>'
     return shell(title=f"{name}: Andra Markets Simulators", desc=html.unescape(re.sub("<[^>]+>", "", desc)), body=body,
-                 home="../../", base="../../", path=f"simulators/{slug}/", scripts=("league-api.js", "terminal.js") if intra else ("terminal.js",),
+                 home="../../", base="../../", path=f"simulators/{slug}/", scripts=("league-api.js", "session-gen.js", "terminal.js") if intra else ("terminal.js",),
                  head=f'\n<link rel="stylesheet" href="../../assets/terminal.css?v={ver("terminal.css")}">')
 
 
