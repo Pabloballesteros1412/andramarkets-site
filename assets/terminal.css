@@ -11,7 +11,7 @@
   --font:"Inter","Helvetica Neue",Arial,sans-serif;
   --ground:#000;--panel:#07080a;--panel-2:#0d0f11;--ink:#f2f3f3;--ink-2:#a3a8aa;--ink-3:#8a9093;
   --line:#1c1f22;--line-2:#2b2f33;
-  --up:#1fd27a;--down:#ff4b52;--up-bg:rgba(31,210,122,.14);--down-bg:rgba(255,75,82,.14);
+  --up:#1fd27a;--down:#ff4b52;--up-bg:rgba(22,163,84,.2);--down-bg:rgba(214,48,58,.2);
   --ease-out:cubic-bezier(.23,1,.32,1);
 }
 .term *{box-sizing:border-box}
@@ -296,7 +296,7 @@
 .term .ov .len{margin:0 0 16px;min-height:17px}
 .term .ov .res{outline:0}
 .term .empty{padding:12px 10px}
-.term.rev-open .blot{height:min(54vh,440px)}
+.term.rev-open .blot,.term.dv-open .blot{height:min(54vh,440px)}
 .term .rev{grid-template-columns:1fr 1.4fr;gap:10px 24px;padding:10px}
 .term .rev__top{grid-column:1/-1;max-width:90ch}
 .term .rev__top p{margin-top:5px;line-height:1.5;color:var(--ink-2)}
@@ -350,6 +350,55 @@
 /* the chart on a light ground (owner, 3 Dec 2026; DESIGN.md, The terminal): the plot, its read-out, the indicator panes and the small charts */
 .term.chart-light .plot,.term.chart-light .subs,.term.chart-light .mini{background:#fff}
 .term.chart-light .vals,.term.chart-light .vals .head,.term.chart-light .vals .head b,.term.chart-light .vals span{color:#131722}
-.term.chart-light .vals .tup{color:#089981}.term.chart-light .vals .tdn{color:#f23645}
+.term.chart-light .vals .tup{color:#00773b}.term.chart-light .vals .tdn{color:#d01c25}
 .term.chart-light .mini .mhd,.term.chart-light .mini .mhd b,.term.chart-light .mini .mhd span{color:#131722}
-.term.chart-light .mini .mhd .tup{color:#089981}.term.chart-light .mini .mhd .tdn{color:#f23645}.term.chart-light .mini .mhd .mut{color:#787b86}
+.term.chart-light .mini .mhd .tup{color:#00773b}.term.chart-light .mini .mhd .tdn{color:#d01c25}.term.chart-light .mini .mhd .mut{color:#787b86}
+
+/* the keyboard list (owner-approved mock, 3 Dec 2026: docs/proposals/terminal-pro.html) */
+.term .keysov{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);display:grid;place-items:center;padding:24px}
+.term .kbox{background:var(--panel);border:1px solid var(--line-2);width:min(980px,100%);max-height:100%;overflow:auto}
+.term .kbox .ph{display:flex;align-items:center;gap:10px;height:36px;padding:0 12px;border-bottom:1px solid var(--line);font-weight:600;letter-spacing:.06em;font-size:11px}
+.term .kbox .ph .mut{font-weight:400;letter-spacing:0}.term .kbox .grow{flex:1}
+.term .kcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;padding:12px 16px 18px}
+.term .kcols h3{font-size:11px;color:var(--ink-3);font-weight:600;letter-spacing:.08em;margin:8px 0 6px}
+.term .kcols p{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
+.term .kcols kbd,.term .kq kbd{font:inherit;font-size:11px;border:1px solid var(--line-2);padding:1px 6px;color:var(--ink-2);border-radius:2px}
+.term .kq{color:var(--ink-2)}.term .kq:hover{color:var(--ink)}
+@media (max-width:760px){.term .kcols{grid-template-columns:1fr}}
+/* the invented calendar */
+.term .calw{letter-spacing:2px;color:var(--ink)}.term .calw i{font-style:normal;color:var(--line-2)}
+.term tr.calnext td{background:var(--panel-2)}
+.term .calsrc{color:var(--ink-3);padding:8px 10px;margin:0}
+/* how you traded, in the review */
+.term .rstats{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));margin:8px 0 18px 1px}
+.term .rstats div{background:var(--panel);padding:10px 12px;border:1px solid var(--line);margin:-1px 0 0 -1px}
+.term .rstats small{display:block;color:var(--ink-3);font-size:11px;margin-bottom:4px}
+.term .rstats b{font-size:16px;font-weight:600;white-space:nowrap}.term .rstats b .mut{font-size:11px;font-weight:400}
+.term .rstats2{display:grid;grid-template-columns:1fr;gap:18px;margin-bottom:18px}
+.term .rstats2 h4{font-size:11px;color:var(--ink-3);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}
+.term .rstats2 svg{width:100%;height:auto;display:block;color:var(--ink)}
+.term .rstats2 svg text{font:500 11px Inter,sans-serif;fill:currentColor}.term .rstats2 svg .tup{fill:var(--up)}.term .rstats2 svg .tdn{fill:var(--down)}.term .rstats2 svg .mut{fill:var(--ink-3)}
+/* the first target and breakeven in the ticket */
+.term .fl2{display:flex;gap:4px;min-width:0}.term .fl2 input{min-width:0;flex:1}
+.term .fl2 select{background:var(--panel-2);border:1px solid var(--line-2);color:var(--ink-2);padding:0 4px}
+.term .tick .be{width:100%;margin:2px 0 6px;display:flex;justify-content:center;gap:8px;align-items:center}
+.term .tick .be kbd{font:inherit;font-size:11px;border:1px solid var(--line-2);padding:0 5px;color:var(--ink-3)}
+/* options and futures */
+.term .dvbar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.term .dvbar label{display:flex;align-items:center;gap:6px;color:var(--ink-2)}
+.term .dvbar input,.term .dvbar select{width:64px;height:24px;background:#000;border:1px solid var(--line-2);padding:0 6px;text-align:right}
+.term .dvbar select{width:auto;text-align:left}
+.term .dvgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:0;align-items:start}
+.term .chain td.q{cursor:pointer}.term .chain td.q:hover{outline:1px solid var(--ink-3);outline-offset:-1px}
+.term .chain td.k,.term .chain th.k{text-align:center;font-weight:600;background:var(--panel-2);cursor:pointer}
+.term .chain td.k.sel{outline:1px solid var(--ink);outline-offset:-1px}
+.term .chain tr.atm td{border-top:1px solid var(--ink-3)}
+.term .chain tr.itmc td:nth-child(-n+4),.term .chain tr.itmp td:nth-child(n+6){background:rgba(242,243,243,.03)}
+.term .dvside{border-left:1px solid var(--line);padding:10px 12px;display:grid;gap:8px}
+.term .dvside h4{margin:0;font-size:13px;font-weight:600}
+.term .dvside .kv{display:grid;grid-template-columns:1fr auto;gap:3px 12px;margin:0}.term .dvside .kv dt{color:var(--ink-3)}.term .dvside .kv dd{margin:0;text-align:right}
+.term .dvbtn{display:grid;gap:6px}.term .dvbtn .go{height:30px}
+.term .pay{width:100%;height:auto;display:block}.term .pay .z{stroke:var(--line-2)}.term .pay .now{stroke:var(--ink-3);stroke-dasharray:2 3}
+.term .pay .exp{fill:none;stroke:var(--ink);stroke-width:1.5}.term .pay .dash{fill:none;stroke:var(--ink-3);stroke-dasharray:3 3}
+.term .pay text{font:500 10px Inter,sans-serif}.term .pay .tup{fill:var(--up)}.term .pay .tdn{fill:var(--down)}
+.term .fb{color:var(--up);border-color:var(--up)}.term .fs{color:var(--down);border-color:var(--down)}

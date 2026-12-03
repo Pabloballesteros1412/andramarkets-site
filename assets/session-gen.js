@@ -107,5 +107,37 @@
     });
     return out;
   }
-  root.AndraGen = { N: N, UNI: UNI, mulberry: mulberry, session: session, warm: warm, regime: regime };
+  // The day's calendar, as invented as its prices (owner-approved mock, 3 Dec 2026). It is read from the day's kind
+  // alone and draws nothing from the session's own numbers, so sessions already played stay as they were.
+  // The news that moves the market is the regime's own shock, at its minute, with a surprise on the side the
+  // market takes; a central bank's minutes come at the minute a trend day turns; the rest are releases that
+  // come and go without the market caring, some of them weighty on paper. Each event: {m: minute from 9:30, n: name, w: weight 1 to 3,
+  // exp, prev, act: strings or null}. Who reads it learns when news comes, never which way it goes.
+  var REL = [ // name, higher is good for shares (1) or bad (-1), usual level, its spread, decimals, unit
+    ["Factory activity (PMI)", 1, 50.4, 1.1, 1, ""], ["Consumer confidence", 1, 101, 3.2, 1, ""], ["Jobless claims", -1, 221, 11, 0, "K"],
+    ["Retail sales, month", 1, 0.3, 0.35, 1, "%"], ["Consumer prices, year", -1, 3.1, 0.15, 1, "%"], ["Housing starts", 1, 1.38, 0.06, 2, "M"],
+    ["Treasury auction, 10 years", -1, 4.21, 0.05, 2, "%"], ["Services activity (PMI)", 1, 52.6, 1.2, 1, ""], ["Factory orders, month", 1, 0.4, 0.5, 1, "%"]];
+  function calendar(G) {
+    var r = mulberry(Math.floor(G.vol * 1e7) ^ Math.floor((G.trend + 9) * 1e6) ^ (G.news ? G.news.at * 7919 : 1) ^ (G.turn + 2) * 104729),
+      used = {}, ev = [], taken = [];
+    function num(x, d, u) { var t = Math.abs(x).toFixed(d); return (x < 0 && +t ? "\u2212" : "") + t + u; }
+    function rel(m, w, dir, big) {
+      var i, t = 0; do { i = Math.floor(r() * REL.length); } while (used[i] && ++t < 20); used[i] = 1;
+      var R = REL[i], exp = R[2] + (r() - 0.5) * R[3], prev = exp + (r() - 0.5) * R[3] * 1.4,
+        act = exp + (big ? dir * R[1] * (1.1 + r()) * R[3] : (r() - 0.5) * 0.5 * R[3]);
+      ev.push({ m: m, n: R[0], w: w, exp: num(exp, R[4], R[5]), prev: num(prev, R[4], R[5]), act: num(act, R[4], R[5]) }); taken.push(m);
+    }
+    if (G.news) rel(G.news.at, Math.abs(G.news.size) > 0.6 * G.vol ? 3 : 2, G.news.size > 0 ? 1 : -1, true);
+    // minutes come on days that turn, and on some that do not, so their presence tells nothing
+    var mins = G.turn >= 0 ? G.turn : r() < 0.35 ? 120 + Math.floor(r() * 180) : -1;
+    if (mins >= 0) { ev.push({ m: mins, n: "Central bank minutes", w: 3, exp: null, prev: null, act: null }); taken.push(mins); }
+    var slots = [15, 30, 60, 90, 120, 150, 210, 240, 270, 300], k = 3 + (r() < 0.5 ? 1 : 0);
+    for (var t = 0; ev.length < k + (G.news ? 1 : 0) + (mins >= 0 ? 1 : 0) && t < 40; t++) {
+      var m = slots[Math.floor(r() * slots.length)], near = false;
+      for (var j = 0; j < taken.length; j++) if (Math.abs(taken[j] - m) < 12) near = true;
+      if (!near) { var wr = r(); rel(m, wr < 0.15 ? 3 : wr < 0.5 ? 2 : 1, 0, false); } // a release that matters on paper, and does not
+    }
+    return ev.sort(function (a, b) { return a.m - b.m; });
+  }
+  root.AndraGen = { N: N, UNI: UNI, mulberry: mulberry, session: session, warm: warm, regime: regime, calendar: calendar };
 })(typeof window !== "undefined" ? window : globalThis);
