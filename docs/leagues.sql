@@ -416,3 +416,143 @@ revoke execute on function public.league_today(), public.league_minute(), public
 grant execute on function public.league_state(), public.league_table(text) to anon, authenticated;
 grant execute on function public.league_set_handle(text), public.league_mine(uuid, text), public.league_create(text),
   public.league_join(text), public.league_leave(uuid), public.league_recode(uuid) to authenticated;
+
+-- ================================================================ added 3 Dec 2026
+-- Live sessions: the day's secret, the fills the server makes, administrators, and players shut out.
+alter table public.league_days add column if not exists seed text;
+alter table public.league_players add column if not exists banned boolean not null default false;
+create table if not exists public.league_fills (
+  player_id uuid not null references public.league_players(id) on delete cascade,
+  day date not null, seq smallint not null, bar smallint not null, k text not null, sd smallint not null,
+  q numeric not null, price numeric not null, at timestamptz not null default now(), primary key (player_id, day, seq));
+create table if not exists public.league_admins (user_id uuid primary key references auth.users(id) on delete cascade);
+alter table public.league_fills enable row level security;
+alter table public.league_admins enable row level security;
+revoke all on public.league_fills, public.league_admins from anon, authenticated;
+grant select, insert on public.league_fills to service_role;
+grant select on public.league_admins, public.league_results, public.league_days to service_role;
+grant update (seed) on public.league_days to service_role;
+
+create or replace function public.league_is_admin() returns boolean language sql stable security definer set search_path = '' as
+$$ select exists (select 1 from public.league_admins where user_id = auth.uid()) $$;
+
+-- What the page needs besides league_state: whether the reader is an administrator or shut out, and
+-- the best session by a person on the last league day that is over.
+create or replace function public.league_extra() returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare today date := public.league_today(); d date; w jsonb;
+begin
+  select max(r.day) into d from public.league_results r join public.league_players p on p.id = r.player_id where r.day < today and not p.bot and not p.banned;
+  if d is not null then
+    select jsonb_build_object('h', p.handle, 'p', r.points, 'day', r.day) into w from public.league_results r join public.league_players p on p.id = r.player_id
+      where r.day = d and not p.bot and not p.banned order by r.points desc, r.at limit 1;
+  end if;
+  return jsonb_build_object('admin', public.league_is_admin(),
+    'banned', coalesce((select banned from public.league_players where user_id = auth.uid()), false), 'winner', w);
+end $$;
+
+-- A player's page: their division, their weeks, their sessions and what they have won. Today's score
+-- of another player is shown only to a reader who has played today.
+create or replace function public.league_profile(h text) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare today date := public.league_today(); p public.league_players; me uuid; vis date; own boolean; open boolean := extract(isodow from public.league_today()) <= 5;
+begin
+  select * into p from public.league_players where handle_key = lower(btrim(coalesce(h, '')));
+  if p.id is null or (p.banned and not public.league_is_admin()) then return jsonb_build_object('error', 'none'); end if;
+  select id into me from public.league_players where user_id = auth.uid();
+  own := me is not null and me = p.id;
+  vis := case when own or not open or (me is not null and exists (select 1 from public.league_results where player_id = me and day = today)) then today else today - 1 end;
+  return jsonb_build_object('handle', p.handle, 'bot', p.bot, 'division', p.division, 'since', p.created_at::date, 'own', own, 'banned', p.banned, 'today', today,
+    'stats', (select jsonb_build_object('n', count(*), 'total', coalesce(sum(points), 0), 'avg', avg(points), 'best', max(points), 'worst', min(points),
+                'won', count(*) filter (where points > 0)) from public.league_results where player_id = p.id and day <= vis),
+    'year', (select jsonb_build_object('p', s.pts, 'rank', s.rk, 'of', s.total) from (
+               select r.player_id, sum(r.points) pts, rank() over (order by sum(r.points) desc) rk, count(*) over () total
+               from public.league_results r where r.day >= date_trunc('year', today)::date and r.day <= vis group by r.player_id) s where s.player_id = p.id),
+    'sessions', (select coalesce(jsonb_agg(jsonb_build_object('day', day, 'p', points, 'ret', ret, 'f', fills) order by day desc), '[]'::jsonb)
+                 from (select * from public.league_results where player_id = p.id and day <= vis order by day desc limit 60) s),
+    'weeks', (select coalesce(jsonb_agg(jsonb_build_object('week', week, 'division', division, 'place', place, 'of', of, 'p', points, 'moved', moved) order by week desc), '[]'::jsonb)
+              from (select * from public.league_history where player_id = p.id order by week desc limit 26) x),
+    'honours', jsonb_build_object(
+      'weeks', (select count(*) from public.league_history where player_id = p.id and place = 1 and played > 0),
+      'ups', (select count(*) from public.league_history where player_id = p.id and moved > 0),
+      'months', (select coalesce(jsonb_agg(to_char(m, 'YYYY-MM') order by m), '[]'::jsonb) from (
+                   select m, (select r.player_id from public.league_results r join public.league_players q on q.id = r.player_id
+                              where not q.bot and not q.banned and r.day >= m and r.day < (m + interval '1 month')::date group by r.player_id order by sum(r.points) desc limit 1) champ
+                   from (select distinct date_trunc('month', day)::date m from public.league_results where player_id = p.id and day < date_trunc('month', today)::date) ms) c where c.champ = p.id)));
+end $$;
+
+-- The roll of honour: the first three people of each month and of each year (a month or a year still
+-- running is marked open).
+create or replace function public.league_honours() returns jsonb
+language sql stable security definer set search_path = '' as $$
+  with t as (select public.league_today() today),
+  r as (select r.player_id, r.day, r.points from public.league_results r join public.league_players p on p.id = r.player_id, t where not p.bot and not p.banned and r.day < t.today),
+  m as (select a.*, row_number() over (partition by per order by pts desc) rk from (select date_trunc('month', day)::date per, player_id, sum(points) pts, count(*) n from r group by 1, 2) a),
+  y as (select a.*, row_number() over (partition by per order by pts desc) rk from (select date_trunc('year', day)::date per, player_id, sum(points) pts, count(*) n from r group by 1, 2) a)
+  select jsonb_build_object(
+    'months', (select coalesce(jsonb_agg(x order by x ->> 'per' desc), '[]'::jsonb) from (
+       select jsonb_build_object('per', to_char(per, 'YYYY-MM'), 'open', per = date_trunc('month', (select today from t))::date,
+         'top', jsonb_agg(jsonb_build_object('h', p.handle, 'p', pts, 'n', n) order by rk)) x from m join public.league_players p on p.id = m.player_id where rk <= 3 group by per) q),
+    'years', (select coalesce(jsonb_agg(x order by x ->> 'per' desc), '[]'::jsonb) from (
+       select jsonb_build_object('per', to_char(per, 'YYYY'), 'open', per = date_trunc('year', (select today from t))::date,
+         'top', jsonb_agg(jsonb_build_object('h', p.handle, 'p', pts, 'n', n) order by rk)) x from y join public.league_players p on p.id = y.player_id where rk <= 3 group by per) q))
+$$;
+
+-- The player who started a league, or an administrator, takes a member out of it.
+create or replace function public.league_expel(lid uuid, h text) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare pid uuid; tgt uuid;
+begin
+  if auth.uid() is null then return jsonb_build_object('error', 'signin'); end if;
+  select id into pid from public.league_players where user_id = auth.uid();
+  if not (public.league_is_admin() or exists (select 1 from public.leagues where id = lid and owner = pid)) then return jsonb_build_object('error', 'owner'); end if;
+  select id into tgt from public.league_players where handle_key = lower(btrim(coalesce(h, '')));
+  if tgt is null or exists (select 1 from public.leagues where id = lid and owner = tgt) then return jsonb_build_object('error', 'none'); end if;
+  delete from public.league_members where league_id = lid and player_id = tgt;
+  return jsonb_build_object('ok', true);
+end $$;
+
+-- An administrator shuts a player out of the leagues: their scores, their seat and their leagues go,
+-- and they cannot play again until let back in. Letting them back restores nothing.
+create or replace function public.league_admin_ban(h text, shut boolean) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare tgt uuid;
+begin
+  if not public.league_is_admin() then return jsonb_build_object('error', 'admin'); end if;
+  select id into tgt from public.league_players where handle_key = lower(btrim(coalesce(h, ''))) and not bot;
+  if tgt is null then return jsonb_build_object('error', 'none'); end if;
+  update public.league_players set banned = shut where id = tgt;
+  if shut then
+    delete from public.league_results where player_id = tgt;
+    delete from public.league_fills where player_id = tgt;
+    delete from public.league_groups where player_id = tgt;
+    delete from public.league_members where player_id = tgt;
+    delete from public.leagues where owner = tgt;
+  end if;
+  return jsonb_build_object('ok', true);
+end $$;
+
+revoke execute on function public.league_is_admin(), public.league_extra(), public.league_profile(text), public.league_honours(),
+  public.league_expel(uuid, text), public.league_admin_ban(text, boolean) from public, anon, authenticated;
+grant execute on function public.league_extra(), public.league_profile(text), public.league_honours() to anon, authenticated;
+grant execute on function public.league_expel(uuid, text), public.league_admin_ban(text, boolean) to authenticated;
+
+-- A player's place this week, for the share card (the Edge Function "league-card" draws it).
+create or replace function public.league_card(h text) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare p public.league_players; w date := date_trunc('week', public.league_today())::date; s public.league_groups; r record;
+begin
+  select * into p from public.league_players where handle_key = lower(btrim(coalesce(h, ''))) and not bot and not banned;
+  if p.id is null then return null; end if;
+  select * into s from public.league_groups where week = w and player_id = p.id;
+  if s.player_id is null then
+    return jsonb_build_object('handle', p.handle, 'division', p.division, 'place', 0, 'of', 30, 'pts', 0, 'played', 0, 'week', extract(week from w)::int);
+  end if;
+  select t.place, t.n, t.pts, t.played into r from (
+    select g.player_id, x.pts, x.played, row_number() over (order by (x.played > 0) desc, x.pts desc, q.created_at, q.id) place, count(*) over () n
+    from public.league_groups g join public.league_week_table(w, w + 6) x on x.player_id = g.player_id join public.league_players q on q.id = g.player_id
+    where g.week = w and g.division = s.division and g.grp = s.grp) t where t.player_id = p.id;
+  return jsonb_build_object('handle', p.handle, 'division', s.division, 'place', r.place, 'of', r.n, 'pts', r.pts, 'played', r.played, 'week', extract(week from w)::int);
+end $$;
+revoke execute on function public.league_card(text) from public, anon, authenticated;
+grant execute on function public.league_card(text) to service_role;

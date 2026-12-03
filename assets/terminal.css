@@ -340,3 +340,10 @@
 /* the read-out over the chart wraps on a narrow screen instead of pushing the page sideways */
 .term .vals .head{flex-wrap:wrap;gap:2px 10px}
 .term .plot{overflow:hidden}
+
+/* a league session runs at the server's pace: no speed, pause or step */
+.term.live [aria-label="Speed"],.term.live [data-t="pause"],.term.live [data-t="step"],.term.live [data-t="ap"]{display:none}
+/* an invented session lists 58 instruments: the watchlist scrolls inside its own panel, the quote and the account stay in sight */
+.term.inv .left{overflow:hidden}
+.term.inv .left .pn:first-child{flex:1 1 0;min-height:150px;overflow:auto}
+.term.inv .left .pn:first-child .phd{position:sticky;top:0;z-index:1}

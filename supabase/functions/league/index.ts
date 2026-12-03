@@ -1,25 +1,29 @@
 // Andra Markets leagues: the Edge Function "league" of the project's Supabase (README, Leagues).
 //
-// Two calls, both from a signed-in reader of the Trading Simulator:
-//   {action: "start"}           draws the day's hidden session (once, the same for everyone) and
-//                               notes that the reader began it.
-//   {action: "submit", fills}   replays the reader's fills over the session's real five-minute bars
-//                               and writes the score itself. A fill at a price its bar never traded,
-//                               or one beyond the buying power, refuses the whole session.
+// A league session is an invented day of the market (session-gen.js, the same file the site serves as
+// assets/session-gen.js). The server draws it from a secret kept in the database, one path for each
+// player, and hands it out a minute at a time: nobody, the player included, can read a minute before
+// its time has come. Every order is filled here, at the open of the first minute not yet handed out,
+// so a price can never be chosen with hindsight. The score is worked out from those fills alone.
 //
-// The bars are the ones the site publishes for the Trading Simulator (assets/simdata-intra-<market>.js);
-// the arithmetic is the terminal's own (assets/terminal.js: unpack, sessions, align, fill, endDay, finish).
+//   {action: "start"}                the player's session of the day begins (or is taken up again)
+//   {action: "bars", from}           the bars released since `from`, and how long until the next
+//   {action: "order", k, sd, q}      a fill at the server's price, or the reason it is refused
+//   {action: "finish"}               the score, once the last minute is out
+//   {action: "replay", handle, day}  a finished session and its fills: the player's own, or anyone's
+//                                    once that league day is over
+//   {action: "peek"}                 the whole of today's session: administrators only
+//
 // Deployed with JWT verification off: the function checks the reader's token itself.
 import { createClient } from "jsr:@supabase/supabase-js@2";
+import "./session-gen.js";
 
-const SITE = (Deno.env.get("LEAGUE_SITE") ?? "https://andramarkets.com").replace(/\/$/, "");
-const MARKETS: Record<string, [string, number]> = {
-  SPX: ["sp500", 1000], NDX: ["nasdaq", 2500], DJI: ["dow", 5000], RUT: ["russell", 800],
-  XAU: ["gold", 1500], WTI: ["oil", 60], EURUSD: ["eurusd", 1.1], BTC: ["bitcoin", 30000],
-};
-const CAP = 100000, MAXLEV = 2, RATE = 0.02 / 252, BORROW = 0.01 / 252, COMM = 0.0002, STEPS = 78;
-const EDGE = 0.0005;      // a fill may sit this far outside its bar: the terminal's half spread and slippage
-const WINDOW = 90 * 60e3; // from starting the session to sending it
+// deno-lint-ignore no-explicit-any
+const Gen = (globalThis as any).AndraGen;
+const N: number = Gen.N, DT = 600; // 390 minutes, one every 0.6 seconds: a session lasts about four minutes
+const CAP = 100000, MAXLEV = 2, RATE = 0.02 / 252, BORROW = 0.01 / 252, HALF = 0.0001, COMM = 0.0002;
+const UNI: { k: string; dp: number }[] = Gen.UNI;
+const IDX: Record<string, number> = Object.fromEntries(UNI.map((u, i) => [u.k, i]));
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -28,110 +32,65 @@ const CORS = {
 };
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { ...CORS, "Content-Type": "application/json" } });
-
-type Raw = { t: number[]; o: number[]; h: number[]; l: number[]; c: number[] };
 const ETD = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });
 const etDay = (ms: number) => ETD.format(ms);
 
-// A market's bars out of its data file. The file is a script, and the deploy may drop the quotes around its keys.
-export function parse(txt: string): Raw | null {
-  const num = (k: string) => +(txt.match(new RegExp(`[{,]"?${k}"?:([0-9.e+-]+)`)) ?? [])[1];
-  const str = (k: string) => ((txt.match(new RegExp(`[{,]"?${k}"?:"([^"]*)"`)) ?? [])[1] ?? "").split(",");
-  const first = num("first"), scale = num("scale"), dt = str("dt"), c = str("c"), o = str("o"), h = str("h"), l = str("l");
-  if (!first || !scale || c.length < 500) return null;
-  const raw: Raw = { t: [], o: [], h: [], l: [], c: [] };
-  let t = first * 1000;
-  for (let i = 0; i < c.length; i++) {
-    if (i) t += +dt[i - 1] * 6e4;
-    const ci = +c[i];
-    raw.t.push(t); raw.c.push(ci / scale); raw.o.push((ci + +o[i]) / scale); raw.h.push((ci + +h[i]) / scale); raw.l.push((ci + +l[i]) / scale);
-  }
-  return raw;
-}
-const cache = new Map<string, { at: number; raw: Raw }>();
-async function load(key: string): Promise<Raw> {
-  const hit = cache.get(key);
-  if (hit && Date.now() - hit.at < 10 * 60e3) return hit.raw;
-  const res = await fetch(`${SITE}/assets/simdata-intra-${key}.js`, { headers: { "User-Agent": "andra-league" } });
-  if (!res.ok) throw new Error("data " + key);
-  const raw = parse(await res.text());
-  if (!raw) throw new Error("data " + key);
-  cache.set(key, { at: Date.now(), raw });
-  return raw;
-}
-// whole sessions among the bars: runs of one New York day with 70 bars or more
-export function sessions(R: Raw) {
-  const out: { i: number; n: number; day: string }[] = [];
+type Bars = { o: number[]; h: number[]; l: number[]; c: number[]; v: number[] };
+type Session = Record<string, Bars>;
+type Fill = { seq: number; bar: number; k: string; sd: number; q: number; price: number };
+
+// Random numbers nobody can guess: the keystream of AES-CTR under a key made from the day's secret.
+async function stream(secret: string, label: string, count: number) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(secret + ":" + label));
+  const key = await crypto.subtle.importKey("raw", digest, { name: "AES-CTR" }, false, ["encrypt"]);
+  const buf = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-CTR", counter: new Uint8Array(16), length: 64 }, key, new Uint8Array(count * 4)));
+  const view = new DataView(buf.buffer);
   let i = 0;
-  while (i < R.t.length) {
-    const d = etDay(R.t[i]); let j = i;
-    while (j < R.t.length && etDay(R.t[j]) === d) j++;
-    if (j - i >= 70) out.push({ i, n: j - i, day: d });
-    i = j;
-  }
-  return out;
+  return () => { if (i >= count) i = 0; return view.getUint32(4 * i++) / 4294967296; };
 }
-// One market on the session's bars (the S&P 500's), rebased as the terminal rebases it.
-export function align(r: Raw, R: Raw, start: number, days: number, base: number) {
-  const W0 = Math.min(260, start), o: number[] = [], h: number[] = [], l: number[] = [], c: number[] = [], n = r.t.length;
-  let q = -1;
-  for (let i = start - W0; i < start + days; i++) {
-    const T = R.t[i];
-    while (q + 1 < n && r.t[q + 1] <= T) q++;
-    if (q >= 0 && r.t[q] === T) { o.push(r.o[q]); h.push(r.h[q]); l.push(r.l[q]); c.push(r.c[q]); }
-    else { const pc = q >= 0 ? r.c[q] : r.o[0]; o.push(pc); h.push(pc); l.push(pc); c.push(pc); }
-  }
-  for (let i = 1; i < c.length; i++) if (h[i] === l[i] && c[i] !== c[i - 1]) { o[i] = c[i - 1]; h[i] = Math.max(o[i], c[i]); l[i] = Math.min(o[i], c[i]); }
-  const f = base / (W0 > 0 ? c[W0 - 1] : o[0]);
-  return { o: o.slice(W0).map((x) => x * f), h: h.slice(W0).map((x) => x * f), l: l.slice(W0).map((x) => x * f), c: c.slice(W0).map((x) => x * f) };
+const made = new Map<string, Session>();
+// The day's kind is the same for everyone; the path is the player's own.
+async function session(seed: string, day: string, player: string): Promise<Session> {
+  const id = day + ":" + player, hit = made.get(id);
+  if (hit) return hit;
+  const s: Session = Gen.session(await stream(seed, "day", 64), await stream(seed, "path:" + player, 220000));
+  if (made.size > 40) made.delete(made.keys().next().value as string);
+  made.set(id, s);
+  return s;
 }
-function rng(seed: number) { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
-function hash(x: string) { let h = 2166136261; for (let i = 0; i < x.length; i++) { h ^= x.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
 
-type Fill = { d: number; k: string; sd: number; q: number; price: number; tag?: string };
-
-// The score of a list of fills over a session, or the reason it is refused.
-export function replay(fills: Fill[], D: Record<string, { o: number[]; h: number[]; l: number[]; c: number[] }>, days: number) {
+// The account after the fills made up to bar `upto` (those of that bar included), marked at `mark`.
+function ledger(fills: Fill[], S: Session, upto: number, close: boolean) {
   const pos: Record<string, number> = {};
-  let cash = CAP, last = 0;
-  const list = fills.slice();
-  while (list.length && list[list.length - 1].tag === "CLOSE") list.pop(); // the close is the server's to make
-  for (const f of list) {
-    if (!Number.isInteger(f.d) || f.d < last || f.d >= days) return { error: "order" };
-    if (!D[f.k] || (f.sd !== 1 && f.sd !== -1)) return { error: "market" };
-    if (!(f.q > 0 && f.q < 1e7 && f.price > 0 && Number.isFinite(f.q) && Number.isFinite(f.price))) return { error: "size" };
-    last = f.d;
-  }
-  let n = 0;
-  for (let d = 0; d < days; d++) {
-    for (; n < list.length && list[n].d === d; n++) {
-      const f = list[n], g = D[f.k];
-      if (f.price < g.l[d] * (1 - EDGE) || f.price > g.h[d] * (1 + EDGE)) return { error: "price", at: n };
-      const u0 = pos[f.k] ?? 0, u1 = u0 + f.sd * f.q;
-      if (Math.abs(u1) > Math.abs(u0) + 1e-9) {
-        // buying power, marked at the bar's close: the terminal marks inside the bar, so some room is left
-        let eq = cash, gross = 0;
-        for (const k in pos) { eq += pos[k] * D[k].c[d]; if (k !== f.k) gross += Math.abs(pos[k]) * D[k].c[d]; }
-        gross += Math.abs(u1) * g.c[d];
-        if (eq <= 0 || gross > MAXLEV * eq * 1.15 + 1) return { error: "power", at: n };
-      }
+  let cash = CAP, n = 0;
+  const list = fills.slice().sort((a, b) => a.seq - b.seq);
+  for (let d = 0; d <= upto && d < N; d++) {
+    for (; n < list.length && list[n].bar <= d; n++) {
+      const f = list[n];
       cash -= f.sd * f.q * f.price + Math.max(1, f.q * f.price * COMM);
-      pos[f.k] = Math.abs(u1) < 1e-9 ? 0 : u1;
+      const u = (pos[f.k] ?? 0) + f.sd * f.q;
+      pos[f.k] = Math.abs(u) < 1e-9 ? 0 : u;
     }
+    if (d === upto && !close) break; // the bar is not over: no interest for it yet
     let short = 0;
-    for (const k in pos) short += Math.max(0, -pos[k]) * D[k].c[d];
-    cash += cash * RATE / STEPS - short * BORROW / STEPS;
+    for (const k in pos) short += Math.max(0, -pos[k]) * S[k].c[d];
+    cash += cash * RATE / N - short * BORROW / N;
   }
-  for (const k in pos) {
+  if (close) for (const k in pos) {
     const u = pos[k]; if (!u) continue;
-    const price = D[k].c[days - 1], q = Math.abs(u);
+    const price = S[k].c[N - 1], q = Math.abs(u);
     cash -= -Math.sign(u) * q * price + Math.max(1, q * price * COMM);
+    pos[k] = 0;
   }
-  const bm = CAP * D.SPX.c[days - 1] / D.SPX.o[0];
-  const points = (cash - bm) / CAP * 100, ret = (cash / CAP - 1) * 100;
-  if (!Number.isFinite(points) || Math.abs(points) > 80) return { error: "result" };
-  return { points: Math.round(points * 100) / 100, ret: Math.round(ret * 100) / 100, fills: list.length };
+  return { cash, pos };
 }
+function score(fills: Fill[], S: Session) {
+  const { cash } = ledger(fills, S, N - 1, true), bm = CAP * S.SPX.c[N - 1] / S.SPX.o[0];
+  return { points: Math.round((cash - bm) / CAP * 1e4) / 100, ret: Math.round((cash / CAP - 1) * 1e4) / 100 };
+}
+const row = (S: Session, i: number) => UNI.map((u) => { const b = S[u.k], r = (x: number) => +x.toFixed(u.dp + 2); return [r(b.o[i]), r(b.h[i]), r(b.l[i]), r(b.c[i]), b.v[i]]; });
+// five-minute candles of one instrument, for a replay
+const five = (b: Bars, dp: number) => { const out = []; for (let i = 0; i < N; i += 5) { let h = -Infinity, l = Infinity; for (let j = i; j < i + 5 && j < N; j++) { h = Math.max(h, b.h[j]); l = Math.min(l, b.l[j]); } out.push([b.o[i], h, l, b.c[Math.min(N - 1, i + 4)]].map((x) => +x.toFixed(dp + 1))); } return out; };
 
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
@@ -142,49 +101,108 @@ Deno.serve(async (req) => {
     const { data: who } = await db.auth.getUser(token);
     if (!who?.user) return json({ error: "signin" }, 401);
     const body = await req.json().catch(() => ({}));
-    const { data: player } = await db.from("league_players").select("id").eq("user_id", who.user.id).maybeSingle();
-    if (!player) return json({ error: "name" }, 400);
-
+    const { data: player } = await db.from("league_players").select("id,handle,banned").eq("user_id", who.user.id).maybeSingle();
     const now = Date.now(), day = etDay(now);
+    const seedOf = async (d: string, make: boolean) => {
+      let { data } = await db.from("league_days").select("seed").eq("day", d).maybeSingle();
+      if (!data?.seed && make) {
+        const seed = [...crypto.getRandomValues(new Uint8Array(32))].map((b) => b.toString(16).padStart(2, "0")).join("");
+        if (data) await db.from("league_days").update({ seed }).eq("day", d).is("seed", null);
+        else await db.from("league_days").upsert({ day: d, session_day: d, bars: N, seed }, { onConflict: "day", ignoreDuplicates: true });
+        data = (await db.from("league_days").select("seed").eq("day", d).maybeSingle()).data;
+      }
+      return data?.seed as string | undefined;
+    };
+    const fillsOf = async (pid: string, d: string): Promise<Fill[]> =>
+      ((await db.from("league_fills").select("seq,bar,k,sd,q,price").eq("player_id", pid).eq("day", d).order("seq")).data ?? [])
+        .map((f) => ({ seq: f.seq, bar: f.bar, k: f.k, sd: f.sd, q: +f.q, price: +f.price }));
+    // writes the score of a session that has run its course; true when it is written (now or before)
+    const settle = async (pid: string, d: string) => {
+      const seed = await seedOf(d, false);
+      if (!seed) return null;
+      const fl = await fillsOf(pid, d), out = score(fl, await session(seed, d, pid));
+      await db.from("league_results").upsert({ player_id: pid, day: d, points: out.points, ret: out.ret, fills: fl.length }, { onConflict: "player_id,day", ignoreDuplicates: true });
+      return out;
+    };
+
+    // ---- a finished session, to watch: one's own, or anyone's once its league day is over
+    if (body.action === "replay") {
+      const d = String(body.day ?? ""), { data: admin } = await db.from("league_admins").select("user_id").eq("user_id", who.user.id).maybeSingle();
+      const { data: p } = await db.from("league_players").select("id,handle,bot,banned").eq("handle_key", String(body.handle ?? "").toLowerCase()).maybeSingle();
+      if (!p || p.bot || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return json({ error: "none" }, 404);
+      const { data: res } = await db.from("league_results").select("points,ret").eq("player_id", p.id).eq("day", d).maybeSingle();
+      if (!res) return json({ error: "none" }, 404);
+      if (!(d < day || (player && p.id === player.id) || admin)) return json({ error: "soon" }, 403);
+      const seed = await seedOf(d, false);
+      if (!seed) return json({ error: "none" }, 404);
+      const S = await session(seed, d, p.id), fl = await fillsOf(p.id, d), syms = ["SPX", ...new Set(fl.map((f) => f.k).filter((k) => k !== "SPX"))];
+      return json({ handle: p.handle, day: d, points: +res.points, ret: +res.ret, fills: fl.map((f) => ({ bar: f.bar, k: f.k, sd: f.sd, q: f.q, price: f.price })),
+        bars: Object.fromEntries(syms.map((k) => [k, five(S[k], UNI[IDX[k]].dp)])) });
+    }
+
+    if (!player) return json({ error: "name" }, 400);
+    if (player.banned) return json({ error: "banned" }, 403);
     const dow = new Date(day + "T12:00:00Z").getUTCDay();
-    if (dow === 0 || dow === 6) return json({ error: "closed" }, 400);
-    const { data: done } = await db.from("league_results").select("points").eq("player_id", player.id).eq("day", day).maybeSingle();
-    if (done) return json({ error: "played", points: done.points }, 400);
-
-    // the day's session: drawn once from the sessions at least five days old, then kept
-    const R = await load("sp500"), S = sessions(R);
-    let { data: drawn } = await db.from("league_days").select("session_day,bars").eq("day", day).maybeSingle();
-    if (!drawn) {
-      const cut = etDay(now - 5 * 864e5), old = S.filter((x) => x.day <= cut).length || S.length;
-      if (!old) return json({ error: "data" }, 503);
-      const s = S[Math.floor(rng(hash("andra-league-" + day))() * old)];
-      await db.from("league_days").upsert({ day, session_day: s.day, bars: s.n }, { onConflict: "day", ignoreDuplicates: true });
-      drawn = (await db.from("league_days").select("session_day,bars").eq("day", day).maybeSingle()).data;
-    }
-    const sess = S.find((x) => x.day === drawn!.session_day);
-    if (!sess) return json({ error: "data" }, 503);
-
+    const { data: done } = await db.from("league_results").select("points,ret").eq("player_id", player.id).eq("day", day).maybeSingle();
     const { data: began } = await db.from("league_starts").select("started_at").eq("player_id", player.id).eq("day", day).maybeSingle();
+    const t0 = began ? Date.parse(began.started_at) : 0;
+    const released = began ? Math.max(0, Math.min(N, Math.floor((now - t0) / DT) + 1)) : 0;
+
+    if (body.action === "peek") {
+      const { data: admin } = await db.from("league_admins").select("user_id").eq("user_id", who.user.id).maybeSingle();
+      if (!admin) return json({ error: "admin" }, 403);
+      const S = await session((await seedOf(day, true))!, day, player.id);
+      return json({ day, bars: Object.fromEntries(UNI.map((u) => [u.k, five(S[u.k], u.dp)])) });
+    }
     if (body.action === "start") {
-      if (began && now - Date.parse(began.started_at) > WINDOW) return json({ error: "late" }, 400);
+      // a session of an earlier day left unfinished is scored first, with the fills it had
+      const { data: open } = await db.from("league_starts").select("day").eq("player_id", player.id).lt("day", day).order("day", { ascending: false }).limit(5);
+      for (const s of open ?? []) {
+        const { data: r } = await db.from("league_results").select("day").eq("player_id", player.id).eq("day", s.day).maybeSingle();
+        if (!r) await settle(player.id, s.day);
+      }
+      if (done) return json({ error: "played", points: +done.points }, 400);
+      if (dow === 0 || dow === 6) return json({ error: "closed" }, 400);
+      await seedOf(day, true);
+      if (began && released >= N) { const out = await settle(player.id, day); return json({ error: "played", points: out?.points }, 400); }
       if (!began) await db.from("league_starts").insert({ player_id: player.id, day });
-      return json({ day, session: sess.day, bars: sess.n });
+      return json({ day, dt: DT, n: began ? released : 1, fills: began ? await fillsOf(player.id, day) : [] });
     }
-    if (body.action !== "submit") return json({ error: "action" }, 400);
     if (!began) return json({ error: "nostart" }, 400);
-    if (now - Date.parse(began.started_at) > WINDOW) return json({ error: "late" }, 400);
-    const fills: Fill[] = Array.isArray(body.fills) ? body.fills.slice(0, 600) : [];
-    const D: Record<string, { o: number[]; h: number[]; l: number[]; c: number[] }> = {};
-    for (const sym of new Set(["SPX", ...fills.map((f) => String(f?.k))])) {
-      const m = MARKETS[sym];
-      if (!m) return json({ error: "market" }, 400);
-      D[sym] = align(sym === "SPX" ? R : await load(m[0]), R, sess.i, sess.n, m[1]);
+    const seed = await seedOf(day, false);
+    if (!seed) return json({ error: "nostart" }, 400);
+    const S = await session(seed, day, player.id);
+
+    if (body.action === "bars") {
+      const from = Math.max(0, Math.min(N, Math.floor(+body.from) || 0)), bars = [];
+      for (let i = from; i < released; i++) bars.push(row(S, i));
+      return json({ from, n: released, bars, wait: released >= N ? 0 : Math.max(60, t0 + released * DT - Date.now() + 40) });
     }
-    const out = replay(fills.map((f) => ({ d: f.d, k: String(f.k), sd: f.sd, q: +f.q, price: +f.price, tag: f.tag })), D, sess.n);
-    if ("error" in out) return json(out, 400);
-    const { error } = await db.from("league_results").insert({ player_id: player.id, day, points: out.points, ret: out.ret, fills: out.fills });
-    if (error) return json({ error: "played" }, 400);
-    return json({ ok: true, day, points: out.points, ret: out.ret });
+    if (body.action === "order") {
+      const k = String(body.k), sd = +body.sd, q = +body.q, m = released; // the first minute nobody has seen
+      if (done || m >= N) return json({ error: "closed" }, 400);
+      if (!(k in IDX) || (sd !== 1 && sd !== -1) || !(q > 0 && q < 1e7)) return json({ error: "order" }, 400);
+      const fl = await fillsOf(player.id, day);
+      if (fl.length >= 400) return json({ error: "many" }, 400);
+      const price = +(S[k].o[m] * (1 + sd * HALF)).toFixed(UNI[IDX[k]].dp + 2), L = ledger(fl, S, m, false), u0 = L.pos[k] ?? 0, u1 = u0 + sd * q;
+      if (Math.abs(u1) > Math.abs(u0) + 1e-9) {
+        let eq = L.cash, gross = 0;
+        for (const x in L.pos) { eq += L.pos[x] * S[x].o[m]; if (x !== k) gross += Math.abs(L.pos[x]) * S[x].o[m]; }
+        gross += Math.abs(u1) * S[k].o[m];
+        if (eq <= 0 || gross > MAXLEV * eq + 1) return json({ error: "power" }, 400);
+      }
+      const seq = fl.length ? fl[fl.length - 1].seq + 1 : 1;
+      const { error } = await db.from("league_fills").insert({ player_id: player.id, day, seq, bar: m, k, sd, q, price });
+      if (error) return json({ error: "busy" }, 409);
+      return json({ ok: true, k, sd, q, price, bar: m });
+    }
+    if (body.action === "finish") {
+      if (done) return json({ ok: true, day, points: +done.points, ret: +done.ret });
+      if (now < t0 + N * DT - 400) return json({ error: "early" }, 400);
+      const out = await settle(player.id, day);
+      return out ? json({ ok: true, day, ...out }) : json({ error: "server" }, 500);
+    }
+    return json({ error: "action" }, 400);
   } catch (e) {
     return json({ error: "server", detail: String((e as Error)?.message ?? e).slice(0, 80) }, 500);
   }

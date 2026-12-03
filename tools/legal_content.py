@@ -149,8 +149,9 @@ PRIVACY = [
      "<p>If you play in the <a href=\"../leagues/\">leagues</a>, you choose a public name, and we keep it with "
      "the score of each league session you send, your division and the leagues you start or join. Other "
      "players see your public name, your division and your scores in the tables; your email address is "
-     "never shown. To score a session, the trades you made in it are sent to the server and checked; the "
-     "trades themselves are not kept.</p>"
+     "never shown. The trades you make in a league session are made on the server and kept with it: you "
+     "can watch your own sessions again, and once a league day is over other players can watch any "
+     "session of that day, trade by trade, under its player's public name.</p>"
      "<p>You can delete your account at any time on the account page (Delete my account). The account, "
      "its email address and, if you played in the leagues, your public name and your scores are then "
      "removed at once.</p>"),

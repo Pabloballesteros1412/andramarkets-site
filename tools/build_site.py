@@ -3071,7 +3071,7 @@ def terminal_page(kind, sim):
         intro = """<p class="eb">Paper trading terminal</p>
               <h2>$100,000. One real session. Five minutes a bar.</h2>
               <p>A hidden day of the US market, from the opening bell to the close. Indices, gold, oil, the euro and bitcoin, long or short with up to 2× margin. Everything is closed at the bell: can you end the day ahead of simply holding the S&amp;P 500?</p>
-              <div class="seg" role="group" aria-label="Game" data-t="modes"><button type="button" data-mode="daily" aria-pressed="true">Today's challenge</button><button type="button" data-mode="random" aria-pressed="false">Random session</button><button type="button" data-mode="league" aria-pressed="false" hidden>League session</button></div>"""
+              <div class="seg" role="group" aria-label="Game" data-t="modes"><button type="button" data-mode="daily" aria-pressed="true">Today's challenge</button><button type="button" data-mode="random" aria-pressed="false">Random session</button><button type="button" data-mode="invented" aria-pressed="false" hidden>Invented session</button><button type="button" data-mode="league" aria-pressed="false" hidden>League session</button></div>"""
         how = [("You get $100,000 of paper money at the opening bell of one real session of the US market, 9:30 to 16:00 New York "
                 "time, without being told which day it is. The chart moves in five-minute bars, 78 to the session. Every market "
                 "with bars that day is on the watchlist: the S&amp;P 500, the Nasdaq, the Dow, the Russell 2000, gold, crude oil, "
@@ -3277,7 +3277,7 @@ def terminal_page(kind, sim):
     league = f' data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}"' if intra else ""
     body = f'<main id="main" class="term-page" data-base="../../"{league}>\n{inner}\n</main>'
     return shell(title=f"{name}: Andra Markets Simulators", desc=html.unescape(re.sub("<[^>]+>", "", desc)), body=body,
-                 home="../../", base="../../", path=f"simulators/{slug}/", scripts=("league-api.js", "terminal.js") if intra else ("terminal.js",),
+                 home="../../", base="../../", path=f"simulators/{slug}/", scripts=("league-api.js", "session-gen.js", "terminal.js") if intra else ("terminal.js",),
                  head=f'\n<link rel="stylesheet" href="../../assets/terminal.css?v={ver("terminal.css")}">')
 
 
@@ -3293,7 +3293,7 @@ def leagues_page():
     gaits = ", ".join(reversed(LEAGUE_DIVISIONS[1:]))
     body = f"""<main id="main" class="sim-page" data-base="../">
   <div class="wrap">
-    <div class="lg" id="lg" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}" data-play="../simulators/trading-simulator/?league=1" data-account="../account/" data-horse="../andra-horse.png" data-space="../assets/space.webp">
+    <div class="lg" id="lg" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}" data-play="../simulators/trading-simulator/?league=1" data-account="../account/" data-horse="../andra-horse.png" data-space="../assets/space.webp" data-share-api="{esc(PROFILE_API)}">
       <p class="dd__crumbs"><a href="../tools-map/">Tools</a> <span aria-hidden="true">/</span> <a href="../simulators/trading-simulator/">Trading Simulator</a> <span aria-hidden="true">/</span> Leagues</p>
       <header class="lg-hero">
         <div>
@@ -3318,10 +3318,13 @@ def leagues_page():
         <button type="button" role="tab" data-tab="div" aria-selected="true">Your division</button>
         <button type="button" role="tab" data-tab="all" aria-selected="false">Everyone</button>
         <button type="button" role="tab" data-tab="priv" aria-selected="false">Your leagues</button>
+        <button type="button" role="tab" data-tab="rec" aria-selected="false">Your record</button>
+        <button type="button" role="tab" data-tab="hon" aria-selected="false">Honours</button>
         <button type="button" role="tab" data-tab="rules" aria-selected="false">How it works</button>
       </div>
 
       <div data-pane="div">
+        <p class="lg-gap" data-l="winner" hidden></p>
         <div class="lg-sh"><h2>The week so far</h2><p><span data-l="divH"></span> · <span data-l="divP"></span></p></div>
         <div class="lg-track" data-l="track" hidden></div>
         <div class="lg-axis" data-l="axis" hidden></div>
@@ -3385,17 +3388,33 @@ def leagues_page():
         </div>
       </div>
 
+      <div data-pane="rec" hidden><div data-l="prof"></div></div>
+
+      <div data-pane="hon" hidden><div data-l="hon"></div></div>
+
       <div data-pane="rules" hidden>
         <div class="lg-sh"><h2>How it works</h2></div>
-        <p class="lg-para"><b>The session.</b> Every weekday one real session of the US market is drawn, hidden and rebased, the same for everyone. You trade it once in the <a class="lg-lnk" href="../simulators/trading-simulator/?league=1">Trading Simulator</a>: five-minute bars from the opening bell to the close, a paper $100,000.</p>
+        <p class="lg-para"><b>The session.</b> Every weekday the server invents a day of the market: prices that never happened, for the S&amp;P 500, seven other markets and fifty large companies. The kind of day is the same for everyone (how nervous, whether it trends, whether news breaks); the path is yours alone. You trade it once in the <a class="lg-lnk" href="../simulators/trading-simulator/?league=1">Trading Simulator</a>, a paper $100,000 from the opening bell to the close.</p>
+        <p class="lg-para"><b>Nobody sees it first.</b> The server hands the session out a minute at a time, at its own pace: about four minutes in all, with no pause. A minute that has not come exists nowhere but on the server, and a second account would be given a different path.</p>
         <p class="lg-para"><b>The score.</b> Your return on the session less the S&amp;P 500's own, in points. Holding the index from the open to the close scores 0. Borrowing more does not help by itself: it adds to losses as much as to gains.</p>
-        <p class="lg-para"><b>The check.</b> The simulator sends your trades, not your result. The server replays them over the session's real bars, refuses a trade at a price that bar never saw, and writes the score itself. Once you start a session you have 90 minutes to send it.</p>
+        <p class="lg-para"><b>The fills.</b> Every order goes to the server, which fills it at the open of the next minute, the first price nobody has seen yet, and works your score out from its own fills. A stop or a limit is sent when its price is touched and filled the same way. Close the tab and the session runs on: it is scored at its end with what you held.</p>
         <p class="lg-para"><b>Divisions.</b> Five, named after a horse's gaits: {gaits}, and {LEAGUE_DIVISIONS[0]} at the top. Each week you sit in a group of 30. A week runs Monday to Friday and counts your best four sessions; when it closes, the first five go up and the last five go down.</p>
         <p class="lg-para"><b>Bots.</b> A group always has 30 seats. The ones no player has taken are held by bots, marked "bot" wherever they appear: they score a little above or below the market each day, and one leaves each time a player joins the group.</p>
         <p class="lg-para"><b>Your leagues.</b> Start one, send the link, and the same scores make a table among you: today, the week, the month, the year. Up to 50 players a league.</p>
+        <p class="lg-para"><b>Records and honours.</b> Every player has a page with their sessions and weeks. Once a league day is over, anyone can watch any session of it, trade by trade; the best of the day is shown on the first tab. A month is a season: its champion and the year's are written in Honours.</p>
+        <p class="lg-para"><b>Fair play.</b> The player who starts a league can expel a member from it. Andra Markets can shut a player out of the leagues; their scores are then deleted.</p>
         <p class="lg-para"><b>Your name.</b> You choose a public name the first time. Your email address is never shown, and deleting your account on the Account page removes your name and your scores.</p>
       </div>
 
+      <div class="lg-dlg" data-l="rep" hidden>
+        <div class="lg-box lg-box--wide" role="dialog" aria-modal="true" aria-labelledby="lg-h-rep">
+          <div class="lg-sh"><h2 id="lg-h-rep" data-l="repH"></h2><p data-l="repP"></p><span class="lg-grow"></span><button type="button" class="lg-lnk" data-act="repClose">Close</button></div>
+          <div class="lg-chips" role="group" aria-label="Instrument" data-l="repSyms"></div>
+          <canvas class="lg-rep" data-l="repCv" role="img" aria-label="The session in five-minute candles, with each trade marked"></canvas>
+          <p class="lg-note" style="margin-top:8px">A triangle under the candle is a buy, one over it a sale. The prices of a league session are invented.</p>
+          <table><thead><tr><th scope="col">Time</th><th scope="col"><span class="visually-hidden">Side</span></th><th scope="col" class="lg-rt">Quantity</th><th scope="col">Market</th><th scope="col" class="lg-rt">Price</th></tr></thead><tbody data-l="repT"></tbody></table>
+        </div>
+      </div>
       <div class="lg-dlg" data-l="share" hidden>
         <div class="lg-box" role="dialog" aria-modal="true" aria-labelledby="lg-h-share">
           <div class="lg-sh"><h2 id="lg-h-share">Share your place</h2><span class="lg-grow"></span><button type="button" class="lg-lnk" data-act="share">Close</button></div>
