@@ -43,6 +43,7 @@ ANNUAL = ("10-K", "20-F")
 STALE_13F_DAYS = 270
 MIN_WORDS = 3000  # fewer words than this in the recognised sections: they were not recognised well
 LOCK = threading.Lock()
+FULL = False  # --full: read and store the whole report (set in main)
 
 
 def load_index():
@@ -63,9 +64,10 @@ def counts(findings):
     return c
 
 
-def keep_pages(pages, findings):
-    """Only the pages with findings are stored; finding positions move with them."""
-    used = sorted({f["at"][0] for f in findings})
+def keep_pages(pages, findings, base=None, full=False):
+    """The pages stored: every page of a full report, else only the pages with findings
+    (finding positions move with them). Pictures link to the filing's own copy at the SEC."""
+    used = list(range(len(pages))) if full else sorted({f["at"][0] for f in findings})
     remap = {old: new for new, old in enumerate(used)}
     for f in findings:
         f["at"][0] = remap[f["at"][0]]
@@ -81,6 +83,11 @@ def keep_pages(pages, findings):
                 nb["r"] = 1
             if b.get("k"):
                 nb["k"] = b["k"]
+            if b.get("img"):
+                src = b["img"]
+                nb["img"] = src if src.startswith(("http://", "https://")) or not base else base + src.lstrip("./")
+                if b.get("iw") and b.get("ih"):
+                    nb["iw"], nb["ih"] = b["iw"], b["ih"]
             blocks.append(nb)
         out.append({"n": p["n"], "label": p["label"], "blocks": blocks})
     return out
@@ -121,6 +128,8 @@ def process_company(sec, ent, filing, dry_run=False, manual=False):
     pages = doc["pages"]
     read = set(parse.READ[form])
     found = {b["s"] for p in pages for b in p["blocks"]}
+    if FULL:
+        read = set(found)  # the whole report, financial statements included
     note = None
     in_read = sum(len(b["t"].split()) for p in pages for b in p["blocks"] if b["s"] in read)
     if not read & found or in_read < MIN_WORDS:
@@ -129,7 +138,7 @@ def process_company(sec, ent, filing, dry_run=False, manual=False):
         note = "sections not recognised; read the whole report"
         if not read - {""}:
             read = {""}
-    text, cut = extract.filing_text(pages, read)
+    text, cut = extract.filing_text(pages, read, cap=10 ** 9 if FULL else extract.SECTION_CAP)
     words = len(text.split())
     if cut:
         note = ((note + "; ") if note else "") + "read the first {:,} words of {}".format(
@@ -156,7 +165,8 @@ def process_company(sec, ent, filing, dry_run=False, manual=False):
     keywords.tag_blocks([b for p in pages for b in p["blocks"]], raw)
     return {
         "pages_total": len(pages), "sections": {k: parse.TITLES[form].get(k, v) for k, v in doc["sections"].items() if k in read},
-        "pages": keep_pages(pages, findings), "findings": findings,
+        "pages": keep_pages(pages, findings, archive_url(ent["cik"], filing["accession"], ""), FULL),
+        "findings": findings, "full": FULL,
         "rejected": len(rejected), "candidates": len(raw["findings"]), "words_read": words,
         "usage": usage, "note": note,
     }
@@ -215,12 +225,15 @@ def main():
     ap.add_argument("--only", help="comma-separated tickers (F<cik> for a manager)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--manual", action="store_true", help="findings from data/filings-manual, no API call")
+    ap.add_argument("--full", action="store_true", help="read and store the whole report, statements and charts")
     ap.add_argument("--force", action="store_true", help="read filings already in the index again")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--no-funds", action="store_true")
     ap.add_argument("--no-companies", action="store_true")
     ap.add_argument("--limit", type=int, default=0, help="at most this many new filings (0: all)")
     args = ap.parse_args()
+    global FULL
+    FULL = args.full
 
     universe = json.loads((OUT / "universe.json").read_text())
     ents = ([] if args.no_companies else universe["companies"]) + ([] if args.no_funds else universe["funds"])

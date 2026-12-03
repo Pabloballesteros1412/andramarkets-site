@@ -81,7 +81,7 @@ def filing_text(pages, read, cap=SECTION_CAP):
     used, cut = {}, set()
     for p in pages:
         for b in p["blocks"]:
-            if b["s"] not in read:
+            if b.get("img") or b["s"] not in read:
                 continue
             n = len(b["t"].split())
             if used.get(b["s"], 0) + n > cap:
