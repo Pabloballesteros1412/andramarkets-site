@@ -7,6 +7,7 @@
   if (!root || !L || !L.ready) return;
   var DIV = { 1: "Andra", 2: "Gallop", 3: "Canter", 4: "Trot", 5: "Walk" }, MINUS = "−", DASH = "—";
   var PLAY = root.getAttribute("data-play"), ACCOUNT = root.getAttribute("data-account"), HORSE = root.getAttribute("data-horse"), SPACE = root.getAttribute("data-space");
+  var X = { admin: false, banned: false, winner: null }, PROF = null, HON = null, REP = null, repSym = "SPX";
   var S = null, tab = "div", per = "day", lper = "week", lid = null, MINE = null, ALL = null, shareKind = "week";
   var params = new URLSearchParams(location.search), joinCode = params.get("join");
 
@@ -17,10 +18,11 @@
   function sg(v, d) { var r = +(+v).toFixed(d == null ? 1 : d); return '<span class="' + (r > 0 ? "lg-up" : r < 0 ? "lg-dn" : "") + '">' + num(v, d) + "</span>"; }
   function ord(n) { var v = n % 100, s = v > 10 && v < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"; return n + s; }
   function moved(was, place) { var n = was == null ? 0 : was - place; return n > 0 ? '<span class="lg-up">▲ ' + n + "</span>" : n < 0 ? '<span class="lg-dn">▼ ' + (-n) + "</span>" : '<span class="lg-mut">–</span>'; }
-  function who(r) { return esc(r.me ? "You (" + r.h + ")" : r.h) + (r.b ? '<span class="lg-bot">bot</span>' : ""); }
+  function who(r) { return '<button type="button" class="lg-name-b" data-prof="' + esc(r.h) + '">' + esc(r.me ? "You (" + r.h + ")" : r.h) + "</button>" + (r.b ? '<span class="lg-bot">bot</span>' : ""); }
+  function longDay(iso) { return DAYN[dow(iso)] + " " + (+iso.slice(8)) + " " + MON[+iso.slice(5, 7) - 1] + (iso.slice(0, 4) !== S.day.slice(0, 4) ? " " + iso.slice(0, 4) : ""); }
   function status(text) { $("status").textContent = text || ""; }
   var WHY = { signin: "Sign in first.", shape: "Use 3 to 20 letters, figures, dots or underscores.", taken: "That name is taken. Try another.", name: "Choose your public name first.",
-    code: "No league has that code.", full: "That league is full: 50 players.", many: "You have started ten leagues, the most one player can.", owner: "Only the player who started the league can do that.",
+    code: "No league has that code.", none: "No such player.", admin: "Only an administrator can do that.", soon: "That session can be watched once its league day is over.", banned: "This account cannot play in the leagues.", full: "That league is full: 50 players.", many: "You have started ten leagues, the most one player can.", owner: "Only the player who started the league can do that.",
     offline: "No connection. Try again.", server: "The league did not answer. Try again in a moment." };
   function why(a) { return WHY[a.error] || WHY.server; }
 
@@ -136,6 +138,9 @@
         '</td><td class="lg-who">' + who(r) + '</td><td class="lg-hide">' + bars(r.d) + '</td><td class="lg-rt">' + today + '</td><td class="lg-rt"><b>' + (r.n ? sg(r.p, 2) : '<span class="lg-mut">' + DASH + "</span>") + "</b></td></tr>";
     });
     $("divT").innerHTML = h2;
+    var wn = X.winner;
+    $("winner").hidden = !wn;
+    if (wn) $("winner").innerHTML = "The best session of " + longDay(wn.day) + ": <b>" + esc(wn.h) + "</b> with " + sg(wn.p, 2) + ' points. <button type="button" class="lg-lnk" data-watch="' + esc(wn.h) + '" data-day="' + esc(wn.day) + '">Watch it</button>';
     $("divNote").textContent = S.open && !seen ? "Today's scores are shown to you once you have played today's session; until then the table stands as of yesterday." : "";
     $("ladder").innerHTML = [1, 2, 3, 4, 5].map(function (d) {
       var n = (S.groups && S.groups[d]) || 0, on = P && d === g.division;
@@ -211,10 +216,105 @@
     var place = 0;
     $("viewT").innerHTML = v.locked ? "" : v.rows.map(function (r) {
       if (r.n) place++;
-      return '<tr class="' + (r.n && place <= 3 ? "lg-m" + place + " " : "") + (r.me ? "lg-me" : "") + '"><td class="lg-pos">' + (r.n ? place : "") + '</td><td class="lg-who">' + who(r) + '</td><td class="lg-hide lg-mut">' + DIV[r.dv] + '</td><td class="lg-hide">' + (lper === "week" ? bars(r.d) : r.n + (r.n === 1 ? " session" : " sessions")) + '</td><td class="lg-rt"><b>' + (r.n ? sg(r.p, 2) : '<span class="lg-mut">' + DASH + "</span>") + "</b></td></tr>";
+      return '<tr class="' + (r.n && place <= 3 ? "lg-m" + place + " " : "") + (r.me ? "lg-me" : "") + '"><td class="lg-pos">' + (r.n ? place : "") + '</td><td class="lg-who">' + who(r) + '</td><td class="lg-hide lg-mut">' + DIV[r.dv] + '</td><td class="lg-hide">' + (lper === "week" ? bars(r.d) : r.n + (r.n === 1 ? " session" : " sessions")) + '</td><td class="lg-rt"><b>' + (r.n ? sg(r.p, 2) : '<span class="lg-mut">' + DASH + "</span>") + "</b>" + ((v.mine || X.admin) && !r.me ? ' <button type="button" class="lg-lnk" data-expel="' + esc(r.h) + '">Expel</button>' : "") + "</td></tr>";
     }).join("");
   }
   function loadPriv() { if (!S.player) return renderPriv(); L.rpc("league_mine", { lid: lid, per: lper }).then(function (a) { if (!a.error) { MINE = a; if (a.view) lid = a.view.id; } renderPriv(); if (a.error) status(why(a)); }); }
+
+  /* A player's record ---------------------------------------------------------------------- */
+
+  function renderProfile() {
+    var el = $("prof"), p = PROF;
+    if (!p) { el.innerHTML = '<p class="lg-para">' + (S.player ? "Loading\u2026" : "Sign in and choose a public name to keep a record of your sessions. Choose a player in any table to see theirs.") + "</p>"; return; }
+    if (p.error) { el.innerHTML = '<p class="lg-para">' + esc(why(p)) + "</p>"; return; }
+    var st = p.stats || {}, y = p.year, hn = p.honours || {}, f = [], won = [];
+    f.push(["Sessions", st.n || 0, "since " + (+p.since.slice(8)) + " " + MON[+p.since.slice(5, 7) - 1] + " " + p.since.slice(0, 4)]);
+    f.push(["All points", st.n ? sg(st.total, 1) : DASH, st.n ? "an average of " + num(st.avg, 2) : "no session yet"]);
+    f.push(["Sessions ahead", st.n ? Math.round(st.won / st.n * 100) + "%" : DASH, st.n ? st.won + " of " + st.n + " beat the market" : ""]);
+    f.push(["Best and worst", st.n ? sg(st.best, 2) + ' <span class="lg-mut">/</span> ' + sg(st.worst, 2) : DASH, "in one session"]);
+    f.push(["This year", y ? ord(y.rank) : DASH, y ? "of " + (+y.of).toLocaleString("en-US") + ", " + num(y.p, 1) + " points" : "no session yet"]);
+    if (hn.months && hn.months.length) won.push("Champion of " + hn.months.map(function (m) { return MON[+m.slice(5) - 1] + " " + m.slice(0, 4); }).join(", "));
+    if (hn.weeks) won.push(hn.weeks + (hn.weeks === 1 ? " week" : " weeks") + " won in their group");
+    if (hn.ups) won.push(hn.ups + (hn.ups === 1 ? " promotion" : " promotions"));
+    var h = '<div class="lg-sh"><h2>' + esc(p.handle) + (p.bot ? '<span class="lg-bot">bot</span>' : "") + "</h2><p>" + DIV[p.division] + (p.own ? " · your record" : "") + (p.banned ? " · shut out of the leagues" : "") + '</p><span class="lg-grow"></span>' +
+      (X.admin && !p.bot && !p.own ? '<button type="button" class="lg-lnk" data-ban="' + esc(p.handle) + '" data-shut="' + (p.banned ? "0" : "1") + '">' + (p.banned ? "Let back into the leagues" : "Shut out of the leagues") + "</button>" : "") + "</div>" +
+      '<dl class="lg-figs">' + f.map(function (x) { return "<div><dt>" + x[0] + "</dt><dd>" + x[1] + "</dd><small>" + x[2] + "</small></div>"; }).join("") + "</dl>" +
+      (won.length ? '<p class="lg-para"><b>Honours.</b> ' + esc(won.join(" · ")) + ".</p>" : "") +
+      '<div class="lg-cols"><div><div class="lg-sh"><h2>Sessions</h2><p>the last ' + Math.min(60, (p.sessions || []).length) + "</p></div>";
+    h += (p.sessions || []).length ? '<table><thead><tr><th scope="col">Day</th><th scope="col" class="lg-rt">Points</th><th scope="col" class="lg-rt lg-hide">Return</th><th scope="col" class="lg-rt lg-hide">Trades</th><th scope="col" class="lg-rt"><span class="visually-hidden">Watch</span></th></tr></thead><tbody>' +
+      p.sessions.map(function (x) {
+        var can = !p.bot && (p.own || x.day < p.today || X.admin);
+        return "<tr><td>" + longDay(x.day) + '</td><td class="lg-rt"><b>' + sg(x.p, 2) + '</b></td><td class="lg-rt lg-hide">' + (x.ret == null ? DASH : sg(x.ret, 2) + "%") + '</td><td class="lg-rt lg-hide">' + (p.bot ? DASH : x.f) + '</td><td class="lg-rt">' +
+          (can ? '<button type="button" class="lg-lnk" data-watch="' + esc(p.handle) + '" data-day="' + esc(x.day) + '">Watch</button>' : "") + "</td></tr>";
+      }).join("") + "</tbody></table>" : '<p class="lg-para">No session played yet.</p>';
+    h += '</div><div><div class="lg-sh"><h2>Weeks</h2></div>' + ((p.weeks || []).length ? '<table><thead><tr><th scope="col">Week</th><th scope="col">Division</th><th scope="col" class="lg-rt">Place</th><th scope="col" class="lg-rt">Points</th></tr></thead><tbody>' +
+      p.weeks.map(function (x) { return "<tr><td>" + weekNo(x.week) + "</td><td>" + DIV[x.division] + '</td><td class="lg-rt">' + ord(x.place) + (x.moved > 0 ? ' <span class="lg-up">\u25B2</span>' : x.moved < 0 ? ' <span class="lg-dn">\u25BC</span>' : "") + '</td><td class="lg-rt">' + sg(x.p, 2) + "</td></tr>"; }).join("") + "</tbody></table>"
+      : '<p class="lg-para">A week is written here when it closes.</p>') + "</div></div>";
+    el.innerHTML = h;
+  }
+  function loadProfile(handle) {
+    var hnd = handle || (S.player && S.player.handle);
+    PROF = null; renderProfile();
+    if (!hnd) return;
+    L.rpc("league_profile", { h: hnd }).then(function (a) { PROF = a && !a.error ? a : (a || { error: "server" }); renderProfile(); });
+  }
+
+  /* The roll of honour --------------------------------------------------------------------- */
+
+  function renderHonours() {
+    var el = $("hon"), a = HON;
+    if (!a) { el.innerHTML = '<p class="lg-para">Loading\u2026</p>'; return; }
+    if (a.error) { el.innerHTML = '<p class="lg-para">' + esc(why(a)) + "</p>"; return; }
+    var block = function (title, list, name) {
+      if (!list.length) return "";
+      return '<div class="lg-sh"><h2>' + title + "</h2></div>" + list.map(function (x) {
+        return '<div class="lg-hon"><p class="lg-hon__per">' + name(x.per) + (x.open ? ' <span class="lg-mut">so far</span>' : "") + '</p><ol class="lg-hon__top">' + x.top.map(function (r, i) {
+          return '<li class="lg-h' + (i + 1) + '"><span class="lg-n">' + (i + 1) + '</span><button type="button" class="lg-name-b" data-prof="' + esc(r.h) + '">' + esc(r.h) + "</button><b>" + sg(r.p, 1) + "</b><small>" + r.n + (r.n === 1 ? " session" : " sessions") + "</small></li>";
+        }).join("") + "</ol></div>";
+      }).join("");
+    };
+    var h = block("Seasons: the months", a.months || [], function (m) { return MON[+m.slice(5) - 1] + " " + m.slice(0, 4); }) + block("The years", a.years || [], function (yv) { return yv; });
+    el.innerHTML = h || '<p class="lg-para">The roll of honour opens with the first league day a person finishes: the champion of each month, a season, and of each year, with the two behind them. Bots are left out of it.</p>';
+  }
+  function loadHonours() { HON = null; renderHonours(); L.rpc("league_honours", {}).then(function (a) { HON = a || { error: "server" }; renderHonours(); }); }
+
+  /* A session to watch --------------------------------------------------------------------- */
+
+  function drawReplay() {
+    var cv = $("repCv"), r = REP; if (!r || !r.bars) return;
+    var W = cv.clientWidth, H = cv.clientHeight, dpr = window.devicePixelRatio || 1; if (!W) return;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    var g = cv.getContext("2d"), B = r.bars[repSym] || r.bars.SPX, n = B.length, padR = 64, padB = 22, pw = W - padR, ph = H - padB - 10, lo = Infinity, hi = -Infinity, i;
+    g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+    for (i = 0; i < n; i++) { lo = Math.min(lo, B[i][2]); hi = Math.max(hi, B[i][1]); }
+    var fl = r.fills.filter(function (f) { return f.k === repSym; });
+    fl.forEach(function (f) { lo = Math.min(lo, f.price); hi = Math.max(hi, f.price); });
+    var m = (hi - lo) * 0.08 || 1; lo -= m; hi += m;
+    var Xc = function (k) { return (k + 0.5) / n * pw; }, Y = function (v) { return 10 + (1 - (v - lo) / (hi - lo)) * ph; }, F = getComputedStyle(root).fontFamily;
+    g.font = "400 11px " + F; g.textBaseline = "middle";
+    for (i = 0; i <= 4; i++) { var v = lo + (hi - lo) * i / 4, y = Math.round(Y(v)) + 0.5; g.strokeStyle = "rgba(242,243,243,.07)"; g.beginPath(); g.moveTo(0, y); g.lineTo(pw, y); g.stroke(); g.fillStyle = "#8a8f92"; g.textAlign = "left"; g.fillText(v.toLocaleString("en-US", { maximumFractionDigits: hi < 10 ? 4 : 2, minimumFractionDigits: hi < 10 ? 4 : 2 }), pw + 8, y); }
+    g.textAlign = "center"; g.textBaseline = "alphabetic";
+    for (i = 6; i < n; i += 12) g.fillText((10 + Math.floor((i - 6) / 12)) + ":00", Xc(i), H - 5);
+    var bw = Math.max(2, pw / n * 0.62);
+    for (i = 0; i < n; i++) { var b = B[i], up = b[3] >= b[0], x = Xc(i); g.strokeStyle = g.fillStyle = up ? "#1fd27a" : "#ff4b52"; g.beginPath(); g.moveTo(Math.round(x) + 0.5, Y(b[1])); g.lineTo(Math.round(x) + 0.5, Y(b[2])); g.stroke(); g.fillRect(x - bw / 2, Math.min(Y(b[0]), Y(b[3])), bw, Math.max(1, Math.abs(Y(b[0]) - Y(b[3])))); }
+    // each fill: a triangle under the candle for a buy, over it for a sale
+    fl.forEach(function (f) { var x = Xc(Math.min(n - 1, Math.floor(f.bar / 5))), y = Y(f.price), s = 7, d = f.sd > 0 ? 1 : -1; g.fillStyle = "#f2f3f3"; g.strokeStyle = "#000"; g.lineWidth = 1; g.beginPath(); g.moveTo(x, y + d * 3); g.lineTo(x - s, y + d * (s + 6)); g.lineTo(x + s, y + d * (s + 6)); g.closePath(); g.fill(); g.stroke(); });
+  }
+  function renderReplay() {
+    var r = REP, D = $("rep");
+    if (!r) { D.hidden = true; return; }
+    D.hidden = false;
+    if (r.error || !r.bars) { $("repH").textContent = "A session"; $("repP").textContent = r.wait ? "Loading\u2026" : why(r); $("repSyms").innerHTML = ""; $("repT").innerHTML = ""; return; }
+    $("repH").textContent = r.handle + ", " + longDay(r.day);
+    $("repP").innerHTML = sg(r.points, 2) + " points against the market, " + r.fills.length + (r.fills.length === 1 ? " trade" : " trades");
+    var syms = Object.keys(r.bars); if (syms.indexOf(repSym) < 0) repSym = syms[0];
+    $("repSyms").innerHTML = syms.map(function (k) { return '<button type="button" data-rsym="' + esc(k) + '" aria-pressed="' + (k === repSym) + '">' + esc(k) + "</button>"; }).join("");
+    var clock = function (bar) { var mn = 570 + bar; return Math.floor(mn / 60) + ":" + (mn % 60 < 10 ? "0" : "") + mn % 60; };
+    $("repT").innerHTML = r.fills.length ? r.fills.map(function (f) { return "<tr><td>" + clock(f.bar) + "</td><td>" + (f.sd > 0 ? "Bought" : "Sold") + '</td><td class="lg-rt">' + (+f.q).toLocaleString("en-US", { maximumFractionDigits: 2 }) + "</td><td>" + esc(f.k) + '</td><td class="lg-rt">' + (+f.price).toLocaleString("en-US", { maximumFractionDigits: 4 }) + "</td></tr>"; }).join("")
+      : '<tr><td colspan="5" class="lg-mut">No trade: the whole session in cash.</td></tr>';
+    drawReplay();
+  }
+  function watch(handle, day) { REP = { wait: true, error: "wait" }; repSym = "SPX"; renderReplay(); L.play({ action: "replay", handle: handle, day: day }).then(function (a) { REP = a; renderReplay(); }); }
 
   /* Sharing a place ----------------------------------------------------------------------- */
 
@@ -277,21 +377,39 @@
     all("[data-pane]").forEach(function (p) { p.hidden = p.getAttribute("data-pane") !== t; });
     if (t === "all" && !ALL) loadAll();
     if (t === "priv") loadPriv();
+    if (t === "rec" && !PROF) loadProfile(null);
+    if (t === "hon" && !HON) loadHonours();
   }
   function render() { renderTop(); renderDivision(); clock(); if (tab === "priv") renderPriv(); }
   function load() {
     return L.rpc("league_state", {}).then(function (a) {
       if (!a || a.error || !a.group) { $("sub").textContent = why(a || {}); return; }
       S = a; root.classList.add("lg-ready"); render();
+      L.rpc("league_extra", {}).then(function (x) { if (x && !x.error) { X = x; render(); if (X.banned) status(WHY.banned); } });
+      // a session started and never finished (a closed tab) is scored by the server once its time has run out
+      if (S.player && S.today && S.today.started && !S.today.played && !load.asked) { load.asked = true; L.play({ action: "finish" }).then(function (f) { if (f && f.ok) load(); }); }
       if (joinCode && S.player) { var c = joinCode; joinCode = null; L.rpc("league_join", { c: c }).then(function (j) { if (j.ok) { lid = j.id; go("priv"); status("You have joined the league."); } else status(why(j)); }); }
       else if (joinCode) status(S.signed ? "Choose your public name to join the league you were invited to." : "Sign in to join the league you were invited to.");
     });
   }
   root.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-tab],[data-per],[data-lper],[data-league],[data-share],[data-act]"); if (!t) return;
+    var t = e.target.closest("[data-tab],[data-per],[data-lper],[data-league],[data-share],[data-act],[data-prof],[data-watch],[data-rsym],[data-expel],[data-ban]"); if (!t) return;
     var a = t.getAttribute("data-act");
     status("");
-    if (t.hasAttribute("data-tab")) go(t.getAttribute("data-tab"));
+    if (t.hasAttribute("data-prof")) { go("rec"); loadProfile(t.getAttribute("data-prof")); root.querySelector('[data-tab="rec"]').scrollIntoView({ block: "nearest" }); }
+    else if (t.hasAttribute("data-watch")) watch(t.getAttribute("data-watch"), t.getAttribute("data-day"));
+    else if (t.hasAttribute("data-rsym")) { repSym = t.getAttribute("data-rsym"); renderReplay(); }
+    else if (t.hasAttribute("data-expel")) {
+      if (t.getAttribute("data-sure") !== "1") { t.setAttribute("data-sure", "1"); t.textContent = "Expel? Choose again"; return; }
+      L.rpc("league_expel", { lid: lid, h: t.getAttribute("data-expel") }).then(function (j) { if (j.ok) { status("The player is out of this league."); loadPriv(); } else status(why(j)); });
+    }
+    else if (t.hasAttribute("data-ban")) {
+      var shut = t.getAttribute("data-shut") === "1", hb = t.getAttribute("data-ban");
+      if (t.getAttribute("data-sure") !== "1") { t.setAttribute("data-sure", "1"); t.textContent = shut ? "Their scores and leagues are deleted. Choose again to confirm" : "Choose again to confirm"; return; }
+      L.rpc("league_admin_ban", { h: hb, shut: shut }).then(function (j) { if (j.ok) { status(shut ? "The player is shut out of the leagues." : "The player may play again."); ALL = null; load(); loadProfile(hb); } else status(why(j)); });
+    }
+    else if (a === "repClose") { REP = null; renderReplay(); }
+    else if (t.hasAttribute("data-tab")) { if (t.getAttribute("data-tab") === "rec") PROF = null; go(t.getAttribute("data-tab")); }
     else if (t.hasAttribute("data-per")) { per = t.getAttribute("data-per"); loadAll(); }
     else if (t.hasAttribute("data-lper")) { lper = t.getAttribute("data-lper"); loadPriv(); }
     else if (t.hasAttribute("data-league")) { lid = t.getAttribute("data-league"); loadPriv(); }
@@ -316,7 +434,8 @@
     if (k === "create") L.rpc("league_create", { nm: v }).then(function (j) { if (j.ok) { f.reset(); lid = j.id; loadPriv(); status("Your league is open. Send its link to invite players."); } else status(j.error === "shape" ? "Give it a name of 3 to 40 characters." : why(j)); });
     if (k === "join") L.rpc("league_join", { c: v }).then(function (j) { if (j.ok) { f.reset(); lid = j.id; loadPriv(); status("You have joined the league."); } else status(why(j)); });
   });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !$("share").hidden) $("share").hidden = true; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") { if (!$("rep").hidden) { REP = null; renderReplay(); } else if (!$("share").hidden) $("share").hidden = true; } });
+  window.addEventListener("resize", function () { if (REP && REP.bars) drawReplay(); });
   setInterval(clock, 1000);
   // back on the page after a session: the table has moved
   document.addEventListener("visibilitychange", function () { if (!document.hidden && S) { ALL = null; load().then(function () { if (tab === "all") loadAll(); }); } });
