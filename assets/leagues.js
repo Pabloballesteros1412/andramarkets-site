@@ -9,7 +9,7 @@
   var PLAY = root.getAttribute("data-play"), ACCOUNT = root.getAttribute("data-account"), HORSE = root.getAttribute("data-horse"), SPACE = root.getAttribute("data-space"), SHARE = root.getAttribute("data-share-api") || "";
   var X = { admin: false, banned: false, winner: null }, PROF = null, HON = null, REP = null, repSym = "SPX";
   var S = null, tab = "div", per = "day", lper = "week", lid = null, MINE = null, ALL = null, shareKind = "week";
-  var params = new URLSearchParams(location.search), joinCode = params.get("join"), openProf = params.get("p");
+  var params = new URLSearchParams(location.search), joinCode = params.get("join"), openProf = params.get("p"), openTab = params.get("tab"); // ?tab= opens a tab (the Tools map links to them)
 
   function $(n) { return root.querySelector('[data-l="' + n + '"]'); }
   function all(q) { return [].slice.call(root.querySelectorAll(q)); }
@@ -387,6 +387,7 @@
       if (!a || a.error || !a.group) { $("sub").textContent = why(a || {}); return; }
       S = a; root.classList.add("lg-ready"); render();
       if (openProf) { var op = openProf; openProf = null; go("rec"); loadProfile(op); }
+      else if (openTab && root.querySelector('[data-tab="' + openTab.replace(/[^a-z]/g, "") + '"]')) { go(openTab.replace(/[^a-z]/g, "")); openTab = null; }
       L.rpc("league_extra", {}).then(function (x) { if (x && !x.error) { X = x; render(); if (X.banned) status(WHY.banned); } });
       // a session started and never finished (a closed tab) is scored by the server once its time has run out
       if (S.player && S.today && S.today.started && !S.today.played && !load.asked) { load.asked = true; L.play({ action: "finish" }).then(function (f) { if (f && f.ok) load(); }); }

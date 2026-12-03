@@ -2,6 +2,37 @@
    to profit and the share price against its benchmark, drawn at each chart's
    own pixel width from the figures embedded in the page (#co-data, written by
    tools/build_site.py). Tokens and rules: DESIGN.md, Company page. */
+/* The page's tabs (owner-approved mock, 3 Dec 2026: docs/proposals/company-tabs.html): each part of a company's
+   page in a tab, the address ending in the tab's name (#valuation) so one can be linked. A chart drawn while its
+   tab was hidden has no width, so a change of tab asks the charts to be drawn again ("co-tab"). */
+(function () {
+  "use strict";
+  var bar = document.querySelector(".co-tabs");
+  if (!bar) return;
+  var tabs = [].slice.call(bar.querySelectorAll("[data-tab]")), panes = [].slice.call(document.querySelectorAll(".co-pane"));
+  function show(k, push) {
+    if (!tabs.some(function (t) { return t.getAttribute("data-tab") === k; })) k = "overview";
+    tabs.forEach(function (t) { t.setAttribute("aria-selected", t.getAttribute("data-tab") === k ? "true" : "false"); });
+    panes.forEach(function (p) { p.hidden = p.getAttribute("data-tab") !== k; });
+    if (push) { try { history.replaceState(null, "", k === "overview" ? location.pathname + location.search : "#" + k); } catch (e) {} }
+    window.dispatchEvent(new Event("co-tab"));
+  }
+  tabs.forEach(function (t) { t.addEventListener("click", function () { show(t.getAttribute("data-tab"), true); }); });
+  bar.addEventListener("keydown", function (e) {   // arrows move along the tabs
+    var i = tabs.indexOf(document.activeElement), d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if (i < 0 || !d) return; e.preventDefault(); var n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); show(n.getAttribute("data-tab"), true);
+  });
+  function fromHash() {
+    var h = decodeURIComponent(location.hash.slice(1));
+    if (!h) return;
+    var el = document.getElementById(h), pane = el && el.closest(".co-pane");
+    show(pane ? pane.getAttribute("data-tab") : h, false);
+    if (pane) el.scrollIntoView();
+  }
+  window.addEventListener("hashchange", fromHash);
+  fromHash();
+})();
+
 (function () {
   "use strict";
   // The logo, cut out: measure its drawn outline (pixels that are not
@@ -587,6 +618,7 @@
     drawDD();
   }
   drawAll();
+  window.addEventListener("co-tab", function () { setTimeout(drawAll, 0); });
   var t;
   var body = document.querySelector(".co__body");
   if ("ResizeObserver" in window && body) {
