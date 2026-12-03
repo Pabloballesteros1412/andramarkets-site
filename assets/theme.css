@@ -662,7 +662,7 @@ a.nav__btn{display:inline-flex}
 .atoms__sub,.atoms__theme{display:block;margin:6px 0 2px;font-size:.8125rem;color:var(--ink-3)}
 .atoms ol ol ol a{display:inline-block;padding:6px 0;color:var(--ink-2);text-decoration:none}
 .has-atoms .page__head{border-bottom:0;padding-bottom:0}
-.atoms.is-live{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,64px);margin-top:8px}
+.atoms.is-live{display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(24px,4vw,64px);margin-top:8px}
 .atom{min-width:0}
 .atom__stage{position:relative;height:clamp(380px,calc(100vh - 25rem),500px)}
 .atom__stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}

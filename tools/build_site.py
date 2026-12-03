@@ -1200,9 +1200,7 @@ HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N
              "hedge-fund-data": "What ships, jets, satellites, filings, bets and readers show."}
 # Links a group's section on the homepage carries under the one to its map (owner, 2 Dec 2026: the two trading
 # simulators straight from the homepage).
-HOME_MORE = {"tools": (("Trading Simulator", "simulators/trading-simulator/", ""),
-                       ("Trade the History", "simulators/trade-the-history/", ""),
-                       ("Leagues", "leagues/", ""))}
+HOME_MORE = {}  # (owner, 3 Dec 2026: the names under Tools taken off the homepage; Leagues has its place on the Tools map)
 # The figure behind each group on the homepage, numbered in the order of the page (assets/home.js: 0 is the horse,
 # 7 the close); a group not named here has none.
 HOME_SHAPE = {"markets": 1, "research": 2, "hedge-fund-data": 3, "tools": 4, "crypto": 5, "careers": 6}
@@ -1853,12 +1851,20 @@ def tools_map_page():
         return (f'<li><a class="atoms__name" href="../{key}/">{name}</a>'
                 f'<p class="atoms__sub">{n} {noun}: {", ".join(label.lower() for _, label, _ in themes)}</p><ol>{inner}</ol></li>')
     groups = atom("lab", "Lab", "tools", LAB_GROUPS) + atom("simulators", "Simulators", "simulators", SIM_GROUPS)
+    # Leagues, the third atom (owner, 3 Dec 2026: "añade una sección dentro del grupo tools que sea leagues"):
+    # its divisions on one orbit, the ways to play on the other
+    divs = "".join(f'<li><a href="../leagues/">{d}</a></li>' for d in LEAGUE_DIVISIONS)
+    play = "".join(f'<li><a href="../{h}">{n}</a></li>' for n, h in (("Today's session", "simulators/trading-simulator/?league=1"),
+                   ("Everyone", "leagues/?tab=all"), ("Private leagues", "leagues/?tab=priv"), ("Honours", "leagues/?tab=hon"), ("Your record", "leagues/?tab=rec")))
+    groups += (f'<li><a class="atoms__name" href="../leagues/">Leagues</a><p class="atoms__sub">Five divisions, a session a day: '
+               f'divisions, play</p><ol><li data-key="divisions"><span class="atoms__theme">Divisions</span><ol>{divs}</ol></li>'
+               f'<li data-key="play"><span class="atoms__theme">Play</span><ol>{play}</ol></li></ol></li>')
     total = sum(len(t[4]) for t in TOOL_THEMES)
     body = f"""<main id="main" class="page">
   <div class="wrap">
     <header class="page__head">
       <h1 class="page__title">Tools</h1>
-      <p class="lede">{total} tools and simulators that run in your browser.</p>
+      <p class="lede">{total} tools and simulators that run in your browser, and the leagues.</p>
     </header>
     <nav class="atoms" aria-label="Tools"><ol>{groups}</ol></nav>
   </div>
