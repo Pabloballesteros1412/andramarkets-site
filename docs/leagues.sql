@@ -487,8 +487,8 @@ create or replace function public.league_honours() returns jsonb
 language sql stable security definer set search_path = '' as $$
   with t as (select public.league_today() today),
   r as (select r.player_id, r.day, r.points from public.league_results r join public.league_players p on p.id = r.player_id, t where not p.bot and not p.banned and r.day < t.today),
-  m as (select date_trunc('month', day)::date per, player_id, sum(points) pts, count(*) n, row_number() over (partition by date_trunc('month', day) order by sum(points) desc) rk from r group by 1, 2),
-  y as (select date_trunc('year', day)::date per, player_id, sum(points) pts, count(*) n, row_number() over (partition by date_trunc('year', day) order by sum(points) desc) rk from r group by 1, 2)
+  m as (select a.*, row_number() over (partition by per order by pts desc) rk from (select date_trunc('month', day)::date per, player_id, sum(points) pts, count(*) n from r group by 1, 2) a),
+  y as (select a.*, row_number() over (partition by per order by pts desc) rk from (select date_trunc('year', day)::date per, player_id, sum(points) pts, count(*) n from r group by 1, 2) a)
   select jsonb_build_object(
     'months', (select coalesce(jsonb_agg(x order by x ->> 'per' desc), '[]'::jsonb) from (
        select jsonb_build_object('per', to_char(per, 'YYYY-MM'), 'open', per = date_trunc('month', (select today from t))::date,
