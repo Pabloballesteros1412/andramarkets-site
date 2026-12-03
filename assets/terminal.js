@@ -97,12 +97,18 @@ function ind(k){if(IC[k])return IC[k];const A=D[k].all,a=A.c,N=TOT,sl=x=>x.slice
   const hh=n=>roll(n,(p,q)=>{let m=-Infinity;for(let i=p;i<=q;i++)m=Math.max(m,A.h[i]);return m}),ll=n=>roll(n,(p,q)=>{let m=Infinity;for(let i=p;i<=q;i++)m=Math.min(m,A.l[i]);return m});
   const h14=hh(14),l14=ll(14),kRaw=a.map((v,i)=>h14[i]==null?null:h14[i]===l14[i]?50:(v-l14[i])/(h14[i]-l14[i])*100),stK=avg3(kRaw),stD=avg3(stK);
   const atr=new Array(N).fill(null);{let t=0;for(let i=1;i<N;i++){const tr=Math.max(A.h[i]-A.l[i],Math.abs(A.h[i]-a[i-1]),Math.abs(A.l[i]-a[i-1]));if(i<=14){t+=tr/14;if(i===14)atr[i]=t}else{t=(t*13+tr)/14;atr[i]=t}}}
+  // VWAP from the session's first bar (or the game's), with a band of one standard deviation; Ichimoku 9, 26, 52
+  const vw=new Array(N).fill(null),vwU=vw.slice(),vwL=vw.slice();{let pv=0,vv=0,p2=0;for(let i=W0;i<N;i++){const tp=(A.h[i]+A.l[i]+a[i])/3,v=A.v[i]||0;pv+=tp*v;vv+=v;p2+=tp*tp*v;
+    const m=vv?pv/vv:tp,sd=vv?Math.sqrt(Math.max(0,p2/vv-m*m)):0;vw[i]=m;vwU[i]=m+sd;vwL[i]=m-sd}}
+  const mid=(x,y)=>x.map((v,i)=>v==null||y[i]==null?null:(v+y[i])/2),tk=mid(hh(9),ll(9)),kj=mid(hh(26),ll(26)),s52=mid(hh(52),ll(52)),
+    sa=new Array(N+26).fill(null),sb=sa.slice(),chk=new Array(N).fill(null);
+  for(let i=0;i<N;i++){if(tk[i]!=null&&kj[i]!=null)sa[i+26]=(tk[i]+kj[i])/2;if(s52[i]!=null)sb[i+26]=s52[i];if(i>=26)chk[i-26]=a[i]}
   let pk=-Infinity;const g=D[k];
-  return IC[k]={sma20:sl(s20),sma50:sl(SMA(50)),sma200:sl(SMA(200)),ema21:sl(EMA(a,21)),
+  return IC[k]={vwap:sl(vw),vwU:sl(vwU),vwL:sl(vwL),tk:sl(tk),kj:sl(kj),sa:sl(sa),sb:sl(sb),chk:sl(chk),sma20:sl(s20),sma50:sl(SMA(50)),sma200:sl(SMA(200)),ema21:sl(EMA(a,21)),
     bbU:sl(s20.map((m,i)=>m==null?null:m+2*sd[i])),bbL:sl(s20.map((m,i)=>m==null?null:m-2*sd[i])),donH:sl(hh(20)),donL:sl(ll(20)),
     rsi:sl(rsi),macd:sl(macd),sig:sl(sig),hist:sl(macd.map((v,i)=>v-sig[i])),stK:sl(stK),stD:sl(stD),atr:sl(atr),
     vma:sl(roll(20,(p,q)=>mean(A.v,p,q))),dd:g.c.map((v,i)=>{pk=Math.max(pk,g.h[i]);return (v/pk-1)*100})}}
-const OVL=[{k:'vol',n:'Volume',p:'with 20-day average',c:'#8a9093'},{k:'sma20',n:'SMA',p:'20',c:'#5aa9ff'},{k:'sma50',n:'SMA',p:'50',c:'#e8d45c'},{k:'sma200',n:'SMA',p:'200',c:'#b48cff'},{k:'ema21',n:'EMA',p:'21',c:'#4fd1d9'},{k:'bb',n:'Bollinger Bands',p:'20, 2',c:'#9aa8ff'},{k:'don',n:'Donchian channel',p:'20',c:'#f2f3f3',d:[5,3]},{k:'fib',n:'Fibonacci, automatic',p:'high to low',c:'#8a9093',d:[1,2]}];
+const OVL=[{k:'vol',n:'Volume',p:'with 20-day average',c:'#8a9093'},{k:'sma20',n:'SMA',p:'20',c:'#5aa9ff'},{k:'sma50',n:'SMA',p:'50',c:'#e8d45c'},{k:'sma200',n:'SMA',p:'200',c:'#b48cff'},{k:'ema21',n:'EMA',p:'21',c:'#4fd1d9'},{k:'bb',n:'Bollinger Bands',p:'20, 2',c:'#9aa8ff'},{k:'don',n:'Donchian channel',p:'20',c:'#f2f3f3',d:[5,3]},{k:'fib',n:'Fibonacci, automatic',p:'high to low',c:'#8a9093',d:[1,2]},{k:'vwap',n:'VWAP',p:'with a band of one deviation',c:'#5aa9ff'},{k:'vp',n:'Volume profile',p:'of the bars in view',c:'#8a9093'},{k:'ichi',n:'Ichimoku',p:'9, 26, 52',c:'#4fd1d9'}];
 const OSC=[{k:'rsi',n:'RSI',p:'14',c:'#b48cff'},{k:'macd',n:'MACD',p:'12, 26, 9',c:'#5aa9ff'},{k:'stoch',n:'Stochastic',p:'14, 3',c:'#4fd1d9'},{k:'atr',n:'ATR',p:'14',c:'#e8d45c'},{k:'ddp',n:'Drawdown',p:'from the high',c:'#ff4b52'}];
 let on=new Set(['vol']);try{const v=JSON.parse(localStorage.getItem('andra-term-ind'));if(Array.isArray(v))on=new Set(v)}catch(e){}
 const saveInd=()=>{try{localStorage.setItem('andra-term-ind',JSON.stringify([...on]))}catch(e){}};
@@ -230,7 +236,19 @@ function draw(){
   if(type==='candle')B.forEach(b=>{const col=b.c>=b.o?KU:KD,x=Math.round(b.x)+.5;ctx.strokeStyle=col;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x,Y(b.h));ctx.lineTo(x,Y(b.l));ctx.stroke();const top=Y(Math.max(b.o,b.c));ctx.fillStyle=col;ctx.fillRect(b.x-cw/2,top,cw,Math.max(1,Y(Math.min(b.o,b.c))-top))});
   else{ctx.strokeStyle=C('#f2f3f3');ctx.lineWidth=1.5;ctx.beginPath();for(let i=startI;i<=ve;i++)i===startI?ctx.moveTo(X(i),Y(S.C(i))):ctx.lineTo(X(i),Y(S.C(i)));ctx.stroke()}
   if(cmpF){ctx.strokeStyle=C('#a3a8aa');ctx.lineWidth=1.3;ctx.beginPath();for(let i=startI;i<=ve;i++)i===startI?ctx.moveTo(X(i),Y(cmpF(i))):ctx.lineTo(X(i),Y(cmpF(i)));ctx.stroke();ctx.fillStyle=C('#a3a8aa');ctx.font='600 10px Inter, sans-serif';ctx.textAlign='left';ctx.fillText(cmp,Math.min(pw-40,X(ve)+6),Y(cmpF(ve))+3)}
-  OVL.forEach(o=>{if(!on.has(o.k)||o.k==='fib'||o.k==='vol')return;ctx.strokeStyle=C(o.c);ctx.lineWidth=1.3;ctx.setLineDash(o.d||[]);if(o.k==='bb'){line(ctx,I.bbU,X,Y,startI,done);line(ctx,I.bbL,X,Y,startI,done)}else if(o.k==='don'){line(ctx,I.donH,X,Y,startI,done);line(ctx,I.donL,X,Y,startI,done)}else line(ctx,I[o.k],X,Y,startI,done);ctx.setLineDash([])});
+  if(on.has('vp')){// the volume traded at each price in view, as bars from the right edge; the busiest price marked
+    const nb=28,vb=new Array(nb).fill(0),e2=Math.min(done,ve);let vlo=Infinity,vhi=-Infinity;for(let i=startI;i<=e2;i++){vlo=Math.min(vlo,S.L(i));vhi=Math.max(vhi,S.H(i))}
+    if(e2>=startI&&vhi>vlo){for(let i=startI;i<=e2;i++){const b=Math.min(nb-1,Math.floor(((S.H(i)+S.L(i)+S.C(i))/3-vlo)/(vhi-vlo)*nb));vb[b]+=S.V(i)||0}
+      const mx=Math.max(...vb)||1,pc=vb.indexOf(mx);vb.forEach((v,b)=>{const y0=Y(vlo+(vhi-vlo)*(b+1)/nb),y1=Y(vlo+(vhi-vlo)*b/nb),w=v/mx*pw*.2;
+        ctx.fillStyle=b===pc?(light?'rgba(41,98,255,.28)':'rgba(77,163,255,.3)'):C('rgba(242,243,243,.08)');ctx.fillRect(pw-w,y0+.5,w,Math.max(1,y1-y0-1))})}}
+  if(on.has('ichi')){const e3=Math.min(done+26,ve+26);ctx.fillStyle=C('rgba(154,168,255,.07)');ctx.beginPath();let b=true;
+    for(let i=startI;i<=e3;i++){if(I.sa[i]==null||I.sb[i]==null)continue;b?ctx.moveTo(X(i),Y(I.sa[i])):ctx.lineTo(X(i),Y(I.sa[i]));b=false}
+    for(let i=e3;i>=startI;i--){if(I.sa[i]==null||I.sb[i]==null)continue;ctx.lineTo(X(i),Y(I.sb[i]))}ctx.fill();
+    ctx.lineWidth=1;ctx.strokeStyle=C('#9aa8ff');line(ctx,I.sa,X,Y,startI,e3);line(ctx,I.sb,X,Y,startI,e3);
+    ctx.lineWidth=1.3;ctx.strokeStyle=C('#4fd1d9');line(ctx,I.tk,X,Y,startI,done);ctx.strokeStyle=C('#e8d45c');line(ctx,I.kj,X,Y,startI,done);
+    ctx.strokeStyle=C('#b48cff');line(ctx,I.chk,X,Y,startI,done-26)}
+  if(on.has('vwap')){ctx.setLineDash([3,3]);ctx.lineWidth=1;ctx.strokeStyle=C('#5aa9ff');line(ctx,I.vwU,X,Y,startI,done);line(ctx,I.vwL,X,Y,startI,done);ctx.setLineDash([])}
+  OVL.forEach(o=>{if(!on.has(o.k)||o.k==='fib'||o.k==='vol'||o.k==='vp'||o.k==='ichi')return;ctx.strokeStyle=C(o.c);ctx.lineWidth=1.3;ctx.setLineDash(o.d||[]);if(o.k==='bb'){line(ctx,I.bbU,X,Y,startI,done);line(ctx,I.bbL,X,Y,startI,done)}else if(o.k==='don'){line(ctx,I.donH,X,Y,startI,done);line(ctx,I.donL,X,Y,startI,done)}else line(ctx,I[o.k],X,Y,startI,done);ctx.setLineDash([])});
   drawings(X,Y,pw);
   fills.forEach(fl=>{if(fl.k!==k||fl.d<startI||fl.d>ve)return;const x=X(fl.d),y=Y(fl.price);ctx.fillStyle=fl.sd>0?KU:KD;ctx.beginPath();if(fl.sd>0){ctx.moveTo(x,y+5);ctx.lineTo(x-4,y+12);ctx.lineTo(x+4,y+12)}else{ctx.moveTo(x,y-5);ctx.lineTo(x-4,y-12);ctx.lineTo(x+4,y-12)}ctx.fill()});
   ctx.restore();
@@ -251,7 +269,7 @@ function draw(){
   const at=hoverI??ve,ch=(S.C(at)/prevC(k,at)-1)*100;
   let h=`<span class="head"><span>${when(at)}</span><span>O<b>${f(S.O(at))}</b></span><span>H<b>${f(S.H(at))}</b></span><span>L<b>${f(S.L(at))}</b></span><span>C<b>${f(S.C(at))}</b></span><span>${mv(ch)}</span><span>Vol<b>${kfmt(S.V(at))}</b></span></span>`;
   const ai=Math.min(at,done);
-  OVL.forEach(o=>{if(!on.has(o.k)||o.k==='vol')return;let v='';if(ai>=0){if(o.k==='bb')v=I.bbU[ai]==null?'':f(I.bbU[ai])+' / '+f(I.bbL[ai]);else if(o.k==='don')v=f(I.donH[ai])+' / '+f(I.donL[ai]);else if(o.k!=='fib')v=I[o.k][ai]==null?'':f(I[o.k][ai])}
+  OVL.forEach(o=>{if(!on.has(o.k)||o.k==='vol')return;let v='';if(ai>=0){if(o.k==='bb')v=I.bbU[ai]==null?'':f(I.bbU[ai])+' / '+f(I.bbL[ai]);else if(o.k==='don')v=f(I.donH[ai])+' / '+f(I.donL[ai]);else if(o.k==='ichi')v=I.tk[ai]==null?'':f(I.tk[ai])+' / '+f(I.kj[ai]);else if(o.k==='vp')v='';else if(o.k!=='fib')v=I[o.k][ai]==null?'':f(I[o.k][ai])}
     h+=`<span><i style="border-top-color:${o.c};border-top-style:${o.d?'dashed':'solid'}"></i><span class="k">${o.n}${/^\d+$/.test(o.p)?' '+o.p:''}</span>${v}<button data-off="${o.k}" title="Remove">×</button></span>`});
   if($('vals').dataset.h!==h){$('vals').innerHTML=h;$('vals').dataset.h=h}
   drawSubs(I,done);
