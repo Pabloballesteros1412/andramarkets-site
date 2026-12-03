@@ -3450,7 +3450,8 @@ def league_share_pages():
             slug = f"{name.lower()}-{place}"
             zone = "up" if place <= 5 and i > 1 else "down" if place > 25 and i < 5 else ""
             try:
-                og_league.render(name, place, 30, zone, OUT / "leagues" / "s" / slug / "og.jpg")
+                og_league.render(name, place, 30, zone, OUT / "leagues" / "s" / slug / "og.jpg",
+                                 above=LEAGUE_DIVISIONS[i - 2] if i > 1 else "", below=LEAGUE_DIVISIONS[i] if i < 5 else "")
             except Exception as e:  # noqa: BLE001
                 print(f"league share pages skipped ({type(e).__name__}: {e})")
                 return n
@@ -3461,7 +3462,7 @@ def league_share_pages():
             (OUT / "leagues" / "s" / slug / "index.html").write_text(shell(
                 title=f"{what}: Andra Markets Leagues", desc=f"{what} this week, in the Andra Markets Leagues: the Trading Simulator's daily session as a league.",
                 body=body, home="../../../", base="../../../", path=f"leagues/s/{slug}/", scene=False, index=False,
-                og=(f"leagues/s/{slug}/og.jpg", f"{what}, on the Andra Markets social image.")))
+                og=(f"leagues/s/{slug}/og.jpg", f"{what} in the Andra Markets Leagues, over a field of stars.")))
             n += 1
     return n
 
