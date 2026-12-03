@@ -3435,6 +3435,37 @@ def leagues_page():
                  head=f'\n<link rel="stylesheet" href="../assets/leagues.css?v={ver("leagues.css")}">')
 
 
+def league_share_pages():
+    """leagues/s/<division>-<place>/: one small page for each place of each division, with its own share
+    image (tools/og_league.py), which sends the reader on to leagues/. A player shares the link to their
+    place from the Leagues page, so that the preview on a social network shows it. Skipped without Pillow."""
+    try:
+        import og_league
+    except Exception as e:  # noqa: BLE001  (a share image never stops the build)
+        print(f"league share pages skipped ({type(e).__name__}: {e})")
+        return 0
+    n = 0
+    for i, name in enumerate(LEAGUE_DIVISIONS, 1):
+        for place in range(1, 31):
+            slug = f"{name.lower()}-{place}"
+            zone = "up" if place <= 5 and i > 1 else "down" if place > 25 and i < 5 else ""
+            try:
+                og_league.render(name, place, 30, zone, OUT / "leagues" / "s" / slug / "og.jpg")
+            except Exception as e:  # noqa: BLE001
+                print(f"league share pages skipped ({type(e).__name__}: {e})")
+                return n
+            what = f"{og_league.ordinal(place)} of 30 in {name}"
+            body = (f'<main id="main" class="page"><div class="wrap"><header class="page__head"><h1 class="page__title">{what}</h1>'
+                    f'<p class="lede">A place in the week&#39;s table of the Andra Markets Leagues. <a class="link" href="../../">See the Leagues</a>.</p></header></div></main>'
+                    '<script>location.replace("../../");</script>')
+            (OUT / "leagues" / "s" / slug / "index.html").write_text(shell(
+                title=f"{what}: Andra Markets Leagues", desc=f"{what} this week, in the Andra Markets Leagues: the Trading Simulator's daily session as a league.",
+                body=body, home="../../../", base="../../../", path=f"leagues/s/{slug}/", scene=False, index=False,
+                og=(f"leagues/s/{slug}/og.jpg", f"{what}, on the Andra Markets social image.")))
+            n += 1
+    return n
+
+
 def sim_fed_page(sim):
     slug, name, desc = SIMULATORS[2]
     fed = sim["fed"]
@@ -7780,6 +7811,7 @@ def main():
                        ("account", account_page), ("leagues", leagues_page)):
         (OUT / slug).mkdir(exist_ok=True)
         (OUT / slug / "index.html").write_text(make())
+    league_share_pages()
     for i, rec in enumerate(notes):
         newer = notes[i - 1] if i > 0 else None
         older = notes[i + 1] if i + 1 < len(notes) else None

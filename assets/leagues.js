@@ -355,7 +355,8 @@
       b.setAttribute("aria-pressed", k === shareKind ? "true" : "false");
     });
     drawCard().then(function (d) {
-      var url = location.origin + location.pathname, t = encodeURIComponent(d.text), u = encodeURIComponent(url);
+      // the week's place has a page of its own, whose preview on a network shows the place and the division
+      var me = mine(), url = location.origin + location.pathname + (shareKind === "week" && me && me.place <= 30 ? "s/" + DIV[S.group.division].toLowerCase() + "-" + me.place + "/" : ""), t = encodeURIComponent(d.text), u = encodeURIComponent(url);
       $("netX").href = "https://twitter.com/intent/tweet?text=" + t + "&url=" + u;
       $("netLi").href = "https://www.linkedin.com/sharing/share-offsite/?url=" + u;
       $("netWa").href = "https://wa.me/?text=" + encodeURIComponent(d.text + " " + url);
