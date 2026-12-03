@@ -69,6 +69,8 @@ h3,h4,.note-list__title,.learn-list__title,.lib-res__t,.archive__month,.report__
 .note-list__title,.learn-list__title,.lib-res__t{letter-spacing:-.012em}
 .filters__glide{display:none!important}
 .chip[aria-pressed="true"] .chip__n{opacity:1}
+/* the companies filters (sectors, markets) mark the chosen one by colour alone, no underline (owner, 3 Dec 2026) */
+.chip[data-cofilter][aria-pressed="true"],.chip[data-comarket][aria-pressed="true"]{background:none!important}
 label,.field__label,legend{font-weight:400!important}
 /* leftovers found by the sweep */
 .tag{padding:0!important;border:0!important;background:none!important;color:var(--ink-3)}

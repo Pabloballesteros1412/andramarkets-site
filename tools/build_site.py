@@ -6304,7 +6304,7 @@ def companies_index(data):
       <p class="lede">{CO_TOTAL} companies: the S&amp;P 500 and the S&amp;P MidCap 400, the STOXX Europe 600 and the {MARKET_N['asia']} largest across the six Asian markets, the companies the earnings calendar follows, ranked by market value in dollars. Each has a page with its valuation, its peers, where its revenue goes and how the shares have done against the market. Search finds any other US-listed company too.</p>
     </header>
     <section class="co-globe" aria-labelledby="co-globe-h" hidden>
-      <div class="lens-h"><h2 class="visually-hidden" id="co-globe-h">The companies as a globe</h2><p class="lens-read" aria-live="polite"></p><p class="lens-stats"></p></div>
+      <div class="lens-h"><h2 class="visually-hidden" id="co-globe-h">The companies as a globe</h2><p class="lens-read" aria-live="polite"></p></div>
       <canvas class="lens" role="img" aria-label="A turning globe of the companies below, grouped by sector."></canvas>
       <script type="application/json" id="globe-data">{globe}</script>
     </section>
