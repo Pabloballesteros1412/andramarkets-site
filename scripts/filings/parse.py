@@ -331,5 +331,8 @@ def base_form(form):
 
 
 def item_label(key):
-    """'II.1A' -> 'Item 1A', '7' -> 'Item 7'."""
-    return "Item " + key.split(".")[-1] if key else ""
+    """'II.1A' -> 'Part II Item 1A', '7' -> 'Item 7'."""
+    if not key:
+        return ""
+    part, _, num = key.rpartition(".")
+    return (f"Part {part} " if part else "") + "Item " + num
