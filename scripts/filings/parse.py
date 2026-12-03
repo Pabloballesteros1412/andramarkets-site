@@ -155,8 +155,34 @@ class Walker:
                                "r": row and cells > 1, "top": float(top.group(1)) if top else None,
                                "lh": float(lh.group(1)) if lh else None, "left": left_of(el)})
 
+    def image(self, el):
+        """A picture (a chart, a diagram) as a block of its own, where it stands in the text."""
+        src = (el.get("src") or "").strip()
+        if not src or src.startswith("data:"):
+            return
+        st = style_of(el)
+        dims = []
+        for k in ("width", "height"):
+            m = re.search(rf"(?:^|;){k}:([0-9.]+)(px|pt)", st)
+            v = el.get(k)
+            dims.append(float(m.group(1)) * (4 / 3 if m.group(2) == "pt" else 1) if m
+                        else float(v) if v and v.replace(".", "", 1).isdigit() else None)
+        w, h = dims
+        if (w is not None and w < 60) or (h is not None and h < 40):
+            return  # rules, bullets, check boxes, small logos
+        self.pages[-1].append({"t": "", "img": src, "w": round(w) if w else None, "h": round(h) if h else None,
+                               "bold": False, "size": None, "r": False, "top": None, "lh": None, "left": None})
+
+    def images(self, el):
+        for im in el.iter("img"):
+            if not is_hidden(im):
+                self.image(im)
+
     def walk(self, el):
         if not isinstance(el.tag, str) or is_hidden(el):
+            return
+        if el.tag.lower() == "img":
+            self.image(el)
             return
         st = style_of(el)
         tag = el.tag.lower()
@@ -173,8 +199,10 @@ class Walker:
                     # "Item 1A." | "Risk Factors" set as a table: a heading, not a row.
                     heading_row = len(cells) <= 3 and len(joined) < 140 and is_bold(tr)
                     self.emit(joined, tr, row=not heading_row, cells=len(cells))
+                self.images(tr)
         elif tag in BLOCK and not has_block_child(el):
             self.emit(el.text_content(), el)
+            self.images(el)
         elif tag in BLOCK:
             # A block that mixes block children (a heading set as a table, say) with loose
             # inline text: each run of inline text between the blocks is a paragraph of its own.
@@ -199,6 +227,9 @@ class Walker:
                         run.append(t)
                         if run_el[0] is None:
                             run_el[0] = c
+                    if c.tag.lower() == "img" or c.find(".//img") is not None:
+                        flush()
+                        self.images(c)
                 if c.tail and c.tail.strip():
                     run.append(c.tail)
             flush()
@@ -225,7 +256,7 @@ def join_lines(raw, is_heading):
     out = []
     for b in raw:
         prev = out[-1] if out else None
-        if (prev and b["top"] is not None and prev.get("top") is not None and not b["r"] and not prev["r"]
+        if (prev and not b.get("img") and not prev.get("img") and b["top"] is not None and prev.get("top") is not None and not b["r"] and not prev["r"]
                 and not is_heading(b) and not is_heading(prev) and b["size"] == prev["size"]):
             lh = b["lh"] or prev["lh"] or 12
             gap = b["top"] - prev["top"]
@@ -250,6 +281,8 @@ def parse(html_bytes, form):
     body_size = body_font([b for p in raw_pages for b in p])
 
     def is_heading(b):
+        if b.get("img"):
+            return False
         big = body_size and b["size"] >= body_size * 1.08
         text = b["t"]
         if b["r"] or len(text) >= 160:
@@ -299,7 +332,10 @@ def parse(html_bytes, form):
             if key:
                 current = key
                 sections.setdefault(key, text[:120])
-            blocks.append({"t": text, "h": 1 if heading else 0, "r": 1 if b["r"] else 0, "s": current})
+            nb = {"t": text, "h": 1 if heading else 0, "r": 1 if b["r"] else 0, "s": current}
+            if b.get("img"):
+                nb.update(img=b["img"], iw=b["w"], ih=b["h"])
+            blocks.append(nb)
         pages.append({"n": i + 1, "label": label or str(i + 1), "blocks": blocks})
     return {"pages": pages, "sections": sections}
 

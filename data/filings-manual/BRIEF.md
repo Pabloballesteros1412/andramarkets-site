@@ -7,9 +7,11 @@ must pass the same literal check the API's findings pass.
 ## For each filing of your company
 
 1. The text to read is `data/filings-manual/_text/{TICKER}-{accession}.txt`. Its
-   header repeats the task and the JSON schema. Read the whole filing text, in
-   parts if it is long: findings should be spread across the document, not
-   taken from the first pages.
+   header repeats the task and the JSON schema. It is the WHOLE report: cover,
+   narrative sections and the financial statements with their notes (table rows
+   start with "| "). Read all of it, in parts with offset/limit (it can run to
+   100,000 words or more): findings should be spread across the document, not
+   taken from the first pages. Section markers may be imperfect; that is fine.
 2. Write `data/filings-manual/{TICKER}/{accession}.json`: an object with
    `findings`, `competitors`, `products`, `technologies` (schema in the header).
 3. Check it: `python3 scripts/filings/check_manual.py data/filings-manual/{TICKER}/{accession}.json`.
@@ -25,6 +27,9 @@ Do not edit anything else, do not run `run.py`, do not commit.
 - Spread them over the six categories (capital, risk, tech, stakes, rivals,
   products) as far as the filing supports. A 10-Q may have no rivals; a bank has
   little "tech". At least two categories need three or more findings.
+- Use the financial statements too: net income, EPS, operating cash flow,
+  capital spending, debt maturities, segment figures, share counts, and from the
+  cover the market value held by non-affiliates and shares outstanding.
 - Prefer what a careful reader would most want: results and their change,
   margins, cash and debt, guidance, big deals and stakes, named competitors,
   concentration (customers, countries), lawsuits with amounts, new products,
