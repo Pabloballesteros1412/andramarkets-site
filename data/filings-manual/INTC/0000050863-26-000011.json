@@ -1,0 +1,282 @@
+{
+ "findings": [
+  {
+   "value": "$52.9B",
+   "label": "2025 revenue, down $248M from 2024",
+   "category": "capital",
+   "phrase": "Our 2025 revenue was $52.9 billion, down $248 million",
+   "page": 25,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "$10.3B",
+   "label": "Intel Foundry operating loss in 2025 ($13.3B in 2024)",
+   "category": "capital",
+   "phrase": "Operating loss was $10.3 billion in 2025",
+   "page": 23,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "−$1,612M",
+   "label": "Adjusted free cash flow in 2025, still negative",
+   "category": "capital",
+   "phrase": "Adjusted free cash flow (1,612) (2,228)",
+   "page": 30,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "$5.7B",
+   "label": "CHIPS Act money paid out early, in exchange for shares",
+   "category": "capital",
+   "phrase": "commercial CHIPS Act agreement of $5.7 billion",
+   "page": 18,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$13.8B",
+   "label": "R&D spending in 2025, down from $16.5B in 2024",
+   "category": "tech",
+   "phrase": "R&D expenses were $13.8 billion in 2025",
+   "page": 14,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "14A",
+   "label": "Next node could be paused without a big external customer",
+   "category": "risk",
+   "phrase": "pause or discontinue our pursuit of Intel 14A",
+   "page": 20,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "43%",
+   "label": "Share of 2025 revenue from the three largest customers",
+   "category": "risk",
+   "phrase": "our three largest customers accounted for 43% of our net revenue",
+   "page": 0,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "24%",
+   "label": "Share of 2025 revenue billed to China",
+   "category": "risk",
+   "phrase": "revenue from billings to China contributing 24% of our total revenue",
+   "page": 0,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "OHIO",
+   "label": "Construction of the new Ohio fab slowed",
+   "category": "risk",
+   "phrase": "slowed the pace of construction for our new Ohio fab",
+   "page": 13,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "BBB",
+   "label": "Credit rating cut from BBB+ in August 2025",
+   "category": "risk",
+   "phrase": "downgraded our corporate credit rating from BBB+ to BBB",
+   "page": 30,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "18A",
+   "label": "RibbonFET and PowerVia, two new technologies on Intel 18A",
+   "category": "tech",
+   "phrase": "Intel 18A introduced two breakthrough technologies: RibbonFET and PowerVia",
+   "page": 12,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "ONLY",
+   "label": "Only company doing leading-edge logic R&D and volume making in the US",
+   "category": "tech",
+   "phrase": "the only company conducting both leading-edge logic R&D and high-volume manufacturing",
+   "page": 7,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "$307M",
+   "label": "Foundry revenue from outside customers in 2025",
+   "category": "tech",
+   "phrase": "External revenue was $307 million, up $148 million",
+   "page": 23,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "275M",
+   "label": "Shares issued to the U.S. Department of Commerce",
+   "category": "stakes",
+   "phrase": "we issued to the DOC 275 million shares of our common stock",
+   "page": 18,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$5.0B",
+   "label": "NVIDIA bought 215M Intel shares at $23.28",
+   "category": "stakes",
+   "phrase": "issue and sell to NVIDIA 215 million shares",
+   "page": 18,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "51%",
+   "label": "Altera stake sold, Sep 12 2025; Intel keeps 49%",
+   "category": "stakes",
+   "phrase": "completed the divestiture of 51% of Altera",
+   "page": 6,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "80%",
+   "label": "Intel's stake in Mobileye",
+   "category": "stakes",
+   "phrase": "representing an 80% ownership interest in Mobileye",
+   "page": 8,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "68%",
+   "label": "Intel's stake in IMS, maker of mask-writing tools",
+   "category": "stakes",
+   "phrase": "representing a 68% ownership interest in IMS",
+   "page": 8,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "AMD",
+   "label": "Main rival in PC processors, also x86",
+   "category": "rivals",
+   "phrase": "CCG's primary competitor is AMD",
+   "page": 6,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "2 nm",
+   "label": "One of three firms investing in 2nm, with TSMC and Samsung",
+   "category": "rivals",
+   "phrase": "one of three companies (the others being TSMC and Samsung)",
+   "page": 7,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "TSMC",
+   "label": "Rival foundry that still makes key tiles for Intel",
+   "category": "rivals",
+   "phrase": "continue to use TSMC and other third-party foundry suppliers",
+   "page": 10,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "NVIDIA",
+   "label": "Rival whose GPU systems lead AI demand",
+   "category": "rivals",
+   "phrase": "providers of GPU systems such as NVIDIA",
+   "page": 7,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "Series 3",
+   "label": "First Core Ultra chips made on Intel 18A, late 2025",
+   "category": "products",
+   "phrase": "first products to be manufactured using our new Intel 18A",
+   "page": 9,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "HALF",
+   "label": "CCG sales from older Intel Core chips made on Intel 7",
+   "category": "products",
+   "phrase": "represented almost half of our CCG product sales by revenue in 2025",
+   "page": 8,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "+9%",
+   "label": "Server unit growth in 2025, on hyperscaler demand",
+   "category": "products",
+   "phrase": "contributed to an increase in server volume of 9%",
+   "page": 22,
+   "section": "7",
+   "kind": "pos"
+  }
+ ],
+ "competitors": [
+  "AMD",
+  "Apple",
+  "Qualcomm",
+  "MediaTek",
+  "NVIDIA",
+  "Amazon",
+  "Google",
+  "Meta",
+  "Microsoft",
+  "Broadcom",
+  "TSMC",
+  "Samsung",
+  "GlobalFoundries",
+  "UMC",
+  "SMIC"
+ ],
+ "products": [
+  "Intel Core Ultra",
+  "Intel Core",
+  "Intel Xeon 6",
+  "Intel Xeon",
+  "Intel Arc",
+  "Crescent Island",
+  "Jaguar Shores",
+  "Intel vPro",
+  "Open Edge",
+  "Gaudi",
+  "Mobileye",
+  "EyeQ",
+  "Thunderbolt 5",
+  "FlexRAN"
+ ],
+ "technologies": [
+  "Intel 18A",
+  "Intel 18A-P",
+  "Intel 14A",
+  "Intel 7",
+  "Intel 4",
+  "Intel 3",
+  "RibbonFET",
+  "PowerVia",
+  "EMIB",
+  "EMIB-T",
+  "Foveros",
+  "Foveros Direct",
+  "high-NA EUV",
+  "EUV lithography",
+  "x86",
+  "Xe3P",
+  "Xe2",
+  "CXL"
+ ]
+}

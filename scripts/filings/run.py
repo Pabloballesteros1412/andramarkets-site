@@ -3,6 +3,12 @@
     python3 scripts/filings/run.py                 # every company and manager, new filings only
     python3 scripts/filings/run.py --only INTC     # one or a few tickers (comma-separated)
     python3 scripts/filings/run.py --dry-run       # read and parse, no Claude call, nothing written
+    python3 scripts/filings/run.py --manual --only INTC   # findings written by hand, no API call
+
+Manual mode (--manual) reads the findings from data/filings-manual/{TICKER}/{accession}.json
+instead of calling the API. For a filing with no such file yet it writes the text to read,
+with the instructions, to data/filings-manual/_text/{TICKER}-{accession}.txt and skips it.
+Manual findings pass the same literal check as the API's.
 
 Writes data/filings/index.json and data/filings/{TICKER}/{accession}.json. A filing
 whose accession number is already in the index is skipped; when a newer filing of
@@ -25,6 +31,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 ROOT = HERE.parents[1]
 OUT = ROOT / "data" / "filings"
+MANUAL = ROOT / "data" / "filings-manual"
 
 import extract  # noqa: E402
 import keywords  # noqa: E402
@@ -89,7 +96,23 @@ def pick_filings(sub):
     return out
 
 
-def process_company(sec, ent, filing, dry_run=False):
+def manual_findings(ent, filing, text):
+    """Findings written by hand for this filing, or None after writing the text to read."""
+    f = MANUAL / ent["ticker"] / f"{filing['accession']}.json"
+    if f.exists():
+        return json.loads(f.read_text())
+    (MANUAL / "_text").mkdir(parents=True, exist_ok=True)
+    head = extract.PROMPT.split("<filing>")[0].format(
+        name=ent["name"], ticker=ent["ticker"], form=filing["form"], period=filing["period"], lo=18, hi=30, text="")
+    out = MANUAL / "_text" / f"{ent['ticker']}-{filing['accession']}.txt"
+    out.write_text(head + "Write the answer, as JSON in the schema below, to " + str(f.relative_to(ROOT)) + "\n\n"
+                   + json.dumps(extract.SCHEMA) + "\n\n<filing>\n" + text + "\n</filing>\n")
+    log(f"{ent['ticker']} {filing['form']} {filing['accession']}: no manual findings yet; text to read in "
+        f"{out.relative_to(ROOT)} ({len(text.split()):,} words)")
+    return None
+
+
+def process_company(sec, ent, filing, dry_run=False, manual=False):
     form = parse.base_form(filing["form"])
     html = sec.get(archive_url(ent["cik"], filing["accession"], filing["doc"]))
     doc = parse.parse(html, form)
@@ -114,8 +137,16 @@ def process_company(sec, ent, filing, dry_run=False):
             f"read {sorted(read & found) if not note or 'recognised' not in note else 'ALL'}, {words:,} words"
             + (f" ({note})" if note else ""))
         return None
-    raw, usage = extract.ask_claude(ent["name"], ent["ticker"], filing["form"], filing["period"], text)
+    if manual:
+        raw = manual_findings(ent, filing, text)
+        if raw is None:
+            return None
+        usage = {"model": "manual"}
+    else:
+        raw, usage = extract.ask_claude(ent["name"], ent["ticker"], filing["form"], filing["period"], text)
     findings, rejected = extract.verify(raw["findings"], pages, read)
+    for r in rejected:
+        log(f"  rejected [{r['reason']}] {r.get('value')!r}: {r.get('phrase')!r}")
     if len(findings) < 12:
         log(f"{ent['ticker']} {filing['accession']}: only {len(findings)} findings passed the check", )
     if not findings:
@@ -181,6 +212,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="comma-separated tickers (F<cik> for a manager)")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--manual", action="store_true", help="findings from data/filings-manual, no API call")
     ap.add_argument("--force", action="store_true", help="read filings already in the index again")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--no-funds", action="store_true")
@@ -221,7 +253,7 @@ def main():
                     jobs.append((ent, f, None))
     if args.limit:
         jobs = jobs[:args.limit]
-    if not args.dry_run and not os.environ.get("ANTHROPIC_API_KEY") and any(e["kind"] == "company" for e, _, _ in jobs):
+    if not args.dry_run and not args.manual and not os.environ.get("ANTHROPIC_API_KEY") and any(e["kind"] == "company" for e, _, _ in jobs):
         log("ANTHROPIC_API_KEY is not set: company filings are skipped (13F reports need no key). "
             "Add it as a repository secret to read them.")
         jobs = [j for j in jobs if j[0]["kind"] == "fund"]
@@ -235,7 +267,7 @@ def main():
                 return
             result = process_fund(sec, ent, filing, prev)
         else:
-            result = process_company(sec, ent, filing, args.dry_run)
+            result = process_company(sec, ent, filing, args.dry_run, args.manual)
             if result is None:
                 return
         write(index, ent, filing, result, filing["form"])
