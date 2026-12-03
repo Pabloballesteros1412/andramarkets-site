@@ -1,0 +1,247 @@
+{
+ "findings": [
+  {
+   "value": "$28.05B",
+   "label": "Q3 2026 total revenue, $49M lower than a year earlier",
+   "category": "capital",
+   "phrase": "we recognized total revenues of $28.05 billion and $78.67 billion",
+   "page": 30,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "−$586M",
+   "label": "Fall in Q3 2026 net income to common stockholders, to $787M",
+   "category": "capital",
+   "phrase": "representing decreases of $586 million and $576 million",
+   "page": 30,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$0.22",
+   "label": "Q3 2026 diluted earnings per share, against $0.39 a year earlier",
+   "category": "capital",
+   "phrase": "Diluted 0.22 0.39 0.67 0.84",
+   "page": 5,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "19.6%",
+   "label": "Q3 2026 total gross margin, against 18.0% a year earlier",
+   "category": "capital",
+   "phrase": "Total gross margin 19.6 18.0 19.0 17.3",
+   "page": 35,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$14.90B",
+   "label": "Operating cash flow in the first nine months of 2026",
+   "category": "capital",
+   "phrase": "Our cash flows provided by operating activities were $14.90 billion",
+   "page": 30,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$20B",
+   "label": "Expected 2026 capital spending, more than this amount",
+   "category": "capital",
+   "phrase": "capital expenditures to be in excess of $20 billion in 2026",
+   "page": 33,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$30B",
+   "label": "New credit agreements signed in September 2026, total commitments",
+   "category": "capital",
+   "phrase": "three credit agreements providing aggregate commitments of $30 billion",
+   "page": 33,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$45.45B",
+   "label": "Cash, cash equivalents and short-term investments at Q3 2026 end",
+   "category": "capital",
+   "phrase": "with $45.45 billion in cash and cash equivalents",
+   "page": 30,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "−73%",
+   "label": "Q3 2026 automotive regulatory credits revenue, down $304M",
+   "category": "risk",
+   "phrase": "Automotive regulatory credits revenue decreased $304 million, or 73%,",
+   "page": 34,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$475M",
+   "label": "Regulatory credits revenue reversed for credits returned under contract",
+   "category": "risk",
+   "phrase": "we reversed $475 million of automotive regulatory credits revenue",
+   "page": 11,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$200M",
+   "label": "Punitive damages awarded in the Benavides Autopilot trial, under appeal",
+   "category": "risk",
+   "phrase": "The jury also awarded $200 million in punitive damages.",
+   "page": 26,
+   "section": "II.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$1.65B",
+   "label": "Pre-tax gain or loss from a 10% adverse move in exchange rates",
+   "category": "risk",
+   "phrase": "would have resulted in a gain or loss of $1.65 billion",
+   "page": 40,
+   "section": "I.3",
+   "kind": "neutral"
+  },
+  {
+   "value": "423.7M",
+   "label": "Restricted shares in the 2025 CEO Performance Award",
+   "category": "stakes",
+   "phrase": "consisting of approximately 423.7 million shares of performance-based restricted stock",
+   "page": 21,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$2.00B",
+   "label": "Investment in SpaceX common stock, under 1% ownership, March 2026",
+   "category": "stakes",
+   "phrase": "the Company invested $2.00 billion in SpaceX common stock",
+   "page": 28,
+   "section": "II.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "SpaceX",
+   "label": "Board special committee formed to explore a deeper tie with SpaceX",
+   "category": "stakes",
+   "phrase": "explore deepening Tesla’s relationship with SpaceX",
+   "page": 41,
+   "section": "I.4",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.95B",
+   "label": "Stock paid for an SI hardware company acquired in Q2 2026",
+   "category": "stakes",
+   "phrase": "asset acquisition for $1.95 billion in Tesla common stock",
+   "page": 17,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$221M",
+   "label": "Q3 2026 revenue from Megapack sales to SpaceX, a related party",
+   "category": "products",
+   "phrase": "we recognized $221 million and $626 million of revenues",
+   "page": 28,
+   "section": "II.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "1.32M",
+   "label": "Consumer vehicles delivered in 2026 through the third quarter",
+   "category": "products",
+   "phrase": "delivered approximately 1.32 million consumer vehicles through the third quarter",
+   "page": 30,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "36.0 GWh",
+   "label": "Energy storage deployed in 2026 through the third quarter",
+   "category": "products",
+   "phrase": "we deployed 36.0 GWh of energy storage products",
+   "page": 30,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "Cybercab",
+   "label": "Purpose-built Robotaxi vehicle rolled out in September 2026",
+   "category": "products",
+   "phrase": "including the rollout of Cybercab in September 2026",
+   "page": 30,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "−16%",
+   "label": "Q3 2026 energy generation and storage revenue, down $534M",
+   "category": "products",
+   "phrase": "Energy generation and storage revenue decreased $534 million, or 16%,",
+   "page": 34,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "+69%",
+   "label": "Q3 2026 R&D expense, up $1.13B on SI, Optimus, silicon and batteries",
+   "category": "tech",
+   "phrase": "expenses increased $1.13 billion, or 69%,",
+   "page": 36,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "Houston",
+   "label": "New Megafactory near Houston, Texas began production in Q3 2026",
+   "category": "tech",
+   "phrase": "construction of a new Megafactory near Houston, Texas",
+   "page": 32,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "Cortex",
+   "label": "Onsite SI training clusters at Gigafactory Texas being expanded",
+   "category": "tech",
+   "phrase": "We continue to expand Cortex, our onsite training clusters",
+   "page": 32,
+   "section": "I.2",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Model Y",
+  "Model S",
+  "Model X",
+  "Cybercab",
+  "Tesla Semi",
+  "Optimus",
+  "Robotaxi",
+  "Megapack",
+  "Megapack 3",
+  "Megablock",
+  "Powerwall",
+  "FSD (Supervised)",
+  "Full Self-Driving Capability",
+  "Megachargers",
+  "Supercharger",
+  "MyPower"
+ ],
+ "technologies": [
+  "Cortex",
+  "Autopilot",
+  "Full Self-Driving",
+  "Advanced Driver-Assistance Systems",
+  "LFP cells",
+  "SI infrastructure"
+ ]
+}
