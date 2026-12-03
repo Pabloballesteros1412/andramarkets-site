@@ -96,7 +96,7 @@ def pick_filings(sub):
     return out
 
 
-def manual_findings(ent, filing, text):
+def manual_findings(ent, filing, text, pages, read):
     """Findings written by hand for this filing, or None after writing the text to read."""
     f = MANUAL / ent["ticker"] / f"{filing['accession']}.json"
     if f.exists():
@@ -105,6 +105,8 @@ def manual_findings(ent, filing, text):
     head = extract.PROMPT.split("<filing>")[0].format(
         name=ent["name"], ticker=ent["ticker"], form=filing["form"], period=filing["period"], lo=18, hi=30, text="")
     out = MANUAL / "_text" / f"{ent['ticker']}-{filing['accession']}.txt"
+    # The parsed pages, so check_manual.py can verify the findings without the SEC.
+    out.with_suffix(".pages.json").write_text(json.dumps({"pages": pages, "read": sorted(read)}))
     out.write_text(head + "Write the answer, as JSON in the schema below, to " + str(f.relative_to(ROOT)) + "\n\n"
                    + json.dumps(extract.SCHEMA) + "\n\n<filing>\n" + text + "\n</filing>\n")
     log(f"{ent['ticker']} {filing['form']} {filing['accession']}: no manual findings yet; text to read in "
@@ -138,7 +140,7 @@ def process_company(sec, ent, filing, dry_run=False, manual=False):
             + (f" ({note})" if note else ""))
         return None
     if manual:
-        raw = manual_findings(ent, filing, text)
+        raw = manual_findings(ent, filing, text, pages, read)
         if raw is None:
             return None
         usage = {"model": "manual"}
