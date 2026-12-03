@@ -1,0 +1,31 @@
+{
+ "findings": [
+  {"value": "$29,591M", "label": "Q3 FY2026 revenue, up 86% from $15,952M a year earlier", "category": "capital", "phrase": "Total net revenue 29,591 15,952 13,639 86 71,089 45,872 25,217 55", "page": 28, "section": "I.2", "kind": "pos"},
+  {"value": "+171%", "label": "Q3 FY2026 operating income of $15,955M, up from $5,887M", "category": "capital", "phrase": "Total operating income 15,955 5,887 10,068 171", "page": 29, "section": "I.2", "kind": "pos"},
+  {"value": "69%", "label": "Q3 FY2026 gross margin as a share of revenue (67% a year earlier)", "category": "capital", "phrase": "gross margin was 69% for each of the fiscal quarter", "page": 28, "section": "I.2", "kind": "pos"},
+  {"value": "$14,197M", "label": "Cash generated from operations in Q3 FY2026", "category": "capital", "phrase": "We generated $14,197 million of cash from operations", "page": 24, "section": "I.2", "kind": "pos"},
+  {"value": "$8,450M", "label": "Stock bought back in the first nine months of FY2026 (25M shares)", "category": "capital", "phrase": "25 million and 16 million shares for $8,450 million", "page": 31, "section": "I.2", "kind": "neutral"},
+  {"value": "$61,079M", "label": "Total indebtedness at 2 Aug 2026, down from $67,120M at FY2025 end", "category": "capital", "phrase": "the aggregate indebtedness was $61,079 million", "page": 48, "section": "II.1A", "kind": "neutral"},
+  {"value": "$4,523M", "label": "Inventory at 2 Aug 2026, up from $2,270M, for expected AI shipments", "category": "capital", "phrase": "Inventory increased to $4,523 million at August 2, 2026", "page": 31, "section": "I.2", "kind": "neutral"},
+  {"value": "+127%", "label": "Q3 FY2026 semiconductor solutions revenue, to $20,839M", "category": "products", "phrase": "Semiconductor solutions 20,839 9,166 11,673 127 48,363 25,786 22,577 88", "page": 28, "section": "I.2", "kind": "pos"},
+  {"value": "+29%", "label": "Q3 FY2026 infrastructure software revenue, to $8,752M", "category": "products", "phrase": "Infrastructure software 8,752 6,786 1,966 29 22,726 20,086 2,640 13", "page": 28, "section": "I.2", "kind": "pos"},
+  {"value": "$3,465M", "label": "Upfront software license revenue counted in Q3 FY2026 product revenue", "category": "products", "phrase": "upfront license revenue of $3,465 million and $7,184 million", "page": 27, "section": "I.2", "kind": "neutral"},
+  {"value": "XPUs", "label": "Demand for custom AI accelerators described as unprecedented", "category": "products", "phrase": "unprecedented demand for our custom AI accelerators or XPUs", "page": 24, "section": "I.2", "kind": "pos"},
+  {"value": "$35B", "label": "First tranche of the AI XPV financing platform, launched June 2026", "category": "stakes", "phrase": "an initial tranche of $35 billion led by a financial partner", "page": 24, "section": "I.2", "kind": "neutral"},
+  {"value": "$315M", "label": "Gain from reversal of excise tax charges on the VMware acquisition", "category": "stakes", "phrase": "a $315 million gain from the reversal of excise tax", "page": 30, "section": "I.2", "kind": "pos"},
+  {"value": "50%", "label": "CFO's 10b5-1 plan to sell half the shares from vesting awards", "category": "stakes", "phrase": "provides for the sale of 50% of the shares", "page": 50, "section": "II.1A", "kind": "neutral"},
+  {"value": "$29B", "label": "Maximum undiscounted liability under the AI rack lease backstop", "category": "risk", "phrase": "on an undiscounted basis, was approximately $29 billion", "page": 24, "section": "I.2", "kind": "neg"},
+  {"value": "50%", "label": "Share of Q3 FY2026 revenue from one distributor customer (32% a year earlier)", "category": "risk", "phrase": "accounted for 50% and 46% of our net revenue", "page": 27, "section": "I.2", "kind": "neg"},
+  {"value": "55%", "label": "Share of Q3 FY2026 revenue from the top five end customers (40% a year earlier)", "category": "risk", "phrase": "approximately 55% and 50% of our net revenue", "page": 27, "section": "I.2", "kind": "neg"},
+  {"value": "95%", "label": "Share of outsourced wafers made by TSMC in the first nine months", "category": "risk", "phrase": "approximately 95% of the wafers manufactured by our CMs", "page": 37, "section": "II.1A", "kind": "neg"},
+  {"value": "FIVE", "label": "Over three-quarters of materials bought from five suppliers", "category": "risk", "phrase": "of our manufacturing materials from five materials suppliers", "page": 37, "section": "II.1A", "kind": "neg"},
+  {"value": "BUBBLE", "label": "AI upturn may not last, given a perceived AI spending bubble", "category": "risk", "phrase": "the perceived existence of an AI spending", "page": 36, "section": "II.1A", "kind": "neg"},
+  {"value": "20 GW", "label": "Compute capacity the AI XPV platform aims to enable through 2028", "category": "tech", "phrase": "to enable more than 20 gigawatts in compute capacity", "page": 24, "section": "I.2", "kind": "pos"},
+  {"value": "MEMORY", "label": "Contract manufacturers face capacity and memory chip constraints", "category": "tech", "phrase": "have capacity and memory constraints in times of unprecedented demand", "page": 37, "section": "II.1A", "kind": "neg"},
+  {"value": "TSMC", "label": "Main foundry TSMC also makes wafers for Broadcom competitors", "category": "rivals", "phrase": "TSMC also fabricates wafers for other companies", "page": 37, "section": "II.1A", "kind": "neg"},
+  {"value": "AI-native", "label": "Cloud-based and AI-native vendors named as software competitors", "category": "rivals", "phrase": "including cloud-based and AI-native vendors, may develop competitive software", "page": 43, "section": "II.1A", "kind": "neg"}
+ ],
+ "competitors": [],
+ "products": ["VMware Cloud Foundation", "VCF", "AI XPV platform", "Accelerate Program", "Catalyst Initiative"],
+ "technologies": ["XPUs", "FBAR", "InP", "AI racks"]
+}

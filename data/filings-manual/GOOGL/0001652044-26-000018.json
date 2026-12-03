@@ -1,0 +1,267 @@
+{
+ "findings": [
+  {
+   "value": "$402.8B",
+   "label": "2025 revenue, up 15% on 2024",
+   "category": "capital",
+   "phrase": "Revenues were $402.8 billion, an increase of 15%",
+   "page": 33,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$132,170M",
+   "label": "2025 net income, up from $100,118M in 2024",
+   "category": "capital",
+   "phrase": "Net income 100,118 132,170 32,052 32",
+   "page": 33,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$164.7B",
+   "label": "Operating cash flow in 2025",
+   "category": "capital",
+   "phrase": "Operating cash flow was $164.7 billion",
+   "page": 34,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$91.4B",
+   "label": "Capital spending in 2025, up from $52.5B in 2024",
+   "category": "capital",
+   "phrase": "we spent $52.5 billion and $91.4 billion on capital expenditures",
+   "page": 38,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$45.4B",
+   "label": "Class A and C shares bought back in 2025 (240 million shares)",
+   "category": "capital",
+   "phrase": "retired 240 million shares for $45.4 billion",
+   "page": 40,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$126.8B",
+   "label": "Cash, cash equivalents and short-term securities at end of 2025",
+   "category": "capital",
+   "phrase": "we had $126.8 billion in cash, cash equivalents",
+   "page": 38,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$48.5B",
+   "label": "Senior unsecured notes outstanding at end of 2025 ($11.9B a year earlier)",
+   "category": "capital",
+   "phrase": "notes outstanding with a total carrying value of $48.5 billion",
+   "page": 40,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "70%",
+   "label": "Share of 2025 revenue from online advertising (more than)",
+   "category": "risk",
+   "phrase": "We generated more than 70% of total revenues from online advertising",
+   "page": 10,
+   "section": "1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "$3.5B",
+   "label": "EC fine accrued in Q3 2025, behind the rise in G&A costs",
+   "category": "risk",
+   "phrase": "largely the result of the $3.5 billion EC fine",
+   "page": 36,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "$15.6B",
+   "label": "Short-term accrued legal and regulatory fines and settlements, end 2025",
+   "category": "risk",
+   "phrase": "accrued legal and regulatory fines and settlements of $15.6 billion",
+   "page": 40,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "DOJ",
+   "label": "Search antitrust case: final judgment with remedies in Dec 2025, under appeal",
+   "category": "risk",
+   "phrase": "the DOJ and a number of state Attorneys General filed",
+   "page": 20,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "STRUCTURAL",
+   "label": "DOJ ad tech remedy proposal includes structural remedies; ruling awaited",
+   "category": "risk",
+   "phrase": "The DOJ's remedy proposal includes structural remedies",
+   "page": 20,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "IRONWOOD",
+   "label": "Seventh-generation custom TPU",
+   "category": "tech",
+   "phrase": "such as Ironwood, our seventh-generation TPU",
+   "page": 5,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "+$11.8B",
+   "label": "Rise in R&D expenses in 2025, to $61,087M",
+   "category": "tech",
+   "phrase": "Research and development expenses increased $11.8 billion",
+   "page": 36,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "2026",
+   "label": "Infrastructure investment expected to rise significantly in 2026 versus 2025",
+   "category": "tech",
+   "phrase": "In 2026, we expect to significantly increase, relative to 2025,",
+   "page": 38,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$32.0B",
+   "label": "Pending all-cash purchase of Wiz, a cloud security platform, due in 2026",
+   "category": "stakes",
+   "phrase": "a leading cloud security platform, for $32.0 billion",
+   "page": 41,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$4.8B",
+   "label": "Pending purchase of Intersect, data center and energy infrastructure",
+   "category": "stakes",
+   "phrase": "energy infrastructure solutions, for $4.8 billion in cash",
+   "page": 41,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$16.0B",
+   "label": "Waymo investment round of Feb 2026, mostly funded by Alphabet",
+   "category": "stakes",
+   "phrase": "Waymo announced an investment round of $16.0 billion",
+   "page": 34,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "52.7%",
+   "label": "Voting power held by Larry Page and Sergey Brin through Class B stock",
+   "category": "stakes",
+   "phrase": "which represented approximately 52.7% of the voting power",
+   "page": 23,
+   "section": "1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "Search",
+   "label": "Search remedies require sharing search data with certain competitors",
+   "category": "rivals",
+   "phrase": "share certain search data with and offer syndication services",
+   "page": 20,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "AI",
+   "label": "Competitors have directly targeted Alphabet's AI talent",
+   "category": "rivals",
+   "phrase": "certain of our competitors have directly targeted",
+   "page": 24,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "+36%",
+   "label": "Google Cloud revenue growth in 2025, up $15.5B",
+   "category": "products",
+   "phrase": "Google Cloud revenues of $15.5 billion, or 36%",
+   "page": 33,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$13,910M",
+   "label": "Google Cloud operating income in 2025, up from $6,112M",
+   "category": "products",
+   "phrase": "Google Cloud 6,112 13,910",
+   "page": 37,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "Gemini 3",
+   "label": "Latest AI model, used across Search and the Gemini app",
+   "category": "products",
+   "phrase": "displayed through Gemini 3, our most intelligent AI model yet",
+   "page": 5,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "15",
+   "label": "Products with over half a billion users, all using Gemini models",
+   "category": "products",
+   "phrase": "all 15 of our half-billion-user products",
+   "page": 5,
+   "section": "1",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Google Search",
+  "YouTube",
+  "Google Cloud",
+  "Android",
+  "Chrome",
+  "Gmail",
+  "Google Maps",
+  "Google Play",
+  "Google Photos",
+  "Google Drive",
+  "Gemini 3",
+  "Gemini Enterprise",
+  "Gemini for Google Workspace",
+  "Google Workspace",
+  "Pixel 10",
+  "Pixel Watch 4",
+  "YouTube TV",
+  "YouTube Music",
+  "NFL Sunday Ticket",
+  "Google One",
+  "AI Overviews",
+  "AI Mode",
+  "Vertex AI",
+  "Performance Max",
+  "Waymo"
+ ],
+ "technologies": [
+  "Tensor Processing Units",
+  "Graphics Processing Units",
+  "TPUs",
+  "Ironwood",
+  "Large language models",
+  "quantum computing",
+  "on-device processing",
+  "AI-optimized infrastructure"
+ ]
+}
