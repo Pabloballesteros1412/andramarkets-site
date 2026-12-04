@@ -1,0 +1,245 @@
+{
+ "findings": [
+  {
+   "value": "$257.3B",
+   "label": "Market value of common stock held by non-affiliates, June 30, 2025",
+   "category": "capital",
+   "phrase": "held by non-affiliates was approximately $257.3 billion",
+   "page": 1,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$2.1T",
+   "label": "Total assets at December 31, 2025",
+   "category": "capital",
+   "phrase": "we had assets of approximately $2.1 trillion",
+   "page": 2,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$986.2B",
+   "label": "Total loans at December 31, 2025",
+   "category": "capital",
+   "phrase": "loans of $986.2 billion",
+   "page": 2,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.4T",
+   "label": "Total deposits at December 31, 2025",
+   "category": "capital",
+   "phrase": "deposits of $1.4 trillion and stockholders’ equity",
+   "page": 2,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$181.1B",
+   "label": "Stockholders' equity at December 31, 2025",
+   "category": "capital",
+   "phrase": "stockholders’ equity of $181.1 billion",
+   "page": 2,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "FOURTH",
+   "label": "Fourth largest U.S. bank holding company by assets",
+   "category": "rivals",
+   "phrase": "we were the fourth largest bank holding company",
+   "page": 2,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "85%",
+   "label": "Share of company assets held by principal subsidiary Wells Fargo Bank, N.A.",
+   "category": "stakes",
+   "phrase": "assets of $1.8 trillion, or 85% of the Company’s assets",
+   "page": 2,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "FOUR",
+   "label": "Reportable operating segments, from Consumer Banking to Wealth Management",
+   "category": "products",
+   "phrase": "we had four reportable operating segments",
+   "page": 2,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "205,000",
+   "label": "Active employees at end of 2025, about 76% based in the U.S.",
+   "category": "products",
+   "phrase": "we had approximately 205,000 active employees",
+   "page": 2,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$200M",
+   "label": "Spent on employee learning and development programs in 2025",
+   "category": "capital",
+   "phrase": "we invested approximately $200 million in a variety",
+   "page": 2,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "NONBANK",
+   "label": "Rising competition from nonbanks, private credit and fintech firms",
+   "category": "rivals",
+   "phrase": "increased competition from nonbank institutions such as investment managers",
+   "page": 3,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "STABLECOINS",
+   "label": "Stablecoins and crypto could reduce deposits at banks",
+   "category": "risk",
+   "phrase": "such as cryptocurrencies, stablecoins, and tokens",
+   "page": 3,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "REMOVED",
+   "label": "Fed removed the asset cap of the 2018 consent order on June 3, 2025",
+   "category": "risk",
+   "phrase": "confirmed that the FRB had removed the Company’s limitation",
+   "page": 3,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "2018",
+   "label": "Fed consent order on governance and risk management, in force since 2018",
+   "category": "risk",
+   "phrase": "On February 2, 2018, the Company entered into",
+   "page": 3,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "OCC",
+   "label": "2024 OCC formal agreement on anti-money laundering and sanctions controls",
+   "category": "risk",
+   "phrase": "entered into a formal agreement with the OCC",
+   "page": 4,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "IHC",
+   "label": "Parent moved most cash and liquid assets to WFC Holdings under Support Agreement",
+   "category": "stakes",
+   "phrase": "WFC Holdings, LLC, an intermediate holding company",
+   "page": 6,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "G-SIB",
+   "label": "Designated a global systemically important bank, with extra capital surcharge",
+   "category": "risk",
+   "phrase": "global systemically important banks (G-SIBs)",
+   "page": 7,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "1033",
+   "label": "CFPB open-banking data rule; compliance deadline stayed by a court in Oct 2025",
+   "category": "risk",
+   "phrase": "In October 2025, a federal court stayed the rule’s",
+   "page": 7,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "58.9M sq ft",
+   "label": "Total property occupied for business operations at end of 2025",
+   "category": "tech",
+   "phrase": "Total square footage of property occupied for business operations",
+   "page": 9,
+   "section": "2",
+   "kind": "neutral"
+  },
+  {
+   "value": "5.3M sq ft",
+   "label": "Charlotte area is the largest U.S. location by occupied space",
+   "category": "tech",
+   "phrase": "Charlotte-Concord-Gastonia, NC-SC 5.3",
+   "page": 9,
+   "section": "2",
+   "kind": "neutral"
+  },
+  {
+   "value": "4.3M sq ft",
+   "label": "India is the largest international location by occupied space",
+   "category": "tech",
+   "phrase": "India 4.3",
+   "page": 9,
+   "section": "2",
+   "kind": "neutral"
+  },
+  {
+   "value": "5.8M sq ft",
+   "label": "Real estate held vacant pending disposition or leased to others",
+   "category": "tech",
+   "phrase": "Wells Fargo held 5.8 million square feet of real estate",
+   "page": 9,
+   "section": "2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$29,758M",
+   "label": "Buyback authorization left at end of 2025, of a $40B program",
+   "category": "capital",
+   "phrase": "December — — 29,758",
+   "page": 10,
+   "section": "4",
+   "kind": "neutral"
+  },
+  {
+   "value": "$40B",
+   "label": "Share repurchase authorization announced April 29, 2025",
+   "category": "capital",
+   "phrase": "an authorization covering up to $40 billion of common stock",
+   "page": 10,
+   "section": "4",
+   "kind": "neutral"
+  },
+  {
+   "value": "OFAC",
+   "label": "Q1 2025 accounts of Iran-government employees blocked and reported",
+   "category": "risk",
+   "phrase": "Office of Foreign Assets Control (OFAC), accounts held",
+   "page": 11,
+   "section": "4",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Consumer Banking and Lending",
+  "Commercial Banking",
+  "Corporate and Investment Banking",
+  "Wealth and Investment Management",
+  "Wells Fargo Bonus Plan",
+  "Supplemental 401(k) Plan",
+  "Deferred Compensation Plan"
+ ],
+ "technologies": [
+  "cryptocurrencies",
+  "stablecoins",
+  "distributed ledger-based payment",
+  "XBRL"
+ ]
+}
