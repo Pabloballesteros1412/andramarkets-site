@@ -1,0 +1,269 @@
+{
+ "findings": [
+  {
+   "value": "$112.0B",
+   "label": "Market value of stock held by non-affiliates on June 30, 2025",
+   "category": "capital",
+   "phrase": "closing price on that date of $89.74, was $112.0 billion.",
+   "page": 1,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "67%",
+   "label": "Lower 48 share of liquids production; it is the largest segment",
+   "category": "products",
+   "phrase": "the Lower 48 is our largest segment and contributed 67 percent",
+   "page": 6,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "2029",
+   "label": "Expected first oil from the Willow project in Alaska",
+   "category": "products",
+   "phrase": "First oil is anticipated in early 2029.",
+   "page": 4,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "30%",
+   "label": "ConocoPhillips stake in the QatarEnergy LNG N(3) joint venture",
+   "category": "stakes",
+   "phrase": "QatarEnergy (68.5 percent), ConocoPhillips (30 percent) and Mitsui",
+   "page": 9,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "2050",
+   "label": "Libya's Waha Concession to be extended to this year, under new fiscal terms",
+   "category": "stakes",
+   "phrase": "extend the Waha Concession up to December 31, 2050",
+   "page": 9,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "28",
+   "label": "LNG trains licensed to use its Optimized Cascade liquefaction technology",
+   "category": "tech",
+   "phrase": "has been licensed for use in 28 LNG trains",
+   "page": 15,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "ALASKA",
+   "label": "Largest crude oil producer in Alaska",
+   "category": "rivals",
+   "phrase": "We are the largest crude oil producer in Alaska",
+   "page": 4,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "$55",
+   "label": "Low WTI price in December 2025, down from a high of $80 in January",
+   "category": "risk",
+   "phrase": "to a low of $55 per barrel in December",
+   "page": 18,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "29%",
+   "label": "Share of 2025 production from outside the U.S.",
+   "category": "risk",
+   "phrase": "Approximately 29 percent of our hydrocarbon production was derived from production",
+   "page": 23,
+   "section": "1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "$25.7B",
+   "label": "Share repurchase authority still remaining at December 31, 2025",
+   "category": "capital",
+   "phrase": "up to $25.7 billion of share repurchase authority remained",
+   "page": 24,
+   "section": "1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "Hess",
+   "label": "Hess removed from the performance peer group after Chevron bought it",
+   "category": "rivals",
+   "phrase": "Hess Corporation has been removed from our performance peer group",
+   "page": 30,
+   "section": "5",
+   "kind": "neutral"
+  },
+  {
+   "value": "$19.8B",
+   "label": "Cash provided by operating activities in 2025",
+   "category": "capital",
+   "phrase": "yielding cash provided by operating activities of $19.8 billion",
+   "page": 31,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "+20%",
+   "label": "2025 production of 2,375 MBOED, up 388 MBOED on 2024",
+   "category": "products",
+   "phrase": "representing an increase of 388 MBOED or 20 percent",
+   "page": 32,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$3.2B",
+   "label": "Assets sold in 2025 toward a $5 billion disposition target",
+   "category": "stakes",
+   "phrase": "We disposed of $3.2 billion of assets in 2025",
+   "page": 32,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "−19%",
+   "label": "Total average realized price fell to $47.01 per barrel from $58.39",
+   "category": "products",
+   "phrase": "Total realized price ($ per BBL) 47.01 58.39 (19)",
+   "page": 35,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "+15%",
+   "label": "Lower 48 drilling and completion efficiency gain, year over year",
+   "category": "tech",
+   "phrase": "drilling and completion efficiency improvements of more than 15% year over year",
+   "page": 36,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$12B",
+   "label": "Capital expenditure guidance for 2026",
+   "category": "capital",
+   "phrase": "Guidance for 2026 includes capital expenditures of approximately $12 billion.",
+   "page": 36,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$23.4B",
+   "label": "Total debt at December 31, 2025, down from $24.3 billion",
+   "category": "capital",
+   "phrase": "Our debt balance at December 31, 2025 was $23.4 billion",
+   "page": 49,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$16.5B",
+   "label": "Value of the Marathon Oil acquisition at closing in November 2024",
+   "category": "stakes",
+   "phrase": "At closing, the acquisition was valued at $16.5 billion",
+   "page": 49,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$7,988M",
+   "label": "2025 net income, down from $9,245M in 2024",
+   "category": "capital",
+   "phrase": "Net income (loss) 7,988 9,245 10,957",
+   "page": 71,
+   "section": "8",
+   "kind": "neg"
+  },
+  {
+   "value": "47.5%",
+   "label": "Stake in Australia Pacific LNG, with Origin Energy and Sinopec",
+   "category": "stakes",
+   "phrase": "APLNG—47.5 percent owned joint venture with Origin Energy",
+   "page": 84,
+   "section": "8",
+   "kind": "neutral"
+  },
+  {
+   "value": "$8.5B",
+   "label": "ICSID award against Venezuela upheld in full in January 2025",
+   "category": "risk",
+   "phrase": "upheld the $8.5 billion award plus interest in full",
+   "page": 95,
+   "section": "8",
+   "kind": "pos"
+  },
+  {
+   "value": "Concho",
+   "label": "Securities class action over Concho statements; a class was certified in 2025",
+   "category": "risk",
+   "phrase": "a federal securities class action was filed against Concho Resources",
+   "page": 96,
+   "section": "8",
+   "kind": "neg"
+  },
+  {
+   "value": "10%",
+   "label": "Share of revenue from sales to one pipeline company ($5.3B)",
+   "category": "risk",
+   "phrase": "$5.3 billion or approximately 10 percent of our total consolidated sales",
+   "page": 126,
+   "section": "8",
+   "kind": "neutral"
+  },
+  {
+   "value": "$78M",
+   "label": "Research and development expensed in 2025",
+   "category": "tech",
+   "phrase": "Research and Development Expenditures—expensed 78 81 81",
+   "page": 124,
+   "section": "8",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "crude oil",
+  "bitumen",
+  "natural gas",
+  "NGLs",
+  "LNG",
+  "Willow Project",
+  "Surmont",
+  "Montney",
+  "Australia Pacific LNG",
+  "Port Arthur LNG",
+  "QatarEnergy LNG N(3)",
+  "North Field East",
+  "North Field South",
+  "Waha Concession",
+  "Alba Unit",
+  "Penglai",
+  "Kebabangan Cluster",
+  "Greater Prudhoe Area",
+  "Greater Kuparuk Area",
+  "Greater Ekofisk Area",
+  "Delaware Basin",
+  "Eagle Ford",
+  "Bakken",
+  "Midland Basin",
+  "Trans-Alaska Pipeline System"
+ ],
+ "technologies": [
+  "Optimized Cascade®",
+  "SAGD",
+  "hydraulic fracturing",
+  "FPSO",
+  "enhanced oil recovery",
+  "waterflood",
+  "carbon capture",
+  "Monte Carlo simulation",
+  "National Institute of Standards and Technology Cybersecurity Framework",
+  "SCADA"
+ ]
+}
