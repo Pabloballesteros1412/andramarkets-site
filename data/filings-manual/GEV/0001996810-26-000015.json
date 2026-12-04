@@ -1,0 +1,278 @@
+{
+ "findings": [
+  {
+   "value": "$144.0B",
+   "label": "Market value held by non-affiliates at June 30, 2025",
+   "category": "capital",
+   "phrase": "June 30, 2025) was approximately $144.0 billion",
+   "page": 1,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$94.4B",
+   "label": "Power segment remaining performance obligations at end of 2025",
+   "category": "products",
+   "phrase": "approximately $94.4 billion in remaining performance obligations (RPO)",
+   "page": 5,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "Siemens Energy",
+   "label": "Named competitor in the Power and Electrification segments",
+   "category": "rivals",
+   "phrase": "Key Power segment competitors include Siemens Energy, Mitsubishi Power,",
+   "page": 5,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "Vestas",
+   "label": "Named competitor in the Wind segment",
+   "category": "rivals",
+   "phrase": "Key Wind segment competitors include Vestas, Siemens-Gamesa, Nordex,",
+   "page": 5,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "ABB",
+   "label": "Named competitor in the Electrification segment",
+   "category": "rivals",
+   "phrase": "Schneider Electric, Mitsubishi Electric, and ABB",
+   "page": 5,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "SMR",
+   "label": "Agreement for the first commercial small modular reactor contract in North America",
+   "category": "tech",
+   "phrase": "small modular nuclear reactor (SMR) technology, making it the first",
+   "page": 5,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "60%",
+   "label": "Share of Onshore Wind equipment backlog in the U.S. market",
+   "category": "risk",
+   "phrase": "The U.S. market currently represents approximately 60%",
+   "page": 6,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "Vineyard",
+   "label": "U.S. pause of offshore wind leases hit the Vineyard Wind completion timeline",
+   "category": "risk",
+   "phrase": "had a direct impact on the Vineyard Wind project completion timeline",
+   "page": 6,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "$5B",
+   "label": "Planned cumulative R&D spending from 2025 through 2028",
+   "category": "tech",
+   "phrase": "invest approximately $5 billion of cumulative R&D",
+   "page": 6,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "91",
+   "label": "Manufacturing sites operated, 18 of them in the U.S.",
+   "category": "tech",
+   "phrase": "operate 91 manufacturing sites, 18 of which are located",
+   "page": 21,
+   "section": "2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$10.0B",
+   "label": "Share repurchase authorization, raised from $6.0B in December 2025",
+   "category": "capital",
+   "phrase": "an increase of our repurchase program to $10.0 billion",
+   "page": 22,
+   "section": "5",
+   "kind": "pos"
+  },
+  {
+   "value": "$5.3B",
+   "label": "Price to buy the remaining 50% of Prolec GE from Xignux, closing Feb 2026",
+   "category": "stakes",
+   "phrase": "GE Vernova will pay approximately $5.3 billion at closing",
+   "page": 23,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$250M",
+   "label": "Cost of global tariffs in 2025 after mitigation",
+   "category": "risk",
+   "phrase": "for the full year 2025 was approximately $250 million",
+   "page": 23,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "$38.1B",
+   "label": "2025 revenue, up $3.1B on 2024",
+   "category": "capital",
+   "phrase": "total revenues were $38.1 billion, an increase of $3.1 billion",
+   "page": 24,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$150.2B",
+   "label": "Total remaining performance obligations at end of 2025, from $119.0B",
+   "category": "products",
+   "phrase": "RPO was $150.2 billion and $119.0 billion",
+   "page": 24,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$17.69",
+   "label": "2025 diluted earnings per share, up $12.11",
+   "category": "capital",
+   "phrase": "Diluted earnings (loss) per share was $17.69",
+   "page": 24,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$3.7B",
+   "label": "2025 free cash flow, up from $1.7B in 2024",
+   "category": "capital",
+   "phrase": "Free cash flow* was $3.7 billion and $1.7 billion",
+   "page": 24,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$2.9B",
+   "label": "Tax benefit from releasing a U.S. valuation allowance in Q4 2025",
+   "category": "capital",
+   "phrase": "a $2.9 billion benefit primarily from a U.S. tax valuation allowance release",
+   "page": 25,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "29.8 GW",
+   "label": "Gas turbine orders in 2025, up from 20.2 GW in 2024",
+   "category": "products",
+   "phrase": "Gas Turbine Gigawatts 29.8 20.2 9.5",
+   "page": 25,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "+28%",
+   "label": "Electrification segment revenue growth in 2025",
+   "category": "products",
+   "phrase": "segment revenues were up $2.1 billion (28%) and segment EBITDA",
+   "page": 27,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$8.8B",
+   "label": "Cash, cash equivalents and restricted cash at end of 2025",
+   "category": "capital",
+   "phrase": "Cash, cash equivalents, and restricted cash was $8.8 billion",
+   "page": 28,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "27%",
+   "label": "Headroom of Wind unit fair value over carrying value; $3.3B goodwill",
+   "category": "risk",
+   "phrase": "exceeds the carrying value by 27%",
+   "page": 31,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "$637M",
+   "label": "2025 contract losses on certain Offshore Wind contracts",
+   "category": "risk",
+   "phrase": "Offshore Wind contracts of $637 million, $1,005 million",
+   "page": 44,
+   "section": "8",
+   "kind": "neg"
+  },
+  {
+   "value": "$466M",
+   "label": "Fair value of the stake in China XD Electric at end of 2025",
+   "category": "stakes",
+   "phrase": "China XD Electric Co., Ltd was $466 million",
+   "page": 52,
+   "section": "8",
+   "kind": "neutral"
+  },
+  {
+   "value": "50-50",
+   "label": "Aero Alliance joint venture with Baker Hughes for aeroderivative engines",
+   "category": "stakes",
+   "phrase": "Aero Alliance is our 50-50 joint venture with Baker Hughes Company",
+   "page": 53,
+   "section": "8",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [
+  "Siemens Energy",
+  "Mitsubishi Power",
+  "Westinghouse",
+  "Framatome",
+  "Rolls-Royce",
+  "Vestas",
+  "Siemens-Gamesa",
+  "Nordex",
+  "Envision",
+  "Goldwind",
+  "Hitachi Energy",
+  "Siemens",
+  "Schneider Electric",
+  "Mitsubishi Electric",
+  "ABB"
+ ],
+ "products": [
+  "Haliade-X",
+  "GridOS",
+  "Proficy",
+  "HA-Turbines",
+  "LM Wind Power",
+  "Heavy-Duty Gas Turbine",
+  "Aeroderivative",
+  "Grid Solutions",
+  "Power Conversion & Storage",
+  "Electrification Software",
+  "Gas Power",
+  "Nuclear Power",
+  "Hydro Power",
+  "Steam Power",
+  "Onshore Wind",
+  "Offshore Wind"
+ ],
+ "technologies": [
+  "small modular reactors",
+  "high-voltage direct current",
+  "direct air capture",
+  "solid sorbent technology",
+  "synchronous condensers",
+  "switchgear",
+  "power transformers",
+  "carbon capture and sequestration",
+  "hydrogen-based power generation",
+  "grid-scale batteries",
+  "boiling water reactors",
+  "AI"
+ ]
+}
