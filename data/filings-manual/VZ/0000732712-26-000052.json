@@ -1,0 +1,243 @@
+{
+ "findings": [
+  {
+   "value": "4,144,598,336",
+   "label": "Common shares outstanding at 30 Sep 2026",
+   "category": "capital",
+   "phrase": "4,144,598,336 shares of the registrant's common stock were outstanding",
+   "page": 2,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$34,313M",
+   "label": "Q3 2026 total operating revenues, up from $33,821M a year earlier",
+   "category": "capital",
+   "phrase": "Total Operating Revenues 34,313 33,821 103,006 101,810",
+   "page": 4,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$5,198M",
+   "label": "Q3 2026 net income attributable to Verizon, vs $4,950M a year earlier",
+   "category": "capital",
+   "phrase": "Net income attributable to Verizon 5,198 4,950 14,078 14,832",
+   "page": 4,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$29,936M",
+   "label": "Operating cash flow, first nine months of 2026",
+   "category": "capital",
+   "phrase": "Net cash provided by operating activities 29,936 28,023",
+   "page": 7,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$9.8B",
+   "label": "Cash paid for Frontier at closing on 20 Jan 2026",
+   "category": "stakes",
+   "phrase": "Verizon paid approximately $9.8 billion in cash",
+   "page": 12,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.0B",
+   "label": "Paid for UScellular spectrum licenses, closed 1 June 2026",
+   "category": "stakes",
+   "phrase": "for total cash consideration of $1.0 billion",
+   "page": 11,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "82",
+   "label": "AWS-3 spectrum licenses won in FCC Auction 113, for $3.2B",
+   "category": "tech",
+   "phrase": "Verizon was the winning bidder on 82 spectrum licenses",
+   "page": 11,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "50%",
+   "label": "Stake each of Verizon and BT will hold in international wireline JV",
+   "category": "stakes",
+   "phrase": "BT will each acquire a 50% equity interest in NewCo",
+   "page": 11,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$740M",
+   "label": "Pre-tax write-down of the business going into the BT joint venture",
+   "category": "risk",
+   "phrase": "net pre-tax loss on disposition of business of $740 million",
+   "page": 11,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$12.4B",
+   "label": "Frontier debt principal repaid in the first nine months of 2026",
+   "category": "capital",
+   "phrase": "we repaid approximately $12.4 billion of the principal amount of debt",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "T-Mobile",
+   "label": "Satellite coverage joint venture formed with AT&T and T-Mobile, Sept 2026",
+   "category": "rivals",
+   "phrase": "entered into definitive agreements with AT&T Inc. and T-Mobile US, Inc.,",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "29",
+   "label": "Renewable energy purchase agreements held at 30 Sep 2026",
+   "category": "tech",
+   "phrase": "Verizon had 29 renewable energy purchase agreements (REPAs)",
+   "page": 35,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "12",
+   "label": "Patent suits, mostly from non-practicing entities, may reach trial within 12 months",
+   "category": "risk",
+   "phrase": "may go to trial in the coming 12 months",
+   "page": 35,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$16.5B",
+   "label": "Top of the 2026 capital spending guidance range ($16.0B to $16.5B)",
+   "category": "capital",
+   "phrase": "within the range of $16.0 billion to $16.5 billion",
+   "page": 38,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "3.7 GHz",
+   "label": "C-Band spectrum held alongside millimeter wave",
+   "category": "tech",
+   "phrase": "including the 3.7 GHz band (C-Band) and millimeter wave spectrum",
+   "page": 38,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "+44.2%",
+   "label": "Fiber broadband connections, 11.07M at end of Q3 2026, up on a year earlier",
+   "category": "products",
+   "phrase": "Fiber broadband 11,068 7,674 3,394 44.2",
+   "page": 43,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "406K",
+   "label": "Q3 2026 postpaid phone net additions, vs 44K a year earlier",
+   "category": "products",
+   "phrase": "Wireless retail postpaid phone 406 44 362 nm",
+   "page": 43,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "−39.1%",
+   "label": "Q3 2026 fixed wireless (FWA) net additions, 159K vs 261K a year earlier",
+   "category": "products",
+   "phrase": "FWA broadband 159 261 (102) (39.1)",
+   "page": 43,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "−1.9%",
+   "label": "Q3 2026 postpaid revenue per account, $168.08",
+   "category": "products",
+   "phrase": "Wireless retail postpaid ARPA 168.08 171.27 (3.19) (1.9)",
+   "page": 43,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "+17.2%",
+   "label": "Q3 2026 interest expense, $1,950M, on higher average debt",
+   "category": "capital",
+   "phrase": "Interest Expense 1,950 1,664 286 17.2",
+   "page": 44,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "−22%",
+   "label": "Q3 2026 drop in Consumer device upgrades, cutting equipment revenue",
+   "category": "products",
+   "phrase": "a decrease in upgrades of 22% and 18%, respectively",
+   "page": 47,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "45.3%",
+   "label": "Q3 2026 Consumer segment EBITDA margin, vs 43.0% a year earlier",
+   "category": "capital",
+   "phrase": "Segment EBITDA margin 45.3 43.0 44.5 42.6",
+   "page": 48,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$166.2B",
+   "label": "Total debt at 30 Sep 2026, up from $158.2B at end of 2025",
+   "category": "capital",
+   "phrase": "our total debt of $166.2 billion included unsecured debt",
+   "page": 53,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$403M",
+   "label": "Annual interest expense change from a 100-basis-point rate move",
+   "category": "risk",
+   "phrase": "change in annual interest expense, including our interest rate swap agreements",
+   "page": 56,
+   "section": "I.1",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Verizon",
+  "Fios",
+  "SafeLink",
+  "Frontier",
+  "Starry"
+ ],
+ "technologies": [
+  "5G",
+  "4G LTE",
+  "FWA",
+  "C-Band",
+  "millimeter wave",
+  "AWS-3",
+  "fiber-optic network",
+  "IoT",
+  "artificial intelligence",
+  "cloud computing",
+  "small cell",
+  "distributed antenna systems",
+  "IP routing"
+ ]
+}
