@@ -1,0 +1,248 @@
+{
+ "findings": [
+  {
+   "value": "$19,345M",
+   "label": "Q1 FY2027 total revenue, up 30% on a year earlier",
+   "category": "capital",
+   "phrase": "Total revenues 19,345 30% 30% 14,926",
+   "page": 26,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "+121%",
+   "label": "Cloud infrastructure revenue growth in Q1 FY2027, to $7,388M",
+   "category": "products",
+   "phrase": "Cloud infrastructure 7,388 121% 120% 3,347",
+   "page": 28,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$4,760M",
+   "label": "Q1 FY2027 net income, against $2,927M a year earlier",
+   "category": "capital",
+   "phrase": "Net income 4,760 2,927",
+   "page": 2,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$1.56",
+   "label": "Q1 FY2027 diluted EPS, against $1.01 a year earlier",
+   "category": "capital",
+   "phrase": "Diluted 1.56 1.01",
+   "page": 2,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$664B",
+   "label": "Remaining performance obligations at 31 August 2026",
+   "category": "products",
+   "phrase": "Remaining performance obligations were $664 billion",
+   "page": 7,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "13%",
+   "label": "Share of remaining performance obligations expected as revenue in 12 months",
+   "category": "products",
+   "phrase": "we expect to recognize approximately 13% as revenues",
+   "page": 7,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$28.5B",
+   "label": "Q1 FY2027 capital expenditures, up from $8.5B a year earlier",
+   "category": "capital",
+   "phrase": "to $28.5 billion in the first quarter of fiscal 2027",
+   "page": 35,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "−$5,396M",
+   "label": "Q1 FY2027 free cash flow (operating cash flow less capex)",
+   "category": "capital",
+   "phrase": "Free cash flow (5,396 * (362",
+   "page": 34,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$23,103M",
+   "label": "Q1 FY2027 operating cash flow, up 184% on a year earlier",
+   "category": "capital",
+   "phrase": "Net cash provided by operating activities 23,103 184% 8,140",
+   "page": 34,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$11.4B",
+   "label": "Customer prepayments with a significant financing component received in Q1",
+   "category": "capital",
+   "phrase": "we received $11.4 billion of prepayments from customers",
+   "page": 7,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$19.9B",
+   "label": "Net proceeds from the fully used at-the-market share program in Q1",
+   "category": "capital",
+   "phrase": "for net proceeds of $19.9 billion",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "141M",
+   "label": "Common shares issued under the at-the-market program in Q1",
+   "category": "stakes",
+   "phrase": "issued 141 million shares of common stock under the ATM Program",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$288B",
+   "label": "Lease commitments not yet started, mostly data centers, FY2027 to FY2029",
+   "category": "tech",
+   "phrase": "we had $288 billion of additional lease commitments",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$3.2B",
+   "label": "Q1 FY2027 depreciation, against $1.4B a year earlier",
+   "category": "tech",
+   "phrase": "were $3.2 billion and $1.4 billion, respectively",
+   "page": 10,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$125.0B",
+   "label": "Senior notes and other long-term borrowings outstanding at 31 August 2026",
+   "category": "capital",
+   "phrase": "Based on the trading prices of the $125.0 billion",
+   "page": 9,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "+55%",
+   "label": "Q1 FY2027 interest expense increase, to $1,428M",
+   "category": "capital",
+   "phrase": "Interest expense 1,428 55% 55% 923",
+   "page": 32,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$43.0B",
+   "label": "Senior notes issued in fiscal 2026, raising average borrowings",
+   "category": "capital",
+   "phrase": "issuances of $43.0 billion of senior notes in fiscal 2026",
+   "page": 32,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "15%",
+   "label": "Oracle's ownership interest in TikTok USDS Joint Venture LLC",
+   "category": "stakes",
+   "phrase": "investee in which we have an ownership interest of 15%",
+   "page": 7,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$700M",
+   "label": "Addition to the 2026 Restructuring Plan after quarter end (plan up to $2.1B)",
+   "category": "risk",
+   "phrase": "supplemented the 2026 Restructuring Plan by approximately $700 million",
+   "page": 10,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "€500",
+   "label": "Damages claimed per Dutch internet user in Netherlands privacy class action",
+   "category": "risk",
+   "phrase": "at a fixed amount of €500 per Dutch internet user",
+   "page": 19,
+   "section": "II.1",
+   "kind": "neg"
+  },
+  {
+   "value": "DELAWARE",
+   "label": "Securities class action over cloud infrastructure statements, filed in Delaware",
+   "category": "risk",
+   "phrase": "U.S. District Court for the District of Delaware",
+   "page": 20,
+   "section": "II.1",
+   "kind": "neg"
+  },
+  {
+   "value": "50M",
+   "label": "Shares Lawrence Ellison's 10b5-1 trading plan permits him to sell",
+   "category": "stakes",
+   "phrase": "sell up to 50 million shares of Oracle common stock",
+   "page": 37,
+   "section": "I.4",
+   "kind": "neutral"
+  },
+  {
+   "value": "71%",
+   "label": "Americas share of Q1 FY2027 revenue, up from 65%",
+   "category": "risk",
+   "phrase": "Americas 71% 65%",
+   "page": 26,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "60%",
+   "label": "Cloud share of total revenue in Q1 FY2027, up from 48%",
+   "category": "products",
+   "phrase": "Cloud revenues represented 60% and 48% of our total revenues",
+   "page": 22,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "−15%",
+   "label": "Q1 FY2027 software license revenue change, to $655M",
+   "category": "products",
+   "phrase": "Software license 655 -15% -14% 766",
+   "page": 28,
+   "section": "I.1",
+   "kind": "neg"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Oracle Cloud",
+  "Oracle Cloud Infrastructure",
+  "Oracle Cloud Applications",
+  "Oracle Applications",
+  "Oracle Database",
+  "Oracle Middleware",
+  "Java",
+  "Oracle Exadata",
+  "Oracle Engineered Systems",
+  "Data Management Platform",
+  "Oracle Partner Network"
+ ],
+ "technologies": [
+  "artificial intelligence",
+  "generative AI",
+  "second-generation cloud infrastructure"
+ ]
+}
