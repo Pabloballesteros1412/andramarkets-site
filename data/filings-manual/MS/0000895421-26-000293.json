@@ -1,0 +1,31 @@
+{
+  "findings": [
+    {"value": "$20.3B", "label": "Q3 2026 net revenues, up 12% from $18.2B a year earlier", "category": "capital", "phrase": "We reported net revenues of $20.3 billion in the quarter", "page": 5, "section": "I.2", "kind": "pos"},
+    {"value": "$3.03", "label": "Q3 2026 diluted earnings per share, up 8% from $2.80", "category": "capital", "phrase": "Diluted earnings per common share was $3.03 in the current quarter", "page": 5, "section": "I.2", "kind": "pos"},
+    {"value": "+29%", "label": "Nine-month net income rise, to $16.1B from $12.5B", "category": "capital", "phrase": "which increased by 29% compared with $12.5 billion", "page": 5, "section": "I.2", "kind": "pos"},
+    {"value": "22.6%", "label": "Q3 2026 return on tangible common equity (ROE 17.8%)", "category": "capital", "phrase": "The Firm delivered ROE of 17.8% and ROTCE of 22.6%", "page": 5, "section": "I.2", "kind": "pos"},
+    {"value": "14.9%", "label": "Standardized CET1 capital ratio at September 30, 2026", "category": "capital", "phrase": "Standardized Common Equity Tier 1 capital ratio was 14.9%", "page": 5, "section": "I.2", "kind": "neutral"},
+    {"value": "+20%", "label": "Q3 non-compensation expenses rise, partly on higher technology spend", "category": "tech", "phrase": "Non-compensation expenses of $5,715 million in the current quarter", "page": 6, "section": "I.2", "kind": "neg"},
+    {"value": "−12%", "label": "Q3 Investment Management net revenues fall, to $1,459M", "category": "products", "phrase": "Investment Management net revenues of $1,459 million in the current quarter", "page": 7, "section": "I.2", "kind": "neg"},
+    {"value": "+55%", "label": "Q3 Asia net revenues rise, driven by Equity results", "category": "products", "phrase": "Asia net revenues increased 55% and 56%", "page": 7, "section": "I.2", "kind": "pos"},
+    {"value": "+41%", "label": "Q3 Equity net revenues rise, to $5,799M, particularly in Asia", "category": "products", "phrase": "increased 41% and 44%, respectively, compared with the prior year periods", "page": 11, "section": "I.2", "kind": "pos"},
+    {"value": "$232B", "label": "Q3 Wealth Management net new assets, just over half IPO-related", "category": "products", "phrase": "NNA for the current quarter were $232 billion", "page": 13, "section": "I.2", "kind": "pos"},
+    {"value": "−$106M", "label": "Q3 Investment Management performance-based loss on carried interest reversal", "category": "capital", "phrase": "reflected a loss of $106 million in the current quarter", "page": 16, "section": "I.2", "kind": "neg"},
+    {"value": "MSESE", "label": "Morgan Stanley Europe SE acquired by U.S. bank MSBNA on March 14, 2026", "category": "stakes", "phrase": "together with its subsidiary Morgan Stanley Bank AG", "page": 18, "section": "I.2", "kind": "neutral"},
+    {"value": "$1.15", "label": "Quarterly common dividend, raised from $1.00 per share", "category": "capital", "phrase": "increased our quarterly common stock dividend to $1.15 per share", "page": 27, "section": "I.2", "kind": "pos"},
+    {"value": "$42,324M", "label": "IS lending exposure to Information Technology, up from $17,252M", "category": "risk", "phrase": "Information Technology1 42,324 17,252", "page": 34, "section": "I.2", "kind": "neutral"},
+    {"value": "$10.4B", "label": "Institutional Securities commercial real estate lending exposure", "category": "risk", "phrase": "business segment totaled $10.4 billion and $9.3 billion, respectively", "page": 35, "section": "I.2", "kind": "neutral"},
+    {"value": "−$55,869M", "label": "Nine-month net cash used for operating activities", "category": "capital", "phrase": "Net cash provided by (used for) operating activities (55,869) (15,479)", "page": 43, "section": "I.2", "kind": "neutral"},
+    {"value": "$2,518M", "label": "Nine-month spending on premises, equipment and software", "category": "tech", "phrase": "Other assets—Premises, equipment and software (2,518) (2,189)", "page": 43, "section": "I.2", "kind": "neutral"},
+    {"value": "$135M", "label": "Nine-month income from the MUMSS Japanese securities joint venture", "category": "stakes", "phrase": "Income (loss) from investment in MUMSS 29 34 135 100", "page": 65, "section": "I.2", "kind": "pos"},
+    {"value": "VRDO", "label": "VRDO antitrust class action: settlement in principle on October 23, 2026", "category": "risk", "phrase": "the parties reached a settlement in principle", "page": 68, "section": "I.2", "kind": "neg"},
+    {"value": "SWEEP", "label": "Cash sweep class actions: contract claims against MSSB allowed to proceed", "category": "risk", "phrase": "a reasonable rate of interest on its cash sweep products", "page": 69, "section": "I.2", "kind": "neg"},
+    {"value": "$4,790M", "label": "Nine-month common stock repurchases, up from $3,085M", "category": "capital", "phrase": "Repurchases of common stock under the Firm’s Share Repurchase Authorization", "page": 73, "section": "I.2", "kind": "neutral"},
+    {"value": "$20B", "label": "Multi-year share repurchase authorization announced June 24, 2026", "category": "capital", "phrase": "reauthorized a multi-year repurchase program of up to $20 billion", "page": 73, "section": "I.2", "kind": "neutral"},
+    {"value": "24.9%", "label": "MUFG sells shares back to keep its stake below this level", "category": "stakes", "phrase": "maintain MUFG’s ownership percentage below 24.9%", "page": 81, "section": "II.1A", "kind": "neutral"},
+    {"value": "30.4%", "label": "Q3 2026 Wealth Management pre-tax margin, on $9.1B net revenues", "category": "products", "phrase": "generating a pre-tax margin of 30.4%", "page": 5, "section": "I.2", "kind": "pos"}
+  ],
+  "competitors": [],
+  "products": ["Institutional Securities", "Wealth Management", "Investment Management", "Parametric", "E*TRADE Securities"],
+  "technologies": ["AI"]
+}
