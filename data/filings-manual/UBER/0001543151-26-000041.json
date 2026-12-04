@@ -1,0 +1,280 @@
+{
+ "findings": [
+  {
+   "value": "$14.8B",
+   "label": "Q3 2026 revenue, up 10% on a year earlier",
+   "category": "capital",
+   "phrase": "Revenue was $14.8 billion, up 10% year-over-year",
+   "page": 38,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "−92%",
+   "label": "Q3 2026 net income $512M vs $6,626M a year earlier (2025 tax-allowance release)",
+   "category": "capital",
+   "phrase": "Net income attributable to Uber Technologies, Inc. 6,626 512 (92)",
+   "page": 38,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$7,613M",
+   "label": "Free cash flow, nine months to Sept 2026, up 9%",
+   "category": "capital",
+   "phrase": "Free cash flow (1) 6,955 7,613 9",
+   "page": 38,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "€4.5B",
+   "label": "Euro senior notes issued Sept 2026 in five tranches, 2029 to 2046",
+   "category": "capital",
+   "phrase": "we issued €4.5 billion aggregate principal amount of Euro-denominated Senior Notes",
+   "page": 22,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$4.3B",
+   "label": "Shares repurchased in the first nine months of 2026 (56.6M shares)",
+   "category": "capital",
+   "phrase": "56.6 million shares of common stock for $750 million and $4.3 billion",
+   "page": 26,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$14.8B",
+   "label": "Equity value of the takeover offer for Delivery Hero at €41.50 a share",
+   "category": "stakes",
+   "phrase": "representing an equity value of $14.8 billion",
+   "page": 19,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "24.99%",
+   "label": "Stake in Delivery Hero after a $2.3B purchase in Q2 2026",
+   "category": "stakes",
+   "phrase": "increasing our total ownership to 24.99%",
+   "page": 19,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "23%",
+   "label": "Stake in Lime, which listed on 1 July 2026",
+   "category": "stakes",
+   "phrase": "we own approximately 23% of Lime’s outstanding common stock",
+   "page": 15,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "60%",
+   "label": "Stake in Careem Technologies after 31 July 2026 purchase; now consolidated",
+   "category": "stakes",
+   "phrase": "resulting in an approximately 60% ownership interest",
+   "page": 20,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$2.3B",
+   "label": "Pending cash purchase of ezCater, U.S. catering and workplace meals platform",
+   "category": "stakes",
+   "phrase": "for approximately $2.3 billion in cash",
+   "page": 36,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "−$1.1B",
+   "label": "Q3 revenue lost to the UK Mobility business model change",
+   "category": "risk",
+   "phrase": "changes in the UK that negatively impacted revenue by $1.1 billion",
+   "page": 42,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$3.4B",
+   "label": "HMRC VAT assessments for March 2022 to December 2025, under appeal",
+   "category": "risk",
+   "phrase": "totaling approximately $3.4 billion (£2.6 billion) for unpaid VAT",
+   "page": 33,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "AUSTRALIA",
+   "label": "High Court ruled against Uber on NSW payroll tax for 2014 to 2020",
+   "category": "risk",
+   "phrase": "the High Court of Australia ruled against us",
+   "page": 33,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "150,000",
+   "label": "U.S. Drivers who filed or planned arbitration claims on classification",
+   "category": "risk",
+   "phrase": "more than 150,000 Drivers in the United States",
+   "page": 56,
+   "section": "II.1A",
+   "kind": "neg"
+  },
+  {
+   "value": "15%",
+   "label": "Share of 2025 Mobility Gross Bookings from airport trips",
+   "category": "risk",
+   "phrase": "we generated 15% of our Mobility Gross Bookings from trips",
+   "page": 66,
+   "section": "II.1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "WAYMO",
+   "label": "Named autonomous-vehicle rivals in Mobility",
+   "category": "rivals",
+   "phrase": "including Alphabet (Waymo), Amazon (Zoox), and Tesla",
+   "page": 57,
+   "section": "II.1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "LYFT",
+   "label": "Named ridesharing rivals for Drivers and riders",
+   "category": "rivals",
+   "phrase": "including Bolt, Didi, Lyft and Ola",
+   "page": 57,
+   "section": "II.1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "DOORDASH",
+   "label": "Named rivals of the Delivery offering",
+   "category": "rivals",
+   "phrase": "including DoorDash, Instacart, Gopuff, Rappi, Delivery Hero, Just Eat Takeaway, and Amazon",
+   "page": 57,
+   "section": "II.1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "$59.8B",
+   "label": "Q3 2026 Gross Bookings, up 20% in constant currency",
+   "category": "products",
+   "phrase": "Overall Gross Bookings increased to $59.8 billion in the third quarter",
+   "page": 38,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+23%",
+   "label": "Q3 2026 Delivery segment revenue growth, to $5,488M",
+   "category": "products",
+   "phrase": "Delivery 4,477 5,488 23 12,356 15,801 28",
+   "page": 46,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+27%",
+   "label": "Q3 2026 Mobility Segment Operating Income growth, up $498M",
+   "category": "products",
+   "phrase": "Mobility Segment Operating Income increased $498 million, or 27%",
+   "page": 46,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+48%",
+   "label": "Q3 2026 research and development expense growth, to $1,273M",
+   "category": "tech",
+   "phrase": "Research and development expenses increased $411 million or 48%",
+   "page": 43,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.1B",
+   "label": "Minimum spend in a five-year cloud infrastructure deal signed March 2026",
+   "category": "tech",
+   "phrase": "total minimum spend commitment of $1.1 billion through March 2031",
+   "page": 50,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "GOOGLE",
+   "label": "Relies on Google Maps for mapping; no global alternative seen",
+   "category": "tech",
+   "phrase": "including Google Maps for the mapping function",
+   "page": 73,
+   "section": "II.1A",
+   "kind": "neg"
+  }
+ ],
+ "competitors": [
+  "Bolt",
+  "Didi",
+  "Lyft",
+  "Ola",
+  "Alphabet",
+  "Waymo",
+  "Amazon",
+  "Zoox",
+  "Tesla",
+  "DoorDash",
+  "Instacart",
+  "Gopuff",
+  "Rappi",
+  "Delivery Hero",
+  "Just Eat Takeaway",
+  "C.H. Robinson",
+  "Total Quality Logistics",
+  "RXO",
+  "XPO",
+  "Echo Global Logistics",
+  "DHL"
+ ],
+ "products": [
+  "Uber One",
+  "Uber Pass",
+  "Rides Pass",
+  "Eats Pass",
+  "Uber Eats",
+  "UberX",
+  "UberX Share",
+  "Uber Freight",
+  "Uber for Business",
+  "Mobility",
+  "Delivery",
+  "Freight",
+  "Grocery & Retail",
+  "SpotHero",
+  "Blacklane",
+  "Trendyol GO",
+  "Careem",
+  "Postmates",
+  "Cornershop",
+  "Drizly",
+  "Transplace",
+  "ezCater"
+ ],
+ "technologies": [
+  "autonomous vehicle technologies",
+  "artificial intelligence",
+  "machine learning",
+  "Google Maps",
+  "Apple App Store",
+  "Google Play",
+  "iOS",
+  "Android",
+  "co-located data centers",
+  "dynamic pricing",
+  "Strong Customer Authentication"
+ ]
+}
