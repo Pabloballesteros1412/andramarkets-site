@@ -1,0 +1,234 @@
+{
+ "findings": [
+  {
+   "value": "$6.06B",
+   "label": "Q3 2026 revenue, up 11% on the quarter and 28% on a year earlier",
+   "category": "capital",
+   "phrase": "Our third quarter revenue was $6.06 billion,",
+   "page": 19,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "64.2%",
+   "label": "Q3 2026 gross margin, up from 57.4% a year earlier",
+   "category": "capital",
+   "phrase": "gross profit increased to 64.2% from 57.4%.",
+   "page": 19,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "47.5%",
+   "label": "Q3 2026 operating margin, up from 35.1% a year earlier",
+   "category": "capital",
+   "phrase": "Operating profit was $2.87 billion, or 47.5% of revenue,",
+   "page": 19,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$2.43B",
+   "label": "Q3 2026 net income, against $1.36B a year earlier",
+   "category": "capital",
+   "phrase": "Net income was $2.43 billion compared with $1.36 billion.",
+   "page": 20,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$2.62",
+   "label": "Q3 2026 diluted earnings per share, against $1.48 a year earlier",
+   "category": "capital",
+   "phrase": "EPS was $2.62 compared with $1.48.",
+   "page": 20,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$8.4B",
+   "label": "Free cash flow over the 12 months to 30 Sep 2026 (non-GAAP)",
+   "category": "capital",
+   "phrase": "Free cash flow for the same period was $8.4 billion.",
+   "page": 19,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$7.64B",
+   "label": "Operating cash flow, first nine months of 2026, up $2.74B",
+   "category": "capital",
+   "phrase": "for the first nine months of 2026 were $7.64 billion,",
+   "page": 22,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$2B-$3B",
+   "label": "Expected capital expenditures for 2026",
+   "category": "capital",
+   "phrase": "we expect between $2 billion to $3 billion of capital expenditures",
+   "page": 22,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$8.14B",
+   "label": "Cash plus short-term investments at end of Q3 2026, up $3.26B",
+   "category": "capital",
+   "phrase": "total cash (cash and cash equivalents plus short-term investments) was $8.14 billion,",
+   "page": 21,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$13.56B",
+   "label": "Long-term debt carrying value incl. current portion, fair value $11.86B",
+   "category": "capital",
+   "phrase": "including the current portion, was $13.56 billion,",
+   "page": 9,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.52",
+   "label": "New quarterly dividend per share after a 7% increase, 23rd straight year",
+   "category": "capital",
+   "phrase": "increase our quarterly cash dividend by 7% to $1.52 per share,",
+   "page": 22,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$18.56B",
+   "label": "Buyback authorization still available at 30 Sep 2026",
+   "category": "capital",
+   "phrase": "September 1 - 30, 2026 87,088 265.20 87,088 18.56 billion (b)",
+   "page": 26,
+   "section": "II.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$7.5B",
+   "label": "Enterprise value of the planned all-cash acquisition of Silicon Labs",
+   "category": "stakes",
+   "phrase": "representing a total enterprise value of approximately $7.5 billion.",
+   "page": 23,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$231.00",
+   "label": "Cash price per Silicon Labs share; closing expected first half of 2027",
+   "category": "stakes",
+   "phrase": "to acquire Silicon Labs for $231.00 per share",
+   "page": 23,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$5B",
+   "label": "364-day delayed draw term loan to fund the Silicon Labs deal, undrawn",
+   "category": "stakes",
+   "phrase": "credit facility for borrowings up to $5 billion to support",
+   "page": 12,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.6B",
+   "label": "CHIPS Act direct funding for 300mm fabs, of which $630M received",
+   "category": "stakes",
+   "phrase": "direct funding of up to $1.6 billion,",
+   "page": 22,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "40%",
+   "label": "Cost saving of a chip on a 300mm wafer against a 200mm wafer",
+   "category": "tech",
+   "phrase": "costs about 40% less than a chip built",
+   "page": 19,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "LFAB",
+   "label": "Fab bought as an operating plant, still ramping for Embedded Processing",
+   "category": "tech",
+   "phrase": "Our LFAB facility, which primarily supports our Embedded Processing business,",
+   "page": 20,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "Sherman",
+   "label": "Site in Texas of 300mm wafer fabs backed by CHIPS Act funding, with Lehi, Utah",
+   "category": "tech",
+   "phrase": "located in Sherman, Texas, and Lehi, Utah.",
+   "page": 22,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "+32%",
+   "label": "Q3 2026 Analog segment revenue growth, to $4,911M",
+   "category": "products",
+   "phrase": "Revenue 4,911 3,729 32",
+   "page": 20,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+21%",
+   "label": "Q3 2026 Embedded Processing revenue growth, to $858M",
+   "category": "products",
+   "phrase": "Revenue 858 709 21",
+   "page": 20,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "−6%",
+   "label": "Q3 2026 change in Other revenue (DLP products and calculators), to $286M",
+   "category": "products",
+   "phrase": "Revenue 286 304 (6)",
+   "page": 20,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$1,392M",
+   "label": "Q3 2026 revenue from customers headquartered in China, 23% of total",
+   "category": "risk",
+   "phrase": "China 1,392 23 1,019 21 3,639 22 2,830 21",
+   "page": 7,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "194",
+   "label": "Days of inventory in Q3 2026, down from 222 at the end of 2025",
+   "category": "risk",
+   "phrase": "Days of inventory for the third quarter of 2026 were 194",
+   "page": 23,
+   "section": "I.2",
+   "kind": "pos"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "DLP",
+  "Power",
+  "Signal Chain",
+  "Analog",
+  "Embedded Processing"
+ ],
+ "technologies": [
+  "300mm",
+  "200mm",
+  "150mm",
+  "LFAB"
+ ]
+}
