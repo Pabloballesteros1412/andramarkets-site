@@ -1,0 +1,284 @@
+{
+ "findings": [
+  {
+   "value": "$159.3B",
+   "label": "Market value of stock held by non-affiliates at 31 Dec 2025",
+   "category": "capital",
+   "phrase": "was approximately $159.3 billion",
+   "page": 1,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$12.57B",
+   "label": "Order backlog at 30 June 2026, up from $7.86B a year earlier",
+   "category": "products",
+   "phrase": "to $12.57 billion as of June 30, 2026",
+   "page": 5,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "APPLIED",
+   "label": "Applied Materials named first among KLA's competitors",
+   "category": "rivals",
+   "phrase": "including companies such as Applied Materials, Inc.",
+   "page": 6,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "ASML",
+   "label": "ASML and Hitachi High-Tech named as competitors",
+   "category": "rivals",
+   "phrase": "ASML Holding N.V., Hitachi High-Tech Corporation",
+   "page": 6,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "LASERTEC",
+   "label": "Lasertec and Onto Innovation named as competitors",
+   "category": "rivals",
+   "phrase": "Lasertec, Inc. and Onto Innovation, Inc.",
+   "page": 6,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "9,100",
+   "label": "Active patents owned in the U.S. and other countries at 30 June 2026",
+   "category": "tech",
+   "phrase": "we owned over 9,100 active patents",
+   "page": 6,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "2 nm",
+   "label": "Leading-edge node where process control intensity is increasing",
+   "category": "tech",
+   "phrase": "particularly at the 2-nanometer node",
+   "page": 2,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "30%",
+   "label": "Share of FY2026 revenue from China, down from 33% and 43%",
+   "category": "risk",
+   "phrase": "customers in China was 30%, 33% and 43% for fiscal years",
+   "page": 12,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "TARIFFS",
+   "label": "U.S. tariffs raised cost of revenues on imported components",
+   "category": "risk",
+   "phrase": "The U.S. tariffs have increased our cost of revenues",
+   "page": 13,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "70%",
+   "label": "China's estimated share of worldwide rare earth mining",
+   "category": "risk",
+   "phrase": "China controls about 70% of the worldwide mining",
+   "page": 27,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "DRAM",
+   "label": "Costlier DRAM chips expected to weigh on gross margin in fiscal 2027",
+   "category": "risk",
+   "phrase": "additional costs to procure these DRAM chips",
+   "page": 27,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "$5.95B",
+   "label": "Senior notes outstanding at 30 June 2026",
+   "category": "capital",
+   "phrase": "we had $5.95 billion aggregate principal amount of outstanding indebtedness",
+   "page": 28,
+   "section": "1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "$2.29B",
+   "label": "Share repurchases in fiscal 2026",
+   "category": "capital",
+   "phrase": "making $2.29 billion in share repurchases",
+   "page": 37,
+   "section": "5",
+   "kind": "pos"
+  },
+  {
+   "value": "$3.66",
+   "label": "Diluted EPS for fiscal 2026, up from $3.04",
+   "category": "capital",
+   "phrase": "Diluted net income per share 3.66 3.04 2.03",
+   "page": 37,
+   "section": "5",
+   "kind": "pos"
+  },
+  {
+   "value": "23%",
+   "label": "Services share of total revenue in fiscal 2026",
+   "category": "products",
+   "phrase": "accounted for approximately 23% of our total revenues in fiscal 2026.",
+   "page": 36,
+   "section": "5",
+   "kind": "neutral"
+  },
+  {
+   "value": "61.3%",
+   "label": "Gross margin in fiscal 2026, up from 60.9%",
+   "category": "capital",
+   "phrase": "Gross margin 61.3% 60.9% 60.0% 0.4% 0.9%",
+   "page": 39,
+   "section": "5",
+   "kind": "pos"
+  },
+  {
+   "value": "+12%",
+   "label": "Total revenue growth in fiscal 2026, to $13.58B",
+   "category": "capital",
+   "phrase": "The 12% increase in total revenues in the fiscal year",
+   "page": 40,
+   "section": "5",
+   "kind": "pos"
+  },
+  {
+   "value": "+21%",
+   "label": "PCB and Component Inspection segment revenue growth in fiscal 2026",
+   "category": "products",
+   "phrase": "Revenue from our PCB and Component Inspection segment increased 21%",
+   "page": 40,
+   "section": "5",
+   "kind": "pos"
+  },
+  {
+   "value": "$1,532M",
+   "label": "R&D expenses in fiscal 2026, up 13% on a year earlier",
+   "category": "tech",
+   "phrase": "R&D expenses 1,532,118 1,360,334 1,278,981 171,784 13 81,353 6",
+   "page": 42,
+   "section": "5",
+   "kind": "neutral"
+  },
+  {
+   "value": "$4.14B",
+   "label": "Operating cash flow in fiscal 2026, up from $4.08B",
+   "category": "capital",
+   "phrase": "June 30, 2026 was $4.14 billion compared to $4.08 billion",
+   "page": 44,
+   "section": "5",
+   "kind": "pos"
+  },
+  {
+   "value": "$46.8M",
+   "label": "Fair value of equity stake in a Tokyo-listed company",
+   "category": "stakes",
+   "phrase": "began publicly trading on the Tokyo Stock Exchange",
+   "page": 47,
+   "section": "7A",
+   "kind": "neutral"
+  },
+  {
+   "value": "$4,830M",
+   "label": "Net income for fiscal 2026, up from $4,062M",
+   "category": "capital",
+   "phrase": "Net income 4,830,771 4,061,643 2,761,896",
+   "page": 50,
+   "section": "8",
+   "kind": "pos"
+  },
+  {
+   "value": "$230.4M",
+   "label": "Goodwill impairment in the former PCB unit in fiscal 2025",
+   "category": "stakes",
+   "phrase": "goodwill impairment charge of $230.4 million in the former PCB reporting unit",
+   "page": 69,
+   "section": "8",
+   "kind": "neg"
+  },
+  {
+   "value": "DISPLAY",
+   "label": "Exit from manufacturing most Display products, announced March 2024",
+   "category": "stakes",
+   "phrase": "we announced the end of manufacturing of most Display products",
+   "page": 70,
+   "section": "8",
+   "kind": "neutral"
+  },
+  {
+   "value": "19%",
+   "label": "Share of revenue from one customer (TSMC) in fiscal 2026",
+   "category": "risk",
+   "phrase": "one customer accounted for approximately 19% of total revenues",
+   "page": 91,
+   "section": "8",
+   "kind": "neg"
+  }
+ ],
+ "competitors": [
+  "Applied Materials, Inc.",
+  "ASML Holding N.V.",
+  "Hitachi High-Tech Corporation",
+  "Lasertec, Inc.",
+  "Onto Innovation, Inc."
+ ],
+ "products": [
+  "Surfscan® Series",
+  "Voyager® Series",
+  "Puma™ Series",
+  "CIRCL™ Series",
+  "eDR7xxx™ Series",
+  "Archer™ Series",
+  "Axion® Series",
+  "SpectraShape™ Series",
+  "WaferSight™ Series",
+  "Candela® Series",
+  "Teron™ 6xx Series",
+  "Kronos™ Series",
+  "Klarity® product family",
+  "aiSIGHT™",
+  "PROLITH™",
+  "SensArray® product family",
+  "SPTS Omega® Series",
+  "Orbotech Corus™ Series",
+  "Orbotech Infinitum™ Series",
+  "Lumina™",
+  "Serena™",
+  "ICOS™ F26x",
+  "Zeta™ Series",
+  "Nano Indenter® G200X",
+  "Filmetrics® F Series"
+ ],
+ "technologies": [
+  "extreme ultraviolet",
+  "EUV",
+  "high-bandwidth memory",
+  "2-nanometer",
+  "advanced packaging",
+  "3D NAND",
+  "DRAM",
+  "MEMS",
+  "wafer-level packaging",
+  "panel-level packaging",
+  "silicon carbide",
+  "gallium nitride",
+  "plasma dicing",
+  "vacuum deposition",
+  "direct imaging",
+  "multiple patterning",
+  "AI",
+  "HPC",
+  "5G"
+ ]
+}
