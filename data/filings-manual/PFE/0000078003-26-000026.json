@@ -1,0 +1,288 @@
+{
+ "findings": [
+  {
+   "value": "$62.6B",
+   "label": "2025 total revenues, down $1.0B or 2% from $63.6B in 2024",
+   "category": "capital",
+   "phrase": "Total revenues decreased $1.0 billion, or 2%, to $62.6 billion",
+   "page": 37,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "$7,771M",
+   "label": "2025 net income attributable to Pfizer, against $8,031M in 2024",
+   "category": "capital",
+   "phrase": "Net income attributable to Pfizer Inc. common shareholders 7,771 8,031 2,119",
+   "page": 27,
+   "section": "8",
+   "kind": "neg"
+  },
+  {
+   "value": "$1.36",
+   "label": "2025 reported diluted EPS, down 3% on 2024",
+   "category": "capital",
+   "phrase": "2025 Reported Diluted EPS––$1.36",
+   "page": 36,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "$11.7B",
+   "label": "2025 net cash flow from operations, down 8% on 2024",
+   "category": "capital",
+   "phrase": "2025 Net Cash Flow from Operations––$11.7 billion",
+   "page": 36,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "$61,641M",
+   "label": "Long-term debt at end of 2025, up from $57,405M a year earlier",
+   "category": "capital",
+   "phrase": "Long-term debt 61,641 57,405",
+   "page": 29,
+   "section": "8",
+   "kind": "neutral"
+  },
+  {
+   "value": "$5.7B",
+   "label": "Total net savings expected from the cost realignment program through 2026",
+   "category": "capital",
+   "phrase": "expected to deliver total net cost savings of approximately $5.7 billion",
+   "page": 15,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$138B",
+   "label": "Market value of stock held by non-affiliates at mid-2025",
+   "category": "capital",
+   "phrase": "second fiscal quarter was approximately $138 billion",
+   "page": 1,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "5,686M",
+   "label": "Common shares outstanding on 19 February 2026",
+   "category": "capital",
+   "phrase": "February 19, 2026 was 5,686,267,431 shares of common stock",
+   "page": 1,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1B",
+   "label": "Revenue lost in 2025 to the IRA Medicare Part D redesign",
+   "category": "risk",
+   "phrase": "negatively impacted our 2025 revenues by approximately $1 billion",
+   "page": 18,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "−$1.5B",
+   "label": "Expected 2026 revenue impact from patent and exclusivity expiries",
+   "category": "risk",
+   "phrase": "regulatory exclusivity expiries is expected to be $1.5 billion",
+   "page": 38,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "13%",
+   "label": "Eliquis share of total revenues in 2025",
+   "category": "risk",
+   "phrase": "Eliquis accounted for 13% of Total revenues in 2025",
+   "page": 23,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "2028",
+   "label": "Date settled generic makers may launch Eliquis copies in the U.S.",
+   "category": "risk",
+   "phrase": "a generic version of Eliquis on April 1, 2028",
+   "page": 14,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "25%",
+   "label": "McKesson's share of total revenues in 2025, largest U.S. wholesaler customer",
+   "category": "risk",
+   "phrase": "McKesson, Inc. 25 23 16",
+   "page": 77,
+   "section": "8",
+   "kind": "neutral"
+  },
+  {
+   "value": "Moderna",
+   "label": "Moderna suit alleging Comirnaty infringes U.S. patents, seeking damages",
+   "category": "risk",
+   "phrase": "alleging that Comirnaty infringes three U.S. patents",
+   "page": 70,
+   "section": "8",
+   "kind": "neg"
+  },
+  {
+   "value": "$8.0B",
+   "label": "Fair value paid for Metsera, the obesity drug developer bought in November 2025",
+   "category": "stakes",
+   "phrase": "The total fair value of the consideration transferred was $8.0 billion",
+   "page": 39,
+   "section": "8",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.25B",
+   "label": "Upfront paid to 3SBio to license PD-1/VEGF bispecific SSGJ-707 outside China",
+   "category": "stakes",
+   "phrase": "3SBio received an upfront payment of $1.25 billion",
+   "page": 43,
+   "section": "8",
+   "kind": "neutral"
+  },
+  {
+   "value": "$6.3B",
+   "label": "Proceeds from selling the remaining Haleon stake in Q1 2025",
+   "category": "stakes",
+   "phrase": "sold the remaining portion of our investment in Haleon for $6.3 billion",
+   "page": 23,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$1.9B",
+   "label": "Agreed January 2026 sale price for Pfizer's 11.7% stake in ViiV",
+   "category": "stakes",
+   "phrase": "agreement to sell our investment in ViiV for $1.9 billion",
+   "page": 23,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "China",
+   "label": "Rising number of competitors with expanded R&D, including from China",
+   "category": "rivals",
+   "phrase": "potential competitors worldwide, including from China, that have expanded R&D capabilities",
+   "page": 22,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "Vyndamax",
+   "label": "Generic makers filed to copy Vyndaqel/Vyndamax; Pfizer suing them in Delaware",
+   "category": "rivals",
+   "phrase": "seeking approval to market generic versions of tafamidis capsules (61 mg)",
+   "page": 70,
+   "section": "8",
+   "kind": "neg"
+  },
+  {
+   "value": "$7,961M",
+   "label": "Eliquis 2025 worldwide revenue, up 8% on 2024",
+   "category": "products",
+   "phrase": "Worldwide 7,961 7,366 8 7",
+   "page": 13,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$6,380M",
+   "label": "Vyndaqel family 2025 worldwide revenue, up 17% on 2024",
+   "category": "products",
+   "phrase": "Worldwide 6,380 5,451 17 16",
+   "page": 13,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "−59%",
+   "label": "Paxlovid 2025 worldwide revenue change, to $2,362M from $5,716M",
+   "category": "products",
+   "phrase": "Worldwide 2,362 5,716 (59) (59)",
+   "page": 13,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "36",
+   "label": "Manufacturing plants run by Pfizer Global Supply at end of 2025",
+   "category": "tech",
+   "phrase": "had responsibility for 36 manufacturing plants around the world",
+   "page": 33,
+   "section": "2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$10,437M",
+   "label": "2025 R&D expenses, down 4% from $10,822M in 2024",
+   "category": "tech",
+   "phrase": "Research and development expenses 10,437 10,822 10,679 (4) 1",
+   "page": 14,
+   "section": "7",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [
+  "AbbVie Inc.",
+  "Amgen Inc.",
+  "AstraZeneca PLC",
+  "Bristol-Myers Squibb Company",
+  "Eli Lilly and Company",
+  "GSK plc",
+  "Johnson & Johnson",
+  "Merck & Co., Inc.",
+  "Novartis AG",
+  "Novo Nordisk",
+  "Roche Holding AG",
+  "Sanofi",
+  "Teva Pharmaceuticals, Inc.",
+  "Zydus",
+  "MSN",
+  "Aurobindo",
+  "Apotex",
+  "Azurity Pharmaceuticals, Inc."
+ ],
+ "products": [
+  "Eliquis",
+  "Prevnar 20",
+  "Vyndaqel",
+  "Vyndamax",
+  "Comirnaty",
+  "Paxlovid",
+  "Ibrance",
+  "Xtandi",
+  "Padcev",
+  "Nurtec ODT/Vydura",
+  "Abrysvo",
+  "Xeljanz",
+  "Lorbrena",
+  "Adcetris",
+  "Elrexfio",
+  "Tukysa",
+  "Hympavzi",
+  "Litfulo",
+  "Velsipity",
+  "Cibinqo",
+  "Oxbryta",
+  "Talzenna",
+  "Orgovyx",
+  "Braftovi",
+  "Zavzpret"
+ ],
+ "technologies": [
+  "mRNA",
+  "ADC",
+  "AI",
+  "generative AI",
+  "machine learning",
+  "cloud services",
+  "bispecific antibody",
+  "GLP-1",
+  "NIST",
+  "automation"
+ ]
+}
