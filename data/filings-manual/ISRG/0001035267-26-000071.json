@@ -1,0 +1,262 @@
+{
+ "findings": [
+  {
+   "value": "$3.05B",
+   "label": "Q3 2026 revenue, up 22% from $2.51B a year earlier",
+   "category": "capital",
+   "phrase": "Total revenue increased by 22% to $3.05 billion",
+   "page": 34,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "−22%",
+   "label": "Q3 2026 operating income fell to $592.6M, including a $450M settlement charge",
+   "category": "capital",
+   "phrase": "Operating income decreased by 22% to $592.6 million",
+   "page": 34,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$522.8M",
+   "label": "Q3 2026 net income attributable to Intuitive, against $704.4M a year earlier",
+   "category": "capital",
+   "phrase": "Net income attributable to Intuitive Surgical, Inc. 522.8 704.4",
+   "page": 4,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$1.49",
+   "label": "Q3 2026 diluted earnings per share, against $1.95 a year earlier",
+   "category": "capital",
+   "phrase": "Diluted 1.49 1.95 6.07 5.67",
+   "page": 4,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$3,197.0M",
+   "label": "Operating cash flow for the first nine months of 2026, against $2,138.0M",
+   "category": "capital",
+   "phrase": "Net cash provided by operating activities 3,197.0 2,138.0",
+   "page": 5,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$2.94B",
+   "label": "Q3 2026 buybacks: 7.8 million shares repurchased",
+   "category": "capital",
+   "phrase": "at an aggregate cost of $2.94 billion",
+   "page": 34,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$6.80B",
+   "label": "Cash, equivalents and investments on 30 Sep 2026, down from $9.03B",
+   "category": "capital",
+   "phrase": "we had $6.80 billion in cash, cash equivalents, and investments",
+   "page": 34,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "−3% to −5%",
+   "label": "Expected cut to da Vinci instrument revenue per procedure from pricing actions",
+   "category": "capital",
+   "phrase": "by approximately 3% to 5% once fully implemented",
+   "page": 41,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "+14%",
+   "label": "Q3 2026 da Vinci procedures, about 906,000",
+   "category": "products",
+   "phrase": "a growth of 14% compared to approximately 797,000 da Vinci",
+   "page": 34,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+31%",
+   "label": "Q3 2026 Ion lung biopsy procedures, about 49,700",
+   "category": "products",
+   "phrase": "a growth of 31% compared to approximately 37,900 Ion",
+   "page": 34,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "546",
+   "label": "da Vinci systems placed in Q3 2026, up 28% from 427",
+   "category": "products",
+   "phrase": "546 da Vinci surgical systems were placed during",
+   "page": 34,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "12,094",
+   "label": "da Vinci installed base on 30 Sep 2026, up 12% on a year earlier",
+   "category": "products",
+   "phrase": "installed base of approximately 12,094 systems",
+   "page": 34,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "2,023",
+   "label": "da Vinci 5 systems installed on 30 Sep 2026, 177 of them outside the U.S.",
+   "category": "products",
+   "phrase": "we have an installed base of 2,023 da Vinci 5",
+   "page": 28,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$450M",
+   "label": "Settlement of the da Vinci antitrust class action, charged in Q3 2026",
+   "category": "risk",
+   "phrase": "to settle the case for a one-time payment of $450 million",
+   "page": 17,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "SIS",
+   "label": "Appeals court reversed Intuitive's trial win in the SIS antitrust case",
+   "category": "risk",
+   "phrase": "the Ninth Circuit Court of Appeals issued an order reversing",
+   "page": 17,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "China",
+   "label": "Instrument price cuts in China from Q4 2026 under national pricing rules",
+   "category": "risk",
+   "phrase": "we expect to implement price reductions on instruments sold in China",
+   "page": 32,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$23.4M",
+   "label": "Tariff and trade-measure costs in Q3 2026 cost of revenue",
+   "category": "risk",
+   "phrase": "recognized in total cost of revenue were $23.4 million",
+   "page": 30,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "Mexicali",
+   "label": "Most instruments and accessories are made in Mexicali, Mexico",
+   "category": "tech",
+   "phrase": "a significant majority of our instruments and accessories in Mexicali, Mexico.",
+   "page": 29,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "Ion",
+   "label": "FDA cleared AI across Ion's navigation workflow in October 2025",
+   "category": "tech",
+   "phrase": "This software release introduces artificial intelligence across Ion’s entire navigational workflow,",
+   "page": 32,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+24%",
+   "label": "Q3 2026 research and development spending, $408.3M",
+   "category": "tech",
+   "phrase": "Research and development (1) 408.3 329.4 78.9 24%",
+   "page": 45,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "Medtronic",
+   "label": "Named among companies offering robotic-assisted surgery systems",
+   "category": "rivals",
+   "phrase": "Medtronic plc; meerecompany Inc.; Noah Medical Corporation;",
+   "page": 38,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "China",
+   "label": "China system demand hit by domestic robotic-surgery makers",
+   "category": "rivals",
+   "phrase": "increasing competition from domestic robotic-assisted surgical system manufacturers",
+   "page": 37,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$533.1M",
+   "label": "Bought da Vinci and Ion distributors in Italy, Spain and Portugal, 1 Mar 2026",
+   "category": "stakes",
+   "phrase": "their affiliates for approximately $533.1 million in cash,",
+   "page": 14,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "Fosun",
+   "label": "China sales run through majority-owned joint venture with Fosun Pharma",
+   "category": "stakes",
+   "phrase": "Intuitive Surgical-Fosun Medical Technology (Shanghai) Co., Ltd. and Intuitive Surgical-Fosun",
+   "page": 6,
+   "section": "I.1",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [
+  "Beijing Surgerii Robotics Company Limited",
+  "CMR Surgical Ltd.",
+  "Distalmotion SA",
+  "Harbin Sizhe Rui Intelligent Medical Equipment Co., Ltd.",
+  "Johnson & Johnson",
+  "Karl Storz SE & Co. KG",
+  "Medicaroid Corporation",
+  "Medtronic plc",
+  "meerecompany Inc.",
+  "Noah Medical Corporation",
+  "Shandong Weigao Group Medical Polymer Company Ltd.",
+  "Shanghai Microport Medbot (Group) Co., Ltd.",
+  "Shenzhen Edge Medical Co., Ltd.",
+  "SS Innovations International, Inc."
+ ],
+ "products": [
+  "da Vinci 5",
+  "da Vinci Xi",
+  "da Vinci X",
+  "da Vinci SP",
+  "da Vinci Si",
+  "Ion endoluminal system",
+  "EndoWrist",
+  "E-200 generator",
+  "Vessel Sealer Curved",
+  "SureForm 30",
+  "SP SureForm 45",
+  "Integrated Table Motion",
+  "Intuitive Learning",
+  "SimNow",
+  "Advanced Insights Suite",
+  "Case Insights",
+  "Insights Engine"
+ ],
+ "technologies": [
+  "force feedback",
+  "artificial intelligence",
+  "robotic-assisted bronchoscopy",
+  "telepresence",
+  "remote proctoring"
+ ]
+}
