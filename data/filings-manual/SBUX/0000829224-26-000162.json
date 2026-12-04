@@ -1,0 +1,253 @@
+{
+ "findings": [
+  {
+   "value": "$37.9B",
+   "label": "Fiscal 2026 total net revenues, up 2% from $37.2B in fiscal 2025",
+   "category": "capital",
+   "phrase": "Total net revenues increased 2% to $37.9 billion in fiscal 2026",
+   "page": 30,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "9.7%",
+   "label": "Fiscal 2026 operating margin, against 7.9% in fiscal 2025",
+   "category": "capital",
+   "phrase": "Fiscal 2026 operating margin was 9.7% compared to 7.9%",
+   "page": 30,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$2.21",
+   "label": "Fiscal 2026 diluted earnings per share, against $1.63 in fiscal 2025",
+   "category": "capital",
+   "phrase": "for fiscal 2026 increased to $2.21, compared to EPS of $1.63",
+   "page": 30,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$5.0B",
+   "label": "Fiscal 2026 cash from operating activities, against $4.7B in fiscal 2025",
+   "category": "capital",
+   "phrase": "Cash provided by operating activities was $5.0 billion for fiscal 2026",
+   "page": 39,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$1.3B",
+   "label": "Fiscal 2026 capital expenditures, down from $2.3B in fiscal 2025",
+   "category": "capital",
+   "phrase": "Capital expenditures were $1.3 billion in fiscal 2026",
+   "page": 30,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "34.2%",
+   "label": "Fiscal 2026 effective tax rate, up from 25.9%, driven by the China divestiture",
+   "category": "capital",
+   "phrase": "The effective tax rate for fiscal 2026 was 34.2%",
+   "page": 32,
+   "section": "7",
+   "kind": "neg"
+  },
+  {
+   "value": "$1.3B",
+   "label": "Senior notes bought back in May 2026 tender offers with China sale proceeds",
+   "category": "capital",
+   "phrase": "repurchased approximately $1.3 billion aggregate principal amount of such notes",
+   "page": 37,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$13,384.1M",
+   "label": "Face value of long-term debt at September 27, 2026, down from $16,200.0M",
+   "category": "capital",
+   "phrase": "Total 13,384.1 11,628.8 16,200.0 14,968.2",
+   "page": 74,
+   "section": "8",
+   "kind": "neutral"
+  },
+  {
+   "value": "$0.63",
+   "label": "Quarterly dividend per share declared in Q4 fiscal 2026, up from $0.62",
+   "category": "capital",
+   "phrase": "we declared a cash dividend of $0.63 per share",
+   "page": 38,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$98.9B",
+   "label": "Market value of stock held by non-affiliates at March 29, 2026",
+   "category": "capital",
+   "phrase": "Nasdaq Global Select Market was $98.9 billion",
+   "page": 1,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "40%",
+   "label": "Stake kept in the China retail joint venture after Boyu Capital took 60%",
+   "category": "stakes",
+   "phrase": "while Starbucks retained a 40% ownership interest",
+   "page": 28,
+   "section": "7",
+   "kind": "neutral"
+  },
+  {
+   "value": "$536.3M",
+   "label": "Pre-tax gain on the divestiture of China retail operations in Q3 fiscal 2026",
+   "category": "stakes",
+   "phrase": "Net gain resulting from divestiture of certain operations was $536.3 million",
+   "page": 32,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "$4B",
+   "label": "Enterprise value agreed for Starbucks retail operations in China",
+   "category": "stakes",
+   "phrase": "mutually agreed-upon total enterprise value of approximately $4 billion",
+   "page": 62,
+   "section": "8",
+   "kind": "neutral"
+  },
+  {
+   "value": "20,000",
+   "label": "Long-term aspiration for locations in China under the joint venture",
+   "category": "stakes",
+   "phrase": "grow to as many as 20,000 locations in China",
+   "page": 29,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "76%",
+   "label": "Share of fiscal 2026 net revenues from the North America segment",
+   "category": "risk",
+   "phrase": "which accounted for approximately 76% of total net revenues",
+   "page": 14,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "6%",
+   "label": "Share of U.S. company-operated coffeehouses where unions hold representation",
+   "category": "risk",
+   "phrase": "Unions have secured representation rights at around 6%",
+   "page": 18,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "Nestlé",
+   "label": "Channel Development depends on Nestlé, which holds global distribution rights",
+   "category": "risk",
+   "phrase": "Our Channel Development business is heavily reliant on Nestlé",
+   "page": 15,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "NOPAs",
+   "label": "IRS proposed adjustments for fiscal 2018 and 2019 that the company disputes",
+   "category": "risk",
+   "phrase": "received two final Notices of Proposed Adjustment",
+   "page": 82,
+   "section": "8",
+   "kind": "neg"
+  },
+  {
+   "value": "$1.7B",
+   "label": "Expected total pre-tax charges of the 2025 and 2026 restructuring plans",
+   "category": "risk",
+   "phrase": "approximately $1.7 billion in total pre-tax restructuring charges",
+   "page": 88,
+   "section": "3",
+   "kind": "neg"
+  },
+  {
+   "value": "IEEPA",
+   "label": "Refunds of tariffs ruled unlawful largely offset tariffs of fiscal 2026",
+   "category": "risk",
+   "phrase": "begin submitting IEEPA tariff refund requests",
+   "page": 38,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "+6.2%",
+   "label": "Fiscal 2026 comparable coffeehouse sales growth",
+   "category": "products",
+   "phrase": "driven by a 6.2% increase in comparable coffeehouse sales",
+   "page": 30,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "41,607",
+   "label": "Total coffeehouses at September 27, 2026, 68% of them licensed",
+   "category": "products",
+   "phrase": "Total 18,176 100 23,431 100 41,607 100",
+   "page": 6,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "+16%",
+   "label": "Fiscal 2026 Channel Development revenue growth, led by the Global Coffee Alliance",
+   "category": "products",
+   "phrase": "total net revenues for fiscal 2026 increased $301 million, or 16%",
+   "page": 35,
+   "section": "7",
+   "kind": "pos"
+  },
+  {
+   "value": "250,000",
+   "label": "Square feet of the new Nashville corporate office leased in March 2026",
+   "category": "tech",
+   "phrase": "Included in this total is a 250,000-square-foot corporate office",
+   "page": 24,
+   "section": "1C",
+   "kind": "neutral"
+  },
+  {
+   "value": "1,957,000",
+   "label": "Square feet of the York, PA roasting, warehousing and distribution plant",
+   "category": "tech",
+   "phrase": "York, PA 1,957,000 Roasting, warehousing and distribution",
+   "page": 24,
+   "section": "1C",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Starbucks Coffee",
+  "Teavana",
+  "Ethos",
+  "Starbucks Reserve",
+  "Frappuccino",
+  "Starbucks Doubleshot",
+  "Starbucks Card",
+  "Starbucks Rewards",
+  "Starbucks Mobile App",
+  "Starbucks Iced Espresso Classics",
+  "Starbucks Iced Coffee",
+  "Green Apron Service model",
+  "Bean Stock",
+  "Global Coffee Alliance",
+  "Siren Retail"
+ ],
+ "technologies": [
+  "Mobile Order and Pay",
+  "National Institute of Standards and Technology Cybersecurity Framework",
+  "artificial intelligence",
+  "machine learning"
+ ]
+}
