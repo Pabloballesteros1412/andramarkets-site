@@ -1,0 +1,246 @@
+{
+ "findings": [
+  {
+   "value": "$351,903M",
+   "label": "Market value of common stock held by non-affiliates",
+   "category": "capital",
+   "phrase": "held by non-affiliates was approximately $351,903,673,230",
+   "page": 2,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$30.5B",
+   "label": "2025 net income, or $3.81 per diluted share",
+   "category": "capital",
+   "phrase": "Net income was $30.5 billion, or $3.81 per diluted share",
+   "page": 29,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "$60.1B",
+   "label": "2025 net interest income, up $4.0B on 2024",
+   "category": "capital",
+   "phrase": "Net interest income increased $4.0 billion to $60.1 billion",
+   "page": 30,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "−$953M",
+   "label": "Fall in 2025 market making and similar activities revenue",
+   "category": "capital",
+   "phrase": "Market making and similar activities decreased $953 million",
+   "page": 30,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "$40B",
+   "label": "Common stock repurchase program authorized and announced",
+   "category": "capital",
+   "phrase": "authorized and announced a $40 billion common stock repurchase program",
+   "page": 26,
+   "section": "5",
+   "kind": "pos"
+  },
+  {
+   "value": "$21.4B",
+   "label": "Common stock repurchased in 2025",
+   "category": "capital",
+   "phrase": "the Corporation repurchased $21.4 billion of common stock",
+   "page": 51,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "11.4%",
+   "label": "Common equity tier 1 capital ratio at year-end 2025",
+   "category": "capital",
+   "phrase": "Common equity tier 1 capital 11.4",
+   "page": 34,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "2.5%",
+   "label": "Stress capital buffer after its decrease",
+   "category": "capital",
+   "phrase": "the Corporation’s SCB decreased to 2.5 percent",
+   "page": 7,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "3.75%",
+   "label": "New regulatory minimum SLR requirement, down from 5.0%",
+   "category": "capital",
+   "phrase": "decreased the regulatory minimum SLR requirement to 3.75 percent",
+   "page": 55,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "3.5%",
+   "label": "Expected higher G-SIB capital surcharge",
+   "category": "risk",
+   "phrase": "G-SIB surcharge is expected to increase to 3.5 percent",
+   "page": 21,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "OCC",
+   "label": "Consent Order issued by the OCC against BANA",
+   "category": "risk",
+   "phrase": "the OCC issued a Consent Order against BANA",
+   "page": 20,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "Aa2",
+   "label": "Moody's cut BANA long-term senior debt rating to Aa2 from Aa1",
+   "category": "risk",
+   "phrase": "debt of BANA to Aa2 from Aa1",
+   "page": 60,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "−17%",
+   "label": "Fall in office loans during 2025, down $2.6B",
+   "category": "risk",
+   "phrase": "Office loans decreased $2.6 billion, or 17 percent",
+   "page": 68,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$5.2B",
+   "label": "Office loans scheduled to mature by the end of 2026",
+   "category": "risk",
+   "phrase": "Approximately $5.2 billion of office loans are scheduled to mature",
+   "page": 68,
+   "section": "1",
+   "kind": "neg"
+  },
+  {
+   "value": "$723.0B",
+   "label": "Uninsured U.S. deposits at year-end 2025",
+   "category": "risk",
+   "phrase": "uninsured U.S. and non-U.S. deposits were $723.0 billion",
+   "page": 59,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$0.5B",
+   "label": "Top of estimated range of possible litigation loss",
+   "category": "risk",
+   "phrase": "estimated range of possible loss is $0 to $0.5 billion",
+   "page": 142,
+   "section": "1C",
+   "kind": "neg"
+  },
+  {
+   "value": "3,400",
+   "label": "Information security professionals on the security team",
+   "category": "tech",
+   "phrase": "team of more than 3,400 information security professionals",
+   "page": 84,
+   "section": "1C",
+   "kind": "neutral"
+  },
+  {
+   "value": "49,323K",
+   "label": "Active digital banking users at year-end 2025",
+   "category": "tech",
+   "phrase": "Active digital banking users (in thousands) (2) 49,323 48,150",
+   "page": 40,
+   "section": "1",
+   "kind": "pos"
+  },
+  {
+   "value": "19,600",
+   "label": "Facilities in the occupied property footprint",
+   "category": "tech",
+   "phrase": "approximately 62.9 million square feet in over 19,600 facilities",
+   "page": 25,
+   "section": "1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "49.9%",
+   "label": "Joint venture interest held by the Corporation",
+   "category": "stakes",
+   "phrase": "The Corporation has a 49.9 percent joint venture interest",
+   "page": 25,
+   "section": "1A",
+   "kind": "neutral"
+  },
+  {
+   "value": "$33.6B",
+   "label": "Dividends received from BANA in 2025",
+   "category": "stakes",
+   "phrase": "the Corporation received dividends of $33.6 billion from BANA",
+   "page": 148,
+   "section": "1C",
+   "kind": "pos"
+  },
+  {
+   "value": "$24.4B",
+   "label": "Carrying value of tax credit investment projects",
+   "category": "stakes",
+   "phrase": "projects that have a carrying value of $24.4 billion",
+   "page": 133,
+   "section": "1C",
+   "kind": "neutral"
+  },
+  {
+   "value": "NONBANK",
+   "label": "Competition from bank and nonbank financial institutions",
+   "category": "rivals",
+   "phrase": "intense competition from local and global bank and nonbank",
+   "page": 23,
+   "section": "1A",
+   "kind": "neg"
+  },
+  {
+   "value": "69M",
+   "label": "Consumer and small business clients served",
+   "category": "products",
+   "phrase": "serve approximately 69 million consumer and small business clients",
+   "page": 29,
+   "section": "1",
+   "kind": "neutral"
+  },
+  {
+   "value": "+12%",
+   "label": "Rise in GWIM client balances in 2025, up $499.3B",
+   "category": "products",
+   "phrase": "Client balances increased $499.3 billion, or 12 percent",
+   "page": 42,
+   "section": "1",
+   "kind": "pos"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Merrill Wealth Management",
+  "Bank of America Private Bank",
+  "Zelle",
+  "Global Transaction Services",
+  "Merrill Lynch International",
+  "BofA Securities, Inc.",
+  "BofA Finance LLC"
+ ],
+ "technologies": [
+  "AI",
+  "quantum computing",
+  "distributed ledger technology",
+  "stablecoins",
+  "automated valuation model"
+ ]
+}

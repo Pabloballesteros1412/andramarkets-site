@@ -1,0 +1,244 @@
+{
+ "findings": [
+  {
+   "value": "+27%",
+   "label": "Q3 2026 total revenue growth, up $2.7B on a year earlier to $12.6B",
+   "category": "capital",
+   "phrase": "total revenues increased $2.7 billion (27%)",
+   "page": 27,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$4.81",
+   "label": "Q3 2026 diluted EPS, versus $1.64 a year earlier",
+   "category": "capital",
+   "phrase": "Diluted $4.81 $1.64 $24.81 $4.41",
+   "page": 5,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$16.7B",
+   "label": "Operating cash flow, first nine months of 2026, versus $2.5B a year earlier",
+   "category": "capital",
+   "phrase": "Cash from operating activities was $16.7 billion and $2.5 billion",
+   "page": 32,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$15,307M",
+   "label": "Free cash flow (non-GAAP), first nine months of 2026, versus $1,902M",
+   "category": "capital",
+   "phrase": "Free cash flow (Non-GAAP) $15,307 $1,902",
+   "page": 32,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$196.7B",
+   "label": "Remaining performance obligation (backlog) at 30 Sep 2026, versus $135.3B",
+   "category": "capital",
+   "phrase": "RPO was $196.7 billion and $135.3 billion",
+   "page": 26,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "15.4%",
+   "label": "Q3 2026 adjusted EBITDA margin (non-GAAP), up 7.3 points",
+   "category": "capital",
+   "phrase": "Adjusted EBITDA margin* were $1.9 billion and 15.4%, respectively, for the",
+   "page": 27,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$20.0B",
+   "label": "Share repurchase authorization after the October 2026 increase",
+   "category": "capital",
+   "phrase": "increased our share repurchase authorization to $20.0 billion",
+   "page": 31,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "<$100M",
+   "label": "Estimated 2026 cost impact of global tariffs after mitigation",
+   "category": "risk",
+   "phrase": "is under $100 million in 2026, after taking into consideration",
+   "page": 25,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "IRS",
+   "label": "IRS audit of GE tax returns may bring indemnity owed by GE Vernova to GE",
+   "category": "risk",
+   "phrase": "The IRS is currently auditing the consolidated GE U.S. income tax returns",
+   "page": 20,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$5.4B",
+   "label": "RPO and other obligations still backed by GE credit support at 30 Sep 2026",
+   "category": "risk",
+   "phrase": "credit support to be approximately $5.4 billion, an over 85% reduction",
+   "page": 33,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "−8%",
+   "label": "Wind backlog change since 31 Dec 2025, down $1.7B",
+   "category": "risk",
+   "phrase": "decreased $1.7 billion (8%) from December 31, 2025",
+   "page": 30,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "−$585M",
+   "label": "Wind segment EBITDA loss, first nine months of 2026, versus −$373M",
+   "category": "risk",
+   "phrase": "Segment EBITDA $72 $(61) $(585) $(373)",
+   "page": 30,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$358M",
+   "label": "Q3 2026 research and development expense, versus $310M",
+   "category": "tech",
+   "phrase": "Research and development expenses 358 310 996 832",
+   "page": 5,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1,430M",
+   "label": "Capital spending on plant, equipment and software, nine months 2026",
+   "category": "tech",
+   "phrase": "Additions to property, plant, and equipment and internal-use software (1,430)",
+   "page": 7,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$533M",
+   "label": "Patents and technology valued in the Prolec GE acquisition",
+   "category": "tech",
+   "phrase": "Patents and technology 6 533",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$5,254M",
+   "label": "Cash paid for the remaining 50% of Prolec GE from Xignux, Feb 2026",
+   "category": "stakes",
+   "phrase": "in exchange for cash consideration of $5,254 million",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$3,992M",
+   "label": "Pre-tax gain on remeasuring the earlier 50% Prolec GE stake",
+   "category": "stakes",
+   "phrase": "with the resulting pre-tax gain of $3,992 million recognized",
+   "page": 13,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "€8.0B",
+   "label": "Agreed price to buy Trench Group from Triton Partners, closing late 2027",
+   "category": "stakes",
+   "phrase": "purchase the Trench Group for approximately 8.0 billion Euros",
+   "page": 25,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$604M",
+   "label": "Net cash proceeds from the sale of the Proficy software business",
+   "category": "stakes",
+   "phrase": "we received net cash proceeds of $604 million",
+   "page": 11,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$264M",
+   "label": "Pre-tax gain on selling the remaining shares in China XD Electric",
+   "category": "stakes",
+   "phrase": "$264 million related to the sale of our remaining shares",
+   "page": 18,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "25%",
+   "label": "Share of the world's electricity generated by the installed base",
+   "category": "products",
+   "phrase": "Our installed base generates approximately 25% of the world’s electricity.",
+   "page": 4,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "16.6 GW",
+   "label": "Q3 2026 gas turbine orders in gigawatts, versus 7.4 GW",
+   "category": "products",
+   "phrase": "Gas Turbine Gigawatts 16.6 7.4 36.7 19.6",
+   "page": 28,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+51%",
+   "label": "Q3 2026 Electrification segment revenue growth, up $1.3B",
+   "category": "products",
+   "phrase": "segment revenues were up $1.3 billion (51%)",
+   "page": 29,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "21.4%",
+   "label": "Q3 2026 Power segment EBITDA margin, versus 13.4%",
+   "category": "products",
+   "phrase": "Segment EBITDA margin 21.4 13.4 19.0 13.9",
+   "page": 29,
+   "section": "I.2",
+   "kind": "pos"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Proficy",
+  "HA-Turbines",
+  "Aeroderivatives",
+  "Heavy-Duty Gas Turbines",
+  "Gas Power",
+  "Nuclear Power",
+  "Hydro Power",
+  "Power Transmission",
+  "Grid Systems Integration",
+  "Power Conversion & Storage",
+  "Grid Automation & Software",
+  "Onshore Wind",
+  "Offshore Wind"
+ ],
+ "technologies": [
+  "high-voltage direct current solutions",
+  "alternating current substation solutions",
+  "flexible alternating current transmission systems",
+  "synchronous condensers",
+  "switchgear",
+  "transformers"
+ ]
+}
