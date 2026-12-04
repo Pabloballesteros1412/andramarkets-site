@@ -1,6 +1,41 @@
 {
   "reports": [
     {
+      "slug": "2026-153-post-ai-encryption",
+      "date": "2026-12-03",
+      "type": "research",
+      "title": "‘Post-AI’ Encryption: Tech Giants Urge an Urgent Upgrade as Bitcoin Falls 13%",
+      "summary": "Eight of the largest US technology companies, Anthropic among them, urged organisations to move to post-quantum cryptography “as soon as possible”, hours after an NSA warning about discoveries disclosed by AI companies.",
+      "tags": [
+        "equities",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-152-under-oath-huang-concedes-nvidia-chips",
+      "date": "2026-12-02",
+      "type": "research",
+      "title": "Under Oath, Huang Concedes Nvidia Chips Reached China",
+      "summary": "After nearly 12 hours of closed-door questioning by two House committees, Jensen Huang now agrees that some Nvidia chips were diverted to China, lawmakers say, reversing years of denials.",
+      "tags": [
+        "equities",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-151-bezos-bets-14-5-billion-that",
+      "date": "2026-12-01",
+      "type": "research",
+      "title": "Bezos Bets $14.5 Billion That Chatbots Cannot Engineer",
+      "summary": "Jeff Bezos has used his first extended public appearances as co-chief executive of Project Prometheus to argue that the language models behind ChatGPT and Claude fall short at real engineering, and that his $41 billion…",
+      "tags": [
+        "equities"
+      ],
+      "pages": 4
+    },
+    {
       "slug": "2026-150-opec-decides-2027",
       "date": "2026-11-28",
       "type": "research",
