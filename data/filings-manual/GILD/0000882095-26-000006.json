@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {"value": "$29.4B", "label": "2025 total revenues, up 2% on 2024", "category": "capital", "phrase": "Total revenues increased 2% to $29.4 billion in 2025", "page": 38, "section": "7", "kind": "pos"},
+    {"value": "$8.5B", "label": "2025 net income attributable to Gilead, against $480M in 2024", "category": "capital", "phrase": "Net income attributable to Gilead was $8.5 billion", "page": 38, "section": "7", "kind": "pos"},
+    {"value": "$6.78", "label": "2025 diluted earnings per share, against $0.38 in 2024", "category": "capital", "phrase": "diluted earnings per share attributable to Gilead was $6.78 in 2025", "page": 38, "section": "7", "kind": "pos"},
+    {"value": "$10,019M", "label": "2025 net cash from operating activities, down 7% on 2024", "category": "capital", "phrase": "Operating activities 10,019 10,828 (7)", "page": 44, "section": "7", "kind": "neg"},
+    {"value": "$7.6B", "label": "Cash and cash equivalents at 31 Dec 2025, plus $3.0B marketable debt", "category": "capital", "phrase": "Cash and cash equivalents were $7.6 billion", "page": 44, "section": "7", "kind": "neutral"},
+    {"value": "$6.0B", "label": "New share buyback programme authorised in Q3 2025", "category": "capital", "phrase": "authorized a $6.0 billion stock repurchase program", "page": 35, "section": "5", "kind": "neutral"},
+    {"value": "$2,750M", "label": "3.65% senior notes due March 2026, the nearest maturity", "category": "capital", "phrase": "Senior Unsecured September 2015 March 2026 3.65% 2,750 2,747", "page": 82, "section": "1", "kind": "neutral"},
+    {"value": "$103.2B", "label": "Market value of stock held by non-affiliates at mid-2025", "category": "capital", "phrase": "second fiscal quarter was $103.2 billion", "page": 1, "section": "", "kind": "neutral"},
+    {"value": "90%", "label": "Share of U.S. gross product sales to three wholesalers", "category": "risk", "phrase": "approximately 90% of our gross product sales in the U.S.", "page": 4, "section": "1", "kind": "neg"},
+    {"value": "2028", "label": "Biktarvy picked for Medicare price negotiation, prices effective 2028", "category": "risk", "phrase": "selected Biktarvy for Medicare negotiation of Medicare prices", "page": 19, "section": "1A", "kind": "neg"},
+    {"value": "100%", "label": "Tariffs the U.S. administration planned on imported branded drugs", "category": "risk", "phrase": "impose up to 100% tariffs on imported branded", "page": 20, "section": "1A", "kind": "neg"},
+    {"value": "23,000", "label": "Active plaintiffs in kidney, bone and tooth injury product suits", "category": "risk", "phrase": "involve approximately 23,000 active plaintiffs", "page": 86, "section": "3", "kind": "neg"},
+    {"value": "$590M", "label": "2025 impairment of bulevirtide IPR&D asset on more competition", "category": "risk", "phrase": "for a total of $590 million for the year ended", "page": 42, "section": "7", "kind": "neg"},
+    {"value": "$32B", "label": "Planned U.S. manufacturing and R&D investment through 2030", "category": "tech", "phrase": "initiative to invest $32 billion in the U.S. through 2030", "page": 30, "section": "1A", "kind": "neutral"},
+    {"value": "$5.8B", "label": "2025 research and development expenses, down 2% on 2024", "category": "tech", "phrase": "Research and development expenses decreased 2% to $5.8 billion", "page": 41, "section": "7", "kind": "neutral"},
+    {"value": "50", "label": "Clinical-stage programs in the R&D portfolio (over 50)", "category": "tech", "phrase": "Our R&D portfolio includes over 50 clinical-stage programs", "page": 38, "section": "7", "kind": "pos"},
+    {"value": "$7.0B", "label": "Agreed price to acquire Arcellx, closing expected Q2 2026", "category": "stakes", "phrase": "acquire Arcellx for an estimated $7.0 billion", "page": 73, "section": "1", "kind": "neutral"},
+    {"value": "30%", "label": "Stake held in Arcus Biosciences (31.4 million shares)", "category": "stakes", "phrase": "approximately 30% of the issued and outstanding voting stock", "page": 74, "section": "1", "kind": "neutral"},
+    {"value": "25.8%", "label": "Stake held in Galapagos (16.7 million shares)", "category": "stakes", "phrase": "approximately 25.8% of the shares issued and outstanding", "page": 75, "section": "1", "kind": "neutral"},
+    {"value": "$350M", "label": "Price paid for Interius BioTherapeutics in October 2025", "category": "stakes", "phrase": "for approximately $350 million in cash consideration", "page": 71, "section": "1", "kind": "neutral"},
+    {"value": "2036", "label": "Earliest U.S. generic Biktarvy entry under settlements (1 Apr 2036)", "category": "rivals", "phrase": "Biktarvy in the U.S. is April 1, 2036", "page": 36, "section": "7", "kind": "pos"},
+    {"value": "Aspiro", "label": "Generic maker seeking to market a copy of Veklury; Gilead sued", "category": "rivals", "phrase": "we received a letter from Aspiro Pharma Ltd.", "page": 85, "section": "3", "kind": "neg"},
+    {"value": "$20.8B", "label": "2025 HIV product sales, up 6% on 2024", "category": "products", "phrase": "HIV product sales increased 6% to $20.8 billion", "page": 39, "section": "7", "kind": "pos"},
+    {"value": "+31%", "label": "2025 Descovy sales growth on higher demand and price", "category": "products", "phrase": "Descovy sales increased 31% primarily due to higher demand", "page": 39, "section": "7", "kind": "pos"},
+    {"value": "−49%", "label": "2025 Veklury sales change, to $911M, on fewer COVID-19 hospitalizations", "category": "products", "phrase": "Veklury product sales decreased 49% to $911 million", "page": 40, "section": "7", "kind": "neg"}
+  ],
+  "competitors": ["Lupin Ltd.", "Cipla Ltd.", "Laurus Labs Ltd.", "Apotex Inc.", "Macleods Pharma Ltd.", "Hetero Labs Ltd.", "Mylan Pharmaceuticals", "Aspiro Pharma Ltd.", "Teva Pharmaceutical Industries Ltd."],
+  "products": ["Biktarvy", "Descovy", "Genvoya", "Odefsey", "Symtuza", "Sunlenca", "Yeztugo", "Yeytuo", "Epclusa", "Livdelzi", "Lyvdelzi", "Vemlidy", "Hepcludex", "Tecartus", "Trodelvy", "Yescarta", "AmBisome", "Veklury", "Truvada", "Stribild", "Harvoni", "Atripla", "Complera", "Eviplera", "Jyseleca"],
+  "technologies": ["CAR T-cell therapy", "HIV-1 capsid inhibitor", "Kite Konnect", "retroviral vector manufacturing", "in vivo chimeric antigen receptor therapeutics", "anti-TIGIT antibody", "molecular glue CDK2 degraders", "ARC-SparX", "topoisomerase inhibitor conjugate"]
+}
