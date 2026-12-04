@@ -1,0 +1,240 @@
+{
+ "findings": [
+  {
+   "value": "$9,404M",
+   "label": "Q3 2026 sales, up 9% on a year earlier",
+   "category": "capital",
+   "phrase": "Sales for the third quarter of 2026 were $9,404 million,",
+   "page": 24,
+   "section": "II.2",
+   "kind": "pos"
+  },
+  {
+   "value": "−9%",
+   "label": "Q3 2026 reported operating profit of $2,150M, down 9% on a year earlier",
+   "category": "capital",
+   "phrase": "was $2,150 million, or 22.9% of sales, 9% below",
+   "page": 24,
+   "section": "II.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$3.66",
+   "label": "Q3 2026 diluted EPS, 11% below $4.09 a year earlier",
+   "category": "capital",
+   "phrase": "was $3.66 in the third quarter of 2026, or 11% below",
+   "page": 25,
+   "section": "II.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$4.59",
+   "label": "Q3 2026 adjusted diluted EPS, 9% above $4.21 a year earlier",
+   "category": "capital",
+   "phrase": "On an adjusted basis, EPS was $4.59 in the third quarter",
+   "page": 25,
+   "section": "II.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$425M",
+   "label": "Q3 2026 cost reduction program and other charges, incl. $200M severance",
+   "category": "capital",
+   "phrase": "cost reduction program and other charges of $425 million",
+   "page": 10,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "$7,680M",
+   "label": "Operating cash flow for the first nine months of 2026, up $360M",
+   "category": "capital",
+   "phrase": "Cash provided by operations of $7,680 million",
+   "page": 33,
+   "section": "II.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$4,172M",
+   "label": "Nine-month 2026 capital expenditures, $369M above a year earlier",
+   "category": "capital",
+   "phrase": "September 30, 2026 were $4,172 million, $369 million higher",
+   "page": 33,
+   "section": "II.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.60",
+   "label": "Quarterly dividend per share, up 7% from $1.50",
+   "category": "capital",
+   "phrase": "from $1.50 per share to $1.60 per share",
+   "page": 34,
+   "section": "II.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$26,702M",
+   "label": "Total debt at September 30, 2026",
+   "category": "capital",
+   "phrase": "Total debt 26,702 26,989",
+   "page": 10,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "459,083,779",
+   "label": "Ordinary shares outstanding at September 30, 2026",
+   "category": "capital",
+   "phrase": "459,083,779 ordinary shares (€0.001 par value)",
+   "page": 1,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.8B",
+   "label": "Liabilities recorded for the Russian engineering disputes with RCA",
+   "category": "risk",
+   "phrase": "given the combined $1.8 billion liabilities recorded",
+   "page": 15,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "€0.8B",
+   "label": "Guarantor bank reimbursement claims against Linde GmbH in Germany",
+   "category": "risk",
+   "phrase": "in Germany totaling approximately €0.8 billion",
+   "page": 16,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "$0.7B",
+   "label": "Contingent liability for Amur GPP contract matters",
+   "category": "risk",
+   "phrase": "$0.7 billion for this and other Amur GPP contract matters",
+   "page": 16,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "SCC",
+   "label": "Stockholm tribunal award of Oct 15, 2026 bars Gazprom enforcing Russian judgment",
+   "category": "risk",
+   "phrase": "the SCC tribunal issued an award confirming that",
+   "page": 16,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "€189.46",
+   "label": "Linde AG squeeze-out price per share challenged in Munich appraisal case",
+   "category": "risk",
+   "phrase": "minority shareholders for €189.46 per share",
+   "page": 15,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "€204M",
+   "label": "German damages judgment won against Gazprom over a seized Russian joint venture",
+   "category": "risk",
+   "phrase": "against Gazprom PJSC in an amount of €204 million",
+   "page": 16,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "RCA",
+   "label": "RCA became owner of former Russian subsidiary Praxair Rus LLC in July 2026",
+   "category": "stakes",
+   "phrase": "RCA became the registered owner of Praxair Rus LLC,",
+   "page": 16,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "50%",
+   "label": "Share of claimant RusChemAlliance owned by PJSC Gazprom",
+   "category": "stakes",
+   "phrase": "RCA is owned 50% by PJSC Gazprom.",
+   "page": 15,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$411M",
+   "label": "Acquisitions in the first nine months of 2026, mainly Americas and EMEA",
+   "category": "stakes",
+   "phrase": "Acquisitions, net of cash acquired, were $411 million",
+   "page": 34,
+   "section": "II.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$183M",
+   "label": "Non-cash charges in Q3 2026, mainly for the U.S. homecare business",
+   "category": "products",
+   "phrase": "various non-cash charges totaling $183 million primarily related to",
+   "page": 26,
+   "section": "II.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$66B",
+   "label": "Estimated future minimum purchase requirements and plant sales under contract",
+   "category": "products",
+   "phrase": "minimum purchase requirements and plant sales was approximately $66 billion.",
+   "page": 22,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "+12%",
+   "label": "APAC segment Q3 2026 sales growth, up $209M",
+   "category": "products",
+   "phrase": "Sales for the APAC segment increased $209 million, or 12%,",
+   "page": 30,
+   "section": "II.2",
+   "kind": "pos"
+  },
+  {
+   "value": "−32%",
+   "label": "Q3 2026 operating profit change in Other, on U.S. homecare declines",
+   "category": "products",
+   "phrase": "Operating profit in Other decreased $20 million, or 32%,",
+   "page": 32,
+   "section": "II.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$7.9B",
+   "label": "Capital cost of large gas plants under construction (sale of gas backlog)",
+   "category": "tech",
+   "phrase": "large projects under construction was approximately $7.9 billion.",
+   "page": 34,
+   "section": "II.2",
+   "kind": "pos"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "oxygen",
+  "nitrogen",
+  "argon",
+  "hydrogen",
+  "helium",
+  "carbon dioxide",
+  "carbon monoxide",
+  "electronic gases",
+  "specialty gases",
+  "acetylene",
+  "medical gases",
+  "welding equipment",
+  "Linde Advanced Material Technologies"
+ ],
+ "technologies": [
+  "air separation",
+  "cryogenic"
+ ]
+}
