@@ -1,0 +1,238 @@
+{
+ "findings": [
+  {
+   "value": "$112,694M",
+   "label": "Q3 2026 total revenues, down $467M from a year earlier",
+   "category": "capital",
+   "phrase": "Total revenues 112,694 113,161 (467) —",
+   "page": 20,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "+52%",
+   "label": "Q3 2026 earnings from operations, $6,563M against $4,315M a year earlier",
+   "category": "capital",
+   "phrase": "Earnings from operations 6,563 4,315 2,248 52",
+   "page": 20,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$4.56",
+   "label": "Q3 2026 diluted earnings per share, against $2.59 a year earlier",
+   "category": "capital",
+   "phrase": "Diluted earnings per common share were $4.56.",
+   "page": 19,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+75%",
+   "label": "Q3 2026 net earnings to shareholders, $4,110M against $2,348M",
+   "category": "capital",
+   "phrase": "UnitedHealth Group common shareholders 4,110 2,348 1,762 75",
+   "page": 20,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "88.4%",
+   "label": "Q3 2026 medical care ratio, down from 89.9% a year earlier",
+   "category": "capital",
+   "phrase": "Medical care ratio (a) 88.4 89.9 (1.5)",
+   "page": 20,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$25.1B",
+   "label": "Cash flows from operations in the first nine months of 2026",
+   "category": "capital",
+   "phrase": "nine months ended September 30, 2026 were $25.1 billion.",
+   "page": 19,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$9.28",
+   "label": "Annual dividend rate after the June 2026 raise, from $8.84 per share",
+   "category": "capital",
+   "phrase": "annual rate of $9.28 compared to $8.84 per share",
+   "page": 25,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "13.8M",
+   "label": "Shares repurchased in the first nine months of 2026, at $359.55 average",
+   "category": "capital",
+   "phrase": "repurchased approximately 13.8 million shares at an average price",
+   "page": 25,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "50M",
+   "label": "Extra shares authorized for repurchase by the Board in November 2026",
+   "category": "capital",
+   "phrase": "authorize the repurchase of up to 50 million shares of Common Stock",
+   "page": 12,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$68,714M",
+   "label": "Long-term debt less current maturities at Sep 30 2026, from $72,320M",
+   "category": "capital",
+   "phrase": "Long-term debt, less current maturities 68,714 72,320",
+   "page": 1,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "896,022,611",
+   "label": "Common shares outstanding as of October 30, 2026",
+   "category": "capital",
+   "phrase": "there were 896,022,611 shares of the registrant’s Common Stock",
+   "page": 1,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "−10%",
+   "label": "Medicare Advantage people served at Sep 30 2026, 7.6M against 8.4M",
+   "category": "products",
+   "phrase": "Medicare Advantage 7,605 8,435 (830) (10)",
+   "page": 23,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "−1.8M",
+   "label": "Fewer people served by UnitedHealthcare in Q3 2026 than a year earlier",
+   "category": "products",
+   "phrase": "UnitedHealthcare served 1.8 million fewer people due to benefit design",
+   "page": 19,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "−10%",
+   "label": "Q3 2026 Optum Health revenues, $22,910M against $25,422M",
+   "category": "products",
+   "phrase": "Optum Health (a) 22,910 25,422 (2,512) (10)",
+   "page": 22,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "393M",
+   "label": "Optum Rx adjusted scripts in Q3 2026, against 414 million a year earlier",
+   "category": "products",
+   "phrase": "Optum Rx fulfilled 393 million and 414 million adjusted scripts",
+   "page": 23,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "23.4%",
+   "label": "Q3 2026 Optum Insight operating margin, up from 17.3%",
+   "category": "products",
+   "phrase": "Optum Insight (a) 23.4 17.3 6.1",
+   "page": 22,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$991M",
+   "label": "Optum Insight spending on property, equipment and software, nine months 2026",
+   "category": "tech",
+   "phrase": "Purchases of property, equipment and capitalized software 570 595 991 265",
+   "page": 16,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "2011",
+   "label": "DOJ-backed False Claims Act suit over risk adjustment, filed in 2011",
+   "category": "risk",
+   "phrase": "filed under seal by a whistleblower in 2011",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "IRS",
+   "label": "IRS proposed adjustments on 2017-2020 transfer pricing with a foreign unit",
+   "category": "risk",
+   "phrase": "involving intercompany transfer pricing with a foreign subsidiary",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "2026",
+   "label": "Pledge to rebate 2026 profits on individual exchange products",
+   "category": "risk",
+   "phrase": "voluntarily pledged to rebate 2026 profits on our individual exchange products",
+   "page": 18,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "A2",
+   "label": "Moody's senior unsecured rating, with Negative outlook at three agencies",
+   "category": "risk",
+   "phrase": "Senior unsecured debt A2 Negative A+ Negative A Negative A- Stable",
+   "page": 25,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$3.0B",
+   "label": "Acquisition completed on July 2, 2026, half paid in cash",
+   "category": "stakes",
+   "phrase": "the Company completed an acquisition for $3.0 billion",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$211M",
+   "label": "Net gain on 2026 dispositions, $1.1B of cash received",
+   "category": "stakes",
+   "phrase": "the Company recorded a net gain of $211 million",
+   "page": 14,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$964M",
+   "label": "Cumulative currency translation losses in South American businesses for sale",
+   "category": "stakes",
+   "phrase": "Includes the effect of $964 million of cumulative foreign currency translation losses",
+   "page": 14,
+   "section": "I.1",
+   "kind": "neg"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "UnitedHealthcare",
+  "Optum",
+  "Optum Health",
+  "Optum Insight",
+  "Optum Rx",
+  "Optum Financial",
+  "Optum Bank",
+  "UnitedHealthcare Employer & Individual",
+  "UnitedHealthcare Medicare & Retirement",
+  "UnitedHealthcare Community & State",
+  "Medicare Advantage",
+  "Medicaid",
+  "Medicare Part D",
+  "Medicare Supplement"
+ ],
+ "technologies": []
+}
