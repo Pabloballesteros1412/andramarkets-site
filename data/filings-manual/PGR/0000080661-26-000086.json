@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {"value": "$83.2B", "label": "Net premiums written in 2025", "category": "capital", "phrase": "we had net premiums written of $83.2 billion and statutory", "page": 9, "section": "1", "kind": "pos"},
+    {"value": "$97.4B", "label": "Investment portfolio fair value at 31 Dec 2025, up from $80.3B a year earlier", "category": "capital", "phrase": "Our investment portfolio, which had a fair value of $97.4 billion", "page": 11, "section": "1", "kind": "pos"},
+    {"value": "$4.3B", "label": "2025 total investment income before expenses and taxes, up from $3.1B in 2024", "category": "capital", "phrase": "before expenses and taxes, was $4.3 billion in 2025", "page": 11, "section": "1", "kind": "pos"},
+    {"value": "$11,308M", "label": "2025 net income, up from $8,480M in 2024", "category": "capital", "phrase": "Net income 11,308 8,480 3,903", "page": 37, "section": "15", "kind": "pos"},
+    {"value": "$30,323M", "label": "Total shareholders' equity at 31 Dec 2025, up from $25,591M", "category": "capital", "phrase": "Total shareholders’ equity 30,323 25,591", "page": 38, "section": "15", "kind": "pos"},
+    {"value": "$6,897M", "label": "Long-term debt at 31 Dec 2025", "category": "capital", "phrase": "Debt1 6,897 6,893", "page": 38, "section": "15", "kind": "neutral"},
+    {"value": "$7,972M", "label": "Common dividends declared but unpaid at end of 2025, up from $2,695M", "category": "capital", "phrase": "Dividends payable on common shares 7,972 2,695", "page": 38, "section": "15", "kind": "neutral"},
+    {"value": "96", "label": "Long-standing goal: grow as fast as possible at or below a 96 combined ratio", "category": "capital", "phrase": "at or below a companywide 96 combined ratio", "page": 23, "section": "1A", "kind": "neutral"},
+    {"value": "$200M", "label": "Property catastrophe reinsurance retention for a first event outside Florida", "category": "risk", "phrase": "has a retention threshold of $200 million of losses", "page": 6, "section": "1", "kind": "neutral"},
+    {"value": "$2.2B", "label": "Reinsurance coverage limit for a first catastrophe event in Florida", "category": "risk", "phrase": "$2.2 billion for a first event in Florida; and", "page": 6, "section": "1", "kind": "neutral"},
+    {"value": "−$70M", "label": "Cut in reinsurance cover from 8 Jan 2026 as a catastrophe bond matured", "category": "risk", "phrase": "The coverage limits above were reduced by $70 million", "page": 6, "section": "1", "kind": "neg"},
+    {"value": "14%", "label": "Share of Commercial Lines premiums from rideshare (TNC) cover for Uber subsidiaries", "category": "risk", "phrase": "TNC represented 14% of our Commercial Lines net premiums written", "page": 6, "section": "1", "kind": "neutral"},
+    {"value": "$15M", "label": "Severe convective storm aggregate reinsurance cover not renewed for 2026", "category": "risk", "phrase": "modeled loss aggregate XOL program, that provided $15 million of coverage", "page": 7, "section": "1", "kind": "neg"},
+    {"value": "Snapshot", "label": "Usage-based insurance program pricing auto policies on driving behaviour", "category": "tech", "phrase": "through Snapshot®, our usage-based insurance (UBI) program", "page": 4, "section": "1", "kind": "neutral"},
+    {"value": "25%", "label": "Share of personal auto premiums in the 10 states on new product model 9.0", "category": "tech", "phrase": "10 states, that represented about 25% of our companywide", "page": 4, "section": "1", "kind": "pos"},
+    {"value": "2043", "label": "Expiry of its two embedded-quoting patents, the latest-dated in its portfolio", "category": "tech", "phrase": "two patents for embedded quoting (expiring in 2043 or after)", "page": 8, "section": "1", "kind": "neutral"},
+    {"value": "38", "label": "Buildings owned across the U.S. at end of 2025, about 3.3M square feet", "category": "tech", "phrase": "we owned 38 buildings located throughout the U.S.", "page": 30, "section": "1C", "kind": "neutral"},
+    {"value": "SECOND", "label": "Rank in U.S. private passenger auto insurance by market share", "category": "rivals", "phrase": "We ranked second in market share in the U.S.", "page": 2, "section": "1", "kind": "pos"},
+    {"value": "230", "label": "Approximate number of competitors in U.S. private passenger auto insurance", "category": "rivals", "phrase": "There are approximately 230 competitors in this market.", "page": 2, "section": "1", "kind": "neutral"},
+    {"value": "2015", "label": "Ranked number one in the U.S. commercial auto market since 2015", "category": "rivals", "phrase": "ranked number one in the U.S. commercial auto market since 2015", "page": 4, "section": "1", "kind": "pos"},
+    {"value": "87%", "label": "Personal Lines share of total net premiums written in 2025, up from 85%", "category": "products", "phrase": "segment accounted for 87% of our total net premiums written", "page": 2, "section": "1", "kind": "neutral"},
+    {"value": "57%", "label": "Direct channel share of personal vehicle premiums in 2025, up from 55%", "category": "products", "phrase": "represented 57% of our total personal vehicle volume in 2025", "page": 3, "section": "1", "kind": "neutral"},
+    {"value": "$10,613M", "label": "Commercial Lines net premiums written in 2025, down from $10,953M in 2024", "category": "products", "phrase": "Commercial Lines 10,881 7,296 1,026 1,279 10,613", "page": 41, "section": "15", "kind": "neg"},
+    {"value": "$13.0B", "label": "Marketable securities in the holding company's investment subsidiary, end 2025", "category": "stakes", "phrase": "$13.0 billion, $6.2 billion, and $4.2 billion, respectively", "page": 40, "section": "15", "kind": "pos"},
+    {"value": "$10,151M", "label": "Dividends paid to the parent by its subsidiaries in 2025, up from $3,667M", "category": "stakes", "phrase": "Dividends from subsidiaries 10,151 3,667 399", "page": 37, "section": "15", "kind": "neutral"}
+  ],
+  "competitors": [],
+  "products": ["Snapshot", "Smart Haul", "Snapshot ProView", "HomeQuote Explorer", "BusinessQuote Explorer", "Name Your Price", "Platinum", "Portfolio", "Cargo Plus", "Keys to Progress", "Name Your Cause", "Gainshare"],
+  "technologies": ["usage-based insurance (UBI)", "ISO 27002 Security Framework", "National Institute of Standards and Technology Cybersecurity Framework", "machine learning", "artificial intelligence (AI)", "chatbots", "electronic logging device"]
+}
