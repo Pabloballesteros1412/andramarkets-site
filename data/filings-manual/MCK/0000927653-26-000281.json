@@ -1,0 +1,231 @@
+{
+ "findings": [
+  {
+   "value": "$110,957M",
+   "label": "Q2 fiscal 2027 revenue (three months to Sep 30, 2026)",
+   "category": "capital",
+   "phrase": "Revenues 110,957 103,150 216,337 200,977",
+   "page": 3,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "+8%",
+   "label": "Q2 revenue growth on a year earlier; gross profit up 12%",
+   "category": "capital",
+   "phrase": "revenues increased by 8%, gross profit increased by 12%",
+   "page": 38,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$10.44",
+   "label": "Q2 diluted EPS, up from $8.92 a year earlier",
+   "category": "capital",
+   "phrase": "increased to $10.44 from $8.92",
+   "page": 38,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "−3%",
+   "label": "Six-month net income attributable to McKesson, $1,832M vs $1,894M",
+   "category": "capital",
+   "phrase": "Net income attributable to McKesson Corporation 1,218 1,110 10 1,832",
+   "page": 39,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$2,850M",
+   "label": "Six-month operating cash flow, up from $1,502M",
+   "category": "capital",
+   "phrase": "Net cash provided by operating activities 2,850 1,502",
+   "page": 8,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$275M",
+   "label": "Six-month capital spending on equipment and capitalized software",
+   "category": "capital",
+   "phrase": "includes $275 million and $385 million, respectively, in capital expenditures",
+   "page": 48,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$9.2B",
+   "label": "Total debt at Sep 30, 2026, up from $6.5B in March",
+   "category": "capital",
+   "phrase": "$9.2 billion and $6.5 billion, respectively, of total debt",
+   "page": 21,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$2.25B",
+   "label": "Medical-Surgical term loan B facility due 2032",
+   "category": "capital",
+   "phrase": "to establish a $2.25 billion senior secured term loan B facility",
+   "page": 22,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "+42%",
+   "label": "Q2 interest expense rise on a year earlier, $105M vs $74M",
+   "category": "capital",
+   "phrase": "Interest expense (105) (74) 42 (182) (123) 48",
+   "page": 39,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$3.6B",
+   "label": "Cash returned to shareholders in six months via buybacks and dividends",
+   "category": "capital",
+   "phrase": "we returned $3.6 billion of cash to shareholders",
+   "page": 38,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$0.94",
+   "label": "New quarterly dividend per share, raised from $0.82",
+   "category": "capital",
+   "phrase": "raised our quarterly dividend from $0.82 to $0.94",
+   "page": 38,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$5.2B",
+   "label": "Total estimated opioid litigation liability at Sep 30, 2026",
+   "category": "risk",
+   "phrase": "total estimated litigation liability of $5.2 billion",
+   "page": 52,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$7.9B",
+   "label": "National opioid settlement payments, to be paid by 2038",
+   "category": "risk",
+   "phrase": "of the $7.9 billion Settlement payments, to be paid by 2038,",
+   "page": 25,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "Huntington",
+   "label": "Appeals court reversed McKesson's trial win in Cabell County/Huntington opioid case",
+   "category": "risk",
+   "phrase": "issued a decision reversing the trial court’s judgment and remanding",
+   "page": 26,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "Texas",
+   "label": "Class actions in Texas over a cybersecurity incident and data exfiltration",
+   "category": "risk",
+   "phrase": "following a cybersecurity incident and alleged data exfiltration by cybercriminals",
+   "page": 27,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "13%",
+   "label": "Apollo Funds stake in Medical-Surgical Solutions for about $1.25B",
+   "category": "stakes",
+   "phrase": "acquired an approximately 13% minority ownership interest",
+   "page": 12,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$2.25B",
+   "label": "Acquisition of Precision Medicine Group, closed early November",
+   "category": "stakes",
+   "phrase": "for cash of approximately $2.25 billion (subject to customary post-closing adjustments).",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "49%",
+   "label": "Agreed minority stake in Option Care Health for about $1.4B",
+   "category": "stakes",
+   "phrase": "to acquire a 49% minority interest in Option Care Health",
+   "page": 37,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "+24%",
+   "label": "Q2 Oncology & Multispecialty revenue growth, up $2.9B",
+   "category": "products",
+   "phrase": "increased $2.9 billion or 24% compared to the same prior year period",
+   "page": 44,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+28%",
+   "label": "Q2 North American Pharmaceutical operating profit growth",
+   "category": "products",
+   "phrase": "North American Pharmaceutical 1,087 852 28 1,990 1,446 38",
+   "page": 45,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "−25%",
+   "label": "Q2 Medical-Surgical Solutions operating profit fall, $164M vs $220M",
+   "category": "products",
+   "phrase": "Medical-Surgical Solutions 164 220 (25) 286 441 (35)",
+   "page": 45,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "GLP-1",
+   "label": "Drug class cited as driving market growth in revenue",
+   "category": "products",
+   "phrase": "growing drug utilization, for example the GLP-1 class of medications,",
+   "page": 40,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$310M",
+   "label": "Top of planned FY2027 corporate restructuring charges, incl. automation",
+   "category": "tech",
+   "phrase": "implementation of automation solutions designed to improve efficiency and productivity.",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$98M",
+   "label": "Six-month capitalized software spending, down from $168M",
+   "category": "tech",
+   "phrase": "Capitalized software expenditures (98) (168)",
+   "page": 8,
+   "section": "I.1",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Horizon Clinicals",
+  "Ontada",
+  "InspiroGene",
+  "The U.S. Oncology Network"
+ ],
+ "technologies": [
+  "electronic prior authorization",
+  "prescription price transparency"
+ ]
+}
