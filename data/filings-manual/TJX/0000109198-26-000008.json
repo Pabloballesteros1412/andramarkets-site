@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {"value": "$140B", "label": "Market value of stock held by non-affiliates on August 2, 2025", "category": "capital", "phrase": "was $140 billion based on the closing sale price", "page": 1, "section": "", "kind": "neutral"},
+    {"value": "$60.4B", "label": "Fiscal 2026 net sales, up 7% from $56.4B", "category": "capital", "phrase": "Net sales increased 7% to $60.4 billion", "page": 28, "section": "7", "kind": "pos"},
+    {"value": "$4.87", "label": "Fiscal 2026 diluted earnings per share, against $4.26 a year earlier", "category": "capital", "phrase": "Diluted earnings per share were $4.87 for fiscal 2026", "page": 28, "section": "7", "kind": "pos"},
+    {"value": "12.1%", "label": "Fiscal 2026 pre-tax profit margin, up 0.6 points from 11.5%", "category": "capital", "phrase": "for fiscal 2026 was 12.1%. This was a 0.6 percentage point increase", "page": 28, "section": "7", "kind": "pos"},
+    {"value": "$419M", "label": "Q4 fiscal 2026 gain from credit card interchange fee litigation settlement", "category": "capital", "phrase": "The settlement resulted in a gain of $419 million", "page": 29, "section": "7", "kind": "pos"},
+    {"value": "IEEPA", "label": "Supreme Court struck down IEEPA tariffs in Feb 2026; refund timing unknown", "category": "risk", "phrase": "decision invalidating tariffs imposed under the International Emergency Economic Powers Act", "page": 29, "section": "7", "kind": "neutral"},
+    {"value": "78%", "label": "Share of fiscal 2026 revenue from the United States", "category": "products", "phrase": "Total United States 78 78", "page": 30, "section": "7", "kind": "neutral"},
+    {"value": "$36.6B", "label": "Marmaxx (TJ Maxx, Marshalls, Sierra) fiscal 2026 net sales, up 6%", "category": "products", "phrase": "Net sales for Marmaxx were $36.6 billion for fiscal 2026", "page": 33, "section": "7", "kind": "pos"},
+    {"value": "+11%", "label": "TJX International fiscal 2026 net sales growth, to $8B", "category": "products", "phrase": "an increase of 11% compared to $7.2 billion", "page": 36, "section": "7", "kind": "pos"},
+    {"value": "$6.2B", "label": "Cash held at January 31, 2026", "category": "capital", "phrase": "As of January 31, 2026, we held $6.2 billion in cash", "page": 37, "section": "7", "kind": "neutral"},
+    {"value": "$6.9B", "label": "Fiscal 2026 net cash from operating activities, up from $6.1B", "category": "capital", "phrase": "Net cash provided by operating activities was $6.9 billion", "page": 37, "section": "7", "kind": "pos"},
+    {"value": "$2.2B", "label": "Low end of fiscal 2027 capital spending plan of $2.2B to $2.3B", "category": "capital", "phrase": "will be in the range of approximately $2.2 billion to $2.3 billion", "page": 37, "section": "7", "kind": "neutral"},
+    {"value": "$992M", "label": "Planned fiscal 2027 spending on offices, distribution centers and IT systems", "category": "tech", "phrase": "approximately $992 million for our offices and distribution centers", "page": 37, "section": "7", "kind": "neutral"},
+    {"value": "+13%", "label": "Planned rise in per-share dividend for fiscal 2027, to $1.92 a year", "category": "capital", "phrase": "This would represent a 13% increase over the per share dividends", "page": 38, "section": "7", "kind": "pos"},
+    {"value": "$132M", "label": "Pre-tax income impact of a hypothetical 10% currency move, fiscal 2026", "category": "risk", "phrase": "potential impact of approximately $132 million on our pre-tax income", "page": 39, "section": "7A", "kind": "neg"},
+    {"value": "CHINA", "label": "Much merchandise sourced in China, India and southeastern Asia", "category": "risk", "phrase": "particularly in China, India and southeastern Asia", "page": 13, "section": "1A", "kind": "neutral"},
+    {"value": "2006", "label": "Year of the only cybersecurity intrusion material to results", "category": "risk", "phrase": "the unauthorized intrusion into our network discovered late in 2006", "page": 14, "section": "1A", "kind": "neg"},
+    {"value": "SPAIN", "label": "TK Maxx entered Spain in March 2026", "category": "products", "phrase": "and, starting in March 2026, Spain", "page": 6, "section": "1", "kind": "neutral"},
+    {"value": "31M sq ft", "label": "Distribution center space across six countries", "category": "tech", "phrase": "approximately 31 million square feet in six countries", "page": 7, "section": "1", "kind": "neutral"},
+    {"value": "5,214", "label": "Stores at fiscal 2026 year-end, up from 5,085; potential put at 7,000", "category": "products", "phrase": "TJX Total 5,085 5,214 7,000", "page": 8, "section": "1", "kind": "pos"},
+    {"value": "NIST", "label": "Cybersecurity program benchmarked to the NIST Cybersecurity Framework", "category": "tech", "phrase": "such as the NIST Cybersecurity Framework", "page": 23, "section": "1C", "kind": "neutral"},
+    {"value": "49%", "label": "Stake in Mexican off-price chain Multibrand Outlet Stores, venture with Grupo Axo", "category": "stakes", "phrase": "investment for a 49% ownership stake in Multibrand Outlet Stores", "page": 60, "section": "8", "kind": "neutral"},
+    {"value": "35%", "label": "Minority stake in Middle East off-price retailer Brands for Less", "category": "stakes", "phrase": "investment for a 35% ownership stake in privately held Brands for Less", "page": 60, "section": "8", "kind": "neutral"},
+    {"value": "$358M", "label": "Price paid for the Brands for Less stake in fiscal 2025", "category": "stakes", "phrase": "TJX completed this investment for $358 million", "page": 60, "section": "8", "kind": "neutral"},
+    {"value": "$1B", "label": "2.25% notes due September 2026, now current debt", "category": "capital", "phrase": "$1 billion aggregate principal amount of 2.250% 10-year Notes", "page": 77, "section": "8", "kind": "neutral"}
+  ],
+  "competitors": [],
+  "products": ["TJ Maxx", "Marshalls", "HomeGoods", "Homesense", "HomeSense", "Sierra", "Winners", "TK Maxx", "The Runway", "tjmaxx.com", "marshalls.com", "sierra.com", "tkmaxx.com", "tkmaxx.de", "tkmaxx.at", "Promoda", "Reduced", "Urban Store"],
+  "technologies": ["NIST Cybersecurity Framework", "BOND: Link", "Black-Scholes option pricing model"]
+}
