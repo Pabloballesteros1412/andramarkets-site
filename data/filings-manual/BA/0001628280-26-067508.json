@@ -1,0 +1,251 @@
+{
+ "findings": [
+  {
+   "value": "+$918M",
+   "label": "Q3 2026 revenue rise on a year earlier, to $24,188M, led by defense",
+   "category": "capital",
+   "phrase": "increased by $5,450 million and $918 million",
+   "page": 35,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$116M",
+   "label": "Q3 2026 net loss attributable to shareholders, against $5,337M a year earlier",
+   "category": "capital",
+   "phrase": "Net loss attributable to Boeing shareholders (564) (5,985) (116) (5,337)",
+   "page": 1,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$2.7B",
+   "label": "Operating cash flow in the first nine months of 2026, after $0.3B used in 2025",
+   "category": "capital",
+   "phrase": "Net cash provided by operating activities was $2.7 billion",
+   "page": 48,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$3.0B",
+   "label": "Capital spending in the first nine months of 2026, against $2.0B a year earlier",
+   "category": "capital",
+   "phrase": "capital expenditures were $3.0 billion and $2.0 billion",
+   "page": 48,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$45.9B",
+   "label": "Total debt at September 30, 2026, down from $54.1B at the end of 2025",
+   "category": "capital",
+   "phrase": "the total debt balance was $45.9 billion, down from $54.1 billion",
+   "page": 48,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$745,431M",
+   "label": "Total backlog at September 30, 2026; about 17% to convert to revenue through 2027",
+   "category": "capital",
+   "phrase": "Our backlog at September 30, 2026 was $745,431.",
+   "page": 30,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "792,449,940",
+   "label": "Common shares outstanding on October 20, 2026",
+   "category": "capital",
+   "phrase": "there were 792,449,940 shares of common stock",
+   "page": 1,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "BBB-",
+   "label": "Fitch credit rating, affirmed in June 2026 with outlook raised to positive",
+   "category": "capital",
+   "phrase": "Fitch affirmed the BBB- credit rating and revised the outlook to positive",
+   "page": 49,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$312M",
+   "label": "Added reach-forward loss on the VC-25B Air Force One program in nine months of 2026",
+   "category": "risk",
+   "phrase": "we increased the reach-forward loss by $312",
+   "page": 18,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "2027",
+   "label": "Parts shortages at a key 777 supplier expected to disrupt the factory into 2027",
+   "category": "risk",
+   "phrase": "continue to be disrupted through the first half of 2027.",
+   "page": 43,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$1,201M",
+   "label": "Environmental remediation liability recorded at September 30, 2026",
+   "category": "risk",
+   "phrase": "have recorded a liability of $1,201 million",
+   "page": 49,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$11,329M",
+   "label": "Aircraft financing commitments to customers below investment-grade credit",
+   "category": "risk",
+   "phrase": "$11,329 of these financing commitments relate to customers",
+   "page": 17,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "−$6B",
+   "label": "Cut in the FY27 NASA budget request, to $19B, against FY26 funding",
+   "category": "risk",
+   "phrase": "a $6 billion decrease from the NASA funding appropriated for FY26.",
+   "page": 44,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "47",
+   "label": "737 monthly production rate the company moved to from 42 in Q2 2026, with FAA concurrence",
+   "category": "tech",
+   "phrase": "transition from a production rate of 42 to 47 per month",
+   "page": 43,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "737",
+   "label": "Low-rate production began on a new 737 production line in July 2026",
+   "category": "tech",
+   "phrase": "We began low-rate production on a new 737 production line",
+   "page": 43,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "Charleston",
+   "label": "Site of expansion projects needed for 787 rate increases beyond eight a month",
+   "category": "tech",
+   "phrase": "completion of expansion projects underway in our Charleston facility",
+   "page": 44,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "2027",
+   "label": "Year of the expected first 777-9 delivery",
+   "category": "products",
+   "phrase": "expect first delivery of the 777-9 to occur in 2027.",
+   "page": 43,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "737-10",
+   "label": "Model certified in October 2026, after the 737-7 in the third quarter",
+   "category": "products",
+   "phrase": "In October 2026, we achieved certification of the 737-10.",
+   "page": 43,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "161",
+   "label": "Commercial airplanes delivered in Q3 2026, against 160 a year earlier",
+   "category": "products",
+   "phrase": "third quarter of 2026 124 (1) 10 (6) 5 22 161",
+   "page": 42,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "23%",
+   "label": "Share of defense backlog from non-U.S. customers at September 30, 2026",
+   "category": "products",
+   "phrase": "23% of BDS backlog was attributable to non-U.S. customers.",
+   "page": 44,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "19.75%",
+   "label": "Archer shares Boeing is to receive for selling Insitu, Wisk Aero and SkyGrid",
+   "category": "stakes",
+   "phrase": "a number of shares equal to 19.75% of Archer's Class A",
+   "page": 10,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$8,389M",
+   "label": "Total consideration for Spirit AeroSystems, acquired December 8, 2025",
+   "category": "stakes",
+   "phrase": "Total consideration for the Spirit Acquisition was $8,389",
+   "page": 9,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$750M",
+   "label": "ULA credit facilities guaranteed by Boeing (50% owner) after the Vulcan anomaly",
+   "category": "stakes",
+   "phrase": "each agreed to guarantee $750 of certain ULA credit facilities",
+   "page": 15,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$252M",
+   "label": "Gain on the Q3 2026 sale of an equity method investment",
+   "category": "stakes",
+   "phrase": "recorded a gain of $252 within Income from operating investments",
+   "page": 15,
+   "section": "I.1",
+   "kind": "pos"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "737 MAX",
+  "737-7",
+  "737-8",
+  "737-9",
+  "737-10",
+  "767",
+  "777",
+  "777X",
+  "777-9",
+  "777-8 Freighter",
+  "787",
+  "KC-46A Tanker",
+  "VC-25B",
+  "MQ-25",
+  "T-7A Red Hawk",
+  "CST-100 Starliner",
+  "F/A-18",
+  "F-15",
+  "CH-47 Chinook",
+  "AH-64 Apache",
+  "MH-139 Grey Wolf",
+  "P-8",
+  "Vulcan",
+  "777 Freighter"
+ ],
+ "technologies": [
+  "engine anti-ice solution",
+  "enterprise resource planning system"
+ ]
+}
