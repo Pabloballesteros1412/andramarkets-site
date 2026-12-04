@@ -1,0 +1,241 @@
+{
+  "findings": [
+    {
+      "value": "$16.0B",
+      "label": "Q3 FY2027 net sales, up 6% from $15.1B a year earlier",
+      "category": "capital",
+      "phrase": "Net sales increased 6% to $16.0 billion",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.39",
+      "label": "Q3 FY2027 diluted earnings per share, against $1.28 a year earlier",
+      "category": "capital",
+      "phrase": "fiscal 2027 were $1.39 versus $1.28 in the third quarter",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+4%",
+      "label": "Q3 FY2027 consolidated comparable sales growth",
+      "category": "products",
+      "phrase": "Consolidated comp sales increased 4% for the third quarter",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$5,042M",
+      "label": "Operating cash flow, first nine months FY2027 (vs $3,717M)",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 5,042 3,717",
+      "page": 6,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,722M",
+      "label": "Capital expenditures, first nine months FY2027 (vs $1,489M)",
+      "category": "capital",
+      "phrase": "Total capital expenditures 563 531 1,722 1,489",
+      "page": 21,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.2-2.3B",
+      "label": "Planned capital spending for full fiscal year 2027",
+      "category": "capital",
+      "phrase": "fiscal year 2027 will be approximately $2.2 billion to $2.3 billion",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.4B",
+      "label": "Paid to buy back and retire 16.2 million shares in nine months",
+      "category": "capital",
+      "phrase": "$2.4 billion to repurchase and retire 16.2 million shares",
+      "page": 35,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.48",
+      "label": "Quarterly dividend per share in FY2027, up from $0.425",
+      "category": "capital",
+      "phrase": "quarterly dividends on our common stock of $0.48 per share",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1B",
+      "label": "2.250% notes due September 2026 repaid at maturity in Q3",
+      "category": "capital",
+      "phrase": "repaid the $1 billion aggregate principal amount",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.6B",
+      "label": "Cash held at October 31, 2026; $1.8B of it in foreign subsidiaries",
+      "category": "capital",
+      "phrase": "we held $4.6 billion in cash",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$296M",
+      "label": "Net benefit of tariff refunds in first nine months FY2027 ($77M in Q3)",
+      "category": "capital",
+      "phrase": "The net benefit of tariff refunds was $77 million and $296 million",
+      "page": 26,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$490M",
+      "label": "IEEPA tariffs paid, invalidated by the U.S. Supreme Court in Feb 2026",
+      "category": "risk",
+      "phrase": "paid an aggregate of approximately $490 million in IEEPA related tariffs",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "IEEPA",
+      "label": "Further tariff refunds may not equal the full amount paid",
+      "category": "risk",
+      "phrase": "may not equal the full amount of IEEPA related tariffs paid",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "China",
+      "label": "Tariffs on imports from China and other countries under watch",
+      "category": "risk",
+      "phrase": "including those related to tariffs on imports from China",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "50%",
+      "label": "Share of estimated U.S. diesel fuel needs hedged for the next twelve months",
+      "category": "risk",
+      "phrase": "hedge approximately 50% of its estimated notional domestic diesel fuel",
+      "page": 14,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "49%",
+      "label": "Stake in Multibrand Outlet Stores, joint venture with Grupo Axo in Mexico",
+      "category": "stakes",
+      "phrase": "The Company has a 49% ownership stake in MOS",
+      "page": 10,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "35%",
+      "label": "Minority stake in Brands for Less, off-price retailer in UAE and Saudi Arabia",
+      "category": "stakes",
+      "phrase": "The Company has a 35% ownership stake in privately held BFL",
+      "page": 10,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$330M",
+      "label": "Carrying value of the Brands for Less investment at October 31, 2026",
+      "category": "stakes",
+      "phrase": "equity investment in BFL was $330 million",
+      "page": 10,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "16.2%",
+      "label": "HomeGoods Q3 segment profit margin, up from 13.5%",
+      "category": "products",
+      "phrase": "Segment profit margin increased to 16.2% for the third quarter",
+      "page": 31,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "14.2%",
+      "label": "Marmaxx Q3 segment profit margin, down from 14.9%",
+      "category": "products",
+      "phrase": "Segment profit margin decreased to 14.2% for the third quarter",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "2%",
+      "label": "Share of Q3 FY2027 total sales from the e-commerce sites combined",
+      "category": "tech",
+      "phrase": "e-commerce sites combined amounted to approximately 2% of total sales",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+11%",
+      "label": "TJX International Q3 net sales growth, to $2.3B",
+      "category": "products",
+      "phrase": "an increase of 11%, compared to $2.0 billion",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "7,500",
+      "label": "Long-term global store target, raised in Q2 FY2027",
+      "category": "products",
+      "phrase": "increased our long-term global store target to 7,500 total stores",
+      "page": 26,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "60%",
+      "label": "Prices generally 20% to 60% below full-price retailers' regular prices",
+      "category": "rivals",
+      "phrase": "prices generally 20% to 60% below full-price retailers’",
+      "page": 25,
+      "section": "I.2",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "TJ Maxx",
+    "Marshalls",
+    "HomeGoods",
+    "Homesense",
+    "HomeSense",
+    "Winners",
+    "TK Maxx",
+    "Sierra",
+    "tjmaxx.com",
+    "marshalls.com",
+    "sierra.com",
+    "tkmaxx.com",
+    "tkmaxx.de",
+    "tkmaxx.at",
+    "Promoda",
+    "Reduced",
+    "Urban Store"
+  ],
+  "technologies": []
+}
