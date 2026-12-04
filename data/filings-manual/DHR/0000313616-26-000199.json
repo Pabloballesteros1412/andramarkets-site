@@ -1,0 +1,236 @@
+{
+ "findings": [
+  {
+   "value": "$6,554M",
+   "label": "Q3 2026 sales, up from $6,053M a year earlier",
+   "category": "capital",
+   "phrase": "Sales 6,554 6,053 18,770 17,730",
+   "page": 2,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "+8.5%",
+   "label": "Q3 2026 revenue growth; core sales rose 3.0%",
+   "category": "capital",
+   "phrase": "overall revenues and core sales increased 8.5% and 3.0%",
+   "page": 32,
+   "section": "II.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$1.71",
+   "label": "Q3 2026 diluted EPS from continuing operations, vs $1.27 a year earlier",
+   "category": "capital",
+   "phrase": "Diluted 1.71 1.27 4.38 (a) 3.37",
+   "page": 2,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "19.0%",
+   "label": "Q3 2026 operating profit margin, down from 19.1% a year earlier",
+   "category": "capital",
+   "phrase": "to 19.0% for the three-month period ended September 25, 2026.",
+   "page": 34,
+   "section": "II.2",
+   "kind": "neg"
+  },
+  {
+   "value": "$4.7B",
+   "label": "Operating cash flow, first nine months of 2026, up 10% on a year earlier",
+   "category": "capital",
+   "phrase": "Operating cash flows were approximately $4.7 billion",
+   "page": 43,
+   "section": "II.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$26,482M",
+   "label": "Total debt at September 25, 2026, up from $18,418M at end of 2025",
+   "category": "capital",
+   "phrase": "Total debt 26,482 18,418",
+   "page": 18,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "17.0%",
+   "label": "Expected effective tax rate for full year 2026",
+   "category": "capital",
+   "phrase": "full year of 2026 to be approximately 17.0%",
+   "page": 42,
+   "section": "II.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$263M",
+   "label": "Q3 2026 discrete tax benefit from audit settlements, $0.37 per diluted share",
+   "category": "capital",
+   "phrase": "Discrete tax benefits related to the release of reserves",
+   "page": 32,
+   "section": "II.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$903M",
+   "label": "Shares repurchased in first nine months of 2026, about 5.0 million shares",
+   "category": "capital",
+   "phrase": "5.0 million shares of the Company’s common stock for $903 million",
+   "page": 25,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$185M",
+   "label": "Non-cash Q4 2026 charge after the Rales brothers waived their RSUs",
+   "category": "capital",
+   "phrase": "remaining $185 million of unrecognized stock-based compensation cost",
+   "page": 26,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "$9.8B",
+   "label": "Cash price paid for Masimo, $180.00 a share, closed June 10, 2026",
+   "category": "stakes",
+   "phrase": "cash purchase price of approximately $9.8 billion, or $180.00 per share",
+   "page": 7,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.4B",
+   "label": "StatLab Medical Products bought September 28, 2026, after quarter end",
+   "category": "stakes",
+   "phrase": "aggregate cash purchase price of approximately $1.4 billion",
+   "page": 9,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$4.9B",
+   "label": "Goodwill preliminarily recorded on the Masimo acquisition",
+   "category": "stakes",
+   "phrase": "preliminarily recorded approximately $4.9 billion of goodwill",
+   "page": 7,
+   "section": "",
+   "kind": "neutral"
+  },
+  {
+   "value": "$634M",
+   "label": "Jury verdict won by Masimo against Apple on patent infringement",
+   "category": "risk",
+   "phrase": "The jury returned a verdict of $634 million.",
+   "page": 23,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "$184M",
+   "label": "Pre-judgment interest awarded to Masimo against Apple on October 5, 2026",
+   "category": "risk",
+   "phrase": "awarded Masimo approximately $184 million in pre-judgment interest",
+   "page": 23,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "$40M",
+   "label": "Top of possible loss range in DOJ probe of Masimo Rad-G and Rad-97",
+   "category": "risk",
+   "phrase": "between approximately $5 million and $40 million",
+   "page": 23,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "$35M",
+   "label": "Cash severance sought by former Masimo CEO Joe Kiani, plus 2.7M shares",
+   "category": "risk",
+   "phrase": "a $35 million cash payment",
+   "page": 24,
+   "section": "",
+   "kind": "neg"
+  },
+  {
+   "value": "−1.0%",
+   "label": "Q3 2026 Diagnostics price decline, tied to China volume-based procurement",
+   "category": "risk",
+   "phrase": "Price decreases in the segment of 1.0% and 1.5%",
+   "page": 39,
+   "section": "II.2",
+   "kind": "neg"
+  },
+  {
+   "value": "APPLE",
+   "label": "Masimo's import ban on Apple Watches with pulse oximetry remains in effect",
+   "category": "rivals",
+   "phrase": "certain Apple Watches with light-based pulse oximetry functionality",
+   "page": 23,
+   "section": "",
+   "kind": "pos"
+  },
+  {
+   "value": "+17.0%",
+   "label": "Q3 2026 Diagnostics segment sales growth, mainly from Masimo",
+   "category": "products",
+   "phrase": "Total segment sales increased 17.0% and 7.5%",
+   "page": 39,
+   "section": "II.2",
+   "kind": "pos"
+  },
+  {
+   "value": "31%",
+   "label": "High-growth markets' share of total sales in Q3 2026",
+   "category": "products",
+   "phrase": "High-growth markets represented approximately 31%",
+   "page": 32,
+   "section": "II.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$1.5B",
+   "label": "Masimo's 2025 revenue; it now sits in the Diagnostics segment",
+   "category": "products",
+   "phrase": "Masimo generated revenues of approximately $1.5 billion in 2025.",
+   "page": 32,
+   "section": "II.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "6.6%",
+   "label": "R&D spending as a share of sales in Q3 2026, up from 6.2%",
+   "category": "tech",
+   "phrase": "R&D as a % of sales 6.6 6.2 6.6 6.5",
+   "page": 40,
+   "section": "II.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$3.4B",
+   "label": "Developed technology among Masimo intangible assets acquired",
+   "category": "tech",
+   "phrase": "$3.4 billion of developed technology",
+   "page": 7,
+   "section": "",
+   "kind": "neutral"
+  }
+ ],
+ "competitors": [
+  "Apple Inc."
+ ],
+ "products": [
+  "Masimo W1",
+  "Rad-G",
+  "Rad-97",
+  "Apple Watch"
+ ],
+ "technologies": [
+  "Rainbow Technology",
+  "light-based pulse oximetry",
+  "flow cytometry",
+  "mass spectrometry",
+  "Danaher Business System"
+ ]
+}
