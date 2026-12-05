@@ -7,8 +7,8 @@ cookie, a vendor or the newsletter changes, change the privacy policy too.
 Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
-LEGAL_UPDATED = "2026-11-29"
-PRIVACY_UPDATED = "2026-12-02"
+LEGAL_UPDATED = "2026-12-05"
+PRIVACY_UPDATED = "2026-12-05"
 
 LEGAL = [
     ("publisher", "Who publishes this site",
@@ -53,6 +53,21 @@ LEGAL = [
      "<p>Interview Prep model answers, Break into Wall Street and the technical training pages are "
      "educational. Lab tools, simulators, backtests and diagrams marked Illustrative are hypothetical and "
      "are not a record of any real portfolio.</p>"),
+
+    ("careers", "Careers pages",
+     "<p>The Careers pages (Break into Wall Street, Interview Prep, the Interview simulator, the Recruiting "
+     "calendar, Firms, the Application tracker, the division test and the CV builder) are general educational "
+     "material for students. They are not careers, legal or immigration advice, and nothing on them promises an "
+     "interview, an offer or a visa. The division test's recommendation and the CV builder's checks are "
+     "suggestions worked out by fixed rules from what you enter; the sample CVs are examples, and every name, "
+     "firm and figure in them is made up.</p>"
+     "<p>Programmes, dates and links in the Recruiting calendar and on Firms are collected from the firms' public "
+     "pages and other public sources, and some are estimates. Firms change them without notice, so always "
+     "confirm them on the firm's own site before you apply. Visa rules change too: check them with the official "
+     "authority.</p>"
+     "<p>Andra Markets is not a recruiter or an employment agency. It is not affiliated with, endorsed by or paid "
+     "by any firm the Careers pages name, and it passes no application, CV or detail about you to any firm. "
+     "What you write in the Application tracker and the CV builder stays in your browser.</p>"),
 
     ("conflicts", "Conflicts of interest",
      "<p>Andra Markets receives no payment from anyone: not from the companies or issuers it writes about, "
@@ -152,9 +167,12 @@ PRIVACY = [
      "never shown. The trades you make in a league session are made on the server and kept with it: you "
      "can watch your own sessions again, and once a league day is over other players can watch any "
      "session of that day, trade by trade, under its player's public name.</p>"
+     "<p>If you take the <a href=\"../division-test/\">division test</a>, we keep its result with your "
+     "account: the division it recommends, the share each division scored, your answers and the date. Only "
+     "you see it, on the test's page and the account page; taking the test again replaces it.</p>"
      "<p>You can delete your account at any time on the account page (Delete my account). The account, "
-     "its email address and, if you played in the leagues, your public name and your scores are then "
-     "removed at once.</p>"),
+     "its email address, any division test result and, if you played in the leagues, your public name and "
+     "your scores are then removed at once.</p>"),
 
     ("collect", "What we collect",
      "<p>Very little. The site has no advertising and no tracking pixels, and Andra Markets "
@@ -167,7 +185,7 @@ PRIVACY = [
      "work as you expect. Each one stays on your device and is used only for the feature you are using. "
      "None is sent to us or to anyone else, except the sign-in note of an account, which your browser "
      "presents to the accounts service to show that you are signed in. Besides that note, only the "
-     "Application tracker can hold personal details, and only those you type into it:</p>"
+     "Application tracker and the CV builder can hold personal details, and only those you type into them:</p>"
      "<ul class=\"ruled\">"
      "<li><b>andra-session</b> (local storage): only if you sign in to an account. It keeps you signed in "
      "on this device: your email address and the keys of your session. Signing out or deleting the "
@@ -188,6 +206,9 @@ PRIVACY = [
      "<li><b>andra-tracker</b> (local storage): the applications you add to the Application tracker, with "
      "their dates, status, next steps, notes and any contacts you type in. You can export them to a file, "
      "import that file again, or delete them in the tracker or in your browser.</li>"
+     "<li><b>andra-cv</b> (local storage): the CV you write in the CV builder, with your name, contact line, "
+     "education, experience and whatever else you type, the template it started from and the paper size. It "
+     "is never sent: Export PDF prints it in your browser. Delete it on the builder's page or in your browser.</li>"
      "<li><b>andra-consent</b> (local storage): your answer to the cookie notice and its date, so you are "
      "not asked again on every page. The answer lasts twelve months; then the notice asks again.</li>"
      "<li><b>andra-arrive</b>, <b>andra-move</b> and <b>andra-opened</b> (session storage): how you moved to "
@@ -197,7 +218,7 @@ PRIVACY = [
      "<p>Everything in this list is strictly necessary for a service you request, which Article 22.2 of "
      "Spanish Law 34/2002 (LSSI) exempts from consent. You can clear it in your browser settings at any "
      "time; the site keeps working, and only your progress, results, saved layouts, paper fund, tracker "
-     "entries and your answer to the cookie notice are reset.</p>"
+     "entries, your CV and your answer to the cookie notice are reset.</p>"
      "<p><b>What needs your consent.</b> Content that may keep cookies which are not necessary is not "
      "exempt, so the site asks first. On your first visit a notice at the foot of the screen offers "
      "Accept, Decline and Choose, with the same weight, and nothing below is loaded until you allow "
@@ -224,7 +245,7 @@ PRIVACY = [
      "in. It writes the emails that confirm an address and reset a password, which Brevo delivers (below). When you sign in, your browser connects to it and it processes your IP address to "
      "answer and to limit excessive requests. It also keeps and serves the leagues: the public names, "
      "scores and tables, which your browser asks it for when you open the Leagues page or play a league "
-     "session. Nothing is sent to it unless you use the account page, the Leagues page or the league session of the Trading Simulator.</li>"
+     "session. It keeps the result of the division test with the account of whoever takes it. Nothing is sent to it unless you use the account page, the division test, the Leagues page or the league session of the Trading Simulator.</li>"
      "<li><b>Brevo</b> (Sendinblue SAS, France) delivers the two emails of an account, the one that "
      "confirms your address and the one that resets your password, from no-reply@andramarkets.com. It "
      "receives your email address and the message, and keeps a record of whether it was delivered. It "
@@ -270,7 +291,9 @@ PRIVACY = [
      "with your consent (Article 6(1)(a) GDPR and Article 22.2 of the LSSI), which you can withdraw at any "
      "time under Cookie settings. Writing to us and opening an account are "
      "voluntary: they are the only ways you give us personal data. No decision about you is made by automated "
-     "means and no profile of you is built. Providers in the United States receive data under the "
+     "means and no profile of you is built: the division test's recommendation is worked out from your answers "
+     "by the fixed scoring its page explains, is for you alone and has no legal or similar effect on you, and "
+     "you can take the test again or delete it with your account. Providers in the United States receive data under the "
      "safeguards they offer, such as the EU-US Data Privacy Framework or standard contractual "
      "clauses.</p>"),
 

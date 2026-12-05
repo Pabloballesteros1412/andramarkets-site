@@ -64,6 +64,8 @@ CRYPTO_PUBLIC = os.environ.get("CRYPTO_HIDE") != "1"
 import page_interview_simulator  # noqa: E402
 import page_firms  # noqa: E402
 import page_application_tracker  # noqa: E402
+import page_division_test  # noqa: E402
+import page_cv_builder  # noqa: E402
 import page_hedgefund  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -1894,6 +1896,11 @@ CAREERS_MAP = (
     ("application-tracker", "Application tracker", "application-tracker/",
      (("To apply", "application-tracker/#at-h-toapply"), ("Applied", "application-tracker/#at-h-applied"),
       ("Interview", "application-tracker/#at-h-interview"), ("Offer", "application-tracker/#at-h-offer"))),
+    # On the map and the account page, not in the menu (owner, 5 Dec 2026).
+    ("division-test", "Division test", "division-test/",
+     (("Twelve questions", "division-test/"), ("Six divisions", "division-test/#dv-title"))),
+    ("cv-builder", "CV builder", "cv-builder/",
+     (("Templates", "cv-builder/"), ("One-page meter", "cv-builder/#cvb-how"))),
 )
 
 
@@ -4442,7 +4449,8 @@ def account_page():
     menu = "".join(f'<a href="../#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
         ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
-        ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/")))
+        ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
+        ("Division test", "division-test/"), ("CV builder", "cv-builder/")))
     year = dt.datetime.now(dt.timezone.utc).year
     return shell(
         title="Sign in: Andra Markets",
@@ -4482,6 +4490,7 @@ def account_page():
 <button class="go" type="submit">Save it{HOME_ARROW}</button></form>
 <p class="acct-note" role="status">At least 8 characters.</p></div>
 <div data-view="account" hidden><p class="acct-copy" data-email></p>
+<p class="acct-division" data-division hidden><span>Your division</span> <a href="../division-test/"></a> <span data-division-pct></span></p>
 <ul class="acct-links">{things}</ul>
 <button class="go" type="button" data-act="out">Sign out{HOME_ARROW}</button></div>
 <div data-view="delete" hidden><p class="acct-copy">Your account and its email address are removed for good. What you keep in this browser stays here.</p>
@@ -7251,17 +7260,36 @@ def careers_page():
                   f'<p>{esc(r["what"])}</p><p class="pw-lab">A typical day</p><ol class="ruled pw-day">{day}</ol>'
                   f'<p class="pw-lab">Suits you if</p><p>{esc(r["fit"])}</p>'
                   f'<p class="pw-lab">Where it leads</p><p>{esc(r["exits"])}</p></div></div></div>')
-    cv, s = c["cv"], c["cv"]["sample"]
-    cv_rows = ""
-    for sec in s["sections"]:
-        rows = ""
-        for r in sec["rows"]:
-            right = f'<span>{esc(r["right"])}</span>' if r.get("right") else ""
-            sub = (f'<div class="cv__row cv__sub"><span>{esc(r["sub"])}</span><span>{esc(r.get("subright", ""))}</span></div>'
-                   if r.get("sub") else "")
-            bl = "".join(f"<li>{esc(b)}</li>" for b in r.get("bullets", []))
-            rows += f'<div class="cv__row"><b>{esc(r["left"])}</b>{right}</div>{sub}<ul>{bl}</ul>'
-        cv_rows += f'<div class="cv__sec"><h4 aria-level="3">{esc(sec["title"])}</h4>{rows}</div>'
+    cv = c["cv"]
+
+    def cv_sheet(s):
+        rows_html = ""
+        for sec in s["sections"]:
+            rows = ""
+            for r in sec["rows"]:
+                right = f'<span>{esc(r["right"])}</span>' if r.get("right") else ""
+                sub = (f'<div class="cv__row cv__sub"><span>{esc(r["sub"])}</span><span>{esc(r.get("subright", ""))}</span></div>'
+                       if r.get("sub") else "")
+                bl = "".join(f"<li>{esc(b)}</li>" for b in r.get("bullets", []))
+                rows += f'<div class="cv__row"><b>{esc(r["left"])}</b>{right}</div>{sub}<ul>{bl}</ul>'
+            rows_html += f'<div class="cv__sec"><h4 aria-level="3">{esc(sec["title"])}</h4>{rows}</div>'
+        return f'<p class="cv__name">{esc(s["name"])}</p><p class="cv__contact">{esc(s["contact"])}</p>{rows_html}'
+
+    cv_first = cv["templates"][0]["id"]
+    cv_chips = "".join(
+        f'<div class="dd__cgroup"><span class="cl__glabel" id="pw-cv-{g["id"]}-l">{esc(g["name"])}</span>'
+        f'<div class="filters" role="group" aria-labelledby="pw-cv-{g["id"]}-l">'
+        + "".join(f'<button type="button" class="chip" data-cv="{t["id"]}" aria-pressed="{"true" if t["id"] == cv_first else "false"}">{esc(t.get("chip", t["name"]))}</button>'
+                  for t in cv["templates"] if t["group"] == g["id"])
+        + "</div></div>" for g in cv["groups"])
+    cv_sheets = "".join(
+        f'<figure class="pw-cv" data-cv-body="{t["id"]}" aria-labelledby="pw-cv-c-{t["id"]}">'
+        f'<p class="pw-cv__name" id="pw-cv-c-{t["id"]}">{esc(t["name"])}</p>'
+        f'<ul class="pw-cv__notes">{"".join(f"<li>{esc(n)}</li>" for n in t["notes"])}</ul>'
+        f'<div class="cv" role="img" aria-label="Sample one-page CV: {esc(t["name"])}">{cv_sheet(t["sample"])}</div>'
+        f'<p class="pw-cv__edit"><a class="btn btn--ghost btn--sm" href="../cv-builder/?t={t["id"]}">Edit this template</a></p>'
+        f'<figcaption class="fr__src">Sample CV, {esc(t["name"].lower() if t["group"] != "country" else t["name"])}. Every name, firm and figure is an example.</figcaption></figure>'
+        for t in cv["templates"])
     cv_rules = "".join(f"<li>{esc(x)}</li>" for x in cv["rules"])
     n = c["networking"]
     steps = "".join(f"<li>{esc(x)}</li>" for x in n["steps"])
@@ -7313,12 +7341,10 @@ def careers_page():
         <ol class="ruled">{cv_rules}</ol>
       </section>
     </div>
-    <figure class="pw-cv">
-      <div class="cv" role="img" aria-label="Sample one-page CV with education, experience, leadership and skills sections">
-        <p class="cv__name">{esc(s["name"])}</p><p class="cv__contact">{esc(s["contact"])}</p>{cv_rows}
-      </div>
-      <figcaption class="fr__src">Sample CV. Every name, firm and figure is an example.</figcaption>
-    </figure>
+    <div class="pw-cvs">
+      <div class="dd__ctl pw-cv__ctl pw-js">{cv_chips}</div>
+      {cv_sheets}
+    </div>
     <div class="page__body pw__body">
       <section id="pw-net" aria-labelledby="pw-net-h">
         <h2 id="pw-net-h">Networking and cold emails</h2>
@@ -7396,6 +7422,10 @@ SEARCH_PAGE_TERMS = {
               "IB S&T offices internship programmes apply careers",
     "application-tracker/": "applications tracker deadlines status applied interview superday offer contacts notes "
                             "networking export",
+    "cv-builder/": "cv builder resume template one page pdf investment banking sales trading quant asset management "
+                   "hedge funds first year stem international career changer masters mba us uk europe export",
+    "division-test/": "division test quiz which division suits me career fit investment banking sales trading quant "
+                      "asset management equity research hedge funds recommendation",
     "chart-of-the-day/": "chart sectors volatility VIX currencies dollar commodities oil gold digital assets bitcoin "
                          "crypto global indices close note daily share",
     "market-history/": "S&P 500 history 1928 crash bear market drawdown recovery Great Depression 1929 Black Monday "
@@ -7595,6 +7625,8 @@ SEARCH_PAGES = [
     ("Interview simulator", "interview-simulator/", "Page"),
     ("Firms", "firms/", "Page"),
     ("Application tracker", "application-tracker/", "Page"),
+    ("Division test", "division-test/", "Page"),
+    ("CV builder", "cv-builder/", "Page"),
     ("The Lab", "lab/", "Page"),
     ("Simulators", "simulators/", "Page"),
     ("Options", "lab/options/", "Tools"),
@@ -7743,7 +7775,7 @@ def write_discovery(notes, library):
 # Section pages built in their own modules (tools/page_*.py), each returning
 # {output path: page HTML}: the Research and Careers sections added on 1 Nov 2026.
 PAGE_MODULES = (page_live_markets, page_chart_of_the_day, page_central_banks, page_recession_watch, page_market_history,
-                page_interview_simulator, page_firms, page_application_tracker, page_crypto, page_hedgefund)
+                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_cv_builder, page_crypto, page_hedgefund)
 
 
 def main():
@@ -7907,7 +7939,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "contact", "account", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "tools-map", "research-map", "markets", "live-markets",
              "hedge-fund-data", "404.html")
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.
@@ -7972,7 +8004,7 @@ def csp_policy(page_html):
     # no script of TradingView's, so only frame-src opens.
     framed = live or "assets/connections.js" in page_html
     # The account page (assets/account.js) calls Supabase, where the accounts are kept.
-    accounts = f" {SUPABASE_URL}" if "assets/account.js" in page_html or "assets/league-api.js" in page_html else ""
+    accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
     # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
     maps = sorted(set(re.findall(r"https://[a-z0-9.-]+", html.unescape(m.group(1))))

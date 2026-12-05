@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Proposal: Which division suits you?</title>
+<!-- Design proposal, 5 Dec 2026. Mock only: not linked from any real page, nothing is sent or saved.
+     The owner asked for a test, for readers who are signed in, that recommends a division from their answers.
+     Questions and scoring are in data/division_quiz.json (copied into this page). Three screens: the start,
+     twelve questions one at a time, and the result over a horizon of light in the Careers map's electric blue.
+     To approve: the look, the blue as the test's own light (it is not a rise or a fall, so never red or green),
+     the sign-in gate, saving the result to the account, and where the test lives (see the notes at the foot). -->
+<style>
+@font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-2:#a3a8aa;--ink-3:#8a8f92;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--blue:120,185,255;--blue-2:60,140,255}
+*{box-sizing:border-box}
+html{background:#000}
+body{margin:0;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),#000 url("../../assets/space.webp") center top/cover fixed;min-height:100vh}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+h1,h2,p,ol,ul{margin:0}
+ol,ul{list-style:none;padding:0}
+:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 40px 96px}
+.crumbs{font-size:.8125rem;color:var(--ink-3)}
+.crumbs a{color:inherit}
+.lnk{color:var(--ink-2);text-decoration:underline 1px var(--rule-strong);text-underline-offset:.25em}
+.lnk:hover{color:var(--ink);text-decoration-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;height:48px;padding:0 26px;background:var(--ink);color:#000;font-weight:600;font-size:1rem;text-decoration:none;transition:background .15s}
+.btn:hover{background:#fff}
+.btn--line{background:none;color:var(--ink);border:1px solid var(--rule-strong);height:44px;font-size:.9375rem;font-weight:550}
+.btn--line:hover{background:none;border-color:var(--ink)}
+.read{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.mockbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:.8125rem;color:var(--ink-3);border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:8px}
+.mockbar button{border:1px solid var(--rule);padding:4px 10px}
+.mockbar button[aria-pressed="true"]{border-color:var(--ink);color:var(--ink)}
+
+/* Start */
+.start{padding:9vh 0 6vh;text-align:center;max-width:46rem;margin:0 auto}
+.start h1{font-size:clamp(2.75rem,7vw,5.5rem);font-weight:800;letter-spacing:-.05em;line-height:.95}
+.start .lede{font-size:clamp(1.0625rem,1.6vw,1.25rem);color:var(--ink-2);margin:22px auto 0;max-width:38ch}
+.start .meta{display:flex;justify-content:center;gap:22px;margin:22px 0 34px;font-size:.875rem;color:var(--ink-2)}
+.six{display:grid;grid-template-columns:repeat(6,1fr);gap:0;border-top:1px solid var(--rule-strong);margin-top:56px}
+.six li{padding:16px 10px 0;border-right:1px solid var(--rule);font-size:.875rem;color:var(--ink-2);text-align:left}
+.six li:last-child{border-right:0}
+.six b{display:block;color:var(--ink);font-weight:600;font-size:1rem;margin-bottom:4px}
+.gate{margin-top:6px;font-size:.875rem;color:var(--ink-3)}
+
+/* Question */
+.qs{padding:7vh 0 4vh;max-width:52rem;margin:0 auto}
+.marks{display:flex;gap:6px;margin-bottom:34px}
+.marks i{flex:1;height:2px;background:var(--rule-strong);transition:background .3s}
+.marks i.on{background:var(--ink)}
+.marks i.now{background:rgb(var(--blue));box-shadow:0 0 12px rgba(var(--blue),.8)}
+.qs h2{font-size:clamp(1.75rem,3.4vw,2.75rem);font-weight:300;letter-spacing:-.03em;line-height:1.12;margin:12px 0 30px;text-wrap:balance}
+.opts{border-top:1px solid var(--rule-strong)}
+.opt{display:grid;grid-template-columns:2.5rem 1fr auto;align-items:center;width:100%;text-align:left;padding:20px 4px;border-bottom:1px solid var(--rule);font-size:1.125rem;color:var(--ink-2);transition:color .15s,padding .2s}
+.opt span:first-child{font-size:.875rem;font-weight:600;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.opt:hover,.opt:focus-visible{color:var(--ink);padding-left:10px}
+.opt:focus-visible{outline:none;box-shadow:inset 2px 0 0 rgb(var(--blue))}
+.opt[aria-pressed="true"]{color:var(--ink)}
+.opt[aria-pressed="true"] span:first-child{color:rgb(var(--blue))}
+.opt .tick{width:10px;height:10px;border-radius:50%;background:rgb(var(--blue));box-shadow:0 0 14px rgba(var(--blue),.9);opacity:0;transition:opacity .2s}
+.opt[aria-pressed="true"] .tick{opacity:1}
+.qnav{display:flex;justify-content:space-between;align-items:center;margin-top:28px;font-size:.875rem;color:var(--ink-3)}
+.qin{animation:qin .32s cubic-bezier(.2,.7,.2,1)}
+@keyframes qin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Result */
+.res{padding:6vh 0 0}
+.hero{position:relative;text-align:center;padding:40px 0 70px;overflow:hidden}
+.hero::before{content:"";position:absolute;left:-15%;right:-15%;bottom:0;height:220px;background:radial-gradient(55% 100% at 50% 100%,rgba(var(--blue),.42),rgba(var(--blue-2),.12) 55%,transparent 78%);pointer-events:none}
+.hero::after{content:"";position:absolute;left:8%;right:8%;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(var(--blue),.9),transparent)}
+.hero>*{position:relative}
+.hero h1{font-size:clamp(3rem,9vw,7.5rem);font-weight:800;letter-spacing:-.055em;line-height:.92;text-wrap:balance}
+.hero .sub{font-size:clamp(1.0625rem,1.6vw,1.25rem);color:var(--ink-2);max-width:46ch;margin:22px auto 0}
+.hero .match{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:300;letter-spacing:-.02em;margin-top:18px;font-variant-numeric:tabular-nums}
+.row{display:grid;grid-template-columns:3fr 9fr;gap:clamp(32px,5vw,96px);padding:40px 0;border-top:1px solid var(--rule-strong)}
+.row h2{font-size:1.375rem;font-weight:600;letter-spacing:-.02em}
+.row h2 small{display:block;font-size:.875rem;font-weight:400;color:var(--ink-3);letter-spacing:0;margin-top:6px}
+.rank li{display:grid;grid-template-columns:12rem 1fr 3.5rem;gap:18px;align-items:center;padding:13px 0;border-bottom:1px solid var(--rule);font-size:1rem;color:var(--ink-2)}
+.rank li:first-child{color:var(--ink);font-weight:600}
+.rank .bar{display:block;height:2px;background:var(--rule);position:relative}
+.rank .bar i{position:absolute;left:0;right:0;top:0;bottom:0;background:rgba(var(--blue),.55);transform-origin:left;transform:scaleX(0);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.rank li:first-child .bar i{background:rgb(var(--blue));box-shadow:0 0 10px rgba(var(--blue),.8)}
+.rank .pct{text-align:right;font-variant-numeric:tabular-nums}
+.why li{padding:14px 0;border-bottom:1px solid var(--rule);font-size:1.0625rem;color:var(--ink-2)}
+.why li b{color:var(--ink);font-weight:500}
+.why .q{display:block;font-size:.8125rem;color:var(--ink-3);margin-bottom:2px}
+.next li a{display:grid;grid-template-columns:1fr auto;gap:16px;padding:16px 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none;font-size:1.125rem}
+.next li a small{display:block;font-size:.875rem;color:var(--ink-2);margin-top:2px}
+.next li a .arr{color:var(--ink-3);transition:transform .2s}
+.next li a:hover .arr{transform:translateX(3px);color:var(--ink)}
+.saved{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:.875rem;color:var(--ink-3);padding:28px 0;border-top:1px solid var(--rule-strong)}
+.notes{margin-top:72px;padding-top:20px;border-top:1px dashed var(--rule-strong);font-size:.875rem;color:var(--ink-3);max-width:70ch}
+.notes h2{font-size:.9375rem;color:var(--ink-2);margin-bottom:8px}
+.notes li{margin:6px 0;padding-left:14px;position:relative}
+.notes li::before{content:"–";position:absolute;left:0}
+@media (max-width:860px){
+  .wrap{padding:20px 20px 72px}
+  .six{grid-template-columns:repeat(2,1fr)}.six li{border-right:0;border-bottom:1px solid var(--rule);padding-bottom:14px}
+  .row{grid-template-columns:1fr;gap:18px;padding:32px 0}
+  .rank li{grid-template-columns:8.5rem 1fr 3rem;gap:12px;font-size:.9375rem}
+  .opt{font-size:1.0625rem;padding:18px 2px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="mockbar">Mock: <button type="button" data-auth="in" aria-pressed="true">Signed in</button><button type="button" data-auth="out" aria-pressed="false">Signed out</button><span>· Careers / Which division suits you?</span></div>
+  <p class="crumbs"><a href="#">Careers</a> / Division test</p>
+
+  <section class="start" id="s-start">
+    <h1>Which division suits you?</h1>
+    <p class="lede">Twelve questions about how you like to work. You get the division that fits you best, why, and where to start.</p>
+    <p class="meta"><span>12 questions</span><span>About 3 minutes</span><span id="savedline">Saved to your account</span></p>
+    <div id="go-in"><button type="button" class="btn" id="start">Start the test</button></div>
+    <div id="go-out" hidden><a class="btn" href="#">Sign in to take the test</a><p class="gate">Your result is kept with your account, so you can come back to it. <a class="lnk" href="#">Create an account</a></p></div>
+    <ol class="six" id="six"></ol>
+  </section>
+
+  <section class="qs" id="s-q" hidden aria-live="polite">
+    <div class="marks" id="marks" aria-hidden="true"></div>
+    <div id="qbody"></div>
+    <div class="qnav"><button type="button" class="lnk" id="back">Back</button><span id="keys"></span></div>
+  </section>
+
+  <section class="res" id="s-r" hidden>
+    <div class="hero">
+      <p class="read">Your division</p>
+      <h1 id="r-name"></h1>
+      <p class="sub" id="r-line"></p>
+      <p class="match" id="r-match"></p>
+    </div>
+    <div class="row"><h2>How the six compare<small>Share of the most each could score</small></h2><ol class="rank" id="r-rank"></ol></div>
+    <div class="row"><h2>Why<small>Your answers that pointed here most</small></h2><ul class="why" id="r-why"></ul></div>
+    <div class="row"><h2>Where to start<small>On Andra Markets</small></h2><ul class="next" id="r-next"></ul></div>
+    <div class="saved"><span>Saved to your account on 5 December 2026. A guide, not a verdict: try the work before you choose.</span><button type="button" class="btn btn--line" id="again">Take the test again</button></div>
+  </section>
+
+  <section class="notes">
+    <h2>For the owner to approve</h2>
+    <ul>
+      <li>Look: the start screen and the result follow the homepage (bold title, no boxes, ruled rows); the questions follow the thirty-second clock's type (300, large).</li>
+      <li>The light is the Careers map's electric blue, for the test alone. Match shares are not rises or falls, so they are never red or green.</li>
+      <li>Signed in only, as asked. The result is saved in the account itself (Supabase's own user data: division, the six shares, answers, date), so it needs no new table, and the Account page shows it with a link to take the test again.</li>
+      <li>Where it lives: Careers has six sections, the rule for every group. Choose: a seventh section, in place of one, or only on the Careers map, the Account page and Break into Wall Street.</li>
+      <li>Six divisions: the guide's five roles and Quant trading, the calendar's own division. Scoring: each division's points over the most it could score.</li>
+    </ul>
+  </section>
+</div>
+<script>
+var D = {"divisions": [{"id": "ib", "name": "Investment banking", "short": "IB", "line": "Advising companies on mergers, acquisitions and raising money: long projects, models and pitch books, and a clear ladder.", "guide": "break-into-wall-street/#pw-roles", "technicals": ["accounting", "valuation", "mergers-and-acquisitions", "lbo"], "calendar": "IB", "sim": "ib"}, {"id": "st", "name": "Sales and trading", "short": "S&T", "line": "Making markets for clients in equities, rates, credit, FX and commodities: fast decisions, live prices, people all day.", "guide": "break-into-wall-street/#pw-roles", "technicals": ["markets", "rates-and-the-fed", "brainteasers-and-mental-maths"], "calendar": "S&T", "sim": "st"}, {"id": "quant", "name": "Quant trading", "short": "Quant", "line": "Trading with models and code at a trading firm: probability, programming and many small edges.", "guide": "firms/#trading-and-quant", "technicals": ["brainteasers-and-mental-maths", "markets"], "calendar": "Quant", "sim": "st"}, {"id": "am", "name": "Asset management", "short": "AM", "line": "Investing clients' money for years: portfolios, research and patience, judged over the long run.", "guide": "break-into-wall-street/#pw-roles", "technicals": ["valuation", "stock-pitch", "markets"], "calendar": "AM", "sim": "am"}, {"id": "er", "name": "Equity research", "short": "ER", "line": "Covering a sector of listed companies: models, written research and a view on each stock, published.", "guide": "break-into-wall-street/#pw-roles", "technicals": ["accounting", "valuation", "stock-pitch"], "calendar": "ER", "sim": "am"}, {"id": "hf", "name": "Hedge funds", "short": "HF", "line": "Concentrated strategies with your own ideas on the line: deep research, conviction and results every month.", "guide": "break-into-wall-street/#pw-roles", "technicals": ["stock-pitch", "valuation", "markets"], "calendar": "AM", "sim": "am"}], "questions": [{"q": "Which part of a working day would you enjoy most?", "options": [{"t": "Building a model and a presentation that win a client's mandate", "w": {"ib": 3, "er": 1}}, {"t": "Reacting to the market as it moves, on the phone with clients", "w": {"st": 3}}, {"t": "Writing code that finds a small, repeatable edge", "w": {"quant": 3}}, {"t": "Digging into one company until you know it better than anyone", "w": {"er": 2, "hf": 2, "am": 1}}]}, {"q": "How do you prefer your work to be judged?", "options": [{"t": "A finished deal, after months of work", "w": {"ib": 3}}, {"t": "Profit and loss, every day", "w": {"st": 2, "quant": 2, "hf": 1}}, {"t": "Returns against a benchmark over years", "w": {"am": 3}}, {"t": "Whether my published calls turn out right", "w": {"er": 3, "hf": 1}}]}, {"q": "Under time pressure you are at your best when…", "options": [{"t": "Decisions take seconds and there is no time to second-guess", "w": {"st": 3, "quant": 1}}, {"t": "A deadline is tonight and the work has to be perfect", "w": {"ib": 3}}, {"t": "I have days to think, but the call is mine", "w": {"hf": 2, "am": 2}}, {"t": "Pressure comes in waves, such as earnings season", "w": {"er": 3}}]}, {"q": "Which subject did you enjoy most?", "options": [{"t": "Accounting and corporate finance", "w": {"ib": 2, "er": 2}}, {"t": "Economics and how markets react to news", "w": {"st": 2, "am": 1, "hf": 1}}, {"t": "Maths, statistics or computer science", "w": {"quant": 3, "st": 1}}, {"t": "Writing, history or anything with an argument to make", "w": {"er": 2, "am": 1, "hf": 1}}]}, {"q": "How much do you want to work with clients?", "options": [{"t": "A lot: I like persuading and building relationships", "w": {"ib": 2, "st": 2}}, {"t": "Some, to explain my views", "w": {"er": 2, "am": 2}}, {"t": "Little: I would rather think, research and decide", "w": {"hf": 3, "quant": 1}}, {"t": "Not at all: give me data and a problem", "w": {"quant": 3}}]}, {"q": "What kind of risk are you comfortable with?", "options": [{"t": "My own judgement on the line, with real money at stake", "w": {"hf": 3, "st": 1}}, {"t": "Many small bets with the odds slightly in my favour", "w": {"quant": 3, "st": 1}}, {"t": "Careful, diversified decisions over years", "w": {"am": 3}}, {"t": "Little market risk: I would rather advise", "w": {"ib": 3, "er": 1}}]}, {"q": "Which of these would you rather do on a Sunday afternoon?", "options": [{"t": "Read a company's annual report", "w": {"er": 2, "hf": 2, "am": 1}}, {"t": "Play poker or a strategy game", "w": {"quant": 2, "st": 2}}, {"t": "Follow a takeover battle in the news", "w": {"ib": 3}}, {"t": "Read about the economy and where rates are going", "w": {"am": 2, "st": 1, "hf": 1}}]}, {"q": "What does a good career path look like to you?", "options": [{"t": "A clear ladder: analyst, associate, vice president, managing director", "w": {"ib": 3}}, {"t": "Getting my own book or portfolio as soon as I can", "w": {"st": 2, "hf": 2}}, {"t": "Becoming the expert on one sector", "w": {"er": 3, "am": 1}}, {"t": "Building better models and systems every year", "w": {"quant": 3}}]}, {"q": "Which hours suit you better?", "options": [{"t": "An early start at 6:30, but evenings mostly free", "w": {"st": 3, "quant": 1}}, {"t": "Long and unpredictable hours, if the work matters", "w": {"ib": 3}}, {"t": "Steady hours, with busy weeks around results", "w": {"er": 2, "am": 2}}, {"t": "Whatever it takes when markets move", "w": {"hf": 3}}]}, {"q": "How do you like to work?", "options": [{"t": "In a team with a clear structure and seniors to learn from", "w": {"ib": 3, "er": 1}}, {"t": "On a busy floor, with noise and quick exchanges", "w": {"st": 3}}, {"t": "Alone or in a small team, deep in a problem", "w": {"quant": 2, "hf": 2}}, {"t": "In a calm team that debates ideas", "w": {"am": 3, "er": 1}}]}, {"q": "When you are wrong, you would rather find out…", "options": [{"t": "At once, so I can cut it and move on", "w": {"st": 3, "quant": 2}}, {"t": "After a careful review, with time to learn why", "w": {"am": 2, "er": 2}}, {"t": "Before the client does, in a check of my own work", "w": {"ib": 3}}, {"t": "From the market, and I will defend my view until the facts change", "w": {"hf": 3}}]}, {"q": "Which of these have you already done?", "options": [{"t": "Built a three-statement model or a DCF", "w": {"ib": 2, "er": 2}}, {"t": "Kept a portfolio or a trading log", "w": {"hf": 2, "am": 2, "st": 1}}, {"t": "Written code to analyse data", "w": {"quant": 3}}, {"t": "Written a stock pitch or an investment note", "w": {"er": 2, "hf": 2, "am": 1}}, {"t": "None of these yet", "w": {}}]}]};
+var BASE = "../../";
+var ans = [], qi = 0;
+var $ = function (id) { return document.getElementById(id); };
+var div = {}; D.divisions.forEach(function (d) { div[d.id] = d; });
+var max = {}; D.divisions.forEach(function (d) { max[d.id] = D.questions.reduce(function (s, q) { return s + Math.max.apply(null, q.options.map(function (o) { return o.w[d.id] || 0; })); }, 0); });
+$("six").innerHTML = D.divisions.map(function (d) { return "<li><b>" + d.short + "</b>" + d.name + "</li>"; }).join("");
+document.querySelectorAll("[data-auth]").forEach(function (b) { b.onclick = function () {
+  document.querySelectorAll("[data-auth]").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+  var inn = b.dataset.auth === "in"; $("go-in").hidden = !inn; $("go-out").hidden = inn; $("savedline").hidden = !inn; show("s-start"); }; });
+function show(id) { ["s-start", "s-q", "s-r"].forEach(function (s) { $(s).hidden = s !== id; }); window.scrollTo(0, 0); }
+function marks() { $("marks").innerHTML = D.questions.map(function (_, i) { return '<i class="' + (i < qi ? "on" : i === qi ? "now" : "") + '"></i>'; }).join(""); }
+function ask() {
+  var q = D.questions[qi]; marks();
+  $("qbody").innerHTML = '<div class="qin"><p class="read">Question ' + (qi + 1) + " of " + D.questions.length + "</p><h2>" + q.q + '</h2><div class="opts">' +
+    q.options.map(function (o, i) { return '<button type="button" class="opt" data-i="' + i + '" aria-pressed="' + (ans[qi] === i) + '"><span>' + (i + 1) + "</span><span>" + o.t + '</span><span class="tick"></span></button>'; }).join("") + "</div></div>";
+  $("qbody").querySelectorAll(".opt").forEach(function (b) { b.onclick = function () { pick(+b.dataset.i); }; });
+  $("keys").textContent = "Keys 1 to " + q.options.length + " choose an answer";
+  $("back").style.visibility = qi ? "visible" : "hidden";
+  var f = $("qbody").querySelector(".opt"); if (f) f.focus({ preventScroll: true });
+}
+function pick(i) {
+  ans[qi] = i; $("qbody").querySelectorAll(".opt").forEach(function (b) { b.setAttribute("aria-pressed", +b.dataset.i === i); });
+  setTimeout(function () { if (qi < D.questions.length - 1) { qi++; ask(); } else result(); }, 260);
+}
+function result() {
+  var pts = {}; D.divisions.forEach(function (d) { pts[d.id] = 0; });
+  ans.forEach(function (a, i) { var w = D.questions[i].options[a].w; for (var k in w) pts[k] += w[k]; });
+  var share = D.divisions.map(function (d) { return { d: d, s: Math.round(100 * pts[d.id] / max[d.id]) }; }).sort(function (a, b) { return b.s - a.s; });
+  var top = share[0].d, sec = share[1];
+  $("r-name").textContent = top.name;
+  $("r-line").textContent = top.line;
+  $("r-match").textContent = share[0].s + "% match · close second: " + sec.d.name + ", " + sec.s + "%";
+  $("r-rank").innerHTML = share.map(function (x) { return '<li><span>' + x.d.name + '</span><span class="bar"><i style="transform:scaleX(0)" data-s="' + x.s / 100 + '"></i></span><span class="pct">' + x.s + "%</span></li>"; }).join("");
+  var why = ans.map(function (a, i) { return { i: i, w: D.questions[i].options[a].w[top.id] || 0 }; }).filter(function (x) { return x.w; }).sort(function (a, b) { return b.w - a.w; }).slice(0, 3);
+  $("r-why").innerHTML = why.map(function (x) { var q = D.questions[x.i]; return '<li><span class="q">' + q.q + "</span><b>" + q.options[ans[x.i]].t + "</b></li>"; }).join("");
+  var tech = top.technicals.map(function (t) { return t.replace(/-/g, " ").replace(/^./, function (c) { return c.toUpperCase(); }); });
+  $("r-next").innerHTML = [
+    [top.name + " in the guide", "What the job is, a typical day, who it suits and where it leads", BASE + top.guide],
+    ["Technical preparation", tech.join(", "), BASE + "break-into-wall-street/technicals/" + top.technicals[0] + "/"],
+    ["A mock interview on the " + top.short + " track", "Timed, answered aloud, scored by topic", BASE + "interview-simulator/"],
+    ["When firms open " + top.short + " applications", "The Recruiting calendar, filtered to " + top.calendar, BASE + "recruiting-calendar/"],
+    ["Then " + sec.d.name.toLowerCase(), "Your close second, in the guide", BASE + sec.d.guide]
+  ].map(function (n) { return '<li><a href="' + n[2] + '"><span>' + n[0] + "<small>" + n[1] + '</small></span><span class="arr" aria-hidden="true">→</span></a></li>'; }).join("");
+  show("s-r");
+  requestAnimationFrame(function () { requestAnimationFrame(function () { document.querySelectorAll("#r-rank i").forEach(function (i, k) { setTimeout(function () { i.style.transform = "scaleX(" + i.dataset.s + ")"; }, 80 * k); }); }); });
+}
+$("start").onclick = function () { ans = []; qi = 0; show("s-q"); ask(); };
+$("again").onclick = function () { ans = []; qi = 0; show("s-q"); ask(); };
+$("back").onclick = function () { if (qi) { qi--; ask(); } };
+document.addEventListener("keydown", function (e) { if ($("s-q").hidden) return; var n = +e.key; if (n >= 1 && n <= D.questions[qi].options.length) pick(n - 1); });
+</script>
+</body>
+</html>

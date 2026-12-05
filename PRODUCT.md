@@ -79,7 +79,8 @@ record. The daily note is one module among others, not the centrepiece.
   30 Oct 2026; renamed from Path to Wall Street, `careers/` redirects): a
   guide for students entering IB, S&T, asset management, equity research and
   hedge funds, especially from non-target universities and outside the US:
-  the roles, a one-page CV, networking with email
+  the roles, a one-page CV with thirteen sample CVs (by division, profile and
+  country), networking with 22 email
   templates, technical preparation, visas, certifications and resources. Its
   text lives in `data/path_to_wall_street.json`; it shows its "Last reviewed"
   date and is reviewed each quarter. The owner approved publishing after
@@ -87,7 +88,7 @@ record. The daily note is one module among others, not the centrepiece.
   - Recruiting calendar (`recruiting-calendar/`, owner-approved preview,
     30 Oct 2026; replaced the timeline by academic year; its own section of
     the Careers menu since 1 Nov 2026, owner: it left the guide, and
-    `break-into-wall-street/recruiting-calendar/` redirects): US only (owner's choice), about 40 banks, boutiques, asset managers,
+    `break-into-wall-street/recruiting-calendar/` redirects): US only (owner's choice), about 70 banks, boutiques, asset managers,
     hedge funds and trading firms, by date and by firm, from
     `data/recruiting_calendar.json`. No free source lists firms' dates and the
     aggregators' terms forbid reuse, so the file is kept by hand from each
@@ -102,11 +103,23 @@ record. The daily note is one module among others, not the centrepiece.
     know, a worked example, practice cards whose progress stays in the
     browser, and common mistakes; Brainteasers adds a timed mental maths drill.
     Content in `data/technicals/`, reviewed before publishing.
-- Firms (`firms/`, owner-approved sketch, 1 Nov 2026): the ~40 firms of the
+- Firms (`firms/`, owner-approved sketch, 1 Nov 2026): the ~70 firms of the
   Recruiting calendar with their type, the divisions and US offices their
   programmes name, and each programme's window and apply link, from
   `data/recruiting_calendar.json` only. Type chips use the calendar's own
   groups (Banks, Boutiques, Asset managers, Hedge funds, Trading and quant).
+- Division test (`division-test/`, owner-approved mock and build, 5 Dec 2026):
+  twelve questions on how the reader likes to work that recommend one of six
+  divisions (IB, S&T, Quant trading, AM, ER, hedge funds), with the reasons and
+  where to start on the site. Signed-in readers only; the result is kept in
+  their account (Supabase Auth user data) and shown on the account page. Linked
+  from the account page and the Careers map, not the menu. A guide, not a verdict.
+- CV builder (`cv-builder/`, owner-approved mock and build, 5 Dec 2026): the
+  reader writes a one-page CV from any of the guide's thirteen sample CVs (or
+  blank), sees it on the page as they type with a one-page meter and line checks,
+  and prints it to PDF (US Letter or A4). Kept in the browser's localStorage
+  (`andra-cv`) and never sent. Linked from each sample CV in the guide (Edit this
+  template), the Careers map and the account page, not the menu.
 - Application tracker (`application-tracker/`, owner-approved sketch, 1 Nov
   2026): the reader's applications (calendar programmes or their own), status,
   deadlines, next step, contacts and notes, kept in the browser's localStorage

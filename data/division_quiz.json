@@ -1,0 +1,74 @@
+{
+  "about": "Hand-kept for the division test of Careers (owner's request, 5 Dec 2026; the page waits for the owner's approval of its look). Twelve questions; each option gives points to one or more divisions (0 to 3). Each division's points are divided by the most it could score, so a division with more chances to score is not favoured; the highest share is recommended, the second is shown as an alternative, and each reason line is the option the reader picked that gave the winner most points. A guide, not a verdict: it says so on the page. New text: the owner reviews it before publishing.",
+  "divisions": [
+    {"id": "ib", "name": "Investment banking", "short": "IB", "line": "Advising companies on mergers, acquisitions and raising money: long projects, models and pitch books, and a clear ladder.", "guide": "break-into-wall-street/#pw-roles", "technicals": ["accounting", "valuation", "mergers-and-acquisitions", "lbo"], "calendar": "IB", "sim": "ib"},
+    {"id": "st", "name": "Sales and trading", "short": "S&T", "line": "Making markets for clients in equities, rates, credit, FX and commodities: fast decisions, live prices, people all day.", "guide": "break-into-wall-street/#pw-roles", "technicals": ["markets", "rates-and-the-fed", "brainteasers-and-mental-maths"], "calendar": "S&T", "sim": "st"},
+    {"id": "quant", "name": "Quant trading", "short": "Quant", "line": "Trading with models and code at a trading firm: probability, programming and many small edges.", "guide": "firms/#trading-and-quant", "technicals": ["brainteasers-and-mental-maths", "markets"], "calendar": "Quant", "sim": "st"},
+    {"id": "am", "name": "Asset management", "short": "AM", "line": "Investing clients' money for years: portfolios, research and patience, judged over the long run.", "guide": "break-into-wall-street/#pw-roles", "technicals": ["valuation", "stock-pitch", "markets"], "calendar": "AM", "sim": "am"},
+    {"id": "er", "name": "Equity research", "short": "ER", "line": "Covering a sector of listed companies: models, written research and a view on each stock, published.", "guide": "break-into-wall-street/#pw-roles", "technicals": ["accounting", "valuation", "stock-pitch"], "calendar": "ER", "sim": "am"},
+    {"id": "hf", "name": "Hedge funds", "short": "HF", "line": "Concentrated strategies with your own ideas on the line: deep research, conviction and results every month.", "guide": "break-into-wall-street/#pw-roles", "technicals": ["stock-pitch", "valuation", "markets"], "calendar": "AM", "sim": "am"}
+  ],
+  "questions": [
+    {"q": "Which part of a working day would you enjoy most?", "options": [
+      {"t": "Building a model and a presentation that win a client's mandate", "w": {"ib": 3, "er": 1}},
+      {"t": "Reacting to the market as it moves, on the phone with clients", "w": {"st": 3}},
+      {"t": "Writing code that finds a small, repeatable edge", "w": {"quant": 3}},
+      {"t": "Digging into one company until you know it better than anyone", "w": {"er": 2, "hf": 2, "am": 1}}]},
+    {"q": "How do you prefer your work to be judged?", "options": [
+      {"t": "A finished deal, after months of work", "w": {"ib": 3}},
+      {"t": "Profit and loss, every day", "w": {"st": 2, "quant": 2, "hf": 1}},
+      {"t": "Returns against a benchmark over years", "w": {"am": 3}},
+      {"t": "Whether my published calls turn out right", "w": {"er": 3, "hf": 1}}]},
+    {"q": "Under time pressure you are at your best when…", "options": [
+      {"t": "Decisions take seconds and there is no time to second-guess", "w": {"st": 3, "quant": 1}},
+      {"t": "A deadline is tonight and the work has to be perfect", "w": {"ib": 3}},
+      {"t": "I have days to think, but the call is mine", "w": {"hf": 2, "am": 2}},
+      {"t": "Pressure comes in waves, such as earnings season", "w": {"er": 3}}]},
+    {"q": "Which subject did you enjoy most?", "options": [
+      {"t": "Accounting and corporate finance", "w": {"ib": 2, "er": 2}},
+      {"t": "Economics and how markets react to news", "w": {"st": 2, "am": 1, "hf": 1}},
+      {"t": "Maths, statistics or computer science", "w": {"quant": 3, "st": 1}},
+      {"t": "Writing, history or anything with an argument to make", "w": {"er": 2, "am": 1, "hf": 1}}]},
+    {"q": "How much do you want to work with clients?", "options": [
+      {"t": "A lot: I like persuading and building relationships", "w": {"ib": 2, "st": 2}},
+      {"t": "Some, to explain my views", "w": {"er": 2, "am": 2}},
+      {"t": "Little: I would rather think, research and decide", "w": {"hf": 3, "quant": 1}},
+      {"t": "Not at all: give me data and a problem", "w": {"quant": 3}}]},
+    {"q": "What kind of risk are you comfortable with?", "options": [
+      {"t": "My own judgement on the line, with real money at stake", "w": {"hf": 3, "st": 1}},
+      {"t": "Many small bets with the odds slightly in my favour", "w": {"quant": 3, "st": 1}},
+      {"t": "Careful, diversified decisions over years", "w": {"am": 3}},
+      {"t": "Little market risk: I would rather advise", "w": {"ib": 3, "er": 1}}]},
+    {"q": "Which of these would you rather do on a Sunday afternoon?", "options": [
+      {"t": "Read a company's annual report", "w": {"er": 2, "hf": 2, "am": 1}},
+      {"t": "Play poker or a strategy game", "w": {"quant": 2, "st": 2}},
+      {"t": "Follow a takeover battle in the news", "w": {"ib": 3}},
+      {"t": "Read about the economy and where rates are going", "w": {"am": 2, "st": 1, "hf": 1}}]},
+    {"q": "What does a good career path look like to you?", "options": [
+      {"t": "A clear ladder: analyst, associate, vice president, managing director", "w": {"ib": 3}},
+      {"t": "Getting my own book or portfolio as soon as I can", "w": {"st": 2, "hf": 2}},
+      {"t": "Becoming the expert on one sector", "w": {"er": 3, "am": 1}},
+      {"t": "Building better models and systems every year", "w": {"quant": 3}}]},
+    {"q": "Which hours suit you better?", "options": [
+      {"t": "An early start at 6:30, but evenings mostly free", "w": {"st": 3, "quant": 1}},
+      {"t": "Long and unpredictable hours, if the work matters", "w": {"ib": 3}},
+      {"t": "Steady hours, with busy weeks around results", "w": {"er": 2, "am": 2}},
+      {"t": "Whatever it takes when markets move", "w": {"hf": 3}}]},
+    {"q": "How do you like to work?", "options": [
+      {"t": "In a team with a clear structure and seniors to learn from", "w": {"ib": 3, "er": 1}},
+      {"t": "On a busy floor, with noise and quick exchanges", "w": {"st": 3}},
+      {"t": "Alone or in a small team, deep in a problem", "w": {"quant": 2, "hf": 2}},
+      {"t": "In a calm team that debates ideas", "w": {"am": 3, "er": 1}}]},
+    {"q": "When you are wrong, you would rather find out…", "options": [
+      {"t": "At once, so I can cut it and move on", "w": {"st": 3, "quant": 2}},
+      {"t": "After a careful review, with time to learn why", "w": {"am": 2, "er": 2}},
+      {"t": "Before the client does, in a check of my own work", "w": {"ib": 3}},
+      {"t": "From the market, and I will defend my view until the facts change", "w": {"hf": 3}}]},
+    {"q": "Which of these have you already done?", "options": [
+      {"t": "Built a three-statement model or a DCF", "w": {"ib": 2, "er": 2}},
+      {"t": "Kept a portfolio or a trading log", "w": {"hf": 2, "am": 2, "st": 1}},
+      {"t": "Written code to analyse data", "w": {"quant": 3}},
+      {"t": "Written a stock pitch or an investment note", "w": {"er": 2, "hf": 2, "am": 1}},
+      {"t": "None of these yet", "w": {}}]}
+  ]
+}
