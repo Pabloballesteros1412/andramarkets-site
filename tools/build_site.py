@@ -65,6 +65,7 @@ import page_interview_simulator  # noqa: E402
 import page_firms  # noqa: E402
 import page_application_tracker  # noqa: E402
 import page_division_test  # noqa: E402
+import page_cv_builder  # noqa: E402
 import page_hedgefund  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -1898,6 +1899,8 @@ CAREERS_MAP = (
     # On the map and the account page, not in the menu (owner, 5 Dec 2026).
     ("division-test", "Division test", "division-test/",
      (("Twelve questions", "division-test/"), ("Six divisions", "division-test/#dv-title"))),
+    ("cv-builder", "CV builder", "cv-builder/",
+     (("Templates", "cv-builder/"), ("One-page meter", "cv-builder/#cvb-how"))),
 )
 
 
@@ -4447,7 +4450,7 @@ def account_page():
     things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
         ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
         ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
-        ("Division test", "division-test/")))
+        ("Division test", "division-test/"), ("CV builder", "cv-builder/")))
     year = dt.datetime.now(dt.timezone.utc).year
     return shell(
         title="Sign in: Andra Markets",
@@ -7284,6 +7287,7 @@ def careers_page():
         f'<p class="pw-cv__name" id="pw-cv-c-{t["id"]}">{esc(t["name"])}</p>'
         f'<ul class="pw-cv__notes">{"".join(f"<li>{esc(n)}</li>" for n in t["notes"])}</ul>'
         f'<div class="cv" role="img" aria-label="Sample one-page CV: {esc(t["name"])}">{cv_sheet(t["sample"])}</div>'
+        f'<p class="pw-cv__edit"><a class="btn btn--ghost btn--sm" href="../cv-builder/?t={t["id"]}">Edit this template</a></p>'
         f'<figcaption class="fr__src">Sample CV, {esc(t["name"].lower() if t["group"] != "country" else t["name"])}. Every name, firm and figure is an example.</figcaption></figure>'
         for t in cv["templates"])
     cv_rules = "".join(f"<li>{esc(x)}</li>" for x in cv["rules"])
@@ -7418,6 +7422,8 @@ SEARCH_PAGE_TERMS = {
               "IB S&T offices internship programmes apply careers",
     "application-tracker/": "applications tracker deadlines status applied interview superday offer contacts notes "
                             "networking export",
+    "cv-builder/": "cv builder resume template one page pdf investment banking sales trading quant asset management "
+                   "hedge funds first year stem international career changer masters mba us uk europe export",
     "division-test/": "division test quiz which division suits me career fit investment banking sales trading quant "
                       "asset management equity research hedge funds recommendation",
     "chart-of-the-day/": "chart sectors volatility VIX currencies dollar commodities oil gold digital assets bitcoin "
@@ -7620,6 +7626,7 @@ SEARCH_PAGES = [
     ("Firms", "firms/", "Page"),
     ("Application tracker", "application-tracker/", "Page"),
     ("Division test", "division-test/", "Page"),
+    ("CV builder", "cv-builder/", "Page"),
     ("The Lab", "lab/", "Page"),
     ("Simulators", "simulators/", "Page"),
     ("Options", "lab/options/", "Tools"),
@@ -7768,7 +7775,7 @@ def write_discovery(notes, library):
 # Section pages built in their own modules (tools/page_*.py), each returning
 # {output path: page HTML}: the Research and Careers sections added on 1 Nov 2026.
 PAGE_MODULES = (page_live_markets, page_chart_of_the_day, page_central_banks, page_recession_watch, page_market_history,
-                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_crypto, page_hedgefund)
+                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_cv_builder, page_crypto, page_hedgefund)
 
 
 def main():
@@ -7932,7 +7939,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "contact", "account", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "tools-map", "research-map", "markets", "live-markets",
              "hedge-fund-data", "404.html")
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.

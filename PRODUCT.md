@@ -114,6 +114,12 @@ record. The daily note is one module among others, not the centrepiece.
   where to start on the site. Signed-in readers only; the result is kept in
   their account (Supabase Auth user data) and shown on the account page. Linked
   from the account page and the Careers map, not the menu. A guide, not a verdict.
+- CV builder (`cv-builder/`, owner-approved mock and build, 5 Dec 2026): the
+  reader writes a one-page CV from any of the guide's thirteen sample CVs (or
+  blank), sees it on the page as they type with a one-page meter and line checks,
+  and prints it to PDF (US Letter or A4). Kept in the browser's localStorage
+  (`andra-cv`) and never sent. Linked from each sample CV in the guide (Edit this
+  template), the Careers map and the account page, not the menu.
 - Application tracker (`application-tracker/`, owner-approved sketch, 1 Nov
   2026): the reader's applications (calendar programmes or their own), status,
   deadlines, next step, contacts and notes, kept in the browser's localStorage

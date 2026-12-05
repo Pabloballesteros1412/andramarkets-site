@@ -489,6 +489,15 @@ Twelve questions that recommend one of six divisions (the guide's five roles and
 - **Colour:** the Careers map's electric blue (`120,185,255`) is the test's own light. A match is not a rise or a fall: never red or green.
 - **Account:** the result is kept in the account's own user data (Supabase Auth, `division_test`: division, shares, answers, date); the account page shows "Your division [name] n% match" linking the test. A returning reader sees their saved result first.
 
+### CV builder (`cv-builder/`; owner-approved mock and build, 5 Dec 2026: docs/proposals/cv-builder.html)
+Write a one-page CV from the guide's thirteen sample CVs, see it as you type and print it to PDF (`tools/page_cv_builder.py`, `assets/cv-builder.js`, `assets/cv-builder.css`). Linked from "Edit this template" under each sample in Break into Wall Street, the Careers map and the account page; not in the menu.
+- **Head:** crumbs to Break into Wall Street, centred title `clamp(2.25rem, 5vw, 3.75rem)`/700, lede; "Start from" over the templates as underlined text chips (one row, wrapping) and "Or start blank". A template that would replace the reader's own words asks first, in a line under the chips: "Replace it" or "Keep mine".
+- **Work:** the form left (5fr), the sheet right (7fr, sticky). The form is the account page's fields: a label in ink-3 over a line, no boxes; sections under a `--rule-strong` rule, entries under a `--rule` one; "Add an entry", "Remove entry", "Remove section" as underlined text, "Add a section" a ghost button. On phones (960px and below) Edit and Preview tabs.
+- **Sheet:** white paper in black Inter (US Letter 816 x 1056px or A4 794 x 1123px, scaled to the column), the guide's sample layout. Above it the meter: "Fits on one page · n% used" or "n lines over one page · cut or tighten", with a 2px bar (dashed when over). A dashed grey line marks the page end; it is not printed.
+- **Checks:** under each entry, in ink-3: no number, does not start with a verb, longer than two lines. A check is not a rise or a fall: never red or green.
+- **PDF:** Export PDF prints the sheet alone (`@page` margin 0, the chosen paper), with the reader's name as the document title.
+- **Kept:** in the browser only (localStorage `andra-cv`), never sent; "Delete it" asks once more before it removes it.
+
 ### World markets (`world/`)
 Fifty markets on eight measures (twenty-five until 13 Nov 2026), from `tools/world_data.py` (see README, World markets data); `assets/world.js` draws the comparison. The dashboard page grid.
 - **Head:** page title "World markets", lede, "Yahoo Finance, OECD, World Bank, IMF. Updated [date, time] ET." in the note meta style. No crumbs.
