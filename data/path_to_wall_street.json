@@ -103,6 +103,120 @@
         "name": "Thank you",
         "subject": "Thank you, [Name]",
         "body": "Dear [Name],\n\nThank you for your time today. Your advice on [specific point] was especially useful, and I will [action you will take].\n\nI will keep you posted on my applications.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "linkedin",
+        "name": "LinkedIn note",
+        "subject": "(Connection request, 300 characters)",
+        "body": "Hi [Name], I am a [year] [degree] student at [University] preparing for [role] applications. Your move from [previous role or university] to [team] at [Firm] caught my eye. Would you be open to a 15-minute call? Thank you, [Your name]"
+      },
+      {
+        "id": "linkedin-after",
+        "name": "LinkedIn after connecting",
+        "subject": "Thank you for connecting, [Name]",
+        "body": "Dear [Name],\n\nThank you for accepting my request. I am a [year] student at [University] focused on [role], and I would value fifteen minutes to hear how you approached recruiting and what [team] looks for in an intern.\n\nIf a call is easier in the next two weeks, I am happy to work around your schedule. If not, a line of advice by message would be just as welcome.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "country",
+        "name": "Same country",
+        "subject": "[Country] student interested in [team] at [Firm]",
+        "body": "Dear [Name],\n\nI am a [year] student from [Country], studying [degree] at [University]. I saw that you also started in [Country] before joining [Firm] in [City], and I would be grateful to hear how you made that move, in particular how you handled [visa, recruiting from abroad, or another specific point].\n\nWould fifteen minutes in the next two weeks suit you? I can adapt to your time zone.\n\nKind regards,\n[Your name]\n[LinkedIn]"
+      },
+      {
+        "id": "event",
+        "name": "After an event",
+        "subject": "Following up from [event name]",
+        "body": "Dear [Name],\n\nThank you for speaking at [event name] on [day]. Your point about [specific point] stayed with me, especially as I am preparing for [role] applications this cycle.\n\nI would be grateful for fifteen minutes to ask two or three questions about [team] at [Firm]. Would a short call in the coming weeks be possible?\n\nKind regards,\n[Your name]\n[University], [year]"
+      },
+      {
+        "id": "referral",
+        "name": "Introduced by someone",
+        "subject": "[Mutual contact] suggested I get in touch",
+        "body": "Dear [Name],\n\n[Mutual contact], whom I met through [how you know them], suggested I write to you. I am a [year] student at [University] applying for [role], and [Mutual contact] mentioned that you know [team or topic] well.\n\nWould you have fifteen minutes for a call in the next two weeks? I would like to hear how you see the role and what makes an intern stand out.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "ask-intro",
+        "name": "Asking for an introduction",
+        "subject": "A small request",
+        "body": "Dear [Name],\n\nThank you again for your help with [earlier advice]. I am now focusing on [team] at [Firm], and I noticed you are connected with [Contact]. Would you feel comfortable introducing me? I have written a short note below that you are welcome to forward or change.\n\n\"[Your name] is a [year] student at [University] preparing for [role]. They would value fifteen minutes to learn about [team].\"\n\nIf it is not convenient, I completely understand.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "follow-up",
+        "name": "No reply after a week",
+        "subject": "Re: [original subject]",
+        "body": "Dear [Name],\n\nI wanted to follow up on my note below, in case it was lost in a busy week. I would still value fifteen minutes to hear about [team] at [Firm], at any time that suits you.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "update",
+        "name": "Keeping in touch",
+        "subject": "An update since we spoke",
+        "body": "Dear [Name],\n\nWhen we spoke in [month], you suggested I [their advice]. I did, and [result: an application sent, a course finished, a stock pitch written]. Thank you again: it made a real difference.\n\nI am now [next step]. I hope [something they mentioned] went well.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "applied",
+        "name": "Before or after applying",
+        "subject": "My application for [programme] at [Firm]",
+        "body": "Dear [Name],\n\nThank you again for our conversation in [month]. I wanted to let you know that I have applied for the [programme] at [Firm], reference [number if any]. Our call confirmed that [team] is where I want to start, especially [specific point].\n\nI am not asking for anything more; I only wanted to keep you informed.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "interview-thanks",
+        "name": "After an interview",
+        "subject": "Thank you for today's interview",
+        "body": "Dear [Name],\n\nThank you for taking the time to interview me today for the [programme]. I enjoyed our discussion of [specific topic], and it made me even more keen to join [team].\n\nPlease let me know if I can provide anything else.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "superday-thanks",
+        "name": "After a superday",
+        "subject": "Thank you for [day]",
+        "body": "Dear [Name],\n\nThank you for meeting me at [Firm]'s superday on [day]. I appreciated your questions on [topic], and I came away with a clearer view of how [team] works day to day.\n\nWhatever the outcome, it was a valuable experience. I hope to have the chance to work with you.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "recruiter",
+        "name": "To a campus recruiter",
+        "subject": "Question about [programme] at [Firm]",
+        "body": "Dear [Name],\n\nI am a [year] student at [University] planning to apply for the [programme]. I could not find the answer on the careers site to one question: [your question, such as whether students from outside the US are eligible or whether you can apply to two divisions].\n\nThank you for your help.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "offer-thanks",
+        "name": "After an offer",
+        "subject": "Thank you",
+        "body": "Dear [Name],\n\nI am pleased to share that I have accepted an offer to join [team] at [Firm] as a [role] in [season and year]. Your advice on [specific point] played a real part, and I wanted to thank you personally.\n\nI hope our paths cross again, and please let me know if I can ever return the favour.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "rejection",
+        "name": "After a rejection",
+        "subject": "Thank you, and a request for feedback",
+        "body": "Dear [Name],\n\nThank you for letting me know about the decision on the [programme]. I am disappointed, but I valued the process and the chance to meet the team.\n\nIf you have any feedback on where I could improve, I would be very grateful; I plan to apply again next cycle.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "off-cycle",
+        "name": "Asking about off-cycle roles",
+        "subject": "Off-cycle opportunities on [team]",
+        "body": "Dear [Name],\n\nWe spoke in [month] about [team]. I wanted to ask whether the team ever takes off-cycle or part-time interns. I am available from [date] to [date] and can [skill: build models in Excel, code in Python, write a weekly markets note].\n\nIf there is nothing now, I would be grateful to be kept in mind.\n\nKind regards,\n[Your name]\n[CV attached]"
+      },
+      {
+        "id": "boutique",
+        "name": "To a small firm",
+        "subject": "[University] student interested in [Firm]",
+        "body": "Dear [Name],\n\nI am a [year] student at [University] with a particular interest in [Firm]'s work on [sector or type of deal], such as [specific deal]. Smaller deal teams appeal to me because [one honest reason].\n\nWould you have fifteen minutes to talk about how [Firm] recruits analysts? I have attached my CV in case it is useful.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "buy-side",
+        "name": "To the buy side",
+        "subject": "Question about [Firm]'s investment approach",
+        "body": "Dear [Name],\n\nI am a [year] student at [University] and I have been reading [Firm]'s [letter, report or commentary] on [topic]. I keep a small portfolio and a written log of my ideas, most recently on [company].\n\nWould fifteen minutes to hear how you got into [role] be possible? I would especially value your view on what you look for in a first idea.\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "professor",
+        "name": "To a professor",
+        "subject": "Advice on a career in [field]",
+        "body": "Dear Professor [Surname],\n\nI am a [year] student in your [course] class. I am preparing for [role] applications and I would value your advice on [specific question], or an introduction to former students working in [field] if you think it appropriate.\n\nCould I come to your office hours on [day], or would another time suit you better?\n\nKind regards,\n[Your name]"
+      },
+      {
+        "id": "questions",
+        "name": "Questions for the call",
+        "subject": "(Notes to keep beside you, not to send)",
+        "body": "Before the call\n- Read their profile and one recent piece of news on [Firm].\n- Have your thirty-second story ready.\n\nQuestions to ask\n1. What does a normal week look like on [team]?\n2. What surprised you most when you started?\n3. What separates the interns who get return offers?\n4. Which skills would you build now if you were in my place?\n5. Is there anyone else you think I should speak to?\n\nAfter the call\n- Send a thank-you note the same day.\n- Note their advice and your next step in your tracker."
       }
     ]
   },
