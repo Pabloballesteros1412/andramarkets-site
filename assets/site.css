@@ -6530,6 +6530,13 @@ html:not(.js) .pw-js { display: none; }
 .cv ul { margin-top: 2px; padding-left: 1.1em; color: var(--ink-2); }
 @media (max-width: 640px) { .cv__row { flex-direction: column; gap: 0; } .cv__row > span { white-space: normal; } }
 
+/* the CV templates (owner, 5 Dec 2026): chips by division, profile and country, one sheet at a time */
+.pw-cvs { max-width: 52rem; margin: 8px auto 0; }
+.pw-cv__ctl { display: flex; flex-direction: column; gap: 14px; margin-bottom: 8px; }
+.pw-cv__name { margin-top: 28px; font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.015em; }
+.pw-cv__notes { margin: 8px 0 18px; padding: 0; list-style: none; border-top: 1px solid var(--rule-strong); }
+.pw-cv__notes li { padding: 9px 0; border-bottom: 1px solid var(--rule); color: var(--ink-2); font-size: 0.9375rem; }
+.pw-cv[hidden] { display: none; }
 .pw-tpl__ctl { margin-top: 20px; }
 .pw-tpls { margin-top: 14px; border-top: 1px solid var(--rule-strong); }
 .pw-tpl__subj { padding: 12px 0 10px; border-bottom: 1px solid var(--rule); font-weight: 500; color: var(--ink) !important; margin: 0 !important; }

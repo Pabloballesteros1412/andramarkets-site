@@ -7257,17 +7257,35 @@ def careers_page():
                   f'<p>{esc(r["what"])}</p><p class="pw-lab">A typical day</p><ol class="ruled pw-day">{day}</ol>'
                   f'<p class="pw-lab">Suits you if</p><p>{esc(r["fit"])}</p>'
                   f'<p class="pw-lab">Where it leads</p><p>{esc(r["exits"])}</p></div></div></div>')
-    cv, s = c["cv"], c["cv"]["sample"]
-    cv_rows = ""
-    for sec in s["sections"]:
-        rows = ""
-        for r in sec["rows"]:
-            right = f'<span>{esc(r["right"])}</span>' if r.get("right") else ""
-            sub = (f'<div class="cv__row cv__sub"><span>{esc(r["sub"])}</span><span>{esc(r.get("subright", ""))}</span></div>'
-                   if r.get("sub") else "")
-            bl = "".join(f"<li>{esc(b)}</li>" for b in r.get("bullets", []))
-            rows += f'<div class="cv__row"><b>{esc(r["left"])}</b>{right}</div>{sub}<ul>{bl}</ul>'
-        cv_rows += f'<div class="cv__sec"><h4 aria-level="3">{esc(sec["title"])}</h4>{rows}</div>'
+    cv = c["cv"]
+
+    def cv_sheet(s):
+        rows_html = ""
+        for sec in s["sections"]:
+            rows = ""
+            for r in sec["rows"]:
+                right = f'<span>{esc(r["right"])}</span>' if r.get("right") else ""
+                sub = (f'<div class="cv__row cv__sub"><span>{esc(r["sub"])}</span><span>{esc(r.get("subright", ""))}</span></div>'
+                       if r.get("sub") else "")
+                bl = "".join(f"<li>{esc(b)}</li>" for b in r.get("bullets", []))
+                rows += f'<div class="cv__row"><b>{esc(r["left"])}</b>{right}</div>{sub}<ul>{bl}</ul>'
+            rows_html += f'<div class="cv__sec"><h4 aria-level="3">{esc(sec["title"])}</h4>{rows}</div>'
+        return f'<p class="cv__name">{esc(s["name"])}</p><p class="cv__contact">{esc(s["contact"])}</p>{rows_html}'
+
+    cv_first = cv["templates"][0]["id"]
+    cv_chips = "".join(
+        f'<div class="dd__cgroup"><span class="cl__glabel" id="pw-cv-{g["id"]}-l">{esc(g["name"])}</span>'
+        f'<div class="filters" role="group" aria-labelledby="pw-cv-{g["id"]}-l">'
+        + "".join(f'<button type="button" class="chip" data-cv="{t["id"]}" aria-pressed="{"true" if t["id"] == cv_first else "false"}">{esc(t.get("chip", t["name"]))}</button>'
+                  for t in cv["templates"] if t["group"] == g["id"])
+        + "</div></div>" for g in cv["groups"])
+    cv_sheets = "".join(
+        f'<figure class="pw-cv" data-cv-body="{t["id"]}" aria-labelledby="pw-cv-c-{t["id"]}">'
+        f'<p class="pw-cv__name" id="pw-cv-c-{t["id"]}">{esc(t["name"])}</p>'
+        f'<ul class="pw-cv__notes">{"".join(f"<li>{esc(n)}</li>" for n in t["notes"])}</ul>'
+        f'<div class="cv" role="img" aria-label="Sample one-page CV: {esc(t["name"])}">{cv_sheet(t["sample"])}</div>'
+        f'<figcaption class="fr__src">Sample CV, {esc(t["name"].lower() if t["group"] != "country" else t["name"])}. Every name, firm and figure is an example.</figcaption></figure>'
+        for t in cv["templates"])
     cv_rules = "".join(f"<li>{esc(x)}</li>" for x in cv["rules"])
     n = c["networking"]
     steps = "".join(f"<li>{esc(x)}</li>" for x in n["steps"])
@@ -7319,12 +7337,10 @@ def careers_page():
         <ol class="ruled">{cv_rules}</ol>
       </section>
     </div>
-    <figure class="pw-cv">
-      <div class="cv" role="img" aria-label="Sample one-page CV with education, experience, leadership and skills sections">
-        <p class="cv__name">{esc(s["name"])}</p><p class="cv__contact">{esc(s["contact"])}</p>{cv_rows}
-      </div>
-      <figcaption class="fr__src">Sample CV. Every name, firm and figure is an example.</figcaption>
-    </figure>
+    <div class="pw-cvs">
+      <div class="dd__ctl pw-cv__ctl pw-js">{cv_chips}</div>
+      {cv_sheets}
+    </div>
     <div class="page__body pw__body">
       <section id="pw-net" aria-labelledby="pw-net-h">
         <h2 id="pw-net-h">Networking and cold emails</h2>

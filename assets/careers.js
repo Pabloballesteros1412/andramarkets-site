@@ -1,6 +1,18 @@
-// Break into Wall Street (break-into-wall-street/): the cold email
-// templates, one at a time, with a copy button. Without JavaScript every
-// template shows.
+// Break into Wall Street (break-into-wall-street/): the CV templates and the
+// cold email templates, one at a time, the email ones with a copy button.
+// Without JavaScript every template shows.
+(function () {
+  "use strict";
+  var sheets = document.querySelectorAll("[data-cv-body]");
+  if (!sheets.length) return;
+  sheets.forEach(function (x, i) { x.hidden = i > 0; });
+  document.querySelectorAll("[data-cv]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.querySelectorAll("[data-cv]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      sheets.forEach(function (x) { x.hidden = x.getAttribute("data-cv-body") !== b.getAttribute("data-cv"); });
+    });
+  });
+})();
 (function () {
   "use strict";
   var bodies = document.querySelectorAll("[data-tpl-body]");
