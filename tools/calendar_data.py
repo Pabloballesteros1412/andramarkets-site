@@ -1347,7 +1347,7 @@ def xlsx_rows(raw):
 
 def ssga_members(fund, least):
     """Tickers of a State Street SPDR fund's holdings: SPY for the S&P 500, MDY for the
-    S&P MidCap 400, SPSM (or SLY) for the S&P SmallCap 600."""
+    S&P MidCap 400, SPSM for the S&P SmallCap 600."""
     raw = fetch(f"https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-{fund}.xlsx")
     table = xlsx_rows(raw)
     head = next(i for i, r in enumerate(table) if "Ticker" in r)
@@ -1371,11 +1371,8 @@ def mdy_members():
 
 
 def sml_members():
-    """The S&P SmallCap 600: SPSM's holdings, else SLY's (both track the index)."""
-    try:
-        return ssga_members("spsm", 450)
-    except Exception:  # noqa: BLE001
-        return ssga_members("sly", 450)
+    """The S&P SmallCap 600: SPSM's holdings."""
+    return ssga_members("spsm", 450)
 
 
 class Yahoo:
@@ -1788,6 +1785,15 @@ def europe_universe(cache, yahoo, n=UNIVERSE["europe"]):
     return top
 
 
+def same_root(a, b):
+    """Two US tickers of one company's share classes: GOOG and GOOGL, FOX and FOXA,
+    RUSHA and RUSHB. Different companies can share a name once "Corp" and the
+    like are dropped (First BanCorp, FBP, and First Bancorp, FBNC, both in the
+    S&P SmallCap 600), so the name alone does not merge them."""
+    a, b = a.split("-")[0], b.split("-")[0]
+    return a.startswith(b) or b.startswith(a) or (len(a) == len(b) > 2 and a[:-1] == b[:-1])
+
+
 def us_universe(cache, yahoo, n=UNIVERSE["us"]):
     # The S&P 500 (SPY's holdings), the S&P MidCap 400 (MDY's) and the S&P SmallCap
     # 600 (SPSM's), each keeping its last good list when State Street does not
@@ -1808,12 +1814,12 @@ def us_universe(cache, yahoo, n=UNIVERSE["us"]):
     members = list(dict.fromkeys((lists["spy"] or []) + (lists["mdy"] or []) + (lists["sml"] or [])))
     quotes = [q for q in yahoo.quotes(members) if q.get("marketCap")]
     quotes.sort(key=lambda q: -q["marketCap"])
-    top, seen = [], set()
+    top, seen = [], {}
     for q in quotes:
         key = company(q.get("longName") or q.get("shortName") or q["symbol"])
-        if key in seen:
+        if any(same_root(q["symbol"], t) for t in seen.get(key, ())):
             continue
-        seen.add(key)
+        seen.setdefault(key, []).append(q["symbol"])
         q["_country"] = "US"
         top.append(q)
         if len(top) == n:

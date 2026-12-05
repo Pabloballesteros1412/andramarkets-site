@@ -371,7 +371,8 @@ def commons_file(url):
 SVG_ACTIVE = re.compile(rb"<script|<foreignobject|<iframe|<embed|<object|<animate|<set[\s>/]|<handler"
                         rb"|\son[a-z]+\s*=|javascript:|xlink:href\s*=\s*[\"']\s*(?!#|data:image/)"
                         rb"|\bhref\s*=\s*[\"']\s*(?!#|data:image/)")
-SAFE_SYMBOL = re.compile(r"[A-Z0-9][A-Z0-9.\-]{0,15}")
+# "&" for India's M&M.NS and GVT&D.NS; the page's folder turns it into "-" (co_slug in build_site.py).
+SAFE_SYMBOL = re.compile(r"[A-Z0-9][A-Z0-9.&\-]{0,15}")
 
 
 def svg_is_safe(raw):

@@ -5574,8 +5574,8 @@ def co_logo(t):
 
 
 def co_slug(t):
-    """URL folder: 'nvda', 'asml-as', '7203-t'."""
-    return t.lower().replace(".", "-")
+    """URL folder: 'nvda', 'asml-as', '7203-t', 'm-m-ns' for M&M.NS."""
+    return t.lower().replace(".", "-").replace("&", "-")
 
 
 # The names people use, for the companies in the list today; a company that
