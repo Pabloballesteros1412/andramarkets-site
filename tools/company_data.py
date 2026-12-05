@@ -3,9 +3,8 @@
 
 Run by .github/workflows/pages.yml after tools/calendar_data.py, before
 tools/build_site.py. Writes one file, .cache/companies/companies.json: the
-2,100 companies of the calendar's earnings universe (the S&P 500 and the S&P
-MidCap 400, the STOXX Europe 600, and the 600 largest across the six Asian
-markets, read from
+3,000 companies of the calendar's earnings universe (the S&P 1500, the STOXX
+Europe 600, and the 900 largest across the six Asian markets, read from
 .cache/calendar/calendar.json) and, for each, the figures its page draws.
 build_site.py reads it; with no file there are no company pages.
 
@@ -56,7 +55,7 @@ CACHE = ROOT / ".cache" / "companies" / "companies.json"
 CAL = ROOT / ".cache" / "calendar" / "calendar.json"
 MARKETS = ("us", "europe", "asia")
 # the calendar's universe in each market (UNIVERSE in tools/calendar_data.py)
-PER_MARKET = {"us": 900, "europe": 600, "asia": 600}
+PER_MARKET = {"us": 1500, "europe": 600, "asia": 900}
 BUDGET = float(os.environ.get("COMPANY_BUDGET", "1200"))
 FUND_DAYS = 5  # the fundamentals and month-end closes are refetched after this many days
 FRESH = 2 * 3600  # closes fetched less than this long ago are not fetched again
