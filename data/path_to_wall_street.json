@@ -140,7 +140,7 @@
               "title": "Skills and interests",
               "rows": [
                 {
-                  "left": "Languages: Spanish (native), English (fluent), French (intermediate)",
+                  "left": "Languages: English (fluent), French (intermediate)",
                   "bullets": [
                     "Technical: Excel, PowerPoint, Python (pandas), Bloomberg Market Concepts",
                     "Interests: long-distance running, chess, economic history"
@@ -226,7 +226,7 @@
                 {
                   "left": "Technical: Excel, Python (pandas), Bloomberg Market Concepts",
                   "bullets": [
-                    "Languages: English (fluent), Spanish (native)",
+                    "Languages: English (fluent), German (native)",
                     "Interests: poker, chess, half-marathons"
                   ]
                 }
@@ -681,7 +681,7 @@
               "title": "Skills and interests",
               "rows": [
                 {
-                  "left": "Languages: Spanish (native), English (fluent, IELTS 8.0), Portuguese (fluent)",
+                  "left": "Languages: Portuguese (native), English (fluent, IELTS 8.0), French (intermediate)",
                   "bullets": [
                     "Technical: Excel, PowerPoint, Python",
                     "Interests: Latin American markets, salsa, swimming"
@@ -911,7 +911,7 @@
                 {
                   "left": "Technical: Excel, PowerPoint, Capital IQ",
                   "bullets": [
-                    "Languages: English (native), Spanish (conversational)",
+                    "Languages: English (native), French (conversational)",
                     "Interests: college rowing, jazz guitar"
                   ]
                 }
@@ -995,83 +995,6 @@
                   "bullets": [
                     "Languages: English (native), French (intermediate)",
                     "Interests: hockey (university first team), debating"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "id": "spain-europe",
-      "chip": "Spain and Europe",
-        "group": "country",
-        "name": "Spain and continental Europe, applying abroad",
-        "notes": [
-          "Translate your degree and give the scale: \"Bachelor's in Business Administration (Grado en ADE), grade 8.6/10, top 5%\".",
-          "For US and UK firms drop the photo, date of birth and nationality you would add at home.",
-          "Write in English, one page, even if a European CV is often longer.",
-          "Say where you are eligible to work, and name the languages each market needs."
-        ],
-        "sample": {
-          "name": "Candidate Name",
-          "contact": "Madrid, Spain · email@example.com · +34 000 000 000 · linkedin.com/in/candidate · Eligible to work in the EU",
-          "sections": [
-            {
-              "title": "Education",
-              "rows": [
-                {
-                  "left": "University Name",
-                  "right": "Madrid, Spain",
-                  "sub": "Bachelor's in Business Administration (Grado en ADE), expected June 2028",
-                  "subright": "Grade: 8.6/10, top 5% of 300",
-                  "bullets": [
-                    "Relevant modules: Corporate Finance, Financial Statement Analysis, Econometrics",
-                    "Erasmus exchange: University Name, City, Country, 2026"
-                  ]
-                },
-                {
-                  "left": "School Name",
-                  "right": "2024",
-                  "bullets": [
-                    "University entrance exam (EvAU): 13.2/14"
-                  ]
-                }
-              ]
-            },
-            {
-              "title": "Experience",
-              "rows": [
-                {
-                  "left": "Firm Name, M&A Intern",
-                  "right": "June 2026 to August 2026",
-                  "bullets": [
-                    "Prepared valuation analyses and the teaser for the sale of a Spanish food company",
-                    "Built a list of 30 European buyers with their recent deals"
-                  ]
-                }
-              ]
-            },
-            {
-              "title": "Activities",
-              "rows": [
-                {
-                  "left": "University Investment Club, Head of Equity Research",
-                  "right": "September 2025 to present",
-                  "bullets": [
-                    "Lead eight analysts writing a monthly report on the IBEX 35"
-                  ]
-                }
-              ]
-            },
-            {
-              "title": "Skills and interests",
-              "rows": [
-                {
-                  "left": "Languages: Spanish (native), English (C1, Cambridge Advanced), German (B1)",
-                  "bullets": [
-                    "Technical: Excel, PowerPoint, Python",
-                    "Interests: padel, travel writing"
                   ]
                 }
               ]

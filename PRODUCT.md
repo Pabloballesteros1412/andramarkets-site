@@ -79,7 +79,7 @@ record. The daily note is one module among others, not the centrepiece.
   30 Oct 2026; renamed from Path to Wall Street, `careers/` redirects): a
   guide for students entering IB, S&T, asset management, equity research and
   hedge funds, especially from non-target universities and outside the US:
-  the roles, a one-page CV with thirteen sample CVs (by division, profile and
+  the roles, a one-page CV with twelve sample CVs (by division, profile and
   country), networking with 22 email
   templates, technical preparation, visas, certifications and resources. Its
   text lives in `data/path_to_wall_street.json`; it shows its "Last reviewed"
