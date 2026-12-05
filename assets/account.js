@@ -53,7 +53,18 @@
     if (focus) { var f = root.querySelector('[data-view="' + view + '"] input'); (f || title).focus(); }
   }
   function go(view) { if (view in HELP) note(view, HELP[view]); show(view, true); }
-  function account(s, focus) { root.querySelector('[data-view="account"] [data-email]').textContent = s.email; show("account", false); if (focus) title.focus(); }
+  function account(s, focus) { root.querySelector('[data-view="account"] [data-email]').textContent = s.email; show("account", false); if (focus) title.focus(); division(s); }
+  // The division test's result, kept in the account's own user data (assets/division-test.js).
+  function division(s) {
+    var el = root.querySelector("[data-division]"); if (!el) return;
+    ask("/auth/v1/user", undefined, s.access_token).then(function (a) {
+      var r = a.ok && a.j.user_metadata && a.j.user_metadata.division_test;
+      if (!r || typeof r.name !== "string") { el.hidden = true; return; }
+      el.querySelector("a").textContent = r.name;
+      el.querySelector("[data-division-pct]").textContent = typeof r.pct === "number" ? r.pct + "% match" : "";
+      el.hidden = false;
+    });
+  }
   function signedOut(text) { save(null); note("signin", text || ""); show("signin", true); }
   function sent(email, kind) {
     pending = { email: email, kind: kind };

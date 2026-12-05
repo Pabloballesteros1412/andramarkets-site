@@ -278,6 +278,336 @@
       "q": "Pitch me a short.",
       "a": "The same structure as a long, with two differences. First, the thesis must explain why the price will fall, not just why the company is weak: deteriorating fundamentals, an unsustainable valuation, accounting concerns or competition that the market underestimates. Second, discuss the specific risks of being short: unlimited losses in theory, the cost of borrowing the shares, crowded shorts that can squeeze, and takeovers.\n\nA catalyst matters even more for a short, because the market tends to rise over time.",
       "follow": "How would you size a short compared with a long?"
+    },
+    {
+      "cat": "macro",
+      "q": "What is a recession, and how is one called in the US?",
+      "a": "A broad and lasting fall in economic activity. The common rule of thumb is two quarters in a row of falling GDP, but in the US the official call is made by a committee of the National Bureau of Economic Research, which looks at jobs, income, spending and production together and often dates a recession months after it starts.\n\nFor markets the official call matters less than the signals before it: an inverted yield curve, rising jobless claims, the Sahm rule and widening credit spreads.",
+      "follow": "Which indicator has the best record of warning early?"
+    },
+    {
+      "cat": "macro",
+      "q": "What is the Sahm rule?",
+      "a": "A recession signal based on unemployment: it triggers when the three-month average of the unemployment rate rises half a percentage point or more above its lowest level of the previous twelve months.\n\nIt has flagged the start of every US recession since 1970, usually within a few months of it beginning, but it can give false signals when unemployment rises because more people are looking for work rather than because jobs are being lost.",
+      "follow": "Why might it give a false signal after a rise in immigration?"
+    },
+    {
+      "cat": "macro",
+      "q": "What is the difference between GDP and GDI?",
+      "a": "Both measure the size of the economy. GDP adds up what is spent on final goods and services; GDI, gross domestic income, adds up the income earned producing them. In theory they are equal, but they are measured from different data and can differ by a lot in early releases.\n\nWhen they diverge, many economists average them, and a much weaker GDI has sometimes been the earlier sign of a slowdown.",
+      "follow": "Which would you trust more in an early release?"
+    },
+    {
+      "cat": "macro",
+      "q": "What is stagflation, and why is it hard for central banks?",
+      "a": "Stagflation is weak or falling growth with high inflation at the same time, as in the 1970s after the oil shocks. It is hard because the usual tools pull in opposite directions: raising rates fights inflation but deepens the slowdown, while cutting rates supports growth but risks more inflation.\n\nFor markets it is the worst mix: both stocks and bonds tend to fall, while commodities and short-term cash hold up better.",
+      "follow": "Which assets have done best in past stagflations?"
+    },
+    {
+      "cat": "macro",
+      "q": "What are the main US economic releases, and which move markets most?",
+      "a": "The monthly jobs report, nonfarm payrolls, unemployment and wages, on the first Friday; CPI inflation in the middle of the month; the PCE price index, the Fed's preferred inflation measure, at the end of the month; retail sales; the ISM surveys of manufacturing and services; and quarterly GDP.\n\nWhich moves markets most depends on what the Fed is worried about: in an inflation scare, CPI; when growth is the worry, payrolls and jobless claims.",
+      "follow": "Why do weekly jobless claims matter?"
+    },
+    {
+      "cat": "macro",
+      "q": "What is the neutral rate of interest?",
+      "a": "The policy rate that neither stimulates nor restrains the economy when it is at full employment with stable inflation. It cannot be observed; it is estimated from models, and the Fed's long-run dot is its members' guess, recently around 3%.\n\nWhether policy is tight or loose depends on where the rate sits against neutral, which is why a debate about neutral is a debate about how many more cuts or hikes are needed.",
+      "follow": "Why might the neutral rate be higher now than before 2020?"
+    },
+    {
+      "cat": "macro",
+      "q": "How do fiscal deficits affect markets?",
+      "a": "A larger deficit means the government borrows more, so the Treasury issues more bonds. Investors may need a higher yield to absorb them, raising the term premium and long yields, especially if the central bank is not buying.\n\nIn the short run deficits can support growth and company earnings. Over time, if investors doubt the path of debt, the currency can weaken and long yields jump, as UK gilts did in 2022.",
+      "follow": "What happened to gilts in September 2022?"
+    },
+    {
+      "cat": "macro",
+      "q": "How does China's economy affect global markets?",
+      "a": "China is the second-largest economy and the largest buyer of many commodities, so its growth moves copper, iron ore and oil, and the currencies of commodity exporters such as the Australian dollar. It is also a key market for many Western companies and a large part of global manufacturing.\n\nWatch its credit growth, property sector, purchasing managers' surveys and policy announcements; stimulus usually lifts metals and emerging markets.",
+      "follow": "Why does the property sector matter so much in China?"
+    },
+    {
+      "cat": "macro",
+      "q": "What is the difference between monetary and fiscal policy?",
+      "a": "Monetary policy is set by the central bank: the policy rate, its balance sheet and its guidance, aimed at inflation and employment. Fiscal policy is set by the government: spending, taxes and borrowing.\n\nThey work through different channels and at different speeds. When both push the same way, as in 2020, the effect on the economy and markets is large; when they pull apart, such as tight money with big deficits, long yields tend to rise.",
+      "follow": "Which acts faster on the economy?"
+    },
+    {
+      "cat": "equities",
+      "q": "What is the difference between growth and value stocks?",
+      "a": "Growth stocks are companies expected to grow earnings faster than the market, such as large technology firms, and trade on high multiples because much of their value lies in the future. Value stocks trade on low multiples of earnings or book value, often in banks, energy and industrials.\n\nGrowth tends to lead when rates are falling and growth is scarce; value tends to lead when rates rise and the economy picks up.",
+      "follow": "Why are growth stocks more sensitive to interest rates?"
+    },
+    {
+      "cat": "equities",
+      "q": "What is earnings season, and what do investors focus on?",
+      "a": "The weeks after each quarter end when most companies report results, starting with the large US banks. Investors compare revenue and earnings with analysts' estimates, but the guidance for the coming quarters and the year usually moves the share price more.\n\nThey also listen to the call for margins, demand, pricing and any change in tone, and compare the share of companies beating estimates with the usual rate.",
+      "follow": "Why can a stock fall when a company beats and raises guidance?"
+    },
+    {
+      "cat": "equities",
+      "q": "What is a share buyback, and why do companies do it?",
+      "a": "A company uses cash to buy its own shares, reducing the number outstanding, so each remaining share owns more of the earnings. It returns cash to shareholders, like a dividend, but more flexibly and often with a tax advantage.\n\nIt creates value if the shares are bought below their worth; if bought at inflated prices, or with debt that weakens the balance sheet, it destroys value even as earnings per share rise.",
+      "follow": "Would you rather a company buy back shares or pay a dividend?"
+    },
+    {
+      "cat": "equities",
+      "q": "What is the equal-weight S&P 500, and why compare it with the normal index?",
+      "a": "The normal S&P 500 weights each company by its market value, so the largest companies dominate. The equal-weight version gives each of the 500 the same weight, so it reflects how the average stock is doing.\n\nWhen the normal index beats the equal-weight one by a wide margin, gains are concentrated in a few large stocks, which makes the market more fragile. When the equal-weight leads, the rally is broad.",
+      "follow": "What does it mean when the top ten stocks make up a third of the index?"
+    },
+    {
+      "cat": "equities",
+      "q": "How do you value the stock market as a whole?",
+      "a": "The usual measures are the forward P/E, the price against the next year's expected earnings, compared with its own history; the cyclically adjusted P/E, which uses ten years of inflation-adjusted earnings; and the earnings yield against bond yields.\n\nNone predicts the next year well, but high valuations have tended to come before lower returns over ten years. The other half is the earnings outlook: margins, growth and the cycle.",
+      "follow": "What does the cyclically adjusted P/E tell you that the forward P/E does not?"
+    },
+    {
+      "cat": "equities",
+      "q": "What is an IPO, and how is it priced?",
+      "a": "An initial public offering is a company's first sale of shares to the public on an exchange. The banks running it value the company with peers and a DCF, then take it to investors on a roadshow and build a book of orders at different prices.\n\nThe price is set from the demand in the book, usually a little below where it might trade, so that the shares rise on the first day. A large first-day jump means money was left on the table for the company.",
+      "follow": "What is the greenshoe option?"
+    },
+    {
+      "cat": "equities",
+      "q": "Which sectors do best when interest rates rise?",
+      "a": "Banks and insurers often benefit, because they earn more on their deposits and the float they invest, as long as the economy holds up. Energy and materials do well when higher rates come with stronger growth and inflation.\n\nThe losers are usually long-duration sectors: high-growth technology, where value lies far in the future; utilities and real estate, which carry debt and are bought for their income, and compete with bond yields.",
+      "follow": "Why might banks fall even when rates rise?"
+    },
+    {
+      "cat": "equities",
+      "q": "What is the difference between large-cap and small-cap stocks?",
+      "a": "Large caps are the biggest listed companies, such as those in the S&P 500; small caps, such as the Russell 2000, are much smaller. Small caps are usually more domestic, more cyclical and carry more floating-rate debt, so they are more sensitive to US growth and interest rates.\n\nThey tend to lead out of recessions and when rates fall, and lag when financing is tight.",
+      "follow": "Why have small caps lagged large caps for much of the last decade?"
+    },
+    {
+      "cat": "equities",
+      "q": "What are the risks of index concentration in a few technology companies?",
+      "a": "When a few companies make up a large part of the index, its return depends on their fortunes, so investors who think they are diversified are not. A disappointment at one company, or a shift away from a single theme such as artificial intelligence, can move the whole index.\n\nIt also raises valuation risk, since these companies tend to trade on the highest multiples, and makes active managers' results depend on whether they own them.",
+      "follow": "How would you protect a portfolio against that risk?"
+    },
+    {
+      "cat": "equities",
+      "q": "Why might a stock rise after missing earnings estimates?",
+      "a": "Because the price reflects more than the quarter: guidance for the coming quarters may be better than feared, the miss may come from a one-off item, or investors may already have expected worse than the published consensus, the so-called whisper number.\n\nPositioning matters too: if many investors were short or underweight, even a mild relief can push the price up as they buy back.",
+      "follow": "What is a whisper number?"
+    },
+    {
+      "cat": "rates",
+      "q": "What is the 2s10s spread, and what does it tell you now?",
+      "a": "The 10-year Treasury yield minus the 2-year. A positive spread is the normal upward curve; a negative one is an inversion, which has come before every US recession since the 1970s, though with a lag of a year or more.\n\nWhat matters is also how it moves: a curve steepening from inversion because short yields fall as the Fed cuts has often come close to the start of a recession.",
+      "follow": "Why does the curve often steepen just before a recession?"
+    },
+    {
+      "cat": "rates",
+      "q": "What is a high-yield bond?",
+      "a": "A bond rated below investment grade, BB+ or lower by S&P and Fitch, Ba1 or lower by Moody's, issued by companies with more risk of default. It pays a higher yield to compensate.\n\nHigh-yield bonds behave partly like equities: their spreads widen when growth weakens, so they fall with stocks in a downturn. Default rates and the spread over Treasuries are the key measures.",
+      "follow": "What is a fallen angel?"
+    },
+    {
+      "cat": "rates",
+      "q": "What is the difference between a bond's coupon and its yield?",
+      "a": "The coupon is the fixed interest the bond pays, as a percentage of face value, set when it is issued. The yield is the return you earn by buying it at today's price and holding it to maturity, which moves with the price.\n\nIf the price is below face value, the yield is above the coupon; if above face value, below it.",
+      "follow": "What is current yield, and why is it different from yield to maturity?"
+    },
+    {
+      "cat": "rates",
+      "q": "What is a credit default swap?",
+      "a": "Insurance against a borrower's default. The buyer pays a regular premium, the spread, and receives a payment if the borrower defaults, equal to the loss on its bonds. The spread reflects how likely the market thinks a default is.\n\nInvestors use them to hedge bonds or to bet on a company's or a country's credit getting worse, without owning the bonds.",
+      "follow": "What does it mean when a country's CDS spread widens?"
+    },
+    {
+      "cat": "rates",
+      "q": "Why do mortgage rates follow the 10-year Treasury yield?",
+      "a": "Most US mortgages are 30-year fixed loans, but they are usually repaid or refinanced well before that, often within seven to ten years, so lenders and the investors who buy mortgage bonds price them off the 10-year yield, plus a spread.\n\nThe spread widens when rates are volatile, because homeowners refinance when rates fall, which hurts the bond investor. So Fed cuts do not cut mortgage rates directly.",
+      "follow": "Why did mortgage rates rise in late 2024 even as the Fed cut?"
+    },
+    {
+      "cat": "rates",
+      "q": "What is the repo market?",
+      "a": "The market for short-term loans backed by securities, mostly Treasuries: one side sells a security and agrees to buy it back the next day or later at a slightly higher price. The difference is the interest. It is how dealers and funds finance their bond holdings.\n\nIt is the plumbing of the financial system; stress there, as in September 2019 or March 2020, shows that cash or balance sheet space is scarce, and the Fed steps in.",
+      "follow": "What is the Fed's standing repo facility for?"
+    },
+    {
+      "cat": "rates",
+      "q": "How do you compare a bond's yield across countries?",
+      "a": "Not directly, because yields reflect each country's expected policy rates, inflation and currency. Investors hedge the currency risk with forwards, and the cost of hedging depends on the gap in short rates.\n\nA 10-year German Bund yielding less than a 10-year Treasury can give a similar or higher return to a euro investor once the dollar is hedged back into euros.",
+      "follow": "When would a Japanese investor prefer domestic bonds to Treasuries?"
+    },
+    {
+      "cat": "rates",
+      "q": "What is the MOVE index?",
+      "a": "The bond market's equivalent of the VIX: a measure of the implied volatility of US Treasury yields, taken from options on Treasuries across maturities.\n\nWhen it is high, rates are uncertain, which often widens mortgage and credit spreads and can unsettle equities; it spiked in 2022 and in March 2023 around the failure of Silicon Valley Bank.",
+      "follow": "Why would high rate volatility hurt equities?"
+    },
+    {
+      "cat": "rates",
+      "q": "What is a duration mismatch, and how did it affect banks in 2023?",
+      "a": "It is when assets and liabilities have very different maturities. Banks fund long-term loans and bonds with deposits that can be withdrawn at any time. When rates rise, the value of the long bonds falls, while deposits must still be repaid in full.\n\nIn March 2023 Silicon Valley Bank had put deposits into long Treasuries and mortgage bonds; when depositors withdrew, it had to sell at a loss, which set off a run.",
+      "follow": "How do banks normally hedge interest rate risk?"
+    },
+    {
+      "cat": "fx",
+      "q": "What is the DXY?",
+      "a": "The US dollar index, which measures the dollar against six major currencies: the euro, with about 58% of the weight, the yen, the pound, the Canadian dollar, the Swedish krona and the Swiss franc.\n\nIt is the usual shorthand for the dollar, but because it is mostly the euro, it misses the dollar's moves against China and emerging markets, which trade-weighted indices capture better.",
+      "follow": "Why might the dollar index fall while the dollar rises against the Chinese yuan?"
+    },
+    {
+      "cat": "fx",
+      "q": "What is purchasing power parity?",
+      "a": "The idea that exchange rates should adjust so that the same basket of goods costs the same in every country. If prices rise faster in one country, its currency should weaken over time.\n\nIt is a poor guide to short-term moves, which are driven by rates and capital flows, but it gives a long-run anchor: a currency far above its parity value is often considered overvalued.",
+      "follow": "What does the Big Mac index measure?"
+    },
+    {
+      "cat": "fx",
+      "q": "Why does the Japanese yen move so much with US yields?",
+      "a": "Japan kept its rates near zero for years while US rates rose, so the gap between US and Japanese yields drove the dollar-yen rate: investors borrowed yen cheaply to buy dollar assets, weakening the yen.\n\nWhen US yields fall or the Bank of Japan raises rates, the gap narrows and the yen can rise quickly as those carry trades are unwound, as in August 2024.",
+      "follow": "What happened in August 2024?"
+    },
+    {
+      "cat": "fx",
+      "q": "How do central banks intervene in currency markets?",
+      "a": "By buying or selling their own currency against foreign currencies from their reserves. To support a weak currency, a central bank sells reserves, usually dollars, and buys its own; to weaken a strong one, it does the reverse.\n\nIntervention works best when it goes with the fundamentals or with a change in interest rate policy; against the fundamentals, it can only slow a move, because reserves are limited.",
+      "follow": "Why did Japan intervene in 2022 and 2024?"
+    },
+    {
+      "cat": "fx",
+      "q": "What is a currency peg?",
+      "a": "A fixed exchange rate that a central bank maintains against another currency, often the dollar, as with the Hong Kong dollar and the Saudi riyal. To hold it, the central bank must buy or sell its currency at the set rate, using reserves, and usually set its interest rates to follow those of the anchor currency.\n\nPegs bring stability for trade but can break if reserves run out, as with the pound in 1992 or the Thai baht in 1997.",
+      "follow": "What happened to the Swiss franc in January 2015?"
+    },
+    {
+      "cat": "fx",
+      "q": "What is the difference between the spot and the forward exchange rate?",
+      "a": "The spot rate is the price for exchange in two business days; the forward rate is the price agreed today for exchange on a later date. The gap between them comes from the interest rate difference between the two currencies, not from a forecast of where the spot will go.\n\nThe currency with the higher interest rate trades at a forward discount, so that nobody can earn a risk-free profit from the gap.",
+      "follow": "Is the forward rate a good forecast of the future spot rate?"
+    },
+    {
+      "cat": "fx",
+      "q": "What drives emerging market currencies?",
+      "a": "The US dollar and US rates above all: when US yields rise or the dollar strengthens, money leaves emerging markets and their currencies fall. Then commodity prices for exporters such as Brazil, South Africa and Chile, the gap between local and US interest rates, and each country's inflation, current account and politics.\n\nIn risk-off episodes they tend to fall together, regardless of their own fundamentals.",
+      "follow": "Which emerging market currencies are most sensitive to commodity prices?"
+    },
+    {
+      "cat": "fx",
+      "q": "How do trade tariffs affect exchange rates?",
+      "a": "A country that imposes tariffs makes imports dearer, which can strengthen its currency by reducing demand for foreign goods. The countries hit tend to see their currencies weaken, which offsets part of the tariff for their exporters.\n\nIn practice, the effect depends on retaliation and on what the tariffs do to growth and to central bank expectations, so the reaction can go either way.",
+      "follow": "Why did the dollar weaken after the April 2025 tariff announcements?"
+    },
+    {
+      "cat": "fx",
+      "q": "What is the euro's main driver against the dollar?",
+      "a": "The gap between expected policy rates of the ECB and the Fed, seen in the difference between two-year German and US yields: when US rates rise relative to European ones, EUR/USD tends to fall.\n\nOther drivers are relative growth, energy prices, since Europe imports most of its energy, and political risk in the euro area.",
+      "follow": "Why does a rise in gas prices weaken the euro?"
+    },
+    {
+      "cat": "commodities",
+      "q": "What is OPEC+, and how does it affect oil prices?",
+      "a": "OPEC, the Organization of the Petroleum Exporting Countries, led by Saudi Arabia, joined with other producers led by Russia in 2016 to form OPEC+. It sets production targets for its members to influence supply and prices.\n\nIts power depends on cohesion and on spare capacity, which sits mainly with Saudi Arabia and the UAE. Production from the US, now the largest producer, limits how far it can push prices up.",
+      "follow": "Why might OPEC+ raise output when prices are already low?"
+    },
+    {
+      "cat": "commodities",
+      "q": "Why is natural gas priced so differently in the US, Europe and Asia?",
+      "a": "Gas is expensive to move across oceans: it must be cooled to liquid form, shipped and turned back into gas. So each region has its own price: Henry Hub in the US, where shale supply is plentiful and cheap; TTF in Europe; and the JKM in Asia, both linked to imported liquefied gas.\n\nThe gap between them reflects the cost of liquefaction and shipping and each region's balance of supply and demand, which widened sharply after 2022.",
+      "follow": "Why did European gas prices spike in 2022?"
+    },
+    {
+      "cat": "commodities",
+      "q": "Why do central banks buy gold?",
+      "a": "To diversify reserves away from the dollar, because gold carries no credit risk and cannot be frozen by another country's sanctions. Purchases by central banks, led by China, Poland, India and Turkey, have been at record levels since 2022.\n\nThat demand helps explain why gold has risen even when real yields were high, breaking its usual link with them.",
+      "follow": "Why did sanctions on Russia in 2022 matter for gold?"
+    },
+    {
+      "cat": "commodities",
+      "q": "What is the crack spread?",
+      "a": "The difference between the price of crude oil and the products refined from it, such as petrol and diesel. It approximates a refiner's profit margin; a common version is the 3-2-1, three barrels of crude making two of petrol and one of distillate.\n\nWide crack spreads mean products are scarce relative to crude, which supports refiners' earnings.",
+      "follow": "What happens to crack spreads in summer driving season?"
+    },
+    {
+      "cat": "commodities",
+      "q": "How do weather and seasons affect commodity prices?",
+      "a": "Agricultural prices depend on harvests, so a drought or a flood in a major producer, such as Brazil for coffee and soybeans or the US Midwest for corn, moves prices. Energy demand rises in winter for heating and in summer for cooling, so natural gas is very sensitive to temperature forecasts.\n\nEl Niño and La Niña shift rainfall patterns across continents, which traders watch months ahead.",
+      "follow": "Which commodity is most sensitive to winter forecasts?"
+    },
+    {
+      "cat": "commodities",
+      "q": "What is the roll yield in commodity futures?",
+      "a": "Investors in commodity futures must sell expiring contracts and buy later ones to keep their exposure. In contango, later contracts are dearer, so each roll loses money; in backwardation, they are cheaper, so the roll earns money.\n\nOver time roll yield can matter as much as the change in the spot price, which is why commodity funds can lag the commodity they track.",
+      "follow": "Why did oil funds lose so much in April 2020?"
+    },
+    {
+      "cat": "commodities",
+      "q": "How does the energy transition affect commodity markets?",
+      "a": "It raises demand for the metals used in electric vehicles, batteries and power grids, such as copper, lithium, nickel and cobalt, while it threatens long-term demand for oil and coal.\n\nBecause new mines take a decade or more to develop, many analysts expect shortages of copper. Prices for battery metals have been volatile, with lithium rising and falling sharply as supply caught up.",
+      "follow": "Why did lithium prices fall so sharply after 2022?"
+    },
+    {
+      "cat": "commodities",
+      "q": "What do geopolitical events do to oil prices?",
+      "a": "They add a risk premium when they threaten supply, as with conflicts in the Middle East near the Strait of Hormuz, through which about a fifth of the world's oil passes, or sanctions on producers such as Russia or Iran.\n\nThe premium often fades if supply is not actually lost, and spare capacity, strategic reserves and demand weakness limit how long a spike lasts.",
+      "follow": "Why did oil prices fall soon after some recent attacks in the Middle East?"
+    },
+    {
+      "cat": "commodities",
+      "q": "What is the difference between owning gold, a gold ETF and gold miners?",
+      "a": "Physical gold gives exposure to the price with storage costs and no income. A gold ETF holds physical gold in vaults and tracks the price closely at low cost. Gold miners are companies whose profit is the gold price minus production costs, so their shares move more than gold, both up and down.\n\nMiners add company risks: costs, management, politics where they mine and how much they hedge.",
+      "follow": "Why do miners' shares move more than gold itself?"
+    },
+    {
+      "cat": "pitch",
+      "q": "How long should a stock pitch be?",
+      "a": "About two minutes for the first version, then be ready to go into detail for as long as the interviewer wants. Start with the recommendation, give two or three reasons and the valuation, then the catalysts and risks.\n\nPrepare a 30-second version and a 10-minute version as well, because interviewers often interrupt or ask for more.",
+      "follow": "What would you say in thirty seconds?"
+    },
+    {
+      "cat": "pitch",
+      "q": "Should you pitch a well-known company or a small one?",
+      "a": "Either works if you know it well. A well-known company is easier for the interviewer to follow, but you need a view that differs from the obvious consensus. A small company lets you show original research, but expect questions on liquidity and on whether it matters to a large fund.\n\nAvoid the most fashionable names unless your angle is genuinely different.",
+      "follow": "What are the risks of pitching a very popular stock?"
+    },
+    {
+      "cat": "pitch",
+      "q": "What is the bull case, the base case and the bear case?",
+      "a": "Three scenarios for the company's results and valuation: the base case is what you think most likely, the bull case what happens if things go well and the bear case if they go badly. Each gets a value per share.\n\nShowing all three makes the risk-reward clear: a pitch whose bear case loses 15% while the base case gains 30% is far more convincing than one with 50% downside.",
+      "follow": "How would you weight the three cases?"
+    },
+    {
+      "cat": "pitch",
+      "q": "How do you check that your idea is not already priced in?",
+      "a": "Work out what the current price implies: the growth and margins a DCF needs to reach today's price, or how the multiple compares with peers and history. Compare your forecasts with analysts' consensus estimates.\n\nIf your numbers are the same as consensus, the idea is priced in. The idea is only an opportunity if you can show where and why the market is wrong.",
+      "follow": "What does a reverse DCF tell you?"
+    },
+    {
+      "cat": "pitch",
+      "q": "How would you pitch a stock to a macro trader rather than a stock picker?",
+      "a": "Lead with the macro link: what the stock is a play on, such as rates, oil, the dollar or Chinese growth, how sensitive it is to that driver and why it is a better way to express the view than the obvious instrument.\n\nThen keep the company detail short: valuation and one or two specific catalysts. A macro trader cares about the trade's exposure and liquidity more than about the business model.",
+      "follow": "Which stock would you use to express a view on rising rates?"
+    },
+    {
+      "cat": "pitch",
+      "q": "What is a pair trade?",
+      "a": "Buying one stock and shorting another, usually in the same sector, to bet on the gap between them rather than on the market. For example, buying the stronger of two retailers and shorting the weaker.\n\nIt removes most of the market and sector risk, so the result depends on your view on the two companies. The risk is that the pair moves apart for reasons outside your thesis.",
+      "follow": "How would you size the two legs?"
+    },
+    {
+      "cat": "pitch",
+      "q": "What questions should you expect after your pitch?",
+      "a": "On the numbers: revenue growth, margins, the valuation method and its key assumptions. On the thesis: why the market is wrong, what the catalyst is and when. On risk: the bear case, what would make you wrong and how you would size the position.\n\nAlso expect basic company questions, such as its main competitors, its largest segment or its share price today. Not knowing the price is a red flag.",
+      "follow": "What is the share price today?"
+    },
+    {
+      "cat": "pitch",
+      "q": "How would you pitch a company that has just fallen 30% on bad news?",
+      "a": "Separate the news from the business: is the bad news temporary, such as a one-off cost or a weak quarter, or does it damage the business for years? Then show what the new price implies against your estimate of value.\n\nBe honest about the risk: falling stocks often keep falling as estimates are cut, so you need a clear reason the market has overreacted and a catalyst that will show it.",
+      "follow": "What would stop you buying after a 30% fall?"
+    },
+    {
+      "cat": "pitch",
+      "q": "How do you choose a price target?",
+      "a": "Apply your valuation method to your forecasts at a point in time, usually twelve months ahead: for example, your next-year earnings per share times the multiple you think the stock deserves, cross-checked with a DCF.\n\nExplain why the multiple is right, against peers and the company's own history, and give the range for the bull and bear cases. A target without a method is just a number.",
+      "follow": "Why twelve months?"
     }
   ]
 }

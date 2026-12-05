@@ -238,6 +238,7 @@ html.js .nav__group:not(.is-open) .nav__links{visibility:hidden!important}
 .pw .pw-toc{text-align:center}
 .pw .pw-toc ol{columns:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:0 28px}
 .pw .pw-cv,.pw .cv{margin-inline:auto}
+.pw .pw-cv__ctl .dd__cgroup{justify-content:center;text-align:center}.pw .pw-cv__ctl .filters{justify-content:center;flex-wrap:wrap;overflow:visible}.pw .pw-cv__name{text-align:center}
 .pw .pw-cv figcaption{text-align:center}
 .ip .ip-filters{display:flex;flex-direction:column;align-items:center}
 }
