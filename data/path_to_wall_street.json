@@ -1001,6 +1001,83 @@
             }
           ]
         }
+      },
+      {
+        "id": "europe",
+      "chip": "Europe",
+        "group": "country",
+        "name": "Continental Europe, applying abroad",
+        "notes": [
+          "Translate your degree and give the scale: \"Bachelor's in Business Administration (local title in brackets), grade 8.6/10, top 5%\".",
+          "For US and UK firms drop the photo, date of birth and nationality you would add at home.",
+          "Write in English, one page, even if a European CV is often longer.",
+          "Say where you are eligible to work, and name the languages each market needs."
+        ],
+        "sample": {
+          "name": "Candidate Name",
+          "contact": "City, Country · email@example.com · +00 000 000 000 · linkedin.com/in/candidate · Eligible to work in the EU",
+          "sections": [
+            {
+              "title": "Education",
+              "rows": [
+                {
+                  "left": "University Name",
+                  "right": "City, Country",
+                  "sub": "Bachelor's in Business Administration (local title), expected June 2028",
+                  "subright": "Grade: 8.6/10, top 5% of 300",
+                  "bullets": [
+                    "Relevant modules: Corporate Finance, Financial Statement Analysis, Econometrics",
+                    "Erasmus exchange: University Name, City, Country, 2026"
+                  ]
+                },
+                {
+                  "left": "School Name",
+                  "right": "2024",
+                  "bullets": [
+                    "School-leaving exam: 18.4/20, top 2% nationally"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Experience",
+              "rows": [
+                {
+                  "left": "Firm Name, M&A Intern",
+                  "right": "June 2026 to August 2026",
+                  "bullets": [
+                    "Prepared valuation analyses and the teaser for the sale of a family-owned food company",
+                    "Built a list of 30 European buyers with their recent deals"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Activities",
+              "rows": [
+                {
+                  "left": "University Investment Club, Head of Equity Research",
+                  "right": "September 2025 to present",
+                  "bullets": [
+                    "Lead eight analysts writing a monthly report on the Euro Stoxx 50"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Skills and interests",
+              "rows": [
+                {
+                  "left": "Languages: French (native), English (C1, Cambridge Advanced), German (B1)",
+                  "bullets": [
+                    "Technical: Excel, PowerPoint, Python",
+                    "Interests: cycling, travel writing"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
       }
     ]
   },
