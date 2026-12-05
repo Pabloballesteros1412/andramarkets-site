@@ -59,9 +59,9 @@ td,.num{font-variant-numeric:tabular-nums}
 
 /* 3. Live */
 .live{display:grid;grid-template-columns:1fr;gap:0}
-.live__bar{display:flex;gap:6px;font-size:.8125rem;color:#b2b5be;border-bottom:1px solid #2a2e39;padding:6px 8px;background:#131722}
-.live__bar span{padding:2px 6px}.live__bar span.on{color:#f2f3f3}
-.live canvas{display:block;width:100%;height:380px;background:#131722}
+.live__bar{display:flex;gap:14px;align-items:center;padding:0 0 10px}
+.live canvas{display:block;width:100%;height:400px;background:#000}
+.edge{mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
 .crumbs{font-size:.8125rem;color:var(--ink-3)}
 .coinhead{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-top:6px}
 .coinhead .px{font-size:2rem;font-weight:300;letter-spacing:-.02em}
@@ -122,7 +122,7 @@ table.t{width:100%;border-collapse:collapse;margin-top:14px;font-size:.9375rem}
     <p class="part__k">1 · Encima de las siete secciones de Crypto</p>
     <div class="tape sim" data-sim="TradingView"><div class="tape__run" id="tapeRun"></div></div>
     <p class="tvmark"><u>Track all markets on TradingView</u></p>
-    <p class="note">La cinta va justo bajo la cabecera de la web en las siete secciones, en la portada de Crypto y en las 99 monedas: la misma pieza que la de Live Markets (46px, una línea fina debajo), con las 12 monedas más grandes sin stablecoins. Sus verdes y rojos son los de TradingView, como ya aprobaste allí. Sin las cookies de TradingView no aparece y la página sube.</p>
+    <p class="note">La cinta va justo bajo la cabecera de la web en las siete secciones, en la portada de Crypto y en las 99 monedas: la misma pieza que la de Live Markets (46px, una línea fina debajo), con las 12 monedas más grandes sin stablecoins. <b>Fondo transparente y bordes fundidos</b>, pero sus verdes y rojos son los de TradingView: este widget no deja cambiarlos. Sin las cookies de TradingView no aparece y la página sube.</p>
   </section>
 
   <!-- 2 -->
@@ -131,11 +131,11 @@ table.t{width:100%;border-collapse:collapse;margin-top:14px;font-size:.9375rem}
     <h2 class="ph" style="font-size:2.5rem">Prices</h2>
     <p class="lede">The hundred largest coins: what they are worth and how they moved.</p>
     <h3 class="h2">Live</h3>
-    <div class="tm sim" data-sim="TradingView" id="tm" style="margin-top:14px"></div>
+    <div class="tm sim edge" data-sim="TradingView" id="tm" style="margin-top:14px"></div>
     <p class="tvmark"><u>Track all markets on TradingView</u></p>
     <h3 class="h2">The market · Moves · Every coin</h3>
     <p class="src" style="font-size:.875rem;color:var(--ink-2)">Siguen como hoy, con nuestros datos. Cada moneda de la tabla gana un enlace «Compare» que abre el comparador con ella ya elegida.</p>
-    <p class="note">El mapa de calor de cripto de TradingView: cada bloque mide lo que vale la moneda y su color es el cambio del día. Va primero, como «Live», a todo el ancho (480px; 400px en el móvil). Pulsar un bloque abre su gráfico en TradingView; esa conducta no la podemos cambiar.</p>
+    <p class="note">El mapa de calor de cripto de TradingView: cada bloque mide lo que vale la moneda y su color es el cambio del día. Va primero, a todo el ancho (480px; 400px en el móvil). <b>Su fondo es transparente</b>, así que se ve el espacio de la web entre los bloques, y sus bordes se funden con el fondo. <b>Sus verdes y rojos no se pueden cambiar</b>: TradingView no da esa opción en este widget. Pulsar un bloque abre su gráfico en TradingView.</p>
   </section>
 
   <!-- 3 -->
@@ -145,11 +145,11 @@ table.t{width:100%;border-collapse:collapse;margin-top:14px;font-size:.9375rem}
     <div class="coinhead"><h2 class="ph" style="font-size:2.5rem">Ethereum</h2><span class="px num">$3,412.08</span><span class="up num">+$41.20 (+1.2%)</span></div>
     <p class="meta"><span>ETH</span><span>Rank 2</span><span>CoinGecko, 5 Dec 2026, 09:40 UTC</span><a class="lnk" href="#compare" style="color:var(--ink-2)">Compare</a></p>
     <h3 class="h2">Live</h3>
-    <div class="live sim" data-sim="TradingView" style="margin-top:14px"><div class="live__bar"><span>1m</span><span>15m</span><span class="on">1h</span><span>4h</span><span>D</span><span>│</span><span>Indicators</span><span>Compare</span></div><canvas id="candles" aria-label="Candles, simulated"></canvas></div>
+    <div class="live" style="margin-top:14px"><div class="live__bar" role="group" aria-label="Range"><button class="chip" aria-pressed="true">1D</button><button class="chip" aria-pressed="false">1M</button><button class="chip" aria-pressed="false">3M</button><button class="chip" aria-pressed="false">1Y</button><button class="chip" aria-pressed="false">5Y</button><button class="chip" aria-pressed="false">All</button></div><div class="sim edge" data-sim="TradingView"><canvas id="candles" aria-label="Candles, simulated"></canvas></div></div>
     <p class="tvmark"><u>ETHUSD chart by TradingView</u></p>
     <h3 class="h2">Key figures · Price · Returns · …</h3>
     <p class="src" style="font-size:.875rem;color:var(--ink-2)">El resto de la página sigue igual, con nuestro histórico.</p>
-    <p class="note">«Live» es el gráfico avanzado de TradingView en velas de una hora, con sus intervalos e indicadores, colocado justo después de la cabecera (480px; 400px en el móvil). Lo hacemos para las monedas que TradingView tenga (casi todas las 100); si alguna no está, el apartado no aparece. El precio de la cabecera sigue siendo el nuestro, con su hora.</p>
+    <p class="note"><b>Más bonito (5 dic).</b> «Live» pasa a ser el widget «Symbol Overview» de TradingView en velas, que sí deja elegir sus colores: <b>fondo negro</b> (sin el azul de TradingView), <b>velas con el verde #16a354 y el rojo #d6303a de Your fund</b>, cuadrícula con nuestras líneas finas, y textos en gris y en Inter. Los rangos (1D a All) son botones nuestros, iguales que los del resto de la web, y los bordes se funden con el fondo. A cambio pierde los indicadores y las herramientas de dibujo, que siguen en Live Markets. Es para las monedas que TradingView tenga (casi todas las 100); si alguna no está, el apartado no aparece. El precio de la cabecera sigue siendo el nuestro.</p>
   </section>
 
   <!-- 4 -->
@@ -249,10 +249,10 @@ table.t{width:100%;border-collapse:collapse;margin-top:14px;font-size:.9375rem}
       var k0 = 3412.08 / o; bars = bars.map(function (b) { return b.map(function (v) { return v * k0; }); });
       var mx = Math.max.apply(null, bars.map(function (b) { return b[1]; })), mn = Math.min.apply(null, bars.map(function (b) { return b[2]; }));
       var y = function (v) { return 12 + (mx - v) / (mx - mn) * (h - 40); };
-      g.strokeStyle = "#1e222d"; for (var gy = 0; gy < 6; gy++) { g.beginPath(); g.moveTo(0, 12 + gy * (h - 40) / 5); g.lineTo(w, 12 + gy * (h - 40) / 5); g.stroke(); }
-      bars.forEach(function (b, i) { var x = 6 + i * 8, up = b[3] >= b[0]; g.fillStyle = g.strokeStyle = up ? "#089981" : "#f23645";
+      g.strokeStyle = "rgba(242,243,243,.07)"; for (var gy = 0; gy < 6; gy++) { g.beginPath(); g.moveTo(0, 12 + gy * (h - 40) / 5); g.lineTo(w, 12 + gy * (h - 40) / 5); g.stroke(); }
+      bars.forEach(function (b, i) { var x = 6 + i * 8, up = b[3] >= b[0]; g.fillStyle = g.strokeStyle = up ? "#16a354" : "#d6303a";
         g.beginPath(); g.moveTo(x + 3, y(b[1])); g.lineTo(x + 3, y(b[2])); g.stroke(); g.fillRect(x, Math.min(y(b[0]), y(b[3])), 6, Math.max(1, Math.abs(y(b[0]) - y(b[3])))); });
-      g.fillStyle = "#b2b5be"; g.font = "11px -apple-system, Arial, sans-serif";
+      g.fillStyle = "#74797c"; g.font = "11px Inter, Arial, sans-serif";
       for (var t = 0; t < 6; t++) { var v = mx - t * (mx - mn) / 5; g.fillText(Math.round(v).toLocaleString("en-US"), w - 56, 16 + t * (h - 40) / 5); }
     }
     draw(); addEventListener("resize", draw);
