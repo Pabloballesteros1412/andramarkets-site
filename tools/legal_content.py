@@ -8,7 +8,7 @@ Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
 LEGAL_UPDATED = "2026-11-29"
-PRIVACY_UPDATED = "2026-12-02"
+PRIVACY_UPDATED = "2026-12-05"
 
 LEGAL = [
     ("publisher", "Who publishes this site",
@@ -152,9 +152,12 @@ PRIVACY = [
      "never shown. The trades you make in a league session are made on the server and kept with it: you "
      "can watch your own sessions again, and once a league day is over other players can watch any "
      "session of that day, trade by trade, under its player's public name.</p>"
+     "<p>If you take the <a href=\"../division-test/\">division test</a>, we keep its result with your "
+     "account: the division it recommends, the share each division scored, your answers and the date. Only "
+     "you see it, on the test's page and the account page; taking the test again replaces it.</p>"
      "<p>You can delete your account at any time on the account page (Delete my account). The account, "
-     "its email address and, if you played in the leagues, your public name and your scores are then "
-     "removed at once.</p>"),
+     "its email address, any division test result and, if you played in the leagues, your public name and "
+     "your scores are then removed at once.</p>"),
 
     ("collect", "What we collect",
      "<p>Very little. The site has no advertising and no tracking pixels, and Andra Markets "
@@ -224,7 +227,7 @@ PRIVACY = [
      "in. It writes the emails that confirm an address and reset a password, which Brevo delivers (below). When you sign in, your browser connects to it and it processes your IP address to "
      "answer and to limit excessive requests. It also keeps and serves the leagues: the public names, "
      "scores and tables, which your browser asks it for when you open the Leagues page or play a league "
-     "session. Nothing is sent to it unless you use the account page, the Leagues page or the league session of the Trading Simulator.</li>"
+     "session. It keeps the result of the division test with the account of whoever takes it. Nothing is sent to it unless you use the account page, the division test, the Leagues page or the league session of the Trading Simulator.</li>"
      "<li><b>Brevo</b> (Sendinblue SAS, France) delivers the two emails of an account, the one that "
      "confirms your address and the one that resets your password, from no-reply@andramarkets.com. It "
      "receives your email address and the message, and keeps a record of whether it was delivered. It "

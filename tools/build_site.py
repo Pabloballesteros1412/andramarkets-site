@@ -64,6 +64,7 @@ CRYPTO_PUBLIC = os.environ.get("CRYPTO_HIDE") != "1"
 import page_interview_simulator  # noqa: E402
 import page_firms  # noqa: E402
 import page_application_tracker  # noqa: E402
+import page_division_test  # noqa: E402
 import page_hedgefund  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -1894,6 +1895,9 @@ CAREERS_MAP = (
     ("application-tracker", "Application tracker", "application-tracker/",
      (("To apply", "application-tracker/#at-h-toapply"), ("Applied", "application-tracker/#at-h-applied"),
       ("Interview", "application-tracker/#at-h-interview"), ("Offer", "application-tracker/#at-h-offer"))),
+    # On the map and the account page, not in the menu (owner, 5 Dec 2026).
+    ("division-test", "Division test", "division-test/",
+     (("Twelve questions", "division-test/"), ("Six divisions", "division-test/#dv-title"))),
 )
 
 
@@ -4442,7 +4446,8 @@ def account_page():
     menu = "".join(f'<a href="../#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
         ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
-        ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/")))
+        ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
+        ("Division test", "division-test/")))
     year = dt.datetime.now(dt.timezone.utc).year
     return shell(
         title="Sign in: Andra Markets",
@@ -4482,6 +4487,7 @@ def account_page():
 <button class="go" type="submit">Save it{HOME_ARROW}</button></form>
 <p class="acct-note" role="status">At least 8 characters.</p></div>
 <div data-view="account" hidden><p class="acct-copy" data-email></p>
+<p class="acct-division" data-division hidden><span>Your division</span> <a href="../division-test/"></a> <span data-division-pct></span></p>
 <ul class="acct-links">{things}</ul>
 <button class="go" type="button" data-act="out">Sign out{HOME_ARROW}</button></div>
 <div data-view="delete" hidden><p class="acct-copy">Your account and its email address are removed for good. What you keep in this browser stays here.</p>
@@ -7396,6 +7402,8 @@ SEARCH_PAGE_TERMS = {
               "IB S&T offices internship programmes apply careers",
     "application-tracker/": "applications tracker deadlines status applied interview superday offer contacts notes "
                             "networking export",
+    "division-test/": "division test quiz which division suits me career fit investment banking sales trading quant "
+                      "asset management equity research hedge funds recommendation",
     "chart-of-the-day/": "chart sectors volatility VIX currencies dollar commodities oil gold digital assets bitcoin "
                          "crypto global indices close note daily share",
     "market-history/": "S&P 500 history 1928 crash bear market drawdown recovery Great Depression 1929 Black Monday "
@@ -7595,6 +7603,7 @@ SEARCH_PAGES = [
     ("Interview simulator", "interview-simulator/", "Page"),
     ("Firms", "firms/", "Page"),
     ("Application tracker", "application-tracker/", "Page"),
+    ("Division test", "division-test/", "Page"),
     ("The Lab", "lab/", "Page"),
     ("Simulators", "simulators/", "Page"),
     ("Options", "lab/options/", "Tools"),
@@ -7743,7 +7752,7 @@ def write_discovery(notes, library):
 # Section pages built in their own modules (tools/page_*.py), each returning
 # {output path: page HTML}: the Research and Careers sections added on 1 Nov 2026.
 PAGE_MODULES = (page_live_markets, page_chart_of_the_day, page_central_banks, page_recession_watch, page_market_history,
-                page_interview_simulator, page_firms, page_application_tracker, page_crypto, page_hedgefund)
+                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_crypto, page_hedgefund)
 
 
 def main():
@@ -7907,7 +7916,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "contact", "account", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "division-test", "contact", "account", "tools-map", "research-map", "markets", "live-markets",
              "hedge-fund-data", "404.html")
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.
@@ -7972,7 +7981,7 @@ def csp_policy(page_html):
     # no script of TradingView's, so only frame-src opens.
     framed = live or "assets/connections.js" in page_html
     # The account page (assets/account.js) calls Supabase, where the accounts are kept.
-    accounts = f" {SUPABASE_URL}" if "assets/account.js" in page_html or "assets/league-api.js" in page_html else ""
+    accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
     # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
     maps = sorted(set(re.findall(r"https://[a-z0-9.-]+", html.unescape(m.group(1))))

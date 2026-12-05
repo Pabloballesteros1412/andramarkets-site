@@ -107,6 +107,12 @@ record. The daily note is one module among others, not the centrepiece.
   programmes name, and each programme's window and apply link, from
   `data/recruiting_calendar.json` only. Type chips use the calendar's own
   groups (Banks, Boutiques, Asset managers, Hedge funds, Trading and quant).
+- Division test (`division-test/`, owner-approved mock and build, 5 Dec 2026):
+  twelve questions on how the reader likes to work that recommend one of six
+  divisions (IB, S&T, Quant trading, AM, ER, hedge funds), with the reasons and
+  where to start on the site. Signed-in readers only; the result is kept in
+  their account (Supabase Auth user data) and shown on the account page. Linked
+  from the account page and the Careers map, not the menu. A guide, not a verdict.
 - Application tracker (`application-tracker/`, owner-approved sketch, 1 Nov
   2026): the reader's applications (calendar programmes or their own), status,
   deadlines, next step, contacts and notes, kept in the browser's localStorage
