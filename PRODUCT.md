@@ -87,7 +87,7 @@ record. The daily note is one module among others, not the centrepiece.
   - Recruiting calendar (`recruiting-calendar/`, owner-approved preview,
     30 Oct 2026; replaced the timeline by academic year; its own section of
     the Careers menu since 1 Nov 2026, owner: it left the guide, and
-    `break-into-wall-street/recruiting-calendar/` redirects): US only (owner's choice), about 40 banks, boutiques, asset managers,
+    `break-into-wall-street/recruiting-calendar/` redirects): US only (owner's choice), about 70 banks, boutiques, asset managers,
     hedge funds and trading firms, by date and by firm, from
     `data/recruiting_calendar.json`. No free source lists firms' dates and the
     aggregators' terms forbid reuse, so the file is kept by hand from each
@@ -102,7 +102,7 @@ record. The daily note is one module among others, not the centrepiece.
     know, a worked example, practice cards whose progress stays in the
     browser, and common mistakes; Brainteasers adds a timed mental maths drill.
     Content in `data/technicals/`, reviewed before publishing.
-- Firms (`firms/`, owner-approved sketch, 1 Nov 2026): the ~40 firms of the
+- Firms (`firms/`, owner-approved sketch, 1 Nov 2026): the ~70 firms of the
   Recruiting calendar with their type, the divisions and US offices their
   programmes name, and each programme's window and apply link, from
   `data/recruiting_calendar.json` only. Type chips use the calendar's own
