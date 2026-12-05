@@ -9,9 +9,10 @@ figures behind Previous and Actual. build_site.py reads it.
 
 Sources: each publisher's own schedule (see SOURCES), values from FRED,
 Eurostat, the ECB, the ONS, the Bank of England and TreasuryDirect, and the
-earnings of 2,100 companies (UNIVERSE): the S&P 500 and the S&P MidCap 400
-(membership from State Street's SPY and MDY holdings), the STOXX Europe 600
-(iShares' holdings) and the 600 largest across six Asian markets; market cap,
+earnings of 3,000 companies (UNIVERSE): the S&P 1500, that is the S&P 500, the
+S&P MidCap 400 and the S&P SmallCap 600 (membership from State Street's SPY,
+MDY and SPSM holdings), the STOXX Europe 600 (iShares' holdings) and the 900
+largest across six Asian markets; market cap,
 dates and EPS from Yahoo Finance.
 
 When a source fails, its events stay as last fetched and the page shows the
@@ -1018,6 +1019,8 @@ SOURCES = {
             "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy", "fn": None},
     "mdy": {"name": "State Street, MDY holdings (S&P MidCap 400)",
             "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-midcap-400-etf-trust-mdy", "fn": None},
+    "sml": {"name": "State Street, SPSM holdings (S&P SmallCap 600)",
+            "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-portfolio-sp-600-small-cap-etf-spsm", "fn": None},
 }
 # Sources that always have something in a five-week window: an empty answer
 # means the page changed, so it counts as a failure and the last copy stays.
@@ -1344,7 +1347,7 @@ def xlsx_rows(raw):
 
 def ssga_members(fund, least):
     """Tickers of a State Street SPDR fund's holdings: SPY for the S&P 500, MDY for the
-    S&P MidCap 400."""
+    S&P MidCap 400, SPSM for the S&P SmallCap 600."""
     raw = fetch(f"https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-{fund}.xlsx")
     table = xlsx_rows(raw)
     head = next(i for i, r in enumerate(table) if "Ticker" in r)
@@ -1365,6 +1368,11 @@ def spy_members():
 
 def mdy_members():
     return ssga_members("mdy", 300)
+
+
+def sml_members():
+    """The S&P SmallCap 600: SPSM's holdings."""
+    return ssga_members("spsm", 450)
 
 
 class Yahoo:
@@ -1608,11 +1616,11 @@ def stoxx600_members():
 
 
 # How many companies each market's earnings rows follow (owner's request,
-# 27 Nov 2026: 2,100 in all; it was 400 each since 11 Nov 2026 and 200 each
-# since 26 Oct 2026): every company of the S&P 500 and the S&P MidCap 400 (the
-# S&P 900), every company of the STOXX Europe 600, and the 600 largest across
-# the six Asian markets.
-UNIVERSE = {"us": 900, "europe": 600, "asia": 600}
+# 5 Dec 2026: 3,000 in all; 2,100 since 27 Nov 2026, 400 each since 11 Nov 2026
+# and 200 each since 26 Oct 2026): every company of the S&P 1500 (the S&P 500,
+# the S&P MidCap 400 and the S&P SmallCap 600), every company of the STOXX
+# Europe 600, and the 900 largest across the six Asian markets.
+UNIVERSE = {"us": 1500, "europe": 600, "asia": 900}
 
 # Asia: Yahoo Finance's screener ranks each market by market cap; the top
 # companies across the six markets, one listing each.
@@ -1647,10 +1655,10 @@ def pick_listing(group):
 # six are picked: enough that dual listings and preferred lines dropped below
 # never leave the list short. Yahoo's screener answers up to 250 a call; on
 # 11 Nov 2026 the 400th company was worth $17bn and every market's 250th less
-# than $11bn. With 600 picked (27 Nov 2026) the cut is lower, so each market is
-# read in two calls, its 500 largest.
+# than $11bn. With 600 picked (27 Nov 2026) the cut is lower, so each market was
+# read in two calls; with 900 (5 Dec 2026) in three, its 750 largest.
 ASIA_SCREEN = 250
-ASIA_PAGES = 2
+ASIA_PAGES = 3
 
 
 def asia_universe(yahoo, n=UNIVERSE["asia"]):
@@ -1777,12 +1785,23 @@ def europe_universe(cache, yahoo, n=UNIVERSE["europe"]):
     return top
 
 
+def same_root(a, b):
+    """Two US tickers of one company's share classes: GOOG and GOOGL, FOX and FOXA,
+    RUSHA and RUSHB. Different companies can share a name once "Corp" and the
+    like are dropped (First BanCorp, FBP, and First Bancorp, FBNC, both in the
+    S&P SmallCap 600), so the name alone does not merge them."""
+    a, b = a.split("-")[0], b.split("-")[0]
+    return a.startswith(b) or b.startswith(a) or (len(a) == len(b) > 2 and a[:-1] == b[:-1])
+
+
 def us_universe(cache, yahoo, n=UNIVERSE["us"]):
-    # The S&P 500 (SPY's holdings) and the S&P MidCap 400 (MDY's), each keeping its
-    # last good list when State Street does not answer. Without the S&P 500 there is
-    # no US list; without the MidCap 400, the S&P 500 alone.
+    # The S&P 500 (SPY's holdings), the S&P MidCap 400 (MDY's) and the S&P SmallCap
+    # 600 (SPSM's), each keeping its last good list when State Street does not
+    # answer. Without the S&P 500 there is no US list; without one of the others,
+    # the rest.
     lists = {}
-    for key, get, label in (("spy", spy_members, "S&P 500"), ("mdy", mdy_members, "S&P MidCap 400")):
+    for key, get, label in (("spy", spy_members, "S&P 500"), ("mdy", mdy_members, "S&P MidCap 400"),
+                            ("sml", sml_members, "S&P SmallCap 600")):
         try:
             lists[key] = get()
             cache[key] = {"tickers": lists[key], "ok": dt.datetime.now(UTC).isoformat(timespec="seconds"), "error": None}
@@ -1792,15 +1811,15 @@ def us_universe(cache, yahoo, n=UNIVERSE["us"]):
             cache.setdefault(key, {})["error"] = f"{type(e).__name__}: {e}"[:200]
             if not lists[key] and key == "spy":
                 raise ValueError(f"no {label} membership list yet") from e
-    members = list(dict.fromkeys((lists["spy"] or []) + (lists["mdy"] or [])))
+    members = list(dict.fromkeys((lists["spy"] or []) + (lists["mdy"] or []) + (lists["sml"] or [])))
     quotes = [q for q in yahoo.quotes(members) if q.get("marketCap")]
     quotes.sort(key=lambda q: -q["marketCap"])
-    top, seen = [], set()
+    top, seen = [], {}
     for q in quotes:
         key = company(q.get("longName") or q.get("shortName") or q["symbol"])
-        if key in seen:
+        if any(same_root(q["symbol"], t) for t in seen.get(key, ())):
             continue
-        seen.add(key)
+        seen.setdefault(key, []).append(q["symbol"])
         q["_country"] = "US"
         top.append(q)
         if len(top) == n:
@@ -1940,7 +1959,7 @@ def report_type(qobs, aobs, end):
 
 
 # Per-company Yahoo requests (EPS and first-session moves) are paced and stop
-# at a time budget, so a deploy with 2,100 companies stays well inside its
+# at a time budget, so a deploy with 3,000 companies stays well inside its
 # 15 minutes; whatever is left is fetched first next run.
 PACE = 0.3
 YAHOO_BUDGET = float(os.environ.get("CAL_YAHOO_BUDGET", "180"))

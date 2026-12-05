@@ -1418,13 +1418,13 @@ def nav_art(key):
 
 
 # Companies followed in each market (UNIVERSE in tools/calendar_data.py) and in all three
-# (owner, 27 Nov 2026: 2,100; it was 400 a market).
-MARKET_N = {"us": 900, "europe": 600, "asia": 600}
+# (owner, 5 Dec 2026: 3,000; 2,100 since 27 Nov 2026, 400 a market before).
+MARKET_N = {"us": 1500, "europe": 600, "asia": 900}
 CO_TOTAL = f"{sum(MARKET_N.values()):,}"
 # What each market's companies are, said in a sentence: "against {CO_FOLLOWED[m]}".
-CO_FOLLOWED = {"us": "the 900 companies of the S&amp;P 500 and the S&amp;P MidCap 400",
+CO_FOLLOWED = {"us": "the 1,500 companies of the S&amp;P 1500",
                "europe": "the 600 companies of the STOXX Europe 600",
-               "asia": "the 600 largest companies in the six Asian markets"}
+               "asia": "the 900 largest companies in the six Asian markets"}
 
 # In the order of the menu (owner, 28 Nov 2026): Markets, Research, Hedge Fund Data, Tools, Crypto, Careers.
 NAV_GROUPS = (
@@ -1763,7 +1763,7 @@ NOT_FOUND_LINKS = (("Home", "Markets, tools and research", ""),
                    ("Close notes", "The daily US market close", "reports/"),
                    ("Calendar", "Economic releases and earnings", "calendar/"),
                    ("Dashboards", "Rates, credit, volatility and more", "dashboards/"),
-                   ("Companies", "2,100 listed companies", "companies/"),
+                   ("Companies", f"{CO_TOTAL} listed companies", "companies/"),
                    ("Lab", "Calculators that run in your browser", "lab/"))
 
 
@@ -5369,7 +5369,7 @@ def cal_sources_section(cal):
         when = day_med(dt.date.fromisoformat(max(oks)[:10])) if oks else None
         note = (f"Last good figures {when}" if failing and when else "Not available yet" if not when else when)
         rows.append(f'<li><span class="cl__srcname">{esc(ind_src)}, figures</span><span>{note}</span></li>')
-    for key in ("spy", "mdy", "stoxx600"):  # the membership lists
+    for key in ("spy", "mdy", "sml", "stoxx600"):  # the membership lists
         lst = cal.get(key) or {}
         when = day_med(dt.date.fromisoformat(lst["ok"][:10])) if lst.get("ok") else None
         note = ("Last good copy " + when if lst.get("error") and when else when or "Not available yet")
@@ -5379,8 +5379,8 @@ def cal_sources_section(cal):
             f"release. Previous is the last published figure; Actual is the first print, taken within a week of the "
             f"release. No consensus forecasts for economic releases: no free source is reliable enough. When a source fails, its last good "
             f"copy stays, with its date.</p>"
-            f"<p>Earnings are the next report of the companies of the S&amp;P 500 and the S&amp;P MidCap 400 (members from State "
-            f"Street's SPY and MDY holdings), of the STOXX Europe 600 (members from iShares' holdings of its STOXX Europe 600 "
+            f"<p>Earnings are the next report of the companies of the S&amp;P 1500: the S&amp;P 500, the S&amp;P MidCap 400 "
+            f"and the S&amp;P SmallCap 600 (members from State Street's SPY, MDY and SPSM holdings), of the STOXX Europe 600 (members from iShares' holdings of its STOXX Europe 600 "
             f"ETF) and of the {MARKET_N['asia']} largest listed in Japan, Taiwan, South Korea, Hong Kong, mainland China and India, one "
             f"listing each, ranked by market cap in dollars. Market caps, dates and EPS from Yahoo Finance: for earnings, "
             f"Previous is the analysts' average EPS estimate for the quarter and Actual the EPS the company reports, on "
@@ -5518,10 +5518,10 @@ def calendar_link(cal, d):
 
 
 # Company pages ----------------------------------------------------------------
-# One page per company in the calendar's earnings universe (the S&P 500 and S&P
-# MidCap 400, the STOXX Europe 600 and the 600 largest in six Asian markets), from
+# One page per company in the calendar's earnings universe (the S&P 1500, the
+# STOXX Europe 600 and the 900 largest in six Asian markets), from
 # .cache/companies/companies.json (tools/company_data.py). Owner-approved
-# design, 22 Oct 2026; 600 companies since 28 Oct 2026, 1,200 since 11 Nov 2026, 2,100 since 27 Nov 2026. assets/company.js draws the charts from the figures
+# design, 22 Oct 2026; 600 companies since 28 Oct 2026, 1,200 since 11 Nov 2026, 2,100 since 27 Nov 2026, 3,000 since 5 Dec 2026. assets/company.js draws the charts from the figures
 # embedded in each page.
 
 CO_DATA = ROOT / ".cache" / "companies" / "companies.json"
@@ -5583,8 +5583,8 @@ def co_logo(t):
 
 
 def co_slug(t):
-    """URL folder: 'nvda', 'asml-as', '7203-t'."""
-    return t.lower().replace(".", "-")
+    """URL folder: 'nvda', 'asml-as', '7203-t', 'm-m-ns' for M&M.NS."""
+    return t.lower().replace(".", "-").replace("&", "-")
 
 
 # The names people use, for the companies in the list today; a company that
@@ -6343,7 +6343,7 @@ def companies_index(data):
   <div class="wrap">
     <header class="page__head">
       <h1 class="page__title">Companies</h1>
-      <p class="lede">{CO_TOTAL} companies: the S&amp;P 500 and the S&amp;P MidCap 400, the STOXX Europe 600 and the {MARKET_N['asia']} largest across the six Asian markets, the companies the earnings calendar follows, ranked by market value in dollars. Each has a page with its valuation, its peers, where its revenue goes and how the shares have done against the market. Search finds any other US-listed company too.</p>
+      <p class="lede">{CO_TOTAL} companies: the S&amp;P 1500 (the S&amp;P 500, MidCap 400 and SmallCap 600), the STOXX Europe 600 and the {MARKET_N['asia']} largest across the six Asian markets, the companies the earnings calendar follows, ranked by market value in dollars. Each has a page with its valuation, its peers, where its revenue goes and how the shares have done against the market. Search finds any other US-listed company too.</p>
     </header>
     <section class="co-globe" aria-labelledby="co-globe-h" hidden>
       <div class="lens-h"><h2 class="visually-hidden" id="co-globe-h">The companies as a globe</h2><p class="lens-read" aria-live="polite"></p></div>
@@ -7472,12 +7472,12 @@ def pf_news_analysts(name_html):
 
 
 def live_page(companies):
-    """/companies/live/?t=TICK: the profile of a US company outside the 2,100.
+    """/companies/live/?t=TICK: the profile of a US company outside the 3,000.
 
     One static page. assets/profile.js reads ?t= and fills it from the profile
     API (PROFILE_API, the Cloudflare Worker in worker/), section by section:
     each starts as a skeleton of its final shape and ends as content, or as an
-    error that says what failed and offers to try again. A ticker among the 2,100
+    error that says what failed and offers to try again. A ticker among the 3,000
     goes to its own page (data-known); one that does not trade goes to the
     search on the Companies index."""
     sk, sec = pf_sk, pf_sec
@@ -7608,7 +7608,7 @@ def profile_redirect():
 
 
 def fin_ticker(t):
-    """Finnhub's form of a US ticker of the 2,100: BRK-B is BRK.B."""
+    """Finnhub's form of a US ticker of the 3,000: BRK-B is BRK.B."""
     return t.replace("-", ".")
 
 
