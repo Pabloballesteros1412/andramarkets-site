@@ -117,11 +117,11 @@ record. The daily note is one module among others, not the centrepiece.
   decisions, minutes and key speeches, Treasury note and bond auctions, NYSE
   holidays and early closes, options expiry, the S&P 500 rebalance, the Fed
   blackout and one-off events, plus the next report of every company of the
-  S&P 500 and the S&P MidCap 400. Dates from each publisher's own schedule; times in New York and
+  S&P 1500 (S&P 500, MidCap 400 and SmallCap 600). Dates from each publisher's own schedule; times in New York and
   Madrid; Previous and Actual from FRED, Eurostat, the ECB, the ONS, the Bank
   of England and TreasuryDirect, each Actual linked to its release. No
-  consensus forecasts for economic releases (no reliable free source). Earnings: SPY
-  and MDY holdings for membership, Yahoo Finance for market cap, dates and EPS: the
+  consensus forecasts for economic releases (no reliable free source). Earnings: SPY,
+  MDY and SPSM holdings for membership, Yahoo Finance for market cap, dates and EPS: the
   analysts' average estimate against the EPS the company reports on its own adjusted
   basis, there on the day (owner, 30 Nov 2026; until then the diluted EPS a year
   before against the diluted EPS, which waited weeks for the filing); an estimated
@@ -129,7 +129,7 @@ record. The daily note is one module among others, not the centrepiece.
   never guessed. A failing source keeps its last good copy with its date.
   Close notes link to their session's events from the calendar's first week.
   Earnings also cover every STOXX Europe 600 company (iShares
-  holdings for membership) and the 600 largest listed in Japan, Taiwan, South
+  holdings for membership) and the 900 largest listed in Japan, Taiwan, South
   Korea, Hong Kong, mainland China and India (Yahoo Finance, one listing each:
   the mainland A-share for dual listings, the Hong Kong listing for Chinese
   companies whose primary listing is in New York), ranked by market cap in
