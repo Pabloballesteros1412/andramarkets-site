@@ -257,7 +257,7 @@ PRIVACY = [
      "requests; Andra Markets keeps no log of it.</li>"
      "<li><b>TradingView</b> (TradingView, Inc., United States) supplies the live quotes, charts, "
      "heatmaps, company figures, screener, quotes table, world economy map and headlines on the <a href=\"../live-markets/\">Live Markets</a> page, the tape of quotes on the "
-     "home page, and the tape of coins, the map of coins and the live charts on the pages of <a href=\"../crypto/\">Crypto</a>. They are TradingView's own widgets, loaded from TradingView into frames on those "
+     "home page, and the map of coins and the live charts on the pages of <a href=\"../crypto/\">Crypto</a>. They are TradingView's own widgets, loaded from TradingView into frames on those "
      "pages, and only once you have allowed Live quotes in the cookie notice: your browser then connects to TradingView when you open one of them, and it receives your IP "
      "address, your browser and device type and the address of the page, and may keep its own cookies or "
      "storage inside its frames, under <a href=\"https://www.tradingview.com/privacy-policy/\" "
