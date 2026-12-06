@@ -2,223 +2,352 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Proposal: Forum</title>
-<!-- Design proposal, 6 Dec 2026, second pass. Mock only: not linked from any real page; nothing is saved.
-     The owner asked for a forum inside Andra Markets (6 Dec 2026), in English, open to any language, and
-     turned down the first pass (categories and threads): "un foro libre, en el que no haya temas
-     determinados, tú inicias sesión y hablas". So: one open conversation. Sign in, write, and everyone's
-     posts run down one column, newest first; each post can be answered in place. To approve: the column,
-     the field at the top, replies opening under a post, $TICKER links with the day's move, and what a
-     signed-out reader and an administrator see (the switch at the top is part of the mock, not the page). -->
+<!-- Design proposal, 6 Dec 2026, third pass. Mock only: not linked from any real page; nothing is saved.
+     The owner asked for a forum inside Andra Markets, in English, open to any language. First pass
+     (categories and threads) and second pass (one column of posts with replies under each) turned down:
+     "quiero que sea un chat, como un grupo de wasap", reactions with emoji, replies "igual que el formato
+     wasap o ig", the whole screen on a computer, no photos or videos, links only to our own pages.
+     To approve: the full-screen room, the bubbles (a departure from the Flat Record Rule: see the notes),
+     reactions, replies by quoting, links to the site as cards, and the signed-out and administrator views
+     (the switch at the top is part of the mock, not of the page). -->
 <style>
 @font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#74797c;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52;--gutter:clamp(16px,4vw,56px)}
+:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#74797c;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52;
+  --them:#141618;--me:#2a2e31;--pop:#0c0d0e}
 *{box-sizing:border-box}
+html,body{height:100%}
 html{background:#000}
-body{margin:0;color:var(--ink);font-family:var(--font);font-size:1.0625rem;line-height:1.55;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),#000 url("../../assets/space.webp") center top/cover fixed}
+body{margin:0;color:var(--ink);font-family:var(--font);font-size:1rem;line-height:1.45;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;overflow:hidden;
+  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),#000 url("../../assets/space.webp") center/cover fixed}
 button,input,textarea{font:inherit;color:inherit}
 button{background:none;border:0;cursor:pointer;padding:0}
-h1,h2,h3,p,ul,ol{margin:0}
-ul,ol{list-style:none;padding:0}
+p,h1,h2,ul{margin:0}ul{list-style:none;padding:0}
 a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 [hidden]{display:none!important}
-.wrap{max-width:1440px;margin:0 auto;padding:0 var(--gutter)}
-
-.mock{display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;justify-content:center;padding:10px var(--gutter);border-bottom:1px dashed var(--rule-strong);font-size:.8125rem;color:var(--ink-3)}
-.mock button{color:var(--ink-3);padding:6px 0;border-bottom:1px solid transparent}
-.mock button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
-
-.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:12px;font-size:.8125rem;letter-spacing:.3em;text-transform:uppercase}
-.brand img{height:26px;width:auto}
-.menu{display:flex;gap:28px;font-size:.875rem;color:var(--ink-2)}
-.menu a:hover,.menu .on{color:var(--ink)}
-
-.head{text-align:center;padding:clamp(48px,9vh,112px) 0 clamp(28px,4vw,44px)}
-.head h1{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:700;letter-spacing:-.038em;line-height:1;color:var(--ink-head)}
-.head p{color:var(--ink-2);margin:16px auto 0;max-width:52ch;font-size:clamp(1rem,1.25vw,1.125rem)}
-.head .meta{font-size:.8125rem;color:var(--ink-3);margin-top:10px}
-
-.go{display:inline-flex;align-items:center;gap:18px;font-size:.8125rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);min-height:44px}
-.arr{width:56px;height:10px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.go:hover .arr{transform:translateX(10px)}
 .mv--up{color:var(--up-text)}.mv--down{color:var(--down-text)}
 
-.col{max-width:54rem;margin:0 auto;padding:0 0 120px}
+.mock{flex:none;display:flex;gap:4px 16px;flex-wrap:wrap;align-items:center;justify-content:center;padding:6px 16px;border-bottom:1px dashed var(--rule-strong);font-size:.75rem;color:var(--ink-3)}
+.mock button{color:var(--ink-3);padding:4px 0;border-bottom:1px solid transparent}
+.mock button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.mock a{text-decoration:underline 1px var(--rule-strong);text-underline-offset:.2em}
 
-/* the field at the top */
-.say{padding:8px 0 22px;border-bottom:1px solid var(--rule-strong)}
-.area{display:block;width:100%;border:0;border-bottom:1px solid var(--rule-strong);background:none;border-radius:0;outline:0;padding:10px 0;font-size:1.25rem;line-height:1.5;resize:vertical;min-height:58px}
-.area::placeholder{color:var(--ink-3)}
-.area:focus{border-bottom-color:var(--ink)}
-.help{font-size:.8125rem;color:var(--ink-3);margin-top:8px}
-.help code{font-family:inherit;color:var(--ink-2)}
-.row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:10px}
-.msg{font-size:.8125rem;color:var(--ink-3)}
-.msg b{color:var(--ink-2);font-weight:400}
-.signin{padding:8px 0 26px;border-bottom:1px solid var(--rule-strong);text-align:center}
-.signin p{color:var(--ink-2)}
-.signin .go{margin-top:10px}
+/* the room fills the screen */
+.room{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto minmax(0,1fr) auto}
+.top{grid-column:1/-1;display:flex;align-items:center;gap:18px;height:64px;padding:0 24px;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:10px;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-2)}
+.brand img{height:22px}
+.brand:hover{color:var(--ink)}
+.title{flex:1;display:flex;flex-direction:column;align-items:center;line-height:1.2}
+.title h1{font-size:1.125rem;font-weight:700;letter-spacing:-.02em;color:var(--ink-head)}
+.title p{font-size:.8125rem;color:var(--ink-3)}
+.title p b{color:var(--ink-2);font-weight:400}
+.top .acct{font-size:.875rem;color:var(--ink-2)}
+.top .acct:hover{color:var(--ink)}
+.top .ppl{display:none;font-size:.875rem;color:var(--ink-2)}
 
-.sorts{display:flex;gap:20px;padding-top:10px}
-.sorts button{font-size:.875rem;color:var(--ink-3);padding:8px 0;border-bottom:1px solid transparent}
-.sorts button:hover{color:var(--ink)}
-.sorts button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+/* messages */
+.log{grid-column:1;overflow-y:auto;padding:20px max(24px,calc((100% - 980px)/2)) 12px;scroll-behavior:smooth;overscroll-behavior:contain}
+.day{display:flex;justify-content:center;margin:14px 0}
+.day span{font-size:.75rem;color:var(--ink-2);background:var(--pop);padding:4px 12px;border-radius:8px}
+.sys{text-align:center;font-size:.75rem;color:var(--ink-3);margin:10px 0}
+.m{display:flex;flex-direction:column;align-items:flex-start;margin-top:2px;position:relative}
+.m.first{margin-top:12px}
+.m.me{align-items:flex-end}
+.b{position:relative;max-width:min(64%,560px);background:var(--them);padding:7px 10px 7px 12px;border-radius:14px;overflow-wrap:anywhere}
+.m.first .b{border-top-left-radius:4px}
+.m.me .b{background:var(--me)}
+.m.me.first .b{border-top-left-radius:14px;border-top-right-radius:4px}
+.n{display:flex;gap:8px;align-items:baseline;font-size:.8125rem;margin-bottom:2px}
+.n .h{font-weight:600;color:var(--ink-2);cursor:pointer}
+.n .h:hover{color:var(--ink)}
+.n .d{color:var(--ink-3);font-size:.75rem}
+.n .op{font-size:.6875rem;color:var(--ink-2);border:1px solid var(--rule-strong);padding:0 5px;border-radius:4px}
+.t{white-space:pre-wrap}
+.t b{font-weight:600}
+.time{float:right;font-size:.6875rem;color:#9a9fa2;margin:8px 0 -4px 12px;font-variant-numeric:tabular-nums}
+.tk{border-bottom:1px solid var(--rule-strong);white-space:nowrap}
+.tk:hover{border-bottom-color:var(--ink)}
+.tk span{font-variant-numeric:tabular-nums;font-size:.875em;margin-left:3px}
 
-/* the conversation */
-.post{padding:26px 0;border-bottom:1px solid var(--rule)}
-.post.new{animation:in .5s cubic-bezier(.2,.8,.2,1)}
-@keyframes in{from{opacity:0;transform:translateY(-6px)}}
-.who{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:.875rem}
-.who .h{font-weight:600;color:var(--ink);cursor:pointer}
-.who .h:hover{text-decoration:underline 1px var(--rule-strong);text-underline-offset:.2em}
-.who .d,.who .w{color:var(--ink-3)}
-.who .op{font-size:.75rem;color:var(--ink-2);border-bottom:1px solid var(--rule-strong)}
-.body{margin-top:10px;max-width:65ch}
-.body p+p{margin-top:10px}
-.body b{font-weight:600}
-.body a.tk{border-bottom:1px solid var(--rule-strong);white-space:nowrap}
-.body a.tk:hover{border-bottom-color:var(--ink)}
-.body a.tk span{font-variant-numeric:tabular-nums;font-size:.875em;margin-left:4px}
-.acts{display:flex;gap:22px;flex-wrap:wrap;margin-top:12px;font-size:.8125rem;color:var(--ink-3)}
-.acts button{color:var(--ink-3);min-height:28px}
-.acts button:hover{color:var(--ink)}
-.acts .useful[aria-pressed="true"],.acts .open[aria-expanded="true"]{color:var(--ink)}
-.acts b{font-weight:400;font-variant-numeric:tabular-nums;margin-left:6px}
-.acts .adm{display:none}
-body.admin .acts .adm{display:inline}
-.gone{padding:22px 0;border-bottom:1px solid var(--rule);font-size:.875rem;color:var(--ink-3)}
+/* a reply: the quoted message inside the bubble */
+.q{display:block;width:100%;text-align:left;margin:2px 0 6px;padding:5px 9px;border-left:2px solid var(--ink-2);background:rgba(255,255,255,.045);border-radius:6px;font-size:.8125rem;color:var(--ink-2)}
+.q b{display:block;font-weight:600;color:var(--ink);font-size:.75rem}
+.q span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.flash .b{animation:flash 1.2s ease-out}
+@keyframes flash{0%,30%{box-shadow:0 0 0 2px var(--ink)}100%{box-shadow:0 0 0 2px transparent}}
 
-/* replies, opened under a post */
-.replies{margin:18px 0 0 2px;padding-left:22px;border-left:1px solid var(--rule-strong)}
-.replies .post{padding:14px 0;border-bottom:0}
-.replies .post+.post{border-top:1px solid var(--rule)}
-.replies .body{font-size:1rem}
-.replies .area{font-size:1rem;min-height:40px;padding:8px 0}
-.replies .row{margin-top:4px}
-.replies .go{min-height:36px}
-.more{display:flex;justify-content:center;margin-top:28px}
+/* a link to one of our pages: a card inside the bubble */
+.card{display:grid;grid-template-columns:28px 1fr;gap:2px 10px;margin:4px 0 6px;padding:9px 10px;border-radius:8px;background:rgba(0,0,0,.45);border-left:2px solid var(--ink-3)}
+.card:hover{border-left-color:var(--ink)}
+.card img{grid-row:span 3;width:28px;height:auto;align-self:center;opacity:.9}
+.card .u{font-size:.6875rem;color:#9a9fa2}
+.card .ct{font-size:.875rem;font-weight:600}
+.card .cd{font-size:.8125rem;color:var(--ink-2)}
 
-dialog{background:#000;color:var(--ink);border:1px solid var(--rule-strong);padding:32px;max-width:30rem;width:calc(100% - 32px)}
+/* reactions under the bubble */
+.rx{display:flex;gap:4px;margin:-6px 8px 2px;position:relative;z-index:1}
+.m.me .rx{justify-content:flex-end}
+.rx button{display:inline-flex;align-items:center;gap:4px;font-size:.8125rem;line-height:1;padding:3px 7px;border-radius:12px;background:var(--pop);border:1px solid var(--rule)}
+.rx button b{font-weight:400;font-size:.75rem;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.rx button.mine{border-color:var(--ink-2)}
+.rx button.mine b{color:var(--ink)}
+
+/* hover actions */
+.tools{position:absolute;top:-14px;display:flex;gap:2px;background:var(--pop);border:1px solid var(--rule-strong);border-radius:16px;padding:2px;opacity:0;pointer-events:none;transition:opacity .12s}
+.m:not(.me) .tools{left:min(64%,560px);margin-left:-40px}
+.m.me .tools{right:min(64%,560px);margin-right:-40px}
+.m:hover .tools,.m.open .tools,.m:focus-within .tools{opacity:1;pointer-events:auto}
+.tools button{width:30px;height:28px;border-radius:14px;display:grid;place-items:center;color:var(--ink-2)}
+.tools button:hover{background:var(--them);color:var(--ink)}
+.tools svg{width:16px;height:16px}
+.tools .adm{display:none}
+body.admin .tools .adm{display:grid}
+
+/* the picker */
+.pick{position:fixed;z-index:20;display:flex;gap:2px;padding:5px;background:var(--pop);border:1px solid var(--rule-strong);border-radius:24px;transform-origin:bottom center;animation:pop .16s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:scale(.9)}}
+.pick button{font-size:1.375rem;width:40px;height:40px;border-radius:20px;transition:transform .12s}
+.pick button:hover{transform:scale(1.2);background:var(--them)}
+.menu2{position:fixed;z-index:20;background:var(--pop);border:1px solid var(--rule-strong);border-radius:10px;padding:4px;min-width:170px;animation:pop .14s ease-out}
+.menu2 button{display:block;width:100%;text-align:left;padding:8px 12px;border-radius:6px;font-size:.875rem;color:var(--ink-2)}
+.menu2 button:hover{background:var(--them);color:var(--ink)}
+
+.typing{font-size:.8125rem;color:var(--ink-3);padding:6px 0 0;min-height:24px}
+
+/* the composer */
+.foot{grid-column:1;padding:8px max(24px,calc((100% - 980px)/2)) max(16px,env(safe-area-inset-bottom));border-top:1px solid var(--rule)}
+.replying{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.replying .q{margin:0;flex:1}
+.replying .x{color:var(--ink-3);font-size:1.25rem;width:32px;height:32px}
+.replying .x:hover{color:var(--ink)}
+.bar{display:flex;align-items:flex-end;gap:8px}
+.ib{flex:none;width:44px;height:44px;border-radius:22px;display:grid;place-items:center;color:var(--ink-2)}
+.ib:hover{color:var(--ink);background:var(--them)}
+.ib svg{width:22px;height:22px}
+.in{flex:1;min-height:44px;max-height:160px;resize:none;border:1px solid var(--rule-strong);background:var(--them);border-radius:22px;padding:10px 16px;outline:0;line-height:1.45}
+.in:focus{border-color:var(--ink-2)}
+.in::placeholder{color:var(--ink-3)}
+.send{background:var(--ink);color:#000}
+.send:hover{background:#fff;color:#000}
+.hint{font-size:.75rem;color:var(--ink-3);margin-top:6px;padding-left:52px}
+.signin{display:flex;align-items:center;justify-content:center;gap:18px;height:60px;color:var(--ink-2);font-size:.9375rem}
+.go{display:inline-flex;align-items:center;gap:14px;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.go svg{width:48px;height:10px;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.go:hover svg{transform:translateX(8px)}
+
+/* page links */
+.pages{position:absolute;bottom:calc(100% + 6px);left:0;right:0;max-height:320px;overflow:auto;background:var(--pop);border:1px solid var(--rule-strong);border-radius:12px;padding:6px;animation:pop .14s ease-out}
+.pages input{width:100%;border:0;border-bottom:1px solid var(--rule-strong);background:none;padding:8px 10px;outline:0;margin-bottom:4px}
+.pages button{display:grid;grid-template-columns:1fr auto;gap:12px;width:100%;text-align:left;padding:8px 10px;border-radius:6px}
+.pages button:hover,.pages button:focus-visible{background:var(--them)}
+.pages button span{font-size:.75rem;color:var(--ink-3)}
+.foot{position:relative}
+
+/* people, at the right on wide screens */
+.side{grid-column:2;grid-row:2/4;border-left:1px solid var(--rule);overflow-y:auto;padding:20px 22px}
+.side h2{font-size:.8125rem;font-weight:400;color:var(--ink-3);margin:0 0 10px}
+.side h2+ul{margin-bottom:26px}
+.side li{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--rule);font-size:.875rem}
+.side li span{color:var(--ink-3);font-size:.75rem}
+.side li .on::before{content:"";display:inline-block;width:6px;height:6px;border-radius:3px;background:var(--ink);margin-right:8px;vertical-align:1px}
+.side .rules li{display:block;color:var(--ink-2);border:0;padding:3px 0}
+.side .x{display:none}
+
+dialog{background:#000;color:var(--ink);border:1px solid var(--rule-strong);padding:28px;max-width:26rem;width:calc(100% - 32px);border-radius:12px}
 dialog::backdrop{background:rgba(0,0,0,.7)}
-dialog h3{font-size:1.75rem;font-weight:700;letter-spacing:-.03em}
-dialog .d{color:var(--ink-3);font-size:.875rem;margin-top:4px}
-dialog dl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0;padding:16px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+dialog h3{font-size:1.5rem;font-weight:700;letter-spacing:-.03em;margin:0}
+dialog .d{color:var(--ink-3);font-size:.875rem;margin-top:2px}
+dialog dl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0;padding:14px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 dialog dt{font-size:.75rem;color:var(--ink-3)}
-dialog dd{margin:0;font-size:1.5rem;font-weight:300;font-variant-numeric:tabular-nums}
-dialog .links{display:flex;gap:22px;justify-content:space-between;font-size:.875rem;color:var(--ink-3)}
+dialog dd{margin:0;font-size:1.375rem;font-weight:300}
+dialog .links{display:flex;justify-content:space-between;font-size:.875rem;color:var(--ink-3)}
 
-.foot{border-top:1px solid var(--rule);padding:32px 0 40px;font-size:.8125rem;color:var(--ink-3);display:flex;justify-content:space-between;gap:16px}
-.notes{max-width:72ch;margin:0 auto 80px;padding-top:20px;border-top:1px dashed var(--rule-strong);font-size:.875rem;color:var(--ink-3)}
-.notes h2{font-size:.9375rem;color:var(--ink-2);margin-bottom:8px;font-weight:600}
-.notes li{margin:6px 0;padding-left:14px;position:relative}
-.notes li::before{content:"–";position:absolute;left:0}
-
-@media (max-width:960px){.menu{display:none}}
-@media (max-width:640px){body{font-size:1rem}.area{font-size:1.0625rem}.replies{padding-left:14px}}
-@media (prefers-reduced-motion:reduce){.arr{transition:none}.post.new{animation:none}}
+@media (max-width:1100px){
+  .room{grid-template-columns:minmax(0,1fr)}
+  .side{position:fixed;inset:0 0 0 auto;width:min(320px,86vw);background:#000;z-index:30;display:none}
+  .side.show{display:block}
+  .side .x{display:block;margin-left:auto;color:var(--ink-2);font-size:1.5rem}
+  .top .ppl{display:block}
+}
+@media (max-width:640px){
+  .top{padding:0 12px;gap:10px}
+  .brand span,.title .xtra{display:none}
+  .title{align-items:flex-start}
+  .log{padding:12px 10px}
+  .b{max-width:84%}
+  .m:not(.me) .tools{left:auto;right:16%;margin:0}
+  .m.me .tools{right:auto;left:16%;margin:0}
+  .foot{padding:6px 8px max(10px,env(safe-area-inset-bottom))}
+  .hint{display:none}
+  .ib{width:40px;height:40px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.log{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <div class="mock" role="group" aria-label="Mock only">
   <span>Mock only · view as</span>
-  <button data-as="reader" aria-pressed="true">Signed-in reader</button>
+  <button data-as="reader" aria-pressed="true">Signed in</button>
   <button data-as="out" aria-pressed="false">Signed out</button>
   <button data-as="admin" aria-pressed="false">Administrator</button>
+  <span>·</span><a href="#notes" onclick="document.getElementById('notes').showModal();return false">Notes for the owner</a>
 </div>
 
-<div class="wrap">
-  <header class="bar">
-    <a class="brand" href="#"><img src="../../andra-horse.png" alt="">Andra Markets</a>
-    <nav class="menu"><a href="#">Markets</a><a href="#">Careers</a><a href="#">Tools</a><a href="#">Research</a><a href="#" class="on">Forum</a><a href="#">Contact us</a><a href="#" id="acct">Account</a></nav>
+<div class="room">
+  <header class="top">
+    <a class="brand" href="#"><img src="../../andra-horse.png" alt=""><span>Andra Markets</span></a>
+    <div class="title"><h1>Forum</h1><p><b>9 here now</b><span class="xtra"> · 1,284 members · talk, not investment advice</span></p></div>
+    <button class="ppl" id="pplBtn">People</button>
+    <a class="acct" href="#" id="acct">Account</a>
   </header>
 
-  <main>
-    <div class="head">
-      <h1>Forum</h1>
-      <p>Sign in and talk. About anything, in any language.</p>
-      <p class="meta">Talk, not investment advice.</p>
+  <main class="log" id="log" aria-live="polite"></main>
+
+  <footer class="foot" id="foot">
+    <div class="replying" id="replying" hidden>
+      <div class="q" id="rq"></div><button class="x" id="rx" aria-label="Cancel the reply">×</button>
     </div>
-
-    <div class="col">
-      <form class="say" id="say">
-        <textarea class="area" id="text" placeholder="Say something" aria-label="Say something"></textarea>
-        <p class="help"><code>**bold**</code> · <code>$AAPL</code> links a company or coin with its move today · Be kind, no buy or sell calls.</p>
-        <div class="row"><span class="msg">Posting as <b>pablo_b</b></span><button class="go" type="submit">Post <svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1"/></svg></button></div>
-      </form>
-      <div class="signin" id="signin" hidden>
-        <p>Anyone can read. To talk, sign in.</p>
-        <a class="go" href="#">Sign in <svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
-      </div>
-
-      <div class="sorts" role="group" aria-label="Order"><button aria-pressed="true">Latest</button><button aria-pressed="false">Most useful</button></div>
-      <div id="feed"></div>
-      <div class="more"><button class="go">Earlier <svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1"/></svg></button></div>
+    <div class="pages" id="pages" hidden>
+      <input id="pq" placeholder="Find a page on Andra Markets" aria-label="Find a page">
+      <div id="pl"></div>
     </div>
-  </main>
+    <form class="bar" id="say">
+      <button type="button" class="ib" id="linkBtn" aria-label="Link a page of the site" title="Link a page of the site"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M117.18 188.74a12 12 0 0 1 0 17l-5.12 5.12A58.26 58.26 0 0 1 70.6 228a58.62 58.62 0 0 1-41.46-100.08l34.75-34.75a58.64 58.64 0 0 1 98.56 28.11 12 12 0 1 1-23.37 5.44 34.65 34.65 0 0 0-58.22-16.58l-34.75 34.75A34.62 34.62 0 0 0 70.57 204a34.41 34.41 0 0 0 24.49-10.14l5.11-5.12a12 12 0 0 1 17.01 0ZM226.83 45.17a58.65 58.65 0 0 0-82.93 0l-5.11 5.11a12 12 0 0 0 17 17l5.12-5.12a34.63 34.63 0 1 1 49 49l-34.81 34.7A34.39 34.39 0 0 1 150.61 156a34.63 34.63 0 0 1-33.69-26.72 12 12 0 0 0-23.38 5.44A58.64 58.64 0 0 0 150.56 180h.05a58.28 58.28 0 0 0 41.47-17.17l34.75-34.75a58.62 58.62 0 0 0 0-82.91Z"/></svg></button>
+      <textarea class="in" id="in" rows="1" placeholder="Message" aria-label="Message"></textarea>
+      <button type="submit" class="ib send" aria-label="Send"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M231.87 114l-168-95.89A16 16 0 0 0 40.92 37.34L71.55 128l-30.63 90.67A16 16 0 0 0 56 240a16.15 16.15 0 0 0 7.93-2.1l167.92-96.05a16 16 0 0 0 .05-27.89ZM56 224a.56.56 0 0 0 0-.12L85.74 136H144a8 8 0 0 0 0-16H85.74L56.06 32.16A.46.46 0 0 0 56 32l168 95.83Z"/></svg></button>
+    </form>
+    <p class="hint">Text only: no photos or videos. Link any page of Andra Markets with the chain, or type <b>$NVDA</b> for a company or coin.</p>
+    <div class="signin" id="signin" hidden>Anyone can read. To talk, <a class="go" href="#">Sign in <svg viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor"/></svg></a></div>
+  </footer>
 
-  <footer class="foot"><span>© 2026 Andra Markets</span><span>Forum rules · Privacy and cookies</span></footer>
-
-  <section class="notes">
-    <h2>Notes for the owner</h2>
-    <ul>
-      <li>One open conversation, with no categories or topics and no thread titles. You sign in, write in the field at the top and press Post. Your post appears at the head of the column, above everyone else's.</li>
-      <li>Each post can be answered right where it is: "Reply" opens its replies under it, behind a thin line, with a field to answer. There's no separate page.</li>
-      <li>Two orders: Latest (the default) and Most useful.</li>
-      <li>Names are the public names from Leagues, with the division in ink-3. Clicking a name opens a small card with that person's posts and useful count, and a link to their league record.</li>
-      <li>"Useful" is the only reaction. There are no downvotes or karma.</li>
-      <li>Writing <code>$NVDA</code> links to the company's page (or the coin's) and shows today's move in green or red, always with its sign. That's the only colour on the page.</li>
-      <li>Moderation: anyone can report a post. Administrators can hide a post or shut someone out of the forum. A hidden post leaves one line in ink-3.</li>
-      <li>Signed out, you can read everything, and the field becomes "Sign in". The mock really posts what you type in the field at the top, but it's gone when you reload.</li>
-    </ul>
-  </section>
+  <aside class="side" id="side">
+    <button class="x" id="sideX" aria-label="Close">×</button>
+    <h2>Here now</h2>
+    <ul id="here"></ul>
+    <h2>Three rules</h2>
+    <ul class="rules"><li>1. Be kind.</li><li>2. No buy or sell calls.</li><li>3. No promotion.</li></ul>
+  </aside>
 </div>
 
 <dialog id="prof">
   <h3>tessa_k</h3>
-  <p class="d">Gallop · joined Nov 2026</p>
-  <dl><div><dt>Posts</dt><dd>160</dd></div><div><dt>Replies</dt><dd>148</dd></div><div><dt>Useful</dt><dd>903</dd></div></dl>
+  <p class="d">Gallop · member since Nov 2026</p>
+  <dl><div><dt>Messages</dt><dd>1,204</dd></div><div><dt>Reactions</dt><dd>3,880</dd></div><div><dt>Division</dt><dd>Gallop</dd></div></dl>
   <div class="links"><a href="#">League record →</a><button onclick="this.closest('dialog').close()">Close</button></div>
 </dialog>
+
+<dialog id="notes" style="max-width:40rem">
+  <h3>Notes for the owner</h3>
+  <ul style="margin-top:14px;font-size:.875rem;color:var(--ink-2);display:grid;gap:8px">
+    <li>– One chat room for everyone, like a WhatsApp group. On a computer it fills the screen: the conversation in the middle, the people here now and the three rules on the right. On phones the people sit behind "People".</li>
+    <li>– Bubbles: other people's at the left (#141618), yours at the right (#2a2e31). Consecutive messages from the same person stack without repeating the name. This breaks the Flat Record Rule (no boxes, square corners). It would be an exception for the forum only, like the ones for the terminal and Leagues, and it needs your approval.</li>
+    <li>– Names stay in grey (WhatsApp colours them; here colour only means a rise or a fall). Each name carries its Leagues division. Clicking it opens that person's card.</li>
+    <li>– Reactions: hover over a message (long press on a phone) and pick 👍 ❤️ 😂 😮 🔥 📈 📉. They show as small counts under the bubble; tap one to add or remove yours. The emoji keep their own colours: they are not figures, so the Rise and Fall Rule doesn't apply to them.</li>
+    <li>– Replies, as in WhatsApp and Instagram: "Reply" puts the message above the field, and the reply goes out with that message quoted inside it. Tap the quote to jump to the original, which lights up for a moment.</li>
+    <li>– No photos, videos or files. Links only to our own site: the chain opens a search of the site's pages and adds a card with the horse, the title and a line. Pasting an andramarkets.com address makes the same card. Addresses on other sites are sent as plain text, not as a link. $TICKER links to the company or coin with today's move, signed and in green or red. In this mock that move is made up.</li>
+    <li>– Moderation: anyone can report a message from the "…" menu. Administrators can delete any message and shut someone out. A deleted message leaves "This message was deleted".</li>
+    <li>– Signed out, you can read everything, and the field becomes "Sign in". The mock really sends what you type, but it's gone when you reload.</li>
+  </ul>
+  <div class="links" style="margin-top:18px"><span></span><button onclick="this.closest('dialog').close()">Close</button></div>
+</dialog>
+
 <script>
-var P=[
- {a:"northwind",d:"Canter",w:"4 min ago",u:38,b:'<p>Payrolls beat again and core services are not cooling, yet the dots still show two cuts next year. Is the market reading the Fed wrong, or am I?</p><p>Banks like it: <a class="tk" href="#">$JPM<span class="mv--up">+1.84%</span></a> and <a class="tk" href="#">$GS<span class="mv--up">+2.10%</span></a>, while <a class="tk" href="#">$TLT<span class="mv--down">−0.92%</span></a> keeps sliding.</p>',
-  r:[{a:"tessa_k",d:"Gallop",w:"2 min ago",b:"<p>The dots are a forecast, not a promise. Watch the two-year more than the ten-year: the front end is where a cut gets priced out first.</p>"},{a:"lucas.m",d:"Trot",w:"1 min ago",b:"<p>Agreed. Fed & Rates has the whole curve on one chart; 2s10s has been steepening for three weeks.</p>"}]},
- {a:"maya.r",d:"Walk",w:"18 min ago",u:44,b:"<p>Anyone else heard back from spring weeks yet? Applied to six in October, one HireVue so far. Feels like shouting into the void.</p>",r:[{a:"kestrel",d:"Canter",w:"11 min ago",b:"<p>Two tests, no interviews yet. Last year the invites came in January, so don't panic.</p>"},{a:"jon_h",d:"Trot",w:"9 min ago",b:"<p>Same here. Practise the numerical tests in the meantime, they cut most people there.</p>"},{a:"maya.r",d:"Walk",w:"5 min ago",b:"<p>Thanks both, that helps.</p>"}]},
- {gone:1},
- {a:"kestrel",d:"Canter",w:"41 min ago",u:19,b:"<p>Lost my whole morning in the last hour of today's league session again. Flat into the close from now on. Lesson learned (for the fifth time).</p>",r:[]},
- {a:"satoshi_ish",d:"Trot",w:"1 h ago",u:23,b:'<p>Bitcoin and the Nasdaq are moving together again: <a class="tk" href="#">$BTC<span class="mv--down">−3.12%</span></a> today on a red tech day. So much for the uncorrelated asset.</p>',r:[{a:"northwind",d:"Canter",w:"52 min ago",b:"<p>It was only ever uncorrelated when nobody owned it.</p>"}]},
- {a:"andra",op:"Andra Markets",w:"2 h ago",u:52,b:"<p>Welcome to the forum. No topics and no rules beyond three: be kind, no buy or sell calls, no promotion. Hay muchos lectores de España y Latinoamérica: escribid en el idioma que queráis.</p>",r:[]}
+var ME="pablo_b",EMO=["👍","❤️","😂","😮","🔥","📈","📉"];
+var PAGES=[["Fed & Rates","fed-rates/","The policy rate, the dots and the curve"],["Leagues","leagues/","One invented session a day, scored against the market"],["Trading Simulator","simulators/trading-simulator/","Trade the markets with paper money"],["Your fund","simulators/your-fund/","Run a paper fund of your own"],["Break into Wall Street","break-into-wall-street/","The guide from first year to offer"],["Recruiting calendar","recruiting-calendar/","When each firm opens and closes"],["Markets Interview Prep","interview-prep/","The questions and how to answer them"],["CV builder","cv-builder/","A one-page CV from thirteen templates"],["Crypto: Bitcoin","crypto/bitcoin/","Price, network and who holds it"],["Bitcoin vs markets","crypto/markets/","Bitcoin against stocks, gold and the dollar"],["Recession watch","recession-watch/","The signals, one page"],["Chart of the day","chart-of-the-day/","One chart, every weekday"],["Calendar","calendar/","Data and earnings this week"],["Market history","market-history/","Crashes and rallies, told one by one"]];
+function card(i){var p=PAGES[i];return '<a class="card" href="#"><img src="../../andra-horse.png" alt=""><span class="u">andramarkets.com/'+p[1]+'</span><span class="ct">'+p[0]+'</span><span class="cd">'+p[2]+'</span></a>'}
+var M=[
+ {day:"Yesterday"},
+ {a:"andra",op:1,t:"Welcome to the forum 👋 Talk about anything, in any language. Three rules on the right.",tm:"18:02",rx:{"❤️":[1,0],"👍":[23,0]}},
+ {a:"kestrel",d:"Canter",t:"Lost my whole morning in the last hour of today's league session. Again.",tm:"21:40",rx:{"😂":[6,1]}},
+ {a:"kestrel",d:"Canter",t:"Flat into the close from now on.",tm:"21:40"},
+ {day:"Today"},
+ {sys:"maya.r joined"},
+ {id:"fed",a:"northwind",d:"Canter",t:"Payrolls beat again and the dots still show two cuts next year. Is the market reading the Fed wrong, or am I?",tm:"09:12",rx:{"🔥":[4,0],"😮":[2,0]}},
+ {a:"northwind",d:"Canter",t:"Banks like it: $JPM and $GS up, $TLT still sliding.",tm:"09:12",rx:{"📈":[3,0]}},
+ {id:"two",a:"tessa_k",d:"Gallop",re:"fed",t:"The dots are a forecast, not a promise. Watch the two-year more than the ten-year.",tm:"09:15",rx:{"👍":[7,1]}},
+ {a:"lucas.m",d:"Trot",re:"two",t:"This. The whole curve is on one chart here:",link:0,tm:"09:17"},
+ {a:ME,d:"Trot",t:"Steepening for three weeks now 📈",tm:"09:18",rx:{"👍":[2,0]}},
+ {id:"sw",a:"maya.r",d:"Walk",t:"Anyone heard back from spring weeks yet? Applied to six, one HireVue so far 😅",tm:"10:03"},
+ {a:"jon_h",d:"Trot",re:"sw",t:"Last year the invites came in January, don't panic. The dates are all here:",link:5,tm:"10:05",rx:{"❤️":[3,0]}},
+ {del:1,a:"satoshi_ish",tm:"10:20"},
+ {a:"satoshi_ish",d:"Trot",t:"Bitcoin and the Nasdaq moving together again, $BTC down on a red tech day. So much for uncorrelated.",tm:"10:22",rx:{"😂":[5,0],"📉":[2,0]}}
 ];
-function $(i){return document.getElementById(i)}
-function who(x){return '<p class="who"><span class="h" data-p>'+x.a+'</span>'+(x.op?'<span class="op">'+x.op+'</span>':'<span class="d">'+x.d+'</span>')+'<span class="w">'+x.w+'</span></p>'}
-var ARR='<svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1"/></svg>';
-function post(x,i){
- if(x.gone)return '<p class="gone">A moderator hid this post: it broke a forum rule (no buy or sell calls).</p>';
- var n=x.r.length;
- return '<article class="post" data-i="'+i+'">'+who(x)+'<div class="body">'+x.b+'</div><div class="acts"><button class="useful" aria-pressed="false">Useful<b>'+x.u+'</b></button><button class="open" aria-expanded="false">'+(n?'Replies<b>'+n+'</b>':'Reply')+'</button><button class="rep">Report</button><button class="adm">Hide</button><button class="adm">Shut out</button></div>'+
-  '<div class="replies" hidden>'+x.r.map(function(r){return '<div class="post">'+who(r)+'<div class="body">'+r.b+'</div></div>'}).join("")+
-  '<form class="ans"><textarea class="area" placeholder="Reply to '+x.a+'" aria-label="Reply"></textarea><div class="row"><span class="msg"></span><button class="go" type="submit">Reply '+ARR+'</button></div></form></div></article>';
-}
-function draw(){$("feed").innerHTML=P.map(post).join("");wire($("feed"))}
+var MOVE={JPM:1.84,GS:2.10,TLT:-0.92,BTC:-3.12,NVDA:1.37,AAPL:-0.41};
 function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function fmt(s){return "<p>"+esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\$([A-Z]{1,5})\b/g,function(m,t){var v=(Math.random()*5-2.5),c=v>=0?"mv--up":"mv--down";return '<a class="tk" href="#">$'+t+'<span class="'+c+'">'+(v>=0?"+":"−")+Math.abs(v).toFixed(2)+'%</span></a>'}).replace(/\n+/g,"</p><p>")+"</p>"}
-function wire(root){
- root.querySelectorAll(".useful").forEach(function(b){b.onclick=function(){var on=b.getAttribute("aria-pressed")!=="true",n=b.querySelector("b");b.setAttribute("aria-pressed",on);n.textContent=+n.textContent+(on?1:-1)}});
- root.querySelectorAll(".open").forEach(function(b){b.onclick=function(){var r=b.closest(".post").querySelector(".replies"),on=r.hidden;r.hidden=!on;b.setAttribute("aria-expanded",on);if(on&&as!=="out")r.querySelector("textarea").focus()}});
- root.querySelectorAll(".rep").forEach(function(b){b.onclick=function(){b.textContent=b.textContent==="Report"?"Report? Choose again":"Reported"}});
- root.querySelectorAll("[data-p]").forEach(function(b){b.onclick=function(){$("prof").querySelector("h3").textContent=b.textContent;$("prof").showModal()}});
- root.querySelectorAll(".ans").forEach(function(f){f.hidden=as==="out";f.onsubmit=function(e){e.preventDefault();var t=f.querySelector("textarea");if(!t.value.trim())return;var i=+f.closest(".post").dataset.i;P[i].r.push({a:"pablo_b",d:"Trot",w:"just now",b:fmt(t.value)});var d=document.createElement("div");d.className="post new";d.innerHTML=who(P[i].r[P[i].r.length-1])+'<div class="body">'+fmt(t.value)+'</div>';f.before(d);wire(d);t.value="";var o=f.closest(".post").querySelector(".open");o.innerHTML='Replies<b>'+P[i].r.length+'</b>'}});
+function fmt(s){return esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\$([A-Z]{1,5})\b/g,function(m,t){var v=MOVE[t]!=null?MOVE[t]:+(Math.random()*5-2.5).toFixed(2);MOVE[t]=v;return '<a class="tk" href="#">$'+t+'<span class="'+(v>=0?"mv--up":"mv--down")+'">'+(v>=0?"+":"−")+Math.abs(v).toFixed(2)+'%</span></a>'})}
+function byId(id){for(var i=0;i<M.length;i++)if(M[i].id===id)return M[i]}
+function quote(x){return '<b>'+(x.a===ME?"You":x.a)+'</b><span>'+fmt(x.t)+'</span>'}
+var log=document.getElementById("log"),as="reader",n=0;
+function render(){
+  var h="",prev=null;
+  M.forEach(function(x,i){
+    if(!x.id)x.id="m"+i;
+    if(x.day){h+='<div class="day"><span>'+x.day+'</span></div>';prev=null;return}
+    if(x.sys){h+='<p class="sys">'+x.sys+'</p>';prev=null;return}
+    var me=x.a===ME,first=!prev||prev.a!==x.a;prev=x;
+    var b='<div class="m'+(me?" me":"")+(first?" first":"")+'" data-id="'+x.id+'" tabindex="-1"><div class="b">';
+    if(x.del){b+='<span class="t" style="color:#9a9fa2">This message was deleted</span><span class="time">'+x.tm+'</span></div></div>';h+=b;return}
+    if(first&&!me)b+='<p class="n"><span class="h" data-p>'+x.a+'</span>'+(x.op?'<span class="op">Andra Markets</span>':'<span class="d">'+x.d+'</span>')+'</p>';
+    if(x.re){var o=byId(x.re);b+='<button class="q" data-go="'+x.re+'">'+quote(o)+'</button>'}
+    if(x.link!=null)b+=card(x.link);
+    b+='<span class="t">'+fmt(x.t)+'</span><span class="time">'+x.tm+'</span></div>';
+    var rx=x.rx||{},keys=Object.keys(rx).filter(function(k){return rx[k][0]>0});
+    if(keys.length)b+='<div class="rx">'+keys.map(function(k){return '<button data-r="'+k+'" class="'+(rx[k][1]?"mine":"")+'" aria-label="'+k+' '+rx[k][0]+'">'+k+'<b>'+rx[k][0]+'</b></button>'}).join("")+'</div>';
+    b+='<div class="tools"><button data-a="react" aria-label="React"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M128 24a104 104 0 1 0 104 104A104.11 104.11 0 0 0 128 24Zm0 192a88 88 0 1 1 88-88 88.1 88.1 0 0 1-88 88Zm-48-100a12 12 0 1 1 12 12 12 12 0 0 1-12-12Zm72 0a12 12 0 1 1 12 12 12 12 0 0 1-12-12Zm24.49 41.58c-10.29 17.79-28.4 28.42-48.49 28.42s-38.2-10.63-48.49-28.42a8 8 0 0 1 13.85-8C101.19 162.18 113.88 172 128 172s26.81-9.82 34.64-22.42a8 8 0 1 1 13.85 8Z"/></svg></button><button data-a="reply" aria-label="Reply"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M232 200a8 8 0 0 1-16 0 88.1 88.1 0 0 0-88-88H51.31l34.35 34.34a8 8 0 0 1-11.32 11.32l-48-48a8 8 0 0 1 0-11.32l48-48a8 8 0 0 1 11.32 11.32L51.31 96H128a104.11 104.11 0 0 1 104 104Z"/></svg></button><button data-a="more" aria-label="More"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M140 128a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm56-12a12 12 0 1 0 12 12 12 12 0 0 0-12-12Zm-136 0a12 12 0 1 0 12 12 12 12 0 0 0-12-12Z"/></svg></button></div>';
+    h+=b+'</div>';
+  });
+  log.innerHTML=h+'<p class="typing" id="typing">tessa_k is typing…</p>';
 }
-$("say").onsubmit=function(e){e.preventDefault();var t=$("text");if(!t.value.trim())return;P.unshift({a:"pablo_b",d:"Trot",w:"just now",u:0,b:fmt(t.value),r:[]});t.value="";draw();$("feed").firstChild.classList.add("new")};
-document.querySelectorAll(".sorts button").forEach(function(b){b.onclick=function(){document.querySelectorAll(".sorts button").forEach(function(o){o.setAttribute("aria-pressed",o===b)})}});
-var as="reader";
-document.querySelectorAll(".mock [data-as]").forEach(function(b){b.onclick=function(){document.querySelectorAll(".mock [data-as]").forEach(function(o){o.setAttribute("aria-pressed",o===b)});as=b.dataset.as;document.body.classList.toggle("admin",as==="admin");$("say").hidden=as==="out";$("signin").hidden=as!=="out";$("acct").textContent=as==="out"?"Sign in":"Account";document.querySelectorAll(".ans").forEach(function(f){f.hidden=as==="out"})}});
-draw();
+function bottom(){log.scrollTop=log.scrollHeight}
+function closePops(){document.querySelectorAll(".pick,.menu2").forEach(function(e){e.remove()});document.querySelectorAll(".m.open").forEach(function(e){e.classList.remove("open")})}
+function react(id,e){var x=byId(id);x.rx=x.rx||{};var r=x.rx[e]||[0,0];if(r[1]){r[0]--;r[1]=0}else{for(var k in x.rx)if(x.rx[k][1]){x.rx[k][0]--;x.rx[k][1]=0}r[0]++;r[1]=1}x.rx[e]=r;var s=log.scrollTop;render();log.scrollTop=s}
+function at(el,pop){document.body.appendChild(pop);var r=el.getBoundingClientRect(),w=pop.offsetWidth;pop.style.left=Math.max(8,Math.min(innerWidth-w-8,r.left+r.width/2-w/2))+"px";pop.style.top=Math.max(8,r.top-pop.offsetHeight-6)+"px"}
+var replyTo=null;
+function setReply(id){replyTo=id;document.getElementById("rq").innerHTML=quote(byId(id));document.getElementById("replying").hidden=false;document.getElementById("in").focus()}
+log.addEventListener("click",function(e){
+  var t=e.target.closest("button,[data-p]");if(!t)return;
+  var m=t.closest(".m"),id=m&&m.dataset.id;
+  if(t.dataset.p!=null){var d=document.getElementById("prof");d.querySelector("h3").textContent=t.textContent;d.showModal();return}
+  if(t.dataset.r){if(as==="out")return;react(id,t.dataset.r);return}
+  if(t.dataset.go){var o=log.querySelector('[data-id="'+t.dataset.go+'"]');o.scrollIntoView({block:"center"});o.classList.remove("flash");void o.offsetWidth;o.classList.add("flash");return}
+  var a=t.dataset.a;if(!a)return;closePops();if(as==="out"&&a!=="more")return;m.classList.add("open");
+  if(a==="reply"){closePops();setReply(id);return}
+  if(a==="react"){var p=document.createElement("div");p.className="pick";p.innerHTML=EMO.map(function(x){return '<button>'+x+'</button>'}).join("");p.onclick=function(ev){var b=ev.target.closest("button");if(b){closePops();react(id,b.textContent)}};at(t,p);return}
+  if(a==="more"){var mm=document.createElement("div");mm.className="menu2";mm.innerHTML='<button data-k="copy">Copy text</button><button data-k="rep">Report</button>'+(as==="admin"?'<button data-k="del">Delete for everyone</button><button data-k="out">Shut '+(byId(id).a)+' out</button>':"");mm.onclick=function(ev){var b=ev.target.closest("button");if(!b)return;if(b.dataset.k==="rep"){b.textContent="Reported";setTimeout(closePops,700);return}if(b.dataset.k==="del"){byId(id).del=1;closePops();var s=log.scrollTop;render();log.scrollTop=s;return}closePops()};at(t,mm)}
+});
+/* long press on phones */
+var lp;log.addEventListener("touchstart",function(e){var m=e.target.closest(".m");if(!m||as==="out")return;lp=setTimeout(function(){closePops();m.classList.add("open");m.querySelector('[data-a="react"]').click()},450)},{passive:true});
+["touchend","touchmove"].forEach(function(k){log.addEventListener(k,function(){clearTimeout(lp)},{passive:true})});
+document.addEventListener("click",function(e){if(!e.target.closest(".pick,.menu2,.tools"))closePops();if(!e.target.closest("#pages,#linkBtn"))document.getElementById("pages").hidden=true});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){closePops();document.getElementById("pages").hidden=true}});
+
+var pendingLink=null,inp=document.getElementById("in");
+function now(){var d=new Date();return ("0"+d.getHours()).slice(-2)+":"+("0"+d.getMinutes()).slice(-2)}
+document.getElementById("say").onsubmit=function(e){e.preventDefault();var v=inp.value.trim();
+  var mm=v.match(/andramarkets\.com\/([\w\-\/]+)/);if(mm&&pendingLink==null){PAGES.forEach(function(p,i){if(p[1].replace(/\/$/,"")===mm[1].replace(/\/$/,""))pendingLink=i});if(pendingLink!=null)v=v.replace(/\S*andramarkets\.com\/[\w\-\/]+/,"").trim()}
+  if(!v&&pendingLink==null)return;
+  M.push({a:ME,d:"Trot",t:v,tm:now(),re:replyTo,link:pendingLink});inp.value="";inp.style.height="";pendingLink=null;inp.placeholder="Message";
+  replyTo=null;document.getElementById("replying").hidden=true;render();bottom();
+  setTimeout(function(){M.push({a:"tessa_k",d:"Gallop",t:"Ha, fair point 👍",tm:now()});render();bottom()},1600)};
+inp.addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();document.getElementById("say").requestSubmit()}});
+inp.addEventListener("input",function(){inp.style.height="";inp.style.height=Math.min(160,inp.scrollHeight+2)+"px"});
+document.getElementById("rx").onclick=function(){replyTo=null;document.getElementById("replying").hidden=true};
+function listPages(q){q=(q||"").toLowerCase();document.getElementById("pl").innerHTML=PAGES.map(function(p,i){return(p[0]+" "+p[2]).toLowerCase().indexOf(q)<0?"":'<button data-i="'+i+'">'+p[0]+'<span>/'+p[1]+'</span></button>'}).join("")}
+document.getElementById("linkBtn").onclick=function(){var P=document.getElementById("pages");P.hidden=!P.hidden;if(!P.hidden){listPages("");document.getElementById("pq").value="";document.getElementById("pq").focus()}};
+document.getElementById("pq").oninput=function(e){listPages(e.target.value)};
+document.getElementById("pl").onclick=function(e){var b=e.target.closest("button");if(!b)return;pendingLink=+b.dataset.i;document.getElementById("pages").hidden=true;inp.placeholder="Linking "+PAGES[pendingLink][0]+": add a message, or just send";inp.focus()};
+
+var HERE=[["tessa_k","Gallop"],["northwind","Canter"],["maya.r","Walk"],["jon_h","Trot"],["lucas.m","Trot"],["kestrel","Canter"],["satoshi_ish","Trot"],["andra","Andra Markets"],[ME+" (you)","Trot"]];
+document.getElementById("here").innerHTML=HERE.map(function(h){return '<li><span class="on" style="color:var(--ink);font-size:.875rem">'+h[0]+'</span><span>'+h[1]+'</span></li>'}).join("");
+document.getElementById("pplBtn").onclick=function(){document.getElementById("side").classList.add("show")};
+document.getElementById("sideX").onclick=function(){document.getElementById("side").classList.remove("show")};
+document.querySelectorAll(".mock [data-as]").forEach(function(b){b.onclick=function(){document.querySelectorAll(".mock [data-as]").forEach(function(o){o.setAttribute("aria-pressed",o===b)});as=b.dataset.as;document.body.classList.toggle("admin",as==="admin");var out=as==="out";document.getElementById("say").hidden=out;document.querySelector(".hint").hidden=out;document.getElementById("signin").hidden=!out;document.getElementById("acct").textContent=out?"Sign in":"Account"}});
+render();bottom();
 </script>
 </body>
 </html>
