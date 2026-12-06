@@ -1,335 +1,365 @@
 <!doctype html>
-<html lang="en">
+<!-- Design proposal, second mock, 6 Dec 2026. Made by tools/proposal_careers_five.py with the site's own page shell. Not linked from the site; nothing is saved. Every name, firm and figure is an example. -->
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposal: five Careers tools, second mock</title>
+<meta name="description" content="Design proposal.">
+<meta name="theme-color" content="#000000">
+<script>(function(){var t='dark';document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#000000'})();try{if(localStorage.getItem('andra-session'))document.documentElement.classList.add('signed')}catch(e){}try{var c=JSON.parse(localStorage.getItem('andra-consent'));if(c&&c.tv&&Date.now()-c.at<31536e6)document.documentElement.classList.add('ck-tv')}catch(e){}</script>
+<script>(function(){try{var a=+sessionStorage.getItem('andra-arrive');sessionStorage.removeItem('andra-arrive');if(a&&Date.now()-a<8000&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('arrive')}catch(e){}})();addEventListener('pagereveal',function(e){var v=e.viewTransition;if(!v)return;v.ready.catch(function(){});v.types.add('enter');var n=null;try{n=JSON.parse(sessionStorage.getItem('andra-move'));sessionStorage.removeItem('andra-move')}catch(x){}if(!n||!(Date.now()-n.at<8000))return;if(n.back)v.types.add('back');var h=n.menu&&document.querySelector('main .page__title');if(h&&h.offsetHeight&&h.offsetHeight<parseFloat(getComputedStyle(h).fontSize)*1.5)v.types.add('menu')});</script>
+<style>@media (prefers-reduced-motion: no-preference){@view-transition{navigation:auto;types:section}}</style>
+<link rel="expect" href="#main" blocking="render">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
 <meta name="robots" content="noindex">
-<title>Proposal: five Careers tools</title>
-<!-- Design proposal, 6 Dec 2026. Mock only: not linked from any real page; nothing is saved. The owner chose
-     five Careers improvements: online tests practice, your preparation on the account page, a stock pitch
-     builder, a cover letter builder and networking follow-ups in the Application tracker. Each is sketched
-     below with its key screen; switch between them with the links at the top. Every name, firm and figure
-     in the samples is an example. To approve: each tool's look, its place on the site and the notes at the foot. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Andra Markets">
+<meta property="og:title" content="Proposal: five Careers tools, second mock">
+<meta property="og:description" content="Design proposal.">
+<meta property="og:image" content="../../assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Andra Markets engraved horse beside the line Markets, on the record.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=2cbb322e2a"><link rel="stylesheet" href="../../assets/theme.css?v=9a8048aa5a">
 <style>
-@font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#8a8f92;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--blue:120,185,255;--up-text:#3fd68f;--down-text:#ff6b6b;--ease:cubic-bezier(.23,1,.32,1)}
-*{box-sizing:border-box}
-html{background:#000}
-body{margin:0;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.62)),#000 url("../../assets/space.webp") center top/cover fixed}
-button,input,textarea,select{font:inherit;color:inherit}
-button{background:none;border:0;cursor:pointer;padding:0}
-h1,h2,h3,h4,p,ul,ol{margin:0}
-ul,ol{list-style:none;padding:0}
-:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
-[hidden]{display:none!important}
-.wrap{max-width:1240px;margin:0 auto;padding:28px 40px 96px}
-.pnav{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center;padding:6px 0 18px;border-bottom:1px dashed var(--rule-strong);font-size:.875rem}
-.pnav button{color:var(--ink-3);padding:6px 0;border-bottom:1px solid transparent}
-.pnav button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
-.pnav span{color:var(--ink-3);width:100%;text-align:center;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase}
-.crumbs{font-size:.8125rem;color:var(--ink-3);margin-top:26px}
-.head{text-align:center;padding:34px 0 30px}
-.head h1{font-size:clamp(2.25rem,5vw,3.75rem);font-weight:700;letter-spacing:-.045em;line-height:1;color:var(--ink-head)}
-.head p{color:var(--ink-2);margin:14px auto 0;max-width:54ch;font-size:1.0625rem}
-.read{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-variant-numeric:tabular-nums}
-.lab{font-size:.8125rem;color:var(--ink-3);font-weight:500}
-.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 22px;background:var(--ink);color:#000;font-weight:600;font-size:.9375rem}
-.btn--line{background:none;color:var(--ink);border:1px solid var(--rule-strong)}
-.txt{color:var(--ink-2);font-size:.875rem;text-decoration:underline 1px var(--rule-strong);text-underline-offset:.25em}
-.chip{padding:8px 0;font-size:.9375rem;color:var(--ink-2);border-bottom:1px solid transparent}
-.chip[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
-.chips{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center}
-.up{color:var(--up-text)}.down{color:var(--down-text)}
-.num{font-variant-numeric:tabular-nums}
-.f{display:block;margin-top:12px}
-.f span{display:block;font-size:.8125rem;color:var(--ink-3);margin-bottom:2px}
-.f input,.f textarea,.f select{display:block;width:100%;padding:8px 0;border:0;border-bottom:1px solid var(--rule-strong);background:none;border-radius:0;outline:0;font-size:.9375rem;color:var(--ink)}
-.f select{appearance:none}
-.f select option{background:#000}
-.f textarea{resize:vertical;min-height:64px}
-.f small{display:block;font-size:.8125rem;color:var(--ink-3);margin-top:4px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
-.work{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);padding-top:28px;border-top:1px solid var(--rule-strong)}
-.paper{background:#fff;color:#0e1215;padding:52px 60px;font-size:12.5px;line-height:1.55;aspect-ratio:816/1056;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
-.paper p{margin:0 0 10px}
-.meter{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid var(--rule-strong);font-size:.875rem;color:var(--ink-2)}
-.meter b{color:var(--ink);font-weight:600}
-.meter i{flex:1;max-width:220px;height:2px;background:linear-gradient(90deg,var(--ink) 0 40%,var(--rule) 40%)}
-.row{display:grid;grid-template-columns:3fr 9fr;gap:clamp(32px,5vw,96px);padding:34px 0;border-top:1px solid var(--rule-strong)}
-.row .rh{font-size:1.25rem;font-weight:600;letter-spacing:-.02em}
-.row .rh small{display:block;font-size:.875rem;font-weight:400;color:var(--ink-3);letter-spacing:0;margin-top:6px}
-.ruled li{padding:13px 0;border-bottom:1px solid var(--rule)}
-.notes{margin-top:72px;padding-top:20px;border-top:1px dashed var(--rule-strong);font-size:.875rem;color:var(--ink-3);max-width:76ch}
-.notes h2{font-size:.9375rem;color:var(--ink-2);margin-bottom:8px}
-.notes li{margin:6px 0;padding-left:14px;position:relative}
-.notes li::before{content:"–";position:absolute;left:0}
+.k5{--k5-blue:120,185,255}
+.k5 [hidden]{display:none!important}
+.k5-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 26px;margin:0 auto 8px;font-size:.875rem}
+.k5-nav p{width:100%;text-align:center;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:0 0 6px}
+.k5-nav button{background:none;border:0;padding:6px 0;font:inherit;color:var(--ink-3);cursor:pointer;border-bottom:1px solid transparent}
+.k5-nav button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.k5-head{text-align:center;padding:clamp(40px,8vh,88px) 0 clamp(36px,6vh,64px)}
+.k5 .k5-head h1{font-size:clamp(2.75rem,6.5vw,5rem);font-weight:800!important;letter-spacing:-.05em;line-height:.95;margin:0}
+.k5-head p{font-size:clamp(1.0625rem,1.5vw,1.1875rem);color:var(--ink-2);max-width:40ch;margin:20px auto 0}
+.k5-col{max-width:44rem;margin:0 auto}
+.k5-small{font-size:.8125rem;color:var(--ink-3)}
+.k5-link{color:var(--ink);text-decoration:none;font-weight:500;display:inline-flex;gap:8px;align-items:center}
+.k5-link::after{content:"\2192";color:var(--ink-3);transition:transform .2s var(--ease-out)}
+.k5-link:hover::after{transform:translateX(3px);color:var(--ink)}
+.k5-big{font-size:clamp(2.5rem,5vw,3.75rem);font-weight:300;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.k5-up{color:var(--up-text)}
+.k5-gap{height:clamp(64px,12vh,128px)}
+.k5-sec-t{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);text-align:center;margin:0 0 28px}
+
+/* fields: no boxes, one quiet line */
+.k5-f{display:block}
+.k5-f>span{display:block;font-size:.8125rem;color:var(--ink-3);margin-bottom:6px}
+.k5-f input,.k5-f textarea,.k5-f select{display:block;width:100%;padding:10px 0;border:0;border-bottom:1px solid var(--rule-strong);background:none;border-radius:0;outline:0;font:inherit;font-size:1.0625rem;line-height:1.55;color:var(--ink);resize:none}
+.k5-f textarea{field-sizing:content;min-height:3.2em}
+.k5-f input:focus,.k5-f textarea:focus{border-bottom-color:var(--ink)}
+.k5-f select option{background:#000}
 
 /* 1 Online tests */
-.tests{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule-strong)}
-.tests li{padding:22px 22px 26px 0;border-right:1px solid var(--rule);margin-right:22px}
-.tests li:last-child{border-right:0}
-.tests b{display:block;font-size:1.375rem;font-weight:600;letter-spacing:-.02em}
-.tests p{color:var(--ink-2);margin:6px 0 14px;font-size:.9375rem}
-.tests .best{font-size:.8125rem;color:var(--ink-3);margin-bottom:16px}
-.q{max-width:52rem;margin:40px auto 0;padding-top:30px;border-top:1px solid var(--rule-strong)}
-.clock{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
-.clock .t{font-size:1.75rem;font-weight:300;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.bar{height:2px;background:var(--rule-strong);margin-bottom:30px;position:relative}
-.bar i{position:absolute;left:0;top:0;bottom:0;width:62%;background:rgb(var(--blue));box-shadow:0 0 12px rgba(var(--blue),.8)}
-.q h2{font-size:clamp(1.5rem,3vw,2.25rem);font-weight:300;letter-spacing:-.03em;line-height:1.15;margin-bottom:24px}
-table.data{width:100%;border-collapse:collapse;font-size:.9375rem;margin-bottom:26px;font-variant-numeric:tabular-nums}
-table.data th{font-weight:500;color:var(--ink-2);text-align:right;padding:8px 0;border-bottom:1px solid var(--rule-strong)}
-table.data th:first-child,table.data td:first-child{text-align:left}
-table.data td{text-align:right;padding:9px 0;border-bottom:1px solid var(--rule)}
-.opts{border-top:1px solid var(--rule-strong)}
-.opt{display:grid;grid-template-columns:2.5rem 1fr auto;align-items:center;width:100%;text-align:left;padding:16px 4px;border-bottom:1px solid var(--rule);color:var(--ink-2);font-size:1.0625rem}
-.opt .n{font-size:.875rem;font-weight:600;color:var(--ink-3)}
-.opt[aria-pressed="true"]{color:var(--ink)}
-.opt[aria-pressed="true"] .n{color:rgb(var(--blue))}
-.opt .dot{width:10px;height:10px;border-radius:50%;background:rgb(var(--blue));box-shadow:0 0 14px rgba(var(--blue),.9);opacity:0}
-.opt[aria-pressed="true"] .dot{opacity:1}
-.qnav{display:flex;justify-content:space-between;margin-top:22px;font-size:.875rem;color:var(--ink-3)}
-.res{margin-top:56px}
-.score{text-align:center;padding:10px 0 46px;position:relative;overflow:hidden}
-.score::before{content:"";position:absolute;left:-15%;right:-15%;bottom:0;height:200px;background:radial-gradient(55% 100% at 50% 100%,rgba(var(--blue),.38),transparent 75%);pointer-events:none}
-.score>*{position:relative}
-.score b{display:block;font-size:clamp(3rem,9vw,6.5rem);font-weight:800;letter-spacing:-.055em;line-height:1}
-.score p{color:var(--ink-2);margin-top:12px}
-.rev li{display:grid;grid-template-columns:2.5rem 1fr;gap:6px 0;padding:16px 0;border-bottom:1px solid var(--rule)}
-.rev .k{font-size:.875rem;font-weight:600;color:var(--ink-3);padding-top:2px}
-.rev .mark{font-size:.8125rem;color:var(--ink-3)}
-.rev .mark b{color:var(--ink);font-weight:600}
-.rev p{grid-column:2;color:var(--ink-2);font-size:.9375rem}
+.k5-tests{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;text-align:center}
+.k5-tests h2{font-size:1.75rem;font-weight:600!important;letter-spacing:-.03em;margin:0}
+.k5-tests p{color:var(--ink-2);margin:10px auto 18px;max-width:26ch}
+.k5-q{max-width:46rem;margin:0 auto}
+.k5-q__top{display:flex;justify-content:space-between;align-items:baseline;font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.k5-q__time{font-size:1.5rem;font-weight:300;color:var(--ink)}
+.k5-q__bar{height:1px;background:var(--rule);margin:14px 0 44px;position:relative}
+.k5-q__bar i{position:absolute;left:0;top:-.5px;height:2px;width:62%;background:rgb(var(--k5-blue))}
+.k5 .k5-q h2{font-size:clamp(1.625rem,3vw,2.25rem);font-weight:300!important;letter-spacing:-.03em;line-height:1.2;margin:0 0 36px}
+.k5-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-bottom:44px}
+.k5-table th{font-weight:400;font-size:.8125rem;color:var(--ink-3);text-align:right;padding:0 0 10px}
+.k5-table td{text-align:right;padding:8px 0;font-size:1.0625rem}
+.k5-table th:first-child,.k5-table td:first-child{text-align:left}
+.k5-opts{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.k5-opt{background:none;border:0;border-top:1px solid var(--rule-strong);padding:18px 0 0;font:inherit;font-size:1.25rem;color:var(--ink-2);cursor:pointer;text-align:left;font-variant-numeric:tabular-nums}
+.k5-opt small{display:block;font-size:.75rem;color:var(--ink-3);margin-bottom:4px}
+.k5-opt:hover{color:var(--ink)}
+.k5-opt[aria-pressed="true"]{color:var(--ink);border-top:2px solid rgb(var(--k5-blue));padding-top:17px}
+.k5-score{text-align:center}
+.k5-score .k5-big{font-size:clamp(4rem,10vw,7rem);font-weight:800;letter-spacing:-.06em}
+.k5-score p{color:var(--ink-2);margin:14px 0 0}
+.k5-rev{max-width:44rem;margin:48px auto 0;list-style:none;padding:0}
+.k5-rev li{padding:18px 0;border-top:1px solid var(--rule)}
+.k5-rev b{font-weight:600}
+.k5-rev p{margin:6px 0 0;color:var(--ink-2)}
 
 /* 2 Your preparation */
-.acct{max-width:60rem;margin:0 auto}
-.acct-h{text-align:center;padding:28px 0 26px}
-.acct-h h1{font-size:clamp(2.25rem,5vw,3.5rem);font-weight:800;letter-spacing:-.05em;color:var(--ink-head)}
-.acct-h p{color:var(--ink-2);margin-top:8px}
-.next{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;border-top:1px solid rgba(var(--blue),.9);border-bottom:1px solid var(--rule-strong);box-shadow:0 -10px 30px -18px rgba(var(--blue),.9)}
-.next b{font-size:1.25rem;font-weight:600;letter-spacing:-.02em;display:block}
-.next p{color:var(--ink-2);font-size:.9375rem}
-.prep li{display:grid;grid-template-columns:11rem 1fr auto;gap:20px;align-items:center;padding:18px 0;border-bottom:1px solid var(--rule)}
-.prep .t{font-weight:600}
-.prep .d{color:var(--ink-2);font-size:.9375rem}
-.prep .d small{display:block;color:var(--ink-3);font-size:.8125rem}
-.prep a{color:var(--ink-2);font-size:.875rem;text-decoration:underline 1px var(--rule-strong);text-underline-offset:.25em;white-space:nowrap}
-.mini{display:flex;gap:3px;margin-top:6px}
-.mini i{width:26px;height:2px;background:var(--rule-strong)}
-.mini i.on{background:var(--ink)}
-.where{font-size:.8125rem;color:var(--ink-3);margin-top:14px}
+.k5-next{text-align:center;max-width:40rem;margin:0 auto}
+.k5-next p:first-child{font-size:.8125rem;color:var(--ink-3);margin:0}
+.k5 .k5-next h2{font-size:clamp(1.75rem,3.4vw,2.5rem);font-weight:600!important;letter-spacing:-.03em;margin:10px 0 12px}
+.k5-next p{color:var(--ink-2);margin:0 0 26px}
+.k5-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:56px 40px;max-width:60rem;margin:0 auto}
+.k5-stat{text-align:center;text-decoration:none;color:inherit;display:block}
+.k5-stat .k5-big{display:block}
+.k5-stat b{display:block;font-weight:500;margin-top:12px}
+.k5-stat small{display:block;font-size:.875rem;color:var(--ink-3);margin-top:4px}
+.k5-stat:hover b{text-decoration:underline 1px var(--rule-strong);text-underline-offset:.25em}
 
 /* 3 Stock pitch */
-.pick{display:flex;gap:16px;align-items:flex-end;justify-content:center;padding-bottom:26px}
-.pick .f{width:min(420px,100%);margin:0}
-.figs{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule-strong);margin-bottom:6px}
-.figs div{padding:16px 16px 16px 0}
-.figs div+div{padding-left:16px;border-left:1px solid var(--rule)}
-.figs b{display:block;font-size:1.5rem;font-weight:300;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.figs small{font-size:.8125rem;color:var(--ink-3)}
-.src{font-size:.8125rem;color:var(--ink-3);margin-bottom:24px}
-.script{border-left:1px solid rgba(var(--blue),.9);padding:2px 0 2px 22px;color:var(--ink);font-size:1.0625rem;line-height:1.65}
-.script p{margin-bottom:12px}
-.script em{font-style:normal;color:var(--ink-2)}
-.tick{font-size:.875rem;color:var(--ink-2);display:flex;justify-content:space-between;margin-bottom:14px}
+.k5-pick{max-width:30rem;margin:0 auto;text-align:center}
+.k5-pick input{text-align:center;font-size:1.375rem!important}
+.k5-call{display:flex;justify-content:center;gap:28px;margin-top:18px}
+.k5-call button{background:none;border:0;font:inherit;color:var(--ink-3);padding:4px 0;cursor:pointer;border-bottom:1px solid transparent}
+.k5-call button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.k5-figs{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;max-width:56rem;margin:56px auto 0;text-align:center}
+.k5-figs .k5-big{font-size:clamp(1.875rem,3.4vw,2.5rem);display:block}
+.k5-figs small{display:block;color:var(--ink-3);font-size:.8125rem;margin-top:8px}
+.k5-src{text-align:center;margin-top:22px}
+.k5-steps{list-style:none;padding:0;margin:0;counter-reset:k5}
+.k5-step{display:grid;grid-template-columns:3rem 1fr;gap:0 8px;padding:0 0 52px}
+.k5-step::before{counter-increment:k5;content:counter(k5,decimal-leading-zero);font-size:.8125rem;color:var(--ink-3);font-variant-numeric:tabular-nums;padding-top:3px}
+.k5 .k5-step h3{font-size:1.25rem;font-weight:600!important;letter-spacing:-.02em;margin:0}
+.k5-step__why{color:var(--ink-2);margin:6px 0 16px}
+.k5-step .k5-f{grid-column:2}
+.k5-checks{grid-column:2;display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px;font-size:.8125rem;color:var(--ink-3)}
+.k5-checks span::before{content:"\00b7";margin-right:6px}
+.k5-checks .ok{color:var(--ink-2)}
+.k5-checks .ok::before{content:"\2713";margin-right:6px}
+.k5-say{max-width:44rem;margin:0 auto}
+.k5-say__top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:26px;color:var(--ink-2);font-size:.9375rem}
+.k5-say__top b{color:var(--ink);font-weight:600}
+.k5-say__text{font-size:clamp(1.25rem,2.2vw,1.5rem);font-weight:300;letter-spacing:-.015em;line-height:1.55}
+.k5-say__text p{margin:0 0 1em}
+.k5-say__text em{font-style:normal;color:var(--ink-3)}
+.k5-acts{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:36px}
 
-/* 5 Tracker follow-ups */
-.fu{border-top:1px solid var(--rule-strong)}
-.fu li{display:grid;grid-template-columns:7.5rem 1fr auto;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--rule)}
-.fu .when{font-size:.875rem;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
-.fu .when small{display:block;color:var(--ink-3);font-weight:400}
-.fu .who b{font-weight:600}
-.fu .who small{display:block;color:var(--ink-2);font-size:.875rem}
-.fu .acts{display:flex;gap:16px;font-size:.875rem}
-.fu .acts a{color:var(--ink-2);text-decoration:underline 1px var(--rule-strong);text-underline-offset:.25em}
-.card{max-width:34rem;margin-top:34px;padding-top:18px;border-top:1px solid var(--rule-strong)}
-.card .ch{font-size:1.0625rem;font-weight:600;margin-bottom:4px}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;padding:10px 0 14px;border-bottom:1px solid var(--rule)}
-.contact p{grid-column:1/-1;font-size:.8125rem;color:var(--ink-3);margin-top:8px}
-.contact select option{background:#000}
+/* 4 Cover letter */
+.k5-cl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,5vw,88px);align-items:start}
+.k5-cl__form .k5-f{margin-bottom:34px}
+.k5-tip{font-size:.875rem;color:var(--ink-3);margin-top:8px}
+.k5-tip b{color:var(--ink-2);font-weight:500}
+.k5-two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.k5-sheet{position:sticky;top:96px}
+.k5-meter{display:flex;justify-content:space-between;gap:16px;font-size:.875rem;color:var(--ink-2);margin-bottom:14px}
+.k5-meter b{color:var(--ink);font-weight:600}
+.k5-paper{background:#fff;color:#14191d;padding:56px 64px;font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:12px;line-height:1.6;letter-spacing:0;text-align:left;aspect-ratio:816/1056}
+.k5-paper p{margin:0 0 11px}
+.k5-paper .from{display:flex;justify-content:space-between;color:#535b61;margin-bottom:28px}
+.k5-paper .from b{color:#14191d;font-weight:650;font-size:15px;letter-spacing:-.01em}
+.k5-lchecks{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.8125rem;color:var(--ink-2);margin-top:16px}
+.k5-lchecks span::before{content:"\2713";margin-right:6px}
 
+/* 5 Follow-ups */
+.k5-fu{max-width:48rem;margin:0 auto;list-style:none;padding:0}
+.k5-fu li{display:grid;grid-template-columns:7rem 1fr auto;gap:24px;align-items:baseline;padding:22px 0;border-top:1px solid var(--rule)}
+.k5-fu li:last-child{border-bottom:1px solid var(--rule)}
+.k5-fu__when{font-weight:600;font-variant-numeric:tabular-nums}
+.k5-fu__who b{font-weight:600}
+.k5-fu__who p{margin:4px 0 0;color:var(--ink-2);font-size:.9375rem}
+.k5-fu__acts{display:flex;gap:18px;font-size:.875rem}
+.k5-fu__acts a{color:var(--ink-2)}
+.k5-contact{max-width:48rem;margin:0 auto}
+.k5-contact .k5-two{gap:26px 24px}
+.k5-contact__note{margin-top:20px;color:var(--ink-2)}
+
+.k5-notes{max-width:48rem;margin:clamp(96px,14vh,160px) auto 0;padding-top:22px;border-top:1px dashed var(--rule-strong);font-size:.875rem;color:var(--ink-3)}
+.k5-notes h2{font-size:.9375rem!important;color:var(--ink-2)!important;font-weight:600!important;margin:0 0 10px}
+.k5-notes li{margin:6px 0}
 @media (max-width:860px){
-  .wrap{padding:20px 20px 72px}
-  .work,.row{grid-template-columns:1fr}
-  .tests{grid-template-columns:1fr}.tests li{border-right:0;border-bottom:1px solid var(--rule);margin:0}
-  .prep li{grid-template-columns:1fr auto}.prep .d{grid-column:1/-1;grid-row:2}
-  .figs{grid-template-columns:1fr 1fr}.figs div:nth-child(3){padding-left:0;border-left:0}
-  .fu li{grid-template-columns:1fr}
+  .k5-tests,.k5-stats{grid-template-columns:1fr;gap:44px}
+  .k5-stats{grid-template-columns:1fr 1fr}
+  .k5-opts{grid-template-columns:1fr}
+  .k5-figs{grid-template-columns:1fr 1fr}
+  .k5-cl{grid-template-columns:1fr}
+  .k5-sheet{position:static}
+  .k5-fu li{grid-template-columns:1fr}
 }
 </style>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"a[href$=\".pdf\"], a[download], a[target]"}}]},"eagerness":"moderate"}]}</script>
 </head>
-<body>
-<div class="wrap">
-  <nav class="pnav" aria-label="Proposals"><span>Five Careers tools, for approval</span>
-    <button aria-pressed="true" data-p="1">1 · Online tests</button><button aria-pressed="false" data-p="2">2 · Your preparation</button><button aria-pressed="false" data-p="3">3 · Stock pitch</button><button aria-pressed="false" data-p="4">4 · Cover letter</button><button aria-pressed="false" data-p="5">5 · Networking follow-ups</button>
-  </nav>
+<body data-base="../../" data-ga="G-WCE2TNGWQR" class="has-scene">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-warning-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/></symbol><symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol><symbol id="i-arrow-up-right" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol><symbol id="i-list" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol><symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol><symbol id="i-magnifying-glass" viewBox="0 0 256 256"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol><symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-link" viewBox="0 0 256 256"><path d="M240,88.23a54.43,54.43,0,0,1-16,37L189.25,160a54.27,54.27,0,0,1-38.63,16h-.05A54.63,54.63,0,0,1,96,119.84a8,8,0,0,1,16,.45A38.62,38.62,0,0,0,150.58,160h0a38.39,38.39,0,0,0,27.31-11.31l34.75-34.75a38.63,38.63,0,0,0-54.63-54.63l-11,11A8,8,0,0,1,135.7,59l11-11A54.65,54.65,0,0,1,224,48,54.86,54.86,0,0,1,240,88.23ZM109,185.66l-11,11A38.41,38.41,0,0,1,70.6,208h0a38.63,38.63,0,0,1-27.29-65.94L78,107.31A38.63,38.63,0,0,1,144,135.71a8,8,0,0,0,16,.45A54.86,54.86,0,0,0,144,96a54.65,54.65,0,0,0-77.27,0L32,130.75A54.62,54.62,0,0,0,70.56,224h0a54.28,54.28,0,0,0,38.64-16l11-11A8,8,0,0,0,109,185.66Z"/></symbol><symbol id="i-pause" viewBox="0 0 256 256"><path d="M72,40h32a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H72a8,8,0,0,1-8-8V48A8,8,0,0,1,72,40Zm80,0h32a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H152a8,8,0,0,1-8-8V48A8,8,0,0,1,152,40Z"/></symbol><symbol id="i-play" viewBox="0 0 256 256"><path d="M72,39.9V216.1a8,8,0,0,0,12.2,6.8l141-88.1a8,8,0,0,0,0-13.6l-141-88.1A8,8,0,0,0,72,39.9Z"/></symbol><symbol id="i-caret-down" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-envelope-simple" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol><symbol id="i-linkedin-logo" viewBox="0 0 256 256"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></symbol><symbol id="i-tiktok-logo" viewBox="0 0 256 256"><path d="M224,72a48.05,48.05,0,0,1-48-48,8,8,0,0,0-8-8H128a8,8,0,0,0-8,8V156a20,20,0,1,1-28.57-18.08A8,8,0,0,0,96,130.69V88a8,8,0,0,0-9.4-7.88C50.91,86.48,24,119.1,24,156a76,76,0,0,0,152,0V116.29A103.25,103.25,0,0,0,224,128a8,8,0,0,0,8-8V80A8,8,0,0,0,224,72Zm-8,39.64a87.19,87.19,0,0,1-43.33-16.15A8,8,0,0,0,160,102v54a60,60,0,0,1-120,0c0-25.9,16.64-49.13,40-57.6v27.67A36,36,0,1,0,136,156V32h24.5A64.14,64.14,0,0,0,216,87.5Z"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
 
-  <!-- 1 Online tests -->
-  <section data-panel="1">
-    <p class="crumbs">Careers / Online tests</p>
-    <header class="head"><h1>Online tests</h1><p>The timed tests firms send before the first interview: numerical, logical and verbal reasoning. Practise under the clock, then see why each answer is right.</p></header>
-    <ul class="tests">
-      <li><b>Numerical</b><p>Tables and charts: percentages, ratios, growth and currency. A calculator is allowed, as in most firms' tests.</p><p class="best">20 questions · 20 minutes · Your best: 16 of 20</p><button class="btn">Start</button></li>
-      <li><b>Logical</b><p>Number and letter series, rules and sequences, which conclusion follows.</p><p class="best">20 questions · 15 minutes · Not taken yet</p><button class="btn btn--line">Start</button></li>
-      <li><b>Verbal</b><p>A short passage, then a statement: true, false or cannot say.</p><p class="best">20 questions · 15 minutes · Not taken yet</p><button class="btn btn--line">Start</button></li>
-    </ul>
-    <div class="q">
-      <div class="clock"><span class="read">Numerical · Question 7 of 20</span><span class="t">12:24</span></div>
-      <div class="bar" aria-hidden="true"><i></i></div>
-      <h2>By what percentage did Company B's operating profit grow from 2024 to 2025?</h2>
-      <table class="data"><thead><tr><th>Operating profit, $m</th><th>2023</th><th>2024</th><th>2025</th></tr></thead>
-        <tbody><tr><td>Company A</td><td>412</td><td>455</td><td>498</td></tr><tr><td>Company B</td><td>238</td><td>260</td><td>299</td></tr><tr><td>Company C</td><td>91</td><td>87</td><td>104</td></tr></tbody></table>
-      <div class="opts">
-        <button class="opt" aria-pressed="false"><span class="n">1</span><span>9.2%</span><span class="dot"></span></button>
-        <button class="opt" aria-pressed="false"><span class="n">2</span><span>13.0%</span><span class="dot"></span></button>
-        <button class="opt" aria-pressed="true"><span class="n">3</span><span>15.0%</span><span class="dot"></span></button>
-        <button class="opt" aria-pressed="false"><span class="n">4</span><span>16.5%</span><span class="dot"></span></button>
-        <button class="opt" aria-pressed="false"><span class="n">5</span><span>25.6%</span><span class="dot"></span></button>
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand__mark"><img class="brand__mark--light" src="../../assets/andra-mark-light.png" alt="" width="140" height="160" loading="lazy"><img class="brand__mark--dark" src="../../assets/andra-mark-dark.png" alt="" width="140" height="160"></span>
+      <a class="brand__name" href="../../" aria-label="Andra Markets, home">Andra Markets</a>
+    </div>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <div class="nav__group"><a class="nav__btn" href="../../markets/">Markets</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../research-map/">Research</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../hedge-fund-data/">Hedge Fund Data</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../tools-map/">Tools</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../crypto/">Crypto</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../careers/">Careers</a></div>
+    </nav>
+    <button class="search-btn" type="button" aria-haspopup="dialog" aria-label="Search Andra Markets" hidden>
+      <svg class="icon" aria-hidden="true"><use href="#i-magnifying-glass"/></svg><span>Search</span>
+    </button>
+    
+    <a class="btn btn--sm btn--ghost contact-btn" href="../../contact/">Contact us</a>
+    <a class="btn btn--sm btn--ghost contact-btn" href="../../account/"><span class="acct-out">Sign in</span><span class="acct-in">Account</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg class="icon" aria-hidden="true"><use href="#i-list"/></svg><span>Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="page k5">
+  <div class="wrap">
+    <nav class="k5-nav" aria-label="Proposals"><p>Five Careers tools · second mock, for approval</p>
+      <button type="button" aria-pressed="true" data-p="1">Online tests</button><button type="button" aria-pressed="false" data-p="2">Your preparation</button><button type="button" aria-pressed="false" data-p="3">Stock pitch</button><button type="button" aria-pressed="false" data-p="4">Cover letter</button><button type="button" aria-pressed="false" data-p="5">Networking follow-ups</button>
+    </nav>
+
+    <section data-panel="1">
+      <header class="k5-head"><h1>Online tests</h1><p>The timed tests firms send before the first interview. Practise under the clock, then see the working.</p></header>
+      <div class="k5-tests">
+        <div><h2>Numerical</h2><p>Tables and charts: percentages, ratios, growth, currencies.</p><p class="k5-small">20 questions · 20 minutes<br>Your best: 16 of 20</p><a class="k5-link" href="#">Start</a></div>
+        <div><h2>Logical</h2><p>Series, rules and which conclusion follows.</p><p class="k5-small">20 questions · 15 minutes<br>Not taken yet</p><a class="k5-link" href="#">Start</a></div>
+        <div><h2>Verbal</h2><p>A short passage, then true, false or cannot say.</p><p class="k5-small">20 questions · 15 minutes<br>Not taken yet</p><a class="k5-link" href="#">Start</a></div>
       </div>
-      <div class="qnav"><button class="txt">Back</button><span>Keys 1 to 5 choose · N skips</span><button class="txt">Next</button></div>
-    </div>
-    <div class="res">
-      <div class="score"><p class="read">Numerical · Your score</p><b class="num">16 of 20</b><p>In 17 minutes 40 seconds. Your best so far.</p></div>
-      <div class="row"><h2 class="rh">Review<small>Every question, with the working</small></h2>
-        <ul class="rev">
-          <li><span class="k">7</span><span class="mark"><b>Right</b> · your answer 15.0%</span><p>(299 − 260) ÷ 260 = 39 ÷ 260 = 15.0%.</p></li>
-          <li><span class="k">8</span><span class="mark"><b>Not right</b> · your answer 1.08 · the answer 1.12</span><p>Convert first, then divide: €840m at $1.10 is $924m; $924m ÷ $825m = 1.12.</p></li>
-          <li><span class="k">9</span><span class="mark"><b>Skipped</b> · the answer 2026</span><p>Company C passes 100 when 87 grows 10% a year: 95.7 in 2025, 105.3 in 2026.</p></li>
-        </ul></div>
-    </div>
-  </section>
-
-  <!-- 2 Your preparation (account page) -->
-  <section data-panel="2" hidden>
-    <p class="crumbs">Account</p>
-    <div class="acct">
-      <header class="acct-h"><h1>Your preparation</h1><p>Signed in as reader@example.com</p></header>
-      <div class="next"><div><p class="read">Next step</p><b>Technicals: Valuation, 14 cards to go</b><p>Your division is Investment banking; Valuation is the topic its interviews lean on most.</p></div><a class="btn" href="#">Continue</a></div>
-      <ul class="prep">
-        <li><span class="t">Division</span><span class="d">Investment banking · 74% match<small>Division test, 2 December 2026</small></span><a href="#">Take it again</a></li>
-        <li><span class="t">Technicals</span><span class="d">86 of 240 cards known<span class="mini" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span><small>Accounting 31 of 40 · Valuation 26 of 40 · M&amp;A 12 of 40 · LBO 9 of 40 · markets 8 of 80</small></span><a href="#">Open</a></li>
-        <li><span class="t">Interview simulator</span><span class="d">Last mock: 6 of 8 key points on average<small>IB track, 4 December 2026 · weakest topic: LBO</small></span><a href="#">New mock</a></li>
-        <li><span class="t">Online tests</span><span class="d">Numerical 16 of 20 · Logical not taken · Verbal 14 of 20</span><a href="#">Practise</a></li>
-        <li><span class="t">Applications</span><span class="d">9 to apply · 6 applied · 2 interviews · 0 offers<small>Next deadline: Evercore, in 6 days · 2 follow-ups due</small></span><a href="#">Tracker</a></li>
-        <li><span class="t">CV</span><span class="d">Fits on one page · 91% used<small>Started from the Investment banking template</small></span><a href="#">Edit</a></li>
-        <li><span class="t">Cover letters</span><span class="d">2 letters: Evercore, Lazard</span><a href="#">Open</a></li>
+      <div class="k5-gap"></div>
+      <p class="k5-sec-t">A question</p>
+      <div class="k5-q">
+        <div class="k5-q__top"><span>Question 7 of 20</span><span class="k5-q__time">12:24</span></div>
+        <div class="k5-q__bar" aria-hidden="true"><i></i></div>
+        <h2>By what percentage did Company B's operating profit grow from 2024 to 2025?</h2>
+        <table class="k5-table"><thead><tr><th>Operating profit, $m</th><th>2023</th><th>2024</th><th>2025</th></tr></thead>
+          <tbody><tr><td>Company A</td><td>412</td><td>455</td><td>498</td></tr><tr><td>Company B</td><td>238</td><td>260</td><td>299</td></tr><tr><td>Company C</td><td>91</td><td>87</td><td>104</td></tr></tbody></table>
+        <div class="k5-opts" role="group" aria-label="Answers">
+          <button type="button" class="k5-opt" aria-pressed="false"><small>1</small>9.2%</button><button type="button" class="k5-opt" aria-pressed="false"><small>2</small>13.0%</button><button type="button" class="k5-opt" aria-pressed="true"><small>3</small>15.0%</button><button type="button" class="k5-opt" aria-pressed="false"><small>4</small>16.5%</button><button type="button" class="k5-opt" aria-pressed="false"><small>5</small>25.6%</button>
+        </div>
+      </div>
+      <div class="k5-gap"></div>
+      <p class="k5-sec-t">The result</p>
+      <div class="k5-score"><span class="k5-big">16 / 20</span><p>Numerical, in 17 minutes 40 seconds. Your best so far.</p></div>
+      <ul class="k5-rev">
+        <li><b>7 · Right.</b> 15.0%<p>(299 − 260) ÷ 260 = 39 ÷ 260 = 15.0%.</p></li>
+        <li><b>8 · Not right.</b> You chose 1.08; the answer is 1.12<p>Convert first, then divide: €840m at $1.10 is $924m, and $924m ÷ $825m = 1.12.</p></li>
       </ul>
-      <p class="where">Your division is kept with your account. Everything else is read from this browser, where those tools keep it: on another device it shows only what you did there.</p>
-    </div>
-  </section>
+    </section>
 
-  <!-- 3 Stock pitch -->
-  <section data-panel="3" hidden>
-    <p class="crumbs">Careers / Interview Prep / Stock pitch</p>
-    <header class="head"><h1>Pitch a stock</h1><p>"Pitch me a stock" comes up in most markets interviews. Pick a company, write the case in five parts, and leave with a two-minute pitch you can say aloud.</p></header>
-    <div class="pick"><label class="f"><span>Company</span><input value="Microsoft (MSFT)"></label><div class="chips"><button class="chip" aria-pressed="true">Buy</button><button class="chip" aria-pressed="false">Sell</button></div></div>
-    <div class="figs">
-      <div><small>Price</small><b>$486.20</b><small><span class="up">+1.2%</span> on the day</small></div>
-      <div><small>P/E</small><b>36.4x</b><small>Peers' median 29.8x</small></div>
-      <div><small>Revenue growth</small><b class="up">+15.7%</b><small>Year to June 2026</small></div>
-      <div><small>Operating margin</small><b>45.6%</b><small>Peers' median 27.1%</small></div>
-    </div>
-    <p class="src">From Microsoft's page in Companies, close of 4 December 2026. <a class="txt" href="#">Open the page</a></p>
-    <div class="work">
-      <div>
-        <label class="f"><span>1 · The thesis, in one sentence</span><textarea>Cloud demand from AI keeps Azure growing faster than the market expects, and the margin holds while it does.</textarea></label>
-        <label class="f"><span>2 · Three reasons</span><textarea>Azure grew 39% last quarter, ahead of peers
-Copilot adds revenue per seat to Office
-Margin of 45.6% against peers' 27.1%</textarea><small>One per line. Each with a number.</small></label>
-        <label class="f"><span>3 · Valuation</span><textarea>36x earnings against 30x for peers; worth it if growth stays above 15% for three years.</textarea></label>
-        <label class="f"><span>4 · Risks, and what would make you wrong</span><textarea>AI spending slows; capex weighs on free cash flow.</textarea></label>
-        <label class="f"><span>5 · Catalysts, with dates</span><textarea>Quarterly results in late January.</textarea></label>
+    <section data-panel="2" hidden>
+      <header class="k5-head"><h1>Your preparation</h1><p>Everything you have done on Andra Markets, and what to do next.</p></header>
+      <div class="k5-next"><p>Next</p><h2>Valuation: 14 cards to go</h2><p>Investment banking interviews lean on it most, and it is your weakest topic.</p><a class="btn" href="#">Continue</a></div>
+      <div class="k5-gap"></div>
+      <div class="k5-stats">
+        <a class="k5-stat" href="#"><span class="k5-big">74%</span><b>Investment banking</b><small>Your division, 2 Dec</small></a>
+        <a class="k5-stat" href="#"><span class="k5-big">86<span class="k5-small" style="font-size:.45em"> / 240</span></span><b>Technical cards known</b><small>Accounting strongest, LBO weakest</small></a>
+        <a class="k5-stat" href="#"><span class="k5-big">6<span class="k5-small" style="font-size:.45em"> / 8</span></span><b>Key points per answer</b><small>Last mock interview, 4 Dec</small></a>
+        <a class="k5-stat" href="#"><span class="k5-big">16<span class="k5-small" style="font-size:.45em"> / 20</span></span><b>Numerical test</b><small>Logical and verbal not taken</small></a>
+        <a class="k5-stat" href="#"><span class="k5-big">6</span><b>Applications sent</b><small>2 interviews · 2 follow-ups due</small></a>
+        <a class="k5-stat" href="#"><span class="k5-big">91%</span><b>Of a page</b><small>Your CV fits on one page</small></a>
       </div>
-      <div>
-        <div class="tick"><span><b>Your pitch</b> · 214 words</span><span class="num">About 1 min 35 s aloud</span></div>
-        <div class="script">
-          <p><em>I would buy Microsoft.</em> Cloud demand from AI keeps Azure growing faster than the market expects, and the margin holds while it does.</p>
-          <p><em>Three reasons.</em> First, Azure grew 39% last quarter, ahead of peers. Second, Copilot adds revenue per seat to Office. Third, its operating margin is 45.6% against a peer median of 27.1%.</p>
-          <p><em>On valuation,</em> it trades at 36x earnings against 30x for peers; worth it if growth stays above 15% for three years.</p>
-          <p><em>The risk</em> is that AI spending slows, and capex weighs on free cash flow. <em>What to watch:</em> quarterly results in late January.</p>
+      <p class="k5-small" style="text-align:center;margin-top:64px">Your division is kept with your account. The rest is read from this browser.</p>
+    </section>
+
+    <section data-panel="3" hidden>
+      <header class="k5-head"><h1>Pitch a stock</h1><p>Six questions, and a two-minute pitch you can say aloud in an interview.</p></header>
+      <div class="k5-pick"><label class="k5-f"><span>Company</span><input value="Microsoft"></label>
+        <div class="k5-call" role="group" aria-label="Your call"><button type="button" aria-pressed="true">Buy</button><button type="button" aria-pressed="false">Sell</button></div></div>
+      <div class="k5-figs">
+        <div><span class="k5-big">36.4x</span><small>P/E · peers 29.8x</small></div>
+        <div><span class="k5-big k5-up">+15.7%</span><small>Revenue growth, a year</small></div>
+        <div><span class="k5-big">45.6%</span><small>Operating margin · peers 27.1%</small></div>
+        <div><span class="k5-big">$486.20</span><small><span class="k5-up">+1.2%</span> on the day</small></div>
+      </div>
+      <p class="k5-small k5-src">From Microsoft's page in Companies, at the close of 4 December 2026 (figures here are an example).</p>
+      <div class="k5-gap"></div>
+      <div class="k5-col"><ol class="k5-steps"><li class="k5-step"><div><h3>Your call, in one sentence</h3><p class="k5-step__why">What you would do and the one reason. The interviewer should be able to repeat it.</p></div><label class="k5-f"><span class="visually-hidden">Your call, in one sentence</span><textarea rows="2" data-pitch>Buy Microsoft: the market pays for its cloud growth but not yet for how much of that growth turns into profit.</textarea></label><p class="k5-checks"><span class=ok>Says buy or sell</span><span class=ok>One sentence</span></p></li><li class="k5-step"><div><h3>What the market misses</h3><p class="k5-step__why">Your view against the consensus. If you agree with everyone, there is no pitch.</p></div><label class="k5-f"><span class="visually-hidden">What the market misses</span><textarea rows="2" data-pitch>Investors treat it as a growth story priced at 36 times earnings. The point they underrate is the margin: at 45.6% it is 18.5 points above the peers&#x27; median, and it held last year while revenue grew 15.7%.</textarea></label><p class="k5-checks"><span class=ok>Has a number</span><span class=ok>Names the consensus</span></p></li><li class="k5-step"><div><h3>Two or three drivers, each with evidence</h3><p class="k5-step__why">One per line. Each a fact you can defend, with a number.</p></div><label class="k5-f"><span class="visually-hidden">Two or three drivers, each with evidence</span><textarea rows="4" data-pitch>Revenue grew 15.7% in the year to June 2026, faster than most of its peers
+Operating margin of 45.6%, against 27.1% for the peers
+Free cash flow covers its dividend and buybacks with room to spare</textarea></label><p class="k5-checks"><span class=ok>Three drivers</span><span class=ok>Every line has a number</span></p></li><li class="k5-step"><div><h3>Valuation: what you would pay and why</h3><p class="k5-step__why">One multiple, against the peers, and the assumption that makes it fair.</p></div><label class="k5-f"><span class="visually-hidden">Valuation: what you would pay and why</span><textarea rows="2" data-pitch>At 36.4 times earnings against 29.8 for the peers it is not cheap. The premium is fair if earnings grow at least 12% a year for three years: today&#x27;s price is then 26 times the earnings of 2029.</textarea></label><p class="k5-checks"><span class=ok>Names a multiple</span><span class=ok>Compares with peers</span><span class=ok>States the assumption</span></p></li><li class="k5-step"><div><h3>What would prove you wrong</h3><p class="k5-step__why">The risk, and the sign you would watch for.</p></div><label class="k5-f"><span class="visually-hidden">What would prove you wrong</span><textarea rows="2" data-pitch>Customers cut cloud budgets. I would watch the growth rate of its cloud revenue: two quarters below 12% and the premium is no longer earned.</textarea></label><p class="k5-checks"><span class=ok>Names a risk</span><span class=ok>Says what to watch</span></p></li><li class="k5-step"><div><h3>When the market will see it</h3><p class="k5-step__why">A catalyst with a date.</p></div><label class="k5-f"><span class="visually-hidden">When the market will see it</span><textarea rows="2" data-pitch>Results for the quarter to December, due in late January 2027.</textarea></label><p class="k5-checks"><span class=ok>Has a date</span></p></li></ol></div>
+      <div class="k5-gap" style="height:40px"></div>
+      <div class="k5-say">
+        <div class="k5-say__top"><span><b>Your pitch</b> · 182 words</span><span>About 1 min 20 s aloud</span></div>
+        <div class="k5-say__text"><p><em>I would buy Microsoft.</em> The market pays for its cloud growth, but not yet for how much of that growth turns into profit.</p><p>Investors treat it as a growth story at 36 times earnings. What they underrate is the margin: at 45.6%, it is 18.5 points above its peers, and it held last year while revenue grew 15.7%.</p><p><em>Three things support that.</em> Growth faster than the peers. A margin of 45.6% against 27.1%. And free cash flow that covers its dividend and buybacks with room to spare.</p><p><em>On valuation,</em> at 36 times earnings against 30 for the peers it is not cheap. The premium is fair if earnings grow at least 12% a year for three years: today's price is then 26 times the earnings of 2029.</p><p><em>I would be wrong</em> if customers cut cloud budgets; two quarters of cloud growth below 12% and the premium is no longer earned. <em>The next test</em> is the results for the quarter to December, in late January.</p></div>
+        <div class="k5-acts"><a class="btn" href="#">Practise it against the clock</a><a class="btn btn--ghost" href="#">Copy</a></div>
+        <p class="k5-small" style="text-align:center;margin-top:22px">Practice for an interview. Andra Markets does not tell anyone what to buy or sell.</p>
+      </div>
+    </section>
+
+    <section data-panel="4" hidden>
+      <header class="k5-head"><h1>Cover letter</h1><p>Four paragraphs, each with a clear job. Written for one firm and one programme.</p></header>
+      <div class="k5-cl">
+        <div class="k5-cl__form">
+          <div class="k5-two" style="margin-bottom:34px"><label class="k5-f"><span>Firm</span><select><option>Evercore</option></select></label><label class="k5-f"><span>Programme</span><select><option>2027 IB Summer Analyst</option></select></label></div>
+          <label class="k5-f"><span>Opening: the programme, and why you are writing</span><textarea rows="4">As a third-year economics student who has spent the last year valuing companies for our investment society, I would like to join Evercore&#x27;s 2027 Investment Banking Summer Analyst programme in New York.</textarea></label><p class="k5-tip" style="margin:-24px 0 34px">One sentence on who you are, one on what draws you. Skip &quot;I am writing to apply&quot;: the subject line says it.</p><label class="k5-f"><span>Why this firm</span><textarea rows="4">Two conversations made me sure of it. An analyst in the restructuring group explained how, on a team of four, she drafted the first version of every client page herself; an associate in M&amp;A described sitting in on board discussions within his first year. I want to learn the work that closely.</textarea></label><p class="k5-tip" style="margin:-24px 0 34px">Something only true of this firm: a conversation, a group, a deal it advised on. Not its size or its rank.</p><label class="k5-f"><span>Why you: two pieces of evidence</span><textarea rows="4">Last summer, as an intern in a corporate finance firm, I built the three-statement model and the discounted cash flow for the sale of a food producer, and screened 40 buyers for the teaser. At university I lead six students who write a weekly markets note now read by 300 members.</textarea></label><p class="k5-tip" style="margin:-24px 0 34px">Two things you did, each with a number. Show the skill the analyst job needs, do not name it.</p><label class="k5-f"><span>Close: what you ask for</span><textarea rows="4">I would welcome the chance to discuss how I could contribute to your team. Thank you for your time and consideration.</textarea></label><p class="k5-tip" style="margin:-24px 0 34px">One line. Ask for the conversation, thank them, stop.</p>
         </div>
-        <p style="margin-top:22px;display:flex;gap:14px;flex-wrap:wrap"><button class="btn">Copy the pitch</button><button class="btn btn--line">Practise it timed</button><button class="btn btn--line">Print</button></p>
-        <p class="src" style="margin-top:14px">Practice for an interview, not a recommendation: Andra Markets does not tell anyone what to buy or sell.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4 Cover letter -->
-  <section data-panel="4" hidden>
-    <p class="crumbs">Careers / Break into Wall Street / Cover letter</p>
-    <header class="head"><h1>Cover letter</h1><p>Pick the firm and programme from the Recruiting calendar, answer four questions, and see a one-page letter as you type. Your "Why this firm?" answer comes with it.</p></header>
-    <div class="work">
-      <div>
-        <div class="two"><label class="f"><span>Firm</span><select><option>Evercore</option></select></label><label class="f"><span>Programme</span><select><option>2027 Investment Banking Summer Analyst</option></select></label></div>
-        <p class="src" style="margin-top:10px">Boutique · IB · New York, San Francisco. From the Recruiting calendar.</p>
-        <label class="f"><span>Why this firm: what you know and who you spoke to</span><textarea>I spoke with two analysts in the restructuring group, who described small deal teams where analysts draft the client materials themselves.</textarea><small>Name something specific: a deal, a group, a conversation. Not its size or its rank.</small></label>
-        <label class="f"><span>Why this division</span><textarea>Building the valuation for our investment society's pitch on a mid-cap retailer…</textarea></label>
-        <label class="f"><span>Why you: two pieces of evidence</span><textarea>Internship at a corporate finance firm, where I built a three-statement model…</textarea></label>
-        <label class="f"><span>Close: what you ask for</span><textarea>I would welcome the chance to discuss…</textarea></label>
-        <div class="two"><label class="f"><span>Your name</span><input value="Candidate Name"></label><label class="f"><span>Paper</span><select><option>US Letter</option><option>A4</option></select></label></div>
-        <p class="src" style="margin-top:12px">Your name and contact line come from the CV builder, if you have started a CV there.</p>
-      </div>
-      <div>
-        <div class="meter"><span><b>Fits on one page</b> · 62% used · 318 words</span><i></i></div>
-        <div class="paper">
-          <p style="text-align:right;color:#424a50">Candidate Name · City, Country · email@example.com<br>4 December 2026</p>
-          <p>Evercore<br>2027 Investment Banking Summer Analyst</p>
-          <p>Dear Recruiting Team,</p>
-          <p>I am applying for the 2027 Investment Banking Summer Analyst programme at Evercore. I spoke with two analysts in the restructuring group, who described small deal teams where analysts draft the client materials themselves.</p>
-          <p>Building the valuation for our investment society's pitch on a mid-cap retailer…</p>
-          <p>Internship at a corporate finance firm, where I built a three-statement model…</p>
-          <p>I would welcome the chance to discuss…</p>
-          <p>Yours sincerely,<br>Candidate Name</p>
-        </div>
-        <p style="margin-top:18px;display:flex;gap:14px;flex-wrap:wrap;align-items:center"><button class="btn">Export PDF</button><button class="btn btn--line">Copy as text</button><span class="lab">Saved only in this browser, one letter per programme.</span></p>
-        <div class="row" style="margin-top:30px"><h2 class="rh">Why this firm?<small>Your answer aloud, about 40 seconds</small></h2><p class="script">Because I spoke with two analysts in the restructuring group, who described small deal teams where analysts draft the client materials themselves; that is the work I want to learn, and…</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5 Networking follow-ups -->
-  <section data-panel="5" hidden>
-    <p class="crumbs">Careers / Application tracker</p>
-    <header class="head"><h1>Application tracker</h1><p>Your applications in one place: what to apply for, what you have sent, interviews and offers, with deadlines, the next step, contacts and notes.</p></header>
-    <div class="row"><h2 class="rh">Follow-ups<small>Contacts to write to, the nearest first</small></h2>
-      <div>
-        <ul class="fu">
-          <li><span class="when">Today<small>wrote 7 days ago</small></span><span class="who"><b>Analyst, restructuring</b> · Evercore<small>No reply after a week</small></span><span class="acts"><a href="#">Open the template</a><a href="#">Done</a></span></li>
-          <li><span class="when">In 2 days<small>call on 3 December</small></span><span class="who"><b>Associate, M&amp;A</b> · Lazard<small>Keeping in touch: say what you did with their advice</small></span><span class="acts"><a href="#">Open the template</a><a href="#">Done</a></span></li>
-          <li><span class="when">In 5 days<small>superday on 1 December</small></span><span class="who"><b>Recruiter</b> · Moelis<small>After a superday</small></span><span class="acts"><a href="#">Open the template</a><a href="#">Done</a></span></li>
-        </ul>
-        <div class="card">
-          <h2 class="ch">A contact, in an application's details</h2>
-          <div class="contact">
-            <label class="f"><span>Name or role</span><input value="Analyst, restructuring"></label>
-            <label class="f"><span>How to reach them</span><input value="LinkedIn"></label>
-            <label class="f"><span>Last contact</span><input value="27 Nov 2026"></label>
-            <label class="f"><span>What happened</span><select><option>I wrote, no reply yet</option><option>We spoke</option><option>They replied</option><option>Interview</option></select></label>
-            <p>Follow up on 4 December (a week after you wrote), with "No reply after a week". Change the date if you like.</p>
+        <div class="k5-sheet">
+          <div class="k5-meter"><span><b>Fits on one page</b> · 241 words</span><span>US Letter · A4</span></div>
+          <div class="k5-paper">
+            <div class="from"><span><b>Candidate Name</b><br>City, Country · email@example.com</span><span>4 December 2026</span></div>
+            <p>Evercore<br>2027 Investment Banking Summer Analyst, New York</p>
+            <p>Dear Recruiting Team,</p>
+            <p>As a third-year economics student who has spent the last year valuing companies for our investment society, I would like to join Evercore&#x27;s 2027 Investment Banking Summer Analyst programme in New York.</p><p>Two conversations made me sure of it. An analyst in the restructuring group explained how, on a team of four, she drafted the first version of every client page herself; an associate in M&amp;A described sitting in on board discussions within his first year. I want to learn the work that closely.</p><p>Last summer, as an intern in a corporate finance firm, I built the three-statement model and the discounted cash flow for the sale of a food producer, and screened 40 buyers for the teaser. At university I lead six students who write a weekly markets note now read by 300 members.</p><p>I would welcome the chance to discuss how I could contribute to your team. Thank you for your time and consideration.</p>
+            <p>Yours sincerely,<br>Candidate Name</p>
           </div>
+          <p class="k5-lchecks"><span>Names Evercore</span><span>Two numbers</span><span>Under 300 words</span><span>No stock phrases</span></p>
+          <div class="k5-acts" style="justify-content:flex-start"><a class="btn" href="#">Export PDF</a><a class="btn btn--ghost" href="#">Copy as text</a></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="notes">
-    <h2>For the owner to approve</h2>
-    <ul>
-      <li><b>1 Online tests</b> (<code>online-tests/</code>): three tests of 20 questions (numerical, logical, verbal), 60 questions to start, written for the site, with a worked answer each. The question screen is the division test's (ruled options, keys 1 to 5) with a countdown and a bar in the Careers blue. Right and wrong are words, never red or green. Best scores kept in this browser. Linked from the Careers menu, the Careers map and Interview Prep.</li>
-      <li><b>2 Your preparation</b>: a section of the account page, under its heading, signed in only. One "Next step" chosen by fixed rules (the weakest part for your division first, then a close deadline, a follow-up due, an online test not taken). Rows link to each tool. The division comes from the account; the rest is read from this browser, and the page says so.</li>
-      <li><b>3 Stock pitch</b> (<code>stock-pitch/</code>): any company in Companies; its figures are read from its own page (price, P/E and margin against the peers' median, revenue growth), the growth and the day's move in green or red with their sign (a rise or a fall). Five fields, and the pitch written from them as you type, with words and time aloud. Practice, not a recommendation, said on the page. Kept in this browser.</li>
-      <li><b>4 Cover letter</b> (<code>cover-letter/</code>): firm and programme from the Recruiting calendar; four guided paragraphs; the letter on the CV builder's sheet, with its meter and PDF; name and contact from the CV builder. One letter per programme, kept in this browser. Nothing about a firm is invented: only what the calendar holds.</li>
-      <li><b>5 Networking follow-ups</b>: in the Application tracker, each contact gains Last contact and What happened; the tracker proposes a follow-up date and the networking template to use (a week after no reply, a thank-you the same day, keeping in touch after advice). A Follow-ups list above the columns, nearest first. Kept in this browser, as the tracker is.</li>
-      <li>Privacy policy: the new browser keys (online tests, stock pitch, cover letters) added to its list; nothing is sent.</li>
+    <section data-panel="5" hidden>
+      <header class="k5-head"><h1>Follow-ups</h1><p>Who to write to this week, and with which message. In the Application tracker, above your applications.</p></header>
+      <ul class="k5-fu">
+        <li><span class="k5-fu__when">Today</span><div class="k5-fu__who"><b>Analyst, restructuring</b> · Evercore<p>No reply to your email of 27 November.</p></div><span class="k5-fu__acts"><a href="#">Write</a><a href="#">Done</a></span></li>
+        
+        <li><span class="k5-fu__when">Today</span><div class="k5-fu__who"><b>Recruiter</b> · Moelis<p>Your superday was yesterday: a thank-you note.</p></div><span class="k5-fu__acts"><a href="#">Write</a><a href="#">Done</a></span></li>
+        <li><span class="k5-fu__when">Thursday</span><div class="k5-fu__who"><b>Associate, M&amp;A</b> · Lazard<p>A week after your call: tell them what you did with their advice.</p></div><span class="k5-fu__acts"><a href="#">Write</a><a href="#">Done</a></span></li>
+      </ul>
+      <div class="k5-gap"></div>
+      <p class="k5-sec-t">A contact, in an application</p>
+      <div class="k5-contact">
+        <div class="k5-two"><label class="k5-f"><span>Name or role</span><input value="Analyst, restructuring"></label><label class="k5-f"><span>How to reach them</span><input value="LinkedIn"></label>
+          <label class="k5-f"><span>Last contact</span><input value="27 November 2026"></label><label class="k5-f"><span>Where it stands</span><select><option>I wrote, no reply yet</option><option>We spoke</option><option>They replied</option></select></label></div>
+        <p class="k5-contact__note">Follow up on 4 December, a week after you wrote, with "No reply after a week". <a href="#">Change the date</a></p>
+      </div>
+    </section>
+
+    <section class="k5-notes" aria-labelledby="k5-n">
+      <h2 id="k5-n">For the owner to approve</h2>
+      <ul>
+        <li>On the site's own page: its header, starfield, type and footer. No boxes and far fewer lines: space separates things, and each screen has one thing to look at.</li>
+        <li>Online tests (online-tests/): three tests of 20 questions written for the site, a worked answer for each, best scores kept in this browser. Right and wrong in words, never red or green.</li>
+        <li>Your preparation: a part of the account page, signed in only. One next step, then six figures, each a link to its tool.</li>
+        <li>Stock pitch (stock-pitch/): six questions with what a good answer does, checks under each (a number, a date, the consensus named), the pitch written as you type with its time aloud. The company's figures from its own page; a rise or a fall in green or red with its sign.</li>
+        <li>Cover letter (cover-letter/): four paragraphs with what each must do, the letter on a white sheet with checks (names the firm, has numbers, under 300 words, no stock phrases such as "passionate" or "dynamic"), PDF as in the CV builder.</li>
+        <li>Follow-ups: in the Application tracker, from each contact's last contact and where it stands, with the networking message to use.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="foot__brand">
+      <a class="brand" href="../../" aria-label="Andra Markets, home">
+        <span class="brand__mark"><img class="brand__mark--light" src="../../assets/andra-mark-light.png" alt="" width="140" height="160" loading="lazy"><img class="brand__mark--dark" src="../../assets/andra-mark-dark.png" alt="" width="140" height="160" loading="lazy"></span>
+        <span class="brand__name">Andra Markets</span>
+      </a>
+      <p>Research on US and global markets.</p>
+      <a class="btn btn--sm btn--ghost foot__contact" href="../../contact/">Contact us</a>
+      <a class="btn btn--sm btn--ghost foot__contact" href="../../account/"><span class="acct-out">Sign in</span><span class="acct-in">Account</span></a>
+    </div>
+    <nav class="foot__nav foot__nav--groups" aria-label="Footer">
+      <div class="foot__group"><p class="foot__gt">Markets</p><a href="../../markets/">All markets</a></div>
+      <div class="foot__group"><p class="foot__gt">Research</p><a href="../../research-map/">All research</a></div>
+      <div class="foot__group"><p class="foot__gt">Hedge Fund Data</p><a href="../../hedge-fund-data/">All eight screens</a></div>
+      <div class="foot__group"><p class="foot__gt">Tools</p><a href="../../tools-map/">All tools</a></div>
+      <div class="foot__group"><p class="foot__gt">Crypto</p><a href="../../crypto/exchanges/">Where it trades</a><a href="../../crypto/prices/">Prices</a><a href="../../crypto/compare/">Compare</a><a href="../../crypto/bitcoin/">Bitcoin</a><a href="../../crypto/derivatives/">Derivatives</a><a href="../../crypto/network/">Network</a><a href="../../crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>
+      <div class="foot__group"><p class="foot__gt">Careers</p><a href="../../careers/">All of Careers</a></div>
+      <div class="foot__group"><p class="foot__gt">Andra Markets</p><a href="../../methodology/">Methodology</a><a href="../../sources/">Data sources</a><a href="../../legal/">Legal notice</a><a href="../../privacy/">Privacy and cookies</a><a href="../../privacy/#storage" data-ck-open>Cookie settings</a></div>
+    </nav>
+    <ul class="foot__social" aria-label="Andra Markets on social media">
+      <li><a href="https://www.linkedin.com/company/andramarkets/" rel="me"><svg class="icon" aria-hidden="true"><use href="#i-linkedin-logo"/></svg>LinkedIn</a></li>
+      <li><a href="https://www.tiktok.com/@andramarkets" rel="me"><svg class="icon" aria-hidden="true"><use href="#i-tiktok-logo"/></svg>TikTok</a></li>
     </ul>
-  </section>
-</div>
+    <div class="foot__legal">
+      <span>&copy; 2026 Andra Markets</span>
+      <span><a href="../../legal/">For information only. Not investment advice.</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/consent.js?v=38091ecb02" defer></script><script src="../../assets/site.js?v=b0e5e33310" defer></script><script src="../../assets/space.js?v=955bf487d0" defer></script>
 <script>
-document.querySelectorAll(".pnav button").forEach(function (b) { b.onclick = function () {
-  document.querySelectorAll(".pnav button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+document.querySelectorAll(".k5-nav button").forEach(function (b) { b.onclick = function () {
+  document.querySelectorAll(".k5-nav button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
   document.querySelectorAll("[data-panel]").forEach(function (s) { s.hidden = s.getAttribute("data-panel") !== b.getAttribute("data-p"); });
   scrollTo(0, 0); }; });
-document.querySelectorAll(".opt").forEach(function (o) { o.onclick = function () { document.querySelectorAll(".opt").forEach(function (x) { x.setAttribute("aria-pressed", x === o); }); }; });
+document.querySelectorAll(".k5-opt,.k5-call button").forEach(function (o) { o.onclick = function () {
+  o.parentNode.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === o); }); }; });
 </script>
 </body>
 </html>
