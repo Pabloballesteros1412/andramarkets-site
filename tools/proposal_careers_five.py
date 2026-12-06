@@ -5,6 +5,8 @@ cleaner on the site's own background. So this mock is made with the site's own p
 type, footer) from tools/build_site.py, with the mock's styles and its small script inline (the Content
 Security Policy is taken out: the mock is a file, not a page of the site). Run: python3 tools/proposal_careers_five.py
 """
+import base64
+import mimetypes
 import re
 import sys
 from pathlib import Path
@@ -359,6 +361,34 @@ document.querySelectorAll(".k5-opt,.k5-call button").forEach(function (o) { o.on
 </script>"""
 
 
+def data_uri(path):
+    """A file as a data: address, so the mock opens on its own, with no other file beside it."""
+    mime = mimetypes.guess_type(path.name)[0] or ("font/woff2" if path.suffix == ".woff2" else "image/webp")
+    return f"data:{mime};base64,{base64.b64encode(path.read_bytes()).decode()}"
+
+
+def standalone(page):
+    """Inline the site's styles, images and the scripts the page needs, and drop the rest (the cookie
+    notice, the favicons), so the file looks the same opened anywhere: a viewer, an email, a phone."""
+    assets = site.ROOT / "assets"
+
+    def css(m):
+        text = (assets / m.group(1)).read_text(encoding="utf-8")
+        text = re.sub(r'url\("([^"]+)"\)', lambda u: f'url("{data_uri(assets / u.group(1))}")', text)
+        return f"<style>{text}</style>"
+    page = re.sub(r'<link rel="stylesheet" href="\.\./\.\./assets/([\w.-]+\.css)\?v=\w+">', css, page)
+    page = re.sub(r'<link rel="(?:preload|icon|apple-touch-icon)"[^>]*>\n?', "", page)
+    page = re.sub(r'src="\.\./\.\./assets/([\w.-]+\.(?:png|webp))"', lambda m: f'src="{data_uri(assets / m.group(1))}"', page)
+
+    def js(m):
+        name = m.group(1)
+        if name not in ("site.js", "space.js"):
+            return ""
+        return "<script>" + (assets / name).read_text(encoding="utf-8").replace("</script", "<\\/script") + "</script>"
+    page = re.sub(r'<script src="\.\./\.\./assets/([\w.-]+\.js)\?v=\w+"[^>]*></script>', js, page)
+    return page
+
+
 def main():
     page = site.shell(title="Proposal: five Careers tools, second mock", desc="Design proposal.", body=body(),
                       home="../../", base="../../", path="", index=False, head=f"\n<style>{CSS}</style>")
@@ -367,6 +397,7 @@ def main():
     page = page.replace("<!doctype html>", "<!doctype html>\n<!-- Design proposal, second mock, 6 Dec 2026. Made by "
                         "tools/proposal_careers_five.py with the site's own page shell. Not linked from the site; "
                         "nothing is saved. Every name, firm and figure is an example. -->", 1)
+    page = standalone(page)
     OUT.write_text(page, encoding="utf-8")
     print(f"wrote {OUT.relative_to(site.ROOT)}")
 
