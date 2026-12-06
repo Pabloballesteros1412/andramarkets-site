@@ -1466,6 +1466,8 @@ NAV_GROUPS = (
         ("Prices", "crypto/prices/", "The hundred largest coins: their shares, their moves and their last seven days."),
         ("Compare", "crypto/compare/", "Up to four of the hundred coins side by side, with the chart to export."),
         ("Bitcoin", "crypto/bitcoin/", "The price since 2010, its halvings and falls, and how it has done beside the markets."),
+        ("Pulse", "crypto/pulse/", "Bitcoin's queue of transactions, live, and every block as it is found."),
+        ("Liquidations", "crypto/liquidations/", "Leveraged traders closed out on Binance, live, as they happen."),
         ("Derivatives", "crypto/derivatives/", "The swing the market expects, funding, futures and options."),
         ("Network", "crypto/network/", "Lightning on the Earth, the hashrate, miners and fees."),
         ("Stablecoins &amp; DeFi", "crypto/stablecoins/", "The dollars on blockchains and the money at work there."),)),
@@ -1516,7 +1518,7 @@ NAV_CHARTS = {
 
 # The menu's groups that are one map each: group key -> (the map's address, its link on the homepage).
 CRYPTO_FOOT = ('<div class="foot__group"><p class="foot__gt">Crypto</p><a href="{base}crypto/exchanges/">Where it trades</a>'
-               '<a href="{base}crypto/prices/">Prices</a><a href="{base}crypto/compare/">Compare</a><a href="{base}crypto/bitcoin/">Bitcoin</a><a href="{base}crypto/derivatives/">Derivatives</a><a href="{base}crypto/network/">Network</a><a href="{base}crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>')
+               '<a href="{base}crypto/prices/">Prices</a><a href="{base}crypto/compare/">Compare</a><a href="{base}crypto/bitcoin/">Bitcoin</a><a href="{base}crypto/pulse/">Pulse</a><a href="{base}crypto/liquidations/">Liquidations</a><a href="{base}crypto/derivatives/">Derivatives</a><a href="{base}crypto/network/">Network</a><a href="{base}crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>')
 
 GROUP_MAPS = {"markets": ("markets/", "All markets, on one map"),
               "tools": ("tools-map/", "All tools, on one map"),
@@ -7758,6 +7760,8 @@ SEARCH_PAGES = [
     ("Crypto prices", "crypto/prices/", "Page"),
     ("Compare crypto", "crypto/compare/", "Page"),
     ("Bitcoin", "crypto/bitcoin/", "Page"),
+    ("Bitcoin, live pulse", "crypto/pulse/", "Page"),
+    ("Crypto liquidations", "crypto/liquidations/", "Page"),
     ("Crypto derivatives", "crypto/derivatives/", "Page"),
     ("Bitcoin network", "crypto/network/", "Page"),
     ("Stablecoins and DeFi", "crypto/stablecoins/", "Page"),
@@ -8113,6 +8117,9 @@ def csp_policy(page_html):
     # Connections' panel on the screens of Hedge Fund Data frames TradingView's chart of its subject; it loads
     # no script of TradingView's, so only frame-src opens.
     framed = live or "assets/connections.js" in page_html
+    # Crypto's live pages ask their source themselves from the reader's browser: Pulse mempool.space's API,
+    # Liquidations Binance's futures streams (tools/page_crypto.py, pulse_page and liq_page).
+    feeds = ("" if "assets/crypto-pulse.js" not in page_html else " https://mempool.space") + ("" if "assets/crypto-liq.js" not in page_html else " wss://fstream.binance.com")
     # The account page (assets/account.js) calls Supabase, where the accounts are kept.
     accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
@@ -8127,7 +8134,7 @@ def csp_policy(page_html):
         "style-src 'self' 'unsafe-inline'",
         "img-src 'self' data: blob:" + (f" {GA_REPORT}" if measured else "") + "".join(f" {h}" for h in maps),
         "font-src 'self'",
-        "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "") + (f" {GA_REPORT}" if measured else "") + accounts
+        "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "") + (f" {GA_REPORT}" if measured else "") + accounts + feeds
         + "".join(f" {h}" for h in maps),
         *(["worker-src blob:", "child-src blob:"] if maps else []),
         *([f"frame-src {TV_FRAMES}"] if framed else []),

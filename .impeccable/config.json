@@ -152,6 +152,15 @@
         ],
         "createdAt": "2026-12-06T18:10:00.000Z",
         "reason": "Claude triage: nothing pulses; the small dots are static colour keys on the indicator chips, and the only animations (forum.css fm-flash on a jumped-to message, fm-pop on menus) run once"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "docs/proposals/crypto-pulse.html"
+        ],
+        "createdAt": "2026-12-06T12:32:17.918Z",
+        "reason": "The Live dot marks real streams (mempool.space, Binance) in the built pages; it stops when paused and under reduced motion"
       }
     ]
   },
