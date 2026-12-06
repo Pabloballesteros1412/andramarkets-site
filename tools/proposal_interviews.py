@@ -112,9 +112,56 @@ CSS = """
 .iv-stats div{padding:22px 8px}
 .iv-stats b{display:block;font-size:2.25rem;font-weight:300;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .iv-stats span{font-size:.8125rem;color:var(--ink-3)}
-.iv-chart{width:100%;height:auto;display:block}
-.iv-chart text{fill:var(--ink-3);font-size:11px;font-family:inherit}
-@media (max-width:720px){.iv-divs{grid-template-columns:1fr 1fr}.iv-t .hide{display:none}}
+.iv-cw{overflow-x:auto;scrollbar-width:none}
+.iv-chart{min-width:600px;width:100%;height:auto;display:block;overflow:visible}
+.iv-chart text{fill:var(--ink-3);font-size:11px;font-family:inherit;font-variant-numeric:tabular-nums}
+.iv-chart .g{stroke:rgba(255,255,255,.07)}
+.iv-chart .ln{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.iv-chart .best{stroke:rgba(255,255,255,.45);stroke-dasharray:3 4}
+.iv-chart .avg{stroke:rgba(255,255,255,.22);stroke-dasharray:1 3}
+.iv-chart .bt{fill:var(--ink)}
+.iv-chart .dv{fill:var(--ink-2);font-weight:600;font-size:10px;letter-spacing:.04em}
+.iv-chart .d{fill:#000;stroke:var(--ink);stroke-width:1.5}
+.iv-chart .last{fill:var(--ink);stroke:#000;stroke-width:3}
+.iv-chart .cross{stroke:rgba(255,255,255,.25)}
+.iv-chart .tip rect{fill:rgba(12,14,16,.92);stroke:var(--rule-strong)}
+.iv-chart .tip text{fill:var(--ink-2);font-size:11.5px}
+.iv-chart .tip .t1{fill:var(--ink);font-weight:600;font-size:13px}
+.iv-ctl{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.iv-ctl .iv-opts{gap:16px}.iv-ctl .iv-opt{font-size:.875rem}
+.iv-delta{font-size:.9375rem;color:var(--ink-2);margin:0 0 6px}
+.iv-upt{color:var(--up-text);font-weight:600}
+.iv-bars{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule-strong)}
+.iv-bars li{display:grid;grid-template-columns:minmax(0,13rem) 1fr 3.2rem 6.5rem;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--rule)}
+.iv-bars .nm{color:var(--ink)}
+.iv-bars em{font-style:normal;font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-left:8px}
+.iv-bars .bar{height:6px;background:rgba(255,255,255,.06);position:relative}
+.iv-bars .bar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,rgba(255,255,255,.35),var(--ink))}
+.iv-bars .pc{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.iv-bars .nq{text-align:right;font-size:.8125rem;color:var(--ink-3)}
+.iv-share-row{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:28px}
+/* share */
+.iv-card{width:100%;aspect-ratio:1200/630;container-type:inline-size;background:radial-gradient(120% 90% at 85% 110%,rgba(255,255,255,.14),transparent 60%),#000;border:1px solid var(--rule-strong);position:relative;overflow:hidden}
+.iv-card__in{position:absolute;inset:0;padding:5cqw 6cqw;display:flex;flex-direction:column;justify-content:space-between}
+.iv-card__top{display:flex;align-items:center;gap:1.4cqw;font-size:1.8cqw;letter-spacing:.3em;text-transform:uppercase;color:var(--ink)}
+.iv-card__top img{width:3.6cqw;height:auto}
+.iv-card__d2{margin-top:.4cqw!important;color:var(--ink-3)!important}
+.iv-card__main{display:grid;grid-template-columns:1fr 1.15fr;gap:4cqw;align-items:end}
+.iv-card__k{margin:0;font-size:2.1cqw;color:var(--ink-2)}
+.iv-card__s{margin:.6cqw 0 0;font-size:13cqw;font-weight:700;letter-spacing:-.06em;line-height:.9;color:var(--ink)}
+.iv-card__s span{font-size:.32em;font-weight:400;color:var(--ink-3);letter-spacing:-.02em}
+.iv-card__d{margin:1.6cqw 0 0;font-size:2.1cqw;color:var(--ink-2)}
+.iv-card__spark{width:100%;height:auto;display:block}
+.iv-card__f{margin:0;font-size:1.6cqw;color:var(--ink-3);letter-spacing:.02em}
+.iv-dlg{max-width:46rem;margin:0 auto}
+.iv-dlg__h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+.iv .iv-dlg__h h2{font-size:1.75rem;font-weight:600!important;letter-spacing:-.03em;margin:0}
+.iv-what{display:flex;gap:22px;justify-content:center;margin:22px 0 6px}
+.iv-nets{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.iv-nets button{height:48px;background:none;border:1px solid var(--rule-strong);color:var(--ink);font:inherit;font-size:.9375rem;cursor:pointer}
+.iv-nets button:hover{background:var(--ink);color:#000}
+.iv-msg{margin-top:22px;border-top:1px solid var(--rule);padding-top:16px;color:var(--ink-2);font-size:.9375rem}
+@media (max-width:720px){.iv-divs{grid-template-columns:1fr 1fr}.iv-t .hide{display:none}.iv-bars li{grid-template-columns:1fr 3rem;row-gap:8px}.iv-bars .bar{grid-column:1/-1;order:3}.iv-bars .nq{display:none}.iv-nets{grid-template-columns:1fr 1fr}}
 """
 
 LIVE = ("You start with the transaction: the purchase price, usually a multiple of EBITDA, and the sources and uses, "
@@ -145,20 +192,88 @@ HIST = [("6 Dec", "PE", "20 min", "6.5 of 8"), ("4 Dec", "IB", "30 min", "7.5 of
         ("29 Nov", "IB", "10 min", "2 of 4"), ("27 Nov", "PE", "20 min", "5 of 8"), ("24 Nov", "IB", "20 min", "4 of 8")]
 
 
+# every interview, oldest first: date, division, score as a share of the questions
+ALL = [("13 Nov", "IB", 37.5), ("17 Nov", "S&T", 50), ("20 Nov", "IB", 43.75), ("24 Nov", "IB", 50), ("27 Nov", "PE", 62.5),
+       ("29 Nov", "IB", 50), ("2 Dec", "Fit", 68.75), ("4 Dec", "IB", 62.5), ("6 Dec", "PE", 81.25)]
+TOPICS = [("Why private equity", 100, 3), ("Deal judgement", 90, 10), ("Behavioural", 81, 16), ("LBO", 78, 14),
+          ("Accounting", 70, 20), ("M&A", 60, 10), ("Markets", 55, 9), ("Valuation", 45, 22)]
+
+
 def chart():
-    """Score per interview, as a share of the questions, oldest first: ink, not a rise or a fall."""
-    pts = [50, 62.5, 50, 68.75, 62.5, 81.25]
-    w, h, l, r, t, b = 640, 170, 34, 24, 12, 26
-    xs = [l + i * (w - l - r) / (len(pts) - 1) for i in range(len(pts))]
-    ys = [t + (100 - p) * (h - t - b) / 100 for p in pts]
-    grid = "".join(f'<line x1="{l}" x2="{w - r}" y1="{t + (100 - g) * (h - t - b) / 100:.1f}" y2="{t + (100 - g) * (h - t - b) / 100:.1f}" stroke="rgba(255,255,255,.08)"/>'
-                   f'<text x="0" y="{t + (100 - g) * (h - t - b) / 100 + 4:.1f}">{g}%</text>' for g in (0, 50, 100))
-    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in zip(xs, ys))
-    dots = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="var(--ink)"/>' for x, y in zip(xs, ys))
-    labels = "".join(f'<text x="{x:.1f}" y="{h - 6}" text-anchor="middle">{d}</text>'
-                     for x, d in zip(xs, ["24 Nov", "27 Nov", "29 Nov", "2 Dec", "4 Dec", "6 Dec"]))
-    return (f'<svg class="iv-chart" viewBox="0 0 {w} {h}" role="img" aria-label="Score per interview, from 50% on 24 Nov to 81% on 6 Dec">'
-            f'{grid}<polyline points="{line}" fill="none" stroke="var(--ink)" stroke-width="1.5"/>{dots}{labels}</svg>')
+    """Score per interview, oldest first. The scores are not rises or falls: the line is ink, with a soft
+    ink wash under it; the best is a dashed rule; each point carries its division under the date. The
+    last point shows its reading, as the hover does on the page."""
+    w, h, l, r, t, b = 720, 300, 40, 84, 28, 54
+    n = len(ALL)
+    X = lambda i: l + i * (w - l - r) / (n - 1)
+    Y = lambda v: t + (100 - v) * (h - t - b) / 100
+    pts = [(X(i), Y(v)) for i, (_, _, v) in enumerate(ALL)]
+    grid = "".join(f'<line x1="{l}" x2="{w - r}" y1="{Y(g):.1f}" y2="{Y(g):.1f}" class="g"/><text x="{l - 10}" y="{Y(g) + 4:.1f}" text-anchor="end">{g}%</text>'
+                   for g in (0, 25, 50, 75, 100))
+    # a smooth line through the points (Catmull-Rom as cubic Béziers)
+    d = f"M{pts[0][0]:.1f},{pts[0][1]:.1f}"
+    for i in range(n - 1):
+        p0, p1, p2, p3 = pts[max(i - 1, 0)], pts[i], pts[i + 1], pts[min(i + 2, n - 1)]
+        c1 = (p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6)
+        c2 = (p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6)
+        d += f" C{c1[0]:.1f},{c1[1]:.1f} {c2[0]:.1f},{c2[1]:.1f} {p2[0]:.1f},{p2[1]:.1f}"
+    area = d + f" L{pts[-1][0]:.1f},{Y(0):.1f} L{pts[0][0]:.1f},{Y(0):.1f} Z"
+    best = max(v for _, _, v in ALL)
+    bestl = (f'<line x1="{l}" x2="{w - r}" y1="{Y(best):.1f}" y2="{Y(best):.1f}" class="best"/>'
+             f'<text x="{w - r + 8}" y="{Y(best) + 4:.1f}" class="bt">Best {best:.0f}%</text>')
+    avg = sum(v for _, _, v in ALL[-5:]) / 5
+    avgl = (f'<line x1="{X(n - 5):.1f}" x2="{w - r}" y1="{Y(avg):.1f}" y2="{Y(avg):.1f}" class="avg"/>'
+            f'<text x="{w - r + 8}" y="{Y(avg) + 4:.1f}">Last 5: {avg:.0f}%</text>')
+    dots = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{5 if i == n - 1 else 3.5}" class="{"last" if i == n - 1 else "d"}"/>'
+                   for i, (x, y) in enumerate(pts))
+    labels = "".join(f'<text x="{X(i):.1f}" y="{h - 30}" text-anchor="middle">{dd}</text>'
+                     f'<text x="{X(i):.1f}" y="{h - 14}" text-anchor="middle" class="dv">{site.esc(dv)}</text>'
+                     for i, (dd, dv, _) in enumerate(ALL))
+    lx, ly = pts[-1]
+    tip = (f'<g class="tip"><line x1="{lx:.1f}" x2="{lx:.1f}" y1="{t - 6}" y2="{Y(0):.1f}" class="cross"/>'
+           f'<rect x="{lx - 154:.1f}" y="{ly + 16:.1f}" width="140" height="50" rx="2"/>'
+           f'<text x="{lx - 144:.1f}" y="{ly + 36:.1f}" class="t1">6.5 of 8 · 81%</text>'
+           f'<text x="{lx - 144:.1f}" y="{ly + 54:.1f}">6 Dec · Private equity</text></g>')
+    return (f'<svg class="iv-chart" viewBox="0 0 {w} {h}" role="img" aria-label="Score per interview: nine interviews from 38% on 13 Nov to 81% on 6 Dec; best 81%.">'
+            f'<defs><linearGradient id="ivw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/>'
+            f'<stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>'
+            f'{grid}<path d="{area}" fill="url(#ivw)"/>{avgl}{bestl}<path d="{d}" class="ln"/>{dots}{labels}{tip}</svg>')
+
+
+def topics_chart():
+    """Share of questions nailed per topic, across every interview, best first: ink bars, the weakest two
+    marked To review. A share of answers is not a rise or a fall."""
+    rows = ""
+    for i, (name, pct, nq) in enumerate(TOPICS):
+        rev = i >= len(TOPICS) - 2
+        rows += (f'<li><span class="nm">{site.esc(name)}{"<em>To review</em>" if rev else ""}</span>'
+                 f'<span class="bar"><i style="width:{pct}%"></i></span><span class="pc">{pct}%</span><span class="nq">{nq} questions</span></li>')
+    return f'<ul class="iv-bars">{rows}</ul>'
+
+
+def card(small=False):
+    """The card to share, 1200 x 630 as it is saved: the horse, the result and the run of scores.
+    No answers, no email, no name unless the reader adds it."""
+    pts = [v for _, _, v in ALL]
+    w, h = 470, 170
+    X = lambda i: i * w / (len(pts) - 1)
+    Y = lambda v: h - v * h / 100
+    line = " ".join(f"{X(i):.1f},{Y(v):.1f}" for i, v in enumerate(pts))
+    spark = (f'<svg viewBox="-6 -6 {w + 12} {h + 12}" class="iv-card__spark" aria-hidden="true"><defs><linearGradient id="ivc" x1="0" y1="0" x2="0" y2="1">'
+             f'<stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>'
+             f'<polygon points="0,{h} {line} {w},{h}" fill="url(#ivc)"/><polyline points="{line}" fill="none" stroke="#fff" stroke-width="2.5"/>'
+             f'<circle cx="{X(len(pts) - 1):.1f}" cy="{Y(pts[-1]):.1f}" r="6" fill="#fff"/></svg>')
+    return f"""<div class="iv-card" role="img" aria-label="The card: Private equity mock interview, 6.5 of 8, up 18.75 points on the last one, nine interviews.">
+  <div class="iv-card__in">
+    <div class="iv-card__top"><img src="../../assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></div>
+    <div class="iv-card__main">
+      <div><p class="iv-card__k">Mock interview · Private equity</p><p class="iv-card__s">6.5<span> of 8</span></p>
+        <p class="iv-card__d"><b class="iv-upt">+18.75</b> points on my last one</p><p class="iv-card__d iv-card__d2">9 interviews · best 81%</p></div>
+      {spark}
+    </div>
+    <p class="iv-card__f">andramarkets.com/interview-simulator</p>
+  </div>
+</div>"""
 
 
 def body():
@@ -179,6 +294,7 @@ def body():
       <button type="button" data-p="4" aria-pressed="false">4 · The report</button>
       <button type="button" data-p="5" aria-pressed="false">5 · Your account</button>
       <button type="button" data-p="6" aria-pressed="false">6 · Your interviews</button>
+      <button type="button" data-p="7" aria-pressed="false">7 · Share</button>
     </nav>
 
     <section data-panel="1">
@@ -257,7 +373,7 @@ def body():
         </div>
         <div class="iv-gap" style="height:48px"></div>
         <p class="iv-saved">Saved to your account. <a class="iv-link" href="#">Your interviews</a></p>
-        <div class="iv-start" style="margin-top:28px"><button class="btn">Another interview</button></div>
+        <div class="iv-share-row"><button class="btn" data-go="7">Share your result</button><button class="btn btn--ghost">Another interview</button></div>
       </div>
       <div class="iv-gap"></div>
     </section>
@@ -281,14 +397,36 @@ def body():
     <section data-panel="6" hidden>
       <header class="iv-head"><h1>Your interviews</h1><p>Every mock interview you have done, with its report.</p></header>
       <div class="iv-col">
-        <div class="iv-stats"><div><b>6</b><span>Interviews</span></div><div><b>81%</b><span>Best, private equity</span></div><div><b>Valuation</b><span>Most missed</span></div></div>
+        <div class="iv-stats"><div><b>9</b><span>Interviews</span></div><div><b>81%</b><span>Best, private equity</span></div><div><b>Valuation</b><span>Most missed</span></div></div>
+        <div class="iv-gap" style="height:56px"></div>
+        <div class="iv-ctl"><p class="iv-lab" style="margin:0">Score per interview</p>
+          <div class="iv-opts" role="group" aria-label="Division"><button class="iv-opt" aria-pressed="true">All</button><button class="iv-opt" aria-pressed="false">IB</button><button class="iv-opt" aria-pressed="false">PE</button><button class="iv-opt" aria-pressed="false">S&amp;T</button><button class="iv-opt" aria-pressed="false">Fit</button></div></div>
+        <p class="iv-delta"><b class="iv-upt">+18.75</b> points on your last interview, <b class="iv-upt">+43.75</b> since your first.</p>
+        <div class="iv-cw">{chart()}</div>
+        <p class="iv-small" style="margin-top:10px">Hover or tap a point for its interview (on a phone, swipe along the chart); tap again to open its report. The dashed line is your best, the dotted one the average of your last five.</p>
+        <div class="iv-gap" style="height:64px"></div>
+        <p class="iv-lab">Your topics, from every answer</p>
+        {topics_chart()}
+        <p class="iv-small" style="margin-top:10px">Share of the questions you rated Nailed it, Partly counting half.</p>
+        <div class="iv-share-row"><button class="btn" data-go="7">Share your progress</button></div>
         <div class="iv-gap" style="height:48px"></div>
-        <p class="iv-lab">Score per interview</p>
-        {chart()}
-        <div class="iv-gap" style="height:48px"></div>
+        <p class="iv-lab">Every interview</p>
         <table class="iv-t"><thead><tr><th>Date</th><th>Division</th><th class="hide">Length</th><th class="n">Score</th><th class="n"></th></tr></thead><tbody>{hist}</tbody></table>
+        <p style="text-align:center;margin-top:18px"><button class="iv-txt">Show all 9</button></p>
         <div class="iv-gap" style="height:40px"></div>
         <p class="iv-small" style="text-align:center">Kept in your account: the answers as text, never the audio. <button class="iv-txt">Delete all</button></p>
+      </div>
+      <div class="iv-gap"></div>
+    </section>
+    <section data-panel="7" hidden>
+      <div class="iv-gap"></div>
+      <div class="iv-dlg" role="dialog" aria-label="Share your result">
+        <div class="iv-dlg__h"><h2>Share your result</h2><button class="iv-txt">Close</button></div>
+        {card()}
+        <div class="iv-what" role="group" aria-label="What to share"><button class="iv-opt" aria-pressed="true">This interview</button><button class="iv-opt" aria-pressed="false">My progress</button><button class="iv-opt" aria-pressed="false">My best</button></div>
+        <div class="iv-nets"><button>LinkedIn</button><button>X</button><button>WhatsApp</button><button>Telegram</button><button>Save the image</button><button>Copy link</button></div>
+        <p class="iv-msg">"I scored 6.5 of 8 in a private equity mock interview on Andra Markets, +18.75 points on my last one." andramarkets.com/interview-simulator</p>
+        <p class="iv-small" style="margin-top:14px">The card shows your score and how it has moved, never your answers or your email. Nothing is posted for you. On a phone, Share opens your phone's own share sheet with the image.</p>
       </div>
       <div class="iv-gap"></div>
     </section>
@@ -301,6 +439,7 @@ document.querySelectorAll(".iv-nav button").forEach(function (b) { b.onclick = f
   document.querySelectorAll(".iv-nav button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
   document.querySelectorAll("[data-panel]").forEach(function (s) { s.hidden = s.getAttribute("data-panel") !== b.getAttribute("data-p"); });
   scrollTo(0, 0); }; });
+document.querySelectorAll("[data-go]").forEach(function (g) { g.onclick = function () { document.querySelector('.iv-nav button[data-p="' + g.getAttribute("data-go") + '"]').click(); }; });
 document.querySelectorAll(".iv-div,.iv-opt,.iv-rate .btn").forEach(function (o) { o.onclick = function () {
   o.parentNode.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === o); }); }; });
 </script>"""
