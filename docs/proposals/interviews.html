@@ -9774,18 +9774,13 @@ td.cs-cmp,th.cs-cmp{margin:0;text-align:right}
       <div class="iv-gap"></div>
     </section>
     <section data-panel="7" hidden>
-      <header class="iv-head" style="padding-bottom:28px"><h1 style="font-size:clamp(2.25rem,5vw,3.5rem)">The card to share</h1><p>Three directions, on the site's space and the homepage's horizon of light. Choose one; the dialog around it stays as in Leagues.</p></header>
-      <div class="iv-dirs">
-        <figure><figcaption><b>A</b> Centred, like the homepage</figcaption><canvas class="iv-cv2" id="cvA" width="1200" height="630"></canvas></figure>
-        <figure><figcaption><b>B</b> The horse on the horizon</figcaption><canvas class="iv-cv2" id="cvC" width="1200" height="630"></canvas></figure>
-        <figure class="iv-port"><figcaption><b>C</b> Upright, for stories and the LinkedIn app (1080 x 1350)</figcaption><canvas class="iv-cv2" id="cvB" width="1080" height="1350"></canvas></figure>
-      </div>
-      <div class="iv-sbox" role="dialog" aria-labelledby="iv-h-share" style="margin-top:56px">
+      <div class="iv-gap"></div>
+      <div class="iv-sbox" role="dialog" aria-labelledby="iv-h-share">
         <div class="iv-sh"><h2 id="iv-h-share">Share your result</h2><span style="flex:1"></span><button type="button" class="iv-lnk">Close</button></div>
-        <p class="iv-note" style="margin-top:6px">(the chosen card here)</p>
+        <canvas class="iv-cv" id="cvA" width="1200" height="630" role="img" aria-label="6.5 of 8 in a private equity mock interview on Andra Markets: +18.75 points on my last interview."></canvas>
         <div class="iv-chips" role="group" aria-label="Card"><button type="button" aria-pressed="true">This interview</button><button type="button" aria-pressed="false">Your best</button><button type="button" aria-pressed="false">All your interviews</button></div>
         <div class="iv-net"><a class="iv-b">X</a><a class="iv-b">LinkedIn</a><a class="iv-b">WhatsApp</a><a class="iv-b">Telegram</a><button type="button" class="iv-b">Copy text and link</button><button type="button" class="iv-b">Save image</button></div>
-        <p class="iv-note">Only your score and how it moved, never your answers or your email. Nothing is posted for you.</p>
+        <p class="iv-note">Only your score and how it moved, never your answers or your email. Nothing is posted for you: each button opens that network with the text and the link ready. For Instagram or TikTok, save the image and post it there.</p>
       </div>
       <div class="iv-gap"></div>
     </section>
@@ -10912,32 +10907,10 @@ td.cs-cmp,th.cs-cmp{margin:0;text-align:right}
       sky(g, W, H, -0.62, 3.6);
       mark(g, horse, W / 2 - 50, 28, 100, 100);
       g.fillStyle = INK; g.font = "500 17px " + F; spaced(g, "ANDRA MARKETS", W / 2, 146, 6.5, "center");
-      g.fillStyle = INK2; g.font = "400 26px " + F; g.textAlign = "center"; g.fillText("Private equity mock interview", W / 2, 228);
-      score(g, W / 2, 392, 176, "center");
-      change(g, W / 2, 452, 26, "center");
+      g.fillStyle = INK2; g.font = "400 26px " + F; g.textAlign = "center"; g.fillText("Private equity mock interview", W / 2, 240);
+      score(g, W / 2, 360, 112, "center");
+      change(g, W / 2, 418, 26, "center");
       g.fillStyle = INK3; g.font = "400 18px " + F; g.textAlign = "center"; g.fillText("andramarkets.com/interview-simulator", W / 2, 600);
-    })();
-    // B: the horse standing on the horizon at the right, the result at the left
-    (function () {
-      var cv = document.getElementById("cvC"), g = cv.getContext("2d"), W = 1200, H = 630; base(g, W, H, space);
-      sky(g, W, H, -0.55, 2.6, 0.42);
-      mark(g, horse, 852 - 190, 492 - 380 + 40, 380, 380);
-      g.fillStyle = INK; g.font = "500 17px " + F; spaced(g, "ANDRA MARKETS", 84, 96, 6.5);
-      g.fillStyle = INK; g.font = "800 58px " + F; g.letterSpacing = "-2.6px"; g.textAlign = "left"; g.fillText("Private equity.", 82, 212); g.letterSpacing = "0px";
-      score(g, 78, 388, 170);
-      change(g, 84, 446, 26);
-      g.fillStyle = INK3; g.font = "400 18px " + F; g.fillText("Mock interview  ·  andramarkets.com/interview-simulator", 84, 572);
-    })();
-    // C: upright, 1080 x 1350
-    (function () {
-      var cv = document.getElementById("cvB"), g = cv.getContext("2d"), W = 1080, H = 1350; base(g, W, H, space);
-      sky(g, W, H, -0.5, 2.2);
-      mark(g, horse, W / 2 - 120, 80, 240, 240);
-      g.fillStyle = INK; g.font = "500 24px " + F; spaced(g, "ANDRA MARKETS", W / 2, 330, 9, "center");
-      g.fillStyle = INK2; g.font = "400 38px " + F; g.textAlign = "center"; g.fillText("Private equity mock interview", W / 2, 520);
-      score(g, W / 2, 760, 280, "center");
-      change(g, W / 2, 850, 36, "center");
-      g.fillStyle = INK3; g.font = "400 26px " + F; g.textAlign = "center"; g.fillText("andramarkets.com/interview-simulator", W / 2, 1270);
     })();
   });
 })();
