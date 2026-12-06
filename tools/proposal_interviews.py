@@ -154,6 +154,18 @@ CSS = """
 .iv-card__s{margin:.4cqw 0 0;font-size:15cqw;font-weight:800;letter-spacing:-.065em;line-height:.85;color:var(--ink)}
 .iv-card__s span{font-size:.3em;font-weight:300;color:var(--ink-3);letter-spacing:-.02em;margin-left:.15em}
 .iv-card__d{margin:1.8cqw 0 0;font-size:2.2cqw;color:var(--ink-2)}
+.iv-sbox{width:min(680px,100%);margin:0 auto;background:#0b0c0e;border:1px solid var(--rule-strong);padding:26px 28px}
+.iv-sh{display:flex;align-items:baseline;gap:16px}
+.iv .iv-sh h2{font-size:1.375rem;font-weight:600!important;letter-spacing:-.02em;margin:0}
+.iv-lnk{background:none;border:0;font:inherit;font-size:.875rem;color:var(--ink-2);cursor:pointer;text-decoration:underline 1px var(--rule-strong);text-underline-offset:.25em}
+.iv-cv{display:block;width:100%;height:auto;margin-top:14px;border:1px solid var(--rule)}
+.iv-chips{display:flex;gap:2px;flex-wrap:wrap;margin-top:14px}
+.iv-chips button{background:none;border:0;border-bottom:1px solid transparent;font:inherit;font-size:.8125rem;color:var(--ink-3);padding:5px 10px;cursor:pointer}
+.iv-chips button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.iv-net{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.iv-b{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 26px;background:none;color:var(--ink);border:1px solid var(--rule-strong);font:inherit;font-weight:600;font-size:.9375rem;text-decoration:none;cursor:pointer}
+.iv-b:hover{border-color:var(--ink)}
+.iv-note{margin:16px 0 0;font-size:.8125rem;color:var(--ink-3);line-height:1.5}
 .iv-share{max-width:48rem;margin:0 auto;text-align:center}
 .iv-share .iv-what{display:flex;gap:26px;justify-content:center;margin:0 0 28px}
 .iv-share .iv-what .iv-opt{font-size:.9375rem}
@@ -429,12 +441,12 @@ def body():
     </section>
     <section data-panel="7" hidden>
       <div class="iv-gap"></div>
-      <div class="iv-share" role="dialog" aria-label="Share your result">
-        <div class="iv-what" role="group" aria-label="What to share"><button class="iv-opt" aria-pressed="true">This interview</button><button class="iv-opt" aria-pressed="false">Progress</button><button class="iv-opt" aria-pressed="false">Best</button></div>
-        {card()}
-        <div class="iv-share__go"><button class="btn">Share</button></div>
-        <ul class="iv-share__to"><li><button>LinkedIn</button></li><li><button>X</button></li><li><button>WhatsApp</button></li><li><button>Telegram</button></li><li><button>Save image</button></li><li><button>Copy link</button></li></ul>
-        <p class="iv-share__note">Only your score and how it has moved. Never your answers or your email.</p>
+      <div class="iv-sbox" role="dialog" aria-labelledby="iv-h-share">
+        <div class="iv-sh"><h2 id="iv-h-share">Share your result</h2><span style="flex:1"></span><button type="button" class="iv-lnk">Close</button></div>
+        <canvas class="iv-cv" id="iv-card" width="1200" height="630" role="img" aria-label="6.5 of 8 in a private equity mock interview on Andra Markets: +18.75 points on my last one."></canvas>
+        <div class="iv-chips" role="group" aria-label="Card"><button type="button" data-k="this" aria-pressed="true">This interview</button><button type="button" data-k="best" aria-pressed="false">Your best</button><button type="button" data-k="all" aria-pressed="false">All your interviews</button></div>
+        <div class="iv-net"><a class="iv-b">X</a><a class="iv-b">LinkedIn</a><a class="iv-b">WhatsApp</a><a class="iv-b">Telegram</a><button type="button" class="iv-b">Copy text and link</button><button type="button" class="iv-b">Save image</button></div>
+        <p class="iv-note">The card shows your score and how it moved on your last interview, never your answers or your email. Nothing is posted for you: each button opens that network with the text and the link ready. For Instagram or TikTok, save the image and post it there.</p>
       </div>
       <div class="iv-gap"></div>
     </section>
@@ -443,6 +455,34 @@ def body():
 
 
 SCRIPT = """<script>
+(function () {
+  // the card, drawn as Leagues draws its own (assets/leagues.js, drawCard): stars and horse, a glow from the
+  // foot in the colour of the move, the score very large, one line, the foot
+  var CARDS = { this: { head: "Andra Markets Interview simulator  \u00b7  6 Dec 2026", big: "6.5", of: "of 8", line: "Private equity  \u00b7  ", pts: 18.75, tail: " points on my last one" },
+    best: { head: "Andra Markets Interview simulator  \u00b7  best score", big: "81%", of: "6.5 of 8", line: "Private equity  \u00b7  ", pts: 43.75, tail: " points on my first interview" },
+    all: { head: "Andra Markets Interview simulator  \u00b7  9 interviews", big: "9", of: "mock interviews", line: "Last five  \u00b7  ", pts: 16.25, tail: " points on my first five" } };
+  var cv = document.getElementById("iv-card"), g = cv.getContext("2d"), W = 1200, H = 630, F = getComputedStyle(document.body).fontFamily;
+  var im = new Image(); im.src = "__BG__";
+  function num(v) { return (v > 0 ? "+" : v < 0 ? "\u2212" : "") + Math.abs(v).toFixed(2); }
+  function draw(k) {
+    var d = CARDS[k], up = d.pts >= 0;
+    g.fillStyle = "#000"; g.fillRect(0, 0, W, H);
+    if (im.complete && im.width) g.drawImage(im, 0, 0, W, H);
+    var rg = g.createRadialGradient(W * 0.4, H, 0, W * 0.4, H, W * 0.6); rg.addColorStop(0, up ? "rgba(31,210,122,.5)" : "rgba(255,75,82,.5)"); rg.addColorStop(1, "rgba(0,0,0,0)");
+    g.fillStyle = rg; g.fillRect(0, 0, W, H);
+    g.textBaseline = "alphabetic"; g.fillStyle = "#a3a8aa"; g.font = "400 28px " + F; g.fillText(d.head, 84, 108);
+    g.fillStyle = "#f2f3f3"; g.font = "800 190px " + F; g.letterSpacing = "-9px"; g.fillText(d.big, 78, 330); var w = g.measureText(d.big).width; g.letterSpacing = "0px";
+    g.fillStyle = "#a3a8aa"; g.font = "500 40px " + F; g.fillText(d.of, 78 + w + 26, 330);
+    g.font = "600 44px " + F; g.fillStyle = "#f2f3f3"; g.fillText(d.line, 84, 410); var x = 84 + g.measureText(d.line).width;
+    g.fillStyle = up ? "#1fd27a" : "#ff4b52"; var p = num(d.pts); g.fillText(p, x, 410); x += g.measureText(p).width;
+    g.fillStyle = "#f2f3f3"; g.fillText(d.tail, x, 410);
+    g.fillStyle = "#a3a8aa"; g.font = "400 28px " + F; g.fillText("andramarkets.com/interview-simulator", 84, H - 60);
+  }
+  im.onload = function () { draw("this"); };
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { draw("this"); });
+  document.querySelectorAll(".iv-chips button").forEach(function (b) { b.onclick = function () {
+    document.querySelectorAll(".iv-chips button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); }); draw(b.getAttribute("data-k")); }; });
+})();
 document.querySelectorAll(".iv-nav button").forEach(function (b) { b.onclick = function () {
   document.querySelectorAll(".iv-nav button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
   document.querySelectorAll("[data-panel]").forEach(function (s) { s.hidden = s.getAttribute("data-panel") !== b.getAttribute("data-p"); });
@@ -461,6 +501,8 @@ def main():
     page = page.replace("<!doctype html>", "<!doctype html>\n<!-- Design proposal, 6 Dec 2026. Made by "
                         "tools/proposal_interviews.py with the site's own page shell. Not linked from the site; "
                         "nothing is saved. Every date and score is an example. -->", 1)
+    from proposal_careers_five import data_uri
+    page = page.replace("__BG__", data_uri(site.ROOT / "assets" / "league-card.jpg"))
     OUT.write_text(standalone(page), encoding="utf-8")
     print(f"wrote {OUT.relative_to(site.ROOT)}")
 
