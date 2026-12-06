@@ -112,7 +112,8 @@ begin
   select coalesce(jsonb_agg(jsonb_build_object('h', p.handle, 'd', p.division) order by s.at desc), '[]'::jsonb) into here
     from public.forum_seen s join public.league_players p on p.user_id = s.user_id
     where s.at > now() - interval '45 seconds' and not exists (select 1 from public.forum_shut f where f.user_id = s.user_id);
-  if before is null and forum_feed.rev = cur then
+  -- 0 is the page's first ask: it always gets the room, even before the first message (the counter is still 0)
+  if before is null and forum_feed.rev = cur and forum_feed.rev > 0 then
     return jsonb_build_object('rev', cur, 'same', true, 'here', here);
   end if;
   select coalesce(jsonb_agg(public.forum_json(m, uid) order by m.id), '[]'::jsonb) into msgs
@@ -138,6 +139,12 @@ language plpgsql immutable set search_path = '' as $$
 declare d jsonb; out_d jsonb := '[]'::jsonb; one jsonb; n int;
 begin
   if c is null or jsonb_typeof(c) <> 'object' or octet_length(c::text) > 24000 then return null; end if;
+  -- a chart of a close note (owner, 6 Dec 2026): the note's date and which of its charts; the page draws it
+  if c ? 'g' then
+    if coalesce(c->>'r', '') !~ '^\d{4}-\d{2}-\d{2}$' or coalesce(c->>'g', '') not in ('takeaways', 'desk_view', 'equities',
+       'rates', 'credit', 'fx', 'commodities', 'volatility', 'digital', 'international') then return null; end if;
+    return jsonb_build_object('r', c->>'r', 'g', c->>'g');
+  end if;
   if coalesce(c->>'k', '') !~ '^(m:[a-z0-9]{2,12}|c:[A-Z0-9][A-Z0-9.^=-]{0,14})$' then return null; end if;
   if coalesce(c->>'f', '') !~ '^\d{4}-\d{2}-\d{2}$' or coalesce(c->>'t', '') !~ '^\d{4}-\d{2}-\d{2}$' or c->>'f' > c->>'t' then return null; end if;
   if coalesce(c->>'y', '') not in ('c', 'l') then return null; end if;

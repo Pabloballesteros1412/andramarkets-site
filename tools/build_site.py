@@ -3499,7 +3499,7 @@ def forum_charts(sim, risk):
     return {"markets": markets, "companies": companies, "files": files}
 
 
-def forum_page(sim=None, risk=None):
+def forum_page(sim=None, risk=None, notes=()):
     """Forum (forum/; owner-approved mock, 6 Dec 2026: docs/proposals/forum.html, third pass): one chat room
     for everyone, like a group chat. Text and charts, no photos: replies quote a message, one emoji reaction a
     reader, links to the site's own pages as cards, $TICKER as a link with the day's move, and charts made in the
@@ -3514,7 +3514,8 @@ def forum_page(sim=None, risk=None):
             sym = str(c.get("symbol") or "").upper()
             if re.fullmatch(r"[A-Z0-9]{2,6}", sym) and sym not in coins:
                 coins[sym] = [page_crypto.coin_path(c), round(c["day"], 2) if isinstance(c.get("day"), (int, float)) else None]
-    config = json.dumps({"emoji": FORUM_EMOJI, "coins": coins, "quote": PROFILE_API, "charts": forum_charts(sim, risk)},
+    config = json.dumps({"emoji": FORUM_EMOJI, "coins": coins, "quote": PROFILE_API, "charts": forum_charts(sim, risk),
+                         "notes": forum_notes(notes), "ct": {k: html.unescape(v[0]) for k, v in MARGIN.items()}},
                         ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     arrow = '<svg viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor"/></svg>'
     body = f"""<main id="main" class="fm" data-base="../" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
@@ -3534,15 +3535,17 @@ def forum_page(sim=None, risk=None):
       <div class="fm-linking" data-f="linking" hidden><span data-f="lk"></span><button type="button" class="fm-x" data-act="unlink" aria-label="Remove the link">×</button></div>
       <div class="fm-plus" data-f="plus" role="menu" aria-label="Add" hidden>
         <button type="button" role="menuitem" data-act="maker">Make a chart<span>draw, add indicators</span></button>
+        <button type="button" role="menuitem" data-act="site">Send a chart of the site<span>from a close note</span></button>
         <button type="button" role="menuitem" data-act="pages">Link a page<span>andramarkets.com</span></button>
       </div>
+      <div class="fm-sitec" data-f="sitec" hidden><select data-f="sd" aria-label="Close note"></select><div class="fm-sitec__grid" data-f="sg"></div></div>
       <div class="fm-pages" data-f="pages" hidden><input type="search" data-f="pq" placeholder="Find a page on Andra Markets" aria-label="Find a page on Andra Markets" autocomplete="off"><div data-f="pl"></div></div>
       <form class="fm-bar" data-f="say" hidden>
-        <button type="button" class="fm-ib fm-plusb" data-act="plus" aria-label="Make a chart or link a page" aria-haspopup="menu" aria-expanded="false" title="Make a chart or link a page"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></button>
+        <button type="button" class="fm-ib fm-plusb" data-act="plus" aria-label="Make a chart, send a chart of the site or link a page" aria-haspopup="menu" aria-expanded="false" title="Make a chart, send a chart of the site or link a page"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></button>
         <textarea class="fm-in" data-f="in" rows="1" maxlength="1000" placeholder="Message" aria-label="Message"></textarea>
         <button type="submit" class="fm-ib fm-send" aria-label="Send"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M231.87 114l-168-95.89A16 16 0 0 0 40.92 37.34L71.55 128l-30.63 90.67A16 16 0 0 0 56 240a16.15 16.15 0 0 0 7.93-2.1l167.92-96.05a16 16 0 0 0 .05-27.89ZM56 224a.56.56 0 0 0 0-.12L85.74 136H144a8 8 0 0 0 0-16H85.74L56.06 32.16A.46.46 0 0 0 56 32l168 95.83Z"/></svg></button>
       </form>
-      <p class="fm-hint" data-f="hint" role="status">No photos or videos. Make a chart or link a page of Andra Markets with +, or type $NVDA for a company or coin.</p>
+      <p class="fm-hint" data-f="hint" role="status">No photos or videos. Make a chart, send one of the site's charts or link a page of Andra Markets with +, or type $NVDA for a company or coin.</p>
       <div class="fm-gate" data-f="signin" hidden>Anyone can read. To talk, <a class="fm-go" href="../account/">Sign in{arrow}</a></div>
       <form class="fm-gate fm-name" data-f="name" hidden><span>Choose the public name you will talk under (the same as in Leagues).</span><input data-f="nameIn" maxlength="20" placeholder="Public name" aria-label="Public name" autocomplete="off" autocapitalize="none" spellcheck="false"><button class="fm-go" type="submit">Save{arrow}</button></form>
       <p class="fm-gate" data-f="shut" hidden>You were shut out of the forum. You can still read it.</p>
@@ -4768,8 +4771,10 @@ MARGIN = {
 }
 
 
-def margin_chart(field, rec):
-    """The chart beside a section, or "" when the note has no data for it."""
+def margin_chart(field, rec, send=None):
+    """The chart beside a section, or "" when the note has no data for it. send: the path to forum/, for a quiet
+    "Send to the forum" under the chart (owner, 6 Dec 2026: docs/proposals/forum-charts.html); data-fc names the
+    chart, so the forum can draw it from this page."""
     if field not in MARGIN:
         return ""
     title, what, src = MARGIN[field]
@@ -4779,7 +4784,8 @@ def margin_chart(field, rec):
         svg, src = curve_chart(rec, d)
         if not svg:
             return ""
-        return f'<figure class="report__margin"><h3>{title}</h3>{svg}<figcaption class="report__src">{src}</figcaption></figure>'
+        return (f'<figure class="report__margin" data-fc="{field}"><h3>{title}</h3>{svg}<figcaption class="report__src">{src}</figcaption>'
+                f'{forum_send(send, rec, field)}</figure>')
     if what == "moves":
         rows = moves_rows(rec)
     elif what == "movers":
@@ -4796,8 +4802,22 @@ def margin_chart(field, rec):
     if len(rows) < 3:
         return ""
     note = f" {left_out} without a print that day left out." if left_out else ""
-    return (f'<figure class="report__margin"><h3>{title}</h3>{bar_chart(rows, html.unescape(title))}'
-            f'<figcaption class="report__src">{src}, {day_med(d)}.{note}</figcaption></figure>')
+    return (f'<figure class="report__margin" data-fc="{field}"><h3>{title}</h3>{bar_chart(rows, html.unescape(title))}'
+            f'<figcaption class="report__src">{src}, {day_med(d)}.{note}</figcaption>{forum_send(send, rec, field)}</figure>')
+
+
+def forum_send(send, rec, field):
+    return f'<a class="fc-send" href="{send}?chart={rec["date"]}.{field}">Send to the forum →</a>' if send else ""
+
+
+def forum_notes(notes):
+    """The close notes whose charts the forum can send, newest first: [date, [fields]]."""
+    out = []
+    for rec in sorted(notes, key=lambda r: r["date"], reverse=True):
+        fields = [f for f in MARGIN if margin_chart(f, rec)]
+        if fields:
+            out.append([rec["date"], fields])
+    return out
 
 
 def side_panel(rec):
@@ -4845,7 +4865,7 @@ def report(rec, newer, older, cal):
     sections = ""
     for field, heading in SECTIONS:
         v = n.get(field)
-        chart = margin_chart(field, rec)
+        chart = margin_chart(field, rec, "../../forum/")
         if not v and not chart:
             continue
         sid = f"s-{field.replace('_', '-')}"
@@ -7987,7 +8007,7 @@ def main():
         shutil.copyfile(r["pdf"], research_dir / "pdf" / f"{r['slug']}.pdf")
     for slug, make in (("interview-prep", lambda: interview_page(notes)), ("sources", sources_page),
                        ("legal", legal_page), ("privacy", privacy_page), ("contact", contact_page),
-                       ("account", account_page), ("leagues", leagues_page), ("forum", lambda: forum_page(sim, risk))):
+                       ("account", account_page), ("leagues", leagues_page), ("forum", lambda: forum_page(sim, risk, notes))):
         (OUT / slug).mkdir(exist_ok=True)
         (OUT / slug / "index.html").write_text(make())
     for i, rec in enumerate(notes):

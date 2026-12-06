@@ -377,6 +377,12 @@ prices; its days are fixed when it is sent. A company's chart goes back as far
 as the site keeps its returns (about three years), so one sent today can no
 longer be drawn once its first day falls out of that window: it then says so.
 
+The site's own charts too (owner, 6 Dec 2026: "también los ya hechos"): "+",
+Send a chart of the site, picks any chart of any close note, and "Send to the
+forum" sits under every chart of a close note and on the chart of the day. The
+chart travels as the note's date and which chart, and is drawn from the note's
+own page, exactly as published that day.
+
 ### Rollout
 
 1. Launch a free newsletter carrying the daily note, to build an audience.
