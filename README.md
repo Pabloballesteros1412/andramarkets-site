@@ -488,6 +488,26 @@ GitHub Pages address. Optional: bind a KV namespace `STALE`
 good answer, marked with its date. To change a key, update the repository
 secret and run **Deploy profile API** again. Tests: `cd worker && npm test`.
 
+## Liquidation cascades
+
+Crypto, Liquidations (`crypto/liquidations/`) follows Binance's futures liquidations live in the
+reader's browser. Binance keeps no public history of them, so a second Cloudflare Worker,
+`worker-cascades/`, listens all day and records every cascade (more than $4M of one side closed
+inside 30 seconds) with the two minutes before it, for the page to replay. The last thirty are kept.
+
+- **How it runs:** one Durable Object (`Listener`, SQLite storage, placed in Western Europe because
+  Binance refuses some countries) holds the connection to Binance's public streams; a cron trigger
+  every minute and its own alarm every 30 seconds reconnect it if it drops. No key is needed.
+- **Deploy:** `.github/workflows/cascades-api.yml` tests and deploys it on every push to `main` that
+  touches `worker-cascades/`, with the same `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets
+  as the profile API. It fits the Workers Free plan (one object awake all day, a cron a minute).
+- **Address:** the site calls `https://andra-cascades.<your workers.dev subdomain>.workers.dev`, set as
+  `CASCADES_API` in `tools/build_site.py`; a repository variable `CASCADES_API` overrides it.
+- **Check it:** `<address>/status` says whether it is connected and when it last heard from Binance;
+  `<address>/cascades` lists what it has recorded. The page shows nothing of it until the first
+  cascade is recorded, and says nothing if the Worker cannot be reached.
+- **Tests:** `cd worker-cascades && npm test` (detection and routes).
+
 ## Accounts
 
 Readers create an account on `account/` with an email address and a password,
