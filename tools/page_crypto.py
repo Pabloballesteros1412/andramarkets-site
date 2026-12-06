@@ -228,11 +228,13 @@ def liq_page(site):
       <p class="lede">Traders who borrowed to bet are closed out by the exchange when the price moves against them. Each bubble is one of them, the moment it happens, as large as the bet.</p>
       <p class="note__meta"><span>Binance futures</span><span>Live</span><span data-lq="since">Watching</span></p>
     </header>
-    <section class="lq" aria-label="Liquidations on Binance's futures, live">
+    <section class="lq" aria-label="Liquidations on Binance's futures, live" data-api="{site.CASCADES_API}">
       <dl class="lv-stats lq__stats">{stats}</dl>
+      <p class="lq__last" hidden></p>
       <div class="lv-bar">
-        <span class="lv-dot"><i></i>Live</span>
+        <span class="lv-dot"><i></i><span data-lq="mode">Live</span></span>
         <div class="filters dd__ranges" role="group" aria-label="Coin">{chips}</div>
+        <button type="button" class="btn btn--ghost btn--sm lq__live" hidden>Back to live</button>
         <span class="lv-sp"></span>
         <span class="lq__key"><span class="lq__sd lq__sd--L">Longs (bet on a rise)</span><span class="lq__sd lq__sd--S">Shorts (bet on a fall)</span></span>
       </div>
@@ -242,7 +244,12 @@ def liq_page(site):
           <p class="lv-read lq__read">Point at a bubble to read it.</p></div>
         <div class="lq__feed"><h2>As they happen</h2><ol aria-live="off"></ol></div>
       </div>
-      <p class="report__src">Source: Binance futures, live. Binance reports at most the largest closure of each contract every second, so the true sums are higher. Every coin's closures sit where Bitcoin's price stood at that moment; the price is Binance's mark price. Binance is not reachable from some countries.</p>
+      <section class="lq__past" aria-labelledby="lq-past-h" hidden>
+        <h2 id="lq-past-h">Recorded cascades</h2>
+        <p class="lq__past-k">Whenever more than $4M of one side is closed inside 30 seconds, Andra Markets records it with the two minutes before, to replay here. The last thirty are kept.</p>
+        <ol></ol>
+      </section>
+      <p class="report__src">Source: Binance futures, live; the recorded cascades are Binance's too, kept by Andra Markets as they happened. Binance reports at most the largest closure of each contract every second, so the true sums are higher. Every coin's closures sit where Bitcoin's price stood at that moment; the price is Binance's mark price. Binance is not reachable from some countries.</p>
       <noscript><p class="lv-fail" style="display:block">This page follows Binance's liquidations live in your browser, and needs JavaScript.</p></noscript>
     </section>
     {more(site, LIQ, "../../")}

@@ -105,6 +105,12 @@ SITE_URL = os.environ.get("SITE_URL", "").strip().rstrip("/")
 PROFILE_API = (os.environ.get("PROFILE_API", "").strip()
                or "https://andra-profile-api.pabloballesteros141.workers.dev").rstrip("/")
 
+# The cascades recorder (worker-cascades/, a Cloudflare Worker) that keeps Binance's liquidation
+# cascades for Crypto, Liquidations to replay, with no trailing slash. Public, like PROFILE_API;
+# the repository variable CASCADES_API overrides it at deploy time.
+CASCADES_API = (os.environ.get("CASCADES_API", "").strip()
+                or "https://andra-cascades.pabloballesteros141.workers.dev").rstrip("/")
+
 # Accounts (owner, 2 Dec 2026): readers sign in on account/ with a link sent by email. The
 # accounts are kept by Supabase Auth (a project in the EU); assets/account.js calls it from
 # the browser. Both values are public: the key is the project's publishable key, made to be
@@ -8139,7 +8145,7 @@ def csp_policy(page_html):
     framed = live or "assets/connections.js" in page_html
     # Crypto's live pages ask their source themselves from the reader's browser: Pulse mempool.space's API,
     # Liquidations Binance's futures streams (tools/page_crypto.py, pulse_page and liq_page).
-    feeds = ("" if "assets/crypto-pulse.js" not in page_html else " https://mempool.space") + ("" if "assets/crypto-liq.js" not in page_html else " wss://fstream.binance.com")
+    feeds = ("" if "assets/crypto-pulse.js" not in page_html else " https://mempool.space") + ("" if "assets/crypto-liq.js" not in page_html else f" wss://fstream.binance.com {CASCADES_API}")
     # The account page (assets/account.js) calls Supabase, where the accounts are kept.
     accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
