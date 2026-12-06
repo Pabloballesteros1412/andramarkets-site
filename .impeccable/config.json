@@ -143,6 +143,15 @@
         ],
         "createdAt": "2026-12-06T18:00:00.000Z",
         "reason": "Claude triage: the dimmest text is --ink-3 / #74797c on #000, 4.77:1 (AA); the scan cannot resolve the forum.css variables or the canvas"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "docs/proposals/forum-chart-maker.html"
+        ],
+        "createdAt": "2026-12-06T18:10:00.000Z",
+        "reason": "Claude triage: nothing pulses; the small dots are static colour keys on the indicator chips, and the only animations (forum.css fm-flash on a jumped-to message, fm-pop on menus) run once"
       }
     ]
   },
