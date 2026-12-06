@@ -22,10 +22,14 @@ on:
   # (8:30 and 10:00 am ET) so their figures show the same day.
   # Once more in the evening, after the US Treasury posts the day's curve,
   # for Fed & Rates.
+  # Crypto trades every day: twice on Saturdays and Sundays too, so its prices
+  # are never more than about twelve hours old.
   schedule:
     - cron: "17 11 * * 1-5"
     - cron: "47 15 * * 1-5"
     - cron: "37 23 * * 1-5"
+    - cron: "23 10 * * 0,6"
+    - cron: "53 21 * * 0,6"
   # Called by publish-notes.yml after it commits a note (a push made by a
   # workflow does not start other workflows on its own), and by
   # market-strip.yml with strip_only, which refreshes the tape and rebuilds
