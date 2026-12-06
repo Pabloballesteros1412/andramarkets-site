@@ -8,7 +8,7 @@ assets/interview-sim.js runs it in the browser: no microphone, nothing recorded 
 sent; progress and best results stay in localStorage.
 
 Questions are used as they are, from two places:
-- the nine technical topics, data/technicals/<topic>.json (the practice cards);
+- the eleven technical topics, data/technicals/<topic>.json (the practice cards);
 - data/interview_prep.json: its question bank (one topic per subject) and its weekly
   block ("week": each topic's title and "Say it in an interview" text, with the dates
   of the close notes its figures come from). The weekly block is offered only while it
@@ -183,36 +183,54 @@ def _words_secs(secs):
     return f"{secs // 60}:{secs % 60:02d}"
 
 
+SUBS = {"ib": "Accounting, valuation, M&A, LBO", "st": "Markets, rates, mental maths",
+        "am": "Valuation, stock pitch, markets", "pe": "LBO, deal judgement, why PE",
+        "quant": "Probability, statistics, puzzles", "fit": "Your CV, why this firm, STAR"}
+NEW = ("pe", "quant", "fit")
+
+
+def share_dialog(site, base):
+    """The dialog to share a result or progress (assets/interview-core.js draws the card), for both pages."""
+    url = site.esc(site.abs_url("interview-simulator/"))
+    return f"""<div class="iv-dlg" id="iv-share" hidden data-url="{url}">
+  <div class="iv-sbox" role="dialog" aria-modal="true" aria-labelledby="iv-h-share">
+    <div class="iv-sh"><h2 id="iv-h-share" tabindex="-1">Share your result</h2><button type="button" class="iv-txt" data-close>Close</button></div>
+    <canvas class="iv-cv" width="1200" height="630" role="img" aria-label="" data-space="{base}assets/space.webp" data-horse="{base}andra-horse.png"></canvas>
+    <div class="iv-chips" role="group" aria-label="Card"><button type="button" data-card="this" aria-pressed="true">This interview</button><button type="button" data-card="best" aria-pressed="false">Your best</button><button type="button" data-card="all" aria-pressed="false">All your interviews</button></div>
+    <div class="iv-net"><a class="iv-b" data-net="x" href="#" target="_blank" rel="noopener">X</a><a class="iv-b" data-net="li" href="#" target="_blank" rel="noopener">LinkedIn</a><a class="iv-b" data-net="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a class="iv-b" data-net="tg" href="#" target="_blank" rel="noopener">Telegram</a><button type="button" class="iv-b" data-copy>Copy text and link</button><button type="button" class="iv-b" data-save>Save image</button></div>
+    <p class="iv-sstat" aria-live="polite"></p>
+    <p class="iv-note">Only your score and how it moved, never your answers or your email. Nothing is posted for you: each button opens that network with the text and the link ready. For Instagram or TikTok, save the image and post it there.</p>
+  </div>
+</div>"""
+
+
+def payload(site, d=None):
+    """The JSON both pages read (#iv-data): divisions, topics with their page to review, and the questions."""
+    d = d or load(site)
+    p = {"secs": d["secs"], "lengths": d["lengths"],
+         "tracks": [dict(t, sub=SUBS.get(t["id"], "")) for t in d["tracks"]],
+         "topics": {k: {"name": v["name"], "src": v["src"], "href": v["href"]} for k, v in d["topics"].items()},
+         "qs": [{k: v for k, v in q.items() if v not in ("", [], None)} for q in d["qs"]]}
+    return json.dumps(p, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
+
+
 def pages(site):
-    """{output path: page HTML}. site is tools/build_site.py, for shell(), icon() and the loaders."""
+    """{output path: page HTML}. site is tools/build_site.py, for shell(), esc() and the Supabase address."""
     esc = site.esc
     d = load(site)
     tracks, topics, qs = d["tracks"], d["topics"], d["qs"]
     secs_words = _words_secs(d["secs"])
     default_len = d["lengths"][1]["minutes"] if len(d["lengths"]) > 1 else d["lengths"][0]["minutes"]
-    tr0 = tracks[0]
-    n0 = next(x["questions"] for x in d["lengths"] if x["minutes"] == default_len)
-
-    track_chips = "".join(
-        f'<button type="button" class="chip" data-isim-track="{t["id"]}" aria-pressed="{"true" if i == 0 else "false"}">{esc(t["chip"])}</button>'
+    divs = "".join(
+        f'<button type="button" class="iv-div" data-isim-track="{t["id"]}" aria-pressed="{"true" if i == 0 else "false"}">'
+        f'<b>{esc(t["chip"])}</b><span>{esc(t["name"])}</span><span>{esc(SUBS.get(t["id"], ""))}</span></button>'
         for i, t in enumerate(tracks))
-    len_chips = "".join(
-        f'<button type="button" class="chip" data-isim-len="{x["minutes"]}" aria-pressed="{"true" if x["minutes"] == default_len else "false"}">{x["minutes"]} min</button>'
+    lens = "".join(
+        f'<button type="button" class="iv-opt" data-isim-len="{x["minutes"]}" aria-pressed="{"true" if x["minutes"] == default_len else "false"}">{x["minutes"]} min</button>'
         for x in d["lengths"])
-    names0 = _join([topics[t]["name"] for t in tr0["topics"]])
-    ready = (f'<p class="tq-card__meta"><span>{n0} questions</span><span>{secs_words.capitalize()} each</span>'
-             f'<span class="isim__time">{d["secs"] // 60}:{d["secs"] % 60:02d}</span></p>'
-             f'<h3 class="tq-card__q isim__h" tabindex="-1">{esc(tr0["name"])}</h3>'
-             f'<p class="isim__txt">{n0} questions from {esc(names0)}. Answer each one aloud, as you would in the room. '
-             f'When you are ready, or when the clock runs out, show the model answer, check it against its key points and rate yourself.</p>'
-             f'<div class="isim__acts isim__acts--start"><button type="button" class="btn" data-act="start">Start the interview</button></div>')
+    data = payload(site, d)
 
-    payload = {"secs": d["secs"], "lengths": d["lengths"], "tracks": tracks,
-               "topics": {k: {"name": v["name"], "src": v["src"], "href": v["href"]} for k, v in topics.items()},
-               "qs": [{k: v for k, v in q.items() if v not in ("", [], None)} for q in qs]}
-    data = json.dumps(payload, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
-
-    # What each track covers: the documented rule, and the way in without JavaScript.
+    # What each division covers: the documented rule, and the way in without JavaScript.
     order = [t for t in topics if not t.startswith("ip-")] + [t for t in topics if t.startswith("ip-")]
     chip_of = {t["id"]: t["chip"] for t in tracks}
     rows = ""
@@ -220,62 +238,79 @@ def pages(site):
         t = topics[tid]
         if not t["n"]:
             continue
-        tags = "".join(f'<span class="tag">{esc(chip_of[x])}</span>' for x in t["tracks"]) or '<span class="isim-cov__none">None</span>'
+        tags = ", ".join(esc(chip_of[x]) for x in t["tracks"]) or "None"
         rows += (f'<tr><th scope="row"><a href="{t["href"]}">{esc(t["name"])}</a><span>{esc(t["src"])}</span></th>'
-                 f'<td class="num">{t["n"]}</td><td class="isim-cov__tracks">{tags}</td></tr>')
+                 f'<td class="num">{t["n"]}</td><td>{tags}</td></tr>')
     first, *more = d["lengths"]
     lengths = _join([f'{first["minutes"]} minutes is {first["questions"]} questions']
                     + [f'{x["minutes"]} minutes {x["questions"]}' for x in more])
-    track_rule = "".join(
-        f'<li><b>{esc(t["chip"])}</b> <span>{esc(t["name"])}</span>: {esc(_join([topics[x]["name"] for x in t["topics"]]))}.</li>'
-        for t in tracks)
     total = len(qs)
     in_topics = sum(1 for t in topics.values() if t["n"])
+    league = f' data-league-api="{esc(site.SUPABASE_URL)}" data-league-key="{esc(site.SUPABASE_KEY)}"'
 
-    body = f"""<main id="main" class="page isim">
+    body = f"""<main id="main" class="page iv"{league}>
   <div class="wrap">
-    <header class="page__head">
-      <h1 class="page__title">Interview simulator</h1>
-      <p class="lede">A timed mock interview, answered aloud. Choose a track and a length; each question has its clock, then the model answer and its key points, and you rate yourself.</p>
-      <p class="note__meta"><span>{total} questions in {in_topics} topics</span><span>Your progress stays in this browser</span></p>
-    </header>
-    <section class="isim__sim" id="isim" aria-labelledby="isim-title">
+    <header class="iv-head"><h1>Interview simulator</h1><p>A mock interview, answered aloud or typed, against the clock. A report at the end, kept in your account.</p></header>
+    <section id="isim" aria-labelledby="isim-title" hidden>
       <h2 class="visually-hidden" id="isim-title">Mock interview</h2>
-      <div class="tq-js">
-        <div class="isim__ctl" id="isim-ctl">
-          <div class="dd__cgroup"><span class="cl__glabel" id="isim-t-l">Track</span><div class="filters" role="group" aria-labelledby="isim-t-l">{track_chips}</div></div>
-          <div class="dd__cgroup"><span class="cl__glabel" id="isim-l-l">Length</span><div class="filters" role="group" aria-labelledby="isim-l-l">{len_chips}</div></div>
+      <div class="iv-col" id="iv-choose">
+        <p class="iv-lab" id="iv-l-div">Division</p>
+        <div class="iv-divs" role="group" aria-labelledby="iv-l-div">{divs}</div>
+        <div class="iv-row">
+          <div><p class="iv-lab" id="iv-l-len">Length</p><div class="iv-opts" role="group" aria-labelledby="iv-l-len">{lens}</div></div>
+          <div><p class="iv-lab" id="iv-l-mode">Answer by</p><div class="iv-opts" role="group" aria-labelledby="iv-l-mode"><button type="button" class="iv-opt" data-isim-mode="voice" aria-pressed="true">Voice</button><button type="button" class="iv-opt" data-isim-mode="type" aria-pressed="false">Typing</button></div></div>
         </div>
-        <article class="tq-card isim__card" id="isim-card" aria-labelledby="isim-title">{ready}</article>
-        <p class="visually-hidden" id="isim-live" aria-live="polite"></p>
-        <p class="isim__local">Progress and best results stay in this browser only. Nothing you say or type is recorded or sent. <button type="button" class="tq-reset" id="isim-clear">Clear saved progress</button></p>
+        <div class="iv-start" id="iv-startbox"></div>
       </div>
-      <p class="tq-nojs isim__nojs">The simulator needs JavaScript. Every question and its model answer are on the pages listed under What each track covers, below.</p>
-      <script type="application/json" id="isim-data">{data}</script>
+      <div id="iv-stage" hidden></div>
+      <p class="visually-hidden" id="isim-live" aria-live="polite"></p>
     </section>
-    <div class="page__body">
+    <p class="iv-nojs">The simulator needs JavaScript. Every question and its model answer are on the pages listed under What each division covers, below.</p>
+    <script type="application/json" id="iv-data">{data}</script>
+    <div class="iv-gap"></div>
+    <div class="iv-col iv-about">
       <section aria-labelledby="isim-how">
         <h2 id="isim-how">How it works</h2>
-        <p>Each question has {secs_words} on the clock. Answer aloud, as you would in the room, and jot notes if they help. When you are done, or when the time is up, show the model answer, check it against its key points and rate yourself: Nailed it, Partly or Missed. The clock never moves you on.</p>
-        <p>{lengths}: {secs_words} to answer each, and the rest to check it. Questions are drawn at random and spread evenly across the track's topics, those you have not had yet first, and never the same question twice.</p>
-        <p>At the end you see each topic's ratings and the page to review: the topic's technical preparation page, or the Interview Prep question bank. The score counts Nailed it as one and Partly as half.</p>
-        <p>The key points are taken from the model answer's own words. Model answers are a starting point: say them in your own words. Questions on this week's markets carry the dates of the close notes their figures come from.</p>
-        <p>The page never uses the microphone and records nothing. Notes are not saved. Your progress, the questions you have had and your best results stay in this browser only.</p>
+        <p>Choose a division, a length and how to answer. Each question has {secs_words} on the clock. Answer aloud, as you would in the room, and your browser writes down what you say as you say it; or type. When you are done, see your answer beside the key points it says, the model answer and the likely follow-up, and rate yourself: Nailed it, Partly or Missed. The clock never moves you on.</p>
+        <p>{lengths}. Questions are drawn at random and spread across the division's topics, those you have not had yet first, and never the same question twice.</p>
+        <p>At the end, the report: your score, with Nailed it as one and Partly as half, each topic, what to work on before the next one and every answer. Signed in, it is kept in <a href="../account/interviews/">Your interviews</a>, with your progress over time; signed out, in this browser.</p>
+        <p>The key points come from the model answer's own words, and a point counts as said when your answer uses its words: a guide, not a mark. Model answers are a starting point: say them in your own words.</p>
+        <p>Answering aloud uses your browser's own speech recognition: in Chrome and Edge it sends the sound to its maker's servers to turn it into text. This site never receives or keeps the audio, only the text you see. In Firefox, type. See the <a href="../privacy/">privacy policy</a>.</p>
         <p>Educational material. Not investment advice.</p>
       </section>
       <section aria-labelledby="isim-cov">
-        <h2 id="isim-cov">What each track covers</h2>
-        <ul class="isim-tracks">{track_rule}</ul>
-        <div class="isim-cov__wrap"><table class="isim-cov">
-          <caption class="visually-hidden">Topics, their questions and tracks</caption>
-          <thead><tr><th scope="col">Topic and page to review</th><th scope="col" class="num">Questions</th><th scope="col">Tracks</th></tr></thead>
+        <h2 id="isim-cov">What each division covers</h2>
+        <p>{total} questions in {in_topics} topics.</p>
+        <div class="iv-tw"><table class="iv-cov">
+          <caption class="visually-hidden">Topics, their questions and divisions</caption>
+          <thead><tr><th scope="col">Topic and page to review</th><th scope="col" class="num">Questions</th><th scope="col">Divisions</th></tr></thead>
           <tbody>{rows}</tbody>
         </table></div>
       </section>
     </div>
+    <div class="iv-gap"></div>
   </div>
+  {share_dialog(site, "../")}
 </main>"""
-    return {"interview-simulator/": site.shell(
+    mine = f"""<main id="main" class="page iv"{league}>
+  <div class="wrap">
+    <header class="iv-head"><h1>Your interviews</h1><p>Every mock interview you have done, with its report.</p></header>
+    <div id="yi"></div>
+    <p class="iv-nojs">Your interviews need JavaScript.</p>
+    <script type="application/json" id="iv-data">{payload(site, dict(d, qs=[]))}</script>
+    <div class="iv-gap"></div>
+  </div>
+  {share_dialog(site, "../../")}
+</main>"""
+    css = f'\n<link rel="stylesheet" href="{{}}assets/interview.css?v={site.ver("interview.css")}">'
+    return {"account/interviews/": site.shell(
+        title="Your interviews: Andra Markets",
+        desc="Your mock interviews on Andra Markets, with their reports and your progress.",
+        body=mine, home="../../", base="../../", path="account/interviews/", index=False,
+        scripts=("league-api.js", "interview-core.js", "your-interviews.js"), head=css.format("../../")),
+            "interview-simulator/": site.shell(
         title="Interview simulator: Andra Markets",
-        desc="A timed mock interview for IB, S&amp;T and asset management: answer aloud, check the model answer and its key points, and see your result by topic.",
-        body=body, home="../", base="../", path="interview-simulator/", scripts=("interview-sim.js",))}
+        desc="A mock interview for IB, S&amp;T, asset management, private equity, quant and fit: answer aloud or typed against the clock, check the key points and get a report.",
+        body=body, home="../", base="../", path="interview-simulator/",
+        scripts=("league-api.js", "interview-core.js", "interview-sim.js"),
+        head=css.format("../"))}

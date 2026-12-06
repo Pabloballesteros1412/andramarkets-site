@@ -15,8 +15,14 @@
      "topics": ["markets", "rates-and-the-fed", "brainteasers-and-mental-maths", "behavioural-and-fit",
                 "ip-macro", "ip-equities", "ip-rates", "ip-fx", "ip-commodities", "ip-week"]},
     {"id": "am", "chip": "AM/ER", "name": "Asset management and equity research",
-     "topics": ["accounting", "valuation", "stock-pitch", "markets", "behavioural-and-fit",
-                "ip-macro", "ip-equities", "ip-pitch", "ip-week"]}
+     "topics": ["accounting", "valuation", "stock-pitch", "markets", "behavioural-and-fit", "ip-macro",
+                "ip-equities", "ip-pitch", "ip-week"]},
+    {"id": "pe", "chip": "PE", "name": "Private equity",
+     "topics": ["private-equity", "lbo", "mergers-and-acquisitions", "valuation", "accounting"]},
+    {"id": "quant", "chip": "Quant", "name": "Quant",
+     "topics": ["probability-and-statistics", "brainteasers-and-mental-maths"]},
+    {"id": "fit", "chip": "Fit", "name": "Fit and behavioural",
+     "topics": ["behavioural-and-fit"]}
   ],
   "same_rule": "Questions in one group ask the same thing in two places: one interview never draws two of them. Each is [topic id, question as written in its file].",
   "same": [
@@ -41,7 +47,9 @@
     [["rates-and-the-fed", "What is the yield curve, and why does an inversion matter?"], ["ip-rates", "What is the yield curve, and what does an inversion tell you?"]],
     [["rates-and-the-fed", "What are bull and bear steepeners and flatteners?"], ["ip-rates", "Explain bear steepening and bull flattening."]],
     [["rates-and-the-fed", "What is the difference between quantitative easing and cutting rates?"], ["ip-macro", "What are quantitative easing and quantitative tightening?"]],
-    [["accounting", "What is goodwill, and what happens to it after the deal?"], ["mergers-and-acquisitions", "What is goodwill, and how is it created in an acquisition?"]]
+    [["accounting", "What is goodwill, and what happens to it after the deal?"], ["mergers-and-acquisitions", "What is goodwill, and how is it created in an acquisition?"]],
+    [["private-equity", "What is a buy-and-build strategy?"], ["lbo", "What is an add-on acquisition, and why is it a common private equity strategy?"]],
+    [["private-equity", "What are the risks of a dividend recap for the company and for the fund?"], ["lbo", "What is a dividend recapitalisation?"]]
   ],
   "key_points_rule": "Two to four short phrases per question, taken from its model answer's own words. The build keeps a key point only if every figure in it, and every word of three letters or more that is not a small filler word, appears in that answer; it prints the ones it drops. A question without key points shows none.",
   "key_points": {
@@ -412,6 +420,57 @@
       "What questions should you expect after your pitch?": ["the valuation method and its key assumptions", "why the market is wrong", "the bear case", "not knowing the price is a red flag"],
       "How would you pitch a company that has just fallen 30% on bad news?": ["separate the news from the business", "what the new price implies", "estimates are cut", "the market has overreacted"],
       "How do you choose a price target?": ["usually twelve months ahead", "the multiple you think the stock deserves", "cross-checked with a DCF", "just a number"]
+    },
+    "private-equity": {
+      "Why private equity rather than investment banking?": ["you decide whether to invest", "judged on the return", "a reason that is true of you"],
+      "How does a private equity fund make money for its general partner?": ["management fee on committed capital", "carried interest, usually 20% of the profits", "once the LPs have their capital back and a preferred return"],
+      "Walk me through how you would assess a company as an investment.": ["is it a good business", "is it a good price", "what will we do to make it worth more", "what could go wrong"],
+      "What are the main ways a private equity firm creates value in a company it owns?": ["growing revenue", "improving margins", "add-ons at lower multiples", "debt repaid from cash flow"],
+      "What is the difference between a buyout, growth equity and venture capital?": ["buyout takes control with a lot of debt", "growth equity takes a minority stake", "venture capital backs young companies"],
+      "What is the difference between IRR and MOIC for a fund, and what are DPI and TVPI?": ["IRR measures how fast, MOIC how much", "DPI is cash paid back divided by what they paid in", "TVPI adds the value of the companies still held"],
+      "What is carried interest and a preferred return?": ["the GP's share of the profits, usually 20%", "a minimum return the LPs receive first, often 8%", "catch-up"],
+      "What would you look for in due diligence?": ["commercial: the market and the competition", "quality of earnings", "legal, tax, IT and environmental", "management"],
+      "What makes you walk away from a deal?": ["a price that only works if everything goes right", "depends on one customer", "earnings that diligence cannot confirm", "discipline"],
+      "Pitch me a company you would buy with a private equity fund.": ["what you would pay", "how you would make it worth more", "how you would sell it", "the main risk"],
+      "What are EBITDA adjustments, and why are they scrutinised?": ["adds back one-off costs", "each $1 of adjustment is worth the multiple in price", "savings not yet made are a forecast"],
+      "How does a strategic buyer differ from a financial sponsor in an auction?": ["strategic buyer expects synergies", "sponsor buys to sell in a few years", "price set by the return it needs and the debt it can raise"],
+      "What is a buy-and-build strategy?": ["a platform company", "add-ons at lower multiples", "multiple arbitrage", "integration"],
+      "A company has falling revenue but rising margins. Would you invest?": ["it depends on why", "dropping low-margin products or customers", "market is shrinking or customers are leaving", "retention rates"],
+      "How do management incentive plans work in a buyout?": ["managers invest their own money", "sweet equity", "alignment", "leaver terms"],
+      "What is a secondary transaction, and what is a continuation fund?": ["an LP sells its stake in a fund", "GP moves companies into a new vehicle", "LPs can take cash or roll over", "conflict"],
+      "Why do private equity returns tend to look smoother than public market returns?": ["valued by the GP each quarter", "not by a daily market price", "more debt", "smoothing flatters the Sharpe ratio"],
+      "What is a vintage year, and why does it matter?": ["the year it starts investing", "compared with each other", "funds that invested after a crash"],
+      "You own a company and its largest customer gives notice. What do you do?": ["size it: share of revenue and profit", "covenants on the debt", "talk to the customer", "speak to the lenders early"],
+      "Why might a sponsor accept a lower IRR for a higher MOIC?": ["LPs are paid in money, not percentages", "3.0x over six years", "about 20% against about 26%"],
+      "How would you value a company in a sector with no listed peers?": ["discounted cash flow", "private transactions in the sector", "an LBO analysis"],
+      "What are the risks of a dividend recap for the company and for the fund?": ["more debt and more interest", "lifts IRR and DPI", "larger downside"],
+      "What do you think about private equity's reputation for cutting jobs?": ["mixed results", "answer with balance", "selling a stronger business"],
+      "What is unitranche debt, and why is private credit now common in buyouts?": ["a single loan that replaces senior and junior debt", "from a private credit fund", "speed and certainty", "higher interest rate"]
+    },
+    "probability-and-statistics": {
+      "You roll two dice. What is the expected value of the higher one?": ["about 4.47", "161/36", "above 3.5"],
+      "What is the probability of at least one six in four rolls of a die?": ["about 51.8%", "the chance of no six", "(5/6)⁴"],
+      "On average, how many rolls of a die does it take to get a six?": ["six", "geometric", "1/p"],
+      "Explain the Monty Hall problem.": ["you should switch", "2/3", "the host's knowledge"],
+      "How many people do you need in a room for a better-than-even chance that two share a birthday?": ["23", "about 50.7%", "253 pairs"],
+      "A family has two children and at least one is a boy. What is the probability that both are boys?": ["1/3", "rules out girl-girl", "older child is a boy, the answer is 1/2"],
+      "On average, how many coin flips does it take to see two heads in a row?": ["six", "E = 1 + ½F + ½E", "head then tail takes only four"],
+      "What does the central limit theorem say, and why does it matter in finance?": ["average of many independent draws", "close to normally distributed", "fat tails"],
+      "A stock has a daily volatility of 1%. What is its annual volatility?": ["about 16%", "square root of time", "√252"],
+      "What is a p-value, and what does it not tell you?": ["data at least as extreme", "if there were no effect", "not the probability that the null is true", "one false positive"],
+      "What is the difference between correlation and covariance?": ["covariance in the units of both", "correlation from −1 to +1", "only linear relationships"],
+      "What is the Sharpe ratio, and how do you annualise it?": ["excess return divided by volatility", "multiplied by √252", "look for errors"],
+      "You are playing a fair game: you win or lose $1 on each flip. You start with $5. What is the chance you reach $10 before $0?": ["50%", "expected wealth never changes", "a/N", "gambler's ruin"],
+      "Break a stick at two random points. What is the probability the three pieces form a triangle?": ["1/4", "no piece is longer than half", "1 − 3 × 1/4"],
+      "You can bet any fraction of your money on a coin that lands heads 60% of the time, at even money. How much do you bet each time?": ["20%", "Kelly criterion", "p − q", "half of Kelly"],
+      "X and Y are independent and uniform between 0 and 1. What is the expected value of the larger one?": ["2/3", "density is 2t", "n/(n + 1)"],
+      "What is overfitting, and how do you guard against it?": ["fits the noise", "fails on new data", "walk-forward testing", "fewer parameters"],
+      "What does an R² of 0.64 tell you in a regression of one variable on another?": ["explains 64% of the variance", "correlation is 0.8", "not causal"],
+      "Three ants sit at the corners of a triangle and each walks along a random edge. What is the probability that none of them meet?": ["1/4", "8 equally likely outcomes", "all walk clockwise or all anticlockwise"],
+      "What are type I and type II errors, and how do they trade off?": ["false positive", "false negative", "lowering one raises the other", "more data"],
+      "You roll three dice. What is the probability that all three show different numbers?": ["5/9", "5/6", "4/6", "120 outcomes out of 216"],
+      "Why are returns modelled as log-normal and prices not as normal?": ["cannot fall below zero", "log returns are normal", "log returns add over time"],
+      "I flip a fair coin 10 times. What are the mean and standard deviation of the number of heads?": ["mean 5", "about 1.58", "variance np(1 − p) = 2.5"]
     }
   }
 }

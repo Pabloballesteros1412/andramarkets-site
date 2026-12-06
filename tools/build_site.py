@@ -1471,7 +1471,7 @@ NAV_GROUPS = (
         ("Stablecoins &amp; DeFi", "crypto/stablecoins/", "The dollars on blockchains and the money at work there."),)),
     ("careers", "Careers", "For students breaking into markets.", (
         ("Interview prep", "interview-prep/", "This week's markets and the questions interviewers ask."),
-        ("Interview simulator", "interview-simulator/", "A timed mock interview, answered aloud, scored by topic."),
+        ("Interview simulator", "interview-simulator/", "A mock interview in six divisions, answered aloud or typed, with a report kept in your account."),
         ("Break into Wall Street", "break-into-wall-street/", "Roles, CV, networking, technicals, visas."),
         ("Recruiting calendar", "recruiting-calendar/", "When US firms open and close applications."),
         ("Firms", "firms/", "The banks, boutiques and funds that hire, and for what."),
@@ -1883,7 +1883,7 @@ CAREERS_MAP = (
     ("interview-prep", "Interview prep", "interview-prep/",
      (("This week", "interview-prep/#ip-week"), ("Question bank", "interview-prep/#ip-bank"))),
     ("interview-simulator", "Interview simulator", "interview-simulator/",
-     (("Mock interview", "interview-simulator/#isim"), ("What each track covers", "interview-simulator/#isim-cov"))),
+     (("Mock interview", "interview-simulator/#isim"), ("What each division covers", "interview-simulator/#isim-cov"), ("Your interviews", "account/interviews/"))),
     ("break-into-wall-street", "Break into Wall Street", "break-into-wall-street/",
      (("The roles", "break-into-wall-street/#pw-roles"), ("A one-page CV", "break-into-wall-street/#pw-cv"),
       ("Networking", "break-into-wall-street/#pw-net"), ("Technical preparation", "break-into-wall-street/#pw-tech"),
@@ -4449,7 +4449,7 @@ def account_page():
     email, the account, and the question before deleting it. Kept out of search engines."""
     menu = "".join(f'<a href="../#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
-        ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
+        ("Your interviews", "account/interviews/"), ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
         ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
         ("Division test", "division-test/"), ("CV builder", "cv-builder/")))
     year = dt.datetime.now(dt.timezone.utc).year
@@ -6921,7 +6921,8 @@ MOVED = {
 
 TECH_DIR = ROOT / "data" / "technicals"
 TECH_ORDER = ["accounting", "valuation", "lbo", "mergers-and-acquisitions", "markets", "rates-and-the-fed",
-              "stock-pitch", "brainteasers-and-mental-maths", "behavioural-and-fit"]
+              "stock-pitch", "brainteasers-and-mental-maths", "behavioural-and-fit", "private-equity",
+              "probability-and-statistics"]
 
 
 def load_technicals():

@@ -36,6 +36,17 @@ window.AndraLeague = (function () {
     // a function of the database: league_state, league_table, league_mine ...
     rpc: function (name, args) { return token().then(function (t) { return post(API + "/rest/v1/rpc/" + name, args, t); }); },
     // the Edge Function: {action: "start"} or {action: "submit", fills}
+    // a table of the reader's own rows (Row-level security keeps them theirs): {ok, data} or {ok: false, error}
+    rest: function (method, path, body) {
+      return token().then(function (t) {
+        if (!t) return { ok: false, error: "signin" };
+        var h = { apikey: KEY, Authorization: "Bearer " + t, "Content-Type": "application/json", Prefer: "return=representation" };
+        return fetch(API + "/rest/v1/" + path, { method: method, headers: h, body: body === undefined ? undefined : JSON.stringify(body) }).then(function (r) {
+          return r.json().then(function (j) { return r.ok ? { ok: true, data: j } : { ok: false, error: (j && j.message) || "server" }; },
+            function () { return r.ok ? { ok: true, data: null } : { ok: false, error: "server" }; });
+        }, function () { return { ok: false, error: "offline" }; });
+      });
+    },
     play: function (body) { return token().then(function (t) { return t ? post(API + "/functions/v1/league", body, t) : { error: "signin" }; }); }
   };
 })();
