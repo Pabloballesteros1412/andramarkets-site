@@ -112,7 +112,8 @@ begin
   select coalesce(jsonb_agg(jsonb_build_object('h', p.handle, 'd', p.division) order by s.at desc), '[]'::jsonb) into here
     from public.forum_seen s join public.league_players p on p.user_id = s.user_id
     where s.at > now() - interval '45 seconds' and not exists (select 1 from public.forum_shut f where f.user_id = s.user_id);
-  if before is null and forum_feed.rev = cur then
+  -- 0 is the page's first ask: it always gets the room, even before the first message (the counter is still 0)
+  if before is null and forum_feed.rev = cur and forum_feed.rev > 0 then
     return jsonb_build_object('rev', cur, 'same', true, 'here', here);
   end if;
   select coalesce(jsonb_agg(public.forum_json(m, uid) order by m.id), '[]'::jsonb) into msgs
