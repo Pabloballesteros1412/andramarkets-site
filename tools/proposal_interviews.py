@@ -141,27 +141,29 @@ CSS = """
 .iv-bars .nq{text-align:right;font-size:.8125rem;color:var(--ink-3)}
 .iv-share-row{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:28px}
 /* share */
-.iv-card{width:100%;aspect-ratio:1200/630;container-type:inline-size;background:radial-gradient(120% 90% at 85% 110%,rgba(255,255,255,.14),transparent 60%),#000;border:1px solid var(--rule-strong);position:relative;overflow:hidden}
-.iv-card__in{position:absolute;inset:0;padding:5cqw 6cqw;display:flex;flex-direction:column;justify-content:space-between}
-.iv-card__top{display:flex;align-items:center;gap:1.4cqw;font-size:1.8cqw;letter-spacing:.3em;text-transform:uppercase;color:var(--ink)}
-.iv-card__top img{width:3.6cqw;height:auto}
-.iv-card__d2{margin-top:.4cqw!important;color:var(--ink-3)!important}
-.iv-card__main{display:grid;grid-template-columns:1fr 1.15fr;gap:4cqw;align-items:end}
-.iv-card__k{margin:0;font-size:2.1cqw;color:var(--ink-2)}
-.iv-card__s{margin:.6cqw 0 0;font-size:13cqw;font-weight:700;letter-spacing:-.06em;line-height:.9;color:var(--ink)}
-.iv-card__s span{font-size:.32em;font-weight:400;color:var(--ink-3);letter-spacing:-.02em}
-.iv-card__d{margin:1.6cqw 0 0;font-size:2.1cqw;color:var(--ink-2)}
-.iv-card__spark{width:100%;height:auto;display:block}
-.iv-card__f{margin:0;font-size:1.6cqw;color:var(--ink-3);letter-spacing:.02em}
-.iv-dlg{max-width:46rem;margin:0 auto}
-.iv-dlg__h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
-.iv .iv-dlg__h h2{font-size:1.75rem;font-weight:600!important;letter-spacing:-.03em;margin:0}
-.iv-what{display:flex;gap:22px;justify-content:center;margin:22px 0 6px}
-.iv-nets{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
-.iv-nets button{height:48px;background:none;border:1px solid var(--rule-strong);color:var(--ink);font:inherit;font-size:.9375rem;cursor:pointer}
-.iv-nets button:hover{background:var(--ink);color:#000}
-.iv-msg{margin-top:22px;border-top:1px solid var(--rule);padding-top:16px;color:var(--ink-2);font-size:.9375rem}
-@media (max-width:720px){.iv-divs{grid-template-columns:1fr 1fr}.iv-t .hide{display:none}.iv-bars li{grid-template-columns:1fr 3rem;row-gap:8px}.iv-bars .bar{grid-column:1/-1;order:3}.iv-bars .nq{display:none}.iv-nets{grid-template-columns:1fr 1fr}}
+.iv-card{width:100%;aspect-ratio:1200/630;container-type:inline-size;position:relative;overflow:hidden;
+  background:radial-gradient(90% 70% at 50% 120%,rgba(255,255,255,.10),transparent 70%),#050505;
+  box-shadow:0 0 0 1px rgba(255,255,255,.06),0 40px 120px -40px rgba(255,255,255,.12)}
+.iv-card__spark{position:absolute;left:0;right:0;bottom:0;width:100%;height:41.3%}
+.iv-card__dot{position:absolute;width:2.2cqw;height:2.2cqw;border-radius:50%;background:#fff;box-shadow:0 0 2.4cqw rgba(255,255,255,.8)}
+.iv-card__in{position:absolute;inset:0;padding:5.2cqw 6cqw;display:flex;flex-direction:column;gap:5cqw}
+.iv-card__top{display:flex;justify-content:space-between;align-items:center;font-size:1.5cqw;letter-spacing:.32em;text-transform:uppercase;color:var(--ink-2)}
+.iv-card__top span:first-child{display:flex;align-items:center;gap:1.2cqw;color:var(--ink)}
+.iv-card__top img{width:2.6cqw;height:auto}
+.iv-card__k{margin:0;font-size:2.2cqw;color:var(--ink-2);letter-spacing:-.01em}
+.iv-card__s{margin:.4cqw 0 0;font-size:15cqw;font-weight:800;letter-spacing:-.065em;line-height:.85;color:var(--ink)}
+.iv-card__s span{font-size:.3em;font-weight:300;color:var(--ink-3);letter-spacing:-.02em;margin-left:.15em}
+.iv-card__d{margin:1.8cqw 0 0;font-size:2.2cqw;color:var(--ink-2)}
+.iv-share{max-width:48rem;margin:0 auto;text-align:center}
+.iv-share .iv-what{display:flex;gap:26px;justify-content:center;margin:0 0 28px}
+.iv-share .iv-what .iv-opt{font-size:.9375rem}
+.iv-share__go{margin-top:40px}
+.iv-share__to{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;margin:26px 0 0;padding:0;list-style:none}
+.iv-share__to button{background:none;border:0;padding:6px 0;font:inherit;font-size:.9375rem;color:var(--ink-2);cursor:pointer;transition:color .2s}
+.iv-share__to button:hover{color:var(--ink)}
+.iv-share__to li+li::before{content:"";}
+.iv-share__note{margin:40px auto 0;max-width:46ch;font-size:.8125rem;color:var(--ink-3)}
+@media (max-width:720px){.iv-divs{grid-template-columns:1fr 1fr}.iv-t .hide{display:none}.iv-bars li{grid-template-columns:1fr 3rem;row-gap:8px}.iv-bars .bar{grid-column:1/-1;order:3}.iv-bars .nq{display:none}}
 """
 
 LIVE = ("You start with the transaction: the purchase price, usually a multiple of EBITDA, and the sources and uses, "
@@ -251,27 +253,34 @@ def topics_chart():
     return f'<ul class="iv-bars">{rows}</ul>'
 
 
-def card(small=False):
-    """The card to share, 1200 x 630 as it is saved: the horse, the result and the run of scores.
-    No answers, no email, no name unless the reader adds it."""
+def card():
+    """The card to share, 1200 x 630 as it is saved: the horse, the score, the move on the last one and
+    the run of scores as a line of light along the foot, like the homepage's horizon. Nothing else."""
     pts = [v for _, _, v in ALL]
-    w, h = 470, 170
-    X = lambda i: i * w / (len(pts) - 1)
-    Y = lambda v: h - v * h / 100
-    line = " ".join(f"{X(i):.1f},{Y(v):.1f}" for i, v in enumerate(pts))
-    spark = (f'<svg viewBox="-6 -6 {w + 12} {h + 12}" class="iv-card__spark" aria-hidden="true"><defs><linearGradient id="ivc" x1="0" y1="0" x2="0" y2="1">'
-             f'<stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>'
-             f'<polygon points="0,{h} {line} {w},{h}" fill="url(#ivc)"/><polyline points="{line}" fill="none" stroke="#fff" stroke-width="2.5"/>'
-             f'<circle cx="{X(len(pts) - 1):.1f}" cy="{Y(pts[-1]):.1f}" r="6" fill="#fff"/></svg>')
-    return f"""<div class="iv-card" role="img" aria-label="The card: Private equity mock interview, 6.5 of 8, up 18.75 points on the last one, nine interviews.">
+    w, h = 1200, 260
+    X = lambda i: i * (w - 90) / (len(pts) - 1)
+    Y = lambda v: h - 20 - (v - 20) * (h - 60) / 80
+    xy = [(X(i), Y(v)) for i, v in enumerate(pts)]
+    d = f"M{xy[0][0]:.1f},{xy[0][1]:.1f}"
+    for i in range(len(xy) - 1):
+        p0, p1, p2, p3 = xy[max(i - 1, 0)], xy[i], xy[i + 1], xy[min(i + 2, len(xy) - 1)]
+        d += (f" C{p1[0] + (p2[0] - p0[0]) / 6:.1f},{p1[1] + (p2[1] - p0[1]) / 6:.1f} "
+              f"{p2[0] - (p3[0] - p1[0]) / 6:.1f},{p2[1] - (p3[1] - p1[1]) / 6:.1f} {p2[0]:.1f},{p2[1]:.1f}")
+    lx = xy[-1][0]
+    spark = (f'<svg viewBox="0 0 {w} {h}" preserveAspectRatio="none" class="iv-card__spark" aria-hidden="true"><defs>'
+             f'<linearGradient id="ivc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
+             f'<linearGradient id="ivs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".15"/><stop offset="1" stop-color="#fff"/></linearGradient>'
+             f'<filter id="ivg" x="-5%" y="-50%" width="110%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>'
+             f'<path d="{d} L{w},{xy[-1][1]:.1f} L{w},{h} L0,{h} Z" fill="url(#ivc)"/><path d="{d}" fill="none" stroke="#fff" stroke-width="6" opacity=".5" filter="url(#ivg)"/>'
+             f'<path d="{d}" fill="none" stroke="url(#ivs)" stroke-width="2.5"/></svg>')
+    lx, ly = xy[-1]
+    return f"""<div class="iv-card" role="img" aria-label="The card: private equity mock interview, 6.5 of 8, up 18.75 points on the last one.">
+  {spark}
+  <span class="iv-card__dot" style="left:calc({lx / w * 100:.2f}% - 1.1cqw);top:calc({58.7 + ly / h * 41.3:.2f}% - 1.1cqw)"></span>
   <div class="iv-card__in">
-    <div class="iv-card__top"><img src="../../assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></div>
-    <div class="iv-card__main">
-      <div><p class="iv-card__k">Mock interview · Private equity</p><p class="iv-card__s">6.5<span> of 8</span></p>
-        <p class="iv-card__d"><b class="iv-upt">+18.75</b> points on my last one</p><p class="iv-card__d iv-card__d2">9 interviews · best 81%</p></div>
-      {spark}
-    </div>
-    <p class="iv-card__f">andramarkets.com/interview-simulator</p>
+    <div class="iv-card__top"><span><img src="../../assets/andra-mark-dark.png" alt="" width="140" height="160">Andra Markets</span><span>Mock interview</span></div>
+    <div><p class="iv-card__k">Private equity</p><p class="iv-card__s">6.5<span>/8</span></p>
+      <p class="iv-card__d"><b class="iv-upt">+18.75</b> on my last one</p></div>
   </div>
 </div>"""
 
@@ -420,13 +429,12 @@ def body():
     </section>
     <section data-panel="7" hidden>
       <div class="iv-gap"></div>
-      <div class="iv-dlg" role="dialog" aria-label="Share your result">
-        <div class="iv-dlg__h"><h2>Share your result</h2><button class="iv-txt">Close</button></div>
+      <div class="iv-share" role="dialog" aria-label="Share your result">
+        <div class="iv-what" role="group" aria-label="What to share"><button class="iv-opt" aria-pressed="true">This interview</button><button class="iv-opt" aria-pressed="false">Progress</button><button class="iv-opt" aria-pressed="false">Best</button></div>
         {card()}
-        <div class="iv-what" role="group" aria-label="What to share"><button class="iv-opt" aria-pressed="true">This interview</button><button class="iv-opt" aria-pressed="false">My progress</button><button class="iv-opt" aria-pressed="false">My best</button></div>
-        <div class="iv-nets"><button>LinkedIn</button><button>X</button><button>WhatsApp</button><button>Telegram</button><button>Save the image</button><button>Copy link</button></div>
-        <p class="iv-msg">"I scored 6.5 of 8 in a private equity mock interview on Andra Markets, +18.75 points on my last one." andramarkets.com/interview-simulator</p>
-        <p class="iv-small" style="margin-top:14px">The card shows your score and how it has moved, never your answers or your email. Nothing is posted for you. On a phone, Share opens your phone's own share sheet with the image.</p>
+        <div class="iv-share__go"><button class="btn">Share</button></div>
+        <ul class="iv-share__to"><li><button>LinkedIn</button></li><li><button>X</button></li><li><button>WhatsApp</button></li><li><button>Telegram</button></li><li><button>Save image</button></li><li><button>Copy link</button></li></ul>
+        <p class="iv-share__note">Only your score and how it has moved. Never your answers or your email.</p>
       </div>
       <div class="iv-gap"></div>
     </section>
