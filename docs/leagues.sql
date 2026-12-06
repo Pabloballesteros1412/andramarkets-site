@@ -556,3 +556,22 @@ begin
 end $$;
 revoke execute on function public.league_card(text) from public, anon, authenticated;
 grant execute on function public.league_card(text) to service_role;
+
+-- ================================================================ added 6 Dec 2026
+-- Reserved names (andra, admin, official...) stay closed to players but open to administrators, so the
+-- owner can talk in the Forum as the site.
+create or replace function public.league_set_handle(h text) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare uid uuid := auth.uid(); k text := lower(btrim(coalesce(h, '')));
+begin
+  if uid is null then return jsonb_build_object('error', 'signin'); end if;
+  if k !~ '^[a-z0-9_.]{3,20}$' then return jsonb_build_object('error', 'shape'); end if;
+  if k ~ '(andra|admin|moderator|support|official|^bot|bot$)'
+     and not exists (select 1 from public.league_admins where user_id = uid) then return jsonb_build_object('error', 'taken'); end if;
+  begin
+    insert into public.league_players (user_id, handle, handle_key) values (uid, btrim(h), k)
+      on conflict (user_id) do update set handle = excluded.handle, handle_key = excluded.handle_key;
+  exception when unique_violation then return jsonb_build_object('error', 'taken');
+  end;
+  return jsonb_build_object('ok', true);
+end $$;
