@@ -209,7 +209,7 @@ const t0 = performance.now();
   let p = 98420, mom = 0;
   for (let t = t0 - WIN; t <= t0; t += 1000) {
     mom = mom * .96 + gauss() * .00025; p *= 1 + mom * .3 + gauss() * .00018; Q.px.push({t, p});
-    const n = rnd() < .9 ? (rnd() < .5 ? 1 : 2) : 0;
+    const n = rnd() < .55 ? 1 : 0;
     for (let i = 0; i < n; i++) addLiq(t, p, mom, true);
   }
   Q.price = p; Q.mom = mom;
@@ -240,7 +240,7 @@ function liqStep(now, dt) {
     Q.price *= 1 + Q.mom * .3 + gauss() * .00018;
     const t = now - qAcc; Q.px.push({t, p: Q.price});
   }
-  const rate = Q.crash > 0 ? .018 : .0016;
+  const rate = Q.crash > 0 ? .014 : .0009;
   if (rnd() < rate * dt) addLiq(now, Q.price, Q.mom, false);
   Q.px = Q.px.filter(o => now - o.t < WIN + 4000); Q.ev = Q.ev.filter(o => now - o.t < WIN + 4000);
 }
@@ -263,27 +263,29 @@ function liqDraw(now) {
   const last = vis[vis.length - 1];
   if (last) { x.fillStyle = `rgb(${INK})`; x.beginPath(); x.arc(X(last.t), Y(last.p), 3.5, 0, 6.29); x.fill(); }
   // the drops
-  let sumL = 0, sumS = 0, big = null; const bins = {};
+  let sumL = 0, sumS = 0, big = null; const bins = {}, bigs = [];
   for (const e of Q.ev) {
     if (now - e.t > WIN || !pass(e)) continue;
     if (e.side === "L") sumL += e.v; else sumS += e.v;
     if (!big || e.v > big.v) big = e;
     const b = Math.floor((now - e.t) / 10000); bins[b] = bins[b] || {L: 0, S: 0}; bins[b][e.side] += e.v;
-    const r = Math.max(2.5, Math.min(28, Math.sqrt(e.v) / 26));
+    const r = Math.max(2, Math.min(18, Math.sqrt(e.v) / 40));
     let y = Y(e.p), k = Math.min(1, (now - e.born) / 700);
     if (!RM && k < 1) y = lerp(e.side === "L" ? top - 30 : top - 30, y, ease(k));
     const col = e.side === "L" ? LONG : SHORT;
     const xx = Math.min(R - r, X(e.t)); e.sx = xx; e.sy = y; e.r = r;
-    x.globalCompositeOperation = "lighter";
-    const g = x.createRadialGradient(xx, y, 0, xx, y, r * 1.6); g.addColorStop(0, `rgba(${col},${e === Q.hover ? .75 : .42})`); g.addColorStop(.62, `rgba(${col},${e === Q.hover ? .3 : .14})`); g.addColorStop(1, `rgba(${col},0)`);
-    x.fillStyle = g; x.beginPath(); x.arc(xx, y, r * 1.6, 0, 6.29); x.fill();
-    x.fillStyle = `rgba(${col},.95)`; x.beginPath(); x.arc(xx, y, Math.max(1.4, r * .16), 0, 6.29); x.fill();
-    x.globalCompositeOperation = "source-over";
-    if (!RM && k < 1) { x.strokeStyle = `rgba(${col},${.6 * (1 - k)})`; x.beginPath(); x.arc(xx, y, r + 18 * k, 0, 6.29); x.stroke(); }
+    // a clean bubble: a faint fill, a fine rim and a bright core; overlaps stay legible instead of burning white
+    x.fillStyle = `rgba(${col},${e === Q.hover ? .3 : .09})`; x.beginPath(); x.arc(xx, y, r, 0, 6.29); x.fill();
+    x.strokeStyle = `rgba(${col},${e === Q.hover ? 1 : .55})`; x.lineWidth = 1; x.stroke();
+    x.fillStyle = `rgb(${col})`; x.beginPath(); x.arc(xx, y, 1.6, 0, 6.29); x.fill();
+
     const kb = (now - e.born) / 1800;
-    if (!RM && e.v >= 1e6 && kb > 0 && kb < 1) { for (const d of [0, .18]) { const q = Math.max(0, kb - d); x.strokeStyle = `rgba(${col},${.7 * (1 - q)})`; x.lineWidth = 1.4; x.beginPath(); x.arc(xx, y, r + q * 80, 0, 6.29); x.stroke(); } }
-    if (e.v >= 1e6) tag(x, [[`${usd(e.v)} ${e.c}`, "600 12px Inter, sans-serif", `rgb(${INK})`]], Math.min(R - 40, xx), y - r - 8, "center");
+    if (!RM && e.v >= 1e6 && kb > 0 && kb < 1) { x.strokeStyle = `rgba(${col},${.35 * (1 - kb)})`; x.lineWidth = 1; x.beginPath(); x.arc(xx, y, r + kb * 46, 0, 6.29); x.stroke(); }
+    if (e.v >= 1e6) bigs.push({e, xx, y, r});
   }
+  // the largest closures named, three at most, never on top of one another
+  bigs.sort((a, b) => b.e.v - a.e.v).reduce((o, b) => { if (o.length < 3 && o.every(q => Math.abs(q.xx - b.xx) > 90 || Math.abs(q.y - b.y) > 26)) o.push(b); return o; }, [])
+    .forEach(b => tag(x, [[`${usd(b.e.v)} ${b.e.c}`, "600 12px Inter, sans-serif", `rgb(${INK})`]], Math.min(R - 40, b.xx), b.y - b.r - 8, "center"));
   // where the price stood when they were closed: a profile at the right, under the scale
   const NB = 24, prof = Array.from({length: NB}, () => ({L: 0, S: 0}));
   for (const e of Q.ev) { if (now - e.t > WIN || !pass(e)) continue; const b = Math.max(0, Math.min(NB - 1, Math.floor((e.p - lo) / (hi - lo) * NB))); prof[b][e.side] += e.v; }
