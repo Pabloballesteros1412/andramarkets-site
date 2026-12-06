@@ -98,6 +98,15 @@
         ],
         "createdAt": "2026-12-02T10:45:04.106Z",
         "reason": "third pass is the site's own style, not the terminal; earlier scoped ignore kept for the small labels of the heat map tiles"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "docs/proposals/real-estate.html"
+        ],
+        "createdAt": "2026-12-06T00:36:08.735Z",
+        "reason": "False positive: the only pulse is the geolocate dot in the shared vendored MapLibre CSS (assets/hf/vendor/maplibre-gl.css); the mock never adds that control"
       }
     ]
   },
