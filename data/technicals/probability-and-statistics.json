@@ -1,0 +1,263 @@
+{
+  "slug": "probability-and-statistics",
+  "name": "Probability and statistics",
+  "short": "Expected values, conditional probability, distributions and regression, as quant and trading interviews test them.",
+  "lede": "Quant researcher, quant trader and many trading interviews spend most of their time here: probability puzzles worked out loud, then statistics that sits under every model, from how volatility scales to what a regression really says.",
+  "essentials": [
+    {
+      "title": "Expected value",
+      "text": "The expected value of a game is the sum of each outcome times its probability. It is linear: the expected value of a sum is the sum of the expected values, even when the parts are not independent. Most puzzles are faster with that rule than by listing every outcome."
+    },
+    {
+      "title": "Conditional probability and Bayes",
+      "text": "P(A given B) is P(A and B) divided by P(B). Bayes' rule turns it round: P(A given B) = P(B given A) × P(A) ÷ P(B). Questions about tests, signals and hidden information are almost always this rule; start from the base rate."
+    },
+    {
+      "title": "Variance and how risk scales",
+      "text": "For independent variables, variances add, so standard deviations add in quadrature. Volatility therefore grows with the square root of time: a daily volatility of 1% is about 1% × √252 ≈ 16% a year. An average of n independent draws has a standard deviation √n times smaller than one draw."
+    },
+    {
+      "title": "Distributions to know",
+      "text": "Binomial (counts of successes), geometric (trials until the first success, with mean 1/p), Poisson (counts of rare events), uniform, normal (68%, 95% and 99.7% of outcomes within one, two and three standard deviations) and log-normal, the usual model for prices."
+    },
+    {
+      "title": "Statistics in models",
+      "text": "A regression fits a line that minimises squared errors; R² is the share of variance it explains. A p-value is the probability of data at least this extreme if there were no effect, not the probability that there is none. Test a model on data it was not fitted on."
+    },
+    {
+      "title": "How to answer",
+      "text": "Say the method before the number, check the answer for sense (a probability between 0 and 1, an expected value within the range of outcomes) and give a rough figure if the exact one takes too long. A clear wrong turn corrected out loud scores better than a silent right answer."
+    }
+  ],
+  "example": {
+    "title": "Expected rolls until you have seen every face of a die",
+    "intro": "Roll a fair die until each of the six faces has come up at least once. Each new face is a geometric wait: if k faces are still missing, each roll shows a new one with probability k/6, so the wait has an expected length of 6/k rolls.",
+    "columns": ["Faces seen", "Chance a roll is new", "Expected rolls"],
+    "rows": [
+      ["0 to 1", "6/6", "1.0"],
+      ["1 to 2", "5/6", "1.2"],
+      ["2 to 3", "4/6", "1.5"],
+      ["3 to 4", "3/6", "2.0"],
+      ["4 to 5", "2/6", "3.0"],
+      ["5 to 6", "1/6", "6.0"],
+      ["Total", "", "14.7"]
+    ],
+    "note": "By linearity of expectation the waits add: 6 × (1 + 1/2 + 1/3 + 1/4 + 1/5 + 1/6) = 14.7 rolls. This is the coupon collector problem; the last face alone takes six rolls on average, about 40% of the total."
+  },
+  "questions": [
+    {
+      "level": "core",
+      "q": "You roll two dice. What is the expected value of the higher one?",
+      "a": [
+        "About 4.47. The chance that the higher die is at most k is (k/6)², so the chance that it equals k is (k² − (k − 1)²)/36 = (2k − 1)/36.",
+        "The expected value is the sum of k × (2k − 1)/36 for k from 1 to 6: (1 + 6 + 15 + 28 + 45 + 66)/36 = 161/36 ≈ 4.47. As a check, it should sit above 3.5, the value of one die."
+      ],
+      "follow": "And the expected value of the lower one?"
+    },
+    {
+      "level": "core",
+      "q": "What is the probability of at least one six in four rolls of a die?",
+      "a": [
+        "About 51.8%. Work with the complement: the chance of no six in four rolls is (5/6)⁴ = 625/1,296 ≈ 48.2%, so at least one six is 1 − 48.2% ≈ 51.8%.",
+        "\"At least one\" questions are almost always quicker through the chance of none."
+      ],
+      "follow": "Is it more likely than at least one double six in 24 rolls of two dice?"
+    },
+    {
+      "level": "core",
+      "q": "On average, how many rolls of a die does it take to get a six?",
+      "a": [
+        "Six. The number of rolls until the first success is geometric, and its expected value is 1/p. With p = 1/6, that is 6.",
+        "Another way: let E be the expected number. One roll is always made, and with probability 5/6 you start again, so E = 1 + (5/6)E, which gives E = 6."
+      ],
+      "follow": "How many rolls on average until you have seen all six faces?"
+    },
+    {
+      "level": "core",
+      "q": "Explain the Monty Hall problem.",
+      "a": [
+        "There are three doors, one with a car. You pick one; the host, who knows where the car is, opens another door with a goat and offers you a switch. You should switch: you win with probability 2/3.",
+        "Your first pick is right 1/3 of the time. In the other 2/3, the car is behind one of the two other doors and the host has shown you which one it is not, so switching wins. The host's knowledge is what moves the probability."
+      ],
+      "follow": "What changes if the host opens a door at random and it happens to show a goat?"
+    },
+    {
+      "level": "core",
+      "q": "How many people do you need in a room for a better-than-even chance that two share a birthday?",
+      "a": [
+        "23. The chance that n people all have different birthdays is 365/365 × 364/365 × … × (365 − n + 1)/365. At n = 23 it drops to about 49.3%, so the chance of a shared birthday is about 50.7%.",
+        "It is low because the number of pairs grows fast: 23 people make 253 pairs, each with a 1/365 chance."
+      ],
+      "follow": "How many people for a better-than-even chance that someone shares your birthday?"
+    },
+    {
+      "level": "core",
+      "q": "A family has two children and at least one is a boy. What is the probability that both are boys?",
+      "a": [
+        "1/3. The equally likely families are boy-boy, boy-girl, girl-boy and girl-girl. Knowing at least one is a boy rules out girl-girl, which leaves three, and only one of them has two boys.",
+        "If instead you are told the older child is a boy, the answer is 1/2: only boy-boy and boy-girl remain. The way the information is given changes the answer."
+      ],
+      "follow": "Why does it change if you meet one of the children and he is a boy?"
+    },
+    {
+      "level": "core",
+      "q": "On average, how many coin flips does it take to see two heads in a row?",
+      "a": [
+        "Six. Let E be the expected number from the start and F the expected number after one head. From the start, flip once: a tail sends you back, so E = 1 + ½F + ½E. After a head, flip once: a head ends it and a tail sends you back, so F = 1 + ½E.",
+        "Solving, F = 4 and E = 6. Head then tail takes only four flips on average, because a failed attempt at it does not send you all the way back."
+      ],
+      "follow": "Why does head then tail take fewer flips than two heads?"
+    },
+    {
+      "level": "core",
+      "q": "What does the central limit theorem say, and why does it matter in finance?",
+      "a": [
+        "The average of many independent draws from almost any distribution with finite variance is close to normally distributed, with a standard deviation that shrinks with the square root of the number of draws.",
+        "It is why the normal distribution appears everywhere: daily returns add up to monthly returns that look closer to normal. But it needs independence and finite variance, and real returns have fat tails and volatility that clusters, so the normal model understates extreme moves."
+      ],
+      "follow": "What is a fat tail, and how would you spot one in data?"
+    },
+    {
+      "level": "core",
+      "q": "A stock has a daily volatility of 1%. What is its annual volatility?",
+      "a": [
+        "About 16%. If daily returns are independent, variances add, so volatility scales with the square root of time. With about 252 trading days a year, 1% × √252 ≈ 1% × 15.9 ≈ 16%.",
+        "A quick rule: annual volatility divided by 16 is a typical daily move. The VIX at 16 means the market expects moves of about 1% a day."
+      ],
+      "follow": "Why might that rule understate risk over a month?"
+    },
+    {
+      "level": "core",
+      "q": "What is a p-value, and what does it not tell you?",
+      "a": [
+        "It is the probability of seeing data at least as extreme as yours if there were no effect, the null hypothesis. A p-value below 5% is the usual line for calling a result significant.",
+        "It does not give the probability that the null is true, or how large or useful the effect is. Test enough ideas and some will pass by chance: with 20 tests at 5%, one false positive is expected."
+      ],
+      "follow": "How would you adjust for testing 100 trading signals?"
+    },
+    {
+      "level": "core",
+      "q": "What is the difference between correlation and covariance?",
+      "a": [
+        "Covariance measures how two variables move together, in the units of both, so its size depends on their scale. Correlation divides the covariance by both standard deviations, which gives a number from −1 to +1 with no units.",
+        "Correlation only measures linear relationships: two variables can be closely related and still have a correlation near zero, such as a variable and its square around zero."
+      ],
+      "follow": "Can three assets each have a correlation of −0.9 with the other two?"
+    },
+    {
+      "level": "core",
+      "q": "What is the Sharpe ratio, and how do you annualise it?",
+      "a": [
+        "It is the excess return over the risk-free rate divided by the volatility of returns: return earned per unit of risk taken.",
+        "From daily data, multiply the mean daily excess return by 252 and the daily volatility by √252, so the daily Sharpe ratio is multiplied by √252, about 15.9. A Sharpe ratio of 1 a year is good for a strategy; much higher in a backtest is a reason to look for errors."
+      ],
+      "follow": "Why can a strategy with a high Sharpe ratio still blow up?"
+    },
+    {
+      "level": "advanced",
+      "q": "You are playing a fair game: you win or lose $1 on each flip. You start with $5. What is the chance you reach $10 before $0?",
+      "a": [
+        "50%. In a fair game your expected wealth never changes, so the expected wealth when you stop equals the $5 you start with. If p is the chance of reaching $10, then 10p + 0 × (1 − p) = 5, so p = 1/2.",
+        "In general, starting with a and stopping at 0 or N, the chance of reaching N is a/N. This is the gambler's ruin problem."
+      ],
+      "follow": "What changes if the game is slightly unfair, 49% to win each flip?"
+    },
+    {
+      "level": "advanced",
+      "q": "Break a stick at two random points. What is the probability the three pieces form a triangle?",
+      "a": [
+        "1/4. Three pieces form a triangle when no piece is longer than half the stick.",
+        "With two uniform break points on a stick of length 1, each of the three events \"one piece is longer than ½\" has probability 1/4, and at most one of them can happen. So the chance of a triangle is 1 − 3 × 1/4 = 1/4."
+      ],
+      "follow": "What if you break the stick once, then break the longer piece at random?"
+    },
+    {
+      "level": "advanced",
+      "q": "You can bet any fraction of your money on a coin that lands heads 60% of the time, at even money. How much do you bet each time?",
+      "a": [
+        "20%, by the Kelly criterion. For an even-money bet, the fraction that maximises the long-run growth of your wealth is p − q, the chance of winning less the chance of losing: 0.6 − 0.4 = 0.2.",
+        "Betting more raises the risk of ruin and lowers long-run growth even though each bet has a positive expected value. In practice traders often bet half of Kelly, because the edge is never known exactly."
+      ],
+      "follow": "What is the Kelly fraction if a win pays 2 to 1 and the chance of winning is 40%?"
+    },
+    {
+      "level": "advanced",
+      "q": "X and Y are independent and uniform between 0 and 1. What is the expected value of the larger one?",
+      "a": [
+        "2/3. The chance that the larger is at most t is t², so its density is 2t, and the expected value is the integral of t × 2t from 0 to 1, which is 2/3.",
+        "In general, the largest of n independent uniform draws has an expected value of n/(n + 1): the n draws split the interval into n + 1 gaps of equal expected size."
+      ],
+      "follow": "And the expected value of the smaller one?"
+    },
+    {
+      "level": "advanced",
+      "q": "What is overfitting, and how do you guard against it?",
+      "a": [
+        "A model that fits the noise in its sample as well as the signal: it looks excellent on the data it was built on and fails on new data. More parameters, more signals tried and less data make it more likely.",
+        "Guard against it by keeping data the model never sees for a final test, using cross-validation or walk-forward testing for time series, preferring fewer parameters, and asking whether the result has an economic reason to exist."
+      ],
+      "follow": "Why does ordinary cross-validation mislead on time series?"
+    },
+    {
+      "level": "advanced",
+      "q": "What does an R² of 0.64 tell you in a regression of one variable on another?",
+      "a": [
+        "That the line explains 64% of the variance of the variable you are predicting. With one explanatory variable, R² is the square of the correlation, so the correlation is 0.8 or −0.8.",
+        "It does not say the relationship is causal, that it will hold out of sample, or that the slope is economically large. A high R² from two trending series can be spurious."
+      ],
+      "follow": "Why can two unrelated series that both trend upwards show a high R²?"
+    },
+    {
+      "level": "advanced",
+      "q": "Three ants sit at the corners of a triangle and each walks along a random edge. What is the probability that none of them meet?",
+      "a": [
+        "1/4. Each ant chooses one of two directions, so there are 2³ = 8 equally likely outcomes. They avoid each other only if all walk clockwise or all walk anticlockwise: 2 outcomes out of 8.",
+        "So the chance that at least two meet is 3/4. With n ants on an n-sided polygon, the chance that none meet is 2/2ⁿ."
+      ],
+      "follow": "What is the answer for four ants on a square?"
+    },
+    {
+      "level": "advanced",
+      "q": "What are type I and type II errors, and how do they trade off?",
+      "a": [
+        "A type I error rejects a true null hypothesis: a false positive, such as trading a signal that is only noise. A type II error fails to reject a false null: a false negative, such as dropping a signal that works.",
+        "For a given amount of data, lowering one raises the other. More data, or a larger effect, lowers both. In trading, false positives are usually the costlier mistake because they cost money and time."
+      ],
+      "follow": "What is the power of a test?"
+    },
+    {
+      "level": "advanced",
+      "q": "You roll three dice. What is the probability that all three show different numbers?",
+      "a": [
+        "5/9, about 56%. The first die can be anything, the second must differ from it (5/6), and the third must differ from both (4/6): 1 × 5/6 × 4/6 = 20/36 = 5/9.",
+        "Counting gives the same: 6 × 5 × 4 = 120 outcomes with three different numbers, out of 6³ = 216."
+      ],
+      "follow": "What is the probability of exactly two dice showing the same number?"
+    },
+    {
+      "level": "advanced",
+      "q": "Why are returns modelled as log-normal and prices not as normal?",
+      "a": [
+        "A price cannot fall below zero, and gains and losses compound. If log returns are normal, the price is log-normal: it stays positive and its distribution has a long right tail.",
+        "Log returns also add over time, so a month's log return is the sum of the daily ones, which makes the maths of scaling and of the central limit theorem work. The model still misses fat tails and jumps."
+      ],
+      "follow": "Why is the average of simple returns higher than the average of log returns?"
+    },
+    {
+      "level": "advanced",
+      "q": "I flip a fair coin 10 times. What are the mean and standard deviation of the number of heads?",
+      "a": [
+        "Mean 5 and standard deviation about 1.58. The count is binomial with n = 10 and p = 0.5: the mean is np = 5 and the variance is np(1 − p) = 2.5, so the standard deviation is √2.5 ≈ 1.58.",
+        "For 100 flips the mean is 50 and the standard deviation 5, so 60 heads is two standard deviations away, unusual but not rare."
+      ],
+      "follow": "How many heads in 100 flips would make you doubt the coin is fair?"
+    }
+  ],
+  "mistakes": [
+    "Listing every outcome when linearity of expectation or the complement would take one line.",
+    "Ignoring the base rate in a conditional probability question.",
+    "Scaling volatility with time instead of with the square root of time.",
+    "Reading a p-value as the probability that a result is true, or a high R² as proof of cause.",
+    "Giving a final number without a check: a probability above 1 or an expected value outside the possible outcomes."
+  ]
+}
