@@ -8473,10 +8473,15 @@ a.cb-bank .icon { width: 0.9em; height: 0.9em; transition: transform 200ms var(-
 }
 .pw-cv__edit{margin:14px 0 0;text-align:center}
 
-/* The forum (owner, 6 Dec 2026) is the word before Contact us. Where the bar has no room for it
-   (under 1300px) it is left out there and stays in the footer. */
-@media (max-width: 1299px) {
-  .site-header .forum-btn {
-    display: none;
-  }
+
+/* Forum joined the menu (owner, 6 Dec 2026): eight words before Search, Contact us and the account. Between
+   961px and 1199px the bar keeps them on one line by closing the gaps and leaving Search as its glass; under
+   1100px Contact us leaves the bar too and stays in the footer (the bar overflowed there before). */
+@media (min-width: 961px) and (max-width: 1199px) {
+  .site-header .nav { gap: clamp(12px, 1.4vw, 18px); }
+  .site-header .nav__btn { font-size: 0.875rem; }
+  .site-header .search-btn span { display: none; }
+}
+@media (min-width: 961px) and (max-width: 1099px) {
+  .site-header .contact-btn[href$="contact/"] { display: none; }
 }

@@ -1244,7 +1244,7 @@ def page(notes, cal):
 <a class="home-tape__hit" href="live-markets/" tabindex="-1" aria-hidden="true"></a></div></section>
 <section class="sec statement" id="record" data-shape="0"><p class="state">{words}</p></section>
 {groups}<section class="sec sec--end" id="contact" data-shape="7"><div class="sec__in"><h2>On the record, every trading day.</h2>
-<a class="go" href="contact/">Contact us{HOME_ARROW}</a></div>
+<p class="gos"><a class="go" href="forum/">Forum{HOME_ARROW}</a><a class="go" href="contact/">Contact us{HOME_ARROW}</a></p></div>
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="legal/">For information only. Not investment advice.</a> &middot; <a href="privacy/">Privacy and cookies</a> &middot; <a href="privacy/#storage" data-ck-open>Cookie settings</a></span></footer></section>
 </main>
 <script type="application/json" id="home-data">{json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")}</script>""",
@@ -1526,6 +1526,12 @@ GROUP_MAPS = {"markets": ("markets/", "All markets, on one map"),
               "hedge-fund-data": ("hedge-fund-data/", "Eight kinds of alternative data, on one map of the world")}
 
 
+# The forum's own group in the menu (owner, 6 Dec 2026: "esta sección tendrá un grupo nuevo en el menú"), after
+# Careers: a word that opens the chat room, like the groups that are one map. Only the site header carries it: the
+# homepage's screens stay one per group of NAV_GROUPS, and its own bar already names the forum.
+NAV_LINKS = (("Forum", "forum/"),)
+
+
 def nav_chart(href):
     paths = NAV_CHARTS.get(href)
     return f'<svg class="nav-chart" viewBox="0 0 112 64" aria-hidden="true">{paths}</svg>' if paths else ""
@@ -1550,6 +1556,8 @@ def nav_menu(base):
           </div>
         </div>
       </div>""")
+    for name, href in NAV_LINKS:
+        groups.append(f'<div class="nav__group"><a class="nav__btn" href="{base}{href}">{name}</a></div>')
     sep = "\n      "
     return f'<nav class="nav" id="site-nav" aria-label="Primary">{sep}{sep.join(groups)}\n    </nav>'
 
@@ -1571,9 +1579,8 @@ def site_header(home, base, nav=True):
     # line, as plain words: no line beside it, and no shortcut hint beside the search (owner,
     # 11 Nov 2026). Phones (520px and below) hide it with every header button: there it sits
     # at the foot instead: in the footer and, on the homepage, on the closing screen.
-    # The forum (owner, 6 Dec 2026: a group chat for readers) is the word before it.
-    contact = (f'<a class="btn btn--sm btn--ghost contact-btn forum-btn" href="{base}forum/">Forum</a>'
-               f'<a class="btn btn--sm btn--ghost contact-btn" href="{base}contact/">Contact us</a>')
+    # The forum is a group of the menu (NAV_LINKS), not a word here.
+    contact = f'<a class="btn btn--sm btn--ghost contact-btn" href="{base}contact/">Contact us</a>'
     # The mark beside the name; the name is the link home. (The mark was the theme switch
     # until the site became one dark theme, 11 Nov 2026.)
     return f"""<header class="site-header{'' if nav else ' site-header--home'}">
