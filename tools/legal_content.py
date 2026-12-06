@@ -132,7 +132,7 @@ LEGAL = [
      "Nothing in the forum is investment advice, from anyone (see Not investment advice above).</li>"
      "<li><b>No promotion.</b> No advertising, referral links, paid groups, spam, or schemes to move a price.</li></ol>"
      "<p>Also not allowed: anything illegal, other people's personal data, and pretending to be someone else, including Andra Markets. "
-     "The forum takes text and charts made in its chart maker from this site's prices (the rules apply to the words and drawings on a chart too), "
+     "The forum takes text, charts made in its chart maker from this site's prices (the rules apply to the words and drawings on a chart too) and the charts of this site's close notes, "
      "and links only to pages of this site. No photos, videos or files.</p>"
      "<p>Anyone signed in can report a message from its menu. Administrators read the reports and may delete any message and shut a reader out of the forum, "
      "without notice when a rule is clearly broken. To ask about a decision, or to report something unlawful, write to the address in Who publishes this site.</p>"),

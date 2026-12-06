@@ -139,6 +139,12 @@ language plpgsql immutable set search_path = '' as $$
 declare d jsonb; out_d jsonb := '[]'::jsonb; one jsonb; n int;
 begin
   if c is null or jsonb_typeof(c) <> 'object' or octet_length(c::text) > 24000 then return null; end if;
+  -- a chart of a close note (owner, 6 Dec 2026): the note's date and which of its charts; the page draws it
+  if c ? 'g' then
+    if coalesce(c->>'r', '') !~ '^\d{4}-\d{2}-\d{2}$' or coalesce(c->>'g', '') not in ('takeaways', 'desk_view', 'equities',
+       'rates', 'credit', 'fx', 'commodities', 'volatility', 'digital', 'international') then return null; end if;
+    return jsonb_build_object('r', c->>'r', 'g', c->>'g');
+  end if;
   if coalesce(c->>'k', '') !~ '^(m:[a-z0-9]{2,12}|c:[A-Z0-9][A-Z0-9.^=-]{0,14})$' then return null; end if;
   if coalesce(c->>'f', '') !~ '^\d{4}-\d{2}-\d{2}$' or coalesce(c->>'t', '') !~ '^\d{4}-\d{2}-\d{2}$' or c->>'f' > c->>'t' then return null; end if;
   if coalesce(c->>'y', '') not in ('c', 'l') then return null; end if;

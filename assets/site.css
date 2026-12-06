@@ -4001,6 +4001,22 @@ html.signed .acct-in {
   color: var(--ink-3);
 }
 
+/* under each chart of a close note: it opens the forum with the chart ready to send */
+.fc-send {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.8125rem;
+  color: var(--ink-3);
+  text-decoration: none;
+}
+.fc-send:hover,
+.fc-send:focus-visible {
+  color: var(--ink);
+}
+@media print {
+  .fc-send { display: none; }
+}
+
 .chart .chart__label {
   font-size: 12px;
   fill: var(--ink-2);
