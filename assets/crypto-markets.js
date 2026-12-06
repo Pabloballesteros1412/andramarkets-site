@@ -50,7 +50,7 @@
       labels.sort(function (a, b) { return a.y - b.y; }); for (var j = 1; j < labels.length; j++) if (labels[j].y - labels[j - 1].y < 17) labels[j].y = labels[j - 1].y + 17;
       var over = labels[labels.length - 1].y - (B - 2); if (over > 0) labels.forEach(function (l) { l.y -= over; });
       var lx = at != null ? X1 + 12 : Math.min(X(end) + 14, X1 + 12);
-      labels.forEach(function (l) { c.textAlign = "left"; c.font = (l.btc ? "500 " + (narrow ? 13 : 15) + "px" : "300 " + (narrow ? 11 : 13) + "px") + FONT; c.fillStyle = l.btc ? "#ffd99a" : "#c3cad6"; c.fillText(l.n + "  " + Math.round(l.v).toLocaleString("en-US"), lx, l.y); });
+      labels.forEach(function (l) { c.textAlign = "left"; c.font = (l.btc ? "500 " + (narrow ? 13 : 15) + "px" : "300 " + (narrow ? 11 : 13) + "px") + FONT; c.fillStyle = l.btc ? "#f2f3f3" : "#c3cad6"; c.fillText(l.n + "  " + Math.round(l.v).toLocaleString("en-US"), lx, l.y); });
       var d = new Date(T[end]); dateEl.textContent = (at != null ? d.getUTCDate() + " " : "") + MON[d.getUTCMonth()] + " " + d.getUTCFullYear();
       if (f >= 1 || at != null) read.textContent = "100 on " + day(T[i0]) + " · " + (at != null ? day(T[end]) : "today") + ": " + LINES.map(function (l) { return l[1] + " " + Math.round(S[l[0]][end] / S[l[0]][i0] * 100).toLocaleString("en-US"); }).join(" · ");
       else read.textContent = "Each line starts at 100 on " + day(T[i0]) + " · Bitcoin in amber";
@@ -117,7 +117,7 @@
       var ya = new Date(T[0]).getUTCFullYear(), yb = new Date(T[N - 1]).getUTCFullYear(); for (var y = ya + 1; y <= yb; y++) { if ((y - ya + 1) % (narrow ? 4 : 2)) continue; var k = yearStart(y); c.fillStyle = "#a3a8aa"; c.textAlign = "center"; c.fillText(String(y), X(k), B + 18); }
       c.beginPath(); for (var i = 0; i < N; i += 2) i ? c.lineTo(X(i), Y(base[i])) : c.moveTo(X(i), Y(base[i])); c.strokeStyle = "rgba(242,243,243,.55)"; c.lineWidth = 1.1; c.stroke();
       if (w) glow(c, "255,176,72", 2, 1, function () { for (var i = 0; i < N; i += 2) i ? c.lineTo(X(i), Y(p[i])) : c.moveTo(X(i), Y(p[i])); c.lineTo(X(N - 1), Y(p[N - 1])); });
-      if (!narrow) { var a = Y(p[N - 1]), b = Y(base[N - 1]); if (w && Math.abs(a - b) < 16) b = a + 16; c.textAlign = "left"; if (w) { c.font = "500 14px" + FONT; c.fillStyle = "#ffd99a"; c.fillText("With " + inp.value + "%  " + Math.round(p[N - 1]), X1 + 10, a); } c.font = "300 13px" + FONT; c.fillStyle = "#a3a8aa"; c.fillText("60/40  " + Math.round(base[N - 1]), X1 + 10, b); } }
+      if (!narrow) { var a = Y(p[N - 1]), b = Y(base[N - 1]); if (w && Math.abs(a - b) < 16) b = a + 16; c.textAlign = "left"; if (w) { c.font = "500 14px" + FONT; c.fillStyle = "#f2f3f3"; c.fillText("With " + inp.value + "%  " + Math.round(p[N - 1]), X1 + 10, a); } c.font = "300 13px" + FONT; c.fillStyle = "#a3a8aa"; c.fillText("60/40  " + Math.round(base[N - 1]), X1 + 10, b); } }
     pm.hidden = false; inp.addEventListener("input", mix);
     var go = function () { mix(); }; if (document.fonts && document.fonts.load) document.fonts.load("300 12px Inter").then(go, go); else go();
     if ("ResizeObserver" in window) new ResizeObserver(mix).observe(pm);

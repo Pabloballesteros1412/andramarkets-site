@@ -127,7 +127,7 @@ LEGAL = [
     ("links", "Links to other websites",
      "<p>The site links to third-party websites, such as data publishers and the Andra Markets pages on "
      "LinkedIn and TikTok. The only third-party content it embeds is TradingView's market widgets, on the "
-     "Live Markets page, in the tape on the home page and, when you open it, in the Connections panel of "
+     "Live Markets page, in the tape on the home page, on the pages of Crypto and, when you open it, in the Connections panel of "
      "the Hedge Fund Data screens, and the satellite imagery of NASA and Esri under the maps of those "
      "screens. Andra Markets is not responsible for "
      "the content or practices of other websites, which are governed by their own terms.</p>"),
@@ -256,9 +256,9 @@ PRIVACY = [
      "to them. Cloudflare processes your IP address to deliver the response and to limit excessive "
      "requests; Andra Markets keeps no log of it.</li>"
      "<li><b>TradingView</b> (TradingView, Inc., United States) supplies the live quotes, charts, "
-     "heatmaps, company figures, screener, quotes table, world economy map and headlines on the <a href=\"../live-markets/\">Live Markets</a> page and the tape of quotes on the "
-     "home page. They are TradingView's own widgets, loaded from TradingView into frames on those two "
-     "pages, and only once you have allowed Live quotes in the cookie notice: your browser then connects to TradingView when you open either page, and it receives your IP "
+     "heatmaps, company figures, screener, quotes table, world economy map and headlines on the <a href=\"../live-markets/\">Live Markets</a> page, the tape of quotes on the "
+     "home page, and the map of coins and the live charts on the pages of <a href=\"../crypto/\">Crypto</a>. They are TradingView's own widgets, loaded from TradingView into frames on those "
+     "pages, and only once you have allowed Live quotes in the cookie notice: your browser then connects to TradingView when you open one of them, and it receives your IP "
      "address, your browser and device type and the address of the page, and may keep its own cookies or "
      "storage inside its frames, under <a href=\"https://www.tradingview.com/privacy-policy/\" "
      "rel=\"noopener nofollow\">TradingView's privacy policy</a>. Andra Markets sends TradingView nothing "

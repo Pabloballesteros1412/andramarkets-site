@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Proposal: Crypto, live and compare</title>
+<!-- Design proposal, 5 Dec 2026. Mock only: not linked from any real page. Every figure is made up.
+     The owner asked to improve Crypto: TradingView's live data where it fits, a comparator of up to four of
+     the hundred coins, and a way to export its chart. Four pieces: the live tape over every section, TradingView's
+     crypto heatmap on Prices, "Live" on Bitcoin and each coin, and Compare (our own data, so it can be exported). -->
+<style>
+@font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#74797c;--ground-2:#0c0d0e;
+--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52;}
+*{box-sizing:border-box}
+html{background:#000}
+body{margin:0;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),#000 url("../../assets/space.webp") center top/cover fixed}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;padding:0}
+h1,h2,h3,p,table{margin:0}
+td,.num{font-variant-numeric:tabular-nums}
+.up{color:var(--up-text)}.dn{color:var(--down-text)}
+:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 40px 96px}
+@media (max-width:640px){.wrap{padding:20px 18px 72px}}
+
+/* The proposal's own notes, in Spanish for the owner: they are not part of the page */
+.note{border-left:2px solid var(--rule-strong);padding:4px 0 4px 16px;margin:18px 0 28px;color:var(--ink-2);font-size:.9375rem;max-width:78ch}
+.note b{color:var(--ink);font-weight:600}
+.pnav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.9375rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;margin-bottom:56px}
+.pnav a{color:var(--ink-2);text-decoration:none}.pnav a:hover{color:var(--ink)}
+.pnav span{color:var(--ink-3)}
+.part{margin:0 0 96px}
+.part__k{font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px}
+.ph{font-size:clamp(2.25rem,5vw,3.5rem);font-weight:800;letter-spacing:-.045em;line-height:1}
+.lede{color:var(--ink-2);font-size:1.0625rem;margin-top:12px;max-width:60ch}
+.meta{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.8125rem;color:var(--ink-3);margin-top:10px}
+.h2{font-size:1.1875rem;font-weight:400;border-top:1px solid var(--rule);padding-top:14px;margin-top:36px}
+.src{font-size:.75rem;color:var(--ink-3);margin-top:10px}
+.tvmark{font-size:.75rem;color:var(--ink-3);text-align:right;margin-top:6px}
+.tvmark u{text-decoration:underline 1px var(--rule-strong)}
+.sim{position:relative}
+.sim::after{content:attr(data-sim);position:absolute;top:8px;right:8px;font-size:.6875rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);background:rgba(0,0,0,.7);border:1px dashed var(--rule-strong);padding:2px 7px;pointer-events:none}
+
+/* 1. The tape */
+.tape{height:46px;border-bottom:1px solid var(--rule);overflow:hidden;white-space:nowrap;display:flex;align-items:center;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.tape__run{display:inline-flex;gap:34px;animation:run 60s linear infinite;padding-left:20px}
+.tape__run span{font-size:.875rem}
+.tape__run b{font-weight:600;margin-right:8px}
+@keyframes run{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tape__run{animation:none}}
+
+/* 2. The heatmap */
+.tm{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:repeat(8,1fr);grid-auto-flow:dense;gap:2px;height:480px}
+.tm div{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.8125rem;color:#fff;overflow:hidden;text-align:center;line-height:1.2}
+.tm b{font-size:1.05em}
+
+/* 3. Live */
+.live{display:grid;grid-template-columns:1fr;gap:0}
+.live__bar{display:flex;gap:14px;align-items:center;padding:0 0 10px}
+.live canvas{display:block;width:100%;height:400px;background:transparent}
+.edge{mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.crumbs{font-size:.8125rem;color:var(--ink-3)}
+.coinhead{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-top:6px}
+.coinhead .px{font-size:2rem;font-weight:300;letter-spacing:-.02em}
+
+/* 4. Compare */
+.cp-pick{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:28px}
+.slot{display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 6px 0 14px;border:1px solid var(--rule-strong);font-size:.9375rem}
+.slot i{width:22px;height:0;border-top:2px solid var(--ink)}
+.slot button{width:28px;height:28px;color:var(--ink-3);font-size:1.1rem;line-height:1}
+.slot button:hover{color:var(--ink)}
+.add{position:relative}
+.add input{height:40px;width:220px;background:transparent;border:0;border-bottom:1px solid var(--rule-strong);padding:0 4px;font-size:.9375rem}
+.add input::placeholder{color:var(--ink-3)}
+.add input:focus{outline:none;border-bottom-color:var(--ink)}
+.add input:disabled{opacity:.45}
+.add ul{position:absolute;z-index:5;left:0;top:44px;width:280px;max-height:280px;overflow:auto;list-style:none;margin:0;padding:6px 0;background:#08090a;border:1px solid var(--rule-strong)}
+.add li{padding:7px 12px;font-size:.9375rem;cursor:pointer;display:flex;justify-content:space-between;gap:12px}
+.add li small{color:var(--ink-3)}
+.add li[aria-selected=true],.add li:hover{background:rgba(242,243,243,.07)}
+.full{font-size:.8125rem;color:var(--ink-3)}
+.ctl{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px;margin-top:22px;align-items:center}
+.grp{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.grp>span{font-size:.8125rem;color:var(--ink-3)}
+.chip{height:32px;padding:0 4px;font-size:.875rem;color:var(--ink-2);border-bottom:1px solid transparent}
+.chip[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.chip:hover{color:var(--ink)}
+.exp{position:relative}
+.exp>button{height:36px;padding:0 14px;border:1px solid var(--rule-strong);font-size:.875rem;display:inline-flex;align-items:center;gap:8px}
+.exp>button:hover{border-color:var(--ink)}
+.exp ul{position:absolute;right:0;top:42px;z-index:5;list-style:none;margin:0;padding:6px 0;min-width:250px;background:#08090a;border:1px solid var(--rule-strong)}
+.exp li button{display:block;width:100%;text-align:left;padding:9px 14px;font-size:.9375rem}
+.exp li button small{display:block;color:var(--ink-3);font-size:.8125rem}
+.exp li button:hover{background:rgba(242,243,243,.07)}
+.cp-plot{position:relative;margin-top:16px}
+.cp-plot canvas{display:block;width:100%;height:clamp(340px,52vh,520px)}
+.read{font-size:.875rem;color:var(--ink-2);min-height:1.5em;margin-top:8px}
+.read b{color:var(--ink);font-weight:500}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:#000;padding:10px 18px;font-size:.9375rem;font-weight:500}
+table.t{width:100%;border-collapse:collapse;margin-top:14px;font-size:.9375rem}
+.t th,.t td{padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);text-align:right;font-weight:400}
+.t th:first-child,.t td:first-child{text-align:left}
+.t thead th{font-size:.8125rem;color:var(--ink-3)}
+.t i{display:inline-block;width:18px;height:0;border-top:2px solid var(--ink);vertical-align:middle;margin-right:10px}
+.cols{display:grid;grid-template-columns:7fr 5fr;gap:40px}
+@media (max-width:899px){.cols{grid-template-columns:1fr;gap:0}}
+.scroll{overflow-x:auto}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="crumbs">Propuesta · 5 dic 2026 · solo maqueta, cifras inventadas</p>
+  <h1 class="ph" style="margin-top:10px">Crypto: live and compare</h1>
+  <p class="note"><b>Cuatro piezas.</b> Lo marcado <span style="border:1px dashed var(--rule-strong);padding:0 5px;font-size:.8125rem;letter-spacing:.06em">TRADINGVIEW</span> es un widget suyo: datos en directo, con su letra, sus colores y su marca, pero sin poder leer ni exportar sus números (igual que en Live Markets, y solo si el lector acepta sus cookies). El comparador es <b>nuestro</b>: lo dibujamos con nuestros datos de las 100 monedas, y por eso se puede exportar como imagen y como datos. Con el gráfico de TradingView no podríamos, porque está en una ventana cerrada.</p>
+  <nav class="pnav" aria-label="Partes"><a href="#tape">1 · Cinta en directo</a><span>/</span><a href="#heat">2 · Mapa de calor en Prices</a><span>/</span><a href="#live">3 · En directo en cada moneda</a><span>/</span><a href="#compare">4 · Compare, con exportar</a></nav>
+
+  <!-- 1 -->
+  <section class="part" id="tape">
+    <p class="part__k">1 · Encima de las siete secciones de Crypto</p>
+    <div class="tape sim" data-sim="TradingView"><div class="tape__run" id="tapeRun"></div></div>
+    <p class="tvmark"><u>Track all markets on TradingView</u></p>
+    <p class="note">La cinta va justo bajo la cabecera de la web en las siete secciones, en la portada de Crypto y en las 99 monedas: la misma pieza que la de Live Markets (46px, una línea fina debajo), con las 12 monedas más grandes sin stablecoins. <b>Fondo transparente y bordes fundidos</b>, pero sus verdes y rojos son los de TradingView: este widget no deja cambiarlos. Sin las cookies de TradingView no aparece y la página sube.</p>
+  </section>
+
+  <!-- 2 -->
+  <section class="part" id="heat">
+    <p class="part__k">2 · Prices</p>
+    <h2 class="ph" style="font-size:2.5rem">Prices</h2>
+    <p class="lede">The hundred largest coins: what they are worth and how they moved.</p>
+    <h3 class="h2">Live</h3>
+    <div class="tm sim edge" data-sim="TradingView" id="tm" style="margin-top:14px"></div>
+    <p class="tvmark"><u>Track all markets on TradingView</u></p>
+    <h3 class="h2">The market · Moves · Every coin</h3>
+    <p class="src" style="font-size:.875rem;color:var(--ink-2)">Siguen como hoy, con nuestros datos. Cada moneda de la tabla gana un enlace «Compare» que abre el comparador con ella ya elegida.</p>
+    <p class="note">El mapa de calor de cripto de TradingView: cada bloque mide lo que vale la moneda y su color es el cambio del día. Va primero, a todo el ancho (480px; 400px en el móvil). <b>Su fondo es transparente</b>, así que se ve el espacio de la web entre los bloques, y sus bordes se funden con el fondo. <b>Sus verdes y rojos no se pueden cambiar</b>: TradingView no da esa opción en este widget. Pulsar un bloque abre su gráfico en TradingView.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="part" id="live">
+    <p class="part__k">3 · Bitcoin y cada una de las 99 monedas</p>
+    <p class="crumbs">Crypto / Prices</p>
+    <div class="coinhead"><h2 class="ph" style="font-size:2.5rem">Ethereum</h2><span class="px num">$3,412.08</span><span class="up num">+$41.20 (+1.2%)</span></div>
+    <p class="meta"><span>ETH</span><span>Rank 2</span><span>CoinGecko, 5 Dec 2026, 09:40 UTC</span><a class="lnk" href="#compare" style="color:var(--ink-2)">Compare</a></p>
+    <h3 class="h2">Live</h3>
+    <div class="live" style="margin-top:14px"><div class="live__bar" role="group" aria-label="Range"><button class="chip" aria-pressed="true">1D</button><button class="chip" aria-pressed="false">1M</button><button class="chip" aria-pressed="false">3M</button><button class="chip" aria-pressed="false">1Y</button><button class="chip" aria-pressed="false">5Y</button><button class="chip" aria-pressed="false">All</button></div><div class="sim edge" data-sim="TradingView"><canvas id="candles" aria-label="Candles, simulated"></canvas></div></div>
+    <p class="tvmark"><u>ETHUSD chart by TradingView</u></p>
+    <h3 class="h2">Key figures · Price · Returns · …</h3>
+    <p class="src" style="font-size:.875rem;color:var(--ink-2)">El resto de la página sigue igual, con nuestro histórico.</p>
+    <p class="note"><b>Más bonito (5 dic).</b> «Live» pasa a ser el widget «Symbol Overview» de TradingView en velas, que sí deja elegir sus colores: <b>sin fondo propio</b>: transparente, así que detrás se ve el fondo de la web, el espacio, igual que en el resto de páginas (nada del azul de TradingView), <b>velas con el verde #16a354 y el rojo #d6303a de Your fund</b>, cuadrícula con nuestras líneas finas, y textos en gris y en Inter. Los rangos (1D a All) son botones nuestros, iguales que los del resto de la web, y los bordes se funden con el fondo. A cambio pierde los indicadores y las herramientas de dibujo, que siguen en Live Markets. Es para las monedas que TradingView tenga (casi todas las 100); si alguna no está, el apartado no aparece. El precio de la cabecera sigue siendo el nuestro.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="part" id="compare">
+    <p class="part__k">4 · Una sección nueva: crypto/compare/</p>
+    <h2 class="ph">Compare</h2>
+    <p class="lede">Up to four of the hundred largest coins, side by side, from the same day.</p>
+    <p class="meta"><span>Coin Metrics, CoinGecko</span><span>Updated 5 Dec 2026, 09:40 UTC</span></p>
+
+    <div class="cp-pick" id="pick" aria-label="Coins compared"></div>
+    <div class="ctl">
+      <div class="grp" style="gap:10px 28px"><span class="grp"><span id="rg-l">Range</span><span role="group" aria-labelledby="rg-l" id="ranges"></span></span>
+        <span class="grp"><span id="sc-l">Show</span><span role="group" aria-labelledby="sc-l" id="scales"></span></span></div>
+      <div class="exp"><button type="button" id="expBtn" aria-haspopup="true" aria-expanded="false">Export <span aria-hidden="true">↓</span></button>
+        <ul id="expMenu" hidden>
+          <li><button type="button" data-x="png">Image (PNG)<small>The chart with its title, key, date and source</small></button></li>
+          <li><button type="button" data-x="svg">Vector (SVG)<small>For print or a slide, sharp at any size</small></button></li>
+          <li><button type="button" data-x="csv">Data (CSV)<small>Every day: each coin's price and its change</small></button></li>
+          <li><button type="button" data-x="link">Copy link<small>Opens these coins and this range</small></button></li>
+        </ul></div>
+    </div>
+    <div class="cp-plot"><canvas id="cp" tabindex="0" aria-label="Chart of the coins compared. Use the arrow keys to read a day."></canvas></div>
+    <p class="read" id="read" aria-live="polite"></p>
+    <p class="src" id="period"></p>
+
+    <div class="cols">
+      <div><h3 class="h2">Over the range</h3><div class="scroll"><table class="t" id="stats"></table></div>
+        <p class="src">Volatility: the daily moves over the range, as a yearly figure. Deepest fall: from a close to a later lower close.</p></div>
+      <div><h3 class="h2">Moving together</h3><div class="scroll"><table class="t" id="corr"></table></div>
+        <p class="src">Correlation of daily moves over the range: 1 moves as one, 0 has nothing to do with it.</p></div>
+    </div>
+    <nav style="margin-top:40px;font-size:.875rem;color:var(--ink-3)">In Crypto · <span style="color:var(--ink-2)">Where it trades · Prices · Bitcoin · Derivatives · Network · Stablecoins &amp; DeFi</span> · <span style="color:var(--ink)">Compare</span></nav>
+
+    <div class="note">
+      <b>Cómo funciona.</b> Abre con Bitcoin y Ethereum. Se añade una moneda escribiendo su nombre o símbolo (solo las 100); con cuatro, el campo se apaga y dice «Four at most». Rango 1M a Max; «Change» parte todas de 0% el mismo día, «Price» las enseña en dólares en escala log. Con el puntero o las flechas se lee cualquier día. Si una moneda tiene menos historia, el rango empieza cuando empiezan todas y se avisa debajo del gráfico (prueba a añadir Sui con Max).<br><br>
+      <b>Los colores de las líneas.</b> Una subida no es lo que muestran, así que no hay verde ni rojo: ningún dorado: la primera en blanco y gruesa, las otras en blanco o gris con trazo fino, discontinuo y de puntos, como en «Moving together» de Bitcoin. Las cifras de rentabilidad sí van en verde y rojo con su signo.<br><br>
+      <b>Exportar</b> (pruébalo, funciona): <b>PNG</b> a 2400×1350 sobre negro, con el título, la leyenda, el rango, la fecha, la fuente y el caballo de Andra en una esquina; <b>SVG</b> para imprimir o presentar; <b>CSV</b> con cada día; <b>Copiar enlace</b> que abre las mismas monedas y rango.<br><br>
+      <b>Dónde va.</b> Como séptima sección de Crypto: en la portada quedarían cuatro nombres a un lado de la Tierra y tres al otro. También tendría un enlace «Compare» desde Prices y desde cada moneda, que la abre con esa moneda ya elegida.
+    </div>
+  </section>
+</div>
+<p class="toast" id="toast" role="status" hidden></p>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (s) { return document.querySelector(s); };
+  // ---- made-up coins: name, symbol, a yearly drift, a volatility, the day its history starts (days before today)
+  // name, symbol, today's price, the multiple over its whole history (made up but plausible), volatility, days of history
+  var COINS = [["Bitcoin","BTC",97400,60,.6,4000],["Ethereum","ETH",3412,25,.78,3500],["Tether","USDT",1,1,.01,3000],["XRP","XRP",2.31,10,1,4000],["BNB","BNB",712,40,.75,3000],["Solana","SOL",228,30,1.05,1700],["USDC","USDC",1,1,.01,2500],["Dogecoin","DOGE",.41,80,1.1,4000],["Cardano","ADA",1.08,8,.95,2900],["TRON","TRX",.27,10,.7,2800],["Chainlink","LINK",24.6,12,1,2600],["Avalanche","AVAX",48.2,2.5,1.05,1500],["Stellar","XLM",.47,6,.9,4000],["Sui","SUI",4.12,6,1.2,950],["Hedera","HBAR",.31,4,1,2200],["Toncoin","TON",6.4,3,.85,1300],["Shiba Inu","SHIB",.000027,9,1.2,1600],["Litecoin","LTC",118,2,.85,4000],["Polkadot","DOT",9.2,.6,.95,1900],["Bitcoin Cash","BCH",512,1.2,.9,3300],["Uniswap","UNI",15.8,1.1,1,1800],["Pepe","PEPE",.000021,40,1.4,900],["Near","NEAR",7.1,1.8,1.1,1600],["Aptos","APT",11.9,1.2,1.05,1150],["Internet Computer","ICP",12.4,.05,1.1,1600],["Monero","XMR",198,3,.75,4000],["Ethereum Classic","ETC",31.5,2,.9,3500],["Render","RENDER",9.6,12,1.15,1700],["Cosmos","ATOM",8.9,.7,.95,2200],["Arbitrum","ARB",.94,.6,1.05,1000]];
+  var N = 1826, rng = 7;
+  function rand() { rng = (rng * 16807) % 2147483647; return rng / 2147483647; }
+  function gauss() { return Math.sqrt(-2 * Math.log(rand() + 1e-9)) * Math.cos(2 * Math.PI * rand()); }
+  var today = new Date(Date.UTC(2026, 11, 5));
+  var dayOf = function (i) { return new Date(today - (N - 1 - i) * 864e5); };
+  var MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var fmtD = function (d) { return d.getUTCDate() + " " + MON[d.getUTCMonth()] + " " + d.getUTCFullYear(); };
+  var common = gauss, mkt = []; for (var k = 0; k < N; k++) mkt.push(gauss());
+  var data = {};
+  COINS.forEach(function (c) {
+    var n = Math.min(N, c[5]), sd = c[4] / Math.sqrt(365), beta = c[4] < .05 ? 0 : .7, w = [0], i;
+    for (i = 1; i < n; i++) w.push(w[i - 1] + sd * (beta * mkt[N - n + i] + Math.sqrt(1 - beta * beta) * gauss()));
+    var fix = Math.log(c[3]) - w[n - 1], p = [];
+    for (i = 0; i < N - n; i++) p.push(null);
+    for (i = 0; i < n; i++) p.push(c[4] < .05 ? 1 + gauss() * .0008 : c[2] * Math.exp(w[i] + fix * i / (n - 1) - Math.log(c[3])));
+    data[c[1]] = p;
+  });
+  var MINUS = "−";
+  var sgn = function (x, d) { var n = +x.toFixed(d == null ? 1 : d); return (n > 0 ? "+" : n < 0 ? MINUS : "") + Math.abs(n).toFixed(d == null ? 1 : d); };
+  var cls = function (x) { var n = +x.toFixed(1); return n > 0 ? "up" : n < 0 ? "dn" : ""; };
+  var money = function (v) { return v >= 1000 ? "$" + Math.round(v).toLocaleString("en-US") : v >= 1 ? "$" + v.toFixed(2) : "$" + v.toPrecision(3); };
+
+  // ---- 1. the tape (simulated)
+  var tape = COINS.filter(function (c) { return c[4] > .05; }).slice(0, 12).map(function (c) {
+    var p = data[c[1]], ch = (p[N - 1] / p[N - 2] - 1) * 100;
+    return '<span><b>' + c[1] + 'USD</b>' + money(p[N - 1]) + ' <span style="color:' + (ch >= 0 ? "#22ab94" : "#f7525f") + '">' + sgn(ch, 2) + '%</span></span>';
+  }).join("");
+  $("#tapeRun").innerHTML = tape + tape;
+
+  // ---- 2. the heatmap (simulated)
+  var sizes = [[6,5],[3,4],[3,2],[3,2],[2,2],[2,2],[2,2],[2,2],[2,2],[2,1],[2,1],[2,1],[2,1],[2,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1]];
+  var free = COINS.filter(function (c) { return c[4] > .05; });
+  $("#tm").innerHTML = sizes.map(function (s, i) {
+    var c = free[i], p = data[c[1]], ch = (p[N - 1] / p[N - 2] - 1) * 100, a = Math.min(1, .35 + Math.abs(ch) / 6);
+    var bg = ch >= 0 ? "rgba(8,153,129," + a + ")" : "rgba(242,54,69," + a + ")";
+    return '<div style="grid-column:span ' + s[0] + ';grid-row:span ' + s[1] + ';background:' + bg + '"><b>' + c[1] + '</b>' + (s[0] * s[1] > 1 ? sgn(ch, 2) + "%" : "") + '</div>';
+  }).join("");
+
+  // ---- 3. candles (simulated)
+  (function () {
+    var cv = $("#candles"), dpr = window.devicePixelRatio || 1;
+    function draw() {
+      var w = cv.clientWidth, h = cv.clientHeight; cv.width = w * dpr; cv.height = h * dpr;
+      var g = cv.getContext("2d"); g.scale(dpr, dpr);
+      var n = Math.floor((w - 70) / 8), o = 3400, bars = [];
+      for (var i = 0; i < n; i++) { var c = o * (1 + gauss() * .006), hi = Math.max(o, c) * (1 + rand() * .003), lo = Math.min(o, c) * (1 - rand() * .003); bars.push([o, hi, lo, c]); o = c; }
+      var k0 = 3412.08 / o; bars = bars.map(function (b) { return b.map(function (v) { return v * k0; }); });
+      var mx = Math.max.apply(null, bars.map(function (b) { return b[1]; })), mn = Math.min.apply(null, bars.map(function (b) { return b[2]; }));
+      var y = function (v) { return 12 + (mx - v) / (mx - mn) * (h - 40); };
+      g.strokeStyle = "rgba(242,243,243,.07)"; for (var gy = 0; gy < 6; gy++) { g.beginPath(); g.moveTo(0, 12 + gy * (h - 40) / 5); g.lineTo(w, 12 + gy * (h - 40) / 5); g.stroke(); }
+      bars.forEach(function (b, i) { var x = 6 + i * 8, up = b[3] >= b[0]; g.fillStyle = g.strokeStyle = up ? "#16a354" : "#d6303a";
+        g.beginPath(); g.moveTo(x + 3, y(b[1])); g.lineTo(x + 3, y(b[2])); g.stroke(); g.fillRect(x, Math.min(y(b[0]), y(b[3])), 6, Math.max(1, Math.abs(y(b[0]) - y(b[3])))); });
+      g.fillStyle = "#74797c"; g.font = "11px Inter, Arial, sans-serif";
+      for (var t = 0; t < 6; t++) { var v = mx - t * (mx - mn) / 5; g.fillText(Math.round(v).toLocaleString("en-US"), w - 56, 16 + t * (h - 40) / 5); }
+    }
+    draw(); addEventListener("resize", draw);
+  })();
+
+  // ---- 4. compare
+  var STYLE = [{c:"#f2f3f3",w:2.8,d:[]},{c:"#a3a8aa",w:1.5,d:[]},{c:"#f2f3f3",w:1.4,d:[7,5]},{c:"#a3a8aa",w:1.6,d:[1.5,4]}];
+  var RANGES = [["1M",30],["3M",91],["1Y",365],["3Y",1095],["5Y",1826],["Max",N]];
+  var st = { picks: ["BTC","ETH"], range: "1Y", scale: "chg", at: null };
+  var q = new URLSearchParams(location.hash.split("?")[1] || "");
+  if (q.get("c")) st.picks = q.get("c").split(",").filter(function (s) { return data[s]; }).slice(0, 4);
+  if (q.get("r")) st.range = q.get("r");
+  var byS = {}; COINS.forEach(function (c) { byS[c[1]] = c; });
+
+  function window_() {
+    var days = RANGES.filter(function (r) { return r[0] === st.range; })[0][1], a = N - days;
+    var first = Math.max.apply(null, st.picks.map(function (s) { var p = data[s]; for (var i = 0; i < N; i++) if (p[i] != null) return i; return 0; }));
+    return { a: Math.max(a, first), cut: first > a };
+  }
+  function series() {
+    var w = window_();
+    return st.picks.map(function (s) { var p = data[s].slice(w.a); return { s: s, name: byS[s][0], p: p, chg: p.map(function (v) { return (v / p[0] - 1) * 100; }) }; });
+  }
+  function stats(S) {
+    return S.map(function (x) {
+      var r = [], pk = x.p[0], dd = 0;
+      for (var i = 1; i < x.p.length; i++) { r.push(Math.log(x.p[i] / x.p[i - 1])); pk = Math.max(pk, x.p[i]); dd = Math.min(dd, x.p[i] / pk - 1); }
+      var m = r.reduce(function (a, b) { return a + b; }, 0) / r.length, sd = Math.sqrt(r.reduce(function (a, b) { return a + (b - m) * (b - m); }, 0) / (r.length - 1));
+      return { ret: x.chg[x.chg.length - 1], vol: sd * Math.sqrt(365) * 100, dd: dd * 100, r: r };
+    });
+  }
+  function corr(a, b) {
+    var n = a.length, ma = 0, mb = 0, i; for (i = 0; i < n; i++) { ma += a[i]; mb += b[i]; } ma /= n; mb /= n;
+    var c = 0, va = 0, vb = 0; for (i = 0; i < n; i++) { c += (a[i] - ma) * (b[i] - mb); va += (a[i] - ma) * (a[i] - ma); vb += (b[i] - mb) * (b[i] - mb); }
+    return c / Math.sqrt(va * vb);
+  }
+
+  function renderPick() {
+    var h = st.picks.map(function (s, i) {
+      var y = STYLE[i], dash = y.d.length ? (y.d[0] < 2 ? "dotted" : "dashed") : "solid";
+      return '<span class="slot"><i style="border-top:' + Math.max(2, y.w) + 'px ' + dash + ' ' + y.c + '"></i>' + byS[s][0] + ' <span style="color:var(--ink-3)">' + s + '</span><button type="button" data-rm="' + s + '" aria-label="Remove ' + byS[s][0] + '"' + (st.picks.length < 2 ? " disabled" : "") + '>×</button></span>';
+    }).join("");
+    var full = st.picks.length >= 4;
+    h += '<span class="add"><input id="addIn" role="combobox" aria-expanded="false" aria-controls="addList" aria-autocomplete="list" autocomplete="off" placeholder="' + (full ? "Four at most" : "Add a coin: name or symbol") + '"' + (full ? " disabled" : "") + '><ul id="addList" role="listbox" hidden></ul></span>';
+    $("#pick").innerHTML = h;
+    var inp = $("#addIn"), list = $("#addList"), act = 0, items = [];
+    function show() {
+      var t = inp.value.trim().toLowerCase();
+      items = COINS.filter(function (c) { return st.picks.indexOf(c[1]) < 0 && (!t || c[0].toLowerCase().indexOf(t) >= 0 || c[1].toLowerCase().indexOf(t) >= 0); }).slice(0, 8);
+      act = 0; list.hidden = !items.length; inp.setAttribute("aria-expanded", String(!!items.length));
+      list.innerHTML = items.map(function (c, i) { return '<li role="option" id="o' + i + '" aria-selected="' + (i === act) + '" data-s="' + c[1] + '">' + c[0] + '<small>' + c[1] + '</small></li>'; }).join("");
+    }
+    function choose(s) { st.picks.push(s); render(); setTimeout(function () { var n = $("#addIn"); if (n && !n.disabled) n.focus(); }, 0); }
+    inp.addEventListener("focus", show); inp.addEventListener("input", show);
+    inp.addEventListener("blur", function () { setTimeout(function () { list.hidden = true; }, 150); });
+    inp.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); act = (act + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length;
+        [].forEach.call(list.children, function (li, i) { li.setAttribute("aria-selected", String(i === act)); }); inp.setAttribute("aria-activedescendant", "o" + act); }
+      else if (e.key === "Enter" && items[act]) { e.preventDefault(); choose(items[act][1]); }
+      else if (e.key === "Escape") list.hidden = true;
+    });
+    list.addEventListener("mousedown", function (e) { var li = e.target.closest("li"); if (li) choose(li.dataset.s); });
+    [].forEach.call(document.querySelectorAll("[data-rm]"), function (b) { b.addEventListener("click", function () { st.picks.splice(st.picks.indexOf(b.dataset.rm), 1); render(); }); });
+  }
+  function chips(el, list, key) {
+    $(el).innerHTML = list.map(function (r) { return '<button type="button" class="chip" aria-pressed="' + (st[key] === r[0]) + '" data-v="' + r[0] + '">' + r[1] + '</button>'; }).join(" ");
+    [].forEach.call($(el).children, function (b) { b.addEventListener("click", function () { st[key] = b.dataset.v; st.at = null; render(); }); });
+  }
+
+  // drawing, shared by the screen, the PNG and the SVG
+  function geometry(S, w, h, pad) {
+    var vals = [], log = st.scale === "px";
+    S.forEach(function (x) { (log ? x.p : x.chg).forEach(function (v) { vals.push(log ? Math.log10(v) : v); }); });
+    var mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals), sp = (mx - mn) || 1; mn -= sp * .06; mx += sp * .06;
+    var n = S[0].p.length;
+    return { x: function (i) { return pad.l + i / (n - 1) * (w - pad.l - pad.r); }, y: function (v) { return pad.t + (mx - (log ? Math.log10(v) : v)) / (mx - mn) * (h - pad.t - pad.b); }, mn: mn, mx: mx, n: n, log: log };
+  }
+  function ticks(G) {
+    var out = [];
+    if (G.log) { for (var e = Math.floor(G.mn); e <= Math.ceil(G.mx); e++) [1, 2, 5].forEach(function (m) { var v = m * Math.pow(10, e), l = Math.log10(v); if (l >= G.mn && l <= G.mx) out.push([v, money(v)]); }); }
+    else { var raw = (G.mx - G.mn) / 5, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map(function (k) { return k * mag; }).filter(function (k) { return k >= raw; })[0];
+      for (var v = Math.ceil(G.mn / step) * step; v <= G.mx; v += step) out.push([v, (v > 0 ? "+" : v < 0 ? MINUS : "") + Math.abs(Math.round(v)).toLocaleString("en-US") + "%"]); }
+    return out;
+  }
+  function labelYs(S, G, key, sc) {
+    var ys = S.map(function (x, i) { return { i: i, y: G.y(key === "px" ? x.p[x.p.length - 1] : x.chg[x.chg.length - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+    for (var k = 1; k < ys.length; k++) if (ys[k].y - ys[k - 1].y < 34 * sc) ys[k].y = ys[k - 1].y + 34 * sc;
+    var o = []; ys.forEach(function (e) { o[e.i] = e.y; }); return o;
+  }
+  function drawCanvas(g, S, w, h, pad, scale) {
+    var G = geometry(S, w, h, pad), w0 = window_();
+    g.font = 12 * scale + "px Inter, Arial, sans-serif"; g.textBaseline = "middle";
+    ticks(G).forEach(function (t) { var y = G.y(G.log ? t[0] : t[0]); g.strokeStyle = (!G.log && t[0] === 0) ? "rgba(242,243,243,.35)" : "rgba(242,243,243,.08)"; g.setLineDash((!G.log && t[0] === 0) ? [4 * scale, 4 * scale] : []); g.lineWidth = scale;
+      g.beginPath(); g.moveTo(pad.l, y); g.lineTo(w - pad.r, y); g.stroke(); g.setLineDash([]); g.fillStyle = "#74797c"; g.textAlign = "right"; g.fillText(t[1], pad.l - 10 * scale, y); });
+    g.textAlign = "center"; g.fillStyle = "#74797c";
+    var nt = w / scale < 600 ? 2 : 4; for (var k = 0; k <= nt; k++) { var i = Math.round(k / nt * (G.n - 1)), d = dayOf(w0.a + i); g.textAlign = k === 0 ? "left" : k === nt ? "right" : "center"; g.fillText(G.n < 120 ? d.getUTCDate() + " " + MON[d.getUTCMonth()] : MON[d.getUTCMonth()] + " " + d.getUTCFullYear(), G.x(i), h - pad.b + 20 * scale); }
+    S.slice().reverse().forEach(function (x) {
+      var i0 = S.indexOf(x), y = STYLE[i0], arr = st.scale === "px" ? x.p : x.chg;
+      var path = function () { g.beginPath(); arr.forEach(function (v, i) { var yy = G.y(v); i ? g.lineTo(G.x(i), yy) : g.moveTo(G.x(i), yy); }); };
+      g.setLineDash(y.d.map(function (z) { return z * scale; })); g.lineJoin = "round"; g.lineCap = "round";
+      g.strokeStyle = y.c; g.lineWidth = y.w * scale; path(); g.stroke(); g.setLineDash([]);
+    });
+    var ly = labelYs(S, G, st.scale, scale);
+    S.forEach(function (x, i) {
+      var last = st.scale === "px" ? x.p[x.p.length - 1] : x.chg[x.chg.length - 1];
+      g.fillStyle = STYLE[i].c; g.beginPath(); g.arc(G.x(G.n - 1), G.y(last), 3 * scale, 0, 7); g.fill();
+      g.textAlign = "left"; g.fillStyle = "#f2f3f3"; g.font = 500 * 1 + " " + 13 * scale + "px Inter, Arial, sans-serif"; g.fillText(x.name, w - pad.r + 12 * scale, ly[i] - 8 * scale);
+      var ch = x.chg[x.chg.length - 1]; g.font = 13 * scale + "px Inter, Arial, sans-serif";
+      g.fillStyle = st.scale === "px" ? "#a3a8aa" : (+ch.toFixed(1) > 0 ? "#1fd27a" : +ch.toFixed(1) < 0 ? "#ff4b52" : "#a3a8aa");
+      g.fillText(st.scale === "px" ? money(last) : sgn(ch) + "%", w - pad.r + 12 * scale, ly[i] + 9 * scale);
+    });
+    return G;
+  }
+  var cv = $("#cp"), G = null, S = [];
+  function drawScreen() {
+    var dpr = window.devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight; cv.width = w * dpr; cv.height = h * dpr;
+    var g = cv.getContext("2d"); g.scale(dpr, dpr);
+    var pad = { l: 64, r: w < 600 ? 92 : 128, t: 14, b: 34 };
+    G = drawCanvas(g, S, w, h, pad, 1);
+    if (st.at != null) {
+      var x = G.x(st.at); g.strokeStyle = "rgba(242,243,243,.4)"; g.lineWidth = 1; g.beginPath(); g.moveTo(x, pad.t); g.lineTo(x, h - pad.b); g.stroke();
+      S.forEach(function (s, i) { g.fillStyle = STYLE[i].c; g.beginPath(); g.arc(x, G.y(st.scale === "px" ? s.p[st.at] : s.chg[st.at]), 3.5, 0, 7); g.fill(); });
+    }
+    var i = st.at == null ? S[0].p.length - 1 : st.at, d = dayOf(window_().a + i);
+    $("#read").innerHTML = "<b>" + fmtD(d) + "</b> · " + S.map(function (s) { var c = s.chg[i]; return s.name + " " + money(s.p[i]) + ' <span class="' + cls(c) + '">' + sgn(c) + "%</span>"; }).join(" · ");
+  }
+  function render() {
+    renderPick();
+    chips("#ranges", RANGES.map(function (r) { return [r[0], r[0]]; }), "range");
+    chips("#scales", [["chg", "Change"], ["px", "Price"]], "scale");
+    S = series(); st.at = null;
+    var w = window_(), d0 = dayOf(w.a);
+    $("#period").textContent = (w.cut ? "The range starts on " + fmtD(d0) + ", the first day all " + S.length + " coins have a price. " : "From " + fmtD(d0) + " to " + fmtD(today) + ". ") + "Coin Metrics and CoinGecko, daily closes in US dollars. Past moves promise nothing; not investment advice.";
+    var T = stats(S);
+    $("#stats").innerHTML = '<thead><tr><th scope="col">Coin</th><th scope="col">Change</th><th scope="col">Volatility</th><th scope="col">Deepest fall</th></tr></thead><tbody>' +
+      S.map(function (s, i) { var y = STYLE[i], dash = y.d.length ? (y.d[0] < 2 ? "dotted" : "dashed") : "solid"; return '<tr><td><i style="border-top:2px ' + dash + ' ' + y.c + '"></i>' + s.name + '</td><td class="' + cls(T[i].ret) + '">' + sgn(T[i].ret) + '%</td><td>' + T[i].vol.toFixed(0) + '%</td><td class="dn">' + sgn(T[i].dd) + "%</td></tr>"; }).join("") + "</tbody>";
+    $("#corr").innerHTML = S.length < 2 ? "<tbody><tr><td>Add a second coin.</td></tr></tbody>" : '<thead><tr><th scope="col"></th>' + S.slice(1).map(function (s) { return '<th scope="col">' + s.s + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      S.slice(0, -1).map(function (a, i) { return '<tr><th scope="row" style="text-align:left">' + a.s + "</th>" + S.slice(1).map(function (b, j) { return j + 1 <= i ? "<td></td>" : "<td>" + corr(T[i].r, T[j + 1].r).toFixed(2) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody>";
+    history.replaceState(null, "", "#compare?c=" + st.picks.join(",") + "&r=" + st.range);
+    drawScreen();
+  }
+  addEventListener("resize", drawScreen);
+  cv.addEventListener("pointermove", function (e) { var r = cv.getBoundingClientRect(), x = e.clientX - r.left, n = S[0].p.length; st.at = Math.max(0, Math.min(n - 1, Math.round((x - 64) / (r.width - 64 - (r.width < 600 ? 92 : 128)) * (n - 1)))); drawScreen(); });
+  cv.addEventListener("pointerleave", function () { st.at = null; drawScreen(); });
+  cv.addEventListener("keydown", function (e) { var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return; e.preventDefault(); var n = S[0].p.length;
+    st.at = Math.max(0, Math.min(n - 1, (st.at == null ? n - 1 : st.at) + d * (e.shiftKey ? 30 : 1))); drawScreen(); });
+
+  // ---- export
+  var title = function () { return S.map(function (s) { return s.name; }).join(", "); };
+  var sub = function () { var w = window_(); return (st.scale === "px" ? "Price in US dollars, log scale" : "Change since " + fmtD(dayOf(w.a))) + " · " + st.range; };
+  function file(name, blob) { var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000); }
+  function slug() { return "andra-crypto-" + st.picks.join("-").toLowerCase() + "-" + st.range.toLowerCase(); }
+  function toast(t) { var el = $("#toast"); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(function () { el.hidden = true; }, 2200); }
+  function png() {
+    var s = 2, W = 1200, H = 675;
+    var horse = new Image(); horse.onload = horse.onerror = function () { paint(true); };
+    function paint(logo) {
+      var c = document.createElement("canvas"); c.width = W * s; c.height = H * s; var g = c.getContext("2d");
+      g.fillStyle = "#000"; g.fillRect(0, 0, W * s, H * s);
+      g.fillStyle = "#f2f3f3"; g.textBaseline = "alphabetic"; g.textAlign = "left";
+      g.font = "800 " + 34 * s + "px Inter, Arial, sans-serif"; g.fillText(title(), 48 * s, 72 * s);
+      g.font = 16 * s + "px Inter, Arial, sans-serif"; g.fillStyle = "#a3a8aa"; g.fillText(sub(), 48 * s, 102 * s);
+      if (logo && horse.naturalWidth) { g.globalCompositeOperation = "lighten"; g.drawImage(horse, (W - 108) * s, 28 * s, 64 * s, 64 * s); g.globalCompositeOperation = "source-over"; }
+      g.save(); g.translate(0, 124 * s);
+      drawCanvas(g, S, W * s, (H - 190) * s, { l: 110 * s, r: 180 * s, t: 10 * s, b: 40 * s }, s);
+      g.restore();
+      g.textBaseline = "alphabetic"; g.textAlign = "left"; g.font = 13 * s + "px Inter, Arial, sans-serif"; g.fillStyle = "#74797c";
+      g.fillText("Andra Markets · andramarkets.com/crypto/compare/ · Coin Metrics, CoinGecko · " + fmtD(today), 48 * s, (H - 28) * s);
+      // Opened from disk the logo taints the canvas; on the site it is the same origin and this never happens.
+      try { c.toBlob(function (b) { file(slug() + ".png", b); toast("Image saved"); }); } catch (e) { if (logo) paint(false); }
+    }
+    horse.src = "../../andra-horse.png";
+  }
+  function svg() {
+    var W = 1200, H = 675, pad = { l: 110, r: 180, t: 134, b: 106 }, G2 = geometry(S, W, H, pad), o = [];
+    var esc = function (t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;"); };
+    o.push('<svg xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + " " + H + '" font-family="Inter, Arial, sans-serif"><rect width="100%" height="100%" fill="#000"/>');
+    o.push('<text x="48" y="72" fill="#f2f3f3" font-size="34" font-weight="800">' + esc(title()) + '</text><text x="48" y="102" fill="#a3a8aa" font-size="16">' + esc(sub()) + "</text>");
+    ticks(G2).forEach(function (t) { var y = G2.y(t[0]).toFixed(1); o.push('<line x1="' + pad.l + '" x2="' + (W - pad.r) + '" y1="' + y + '" y2="' + y + '" stroke="#f2f3f3" stroke-opacity="' + (!G2.log && t[0] === 0 ? .35 : .08) + '"' + (!G2.log && t[0] === 0 ? ' stroke-dasharray="4 4"' : "") + '/><text x="' + (pad.l - 10) + '" y="' + y + '" dy="4" text-anchor="end" fill="#74797c" font-size="12">' + esc(t[1]) + "</text>"); });
+    var ly = labelYs(S, G2, st.scale, 1);
+    S.forEach(function (x, i) { var y = STYLE[i], arr = st.scale === "px" ? x.p : x.chg, step = Math.max(1, Math.floor(arr.length / 600)), pts = [];
+      for (var k = 0; k < arr.length; k += step) pts.push(G2.x(k).toFixed(1) + "," + G2.y(arr[k]).toFixed(1)); pts.push(G2.x(arr.length - 1).toFixed(1) + "," + G2.y(arr[arr.length - 1]).toFixed(1));
+      o.push('<polyline fill="none" stroke="' + y.c + '" stroke-width="' + y.w + '" stroke-linejoin="round" stroke-linecap="round"' + (y.d.length ? ' stroke-dasharray="' + y.d.join(" ") + '"' : "") + ' points="' + pts.join(" ") + '"/>');
+      var ch = x.chg[x.chg.length - 1], col = st.scale === "px" ? "#a3a8aa" : (+ch.toFixed(1) > 0 ? "#1fd27a" : +ch.toFixed(1) < 0 ? "#ff4b52" : "#a3a8aa");
+      o.push('<text x="' + (W - pad.r + 12) + '" y="' + (ly[i] - 4) + '" fill="#f2f3f3" font-size="13" font-weight="500">' + esc(x.name) + '</text><text x="' + (W - pad.r + 12) + '" y="' + (ly[i] + 13) + '" fill="' + col + '" font-size="13">' + esc(st.scale === "px" ? money(arr[arr.length - 1]) : sgn(ch) + "%") + "</text>"); });
+    o.push('<text x="48" y="' + (H - 28) + '" fill="#74797c" font-size="13">' + esc("Andra Markets · Coin Metrics, CoinGecko · " + fmtD(today)) + "</text></svg>");
+    file(slug() + ".svg", new Blob([o.join("")], { type: "image/svg+xml" })); toast("Vector saved");
+  }
+  function csv() {
+    var a = window_().a, rows = ["date," + S.map(function (s) { return s.s + "_usd," + s.s + "_change_pct"; }).join(",")];
+    for (var i = 0; i < S[0].p.length; i++) rows.push(dayOf(a + i).toISOString().slice(0, 10) + "," + S.map(function (s) { return s.p[i].toPrecision(8) + "," + s.chg[i].toFixed(3); }).join(","));
+    file(slug() + ".csv", new Blob([rows.join("\n") + "\n"], { type: "text/csv" })); toast("Data saved");
+  }
+  function link() { var u = "https://andramarkets.com/crypto/compare/?c=" + st.picks.join(",") + "&r=" + st.range; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { toast("Link copied"); }, function () { toast(u); }); }
+  var btn = $("#expBtn"), menu = $("#expMenu");
+  function closeMenu() { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); }
+  btn.addEventListener("click", function () { menu.hidden = !menu.hidden; btn.setAttribute("aria-expanded", String(!menu.hidden)); });
+  menu.addEventListener("click", function (e) { var b = e.target.closest("[data-x]"); if (!b) return; closeMenu(); ({ png: png, svg: svg, csv: csv, link: link })[b.dataset.x](); });
+  document.addEventListener("click", function (e) { if (!e.target.closest(".exp")) closeMenu(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeMenu(); });
+
+  render();
+})();
+</script>
+</body>
+</html>

@@ -9,10 +9,47 @@ table of seats below it). Then the table of the hundred largest coins by market 
 """
 import datetime as dt
 import json
+import re
+
+from page_live_markets import slot as tv_slot
 
 MINUS = "−"
 SEATS_SHOWN = 12  # countries in the table of seats under the globe; the globe draws them all
 LEDE = "Where the coins trade, and what they are worth."
+
+
+# ---- TradingView, live (owner-approved sketch, 5 Dec 2026: docs/proposals/crypto-live.html) ------------------------
+# Prices carries TradingView's map of the coins, and Bitcoin and each coin a "Live" chart in candles (the tape of
+# coins under the header was taken out at the owner's request, 6 Dec 2026). Nothing of TradingView's loads until the
+# reader allows it in the cookie notice (assets/markets.js); until then every place of it is put away
+# (html:not(.ck-tv) .cs-tv in assets/markets.css). The build admits TradingView in a page's policy only where
+# assets/markets.js is (TV_MARK).
+
+def tv_symbol(c):
+    """TradingView's own index of a coin against the dollar (CRYPTO:ETHUSD), which it keeps for the large coins."""
+    return f"CRYPTO:{re.sub(r'[^A-Z0-9]', '', c['symbol'].upper())}USD"
+
+
+def cshell(site, body, base, scripts=(), head="", **kw):
+    """site.shell for a page of the group, with TradingView's script and sheet where the page holds one of its widgets."""
+    if 'data-tv="' in body:
+        scripts = ("markets-config.js", "markets.js") + tuple(scripts)
+        head += f'\n<link rel="stylesheet" href="{base}assets/markets.css?v={site.ver("markets.css")}">'
+    return site.shell(body=body, base=base, scripts=scripts, head=head, **kw)
+
+
+def tv_live(c, slot_id, cls="fr__panel"):
+    """Bitcoin's and a coin's "Live": TradingView's chart in candles, with the page's own range chips."""
+    if c.get("stable"):
+        return ""
+    ranges = "".join(f'<button type="button" class="chip" data-r="{r}" aria-pressed="{"true" if r == "1D" else "false"}">{t}</button>'
+                     for r, t in (("1D", "1D"), ("1M", "1M"), ("3M", "3M"), ("12M", "1Y"), ("60M", "5Y"), ("ALL", "All")))
+    head = (f'<div class="fr__ph"><h2 id="{slot_id}-h">Live</h2></div>' if cls else f'<h2 id="{slot_id}-h">Live</h2>')
+    return (f'<section class="{cls + " " if cls else ""}cs-tv cs-live" aria-labelledby="{slot_id}-h">{head}'
+            f'<div class="cs-live__in"><div class="dd__ctl cs-live__r"><div class="dd__cgroup"><span class="cl__glabel" id="{slot_id}-r">Range</span>'
+            f'<div class="filters dd__ranges" role="group" aria-labelledby="{slot_id}-r" data-tv-ranges="{slot_id}">{ranges}</div></div></div>'
+            + tv_slot("candles", f"{c['name']} in candles, live, from TradingView", f' id="{slot_id}" data-tv-symbol="{tv_symbol(c)}" data-tv-range="1D"')
+            + "</div></section>")
 
 
 def load(site):
@@ -50,9 +87,9 @@ def pages(site):
         body = """<main id="main" class="page cs-page"><div class="wrap"><header class="page__head"><h1 class="page__title">Crypto</h1>
 <p class="lede">""" + LEDE + """</p></header>
 <div class="dd__plot dd__plot--pending"><p class="dd__pending">Data pending</p></div></div></main>"""
-        out = {"crypto/": site.shell(title="Crypto: Andra Markets", desc="Where the coins trade, and what they are worth.",
+        out = {"crypto/": cshell(site, title="Crypto: Andra Markets", desc="Where the coins trade, and what they are worth.",
                                      body=body, home="../", base="../", path="crypto/")}
-        for path, title in ((TRADES, "Where it trades"), ("crypto/prices/", "Prices"), ("crypto/bitcoin/", "Bitcoin"), ("crypto/derivatives/", "Derivatives"), ("crypto/network/", "Network"), ("crypto/stablecoins/", "Stablecoins &amp; DeFi")):
+        for path, title in ((TRADES, "Where it trades"), ("crypto/prices/", "Prices"), (COMPARE, "Compare"), ("crypto/bitcoin/", "Bitcoin"), ("crypto/derivatives/", "Derivatives"), ("crypto/network/", "Network"), ("crypto/stablecoins/", "Stablecoins &amp; DeFi")):
             out[path] = pending(site, path, title)
         return out
     coins = d["coins"]
@@ -109,7 +146,7 @@ def pages(site):
     {more(site, TRADES, "../../")}
   </div>
 </main>"""
-    out = {TRADES: site.shell(
+    out = {TRADES: cshell(site, 
         title="Where crypto trades: Andra Markets",
         desc="Where the day's crypto trading is registered, country by country, on the real Earth.",
         body=body, home="../../", base="../../", path=TRADES, scripts=("crypto-globe.js",) if places else ())}
@@ -124,6 +161,7 @@ def pages(site):
     except ValueError:
         today = dt.date.today()
     out.update(coin_pages(site, d, hist, when, today))
+    out[COMPARE] = compare_page(site, d, hist, when, today)
     out["crypto/derivatives/"] = derivs_page(site, d, hist, load_derivs(site))
     out["crypto/network/"] = network_page(site, d, nw)
     out["crypto/stablecoins/"] = defi_page(site, d, load_defi(site))
@@ -170,13 +208,14 @@ def landing(site, d, when, trade, nw):
     </section>
   </div>
 </main>"""
-    return site.shell(title="Crypto: Andra Markets", desc="Where the coins trade, what they are worth and how their networks run.",
+    return cshell(site, title="Crypto: Andra Markets", desc="Where the coins trade, what they are worth and how their networks run.",
                       body=body, home="../", base="../", path="crypto/", scripts=("crypto-globe.js",))
 
 
 # ---- the other sections ------------------------------------------------------------------------------------------
 TRADES = "crypto/exchanges/"
-SECTIONS = ((TRADES, "Where it trades"), ("crypto/prices/", "Prices"), ("crypto/bitcoin/", "Bitcoin"), ("crypto/derivatives/", "Derivatives"), ("crypto/network/", "Network"), ("crypto/stablecoins/", "Stablecoins &amp; DeFi"))
+COMPARE = "crypto/compare/"
+SECTIONS = ((TRADES, "Where it trades"), ("crypto/prices/", "Prices"), (COMPARE, "Compare"), ("crypto/bitcoin/", "Bitcoin"), ("crypto/derivatives/", "Derivatives"), ("crypto/network/", "Network"), ("crypto/stablecoins/", "Stablecoins &amp; DeFi"))
 HALVINGS = (("2012-11-28", 210000), ("2016-07-09", 420000), ("2020-05-11", 630000), ("2024-04-20", 840000))
 MON = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
 
@@ -191,7 +230,7 @@ def pending(site, path, title):
     body = f"""<main id="main" class="page dd fr cs-page"><div class="wrap"><header class="page__head"><h1 class="page__title">{title}</h1>
 <p class="note__meta"><span>Data pending</span></p></header><div class="dd__plot dd__plot--pending"><p class="dd__pending">Data pending</p></div>
 {more(site, path, "../../")}</div></main>"""
-    return site.shell(title=f"{title}: Crypto: Andra Markets", desc=f"{title}, in Crypto.", body=body, home="../../", base="../../", path=path)
+    return cshell(site, title=f"{title}: Crypto: Andra Markets", desc=f"{title}, in Crypto.", body=body, home="../../", base="../../", path=path)
 
 
 def load_history(site):
@@ -250,7 +289,8 @@ def prices_page(site, d, when):
     trs = "".join(
         f'<tr id="c-{site.esc(c["id"])}"><td class="cs-rank">{i + 1}</td><th scope="row"><a class="cs-name" href="../../{coin_path(c)}">{site.esc(c["name"])}</a> <span class="cs-sym">{site.esc(c["symbol"])}</span>'
         f'{"<span class=cs-peg>pegged</span>" if c["stable"] else ""}</th><td class="cs-price">{money(c["price"])}</td><td class="cs-day">{move(c["day"])}</td><td class="cs-week">{move(c["week"])}</td>'
-        f'<td class="mk-sp"><canvas data-sp="{",".join(str(x) for x in c.get("spark") or [])}" aria-hidden="true"></canvas></td><td class="cs-cap">{big(c["cap"])}</td></tr>'
+        f'<td class="mk-sp"><canvas data-sp="{",".join(str(x) for x in c.get("spark") or [])}" aria-hidden="true"></canvas></td><td class="cs-cap">{big(c["cap"])}</td>'
+        f'<td class="cs-cmp"><a href="../compare/?c={"bitcoin,ethereum" if c["id"] == "bitcoin" else "bitcoin," + c["id"]}" aria-label="Compare {site.esc(c["name"])}">Compare</a></td></tr>'
         for i, c in enumerate(coins))
     free = [c for c in coins if not c["stable"] and c.get("day") is not None]
     up, down = sum(1 for c in free if round(c["day"], 1) > 0), sum(1 for c in free if round(c["day"], 1) < 0)
@@ -267,20 +307,22 @@ def prices_page(site, d, when):
       <p class="note__meta"><span>CoinGecko</span><span>Updated {when}</span><span>Refreshed at every deploy</span></p>
     </header>
     <div class="dd__main fr__main">
+      <section class="fr__panel cs-tv cs-map" aria-labelledby="mk-live-h"><div class="fr__ph"><h2 id="mk-live-h">Live</h2></div><p class="fr__intro">Every coin TradingView follows, each as large as its market value, in green or red by its change over 24 hours.</p>
+        {tv_slot("cryptomap", "The coins by market value, live, from TradingView")}</section>
       <section class="fr__panel" aria-labelledby="mk-market-h"><div class="fr__ph"><h2 id="mk-market-h">The market</h2></div><p class="fr__intro">The whole crypto market, {big(total)}, and who holds what share of it.</p>
         <div class="mk-bars">{bars}</div><p class="fr__src">CoinGecko, {when}: the market value of every coin it lists. Stablecoins are coins held to a currency (or to gold).</p></section>
       <section class="fr__panel mk-moves" aria-labelledby="mk-moves-h"><div class="fr__ph"><h2 id="mk-moves-h">Moves</h2></div><p class="fr__intro">The thirty largest coins over a day, a week, a month and a year. The deeper the tint, the larger the move against the others in its column.</p>
         <div class="dd__ctl" hidden><div class="dd__cgroup"><span class="cl__glabel" id="mk-show-l">Show</span><div class="filters dd__ranges" role="group" aria-labelledby="mk-show-l"><button type="button" class="chip" data-show="free" aria-pressed="true">Without stablecoins</button><button type="button" class="chip" data-show="all" aria-pressed="false">All</button></div></div></div>
         {heat}<p class="fr__src">CoinGecko, {when}. A day is the last 24 hours; a month 30 days; a year 365.</p></section>
       <section class="fr__panel" id="every-coin" aria-labelledby="mk-all-h"><div class="fr__ph"><h2 id="mk-all-h">Every coin</h2></div><p class="fr__intro">The hundred largest by market value. Wrapped, staked and bridged tokens are left out: each is another coin under a wrapper. "Pegged" marks a coin held to a currency or to gold.</p>
-        <div class="cs-scroll"><table class="cs-tab"><thead><tr><th scope="col"><span class="visually-hidden">Rank</span></th><th scope="col">Coin</th><th scope="col">Price</th><th scope="col">Day</th><th scope="col">Week</th><th scope="col" class="mk-sp">Last seven days</th><th scope="col">Market value</th></tr></thead><tbody>{trs}</tbody></table></div>
+        <div class="cs-scroll"><table class="cs-tab"><thead><tr><th scope="col"><span class="visually-hidden">Rank</span></th><th scope="col">Coin</th><th scope="col">Price</th><th scope="col">Day</th><th scope="col">Week</th><th scope="col" class="mk-sp">Last seven days</th><th scope="col">Market value</th><th scope="col" class="cs-cmp"><span class="visually-hidden">Compare</span></th></tr></thead><tbody>{trs}</tbody></table></div>
         <p class="fr__src">CoinGecko, {when}. Prices and changes in US dollars. The seven-day line is drawn on each coin's own scale. For information only. Not investment advice.</p></section>
       {more(site, "crypto/prices/", "../../")}
     </div>
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Latest</h2><ul class="kpi">{side}</ul><p class="report__src">CoinGecko, {when}.</p></aside>
   </div>
 </main>"""
-    return site.shell(title="Prices: Crypto: Andra Markets", desc=f"The hundred largest coins by market value, with their moves over a day, a week, a month and a year. Bitcoin at {money(btc['price'])}.",
+    return cshell(site, title="Prices: Crypto: Andra Markets", desc=f"The hundred largest coins by market value, with their moves over a day, a week, a month and a year. Bitcoin at {money(btc['price'])}.",
                       body=body, home="../../", base="../../", path="crypto/prices/", scripts=("crypto-prices.js",))
 
 
@@ -337,6 +379,7 @@ def bitcoin_page(site, d, h, mk=None):
       <p class="note__meta"><span>Coin Metrics, CoinGecko, mempool.space{", Yahoo Finance" if mk else ""}</span><span>Updated {when}</span><span>Refreshed at every deploy</span></p>
 {mk["race"] if mk else ""}    </header>
     <div class="dd__main fr__main btc">
+      {tv_live(btc, "btc-live")}
       <div class="fr__range dd__ctl" hidden><div class="dd__cgroup"><span class="cl__glabel" id="btc-range-l">Range</span>
         <div class="filters dd__ranges" role="group" aria-labelledby="btc-range-l">{"".join(f'<button type="button" class="chip" data-range="{r}" aria-pressed="{"true" if r == "Max" else "false"}">{r}</button>' for r in ("1M", "3M", "1Y", "4Y", "Max"))}</div></div>
         <div class="dd__cgroup"><span class="cl__glabel" id="btc-scale-l">Scale</span><div class="filters dd__ranges" role="group" aria-labelledby="btc-scale-l"><button type="button" class="chip" data-scale="lin" aria-pressed="true">Dollars</button><button type="button" class="chip" data-scale="log" aria-pressed="false">Log</button></div></div></div>
@@ -356,7 +399,7 @@ def bitcoin_page(site, d, h, mk=None):
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Latest</h2><ul class="kpi">{side}</ul><p class="report__src">CoinGecko, {when}; mempool.space for the block height.</p></aside>
   </div>
 </main>"""
-    return site.shell(title="Bitcoin: Crypto: Andra Markets", desc=f"Bitcoin at {money(btc['price'])}: its price every day since 2010, how far below its record it stands, its four halving cycles and every great fall.",
+    return cshell(site, title="Bitcoin: Crypto: Andra Markets", desc=f"Bitcoin at {money(btc['price'])}: its price every day since 2010, how far below its record it stands, its four halving cycles and every great fall.",
                       body=body, home="../../", base="../../", path="crypto/bitcoin/", scripts=("crypto-bitcoin.js",) + (("crypto-markets.js",) if mk else ()))
 
 
@@ -460,7 +503,7 @@ def coin_pages(site, d, btc_hist, when, today):
         if not rec:
             body = f"""<main id="main" class="page dd co cs-page"><div class="wrap"><header class="page__head"><p class="dd__crumbs"><a href="../">Crypto</a> <span aria-hidden="true">/</span> <a href="../prices/">Prices</a></p>
 <h1 class="page__title">{name}</h1><p class="note__meta"><span>{sym}</span><span>{money(c["price"])}</span><span>History pending</span></p></header>{more(site, path, "../../")}</div></main>"""
-            out[path] = site.shell(title=f"{c['name']}: Crypto: Andra Markets", desc=f"{c['name']} ({c['symbol']}), number {rank} by market value.", body=body, home="../../", base="../../", path=path)
+            out[path] = cshell(site, title=f"{c['name']}: Crypto: Andra Markets", desc=f"{c['name']} ({c['symbol']}), number {rank} by market value.", body=body, home="../../", base="../../", path=path)
             continue
         start, p = series_now(rec, c["price"], today)
         n = len(p)
@@ -623,9 +666,11 @@ def coin_pages(site, d, btc_hist, when, today):
       <h1 class="page__title">{name}</h1>{logo_html}
       <p class="co-quote">{quote}</p>
       <p class="lede">{site.esc(lede)}</p>
+      <p class="cs-cmp"><a href="../compare/?c=bitcoin,{c['id']}">Compare {name} with Bitcoin and others</a></p>
     </header>
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Key figures</h2><ul class="kpi">{side}</ul><p class="report__src">CoinGecko, {when}.</p></aside>
     <div class="page__body co__body dd__main btc">
+      {tv_live(c, "co-live", "")}
       <section aria-labelledby="cp-h"><h2 id="cp-h">Price</h2><p>{name} in US dollars, every day since {since}{"" if full else ", as far back as CoinGecko gives without a key"}.</p>
         <div class="fr__range dd__ctl" hidden><div class="dd__cgroup"><span class="cl__glabel" id="cr-l">Range</span><div class="filters dd__ranges" role="group" aria-labelledby="cr-l">{"".join(f'<button type="button" class="chip" data-range="{r}" aria-pressed="{"true" if r == "Max" else "false"}">{r}</button>' for r in ("1M", "3M", "1Y", "4Y", "Max"))}</div></div>
         <div class="dd__cgroup"><span class="cl__glabel" id="cs-l">Scale</span><div class="filters dd__ranges" role="group" aria-labelledby="cs-l"><button type="button" class="chip" data-scale="lin" aria-pressed="true">Dollars</button><button type="button" class="chip" data-scale="log" aria-pressed="false">Log</button></div></div></div>
@@ -657,7 +702,7 @@ def coin_pages(site, d, btc_hist, when, today):
     </div>
   </div>
 </main>"""
-        out[path] = site.shell(title=f"{c['name']} ({c['symbol']}): Crypto: Andra Markets",
+        out[path] = cshell(site, title=f"{c['name']} ({c['symbol']}): Crypto: Andra Markets",
                                desc=f"{c['name']} at {money(c['price'])}, number {rank} by market value: its price since {since}, its returns month by month, against Bitcoin and the other coins, its supply and every great fall.",
                                body=body, home="../../", base="../../", path=path, scripts=("crypto-bitcoin.js", "crypto-coin.js"))
         if logo:
@@ -666,6 +711,72 @@ def coin_pages(site, d, btc_hist, when, today):
             import shutil
             shutil.copyfile(logo, folder / f"logo{logo.suffix}")
     return out
+
+
+# ---- Compare (crypto/compare/; owner-approved sketch, 5 Dec 2026: "las 100 y 4 a la vez", and the chart to export) ----
+COMPARE_MAX = 4
+COMPARE_OPEN = ("bitcoin", "ethereum")
+
+
+def compare_page(site, d, hist, when, today):
+    """Up to four of the hundred, side by side from the same day, drawn by assets/crypto-compare.js. Each coin's daily
+    closes are a file of their own (crypto/compare/data/<id>.json), fetched only when the coin is chosen; the page
+    carries the list. The chart exports as an image (PNG, SVG), its data (CSV) and a link."""
+    folder = site.OUT / COMPARE / "data"
+    folder.mkdir(parents=True, exist_ok=True)
+    listed = []
+    for c in d["coins"]:
+        rec = ({"start": hist["start"], "p": hist["p"], "source": "Coin Metrics"} if c["id"] == "bitcoin" and hist
+               else None if c["id"] == "bitcoin" else load_coin(site, c["id"]))
+        if not rec:
+            continue
+        start, p = series_now(rec, c["price"], today)
+        (folder / f"{c['id']}.json").write_text(json.dumps({"s": start.isoformat(), "p": [float(f"{v:.6g}") for v in p]},
+                                                           separators=(",", ":")), encoding="utf-8")
+        listed.append({"id": c["id"], "n": c["name"], "s": c["symbol"], "t0": start.isoformat(), "peg": bool(c["stable"])})
+    open_ = [x for x in COMPARE_OPEN if any(c["id"] == x for c in listed)]
+    data = {"coins": listed, "open": open_, "max": COMPARE_MAX, "today": today.isoformat(), "when": when, "logo": "../../assets/andra-horse.png"}
+    ranges = "".join(f'<button type="button" class="chip" data-range="{r}" aria-pressed="{"true" if r == "1Y" else "false"}">{r}</button>' for r in ("1M", "3M", "1Y", "3Y", "5Y", "Max"))
+    body = f"""<main id="main" class="page dd cs-page cp">
+  <div class="wrap">
+    <header class="page__head">
+      <h1 class="page__title">Compare</h1>
+      <p class="lede">Up to four of the hundred largest coins, side by side, from the same day.</p>
+      <p class="note__meta"><span>Coin Metrics, CoinGecko</span><span>Updated {when}</span><span>Refreshed at every deploy</span></p>
+    </header>
+    <noscript><p class="dd__pending">Compare needs JavaScript. Each coin's own page has its figures.</p></noscript>
+    <div class="cp-app" hidden>
+      <div class="cp-pick" aria-label="Coins compared"></div>
+      <div class="cp-ctl">
+        <div class="cp-ctl__g">
+          <div class="dd__cgroup"><span class="cl__glabel" id="cp-range-l">Range</span><div class="filters dd__ranges" role="group" aria-labelledby="cp-range-l">{ranges}</div></div>
+          <div class="dd__cgroup"><span class="cl__glabel" id="cp-show-l">Show</span><div class="filters dd__ranges" role="group" aria-labelledby="cp-show-l"><button type="button" class="chip" data-show="chg" aria-pressed="true">Change</button><button type="button" class="chip" data-show="px" aria-pressed="false">Price</button></div></div>
+        </div>
+        <div class="cp-exp"><button type="button" class="cp-exp__b" aria-haspopup="true" aria-expanded="false" aria-controls="cp-exp-menu">Export <span aria-hidden="true">&darr;</span></button>
+          <ul class="cp-exp__m" id="cp-exp-menu" hidden>
+            <li><button type="button" data-x="png">Image (PNG)<small>The chart with its title, key, date and source</small></button></li>
+            <li><button type="button" data-x="svg">Vector (SVG)<small>For print or a slide, sharp at any size</small></button></li>
+            <li><button type="button" data-x="csv">Data (CSV)<small>Every day: each coin's price and its change</small></button></li>
+            <li><button type="button" data-x="link">Copy link<small>Opens these coins and this range</small></button></li>
+          </ul></div>
+      </div>
+      <div class="cp-plot"><canvas tabindex="0" aria-label="The coins compared. Use the left and right arrow keys to read a day; Shift for a month."></canvas></div>
+      <p class="cp-read" aria-live="polite"></p>
+      <p class="co-src cp-period"></p>
+      <div class="cp-cols">
+        <section aria-labelledby="cp-st-h"><h2 id="cp-st-h" class="cs-h">Over the range</h2><div class="cs-scroll"><table class="cs-tab cp-stats"></table></div>
+          <p class="co-src">Volatility: the daily moves over the range, as a yearly figure. Deepest fall: from a close to the lowest later close.</p></section>
+        <section aria-labelledby="cp-co-h"><h2 id="cp-co-h" class="cs-h">Moving together</h2><div class="cs-scroll"><table class="cs-tab cp-corr"></table></div>
+          <p class="co-src">Correlation of daily moves over the range: 1 moves as one, 0 has nothing to do with the other.</p></section>
+      </div>
+      <p class="cp-toast" role="status" hidden></p>
+    </div>
+    <script type="application/json" id="cp-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>
+    {more(site, COMPARE, "../../")}
+  </div>
+</main>"""
+    return cshell(site, title="Compare crypto: Andra Markets", desc="Compare up to four of the hundred largest coins from the same day: change, volatility, deepest fall and how they move together. Export the chart.",
+                  body=body, home="../../", base="../../", path=COMPARE, scripts=("crypto-compare.js",))
 
 
 def search_items(site):
@@ -929,7 +1040,7 @@ def derivs_page(site, d, hist, dv):
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Latest</h2><ul class="kpi">{side}</ul><p class="report__src">Deribit, {when}.</p></aside>
   </div>
 </main>"""
-    return site.shell(title="Derivatives: Crypto: Andra Markets", desc=f"Bitcoin's derivatives on Deribit: DVOL at {last_dvol:.0f}%, the perpetual's funding, the futures curve, the volatility smile and every option expiry with its max pain.",
+    return cshell(site, title="Derivatives: Crypto: Andra Markets", desc=f"Bitcoin's derivatives on Deribit: DVOL at {last_dvol:.0f}%, the perpetual's funding, the futures curve, the volatility smile and every option expiry with its max pain.",
                       body=body, home="../../", base="../../", path=path, scripts=("crypto-derivs.js",))
 
 
@@ -1030,7 +1141,7 @@ def network_page(site, d, nw):
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Latest</h2><ul class="kpi">{side}</ul><p class="report__src">mempool.space, {when}.</p></aside>
   </div>
 </main>"""
-    return site.shell(title="Network: Crypto: Andra Markets", desc=f"Bitcoin's network: {ln['node_count']:,} Lightning nodes on the Earth, a hashrate of {big(last)}, the next difficulty change, who mines, fees and the queue.",
+    return cshell(site, title="Network: Crypto: Andra Markets", desc=f"Bitcoin's network: {ln['node_count']:,} Lightning nodes on the Earth, a hashrate of {big(last)}, the next difficulty change, who mines, fees and the queue.",
                       body=body, home="../../", base="../../", path=path, scripts=("crypto-globe.js", "crypto-network.js"))
 
 
@@ -1121,5 +1232,5 @@ def defi_page(site, d, df):
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Latest</h2><ul class="kpi">{side}</ul><p class="report__src">DefiLlama, {when}.</p></aside>
   </div>
 </main>"""
-    return site.shell(title="Stablecoins & DeFi: Crypto: Andra Markets", desc=f"{big(supply)} of stablecoins: who issues them, what backs them and which blockchains carry them, and the {big(tvl_now)} locked in DeFi by chain and protocol.",
+    return cshell(site, title="Stablecoins & DeFi: Crypto: Andra Markets", desc=f"{big(supply)} of stablecoins: who issues them, what backs them and which blockchains carry them, and the {big(tvl_now)} locked in DeFi by chain and protocol.",
                       body=body, home="../../", base="../../", path=path, scripts=("crypto-defi.js",))

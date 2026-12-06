@@ -73,8 +73,11 @@
   // One widget: [TradingView's script name, its settings].
   var BUILD = {
     tape: function (el, th) {
+      // A slot may carry its own list (Crypto's tape: the largest coins), else the config's.
+      var own = el.getAttribute("data-tv-symbols"), list = CFG.tape;
+      if (own) { try { list = JSON.parse(own); } catch (e) { list = CFG.tape; } }
       return ["ticker-tape", {
-        symbols: CFG.tape.map(function (s) { return { proName: s[0], title: s[1] }; }),
+        symbols: list.map(function (s) { return { proName: s[0], title: s[1] }; }),
         showSymbolLogo: false, isTransparent: true, displayMode: "regular", colorTheme: th, locale: CFG.locale
       }];
     },
@@ -147,6 +150,30 @@
         upColor: t.up, downColor: t.down, borderUpColor: t.up, borderDownColor: t.down,
         wickUpColor: t.up, wickDownColor: t.down,
         dateRanges: ["1d|1", "1m|30", "3m|60", "12m|1D", "60m|1W", "all|1M"]
+      }];
+    },
+    // Crypto's Prices: TradingView's map of the coins, sized by market value, coloured by the day's
+    // change in its own red and green (the widget has no setting for them), on no ground of its own.
+    cryptomap: function (el, th) {
+      return ["crypto-coins-heatmap", {
+        dataSource: "Crypto", blockSize: "market_cap_calc", blockColor: "24h_close_change|5", colorTheme: th, locale: CFG.locale,
+        width: "100%", height: "100%", isTransparent: true, hasTopBar: false, isDataSetEnabled: false, isZoomEnabled: false,
+        hasSymbolTooltip: true, isMonoSize: false
+      }];
+    },
+    // Crypto's "Live" on Bitcoin and each coin (owner, 5 Dec 2026): candles in Your fund's green and red, no
+    // ground of its own so the site's sky shows through, the site's type and hairlines. The range is the page's
+    // own chips (data-tv-range); the widget's header and tabs are put away.
+    candles: function (el, th, t) {
+      var sym = el.getAttribute("data-tv-symbol"), r = el.getAttribute("data-tv-range") || "1D", G = "#16a354", R = "#d6303a";
+      return ["symbol-overview", {
+        symbols: [[sym + "|" + r]], colorTheme: th, isTransparent: true, backgroundColor: "rgba(0, 0, 0, 0)", locale: CFG.locale,
+        width: "100%", height: "100%", autosize: true, chartOnly: true, showVolume: false, hideDateRanges: true,
+        hideMarketStatus: true, hideSymbolLogo: true, scalePosition: "right", scaleMode: "Normal", fontFamily: t.font,
+        fontSize: "11", fontColor: t.ink2, noTimeScale: false, valuesTracking: "1", changeMode: "price-and-percent",
+        chartType: "candlesticks", gridLineColor: t.grid, lineWidth: 1,
+        upColor: G, downColor: R, borderUpColor: G, borderDownColor: R, wickUpColor: G, wickDownColor: R,
+        dateRanges: ["1d|15", "1m|60", "3m|240", "12m|1D", "60m|1W", "all|1M"]
       }];
     },
     heatmap: function (el, th) {
@@ -409,6 +436,20 @@
       group.appendChild(chip);
     });
     group.hidden = false;
+  });
+
+  // Chips that set a slot's range (Crypto's "Live"): data-tv-ranges names the slot; each button its data-r.
+  [].forEach.call(document.querySelectorAll("[data-tv-ranges]"), function (group) {
+    var target = document.getElementById(group.getAttribute("data-tv-ranges"));
+    if (!target) return;
+    [].forEach.call(group.querySelectorAll("button[data-r]"), function (b) {
+      b.addEventListener("click", function () {
+        if (target.getAttribute("data-tv-range") === b.getAttribute("data-r")) return;
+        [].forEach.call(group.querySelectorAll("button[data-r]"), function (c) { c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
+        target.setAttribute("data-tv-range", b.getAttribute("data-r"));
+        if (target.classList.contains("is-mounted")) mount(target);
+      });
+    });
   });
 
   // The symbol the reader chose: the chart and every slot that follows it (data-tv-follow) are
