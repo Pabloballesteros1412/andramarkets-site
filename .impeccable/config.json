@@ -125,6 +125,24 @@
         ],
         "createdAt": "2026-12-06T12:07:26.336Z",
         "reason": "House style per DESIGN.md (owner-approved 11 Nov 2026): no boxes, text sits flush on hairline rules"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "docs/proposals/careers-five.html"
+        ],
+        "createdAt": "2026-12-06T12:19:09.279Z",
+        "reason": "Measured in Chromium: no rendered text in the mock's main under 11px; the flags come from the site's own shell markup and styles included in this generated mock"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "docs/proposals/careers-five.html"
+        ],
+        "createdAt": "2026-12-06T12:19:09.292Z",
+        "reason": "No pulse animation runs in the mock (checked in Chromium); the match is the site's own shell included in this generated mock"
       }
     ]
   },

@@ -94,7 +94,7 @@ CSS = """
 .k5-steps{list-style:none;padding:0;margin:0;counter-reset:k5}
 .k5-step{display:grid;grid-template-columns:3rem 1fr;gap:0 8px;padding:0 0 52px}
 .k5-step::before{counter-increment:k5;content:counter(k5,decimal-leading-zero);font-size:.8125rem;color:var(--ink-3);font-variant-numeric:tabular-nums;padding-top:3px}
-.k5 .k5-step h3{font-size:1.25rem;font-weight:600!important;letter-spacing:-.02em;margin:0}
+.k5 .k5-step .k5-step__t{font-size:1.25rem;font-weight:600!important;letter-spacing:-.02em;margin:0}
 .k5-step__why{color:var(--ink-2);margin:6px 0 16px}
 .k5-step .k5-f{grid-column:2}
 .k5-checks{grid-column:2;display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px;font-size:.8125rem;color:var(--ink-3)}
@@ -184,7 +184,7 @@ def pitch_steps():
     out = ""
     for title, why, text, checks in PITCH:
         rows = max(2, text.count("\n") + 2)
-        out += (f'<li class="k5-step"><div><h3>{site.esc(title)}</h3><p class="k5-step__why">{site.esc(why)}</p></div>'
+        out += (f'<li class="k5-step"><div><h2 class="k5-step__t">{site.esc(title)}</h2><p class="k5-step__why">{site.esc(why)}</p></div>'
                 f'<label class="k5-f"><span class="visually-hidden">{site.esc(title)}</span>'
                 f'<textarea rows="{rows}" data-pitch>{site.esc(text)}</textarea></label>'
                 f'<p class="k5-checks">{"".join(f"<span class=ok>{site.esc(c)}</span>" for c in checks)}</p></li>')
