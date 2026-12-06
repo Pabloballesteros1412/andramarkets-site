@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liquidations: Crypto: Andra Markets (mock)</title>
+<meta name="description" content="Network, in Crypto.">
+<meta name="theme-color" content="#000000">
+<script>(function(){var t='dark';document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#000000'})();try{if(localStorage.getItem('andra-session'))document.documentElement.classList.add('signed')}catch(e){}try{var c=JSON.parse(localStorage.getItem('andra-consent'));if(c&&c.tv&&Date.now()-c.at<31536e6)document.documentElement.classList.add('ck-tv')}catch(e){}</script>
+<script>(function(){try{var a=+sessionStorage.getItem('andra-arrive');sessionStorage.removeItem('andra-arrive');if(a&&Date.now()-a<8000&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('arrive')}catch(e){}})();addEventListener('pagereveal',function(e){var v=e.viewTransition;if(!v)return;v.ready.catch(function(){});v.types.add('enter');var n=null;try{n=JSON.parse(sessionStorage.getItem('andra-move'));sessionStorage.removeItem('andra-move')}catch(x){}if(!n||!(Date.now()-n.at<8000))return;if(n.back)v.types.add('back');var h=n.menu&&document.querySelector('main .page__title');if(h&&h.offsetHeight&&h.offsetHeight<parseFloat(getComputedStyle(h).fontSize)*1.5)v.types.add('menu')});</script>
+<style>@media (prefers-reduced-motion: no-preference){@view-transition{navigation:auto;types:section}}</style>
+<link rel="expect" href="#main" blocking="render">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Andra Markets">
+<meta property="og:title" content="Network: Crypto: Andra Markets">
+<meta property="og:description" content="Network, in Crypto.">
+<meta property="og:image" content="../../assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Andra Markets engraved horse beside the line Markets, on the record.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=2cbb322e2a"><link rel="stylesheet" href="../../assets/theme.css?v=9a8048aa5a">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"a[href$=\".pdf\"], a[download], a[target]"}}]},"eagerness":"moderate"}]}</script>
+<style>
+.cx .num,.cx td{font-variant-numeric:tabular-nums}
+.cx .up{color:var(--up-text)}.cx .dn{color:var(--down-text)}
+.cx .bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:22px}
+.cx .bar .sp{flex:1}
+.cx .bar .filters{margin:0}
+.live-dot{display:inline-flex;align-items:center;gap:8px;font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.live-dot i{width:7px;height:7px;border-radius:50%;background:var(--ink);animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{50%{opacity:.25}}
+.paused .live-dot i{animation:none;opacity:.35}
+.cx .src{font-size:.8125rem;color:var(--ink-3);margin-top:12px}
+.cx .key{display:flex;gap:18px;font-size:.8125rem;color:var(--ink-2)}
+.cx .key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:0}
+@media (prefers-reduced-motion:reduce){.live-dot i,.feed li{animation:none}}
+/* 1. The pulse */
+.pu-top{display:grid;grid-template-columns:auto 1fr;gap:28px 56px;align-items:end;margin-top:34px}
+.pu-clock b{display:block;font-size:clamp(3.5rem,9vw,6.5rem);font-weight:800;letter-spacing:-.05em;line-height:.9}
+.pu-clock span{font-size:.875rem;color:var(--ink-2)}
+.pu-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule)}
+.pu-stats div{padding:12px 16px 0 0}
+.pu-stats dt{font-size:.8125rem;color:var(--ink-2)}
+.pu-stats dd{margin:2px 0 0;font-size:1.375rem;font-weight:500;letter-spacing:-.01em}
+.stage{position:relative;margin-top:26px}
+.stage canvas{display:block;width:100%;cursor:crosshair}
+#pulse{height:min(68vh,600px);min-height:440px}
+.pu-news{min-height:28px;margin-top:12px;font-size:.9375rem;color:var(--ink-2);transition:opacity .6s}
+.pu-news b{color:var(--ink);font-weight:600}
+.read{min-height:24px;margin-top:6px;font-size:.875rem;color:var(--ink-2)}
+.read b{color:var(--ink);font-weight:500}
+@media (max-width:820px){.pu-top{grid-template-columns:1fr}.pu-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.pu-stats div{padding-bottom:10px}}
+
+/* 2. Liquidations */
+.lq-top{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--rule);margin-top:34px}
+.lq-top div{padding:12px 16px 0 0}
+.lq-top dt{font-size:.8125rem;color:var(--ink-2)}
+.lq-top dd{margin:2px 0 0;font-size:1.375rem;font-weight:500}
+.lq{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:0 36px;margin-top:22px}
+#liq{height:min(64vh,560px);min-height:420px}
+.feed{border-top:1px solid var(--rule-strong);font-size:.875rem;align-self:start}
+.feed h3{font-size:.9375rem;font-weight:600;padding:10px 0 8px}
+.feed ol{list-style:none;margin:0;padding:0;height:min(58vh,500px);overflow:hidden;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.feed li{display:grid;grid-template-columns:62px 42px 58px 1fr;gap:8px;padding:7px 0;border-top:1px solid var(--rule);animation:in .5s cubic-bezier(.2,.8,.2,1)}
+.feed li .t{color:var(--ink-3)}
+.feed li .v{text-align:right}
+.feed li.big{font-weight:600}
+.sd::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.sd--L::before{background:#ffb048}.sd--S::before{background:#8fc8ff}
+@keyframes in{from{opacity:0;transform:translateY(-8px)}}
+.key{display:flex;gap:18px;font-size:.8125rem;color:var(--ink-2)}
+.key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:0}
+@media (max-width:900px){.lq{grid-template-columns:1fr}.feed ol{height:300px}.lq-top{grid-template-columns:repeat(2,minmax(0,1fr))}.lq-top div:last-child{grid-column:1/-1}.lq-top div{padding-bottom:10px}}
+@media (prefers-reduced-motion:reduce){.live-dot i,.feed li{animation:none}}
+</style><style>.cx-mock{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);border:1px dashed var(--rule-strong);display:inline-block;padding:3px 8px;margin:0 0 18px}</style>
+</head>
+<body data-base="../../" data-ga="G-WCE2TNGWQR" class="has-scene">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-warning-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/></symbol><symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol><symbol id="i-arrow-up-right" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol><symbol id="i-list" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol><symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol><symbol id="i-magnifying-glass" viewBox="0 0 256 256"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol><symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-link" viewBox="0 0 256 256"><path d="M240,88.23a54.43,54.43,0,0,1-16,37L189.25,160a54.27,54.27,0,0,1-38.63,16h-.05A54.63,54.63,0,0,1,96,119.84a8,8,0,0,1,16,.45A38.62,38.62,0,0,0,150.58,160h0a38.39,38.39,0,0,0,27.31-11.31l34.75-34.75a38.63,38.63,0,0,0-54.63-54.63l-11,11A8,8,0,0,1,135.7,59l11-11A54.65,54.65,0,0,1,224,48,54.86,54.86,0,0,1,240,88.23ZM109,185.66l-11,11A38.41,38.41,0,0,1,70.6,208h0a38.63,38.63,0,0,1-27.29-65.94L78,107.31A38.63,38.63,0,0,1,144,135.71a8,8,0,0,0,16,.45A54.86,54.86,0,0,0,144,96a54.65,54.65,0,0,0-77.27,0L32,130.75A54.62,54.62,0,0,0,70.56,224h0a54.28,54.28,0,0,0,38.64-16l11-11A8,8,0,0,0,109,185.66Z"/></symbol><symbol id="i-pause" viewBox="0 0 256 256"><path d="M72,40h32a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H72a8,8,0,0,1-8-8V48A8,8,0,0,1,72,40Zm80,0h32a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H152a8,8,0,0,1-8-8V48A8,8,0,0,1,152,40Z"/></symbol><symbol id="i-play" viewBox="0 0 256 256"><path d="M72,39.9V216.1a8,8,0,0,0,12.2,6.8l141-88.1a8,8,0,0,0,0-13.6l-141-88.1A8,8,0,0,0,72,39.9Z"/></symbol><symbol id="i-caret-down" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-envelope-simple" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol><symbol id="i-linkedin-logo" viewBox="0 0 256 256"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></symbol><symbol id="i-tiktok-logo" viewBox="0 0 256 256"><path d="M224,72a48.05,48.05,0,0,1-48-48,8,8,0,0,0-8-8H128a8,8,0,0,0-8,8V156a20,20,0,1,1-28.57-18.08A8,8,0,0,0,96,130.69V88a8,8,0,0,0-9.4-7.88C50.91,86.48,24,119.1,24,156a76,76,0,0,0,152,0V116.29A103.25,103.25,0,0,0,224,128a8,8,0,0,0,8-8V80A8,8,0,0,0,224,72Zm-8,39.64a87.19,87.19,0,0,1-43.33-16.15A8,8,0,0,0,160,102v54a60,60,0,0,1-120,0c0-25.9,16.64-49.13,40-57.6v27.67A36,36,0,1,0,136,156V32h24.5A64.14,64.14,0,0,0,216,87.5Z"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand__mark"><img class="brand__mark--light" src="../../assets/andra-mark-light.png" alt="" width="140" height="160" loading="lazy"><img class="brand__mark--dark" src="../../assets/andra-mark-dark.png" alt="" width="140" height="160"></span>
+      <a class="brand__name" href="../../" aria-label="Andra Markets, home">Andra Markets</a>
+    </div>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <div class="nav__group"><a class="nav__btn" href="../../markets/">Markets</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../research-map/">Research</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../hedge-fund-data/">Hedge Fund Data</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../tools-map/">Tools</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../crypto/">Crypto</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../careers/">Careers</a></div>
+    </nav>
+    <button class="search-btn" type="button" aria-haspopup="dialog" aria-label="Search Andra Markets" hidden>
+      <svg class="icon" aria-hidden="true"><use href="#i-magnifying-glass"/></svg><span>Search</span>
+    </button>
+    
+    <a class="btn btn--sm btn--ghost contact-btn" href="../../contact/">Contact us</a>
+    <a class="btn btn--sm btn--ghost contact-btn" href="../../account/"><span class="acct-out">Sign in</span><span class="acct-in">Account</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg class="icon" aria-hidden="true"><use href="#i-list"/></svg><span>Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="page dd cs-page cx"><div class="wrap">
+<p class="cx-mock">Mock · Liquidations as it would sit in the site · every figure simulated</p>
+<header class="page__head dd__head"><h1 class="page__title">Forced out</h1>
+<p class="lede">Traders who borrowed to bet are closed out by the exchange when the price moves against them. Each drop is one of them, the moment it happens, as large as the bet.</p>
+<p class="note__meta"><span>Binance futures</span><span>Live</span><span>No cookies</span></p></header>
+
+    
+
+    <dl class="lq-top">
+      <div><dt>Longs closed, last 5 min</dt><dd class="num" id="lq-long">—</dd></div>
+      <div><dt>Shorts closed, last 5 min</dt><dd class="num" id="lq-short">—</dd></div>
+      <div><dt>Largest</dt><dd class="num" id="lq-big">—</dd></div>
+      <div><dt>Pace, last minute</dt><dd class="num" id="lq-pace">—</dd></div>
+      <div><dt>Bitcoin</dt><dd class="num" id="lq-px">—</dd></div>
+    </dl>
+
+    <div class="bar">
+      <span class="live-dot" id="lq-live"><i></i>Live</span>
+      <div class="filters dd__ranges" role="group" aria-label="Coin"><button type="button" class="chip" aria-pressed="true" data-c="all">All</button><button type="button" class="chip" aria-pressed="false" data-c="BTC">BTC</button><button type="button" class="chip" aria-pressed="false" data-c="ETH">ETH</button><button type="button" class="chip" aria-pressed="false" data-c="SOL">SOL</button><button type="button" class="chip" aria-pressed="false" data-c="other">Others</button></div>
+      <span class="sp"></span>
+      <span class="key"><span><i style="background:#ffb048"></i>Longs (bet on a rise)</span><span><i style="background:#8fc8ff"></i>Shorts (bet on a fall)</span></span>
+      <button class="btn btn--ghost btn--sm" id="lq-crash" type="button">Simulate a cascade</button>
+    </div>
+
+    <div class="lq">
+      <div class="stage" style="margin-top:14px"><canvas id="liq" aria-label="Liquidations over the last five minutes, simulated"></canvas>
+        <p class="read" id="lq-read">Point at a drop to read it.</p></div>
+      <div class="feed"><h3>As they happen</h3><ol id="lq-feed" aria-live="off"></ol></div>
+    </div>
+    <p class="src">Source: Binance futures, live; it reports at most the largest closure of each contract every second, so the true total is higher. Bitcoin's price is Binance's.</p>
+  
+<nav class="cs-more" aria-label="Crypto"><span class="cs-more__k">In Crypto</span> <a href="../../crypto/exchanges/">Where it trades</a> · <a href="../../crypto/prices/">Prices</a> · <a href="../../crypto/compare/">Compare</a> · <a href="../../crypto/bitcoin/">Bitcoin</a> · <a href="../../crypto/pulse/">Pulse</a> · <span aria-current="page">Liquidations</span> · <a href="../../crypto/derivatives/">Derivatives</a> · <a href="../../crypto/network/">Network</a> · <a href="../../crypto/stablecoins/">Stablecoins &amp; DeFi</a></nav></div></main>
+
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="foot__brand">
+      <a class="brand" href="../../" aria-label="Andra Markets, home">
+        <span class="brand__mark"><img class="brand__mark--light" src="../../assets/andra-mark-light.png" alt="" width="140" height="160" loading="lazy"><img class="brand__mark--dark" src="../../assets/andra-mark-dark.png" alt="" width="140" height="160" loading="lazy"></span>
+        <span class="brand__name">Andra Markets</span>
+      </a>
+      <p>Research on US and global markets.</p>
+      <a class="btn btn--sm btn--ghost foot__contact" href="../../contact/">Contact us</a>
+      <a class="btn btn--sm btn--ghost foot__contact" href="../../account/"><span class="acct-out">Sign in</span><span class="acct-in">Account</span></a>
+    </div>
+    <nav class="foot__nav foot__nav--groups" aria-label="Footer">
+      <div class="foot__group"><p class="foot__gt">Markets</p><a href="../../markets/">All markets</a></div>
+      <div class="foot__group"><p class="foot__gt">Research</p><a href="../../research-map/">All research</a></div>
+      <div class="foot__group"><p class="foot__gt">Hedge Fund Data</p><a href="../../hedge-fund-data/">All eight screens</a></div>
+      <div class="foot__group"><p class="foot__gt">Tools</p><a href="../../tools-map/">All tools</a></div>
+      <div class="foot__group"><p class="foot__gt">Crypto</p><a href="../../crypto/exchanges/">Where it trades</a><a href="../../crypto/prices/">Prices</a><a href="../../crypto/compare/">Compare</a><a href="../../crypto/bitcoin/">Bitcoin</a><a href="../../crypto/pulse/">Pulse</a><a href="../../crypto/liquidations/">Liquidations</a><a href="../../crypto/derivatives/">Derivatives</a><a href="../../crypto/network/">Network</a><a href="../../crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>
+      <div class="foot__group"><p class="foot__gt">Careers</p><a href="../../careers/">All of Careers</a></div>
+      <div class="foot__group"><p class="foot__gt">Andra Markets</p><a href="../../methodology/">Methodology</a><a href="../../sources/">Data sources</a><a href="../../legal/">Legal notice</a><a href="../../privacy/">Privacy and cookies</a><a href="../../privacy/#storage" data-ck-open>Cookie settings</a></div>
+    </nav>
+    <ul class="foot__social" aria-label="Andra Markets on social media">
+      <li><a href="https://www.linkedin.com/company/andramarkets/" rel="me"><svg class="icon" aria-hidden="true"><use href="#i-linkedin-logo"/></svg>LinkedIn</a></li>
+      <li><a href="https://www.tiktok.com/@andramarkets" rel="me"><svg class="icon" aria-hidden="true"><use href="#i-tiktok-logo"/></svg>TikTok</a></li>
+    </ul>
+    <div class="foot__legal">
+      <span>&copy; 2026 Andra Markets</span>
+      <span><a href="../../legal/">For information only. Not investment advice.</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/consent.js?v=38091ecb02" defer></script><script src="../../assets/site.js?v=b0e5e33310" defer></script><script src="../../assets/space.js?v=955bf487d0" defer></script>
+<script>
+(() => {
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const INK = "242,243,243", AMB = "255,176,72", ICE = "143,200,255", LONG = "255,176,72", SHORT = "143,200,255";
+// a transaction's light: cold and faint at the cheapest fees, amber in the middle, near white at the dearest
+const FEEC = [[0, [120, 132, 150], .38], [.55, [255, 176, 72], .8], [.85, [255, 217, 154], .95], [1, [255, 244, 228], 1]];
+function feeCol(q) { for (let i = 1; i < FEEC.length; i++) if (q <= FEEC[i][0]) { const [a, ca, aa] = FEEC[i - 1], [b, cb, ab] = FEEC[i], k = (q - a) / (b - a); return [ca.map((v, j) => Math.round(lerp(v, cb[j], k))).join(","), lerp(aa, ab, k)]; } return [FEEC[3][1].join(","), 1]; }
+const rnd = Math.random, lerp = (a, b, t) => a + (b - a) * t, ease = t => 1 - Math.pow(1 - t, 3);
+const ln = (m, s) => Math.exp(Math.log(m) + s * Math.sqrt(-2 * Math.log(rnd() || 1e-9)) * Math.cos(6.283 * rnd()));
+const gauss = () => Math.sqrt(-2 * Math.log(rnd() || 1e-9)) * Math.cos(6.283 * rnd());
+const fmt = n => n.toLocaleString("en-US");
+const usd = v => v >= 1e6 ? "$" + (v / 1e6).toFixed(2) + "M" : v >= 1e3 ? "$" + (v / 1e3).toFixed(1) + "K" : "$" + Math.round(v);
+function tag(x, lines, px, py, align) {
+  x.save(); x.textAlign = align || "left"; x.shadowColor = "rgba(0,0,0,.95)"; x.shadowBlur = 8;
+  lines.forEach(([txt, font, col], i) => { x.font = font; x.fillStyle = col; x.fillText(txt, px, py + i * 17); x.fillText(txt, px, py + i * 17); });
+  x.restore();
+}
+function fit(c) {
+  const d = Math.min(2, devicePixelRatio || 1), r = c.getBoundingClientRect();
+  c.width = Math.round(r.width * d); c.height = Math.round(r.height * d);
+  const x = c.getContext("2d"); x.setTransform(d, 0, 0, d, 0, 0); return {x, w: r.width, h: r.height};
+}
+
+/* ---------------- 2. Liquidations ---------------- */
+const Q = {c: document.getElementById("liq"), ev: [], px: [], price: 98420, filter: "all", crash: 0, hover: null};
+const WIN = 300000, COINS = [["BTC", .46], ["ETH", .24], ["SOL", .12], ["XRP", .05], ["DOGE", .05], ["BNB", .03], ["SUI", .03], ["PEPE", .02]];
+const EX = ["Binance"];
+function coin() { let r = rnd(); for (const [c, p] of COINS) { if ((r -= p) < 0) return c; } return "BTC"; }
+const t0 = performance.now();
+// five minutes of history so the chart is full from the start
+(function seed() {
+  let p = 98420, mom = 0;
+  for (let t = t0 - WIN; t <= t0; t += 1000) {
+    mom = mom * .96 + gauss() * .00025; p *= 1 + mom * .3 + gauss() * .00018; Q.px.push({t, p});
+    const n = rnd() < .55 ? 1 : 0;
+    for (let i = 0; i < n; i++) addLiq(t, p, mom, true);
+  }
+  Q.price = p; Q.mom = mom;
+})();
+function addLiq(t, p, mom, quiet) {
+  const longBias = .5 - Math.max(-.4, Math.min(.4, mom * 900)) + (Q.crash > 0 ? .4 : 0);
+  const side = rnd() < Math.min(.96, longBias) ? "L" : "S";
+  const v = Math.min(9e6, ln(Q.crash > 0 ? 42000 : 9000, 1.35));
+  const e = {t, p: p * (1 + gauss() * .0004), side, v, c: coin(), x: EX[0], born: quiet ? t - 2000 : t};
+  Q.ev.push(e);
+  if (!quiet) feed(e);
+}
+const FEED = document.getElementById("lq-feed");
+function feed(e) {
+  if (!pass(e)) return;
+  const d = new Date(), li = document.createElement("li");
+  if (e.v >= 1e6) li.className = "big";
+  li.innerHTML = `<span class="t num">${d.toTimeString().slice(0, 8)}</span><span>${e.c}</span><span class="sd sd--${e.side}">${e.side === "L" ? "Long" : "Short"}</span><span class="v num">${usd(e.v)}</span>`;
+  FEED.prepend(li); while (FEED.children.length > 40) FEED.lastChild.remove();
+}
+const pass = e => Q.filter === "all" || (Q.filter === "other" ? !["BTC", "ETH", "SOL"].includes(e.c) : e.c === Q.filter);
+let qAcc = 0;
+function liqStep(now, dt) {
+  qAcc += dt;
+  while (qAcc >= 1000) {
+    qAcc -= 1000;
+    if (Q.crash > 0) { Q.mom = Q.mom * .9 - .0012; Q.crash--; } else Q.mom = Q.mom * .96 + gauss() * .00025;
+    Q.price *= 1 + Q.mom * .3 + gauss() * .00018;
+    const t = now - qAcc; Q.px.push({t, p: Q.price});
+  }
+  const rate = Q.crash > 0 ? .014 : .0009;
+  if (rnd() < rate * dt) addLiq(now, Q.price, Q.mom, false);
+  Q.px = Q.px.filter(o => now - o.t < WIN + 4000); Q.ev = Q.ev.filter(o => now - o.t < WIN + 4000);
+}
+function liqDraw(now) {
+  const {x, w, h} = Q.g; x.clearRect(0, 0, w, h);
+  const top = 30, histH = 90, bot = h - histH - 30, R = w - 96;
+  const vis = Q.px.filter(o => now - o.t < WIN);
+  let lo = Infinity, hi = -Infinity; for (const o of vis) { lo = Math.min(lo, o.p); hi = Math.max(hi, o.p); }
+  const pad = (hi - lo) * .25 + 40; lo -= pad; hi += pad;
+  const X = t => R - (now - t) / WIN * R, Y = p => bot - (p - lo) / (hi - lo) * (bot - top);
+  // grid and price scale
+  x.font = "12px Inter, sans-serif"; x.textAlign = "left";
+  const step = Math.pow(10, Math.floor(Math.log10((hi - lo) / 3))); const st = (hi - lo) / step > 6 ? step * 2 : step;
+  for (let v = Math.ceil(lo / st) * st; v < hi; v += st) { const y = Y(v); x.fillStyle = `rgba(${INK},.08)`; x.fillRect(0, y, R, 1); }
+  for (let m = 1; m <= 4; m++) { const xx = X(now - m * 60000); x.fillStyle = `rgba(${INK},.45)`; x.textAlign = "center"; x.fillText(`−${m} min`, xx, h - 8); }
+  x.textAlign = "left"; x.fillText("now", R + 8, h - 8);
+  // the price, a line of light
+  x.beginPath(); vis.forEach((o, i) => i ? x.lineTo(X(o.t), Y(o.p)) : x.moveTo(X(o.t), Y(o.p)));
+  for (const [lw, a] of [[9, .04], [4, .1], [1.6, 1]]) { x.strokeStyle = `rgba(${INK},${a})`; x.lineWidth = lw; x.stroke(); }
+  const last = vis[vis.length - 1];
+  if (last) { x.fillStyle = `rgb(${INK})`; x.beginPath(); x.arc(X(last.t), Y(last.p), 3.5, 0, 6.29); x.fill(); }
+  // the drops
+  let sumL = 0, sumS = 0, big = null; const bins = {}, bigs = [];
+  for (const e of Q.ev) {
+    if (now - e.t > WIN || !pass(e)) continue;
+    if (e.side === "L") sumL += e.v; else sumS += e.v;
+    if (!big || e.v > big.v) big = e;
+    const b = Math.floor((now - e.t) / 10000); bins[b] = bins[b] || {L: 0, S: 0}; bins[b][e.side] += e.v;
+    const r = Math.max(2, Math.min(18, Math.sqrt(e.v) / 40));
+    let y = Y(e.p), k = Math.min(1, (now - e.born) / 700);
+    if (!RM && k < 1) y = lerp(e.side === "L" ? top - 30 : top - 30, y, ease(k));
+    const col = e.side === "L" ? LONG : SHORT;
+    const xx = Math.min(R - r, X(e.t)); e.sx = xx; e.sy = y; e.r = r;
+    // a clean bubble: a faint fill, a fine rim and a bright core; overlaps stay legible instead of burning white
+    x.fillStyle = `rgba(${col},${e === Q.hover ? .3 : .09})`; x.beginPath(); x.arc(xx, y, r, 0, 6.29); x.fill();
+    x.strokeStyle = `rgba(${col},${e === Q.hover ? 1 : .55})`; x.lineWidth = 1; x.stroke();
+    x.fillStyle = `rgb(${col})`; x.beginPath(); x.arc(xx, y, 1.6, 0, 6.29); x.fill();
+
+    const kb = (now - e.born) / 1800;
+    if (!RM && e.v >= 1e6 && kb > 0 && kb < 1) { x.strokeStyle = `rgba(${col},${.35 * (1 - kb)})`; x.lineWidth = 1; x.beginPath(); x.arc(xx, y, r + kb * 46, 0, 6.29); x.stroke(); }
+    if (e.v >= 1e6) bigs.push({e, xx, y, r});
+  }
+  // the largest closures named, three at most, never on top of one another
+  bigs.sort((a, b) => b.e.v - a.e.v).reduce((o, b) => { if (o.length < 3 && o.every(q => Math.abs(q.xx - b.xx) > 90 || Math.abs(q.y - b.y) > 26)) o.push(b); return o; }, [])
+    .forEach(b => tag(x, [[`${usd(b.e.v)} ${b.e.c}`, "600 12px Inter, sans-serif", `rgb(${INK})`]], Math.min(R - 40, b.xx), b.y - b.r - 8, "center"));
+  // where the price stood when they were closed: a profile at the right, under the scale
+  const NB = 24, prof = Array.from({length: NB}, () => ({L: 0, S: 0}));
+  for (const e of Q.ev) { if (now - e.t > WIN || !pass(e)) continue; const b = Math.max(0, Math.min(NB - 1, Math.floor((e.p - lo) / (hi - lo) * NB))); prof[b][e.side] += e.v; }
+  const pm = Math.max(1, ...prof.map(b => Math.sqrt(b.L + b.S))), bh = (bot - top) / NB;
+  prof.forEach((b, i) => { const y = bot - (i + 1) * bh, wl = Math.sqrt(b.L + b.S) / pm * 64, wL = (b.L + b.S) ? wl * b.L / (b.L + b.S) : 0;
+    const yy = y + bh / 2 - 1; x.fillStyle = `rgba(${LONG},.55)`; x.fillRect(R + 4, yy, wL, 2); x.fillStyle = `rgba(${SHORT},.55)`; x.fillRect(R + 4 + wL, yy, wl - wL, 2); });
+  for (let v = Math.ceil(lo / st) * st; v < hi; v += st) tag(x, [["$" + fmt(Math.round(v)), "12px Inter, sans-serif", `rgba(${INK},.6)`]], R + 8, Y(v) + 4);
+  // a cascade, named while it lasts
+  let c30 = {L: 0, S: 0}, m1 = 0, all = 0;
+  for (const e of Q.ev) { if (!pass(e)) continue; const age = now - e.t; if (age < 30000) c30[e.side] += e.v; if (age < 60000) m1 += e.v; if (age < WIN) all += e.v; }
+  const cs = c30.L > c30.S ? "L" : "S", cv = c30[cs];
+  if (cv > 4e6) tag(x, [["Cascade", "700 15px Inter, sans-serif", `rgb(${INK})`], [`${usd(cv)} of ${cs === "L" ? "longs" : "shorts"} closed in 30 seconds`, "13px Inter, sans-serif", `rgba(${INK},.8)`]], 4, top + 6);
+  const pace = all ? m1 / (all / 5) : 0;
+  document.getElementById("lq-pace").textContent = pace ? `${pace.toFixed(1)}× the usual` : "—";
+  if (Q.hover && Q.hover.sx != null) { const e = Q.hover, right = e.sx < R - 200;
+    tag(x, [[`${usd(e.v)} ${e.c} ${e.side === "L" ? "long" : "short"}`, "600 13px Inter, sans-serif", `rgb(${INK})`], [`closed at $${fmt(Math.round(e.p))}`, "12px Inter, sans-serif", `rgba(${INK},.75)`]], e.sx + (right ? e.r + 10 : -e.r - 10), e.sy - 4, right ? "left" : "right"); }
+  // every ten seconds: shorts up, longs down
+  const mid = bot + 24 + histH / 2;
+  x.fillStyle = `rgba(${INK},.2)`; x.fillRect(0, mid, R, 1);
+  let mx = 1; for (const k in bins) mx = Math.max(mx, Math.sqrt(bins[k].L), Math.sqrt(bins[k].S));
+  const bw = R / 30, bpad = Math.max(2, bw * .28);
+  for (const k in bins) {
+    const xx = R - (+k + 1) * bw + 1, bl = bins[k];
+    x.fillStyle = `rgba(${SHORT},.75)`; const hs = Math.sqrt(bl.S) / mx * (histH / 2 - 4); x.fillRect(xx + bpad / 2, mid - hs, bw - bpad, hs);
+    x.fillStyle = `rgba(${LONG},.75)`; const hl = Math.sqrt(bl.L) / mx * (histH / 2 - 4); x.fillRect(xx + bpad / 2, mid + 1, bw - bpad, hl);
+  }
+  x.fillStyle = `rgba(${INK},.5)`; x.font = "11px Inter, sans-serif"; x.textAlign = "left";
+  x.fillText("Shorts", R + 8, mid - 8); x.fillText("Longs", R + 8, mid + 16);
+  document.getElementById("lq-long").textContent = usd(sumL);
+  document.getElementById("lq-short").textContent = usd(sumS);
+  document.getElementById("lq-big").textContent = big ? `${usd(big.v)} ${big.c} ${big.side === "L" ? "long" : "short"}` : "—";
+  const first = vis[0], ch = first && last ? (last.p / first.p - 1) * 100 : 0, el = document.getElementById("lq-px");
+  el.innerHTML = last ? `$${fmt(Math.round(last.p))} <span class="${ch > 0.005 ? "up" : ch < -0.005 ? "dn" : ""}" style="font-size:.875rem">${ch > 0.005 ? "+" : ch < -0.005 ? "−" : ""}${Math.abs(ch).toFixed(2)}%</span>` : "—";
+}
+Q.c.addEventListener("pointermove", e => {
+  const r = Q.c.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top; let best = null, bd = Infinity;
+  for (const o of Q.ev) { if (o.sx == null || !pass(o)) continue; const d = Math.hypot(o.sx - mx, o.sy - my); if (d < Math.max(8, o.r) && d < bd) { bd = d; best = o; } }
+  Q.hover = best;
+  document.getElementById("lq-read").innerHTML = best ? `<b>${best.c}</b> ${best.side === "L" ? "long" : "short"} closed at <b>$${fmt(Math.round(best.p))}</b>: <b>${usd(best.v)}</b> · ${best.x} · ${Math.round((performance.now() - best.t) / 1000)}s ago` : "Point at a drop to read it.";
+});
+document.querySelectorAll("[data-c]").forEach(b => b.onclick = () => {
+  document.querySelectorAll("[data-c]").forEach(o => o.setAttribute("aria-pressed", o === b)); Q.filter = b.dataset.c; FEED.innerHTML = "";
+});
+document.getElementById("lq-crash").onclick = () => { Q.crash = 22; };
+
+/* ---------------- loop ---------------- */
+function size() { Q.g = fit(Q.c); }
+size(); addEventListener("resize", size);
+let prev = performance.now();
+function frame(now) {
+  const dt = Math.min(100, now - prev); prev = now;
+  liqStep(now, dt);
+  liqDraw(now);
+  if (!RM) requestAnimationFrame(frame); else setTimeout(() => requestAnimationFrame(frame), 1000);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

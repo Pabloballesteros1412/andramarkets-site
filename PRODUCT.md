@@ -360,6 +360,36 @@ say what they are: a reader is never shown a made-up player as a person.
 
 An on-demand equity research agent is a possible later tier. Not planned now.
 
+
+### Forum (owner, 6 Dec 2026)
+
+A free chat room for readers on `forum/`: "un foro libre, en el que no haya
+temas determinados, tú inicias sesión y hablas", "como un grupo de wasap". One
+room, no topics; in English, but any language is welcome. Anyone can read it;
+writing needs an account and a public name (the Leagues' own). Text only: no
+photos or videos, links only to the site's own pages, `$TICKER` linked to its
+page. Emoji reactions, replies that quote a message. Three rules: be kind, no
+buy or sell calls, no promotion (the full rules are in the legal notice).
+Readers report messages; administrators delete them and shut readers out.
+Messages are public and kept until deleted; deleting an account deletes its
+messages.
+
+Charts in the forum (owner, 6 Dec 2026, "podemos hacer que cada usuario pueda
+generar un gráfico, pintar o poner indicadores y mandarlo?", mock approved:
+"apruebo todo"): "+" beside the field, Make a chart. A reader picks one of the
+terminal's markets or a company the site follows, the days, candles or line,
+the terminal's indicators, draws on it and sends it. It travels as a recipe,
+never a picture, and every reader's browser draws it from the site's own daily
+prices; its days are fixed when it is sent. A company's chart goes back as far
+as the site keeps its returns (about three years), so one sent today can no
+longer be drawn once its first day falls out of that window: it then says so.
+
+The site's own charts too (owner, 6 Dec 2026: "también los ya hechos"): "+",
+Send a chart of the site, picks any chart of any close note, and "Send to the
+forum" sits under every chart of a close note and on the chart of the day. The
+chart travels as the note's date and which chart, and is drawn from the note's
+own page, exactly as published that day.
+
 ### Rollout
 
 1. Launch a free newsletter carrying the daily note, to build an audience.

@@ -101,7 +101,7 @@ def chart_title(site, field):
 def figure(site, field, rec):
     """The note page's own margin chart, its title promoted to this page's h2."""
     fig = site.margin_chart(field, rec)
-    fig = fig.replace('<figure class="report__margin">', '<figure class="report__margin cotd__fig">', 1)
+    fig = fig.replace('class="report__margin"', 'class="report__margin cotd__fig"', 1)
     return fig.replace("<h3>", '<h2 class="cotd__ctitle" id="cotd-title">', 1).replace("</h3>", "</h2>", 1)
 
 
@@ -204,6 +204,7 @@ def day_block(site, rec, field, noun, newer, older, here):
       {quote_html}
       <div class="cotd__acts">
         <a class="link" href="{here}../reports/{rec['date']}/">Read the close note {site.icon("arrow-right")}</a>
+        <a class="link" href="{here}../forum/?chart={rec['date']}.{field}">Send to the forum {site.icon("arrow-right")}</a>
         {share(site, url, f"Chart of the day, {site.day_med(d)}: {title}")}
       </div>
       <p class="cotd__src">Source: the Andra Markets close note for {site.day_long(d)}{edition}, its chart and its text.{failed}</p>

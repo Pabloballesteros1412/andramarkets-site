@@ -105,6 +105,12 @@ SITE_URL = os.environ.get("SITE_URL", "").strip().rstrip("/")
 PROFILE_API = (os.environ.get("PROFILE_API", "").strip()
                or "https://andra-profile-api.pabloballesteros141.workers.dev").rstrip("/")
 
+# The cascades recorder (worker-cascades/, a Cloudflare Worker) that keeps Binance's liquidation
+# cascades for Crypto, Liquidations to replay, with no trailing slash. Public, like PROFILE_API;
+# the repository variable CASCADES_API overrides it at deploy time.
+CASCADES_API = (os.environ.get("CASCADES_API", "").strip()
+                or "https://andra-cascades.pabloballesteros141.workers.dev").rstrip("/")
+
 # Accounts (owner, 2 Dec 2026): readers sign in on account/ with a link sent by email. The
 # accounts are kept by Supabase Auth (a project in the EU); assets/account.js calls it from
 # the browser. Both values are public: the key is the project's publishable key, made to be
@@ -1234,8 +1240,8 @@ def page(notes, cal):
         desc="Andra Markets is a markets research platform: dashboards, quant tools, an economic calendar, a daily close note, research and a guide to breaking into Wall Street.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="#top" aria-label="Andra Markets, home"><img src="assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
-<nav class="nav" aria-label="Sections">{menu}<a href="contact/">Contact</a><a href="account/">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
-<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a></nav>
+<nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a><a href="contact/">Contact</a><a href="account/">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="forum/">Forum</a><a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a></nav>
 <nav class="rail" aria-label="Page sections"><a href="#top" aria-label="Top"></a><a href="#record" aria-label="The record"></a>{"".join(f'<a href="#{key}" aria-label="{name}"></a>' for key, name, _, _ in NAV_GROUPS)}<a href="#contact" aria-label="Contact"></a></nav>
 <main id="main">
 <section class="sec sec--hero" id="top" data-shape="0"><div class="sec__in"><h1>Markets, on the record.</h1></div>
@@ -1244,7 +1250,7 @@ def page(notes, cal):
 <a class="home-tape__hit" href="live-markets/" tabindex="-1" aria-hidden="true"></a></div></section>
 <section class="sec statement" id="record" data-shape="0"><p class="state">{words}</p></section>
 {groups}<section class="sec sec--end" id="contact" data-shape="7"><div class="sec__in"><h2>On the record, every trading day.</h2>
-<a class="go" href="contact/">Contact us{HOME_ARROW}</a></div>
+<p class="gos"><a class="go" href="forum/">Forum{HOME_ARROW}</a><a class="go" href="contact/">Contact us{HOME_ARROW}</a></p></div>
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="legal/">For information only. Not investment advice.</a> &middot; <a href="privacy/">Privacy and cookies</a> &middot; <a href="privacy/#storage" data-ck-open>Cookie settings</a></span></footer></section>
 </main>
 <script type="application/json" id="home-data">{json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")}</script>""",
@@ -1466,6 +1472,8 @@ NAV_GROUPS = (
         ("Prices", "crypto/prices/", "The hundred largest coins: their shares, their moves and their last seven days."),
         ("Compare", "crypto/compare/", "Up to four of the hundred coins side by side, with the chart to export."),
         ("Bitcoin", "crypto/bitcoin/", "The price since 2010, its halvings and falls, and how it has done beside the markets."),
+        ("Pulse", "crypto/pulse/", "Bitcoin's queue of transactions, live, and every block as it is found."),
+        ("Liquidations", "crypto/liquidations/", "Leveraged traders closed out on Binance, live, as they happen."),
         ("Derivatives", "crypto/derivatives/", "The swing the market expects, funding, futures and options."),
         ("Network", "crypto/network/", "Lightning on the Earth, the hashrate, miners and fees."),
         ("Stablecoins &amp; DeFi", "crypto/stablecoins/", "The dollars on blockchains and the money at work there."),)),
@@ -1516,7 +1524,7 @@ NAV_CHARTS = {
 
 # The menu's groups that are one map each: group key -> (the map's address, its link on the homepage).
 CRYPTO_FOOT = ('<div class="foot__group"><p class="foot__gt">Crypto</p><a href="{base}crypto/exchanges/">Where it trades</a>'
-               '<a href="{base}crypto/prices/">Prices</a><a href="{base}crypto/compare/">Compare</a><a href="{base}crypto/bitcoin/">Bitcoin</a><a href="{base}crypto/derivatives/">Derivatives</a><a href="{base}crypto/network/">Network</a><a href="{base}crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>')
+               '<a href="{base}crypto/prices/">Prices</a><a href="{base}crypto/compare/">Compare</a><a href="{base}crypto/bitcoin/">Bitcoin</a><a href="{base}crypto/pulse/">Pulse</a><a href="{base}crypto/liquidations/">Liquidations</a><a href="{base}crypto/derivatives/">Derivatives</a><a href="{base}crypto/network/">Network</a><a href="{base}crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>')
 
 GROUP_MAPS = {"markets": ("markets/", "All markets, on one map"),
               "tools": ("tools-map/", "All tools, on one map"),
@@ -1524,6 +1532,12 @@ GROUP_MAPS = {"markets": ("markets/", "All markets, on one map"),
               "careers": ("careers/", "Everything for a career in markets, on one map"),
               "crypto": ("crypto/", "All of Crypto, around the Earth"),
               "hedge-fund-data": ("hedge-fund-data/", "Eight kinds of alternative data, on one map of the world")}
+
+
+# The forum's own group in the menu (owner, 6 Dec 2026: "esta sección tendrá un grupo nuevo en el menú"), after
+# Careers: a word that opens the chat room, like the groups that are one map. Only the site header carries it: the
+# homepage's screens stay one per group of NAV_GROUPS, and its own bar already names the forum.
+NAV_LINKS = (("Forum", "forum/"),)
 
 
 def nav_chart(href):
@@ -1550,6 +1564,8 @@ def nav_menu(base):
           </div>
         </div>
       </div>""")
+    for name, href in NAV_LINKS:
+        groups.append(f'<div class="nav__group"><a class="nav__btn" href="{base}{href}">{name}</a></div>')
     sep = "\n      "
     return f'<nav class="nav" id="site-nav" aria-label="Primary">{sep}{sep.join(groups)}\n    </nav>'
 
@@ -1571,6 +1587,7 @@ def site_header(home, base, nav=True):
     # line, as plain words: no line beside it, and no shortcut hint beside the search (owner,
     # 11 Nov 2026). Phones (520px and below) hide it with every header button: there it sits
     # at the foot instead: in the footer and, on the homepage, on the closing screen.
+    # The forum is a group of the menu (NAV_LINKS), not a word here.
     contact = f'<a class="btn btn--sm btn--ghost contact-btn" href="{base}contact/">Contact us</a>'
     # The mark beside the name; the name is the link home. (The mark was the theme switch
     # until the site became one dark theme, 11 Nov 2026.)
@@ -1603,6 +1620,7 @@ def site_footer(home, base):
         <span class="brand__name">Andra Markets</span>
       </a>
       <p>Research on US and global markets.</p>
+      <a class="btn btn--sm btn--ghost foot__contact" href="{base}forum/">Forum</a>
       <a class="btn btn--sm btn--ghost foot__contact" href="{base}contact/">Contact us</a>
       <a class="btn btn--sm btn--ghost foot__contact" href="{base}account/">{ACCOUNT_WORDS}</a>
     </div>
@@ -2308,7 +2326,9 @@ def risk_data():
             f"// Generated by tools/build_site.py. Do not edit.\n(window.ANDRA_RISK=window.ANDRA_RISK||{{}})"
             f'["fx"]={payload};\n', encoding="utf-8")
     return {"companies": companies, "files": files, "asof": last,
-            "_cur": {s: c for s, c in curs.items() if c == "USD" or c in fx}, "_extra": extra}
+            "_cur": {s: c for s, c in curs.items() if c == "USD" or c in fx}, "_extra": extra,
+            # each company's latest close, from which the forum's chart maker rebuilds its prices from the returns
+            "_last": {c["s"]: closes[c["s"]]["closes"][-1][1] for c in companies}}
 
 
 # The portfolio the analyser opens with: (symbol, weight in %). Those not in the data are left out.
@@ -3465,6 +3485,96 @@ def leagues_page():
                  head=f'\n<link rel="stylesheet" href="../assets/leagues.css?v={ver("leagues.css")}">')
 
 
+FORUM_EMOJI = ("👍", "❤️", "😂", "😮", "🔥", "📈", "📉")  # the same seven in docs/forum.sql
+
+
+def forum_charts(sim, risk):
+    """What the forum's chart maker can draw (owner, 6 Dec 2026: docs/proposals/forum-chart-maker.html): the
+    terminal's markets, from their daily open, high, low, close and volume (assets/simdata-ohlc-<market>.js), and
+    the companies the site follows, from their daily returns (assets/lab-risk-<market>.js) and latest close."""
+    term = (sim or {}).get("term") or {}
+    markets = [{"k": k, "n": html.unescape(n), "g": g, "dp": dp, "file": term[k]["file"], "set": "ohlc-" + k}
+               for k, sym, n, g, base, dp in TERM_MARKETS if k in term]
+    companies, files = [], {}
+    if risk:
+        last = risk.get("_last") or {}
+        for c in risk["companies"]:
+            if c["s"] in last and c["m"] in risk["files"]:
+                companies.append({"s": c["s"], "n": c["n"], "m": c["m"], "l": last[c["s"]]})
+                files[c["m"]] = risk["files"][c["m"]]
+    return {"markets": markets, "companies": companies, "files": files}
+
+
+def forum_page(sim=None, risk=None, notes=()):
+    """Forum (forum/; owner-approved mock, 6 Dec 2026: docs/proposals/forum.html, third pass): one chat room
+    for everyone, like a group chat. Text and charts, no photos: replies quote a message, one emoji reaction a
+    reader, links to the site's own pages as cards, $TICKER as a link with the day's move, and charts made in the
+    chart maker (assets/forum-chart.js; owner, 6 Dec 2026: docs/proposals/forum-chart-maker.html). The messages are kept by the
+    database's forum functions (docs/forum.sql), asked for every few seconds by assets/forum.js through
+    assets/league-api.js; it signs in with the reader's account and writes under their Leagues public name.
+    assets/forum.css styles it (DESIGN.md, Forum). The room fills the screen under the header: no footer."""
+    coins = {}
+    if CRYPTO_PUBLIC:
+        d = page_crypto.load(sys.modules[__name__])
+        for c in (d or {}).get("coins", []):
+            sym = str(c.get("symbol") or "").upper()
+            if re.fullmatch(r"[A-Z0-9]{2,6}", sym) and sym not in coins:
+                coins[sym] = [page_crypto.coin_path(c), round(c["day"], 2) if isinstance(c.get("day"), (int, float)) else None]
+    config = json.dumps({"emoji": FORUM_EMOJI, "coins": coins, "quote": PROFILE_API, "charts": forum_charts(sim, risk),
+                         "notes": forum_notes(notes), "ct": {k: html.unescape(v[0]) for k, v in MARGIN.items()}},
+                        ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    arrow = '<svg viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor"/></svg>'
+    body = f"""<main id="main" class="fm" data-base="../" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
+  <div class="fm-room">
+    <header class="fm-top">
+      <div class="fm-title"><h1>Forum</h1><p><b data-f="hereN">Connecting…</b><span class="fm-xtra"> · <span data-f="members"></span>talk, not investment advice</span></p></div>
+      <button type="button" class="fm-ppl" data-act="side" aria-controls="fm-side" aria-expanded="false">People</button>
+    </header>
+    <div class="fm-log" data-f="log" role="log" aria-label="Messages" tabindex="0">
+      <p class="fm-sys" data-f="older" hidden><button type="button" data-act="older">Earlier messages</button></p>
+      <div data-f="list"></div>
+      <p class="fm-sys" data-f="empty" hidden>No messages yet. Say hello.</p>
+    </div>
+    <button type="button" class="fm-down" data-act="down" hidden>New messages ↓</button>
+    <footer class="fm-foot">
+      <div class="fm-replying" data-f="replying" hidden><div class="fm-q" data-f="rq"></div><button type="button" class="fm-x" data-act="unreply" aria-label="Cancel the reply">×</button></div>
+      <div class="fm-linking" data-f="linking" hidden><span data-f="lk"></span><button type="button" class="fm-x" data-act="unlink" aria-label="Remove the link">×</button></div>
+      <div class="fm-plus" data-f="plus" role="menu" aria-label="Add" hidden>
+        <button type="button" role="menuitem" data-act="maker">Make a chart<span>draw, add indicators</span></button>
+        <button type="button" role="menuitem" data-act="site">Send a chart of the site<span>from a close note</span></button>
+        <button type="button" role="menuitem" data-act="pages">Link a page<span>andramarkets.com</span></button>
+      </div>
+      <div class="fm-sitec" data-f="sitec" hidden><select data-f="sd" aria-label="Close note"></select><div class="fm-sitec__grid" data-f="sg"></div></div>
+      <div class="fm-pages" data-f="pages" hidden><input type="search" data-f="pq" placeholder="Find a page on Andra Markets" aria-label="Find a page on Andra Markets" autocomplete="off"><div data-f="pl"></div></div>
+      <form class="fm-bar" data-f="say" hidden>
+        <button type="button" class="fm-ib fm-plusb" data-act="plus" aria-label="Make a chart, send a chart of the site or link a page" aria-haspopup="menu" aria-expanded="false" title="Make a chart, send a chart of the site or link a page"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></button>
+        <textarea class="fm-in" data-f="in" rows="1" maxlength="1000" placeholder="Message" aria-label="Message"></textarea>
+        <button type="submit" class="fm-ib fm-send" aria-label="Send"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M231.87 114l-168-95.89A16 16 0 0 0 40.92 37.34L71.55 128l-30.63 90.67A16 16 0 0 0 56 240a16.15 16.15 0 0 0 7.93-2.1l167.92-96.05a16 16 0 0 0 .05-27.89ZM56 224a.56.56 0 0 0 0-.12L85.74 136H144a8 8 0 0 0 0-16H85.74L56.06 32.16A.46.46 0 0 0 56 32l168 95.83Z"/></svg></button>
+      </form>
+      <p class="fm-hint" data-f="hint" role="status">No photos or videos. Make a chart, send one of the site's charts or link a page of Andra Markets with +, or type $NVDA for a company or coin.</p>
+      <div class="fm-gate" data-f="signin" hidden>Anyone can read. To talk, <a class="fm-go" href="../account/">Sign in{arrow}</a></div>
+      <form class="fm-gate fm-name" data-f="name" hidden><span>Choose the public name you will talk under (the same as in Leagues).</span><input data-f="nameIn" maxlength="20" placeholder="Public name" aria-label="Public name" autocomplete="off" autocapitalize="none" spellcheck="false"><button class="fm-go" type="submit">Save{arrow}</button></form>
+      <p class="fm-gate" data-f="shut" hidden>You were shut out of the forum. You can still read it.</p>
+    </footer>
+    <aside class="fm-side" id="fm-side" data-f="side">
+      <button type="button" class="fm-x fm-side__x" data-act="side" aria-label="Close">×</button>
+      <h2>Here now</h2>
+      <ul data-f="here"></ul>
+      <h2>Three rules</h2>
+      <ol class="fm-rules"><li>Be kind.</li><li>No buy or sell calls.</li><li>No promotion.</li></ol>
+      <p class="fm-small">Messages are public: anyone can read them. Talk, not investment advice. <a href="../legal/#forum">Forum rules</a></p>
+      <div data-f="reportsBox" hidden><h2>Reported</h2><ul class="fm-reports" data-f="reports"></ul></div>
+    </aside>
+  </div>
+  <dialog class="fm-person" data-f="person" aria-labelledby="fm-ph"><h2 id="fm-ph" data-f="ph"></h2><p data-f="pd"></p><dl data-f="pf"></dl><div class="fm-person__links" data-f="pl2"></div></dialog>
+  <noscript><p class="fm-sys">The forum needs JavaScript.</p></noscript>
+  <script type="application/json" id="fm-config">{config}</script>
+</main>"""
+    return shell(title="Forum: Andra Markets", desc="One chat room for Andra Markets readers: talk about markets, careers and anything else, in any language.",
+                 body=body, home="../", base="../", path="forum/", scripts=("league-api.js", "forum-chart.js", "forum.js"), footer=False,
+                 head=f'\n<link rel="stylesheet" href="../assets/forum.css?v={ver("forum.css")}">')
+
+
 def sim_fed_page(sim):
     slug, name, desc = SIMULATORS[2]
     fed = sim["fed"]
@@ -4451,15 +4561,15 @@ def account_page():
     things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
         ("Your interviews", "account/interviews/"), ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
         ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
-        ("Division test", "division-test/"), ("CV builder", "cv-builder/")))
+        ("Division test", "division-test/"), ("CV builder", "cv-builder/"), ("Forum", "forum/")))
     year = dt.datetime.now(dt.timezone.utc).year
     return shell(
         title="Sign in: Andra Markets",
         desc="Sign in to your Andra Markets account, or create one.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="../" aria-label="Andra Markets, home"><img src="../assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
-<nav class="nav" aria-label="Sections">{menu}<a href="../contact/">Contact</a><a href="./" aria-current="page">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
-<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="../contact/">Contact us</a><a href="./">{ACCOUNT_WORDS}</a></nav>
+<nav class="nav" aria-label="Sections">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact</a><a href="./" aria-current="page">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact us</a><a href="./">{ACCOUNT_WORDS}</a></nav>
 <main id="main">
 <section class="sec sec--hero"><div class="sec__in acct" id="acct" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}">
 <h1 tabindex="-1">Sign in.</h1>
@@ -4667,8 +4777,10 @@ MARGIN = {
 }
 
 
-def margin_chart(field, rec):
-    """The chart beside a section, or "" when the note has no data for it."""
+def margin_chart(field, rec, send=None):
+    """The chart beside a section, or "" when the note has no data for it. send: the path to forum/, for a quiet
+    "Send to the forum" under the chart (owner, 6 Dec 2026: docs/proposals/forum-charts.html); data-fc names the
+    chart, so the forum can draw it from this page."""
     if field not in MARGIN:
         return ""
     title, what, src = MARGIN[field]
@@ -4678,7 +4790,8 @@ def margin_chart(field, rec):
         svg, src = curve_chart(rec, d)
         if not svg:
             return ""
-        return f'<figure class="report__margin"><h3>{title}</h3>{svg}<figcaption class="report__src">{src}</figcaption></figure>'
+        return (f'<figure class="report__margin" data-fc="{field}"><h3>{title}</h3>{svg}<figcaption class="report__src">{src}</figcaption>'
+                f'{forum_send(send, rec, field)}</figure>')
     if what == "moves":
         rows = moves_rows(rec)
     elif what == "movers":
@@ -4695,8 +4808,22 @@ def margin_chart(field, rec):
     if len(rows) < 3:
         return ""
     note = f" {left_out} without a print that day left out." if left_out else ""
-    return (f'<figure class="report__margin"><h3>{title}</h3>{bar_chart(rows, html.unescape(title))}'
-            f'<figcaption class="report__src">{src}, {day_med(d)}.{note}</figcaption></figure>')
+    return (f'<figure class="report__margin" data-fc="{field}"><h3>{title}</h3>{bar_chart(rows, html.unescape(title))}'
+            f'<figcaption class="report__src">{src}, {day_med(d)}.{note}</figcaption>{forum_send(send, rec, field)}</figure>')
+
+
+def forum_send(send, rec, field):
+    return f'<a class="fc-send" href="{send}?chart={rec["date"]}.{field}">Send to the forum →</a>' if send else ""
+
+
+def forum_notes(notes):
+    """The close notes whose charts the forum can send, newest first: [date, [fields]]."""
+    out = []
+    for rec in sorted(notes, key=lambda r: r["date"], reverse=True):
+        fields = [f for f in MARGIN if margin_chart(f, rec)]
+        if fields:
+            out.append([rec["date"], fields])
+    return out
 
 
 def side_panel(rec):
@@ -4744,7 +4871,7 @@ def report(rec, newer, older, cal):
     sections = ""
     for field, heading in SECTIONS:
         v = n.get(field)
-        chart = margin_chart(field, rec)
+        chart = margin_chart(field, rec, "../../forum/")
         if not v and not chart:
             continue
         sid = f"s-{field.replace('_', '-')}"
@@ -7419,6 +7546,7 @@ SEARCH_PAGE_TERMS = {
                      "moving average RSI MACD Bollinger compare world economy map GDP unemployment inflation debt IBEX 35 Euro Stoxx 50 "
                      "S&P 500 Nasdaq 100 EUR/USD Brent gold Bund bitcoin indices currencies commodities bonds",
     "contact/": f"contact email {CONTACT_EMAIL} write to us LinkedIn TikTok social media follow",
+    "forum/": "forum chat group talk community discuss readers members messages",
     "fed-rates/": "Fed FOMC policy rate fed funds futures meeting probabilities yield curve Treasury 2s10s 3m10y "
                   "inversion spreads TIPS real yield breakeven inflation CPI PCE unemployment",
     "recruiting-calendar/": "application deadlines internship summer analyst opens closes banks "
@@ -7659,6 +7787,8 @@ SEARCH_PAGES = [
     ("Crypto prices", "crypto/prices/", "Page"),
     ("Compare crypto", "crypto/compare/", "Page"),
     ("Bitcoin", "crypto/bitcoin/", "Page"),
+    ("Bitcoin, live pulse", "crypto/pulse/", "Page"),
+    ("Crypto liquidations", "crypto/liquidations/", "Page"),
     ("Crypto derivatives", "crypto/derivatives/", "Page"),
     ("Bitcoin network", "crypto/network/", "Page"),
     ("Stablecoins and DeFi", "crypto/stablecoins/", "Page"),
@@ -7674,6 +7804,7 @@ SEARCH_PAGES = [
     ("Legal notice", "legal/", "Page"),
     ("Privacy and cookies", "privacy/", "Page"),
     ("Contact us", "contact/", "Page"),
+    ("Forum", "forum/", "Page"),
 ]
 
 
@@ -7883,7 +8014,7 @@ def main():
         shutil.copyfile(r["pdf"], research_dir / "pdf" / f"{r['slug']}.pdf")
     for slug, make in (("interview-prep", lambda: interview_page(notes)), ("sources", sources_page),
                        ("legal", legal_page), ("privacy", privacy_page), ("contact", contact_page),
-                       ("account", account_page), ("leagues", leagues_page)):
+                       ("account", account_page), ("leagues", leagues_page), ("forum", lambda: forum_page(sim, risk, notes))):
         (OUT / slug).mkdir(exist_ok=True)
         (OUT / slug / "index.html").write_text(make())
     for i, rec in enumerate(notes):
@@ -7949,7 +8080,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "forum", "tools-map", "research-map", "markets", "live-markets",
              "hedge-fund-data", "404.html")
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.
@@ -8013,6 +8144,9 @@ def csp_policy(page_html):
     # Connections' panel on the screens of Hedge Fund Data frames TradingView's chart of its subject; it loads
     # no script of TradingView's, so only frame-src opens.
     framed = live or "assets/connections.js" in page_html
+    # Crypto's live pages ask their source themselves from the reader's browser: Pulse mempool.space's API,
+    # Liquidations Binance's futures streams (tools/page_crypto.py, pulse_page and liq_page).
+    feeds = ("" if "assets/crypto-pulse.js" not in page_html else " https://mempool.space") + ("" if "assets/crypto-liq.js" not in page_html else f" wss://fstream.binance.com {CASCADES_API}")
     # The account page (assets/account.js) calls Supabase, where the accounts are kept.
     accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
@@ -8027,7 +8161,7 @@ def csp_policy(page_html):
         "style-src 'self' 'unsafe-inline'",
         "img-src 'self' data: blob:" + (f" {GA_REPORT}" if measured else "") + "".join(f" {h}" for h in maps),
         "font-src 'self'",
-        "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "") + (f" {GA_REPORT}" if measured else "") + accounts
+        "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "") + (f" {GA_REPORT}" if measured else "") + accounts + feeds
         + "".join(f" {h}" for h in maps),
         *(["worker-src blob:", "child-src blob:"] if maps else []),
         *([f"frame-src {TV_FRAMES}"] if framed else []),

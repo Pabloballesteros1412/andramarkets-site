@@ -348,6 +348,8 @@ jobs:
         env:
           # The profile API's address (worker/, deployed by profile-api.yml).
           PROFILE_API: ${{ vars.PROFILE_API }}
+          # The cascades recorder's address (worker-cascades/, deployed by cascades-api.yml).
+          CASCADES_API: ${{ vars.CASCADES_API }}
           # Accounts (README, Accounts): only to point the site at another Supabase project.
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}
           SUPABASE_KEY: ${{ vars.SUPABASE_KEY }}
@@ -385,7 +387,7 @@ jobs:
           cp -r world _site/
           cp -r fx _site/
           cp -r lab simulators tools-map research-map markets live-markets _site/
-          cp -r research interview-prep sources legal privacy contact account leagues _site/
+          cp -r research interview-prep sources legal privacy contact account leagues forum _site/
           cp -r fed-rates careers break-into-wall-street _site/
           cp -r recruiting-calendar interview-simulator firms application-tracker division-test cv-builder _site/
           cp -r chart-of-the-day central-banks recession-watch market-history _site/
