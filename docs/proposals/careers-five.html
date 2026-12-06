@@ -56,8 +56,8 @@ ul,ol{list-style:none;padding:0}
 .meter b{color:var(--ink);font-weight:600}
 .meter i{flex:1;max-width:220px;height:2px;background:linear-gradient(90deg,var(--ink) 0 40%,var(--rule) 40%)}
 .row{display:grid;grid-template-columns:3fr 9fr;gap:clamp(32px,5vw,96px);padding:34px 0;border-top:1px solid var(--rule-strong)}
-.row h3{font-size:1.25rem;font-weight:600;letter-spacing:-.02em}
-.row h3 small{display:block;font-size:.875rem;font-weight:400;color:var(--ink-3);letter-spacing:0;margin-top:6px}
+.row .rh{font-size:1.25rem;font-weight:600;letter-spacing:-.02em}
+.row .rh small{display:block;font-size:.875rem;font-weight:400;color:var(--ink-3);letter-spacing:0;margin-top:6px}
 .ruled li{padding:13px 0;border-bottom:1px solid var(--rule)}
 .notes{margin-top:72px;padding-top:20px;border-top:1px dashed var(--rule-strong);font-size:.875rem;color:var(--ink-3);max-width:76ch}
 .notes h2{font-size:.9375rem;color:var(--ink-2);margin-bottom:8px}
@@ -143,7 +143,7 @@ table.data td{text-align:right;padding:9px 0;border-bottom:1px solid var(--rule)
 .fu .acts{display:flex;gap:16px;font-size:.875rem}
 .fu .acts a{color:var(--ink-2);text-decoration:underline 1px var(--rule-strong);text-underline-offset:.25em}
 .card{max-width:34rem;margin-top:34px;padding-top:18px;border-top:1px solid var(--rule-strong)}
-.card h4{font-size:1.0625rem;font-weight:600;margin-bottom:4px}
+.card .ch{font-size:1.0625rem;font-weight:600;margin-bottom:4px}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;padding:10px 0 14px;border-bottom:1px solid var(--rule)}
 .contact p{grid-column:1/-1;font-size:.8125rem;color:var(--ink-3);margin-top:8px}
 .contact select option{background:#000}
@@ -190,7 +190,7 @@ table.data td{text-align:right;padding:9px 0;border-bottom:1px solid var(--rule)
     </div>
     <div class="res">
       <div class="score"><p class="read">Numerical · Your score</p><b class="num">16 of 20</b><p>In 17 minutes 40 seconds. Your best so far.</p></div>
-      <div class="row"><h3>Review<small>Every question, with the working</small></h3>
+      <div class="row"><h2 class="rh">Review<small>Every question, with the working</small></h2>
         <ul class="rev">
           <li><span class="k">7</span><span class="mark"><b>Right</b> · your answer 15.0%</span><p>(299 − 260) ÷ 260 = 39 ÷ 260 = 15.0%.</p></li>
           <li><span class="k">8</span><span class="mark"><b>Not right</b> · your answer 1.08 · the answer 1.12</span><p>Convert first, then divide: €840m at $1.10 is $924m; $924m ÷ $825m = 1.12.</p></li>
@@ -282,7 +282,7 @@ Margin of 45.6% against peers' 27.1%</textarea><small>One per line. Each with a 
           <p>Yours sincerely,<br>Candidate Name</p>
         </div>
         <p style="margin-top:18px;display:flex;gap:14px;flex-wrap:wrap;align-items:center"><button class="btn">Export PDF</button><button class="btn btn--line">Copy as text</button><span class="lab">Saved only in this browser, one letter per programme.</span></p>
-        <div class="row" style="margin-top:30px"><h3>Why this firm?<small>Your answer aloud, about 40 seconds</small></h3><p class="script">Because I spoke with two analysts in the restructuring group, who described small deal teams where analysts draft the client materials themselves; that is the work I want to learn, and…</p></div>
+        <div class="row" style="margin-top:30px"><h2 class="rh">Why this firm?<small>Your answer aloud, about 40 seconds</small></h2><p class="script">Because I spoke with two analysts in the restructuring group, who described small deal teams where analysts draft the client materials themselves; that is the work I want to learn, and…</p></div>
       </div>
     </div>
   </section>
@@ -291,7 +291,7 @@ Margin of 45.6% against peers' 27.1%</textarea><small>One per line. Each with a 
   <section data-panel="5" hidden>
     <p class="crumbs">Careers / Application tracker</p>
     <header class="head"><h1>Application tracker</h1><p>Your applications in one place: what to apply for, what you have sent, interviews and offers, with deadlines, the next step, contacts and notes.</p></header>
-    <div class="row"><h3>Follow-ups<small>Contacts to write to, the nearest first</small></h3>
+    <div class="row"><h2 class="rh">Follow-ups<small>Contacts to write to, the nearest first</small></h2>
       <div>
         <ul class="fu">
           <li><span class="when">Today<small>wrote 7 days ago</small></span><span class="who"><b>Analyst, restructuring</b> · Evercore<small>No reply after a week</small></span><span class="acts"><a href="#">Open the template</a><a href="#">Done</a></span></li>
@@ -299,7 +299,7 @@ Margin of 45.6% against peers' 27.1%</textarea><small>One per line. Each with a 
           <li><span class="when">In 5 days<small>superday on 1 December</small></span><span class="who"><b>Recruiter</b> · Moelis<small>After a superday</small></span><span class="acts"><a href="#">Open the template</a><a href="#">Done</a></span></li>
         </ul>
         <div class="card">
-          <h4>A contact, in an application's details</h4>
+          <h2 class="ch">A contact, in an application's details</h2>
           <div class="contact">
             <label class="f"><span>Name or role</span><input value="Analyst, restructuring"></label>
             <label class="f"><span>How to reach them</span><input value="LinkedIn"></label>
