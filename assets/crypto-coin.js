@@ -74,7 +74,15 @@
   plots.forEach(function (el) { var k = el.getAttribute("data-chart"); if (k === "hist" || !D.charts || !D.charts[k]) return;
     el.addEventListener("pointermove", function (e) { var cv = el.querySelector("canvas"), b = cv.getBoundingClientRect(), x = e.clientX - b.left; if (!el._X) return;
       el._at = Math.round(Math.max(0, Math.min(1, (x - el._L) / (el._R - el._L))) * (el._n - 1)); line(el, D.charts[k], el._at); });
-    el.addEventListener("pointerleave", function () { el._at = null; line(el, D.charts[k], null); }); });
+    el.addEventListener("pointerleave", function () { if (document.activeElement !== el) { el._at = null; line(el, D.charts[k], null); } });
+    // The arrow keys read the chart day by day (Shift for a month at a time), as on Bitcoin's page.
+    el.tabIndex = 0; el.setAttribute("role", "group");
+    el.setAttribute("aria-label", (el.getAttribute("data-name") || (el.closest("section") && el.closest("section").querySelector("h2") || {}).textContent || "Chart") + ". Use the left and right arrow keys to read a day.");
+    var read = document.querySelector('[data-read="' + k + '"]'); if (read) read.setAttribute("aria-live", "polite");
+    el.addEventListener("keydown", function (e) { var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d || !el._n) return; e.preventDefault();
+      var stepK = e.shiftKey ? Math.max(1, Math.round(30 / D.charts[k].step)) : 1;
+      el._at = Math.max(0, Math.min(el._n - 1, (el._at == null ? el._n - 1 : el._at) + d * stepK)); line(el, D.charts[k], el._at); });
+    el.addEventListener("blur", function () { el._at = null; line(el, D.charts[k], null); }); });
   var go = function () { peers(); all(); };
   if (document.fonts && document.fonts.load) document.fonts.load("400 12px Inter").then(go, go); else go();
   if ("ResizeObserver" in window && plots[0]) new ResizeObserver(all).observe(plots[0].parentNode);
