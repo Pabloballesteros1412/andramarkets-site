@@ -669,7 +669,7 @@ function legend(){
   } else { const T = m.kind === 'chg' ? DIV : PK;
     h += `<div class="bar">${T.map(t => `<i style="background:${t[2]}"></i>`).join('')}</div><div class="ticks">${m.kind === 'chg' ? '<span style="left:12.5%">−10%</span><span style="left:50%">0</span><span style="left:87.5%">+10%</span>' : '<span style="left:8%">−30%</span><span style="left:58%">−10%</span><span style="left:92%">Peak</span>'}</div>`; }
   $('#legend').innerHTML = h;
-  $('#mapsrc').textContent = (st.reg === 'us' ? 'In the build: Zillow, Redfin, FHFA and the Census, monthly. ' : 'In the build: national statistics offices and land registries, Eurostat. ') + 'Map: © OpenStreetMap contributors, OpenFreeMap. Relief: AWS Terrain Tiles. Satellite: Esri World Imagery, through the site's ArcGIS key, as on Hedge Fund Data. Figures here invented.';
+  $('#mapsrc').textContent = (st.reg === 'us' ? 'In the build: Zillow, Redfin, FHFA and the Census, monthly. ' : 'In the build: national statistics offices and land registries, Eurostat. ') + 'Map: © OpenStreetMap contributors, OpenFreeMap. Relief: AWS Terrain Tiles. Satellite: Esri World Imagery, through the site’s ArcGIS key, as on Hedge Fund Data. Figures here invented.';
 }
 function kpis(){
   const sel = Z[st.sel], n = st.reg === 'us' ? Z.US : Z[sel && sel.cc !== 'US' ? sel.cc : 'ES'];
