@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Proposal: Crypto, the pulse of Bitcoin and the liquidations</title>
+<!-- Design proposal, 6 Dec 2026. Mock only: not linked from any real page. Every figure is simulated.
+     The owner asked for something "loco loquísimo" in Crypto and chose two ideas to sketch: (1) Bitcoin's
+     network breathing live, every transaction a light falling into the queue and every block leaving with
+     its share (mempool.space), and (2) the liquidations of leveraged traders, live, as they happen (Binance). -->
+<style>
+@font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#74797c;
+--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52;--amber:#ffb048;--amber-2:#ffd99a}
+*{box-sizing:border-box}
+html{background:#000}
+body{margin:0;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),#000 url("../../assets/space.webp") center top/cover fixed}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+h1,h2,h3,p{margin:0}
+.num,td{font-variant-numeric:tabular-nums}
+.up{color:var(--up-text)}.dn{color:var(--down-text)}
+:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 40px 96px}
+@media (max-width:640px){.wrap{padding:20px 18px 72px}}
+
+/* The proposal's own notes, in Spanish for the owner: they are not part of the page */
+.note{border-left:2px solid var(--rule-strong);padding:4px 0 4px 16px;margin:18px 0 28px;color:var(--ink-2);font-size:.9375rem;max-width:80ch}
+.note b{color:var(--ink);font-weight:600}
+.note ul{margin:6px 0 0;padding-left:18px}
+.pnav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.9375rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;margin-bottom:56px}
+.pnav a{color:var(--ink-2);text-decoration:none}.pnav a:hover{color:var(--ink)}
+.part{margin:0 0 120px}
+.part__k{font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px}
+.crumbs{font-size:.8125rem;color:var(--ink-3)}
+.ph{font-size:clamp(2.25rem,5vw,3.5rem);font-weight:800;letter-spacing:-.045em;line-height:1;margin-top:8px}
+.lede{color:var(--ink-2);font-size:1.0625rem;margin-top:12px;max-width:62ch}
+.src{font-size:.75rem;color:var(--ink-3);margin-top:10px}
+.h2{font-size:1.1875rem;font-weight:400;border-top:1px solid var(--rule);padding-top:14px;margin-top:40px}
+.chip{height:32px;padding:0 4px;font-size:.875rem;color:var(--ink-2);border-bottom:1px solid transparent}
+.chip[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.chip:hover{color:var(--ink)}
+.act{height:36px;padding:0 14px;border:1px solid var(--rule-strong);font-size:.875rem;color:var(--ink)}
+.act:hover{border-color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:22px}
+.bar .sp{flex:1}
+.live-dot{display:inline-flex;align-items:center;gap:8px;font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.live-dot i{width:7px;height:7px;border-radius:50%;background:var(--ink);box-shadow:0 0 10px var(--ink);animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{50%{opacity:.25}}
+.paused .live-dot i{animation:none;opacity:.35}
+
+/* 1. The pulse */
+.pu-top{display:grid;grid-template-columns:auto 1fr;gap:28px 56px;align-items:end;margin-top:34px}
+.pu-clock b{display:block;font-size:clamp(3.5rem,9vw,6.5rem);font-weight:800;letter-spacing:-.05em;line-height:.9}
+.pu-clock span{font-size:.875rem;color:var(--ink-2)}
+.pu-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule)}
+.pu-stats div{padding:12px 16px 0 0}
+.pu-stats dt{font-size:.8125rem;color:var(--ink-2)}
+.pu-stats dd{margin:2px 0 0;font-size:1.375rem;font-weight:500;letter-spacing:-.01em}
+.stage{position:relative;margin-top:26px}
+.stage canvas{display:block;width:100%;cursor:crosshair}
+#pulse{height:min(68vh,600px);min-height:440px}
+.pu-news{min-height:28px;margin-top:12px;font-size:.9375rem;color:var(--ink-2);transition:opacity .6s}
+.pu-news b{color:var(--ink);font-weight:600}
+.read{min-height:24px;margin-top:6px;font-size:.875rem;color:var(--ink-2)}
+.read b{color:var(--ink);font-weight:500}
+@media (max-width:820px){.pu-top{grid-template-columns:1fr}.pu-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.pu-stats div{padding-bottom:10px}}
+
+/* 2. Liquidations */
+.lq-top{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--rule);margin-top:34px}
+.lq-top div{padding:12px 16px 0 0}
+.lq-top dt{font-size:.8125rem;color:var(--ink-2)}
+.lq-top dd{margin:2px 0 0;font-size:1.375rem;font-weight:500}
+.lq{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:0 36px;margin-top:22px}
+#liq{height:min(64vh,560px);min-height:420px}
+.feed{border-top:1px solid var(--rule-strong);font-size:.875rem;align-self:start}
+.feed h3{font-size:.9375rem;font-weight:600;padding:10px 0 8px}
+.feed ol{list-style:none;margin:0;padding:0;height:min(58vh,500px);overflow:hidden;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.feed li{display:grid;grid-template-columns:62px 42px 58px 1fr;gap:8px;padding:7px 0;border-top:1px solid var(--rule);animation:in .5s cubic-bezier(.2,.8,.2,1)}
+.feed li .t{color:var(--ink-3)}
+.feed li .v{text-align:right}
+.feed li.big{font-weight:600}
+.sd::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.sd--L::before{background:#ffb048}.sd--S::before{background:#8fc8ff}
+@keyframes in{from{opacity:0;transform:translateY(-8px)}}
+.key{display:flex;gap:18px;font-size:.8125rem;color:var(--ink-2)}
+.key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:0}
+@media (max-width:900px){.lq{grid-template-columns:1fr}.feed ol{height:300px}.lq-top{grid-template-columns:repeat(2,minmax(0,1fr))}.lq-top div:last-child{grid-column:1/-1}.lq-top div{padding-bottom:10px}}
+@media (prefers-reduced-motion:reduce){.live-dot i,.feed li{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="part__k">Propuesta · 6 dic 2026 · boceto, datos simulados</p>
+  <h1 class="ph" style="margin-top:0">Crypto, en directo</h1>
+  <div class="note">
+    Dos piezas nuevas para Cripto, cada una con su página y su entrada en el menú (“Pulse” y “Liquidations”).
+    Todo lo que ves aquí está <b>simulado</b> para que se mueva sin conexión; en la web real cada luz será una transacción
+    o una liquidación de verdad, en el momento en que ocurre. Mismo cielo, misma tipografía, sin cajas y sin un solo texto dorado:
+    solo las luces llevan color (ámbar como Lightning en el globo, azul hielo para los cortos); todas las cifras van en blanco.
+  </div>
+  <nav class="pnav" aria-label="Piezas"><a href="#pulse-part">1. El latido de Bitcoin</a><a href="#liq-part">2. Liquidaciones en directo</a></nav>
+
+  <!-- ============ 1. THE PULSE ============ -->
+  <section class="part" id="pulse-part" aria-labelledby="pu-h">
+    <p class="crumbs">Crypto / Pulse</p>
+    <h2 class="ph" id="pu-h">Bitcoin, breathing</h2>
+    <p class="lede">Every transaction sent to Bitcoin, the moment it is sent. Each light waits in line by the fee it pays; when a miner finds a block, the ones that fit leave with it.</p>
+
+    <div class="pu-top">
+      <div class="pu-clock"><b class="num" id="pu-clock">0:00</b><span>since the last block</span></div>
+      <dl class="pu-stats">
+        <div><dt>Last block</dt><dd class="num" id="pu-h1">—</dd></div>
+        <div><dt>Waiting</dt><dd class="num" id="pu-wait">—</dd></div>
+        <div><dt>Next block from</dt><dd class="num" id="pu-fee">—</dd></div>
+        <div><dt>Sent in the last minute</dt><dd class="num" id="pu-rate">—</dd></div>
+      </dl>
+    </div>
+
+    <div class="bar">
+      <span class="live-dot" id="pu-live"><i></i>Live</span>
+      <span class="sp"></span>
+      <button class="act" id="pu-pause" type="button">Pause</button>
+      <button class="act" id="pu-block" type="button">Simulate a block</button>
+    </div>
+    <div class="stage"><canvas id="pulse" aria-label="Bitcoin's queue of transactions, simulated"></canvas></div>
+    <p class="pu-news" id="pu-news" aria-live="polite"></p>
+    <p class="read" id="pu-read">Point at a light to read its transaction.</p>
+    <p class="src">Source: mempool.space, live. A light is one transaction: its size is the bitcoin it moves, its brightness the fee it pays per byte. Further left pays more.</p>
+
+    <div class="note" style="margin-top:28px">
+      <b>Cómo se lee.</b>
+      <ul>
+        <li>Cada transacción nueva cae del cielo como una estrella fugaz y se coloca en la cola según la comisión que paga (izquierda = paga más). El color va de un gris frío y tenue (las más baratas) al ámbar y casi blanco (las que más pagan); la zona del próximo bloque se ilumina.</li>
+        <li>La línea discontinua marca lo que cabría en el <b>próximo bloque</b>. Cuando un minero lo encuentra, esas luces se juntan en un bloque blanco que se une a la cadena, a la izquierda, sobre el horizonte. El contador vuelve a cero.</li>
+        <li>Pulsa “Simulate a block” para verlo sin esperar: las luces vuelan en arco hasta el bloque, el horizonte se enciende y un anillo de luz se abre sobre él.</li>
+        <li><b>Ballenas:</b> las transacciones de más de 20 BTC llevan un aro fino y su cifra. Arriba, “Waiting · 12 blocks deep” dice cuántos bloques haría falta para vaciar la cola.</li>
+        <li>Pasa el ratón por una luz: su cifra aparece junto a ella, sin caja.</li>
+        <li>En la web: datos en directo del WebSocket público de mempool.space (ya lo usamos en Network), sin clave y sin cookies. Sin JavaScript o con movimiento reducido, se ve la foto quieta con las cifras.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 2. LIQUIDATIONS ============ -->
+  <section class="part" id="liq-part" aria-labelledby="lq-h">
+    <p class="crumbs">Crypto / Liquidations</p>
+    <h2 class="ph" id="lq-h">Forced out</h2>
+    <p class="lede">Traders who borrowed to bet are closed out by the exchange when the price moves against them. Each drop is one of them, the moment it happens, as large as the bet.</p>
+
+    <dl class="lq-top">
+      <div><dt>Longs closed, last 5 min</dt><dd class="num" id="lq-long">—</dd></div>
+      <div><dt>Shorts closed, last 5 min</dt><dd class="num" id="lq-short">—</dd></div>
+      <div><dt>Largest</dt><dd class="num" id="lq-big">—</dd></div>
+      <div><dt>Pace, last minute</dt><dd class="num" id="lq-pace">—</dd></div>
+      <div><dt>Bitcoin</dt><dd class="num" id="lq-px">—</dd></div>
+    </dl>
+
+    <div class="bar">
+      <span class="live-dot" id="lq-live"><i></i>Live</span>
+      <span role="group" aria-label="Coin"><button class="chip" aria-pressed="true" data-c="all">All</button> <button class="chip" aria-pressed="false" data-c="BTC">BTC</button> <button class="chip" aria-pressed="false" data-c="ETH">ETH</button> <button class="chip" aria-pressed="false" data-c="SOL">SOL</button> <button class="chip" aria-pressed="false" data-c="other">Others</button></span>
+      <span class="sp"></span>
+      <span class="key"><span><i style="background:#ffb048"></i>Longs (bet on a rise)</span><span><i style="background:#8fc8ff"></i>Shorts (bet on a fall)</span></span>
+      <button class="act" id="lq-crash" type="button">Simulate a cascade</button>
+    </div>
+
+    <div class="lq">
+      <div class="stage" style="margin-top:14px"><canvas id="liq" aria-label="Liquidations over the last five minutes, simulated"></canvas>
+        <p class="read" id="lq-read">Point at a drop to read it.</p></div>
+      <div class="feed"><h3>As they happen</h3><ol id="lq-feed" aria-live="off"></ol></div>
+    </div>
+    <p class="src">Source: Binance futures, live; it reports at most the largest closure of each contract every second, so the true total is higher. Bitcoin's price is Binance's.</p>
+
+    <div class="note" style="margin-top:28px">
+      <b>Cómo se lee.</b>
+      <ul>
+        <li>El eje horizontal son los últimos 5 minutos (ahora, a la derecha) y la línea blanca es el precio de Bitcoin. Cada gota cae y se queda donde ocurrió, con su tamaño en dólares.</li>
+        <li>Abajo, cada 10 segundos: hacia abajo lo liquidado en largos, hacia arriba en cortos. Las de más de 1 millón llevan su cifra.</li>
+        <li>Pulsa “Simulate a cascade” para ver un día de pánico: el precio cae y llueven largos. Mientras dura, arriba a la izquierda aparece “Cascade” con lo liquidado en 30 segundos, y cada liquidación de más de 1 millón abre una onda.</li>
+        <li><b>Perfil por precio</b> (a la derecha, bajo la escala): cuánto se liquidó a cada nivel de precio en los 5 minutos. <b>Ritmo:</b> el último minuto frente a la media, “4.2× the usual”.</li>
+        <li><b>Colores nuevos:</b> largos en ámbar cálido, cortos en azul hielo, como luces y nunca como texto. Así el rojo y el verde siguen reservados para subidas y bajadas (el +/− del precio de Bitcoin arriba) y no hace falta ninguna excepción. Las cantidades van en blanco; el lado lleva su punto de color y la palabra Long/Short.</li>
+        <li>En la web: el flujo público de liquidaciones de Binance, sin clave. Ojo: en algunos países Binance está bloqueado; ahí la pieza dirá que no hay conexión.</li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<script>
+(() => {
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const INK = "242,243,243", AMB = "255,176,72", ICE = "143,200,255", LONG = "255,176,72", SHORT = "143,200,255";
+// a transaction's light: cold and faint at the cheapest fees, amber in the middle, near white at the dearest
+const FEEC = [[0, [120, 132, 150], .38], [.55, [255, 176, 72], .8], [.85, [255, 217, 154], .95], [1, [255, 244, 228], 1]];
+function feeCol(q) { for (let i = 1; i < FEEC.length; i++) if (q <= FEEC[i][0]) { const [a, ca, aa] = FEEC[i - 1], [b, cb, ab] = FEEC[i], k = (q - a) / (b - a); return [ca.map((v, j) => Math.round(lerp(v, cb[j], k))).join(","), lerp(aa, ab, k)]; } return [FEEC[3][1].join(","), 1]; }
+const rnd = Math.random, lerp = (a, b, t) => a + (b - a) * t, ease = t => 1 - Math.pow(1 - t, 3);
+const ln = (m, s) => Math.exp(Math.log(m) + s * Math.sqrt(-2 * Math.log(rnd() || 1e-9)) * Math.cos(6.283 * rnd()));
+const gauss = () => Math.sqrt(-2 * Math.log(rnd() || 1e-9)) * Math.cos(6.283 * rnd());
+const fmt = n => n.toLocaleString("en-US");
+const usd = v => v >= 1e6 ? "$" + (v / 1e6).toFixed(2) + "M" : v >= 1e3 ? "$" + (v / 1e3).toFixed(1) + "K" : "$" + Math.round(v);
+function tag(x, lines, px, py, align) {
+  x.save(); x.textAlign = align || "left"; x.shadowColor = "rgba(0,0,0,.95)"; x.shadowBlur = 8;
+  lines.forEach(([txt, font, col], i) => { x.font = font; x.fillStyle = col; x.fillText(txt, px, py + i * 17); x.fillText(txt, px, py + i * 17); });
+  x.restore();
+}
+function fit(c) {
+  const d = Math.min(2, devicePixelRatio || 1), r = c.getBoundingClientRect();
+  c.width = Math.round(r.width * d); c.height = Math.round(r.height * d);
+  const x = c.getContext("2d"); x.setTransform(d, 0, 0, d, 0, 0); return {x, w: r.width, h: r.height};
+}
+
+/* ---------------- 1. The pulse ---------------- */
+const P = {c: document.getElementById("pulse"), tx: [], chain: [], height: 927314, last: performance.now(), paused: false, recent: [], fly: null, hover: null};
+const POOLS = ["Foundry USA", "AntPool", "ViaBTC", "F2Pool", "MARA Pool", "SpiderPool", "Luxor", "Braiins Pool"];
+function newTx(now, falling) {
+  const fee = Math.max(1, Math.min(290, ln(3.2, 1.05)));
+  return {id: [...Array(4)].map(() => (rnd() * 65536 | 0).toString(16).padStart(4, "0")).join(""), fee, vb: Math.round(ln(220, .7)),
+    btc: rnd() < .004 ? ln(90, .7) : ln(.04, 1.9), yj: gauss(), t0: now, fall: falling ? 1100 + rnd() * 500 : 0, ph: rnd() * 6.28};
+}
+for (let i = 0; i < 1500; i++) P.tx.push(newTx(0, false));
+for (let i = 0; i < 3; i++) { const t = newTx(0, false); t.btc = ln(160, .5); P.tx.push(t); }
+for (let i = 0; i < 7; i++) P.chain.push({h: P.height - 6 + i, n: 2600 + (rnd() * 1800 | 0), age: 0});
+const CAP = 280 * 220; // vbytes of one block, scaled to the sample
+function layout(w, h) {
+  const left = Math.min(260, w * .24), right = w - 14, y0 = h * .6;
+  return {left, right, y0, spread: h * .17, fx: r => left + 30 + r * (right - left - 30)};
+}
+function cutoff() {
+  const s = P.tx.filter(t => !t.gone).sort((a, b) => b.fee - a.fee); let v = 0, f = 1;
+  for (const t of s) { v += t.vb; f = t.fee; if (v > CAP) break; }
+  return f;
+}
+function mine() {
+  if (P.fly) return;
+  const f = cutoff(), now = performance.now(), L = layout(P.c.clientWidth, P.c.clientHeight);
+  let v = 0, n = 0, fees = 0;
+  const take = P.tx.filter(t => !t.gone).sort((a, b) => b.fee - a.fee).filter(t => { if (v + t.vb > CAP) return false; v += t.vb; n++; fees += t.fee * t.vb; return true; });
+  take.forEach(t => { t.gone = true; t.leave = now; });
+  P.height++;
+  const scale = 11.4, pool = POOLS[rnd() * POOLS.length | 0];
+  P.fly = {t0: now, take, h: P.height, n: Math.round(n * scale), pool, fees: fees * scale / 1e8};
+  const el = document.getElementById("pu-news");
+  el.innerHTML = `Block <b>${fmt(P.height)}</b> found by <b>${pool}</b>: ${fmt(P.fly.n)} transactions, 3.125 bitcoin and ${(P.fly.fees).toFixed(3)} in fees to the miner.`;
+  P.last = now; void f; void L;
+}
+let pTimer = 0;
+function pulseStep(now, dt) {
+  if (P.paused) return;
+  // arrivals: about 6 a second in the mock
+  pTimer += dt;
+  while (pTimer > 160) { pTimer -= 160 * (.4 + rnd() * 1.2); const t = newTx(now, !RM); P.tx.push(t); P.recent.push(now); }
+  P.recent = P.recent.filter(t => now - t < 60000);
+  if (now - P.last > 42000 + rnd() * 2000) mine();
+  if (P.fly && now - P.fly.t0 > 2600) {
+    P.chain.push({h: P.fly.h, n: P.fly.n, age: now}); if (P.chain.length > 12) P.chain.shift();
+    P.tx = P.tx.filter(t => !t.gone); P.fly = null;
+  }
+}
+function pulseDraw(now) {
+  const {x, w, h} = P.g, L = layout(w, h);
+  x.clearRect(0, 0, w, h);
+  // the horizon
+  const hz = x.createLinearGradient(0, 0, w, 0);
+  const flash = P.fly ? Math.max(0, 1 - Math.abs((now - P.fly.t0) - 1700) / 900) : 0;
+  hz.addColorStop(0, `rgba(${INK},0)`); hz.addColorStop(.25, `rgba(${INK},${.35 + .55 * flash})`); hz.addColorStop(.7, `rgba(${INK},${.12 + .3 * flash})`); hz.addColorStop(1, `rgba(${INK},0)`);
+  x.fillStyle = hz; x.fillRect(0, L.y0 - .5, w, 1);
+  for (const [hh, a0] of [[18, .05], [6, .09]]) { const a = a0 * (1 + 2.5 * flash); const g = x.createLinearGradient(0, L.y0 - hh, 0, L.y0 + hh); g.addColorStop(0, `rgba(${INK},0)`); g.addColorStop(.5, `rgba(${INK},${a})`); g.addColorStop(1, `rgba(${INK},0)`); x.fillStyle = g; x.fillRect(0, L.y0 - hh, w, hh * 2); }
+  const glow = x.createRadialGradient(L.left, L.y0, 0, L.left, L.y0, h * .55);
+  glow.addColorStop(0, `rgba(${INK},.07)`); glow.addColorStop(1, `rgba(${INK},0)`);
+  x.fillStyle = glow; x.fillRect(0, 0, w, h);
+  // the next block's line
+  const live = P.tx.filter(t => !t.gone).sort((a, b) => b.fee - a.fee), n = live.length;
+  let cum = 0, ci = n - 1;
+  live.forEach((t, i) => { t.rk = i / Math.max(1, n - 1); if (t.rkS == null) t.rkS = t.rk; t.rkS += (t.rk - t.rkS) * .08; cum += t.vb; if (cum > CAP && ci === n - 1) ci = i; });
+  const cf = live[ci] ? live[ci].fee : 1, cx = L.fx(ci / Math.max(1, n - 1));
+  { const R0 = L.spread * 2.4, sx = Math.max(.4, (cx - L.left) / R0); x.save(); x.translate(cx, L.y0); x.scale(sx, 1);
+    const g = x.createRadialGradient(0, 0, 0, 0, 0, R0); g.addColorStop(0, `rgba(${AMB},.075)`); g.addColorStop(1, `rgba(${AMB},0)`);
+    x.fillStyle = g; x.beginPath(); x.arc(0, 0, R0, 0, 6.29); x.fill(); x.restore(); }
+  x.setLineDash([3, 5]); x.strokeStyle = `rgba(${INK},.35)`; x.beginPath(); x.moveTo(cx, 34); x.lineTo(cx, h - 40); x.stroke(); x.setLineDash([]);
+  x.font = "500 13px Inter, sans-serif"; x.fillStyle = `rgb(${INK})`; x.textAlign = "right";
+  x.fillText("Next block", cx - 8, 30);
+  x.font = "13px Inter, sans-serif"; x.fillStyle = `rgba(${INK},.62)`; x.textAlign = "left";
+  const depth = Math.max(1, Math.round(live.reduce((v, t) => v + t.vb, 0) / CAP));
+  x.fillText(`Waiting · ${depth} blocks deep`, cx + 8, 30);
+  // fee scale
+  x.fillStyle = `rgba(${INK},.45)`; x.font = "12px Inter, sans-serif"; x.textAlign = "center";
+  const qs = w < 640 ? [0, .5, 1] : [.02, .25, .5, .75, .98];
+  for (const q of qs) { const t = live[Math.round(q * (n - 1))]; if (!t) continue; const fx = L.fx(q); x.fillRect(fx, h - 30, 1, 5); x.textAlign = q === 0 ? "left" : q === 1 ? "right" : "center"; x.fillText((t.fee >= 10 ? t.fee.toFixed(0) : t.fee.toFixed(1)) + " sat/vB", fx, h - 12); }
+  if (w >= 640) { x.textAlign = "left"; x.fillText("← pays more", L.left - 120, h - 12); }
+  // transactions
+  const fly = P.fly, ft = fly ? (now - fly.t0) : 0;
+  const bx = L.left - 34, by = L.y0;
+  x.globalCompositeOperation = "lighter";
+  for (const t of P.tx) {
+    let tx = L.fx(t.rkS == null ? .5 : t.rkS) + Math.sin(now / 2400 + t.ph) * 2.2, ty = L.y0 + t.yj * L.spread * .85 + Math.cos(now / 3100 + t.ph) * 2;
+    const [col, ca] = feeCol(1 - (t.rkS == null ? .5 : t.rkS));
+    let a = ca, r = Math.max(.7, Math.min(4.6, .8 + Math.sqrt(t.btc) * 1.6));
+    if (t.fall && now - t.t0 < t.fall) {
+      const k = ease((now - t.t0) / t.fall), sx = tx + 120, sy = -20;
+      const px = lerp(sx, tx, k), py = lerp(sy, ty, k);
+      x.strokeStyle = `rgba(${col},${.55 * (1 - k)})`; x.lineWidth = r * .9; x.beginPath(); x.moveTo(px + 34 * (1 - k), py - 70 * (1 - k)); x.lineTo(px, py); x.stroke();
+      tx = px; ty = py; a = Math.min(1, a + .4 * (1 - k));
+    }
+    if (t.gone && fly) {
+      const k = ease(Math.min(1, ft / 1300));
+      const ex = bx + (t.yj * 5) % 12, ey = by + (t.ph * 3) % 12 - 6, mx = (tx + ex) / 2, my = Math.min(ty, ey) - 60 - (t.ph * 13) % 50;
+      tx = (1 - k) * (1 - k) * tx + 2 * (1 - k) * k * mx + k * k * ex; ty = (1 - k) * (1 - k) * ty + 2 * (1 - k) * k * my + k * k * ey; a *= 1 - Math.max(0, (ft - 1100) / 400);
+      if (a <= 0) continue;
+    }
+    t.sx = tx; t.sy = ty; t.r = r;
+    if (r > 1.6) { const g = x.createRadialGradient(tx, ty, 0, tx, ty, r * 4); g.addColorStop(0, `rgba(${col},${a * .28})`); g.addColorStop(1, `rgba(${col},0)`); x.fillStyle = g; x.beginPath(); x.arc(tx, ty, r * 4, 0, 6.29); x.fill(); }
+    x.fillStyle = t === P.hover ? `rgb(${INK})` : `rgba(${col},${a})`;
+    x.beginPath(); x.arc(tx, ty, r, 0, 6.29); x.fill();
+  }
+  x.globalCompositeOperation = "source-over";
+  for (const t of P.tx.filter(t => t.btc >= 20 && !t.gone && t.sx != null && !(t.fall && now - t.t0 < t.fall)).sort((a, b) => b.btc - a.btc).reduce((o, t) => { if (o.length < (w < 640 ? 2 : 4) && o.every(q => Math.abs(q.sx - t.sx) > 80 || Math.abs(q.sy - t.sy) > 30)) o.push(t); return o; }, [])) {
+    x.strokeStyle = `rgba(${INK},.45)`; x.lineWidth = 1; x.beginPath(); x.arc(t.sx, t.sy, t.r + 7 + Math.sin(now / 700 + t.ph) * 1.5, 0, 6.29); x.stroke();
+    tag(x, [[`${fmt(Math.round(t.btc))} BTC`, "600 12px Inter, sans-serif", `rgb(${INK})`]], Math.max(34, Math.min(w - 34, t.sx)), t.sy - t.r - 13, "center");
+  }
+  if (P.hover && P.hover.sx != null) {
+    const t = P.hover; x.strokeStyle = `rgba(${INK},.9)`; x.lineWidth = 1; x.beginPath(); x.arc(t.sx, t.sy, t.r + 5, 0, 6.29); x.stroke();
+    const right = t.sx < w - 190;
+    tag(x, [[`${t.btc < .01 ? t.btc.toFixed(5) : t.btc.toFixed(3)} BTC`, "600 13px Inter, sans-serif", `rgb(${INK})`], [`${t.fee.toFixed(1)} sat/vB · ${t.fee >= cf ? "next block" : "waiting"}`, "12px Inter, sans-serif", `rgba(${INK},.75)`]], t.sx + (right ? 14 : -14), t.sy - 4, right ? "left" : "right");
+  }
+  // the chain, on the horizon at the left
+  const S = 34, gap = 12;
+  const shift = fly ? ease(Math.max(0, Math.min(1, (ft - 1500) / 900))) : 0;
+  for (let i = P.chain.length - 1, k = 0; i >= 0; i--, k++) {
+    const b = P.chain[i], xx = bx - S / 2 - (k + shift) * (S + gap) - S - gap, op = Math.max(0, 1 - k * .14);
+    if (xx < -S) continue;
+    x.strokeStyle = `rgba(${INK},${.55 * op})`; x.lineWidth = 1; x.strokeRect(xx, by - S / 2, S, S);
+    x.fillStyle = `rgba(${INK},${(k === 0 ? .22 : .07) * op})`; x.fillRect(xx, by - S / 2, S, S);
+    if (k < 4) { x.fillStyle = `rgba(${INK},${.6 * op})`; x.font = "11px Inter, sans-serif"; x.textAlign = "center"; x.fillText(fmt(b.h), xx + S / 2, by + S / 2 + 16); }
+    if (k < P.chain.length - 1) { x.fillStyle = `rgba(${INK},${.3 * op})`; x.fillRect(xx + S, by - .5, gap, 1); }
+  }
+  // the block being made
+  if (fly) {
+    const k = ease(Math.max(0, Math.min(1, (ft - 900) / 700))), s = S * k;
+    x.shadowColor = `rgba(${INK},.9)`; x.shadowBlur = 28 * (1 - Math.max(0, (ft - 1800) / 800));
+    x.fillStyle = `rgba(${INK},${.85 * k})`; x.fillRect(bx - s / 2 - shift * (S + gap), by - s / 2, s, s); x.shadowBlur = 0;
+    if (!RM && ft > 1500 && ft < 3200) { const q = (ft - 1500) / 1700; x.strokeStyle = `rgba(${INK},${.5 * (1 - q)})`; x.lineWidth = 1.2; x.beginPath(); x.ellipse(bx - shift * (S + gap), by, 20 + q * 260, 8 + q * 60, 0, 0, 6.29); x.stroke(); }
+  } else {
+    x.setLineDash([2, 4]); x.strokeStyle = `rgba(${INK},.3)`; x.strokeRect(bx - S / 2, by - S / 2, S, S); x.setLineDash([]);
+    x.fillStyle = `rgba(${INK},.5)`; x.font = "11px Inter, sans-serif"; x.textAlign = "center"; x.fillText(fmt(P.height + 1), bx, by + S / 2 + 16);
+  }
+  // figures
+  const s = Math.floor((now - P.last) / 1000);
+  document.getElementById("pu-clock").textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  document.getElementById("pu-h1").textContent = fmt(P.height);
+  document.getElementById("pu-wait").textContent = fmt(Math.round(P.tx.filter(t => !t.gone).length * 27.3));
+  document.getElementById("pu-fee").textContent = cf.toFixed(1) + " sat/vB";
+  document.getElementById("pu-rate").textContent = fmt(Math.round(P.recent.length * 1.15 * (60000 / Math.max(1, Math.min(60000, now - pStart)))));
+}
+const pStart = performance.now();
+P.c.addEventListener("pointermove", e => {
+  const r = P.c.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top; let best = null, bd = 144;
+  for (const t of P.tx) { if (t.sx == null || t.gone) continue; const d = (t.sx - mx) ** 2 + (t.sy - my) ** 2; if (d < bd) { bd = d; best = t; } }
+  P.hover = best;
+  document.getElementById("pu-read").innerHTML = best ? `Transaction <b>${best.id.slice(0, 6)}…${best.id.slice(-4)}</b> · moves <b>${best.btc < .01 ? best.btc.toFixed(5) : best.btc.toFixed(3)} BTC</b> · pays <b>${best.fee.toFixed(1)} sat/vB</b> · ${fmt(best.vb)} vB · ${best.fee >= cutoff() ? "in the next block" : "waiting"}` : "Point at a light to read its transaction.";
+});
+P.c.addEventListener("pointerleave", () => { P.hover = null; });
+document.getElementById("pu-block").onclick = () => { if (!P.paused) mine(); };
+document.getElementById("pu-pause").onclick = e => { P.paused = !P.paused; e.target.textContent = P.paused ? "Resume" : "Pause"; document.getElementById("pu-live").parentElement.classList.toggle("paused", P.paused); };
+
+/* ---------------- 2. Liquidations ---------------- */
+const Q = {c: document.getElementById("liq"), ev: [], px: [], price: 98420, filter: "all", crash: 0, hover: null};
+const WIN = 300000, COINS = [["BTC", .46], ["ETH", .24], ["SOL", .12], ["XRP", .05], ["DOGE", .05], ["BNB", .03], ["SUI", .03], ["PEPE", .02]];
+const EX = ["Binance"];
+function coin() { let r = rnd(); for (const [c, p] of COINS) { if ((r -= p) < 0) return c; } return "BTC"; }
+const t0 = performance.now();
+// five minutes of history so the chart is full from the start
+(function seed() {
+  let p = 98420, mom = 0;
+  for (let t = t0 - WIN; t <= t0; t += 1000) {
+    mom = mom * .96 + gauss() * .00025; p *= 1 + mom * .3 + gauss() * .00018; Q.px.push({t, p});
+    const n = rnd() < .55 ? 1 : 0;
+    for (let i = 0; i < n; i++) addLiq(t, p, mom, true);
+  }
+  Q.price = p; Q.mom = mom;
+})();
+function addLiq(t, p, mom, quiet) {
+  const longBias = .5 - Math.max(-.4, Math.min(.4, mom * 900)) + (Q.crash > 0 ? .4 : 0);
+  const side = rnd() < Math.min(.96, longBias) ? "L" : "S";
+  const v = Math.min(9e6, ln(Q.crash > 0 ? 42000 : 9000, 1.35));
+  const e = {t, p: p * (1 + gauss() * .0004), side, v, c: coin(), x: EX[0], born: quiet ? t - 2000 : t};
+  Q.ev.push(e);
+  if (!quiet) feed(e);
+}
+const FEED = document.getElementById("lq-feed");
+function feed(e) {
+  if (!pass(e)) return;
+  const d = new Date(), li = document.createElement("li");
+  if (e.v >= 1e6) li.className = "big";
+  li.innerHTML = `<span class="t num">${d.toTimeString().slice(0, 8)}</span><span>${e.c}</span><span class="sd sd--${e.side}">${e.side === "L" ? "Long" : "Short"}</span><span class="v num">${usd(e.v)}</span>`;
+  FEED.prepend(li); while (FEED.children.length > 40) FEED.lastChild.remove();
+}
+const pass = e => Q.filter === "all" || (Q.filter === "other" ? !["BTC", "ETH", "SOL"].includes(e.c) : e.c === Q.filter);
+let qAcc = 0;
+function liqStep(now, dt) {
+  qAcc += dt;
+  while (qAcc >= 1000) {
+    qAcc -= 1000;
+    if (Q.crash > 0) { Q.mom = Q.mom * .9 - .0012; Q.crash--; } else Q.mom = Q.mom * .96 + gauss() * .00025;
+    Q.price *= 1 + Q.mom * .3 + gauss() * .00018;
+    const t = now - qAcc; Q.px.push({t, p: Q.price});
+  }
+  const rate = Q.crash > 0 ? .014 : .0009;
+  if (rnd() < rate * dt) addLiq(now, Q.price, Q.mom, false);
+  Q.px = Q.px.filter(o => now - o.t < WIN + 4000); Q.ev = Q.ev.filter(o => now - o.t < WIN + 4000);
+}
+function liqDraw(now) {
+  const {x, w, h} = Q.g; x.clearRect(0, 0, w, h);
+  const top = 30, histH = 90, bot = h - histH - 30, R = w - 96;
+  const vis = Q.px.filter(o => now - o.t < WIN);
+  let lo = Infinity, hi = -Infinity; for (const o of vis) { lo = Math.min(lo, o.p); hi = Math.max(hi, o.p); }
+  const pad = (hi - lo) * .25 + 40; lo -= pad; hi += pad;
+  const X = t => R - (now - t) / WIN * R, Y = p => bot - (p - lo) / (hi - lo) * (bot - top);
+  // grid and price scale
+  x.font = "12px Inter, sans-serif"; x.textAlign = "left";
+  const step = Math.pow(10, Math.floor(Math.log10((hi - lo) / 3))); const st = (hi - lo) / step > 6 ? step * 2 : step;
+  for (let v = Math.ceil(lo / st) * st; v < hi; v += st) { const y = Y(v); x.fillStyle = `rgba(${INK},.08)`; x.fillRect(0, y, R, 1); }
+  for (let m = 1; m <= 4; m++) { const xx = X(now - m * 60000); x.fillStyle = `rgba(${INK},.45)`; x.textAlign = "center"; x.fillText(`−${m} min`, xx, h - 8); }
+  x.textAlign = "left"; x.fillText("now", R + 8, h - 8);
+  // the price, a line of light
+  x.beginPath(); vis.forEach((o, i) => i ? x.lineTo(X(o.t), Y(o.p)) : x.moveTo(X(o.t), Y(o.p)));
+  for (const [lw, a] of [[9, .04], [4, .1], [1.6, 1]]) { x.strokeStyle = `rgba(${INK},${a})`; x.lineWidth = lw; x.stroke(); }
+  const last = vis[vis.length - 1];
+  if (last) { x.fillStyle = `rgb(${INK})`; x.beginPath(); x.arc(X(last.t), Y(last.p), 3.5, 0, 6.29); x.fill(); }
+  // the drops
+  let sumL = 0, sumS = 0, big = null; const bins = {}, bigs = [];
+  for (const e of Q.ev) {
+    if (now - e.t > WIN || !pass(e)) continue;
+    if (e.side === "L") sumL += e.v; else sumS += e.v;
+    if (!big || e.v > big.v) big = e;
+    const b = Math.floor((now - e.t) / 10000); bins[b] = bins[b] || {L: 0, S: 0}; bins[b][e.side] += e.v;
+    const r = Math.max(2, Math.min(18, Math.sqrt(e.v) / 40));
+    let y = Y(e.p), k = Math.min(1, (now - e.born) / 700);
+    if (!RM && k < 1) y = lerp(e.side === "L" ? top - 30 : top - 30, y, ease(k));
+    const col = e.side === "L" ? LONG : SHORT;
+    const xx = Math.min(R - r, X(e.t)); e.sx = xx; e.sy = y; e.r = r;
+    // a clean bubble: a faint fill, a fine rim and a bright core; overlaps stay legible instead of burning white
+    x.fillStyle = `rgba(${col},${e === Q.hover ? .3 : .09})`; x.beginPath(); x.arc(xx, y, r, 0, 6.29); x.fill();
+    x.strokeStyle = `rgba(${col},${e === Q.hover ? 1 : .55})`; x.lineWidth = 1; x.stroke();
+    x.fillStyle = `rgb(${col})`; x.beginPath(); x.arc(xx, y, 1.6, 0, 6.29); x.fill();
+
+    const kb = (now - e.born) / 1800;
+    if (!RM && e.v >= 1e6 && kb > 0 && kb < 1) { x.strokeStyle = `rgba(${col},${.35 * (1 - kb)})`; x.lineWidth = 1; x.beginPath(); x.arc(xx, y, r + kb * 46, 0, 6.29); x.stroke(); }
+    if (e.v >= 1e6) bigs.push({e, xx, y, r});
+  }
+  // the largest closures named, three at most, never on top of one another
+  bigs.sort((a, b) => b.e.v - a.e.v).reduce((o, b) => { if (o.length < 3 && o.every(q => Math.abs(q.xx - b.xx) > 90 || Math.abs(q.y - b.y) > 26)) o.push(b); return o; }, [])
+    .forEach(b => tag(x, [[`${usd(b.e.v)} ${b.e.c}`, "600 12px Inter, sans-serif", `rgb(${INK})`]], Math.min(R - 40, b.xx), b.y - b.r - 8, "center"));
+  // where the price stood when they were closed: a profile at the right, under the scale
+  const NB = 24, prof = Array.from({length: NB}, () => ({L: 0, S: 0}));
+  for (const e of Q.ev) { if (now - e.t > WIN || !pass(e)) continue; const b = Math.max(0, Math.min(NB - 1, Math.floor((e.p - lo) / (hi - lo) * NB))); prof[b][e.side] += e.v; }
+  const pm = Math.max(1, ...prof.map(b => Math.sqrt(b.L + b.S))), bh = (bot - top) / NB;
+  prof.forEach((b, i) => { const y = bot - (i + 1) * bh, wl = Math.sqrt(b.L + b.S) / pm * 64, wL = (b.L + b.S) ? wl * b.L / (b.L + b.S) : 0;
+    const yy = y + bh / 2 - 1; x.fillStyle = `rgba(${LONG},.55)`; x.fillRect(R + 4, yy, wL, 2); x.fillStyle = `rgba(${SHORT},.55)`; x.fillRect(R + 4 + wL, yy, wl - wL, 2); });
+  for (let v = Math.ceil(lo / st) * st; v < hi; v += st) tag(x, [["$" + fmt(Math.round(v)), "12px Inter, sans-serif", `rgba(${INK},.6)`]], R + 8, Y(v) + 4);
+  // a cascade, named while it lasts
+  let c30 = {L: 0, S: 0}, m1 = 0, all = 0;
+  for (const e of Q.ev) { if (!pass(e)) continue; const age = now - e.t; if (age < 30000) c30[e.side] += e.v; if (age < 60000) m1 += e.v; if (age < WIN) all += e.v; }
+  const cs = c30.L > c30.S ? "L" : "S", cv = c30[cs];
+  if (cv > 4e6) tag(x, [["Cascade", "700 15px Inter, sans-serif", `rgb(${INK})`], [`${usd(cv)} of ${cs === "L" ? "longs" : "shorts"} closed in 30 seconds`, "13px Inter, sans-serif", `rgba(${INK},.8)`]], 4, top + 6);
+  const pace = all ? m1 / (all / 5) : 0;
+  document.getElementById("lq-pace").textContent = pace ? `${pace.toFixed(1)}× the usual` : "—";
+  if (Q.hover && Q.hover.sx != null) { const e = Q.hover, right = e.sx < R - 200;
+    tag(x, [[`${usd(e.v)} ${e.c} ${e.side === "L" ? "long" : "short"}`, "600 13px Inter, sans-serif", `rgb(${INK})`], [`closed at $${fmt(Math.round(e.p))}`, "12px Inter, sans-serif", `rgba(${INK},.75)`]], e.sx + (right ? e.r + 10 : -e.r - 10), e.sy - 4, right ? "left" : "right"); }
+  // every ten seconds: shorts up, longs down
+  const mid = bot + 24 + histH / 2;
+  x.fillStyle = `rgba(${INK},.2)`; x.fillRect(0, mid, R, 1);
+  let mx = 1; for (const k in bins) mx = Math.max(mx, Math.sqrt(bins[k].L), Math.sqrt(bins[k].S));
+  const bw = R / 30, bpad = Math.max(2, bw * .28);
+  for (const k in bins) {
+    const xx = R - (+k + 1) * bw + 1, bl = bins[k];
+    x.fillStyle = `rgba(${SHORT},.75)`; const hs = Math.sqrt(bl.S) / mx * (histH / 2 - 4); x.fillRect(xx + bpad / 2, mid - hs, bw - bpad, hs);
+    x.fillStyle = `rgba(${LONG},.75)`; const hl = Math.sqrt(bl.L) / mx * (histH / 2 - 4); x.fillRect(xx + bpad / 2, mid + 1, bw - bpad, hl);
+  }
+  x.fillStyle = `rgba(${INK},.5)`; x.font = "11px Inter, sans-serif"; x.textAlign = "left";
+  x.fillText("Shorts", R + 8, mid - 8); x.fillText("Longs", R + 8, mid + 16);
+  document.getElementById("lq-long").textContent = usd(sumL);
+  document.getElementById("lq-short").textContent = usd(sumS);
+  document.getElementById("lq-big").textContent = big ? `${usd(big.v)} ${big.c} ${big.side === "L" ? "long" : "short"}` : "—";
+  const first = vis[0], ch = first && last ? (last.p / first.p - 1) * 100 : 0, el = document.getElementById("lq-px");
+  el.innerHTML = last ? `$${fmt(Math.round(last.p))} <span class="${ch > 0.005 ? "up" : ch < -0.005 ? "dn" : ""}" style="font-size:.875rem">${ch > 0.005 ? "+" : ch < -0.005 ? "−" : ""}${Math.abs(ch).toFixed(2)}%</span>` : "—";
+}
+Q.c.addEventListener("pointermove", e => {
+  const r = Q.c.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top; let best = null, bd = Infinity;
+  for (const o of Q.ev) { if (o.sx == null || !pass(o)) continue; const d = Math.hypot(o.sx - mx, o.sy - my); if (d < Math.max(8, o.r) && d < bd) { bd = d; best = o; } }
+  Q.hover = best;
+  document.getElementById("lq-read").innerHTML = best ? `<b>${best.c}</b> ${best.side === "L" ? "long" : "short"} closed at <b>$${fmt(Math.round(best.p))}</b>: <b>${usd(best.v)}</b> · ${best.x} · ${Math.round((performance.now() - best.t) / 1000)}s ago` : "Point at a drop to read it.";
+});
+document.querySelectorAll("[data-c]").forEach(b => b.onclick = () => {
+  document.querySelectorAll("[data-c]").forEach(o => o.setAttribute("aria-pressed", o === b)); Q.filter = b.dataset.c; FEED.innerHTML = "";
+});
+document.getElementById("lq-crash").onclick = () => { Q.crash = 22; };
+
+/* ---------------- loop ---------------- */
+function size() { P.g = fit(P.c); Q.g = fit(Q.c); }
+size(); addEventListener("resize", size);
+let prev = performance.now();
+function frame(now) {
+  const dt = Math.min(100, now - prev); prev = now;
+  pulseStep(now, dt); liqStep(now, dt);
+  pulseDraw(now); liqDraw(now);
+  if (!RM) requestAnimationFrame(frame); else setTimeout(() => requestAnimationFrame(frame), 1000);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

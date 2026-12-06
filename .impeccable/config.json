@@ -107,6 +107,15 @@
         ],
         "createdAt": "2026-12-05T21:32:35.655Z",
         "reason": "Mock of TradingView's ticker tape widget, which scrolls on its own; the same tape is already on Live Markets (DESIGN.md, Homepage tape)"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "docs/proposals/crypto-pulse.html"
+        ],
+        "createdAt": "2026-12-06T12:32:17.918Z",
+        "reason": "The Live dot marks real streams (mempool.space, Binance) in the built pages; it stops when paused and under reduced motion"
       }
     ]
   },

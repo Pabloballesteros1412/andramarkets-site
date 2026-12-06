@@ -89,8 +89,11 @@ def pages(site):
 <div class="dd__plot dd__plot--pending"><p class="dd__pending">Data pending</p></div></div></main>"""
         out = {"crypto/": cshell(site, title="Crypto: Andra Markets", desc="Where the coins trade, and what they are worth.",
                                      body=body, home="../", base="../", path="crypto/")}
-        for path, title in ((TRADES, "Where it trades"), ("crypto/prices/", "Prices"), (COMPARE, "Compare"), ("crypto/bitcoin/", "Bitcoin"), ("crypto/derivatives/", "Derivatives"), ("crypto/network/", "Network"), ("crypto/stablecoins/", "Stablecoins &amp; DeFi")):
-            out[path] = pending(site, path, title)
+        for path, title in SECTIONS:
+            if path not in (PULSE, LIQ):
+                out[path] = pending(site, path, title)
+        out[PULSE] = pulse_page(site)
+        out[LIQ] = liq_page(site)
         return out
     coins = d["coins"]
     try:
@@ -165,7 +168,88 @@ def pages(site):
     out["crypto/derivatives/"] = derivs_page(site, d, hist, load_derivs(site))
     out["crypto/network/"] = network_page(site, d, nw)
     out["crypto/stablecoins/"] = defi_page(site, d, load_defi(site))
+    out[PULSE] = pulse_page(site)
+    out[LIQ] = liq_page(site)
     return out
+
+
+# ---- Live, in the reader's browser (owner-approved sketches, 6 Dec 2026: docs/proposals/crypto-pulse.html) -------------
+# Neither page carries data of the build: the browser asks mempool.space (Pulse) and Binance (Liquidations) itself,
+# without a key or cookies, and the build admits only that host in the page's policy (csp_policy in build_site.py).
+def live_fail(what):
+    return (f'<p class="lv-fail">{what} did not answer. A content blocker or a lost connection can stop it; '
+            f'the page tries again when you reload it.</p>')
+
+
+def pulse_page(site):
+    stats = "".join(f'<div><dt>{k}</dt><dd data-pu="{v}">—</dd></div>' for k, v in (
+        ("Last block", "h"), ("Waiting", "wait"), ("Next block from", "fee"), ("Next block pays", "pays")))
+    body = f"""<main id="main" class="page dd cs-page lv-page">
+  <div class="wrap">
+    <header class="page__head dd__head">
+      <h1 class="page__title">Bitcoin, breathing</h1>
+      <p class="lede">Every transaction sent to Bitcoin, the moment it is sent. Each light waits in line by the fee it pays; when a miner finds a block, the ones that fit leave with it.</p>
+      <p class="note__meta"><span>mempool.space</span><span>Live</span><span>No cookies</span></p>
+    </header>
+    <section class="pu" aria-label="Bitcoin's queue of transactions, live">
+      <div class="pu__top">
+        <p class="pu__clock"><b data-pu="clock">—</b><span>since the last block</span></p>
+        <dl class="lv-stats">{stats}</dl>
+      </div>
+      <div class="lv-bar">
+        <span class="lv-dot"><i></i>Live</span><span class="lv-sp"></span>
+        <button class="btn btn--ghost btn--sm pu__pause" type="button">Pause</button>
+      </div>
+      <canvas class="pu__c" role="img" aria-label="Bitcoin's queue of transactions, each a light placed by the fee it pays, the dearest at the left; a dashed line marks what fits in the next block, and the chain of blocks sits on the horizon at the left."></canvas>
+      {live_fail("mempool.space")}
+      <p class="pu__news" aria-live="polite"></p>
+      <p class="lv-read pu__read">Point at a light to read its transaction.</p>
+      <p class="report__src">Source: mempool.space, live. The lights already waiting are drawn from the queue's fee bands; the transactions sent since you opened the page fall in as they arrive, each as large as the bitcoin it moves. Brighter pays more per byte; further left pays more. Waiting counts every transaction in mempool.space's queue.</p>
+      <noscript><p class="lv-fail" style="display:block">This page draws Bitcoin's queue live in your browser, and needs JavaScript.</p></noscript>
+    </section>
+    {more(site, PULSE, "../../")}
+  </div>
+</main>"""
+    return site.shell(title="Pulse: Crypto: Andra Markets", desc="Bitcoin's queue of transactions, live: every transaction a light by the fee it pays, and every block as it is found.",
+                      body=body, home="../../", base="../../", path=PULSE, scripts=("crypto-pulse.js",))
+
+
+def liq_page(site):
+    chips = "".join(f'<button type="button" class="chip" data-c="{v}" aria-pressed="{"true" if v == "all" else "false"}">{t}</button>'
+                    for v, t in (("all", "All"), ("BTC", "BTC"), ("ETH", "ETH"), ("SOL", "SOL"), ("other", "Others")))
+    stats = (f'<div><dt>Longs closed, <span data-lq="k">last 5 min</span></dt><dd data-lq="long">—</dd></div>'
+             f'<div><dt>Shorts closed, <span data-lq="k2">last 5 min</span></dt><dd data-lq="short">—</dd></div>'
+             '<div><dt>Largest</dt><dd data-lq="big">—</dd></div><div><dt>Pace, last minute</dt><dd data-lq="pace">—</dd></div>'
+             '<div><dt>Bitcoin</dt><dd data-lq="px">—</dd></div>')
+    body = f"""<main id="main" class="page dd cs-page lv-page">
+  <div class="wrap">
+    <header class="page__head dd__head">
+      <h1 class="page__title">Forced out</h1>
+      <p class="lede">Traders who borrowed to bet are closed out by the exchange when the price moves against them. Each bubble is one of them, the moment it happens, as large as the bet.</p>
+      <p class="note__meta"><span>Binance futures</span><span>Live</span><span data-lq="since">Watching</span></p>
+    </header>
+    <section class="lq" aria-label="Liquidations on Binance's futures, live">
+      <dl class="lv-stats lq__stats">{stats}</dl>
+      <div class="lv-bar">
+        <span class="lv-dot"><i></i>Live</span>
+        <div class="filters dd__ranges" role="group" aria-label="Coin">{chips}</div>
+        <span class="lv-sp"></span>
+        <span class="lq__key"><span class="lq__sd lq__sd--L">Longs (bet on a rise)</span><span class="lq__sd lq__sd--S">Shorts (bet on a fall)</span></span>
+      </div>
+      <div class="lq__grid">
+        <div><canvas class="lq__c" role="img" aria-label="The last five minutes of Bitcoin's price, with each liquidation as a bubble as large as the bet where the price stood: longs in amber, shorts in pale blue; below, the sums every ten seconds."></canvas>
+          {live_fail("Binance")}
+          <p class="lv-read lq__read">Point at a bubble to read it.</p></div>
+        <div class="lq__feed"><h2>As they happen</h2><ol aria-live="off"></ol></div>
+      </div>
+      <p class="report__src">Source: Binance futures, live. Binance reports at most the largest closure of each contract every second, so the true sums are higher. Every coin's closures sit where Bitcoin's price stood at that moment; the price is Binance's mark price. Binance is not reachable from some countries.</p>
+      <noscript><p class="lv-fail" style="display:block">This page follows Binance's liquidations live in your browser, and needs JavaScript.</p></noscript>
+    </section>
+    {more(site, LIQ, "../../")}
+  </div>
+</main>"""
+    return site.shell(title="Liquidations: Crypto: Andra Markets", desc="Leveraged crypto traders closed out on Binance, live: every liquidation as it happens, on Bitcoin's price, with the cascades named.",
+                      body=body, home="../../", base="../../", path=LIQ, scripts=("crypto-liq.js",))
 
 
 def moved(site, path, to, title):
@@ -215,7 +299,9 @@ def landing(site, d, when, trade, nw):
 # ---- the other sections ------------------------------------------------------------------------------------------
 TRADES = "crypto/exchanges/"
 COMPARE = "crypto/compare/"
-SECTIONS = ((TRADES, "Where it trades"), ("crypto/prices/", "Prices"), (COMPARE, "Compare"), ("crypto/bitcoin/", "Bitcoin"), ("crypto/derivatives/", "Derivatives"), ("crypto/network/", "Network"), ("crypto/stablecoins/", "Stablecoins &amp; DeFi"))
+PULSE = "crypto/pulse/"
+LIQ = "crypto/liquidations/"
+SECTIONS = ((TRADES, "Where it trades"), ("crypto/prices/", "Prices"), (COMPARE, "Compare"), ("crypto/bitcoin/", "Bitcoin"), (PULSE, "Pulse"), (LIQ, "Liquidations"), ("crypto/derivatives/", "Derivatives"), ("crypto/network/", "Network"), ("crypto/stablecoins/", "Stablecoins &amp; DeFi"))
 HALVINGS = (("2012-11-28", 210000), ("2016-07-09", 420000), ("2020-05-11", 630000), ("2024-04-20", 840000))
 MON = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
 

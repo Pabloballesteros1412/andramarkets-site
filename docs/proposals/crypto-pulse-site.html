@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse: Crypto: Andra Markets (mock)</title>
+<meta name="description" content="Network, in Crypto.">
+<meta name="theme-color" content="#000000">
+<script>(function(){var t='dark';document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#000000'})();try{if(localStorage.getItem('andra-session'))document.documentElement.classList.add('signed')}catch(e){}try{var c=JSON.parse(localStorage.getItem('andra-consent'));if(c&&c.tv&&Date.now()-c.at<31536e6)document.documentElement.classList.add('ck-tv')}catch(e){}</script>
+<script>(function(){try{var a=+sessionStorage.getItem('andra-arrive');sessionStorage.removeItem('andra-arrive');if(a&&Date.now()-a<8000&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('arrive')}catch(e){}})();addEventListener('pagereveal',function(e){var v=e.viewTransition;if(!v)return;v.ready.catch(function(){});v.types.add('enter');var n=null;try{n=JSON.parse(sessionStorage.getItem('andra-move'));sessionStorage.removeItem('andra-move')}catch(x){}if(!n||!(Date.now()-n.at<8000))return;if(n.back)v.types.add('back');var h=n.menu&&document.querySelector('main .page__title');if(h&&h.offsetHeight&&h.offsetHeight<parseFloat(getComputedStyle(h).fontSize)*1.5)v.types.add('menu')});</script>
+<style>@media (prefers-reduced-motion: no-preference){@view-transition{navigation:auto;types:section}}</style>
+<link rel="expect" href="#main" blocking="render">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Andra Markets">
+<meta property="og:title" content="Network: Crypto: Andra Markets">
+<meta property="og:description" content="Network, in Crypto.">
+<meta property="og:image" content="../../assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Andra Markets engraved horse beside the line Markets, on the record.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=2cbb322e2a"><link rel="stylesheet" href="../../assets/theme.css?v=9a8048aa5a">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"a[href$=\".pdf\"], a[download], a[target]"}}]},"eagerness":"moderate"}]}</script>
+<style>
+.cx .num,.cx td{font-variant-numeric:tabular-nums}
+.cx .up{color:var(--up-text)}.cx .dn{color:var(--down-text)}
+.cx .bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:22px}
+.cx .bar .sp{flex:1}
+.cx .bar .filters{margin:0}
+.live-dot{display:inline-flex;align-items:center;gap:8px;font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.live-dot i{width:7px;height:7px;border-radius:50%;background:var(--ink);animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{50%{opacity:.25}}
+.paused .live-dot i{animation:none;opacity:.35}
+.cx .src{font-size:.8125rem;color:var(--ink-3);margin-top:12px}
+.cx .key{display:flex;gap:18px;font-size:.8125rem;color:var(--ink-2)}
+.cx .key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:0}
+@media (prefers-reduced-motion:reduce){.live-dot i,.feed li{animation:none}}
+/* 1. The pulse */
+.pu-top{display:grid;grid-template-columns:auto 1fr;gap:28px 56px;align-items:end;margin-top:34px}
+.pu-clock b{display:block;font-size:clamp(3.5rem,9vw,6.5rem);font-weight:800;letter-spacing:-.05em;line-height:.9}
+.pu-clock span{font-size:.875rem;color:var(--ink-2)}
+.pu-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule)}
+.pu-stats div{padding:12px 16px 0 0}
+.pu-stats dt{font-size:.8125rem;color:var(--ink-2)}
+.pu-stats dd{margin:2px 0 0;font-size:1.375rem;font-weight:500;letter-spacing:-.01em}
+.stage{position:relative;margin-top:26px}
+.stage canvas{display:block;width:100%;cursor:crosshair}
+#pulse{height:min(68vh,600px);min-height:440px}
+.pu-news{min-height:28px;margin-top:12px;font-size:.9375rem;color:var(--ink-2);transition:opacity .6s}
+.pu-news b{color:var(--ink);font-weight:600}
+.read{min-height:24px;margin-top:6px;font-size:.875rem;color:var(--ink-2)}
+.read b{color:var(--ink);font-weight:500}
+@media (max-width:820px){.pu-top{grid-template-columns:1fr}.pu-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.pu-stats div{padding-bottom:10px}}
+
+/* 2. Liquidations */
+.lq-top{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--rule);margin-top:34px}
+.lq-top div{padding:12px 16px 0 0}
+.lq-top dt{font-size:.8125rem;color:var(--ink-2)}
+.lq-top dd{margin:2px 0 0;font-size:1.375rem;font-weight:500}
+.lq{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:0 36px;margin-top:22px}
+#liq{height:min(64vh,560px);min-height:420px}
+.feed{border-top:1px solid var(--rule-strong);font-size:.875rem;align-self:start}
+.feed h3{font-size:.9375rem;font-weight:600;padding:10px 0 8px}
+.feed ol{list-style:none;margin:0;padding:0;height:min(58vh,500px);overflow:hidden;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.feed li{display:grid;grid-template-columns:62px 42px 58px 1fr;gap:8px;padding:7px 0;border-top:1px solid var(--rule);animation:in .5s cubic-bezier(.2,.8,.2,1)}
+.feed li .t{color:var(--ink-3)}
+.feed li .v{text-align:right}
+.feed li.big{font-weight:600}
+.sd::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.sd--L::before{background:#ffb048}.sd--S::before{background:#8fc8ff}
+@keyframes in{from{opacity:0;transform:translateY(-8px)}}
+.key{display:flex;gap:18px;font-size:.8125rem;color:var(--ink-2)}
+.key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:0}
+@media (max-width:900px){.lq{grid-template-columns:1fr}.feed ol{height:300px}.lq-top{grid-template-columns:repeat(2,minmax(0,1fr))}.lq-top div:last-child{grid-column:1/-1}.lq-top div{padding-bottom:10px}}
+@media (prefers-reduced-motion:reduce){.live-dot i,.feed li{animation:none}}
+</style><style>.cx-mock{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);border:1px dashed var(--rule-strong);display:inline-block;padding:3px 8px;margin:0 0 18px}</style>
+</head>
+<body data-base="../../" data-ga="G-WCE2TNGWQR" class="has-scene">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-warning-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/></symbol><symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol><symbol id="i-arrow-up-right" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol><symbol id="i-list" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol><symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol><symbol id="i-magnifying-glass" viewBox="0 0 256 256"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol><symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-link" viewBox="0 0 256 256"><path d="M240,88.23a54.43,54.43,0,0,1-16,37L189.25,160a54.27,54.27,0,0,1-38.63,16h-.05A54.63,54.63,0,0,1,96,119.84a8,8,0,0,1,16,.45A38.62,38.62,0,0,0,150.58,160h0a38.39,38.39,0,0,0,27.31-11.31l34.75-34.75a38.63,38.63,0,0,0-54.63-54.63l-11,11A8,8,0,0,1,135.7,59l11-11A54.65,54.65,0,0,1,224,48,54.86,54.86,0,0,1,240,88.23ZM109,185.66l-11,11A38.41,38.41,0,0,1,70.6,208h0a38.63,38.63,0,0,1-27.29-65.94L78,107.31A38.63,38.63,0,0,1,144,135.71a8,8,0,0,0,16,.45A54.86,54.86,0,0,0,144,96a54.65,54.65,0,0,0-77.27,0L32,130.75A54.62,54.62,0,0,0,70.56,224h0a54.28,54.28,0,0,0,38.64-16l11-11A8,8,0,0,0,109,185.66Z"/></symbol><symbol id="i-pause" viewBox="0 0 256 256"><path d="M72,40h32a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H72a8,8,0,0,1-8-8V48A8,8,0,0,1,72,40Zm80,0h32a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H152a8,8,0,0,1-8-8V48A8,8,0,0,1,152,40Z"/></symbol><symbol id="i-play" viewBox="0 0 256 256"><path d="M72,39.9V216.1a8,8,0,0,0,12.2,6.8l141-88.1a8,8,0,0,0,0-13.6l-141-88.1A8,8,0,0,0,72,39.9Z"/></symbol><symbol id="i-caret-down" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-envelope-simple" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol><symbol id="i-linkedin-logo" viewBox="0 0 256 256"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></symbol><symbol id="i-tiktok-logo" viewBox="0 0 256 256"><path d="M224,72a48.05,48.05,0,0,1-48-48,8,8,0,0,0-8-8H128a8,8,0,0,0-8,8V156a20,20,0,1,1-28.57-18.08A8,8,0,0,0,96,130.69V88a8,8,0,0,0-9.4-7.88C50.91,86.48,24,119.1,24,156a76,76,0,0,0,152,0V116.29A103.25,103.25,0,0,0,224,128a8,8,0,0,0,8-8V80A8,8,0,0,0,224,72Zm-8,39.64a87.19,87.19,0,0,1-43.33-16.15A8,8,0,0,0,160,102v54a60,60,0,0,1-120,0c0-25.9,16.64-49.13,40-57.6v27.67A36,36,0,1,0,136,156V32h24.5A64.14,64.14,0,0,0,216,87.5Z"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand__mark"><img class="brand__mark--light" src="../../assets/andra-mark-light.png" alt="" width="140" height="160" loading="lazy"><img class="brand__mark--dark" src="../../assets/andra-mark-dark.png" alt="" width="140" height="160"></span>
+      <a class="brand__name" href="../../" aria-label="Andra Markets, home">Andra Markets</a>
+    </div>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <div class="nav__group"><a class="nav__btn" href="../../markets/">Markets</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../research-map/">Research</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../hedge-fund-data/">Hedge Fund Data</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../tools-map/">Tools</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../crypto/">Crypto</a></div>
+      <div class="nav__group"><a class="nav__btn" href="../../careers/">Careers</a></div>
+    </nav>
+    <button class="search-btn" type="button" aria-haspopup="dialog" aria-label="Search Andra Markets" hidden>
+      <svg class="icon" aria-hidden="true"><use href="#i-magnifying-glass"/></svg><span>Search</span>
+    </button>
+    
+    <a class="btn btn--sm btn--ghost contact-btn" href="../../contact/">Contact us</a>
+    <a class="btn btn--sm btn--ghost contact-btn" href="../../account/"><span class="acct-out">Sign in</span><span class="acct-in">Account</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg class="icon" aria-hidden="true"><use href="#i-list"/></svg><span>Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="page dd cs-page cx"><div class="wrap">
+<p class="cx-mock">Mock · Pulse as it would sit in the site · every figure simulated</p>
+<header class="page__head dd__head"><h1 class="page__title">Bitcoin, breathing</h1>
+<p class="lede">Every transaction sent to Bitcoin, the moment it is sent. Each light waits in line by the fee it pays; when a miner finds a block, the ones that fit leave with it.</p>
+<p class="note__meta"><span>mempool.space</span><span>Live</span><span>No cookies</span></p></header>
+
+    
+
+    <div class="pu-top">
+      <div class="pu-clock"><b class="num" id="pu-clock">0:00</b><span>since the last block</span></div>
+      <dl class="pu-stats">
+        <div><dt>Last block</dt><dd class="num" id="pu-h1">—</dd></div>
+        <div><dt>Waiting</dt><dd class="num" id="pu-wait">—</dd></div>
+        <div><dt>Next block from</dt><dd class="num" id="pu-fee">—</dd></div>
+        <div><dt>Sent in the last minute</dt><dd class="num" id="pu-rate">—</dd></div>
+      </dl>
+    </div>
+
+    <div class="bar">
+      <span class="live-dot" id="pu-live"><i></i>Live</span>
+      <span class="sp"></span>
+      <button class="btn btn--ghost btn--sm" id="pu-pause" type="button">Pause</button>
+      <button class="btn btn--ghost btn--sm" id="pu-block" type="button">Simulate a block</button>
+    </div>
+    <div class="stage"><canvas id="pulse" aria-label="Bitcoin's queue of transactions, simulated"></canvas></div>
+    <p class="pu-news" id="pu-news" aria-live="polite"></p>
+    <p class="read" id="pu-read">Point at a light to read its transaction.</p>
+    <p class="src">Source: mempool.space, live. A light is one transaction: its size is the bitcoin it moves, its brightness the fee it pays per byte. Further left pays more.</p>
+  
+<nav class="cs-more" aria-label="Crypto"><span class="cs-more__k">In Crypto</span> <a href="../../crypto/exchanges/">Where it trades</a> · <a href="../../crypto/prices/">Prices</a> · <a href="../../crypto/compare/">Compare</a> · <a href="../../crypto/bitcoin/">Bitcoin</a> · <span aria-current="page">Pulse</span> · <a href="../../crypto/liquidations/">Liquidations</a> · <a href="../../crypto/derivatives/">Derivatives</a> · <a href="../../crypto/network/">Network</a> · <a href="../../crypto/stablecoins/">Stablecoins &amp; DeFi</a></nav></div></main>
+
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="foot__brand">
+      <a class="brand" href="../../" aria-label="Andra Markets, home">
+        <span class="brand__mark"><img class="brand__mark--light" src="../../assets/andra-mark-light.png" alt="" width="140" height="160" loading="lazy"><img class="brand__mark--dark" src="../../assets/andra-mark-dark.png" alt="" width="140" height="160" loading="lazy"></span>
+        <span class="brand__name">Andra Markets</span>
+      </a>
+      <p>Research on US and global markets.</p>
+      <a class="btn btn--sm btn--ghost foot__contact" href="../../contact/">Contact us</a>
+      <a class="btn btn--sm btn--ghost foot__contact" href="../../account/"><span class="acct-out">Sign in</span><span class="acct-in">Account</span></a>
+    </div>
+    <nav class="foot__nav foot__nav--groups" aria-label="Footer">
+      <div class="foot__group"><p class="foot__gt">Markets</p><a href="../../markets/">All markets</a></div>
+      <div class="foot__group"><p class="foot__gt">Research</p><a href="../../research-map/">All research</a></div>
+      <div class="foot__group"><p class="foot__gt">Hedge Fund Data</p><a href="../../hedge-fund-data/">All eight screens</a></div>
+      <div class="foot__group"><p class="foot__gt">Tools</p><a href="../../tools-map/">All tools</a></div>
+      <div class="foot__group"><p class="foot__gt">Crypto</p><a href="../../crypto/exchanges/">Where it trades</a><a href="../../crypto/prices/">Prices</a><a href="../../crypto/compare/">Compare</a><a href="../../crypto/bitcoin/">Bitcoin</a><a href="../../crypto/pulse/">Pulse</a><a href="../../crypto/liquidations/">Liquidations</a><a href="../../crypto/derivatives/">Derivatives</a><a href="../../crypto/network/">Network</a><a href="../../crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>
+      <div class="foot__group"><p class="foot__gt">Careers</p><a href="../../careers/">All of Careers</a></div>
+      <div class="foot__group"><p class="foot__gt">Andra Markets</p><a href="../../methodology/">Methodology</a><a href="../../sources/">Data sources</a><a href="../../legal/">Legal notice</a><a href="../../privacy/">Privacy and cookies</a><a href="../../privacy/#storage" data-ck-open>Cookie settings</a></div>
+    </nav>
+    <ul class="foot__social" aria-label="Andra Markets on social media">
+      <li><a href="https://www.linkedin.com/company/andramarkets/" rel="me"><svg class="icon" aria-hidden="true"><use href="#i-linkedin-logo"/></svg>LinkedIn</a></li>
+      <li><a href="https://www.tiktok.com/@andramarkets" rel="me"><svg class="icon" aria-hidden="true"><use href="#i-tiktok-logo"/></svg>TikTok</a></li>
+    </ul>
+    <div class="foot__legal">
+      <span>&copy; 2026 Andra Markets</span>
+      <span><a href="../../legal/">For information only. Not investment advice.</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/consent.js?v=38091ecb02" defer></script><script src="../../assets/site.js?v=b0e5e33310" defer></script><script src="../../assets/space.js?v=955bf487d0" defer></script>
+<script>
+(() => {
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const INK = "242,243,243", AMB = "255,176,72", ICE = "143,200,255", LONG = "255,176,72", SHORT = "143,200,255";
+// a transaction's light: cold and faint at the cheapest fees, amber in the middle, near white at the dearest
+const FEEC = [[0, [120, 132, 150], .38], [.55, [255, 176, 72], .8], [.85, [255, 217, 154], .95], [1, [255, 244, 228], 1]];
+function feeCol(q) { for (let i = 1; i < FEEC.length; i++) if (q <= FEEC[i][0]) { const [a, ca, aa] = FEEC[i - 1], [b, cb, ab] = FEEC[i], k = (q - a) / (b - a); return [ca.map((v, j) => Math.round(lerp(v, cb[j], k))).join(","), lerp(aa, ab, k)]; } return [FEEC[3][1].join(","), 1]; }
+const rnd = Math.random, lerp = (a, b, t) => a + (b - a) * t, ease = t => 1 - Math.pow(1 - t, 3);
+const ln = (m, s) => Math.exp(Math.log(m) + s * Math.sqrt(-2 * Math.log(rnd() || 1e-9)) * Math.cos(6.283 * rnd()));
+const gauss = () => Math.sqrt(-2 * Math.log(rnd() || 1e-9)) * Math.cos(6.283 * rnd());
+const fmt = n => n.toLocaleString("en-US");
+const usd = v => v >= 1e6 ? "$" + (v / 1e6).toFixed(2) + "M" : v >= 1e3 ? "$" + (v / 1e3).toFixed(1) + "K" : "$" + Math.round(v);
+function tag(x, lines, px, py, align) {
+  x.save(); x.textAlign = align || "left"; x.shadowColor = "rgba(0,0,0,.95)"; x.shadowBlur = 8;
+  lines.forEach(([txt, font, col], i) => { x.font = font; x.fillStyle = col; x.fillText(txt, px, py + i * 17); x.fillText(txt, px, py + i * 17); });
+  x.restore();
+}
+function fit(c) {
+  const d = Math.min(2, devicePixelRatio || 1), r = c.getBoundingClientRect();
+  c.width = Math.round(r.width * d); c.height = Math.round(r.height * d);
+  const x = c.getContext("2d"); x.setTransform(d, 0, 0, d, 0, 0); return {x, w: r.width, h: r.height};
+}
+
+/* ---------------- 1. The pulse ---------------- */
+const P = {c: document.getElementById("pulse"), tx: [], chain: [], height: 927314, last: performance.now(), paused: false, recent: [], fly: null, hover: null};
+const POOLS = ["Foundry USA", "AntPool", "ViaBTC", "F2Pool", "MARA Pool", "SpiderPool", "Luxor", "Braiins Pool"];
+function newTx(now, falling) {
+  const fee = Math.max(1, Math.min(290, ln(3.2, 1.05)));
+  return {id: [...Array(4)].map(() => (rnd() * 65536 | 0).toString(16).padStart(4, "0")).join(""), fee, vb: Math.round(ln(220, .7)),
+    btc: rnd() < .004 ? ln(90, .7) : ln(.04, 1.9), yj: gauss(), t0: now, fall: falling ? 1100 + rnd() * 500 : 0, ph: rnd() * 6.28};
+}
+for (let i = 0; i < 1500; i++) P.tx.push(newTx(0, false));
+for (let i = 0; i < 3; i++) { const t = newTx(0, false); t.btc = ln(160, .5); P.tx.push(t); }
+for (let i = 0; i < 7; i++) P.chain.push({h: P.height - 6 + i, n: 2600 + (rnd() * 1800 | 0), age: 0});
+const CAP = 280 * 220; // vbytes of one block, scaled to the sample
+function layout(w, h) {
+  const left = Math.min(260, w * .24), right = w - 14, y0 = h * .6;
+  return {left, right, y0, spread: h * .17, fx: r => left + 30 + r * (right - left - 30)};
+}
+function cutoff() {
+  const s = P.tx.filter(t => !t.gone).sort((a, b) => b.fee - a.fee); let v = 0, f = 1;
+  for (const t of s) { v += t.vb; f = t.fee; if (v > CAP) break; }
+  return f;
+}
+function mine() {
+  if (P.fly) return;
+  const f = cutoff(), now = performance.now(), L = layout(P.c.clientWidth, P.c.clientHeight);
+  let v = 0, n = 0, fees = 0;
+  const take = P.tx.filter(t => !t.gone).sort((a, b) => b.fee - a.fee).filter(t => { if (v + t.vb > CAP) return false; v += t.vb; n++; fees += t.fee * t.vb; return true; });
+  take.forEach(t => { t.gone = true; t.leave = now; });
+  P.height++;
+  const scale = 11.4, pool = POOLS[rnd() * POOLS.length | 0];
+  P.fly = {t0: now, take, h: P.height, n: Math.round(n * scale), pool, fees: fees * scale / 1e8};
+  const el = document.getElementById("pu-news");
+  el.innerHTML = `Block <b>${fmt(P.height)}</b> found by <b>${pool}</b>: ${fmt(P.fly.n)} transactions, 3.125 bitcoin and ${(P.fly.fees).toFixed(3)} in fees to the miner.`;
+  P.last = now; void f; void L;
+}
+let pTimer = 0;
+function pulseStep(now, dt) {
+  if (P.paused) return;
+  // arrivals: about 6 a second in the mock
+  pTimer += dt;
+  while (pTimer > 160) { pTimer -= 160 * (.4 + rnd() * 1.2); const t = newTx(now, !RM); P.tx.push(t); P.recent.push(now); }
+  P.recent = P.recent.filter(t => now - t < 60000);
+  if (now - P.last > 42000 + rnd() * 2000) mine();
+  if (P.fly && now - P.fly.t0 > 2600) {
+    P.chain.push({h: P.fly.h, n: P.fly.n, age: now}); if (P.chain.length > 12) P.chain.shift();
+    P.tx = P.tx.filter(t => !t.gone); P.fly = null;
+  }
+}
+function pulseDraw(now) {
+  const {x, w, h} = P.g, L = layout(w, h);
+  x.clearRect(0, 0, w, h);
+  // the horizon
+  const hz = x.createLinearGradient(0, 0, w, 0);
+  const flash = P.fly ? Math.max(0, 1 - Math.abs((now - P.fly.t0) - 1700) / 900) : 0;
+  hz.addColorStop(0, `rgba(${INK},0)`); hz.addColorStop(.25, `rgba(${INK},${.35 + .55 * flash})`); hz.addColorStop(.7, `rgba(${INK},${.12 + .3 * flash})`); hz.addColorStop(1, `rgba(${INK},0)`);
+  x.fillStyle = hz; x.fillRect(0, L.y0 - .5, w, 1);
+  for (const [hh, a0] of [[18, .05], [6, .09]]) { const a = a0 * (1 + 2.5 * flash); const g = x.createLinearGradient(0, L.y0 - hh, 0, L.y0 + hh); g.addColorStop(0, `rgba(${INK},0)`); g.addColorStop(.5, `rgba(${INK},${a})`); g.addColorStop(1, `rgba(${INK},0)`); x.fillStyle = g; x.fillRect(0, L.y0 - hh, w, hh * 2); }
+  const glow = x.createRadialGradient(L.left, L.y0, 0, L.left, L.y0, h * .55);
+  glow.addColorStop(0, `rgba(${INK},.07)`); glow.addColorStop(1, `rgba(${INK},0)`);
+  x.fillStyle = glow; x.fillRect(0, 0, w, h);
+  // the next block's line
+  const live = P.tx.filter(t => !t.gone).sort((a, b) => b.fee - a.fee), n = live.length;
+  let cum = 0, ci = n - 1;
+  live.forEach((t, i) => { t.rk = i / Math.max(1, n - 1); if (t.rkS == null) t.rkS = t.rk; t.rkS += (t.rk - t.rkS) * .08; cum += t.vb; if (cum > CAP && ci === n - 1) ci = i; });
+  const cf = live[ci] ? live[ci].fee : 1, cx = L.fx(ci / Math.max(1, n - 1));
+  { const R0 = L.spread * 2.4, sx = Math.max(.4, (cx - L.left) / R0); x.save(); x.translate(cx, L.y0); x.scale(sx, 1);
+    const g = x.createRadialGradient(0, 0, 0, 0, 0, R0); g.addColorStop(0, `rgba(${AMB},.075)`); g.addColorStop(1, `rgba(${AMB},0)`);
+    x.fillStyle = g; x.beginPath(); x.arc(0, 0, R0, 0, 6.29); x.fill(); x.restore(); }
+  x.setLineDash([3, 5]); x.strokeStyle = `rgba(${INK},.35)`; x.beginPath(); x.moveTo(cx, 34); x.lineTo(cx, h - 40); x.stroke(); x.setLineDash([]);
+  x.font = "500 13px Inter, sans-serif"; x.fillStyle = `rgb(${INK})`; x.textAlign = "right";
+  x.fillText("Next block", cx - 8, 30);
+  x.font = "13px Inter, sans-serif"; x.fillStyle = `rgba(${INK},.62)`; x.textAlign = "left";
+  const depth = Math.max(1, Math.round(live.reduce((v, t) => v + t.vb, 0) / CAP));
+  x.fillText(`Waiting · ${depth} blocks deep`, cx + 8, 30);
+  // fee scale
+  x.fillStyle = `rgba(${INK},.45)`; x.font = "12px Inter, sans-serif"; x.textAlign = "center";
+  const qs = w < 640 ? [0, .5, 1] : [.02, .25, .5, .75, .98];
+  for (const q of qs) { const t = live[Math.round(q * (n - 1))]; if (!t) continue; const fx = L.fx(q); x.fillRect(fx, h - 30, 1, 5); x.textAlign = q === 0 ? "left" : q === 1 ? "right" : "center"; x.fillText((t.fee >= 10 ? t.fee.toFixed(0) : t.fee.toFixed(1)) + " sat/vB", fx, h - 12); }
+  if (w >= 640) { x.textAlign = "left"; x.fillText("← pays more", L.left - 120, h - 12); }
+  // transactions
+  const fly = P.fly, ft = fly ? (now - fly.t0) : 0;
+  const bx = L.left - 34, by = L.y0;
+  x.globalCompositeOperation = "lighter";
+  for (const t of P.tx) {
+    let tx = L.fx(t.rkS == null ? .5 : t.rkS) + Math.sin(now / 2400 + t.ph) * 2.2, ty = L.y0 + t.yj * L.spread * .85 + Math.cos(now / 3100 + t.ph) * 2;
+    const [col, ca] = feeCol(1 - (t.rkS == null ? .5 : t.rkS));
+    let a = ca, r = Math.max(.7, Math.min(4.6, .8 + Math.sqrt(t.btc) * 1.6));
+    if (t.fall && now - t.t0 < t.fall) {
+      const k = ease((now - t.t0) / t.fall), sx = tx + 120, sy = -20;
+      const px = lerp(sx, tx, k), py = lerp(sy, ty, k);
+      x.strokeStyle = `rgba(${col},${.55 * (1 - k)})`; x.lineWidth = r * .9; x.beginPath(); x.moveTo(px + 34 * (1 - k), py - 70 * (1 - k)); x.lineTo(px, py); x.stroke();
+      tx = px; ty = py; a = Math.min(1, a + .4 * (1 - k));
+    }
+    if (t.gone && fly) {
+      const k = ease(Math.min(1, ft / 1300));
+      const ex = bx + (t.yj * 5) % 12, ey = by + (t.ph * 3) % 12 - 6, mx = (tx + ex) / 2, my = Math.min(ty, ey) - 60 - (t.ph * 13) % 50;
+      tx = (1 - k) * (1 - k) * tx + 2 * (1 - k) * k * mx + k * k * ex; ty = (1 - k) * (1 - k) * ty + 2 * (1 - k) * k * my + k * k * ey; a *= 1 - Math.max(0, (ft - 1100) / 400);
+      if (a <= 0) continue;
+    }
+    t.sx = tx; t.sy = ty; t.r = r;
+    if (r > 1.6) { const g = x.createRadialGradient(tx, ty, 0, tx, ty, r * 4); g.addColorStop(0, `rgba(${col},${a * .28})`); g.addColorStop(1, `rgba(${col},0)`); x.fillStyle = g; x.beginPath(); x.arc(tx, ty, r * 4, 0, 6.29); x.fill(); }
+    x.fillStyle = t === P.hover ? `rgb(${INK})` : `rgba(${col},${a})`;
+    x.beginPath(); x.arc(tx, ty, r, 0, 6.29); x.fill();
+  }
+  x.globalCompositeOperation = "source-over";
+  for (const t of P.tx.filter(t => t.btc >= 20 && !t.gone && t.sx != null && !(t.fall && now - t.t0 < t.fall)).sort((a, b) => b.btc - a.btc).reduce((o, t) => { if (o.length < (w < 640 ? 2 : 4) && o.every(q => Math.abs(q.sx - t.sx) > 80 || Math.abs(q.sy - t.sy) > 30)) o.push(t); return o; }, [])) {
+    x.strokeStyle = `rgba(${INK},.45)`; x.lineWidth = 1; x.beginPath(); x.arc(t.sx, t.sy, t.r + 7 + Math.sin(now / 700 + t.ph) * 1.5, 0, 6.29); x.stroke();
+    tag(x, [[`${fmt(Math.round(t.btc))} BTC`, "600 12px Inter, sans-serif", `rgb(${INK})`]], Math.max(34, Math.min(w - 34, t.sx)), t.sy - t.r - 13, "center");
+  }
+  if (P.hover && P.hover.sx != null) {
+    const t = P.hover; x.strokeStyle = `rgba(${INK},.9)`; x.lineWidth = 1; x.beginPath(); x.arc(t.sx, t.sy, t.r + 5, 0, 6.29); x.stroke();
+    const right = t.sx < w - 190;
+    tag(x, [[`${t.btc < .01 ? t.btc.toFixed(5) : t.btc.toFixed(3)} BTC`, "600 13px Inter, sans-serif", `rgb(${INK})`], [`${t.fee.toFixed(1)} sat/vB · ${t.fee >= cf ? "next block" : "waiting"}`, "12px Inter, sans-serif", `rgba(${INK},.75)`]], t.sx + (right ? 14 : -14), t.sy - 4, right ? "left" : "right");
+  }
+  // the chain, on the horizon at the left
+  const S = 34, gap = 12;
+  const shift = fly ? ease(Math.max(0, Math.min(1, (ft - 1500) / 900))) : 0;
+  for (let i = P.chain.length - 1, k = 0; i >= 0; i--, k++) {
+    const b = P.chain[i], xx = bx - S / 2 - (k + shift) * (S + gap) - S - gap, op = Math.max(0, 1 - k * .14);
+    if (xx < -S) continue;
+    x.strokeStyle = `rgba(${INK},${.55 * op})`; x.lineWidth = 1; x.strokeRect(xx, by - S / 2, S, S);
+    x.fillStyle = `rgba(${INK},${(k === 0 ? .22 : .07) * op})`; x.fillRect(xx, by - S / 2, S, S);
+    if (k < 4) { x.fillStyle = `rgba(${INK},${.6 * op})`; x.font = "11px Inter, sans-serif"; x.textAlign = "center"; x.fillText(fmt(b.h), xx + S / 2, by + S / 2 + 16); }
+    if (k < P.chain.length - 1) { x.fillStyle = `rgba(${INK},${.3 * op})`; x.fillRect(xx + S, by - .5, gap, 1); }
+  }
+  // the block being made
+  if (fly) {
+    const k = ease(Math.max(0, Math.min(1, (ft - 900) / 700))), s = S * k;
+    x.shadowColor = `rgba(${INK},.9)`; x.shadowBlur = 28 * (1 - Math.max(0, (ft - 1800) / 800));
+    x.fillStyle = `rgba(${INK},${.85 * k})`; x.fillRect(bx - s / 2 - shift * (S + gap), by - s / 2, s, s); x.shadowBlur = 0;
+    if (!RM && ft > 1500 && ft < 3200) { const q = (ft - 1500) / 1700; x.strokeStyle = `rgba(${INK},${.5 * (1 - q)})`; x.lineWidth = 1.2; x.beginPath(); x.ellipse(bx - shift * (S + gap), by, 20 + q * 260, 8 + q * 60, 0, 0, 6.29); x.stroke(); }
+  } else {
+    x.setLineDash([2, 4]); x.strokeStyle = `rgba(${INK},.3)`; x.strokeRect(bx - S / 2, by - S / 2, S, S); x.setLineDash([]);
+    x.fillStyle = `rgba(${INK},.5)`; x.font = "11px Inter, sans-serif"; x.textAlign = "center"; x.fillText(fmt(P.height + 1), bx, by + S / 2 + 16);
+  }
+  // figures
+  const s = Math.floor((now - P.last) / 1000);
+  document.getElementById("pu-clock").textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  document.getElementById("pu-h1").textContent = fmt(P.height);
+  document.getElementById("pu-wait").textContent = fmt(Math.round(P.tx.filter(t => !t.gone).length * 27.3));
+  document.getElementById("pu-fee").textContent = cf.toFixed(1) + " sat/vB";
+  document.getElementById("pu-rate").textContent = fmt(Math.round(P.recent.length * 1.15 * (60000 / Math.max(1, Math.min(60000, now - pStart)))));
+}
+const pStart = performance.now();
+P.c.addEventListener("pointermove", e => {
+  const r = P.c.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top; let best = null, bd = 144;
+  for (const t of P.tx) { if (t.sx == null || t.gone) continue; const d = (t.sx - mx) ** 2 + (t.sy - my) ** 2; if (d < bd) { bd = d; best = t; } }
+  P.hover = best;
+  document.getElementById("pu-read").innerHTML = best ? `Transaction <b>${best.id.slice(0, 6)}…${best.id.slice(-4)}</b> · moves <b>${best.btc < .01 ? best.btc.toFixed(5) : best.btc.toFixed(3)} BTC</b> · pays <b>${best.fee.toFixed(1)} sat/vB</b> · ${fmt(best.vb)} vB · ${best.fee >= cutoff() ? "in the next block" : "waiting"}` : "Point at a light to read its transaction.";
+});
+P.c.addEventListener("pointerleave", () => { P.hover = null; });
+document.getElementById("pu-block").onclick = () => { if (!P.paused) mine(); };
+document.getElementById("pu-pause").onclick = e => { P.paused = !P.paused; e.target.textContent = P.paused ? "Resume" : "Pause"; document.getElementById("pu-live").parentElement.classList.toggle("paused", P.paused); };
+
+/* ---------------- loop ---------------- */
+function size() { P.g = fit(P.c); }
+size(); addEventListener("resize", size);
+let prev = performance.now();
+function frame(now) {
+  const dt = Math.min(100, now - prev); prev = now;
+  pulseStep(now, dt);
+  pulseDraw(now);
+  if (!RM) requestAnimationFrame(frame); else setTimeout(() => requestAnimationFrame(frame), 1000);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
