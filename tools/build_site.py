@@ -1234,8 +1234,8 @@ def page(notes, cal):
         desc="Andra Markets is a markets research platform: dashboards, quant tools, an economic calendar, a daily close note, research and a guide to breaking into Wall Street.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="#top" aria-label="Andra Markets, home"><img src="assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
-<nav class="nav" aria-label="Sections">{menu}<a href="contact/">Contact</a><a href="account/">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
-<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a></nav>
+<nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a><a href="contact/">Contact</a><a href="account/">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="forum/">Forum</a><a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a></nav>
 <nav class="rail" aria-label="Page sections"><a href="#top" aria-label="Top"></a><a href="#record" aria-label="The record"></a>{"".join(f'<a href="#{key}" aria-label="{name}"></a>' for key, name, _, _ in NAV_GROUPS)}<a href="#contact" aria-label="Contact"></a></nav>
 <main id="main">
 <section class="sec sec--hero" id="top" data-shape="0"><div class="sec__in"><h1>Markets, on the record.</h1></div>
@@ -1571,7 +1571,9 @@ def site_header(home, base, nav=True):
     # line, as plain words: no line beside it, and no shortcut hint beside the search (owner,
     # 11 Nov 2026). Phones (520px and below) hide it with every header button: there it sits
     # at the foot instead: in the footer and, on the homepage, on the closing screen.
-    contact = f'<a class="btn btn--sm btn--ghost contact-btn" href="{base}contact/">Contact us</a>'
+    # The forum (owner, 6 Dec 2026: a group chat for readers) is the word before it.
+    contact = (f'<a class="btn btn--sm btn--ghost contact-btn forum-btn" href="{base}forum/">Forum</a>'
+               f'<a class="btn btn--sm btn--ghost contact-btn" href="{base}contact/">Contact us</a>')
     # The mark beside the name; the name is the link home. (The mark was the theme switch
     # until the site became one dark theme, 11 Nov 2026.)
     return f"""<header class="site-header{'' if nav else ' site-header--home'}">
@@ -1603,6 +1605,7 @@ def site_footer(home, base):
         <span class="brand__name">Andra Markets</span>
       </a>
       <p>Research on US and global markets.</p>
+      <a class="btn btn--sm btn--ghost foot__contact" href="{base}forum/">Forum</a>
       <a class="btn btn--sm btn--ghost foot__contact" href="{base}contact/">Contact us</a>
       <a class="btn btn--sm btn--ghost foot__contact" href="{base}account/">{ACCOUNT_WORDS}</a>
     </div>
@@ -3465,6 +3468,71 @@ def leagues_page():
                  head=f'\n<link rel="stylesheet" href="../assets/leagues.css?v={ver("leagues.css")}">')
 
 
+FORUM_EMOJI = ("👍", "❤️", "😂", "😮", "🔥", "📈", "📉")  # the same seven in docs/forum.sql
+
+
+def forum_page():
+    """Forum (forum/; owner-approved mock, 6 Dec 2026: docs/proposals/forum.html, third pass): one chat room
+    for everyone, like a group chat. Text only: replies quote a message, one emoji reaction a reader, links to
+    the site's own pages as cards and $TICKER as a link with the day's move. The messages are kept by the
+    database's forum functions (docs/forum.sql), asked for every few seconds by assets/forum.js through
+    assets/league-api.js; it signs in with the reader's account and writes under their Leagues public name.
+    assets/forum.css styles it (DESIGN.md, Forum). The room fills the screen under the header: no footer."""
+    coins = {}
+    if CRYPTO_PUBLIC:
+        d = page_crypto.load(sys.modules[__name__])
+        for c in (d or {}).get("coins", []):
+            sym = str(c.get("symbol") or "").upper()
+            if re.fullmatch(r"[A-Z0-9]{2,6}", sym) and sym not in coins:
+                coins[sym] = [page_crypto.coin_path(c), round(c["day"], 2) if isinstance(c.get("day"), (int, float)) else None]
+    config = json.dumps({"emoji": FORUM_EMOJI, "coins": coins, "quote": PROFILE_API},
+                        ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    arrow = '<svg viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor"/></svg>'
+    body = f"""<main id="main" class="fm" data-base="../" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
+  <div class="fm-room">
+    <header class="fm-top">
+      <div class="fm-title"><h1>Forum</h1><p><b data-f="hereN">Connecting…</b><span class="fm-xtra"> · <span data-f="members"></span>talk, not investment advice</span></p></div>
+      <button type="button" class="fm-ppl" data-act="side" aria-controls="fm-side" aria-expanded="false">People</button>
+    </header>
+    <div class="fm-log" data-f="log" role="log" aria-label="Messages" tabindex="0">
+      <p class="fm-sys" data-f="older" hidden><button type="button" data-act="older">Earlier messages</button></p>
+      <div data-f="list"></div>
+      <p class="fm-sys" data-f="empty" hidden>No messages yet. Say hello.</p>
+    </div>
+    <button type="button" class="fm-down" data-act="down" hidden>New messages ↓</button>
+    <footer class="fm-foot">
+      <div class="fm-replying" data-f="replying" hidden><div class="fm-q" data-f="rq"></div><button type="button" class="fm-x" data-act="unreply" aria-label="Cancel the reply">×</button></div>
+      <div class="fm-linking" data-f="linking" hidden><span data-f="lk"></span><button type="button" class="fm-x" data-act="unlink" aria-label="Remove the link">×</button></div>
+      <div class="fm-pages" data-f="pages" hidden><input type="search" data-f="pq" placeholder="Find a page on Andra Markets" aria-label="Find a page on Andra Markets" autocomplete="off"><div data-f="pl"></div></div>
+      <form class="fm-bar" data-f="say" hidden>
+        <button type="button" class="fm-ib" data-act="pages" aria-label="Link a page of Andra Markets" title="Link a page of Andra Markets"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M117.18 188.74a12 12 0 0 1 0 17l-5.12 5.12A58.26 58.26 0 0 1 70.6 228a58.62 58.62 0 0 1-41.46-100.08l34.75-34.75a58.64 58.64 0 0 1 98.56 28.11 12 12 0 1 1-23.37 5.44 34.65 34.65 0 0 0-58.22-16.58l-34.75 34.75A34.62 34.62 0 0 0 70.57 204a34.41 34.41 0 0 0 24.49-10.14l5.11-5.12a12 12 0 0 1 17.01 0ZM226.83 45.17a58.65 58.65 0 0 0-82.93 0l-5.11 5.11a12 12 0 0 0 17 17l5.12-5.12a34.63 34.63 0 1 1 49 49l-34.81 34.7A34.39 34.39 0 0 1 150.61 156a34.63 34.63 0 0 1-33.69-26.72 12 12 0 0 0-23.38 5.44A58.64 58.64 0 0 0 150.56 180h.05a58.28 58.28 0 0 0 41.47-17.17l34.75-34.75a58.62 58.62 0 0 0 0-82.91Z"/></svg></button>
+        <textarea class="fm-in" data-f="in" rows="1" maxlength="1000" placeholder="Message" aria-label="Message"></textarea>
+        <button type="submit" class="fm-ib fm-send" aria-label="Send"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M231.87 114l-168-95.89A16 16 0 0 0 40.92 37.34L71.55 128l-30.63 90.67A16 16 0 0 0 56 240a16.15 16.15 0 0 0 7.93-2.1l167.92-96.05a16 16 0 0 0 .05-27.89ZM56 224a.56.56 0 0 0 0-.12L85.74 136H144a8 8 0 0 0 0-16H85.74L56.06 32.16A.46.46 0 0 0 56 32l168 95.83Z"/></svg></button>
+      </form>
+      <p class="fm-hint" data-f="hint" role="status">Text only: no photos or videos. Link a page of Andra Markets with the chain, or type $NVDA for a company or coin.</p>
+      <div class="fm-gate" data-f="signin" hidden>Anyone can read. To talk, <a class="fm-go" href="../account/">Sign in{arrow}</a></div>
+      <form class="fm-gate fm-name" data-f="name" hidden><span>Choose the public name you will talk under (the same as in Leagues).</span><input data-f="nameIn" maxlength="20" placeholder="Public name" aria-label="Public name" autocomplete="off" autocapitalize="none" spellcheck="false"><button class="fm-go" type="submit">Save{arrow}</button></form>
+      <p class="fm-gate" data-f="shut" hidden>You were shut out of the forum. You can still read it.</p>
+    </footer>
+    <aside class="fm-side" id="fm-side" data-f="side">
+      <button type="button" class="fm-x fm-side__x" data-act="side" aria-label="Close">×</button>
+      <h2>Here now</h2>
+      <ul data-f="here"></ul>
+      <h2>Three rules</h2>
+      <ol class="fm-rules"><li>Be kind.</li><li>No buy or sell calls.</li><li>No promotion.</li></ol>
+      <p class="fm-small">Messages are public: anyone can read them. Talk, not investment advice. <a href="../legal/#forum">Forum rules</a></p>
+      <div data-f="reportsBox" hidden><h2>Reported</h2><ul class="fm-reports" data-f="reports"></ul></div>
+    </aside>
+  </div>
+  <dialog class="fm-person" data-f="person" aria-labelledby="fm-ph"><h2 id="fm-ph" data-f="ph"></h2><p data-f="pd"></p><dl data-f="pf"></dl><div class="fm-person__links" data-f="pl2"></div></dialog>
+  <noscript><p class="fm-sys">The forum needs JavaScript.</p></noscript>
+  <script type="application/json" id="fm-config">{config}</script>
+</main>"""
+    return shell(title="Forum: Andra Markets", desc="One chat room for Andra Markets readers: talk about markets, careers and anything else, in any language.",
+                 body=body, home="../", base="../", path="forum/", scripts=("league-api.js", "forum.js"), footer=False,
+                 head=f'\n<link rel="stylesheet" href="../assets/forum.css?v={ver("forum.css")}">')
+
+
 def sim_fed_page(sim):
     slug, name, desc = SIMULATORS[2]
     fed = sim["fed"]
@@ -4451,15 +4519,15 @@ def account_page():
     things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
         ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
         ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
-        ("Division test", "division-test/"), ("CV builder", "cv-builder/")))
+        ("Division test", "division-test/"), ("CV builder", "cv-builder/"), ("Forum", "forum/")))
     year = dt.datetime.now(dt.timezone.utc).year
     return shell(
         title="Sign in: Andra Markets",
         desc="Sign in to your Andra Markets account, or create one.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="../" aria-label="Andra Markets, home"><img src="../assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
-<nav class="nav" aria-label="Sections">{menu}<a href="../contact/">Contact</a><a href="./" aria-current="page">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
-<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="../contact/">Contact us</a><a href="./">{ACCOUNT_WORDS}</a></nav>
+<nav class="nav" aria-label="Sections">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact</a><a href="./" aria-current="page">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact us</a><a href="./">{ACCOUNT_WORDS}</a></nav>
 <main id="main">
 <section class="sec sec--hero"><div class="sec__in acct" id="acct" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}">
 <h1 tabindex="-1">Sign in.</h1>
@@ -7418,6 +7486,7 @@ SEARCH_PAGE_TERMS = {
                      "moving average RSI MACD Bollinger compare world economy map GDP unemployment inflation debt IBEX 35 Euro Stoxx 50 "
                      "S&P 500 Nasdaq 100 EUR/USD Brent gold Bund bitcoin indices currencies commodities bonds",
     "contact/": f"contact email {CONTACT_EMAIL} write to us LinkedIn TikTok social media follow",
+    "forum/": "forum chat group talk community discuss readers members messages",
     "fed-rates/": "Fed FOMC policy rate fed funds futures meeting probabilities yield curve Treasury 2s10s 3m10y "
                   "inversion spreads TIPS real yield breakeven inflation CPI PCE unemployment",
     "recruiting-calendar/": "application deadlines internship summer analyst opens closes banks "
@@ -7673,6 +7742,7 @@ SEARCH_PAGES = [
     ("Legal notice", "legal/", "Page"),
     ("Privacy and cookies", "privacy/", "Page"),
     ("Contact us", "contact/", "Page"),
+    ("Forum", "forum/", "Page"),
 ]
 
 
@@ -7882,7 +7952,7 @@ def main():
         shutil.copyfile(r["pdf"], research_dir / "pdf" / f"{r['slug']}.pdf")
     for slug, make in (("interview-prep", lambda: interview_page(notes)), ("sources", sources_page),
                        ("legal", legal_page), ("privacy", privacy_page), ("contact", contact_page),
-                       ("account", account_page), ("leagues", leagues_page)):
+                       ("account", account_page), ("leagues", leagues_page), ("forum", forum_page)):
         (OUT / slug).mkdir(exist_ok=True)
         (OUT / slug / "index.html").write_text(make())
     for i, rec in enumerate(notes):
@@ -7948,7 +8018,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "forum", "tools-map", "research-map", "markets", "live-markets",
              "hedge-fund-data", "404.html")
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.

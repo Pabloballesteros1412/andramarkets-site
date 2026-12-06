@@ -8472,3 +8472,11 @@ a.cb-bank .icon { width: 0.9em; height: 0.9em; transition: transform 200ms var(-
   white-space: normal;
 }
 .pw-cv__edit{margin:14px 0 0;text-align:center}
+
+/* The forum (owner, 6 Dec 2026) is the word before Contact us. Where the bar has no room for it
+   (under 1300px) it is left out there and stays in the footer. */
+@media (max-width: 1299px) {
+  .site-header .forum-btn {
+    display: none;
+  }
+}

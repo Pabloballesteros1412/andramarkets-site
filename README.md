@@ -555,6 +555,26 @@ they are released). Supabase's free plan allows 500,000 calls a month: about
 Deleting an account removes its player, scores and leagues (the tables hang
 from `auth.users`).
 
+### Forum
+
+`forum/` (`forum_page()` in `tools/build_site.py`, `assets/forum.js`,
+`assets/forum.css`) is one chat room. Its messages are kept in the same
+Supabase project, by **`docs/forum.sql`**: five `forum_*` tables with row
+level security on and no policy, and the functions the page calls
+(`forum_feed`, `forum_post`, `forum_react`, `forum_report`, `forum_delete`,
+`forum_shut_out`, `forum_person`, `forum_reported`). It needs the leagues'
+tables (`docs/leagues.sql`): readers write under their Leagues public name, and
+the forum's administrators are the rows of `league_admins`. **Until
+`docs/forum.sql` has been run in the SQL Editor the page says "The forum is not
+open yet."** It can be run again after a change.
+
+There is no Realtime connection: the page asks `forum_feed` every 3 seconds
+while it is open and visible (every 20 when hidden), and the answer is a few
+bytes when nothing has changed (`forum_rev` counts the changes). These are
+database calls, not Edge Function calls, so they do not count against the
+500,000 a month. A reader can send 12 messages a minute at most. Deleting an
+account deletes its messages and reactions.
+
 ### One-time setup (Supabase web UI)
 
 1. **Authentication, URL Configuration.** Set **Site URL** to the address of
