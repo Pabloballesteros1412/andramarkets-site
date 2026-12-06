@@ -550,8 +550,11 @@ async function initMap(){
     BASEFILL = map.getStyle().layers.filter(l => l.type === 'fill' && !(l.id in DATA)).map(l => l.id);
     if (!map.hasImage('pill')) map.addImage('pill', pillImg(), {pixelRatio:2, stretchX:[[10,22]], stretchY:[[10,14]], content:[8,6,24,18]});
     /* satellite imagery, under everything, off until asked for */
-    map.addSource('sat', {type:'raster', tileSize:256, maxzoom:19, attribution:'Imagery © Esri, Maxar, Earthstar Geographics',
-      tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}']});
+    /* The build names the imagery as Hedge Fund Data does (<meta name="hf-tiles">, tools/page_hedgefund.py tiles()):
+       Esri World Imagery through the site's ARCGIS_API_KEY. The mock has no key, so it reads Esri's public endpoint. */
+    const hfT = document.querySelector('meta[name="hf-tiles"]'), TL = hfT ? JSON.parse(hfT.content) : null;
+    const satUrl = TL && TL.ref ? TL.sat : 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}';
+    map.addSource('sat', {type:'raster', tileSize:256, maxzoom:TL && TL.ref ? TL.z : 19, attribution:'Imagery © Esri, Maxar, Earthstar Geographics', tiles:[satUrl]});
     map.addLayer({id:'sat', type:'raster', source:'sat', layout:{visibility:'none'}, paint:{'raster-saturation':-.25, 'raster-brightness-max':.8, 'raster-contrast':.05}}, map.getStyle().layers[1].id);
     /* relief: mountains, valleys and coast read through the colour */
     map.addSource('dem', {type:'raster-dem', encoding:'terrarium', tileSize:256, maxzoom:14, attribution:'Relief: Mapzen, AWS Terrain Tiles',
@@ -666,7 +669,7 @@ function legend(){
   } else { const T = m.kind === 'chg' ? DIV : PK;
     h += `<div class="bar">${T.map(t => `<i style="background:${t[2]}"></i>`).join('')}</div><div class="ticks">${m.kind === 'chg' ? '<span style="left:12.5%">−10%</span><span style="left:50%">0</span><span style="left:87.5%">+10%</span>' : '<span style="left:8%">−30%</span><span style="left:58%">−10%</span><span style="left:92%">Peak</span>'}</div>`; }
   $('#legend').innerHTML = h;
-  $('#mapsrc').textContent = (st.reg === 'us' ? 'In the build: Zillow, Redfin, FHFA and the Census, monthly. ' : 'In the build: national statistics offices and land registries, Eurostat. ') + 'Map: © OpenStreetMap contributors, OpenFreeMap. Relief: AWS Terrain Tiles. Satellite: Esri World Imagery (the build needs a paid licence or another provider). Figures here invented.';
+  $('#mapsrc').textContent = (st.reg === 'us' ? 'In the build: Zillow, Redfin, FHFA and the Census, monthly. ' : 'In the build: national statistics offices and land registries, Eurostat. ') + 'Map: © OpenStreetMap contributors, OpenFreeMap. Relief: AWS Terrain Tiles. Satellite: Esri World Imagery, through the site's ArcGIS key, as on Hedge Fund Data. Figures here invented.';
 }
 function kpis(){
   const sel = Z[st.sel], n = st.reg === 'us' ? Z.US : Z[sel && sel.cc !== 'US' ? sel.cc : 'ES'];
