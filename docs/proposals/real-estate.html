@@ -57,6 +57,11 @@ td,.kv dd{font-variant-numeric:tabular-nums}
 .maplibregl-ctrl-attrib a{color:#999!important}
 .maplibregl-ctrl-bottom-right{right:400px!important}
 .float{position:absolute;z-index:3}
+.tr{right:410px;top:18px;display:flex;background:rgba(0,0,0,.74);backdrop-filter:blur(8px);border:1px solid var(--rule-s)}
+.tr button{padding:9px 14px;font-size:.8125rem;color:var(--ink-3);font-weight:500}
+.tr button+button{border-left:1px solid var(--rule-s)}
+.tr button:hover{color:var(--ink)}
+.tr button[aria-pressed="true"]{color:#000;background:var(--ink)}
 .tl{left:20px;top:18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;max-width:calc(100% - 460px)}
 .metric{display:flex;flex-wrap:wrap;background:rgba(0,0,0,.74);backdrop-filter:blur(8px);border:1px solid var(--rule-s)}
 .metric button{padding:9px 14px;font-size:.8125rem;color:var(--ink-3);font-weight:500;white-space:nowrap}
@@ -210,13 +215,13 @@ select.sel{background:#000;border:1px solid var(--rule-s);padding:8px 10px;font-
 .method{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:44px}
 .method p{color:var(--ink-2);font-size:.875rem;border-top:1px solid var(--rule-s);padding-top:12px}
 .method b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
-@media (max-width:1100px){.panel{position:relative;width:auto;inset:auto;background:#000;border:0;padding:24px 0}.stage{height:auto;max-height:none}#map{position:relative;height:70vh}.tl{max-width:calc(100% - 40px)}.maplibregl-ctrl-bottom-right{right:0!important}.legend{bottom:auto;top:calc(70vh - 90px)}.row2,.inv{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.method{grid-template-columns:1fr 1fr}.outs{grid-template-columns:1fr 1fr}}
+@media (max-width:1100px){.panel{position:relative;width:auto;inset:auto;background:#000;border:0;padding:24px 0}.stage{height:auto;max-height:none}#map{position:relative;height:70vh}.tl{max-width:calc(100% - 40px)}.tr{right:20px;top:auto;bottom:calc(30vh + 20px)}.maplibregl-ctrl-bottom-right{right:0!important}.legend{bottom:auto;top:calc(70vh - 90px)}.row2,.inv{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.method{grid-template-columns:1fr 1fr}.outs{grid-template-columns:1fr 1fr}}
 @media (max-width:700px){.wrap{padding:0 16px}.head{grid-template-columns:1fr}.regions{align-items:flex-start}.legend{width:calc(100% - 40px)}.fields{grid-template-columns:1fr}.method{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <p class="mocknote"><b>Mock for approval, second pass.</b> Real map and real boundaries; every figure is invented. Zoom the map: states become counties; countries become regions, provinces and, in Madrid, neighbourhoods.</p>
+  <p class="mocknote"><b>Mock for approval, third pass.</b> Real map and real boundaries; every figure is invented. Zoom the map: states become counties; countries become regions, provinces and, in Madrid, neighbourhoods.</p>
   <header class="head">
     <div>
       <p class="crumbs">Markets / Real Estate</p>
@@ -247,6 +252,7 @@ select.sel{background:#000;border:1px solid var(--rule-s);padding:8px 10px;font-
       <p class="trail" id="trail"></p>
       <p class="jump" id="jump"></p>
     </div>
+    <div class="float tr" id="base" role="group" aria-label="Map style"><button data-b="map" aria-pressed="true">Map</button><button data-b="sat" aria-pressed="false">Satellite</button></div>
     <div class="float legend" id="legend"></div>
     <div class="tip" id="tip"></div>
     <aside class="panel" id="panel" aria-live="polite"></aside>
@@ -483,11 +489,24 @@ function paint(){
   const m = M.find(x => x.k === st.metric);
   for (const s of Object.keys(DATA)) {
     const zs = srcList(s); BINS[s] = m.kind === 'lvl' ? quant(zs, m.k) : null;
-    zs.forEach(z => z.f.properties.c = colourOf(z, m, BINS[s]));
-    if (map && map.getSource(s)) map.getSource(s).setData(DATA[s]);
+    zs.forEach(z => { z.f.properties.c = colourOf(z, m, BINS[s]); const v = S(z)[m.k], P = PTS[s][z.id]; if (P) { P.properties.t = pill(z, m, v); P.properties.tc = m.kind === 'lvl' ? '#f2f3f3' : v > .0005 ? '#3ddc84' : v < -.0005 ? '#ff6b70' : '#f2f3f3'; } });
+    if (map && map.getSource(s)) { map.getSource(s).setData(DATA[s]); map.getSource(s + '-p').setData(PTD[s]); }
   }
   legend(); if (Z[st.sel]) panel(Z[st.sel]);
 }
+
+/* price tags: one point per area, at the middle of its largest piece */
+function centre(g){ const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates; let best = null, ba = -1;
+  for (const p of polys) { const r = p[0]; let a = 0; for (let i = 0, j = r.length - 1; i < r.length; j = i++) a += (r[j][0] + r[i][0]) * (r[j][1] - r[i][1]); a = Math.abs(a); if (a > ba) { ba = a; best = r; } }
+  if (!best || !best.length) return [0, 0];
+  let x = 0, y = 0, A = 0; for (let i = 0, j = best.length - 1; i < best.length; j = i++) { const c = best[j][0]*best[i][1] - best[i][0]*best[j][1]; A += c; x += (best[j][0] + best[i][0])*c; y += (best[j][1] + best[i][1])*c; }
+  return A ? [x/(3*A), y/(3*A)] : best[0]; }
+const PTS = {}, PTD = {};
+for (const s of Object.keys(DATA)) { PTS[s] = {}; PTD[s] = {type:'FeatureCollection', features:srcList(s).map(z => { const p = {type:'Feature', id:z.id, geometry:{type:'Point', coordinates:z.k === 'US-02' ? [-150, 63] : centre(z.f.geometry)}, properties:{t:'', tc:'#f2f3f3', r:MAIN.has(z.k) || s === 'mad' || s === 'st' || s === 'eu0' ? 0 : 1}}; PTS[s][z.id] = p; return p; })}; }
+function pill(z, m, v){ if (!isFinite(v)) return '';
+  if (m.k === 'price') return cur(z) + (v >= 1000 ? fN(v/1000, v >= 10000 ? 0 : 1) + 'k' : fN(v));
+  if (m.k === 'rent') return cur(z) + fN(v, v >= 10 ? 0 : 2);
+  return m.f(z, v); }
 
 /* ================= the map ================= */
 let map, hov = null, selRef = null;
@@ -504,7 +523,7 @@ function restyle(style){
     else if (l.id === 'water') p['fill-color'] = '#08111a';
     else if (l.type === 'fill' && /landuse|landcover|park|wood/.test(l.id)) { p['fill-color'] = '#0a0c0e'; p['fill-opacity'] = .6; }
     else if (l.id === 'building') { p['fill-color'] = 'rgba(242,243,243,.08)'; p['fill-outline-color'] = 'rgba(242,243,243,.14)'; }
-    else if (l.type === 'line' && /highway|road|railway|bridge|tunnel/.test(l.id)) { p['line-color'] = /motorway|major/.test(l.id) ? (/casing/.test(l.id) ? 'rgba(0,0,0,.55)' : 'rgba(242,243,243,.28)') : 'rgba(242,243,243,.15)'; }
+    else if (l.type === 'line' && /highway|road|railway|bridge|tunnel/.test(l.id)) { p['line-color'] = /motorway|major|trunk|primary/.test(l.id) ? (/casing/.test(l.id) ? 'rgba(0,0,0,.55)' : 'rgba(242,243,243,.34)') : 'rgba(242,243,243,.2)'; }
     else if (l.type === 'line' && /boundary/.test(l.id)) { p['line-color'] = 'rgba(242,243,243,.4)'; }
     else if (l.type === 'line' && /waterway/.test(l.id)) { p['line-color'] = '#0d1822'; }
     else if (l.type === 'symbol' && l.layout && l.layout['text-field']) {
@@ -522,27 +541,62 @@ async function initMap(){
   try { style = restyle(await (await fetch('https://tiles.openfreemap.org/styles/dark')).json()); }
   catch (e) { style = {version:8, sources:{}, layers:[{id:'bg', type:'background', paint:{'background-color':'#030405'}}]}; }
   map = new maplibregl.Map({container:'map', style, bounds:[[-125,24.5],[-66.5,49.5]], fitBoundsOptions:{padding:{top:120, bottom:60, left:40, right:420}},
-    maxZoom:16.5, minZoom:2, dragRotate:false, pitchWithRotate:false, renderWorldCopies:false, attributionControl:{compact:true}});
-  map.addControl(new maplibregl.NavigationControl({showCompass:false}), 'bottom-right');
+    maxZoom:16.5, minZoom:2, maxPitch:65, renderWorldCopies:false, attributionControl:{compact:true}});
+  map.addControl(new maplibregl.NavigationControl({visualizePitch:true}), 'bottom-right');
+  map.on('styleimagemissing', e => { if (e.id === 'pill' && !map.hasImage('pill')) map.addImage('pill', pillImg(), {pixelRatio:2, stretchX:[[10,22]], stretchY:[[10,14]], content:[8,6,24,18]}); });
   map.on('load', () => {
     const before = map.getLayer('waterway') ? 'waterway' : undefined;
     const firstSym = (map.getStyle().layers.find(l => l.type === 'symbol') || {}).id;
+    BASEFILL = map.getStyle().layers.filter(l => l.type === 'fill' && !(l.id in DATA)).map(l => l.id);
+    if (!map.hasImage('pill')) map.addImage('pill', pillImg(), {pixelRatio:2, stretchX:[[10,22]], stretchY:[[10,14]], content:[8,6,24,18]});
+    /* satellite imagery, under everything, off until asked for */
+    map.addSource('sat', {type:'raster', tileSize:256, maxzoom:19, attribution:'Imagery © Esri, Maxar, Earthstar Geographics',
+      tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}']});
+    map.addLayer({id:'sat', type:'raster', source:'sat', layout:{visibility:'none'}, paint:{'raster-saturation':-.25, 'raster-brightness-max':.8, 'raster-contrast':.05}}, map.getStyle().layers[1].id);
+    /* relief: mountains, valleys and coast read through the colour */
+    map.addSource('dem', {type:'raster-dem', encoding:'terrarium', tileSize:256, maxzoom:14, attribution:'Relief: Mapzen, AWS Terrain Tiles',
+      tiles:['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png']});
+    map.addLayer({id:'relief', type:'hillshade', source:'dem', paint:{'hillshade-exaggeration':.55, 'hillshade-shadow-color':'#000000', 'hillshade-highlight-color':'rgba(255,255,255,.16)', 'hillshade-accent-color':'#000000'}}, before);
+    /* buildings in 3D once a street is in view */
+    if (map.getLayer('building')) map.setLayoutProperty('building', 'visibility', 'none');
+    map.addLayer({id:'bld3d', type:'fill-extrusion', source:'openmaptiles', 'source-layer':'building', minzoom:13,
+      paint:{'fill-extrusion-color':'#1b1f24', 'fill-extrusion-height':['coalesce',['get','render_height'],8], 'fill-extrusion-base':['coalesce',['get','render_min_height'],0],
+        'fill-extrusion-opacity':['interpolate',['linear'],['zoom'],13,0,14,.92]}}, firstSym);
     for (const s of Object.keys(DATA)) {
       map.addSource(s, {type:'geojson', data:DATA[s]});
       const [lo, hi] = ZR[s];
       map.addLayer({id:s, type:'fill', source:s, minzoom:lo, maxzoom:hi, paint:{'fill-color':['get','c'],
-        'fill-opacity':s === 'eu3' ? ['interpolate',['linear'],['zoom'], 6,.8, 8,.6, 9.2,.5, 9.3,.18, 12,.1] : ['interpolate',['linear'],['zoom'], 3,.86, 6,.78, 8,.55, 11,.45, 15,.3]}}, before);
+        'fill-opacity':fillOp(s, 1)}}, before);
       map.addLayer({id:s+'-l', type:'line', source:s, minzoom:lo, maxzoom:hi, paint:{'line-color':'rgba(0,0,0,.6)', 'line-width':['interpolate',['linear'],['zoom'],3,.3,8,.8,12,1.2]}}, before);
       map.addLayer({id:s+'-h', type:'line', source:s, minzoom:lo, maxzoom:hi, paint:{'line-color':'#ffffff',
         'line-width':['case',['boolean',['feature-state','sel'],false],2.6,1.4], 'line-opacity':['case',['boolean',['feature-state','sel'],false],1,['boolean',['feature-state','hov'],false],.85,0]}}, firstSym);
+      map.addSource(s + '-p', {type:'geojson', data:PTD[s]});
+      map.addLayer({id:s+'-p', type:'symbol', source:s+'-p', minzoom:Math.max(lo, s === 'us' ? 6.2 : s === 'eu3' ? 6.6 : s === 'mad' ? 11.2 : lo), maxzoom:hi,
+        layout:{'text-field':['get','t'], 'text-font':['Noto Sans Bold'], 'text-size':['interpolate',['linear'],['zoom'],3,11,12,12.5], 'symbol-sort-key':['get','r'],
+          'icon-image':'pill', 'icon-text-fit':'both', 'icon-text-fit-padding':[3,7,3,7], 'text-padding':4},
+        paint:{'text-color':['get','tc']}});
       map.on('mousemove', s, e => hover(s, e));
       map.on('mouseleave', s, () => { if (hov) map.setFeatureState(hov, {hov:false}); hov = null; $('#tip').style.display = 'none'; map.getCanvas().style.cursor = ''; });
       map.on('click', s, e => { if (s === 'eu3' && map.getZoom() >= 9.3 && map.queryRenderedFeatures(e.point, {layers:['mad']}).length) return; const z = IDX[s + ':' + e.features[0].id]; if (z) select(z.k, false); });
     }
-    paint(); setRegion('us', false); select(st.sel, false);
+    paint(); setRegion('us', false); select(st.sel, false); setBase(st.base3 || 'map');
     map.on('moveend', () => { legend(); kpis(); });
   });
 }
+let BASEFILL = [];
+function pillImg(){ const W = 32, H = 24, c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d');
+  g.fillStyle = 'rgba(8,9,11,.92)'; g.strokeStyle = 'rgba(242,243,243,.28)'; g.lineWidth = 2; g.beginPath(); g.roundRect(1, 1, W - 2, H - 2, 6); g.fill(); g.stroke();
+  return g.getImageData(0, 0, W, H); }
+function setBase(b){
+  st.base3 = b; document.querySelectorAll('#base button').forEach(x => x.setAttribute('aria-pressed', x.dataset.b === b));
+  if (!map || !map.getLayer('sat')) return; const sat = b === 'sat';
+  map.setLayoutProperty('sat', 'visibility', sat ? 'visible' : 'none');
+  for (const id of [...BASEFILL, 'relief', 'bld3d']) if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', sat ? 'none' : 'visible');
+  for (const s of Object.keys(DATA)) map.setPaintProperty(s, 'fill-opacity', fillOp(s, sat ? .55 : 1));
+}
+document.querySelectorAll('#base button').forEach(x => x.onclick = () => setBase(x.dataset.b));
+function fillOp(s, k){ const e = s === 'eu3' ? [6,.8, 8,.55, 9.2,.42, 9.3,.12, 12,.08] : s === 'mad' ? [9.3,.55, 12,.42, 14,.3, 16,.22] : [3,.8, 6,.62, 8,.42, 11,.3, 14,.2];
+  return ['interpolate',['linear'],['zoom'], ...e.map((v, i) => i % 2 ? +(v*k).toFixed(3) : v)]; }
 const IDX = {}; all.forEach(z => IDX[z.src + ':' + z.id] = z);
 function hover(s, e){
   if (s === 'eu3' && map.getZoom() >= 9.3 && map.queryRenderedFeatures(e.point, {layers:['mad']}).length) return;
@@ -568,7 +622,8 @@ const PAD = {top:130, bottom:80, left:60, right:450};
 function flyTo(z){
   const zr = z.lvl === 'hood' ? 14 : z.lvl === 'county' || z.lvl === 'nuts3' ? 8.5 : z.lvl === 'state' ? 5.2 : z.lvl === 'nuts2' ? 6 : z.lvl === 'country' ? 4.1 : 8;
   if (z.k === 'ES300') { map.fitBounds(bbox(z), {padding:PAD, maxZoom:8.6, duration:1100}); return; }
-  map.fitBounds(bbox(z), {padding:PAD, maxZoom:zr, duration:1100});
+  if (z.lvl === 'hood') { map.flyTo({center:centre(z.f.geometry), zoom:14.6, pitch:55, bearing:-18, duration:1800, offset:[-190, 40]}); return; }
+  map.fitBounds(bbox(z), {padding:PAD, maxZoom:zr, duration:1100, pitch:0, bearing:0});
 }
 function select(k, fly = true){
   const z = Z[k]; if (!z) return;
@@ -582,11 +637,12 @@ function select(k, fly = true){
   }
   panel(z); trail(z); kpis();
 }
-function goMadrid(){ map.flyTo({center:[-3.69, 40.425], zoom:11.6, duration:1600}); map.once('moveend', () => select('MAD041', false)); }
+function goMadrid(){ map.flyTo({center:[-3.69, 40.425], zoom:12.2, pitch:40, bearing:-12, duration:1800, offset:[-190, 0]}); map.once('moveend', () => select('MAD041', false)); }
 function setRegion(r, fit = true){
   st.reg = r; $$('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.r === r));
   if (map && map.getLayer('st')) {
-    for (const s of Object.keys(DATA)) for (const x of ['', '-l', '-h']) map.setLayoutProperty(s + x, 'visibility', GROUPS[r].includes(s) ? 'visible' : 'none');
+    for (const s of Object.keys(DATA)) for (const x of ['', '-l', '-h', '-p']) map.setLayoutProperty(s + x, 'visibility', GROUPS[r].includes(s) ? 'visible' : 'none');
+    if (fit) map.jumpTo({pitch:0, bearing:0});
     if (fit) map.fitBounds(r === 'us' ? [[-125,24.5],[-66.5,49.5]] : [[-11,35],[31,62]], {padding:{top:120, bottom:60, left:40, right:420}, duration:1100});
   }
   if (fit) select(r === 'us' ? 'US-12' : 'ES', false);
@@ -610,7 +666,7 @@ function legend(){
   } else { const T = m.kind === 'chg' ? DIV : PK;
     h += `<div class="bar">${T.map(t => `<i style="background:${t[2]}"></i>`).join('')}</div><div class="ticks">${m.kind === 'chg' ? '<span style="left:12.5%">−10%</span><span style="left:50%">0</span><span style="left:87.5%">+10%</span>' : '<span style="left:8%">−30%</span><span style="left:58%">−10%</span><span style="left:92%">Peak</span>'}</div>`; }
   $('#legend').innerHTML = h;
-  $('#mapsrc').textContent = (st.reg === 'us' ? 'In the build: Zillow, Redfin, FHFA and the Census, monthly. ' : 'In the build: national statistics offices and land registries, Eurostat. ') + 'Map: © OpenStreetMap contributors, OpenFreeMap. Figures here invented.';
+  $('#mapsrc').textContent = (st.reg === 'us' ? 'In the build: Zillow, Redfin, FHFA and the Census, monthly. ' : 'In the build: national statistics offices and land registries, Eurostat. ') + 'Map: © OpenStreetMap contributors, OpenFreeMap. Relief: AWS Terrain Tiles. Satellite: Esri World Imagery (the build needs a paid licence or another provider). Figures here invented.';
 }
 function kpis(){
   const sel = Z[st.sel], n = st.reg === 'us' ? Z.US : Z[sel && sel.cc !== 'US' ? sel.cc : 'ES'];
@@ -700,6 +756,7 @@ function panel(z){
     ${z.agg && z.kids.length ? `<p class="sub"><span>Inside ${short(z)}, by price</span><span>${z.kids.length} areas</span></p><div id="kids"></div>` : ''}
     <div class="acts">
       ${z.k === 'ES300' ? '<button class="btn solid" data-a="mad">Madrid by neighbourhood</button>' : ''}
+      ${z.lvl === 'hood' ? '<button class="btn solid" data-a="street">See the streets</button>' : ''}
       <button class="btn" data-a="cmp">${inC ? 'In the comparison' : 'Compare +'}</button>
       <button class="btn" data-a="his">History</button>
       <button class="btn" data-a="inv">Run the numbers</button>
@@ -714,6 +771,7 @@ function panel(z){
   }
   $$('#panel [data-a]').forEach(b => b.onclick = () => { const a = b.dataset.a;
     if (a === 'mad') goMadrid();
+    if (a === 'street') flyTo(z);
     if (a === 'cmp') { if (!st.cmp.includes(z.k)) { st.cmp.push(z.k); if (st.cmp.length > 4) st.cmp.shift(); } tab('cmp'); }
     if (a === 'his') tab('his'); if (a === 'inv') tab('inv'); });
 }
