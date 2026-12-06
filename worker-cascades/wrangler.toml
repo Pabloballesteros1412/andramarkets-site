@@ -1,6 +1,6 @@
 # The cascades recorder: the Cloudflare Worker behind Crypto, Liquidations' replays
 # (see src/index.js and README.md, "Liquidation cascades"). Deployed by
-# .github/workflows/cascades-api.yml. It needs no secret: Binance's streams are public.
+# .github/workflows/cascades-api.yml. It needs no secret: OKX's streams are public.
 name = "andra-cascades"
 main = "src/index.js"
 compatibility_date = "2026-10-01"
@@ -10,7 +10,7 @@ workers_dev = true
 # Only the site's pages may read the recordings from a browser.
 ALLOWED_ORIGINS = "https://andramarkets.com,https://www.andramarkets.com"
 
-# One Durable Object keeps the connection to Binance and the recordings (SQLite storage,
+# One Durable Object keeps the connection to OKX and the recordings (SQLite storage,
 # available on the Workers Free plan).
 [[durable_objects.bindings]]
 name = "LISTENER"
