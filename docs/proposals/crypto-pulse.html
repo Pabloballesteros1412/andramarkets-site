@@ -67,7 +67,7 @@ h1,h2,h3,p{margin:0}
 @media (max-width:820px){.pu-top{grid-template-columns:1fr}.pu-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.pu-stats div{padding-bottom:10px}}
 
 /* 2. Liquidations */
-.lq-top{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule);margin-top:34px}
+.lq-top{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--rule);margin-top:34px}
 .lq-top div{padding:12px 16px 0 0}
 .lq-top dt{font-size:.8125rem;color:var(--ink-2)}
 .lq-top dd{margin:2px 0 0;font-size:1.375rem;font-weight:500}
@@ -85,7 +85,7 @@ h1,h2,h3,p{margin:0}
 @keyframes in{from{opacity:0;transform:translateY(-8px)}}
 .key{display:flex;gap:18px;font-size:.8125rem;color:var(--ink-2)}
 .key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:0}
-@media (max-width:900px){.lq{grid-template-columns:1fr}.feed ol{height:300px}.lq-top{grid-template-columns:repeat(2,minmax(0,1fr))}.lq-top div{padding-bottom:10px}}
+@media (max-width:900px){.lq{grid-template-columns:1fr}.feed ol{height:300px}.lq-top{grid-template-columns:repeat(2,minmax(0,1fr))}.lq-top div:last-child{grid-column:1/-1}.lq-top div{padding-bottom:10px}}
 @media (prefers-reduced-motion:reduce){.live-dot i,.feed li{animation:none}}
 </style>
 </head>
@@ -133,7 +133,9 @@ h1,h2,h3,p{margin:0}
       <ul>
         <li>Cada transacción nueva cae del cielo como una estrella fugaz y se coloca en la cola según la comisión que paga (izquierda = paga más). El color va de un gris frío y tenue (las más baratas) al ámbar y casi blanco (las que más pagan); la zona del próximo bloque se ilumina.</li>
         <li>La línea discontinua marca lo que cabría en el <b>próximo bloque</b>. Cuando un minero lo encuentra, esas luces se juntan en un bloque blanco que se une a la cadena, a la izquierda, sobre el horizonte. El contador vuelve a cero.</li>
-        <li>Pulsa “Simulate a block” para verlo sin esperar. Pasa el ratón por una luz para leer su transacción.</li>
+        <li>Pulsa “Simulate a block” para verlo sin esperar: las luces vuelan en arco hasta el bloque, el horizonte se enciende y un anillo de luz se abre sobre él.</li>
+        <li><b>Ballenas:</b> las transacciones de más de 20 BTC llevan un aro fino y su cifra. Arriba, “Waiting · 12 blocks deep” dice cuántos bloques haría falta para vaciar la cola.</li>
+        <li>Pasa el ratón por una luz: su cifra aparece junto a ella, sin caja.</li>
         <li>En la web: datos en directo del WebSocket público de mempool.space (ya lo usamos en Network), sin clave y sin cookies. Sin JavaScript o con movimiento reducido, se ve la foto quieta con las cifras.</li>
       </ul>
     </div>
@@ -149,6 +151,7 @@ h1,h2,h3,p{margin:0}
       <div><dt>Longs closed, last 5 min</dt><dd class="num" id="lq-long">—</dd></div>
       <div><dt>Shorts closed, last 5 min</dt><dd class="num" id="lq-short">—</dd></div>
       <div><dt>Largest</dt><dd class="num" id="lq-big">—</dd></div>
+      <div><dt>Pace, last minute</dt><dd class="num" id="lq-pace">—</dd></div>
       <div><dt>Bitcoin</dt><dd class="num" id="lq-px">—</dd></div>
     </dl>
 
@@ -172,7 +175,8 @@ h1,h2,h3,p{margin:0}
       <ul>
         <li>El eje horizontal son los últimos 5 minutos (ahora, a la derecha) y la línea blanca es el precio de Bitcoin. Cada gota cae y se queda donde ocurrió, con su tamaño en dólares.</li>
         <li>Abajo, cada 10 segundos: hacia abajo lo liquidado en largos, hacia arriba en cortos. Las de más de 1 millón llevan su cifra.</li>
-        <li>Pulsa “Simulate a cascade” para ver un día de pánico: el precio cae y llueven largos.</li>
+        <li>Pulsa “Simulate a cascade” para ver un día de pánico: el precio cae y llueven largos. Mientras dura, arriba a la izquierda aparece “Cascade” con lo liquidado en 30 segundos, y cada liquidación de más de 1 millón abre una onda.</li>
+        <li><b>Perfil por precio</b> (a la derecha, bajo la escala): cuánto se liquidó a cada nivel de precio en los 5 minutos. <b>Ritmo:</b> el último minuto frente a la media, “4.2× the usual”.</li>
         <li><b>Colores nuevos:</b> largos en ámbar cálido, cortos en azul hielo, como luces y nunca como texto. Así el rojo y el verde siguen reservados para subidas y bajadas (el +/− del precio de Bitcoin arriba) y no hace falta ninguna excepción. Las cantidades van en blanco; el lado lleva su punto de color y la palabra Long/Short.</li>
         <li>En la web: el flujo público de liquidaciones de Binance, sin clave. Ojo: en algunos países Binance está bloqueado; ahí la pieza dirá que no hay conexión.</li>
       </ul>
@@ -192,6 +196,11 @@ const ln = (m, s) => Math.exp(Math.log(m) + s * Math.sqrt(-2 * Math.log(rnd() ||
 const gauss = () => Math.sqrt(-2 * Math.log(rnd() || 1e-9)) * Math.cos(6.283 * rnd());
 const fmt = n => n.toLocaleString("en-US");
 const usd = v => v >= 1e6 ? "$" + (v / 1e6).toFixed(2) + "M" : v >= 1e3 ? "$" + (v / 1e3).toFixed(1) + "K" : "$" + Math.round(v);
+function tag(x, lines, px, py, align) {
+  x.save(); x.textAlign = align || "left"; x.shadowColor = "rgba(0,0,0,.95)"; x.shadowBlur = 8;
+  lines.forEach(([txt, font, col], i) => { x.font = font; x.fillStyle = col; x.fillText(txt, px, py + i * 17); x.fillText(txt, px, py + i * 17); });
+  x.restore();
+}
 function fit(c) {
   const d = Math.min(2, devicePixelRatio || 1), r = c.getBoundingClientRect();
   c.width = Math.round(r.width * d); c.height = Math.round(r.height * d);
@@ -204,9 +213,10 @@ const POOLS = ["Foundry USA", "AntPool", "ViaBTC", "F2Pool", "MARA Pool", "Spide
 function newTx(now, falling) {
   const fee = Math.max(1, Math.min(290, ln(3.2, 1.05)));
   return {id: [...Array(4)].map(() => (rnd() * 65536 | 0).toString(16).padStart(4, "0")).join(""), fee, vb: Math.round(ln(220, .7)),
-    btc: ln(.04, 1.9), yj: gauss(), t0: now, fall: falling ? 1100 + rnd() * 500 : 0, ph: rnd() * 6.28};
+    btc: rnd() < .004 ? ln(90, .7) : ln(.04, 1.9), yj: gauss(), t0: now, fall: falling ? 1100 + rnd() * 500 : 0, ph: rnd() * 6.28};
 }
 for (let i = 0; i < 1500; i++) P.tx.push(newTx(0, false));
+for (let i = 0; i < 3; i++) { const t = newTx(0, false); t.btc = ln(160, .5); P.tx.push(t); }
 for (let i = 0; i < 7; i++) P.chain.push({h: P.height - 6 + i, n: 2600 + (rnd() * 1800 | 0), age: 0});
 const CAP = 280 * 220; // vbytes of one block, scaled to the sample
 function layout(w, h) {
@@ -249,9 +259,10 @@ function pulseDraw(now) {
   x.clearRect(0, 0, w, h);
   // the horizon
   const hz = x.createLinearGradient(0, 0, w, 0);
-  hz.addColorStop(0, `rgba(${INK},0)`); hz.addColorStop(.25, `rgba(${INK},.35)`); hz.addColorStop(.7, `rgba(${INK},.12)`); hz.addColorStop(1, `rgba(${INK},0)`);
+  const flash = P.fly ? Math.max(0, 1 - Math.abs((now - P.fly.t0) - 1700) / 900) : 0;
+  hz.addColorStop(0, `rgba(${INK},0)`); hz.addColorStop(.25, `rgba(${INK},${.35 + .55 * flash})`); hz.addColorStop(.7, `rgba(${INK},${.12 + .3 * flash})`); hz.addColorStop(1, `rgba(${INK},0)`);
   x.fillStyle = hz; x.fillRect(0, L.y0 - .5, w, 1);
-  for (const [hh, a] of [[18, .05], [6, .09]]) { const g = x.createLinearGradient(0, L.y0 - hh, 0, L.y0 + hh); g.addColorStop(0, `rgba(${INK},0)`); g.addColorStop(.5, `rgba(${INK},${a})`); g.addColorStop(1, `rgba(${INK},0)`); x.fillStyle = g; x.fillRect(0, L.y0 - hh, w, hh * 2); }
+  for (const [hh, a0] of [[18, .05], [6, .09]]) { const a = a0 * (1 + 2.5 * flash); const g = x.createLinearGradient(0, L.y0 - hh, 0, L.y0 + hh); g.addColorStop(0, `rgba(${INK},0)`); g.addColorStop(.5, `rgba(${INK},${a})`); g.addColorStop(1, `rgba(${INK},0)`); x.fillStyle = g; x.fillRect(0, L.y0 - hh, w, hh * 2); }
   const glow = x.createRadialGradient(L.left, L.y0, 0, L.left, L.y0, h * .55);
   glow.addColorStop(0, `rgba(${INK},.07)`); glow.addColorStop(1, `rgba(${INK},0)`);
   x.fillStyle = glow; x.fillRect(0, 0, w, h);
@@ -266,7 +277,9 @@ function pulseDraw(now) {
   x.setLineDash([3, 5]); x.strokeStyle = `rgba(${INK},.35)`; x.beginPath(); x.moveTo(cx, 34); x.lineTo(cx, h - 40); x.stroke(); x.setLineDash([]);
   x.font = "500 13px Inter, sans-serif"; x.fillStyle = `rgb(${INK})`; x.textAlign = "right";
   x.fillText("Next block", cx - 8, 30);
-  x.font = "13px Inter, sans-serif"; x.fillStyle = `rgba(${INK},.62)`; x.textAlign = "left"; x.fillText("Waiting", cx + 8, 30);
+  x.font = "13px Inter, sans-serif"; x.fillStyle = `rgba(${INK},.62)`; x.textAlign = "left";
+  const depth = Math.max(1, Math.round(live.reduce((v, t) => v + t.vb, 0) / CAP));
+  x.fillText(`Waiting · ${depth} blocks deep`, cx + 8, 30);
   // fee scale
   x.fillStyle = `rgba(${INK},.45)`; x.font = "12px Inter, sans-serif"; x.textAlign = "center";
   const qs = w < 640 ? [0, .5, 1] : [.02, .25, .5, .75, .98];
@@ -288,7 +301,8 @@ function pulseDraw(now) {
     }
     if (t.gone && fly) {
       const k = ease(Math.min(1, ft / 1300));
-      tx = lerp(tx, bx + (t.yj * 5) % 12, k); ty = lerp(ty, by + (t.ph * 3) % 12 - 6, k); a *= 1 - Math.max(0, (ft - 1100) / 400);
+      const ex = bx + (t.yj * 5) % 12, ey = by + (t.ph * 3) % 12 - 6, mx = (tx + ex) / 2, my = Math.min(ty, ey) - 60 - (t.ph * 13) % 50;
+      tx = (1 - k) * (1 - k) * tx + 2 * (1 - k) * k * mx + k * k * ex; ty = (1 - k) * (1 - k) * ty + 2 * (1 - k) * k * my + k * k * ey; a *= 1 - Math.max(0, (ft - 1100) / 400);
       if (a <= 0) continue;
     }
     t.sx = tx; t.sy = ty; t.r = r;
@@ -297,7 +311,15 @@ function pulseDraw(now) {
     x.beginPath(); x.arc(tx, ty, r, 0, 6.29); x.fill();
   }
   x.globalCompositeOperation = "source-over";
-  if (P.hover && P.hover.sx != null) { x.strokeStyle = `rgba(${INK},.8)`; x.lineWidth = 1; x.beginPath(); x.arc(P.hover.sx, P.hover.sy, P.hover.r + 5, 0, 6.29); x.stroke(); }
+  for (const t of P.tx.filter(t => t.btc >= 20 && !t.gone && t.sx != null && !(t.fall && now - t.t0 < t.fall)).sort((a, b) => b.btc - a.btc).slice(0, 4)) {
+    x.strokeStyle = `rgba(${INK},.45)`; x.lineWidth = 1; x.beginPath(); x.arc(t.sx, t.sy, t.r + 7 + Math.sin(now / 700 + t.ph) * 1.5, 0, 6.29); x.stroke();
+    tag(x, [[`${fmt(Math.round(t.btc))} BTC`, "600 12px Inter, sans-serif", `rgb(${INK})`]], Math.max(34, Math.min(w - 34, t.sx)), t.sy - t.r - 13, "center");
+  }
+  if (P.hover && P.hover.sx != null) {
+    const t = P.hover; x.strokeStyle = `rgba(${INK},.9)`; x.lineWidth = 1; x.beginPath(); x.arc(t.sx, t.sy, t.r + 5, 0, 6.29); x.stroke();
+    const right = t.sx < w - 190;
+    tag(x, [[`${t.btc < .01 ? t.btc.toFixed(5) : t.btc.toFixed(3)} BTC`, "600 13px Inter, sans-serif", `rgb(${INK})`], [`${t.fee.toFixed(1)} sat/vB · ${t.fee >= cf ? "next block" : "waiting"}`, "12px Inter, sans-serif", `rgba(${INK},.75)`]], t.sx + (right ? 14 : -14), t.sy - 4, right ? "left" : "right");
+  }
   // the chain, on the horizon at the left
   const S = 34, gap = 12;
   const shift = fly ? ease(Math.max(0, Math.min(1, (ft - 1500) / 900))) : 0;
@@ -314,6 +336,7 @@ function pulseDraw(now) {
     const k = ease(Math.max(0, Math.min(1, (ft - 900) / 700))), s = S * k;
     x.shadowColor = `rgba(${INK},.9)`; x.shadowBlur = 28 * (1 - Math.max(0, (ft - 1800) / 800));
     x.fillStyle = `rgba(${INK},${.85 * k})`; x.fillRect(bx - s / 2 - shift * (S + gap), by - s / 2, s, s); x.shadowBlur = 0;
+    if (!RM && ft > 1500 && ft < 3200) { const q = (ft - 1500) / 1700; x.strokeStyle = `rgba(${INK},${.5 * (1 - q)})`; x.lineWidth = 1.2; x.beginPath(); x.ellipse(bx - shift * (S + gap), by, 20 + q * 260, 8 + q * 60, 0, 0, 6.29); x.stroke(); }
   } else {
     x.setLineDash([2, 4]); x.strokeStyle = `rgba(${INK},.3)`; x.strokeRect(bx - S / 2, by - S / 2, S, S); x.setLineDash([]);
     x.fillStyle = `rgba(${INK},.5)`; x.font = "11px Inter, sans-serif"; x.textAlign = "center"; x.fillText(fmt(P.height + 1), bx, by + S / 2 + 16);
@@ -393,7 +416,7 @@ function liqDraw(now) {
   // grid and price scale
   x.font = "12px Inter, sans-serif"; x.textAlign = "left";
   const step = Math.pow(10, Math.floor(Math.log10((hi - lo) / 3))); const st = (hi - lo) / step > 6 ? step * 2 : step;
-  for (let v = Math.ceil(lo / st) * st; v < hi; v += st) { const y = Y(v); x.fillStyle = `rgba(${INK},.08)`; x.fillRect(0, y, R, 1); x.fillStyle = `rgba(${INK},.45)`; x.fillText("$" + fmt(Math.round(v)), R + 8, y + 4); }
+  for (let v = Math.ceil(lo / st) * st; v < hi; v += st) { const y = Y(v); x.fillStyle = `rgba(${INK},.08)`; x.fillRect(0, y, R, 1); }
   for (let m = 1; m <= 4; m++) { const xx = X(now - m * 60000); x.fillStyle = `rgba(${INK},.45)`; x.textAlign = "center"; x.fillText(`−${m} min`, xx, h - 8); }
   x.textAlign = "left"; x.fillText("now", R + 8, h - 8);
   // the price, a line of light
@@ -419,8 +442,26 @@ function liqDraw(now) {
     x.fillStyle = `rgba(${col},.95)`; x.beginPath(); x.arc(xx, y, Math.max(1.4, r * .16), 0, 6.29); x.fill();
     x.globalCompositeOperation = "source-over";
     if (!RM && k < 1) { x.strokeStyle = `rgba(${col},${.6 * (1 - k)})`; x.beginPath(); x.arc(xx, y, r + 18 * k, 0, 6.29); x.stroke(); }
-    if (e.v >= 1e6) { x.fillStyle = `rgb(${INK})`; x.font = "600 12px Inter, sans-serif"; x.textAlign = "center"; x.fillText(`${usd(e.v)} ${e.c}`, xx, y - r - 6); }
+    const kb = (now - e.born) / 1800;
+    if (!RM && e.v >= 1e6 && kb > 0 && kb < 1) { for (const d of [0, .18]) { const q = Math.max(0, kb - d); x.strokeStyle = `rgba(${col},${.7 * (1 - q)})`; x.lineWidth = 1.4; x.beginPath(); x.arc(xx, y, r + q * 80, 0, 6.29); x.stroke(); } }
+    if (e.v >= 1e6) tag(x, [[`${usd(e.v)} ${e.c}`, "600 12px Inter, sans-serif", `rgb(${INK})`]], Math.min(R - 40, xx), y - r - 8, "center");
   }
+  // where the price stood when they were closed: a profile at the right, under the scale
+  const NB = 24, prof = Array.from({length: NB}, () => ({L: 0, S: 0}));
+  for (const e of Q.ev) { if (now - e.t > WIN || !pass(e)) continue; const b = Math.max(0, Math.min(NB - 1, Math.floor((e.p - lo) / (hi - lo) * NB))); prof[b][e.side] += e.v; }
+  const pm = Math.max(1, ...prof.map(b => Math.sqrt(b.L + b.S))), bh = (bot - top) / NB;
+  prof.forEach((b, i) => { const y = bot - (i + 1) * bh, wl = Math.sqrt(b.L + b.S) / pm * 64, wL = (b.L + b.S) ? wl * b.L / (b.L + b.S) : 0;
+    const yy = y + bh / 2 - 1; x.fillStyle = `rgba(${LONG},.55)`; x.fillRect(R + 4, yy, wL, 2); x.fillStyle = `rgba(${SHORT},.55)`; x.fillRect(R + 4 + wL, yy, wl - wL, 2); });
+  for (let v = Math.ceil(lo / st) * st; v < hi; v += st) tag(x, [["$" + fmt(Math.round(v)), "12px Inter, sans-serif", `rgba(${INK},.6)`]], R + 8, Y(v) + 4);
+  // a cascade, named while it lasts
+  let c30 = {L: 0, S: 0}, m1 = 0, all = 0;
+  for (const e of Q.ev) { if (!pass(e)) continue; const age = now - e.t; if (age < 30000) c30[e.side] += e.v; if (age < 60000) m1 += e.v; if (age < WIN) all += e.v; }
+  const cs = c30.L > c30.S ? "L" : "S", cv = c30[cs];
+  if (cv > 4e6) tag(x, [["Cascade", "700 15px Inter, sans-serif", `rgb(${INK})`], [`${usd(cv)} of ${cs === "L" ? "longs" : "shorts"} closed in 30 seconds`, "13px Inter, sans-serif", `rgba(${INK},.8)`]], 4, top + 6);
+  const pace = all ? m1 / (all / 5) : 0;
+  document.getElementById("lq-pace").textContent = pace ? `${pace.toFixed(1)}× the usual` : "—";
+  if (Q.hover && Q.hover.sx != null) { const e = Q.hover, right = e.sx < R - 200;
+    tag(x, [[`${usd(e.v)} ${e.c} ${e.side === "L" ? "long" : "short"}`, "600 13px Inter, sans-serif", `rgb(${INK})`], [`closed at $${fmt(Math.round(e.p))}`, "12px Inter, sans-serif", `rgba(${INK},.75)`]], e.sx + (right ? e.r + 10 : -e.r - 10), e.sy - 4, right ? "left" : "right"); }
   // every ten seconds: shorts up, longs down
   const mid = bot + 24 + histH / 2;
   x.fillStyle = `rgba(${INK},.2)`; x.fillRect(0, mid, R, 1);
