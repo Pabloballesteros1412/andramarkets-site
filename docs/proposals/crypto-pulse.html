@@ -311,7 +311,7 @@ function pulseDraw(now) {
     x.beginPath(); x.arc(tx, ty, r, 0, 6.29); x.fill();
   }
   x.globalCompositeOperation = "source-over";
-  for (const t of P.tx.filter(t => t.btc >= 20 && !t.gone && t.sx != null && !(t.fall && now - t.t0 < t.fall)).sort((a, b) => b.btc - a.btc).slice(0, 4)) {
+  for (const t of P.tx.filter(t => t.btc >= 20 && !t.gone && t.sx != null && !(t.fall && now - t.t0 < t.fall)).sort((a, b) => b.btc - a.btc).reduce((o, t) => { if (o.length < (w < 640 ? 2 : 4) && o.every(q => Math.abs(q.sx - t.sx) > 80 || Math.abs(q.sy - t.sy) > 30)) o.push(t); return o; }, [])) {
     x.strokeStyle = `rgba(${INK},.45)`; x.lineWidth = 1; x.beginPath(); x.arc(t.sx, t.sy, t.r + 7 + Math.sin(now / 700 + t.ph) * 1.5, 0, 6.29); x.stroke();
     tag(x, [[`${fmt(Math.round(t.btc))} BTC`, "600 12px Inter, sans-serif", `rgb(${INK})`]], Math.max(34, Math.min(w - 34, t.sx)), t.sy - t.r - 13, "center");
   }
