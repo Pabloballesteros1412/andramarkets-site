@@ -448,11 +448,6 @@ def body():
     </section>
     <section data-panel="7" hidden>
       <div class="iv-gap"></div>
-      <div class="iv-dirs" style="margin-bottom:48px">
-        <figure><figcaption><b>1</b> Medium (500), as the wordmark, no spacing</figcaption><canvas class="iv-cv2" id="cvA2b" width="1200" height="630"></canvas></figure>
-        <figure><figcaption><b>2</b> Light (300) with its soft glow, as the site's big figures (the countdowns)</figcaption><canvas class="iv-cv2" id="cvA2" width="1200" height="630"></canvas></figure>
-        <figure class="iv-port" style="max-width:560px"><figcaption><b>3</b> Semibold (650), tight</figcaption><canvas class="iv-cv2" id="cvA3" width="1200" height="630"></canvas></figure>
-      </div>
       <div class="iv-sbox" role="dialog" aria-labelledby="iv-h-share">
         <div class="iv-sh"><h2 id="iv-h-share">Share your result</h2><span style="flex:1"></span><button type="button" class="iv-lnk">Close</button></div>
         <canvas class="iv-cv" id="cvA" width="1200" height="630" role="img" aria-label="6.5 of 8 in a private equity mock interview on Andra Markets: +18.75 points on my last interview."></canvas>
@@ -526,7 +521,7 @@ SCRIPT = """<script>
   Promise.all([img("__SPACE__"), img("__HORSE__"), document.fonts ? document.fonts.ready : null]).then(function (im) {
     var space = im[0], horse = im[1];
     // A: centred, like the homepage; three ways to set the score
-    [["cvA", 500, 0], ["cvA2b", 500, 0], ["cvA2", 300, 0.01, 1], ["cvA3", 650, -0.03]].forEach(function (v) {
+    [["cvA", 500, 0]].forEach(function (v) {
       var cv = document.getElementById(v[0]); if (!cv) return; var g = cv.getContext("2d"), W = 1200, H = 630; base(g, W, H, space);
       sky(g, W, H, -0.62, 3.6);
       mark(g, horse, W / 2 - 50, 28, 100, 100);
