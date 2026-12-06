@@ -19,13 +19,11 @@ LEDE = "Where the coins trade, and what they are worth."
 
 
 # ---- TradingView, live (owner-approved sketch, 5 Dec 2026: docs/proposals/crypto-live.html) ------------------------
-# Every page of the group carries TradingView's tape of the largest coins under the site's header; Prices adds its
-# map of the coins and Bitcoin and each coin a "Live" chart in candles. Nothing of TradingView's loads until the
+# Prices carries TradingView's map of the coins, and Bitcoin and each coin a "Live" chart in candles (the tape of
+# coins under the header was taken out at the owner's request, 6 Dec 2026). Nothing of TradingView's loads until the
 # reader allows it in the cookie notice (assets/markets.js); until then every place of it is put away
 # (html:not(.ck-tv) .cs-tv in assets/markets.css). The build admits TradingView in a page's policy only where
 # assets/markets.js is (TV_MARK).
-TAPE = []          # [TradingView symbol, name] for the largest coins without the pegged ones, set by pages()
-TAPE_N = 12
 
 def tv_symbol(c):
     """TradingView's own index of a coin against the dollar (CRYPTO:ETHUSD), which it keeps for the large coins."""
@@ -33,11 +31,8 @@ def tv_symbol(c):
 
 
 def cshell(site, body, base, scripts=(), head="", **kw):
-    """site.shell for a page of the group: the tape under the header, and TradingView's script and sheet."""
-    if TAPE:
-        tape = tv_slot("tape", "The largest coins, live, from TradingView",
-                       f" data-tv-symbols='{site.esc(json.dumps(TAPE, separators=(',', ':')))}'")
-        body = re.sub(r"(<main\b[^>]*>)", lambda m: m.group(1) + f'\n  <div class="lm-tape cs-tv cs-tape">{tape}</div>', body, count=1)
+    """site.shell for a page of the group, with TradingView's script and sheet where the page holds one of its widgets."""
+    if 'data-tv="' in body:
         scripts = ("markets-config.js", "markets.js") + tuple(scripts)
         head += f'\n<link rel="stylesheet" href="{base}assets/markets.css?v={site.ver("markets.css")}">'
     return site.shell(body=body, base=base, scripts=scripts, head=head, **kw)
@@ -98,7 +93,6 @@ def pages(site):
             out[path] = pending(site, path, title)
         return out
     coins = d["coins"]
-    TAPE[:] = [[tv_symbol(c), c["name"]] for c in coins if not c["stable"]][:TAPE_N]
     try:
         asof = dt.datetime.fromisoformat(d["asof"].replace("Z", "+00:00"))
         when = f"{asof.day} {asof:%b %Y}, {asof:%H:%M} UTC"
