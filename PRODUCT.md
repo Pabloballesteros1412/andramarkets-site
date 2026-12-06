@@ -367,6 +367,16 @@ Readers report messages; administrators delete them and shut readers out.
 Messages are public and kept until deleted; deleting an account deletes its
 messages.
 
+Charts in the forum (owner, 6 Dec 2026, "podemos hacer que cada usuario pueda
+generar un gráfico, pintar o poner indicadores y mandarlo?", mock approved:
+"apruebo todo"): "+" beside the field, Make a chart. A reader picks one of the
+terminal's markets or a company the site follows, the days, candles or line,
+the terminal's indicators, draws on it and sends it. It travels as a recipe,
+never a picture, and every reader's browser draws it from the site's own daily
+prices; its days are fixed when it is sent. A company's chart goes back as far
+as the site keeps its returns (about three years), so one sent today can no
+longer be drawn once its first day falls out of that window: it then says so.
+
 ### Rollout
 
 1. Launch a free newsletter carrying the daily note, to build an audience.

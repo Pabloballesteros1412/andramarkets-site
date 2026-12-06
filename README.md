@@ -562,11 +562,14 @@ from `auth.users`).
 Supabase project, by **`docs/forum.sql`**: five `forum_*` tables with row
 level security on and no policy, and the functions the page calls
 (`forum_feed`, `forum_post`, `forum_react`, `forum_report`, `forum_delete`,
-`forum_shut_out`, `forum_person`, `forum_reported`). It needs the leagues'
+`forum_shut_out`, `forum_person`, `forum_reported`, and `forum_chart`, which
+checks a chart from the chart maker, `assets/forum-chart.js`, before
+`forum_post` keeps it). It needs the leagues'
 tables (`docs/leagues.sql`): readers write under their Leagues public name, and
 the forum's administrators are the rows of `league_admins`. **Until
 `docs/forum.sql` has been run in the SQL Editor the page says "The forum is not
-open yet."** It can be run again after a change.
+open yet."** It can be run again after a change. It was run in the project on
+6 Dec 2026 (with charts).
 
 There is no Realtime connection: the page asks `forum_feed` every 3 seconds
 while it is open and visible (every 20 when hidden), and the answer is a few

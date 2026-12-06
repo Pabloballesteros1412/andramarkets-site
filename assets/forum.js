@@ -2,8 +2,9 @@
    One chat room for everyone. The messages live in the database (docs/forum.sql); this file asks for
    them every few seconds (forum_feed answers "nothing new" in a few bytes when nothing has changed), sends
    messages, reactions and reports, and draws the room. It signs in with the reader's account through
-   assets/league-api.js and writes under their Leagues public name. Text only: links are made only to the
-   site's own pages (andramarkets.com addresses and the pages of assets/search-index.js) and to $TICKER. */
+   assets/league-api.js and writes under their Leagues public name. No photos or videos: links are made only to
+   the site's own pages (andramarkets.com addresses and the pages of assets/search-index.js) and to $TICKER, and
+   charts come from the chart maker (assets/forum-chart.js, window.AndraChart), drawn from the site's own prices. */
 (function () {
   "use strict";
   var root = document.querySelector("main.fm"), L = window.AndraLeague;
@@ -105,7 +106,7 @@
   function hhmm(d) { return ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2); }
   function quote(q) {
     if (!q) return "";
-    return "<b>" + (q.own ? "You" : esc(q.h)) + "</b><span>" + (q.x ? "This message was deleted" : fmt(q.t)) + "</span>";
+    return "<b>" + (q.own ? "You" : esc(q.h)) + "</b><span>" + (q.x ? "This message was deleted" : q.t ? fmt(q.t) : q.c ? "📈 Chart" : "") + "</span>";
   }
   function bubble(m, prev) {
     var at = new Date(m.at), me = m.own, first = !prev || prev.h !== m.h || dayKey(new Date(prev.at)) !== dayKey(at) || at - new Date(prev.at) > 6e5;
@@ -114,6 +115,11 @@
     if (first && !me) h += '<p class="fm-n"><button type="button" data-person="' + esc(m.h) + '">' + esc(m.h) + "</button>" + (m.staff ? '<span class="fm-staff">Andra Markets</span>' : (m.d ? '<span class="fm-d">' + DIV[m.d] + "</span>" : "")) + "</p>";
     if (m.rq) h += '<button type="button" class="fm-q" data-go="' + m.re + '">' + quote(m.rq) + "</button>";
     if (m.l) h += card(m.l);
+    if (m.c && window.AndraChart) {
+      var ct = esc(window.AndraChart.title(m.c));
+      h += '<button type="button" class="fm-chart" data-chart="' + m.id + '" aria-label="' + ct + ', see it big"><canvas aria-hidden="true"></canvas></button>' +
+        '<p class="fm-cap"><span>' + ct + '</span>' + (canWrite() ? '<button type="button" data-remix="' + m.id + '">Open in the chart maker →</button>' : "") + "</p>";
+    }
     h += '<span class="fm-t">' + fmt(m.t) + '</span><span class="fm-time">' + hhmm(at) + "</span></div>";
     var keys = Object.keys(m.rx || {}).filter(function (k) { return m.rx[k] > 0; });
     if (keys.length) h += '<div class="fm-rx">' + keys.map(function (k) {
@@ -131,6 +137,9 @@
       h += bubble(m, prev); prev = m;
     });
     F.list.innerHTML = h;
+    if (window.AndraChart) F.list.querySelectorAll("[data-chart]").forEach(function (b) {
+      var m = S.msgs[b.getAttribute("data-chart")]; if (m && m.c) window.AndraChart.paint(b.querySelector("canvas"), m.c);
+    });
     F.empty.hidden = S.ids.length > 0;
     F.older.hidden = !S.more;
   }
@@ -164,12 +173,12 @@
   function say(text) {
     F.hint.textContent = text; F.hint.classList.add("is-say");
     clearTimeout(hintTimer);
-    hintTimer = setTimeout(function () { F.hint.classList.remove("is-say"); F.hint.textContent = "Text only: no photos or videos. Link a page of Andra Markets with the chain, or type $NVDA for a company or coin."; }, 5000);
+    hintTimer = setTimeout(function () { F.hint.classList.remove("is-say"); F.hint.textContent = "No photos or videos. Make a chart or link a page of Andra Markets with +, or type $NVDA for a company or coin."; }, 5000);
   }
   function why(e) {
     return { signin: "Sign in to talk.", handle: "Choose a public name first.", shut: "You were shut out of the forum.", empty: "Write something first.",
              long: "That is over 1,000 characters.", slow: "Slow down: wait a minute before the next message.", link: "Only pages of Andra Markets can be linked.",
-             offline: "No connection. Try again.", none: "That message is gone." }[e] || "That did not go through. Try again.";
+             offline: "No connection. Try again.", none: "That message is gone.", chart: "That chart could not be sent. Try again." }[e] || "That did not go through. Try again.";
   }
 
   // ---------------------------------------------------------------- the server
@@ -261,11 +270,29 @@
   function setReply(id) {
     var m = S.msgs[id]; if (!m) return;
     S.replyTo = id;
-    F.rq.innerHTML = quote({ h: m.h, t: m.t || (m.l ? "A link" : ""), own: m.own, x: m.x });
+    F.rq.innerHTML = quote({ h: m.h, t: m.t || (m.l ? "A link" : ""), c: !!m.c, own: m.own, x: m.x });
     F.replying.hidden = false; F.in.focus();
   }
   function unreply() { S.replyTo = null; F.replying.hidden = true; }
   function unlink() { S.link = null; F.linking.hidden = true; F.in.placeholder = "Message"; }
+
+  // a chart from the chart maker, sent with the reply that is open, if any
+  function maker(from) {
+    plus(false);
+    if (!window.AndraChart || !window.AndraChart.ok) { say("Charts are not available right now."); return; }
+    if (!canWrite()) { say(why(S.signed ? "handle" : "signin")); return; }
+    window.AndraChart.open(from, function (chart, text, done) {
+      L.rpc("forum_post", { body: text, reply: S.replyTo, link: null, chart: chart }).then(function (j) {
+        if (j && j.ok) { unreply(); poll(); done(true); }
+        else done(false, why(j && j.error));
+      });
+    });
+  }
+  function plus(open) {
+    F.plus.hidden = !open;
+    root.querySelector('[data-act="plus"]').setAttribute("aria-expanded", open ? "true" : "false");
+    if (open) { F.pages.hidden = true; var b = F.plus.querySelector("button"); if (b) b.focus(); }
+  }
 
   function react(id, e) {
     var m = S.msgs[id]; if (!m || !canWrite()) return;
@@ -352,7 +379,7 @@
     L.rpc("forum_reported", {}).then(function (list) {
       if (!Array.isArray(list)) return;
       F.reports.innerHTML = list.length ? list.map(function (m) {
-        return '<li><b>' + esc(m.h) + "</b> · " + m.reports + (m.reports === 1 ? " report" : " reports") + "<p>" + (m.l ? esc(m.l) + " " : "") + esc(m.t) + '</p><button type="button" data-del="' + m.id + '">Delete</button>' +
+        return '<li><b>' + esc(m.h) + "</b> · " + m.reports + (m.reports === 1 ? " report" : " reports") + "<p>" + (m.c ? "📈 " + esc(window.AndraChart ? window.AndraChart.title(m.c) : "Chart") + " " : "") + (m.l ? esc(m.l) + " " : "") + esc(m.t) + '</p><button type="button" data-del="' + m.id + '">Delete</button>' +
           (S.msgs[m.id] ? '<button type="button" data-go="' + m.id + '">Show</button>' : "") + "</li>";
       }).join("") : "<li><span>Nothing reported.</span></li>";
     });
@@ -370,6 +397,12 @@
     var mEl = t.closest(".fm-m"), id = mEl ? +mEl.getAttribute("data-id") : null;
     if (t.hasAttribute("data-person")) { person(t.getAttribute("data-person")); return; }
     if (t.hasAttribute("data-rx")) { react(id, t.getAttribute("data-rx")); return; }
+    if (t.hasAttribute("data-chart")) {
+      var cm = S.msgs[t.getAttribute("data-chart")];
+      if (cm && cm.c && window.AndraChart) window.AndraChart.big(cm.c, canWrite() ? function () { maker(cm.c); } : null);
+      return;
+    }
+    if (t.hasAttribute("data-remix")) { var rm = S.msgs[t.getAttribute("data-remix")]; if (rm && rm.c) maker(rm.c); return; }
     if (t.hasAttribute("data-go")) { if (t.closest(".fm-side")) side(false); jump(+t.getAttribute("data-go")); return; }
     if (t.hasAttribute("data-del")) {
       if (!t.classList.contains("is-sure")) { t.classList.add("is-sure"); t.textContent = "Delete it? Choose again"; return; }
@@ -384,7 +417,9 @@
     if (act === "unreply") return unreply();
     if (act === "unlink") return unlink();
     if (act === "side") return side(!F.side.classList.contains("is-open"));
-    if (act === "pages") return pages(F.pages.hidden);
+    if (act === "plus") return plus(F.plus.hidden);
+    if (act === "maker") return maker(null);
+    if (act === "pages") { plus(false); return pages(F.pages.hidden); }
   });
   function side(open) {
     F.side.classList.toggle("is-open", open);
@@ -393,9 +428,11 @@
   document.addEventListener("click", function (e) {
     if (!e.target.closest(".fm-pick, .fm-menu, .fm-tools")) closePops();
     if (!e.target.closest('.fm-pages, [data-act="pages"]')) F.pages.hidden = true;
+    if (!e.target.closest('.fm-plus, [data-act="plus"]') && !F.plus.hidden) plus(false);
   });
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") { closePops(); F.pages.hidden = true; if (S.replyTo) unreply(); }
+    if (e.key === "Escape" && document.querySelector("dialog[open]")) return;
+    if (e.key === "Escape") { closePops(); F.pages.hidden = true; if (!F.plus.hidden) plus(false); if (S.replyTo) unreply(); }
   });
   F.log.addEventListener("scroll", function () {
     if (nearBottom()) root.querySelector('[data-act="down"]').hidden = true;
@@ -463,6 +500,7 @@
 
   // ---------------------------------------------------------------- start
   gate(); F.say.hidden = true; F.hint.hidden = true; F.signin.hidden = true;
+  if (!(window.AndraChart && window.AndraChart.ok)) F.plus.querySelector('[data-act="maker"]').hidden = true;
   pagesReady(function () { if (S.ids.length) redraw(); });
   poll();
   setInterval(reports, 60000); setTimeout(reports, 1500);
