@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Proposal: make a chart in the forum</title>
+<!-- Design proposal, 6 Dec 2026. Mock only: not linked from any real page; nothing is sent or saved; the prices are
+     made up here (the real one draws the site's own daily prices, the Trading Simulator's: its markets and fifty companies).
+     The owner asked: "que cada usuario pueda generar un gráfico, pintar o poner indicadores y mandarlo".
+     To approve: the chart maker (a window over the chat: the chart, a strip of drawing tools with five pen colours,
+     and at the right the market, the range, candles or line and the indicators), and the chart as it arrives in the chat.
+     Try it: draw, add indicators, Send. -->
+<link rel="stylesheet" href="../../assets/site.css"><link rel="stylesheet" href="../../assets/theme.css"><link rel="stylesheet" href="../../assets/forum.css">
+<style>
+@font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900}
+html:has(main.fm),html:has(main.fm) body{height:auto!important;overflow:visible!important}
+body{margin:0;background:#000;font-family:"Inter","Helvetica Neue",Arial,sans-serif}
+.mockbar{text-align:center;font-size:.75rem;color:#74797c;padding:6px;border-bottom:1px dashed rgba(242,243,243,.26)}
+.fm{position:relative;inset:auto;height:760px}
+.fm-room{grid-template-columns:minmax(0,1fr)}
+/* the maker sits outside .fm: same reset as the forum */
+:where(.cm,.cm-plus,.cm-big) button,:where(.cm) input{font:inherit;color:inherit}
+:where(.cm,.cm-plus) button{background:none;border:0;cursor:pointer;padding:0}
+.cm :focus-visible{outline:2px solid #f2f3f3;outline-offset:2px}
+/* the plus menu */
+.cm-plus{position:absolute;left:max(24px,calc((100% - 980px)/2));bottom:calc(100% + 6px);background:var(--fm-pop);border:1px solid var(--rule-strong);border-radius:12px;padding:4px;min-width:220px;z-index:6}
+.cm-plus button{display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:10px 12px;border-radius:8px;font-size:.9375rem;color:var(--ink)}
+.cm-plus button span{font-size:.75rem;color:var(--ink-3);margin-left:auto}
+.cm-plus button:hover{background:var(--fm-them)}
+/* a chart in a bubble */
+.cm-b{width:min(64%,560px)}
+.cm-shot{display:block;width:100%;margin:2px 0 6px;border-radius:10px;background:#050607;cursor:zoom-in}
+.cm-cap{display:flex;justify-content:space-between;gap:10px;font-size:.75rem;color:#9a9fa2;margin:0 0 6px}
+.cm-cap a{color:var(--ink-2);text-decoration:none}
+/* the maker */
+.cm{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);display:grid;place-items:center;padding:24px}
+.cm[hidden]{display:none}
+.cm-win{width:min(1240px,100%);height:min(760px,100%);background:#000;border:1px solid var(--rule-strong);border-radius:14px;display:grid;grid-template-columns:44px minmax(0,1fr) 260px;grid-template-rows:52px minmax(0,1fr) 64px;overflow:hidden}
+.cm-head{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:0 16px;border-bottom:1px solid var(--rule)}
+.cm-head h2{margin:0;font-size:1rem;font-weight:700;color:var(--ink)}
+.cm-head p{margin:0;font-size:.8125rem;color:var(--ink-3)}
+.cm-head .x{margin-left:auto;font-size:1.4rem;color:var(--ink-3);width:36px;height:36px;border-radius:18px}
+.cm-head .x:hover{color:var(--ink);background:var(--fm-them)}
+.cm-tools{grid-row:2/4;border-right:1px solid var(--rule);display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 0}
+.cm-tools button{width:34px;height:34px;border-radius:8px;display:grid;place-items:center;color:var(--ink-2)}
+.cm-tools button:hover{background:var(--fm-them);color:var(--ink)}
+.cm-tools button[aria-pressed="true"]{background:#1c1f21;color:var(--ink);box-shadow:inset 0 0 0 1px var(--rule-strong)}
+.cm-tools svg{width:18px;height:18px}
+.cm-tools hr{width:22px;border:0;border-top:1px solid var(--rule);margin:6px 0}
+.cm-sw{width:18px!important;height:18px!important;border-radius:9px!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.cm-sw[aria-pressed="true"]{box-shadow:0 0 0 2px #000,0 0 0 3px var(--ink)!important}
+.cm-stage{position:relative;min-width:0;min-height:0}
+.cm-stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.cm-txt{position:absolute;z-index:2;background:#000;border:1px solid var(--ink-2);color:var(--ink);font:inherit;font-size:14px;padding:3px 6px;border-radius:4px;outline:0}
+.cm-side{grid-row:2/4;grid-column:3;border-left:1px solid var(--rule);padding:14px 16px;overflow:auto}
+.cm-side h3{font-size:.75rem;font-weight:400;color:var(--ink-3);margin:16px 0 8px}
+.cm-side h3:first-child{margin-top:0}
+.cm-find{width:100%;border:0;border-bottom:1px solid var(--rule-strong);background:none;padding:8px 0;outline:0;font-size:.9375rem;border-radius:0}
+.cm-list{max-height:150px;overflow:auto;margin-top:4px}
+.cm-list button{display:flex;justify-content:space-between;width:100%;padding:6px 8px;border-radius:6px;font-size:.875rem;color:var(--ink-2);text-align:left}
+.cm-list button span{color:var(--ink-3);font-size:.75rem}
+.cm-list button:hover{background:var(--fm-them);color:var(--ink)}
+.cm-list button[aria-pressed="true"]{color:var(--ink);background:#1c1f21}
+.cm-chips{display:flex;flex-wrap:wrap;gap:6px}
+.cm-chips button{font-size:.8125rem;padding:5px 10px;border-radius:14px;border:1px solid var(--rule-strong);color:var(--ink-2)}
+.cm-chips button:hover{color:var(--ink)}
+.cm-chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#000}
+.cm-chips i{display:inline-block;width:8px;height:8px;border-radius:4px;margin-right:6px;vertical-align:0}
+.cm-foot{grid-column:2;display:flex;align-items:center;gap:12px;padding:0 16px;border-top:1px solid var(--rule)}
+.cm-foot input{flex:1;min-height:42px;border:1px solid var(--rule-strong);background:var(--fm-them);border-radius:21px;padding:0 16px;outline:0;font-size:.9375rem}
+.cm-send{white-space:nowrap;height:42px;padding:0 20px;border-radius:21px;background:var(--ink);color:#000;font-weight:600;font-size:.9375rem}
+.cm-send:hover{background:#fff}
+.cm-big{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.85);display:grid;place-items:center;padding:24px}
+.cm-big canvas{width:min(1100px,100%);height:auto;border-radius:12px;background:#050607}
+.notes{max-width:72ch;margin:40px auto 80px;padding:20px 24px 0;border-top:1px dashed var(--rule-strong);font-size:.875rem;color:var(--ink-3)}
+.notes li{margin:6px 0;list-style:none}
+@media(max-width:860px){.cm{padding:0}.cm-win{border-radius:0;height:100%;grid-template-columns:44px minmax(0,1fr);grid-template-rows:52px minmax(0,1fr) auto 64px}.cm-side{grid-column:1/-1;grid-row:3;border-left:0;border-top:1px solid var(--rule);max-height:180px}.cm-tools{grid-row:2}.cm-foot{grid-column:1/-1;grid-row:4}.cm-head p{display:none}.cm-send{white-space:nowrap;padding:0 18px;font-size:0}.cm-send::after{content:"Send";font-size:.9375rem}.cm-foot input{min-width:0}.cm-b{width:88%}.cm-shot{aspect-ratio:1/1!important}.cm-cap span{display:none}}
+</style>
+</head>
+<body>
+<p class="mockbar">Mock only · the prices here are made up · open "+" and "Make a chart", draw on it, add indicators, Send</p>
+<main class="fm">
+ <div class="fm-room">
+  <header class="fm-top"><div class="fm-title"><h1>Forum</h1><p><b>6 here now</b><span class="fm-xtra"> · 1,284 members · talk, not investment advice</span></p></div></header>
+  <div class="fm-log" id="log">
+   <div class="fm-day"><span>Today</span></div>
+   <div class="fm-m is-first"><div class="fm-b"><p class="fm-n"><button type="button">northwind</button><span class="fm-d">Canter</span></p><span class="fm-t">Is the S&amp;P breaking out or is this another fake?</span><span class="fm-time">17:40</span></div></div>
+  </div>
+  <footer class="fm-foot">
+   <div class="cm-plus" id="plus" hidden>
+    <button type="button" id="openMaker">📈 Make a chart<span>draw, indicators</span></button>
+    <button type="button">🔗 Link a page<span>andramarkets.com</span></button>
+    <button type="button">📊 Send a chart of the site<span>close notes, dashboards</span></button>
+   </div>
+   <form class="fm-bar" onsubmit="return false"><button type="button" class="fm-ib" id="plusBtn" aria-label="Add" style="font-size:1.5rem;line-height:1">+</button>
+    <textarea class="fm-in" rows="1" placeholder="Message"></textarea>
+    <button type="button" class="fm-ib fm-send" aria-label="Send"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M231.87 114l-168-95.89A16 16 0 0 0 40.92 37.34L71.55 128l-30.63 90.67A16 16 0 0 0 56 240a16.15 16.15 0 0 0 7.93-2.1l167.92-96.05a16 16 0 0 0 .05-27.89ZM56 224a.56.56 0 0 0 0-.12L85.74 136H144a8 8 0 0 0 0-16H85.74L56.06 32.16A.46.46 0 0 0 56 32l168 95.83Z"/></svg></button></form>
+  </footer>
+ </div>
+</main>
+
+<div class="cm" id="cm" hidden role="dialog" aria-modal="true" aria-labelledby="cm-h">
+ <div class="cm-win">
+  <header class="cm-head"><h2 id="cm-h">Make a chart</h2><p id="cmSub"></p><button type="button" class="x" id="cmX" aria-label="Close">×</button></header>
+  <div class="cm-tools" id="tools" role="toolbar" aria-label="Draw">
+   <button type="button" data-tool="move" aria-pressed="true" title="Move and zoom"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M168 208a8 8 0 0 1-8 8H96a8 8 0 0 1 0-16h64a8 8 0 0 1 8 8ZM213.66 45.66l-52 52a8 8 0 0 1-11.32-11.32l52-52a8 8 0 0 1 11.32 11.32ZM52 69.66 42.34 60a8 8 0 0 1 11.32-11.32L63.31 58.3 96 25.66a8 8 0 0 1 11.32 11.31L74.68 69.66a16 16 0 0 1-22.63 0ZM205.66 194.34l-52-52a8 8 0 0 0-11.32 11.32l52 52a8 8 0 0 0 11.32-11.32Z"/></svg></button>
+   <button type="button" data-tool="pen" aria-pressed="false" title="Pen"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M227.31 73.37 182.63 28.68a16 16 0 0 0-22.63 0L36.69 152A15.86 15.86 0 0 0 32 163.31V208a16 16 0 0 0 16 16h44.69a15.86 15.86 0 0 0 11.31-4.69L227.31 96a16 16 0 0 0 0-22.63ZM92.69 208H48v-44.69l88-88L180.69 120ZM192 108.68 147.31 64l24-24L216 84.68Z"/></svg></button>
+   <button type="button" data-tool="line" aria-pressed="false" title="Trend line"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M213.66 53.66 53.66 213.66a8 8 0 0 1-11.32-11.32l160-160a8 8 0 0 1 11.32 11.32Z"/><circle cx="48" cy="208" r="16" fill="currentColor"/><circle cx="208" cy="48" r="16" fill="currentColor"/></svg></button>
+   <button type="button" data-tool="hline" aria-pressed="false" title="Horizontal line"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8H40a8 8 0 0 1 0-16h176a8 8 0 0 1 8 8Z"/></svg></button>
+   <button type="button" data-tool="arrow" aria-pressed="false" title="Arrow"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M200 64v104a8 8 0 0 1-16 0V83.31L69.66 197.66a8 8 0 0 1-11.32-11.32L172.69 72H88a8 8 0 0 1 0-16h104a8 8 0 0 1 8 8Z"/></svg></button>
+   <button type="button" data-tool="rect" aria-pressed="false" title="Rectangle"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M208 40H48a16 16 0 0 0-16 16v144a16 16 0 0 0 16 16h160a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16Zm0 160H48V56h160v144Z"/></svg></button>
+   <button type="button" data-tool="text" aria-pressed="false" title="Text"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M208 56v32a8 8 0 0 1-16 0V64h-56v128h24a8 8 0 0 1 0 16H96a8 8 0 0 1 0-16h24V64H64v24a8 8 0 0 1-16 0V56a8 8 0 0 1 8-8h144a8 8 0 0 1 8 8Z"/></svg></button>
+   <hr>
+   <button type="button" class="cm-sw" data-color="#f2f3f3" style="background:#f2f3f3" aria-pressed="true" title="White"></button>
+   <button type="button" class="cm-sw" data-color="#e8d45c" style="background:#e8d45c" aria-pressed="false" title="Yellow"></button>
+   <button type="button" class="cm-sw" data-color="#5aa9ff" style="background:#5aa9ff" aria-pressed="false" title="Blue"></button>
+   <button type="button" class="cm-sw" data-color="#b48cff" style="background:#b48cff" aria-pressed="false" title="Violet"></button>
+   <button type="button" class="cm-sw" data-color="#4fd1d9" style="background:#4fd1d9" aria-pressed="false" title="Cyan"></button>
+   <hr>
+   <button type="button" id="undo" title="Undo"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M224 128a96 96 0 0 1-94.71 96H128a95.38 95.38 0 0 1-65.9-26.2 8 8 0 0 1 11-11.63 80 80 0 1 0-1.67-114.78L52.74 88H80a8 8 0 0 1 0 16H32a8 8 0 0 1-8-8V48a8 8 0 0 1 16 0v29.48l20.28-19.82A96 96 0 0 1 224 128Z"/></svg></button>
+   <button type="button" id="clear" title="Clear the drawings"><svg viewBox="0 0 256 256"><path fill="currentColor" d="M216 48h-40v-8a24 24 0 0 0-24-24h-48a24 24 0 0 0-24 24v8H40a8 8 0 0 0 0 16h8v144a16 16 0 0 0 16 16h128a16 16 0 0 0 16-16V64h8a8 8 0 0 0 0-16ZM96 40a8 8 0 0 1 8-8h48a8 8 0 0 1 8 8v8H96Zm96 168H64V64h128Z"/></svg></button>
+  </div>
+  <div class="cm-stage" id="stage"><canvas id="cv"></canvas></div>
+  <aside class="cm-side">
+   <h3>Market</h3>
+   <input class="cm-find" id="find" placeholder="S&amp;P 500, Apple, gold…" aria-label="Find a market">
+   <div class="cm-list" id="list"></div>
+   <h3>Range</h3><div class="cm-chips" id="range"></div>
+   <h3>Chart</h3><div class="cm-chips" id="type"></div>
+   <h3>On the price</h3><div class="cm-chips" id="ind1"></div>
+   <h3>Below the chart</h3><div class="cm-chips" id="ind2"></div>
+  </aside>
+  <footer class="cm-foot"><input id="msg" placeholder="Add a message (optional)" aria-label="Message"><button type="button" class="cm-send" id="send">Send to the chat</button></footer>
+ </div>
+</div>
+
+<ul class="notes">
+ <li>– "+" beside the field replaces the chain: Make a chart, Link a page, Send a chart of the site.</li>
+ <li>– The chart maker draws the site's own daily prices, the same as the Trading Simulator's: its indices, commodities, currencies, Bitcoin and fifty companies, back to their first year. Candles in Your fund's green and red, as on the terminal.</li>
+ <li>– Indicators are the terminal's, with its palette (SMA 20, 50, 200, EMA 21, Bollinger on the price; Volume, RSI, MACD below). The pen and the lines take five colours: white and the four indicator hues. None is near the rise green or the fall red, so red and green still mean only a rise or a fall.</li>
+ <li>– Tools: move and zoom (drag, wheel), pen to paint freely, trend line, horizontal line, arrow, rectangle, text; undo and clear.</li>
+ <li>– What is sent is not a picture: it is the recipe (market, dates, indicators and every stroke, in prices and dates). Everyone's browser draws it again from the site's data, crisp at any size, and it cannot carry anything but a chart. Tap it in the chat to see it big.</li>
+ <li>– The chart's dates are fixed when it is sent: "S&amp;P 500 · 6 months to 4 Dec 2026" reads the same a year later.</li>
+</ul>
+
+<script>
+(function(){
+"use strict";
+var $=function(i){return document.getElementById(i)};
+// ---------------- made-up daily prices (the real one reads assets/simdata-ohlc-<market>.js)
+var MK=[["SPX","S&P 500","Index",5980],["NDX","Nasdaq 100","Index",21300],["GOLD","Gold","Commodity",2650],["WTI","WTI crude","Commodity",71],["EURUSD","EUR/USD","Currency",1.06],["BTC","Bitcoin","Crypto",96000],["AAPL","Apple","Company",238],["NVDA","Nvidia","Company",142],["MSFT","Microsoft","Company",430],["JPM","JPMorgan Chase","Company",245],["AMZN","Amazon","Company",210]];
+function series(sym,start){var s=0;for(var i=0;i<sym.length;i++)s=(s*31+sym.charCodeAt(i))>>>0;function r(){s=(s*1664525+1013904223)>>>0;return s/4294967296}
+  var n=1300,o=[],h=[],l=[],c=[],v=[],t=[],p=start*0.62,d=new Date(2026,11,4);var dates=[];while(dates.length<n){if(d.getDay()%6)dates.unshift(new Date(d));d=new Date(d.getTime()-864e5)}
+  for(var i=0;i<n;i++){var drift=0.0004+0.0002*Math.sin(i/90),vol=0.011*(1+0.6*Math.sin(i/57)),op=p*(1+(r()-.5)*vol*.4);p=op*(1+drift+(r()-.5)*2*vol);var hi=Math.max(op,p)*(1+r()*vol*.6),lo=Math.min(op,p)*(1-r()*vol*.6);
+    o.push(op);h.push(hi);l.push(lo);c.push(p);v.push(1e6*(0.6+r()));t.push(dates[i])}
+  var k=start/c[n-1];[o,h,l,c].forEach(function(a){for(var i=0;i<n;i++)a[i]*=k});return {o:o,h:h,l:l,c:c,v:v,t:t,n:n}}
+var CACHE={};function data(sym){var m=MK.filter(function(x){return x[0]===sym})[0];return CACHE[sym]||(CACHE[sym]=series(sym,m[3]))}
+function sma(a,n){var o=[],s=0;for(var i=0;i<a.length;i++){s+=a[i];if(i>=n)s-=a[i-n];o.push(i>=n-1?s/n:null)}return o}
+function ema(a,n){var k=2/(n+1),o=[],e=null;a.forEach(function(v){e=e==null?v:v*k+e*(1-k);o.push(e)});return o}
+function boll(a){var m=sma(a,20),u=[],d=[];for(var i=0;i<a.length;i++){if(m[i]==null){u.push(null);d.push(null);continue}var t=0;for(var j=i-19;j<=i;j++)t+=(a[j]-m[i])*(a[j]-m[i]);var sd=Math.sqrt(t/20);u.push(m[i]+2*sd);d.push(m[i]-2*sd)}return [u,m,d]}
+function rsi(a){var o=[null],g=0,l=0;for(var i=1;i<a.length;i++){var x=a[i]-a[i-1],u=Math.max(x,0),w=Math.max(-x,0);if(i<=14){g+=u/14;l+=w/14}else{g=(g*13+u)/14;l=(l*13+w)/14}o.push(i>=14?(l===0?100:100-100/(1+g/l)):null)}return o}
+function macd(a){var e1=ema(a,12),e2=ema(a,26),m=e1.map(function(v,i){return v-e2[i]}),s=ema(m,9);return [m,s,m.map(function(v,i){return v-s[i]})]}
+var IND1=[["sma20","SMA 20","#5aa9ff"],["sma50","SMA 50","#e8d45c"],["sma200","SMA 200","#b48cff"],["ema21","EMA 21","#4fd1d9"],["boll","Bollinger","#9aa8ff"]];
+var IND2=[["vol","Volume","#a3a8aa"],["rsi","RSI","#5aa9ff"],["macd","MACD","#e8d45c"]];
+var RANGES=[["1M",21],["3M",63],["6M",126],["1Y",252],["5Y",1260]];
+var UP="#16a354",DN="#d6303a";
+// ---------------- the recipe being made
+var spec={sym:"SPX",range:"6M",type:"candles",ind:["sma50"],sub:["vol"],draw:[]},view=null,tool="move",color="#f2f3f3",draft=null,drag=null;
+// ---------------- drawing one recipe on a canvas (used by the maker and by the bubble)
+function render(cv,sp,opt){
+  opt=opt||{};var dpr=window.devicePixelRatio||1,W=cv.clientWidth||opt.w,H=cv.clientHeight||opt.h;cv.width=W*dpr;cv.height=H*dpr;var g=cv.getContext("2d");g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+  var D=data(sp.sym),n=RANGES.filter(function(r){return r[0]===sp.range})[0][1];var end=sp.end!=null?sp.end:D.n-1,from=sp.from!=null?sp.from:Math.max(0,end-n+1);
+  var subs=sp.sub.length,subH=subs?Math.min(90,H*0.16):0,padR=58,padB=22,padT=opt.title?30:10,mainH=H-padT-padB-subs*subH,pw=W-padR;
+  var lo=Infinity,hi=-Infinity;for(var i=from;i<=end;i++){lo=Math.min(lo,D.l[i]);hi=Math.max(hi,D.h[i])}var pad=(hi-lo)*0.06;lo-=pad;hi+=pad;
+  var N=end-from+1,bw=pw/N,X=function(i){return (i-from+0.5)*bw},Y=function(v){return padT+(hi-v)/(hi-lo)*mainH};
+  var F=function(v){return v>=1000?v.toLocaleString("en-US",{maximumFractionDigits:0}):v>=10?v.toFixed(2):v.toFixed(4)};
+  g.font="11px Inter, Helvetica Neue, Arial, sans-serif";g.textBaseline="middle";
+  // grid and price axis
+  for(var k=0;k<=4;k++){var v=lo+(hi-lo)*k/4,y=Y(v);g.strokeStyle="rgba(242,243,243,.07)";g.beginPath();g.moveTo(0,y);g.lineTo(pw,y);g.stroke();g.fillStyle="#74797c";g.fillText(F(v),pw+6,y)}
+  // dates
+  g.fillStyle="#74797c";g.textAlign="center";var step=Math.ceil(N/Math.max(3,Math.min(6,Math.floor(pw/95))));for(var i=from+Math.floor(step/2);i<=end;i+=step){var dt=D.t[i];g.fillText(dt.toLocaleDateString("en-GB",N>300?{month:"short",year:"2-digit"}:{day:"numeric",month:"short"}),X(i),H-padB/2-subs*subH+subs*subH)}g.textAlign="left";
+  g.save();g.beginPath();g.rect(0,padT,pw,mainH);g.clip();
+  // Bollinger fill
+  if(sp.ind.indexOf("boll")>=0){var b=boll(D.c);g.fillStyle="rgba(154,168,255,.07)";g.beginPath();var st=false;for(var i=from;i<=end;i++){if(b[0][i]==null)continue;st?g.lineTo(X(i),Y(b[0][i])):g.moveTo(X(i),Y(b[0][i]));st=true}for(var i=end;i>=from;i--){if(b[2][i]!=null)g.lineTo(X(i),Y(b[2][i]))}g.fill();[b[0],b[2]].forEach(function(a){line(g,a,from,end,X,Y,"#9aa8ff",1)})}
+  // price
+  if(sp.type==="line"){line(g,D.c,from,end,X,Y,"#f2f3f3",1.6)}else{for(var i=from;i<=end;i++){var up=D.c[i]>=D.o[i];g.strokeStyle=g.fillStyle=up?UP:DN;var x=X(i);g.beginPath();g.moveTo(x,Y(D.h[i]));g.lineTo(x,Y(D.l[i]));g.lineWidth=1;g.stroke();var y1=Y(Math.max(D.o[i],D.c[i])),y2=Y(Math.min(D.o[i],D.c[i]));g.fillRect(x-Math.max(1,bw*0.35),y1,Math.max(2,bw*0.7),Math.max(1,y2-y1))}}
+  var map={sma20:function(){return sma(D.c,20)},sma50:function(){return sma(D.c,50)},sma200:function(){return sma(D.c,200)},ema21:function(){return ema(D.c,21)}};
+  IND1.forEach(function(x){if(x[0]!=="boll"&&sp.ind.indexOf(x[0])>=0)line(g,map[x[0]](),from,end,X,Y,x[2],1.4)});
+  // drawings, in dates (bar index) and prices
+  var all=sp.draw.slice();if(opt.draft)all.push(opt.draft);
+  all.forEach(function(d){g.strokeStyle=g.fillStyle=d.c;g.lineWidth=d.t==="pen"?2.4:1.8;g.lineCap=g.lineJoin="round";var P=d.p.map(function(q){return [X(q[0]),Y(q[1])]});
+    if(d.t==="pen"){g.beginPath();P.forEach(function(q,i){i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1])});g.stroke()}
+    else if(d.t==="hline"){g.beginPath();g.moveTo(0,P[0][1]);g.lineTo(pw,P[0][1]);g.stroke();g.font="11px Inter, sans-serif";g.fillText(F(d.p[0][1]),4,P[0][1]-8)}
+    else if(d.t==="line"&&P[1]){g.beginPath();g.moveTo(P[0][0],P[0][1]);g.lineTo(P[1][0],P[1][1]);g.stroke()}
+    else if(d.t==="arrow"&&P[1]){g.beginPath();g.moveTo(P[0][0],P[0][1]);g.lineTo(P[1][0],P[1][1]);g.stroke();var a=Math.atan2(P[1][1]-P[0][1],P[1][0]-P[0][0]);g.beginPath();g.moveTo(P[1][0],P[1][1]);g.lineTo(P[1][0]-12*Math.cos(a-0.45),P[1][1]-12*Math.sin(a-0.45));g.lineTo(P[1][0]-12*Math.cos(a+0.45),P[1][1]-12*Math.sin(a+0.45));g.closePath();g.fill()}
+    else if(d.t==="rect"&&P[1]){g.globalAlpha=0.12;g.fillRect(P[0][0],P[0][1],P[1][0]-P[0][0],P[1][1]-P[0][1]);g.globalAlpha=1;g.strokeRect(P[0][0],P[0][1],P[1][0]-P[0][0],P[1][1]-P[0][1])}
+    else if(d.t==="text"){g.font="600 14px Inter, Helvetica Neue, Arial, sans-serif";g.fillText(d.s,P[0][0],P[0][1])}});
+  g.restore();
+  // last price tag
+  var last=D.c[end];g.fillStyle="#f2f3f3";g.fillRect(pw+2,Y(last)-9,padR-4,18);g.fillStyle="#000";g.fillText(F(last),pw+6,Y(last));
+  // panes below
+  var y0=padT+mainH+padB*0.2;sp.sub.forEach(function(s){var top=y0+4,h=subH-10;g.strokeStyle="rgba(242,243,243,.10)";g.beginPath();g.moveTo(0,y0);g.lineTo(W,y0);g.stroke();g.fillStyle="#74797c";g.fillText(IND2.filter(function(x){return x[0]===s})[0][1],6,top+8);
+    if(s==="vol"){var mx=0;for(var i=from;i<=end;i++)mx=Math.max(mx,D.v[i]);for(var i=from;i<=end;i++){g.fillStyle=(D.c[i]>=D.o[i]?UP:DN);g.globalAlpha=.45;var hh=D.v[i]/mx*h;g.fillRect(X(i)-Math.max(1,bw*.35),top+h-hh,Math.max(2,bw*.7),hh)}g.globalAlpha=1}
+    if(s==="rsi"){var r=rsi(D.c);[30,70].forEach(function(lv){g.strokeStyle="rgba(242,243,243,.12)";g.setLineDash([3,3]);g.beginPath();g.moveTo(0,top+h*(1-lv/100));g.lineTo(pw,top+h*(1-lv/100));g.stroke();g.setLineDash([])});line(g,r,from,end,X,function(v){return top+h*(1-v/100)},"#5aa9ff",1.3)}
+    if(s==="macd"){var m=macd(D.c),mx=0;for(var i=from;i<=end;i++)mx=Math.max(mx,Math.abs(m[0][i]),Math.abs(m[2][i]));var YY=function(v){return top+h/2-v/mx*h/2};for(var i=from;i<=end;i++){g.fillStyle=m[2][i]>=0?UP:DN;g.globalAlpha=.5;g.fillRect(X(i)-Math.max(1,bw*.35),Math.min(YY(0),YY(m[2][i])),Math.max(2,bw*.7),Math.abs(YY(m[2][i])-YY(0)))}g.globalAlpha=1;line(g,m[0],from,end,X,YY,"#e8d45c",1.2);line(g,m[1],from,end,X,YY,"#b48cff",1.2)}
+    y0+=subH});
+  if(opt.title){g.fillStyle="#f2f3f3";g.font="600 13px Inter, Helvetica Neue, Arial, sans-serif";g.fillText(opt.title,10,15)}
+  return {X:X,Y:Y,from:from,end:end,bw:bw,pw:pw,padT:padT,mainH:mainH,lo:lo,hi:hi};
+}
+function line(g,a,from,end,X,Y,col,w){g.strokeStyle=col;g.lineWidth=w;g.beginPath();var st=false;for(var i=from;i<=end;i++){if(a[i]==null)continue;st?g.lineTo(X(i),Y(a[i])):g.moveTo(X(i),Y(a[i]));st=true}g.stroke()}
+function title(sp){var m=MK.filter(function(x){return x[0]===sp.sym})[0],D=data(sp.sym),end=sp.end!=null?sp.end:D.n-1;return m[1]+" · "+({"1M":"1 month","3M":"3 months","6M":"6 months","1Y":"1 year","5Y":"5 years"})[sp.range]+" to "+D.t[end].toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
+// ---------------- the maker
+var cv=$("cv");
+function draw(){view=render(cv,spec,{draft:draft});$("cmSub").textContent=title(spec)}
+function chips(el,items,on,multi){el.innerHTML=items.map(function(x){return '<button type="button" data-k="'+x[0]+'" aria-pressed="'+(multi?on.indexOf(x[0])>=0:on===x[0])+'">'+(typeof x[2]==="string"?'<i style="background:'+x[2]+'"></i>':"")+(typeof x[1]==="number"?x[0]:x[1])+"</button>"}).join("")}
+function side(){chips($("range"),RANGES,spec.range);chips($("type"),[["candles","Candles"],["line","Line"]],spec.type);chips($("ind1"),IND1,spec.ind,true);chips($("ind2"),IND2,spec.sub,true);list()}
+function list(){var q=$("find").value.toLowerCase();$("list").innerHTML=MK.filter(function(m){return !q||(m[0]+" "+m[1]).toLowerCase().indexOf(q)>=0}).map(function(m){return '<button type="button" data-s="'+m[0]+'" aria-pressed="'+(spec.sym===m[0])+'">'+m[1]+"<span>"+m[2]+"</span></button>"}).join("")}
+$("find").oninput=list;
+$("list").onclick=function(e){var b=e.target.closest("button");if(!b)return;spec.sym=b.dataset.s;spec.draw=[];spec.from=spec.end=null;side();draw()};
+$("range").onclick=function(e){var b=e.target.closest("button");if(!b)return;spec.range=b.dataset.k;spec.from=spec.end=null;side();draw()};
+$("type").onclick=function(e){var b=e.target.closest("button");if(!b)return;spec.type=b.dataset.k;side();draw()};
+function tog(arr,k){var i=arr.indexOf(k);i>=0?arr.splice(i,1):arr.push(k)}
+$("ind1").onclick=function(e){var b=e.target.closest("button");if(!b)return;tog(spec.ind,b.dataset.k);side();draw()};
+$("ind2").onclick=function(e){var b=e.target.closest("button");if(!b)return;tog(spec.sub,b.dataset.k);if(spec.sub.length>2)spec.sub.shift();side();draw()};
+$("tools").onclick=function(e){var b=e.target.closest("button");if(!b)return;if(b.dataset.tool){tool=b.dataset.tool;document.querySelectorAll("[data-tool]").forEach(function(x){x.setAttribute("aria-pressed",x===b)});cv.style.cursor=tool==="move"?"grab":"crosshair"}
+  if(b.dataset.color){color=b.dataset.color;document.querySelectorAll("[data-color]").forEach(function(x){x.setAttribute("aria-pressed",x===b)})}
+  if(b.id==="undo"){spec.draw.pop();draw()}if(b.id==="clear"){spec.draw=[];draw()}};
+function at(e){var r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;return [view.from+x/view.bw-0.5,view.hi-(y-view.padT)/view.mainH*(view.hi-view.lo),x,y]}
+cv.addEventListener("pointerdown",function(e){if(!view)return;cv.setPointerCapture(e.pointerId);var p=at(e);
+  if(tool==="move"){drag={x:p[2],from:view.from,end:view.end};return}
+  if(tool==="text"){var s=prompt("Text on the chart");if(s){spec.draw.push({t:"text",c:color,p:[[p[0],p[1]]],s:s.slice(0,60)});draw()}return}
+  if(tool==="hline"){spec.draw.push({t:"hline",c:color,p:[[p[0],p[1]]]});draw();return}
+  draft={t:tool,c:color,p:[[p[0],p[1]]]};if(tool!=="pen")draft.p.push([p[0],p[1]])});
+cv.addEventListener("pointermove",function(e){if(!view)return;var p=at(e);
+  if(drag){var D=data(spec.sym),sh=Math.round((drag.x-p[2])/view.bw),n=drag.end-drag.from;var end=Math.max(n,Math.min(D.n-1,drag.end+sh));spec.end=end;spec.from=end-n;draw();return}
+  if(!draft)return;if(draft.t==="pen")draft.p.push([p[0],p[1]]);else draft.p[1]=[p[0],p[1]];draw()});
+cv.addEventListener("pointerup",function(){if(drag){drag=null;return}if(draft){if(draft.t!=="pen"||draft.p.length>2)spec.draw.push(draft);draft=null;draw()}});
+cv.addEventListener("wheel",function(e){e.preventDefault();var D=data(spec.sym),end=view.end,n=view.end-view.from+1;n=Math.max(15,Math.min(D.n,Math.round(n*(e.deltaY>0?1.15:0.87))));spec.end=end;spec.from=Math.max(0,end-n+1);draw()},{passive:false});
+window.addEventListener("resize",function(){if(!$("cm").hidden)draw()});
+// ---------------- opening, closing, sending
+$("plusBtn").onclick=function(e){e.stopPropagation();$("plus").hidden=!$("plus").hidden};
+document.addEventListener("click",function(e){if(!e.target.closest("#plus"))$("plus").hidden=true});
+$("openMaker").onclick=function(){$("plus").hidden=true;$("cm").hidden=false;side();requestAnimationFrame(draw)};
+$("cmX").onclick=function(){$("cm").hidden=true};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")$("cm").hidden=true});
+$("send").onclick=function(){
+  var sent=JSON.parse(JSON.stringify(spec)),D=data(sent.sym);if(sent.end==null){sent.end=D.n-1;sent.from=Math.max(0,sent.end-RANGES.filter(function(r){return r[0]===sent.range})[0][1]+1)}
+  var t=title(sent),d=document.createElement("div");d.className="fm-m is-me is-first";
+  d.innerHTML='<div class="fm-b cm-b"><canvas class="cm-shot" style="aspect-ratio:16/10" role="img" aria-label="'+t+'"></canvas><p class="cm-cap"><span>'+t+'</span><a href="#">Open in the chart maker →</a></p>'+($("msg").value?'<span class="fm-t"></span>':"")+'<span class="fm-time">17:46</span></div>';
+  if($("msg").value)d.querySelector(".fm-t").textContent=$("msg").value;
+  $("log").appendChild(d);$("cm").hidden=true;$("msg").value="";
+  var c=d.querySelector("canvas");requestAnimationFrame(function(){render(c,sent,{title:t})});
+  c.onclick=function(){var w=document.createElement("div");w.className="cm-big";w.innerHTML='<canvas style="aspect-ratio:16/9"></canvas>';document.body.appendChild(w);requestAnimationFrame(function(){render(w.querySelector("canvas"),sent,{title:t})});w.onclick=function(){w.remove()}};
+  spec.draw=[];
+};
+})();
+</script>
+</body>
+</html>

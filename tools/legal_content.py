@@ -7,8 +7,8 @@ cookie, a vendor or the newsletter changes, change the privacy policy too.
 Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
-LEGAL_UPDATED = "2026-12-05"
-PRIVACY_UPDATED = "2026-12-05"
+LEGAL_UPDATED = "2026-12-06"
+PRIVACY_UPDATED = "2026-12-06"
 
 LEGAL = [
     ("publisher", "Who publishes this site",
@@ -124,6 +124,18 @@ LEGAL = [
      "carry every disclosure that Regulation and Delegated Regulation (EU) 2016/958 require, including the "
      "identity of the person who produced it.</p>"),
 
+    ("forum", "Forum rules",
+     "<p>The <a href=\"../forum/\">forum</a> is one chat room for readers. Anyone can read it; to write in it you need an account and a public name. "
+     "Messages are public, are kept until their writer or an administrator deletes them, and are the views of the reader who wrote them, not of Andra Markets.</p>"
+     "<ol class=\"ruled\"><li><b>Be kind.</b> No insults, harassment, threats or hate, and nothing about another person's private life.</li>"
+     "<li><b>No buy or sell calls.</b> Talk about markets, but do not tell anyone to buy, sell or hold anything, and do not offer to manage money or give signals. "
+     "Nothing in the forum is investment advice, from anyone (see Not investment advice above).</li>"
+     "<li><b>No promotion.</b> No advertising, referral links, paid groups, spam, or schemes to move a price.</li></ol>"
+     "<p>Also not allowed: anything illegal, other people's personal data, and pretending to be someone else, including Andra Markets. "
+     "The forum takes text and charts made in its chart maker from this site's prices (the rules apply to the words and drawings on a chart too), "
+     "and links only to pages of this site. No photos, videos or files.</p>"
+     "<p>Anyone signed in can report a message from its menu. Administrators read the reports and may delete any message and shut a reader out of the forum, "
+     "without notice when a rule is clearly broken. To ask about a decision, or to report something unlawful, write to the address in Who publishes this site.</p>"),
     ("links", "Links to other websites",
      "<p>The site links to third-party websites, such as data publishers and the Andra Markets pages on "
      "LinkedIn and TikTok. The only third-party content it embeds is TradingView's market widgets, on the "
@@ -167,12 +179,19 @@ PRIVACY = [
      "never shown. The trades you make in a league session are made on the server and kept with it: you "
      "can watch your own sessions again, and once a league day is over other players can watch any "
      "session of that day, trade by trade, under its player's public name.</p>"
+     "<p>If you write in the <a href=\"../forum/\">forum</a>, we keep each message you send, the message "
+     "it answers, the page of this site it links to, the chart it carries (its market, days, indicators and "
+     "drawings) and when you sent it, and the reactions you give. "
+     "Everyone can read your messages under your public name and division; your email address is never "
+     "shown. While the forum is open in your browser we also note when you were last there, to show who "
+     "is here now. A message you or an administrator delete leaves only the words &ldquo;This message was "
+     "deleted&rdquo;. Reports you send are seen only by administrators.</p>"
      "<p>If you take the <a href=\"../division-test/\">division test</a>, we keep its result with your "
      "account: the division it recommends, the share each division scored, your answers and the date. Only "
      "you see it, on the test's page and the account page; taking the test again replaces it.</p>"
      "<p>You can delete your account at any time on the account page (Delete my account). The account, "
-     "its email address, any division test result and, if you played in the leagues, your public name and "
-     "your scores are then removed at once.</p>"),
+     "its email address, any division test result, your forum messages and reactions and, if you played "
+     "in the leagues, your public name and your scores are then removed at once.</p>"),
 
     ("collect", "What we collect",
      "<p>Very little. The site has no advertising and no tracking pixels, and Andra Markets "

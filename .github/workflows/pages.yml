@@ -385,7 +385,7 @@ jobs:
           cp -r world _site/
           cp -r fx _site/
           cp -r lab simulators tools-map research-map markets live-markets _site/
-          cp -r research interview-prep sources legal privacy contact account leagues _site/
+          cp -r research interview-prep sources legal privacy contact account leagues forum _site/
           cp -r fed-rates careers break-into-wall-street _site/
           cp -r recruiting-calendar interview-simulator firms application-tracker division-test cv-builder _site/
           cp -r chart-of-the-day central-banks recession-watch market-history _site/
