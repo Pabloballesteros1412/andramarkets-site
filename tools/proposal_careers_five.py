@@ -143,7 +143,58 @@ CSS = """
 .k5-notes{max-width:48rem;margin:clamp(96px,14vh,160px) auto 0;padding-top:22px;border-top:1px dashed var(--rule-strong);font-size:.875rem;color:var(--ink-3)}
 .k5-notes h2{font-size:.9375rem!important;color:var(--ink-2)!important;font-weight:600!important;margin:0 0 10px}
 .k5-notes li{margin:6px 0}
+
+/* 6 Cases: paper LBO and accretion / dilution */
+.k5-cases{display:grid;grid-template-columns:1fr 1fr;gap:48px;max-width:52rem;margin:0 auto;text-align:center}
+.k5 .k5-cases h2{font-size:1.75rem;font-weight:600!important;letter-spacing:-.03em;margin:0}
+.k5-cases p{color:var(--ink-2);margin:10px auto 16px;max-width:30ch}
+.k5-brief{max-width:44rem;margin:0 auto;font-size:1.125rem;line-height:1.65;color:var(--ink-2)}
+.k5-brief b{color:var(--ink);font-weight:600}
+.k5-given{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;max-width:52rem;margin:40px auto 0;text-align:center}
+.k5-given .k5-big{font-size:clamp(1.75rem,3vw,2.25rem);display:block}
+.k5-given small{display:block;color:var(--ink-3);font-size:.8125rem;margin-top:8px}
+.k5-ladder{max-width:44rem;margin:0 auto;list-style:none;padding:0}
+.k5-ladder li{display:grid;grid-template-columns:3rem 1fr 9rem;gap:0 16px;align-items:baseline;padding:20px 0;border-top:1px solid var(--rule)}
+.k5-ladder li:last-child{border-bottom:1px solid var(--rule)}
+.k5-ladder .n{font-size:.8125rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.k5-ladder .q b{font-weight:600;display:block}
+.k5-ladder .q small{display:block;color:var(--ink-3);font-size:.875rem;margin-top:4px}
+.k5-ladder .a{text-align:right;font-size:1.25rem;font-weight:300;font-variant-numeric:tabular-nums}
+.k5-ladder .a small{display:block;font-size:.8125rem;color:var(--ink-3)}
+.k5-ladder li.now .a input{width:100%;text-align:right;background:none;border:0;border-bottom:1px solid var(--ink);color:var(--ink);font:inherit;font-size:1.25rem;padding:2px 0;outline:0}
+.k5-ladder li.later{color:var(--ink-3)}
+.k5-ladder li.later .q b{color:var(--ink-3);font-weight:500}
+.k5-rule{max-width:44rem;margin:20px auto 0;font-size:.875rem;color:var(--ink-3);text-align:center}
+
+/* 8 Yesterday's market */
+.k5-brief-q{text-align:center;max-width:40rem;margin:0 auto}
+.k5 .k5-brief-q h2{font-size:clamp(1.75rem,3.4vw,2.5rem);font-weight:300!important;letter-spacing:-.03em;line-height:1.2;margin:10px 0 0}
+.k5-rec{display:flex;flex-direction:column;align-items:center;gap:14px;margin:44px auto 0}
+.k5-rec__btn{width:76px;height:76px;border-radius:50%;border:1px solid var(--rule-strong);background:none;display:grid;place-items:center;cursor:pointer}
+.k5-rec__btn i{width:22px;height:22px;border-radius:50%;background:var(--ink)}
+.k5-rec__t{font-size:1.5rem;font-weight:300;font-variant-numeric:tabular-nums}
+.k5-points{max-width:44rem;margin:0 auto;list-style:none;padding:0}
+.k5-points li{display:grid;grid-template-columns:7rem 1fr;gap:0 18px;padding:18px 0;border-top:1px solid var(--rule)}
+.k5-points li:last-child{border-bottom:1px solid var(--rule)}
+.k5-points .st{font-size:.875rem;font-weight:600}
+.k5-points .st.miss{color:var(--ink-3);font-weight:500}
+.k5-points p{margin:0;color:var(--ink-2)}
+
+/* 9 Superday */
+.k5-day{max-width:52rem;margin:0 auto;list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:d}
+.k5-day li{border-top:1px solid var(--rule-strong);padding-top:18px}
+.k5-day li.done{border-top-color:var(--ink)}
+.k5-day li.now{border-top:2px solid rgb(var(--k5-blue));padding-top:17px}
+.k5-day small{display:block;font-size:.8125rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.k5-day b{display:block;font-weight:600;margin:6px 0 4px}
+.k5-day p{margin:0;color:var(--ink-2);font-size:.9375rem}
+.k5-verdict{text-align:center;max-width:40rem;margin:0 auto}
+.k5 .k5-verdict h2{font-size:clamp(2.75rem,7vw,5rem);font-weight:800!important;letter-spacing:-.05em;line-height:.95;margin:12px 0 0}
+.k5-verdict p{color:var(--ink-2);margin:18px auto 0;max-width:42ch}
 @media (max-width:860px){
+  .k5-cases,.k5-given,.k5-day{grid-template-columns:1fr 1fr}
+  .k5-ladder li{grid-template-columns:2rem 1fr 6.5rem}
+  .k5-points li{grid-template-columns:1fr}
   .k5-tests,.k5-stats{grid-template-columns:1fr;gap:44px}
   .k5-stats{grid-template-columns:1fr 1fr}
   .k5-opts{grid-template-columns:1fr}
@@ -228,8 +279,8 @@ def body():
     letter = "".join(f"<p>{esc(t)}</p>" for _, _, t in LETTER)
     return f"""<main id="main" class="page k5">
   <div class="wrap">
-    <nav class="k5-nav" aria-label="Proposals"><p>Five Careers tools · second mock, for approval</p>
-      <button type="button" aria-pressed="true" data-p="1">Online tests</button><button type="button" aria-pressed="false" data-p="2">Your preparation</button><button type="button" aria-pressed="false" data-p="3">Stock pitch</button><button type="button" aria-pressed="false" data-p="4">Cover letter</button><button type="button" aria-pressed="false" data-p="5">Networking follow-ups</button>
+    <nav class="k5-nav" aria-label="Proposals"><p>Careers tools · second mock, approved; new ones below, for approval</p>
+      <button type="button" aria-pressed="true" data-p="1">Online tests</button><button type="button" aria-pressed="false" data-p="2">Your preparation</button><button type="button" aria-pressed="false" data-p="3">Stock pitch</button><button type="button" aria-pressed="false" data-p="4">Cover letter</button><button type="button" aria-pressed="false" data-p="5">Networking follow-ups</button><button type="button" aria-pressed="false" data-p="6">LBO case</button><button type="button" aria-pressed="false" data-p="7">M&amp;A case</button><button type="button" aria-pressed="false" data-p="8">Yesterday's market</button><button type="button" aria-pressed="false" data-p="9">Superday</button>
     </nav>
 
     <section data-panel="1">
@@ -336,6 +387,8 @@ def body():
       </div>
     </section>
 
+{extra_panels()}
+
     <section class="k5-notes" aria-labelledby="k5-n">
       <h2 id="k5-n">For the owner to approve</h2>
       <ul>
@@ -345,10 +398,94 @@ def body():
         <li>Stock pitch (stock-pitch/): six questions with what a good answer does, checks under each (a number, a date, the consensus named), the pitch written as you type with its time aloud. The company's figures from its own page; a rise or a fall in green or red with its sign.</li>
         <li>Cover letter (cover-letter/): four paragraphs with what each must do, the letter on a white sheet with checks (names the firm, has numbers, under 300 words, no stock phrases such as "passionate" or "dynamic"), PDF as in the CV builder.</li>
         <li>Follow-ups: in the Application tracker, from each contact's last contact and where it stands, with the networking message to use.</li>
+        <li><b>New, for approval.</b> LBO and M&amp;A cases (cases/): the paper LBO and the accretion / dilution question as interviewers ask them, one step at a time against the clock, each answer checked and its working shown; the numbers drawn afresh each time, and "On a real company" takes the figures from a company's page in Companies (its EBITDA, debt, shares and price), so no two cases are the same.</li>
+        <li><b>New.</b> Yesterday's market: every morning, "Walk me through what happened in markets yesterday", built from the close note the site publishes each evening. Answer aloud for 60 seconds (in this browser; the recording is not sent or kept) or type; then the note's own key points, which you covered and which you missed. A new question every trading day, from figures already checked.</li>
+        <li><b>New.</b> Superday: the whole day in one sitting, from the tools above: a numerical test, a technical interview, yesterday's market and a behavioural round, timed as a firm would; at the end a scorecard by round and the one thing to work on. Kept in this browser.</li>
       </ul>
     </section>
   </div>
 </main>"""
+
+
+def latest_note():
+    """The last published close note: its date, headline and key points (the takeaways)."""
+    import glob
+    import json
+    for f in sorted(glob.glob(str(site.ROOT / "data" / "notes" / "*.json")), reverse=True):
+        d = json.loads(Path(f).read_text(encoding="utf-8"))
+        if d.get("published"):
+            return d
+    return None
+
+
+def extra_panels():
+    esc = site.esc
+    n = latest_note()
+    day = site.dt.date.fromisoformat(n["date"]).strftime("%A %-d %B %Y") if n else "Thursday"
+    pts = (n["note"]["takeaways"] if n else [])[:5]
+    covered = {0, 2, 4}
+    points = "".join(
+        f'<li><span class="st{"" if i in covered else " miss"}">{"Covered" if i in covered else "Missed"}</span><p>{esc(t)}</p></li>'
+        for i, t in enumerate(pts))
+    return f"""
+    <section data-panel="6" hidden>
+      <header class="k5-head"><h1>Cases</h1><p>The two cases interviewers set on paper, step by step, against the clock. New numbers every time.</p></header>
+      <div class="k5-cases">
+        <div><h2>A paper LBO</h2><p>Buy it with debt, sell it in five years: what return does the fund make?</p><p class="k5-small">15 minutes · no calculator</p><a class="k5-link" href="#">Start</a></div>
+        <div><h2>Accretive or dilutive?</h2><p>A company buys another with cash and shares: does its earnings per share go up?</p><p class="k5-small">10 minutes · no calculator</p><a class="k5-link" href="#">Start</a></div>
+      </div>
+      <div class="k5-gap"></div>
+      <p class="k5-sec-t">A paper LBO, step 4 of 6</p>
+      <p class="k5-brief">A fund buys a company with <b>EBITDA of $500m</b> at <b>10 times</b>, paying with <b>5 times EBITDA in debt</b> and the rest in equity. EBITDA grows <b>8% a year</b>; over five years the company repays <b>$1.2bn</b> of debt from its cash flow. The fund sells at the same multiple after five years.</p>
+      <div class="k5-given"><div><span class="k5-big">$500m</span><small>EBITDA today</small></div><div><span class="k5-big">10.0x</span><small>Entry and exit multiple</small></div><div><span class="k5-big">5.0x</span><small>Debt, times EBITDA</small></div><div><span class="k5-big">5 years</span><small>Until the sale</small></div></div>
+      <div class="k5-gap" style="height:64px"></div>
+      <ol class="k5-ladder">
+        <li><span class="n">1</span><span class="q"><b>Price paid</b><small>500 × 10</small></span><span class="a">$5,000m<small>Right</small></span></li>
+        <li><span class="n">2</span><span class="q"><b>The fund's equity</b><small>5,000 − 5 × 500 of debt</small></span><span class="a">$2,500m<small>Right</small></span></li>
+        <li><span class="n">3</span><span class="q"><b>EBITDA in year 5</b><small>500 × 1.08⁵; 1.08⁵ is about 1.47</small></span><span class="a">$735m<small>Right</small></span></li>
+        <li class="now"><span class="n">4</span><span class="q"><b>Equity at the sale</b><small>Sale price, less the debt left</small></span><span class="a"><label><span class="visually-hidden">Equity at the sale, $m</span><input value="6,050"></label><small>$m · Enter to check</small></span></li>
+        <li class="later"><span class="n">5</span><span class="q"><b>Money multiple</b></span><span class="a"></span></li>
+        <li class="later"><span class="n">6</span><span class="q"><b>IRR</b></span><span class="a"></span></li>
+      </ol>
+      <p class="k5-rule">The working, after you answer: 735 × 10 = 7,350 at the sale; debt of 2,500 − 1,200 = 1,300 left; equity 6,050, so 2.4 times the money and an IRR of about 19%. Rule of thumb: 2x in five years is about 15%, 3x about 25%.</p>
+      <p class="k5-small" style="text-align:center;margin-top:14px">12:40 left · <a href="#" style="color:var(--ink-2)">On a real company instead</a></p>
+    </section>
+
+    <section data-panel="7" hidden>
+      <header class="k5-head"><h1>Accretive or dilutive?</h1><p>Earnings per share before and after the deal, the way an interviewer asks it.</p></header>
+      <p class="k5-brief">The buyer earns <b>$1,000m</b> on <b>500m shares</b>, trading at <b>$40</b>. It buys a target earning <b>$150m</b> for <b>$2,400m</b>: half in new shares at $40, half in cash borrowed at <b>5%</b>. Tax is <b>25%</b>.</p>
+      <div class="k5-gap" style="height:64px"></div>
+      <ol class="k5-ladder">
+        <li><span class="n">1</span><span class="q"><b>EPS before</b><small>1,000 ÷ 500</small></span><span class="a">$2.00<small>Right</small></span></li>
+        <li><span class="n">2</span><span class="q"><b>New shares issued</b><small>1,200 ÷ 40</small></span><span class="a">30m<small>Right</small></span></li>
+        <li><span class="n">3</span><span class="q"><b>Interest after tax</b><small>1,200 × 5% × (1 − 25%)</small></span><span class="a">$45m<small>Right</small></span></li>
+        <li><span class="n">4</span><span class="q"><b>EPS after</b><small>(1,000 + 150 − 45) ÷ 530</small></span><span class="a">$2.08<small>Right</small></span></li>
+        <li><span class="n">5</span><span class="q"><b>Accretive or dilutive, by how much</b></span><span class="a"><span class="k5-up">+4.2%</span><small>Accretive</small></span></li>
+      </ol>
+      <p class="k5-rule">The shortcut: the target's earnings yield (150 ÷ 2,400 = 6.3%) is above the cost of what pays for it (shares: 1 ÷ P/E of 20 = 5.0%; debt: 3.75% after tax), so the deal adds to earnings per share.</p>
+    </section>
+
+    <section data-panel="8" hidden>
+      <header class="k5-head"><h1>Yesterday's market</h1><p>The question that opens most markets interviews, new every trading day, from the close note Andra Markets publishes each evening.</p></header>
+      <div class="k5-brief-q"><p class="k5-small">{esc(day)}</p><h2>"Walk me through what happened in markets yesterday."</h2></div>
+      <div class="k5-rec"><button type="button" class="k5-rec__btn" aria-label="Start answering aloud"><i></i></button><span class="k5-rec__t">0:42 / 1:00</span><span class="k5-small">Answer aloud, or <a href="#" style="color:var(--ink-2)">type it</a>. The recording stays in this browser and is not kept.</span></div>
+      <div class="k5-gap"></div>
+      <p class="k5-sec-t">What the close note says · 3 of 5 covered</p>
+      <ul class="k5-points">{points}</ul>
+      <p class="k5-rule">From the close note of {esc(day)}: <a href="#" style="color:var(--ink-2)">{esc(n["note"]["headline"]) if n else ""}</a></p>
+    </section>
+
+    <section data-panel="9" hidden>
+      <header class="k5-head"><h1>Superday</h1><p>The whole day in one sitting, timed as a firm would run it. About 75 minutes.</p></header>
+      <ol class="k5-day">
+        <li class="done"><small>9:00 · 20 min</small><b>Numerical test</b><p>16 of 20</p></li>
+        <li class="done"><small>9:30 · 20 min</small><b>Technical interview</b><p>6 of 8 key points</p></li>
+        <li class="now"><small>10:00 · 10 min</small><b>Yesterday's market</b><p>Now</p></li>
+        <li><small>10:20 · 20 min</small><b>Behavioural round</b><p>Four questions</p></li>
+      </ol>
+      <div class="k5-gap"></div>
+      <div class="k5-verdict"><p class="k5-small">At the end of the day</p><h2>Strong on numbers</h2><p>Your scores by round, compared with your last superday, and the one thing to work on before the next: "Valuation: you missed the terminal value in two answers."</p></div>
+    </section>"""
 
 
 SCRIPT = """<script>
