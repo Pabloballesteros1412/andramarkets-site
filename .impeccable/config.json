@@ -125,6 +125,24 @@
         ],
         "createdAt": "2026-12-06T16:44:11.914Z",
         "reason": "Owner approved the forum mock on 6 Dec 2026 ('me gusta'): the 2px left line marks a quoted reply and a page card, as in WhatsApp, which the owner asked to match"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "docs/proposals/forum-chart-maker.html"
+        ],
+        "createdAt": "2026-12-06T18:00:00.000Z",
+        "reason": "Claude triage: the only shadows are the neutral white ring on the selected pen colour and a 1px white inset; no chromatic halo"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "docs/proposals/forum-chart-maker.html"
+        ],
+        "createdAt": "2026-12-06T18:00:00.000Z",
+        "reason": "Claude triage: the dimmest text is --ink-3 / #74797c on #000, 4.77:1 (AA); the scan cannot resolve the forum.css variables or the canvas"
       }
     ]
   },
