@@ -10887,12 +10887,14 @@ td.cs-cmp,th.cs-cmp{margin:0;text-align:right}
     var cx = align === "center" ? x - w / 2 : x; g.textAlign = "left";
     for (i = 0; i < t.length; i++) { g.fillText(t[i], cx, y); cx += g.measureText(t[i]).width + sp; } return w;
   }
-  function score(g, x, y, size, align) {
-    g.font = "800 " + size + "px " + F; g.letterSpacing = (-size * 0.055) + "px"; var w1 = g.measureText("6.5").width; g.letterSpacing = "0px";
-    g.font = "300 " + Math.round(size * 0.3) + "px " + F; var w2 = g.measureText("/8").width + size * 0.06;
-    var sx = align === "center" ? x - (w1 + w2) / 2 : x;
-    g.fillStyle = INK; g.font = "800 " + size + "px " + F; g.letterSpacing = (-size * 0.055) + "px"; g.textAlign = "left"; g.fillText("6.5", sx, y); g.letterSpacing = "0px";
-    g.fillStyle = INK3; g.font = "300 " + Math.round(size * 0.3) + "px " + F; g.fillText("/8", sx + w1 + size * 0.06, y);
+  function score(g, x, y, size, align) {  // in the wordmark's type: Inter 500, letter-spaced
+    var sp = size * 0.1, s2 = Math.round(size * 0.34);
+    g.font = "500 " + size + "px " + F; g.letterSpacing = sp + "px"; var w1 = g.measureText("6.5").width;
+    g.font = "500 " + s2 + "px " + F; g.letterSpacing = s2 * 0.1 + "px"; var w2 = g.measureText("/8").width;
+    var sx = align === "center" ? x - (w1 + w2) / 2 : x; g.textAlign = "left";
+    g.fillStyle = INK; g.font = "500 " + size + "px " + F; g.letterSpacing = sp + "px"; g.fillText("6.5", sx, y);
+    g.fillStyle = INK3; g.font = "500 " + s2 + "px " + F; g.letterSpacing = s2 * 0.1 + "px"; g.fillText("/8", sx + w1, y);
+    g.letterSpacing = "0px";
   }
   function change(g, x, y, size, align) {
     g.font = "500 " + size + "px " + F; var a = "+18.75", b = " points on my last interview", w = g.measureText(a + b).width;
