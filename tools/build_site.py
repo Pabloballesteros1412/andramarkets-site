@@ -5582,9 +5582,15 @@ def co_logo(t):
     return None
 
 
+# Folders under companies/ that are pages of their own, not a company's: a ticker
+# spelled the same (Grocery Outlet is GO) gets '-us' added so neither overwrites the other.
+CO_RESERVED = {"go"}
+
+
 def co_slug(t):
-    """URL folder: 'nvda', 'asml-as', '7203-t', 'm-m-ns' for M&M.NS."""
-    return t.lower().replace(".", "-").replace("&", "-")
+    """URL folder: 'nvda', 'asml-as', '7203-t', 'm-m-ns' for M&M.NS, 'go-us' for GO."""
+    s = t.lower().replace(".", "-").replace("&", "-")
+    return s + "-us" if s in CO_RESERVED else s
 
 
 # The names people use, for the companies in the list today; a company that
