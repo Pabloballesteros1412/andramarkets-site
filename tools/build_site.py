@@ -5582,9 +5582,16 @@ def co_logo(t):
     return None
 
 
+# Folders under companies/ that are pages of their own (the heatmap's jump page and the live
+# figures page): a company whose ticker reads the same gets "-us" after it, as Grocery Outlet's
+# GO does (companies/go-us/), so its page and the jump page do not overwrite each other.
+CO_RESERVED = {"go", "live"}
+
+
 def co_slug(t):
-    """URL folder: 'nvda', 'asml-as', '7203-t', 'm-m-ns' for M&M.NS."""
-    return t.lower().replace(".", "-").replace("&", "-")
+    """URL folder: 'nvda', 'asml-as', '7203-t', 'm-m-ns' for M&M.NS, 'go-us' for GO."""
+    s = t.lower().replace(".", "-").replace("&", "-")
+    return f"{s}-us" if s in CO_RESERVED else s
 
 
 # The names people use, for the companies in the list today; a company that
