@@ -448,6 +448,11 @@ def body():
     </section>
     <section data-panel="7" hidden>
       <div class="iv-gap"></div>
+      <div class="iv-dirs" style="margin-bottom:48px">
+        <figure><figcaption><b>1</b> Medium (500), as the wordmark, no spacing</figcaption><canvas class="iv-cv2" id="cvA2b" width="1200" height="630"></canvas></figure>
+        <figure><figcaption><b>2</b> Light (300) with its soft glow, as the site's big figures (the countdowns)</figcaption><canvas class="iv-cv2" id="cvA2" width="1200" height="630"></canvas></figure>
+        <figure class="iv-port" style="max-width:560px"><figcaption><b>3</b> Semibold (650), tight</figcaption><canvas class="iv-cv2" id="cvA3" width="1200" height="630"></canvas></figure>
+      </div>
       <div class="iv-sbox" role="dialog" aria-labelledby="iv-h-share">
         <div class="iv-sh"><h2 id="iv-h-share">Share your result</h2><span style="flex:1"></span><button type="button" class="iv-lnk">Close</button></div>
         <canvas class="iv-cv" id="cvA" width="1200" height="630" role="img" aria-label="6.5 of 8 in a private equity mock interview on Andra Markets: +18.75 points on my last interview."></canvas>
@@ -503,14 +508,15 @@ SCRIPT = """<script>
     var cx = align === "center" ? x - w / 2 : x; g.textAlign = "left";
     for (i = 0; i < t.length; i++) { g.fillText(t[i], cx, y); cx += g.measureText(t[i]).width + sp; } return w;
   }
-  function score(g, x, y, size, align) {  // in the wordmark's type: Inter 500, letter-spaced
-    var sp = size * 0.1, s2 = Math.round(size * 0.34);
-    g.font = "500 " + size + "px " + F; g.letterSpacing = sp + "px"; var w1 = g.measureText("6.5").width;
-    g.font = "500 " + s2 + "px " + F; g.letterSpacing = s2 * 0.1 + "px"; var w2 = g.measureText("/8").width;
+  function score(g, x, y, size, align, wt, trk, glow) {
+    if (glow) { g.shadowColor = "rgba(190,215,255,.45)"; g.shadowBlur = 28 * 1.6; }
+    wt = wt || 500; trk = trk || 0; var sp = size * trk, s2 = Math.round(size * 0.34);
+    g.font = wt + " " + size + "px " + F; g.letterSpacing = sp + "px"; var w1 = g.measureText("6.5").width - sp + size * 0.05;
+    g.font = wt + " " + s2 + "px " + F; g.letterSpacing = "0px"; var w2 = g.measureText("/8").width;
     var sx = align === "center" ? x - (w1 + w2) / 2 : x; g.textAlign = "left";
-    g.fillStyle = INK; g.font = "500 " + size + "px " + F; g.letterSpacing = sp + "px"; g.fillText("6.5", sx, y);
-    g.fillStyle = INK3; g.font = "500 " + s2 + "px " + F; g.letterSpacing = s2 * 0.1 + "px"; g.fillText("/8", sx + w1, y);
-    g.letterSpacing = "0px";
+    g.fillStyle = INK; g.font = wt + " " + size + "px " + F; g.letterSpacing = sp + "px"; g.fillText("6.5", sx, y); g.letterSpacing = "0px";
+    g.shadowBlur = 0; g.shadowColor = "transparent";
+    g.fillStyle = INK3; g.font = wt + " " + s2 + "px " + F; g.fillText("/8", sx + w1, y);
   }
   function change(g, x, y, size, align) {
     g.font = "500 " + size + "px " + F; var a = "+18.75", b = " points on my last interview", w = g.measureText(a + b).width;
@@ -519,17 +525,17 @@ SCRIPT = """<script>
   }
   Promise.all([img("__SPACE__"), img("__HORSE__"), document.fonts ? document.fonts.ready : null]).then(function (im) {
     var space = im[0], horse = im[1];
-    // A: centred, like the homepage: the mark and the wordmark, the score, the horizon at the foot
-    (function () {
-      var cv = document.getElementById("cvA"), g = cv.getContext("2d"), W = 1200, H = 630; base(g, W, H, space);
+    // A: centred, like the homepage; three ways to set the score
+    [["cvA", 500, 0], ["cvA2b", 500, 0], ["cvA2", 300, 0.01, 1], ["cvA3", 650, -0.03]].forEach(function (v) {
+      var cv = document.getElementById(v[0]); if (!cv) return; var g = cv.getContext("2d"), W = 1200, H = 630; base(g, W, H, space);
       sky(g, W, H, -0.62, 3.6);
       mark(g, horse, W / 2 - 50, 28, 100, 100);
       g.fillStyle = INK; g.font = "500 17px " + F; spaced(g, "ANDRA MARKETS", W / 2, 146, 6.5, "center");
       g.fillStyle = INK2; g.font = "400 26px " + F; g.textAlign = "center"; g.fillText("Private equity mock interview", W / 2, 240);
-      score(g, W / 2, 360, 112, "center");
+      score(g, W / 2, 360, 112, "center", v[1], v[2], v[3]);
       change(g, W / 2, 418, 26, "center");
       g.fillStyle = INK3; g.font = "400 18px " + F; g.textAlign = "center"; g.fillText("andramarkets.com/interview-simulator", W / 2, 600);
-    })();
+    });
   });
 })();
 document.querySelectorAll(".iv-nav button").forEach(function (b) { b.onclick = function () {
