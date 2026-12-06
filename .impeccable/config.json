@@ -107,6 +107,15 @@
         ],
         "createdAt": "2026-12-05T21:32:35.655Z",
         "reason": "Mock of TradingView's ticker tape widget, which scrolls on its own; the same tape is already on Live Markets (DESIGN.md, Homepage tape)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/proposals/forum.html"
+        ],
+        "createdAt": "2026-12-06T12:56:37.683Z",
+        "reason": "DESIGN.md Fields and Shapes: fields and lists are a 1px line under the text with no side inset; mock follows it"
       }
     ]
   },
