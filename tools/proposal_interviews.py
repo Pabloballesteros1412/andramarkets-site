@@ -166,6 +166,13 @@ CSS = """
 .iv-b{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 26px;background:none;color:var(--ink);border:1px solid var(--rule-strong);font:inherit;font-weight:600;font-size:.9375rem;text-decoration:none;cursor:pointer}
 .iv-b:hover{border-color:var(--ink)}
 .iv-note{margin:16px 0 0;font-size:.8125rem;color:var(--ink-3);line-height:1.5}
+.iv-dirs{display:grid;grid-template-columns:1fr 1fr;gap:48px 40px;max-width:1180px;margin:0 auto}
+.iv-dirs figure{margin:0}
+.iv-dirs figcaption{font-size:.9375rem;color:var(--ink-2);margin-bottom:12px}
+.iv-dirs figcaption b{color:var(--ink);margin-right:8px}
+.iv-port{grid-column:1/-1;max-width:420px;justify-self:center;width:100%}
+.iv-cv2{display:block;width:100%;height:auto;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+@media (max-width:820px){.iv-dirs{grid-template-columns:1fr}}
 .iv-share{max-width:48rem;margin:0 auto;text-align:center}
 .iv-share .iv-what{display:flex;gap:26px;justify-content:center;margin:0 0 28px}
 .iv-share .iv-what .iv-opt{font-size:.9375rem}
@@ -440,13 +447,18 @@ def body():
       <div class="iv-gap"></div>
     </section>
     <section data-panel="7" hidden>
-      <div class="iv-gap"></div>
-      <div class="iv-sbox" role="dialog" aria-labelledby="iv-h-share">
+      <header class="iv-head" style="padding-bottom:28px"><h1 style="font-size:clamp(2.25rem,5vw,3.5rem)">The card to share</h1><p>Three directions, on the site's space and the homepage's horizon of light. Choose one; the dialog around it stays as in Leagues.</p></header>
+      <div class="iv-dirs">
+        <figure><figcaption><b>A</b> Centred, like the homepage</figcaption><canvas class="iv-cv2" id="cvA" width="1200" height="630"></canvas></figure>
+        <figure><figcaption><b>B</b> The horse on the horizon</figcaption><canvas class="iv-cv2" id="cvC" width="1200" height="630"></canvas></figure>
+        <figure class="iv-port"><figcaption><b>C</b> Upright, for stories and the LinkedIn app (1080 x 1350)</figcaption><canvas class="iv-cv2" id="cvB" width="1080" height="1350"></canvas></figure>
+      </div>
+      <div class="iv-sbox" role="dialog" aria-labelledby="iv-h-share" style="margin-top:56px">
         <div class="iv-sh"><h2 id="iv-h-share">Share your result</h2><span style="flex:1"></span><button type="button" class="iv-lnk">Close</button></div>
-        <canvas class="iv-cv" id="iv-card" width="1200" height="630" role="img" aria-label="6.5 of 8 in a private equity mock interview on Andra Markets: +18.75 points on my last one."></canvas>
-        <div class="iv-chips" role="group" aria-label="Card"><button type="button" data-k="this" aria-pressed="true">This interview</button><button type="button" data-k="best" aria-pressed="false">Your best</button><button type="button" data-k="all" aria-pressed="false">All your interviews</button></div>
+        <p class="iv-note" style="margin-top:6px">(the chosen card here)</p>
+        <div class="iv-chips" role="group" aria-label="Card"><button type="button" aria-pressed="true">This interview</button><button type="button" aria-pressed="false">Your best</button><button type="button" aria-pressed="false">All your interviews</button></div>
         <div class="iv-net"><a class="iv-b">X</a><a class="iv-b">LinkedIn</a><a class="iv-b">WhatsApp</a><a class="iv-b">Telegram</a><button type="button" class="iv-b">Copy text and link</button><button type="button" class="iv-b">Save image</button></div>
-        <p class="iv-note">The card shows your score and how it moved on your last interview, never your answers or your email. Nothing is posted for you: each button opens that network with the text and the link ready. For Instagram or TikTok, save the image and post it there.</p>
+        <p class="iv-note">Only your score and how it moved, never your answers or your email. Nothing is posted for you.</p>
       </div>
       <div class="iv-gap"></div>
     </section>
@@ -456,32 +468,94 @@ def body():
 
 SCRIPT = """<script>
 (function () {
-  // the card, drawn as Leagues draws its own (assets/leagues.js, drawCard): stars and horse, a glow from the
-  // foot in the colour of the move, the score very large, one line, the foot
-  var CARDS = { this: { head: "Andra Markets Interview simulator  \u00b7  6 Dec 2026", big: "6.5", of: "of 8", line: "Private equity  \u00b7  ", pts: 18.75, tail: " points on my last one" },
-    best: { head: "Andra Markets Interview simulator  \u00b7  best score", big: "81%", of: "6.5 of 8", line: "Private equity  \u00b7  ", pts: 43.75, tail: " points on my first interview" },
-    all: { head: "Andra Markets Interview simulator  \u00b7  9 interviews", big: "9", of: "mock interviews", line: "Last five  \u00b7  ", pts: 16.25, tail: " points on my first five" } };
-  var cv = document.getElementById("iv-card"), g = cv.getContext("2d"), W = 1200, H = 630, F = getComputedStyle(document.body).fontFamily;
-  var im = new Image(); im.src = "__BG__";
-  function num(v) { return (v > 0 ? "+" : v < 0 ? "\u2212" : "") + Math.abs(v).toFixed(2); }
-  function draw(k) {
-    var d = CARDS[k], up = d.pts >= 0;
-    g.fillStyle = "#000"; g.fillRect(0, 0, W, H);
-    if (im.complete && im.width) g.drawImage(im, 0, 0, W, H);
-    var rg = g.createRadialGradient(W * 0.4, H, 0, W * 0.4, H, W * 0.6); rg.addColorStop(0, up ? "rgba(31,210,122,.5)" : "rgba(255,75,82,.5)"); rg.addColorStop(1, "rgba(0,0,0,0)");
-    g.fillStyle = rg; g.fillRect(0, 0, W, H);
-    g.textBaseline = "alphabetic"; g.fillStyle = "#a3a8aa"; g.font = "400 28px " + F; g.fillText(d.head, 84, 108);
-    g.fillStyle = "#f2f3f3"; g.font = "800 190px " + F; g.letterSpacing = "-9px"; g.fillText(d.big, 78, 330); var w = g.measureText(d.big).width; g.letterSpacing = "0px";
-    g.fillStyle = "#a3a8aa"; g.font = "500 40px " + F; g.fillText(d.of, 78 + w + 26, 330);
-    g.font = "600 44px " + F; g.fillStyle = "#f2f3f3"; g.fillText(d.line, 84, 410); var x = 84 + g.measureText(d.line).width;
-    g.fillStyle = up ? "#1fd27a" : "#ff4b52"; var p = num(d.pts); g.fillText(p, x, 410); x += g.measureText(p).width;
-    g.fillStyle = "#f2f3f3"; g.fillText(d.tail, x, 410);
-    g.fillStyle = "#a3a8aa"; g.font = "400 28px " + F; g.fillText("andramarkets.com/interview-simulator", 84, H - 60);
+  // The horizon of light of the homepage (assets/horizon.js), drawn once into a WebGL canvas of the card's size
+  var FS = ["precision highp float;", "uniform vec2 uRes,uH; uniform float uAspect,uR,uX;",
+    "void main(){ vec2 uv=gl_FragCoord.xy/uRes*2.0-1.0; vec2 p=vec2(uv.x*uAspect,uv.y); vec3 col=vec3(0.0);",
+    "  vec2 c=vec2(uX*uAspect,uH.y-uR); float dist=length(p-c)-uR; float ax=abs(p.x-uX*uAspect);",
+    "  float reach=uAspect*1.25+0.4; float lit=1.0-smoothstep(reach*0.72,reach+0.001,ax);",
+    "  float fall=exp(-ax*0.85); float line=exp(-abs(dist)*260.0)*(0.16+0.62*fall)+exp(-abs(dist)*60.0)*0.10*fall;",
+    "  float atm=dist>0.0?exp(-dist*6.5)*0.17*fall:exp(dist*13.0)*0.085*fall;",
+    "  float core=exp(-length(vec2(ax*4.2,(p.y-uH.y)*8.0)))*0.42; float streak=exp(-ax*55.0)*exp(-abs(p.y-uH.y)*2.4)*0.16;",
+    "  col+=vec3(1.0)*((line+atm)*lit+core+streak); gl_FragColor=vec4(col,1.0); }"].join("\\n");
+  function horizon(W, H, hy, R, hx) {
+    var c = document.createElement("canvas"); c.width = W; c.height = H;
+    var gl = c.getContext("webgl", { alpha: false, preserveDrawingBuffer: true }); if (!gl) return null;
+    function sh(t, src) { var o = gl.createShader(t); gl.shaderSource(o, src); gl.compileShader(o); return o; }
+    var pr = gl.createProgram(); gl.attachShader(pr, sh(gl.VERTEX_SHADER, "attribute vec2 aQ; void main(){ gl_Position=vec4(aQ*2.0-1.0,0.0,1.0); }")); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(pr); gl.useProgram(pr);
+    var b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]), gl.STATIC_DRAW);
+    var a = gl.getAttribLocation(pr, "aQ"); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0);
+    gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 1); gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.uniform2f(gl.getUniformLocation(pr, "uRes"), W, H); gl.uniform1f(gl.getUniformLocation(pr, "uAspect"), W / H);
+    gl.uniform2f(gl.getUniformLocation(pr, "uH"), 0, hy); gl.uniform1f(gl.getUniformLocation(pr, "uR"), R); gl.uniform1f(gl.getUniformLocation(pr, "uX"), hx || 0);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); return c;
   }
-  im.onload = function () { draw("this"); };
-  (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { draw("this"); });
-  document.querySelectorAll(".iv-chips button").forEach(function (b) { b.onclick = function () {
-    document.querySelectorAll(".iv-chips button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); }); draw(b.getAttribute("data-k")); }; });
+  // the planet under the horizon hides the stars; then the light is added over the space
+  function sky(g, W, H, hy, R, hx) {
+    g.fillStyle = "#000"; g.beginPath(); g.arc(((hx || 0) + 1) / 2 * W, (1 - (hy - R)) / 2 * H, R * H / 2, 0, Math.PI * 2); g.fill();
+    var hz = horizon(W, H, hy, R, hx); if (!hz) return;
+    g.globalCompositeOperation = "screen"; g.drawImage(hz, 0, 0); g.globalCompositeOperation = "source-over";
+  }
+  function img(src) { return new Promise(function (ok) { var i = new Image(); i.onload = function () { ok(i); }; i.onerror = function () { ok(null); }; i.src = src; }); }
+  var F = getComputedStyle(document.body).fontFamily, UP = "#1fd27a", INK = "#f2f3f3", INK2 = "#a3a8aa", INK3 = "#6e7477";
+  function base(g, W, H, space) {
+    g.fillStyle = "#000"; g.fillRect(0, 0, W, H);
+    if (space) { var k = Math.max(W / space.width, H / space.height); g.globalAlpha = .75; g.drawImage(space, (W - space.width * k) / 2, (H - space.height * k) / 2, space.width * k, space.height * k); g.globalAlpha = 1; }
+  }
+  // the horse stands on a black ground: drawn with "lighten", the ground gives way to the space and the horse is untouched
+  function mark(g, horse, x, y, w, h) { if (!horse) return; g.globalCompositeOperation = "lighten"; g.drawImage(horse, x, y, w, h); g.globalCompositeOperation = "source-over"; }
+  function spaced(g, t, x, y, sp, align) {  // letter-spaced capitals, as the site's wordmark
+    var w = 0, i; for (i = 0; i < t.length; i++) w += g.measureText(t[i]).width + (i < t.length - 1 ? sp : 0);
+    var cx = align === "center" ? x - w / 2 : x; g.textAlign = "left";
+    for (i = 0; i < t.length; i++) { g.fillText(t[i], cx, y); cx += g.measureText(t[i]).width + sp; } return w;
+  }
+  function score(g, x, y, size, align) {
+    g.font = "800 " + size + "px " + F; g.letterSpacing = (-size * 0.055) + "px"; var w1 = g.measureText("6.5").width; g.letterSpacing = "0px";
+    g.font = "300 " + Math.round(size * 0.3) + "px " + F; var w2 = g.measureText("/8").width + size * 0.06;
+    var sx = align === "center" ? x - (w1 + w2) / 2 : x;
+    g.fillStyle = INK; g.font = "800 " + size + "px " + F; g.letterSpacing = (-size * 0.055) + "px"; g.textAlign = "left"; g.fillText("6.5", sx, y); g.letterSpacing = "0px";
+    g.fillStyle = INK3; g.font = "300 " + Math.round(size * 0.3) + "px " + F; g.fillText("/8", sx + w1 + size * 0.06, y);
+  }
+  function change(g, x, y, size, align) {
+    g.font = "500 " + size + "px " + F; var a = "+18.75", b = " points on my last interview", w = g.measureText(a + b).width;
+    var sx = align === "center" ? x - w / 2 : x; g.textAlign = "left";
+    g.fillStyle = UP; g.fillText(a, sx, y); g.fillStyle = INK2; g.fillText(b, sx + g.measureText(a).width, y);
+  }
+  Promise.all([img("__SPACE__"), img("__HORSE__"), document.fonts ? document.fonts.ready : null]).then(function (im) {
+    var space = im[0], horse = im[1];
+    // A: centred, like the homepage: the mark and the wordmark, the score, the horizon at the foot
+    (function () {
+      var cv = document.getElementById("cvA"), g = cv.getContext("2d"), W = 1200, H = 630; base(g, W, H, space);
+      sky(g, W, H, -0.62, 3.6);
+      mark(g, horse, W / 2 - 50, 28, 100, 100);
+      g.fillStyle = INK; g.font = "500 17px " + F; spaced(g, "ANDRA MARKETS", W / 2, 146, 6.5, "center");
+      g.fillStyle = INK2; g.font = "400 26px " + F; g.textAlign = "center"; g.fillText("Private equity mock interview", W / 2, 228);
+      score(g, W / 2, 392, 176, "center");
+      change(g, W / 2, 452, 26, "center");
+      g.fillStyle = INK3; g.font = "400 18px " + F; g.textAlign = "center"; g.fillText("andramarkets.com/interview-simulator", W / 2, 600);
+    })();
+    // B: the horse standing on the horizon at the right, the result at the left
+    (function () {
+      var cv = document.getElementById("cvC"), g = cv.getContext("2d"), W = 1200, H = 630; base(g, W, H, space);
+      sky(g, W, H, -0.55, 2.6, 0.42);
+      mark(g, horse, 852 - 190, 492 - 380 + 40, 380, 380);
+      g.fillStyle = INK; g.font = "500 17px " + F; spaced(g, "ANDRA MARKETS", 84, 96, 6.5);
+      g.fillStyle = INK; g.font = "800 58px " + F; g.letterSpacing = "-2.6px"; g.textAlign = "left"; g.fillText("Private equity.", 82, 212); g.letterSpacing = "0px";
+      score(g, 78, 388, 170);
+      change(g, 84, 446, 26);
+      g.fillStyle = INK3; g.font = "400 18px " + F; g.fillText("Mock interview  ·  andramarkets.com/interview-simulator", 84, 572);
+    })();
+    // C: upright, 1080 x 1350
+    (function () {
+      var cv = document.getElementById("cvB"), g = cv.getContext("2d"), W = 1080, H = 1350; base(g, W, H, space);
+      sky(g, W, H, -0.5, 2.2);
+      mark(g, horse, W / 2 - 120, 80, 240, 240);
+      g.fillStyle = INK; g.font = "500 24px " + F; spaced(g, "ANDRA MARKETS", W / 2, 330, 9, "center");
+      g.fillStyle = INK2; g.font = "400 38px " + F; g.textAlign = "center"; g.fillText("Private equity mock interview", W / 2, 520);
+      score(g, W / 2, 760, 280, "center");
+      change(g, W / 2, 850, 36, "center");
+      g.fillStyle = INK3; g.font = "400 26px " + F; g.textAlign = "center"; g.fillText("andramarkets.com/interview-simulator", W / 2, 1270);
+    })();
+  });
 })();
 document.querySelectorAll(".iv-nav button").forEach(function (b) { b.onclick = function () {
   document.querySelectorAll(".iv-nav button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
@@ -502,7 +576,7 @@ def main():
                         "tools/proposal_interviews.py with the site's own page shell. Not linked from the site; "
                         "nothing is saved. Every date and score is an example. -->", 1)
     from proposal_careers_five import data_uri
-    page = page.replace("__BG__", data_uri(site.ROOT / "assets" / "league-card.jpg"))
+    page = page.replace("__SPACE__", data_uri(site.ROOT / "assets" / "space.webp")).replace("__HORSE__", data_uri(site.ROOT / "andra-horse.png"))
     OUT.write_text(standalone(page), encoding="utf-8")
     print(f"wrote {OUT.relative_to(site.ROOT)}")
 
