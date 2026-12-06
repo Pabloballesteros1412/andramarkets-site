@@ -5,829 +5,922 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Proposal: Real Estate</title>
-<!-- Design proposal, 5 Dec 2026. Mock only: not linked from any page.
-     The owner: "quiero algo mas profesional, no tan basico, poder comparar por zonas, ver que zonas estan mas baratas
-     que otras, comparar situaciones historicas de cada una de las zonas, quizas un mapa para america otro para europa
-     y otros que se lanzaran proximamente, en el que puedas ampliar y mirar precios por barrios, alquileres, ROI y todo
-     eso, opciones de financiacion". Then: "vamos primero con un mock visual".
-     The boundaries are real (US counties, Europe's NUTS 3 regions, Madrid's 131 neighbourhoods); EVERY FIGURE IS
-     INVENTED. The map is MapLibre, the copy the site already serves for Hedge Fund Data, with no basemap: black
-     ground, the areas drawn in light. The page follows Pages in tabs (DESIGN.md). Two things here need the owner's
-     approval as exceptions: a single-hue scale of light for levels on the map (price, rent, yield, price to income),
-     and the map's changes lit red and green as tiles are on Your fund's heat map. -->
+<!-- Design proposal, second pass, 5 Dec 2026. Mock only: not linked from any page.
+     The owner on the first pass: "la estetica es horrible, quiero mapas reales y graficos currados, la data ordenada".
+     So: a real map (OpenStreetMap vector tiles from OpenFreeMap, free, no key, no cookies, restyled to the site's black),
+     with the areas laid under its streets and names and changing level as you zoom (state, county; country, region,
+     province, neighbourhood); charts with a reading line under the pointer; and every figure in one sortable table.
+     The boundaries are real; EVERY FIGURE IS INVENTED. Exceptions to approve: the map's scale from night blue to the
+     horizon's gold for levels, and four line colours on Compare (ink, blue, violet, amber). -->
 <link rel="stylesheet" href="../../assets/hf/vendor/maplibre-gl.css">
 <style>
 @font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900}
-:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#8a9093;--rule:rgba(242,243,243,.1);--rule-s:rgba(242,243,243,.26);--up:#1fd27a;--down:#ff4b52}
+:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#d9dcdd;--ink-2:#a3a8aa;--ink-3:#80868a;--rule:rgba(242,243,243,.09);--rule-s:rgba(242,243,243,.22);--up:#1fd27a;--down:#ff4b52}
 *{box-sizing:border-box}
 html{background:#000}
-body{margin:0;color:var(--ink);font:16px/1.5 var(--font);-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.62)),#000 url("../../assets/space.webp") center top/cover fixed}
+body{margin:0;color:var(--ink);font:16px/1.5 var(--font);-webkit-font-smoothing:antialiased;background:#000}
 h1,h2,h3,p,ul,ol,dl,dd,table{margin:0;padding:0}
 button,input,select{font:inherit;color:inherit}
 button{background:none;border:0;cursor:pointer;padding:0}
-.up{color:var(--up)}.dn{color:var(--down)}.mut{color:var(--ink-3)}
-.num{font-variant-numeric:tabular-nums}
-.wrap{max-width:1360px;margin:0 auto;padding:28px 40px 96px}
-.mocknote{font-size:.8125rem;color:var(--ink-3);border-bottom:1px solid var(--rule);padding-bottom:12px}
+.up{color:var(--up)!important}.dn{color:var(--down)!important}.mut{color:var(--ink-3)}
+.wrap{max-width:1440px;margin:0 auto;padding:0 40px}
+.mocknote{font-size:.8125rem;color:var(--ink-3);padding:14px 0 12px;border-bottom:1px solid var(--rule)}
 .mocknote b{color:var(--ink-2);font-weight:600}
-.crumbs{font-size:.8125rem;color:var(--ink-3);margin-top:22px}
-.head{margin-top:20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:end}
-.head h1{font-size:clamp(2.5rem,5vw,4.25rem);font-weight:700;letter-spacing:-.038em;line-height:1;color:var(--ink-head)}
-.lede{color:var(--ink-2);max-width:60ch;margin-top:14px;font-size:1.0625rem}
-.regions{display:flex;gap:26px;align-items:baseline;flex-wrap:wrap;font-size:.9375rem}
-.regions button{color:var(--ink-3);font-weight:600;padding:10px 0}
-.regions button:hover{color:var(--ink)}
-.regions button[aria-pressed="true"]{color:var(--ink)}
-.regions .soon{color:var(--ink-3);font-size:.8125rem;opacity:.8}
-.regions .soon span{margin-left:10px;opacity:.75}
-/* tabs, as on a company page */
-.tabs{display:flex;gap:4px;overflow-x:auto;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule-s);margin-top:26px;position:sticky;top:0;background:rgba(0,0,0,.86);backdrop-filter:blur(6px);z-index:5}
-.tabs button{padding:15px 18px 13px;font-size:1rem;font-weight:600;color:var(--ink-3);white-space:nowrap}
-.tabs button:first-child{padding-left:0}
-.tabs button:hover,.tabs button[aria-selected="true"]{color:var(--ink)}
-.pane{padding-top:26px;display:none}.pane.on{display:block}
-h2{font-size:1.1875rem;font-weight:600;letter-spacing:-.01em;margin-bottom:6px}
-.cap{color:var(--ink-3);font-size:.875rem;margin-bottom:14px;max-width:64ch}
-.src{color:var(--ink-3);font-size:.8125rem;margin-top:10px}
-/* chips: words, the pressed one in ink */
-.chips{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:.875rem}
-.chips button{color:var(--ink-3);padding:8px 0;min-height:36px}
-.chips button:hover,.chips button[aria-pressed="true"]{color:var(--ink)}
-.chips .lab{color:var(--ink-3);padding:8px 0;margin-right:-6px;opacity:.8}
-/* map */
-.mapgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:16px 30px;flex-wrap:wrap;margin-bottom:10px}
-.trail{font-size:.875rem;color:var(--ink-3)}
-.trail button{color:var(--ink-3)}.trail button:hover{color:var(--ink)}
-.trail b{color:var(--ink);font-weight:600}
-.mapbox{position:relative;border-top:1px solid var(--rule-s);border-bottom:1px solid var(--rule)}
-#map{height:min(64vh,640px);min-height:420px;background:#000}
-.maplibregl-ctrl-group{background:#000!important;border:1px solid var(--rule-s)!important;border-radius:0!important;box-shadow:none!important}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:end;padding:34px 0 0}
+.crumbs{font-size:.8125rem;color:var(--ink-3);margin-bottom:14px}
+.head h1{font-size:clamp(2.5rem,5vw,4.25rem);font-weight:700;letter-spacing:-.04em;line-height:.95;color:var(--ink-head)}
+.lede{color:var(--ink-2);max-width:58ch;margin-top:14px;font-size:1.0625rem}
+.regions{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.seg{display:inline-flex;border:1px solid var(--rule-s)}
+.seg button{padding:9px 16px;font-size:.875rem;color:var(--ink-3);font-weight:500}
+.seg button+button{border-left:1px solid var(--rule-s)}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{color:#000;background:var(--ink)}
+.soon{font-size:.75rem;color:var(--ink-3)}
+.tabs{display:flex;gap:30px;border-bottom:1px solid var(--rule-s);margin-top:30px;position:sticky;top:0;background:rgba(0,0,0,.9);backdrop-filter:blur(8px);z-index:20}
+.tabs button{padding:16px 0 14px;font-size:.9375rem;font-weight:600;color:var(--ink-3);white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.pane{display:none;padding:28px 0 90px}.pane.on{display:block}
+.pane.full{padding-top:0}
+h2{font-size:1.125rem;font-weight:600;letter-spacing:-.01em}
+.cap{color:var(--ink-3);font-size:.875rem;margin-top:4px;max-width:66ch}
+.src{color:var(--ink-3);font-size:.75rem;margin-top:10px}
+td,.kv dd{font-variant-numeric:tabular-nums}
+/* ---------- map stage ---------- */
+.stage{position:relative;height:calc(100vh - 120px);min-height:620px;max-height:900px;border-bottom:1px solid var(--rule)}
+#map{position:absolute;inset:0}
+.maplibregl-ctrl-group{background:rgba(0,0,0,.8)!important;border:1px solid var(--rule-s)!important;border-radius:0!important;box-shadow:none!important}
 .maplibregl-ctrl-group button{filter:invert(1)}
-.maplibregl-ctrl-group button+button{border-top:1px solid #444!important}
-.legend{position:absolute;left:14px;bottom:14px;background:rgba(0,0,0,.72);padding:10px 12px 8px;font-size:.75rem;color:var(--ink-3);pointer-events:none}
-.legend .t{color:var(--ink-2);margin-bottom:6px}
-.legend .sw{display:flex}.legend .sw i{display:block;width:30px;height:8px}
-.legend .ends{display:flex;justify-content:space-between;margin-top:4px;font-variant-numeric:tabular-nums}
-.zoomhint{position:absolute;right:56px;top:12px;font-size:.75rem;color:var(--ink-3);background:rgba(0,0,0,.6);padding:4px 8px;pointer-events:none}
-.tip{position:absolute;pointer-events:none;background:rgba(10,11,12,.94);border:1px solid var(--rule-s);padding:8px 10px;font-size:.8125rem;z-index:3;display:none;white-space:nowrap}
-.tip b{display:block;font-weight:600;font-size:.875rem}.tip span{color:var(--ink-3)}
-/* zone panel */
-.zone .lvl{font-size:.8125rem;color:var(--ink-3)}
-.zone h2.zn{font-size:1.75rem;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:4px 0 12px;color:var(--ink-head)}
-.zone .big{font-size:2rem;font-weight:500;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.zone .big small{font-size:.875rem;color:var(--ink-3);font-weight:400;letter-spacing:0;margin-left:6px}
-.zone .chg{font-size:.9375rem;margin-top:2px;display:flex;gap:16px;flex-wrap:wrap}
-.zone .chg span{font-variant-numeric:tabular-nums}
-.spark{width:100%;height:92px;display:block;margin:14px 0 2px}
-.sparkkey{display:flex;gap:16px;font-size:.75rem;color:var(--ink-3)}
-.kv{border-top:1px solid var(--rule-s);margin-top:14px}
-.kv div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:.9375rem}
-.kv dt{color:var(--ink-3)}.kv dd{font-variant-numeric:tabular-nums;text-align:right}
-.acts{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:16px}
-.act{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;padding:10px 0;display:inline-flex;gap:10px;align-items:center}
-.act:hover{color:#fff}.act::after{content:"→";letter-spacing:0}
-.act.plus::after{content:"+"}
-.pct{margin-top:14px;font-size:.875rem;color:var(--ink-2)}
-.pct .meter{position:relative;height:2px;background:var(--rule-s);margin-top:8px}
-.pct .meter i{position:absolute;top:-4px;width:2px;height:10px;background:var(--ink)}
-/* rankings */
-.ranks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:40px}
-.rhead{display:flex;justify-content:space-between;align-items:baseline;margin-top:44px;gap:20px;flex-wrap:wrap}
-.rk ol{list-style:none;border-top:1px solid var(--rule-s);counter-reset:r}
-.rk li{border-bottom:1px solid var(--rule)}
-.rk li button{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;width:100%;text-align:left;padding:9px 0;font-size:.9375rem;align-items:baseline}
-.rk li button:hover .nm{color:#fff;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--rule-s)}
-.rk li button::before{counter-increment:r;content:counter(r);color:var(--ink-3);font-size:.8125rem;font-variant-numeric:tabular-nums}
-.rk .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rk .nm small{color:var(--ink-3);margin-left:6px;font-size:.8125rem}
-.rk .v{font-variant-numeric:tabular-nums}
+.maplibregl-ctrl-group button+button{border-top:1px solid #333!important}
+.maplibregl-ctrl-attrib{background:rgba(0,0,0,.6)!important;color:#777!important;font-size:10px}
+.maplibregl-ctrl-attrib a{color:#999!important}
+.maplibregl-ctrl-bottom-right{right:400px!important}
+.float{position:absolute;z-index:3}
+.tl{left:20px;top:18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;max-width:calc(100% - 460px)}
+.metric{display:flex;flex-wrap:wrap;background:rgba(0,0,0,.74);backdrop-filter:blur(8px);border:1px solid var(--rule-s)}
+.metric button{padding:9px 14px;font-size:.8125rem;color:var(--ink-3);font-weight:500;white-space:nowrap}
+.metric button:hover{color:var(--ink)}
+.metric button[aria-pressed="true"]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--ink)}
+.trail{font-size:.8125rem;color:var(--ink-2);background:rgba(0,0,0,.6);padding:6px 10px;backdrop-filter:blur(6px)}
+.trail button{color:var(--ink-2)}.trail button:hover{color:#fff}.trail b{color:#fff;font-weight:600}
+.trail .sep{color:var(--ink-3);margin:0 6px}
+.jump{font-size:.75rem;color:var(--ink-3);display:flex;gap:4px 12px;flex-wrap:wrap;background:rgba(0,0,0,.5);padding:5px 10px}
+.jump button{color:var(--ink-2)}.jump button:hover{color:#fff}
+.legend{left:20px;bottom:22px;background:rgba(0,0,0,.74);backdrop-filter:blur(8px);padding:12px 14px 10px;width:300px;border:1px solid var(--rule)}
+.legend .t{font-size:.75rem;color:var(--ink-2);margin-bottom:8px;display:flex;justify-content:space-between;gap:10px}
+.legend .t span{color:var(--ink-3)}
+.legend .bar{height:10px;display:flex}.legend .bar i{flex:1}
+.legend .ticks{position:relative;height:16px;margin-top:4px;font-size:.6875rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.legend .ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.tip{position:absolute;pointer-events:none;background:rgba(8,9,10,.95);border:1px solid var(--rule-s);padding:9px 11px;font-size:.8125rem;z-index:6;display:none;min-width:180px}
+.tip b{display:block;font-weight:600;font-size:.875rem}.tip .w{color:var(--ink-3);font-size:.75rem;margin-bottom:6px}
+.tip .r{display:flex;justify-content:space-between;gap:18px;font-variant-numeric:tabular-nums}
+.tip .r span:first-child{color:var(--ink-3)}
+/* panel over the map */
+.panel{position:absolute;right:0;top:0;bottom:0;width:390px;z-index:4;overflow:auto;padding:22px 24px 30px;background:rgba(0,0,0,.9);backdrop-filter:blur(10px);border-left:1px solid var(--rule)}
+.panel::-webkit-scrollbar{width:6px}.panel::-webkit-scrollbar-thumb{background:#333}
+.zl{font-size:.75rem;color:var(--ink-3);letter-spacing:.02em}
+.zn{font-size:1.75rem;font-weight:700;letter-spacing:-.03em;line-height:1.08;margin:4px 0 14px;color:#fff}
+.zp{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.zp b{font-size:2.25rem;font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.zp small{font-size:.8125rem;color:var(--ink-3)}
+.zc{display:flex;gap:18px;margin-top:8px;font-size:.875rem;font-variant-numeric:tabular-nums;white-space:nowrap;flex-wrap:wrap}
+.zc em{font-style:normal;color:var(--ink-3);margin-left:5px}
+.sub{font-size:.75rem;color:var(--ink-3);margin:22px 0 8px;display:flex;justify-content:space-between;gap:10px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--rule-s)}
+.grid4 div{padding:11px 10px 11px 0;border-bottom:1px solid var(--rule)}
+.grid4 div:nth-child(odd){border-right:1px solid var(--rule);padding-right:12px}
+.grid4 div:nth-child(even){padding-left:14px}
+.grid4 small{display:block;font-size:.75rem;color:var(--ink-3)}
+.grid4 b{display:block;font-size:1.125rem;font-weight:500;margin-top:2px;font-variant-numeric:tabular-nums}
+.grid4 em{font-style:normal;font-size:.75rem;color:var(--ink-3)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.btn{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;border:1px solid var(--rule-s);color:var(--ink)}
+.btn:hover{background:var(--ink);color:#000}
+.btn.solid{background:var(--ink);color:#000}.btn.solid:hover{background:#fff}
 /* charts */
-svg text{font:300 11px var(--font);fill:#c3cad6;letter-spacing:.01em}
-.chart{width:100%;height:auto;display:block}
-.grid2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:56px;align-items:start}
-table{width:100%;border-collapse:collapse;font-size:.9375rem}
-th{font-weight:400;color:var(--ink-3);text-align:right;padding:8px 0 8px 12px;border-bottom:1px solid var(--rule-s);font-size:.8125rem;vertical-align:bottom}
-td{text-align:right;padding:9px 0 9px 12px;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}
-th:first-child,td:first-child{text-align:left;padding-left:0;font-variant-numeric:normal}
-td:first-child{color:var(--ink-2)}
-th .x{color:var(--ink-3);margin-left:6px;font-size:.875rem}th .x:hover{color:var(--ink)}
-th b{color:var(--ink);font-weight:600;font-size:.875rem;display:block}
+.ch{position:relative}
+.ch svg{display:block;width:100%;overflow:visible}
+.ch text{font:400 10.5px var(--font);fill:#8d9396;font-variant-numeric:tabular-nums}
+.ch .ctip{position:absolute;pointer-events:none;background:rgba(8,9,10,.96);border:1px solid var(--rule-s);padding:8px 10px;font-size:.75rem;display:none;z-index:5;white-space:nowrap}
+.ch .ctip b{display:block;font-weight:600;margin-bottom:4px;font-size:.8125rem}
+.ch .ctip .r{display:flex;gap:14px;justify-content:space-between;font-variant-numeric:tabular-nums}
+.ch .ctip i{display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:50%}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:.75rem;color:var(--ink-3);margin-top:8px}
+.key i{display:inline-block;width:14px;height:2px;margin-right:6px;vertical-align:3px}
+.key i.d{background:none!important;border-top:2px dashed #8d9396;height:0}
+/* KPI strip under the map */
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--rule)}
+.kpis div{padding:20px 20px 20px 0}
+.kpis div+div{padding-left:20px;border-left:1px solid var(--rule)}
+.kpis small{display:block;font-size:.75rem;color:var(--ink-3)}
+.kpis b{display:block;font-size:1.5rem;font-weight:600;letter-spacing:-.02em;margin-top:4px;font-variant-numeric:tabular-nums}
+.kpis span{font-size:.75rem;color:var(--ink-3)}
+.kpis b span{font-size:inherit}
+/* table */
+.tbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.tbar .l{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.search{background:transparent;border:1px solid var(--rule-s);padding:8px 12px;width:260px;outline:none;font-size:.875rem}
+.search:focus{border-color:var(--ink-2)}
+select.sel{background:#000;border:1px solid var(--rule-s);padding:8px 10px;font-size:.875rem;outline:none}
+.dt{width:100%;border-collapse:collapse;font-size:.875rem}
+.dt th{font-weight:500;color:var(--ink-3);font-size:.75rem;text-align:right;padding:10px 10px;border-bottom:1px solid var(--rule-s);white-space:nowrap;cursor:pointer;user-select:none;position:sticky;top:53px;background:#000;z-index:2;vertical-align:bottom}
+.dt th:hover{color:var(--ink)}
+.dt th[aria-sort]{color:var(--ink)}
+.dt th[aria-sort="ascending"]::after{content:" ↑"}.dt th[aria-sort="descending"]::after{content:" ↓"}
+.dt th.nosort{cursor:default}
+.dt th small{display:block;font-weight:400;font-size:.6875rem;color:var(--ink-3)}
+.dt td{text-align:right;padding:10px 10px;border-bottom:1px solid var(--rule)}
+.dt th:first-child,.dt td:first-child{text-align:left;padding-left:0}
+.dt th:nth-child(2),.dt td:nth-child(2){text-align:left}
+.dt tbody tr{cursor:pointer}
+.dt tbody tr:hover td{background:rgba(242,243,243,.035)}
+.dt td:first-child{font-weight:500}
+.dt td:nth-child(2){color:var(--ink-3)}
+.dt .rk{color:var(--ink-3);font-weight:400;width:34px;display:inline-block}
+.dt td.spk{width:120px;padding-top:4px;padding-bottom:4px}
+.tfoot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:.8125rem;color:var(--ink-3)}
 /* compare */
-.cmpbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.cmpzones{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.cz{display:flex;align-items:center;gap:10px;border:1px solid var(--rule-s);padding:8px 12px;font-size:.875rem}
+.cz i{width:10px;height:10px;border-radius:50%}
+.cz small{color:var(--ink-3)}
+.cz button{color:var(--ink-3);margin-left:4px}.cz button:hover{color:#fff}
 .find{position:relative}
-.find input{background:transparent;border:0;border-bottom:1px solid var(--rule-s);padding:8px 0;width:300px;outline:none;font-size:.9375rem}
-.find input:focus{border-bottom-color:var(--ink)}
-.find ul{position:absolute;top:100%;left:0;right:0;list-style:none;background:#0b0c0d;border:1px solid var(--rule-s);z-index:6;display:none;max-height:300px;overflow:auto}
-.find li button{display:block;width:100%;text-align:left;padding:8px 10px;font-size:.875rem}
+.find ul{position:absolute;top:100%;right:0;min-width:100%;list-style:none;background:#0b0c0d;border:1px solid var(--rule-s);z-index:30;display:none;max-height:320px;overflow:auto}
+.find li button{display:flex;justify-content:space-between;gap:20px;width:100%;text-align:left;padding:8px 12px;font-size:.875rem;white-space:nowrap}
 .find li button:hover,.find li button.on{background:#1a1c1e}
-.find li small{color:var(--ink-3);margin-left:6px}
-.read{margin-top:24px;font-size:1.0625rem;color:var(--ink-2);max-width:70ch;border-top:1px solid var(--rule-s);padding-top:14px}
+.find li small{color:var(--ink-3)}
+.row2{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:56px;margin-top:30px}
+.block{border-top:1px solid var(--rule-s);padding-top:16px}
+.bhead{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:14px;flex-wrap:wrap}
+.chips{display:flex;gap:2px;flex-wrap:wrap}
+.chips button{font-size:.75rem;color:var(--ink-3);padding:5px 9px;border:1px solid transparent}
+.chips button:hover{color:var(--ink)}
+.chips button[aria-pressed="true"]{color:var(--ink);border-color:var(--rule-s)}
+.st{width:100%;border-collapse:collapse;font-size:.875rem;margin-top:6px}
+.st th{font-weight:500;font-size:.75rem;color:var(--ink-3);text-align:right;padding:8px 0 8px 12px;border-bottom:1px solid var(--rule-s);vertical-align:bottom}
+.st th b{display:block;color:var(--ink);font-weight:600;font-size:.8125rem}
+.st th i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.st td{text-align:right;padding:9px 0 9px 12px;border-bottom:1px solid var(--rule)}
+.st th:first-child,.st td:first-child{text-align:left;padding-left:0;color:var(--ink-2)}
+.st tr.g td{color:var(--ink-3);font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase;padding-top:18px;border-bottom:0}
+.st td.best{color:#fff;font-weight:700}
+.read{margin-top:30px;font-size:1.0625rem;color:var(--ink-2);max-width:78ch;line-height:1.6}
 .read b{color:var(--ink);font-weight:600}
 /* invest */
-.inv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:56px;align-items:start}
-.fields{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}
-.f{display:flex;flex-direction:column;padding:8px 0}
-.f label{font-size:.8125rem;color:var(--ink-3)}
-.f input{background:transparent;border:0;border-bottom:1px solid var(--rule-s);padding:6px 0;outline:none;font-size:1rem;font-variant-numeric:tabular-nums;width:100%}
-.f input:focus{border-bottom-color:var(--ink)}
+.inv{display:grid;grid-template-columns:380px minmax(0,1fr);gap:56px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
+.f{padding:9px 0}
+.f label{display:block;font-size:.75rem;color:var(--ink-3);margin-bottom:4px}
+.f .in{display:flex;align-items:baseline;border-bottom:1px solid var(--rule-s)}
+.f .in:focus-within{border-bottom-color:var(--ink)}
+.f input{background:transparent;border:0;padding:5px 0;outline:none;font-size:1rem;width:100%;font-variant-numeric:tabular-nums}
+.f .u{font-size:.8125rem;color:var(--ink-3);padding-left:6px;white-space:nowrap}
 .f.wide{grid-column:1/-1}
-.f .zsel{font-size:1rem;padding:6px 0;border-bottom:1px solid var(--rule-s)}
-.opts tbody tr{cursor:pointer}
-.opts tbody tr:hover td{color:#fff}
-.opts td:first-child{color:var(--ink-3)}
-.opts tr.on td:first-child{color:var(--ink);font-weight:600}
-.opts tr.on td{color:var(--ink)}
-.opts td small{display:block;color:var(--ink-3);font-size:.75rem}
-.outs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule-s)}
-.outs div{padding:14px 12px 14px 0;border-bottom:1px solid var(--rule)}
-.outs small{display:block;color:var(--ink-3);font-size:.8125rem}
-.outs b{display:block;font-size:1.5rem;font-weight:500;margin-top:2px;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.outs .s{display:block;font-size:.8125rem;color:var(--ink-3)}
-.stack{display:flex;height:30px;margin-top:10px}
+.zsel{padding:6px 0;border-bottom:1px solid var(--rule-s)}
+.opts{width:100%;border-collapse:collapse;font-size:.8125rem;margin-top:8px}
+.opts th{font-weight:500;font-size:.6875rem;color:var(--ink-3);text-align:right;padding:6px 0 6px 8px;border-bottom:1px solid var(--rule-s)}
+.opts td{text-align:right;padding:9px 0 9px 8px;border-bottom:1px solid var(--rule);color:var(--ink-3)}
+.opts th:first-child,.opts td:first-child{text-align:left;padding-left:0}
+.opts tbody tr{cursor:pointer}.opts tbody tr:hover td{color:var(--ink-2)}
+.opts tr.on td{color:var(--ink)}.opts tr.on td:first-child{font-weight:600}
+.opts td small{display:block;font-size:.6875rem;color:var(--ink-3);font-weight:400}
+.outs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule-s)}
+.outs div{padding:16px 14px 16px 0;border-bottom:1px solid var(--rule)}
+.outs div:not(:nth-child(4n+1)){padding-left:16px;border-left:1px solid var(--rule)}
+.outs small{display:block;font-size:.75rem;color:var(--ink-3)}
+.outs b{display:block;font-size:1.5rem;font-weight:600;letter-spacing:-.02em;margin-top:4px;font-variant-numeric:tabular-nums}
+.outs .s{display:block;font-size:.75rem;color:var(--ink-3)}
+.stack{display:flex;height:34px}
 .stack i{display:block;height:100%}
-.stackkey{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.8125rem;color:var(--ink-3);margin-top:10px}
-.stackkey i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px}
-.legal{font-size:.8125rem;color:var(--ink-3);margin-top:28px;max-width:80ch}
-.sources td{vertical-align:top}
-.sources td:nth-child(n+3){text-align:left}
-.sources th:nth-child(n+3){text-align:left}
+.stack i+i{border-left:1px solid #000}
+.stackkey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 22px;font-size:.8125rem;margin-top:12px}
+.stackkey>span{display:flex;justify-content:space-between;color:var(--ink-3);border-bottom:1px solid var(--rule);padding-bottom:6px}
+.stackkey b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+.stackkey i{display:inline-block;width:8px;height:8px;margin-right:7px}
+.legal{font-size:.75rem;color:var(--ink-3);margin-top:26px;max-width:90ch}
+/* sources */
+.sources{width:100%;border-collapse:collapse;font-size:.875rem}
+.sources th{font-weight:500;font-size:.75rem;color:var(--ink-3);text-align:left;padding:10px 16px 10px 0;border-bottom:1px solid var(--rule-s)}
+.sources td{padding:11px 16px 11px 0;border-bottom:1px solid var(--rule);vertical-align:top;color:var(--ink-2)}
+.sources td:first-child{color:var(--ink);font-weight:600;width:150px}
 .sources .gap td{color:var(--ink-3)}
-.method{columns:2;column-gap:56px;margin-top:40px;color:var(--ink-2);font-size:.9375rem}
-.method p{break-inside:avoid;margin-bottom:14px}
-.method b{color:var(--ink);font-weight:600}
-@media (max-width:1100px){.mapgrid,.grid2,.inv{grid-template-columns:1fr}.ranks{grid-template-columns:1fr}.method{columns:1}}
-@media (max-width:700px){.wrap{padding:20px 16px 80px}.head{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.outs{grid-template-columns:1fr 1fr}.find input{width:100%}}
+.method{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:44px}
+.method p{color:var(--ink-2);font-size:.875rem;border-top:1px solid var(--rule-s);padding-top:12px}
+.method b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
+@media (max-width:1100px){.panel{position:relative;width:auto;inset:auto;background:#000;border:0;padding:24px 0}.stage{height:auto;max-height:none}#map{position:relative;height:70vh}.tl{max-width:calc(100% - 40px)}.maplibregl-ctrl-bottom-right{right:0!important}.legend{bottom:auto;top:calc(70vh - 90px)}.row2,.inv{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.method{grid-template-columns:1fr 1fr}.outs{grid-template-columns:1fr 1fr}}
+@media (max-width:700px){.wrap{padding:0 16px}.head{grid-template-columns:1fr}.regions{align-items:flex-start}.legend{width:calc(100% - 40px)}.fields{grid-template-columns:1fr}.method{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<main class="wrap">
-  <p class="mocknote"><b>Mock for approval.</b> The boundaries are real; every figure is invented. Scroll or pinch the map to zoom, click an area to read it.</p>
-  <p class="crumbs">Markets / Real Estate</p>
+<div class="wrap">
+  <p class="mocknote"><b>Mock for approval, second pass.</b> Real map and real boundaries; every figure is invented. Zoom the map: states become counties; countries become regions, provinces and, in Madrid, neighbourhoods.</p>
   <header class="head">
     <div>
+      <p class="crumbs">Markets / Real Estate</p>
       <h1>Real Estate</h1>
-      <p class="lede">Home prices, rents and yields by area, from the country down to the neighbourhood, set against their own history and the cost of a mortgage.</p>
+      <p class="lede">Home prices, rents and yields from the country down to the neighbourhood, against their own history and the cost of a mortgage.</p>
     </div>
-    <nav class="regions" aria-label="Region">
-      <button aria-pressed="true" data-r="us">United States</button>
-      <button aria-pressed="false" data-r="eu">Europe</button>
-      <p class="soon">Coming soon<span>Canada · Australia · Japan · Gulf · Latin America</span></p>
-    </nav>
+    <div class="regions">
+      <div class="seg" role="group" aria-label="Region"><button aria-pressed="true" data-r="us">United States</button><button aria-pressed="false" data-r="eu">Europe</button></div>
+      <p class="soon">Coming soon: Canada · Australia · Japan · Gulf · Latin America</p>
+    </div>
   </header>
-
-  <div class="tabs" role="tablist">
+  <nav class="tabs" role="tablist">
     <button role="tab" aria-selected="true" data-t="map">Map</button>
+    <button role="tab" aria-selected="false" data-t="tab">All areas</button>
     <button role="tab" aria-selected="false" data-t="cmp">Compare</button>
     <button role="tab" aria-selected="false" data-t="his">History</button>
     <button role="tab" aria-selected="false" data-t="inv">Invest and finance</button>
     <button role="tab" aria-selected="false" data-t="src">Sources and method</button>
+  </nav>
+</div>
+
+<!-- MAP -->
+<section class="pane full on" id="p-map">
+  <div class="stage">
+    <div id="map"></div>
+    <div class="float tl">
+      <div class="metric" id="metric" role="group" aria-label="What the map shows"></div>
+      <p class="trail" id="trail"></p>
+      <p class="jump" id="jump"></p>
+    </div>
+    <div class="float legend" id="legend"></div>
+    <div class="tip" id="tip"></div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
   </div>
+  <div class="wrap"><div class="kpis" id="kpis"></div><p class="src" id="mapsrc"></p></div>
+</section>
 
-  <!-- MAP -->
-  <section class="pane on" id="map-pane">
-    <div class="mapgrid">
-      <div>
-        <div class="bar">
-          <div class="chips" id="metrics"></div>
-          <p class="trail" id="trail"></p>
-        </div>
-        <div class="mapbox">
-          <div id="map"></div>
-          <div class="legend" id="legend"></div>
-          <p class="zoomhint" id="zoomhint"></p>
-          <div class="tip" id="tip"></div>
-        </div>
-        <p class="src" id="mapsrc"></p>
-      </div>
-      <aside class="zone" id="zone" aria-live="polite"></aside>
-    </div>
-    <div class="rhead">
-      <div><h2 id="rtitle">Where it is cheaper</h2><p class="cap" style="margin:0" id="rcap"></p></div>
-      <div class="chips" id="rscope"><button aria-pressed="true" data-s="main">Main cities</button><button aria-pressed="false" data-s="all">Every area</button></div>
-    </div>
-    <div class="ranks" id="ranks"></div>
-  </section>
+<div class="wrap">
+<!-- TABLE -->
+<section class="pane" id="p-tab">
+  <div class="tbar">
+    <div class="l"><div class="chips" id="tlevel"></div><select class="sel" id="tcountry" aria-label="Country"></select></div>
+    <input class="search" id="tsearch" placeholder="Find an area" aria-label="Find an area">
+  </div>
+  <table class="dt" id="dt"></table>
+  <div class="tfoot"><span id="tcount"></span><button class="btn" id="tmore">Show 40 more</button></div>
+</section>
 
-  <!-- COMPARE -->
-  <section class="pane" id="cmp-pane">
-    <div class="cmpbar">
-      <div class="find"><input id="cmpfind" placeholder="Add an area: county, region or neighbourhood" autocomplete="off" aria-label="Add an area"><ul id="cmplist"></ul></div>
-      <div class="chips" id="rebase"><span class="lab">Base 100 in</span></div>
+<!-- COMPARE -->
+<section class="pane" id="p-cmp">
+  <div class="tbar">
+    <div class="cmpzones" id="cmpzones"></div>
+    <div class="find"><input class="search" id="cmpfind" placeholder="Add an area to compare" autocomplete="off" aria-label="Add an area"><ul id="cmplist"></ul></div>
+  </div>
+  <div class="row2">
+    <div class="block">
+      <div class="bhead"><div><h2>Prices since 2000</h2><p class="cap">Set to 100 in the base year, so areas in different currencies and units read on one scale.</p></div><div class="chips" id="rebase"></div></div>
+      <div class="ch" id="c-idx"></div>
     </div>
-    <div class="grid2">
-      <div>
-        <h2>Prices since 2000</h2>
-        <p class="cap">Each area's price, quarter by quarter, set to 100 in the base year so areas in different currencies and units read on one scale.</p>
-        <svg class="chart" id="cmpchart" viewBox="0 0 760 340"></svg>
-      </div>
-      <div>
-        <h2>Side by side</h2>
-        <p class="cap">Prices and rents in euros per m²; US areas converted from dollars per sq ft at the ECB's rate of 1.08.</p>
-        <table id="cmptable"></table>
-      </div>
+    <div class="block">
+      <div class="bhead"><div><h2>Cheap or dear</h2><p class="cap">Price against income for the main cities, and the rent each pays. The dashed lines cross at the medians.</p></div></div>
+      <div class="ch" id="c-sc"></div>
     </div>
-    <p class="read" id="cmpread"></p>
-  </section>
+  </div>
+  <div class="block" style="margin-top:40px">
+    <h2>Side by side</h2><p class="cap">In euros per m²; US areas converted from dollars per sq ft at the ECB’s rate. The best figure in each row in bold.</p>
+    <table class="st" id="cmptable"></table>
+  </div>
+  <p class="read" id="cmpread"></p>
+</section>
 
-  <!-- HISTORY -->
-  <section class="pane" id="his-pane">
-    <div class="bar"><div class="chips" id="hiszones"></div><div class="chips" id="hisreal"><button aria-pressed="false" data-v="nom">In money of the day</button><button aria-pressed="true" data-v="real">After inflation</button></div></div>
-    <div class="grid2">
-      <div>
-        <h2 id="histitle">History</h2>
-        <p class="cap" id="hiscap"></p>
-        <svg class="chart" id="hischart" viewBox="0 0 760 360"></svg>
-        <p class="sparkkey" id="hiskey"></p>
-      </div>
-      <div>
-        <h2>Then and now</h2>
-        <p class="cap">The last peak before the 2008 crash, the low that followed, and today.</p>
-        <table id="histable"></table>
-        <p class="src">Mortgage rates: Freddie Mac (US), the ECB (euro area), the Bank of England (UK). Inflation: national CPI.</p>
-      </div>
+<!-- HISTORY -->
+<section class="pane" id="p-his">
+  <div class="tbar"><div class="chips" id="hiszones"></div><div class="chips" id="hisreal"><button aria-pressed="true" data-v="real">After inflation</button><button aria-pressed="false" data-v="nom">Money of the day</button></div></div>
+  <div class="row2">
+    <div class="block">
+      <h2 id="histitle"></h2><p class="cap" id="hiscap"></p>
+      <div class="ch" id="c-his" style="margin-top:14px"></div>
+      <h2 style="margin-top:34px">What the mortgage takes</h2><p class="cap">The monthly payment on the typical home, 80% borrowed, as a share of the typical household income.</p>
+      <div class="ch" id="c-aff" style="margin-top:14px"></div>
     </div>
-    <p class="read" id="hisread"></p>
-  </section>
+    <div class="block">
+      <h2>Then and now</h2><p class="cap">The last peak before the 2008 crash, the low after it, and today.</p>
+      <table class="st" id="histable"></table>
+      <p class="read" id="hisread" style="font-size:.9375rem"></p>
+      <p class="src">Mortgage rates: Freddie Mac (US), the ECB (euro area), the Bank of England (UK). Inflation: national consumer prices.</p>
+    </div>
+  </div>
+</section>
 
-  <!-- INVEST -->
-  <section class="pane" id="inv-pane">
-    <div class="inv">
-      <div>
-        <h2>The purchase</h2>
-        <p class="cap">Filled in from the area's typical home and rent. Change any figure.</p>
-        <div class="fields">
-          <div class="f wide"><label>Area</label><div class="zsel" id="invzone"></div></div>
-          <div class="f"><label for="iPrice">Price</label><input id="iPrice" inputmode="decimal"></div>
-          <div class="f"><label for="iRent">Rent a month</label><input id="iRent" inputmode="decimal"></div>
-          <div class="f"><label for="iDown">Down payment, %</label><input id="iDown" inputmode="decimal" value="20"></div>
-          <div class="f"><label for="iBuy">Buying costs, % of price</label><input id="iBuy" inputmode="decimal"></div>
-          <div class="f"><label for="iRun">Running costs, % of rent</label><input id="iRun" inputmode="decimal" value="15"></div>
-          <div class="f"><label for="iVac">Empty months, % of the year</label><input id="iVac" inputmode="decimal" value="5"></div>
-          <div class="f"><label for="iTax">Property tax, % of price a year</label><input id="iTax" inputmode="decimal"></div>
-          <div class="f"><label for="iHold">Years held</label><input id="iHold" inputmode="decimal" value="10"></div>
-          <div class="f"><label for="iRg">Rent growth, % a year</label><input id="iRg" inputmode="decimal" value="3"></div>
-          <div class="f"><label for="iPg">Price growth, % a year</label><input id="iPg" inputmode="decimal"></div>
-        </div>
-        <h2 style="margin-top:34px">Financing options</h2>
-        <p class="cap">Average rates for new home loans, not offers. Choose one to run the numbers on it.</p>
-        <table class="opts" id="opts"></table>
-        <p class="src" id="optsrc"></p>
+<!-- INVEST -->
+<section class="pane" id="p-inv">
+  <div class="inv">
+    <div>
+      <h2>The purchase</h2><p class="cap">From the area’s typical home and rent. Change any figure.</p>
+      <div class="fields" style="margin-top:10px">
+        <div class="f wide"><label>Area</label><div class="zsel" id="invzone"></div></div>
+        <div class="f"><label for="iPrice">Price</label><div class="in"><input id="iPrice" inputmode="decimal"><span class="u" data-cur></span></div></div>
+        <div class="f"><label for="iRent">Rent</label><div class="in"><input id="iRent" inputmode="decimal"><span class="u">a month</span></div></div>
+        <div class="f"><label for="iDown">Down payment</label><div class="in"><input id="iDown" inputmode="decimal" value="20"><span class="u">%</span></div></div>
+        <div class="f"><label for="iBuy">Buying costs</label><div class="in"><input id="iBuy" inputmode="decimal"><span class="u">% of price</span></div></div>
+        <div class="f"><label for="iRun">Running costs</label><div class="in"><input id="iRun" inputmode="decimal" value="15"><span class="u">% of rent</span></div></div>
+        <div class="f"><label for="iVac">Empty</label><div class="in"><input id="iVac" inputmode="decimal" value="5"><span class="u">% of the year</span></div></div>
+        <div class="f"><label for="iTax">Property tax</label><div class="in"><input id="iTax" inputmode="decimal"><span class="u">% a year</span></div></div>
+        <div class="f"><label for="iHold">Held for</label><div class="in"><input id="iHold" inputmode="decimal" value="10"><span class="u">years</span></div></div>
+        <div class="f"><label for="iRg">Rent growth</label><div class="in"><input id="iRg" inputmode="decimal" value="3"><span class="u">% a year</span></div></div>
+        <div class="f"><label for="iPg">Price growth</label><div class="in"><input id="iPg" inputmode="decimal"><span class="u">% a year</span></div></div>
       </div>
-      <div>
-        <h2>The numbers</h2>
-        <p class="cap" id="invcap"></p>
-        <div class="outs" id="outs"></div>
-        <h2 style="margin-top:34px">Where each month's rent goes</h2>
-        <p class="cap">In the first year, on the option chosen.</p>
-        <div class="stack" id="stack"></div>
-        <div class="stackkey" id="stackkey"></div>
-        <h2 style="margin-top:34px">What you own, year by year</h2>
-        <p class="cap">The home's value less the loan still owed, against the cash put in, with the rent left over added up.</p>
-        <svg class="chart" id="eqchart" viewBox="0 0 640 220"></svg>
-        <p class="legal">A calculator, not advice. Rates are averages published by central banks and agencies; a lender's offer depends on you. Taxes on rent and on the sale are left out, as they depend on where you live and how you own the home.</p>
-      </div>
+      <h2 style="margin-top:34px">Financing</h2><p class="cap">Average rates on new home loans, not offers.</p>
+      <table class="opts" id="opts"></table>
+      <p class="src" id="optsrc"></p>
     </div>
-  </section>
+    <div>
+      <h2>The numbers</h2><p class="cap" id="invcap"></p>
+      <div class="outs" id="outs" style="margin-top:14px"></div>
+      <div class="row2" style="margin-top:36px;gap:40px">
+        <div><h2>Cash left each year</h2><p class="cap">Rent in, less the loan, costs and tax.</p><div class="ch" id="c-cf" style="margin-top:12px"></div></div>
+        <div><h2>What you own</h2><p class="cap">The home’s value, split into what is yours and what is owed.</p><div class="ch" id="c-eq" style="margin-top:12px"></div></div>
+      </div>
+      <h2 style="margin-top:36px">Where the first year’s rent goes</h2>
+      <div class="stack" id="stack" style="margin-top:12px"></div>
+      <div class="stackkey" id="stackkey"></div>
+      <p class="legal">A calculator, not advice. Rates are averages published by central banks and agencies; a lender’s offer depends on you. Taxes on rent and on the sale are left out, as they depend on where you live and how you own the home.</p>
+    </div>
+  </div>
+</section>
 
-  <!-- SOURCES -->
-  <section class="pane" id="src-pane">
-    <h2>Where each figure comes from</h2>
-    <p class="cap">Free, official or published-for-reuse sources only, each named on the figures it gives. Refreshed by the site's pipeline when the source publishes.</p>
-    <table class="sources">
-      <thead><tr><th>Area</th><th>Figure</th><th>Source</th><th>Finest level</th><th>How often</th></tr></thead>
-      <tbody>
-        <tr><td>United States</td><td>Home values, since 2000</td><td>Zillow Home Value Index</td><td>ZIP code, neighbourhood</td><td>Monthly</td></tr>
-        <tr><td></td><td>Rents</td><td>Zillow Observed Rent Index; HUD Fair Market Rents</td><td>ZIP code</td><td>Monthly; yearly</td></tr>
-        <tr><td></td><td>Price per sq ft, stock, days to sell</td><td>Redfin Data Center</td><td>ZIP code, neighbourhood</td><td>Monthly</td></tr>
-        <tr><td></td><td>Price index since 1975</td><td>FHFA House Price Index</td><td>County, ZIP code</td><td>Quarterly</td></tr>
-        <tr><td></td><td>Household income</td><td>Census, American Community Survey</td><td>Census tract</td><td>Yearly</td></tr>
-        <tr><td></td><td>Mortgage rates</td><td>Freddie Mac PMMS</td><td>National</td><td>Weekly</td></tr>
-        <tr><td>Spain</td><td>Prices per m²</td><td>Ministerio de Vivienda (valor tasado); Notariado</td><td>Municipality</td><td>Quarterly</td></tr>
-        <tr><td></td><td>Rents</td><td>Índice de referencia del alquiler (from tax returns)</td><td>Census section</td><td>Yearly</td></tr>
-        <tr><td></td><td>Mortgage rates, Euribor</td><td>Banco de España</td><td>National</td><td>Monthly</td></tr>
-        <tr><td>France</td><td>Every sale, with its price</td><td>DVF (Demandes de valeurs foncières)</td><td>Each sale</td><td>Half-yearly</td></tr>
-        <tr><td></td><td>Rents</td><td>Carte des loyers</td><td>Municipality</td><td>Yearly</td></tr>
-        <tr><td>United Kingdom</td><td>Every sale, with its price</td><td>HM Land Registry, Price Paid</td><td>Each sale</td><td>Monthly</td></tr>
-        <tr><td></td><td>Rents</td><td>ONS, Price Index of Private Rents</td><td>Local authority</td><td>Monthly</td></tr>
-        <tr><td>Portugal</td><td>Prices and rents per m²</td><td>INE</td><td>Parish (freguesia)</td><td>Quarterly</td></tr>
-        <tr><td>Italy</td><td>Prices and rents per m²</td><td>Agenzia delle Entrate, OMI</td><td>OMI zone</td><td>Half-yearly</td></tr>
-        <tr><td>Netherlands</td><td>Home values</td><td>CBS (WOZ value)</td><td>Neighbourhood</td><td>Yearly</td></tr>
-        <tr class="gap"><td>Germany</td><td colspan="4">No free source below the national index yet: shown by region from Eurostat until one is found.</td></tr>
-        <tr><td>Europe</td><td>Price indices; mortgage rates</td><td>Eurostat HPI; ECB</td><td>Country</td><td>Quarterly; monthly</td></tr>
-        <tr><td>Maps</td><td>Boundaries</td><td>US Census TIGER; Eurostat GISCO; city open data</td><td>As above</td><td>When redrawn</td></tr>
-      </tbody>
-    </table>
-    <div class="method">
-      <p><b>Comparing countries.</b> The US publishes values per home and per sq ft, Europe prices per m² from valuations or deeds. Converted to euros per m² they read side by side, but the methods differ: the comparisons say so, and the history charts use indices.</p>
-      <p><b>Gross yield</b> is a year's rent over the price. <b>Price to income</b> is the typical home's price over the typical household's income in the same area.</p>
-      <p><b>From peak</b> compares today's price with the highest the area reached; <b>after inflation</b> divides by the national consumer price index.</p>
-      <p><b>The calculator</b> uses the area's figures as a start. The return a year is the internal rate of return of the cash put in, the rent left over each year, and the sale at the end less 5% in selling costs.</p>
-    </div>
-  </section>
-</main>
+<!-- SOURCES -->
+<section class="pane" id="p-src">
+  <h2>Where each figure comes from</h2>
+  <p class="cap">Free, official or published-for-reuse sources only, each named on the figures it gives, refreshed when the source publishes.</p>
+  <table class="sources" style="margin-top:18px">
+    <thead><tr><th>Area</th><th>Figure</th><th>Source</th><th>Finest level</th><th>How often</th></tr></thead>
+    <tbody>
+      <tr><td>United States</td><td>Home values since 2000</td><td>Zillow Home Value Index</td><td>ZIP code, neighbourhood</td><td>Monthly</td></tr>
+      <tr><td></td><td>Rents</td><td>Zillow Observed Rent Index; HUD Fair Market Rents</td><td>ZIP code</td><td>Monthly; yearly</td></tr>
+      <tr><td></td><td>Price per sq ft, homes for sale, days to sell</td><td>Redfin Data Center</td><td>ZIP code, neighbourhood</td><td>Monthly</td></tr>
+      <tr><td></td><td>Price index since 1975</td><td>FHFA House Price Index</td><td>County, ZIP code</td><td>Quarterly</td></tr>
+      <tr><td></td><td>Household income</td><td>Census, American Community Survey</td><td>Census tract</td><td>Yearly</td></tr>
+      <tr><td></td><td>Mortgage rates</td><td>Freddie Mac PMMS</td><td>National</td><td>Weekly</td></tr>
+      <tr><td>Spain</td><td>Price per m²</td><td>Ministerio de Vivienda (valuations); Notariado</td><td>Municipality</td><td>Quarterly</td></tr>
+      <tr><td></td><td>Rents</td><td>Índice de referencia del alquiler, from tax returns</td><td>Census section</td><td>Yearly</td></tr>
+      <tr><td></td><td>Mortgage rates, Euribor</td><td>Banco de España</td><td>National</td><td>Monthly</td></tr>
+      <tr><td>France</td><td>Every sale and its price</td><td>DVF, Demandes de valeurs foncières</td><td>Each sale</td><td>Half-yearly</td></tr>
+      <tr><td></td><td>Rents</td><td>Carte des loyers</td><td>Municipality</td><td>Yearly</td></tr>
+      <tr><td>United Kingdom</td><td>Every sale and its price</td><td>HM Land Registry, Price Paid</td><td>Each sale</td><td>Monthly</td></tr>
+      <tr><td></td><td>Rents</td><td>ONS, Price Index of Private Rents</td><td>Local authority</td><td>Monthly</td></tr>
+      <tr><td>Portugal</td><td>Prices and rents per m²</td><td>INE</td><td>Parish</td><td>Quarterly</td></tr>
+      <tr><td>Italy</td><td>Prices and rents per m²</td><td>Agenzia delle Entrate, OMI</td><td>OMI zone</td><td>Half-yearly</td></tr>
+      <tr><td>Netherlands</td><td>Home values</td><td>CBS, WOZ value</td><td>Neighbourhood</td><td>Yearly</td></tr>
+      <tr class="gap"><td>Germany</td><td colspan="4">No free source below the national index yet: shown by region from Eurostat until one is found.</td></tr>
+      <tr><td>Europe</td><td>Price indices; mortgage rates</td><td>Eurostat HPI; ECB</td><td>Country</td><td>Quarterly; monthly</td></tr>
+      <tr><td>Map</td><td>Streets and places; boundaries</td><td>OpenStreetMap by OpenFreeMap; US Census; Eurostat GISCO; city open data</td><td>Building</td><td>Weekly</td></tr>
+    </tbody>
+  </table>
+  <div class="method">
+    <p><b>Comparing countries</b>The US publishes values per home and per sq ft, Europe prices per m² from valuations or deeds. In euros per m² they read side by side, but the methods differ, so the history charts use indices.</p>
+    <p><b>Yield and price to income</b>Gross yield is a year’s rent over the price. Price to income is the typical home over the typical household’s income in the same area.</p>
+    <p><b>Levels of the map</b>A state, country or region shows the median of the areas inside it. Zooming in shows the areas themselves.</p>
+    <p><b>The calculator</b>The return a year is the internal rate of return on the cash put in, the cash left each year and the sale at the end, less 5% in selling costs.</p>
+  </div>
+</section>
+</div>
 
 <script src="../../assets/hf/vendor/maplibre-gl.js"></script>
 <script src="real-estate-data.js"></script>
 <script>
 (() => {
-const RE = window.RE;
-const $ = s => document.querySelector(s);
-const NS = 'http://www.w3.org/2000/svg';
+const RE = window.RE, $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const CC = {US:'United States',ES:'Spain',FR:'France',DE:'Germany',IT:'Italy',PT:'Portugal',NL:'Netherlands',BE:'Belgium',IE:'Ireland',AT:'Austria',UK:'United Kingdom',PL:'Poland',CH:'Switzerland',DK:'Denmark',SE:'Sweden',NO:'Norway',FI:'Finland',CZ:'Czechia',SK:'Slovakia',HU:'Hungary',RO:'Romania',BG:'Bulgaria',EL:'Greece',HR:'Croatia',SI:'Slovenia',LT:'Lithuania',LV:'Latvia',EE:'Estonia',LU:'Luxembourg',MT:'Malta',CY:'Cyprus',IS:'Iceland',LI:'Liechtenstein'};
-const CUR = {UK:'£',CH:'CHF ',PL:'€',SE:'€',NO:'€',DK:'€',CZ:'€',HU:'€',RO:'€',BG:'€'};
-const EURO = 1.08;               // invented ECB rate, USD per EUR
-const SQFT_M2 = 10.7639;
+const EURO = 1.08, SQFT_M2 = 10.7639, COLS = ['#f2f3f3','#6ea8fe','#b197fc','#f4b860'];
 
-/* -------- zones -------- */
+/* ================= areas ================= */
 const Z = {};
-const add = (fc, reg) => fc.features.forEach(f => {
-  const k = f.properties.k, P = RE.p[k]; if (!P) return;
-  Z[k] = {k, id:f.id, reg, n:f.properties.n, s:f.properties.s, d:f.properties.d, cc: reg === 'us' ? 'US' : f.properties.s,
-          p:P[0], y:P[1], inc:P[2], m:P[3], f};
-});
-add(RE.us,'us'); add(RE.eu,'eu'); add(RE.mad,'mad');
+const LV = {state:'State', county:'County', country:'Country', nuts2:'Region', nuts3:'Province', hood:'Neighbourhood', nation:'Country'};
+function leaf(fc, src, lvl){ fc.features.forEach(f => { const k = f.properties.k, P = RE.p[k]; if (!P) return;
+  Z[k] = {k, src, lvl, id:f.id, f, n:f.properties.n, s:f.properties.s, d:f.properties.d, cc: src === 'us' ? 'US' : f.properties.s, p:P[0], y:P[1], inc:P[2], m:P[3], kids:[]}; }); }
+leaf(RE.us, 'us', 'county'); leaf(RE.eu, 'eu3', 'nuts3'); leaf(RE.mad, 'mad', 'hood');
+function agg(fc, src, lvl){ fc.features.forEach(f => { Z[f.properties.k] = {k:f.properties.k, src, lvl, id:f.id, f, n:f.properties.n, cc: src === 'st' ? 'US' : f.properties.s, kids:[], agg:true}; }); }
+agg(RE.usStates, 'st', 'state'); agg(RE.eu2, 'eu2', 'nuts2'); agg(RE.eu0, 'eu0', 'country');
+Z.US = {k:'US', lvl:'nation', n:'United States', cc:'US', kids:[], agg:true};
+const parentOf = z => z.lvl === 'county' ? 'US-' + z.k.slice(0, 2) : z.lvl === 'state' ? 'US' : z.lvl === 'nuts3' ? z.k.slice(0, 4) : z.lvl === 'nuts2' ? z.k.slice(0, 2) : z.lvl === 'hood' ? 'ES300' : null;
+Object.values(Z).forEach(z => { const p = Z[parentOf(z)]; if (p) { z.parent = p.k; p.kids.push(z.k); } });
+Object.values(Z).forEach(z => { if (z.agg && !z.kids.length) delete Z[z.k]; });
 Z.ES300.n = 'Comunidad de Madrid'; Z.PT170.n = 'Lisbon metropolitan area';
-const MAIN_US = new Set('06075 06081 06085 06001 06037 06059 06073 36061 36047 36081 36005 12086 12011 12099 12057 12095 53033 25025 11001 08031 48453 48201 48113 48029 04013 32003 17031 13121 15003 47037 37119 27053 42101 26163 39035 29510 24510 41051 49035 16001 06065 06071 12103 12071 51059 34017 09001 06067 12115'.split(' '));
-const MAIN_EU = new Set('ES300 ES511 ES532 ES617 ES212 ES213 ES523 ES709 ES618 ES612 ES615 ES230 FR101 FR105 FRL03 FRI12 FRK26 FRJ23 DE212 DE300 DE600 DE712 DE111 DEA23 DEA11 ITC4C ITI43 ITI14 ITH35 ITF33 PT170 PT150 PT11A NL329 NL33C NL310 IE061 AT130 PL911 PL213 UKI31 UKI32 UKI43 UKJ11 BE100 CH040 CH013 DK011 SE110 NO081 FI1B1 CZ010 HU110 EL303 LU000'.split(' '));
+Object.values(Z).forEach(z => { if (z.lvl === 'state') z.st = z.n; if (z.lvl === 'county') z.st = (Z['US-' + z.k.slice(0, 2)] || {}).n; });
+const SHORT = {ES300:'Madrid', PT170:'Lisbon', PT11A:'Porto', PT150:'Algarve', NL329:'Amsterdam', FR101:'Paris', UKI31:'Camden and City', IE061:'Dublin', AT130:'Vienna', PL911:'Warsaw', ITC4C:'Milan', ITI43:'Rome', DE212:'Munich', DE300:'Berlin', DE600:'Hamburg', BE100:'Brussels', CZ010:'Prague', HU110:'Budapest', ES511:'Barcelona', ES532:'Mallorca', ES617:'Málaga', CH040:'Zurich', DK011:'Copenhagen', SE110:'Stockholm', '36061':'Manhattan', '36047':'Brooklyn'};
+const short = z => SHORT[z.k] || (z.lvl === 'county' ? z.n.replace(/ County$| Parish$/, '') : z.n.replace(/, Kreisfreie Stadt$/, '').replace(/^Área Metropolitana de /, ''));
+const MAIN = new Set('06075 06081 06085 06001 06037 06059 06073 36061 36047 36081 36005 12086 12011 12099 12057 12095 53033 25025 11001 08031 48453 48201 48113 48029 04013 32003 17031 13121 15003 47037 37119 27053 42101 26163 39035 29510 24510 41051 49035 16001 06065 06071 12103 12071 51059 34017 09001 06067 12115 ES300 ES511 ES532 ES617 ES212 ES213 ES523 ES709 ES618 ES612 ES615 ES230 FR101 FR105 FRL03 FRI12 FRK26 FRJ23 DE212 DE300 DE600 DE712 DE111 DEA23 DEA11 ITC4C ITI43 ITI14 ITH35 ITF33 PT170 PT150 PT11A NL329 NL33C NL310 IE061 AT130 PL911 PL213 UKI31 UKI32 UKI43 UKJ11 BE100 CH040 CH013 DK011 SE110 NO081 FI1B1 CZ010 HU110 EL303 LU000'.split(' '));
+const ctx = z => z.lvl === 'county' ? z.st : z.lvl === 'state' ? 'United States' : z.lvl === 'hood' ? z.d + ', Madrid' : z.lvl === 'country' || z.lvl === 'nation' ? 'Europe' : CC[z.cc];
 
-/* quarterly history 2000 Q1 .. 2026 Q3, synthesised from the zone's multipliers (mock) */
+/* ================= history (synthesised for the mock) ================= */
 const Q = []; for (let y = 2000; y <= 2026; y++) for (let q = 0; q < 4; q++) { if (y === 2026 && q > 2) break; Q.push(y + q/4); }
-const KN = [2000, 2007, 2013, 2019, 2022, Q[Q.length-1]];
-const US_T = [.64, -.25, .35, .35, .10], EU_T = [.40, -.10, .25, .20, .08];
-const CPI_US = t => Math.pow(1.025, t - 2000) * (t > 2021 ? Math.pow(1.03, Math.min(t, 2023) - 2021) : 1);
-const CPI_EU = t => Math.pow(1.02, t - 2000) * (t > 2021 ? Math.pow(1.04, Math.min(t, 2023) - 2021) : 1);
+const N = Q.length, NOW = Q[N-1];
+const KN = [2000, 2007, 2013, 2019, 2022, NOW], US_T = [.64, -.25, .35, .35, .10], EU_T = [.40, -.10, .25, .20, .08];
 const ease = x => x < .5 ? 2*x*x : 1 - Math.pow(-2*x + 2, 2)/2;
 function hash(s){ let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; }
+const median = a => { const b = a.filter(v => isFinite(v)).sort((x, y) => x - y); return b.length ? b[Math.floor(b.length/2)] : NaN; };
+const leaves = z => z.agg ? z.kids.flatMap(k => leaves(Z[k])) : [z];
 function series(z){
   if (z._s) return z._s;
-  const T = z.cc === 'US' ? US_T : (RE.bub[z.cc] || EU_T);
-  const inc = T.map((t, i) => i < 4 ? t * z.m[i] : t + z.m[4]);
-  const ph = hash(z.k) * 6.28;
-  const L = Q.map(t => {
-    let v = 0;
-    for (let i = 0; i < 5; i++) { const a = KN[i], b = KN[i+1]; v += inc[i] * (t <= a ? 0 : t >= b ? 1 : ease((t - a)/(b - a))); }
-    return v + .012 * Math.sin(t * 6.283 + ph);
-  });
-  const end = L[L.length-1];
-  z._s = L.map(v => z.p * Math.exp(v - end));
-  return z._s;
+  if (z.agg) { const L = leaves(z).filter(x => x.lvl !== 'hood' || z.k === 'ES300'); return z._s = Q.map((_, i) => median(L.map(x => series(x)[i]))); }
+  const T = z.cc === 'US' ? US_T : (RE.bub[z.cc] || EU_T), inc = T.map((t, i) => i < 4 ? t * z.m[i] : t + z.m[4]), ph = hash(z.k) * 6.28;
+  const L = Q.map(t => { let v = 0; for (let i = 0; i < 5; i++) { const a = KN[i], b = KN[i+1]; v += inc[i] * (t <= a ? 0 : t >= b ? 1 : ease((t - a)/(b - a))); } return v + .011*Math.sin(t*6.283 + ph) + .006*Math.sin(t*14.1 + ph*2); });
+  return z._s = L.map(v => z.p * Math.exp(v - L[N-1]));
 }
-function stats(z){
+const CPI = cc => t => cc === 'US' ? Math.pow(1.025, t - 2000) * (t > 2021 ? Math.pow(1.035, Math.min(t, 2023) - 2021) : 1) : Math.pow(1.02, t - 2000) * (t > 2021 ? Math.pow(1.045, Math.min(t, 2023) - 2021) : 1);
+function rateAt(cc, t){
+  const P = cc === 'US' ? [[2000,8.0],[2003,5.8],[2006,6.4],[2008,6.0],[2012,3.6],[2016,3.7],[2019,4.0],[2021,3.0],[2023,7.0],[2024,6.8],[NOW,6.2]]
+          : cc === 'UK' ? [[2000,6.5],[2004,5.2],[2008,6.0],[2010,4.0],[2015,2.6],[2021,1.8],[2023,5.4],[NOW,4.4]]
+          : [[2000,6.0],[2005,3.6],[2008,5.4],[2012,3.4],[2015,2.2],[2021,1.4],[2023,4.1],[NOW,3.2]];
+  for (let i = 1; i < P.length; i++) if (t <= P[i][0]) { const [a, va] = P[i-1], [b, vb] = P[i]; return va + (vb - va)*(t - a)/(b - a); }
+  return P[P.length-1][1];
+}
+const SIZE = z => z.cc === 'US' ? 1800 : 80;
+function S(z){
   if (z._m) return z._m;
-  const s = series(z), n = s.length - 1;
-  let pk = 0; s.forEach((v, i) => { if (v > s[pk]) pk = i; });
-  let pk0 = 0; s.forEach((v, i) => { if (Q[i] < 2010 && v > s[pk0]) pk0 = i; });
+  if (z.agg) { const L = leaves(z).filter(x => x.lvl !== 'hood' || z.k === 'ES300'); z.p = series(z)[N-1]; z.y = median(L.map(x => x.y)); z.inc = median(L.map(x => x.inc)); }
+  const s = series(z);
+  let pk = 0, pk0 = 0; s.forEach((v, i) => { if (v > s[pk]) pk = i; if (Q[i] < 2010 && v > s[pk0]) pk0 = i; });
   let tr = pk0; s.forEach((v, i) => { if (i > pk0 && Q[i] < 2017 && v < s[tr]) tr = i; });
-  const size = z.cc === 'US' ? 1800 : 80;
-  z._m = {
-    price: z.p, rent: z.p * z.y / 100 / 12, yld: z.y, pti: z.p * size / z.inc,
-    ch1: s[n]/s[n-4] - 1, ch5: s[n]/s[n-20] - 1, peak: s[n]/s[pk] - 1, pkQ: Q[pk], pk0, tr,
-    home: z.p * size, rentMo: z.p * z.y / 100 / 12 * size, size, cagr10: Math.pow(s[n]/s[n-40], 1/10) - 1
-  };
-  return z._m;
+  const size = SIZE(z);
+  return z._m = {price:z.p, rent:z.p*z.y/1200, yld:z.y, pti:z.p*size/z.inc, ch1:s[N-1]/s[N-5]-1, ch5:s[N-1]/s[N-21]-1, peak:s[N-1]/s[pk]-1, pkQ:Q[pk], pk0, tr,
+    home:z.p*size, rentMo:z.p*z.y/1200*size, size, inc:z.inc, cagr10:Math.pow(s[N-1]/s[N-41], .1)-1};
 }
-const all = Object.values(Z); all.forEach(stats);
-const median = a => { const b = [...a].sort((x, y) => x - y); return b[Math.floor(b.length/2)]; };
-const NAT = {};
-function national(cc){
-  if (NAT[cc]) return NAT[cc];
-  const zs = all.filter(z => z.cc === cc && z.reg !== 'mad');
-  const s = Q.map((_, i) => median(zs.map(z => series(z)[i])));
-  return NAT[cc] = {s, p: s[s.length-1], zs};
-}
+const all = Object.values(Z).filter(z => z.k !== 'US'); all.forEach(S); S(Z.US);
+const natOf = z => z.cc === 'US' ? Z.US : Z[z.cc];
 
-/* -------- formatting -------- */
-const cur = z => z.cc === 'US' ? '$' : (CUR[z.cc] || '€');
-const unit = z => z.cc === 'US' ? 'per sq ft' : 'per m²';
-const fmtN = (v, d = 0) => v.toLocaleString('en-GB', {minimumFractionDigits:d, maximumFractionDigits:d});
-const money = (z, v, d = 0) => cur(z) + fmtN(v, d);
-const big = (z, v) => v >= 1e6 ? cur(z) + fmtN(v/1e6, 2) + 'm' : cur(z) + fmtN(Math.round(v/1000)*1000);
-const sgn = (v, d = 1) => (v > 0 ? '+' : v < 0 ? '−' : '') + fmtN(Math.abs(v*100), d) + '%';
+/* ================= format ================= */
+const cur = z => z.cc === 'US' ? '$' : z.cc === 'UK' ? '£' : z.cc === 'CH' ? 'CHF ' : '€';
+const per = z => z.cc === 'US' ? 'per sq ft' : 'per m²';
+const fN = (v, d = 0) => v.toLocaleString('en-GB', {minimumFractionDigits:d, maximumFractionDigits:d});
+const money = (z, v, d = 0) => cur(z) + fN(v, d);
+const compact = (z, v) => (v < 0 ? '−' : '') + (Math.abs(v) >= 1e6 ? cur(z) + fN(Math.abs(v)/1e6, 2) + 'm' : Math.abs(v) >= 1e4 ? cur(z) + fN(Math.abs(v)/1e3, 0) + 'k' : cur(z) + fN(Math.abs(v)));
+const sgn = (v, d = 1) => (v > 0.00005 ? '+' : v < -0.00005 ? '−' : '') + fN(Math.abs(v*100), d) + '%';
 const cls = v => v > 0.0005 ? 'up' : v < -0.0005 ? 'dn' : '';
 const chg = (v, d = 1) => `<span class="${cls(v)}">${sgn(v, d)}</span>`;
 const qlab = t => `Q${Math.round((t % 1)*4) + 1} ${Math.floor(t)}`;
-const level = z => z.reg === 'us' ? 'County' : z.reg === 'mad' ? 'Neighbourhood' : 'Region';
-const where = z => z.reg === 'us' ? `${z.s}, United States` : z.reg === 'mad' ? `${z.d}, Madrid, Spain` : CC[z.cc] || z.cc;
-const SHORT = {ES300:'Madrid', PT170:'Lisbon', PT11A:'Porto', PT150:'Algarve', NL329:'Amsterdam', FR101:'Paris', UKI31:'Camden and City of London', IE061:'Dublin', AT130:'Vienna', PL911:'Warsaw', ITC4C:'Milan', ITI43:'Rome', DE212:'Munich', BE100:'Brussels', CZ010:'Prague', HU110:'Budapest', ES511:'Barcelona', ES532:'Mallorca'};
-const short = z => SHORT[z.k] || (z.reg === 'us' ? z.n.replace(/ County$| Parish$/, '') : z.n.replace(/, Kreisfreie Stadt$/, '').replace(/^Área Metropolitana de /, ''));
-
-/* -------- metrics -------- */
-const METRICS = [
-  {k:'price', l:'Price', kind:'lvl', f:(z,v)=>money(z,v), t:z=>`Price ${unit(z)}`},
-  {k:'rent', l:'Rent', kind:'lvl', f:(z,v)=>money(z,v,2), t:z=>`Rent ${unit(z)} a month`},
-  {k:'yld', l:'Gross yield', kind:'lvl', f:(z,v)=>fmtN(v,1)+'%', t:()=>'Gross yield, a year’s rent over price'},
-  {k:'pti', l:'Price to income', kind:'lvl', f:(z,v)=>fmtN(v,1)+'x', t:()=>'Typical home over typical income'},
-  {k:'ch1', l:'1 year', kind:'chg', f:(z,v)=>sgn(v), t:()=>'Price change, 1 year'},
-  {k:'ch5', l:'5 years', kind:'chg', f:(z,v)=>sgn(v), t:()=>'Price change, 5 years'},
-  {k:'peak', l:'From peak', kind:'peak', f:(z,v)=>sgn(v), t:()=>'Price against its highest'},
-];
-const RAMP = ['#17191a','#26292b','#3b3f42','#585d60','#7d8285','#a9aeb0','#d4d7d8','#f4f5f5'];
-const DIV = [[-Infinity,-.10,'#ff4b52'],[-.10,-.05,'#c23a40'],[-.05,-.02,'#7d2a2e'],[-.02,0,'#3a2426'],[0,.02,'#1f3328'],[.02,.05,'#1d5a3b'],[.05,.10,'#1c9157'],[.10,Infinity,'#1fd27a']];
-const PEAK = [[-Infinity,-.30,'#ff4b52'],[-.30,-.20,'#d13f45'],[-.20,-.10,'#9a3136'],[-.10,-.05,'#652629'],[-.05,-.02,'#3d2426'],[-.02,.001,'#2b2e30']];
-
-const state = {reg:'us', metric:'price', sel:null, scope:'main', cmp:['12086','48453','ES300','PT170'], base:2015, his:null, real:true, inv:null, opt:0};
-
-function bins(zs, k){
-  const v = zs.map(z => stats(z)[k]).sort((a, b) => a - b);
-  return RAMP.map((_, i) => v[Math.min(v.length-1, Math.floor(v.length * (i+1) / RAMP.length))]).slice(0, -1);
-}
-function colour(z, M, B){
-  const v = stats(z)[M.k];
-  if (M.kind === 'lvl') { let i = 0; while (i < B.length && v > B[i]) i++; return RAMP[i]; }
-  const T = M.kind === 'chg' ? DIV : PEAK;
-  return (T.find(([a, b]) => v >= a && v < b) || T[T.length-1])[2];
-}
-let BINS = {};
-function paint(){
-  const M = METRICS.find(m => m.k === state.metric);
-  const groups = {us: all.filter(z => z.reg === 'us'), eu: all.filter(z => z.reg === 'eu'), mad: all.filter(z => z.reg === 'mad')};
-  BINS = {};
-  for (const g in groups) {
-    BINS[g] = M.kind === 'lvl' ? bins(groups[g], M.k) : null;
-    groups[g].forEach(z => { z.f.properties.c = colour(z, M, BINS[g]); });
-  }
-  if (map && map.getSource('us')) { map.getSource('us').setData(RE.us); map.getSource('eu').setData(RE.eu); map.getSource('mad').setData(RE.mad); }
-  legend(); ranks();
-}
-
-/* -------- map -------- */
-let map, hov = null;
-const inMadrid = () => map && state.reg === 'eu' && map.getZoom() >= 8.6 && Math.abs(map.getCenter().lng + 3.7) < .6 && Math.abs(map.getCenter().lat - 40.42) < .4;
-function legend(){
-  const M = METRICS.find(m => m.k === state.metric);
-  const g = state.reg === 'us' ? 'us' : inMadrid() ? 'mad' : 'eu';
-  const z0 = all.find(z => z.reg === g);
-  let html = `<p class="t">${M.t(z0)}${g === 'mad' ? ', Madrid by neighbourhood' : ''}</p>`;
-  if (M.kind === 'lvl') {
-    const B = BINS[g];
-    html += `<div class="sw">${RAMP.map(c => `<i style="background:${c}"></i>`).join('')}</div><div class="ends"><span>${M.f(z0, B[0])}</span><span>${M.f(z0, B[3])}</span><span>${M.f(z0, B[B.length-1])}</span></div>`;
-  } else {
-    const T = M.kind === 'chg' ? DIV : PEAK;
-    html += `<div class="sw">${T.map(t => `<i style="background:${t[2]}"></i>`).join('')}</div><div class="ends">${M.kind === 'chg' ? '<span>−10%</span><span>0</span><span>+10%</span>' : '<span>−30%</span><span>−10%</span><span>At its peak</span>'}</div>`;
-  }
-  $('#legend').innerHTML = html;
-  $('#zoomhint').textContent = state.reg === 'us' ? 'Counties · ZIP codes in the build' : inMadrid() ? 'Neighbourhoods' : map && map.getZoom() >= 6.5 ? 'Regions · zoom into Madrid for its neighbourhoods' : 'Regions';
-  $('#mapsrc').textContent = state.reg === 'us'
-    ? 'Sources in the build: Zillow, Redfin, FHFA, Census. Boundaries: US Census. Figures here invented.'
-    : 'Sources in the build: national statistics and land registries, Eurostat. Boundaries: Eurostat GISCO, Ayuntamiento de Madrid. Figures here invented.';
-}
-function initMap(){
-  map = new maplibregl.Map({container:'map', attributionControl:false, dragRotate:false, pitchWithRotate:false, renderWorldCopies:false,
-    style:{version:8, sources:{}, layers:[{id:'bg', type:'background', paint:{'background-color':'#000'}}]},
-    bounds:[[-125,24],[-66.5,49.5]], fitBoundsOptions:{padding:20}, maxZoom:13, minZoom:1.5});
-  map.addControl(new maplibregl.NavigationControl({showCompass:false}), 'top-right');
-  map.on('load', () => {
-    map.addSource('world', {type:'geojson', data:RE.world});
-    map.addLayer({id:'world', type:'fill', source:'world', paint:{'fill-color':'#0b0c0d'}});
-    map.addLayer({id:'world-l', type:'line', source:'world', paint:{'line-color':'rgba(242,243,243,.16)', 'line-width':.6}});
-    for (const s of ['us', 'eu', 'mad']) {
-      map.addSource(s, {type:'geojson', data:RE[s], promoteId:undefined});
-      const fill = {id:s, type:'fill', source:s, paint:{'fill-color':['get','c'], 'fill-opacity':s === 'mad' ? ['interpolate',['linear'],['zoom'],8.4,0,9,1] : s === 'eu' ? ['interpolate',['linear'],['zoom'],8.4,1,9.2,.16] : 1}};
-      if (s === 'mad') fill.minzoom = 8.4;
-      map.addLayer(fill);
-      map.addLayer({id:s+'-l', type:'line', source:s, minzoom:s === 'mad' ? 8.4 : 0, paint:{'line-color':'rgba(0,0,0,.55)', 'line-width':['interpolate',['linear'],['zoom'],3,.15,7,.6,11,1]}});
-      map.addLayer({id:s+'-h', type:'line', source:s, minzoom:s === 'mad' ? 8.4 : 0, paint:{'line-color':'#f2f3f3', 'line-width':['case',['boolean',['feature-state','sel'],false],2.2,1.2], 'line-opacity':['case',['boolean',['feature-state','sel'],false],1,['boolean',['feature-state','hov'],false],.8,0]}});
-    }
-    map.addSource('st', {type:'geojson', data:RE.usStates});
-    map.addLayer({id:'st', type:'line', source:'st', paint:{'line-color':'rgba(0,0,0,.95)', 'line-width':['interpolate',['linear'],['zoom'],3,.8,7,1.8]}}, 'us-h');
-    paint(); setRegion('us', true); select('12086', false);
-    for (const s of ['us', 'eu', 'mad']) {
-      map.on('mousemove', s, e => {
-        const f = e.features[0]; if (!f) return;
-        if (s === 'eu' && map.getZoom() >= 9 && map.queryRenderedFeatures(e.point, {layers:['mad']}).length) return;
-        const z = byId(s, f.id); if (!z) return;
-        if (hov) map.setFeatureState(hov, {hov:false});
-        hov = {source:s, id:f.id}; map.setFeatureState(hov, {hov:true});
-        map.getCanvas().style.cursor = 'pointer';
-        const M = METRICS.find(m => m.k === state.metric);
-        const tip = $('#tip'); tip.style.display = 'block';
-        tip.innerHTML = `<b>${z.n}</b><span>${where(z)}</span><br>${M.l}: <span class="${M.kind !== 'lvl' ? cls(stats(z)[M.k]) : ''}" style="${M.kind === 'lvl' ? 'color:var(--ink)' : ''}">${M.f(z, stats(z)[M.k])}</span>`;
-        const r = map.getContainer().getBoundingClientRect();
-        tip.style.left = Math.min(e.point.x + 14, r.width - tip.offsetWidth - 6) + 'px'; tip.style.top = (e.point.y + 14) + 'px';
-      });
-      map.on('mouseleave', s, () => { if (hov) map.setFeatureState(hov, {hov:false}); hov = null; $('#tip').style.display = 'none'; map.getCanvas().style.cursor = ''; });
-      map.on('click', s, e => {
-        const f = e.features[0];
-        if (s === 'eu' && map.queryRenderedFeatures(e.point, {layers:['mad']}).length && map.getZoom() >= 9) return;
-        const z = byId(s, f.id); if (z) select(z.k, false);
-      });
-    }
-    map.on('moveend', legend);
-  });
-}
-const IDX = {}; all.forEach(z => IDX[z.reg + ':' + z.id] = z);
-const byId = (s, id) => IDX[s + ':' + id];
-let selRef = null;
-function select(k, fly = true){
-  const z = Z[k]; if (!z) return;
-  state.sel = k; state.his = k; state.inv = k;
-  const reg = z.reg === 'us' ? 'us' : 'eu';
-  if (reg !== state.reg) setRegion(reg, false);
-  if (map && map.loaded()) {
-    if (selRef) map.setFeatureState(selRef, {sel:false});
-    selRef = {source:z.reg, id:z.id}; map.setFeatureState(selRef, {sel:true});
-    if (fly) {
-      const b = bbox(z.f.geometry);
-      map.fitBounds(b, {padding:120, maxZoom: z.reg === 'mad' ? 12.5 : z.reg === 'us' ? 8 : 7.5, duration:900});
-    }
-  }
-  panel(z); trail(z); hisDraw(); invFill();
-}
-function bbox(g){ let a = [180, 90, -180, -90]; g.coordinates.forEach(p => p.forEach(r => r.forEach(([x, y]) => { a = [Math.min(a[0],x), Math.min(a[1],y), Math.max(a[2],x), Math.max(a[3],y)]; }))); return [[a[0],a[1]],[a[2],a[3]]]; }
-function setRegion(r, fit = true){
-  state.reg = r;
-  document.querySelectorAll('.regions button').forEach(b => b.setAttribute('aria-pressed', b.dataset.r === r));
-  if (map && map.getLayer('us')) {
-    for (const l of ['us','us-l','us-h','st']) map.setLayoutProperty(l, 'visibility', r === 'us' ? 'visible' : 'none');
-    for (const l of ['eu','eu-l','eu-h','mad','mad-l','mad-h']) map.setLayoutProperty(l, 'visibility', r === 'eu' ? 'visible' : 'none');
-    if (fit) map.fitBounds(r === 'us' ? [[-125,24],[-66.5,49.5]] : [[-11,35],[30,62]], {padding:20, duration:900});
-  }
-  if (fit) { const first = r === 'us' ? '12086' : 'ES300'; if (Z[state.sel] && (Z[state.sel].reg === 'us') !== (r === 'us')) select(first, false); }
-  legend(); ranks();
-}
-function trail(z){
-  const home = z.reg === 'us' ? 'United States' : 'Europe';
-  let parts = [`<button data-home>${home}</button>`];
-  if (z.reg === 'us') parts.push(z.s);
-  else { parts.push(CC[z.cc]); if (z.reg === 'mad') parts.push('Madrid', z.d); }
-  $('#trail').innerHTML = parts.slice(0, -0 || undefined).join(' › ') + ` › <b>${short(z)}</b>`;
-  $('#trail').querySelector('[data-home]').onclick = () => setRegion(state.reg, true);
-}
-
-/* -------- zone panel -------- */
-function spark(svg, z){
-  const s = series(z), nat = national(z.cc).s, n = s.length;
-  const W = 340, H = 92, all2 = s.concat(nat), lo = Math.min(...all2), hi = Math.max(...all2);
-  const X = i => i/(n-1)*(W-2) + 1, Y = v => H - 6 - (v - lo)/(hi - lo)*(H - 14);
-  const path = a => a.map((v, i) => (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1)).join('');
-  svg.innerHTML = `<path d="${path(nat)}" fill="none" stroke="#74797c" stroke-width="1" stroke-dasharray="3 3"/><path d="${path(s)}" fill="none" stroke="#f2f3f3" stroke-width="1.6"/><circle cx="${X(n-1)}" cy="${Y(s[n-1])}" r="3" fill="#f2f3f3"/><text x="1" y="${H}" >2000</text><text x="${W}" y="${H}" text-anchor="end">2026</text>`;
-}
-function percentile(z){
-  const peers = z.reg === 'mad' ? all.filter(x => x.reg === 'mad') : z.reg === 'us' ? all.filter(x => x.reg === 'us') : all.filter(x => x.cc === z.cc && x.reg === 'eu');
-  const cheaper = peers.filter(x => x.p > z.p).length / peers.length;
-  const what = z.reg === 'mad' ? 'Madrid neighbourhoods' : z.reg === 'us' ? 'US counties' : `regions of ${CC[z.cc]}`;
-  return {cheaper, what, n: peers.length};
-}
-function panel(z){
-  const m = stats(z), pc = percentile(z), nat = national(z.cc);
-  const inCmp = state.cmp.includes(z.k);
-  $('#zone').innerHTML = `
-    <p class="lvl">${level(z)} · ${where(z)}</p>
-    <h2 class="zn">${z.n}</h2>
-    <p class="big">${money(z, m.price)}<small>${unit(z)}</small></p>
-    <p class="chg"><span>${chg(m.ch1)} <span class="mut">1 year</span></span><span>${chg(m.ch5)} <span class="mut">5 years</span></span></p>
-    <svg class="spark" viewBox="0 0 340 92"></svg>
-    <p class="sparkkey"><span>— ${short(z)}</span><span>- - ${CC[z.cc]}, national median</span></p>
-    <dl class="kv">
-      <div><dt>Typical home, ${fmtN(m.size)} ${z.cc === 'US' ? 'sq ft' : 'm²'}</dt><dd>${big(z, m.home)}</dd></div>
-      <div><dt>Typical rent</dt><dd>${money(z, m.rentMo)} a month</dd></div>
-      <div><dt>Gross yield</dt><dd>${fmtN(m.yld, 1)}%</dd></div>
-      <div><dt>Price to income</dt><dd>${fmtN(m.pti, 1)}x</dd></div>
-      <div><dt>From its peak, ${qlab(m.pkQ)}</dt><dd>${m.peak > -0.0005 ? 'At its peak' : chg(m.peak)}</dd></div>
-      <div><dt>Against the national median</dt><dd>${chg(m.price/nat.p - 1, 0)}</dd></div>
-    </dl>
-    <div class="pct">${pc.cheaper === 0 ? `The dearest of ${pc.n} ${pc.what}` : pc.cheaper > .995 ? `The cheapest of ${pc.n} ${pc.what}` : `Cheaper than ${fmtN(pc.cheaper*100)}% of ${pc.what}`}<div class="meter"><i style="left:calc(${(1-pc.cheaper)*100}% - 1px)"></i></div></div>
-    <div class="acts">
-      ${z.k === 'ES300' ? '<button class="act" data-a="mad">Madrid by neighbourhood</button>' : ''}
-      <button class="act ${inCmp ? '' : 'plus'}" data-a="cmp">${inCmp ? 'In the comparison' : 'Add to the comparison'}</button>
-      <button class="act" data-a="his">Its history</button>
-      <button class="act" data-a="inv">Run the numbers</button>
-    </div>`;
-  spark($('#zone .spark'), z);
-  $('#zone').querySelectorAll('[data-a]').forEach(b => b.onclick = () => {
-    const a = b.dataset.a;
-    if (a === 'mad') { map.flyTo({center:[-3.69, 40.43], zoom:10.6, duration:1200}); map.once('moveend', () => select(all.find(x => x.reg === 'mad' && x.n === 'Recoletos').k, false)); }
-    if (a === 'cmp') { if (!state.cmp.includes(z.k)) { state.cmp.push(z.k); if (state.cmp.length > 4) state.cmp.shift(); } cmpDraw(); panel(z); tab('cmp'); }
-    if (a === 'his') tab('his');
-    if (a === 'inv') tab('inv');
-  });
-}
-
-/* -------- rankings -------- */
-function ranks(){
-  const pool = all.filter(z => state.reg === 'us' ? z.reg === 'us' : z.reg !== 'us')
-                  .filter(z => state.scope === 'all' || (state.reg === 'us' ? MAIN_US.has(z.k) : MAIN_EU.has(z.k)));
-  const L = [
-    {t:'Cheapest against income', s:(a, b) => stats(a).pti - stats(b).pti, v:z => fmtN(stats(z).pti, 1) + 'x'},
-    {t:'Highest gross yield', s:(a, b) => stats(b).yld - stats(a).yld, v:z => fmtN(stats(z).yld, 1) + '%'},
-    {t:'Furthest below their peak', s:(a, b) => stats(a).peak - stats(b).peak, v:z => chg(stats(z).peak)},
-  ];
-  $('#rcap').textContent = state.reg === 'us'
-    ? (state.scope === 'main' ? 'Among the counties of the 50 largest US cities.' : 'Among every US county.')
-    : (state.scope === 'main' ? 'Among Europe’s main cities.' : 'Among every region of Europe and Madrid’s neighbourhoods.');
-  $('#ranks').innerHTML = L.map(l => `<div class="rk"><h2>${l.t}</h2><ol>${[...pool].sort(l.s).slice(0, 8).map(z =>
-    `<li><button data-k="${z.k}"><span class="nm">${short(z)}<small>${z.reg === 'us' ? z.s : z.reg === 'mad' ? 'Madrid' : CC[z.cc]}</small></span><span class="v">${l.v(z)}</span></button></li>`).join('')}</ol></div>`).join('');
-  $('#ranks').querySelectorAll('[data-k]').forEach(b => b.onclick = () => { select(b.dataset.k, true); $('.mapgrid').scrollIntoView({behavior:'smooth', block:'start'}); });
-}
-
-/* -------- charts -------- */
-function axes(svg, W, H, pad, lo, hi, fmt, ticks = 4){
-  let g = '';
-  for (let i = 0; i <= ticks; i++) {
-    const v = lo + (hi - lo) * i / ticks, y = H - pad.b - (v - lo)/(hi - lo)*(H - pad.t - pad.b);
-    g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y}" y2="${y}" stroke="rgba(242,243,243,.08)"/><text x="${pad.l - 8}" y="${y + 4}" text-anchor="end">${fmt(v)}</text>`;
-  }
-  for (const yr of [2000, 2005, 2010, 2015, 2020, 2025]) {
-    const x = pad.l + (yr - 2000)/(Q[Q.length-1] - 2000)*(W - pad.l - pad.r);
-    g += `<text x="${x}" y="${H - pad.b + 18}" text-anchor="middle">${yr}</text>`;
-  }
-  return g;
-}
-const STY = [{c:'#f2f3f3', d:'', w:2}, {c:'#a3a8aa', d:'', w:1.6}, {c:'#f2f3f3', d:'6 4', w:1.4}, {c:'#a3a8aa', d:'2 3', w:1.6}];
-function cmpDraw(){
-  const svg = $('#cmpchart'), W = 760, H = 340, pad = {l:44, r:150, t:16, b:30};
-  const zs = state.cmp.map(k => Z[k]).filter(Boolean);
-  const bi = Q.findIndex(t => t >= state.base);
-  const S = zs.map(z => series(z).map(v => v / series(z)[bi] * 100));
-  const flat = S.flat(), lo = Math.floor(Math.min(...flat)/20)*20, hi = Math.ceil(Math.max(...flat)/20)*20;
-  const X = i => pad.l + i/(Q.length-1)*(W - pad.l - pad.r), Y = v => H - pad.b - (v - lo)/(hi - lo)*(H - pad.t - pad.b);
-  let g = axes(svg, W, H, pad, lo, hi, v => fmtN(v));
-  g += `<line x1="${X(bi)}" x2="${X(bi)}" y1="${pad.t}" y2="${H - pad.b}" stroke="rgba(242,243,243,.2)" stroke-dasharray="2 3"/>`;
-  const ends = S.map((s, i) => ({i, y:Y(s[s.length-1]), v:s[s.length-1]})).sort((a, b) => a.y - b.y);
-  for (let j = 1; j < ends.length; j++) if (ends[j].y - ends[j-1].y < 30) ends[j].y = ends[j-1].y + 30;
-  S.forEach((s, i) => {
-    const st = STY[i];
-    g += `<path d="${s.map((v, k) => (k ? 'L' : 'M') + X(k).toFixed(1) + ' ' + Y(v).toFixed(1)).join('')}" fill="none" stroke="${st.c}" stroke-width="${st.w}" stroke-dasharray="${st.d}"/>`;
-  });
-  ends.forEach(e => { const z = zs[e.i], st = STY[e.i];
-    g += `<line x1="${W - pad.r + 6}" x2="${W - pad.r + 26}" y1="${e.y}" y2="${e.y}" stroke="${st.c}" stroke-width="${st.w}" stroke-dasharray="${st.d}"/><text x="${W - pad.r + 32}" y="${e.y - 2}" style="fill:#f2f3f3;font-weight:400">${short(z)}</text><text x="${W - pad.r + 32}" y="${e.y + 12}">${fmtN(e.v)}</text>`; });
-  svg.innerHTML = g;
-  const rows = [
-    ['Price per m², €', z => '€' + fmtN(eur(z, stats(z).price))],
-    ['Rent per m² a month, €', z => '€' + fmtN(eur(z, stats(z).rent), 1)],
-    ['Gross yield', z => fmtN(stats(z).yld, 1) + '%'],
-    ['Price to income', z => fmtN(stats(z).pti, 1) + 'x'],
-    ['Change, 1 year', z => chg(stats(z).ch1)],
-    ['Change, 5 years', z => chg(stats(z).ch5)],
-    ['From its peak', z => stats(z).peak > -0.0005 ? 'At its peak' : chg(stats(z).peak)],
-    ['Since 2000, after inflation', z => chg(series(z)[Q.length-1] / series(z)[0] / (z.cc === 'US' ? CPI_US : CPI_EU)(Q[Q.length-1]) - 1, 0)],
-  ];
-  $('#cmptable').innerHTML = `<thead><tr><th></th>${zs.map(z => `<th><b>${short(z)}</b>${z.reg === 'us' ? z.s : CC[z.cc]}<button class="x" data-x="${z.k}" aria-label="Remove ${z.n}">×</button></th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr><td>${r[0]}</td>${zs.map(z => `<td>${r[1](z)}</td>`).join('')}</tr>`).join('')}</tbody>`;
-  $('#cmptable').querySelectorAll('[data-x]').forEach(b => b.onclick = () => { state.cmp = state.cmp.filter(k => k !== b.dataset.x); cmpDraw(); });
-  if (zs.length > 1) {
-    const ch = [...zs].sort((a, b) => stats(a).pti - stats(b).pti), y = [...zs].sort((a, b) => stats(b).yld - stats(a).yld);
-    $('#cmpread').innerHTML = `Against what households earn, <b>${short(ch[0])}</b> is the cheapest of these (${fmtN(stats(ch[0]).pti, 1)} times income) and <b>${short(ch[ch.length-1])}</b> the dearest (${fmtN(stats(ch[ch.length-1]).pti, 1)}x). The rent pays most in <b>${short(y[0])}</b>, ${fmtN(stats(y[0]).yld, 1)}% a year before costs.`;
-  } else $('#cmpread').textContent = 'Add a second area to compare.';
-}
 const eur = (z, v) => z.cc === 'US' ? v * SQFT_M2 / EURO : v;
 
-function hisDraw(){
-  const z = Z[state.his]; if (!z) return;
-  const zs = [...new Set([state.his, ...state.cmp])].map(k => Z[k]).filter(Boolean);
-  $('#hiszones').innerHTML = zs.map(x => `<button aria-pressed="${x.k === z.k}" data-k="${x.k}">${short(x)}</button>`).join('');
-  $('#hiszones').querySelectorAll('button').forEach(b => b.onclick = () => { state.his = b.dataset.k; hisDraw(); });
-  const cpi = z.cc === 'US' ? CPI_US : CPI_EU, now = Q[Q.length-1];
-  const adj = (v, t) => state.real ? v * cpi(now) / cpi(t) : v;
-  const s = series(z).map((v, i) => adj(v, Q[i])), nat = national(z.cc).s.map((v, i) => adj(v, Q[i]));
-  const svg = $('#hischart'), W = 760, H = 360, pad = {l:56, r:16, t:20, b:30};
-  const vals = s.concat(nat), lo = Math.min(...vals)*.9, hi = Math.max(...vals)*1.05;
-  const X = t => pad.l + (t - 2000)/(now - 2000)*(W - pad.l - pad.r), Y = v => H - pad.b - (v - lo)/(hi - lo)*(H - pad.t - pad.b);
-  const EP = z.cc === 'US'
-    ? [[2007, 2012, 'Housing crash'], [2020.25, 2022.5, 'Pandemic boom'], [2022.25, now, 'Rates up']]
-    : [[2008, 2013.5, 'Crash and euro crisis'], [2020.25, 2022.5, 'Pandemic boom'], [2022.5, now, 'Rates up']];
-  let g = EP.map(([a, b, l], i) => `<rect x="${X(a)}" y="${pad.t}" width="${X(b) - X(a)}" height="${H - pad.t - pad.b}" fill="rgba(242,243,243,${i === 2 ? .025 : .045})"/><text x="${X(a) + 6}" y="${pad.t + 14 + (i === 2 ? 16 : 0)}">${l}</text>`).join('');
-  g += axes(svg, W, H, pad, lo, hi, v => money(z, v));
-  const path = a => a.map((v, i) => (i ? 'L' : 'M') + X(Q[i]).toFixed(1) + ' ' + Y(v).toFixed(1)).join('');
-  g += `<path d="${path(nat)}" fill="none" stroke="#74797c" stroke-width="1.2" stroke-dasharray="4 3"/><path d="${path(s)}" fill="none" stroke="#f2f3f3" stroke-width="2"/>`;
-  const m = stats(z), mark = (i, lab) => `<circle cx="${X(Q[i])}" cy="${Y(s[i])}" r="3.5" fill="#000" stroke="#f2f3f3" stroke-width="1.4"/><text x="${X(Q[i])}" y="${Y(s[i]) - 10}" text-anchor="middle" style="fill:#f2f3f3">${lab}</text>`;
-  g += mark(m.pk0, 'Peak') + mark(m.tr, 'Low') + mark(Q.length-1, 'Now');
-  svg.innerHTML = g;
-  $('#histitle').textContent = `${z.n} since 2000`;
-  $('#hiskey').innerHTML = `<span>— ${short(z)}</span><span>- - ${CC[z.cc]}, national median</span>`;
-  $('#hiscap').textContent = `Price ${unit(z)}, quarter by quarter, ${state.real ? 'in today’s money' : 'in the money of each day'}, against the national median.`;
-  // then and now
-  const rate = t => z.cc === 'US' ? (t < 2008 ? 6.4 : t < 2017 ? 3.6 : 6.2) : z.cc === 'UK' ? (t < 2008 ? 5.6 : t < 2017 ? 3.1 : 4.5) : (t < 2008 ? 4.9 : t < 2017 ? 2.6 : 3.2);
-  const incAt = t => z.inc / Math.pow(z.cc === 'US' ? 1.03 : 1.022, now - t);
-  const pay = (price, r, yrs = z.cc === 'US' ? 30 : 25) => { const L = price * .8, i = r/100/12, n = yrs*12; return L * i / (1 - Math.pow(1 + i, -n)); };
-  const col = i => { const t = Q[i], raw = series(z)[i], home = raw * m.size; return {t, raw, real: raw * cpi(now)/cpi(t), pti: home/incAt(t), r: rate(t), share: pay(home, rate(t))*12/incAt(t), yld: z.y * (1 + (now - t)*.0) * (series(z)[Q.length-1] / raw) ** .35}; };
-  const C = [col(m.pk0), col(m.tr), col(Q.length-1)];
-  const R = [
-    ['Price, money of the day', c => money(z, c.raw)],
-    ['Price, today’s money', c => money(z, c.real)],
-    ['Price to income', c => fmtN(c.pti, 1) + 'x'],
-    ['Mortgage rate', c => fmtN(c.r, 1) + '%'],
-    ['Mortgage payment, share of income', c => fmtN(c.share*100) + '%'],
-    ['Gross yield', c => fmtN(c.yld, 1) + '%'],
-  ];
-  $('#histable').innerHTML = `<thead><tr><th></th><th><b>Peak</b>${qlab(C[0].t)}</th><th><b>Low</b>${qlab(C[1].t)}</th><th><b>Now</b>${qlab(C[2].t)}</th></tr></thead><tbody>${R.map(r => `<tr><td>${r[0]}</td>${C.map(c => `<td>${r[1](c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
-  const vsPk = C[2].real / C[0].real - 1, vsNom = C[2].raw / C[0].raw - 1;
-  $('#hisread').innerHTML = `<b>${short(z)}</b> is ${chg(vsNom, 0)} against its ${Math.floor(C[0].t)} peak in money of the day and ${chg(vsPk, 0)} after inflation. A mortgage on the typical home takes <b>${fmtN(C[2].share*100)}%</b> of the typical income today, against ${fmtN(C[0].share*100)}% at that peak and ${fmtN(C[1].share*100)}% at the low.`;
+/* ================= metrics and colours ================= */
+const M = [
+  {k:'price', l:'Price', kind:'lvl', f:(z,v)=>money(z,v), t:z=>`Price ${per(z)}`},
+  {k:'rent', l:'Rent', kind:'lvl', f:(z,v)=>money(z,v,2), t:z=>`Rent ${per(z)}, a month`},
+  {k:'yld', l:'Gross yield', kind:'lvl', f:(z,v)=>fN(v,1)+'%', t:()=>'Gross yield'},
+  {k:'pti', l:'Price to income', kind:'lvl', f:(z,v)=>fN(v,1)+'x', t:()=>'Typical home over typical income'},
+  {k:'ch1', l:'1 year', kind:'chg', f:(z,v)=>sgn(v), t:()=>'Price change over 1 year'},
+  {k:'ch5', l:'5 years', kind:'chg', f:(z,v)=>sgn(v), t:()=>'Price change over 5 years'},
+  {k:'peak', l:'From peak', kind:'peak', f:(z,v)=>sgn(v), t:()=>'Price against its highest'},
+];
+const RAMP = ['#0c1631','#132654','#1e3a74','#34558b','#5b7393','#8f8f86','#c6aa6c','#f4cd62'];
+const DIV = [[-1e9,-.10,'#ff4b52'],[-.10,-.05,'#d0434a'],[-.05,-.02,'#8f363b'],[-.02,0,'#4a2a2d'],[0,.02,'#203a2c'],[.02,.05,'#1d6d46'],[.05,.10,'#1ea463'],[.10,1e9,'#1fd27a']];
+const PK = [[-1e9,-.3,'#ff4b52'],[-.3,-.2,'#d0434a'],[-.2,-.1,'#9e3a3f'],[-.1,-.05,'#6d2f33'],[-.05,-.02,'#4a2a2d'],[-.02,1,'#2a2d30']];
+const st = {reg:'us', metric:'price', sel:'US-12', cmp:['12086','36061','ES300','PT170'], base:2015, his:null, real:true, inv:null, opt:0, tlevel:'main', tcc:'', tsort:'pti', tdir:1, tq:'', tn:40};
+const GROUPS = {us:['st','us'], eu:['eu0','eu2','eu3','mad']};
+const DATA = {st:RE.usStates, us:RE.us, eu0:RE.eu0, eu2:RE.eu2, eu3:RE.eu, mad:RE.mad};
+const srcList = s => all.filter(z => z.src === s);
+let BINS = {};
+function quant(zs, k){ const v = zs.map(z => S(z)[k]).filter(isFinite).sort((a, b) => a - b); return RAMP.slice(1).map((_, i) => v[Math.floor(v.length*(i+1)/RAMP.length)]); }
+function colourOf(z, m, B){ const v = S(z)[m.k];
+  if (m.kind === 'lvl') { let i = 0; while (i < B.length && v > B[i]) i++; return RAMP[i]; }
+  const T = m.kind === 'chg' ? DIV : PK; return (T.find(([a, b]) => v >= a && v < b) || T[T.length-1])[2]; }
+function paint(){
+  const m = M.find(x => x.k === st.metric);
+  for (const s of Object.keys(DATA)) {
+    const zs = srcList(s); BINS[s] = m.kind === 'lvl' ? quant(zs, m.k) : null;
+    zs.forEach(z => z.f.properties.c = colourOf(z, m, BINS[s]));
+    if (map && map.getSource(s)) map.getSource(s).setData(DATA[s]);
+  }
+  legend(); if (Z[st.sel]) panel(Z[st.sel]);
 }
 
-/* -------- invest -------- */
-const OPTS = {
-  US:[['30-year fixed', 6.21, 30, 'Freddie Mac average'], ['15-year fixed', 5.44, 15, 'Freddie Mac average'], ['5/1 adjustable', 5.86, 30, 'Fixed for 5 years, then resets yearly'], ['FHA 30-year, 3.5% down', 5.95, 30, 'Federal Housing Administration'], ['Cash', 0, 0, 'No loan']],
-  ES:[['Fixed, 25 years', 2.95, 25, 'Banco de España average'], ['Variable: Euribor + 0.79%', 3.00, 25, '12-month Euribor 2.21%, reset yearly'], ['Mixed: 10 years fixed', 2.45, 25, 'Then Euribor + 0.90%'], ['Cash', 0, 0, 'No loan']],
-  UK:[['2-year fixed', 4.42, 25, 'Bank of England average'], ['5-year fixed', 4.28, 25, 'Bank of England average'], ['Tracker: Bank Rate + 0.5%', 4.25, 25, 'Moves with Bank Rate'], ['Cash', 0, 0, 'No loan']],
-  EU:[['Fixed over 10 years', 3.31, 25, 'ECB average for the country'], ['Variable: Euribor + 1.0%', 3.21, 25, '12-month Euribor 2.21%, reset yearly'], ['Cash', 0, 0, 'No loan']],
-};
-const BUY = {US:3, ES:10, FR:8, DE:10, PT:7.5, IT:9, NL:3, UK:4, IE:3, BE:12.5};
-const TAX = {US:1.1};
-function invFill(){
-  const z = Z[state.inv]; if (!z) return; const m = stats(z);
-  $('#iPrice').value = Math.round(m.home/1000)*1000; $('#iRent').value = Math.round(m.rentMo/10)*10;
-  $('#iBuy').value = BUY[z.cc] ?? 8; $('#iTax').value = TAX[z.cc] ?? .3;
-  $('#iPg').value = fmtN(Math.max(-2, Math.min(6, m.cagr10*100)), 1);
-  state.opt = 0; invDraw();
+/* ================= the map ================= */
+let map, hov = null, selRef = null;
+const ZR = {st:[0,5.3], us:[5.3,24], eu0:[0,4.2], eu2:[4.2,6.1], eu3:[6.1,24], mad:[9.3,24]};
+function activeSrc(){ const zm = map ? map.getZoom() : 3, c = map ? map.getCenter() : {lng:0, lat:0};
+  if (st.reg === 'us') return zm < 5.3 ? 'st' : 'us';
+  if (zm >= 9.3 && Math.abs(c.lng + 3.69) < .5 && Math.abs(c.lat - 40.43) < .35) return 'mad';
+  return zm < 4.2 ? 'eu0' : zm < 6.1 ? 'eu2' : 'eu3'; }
+function restyle(style){
+  style.layers = style.layers.filter(l => !/oneway|aeroway|dashline|ice_shelf|glacier/.test(l.id));
+  for (const l of style.layers) {
+    const p = l.paint = l.paint || {};
+    if (l.type === 'background') p['background-color'] = '#030405';
+    else if (l.id === 'water') p['fill-color'] = '#08111a';
+    else if (l.type === 'fill' && /landuse|landcover|park|wood/.test(l.id)) { p['fill-color'] = '#0a0c0e'; p['fill-opacity'] = .6; }
+    else if (l.id === 'building') { p['fill-color'] = 'rgba(242,243,243,.08)'; p['fill-outline-color'] = 'rgba(242,243,243,.14)'; }
+    else if (l.type === 'line' && /highway|road|railway|bridge|tunnel/.test(l.id)) { p['line-color'] = /motorway|major/.test(l.id) ? (/casing/.test(l.id) ? 'rgba(0,0,0,.55)' : 'rgba(242,243,243,.28)') : 'rgba(242,243,243,.15)'; }
+    else if (l.type === 'line' && /boundary/.test(l.id)) { p['line-color'] = 'rgba(242,243,243,.4)'; }
+    else if (l.type === 'line' && /waterway/.test(l.id)) { p['line-color'] = '#0d1822'; }
+    else if (l.type === 'symbol' && l.layout && l.layout['text-field']) {
+      const big = /city|country|state/.test(l.id);
+      p['text-color'] = big ? '#eef0f0' : /water/.test(l.id) ? '#3d5366' : '#b4babd'; p['text-halo-color'] = 'rgba(0,0,0,.9)'; p['text-halo-width'] = 1.4; p['text-halo-blur'] = .4;
+      l.layout['text-font'] = [big ? 'Noto Sans Bold' : 'Noto Sans Regular']; l.layout['text-transform'] = 'none'; l.layout['text-letter-spacing'] = 0;
+      l.layout['text-field'] = ['coalesce', ['get', 'name_en'], ['get', 'name:latin'], ['get', 'name']];
+      if (l.layout['icon-image']) delete l.layout['icon-image'];
+    }
+  }
+  return style;
 }
-const optsFor = z => OPTS[z.cc] || OPTS.EU;
+async function initMap(){
+  let style;
+  try { style = restyle(await (await fetch('https://tiles.openfreemap.org/styles/dark')).json()); }
+  catch (e) { style = {version:8, sources:{}, layers:[{id:'bg', type:'background', paint:{'background-color':'#030405'}}]}; }
+  map = new maplibregl.Map({container:'map', style, bounds:[[-125,24.5],[-66.5,49.5]], fitBoundsOptions:{padding:{top:120, bottom:60, left:40, right:420}},
+    maxZoom:16.5, minZoom:2, dragRotate:false, pitchWithRotate:false, renderWorldCopies:false, attributionControl:{compact:true}});
+  map.addControl(new maplibregl.NavigationControl({showCompass:false}), 'bottom-right');
+  map.on('load', () => {
+    const before = map.getLayer('waterway') ? 'waterway' : undefined;
+    const firstSym = (map.getStyle().layers.find(l => l.type === 'symbol') || {}).id;
+    for (const s of Object.keys(DATA)) {
+      map.addSource(s, {type:'geojson', data:DATA[s]});
+      const [lo, hi] = ZR[s];
+      map.addLayer({id:s, type:'fill', source:s, minzoom:lo, maxzoom:hi, paint:{'fill-color':['get','c'],
+        'fill-opacity':s === 'eu3' ? ['interpolate',['linear'],['zoom'], 6,.8, 8,.6, 9.2,.5, 9.3,.18, 12,.1] : ['interpolate',['linear'],['zoom'], 3,.86, 6,.78, 8,.55, 11,.45, 15,.3]}}, before);
+      map.addLayer({id:s+'-l', type:'line', source:s, minzoom:lo, maxzoom:hi, paint:{'line-color':'rgba(0,0,0,.6)', 'line-width':['interpolate',['linear'],['zoom'],3,.3,8,.8,12,1.2]}}, before);
+      map.addLayer({id:s+'-h', type:'line', source:s, minzoom:lo, maxzoom:hi, paint:{'line-color':'#ffffff',
+        'line-width':['case',['boolean',['feature-state','sel'],false],2.6,1.4], 'line-opacity':['case',['boolean',['feature-state','sel'],false],1,['boolean',['feature-state','hov'],false],.85,0]}}, firstSym);
+      map.on('mousemove', s, e => hover(s, e));
+      map.on('mouseleave', s, () => { if (hov) map.setFeatureState(hov, {hov:false}); hov = null; $('#tip').style.display = 'none'; map.getCanvas().style.cursor = ''; });
+      map.on('click', s, e => { if (s === 'eu3' && map.getZoom() >= 9.3 && map.queryRenderedFeatures(e.point, {layers:['mad']}).length) return; const z = IDX[s + ':' + e.features[0].id]; if (z) select(z.k, false); });
+    }
+    paint(); setRegion('us', false); select(st.sel, false);
+    map.on('moveend', () => { legend(); kpis(); });
+  });
+}
+const IDX = {}; all.forEach(z => IDX[z.src + ':' + z.id] = z);
+function hover(s, e){
+  if (s === 'eu3' && map.getZoom() >= 9.3 && map.queryRenderedFeatures(e.point, {layers:['mad']}).length) return;
+  const f = e.features[0]; if (!f) return; const z = IDX[s + ':' + f.id]; if (!z) return;
+  if (hov && (hov.source !== s || hov.id !== f.id)) map.setFeatureState(hov, {hov:false});
+  hov = {source:s, id:f.id}; map.setFeatureState(hov, {hov:true}); map.getCanvas().style.cursor = 'pointer';
+  const m = S(z), mt = M.find(x => x.k === st.metric), t = $('#tip'), cv = mt.kind === 'lvl' ? m.ch1 : m[mt.k];
+  t.innerHTML = `<b>${z.n}</b><p class="w">${LV[z.lvl]} · ${ctx(z)}</p>
+    <p class="r"><span>Price</span><span>${money(z, m.price)} ${per(z).replace('per ', '/ ')}</span></p>
+    <p class="r"><span>Gross yield</span><span>${fN(m.yld, 1)}%</span></p>
+    <p class="r"><span>Price to income</span><span>${fN(m.pti, 1)}x</span></p>
+    <p class="r"><span>${mt.kind === 'lvl' ? '1 year' : mt.l}</span><span class="${cls(cv)}">${sgn(cv)}</span></p>`;
+  t.style.display = 'block';
+  const W = map.getContainer().clientWidth - 400;
+  t.style.left = (e.point.x + 16 + t.offsetWidth > W ? e.point.x - t.offsetWidth - 16 : e.point.x + 16) + 'px'; t.style.top = (e.point.y + 16) + 'px';
+}
+function bbox(z){ let a = [180, 90, -180, -90]; const g = z.f ? [z.f.geometry] : leaves(z).map(x => x.f.geometry);
+  g.forEach(gg => gg.coordinates.forEach(p => p.forEach(r => r.forEach(([x, y]) => { a = [Math.min(a[0],x), Math.min(a[1],y), Math.max(a[2],x), Math.max(a[3],y)]; }))));
+  if (z.k === 'US-02') a = [-170, 51, -129, 71];
+  if (z.lvl === 'country' || z.lvl === 'nuts2') { const c = leaves(z).filter(x => x.lvl === 'nuts3').map(x => bbox(x)); if (z.k === 'ES' || z.k === 'PT' || z.k === 'FR' || z.k === 'NO') a = [Math.min(...c.map(b => b[0][0]).filter(x => x > -12)), Math.min(...c.map(b => b[0][1]).filter(y => y > 35)), Math.max(...c.map(b => b[1][0])), Math.max(...c.map(b => b[1][1]).filter(y => y < 72))]; }
+  return [[a[0],a[1]],[a[2],a[3]]]; }
+const PAD = {top:130, bottom:80, left:60, right:450};
+function flyTo(z){
+  const zr = z.lvl === 'hood' ? 14 : z.lvl === 'county' || z.lvl === 'nuts3' ? 8.5 : z.lvl === 'state' ? 5.2 : z.lvl === 'nuts2' ? 6 : z.lvl === 'country' ? 4.1 : 8;
+  if (z.k === 'ES300') { map.fitBounds(bbox(z), {padding:PAD, maxZoom:8.6, duration:1100}); return; }
+  map.fitBounds(bbox(z), {padding:PAD, maxZoom:zr, duration:1100});
+}
+function select(k, fly = true){
+  const z = Z[k]; if (!z) return;
+  st.sel = k; st.his = k; st.inv = k;
+  const reg = z.cc === 'US' ? 'us' : 'eu';
+  if (reg !== st.reg) setRegion(reg, false);
+  if (map && map.isStyleLoaded() && z.src) {
+    if (selRef) map.setFeatureState(selRef, {sel:false});
+    selRef = {source:z.src, id:z.id}; map.setFeatureState(selRef, {sel:true});
+    if (fly) flyTo(z);
+  }
+  panel(z); trail(z); kpis();
+}
+function goMadrid(){ map.flyTo({center:[-3.69, 40.425], zoom:11.6, duration:1600}); map.once('moveend', () => select('MAD041', false)); }
+function setRegion(r, fit = true){
+  st.reg = r; $$('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.r === r));
+  if (map && map.getLayer('st')) {
+    for (const s of Object.keys(DATA)) for (const x of ['', '-l', '-h']) map.setLayoutProperty(s + x, 'visibility', GROUPS[r].includes(s) ? 'visible' : 'none');
+    if (fit) map.fitBounds(r === 'us' ? [[-125,24.5],[-66.5,49.5]] : [[-11,35],[31,62]], {padding:{top:120, bottom:60, left:40, right:420}, duration:1100});
+  }
+  if (fit) select(r === 'us' ? 'US-12' : 'ES', false);
+  $('#jump').innerHTML = 'Go to&nbsp; ' + (r === 'us' ? [['New York','36061'],['Miami','12086'],['Los Angeles','06037'],['Austin','48453'],['Chicago','17031']] : [['Madrid by neighbourhood','mad'],['Barcelona','ES511'],['Lisbon','PT170'],['Paris','FR101'],['Milan','ITC4C']])
+    .map(([l, k]) => `<button data-k="${k}">${l}</button>`).join('');
+  $$('#jump button').forEach(b => b.onclick = () => b.dataset.k === 'mad' ? goMadrid() : select(b.dataset.k, true));
+  legend(); kpis();
+}
+function trail(z){
+  const chain = []; let p = z; while (p) { chain.unshift(p); p = Z[p.parent]; }
+  if (z.cc !== 'US') chain.unshift({k:'EU', n:'Europe'});
+  $('#trail').innerHTML = chain.map((c, i) => i === chain.length - 1 ? `<b>${short(c)}</b>` : `<button data-k="${c.k}">${short(c)}</button>`).join('<span class="sep">/</span>');
+  $$('#trail button').forEach(b => b.onclick = () => b.dataset.k === 'EU' ? setRegion('eu', true) : b.dataset.k === 'US' ? setRegion('us', true) : select(b.dataset.k, true));
+}
+function legend(){
+  const m = M.find(x => x.k === st.metric), s = activeSrc(), z0 = all.find(z => z.src === s);
+  const lvl = {st:'by state', us:'by county', eu0:'by country', eu2:'by region', eu3:'by province', mad:'Madrid, by neighbourhood'}[s];
+  let h = `<p class="t">${m.t(z0)} <span>${lvl}</span></p>`;
+  if (m.kind === 'lvl') { const B = BINS[s] || [];
+    h += `<div class="bar">${RAMP.map(c => `<i style="background:${c}"></i>`).join('')}</div><div class="ticks">${[0, 3, 6].map(i => `<span style="left:${(i+1)/8*100}%">${m.f(z0, B[i])}</span>`).join('')}</div>`;
+  } else { const T = m.kind === 'chg' ? DIV : PK;
+    h += `<div class="bar">${T.map(t => `<i style="background:${t[2]}"></i>`).join('')}</div><div class="ticks">${m.kind === 'chg' ? '<span style="left:12.5%">−10%</span><span style="left:50%">0</span><span style="left:87.5%">+10%</span>' : '<span style="left:8%">−30%</span><span style="left:58%">−10%</span><span style="left:92%">Peak</span>'}</div>`; }
+  $('#legend').innerHTML = h;
+  $('#mapsrc').textContent = (st.reg === 'us' ? 'In the build: Zillow, Redfin, FHFA and the Census, monthly. ' : 'In the build: national statistics offices and land registries, Eurostat. ') + 'Map: © OpenStreetMap contributors, OpenFreeMap. Figures here invented.';
+}
+function kpis(){
+  const sel = Z[st.sel], n = st.reg === 'us' ? Z.US : Z[sel && sel.cc !== 'US' ? sel.cc : 'ES'];
+  const m = S(n), r = rateAt(n.cc, NOW), pay = loanPay(m.home*.8, r, n.cc === 'US' ? 30 : 25)*12 / m.inc;
+  const pool = all.filter(z => (st.reg === 'us' ? z.lvl === 'county' : z.cc === n.cc && z.lvl === 'nuts3'));
+  const falling = pool.filter(z => S(z).ch1 < 0).length / pool.length;
+  $('#kpis').innerHTML = [
+    [`${short(n)}, typical home`, compact(n, m.home), `${money(n, m.price)} ${per(n)}, median`],
+    ['Price change, 1 year', chg(m.ch1), `${sgn(m.ch5)} over 5 years`],
+    ['Mortgage rate', fN(r, 2) + '%', n.cc === 'US' ? '30-year fixed, Freddie Mac' : 'New home loans, ECB'],
+    ['Payment, share of income', fN(pay*100) + '%', 'Typical home, 80% borrowed'],
+    [`${st.reg === 'us' ? 'Counties' : 'Provinces'} where prices fell`, fN(falling*100) + '%', `Of ${pool.length}, over the last year`],
+  ].map(([a, b, c]) => `<div><small>${a}</small><b>${b}</b><span>${c}</span></div>`).join('');
+}
+
+/* ================= charts ================= */
+function svgEl(el, H){ el.innerHTML = ''; const W = Math.max(260, el.clientWidth || 600); const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', `0 0 ${W} ${H}`); s.setAttribute('height', H); el.append(s); return [s, W]; }
+function nice(lo, hi, n = 5){ const span = hi - lo || 1, step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0))), step = [1,2,2.5,5,10].map(x => x*mag).find(x => x >= step0);
+  const a = Math.floor(lo/step)*step, b = Math.ceil(hi/step)*step, t = []; for (let v = a; v <= b + 1e-9; v += step) t.push(+v.toFixed(10)); return t; }
+function lineChart(el, o){
+  const H = o.h || 300, [svg, W] = svgEl(el, H), pad = {l:o.padl || 52, r:o.padr || 14, t:14, b:26};
+  const vals = o.series.flatMap(s => s.v).filter(isFinite); let lo = Math.min(...vals), hi = Math.max(...vals);
+  const T = nice(lo - (hi-lo)*.04, hi + (hi-lo)*.04, o.ticks || 5); lo = T[0]; hi = T[T.length-1];
+  const X = i => pad.l + i/(N-1)*(W - pad.l - pad.r), Y = v => pad.t + (1 - (v - lo)/(hi - lo))*(H - pad.t - pad.b), Xt = t => X((t - 2000)*4);
+  let g = '<defs>' + o.series.map((s, i) => `<linearGradient id="${el.id}-g${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${s.c}" stop-opacity=".3"/><stop offset="1" stop-color="${s.c}" stop-opacity="0"/></linearGradient>`).join('') + '</defs>';
+  (o.bands || []).forEach(([a, b, l], i) => { g += `<rect x="${Xt(a)}" y="${pad.t}" width="${Xt(b) - Xt(a)}" height="${H - pad.t - pad.b}" fill="rgba(242,243,243,.035)"/>` + (o.bandLabels === false ? '' : `<text x="${Xt(a) + 6}" y="${pad.t + 13 + (i % 2)*13}" style="fill:#6f7579">${l}</text>`); });
+  T.forEach(v => { g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(242,243,243,${v === o.ref ? .28 : .07})"/><text x="${pad.l - 8}" y="${Y(v) + 3.5}" text-anchor="end">${o.yf(v)}</text>`; });
+  const step = W < 420 ? 10 : W < 700 ? 5 : 2;
+  for (let y = 2000; y <= 2026; y += step) g += `<text x="${Xt(y)}" y="${H - 6}" text-anchor="middle">${y}</text>`;
+  (o.refs || []).forEach(([v, l]) => { if (v > lo && v < hi) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(242,243,243,.35)" stroke-dasharray="3 4"/><text x="${W - pad.r}" y="${Y(v) - 5}" text-anchor="end">${l}</text>`; });
+  o.series.forEach((s, i) => {
+    const d = s.v.map((v, k) => (k ? 'L' : 'M') + X(k).toFixed(1) + ' ' + Y(v).toFixed(1)).join('');
+    if (s.area) g += `<path d="${d}L${X(N-1)} ${Y(lo)}L${X(0)} ${Y(lo)}Z" fill="url(#${el.id}-g${i})"/>`;
+    g += `<path d="${d}" fill="none" stroke="${s.c}" stroke-width="${s.w || 1.6}" stroke-dasharray="${s.dash || ''}" stroke-linejoin="round"/>`;
+  });
+  (o.marks || []).forEach(([i, l]) => { const v = o.series[0].v[i]; g += `<circle cx="${X(i)}" cy="${Y(v)}" r="4" fill="#000" stroke="#fff" stroke-width="1.5"/><text x="${X(i)}" y="${Y(v) - 10}" text-anchor="middle" style="fill:#e6e8e9;font-weight:600">${l}</text>`; });
+  if (o.ends) { const E = o.series.map((s, i) => ({i, y:Y(s.v[N-1])})).sort((a, b) => a.y - b.y); for (let j = 1; j < E.length; j++) if (E[j].y - E[j-1].y < 28) E[j].y = E[j-1].y + 28;
+    E.forEach(e => { const s = o.series[e.i]; g += `<circle cx="${X(N-1)}" cy="${Y(s.v[N-1])}" r="3.4" fill="${s.c}"/><text x="${X(N-1) + 12}" y="${e.y - 1}" style="fill:${s.c};font-weight:600;font-size:11.5px">${s.name}</text><text x="${X(N-1) + 12}" y="${e.y + 12}">${o.yf(s.v[N-1])}</text>`; }); }
+  g += `<line class="xh" y1="${pad.t}" y2="${H - pad.b}" stroke="rgba(242,243,243,.45)" style="display:none"/>` + o.series.map((s, i) => `<circle class="xd" data-i="${i}" r="4" fill="${s.c}" stroke="#000" stroke-width="1.5" style="display:none"/>`).join('');
+  g += `<rect x="${pad.l}" y="${pad.t}" width="${W - pad.l - pad.r}" height="${H - pad.t - pad.b}" fill="transparent" class="hit"/>`;
+  svg.innerHTML = g;
+  const tip = document.createElement('div'); tip.className = 'ctip'; el.append(tip);
+  const hit = svg.querySelector('.hit'), xh = svg.querySelector('.xh'), xd = svg.querySelectorAll('.xd');
+  hit.addEventListener('mousemove', e => {
+    const r = svg.getBoundingClientRect(), x = (e.clientX - r.left) * W / r.width, i = Math.max(0, Math.min(N-1, Math.round((x - pad.l)/(W - pad.l - pad.r)*(N-1))));
+    xh.setAttribute('x1', X(i)); xh.setAttribute('x2', X(i)); xh.style.display = '';
+    xd.forEach(c => { const s = o.series[+c.dataset.i]; c.setAttribute('cx', X(i)); c.setAttribute('cy', Y(s.v[i])); c.style.display = ''; });
+    tip.innerHTML = `<b>${qlab(Q[i])}</b>` + o.series.filter(s => s.name).map(s => `<p class="r"><span><i style="background:${s.c}"></i>${s.name}</span><span>${o.tf ? o.tf(s.v[i]) : o.yf(s.v[i])}</span></p>`).join('');
+    tip.style.display = 'block'; const px = X(i) * r.width / W; tip.style.left = (px > r.width*.55 ? px - tip.offsetWidth - 14 : px + 14) + 'px'; tip.style.top = '8px';
+  });
+  hit.addEventListener('mouseleave', () => { xh.style.display = 'none'; xd.forEach(c => c.style.display = 'none'); tip.style.display = 'none'; });
+}
+function peersOf(z){ return all.filter(x => x.lvl === z.lvl && (['county','state','country','hood'].includes(z.lvl) || x.cc === z.cc)); }
+function histo(el, z){
+  const peers = peersOf(z), H = 78, [svg, W] = svgEl(el, H), v = peers.map(x => Math.log(S(x).price)), lo = Math.min(...v), hi = Math.max(...v), nb = 30, b = Array(nb).fill(0);
+  v.forEach(x => b[Math.min(nb-1, Math.floor((x - lo)/(hi - lo + 1e-9)*nb))]++); const mx = Math.max(...b), bw = W/nb;
+  const zi = Math.max(1, Math.min(W - 1, (Math.log(S(z).price) - lo)/(hi - lo + 1e-9)*W));
+  let g = b.map((c, i) => `<rect x="${i*bw + .5}" y="${H - 18 - c/mx*(H - 32)}" width="${bw - 1}" height="${c/mx*(H - 32)}" fill="${RAMP[Math.min(7, Math.floor(i/nb*8))]}"/>`).join('');
+  g += `<line x1="${zi}" x2="${zi}" y1="10" y2="${H - 16}" stroke="#fff" stroke-width="1.5"/><text x="${zi}" y="8" text-anchor="${zi > W*.75 ? 'end' : zi < W*.25 ? 'start' : 'middle'}" style="fill:#fff;font-weight:600">${short(z)}</text>`;
+  g += `<text x="0" y="${H - 3}">${money(z, Math.exp(lo))}</text><text x="${W}" y="${H - 3}" text-anchor="end">${money(z, Math.exp(hi))} ${per(z)}</text>`;
+  svg.innerHTML = g;
+  return {n:peers.length, cheaper:peers.filter(x => S(x).price > S(z).price).length / peers.length};
+}
+
+/* ================= panel ================= */
+function panel(z){
+  const m = S(z), nat = natOf(z), inC = st.cmp.includes(z.k), hasNat = nat && nat !== z;
+  const peerWord = {county:'US counties', state:'US states', country:'countries', nuts2:`regions of ${CC[z.cc]}`, nuts3:`provinces of ${CC[z.cc]}`, hood:'Madrid neighbourhoods'}[z.lvl];
+  $('#panel').innerHTML = `
+    <p class="zl">${LV[z.lvl]} · ${ctx(z)}</p>
+    <h2 class="zn">${z.n}</h2>
+    <div class="zp"><b>${money(z, m.price)}</b><small>${per(z)}${z.agg ? ', median' : ''}</small></div>
+    <p class="zc"><span>${chg(m.ch1)}<em>1 year</em></span><span>${chg(m.ch5)}<em>5 years</em></span><span>${m.peak > -0.0005 ? 'At its peak' : chg(m.peak) + '<em>from peak</em>'}</span></p>
+    <p class="sub"><span>Price ${per(z)} since 2000</span></p>
+    <div class="ch" id="c-zone"></div>
+    <p class="key"><span><i style="background:#f2f3f3"></i>${short(z)}</span>${hasNat ? `<span><i class="d"></i>${short(nat)}</span>` : ''}</p>
+    <p class="sub"><span>The numbers</span></p>
+    <div class="grid4">
+      <div><small>Typical home</small><b>${compact(z, m.home)}</b><em>${fN(m.size)} ${z.cc === 'US' ? 'sq ft' : 'm²'}</em></div>
+      <div><small>Typical rent</small><b>${money(z, m.rentMo)}</b><em>a month</em></div>
+      <div><small>Gross yield</small><b>${fN(m.yld, 1)}%</b><em>${hasNat ? `${fN(S(nat).yld, 1)}% in ${short(nat)}` : 'a year'}</em></div>
+      <div><small>Price to income</small><b>${fN(m.pti, 1)}x</b><em>${hasNat ? `${fN(S(nat).pti, 1)}x in ${short(nat)}` : 'typical home'}</em></div>
+      <div><small>Household income</small><b>${compact(z, m.inc)}</b><em>median, a year</em></div>
+      <div><small>Highest price</small><b>${qlab(m.pkQ)}</b><em>${m.peak > -0.0005 ? 'that is now' : sgn(m.peak) + ' since'}</em></div>
+    </div>
+    ${z.lvl !== 'nation' ? `<p class="sub"><span>Against the other ${peerWord}</span><span id="pct"></span></p><div class="ch" id="c-dist"></div>` : ''}
+    ${z.agg && z.kids.length ? `<p class="sub"><span>Inside ${short(z)}, by price</span><span>${z.kids.length} areas</span></p><div id="kids"></div>` : ''}
+    <div class="acts">
+      ${z.k === 'ES300' ? '<button class="btn solid" data-a="mad">Madrid by neighbourhood</button>' : ''}
+      <button class="btn" data-a="cmp">${inC ? 'In the comparison' : 'Compare +'}</button>
+      <button class="btn" data-a="his">History</button>
+      <button class="btn" data-a="inv">Run the numbers</button>
+    </div>`;
+  lineChart($('#c-zone'), {h:150, padl:46, ticks:3, yf:v => compact(z, v), series:[{v:series(z), c:'#f2f3f3', w:1.8, area:true, name:short(z)}, ...(hasNat ? [{v:series(nat), c:'#8d9396', w:1.1, dash:'4 3', name:short(nat)}] : [])]});
+  if ($('#c-dist')) { const h = histo($('#c-dist'), z); $('#pct').textContent = h.cheaper === 0 ? `Dearest of ${h.n}` : h.cheaper > .995 ? `Cheapest of ${h.n}` : `Cheaper than ${fN(h.cheaper*100)}%`; }
+  if (z.agg && z.kids.length) {
+    const ks = z.kids.map(k => Z[k]).sort((a, b) => S(b).price - S(a).price), mx = S(ks[0]).price;
+    const show = ks.length > 10 ? [...ks.slice(0, 5), null, ...ks.slice(-4)] : ks;
+    $('#kids').innerHTML = show.map(k => k ? `<button data-k="${k.k}" style="display:grid;grid-template-columns:minmax(0,1fr) 90px 70px;gap:10px;width:100%;align-items:center;padding:5px 0;font-size:.8125rem;text-align:left"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${short(k)}</span><span style="height:6px;background:rgba(242,243,243,.08)"><i style="display:block;height:100%;width:${S(k).price/mx*100}%;background:${st.metric === 'price' ? k.f.properties.c : '#8d9396'}"></i></span><span style="text-align:right;font-variant-numeric:tabular-nums">${money(k, S(k).price)}</span></button>` : '<p style="font-size:.75rem;color:var(--ink-3);padding:2px 0">…</p>').join('');
+    $$('#kids button').forEach(b => b.onclick = () => select(b.dataset.k, true));
+  }
+  $$('#panel [data-a]').forEach(b => b.onclick = () => { const a = b.dataset.a;
+    if (a === 'mad') goMadrid();
+    if (a === 'cmp') { if (!st.cmp.includes(z.k)) { st.cmp.push(z.k); if (st.cmp.length > 4) st.cmp.shift(); } tab('cmp'); }
+    if (a === 'his') tab('his'); if (a === 'inv') tab('inv'); });
+}
+
+/* ================= all areas ================= */
+const TL = {us:[['main','Main cities'],['state','States'],['county','Counties']], eu:[['main','Main cities'],['country','Countries'],['nuts2','Regions'],['nuts3','Provinces'],['hood','Madrid neighbourhoods']]};
+function tabRows(){
+  let rows = all.filter(z => (st.reg === 'us') === (z.cc === 'US'));
+  rows = st.tlevel === 'main' ? rows.filter(z => MAIN.has(z.k)) : rows.filter(z => z.lvl === st.tlevel);
+  if (st.reg === 'eu' && st.tcc && !['country','hood'].includes(st.tlevel)) rows = rows.filter(z => z.cc === st.tcc);
+  if (st.tq) { const q = norm(st.tq); rows = rows.filter(z => norm(z.n + ' ' + ctx(z)).includes(q)); }
+  const key = st.tsort, val = z => key === 'n' ? short(z) : key === 'ctx' ? ctx(z) : key === 'price' || key === 'rent' ? (st.reg === 'us' ? S(z)[key] : eur(z, S(z)[key])) : S(z)[key];
+  rows.sort((a, b) => { const A = val(a), B = val(b); return (typeof A === 'string' ? A.localeCompare(B) : A - B) * st.tdir; });
+  return rows;
+}
+function spk(z){ const s = series(z).slice(-41), lo = Math.min(...s), hi = Math.max(...s), W = 110, H = 24, Y = v => H - 3 - (v - lo)/(hi - lo || 1)*(H - 6);
+  const d = s.map((v, i) => (i ? 'L' : 'M') + (i/(s.length-1)*(W - 4)).toFixed(1) + ' ' + Y(v).toFixed(1)).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="display:block;margin-left:auto;overflow:visible"><path d="${d}" fill="none" stroke="#a3a8aa" stroke-width="1.2"/><circle cx="${W - 4}" cy="${Y(s[s.length-1])}" r="2.4" fill="${S(z).ch1 >= 0 ? '#1fd27a' : '#ff4b52'}"/></svg>`; }
+function tabDraw(){
+  const r = st.reg, us = r === 'us';
+  $('#tlevel').innerHTML = TL[r].map(([k, l]) => `<button aria-pressed="${st.tlevel === k}" data-l="${k}">${l}</button>`).join('');
+  $$('#tlevel button').forEach(b => b.onclick = () => { st.tlevel = b.dataset.l; st.tn = 40; tabDraw(); });
+  $('#tcountry').style.display = !us && !['country','hood'].includes(st.tlevel) ? '' : 'none';
+  const rows = tabRows();
+  const C = [['n','Area',''], ['ctx','Within',''], ['price','Price', us ? '$ per sq ft' : '€ per m²'], ['rent','Rent', us ? '$ per sq ft, a month' : '€ per m², a month'], ['yld','Gross yield','%'],
+    ['pti','Price to income','times'], ['ch1','1 year','change'], ['ch5','5 years','change'], ['peak','From peak','change'], ['spk','Since 2016','']];
+  $('#dt').innerHTML = `<thead><tr>${C.map(([k, l, u]) => `<th data-k="${k}" class="${k === 'spk' ? 'nosort' : ''}" ${st.tsort === k ? `aria-sort="${st.tdir > 0 ? 'ascending' : 'descending'}"` : ''}>${l}${u ? `<small>${u}</small>` : ''}</th>`).join('')}</tr></thead>
+  <tbody>${rows.slice(0, st.tn).map((z, i) => { const m = S(z), pr = us ? m.price : eur(z, m.price), rn = us ? m.rent : eur(z, m.rent);
+    return `<tr data-k="${z.k}"><td><span class="rk">${i + 1}</span>${short(z)}</td><td>${z.lvl === 'state' || z.lvl === 'country' ? LV[z.lvl] : ctx(z)}</td><td>${fN(pr)}</td><td>${fN(rn, 2)}</td>
+      <td>${fN(m.yld, 1)}</td><td>${fN(m.pti, 1)}</td><td class="${cls(m.ch1)}">${sgn(m.ch1)}</td><td class="${cls(m.ch5)}">${sgn(m.ch5)}</td>
+      <td class="${m.peak > -0.0005 ? '' : 'dn'}">${m.peak > -0.0005 ? 'At peak' : sgn(m.peak)}</td><td class="spk">${spk(z)}</td></tr>`; }).join('')}</tbody>`;
+  $('#tcount').textContent = `Showing ${Math.min(st.tn, rows.length)} of ${rows.length}. Click an area to see it on the map.`;
+  $('#tmore').style.display = rows.length > st.tn ? '' : 'none';
+  $$('#dt th[data-k]').forEach(th => th.onclick = () => { const k = th.dataset.k; if (k === 'spk') return; if (st.tsort === k) st.tdir *= -1; else { st.tsort = k; st.tdir = ['n','ctx','pti','price','rent','peak'].includes(k) ? 1 : -1; } tabDraw(); });
+  $$('#dt tbody tr').forEach(tr => tr.onclick = () => { tab('map'); select(tr.dataset.k, true); window.scrollTo({top:0, behavior:'smooth'}); });
+}
+$('#tmore').onclick = () => { st.tn += 40; tabDraw(); };
+$('#tsearch').oninput = e => { st.tq = e.target.value; st.tn = 40; tabDraw(); };
+$('#tcountry').innerHTML = '<option value="">Every country</option>' + Object.keys(CC).filter(c => c !== 'US' && Z[c]).sort((a, b) => CC[a].localeCompare(CC[b])).map(c => `<option value="${c}">${CC[c]}</option>`).join('');
+$('#tcountry').onchange = e => { st.tcc = e.target.value; st.tn = 40; tabDraw(); };
+
+/* ================= compare ================= */
+function cmpDraw(){
+  const zs = st.cmp.map(k => Z[k]).filter(Boolean);
+  $('#cmpzones').innerHTML = zs.map((z, i) => `<span class="cz"><i style="background:${COLS[i]}"></i>${short(z)} <small>${ctx(z)}</small><button data-x="${z.k}" aria-label="Remove ${z.n}">×</button></span>`).join('');
+  $$('#cmpzones [data-x]').forEach(b => b.onclick = () => { st.cmp = st.cmp.filter(k => k !== b.dataset.x); cmpDraw(); });
+  $('#rebase').innerHTML = [2000, 2007, 2015, 2020].map(y => `<button aria-pressed="${st.base === y}" data-y="${y}">${y} = 100</button>`).join('');
+  $$('#rebase button').forEach(b => b.onclick = () => { st.base = +b.dataset.y; cmpDraw(); });
+  if (!zs.length) { $('#c-idx').innerHTML = ''; $('#c-sc').innerHTML = ''; $('#cmptable').innerHTML = ''; $('#cmpread').textContent = 'Add an area to compare.'; return; }
+  const bi = (st.base - 2000)*4;
+  lineChart($('#c-idx'), {h:360, padl:40, padr:120, ends:true, ref:100, yf:v => fN(v), series:zs.map((z, i) => ({v:series(z).map(v => v/series(z)[bi]*100), c:COLS[i], w:i ? 1.7 : 2.2, name:short(z)}))});
+  scatter($('#c-sc'), zs);
+  const R = [
+    ['g','Price'],
+    ['Price per m²', z => eur(z, S(z).price), v => '€' + fN(v), -1],
+    ['Typical home', z => eur(z, S(z).home) / (z.cc === 'US' ? SQFT_M2 : 1), v => '€' + fN(v/1000) + 'k', -1],
+    ['g','Rent and income'],
+    ['Rent per m², a month', z => eur(z, S(z).rent), v => '€' + fN(v, 1), 0],
+    ['Gross yield', z => S(z).yld, v => fN(v, 1) + '%', 1],
+    ['Price to income', z => S(z).pti, v => fN(v, 1) + 'x', -1],
+    ['Mortgage payment, share of income', z => loanPay(S(z).home*.8, rateAt(z.cc, NOW), z.cc === 'US' ? 30 : 25)*12/S(z).inc*100, v => fN(v) + '%', -1],
+    ['g','Change'],
+    ['1 year', z => S(z).ch1, v => chg(v), 0], ['5 years', z => S(z).ch5, v => chg(v), 0],
+    ['From its peak', z => S(z).peak, v => v > -0.0005 ? 'At peak' : chg(v), 0],
+    ['Since 2000, after inflation', z => series(z)[N-1]/series(z)[0]/(CPI(z.cc)(NOW)/CPI(z.cc)(2000)) - 1, v => chg(v, 0), 0],
+  ];
+  $('#cmptable').innerHTML = `<thead><tr><th></th>${zs.map((z, i) => `<th><b><i style="background:${COLS[i]}"></i>${short(z)}</b>${ctx(z)}</th>`).join('')}</tr></thead><tbody>${R.map(r => {
+    if (r[0] === 'g') return `<tr class="g"><td colspan="${zs.length + 1}">${r[1]}</td></tr>`;
+    const v = zs.map(r[1]), best = r[3] && zs.length > 1 ? v.indexOf(r[3] > 0 ? Math.max(...v) : Math.min(...v)) : -1;
+    return `<tr><td>${r[0]}</td>${v.map((x, i) => `<td class="${i === best ? 'best' : ''}">${r[2](x)}</td>`).join('')}</tr>`; }).join('')}</tbody>`;
+  if (zs.length > 1) { const a = [...zs].sort((x, y) => S(x).pti - S(y).pti), b = [...zs].sort((x, y) => S(y).yld - S(x).yld);
+    $('#cmpread').innerHTML = `Against what households earn, <b>${short(a[0])}</b> is the cheapest of these at ${fN(S(a[0]).pti, 1)} times income, and <b>${short(a[a.length-1])}</b> the dearest at ${fN(S(a[a.length-1]).pti, 1)}x. The rent pays most in <b>${short(b[0])}</b>, ${fN(S(b[0]).yld, 1)}% a year before costs.`; }
+  else $('#cmpread').textContent = 'Add a second area to compare.';
+}
+function scatter(el, zs){
+  const H = 360, [svg, W] = svgEl(el, H), pad = {l:40, r:14, t:14, b:38};
+  const pool = all.filter(z => MAIN.has(z.k) || zs.includes(z));
+  const xs = pool.map(z => S(z).pti), ys = pool.map(z => S(z).yld);
+  const TX = nice(Math.min(...xs)*.9, Math.max(...xs)*1.05, 5), TY = nice(Math.min(...ys)*.9, Math.max(...ys)*1.05, 5);
+  const X = v => pad.l + (v - TX[0])/(TX[TX.length-1] - TX[0])*(W - pad.l - pad.r), Y = v => pad.t + (1 - (v - TY[0])/(TY[TY.length-1] - TY[0]))*(H - pad.t - pad.b);
+  const mx = median(xs), my = median(ys);
+  let g = `<rect x="${pad.l}" y="${pad.t}" width="${X(mx) - pad.l}" height="${Y(my) - pad.t}" fill="rgba(31,210,122,.05)"/>`;
+  TX.forEach(v => g += `<line x1="${X(v)}" x2="${X(v)}" y1="${pad.t}" y2="${H - pad.b}" stroke="rgba(242,243,243,.06)"/><text x="${X(v)}" y="${H - pad.b + 15}" text-anchor="middle">${fN(v)}x</text>`);
+  TY.forEach(v => g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(242,243,243,.06)"/><text x="${pad.l - 6}" y="${Y(v) + 3.5}" text-anchor="end">${fN(v)}%</text>`);
+  g += `<line x1="${X(mx)}" x2="${X(mx)}" y1="${pad.t}" y2="${H - pad.b}" stroke="rgba(242,243,243,.3)" stroke-dasharray="3 4"/><line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(my)}" y2="${Y(my)}" stroke="rgba(242,243,243,.3)" stroke-dasharray="3 4"/>`;
+  g += `<text x="${pad.l + 8}" y="${pad.t + 14}" style="fill:#d9dcdd;font-weight:600">Cheaper, more rent</text><text x="${W - pad.r - 6}" y="${H - pad.b - 8}" text-anchor="end" style="fill:#d9dcdd;font-weight:600">Dearer, less rent</text>`;
+  g += `<text x="${(W + pad.l)/2}" y="${H - 3}" text-anchor="middle">Price to income →</text><text x="${pad.l + 8}" y="${pad.t + 28}" style="fill:#6f7579">↑ Gross yield</text>`;
+  pool.filter(z => !zs.includes(z)).forEach(z => g += `<circle cx="${X(S(z).pti)}" cy="${Y(S(z).yld)}" r="3.4" fill="rgba(242,243,243,.3)" data-k="${z.k}"/>`);
+  zs.forEach((z, i) => { const x = X(S(z).pti), y = Y(S(z).yld); g += `<circle cx="${x}" cy="${y}" r="6.5" fill="${COLS[i]}" stroke="#000" stroke-width="1.5"/><text x="${x + (x > W*.7 ? -11 : 11)}" y="${y + 4}" text-anchor="${x > W*.7 ? 'end' : 'start'}" style="fill:${COLS[i]};font-weight:600;font-size:11.5px">${short(z)}</text>`; });
+  svg.innerHTML = g;
+  const tip = document.createElement('div'); tip.className = 'ctip'; el.append(tip);
+  svg.querySelectorAll('circle[data-k]').forEach(c => { c.style.cursor = 'pointer';
+    c.onmouseenter = () => { const z = Z[c.dataset.k]; c.setAttribute('r', 5.5); c.setAttribute('fill', '#fff'); tip.innerHTML = `<b>${short(z)}</b><p class="r"><span>${ctx(z)}</span></p><p class="r"><span>Price to income</span><span>${fN(S(z).pti, 1)}x</span></p><p class="r"><span>Gross yield</span><span>${fN(S(z).yld, 1)}%</span></p><p class="r" style="color:var(--ink-3)"><span>Click to compare</span></p>`;
+      tip.style.display = 'block'; const r = svg.getBoundingClientRect(), px = +c.getAttribute('cx')*r.width/W, py = +c.getAttribute('cy')*r.height/H; tip.style.left = (px > r.width*.6 ? px - tip.offsetWidth - 12 : px + 12) + 'px'; tip.style.top = (py - 10) + 'px'; };
+    c.onmouseleave = () => { c.setAttribute('r', 3.4); c.setAttribute('fill', 'rgba(242,243,243,.3)'); tip.style.display = 'none'; };
+    c.onclick = () => { st.cmp.push(c.dataset.k); if (st.cmp.length > 4) st.cmp.shift(); cmpDraw(); }; });
+}
+
+/* ================= history ================= */
+function hisDraw(){
+  const z = Z[st.his] || Z[st.sel]; if (!z) return;
+  const zs = [...new Set([z.k, ...st.cmp])].map(k => Z[k]).filter(Boolean);
+  $('#hiszones').innerHTML = zs.map(x => `<button aria-pressed="${x.k === z.k}" data-k="${x.k}">${short(x)}</button>`).join('');
+  $$('#hiszones button').forEach(b => b.onclick = () => { st.his = b.dataset.k; hisDraw(); });
+  $$('#hisreal button').forEach(b => { b.setAttribute('aria-pressed', (b.dataset.v === 'real') === st.real); b.onclick = () => { st.real = b.dataset.v === 'real'; hisDraw(); }; });
+  const cpi = CPI(z.cc), adj = (v, t) => st.real ? v * cpi(NOW)/cpi(t) : v, nat = natOf(z), m = S(z), hasNat = nat && nat !== z;
+  const s = series(z).map((v, i) => adj(v, Q[i]));
+  const bands = z.cc === 'US' ? [[2007,2012,'Housing crash'],[2020.25,2022.5,'Pandemic boom'],[2022.5,NOW,'Rates up']] : [[2008,2014,'Crash and euro crisis'],[2020.25,2022.5,'Pandemic boom'],[2022.5,NOW,'Rates up']];
+  $('#histitle').textContent = `${z.n} since 2000`;
+  $('#hiscap').textContent = `Price ${per(z)}, ${st.real ? 'in today’s money' : 'in the money of each day'}, quarter by quarter${hasNat ? `, against ${short(nat)}` : ''}.`;
+  lineChart($('#c-his'), {h:340, padl:62, bands, yf:v => money(z, v), marks:[[m.pk0, 'Peak'], [m.tr, 'Low'], [N-1, 'Now']],
+    series:[{v:s, c:'#f2f3f3', w:2, area:true, name:short(z)}, ...(hasNat ? [{v:series(nat).map((v, i) => adj(v, Q[i])), c:'#8d9396', w:1.1, dash:'4 3', name:short(nat)}] : [])]});
+  const share = (zz, i) => loanPay(series(zz)[i]*S(zz).size*.8, rateAt(zz.cc, Q[i]), zz.cc === 'US' ? 30 : 25)*12 / (S(zz).inc / Math.pow(zz.cc === 'US' ? 1.03 : 1.022, NOW - Q[i])) * 100;
+  lineChart($('#c-aff'), {h:210, padl:62, bandLabels:false, refs:[[30, '30% of income']], yf:v => fN(v) + '%', tf:v => fN(v, 1) + '%', bands,
+    series:[{v:Q.map((_, i) => share(z, i)), c:'#f4cd62', w:1.8, area:true, name:short(z)}, ...(hasNat ? [{v:Q.map((_, i) => share(nat, i)), c:'#8d9396', w:1.1, dash:'4 3', name:short(nat)}] : [])]});
+  const incAt = t => m.inc / Math.pow(z.cc === 'US' ? 1.03 : 1.022, NOW - t);
+  const col = i => ({t:Q[i], raw:series(z)[i], real:series(z)[i]*cpi(NOW)/cpi(Q[i]), pti:series(z)[i]*m.size/incAt(Q[i]), r:rateAt(z.cc, Q[i]), sh:share(z, i), yld:m.yld*Math.pow(series(z)[N-1]/series(z)[i], .35)});
+  const C = [col(m.pk0), col(m.tr), col(N-1)];
+  const R = [['Price, money of the day', c => money(z, c.raw)], ['Price, today’s money', c => money(z, c.real)], ['Price to income', c => fN(c.pti, 1) + 'x'], ['Mortgage rate', c => fN(c.r, 1) + '%'], ['Payment, share of income', c => fN(c.sh) + '%'], ['Gross yield', c => fN(c.yld, 1) + '%']];
+  $('#histable').innerHTML = `<thead><tr><th></th><th><b>Peak</b>${qlab(C[0].t)}</th><th><b>Low</b>${qlab(C[1].t)}</th><th><b>Now</b>${qlab(C[2].t)}</th></tr></thead><tbody>${R.map(r => `<tr><td>${r[0]}</td>${C.map(c => `<td>${r[1](c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  $('#hisread').innerHTML = `<b>${short(z)}</b> is ${chg(C[2].raw/C[0].raw - 1, 0)} against its ${Math.floor(C[0].t)} peak in money of the day and ${chg(C[2].real/C[0].real - 1, 0)} after inflation. A mortgage on the typical home takes <b>${fN(C[2].sh)}%</b> of the typical income today, against ${fN(C[0].sh)}% at that peak and ${fN(C[1].sh)}% at the low.`;
+}
+
+/* ================= invest ================= */
+const OPTS = {
+  US:[['30-year fixed', 6.21, 30, 'Freddie Mac average'], ['15-year fixed', 5.44, 15, 'Freddie Mac average'], ['5/1 adjustable', 5.86, 30, 'Fixed 5 years, then yearly'], ['FHA, 3.5% down', 5.95, 30, 'Federal Housing Administration'], ['Cash', 0, 0, 'No loan']],
+  ES:[['Fixed, 25 years', 2.95, 25, 'Banco de España average'], ['Variable, Euribor + 0.79%', 3.00, 25, 'Reset yearly'], ['Mixed, 10 years fixed', 2.45, 25, 'Then Euribor + 0.90%'], ['Cash', 0, 0, 'No loan']],
+  UK:[['2-year fixed', 4.42, 25, 'Bank of England average'], ['5-year fixed', 4.28, 25, 'Bank of England average'], ['Tracker, Bank Rate + 0.5%', 4.25, 25, 'Moves with Bank Rate'], ['Cash', 0, 0, 'No loan']],
+  EU:[['Fixed over 10 years', 3.31, 25, 'ECB average'], ['Variable, Euribor + 1.0%', 3.21, 25, 'Reset yearly'], ['Cash', 0, 0, 'No loan']]};
+const BUY = {US:3, ES:10, FR:8, DE:10, PT:7.5, IT:9, NL:3, UK:4, IE:3, BE:12.5}, TAX = {US:1.1};
+function loanPay(L, r, yrs){ if (!yrs || !L) return 0; const i = r/1200, n = yrs*12; return i ? L*i/(1 - Math.pow(1+i, -n)) : L/n; }
+function bal(L, r, yrs, mo){ if (!yrs) return 0; const i = r/1200, P = loanPay(L, r, yrs); mo = Math.min(mo, yrs*12); return Math.max(0, i ? L*Math.pow(1+i, mo) - P*(Math.pow(1+i, mo) - 1)/i : L - P*mo); }
+function irr(cf){ const npv = r => cf.reduce((a, c, t) => a + c/Math.pow(1+r, t), 0); let lo = -.95, hi = 1; if (npv(lo)*npv(hi) > 0) return NaN; for (let k = 0; k < 90; k++) { const md = (lo+hi)/2; npv(lo)*npv(md) <= 0 ? hi = md : lo = md; } return (lo+hi)/2; }
 const num = id => parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')) || 0;
-function loanPay(L, r, yrs){ if (!yrs || !L) return 0; const i = r/100/12, n = yrs*12; return i ? L*i/(1 - Math.pow(1+i, -n)) : L/n; }
-function balance(L, r, yrs, months){ if (!yrs) return 0; const i = r/100/12, P = loanPay(L, r, yrs); return i ? L*Math.pow(1+i, months) - P*(Math.pow(1+i, months) - 1)/i : L - P*months; }
-function irr(cf){ let lo = -.99, hi = 1; const npv = r => cf.reduce((a, c, t) => a + c/Math.pow(1+r, t), 0); if (npv(lo)*npv(hi) > 0) return NaN; for (let k = 0; k < 80; k++) { const mid = (lo+hi)/2; (npv(lo)*npv(mid) <= 0) ? hi = mid : lo = mid; } return (lo+hi)/2; }
-function scenario(z, o){
-  const price = num('#iPrice'), rent = num('#iRent'), downPct = o[2] === 0 ? 100 : (o[0].startsWith('FHA') ? 3.5 : num('#iDown')), buy = num('#iBuy')/100,
-        run = num('#iRun')/100, vac = num('#iVac')/100, tax = num('#iTax')/100, hold = Math.max(1, Math.round(num('#iHold'))), rg = num('#iRg')/100, pg = num('#iPg')/100;
-  const L = price * (1 - downPct/100), P = loanPay(L, o[1], o[2]), cash0 = price*downPct/100 + price*buy;
-  const yr = t => { const R = rent*12*Math.pow(1+rg, t); return R*(1 - vac) - R*run - price*Math.pow(1+pg, t)*tax - P*12; };
-  const cf = [-cash0]; let eq = [];
-  for (let t = 0; t < hold; t++) cf.push(yr(t));
-  const sale = price*Math.pow(1+pg, hold)*.95 - balance(L, o[1], o[2], hold*12);
-  cf[hold] += sale;
-  let cum = 0; for (let t = 0; t <= hold; t++) { if (t) cum += yr(t-1); eq.push({t, own: price*Math.pow(1+pg, t) - balance(L, o[1], o[2], t*12), cum}); }
-  const noi = rent*12*(1 - vac - run) - price*tax;
-  const i1 = L * o[1]/100 / 12; // first month's interest, about
-  return {price, rent, L, P, cash0, cf1: yr(0)/12, gross: rent*12/price, net: noi/price, coc: yr(0)/cash0, irr: irr(cf), be: (P*12 + price*tax)/(12*(1 - vac - run)),
-          share: P*12/z.inc, i1, p1: P - i1, run: rent*run, vac: rent*vac, tax: price*tax/12, eq, downPct, total: P*o[2]*12 - L};
+function invFill(){ const z = Z[st.inv]; if (!z) return; const m = S(z);
+  $('#iPrice').value = Math.round(m.home/1000)*1000; $('#iRent').value = Math.round(m.rentMo/10)*10; $('#iBuy').value = BUY[z.cc] ?? 8; $('#iTax').value = TAX[z.cc] ?? .3;
+  $('#iPg').value = fN(Math.max(-2, Math.min(6, m.cagr10*100)), 1); $$('[data-cur]').forEach(e => e.textContent = cur(z).trim()); st.opt = 0; st.filled = z.k; }
+function scen(z, o){
+  const price = num('#iPrice'), rent = num('#iRent'), down = o[2] === 0 ? 100 : (/FHA/.test(o[0]) ? 3.5 : num('#iDown')), buy = num('#iBuy')/100, run = num('#iRun')/100, vac = num('#iVac')/100,
+        tax = num('#iTax')/100, hold = Math.max(1, Math.min(30, Math.round(num('#iHold')))), rg = num('#iRg')/100, pg = num('#iPg')/100;
+  const L = price*(1 - down/100), P = loanPay(L, o[1], o[2]), cash0 = price*down/100 + price*buy;
+  const yr = t => { const R = rent*12*Math.pow(1+rg, t); return R*(1 - vac - run) - price*Math.pow(1+pg, t)*tax - P*12*(t < o[2] ? 1 : 0); };
+  const cfs = [], cf = [-cash0], eq = [];
+  for (let t = 0; t < hold; t++) { cfs.push(yr(t)); cf.push(yr(t)); }
+  cf[hold] += price*Math.pow(1+pg, hold)*.95 - bal(L, o[1], o[2], hold*12);
+  for (let t = 0; t <= hold; t++) { const v = price*Math.pow(1+pg, t), b = bal(L, o[1], o[2], t*12); eq.push({v, b, own:v - b}); }
+  const i1 = L*o[1]/1200;
+  return {price, rent, L, P, cash0, down, cf1:yr(0)/12, gross:rent*12/price, net:(rent*12*(1 - vac - run) - price*tax)/price, coc:yr(0)/cash0, irr:irr(cf),
+    be:(P*12 + price*tax)/(12*(1 - vac - run)), i1, p1:Math.max(0, P - i1), run:rent*run, vac:rent*vac, tax:price*tax/12, cfs, eq, hold, total:o[2] ? P*o[2]*12 - L : 0};
 }
 function invDraw(){
-  const z = Z[state.inv]; if (!z) return;
-  const O = optsFor(z);
-  $('#invzone').innerHTML = `${z.n} <span class="mut">· ${where(z)}</span>`;
-  const runs = O.map(o => scenario(z, o));
-  $('#opts').innerHTML = `<thead><tr><th>Option</th><th>Rate</th><th>A month</th><th>Total interest</th><th>Cash on cash</th></tr></thead><tbody>${O.map((o, i) => { const r = runs[i];
-    return `<tr data-i="${i}" class="${i === state.opt ? 'on' : ''}"><td>${o[0]}<small>${o[3]}</small></td><td>${o[2] ? fmtN(o[1], 2) + '%' : '—'}</td><td>${o[2] ? money(z, r.P) : '—'}</td><td>${o[2] ? big(z, r.total) : '—'}</td><td><span class="${cls(r.coc)}">${sgn(r.coc)}</span></td></tr>`; }).join('')}</tbody>`;
-  $('#opts').querySelectorAll('tr[data-i]').forEach(tr => tr.onclick = () => { state.opt = +tr.dataset.i; invDraw(); });
-  $('#optsrc').textContent = z.cc === 'US' ? 'Freddie Mac Primary Mortgage Market Survey, week to 3 Dec 2026 (invented for the mock).' : z.cc === 'ES' ? 'Banco de España, October 2026; Euribor, November 2026 (invented for the mock).' : 'ECB statistics on new loans for house purchase, October 2026 (invented for the mock).';
-  const o = O[state.opt], r = runs[state.opt];
-  $('#invcap').textContent = `${o[0]}${o[2] ? `, ${fmtN(o[1], 2)}% over ${o[2]} years, ${fmtN(r.downPct, 1)}% down` : ''}.`;
-  const out = [
-    ['Cash needed', big(z, r.cash0), 'Down payment and buying costs'],
-    ['Payment a month', o[2] ? money(z, r.P) : '—', o[2] ? `On a loan of ${big(z, r.L)}` : 'No loan'],
-    ['Left over a month', `<span class="${cls(r.cf1)}">${r.cf1 >= 0 ? '+' : '−'}${money(z, Math.abs(r.cf1))}</span>`, 'After the loan and costs, year 1'],
-    ['Gross yield', fmtN(r.gross*100, 1) + '%', 'A year’s rent over price'],
-    ['Net yield', fmtN(r.net*100, 1) + '%', 'After costs, before the loan'],
-    ['Cash on cash', `<span class="${cls(r.coc)}">${sgn(r.coc)}</span>`, 'Year 1, on the cash put in'],
-    ['Return a year', isNaN(r.irr) ? '—' : `<span class="${cls(r.irr)}">${sgn(r.irr)}</span>`, `Over ${Math.round(num('#iHold'))} years, with the sale`],
-    ['Rent to break even', money(z, r.be), 'A month, with the loan'],
-    ['Payment, share of local income', o[2] ? fmtN(r.share*100) + '%' : '—', 'Typical household income'],
-  ];
-  $('#outs').innerHTML = out.map(([l, v, s]) => `<div><small>${l}</small><b>${v}</b><span class="s">${s}</span></div>`).join('');
-  // where the rent goes
-  const parts = [['Interest', r.i1, '#f2f3f3'], ['Loan repaid', Math.max(0, r.p1), '#a3a8aa'], ['Running costs', r.run, '#62676a'], ['Property tax', r.tax, '#43474a'], ['Empty months', r.vac, '#2b2e30']];
-  const left = r.rent - parts.reduce((a, p) => a + p[1], 0);
-  const tot = Math.max(r.rent, r.rent - left);
-  if (left >= 0) parts.push(['Left over', left, '#1fd27a']);
-  let bar = parts.map(p => `<i style="width:${p[1]/tot*100}%;background:${p[2]}" title="${p[0]}"></i>`).join('');
-  if (left < 0) bar += '';
-  $('#stack').innerHTML = bar + (left < 0 ? '' : '');
-  $('#stackkey').innerHTML = parts.map(p => `<span><i style="background:${p[2]}"></i>${p[0]} ${money(z, p[1])}</span>`).join('') + (left < 0 ? `<span class="dn">Shortfall −${money(z, -left)} a month, paid from your pocket</span>` : '');
-  // equity chart
-  const svg = $('#eqchart'), W = 640, H = 220, pad = {l:64, r:16, t:12, b:26};
-  const E = r.eq, maxV = Math.max(...E.map(e => e.own + Math.max(0, e.cum)), r.cash0) * 1.08, minV = Math.min(0, ...E.map(e => e.own + e.cum));
-  const X = t => pad.l + t/E[E.length-1].t*(W - pad.l - pad.r), Y = v => H - pad.b - (v - minV)/(maxV - minV)*(H - pad.t - pad.b);
-  let g = '';
-  for (let i = 0; i <= 4; i++) { const v = minV + (maxV - minV)*i/4, y = Y(v); g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y}" y2="${y}" stroke="rgba(242,243,243,.08)"/><text x="${pad.l - 8}" y="${y + 4}" text-anchor="end">${big(z, v)}</text>`; }
-  E.forEach(e => { g += `<text x="${X(e.t)}" y="${H - 6}" text-anchor="middle">${e.t}</text>`; });
-  g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(r.cash0)}" y2="${Y(r.cash0)}" stroke="#74797c" stroke-dasharray="4 3"/><text x="${W - pad.r}" y="${Y(r.cash0) - 6}" text-anchor="end">Cash put in</text>`;
-  g += `<path d="${E.map((e, i) => (i ? 'L' : 'M') + X(e.t) + ' ' + Y(e.own + e.cum)).join('')}" fill="none" stroke="#f2f3f3" stroke-width="2"/>`;
-  g += `<path d="${E.map((e, i) => (i ? 'L' : 'M') + X(e.t) + ' ' + Y(e.own)).join('')}" fill="none" stroke="#a3a8aa" stroke-width="1.2"/>`;
-  const last = E[E.length-1];
-  const ya = Y(last.own + last.cum), yb = Y(last.own), aTop = ya <= yb;
-  g += `<text x="${X(last.t) - 4}" y="${aTop ? ya - 8 : ya + 16}" text-anchor="end" style="fill:#f2f3f3">With the rent left over</text><text x="${X(last.t) - 4}" y="${aTop ? yb + 16 : yb - 8}" text-anchor="end">The home less the loan</text>`;
-  svg.innerHTML = g;
+  const z = Z[st.inv]; if (!z) return; if (st.filled !== z.k) invFill();
+  const O = OPTS[z.cc] || OPTS.EU, runs = O.map(o => scen(z, o)), o = O[st.opt], r = runs[st.opt];
+  $('#invzone').innerHTML = `${z.n} <span class="mut">· ${ctx(z)}</span>`;
+  $('#opts').innerHTML = `<thead><tr><th>Option</th><th>Rate</th><th>A month</th><th>Interest, total</th><th>Return a year</th></tr></thead><tbody>${O.map((x, i) => { const q = runs[i];
+    return `<tr data-i="${i}" class="${i === st.opt ? 'on' : ''}"><td>${x[0]}<small>${x[3]}</small></td><td>${x[2] ? fN(x[1], 2) + '%' : '—'}</td><td>${x[2] ? money(z, q.P) : '—'}</td><td>${x[2] ? compact(z, q.total) : '—'}</td><td class="${cls(q.irr)}">${isNaN(q.irr) ? '—' : sgn(q.irr)}</td></tr>`; }).join('')}</tbody>`;
+  $$('#opts tr[data-i]').forEach(tr => tr.onclick = () => { st.opt = +tr.dataset.i; invDraw(); });
+  $('#optsrc').textContent = (z.cc === 'US' ? 'Freddie Mac, week to 3 Dec 2026.' : z.cc === 'ES' ? 'Banco de España, October 2026; Euribor, November 2026.' : 'ECB, new loans for house purchase, October 2026.') + ' Invented for the mock.';
+  $('#invcap').textContent = `${o[0]}${o[2] ? `, ${fN(o[1], 2)}% over ${o[2]} years with ${fN(r.down, 1)}% down` : ''}, held ${r.hold} years.`;
+  $('#outs').innerHTML = [
+    ['Cash needed', compact(z, r.cash0), 'Down payment and costs'], ['Payment', o[2] ? money(z, r.P) : '—', o[2] ? `a month, on ${compact(z, r.L)}` : 'No loan'],
+    ['Cash left', `<span class="${cls(r.cf1)}">${r.cf1 >= 0 ? '+' : '−'}${money(z, Math.abs(r.cf1))}</span>`, 'a month, first year'], ['Rent to break even', money(z, r.be), 'a month'],
+    ['Gross yield', fN(r.gross*100, 1) + '%', 'Rent over price'], ['Net yield', fN(r.net*100, 1) + '%', 'After costs'],
+    ['Cash on cash', `<span class="${cls(r.coc)}">${sgn(r.coc)}</span>`, 'First year'], ['Return a year', isNaN(r.irr) ? '—' : `<span class="${cls(r.irr)}">${sgn(r.irr)}</span>`, `Over ${r.hold} years, with the sale`],
+  ].map(([a, b, c]) => `<div><small>${a}</small><b>${b}</b><span class="s">${c}</span></div>`).join('');
+  { const el = $('#c-cf'), H = 210, [svg, W] = svgEl(el, H), pad = {l:56, r:8, t:10, b:22}, v = r.cfs, T = nice(Math.min(0, ...v), Math.max(0, ...v), 4);
+    const X = i => pad.l + i*(W - pad.l - pad.r)/v.length, bw = (W - pad.l - pad.r)/v.length*.62, Y = x => pad.t + (1 - (x - T[0])/(T[T.length-1] - T[0]))*(H - pad.t - pad.b);
+    let g = T.map(t => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="rgba(242,243,243,${t === 0 ? .3 : .07})"/><text x="${pad.l - 6}" y="${Y(t) + 3.5}" text-anchor="end">${compact(z, t)}</text>`).join('');
+    v.forEach((x, i) => { g += `<rect x="${X(i) + bw*.3}" y="${Math.min(Y(x), Y(0))}" width="${bw}" height="${Math.max(1, Math.abs(Y(x) - Y(0)))}" fill="${x >= 0 ? '#1fd27a' : '#ff4b52'}" opacity=".85"><title>Year ${i + 1}: ${x >= 0 ? '+' : '−'}${money(z, Math.abs(x))}</title></rect>`; if (v.length <= 15 || i % 2 === 0) g += `<text x="${X(i) + bw*.8}" y="${H - 6}" text-anchor="middle">${i + 1}</text>`; });
+    svg.innerHTML = g; }
+  { const el = $('#c-eq'), H = 210, [svg, W] = svgEl(el, H), pad = {l:56, r:8, t:10, b:22}, E = r.eq, T = nice(0, Math.max(...E.map(e => e.v)), 4);
+    const X = i => pad.l + i/(E.length - 1)*(W - pad.l - pad.r), Y = x => pad.t + (1 - x/T[T.length-1])*(H - pad.t - pad.b);
+    let g = T.map(t => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="rgba(242,243,243,.07)"/><text x="${pad.l - 6}" y="${Y(t) + 3.5}" text-anchor="end">${compact(z, t)}</text>`).join('');
+    const top = E.map((e, i) => `${X(i)} ${Y(e.v)}`), mid = E.map((e, i) => `${X(i)} ${Y(e.b)}`);
+    g += `<path d="M${top.join(' L')} L${[...mid].reverse().join(' L')}Z" fill="#f2f3f3" opacity=".88"/><path d="M${mid.join(' L')} L${X(E.length-1)} ${Y(0)} L${X(0)} ${Y(0)}Z" fill="#34558b"/>`;
+    E.forEach((e, i) => { if (E.length <= 16 || i % 2 === 0) g += `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${i}</text>`; });
+    const L = E[E.length-1]; g += `<text x="${X(E.length-1) - 6}" y="${(Y(L.v) + Y(L.b))/2 + 4}" text-anchor="end" style="fill:#000;font-weight:600">Yours ${compact(z, L.own)}</text>`;
+    if (E[0].b > 0) g += `<text x="${X(0) + 8}" y="${(Y(E[0].b) + Y(0))/2 + 4}" style="fill:#e6e8e9;font-weight:600">Owed ${compact(z, E[0].b)}</text>`;
+    svg.innerHTML = g; }
+  const parts = [['Interest', r.i1, '#f2f3f3'], ['Loan repaid', r.p1, '#a3a8aa'], ['Running costs', r.run, '#5b7393'], ['Property tax', r.tax, '#34558b'], ['Empty months', r.vac, '#1e3a74']].filter(p => p[1] > 0);
+  const left = r.rent - parts.reduce((a, p) => a + p[1], 0); if (left > 0) parts.push(['Left over', left, '#1fd27a']);
+  const tot = parts.reduce((a, p) => a + p[1], 0);
+  $('#stack').innerHTML = parts.map(p => `<i style="width:${p[1]/tot*100}%;background:${p[2]}" title="${p[0]}"></i>`).join('');
+  $('#stackkey').innerHTML = parts.map(p => `<span><span><i style="background:${p[2]}"></i>${p[0]}</span><b>${money(z, p[1])}</b></span>`).join('') + (left < 0 ? `<span style="grid-column:1/-1"><span class="dn">Shortfall each month, paid from your pocket</span><b class="dn">−${money(z, -left)}</b></span>` : '');
 }
-document.querySelectorAll('.fields input').forEach(i => i.addEventListener('input', invDraw));
+$$('.fields input').forEach(i => i.addEventListener('input', invDraw));
 
-/* -------- controls -------- */
-$('#metrics').innerHTML = METRICS.map(m => `<button aria-pressed="${m.k === state.metric}" data-m="${m.k}">${m.l}</button>`).join('');
-$('#metrics').querySelectorAll('button').forEach(b => b.onclick = () => { state.metric = b.dataset.m; $('#metrics').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); paint(); });
-document.querySelectorAll('.regions button').forEach(b => b.onclick = () => setRegion(b.dataset.r, true));
-$('#rscope').querySelectorAll('button').forEach(b => b.onclick = () => { state.scope = b.dataset.s; $('#rscope').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); ranks(); });
-[2000, 2007, 2015, 2020].forEach(y => { const b = document.createElement('button'); b.textContent = y; b.setAttribute('aria-pressed', y === state.base); b.onclick = () => { state.base = y; $('#rebase').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); cmpDraw(); }; $('#rebase').append(b); });
-$('#hisreal').querySelectorAll('button').forEach(b => b.onclick = () => { state.real = b.dataset.v === 'real'; $('#hisreal').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); hisDraw(); });
-function tab(t){
-  document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t));
-  document.querySelectorAll('.pane').forEach(p => p.classList.toggle('on', p.id === t + '-pane'));
-  if (t === 'map' && map) map.resize();
-  if (t === 'cmp') cmpDraw(); if (t === 'his') hisDraw(); if (t === 'inv') invDraw();
-}
-document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => tab(b.dataset.t));
-// search to add
-const fi = $('#cmpfind'), fl = $('#cmplist'); let hits = [], hi = 0;
+/* ================= search, tabs, controls ================= */
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-function showHits(){
-  fl.innerHTML = hits.map((z, i) => `<li><button class="${i === hi ? 'on' : ''}" data-k="${z.k}">${z.n}<small>${z.reg === 'us' ? z.s : z.reg === 'mad' ? 'Madrid' : CC[z.cc]}</small></button></li>`).join('');
-  fl.style.display = hits.length ? 'block' : 'none';
-  fl.querySelectorAll('button').forEach(b => b.onmousedown = e => { e.preventDefault(); pick(b.dataset.k); });
+const fi = $('#cmpfind'), fl = $('#cmplist'); let hits = [], hi = 0;
+function showHits(){ fl.innerHTML = hits.map((z, i) => `<li><button class="${i === hi ? 'on' : ''}" data-k="${z.k}">${z.n}<small>${LV[z.lvl]} · ${ctx(z)}</small></button></li>`).join(''); fl.style.display = hits.length ? 'block' : 'none';
+  $$('#cmplist button').forEach(b => b.onmousedown = e => { e.preventDefault(); pick(b.dataset.k); }); }
+function pick(k){ if (!st.cmp.includes(k)) { st.cmp.push(k); if (st.cmp.length > 4) st.cmp.shift(); } fi.value = ''; hits = []; showHits(); cmpDraw(); }
+fi.oninput = () => { const q = norm(fi.value.trim()); hi = 0; hits = q.length < 2 ? [] : all.filter(z => norm(z.n).includes(q)).sort((a, b) => (MAIN.has(b.k) - MAIN.has(a.k)) || ((b.agg ? 1 : 0) - (a.agg ? 1 : 0)) || norm(a.n).indexOf(q) - norm(b.n).indexOf(q)).slice(0, 9); showHits(); };
+fi.onkeydown = e => { if (!hits.length) return; if (e.key === 'ArrowDown') { hi = Math.min(hits.length-1, hi+1); showHits(); e.preventDefault(); } if (e.key === 'ArrowUp') { hi = Math.max(0, hi-1); showHits(); e.preventDefault(); } if (e.key === 'Enter') pick(hits[hi].k); if (e.key === 'Escape') { hits = []; showHits(); } };
+fi.onblur = () => setTimeout(() => { hits = []; showHits(); }, 120);
+$('#metric').innerHTML = M.map(m => `<button aria-pressed="${m.k === st.metric}" data-m="${m.k}">${m.l}</button>`).join('');
+$$('#metric button').forEach(b => b.onclick = () => { st.metric = b.dataset.m; $$('#metric button').forEach(x => x.setAttribute('aria-pressed', x === b)); paint(); });
+$$('.seg button').forEach(b => b.onclick = () => { setRegion(b.dataset.r, true); st.tlevel = 'main'; st.tcc = ''; const t = $('.tabs [aria-selected="true"]').dataset.t; if (t !== 'map') tab(t); });
+function tab(t){
+  $$('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t));
+  $$('.pane').forEach(p => p.classList.toggle('on', p.id === 'p-' + t));
+  if (t === 'map' && map) map.resize(); if (t === 'tab') tabDraw(); if (t === 'cmp') cmpDraw(); if (t === 'his') hisDraw(); if (t === 'inv') invDraw();
 }
-function pick(k){ if (!state.cmp.includes(k)) { state.cmp.push(k); if (state.cmp.length > 4) state.cmp.shift(); } fi.value = ''; hits = []; showHits(); cmpDraw(); }
-fi.addEventListener('input', () => { const q = norm(fi.value.trim()); hi = 0; hits = q.length < 2 ? [] : all.filter(z => norm(z.n).includes(q)).sort((a, b) => (MAIN_US.has(b.k) || MAIN_EU.has(b.k)) - (MAIN_US.has(a.k) || MAIN_EU.has(a.k)) || norm(a.n).indexOf(q) - norm(b.n).indexOf(q)).slice(0, 8); showHits(); });
-fi.addEventListener('keydown', e => { if (!hits.length) return; if (e.key === 'ArrowDown') { hi = Math.min(hits.length-1, hi+1); showHits(); e.preventDefault(); } if (e.key === 'ArrowUp') { hi = Math.max(0, hi-1); showHits(); e.preventDefault(); } if (e.key === 'Enter') pick(hits[hi].k); if (e.key === 'Escape') { hits = []; showHits(); } });
-fi.addEventListener('blur', () => setTimeout(() => { hits = []; showHits(); }, 100));
-
+$$('.tabs button').forEach(b => b.onclick = () => tab(b.dataset.t));
+let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { tab($('.tabs [aria-selected="true"]').dataset.t); if (Z[st.sel]) panel(Z[st.sel]); }, 150); });
 initMap();
-cmpDraw();
 })();
 </script>
 </body>
