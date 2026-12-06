@@ -4,7 +4,9 @@
    messages, reactions and reports, and draws the room. It signs in with the reader's account through
    assets/league-api.js and writes under their Leagues public name. No photos or videos: links are made only to
    the site's own pages (andramarkets.com addresses and the pages of assets/search-index.js) and to $TICKER, and
-   charts come from the chart maker (assets/forum-chart.js, window.AndraChart), drawn from the site's own prices. */
+   charts come from the chart maker (assets/forum-chart.js, window.AndraChart), drawn from the site's own prices,
+   or are the charts of the close notes themselves ({r: date, g: chart}; owner, 6 Dec 2026:
+   docs/proposals/forum-charts.html), drawn from the note's own page. */
 (function () {
   "use strict";
   var root = document.querySelector("main.fm"), L = window.AndraLeague;
@@ -20,9 +22,55 @@
   };
 
   // ---------------------------------------------------------------- state
-  var S = { rev: 0, msgs: {}, ids: [], me: null, signed: L.signed(), more: false, here: [], replyTo: null, link: null, busy: false, failures: 0 };
+  var S = { rev: 0, msgs: {}, ids: [], me: null, signed: L.signed(), more: false, here: [], replyTo: null, link: null, site: null, busy: false, failures: 0 };
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+
+  // ---------------------------------------------------------------- the close notes' charts
+  // A chart of a close note is sent as {r: the note's date, g: the chart}, and drawn from the note's page,
+  // where it is <figure data-fc="g">: the same chart, crisp, with its colours.
+  var NOTES = CFG.notes || [], CT = CFG.ct || {}, NOTEDOC = {}, SVG = {};
+  function isSite(c) { return !!(c && c.g); }
+  function siteOk(c) {
+    return isSite(c) && /^\d{4}-\d{2}-\d{2}$/.test(c.r) && /^[a-z_]{2,20}$/.test(c.g);
+  }
+  function noteDay(r) {
+    var p = String(r).split("-");
+    return new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+  }
+  function ctitle(c) {
+    if (isSite(c)) return CT[c.g] || "Chart";
+    return window.AndraChart ? window.AndraChart.title(c) : "Chart";
+  }
+  function noteDoc(r) {
+    if (!NOTEDOC[r]) NOTEDOC[r] = fetch(BASE + "reports/" + r + "/").then(function (x) { return x.ok ? x.text() : ""; })
+      .then(function (t) { return t ? new DOMParser().parseFromString(t, "text/html") : null; })
+      .catch(function () { delete NOTEDOC[r]; return null; });
+    return NOTEDOC[r];
+  }
+  // the chart's svg, as markup, or "" when the note's page does not have it
+  function siteSvg(c) {
+    var k = c.r + "." + c.g;
+    if (k in SVG) return Promise.resolve(SVG[k]);
+    if (!siteOk(c)) return Promise.resolve("");
+    return noteDoc(c.r).then(function (doc) {
+      // the chart and what goes with it (the curve's key), without the title, the source or the link
+      var fig = doc && doc.querySelector('figure[data-fc="' + c.g + '"]'), h = "";
+      if (fig && fig.querySelector("svg.chart")) Array.prototype.forEach.call(fig.children, function (el) {
+        if (!/^(H2|H3|FIGCAPTION|A)$/.test(el.tagName)) h += el.outerHTML;
+      });
+      if (doc) SVG[k] = h;
+      return h;
+    });
+  }
+  function paintSites() {
+    F.list.querySelectorAll("[data-site]").forEach(function (el) {
+      var m = S.msgs[el.getAttribute("data-site")]; if (!m || !isSite(m.c)) return;
+      var k = m.c.r + "." + m.c.g;
+      if (k in SVG) { el.innerHTML = SVG[k] || '<p class="fm-sys">This chart is no longer on the site.</p>'; return; }
+      siteSvg(m.c).then(function () { paintSites(); });
+    });
+  }
 
   // ---------------------------------------------------------------- the site's pages and tickers
   var PAGES = null, BY_PATH = {}, TICKERS = {};
@@ -115,7 +163,12 @@
     if (first && !me) h += '<p class="fm-n"><button type="button" data-person="' + esc(m.h) + '">' + esc(m.h) + "</button>" + (m.staff ? '<span class="fm-staff">Andra Markets</span>' : (m.d ? '<span class="fm-d">' + DIV[m.d] + "</span>" : "")) + "</p>";
     if (m.rq) h += '<button type="button" class="fm-q" data-go="' + m.re + '">' + quote(m.rq) + "</button>";
     if (m.l) h += card(m.l);
-    if (m.c && window.AndraChart) {
+    if (isSite(m.c)) {
+      var st = esc(ctitle(m.c)), k = m.c.r + "." + m.c.g;
+      h += '<figure class="fm-site"><p class="fm-site__t">' + st + '</p><div class="fm-site__c" data-site="' + m.id + '">' +
+        (k in SVG ? SVG[k] : '<p class="fm-sys">Loading the chart…</p>') + '</div>' +
+        '<p class="fm-cap"><span>Close note · ' + esc(noteDay(m.c.r)) + '</span><a href="' + BASE + "reports/" + esc(m.c.r) + "/#s-" + esc(m.c.g.replace(/_/g, "-")) + '">Open the page →</a></p></figure>';
+    } else if (m.c && window.AndraChart) {
       var ct = esc(window.AndraChart.title(m.c));
       h += '<button type="button" class="fm-chart" data-chart="' + m.id + '" aria-label="' + ct + ', see it big"><canvas aria-hidden="true"></canvas></button>' +
         '<p class="fm-cap"><span>' + ct + '</span>' + (canWrite() ? '<button type="button" data-remix="' + m.id + '">Open in the chart maker →</button>' : "") + "</p>";
@@ -137,6 +190,7 @@
       h += bubble(m, prev); prev = m;
     });
     F.list.innerHTML = h;
+    paintSites();
     if (window.AndraChart) F.list.querySelectorAll("[data-chart]").forEach(function (b) {
       var m = S.msgs[b.getAttribute("data-chart")]; if (m && m.c) window.AndraChart.paint(b.querySelector("canvas"), m.c);
     });
@@ -246,18 +300,19 @@
 
   // ---------------------------------------------------------------- sending
   function send() {
-    var v = F.in.value.trim(), link = S.link;
+    var v = F.in.value.trim(), link = S.link, site = S.site;
     if (link == null) {
       // the first address of the site in the text becomes the card, and leaves the text
       var m = /(?:^|\s)((?:https?:\/\/)?(?:www\.)?andramarkets\.com\/[^\s]*)/i.exec(v);
       var p = m && sitePath(m[1]);
       if (p) { link = p; v = (v.slice(0, m.index) + v.slice(m.index + m[0].length)).trim(); }
     }
-    if (!v && !link) return;
+    if (!v && !link && !site) return;
     var btn = F.say.querySelector(".fm-send"); btn.disabled = true;
-    L.rpc("forum_post", { body: v, reply: S.replyTo, link: link }).then(function (j) {
+    L.rpc("forum_post", { body: v, reply: S.replyTo, link: link, chart: site }).then(function (j) {
       btn.disabled = false;
       if (j && j.ok) {
+        if (site && /[?&]chart=/.test(location.search)) history.replaceState(null, "", location.pathname + location.hash);
         F.in.value = ""; grow(); unreply(); unlink(); poll();
         F.in.focus();
       } else {
@@ -274,7 +329,7 @@
     F.replying.hidden = false; F.in.focus();
   }
   function unreply() { S.replyTo = null; F.replying.hidden = true; }
-  function unlink() { S.link = null; F.linking.hidden = true; F.in.placeholder = "Message"; }
+  function unlink() { S.link = null; S.site = null; F.linking.hidden = true; F.in.placeholder = "Message"; }
 
   // a chart from the chart maker, sent with the reply that is open, if any
   function maker(from) {
@@ -291,7 +346,7 @@
   function plus(open) {
     F.plus.hidden = !open;
     root.querySelector('[data-act="plus"]').setAttribute("aria-expanded", open ? "true" : "false");
-    if (open) { F.pages.hidden = true; var b = F.plus.querySelector("button"); if (b) b.focus(); }
+    if (open) { F.pages.hidden = true; F.sitec.hidden = true; var b = F.plus.querySelector("button"); if (b) b.focus(); }
   }
 
   function react(id, e) {
@@ -379,7 +434,7 @@
     L.rpc("forum_reported", {}).then(function (list) {
       if (!Array.isArray(list)) return;
       F.reports.innerHTML = list.length ? list.map(function (m) {
-        return '<li><b>' + esc(m.h) + "</b> · " + m.reports + (m.reports === 1 ? " report" : " reports") + "<p>" + (m.c ? "📈 " + esc(window.AndraChart ? window.AndraChart.title(m.c) : "Chart") + " " : "") + (m.l ? esc(m.l) + " " : "") + esc(m.t) + '</p><button type="button" data-del="' + m.id + '">Delete</button>' +
+        return '<li><b>' + esc(m.h) + "</b> · " + m.reports + (m.reports === 1 ? " report" : " reports") + "<p>" + (m.c ? "📈 " + esc(ctitle(m.c)) + " " : "") + (m.l ? esc(m.l) + " " : "") + esc(m.t) + '</p><button type="button" data-del="' + m.id + '">Delete</button>' +
           (S.msgs[m.id] ? '<button type="button" data-go="' + m.id + '">Show</button>' : "") + "</li>";
       }).join("") : "<li><span>Nothing reported.</span></li>";
     });
@@ -420,6 +475,7 @@
     if (act === "plus") return plus(F.plus.hidden);
     if (act === "maker") return maker(null);
     if (act === "pages") { plus(false); return pages(F.pages.hidden); }
+    if (act === "site") { plus(false); return sitec(F.sitec.hidden); }
   });
   function side(open) {
     F.side.classList.toggle("is-open", open);
@@ -428,11 +484,12 @@
   document.addEventListener("click", function (e) {
     if (!e.target.closest(".fm-pick, .fm-menu, .fm-tools")) closePops();
     if (!e.target.closest('.fm-pages, [data-act="pages"]')) F.pages.hidden = true;
+    if (!e.target.closest('.fm-sitec, [data-act="site"]')) F.sitec.hidden = true;
     if (!e.target.closest('.fm-plus, [data-act="plus"]') && !F.plus.hidden) plus(false);
   });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && document.querySelector("dialog[open]")) return;
-    if (e.key === "Escape") { closePops(); F.pages.hidden = true; if (!F.plus.hidden) plus(false); if (S.replyTo) unreply(); }
+    if (e.key === "Escape") { closePops(); F.pages.hidden = true; F.sitec.hidden = true; if (!F.plus.hidden) plus(false); if (S.replyTo) unreply(); }
   });
   F.log.addEventListener("scroll", function () {
     if (nearBottom()) root.querySelector('[data-act="down"]').hidden = true;
@@ -484,8 +541,44 @@
   F.pl.addEventListener("click", function (e) {
     var b = e.target.closest("button[data-u]"); if (!b) return;
     var u = b.getAttribute("data-u"), x = BY_PATH[u];
-    S.link = u; F.lk.textContent = "Linking " + (x ? x.t : u); F.linking.hidden = false;
+    S.link = u; S.site = null; F.lk.textContent = "Linking " + (x ? x.t : u); F.linking.hidden = false;
     F.pages.hidden = true; F.in.placeholder = "Add a message, or just send"; F.in.focus();
+  });
+
+  // a chart of a close note: choose the note, then one of its charts
+  function sitec(open) {
+    F.sitec.hidden = !open;
+    if (!open) return;
+    if (!F.sd.options.length) F.sd.innerHTML = NOTES.map(function (n) { return '<option value="' + esc(n[0]) + '">Close note, ' + esc(noteDay(n[0])) + "</option>"; }).join("");
+    thumbs(F.sd.value); F.sd.focus();
+  }
+  function thumbs(r) {
+    var n = NOTES.filter(function (x) { return x[0] === r; })[0];
+    if (!n) { F.sg.innerHTML = '<p class="fm-sys">No close notes yet.</p>'; return; }
+    F.sg.innerHTML = n[1].map(function (g) {
+      return '<button type="button" data-r="' + esc(r) + '" data-g="' + esc(g) + '"><span>' + esc(CT[g] || g) + '</span><i aria-hidden="true"></i></button>';
+    }).join("");
+    noteDoc(r).then(function () {
+      F.sg.querySelectorAll("button[data-g]").forEach(function (b) {
+        if (b.getAttribute("data-r") !== F.sd.value) return;
+        siteSvg({ r: r, g: b.getAttribute("data-g") }).then(function () {
+          var t = new DOMParser().parseFromString("<div>" + SVG[r + "." + b.getAttribute("data-g")] + "</div>", "text/html").querySelector("svg");
+          b.querySelector("i").innerHTML = t ? t.outerHTML : "";
+        });
+      });
+    });
+  }
+  function pickSite(c) {
+    S.site = c; S.link = null;
+    F.lk.textContent = "Sending the chart " + ctitle(c) + ", from the close note of " + noteDay(c.r);
+    F.linking.hidden = false; F.sitec.hidden = true;
+    F.in.placeholder = "Add a message, or just send";
+    if (!F.say.hidden) F.in.focus();
+  }
+  F.sd.addEventListener("change", function () { thumbs(F.sd.value); });
+  F.sg.addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-g]"); if (!b) return;
+    pickSite({ r: b.getAttribute("data-r"), g: b.getAttribute("data-g") });
   });
 
   // choosing a public name (the leagues' own)
@@ -502,6 +595,11 @@
   gate(); F.say.hidden = true; F.hint.hidden = true; F.signin.hidden = true;
   if (!(window.AndraChart && window.AndraChart.ok)) F.plus.querySelector('[data-act="maker"]').hidden = true;
   pagesReady(function () { if (S.ids.length) redraw(); });
+  // "Send to the forum" under a close note's chart: forum/?chart=2026-12-04.rates
+  (function () {
+    var q = /[?&]chart=(\d{4}-\d{2}-\d{2})\.([a-z_]{2,20})(?:&|$)/.exec(location.search);
+    if (q && NOTES.some(function (n) { return n[0] === q[1] && n[1].indexOf(q[2]) >= 0; })) pickSite({ r: q[1], g: q[2] });
+  })();
   poll();
   setInterval(reports, 60000); setTimeout(reports, 1500);
 })();
