@@ -134,3 +134,15 @@ html:not(.ck-tv) .tv{display:none}
 .tv-ask{margin:26px 0 0;font-size:1rem;font-weight:300;line-height:1.5;color:var(--ink-2,#a3a8aa)}
 .tv-ask button{font:inherit;color:var(--ink,#f2f3f3);background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule-strong,rgba(242,243,243,.26));text-decoration-thickness:1px;text-underline-offset:.22em}
 html.ck-tv .tv-ask{display:none}
+
+/* Crypto (owner-approved sketch, 5 Dec 2026: docs/proposals/crypto-live.html). TradingView's tape under the header of
+   every page of the group, its map of the coins on Prices and "Live" in candles on Bitcoin and each coin. No ground of
+   their own: the site's sky shows through, and their sides fade into it. Put away until TradingView is allowed. */
+html:not(.ck-tv) .cs-tv{display:none}
+.cs-tape{position:relative;margin-bottom:28px}
+.cs-tape .tv__frame,.cs-map .tv__frame,.cs-live .tv__frame{
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.tv--cryptomap .tv__frame{height:480px}
+.tv--candles .tv__frame{height:clamp(360px,52vh,480px)}
+.cs-live__r{margin:4px 0 14px}
+@media (max-width:640px){.tv--cryptomap .tv__frame{height:400px}.tv--candles .tv__frame{height:400px}}

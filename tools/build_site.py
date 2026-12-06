@@ -1464,6 +1464,7 @@ NAV_GROUPS = (
     ("crypto", "Crypto", "Where the coins trade, and what they are worth.", (
         ("Where it trades", "crypto/exchanges/", "The real Earth with the day's trading by country."),
         ("Prices", "crypto/prices/", "The hundred largest coins: their shares, their moves and their last seven days."),
+        ("Compare", "crypto/compare/", "Up to four of the hundred coins side by side, with the chart to export."),
         ("Bitcoin", "crypto/bitcoin/", "The price since 2010, its halvings and falls, and how it has done beside the markets."),
         ("Derivatives", "crypto/derivatives/", "The swing the market expects, funding, futures and options."),
         ("Network", "crypto/network/", "Lightning on the Earth, the hashrate, miners and fees."),
@@ -1515,7 +1516,7 @@ NAV_CHARTS = {
 
 # The menu's groups that are one map each: group key -> (the map's address, its link on the homepage).
 CRYPTO_FOOT = ('<div class="foot__group"><p class="foot__gt">Crypto</p><a href="{base}crypto/exchanges/">Where it trades</a>'
-               '<a href="{base}crypto/prices/">Prices</a><a href="{base}crypto/bitcoin/">Bitcoin</a><a href="{base}crypto/derivatives/">Derivatives</a><a href="{base}crypto/network/">Network</a><a href="{base}crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>')
+               '<a href="{base}crypto/prices/">Prices</a><a href="{base}crypto/compare/">Compare</a><a href="{base}crypto/bitcoin/">Bitcoin</a><a href="{base}crypto/derivatives/">Derivatives</a><a href="{base}crypto/network/">Network</a><a href="{base}crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>')
 
 GROUP_MAPS = {"markets": ("markets/", "All markets, on one map"),
               "tools": ("tools-map/", "All tools, on one map"),
@@ -5582,15 +5583,16 @@ def co_logo(t):
     return None
 
 
-# Folders under companies/ that are pages of their own, not a company's: a ticker
-# spelled the same (Grocery Outlet is GO) gets '-us' added so neither overwrites the other.
-CO_RESERVED = {"go"}
+# Folders under companies/ that are pages of their own (the heatmap's jump page and the live
+# figures page): a company whose ticker reads the same gets "-us" after it, as Grocery Outlet's
+# GO does (companies/go-us/), so its page and the jump page do not overwrite each other.
+CO_RESERVED = {"go", "live"}
 
 
 def co_slug(t):
     """URL folder: 'nvda', 'asml-as', '7203-t', 'm-m-ns' for M&M.NS, 'go-us' for GO."""
     s = t.lower().replace(".", "-").replace("&", "-")
-    return s + "-us" if s in CO_RESERVED else s
+    return f"{s}-us" if s in CO_RESERVED else s
 
 
 # The names people use, for the companies in the list today; a company that
@@ -7654,6 +7656,7 @@ SEARCH_PAGES = [
     ("Crypto", "crypto/", "Page"),
     ("Where crypto trades", "crypto/exchanges/", "Page"),
     ("Crypto prices", "crypto/prices/", "Page"),
+    ("Compare crypto", "crypto/compare/", "Page"),
     ("Bitcoin", "crypto/bitcoin/", "Page"),
     ("Crypto derivatives", "crypto/derivatives/", "Page"),
     ("Bitcoin network", "crypto/network/", "Page"),

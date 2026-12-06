@@ -331,12 +331,12 @@
      square) has that ground cut away here, in the browser, and is cropped to its mark; one too dark to
      read on black is shown in white. */
   var kind = {}, cutSrc = {};
-  // The company page's folder, as tools/build_site.py co_slug names it.
-  function coSlug(s) { var f = s.toLowerCase().replace(/[.&]/g, "-"); return f === "go" ? f + "-us" : f; }
+  // A company page's folder, as tools/build_site.py co_slug names it ("go" and "live" are pages of their own).
+  function slug(s) { var f = s.toLowerCase().replace(/\./g, "-").replace(/&/g, "-"); return f === "go" || f === "live" ? f + "-us" : f; }
   function logo(s) {
     var c = by[s];
     if (!c || !c.g) return '<span class="yf-nolg"></span>';
-    return '<img class="yf-lg' + (kind[s] === "mono" ? " yf-mono" : "") + '" data-lg="' + esc(s) + '" src="' + (cutSrc[s] || BASE + "companies/" + esc(coSlug(s)) + "/logo." + c.g) + '" alt="" loading="lazy">';
+    return '<img class="yf-lg' + (kind[s] === "mono" ? " yf-mono" : "") + '" data-lg="' + esc(s) + '" src="' + (cutSrc[s] || BASE + "companies/" + esc(slug(s)) + "/logo." + c.g) + '" alt="" loading="lazy">';
   }
   // The ground's colour when at least three corners are opaque and alike; null for a logo with no ground.
   function ground(d, W, H) {
