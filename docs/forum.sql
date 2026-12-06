@@ -1,0 +1,273 @@
+-- Andra Markets forum (forum/; owner-approved mock, 6 Dec 2026: docs/proposals/forum.html, third pass).
+-- One chat room for everyone, like a group chat: text messages, replies that quote a message, one emoji
+-- reaction per reader on each message, links to the site's own pages, charts made in the chart maker (owner,
+-- 6 Dec 2026: docs/proposals/forum-chart-maker.html; kept as a recipe, never a picture), reports, and administrators who can
+-- delete any message and shut a reader out. Paste in the Supabase SQL Editor after docs/leagues.sql (the
+-- forum uses the leagues' public names, league_players, and their administrators, league_admins) and run it
+-- once; it can be run again. Every table has row level security on and no policy: the page reaches them only
+-- through the functions below, which check who is asking (auth.uid()).
+
+create table if not exists public.forum_messages (
+  id bigint generated always as identity primary key,
+  user_id uuid not null references auth.users(id) on delete cascade,
+  body text not null default '' check (char_length(body) <= 1000),
+  reply_to bigint references public.forum_messages(id) on delete set null,
+  link text check (link is null or (link ~ '^[a-z0-9][a-z0-9/._-]{0,118}/$' and link !~ '\.\.')),
+  created_at timestamptz not null default now(),
+  deleted_at timestamptz
+);
+-- A chart from the chart maker: the market, the dates, the indicators and every stroke, which each reader's
+-- browser draws again from the site's own prices. Only forum_chart() below writes it.
+alter table public.forum_messages add column if not exists chart jsonb check (chart is null or octet_length(chart::text) <= 24000);
+-- a message says something, links a page or carries a chart, until it is deleted
+alter table public.forum_messages drop constraint if exists forum_messages_said;
+alter table public.forum_messages add constraint forum_messages_said check (body <> '' or link is not null or chart is not null or deleted_at is not null);
+create index if not exists forum_messages_user_at on public.forum_messages (user_id, created_at desc);
+
+create table if not exists public.forum_reactions (
+  message_id bigint not null references public.forum_messages(id) on delete cascade,
+  user_id uuid not null references auth.users(id) on delete cascade,
+  emoji text not null check (emoji in ('👍', '❤️', '😂', '😮', '🔥', '📈', '📉')),
+  primary key (message_id, user_id)
+);
+
+create table if not exists public.forum_reports (
+  message_id bigint not null references public.forum_messages(id) on delete cascade,
+  user_id uuid not null references auth.users(id) on delete cascade,
+  at timestamptz not null default now(),
+  primary key (message_id, user_id)
+);
+
+create table if not exists public.forum_shut (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  at timestamptz not null default now()
+);
+
+-- Who has the room open: the page says so every few seconds while it is open.
+create table if not exists public.forum_seen (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  at timestamptz not null default now()
+);
+
+-- One number that goes up with every change in the room, so a page that asks "anything new?" gets a
+-- short answer when nothing has changed.
+create table if not exists public.forum_rev (id int primary key default 1 check (id = 1), rev bigint not null default 0);
+insert into public.forum_rev (id, rev) values (1, 0) on conflict do nothing;
+
+alter table public.forum_messages enable row level security;
+alter table public.forum_reactions enable row level security;
+alter table public.forum_reports enable row level security;
+alter table public.forum_shut enable row level security;
+alter table public.forum_seen enable row level security;
+alter table public.forum_rev enable row level security;
+revoke all on public.forum_messages, public.forum_reactions, public.forum_reports, public.forum_shut,
+  public.forum_seen, public.forum_rev from anon, authenticated;
+
+create or replace function public.forum_bump() returns trigger language plpgsql security definer set search_path = '' as $$
+begin
+  update public.forum_rev set rev = rev + 1 where id = 1;
+  return null;
+end $$;
+drop trigger if exists forum_messages_bump on public.forum_messages;
+create trigger forum_messages_bump after insert or update or delete on public.forum_messages for each statement execute function public.forum_bump();
+drop trigger if exists forum_reactions_bump on public.forum_reactions;
+create trigger forum_reactions_bump after insert or update or delete on public.forum_reactions for each statement execute function public.forum_bump();
+drop trigger if exists forum_shut_bump on public.forum_shut;
+create trigger forum_shut_bump after insert or update or delete on public.forum_shut for each statement execute function public.forum_bump();
+
+-- A message as the page draws it.
+create or replace function public.forum_json(m public.forum_messages, me uuid) returns jsonb
+language sql stable security definer set search_path = '' as $$
+  select jsonb_build_object(
+    'id', m.id,
+    'at', m.created_at,
+    'h', coalesce(p.handle, 'someone'),
+    'd', p.division,
+    'staff', exists (select 1 from public.league_admins a where a.user_id = m.user_id),
+    'own', m.user_id = me,
+    'x', m.deleted_at is not null,
+    't', case when m.deleted_at is null then m.body else '' end,
+    'l', case when m.deleted_at is null then m.link end,
+    'c', case when m.deleted_at is null then m.chart end,
+    're', m.reply_to,
+    'rq', (select jsonb_build_object('h', coalesce(qp.handle, 'someone'), 't', case when q.deleted_at is null then left(q.body, 160) else '' end,
+                                     'c', q.deleted_at is null and q.chart is not null, 'x', q.deleted_at is not null, 'own', q.user_id = me)
+           from public.forum_messages q left join public.league_players qp on qp.user_id = q.user_id where q.id = m.reply_to),
+    'rx', coalesce((select jsonb_object_agg(e, n) from (select r.emoji e, count(*) n from public.forum_reactions r where r.message_id = m.id group by r.emoji) s), '{}'::jsonb),
+    'mine', (select r.emoji from public.forum_reactions r where r.message_id = m.id and r.user_id = me))
+  from (select 1) one left join public.league_players p on p.user_id = m.user_id
+$$;
+
+-- What the page asks for every few seconds. rev: the number the page last saw (0 the first time);
+-- before: an id, to read further back. Answers {rev, same} when nothing has changed, else the newest
+-- 80 messages (or the 80 before "before"), who is here, and who the reader is.
+create or replace function public.forum_feed(rev bigint default 0, before bigint default null) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare uid uuid := auth.uid(); cur bigint; msgs jsonb; here jsonb; me jsonb;
+begin
+  if uid is not null then
+    insert into public.forum_seen (user_id, at) values (uid, now()) on conflict (user_id) do update set at = excluded.at;
+  end if;
+  select r.rev into cur from public.forum_rev r where r.id = 1;
+  select coalesce(jsonb_agg(jsonb_build_object('h', p.handle, 'd', p.division) order by s.at desc), '[]'::jsonb) into here
+    from public.forum_seen s join public.league_players p on p.user_id = s.user_id
+    where s.at > now() - interval '45 seconds' and not exists (select 1 from public.forum_shut f where f.user_id = s.user_id);
+  if before is null and forum_feed.rev = cur then
+    return jsonb_build_object('rev', cur, 'same', true, 'here', here);
+  end if;
+  select coalesce(jsonb_agg(public.forum_json(m, uid) order by m.id), '[]'::jsonb) into msgs
+    from (select * from public.forum_messages x where before is null or x.id < before order by x.id desc limit 80) m;
+  if uid is not null then
+    select jsonb_build_object('handle', p.handle, 'd', p.division,
+             'admin', exists (select 1 from public.league_admins a where a.user_id = uid),
+             'shut', exists (select 1 from public.forum_shut f where f.user_id = uid))
+      into me from (select 1) one left join public.league_players p on p.user_id = uid;
+  end if;
+  return jsonb_build_object('rev', cur, 'msgs', msgs, 'here', here, 'me', me,
+                            'members', (select count(*) from public.league_players where not bot and user_id is not null),
+                            'more', (select count(*) > 80 from (select 1 from public.forum_messages x where before is null or x.id < before limit 81) c));
+end $$;
+
+-- A chart as the chart maker sends it, rebuilt from the fields it may have, or null if any is wrong:
+-- {v:1, k: "m:sp500" (a market of the terminal) or "c:AAPL" (a company), f and t: the first and last day shown,
+-- y: "c" candles or "l" line, i: indicators on the price, s: up to two below it, d: up to 80 drawings, each
+-- {t: pen, line, hline, arrow, rect or text, c: one of the five pen colours (0 to 4), p: its points as
+-- [bars from the first day, price], s: a text's words}.
+create or replace function public.forum_chart(c jsonb) returns jsonb
+language plpgsql immutable set search_path = '' as $$
+declare d jsonb; out_d jsonb := '[]'::jsonb; one jsonb; n int;
+begin
+  if c is null or jsonb_typeof(c) <> 'object' or octet_length(c::text) > 24000 then return null; end if;
+  if coalesce(c->>'k', '') !~ '^(m:[a-z0-9]{2,12}|c:[A-Z0-9][A-Z0-9.^=-]{0,14})$' then return null; end if;
+  if coalesce(c->>'f', '') !~ '^\d{4}-\d{2}-\d{2}$' or coalesce(c->>'t', '') !~ '^\d{4}-\d{2}-\d{2}$' or c->>'f' > c->>'t' then return null; end if;
+  if coalesce(c->>'y', '') not in ('c', 'l') then return null; end if;
+  if jsonb_typeof(coalesce(c->'i', '[]')) <> 'array' or jsonb_typeof(coalesce(c->'s', '[]')) <> 'array' or jsonb_typeof(coalesce(c->'d', '[]')) <> 'array' then return null; end if;
+  if exists (select 1 from jsonb_array_elements(coalesce(c->'i', '[]')) x where x not in ('"sma20"', '"sma50"', '"sma200"', '"ema21"', '"boll"'))
+     or jsonb_array_length(coalesce(c->'s', '[]')) > 2
+     or exists (select 1 from jsonb_array_elements(coalesce(c->'s', '[]')) x where x not in ('"vol"', '"rsi"', '"macd"'))
+     or jsonb_array_length(coalesce(c->'d', '[]')) > 80 then return null; end if;
+  for d in select x from jsonb_array_elements(coalesce(c->'d', '[]')) x loop
+    if jsonb_typeof(d) <> 'object' or coalesce(d->>'t', '') not in ('pen', 'line', 'hline', 'arrow', 'rect', 'text')
+       or jsonb_typeof(d->'c') <> 'number' or (d->>'c') !~ '^[0-4]$' or jsonb_typeof(d->'p') <> 'array' then return null; end if;
+    n := jsonb_array_length(d->'p');
+    if n < 1 or n > 600 or (d->>'t' in ('line', 'arrow', 'rect') and n <> 2) or (d->>'t' in ('hline', 'text') and n <> 1)
+       or jsonb_path_exists(d->'p', 'strict $[*] ? (@.type() != "array" || @.size() != 2)')
+       or jsonb_path_exists(d->'p', 'strict $[*][*] ? (@.type() != "number")') then return null; end if;
+    one := jsonb_build_object('t', d->'t', 'c', d->'c', 'p', d->'p');
+    if d->>'t' = 'text' then
+      if jsonb_typeof(d->'s') <> 'string' or btrim(d->>'s') = '' or char_length(d->>'s') > 60 then return null; end if;
+      one := one || jsonb_build_object('s', btrim(d->>'s'));
+    end if;
+    out_d := out_d || jsonb_build_array(one);
+  end loop;
+  return jsonb_build_object('v', 1, 'k', c->'k', 'f', c->'f', 't', c->'t', 'y', c->'y',
+                            'i', coalesce(c->'i', '[]'), 's', coalesce(c->'s', '[]'), 'd', out_d);
+end $$;
+
+-- Send a message. body: up to 1,000 characters; reply: the id of the message it answers; link: the path of a
+-- page of the site ("fed-rates/"); chart: a chart from the chart maker (forum_chart above).
+-- Errors: signin, handle (no public name yet), shut, empty, long, link, chart, slow.
+drop function if exists public.forum_post(text, bigint, text);
+create or replace function public.forum_post(body text, reply bigint default null, link text default null, chart jsonb default null) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare uid uuid := auth.uid(); b text := btrim(coalesce(body, '')); l text := nullif(btrim(coalesce(link, '')), '');
+        c jsonb := public.forum_chart(chart); new_id bigint;
+begin
+  if uid is null then return jsonb_build_object('error', 'signin'); end if;
+  if not exists (select 1 from public.league_players p where p.user_id = uid) then return jsonb_build_object('error', 'handle'); end if;
+  if exists (select 1 from public.forum_shut f where f.user_id = uid) then return jsonb_build_object('error', 'shut'); end if;
+  if chart is not null and jsonb_typeof(chart) <> 'null' and c is null then return jsonb_build_object('error', 'chart'); end if;
+  if b = '' and l is null and c is null then return jsonb_build_object('error', 'empty'); end if;
+  if char_length(b) > 1000 then return jsonb_build_object('error', 'long'); end if;
+  if l is not null and (l !~ '^[a-z0-9][a-z0-9/._-]{0,118}/$' or l ~ '\.\.') then return jsonb_build_object('error', 'link'); end if;
+  if (select count(*) from public.forum_messages m where m.user_id = uid and m.created_at > now() - interval '1 minute') >= 12 then
+    return jsonb_build_object('error', 'slow');
+  end if;
+  if reply is not null and not exists (select 1 from public.forum_messages m where m.id = reply) then reply := null; end if;
+  insert into public.forum_messages (user_id, body, reply_to, link, chart) values (uid, b, reply, l, c) returning id into new_id;
+  return jsonb_build_object('ok', true, 'id', new_id);
+end $$;
+
+-- React to a message: the same emoji again takes it away; another replaces it (one reaction a reader).
+create or replace function public.forum_react(id bigint, emoji text) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare uid uuid := auth.uid(); was text;
+begin
+  if uid is null then return jsonb_build_object('error', 'signin'); end if;
+  if exists (select 1 from public.forum_shut f where f.user_id = uid) then return jsonb_build_object('error', 'shut'); end if;
+  if emoji not in ('👍', '❤️', '😂', '😮', '🔥', '📈', '📉') then return jsonb_build_object('error', 'emoji'); end if;
+  if not exists (select 1 from public.forum_messages m where m.id = forum_react.id and m.deleted_at is null) then return jsonb_build_object('error', 'none'); end if;
+  select r.emoji into was from public.forum_reactions r where r.message_id = forum_react.id and r.user_id = uid;
+  if was = emoji then
+    delete from public.forum_reactions r where r.message_id = forum_react.id and r.user_id = uid;
+  else
+    insert into public.forum_reactions (message_id, user_id, emoji) values (forum_react.id, uid, emoji)
+      on conflict (message_id, user_id) do update set emoji = excluded.emoji;
+  end if;
+  return jsonb_build_object('ok', true);
+end $$;
+
+create or replace function public.forum_report(id bigint) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare uid uuid := auth.uid();
+begin
+  if uid is null then return jsonb_build_object('error', 'signin'); end if;
+  insert into public.forum_reports (message_id, user_id) select m.id, uid from public.forum_messages m where m.id = forum_report.id
+    on conflict do nothing;
+  return jsonb_build_object('ok', true);
+end $$;
+
+-- Delete a message for everyone: its writer or an administrator. The message leaves "This message was deleted".
+create or replace function public.forum_delete(id bigint) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare uid uuid := auth.uid();
+begin
+  if uid is null then return jsonb_build_object('error', 'signin'); end if;
+  update public.forum_messages m set deleted_at = now(), body = '', link = null, chart = null
+    where m.id = forum_delete.id and m.deleted_at is null
+      and (m.user_id = uid or exists (select 1 from public.league_admins a where a.user_id = uid));
+  if not found then return jsonb_build_object('error', 'none'); end if;
+  delete from public.forum_reactions r where r.message_id = forum_delete.id;
+  return jsonb_build_object('ok', true);
+end $$;
+
+-- Shut a reader out of the forum, or let them back (administrators only). They can still read.
+create or replace function public.forum_shut_out(h text, shut boolean) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare who uuid;
+begin
+  if not exists (select 1 from public.league_admins a where a.user_id = auth.uid()) then return jsonb_build_object('error', 'admin'); end if;
+  select p.user_id into who from public.league_players p where p.handle_key = lower(btrim(h)) and not p.bot;
+  if who is null then return jsonb_build_object('error', 'none'); end if;
+  if shut then insert into public.forum_shut (user_id) values (who) on conflict do nothing;
+  else delete from public.forum_shut f where f.user_id = who; end if;
+  return jsonb_build_object('ok', true);
+end $$;
+
+-- A reader's card: their public name, division, when they joined and how much they have said.
+create or replace function public.forum_person(h text) returns jsonb
+language sql stable security definer set search_path = '' as $$
+  select jsonb_build_object('h', p.handle, 'd', p.division, 'since', p.created_at::date,
+    'msgs', (select count(*) from public.forum_messages m where m.user_id = p.user_id and m.deleted_at is null),
+    'rx', (select count(*) from public.forum_reactions r join public.forum_messages m on m.id = r.message_id where m.user_id = p.user_id),
+    'staff', exists (select 1 from public.league_admins a where a.user_id = p.user_id),
+    'shut', exists (select 1 from public.forum_shut f where f.user_id = p.user_id))
+  from public.league_players p where p.handle_key = lower(btrim(h)) and not p.bot
+$$;
+
+-- What has been reported and not deleted, newest first (administrators only).
+create or replace function public.forum_reported() returns jsonb
+language sql stable security definer set search_path = '' as $$
+  select coalesce(jsonb_agg(x order by (x->>'last') desc), '[]'::jsonb) from (
+    select public.forum_json(m, auth.uid()) || jsonb_build_object('reports', count(r.*), 'last', max(r.at)) x
+    from public.forum_reports r join public.forum_messages m on m.id = r.message_id
+    where m.deleted_at is null and exists (select 1 from public.league_admins a where a.user_id = auth.uid())
+    group by m.id) s
+$$;
+
+revoke execute on function public.forum_bump(), public.forum_json(public.forum_messages, uuid), public.forum_chart(jsonb) from public, anon, authenticated;
+grant execute on function public.forum_feed(bigint, bigint), public.forum_person(text) to anon, authenticated;
+grant execute on function public.forum_post(text, bigint, text, jsonb), public.forum_react(bigint, text), public.forum_report(bigint),
+  public.forum_delete(bigint), public.forum_shut_out(text, boolean), public.forum_reported() to authenticated;
+revoke execute on function public.forum_post(text, bigint, text, jsonb), public.forum_react(bigint, text), public.forum_report(bigint),
+  public.forum_delete(bigint), public.forum_shut_out(text, boolean), public.forum_reported() from public, anon;
