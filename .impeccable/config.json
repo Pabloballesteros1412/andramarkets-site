@@ -143,6 +143,15 @@
         ],
         "createdAt": "2026-12-06T12:19:09.292Z",
         "reason": "No pulse animation runs in the mock (checked in Chromium); the match is the site's own shell included in this generated mock"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "schibsted grotesk",
+        "files": [
+          "docs/proposals/careers-five.html"
+        ],
+        "createdAt": "2026-12-06T12:20:54.495Z",
+        "reason": "Comes from the site's own site.css, inlined into this self-contained mock; the mock's text is Inter"
       }
     ]
   },
