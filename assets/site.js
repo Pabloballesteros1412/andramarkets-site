@@ -143,8 +143,9 @@
   // MOVE_BOOT in tools/build_site.py, the motion in site.css). As this page goes it marks the
   // move "leave" (its main fades on its own) and leaves a note for the next page: whether the
   // move went back in history, and whether it started from a section in the open menu, whose
-  // name then flies into the next page's title. The homepage takes no part, so a transition
-  // towards it is called off here, before the browser starts it for nothing.
+  // name then flies into the next page's title. Towards the homepage and the account page, which
+  // have no site header, the page simply fades to black (owner-approved, 7 Dec 2026; HOME_VT in
+  // tools/build_site.py, the motion in home.css): nothing here is named, so it goes as one.
   var MOVES = "onpageswap" in window;
   var chosen = null;   // the menu link just clicked, kept until the page goes
   function plainClick(e, a) {
@@ -161,7 +162,10 @@
     vt.finished.catch(function () {});
     var dest = new URL(to);
     var home = new URL(document.body.getAttribute("data-base") || "./", location.href).pathname;
-    if (dest.pathname === home) { vt.skipTransition(); return; }
+    if (dest.pathname === home || dest.pathname === home + "account/") {
+      try { vt.types.delete("section"); } catch (err) { /* the header then fades with the rest */ }
+      return;
+    }
     vt.types.add("leave");
     var back = act.navigationType === "traverse" && act.from && act.entry.index < act.from.index;
     // only a section's own page: a link to a part of one (a link with a #) lands scrolled to
