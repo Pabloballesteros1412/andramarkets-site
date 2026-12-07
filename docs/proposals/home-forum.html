@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Proposal: the Forum's screen on the homepage</title>
-<!-- Design proposal, 7 Dec 2026. Mock only: not linked from any real page.
-     The owner asked for the Forum to have its own screen on the homepage, after Careers ("vamos a ampliar el menu
-     de la entrada para incluir foro, detras de careers"), with a figure of its own.
-     To approve: which figure (A, B or C) and which light (silver or ice). The screen itself follows the others:
-     "Forum" and one link on the left, the figure on the right, a mark of its own in the rail. -->
+<!-- Design proposal, 7 Dec 2026, second pass. Mock only: not linked from any real page.
+     The owner asked for the Forum to have its own screen on the homepage, after Careers, with a figure of its own.
+     The first pass (figures drawn in lines) was turned down ("son terribles, 0 profesionales"); the owner chose a
+     realistic picture, made in code like Crypto's sign in its nebula (tools/make_crypto_sign.py), not by an image service.
+     To approve: the picture (A, B or C) and its light (silver or ice). -->
 <style>
 @font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900}
 :root{--ink:#f2f3f3;--ink-2:#b4b8ba;--ink-3:#74797c;--ink-head:#d9dcdd}
@@ -21,111 +21,42 @@ html,body{margin:0;background:#000;color:var(--ink);font-family:"Inter","Helveti
 .lights{display:flex;gap:28px;margin:22px 0 0;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase}
 .lights button{all:unset;cursor:pointer;color:var(--ink-3);padding:10px 0;border-bottom:1px solid transparent}
 .lights button.on{color:var(--ink);border-bottom-color:var(--ink)}
-.opt{position:relative;min-height:88vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;padding:60px clamp(24px,6vw,96px);border-top:1px solid rgba(242,243,243,.08)}
+.opt{position:relative;min-height:92vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;padding:60px clamp(24px,6vw,96px);border-top:1px solid rgba(242,243,243,.08)}
 .tag{position:absolute;top:24px;left:clamp(24px,6vw,96px);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
 .tag b{color:var(--ink);font-weight:600}
 h2{margin:0;font-weight:700;letter-spacing:-.035em;line-height:1.02;font-size:clamp(2.5rem,5.2vw,4.75rem);color:var(--ink-head)}
 .links{list-style:none;margin:40px 0 0;padding:0}
 .links a{font-size:1.0625rem;font-weight:300;color:var(--ink-2);text-decoration:none}
 .why{margin:28px 0 0;max-width:26em;font-size:.875rem;line-height:1.55;color:var(--ink-3)}
-canvas{width:100%;height:min(70vh,640px);display:block}
-@media(max-width:860px){.opt{grid-template-columns:1fr}.opt canvas{order:-1;height:52vh}}
+.pic{width:min(100%,720px);aspect-ratio:1;justify-self:center;animation:breathe 9s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.03);filter:brightness(1.08)}}
+@media(prefers-reduced-motion:reduce){.pic{animation:none}}
+@media(max-width:860px){.opt{grid-template-columns:1fr}.pic{order:-1;width:80%}}
 </style>
 </head>
 <body>
-<p class="mockbar">Proposal, 7 Dec 2026. Mock only: the screen as it would sit on the homepage, between Careers and the close.</p>
+<p class="mockbar">Proposal, 7 Dec 2026, second pass. Mock only: the screen as it would sit on the homepage, between Careers and the close.</p>
 <div class="intro">
 <h1>The Forum's screen on the homepage</h1>
-<p>A screen after Careers, like every group's: <b>Forum</b> and one link, <b>Open the forum</b>, on the left; its figure on the right,
-drawn in the same stroke as the others (ropes of fine strands, knots of light with a flare, light travelling along); a mark of its own in the rail.
-The header keeps the word Forum after Careers, but it now scrolls to this screen, as the other groups' words do.</p>
-<p>Three figures to choose from, and two lights. No green or red (they mean a rise or a fall) and none of the other groups' colours,
-so the light is close to the forum itself, which is all greys. <b>My recommendation: A, in silver.</b></p>
-<div class="lights" role="group" aria-label="Light"><button class="on" data-l="0">Silver</button><button data-l="1">Ice</button></div>
+<p>A picture like Crypto's: the sign of the forum, a speech bubble, with its walls built of a nebula, lit from within, among stars.
+Made in code, the same way as Bitcoin's sign. On the homepage it breathes slowly, as Crypto's does.</p>
+<p>Three pictures and two lights. The ice blue sits close to Careers' blue, the screen just before it; silver sets the Forum apart and matches the room itself, which is all greys.
+<b>My recommendation: A, in silver.</b></p>
+<div class="lights" role="group" aria-label="Light"><button class="on" data-l="s">Silver</button><button data-l="i">Ice</button></div>
 </div>
-
-<section class="opt"><p class="tag"><b>A</b> &nbsp;Voices</p>
-<div><h2>Forum</h2><ul class="links"><li><a href="#">Open the forum</a></li></ul>
-<p class="why">A ring of readers, each a knot, joined across the circle; light runs both ways along the ropes, a message on its way. Everyone talks to everyone in one room.</p></div>
-<canvas data-f="0" aria-hidden="true"></canvas></section>
-
-<section class="opt"><p class="tag"><b>B</b> &nbsp;Two bubbles</p>
-<div><h2>Forum</h2><ul class="links"><li><a href="#">Open the forum</a></li></ul>
-<p class="why">The forum's own bubbles, one from each side, drawn as ropes, with three knots of light inside the nearer one, someone typing.</p></div>
-<canvas data-f="1" aria-hidden="true"></canvas></section>
-
-<section class="opt"><p class="tag"><b>C</b> &nbsp;The thread</p>
-<div><h2>Forum</h2><ul class="links"><li><a href="#">Open the forum</a></li></ul>
-<p class="why">A conversation read from above: a spine with messages branching left and right in turn, the newest at the top; light climbs it as the talk goes on.</p></div>
-<canvas data-f="2" aria-hidden="true"></canvas></section>
-
+<section class="opt"><p class="tag"><b>A</b> &nbsp;The bubble</p>
+<div><h2>Forum</h2><ul class="links"><li><a href="#">Open the forum</a></li></ul><p class="why">One bubble, the sign of a conversation, as Bitcoin's B is the sign of Crypto.</p></div>
+<img class="pic" data-v="a" src="shots/home-forum-a-s.webp" alt=""></section>
+<section class="opt"><p class="tag"><b>B</b> &nbsp;The answer</p>
+<div><h2>Forum</h2><ul class="links"><li><a href="#">Open the forum</a></li></ul><p class="why">Two bubbles, one answering the other: talk, not a single voice.</p></div>
+<img class="pic" data-v="b" src="shots/home-forum-b-s.webp" alt=""></section>
+<section class="opt"><p class="tag"><b>C</b> &nbsp;Someone typing</p>
+<div><h2>Forum</h2><ul class="links"><li><a href="#">Open the forum</a></li></ul><p class="why">The bubble with three knots of light inside it: someone is writing right now.</p></div>
+<img class="pic" data-v="c" src="shots/home-forum-c-s.webp" alt=""></section>
 <script>
-(function () {
-  var LIGHTS = [["236,238,240", "214,218,222", "170,176,182"], ["214,240,250", "170,220,240", "120,190,225"]];
-  var fx, FC = LIGHTS[0], FA = 1, FL = 1, fseed = 5;
-  function fr() { fseed = (fseed * 16807) % 2147483647; return fseed / 2147483647; }
-  function fstr(n) { var a = []; for (var i = 0; i < n; i++) a.push({ r: Math.sqrt(fr()), tw: (fr() - 0.5) * 1.4, ph: fr() * 6.28, sp: 0.5 + fr() }); return a; }
-  // the homepage's own stroke, copied from assets/home.js
-  function fglow(x, y, r, a) { a *= FA; var g = fx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, "rgba(255,255,255," + a.toFixed(3) + ")"); g.addColorStop(0.25, "rgba(" + FC[1] + "," + (a * 0.45).toFixed(3) + ")"); g.addColorStop(1, "rgba(" + FC[2] + ",0)"); fx.fillStyle = g; fx.fillRect(x - r, y - r, r * 2, r * 2); }
-  function frope(ax, ay, bx, by, bow, st, wide, base, t, pulses, key) {
-    var dx = bx - ax, dy = by - ay, l = Math.sqrt(dx * dx + dy * dy) || 1, nx = -dy / l, ny = dx / l, c0 = bow.length ? bow[0] : (ax + bx) / 2 + nx * bow * l, c1 = bow.length ? bow[1] : (ay + by) / 2 + ny * bow * l; // bow: how far it bends, or the point it bends through
-    var p1x = ax + (c0 - ax) * 2 / 3, p1y = ay + (c1 - ay) * 2 / 3, p2x = bx + (c0 - bx) * 2 / 3, p2y = by + (c1 - by) * 2 / 3; fx.lineWidth = 0.55 * FL;
-    for (var q = 0; q < st.length; q++) { var z = st[q], th = z.ph + t * z.sp * 0.5, o1 = wide * z.r * Math.sin(th), o2 = wide * z.r * Math.sin(th + 2.6 + z.tw);
-      fx.strokeStyle = "rgba(" + FC[0] + "," + (FA * base * (0.3 + 0.7 * (0.5 + 0.5 * Math.cos(th)))).toFixed(3) + ")"; fx.beginPath(); fx.moveTo(ax, ay); fx.bezierCurveTo(p1x + nx * o1, p1y + ny * o1, p2x + nx * o2, p2y + ny * o2, bx, by); fx.stroke(); }
-    function at(f) { var u = 1 - f; return [u * u * u * ax + 3 * u * u * f * p1x + 3 * u * f * f * p2x + f * f * f * bx, u * u * u * ay + 3 * u * u * f * p1y + 3 * u * f * f * p2y + f * f * f * by]; }
-    fx.lineCap = "round";
-    for (var u2 = 0; u2 < pulses; u2++) { var f = (t * (0.1 + u2 * 0.03) + key * 0.37 + u2 * 0.41) % 1, back = u2 % 2;
-      for (var k = 0; k < 12; k++) { var f0 = f - k * 0.011, f1 = f - (k + 1) * 0.011; if (f1 < 0) break; var a0 = at(back ? 1 - f0 : f0), a1 = at(back ? 1 - f1 : f1); fx.strokeStyle = "rgba(" + FC[0] + "," + (FA * (1 - k / 12) * 0.8).toFixed(3) + ")"; fx.lineWidth = 1.3 * FL * (1 - k / 14); fx.beginPath(); fx.moveTo(a0[0], a0[1]); fx.lineTo(a1[0], a1[1]); fx.stroke(); }
-      var hd = at(back ? 1 - f : f); fglow(hd[0], hd[1], 9 * FL, 0.9); }
-  }
-  function fknot(X, Y, R, big, t, ph, a) {
-    var beat = 0.5 + 0.5 * Math.sin(t * 1.3 + ph * 3); fglow(X, Y, R * (4.2 + 0.6 * beat), (big ? 0.26 : 0.2) * a); fglow(X, Y, R * 1.1, 0.9 * a); fglow(X, Y, R * 0.42, a);
-    var rot0 = t * 0.07 + ph, rays = big ? 6 : 4;
-    for (var r0 = 0; r0 < rays; r0++) { var ang = rot0 + r0 * 6.2832 / rays, len = R * ((big ? r0 % 3 === 0 : r0 % 2 === 0) ? 4.4 + 1.2 * beat : 2.1 + 0.5 * beat), ex = X + Math.cos(ang) * len, ey = Y + Math.sin(ang) * len, g = fx.createLinearGradient(X, Y, ex, ey);
-      g.addColorStop(0, "rgba(255,255,255," + (0.85 * a * FA).toFixed(3) + ")"); g.addColorStop(0.3, "rgba(" + FC[1] + "," + (0.3 * a * FA).toFixed(3) + ")"); g.addColorStop(1, "rgba(" + FC[2] + ",0)"); fx.strokeStyle = g; fx.lineWidth = (big ? 1 : 0.7) * FL; fx.beginPath(); fx.moveTo(X, Y); fx.lineTo(ex, ey); fx.stroke(); }
-  }
-  // A: voices. 9 knots on a ring; each joined to two across the circle and to its neighbour.
-  var VOICES = (function () { var kn = [], rp = [], N = 9, k;
-    for (k = 0; k < N; k++) { var an = -Math.PI / 2 + k / N * 6.2832; kn.push([Math.cos(an) * 0.78, Math.sin(an) * 0.78, k % 3 === 0, fr() * 6]); }
-    for (k = 0; k < N; k++) { rp.push([k, (k + 1) % N, -0.09, 16, 0.02, 0]); rp.push([k, (k + 4) % N, 0.12, 18, 0.03, 1]); if (k % 2 === 0) rp.push([k, (k + 2) % N, -0.18, 12, 0.02, 1]); }
-    return { k: kn, r: rp.map(function (e) { return { a: e[0], b: e[1], bow: e[2], st: fstr(e[3]), wide: e[4], pu: e[5] }; }) }; })();
-  // B: two bubbles, a rounded outline as a ring of ropes, with a tail.
-  function bubble(cx, cy, w, h, tail, kn, rp) {
-    var r = 0.16, pts = [[cx - w + r, cy - h], [cx + w - r, cy - h], [cx + w, cy - h + r], [cx + w, cy + h - r], [cx + w - r, cy + h], [cx - w + r, cy + h], [cx - w, cy + h - r], [cx - w, cy - h + r]];
-    var o = kn.length, ph = fr() * 6; pts.forEach(function (p) { kn.push([p[0], p[1], 0, ph, 1]); }); // one phase: the bubble drifts as one // corners: no knot drawn
-    var bows = [0, -0.2, 0, -0.2, 0, -0.2, 0, -0.2];
-    for (var i = 0; i < 8; i++) { if (i === 4) continue; rp.push([o + i, o + (i + 1) % 8, bows[i], 20, 0.018, i === 0 ? 1 : 0]); } // the foot is the tail
-    var ti = kn.length; kn.push([cx + tail * (w + 0.12), cy + h + 0.16, 0, ph, 1]);
-    rp.push([o + 4, ti, -0.08 * tail, 16, 0.015, 0]); rp.push([ti, o + 5, -0.08 * tail, 16, 0.015, 0]);
-    return o;
-  }
-  var BUBBLES = (function () { var kn = [], rp = [];
-    bubble(-0.28, -0.42, 0.62, 0.26, -1, kn, rp); bubble(0.26, 0.34, 0.66, 0.28, 1, kn, rp);
-    for (var k = 0; k < 3; k++) kn.push([0.06 + k * 0.2, 0.34, 0, kn[kn.length - 1 - k][3], 0, k]);
-    return { k: kn, r: rp.map(function (e) { return { a: e[0], b: e[1], bow: e[2], st: fstr(e[3]), wide: e[4], pu: e[5] }; }) }; })();
-  // C: the thread. A spine from the foot to the top, messages branching left and right in turn.
-  var THREAD = (function () { var kn = [], rp = [], k, N = 7;
-    for (k = 0; k < N; k++) kn.push([Math.sin(k * 0.9) * 0.04, 0.82 - k / (N - 1) * 1.64, k === 0, fr() * 6]);
-    for (k = 0; k < N - 1; k++) rp.push([k + 1, k, 0.04, 26, 0.03, 1]);
-    for (k = 0; k < N; k++) { var s = k % 2 ? 1 : -1, len = 0.3 + ((k * 37) % 5) * 0.08, m = kn.length; kn.push([s * len, kn[k][1] + 0.07, 0, fr() * 6]); rp.push([k, m, s * 0.18, 14, 0.02, k < 3 ? 1 : 0]);
-      if (k % 3 === 1) { kn.push([s * (len + 0.2), kn[k][1] + 0.02, 0, fr() * 6]); rp.push([m, kn.length - 1, 0.1, 9, 0.015, 0]); } }
-    return { k: kn, r: rp.map(function (e) { return { a: e[0], b: e[1], bow: e[2], st: fstr(e[3]), wide: e[4], pu: e[5] }; }) }; })();
-  var FIGS = [VOICES, BUBBLES, THREAD], cvs = [].slice.call(document.querySelectorAll("canvas[data-f]"));
-  function draw(t) {
-    cvs.forEach(function (c) {
-      var d = Math.min(2, devicePixelRatio || 1), w = c.clientWidth, h = c.clientHeight; if (c.width !== Math.round(w * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); }
-      fx = c.getContext("2d"); fx.setTransform(1, 0, 0, 1, 0, 0); fx.clearRect(0, 0, c.width, c.height); fx.globalCompositeOperation = "lighter";
-      var F = FIGS[+c.getAttribute("data-f")], R = Math.min(c.width, c.height) * 0.42, X0 = c.width / 2, Y0 = c.height / 2; FL = d * Math.max(0.8, Math.min(1.5, R / (330 * d)));
-      // as drawFlat() in assets/home.js: the knots drift a little, ropes at base 0.3, knots 0.024 or 0.012 of the size
-      var S = R, Pt = F.k.map(function (k) { var fl = k[2] ? 0.012 : 0.02; return [X0 + (k[0] + Math.sin(t * 0.42 + k[3] * 2) * fl) * S, Y0 + (k[1] + Math.cos(t * 0.36 + k[3] * 3) * fl) * S]; });
-      F.r.forEach(function (e, i) { frope(Pt[e.a][0], Pt[e.a][1], Pt[e.b][0], Pt[e.b][1], e.bow, e.st, e.wide * S, 0.3, t, e.pu, i); });
-      F.k.forEach(function (k, i) { if (k[4]) return; var a = k.length > 5 ? 0.3 + 0.7 * Math.max(0, Math.sin(t * 3 - k[5] * 0.9)) : 1; fknot(Pt[i][0], Pt[i][1], (k[2] ? 0.024 : 0.012) * S, k[2], t, k[3], a); });
-    });
-    requestAnimationFrame(function (ms) { draw(ms / 1000); });
-  }
-  document.querySelectorAll(".lights button").forEach(function (b) { b.addEventListener("click", function () { document.querySelectorAll(".lights button").forEach(function (x) { x.classList.toggle("on", x === b); }); FC = LIGHTS[+b.getAttribute("data-l")]; }); });
-  requestAnimationFrame(function (ms) { draw(ms / 1000); });
-})();
+document.querySelectorAll(".lights button").forEach(function (b) { b.addEventListener("click", function () {
+  document.querySelectorAll(".lights button").forEach(function (x) { x.classList.toggle("on", x === b); });
+  document.querySelectorAll(".pic").forEach(function (p) { p.src = "shots/home-forum-" + p.getAttribute("data-v") + "-" + b.getAttribute("data-l") + ".webp"; }); }); });
 </script>
 </body>
 </html>
