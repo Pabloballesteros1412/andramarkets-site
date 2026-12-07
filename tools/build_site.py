@@ -1239,12 +1239,15 @@ def page(notes, cal):
             "sign": f'assets/crypto-sign.webp?v={ver("crypto-sign.webp")}' if CRYPTO_PUBLIC else "",
             "saturn": f'assets/saturn.jpg?v={ver("saturn.jpg")}', "ring": f'assets/saturn-ring.png?v={ver("saturn-ring.png")}'}
     groups = "".join(
-        f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>{name}</h2>'
+        # the group's name opens its map too, not only the line under it (owner, 7 Dec 2026)
+        f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>'
+        + (f'<a class="sec__name" href="{GROUP_MAPS[key][0]}">{name}</a>' if key in GROUP_MAPS else name) + '</h2>'
         f'<ul class="links">'  # no sentence under the name (owner, 3 Dec 2026: only what can be pressed)
         + "".join(f'<li><a href="{href}">{label}</a></li>' for label, href, _ in
                   (((GROUP_MAPS[key][1], GROUP_MAPS[key][0], ""),) + HOME_MORE.get(key, ()) if key in GROUP_MAPS else links)) + "</ul></div></section>\n"
         for key, name, _, links in NAV_GROUPS)
-    menu = "".join(f'<a href="#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
+    # the bar's group words open each group's map, as the site header does, not the group's screen below (owner, 7 Dec 2026)
+    menu = "".join(f'<a href="{GROUP_MAPS[key][0] if key in GROUP_MAPS else "#" + key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     words = " ".join(f'<span class="w">{w}</span>' for w in
                      "What moved, and why. Every trading day, after the New York close.".split())
     year = dt.datetime.now(dt.timezone.utc).year
