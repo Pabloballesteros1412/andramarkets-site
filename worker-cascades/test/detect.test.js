@@ -47,3 +47,26 @@ test("very busy cascades keep the largest closures", () => {
   assert.ok(got[0].full.ev.length <= 1500);
   assert.ok(got[0].full.ev.some((e) => e[2] === 2e6));
 });
+
+import { closure, specsOf, coin, OKX } from "../src/index.js";
+
+test("OKX closures become dollars and sides", () => {
+  const specs = specsOf([
+    { instId: "BTC-USDT-SWAP", ctType: "linear", ctVal: "0.01", ctMult: "1" },
+    { instId: "BTC-USD-SWAP", ctType: "inverse", ctVal: "100", ctMult: "1" },
+  ]);
+  const a = closure("BTC-USDT-SWAP", { bkPx: "45881.3", posSide: "short", side: "buy", sz: "28.41", ts: "1" }, specs);
+  assert.equal(a.side, "S"); assert.ok(Math.abs(a.v - 28.41 * 0.01 * 45881.3) < 1e-6);
+  const b = closure("BTC-USD-SWAP", { bkPx: "45000", posSide: "net", side: "sell", sz: "50", ts: "1" }, specs);
+  assert.equal(b.side, "L"); assert.equal(b.v, 5000);
+  assert.equal(closure("ETH-USDT-SWAP", { bkPx: "1", posSide: "long", sz: "1" }, specs), null);
+  assert.equal(coin("1000PEPE-USDT-SWAP"), "PEPE"); assert.equal(coin("BTC-USD-SWAP"), "BTC");
+});
+
+test("a recorder with OKX's thresholds starts at $1M and names its source", () => {
+  const got = []; const r = new Recorder((s) => got.push(s), OKX);
+  let t = 1e12; r.price(t, 45000);
+  for (let i = 0; i < 12; i++) { t += 1000; r.price(t, 45000 - i * 10); r.liquidation(t, "L", 1e5, "BTC", 45000); }
+  for (let i = 0; i < 200; i++) { t += 1000; r.price(t, 44800); }
+  assert.equal(got.length, 1); assert.equal(got[0].src, "OKX"); assert.equal(got[0].side, "L");
+});

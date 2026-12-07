@@ -307,7 +307,7 @@ PRIVACY = [
      "browser and device type and the address it is asked from, as any website does, under its own privacy "
      "policy. Neither sets a cookie, Andra Markets sends them nothing about you, and nothing is asked of them "
      "until you open one of those pages. The cascades that Liquidations lists and replays are recorded "
-     "from Binance's public streams by Andra Markets' own service on Cloudflare (the same as the data service "
+     "from OKX's public streams by Andra Markets' own service on Cloudflare (the same as the data service "
      "above); your browser asks it for them, and Cloudflare processes your IP address to answer, as for the data service.</li>"
      "<li><b>NASA and Esri</b> supply the satellite imagery under the maps of the Hedge Fund Data screens "
      "(Ships, Corporate jets and From orbit). The map itself is drawn by software served from this site, "

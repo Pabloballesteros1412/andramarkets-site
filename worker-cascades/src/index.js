@@ -1,21 +1,46 @@
 /* Andra Markets cascades: the recorder behind Crypto, Liquidations (crypto/liquidations/).
 
-   Binance gives no history of its liquidations, so this Worker listens for the site: a Durable Object
-   (Listener) keeps one connection to Binance's public futures streams (every liquidation, and
-   Bitcoin's mark price a second), placed in Western Europe because Binance refuses some countries,
-   and kept alive by a cron trigger every minute and its own alarm. Each cascade it sees
-   (src/detect.js) is stored with the closures and the price around it, the last KEEP of them.
+   No exchange keeps a public history of its liquidations, so this Worker listens for the site: a
+   Durable Object (Listener) keeps one connection to OKX's public websocket (every liquidation of its
+   perpetual swaps, and Bitcoin's mark price), placed in Western Europe, kept alive by a cron trigger
+   every minute and its own alarm. OKX, not Binance: Binance refuses Cloudflare's servers (it answered
+   403, 6 Dec 2026); the page's live chart is still Binance's, in the reader's own browser. OKX counts
+   in contracts, so the size of each contract comes from its public list of instruments. Each cascade
+   it sees (src/detect.js) is stored with the closures and the price around it, the last KEEP of them.
 
    Routes (GET, JSON, for the site's origins):
      /cascades        the recorded cascades, newest first (summaries)
      /cascades/<id>   one cascade in full, to replay
-     /status          whether the listener is connected, and when it last heard from Binance */
+     /status          whether the listener is connected, and when it last heard from OKX */
 import { Recorder } from "./detect.js";
 
-const STREAM = "https://fstream.binance.com/stream?streams=!forceOrder@arr/btcusdt@markPrice@1s";
+const STREAM = "https://ws.okx.com/ws/v5/public";
+const INSTRUMENTS = "https://www.okx.com/api/v5/public/instruments?instType=SWAP";
+const SUBSCRIBE = JSON.stringify({ op: "subscribe", args: [{ channel: "liquidation-orders", instType: "SWAP" }, { channel: "mark-price", instId: "BTC-USDT-SWAP" }] });
 const KEEP = 30;
+// OKX is smaller than Binance and pushes at most one closure per contract a second: a cascade on OKX is
+// $1M of one side inside 30 seconds, and over once that side stays under $250k a 30 seconds.
+export const OKX = { src: "OKX", start: 1e6, quiet: 2.5e5 };
+const STALE = 60000; // OKX sometimes replays closures hours old on connecting: those are dropped
 
-function coin(sym) { return String(sym).replace(/(USDT|USDC|BUSD|USD)(_\d+)?$/, "").replace(/^1000+/, "").replace(/^1M/, "") || String(sym); }
+export function coin(inst) { return String(inst).split("-")[0].replace(/^1000+/, "") || String(inst); }
+
+/* One OKX closure in dollars: linear contracts (BTC-USDT-SWAP) are ctVal coins each at the bankruptcy
+   price; inverse ones (BTC-USD-SWAP) are ctVal dollars each. posSide long, or net and sold, is a long
+   closed out. */
+export function closure(instId, d, specs) {
+  const k = specs[instId]; if (!k) return null;
+  const sz = +d.sz, px = +d.bkPx; if (!(sz > 0) || !(px > 0)) return null;
+  const v = k.inverse ? sz * k.val : sz * k.val * px;
+  const side = d.posSide === "long" || (d.posSide === "net" && d.side === "sell") ? "L" : d.posSide === "short" || (d.posSide === "net" && d.side === "buy") ? "S" : null;
+  return side ? { side, v, at: px, ts: +d.ts } : null;
+}
+
+export function specsOf(list) {
+  const out = {};
+  for (const i of list || []) out[i.instId] = { inverse: i.ctType === "inverse", val: (+i.ctVal || 0) * (+i.ctMult || 1) };
+  return out;
+}
 
 function cors(request, env) {
   const origin = request.headers.get("Origin") || "";
@@ -29,7 +54,7 @@ function json(body, status, extra) {
 export class Listener {
   constructor(ctx, env) {
     this.ctx = ctx; this.env = env; this.ws = null; this.heard = 0; this.opened = 0; this.error = "";
-    this.rec = new Recorder((summary, full) => this.ctx.waitUntil(this.save(summary, full)));
+    this.rec = new Recorder((summary, full) => this.ctx.waitUntil(this.save(summary, full)), OKX);
   }
 
   async save(summary, full) {
@@ -41,26 +66,41 @@ export class Listener {
     if (drop.length) await this.ctx.storage.delete(drop.map((d) => "c:" + d.id));
   }
 
+  async specs() {
+    if (this.spec && Date.now() - this.specAt < 6 * 3600000) return this.spec;
+    const r = await fetch(INSTRUMENTS);
+    if (!r.ok) throw new Error("OKX instruments answered " + r.status);
+    this.spec = specsOf((await r.json()).data); this.specAt = Date.now();
+    return this.spec;
+  }
+
   async connect() {
     if (this.ws && Date.now() - this.heard < 90000) return;
     try { if (this.ws) this.ws.close(); } catch (e) { /* already closed */ }
     this.ws = null;
+    const specs = await this.specs();
     const r = await fetch(STREAM, { headers: { Upgrade: "websocket" } });
     const ws = r.webSocket;
-    if (!ws) { this.error = "Binance answered " + r.status; return; }
+    if (!ws) { this.error = "OKX answered " + r.status; return; }
     ws.accept();
+    ws.send(SUBSCRIBE);
     this.ws = ws; this.opened = this.heard = Date.now(); this.error = "";
+    const ping = setInterval(() => { try { ws.send("ping"); } catch (e) { clearInterval(ping); } }, 20000);
     ws.addEventListener("message", (m) => {
       this.heard = Date.now();
-      let d; try { d = JSON.parse(m.data).data; } catch (e) { return; }
-      if (!d) return;
-      if (d.e === "markPriceUpdate") this.rec.price(Date.now(), +d.p);
-      else if (d.e === "forceOrder" && d.o) {
-        const o = d.o, q = +(o.z || o.q), ap = +(o.ap || o.p);
-        this.rec.liquidation(Date.now(), o.S === "SELL" ? "L" : "S", q * ap, coin(o.s), ap);
+      if (m.data === "pong") return;
+      let d; try { d = JSON.parse(m.data); } catch (e) { return; }
+      const ch = d.arg && d.arg.channel;
+      if (!d.data || !ch) return;
+      const now = Date.now();
+      if (ch === "mark-price") { for (const q of d.data) this.rec.price(now, +q.markPx); return; }
+      if (ch !== "liquidation-orders") return;
+      for (const o of d.data) for (const x of o.details || []) {
+        const c = closure(o.instId, x, this.spec || specs);
+        if (c && now - c.ts < STALE) this.rec.liquidation(now, c.side, c.v, coin(o.instId), c.at);
       }
     });
-    const gone = (why) => { if (this.ws === ws) { this.ws = null; this.error = why; } };
+    const gone = (why) => { clearInterval(ping); if (this.ws === ws) { this.ws = null; this.error = why; } };
     ws.addEventListener("close", (e) => gone("closed " + (e.code || "")));
     ws.addEventListener("error", () => gone("error"));
   }
@@ -83,6 +123,7 @@ export class Listener {
   }
 }
 
+// The object keeps its first name, "binance": a new name would leave the old one waking every 30 seconds.
 function listener(env) {
   return env.LISTENER.get(env.LISTENER.idFromName("binance"), { locationHint: "weur" });
 }
