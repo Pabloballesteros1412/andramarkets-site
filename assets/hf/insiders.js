@@ -12,6 +12,10 @@ const dS = s => new Date(s + "T00:00:00Z").toLocaleDateString("en-GB", {day: "nu
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v)), dayN = s => Date.parse(s + "T00:00:00Z") / 864e5, sum = (a, f = x => x.v) => a.reduce((s, x) => s + f(x), 0);
 function setup(cv) { const w = cv.clientWidth, h = cv.clientHeight, d = Math.min(2, devicePixelRatio || 1); cv.width = w * d; cv.height = h * d; const g = cv.getContext("2d"); g.setTransform(d, 0, 0, d, 0, 0); return {g, w, h}; }
 function tipAt(tip, cv, x, y, html) { tip.innerHTML = html; tip.style.left = clamp(x + 14, 2, cv.clientWidth - tip.offsetWidth - 2) + "px"; tip.style.top = clamp(y + 12, 2, cv.clientHeight - tip.offsetHeight - 2) + "px"; tip.style.opacity = 1; }
+// a day's total of v, for each day, in one pass over the rows (it was one pass per day)
+const byDay = (rows, days, keep) => { const ix = {}, o = days.map((d, i) => (ix[d] = i, 0)); for (const r of rows) if (!keep || keep(r)) { const i = ix[r.d]; if (i !== undefined) o[i] += r.v; } return o; };
+// a redraw asked for many times in one frame (typing, resizing) is done once
+let pend = 0; const redraw = () => { if (!pend) pend = requestAnimationFrame(() => { pend = 0; draw(); }); };
 const span = (from, to) => { const o = []; for (let d = dayN(from); d <= dayN(to); d++) if (new Date(d * 864e5).getUTCDay() % 6) o.push(new Date(d * 864e5).toISOString().slice(0, 10)); return o; };
 const ROLES = ["Chief executive", "Chief financial officer", "Officer", "Director", "10% owner"], RS = ["CEO", "CFO", "Officer", "Director", "10% owner"], CS = r => /Chief/.test(r);
 const T = D.trades, A = D.acts; let mode = "ins", q = "", sel = {ins: null, gov: null}, sort = {ins: ["net", -1, true], gov: ["v", -1, false]}, tab = "all";
@@ -80,9 +84,9 @@ function draw() { document.documentElement.dataset.cx = mode === "ins" && sel.in
       {l: "Roles", w: "9%", cls: "c hm", title: "Left to right: CEO, CFO, officer, director, 10% owner. Green: bought. Red: sold. Split: both."}, {l: "Daily flow", w: "8%", cls: "c hm"}, {l: "Last", k: "last", w: "7%", cls: "hs"}, {l: "Cluster", k: "cl", w: "11%", cls: "l", title: "Two or more insiders bought in the period"}], true) + "<tbody>" + rows.slice(0, 140).map(c =>
       `<tr data-t="${esc(c.t)}" class="${sel.ins === c.t ? "on" : ""}"><td class="l"><span class="tk">${esc(c.t)}</span></td><td class="l hs co">${esc(c.c)}</td><td class="${c.net > 0 ? "up" : c.net < 0 ? "dn" : ""}">${usd(c.net, true)}</td><td><span class="nb"><i style="${c.net >= 0 ? `left:50%;width:${lg(c.net)}%;background:var(--up)` : `right:50%;width:${lg(c.net)}%;background:var(--down)`}"></i></span></td><td class="hs">${c.buy ? usd(c.buy) : ""}</td><td class="hs">${c.sell ? usd(c.sell) : ""}</td><td>${c.nb || ""}</td><td class="hm">${c.ns || ""}</td>
        <td class="c hm"><span class="rm">${ROLES.map(r => `<i class="${c.rb.has(r) && c.rs.has(r) ? "x" : c.rb.has(r) ? "b" : c.rs.has(r) ? "s" : ""}"></i>`).join("")}</span></td><td class="hm"><canvas></canvas></td><td class="hs dim">${dM(c.last)}</td><td class="l">${c.cluster ? `<span class="tag g">${c.nb} buyers</span>` : ""}</td></tr>`).join("") + "</tbody>";
-    $("tb").querySelectorAll("tbody tr").forEach(tr => { const c = CO.find(x => x.t === tr.dataset.t); tr.onclick = () => { sel.ins = sel.ins === c.t ? null : c.t; draw(); }; const cv = tr.querySelector("canvas"); if (cv && cv.clientWidth) spark(cv, TD, TD.map(d => c.day[d] || 0), true); });
+    const COm = new Map(CO.map(x => [x.t, x])); $("tb").querySelectorAll("tbody tr").forEach(tr => { const c = COm.get(tr.dataset.t); tr.onclick = () => { sel.ins = sel.ins === c.t ? null : c.t; draw(); }; const cv = tr.querySelector("canvas"); if (cv && cv.clientWidth) spark(cv, TD, TD.map(d => c.day[d] || 0), true); });
     document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => { tab = b.dataset.tab; draw(); });
-    const f = sel.ins ? T.filter(t => t.t === sel.ins) : T, fb = TD.map(d => sum(f.filter(t => t.d === d && t.k === "P"))), fs = TD.map(d => sum(f.filter(t => t.d === d && t.k === "S")));
+    const f = sel.ins ? T.filter(t => t.t === sel.ins) : T, fb = byDay(f, TD, t => t.k === "P"), fs = byDay(f, TD, t => t.k === "S");
     $("h2").textContent = sel.ins ? `${sel.ins}: daily flow` : "Daily flow, all issuers"; $("h2s").innerHTML = `<span class="legend"><span><i style="background:var(--up)"></i>Bought</span><span><i style="background:var(--down)"></i>Sold</span><span><i style="background:#eef1f3;height:2px"></i>Cumulative net</span></span>`;
     flow(TD, fb, fs, {tip: (i, c) => `<b>${dS(TD[i])}</b><br><span class="up">Bought ${usd(fb[i])}</span>, <span class="dn">Sold ${usd(fs[i])}</span><br><i>Cumulative net</i> ${usd(c, true)}`});
     $("h3").textContent = "Where the money goes"; $("h3s").textContent = "who trades, which way, in which issuers; width: dollars";
@@ -106,9 +110,9 @@ function draw() { document.documentElement.dataset.cx = mode === "ins" && sel.in
     $("h1").textContent = "Awards by recipient"; $("h1s").innerHTML = `<span class="tabs">${[["all", "All recipients"], ["listed", "Listed companies"]].map(([k, l]) => `<button data-tab="${k}" aria-pressed="${(tab === "listed" ? "listed" : "all") === k}">${l}</button>`).join("")}</span>`;
     $("tb").innerHTML = head([{l: "Ticker", w: "7%", cls: "l"}, {l: "Recipient", k: "c", w: "26%", cls: "l"}, {l: "Obligated, $", k: "v", w: "19%"}, {l: "Share", w: "7%", cls: "hs"}, {l: "Actions", k: "n", w: "7%"}, {l: "Largest", k: "big", w: "9%", cls: "hs"}, {l: "Main agency", w: "13%", cls: "l hm"}, {l: "Daily awards", w: "11%", cls: "c hm"}, {l: "Last", k: "last", w: "8%", cls: "hs"}], true) + "<tbody>" + rows.slice(0, 140).map(c =>
       `<tr data-t="${esc(c.k)}" class="${sel.gov === c.k ? "on" : ""}"><td class="l"><span class="tk up">${esc(c.t || "")}</span></td><td class="l${c.t ? "" : " co"}" style="${c.t ? "" : "color:var(--ink)"}">${esc(c.c)}</td><td>${fbar(Math.pow(c.v / mx, .5) * mx, mx, usd(c.v))}</td><td class="hs dim">${(c.v / tot * 100).toFixed(1)}%</td><td>${c.n}</td><td class="hs">${usd(c.big)}</td><td class="l hm co">${esc(c.top)}</td><td class="hm"><canvas></canvas></td><td class="hs dim">${dM(c.last)}</td></tr>`).join("") + "</tbody>";
-    $("tb").querySelectorAll("tbody tr").forEach(tr => { const c = GC.find(x => x.k === tr.dataset.t); tr.onclick = () => { sel.gov = sel.gov === c.k ? null : c.k; draw(); }; const cv = tr.querySelector("canvas"); if (cv && cv.clientWidth) spark(cv, AD, AD.map(d => c.day[d] || 0), false); });
+    const GCm = new Map(GC.map(x => [x.k, x])); $("tb").querySelectorAll("tbody tr").forEach(tr => { const c = GCm.get(tr.dataset.t); tr.onclick = () => { sel.gov = sel.gov === c.k ? null : c.k; draw(); }; const cv = tr.querySelector("canvas"); if (cv && cv.clientWidth) spark(cv, AD, AD.map(d => c.day[d] || 0), false); });
     document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => { tab = b.dataset.tab; draw(); });
-    const f = sel.gov ? A.filter(a => (a.t || a.r) === sel.gov) : A, fa = AD.map(d => sum(f.filter(a => a.d === d)));
+    const f = sel.gov ? A.filter(a => (a.t || a.r) === sel.gov) : A, fa = byDay(f, AD);
     $("h2").textContent = sel.gov ? "Daily awards, selected recipient" : "Daily awards, all recipients"; $("h2s").innerHTML = `<span class="legend"><span><i style="background:#a3abb1"></i>Obligated</span><span><i style="background:#eef1f3;height:2px"></i>Cumulative</span></span>`;
     flow(AD, fa, null, {single: true, tip: (i, c) => `<b>${dS(AD[i])}</b><br>Obligated ${usd(fa[i])}<br><i>Cumulative</i> ${usd(c)}`});
     $("h3").textContent = "Where the money goes"; $("h3s").textContent = "from each agency to its recipients; width: dollars";
@@ -126,7 +130,7 @@ function draw() { document.documentElement.dataset.cx = mode === "ins" && sel.in
   chips(); tape(); markCur(false); if (mode === "ins") { const B2 = T.filter(x => x.k === "P"), S2 = T.filter(x => x.k === "S"), n = sum(B2) - sum(S2); countUp(n, n >= 0 ? "up" : "dn"); } else countUp(sum(A), "");
   $("tb").querySelectorAll("thead th").forEach(th => { if (th.dataset.k) th.onclick = () => { const k = th.dataset.k, cur = sort[mode]; sort[mode] = [k, cur[0] === k ? -cur[1] : (k === "t" || k === "c" ? 1 : -1), k === "net" && mode === "ins" && cur[0] !== k]; draw(); }; }); }
 document.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { mode = b.dataset.m; tab = "all"; q = ""; $("q").value = ""; draw(); });
-$("q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); draw(); });
+$("q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); redraw(); });
 function countUp(target, cls) { if (counted[mode] || matchMedia("(prefers-reduced-motion: reduce)").matches) return; counted[mode] = 1; const el = $("leadn"), t0 = performance.now(), dur = 900;
   const step = now => { const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.innerHTML = cls ? `<span class="${cls}">${usd(target * e, true)}</span>` : usd(target * e); if (k < 1 && $("leadn") === el) requestAnimationFrame(step); }; requestAnimationFrame(step); }
 function tape() { const rows = mode === "ins" ? [...T].sort((a, b) => b.d.localeCompare(a.d) || b.v - a.v).slice(0, 60).map(x => `<span><b>${esc(x.t)}</b><span class="${x.k === "P" ? "up" : "dn"}">${x.k === "P" ? "Buy" : "Sell"} ${usd(x.v)}</span> ${x.roles.map(r => RS[ROLES.indexOf(r)] || r).join(", ")}, ${dM(x.d)}</span>`)
@@ -190,6 +194,6 @@ addEventListener("keydown", e => { const inField = document.activeElement === $(
   else if (e.key === "ArrowUp" || e.key === "k") { e.preventDefault(); cur--; markCur(true); }
   else if (e.key === "Enter") { const r = $("tb").querySelectorAll("tbody tr")[cur]; if (r) r.click(); }
   else if (e.key === "1" || e.key === "2") { mode = e.key === "1" ? "ins" : "gov"; tab = "all"; q = ""; cur = 0; draw(); } });
-addEventListener("resize", draw); (document.fonts ? document.fonts.ready : Promise.resolve()).then(draw); requestAnimationFrame(draw);
+addEventListener("resize", redraw); (document.fonts ? document.fonts.ready : Promise.resolve()).then(draw); requestAnimationFrame(draw);
 window.__api = {setMode: m => { mode = m; tab = "all"; draw(); }};
 })();
