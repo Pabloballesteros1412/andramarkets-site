@@ -125,7 +125,7 @@
     return el;
   }
   function size() {
-    var dpr = Math.min(window.devicePixelRatio || 1, N > 600 ? 1.5 : 2), w = cv.clientWidth, h = Math.round(Math.min(Math.max(w * 0.6, 380), 760));
+    var dpr = Math.min(window.devicePixelRatio || 1, N > 600 ? 1.5 : 2, thin >= 3 ? 1 : 9), w = cv.clientWidth, h = Math.round(Math.min(Math.max(w * 0.6, 380), 760));
     cv.style.height = h + "px"; cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
     S.c = cv.getContext("2d"); S.c.setTransform(dpr, 0, 0, dpr, 0, 0); S.w = w; S.h = h; S.dpr = dpr;
     S.cx = w / 2; S.cy = h / 2 + 4; S.rad = Math.min(w * 0.46, h * 0.44) * (1 + PERSP) * 0.9;
@@ -152,8 +152,10 @@
     c.strokeStyle = g; c.lineWidth = 1; c.beginPath(); c.arc(S.cx, S.cy, R, 0, TAU); c.stroke();
   }
 
-  // A slow device draws fewer arcs: after a run of long frames, every second one, then every third.
-  var thin = 1, slow = 0;
+  // A slow device draws less: after a run of long frames, every second arc; then it turns at 30 frames a second; then a
+  // canvas of one pixel a point and every third arc, the small companies without their glow; then every fourth arc.
+  // Measured between frames, so what the browser does after the script (filling the canvas, the page) counts too.
+  var thin = 1, slow = 0, half = false, last = 0, acc = 0, nf = 0;
 
   function draw(t) {
     var c = S.c, focus = hover >= 0 ? hover : held, filtered = sectorOn !== "all" || marketOn !== "all", i, k, s;
@@ -259,13 +261,14 @@
   var t0 = performance.now(), clock = 0;
   function frame(now) {
     if (!on) return;
-    clock = (now - t0) / 1000;
+    var dt = last ? now - last : 16.7;
+    if (half && !drag && hover < 0 && held < 0 && dt < 30) { window.requestAnimationFrame(frame); return; }   // every second frame
+    last = now; clock = (now - t0) / 1000;
     if (born < 0) born = clock;
-    if (!drag && hover < 0 && held < 0 && !still) rotY += 0.0013;
-    var before = performance.now();
+    if (!drag && hover < 0 && held < 0 && !still) rotY += 0.0013 * Math.min(4, dt / 16.7);   // the same speed at any rate
     draw(clock);
-    slow = performance.now() - before > 24 ? slow + 1 : 0;
-    if (slow > 12 && thin < 4) { thin++; slow = 0; }
+    if (born >= 0 && clock - born > 1.5 && dt < 500) { acc += dt / (half ? 2 : 1); if (++nf >= 30) { slow = acc / nf > 21 ? slow + 1 : 0; acc = nf = 0;
+      if (slow >= 2) { slow = 0; if (thin === 1) thin = 2; else if (!half) half = true; else if (thin === 2) { thin = 3; size(); } else if (thin < 4) thin++; } } }
     if (!still) window.requestAnimationFrame(frame);
   }
   function once() { if (still || !on) draw(clock); }
@@ -306,7 +309,7 @@
   window.addEventListener("resize", function () { if (cv.clientWidth !== lastW) { lastW = cv.clientWidth; size(); once(); } });
   new IntersectionObserver(function (en) {
     var vis = en[0].isIntersecting;
-    if (vis && !on) { on = true; window.requestAnimationFrame(frame); if (still) draw(0); } else if (!vis) on = false;
+    if (vis && !on) { on = true; last = 0; acc = nf = 0; window.requestAnimationFrame(frame); if (still) draw(0); } else if (!vis) on = false;
   }, { rootMargin: "60px" }).observe(cv);
 
   box.hidden = false;
