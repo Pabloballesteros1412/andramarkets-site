@@ -6500,7 +6500,7 @@ def companies_index(data):
     <header class="page__head">
       <h1 class="page__title">Companies</h1>
     </header>
-    <noscript><style>.co-globe{display:none}</style></noscript>
+    <noscript><style>.co-globe{{display:none}}</style></noscript>
     <section class="co-globe" aria-labelledby="co-globe-h">
       <div class="lens-h"><h2 class="visually-hidden" id="co-globe-h">The companies as a globe</h2><p class="lens-read" aria-live="polite"></p></div>
       <canvas class="lens" role="img" aria-label="A turning globe of the companies below, grouped by sector."></canvas>
