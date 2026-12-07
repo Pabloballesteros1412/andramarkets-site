@@ -6478,7 +6478,6 @@ def companies_index(data):
   <div class="wrap">
     <header class="page__head">
       <h1 class="page__title">Companies</h1>
-      <p class="lede">{CO_TOTAL} companies: the S&amp;P 1500 (the S&amp;P 500, MidCap 400 and SmallCap 600), the STOXX Europe 600 and the {MARKET_N['asia']} largest across the six Asian markets, the companies the earnings calendar follows, ranked by market value in dollars. Each has a page with its valuation, its peers, where its revenue goes and how the shares have done against the market. Search finds any other US-listed company too.</p>
     </header>
     <noscript><style>.co-globe{display:none}</style></noscript>
     <section class="co-globe" aria-labelledby="co-globe-h">
