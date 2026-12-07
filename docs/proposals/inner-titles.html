@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Propuesta: títulos más finos en las páginas interiores</title>
+<!-- Design proposal, 7 Dec 2026. Mock only (screenshots of the built pages with a stylesheet laid over them).
+     The owner, showing a screenshot of another site: "me gusta ese tipo de letra para andra" and "excepto en la
+     portada, que me gusta como esta ahora, los titulos actuales me parecen muy gordos y poco profesionales".
+     The homepage is not touched. Geist and Geist Mono: SIL OFL 1.1 (fonts/OFL-Geist.txt). No serif anywhere. -->
+<style>
+@font-face{font-family:"Geist";src:url("fonts/geist-variable.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"Geist Mono";src:url("fonts/geist-mono-variable.woff2") format("woff2");font-weight:100 900}
+:root{--ink:#f2f3f3;--ink-2:#a3a8aa;--ink-3:#8a9093;--rule:rgba(242,243,243,.14)}
+*{box-sizing:border-box}html,body{margin:0;background:#000;color:var(--ink)}
+body{font:16px/1.55 "Geist","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1440px;margin:0 auto;padding:56px 40px 120px}
+h1{font-weight:400;font-size:clamp(2rem,4vw,3.25rem);letter-spacing:-.025em;line-height:1.08;margin:0}
+.intro p{color:var(--ink-2);max-width:72ch;margin:16px 0 0}
+.intro code{font-family:"Geist Mono",ui-monospace,monospace;font-size:.875em}
+h2{font-weight:400;font-size:1.75rem;letter-spacing:-.02em;margin:96px 0 0}
+.opt{margin-top:36px;border-top:1px solid var(--rule);padding-top:18px}
+.tag{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-bottom:18px;color:var(--ink-2);font-size:.9375rem}
+.tag b{color:var(--ink);font-weight:500;font-family:"Geist Mono",ui-monospace,monospace;font-size:.875rem}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:start}
+.pair img{width:100%;height:auto;display:block;border:1px solid var(--rule)}
+@media (max-width:800px){.pair{grid-template-columns:1fr}.pair img+img{max-width:320px}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="intro">
+<h1>Títulos más finos en las páginas interiores</h1>
+<p>Las mismas tres páginas en tres versiones, en escritorio y en móvil. La portada no cambia en ninguna. Fondo, colores, espacios y textos son los de ahora; solo cambian la fuente, el peso de los títulos y la letra de las acciones. Rojo y verde siguen siendo solo para subidas y bajadas.</p>
+<p>Recomendación: <b>C</b>, que es lo que se ve en la captura. B es la opción más suave si prefieres quedarte con Inter.</p>
+</header>
+<h2>A close note</h2><section class="opt"><div class="tag"><b>A · Como está ahora</b><span>Inter. Títulos en 700 con interletraje −0,038em, subtítulos en 600, botones en Inter mayúsculas con espaciado.</span></div><div class="pair"><img loading="lazy" src="shots/titles-note-a-d.jpg" alt="A close note, A · Como está ahora, desktop"><img loading="lazy" src="shots/titles-note-a-m.jpg" alt="A close note, A · Como está ahora, móvil"></div></section><section class="opt"><div class="tag"><b>B · Inter, títulos finos</b><span>La misma Inter. Títulos en 400 con −0,025em, subtítulos y negritas en 500, acciones en Geist Mono en minúsculas.</span></div><div class="pair"><img loading="lazy" src="shots/titles-note-b-d.jpg" alt="A close note, B · Inter, títulos finos, desktop"><img loading="lazy" src="shots/titles-note-b-m.jpg" alt="A close note, B · Inter, títulos finos, móvil"></div></section><section class="opt"><div class="tag"><b>C · Geist y Geist Mono, como la captura</b><span>Geist en todo el texto: títulos en 400 con −0,025em, subtítulos en 500. Acciones en Geist Mono en minúsculas, como «Activar el acceso».</span></div><div class="pair"><img loading="lazy" src="shots/titles-note-c-d.jpg" alt="A close note, C · Geist y Geist Mono, como la captura, desktop"><img loading="lazy" src="shots/titles-note-c-m.jpg" alt="A close note, C · Geist y Geist Mono, como la captura, móvil"></div></section><h2>Daily close notes</h2><section class="opt"><div class="tag"><b>A · Como está ahora</b><span>Inter. Títulos en 700 con interletraje −0,038em, subtítulos en 600, botones en Inter mayúsculas con espaciado.</span></div><div class="pair"><img loading="lazy" src="shots/titles-list-a-d.jpg" alt="Daily close notes, A · Como está ahora, desktop"><img loading="lazy" src="shots/titles-list-a-m.jpg" alt="Daily close notes, A · Como está ahora, móvil"></div></section><section class="opt"><div class="tag"><b>B · Inter, títulos finos</b><span>La misma Inter. Títulos en 400 con −0,025em, subtítulos y negritas en 500, acciones en Geist Mono en minúsculas.</span></div><div class="pair"><img loading="lazy" src="shots/titles-list-b-d.jpg" alt="Daily close notes, B · Inter, títulos finos, desktop"><img loading="lazy" src="shots/titles-list-b-m.jpg" alt="Daily close notes, B · Inter, títulos finos, móvil"></div></section><section class="opt"><div class="tag"><b>C · Geist y Geist Mono, como la captura</b><span>Geist en todo el texto: títulos en 400 con −0,025em, subtítulos en 500. Acciones en Geist Mono en minúsculas, como «Activar el acceso».</span></div><div class="pair"><img loading="lazy" src="shots/titles-list-c-d.jpg" alt="Daily close notes, C · Geist y Geist Mono, como la captura, desktop"><img loading="lazy" src="shots/titles-list-c-m.jpg" alt="Daily close notes, C · Geist y Geist Mono, como la captura, móvil"></div></section><h2>Methodology</h2><section class="opt"><div class="tag"><b>A · Como está ahora</b><span>Inter. Títulos en 700 con interletraje −0,038em, subtítulos en 600, botones en Inter mayúsculas con espaciado.</span></div><div class="pair"><img loading="lazy" src="shots/titles-meth-a-d.jpg" alt="Methodology, A · Como está ahora, desktop"><img loading="lazy" src="shots/titles-meth-a-m.jpg" alt="Methodology, A · Como está ahora, móvil"></div></section><section class="opt"><div class="tag"><b>B · Inter, títulos finos</b><span>La misma Inter. Títulos en 400 con −0,025em, subtítulos y negritas en 500, acciones en Geist Mono en minúsculas.</span></div><div class="pair"><img loading="lazy" src="shots/titles-meth-b-d.jpg" alt="Methodology, B · Inter, títulos finos, desktop"><img loading="lazy" src="shots/titles-meth-b-m.jpg" alt="Methodology, B · Inter, títulos finos, móvil"></div></section><section class="opt"><div class="tag"><b>C · Geist y Geist Mono, como la captura</b><span>Geist en todo el texto: títulos en 400 con −0,025em, subtítulos en 500. Acciones en Geist Mono en minúsculas, como «Activar el acceso».</span></div><div class="pair"><img loading="lazy" src="shots/titles-meth-c-d.jpg" alt="Methodology, C · Geist y Geist Mono, como la captura, desktop"><img loading="lazy" src="shots/titles-meth-c-m.jpg" alt="Methodology, C · Geist y Geist Mono, como la captura, móvil"></div></section>
+</div></body></html>
