@@ -108,5 +108,12 @@ h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
  html.is-leaving #scene,html.is-leaving #figs{opacity:0;transform:scale(1.9)}
  html.is-leaving main,html.is-leaving .bar,html.is-leaving .rail{opacity:0!important;animation:none}
 }
+/* coming here from a section page (HOME_VT in tools/build_site.py, owner-approved 7 Dec 2026): the page left fades to
+   black over this one, which is already dark at its first frame (the homepage's opening, the account page's arrival) */
+@media(prefers-reduced-motion:no-preference){
+ html:active-view-transition-type(home)::view-transition-old(root){animation:home-vt-out .3s cubic-bezier(.4,0,1,1) both}
+ html:active-view-transition-type(home)::view-transition-new(root){animation:none}
+ @keyframes home-vt-out{to{opacity:0}}
+}
 /* the close: Forum beside Contact us (owner, 6 Dec 2026) */
 .gos{display:flex;flex-wrap:wrap;gap:0 48px;margin:0}

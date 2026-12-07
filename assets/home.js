@@ -480,4 +480,6 @@
     setTimeout(function () { location.href = a.href; }, 640);
   });
   addEventListener("pageshow", function (e) { if (e.persisted) { going = false; document.documentElement.classList.remove("is-leaving"); } });
+  // the homepage opts in to moves across pages only to be arrived at (HOME_VT): going, it has made its own way out
+  addEventListener("pageswap", function (e) { if (e.viewTransition) e.viewTransition.skipTransition(); });
 })();
