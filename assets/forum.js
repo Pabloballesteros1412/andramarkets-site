@@ -173,13 +173,14 @@
       h += '<button type="button" class="fm-chart" data-chart="' + m.id + '" aria-label="' + ct + ', see it big"><canvas aria-hidden="true"></canvas></button>' +
         '<p class="fm-cap"><span>' + ct + '</span>' + (canWrite() ? '<button type="button" data-remix="' + m.id + '">Open in the chart maker →</button>' : "") + "</p>";
     }
-    h += '<span class="fm-t">' + fmt(m.t) + '</span><span class="fm-time">' + hhmm(at) + "</span></div>";
+    // the tools sit inside the bubble, so they keep to its edge whatever its width
+    h += '<span class="fm-t">' + fmt(m.t) + '</span><span class="fm-time">' + hhmm(at) + "</span>" +
+      '<div class="fm-tools">' + (canWrite() ? '<button type="button" data-a="react" aria-label="React">' + ICON.react + '</button><button type="button" data-a="reply" aria-label="Reply">' + ICON.reply + "</button>" : "") +
+      '<button type="button" data-a="more" aria-label="More">' + ICON.more + "</button></div></div>";
     var keys = Object.keys(m.rx || {}).filter(function (k) { return m.rx[k] > 0; });
     if (keys.length) h += '<div class="fm-rx">' + keys.map(function (k) {
       return '<button type="button" data-rx="' + k + '" class="' + (m.mine === k ? "is-mine" : "") + '" aria-label="' + k + " " + m.rx[k] + (m.mine === k ? ", yours" : "") + '">' + k + "<b>" + m.rx[k] + "</b></button>";
     }).join("") + "</div>";
-    h += '<div class="fm-tools">' + (canWrite() ? '<button type="button" data-a="react" aria-label="React">' + ICON.react + '</button><button type="button" data-a="reply" aria-label="Reply">' + ICON.reply + "</button>" : "") +
-      '<button type="button" data-a="more" aria-label="More">' + ICON.more + "</button></div>";
     return h + "</div>";
   }
   function render() {
