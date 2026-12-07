@@ -5,58 +5,93 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Proposal: the Forum's screen on the homepage</title>
-<!-- Design proposal, 7 Dec 2026, second pass. Mock only: not linked from any real page.
-     The owner asked for the Forum to have its own screen on the homepage, after Careers, with a figure of its own.
-     The first pass (figures drawn in lines) was turned down ("son terribles, 0 profesionales"); the owner chose a
-     realistic picture, made in code like Crypto's sign in its nebula (tools/make_crypto_sign.py), not by an image service.
-     To approve: the picture (A, B or C) and its light (silver or ice). -->
+<!-- Design proposal, 7 Dec 2026, third pass. Mock only: not linked from any real page; nothing is sent.
+     The owner asked for the Forum's own screen on the homepage, after Careers. Two pictures were turned down
+     (lines: "0 profesionales"; a nebula bubble: "parece barato"); the owner asked for "una animacion en donde vayan
+     entrando mensajes". The messages are made up for the mock; the look is the forum's own (DESIGN.md, Forum).
+     To approve: the screen, the messages coming in, their pace. -->
 <style>
 @font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900}
-:root{--ink:#f2f3f3;--ink-2:#b4b8ba;--ink-3:#74797c;--ink-head:#d9dcdd}
-html,body{margin:0;background:#000;color:var(--ink);font-family:"Inter","Helvetica Neue",Arial,sans-serif}
+:root{--ink:#f2f3f3;--ink-2:#b4b8ba;--ink-3:#74797c;--ink-head:#d9dcdd;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.18);
+  --fm-them:#141618;--fm-me:#2a2e31;--fm-pop:#0c0d0e;--fm-time:#9a9fa2;--up-text:#1fd27a;--down-text:#ff4b52;--ease:cubic-bezier(.2,.8,.2,1)}
+html,body{margin:0;background:#000;color:var(--ink);font-family:"Inter","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
 .mockbar{text-align:center;font-size:.75rem;color:var(--ink-3);padding:8px;border-bottom:1px dashed rgba(242,243,243,.26)}
-.intro{max-width:760px;margin:0 auto;padding:56px 32px 8px;color:var(--ink-2);font-size:.9375rem;line-height:1.6}
-.intro h1{font-size:2rem;font-weight:700;letter-spacing:-.03em;color:var(--ink-head);margin:0 0 14px}
-.intro b{color:var(--ink);font-weight:600}
-.lights{display:flex;gap:28px;margin:22px 0 0;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase}
-.lights button{all:unset;cursor:pointer;color:var(--ink-3);padding:10px 0;border-bottom:1px solid transparent}
-.lights button.on{color:var(--ink);border-bottom-color:var(--ink)}
-.opt{position:relative;min-height:92vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;padding:60px clamp(24px,6vw,96px);border-top:1px solid rgba(242,243,243,.08)}
-.tag{position:absolute;top:24px;left:clamp(24px,6vw,96px);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
-.tag b{color:var(--ink);font-weight:600}
+.sec{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:48px;padding:80px clamp(24px,6vw,96px);box-sizing:border-box}
 h2{margin:0;font-weight:700;letter-spacing:-.035em;line-height:1.02;font-size:clamp(2.5rem,5.2vw,4.75rem);color:var(--ink-head)}
 .links{list-style:none;margin:40px 0 0;padding:0}
-.links a{font-size:1.0625rem;font-weight:300;color:var(--ink-2);text-decoration:none}
-.why{margin:28px 0 0;max-width:26em;font-size:.875rem;line-height:1.55;color:var(--ink-3)}
-.pic{width:min(100%,720px);aspect-ratio:1;justify-self:center;animation:breathe 9s ease-in-out infinite}
-@keyframes breathe{50%{transform:scale(1.03);filter:brightness(1.08)}}
-@media(prefers-reduced-motion:reduce){.pic{animation:none}}
-@media(max-width:860px){.opt{grid-template-columns:1fr}.pic{order:-1;width:80%}}
+.links a{font-size:1.0625rem;font-weight:300;color:var(--ink-2);text-decoration:none;transition:color .3s}
+.links a:hover{color:var(--ink)}
+/* the room: a column of messages that keeps coming, the oldest fading out at the top */
+.room{justify-self:center;width:min(100%,460px);height:min(72vh,620px);display:flex;flex-direction:column;justify-content:flex-end;gap:6px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 34%);mask-image:linear-gradient(to bottom,transparent 0,#000 34%)}
+.m{display:flex;flex-direction:column;align-items:flex-start;transform-origin:left bottom;animation:in .42s var(--ease) both}
+.m.me{align-items:flex-end;transform-origin:right bottom}
+.m.cont{margin-top:-3px}
+@keyframes in{from{opacity:0;transform:translateY(14px) scale(.96)}}
+.b{max-width:84%;background:var(--fm-them);padding:7px 10px 7px 12px;border-radius:14px;font-size:.9375rem;line-height:1.4;color:var(--ink);box-sizing:border-box}
+.m.first .b{border-top-left-radius:4px}
+.m.me .b{background:var(--fm-me)}.m.me.first .b{border-top-left-radius:14px;border-top-right-radius:4px}
+.who{display:block;font-size:.8125rem;font-weight:600;color:var(--ink-2);margin-bottom:2px}.who i{font-style:normal;font-weight:400;color:var(--ink-3);margin-left:6px}
+.t{float:right;font-size:.6875rem;color:var(--fm-time);margin:8px 0 -4px 12px;font-variant-numeric:tabular-nums}
+.tk{font-weight:600}.up{color:var(--up-text)}.down{color:var(--down-text)}
+.rx{display:flex;gap:4px;margin:-5px 8px 0;position:relative}
+.rx span{display:inline-flex;align-items:center;gap:4px;font-size:.8125rem;line-height:1;padding:3px 7px;border-radius:12px;background:var(--fm-pop);border:1px solid var(--rule);animation:pop .3s var(--ease) both}
+.rx b{font-weight:400;font-size:.75rem;color:var(--ink-2);font-variant-numeric:tabular-nums}
+@keyframes pop{from{opacity:0;transform:scale(.6)}}
+.chart{margin:4px 0 6px;padding:10px 12px 8px;border-radius:10px;background:rgba(0,0,0,.5);width:280px}
+.chart p{margin:0 0 6px;font-size:.8125rem;font-weight:600}.chart p span{font-weight:400;color:var(--fm-time);margin-left:6px}
+.chart svg{display:block;width:100%;height:auto}
+.typing{display:inline-flex;gap:4px;padding:11px 12px;border-radius:14px;background:var(--fm-them);animation:in .3s var(--ease) both}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--ink-3);animation:dot 1.1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{30%{transform:translateY(-3px);background:var(--ink-2)}}
+.out{animation:outa .25s ease forwards}@keyframes outa{to{opacity:0;transform:scale(.96)}}
+@media(max-width:860px){.sec{grid-template-columns:1fr}.room{order:-1;height:56vh}}
+@media(prefers-reduced-motion:reduce){.m,.rx span,.typing{animation:none}}
 </style>
 </head>
 <body>
-<p class="mockbar">Proposal, 7 Dec 2026, second pass. Mock only: the screen as it would sit on the homepage, between Careers and the close.</p>
-<div class="intro">
-<h1>The Forum's screen on the homepage</h1>
-<p>A picture like Crypto's: the sign of the forum, a speech bubble, with its walls built of a nebula, lit from within, among stars.
-Made in code, the same way as Bitcoin's sign. On the homepage it breathes slowly, as Crypto's does.</p>
-<p>Three pictures and two lights. The ice blue sits close to Careers' blue, the screen just before it; silver sets the Forum apart and matches the room itself, which is all greys.
-<b>My recommendation: A, in silver.</b></p>
-<div class="lights" role="group" aria-label="Light"><button class="on" data-l="s">Silver</button><button data-l="i">Ice</button></div>
-</div>
-<section class="opt"><p class="tag"><b>A</b> &nbsp;The bubble</p>
-<div><h2>Forum</h2><ul class="links"><li><a href="#">Open the forum</a></li></ul><p class="why">One bubble, the sign of a conversation, as Bitcoin's B is the sign of Crypto.</p></div>
-<img class="pic" data-v="a" src="shots/home-forum-a-s.webp" alt=""></section>
-<section class="opt"><p class="tag"><b>B</b> &nbsp;The answer</p>
-<div><h2>Forum</h2><ul class="links"><li><a href="#">Open the forum</a></li></ul><p class="why">Two bubbles, one answering the other: talk, not a single voice.</p></div>
-<img class="pic" data-v="b" src="shots/home-forum-b-s.webp" alt=""></section>
-<section class="opt"><p class="tag"><b>C</b> &nbsp;Someone typing</p>
-<div><h2>Forum</h2><ul class="links"><li><a href="#">Open the forum</a></li></ul><p class="why">The bubble with three knots of light inside it: someone is writing right now.</p></div>
-<img class="pic" data-v="c" src="shots/home-forum-c-s.webp" alt=""></section>
+<p class="mockbar">Proposal, 7 Dec 2026, third pass. Mock only: the screen as it would sit on the homepage, between Careers and the close. The messages are made up.</p>
+<section class="sec">
+  <div><h2>Forum</h2><ul class="links"><li><a href="#">Open the forum</a></li></ul></div>
+  <div class="room" id="room" aria-hidden="true"></div>
+</section>
 <script>
-document.querySelectorAll(".lights button").forEach(function (b) { b.addEventListener("click", function () {
-  document.querySelectorAll(".lights button").forEach(function (x) { x.classList.toggle("on", x === b); });
-  document.querySelectorAll(".pic").forEach(function (p) { p.src = "shots/home-forum-" + p.getAttribute("data-v") + "-" + b.getAttribute("data-l") + ".webp"; }); }); });
+(function () {
+  var room = document.getElementById("room"), reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var spark = '<svg viewBox="0 0 280 70"><path d="M0 52 L20 48 L40 50 L60 41 L80 44 L100 36 L120 39 L140 30 L160 33 L180 24 L200 27 L220 18 L240 21 L260 12 L280 9" fill="none" stroke="#1fd27a" stroke-width="1.6"/><path d="M0 52 L20 48 L40 50 L60 41 L80 44 L100 36 L120 39 L140 30 L160 33 L180 24 L200 27 L220 18 L240 21 L260 12 L280 9 L280 70 L0 70Z" fill="rgba(31,210,122,.08)"/></svg>';
+  // [who, division, text, time, reactions]; who "me" is the reader
+  var S = [
+    ["Lucía", "Sales & Trading", "CPI at 8:30 tomorrow. Anyone expecting a hot print?", "21:02"],
+    ["Tom", "Investment Banking", "Core has run 0.3% three months straight. I'd say in line.", "21:03", [["👍", 4]]],
+    ["me", "", "Swaps still price two cuts by June either way", "21:03"],
+    ["Aisha", "Asset Management", '<span class="tk">$NVDA</span> <span class="up">+2.4%</span> after hours on the guide', "21:05", [["🔥", 3], ["📈", 2]]],
+    ["Marco", "Quant", '<div class="chart"><p>S&amp;P 500<span>1M · <b class="up" style="font-weight:400">+3.1%</b></span></p>' + spark + '</div>Four weeks up, breadth finally joining in', "21:06"],
+    ["Marco", "Quant", "Equal weight is doing the work now, not the megacaps", "21:06"],
+    ["Lucía", "Sales & Trading", '<span class="tk">$BTC</span> <span class="down">−1.1%</span> since the open, liquidations ticking up', "21:08", [["😮", 2]]],
+    ["me", "", "Funding flipped negative on two venues an hour ago", "21:08", [["👍", 3]]],
+    ["Tom", "Investment Banking", "Read today's close note? The bit on the yield curve is good", "21:10", [["❤️", 2]]]
+  ], i = 0, last = null;
+  function add(s) {
+    var me = s[0] === "me", cont = last === s[0], m = document.createElement("div");
+    m.className = "m" + (me ? " me" : "") + (cont ? " cont" : " first");
+    m.innerHTML = '<div class="b">' + (!me && !cont ? '<span class="who">' + s[0] + "<i>" + s[1] + "</i></span>" : "") + s[2] + '<span class="t">' + s[3] + "</span></div>";
+    room.appendChild(m); last = s[0];
+    if (s[4]) setTimeout(function () { var r = document.createElement("div"); r.className = "rx"; r.innerHTML = s[4].map(function (x, k) { return '<span style="animation-delay:' + k * 90 + 'ms">' + x[0] + "<b>" + x[1] + "</b></span>"; }).join(""); m.appendChild(r); }, reduce ? 0 : 900);
+    while (room.children.length > 14) room.removeChild(room.firstChild);
+  }
+  if (reduce) { S.forEach(add); return; }
+  function next() {
+    var s = S[i % S.length]; i++;
+    if (i > 1 && (i - 1) % S.length === 0) last = null;
+    var wait = 500 + Math.min(1800, s[2].replace(/<[^>]+>/g, "").length * 22);
+    if (s[0] === "me") { setTimeout(function () { add(s); setTimeout(next, 1300); }, 700); return; }
+    var ty = document.createElement("div"); ty.className = "m" + (last === s[0] ? " cont" : ""); ty.innerHTML = '<span class="typing"><i></i><i></i><i></i></span>';
+    room.appendChild(ty);
+    setTimeout(function () { ty.remove(); add(s); setTimeout(next, 1500); }, wait);
+  }
+  setTimeout(next, 600);
+})();
 </script>
 </body>
 </html>
