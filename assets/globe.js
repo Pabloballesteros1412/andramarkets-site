@@ -44,12 +44,31 @@
       var u = norm(cross(c0, Math.abs(c0[1]) > 0.9 ? [1, 0, 0] : [0, 1, 0])), v = cross(c0, u);
       return norm([c0[0] + (u[0] * Math.cos(ang) + v[0] * Math.sin(ang)) * rad, c0[1] + (u[1] * Math.cos(ang) + v[1] * Math.sin(ang)) * rad, c0[2] + (u[2] * Math.cos(ang) + v[2] * Math.sin(ang)) * rad]);
     });
+    // Only near neighbours can push, so each point is checked against its own and the adjacent
+    // cells of a grid, not against every other point: with three thousand companies the all-pairs
+    // pass held the page for a tenth of a second on a fast computer (owner, 7 Dec 2026).
+    var reach = gap * 0.7, cell = reach, n3 = Math.ceil(2.2 / cell) + 2;
+    function key(x, y, z) { return (x * n3 + y) * n3 + z; }
     for (var it = 0; it < 6; it++) {
-      for (var i = 0; i < N; i++) for (var j = i + 1; j < N; j++) {
-        var p = pts[i], q = pts[j], dx = q[0] - p[0], dy = q[1] - p[1], dz = q[2] - p[2], d2 = dx * dx + dy * dy + dz * dz;
-        if (d2 > gap * gap * 0.49 || d2 === 0) continue;
-        var d = Math.sqrt(d2), push = (gap * 0.7 - d) / d * 0.5;
-        p[0] -= dx * push; p[1] -= dy * push; p[2] -= dz * push; q[0] += dx * push; q[1] += dy * push; q[2] += dz * push;
+      var grid = new Map(), at = [];
+      for (var i = 0; i < N; i++) {
+        var p0 = pts[i], cx = Math.floor((p0[0] + 1.1) / cell), cy = Math.floor((p0[1] + 1.1) / cell), cz = Math.floor((p0[2] + 1.1) / cell), kk = key(cx, cy, cz);
+        at.push([cx, cy, cz]); if (!grid.has(kk)) grid.set(kk, []); grid.get(kk).push(i);
+      }
+      for (i = 0; i < N; i++) {
+        var c3 = at[i];
+        for (var ox = -1; ox <= 1; ox++) for (var oy = -1; oy <= 1; oy++) for (var oz = -1; oz <= 1; oz++) {
+          var near = grid.get(key(c3[0] + ox, c3[1] + oy, c3[2] + oz));
+          if (!near) continue;
+          for (var m = 0; m < near.length; m++) {
+            var j = near[m];
+            if (j <= i) continue;
+            var p = pts[i], q = pts[j], dx = q[0] - p[0], dy = q[1] - p[1], dz = q[2] - p[2], d2 = dx * dx + dy * dy + dz * dz;
+            if (d2 > reach * reach || d2 === 0) continue;
+            var d = Math.sqrt(d2), push = (reach - d) / d * 0.5;
+            p[0] -= dx * push; p[1] -= dy * push; p[2] -= dz * push; q[0] += dx * push; q[1] += dy * push; q[2] += dz * push;
+          }
+        }
       }
       pts = pts.map(norm);
     }

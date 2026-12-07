@@ -1,0 +1,273 @@
+{
+  "slug": "private-equity",
+  "name": "Private equity",
+  "short": "How a fund works, how it judges a deal and how it creates value: the questions beyond the LBO model.",
+  "lede": "Private equity interviews go past the paper LBO. They test whether you understand how a fund makes money, how it decides what to buy and what it does with a company once it owns it, and whether you can give an investment view and defend it.",
+  "essentials": [
+    {
+      "title": "How a fund is set up",
+      "text": "A private equity firm is the general partner (GP). It raises a fund from limited partners (LPs): pension funds, insurers, endowments, sovereign funds and wealthy families. LPs commit capital, which the GP calls as it finds deals, usually over a five-year investment period, and the fund lasts about ten years in all."
+    },
+    {
+      "title": "How the GP is paid",
+      "text": "A management fee, often around 1.5% to 2% a year on committed capital, pays for the team. Carried interest, often 20% of the profits, is paid only after LPs have their capital back and a preferred return, usually 8% a year. Carry is what makes the GP's money depend on returns, not on size alone."
+    },
+    {
+      "title": "Where returns come from",
+      "text": "Three things make the equity worth more at exit: higher EBITDA (revenue growth and margins), a higher exit multiple than the entry one, and debt repaid from cash flow. Funds underwrite the first and third; multiple expansion is welcome but rarely counted on."
+    },
+    {
+      "title": "Judging a deal",
+      "text": "An investment case answers four questions: is it a good business, is it a good price, what will we do to make it worth more, and what could go wrong. The best answers are specific: name the risk, say how likely it is and what it would do to the return."
+    },
+    {
+      "title": "How funds are measured",
+      "text": "IRR measures speed and MOIC measures size. For the fund as a whole, LPs look at DPI (cash paid back divided by cash paid in), TVPI (cash back plus the value still held, divided by cash paid in) and how the fund ranks against others of the same vintage year."
+    },
+    {
+      "title": "Buyout, growth and venture",
+      "text": "A buyout takes control of a mature, cash-generative company with a lot of debt. Growth equity buys a minority stake in a fast-growing company, with little or no debt. Venture capital backs young companies that may not yet make money, expecting most to fail and a few to return the fund."
+    }
+  ],
+  "example": {
+    "title": "How carried interest is shared",
+    "intro": "A $1,000 fund invests all its capital and returns $2,000 to the fund over its life. Fees, the catch-up's detail and the timing of cash are ignored to show the split. Figures in $ millions.",
+    "columns": ["Step", "Item", "Value"],
+    "rows": [
+      ["Fund", "Capital paid in by LPs", "$1,000"],
+      ["Fund", "Cash returned by the investments", "$2,000"],
+      ["Fund", "Profit", "$1,000"],
+      ["Split", "LPs first get their capital back", "$1,000"],
+      ["Split", "Carry to the GP (20% of the profit)", "$200"],
+      ["Split", "Profit to the LPs (80%)", "$800"],
+      ["Result", "Total to the LPs", "$1,800"],
+      ["Result", "LP multiple (MOIC)", "1.8x"]
+    ],
+    "note": "The deals made 2.0x, but LPs receive 1.8x before fees. That gap, together with the management fee, is why LPs compare funds on net returns, after fees and carry, not on the gross returns of the deals."
+  },
+  "questions": [
+    {
+      "level": "core",
+      "q": "Why private equity rather than investment banking?",
+      "a": [
+        "Banking advises on transactions; private equity owns the result. In PE you decide whether to invest, live with the company for five years and are judged on the return, not on the deal closing.",
+        "Give a reason that is true of you: you want to form a view and be accountable for it, or you enjoyed the part of a deal where you studied the business more than the part where you ran the process. Avoid money and prestige as reasons."
+      ],
+      "follow": "What part of the private equity job do you think you would find hardest?"
+    },
+    {
+      "level": "core",
+      "q": "How does a private equity fund make money for its general partner?",
+      "a": [
+        "Two ways. A management fee, often 1.5% to 2% a year on committed capital, pays for the team and the firm. Carried interest, usually 20% of the fund's profits, is paid once the LPs have their capital back and a preferred return, often 8% a year.",
+        "Carry is where the real money is, and it only comes with good returns, which aligns the GP with the LPs. Many GPs also put their own money in the fund, often 1% to 5%, for the same reason."
+      ],
+      "follow": "Why do some LPs push for fees on invested rather than committed capital?"
+    },
+    {
+      "level": "core",
+      "q": "Walk me through how you would assess a company as an investment.",
+      "a": [
+        "Four questions. Is it a good business: a market that is growing, a strong position, customers who stay, steady margins and cash flow? Is it a good price, against peers and past deals? What will we do to make it worth more: growth, margins, acquisitions? And what could go wrong?",
+        "Then I would size the downside: what happens to the return if growth stalls or the exit multiple falls. A deal works when the base case gives the target return and the bad case still returns the capital."
+      ],
+      "follow": "Which of those four questions do you think most deals fail on?"
+    },
+    {
+      "level": "core",
+      "q": "What are the main ways a private equity firm creates value in a company it owns?",
+      "a": [
+        "Growing revenue: new markets, new products, better pricing, more salespeople. Improving margins: procurement, cost cuts, better use of plants and systems. Buying smaller companies, add-ons, at lower multiples and folding them in.",
+        "Then there is the capital structure: debt repaid from cash flow raises the equity value. And the people: a new chief executive or chief financial officer, a board with industry experience, and management paid in equity so that they think like owners."
+      ],
+      "follow": "Which of those is most in the fund's control, and which least?"
+    },
+    {
+      "level": "core",
+      "q": "What is the difference between a buyout, growth equity and venture capital?",
+      "a": [
+        "A buyout takes control of a mature company with steady cash flow and funds the price with a lot of debt. Growth equity takes a minority stake in a company that is growing fast and usually already profitable, with little or no debt. Venture capital backs young companies that may not make money yet.",
+        "The risk differs: buyouts lose money in a minority of deals, while in venture most investments fail and a few large winners return the fund."
+      ],
+      "follow": "Which suits your profile best, and why?"
+    },
+    {
+      "level": "core",
+      "q": "What is the difference between IRR and MOIC for a fund, and what are DPI and TVPI?",
+      "a": [
+        "IRR measures how fast money grew; MOIC measures how much. A fund can show a high IRR by returning cash quickly on small deals but a modest MOIC.",
+        "DPI, distributions to paid-in, is the cash actually paid back to LPs divided by what they paid in. TVPI, total value to paid-in, adds the value of the companies still held. LPs trust DPI most because it is cash, not a valuation."
+      ],
+      "follow": "Why might a GP sell a company early to lift IRR?"
+    },
+    {
+      "level": "core",
+      "q": "What is carried interest and a preferred return?",
+      "a": [
+        "Carried interest is the GP's share of the fund's profits, usually 20%. The preferred return, or hurdle, is a minimum return the LPs receive first, often 8% a year.",
+        "Once the hurdle is met, a catch-up usually gives the GP a larger share until it has 20% of all the profit, after which profits split 80/20. If the fund does not beat the hurdle, the GP earns no carry."
+      ],
+      "follow": "What is a clawback, and why do LPs want one?"
+    },
+    {
+      "level": "core",
+      "q": "What would you look for in due diligence?",
+      "a": [
+        "Commercial: the market, the competition and why customers buy, often through customer calls. Financial: a quality of earnings report that checks the EBITDA is real and recurring, and how much working capital the business really needs.",
+        "Legal, tax, IT and environmental checks for anything that could cost money later. And management: whether the team can deliver the plan. Diligence exists to test the investment case and to find what would make us lower the price or walk away."
+      ],
+      "follow": "What is a quality of earnings report, and who writes it?"
+    },
+    {
+      "level": "core",
+      "q": "What makes you walk away from a deal?",
+      "a": [
+        "A price that only works if everything goes right. A business that depends on one customer, one contract or one person. Earnings that diligence cannot confirm, or that rely on adjustments. A market in decline. Management you do not trust.",
+        "The answer that interviewers want is discipline: a good company at the wrong price is a bad investment, and the deals a fund does not do matter as much as the ones it does."
+      ],
+      "follow": "Have you ever changed your mind about something you were sure of? What made you change it?"
+    },
+    {
+      "level": "core",
+      "q": "Pitch me a company you would buy with a private equity fund.",
+      "a": [
+        "Pick a real, private or listed mid-sized company you know well. Say what it does in one line, why the market is attractive, why it wins, what you would pay, how you would make it worth more and how you would sell it.",
+        "Then give the main risk and how you would protect against it. Keep the numbers rough but consistent: entry multiple, leverage, the EBITDA you expect at exit and the return that gives."
+      ],
+      "follow": "Who else would want to buy it, and would they pay more than you?"
+    },
+    {
+      "level": "core",
+      "q": "What are EBITDA adjustments, and why are they scrutinised?",
+      "a": [
+        "Sellers often present an adjusted EBITDA that adds back one-off costs: restructuring, legal settlements, owner salaries above market rates, or savings not yet achieved. Lenders and buyers then price the deal on that figure.",
+        "They are scrutinised because each $1 of adjustment is worth the multiple in price: at 10x, $5 of add-backs adds $50 to the price. A cost that comes back every year is not one-off, and savings not yet made are a forecast, not earnings."
+      ],
+      "follow": "Which add-backs would you accept, and which would you challenge?"
+    },
+    {
+      "level": "core",
+      "q": "How does a strategic buyer differ from a financial sponsor in an auction?",
+      "a": [
+        "A strategic buyer is a company in the same or a related industry. It can often pay more because it expects synergies, such as combined costs or more sales, and it plans to keep the business for good.",
+        "A sponsor buys to sell in a few years, so its price is set by the return it needs and the debt it can raise. Sponsors compete through speed, certainty of funding and a plan for management, often including an equity stake for them."
+      ],
+      "follow": "When can a sponsor outbid a strategic buyer?"
+    },
+    {
+      "level": "core",
+      "q": "What is a buy-and-build strategy?",
+      "a": [
+        "The fund buys a platform company and then acquires smaller businesses in the same market, often at lower multiples because they are small. Combined, they are larger, more efficient and worth a higher multiple.",
+        "Buying add-ons at 6x and selling the whole at 10x creates value through multiple arbitrage on top of synergies. The risk is integration: systems, people and culture that never come together."
+      ],
+      "follow": "Why are small companies usually bought at lower multiples?"
+    },
+    {
+      "level": "advanced",
+      "q": "A company has falling revenue but rising margins. Would you invest?",
+      "a": [
+        "It depends on why. If the business is dropping low-margin products or customers on purpose, revenue falls while profit and cash flow can grow, and that can be a good investment at the right price.",
+        "If revenue falls because the market is shrinking or customers are leaving, cost cuts lift margins for a while but cannot last. I would ask for revenue by product and customer, retention rates and the market's growth before deciding."
+      ],
+      "follow": "What data would you ask for first?"
+    },
+    {
+      "level": "advanced",
+      "q": "How do management incentive plans work in a buyout?",
+      "a": [
+        "Senior managers usually invest some of their own money alongside the fund and receive a larger pool of equity, often 5% to 15% of the company, that pays off if the fund earns its return. It is called sweet equity because it gains more than the fund's shares when the company does well.",
+        "The aim is alignment: managers who stand to make a lot only if the equity value grows think like owners. Leaver terms set what happens to their equity if they leave early."
+      ],
+      "follow": "What is the difference between a good leaver and a bad leaver?"
+    },
+    {
+      "level": "advanced",
+      "q": "What is a secondary transaction, and what is a continuation fund?",
+      "a": [
+        "In a secondary, an LP sells its stake in a fund to another investor, usually at a discount or premium to its stated value, to get cash before the fund ends.",
+        "A continuation fund is led by the GP: it moves one or more companies it still likes from an old fund into a new vehicle. Existing LPs can take cash or roll over, and new investors fund those who leave. It lets the GP keep its best companies for longer, but raises a conflict, since the GP sets the price on both sides."
+      ],
+      "follow": "How would you protect the LPs who sell in a continuation fund?"
+    },
+    {
+      "level": "advanced",
+      "q": "Why do private equity returns tend to look smoother than public market returns?",
+      "a": [
+        "Private companies are valued by the GP, usually each quarter, using models and comparable companies, not by a daily market price. Valuations move less and later than listed prices, so reported volatility looks low.",
+        "The underlying risk is not lower: buyouts carry more debt than most listed companies. Smoothing flatters measures like the Sharpe ratio, which is why investors adjust for it when comparing asset classes."
+      ],
+      "follow": "How would you estimate the true volatility of a buyout fund?"
+    },
+    {
+      "level": "advanced",
+      "q": "What is a vintage year, and why does it matter?",
+      "a": [
+        "A fund's vintage is the year it starts investing. Funds of the same vintage bought in the same market, at similar prices and with similar debt costs, so they are compared with each other.",
+        "Vintage explains much of a fund's return: funds that invested after a crash, when prices were low, have often done better than funds that invested at the top. A good GP is one that ranks well against its own vintage, year after year."
+      ],
+      "follow": "Would you rather invest in a fund raised just after a crash or at the top of a market? Why?"
+    },
+    {
+      "level": "advanced",
+      "q": "You own a company and its largest customer gives notice. What do you do?",
+      "a": [
+        "First, size it: what share of revenue and profit the customer is, when the revenue stops and what that does to the covenants on the debt. Then talk to the customer to learn why, and whether any part of the business can be saved.",
+        "Then act on costs that go with that revenue, speak to the lenders early if a covenant is at risk, and push sales to replace the customer. Investors and lenders take bad news better when they hear it early, with a plan."
+      ],
+      "follow": "What would you tell the lenders, and when?"
+    },
+    {
+      "level": "advanced",
+      "q": "Why might a sponsor accept a lower IRR for a higher MOIC?",
+      "a": [
+        "Because LPs are paid in money, not percentages. A 3.0x return over six years makes more money than 2.0x over three years, even though the IRR is lower: about 20% against about 26%.",
+        "Holding a good company longer also avoids paying fees and taxes on a sale and finding a new deal to reinvest in. Many LPs now ask for both a target IRR and a minimum MOIC."
+      ],
+      "follow": "Work out the IRR of 2.5x over five years."
+    },
+    {
+      "level": "advanced",
+      "q": "How would you value a company in a sector with no listed peers?",
+      "a": [
+        "Use a discounted cash flow as the main method, with the cost of capital taken from companies with similar risk in nearby sectors. Look for private transactions in the sector, even old or small ones, and adjust for size and growth.",
+        "Then cross-check with an LBO analysis: what a sponsor could pay and still make its return. Where the methods disagree, say which you trust more and why."
+      ],
+      "follow": "How would you choose a beta for that company?"
+    },
+    {
+      "level": "advanced",
+      "q": "What are the risks of a dividend recap for the company and for the fund?",
+      "a": [
+        "The company borrows more to pay the fund a dividend, so it carries more debt and more interest, leaving less room if the business slows. Credit ratings may fall and covenants may tighten.",
+        "For the fund it returns cash early, which lifts IRR and DPI, but it has less equity left in the company and a larger downside if the business struggles. Lenders and the press watch recaps closely when markets are hot."
+      ],
+      "follow": "When would you refuse a dividend recap that the lenders are willing to fund?"
+    },
+    {
+      "level": "core",
+      "q": "What do you think about private equity's reputation for cutting jobs?",
+      "a": [
+        "Some buyouts do cut costs and jobs, especially where a business was badly run. But studies of buyouts find mixed results: job cuts in some companies and growth in others, depending on the deal and the industry.",
+        "Answer with balance: a fund's return depends on selling a stronger business in a few years, and a company stripped of people and investment is hard to sell well."
+      ],
+      "follow": "How would you weigh a cost cut that raises EBITDA but hurts customer service?"
+    },
+    {
+      "level": "advanced",
+      "q": "What is unitranche debt, and why is private credit now common in buyouts?",
+      "a": [
+        "Unitranche debt is a single loan that replaces senior and junior debt, at one blended rate, usually from a private credit fund rather than banks.",
+        "Sponsors use it for speed and certainty: one lender, fewer parties to agree, and terms that do not depend on selling the loan to the market. The cost is a higher interest rate than syndicated bank debt."
+      ],
+      "follow": "What do you give up by borrowing from one lender rather than a syndicate?"
+    }
+  ],
+  "mistakes": [
+    "Answering \"why private equity\" with money, prestige or exit opportunities rather than the work itself.",
+    "Giving a deal view with no price: a good company can be a bad investment at the wrong multiple.",
+    "Counting on multiple expansion in the base case, when funds underwrite EBITDA growth and debt paydown.",
+    "Pitching a company without its main risk, or without saying what the fund would do to make it worth more.",
+    "Mixing up the fund's gross return on deals with the net return its LPs receive after fees and carry."
+  ]
+}

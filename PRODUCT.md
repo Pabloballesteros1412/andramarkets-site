@@ -196,16 +196,23 @@ record. The daily note is one module among others, not the centrepiece.
   peak to low and back, its fall, months to the low and to recover, the text
   as reviewed for the simulator, and a link to play it. S&P 500 daily closes,
   price only, Yahoo Finance ^GSPC, fetched at deploy.
-- Interview simulator (`interview-simulator/`, owner-approved sketch, 1 Nov
-  2026): a timed mock interview answered aloud. Pick a track (IB, S&T,
-  AM/ER) and a length (10, 20, 30 minutes; 4, 8, 12 questions, two minutes
-  each); compare with the model answer and its key points, rate yourself, and
-  get a result by topic with the pages to review. Questions are used as they
-  are from the technical topics and the Interview Prep bank and weekly block
-  (with its close-note dates, while under two weeks old); key points, tracks
-  and same-question groups are kept by hand in `data/interview_simulator.json`
-  (the key points are new text, pending the owner's review). Nothing is
-  recorded or sent; progress stays in the browser.
+- Interview simulator (`interview-simulator/`, owner-approved mock, 6 Dec
+  2026): a mock interview answered aloud (the browser's own speech
+  recognition writes it down; the audio is never kept) or typed. Six
+  divisions: IB, S&T, AM/ER, PE, Quant and Fit; 10, 20 or 30 minutes (4, 8,
+  12 questions, two minutes each). After each answer: the key points it used
+  (found by word matching, not AI), the model answer and follow-up, and the
+  reader's own rating. The report (score, by topic, what to work on, every
+  answer) is kept in the account (Supabase table `interview_reports`,
+  `docs/interviews.sql`, own rows only, last 300) when signed in, else in the
+  browser (last 50), and can be shared as a card. AI corrections are left for
+  a later paid option (owner, 6 Dec 2026). Questions come from the technical
+  topics (now with Private equity and Probability and statistics) and the
+  Interview Prep bank and weekly block; key points, tracks and same-question
+  groups are kept by hand in `data/interview_simulator.json`.
+- Your interviews (`account/interviews/`): every mock interview with its
+  report, the score over time, each topic's share nailed, sharing and
+  deletion; linked first on the account screen.
 - Data sources, legal notice and privacy and cookies (`sources/`, `legal/`,
   `privacy/`), linked from the footer. The legal notice covers US, UK and EU
   readers. The operator's legal name, tax number, address and contact email

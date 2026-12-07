@@ -105,6 +105,12 @@ SITE_URL = os.environ.get("SITE_URL", "").strip().rstrip("/")
 PROFILE_API = (os.environ.get("PROFILE_API", "").strip()
                or "https://andra-profile-api.pabloballesteros141.workers.dev").rstrip("/")
 
+# The cascades recorder (worker-cascades/, a Cloudflare Worker) that keeps Binance's liquidation
+# cascades for Crypto, Liquidations to replay, with no trailing slash. Public, like PROFILE_API;
+# the repository variable CASCADES_API overrides it at deploy time.
+CASCADES_API = (os.environ.get("CASCADES_API", "").strip()
+                or "https://andra-cascades.pabloballesteros141.workers.dev").rstrip("/")
+
 # Accounts (owner, 2 Dec 2026): readers sign in on account/ with a link sent by email. The
 # accounts are kept by Supabase Auth (a project in the EU); assets/account.js calls it from
 # the browser. Both values are public: the key is the project's publishable key, made to be
@@ -1152,6 +1158,19 @@ ARRIVE_BOOT = (
 # approved, 1 Nov 2026; site.css has the motion).
 VIEW_TRANSITION = "@media (prefers-reduced-motion: no-preference){@view-transition{navigation:auto;types:section}}"
 
+# Towards the homepage and the account page (owner-approved, 7 Dec 2026): these two pages
+# speak the homepage's language and have no site header, so they take no part in the move
+# between sections. Before, the page left was simply cut; now it fades to black (300ms, home.css)
+# and the homepage plays its short opening, or the account page rises out of the dark (ACCOUNT_BOOT).
+HOME_VT = "@media (prefers-reduced-motion: no-preference){@view-transition{navigation:auto;types:home}}"
+
+# The account page's head: it rises out of the dark when it comes from the homepage (ARRIVE_BOOT)
+# and when it comes from another page by that fade to black.
+ACCOUNT_BOOT = ARRIVE_BOOT + (
+    "addEventListener('pagereveal',function(e){var v=e.viewTransition;if(!v)return;v.ready.catch(function(){});"
+    "if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('arrive')});"
+)
+
 # The arriving half of that move, in the head so it runs before the page's first frame (the
 # moment the browser takes its picture of the new page). assets/site.js leaves a note as the
 # page before goes (andra-move: whether the move started from the menu, and whether it goes
@@ -1211,8 +1230,8 @@ HOME_ARROW = ('<svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="
 
 def page(notes, cal):
     """The homepage: a horizon of light, the horse forming from its dust beside the statement,
-    then one screen for each group of the menu and a closing screen (assets/home.css,
-    assets/home.js). The Research chart is the S&P 500 at the close of every published note."""
+    then one screen for each group of the menu, the Forum's screen with messages coming in (assets/home-forum.js;
+    owner, 7 Dec 2026) and a closing screen (assets/home.css, assets/home.js). The Research chart is the S&P 500 at the close of every published note."""
     spx = [n["closes"]["spx"]["last"] for n in sorted(notes, key=lambda n: n["date"])
            if (n.get("closes") or {}).get("spx", {}).get("last")]
     data = {"spx": spx or [0, 0],
@@ -1220,12 +1239,15 @@ def page(notes, cal):
             "sign": f'assets/crypto-sign.webp?v={ver("crypto-sign.webp")}' if CRYPTO_PUBLIC else "",
             "saturn": f'assets/saturn.jpg?v={ver("saturn.jpg")}', "ring": f'assets/saturn-ring.png?v={ver("saturn-ring.png")}'}
     groups = "".join(
-        f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>{name}</h2>'
+        # the group's name opens its map too, not only the line under it (owner, 7 Dec 2026)
+        f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>'
+        + (f'<a class="sec__name" href="{GROUP_MAPS[key][0]}">{name}</a>' if key in GROUP_MAPS else name) + '</h2>'
         f'<ul class="links">'  # no sentence under the name (owner, 3 Dec 2026: only what can be pressed)
         + "".join(f'<li><a href="{href}">{label}</a></li>' for label, href, _ in
                   (((GROUP_MAPS[key][1], GROUP_MAPS[key][0], ""),) + HOME_MORE.get(key, ()) if key in GROUP_MAPS else links)) + "</ul></div></section>\n"
         for key, name, _, links in NAV_GROUPS)
-    menu = "".join(f'<a href="#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
+    # the bar's group words open each group's map, as the site header does, not the group's screen below (owner, 7 Dec 2026)
+    menu = "".join(f'<a href="{GROUP_MAPS[key][0] if key in GROUP_MAPS else "#" + key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     words = " ".join(f'<span class="w">{w}</span>' for w in
                      "What moved, and why. Every trading day, after the New York close.".split())
     year = dt.datetime.now(dt.timezone.utc).year
@@ -1236,21 +1258,23 @@ def page(notes, cal):
 <header class="bar"><a class="brand" href="#top" aria-label="Andra Markets, home"><img src="assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
 <nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a><a href="contact/">Contact</a><a href="account/">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
 <nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="forum/">Forum</a><a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a></nav>
-<nav class="rail" aria-label="Page sections"><a href="#top" aria-label="Top"></a><a href="#record" aria-label="The record"></a>{"".join(f'<a href="#{key}" aria-label="{name}"></a>' for key, name, _, _ in NAV_GROUPS)}<a href="#contact" aria-label="Contact"></a></nav>
+<nav class="rail" aria-label="Page sections"><a href="#top" aria-label="Top"></a><a href="#record" aria-label="The record"></a>{"".join(f'<a href="#{key}" aria-label="{name}"></a>' for key, name, _, _ in NAV_GROUPS)}<a href="#forum" aria-label="Forum"></a><a href="#contact" aria-label="Contact"></a></nav>
 <main id="main">
 <section class="sec sec--hero" id="top" data-shape="0"><div class="sec__in"><h1>Markets, on the record.</h1></div>
 <div class="home-tape"><a class="home-tape__go" href="live-markets/">Live Markets{HOME_ARROW}</a>
 <div class="tv tv--tape" data-tv="tape" data-tv-defer><div class="tv__frame" role="group" aria-label="Live quotes, from TradingView"></div></div>
 <a class="home-tape__hit" href="live-markets/" tabindex="-1" aria-hidden="true"></a></div></section>
 <section class="sec statement" id="record" data-shape="0"><p class="state">{words}</p></section>
-{groups}<section class="sec sec--end" id="contact" data-shape="7"><div class="sec__in"><h2>On the record, every trading day.</h2>
+{groups}<section class="sec sec--l sec--forum" id="forum" data-shape="7"><div class="sec__in"><h2><a class="sec__name" href="forum/">Forum</a></h2>
+<ul class="links"><li><a href="forum/">Open the forum</a></li></ul></div><div class="hf-room" id="hf-room" aria-hidden="true"></div></section>
+<section class="sec sec--end" id="contact" data-shape="7"><div class="sec__in"><h2>On the record, every trading day.</h2>
 <p class="gos"><a class="go" href="forum/">Forum{HOME_ARROW}</a><a class="go" href="contact/">Contact us{HOME_ARROW}</a></p></div>
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="legal/">For information only. Not investment advice.</a> &middot; <a href="privacy/">Privacy and cookies</a> &middot; <a href="privacy/#storage" data-ck-open>Cookie settings</a></span></footer></section>
 </main>
 <script type="application/json" id="home-data">{json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")}</script>""",
         home="",
         base="",
-        scripts=("space.js", "home.js", "markets-config.js", "markets.js"),
+        scripts=("space.js", "home.js", "home-forum.js", "markets-config.js", "markets.js"),
         nav=False,
         footer=False,
         scene=False,
@@ -1262,6 +1286,7 @@ def page(notes, cal):
         # If the scene never starts they are shown after four seconds.
         head=(f'\n<link rel="preload" href="assets/horse-particles.webp?v={ver("horse-particles.webp")}" as="image" type="image/webp">'
               f'\n<script>{HOME_BOOT}</script>'
+              f'\n<style>{HOME_VT}</style>'
               # without JavaScript nothing lights the statement's words as it scrolls by: shown lit
               '\n<noscript><style>.statement .w{color:var(--ink)}</style></noscript>'),
     )
@@ -1473,7 +1498,7 @@ NAV_GROUPS = (
         ("Stablecoins &amp; DeFi", "crypto/stablecoins/", "The dollars on blockchains and the money at work there."),)),
     ("careers", "Careers", "For students breaking into markets.", (
         ("Interview prep", "interview-prep/", "This week's markets and the questions interviewers ask."),
-        ("Interview simulator", "interview-simulator/", "A timed mock interview, answered aloud, scored by topic."),
+        ("Interview simulator", "interview-simulator/", "A mock interview in six divisions, answered aloud or typed, with a report kept in your account."),
         ("Break into Wall Street", "break-into-wall-street/", "Roles, CV, networking, technicals, visas."),
         ("Recruiting calendar", "recruiting-calendar/", "When US firms open and close applications."),
         ("Firms", "firms/", "The banks, boutiques and funds that hire, and for what."),
@@ -1529,8 +1554,8 @@ GROUP_MAPS = {"markets": ("markets/", "All markets, on one map"),
 
 
 # The forum's own group in the menu (owner, 6 Dec 2026: "esta sección tendrá un grupo nuevo en el menú"), after
-# Careers: a word that opens the chat room, like the groups that are one map. Only the site header carries it: the
-# homepage's screens stay one per group of NAV_GROUPS, and its own bar already names the forum.
+# Careers: a word that opens the chat room, like the groups that are one map. On the homepage it has a screen of its
+# own after Careers (owner, 7 Dec 2026), written in page() itself, with the close's horizon behind it (data-shape 7).
 NAV_LINKS = (("Forum", "forum/"),)
 
 
@@ -1895,7 +1920,7 @@ CAREERS_MAP = (
     ("interview-prep", "Interview prep", "interview-prep/",
      (("This week", "interview-prep/#ip-week"), ("Question bank", "interview-prep/#ip-bank"))),
     ("interview-simulator", "Interview simulator", "interview-simulator/",
-     (("Mock interview", "interview-simulator/#isim"), ("What each track covers", "interview-simulator/#isim-cov"))),
+     (("Mock interview", "interview-simulator/#isim"), ("What each division covers", "interview-simulator/#isim-cov"), ("Your interviews", "account/interviews/"))),
     ("break-into-wall-street", "Break into Wall Street", "break-into-wall-street/",
      (("The roles", "break-into-wall-street/#pw-roles"), ("A one-page CV", "break-into-wall-street/#pw-cv"),
       ("Networking", "break-into-wall-street/#pw-net"), ("Technical preparation", "break-into-wall-street/#pw-tech"),
@@ -4551,9 +4576,10 @@ def account_page():
     in the homepage's language, a headline over the horizon of light (assets/horizon.js) and,
     signed out, one field. assets/account.js shows one of four screens: sign in, check your
     email, the account, and the question before deleting it. Kept out of search engines."""
-    menu = "".join(f'<a href="../#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
+    # each group goes straight to its map, as in the site header, not back to its screen on the homepage (owner, 7 Dec 2026)
+    menu = "".join(f'<a href="../{GROUP_MAPS[key][0] if key in GROUP_MAPS else "#" + key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
-        ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
+        ("Your interviews", "account/interviews/"), ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
         ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
         ("Division test", "division-test/"), ("CV builder", "cv-builder/"), ("Forum", "forum/")))
     year = dt.datetime.now(dt.timezone.utc).year
@@ -4606,7 +4632,8 @@ def account_page():
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><button type="button" id="acct-del" hidden>Delete my account &middot;&nbsp;</button><a href="../privacy/">Privacy and cookies</a> &middot; <a href="../privacy/#storage" data-ck-open>Cookie settings</a></span></footer></section>
 </main>""",
         home="../", base="../", path="account/", scripts=("space.js", "horizon.js", "account.js"),
-        nav=False, footer=False, scene=False, index=False, bare=("home.css", "account.css"))
+        nav=False, footer=False, scene=False, index=False, bare=("home.css", "account.css"),
+        head=f'\n<script>{ACCOUNT_BOOT}</script>\n<style>{HOME_VT}</style>')
 
 
 def contact_page():
@@ -6472,9 +6499,9 @@ def companies_index(data):
   <div class="wrap">
     <header class="page__head">
       <h1 class="page__title">Companies</h1>
-      <p class="lede">{CO_TOTAL} companies: the S&amp;P 1500 (the S&amp;P 500, MidCap 400 and SmallCap 600), the STOXX Europe 600 and the {MARKET_N['asia']} largest across the six Asian markets, the companies the earnings calendar follows, ranked by market value in dollars. Each has a page with its valuation, its peers, where its revenue goes and how the shares have done against the market. Search finds any other US-listed company too.</p>
     </header>
-    <section class="co-globe" aria-labelledby="co-globe-h" hidden>
+    <noscript><style>.co-globe{{display:none}}</style></noscript>
+    <section class="co-globe" aria-labelledby="co-globe-h">
       <div class="lens-h"><h2 class="visually-hidden" id="co-globe-h">The companies as a globe</h2><p class="lens-read" aria-live="polite"></p></div>
       <canvas class="lens" role="img" aria-label="A turning globe of the companies below, grouped by sector."></canvas>
       <script type="application/json" id="globe-data">{globe}</script>
@@ -7042,7 +7069,8 @@ MOVED = {
 
 TECH_DIR = ROOT / "data" / "technicals"
 TECH_ORDER = ["accounting", "valuation", "lbo", "mergers-and-acquisitions", "markets", "rates-and-the-fed",
-              "stock-pitch", "brainteasers-and-mental-maths", "behavioural-and-fit"]
+              "stock-pitch", "brainteasers-and-mental-maths", "behavioural-and-fit", "private-equity",
+              "probability-and-statistics"]
 
 
 def load_technicals():
@@ -8094,7 +8122,7 @@ def known_inline(body):
     """Whether an inline script is one the build itself writes. The policy hashes
     only these, so text injected into a page from fetched data can never become
     an allowed script, even as a whole <script> element."""
-    allowed = {THEME_BOOT, ARRIVE_BOOT + MOVE_BOOT, HOME_BOOT, PROFILE_REDIRECT_JS,
+    allowed = {THEME_BOOT, ARRIVE_BOOT + MOVE_BOOT, ACCOUNT_BOOT, HOME_BOOT, PROFILE_REDIRECT_JS,
                SPECULATION.split(">", 1)[1].rsplit("</script>", 1)[0]}
     # moved_redirect(): a relative address made of the site's own folder names.
     return body in allowed or bool(re.fullmatch(r'location\.replace\("(\.\./)*[a-z0-9/-]*(#[a-z0-9-]+)?"\);', body))
@@ -8139,7 +8167,7 @@ def csp_policy(page_html):
     framed = live or "assets/connections.js" in page_html
     # Crypto's live pages ask their source themselves from the reader's browser: Pulse mempool.space's API,
     # Liquidations Binance's futures streams (tools/page_crypto.py, pulse_page and liq_page).
-    feeds = ("" if "assets/crypto-pulse.js" not in page_html else " https://mempool.space") + ("" if "assets/crypto-liq.js" not in page_html else " wss://fstream.binance.com")
+    feeds = ("" if "assets/crypto-pulse.js" not in page_html else " https://mempool.space") + ("" if "assets/crypto-liq.js" not in page_html else f" wss://fstream.binance.com {CASCADES_API}")
     # The account page (assets/account.js) calls Supabase, where the accounts are kept.
     accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):

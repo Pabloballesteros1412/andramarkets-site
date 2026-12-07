@@ -35,6 +35,8 @@ h1,h2{margin:0;font-family:var(--display);font-weight:700;letter-spacing:-.035em
 h1,h2,.state{color:var(--ink-head)}
 h1{font-size:clamp(2.75rem,6.2vw,5.75rem)}
 h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
+/* a group's name opens its map (owner, 7 Dec 2026): it looks as it did, the arrow under it already says it can be pressed */
+.sec__name{color:inherit;text-decoration:none}.sec__name:hover{color:var(--ink)}
 .copy{margin:22px 0 0;max-width:26em;font-size:clamp(1rem,1.3vw,1.1875rem);font-weight:400;line-height:1.5;color:var(--ink-2)}
 .go{display:inline-flex;align-items:center;gap:18px;margin-top:44px;font-size:.8125rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
 .arr{width:56px;height:10px;transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-origin:left center}
@@ -108,5 +110,44 @@ h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
  html.is-leaving #scene,html.is-leaving #figs{opacity:0;transform:scale(1.9)}
  html.is-leaving main,html.is-leaving .bar,html.is-leaving .rail{opacity:0!important;animation:none}
 }
+/* coming here from a section page (HOME_VT in tools/build_site.py, owner-approved 7 Dec 2026): the page left fades to
+   black over this one, which is already dark at its first frame (the homepage's opening, the account page's arrival) */
+@media(prefers-reduced-motion:no-preference){
+ html:active-view-transition-type(home)::view-transition-old(root){animation:home-vt-out .3s cubic-bezier(.4,0,1,1) both}
+ html:active-view-transition-type(home)::view-transition-new(root){animation:none}
+ @keyframes home-vt-out{to{opacity:0}}
+}
 /* the close: Forum beside Contact us (owner, 6 Dec 2026) */
 .gos{display:flex;flex-wrap:wrap;gap:0 48px;margin:0}
+
+/* Forum (owner-approved mock, 7 Dec 2026: docs/proposals/home-forum.html): its name and link on the left, the room on
+   the right, where messages keep coming in (assets/home-forum.js). The bubbles are the forum's own (assets/forum.css):
+   names never coloured; a move in --up-text or --down-text, with its sign. Behind it, the close's horizon. */
+.sec--forum{justify-content:space-between;gap:48px;padding-right:max(calc(var(--gut) + 40px),env(safe-area-inset-right,0px))}  /* clear of the rail */
+.hf-room{flex:0 1 460px;height:min(72vh,620px);display:flex;flex-direction:column;justify-content:flex-end;gap:6px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 34%);mask-image:linear-gradient(to bottom,transparent 0,#000 34%)}
+.hf-m{display:flex;flex-direction:column;align-items:flex-start;transform-origin:left bottom}
+.hf-m.hf-me{align-items:flex-end;transform-origin:right bottom}
+.hf-m.hf-cont{margin-top:-3px}
+.hf-new>.hf-b,.hf-new>.hf-typing{animation:hf-in .7s cubic-bezier(.22,1,.36,1) both}
+@keyframes hf-in{from{opacity:0;transform:translateY(18px) scale(.97);filter:blur(4px)}}
+.hf-b{max-width:84%;box-sizing:border-box;background:#141618;padding:7px 10px 7px 12px;border-radius:14px;font-size:.9375rem;line-height:1.4;color:var(--ink)}
+.hf-first .hf-b{border-top-left-radius:4px}
+.hf-me .hf-b{background:#2a2e31}.hf-me.hf-first .hf-b{border-top-left-radius:14px;border-top-right-radius:4px}
+.hf-who{display:block;font-size:.8125rem;font-weight:600;color:var(--ink-2);margin-bottom:2px}.hf-who i{font-style:normal;font-weight:400;color:var(--ink-3);margin-left:6px}
+.hf-t{float:right;font-size:.6875rem;color:#9a9fa2;margin:8px 0 -4px 12px;font-variant-numeric:tabular-nums}
+.hf-tk{font-weight:600}.hf-up{color:#1fd27a}.hf-down{color:#ff4b52}
+.hf-rx{display:flex;gap:4px;margin:-5px 8px 0;position:relative}
+.hf-rx span{display:inline-flex;align-items:center;gap:4px;font-size:.8125rem;line-height:1;padding:3px 7px;border-radius:12px;background:#0c0d0e;border:1px solid rgba(242,243,243,.1);animation:hf-pop .45s cubic-bezier(.22,1,.36,1) both}
+.hf-rx b{font-weight:400;font-size:.75rem;color:var(--ink-2);font-variant-numeric:tabular-nums}
+@keyframes hf-pop{from{opacity:0;transform:scale(.5) translateY(4px)}}
+.hf-chart{display:block;margin:4px 0 6px;padding:10px 12px 8px;border-radius:10px;background:rgba(0,0,0,.5);width:280px;max-width:100%;box-sizing:border-box}
+.hf-ct{display:block;margin:0 0 6px;font-size:.8125rem;font-weight:600}.hf-ct>span{font-weight:400;color:#9a9fa2;margin-left:6px}
+.hf-chart svg{display:block;width:100%;height:auto}
+.hf-typing{display:inline-flex;gap:4px;padding:11px 12px;border-radius:14px;background:#141618}
+.hf-typing i{width:6px;height:6px;border-radius:50%;background:var(--ink-3);animation:hf-dot 1.1s infinite}
+.hf-typing i:nth-child(2){animation-delay:.15s}.hf-typing i:nth-child(3){animation-delay:.3s}
+@keyframes hf-dot{30%{transform:translateY(-3px);background:var(--ink-2)}}
+.hf-typing.hf-bye{transition:opacity .25s ease,transform .25s ease;opacity:0;transform:scale(.9)}
+@media(max-width:860px){.sec--forum{flex-direction:column;align-items:stretch;justify-content:flex-end;gap:28px;padding-right:max(var(--gut),env(safe-area-inset-right,0px))}.hf-room{flex:none;height:46svh;order:-1}}
+@media(prefers-reduced-motion:reduce){.hf-new>.hf-b,.hf-new>.hf-typing,.hf-rx span,.hf-typing i{animation:none!important}}

@@ -41,7 +41,7 @@ tools, an economic calendar, a daily close note, a research library, interview p
 - `tools/page_recession_watch.py`, `tools/recession_data.py`, `assets/recession.js`: Recession watch (`recession-watch/`): five indicators and NBER recessions from FRED, fetched at deploy time (below).
 - `tools/page_chart_of_the_day.py`, `assets/chart-of-the-day.js`: Chart of the day (`chart-of-the-day/`), one chart per close note.
 - `tools/page_market_history.py`, `assets/market-history.js`, `tools/history_data.py`: Market history (`market-history/`), its S&P 500 history fetched at deploy (below).
-- `data/interview_simulator.json`, `assets/interview-sim.js`, `tools/page_interview_simulator.py`: the Interview simulator (`interview-simulator/`): tracks and their topics, lengths, same-question groups and the key points of each model answer, kept by hand. The build drops any key point whose words or figures are not in its answer and prints it, as it does key points for a question whose wording changed.
+- `data/interview_simulator.json`, `assets/interview-sim.js`, `tools/page_interview_simulator.py`: the Interview simulator (`interview-simulator/`) and Your interviews (`account/interviews/`), with `assets/interview-core.js` (reports kept in the account, table `interview_reports` in `docs/interviews.sql`, or in the browser; the share card), `assets/your-interviews.js` and `assets/interview.css`: divisions (tracks) and their topics, lengths, same-question groups and the key points of each model answer, kept by hand. The build drops any key point whose words or figures are not in its answer and prints it, as it does key points for a question whose wording changed.
 - `tools/legal_content.py`: the legal notice (`legal/`) and the privacy and cookies policy (`privacy/`).
 - `assets/lab.js`: ten of the eleven Lab tools (`lab/`), which run entirely in the browser. The inputs that differ from a tool's defaults are kept in the URL fragment (`#yld=5&freq=1`), never sent to the server, so a link shares a setup.
 - `assets/portfolio.js`: the eleventh, the portfolio analyser (`lab/portfolio-analyser/`): holdings entered as weights or dollar amounts, measured in US dollars in the browser. A setup that differs from the opening one is kept in the URL fragment (`#p=AAPL~18,MSFT~16&m=a`).
@@ -487,6 +487,26 @@ GitHub Pages address. Optional: bind a KV namespace `STALE`
 (see `wrangler.toml`) so a vendor outage or a spent quota serves the last
 good answer, marked with its date. To change a key, update the repository
 secret and run **Deploy profile API** again. Tests: `cd worker && npm test`.
+
+## Liquidation cascades
+
+Crypto, Liquidations (`crypto/liquidations/`) follows Binance's futures liquidations live in the
+reader's browser. Binance keeps no public history of them, so a second Cloudflare Worker,
+`worker-cascades/`, listens all day and records every cascade (more than $4M of one side closed
+inside 30 seconds) with the two minutes before it, for the page to replay. The last thirty are kept.
+
+- **How it runs:** one Durable Object (`Listener`, SQLite storage, placed in Western Europe because
+  Binance refuses some countries) holds the connection to Binance's public streams; a cron trigger
+  every minute and its own alarm every 30 seconds reconnect it if it drops. No key is needed.
+- **Deploy:** `.github/workflows/cascades-api.yml` tests and deploys it on every push to `main` that
+  touches `worker-cascades/`, with the same `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets
+  as the profile API. It fits the Workers Free plan (one object awake all day, a cron a minute).
+- **Address:** the site calls `https://andra-cascades.<your workers.dev subdomain>.workers.dev`, set as
+  `CASCADES_API` in `tools/build_site.py`; a repository variable `CASCADES_API` overrides it.
+- **Check it:** `<address>/status` says whether it is connected and when it last heard from Binance;
+  `<address>/cascades` lists what it has recorded. The page shows nothing of it until the first
+  cascade is recorded, and says nothing if the Worker cannot be reached.
+- **Tests:** `cd worker-cascades && npm test` (detection and routes).
 
 ## Accounts
 

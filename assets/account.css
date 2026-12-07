@@ -34,3 +34,12 @@ html.signed:not(.acct-ready) .acct{visibility:hidden}
 @media(max-width:860px){.acct-links{flex-direction:column;gap:12px;margin-top:28px}}
 /* phones: the screen with the most on it (create an account) still ends above the horizon */
 @media(max-width:860px){.sec--hero:has(.acct){padding-block:88px 44svh}.acct-form{margin-top:26px}.acct .go{margin-top:24px}}
+/* arriving (ACCOUNT_BOOT in tools/build_site.py, owner-approved 7 Dec 2026): the horizon comes up out of the dark and
+   the screen rises into place over it, as an inner page does when it comes from the homepage */
+@media(prefers-reduced-motion:no-preference){
+ html.arrive #scene{animation:acct-fade .9s ease .25s backwards}
+ html.arrive main .sec__in,html.arrive .foot{animation:acct-rise .7s cubic-bezier(.2,.8,.2,1) .35s backwards}
+ html.arrive .bar{animation:acct-fade .6s ease .45s backwards}
+ @keyframes acct-fade{from{opacity:0}}
+ @keyframes acct-rise{from{opacity:0;transform:translateY(12px)}}
+}
