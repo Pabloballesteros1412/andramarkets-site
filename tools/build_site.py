@@ -1158,6 +1158,19 @@ ARRIVE_BOOT = (
 # approved, 1 Nov 2026; site.css has the motion).
 VIEW_TRANSITION = "@media (prefers-reduced-motion: no-preference){@view-transition{navigation:auto;types:section}}"
 
+# Towards the homepage and the account page (owner-approved, 7 Dec 2026): these two pages
+# speak the homepage's language and have no site header, so they take no part in the move
+# between sections. Before, the page left was simply cut; now it fades to black (300ms, home.css)
+# and the homepage plays its short opening, or the account page rises out of the dark (ACCOUNT_BOOT).
+HOME_VT = "@media (prefers-reduced-motion: no-preference){@view-transition{navigation:auto;types:home}}"
+
+# The account page's head: it rises out of the dark when it comes from the homepage (ARRIVE_BOOT)
+# and when it comes from another page by that fade to black.
+ACCOUNT_BOOT = ARRIVE_BOOT + (
+    "addEventListener('pagereveal',function(e){var v=e.viewTransition;if(!v)return;v.ready.catch(function(){});"
+    "if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('arrive')});"
+)
+
 # The arriving half of that move, in the head so it runs before the page's first frame (the
 # moment the browser takes its picture of the new page). assets/site.js leaves a note as the
 # page before goes (andra-move: whether the move started from the menu, and whether it goes
@@ -1226,12 +1239,15 @@ def page(notes, cal):
             "sign": f'assets/crypto-sign.webp?v={ver("crypto-sign.webp")}' if CRYPTO_PUBLIC else "",
             "saturn": f'assets/saturn.jpg?v={ver("saturn.jpg")}', "ring": f'assets/saturn-ring.png?v={ver("saturn-ring.png")}'}
     groups = "".join(
-        f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>{name}</h2>'
+        # the group's name opens its map too, not only the line under it (owner, 7 Dec 2026)
+        f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>'
+        + (f'<a class="sec__name" href="{GROUP_MAPS[key][0]}">{name}</a>' if key in GROUP_MAPS else name) + '</h2>'
         f'<ul class="links">'  # no sentence under the name (owner, 3 Dec 2026: only what can be pressed)
         + "".join(f'<li><a href="{href}">{label}</a></li>' for label, href, _ in
                   (((GROUP_MAPS[key][1], GROUP_MAPS[key][0], ""),) + HOME_MORE.get(key, ()) if key in GROUP_MAPS else links)) + "</ul></div></section>\n"
         for key, name, _, links in NAV_GROUPS)
-    menu = "".join(f'<a href="#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
+    # the bar's group words open each group's map, as the site header does, not the group's screen below (owner, 7 Dec 2026)
+    menu = "".join(f'<a href="{GROUP_MAPS[key][0] if key in GROUP_MAPS else "#" + key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     words = " ".join(f'<span class="w">{w}</span>' for w in
                      "What moved, and why. Every trading day, after the New York close.".split())
     year = dt.datetime.now(dt.timezone.utc).year
@@ -1268,6 +1284,7 @@ def page(notes, cal):
         # If the scene never starts they are shown after four seconds.
         head=(f'\n<link rel="preload" href="assets/horse-particles.webp?v={ver("horse-particles.webp")}" as="image" type="image/webp">'
               f'\n<script>{HOME_BOOT}</script>'
+              f'\n<style>{HOME_VT}</style>'
               # without JavaScript nothing lights the statement's words as it scrolls by: shown lit
               '\n<noscript><style>.statement .w{color:var(--ink)}</style></noscript>'),
     )
@@ -4557,7 +4574,8 @@ def account_page():
     in the homepage's language, a headline over the horizon of light (assets/horizon.js) and,
     signed out, one field. assets/account.js shows one of four screens: sign in, check your
     email, the account, and the question before deleting it. Kept out of search engines."""
-    menu = "".join(f'<a href="../#{key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
+    # each group goes straight to its map, as in the site header, not back to its screen on the homepage (owner, 7 Dec 2026)
+    menu = "".join(f'<a href="../{GROUP_MAPS[key][0] if key in GROUP_MAPS else "#" + key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
         ("Your interviews", "account/interviews/"), ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
         ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
@@ -4612,7 +4630,8 @@ def account_page():
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><button type="button" id="acct-del" hidden>Delete my account &middot;&nbsp;</button><a href="../privacy/">Privacy and cookies</a> &middot; <a href="../privacy/#storage" data-ck-open>Cookie settings</a></span></footer></section>
 </main>""",
         home="../", base="../", path="account/", scripts=("space.js", "horizon.js", "account.js"),
-        nav=False, footer=False, scene=False, index=False, bare=("home.css", "account.css"))
+        nav=False, footer=False, scene=False, index=False, bare=("home.css", "account.css"),
+        head=f'\n<script>{ACCOUNT_BOOT}</script>\n<style>{HOME_VT}</style>')
 
 
 def contact_page():
@@ -8101,7 +8120,7 @@ def known_inline(body):
     """Whether an inline script is one the build itself writes. The policy hashes
     only these, so text injected into a page from fetched data can never become
     an allowed script, even as a whole <script> element."""
-    allowed = {THEME_BOOT, ARRIVE_BOOT + MOVE_BOOT, HOME_BOOT, PROFILE_REDIRECT_JS,
+    allowed = {THEME_BOOT, ARRIVE_BOOT + MOVE_BOOT, ACCOUNT_BOOT, HOME_BOOT, PROFILE_REDIRECT_JS,
                SPECULATION.split(">", 1)[1].rsplit("</script>", 1)[0]}
     # moved_redirect(): a relative address made of the site's own folder names.
     return body in allowed or bool(re.fullmatch(r'location\.replace\("(\.\./)*[a-z0-9/-]*(#[a-z0-9-]+)?"\);', body))

@@ -111,13 +111,18 @@ def pages(site):
   </div>
 </main>"""
     # Where a company clicked in a heatmap lands: assets/company-go.js sends it on to its page.
+    # It takes part in the move between pages, with its words held back for a moment (owner,
+    # 7 Dec 2026): the heatmap fades, the header stays, and the company's page rises, as one move;
+    # the words show only if the page is still here after 1.5s.
     go = site.shell(
         title="Opening the company: Andra Markets", desc="Opening the company's page.",
         body='<main id="main" class="page"><div class="wrap"><header class="page__head">'
              '<h1 class="page__title">Companies</h1><p class="lede">Opening the company. If nothing happens, go to '
              '<a class="link" href="../">Companies</a>.</p></header></div></main>',
         home="../../", base="../../", path="companies/go/", scripts=("search-index.js", "company-go.js"),
-        scene=False, index=False)
+        head="\n<style>main{visibility:hidden;animation:go-show 0s 1.5s forwards}"
+             "@keyframes go-show{to{visibility:visible}}</style>",
+        index=False)
     return {"companies/go/": go, "live-markets/": site.shell(
         title="Live Markets: Andra Markets",
         desc="Live quotes and charts for indices, shares, currencies, commodities, bonds and crypto, with movers, "

@@ -12,6 +12,22 @@
     sheet.addEventListener("click", function (e) { if (e.target.closest("a")) menu(false); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") menu(false); });
   }
+  // leaving for another page, as from the homepage (assets/home.js; owner-approved, 7 Dec 2026): the horizon
+  // carries the eye in and the screen goes dark, then the page changes; the next page rises out of the dark
+  (function () {
+    var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, going = false;
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a[href]"); if (!a || going || e.defaultPrevented || a.hasAttribute("data-ck-open")) return;
+      var href = a.getAttribute("href"); if (!href || href.charAt(0) === "#" || a.target || a.hasAttribute("download") || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
+      if (a.origin !== location.origin || a.pathname === location.pathname) return;
+      try { sessionStorage.setItem("andra-arrive", String(Date.now())); } catch (err) { /* private mode */ }
+      if (reduce) return;
+      e.preventDefault(); going = true; document.documentElement.classList.add("is-leaving");
+      setTimeout(function () { location.href = a.href; }, 640);
+    });
+    addEventListener("pageshow", function (e) { if (e.persisted) { going = false; document.documentElement.classList.remove("is-leaving"); } });
+    addEventListener("pageswap", function (e) { if (e.viewTransition) e.viewTransition.skipTransition(); });
+  })();
   var root = document.getElementById("acct"); if (!root) return;
   var API = root.getAttribute("data-api"), KEY = root.getAttribute("data-key"), STORE = "andra-session", MIN = 8;
   var html = document.documentElement, title = root.querySelector("h1"), del = document.getElementById("acct-del");
