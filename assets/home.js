@@ -178,7 +178,7 @@
   // knots and arcs, Tools the reel's tree on both sides of a bottleneck, Research a burst, Careers the web.
   var fc = document.createElement("canvas"), fx = fc.getContext("2d"); fc.id = "figs"; fc.setAttribute("aria-hidden", "true"); cv.parentNode.insertBefore(fc, cv.nextSibling);
   var TINT = [null, ["208,190,255", "172,144,255", "132,104,255"], ["255,214,150", "255,190,110", "255,160,70"], ["255,238,216", "236,196,150", "190,140,100"], ["226,236,252", "215,230,255", "190,215,255"], null, ["120,185,255", "60,140,255", "30,100,255"]];
-  var fseed = 5, FC, FA = 1, FL = 1; function fr() { fseed = (fseed * 16807) % 2147483647; return fseed / 2147483647; }
+  var fseed = 5, FC, FA = 1, FL = 1, fres = 1, figsBlank = false; function fr() { fseed = (fseed * 16807) % 2147483647; return fseed / 2147483647; }
   function fstr(n) { var a = []; for (var i = 0; i < n; i++) a.push({ r: Math.sqrt(fr()), tw: (fr() - 0.5) * 1.4, ph: fr() * 6.28, sp: 0.5 + fr() }); return a; }
   function fglow(x, y, r, a) { a *= FA; var g = fx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, "rgba(255,255,255," + a.toFixed(3) + ")"); g.addColorStop(0.25, "rgba(" + FC[1] + "," + (a * 0.45).toFixed(3) + ")"); g.addColorStop(1, "rgba(" + FC[2] + ",0)"); fx.fillStyle = g; fx.fillRect(x - r, y - r, r * 2, r * 2); }
   function frope(ax, ay, bx, by, bow, st, wide, base, t, pulses, key) {
@@ -220,7 +220,10 @@
   // Crypto's picture is drawn five screens down: fetched once the page is idle, so it never competes with the horse.
   var SIGN = new Image(); if (DATA.sign) (window.requestIdleCallback || function (f) { window.setTimeout(f, 1500); })(function () { SIGN.src = DATA.sign; if (SIGN.decode) SIGN.decode().catch(function () {}); }, { timeout: 4000 });
   function figs(t, wts, cxN, cyN, obj, intro) {
-    var d = Math.min(2, window.devicePixelRatio || 1), w = Math.round(W * d), h = Math.round(H * d); if (fc.width !== w || fc.height !== h) { fc.width = w; fc.height = h; }
+    var d = Math.max(1, Math.min(2, window.devicePixelRatio || 1) * fres), w = Math.round(W * d), h = Math.round(H * d); if (fc.width !== w || fc.height !== h) { fc.width = w; fc.height = h; figsBlank = false; }
+    var any = wts[5] > 0.01; for (var n0 = 1; n0 <= 6; n0++) if (wts[n0] >= 0.01) any = true;
+    if (!any && figsBlank) { if (SAT && SAT.css) { SAT.css = ""; SAT.c.style.display = "none"; } return false; }   // a still, empty canvas costs nothing
+    figsBlank = !any;
     fx.setTransform(1, 0, 0, 1, 0, 0); fx.clearRect(0, 0, w, h); fx.globalCompositeOperation = "lighter";
     var X0 = (cxN * 0.5 + 0.5) * w, Y0 = (0.5 - cyN * 0.5) * h, R = obj * h * 0.5 * 2.75 / 3.4; FL = d * Math.max(0.8, Math.min(1.5, R / (330 * d)));
     if (SAT && SAT.css && wts[3] < 0.01) { SAT.css = ""; SAT.c.style.display = "none"; }
@@ -229,6 +232,7 @@
     // Crypto: Bitcoin's sign with its walls built of a golden nebula, a picture (tools/make_crypto_sign.py) that breathes (owner, 28 Nov 2026)
     var a5 = wts[5]; if (a5 > 0.01 && SIGN.complete && SIGN.naturalWidth) { var s5 = R * (2.5 + 0.12 * a5) * (1 + 0.012 * Math.sin(t * 0.35)), br = 0.9 + 0.1 * Math.sin(t * 0.6);
       fx.globalAlpha = Math.min(1, a5 * a5 * intro * br); fx.drawImage(SIGN, X0 - s5 / 2, Y0 - s5 / 2, s5, s5); fx.globalAlpha = Math.min(1, a5 * a5 * intro) * (0.1 + 0.08 * Math.sin(t * 0.9 + 1)); fx.drawImage(SIGN, X0 - s5 * 0.52, Y0 - s5 * 0.52, s5 * 1.04, s5 * 1.04); fx.globalAlpha = 1; }
+    return any;
   }
   function drawFlat(F, t, X0, Y0, S, base) {
     var P = F.k.map(function (k, i2) { var fl = k[2] ? 0.012 : 0.02; return [X0 + (k[0] + Math.sin(t * 0.42 + k[3] * 2) * fl) * S, Y0 - (k[1] + Math.cos(t * 0.36 + k[3] * 3) * fl) * S]; });
@@ -335,7 +339,7 @@
     var c = document.createElement("canvas"), g = c.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: false }); SAT = { ok: 0, c: c, g: g, css: "" }; if (!g) return;
     c.id = "planet"; c.setAttribute("aria-hidden", "true"); c.style.cssText = "position:fixed;pointer-events:none;display:none"; fc.parentNode.insertBefore(c, fc.nextSibling);
     var vs = "attribute vec2 a; varying vec2 p; void main(){ p=a; gl_Position=vec4(a,0.0,1.0); }";
-    var fs = ["precision highp float; varying vec2 p; uniform sampler2D T,Tr; uniform float uRot,uPx; uniform vec2 uTilt;",
+    var fs = ["precision highp float; varying vec2 p; uniform sampler2D T,Tr; uniform float uRot,uPx,uAA; uniform vec2 uTilt;",
       "const float R=0.42, F=0.902, R0=1.2, R1=2.3;",                                                    // its radius in the picture, its flattening, and where the rings start and end, in radii
       "vec3 toP(vec3 v){ float c=cos(uTilt.x),s=sin(uTilt.x); v=vec3(c*v.x+s*v.y,-s*v.x+c*v.y,v.z); c=cos(uTilt.y); s=sin(uTilt.y); return vec3(v.x,c*v.y-s*v.z,s*v.y+c*v.z); }",
       "vec4 ring(float r){ if(r<R0||r>R1) return vec4(0.0); return texture2D(Tr,vec2((r-R0)/(R1-R0),0.5)); }",
@@ -351,19 +355,19 @@
       "  col+=vec3(1.0,0.9,0.74)*pow(1.0-max(dot(n,-d),0.0),5.0)*0.08*dl;",
       "  if(k.a>0.0&&tr<ts) col=mix(col,rc,k.a);",                                                       // the rings in front of it
       "  return vec4(col,1.0); }",
-      "void main(){ vec4 s=vec4(0.0); for(int i=0;i<2;i++) for(int j=0;j<2;j++) s+=shade(p+(vec2(float(i),float(j))-0.5)*uPx); gl_FragColor=s*0.25; }"].join("\n");
+      "void main(){ if(uAA<0.5){ gl_FragColor=shade(p); return; } vec4 s=vec4(0.0); for(int i=0;i<2;i++) for(int j=0;j<2;j++) s+=shade(p+(vec2(float(i),float(j))-0.5)*uPx); gl_FragColor=s*0.25; }"].join("\n");
     function sh2(t, src) { var o = g.createShader(t); g.shaderSource(o, src); g.compileShader(o); if (!g.getShaderParameter(o, g.COMPILE_STATUS)) console.error(g.getShaderInfoLog(o)); return o; }
     var pg = g.createProgram(); g.attachShader(pg, sh2(g.VERTEX_SHADER, vs)); g.attachShader(pg, sh2(g.FRAGMENT_SHADER, fs)); g.linkProgram(pg); if (!g.getProgramParameter(pg, g.LINK_STATUS)) return; g.useProgram(pg);
     var bf = g.createBuffer(); g.bindBuffer(g.ARRAY_BUFFER, bf); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), g.STATIC_DRAW); var la = g.getAttribLocation(pg, "a"); g.enableVertexAttribArray(la); g.vertexAttribPointer(la, 2, g.FLOAT, false, 0, 0);
-    SAT.u = { rot: g.getUniformLocation(pg, "uRot"), px: g.getUniformLocation(pg, "uPx"), tilt: g.getUniformLocation(pg, "uTilt") }; g.uniform1i(g.getUniformLocation(pg, "T"), 0); g.uniform1i(g.getUniformLocation(pg, "Tr"), 1);
+    SAT.u = { rot: g.getUniformLocation(pg, "uRot"), px: g.getUniformLocation(pg, "uPx"), tilt: g.getUniformLocation(pg, "uTilt"), aa: g.getUniformLocation(pg, "uAA") }; g.uniform1i(g.getUniformLocation(pg, "T"), 0); g.uniform1i(g.getUniformLocation(pg, "Tr"), 1);
     function tex(src, unit, fmt, wrap) { var im = new Image(); im.onload = function () { g.activeTexture(g.TEXTURE0 + unit); var tx = g.createTexture(); g.bindTexture(g.TEXTURE_2D, tx); g.texImage2D(g.TEXTURE_2D, 0, fmt, fmt, g.UNSIGNED_BYTE, im); g.generateMipmap(g.TEXTURE_2D);
       g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, g.LINEAR_MIPMAP_LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MAG_FILTER, g.LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_S, wrap); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE); SAT.ok++; }; im.src = src; }
     tex(DATA.saturn, 0, g.RGB, g.REPEAT); tex(DATA.ring, 1, g.RGBA, g.CLAMP_TO_EDGE);
   }
   function drawSaturn(t, X0, Y0, S) {
-    if (!SAT) saturn(); var D = Math.round(2.05 * S), px = Math.max(64, Math.min(1500, D)); fglow(X0, Y0, 0.7 * S, 0.06);
+    if (!SAT) saturn(); var D = Math.round(2.05 * S), px = Math.max(64, Math.min(1200, D)); fglow(X0, Y0, 0.7 * S, 0.06);
     if (SAT.ok < 2) return; var g = SAT.g, c = SAT.c; if (c.width !== px) { c.width = c.height = px; g.viewport(0, 0, px, px); }
-    g.uniform1f(SAT.u.rot, t * 0.006 + 0.2 + ptr[0] * 0.03); g.uniform1f(SAT.u.px, 1 / px); g.uniform2f(SAT.u.tilt, 0.24, -0.4 + ptr[1] * 0.04);
+    g.uniform1f(SAT.u.rot, t * 0.006 + 0.2 + ptr[0] * 0.03); g.uniform1f(SAT.u.px, 1 / px); g.uniform1f(SAT.u.aa, fc.width / W >= 1.5 ? 0 : 1); g.uniform2f(SAT.u.tilt, 0.24, -0.4 + ptr[1] * 0.04);
     g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); g.drawArrays(g.TRIANGLE_STRIP, 0, 4);
     var k = W / fc.width, css = "left:" + ((X0 - D / 2) * k).toFixed(1) + "px;top:" + ((Y0 - D / 2) * k).toFixed(1) + "px;width:" + (D * k).toFixed(1) + "px;height:" + (D * k).toFixed(1) + "px;opacity:" + Math.min(1, FA).toFixed(3);
     if (css !== SAT.css) { SAT.css = css; c.style.cssText = "position:fixed;pointer-events:none;display:block;" + css; }
@@ -439,14 +443,18 @@
     rotA.set(rot); offA.set(off); for (var o6 = 0; o6 < 8; o6++) onA[o6] = (A === o6 && Tm < 1) || (B === o6 && Tm > 0) ? 1 : 0;
     gl.uniform2fv(U.uRot, rotA); gl.uniform3fv(U.uOff, offA); gl.uniform1fv(U.uOn, onA); gl.uniform2f(U.uPtr, ptr[0], ptr[1]);
     // the lines of particles: none are drawn while the horizon alone, or the finished drawing of the horse, is the picture
-    var hidden = (A === 0 && (Tm === 0 || B === 0) && (night < 0.002 || imgA > 0.998)) || (B === 7 && Tm === 1);
+    // nor in the groups' screens, where every particle comes out with no light (their figures are drawn on the 2D canvas)
+    // and yet cost the GPU as much unseen as seen: there only the dust is drawn.
+    var hz = ((A === 0 || A === 7) && Tm < 1) || ((B === 0 || B === 7) && Tm > 0);
+    var hidden = !hz || (A === 0 && (Tm === 0 || B === 0) && (night < 0.002 || imgA > 0.998)) || (B === 7 && Tm === 1);
     // keep it smooth: if frames run long, draw fewer of the (randomly ordered) particles, each a little brighter; if that is
     // not enough and they run past 40 ms, a smaller canvas (a browser holding 30 a second to save battery keeps its canvas whole).
     // A level that ran long is not gone back to.
-    // Frames are timed only while the particles are drawn, and not across a spell with the tab hidden.
-    var dtf = now - lastNow; lastNow = now; skip--; if (hidden) ftAcc = ftN = 0;
-    if (!hidden && skip <= 0 && dtf > 0 && window.__clock == null) { ftAcc += Math.min(dtf, 500); ftN++; if (ftN >= 30) { var avg = ftAcc / ftN; ftAcc = ftN = 0;
-      if (avg > 21) { if (drawN > MINN) { capN = Math.round(drawN * 0.9); drawN = Math.max(MINN, Math.round(drawN * 0.7)); } else if (avg > 40 && res > 0.62) { res *= 0.85; size(); } }
+    // While only the figures are drawn, a figure that runs long gets a smaller canvas of its own (not below one pixel a point).
+    // Frames are timed only while the particles or the figures are drawn, and not across a spell with the tab hidden.
+    var dtf = now - lastNow; lastNow = now; skip--; var busy = !hidden || !figsBlank; if (!busy) ftAcc = ftN = 0;
+    if (busy && skip <= 0 && dtf > 0 && window.__clock == null) { ftAcc += Math.min(dtf, 500); ftN++; if (ftN >= 30) { var avg = ftAcc / ftN; ftAcc = ftN = 0;
+      if (avg > 21) { if (hidden) { if (fres > 0.5) fres *= 0.8; } else if (drawN > MINN) { capN = Math.round(drawN * 0.9); drawN = Math.max(MINN, Math.round(drawN * 0.7)); } else if (avg > 40 && res > 0.62) { res *= 0.85; size(); } }
       else if (avg < 17.4 && drawN < capN) drawN = Math.min(capN, Math.round(drawN * 1.1)); } }
     gl.uniform1f(U.uGain, Math.min(3, 0.3 * 1600000 / drawN) * (small ? 0.2 : 1));
     gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); if (!hidden) gl.drawArrays(gl.POINTS, 0, drawN);
