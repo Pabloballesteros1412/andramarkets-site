@@ -1,14 +1,15 @@
 /* Cascade detection, kept apart from the Worker so it can be tested on its own.
 
-   A cascade starts when one side's closures reach START dollars inside any 30 seconds, and ends once
-   that side has stayed under QUIET dollars a 30 seconds for a whole minute. Its record keeps the
+   A cascade starts when one side's closures reach `start` dollars (START unless the Recorder is given
+   another) inside any 30 seconds, and ends once that side has stayed under `quiet` dollars a 30 seconds
+   for a whole minute. Its record keeps the
    two minutes before it and 30 seconds after: Bitcoin's mark price a second, and the closures (the
    largest MAX_EVENTS if there are more). Times are milliseconds since 1970. */
 export const START = 4e6, QUIET = 1e6, WIN = 30000, BEFORE = 120000, AFTER = 30000, CALM = 60000, MAX_EVENTS = 1500;
 const KEEP = 15 * 60000; // what the recorder holds in memory
 
 export class Recorder {
-  constructor(onCascade) { this.onCascade = onCascade; this.px = []; this.ev = []; this.active = null; }
+  constructor(onCascade, opt) { opt = opt || {}; this.start = opt.start || START; this.quiet = opt.quiet || QUIET; this.src = opt.src || ""; this.onCascade = onCascade; this.px = []; this.ev = []; this.active = null; }
 
   price(t, p) {
     if (!(p > 0)) return;
@@ -35,7 +36,7 @@ export class Recorder {
     while (this.ev.length && this.ev[0][0] < cut) this.ev.shift();
     if (!this.active) {
       for (const side of ["L", "S"]) {
-        if (this.sum(side, t) >= START) {
+        if (this.sum(side, t) >= this.start) {
           const first = this.ev.find((e) => e[1] === side && e[0] > t - WIN);
           this.active = { side, start: first ? first[0] : t - WIN, calmSince: null, peak: 0 };
           break;
@@ -45,7 +46,7 @@ export class Recorder {
     }
     const a = this.active, s = this.sum(a.side, t);
     a.peak = Math.max(a.peak, s);
-    if (s >= QUIET) { a.calmSince = null; a.last = t; return; }
+    if (s >= this.quiet) { a.calmSince = null; a.last = t; return; }
     if (a.calmSince == null) a.calmSince = t;
     if (t - a.calmSince >= CALM) this.close(t);
   }
@@ -66,6 +67,7 @@ export class Recorder {
       peak30: a.peak, largest: largest ? { v: largest[2], c: largest[3], side: largest[1] } : null,
       btc: p0 && p1 ? [p0[1], p1[1]] : null,
     };
+    if (this.src) summary.src = this.src;
     this.onCascade(summary, { ...summary, from, to, px, ev });
   }
 }

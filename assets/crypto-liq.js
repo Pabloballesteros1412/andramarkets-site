@@ -131,8 +131,8 @@
     S.ev.forEach(function (e) { if (!pass(e)) return; var age = now - e.t; if (age < 30000) c30[e.side] += e.v; if (age < 60000) m1 += e.v; if (age < WIN) all += e.v; });
     var cs = c30.L > c30.S ? "L" : "S", cv = c30[cs];
     var ty = top + 6;
-    if (S.rp) { tag([["Replay · " + when(S.rp.rec.start), "700 15px Inter, sans-serif", "rgb(" + INK + ")"], [Math.round(S.rp.speed) + "× faster than it happened", "13px Inter, sans-serif", "rgba(" + INK + ",.8)"]], 4, ty); ty += 48; }
-    if (cv > 4e6) tag([["Cascade", "700 15px Inter, sans-serif", "rgb(" + INK + ")"], [usd(cv) + " of " + (cs === "L" ? "longs" : "shorts") + " closed in 30 seconds", "13px Inter, sans-serif", "rgba(" + INK + ",.8)"]], 4, ty);
+    if (S.rp) { tag([["Replay · " + when(S.rp.rec.start) + (S.rp.rec.src ? " · " + S.rp.rec.src : ""), "700 15px Inter, sans-serif", "rgb(" + INK + ")"], [Math.round(S.rp.speed) + "× faster than it happened", "13px Inter, sans-serif", "rgba(" + INK + ",.8)"]], 4, ty); ty += 48; }
+    if (cv > (S.rp && S.rp.rec.src === "OKX" ? 1e6 : 4e6)) tag([["Cascade", "700 15px Inter, sans-serif", "rgb(" + INK + ")"], [usd(cv) + " of " + (cs === "L" ? "longs" : "shorts") + " closed in 30 seconds", "13px Inter, sans-serif", "rgba(" + INK + ",.8)"]], 4, ty);
     if (S.hover && S.hover.sx != null) {
       var h = S.hover, right = h.sx < R - 200;
       tag([[usd(h.v) + " " + h.c + " " + (h.side === "L" ? "long" : "short"), "600 13px Inter, sans-serif", "rgb(" + INK + ")"], ["closed at $" + (h.at >= 100 ? fmt(h.at) : h.at.toPrecision(4)), "12px Inter, sans-serif", "rgba(" + INK + ",.75)"]],
@@ -194,7 +194,7 @@
     var ch = (btc[1] / btc[0] - 1) * 100, cls = ch >= .05 ? "mv--up" : ch <= -.05 ? "mv--down" : "";
     return ' · Bitcoin <span class="' + cls + '">' + (cls === "mv--up" ? "+" : cls ? "−" : "") + Math.abs(ch).toFixed(1) + "%</span>";
   }
-  function line(k) { return usd(k.total) + " of " + (k.side === "L" ? "longs" : "shorts") + " in " + mins(k.end - k.start) + move(k.btc); }
+  function line(k) { return usd(k.total) + " of " + (k.side === "L" ? "longs" : "shorts") + (k.src ? " on " + k.src : "") + " in " + mins(k.end - k.start) + move(k.btc); }
   function listCascades() {
     if (!API) return;
     fetch(API + "/cascades").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {

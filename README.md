@@ -492,18 +492,21 @@ secret and run **Deploy profile API** again. Tests: `cd worker && npm test`.
 
 Crypto, Liquidations (`crypto/liquidations/`) follows Binance's futures liquidations live in the
 reader's browser. Binance keeps no public history of them, so a second Cloudflare Worker,
-`worker-cascades/`, listens all day and records every cascade (more than $4M of one side closed
-inside 30 seconds) with the two minutes before it, for the page to replay. The last thirty are kept.
+`worker-cascades/`, listens all day and records every cascade with the two minutes before it, for
+the page to replay. The last thirty are kept. It listens to **OKX**, not Binance: Binance answers 403 to
+Cloudflare's servers. On OKX a cascade is more than $1M of one side closed inside 30 seconds (OKX is
+smaller, and sends at most one closure per contract a second); its sizes come in contracts, turned into
+dollars with OKX's public list of instruments.
 
 - **How it runs:** one Durable Object (`Listener`, SQLite storage, placed in Western Europe because
-  Binance refuses some countries) holds the connection to Binance's public streams; a cron trigger
+  exchanges refuse some countries) holds the connection to OKX's public websocket; a cron trigger
   every minute and its own alarm every 30 seconds reconnect it if it drops. No key is needed.
 - **Deploy:** `.github/workflows/cascades-api.yml` tests and deploys it on every push to `main` that
   touches `worker-cascades/`, with the same `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets
   as the profile API. It fits the Workers Free plan (one object awake all day, a cron a minute).
 - **Address:** the site calls `https://andra-cascades.<your workers.dev subdomain>.workers.dev`, set as
   `CASCADES_API` in `tools/build_site.py`; a repository variable `CASCADES_API` overrides it.
-- **Check it:** `<address>/status` says whether it is connected and when it last heard from Binance;
+- **Check it:** `<address>/status` says whether it is connected and when it last heard from OKX;
   `<address>/cascades` lists what it has recorded. The page shows nothing of it until the first
   cascade is recorded, and says nothing if the Worker cannot be reached.
 - **Tests:** `cd worker-cascades && npm test` (detection and routes).
