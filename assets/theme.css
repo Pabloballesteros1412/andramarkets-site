@@ -84,7 +84,7 @@ label,.field__label,legend{font-weight:400!important}
 .page b,.page strong{font-weight:600!important}
 .page h2{font-weight:600!important}
 
-/* footer: four columns; the short groups (Markets, Research, Hedge Fund Data, Tools) on the first row, Crypto, Careers and the house pages on the second, so no group sits under a gap */
+/* footer: four columns; Markets, Research, Hedge Fund Data and Tools on the first row, Crypto, Careers and the house pages on the second */
 .site-footer{border-top:1px solid var(--rule);padding-block:64px 40px}
 .foot__brand{grid-column:1 / span 3!important}
 .foot__nav--groups{grid-column:4 / -1!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:32px clamp(16px,2vw,32px)!important}
