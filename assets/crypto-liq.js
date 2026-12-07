@@ -10,7 +10,8 @@
   "use strict";
   var root = document.querySelector(".lq");
   if (!root) return;
-  var URL_WS = "wss://fstream.binance.com/stream?streams=!forceOrder@arr/btcusdt@markPrice@1s";
+  // Binance moved its futures market streams to /market (the old /stream path opens but stays silent since 23 Apr 2026)
+  var URL_WS = "wss://fstream.binance.com/market/stream?streams=!forceOrder@arr/btcusdt@markPrice@1s";
   var RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
   var INK = "242,243,243", LONG = "255,176,72", SHORT = "143,200,255", WIN = 300000;
   var c = root.querySelector(".lq__c"), x = c.getContext("2d"), W = 0, H = 0;
@@ -30,8 +31,10 @@
     var ws;
     try { ws = new WebSocket(URL_WS); } catch (e) { return retry(); }
     S.ws = ws;
-    ws.onopen = function () { S.tries = 0; root.classList.add("is-live"); root.classList.remove("is-failed", "is-waiting"); };
+    var heard = Date.now(), dog = setInterval(function () { if (Date.now() - heard > 15000) { clearInterval(dog); try { ws.close(); } catch (e) {} } }, 5000);
+    ws.onopen = function () { root.classList.remove("is-failed"); };
     ws.onmessage = function (m) {
+      heard = Date.now(); if (!root.classList.contains("is-live")) { S.tries = 0; root.classList.add("is-live"); root.classList.remove("is-failed", "is-waiting"); }
       var d; try { d = JSON.parse(m.data).data; } catch (e) { return; }
       if (!d) return;
       if (d.e === "markPriceUpdate") {
@@ -45,7 +48,7 @@
         S.L.ev.push(e); if (!S.rp) feed(e);
       }
     };
-    ws.onclose = function () { root.classList.remove("is-live"); retry(); };
+    ws.onclose = function () { clearInterval(dog); root.classList.remove("is-live"); retry(); };
     ws.onerror = function () { try { ws.close(); } catch (e) {} };
   }
   function retry() {
