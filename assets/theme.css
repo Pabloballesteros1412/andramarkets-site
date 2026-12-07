@@ -84,11 +84,16 @@ label,.field__label,legend{font-weight:400!important}
 .page b,.page strong{font-weight:600!important}
 .page h2{font-weight:600!important}
 
-/* footer: the menu's four groups and the house pages, side by side */
+/* footer: four columns; Markets, Research, Hedge Fund Data and Tools on the first row, Crypto, Careers and the house pages on the second */
 .site-footer{border-top:1px solid var(--rule);padding-block:64px 40px}
 .foot__brand{grid-column:1 / span 3!important}
-.foot__nav--groups{grid-column:4 / -1!important;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:32px clamp(16px,2vw,32px)!important}
+.foot__nav--groups{grid-column:4 / -1!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:32px clamp(16px,2vw,32px)!important}
 .foot__group{display:grid;align-content:start}
+/* Forum, Contact us, Account: plain words stacked under the line, no line beside them (as in the header) */
+.foot__brand{display:flex;flex-direction:column;align-items:flex-start}
+.foot__contact{margin-top:4px!important}
+.foot__brand p+.foot__contact{margin-top:20px!important}
+.foot__contact::after{display:none}
 .foot__gt{margin:0 0 10px;font-size:.8125rem;color:var(--ink);letter-spacing:.02em}
 .foot__nav--groups a{min-height:32px!important;font-size:.875rem;color:var(--ink-3)}
 .foot__nav--groups a:hover{color:var(--ink)}
