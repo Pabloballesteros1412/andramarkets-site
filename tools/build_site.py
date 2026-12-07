@@ -1542,8 +1542,7 @@ NAV_CHARTS = {
 
 
 # The menu's groups that are one map each: group key -> (the map's address, its link on the homepage).
-CRYPTO_FOOT = ('<div class="foot__group"><p class="foot__gt">Crypto</p><a href="{base}crypto/exchanges/">Where it trades</a>'
-               '<a href="{base}crypto/prices/">Prices</a><a href="{base}crypto/compare/">Compare</a><a href="{base}crypto/bitcoin/">Bitcoin</a><a href="{base}crypto/pulse/">Pulse</a><a href="{base}crypto/liquidations/">Liquidations</a><a href="{base}crypto/derivatives/">Derivatives</a><a href="{base}crypto/network/">Network</a><a href="{base}crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>')
+CRYPTO_FOOT = ('<div class="foot__group"><p class="foot__gt">Crypto</p><a href="{base}crypto/">All crypto</a></div>')
 
 GROUP_MAPS = {"markets": ("markets/", "All markets, on one map"),
               "tools": ("tools-map/", "All tools, on one map"),
