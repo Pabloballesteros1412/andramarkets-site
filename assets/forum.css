@@ -99,10 +99,12 @@ html:has(main.fm), html:has(main.fm) body { height: 100%; overflow: hidden; over
 .fm-rx button.is-mine b { color: var(--ink); }
 
 /* the actions over a message: react, reply, more */
-.fm-tools { position: absolute; top: -14px; display: flex; gap: 2px; background: var(--fm-pop); border: 1px solid var(--rule-strong); border-radius: 16px; padding: 2px; opacity: 0; pointer-events: none; transition: opacity 120ms; z-index: 2; }
-.fm-m:not(.is-me) .fm-tools { left: min(64%, 560px); margin-left: -40px; }
-.fm-m.is-me .fm-tools { right: min(64%, 560px); margin-right: -40px; }
+.fm-tools { position: absolute; top: 2px; display: flex; gap: 2px; background: var(--fm-pop); border: 1px solid var(--rule-strong); border-radius: 16px; padding: 2px; opacity: 0; pointer-events: none; transition: opacity 120ms; z-index: 2; }
+.fm-m:not(.is-me) .fm-tools { left: calc(100% + 6px); }
+.fm-m.is-me .fm-tools { right: calc(100% + 6px); }
 .fm-m:hover .fm-tools, .fm-m.is-open .fm-tools, .fm-m:focus-within .fm-tools { opacity: 1; pointer-events: auto; }
+/* the message with its tools open sits above the next one, which would cover them */
+.fm-m:hover, .fm-m.is-open, .fm-m:focus-within { z-index: 3; }
 .fm-tools button { width: 30px; height: 28px; border-radius: 14px; display: grid; place-items: center; color: var(--ink-2); }
 .fm-tools button:hover { background: var(--fm-them); color: var(--ink); }
 .fm-tools svg { width: 16px; height: 16px; }
@@ -194,8 +196,9 @@ html:has(main.fm), html:has(main.fm) body { height: 100%; overflow: hidden; over
   .fm-xtra { display: none; }
   .fm-log { padding: 10px 10px 8px; }
   .fm-b { max-width: 84%; }
-  .fm-m:not(.is-me) .fm-tools { left: auto; right: 16%; margin: 0; }
-  .fm-m.is-me .fm-tools { right: auto; left: 16%; margin: 0; }
+  .fm-tools { top: -38px; }
+  .fm-m:not(.is-me) .fm-tools { left: auto; right: 6px; }
+  .fm-m.is-me .fm-tools { right: auto; left: 6px; }
   .fm-foot { padding: 6px 8px max(10px, env(safe-area-inset-bottom)); }
   .fm-hint:not(.is-say) { display: none; }
   .fm-hint { padding-left: 4px; }
