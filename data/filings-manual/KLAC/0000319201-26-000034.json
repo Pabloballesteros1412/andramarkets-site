@@ -1,31 +1,244 @@
 {
   "findings": [
-    {"value": "+29%", "label": "Q1 FY27 revenue (quarter to Sep 30, 2026) growth on a year earlier", "category": "capital", "phrase": "Total revenues increased 29% in the three months ended September 30, 2026", "page": 34, "section": "I.2", "kind": "pos"},
-    {"value": "$1.55B", "label": "Net income for the quarter to Sep 30, 2026, up on both prior periods", "category": "capital", "phrase": "Our net income increased to $1.55 billion", "page": 33, "section": "I.2", "kind": "pos"},
-    {"value": "$1.18", "label": "Diluted earnings per share for the quarter, against $0.85 a year earlier", "category": "capital", "phrase": "Diluted 1.18 0.85", "page": 4, "section": "I.1", "kind": "pos"},
-    {"value": "61.9%", "label": "Gross margin for the quarter, against 61.4% the quarter before", "category": "capital", "phrase": "Gross margin 61.9% 61.4% 61.1% 61.4% 61.3%", "page": 33, "section": "I.2", "kind": "pos"},
-    {"value": "$1.53B", "label": "Operating cash flow for the quarter, against $1.16B a year earlier", "category": "capital", "phrase": "was $1.53 billion compared to $1.16 billion", "page": 40, "section": "I.2", "kind": "pos"},
-    {"value": "$935.8M", "label": "Share repurchases made in the quarter", "category": "capital", "phrase": "making $935.8 million in share repurchases", "page": 33, "section": "I.2", "kind": "neutral"},
-    {"value": "$8.81B", "label": "Buyback authorization still available at Sep 30, 2026", "category": "capital", "phrase": "$8.81 billion remained available for repurchases", "page": 45, "section": "II.1A", "kind": "neutral"},
-    {"value": "$0.230", "label": "Quarterly dividend per share after the 17th consecutive annual increase", "category": "capital", "phrase": "an increase in the dividend level to $0.230 per share", "page": 33, "section": "I.2", "kind": "pos"},
-    {"value": "$5.95B", "label": "Principal of Senior Notes outstanding, due fiscal 2029 to fiscal 2063", "category": "capital", "phrase": "Senior Notes totaling $5.95 billion with due dates ranging", "page": 41, "section": "I.2", "kind": "neutral"},
-    {"value": "$8.87B", "label": "Purchase commitments for materials, services and assets, mostly due in 12 months", "category": "capital", "phrase": "approximately $8.87 billion as of September 30, 2026", "page": 23, "section": "I.1", "kind": "neutral"},
-    {"value": "21%", "label": "Share of quarterly revenue from the largest customer; a second took 13%", "category": "risk", "phrase": "two customers accounted for approximately 21% and 13%", "page": 29, "section": "I.1", "kind": "neg"},
-    {"value": "34.5%", "label": "China's share of quarterly revenue, down from 39.5% a year earlier", "category": "risk", "phrase": "China 1,425,744 34.5 1,267,156 39.5", "page": 29, "section": "I.1", "kind": "neutral"},
-    {"value": "China", "label": "U.S. Commerce export rules limit sales and service to some customers in China", "category": "risk", "phrase": "certain customers in People’s Republic of China", "page": 30, "section": "I.2", "kind": "neg"},
-    {"value": "Iran", "label": "Armed conflict in Iran and the Middle East listed as a risk to operations", "category": "risk", "phrase": "the armed conflict in Iran and elsewhere in the Middle East", "page": 31, "section": "I.2", "kind": "neg"},
-    {"value": "$94.5M", "label": "Tax expense expected in fiscal 2027 from the OECD Pillar Two UTPR provision", "category": "risk", "phrase": "We are expecting $94.5 million tax expense", "page": 39, "section": "I.2", "kind": "neg"},
-    {"value": "2-nanometer", "label": "Leading-edge node raising process control intensity and demand for KLA tools", "category": "tech", "phrase": "particularly at leading-edge nodes such as 2-nanometer", "page": 32, "section": "I.2", "kind": "pos"},
-    {"value": "EUV", "label": "EUV adoption in volume logic and DRAM is expanding KLA's served market", "category": "tech", "phrase": "continued adoption of extreme ultraviolet lithography", "page": 32, "section": "I.2", "kind": "pos"},
-    {"value": "Singapore", "label": "Main manufacturing sites outside the U.S.: Singapore, Israel, China and Europe", "category": "tech", "phrase": "manufacturing facilities in Singapore, Israel, China and various locations", "page": 28, "section": "I.1", "kind": "neutral"},
-    {"value": "−$18.5M", "label": "Net fair value loss on an equity investment in the quarter", "category": "stakes", "phrase": "a net fair value loss of $18.5 million from an equity investment", "page": 39, "section": "I.2", "kind": "neg"},
-    {"value": "$785.7M", "label": "Cash and securities held by foreign subsidiaries and branch offices", "category": "stakes", "phrase": "$785.7 million of our $4.74 billion of cash", "page": 40, "section": "I.2", "kind": "neutral"},
-    {"value": "+37%", "label": "Wafer Inspection revenue growth on a year earlier, now 51% of revenue", "category": "products", "phrase": "Wafer Inspection 2,111,203 51 1,537,244 48 573,959 37", "page": 36, "section": "I.2", "kind": "pos"},
-    {"value": "20%", "label": "Services share of total revenue in Q1 fiscal 2027", "category": "products", "phrase": "accounted for approximately 20% of our total revenues", "page": 32, "section": "I.2", "kind": "neutral"},
-    {"value": "+28%", "label": "PCB and Component Inspection segment revenue growth on a year earlier", "category": "products", "phrase": "Revenues in this segment increased by 28%", "page": 35, "section": "I.2", "kind": "pos"},
-    {"value": "−13%", "label": "Specialty Semiconductor Process revenue change on the June 2026 quarter", "category": "products", "phrase": "decreased by 13% compared to the three months ended", "page": 35, "section": "I.2", "kind": "neg"}
+    {
+      "value": "+29%",
+      "label": "Q1 FY27 revenue (quarter to Sep 30, 2026) growth on a year earlier",
+      "category": "capital",
+      "phrase": "Total revenues increased 29% in the three months ended September 30, 2026",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.55B",
+      "label": "Net income for the quarter to Sep 30, 2026, up on both prior periods",
+      "category": "capital",
+      "phrase": "Our net income increased to $1.55 billion",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.18",
+      "label": "Diluted earnings per share for the quarter, against $0.85 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted 1.18 0.85",
+      "page": 4,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "61.9%",
+      "label": "Gross margin for the quarter, against 61.4% the quarter before",
+      "category": "capital",
+      "phrase": "Gross margin 61.9% 61.4% 61.1% 61.4% 61.3%",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.53B",
+      "label": "Operating cash flow for the quarter, against $1.16B a year earlier",
+      "category": "capital",
+      "phrase": "was $1.53 billion compared to $1.16 billion",
+      "page": 40,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$935.8M",
+      "label": "Share repurchases made in the quarter",
+      "category": "capital",
+      "phrase": "making $935.8 million in share repurchases",
+      "page": 33,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.81B",
+      "label": "Buyback authorization still available at Sep 30, 2026",
+      "category": "capital",
+      "phrase": "$8.81 billion remained available for repurchases",
+      "page": 45,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.230",
+      "label": "Quarterly dividend per share after the 17th consecutive annual increase",
+      "category": "capital",
+      "phrase": "an increase in the dividend level to $0.230 per share",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.95B",
+      "label": "Principal of Senior Notes outstanding, due fiscal 2029 to fiscal 2063",
+      "category": "capital",
+      "phrase": "Senior Notes totaling $5.95 billion with due dates ranging",
+      "page": 41,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.87B",
+      "label": "Purchase commitments for materials, services and assets, mostly due in 12 months",
+      "category": "capital",
+      "phrase": "approximately $8.87 billion as of September 30, 2026",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "21%",
+      "label": "Share of quarterly revenue from the largest customer; a second took 13%",
+      "category": "risk",
+      "phrase": "two customers accounted for approximately 21% and 13%",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "34.5%",
+      "label": "China's share of quarterly revenue, down from 39.5% a year earlier",
+      "category": "risk",
+      "phrase": "China 1,425,744 34.5 1,267,156 39.5",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "China",
+      "label": "U.S. Commerce export rules limit sales and service to some customers in China",
+      "category": "risk",
+      "phrase": "certain customers in People’s Republic of China",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "Iran",
+      "label": "Armed conflict in Iran and the Middle East listed as a risk to operations",
+      "category": "risk",
+      "phrase": "the armed conflict in Iran and elsewhere in the Middle East",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$94.5M",
+      "label": "Tax expense expected in fiscal 2027 from the OECD Pillar Two UTPR provision",
+      "category": "risk",
+      "phrase": "We are expecting $94.5 million tax expense",
+      "page": 39,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "2-nanometer",
+      "label": "Leading-edge node raising process control intensity and demand for KLA tools",
+      "category": "tech",
+      "phrase": "particularly at leading-edge nodes such as 2-nanometer",
+      "page": 32,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "EUV",
+      "label": "EUV adoption in volume logic and DRAM is expanding KLA's served market",
+      "category": "tech",
+      "phrase": "continued adoption of extreme ultraviolet lithography",
+      "page": 32,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "Singapore",
+      "label": "Main manufacturing sites outside the U.S.: Singapore, Israel, China and Europe",
+      "category": "tech",
+      "phrase": "manufacturing facilities in Singapore, Israel, China and various locations",
+      "page": 28,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$18.5M",
+      "label": "Net fair value loss on an equity investment in the quarter",
+      "category": "stakes",
+      "phrase": "a net fair value loss of $18.5 million from an equity investment",
+      "page": 39,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$785.7M",
+      "label": "Cash and securities held by foreign subsidiaries and branch offices",
+      "category": "stakes",
+      "phrase": "$785.7 million of our $4.74 billion of cash",
+      "page": 40,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+37%",
+      "label": "Wafer Inspection revenue growth on a year earlier, now 51% of revenue",
+      "category": "products",
+      "phrase": "Wafer Inspection 2,111,203 51 1,537,244 48 573,959 37",
+      "page": 36,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "20%",
+      "label": "Services share of total revenue in Q1 fiscal 2027",
+      "category": "products",
+      "phrase": "accounted for approximately 20% of our total revenues",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+28%",
+      "label": "PCB and Component Inspection segment revenue growth on a year earlier",
+      "category": "products",
+      "phrase": "Revenues in this segment increased by 28%",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−13%",
+      "label": "Specialty Semiconductor Process revenue change on the June 2026 quarter",
+      "category": "products",
+      "phrase": "decreased by 13% compared to the three months ended",
+      "page": 35,
+      "section": "I.2",
+      "kind": "neg"
+    }
   ],
   "competitors": [],
-  "products": ["Wafer Inspection", "Patterning", "Specialty Semiconductor Process", "PCB and Component Inspection", "Semiconductor Process Control"],
-  "technologies": ["extreme ultraviolet lithography", "EUV", "2-nanometer", "high-bandwidth memory", "DRAM", "advanced packaging", "HPC", "MEMS", "vacuum deposition", "direct imaging"]
+  "products": [
+    "Wafer Inspection",
+    "Patterning",
+    "Specialty Semiconductor Process",
+    "PCB and Component Inspection",
+    "Semiconductor Process Control"
+  ],
+  "technologies": [
+    "extreme ultraviolet lithography",
+    "EUV",
+    "2-nanometer",
+    "high-bandwidth memory",
+    "DRAM",
+    "advanced packaging",
+    "HPC",
+    "MEMS",
+    "vacuum deposition",
+    "direct imaging"
+  ],
+  "brief": [
+    "KLA's revenue for the quarter to Sep 30, 2026 grew 29% on a year earlier, with net income of $1.55B and gross margin at 61.9%. Wafer Inspection grew 37% and is now 51% of revenue.",
+    "China's share of revenue fell to 34.5% from 39.5%, with U.S. export rules limiting sales and service to some customers there. The largest customer made 21% of revenue, and the filing lists the conflict in Iran and the Middle East as a risk."
+  ]
 }

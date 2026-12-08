@@ -1,287 +1,291 @@
 {
- "findings": [
-  {
-   "value": "$178,309M",
-   "label": "Market value held by non-affiliates at 28 Dec 2025",
-   "category": "stakes",
-   "phrase": "held by non-affiliates of the Registrant, as of December 28, 2025",
-   "page": 1,
-   "section": "",
-   "kind": "neutral"
-  },
-  {
-   "value": "1,251,321K",
-   "label": "Shares of common stock outstanding at 4 Aug 2026",
-   "category": "stakes",
-   "phrase": "the Registrant had 1,251,321 thousand outstanding shares of Common Stock",
-   "page": 1,
-   "section": "",
-   "kind": "neutral"
-  },
-  {
-   "value": "Aether",
-   "label": "Dry photoresist family for EUV and high-NA EUV patterning",
-   "category": "products",
-   "phrase": "Aether® enables vacuum‑based formation of resist underlayers and films",
-   "page": 8,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "Micron",
-   "label": "Largest customers include Micron, Samsung, SK hynix and TSMC",
-   "category": "products",
-   "phrase": "included Micron Technology, Inc., Samsung Electronics Company, Ltd., SK hynix Inc.",
-   "page": 9,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "Applied",
-   "label": "Applied Materials is the main rival in deposition and etch",
-   "category": "rivals",
-   "phrase": "dielectric and metals deposition market is Applied Materials, Inc.",
-   "page": 11,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "ASM",
-   "label": "ASM International and Wonik IPS compete in ALD and PECVD",
-   "category": "rivals",
-   "phrase": "we also compete against ASM International and Wonik IPS",
-   "page": 11,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "Hitachi",
-   "label": "Etch rivals: Applied Materials, Hitachi and Tokyo Electron",
-   "category": "rivals",
-   "phrase": "Applied Materials, Inc.; Hitachi, Ltd.; and Tokyo Electron, Ltd.",
-   "page": 11,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "23,300",
-   "label": "Regular full-time employees at 4 Aug 2026, over 26% in R&D",
-   "category": "tech",
-   "phrase": "we had approximately 23,300 regular full-time employees",
-   "page": 11,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "93%",
-   "label": "Share of revenue from outside the US in fiscal 2026",
-   "category": "risk",
-   "phrase": "Non-U.S. sales accounted for approximately 93% of total revenue",
-   "page": 19,
-   "section": "1A",
-   "kind": "neutral"
-  },
-  {
-   "value": "Hormuz",
-   "label": "Iran conflict since Feb 2026 has hit supply of key commodities",
-   "category": "risk",
-   "phrase": "the closure of or restrictions on the Strait of Hormuz",
-   "page": 20,
-   "section": "1A",
-   "kind": "neg"
-  },
-  {
-   "value": "2026",
-   "label": "Steel and aluminium tariffs raised costs and cut fiscal 2026 margins",
-   "category": "risk",
-   "phrase": "increased our manufacturing costs in fiscal year 2026",
-   "page": 20,
-   "section": "1A",
-   "kind": "neg"
-  },
-  {
-   "value": "34%",
-   "label": "China share of revenue in fiscal 2026, same as 2025, 42% in 2024",
-   "category": "risk",
-   "phrase": "represented approximately 34%, 34%, and 42% of our total revenue",
-   "page": 24,
-   "section": "1A",
-   "kind": "neg"
-  },
-  {
-   "value": "Malaysia",
-   "label": "Owned manufacturing plants in Sherwood (Oregon), Ohio and Malaysia",
-   "category": "tech",
-   "phrase": "manufacturing facilities in Sherwood, Oregon; Ohio; and Malaysia",
-   "page": 29,
-   "section": "2",
-   "kind": "neutral"
-  },
-  {
-   "value": "+26.0%",
-   "label": "Fiscal 2026 revenue growth, to $23.2B, led by foundry customers",
-   "category": "capital",
-   "phrase": "Fiscal year 2026 revenue increased 26.0% compared to fiscal year 2025",
-   "page": 33,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "50.5%",
-   "label": "Gross margin in fiscal 2026, up 180 bps from 48.7%",
-   "category": "capital",
-   "phrase": "Gross margin as a percent of total revenue 50.5 48.7",
-   "page": 33,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "+35.6%",
-   "label": "Net income growth in fiscal 2026, to $7,265M",
-   "category": "capital",
-   "phrase": "Net income 7,265,396 5,358,217 1,907,179 35.6",
-   "page": 33,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$966.4M",
-   "label": "Capital expenditures in fiscal 2026",
-   "category": "capital",
-   "phrase": "$966.4 million of capital expenditures",
-   "page": 33,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "+29.5%",
-   "label": "Systems revenue growth in fiscal 2026, up $3.39B",
-   "category": "products",
-   "phrase": "Systems revenue increased by $3.39 billion, or 29.5%",
-   "page": 34,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "54%",
-   "label": "Foundry share of equipment revenue in fiscal 2026, up from 45%",
-   "category": "products",
-   "phrase": "Foundry 54 45",
-   "page": 34,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "+13.3%",
-   "label": "R&D spending growth in fiscal 2026, to $2,376M",
-   "category": "tech",
-   "phrase": "Research & development 2,375,873 2,096,387 279,486 13.3",
-   "page": 34,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$5.86B",
-   "label": "Operating cash flow in fiscal 2026, down from $6.17B",
-   "category": "capital",
-   "phrase": "Net cash provided by operating activities of $5.86 billion",
-   "page": 38,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$3.85B",
-   "label": "Stock repurchases in fiscal 2026; dividends paid were $1.27B",
-   "category": "capital",
-   "phrase": "$3.85 billion in Common Stock repurchases",
-   "page": 38,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$3.75B",
-   "label": "Fixed-rate senior notes outstanding at 28 Jun 2026",
-   "category": "capital",
-   "phrase": "$3.75 billion in principal amount of fixed-rate long-term debt outstanding",
-   "page": 39,
-   "section": "7A",
-   "kind": "neutral"
-  },
-  {
-   "value": "$967.9M",
-   "label": "Tax cut from a 15-year Malaysia incentive in fiscal 2026",
-   "category": "stakes",
-   "phrase": "decreased worldwide taxes by approximately $967.9 million",
-   "page": 57,
-   "section": "8",
-   "kind": "pos"
-  },
-  {
-   "value": "16%",
-   "label": "Four customers each took 12% to 16% of fiscal 2026 revenue",
-   "category": "risk",
-   "phrase": "four customers accounted for approximately 16%, 15%, 12%, and 12%",
-   "page": 70,
-   "section": "3",
-   "kind": "neg"
-  }
- ],
- "competitors": [
-  "Applied Materials, Inc.",
-  "ASM International",
-  "Wonik IPS",
-  "Hitachi, Ltd.",
-  "Tokyo Electron, Ltd.",
-  "Screen Holding Co., Ltd.",
-  "Semes Co., Ltd."
- ],
- "products": [
-  "SABRE",
-  "ALTUS",
-  "VECTOR",
-  "Striker",
-  "Kiyo",
-  "Versys Metal",
-  "Akara",
-  "Flex",
-  "Vantex",
-  "Syndion",
-  "Argos",
-  "Prevos",
-  "Selis",
-  "EOS",
-  "DV-Prime",
-  "Da Vinci",
-  "SP Series",
-  "Coronus",
-  "Aether",
-  "Reliant",
-  "Equipment Intelligence",
-  "Sense.i",
-  "SABRE 3D",
-  "ALTUS Halo"
- ],
- "technologies": [
-  "Electrochemical Deposition",
-  "Chemical Vapor Deposition",
-  "Atomic Layer Deposition",
-  "Plasma-enhanced CVD",
-  "Reactive Ion Etch",
-  "Deep Reactive Ion Etch",
-  "Through-silicon Via",
-  "Selective Etch",
-  "Wet Clean",
-  "Dry Plasma Clean",
-  "Extreme ultraviolet (\"EUV\") lithography",
-  "dry EUV resist",
-  "high bandwidth memory",
-  "wafer-level packaging",
-  "fan-out panel-level packaging",
-  "gate-all-around",
-  "FinFET",
-  "3D NAND",
-  "Hydra technology",
-  "Multi-Station Sequential Deposition",
-  "cryogenic etching"
- ]
+  "findings": [
+    {
+      "value": "$178,309M",
+      "label": "Market value held by non-affiliates at 28 Dec 2025",
+      "category": "stakes",
+      "phrase": "held by non-affiliates of the Registrant, as of December 28, 2025",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "1,251,321K",
+      "label": "Shares of common stock outstanding at 4 Aug 2026",
+      "category": "stakes",
+      "phrase": "the Registrant had 1,251,321 thousand outstanding shares of Common Stock",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "Aether",
+      "label": "Dry photoresist family for EUV and high-NA EUV patterning",
+      "category": "products",
+      "phrase": "Aether® enables vacuum‑based formation of resist underlayers and films",
+      "page": 8,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Micron",
+      "label": "Largest customers include Micron, Samsung, SK hynix and TSMC",
+      "category": "products",
+      "phrase": "included Micron Technology, Inc., Samsung Electronics Company, Ltd., SK hynix Inc.",
+      "page": 9,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Applied",
+      "label": "Applied Materials is the main rival in deposition and etch",
+      "category": "rivals",
+      "phrase": "dielectric and metals deposition market is Applied Materials, Inc.",
+      "page": 11,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "ASM",
+      "label": "ASM International and Wonik IPS compete in ALD and PECVD",
+      "category": "rivals",
+      "phrase": "we also compete against ASM International and Wonik IPS",
+      "page": 11,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Hitachi",
+      "label": "Etch rivals: Applied Materials, Hitachi and Tokyo Electron",
+      "category": "rivals",
+      "phrase": "Applied Materials, Inc.; Hitachi, Ltd.; and Tokyo Electron, Ltd.",
+      "page": 11,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "23,300",
+      "label": "Regular full-time employees at 4 Aug 2026, over 26% in R&D",
+      "category": "tech",
+      "phrase": "we had approximately 23,300 regular full-time employees",
+      "page": 11,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "93%",
+      "label": "Share of revenue from outside the US in fiscal 2026",
+      "category": "risk",
+      "phrase": "Non-U.S. sales accounted for approximately 93% of total revenue",
+      "page": 19,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "Hormuz",
+      "label": "Iran conflict since Feb 2026 has hit supply of key commodities",
+      "category": "risk",
+      "phrase": "the closure of or restrictions on the Strait of Hormuz",
+      "page": 20,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "2026",
+      "label": "Steel and aluminium tariffs raised costs and cut fiscal 2026 margins",
+      "category": "risk",
+      "phrase": "increased our manufacturing costs in fiscal year 2026",
+      "page": 20,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "34%",
+      "label": "China share of revenue in fiscal 2026, same as 2025, 42% in 2024",
+      "category": "risk",
+      "phrase": "represented approximately 34%, 34%, and 42% of our total revenue",
+      "page": 24,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Malaysia",
+      "label": "Owned manufacturing plants in Sherwood (Oregon), Ohio and Malaysia",
+      "category": "tech",
+      "phrase": "manufacturing facilities in Sherwood, Oregon; Ohio; and Malaysia",
+      "page": 29,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+26.0%",
+      "label": "Fiscal 2026 revenue growth, to $23.2B, led by foundry customers",
+      "category": "capital",
+      "phrase": "Fiscal year 2026 revenue increased 26.0% compared to fiscal year 2025",
+      "page": 33,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "50.5%",
+      "label": "Gross margin in fiscal 2026, up 180 bps from 48.7%",
+      "category": "capital",
+      "phrase": "Gross margin as a percent of total revenue 50.5 48.7",
+      "page": 33,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+35.6%",
+      "label": "Net income growth in fiscal 2026, to $7,265M",
+      "category": "capital",
+      "phrase": "Net income 7,265,396 5,358,217 1,907,179 35.6",
+      "page": 33,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$966.4M",
+      "label": "Capital expenditures in fiscal 2026",
+      "category": "capital",
+      "phrase": "$966.4 million of capital expenditures",
+      "page": 33,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "+29.5%",
+      "label": "Systems revenue growth in fiscal 2026, up $3.39B",
+      "category": "products",
+      "phrase": "Systems revenue increased by $3.39 billion, or 29.5%",
+      "page": 34,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "54%",
+      "label": "Foundry share of equipment revenue in fiscal 2026, up from 45%",
+      "category": "products",
+      "phrase": "Foundry 54 45",
+      "page": 34,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "+13.3%",
+      "label": "R&D spending growth in fiscal 2026, to $2,376M",
+      "category": "tech",
+      "phrase": "Research & development 2,375,873 2,096,387 279,486 13.3",
+      "page": 34,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.86B",
+      "label": "Operating cash flow in fiscal 2026, down from $6.17B",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities of $5.86 billion",
+      "page": 38,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.85B",
+      "label": "Stock repurchases in fiscal 2026; dividends paid were $1.27B",
+      "category": "capital",
+      "phrase": "$3.85 billion in Common Stock repurchases",
+      "page": 38,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.75B",
+      "label": "Fixed-rate senior notes outstanding at 28 Jun 2026",
+      "category": "capital",
+      "phrase": "$3.75 billion in principal amount of fixed-rate long-term debt outstanding",
+      "page": 39,
+      "section": "7A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$967.9M",
+      "label": "Tax cut from a 15-year Malaysia incentive in fiscal 2026",
+      "category": "stakes",
+      "phrase": "decreased worldwide taxes by approximately $967.9 million",
+      "page": 57,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "16%",
+      "label": "Four customers each took 12% to 16% of fiscal 2026 revenue",
+      "category": "risk",
+      "phrase": "four customers accounted for approximately 16%, 15%, 12%, and 12%",
+      "page": 70,
+      "section": "3",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [
+    "Applied Materials, Inc.",
+    "ASM International",
+    "Wonik IPS",
+    "Hitachi, Ltd.",
+    "Tokyo Electron, Ltd.",
+    "Screen Holding Co., Ltd.",
+    "Semes Co., Ltd."
+  ],
+  "products": [
+    "SABRE",
+    "ALTUS",
+    "VECTOR",
+    "Striker",
+    "Kiyo",
+    "Versys Metal",
+    "Akara",
+    "Flex",
+    "Vantex",
+    "Syndion",
+    "Argos",
+    "Prevos",
+    "Selis",
+    "EOS",
+    "DV-Prime",
+    "Da Vinci",
+    "SP Series",
+    "Coronus",
+    "Aether",
+    "Reliant",
+    "Equipment Intelligence",
+    "Sense.i",
+    "SABRE 3D",
+    "ALTUS Halo"
+  ],
+  "technologies": [
+    "Electrochemical Deposition",
+    "Chemical Vapor Deposition",
+    "Atomic Layer Deposition",
+    "Plasma-enhanced CVD",
+    "Reactive Ion Etch",
+    "Deep Reactive Ion Etch",
+    "Through-silicon Via",
+    "Selective Etch",
+    "Wet Clean",
+    "Dry Plasma Clean",
+    "Extreme ultraviolet (\"EUV\") lithography",
+    "dry EUV resist",
+    "high bandwidth memory",
+    "wafer-level packaging",
+    "fan-out panel-level packaging",
+    "gate-all-around",
+    "FinFET",
+    "3D NAND",
+    "Hydra technology",
+    "Multi-Station Sequential Deposition",
+    "cryogenic etching"
+  ],
+  "brief": [
+    "Lam Research's fiscal 2026 revenue grew 26.0% to $23.2B, with gross margin at 50.5% and net income up 35.6% to $7,265M. Foundry made 54% of equipment revenue, up from 45%.",
+    "China made 34% of revenue and four customers each took 12% to 16%. The report says the Iran conflict since Feb 2026 has hit supply of key commodities, and that steel and aluminium tariffs raised costs."
+  ]
 }

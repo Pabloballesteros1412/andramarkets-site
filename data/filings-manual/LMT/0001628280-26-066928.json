@@ -1,30 +1,251 @@
-{"findings": [
-{"value": "$20,711M", "label": "Q3 2026 total sales, against $18,609M a year earlier", "category": "capital", "phrase": "Total sales 20,711 18,609 58,795 54,727", "page": 3, "section": "I.1", "kind": "pos"},
-{"value": "$1,845M", "label": "Q3 2026 net earnings, against $1,619M a year earlier", "category": "capital", "phrase": "Net earnings 1,845 1,619 5,169 3,673", "page": 3, "section": "I.1", "kind": "pos"},
-{"value": "$7.97", "label": "Q3 2026 diluted earnings per share, against $6.95 a year earlier", "category": "capital", "phrase": "Diluted 7.97 6.95 22.36 15.69", "page": 3, "section": "I.1", "kind": "pos"},
-{"value": "$6,893M", "label": "Operating cash flow, first nine months of 2026 ($5,338M a year earlier)", "category": "capital", "phrase": "Net cash provided by operating activities 6,893 5,338", "page": 6, "section": "I.1", "kind": "pos"},
-{"value": "$1,268M", "label": "Capital expenditures, first nine months of 2026", "category": "capital", "phrase": "Capital expenditures (1,268) (1,186)", "page": 6, "section": "I.1", "kind": "neutral"},
-{"value": "$5,625M", "label": "Free cash flow, first nine months of 2026 ($4,152M a year earlier)", "category": "capital", "phrase": "Free cash flow 5,625 4,152", "page": 38, "section": "I.1", "kind": "pos"},
-{"value": "$6.0B", "label": "Cash and cash equivalents at September 27, 2026", "category": "capital", "phrase": "we had cash and cash equivalents of $6.0 billion", "page": 37, "section": "I.1", "kind": "neutral"},
-{"value": "$21.7B", "label": "Principal amount of debt outstanding at September 27, 2026", "category": "capital", "phrase": "including short-term and long-term debt, was $21.7 billion", "page": 24, "section": "II.1", "kind": "neutral"},
-{"value": "$3.60", "label": "Q4 2026 dividend per share, up $0.15 from Q3", "category": "capital", "phrase": "dividend payment of $3.60 per share", "page": 20, "section": "I.1", "kind": "pos"},
-{"value": "$292.0B", "label": "Backlog at September 27, 2026", "category": "capital", "phrase": "our ending backlog was $292.0 billion", "page": 12, "section": "I.1", "kind": "pos"},
-{"value": "$52.5B", "label": "Multi-year award for PAC-3 MSE interceptors added to backlog in Q3", "category": "products", "phrase": "primarily due to $52.5 billion associated with the multi-year award", "page": 13, "section": "I.1", "kind": "pos"},
-{"value": "27%", "label": "Share of total sales from the F-35 program in Q3 and nine months 2026", "category": "products", "phrase": "approximately 27% of our total consolidated sales", "page": 18, "section": "I.1", "kind": "neutral"},
-{"value": "43", "label": "F-35 aircraft delivered in Q3 2026", "category": "products", "phrase": "we delivered 43 F-35 aircraft", "page": 35, "section": "I.1", "kind": "pos"},
-{"value": "+24%", "label": "Q3 2026 Missiles and Fire Control sales growth on PAC-3, THAAD, GMLRS, PrSM", "category": "products", "phrase": "increased $877 million, or 24%, compared to the same period", "page": 35, "section": "I.1", "kind": "pos"},
-{"value": "Lot 20", "label": "F-35 costs now exceed contractual authorization and funding on Lot 20", "category": "risk", "phrase": "exceed the current contractual authorization and funding on the Lot 20", "page": 35, "section": "I.1", "kind": "neg"},
-{"value": "$1.8B", "label": "Cumulative losses on an Aeronautics classified program", "category": "risk", "phrase": "remained at approximately $1.8 billion in total", "page": 11, "section": "I.1", "kind": "neg"},
-{"value": "$1.5B", "label": "Cumulative losses on an MFC classified program, $1.0B still accrued", "category": "risk", "phrase": "remained at approximately $1.5 billion in total, of which", "page": 12, "section": "I.1", "kind": "neg"},
-{"value": "$670M", "label": "Cumulative losses on the Canadian Maritime Helicopter Program", "category": "risk", "phrase": "remained at approximately $670 million, of which $360 million", "page": 12, "section": "I.1", "kind": "neg"},
-{"value": "$190M", "label": "Damages sought by New York's MTA in long-running contract dispute", "category": "risk", "phrase": "the MTA is seeking damages of approximately $190 million", "page": 22, "section": "II.1", "kind": "neg"},
-{"value": "70%", "label": "Share of nine-month 2026 sales from the U.S. Government", "category": "risk", "phrase": "from which we derived 70% of our sales", "page": 28, "section": "I.1", "kind": "neutral"},
-{"value": "50%", "label": "Stake in United Launch Alliance, with Boeing holding the other half", "category": "stakes", "phrase": "We hold a 50% membership interest in United Launch Alliance", "page": 12, "section": "I.1", "kind": "neutral"},
-{"value": "$750M", "label": "Guarantee of ULA borrowings agreed in Q3 2026", "category": "stakes", "phrase": "maximum potential future principal payments amount to $750 million", "page": 12, "section": "I.1", "kind": "neg"},
-{"value": "$3.45B", "label": "Agreed price to acquire Ultra Maritime, to be paid with cash on hand", "category": "stakes", "phrase": "anti-submarine capabilities for allied naval forces, for $3.45 billion", "page": 25, "section": "II.1", "kind": "neutral"},
-{"value": "Vulcan", "label": "ULA's Vulcan Centaur rocket had performance challenges in Q1 2026", "category": "tech", "phrase": "ULA’s Vulcan Centaur rocket experienced performance challenges", "page": 12, "section": "I.1", "kind": "neg"}
-],
-"competitors": [],
-"products": ["F-35 Lightning II", "F-16", "C-130", "F-22", "PAC-3 MSE", "THAAD", "GMLRS", "PrSM", "Joint Advanced Tactical Missile", "CH-148", "S-92", "Seahawk", "Heavy Lift", "Vulcan Centaur", "Next Generation Interceptor", "Fleet Ballistic Missile", "Golden Dome", "River Class Destroyer"],
-"technologies": ["artificial intelligence", "autonomy technologies", "internal-use software", "microelectronics"]
+{
+  "findings": [
+    {
+      "value": "$20,711M",
+      "label": "Q3 2026 total sales, against $18,609M a year earlier",
+      "category": "capital",
+      "phrase": "Total sales 20,711 18,609 58,795 54,727",
+      "page": 3,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,845M",
+      "label": "Q3 2026 net earnings, against $1,619M a year earlier",
+      "category": "capital",
+      "phrase": "Net earnings 1,845 1,619 5,169 3,673",
+      "page": 3,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.97",
+      "label": "Q3 2026 diluted earnings per share, against $6.95 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted 7.97 6.95 22.36 15.69",
+      "page": 3,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$6,893M",
+      "label": "Operating cash flow, first nine months of 2026 ($5,338M a year earlier)",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 6,893 5,338",
+      "page": 6,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,268M",
+      "label": "Capital expenditures, first nine months of 2026",
+      "category": "capital",
+      "phrase": "Capital expenditures (1,268) (1,186)",
+      "page": 6,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5,625M",
+      "label": "Free cash flow, first nine months of 2026 ($4,152M a year earlier)",
+      "category": "capital",
+      "phrase": "Free cash flow 5,625 4,152",
+      "page": 38,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$6.0B",
+      "label": "Cash and cash equivalents at September 27, 2026",
+      "category": "capital",
+      "phrase": "we had cash and cash equivalents of $6.0 billion",
+      "page": 37,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$21.7B",
+      "label": "Principal amount of debt outstanding at September 27, 2026",
+      "category": "capital",
+      "phrase": "including short-term and long-term debt, was $21.7 billion",
+      "page": 24,
+      "section": "II.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.60",
+      "label": "Q4 2026 dividend per share, up $0.15 from Q3",
+      "category": "capital",
+      "phrase": "dividend payment of $3.60 per share",
+      "page": 20,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$292.0B",
+      "label": "Backlog at September 27, 2026",
+      "category": "capital",
+      "phrase": "our ending backlog was $292.0 billion",
+      "page": 12,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$52.5B",
+      "label": "Multi-year award for PAC-3 MSE interceptors added to backlog in Q3",
+      "category": "products",
+      "phrase": "primarily due to $52.5 billion associated with the multi-year award",
+      "page": 13,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "27%",
+      "label": "Share of total sales from the F-35 program in Q3 and nine months 2026",
+      "category": "products",
+      "phrase": "approximately 27% of our total consolidated sales",
+      "page": 18,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "43",
+      "label": "F-35 aircraft delivered in Q3 2026",
+      "category": "products",
+      "phrase": "we delivered 43 F-35 aircraft",
+      "page": 35,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+24%",
+      "label": "Q3 2026 Missiles and Fire Control sales growth on PAC-3, THAAD, GMLRS, PrSM",
+      "category": "products",
+      "phrase": "increased $877 million, or 24%, compared to the same period",
+      "page": 35,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "Lot 20",
+      "label": "F-35 costs now exceed contractual authorization and funding on Lot 20",
+      "category": "risk",
+      "phrase": "exceed the current contractual authorization and funding on the Lot 20",
+      "page": 35,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.8B",
+      "label": "Cumulative losses on an Aeronautics classified program",
+      "category": "risk",
+      "phrase": "remained at approximately $1.8 billion in total",
+      "page": 11,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.5B",
+      "label": "Cumulative losses on an MFC classified program, $1.0B still accrued",
+      "category": "risk",
+      "phrase": "remained at approximately $1.5 billion in total, of which",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$670M",
+      "label": "Cumulative losses on the Canadian Maritime Helicopter Program",
+      "category": "risk",
+      "phrase": "remained at approximately $670 million, of which $360 million",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$190M",
+      "label": "Damages sought by New York's MTA in long-running contract dispute",
+      "category": "risk",
+      "phrase": "the MTA is seeking damages of approximately $190 million",
+      "page": 22,
+      "section": "II.1",
+      "kind": "neg"
+    },
+    {
+      "value": "70%",
+      "label": "Share of nine-month 2026 sales from the U.S. Government",
+      "category": "risk",
+      "phrase": "from which we derived 70% of our sales",
+      "page": 28,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "50%",
+      "label": "Stake in United Launch Alliance, with Boeing holding the other half",
+      "category": "stakes",
+      "phrase": "We hold a 50% membership interest in United Launch Alliance",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$750M",
+      "label": "Guarantee of ULA borrowings agreed in Q3 2026",
+      "category": "stakes",
+      "phrase": "maximum potential future principal payments amount to $750 million",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$3.45B",
+      "label": "Agreed price to acquire Ultra Maritime, to be paid with cash on hand",
+      "category": "stakes",
+      "phrase": "anti-submarine capabilities for allied naval forces, for $3.45 billion",
+      "page": 25,
+      "section": "II.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Vulcan",
+      "label": "ULA's Vulcan Centaur rocket had performance challenges in Q1 2026",
+      "category": "tech",
+      "phrase": "ULA’s Vulcan Centaur rocket experienced performance challenges",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "F-35 Lightning II",
+    "F-16",
+    "C-130",
+    "F-22",
+    "PAC-3 MSE",
+    "THAAD",
+    "GMLRS",
+    "PrSM",
+    "Joint Advanced Tactical Missile",
+    "CH-148",
+    "S-92",
+    "Seahawk",
+    "Heavy Lift",
+    "Vulcan Centaur",
+    "Next Generation Interceptor",
+    "Fleet Ballistic Missile",
+    "Golden Dome",
+    "River Class Destroyer"
+  ],
+  "technologies": [
+    "artificial intelligence",
+    "autonomy technologies",
+    "internal-use software",
+    "microelectronics"
+  ],
+  "brief": [
+    "Lockheed Martin's third-quarter 2026 sales were $20,711M, against $18,609M, with net earnings of $1,845M. Backlog reached $292.0B after a $52.5B multi-year award for PAC-3 MSE interceptors.",
+    "Cumulative losses stand at $1.8B on a classified Aeronautics program and $1.5B on a classified MFC program, and F-35 costs now exceed authorization and funding on Lot 20. The company agreed to buy Ultra Maritime for $3.45B."
+  ]
 }

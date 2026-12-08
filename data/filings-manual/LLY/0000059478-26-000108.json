@@ -1,271 +1,275 @@
 {
- "findings": [
-  {
-   "value": "$24,397M",
-   "label": "Q3 2026 revenue, up 39% from $17,601M a year earlier",
-   "category": "capital",
-   "phrase": "Revenue 24,397 17,601 39 67,170 45,887 46",
-   "page": 24,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$6,451M",
-   "label": "Q3 2026 net income, up 16% on a year earlier",
-   "category": "capital",
-   "phrase": "Net income 6,451 5,583 16 20,942 14,002 50",
-   "page": 24,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$7.22",
-   "label": "Q3 2026 diluted earnings per share, against $6.21 a year earlier",
-   "category": "capital",
-   "phrase": "Earnings per share - diluted 7.22 6.21 16",
-   "page": 24,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "83.9%",
-   "label": "Q3 2026 gross margin as a percent of revenue, against 82.9% a year earlier",
-   "category": "capital",
-   "phrase": "Gross margin as a percent of revenue 83.9 82.9",
-   "page": 30,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$27,420M",
-   "label": "Operating cash flow, first nine months of 2026, against $13,588M a year earlier",
-   "category": "capital",
-   "phrase": "Net Cash Provided by Operating Activities 27,420 13,588",
-   "page": 8,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$8,437M",
-   "label": "Purchases of property and equipment, first nine months of 2026",
-   "category": "tech",
-   "phrase": "Purchases of property and equipment (8,437) (5,294)",
-   "page": 8,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$49.5B",
-   "label": "Total debt at 30 Sep 2026, up $7.0B since the end of 2025",
-   "category": "capital",
-   "phrase": "total debt was $49.5 billion, an increase of $7.0 billion",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$4.9B",
-   "label": "Cash and cash equivalents at 30 Sep 2026, down from $7.3B at end-2025",
-   "category": "capital",
-   "phrase": "Cash and cash equivalents decreased to $4.9 billion",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$9.0B",
-   "label": "Long-term debt issued in May 2026, partly to fund the Centessa and Kelonia deals",
-   "category": "capital",
-   "phrase": "In May 2026, we issued long-term debt totaling $9.0 billion",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$4.3B",
-   "label": "Shares repurchased in the first nine months of 2026; $6.6B left in the program",
-   "category": "capital",
-   "phrase": "we repurchased $4.3 billion of shares",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1.73",
-   "label": "Dividend per share declared for Q4 2026, about $1.5B in total",
-   "category": "capital",
-   "phrase": "fourth quarter of 2026 of $1.73 per share",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "66%",
-   "label": "Share of nine-month 2026 revenue from Mounjaro, Zepbound and Foundayo",
-   "category": "risk",
-   "phrase": "Mounjaro, Zepbound, and Foundayo accounted for 66 percent of our total revenue",
-   "page": 26,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "−15%",
-   "label": "Effect of lower realized prices on Q3 2026 revenue growth",
-   "category": "risk",
-   "phrase": "Price (7) (29) (15) (5) (30) (14)",
-   "page": 28,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "VERZENIO",
-   "label": "Trulicity and Verzenio picked for US government-set prices from 2028",
-   "category": "risk",
-   "phrase": "selected Trulicity and Verzenio in January 2026 (to be effective 2028)",
-   "page": 26,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "TEVA",
-   "label": "Appeals court reversed a ruling for Lilly in Teva's Emgality patent suit",
-   "category": "risk",
-   "phrase": "issued an opinion reversing the trial court's finding",
-   "page": 19,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "ANDAs",
-   "label": "Generic makers filed to copy Mounjaro and Zepbound; Lilly sued in August 2026",
-   "category": "risk",
-   "phrase": "multiple generic companies had filed ANDAs seeking approval to market generic versions",
-   "page": 19,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "NAION",
-   "label": "Incretin product liability suits include a federal MDL over optic nerve injury",
-   "category": "risk",
-   "phrase": "non-arteritic anterior ischemic optic neuropathy (NAION)",
-   "page": 20,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$10,723M",
-   "label": "Q3 2026 Mounjaro revenue, up 65% on a year earlier",
-   "category": "products",
-   "phrase": "Mounjaro 4,998 5,725 10,723 6,515 65",
-   "page": 29,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$5,352M",
-   "label": "Q3 2026 Zepbound revenue, up 49% on a year earlier",
-   "category": "products",
-   "phrase": "Zepbound(1) 5,267 86 5,352 3,588 49",
-   "page": 29,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "−14%",
-   "label": "Change in Q3 2026 Trulicity revenue on a year earlier",
-   "category": "products",
-   "phrase": "Trulicity 601 302 904 1,052 (14)",
-   "page": 29,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "FOUNDAYO",
-   "label": "Oral orforglipron launched in the US for obesity in Q2 2026",
-   "category": "products",
-   "phrase": "we launched Foundayo (orforglipron) in the U.S. for the treatment of obesity",
-   "page": 27,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$4,181M",
-   "label": "Q3 2026 acquired IPR&D charges, mostly AtaiBeckley and Curevo deals",
-   "category": "stakes",
-   "phrase": "Acquired IPR&D 4,181 656 NM 7,541 2,381 NM",
-   "page": 30,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$18.2B",
-   "label": "Paid for business development in the first nine months of 2026",
-   "category": "stakes",
-   "phrase": "we paid $18.2 billion related to business development activity",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$2.9B",
-   "label": "Maximum price for Merida Biosciences, acquired October 2026",
-   "category": "stakes",
-   "phrase": "we acquired Merida for up to $2.9 billion in aggregate",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "CIPLA",
-   "label": "Cipla seeks to sell generic Verzenio; trial set for May 2028",
-   "category": "rivals",
-   "phrase": "Lilly received notice that Cipla Ltd. had filed an Abbreviated",
-   "page": 19,
-   "section": "I.1",
-   "kind": "neg"
-  }
- ],
- "competitors": [
-  "Novo Nordisk A/S",
-  "Teva",
-  "Cipla Ltd."
- ],
- "products": [
-  "Mounjaro",
-  "Zepbound",
-  "Foundayo",
-  "Jardiance",
-  "Trulicity",
-  "Verzenio",
-  "Taltz",
-  "Ebglyss",
-  "Emgality",
-  "Glyxambi",
-  "Synjardy",
-  "Trijardy XR",
-  "Onswik",
-  "Actos",
-  "Retatrutide",
-  "Eloralintide",
-  "Brenipatide",
-  "Tersolisib",
-  "Baricitinib",
-  "Sofetabart mipitecan",
-  "KLN-1010",
-  "ORX750",
-  "VTX3232",
-  "BPL-003",
-  "ORN-252"
- ],
- "technologies": [
-  "chimeric antigen receptor T-cell (CAR-T)",
-  "in vivo CAR-T",
-  "Orexin receptor 2 agonists",
-  "Type II JAK2 inhibitor",
-  "Nav1.8 inhibitor",
-  "PI3Kα inhibitor",
-  "adjuvanted subunit vaccine",
-  "incretin"
- ]
+  "findings": [
+    {
+      "value": "$24,397M",
+      "label": "Q3 2026 revenue, up 39% from $17,601M a year earlier",
+      "category": "capital",
+      "phrase": "Revenue 24,397 17,601 39 67,170 45,887 46",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$6,451M",
+      "label": "Q3 2026 net income, up 16% on a year earlier",
+      "category": "capital",
+      "phrase": "Net income 6,451 5,583 16 20,942 14,002 50",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.22",
+      "label": "Q3 2026 diluted earnings per share, against $6.21 a year earlier",
+      "category": "capital",
+      "phrase": "Earnings per share - diluted 7.22 6.21 16",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "83.9%",
+      "label": "Q3 2026 gross margin as a percent of revenue, against 82.9% a year earlier",
+      "category": "capital",
+      "phrase": "Gross margin as a percent of revenue 83.9 82.9",
+      "page": 30,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$27,420M",
+      "label": "Operating cash flow, first nine months of 2026, against $13,588M a year earlier",
+      "category": "capital",
+      "phrase": "Net Cash Provided by Operating Activities 27,420 13,588",
+      "page": 8,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$8,437M",
+      "label": "Purchases of property and equipment, first nine months of 2026",
+      "category": "tech",
+      "phrase": "Purchases of property and equipment (8,437) (5,294)",
+      "page": 8,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$49.5B",
+      "label": "Total debt at 30 Sep 2026, up $7.0B since the end of 2025",
+      "category": "capital",
+      "phrase": "total debt was $49.5 billion, an increase of $7.0 billion",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$4.9B",
+      "label": "Cash and cash equivalents at 30 Sep 2026, down from $7.3B at end-2025",
+      "category": "capital",
+      "phrase": "Cash and cash equivalents decreased to $4.9 billion",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$9.0B",
+      "label": "Long-term debt issued in May 2026, partly to fund the Centessa and Kelonia deals",
+      "category": "capital",
+      "phrase": "In May 2026, we issued long-term debt totaling $9.0 billion",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.3B",
+      "label": "Shares repurchased in the first nine months of 2026; $6.6B left in the program",
+      "category": "capital",
+      "phrase": "we repurchased $4.3 billion of shares",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.73",
+      "label": "Dividend per share declared for Q4 2026, about $1.5B in total",
+      "category": "capital",
+      "phrase": "fourth quarter of 2026 of $1.73 per share",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "66%",
+      "label": "Share of nine-month 2026 revenue from Mounjaro, Zepbound and Foundayo",
+      "category": "risk",
+      "phrase": "Mounjaro, Zepbound, and Foundayo accounted for 66 percent of our total revenue",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "−15%",
+      "label": "Effect of lower realized prices on Q3 2026 revenue growth",
+      "category": "risk",
+      "phrase": "Price (7) (29) (15) (5) (30) (14)",
+      "page": 28,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "VERZENIO",
+      "label": "Trulicity and Verzenio picked for US government-set prices from 2028",
+      "category": "risk",
+      "phrase": "selected Trulicity and Verzenio in January 2026 (to be effective 2028)",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "TEVA",
+      "label": "Appeals court reversed a ruling for Lilly in Teva's Emgality patent suit",
+      "category": "risk",
+      "phrase": "issued an opinion reversing the trial court's finding",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "ANDAs",
+      "label": "Generic makers filed to copy Mounjaro and Zepbound; Lilly sued in August 2026",
+      "category": "risk",
+      "phrase": "multiple generic companies had filed ANDAs seeking approval to market generic versions",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "NAION",
+      "label": "Incretin product liability suits include a federal MDL over optic nerve injury",
+      "category": "risk",
+      "phrase": "non-arteritic anterior ischemic optic neuropathy (NAION)",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$10,723M",
+      "label": "Q3 2026 Mounjaro revenue, up 65% on a year earlier",
+      "category": "products",
+      "phrase": "Mounjaro 4,998 5,725 10,723 6,515 65",
+      "page": 29,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$5,352M",
+      "label": "Q3 2026 Zepbound revenue, up 49% on a year earlier",
+      "category": "products",
+      "phrase": "Zepbound(1) 5,267 86 5,352 3,588 49",
+      "page": 29,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−14%",
+      "label": "Change in Q3 2026 Trulicity revenue on a year earlier",
+      "category": "products",
+      "phrase": "Trulicity 601 302 904 1,052 (14)",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "FOUNDAYO",
+      "label": "Oral orforglipron launched in the US for obesity in Q2 2026",
+      "category": "products",
+      "phrase": "we launched Foundayo (orforglipron) in the U.S. for the treatment of obesity",
+      "page": 27,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,181M",
+      "label": "Q3 2026 acquired IPR&D charges, mostly AtaiBeckley and Curevo deals",
+      "category": "stakes",
+      "phrase": "Acquired IPR&D 4,181 656 NM 7,541 2,381 NM",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$18.2B",
+      "label": "Paid for business development in the first nine months of 2026",
+      "category": "stakes",
+      "phrase": "we paid $18.2 billion related to business development activity",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.9B",
+      "label": "Maximum price for Merida Biosciences, acquired October 2026",
+      "category": "stakes",
+      "phrase": "we acquired Merida for up to $2.9 billion in aggregate",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "CIPLA",
+      "label": "Cipla seeks to sell generic Verzenio; trial set for May 2028",
+      "category": "rivals",
+      "phrase": "Lilly received notice that Cipla Ltd. had filed an Abbreviated",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [
+    "Novo Nordisk A/S",
+    "Teva",
+    "Cipla Ltd."
+  ],
+  "products": [
+    "Mounjaro",
+    "Zepbound",
+    "Foundayo",
+    "Jardiance",
+    "Trulicity",
+    "Verzenio",
+    "Taltz",
+    "Ebglyss",
+    "Emgality",
+    "Glyxambi",
+    "Synjardy",
+    "Trijardy XR",
+    "Onswik",
+    "Actos",
+    "Retatrutide",
+    "Eloralintide",
+    "Brenipatide",
+    "Tersolisib",
+    "Baricitinib",
+    "Sofetabart mipitecan",
+    "KLN-1010",
+    "ORX750",
+    "VTX3232",
+    "BPL-003",
+    "ORN-252"
+  ],
+  "technologies": [
+    "chimeric antigen receptor T-cell (CAR-T)",
+    "in vivo CAR-T",
+    "Orexin receptor 2 agonists",
+    "Type II JAK2 inhibitor",
+    "Nav1.8 inhibitor",
+    "PI3Kα inhibitor",
+    "adjuvanted subunit vaccine",
+    "incretin"
+  ],
+  "brief": [
+    "Eli Lilly's third-quarter 2026 revenue was $24,397M, up 39%, with net income of $6,451M. Mounjaro revenue grew 65% and Zepbound 49%, while lower realized prices took 15% off revenue growth.",
+    "The company paid $18.2B for business development in nine months and total debt reached $49.5B. Trulicity and Verzenio were picked for U.S. government-set prices from 2028, and generic makers filed to copy Mounjaro and Zepbound."
+  ]
 }
