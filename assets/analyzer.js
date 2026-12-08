@@ -12,8 +12,8 @@
   // ---------- Constants ----------
   var CATS = ["capital", "risk", "tech", "stakes", "rivals", "products"];
   var CAT_NAME = { capital: "Capital", risk: "Risk", tech: "Fabs", stakes: "Stakes", rivals: "Rivals", products: "Products" };
-  // Colour says what a finding means, not its subject: green good, red bad, orange a risk, grey a plain fact.
-  var TONE = { good: "#00E06A", bad: "#FF2D3F", risk: "#FF8A00", data: "#7C8A99" }, TONES = ["good", "risk", "bad", "data"], TONE_RGB = {};
+  // Colour says what a finding means, not its subject: green good, red bad, orange a risk, pink a plain fact.
+  var TONE = { good: "#00E06A", bad: "#FF2D3F", risk: "#FF8A00", data: "#FF4FA3" }, TONES = ["good", "risk", "bad", "data"], TONE_RGB = {};
   TONES.forEach(function (t) { var h = TONE[t]; TONE_RGB[t] = [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; });
   function tone(f) { return f.category === "risk" ? "risk" : f.kind === "pos" ? "good" : f.kind === "neg" ? "bad" : "data"; }
   function fcol(f) { return TONE[tone(f)]; }
