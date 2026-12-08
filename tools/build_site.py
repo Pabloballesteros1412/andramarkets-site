@@ -6088,6 +6088,33 @@ def kpi(name, level, note):
             f'<span class="kpi__chg">{note}</span></li>')
 
 
+# Legal suffixes left out of a company's name in its search title, so the result reads
+# "Drax Group (DRX.L) Stock" and not "Hengli Petrochemical Co.,Ltd. (600346.SS)".
+CO_SUFFIX = re.compile(r"[\s,]+(co\.?,?\s*ltd\.?|company limited|co\.?|inc\.?|incorporated|corp\.?|corporation|"
+                       r"plc|p\.l\.c\.|ltd\.?|limited|ag|s\.?a\.?|n\.?v\.?|se|spa|s\.p\.a\.|asa|ab|oyj|a/s)$", re.I)
+
+
+def co_short(name):
+    """A company's name without its legal suffixes, for titles; the full name if nothing is left."""
+    short = name.strip()
+    while True:
+        cut = CO_SUFFIX.sub("", short).rstrip(" ,.")
+        if cut == short or not cut:
+            return short
+        short = cut
+
+
+def co_title(name, t):
+    """The company page's search title: what the page holds, in the words people search with,
+    as short as fits about 65 characters (Google cuts longer ones)."""
+    short = co_short(name)
+    for tail in (" Stock: Valuation, Revenue & Peers", " Stock: Valuation & Peers", " Stock"):
+        title = f"{short} ({t}){tail}"
+        if len(title) <= 65:
+            return title
+    return title
+
+
 def company_page(t, data, cal):
     rec = data["co"][t]
     m = co_metrics(rec)
@@ -6385,8 +6412,8 @@ def company_page(t, data, cal):
   <script type="application/json" id="co-data">{json_payload}</script>
 </main>"""
     return shell(
-        title=f"{esc(name)} ({esc(t)}): Andra Markets",
-        desc=esc(f"{name}: valuation, peers, revenue to profit and the share price against the market. {html.unescape(lede)}"),
+        title=esc(co_title(name, t)),
+        desc=esc(f"{co_short(name)} ({t}) stock: valuation, peers, revenue to profit and the share price against the market. {html.unescape(lede)}"),
         body=body, home=base, base=base, path=f"companies/{co_slug(t)}/", scripts=("company.js", "profile.js") if live else ("company.js",),
     )
 
