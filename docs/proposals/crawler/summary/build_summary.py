@@ -11,15 +11,6 @@ CATS = [("capital", "Capital", "Money in and money out"), ("risk", "Risk", "What
         ("rivals", "Rivals", "Who it is up against"), ("products", "Products", "What it sells")]
 e = html.escape
 
-# Written by hand for the sample, from the findings only.
-BRIEF = [
-    "Intel closed 2025 with revenue of $52.9 billion, $248 million less than the year before. The foundry business lost "
-    "$10.3 billion at the operating level, against $13.3 billion in 2024, and adjusted free cash flow stayed negative at $1,612 million.",
-    "The report leans on Intel 18A, the node that introduces RibbonFET and PowerVia, and states that the next one, Intel 14A, "
-    "could be paused or discontinued without a significant external customer. New holders came in during the year: the U.S. "
-    "Department of Commerce received 275 million shares and NVIDIA bought 215 million at $23.28.",
-]
-
 def tone(v): return "up" if v.startswith("+") else "down" if v[0] in "−-" else ""
 def day(s): return datetime.date.fromisoformat(s).strftime("%-d %b %Y")
 def where(f):
@@ -52,7 +43,7 @@ def main(ticker, acc):
     ess = """<section class="page">%s<p class="num">01</p><h2>The essentials</h2>%s
 <div class="grid">%s</div>
 <h3>Findings by subject</h3><table class="counts"><thead><tr><th>Subject</th><th></th><th class="n">Findings</th><th class="n">Page</th></tr></thead><tbody>%s</tbody></table></section>""" % (
-        run, "".join('<p class="p">%s</p>' % e(x) for x in BRIEF), cells, counts)
+        run, "".join('<p class="p">%s</p>' % e(x) for x in d["brief"]), cells, counts)
 
     fp, sub = [], 1
     for gi, g in enumerate(groups):

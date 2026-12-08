@@ -1,247 +1,251 @@
 {
- "findings": [
-  {
-   "value": "+12%",
-   "label": "Q3 2026 total revenues growth, to $3,440.8M from $3,076.4M a year earlier",
-   "category": "capital",
-   "phrase": "Total revenues $3,440.8 $3,076.4 12%",
-   "page": 30,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$653.6M",
-   "label": "Q3 2026 net income, down from $1,082.9M in Q3 2025",
-   "category": "capital",
-   "phrase": "Net income $653.6 $1,082.9 $2,784.8 $2,762.1",
-   "page": 2,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$2.56",
-   "label": "Q3 2026 diluted EPS, against $4.20 in Q3 2025",
-   "category": "capital",
-   "phrase": "Diluted $2.56 $4.20 $10.90 $10.68",
-   "page": 2,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$3,196.6M",
-   "label": "Operating cash flow, first nine months of 2026",
-   "category": "capital",
-   "phrase": "Net cash provided by operating activities 3,196.6 3,133.4",
-   "page": 6,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$342.9M",
-   "label": "Capital spending on property and equipment, first nine months of 2026",
-   "category": "capital",
-   "phrase": "Purchases of property and equipment (342.9) (288.2)",
-   "page": 6,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$9.8B",
-   "label": "Cash, equivalents and marketable securities at Sep 30, 2026, down from $12.3B",
-   "category": "capital",
-   "phrase": "decreased to $9.8 billion as of September 30, 2026",
-   "page": 24,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$4.5B",
-   "label": "Senior unsecured term loan drawn in full to fund part of Crinetics deal",
-   "category": "capital",
-   "phrase": "a $4.5 billion senior unsecured delayed draw term loan",
-   "page": 19,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1.0B",
-   "label": "First term loan tranche due August 31, 2027",
-   "category": "capital",
-   "phrase": "a $1.0 billion tranche due on August 31, 2027",
-   "page": 19,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "15.3%",
-   "label": "Q3 2026 cost of sales as share of net product revenues, up from 13.5%",
-   "category": "capital",
-   "phrase": "increased to 15.3% in the third quarter of 2026",
-   "page": 24,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$2.5B",
-   "label": "Buyback authorization still available at Sep 30, 2026",
-   "category": "capital",
-   "phrase": "we had $2.5 billion remaining available under the 2025 Share Repurchase Program",
-   "page": 18,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$10.0B",
-   "label": "Total equity value paid for Crinetics Pharmaceuticals, at $85.00 a share",
-   "category": "stakes",
-   "phrase": "for a total equity value of $10.0 billion",
-   "page": 8,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$5,116.0M",
-   "label": "Atumelnant in-process R&D intangible recorded from the Crinetics deal",
-   "category": "stakes",
-   "phrase": "Atumelnant in-process research and development intangible asset 5,116.0",
-   "page": 9,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "40%",
-   "label": "Share of CASGEVY net commercial profits or losses going to CRISPR Therapeutics",
-   "category": "stakes",
-   "phrase": "We share with CRISPR 40% of the net commercial profits",
-   "page": 8,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "Zai",
-   "label": "Zai Lab licensed povetacicept for mainland China and nearby markets",
-   "category": "stakes",
-   "phrase": "Zai licensed povetacicept for mainland China, Hong Kong SAR",
-   "page": 29,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "8%",
-   "label": "Royalty Pharma claims ALYFTREK royalty is about 8%; Vertex says 4%",
-   "category": "risk",
-   "phrase": "alleging the royalty burden on ALYFTREK is approximately 8%",
-   "page": 21,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$45.0M",
-   "label": "Added first-year interest expense from a 1% adverse rate move on term loan",
-   "category": "risk",
-   "phrase": "would result in a $45.0 million increase in our interest expense",
-   "page": 37,
-   "section": "I.3",
-   "kind": "neg"
-  },
-  {
-   "value": "CHINA",
-   "label": "Manufacturing relies on a global third-party network, including some in China",
-   "category": "risk",
-   "phrase": "third parties, including some in China",
-   "page": 27,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "−8%",
-   "label": "Q3 2026 TRIKAFTA/KAFTRIO revenue change on a year earlier, to $2,436.9M",
-   "category": "products",
-   "phrase": "TRIKAFTA/KAFTRIO $2,436.9 $2,653.6 (8)%",
-   "page": 30,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "+186%",
-   "label": "Q3 2026 ALYFTREK revenue growth on a year earlier, to $705.8M",
-   "category": "products",
-   "phrase": "ALYFTREK 705.8 247.0 186%",
-   "page": 30,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$99.2M",
-   "label": "Q3 2026 CASGEVY product revenues",
-   "category": "products",
-   "phrase": "we recorded $99.2 million of CASGEVY product revenues",
-   "page": 25,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "750,000",
-   "label": "JOURNAVX prescriptions filled in Q3 2026",
-   "category": "products",
-   "phrase": "more than 750,000 prescriptions were filled for JOURNAVX",
-   "page": 25,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "40%",
-   "label": "PALSONIFY brand share among patients starting or switching acromegaly therapy",
-   "category": "rivals",
-   "phrase": "PALSONIFY has the leading brand share at more than 40%",
-   "page": 25,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "130,000",
-   "label": "Square feet of the Lonza-run T1D cell therapy plant in New Hampshire",
-   "category": "tech",
-   "phrase": "build a 130,000 square foot dedicated new facility in New Hampshire",
-   "page": 23,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "VX-017",
-   "label": "Stem cell-derived islet cell therapy for T1D set to enter pivotal development in 2027",
-   "category": "tech",
-   "phrase": "We expect to advance VX-017 into pivotal development in 2027",
-   "page": 27,
-   "section": "I.2",
-   "kind": "pos"
-  }
- ],
- "competitors": [],
- "products": [
-  "TRIKAFTA",
-  "KAFTRIO",
-  "ALYFTREK",
-  "KALYDECO",
-  "ORKAMBI",
-  "SYMDEKO",
-  "SYMKEVI",
-  "CASGEVY",
-  "JOURNAVX",
-  "PALSONIFY",
-  "povetacicept",
-  "atumelnant",
-  "suzetrigine",
-  "inaxaplin",
-  "zimislecel",
-  "VX-017",
-  "VX-264",
-  "paltusotine"
- ],
- "technologies": [
-  "CRISPR",
-  "allogeneic, stem cell-derived, fully differentiated islet cell therapy",
-  "cell and genetic therapy",
-  "somatostatin receptor type 2 agonist"
- ]
+  "findings": [
+    {
+      "value": "+12%",
+      "label": "Q3 2026 total revenues growth, to $3,440.8M from $3,076.4M a year earlier",
+      "category": "capital",
+      "phrase": "Total revenues $3,440.8 $3,076.4 12%",
+      "page": 30,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$653.6M",
+      "label": "Q3 2026 net income, down from $1,082.9M in Q3 2025",
+      "category": "capital",
+      "phrase": "Net income $653.6 $1,082.9 $2,784.8 $2,762.1",
+      "page": 2,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.56",
+      "label": "Q3 2026 diluted EPS, against $4.20 in Q3 2025",
+      "category": "capital",
+      "phrase": "Diluted $2.56 $4.20 $10.90 $10.68",
+      "page": 2,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$3,196.6M",
+      "label": "Operating cash flow, first nine months of 2026",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 3,196.6 3,133.4",
+      "page": 6,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$342.9M",
+      "label": "Capital spending on property and equipment, first nine months of 2026",
+      "category": "capital",
+      "phrase": "Purchases of property and equipment (342.9) (288.2)",
+      "page": 6,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9.8B",
+      "label": "Cash, equivalents and marketable securities at Sep 30, 2026, down from $12.3B",
+      "category": "capital",
+      "phrase": "decreased to $9.8 billion as of September 30, 2026",
+      "page": 24,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$4.5B",
+      "label": "Senior unsecured term loan drawn in full to fund part of Crinetics deal",
+      "category": "capital",
+      "phrase": "a $4.5 billion senior unsecured delayed draw term loan",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.0B",
+      "label": "First term loan tranche due August 31, 2027",
+      "category": "capital",
+      "phrase": "a $1.0 billion tranche due on August 31, 2027",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "15.3%",
+      "label": "Q3 2026 cost of sales as share of net product revenues, up from 13.5%",
+      "category": "capital",
+      "phrase": "increased to 15.3% in the third quarter of 2026",
+      "page": 24,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.5B",
+      "label": "Buyback authorization still available at Sep 30, 2026",
+      "category": "capital",
+      "phrase": "we had $2.5 billion remaining available under the 2025 Share Repurchase Program",
+      "page": 18,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.0B",
+      "label": "Total equity value paid for Crinetics Pharmaceuticals, at $85.00 a share",
+      "category": "stakes",
+      "phrase": "for a total equity value of $10.0 billion",
+      "page": 8,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5,116.0M",
+      "label": "Atumelnant in-process R&D intangible recorded from the Crinetics deal",
+      "category": "stakes",
+      "phrase": "Atumelnant in-process research and development intangible asset 5,116.0",
+      "page": 9,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "40%",
+      "label": "Share of CASGEVY net commercial profits or losses going to CRISPR Therapeutics",
+      "category": "stakes",
+      "phrase": "We share with CRISPR 40% of the net commercial profits",
+      "page": 8,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Zai",
+      "label": "Zai Lab licensed povetacicept for mainland China and nearby markets",
+      "category": "stakes",
+      "phrase": "Zai licensed povetacicept for mainland China, Hong Kong SAR",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "8%",
+      "label": "Royalty Pharma claims ALYFTREK royalty is about 8%; Vertex says 4%",
+      "category": "risk",
+      "phrase": "alleging the royalty burden on ALYFTREK is approximately 8%",
+      "page": 21,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$45.0M",
+      "label": "Added first-year interest expense from a 1% adverse rate move on term loan",
+      "category": "risk",
+      "phrase": "would result in a $45.0 million increase in our interest expense",
+      "page": 37,
+      "section": "I.3",
+      "kind": "neg"
+    },
+    {
+      "value": "CHINA",
+      "label": "Manufacturing relies on a global third-party network, including some in China",
+      "category": "risk",
+      "phrase": "third parties, including some in China",
+      "page": 27,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "−8%",
+      "label": "Q3 2026 TRIKAFTA/KAFTRIO revenue change on a year earlier, to $2,436.9M",
+      "category": "products",
+      "phrase": "TRIKAFTA/KAFTRIO $2,436.9 $2,653.6 (8)%",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+186%",
+      "label": "Q3 2026 ALYFTREK revenue growth on a year earlier, to $705.8M",
+      "category": "products",
+      "phrase": "ALYFTREK 705.8 247.0 186%",
+      "page": 30,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$99.2M",
+      "label": "Q3 2026 CASGEVY product revenues",
+      "category": "products",
+      "phrase": "we recorded $99.2 million of CASGEVY product revenues",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "750,000",
+      "label": "JOURNAVX prescriptions filled in Q3 2026",
+      "category": "products",
+      "phrase": "more than 750,000 prescriptions were filled for JOURNAVX",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "40%",
+      "label": "PALSONIFY brand share among patients starting or switching acromegaly therapy",
+      "category": "rivals",
+      "phrase": "PALSONIFY has the leading brand share at more than 40%",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "130,000",
+      "label": "Square feet of the Lonza-run T1D cell therapy plant in New Hampshire",
+      "category": "tech",
+      "phrase": "build a 130,000 square foot dedicated new facility in New Hampshire",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "VX-017",
+      "label": "Stem cell-derived islet cell therapy for T1D set to enter pivotal development in 2027",
+      "category": "tech",
+      "phrase": "We expect to advance VX-017 into pivotal development in 2027",
+      "page": 27,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "TRIKAFTA",
+    "KAFTRIO",
+    "ALYFTREK",
+    "KALYDECO",
+    "ORKAMBI",
+    "SYMDEKO",
+    "SYMKEVI",
+    "CASGEVY",
+    "JOURNAVX",
+    "PALSONIFY",
+    "povetacicept",
+    "atumelnant",
+    "suzetrigine",
+    "inaxaplin",
+    "zimislecel",
+    "VX-017",
+    "VX-264",
+    "paltusotine"
+  ],
+  "technologies": [
+    "CRISPR",
+    "allogeneic, stem cell-derived, fully differentiated islet cell therapy",
+    "cell and genetic therapy",
+    "somatostatin receptor type 2 agonist"
+  ],
+  "brief": [
+    "Total revenues for the third quarter of 2026 rose 12% to $3,440.8 million from $3,076.4 million. Net income fell to $653.6 million from $1,082.9 million, and diluted EPS was $2.56 against $4.20.",
+    "TRIKAFTA/KAFTRIO revenue fell 8% to $2,436.9 million while ALYFTREK revenue rose 186% to $705.8 million. Vertex paid a total equity value of $10.0 billion for Crinetics Pharmaceuticals and drew a $4.5 billion term loan to fund part of it. Cash and marketable securities fell to $9.8 billion from $12.3 billion."
+  ]
 }

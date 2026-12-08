@@ -1,31 +1,256 @@
-{"findings": [
-{"value": "$281,907M", "label": "Market value of stock held by non-affiliates, June 30, 2025", "category": "capital", "phrase": "was $281,907,836,350 (based on the last reported sale price", "page": 1, "section": "", "kind": "neutral"},
-{"value": "$188B", "label": "Pharmaceutical spending managed by Optum Rx in 2025", "category": "products", "phrase": "In 2025, Optum Rx managed $188 billion in pharmaceutical spending", "page": 3, "section": "1", "kind": "neutral"},
-{"value": "$31.1B", "label": "Optum Insight contract backlog at end of 2025, down from $32.8B", "category": "tech", "phrase": "aggregate backlog as of December 31, 2025 was approximately $31.1 billion", "page": 3, "section": "1", "kind": "neutral"},
-{"value": "44%", "label": "Share of 2025 total revenue from CMS premiums", "category": "risk", "phrase": "Premium revenues from CMS represented 44% of UnitedHealth Group's total", "page": 5, "section": "1", "kind": "neutral"},
-{"value": "Fortune 50", "label": "Competitors range from startups to Fortune 50 global enterprises", "category": "rivals", "phrase": "highly sophisticated Fortune 50 global enterprises", "page": 8, "section": "1", "kind": "neutral"},
-{"value": "80%", "label": "Share of revenue from risk-based premium products", "category": "risk", "phrase": "Premium revenues from risk-based products constitute nearly 80% of our total", "page": 11, "section": "1A", "kind": "neutral"},
-{"value": "ACOs", "label": "Accountable care organizations and physician groups may compete directly", "category": "rivals", "phrase": "Such organizations or groups of physicians may compete directly with us", "page": 13, "section": "1A", "kind": "neg"},
-{"value": "$131B", "label": "Goodwill and intangibles, 42% of total assets, exposed to impairment", "category": "risk", "phrase": "had a carrying value of $131 billion, representing 42%", "page": 16, "section": "1A", "kind": "neutral"},
-{"value": "NIST", "label": "Cybersecurity program assessed against the NIST framework", "category": "tech", "phrase": "(NIST) Cybersecurity Framework", "page": 21, "section": "1C", "kind": "neutral"},
-{"value": "$8.84", "label": "Annual dividend rate set in June 2025, up from $8.40 a share", "category": "capital", "phrase": "to an annual rate of $8.84 compared to $8.40 per share", "page": 23, "section": "5", "kind": "pos"},
-{"value": "$568M", "label": "Q4 2025 net gain on portfolio divestitures, incl. $1.5B gain at Optum Rx", "category": "stakes", "phrase": "the Company recorded a net gain of $568 million", "page": 25, "section": "7", "kind": "pos"},
-{"value": "$2.5B", "label": "Q4 2025 restructuring and other actions, incl. workforce cuts", "category": "capital", "phrase": "resulted in a total impact of $2.5 billion", "page": 25, "section": "7", "kind": "neg"},
-{"value": "$799M", "label": "Added reserves on Change Healthcare cyberattack provider loans, Q4 2025", "category": "risk", "phrase": "provider loans and other customer balances of $799 million", "page": 26, "section": "7", "kind": "neg"},
-{"value": "2027", "label": "Medicare Advantage Advance Notice for 2027 far below cost trend", "category": "risk", "phrase": "the Advanced Notice for 2027 is far below", "page": 27, "section": "7", "kind": "neg"},
-{"value": "$19.0B", "label": "2025 earnings from operations, down from $32.3B in 2024", "category": "capital", "phrase": "Earnings from operations of $19.0 billion compared to $32.3 billion", "page": 27, "section": "7", "kind": "neg"},
-{"value": "$13.23", "label": "2025 diluted earnings per share, down from $15.51", "category": "capital", "phrase": "Diluted earnings per common share was $13.23", "page": 27, "section": "7", "kind": "neg"},
-{"value": "$447,567M", "label": "2025 total revenue, up 12% on 2024", "category": "capital", "phrase": "Total revenues 447,567 400,278 371,622 47,289 12", "page": 28, "section": "7", "kind": "pos"},
-{"value": "89.1%", "label": "2025 medical care ratio, up from 85.5% in 2024", "category": "capital", "phrase": "Medical care ratio (a) 89.1 85.5 83.2 3.6", "page": 28, "section": "7", "kind": "neg"},
-{"value": "−$278M", "label": "Optum Health 2025 operating loss, after $7,770M profit in 2024", "category": "products", "phrase": "Optum Health (278) 7,770 6,560 (8,048) (104)", "page": 29, "section": "7", "kind": "neg"},
-{"value": "+23%", "label": "Optum Rx 2025 earnings from operations, to $7,193M", "category": "products", "phrase": "Optum Rx 7,193 5,836 5,115 1,357 23", "page": 29, "section": "7", "kind": "pos"},
-{"value": "−$4,507M", "label": "Fall in 2025 operating cash flow, to $19,697M", "category": "capital", "phrase": "Cash provided by operating activities 19,697 24,204 29,068 (4,507)", "page": 32, "section": "7", "kind": "neg"},
-{"value": "A2", "label": "Moody's senior unsecured rating, outlook negative at three agencies", "category": "risk", "phrase": "Senior unsecured debt A2 Negative A+ Negative A Negative A- Stable", "page": 34, "section": "7", "kind": "neg"},
-{"value": "DOJ", "label": "DOJ False Claims Act risk adjustment case still pending", "category": "risk", "phrase": "the DOJ filed a motion asking the court to reject", "page": 68, "section": "8", "kind": "neg"},
-{"value": "$4.8B", "label": "Total consideration for business combinations completed in 2025", "category": "stakes", "phrase": "completed several business combinations for total consideration of $4.8 billion", "page": 68, "section": "8", "kind": "neutral"},
-{"value": "$1.7B", "label": "Gain on deconsolidation of a business in 2025", "category": "stakes", "phrase": "recognized a gain of $1.7 billion", "page": 69, "section": "8", "kind": "pos"}
-],
-"competitors": [],
-"products": ["Optum Health", "Optum Insight", "Optum Rx", "Optum Financial", "Optum Bank", "UnitedHealthcare Employer & Individual", "UnitedHealthcare Medicare & Retirement", "UnitedHealthcare Community & State", "Medicare Advantage", "Medicare Part D", "Medicare Supplement", "HouseCalls", "Change Healthcare"],
-"technologies": ["NIST Cybersecurity Framework", "generative AI", "telehealth", "remote patient monitoring", "electronic health records"]
+{
+  "findings": [
+    {
+      "value": "$281,907M",
+      "label": "Market value of stock held by non-affiliates, June 30, 2025",
+      "category": "capital",
+      "phrase": "was $281,907,836,350 (based on the last reported sale price",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$188B",
+      "label": "Pharmaceutical spending managed by Optum Rx in 2025",
+      "category": "products",
+      "phrase": "In 2025, Optum Rx managed $188 billion in pharmaceutical spending",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$31.1B",
+      "label": "Optum Insight contract backlog at end of 2025, down from $32.8B",
+      "category": "tech",
+      "phrase": "aggregate backlog as of December 31, 2025 was approximately $31.1 billion",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "44%",
+      "label": "Share of 2025 total revenue from CMS premiums",
+      "category": "risk",
+      "phrase": "Premium revenues from CMS represented 44% of UnitedHealth Group's total",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Fortune 50",
+      "label": "Competitors range from startups to Fortune 50 global enterprises",
+      "category": "rivals",
+      "phrase": "highly sophisticated Fortune 50 global enterprises",
+      "page": 8,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "80%",
+      "label": "Share of revenue from risk-based premium products",
+      "category": "risk",
+      "phrase": "Premium revenues from risk-based products constitute nearly 80% of our total",
+      "page": 11,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "ACOs",
+      "label": "Accountable care organizations and physician groups may compete directly",
+      "category": "rivals",
+      "phrase": "Such organizations or groups of physicians may compete directly with us",
+      "page": 13,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$131B",
+      "label": "Goodwill and intangibles, 42% of total assets, exposed to impairment",
+      "category": "risk",
+      "phrase": "had a carrying value of $131 billion, representing 42%",
+      "page": 16,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "NIST",
+      "label": "Cybersecurity program assessed against the NIST framework",
+      "category": "tech",
+      "phrase": "(NIST) Cybersecurity Framework",
+      "page": 21,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.84",
+      "label": "Annual dividend rate set in June 2025, up from $8.40 a share",
+      "category": "capital",
+      "phrase": "to an annual rate of $8.84 compared to $8.40 per share",
+      "page": 23,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "$568M",
+      "label": "Q4 2025 net gain on portfolio divestitures, incl. $1.5B gain at Optum Rx",
+      "category": "stakes",
+      "phrase": "the Company recorded a net gain of $568 million",
+      "page": 25,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.5B",
+      "label": "Q4 2025 restructuring and other actions, incl. workforce cuts",
+      "category": "capital",
+      "phrase": "resulted in a total impact of $2.5 billion",
+      "page": 25,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$799M",
+      "label": "Added reserves on Change Healthcare cyberattack provider loans, Q4 2025",
+      "category": "risk",
+      "phrase": "provider loans and other customer balances of $799 million",
+      "page": 26,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "2027",
+      "label": "Medicare Advantage Advance Notice for 2027 far below cost trend",
+      "category": "risk",
+      "phrase": "the Advanced Notice for 2027 is far below",
+      "page": 27,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$19.0B",
+      "label": "2025 earnings from operations, down from $32.3B in 2024",
+      "category": "capital",
+      "phrase": "Earnings from operations of $19.0 billion compared to $32.3 billion",
+      "page": 27,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$13.23",
+      "label": "2025 diluted earnings per share, down from $15.51",
+      "category": "capital",
+      "phrase": "Diluted earnings per common share was $13.23",
+      "page": 27,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$447,567M",
+      "label": "2025 total revenue, up 12% on 2024",
+      "category": "capital",
+      "phrase": "Total revenues 447,567 400,278 371,622 47,289 12",
+      "page": 28,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "89.1%",
+      "label": "2025 medical care ratio, up from 85.5% in 2024",
+      "category": "capital",
+      "phrase": "Medical care ratio (a) 89.1 85.5 83.2 3.6",
+      "page": 28,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "−$278M",
+      "label": "Optum Health 2025 operating loss, after $7,770M profit in 2024",
+      "category": "products",
+      "phrase": "Optum Health (278) 7,770 6,560 (8,048) (104)",
+      "page": 29,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+23%",
+      "label": "Optum Rx 2025 earnings from operations, to $7,193M",
+      "category": "products",
+      "phrase": "Optum Rx 7,193 5,836 5,115 1,357 23",
+      "page": 29,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−$4,507M",
+      "label": "Fall in 2025 operating cash flow, to $19,697M",
+      "category": "capital",
+      "phrase": "Cash provided by operating activities 19,697 24,204 29,068 (4,507)",
+      "page": 32,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "A2",
+      "label": "Moody's senior unsecured rating, outlook negative at three agencies",
+      "category": "risk",
+      "phrase": "Senior unsecured debt A2 Negative A+ Negative A Negative A- Stable",
+      "page": 34,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "DOJ",
+      "label": "DOJ False Claims Act risk adjustment case still pending",
+      "category": "risk",
+      "phrase": "the DOJ filed a motion asking the court to reject",
+      "page": 68,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$4.8B",
+      "label": "Total consideration for business combinations completed in 2025",
+      "category": "stakes",
+      "phrase": "completed several business combinations for total consideration of $4.8 billion",
+      "page": 68,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.7B",
+      "label": "Gain on deconsolidation of a business in 2025",
+      "category": "stakes",
+      "phrase": "recognized a gain of $1.7 billion",
+      "page": 69,
+      "section": "8",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Optum Health",
+    "Optum Insight",
+    "Optum Rx",
+    "Optum Financial",
+    "Optum Bank",
+    "UnitedHealthcare Employer & Individual",
+    "UnitedHealthcare Medicare & Retirement",
+    "UnitedHealthcare Community & State",
+    "Medicare Advantage",
+    "Medicare Part D",
+    "Medicare Supplement",
+    "HouseCalls",
+    "Change Healthcare"
+  ],
+  "technologies": [
+    "NIST Cybersecurity Framework",
+    "generative AI",
+    "telehealth",
+    "remote patient monitoring",
+    "electronic health records"
+  ],
+  "brief": [
+    "UnitedHealth reported 2025 total revenue of $447,567 million, up 12% on 2024, while earnings from operations fell to $19.0 billion from $32.3 billion. The medical care ratio rose to 89.1% from 85.5%, and diluted earnings per share were $13.23 against $15.51.",
+    "Optum Health posted an operating loss of $278 million after a $7,770 million profit in 2024, while Optum Rx earnings from operations rose 23%. The fourth quarter carried $2.5 billion of restructuring and other actions. Operating cash flow fell by $4,507 million to $19,697 million."
+  ]
 }
