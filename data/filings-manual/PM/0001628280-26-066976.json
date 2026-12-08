@@ -1,0 +1,266 @@
+{
+  "findings": [
+    {
+      "value": "$11.4B",
+      "label": "Q3 2026 net revenues, up $0.6B or 5.5% on a year earlier",
+      "category": "capital",
+      "phrase": "Net revenues of $11.4 billion for the three months",
+      "page": 48,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+14.1%",
+      "label": "Q3 2026 operating income growth on a year earlier",
+      "category": "capital",
+      "phrase": "Operating income increased by 14.1%.",
+      "page": 56,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−4.9%",
+      "label": "Q3 2026 diluted EPS of $2.12, change on a year earlier",
+      "category": "capital",
+      "phrase": "Basic and diluted EPS of $2.12 both decreased by 4.9%.",
+      "page": 57,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$8.6B",
+      "label": "Nine-month 2026 net earnings attributable to PMI, down 6.9%",
+      "category": "capital",
+      "phrase": "Net earnings attributable to PMI of $8.6 billion decreased",
+      "page": 55,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$10.4B",
+      "label": "Nine-month 2026 operating cash flow, against $7.5B a year earlier",
+      "category": "capital",
+      "phrase": "net cash provided by operating activities was $10.4 billion",
+      "page": 77,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$13.5B",
+      "label": "Expected full-year 2026 operating cash flow",
+      "category": "capital",
+      "phrase": "net cash provided by operating activities of around $13.5 billion",
+      "page": 78,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.4–1.6B",
+      "label": "Expected 2026 capital spending, mostly for smoke-free capacity",
+      "category": "capital",
+      "phrase": "capital expenditures in 2026 to be $1.4 billion to $1.6 billion",
+      "page": 78,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+8.8%",
+      "label": "Quarterly dividend raise, to $1.60 per share ($6.40 a year)",
+      "category": "capital",
+      "phrase": "an 8.8% increase in the quarterly dividend to $1.60",
+      "page": 80,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$47.6B",
+      "label": "Total debt at 30 Sep 2026, against $48.8B at end-2025",
+      "category": "capital",
+      "phrase": "Our total debt was $47.6 billion at September 30, 2026",
+      "page": 79,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "7%",
+      "label": "Share of nine-month 2026 net revenues from Russian operations",
+      "category": "risk",
+      "phrase": "Russian operations accounted for around 7%",
+      "page": 75,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$3.1B",
+      "label": "Cash held in Russia, mostly in rubles, within $5.6B of Russian assets",
+      "category": "risk",
+      "phrase": "$3.1 billion consisted of cash and cash equivalents",
+      "page": 75,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "FTKK",
+      "label": "Japanese patent suits against TEREA and SENTIA consumables",
+      "category": "risk",
+      "phrase": "FTKK filed twelve additional patent infringement actions against Sojitz",
+      "page": 32,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "16%",
+      "label": "Estimated share of global cigarette consumption that is illicit",
+      "category": "risk",
+      "phrase": "illicit trade may account for as much as 16%",
+      "page": 73,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$16B",
+      "label": "Invested in smoke-free products since 2008",
+      "category": "tech",
+      "phrase": "we have invested over $16 billion to develop",
+      "page": 43,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Kentucky",
+      "label": "ZYN plants in Kentucky and Colorado supply nearly all U.S. ZYN capacity",
+      "category": "tech",
+      "phrase": "especially our ZYN production facilities in Kentucky and Colorado",
+      "page": 87,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$511M",
+      "label": "Non-cash Q2 2026 impairment of the investment in Canadian unit RBH",
+      "category": "stakes",
+      "phrase": "recorded a non-cash impairment charge of $511 million",
+      "page": 38,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "23%",
+      "label": "Stake in JSC TK Megapolis, PMI's distributor in Russia",
+      "category": "stakes",
+      "phrase": "PMI holds a 23% equity interest in JSC TK Megapolis",
+      "page": 37,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "7.5%",
+      "label": "Public free float of Indonesian unit HMS; new rules require 12.5% by 2027",
+      "category": "stakes",
+      "phrase": "7.5% of HMS’ equity, with a listed value",
+      "page": 76,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "11",
+      "label": "ZYN ULTRA nicotine pouch products authorized by the FDA in August 2026",
+      "category": "products",
+      "phrase": "the FDA authorized the marketing of 11 ZYN ULTRA nicotine pouch products",
+      "page": 70,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−25%",
+      "label": "Revenue per pouch from moving ZYN to 20-pouch cans, all else equal",
+      "category": "products",
+      "phrase": "approximately 25% less revenue-per-pouch",
+      "page": 62,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+61.6%",
+      "label": "Q3 2026 VEEV e-vapor shipment growth",
+      "category": "products",
+      "phrase": "VEEV quarterly shipments grew by 61.6%",
+      "page": 59,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+22.7%",
+      "label": "Q3 2026 U.S. segment net revenue growth",
+      "category": "products",
+      "phrase": "also increased by 22.7%, primarily reflecting",
+      "page": 60,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "11.4%",
+      "label": "Marlboro record share of the international cigarette category in Q3",
+      "category": "rivals",
+      "phrase": "reaching a record category share of 11.4%",
+      "page": 60,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "11.6%",
+      "label": "IQOS heated tobacco adjusted market share in Europe, up 0.9 points",
+      "category": "rivals",
+      "phrase": "IQOS HTU adjusted market share increased by 0.9 percentage points to 11.6%",
+      "page": 59,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "British American Tobacco plc",
+    "British American Tobacco Italia S.p.a.",
+    "Souza Cruz Ltda."
+  ],
+  "products": [
+    "IQOS",
+    "ZYN",
+    "VEEV",
+    "TEREA",
+    "SENTIA",
+    "BONDS",
+    "BLENDS",
+    "HEETS",
+    "DELIA",
+    "Marlboro",
+    "General snus",
+    "ZYN ULTRA",
+    "IQOS ILUMA",
+    "IQOS 3.0",
+    "IQOS 2.4",
+    "TEREA CRAFTED",
+    "TEREA Dimensions",
+    "Fiit",
+    "Miix",
+    "BEYOND",
+    "LEVIA",
+    "Parliament",
+    "Next",
+    "Marlboro Sienna HeatSticks",
+    "Marlboro Bronze HeatSticks"
+  ],
+  "technologies": [
+    "heat-not-burn",
+    "induction heating",
+    "external resistive heating technology",
+    "Tobacco Heating System",
+    "e-vapor",
+    "modern oral pouches",
+    "tracking and tracing technologies",
+    "artificial intelligence"
+  ],
+  "brief": [
+    "Philip Morris International's third-quarter 2026 net revenues were $11.4B, up 5.5%, with operating income up 14.1%, though diluted EPS fell 4.9% to $2.12. U.S. segment revenue grew 22.7%.",
+    "The company holds $3.1B of cash in Russia, where 7% of revenues arise, and took a $511M impairment on its Canadian unit RBH. Moving ZYN to 20-pouch cans lowers revenue per pouch by 25%, all else equal."
+  ]
+}

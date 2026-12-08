@@ -1,0 +1,249 @@
+{
+  "findings": [
+    {
+      "value": "$45,183M",
+      "label": "2025 revenue",
+      "category": "capital",
+      "phrase": "than our reported revenues of $45,183 million",
+      "page": 29,
+      "section": "7A",
+      "kind": "pos"
+    },
+    {
+      "value": "+16%",
+      "label": "2025 revenue growth on 2024, from memberships, prices and ads",
+      "category": "capital",
+      "phrase": "December 31, 2025 increased 16% as compared to the year",
+      "page": 21,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "29.5%",
+      "label": "2025 operating margin, up from 26.7% in 2024",
+      "category": "capital",
+      "phrase": "Operating margin 29.5 26.7 20.6 2.8",
+      "page": 20,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+$2,270M",
+      "label": "Rise in 2025 net income on 2024, to $10,981M",
+      "category": "capital",
+      "phrase": "Net income for the year ended December 31, 2025 increased $2,270 million",
+      "page": 20,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.53",
+      "label": "2025 diluted earnings per share, after the 10-for-1 split",
+      "category": "capital",
+      "phrase": "Diluted earnings per share 2.53 1.98 1.20",
+      "page": 49,
+      "section": "9C",
+      "kind": "neutral"
+    },
+    {
+      "value": "+38%",
+      "label": "2025 operating cash flow growth, to $10,149M",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 10,149,273 7,361,364 7,274,301 2,787,909 38",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$688M",
+      "label": "2025 purchases of property and equipment",
+      "category": "capital",
+      "phrase": "Purchases of property and equipment (688,220) (439,538) (348,552)",
+      "page": 41,
+      "section": "9C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9.1B",
+      "label": "Stock bought back in 2025 (86.5M shares)",
+      "category": "capital",
+      "phrase": "shares of common stock for an aggregate amount of $9.1 billion",
+      "page": 26,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$14.5B",
+      "label": "Fixed-rate unsecured debt at end of 2025, in twelve tranches",
+      "category": "capital",
+      "phrase": "we had $14.5 billion of debt, consisting of fixed rate unsecured debt",
+      "page": 29,
+      "section": "7A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$24.0B",
+      "label": "Content obligations at end of 2025, $18.4B of them off balance sheet",
+      "category": "risk",
+      "phrase": "the Company had $24.0 billion of obligations comprised of",
+      "page": 59,
+      "section": "9C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$82.7B",
+      "label": "Enterprise value of the deal for WBD's streaming and studios businesses",
+      "category": "stakes",
+      "phrase": "an enterprise value of approximately $82.7 billion",
+      "page": 27,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$72.0B",
+      "label": "Equity value of the WBD deal, all cash",
+      "category": "stakes",
+      "phrase": "for a total equity value of approximately $72.0 billion",
+      "page": 60,
+      "section": "9C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$27.75",
+      "label": "Cash per WBD share under the amended merger agreement",
+      "category": "stakes",
+      "phrase": "each WBD stockholder will receive $27.75 in cash",
+      "page": 27,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "HBO MAX",
+      "label": "Brands Netflix would acquire with WBD's studios",
+      "category": "stakes",
+      "phrase": "including its film and television studios, HBO Max and HBO",
+      "page": 59,
+      "section": "9C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.8B",
+      "label": "Termination fee Netflix may owe if the WBD deal fails",
+      "category": "risk",
+      "phrase": "pay a $5.8 billion termination fee in certain specified circumstances",
+      "page": 15,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$42.2B",
+      "label": "Bridge loan commitments for the WBD deal after January 2026",
+      "category": "capital",
+      "phrase": "from $34 billion to $42.2 billion of senior unsecured bridge",
+      "page": 69,
+      "section": "3",
+      "kind": "neutral"
+    },
+    {
+      "value": "$619M",
+      "label": "Q3 2025 charge for Brazilian non-income tax assessments",
+      "category": "risk",
+      "phrase": "Brazilian tax authorities was approximately $619 million",
+      "page": 60,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "56%",
+      "label": "Share of 2025 revenue in currencies other than the dollar",
+      "category": "risk",
+      "phrase": "accounted for 56% of revenue and 31% of operating expenses",
+      "page": 29,
+      "section": "7A",
+      "kind": "neutral"
+    },
+    {
+      "value": "WGA",
+      "label": "Writers Guild contract expires May 1, 2026; SAG-AFTRA and DGA in June",
+      "category": "risk",
+      "phrase": "agreement expiring on May 1, 2026, and the Screen Actors Guild",
+      "page": 14,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "AWS",
+      "label": "Vast majority of computing runs on Amazon Web Services",
+      "category": "tech",
+      "phrase": "we run the vast majority of our computing on AWS",
+      "page": 10,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "CDN",
+      "label": "Netflix built and runs its own content delivery network",
+      "category": "tech",
+      "phrase": "we have built and deployed our own CDN",
+      "page": 10,
+      "section": "1A",
+      "kind": "pos"
+    },
+    {
+      "value": "Open Connect",
+      "label": "Name of Netflix's own global delivery network",
+      "category": "tech",
+      "phrase": "We have built our own Open Connect network",
+      "page": 22,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "AMAZON",
+      "label": "Named as a competitor through its retail side, while also its cloud host",
+      "category": "rivals",
+      "phrase": "While the retail side of Amazon competes with us",
+      "page": 10,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "+21%",
+      "label": "2025 Asia-Pacific streaming revenue growth, fastest of four regions",
+      "category": "products",
+      "phrase": "Asia-Pacific (APAC) 5,353,717 4,414,746 3,763,727 938,971 21",
+      "page": 21,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$1–$37",
+      "label": "Monthly price range of paid plans at end of 2025, in US dollars",
+      "category": "products",
+      "phrase": "ranged from the U.S. dollar equivalent of $1 to $37 per month",
+      "page": 20,
+      "section": "7",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Amazon"
+  ],
+  "products": [
+    "Netflix",
+    "HBO Max",
+    "HBO",
+    "Discovery Global"
+  ],
+  "technologies": [
+    "Open Connect",
+    "Amazon Web Services",
+    "AWS",
+    "CDN",
+    "generative AI"
+  ],
+  "brief": [
+    "Netflix's 2025 revenue was $45,183M, up 16%, with an operating margin of 29.5% and net income of $10,981M. Operating cash flow grew 38%, and the company bought back $9.1B of stock.",
+    "The report is dominated by the agreed all-cash deal for Warner Bros. Discovery's streaming and studios businesses, at an enterprise value of $82.7B, backed by $42.2B of bridge loans and carrying a $5.8B termination fee. Writers Guild and other guild contracts expire in mid-2026."
+  ]
+}

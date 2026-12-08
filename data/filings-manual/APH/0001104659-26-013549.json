@@ -1,0 +1,276 @@
+{
+  "findings": [
+    {
+      "value": "$23,094.7M",
+      "label": "2025 net sales, up 52% from $15,222.7M in 2024",
+      "category": "capital",
+      "phrase": "Net sales were $23,094.7 for the year ended",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "25.4%",
+      "label": "2025 operating margin, up from 20.7% in 2024",
+      "category": "capital",
+      "phrase": "Operating income was $5,868.6, or 25.4% of net sales",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.34",
+      "label": "2025 diluted EPS, up from $1.92 in 2024",
+      "category": "capital",
+      "phrase": "$4,270.3 and $3.34, respectively, for 2025",
+      "page": 33,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$5,374.7M",
+      "label": "2025 operating cash flow, up from $2,814.7M in 2024",
+      "category": "capital",
+      "phrase": "was $5,374.7 in 2025, compared to $2,814.7 in 2024",
+      "page": 39,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$11,434.2M",
+      "label": "Cash, equivalents and short-term investments at end of 2025",
+      "category": "capital",
+      "phrase": "short-term investments of $11,434.2 and $3,335.4, respectively",
+      "page": 37,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$15,601.9M",
+      "label": "Total debt due under contracts at end of 2025, $937.2M within a year",
+      "category": "capital",
+      "phrase": "Debt (1) 15,601.9 937.2 4,035.5 2,848.3 7,780.9",
+      "page": 38,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$800.0M",
+      "label": "Expected 2026 net interest expense, up from $367.8M in 2025",
+      "category": "capital",
+      "phrase": "to approximately $800.0 million in 2026",
+      "page": 19,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$0.25",
+      "label": "Quarterly dividend per share from Q4 2025, raised from $0.165",
+      "category": "capital",
+      "phrase": "from $0.165 per share to $0.25 per share",
+      "page": 45,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$106,029M",
+      "label": "Market value of stock held by non-affiliates at June 30, 2025",
+      "category": "capital",
+      "phrase": "held by non-affiliates was approximately $106,029 million",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$100.0M",
+      "label": "Q4 2025 charge for Chinese tax authorities challenging tax positions",
+      "category": "risk",
+      "phrase": "recorded a charge of $100.0 million in the fourth quarter",
+      "page": 21,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$300.0M",
+      "label": "Top of the estimated cost range for the China tax matter",
+      "category": "risk",
+      "phrase": "$100.0 million to approximately $300.0 million",
+      "page": 21,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "16%",
+      "label": "Share of 2025 net sales from China",
+      "category": "risk",
+      "phrase": "with China constituting approximately 16%",
+      "page": 13,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "37%",
+      "label": "Share of long-lived assets located in China, up from 29% in 2024",
+      "category": "risk",
+      "phrase": "with approximately 37% located in China",
+      "page": 13,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.6B",
+      "label": "Goodwill on the balance sheet at end of 2025, of $36.2B total assets",
+      "category": "risk",
+      "phrase": "which included $10.6 billion of goodwill",
+      "page": 18,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "6,400",
+      "label": "Employees supporting research, development and engineering at end of 2025",
+      "category": "tech",
+      "phrase": "supported by approximately 6,400 of our employees",
+      "page": 8,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "350",
+      "label": "Manufacturing facilities operated at end of 2025, about 35M square feet",
+      "category": "tech",
+      "phrase": "operated approximately 350 manufacturing facilities",
+      "page": 25,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$647.0M",
+      "label": "2025 research and development expense, up from $453.0M in 2024",
+      "category": "tech",
+      "phrase": "were $647.0, $453.0 and $342.2 for the years",
+      "page": 67,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.5B",
+      "label": "Price of CommScope connectivity business bought on 9 Jan 2026, largest ever",
+      "category": "stakes",
+      "phrase": "aggregate purchase price of approximately $10.5 billion",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,022.7M",
+      "label": "Price of Andrew, bought from Vistance on 31 Jan 2025",
+      "category": "stakes",
+      "phrase": "Andrew for an aggregate purchase price of $2,022.7, net",
+      "page": 93,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,050.3M",
+      "label": "Price of Trexon, bought on 6 Nov 2025, mainly for defense",
+      "category": "stakes",
+      "phrase": "Trexon, for an aggregate purchase price of $1,050.3,",
+      "page": 94,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Aptiv",
+      "label": "First of the primary competitors named",
+      "category": "rivals",
+      "phrase": "Primary competitors include Aptiv, Belden, Corning",
+      "page": 9,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Molex",
+      "label": "Named among primary competitors, with TE Connectivity and Yazaki",
+      "category": "rivals",
+      "phrase": "Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki",
+      "page": 9,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "36%",
+      "label": "Share of 2025 net sales to the IT datacom market, driven by AI",
+      "category": "products",
+      "phrase": "IT datacom market represented approximately 36%",
+      "page": 7,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+91%",
+      "label": "2025 sales growth in Communications Solutions, 71% organically",
+      "category": "products",
+      "phrase": "increased 91% in both U.S. dollars and constant currencies",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$8.9B",
+      "label": "Order backlog at end of 2025, up from $6.1B a year earlier",
+      "category": "products",
+      "phrase": "was approximately $8.9 billion compared with backlog",
+      "page": 10,
+      "section": "1",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "Aptiv",
+    "Belden",
+    "Corning",
+    "Foxconn Interconnect Technology",
+    "Glenair",
+    "HUBER+SUHNER",
+    "ICT Luxshare",
+    "Jonhon",
+    "Molex",
+    "Rosenberger",
+    "Sensata",
+    "TE Connectivity",
+    "Yazaki"
+  ],
+  "products": [
+    "fiber optic interconnect products",
+    "high-speed interconnect products",
+    "radio frequency interconnect products",
+    "cable assemblies and harnesses",
+    "consumer device antennas",
+    "network infrastructure antennas",
+    "backplane interconnect systems",
+    "busbars and power distribution systems",
+    "flexible and rigid printed circuit boards",
+    "distributed antenna systems",
+    "base station antennas",
+    "hinges",
+    "sensors",
+    "coaxial, fiber optic, power and specialty cable"
+  ],
+  "technologies": [
+    "AI",
+    "5G",
+    "fiber optic",
+    "radio frequency",
+    "3D printing",
+    "computer numerical control (CNC) machining",
+    "NIST CSF",
+    "ISO9001",
+    "AS9100",
+    "IATF16949"
+  ],
+  "brief": [
+    "Amphenol's 2025 net sales were $23,094.7M, up 52%, with operating margin at 25.4% and diluted EPS of $3.34. Sales to the IT datacom market, driven by AI, made 36% of the total, and the order backlog reached $8.9B.",
+    "The company bought CommScope's connectivity business for $10.5B on 9 Jan 2026, its largest deal ever, and expects net interest expense of $800.0M in 2026. It also took a $100.0M charge over a tax challenge in China, where 37% of its long-lived assets sit."
+  ]
+}

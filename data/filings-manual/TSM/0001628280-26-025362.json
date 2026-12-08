@@ -1,0 +1,270 @@
+{
+  "findings": [
+    {
+      "value": "+31.6%",
+      "label": "2025 net revenue growth in NT dollars, to NT$3,809,054M",
+      "category": "capital",
+      "phrase": "Our net revenue in 2025 increased by 31.6% from 2024",
+      "page": 30,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "$54,116M",
+      "label": "2025 net income attributable to shareholders",
+      "category": "capital",
+      "phrase": "NT$1,697,604 million (US$54,116 million) in 2025, respectively",
+      "page": 26,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "59.9%",
+      "label": "2025 gross margin, up from 56.1% in 2024",
+      "category": "capital",
+      "phrase": "our gross margin increased to 59.9% of net revenue",
+      "page": 31,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "$52B-$56B",
+      "label": "Capital spending planned for 2026",
+      "category": "capital",
+      "phrase": "expected to be between US$52 billion and US$56 billion",
+      "page": 16,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "$72,521M",
+      "label": "Cash flow from operations in 2025",
+      "category": "capital",
+      "phrase": "Cash flow from operations for 2025 was NT$2,274,976 million (US$72,521 million)",
+      "page": 32,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "$32,929M",
+      "label": "Long-term debt at end of 2025, of which $4,365M current",
+      "category": "capital",
+      "phrase": "our aggregate long-term debts were NT$1,032,988 million (US$32,929 million)",
+      "page": 34,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "NT$65.47",
+      "label": "2025 basic earnings per share, up from NT$44.68",
+      "category": "capital",
+      "phrase": "Basic earnings per share $32.85 $44.68 $65.47 $2.09",
+      "page": 95,
+      "section": "18",
+      "kind": "pos"
+    },
+    {
+      "value": "NT$6.00",
+      "label": "Cash dividend per share for Q3 and Q4 2025, up from NT$5.00",
+      "category": "capital",
+      "phrase": "Cash dividends per share (NT$) $5.00 $5.00 $6.00 $6.00",
+      "page": 141,
+      "section": "18",
+      "kind": "pos"
+    },
+    {
+      "value": "19%",
+      "label": "Share of 2025 net revenue from the largest customer",
+      "category": "risk",
+      "phrase": "accounted for 25%, 22% and 19% of our net revenue",
+      "page": 8,
+      "section": "3",
+      "kind": "neutral"
+    },
+    {
+      "value": "25%",
+      "label": "US tariff on certain advanced computing chips after Section 232 probe",
+      "category": "risk",
+      "phrase": "imposing a 25% ad valorem tariff on the import",
+      "page": 3,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "NT$5.3B",
+      "label": "Earthquake losses in Q1 2025, net of insurance",
+      "category": "risk",
+      "phrase": "NT$3 billion and NT$5.3 billion in losses from earthquakes",
+      "page": 11,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "−0.3 pt",
+      "label": "Operating margin hit from each 1% fall of the US dollar against NT dollar",
+      "category": "risk",
+      "phrase": "approximately 0.3 percentage point decrease in our operating margin",
+      "page": 11,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "Marlin",
+      "label": "ITC and Texas patent suits alleging five US patents infringed",
+      "category": "risk",
+      "phrase": "alleging that TSMC and its customers infringe five U.S. patents",
+      "page": 56,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "2 nm",
+      "label": "2-nanometer technology entered volume production in 2025",
+      "category": "tech",
+      "phrase": "Our 2-nanometer technology entered volume production in 2025",
+      "page": 15,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "16-angstrom",
+      "label": "A16 node development on track, risk production expected in 2026",
+      "category": "tech",
+      "phrase": "its risk production is expected in 2026",
+      "page": 15,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "74%",
+      "label": "Share of 2025 wafer revenue from 7nm and below, up from 69%",
+      "category": "tech",
+      "phrase": "Advanced technologies (7-nanometer and below) accounted for 74% of total wafer revenue",
+      "page": 27,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "+20.7%",
+      "label": "2025 R&D spending growth, for 10, 14 and 16-angstrom work",
+      "category": "tech",
+      "phrase": "Research and development expenses increased by NT$42,245 million in 2025, or 20.7%",
+      "page": 31,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "58%",
+      "label": "High Performance Computing share of 2025 net revenue",
+      "category": "products",
+      "phrase": "High Performance Computing 934,769 43% 1,476,891 51% 2,192,931 58%",
+      "page": 19,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "+48%",
+      "label": "2025 High Performance Computing revenue growth",
+      "category": "products",
+      "phrase": "High Performance Computing of NT$716,040 million, or a 48%",
+      "page": 20,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "75%",
+      "label": "Share of 2025 net revenue from North American customers",
+      "category": "products",
+      "phrase": "North America 1,470,215 68% 2,031,326 70% 2,875,270 75%",
+      "page": 17,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "$6.6B",
+      "label": "US CHIPS Act direct funding award for TSMC Arizona",
+      "category": "stakes",
+      "phrase": "award TSMC Arizona up to US$6.6 billion in direct funding",
+      "page": 25,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "70.0%",
+      "label": "TSMC stake in ESMC, Dresden; Bosch, Infineon and NXP hold 10% each",
+      "category": "stakes",
+      "phrase": "we owned 70.0% of the equity interest in ESMC",
+      "page": 26,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "6.38%",
+      "label": "Stake held by Taiwan's National Development Fund",
+      "category": "stakes",
+      "phrase": "which owned 6.38% of TSMC’s outstanding shares",
+      "page": 14,
+      "section": "3",
+      "kind": "neutral"
+    },
+    {
+      "value": "7 nm",
+      "label": "Says it leads dedicated foundries by revenue at 7nm and below",
+      "category": "rivals",
+      "phrase": "we are the technology leader among the dedicated foundries",
+      "page": 15,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "pricing",
+      "label": "Competitors may cut prices or court customers diversifying supply",
+      "category": "rivals",
+      "phrase": "decide to undertake aggressive pricing initiatives",
+      "page": 8,
+      "section": "3",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "CoWoS",
+    "TSMC-SoIC",
+    "InFO",
+    "CyberShuttle",
+    "Open Innovation Platform",
+    "TSMC 3DFabric",
+    "N4X",
+    "N3X",
+    "N2X",
+    "N3A",
+    "N6e",
+    "N12e",
+    "3Dblox"
+  ],
+  "technologies": [
+    "N2",
+    "N2P",
+    "N3P",
+    "N3E",
+    "N3C",
+    "N4P",
+    "N4C",
+    "N5P",
+    "N7+",
+    "FinFET",
+    "TSMC A16TM",
+    "12FFC+",
+    "16FFC+",
+    "28HPC+",
+    "22ULP",
+    "MRAM",
+    "RRAM",
+    "BiCMOS",
+    "CMOS"
+  ],
+  "brief": [
+    "TSMC reported 2025 net revenue of NT$3,809,054 million, up 31.6% in NT dollars, with gross margin of 59.9% against 56.1% in 2024. Net income attributable to shareholders was $54,116 million and cash flow from operations was $72,521 million.",
+    "High Performance Computing made up 58% of net revenue and grew 48%. Nodes of 7nm and below supplied 74% of wafer revenue, and 2-nanometer technology entered volume production. Capital spending of $52B-$56B is planned for 2026."
+  ]
+}

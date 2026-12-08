@@ -1,0 +1,288 @@
+{
+  "findings": [
+    {
+      "value": "$505.0B",
+      "label": "Market value of Class A stock held by non-affiliates, 30 June 2025",
+      "category": "capital",
+      "phrase": "was approximately $505.0 billion",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "70%",
+      "label": "Share of all Mastercard and Maestro card transactions that Mastercard itself switches",
+      "category": "rivals",
+      "phrase": "We switch more than 70% of all transactions",
+      "page": 11,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "40%",
+      "label": "Share of all Mastercard transactions tokenized in 2025",
+      "category": "tech",
+      "phrase": "approximately 40% of all Mastercard transactions are now tokenized",
+      "page": 14,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "130",
+      "label": "Crypto co-brand card programs letting holders spend crypto and stablecoins",
+      "category": "products",
+      "phrase": "approximately 130 crypto co-brand card programs",
+      "page": 14,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Visa",
+      "label": "First-named rival among general purpose payments networks",
+      "category": "rivals",
+      "phrase": "payments networks such as Visa, American Express, JCB",
+      "page": 21,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "FedNow",
+      "label": "Government-backed instant payment systems seen as alternatives to card schemes",
+      "category": "rivals",
+      "phrase": "FedNow in the U.S. and United Payments Interface",
+      "page": 22,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "71%",
+      "label": "Share of 2025 revenue generated outside the U.S., exposed to currency moves",
+      "category": "risk",
+      "phrase": "approximately 71% of our revenue was generated from activities outside the U.S.",
+      "page": 38,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "5%",
+      "label": "Mastercard Foundation's minimum share of general voting power; it is selling down",
+      "category": "stakes",
+      "phrase": "representing greater than 5% of our general voting power",
+      "page": 41,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "57.6%",
+      "label": "2025 operating margin, up 2.3 points on 2024",
+      "category": "capital",
+      "phrase": "Operating margin 57.6 55.3 55.8 2.3 ppt",
+      "page": 49,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$17.6B",
+      "label": "Net cash from operations in 2025",
+      "category": "capital",
+      "phrase": "We generated net cash flows from operations of $17.6 billion.",
+      "page": 50,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$11.7B",
+      "label": "Spent buying back 21.1 million shares in 2025",
+      "category": "capital",
+      "phrase": "repurchased 21.1 million shares of our common stock for $11.7 billion",
+      "page": 50,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "+16%",
+      "label": "2025 net revenue growth, 15% on a currency-neutral basis",
+      "category": "capital",
+      "phrase": "Net revenue increased 16%, or 15% on a currency-neutral basis",
+      "page": 56,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+23%",
+      "label": "2025 growth in value-added services and solutions revenue",
+      "category": "products",
+      "phrase": "value-added services and solutions increased 23%, or 21%",
+      "page": 56,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "21%",
+      "label": "Share of 2025 net revenue from the five largest customers ($6.9B)",
+      "category": "risk",
+      "phrase": "approximately $6.9 billion, or 21%, of total net revenue",
+      "page": 56,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+15%",
+      "label": "Cross-border volume growth in 2025 on a local currency basis",
+      "category": "products",
+      "phrase": "Cross-border volume growth 1 18% 15% 17% 18%",
+      "page": 54,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$504M",
+      "label": "2025 litigation charges, mainly U.S. opt-out merchant claims",
+      "category": "risk",
+      "phrase": "In 2025, we recorded charges of $504 million",
+      "page": 58,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "19.4%",
+      "label": "2025 effective tax rate, up from 15.6% as Singapore's Pillar 2 tax took effect",
+      "category": "capital",
+      "phrase": "2025 and 2024 were 19.4% and 15.6%",
+      "page": 59,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$19.0B",
+      "label": "Total debt outstanding at end of 2025",
+      "category": "capital",
+      "phrase": "Our total debt outstanding at December 31, 2025 was $19.0 billion",
+      "page": 59,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$14,968M",
+      "label": "Net income for 2025, up from $12,874M in 2024",
+      "category": "capital",
+      "phrase": "Net Income 14,968 12,874 11,195",
+      "page": 68,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$16.52",
+      "label": "Diluted earnings per share for 2025, up from $13.89",
+      "category": "capital",
+      "phrase": "Diluted Earnings per Share 16.52 13.89 11.83",
+      "page": 68,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$726M",
+      "label": "Capitalized software spending in 2025",
+      "category": "tech",
+      "phrase": "Capitalized software (726) (720) (717)",
+      "page": 73,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.7B",
+      "label": "Cash paid for threat intelligence firm Recorded Future (Dec 2024)",
+      "category": "stakes",
+      "phrase": "for cash consideration of $2.7 billion",
+      "page": 81,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$637M",
+      "label": "Liability accrued for the U.S. interchange (MDL) litigation at end of 2025",
+      "category": "risk",
+      "phrase": "Mastercard accrued a liability of $637 million and $559 million",
+      "page": 104,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "£1B",
+      "label": "U.K. commercial card collective action claim against Mastercard",
+      "category": "risk",
+      "phrase": "claiming damages against Mastercard in excess of £1 billion",
+      "page": 104,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$72,877M",
+      "label": "Net settlement exposure Mastercard guarantees at end of 2025",
+      "category": "risk",
+      "phrase": "Net settlement exposure 72,877 64,919",
+      "page": 107,
+      "section": "8",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Visa",
+    "American Express",
+    "JCB",
+    "China UnionPay",
+    "Discover"
+  ],
+  "products": [
+    "Mastercard",
+    "Maestro",
+    "Cirrus",
+    "Mastercard Move",
+    "The Mastercard Collection",
+    "World Legend Mastercard",
+    "Mastercard One Credential",
+    "Mastercard Smart Data",
+    "Mastercard In Control",
+    "Mastercard Agent Pay",
+    "Mastercard Digital First",
+    "Click to Pay",
+    "Mastercard Threat Intelligence",
+    "Mastercard Commerce Media",
+    "Mastercard Account-to-Account Protect",
+    "Merchant Cloud",
+    "Mastercard Payment Passkey Service",
+    "Secure Card on File",
+    "Mastercard Developers",
+    "Mastercard Foundry",
+    "Priceless",
+    "Vocalink",
+    "Recorded Future",
+    "SmartPOS",
+    "SoftPOS"
+  ],
+  "technologies": [
+    "tokenization",
+    "Agentic Tokens",
+    "Tap on Phone",
+    "EMV chip",
+    "contactless",
+    "real-time account-based payments",
+    "ACH",
+    "Virtual Card Number",
+    "stablecoin",
+    "blockchain",
+    "open finance",
+    "biometrics",
+    "generative AI",
+    "machine learning",
+    "natural-language processing",
+    "neural networks",
+    "API",
+    "cloud-native technology infrastructure",
+    "Stand-In processing"
+  ],
+  "brief": [
+    "Mastercard's 2025 net revenue grew 16%, with an operating margin of 57.6% and net income of $14,968M. Value-added services grew 23% and cross-border volume 15%, and the company bought back $11.7B of shares.",
+    "The five largest customers made 21% of revenue. Litigation charges came to $504M, mainly U.S. merchant claims, with $637M accrued for the interchange litigation and a £1B claim in the U.K. The tax rate rose to 19.4%."
+  ]
+}

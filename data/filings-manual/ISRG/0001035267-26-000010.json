@@ -1,0 +1,289 @@
+{
+  "findings": [
+    {
+      "value": "$10.1B",
+      "label": "2025 total revenue, up 21% from $8.4B in 2024",
+      "category": "capital",
+      "phrase": "Total revenue increased by 21% to $10.1 billion",
+      "page": 68,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.95B",
+      "label": "2025 operating income, up 25% from $2.35B",
+      "category": "capital",
+      "phrase": "Operating income increased by 25% to $2.95 billion",
+      "page": 68,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "66.0%",
+      "label": "2025 gross margin, down from 67.5% in 2024 (tariffs, da Vinci 5 costs)",
+      "category": "capital",
+      "phrase": "Gross profit as a percentage of revenue was 66.0%",
+      "page": 68,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$7.87",
+      "label": "2025 diluted earnings per share, against $6.42 in 2024",
+      "category": "capital",
+      "phrase": "Diluted 7.87 6.42 5.03",
+      "page": 90,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$3,030.5M",
+      "label": "2025 cash from operations, against $2,415.0M in 2024",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 3,030.5 2,415.0 1,813.8",
+      "page": 93,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$539.8M",
+      "label": "2025 capital spending on property and equipment, down from $1,111.2M",
+      "category": "capital",
+      "phrase": "Purchases of property, plant, and equipment (539.8) (1,111.2) (1,064.2)",
+      "page": 93,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.30B",
+      "label": "Spent buying back 4.8 million of its own shares in 2025",
+      "category": "capital",
+      "phrase": "we repurchased 4.8 million shares of our common stock for $2.30 billion",
+      "page": 68,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9.03B",
+      "label": "Cash, cash equivalents and investments at end of 2025; no debt on balance sheet",
+      "category": "capital",
+      "phrase": "we had $9.03 billion in cash, cash equivalents, and investments",
+      "page": 68,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+18%",
+      "label": "Growth in da Vinci procedures in 2025, to about 3,153,000",
+      "category": "products",
+      "phrase": "an increase of 18% compared to approximately 2,683,000 da Vinci procedures",
+      "page": 68,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+51%",
+      "label": "Growth in Ion lung biopsy procedures in 2025, to about 144,100",
+      "category": "products",
+      "phrase": "an increase of 51% compared to approximately 95,500 Ion procedures",
+      "page": 68,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "1,721",
+      "label": "da Vinci systems placed in 2025, up 13%; 870 were da Vinci 5",
+      "category": "products",
+      "phrase": "1,721 da Vinci surgical systems were placed during the year",
+      "page": 68,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−28%",
+      "label": "Fall in Ion system placements in 2025, to 195 from 271",
+      "category": "products",
+      "phrase": "a decrease of 28% compared to 271 systems",
+      "page": 68,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$63.0M",
+      "label": "Added to 2025 cost of revenue by tariffs and trade measures; expected to rise in 2026",
+      "category": "risk",
+      "phrase": "increased our cost of revenues by approximately $63.0 million",
+      "page": 64,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "Mexico",
+      "label": "Where most instruments and accessories are made, exposed to U.S. tariffs",
+      "category": "risk",
+      "phrase": "significant majority of our instruments and accessories in Mexicali, Mexico",
+      "page": 63,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "162",
+      "label": "da Vinci systems placed in China under the 559-robot 2023 quota",
+      "category": "risk",
+      "phrase": "placed 162 da Vinci surgical systems under the original 2023 Quota",
+      "page": 52,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "Class",
+      "label": "Hospitals' antitrust suit over EndoWrist repair certified as a class action in 2025",
+      "category": "risk",
+      "phrase": "the Court granted plaintiff’s motion for class certification",
+      "page": 113,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "Medtronic",
+      "label": "Named large competitor, with Johnson & Johnson, in stapling and energy",
+      "category": "rivals",
+      "phrase": "such as Johnson & Johnson and Medtronic plc",
+      "page": 15,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "China",
+      "label": "Domestic robot makers cut into system demand in China; fewer placements than planned",
+      "category": "rivals",
+      "phrase": "affected by increasing competition from domestic robotic-assisted surgical system manufacturers",
+      "page": 72,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "60%",
+      "label": "Share of the China joint venture owned by Intuitive; Fosun Pharma holds 40%",
+      "category": "stakes",
+      "phrase": "Joint Venture is owned 60% by us and 40% by Fosun Pharma",
+      "page": 80,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "€319M",
+      "label": "Cash price to buy distributors in Italy, Spain and Portugal; closing in H1 2026",
+      "category": "stakes",
+      "phrase": "upfront cash payment of approximately €319 million",
+      "page": 110,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$150M",
+      "label": "Size of Intuitive Ventures Fund II, of which $30M invested",
+      "category": "stakes",
+      "phrase": "Intuitive Ventures Fund II, a $150 million fund",
+      "page": 83,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "29,572",
+      "label": "Shares issued in November 2025 as part payment for an acquired business",
+      "category": "stakes",
+      "phrase": "we issued 29,572 shares of common stock to the sellers",
+      "page": 60,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "5,600",
+      "label": "Patents granted and in force at end of 2025, plus over 2,500 pending",
+      "category": "tech",
+      "phrase": "we owned more than 5,600 patents granted and still in force",
+      "page": 15,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,311.8M",
+      "label": "2025 research and development spending, up 15%",
+      "category": "tech",
+      "phrase": "Research and development (1) 1,311.8 1,145.3 998.8 166.5 15 146.5 15",
+      "page": 79,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "10,000",
+      "label": "Times more computing power in da Vinci 5 than in da Vinci Xi",
+      "category": "tech",
+      "phrase": "more than 10,000 times the computing power of da Vinci Xi",
+      "page": 7,
+      "section": "1",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "Beijing Surgerii Robotics Company Limited",
+    "CMR Surgical Ltd.",
+    "Distalmotion SA",
+    "Harbin Sizhe Rui Intelligent Medical Equipment Co., Ltd.",
+    "Johnson & Johnson",
+    "Karl Storz SE & Co. KG",
+    "Medicaroid Corporation",
+    "Medtronic plc",
+    "meerecompany Inc.",
+    "Noah Medical Corporation",
+    "Shandong Weigao Group Medical Polymer Company Ltd.",
+    "Shanghai Microport Medbot (Group) Co., Ltd.",
+    "Shenzhen Edge Medical Co., Ltd.",
+    "SS Innovations International, Inc."
+  ],
+  "products": [
+    "da Vinci 5",
+    "da Vinci Xi",
+    "da Vinci X",
+    "da Vinci SP",
+    "da Vinci Si",
+    "Ion endoluminal system",
+    "SureForm",
+    "EndoWrist",
+    "E-100",
+    "E-200",
+    "Vessel Sealer Extend",
+    "SynchroSeal",
+    "Vessel Sealer Curved",
+    "Flexision",
+    "SimNow",
+    "My Intuitive",
+    "My Intuitive+",
+    "Intuitive Learning",
+    "Case Insights",
+    "Intuitive Hub",
+    "Intuitive 3D Models",
+    "Integrated Table Motion",
+    "Telepresence",
+    "Custom Hospital Analytics",
+    "Advanced Insights Suite"
+  ],
+  "technologies": [
+    "force feedback",
+    "Firefly Fluorescence Imaging",
+    "3DHD Vision System",
+    "shape-sensing technology",
+    "SmartFire",
+    "motion scaling",
+    "augmented reality",
+    "machine learning",
+    "artificial intelligence",
+    "edge computing",
+    "OR informatics platform"
+  ],
+  "brief": [
+    "Intuitive Surgical's 2025 revenue was $10.1B, up 21%, with operating income up 25%. da Vinci procedures grew 18% and 1,721 systems were placed. It ended the year with $9.03B in cash and investments and no debt.",
+    "Gross margin fell to 66.0% on tariffs and da Vinci 5 costs, with most instruments made in Mexico. Domestic robot makers cut into demand in China, and a hospitals' antitrust suit over EndoWrist repair was certified as a class action."
+  ]
+}

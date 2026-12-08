@@ -1,0 +1,276 @@
+{
+  "findings": [
+    {
+      "value": "$89,463M",
+      "label": "2025 revenue, up from $66,517M in 2024",
+      "category": "capital",
+      "phrase": "Revenues $89,463 $66,517 $77,794",
+      "page": 26,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,235M",
+      "label": "2025 net earnings to Boeing shareholders, after a $11,817M loss in 2024",
+      "category": "capital",
+      "phrase": "Net earnings/(loss) attributable to Boeing shareholders $2,235 ($11,817) ($2,222)",
+      "page": 26,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.1B",
+      "label": "2025 operating cash flow, after $12.1B used in 2024",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities was $1.1 billion during 2025",
+      "page": 42,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.9B",
+      "label": "2025 capital expenditures, expected to grow in 2026",
+      "category": "capital",
+      "phrase": "Capital expenditures totaled $2.9 billion in 2025",
+      "page": 43,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$54.1B",
+      "label": "Total debt at end of 2025; $15.5B of principal due over three years",
+      "category": "capital",
+      "phrase": "As of December 31, 2025, our debt totaled $54.1 billion",
+      "page": 17,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$10.9B",
+      "label": "Cash at end of 2025, plus $18.5B of short-term investments",
+      "category": "capital",
+      "phrase": "we had $10.9 billion of cash, $18.5 billion of short-term investments",
+      "page": 44,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$682,207M",
+      "label": "Total backlog at end of 2025, up from $521,336M",
+      "category": "capital",
+      "phrase": "Total Backlog $682,207 $521,336",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$10.55B",
+      "label": "All-cash sale of parts of Digital Aviation Solutions, closed Oct 2025",
+      "category": "stakes",
+      "phrase": "for $10.55 billion in an all-cash transaction",
+      "page": 25,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$8,371M",
+      "label": "Total consideration for the Spirit AeroSystems acquisition, closed Dec 2025",
+      "category": "stakes",
+      "phrase": "Total consideration for the Spirit Acquisition was $8,371",
+      "page": 71,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "50%",
+      "label": "Boeing's ownership of the United Launch Alliance joint venture",
+      "category": "stakes",
+      "phrase": "United Launch Alliance BDS 50% $556 $557",
+      "page": 86,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.9B",
+      "label": "777X reach-forward losses in 2025, after $3.5B in 2024",
+      "category": "risk",
+      "phrase": "recognized additional reach-forward losses of $4.9 billion and $3.5 billion",
+      "page": 7,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "46%",
+      "label": "Share of 2025 revenue from non-U.S. customers, including FMS",
+      "category": "risk",
+      "phrase": "accounted for 46% of our total revenues",
+      "page": 10,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "35%",
+      "label": "Share of 2025 revenue earned under U.S. government contracts",
+      "category": "risk",
+      "phrase": "35% of our revenues were earned pursuant to U.S. government contracts",
+      "page": 13,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "101 days",
+      "label": "Length of the 2025 IAM District 837 strike at St. Louis sites",
+      "category": "risk",
+      "phrase": "went out on strike for 101 days",
+      "page": 2,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$445M",
+      "label": "Compensation for MAX crash families under the May 2025 DOJ agreement",
+      "category": "risk",
+      "phrase": "provide $445 of additional compensation for the family members",
+      "page": 114,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$11,904M",
+      "label": "Aircraft financing commitments to customers below investment grade",
+      "category": "risk",
+      "phrase": "$11,904 of these financing commitments relate to customers",
+      "page": 89,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "47/month",
+      "label": "Planned 737 production rate for 2026, up from 42 a month",
+      "category": "tech",
+      "phrase": "plans to increase the production rate from 42 to 47 in 2026",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$3,615M",
+      "label": "2025 research and development expense, down from $3,812M",
+      "category": "tech",
+      "phrase": "Total $3,615 $3,812 $3,377",
+      "page": 30,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "111M sq ft",
+      "label": "Floor space at end of 2025, about 86% of it in the United States",
+      "category": "tech",
+      "phrase": "We had approximately 111 million square feet of floor space",
+      "page": 22,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "777X",
+      "label": "Potential engine durability issue found in recent 777X inspections",
+      "category": "tech",
+      "phrase": "we identified a potential durability issue on the engine",
+      "page": 37,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "Airbus",
+      "label": "Named main rival of the commercial airplanes business, with entrants from China",
+      "category": "rivals",
+      "phrase": "such as Airbus and entrants from China",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "SpaceX",
+      "label": "Among named defense and space competitors, with Lockheed Martin and RTX",
+      "category": "rivals",
+      "phrase": "Northrop Grumman Corporation, RTX Corporation and SpaceX",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "100+ seats",
+      "label": "One of two major makers of airliners with more than 100 seats",
+      "category": "rivals",
+      "phrase": "one of the two major manufacturers of 100+ seat airplanes",
+      "page": 24,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "600",
+      "label": "Commercial airplane deliveries in 2025, up from 348 in 2024",
+      "category": "products",
+      "phrase": "Deliveries 447 (7) 30 (15) 35 88 600",
+      "page": 34,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "2027",
+      "label": "Delayed first delivery date of the 777-9",
+      "category": "products",
+      "phrase": "delayed first delivery of the 777-9 to 2027",
+      "page": 37,
+      "section": "7",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [
+    "Airbus",
+    "General Dynamics Corporation",
+    "Lockheed Martin Corporation",
+    "Northrop Grumman Corporation",
+    "RTX Corporation",
+    "SpaceX",
+    "BAE Systems",
+    "Airbus Group"
+  ],
+  "products": [
+    "737",
+    "737-7",
+    "737-8",
+    "737-9",
+    "737-10",
+    "767",
+    "777",
+    "777X",
+    "777-9",
+    "777-8 Freighter",
+    "787",
+    "KC-46A Tanker",
+    "P-8A Poseidon",
+    "F/A-18",
+    "F-15",
+    "T-7A Red Hawk",
+    "MQ-25",
+    "VC-25B",
+    "CH-47 Chinook",
+    "AH-64 Apache",
+    "MH-139 Grey Wolf",
+    "CST-100 Starliner",
+    "Jeppesen",
+    "ForeFlight",
+    "Space Launch System"
+  ],
+  "technologies": [
+    "Safety Management System",
+    "NIST Cybersecurity Framework",
+    "Ground-based Midcourse Defense",
+    "Commercial Crew"
+  ],
+  "brief": [
+    "Boeing's 2025 revenue was $89,463M, up from $66,517M, and it earned $2,235M after an $11,817M loss in 2024. Deliveries rose to 600 commercial airplanes from 348, and backlog reached $682,207M. Total debt was $54.1B.",
+    "The 777X took $4.9B of reach-forward losses, with the first 777-9 delivery delayed to 2027 and a potential engine durability issue found. The company closed the $8,371M acquisition of Spirit AeroSystems and sold parts of Digital Aviation Solutions for $10.55B."
+  ]
+}

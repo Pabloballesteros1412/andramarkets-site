@@ -1,0 +1,276 @@
+{
+  "findings": [
+    {
+      "value": "¥12,479.6B",
+      "label": "Sales from continuing operations, year to March 2026 (¥12,034.9B a year earlier)",
+      "category": "capital",
+      "phrase": "Sales 12,034.9 12,479.6",
+      "page": 37,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "¥1,447.5B",
+      "label": "Operating income, year to March 2026, up from ¥1,276.6B",
+      "category": "capital",
+      "phrase": "Operating income 1,276.6 1,447.5",
+      "page": 37,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "¥326.9B",
+      "label": "Net loss for the year including the spun-off Financial Services business",
+      "category": "capital",
+      "phrase": "for the fiscal year ended March 31, 2026 was 326.9 billion yen",
+      "page": 37,
+      "section": "5",
+      "kind": "neg"
+    },
+    {
+      "value": "¥500.0B",
+      "label": "Own shares repurchased from May 2025 to March 2026",
+      "category": "capital",
+      "phrase": "Sony completed a total of 500.0 billion yen in repurchases",
+      "page": 52,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "¥35",
+      "label": "Planned annual dividend per share for the year to March 2027, up 10 yen",
+      "category": "capital",
+      "phrase": "to 35 yen per share",
+      "page": 52,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "¥2,208,879M",
+      "label": "Cash and cash equivalents at 31 March 2026, down from ¥2,980,956M",
+      "category": "capital",
+      "phrase": "Cash and cash equivalents 27 2,980,956 2,208,879",
+      "page": 4,
+      "section": "19",
+      "kind": "neg"
+    },
+    {
+      "value": "¥120.1B",
+      "label": "Impairment of Bungie's intangible and other assets in the G&NS segment",
+      "category": "risk",
+      "phrase": "recognized impairment losses of 120.1 billion yen",
+      "page": 15,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "¥44.9B",
+      "label": "Extra equity-method loss after Sony Honda Mobility dropped its EV launch",
+      "category": "risk",
+      "phrase": "Sony recorded an additional 44.9 billion yen loss of equity method investment",
+      "page": 8,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "MEMORY",
+      "label": "Memory chip price rises and shortages since late in the year hit three segments",
+      "category": "risk",
+      "phrase": "a global surge in demand for memory semiconductors",
+      "page": 10,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "32.6%",
+      "label": "Share of the year's sales from the U.S. (Japan 10.6%, Europe 22.7%)",
+      "category": "risk",
+      "phrase": "10.6%, 32.6% and 22.7% of Sony's sales were attributable",
+      "page": 10,
+      "section": "3",
+      "kind": "neutral"
+    },
+    {
+      "value": "CYBERATTACK",
+      "label": "Several cyberattacks in the year, none assessed as material",
+      "category": "risk",
+      "phrase": "Sony was the victim of several cyberattacks",
+      "page": 119,
+      "section": "16D",
+      "kind": "neg"
+    },
+    {
+      "value": "¥762.0B",
+      "label": "R&D costs for the year, up 3.7%, 6.1% of sales",
+      "category": "tech",
+      "phrase": "increased 27.4 billion yen (3.7%) year-on-year to 762.0 billion yen",
+      "page": 48,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "TSMC",
+      "label": "Non-binding MOU with TSMC to develop and make next-generation image sensors",
+      "category": "tech",
+      "phrase": "entered into a non-binding memorandum of understanding",
+      "page": 44,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "KOSHI",
+      "label": "Planned TSMC joint venture lines to use Sony's new fab in Koshi City, Kumamoto",
+      "category": "tech",
+      "phrase": "newly constructed fab in Koshi City, Kumamoto Prefecture",
+      "page": 51,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "¥246.7B",
+      "label": "Capital spent in the year to add image sensor production capacity",
+      "category": "tech",
+      "phrase": "approximately 246.7 billion yen to increase image sensor production capacity",
+      "page": 19,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "16.40%",
+      "label": "Stake kept in Sony Financial Group after its partial spin-off on 1 Oct 2025",
+      "category": "stakes",
+      "phrase": "Sony Group Corporation held 16.40% of shares of common stock of SFGI",
+      "page": 18,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "80%",
+      "label": "Ownership of Peanuts Holdings after buying WildBrain's interest in March 2026",
+      "category": "stakes",
+      "phrase": "increasing Sony's ownership stake to 80%",
+      "page": 50,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "TCL",
+      "label": "Definitive agreements with TCL for a home entertainment (TV) partnership",
+      "category": "stakes",
+      "phrase": "Signed definitive agreements for a strategic partnership in the home entertainment field",
+      "page": 50,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.6B",
+      "label": "Cash price of a music-catalog company agreed in May 2026",
+      "category": "stakes",
+      "phrase": "The total cash consideration is approximately 1.6 billion U.S. dollars",
+      "page": 10,
+      "section": "19",
+      "kind": "neutral"
+    },
+    {
+      "value": "No. 1",
+      "label": "Sony describes its position in image sensors worldwide as number one",
+      "category": "rivals",
+      "phrase": "strengthen its number one position in image sensors worldwide",
+      "page": 43,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "DISPLAYS",
+      "label": "Intensified competition in TVs and displays, plus U.S. tariffs, in ET&S",
+      "category": "rivals",
+      "phrase": "impacted by intensified competition in Displays and additional U.S. tariffs",
+      "page": 42,
+      "section": "5",
+      "kind": "neg"
+    },
+    {
+      "value": "21M",
+      "label": "Crunchyroll paid subscribers as of the end of March 2026",
+      "category": "products",
+      "phrase": "Crunchyroll has surpassed 21 million subscribers",
+      "page": 49,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "¥1,391,622M",
+      "label": "G&NS hardware and others sales, down from ¥1,583,200M on fewer units",
+      "category": "products",
+      "phrase": "Hardware & Others 1,583,200 1,391,622",
+      "page": 38,
+      "section": "5",
+      "kind": "neg"
+    },
+    {
+      "value": "+¥277.5B",
+      "label": "Music segment sales growth, to ¥2,120.1B, on streaming and anime",
+      "category": "products",
+      "phrase": "a 277.5 billion yen increase year-on-year",
+      "page": 39,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "¥357,318M",
+      "label": "I&SS (image sensors) operating income, a record, up from ¥261,147M",
+      "category": "products",
+      "phrase": "I&SS segment operating income 261,147 357,318",
+      "page": 43,
+      "section": "5",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "PlayStation",
+    "PS5",
+    "PS Plus",
+    "PlayStation Store",
+    "Crunchyroll",
+    "SonyLIV",
+    "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "Kokuho",
+    "Spider-Man: Brand New Day",
+    "Jumanji: Open World",
+    "Ghost of Tsushima",
+    "Bloodborne",
+    "Helldivers",
+    "PEANUTS",
+    "The Orchard",
+    "AWAL",
+    "Columbia Pictures",
+    "Columbia Records",
+    "RCA Records",
+    "Epic Records",
+    "Aniplex",
+    "Sony Pictures Networks India",
+    "Game Show Network",
+    "Ultra HD Blu-ray",
+    "Synecoculture"
+  ],
+  "technologies": [
+    "CMOS",
+    "image sensors",
+    "multi-layered stacking technology",
+    "process node adaptation",
+    "generative AI",
+    "machine learning",
+    "physical AI",
+    "OLED",
+    "LCD",
+    "Android OS",
+    "Blu-ray Disc",
+    "spatial capturing",
+    "data enhancement technology"
+  ],
+  "brief": [
+    "Sony reported sales from continuing operations of ¥12,479.6 billion for the year to March 2026, against ¥12,034.9 billion a year earlier, and operating income of ¥1,447.5 billion, up from ¥1,276.6 billion. Including the spun-off Financial Services business, the year showed a net loss of ¥326.9 billion.",
+    "The G&NS segment booked a ¥120.1 billion impairment on Bungie's assets, while image sensors posted record operating income of ¥357,318 million. Sony repurchased ¥500.0 billion of its own shares and signed a non-binding MOU with TSMC on next-generation image sensors."
+  ]
+}

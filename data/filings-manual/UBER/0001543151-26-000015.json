@@ -1,0 +1,286 @@
+{
+  "findings": [
+    {
+      "value": "$52.0B",
+      "label": "2025 revenue, up 18% on 2024",
+      "category": "capital",
+      "phrase": "Revenue was $52.0 billion, up 18% year-over-year",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$10.1B",
+      "label": "2025 net income, including a $5.0B tax benefit",
+      "category": "capital",
+      "phrase": "Net income attributable to Uber Technologies, Inc. was $10.1 billion",
+      "page": 50,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.0B",
+      "label": "Netherlands tax valuation allowance released in 2025, lifting net income",
+      "category": "capital",
+      "phrase": "we released $5.0 billion of our Netherlands valuation allowance",
+      "page": 52,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.73",
+      "label": "2025 diluted earnings per share, against $4.56 in 2024",
+      "category": "capital",
+      "phrase": "Diluted 0.87 4.56 4.73",
+      "page": 73,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$9,763M",
+      "label": "2025 free cash flow, up 42% from $6,895M",
+      "category": "capital",
+      "phrase": "Free cash flow (1) 6,895 9,763 42",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$6.5B",
+      "label": "Shares repurchased in 2025 (80.0 million shares), against $1.2B in 2024",
+      "category": "capital",
+      "phrase": "shares of common stock for $1.2 billion and $6.5 billion",
+      "page": 108,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7.6B",
+      "label": "Unrestricted cash, cash equivalents and short-term investments at end of 2025",
+      "category": "capital",
+      "phrase": "We ended the year with $7.6 billion in unrestricted cash",
+      "page": 50,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.6B",
+      "label": "Total debt outstanding (principal) at end of 2025",
+      "category": "capital",
+      "phrase": "we had total outstanding indebtedness of $10.6 billion aggregate principal amount",
+      "page": 30,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$193,454M",
+      "label": "2025 Gross Bookings, up 19% (20% in constant currency)",
+      "category": "products",
+      "phrase": "Gross Bookings (2) 162,773 193,454 19 20",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "202M",
+      "label": "Monthly active platform consumers in Q4 2025, up 18%",
+      "category": "products",
+      "phrase": "our MAPCs were 202 million, growing 18%",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "46M",
+      "label": "Uber One membership base at end of 2025",
+      "category": "products",
+      "phrase": "Uber One member base reached 46 million",
+      "page": 5,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+45%",
+      "label": "Delivery segment Adjusted EBITDA growth in 2025, up $1.1B to $3.6B",
+      "category": "products",
+      "phrase": "Delivery Adjusted EBITDA increased $1.1 billion, or 45%",
+      "page": 57,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−1%",
+      "label": "Freight revenue change in 2025, down $42M on a weak freight market",
+      "category": "products",
+      "phrase": "Freight revenue decreased $42 million, or 1%",
+      "page": 58,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.8B",
+      "label": "UK HMRC VAT assessments for 2022-2024, paid by Uber and under appeal",
+      "category": "risk",
+      "phrase": "totaling approximately $1.8 billion (£1.4 billion) for unpaid VAT",
+      "page": 62,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "150,000",
+      "label": "US Drivers who filed or planned arbitration claims over classification",
+      "category": "risk",
+      "phrase": "more than 150,000 Drivers in the United States",
+      "page": 11,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.1B",
+      "label": "Accrued liabilities for legal, regulatory and non-income tax matters, end-2025",
+      "category": "risk",
+      "phrase": "we had recorded aggregate liabilities of $1.5 billion and $2.1 billion",
+      "page": 115,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$12.5B",
+      "label": "Short- and long-term insurance reserves at end of 2025",
+      "category": "risk",
+      "phrase": "as of December 31, 2025 totaled $12.5 billion",
+      "page": 70,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "−$802M",
+      "label": "2025 unrealized loss on the Aurora stake",
+      "category": "stakes",
+      "phrase": "a $802 million net unrealized loss on our Aurora investment",
+      "page": 50,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$3,011M",
+      "label": "Carrying value of the Didi stake at end of 2025, up from $2,602M",
+      "category": "stakes",
+      "phrase": "Didi 2,602 3,011",
+      "page": 92,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "85%",
+      "label": "Controlling stake bought in Trendyol GO (Türkiye delivery) for $694M in 2025",
+      "category": "stakes",
+      "phrase": "an 85% controlling stake in Trendyol GO in an all-cash transaction",
+      "page": 121,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$435M",
+      "label": "Price agreed in Feb 2026 for Getir's food delivery business in Türkiye",
+      "category": "stakes",
+      "phrase": "for $435 million in cash, on a cash and debt free basis",
+      "page": 122,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "20,000",
+      "label": "Minimum Lucid vehicles with Nuro Level 4 autonomy to buy over six years",
+      "category": "tech",
+      "phrase": "a minimum of 20,000 Lucid vehicles equipped with Nuro’s Level 4",
+      "page": 63,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.1B",
+      "label": "Minimum cloud computing spend committed through November 2029",
+      "category": "tech",
+      "phrase": "We are committed to spend an aggregate of at least $2.1 billion",
+      "page": 63,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "Waymo",
+      "label": "Runs its own robotaxi fleet besides the vehicles it offers on Uber",
+      "category": "rivals",
+      "phrase": "Waymo has introduced a commercialized ridehailing fleet",
+      "page": 16,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "DoorDash",
+      "label": "Named first among Delivery competitors",
+      "category": "rivals",
+      "phrase": "including DoorDash, Instacart, Gopuff, Rappi, Delivery Hero",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Bolt",
+    "Didi",
+    "Lyft",
+    "Ola",
+    "Alphabet (Waymo)",
+    "Amazon (Zoox)",
+    "Tesla",
+    "Waymo",
+    "Zoox",
+    "DoorDash",
+    "Instacart",
+    "Gopuff",
+    "Rappi",
+    "Delivery Hero",
+    "Just Eat Takeaway",
+    "Amazon",
+    "C.H. Robinson",
+    "Total Quality Logistics",
+    "RXO",
+    "XPO",
+    "Echo Global Logistics",
+    "DHL"
+  ],
+  "products": [
+    "Uber One",
+    "Uber Eats",
+    "Uber Direct",
+    "Uber Freight",
+    "Uber Journey Ads",
+    "Uber for Business",
+    "UberX",
+    "UberX Share",
+    "Uber Rewards",
+    "Postmates",
+    "Careem",
+    "Cornershop",
+    "Trendyol GO",
+    "Mobility",
+    "Delivery",
+    "Freight",
+    "Grocery & Retail"
+  ],
+  "technologies": [
+    "autonomous vehicle technologies",
+    "Level 4 autonomous driving systems",
+    "demand prediction",
+    "matching and dispatching",
+    "artificial intelligence",
+    "machine learning",
+    "cloud computing services",
+    "electric vehicles"
+  ],
+  "brief": [
+    "Uber reported 2025 revenue of $52.0 billion, up 18% on 2024, on Gross Bookings of $193,454 million, up 19%. Net income was $10.1 billion, including a $5.0 billion tax benefit from the release of a Netherlands valuation allowance.",
+    "Free cash flow rose 42% to $9,763 million and the company repurchased $6.5 billion of shares, against $1.2 billion in 2024. UK VAT assessments of $1.8 billion for 2022-2024 have been paid and are under appeal. Total debt principal was $10.6 billion at the end of 2025."
+  ]
+}

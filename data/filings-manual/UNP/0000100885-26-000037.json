@@ -1,0 +1,254 @@
+{
+  "findings": [
+    {
+      "value": "$23.2B",
+      "label": "2025 freight revenues, up 2% on 2024",
+      "category": "capital",
+      "phrase": "Freight revenues of $23.2 billion increased 2% from 2024",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.1B",
+      "label": "2025 net income",
+      "category": "capital",
+      "phrase": "Net income of $7.1 billion translated into earnings",
+      "page": 28,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$11.98",
+      "label": "2025 earnings per diluted share, up 8% on the prior year",
+      "category": "capital",
+      "phrase": "earnings of $11.98 per diluted share, improving 8%",
+      "page": 28,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "59.8%",
+      "label": "2025 operating ratio, 10 basis points better than 2024",
+      "category": "capital",
+      "phrase": "our operating ratio improved 10 basis points to 59.8% in 2025",
+      "page": 28,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$9.3B",
+      "label": "Cash provided by operating activities in 2025",
+      "category": "capital",
+      "phrase": "We generated $9.3 billion of cash provided by operating activities",
+      "page": 28,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.3B",
+      "label": "Planned 2026 capital spending, against about $3.5B in 2025",
+      "category": "capital",
+      "phrase": "we expect our capital plan to be approximately $3.3 billion",
+      "page": 24,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.7B",
+      "label": "Shares repurchased in 2025; buybacks now paused for the merger",
+      "category": "capital",
+      "phrase": "repurchased shares totaling $2.7 billion",
+      "page": 36,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$31,814M",
+      "label": "Total debt at 31 Dec 2025, against $31,192M a year earlier",
+      "category": "capital",
+      "phrase": "Total debt 31,814 31,192",
+      "page": 69,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.5B",
+      "label": "Termination fee Union Pacific may owe Norfolk Southern in some cases",
+      "category": "risk",
+      "phrase": "pay a termination fee of $2.5 billion",
+      "page": 16,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "STB",
+      "label": "Regulator rejected the merger application as incomplete in January 2026",
+      "category": "risk",
+      "phrase": "the STB rejected the application without prejudice",
+      "page": 16,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$530M",
+      "label": "Top of the reasonably possible range for personal injury claims",
+      "category": "risk",
+      "phrase": "may range from approximately $413 million to $530 million",
+      "page": 72,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "343",
+      "label": "Sites where the company is or may be liable for environmental cleanup",
+      "category": "risk",
+      "phrase": "We have identified 343 sites",
+      "page": 73,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "106",
+      "label": "Fuel surcharge antitrust suits by individual shippers still pending",
+      "category": "risk",
+      "phrase": "approximately 106 lawsuits by individual shippers are pending",
+      "page": 25,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "Two",
+      "label": "Only two domestic locomotive suppliers",
+      "category": "risk",
+      "phrase": "if any of our two domestic suppliers of locomotives discontinues",
+      "page": 12,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$88.82",
+      "label": "Cash per Norfolk Southern share, plus one Union Pacific share",
+      "category": "stakes",
+      "phrase": "share of Union Pacific common stock and $88.82 in cash",
+      "page": 74,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$20B",
+      "label": "Cash consideration expected to be paid for Norfolk Southern",
+      "category": "stakes",
+      "phrase": "approximately $20 billion of cash consideration to be paid",
+      "page": 74,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "37.03%",
+      "label": "Economic interest in rail car pooling company TTX",
+      "category": "stakes",
+      "phrase": "UPRR has a 37.03% economic interest in TTX",
+      "page": 74,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "50,000 mi",
+      "label": "Network of the combined railroad, across 43 states",
+      "category": "stakes",
+      "phrase": "spans over 50,000 miles across 43 states",
+      "page": 75,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "BNSF",
+      "label": "Main railroad competitor, running parallel routes in many corridors",
+      "category": "rivals",
+      "phrase": "Our main railroad competitor is Burlington Northern Santa Fe LLC",
+      "page": 13,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "Trucks",
+      "label": "Motor carriers hold an edge on transit times and timeliness",
+      "category": "rivals",
+      "phrase": "Motor carriers in particular generally have an advantage over railroads",
+      "page": 13,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "+20%",
+      "label": "Coal and renewables freight revenue in 2025 against 2024",
+      "category": "products",
+      "phrase": "Coal & renewables 1,786 1,483 1,916 20 (23)",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "37%",
+      "label": "Industrial group share of 2025 freight revenues, the largest",
+      "category": "products",
+      "phrase": "accounted for 37% of our freight revenues in 2025",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "−24%",
+      "label": "International intermodal volumes, second half 2025 against 2024",
+      "category": "products",
+      "phrase": "international intermodal volumes decreased 24%",
+      "page": 32,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "7,000",
+      "label": "Wayside detectors monitoring cars and locomotives in real time",
+      "category": "tech",
+      "phrase": "Over 7,000 wayside detectors monitor freight cars and locomotives",
+      "page": 28,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "500,000 mi",
+      "label": "Track inspected each year by the autonomous geometry car fleet",
+      "category": "tech",
+      "phrase": "autonomous geometry car fleet to inspect 500,000 miles of track",
+      "page": 28,
+      "section": "7",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "Burlington Northern Santa Fe LLC",
+    "BNSF Railway Company"
+  ],
+  "products": [
+    "Bulk",
+    "Industrial",
+    "Premium",
+    "Ask Rail",
+    "Intermodal",
+    "Automotive",
+    "Coal & renewables",
+    "Grain & grain products"
+  ],
+  "technologies": [
+    "Positive Train Control",
+    "NetControl",
+    "Physics Train Builder",
+    "wayside detectors",
+    "autonomous geometry car"
+  ],
+  "brief": [
+    "Union Pacific reported 2025 freight revenues of $23.2 billion, up 2% on 2024, and net income of $7.1 billion. Earnings per diluted share rose 8% to $11.98 and the operating ratio was 59.8%.",
+    "The company has agreed to acquire Norfolk Southern for $88.82 in cash plus one Union Pacific share per share, with about $20 billion of cash consideration. The STB rejected the merger application as incomplete in January 2026. Buybacks are paused, and total debt was $31,814 million at 31 Dec 2025."
+  ]
+}

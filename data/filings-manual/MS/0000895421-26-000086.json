@@ -1,0 +1,248 @@
+{
+  "findings": [
+    {
+      "value": "$217,968M",
+      "label": "Market value of common stock held by non-affiliates, 30 June 2025",
+      "category": "capital",
+      "phrase": "held by non-affiliates of the Registrant was approximately $217,968,854,713.",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$70.6B",
+      "label": "Net revenues in 2025",
+      "category": "capital",
+      "phrase": "We reported net revenues of $70.6 billion in 2025",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+26%",
+      "label": "Change in net income applicable to Morgan Stanley, 2025 vs 2024",
+      "category": "capital",
+      "phrase": "which increased by 26% compared with",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "21.6%",
+      "label": "Return on tangible common equity (ROTCE) in 2025",
+      "category": "capital",
+      "phrase": "The Firm delivered ROE of 16.6% and ROTCE of 21.6%",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "15.0%",
+      "label": "Standardized Common Equity Tier 1 capital ratio at end of 2025",
+      "category": "capital",
+      "phrase": "Standardized Common Equity Tier 1 capital ratio was 15.0%",
+      "page": 27,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4,585M",
+      "label": "Common stock repurchased in 2025",
+      "category": "capital",
+      "phrase": "Total 4,585 3,250 5,300",
+      "page": 51,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.00",
+      "label": "New quarterly common stock dividend per share, up from $0.925",
+      "category": "capital",
+      "phrase": "increased our quarterly common stock dividend to $1.00 per share",
+      "page": 56,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$20B",
+      "label": "Multi-year share repurchase authorization renewed in July 2025",
+      "category": "capital",
+      "phrase": "reauthorized a multi-year repurchase program of up to $20 billion",
+      "page": 135,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$144M",
+      "label": "Severance costs from a March 2025 workforce action",
+      "category": "risk",
+      "phrase": "we recognized severance costs of $144 million",
+      "page": 28,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "3.5%",
+      "label": "Level the G-SIB capital surcharge may rise to, from 3.0%",
+      "category": "risk",
+      "phrase": "G-SIB Surcharge will potentially increase in the future from 3.0% to 3.5%",
+      "page": 52,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "4.3%",
+      "label": "Stress capital buffer after the Federal Reserve's 2025 cut from 5.1%",
+      "category": "risk",
+      "phrase": "reduced Morgan Stanley’s SCB from 5.1% to 4.3%",
+      "page": 55,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$137M",
+      "label": "Legal expenses in 2025",
+      "category": "risk",
+      "phrase": "Legal expenses 137 106 488",
+      "page": 126,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$117M",
+      "label": "Dutch penalty orders on a Morgan Stanley derivatives unit",
+      "category": "risk",
+      "phrase": "the imposition of penalty orders totaling €101 million (approximately $117 million)",
+      "page": 127,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$146M",
+      "label": "Tax set-off challenged by the Dutch Tax Authority",
+      "category": "risk",
+      "phrase": "approximately €124 million (approximately $146 million)",
+      "page": 127,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$4,418M",
+      "label": "Information processing and communications expense in 2025",
+      "category": "tech",
+      "phrase": "Information processing and communications 4,418 4,088 3,775",
+      "page": 80,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,898M",
+      "label": "Spending on premises, equipment and software in 2025",
+      "category": "tech",
+      "phrase": "Other assets—Premises, equipment and software (2,898) (3,462) (3,412)",
+      "page": 83,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "Tokenization",
+      "label": "New technologies named as a source of operational risk",
+      "category": "tech",
+      "phrase": "such as artificial intelligence and tokenization",
+      "page": 19,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "NIST",
+      "label": "Cybersecurity programme draws on the NIST framework and CRI profile",
+      "category": "tech",
+      "phrase": "Cyber Risk Institute Cyber Profile",
+      "page": 74,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "40%",
+      "label": "Economic interest in the Japan joint venture with MUFG",
+      "category": "stakes",
+      "phrase": "The Firm owns a 40% economic interest in the Joint Venture",
+      "page": 119,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$123M",
+      "label": "Income from the investment in MUMSS in 2025",
+      "category": "stakes",
+      "phrase": "Income (loss) from investment in MUMSS 123 146 129",
+      "page": 119,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "EMEA",
+      "label": "Disposition of the EMEA stock plan business",
+      "category": "stakes",
+      "phrase": "previously announced disposition of the Firm’s EMEA stock plan business",
+      "page": 36,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "Banks",
+      "label": "Rivals include commercial, global investment and regional banks",
+      "category": "rivals",
+      "phrase": "We compete with commercial banks, global investment banks, regional banks",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+28%",
+      "label": "Change in Equity net revenues, 2025 vs 2024",
+      "category": "products",
+      "phrase": "Net revenues of $15,631 million in 2025 increased 28%",
+      "page": 34,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$9,276B",
+      "label": "Wealth and Investment Management client assets at end of 2025",
+      "category": "products",
+      "phrase": "Client assets8 (in billions) 9,276 7,860",
+      "page": 29,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$524B",
+      "label": "Parametric long-term assets under management at end of 2025",
+      "category": "products",
+      "phrase": "includes Parametric Long-Term period-end AUM of $524 billion",
+      "page": 39,
+      "section": "7",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "E*TRADE",
+    "Parametric",
+    "Institutional Securities",
+    "Wealth Management",
+    "Investment Management",
+    "Mitsubishi UFJ Morgan Stanley Securities Co., Ltd.",
+    "Morgan Stanley MUFG Securities Co., Ltd."
+  ],
+  "technologies": [
+    "generative artificial intelligence",
+    "tokenization",
+    "Cyber Risk Institute Cyber Profile"
+  ],
+  "brief": [
+    "Morgan Stanley's 2025 net revenues were $70.6B, and net income rose 26%. Return on tangible common equity was 21.6%, Equity revenues grew 28% and client assets in wealth and investment management reached $9,276B.",
+    "The CET1 ratio was 15.0%, with the stress capital buffer cut to 4.3% from 5.1% and the G-SIB surcharge possibly rising to 3.5%. The report notes Dutch penalty orders of $117M on a derivatives unit and a $146M tax set-off challenged by the Dutch Tax Authority."
+  ]
+}

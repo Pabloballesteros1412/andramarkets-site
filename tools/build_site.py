@@ -4570,6 +4570,98 @@ def privacy_page():
                      "How Andra Markets handles personal data and cookies: what is stored, which providers serve the site, and your rights.")
 
 
+def analyzer_page():
+    """analyzer/: the Filing Analyzer. A drone reads a company's annual report, or a manager's
+    13F, and marks what it finds; then the brief. It is a closed preview: assets/analyzer.js asks
+    the Edge Function "filings" (supabase/functions/filings, docs/analyzer.sql) for the data, and
+    the function answers only the accounts in analyzer_testers. Nothing links here and no data
+    file is published. DESIGN.md, Filing Analyzer."""
+    return shell("Filing Analyzer", "A closed preview.", f"""<main id="main">
+<section class="an-gate" id="gate" hidden><h1>Filing Analyzer</h1><p data-why></p><a href="../account/" hidden>Sign in<span aria-hidden="true"> →</span></a></section>
+<div class="cr" id="cr" hidden data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
+  <!-- The film: one 1080-wide frame, laid out as in the reference video, scaled to the screen -->
+  <div class="cr-frame" id="frame">
+    <div class="cr-world" id="world"></div>
+    <div class="cr-shade" aria-hidden="true"></div>
+    <header class="cr-panel" id="panel">
+      <div class="cr-ctl">
+        <button class="cr-co" type="button" id="coBtn" aria-haspopup="dialog"><span class="cr-co__logo" id="coLogo" aria-hidden="true"></span><span id="coName">Intel</span><span class="cr-co__form" id="coForm">10-K</span><span class="cr-co__chev" aria-hidden="true">▾</span></button>
+        <div class="cr-actions"><button type="button" id="btnReplay">Replay</button><button type="button" id="btnSkip">Skip to brief</button></div>
+      </div>
+      <p class="cr-advice">Analysis, not investment advice.</p>
+      <p class="cr-brand">ANDRA MARKETS</p>
+      <p class="cr-sub" id="sub">WORDS SCANNED 0  ·  PAGE COVER / 116  ·  INTC 10-K FY25</p>
+      <div class="cr-count"><span>FOUND</span><b id="stFound">00</b></div>
+      <div class="cr-tabs" role="group" aria-label="Subjects" id="tabs"></div>
+      <ol class="cr-found" id="found" aria-live="polite"></ol>
+      <div class="cr-progress" id="progress"></div>
+    </header>
+    <canvas class="cr-canvas" id="canvas" aria-hidden="true"></canvas>
+    <div class="cr-term" aria-hidden="true">
+      <div class="cr-term__bar"><i style="background:#74797c"></i><i style="background:#74797c"></i><i style="background:#74797c"></i><span>andra-analyzer · live</span></div>
+      <pre id="log"></pre>
+    </div>
+  </div>
+
+  <!-- The end card, then your brief -->
+  <section class="cr-end" id="brief" hidden aria-labelledby="briefTitle">
+    <div class="cr-card0">
+      <p class="n" id="endN">0</p>
+      <p class="k" id="endK"></p>
+      <div class="cr-pills" id="endPills"></div>
+      <p class="b">ANDRA MARKETS</p>
+      <p class="s">Markets, on the record</p>
+      <p class="u">andramarkets.com</p>
+      <p class="src"><span id="endSrc"></span><br>Analysis, not investment advice.</p>
+      <div class="acts"><button type="button" id="btnRead">Read your brief<span class="arr" aria-hidden="true">↓</span></button><button type="button" id="btnReplay3">Replay<span class="arr" aria-hidden="true">→</span></button></div>
+    </div>
+    <div class="cr-brief" id="briefSec">
+      <div class="cr-brief__in">
+        <p class="cr-brief__kicker" id="briefKicker"></p>
+        <h1 id="briefTitle">Your brief</h1>
+        <p class="cr-brief__lede" id="briefLede"></p>
+        <div id="briefBody"></div>
+        <p class="cr-brief__foot">Analysis, not investment advice. Every quotation is the filing's own text, checked word for word against it. <span id="briefSource"></span></p>
+        <div class="cr-brief__acts"><button type="button" id="btnPdf">Download summary<span class="arr" aria-hidden="true">↓</span></button><button type="button" id="btnReplay2">Replay<span class="arr" aria-hidden="true">→</span></button><button type="button" id="btnSetup2">Change what you read<span class="arr" aria-hidden="true">→</span></button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who and what to read -->
+  <div class="cr-setup" id="setup" role="dialog" aria-modal="true" aria-labelledby="setupTitle" hidden>
+    <div class="cr-setup__in">
+      <p class="cr-setup__k" id="setupTitle">What should the analyzer read?</p>
+      <label class="cr-field"><span class="vh">Company or manager</span>
+        <input id="q" type="search" placeholder="Company, ticker or fund" autocomplete="off" spellcheck="false">
+      </label>
+      <ul class="cr-list" id="list" role="listbox" aria-label="Filings"></ul>
+      <p class="cr-setup__k">Subjects</p>
+      <div class="cr-chips" id="chips"></div>
+      <p class="cr-setup__k">Depth</p>
+      <div class="cr-chips cr-chips--depth" id="depth"></div>
+      <button type="button" class="cr-go" id="go">Analyze the filing<span class="arr" aria-hidden="true">→</span></button>
+      <p class="cr-setup__note">Your choice decides what the analyzer reads, never what to do. It is kept in this browser.</p>
+    </div>
+  </div>
+</div>
+</main>""",
+                 home="../", base="../", path="analyzer/", scripts=("league-api.js", "analyzer-drone.js", "analyzer.js"),
+                 footer=False, scene=False, index=False,
+                 head=f'\n<link rel="stylesheet" href="../assets/analyzer.css?v={ver("analyzer.css")}">')
+
+
+def analyzer_summary_page():
+    """analyzer/summary/: the summary of one filing, laid out on A4 for the browser to print as a
+    PDF (assets/analyzer-summary.js). Behind the same door as analyzer/."""
+    return shell("Filing summary", "A closed preview.", f"""<main id="main" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
+<div class="sm-bar" id="bar" hidden><span>Choose “Save as PDF” in the print window, with background graphics on and no margins.</span><button type="button" id="print">Save as PDF</button></div>
+<p class="sm-msg" id="msg" hidden></p>
+<div class="sm-pages" id="pages"></div>
+</main>""",
+                 home="../../", base="../../", path="analyzer/summary/", scripts=("league-api.js", "analyzer-summary.js"),
+                 nav=False, footer=False, scene=False, index=False, bare=("analyzer-summary.css",))
+
+
 def account_page():
     """Sign in and the reader's account (account/, owner-approved mock, 2 Dec 2026): one screen
     in the homepage's language, a headline over the horizon of light (assets/horizon.js) and,
@@ -8037,6 +8129,9 @@ def main():
                        ("account", account_page), ("leagues", leagues_page), ("forum", lambda: forum_page(sim, risk, notes))):
         (OUT / slug).mkdir(exist_ok=True)
         (OUT / slug / "index.html").write_text(make())
+    (OUT / "analyzer" / "summary").mkdir(parents=True, exist_ok=True)
+    (OUT / "analyzer" / "index.html").write_text(analyzer_page())
+    (OUT / "analyzer" / "summary" / "index.html").write_text(analyzer_summary_page())
     for i, rec in enumerate(notes):
         newer = notes[i - 1] if i > 0 else None
         older = notes[i + 1] if i + 1 < len(notes) else None
@@ -8100,7 +8195,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "forum", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "analyzer", "forum", "tools-map", "research-map", "markets", "live-markets",
              "hedge-fund-data", "404.html")
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.

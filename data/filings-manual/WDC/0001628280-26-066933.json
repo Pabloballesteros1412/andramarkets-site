@@ -1,0 +1,237 @@
+{
+  "findings": [
+    {
+      "value": "$4,381M",
+      "label": "Q1 FY2027 revenue (quarter to 2 Oct 2026), against $2,818M a year earlier",
+      "category": "capital",
+      "phrase": "Revenue, net 4,381 2,818",
+      "page": 6,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+55%",
+      "label": "Q1 FY2027 revenue growth on a year earlier",
+      "category": "capital",
+      "phrase": "Net revenue increased by 55% for the three months",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "57.8%",
+      "label": "Q1 FY2027 gross margin, against 43.5% a year earlier",
+      "category": "capital",
+      "phrase": "Gross profit 2,534 57.8 1,227 43.5",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,779M",
+      "label": "Q1 FY2027 net income, against $1,182M a year earlier",
+      "category": "capital",
+      "phrase": "Net income 1,779 1,182",
+      "page": 6,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.63",
+      "label": "Q1 FY2027 diluted earnings per share, against $3.07",
+      "category": "capital",
+      "phrase": "Diluted 4.63 3.07",
+      "page": 6,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,604M",
+      "label": "Q1 FY2027 operating cash flow, against $672M a year earlier",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 1,604 672",
+      "page": 8,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$227M",
+      "label": "Q1 FY2027 capital expenditures, against $73M a year earlier",
+      "category": "capital",
+      "phrase": "primarily consisted of $227 million in capital expenditures",
+      "page": 38,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "4%–6%",
+      "label": "Expected average capex as a share of revenue over the next five years",
+      "category": "capital",
+      "phrase": "We expect capital expenditures to average 4% to 6% of revenue",
+      "page": 38,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.00B",
+      "label": "Share buybacks in the quarter, 2.0 million shares",
+      "category": "capital",
+      "phrase": "for a total cash cost of $1.00 billion",
+      "page": 28,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.175",
+      "label": "Quarterly dividend per share declared 21 Oct 2026, up from $0.15 paid",
+      "category": "capital",
+      "phrase": "declared a cash dividend of $0.175 per share",
+      "page": 29,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$650M",
+      "label": "Drawn on the revolving credit facility maturing January 2027",
+      "category": "capital",
+      "phrase": "resulting in $650 million outstanding as of October 2, 2026",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "374,323,269",
+      "label": "Common shares outstanding on 15 Oct 2026",
+      "category": "stakes",
+      "phrase": "374,323,269 shares of common stock, par value $0.01",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.09B",
+      "label": "Convertible notes premium settled with 9.3 million new shares",
+      "category": "stakes",
+      "phrase": "conversion premium of $5.09 billion settled for 9.3 million shares",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "80,000",
+      "label": "Shares under CEO Irving Tan's modified Rule 10b5-1 trading plan",
+      "category": "stakes",
+      "phrase": "up to an aggregate of 80,000 shares",
+      "page": 47,
+      "section": "II.5",
+      "kind": "neutral"
+    },
+    {
+      "value": "64%",
+      "label": "Share of Q1 FY2027 revenue from the top 10 customers, against 73%",
+      "category": "risk",
+      "phrase": "top 10 customers accounted for 64% of its net revenue",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "14%",
+      "label": "Largest single customer's share of Q1 FY2027 revenue; the next had 13%",
+      "category": "risk",
+      "phrase": "two customers accounted for 14% and 13%, respectively,",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$316M",
+      "label": "SPEX patent jury award, cut to $1 by the court; both sides appealing",
+      "category": "risk",
+      "phrase": "the jury awarded SPEX damages of $316 million",
+      "page": 31,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$351M",
+      "label": "Unrecognized tax benefits that could be paid in cash within 12 months",
+      "category": "risk",
+      "phrase": "approximately $351 million could result in potential cash payments",
+      "page": 24,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$81M",
+      "label": "Fair value loss from a 10% adverse move in currency rates",
+      "category": "risk",
+      "phrase": "foreign exchange fair value loss of $81 million",
+      "page": 45,
+      "section": "I.3",
+      "kind": "neg"
+    },
+    {
+      "value": "+54%",
+      "label": "Q1 FY2027 Cloud revenue growth; Cloud is 88% of revenue",
+      "category": "products",
+      "phrase": "Cloud revenue, representing 88% of total revenue, increased by 54%",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+119%",
+      "label": "Q1 FY2027 Client revenue growth; Client is 7% of revenue",
+      "category": "products",
+      "phrase": "Client revenue, representing 7% of total revenue, increased by 119%",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−30%",
+      "label": "Consumer exabytes shipped in Q1 FY2027 on a year earlier",
+      "category": "products",
+      "phrase": "approximately 30% decrease in exabytes shipped",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "AUTOMATION",
+      "label": "Capex to run above 4-6% of revenue for two years for heads, media, automation",
+      "category": "tech",
+      "phrase": "heads and media technology and factory automation",
+      "page": 38,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "HDD",
+      "label": "The company's one reportable segment, hard disk drives",
+      "category": "tech",
+      "phrase": "it has one reportable segment: HDD",
+      "page": 13,
+      "section": "I.1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Western Digital",
+    "WD",
+    "Cloud",
+    "Client",
+    "Consumer"
+  ],
+  "technologies": [
+    "HDD",
+    "hard disk drive",
+    "AI"
+  ],
+  "brief": [
+    "Revenue for the quarter to 2 Oct 2026 was $4,381 million, up 55% from $2,818 million a year earlier, with gross margin of 57.8% against 43.5%. Net income was $1,779 million against $1,182 million, and diluted earnings per share were $4.63 against $3.07.",
+    "Cloud revenue grew 54% and made up 88% of the total. Operating cash flow was $1,604 million against $672 million. The company bought back $1.00 billion of shares, settled a convertible notes premium of $5.09 billion with new shares and declared a quarterly dividend of $0.175."
+  ]
+}

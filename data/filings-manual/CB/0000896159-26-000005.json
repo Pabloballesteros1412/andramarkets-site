@@ -1,0 +1,259 @@
+{
+  "findings": [
+    {
+      "value": "$115B",
+      "label": "Market value of voting stock held by non-affiliates at 30 June 2025",
+      "category": "capital",
+      "phrase": "was approximately $115 billion",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "+6.6%",
+      "label": "2025 consolidated net premiums written of $54.84B, up 6.6% on 2024",
+      "category": "capital",
+      "phrase": "Consolidated net premiums written were $54.84 billion, up 6.6 percent.",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$10.31B",
+      "label": "2025 net income attributable to Chubb, a record, vs $9.27B in 2024",
+      "category": "capital",
+      "phrase": "Net income attributable to Chubb was a record $10.31 billion",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+15.1%",
+      "label": "Life Insurance segment net premiums written growth in 2025",
+      "category": "products",
+      "phrase": "Life Insurance segment net premiums written increased 15.1 percent",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$6.5B",
+      "label": "2025 pre-tax net investment income, a record, vs $5.9B in 2024",
+      "category": "capital",
+      "phrase": "Pre-tax net investment income was a record $6.5 billion",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.47B",
+      "label": "2025 catastrophe losses from the California wildfires",
+      "category": "risk",
+      "phrase": "including California wildfire losses of $1.47 billion",
+      "page": 51,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$306M",
+      "label": "2025 adverse development in the corporate run-off portfolio",
+      "category": "risk",
+      "phrase": "Our corporate run-off portfolio had adverse development of $306 million",
+      "page": 51,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "85.7%",
+      "label": "2025 P&C combined ratio, vs 86.6% in 2024",
+      "category": "capital",
+      "phrase": "P&C Combined ratio 85.7 86.6 86.5",
+      "page": 51,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−27.0%",
+      "label": "North America Personal P&C segment income change in 2025, to $1,048M",
+      "category": "risk",
+      "phrase": "Segment income 1,048 1,437 914 (27.0) 57.2",
+      "page": 54,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$3,919M",
+      "label": "Modeled 1-in-100 year U.S. hurricane loss, 5.3% of shareholders' equity",
+      "category": "risk",
+      "phrase": "U.S. hurricane events could be in excess of $3,919 million",
+      "page": 73,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$12.8B",
+      "label": "2025 operating cash flow, down from $16.2B in 2024",
+      "category": "capital",
+      "phrase": "Operating cash flows were $12.8 billion in 2025",
+      "page": 79,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.4B",
+      "label": "Common shares repurchased in 2025, vs $2.0B in 2024",
+      "category": "capital",
+      "phrase": "we repurchased $3.4 billion, $2.0 billion, and $2.5 billion",
+      "page": 81,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$25.68",
+      "label": "2025 diluted earnings per share, vs $22.70 in 2024",
+      "category": "capital",
+      "phrase": "Diluted earnings per share attributable to Chubb 25.68 22.70 21.80",
+      "page": "F-7",
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "87.2%",
+      "label": "Chubb's ownership of China's Huatai Group at end-2025",
+      "category": "stakes",
+      "phrase": "Our aggregate ownership interest in Huatai Group was approximately 87.2 percent",
+      "page": "F-21",
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$321M",
+      "label": "Price paid for LMG Insurance in Thailand, acquired April 2025",
+      "category": "stakes",
+      "phrase": "completed the acquisition of LMG Insurance in Thailand for $321 million",
+      "page": "F-21",
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$24M",
+      "label": "Remaining limit on the XOL reinsurance cover for run-off Century",
+      "category": "risk",
+      "phrase": "is $24 million. Century reports the amount ceded",
+      "page": "F-63",
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "11%",
+      "label": "Share of gross premiums written placed by Marsh & McLennan",
+      "category": "risk",
+      "phrase": "Marsh & McLennan Companies, Inc. generated or placed approximately 11 percent",
+      "page": "F-87",
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "19.1%",
+      "label": "Chubb's stake in ABR Reinsurance Capital Holdings, a reinsurer it cedes to",
+      "category": "stakes",
+      "phrase": "we owned 19.1 percent of the common equity",
+      "page": "F-109",
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$219",
+      "label": "Value at end-2025 of $100 put into Chubb shares at end-2020",
+      "category": "rivals",
+      "phrase": "Chubb Limited $100 $128 $148 $155 $191 $219",
+      "page": 35,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "$234",
+      "label": "Value at end-2025 of $100 put into the S&P 500 P&C index at end-2020",
+      "category": "rivals",
+      "phrase": "S&P 500 P&C Index $100 $119 $142 $157 $213 $234",
+      "page": 35,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "China",
+      "label": "Huatai P&C competes mainly with China-based and state-owned insurers",
+      "category": "rivals",
+      "phrase": "Huatai P&C's primary competitors are China-based insurers",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "£630M",
+      "label": "Underwriting capacity of Lloyd's Syndicate 2488 for the 2026 account year",
+      "category": "products",
+      "phrase": "has an underwriting capacity of £630 million",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "150",
+      "label": "Countries covered by the political risk and credit insurance portfolio",
+      "category": "products",
+      "phrase": "has a global portfolio spread across more than 150 countries",
+      "page": 75,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "19",
+      "label": "State insurance departments that adopted the NAIC AI model bulletin",
+      "category": "tech",
+      "phrase": "This bulletin has been adopted by nineteen (19) state insurance departments",
+      "page": 13,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.2B",
+      "label": "Capitalized software costs within $3.5B of property and equipment",
+      "category": "tech",
+      "phrase": "consisting principally of capitalized software costs of $2.2 billion",
+      "page": "F-19",
+      "section": "8",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Lloyd's syndicates"
+  ],
+  "products": [
+    "Chubb Marketplace",
+    "Chubb Tempest Re",
+    "Chubb Benefits",
+    "Workplace Solutions",
+    "Healthy Paws Pet Insurance LLC",
+    "Multiple Peril Crop Insurance (MPCI)",
+    "Rain and Hail",
+    "Chubb Agribusiness",
+    "Chubb Personal Risk Services",
+    "Syndicate 2488",
+    "Chubb Global Casualty",
+    "ESIS",
+    "Westchester",
+    "Chubb Bermuda",
+    "Chubb Life Re"
+  ],
+  "technologies": [
+    "NIST CSF",
+    "Bermuda Solvency Capital Requirement (BSCR)",
+    "Bornhuetter-Ferguson method",
+    "artificial intelligence"
+  ],
+  "brief": [
+    "Chubb earned a record $10.31B in 2025, or $25.68 per diluted share, on net premiums written of $54.84B, up 6.6%. The P&C combined ratio was 85.7% and pre-tax net investment income a record $6.5B.",
+    "Catastrophe losses from the California wildfires came to $1.47B, and North America Personal P&C income fell 27.0%. The report models a 1-in-100 year U.S. hurricane loss at $3,919M, and notes that Marsh & McLennan places 11% of gross premiums."
+  ]
+}

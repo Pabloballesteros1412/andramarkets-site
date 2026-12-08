@@ -1,0 +1,238 @@
+{
+  "findings": [
+    {
+      "value": "$7.2B",
+      "label": "Q3 2026 total net revenues, up 17% on a year earlier",
+      "category": "capital",
+      "phrase": "Total net revenues for the third quarter and first nine months",
+      "page": 7,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.9B",
+      "label": "Q3 2026 net income, up 23% on a year earlier",
+      "category": "capital",
+      "phrase": "Net income rose to $2.9 billion and $8.2 billion",
+      "page": 7,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.62",
+      "label": "Q3 2026 diluted EPS, against $1.26 a year earlier",
+      "category": "capital",
+      "phrase": "Earnings per common share (EPS) — diluted 1.62",
+      "page": 6,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "3.04%",
+      "label": "Q3 2026 net interest margin, against 2.88% a year earlier",
+      "category": "capital",
+      "phrase": "Net interest margin increased to 3.04% and 2.97%",
+      "page": 12,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+10% to 11%",
+      "label": "Expected rise in full-year 2026 GAAP expenses excluding interest",
+      "category": "capital",
+      "phrase": "expenses excluding interest for full-year 2026 will increase approximately",
+      "page": 15,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.9B",
+      "label": "Common stock repurchased in the first nine months of 2026 (40.2M shares)",
+      "category": "capital",
+      "phrase": "CSC repurchased 4.7 million and 40.2 million shares",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "8.9%",
+      "label": "Consolidated Tier 1 Leverage Ratio at Sep 30, 2026, down from 9.3%",
+      "category": "capital",
+      "phrase": "Tier 1 Leverage Ratio was 8.9% at September 30, 2026",
+      "page": 25,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$13.33T",
+      "label": "Total client assets at September 30, 2026",
+      "category": "products",
+      "phrase": "total client assets increased to $13.33 trillion at September 30",
+      "page": 6,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$190.4B",
+      "label": "Q3 2026 core net new assets, up 38% on a year earlier",
+      "category": "products",
+      "phrase": "Core net new assets were $190.4 billion in the third quarter",
+      "page": 6,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "40.3M",
+      "label": "Active brokerage accounts at Sep 30, 2026, up 6% year over year",
+      "category": "products",
+      "phrase": "active brokerage accounts grew 6% year-over-year to 40.3 million",
+      "page": 6,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+44%",
+      "label": "Q3 2026 daily average trades (10.7 million) against Q3 2025",
+      "category": "products",
+      "phrase": "DATs were 10.7 million, up 44% from",
+      "page": 6,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "May 2026",
+      "label": "Phased rollout of Schwab Crypto spot bitcoin and ether trading began",
+      "category": "products",
+      "phrase": "In May 2026, Schwab began a phased rollout",
+      "page": 8,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$72.3B",
+      "label": "Bank loans at Sep 30, 2026, up 25% year to date",
+      "category": "products",
+      "phrase": "Bank loans totaled $72.3 billion at September 30, 2026",
+      "page": 7,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$636M",
+      "label": "Price paid for Forge Global, a private market platform, on March 2, 2026",
+      "category": "stakes",
+      "phrase": "Schwab completed its acquisition of Forge Global Holdings, Inc.",
+      "page": 8,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$339M",
+      "label": "Goodwill recorded on the Forge acquisition, assigned to Investor Services",
+      "category": "stakes",
+      "phrase": "Goodwill recorded of $339 million",
+      "page": 38,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$52M",
+      "label": "Net loss attributable to Forge from March 2 to September 30, 2026",
+      "category": "stakes",
+      "phrase": "net loss attributable to the Forge acquisition",
+      "page": 38,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$633M",
+      "label": "Multi-year software license booked as capex and long-term debt",
+      "category": "tech",
+      "phrase": "a $633 million multi-year software license agreement",
+      "page": 16,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$82M",
+      "label": "Fair value of existing technology acquired with Forge, 3-year life",
+      "category": "tech",
+      "phrase": "Existing technology Replacement Cost Approach 82 3",
+      "page": 38,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "PAXOS",
+      "label": "Blockchain provider engaged as sub-custodian for Schwab Crypto",
+      "category": "tech",
+      "phrase": "CSPB has engaged Paxos Trust Company, NA (sub-custodian)",
+      "page": 8,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "CRYPTO",
+      "label": "New risk factor: crypto offer relies on a single sub-custodian",
+      "category": "risk",
+      "phrase": "Our spot cryptocurrency offer currently relies on our sub-custodian",
+      "page": 71,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Clayton Act",
+      "label": "Antitrust class suit over Ameritrade deal; settlement under appeal",
+      "category": "risk",
+      "phrase": "violated Section 7 of the Clayton Act",
+      "page": 53,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "40%",
+      "label": "Share of First Mortgage and HELOC portfolios in California",
+      "category": "risk",
+      "phrase": "of the First Mortgage and HELOC portfolios were concentrated in California",
+      "page": 44,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "−5.7%",
+      "label": "Simulated 12-month net interest revenue change if rates fall 200 bp",
+      "category": "risk",
+      "phrase": "Decrease of 200 basis points (5.7)%",
+      "page": 20,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$60B",
+      "label": "Minimum deposit balance Schwab must keep swept to TD banks",
+      "category": "risk",
+      "phrase": "maintain IDA balances above a minimum of $60 billion",
+      "page": 53,
+      "section": "I.1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Schwab Crypto",
+    "Schwab Funds",
+    "Schwab ETFs",
+    "Mutual Fund OneSource",
+    "Schwab money market funds",
+    "pledged asset lines",
+    "First Mortgages",
+    "HELOCs"
+  ],
+  "technologies": [
+    "blockchain"
+  ],
+  "brief": [
+    "Total net revenues for the third quarter of 2026 were $7.2 billion, up 17% on a year earlier, and net income was $2.9 billion, up 23%. Diluted EPS was $1.62 against $1.26, and net interest margin was 3.04% against 2.88%.",
+    "Total client assets reached $13.33 trillion at September 30, 2026, with core net new assets of $190.4 billion in the quarter. Schwab paid $636 million for Forge Global on March 2, 2026 and began a phased rollout of spot bitcoin and ether trading in May 2026."
+  ]
+}

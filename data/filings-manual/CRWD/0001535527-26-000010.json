@@ -1,0 +1,268 @@
+{
+  "findings": [
+    {
+      "value": "+22%",
+      "label": "Fiscal 2026 total revenue growth, up $858.4M to $4.81B",
+      "category": "capital",
+      "phrase": "Total revenue increased by $858.4 million, or 22%,",
+      "page": 66,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.3B",
+      "label": "Annual recurring revenue at 31 Jan 2026, up 24% on a year earlier",
+      "category": "capital",
+      "phrase": "ARR increased 24% year-over-year and grew to $5.3 billion",
+      "page": 62,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$162.5M",
+      "label": "Fiscal 2026 net loss, against a $15.2M loss in fiscal 2025",
+      "category": "capital",
+      "phrase": "We experienced net losses of $162.5 million and $15.2 million",
+      "page": 23,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "−$0.65",
+      "label": "Fiscal 2026 net loss per share, basic and diluted (−$0.06 in fiscal 2025)",
+      "category": "capital",
+      "phrase": "Basic (0.65) (0.06) 0.30",
+      "page": 83,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.6B",
+      "label": "Fiscal 2026 cash from operations, up from $1.4B in fiscal 2025",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities during fiscal 2026 was $1.6 billion",
+      "page": 70,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$302.1M",
+      "label": "Fiscal 2026 purchases of property and equipment",
+      "category": "capital",
+      "phrase": "purchases of property and equipment of $302.1 million",
+      "page": 71,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.2B",
+      "label": "Cash and cash equivalents at 31 Jan 2026, up from $4.3B",
+      "category": "capital",
+      "phrase": "we had cash and cash equivalents of $5.2 billion",
+      "page": 78,
+      "section": "7A",
+      "kind": "pos"
+    },
+    {
+      "value": "$750.0M",
+      "label": "3.00% Senior Notes outstanding, maturing February 2029",
+      "category": "capital",
+      "phrase": "$750.0 million in aggregate principal amount of 3.00% Senior Notes",
+      "page": 102,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9.0B",
+      "label": "Remaining performance obligations at 31 Jan 2026; about 51% due within 12 months",
+      "category": "capital",
+      "phrase": "allocated to remaining performance obligations was $9.0 billion",
+      "page": 113,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$109.3B",
+      "label": "Market value of stock held by non-affiliates at 31 July 2025",
+      "category": "capital",
+      "phrase": "Nasdaq Global Select Market on such date was approximately $109.3 billion",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "+$82.4M",
+      "label": "Rise in fiscal 2026 G&A costs tied to the July 19 Incident and related matters",
+      "category": "risk",
+      "phrase": "July 19 Incident and related matters of $82.4 million",
+      "page": 68,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "Delta",
+      "label": "Delta Air Lines suit over the July 19 outage; discovery ongoing",
+      "category": "risk",
+      "phrase": "Delta Airlines, Inc. (“Delta”) filed a complaint against CrowdStrike, Inc.",
+      "page": 115,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "ARR",
+      "label": "DOJ and SEC requested information on revenue recognition and ARR reporting",
+      "category": "risk",
+      "phrase": "recognition of revenue and reporting of ARR",
+      "page": 115,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "AWS",
+      "label": "Falcon platform hosted mainly on Amazon Web Services plus own colocation sites",
+      "category": "risk",
+      "phrase": "primarily Amazon Web Services, Inc., or AWS,",
+      "page": 29,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "500",
+      "label": "Roles cut under the May 2025 Strategic Plan, about 5% of the workforce",
+      "category": "risk",
+      "phrase": "a reduction of roles representing approximately 500 positions",
+      "page": 122,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "July 19",
+      "label": "Competitors approached customers and partners after the July 19 Incident",
+      "category": "rivals",
+      "phrase": "Certain of our competitors have aggressively approached our current and prospective customers",
+      "page": 22,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "82%",
+      "label": "Share of detections that were malware-free, which legacy malware-focused tools miss",
+      "category": "rivals",
+      "phrase": "observed that 82% of detections were malware-free",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "33",
+      "label": "Cloud modules now offered on the Falcon platform (32 at 31 Jan 2026)",
+      "category": "tech",
+      "phrase": "Today, we offer 33 cloud modules on our Falcon platform",
+      "page": 4,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+29%",
+      "label": "Fiscal 2026 research and development spending growth, to $1.38B",
+      "category": "tech",
+      "phrase": "Research and development expenses increased by $309.2 million, or 29%",
+      "page": 68,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "Romania",
+      "label": "International R&D centres in Romania, Israel and India",
+      "category": "tech",
+      "phrase": "including in Romania, Israel and India",
+      "page": 16,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$627.9M",
+      "label": "Cash paid for continuous-identity firm SGNL.AI, closed 20 Feb 2026",
+      "category": "stakes",
+      "phrase": "The total consideration transferred consisted of $627.9 million in cash",
+      "page": 73,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$327.4M",
+      "label": "Cash paid for browser security firm Seraphic Algorithms, closed 3 Feb 2026",
+      "category": "stakes",
+      "phrase": "consisted of $327.4 million in cash",
+      "page": 73,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$212.1M",
+      "label": "Cash paid for AI detection and response firm Pangea, September 2025",
+      "category": "stakes",
+      "phrase": "consisted of $212.1 million in cash",
+      "page": 118,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "115%",
+      "label": "Dollar-based net retention rate at 31 Jan 2026, up from 112%",
+      "category": "products",
+      "phrase": "evidenced by our 115% dollar-based net retention rate",
+      "page": 11,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "88,000",
+      "label": "Organizations using CrowdStrike at 31 Jan 2026, including MSSP end customers",
+      "category": "products",
+      "phrase": "we are trusted by more than 88,000 organizations",
+      "page": 15,
+      "section": "1",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "CrowdStrike Falcon",
+    "Falcon Complete",
+    "Falcon Complete Next-Gen MDR",
+    "Falcon Adversary OverWatch",
+    "Charlotte AI",
+    "Falcon Fusion",
+    "Falcon Insight XDR",
+    "Falcon Next-Gen SIEM",
+    "Falcon for IT",
+    "Falcon Data Protection",
+    "Falcon Foundry",
+    "Falcon Go",
+    "Falcon Discover",
+    "Falcon FileVantage",
+    "Falcon for AWS",
+    "Adaptive Shield",
+    "CrowdStrike Marketplace",
+    "CrowdStrike Store",
+    "CrowdStrike University"
+  ],
+  "technologies": [
+    "AI Security Cloud",
+    "Security Cloud",
+    "Enterprise Graph",
+    "Threat Graph",
+    "Intel Graph",
+    "Asset Graph",
+    "AI Detection and Response",
+    "Model Context Protocol",
+    "MITRE ATT&CK",
+    "AWS GovCloud",
+    "FedRAMP"
+  ],
+  "brief": [
+    "CrowdStrike's fiscal 2026 revenue grew 22% to $4.81B, with annual recurring revenue of $5.3B, up 24%. It recorded a net loss of $162.5M, against $15.2M a year earlier, and $1.6B of cash from operations.",
+    "The July 19 Incident still weighs: G&A costs tied to it rose $82.4M, Delta Air Lines' suit continues, and the DOJ and SEC requested information on revenue and ARR reporting. The company cut 500 roles and bought SGNL.AI, Seraphic Algorithms and Pangea."
+  ]
+}

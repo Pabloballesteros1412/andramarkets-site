@@ -1,0 +1,291 @@
+{
+  "findings": [
+    {
+      "value": "$21.5B",
+      "label": "Net sales in fiscal 2026 (year to June 30)",
+      "category": "capital",
+      "phrase": "Of the Company's $21.5 billion in net sales",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+8.3%",
+      "label": "Net sales growth in fiscal 2026, up $1,649M on fiscal 2025",
+      "category": "capital",
+      "phrase": "Net sales in 2026 increased by $1,649 million, or 8.3%",
+      "page": 22,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$3,648M",
+      "label": "Fiscal 2026 net income to common shareholders, vs $3,531M a year earlier",
+      "category": "capital",
+      "phrase": "Net income attributable to common shareholders 3,648 3,531 2,844",
+      "page": 34,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$28.48",
+      "label": "Fiscal 2026 diluted earnings per share, vs $27.12 in fiscal 2025",
+      "category": "capital",
+      "phrase": "Diluted 28.48 27.12 21.84",
+      "page": 34,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,364M",
+      "label": "Fiscal 2026 operating cash flow, vs $3,776M in fiscal 2025",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 4,364 3,776 3,384",
+      "page": 37,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$459M",
+      "label": "Fiscal 2026 capital expenditures, vs $435M a year earlier",
+      "category": "capital",
+      "phrase": "Capital expenditures (459) (435) (400)",
+      "page": 37,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.0B",
+      "label": "Share buybacks in fiscal 2026: 1.2 million shares",
+      "category": "capital",
+      "phrase": "1.2 million common shares for $1.0 billion during 2026",
+      "page": 26,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.00",
+      "label": "Current annual dividend per share, after 70 years of yearly increases",
+      "category": "capital",
+      "phrase": "The current annual dividend rate is $8.00 per common share.",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.75B",
+      "label": "Term loans drawn after year end to pay for the FGC acquisition",
+      "category": "capital",
+      "phrase": "borrowed the full $7.75 billion aggregate amount",
+      "page": 27,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$84M",
+      "label": "IEEPA tariff refunds booked as lower cost of sales in Q4 fiscal 2026",
+      "category": "capital",
+      "phrase": "reduction to cost of sales of $84 million",
+      "page": 22,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+14.2%",
+      "label": "Aerospace Systems sales growth in fiscal 2026 (13.4% organic)",
+      "category": "products",
+      "phrase": "Reported sales growth 14.2",
+      "page": 25,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "26.0%",
+      "label": "Aerospace Systems operating margin in fiscal 2026, vs 23.3%",
+      "category": "products",
+      "phrase": "Segment operating margin 26.0 23.3",
+      "page": 25,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "23.8%",
+      "label": "Diversified Industrial operating margin in fiscal 2026, vs 22.8%",
+      "category": "products",
+      "phrase": "Segment operating margin 23.8 22.8",
+      "page": 24,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$12.8B",
+      "label": "Order backlog at June 30, 2026, up from $11.0B a year earlier",
+      "category": "products",
+      "phrase": "Our backlog was $12.8 billion at June 30, 2026",
+      "page": 4,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,523M",
+      "label": "Commercial aerospace aftermarket revenue in fiscal 2026, vs $2,214M",
+      "category": "products",
+      "phrase": "Commercial aftermarket 2,523 2,214 1,814",
+      "page": 43,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$9.25B",
+      "label": "Cash price of Filtration Group (FGC), bought from Madison Industries Aug 2026",
+      "category": "stakes",
+      "phrase": "completed the FGC acquisition from Madison Industries",
+      "page": 28,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.55B",
+      "label": "Agreed cash price for CIRCOR Aerospace, pending regulatory approval",
+      "category": "stakes",
+      "phrase": "definitive agreement to acquire CIRCOR Aerospace for approximately $2.55 billion",
+      "page": 44,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.0B",
+      "label": "Price of Curtis Instruments, bought from Rehlko in Sept 2025",
+      "category": "stakes",
+      "phrase": "we acquired all outstanding stock of Curtis from Rehlko",
+      "page": 44,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "Bosch",
+      "label": "Bosch Rexroth named first among Diversified Industrial competitors",
+      "category": "rivals",
+      "phrase": "our primary global competitors include Bosch Rexroth AG",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Honeywell",
+      "label": "Honeywell Aerospace named among Aerospace Systems competitors",
+      "category": "rivals",
+      "phrase": "Honeywell Aerospace Inc., Moog Inc., RTX Corporation",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "36%",
+      "label": "Share of net sales from selling locations outside the U.S.",
+      "category": "risk",
+      "phrase": "approximately 36% in each of 2026, 2025 and 2024",
+      "page": 9,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$292M",
+      "label": "Top of estimated environmental liability range; $82M accrued",
+      "category": "risk",
+      "phrase": "a minimum of $82 million to a maximum of $292 million",
+      "page": 65,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "0.36",
+      "label": "Debt to debt-plus-equity ratio at June 30, 2026; covenant cap is 0.65",
+      "category": "risk",
+      "phrase": "with a ratio of 0.36 to 1.0",
+      "page": 27,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$267M",
+      "label": "Independent R&D spending in fiscal 2026, vs $240M in fiscal 2025",
+      "category": "tech",
+      "phrase": "Independent research and development costs amounted to $267 million in 2026",
+      "page": 62,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "323",
+      "label": "Manufacturing plants at June 30, 2026, in 35 states and 43 other countries",
+      "category": "tech",
+      "phrase": "the Company maintained approximately 323 manufacturing plants",
+      "page": 18,
+      "section": "2",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Bosch Rexroth AG",
+    "Copeland",
+    "Danaher Corporation",
+    "Danfoss A/S",
+    "Donaldson Company, Inc.",
+    "Emerson/ASCO",
+    "Festo SE & Co.",
+    "Freudenberg-NOK",
+    "Gates Corporation",
+    "IMI/Norgren",
+    "SMC Corporation",
+    "Swagelok Company",
+    "Trelleborg AB",
+    "Crane Co.",
+    "Eaton Corporation plc",
+    "Honeywell Aerospace Inc.",
+    "Moog Inc.",
+    "RTX Corporation",
+    "Safran S.A.",
+    "Senior plc",
+    "Triumph Group, Inc.",
+    "Woodward, Inc."
+  ],
+  "products": [
+    "Hydrogen & Natural Gas Filters",
+    "Cryogenic Valves & Fittings",
+    "Electromagnetic Interface Shielding",
+    "Electric & Hydraulic Pumps & Motors",
+    "Engine Filtration Solutions",
+    "Fluid Condition Monitoring",
+    "HVAC/R Controls & Monitoring",
+    "Power Take Offs",
+    "Structural Adhesives",
+    "Thermal Management",
+    "Avionics",
+    "Electric & Hydraulic Braking Systems",
+    "Fuel Tank Inerting Systems",
+    "Fire Detection & Suppression",
+    "Flight Control Systems",
+    "Engine Exhaust Systems & Components",
+    "Electric Power",
+    "Electromechanical Actuators",
+    "motor speed controllers"
+  ],
+  "technologies": [
+    "hydraulics",
+    "pneumatics",
+    "electromechanical",
+    "filtration",
+    "fluid & gas handling",
+    "process control",
+    "engineered materials",
+    "climate control",
+    "The Win Strategy",
+    "NIST",
+    "ISO 27001"
+  ],
+  "brief": [
+    "Parker-Hannifin's fiscal 2026 net sales were $21.5B, up 8.3%, with diluted EPS of $28.48. Aerospace Systems sales grew 14.2% at a 26.0% margin, and backlog reached $12.8B.",
+    "After year end the company bought Filtration Group for $9.25B in cash, drawing $7.75B of term loans, and it has agreed to buy CIRCOR Aerospace for $2.55B. It booked $84M of IEEPA tariff refunds."
+  ]
+}

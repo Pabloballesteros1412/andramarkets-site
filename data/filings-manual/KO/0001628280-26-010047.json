@@ -1,0 +1,280 @@
+{
+  "findings": [
+    {
+      "value": "$47,941M",
+      "label": "2025 net operating revenues, up $880M or 2% on 2024",
+      "category": "capital",
+      "phrase": "Net operating revenues were $47,941 million in 2025",
+      "page": 45,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+38%",
+      "label": "2025 operating income growth to $13,762M, after lower fairlife charges",
+      "category": "capital",
+      "phrase": "an increase of $3,770 million, or 38%",
+      "page": 48,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$13,107M",
+      "label": "2025 net income attributable to shareowners, against $10,631M in 2024",
+      "category": "capital",
+      "phrase": "Net Income Attributable to Shareowners of The Coca-Cola Company 13,107",
+      "page": 61,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.04",
+      "label": "2025 diluted net income per share, against $2.46 in 2024",
+      "category": "capital",
+      "phrase": "Diluted Net Income Per Share1 3.04",
+      "page": 61,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$7,408M",
+      "label": "2025 operating cash flow, after a $6.1B fairlife milestone payment",
+      "category": "capital",
+      "phrase": "December 31, 2025 and 2024 was $7,408 million and $6,805 million",
+      "page": 53,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.12",
+      "label": "2026 annual dividend per share, the 64th consecutive yearly increase",
+      "category": "capital",
+      "phrase": "equivalent to a full year dividend of $2.12 per share in 2026",
+      "page": 55,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.2B",
+      "label": "Expected 2026 capital expenditures",
+      "category": "capital",
+      "phrase": "expect 2026 capital expenditures to be approximately $2.2 billion",
+      "page": 52,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "−12%",
+      "label": "Currency impact on 2025 operating income, from a stronger U.S. dollar",
+      "category": "capital",
+      "phrase": "unfavorably impacted consolidated operating income by 12%",
+      "page": 49,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$14B",
+      "label": "Possible further tax and interest for 2010-2025 if the IRS case is lost",
+      "category": "risk",
+      "phrase": "could be approximately $14 billion as of December 31, 2025",
+      "page": 31,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$6.0B",
+      "label": "Tax and interest paid to the IRS for 2007-2009, refundable if the appeal wins",
+      "category": "risk",
+      "phrase": "resulting from the Tax Court’s decision is $6.0 billion",
+      "page": 31,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "10%",
+      "label": "Share of 2025 net operating revenues from a single bottler",
+      "category": "risk",
+      "phrase": "one bottler accounted for 10% of our net operating revenues",
+      "page": 18,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "15,000",
+      "label": "Asbestos claims pending against former subsidiary Aqua-Chem",
+      "category": "risk",
+      "phrase": "currently has approximately 15,000 active claims pending against it",
+      "page": 29,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "Baltimore",
+      "label": "City suing the company over plastic packaging pollution",
+      "category": "risk",
+      "phrase": "the Mayor and City Council of Baltimore filed a lawsuit",
+      "page": 31,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$1,952M",
+      "label": "Gain on selling the whole stake in Coke Consolidated in 2025",
+      "category": "stakes",
+      "phrase": "The Company recognized a gain of $1,952 million related to the sale",
+      "page": 50,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "40%",
+      "label": "Stake in India bottling sold to a local partner for about $1.3B",
+      "category": "stakes",
+      "phrase": "we sold a 40% noncontrolling interest in our bottling operations in India",
+      "page": 71,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,274M",
+      "label": "Charge on Africa bottling held for sale to CCHBC",
+      "category": "stakes",
+      "phrase": "which resulted in an impairment charge of $1,274 million",
+      "page": 74,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$15,659M",
+      "label": "Market value of the 21% Monster stake, carried at $5,593M",
+      "category": "stakes",
+      "phrase": "Monster Beverage Corporation 15,659 5,593 10,066",
+      "page": 86,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "PepsiCo",
+      "label": "Named as a primary competitor in many countries",
+      "category": "rivals",
+      "phrase": "PepsiCo, Inc. is a primary competitor",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Nestlé",
+      "label": "First of nine other significant competitors named",
+      "category": "rivals",
+      "phrase": "Other significant competitors include, but are not limited to, Nestlé S.A.,",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$960M",
+      "label": "BodyArmor trademark impairment, citing an intensifying competitive environment",
+      "category": "rivals",
+      "phrase": "an intensifying competitive environment",
+      "page": 41,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "33.8B",
+      "label": "Unit cases sold by the Coca-Cola system in 2025, against 33.7B in 2024",
+      "category": "products",
+      "phrase": "The Coca-Cola system sold 33.8 billion and 33.7 billion unit cases",
+      "page": 45,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "40.8%",
+      "label": "North America's share of 2025 net operating revenues",
+      "category": "products",
+      "phrase": "North America 40.8 40.1",
+      "page": 47,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "−4%",
+      "label": "2025 unit case volume change in Mexico",
+      "category": "products",
+      "phrase": "offset by a decline of 4% in Mexico",
+      "page": 45,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "1,379",
+      "label": "Leased Costa retail stores, all in the EMEA segment",
+      "category": "tech",
+      "phrase": "EMEA 6 — 2 — — 7 — 1,379",
+      "page": 28,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "China",
+      "label": "Sucralose, a critical raw material, is bought mainly in the U.S. and China",
+      "category": "tech",
+      "phrase": "We purchase sucralose, which we consider a critical raw material",
+      "page": 8,
+      "section": "1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "PepsiCo, Inc.",
+    "Nestlé S.A.",
+    "Keurig Dr Pepper Inc.",
+    "Danone S.A.",
+    "Suntory Beverage & Food Limited",
+    "Anheuser-Busch InBev",
+    "Kirin Holdings",
+    "Heineken N.V.",
+    "Diageo plc",
+    "Red Bull GmbH"
+  ],
+  "products": [
+    "Coca-Cola",
+    "Sprite",
+    "Coca-Cola Zero Sugar",
+    "Fanta",
+    "Diet Coke/Coca-Cola Light",
+    "Fresca",
+    "Schweppes",
+    "Thums Up",
+    "Aquarius",
+    "BODYARMOR",
+    "Ciel",
+    "Costa",
+    "Dasani",
+    "Fuze Tea",
+    "Georgia",
+    "glacéau smartwater",
+    "glacéau vitaminwater",
+    "Gold Peak",
+    "Powerade",
+    "Topo Chico",
+    "Core Power",
+    "fairlife",
+    "innocent",
+    "Minute Maid",
+    "Simply"
+  ],
+  "technologies": [
+    "Coca-Cola Freestyle",
+    "bio-based PET",
+    "recycled PET",
+    "Thrive Opportunity Marketplace",
+    "National Institute of Standards and Technology Cybersecurity Framework",
+    "artificial intelligence"
+  ],
+  "brief": [
+    "Coca-Cola's 2025 net operating revenues were $47,941M, up 2%, and operating income grew 38% to $13,762M. Unit case volume was 33.8B, almost flat, and a stronger dollar took 12% off operating income.",
+    "The IRS dispute remains the largest open item: $6.0B already paid for 2007-2009 and a possible $14B more for 2010-2025 if the case is lost. The company also took a $960M impairment on the BodyArmor trademark and is selling bottling stakes in India and Africa."
+  ]
+}

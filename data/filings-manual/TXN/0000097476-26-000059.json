@@ -1,0 +1,252 @@
+{
+  "findings": [
+    {
+      "value": "$1.48B",
+      "label": "Spent on buybacks in 2025, 8.5 million shares repurchased",
+      "category": "capital",
+      "phrase": "We used $1.48 billion to repurchase 8.5 million shares",
+      "page": 22,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$17.68B",
+      "label": "2025 revenue, up $2.04B on 2024",
+      "category": "capital",
+      "phrase": "Revenue of $17.68 billion increased $2.04 billion",
+      "page": 21,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+13.0%",
+      "label": "Revenue growth in 2025 over 2024",
+      "category": "capital",
+      "phrase": "or 13.0%, due to higher revenue from increased demand",
+      "page": 21,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "57.0%",
+      "label": "2025 gross margin, down from 58.1% in 2024",
+      "category": "capital",
+      "phrase": "gross profit decreased to 57.0% from 58.1%",
+      "page": 21,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$6.02B",
+      "label": "2025 operating profit, 34.1% of revenue",
+      "category": "capital",
+      "phrase": "Operating profit was $6.02 billion, or 34.1% of revenue",
+      "page": 21,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.45",
+      "label": "2025 diluted EPS, against $5.20 in 2024",
+      "category": "capital",
+      "phrase": "EPS was $5.45 compared with $5.20.",
+      "page": 21,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.94B",
+      "label": "2025 free cash flow, 16.6% of revenue",
+      "category": "capital",
+      "phrase": "Free cash flow was $2.94 billion and represented 16.6% of revenue.",
+      "page": 20,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2B-$3B",
+      "label": "Expected capital expenditures in 2026, after $4.55B in 2025",
+      "category": "capital",
+      "phrase": "expecting to spend about $2 billion to $3 billion in 2026",
+      "page": 22,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.88B",
+      "label": "Total cash and short-term investments at end of 2025, down $2.70B",
+      "category": "capital",
+      "phrase": "was $4.88 billion, a decrease of $2.70 billion",
+      "page": 22,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$14.05B",
+      "label": "Carrying value of long-term debt incl. current portion, end of 2025",
+      "category": "capital",
+      "phrase": "including the current portion, was $14.05 billion",
+      "page": 45,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "20%",
+      "label": "Share of 2025 revenue from customers headquartered in China",
+      "category": "risk",
+      "phrase": "headquartered in China represented about 20% of our revenue",
+      "page": 9,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "50%",
+      "label": "Share of 2025 revenue from products shipped into China",
+      "category": "risk",
+      "phrase": "products shipped into China represented about 50% of our revenue",
+      "page": 9,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "12%",
+      "label": "Revenue share of one end customer in 2025 and 2024",
+      "category": "risk",
+      "phrase": "One of our end customers accounted for 12% of revenue",
+      "page": 34,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7.5B",
+      "label": "Enterprise value of the agreed all-cash Silicon Labs acquisition",
+      "category": "stakes",
+      "phrase": "representing a total enterprise value of approximately $7.5 billion",
+      "page": 23,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$231.00",
+      "label": "Cash per Silicon Labs share; closing expected in first half of 2027",
+      "category": "stakes",
+      "phrase": "acquire Silicon Labs for $231.00 per share in an all-cash transaction",
+      "page": 57,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.6B",
+      "label": "CHIPS Act direct funding available for three 300mm fabs",
+      "category": "stakes",
+      "phrase": "receive direct funding of up to $1.6 billion",
+      "page": 37,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$14.01B",
+      "label": "Analog segment revenue in 2025, about 79% of total",
+      "category": "products",
+      "phrase": "Our Analog segment generated $14.01 billion of revenue in 2025.",
+      "page": 3,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.70B",
+      "label": "Embedded Processing segment revenue in 2025",
+      "category": "products",
+      "phrase": "Our Embedded Processing segment generated $2.70 billion of revenue",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "−14%",
+      "label": "Change in Embedded Processing operating profit, 2025 on 2024",
+      "category": "products",
+      "phrase": "Operating profit 304 352 (14)",
+      "page": 21,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "9%",
+      "label": "Data center share of 2025 revenue",
+      "category": "products",
+      "phrase": "(9% of TI revenue) Data center networking",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "40%",
+      "label": "Cost saving of a chip on a 300mm wafer versus a 200mm wafer",
+      "category": "tech",
+      "phrase": "costs about 40% less than an unpackaged chip",
+      "page": 6,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "300mm",
+      "label": "New 300mm fabs ramping in Richardson, Sherman and Lehi",
+      "category": "tech",
+      "phrase": "newest 300mm wafer fabs in Richardson and Sherman, Texas,",
+      "page": 7,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "150mm",
+      "label": "Planned closure of the last two factories with 150mm production",
+      "category": "tech",
+      "phrase": "two remaining factories with 150mm production",
+      "page": 21,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "ASIA",
+      "label": "Competition includes emerging companies, particularly in Asia",
+      "category": "rivals",
+      "phrase": "Our competitors also include emerging companies, particularly in Asia.",
+      "page": 5,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "CHINA",
+      "label": "China promoting its domestic chip industry may raise competition",
+      "category": "rivals",
+      "phrase": "China actively promoting and reshaping its domestic semiconductor industry",
+      "page": 9,
+      "section": "1A",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "DLP",
+    "TI.com",
+    "Power",
+    "Signal Chain",
+    "microcontrollers",
+    "processors",
+    "wireless connectivity",
+    "radar",
+    "calculators",
+    "ASICs"
+  ],
+  "technologies": [
+    "300mm",
+    "200mm",
+    "150mm",
+    "LFAB"
+  ],
+  "brief": [
+    "Texas Instruments reported 2025 revenue of $17.68 billion, up 13.0% on 2024, with gross margin of 57.0% against 58.1%. Operating profit was $6.02 billion, 34.1% of revenue, and diluted EPS was $5.45 against $5.20.",
+    "Free cash flow was $2.94 billion, and capital expenditures of $2B-$3B are expected in 2026, after $4.55 billion in 2025. The company agreed to buy Silicon Labs in an all-cash deal with an enterprise value of $7.5 billion. Customers headquartered in China supplied 20% of revenue."
+  ]
+}

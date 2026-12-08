@@ -1,0 +1,233 @@
+{
+  "findings": [
+    {
+      "value": "$3,715,777K",
+      "label": "Q3 2026 total revenues, up from $2,685,692K a year earlier",
+      "category": "capital",
+      "phrase": "Total revenues 3,715,777 2,685,692 10,612,289 7,657,023",
+      "page": 4,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "+47%",
+      "label": "Q3 2026 net income change on Q3 2025 ($414.8M vs $282.2M)",
+      "category": "capital",
+      "phrase": "Net income (loss) 414,823 282,186 132,637 47 1,630,122 844,070 786,052 93",
+      "page": 45,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$0.54",
+      "label": "Q3 2026 diluted EPS attributable to common stockholders, vs $0.41",
+      "category": "capital",
+      "phrase": "Net income (loss) attributable to common stockholders(2) 0.54 0.41 2.16 1.26",
+      "page": 4,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.42",
+      "label": "Q3 2026 FFO per diluted share, up 18% from $1.20",
+      "category": "capital",
+      "phrase": "FFO 1.42 1.20 0.22 18 4.33 3.61 0.72 20",
+      "page": 45,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,676,688K",
+      "label": "Operating cash flow, nine months 2026, vs $2,227,348K in 2025",
+      "category": "capital",
+      "phrase": "Net cash provided from (used in) operating activities 2,676,688 2,227,348",
+      "page": 8,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,274,910K",
+      "label": "Cash at 30 Sep 2026, down from $5,033,678K at end of 2025",
+      "category": "capital",
+      "phrase": "Cash and cash equivalents 2,274,910 5,033,678",
+      "page": 3,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7,555,540K",
+      "label": "Gross proceeds from 34.6M shares sold under the ATM programs in nine months",
+      "category": "capital",
+      "phrase": "generating gross proceeds of approximately $7,555,540,000",
+      "page": 37,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3,016,221K",
+      "label": "Debt principal due in 2027, including Canadian term loans",
+      "category": "capital",
+      "phrase": "2027(5,6) 2,644,606 370,028 1,587 3,016,221",
+      "page": 19,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.85",
+      "label": "Quarterly cash dividend declared for Q3 2026, the 222nd in a row",
+      "category": "capital",
+      "phrase": "2026 of $0.85 per share",
+      "page": 38,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "26%",
+      "label": "Net debt to book capitalization at 30 Sep 2026",
+      "category": "capital",
+      "phrase": "Net debt to book capitalization ratio 26% 25% 23%",
+      "page": 39,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,951,181K",
+      "label": "Purchase price of Amica Senior Lifestyles' 34 Canadian communities (April 2026)",
+      "category": "stakes",
+      "phrase": "for a total purchase price of $2,951,181,000",
+      "page": 10,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$6,851,721K",
+      "label": "Total consideration for Barchester Healthcare acquisition (Oct 2025)",
+      "category": "stakes",
+      "phrase": "net of cash acquired, was $6,851,721,000",
+      "page": 10,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7.2B",
+      "label": "Agreed sale of 319 Outpatient Medical properties; 315 disposed so far",
+      "category": "stakes",
+      "phrase": "Outpatient Medical properties for approximately $7.2 billion",
+      "page": 13,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$591,031K",
+      "label": "Gain on 74 Outpatient Medical properties sold in nine months 2026",
+      "category": "stakes",
+      "phrase": "with an aggregate gain on real estate dispositions of $591,031,000",
+      "page": 13,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$7B",
+      "label": "Seniors housing acquisitions closed or expected to close by end of 2026",
+      "category": "stakes",
+      "phrase": "approximately $7 billion of seniors housing acquisitions",
+      "page": 11,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.6B",
+      "label": "62-property U.S. portfolio under contract, to be triple-net leased",
+      "category": "stakes",
+      "phrase": "that we are under contract to acquire for approximately $2.6 billion",
+      "page": 11,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "11%",
+      "label": "Share of nine-month NOI from Barchester, the largest relationship",
+      "category": "risk",
+      "phrase": "Barchester 283 444,665 11%",
+      "page": 18,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "25%",
+      "label": "Share of Q3 2026 NOI from the United Kingdom, up from 13% a year earlier",
+      "category": "risk",
+      "phrase": "United Kingdom 25% 24% 25% 22% 13% 13% 12%",
+      "page": 40,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$39,934K",
+      "label": "Added annual interest expense from a 1% rise in rates on variable debt",
+      "category": "risk",
+      "phrase": "increased annual interest expense of $39,934,000",
+      "page": 63,
+      "section": "I.3",
+      "kind": "neg"
+    },
+    {
+      "value": "$64,052K",
+      "label": "Impairment charges on 25 properties in nine months 2026",
+      "category": "risk",
+      "phrase": "we recorded impairment charges of $64,052,000",
+      "page": 13,
+      "section": "",
+      "kind": "neg"
+    },
+    {
+      "value": "88.3%",
+      "label": "Seniors Housing Operating average occupancy, Q3 2026 (86.8% a year earlier)",
+      "category": "products",
+      "phrase": "2026 87.3 87.6 88.3",
+      "page": 46,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+20.5%",
+      "label": "Q3 2026 same-store NOI growth in Seniors Housing Operating",
+      "category": "products",
+      "phrase": "SSNOI (1) 599,339 497,212 102,127 20.5 1,584,881 1,319,978 264,903 20.1",
+      "page": 46,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+59%",
+      "label": "Q3 2026 Seniors Housing Operating NOI change on Q3 2025",
+      "category": "products",
+      "phrase": "NOI (1) 897,742 564,403 333,339 59 2,526,186 1,581,928 944,258 60",
+      "page": 46,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$701,878K",
+      "label": "Further funding committed to complete construction in progress",
+      "category": "tech",
+      "phrase": "committed to providing additional funds of approximately $701,878,000",
+      "page": 23,
+      "section": "",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Seniors Housing Operating",
+    "Triple-net",
+    "Outpatient Medical",
+    "Seniors Housing Fund I LP",
+    "Seniors Housing Debt Fund"
+  ],
+  "technologies": [],
+  "brief": [
+    "Total revenues for the third quarter of 2026 were $3,715,777 thousand, up from $2,685,692 thousand a year earlier, and net income rose 47%. Diluted EPS was $0.54 against $0.41, and FFO per diluted share rose 18% to $1.42 from $1.20.",
+    "Seniors Housing Operating same-store NOI grew 20.5%, with average occupancy of 88.3%. Cash fell to $2,274,910 thousand from $5,033,678 thousand at the end of 2025, while ATM share sales raised $7,555,540 thousand in nine months. The United Kingdom supplied 25% of NOI, up from 13%."
+  ]
+}

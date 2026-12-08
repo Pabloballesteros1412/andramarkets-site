@@ -1,0 +1,1002 @@
+{
+ "companies": [
+  {
+   "ticker": "AAPL",
+   "cik": 320193,
+   "name": "Apple Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 1
+  },
+  {
+   "ticker": "NVDA",
+   "cik": 1045810,
+   "name": "NVIDIA CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 2
+  },
+  {
+   "ticker": "MSFT",
+   "cik": 789019,
+   "name": "MICROSOFT CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 3
+  },
+  {
+   "ticker": "AMZN",
+   "cik": 1018724,
+   "name": "AMAZON COM INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 4
+  },
+  {
+   "ticker": "GOOGL",
+   "cik": 1652044,
+   "name": "Alphabet Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 5
+  },
+  {
+   "ticker": "AVGO",
+   "cik": 1730168,
+   "name": "Broadcom Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 6
+  },
+  {
+   "ticker": "META",
+   "cik": 1326801,
+   "name": "Meta Platforms, Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 7
+  },
+  {
+   "ticker": "TSLA",
+   "cik": 1318605,
+   "name": "Tesla, Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 8
+  },
+  {
+   "ticker": "LLY",
+   "cik": 59478,
+   "name": "ELI LILLY & Co",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 9
+  },
+  {
+   "ticker": "BRK-B",
+   "cik": 1067983,
+   "name": "BERKSHIRE HATHAWAY INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 10
+  },
+  {
+   "ticker": "JPM",
+   "cik": 19617,
+   "name": "JPMORGAN CHASE & CO",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 11
+  },
+  {
+   "ticker": "MU",
+   "cik": 723125,
+   "name": "MICRON TECHNOLOGY INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 12
+  },
+  {
+   "ticker": "AMD",
+   "cik": 2488,
+   "name": "ADVANCED MICRO DEVICES INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 13
+  },
+  {
+   "ticker": "V",
+   "cik": 1403161,
+   "name": "VISA INC.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 14
+  },
+  {
+   "ticker": "XOM",
+   "cik": 2115436,
+   "name": "ExxonMobil Holdings Corp",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 15
+  },
+  {
+   "ticker": "JNJ",
+   "cik": 200406,
+   "name": "JOHNSON & JOHNSON",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 16
+  },
+  {
+   "ticker": "WMT",
+   "cik": 104169,
+   "name": "Walmart Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 17
+  },
+  {
+   "ticker": "MA",
+   "cik": 1141391,
+   "name": "Mastercard Inc",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 18
+  },
+  {
+   "ticker": "ABBV",
+   "cik": 1551152,
+   "name": "AbbVie Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 19
+  },
+  {
+   "ticker": "COST",
+   "cik": 909832,
+   "name": "COSTCO WHOLESALE CORP /NEW",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 20
+  },
+  {
+   "ticker": "CVX",
+   "cik": 93410,
+   "name": "CHEVRON CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 21
+  },
+  {
+   "ticker": "PLTR",
+   "cik": 1321655,
+   "name": "Palantir Technologies Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 22
+  },
+  {
+   "ticker": "PG",
+   "cik": 80424,
+   "name": "PROCTER & GAMBLE Co",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 23
+  },
+  {
+   "ticker": "CSCO",
+   "cik": 858877,
+   "name": "CISCO SYSTEMS, INC.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 24
+  },
+  {
+   "ticker": "KO",
+   "cik": 21344,
+   "name": "COCA COLA CO",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 25
+  },
+  {
+   "ticker": "HD",
+   "cik": 354950,
+   "name": "HOME DEPOT, INC.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 26
+  },
+  {
+   "ticker": "MRK",
+   "cik": 310158,
+   "name": "Merck & Co., Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 27
+  },
+  {
+   "ticker": "GE",
+   "cik": 40545,
+   "name": "GENERAL ELECTRIC CO",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 28
+  },
+  {
+   "ticker": "PANW",
+   "cik": 1327567,
+   "name": "Palo Alto Networks Inc",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 29
+  },
+  {
+   "ticker": "UNH",
+   "cik": 731766,
+   "name": "UNITEDHEALTH GROUP INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 30
+  },
+  {
+   "ticker": "BAC",
+   "cik": 70858,
+   "name": "BANK OF AMERICA CORP /DE/",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 31
+  },
+  {
+   "ticker": "INTC",
+   "cik": 50863,
+   "name": "INTEL CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 32
+  },
+  {
+   "ticker": "PM",
+   "cik": 1413329,
+   "name": "Philip Morris International Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 33
+  },
+  {
+   "ticker": "RTX",
+   "cik": 101829,
+   "name": "RTX Corp",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 34
+  },
+  {
+   "ticker": "CAT",
+   "cik": 18230,
+   "name": "CATERPILLAR INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 35
+  },
+  {
+   "ticker": "AMAT",
+   "cik": 6951,
+   "name": "APPLIED MATERIALS INC /DE",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 36
+  },
+  {
+   "ticker": "AMGN",
+   "cik": 318154,
+   "name": "AMGEN INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 37
+  },
+  {
+   "ticker": "TXN",
+   "cik": 97476,
+   "name": "TEXAS INSTRUMENTS INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 38
+  },
+  {
+   "ticker": "TMO",
+   "cik": 97745,
+   "name": "THERMO FISHER SCIENTIFIC INC.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 39
+  },
+  {
+   "ticker": "NFLX",
+   "cik": 1065280,
+   "name": "NETFLIX INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 40
+  },
+  {
+   "ticker": "LRCX",
+   "cik": 707549,
+   "name": "LAM RESEARCH CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 41
+  },
+  {
+   "ticker": "WFC",
+   "cik": 72971,
+   "name": "WELLS FARGO & COMPANY/MN",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 42
+  },
+  {
+   "ticker": "GS",
+   "cik": 886982,
+   "name": "GOLDMAN SACHS GROUP INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 43
+  },
+  {
+   "ticker": "CRWD",
+   "cik": 1535527,
+   "name": "CrowdStrike Holdings, Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 44
+  },
+  {
+   "ticker": "LIN",
+   "cik": 1707925,
+   "name": "LINDE PLC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 45
+  },
+  {
+   "ticker": "IBM",
+   "cik": 51143,
+   "name": "INTERNATIONAL BUSINESS MACHINES CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 46
+  },
+  {
+   "ticker": "DIS",
+   "cik": 1744489,
+   "name": "Walt Disney Co",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 47
+  },
+  {
+   "ticker": "GEV",
+   "cik": 1996810,
+   "name": "GE Vernova Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 48
+  },
+  {
+   "ticker": "GILD",
+   "cik": 882095,
+   "name": "GILEAD SCIENCES, INC.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 49
+  },
+  {
+   "ticker": "ORCL",
+   "cik": 1341439,
+   "name": "ORACLE CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 50
+  },
+  {
+   "ticker": "MS",
+   "cik": 895421,
+   "name": "MORGAN STANLEY",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 51
+  },
+  {
+   "ticker": "ANET",
+   "cik": 1596532,
+   "name": "Arista Networks, Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 52
+  },
+  {
+   "ticker": "APH",
+   "cik": 820313,
+   "name": "AMPHENOL CORP /DE/",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 53
+  },
+  {
+   "ticker": "C",
+   "cik": 831001,
+   "name": "CITIGROUP INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 54
+  },
+  {
+   "ticker": "VZ",
+   "cik": 732712,
+   "name": "VERIZON COMMUNICATIONS INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 55
+  },
+  {
+   "ticker": "MCD",
+   "cik": 63908,
+   "name": "MCDONALDS CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 56
+  },
+  {
+   "ticker": "PEP",
+   "cik": 77476,
+   "name": "PEPSICO INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 57
+  },
+  {
+   "ticker": "KLAC",
+   "cik": 319201,
+   "name": "KLA CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 58
+  },
+  {
+   "ticker": "ABT",
+   "cik": 1800,
+   "name": "ABBOTT LABORATORIES",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 59
+  },
+  {
+   "ticker": "NEE",
+   "cik": 753308,
+   "name": "NEXTERA ENERGY INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 60
+  },
+  {
+   "ticker": "UNP",
+   "cik": 100885,
+   "name": "UNION PACIFIC CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 61
+  },
+  {
+   "ticker": "QCOM",
+   "cik": 804328,
+   "name": "QUALCOMM INC/DE",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 62
+  },
+  {
+   "ticker": "WELL",
+   "cik": 766704,
+   "name": "WELLTOWER INC.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 63
+  },
+  {
+   "ticker": "ADI",
+   "cik": 6281,
+   "name": "ANALOG DEVICES INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 64
+  },
+  {
+   "ticker": "COP",
+   "cik": 1163165,
+   "name": "CONOCOPHILLIPS",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 65
+  },
+  {
+   "ticker": "AXP",
+   "cik": 4962,
+   "name": "AMERICAN EXPRESS CO",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 66
+  },
+  {
+   "ticker": "BLK",
+   "cik": 2012383,
+   "name": "BlackRock, Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 67
+  },
+  {
+   "ticker": "PFE",
+   "cik": 78003,
+   "name": "PFIZER INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 68
+  },
+  {
+   "ticker": "DE",
+   "cik": 315189,
+   "name": "DEERE & CO",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 69
+  },
+  {
+   "ticker": "T",
+   "cik": 732717,
+   "name": "AT&T INC.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 70
+  },
+  {
+   "ticker": "CRM",
+   "cik": 1108524,
+   "name": "Salesforce, Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 71
+  },
+  {
+   "ticker": "TJX",
+   "cik": 109198,
+   "name": "TJX COMPANIES INC /DE/",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 72
+  },
+  {
+   "ticker": "SCHW",
+   "cik": 316709,
+   "name": "SCHWAB CHARLES CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 73
+  },
+  {
+   "ticker": "ISRG",
+   "cik": 1035267,
+   "name": "INTUITIVE SURGICAL INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 74
+  },
+  {
+   "ticker": "ACN",
+   "cik": 1467373,
+   "name": "Accenture plc",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 75
+  },
+  {
+   "ticker": "DHR",
+   "cik": 313616,
+   "name": "DANAHER CORP /DE/",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 76
+  },
+  {
+   "ticker": "SPGI",
+   "cik": 64040,
+   "name": "S&P Global Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 77
+  },
+  {
+   "ticker": "VRTX",
+   "cik": 875320,
+   "name": "VERTEX PHARMACEUTICALS INC / MA",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 78
+  },
+  {
+   "ticker": "BA",
+   "cik": 12927,
+   "name": "BOEING CO",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 79
+  },
+  {
+   "ticker": "ETN",
+   "cik": 1551182,
+   "name": "Eaton Corp plc",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 80
+  },
+  {
+   "ticker": "UBER",
+   "cik": 1543151,
+   "name": "Uber Technologies, Inc",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 81
+  },
+  {
+   "ticker": "MRVL",
+   "cik": 1835632,
+   "name": "Marvell Technology, Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 82
+  },
+  {
+   "ticker": "PGR",
+   "cik": 80661,
+   "name": "PROGRESSIVE CORP/OH/",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 83
+  },
+  {
+   "ticker": "LOW",
+   "cik": 60667,
+   "name": "LOWES COMPANIES INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 84
+  },
+  {
+   "ticker": "CB",
+   "cik": 896159,
+   "name": "Chubb Ltd",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 85
+  },
+  {
+   "ticker": "STX",
+   "cik": 1137789,
+   "name": "Seagate Technology Holdings plc",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 86
+  },
+  {
+   "ticker": "MO",
+   "cik": 764180,
+   "name": "ALTRIA GROUP, INC.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 87
+  },
+  {
+   "ticker": "BMY",
+   "cik": 14272,
+   "name": "BRISTOL MYERS SQUIBB CO",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 88
+  },
+  {
+   "ticker": "ADP",
+   "cik": 8670,
+   "name": "AUTOMATIC DATA PROCESSING INC",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 89
+  },
+  {
+   "ticker": "SBUX",
+   "cik": 829224,
+   "name": "STARBUCKS CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 90
+  },
+  {
+   "ticker": "LMT",
+   "cik": 936468,
+   "name": "LOCKHEED MARTIN CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 91
+  },
+  {
+   "ticker": "MCK",
+   "cik": 927653,
+   "name": "MCKESSON CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 92
+  },
+  {
+   "ticker": "PLD",
+   "cik": 1045609,
+   "name": "Prologis, Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 93
+  },
+  {
+   "ticker": "PH",
+   "cik": 76334,
+   "name": "Parker-Hannifin Corp",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 94
+  },
+  {
+   "ticker": "WDC",
+   "cik": 106040,
+   "name": "WESTERN DIGITAL CORP",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 95
+  },
+  {
+   "ticker": "CME",
+   "cik": 1156375,
+   "name": "CME GROUP INC.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 96
+  },
+  {
+   "ticker": "MDT",
+   "cik": 1613103,
+   "name": "Medtronic plc",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 97
+  },
+  {
+   "ticker": "APP",
+   "cik": 1751008,
+   "name": "AppLovin Corp",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 98
+  },
+  {
+   "ticker": "NEM",
+   "cik": 1164727,
+   "name": "NEWMONT Corp /DE/",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 99
+  },
+  {
+   "ticker": "BKNG",
+   "cik": 1075531,
+   "name": "Booking Holdings Inc.",
+   "kind": "company",
+   "group": "sp500",
+   "rank": 100
+  },
+  {
+   "ticker": "TSM",
+   "cik": 1046179,
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "kind": "company",
+   "group": "foreign"
+  },
+  {
+   "ticker": "ASML",
+   "cik": 937966,
+   "name": "ASML HOLDING NV",
+   "kind": "company",
+   "group": "foreign"
+  },
+  {
+   "ticker": "TM",
+   "cik": 1094517,
+   "name": "TOYOTA MOTOR CORP/",
+   "kind": "company",
+   "group": "foreign"
+  },
+  {
+   "ticker": "NVO",
+   "cik": 353278,
+   "name": "NOVO NORDISK A S",
+   "kind": "company",
+   "group": "foreign"
+  },
+  {
+   "ticker": "SAP",
+   "cik": 1000184,
+   "name": "SAP SE",
+   "kind": "company",
+   "group": "foreign"
+  },
+  {
+   "ticker": "SHEL",
+   "cik": 1306965,
+   "name": "Shell plc",
+   "kind": "company",
+   "group": "foreign"
+  },
+  {
+   "ticker": "SONY",
+   "cik": 313838,
+   "name": "Sony Group Corp",
+   "kind": "company",
+   "group": "foreign"
+  },
+  {
+   "ticker": "BABA",
+   "cik": 1577552,
+   "name": "Alibaba Group Holding Ltd",
+   "kind": "company",
+   "group": "foreign"
+  }
+ ],
+ "funds": [
+  {
+   "ticker": "F1067983",
+   "cik": 1067983,
+   "name": "Berkshire Hathaway",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F2012383",
+   "cik": 2012383,
+   "name": "BlackRock",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F93751",
+   "cik": 93751,
+   "name": "State Street",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1350694",
+   "cik": 1350694,
+   "name": "Bridgewater Associates",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1037389",
+   "cik": 1037389,
+   "name": "Renaissance Technologies",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1423053",
+   "cik": 1423053,
+   "name": "Citadel Advisors",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1009207",
+   "cik": 1009207,
+   "name": "D. E. Shaw",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1029160",
+   "cik": 1029160,
+   "name": "Soros Fund Management",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1336528",
+   "cik": 1336528,
+   "name": "Pershing Square",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1656456",
+   "cik": 1656456,
+   "name": "Appaloosa",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1040273",
+   "cik": 1040273,
+   "name": "Third Point",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1167483",
+   "cik": 1167483,
+   "name": "Tiger Global",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1536411",
+   "cik": 1536411,
+   "name": "Duquesne Family Office",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1061768",
+   "cik": 1061768,
+   "name": "Baupost Group",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1791786",
+   "cik": 1791786,
+   "name": "Elliott Investment Management",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1135730",
+   "cik": 1135730,
+   "name": "Coatue Management",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1103804",
+   "cik": 1103804,
+   "name": "Viking Global Investors",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F1697748",
+   "cik": 1697748,
+   "name": "ARK Investment Management",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F2100119",
+   "cik": 2100119,
+   "name": "Vanguard Capital Management",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F2100121",
+   "cik": 2100121,
+   "name": "Vanguard Portfolio Management",
+   "kind": "fund",
+   "group": "13f"
+  }
+ ]
+}

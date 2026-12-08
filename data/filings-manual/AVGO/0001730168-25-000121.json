@@ -1,0 +1,265 @@
+{
+  "findings": [
+    {
+      "value": "$63,887M",
+      "label": "FY2025 net revenue, up 24% from $51,574M in FY2024",
+      "category": "capital",
+      "phrase": "Total net revenue 63,887 51,574 12,313 24",
+      "page": 40,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+89%",
+      "label": "FY2025 operating income of $25,484M, up from $13,463M",
+      "category": "capital",
+      "phrase": "Total operating income 25,484 13,463 12,021 89",
+      "page": 41,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "68%",
+      "label": "FY2025 gross margin as a share of revenue (63% in FY2024)",
+      "category": "capital",
+      "phrase": "gross margin was 68% and 63% of net revenue",
+      "page": 40,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$27,537M",
+      "label": "Cash generated from operations in FY2025",
+      "category": "capital",
+      "phrase": "We generated $27,537 million of cash from operations",
+      "page": 34,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$11,142M",
+      "label": "Cash dividends paid in FY2025 ($2.36 a share)",
+      "category": "capital",
+      "phrase": "We paid $11,142 million in cash dividends",
+      "page": 34,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$67,120M",
+      "label": "Total indebtedness at 2 Nov 2025",
+      "category": "capital",
+      "phrase": "the aggregate indebtedness was $67,120 million",
+      "page": 27,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7,550M",
+      "label": "Buyback authorisation left at year end, of a $10B programme",
+      "category": "capital",
+      "phrase": "with a $7,550 million remaining authorized amount",
+      "page": 43,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "+22%",
+      "label": "FY2025 semiconductor solutions revenue, to $36,858M",
+      "category": "products",
+      "phrase": "Semiconductor solutions 36,858 30,096 6,762 22",
+      "page": 40,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+26%",
+      "label": "FY2025 infrastructure software revenue, to $27,029M",
+      "category": "products",
+      "phrase": "Infrastructure software 27,029 21,478 5,551 26",
+      "page": 40,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "VCF",
+      "label": "VMware Cloud Foundation demand drove the software revenue rise",
+      "category": "products",
+      "phrase": "strong demand for our VCF product",
+      "page": 40,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$7,800M",
+      "label": "Upfront software license revenue counted in FY2025 product revenue",
+      "category": "products",
+      "phrase": "upfront license revenue of $7,800 million",
+      "page": 39,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "32%",
+      "label": "Share of FY2025 revenue from one distributor customer (28% in FY2024)",
+      "category": "risk",
+      "phrase": "accounted for 32% and 28% of our net revenue",
+      "page": 39,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "40%",
+      "label": "Share of FY2025 revenue from the top five end customers",
+      "category": "risk",
+      "phrase": "approximately 40% of our net revenue for fiscal year 2025",
+      "page": 15,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "17%",
+      "label": "Share of FY2025 revenue shipped to China incl. Hong Kong (20% in FY2024)",
+      "category": "risk",
+      "phrase": "17% and 20%, respectively, of our net revenue",
+      "page": 39,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "95%",
+      "label": "Share of outsourced wafers made by TSMC in FY2025",
+      "category": "risk",
+      "phrase": "approximately 95% of the wafers manufactured by our CMs",
+      "page": 16,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "RACKS",
+      "label": "Selling or leasing AI racks is likely to lower future gross margin",
+      "category": "risk",
+      "phrase": "compress or lower future gross margin",
+      "page": 17,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "SINGAPORE",
+      "label": "Singapore minimum tax takes effect in FY2026, a material impact expected",
+      "category": "risk",
+      "phrase": "the enactment in Singapore will become effective",
+      "page": 36,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "19,000",
+      "label": "U.S. and other patents held at 2 Nov 2025",
+      "category": "tech",
+      "phrase": "approximately 19,000 U.S. and other patents",
+      "page": 9,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+18%",
+      "label": "FY2025 R&D expense, up $1,667M, mainly stock-based pay",
+      "category": "tech",
+      "phrase": "Research and development expense increased $1,667 million, or 18%",
+      "page": 40,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "57%",
+      "label": "Share of about 33,000 employees in R&D roles",
+      "category": "tech",
+      "phrase": "with approximately 57% in research and development roles",
+      "page": 9,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "FBAR",
+      "label": "Fort Collins and Breinigsville fabs are sole sources of FBAR and InP wafers",
+      "category": "tech",
+      "phrase": "are the sole sources for the FBAR filters",
+      "page": 19,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$30,788M",
+      "label": "Cash paid to VMware holders, plus 544M Broadcom shares",
+      "category": "stakes",
+      "phrase": "approximately $30,788 million in cash and 544 million shares",
+      "page": 34,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.5B",
+      "label": "VMware end-user computing unit sold to KKR in July 2024",
+      "category": "stakes",
+      "phrase": "for cash consideration of $3.5 billion",
+      "page": 34,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "TSMC",
+      "label": "Main foundry TSMC also makes wafers for Broadcom competitors",
+      "category": "rivals",
+      "phrase": "including some of our competitors, and could choose",
+      "page": 16,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "CUSTOMERS",
+      "label": "Customers are entering Broadcom's markets as new competitors",
+      "category": "rivals",
+      "phrase": "new competitors, including our customers, enter our markets",
+      "page": 22,
+      "section": "1A",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "VMware Cloud Foundation",
+    "VMware Cloud Foundation Edge",
+    "VMware vSphere Foundation",
+    "Telco Cloud Platform",
+    "VMware Private AI",
+    "VMware Live Recovery",
+    "VMware vDefend",
+    "VMware Avi Load Balancer",
+    "VMware Tanzu Platform",
+    "Symantec",
+    "Carbon Black",
+    "Accelerate Program",
+    "Catalyst Initiative"
+  ],
+  "technologies": [
+    "Ethernet",
+    "FBAR",
+    "PCIe",
+    "CMOS",
+    "Kubernetes",
+    "XPUs",
+    "ASICs",
+    "Wi-Fi",
+    "Bluetooth",
+    "G.fast",
+    "PON",
+    "SAS",
+    "RAID",
+    "Fibre Channel"
+  ],
+  "brief": [
+    "Broadcom's fiscal 2025 revenue was $63,887M, up 24%, and operating income rose 89% to $25,484M. Semiconductor solutions grew 22% and infrastructure software 26%, the latter on VMware Cloud Foundation demand. Total debt stood at $67,120M.",
+    "One distributor made 32% of revenue and the top five end customers 40%, with TSMC making 95% of outsourced wafers. The report warns that selling or leasing AI racks is likely to lower gross margin and that customers are entering its markets as competitors."
+  ]
+}

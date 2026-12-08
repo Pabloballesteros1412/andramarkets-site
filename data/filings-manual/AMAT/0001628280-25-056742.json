@@ -1,0 +1,251 @@
+{
+  "findings": [
+    {
+      "value": "$28,368M",
+      "label": "Fiscal 2025 net revenue, up $1,192M on fiscal 2024",
+      "category": "capital",
+      "phrase": "Net revenue 28,368 27,176 1,192",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "48.7%",
+      "label": "Fiscal 2025 gross margin, up 1.2 points from 47.5%",
+      "category": "capital",
+      "phrase": "Gross margin 48.7 47.5 1.2 points",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−$179M",
+      "label": "Change in fiscal 2025 net income, to $6,998M from $7,177M",
+      "category": "capital",
+      "phrase": "Net income 6,998 7,177 (179)",
+      "page": 30,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$4.9B",
+      "label": "Common stock repurchased in fiscal 2025",
+      "category": "capital",
+      "phrase": "repurchases of common stock of $4.9 billion",
+      "page": 35,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.3B",
+      "label": "Fiscal 2025 capital expenditures, against $1.2B in fiscal 2024",
+      "category": "capital",
+      "phrase": "Capital expenditures in fiscal 2025 and 2024 were $2.3 billion",
+      "page": 34,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$12,900M",
+      "label": "Cash, cash equivalents and investments at 26 Oct 2025",
+      "category": "capital",
+      "phrase": "Total cash, cash-equivalents and investments 12,900 12,258",
+      "page": 34,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$6.5B",
+      "label": "Senior unsecured notes outstanding at 26 Oct 2025",
+      "category": "capital",
+      "phrase": "senior unsecured notes in the aggregate principal amount of $6.5 billion",
+      "page": 35,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "−16%",
+      "label": "Change in fiscal 2025 revenue from China, to $8,529M (30% of total)",
+      "category": "risk",
+      "phrase": "China 8,529 30% 10,117 37% (16)",
+      "page": 31,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+71%",
+      "label": "Change in fiscal 2025 revenue from Taiwan, to $6,857M",
+      "category": "risk",
+      "phrase": "Taiwan 6,857 24% 4,010 15% 71",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "19%",
+      "label": "Share of fiscal 2025 revenue from the largest customer; the second was 15%",
+      "category": "risk",
+      "phrase": "two customers accounted for approximately 19% and 15%",
+      "page": 7,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "2022",
+      "label": "Subpoenas on China shipments and export controls since 2022 (DOJ, BIS, SEC)",
+      "category": "risk",
+      "phrase": "since 2022, we have received multiple subpoenas from government authorities",
+      "page": 12,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "2025",
+      "label": "China export controls on rare earth minerals used in some products",
+      "category": "risk",
+      "phrase": "implemented export controls on the export of rare earth minerals",
+      "page": 13,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$407M",
+      "label": "Valuation allowance on CAMT credit tax assets after the OBBBA",
+      "category": "risk",
+      "phrase": "recognition of a $407 million valuation allowance",
+      "page": 32,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "23,500",
+      "label": "Active patents held in the US and other countries",
+      "category": "tech",
+      "phrase": "We have more than 23,500 active patents",
+      "page": 8,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$3,570M",
+      "label": "Fiscal 2025 research, development and engineering spending, up $337M",
+      "category": "tech",
+      "phrase": "Research, development and engineering (RD&E) 3,570 3,233 337",
+      "page": 31,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "7 nm",
+      "label": "Leading-edge nodes defined as 7 nanometers and smaller",
+      "category": "tech",
+      "phrase": "defined as 7 nanometers and smaller",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$20,798M",
+      "label": "Fiscal 2025 Semiconductor Systems revenue, 73% of total",
+      "category": "products",
+      "phrase": "Semiconductor Systems 20,798 73% 19,911 73% 4",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$6,385M",
+      "label": "Fiscal 2025 Applied Global Services revenue, 23% of total",
+      "category": "products",
+      "phrase": "Applied Global Services 6,385 23% 6,225 23% 3",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "7%",
+      "label": "NAND share of Semiconductor Systems revenue in fiscal 2025, from 4%",
+      "category": "products",
+      "phrase": "Flash memory (NAND) 7 4",
+      "page": 30,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "200mm",
+      "label": "200mm equipment business moves to Semiconductor Systems from fiscal 2026",
+      "category": "products",
+      "phrase": "our 200mm equipment business will be moved to our Semiconductor Systems segment",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "CHINA",
+      "label": "Rising competition from domestic equipment makers in China",
+      "category": "rivals",
+      "phrase": "increased competition from domestic equipment manufacturers in China",
+      "page": 7,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "LITHOGRAPHY",
+      "label": "Customer capital spending on lithography, a segment the company does not serve",
+      "category": "rivals",
+      "phrase": "market segments that we do not serve, such as lithography",
+      "page": 15,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "AGS",
+      "label": "Services segment competes with third-party providers and customers' own service",
+      "category": "rivals",
+      "phrase": "includes a diverse group of third-party service providers",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+$719M",
+      "label": "Rise in interest and other income, mainly from gains on equity investments",
+      "category": "stakes",
+      "phrase": "Interest and other income (expense), net 1,251 532 719",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$548M",
+      "label": "Future income taxes payable reduced by the CHIPS Act investment tax credit",
+      "category": "stakes",
+      "phrase": "future income taxes payable will be reduced by $548 million",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Semiconductor Systems",
+    "Applied Global Services",
+    "Applied Global University"
+  ],
+  "technologies": [
+    "eBeam",
+    "DRAM",
+    "NAND",
+    "200mm",
+    "advanced packaging",
+    "high-bandwidth memory",
+    "3D transistors",
+    "heterogeneous integration",
+    "metrology",
+    "factory automation software"
+  ],
+  "brief": [
+    "Applied Materials reported fiscal 2025 net revenue of $28,368M, up $1,192M, with gross margin at 48.7%. Net income slipped $179M to $6,998M. Semiconductor Systems brought in $20,798M, 73% of the total.",
+    "Revenue from China fell 16% to $8,529M, still 30% of the total, while Taiwan rose 71%. The report notes subpoenas over China shipments and export controls since 2022, and that the two largest customers made 19% and 15% of revenue."
+  ]
+}

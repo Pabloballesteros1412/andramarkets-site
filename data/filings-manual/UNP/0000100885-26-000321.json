@@ -1,0 +1,233 @@
+{
+  "findings": [
+    {
+      "value": "$7,197M",
+      "label": "Q3 2026 total operating revenues, up from $6,244M a year earlier",
+      "category": "capital",
+      "phrase": "Total operating revenues 7,197 6,244",
+      "page": 3,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.49",
+      "label": "Q3 2026 diluted earnings per share, against $3.01 a year earlier",
+      "category": "capital",
+      "phrase": "The Company reported earnings of $3.49 per diluted share",
+      "page": 21,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "59.1%",
+      "label": "Q3 2026 operating ratio, 0.1 points better than a year earlier",
+      "category": "capital",
+      "phrase": "the operating ratio improved 0.1 points to 59.1%",
+      "page": 21,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+18%",
+      "label": "Operating cash flow in the first nine months of 2026 versus 2025",
+      "category": "capital",
+      "phrase": "Cash provided by operating activities increased 18%",
+      "page": 29,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.5B",
+      "label": "Expected 2026 capital plan",
+      "category": "capital",
+      "phrase": "we expect our capital plan to be approximately $3.5 billion",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,362M",
+      "label": "Free cash flow in the first nine months of 2026, against $1,856M in 2025",
+      "category": "capital",
+      "phrase": "Free cash flow 2,362 1,856",
+      "page": 30,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.42",
+      "label": "Quarterly dividend per share from Q3 2026, raised from $1.38",
+      "category": "capital",
+      "phrase": "quarterly dividend increased from $1.38 per share to $1.42",
+      "page": 30,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "2.4x",
+      "label": "Adjusted debt to adjusted EBITDA, trailing twelve months to Sep 30, 2026",
+      "category": "capital",
+      "phrase": "Adjusted debt / adjusted EBITDA (b/a) 2.4 2.7",
+      "page": 28,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+64%",
+      "label": "Rise in average locomotive fuel price per gallon in Q3 2026",
+      "category": "risk",
+      "phrase": "increasing average price per gallon 64% compared to last year",
+      "page": 21,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.5B",
+      "label": "Termination fee either side may owe if the Norfolk Southern deal ends",
+      "category": "risk",
+      "phrase": "pay the other a termination fee of $2.5 billion",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "Illinois",
+      "label": "Biometric privacy suit over finger scans certified as a class action",
+      "category": "risk",
+      "phrase": "certified the case to proceed as a class action",
+      "page": 17,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$457M",
+      "label": "Top of the range of possible personal injury settlement costs",
+      "category": "risk",
+      "phrase": "may range from approximately $409 million to $457 million",
+      "page": 17,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "346",
+      "label": "Sites where the company is or may be liable for remediation costs",
+      "category": "risk",
+      "phrase": "We have identified 346 sites",
+      "page": 18,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$88.82",
+      "label": "Cash per Norfolk Southern share, plus one Union Pacific share",
+      "category": "stakes",
+      "phrase": "share of Union Pacific common stock and $88.82 in cash",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$20B",
+      "label": "Expected cash consideration for Norfolk Southern, with about 225M new shares",
+      "category": "stakes",
+      "phrase": "approximately $20 billion of cash consideration to be paid",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "2027",
+      "label": "Norfolk Southern acquisition expected to close in the second half of 2027",
+      "category": "stakes",
+      "phrase": "expected to be completed in the second half of 2027",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "37.03%",
+      "label": "Economic interest in rail car pooling company TTX",
+      "category": "stakes",
+      "phrase": "UPRR has a 37.03% economic interest in TTX",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Paused",
+      "label": "Share repurchases paused because of the pending Norfolk Southern deal",
+      "category": "stakes",
+      "phrase": "we paused our share repurchases",
+      "page": 18,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+27%",
+      "label": "Q3 2026 intermodal freight revenue, $1,517M against $1,199M",
+      "category": "products",
+      "phrase": "Intermodal 1,517 1,199 27",
+      "page": 23,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$820M",
+      "label": "Q3 2026 freight revenue from shipments to and from Mexico, up 9%",
+      "category": "products",
+      "phrase": "which increased 9%, to $820 million",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−3%",
+      "label": "Q3 2026 coal and renewables carloads, 209K against 216K",
+      "category": "products",
+      "phrase": "Coal & renewables 209 216 (3)",
+      "page": 23,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "50,000 mi",
+      "label": "Network a Norfolk Southern combination would span, across 43 states",
+      "category": "products",
+      "phrase": "spans over 50,000 miles across 43 states",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "9,969 ft",
+      "label": "Q3 2026 average train length, up 2% on a year earlier",
+      "category": "tech",
+      "phrase": "Train length (feet) 9,969 9,801 2",
+      "page": 26,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "19.9 hrs",
+      "label": "Q3 2026 average terminal dwell time, down from 20.4 hours",
+      "category": "tech",
+      "phrase": "Average terminal dwell time (hours) [a] 19.9 20.4 (2)",
+      "page": 26,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Bulk",
+    "Industrial",
+    "Premium",
+    "Intermodal",
+    "Automotive"
+  ],
+  "technologies": [],
+  "brief": [
+    "Operating revenues for the third quarter of 2026 were $7,197 million, up from $6,244 million a year earlier, and diluted earnings per share were $3.49 against $3.01. The operating ratio was 59.1%.",
+    "Intermodal freight revenue rose 27% to $1,517 million, while the average locomotive fuel price per gallon rose 64%. The Norfolk Southern acquisition is expected to close in the second half of 2027, share repurchases remain paused, and the quarterly dividend was raised to $1.42 from $1.38."
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "findings": [
+    {
+      "value": "$6.0B",
+      "label": "Q3 2026 net income, up from $5.6B a year earlier",
+      "category": "capital",
+      "phrase": "we generated $6.0 billion of net income",
+      "page": 3,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.87",
+      "label": "Q3 2026 diluted EPS, up 13% from $1.66 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted earnings per common share 1.87 2.00 1.66",
+      "page": 2,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$21,870M",
+      "label": "Q3 2026 total revenue, up 2% on a year earlier",
+      "category": "capital",
+      "phrase": "Total revenue 21,870 21,436 434 2",
+      "page": 3,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "+51%",
+      "label": "Q3 2026 provision for credit losses rose 51% to $1,029M",
+      "category": "capital",
+      "phrase": "Provision for credit losses (1) 1,029 681 348 51",
+      "page": 3,
+      "section": "",
+      "kind": "neg"
+    },
+    {
+      "value": "10.03%",
+      "label": "CET1 ratio (Standardized) at Sep 30, 2026, vs 8.50% minimum plus buffers",
+      "category": "capital",
+      "phrase": "our Common Equity Tier 1 (CET1) ratio was 10.03%",
+      "page": 4,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9.6B",
+      "label": "Cost of 112 million shares repurchased in first nine months of 2026",
+      "category": "capital",
+      "phrase": "at a cost of $9.6 billion",
+      "page": 47,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.50",
+      "label": "Q3 2026 dividend declared per common share, up 11% from $0.45",
+      "category": "capital",
+      "phrase": "Dividends declared per common share 0.50 0.45 0.45 11 11",
+      "page": 2,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$24,785M",
+      "label": "Operating cash flow in first nine months of 2026, vs −$23,122M a year earlier",
+      "category": "capital",
+      "phrase": "Net cash provided (used) by operating activities 24,785 (23,122)",
+      "page": 58,
+      "section": "II.8",
+      "kind": "pos"
+    },
+    {
+      "value": "A-",
+      "label": "S&P raised the parent's long-term credit rating to A- from BBB+ in Sept 2026",
+      "category": "capital",
+      "phrase": "upgraded the long-term credit rating of Wells Fargo & Company to A-",
+      "page": 40,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.5B",
+      "label": "High end of reasonably possible legal losses above accruals",
+      "category": "risk",
+      "phrase": "was approximately $1.5 billion as of September 30, 2026",
+      "page": 87,
+      "section": "II.8",
+      "kind": "neg"
+    },
+    {
+      "value": "$6.2B",
+      "label": "Interchange damages class settlement paid by defendants incl. Wells Fargo",
+      "category": "risk",
+      "phrase": "defendants agreed to pay a total of approximately $6.2 billion",
+      "page": 86,
+      "section": "II.8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$16.9B",
+      "label": "Criticized commercial and industrial loans, up from $15.9B at end-2025",
+      "category": "risk",
+      "phrase": "We had $16.9 billion classified as criticized",
+      "page": 27,
+      "section": "",
+      "kind": "neg"
+    },
+    {
+      "value": "$7.4B",
+      "label": "Nonperforming assets at Sep 30, 2026, down $1.1B from end-2025",
+      "category": "risk",
+      "phrase": "Nonperforming assets (NPAs) of $7.4 billion at September 30, 2026",
+      "page": 4,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$35.9B",
+      "label": "Exposure to the United Kingdom, largest single country outside the U.S.",
+      "category": "risk",
+      "phrase": "was the United Kingdom, which totaled $35.9 billion",
+      "page": 29,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$1.9B",
+      "label": "12-month net interest income hit from an instant 100 bps rate cut",
+      "category": "risk",
+      "phrase": "-100 bps shift in interest rates (1.9) (2.3)",
+      "page": 36,
+      "section": "",
+      "kind": "neg"
+    },
+    {
+      "value": "$4.3B",
+      "label": "Operating lease assets in the rail car leasing business sold in Jan 2026",
+      "category": "stakes",
+      "phrase": "operating leases (operating lease assets) of $4.3 billion",
+      "page": 81,
+      "section": "II.8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$21,490M",
+      "label": "Tax credit investments (affordable housing, renewable energy) at Sep 30, 2026",
+      "category": "stakes",
+      "phrase": "Tax credit investments (2) 21,490 21,395",
+      "page": 79,
+      "section": "II.8",
+      "kind": "neutral"
+    },
+    {
+      "value": "3,001.6M",
+      "label": "Common shares outstanding at Sep 30, 2026, down 5% on a year earlier",
+      "category": "stakes",
+      "phrase": "Common shares outstanding 3,001.6 3,028.5 3,148.9",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "+15%",
+      "label": "Q3 2026 auto loan originations rose 15% to $10.1B",
+      "category": "products",
+      "phrase": "Auto loan originations ($ in billions) 10.1 8.8 1.3 15",
+      "page": 13,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,739B",
+      "label": "Company-wide client assets at Sep 30, 2026, up 11% on a year earlier",
+      "category": "products",
+      "phrase": "Total Company-wide client assets (1) 2,739 2,473 266 11",
+      "page": 19,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "+21%",
+      "label": "Q3 2026 Markets equities revenue rose 21% to $543M",
+      "category": "products",
+      "phrase": "Equities 543 450 93 21",
+      "page": 17,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "+13%",
+      "label": "Q3 2026 technology, telecom and equipment expense rose 13% to $1,492M",
+      "category": "tech",
+      "phrase": "Technology, telecommunications and equipment 1,492 1,319 173 13",
+      "page": 9,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "34.0M",
+      "label": "Mobile active customers at period-end, up 5% on a year earlier",
+      "category": "tech",
+      "phrase": "Mobile active customers (# in millions, period-end) (3) 34.0 32.5 5",
+      "page": 12,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "fourth",
+      "label": "Rank in assets among all U.S. banks at Sep 30, 2026 (fifth by market value)",
+      "category": "rivals",
+      "phrase": "We ranked fourth in assets and fifth in the market value",
+      "page": 3,
+      "section": "",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "WellsTrade",
+    "Intuitive Investor",
+    "Consumer Banking and Lending",
+    "Commercial Banking",
+    "Corporate and Investment Banking",
+    "Wealth and Investment Management",
+    "Credit Card",
+    "Home Lending",
+    "Auto",
+    "Personal Lending",
+    "Treasury Management and Payments"
+  ],
+  "technologies": [
+    "artificial intelligence"
+  ],
+  "brief": [
+    "Net income for the third quarter of 2026 was $6.0 billion, up from $5.6 billion a year earlier, on total revenue of $21,870 million, up 2%. Diluted EPS rose 13% to $1.87 from $1.66, and the provision for credit losses rose 51% to $1,029 million.",
+    "The CET1 ratio was 10.03% at Sep 30, 2026. The bank repurchased 112 million shares for $9.6 billion in the first nine months and raised its dividend 11% to $0.50. Nonperforming assets fell to $7.4 billion, while criticized commercial and industrial loans rose to $16.9 billion from $15.9 billion."
+  ]
+}
