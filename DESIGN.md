@@ -865,21 +865,12 @@ The Company profile section was merged into Companies (owner's request, 30 Oct 2
 
 ### Filing Analyzer (owner-approved, 8 Dec 2026; closed preview)
 
-**The team of drones (owner-approved, 8 Dec 2026; supersedes the single drone and its lasers below).** Several
-drones of one kind roam the page in view. At a finding one of them lifts the phrase off the page as a strip of
-the paper and carries it, hung under it, to the report being built: the block under the page on a phone, the
-column at the right on a wide screen. The words that were taken stay on the page, pale, over a dotted line.
-The film has no colour: ink on the black ground, grey on the page, no beams. Only a figure that shows a rise or
-a fall is green or red, with its sign. The PDF summary still uses the four tones.
-`analyzer/` shows a drone reading a filing and marking what it finds, then a brief. It is built by `analyzer_page()` from `assets/analyzer.js`, `analyzer-drone.js` and `analyzer.css`, is not linked from anywhere and is marked `noindex`. Its data comes from the Edge Function `filings`, which answers only the accounts of the preview (`docs/analyzer.sql`); no data file is published.
-- **The drone** is the analyzer's creature: twin cannons, bolts at the words ahead, and two beams that meet on a finding and burn its highlight. It is drawn on a canvas and takes the colour of the finding it marks. The horse stays the brand mark; the drone never replaces it.
-- **The white page.** The filing's text is shown as the document it is, dark ink on white, inside the black frame. Nothing else on the site uses a white ground.
-- **Four tones, the analyzer's own exception to the Rise and Fall Rule:** green for a finding that is good for the company, red for one that is bad, orange for a risk the company itself warns about, pink for a plain fact (owner, 8 Dec 2026; grey until then). Each highlight carries its figure and its label, so colour is never the only cue. Nothing else on the site borrows these.
-- **The summary** (`analyzer/summary/`) is the brief laid out on black A4 pages for the browser to print as a PDF: cover with the horse, The essentials, the findings with their source text, and the legal note. There red and green go back to the site rule: only on figures with a + or − sign.
-- **The banner is slim** (owner, 8 Dec 2026): three short rows over the filing, so the document fills the screen, and the site's space stands behind the frame.
-- **Inside the site** (owner-approved, 8 Dec 2026): the page carries the site's header and space. From 1100px the filing stands at the left and the banner becomes a column at the right that keeps every finding; below that it is the slim banner over the filing.
-- **From the reading to the brief** (owner-approved, 8 Dec 2026): the drone rises, the filing falls away, each marked finding flies to it as a light in its tone while the count climbs, the lights line up and become the brief, and the drone parks in the corner. About three and a half seconds; Skip and reduced motion go straight to the brief.
-- No buy or sell advice anywhere: the reader's choices decide what is read, never what to do.
+**The team of drones (owner-approved, 8 Dec 2026; supersedes the single drone below).** Several drones of one
+kind roam the page in view and underline what they pass, heavily, with short laser bolts. Two colours and no
+other: strong green `#00E06A` for what reads well and strong red `#FF2D3F` for what reads badly or is a risk;
+a finding is burnt in the same two. Names, headings and labels stay in ink. On a phone the report is built
+under the page, on a wide screen in the column at the right. Carrying the phrases away was tried and dropped
+the same day. The PDF summary still uses the four tones.
 
 ### Asset versions
 Every page links its stylesheets (`site.css` and `theme.css`, or `home.css` on the homepage), its scripts and the particle map with `?v=` and a short hash of the file (`ver()` in `build_site.py`), so a browser fetches them again whenever they change instead of showing a new page with an old stylesheet.

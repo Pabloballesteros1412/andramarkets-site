@@ -121,7 +121,7 @@
 
     // In flight: a faint cone to show where it looks, and a bolt every so often at a word inside it.
     if (E.state === "walk") {
-      cone(ctx, ex, ey, sp.h, 300, 0.42, cc, now, 0.45);
+      if (!E.nocone) cone(ctx, ex, ey, sp.h, 300, 0.42, cc, now, 0.45);
       D.cool -= dt;
       if (D.cool <= 0) {
         D.cool = 0.13 + Math.random() * 0.2; D.side = -D.side;

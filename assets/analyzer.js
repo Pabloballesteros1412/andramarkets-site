@@ -1,5 +1,5 @@
-/* Filing Analyzer (analyzer/). A team of drones flies over a filing's real text; at each finding of the subjects
-   the reader chose one of them lifts the phrase off the page and carries it to the report being built; an end card counts them and a brief is built from them with
+/* Filing Analyzer (analyzer/). A team of drones flies over a filing's real text; they underline what they pass in two colours and
+   burn a mark over each finding of the subjects the reader chose; an end card counts them and a brief is built from them with
    templates. No AI runs in the browser: the text and the findings are the records that
    scripts/filings/run.py writes, handed over by the Edge Function "filings" to the accounts of
    the preview only (assets/league-api.js). The drone itself is assets/analyzer-drone.js.
@@ -13,25 +13,25 @@
   var CATS = ["capital", "risk", "tech", "stakes", "rivals", "products"];
   var CAT_NAME = { capital: "Capital", risk: "Risk", tech: "Fabs", stakes: "Stakes", rivals: "Rivals", products: "Products" };
   // Colour says what a finding means, not its subject: green good, red bad, orange a risk, pink a plain fact.
-  // The film has no colour of its own (owner, 8 Dec 2026): ink on the black ground, grey on the page. Only a
-  // figure that shows a rise or a fall is green or red, with its sign.
-  var INK = "#f2f3f3", INK_RGB = [242, 243, 243], PAGE_RGB = [70, 74, 78];
-  var TONE = { good: INK, bad: INK, risk: INK, data: INK }, TONES = ["good", "risk", "bad", "data"], TONE_RGB = {};
-  TONES.forEach(function (t) { TONE_RGB[t] = PAGE_RGB; });
-  function tone(f) { return f.category === "risk" ? "risk" : f.kind === "pos" ? "good" : f.kind === "neg" ? "bad" : "data"; }
+  // Two colours and no other (owner, 8 Dec 2026): strong green for what reads well, strong red for what reads badly
+  // or is a risk. Names, headings and labels stay in ink.
+  var INK = "#f2f3f3", INK_RGB = [242, 243, 243], GREEN = "#00E06A", RED = "#FF2D3F";
+  var TONE = { good: GREEN, bad: RED }, TONES = ["good", "bad"], TONE_RGB = { good: [0, 224, 106], bad: [255, 45, 63] };
+  var BAD_CUE = /\b(down|fell|loss(es)?|lower|decline[ds]?|decrease[ds]?|owed|deficit|impairments?|litigation|lawsuits?)\b|^[−-]\d/i;
+  function tone(f) { return f.category === "risk" || f.kind === "neg" ? "bad" : f.kind === "pos" ? "good" : BAD_CUE.test(f.value + " " + f.label) ? "bad" : "good"; }
   function fcol(f) { return TONE[tone(f)]; }
   function frgb(f) { return TONE_RGB[tone(f)]; }
-  // Subjects have no colour of their own any more, except risk.
-  var CAT_COL = { capital: TONE.data, risk: TONE.risk, tech: TONE.data, stakes: TONE.data, rivals: TONE.data, products: TONE.data };
-  var CAT_RGB = {};
-  TONES.forEach(function (t) { CAT_COL[t] = TONE[t]; });
+  // Subjects have no colour of their own: ink.
+  var CAT_COL = { capital: INK, risk: INK, tech: INK, stakes: INK, rivals: INK, products: INK, good: GREEN, bad: RED };
+  var CAT_RGB = { good: TONE_RGB.good, bad: TONE_RGB.bad };
   // Words are coloured by what they say too: a keyword of the risk subject is orange, a word of gain green, a word of loss red.
   var GOOD_W = /^(growth|grew|grow|grows|increase[ds]?|increasing|higher|record|profit(s|able|ability)?|gains?|gained|improve[ds]?|improvements?|strong(er)?|strength|exceed(ed|s)?|expand(ed|s|ing)?|expansion|benefit(s|ed)?|leading|leadership|success(ful|fully)?|advantages?|opportunit(y|ies)|award(ed|s)?|innovati(on|ons|ve))$/;
   var BAD_W = /^(loss(es)?|decline[ds]?|declining|decrease[ds]?|lower|impairments?|adverse(ly)?|weak(er|ness)?|delay(s|ed)?|shortages?|litigation|lawsuits?|penalt(y|ies)|default|fail(ed|s|ure|ures)?|harm(ed|ful)?|negative(ly)?|restructuring|layoffs?|disruptions?|discontinu(e|ed|ation)|slowed|deficit)$/;
   function wordTone(el) {
-    return "";   // no word is singled out by colour any more
+    var t = (el.textContent || "").toLowerCase().replace(/[^a-z]/g, "");
+    if (el.dataset.c === "risk" || BAD_W.test(t)) return "bad";
+    return GOOD_W.test(t) || el.dataset.c ? "good" : "";
   }
-  CATS.concat(TONES).forEach(function (c) { CAT_RGB[c] = PAGE_RGB; });
   var DEPTH = { quick: { n: 6, name: "Quick" }, standard: { n: 12, name: "Standard" }, deep: { n: 99, name: "Deep" } };
   var EFFECTS = ["marker", "circle", "brackets", "wave", "redact", "callout"];
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
@@ -248,9 +248,8 @@
   // ---------- The drone (drawn by assets/analyzer-drone.js) ----------
   var craft = null;
   function makeDrone(x, y) { return { x: x, y: y, h: Math.PI / 2, v: 0, silk: 1 }; }
-  // The team: drones that roam the page in view; when a phrase is lifted the nearest free one fetches it and
-  // carries it to the report (the block under the page on a phone, the column at the right on a wide screen).
-  var swarm = [], cargos = [];
+  // The team: drones that roam the page in view and underline the words they pass.
+  var swarm = [];
   function makeSwarm() {
     swarm = [];
     for (var n = WIDE ? 9 : 5, i = 0; i < n; i++) {
@@ -267,34 +266,19 @@
     d.x += dx * inv * mv; d.y += dy * inv * mv;
     return dist - mv;
   }
-  function dropPoint() { return WIDE ? [FW + 160, cam.y + Math.min(H * 0.3, 320)] : RB ? [FW * 0.42, cam.y + H - RB + 150] : [FW * 0.5, cam.y + H + 260]; }
   function updateSwarm(dt, now) {
     var y0 = cam.y + PB + 130, y1 = cam.y + H - RB - 130;
-    cargos.forEach(function (c) {
-      if (c.by || c.st !== "wait") return;
-      var best = null, bd = 1e12;
-      swarm.forEach(function (d) { if (d.mode !== "roam") return; var q = Math.hypot(d.x - c.x, d.y - c.y); if (q < bd) { bd = q; best = d; } });
-      if (best) { best.mode = "fetch"; best.job = c; c.by = best; }
-    });
     swarm.forEach(function (d) {
-      if (d.mode === "fetch") {
-        var c = d.job;
-        if (steer(d, c.x + (c.w || 300) / 2, c.y - 64, 2600, dt) < 14) { d.mode = "carry"; c.st = "carry"; }
-      } else if (d.mode === "carry") {
-        var c2 = d.job, dp = dropPoint();
-        var left = steer(d, dp[0], dp[1], Math.abs(dp[1] - d.y) > 1500 ? 3200 : 1250, dt);   // it catches up when the page has moved on
-        c2.x = d.x - (c2.w || 300) / 2; c2.y = d.y + 64; c2.sw = (c2.sw || 0) + (Math.max(-0.22, Math.min(0.22, -(d.vx || 0) * 0.00022)) - (c2.sw || 0)) * Math.min(1, dt * 6);
-        if (left < 26) { cargos.splice(cargos.indexOf(c2), 1); addRow(c2.f); d.mode = "roam"; d.job = null; d.tx = null; }
-      } else {
+      {
         var off = d.y < y0 - 260 || d.y > y1 + 260;
         d.wait -= dt;
         if (d.tx == null || off && !d.rush || d.wait < 0 && d.arr) {
           var sh = sheets[pageAt((y0 + y1) / 2)] || { left: 60, right: FW - 60 };
           d.tx = sh.left + 70 + Math.random() * (sh.right - sh.left - 140); d.ty = y0 + Math.random() * Math.max(60, y1 - y0); d.arr = false; d.rush = off;
         }
-        if (!d.arr && steer(d, d.tx, d.ty, d.rush ? 2800 : 620, dt) < 10) { d.arr = true; d.rush = false; d.wait = 0.3 + Math.random() * 1.1; d.v = 0; }
+        if (!d.arr && steer(d, d.tx, d.ty, d.rush ? 2800 : 900, dt) < 10) { d.arr = true; d.rush = false; d.wait = 0.1 + Math.random() * 0.5; d.v = 0; }
         if (d.rush) d.ty += (cam.v || 0) * Math.min(2, dt * 60);
-        near(d.x, d.y, 120, function (i) { if (W.seen[i]) return; W.seen[i] = 1; wordsScanned++; boxes.push({ i: i, t0: now, keep: false }); });
+        near(d.x, d.y, 150, function (i) { if (W.seen[i]) return; W.seen[i] = 1; wordsScanned++; boxes.push({ i: i, t0: now, keep: !!W.cat[i] }); });
       }
     });
   }
@@ -324,7 +308,7 @@
   function start() {
     found = []; lastCat = ""; $("found").innerHTML = ""; $("stFound").textContent = "00"; $("brief").hidden = true;
     tq = []; tlines = []; typing = null; tcol = ""; logEl.innerHTML = "";
-    ripples = []; boxes = []; marks = []; confetti = []; waves = []; flights = []; live = null; cargos = [];
+    ripples = []; boxes = []; marks = []; confetti = []; waves = []; flights = []; live = null;
     $("reportList").innerHTML = ""; $("reportTitle").textContent = docName(doc) + ", " + doc.form + " " + fy(doc);
     out = null; setOut(false); $("brief").classList.remove("in");
     if (W) W.seen.fill(0);
@@ -377,7 +361,7 @@
       if (!L0) { stepIdx++; return; }
       if (!f._logged) { f._logged = true; say("> seek " + pageRef(f.page).toLowerCase() + " · " + whereOf(f).toLowerCase(), "d"); }
       var shp0 = sheets[f.at[0]];
-      var tx = Math.min(shp0.right - 60, Math.max(L0.x + Math.min(L0.w, 160) * 0.5, shp0.left + 80)), ty = L0.y + L0.h + 70;   // just under the phrase it is about to lift
+      var tx = Math.min(shp0.right - 60, Math.max(L0.x + Math.min(L0.w, 160) * 0.5, shp0.left + 80)), ty = L0.y + L0.h + 95;   // well under the phrase, so the beams are seen reaching it
       var dx = tx - sp.x, dy = ty - sp.y, dist = Math.hypot(dx, dy);
       var far = dist > 900, vmax = far ? 2000 : 2600;   // quick starts and darting between findings, at a pace down the pages that can be followed (owner, 8 Dec 2026)
       var want0 = Math.min(vmax, 340 + dist * 9);
@@ -409,11 +393,11 @@
           var a = Math.random() * Math.PI * 2, s = 120 + Math.random() * 320;
           confetti.push({ x: cx, y: cy, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 160, t: 0, life: 0.9 + Math.random() * 0.6, sz: 5 + Math.random() * 5, col: fcol(f2) });
         }
-        cargos.push({ f: f2, x: lr[0].x - 8, y: lr[0].y - 22, st: "wait", text: f2.phrase.length > 30 ? f2.phrase.slice(0, 29).replace(/\s+\S*$/, "") + "…" : f2.phrase });
+        flights.push({ f: f2, x0: lr[0].x, y0: lr[0].y - 52, t: 0 });   // above the phrase, never over it
       }
       if (live.t >= MARK + HOLD) { live = null; stepIdx++; state = "walk"; timer = 0; }
     } else if (state === "done") {
-      if (timer > 1 && !cargos.length) finish(false);
+      if (timer > 1 && !flights.length) finish(false);
     }
 
     // Scan what lies near: keywords keep a box in their colour; other words keep a faint grey frame.
@@ -468,34 +452,31 @@
       if (bx.keep) {
         var kk = Math.min(1, age / 0.28), sc = 0.55 + 0.45 * (1 - Math.pow(1 - kk, 3)) + Math.sin(kk * Math.PI) * 0.12;
         var col = CAT_RGB[W.cat[i]], cxw = x + w / 2, cyw = y + h / 2;
-        ctx.fillStyle = rgba(col, 0.38); ctx.strokeStyle = rgba(col, 1);
+        ctx.fillStyle = rgba(col, 0.42);
         ctx.fillRect(cxw - w * sc / 2, cyw - h * sc / 2, w * sc, h * sc);
-        ctx.strokeRect(cxw - w * sc / 2 + 0.5, cyw - h * sc / 2 + 0.5, w * sc - 1, h * sc - 1);
+        ctx.fillStyle = rgba(col, 1); ctx.fillRect(cxw - w * sc / 2, y + h, w * sc, 3);
       } else {
         var fade = Math.max(0, 1 - age / 1.4);
         ctx.fillStyle = "rgba(90,94,98," + (0.12 * fade).toFixed(3) + ")"; ctx.fillRect(x, y, w, h);
         ctx.strokeStyle = "rgba(120,124,128," + (0.24 + 0.4 * fade).toFixed(3) + ")"; ctx.strokeRect(x + 0.5, y + 0.5, w - 1, h - 1);
       }
     }
-    var paths = { "": new Path2D() };
-    TONES.forEach(function (c) { paths[c] = new Path2D(); });
+    var paths = { "": new Path2D() }, lines = {};
+    TONES.forEach(function (c) { paths[c] = new Path2D(); lines[c] = new Path2D(); });
     for (var n = 0; n < settled.length; n++) {
       var j = settled[n];
       if (W.y[j] < top || W.y[j] > bot) continue;
-      paths[W.cat[j]].rect(W.x[j] - 1.5, W.y[j] + 1.5, W.w[j] + 3, W.h[j] - 2);
+      paths[W.cat[j]].rect(W.x[j] - 2, W.y[j] + 1, W.w[j] + 4, W.h[j] - 1);
+      if (W.cat[j]) lines[W.cat[j]].rect(W.x[j] - 2, W.y[j] + W.h[j], W.w[j] + 4, 3);
     }
     ctx.strokeStyle = "rgba(120,124,128,0.24)"; ctx.stroke(paths[""]);
-    TONES.forEach(function (c) { ctx.fillStyle = rgba(CAT_RGB[c], c === "data" ? 0.22 : 0.38); ctx.fill(paths[c]); ctx.strokeStyle = rgba(CAT_RGB[c], 1); ctx.stroke(paths[c]); });
+    TONES.forEach(function (c) { ctx.fillStyle = rgba(CAT_RGB[c], 0.42); ctx.fill(paths[c]); ctx.fillStyle = rgba(CAT_RGB[c], 1); ctx.fill(lines[c]); });
 
     // Kept marks: the phrase stays lit, its pill above it.
     marks.forEach(function (m) {
       var col = frgb(m.f), r0 = m.rects[0];
       if (r0.y < top - 100 || r0.y > bot + 100) return;
-      // Where a phrase was taken the words stay, pale, over a dotted line.
-      m.rects.forEach(function (r) {
-        ctx.fillStyle = "rgba(247,246,242,0.55)"; ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1);
-        ctx.strokeStyle = rgba(col, 0.7); ctx.lineWidth = 2; ctx.setLineDash([7, 6]); ctx.beginPath(); ctx.moveTo(r.x - 2, r.y + r.h + 1); ctx.lineTo(r.x + r.w + 2, r.y + r.h + 1); ctx.stroke(); ctx.setLineDash([]);
-      });
+      m.rects.forEach(function (r) { ctx.fillStyle = rgba(col, 0.62); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); ctx.fillStyle = rgba(col, 1); ctx.fillRect(r.x - 2, r.y + r.h, r.w + 4, 4); });
     });
 
 
@@ -520,22 +501,19 @@
       ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.t * 7); ctx.fillRect(-p.sz / 2, -p.sz / 2, p.sz, p.sz); ctx.restore();
     }
     ctx.globalAlpha = 1;
-
+    if (live) drawEffect(live, now);
     ctx.restore();
 
-    // Over everything, the banner and the report included: the phrases in the air and the team.
+    // Over everything: the team.
     ctx.save(); ctx.translate(0, -cam.y);
-    if (live) { var lk = Math.min(1, live.t / MARK), lr0 = live.rects[0]; chip(lr0.x - 8, lr0.y - 22 * lk, live.f.phrase.length > 30 ? live.f.phrase.slice(0, 29).replace(/\s+\S*$/, "") + "…" : live.f.phrase, 0, lk, null); }
-    cargos.forEach(function (c) { c.w = chip(c.x, c.y, c.text, c.sw || 0, 1, c.st === "carry" ? c.by : null); });
-    var env = { S: S * BS, cc: INK_RGB, state: "rest", live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK };
-    swarm.forEach(function (d) { fly(ctx, d, now, env); });
-    fly(ctx, craft, now, env);
+    swarm.forEach(function (d, n) { fly(ctx, d, now, { S: S * BS, cc: n % 2 ? TONE_RGB.bad : TONE_RGB.good, state: "walk", nocone: true, live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK }); });
+    fly(ctx, craft, now, { S: S * BS, cc: live ? frgb(live.f) : TONE_RGB.good, state: state, nocone: true, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK });
     ctx.restore();
 
     // Values flying to the panel, over the panel
     for (var fl = flights.length - 1; fl >= 0; fl--) {
       var F = flights[fl]; F.t += 1 / 60 / 0.7;
-      var fx0 = F.x0, fy0 = F.y0 - cam.y, tx = 64, ty = 270;
+      var fx0 = F.x0, fy0 = F.y0 - cam.y, tx = WIDE ? FW - 40 : 64, ty = WIDE ? 200 : RB ? H - RB + 170 : H + 80;
       var k2 = Math.min(1, F.t), e2 = k2 < 0.5 ? 4 * k2 * k2 * k2 : 1 - Math.pow(-2 * k2 + 2, 3) / 2;
       var mx = (fx0 + tx) / 2 + 180, my = Math.min(fy0, ty) + 60;
       var bez = function (u) { return [(1 - u) * (1 - u) * fx0 + 2 * (1 - u) * u * mx + u * u * tx, (1 - u) * (1 - u) * fy0 + 2 * (1 - u) * u * my + u * u * ty]; };
@@ -553,22 +531,6 @@
     }
   }
 
-  // A phrase off the page: a strip of the paper with its words, hung from the drone that carries it.
-  function chip(x, y, text, ang, k, by) {
-    var fs = WIDE ? 20 : 24;
-    ctx.font = "600 " + fs + "px Inter, sans-serif";
-    var w = ctx.measureText(text).width + fs * 1.1, h = fs * 1.7;
-    x = Math.max(8, Math.min(FW - w - 8, x));
-    if (by) { ctx.strokeStyle = "rgba(200,204,208,0.9)"; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(by.x - 14, by.y); ctx.lineTo(x + w * 0.2, y + 4); ctx.moveTo(by.x + 14, by.y); ctx.lineTo(x + w * 0.8, y + 4); ctx.stroke(); }
-    ctx.save(); ctx.translate(x + w / 2, y + h / 2); ctx.rotate(ang);
-    ctx.shadowColor = "rgba(0,0,0," + (0.45 * k).toFixed(2) + ")"; ctx.shadowBlur = 26 * k * scale * DPR; ctx.shadowOffsetY = 12 * k * scale * DPR;
-    ctx.fillStyle = "#fbfaf7"; ctx.fillRect(-w / 2, -h / 2, w, h);
-    ctx.shadowColor = "transparent"; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
-    ctx.strokeStyle = "rgba(70,74,78,0.5)"; ctx.lineWidth = 1; ctx.strokeRect(-w / 2 + 0.5, -h / 2 + 0.5, w - 1, h - 1);
-    ctx.fillStyle = "#16181a"; ctx.textBaseline = "middle"; ctx.fillText(text, -w / 2 + fs * 0.55, 1); ctx.textBaseline = "alphabetic";
-    ctx.restore();
-    return w;
-  }
   function pill(x, y, text, col, size) {
     ctx.font = "700 " + size + "px Inter, sans-serif";
     var w = ctx.measureText(text).width + size * 1.4 + text.length * 1.2, h = size + 8;
@@ -681,11 +643,11 @@
     o.motes.forEach(function (m, i) {
       var a = 1 - Math.min(1, t / m.t0), mk = marks[i];
       if (a <= 0 || !m.seen) return;
-      mk.rects.forEach(function (r) { ctx.fillStyle = rgba(PAGE_RGB, 0.25 * a); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); });
+      mk.rects.forEach(function (r) { ctx.fillStyle = rgba(frgb(m.f), 0.62 * a); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); });
     });
     // The column: each light lands at the head of its row and the row draws itself out.
     o.motes.forEach(function (m) {
-      var u = (t - m.t0) / T_FLY, c = INK_RGB;
+      var u = (t - m.t0) / T_FLY, c = frgb(m.f);
       if (u <= 0) return;
       if (u < 1) {
         var q = ease(u), mx = (m.x0 + o.cx) / 2 + (m.x0 < o.cx ? -120 : 120), my = Math.min(m.y0, o.cy) - 60;
@@ -811,7 +773,7 @@
   $("coBtn").addEventListener("click", openSetup);
   $("btnSetup2").addEventListener("click", openSetup);
   [$("btnReplay"), $("btnReplay2"), $("btnReplay3")].forEach(function (b) { b.addEventListener("click", function () { if (doc) start(); }); });
-  $("btnSkip").addEventListener("click", function () { if (!doc) return; cargos.forEach(function (c) { addRow(c.f); }); cargos = []; if (!out) finish(true); });
+  $("btnSkip").addEventListener("click", function () { if (!doc) return; flights.forEach(function (F) { addRow(F.f); }); flights = []; if (!out) finish(true); });
   function go() { picking = false; $("cr").classList.remove("wait"); $("setup").hidden = true; saveProfile(profile); open(profile.t); }
 
   function open(t) {
