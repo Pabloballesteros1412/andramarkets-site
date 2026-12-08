@@ -156,3 +156,34 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .an-gate h1{margin:0;font-weight:800;font-size:clamp(2rem,6vw,3.4rem);letter-spacing:-.03em;color:var(--ink-head)}
 .an-gate p{margin:0;color:var(--ink-2);font-size:1.0625rem}
 .an-gate a{color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
+
+/* ---------- The slim banner and the site's ground (owner, 8 Dec 2026) ----------
+   The filing is the picture: the banner is three short rows (the company and the count, the subjects,
+   the latest finding) and the space of every page stands behind the frame. */
+html,body{background:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:#000 url("space.webp") center/cover}
+.skip{position:absolute;left:-999em}.skip:focus{left:8px;top:8px;z-index:9;background:#000;color:#fff;padding:6px 10px}
+.cr-frame{background:transparent}
+.cr-world{padding-top:184px}
+.cr-sheet{box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.cr-panel{height:152px;background:rgba(0,0,0,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.cr-shade{display:none}
+.cr-ctl{top:8px;right:230px}
+.cr-brand,.cr-sub{display:none}
+.cr-count{top:20px;gap:12px;align-items:center}
+.cr-count span{font-size:12px;margin-top:0}
+.cr-count b{font-size:26px}
+.cr-tabs{top:60px;right:300px;gap:18px;font-size:15px;border-bottom:0}
+.cr-advice{left:auto;right:64px;top:70px;font-size:12px}
+.cr-found{top:102px}
+.cr-found li{height:46px;grid-template-columns:190px 1fr;border-bottom:0}
+.cr-found li:nth-child(n+2){display:none}
+.cr-found li::before{top:9px;bottom:9px}
+.cr-found .v{font-size:21px}
+.cr-found .t{flex-direction:row;align-items:baseline;gap:14px}
+.cr-found .l{font-size:16px}
+.cr-progress,.cr-panel::after{top:150px;height:2px}
+.cr-term{top:176px}
+.cr-end{background:rgba(0,0,0,.72)}
+.cr-brief{background:transparent}
+.an-gate{background:transparent}
