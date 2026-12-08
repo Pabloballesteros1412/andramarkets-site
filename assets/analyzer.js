@@ -318,6 +318,7 @@
   }
 
   function update(dt, now) {
+    if (picking) return;
     tick(dt);
     if (!craft || state === "idle" || state === "end" || state === "rest") return;
     var sp = craft;
@@ -869,7 +870,9 @@
       dp.appendChild(b);
     });
   }
-  function openSetup() { $("setup").hidden = false; renderList(""); renderChips(); $("q").value = ""; setTimeout(function () { $("q").focus(); }, 30); }
+  // Nothing is read while the reader is choosing: the film waits, and on a first visit there is no filing behind.
+  var picking = false;
+  function openSetup() { picking = true; $("setup").hidden = false; renderList(""); renderChips(); $("q").value = ""; setTimeout(function () { $("q").focus(); }, 30); }
   $("q").addEventListener("input", function () { renderList(this.value); });
   $("q").addEventListener("keydown", function (e) {
     if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(0, Math.min(shown.length - 1, sel + (e.key === "ArrowDown" ? 1 : -1))); if (shown[sel]) profile.t = shown[sel].ticker; renderList(this.value); }
@@ -880,7 +883,7 @@
   $("btnSetup2").addEventListener("click", openSetup);
   [$("btnReplay"), $("btnReplay2"), $("btnReplay3")].forEach(function (b) { b.addEventListener("click", function () { if (doc) start(); }); });
   $("btnSkip").addEventListener("click", function () { if (!doc) return; flights.forEach(function (F) { addRow(F.f); }); flights = []; if (!out) finish(true); });
-  function go() { $("setup").hidden = true; saveProfile(profile); open(profile.t); }
+  function go() { picking = false; $("cr").classList.remove("wait"); $("setup").hidden = true; saveProfile(profile); open(profile.t); }
 
   function open(t) {
     state = "idle";
@@ -915,7 +918,7 @@
     $("cr").hidden = false; resize();
     var q = new URLSearchParams(location.search);
     renderTabs();
-    if (q.get("t") || q.get("setup") === "0") { saveProfile(profile); open(profile.t); } else { open(profile.t); openSetup(); }
+    if (q.get("t") || q.get("setup") === "0") { saveProfile(profile); open(profile.t); } else { $("cr").classList.add("wait"); openSetup(); }
     requestAnimationFrame(frameLoop);
   }, function (err) { closed(err.message); });
   $("btnPdf").addEventListener("click", function () { if (doc) window.open("summary/?f=" + encodeURIComponent(doc._file), "_blank", "noopener"); });
