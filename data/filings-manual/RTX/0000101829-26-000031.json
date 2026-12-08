@@ -1,31 +1,255 @@
 {
   "findings": [
-    {"value": "1,349M", "label": "Shares of common stock outstanding at 30 Sep 2026", "category": "capital", "phrase": "there were 1,349,440,548 shares of Common Stock outstanding", "page": 2, "section": "", "kind": "neutral"},
-    {"value": "$24,965M", "label": "Q3 2026 net sales, against $22,478M a year earlier", "category": "capital", "phrase": "Total net sales 24,965 22,478 71,749 64,365", "page": 4, "section": "I.1", "kind": "pos"},
-    {"value": "$2,583M", "label": "Q3 2026 net income to common shareowners, against $1,918M a year earlier", "category": "capital", "phrase": "Net income attributable to common shareowners 2,583 1,918 6,781 5,110", "page": 4, "section": "I.1", "kind": "pos"},
-    {"value": "$1.89", "label": "Q3 2026 diluted EPS, against $1.41 a year earlier", "category": "capital", "phrase": "Diluted 1.89 1.41 4.96 3.77", "page": 4, "section": "I.1", "kind": "pos"},
-    {"value": "$8,270M", "label": "Operating cash flow, first nine months of 2026 ($6,402M a year earlier)", "category": "capital", "phrase": "Net cash flows provided by operating activities 8,270 6,402", "page": 7, "section": "I.1", "kind": "pos"},
-    {"value": "$1,964M", "label": "Capital expenditures, first nine months of 2026 ($1,657M a year earlier)", "category": "capital", "phrase": "Capital expenditures (1,964) (1,657)", "page": 7, "section": "I.1", "kind": "neutral"},
-    {"value": "13.4%", "label": "Q3 2026 operating profit margin, up from 11.2% a year earlier", "category": "capital", "phrase": "Operating profit margin 13.4 11.2 12.1 10.4", "page": 39, "section": "I.1", "kind": "pos"},
-    {"value": "$37,379M", "label": "Total debt at 30 Sep 2026, down from $37,904M at end of 2025", "category": "capital", "phrase": "Total debt 37,379 37,904", "page": 47, "section": "I.1", "kind": "neutral"},
-    {"value": "$9.2B", "label": "Cash and equivalents at 30 Sep 2026, about 22% held abroad", "category": "capital", "phrase": "we had cash and cash equivalents of $9.2 billion", "page": 47, "section": "I.1", "kind": "neutral"},
-    {"value": "$711M", "label": "Q3 2026 company-funded research and development spending", "category": "tech", "phrase": "Company-funded 711 684 2,064 2,018", "page": 38, "section": "I.1", "kind": "neutral"},
-    {"value": "$340B", "label": "Total backlog at 30 Sep 2026, up from $268B at end of 2025", "category": "products", "phrase": "Total backlog was $340 billion and $268 billion", "page": 42, "section": "I.1", "kind": "pos"},
-    {"value": "$59B", "label": "Q3 2026 defense bookings, against $23B a year earlier", "category": "products", "phrase": "Defense bookings were approximately $59 billion and $23 billion", "page": 42, "section": "I.1", "kind": "pos"},
-    {"value": "$23B", "label": "Seven-year Tomahawk cruise missile contract action from the DoW", "category": "products", "phrase": "a seven-year UCA valued at up to approximately $23 billion", "page": 34, "section": "I.1", "kind": "pos"},
-    {"value": "$24.4B", "label": "Value of up to five-year Standard Missile 6 contract action", "category": "products", "phrase": "(SM-6) with a total value of up to $24.4 billion", "page": 34, "section": "I.1", "kind": "pos"},
-    {"value": "+42%", "label": "Collins Aerospace Q3 2026 operating profit change, to $1,789M", "category": "products", "phrase": "Operating profit 1,789 1,260 42 4,402 3,521 25", "page": 42, "section": "I.1", "kind": "pos"},
-    {"value": "−19%", "label": "Pratt & Whitney Q3 2026 operating profit change, to $608M", "category": "products", "phrase": "Operating profit 608 751 (19) 2,056 1,823 13", "page": 43, "section": "I.1", "kind": "neg"},
-    {"value": "$130B", "label": "Raytheon backlog at 30 Sep 2026, up from $75B at end of 2025", "category": "products", "phrase": "Backlog was $130 billion as of September 30, 2026", "page": 45, "section": "I.1", "kind": "pos"},
-    {"value": "35.5%", "label": "Share of Q3 2026 net sales made to the U.S. government", "category": "risk", "phrase": "Sales to the U.S. government (1) 8,875 8,409 35.5 37.4", "page": 37, "section": "I.1", "kind": "neutral"},
-    {"value": "$0.4B", "label": "Q3 2026 Pratt & Whitney charge for a customer bankruptcy", "category": "risk", "phrase": "$0.4 billion charge at Pratt & Whitney related to a customer bankruptcy", "page": 39, "section": "I.1", "kind": "neg"},
-    {"value": "$1.7B", "label": "DCMA claim against Pratt & Whitney over Cost Accounting Standards", "category": "risk", "phrase": "recover alleged overpayments of approximately $1.7 billion plus interest", "page": 20, "section": "I.1", "kind": "neg"},
-    {"value": "$0.7B", "label": "Expected 2026 cash impact of the GTF powder metal matter", "category": "risk", "phrase": "cash impact related to the Powder Metal Matter of approximately $0.7 billion", "page": 48, "section": "I.1", "kind": "neg"},
-    {"value": "$185M", "label": "Accrued for export compliance matters at 30 Sep 2026", "category": "risk", "phrase": "We have $185 million accrued in the aggregate", "page": 22, "section": "I.1", "kind": "neg"},
-    {"value": "$0.6B", "label": "Agreed sale of Blue Canyon Technologies from the Raytheon segment", "category": "stakes", "phrase": "for proceeds of approximately $0.6 billion", "page": 9, "section": "I.1", "kind": "neutral"},
-    {"value": "59%", "label": "Pratt & Whitney program share in IAE LLC, maker of the PW1100G-JM engine", "category": "stakes", "phrase": "Pratt & Whitney holds a 59% program share interest", "page": 16, "section": "I.1", "kind": "neutral"}
+    {
+      "value": "1,349M",
+      "label": "Shares of common stock outstanding at 30 Sep 2026",
+      "category": "capital",
+      "phrase": "there were 1,349,440,548 shares of Common Stock outstanding",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$24,965M",
+      "label": "Q3 2026 net sales, against $22,478M a year earlier",
+      "category": "capital",
+      "phrase": "Total net sales 24,965 22,478 71,749 64,365",
+      "page": 4,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,583M",
+      "label": "Q3 2026 net income to common shareowners, against $1,918M a year earlier",
+      "category": "capital",
+      "phrase": "Net income attributable to common shareowners 2,583 1,918 6,781 5,110",
+      "page": 4,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.89",
+      "label": "Q3 2026 diluted EPS, against $1.41 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted 1.89 1.41 4.96 3.77",
+      "page": 4,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$8,270M",
+      "label": "Operating cash flow, first nine months of 2026 ($6,402M a year earlier)",
+      "category": "capital",
+      "phrase": "Net cash flows provided by operating activities 8,270 6,402",
+      "page": 7,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,964M",
+      "label": "Capital expenditures, first nine months of 2026 ($1,657M a year earlier)",
+      "category": "capital",
+      "phrase": "Capital expenditures (1,964) (1,657)",
+      "page": 7,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "13.4%",
+      "label": "Q3 2026 operating profit margin, up from 11.2% a year earlier",
+      "category": "capital",
+      "phrase": "Operating profit margin 13.4 11.2 12.1 10.4",
+      "page": 39,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$37,379M",
+      "label": "Total debt at 30 Sep 2026, down from $37,904M at end of 2025",
+      "category": "capital",
+      "phrase": "Total debt 37,379 37,904",
+      "page": 47,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9.2B",
+      "label": "Cash and equivalents at 30 Sep 2026, about 22% held abroad",
+      "category": "capital",
+      "phrase": "we had cash and cash equivalents of $9.2 billion",
+      "page": 47,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$711M",
+      "label": "Q3 2026 company-funded research and development spending",
+      "category": "tech",
+      "phrase": "Company-funded 711 684 2,064 2,018",
+      "page": 38,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$340B",
+      "label": "Total backlog at 30 Sep 2026, up from $268B at end of 2025",
+      "category": "products",
+      "phrase": "Total backlog was $340 billion and $268 billion",
+      "page": 42,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$59B",
+      "label": "Q3 2026 defense bookings, against $23B a year earlier",
+      "category": "products",
+      "phrase": "Defense bookings were approximately $59 billion and $23 billion",
+      "page": 42,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$23B",
+      "label": "Seven-year Tomahawk cruise missile contract action from the DoW",
+      "category": "products",
+      "phrase": "a seven-year UCA valued at up to approximately $23 billion",
+      "page": 34,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$24.4B",
+      "label": "Value of up to five-year Standard Missile 6 contract action",
+      "category": "products",
+      "phrase": "(SM-6) with a total value of up to $24.4 billion",
+      "page": 34,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+42%",
+      "label": "Collins Aerospace Q3 2026 operating profit change, to $1,789M",
+      "category": "products",
+      "phrase": "Operating profit 1,789 1,260 42 4,402 3,521 25",
+      "page": 42,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "−19%",
+      "label": "Pratt & Whitney Q3 2026 operating profit change, to $608M",
+      "category": "products",
+      "phrase": "Operating profit 608 751 (19) 2,056 1,823 13",
+      "page": 43,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$130B",
+      "label": "Raytheon backlog at 30 Sep 2026, up from $75B at end of 2025",
+      "category": "products",
+      "phrase": "Backlog was $130 billion as of September 30, 2026",
+      "page": 45,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "35.5%",
+      "label": "Share of Q3 2026 net sales made to the U.S. government",
+      "category": "risk",
+      "phrase": "Sales to the U.S. government (1) 8,875 8,409 35.5 37.4",
+      "page": 37,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.4B",
+      "label": "Q3 2026 Pratt & Whitney charge for a customer bankruptcy",
+      "category": "risk",
+      "phrase": "$0.4 billion charge at Pratt & Whitney related to a customer bankruptcy",
+      "page": 39,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.7B",
+      "label": "DCMA claim against Pratt & Whitney over Cost Accounting Standards",
+      "category": "risk",
+      "phrase": "recover alleged overpayments of approximately $1.7 billion plus interest",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$0.7B",
+      "label": "Expected 2026 cash impact of the GTF powder metal matter",
+      "category": "risk",
+      "phrase": "cash impact related to the Powder Metal Matter of approximately $0.7 billion",
+      "page": 48,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$185M",
+      "label": "Accrued for export compliance matters at 30 Sep 2026",
+      "category": "risk",
+      "phrase": "We have $185 million accrued in the aggregate",
+      "page": 22,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$0.6B",
+      "label": "Agreed sale of Blue Canyon Technologies from the Raytheon segment",
+      "category": "stakes",
+      "phrase": "for proceeds of approximately $0.6 billion",
+      "page": 9,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "59%",
+      "label": "Pratt & Whitney program share in IAE LLC, maker of the PW1100G-JM engine",
+      "category": "stakes",
+      "phrase": "Pratt & Whitney holds a 59% program share interest",
+      "page": 16,
+      "section": "I.1",
+      "kind": "neutral"
+    }
   ],
   "competitors": [],
-  "products": ["Tomahawk", "AMRAAM", "Standard Missile 6", "SM-3 IB", "Patriot", "PW1100G-JM", "V2500", "F135", "F117", "SPY-6", "NASAMS", "LTAMDS", "StormBreaker", "AIM-9X Sidewinder Block II", "Evolved SeaSparrow Missiles", "Patriot GEM-T", "Specter", "LIDS", "Army Collective Training Systems", "A320neo"],
-  "technologies": ["Geared Turbofan", "GTF", "powder metal", "Counter-Unmanned Aircraft System", "Customer Oriented Results and Excellence (CORE)", "Golden Dome for America"]
+  "products": [
+    "Tomahawk",
+    "AMRAAM",
+    "Standard Missile 6",
+    "SM-3 IB",
+    "Patriot",
+    "PW1100G-JM",
+    "V2500",
+    "F135",
+    "F117",
+    "SPY-6",
+    "NASAMS",
+    "LTAMDS",
+    "StormBreaker",
+    "AIM-9X Sidewinder Block II",
+    "Evolved SeaSparrow Missiles",
+    "Patriot GEM-T",
+    "Specter",
+    "LIDS",
+    "Army Collective Training Systems",
+    "A320neo"
+  ],
+  "technologies": [
+    "Geared Turbofan",
+    "GTF",
+    "powder metal",
+    "Counter-Unmanned Aircraft System",
+    "Customer Oriented Results and Excellence (CORE)",
+    "Golden Dome for America"
+  ],
+  "brief": [
+    "Net sales for the third quarter of 2026 were $24,965 million, against $22,478 million a year earlier, and diluted EPS was $1.89 against $1.41. The operating profit margin rose to 13.4% from 11.2%.",
+    "Total backlog reached $340 billion at 30 Sep 2026, up from $268 billion at the end of 2025, with defense bookings of $59 billion in the quarter. Collins Aerospace operating profit rose 42%, while Pratt & Whitney's fell 19% and the segment booked a $0.4 billion charge for a customer bankruptcy."
+  ]
 }

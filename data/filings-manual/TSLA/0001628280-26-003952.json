@@ -1,262 +1,266 @@
 {
- "findings": [
-  {
-   "value": "$94.83B",
-   "label": "2025 total revenue, down $2.86B on 2024",
-   "category": "capital",
-   "phrase": "we recognized total revenues of $94.83 billion",
-   "page": 31,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "$3.79B",
-   "label": "2025 net income to common stockholders, down $3.30B on 2024",
-   "category": "capital",
-   "phrase": "net income attributable to common stockholders was $3.79 billion",
-   "page": 31,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "$1.08",
-   "label": "2025 diluted earnings per share, against $2.04 in 2024",
-   "category": "capital",
-   "phrase": "Diluted 1.08 2.04 4.30",
-   "page": 50,
-   "section": "8",
-   "kind": "neg"
-  },
-  {
-   "value": "$44.06B",
-   "label": "Cash, cash equivalents and investments at end of 2025, up $7.50B",
-   "category": "capital",
-   "phrase": "We ended 2025 with $44.06 billion in cash",
-   "page": 31,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": ">$20B",
-   "label": "Expected 2026 capital expenditures, driven by AI compute and data centers",
-   "category": "capital",
-   "phrase": "capital expenditures to be in excess of $20 billion",
-   "page": 33,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "17.8%",
-   "label": "2025 total automotive gross margin, down from 18.4%",
-   "category": "capital",
-   "phrase": "Gross margin for total automotive decreased from 18.4% to 17.8%",
-   "page": 39,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "$8.18B",
-   "label": "Debt principal outstanding at end of 2025, $1.58B of it current",
-   "category": "capital",
-   "phrase": "indebtedness, of which $1.58 billion is current",
-   "page": 42,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$892.93B",
-   "label": "Market value of stock held by non-affiliates, June 30, 2025",
-   "category": "capital",
-   "phrase": "was $892.93 billion (based on the closing price",
-   "page": 2,
-   "section": "",
-   "kind": "neutral"
-  },
-  {
-   "value": "$200M",
-   "label": "Punitive damages in Benavides Autopilot fatality verdict, Aug 2025",
-   "category": "risk",
-   "phrase": "The jury also awarded $200 million in punitive damages.",
-   "page": 91,
-   "section": "3",
-   "kind": "neg"
-  },
-  {
-   "value": "MUSK",
-   "label": "Company depends on CEO Elon Musk, who also runs SpaceX, xAI and others",
-   "category": "risk",
-   "phrase": "We are highly dependent on the services of Elon Musk,",
-   "page": 19,
-   "section": "1A",
-   "kind": "neg"
-  },
-  {
-   "value": "CATL",
-   "label": "Battery cells rely on a few suppliers, named Panasonic and CATL",
-   "category": "risk",
-   "phrase": "Currently, we rely on suppliers such as Panasonic and Contemporary",
-   "page": 14,
-   "section": "1A",
-   "kind": "neg"
-  },
-  {
-   "value": "−28%",
-   "label": "2025 regulatory credits revenue, down $770M as the OBBBA restricted programs",
-   "category": "risk",
-   "phrase": "Automotive regulatory credits revenue decreased $770 million, or 28%,",
-   "page": 37,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "SAMSUNG",
-   "label": "New collaboration with Samsung to make AI semiconductors in the U.S.",
-   "category": "tech",
-   "phrase": "announced a new collaboration with Samsung to manufacture advanced semiconductors",
-   "page": 4,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "$6,816M",
-   "label": "AI infrastructure in property and equipment at end of 2025, up from $5,152M",
-   "category": "tech",
-   "phrase": "AI infrastructure 6,816 5,152",
-   "page": 72,
-   "section": "8",
-   "kind": "neutral"
-  },
-  {
-   "value": "+41%",
-   "label": "2025 R&D expense rise of $1.87B, mostly AI and other programs",
-   "category": "tech",
-   "phrase": "R&D expense increased $1.87 billion, or 41%,",
-   "page": 40,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "1.64M",
-   "label": "Consumer vehicles delivered in 2025; 1.66M produced",
-   "category": "products",
-   "phrase": "delivered approximately 1.64 million consumer vehicles",
-   "page": 31,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "46.7 GWh",
-   "label": "Energy storage deployed in 2025",
-   "category": "products",
-   "phrase": "we deployed 46.7 GWh of energy storage products",
-   "page": 31,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "+27%",
-   "label": "2025 energy generation and storage revenue rise of $2.69B",
-   "category": "products",
-   "phrase": "Energy generation and storage revenue increased $2.69 billion, or 27%,",
-   "page": 38,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "ROBOTAXI",
-   "label": "Autonomous ride-hailing service launched in June 2025",
-   "category": "products",
-   "phrase": "In June 2025, we launched our Robotaxi service,",
-   "page": 2,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "$2B",
-   "label": "Agreed investment in xAI Series E preferred stock, January 2026",
-   "category": "stakes",
-   "phrase": "Tesla entered into an agreement to invest approximately $2 billion",
-   "page": 95,
-   "section": "9B",
-   "kind": "neutral"
-  },
-  {
-   "value": "$430M",
-   "label": "2025 revenue from related party xAI for Megapack purchases",
-   "category": "stakes",
-   "phrase": "we recognized $430 million of revenues and $285 million",
-   "page": 92,
-   "section": "3",
-   "kind": "neutral"
-  },
-  {
-   "value": "423.7M",
-   "label": "Restricted shares in the 2025 CEO Performance Award, in 12 tranches",
-   "category": "stakes",
-   "phrase": "granted approximately 423.7 million shares of performance-based restricted stock",
-   "page": 80,
-   "section": "8",
-   "kind": "neutral"
-  },
-  {
-   "value": "UTILITY",
-   "label": "Traditional local utilities named as main rivals in energy generation",
-   "category": "rivals",
-   "phrase": "The primary competitors to our energy generation business are",
-   "page": 11,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "CHINA",
-   "label": "Many major automakers sell electric vehicles in the U.S., China and Europe",
-   "category": "rivals",
-   "phrase": "available today in major markets including the U.S., China and Europe",
-   "page": 10,
-   "section": "1",
-   "kind": "neg"
-  },
-  {
-   "value": "RIDE-HAILING",
-   "label": "Robotaxi to compete with traditional ride-hailing and taxi services",
-   "category": "rivals",
-   "phrase": "along with traditional ride-hailing and taxi services,",
-   "page": 10,
-   "section": "1",
-   "kind": "neutral"
-  }
- ],
- "competitors": [],
- "products": [
-  "Model 3",
-  "Model Y",
-  "Model S",
-  "Model X",
-  "Cybertruck",
-  "Tesla Semi",
-  "Cybercab",
-  "Robotaxi",
-  "Optimus",
-  "Powerwall",
-  "Megapack",
-  "Megapack 3",
-  "Megablock",
-  "Solar Roof",
-  "Supercharger",
-  "FSD (Supervised)",
-  "Autobidder",
-  "Powerhub",
-  "Tesla Diner",
-  "Tesla Mobile Service"
- ],
- "technologies": [
-  "Full Self-Driving",
-  "Autopilot",
-  "Cortex",
-  "Cortex 2",
-  "North American Charging Standard",
-  "NACS",
-  "lithium-ion",
-  "over-the-air software updates"
- ]
+  "findings": [
+    {
+      "value": "$94.83B",
+      "label": "2025 total revenue, down $2.86B on 2024",
+      "category": "capital",
+      "phrase": "we recognized total revenues of $94.83 billion",
+      "page": 31,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$3.79B",
+      "label": "2025 net income to common stockholders, down $3.30B on 2024",
+      "category": "capital",
+      "phrase": "net income attributable to common stockholders was $3.79 billion",
+      "page": 31,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.08",
+      "label": "2025 diluted earnings per share, against $2.04 in 2024",
+      "category": "capital",
+      "phrase": "Diluted 1.08 2.04 4.30",
+      "page": 50,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$44.06B",
+      "label": "Cash, cash equivalents and investments at end of 2025, up $7.50B",
+      "category": "capital",
+      "phrase": "We ended 2025 with $44.06 billion in cash",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": ">$20B",
+      "label": "Expected 2026 capital expenditures, driven by AI compute and data centers",
+      "category": "capital",
+      "phrase": "capital expenditures to be in excess of $20 billion",
+      "page": 33,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "17.8%",
+      "label": "2025 total automotive gross margin, down from 18.4%",
+      "category": "capital",
+      "phrase": "Gross margin for total automotive decreased from 18.4% to 17.8%",
+      "page": 39,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$8.18B",
+      "label": "Debt principal outstanding at end of 2025, $1.58B of it current",
+      "category": "capital",
+      "phrase": "indebtedness, of which $1.58 billion is current",
+      "page": 42,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$892.93B",
+      "label": "Market value of stock held by non-affiliates, June 30, 2025",
+      "category": "capital",
+      "phrase": "was $892.93 billion (based on the closing price",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$200M",
+      "label": "Punitive damages in Benavides Autopilot fatality verdict, Aug 2025",
+      "category": "risk",
+      "phrase": "The jury also awarded $200 million in punitive damages.",
+      "page": 91,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "MUSK",
+      "label": "Company depends on CEO Elon Musk, who also runs SpaceX, xAI and others",
+      "category": "risk",
+      "phrase": "We are highly dependent on the services of Elon Musk,",
+      "page": 19,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "CATL",
+      "label": "Battery cells rely on a few suppliers, named Panasonic and CATL",
+      "category": "risk",
+      "phrase": "Currently, we rely on suppliers such as Panasonic and Contemporary",
+      "page": 14,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "−28%",
+      "label": "2025 regulatory credits revenue, down $770M as the OBBBA restricted programs",
+      "category": "risk",
+      "phrase": "Automotive regulatory credits revenue decreased $770 million, or 28%,",
+      "page": 37,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "SAMSUNG",
+      "label": "New collaboration with Samsung to make AI semiconductors in the U.S.",
+      "category": "tech",
+      "phrase": "announced a new collaboration with Samsung to manufacture advanced semiconductors",
+      "page": 4,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$6,816M",
+      "label": "AI infrastructure in property and equipment at end of 2025, up from $5,152M",
+      "category": "tech",
+      "phrase": "AI infrastructure 6,816 5,152",
+      "page": 72,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "+41%",
+      "label": "2025 R&D expense rise of $1.87B, mostly AI and other programs",
+      "category": "tech",
+      "phrase": "R&D expense increased $1.87 billion, or 41%,",
+      "page": 40,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "1.64M",
+      "label": "Consumer vehicles delivered in 2025; 1.66M produced",
+      "category": "products",
+      "phrase": "delivered approximately 1.64 million consumer vehicles",
+      "page": 31,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "46.7 GWh",
+      "label": "Energy storage deployed in 2025",
+      "category": "products",
+      "phrase": "we deployed 46.7 GWh of energy storage products",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+27%",
+      "label": "2025 energy generation and storage revenue rise of $2.69B",
+      "category": "products",
+      "phrase": "Energy generation and storage revenue increased $2.69 billion, or 27%,",
+      "page": 38,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "ROBOTAXI",
+      "label": "Autonomous ride-hailing service launched in June 2025",
+      "category": "products",
+      "phrase": "In June 2025, we launched our Robotaxi service,",
+      "page": 2,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2B",
+      "label": "Agreed investment in xAI Series E preferred stock, January 2026",
+      "category": "stakes",
+      "phrase": "Tesla entered into an agreement to invest approximately $2 billion",
+      "page": 95,
+      "section": "9B",
+      "kind": "neutral"
+    },
+    {
+      "value": "$430M",
+      "label": "2025 revenue from related party xAI for Megapack purchases",
+      "category": "stakes",
+      "phrase": "we recognized $430 million of revenues and $285 million",
+      "page": 92,
+      "section": "3",
+      "kind": "neutral"
+    },
+    {
+      "value": "423.7M",
+      "label": "Restricted shares in the 2025 CEO Performance Award, in 12 tranches",
+      "category": "stakes",
+      "phrase": "granted approximately 423.7 million shares of performance-based restricted stock",
+      "page": 80,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "UTILITY",
+      "label": "Traditional local utilities named as main rivals in energy generation",
+      "category": "rivals",
+      "phrase": "The primary competitors to our energy generation business are",
+      "page": 11,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "CHINA",
+      "label": "Many major automakers sell electric vehicles in the U.S., China and Europe",
+      "category": "rivals",
+      "phrase": "available today in major markets including the U.S., China and Europe",
+      "page": 10,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "RIDE-HAILING",
+      "label": "Robotaxi to compete with traditional ride-hailing and taxi services",
+      "category": "rivals",
+      "phrase": "along with traditional ride-hailing and taxi services,",
+      "page": 10,
+      "section": "1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Model 3",
+    "Model Y",
+    "Model S",
+    "Model X",
+    "Cybertruck",
+    "Tesla Semi",
+    "Cybercab",
+    "Robotaxi",
+    "Optimus",
+    "Powerwall",
+    "Megapack",
+    "Megapack 3",
+    "Megablock",
+    "Solar Roof",
+    "Supercharger",
+    "FSD (Supervised)",
+    "Autobidder",
+    "Powerhub",
+    "Tesla Diner",
+    "Tesla Mobile Service"
+  ],
+  "technologies": [
+    "Full Self-Driving",
+    "Autopilot",
+    "Cortex",
+    "Cortex 2",
+    "North American Charging Standard",
+    "NACS",
+    "lithium-ion",
+    "over-the-air software updates"
+  ],
+  "brief": [
+    "Tesla reported 2025 total revenue of $94.83 billion, down $2.86 billion on 2024, and net income to common stockholders of $3.79 billion, down $3.30 billion. Diluted earnings per share were $1.08 against $2.04.",
+    "Energy generation and storage revenue rose 27%, while regulatory credits revenue fell 28%. R&D expense rose 41%, mostly on AI and other programs. The company expects 2026 capital expenditures above $20 billion and held $44.06 billion of cash and investments at the end of 2025."
+  ]
 }

@@ -1,243 +1,247 @@
 {
- "findings": [
-  {
-   "value": "$32,322M",
-   "label": "Q3 2026 total operating revenues, up 5.3% from $30,709M a year earlier",
-   "category": "capital",
-   "phrase": "Total operating revenues 32,322 30,709 95,386 92,182",
-   "page": 3,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$891M",
-   "label": "Q3 2026 net income attributable to AT&T, vs $9,314M a year earlier",
-   "category": "capital",
-   "phrase": "Net Income Attributable to AT&T 891 9,314 9,347 18,165",
-   "page": 3,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$0.12",
-   "label": "Q3 2026 diluted EPS, vs $1.29 a year earlier",
-   "category": "capital",
-   "phrase": "Diluted Earnings Per Share Attributable to Common Stock 0.12 1.29 1.33 2.51",
-   "page": 3,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$28,915M",
-   "label": "Operating cash flow from continuing operations, first nine months of 2026",
-   "category": "capital",
-   "phrase": "Net Cash Provided by Operating Activities from Continuing Operations 28,915 28,964",
-   "page": 6,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$15,638M",
-   "label": "Capital expenditures, first nine months of 2026, vs $14,061M a year earlier",
-   "category": "capital",
-   "phrase": "Capital expenditures (15,638) (14,061)",
-   "page": 6,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "12.7%",
-   "label": "Q3 2026 operating income margin, down from 19.9% a year earlier",
-   "category": "capital",
-   "phrase": "decreased from 19.9% in 2025 to 12.7% in 2026",
-   "page": 27,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$10,767M",
-   "label": "Cash and equivalents at 30 Sep 2026, down $7,467M since year end",
-   "category": "capital",
-   "phrase": "We had $10,767 in cash and cash equivalents available",
-   "page": 34,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$159,627M",
-   "label": "Total debt at 30 Sep 2026, up from $136,100M at end of 2025",
-   "category": "capital",
-   "phrase": "Total debt 159,627 136,100",
-   "page": 34,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "56.1%",
-   "label": "Debt ratio at 30 Sep 2026, vs 51.4% at end of 2025",
-   "category": "capital",
-   "phrase": "our debt ratio was 56.1%, compared to 52.0%",
-   "page": 37,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$8,496M",
-   "label": "Buyback authorization still available at 30 Sep 2026",
-   "category": "capital",
-   "phrase": "approximately $8,496 remained available for repurchases under the 2026 Authorization",
-   "page": 36,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "+23.4%",
-   "label": "Q3 2026 advanced home internet revenue growth, to $2,975M",
-   "category": "products",
-   "phrase": "Advanced home internet 2,975 2,411 23.4 8,700 6,908 25.9",
-   "page": 28,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+18.7%",
-   "label": "Q3 2026 fiber revenue growth, including acquired Lumen customers",
-   "category": "products",
-   "phrase": "Fiber revenues increased 18.7% in the third quarter",
-   "page": 30,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+74.8%",
-   "label": "AT&T Internet Air connections, 2,231K at 30 Sep 2026",
-   "category": "products",
-   "phrase": "AT&T Internet Air (AIA) 2,231 1,276 74.8",
-   "page": 30,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "0.92%",
-   "label": "Q3 2026 postpaid phone churn, unchanged on a year earlier",
-   "category": "products",
-   "phrase": "Postpaid phone churn3 0.92 0.92 — BP 0.89 0.87 2 BP",
-   "page": 29,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "−24.5%",
-   "label": "Q3 2026 Legacy (copper) segment revenue decline, to $1,519M",
-   "category": "products",
-   "phrase": "Segment Operating Revenues 1,519 2,013 (24.5) 4,919 6,583 (25.3)",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "110,237K",
-   "label": "Retail wireless subscribers at 30 Sep 2026, up 1.3%",
-   "category": "products",
-   "phrase": "Retail Wireless Subscribers1 110,237 108,799 1.3",
-   "page": 29,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "3.45 GHz",
-   "label": "Spectrum bands bought from EchoStar to expand the 5G network",
-   "category": "tech",
-   "phrase": "acquisition of 600 MHz and 3.45 GHz Federal Communications Commission",
-   "page": 20,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$22,650M",
-   "label": "Price paid for EchoStar's FCC spectrum licenses, closed 28 Jul 2026",
-   "category": "stakes",
-   "phrase": "licenses from EchoStar Corporation for $22,650",
-   "page": 20,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$5,756M",
-   "label": "Price paid for Lumen's Mass Markets fiber business, closed 2 Feb 2026",
-   "category": "stakes",
-   "phrase": "Lumen’s Mass Markets fiber business for $5,756",
-   "page": 20,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "50%",
-   "label": "Stake in Composite Fiber 37 to be sold to GIP and CPP Investments",
-   "category": "stakes",
-   "phrase": "to sell a 50% interest in Composite Fiber 37",
-   "page": 20,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$2,000M",
-   "label": "Cash expected at closing of the Mexico wireless sale, due Q1 2027",
-   "category": "stakes",
-   "phrase": "We expect to receive approximately $2,000 in cash at closing",
-   "page": 20,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$2,560M",
-   "label": "Pre-tax impairment on the held-for-sale Mexico wireless business in Q3 2026",
-   "category": "risk",
-   "phrase": "pre-tax impairment charge of approximately $2,560",
-   "page": 20,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$1,682M",
-   "label": "Extra collateral due if credit ratings fell by set levels",
-   "category": "risk",
-   "phrase": "required to post additional collateral of $1,682",
-   "page": 19,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "Verizon",
-   "label": "Satellite joint venture formed with Verizon and T-Mobile to cover dead zones",
-   "category": "rivals",
-   "phrase": "with a subsidiary of Verizon Communications Inc. and T-Mobile USA",
-   "page": 20,
-   "section": "I.1",
-   "kind": "neutral"
-  }
- ],
- "competitors": [],
- "products": [
-  "AT&T Fiber",
-  "AT&T Business Fiber",
-  "AT&T Internet Air",
-  "AT&T Internet Air for Business",
-  "FirstNet",
-  "Advanced home internet"
- ],
- "technologies": [
-  "5G",
-  "fiber",
-  "Fixed Wireless",
-  "600 MHz",
-  "3.45 GHz",
-  "VoIP",
-  "Virtual Private Network",
-  "direct-to-device",
-  "IP-based infrastructure",
-  "TDM-based services",
-  "E911",
-  "artificial intelligence"
- ]
+  "findings": [
+    {
+      "value": "$32,322M",
+      "label": "Q3 2026 total operating revenues, up 5.3% from $30,709M a year earlier",
+      "category": "capital",
+      "phrase": "Total operating revenues 32,322 30,709 95,386 92,182",
+      "page": 3,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$891M",
+      "label": "Q3 2026 net income attributable to AT&T, vs $9,314M a year earlier",
+      "category": "capital",
+      "phrase": "Net Income Attributable to AT&T 891 9,314 9,347 18,165",
+      "page": 3,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$0.12",
+      "label": "Q3 2026 diluted EPS, vs $1.29 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted Earnings Per Share Attributable to Common Stock 0.12 1.29 1.33 2.51",
+      "page": 3,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$28,915M",
+      "label": "Operating cash flow from continuing operations, first nine months of 2026",
+      "category": "capital",
+      "phrase": "Net Cash Provided by Operating Activities from Continuing Operations 28,915 28,964",
+      "page": 6,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$15,638M",
+      "label": "Capital expenditures, first nine months of 2026, vs $14,061M a year earlier",
+      "category": "capital",
+      "phrase": "Capital expenditures (15,638) (14,061)",
+      "page": 6,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "12.7%",
+      "label": "Q3 2026 operating income margin, down from 19.9% a year earlier",
+      "category": "capital",
+      "phrase": "decreased from 19.9% in 2025 to 12.7% in 2026",
+      "page": 27,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$10,767M",
+      "label": "Cash and equivalents at 30 Sep 2026, down $7,467M since year end",
+      "category": "capital",
+      "phrase": "We had $10,767 in cash and cash equivalents available",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$159,627M",
+      "label": "Total debt at 30 Sep 2026, up from $136,100M at end of 2025",
+      "category": "capital",
+      "phrase": "Total debt 159,627 136,100",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "56.1%",
+      "label": "Debt ratio at 30 Sep 2026, vs 51.4% at end of 2025",
+      "category": "capital",
+      "phrase": "our debt ratio was 56.1%, compared to 52.0%",
+      "page": 37,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$8,496M",
+      "label": "Buyback authorization still available at 30 Sep 2026",
+      "category": "capital",
+      "phrase": "approximately $8,496 remained available for repurchases under the 2026 Authorization",
+      "page": 36,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+23.4%",
+      "label": "Q3 2026 advanced home internet revenue growth, to $2,975M",
+      "category": "products",
+      "phrase": "Advanced home internet 2,975 2,411 23.4 8,700 6,908 25.9",
+      "page": 28,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+18.7%",
+      "label": "Q3 2026 fiber revenue growth, including acquired Lumen customers",
+      "category": "products",
+      "phrase": "Fiber revenues increased 18.7% in the third quarter",
+      "page": 30,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+74.8%",
+      "label": "AT&T Internet Air connections, 2,231K at 30 Sep 2026",
+      "category": "products",
+      "phrase": "AT&T Internet Air (AIA) 2,231 1,276 74.8",
+      "page": 30,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "0.92%",
+      "label": "Q3 2026 postpaid phone churn, unchanged on a year earlier",
+      "category": "products",
+      "phrase": "Postpaid phone churn3 0.92 0.92 — BP 0.89 0.87 2 BP",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "−24.5%",
+      "label": "Q3 2026 Legacy (copper) segment revenue decline, to $1,519M",
+      "category": "products",
+      "phrase": "Segment Operating Revenues 1,519 2,013 (24.5) 4,919 6,583 (25.3)",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "110,237K",
+      "label": "Retail wireless subscribers at 30 Sep 2026, up 1.3%",
+      "category": "products",
+      "phrase": "Retail Wireless Subscribers1 110,237 108,799 1.3",
+      "page": 29,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "3.45 GHz",
+      "label": "Spectrum bands bought from EchoStar to expand the 5G network",
+      "category": "tech",
+      "phrase": "acquisition of 600 MHz and 3.45 GHz Federal Communications Commission",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$22,650M",
+      "label": "Price paid for EchoStar's FCC spectrum licenses, closed 28 Jul 2026",
+      "category": "stakes",
+      "phrase": "licenses from EchoStar Corporation for $22,650",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5,756M",
+      "label": "Price paid for Lumen's Mass Markets fiber business, closed 2 Feb 2026",
+      "category": "stakes",
+      "phrase": "Lumen’s Mass Markets fiber business for $5,756",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "50%",
+      "label": "Stake in Composite Fiber 37 to be sold to GIP and CPP Investments",
+      "category": "stakes",
+      "phrase": "to sell a 50% interest in Composite Fiber 37",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,000M",
+      "label": "Cash expected at closing of the Mexico wireless sale, due Q1 2027",
+      "category": "stakes",
+      "phrase": "We expect to receive approximately $2,000 in cash at closing",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,560M",
+      "label": "Pre-tax impairment on the held-for-sale Mexico wireless business in Q3 2026",
+      "category": "risk",
+      "phrase": "pre-tax impairment charge of approximately $2,560",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$1,682M",
+      "label": "Extra collateral due if credit ratings fell by set levels",
+      "category": "risk",
+      "phrase": "required to post additional collateral of $1,682",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "Verizon",
+      "label": "Satellite joint venture formed with Verizon and T-Mobile to cover dead zones",
+      "category": "rivals",
+      "phrase": "with a subsidiary of Verizon Communications Inc. and T-Mobile USA",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "AT&T Fiber",
+    "AT&T Business Fiber",
+    "AT&T Internet Air",
+    "AT&T Internet Air for Business",
+    "FirstNet",
+    "Advanced home internet"
+  ],
+  "technologies": [
+    "5G",
+    "fiber",
+    "Fixed Wireless",
+    "600 MHz",
+    "3.45 GHz",
+    "VoIP",
+    "Virtual Private Network",
+    "direct-to-device",
+    "IP-based infrastructure",
+    "TDM-based services",
+    "E911",
+    "artificial intelligence"
+  ],
+  "brief": [
+    "Operating revenues for the third quarter of 2026 were $32,322 million, up 5.3% from $30,709 million. Net income attributable to AT&T was $891 million, against $9,314 million a year earlier, and the quarter carried a $2,560 million pre-tax impairment on the held-for-sale Mexico wireless business.",
+    "Total debt rose to $159,627 million at 30 Sep 2026 from $136,100 million at the end of 2025. The company paid $22,650 million for EchoStar's spectrum licenses and $5,756 million for Lumen's Mass Markets fiber business. Fiber revenue grew 18.7% in the quarter."
+  ]
 }

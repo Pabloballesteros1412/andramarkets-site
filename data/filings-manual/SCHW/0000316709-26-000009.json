@@ -1,30 +1,270 @@
-{"findings": [
-{"value": "$156.3B", "label": "Market value of voting stock held by non-affiliates, June 30, 2025", "category": "capital", "phrase": "non-affiliates of the registrant was $156.3 billion", "page": 1, "section": "", "kind": "neutral"},
-{"value": "$11.90T", "label": "Client assets at December 31, 2025", "category": "products", "phrase": "Schwab had $11.90 trillion in client assets", "page": 3, "section": "1", "kind": "pos"},
-{"value": "wirehouses", "label": "Advisor Services competes with custodians, wirehouses, broker-dealers and fintechs", "category": "rivals", "phrase": "we compete with institutional custodians, wirehouses", "page": 3, "section": "1", "kind": "neutral"},
-{"value": "$660M", "label": "Agreed price for Forge Global, a private-market platform; close expected March 2026", "category": "stakes", "phrase": "in a transaction valued at approximately $660 million", "page": 4, "section": "1", "kind": "neutral"},
-{"value": "Cloud", "label": "Systems rely more and more on cloud providers, whose outages have hit client access", "category": "tech", "phrase": "Cloud technologies are critical to the operation of our systems", "page": 16, "section": "1A", "kind": "neg"},
-{"value": "2026", "label": "Year Schwab plans to begin spot trading in select cryptocurrencies", "category": "products", "phrase": "In 2026, the Company anticipates it will begin offering expanded", "page": 20, "section": "1A", "kind": "neutral"},
-{"value": "231", "label": "Investment services peer index: $100 at end-2020 grew to $231 by 2025 (Schwab $201)", "category": "rivals", "phrase": "Dow Jones U.S. Investment Services Index 100 140 126 143 183 231", "page": 24, "section": "5", "kind": "neutral"},
-{"value": "47.9%", "label": "Pre-tax profit margin in 2025, up from 39.2% in 2024", "category": "capital", "phrase": "Pre-tax profit margin 47.9 39.2 33.9", "page": 30, "section": "7", "kind": "pos"},
-{"value": "$519.4B", "label": "Core net new client assets in 2025, up 42% on 2024", "category": "products", "phrase": "Core net new assets for 2025 totaled $519.4 billion, increasing 42%", "page": 31, "section": "7", "kind": "pos"},
-{"value": "38.5M", "label": "Active brokerage accounts at end-2025, up 6% on a year earlier", "category": "products", "phrase": "active brokerage accounts totaled 38.5 million as of December 31, 2025", "page": 31, "section": "7", "kind": "pos"},
-{"value": "$8.9B", "label": "Net income in 2025, up 49% on 2024", "category": "capital", "phrase": "Net income reached $8.9 billion in 2025, rising 49% from 2024", "page": 31, "section": "7", "kind": "pos"},
-{"value": "$4.65", "label": "Diluted EPS in 2025, up 56% on 2024", "category": "capital", "phrase": "diluted EPS was $4.65, an increase of 56% over the prior year", "page": 31, "section": "7", "kind": "pos"},
-{"value": "$23.9B", "label": "Total net revenues in 2025, up 22% on 2024", "category": "capital", "phrase": "Total net revenues increased 22% year-over-year to $23.9 billion", "page": 31, "section": "7", "kind": "pos"},
-{"value": "−90%", "label": "Bank supplemental funding cut by $44.8B in 2025, to $5.1B at year-end", "category": "capital", "phrase": "reduced bank supplemental funding in 2025 by $44.8 billion, or 90%", "page": 31, "section": "7", "kind": "pos"},
-{"value": "$7.3B", "label": "Common stock repurchased in 2025", "category": "capital", "phrase": "Total common stock repurchased during the year amounted to $7.3 billion", "page": 32, "section": "7", "kind": "neutral"},
-{"value": "$2.0B", "label": "Annual run-rate cost synergies realized from the Ameritrade integration", "category": "stakes", "phrase": "we realized annualized run-rate cost synergies of approximately $2.0 billion", "page": 33, "section": "7", "kind": "pos"},
-{"value": "+5.5–6.5%", "label": "Expected 2026 growth in expenses excluding interest, before Forge costs", "category": "capital", "phrase": "will increase approximately 5.5% to 6.5% from 2025", "page": 40, "section": "7", "kind": "neutral"},
-{"value": "$602M", "label": "2025 capital spending, mostly software and IT equipment", "category": "tech", "phrase": "Total capital expenditures were $602 million, $607 million, and $804 million", "page": 41, "section": "7", "kind": "neutral"},
-{"value": "−4.4%", "label": "Simulated change in net interest revenue if rates fall 100 basis points", "category": "risk", "phrase": "Decrease of 100 basis points (4.4)% (4.6)%", "page": 49, "section": "7", "kind": "neg"},
-{"value": "$9.3B", "label": "Net cash from operating activities in 2025", "category": "capital", "phrase": "Net cash inflows from operations during 2025 were $9.3 billion", "page": 52, "section": "7", "kind": "pos"},
-{"value": "+19%", "label": "Quarterly dividend raised in January 2026 to $.32 per share", "category": "capital", "phrase": "a five cent, or 19%, increase in the quarterly cash dividend", "page": 56, "section": "7", "kind": "pos"},
-{"value": "$13.1B", "label": "TD Bank affiliate sold its whole Schwab stake in a February 2025 offering", "category": "stakes", "phrase": "sold 133.8 million shares of the Company’s common stock", "page": 57, "section": "7", "kind": "neutral"},
-{"value": "41%", "label": "Share of First Mortgage and HELOC portfolios concentrated in California", "category": "risk", "phrase": "of the First Mortgage and HELOC portfolios were concentrated in California", "page": 63, "section": "8", "kind": "neutral"},
-{"value": "$60B", "label": "Minimum balances Schwab must keep swept to TD banks through July 2034", "category": "risk", "phrase": "maintain IDA balances above a minimum of $60 billion", "page": 74, "section": "8", "kind": "neg"},
-{"value": "Corrente", "label": "Antitrust class action over the Ameritrade deal; settlement approved, under appeal", "category": "risk", "phrase": "alleges that CSC’s acquisition of Ameritrade violated Section 7", "page": 75, "section": "8", "kind": "neutral"}
-],
-"competitors": [],
-"products": ["Schwab Funds", "Schwab ETFs", "Mutual Fund Marketplace", "Mutual Fund OneSource", "Schwab Alternative Investment OneSource", "Alternative Investment Select", "Schwab Stock Slices", "Schwab Starter Kit", "Schwab Private Client Services", "Schwab Private Wealth Services", "Schwab Wealth Advisory", "Schwab Advisor Network", "Schwab Trading Powered by Ameritrade", "thinkorswim", "Schwab Equity Ratings", "Schwab Trading Activity Index", "Schwab Personal Choice Retirement Account", "Schwab Private Issuer Equity Services", "Schwab Advisor Portfolio Connect", "Schwab Advisor ProDirect", "IMPACT", "Schwab One", "Pledged Asset Line", "Schwab Network", "SchwabPlan Retirement Savings and Investment Plan"],
-"technologies": ["thinkorswim", "thinkpipes", "iRebal", "Schwab Advisor Portfolio Connect", "artificial intelligence", "cloud technologies", "blockchain technology"]}
+{
+  "findings": [
+    {
+      "value": "$156.3B",
+      "label": "Market value of voting stock held by non-affiliates, June 30, 2025",
+      "category": "capital",
+      "phrase": "non-affiliates of the registrant was $156.3 billion",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$11.90T",
+      "label": "Client assets at December 31, 2025",
+      "category": "products",
+      "phrase": "Schwab had $11.90 trillion in client assets",
+      "page": 3,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "wirehouses",
+      "label": "Advisor Services competes with custodians, wirehouses, broker-dealers and fintechs",
+      "category": "rivals",
+      "phrase": "we compete with institutional custodians, wirehouses",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$660M",
+      "label": "Agreed price for Forge Global, a private-market platform; close expected March 2026",
+      "category": "stakes",
+      "phrase": "in a transaction valued at approximately $660 million",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Cloud",
+      "label": "Systems rely more and more on cloud providers, whose outages have hit client access",
+      "category": "tech",
+      "phrase": "Cloud technologies are critical to the operation of our systems",
+      "page": 16,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "2026",
+      "label": "Year Schwab plans to begin spot trading in select cryptocurrencies",
+      "category": "products",
+      "phrase": "In 2026, the Company anticipates it will begin offering expanded",
+      "page": 20,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "231",
+      "label": "Investment services peer index: $100 at end-2020 grew to $231 by 2025 (Schwab $201)",
+      "category": "rivals",
+      "phrase": "Dow Jones U.S. Investment Services Index 100 140 126 143 183 231",
+      "page": 24,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "47.9%",
+      "label": "Pre-tax profit margin in 2025, up from 39.2% in 2024",
+      "category": "capital",
+      "phrase": "Pre-tax profit margin 47.9 39.2 33.9",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$519.4B",
+      "label": "Core net new client assets in 2025, up 42% on 2024",
+      "category": "products",
+      "phrase": "Core net new assets for 2025 totaled $519.4 billion, increasing 42%",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "38.5M",
+      "label": "Active brokerage accounts at end-2025, up 6% on a year earlier",
+      "category": "products",
+      "phrase": "active brokerage accounts totaled 38.5 million as of December 31, 2025",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$8.9B",
+      "label": "Net income in 2025, up 49% on 2024",
+      "category": "capital",
+      "phrase": "Net income reached $8.9 billion in 2025, rising 49% from 2024",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.65",
+      "label": "Diluted EPS in 2025, up 56% on 2024",
+      "category": "capital",
+      "phrase": "diluted EPS was $4.65, an increase of 56% over the prior year",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$23.9B",
+      "label": "Total net revenues in 2025, up 22% on 2024",
+      "category": "capital",
+      "phrase": "Total net revenues increased 22% year-over-year to $23.9 billion",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−90%",
+      "label": "Bank supplemental funding cut by $44.8B in 2025, to $5.1B at year-end",
+      "category": "capital",
+      "phrase": "reduced bank supplemental funding in 2025 by $44.8 billion, or 90%",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.3B",
+      "label": "Common stock repurchased in 2025",
+      "category": "capital",
+      "phrase": "Total common stock repurchased during the year amounted to $7.3 billion",
+      "page": 32,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.0B",
+      "label": "Annual run-rate cost synergies realized from the Ameritrade integration",
+      "category": "stakes",
+      "phrase": "we realized annualized run-rate cost synergies of approximately $2.0 billion",
+      "page": 33,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+5.5–6.5%",
+      "label": "Expected 2026 growth in expenses excluding interest, before Forge costs",
+      "category": "capital",
+      "phrase": "will increase approximately 5.5% to 6.5% from 2025",
+      "page": 40,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$602M",
+      "label": "2025 capital spending, mostly software and IT equipment",
+      "category": "tech",
+      "phrase": "Total capital expenditures were $602 million, $607 million, and $804 million",
+      "page": 41,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "−4.4%",
+      "label": "Simulated change in net interest revenue if rates fall 100 basis points",
+      "category": "risk",
+      "phrase": "Decrease of 100 basis points (4.4)% (4.6)%",
+      "page": 49,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$9.3B",
+      "label": "Net cash from operating activities in 2025",
+      "category": "capital",
+      "phrase": "Net cash inflows from operations during 2025 were $9.3 billion",
+      "page": 52,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+19%",
+      "label": "Quarterly dividend raised in January 2026 to $.32 per share",
+      "category": "capital",
+      "phrase": "a five cent, or 19%, increase in the quarterly cash dividend",
+      "page": 56,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$13.1B",
+      "label": "TD Bank affiliate sold its whole Schwab stake in a February 2025 offering",
+      "category": "stakes",
+      "phrase": "sold 133.8 million shares of the Company’s common stock",
+      "page": 57,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "41%",
+      "label": "Share of First Mortgage and HELOC portfolios concentrated in California",
+      "category": "risk",
+      "phrase": "of the First Mortgage and HELOC portfolios were concentrated in California",
+      "page": 63,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$60B",
+      "label": "Minimum balances Schwab must keep swept to TD banks through July 2034",
+      "category": "risk",
+      "phrase": "maintain IDA balances above a minimum of $60 billion",
+      "page": 74,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "Corrente",
+      "label": "Antitrust class action over the Ameritrade deal; settlement approved, under appeal",
+      "category": "risk",
+      "phrase": "alleges that CSC’s acquisition of Ameritrade violated Section 7",
+      "page": 75,
+      "section": "8",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Schwab Funds",
+    "Schwab ETFs",
+    "Mutual Fund Marketplace",
+    "Mutual Fund OneSource",
+    "Schwab Alternative Investment OneSource",
+    "Alternative Investment Select",
+    "Schwab Stock Slices",
+    "Schwab Starter Kit",
+    "Schwab Private Client Services",
+    "Schwab Private Wealth Services",
+    "Schwab Wealth Advisory",
+    "Schwab Advisor Network",
+    "Schwab Trading Powered by Ameritrade",
+    "thinkorswim",
+    "Schwab Equity Ratings",
+    "Schwab Trading Activity Index",
+    "Schwab Personal Choice Retirement Account",
+    "Schwab Private Issuer Equity Services",
+    "Schwab Advisor Portfolio Connect",
+    "Schwab Advisor ProDirect",
+    "IMPACT",
+    "Schwab One",
+    "Pledged Asset Line",
+    "Schwab Network",
+    "SchwabPlan Retirement Savings and Investment Plan"
+  ],
+  "technologies": [
+    "thinkorswim",
+    "thinkpipes",
+    "iRebal",
+    "Schwab Advisor Portfolio Connect",
+    "artificial intelligence",
+    "cloud technologies",
+    "blockchain technology"
+  ],
+  "brief": [
+    "Schwab reported total net revenues of $23.9 billion in 2025, up 22% on 2024, and net income of $8.9 billion, up 49%. Diluted EPS was $4.65 and the pre-tax profit margin rose to 47.9% from 39.2%.",
+    "Client assets stood at $11.90 trillion at December 31, 2025, with core net new assets of $519.4 billion. Bank supplemental funding was cut by $44.8 billion to $5.1 billion. Schwab repurchased $7.3 billion of common stock and agreed to buy Forge Global for $660 million."
+  ]
+}
