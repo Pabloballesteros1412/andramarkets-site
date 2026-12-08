@@ -35,9 +35,8 @@ def main(ticker, acc):
     run = '<header class="run"><span>Andra Markets · Filing summary</span><span>%s</span></header>' % e(tag)
     groups = [CATS[0:2], CATS[2:4], CATS[4:6]]
     fpages = {k: 3 + gi for gi, g in enumerate(groups) for k, _, _ in g}
-    last = 3 + len(groups)
 
-    toc = [("01", "The essentials", 2), ("02", "Findings", 3), ("03", "Names in the report", last), ("04", "Source and method", last)]
+    toc = [("01", "The essentials", 2), ("02", "Findings", 3)]
     cover = """<section class="page cover"><div class="brand"><img src="../../../../andra-horse.png" alt=""><span>Andra Markets</span><em>Filing summary</em></div>
 <div class="title"><p class="eyebrow">Form %s · Fiscal year %s</p><h1>%s</h1>
 <p class="lede">What the annual report says, in the company’s own words: %d findings from %d pages.</p></div>
@@ -67,17 +66,11 @@ def main(ticker, acc):
         head = '<p class="num">02</p><h2>Findings</h2><p class="p">Each finding is followed by the passage of the report it is taken from.</p>' if gi == 0 else ""
         fp.append('<section class="page">%s%s%s</section>' % (run, head, body))
 
-    cols = "".join('<div><h4>%s <span>%d</span></h4><ul>%s</ul></div>' % (t, len(d[k]), "".join("<li>%s</li>" % e(x) for x in d[k]))
-                   for k, t in (("competitors", "Competitors"), ("products", "Products"), ("technologies", "Technologies")))
-    end = """<section class="page">%s<p class="num">03</p><h2>Names in the report</h2><div class="cols">%s</div>
-<p class="num sp">04</p><h2>Source and method</h2>
-<table class="srcs"><tbody><tr><td>Document</td><td>%s, Form %s for the period ended %s</td></tr><tr><td>Filed</td><td>%s, U.S. Securities and Exchange Commission</td></tr>
-<tr><td>Accession no.</td><td>%s</td></tr><tr><td>Original</td><td><a href="%s">%s</a></td></tr>
-<tr><td>Method</td><td>The full document was read. Each figure and quotation is taken from its text and checked against it word for word.</td></tr></tbody></table>
-<p class="legal">This summary repeats what the company wrote in its own report. It is not investment advice and makes no recommendation to buy or sell any security. Check the original document before relying on any figure. © Andra Markets.</p></section>""" % (
-        run, cols, e(m["name"]), m["form"], day(m["period"]), day(m["filed"]), m["accession"], m["url"], m["url"].replace("https://", ""))
+    legal = ('<p class="legal">This summary repeats what the company wrote in its own report. It is not investment advice and makes no '
+             'recommendation to buy or sell any security. Check the original document before relying on any figure. © Andra Markets.</p>')
+    fp[-1] = fp[-1].replace("</section>", legal + "</section>")
 
-    pages = [cover, ess] + fp + [end]
+    pages = [cover, ess] + fp
     n = len(pages)
     out = "".join(p.replace("</section>", '<footer><span>andramarkets.com</span><span>%d / %d</span></footer></section>' % (j + 1, n)) for j, p in enumerate(pages))
     for theme in ("light", "dark"):
@@ -127,12 +120,8 @@ h1{font-weight:800;font-size:58pt;line-height:1;letter-spacing:-.035em;margin-to
 .find td{padding:3mm 0}.find .val{font-weight:800;font-size:13pt;letter-spacing:-.02em;line-height:1.2;width:36mm;white-space:nowrap}
 .find .lab{font-weight:500;font-size:10pt}.quote{color:var(--ink2);font-size:8.6pt;margin-top:.6mm}
 .find .src{text-align:right;width:26mm;white-space:nowrap;padding-top:3.6mm}
-.cols{display:grid;grid-template-columns:repeat(3,1fr);column-gap:9mm}
-h4{font-weight:600;font-size:8pt;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);padding-bottom:1.8mm;border-bottom:.25mm solid var(--strong);display:flex;justify-content:space-between}h4 span{color:var(--ink3);font-weight:500}
-.cols ul{list-style:none}.cols li{padding:.7mm 0;border-bottom:.25mm solid var(--rule);font-size:9.4pt}
-.srcs td{padding:1.7mm 0;font-size:9pt}.srcs td:first-child{width:34mm;color:var(--ink3)}.srcs tr:first-child td{border-top:.25mm solid var(--strong)}
 a{color:inherit;text-decoration:none;word-break:break-all}
-.legal{margin-top:4mm;font-size:7.8pt;line-height:1.5;color:var(--ink3)}
+.legal{position:absolute;left:22mm;right:22mm;bottom:22mm;border-top:.25mm solid var(--rule);padding-top:4mm;font-size:7.8pt;line-height:1.5;color:var(--ink3)}
 </style></head><body>{{BODY}}</body></html>"""
 
 if __name__ == "__main__":
