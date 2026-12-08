@@ -1,31 +1,240 @@
 {
- "findings": [
-  {"value": "$12,608M", "label": "Q3 2026 net sales and revenues, up 5% on a year earlier", "category": "capital", "phrase": "Net sales and revenues 12,608 12,018 +5 35,589 33,290 +7", "page": 33, "section": "2", "kind": "pos"},
-  {"value": "$1,379M", "label": "Q3 2026 net income attributable to Deere, up 7% on $1,289M", "category": "capital", "phrase": "Net income attributable to Deere & Company 1,379 1,289 +7", "page": 33, "section": "2", "kind": "pos"},
-  {"value": "$5.10", "label": "Q3 2026 diluted earnings per share, against $4.75 a year earlier", "category": "capital", "phrase": "Diluted earnings per share 5.10 4.75 14.06 14.57", "page": 33, "section": "2", "kind": "pos"},
-  {"value": "$286M", "label": "After-tax gain from price realization in Q3 2026 ($403M pretax)", "category": "capital", "phrase": "favorable price realization of $286 ($403 pretax)", "page": 33, "section": "2", "kind": "pos"},
-  {"value": "28.1%", "label": "Q3 2026 effective tax rate, against 21.2% a year earlier", "category": "capital", "phrase": "The effective tax rate was 28.1% and 21.2%", "page": 14, "section": "1", "kind": "neg"},
-  {"value": "$502M", "label": "Direct cost of incremental tariffs in first nine months of 2026, net of recoveries", "category": "risk", "phrase": "The direct impact of these incremental tariffs incurred was $502", "page": 32, "section": "2", "kind": "neg"},
-  {"value": "$382M", "label": "Tariff recoveries booked in nine months after Supreme Court ruling on IEEPA tariffs", "category": "capital", "phrase": "first nine months of 2026 of $110 and $382, respectively", "page": 32, "section": "2", "kind": "pos"},
-  {"value": "FTC", "label": "Settled FTC and state lawsuit in July 2026; must give repair resources to farmers", "category": "risk", "phrase": "we entered into a settlement with the FTC and plaintiff states", "page": 32, "section": "2", "kind": "neutral"},
-  {"value": "−6%", "label": "Production & Precision Agriculture Q3 2026 net sales change, to $3,998M", "category": "products", "phrase": "Net sales 3,998 4,273 -6 11,664 12,571 -7", "page": 34, "section": "2", "kind": "neg"},
-  {"value": "11.8%", "label": "Production & Precision Agriculture nine-month operating margin, from 16.4%", "category": "capital", "phrase": "Operating margin 13.2% 13.6% 11.8% 16.4%", "page": 34, "section": "2", "kind": "neg"},
-  {"value": "PPA", "label": "Outlook: lower 2026 sales volume for large agriculture (PPA)", "category": "products", "phrase": "resulting in decreased sales volume for PPA in 2026", "page": 31, "section": "2", "kind": "neg"},
-  {"value": "+28%", "label": "Small Agriculture & Turf Q3 2026 operating profit change, to $622M", "category": "products", "phrase": "Operating profit 622 485 +28 1,538 1,182 +30", "page": 35, "section": "2", "kind": "pos"},
-  {"value": "+18%", "label": "Construction & Forestry Q3 2026 net sales change, to $3,618M", "category": "products", "phrase": "Net sales 3,618 3,059 +18 10,079 8,000 +26", "page": 36, "section": "2", "kind": "pos"},
-  {"value": "+84%", "label": "Construction & Forestry Q3 2026 operating profit change, to $436M", "category": "capital", "phrase": "Operating profit 436 237 +84 1,134 681 +67", "page": 36, "section": "2", "kind": "pos"},
-  {"value": "$219M", "label": "Financial Services Q3 2026 net income, up 7% on $205M", "category": "capital", "phrase": "Net income 219 205 +7 653 597 +9", "page": 37, "section": "2", "kind": "pos"},
-  {"value": "$3,250M", "label": "Operating cash flow, first nine months of 2026, against $3,464M", "category": "capital", "phrase": "Net cash provided by operating activities 3,250 3,464", "page": 5, "section": "1", "kind": "neg"},
-  {"value": "$1.3B", "label": "Estimated capital expenditures for fiscal 2026", "category": "capital", "phrase": "estimated to be approximately $1.3 billion", "page": 38, "section": "2", "kind": "neutral"},
-  {"value": "$2,013M", "label": "Cash returned to shareholders in first nine months of 2026", "category": "capital", "phrase": "Cash returned to shareholders was $2,013", "page": 38, "section": "2", "kind": "neutral"},
-  {"value": "$7.2B", "label": "Stock left to buy under the $18.0B repurchase plan at end of Q3 2026", "category": "capital", "phrase": "$7.2 billion of common stock remains to be purchased", "page": 47, "section": "2", "kind": "neutral"},
-  {"value": "$5,201M", "label": "Unused credit lines at August 2, 2026, down from $7,268M in November", "category": "risk", "phrase": "Unused credit lines 5,201 7,268 6,150", "page": 37, "section": "2", "kind": "neutral"},
-  {"value": "$439M", "label": "Price paid in February 2026 for Tenna, a construction technology company", "category": "stakes", "phrase": "Tenna was acquired for a purchase price of $439", "page": 29, "section": "1", "kind": "neutral"},
-  {"value": "50%", "label": "Stake in Banco John Deere, Brazil, co-owned with Bradesco", "category": "stakes", "phrase": "We have a 50% ownership interest in Banco John Deere", "page": 7, "section": "1", "kind": "neutral"},
-  {"value": "$567M", "label": "Q3 2026 research and development expenses, up 2%", "category": "tech", "phrase": "Research and development expenses 567 556 +2 1,704 1,631 +4", "page": 33, "section": "2", "kind": "neutral"},
-  {"value": "SaaS", "label": "Revenue from Solutions as a Service products not yet a significant share", "category": "tech", "phrase": "revenue from SaaS products did not represent a significant percentage", "page": 31, "section": "2", "kind": "neutral"}
- ],
- "competitors": [],
- "products": ["John Deere Financial", "Solutions as a Service (SaaS)", "Deere-branded excavators"],
- "technologies": ["precision guidance", "telematic services", "automation", "autonomy", "digitalization", "artificial intelligence", "machine learning", "Smart Industrial Operating Model"]
+  "findings": [
+    {
+      "value": "$12,608M",
+      "label": "Q3 2026 net sales and revenues, up 5% on a year earlier",
+      "category": "capital",
+      "phrase": "Net sales and revenues 12,608 12,018 +5 35,589 33,290 +7",
+      "page": 33,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,379M",
+      "label": "Q3 2026 net income attributable to Deere, up 7% on $1,289M",
+      "category": "capital",
+      "phrase": "Net income attributable to Deere & Company 1,379 1,289 +7",
+      "page": 33,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.10",
+      "label": "Q3 2026 diluted earnings per share, against $4.75 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted earnings per share 5.10 4.75 14.06 14.57",
+      "page": 33,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "$286M",
+      "label": "After-tax gain from price realization in Q3 2026 ($403M pretax)",
+      "category": "capital",
+      "phrase": "favorable price realization of $286 ($403 pretax)",
+      "page": 33,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "28.1%",
+      "label": "Q3 2026 effective tax rate, against 21.2% a year earlier",
+      "category": "capital",
+      "phrase": "The effective tax rate was 28.1% and 21.2%",
+      "page": 14,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$502M",
+      "label": "Direct cost of incremental tariffs in first nine months of 2026, net of recoveries",
+      "category": "risk",
+      "phrase": "The direct impact of these incremental tariffs incurred was $502",
+      "page": 32,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "$382M",
+      "label": "Tariff recoveries booked in nine months after Supreme Court ruling on IEEPA tariffs",
+      "category": "capital",
+      "phrase": "first nine months of 2026 of $110 and $382, respectively",
+      "page": 32,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "FTC",
+      "label": "Settled FTC and state lawsuit in July 2026; must give repair resources to farmers",
+      "category": "risk",
+      "phrase": "we entered into a settlement with the FTC and plaintiff states",
+      "page": 32,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "−6%",
+      "label": "Production & Precision Agriculture Q3 2026 net sales change, to $3,998M",
+      "category": "products",
+      "phrase": "Net sales 3,998 4,273 -6 11,664 12,571 -7",
+      "page": 34,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "11.8%",
+      "label": "Production & Precision Agriculture nine-month operating margin, from 16.4%",
+      "category": "capital",
+      "phrase": "Operating margin 13.2% 13.6% 11.8% 16.4%",
+      "page": 34,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "PPA",
+      "label": "Outlook: lower 2026 sales volume for large agriculture (PPA)",
+      "category": "products",
+      "phrase": "resulting in decreased sales volume for PPA in 2026",
+      "page": 31,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "+28%",
+      "label": "Small Agriculture & Turf Q3 2026 operating profit change, to $622M",
+      "category": "products",
+      "phrase": "Operating profit 622 485 +28 1,538 1,182 +30",
+      "page": 35,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "+18%",
+      "label": "Construction & Forestry Q3 2026 net sales change, to $3,618M",
+      "category": "products",
+      "phrase": "Net sales 3,618 3,059 +18 10,079 8,000 +26",
+      "page": 36,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "+84%",
+      "label": "Construction & Forestry Q3 2026 operating profit change, to $436M",
+      "category": "capital",
+      "phrase": "Operating profit 436 237 +84 1,134 681 +67",
+      "page": 36,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "$219M",
+      "label": "Financial Services Q3 2026 net income, up 7% on $205M",
+      "category": "capital",
+      "phrase": "Net income 219 205 +7 653 597 +9",
+      "page": 37,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "$3,250M",
+      "label": "Operating cash flow, first nine months of 2026, against $3,464M",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 3,250 3,464",
+      "page": 5,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.3B",
+      "label": "Estimated capital expenditures for fiscal 2026",
+      "category": "capital",
+      "phrase": "estimated to be approximately $1.3 billion",
+      "page": 38,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,013M",
+      "label": "Cash returned to shareholders in first nine months of 2026",
+      "category": "capital",
+      "phrase": "Cash returned to shareholders was $2,013",
+      "page": 38,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7.2B",
+      "label": "Stock left to buy under the $18.0B repurchase plan at end of Q3 2026",
+      "category": "capital",
+      "phrase": "$7.2 billion of common stock remains to be purchased",
+      "page": 47,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5,201M",
+      "label": "Unused credit lines at August 2, 2026, down from $7,268M in November",
+      "category": "risk",
+      "phrase": "Unused credit lines 5,201 7,268 6,150",
+      "page": 37,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$439M",
+      "label": "Price paid in February 2026 for Tenna, a construction technology company",
+      "category": "stakes",
+      "phrase": "Tenna was acquired for a purchase price of $439",
+      "page": 29,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "50%",
+      "label": "Stake in Banco John Deere, Brazil, co-owned with Bradesco",
+      "category": "stakes",
+      "phrase": "We have a 50% ownership interest in Banco John Deere",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$567M",
+      "label": "Q3 2026 research and development expenses, up 2%",
+      "category": "tech",
+      "phrase": "Research and development expenses 567 556 +2 1,704 1,631 +4",
+      "page": 33,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "SaaS",
+      "label": "Revenue from Solutions as a Service products not yet a significant share",
+      "category": "tech",
+      "phrase": "revenue from SaaS products did not represent a significant percentage",
+      "page": 31,
+      "section": "2",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "John Deere Financial",
+    "Solutions as a Service (SaaS)",
+    "Deere-branded excavators"
+  ],
+  "technologies": [
+    "precision guidance",
+    "telematic services",
+    "automation",
+    "autonomy",
+    "digitalization",
+    "artificial intelligence",
+    "machine learning",
+    "Smart Industrial Operating Model"
+  ],
+  "brief": [
+    "Deere's third-quarter 2026 net sales and revenues were $12,608M, up 5%, with net income of $1,379M, up 7%. Construction & Forestry sales grew 18%, while Production & Precision Agriculture fell 6%.",
+    "Tariffs cost $502M in nine months, net of $382M of recoveries after the Supreme Court ruling on IEEPA tariffs. The company settled the FTC and state lawsuit in July 2026 and must give repair resources to farmers."
+  ]
 }

@@ -1,32 +1,274 @@
 {
- "findings": [
-  {"value": "$102.3B", "label": "Fiscal 2026 revenue, up 8% or $7.9B on fiscal 2025 (a 53-week year)", "category": "capital", "phrase": "Revenues for fiscal 2026 increased 8%, or $7.9 billion, to $102.3 billion", "page": 31, "section": "7", "kind": "pos"},
-  {"value": "$5.63", "label": "Fiscal 2026 diluted EPS, down from $6.85 after prior-year tax benefits", "category": "capital", "phrase": "decreased to $5.63 compared to $6.85 in the prior year", "page": 31, "section": "7", "kind": "neg"},
-  {"value": "$11,191M", "label": "Experiences operating income in fiscal 2026, up 12% from $9,995M", "category": "capital", "phrase": "Experiences operating income 11,191 9,995 12 %", "page": 35, "section": "7", "kind": "pos"},
-  {"value": "$19.3B", "label": "Cash provided by operations in fiscal 2026, up 6% or $1.2B", "category": "capital", "phrase": "Cash provided by operations increased 6% or $1.2 billion to $19.3 billion", "page": 42, "section": "7", "kind": "pos"},
-  {"value": "$9B", "label": "Share repurchases targeted for fiscal 2027, after $9.0B bought in fiscal 2026", "category": "capital", "phrase": "targeting a total of $9 billion in share repurchases", "page": 45, "section": "7", "kind": "neutral"},
-  {"value": "$9B", "label": "Fiscal 2027 capital spending expected to be comparable to fiscal 2026's $9B", "category": "capital", "phrase": "comparable to fiscal 2026 capital expenditures of $9 billion", "page": 44, "section": "7", "kind": "neutral"},
-  {"value": "FCC", "label": "FCC ordered early license renewals for all eight owned ABC stations; Disney sued", "category": "risk", "phrase": "ordered the Company to file early license renewal applications for all eight", "page": 108, "section": "16", "kind": "neg"},
-  {"value": "2027", "label": "Trial set for Nov 16, 2027 in the Disney+ securities class action", "category": "risk", "phrase": "The district court has set trial for November 16, 2027", "page": 107, "section": "16", "kind": "neg"},
-  {"value": "Fubo", "label": "Unger antitrust plaintiffs seek divestiture of Disney's interest in Fubo and Hulu", "category": "risk", "phrase": "to segregate or divest any interest in Fubo and Hulu", "page": 109, "section": "16", "kind": "neg"},
-  {"value": "DISH", "label": "DISH filed antitrust counterclaims, incl. a challenge to the Fubo acquisition", "category": "risk", "phrase": "DISH filed antitrust counterclaims against the Company", "page": 109, "section": "16", "kind": "neg"},
-  {"value": "2027", "label": "Distribution contracts expiring in fiscal 2027 could lead to service blackouts", "category": "risk", "phrase": "contracts scheduled to expire in fiscal 2027 could lead to temporary", "page": 20, "section": "1A", "kind": "neg"},
-  {"value": "$1.3B", "label": "Cash from selling the 50% A+E stake to Hearst on Sept 30, 2026", "category": "stakes", "phrase": "On September 30, 2026, the Company sold its 50% interest in A+E", "page": 84, "section": "16", "kind": "neutral"},
-  {"value": "72%", "label": "Disney's ESPN stake after giving the NFL 10% for NFL Network and other assets", "category": "stakes", "phrase": "the Company has an effective 72% interest in ESPN", "page": 84, "section": "16", "kind": "neutral"},
-  {"value": "70%", "label": "Stake in FuboTV acquired by combining it with Hulu Live TV in Oct 2025", "category": "stakes", "phrase": "The Company acquired approximately 70% of FuboTV", "page": 84, "section": "16", "kind": "neutral"},
-  {"value": "37%", "label": "Disney's stake in the JioStar India joint venture controlled by RIL (56%)", "category": "stakes", "phrase": "with 37% held by the Company", "page": 85, "section": "16", "kind": "neutral"},
-  {"value": "10%", "label": "Ownership of Epic Games, up from 8% during fiscal 2026 ($2.2B carrying value)", "category": "stakes", "phrase": "increased from 8% to 10% during fiscal 2026", "page": 86, "section": "16", "kind": "neutral"},
-  {"value": "$1.7B", "label": "Capitalized software, net, at fiscal 2026 year end, up from $1.2B", "category": "tech", "phrase": "capitalized software costs, net of accumulated amortization, totaled $1.7 billion", "page": 79, "section": "16", "kind": "neutral"},
-  {"value": "+$67M", "label": "Rise in Sports depreciation and amortization from technology investments", "category": "tech", "phrase": "Depreciation and amortization increased $67 million", "page": 38, "section": "7", "kind": "neutral"},
-  {"value": "117 acres", "label": "Owned ESPN production and technical campus in Bristol, Connecticut", "category": "tech", "phrase": "Bristol, CT Land (117 acres) & Buildings (1,078,000 ft2) Owned", "page": 28, "section": "2", "kind": "neutral"},
-  {"value": "CBS", "label": "FCC rule bars ABC from common ownership with CBS, Fox or NBC", "category": "rivals", "phrase": "ABC, CBS, Fox and NBC", "page": 14, "section": "1", "kind": "neutral"},
-  {"value": "AI", "label": "Generative AI tools can create competing low-cost content", "category": "rivals", "phrase": "generative AI tools that can be used to create competing low-cost content", "page": 20, "section": "1A", "kind": "neg"},
-  {"value": "UFC", "label": "UFC rights expired Dec 2025; Sports other revenue fell $218M to $1,066M", "category": "products", "phrase": "as a result of our UFC rights expiring in December 2025", "page": 38, "section": "7", "kind": "neg"},
-  {"value": "+10%", "label": "Content sales lift from theatrical, led by Zootopia 2, Toy Story 5 and Hoppers", "category": "products", "phrase": "an increase of 10% from theatrical distribution", "page": 36, "section": "7", "kind": "pos"},
-  {"value": "+5%", "label": "Global guests (park attendance plus cruise days) in fiscal 2026, after +1%", "category": "products", "phrase": "Global guests(1) increase 5 % 1 %", "page": 40, "section": "7", "kind": "pos"},
-  {"value": "2027", "label": "Disney Believe, first of four new cruise ships for 2027-2030, sails late 2027", "category": "products", "phrase": "expected to commence sailings in late 2027", "page": 11, "section": "1", "kind": "neutral"}
- ],
- "competitors": ["CBS", "Fox", "NBC", "YouTube TV", "DirecTV Stream"],
- "products": ["Disney+", "Hulu", "Hulu Live TV", "Fubo", "ESPN Select", "ESPN Unlimited", "ABC Network", "Disney Channel", "Freeform", "FX", "National Geographic", "ESPN", "NFL Network", "NFL RedZone", "MLB.tv", "Walt Disney World Resort", "Disneyland Resort", "Disneyland Paris", "Disney Cruise Line", "Disney Vacation Club", "Zootopia 2", "Toy Story 5", "Avatar: Fire and Ash", "Disney Destiny", "Disney Adventure"],
- "technologies": ["artificial intelligence (AI)", "generative AI", "multi-factor authentication", "intrusion detection and prevention systems", "endpoint protection tools"]
+  "findings": [
+    {
+      "value": "$102.3B",
+      "label": "Fiscal 2026 revenue, up 8% or $7.9B on fiscal 2025 (a 53-week year)",
+      "category": "capital",
+      "phrase": "Revenues for fiscal 2026 increased 8%, or $7.9 billion, to $102.3 billion",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.63",
+      "label": "Fiscal 2026 diluted EPS, down from $6.85 after prior-year tax benefits",
+      "category": "capital",
+      "phrase": "decreased to $5.63 compared to $6.85 in the prior year",
+      "page": 31,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$11,191M",
+      "label": "Experiences operating income in fiscal 2026, up 12% from $9,995M",
+      "category": "capital",
+      "phrase": "Experiences operating income 11,191 9,995 12 %",
+      "page": 35,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$19.3B",
+      "label": "Cash provided by operations in fiscal 2026, up 6% or $1.2B",
+      "category": "capital",
+      "phrase": "Cash provided by operations increased 6% or $1.2 billion to $19.3 billion",
+      "page": 42,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$9B",
+      "label": "Share repurchases targeted for fiscal 2027, after $9.0B bought in fiscal 2026",
+      "category": "capital",
+      "phrase": "targeting a total of $9 billion in share repurchases",
+      "page": 45,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9B",
+      "label": "Fiscal 2027 capital spending expected to be comparable to fiscal 2026's $9B",
+      "category": "capital",
+      "phrase": "comparable to fiscal 2026 capital expenditures of $9 billion",
+      "page": 44,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "FCC",
+      "label": "FCC ordered early license renewals for all eight owned ABC stations; Disney sued",
+      "category": "risk",
+      "phrase": "ordered the Company to file early license renewal applications for all eight",
+      "page": 108,
+      "section": "16",
+      "kind": "neg"
+    },
+    {
+      "value": "2027",
+      "label": "Trial set for Nov 16, 2027 in the Disney+ securities class action",
+      "category": "risk",
+      "phrase": "The district court has set trial for November 16, 2027",
+      "page": 107,
+      "section": "16",
+      "kind": "neg"
+    },
+    {
+      "value": "Fubo",
+      "label": "Unger antitrust plaintiffs seek divestiture of Disney's interest in Fubo and Hulu",
+      "category": "risk",
+      "phrase": "to segregate or divest any interest in Fubo and Hulu",
+      "page": 109,
+      "section": "16",
+      "kind": "neg"
+    },
+    {
+      "value": "DISH",
+      "label": "DISH filed antitrust counterclaims, incl. a challenge to the Fubo acquisition",
+      "category": "risk",
+      "phrase": "DISH filed antitrust counterclaims against the Company",
+      "page": 109,
+      "section": "16",
+      "kind": "neg"
+    },
+    {
+      "value": "2027",
+      "label": "Distribution contracts expiring in fiscal 2027 could lead to service blackouts",
+      "category": "risk",
+      "phrase": "contracts scheduled to expire in fiscal 2027 could lead to temporary",
+      "page": 20,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.3B",
+      "label": "Cash from selling the 50% A+E stake to Hearst on Sept 30, 2026",
+      "category": "stakes",
+      "phrase": "On September 30, 2026, the Company sold its 50% interest in A+E",
+      "page": 84,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "72%",
+      "label": "Disney's ESPN stake after giving the NFL 10% for NFL Network and other assets",
+      "category": "stakes",
+      "phrase": "the Company has an effective 72% interest in ESPN",
+      "page": 84,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "70%",
+      "label": "Stake in FuboTV acquired by combining it with Hulu Live TV in Oct 2025",
+      "category": "stakes",
+      "phrase": "The Company acquired approximately 70% of FuboTV",
+      "page": 84,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "37%",
+      "label": "Disney's stake in the JioStar India joint venture controlled by RIL (56%)",
+      "category": "stakes",
+      "phrase": "with 37% held by the Company",
+      "page": 85,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "10%",
+      "label": "Ownership of Epic Games, up from 8% during fiscal 2026 ($2.2B carrying value)",
+      "category": "stakes",
+      "phrase": "increased from 8% to 10% during fiscal 2026",
+      "page": 86,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.7B",
+      "label": "Capitalized software, net, at fiscal 2026 year end, up from $1.2B",
+      "category": "tech",
+      "phrase": "capitalized software costs, net of accumulated amortization, totaled $1.7 billion",
+      "page": 79,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "+$67M",
+      "label": "Rise in Sports depreciation and amortization from technology investments",
+      "category": "tech",
+      "phrase": "Depreciation and amortization increased $67 million",
+      "page": 38,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "117 acres",
+      "label": "Owned ESPN production and technical campus in Bristol, Connecticut",
+      "category": "tech",
+      "phrase": "Bristol, CT Land (117 acres) & Buildings (1,078,000 ft2) Owned",
+      "page": 28,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "CBS",
+      "label": "FCC rule bars ABC from common ownership with CBS, Fox or NBC",
+      "category": "rivals",
+      "phrase": "ABC, CBS, Fox and NBC",
+      "page": 14,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "AI",
+      "label": "Generative AI tools can create competing low-cost content",
+      "category": "rivals",
+      "phrase": "generative AI tools that can be used to create competing low-cost content",
+      "page": 20,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "UFC",
+      "label": "UFC rights expired Dec 2025; Sports other revenue fell $218M to $1,066M",
+      "category": "products",
+      "phrase": "as a result of our UFC rights expiring in December 2025",
+      "page": 38,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+10%",
+      "label": "Content sales lift from theatrical, led by Zootopia 2, Toy Story 5 and Hoppers",
+      "category": "products",
+      "phrase": "an increase of 10% from theatrical distribution",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+5%",
+      "label": "Global guests (park attendance plus cruise days) in fiscal 2026, after +1%",
+      "category": "products",
+      "phrase": "Global guests(1) increase 5 % 1 %",
+      "page": 40,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "2027",
+      "label": "Disney Believe, first of four new cruise ships for 2027-2030, sails late 2027",
+      "category": "products",
+      "phrase": "expected to commence sailings in late 2027",
+      "page": 11,
+      "section": "1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "CBS",
+    "Fox",
+    "NBC",
+    "YouTube TV",
+    "DirecTV Stream"
+  ],
+  "products": [
+    "Disney+",
+    "Hulu",
+    "Hulu Live TV",
+    "Fubo",
+    "ESPN Select",
+    "ESPN Unlimited",
+    "ABC Network",
+    "Disney Channel",
+    "Freeform",
+    "FX",
+    "National Geographic",
+    "ESPN",
+    "NFL Network",
+    "NFL RedZone",
+    "MLB.tv",
+    "Walt Disney World Resort",
+    "Disneyland Resort",
+    "Disneyland Paris",
+    "Disney Cruise Line",
+    "Disney Vacation Club",
+    "Zootopia 2",
+    "Toy Story 5",
+    "Avatar: Fire and Ash",
+    "Disney Destiny",
+    "Disney Adventure"
+  ],
+  "technologies": [
+    "artificial intelligence (AI)",
+    "generative AI",
+    "multi-factor authentication",
+    "intrusion detection and prevention systems",
+    "endpoint protection tools"
+  ],
+  "brief": [
+    "Disney's fiscal 2026 revenue was $102.3B, up 8% in a 53-week year, while diluted EPS fell to $5.63 from $6.85. Experiences operating income rose 12% to $11,191M, and cash from operations reached $19.3B.",
+    "The FCC ordered early license renewals for all eight owned ABC stations, and Disney sued. The report also notes antitrust claims over Fubo and Hulu, distribution contracts expiring in fiscal 2027 and the sale of its 50% A+E stake for $1.3B."
+  ]
 }

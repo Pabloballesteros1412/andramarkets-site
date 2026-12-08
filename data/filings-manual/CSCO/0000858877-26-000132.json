@@ -1,31 +1,287 @@
-{"findings": [
-{"value": "$63.3B", "label": "Fiscal 2026 revenue, up 12% on fiscal 2025", "category": "capital", "phrase": "Total revenue was $63.3 billion, an increase of 12%", "page": 31, "section": "7", "kind": "pos"},
-{"value": "+18%", "label": "Q4 fiscal 2026 revenue growth, to $17.3B", "category": "capital", "phrase": "total revenue increased by 18% to $17.3 billion", "page": 32, "section": "7", "kind": "pos"},
-{"value": "$13,267M", "label": "Fiscal 2026 net income, up 30% on fiscal 2025", "category": "capital", "phrase": "Net income 3,859 2,550 51 13,267 10,180 30", "page": 30, "section": "7", "kind": "pos"},
-{"value": "+31%", "label": "Fiscal 2026 diluted earnings per share growth, to $3.33", "category": "capital", "phrase": "Diluted earnings per share increased 31%", "page": 31, "section": "7", "kind": "pos"},
-{"value": "$12,767M", "label": "Fiscal 2026 free cash flow, down from $13,288M a year earlier", "category": "capital", "phrase": "Free cash flow 12,767 13,288 10,210", "page": 44, "section": "7", "kind": "neutral"},
-{"value": "$23.0B", "label": "Senior unsecured notes outstanding, maturing 2026 through 2064", "category": "capital", "phrase": "in an aggregate principal amount of $23.0 billion", "page": 22, "section": "1A", "kind": "neutral"},
-{"value": "$8.1B", "label": "Remaining stock repurchase authorization at fiscal year end", "category": "capital", "phrase": "approximately $8.1 billion with no termination date", "page": 28, "section": "5", "kind": "neutral"},
-{"value": "$294.5B", "label": "Market value of stock held by non-affiliates, January 23, 2026", "category": "capital", "phrase": "Nasdaq Global Select Market on that date: $294.5 billion", "page": 1, "section": "", "kind": "neutral"},
-{"value": "+126%", "label": "Rise in inventory purchase commitments, to $17,165M, over the year", "category": "risk", "phrase": "contract manufacturers and suppliers increased by 126%", "page": 46, "section": "7", "kind": "neg"},
-{"value": "6%", "label": "Share of fiscal 2026 revenue from hyperscaler AI infrastructure", "category": "risk", "phrase": "approximately 6% of total revenue in fiscal 2026", "page": 31, "section": "7", "kind": "neutral"},
-{"value": "11%", "label": "Share of fiscal 2026 revenue from one global channel partner", "category": "risk", "phrase": "accounted for approximately 11% of our total revenue", "page": 97, "section": "8", "kind": "neutral"},
-{"value": "$969M", "label": "Interest claimed by Brazilian tax authorities over import taxes", "category": "risk", "phrase": "$969 million for interest", "page": 87, "section": "8", "kind": "neg"},
-{"value": "memory", "label": "Memory shortages in fiscal 2026 and rising memory costs", "category": "risk", "phrase": "such as the memory shortages experienced in fiscal 2026", "page": 13, "section": "1A", "kind": "neg"},
-{"value": "$1B", "label": "Estimated pre-tax charges of the restructuring plan begun in Q4 2026", "category": "risk", "phrase": "estimated to be up to $1 billion", "page": 42, "section": "7", "kind": "neg"},
-{"value": "Silicon One", "label": "Cisco's own networking silicon architecture behind its systems", "category": "tech", "phrase": "predominantly powered by Cisco Silicon One", "page": 2, "section": "1C", "kind": "neutral"},
-{"value": "800G", "label": "New optics for high-density AI data center switch ports", "category": "tech", "phrase": "We also introduced our Cisco 800G optics", "page": 4, "section": "1C", "kind": "neutral"},
-{"value": "$9,563M", "label": "Fiscal 2026 research and development spending, up 3%", "category": "tech", "phrase": "Research and development 9,563 9,300 7,983 263 3", "page": 41, "section": "7", "kind": "neutral"},
-{"value": "$27B", "label": "Merger consideration paid for Splunk, completed March 2024", "category": "stakes", "phrase": "representing approximately $27 billion in merger consideration", "page": 69, "section": "8", "kind": "neutral"},
-{"value": "$4.0B", "label": "Carrying amount of non-marketable equity stakes, up from $1.9B", "category": "stakes", "phrase": "our non-marketable equity securities was $4.0 billion", "page": 51, "section": "7A", "kind": "pos"},
-{"value": "Arista", "label": "Arista Networks named among competitors", "category": "rivals", "phrase": "Arista Networks, Inc.; Broadcom Inc.; Ciena Corporation", "page": 7, "section": "1C", "kind": "neutral"},
-{"value": "Huawei", "label": "Huawei named among competitors", "category": "rivals", "phrase": "Huawei Technologies Co., Ltd.; Microsoft Corporation", "page": 7, "section": "1C", "kind": "neutral"},
-{"value": "China", "label": "Price-focused competition from Asian rivals, especially Chinese", "category": "rivals", "phrase": "price-focused competition from competitors in Asia, especially from China", "page": 7, "section": "1C", "kind": "neg"},
-{"value": "+22%", "label": "Fiscal 2026 Networking product revenue growth, led by AI infrastructure", "category": "products", "phrase": "driven by growth in Networking of 22%", "page": 31, "section": "7", "kind": "pos"},
-{"value": "$46,734M", "label": "Remaining performance obligations at fiscal year end, up 7%", "category": "products", "phrase": "Remaining performance obligations $46,734 $43,533", "page": 32, "section": "7", "kind": "pos"},
-{"value": "+2%", "label": "Fiscal 2026 Security product revenue growth", "category": "products", "phrase": "Revenue in our Security product category increased by 2%", "page": 38, "section": "7", "kind": "neutral"}
-],
-"competitors": ["Amazon Web Services LLC", "Arista Networks, Inc.", "Broadcom Inc.", "Ciena Corporation", "CrowdStrike Holdings, Inc.", "Datadog Inc.", "Dell Technologies Inc.", "Dynatrace Inc.", "Fortinet, Inc.", "Hewlett-Packard Enterprise Company", "Huawei Technologies Co., Ltd.", "Microsoft Corporation", "Nokia Corporation", "Nvidia Corporation", "Palo Alto Networks, Inc.", "RingCentral, Inc.", "Zoom Video Communications, Inc.", "Zscaler, Inc."],
-"products": ["Cisco 9000", "Cisco 9350", "Cisco 9610", "Cisco 9550", "Nexus 9000", "Cisco N9300 Series Smart Switches", "Cisco 8000", "Cisco 800G optics", "Cisco Hypershield", "AI Defense", "Webex Suite", "Splunk Observability", "ThousandEyes", "AppDynamics", "Cisco IQ", "Cisco Cloud Control", "Acacia Optics", "Cisco Capital", "Cisco Smart Switches", "Unified Networking Experience (UNX)"],
-"technologies": ["Cisco Silicon One", "Data Processing Units (DPUs)", "post-quantum cryptography", "Secure Access Service Edge (SASE)", "Extended Detection and Response (XDR)", "Communication Platform as a Service (CPaaS)", "software-defined networking (SDN)", "pluggable coherent optics", "agentic AI", "Cisco Secure Development Lifecycle (CSDL)"]
+{
+  "findings": [
+    {
+      "value": "$63.3B",
+      "label": "Fiscal 2026 revenue, up 12% on fiscal 2025",
+      "category": "capital",
+      "phrase": "Total revenue was $63.3 billion, an increase of 12%",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+18%",
+      "label": "Q4 fiscal 2026 revenue growth, to $17.3B",
+      "category": "capital",
+      "phrase": "total revenue increased by 18% to $17.3 billion",
+      "page": 32,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$13,267M",
+      "label": "Fiscal 2026 net income, up 30% on fiscal 2025",
+      "category": "capital",
+      "phrase": "Net income 3,859 2,550 51 13,267 10,180 30",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+31%",
+      "label": "Fiscal 2026 diluted earnings per share growth, to $3.33",
+      "category": "capital",
+      "phrase": "Diluted earnings per share increased 31%",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$12,767M",
+      "label": "Fiscal 2026 free cash flow, down from $13,288M a year earlier",
+      "category": "capital",
+      "phrase": "Free cash flow 12,767 13,288 10,210",
+      "page": 44,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$23.0B",
+      "label": "Senior unsecured notes outstanding, maturing 2026 through 2064",
+      "category": "capital",
+      "phrase": "in an aggregate principal amount of $23.0 billion",
+      "page": 22,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.1B",
+      "label": "Remaining stock repurchase authorization at fiscal year end",
+      "category": "capital",
+      "phrase": "approximately $8.1 billion with no termination date",
+      "page": 28,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "$294.5B",
+      "label": "Market value of stock held by non-affiliates, January 23, 2026",
+      "category": "capital",
+      "phrase": "Nasdaq Global Select Market on that date: $294.5 billion",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "+126%",
+      "label": "Rise in inventory purchase commitments, to $17,165M, over the year",
+      "category": "risk",
+      "phrase": "contract manufacturers and suppliers increased by 126%",
+      "page": 46,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "6%",
+      "label": "Share of fiscal 2026 revenue from hyperscaler AI infrastructure",
+      "category": "risk",
+      "phrase": "approximately 6% of total revenue in fiscal 2026",
+      "page": 31,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "11%",
+      "label": "Share of fiscal 2026 revenue from one global channel partner",
+      "category": "risk",
+      "phrase": "accounted for approximately 11% of our total revenue",
+      "page": 97,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$969M",
+      "label": "Interest claimed by Brazilian tax authorities over import taxes",
+      "category": "risk",
+      "phrase": "$969 million for interest",
+      "page": 87,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "memory",
+      "label": "Memory shortages in fiscal 2026 and rising memory costs",
+      "category": "risk",
+      "phrase": "such as the memory shortages experienced in fiscal 2026",
+      "page": 13,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$1B",
+      "label": "Estimated pre-tax charges of the restructuring plan begun in Q4 2026",
+      "category": "risk",
+      "phrase": "estimated to be up to $1 billion",
+      "page": 42,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "Silicon One",
+      "label": "Cisco's own networking silicon architecture behind its systems",
+      "category": "tech",
+      "phrase": "predominantly powered by Cisco Silicon One",
+      "page": 2,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "800G",
+      "label": "New optics for high-density AI data center switch ports",
+      "category": "tech",
+      "phrase": "We also introduced our Cisco 800G optics",
+      "page": 4,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9,563M",
+      "label": "Fiscal 2026 research and development spending, up 3%",
+      "category": "tech",
+      "phrase": "Research and development 9,563 9,300 7,983 263 3",
+      "page": 41,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$27B",
+      "label": "Merger consideration paid for Splunk, completed March 2024",
+      "category": "stakes",
+      "phrase": "representing approximately $27 billion in merger consideration",
+      "page": 69,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.0B",
+      "label": "Carrying amount of non-marketable equity stakes, up from $1.9B",
+      "category": "stakes",
+      "phrase": "our non-marketable equity securities was $4.0 billion",
+      "page": 51,
+      "section": "7A",
+      "kind": "pos"
+    },
+    {
+      "value": "Arista",
+      "label": "Arista Networks named among competitors",
+      "category": "rivals",
+      "phrase": "Arista Networks, Inc.; Broadcom Inc.; Ciena Corporation",
+      "page": 7,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "Huawei",
+      "label": "Huawei named among competitors",
+      "category": "rivals",
+      "phrase": "Huawei Technologies Co., Ltd.; Microsoft Corporation",
+      "page": 7,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "China",
+      "label": "Price-focused competition from Asian rivals, especially Chinese",
+      "category": "rivals",
+      "phrase": "price-focused competition from competitors in Asia, especially from China",
+      "page": 7,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "+22%",
+      "label": "Fiscal 2026 Networking product revenue growth, led by AI infrastructure",
+      "category": "products",
+      "phrase": "driven by growth in Networking of 22%",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$46,734M",
+      "label": "Remaining performance obligations at fiscal year end, up 7%",
+      "category": "products",
+      "phrase": "Remaining performance obligations $46,734 $43,533",
+      "page": 32,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+2%",
+      "label": "Fiscal 2026 Security product revenue growth",
+      "category": "products",
+      "phrase": "Revenue in our Security product category increased by 2%",
+      "page": 38,
+      "section": "7",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Amazon Web Services LLC",
+    "Arista Networks, Inc.",
+    "Broadcom Inc.",
+    "Ciena Corporation",
+    "CrowdStrike Holdings, Inc.",
+    "Datadog Inc.",
+    "Dell Technologies Inc.",
+    "Dynatrace Inc.",
+    "Fortinet, Inc.",
+    "Hewlett-Packard Enterprise Company",
+    "Huawei Technologies Co., Ltd.",
+    "Microsoft Corporation",
+    "Nokia Corporation",
+    "Nvidia Corporation",
+    "Palo Alto Networks, Inc.",
+    "RingCentral, Inc.",
+    "Zoom Video Communications, Inc.",
+    "Zscaler, Inc."
+  ],
+  "products": [
+    "Cisco 9000",
+    "Cisco 9350",
+    "Cisco 9610",
+    "Cisco 9550",
+    "Nexus 9000",
+    "Cisco N9300 Series Smart Switches",
+    "Cisco 8000",
+    "Cisco 800G optics",
+    "Cisco Hypershield",
+    "AI Defense",
+    "Webex Suite",
+    "Splunk Observability",
+    "ThousandEyes",
+    "AppDynamics",
+    "Cisco IQ",
+    "Cisco Cloud Control",
+    "Acacia Optics",
+    "Cisco Capital",
+    "Cisco Smart Switches",
+    "Unified Networking Experience (UNX)"
+  ],
+  "technologies": [
+    "Cisco Silicon One",
+    "Data Processing Units (DPUs)",
+    "post-quantum cryptography",
+    "Secure Access Service Edge (SASE)",
+    "Extended Detection and Response (XDR)",
+    "Communication Platform as a Service (CPaaS)",
+    "software-defined networking (SDN)",
+    "pluggable coherent optics",
+    "agentic AI",
+    "Cisco Secure Development Lifecycle (CSDL)"
+  ],
+  "brief": [
+    "Cisco's fiscal 2026 revenue was $63.3B, up 12%, with net income of $13,267M, up 30%. Networking product revenue grew 22%, led by AI infrastructure, while Security grew 2%.",
+    "Inventory purchase commitments rose 126% to $17,165M amid memory shortages and rising memory costs. Hyperscaler AI infrastructure made 6% of revenue, and the company began a restructuring plan with about $1B of pre-tax charges."
+  ]
 }

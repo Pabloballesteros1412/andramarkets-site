@@ -1,234 +1,238 @@
 {
- "findings": [
-  {
-   "value": "$2.84B",
-   "label": "Q3 2026 net income attributable to Chubb, vs $2.80B a year earlier",
-   "category": "capital",
-   "phrase": "Net income attributable to Chubb was $2.84 billion",
-   "page": 53,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$7.30",
-   "label": "Q3 2026 diluted earnings per share, vs $6.99 a year earlier",
-   "category": "capital",
-   "phrase": "Diluted earnings per share attributable to Chubb 7.30 6.99",
-   "page": 4,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$15.1B",
-   "label": "Q3 2026 consolidated net premiums written, up 1.9%",
-   "category": "capital",
-   "phrase": "Consolidated net premiums written were $15.1 billion, up 1.9 percent.",
-   "page": 53,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "84.1%",
-   "label": "Q3 2026 P&C combined ratio, vs 81.8% a year earlier",
-   "category": "capital",
-   "phrase": "P&C Combined ratio 84.1 81.8 84.0 87.3",
-   "page": 56,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "+8.6%",
-   "label": "Q3 2026 net investment income growth on higher assets and rates",
-   "category": "capital",
-   "phrase": "Net investment income increased 8.6 percent and 10.1 percent",
-   "page": 74,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$13,748M",
-   "label": "Operating cash flow, nine months 2026, vs $8,756M a year earlier",
-   "category": "capital",
-   "phrase": "Net cash flows from operating activities 13,748 8,756",
-   "page": 6,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$3.3B",
-   "label": "Common shares repurchased in the first nine months of 2026",
-   "category": "capital",
-   "phrase": "we repurchased $3.3 billion of Common Shares",
-   "page": 81,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$4.08",
-   "label": "Annual dividend per share approved in May 2026, up $0.20",
-   "category": "capital",
-   "phrase": "annual dividend for the following year of up to $4.08 per share",
-   "page": 82,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$808M",
-   "label": "Expected pre-tax interest expense for full year 2026",
-   "category": "capital",
-   "phrase": "or $808 million for the full year",
-   "page": 74,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$705M",
-   "label": "Q3 2026 pre-tax catastrophe losses, vs $285M a year earlier",
-   "category": "risk",
-   "phrase": "Total pre-tax catastrophe losses were $705 million, compared with $285 million",
-   "page": 53,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "−$4,836M",
-   "label": "Q3 2026 pre-tax unrealized investment losses, mainly from interest rates",
-   "category": "risk",
-   "phrase": "Pre-tax net unrealized losses of $4,836 million",
-   "page": 68,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$3,601M",
-   "label": "Modeled 1-in-100 year U.S. hurricane loss, 4.9% of shareholders' equity",
-   "category": "risk",
-   "phrase": "could be in excess of $3,601 million",
-   "page": 79,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$224M",
-   "label": "Nine-month adverse development in run-off, environmental and molestation claims",
-   "category": "risk",
-   "phrase": "Our corporate run-off portfolio had adverse development of $224 million",
-   "page": 55,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$114M",
-   "label": "Rise in variable annuity market risk benefit value after assumption review",
-   "category": "risk",
-   "phrase": "net increase of approximately $114 million in 2026",
-   "page": 31,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$824M",
-   "label": "Largest corporate bond exposure: Bank of America",
-   "category": "stakes",
-   "phrase": "Bank of America Corp 824",
-   "page": 76,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$3,000M",
-   "label": "Largest non-U.S. government bond holding: China",
-   "category": "stakes",
-   "phrase": "People's Republic of China 3,000 2,974",
-   "page": 77,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "Huatai",
-   "label": "Majority-owned Chinese subsidiary consolidated by Chubb",
-   "category": "stakes",
-   "phrase": "including Huatai Group, our majority-owned subsidiary",
-   "page": 7,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "Thailand",
-   "label": "Overseas segment includes Liberty Mutual's acquired Thai P&C business",
-   "category": "stakes",
-   "phrase": "results of Liberty Mutual's P&C insurance business in Thailand",
-   "page": 62,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "+6.2%",
-   "label": "Q3 2026 growth in consumer P&C net premiums written",
-   "category": "products",
-   "phrase": "with consumer insurance up 6.2 percent",
-   "page": 53,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+68.7%",
-   "label": "Q3 2026 rise in international life insurance deposits, up $341M",
-   "category": "products",
-   "phrase": "International life insurance deposits collected increased $341 million, up 68.7 percent.",
-   "page": 54,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "−23.9%",
-   "label": "Q3 2026 change in North America Commercial underwriting income",
-   "category": "products",
-   "phrase": "Underwriting income 717 941 (23.9) 2,300 2,692 (14.6)",
-   "page": 57,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "−23.8%",
-   "label": "Q3 change in major accounts property and short-tail premiums",
-   "category": "products",
-   "phrase": "with property and other short-tail lines down 23.8 percent",
-   "page": 58,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "MPCI",
-   "label": "Crop insurance premium growth driven by Multiple Peril Crop Insurance",
-   "category": "products",
-   "phrase": "primarily driven by growth in MPCI",
-   "page": 61,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "IPCC",
-   "label": "Climate stress tests on U.S. exposure use IPCC parameters",
-   "category": "tech",
-   "phrase": "parameters outlined by the Intergovernmental Panel on Climate Change (IPCC)",
-   "page": 79,
-   "section": "I.2",
-   "kind": "neutral"
-  }
- ],
- "competitors": [],
- "products": [
-  "Multiple Peril Crop Insurance",
-  "Rain and Hail",
-  "Chubb Tempest Re",
-  "Chubb Benefits",
-  "Chubb Tempest Life Re",
-  "Chubb Global Markets",
-  "Chubb International",
-  "Syndicate 2488",
-  "Combined Insurance",
-  "Huatai Life"
- ],
- "technologies": []
+  "findings": [
+    {
+      "value": "$2.84B",
+      "label": "Q3 2026 net income attributable to Chubb, vs $2.80B a year earlier",
+      "category": "capital",
+      "phrase": "Net income attributable to Chubb was $2.84 billion",
+      "page": 53,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.30",
+      "label": "Q3 2026 diluted earnings per share, vs $6.99 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted earnings per share attributable to Chubb 7.30 6.99",
+      "page": 4,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$15.1B",
+      "label": "Q3 2026 consolidated net premiums written, up 1.9%",
+      "category": "capital",
+      "phrase": "Consolidated net premiums written were $15.1 billion, up 1.9 percent.",
+      "page": 53,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "84.1%",
+      "label": "Q3 2026 P&C combined ratio, vs 81.8% a year earlier",
+      "category": "capital",
+      "phrase": "P&C Combined ratio 84.1 81.8 84.0 87.3",
+      "page": 56,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+8.6%",
+      "label": "Q3 2026 net investment income growth on higher assets and rates",
+      "category": "capital",
+      "phrase": "Net investment income increased 8.6 percent and 10.1 percent",
+      "page": 74,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$13,748M",
+      "label": "Operating cash flow, nine months 2026, vs $8,756M a year earlier",
+      "category": "capital",
+      "phrase": "Net cash flows from operating activities 13,748 8,756",
+      "page": 6,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.3B",
+      "label": "Common shares repurchased in the first nine months of 2026",
+      "category": "capital",
+      "phrase": "we repurchased $3.3 billion of Common Shares",
+      "page": 81,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.08",
+      "label": "Annual dividend per share approved in May 2026, up $0.20",
+      "category": "capital",
+      "phrase": "annual dividend for the following year of up to $4.08 per share",
+      "page": 82,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$808M",
+      "label": "Expected pre-tax interest expense for full year 2026",
+      "category": "capital",
+      "phrase": "or $808 million for the full year",
+      "page": 74,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$705M",
+      "label": "Q3 2026 pre-tax catastrophe losses, vs $285M a year earlier",
+      "category": "risk",
+      "phrase": "Total pre-tax catastrophe losses were $705 million, compared with $285 million",
+      "page": 53,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "−$4,836M",
+      "label": "Q3 2026 pre-tax unrealized investment losses, mainly from interest rates",
+      "category": "risk",
+      "phrase": "Pre-tax net unrealized losses of $4,836 million",
+      "page": 68,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$3,601M",
+      "label": "Modeled 1-in-100 year U.S. hurricane loss, 4.9% of shareholders' equity",
+      "category": "risk",
+      "phrase": "could be in excess of $3,601 million",
+      "page": 79,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$224M",
+      "label": "Nine-month adverse development in run-off, environmental and molestation claims",
+      "category": "risk",
+      "phrase": "Our corporate run-off portfolio had adverse development of $224 million",
+      "page": 55,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$114M",
+      "label": "Rise in variable annuity market risk benefit value after assumption review",
+      "category": "risk",
+      "phrase": "net increase of approximately $114 million in 2026",
+      "page": 31,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$824M",
+      "label": "Largest corporate bond exposure: Bank of America",
+      "category": "stakes",
+      "phrase": "Bank of America Corp 824",
+      "page": 76,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3,000M",
+      "label": "Largest non-U.S. government bond holding: China",
+      "category": "stakes",
+      "phrase": "People's Republic of China 3,000 2,974",
+      "page": 77,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Huatai",
+      "label": "Majority-owned Chinese subsidiary consolidated by Chubb",
+      "category": "stakes",
+      "phrase": "including Huatai Group, our majority-owned subsidiary",
+      "page": 7,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Thailand",
+      "label": "Overseas segment includes Liberty Mutual's acquired Thai P&C business",
+      "category": "stakes",
+      "phrase": "results of Liberty Mutual's P&C insurance business in Thailand",
+      "page": 62,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+6.2%",
+      "label": "Q3 2026 growth in consumer P&C net premiums written",
+      "category": "products",
+      "phrase": "with consumer insurance up 6.2 percent",
+      "page": 53,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+68.7%",
+      "label": "Q3 2026 rise in international life insurance deposits, up $341M",
+      "category": "products",
+      "phrase": "International life insurance deposits collected increased $341 million, up 68.7 percent.",
+      "page": 54,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−23.9%",
+      "label": "Q3 2026 change in North America Commercial underwriting income",
+      "category": "products",
+      "phrase": "Underwriting income 717 941 (23.9) 2,300 2,692 (14.6)",
+      "page": 57,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "−23.8%",
+      "label": "Q3 change in major accounts property and short-tail premiums",
+      "category": "products",
+      "phrase": "with property and other short-tail lines down 23.8 percent",
+      "page": 58,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "MPCI",
+      "label": "Crop insurance premium growth driven by Multiple Peril Crop Insurance",
+      "category": "products",
+      "phrase": "primarily driven by growth in MPCI",
+      "page": 61,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "IPCC",
+      "label": "Climate stress tests on U.S. exposure use IPCC parameters",
+      "category": "tech",
+      "phrase": "parameters outlined by the Intergovernmental Panel on Climate Change (IPCC)",
+      "page": 79,
+      "section": "I.2",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Multiple Peril Crop Insurance",
+    "Rain and Hail",
+    "Chubb Tempest Re",
+    "Chubb Benefits",
+    "Chubb Tempest Life Re",
+    "Chubb Global Markets",
+    "Chubb International",
+    "Syndicate 2488",
+    "Combined Insurance",
+    "Huatai Life"
+  ],
+  "technologies": [],
+  "brief": [
+    "Chubb's third-quarter 2026 net income was $2.84B, or $7.30 per diluted share, on net premiums written of $15.1B, up 1.9%. The P&C combined ratio rose to 84.1% from 81.8%, with catastrophe losses of $705M.",
+    "North America Commercial underwriting income fell 23.9% and major accounts property premiums 23.8%. Net investment income grew 8.6%, while pre-tax unrealized investment losses came to $4,836M, mainly from interest rates."
+  ]
 }

@@ -1,32 +1,257 @@
 {
   "findings": [
-    {"value": "$247.4B", "label": "Market value of shares held by non-affiliates on 30 Jun 2025", "category": "capital", "phrase": "$247.4 billion (As of June 30, 2025)", "page": 1, "section": "", "kind": "neutral"},
-    {"value": "$12,299M", "label": "2025 net income attributable to Chevron, against $17,661M in 2024", "category": "capital", "phrase": "Net Income (Loss) Attributable to Chevron Corporation 12,299 17,661 21,369", "page": 35, "section": "8", "kind": "neg"},
-    {"value": "$184,432M", "label": "2025 sales and other operating revenues, against $193,414M in 2024", "category": "capital", "phrase": "Sales and Other Operating Revenues 184,432 193,414 196,913", "page": 35, "section": "8", "kind": "neg"},
-    {"value": "$33.9B", "label": "2025 cash from operating activities, against $31.5B in 2024", "category": "capital", "phrase": "Cash provided by operating activities in 2025 was $33.9 billion", "page": 47, "section": "8", "kind": "pos"},
-    {"value": "$17.3B", "label": "2025 capital expenditures, against $16.4B in 2024", "category": "capital", "phrase": "Capital expenditures totaled $17.3 billion in 2025", "page": 47, "section": "8", "kind": "neutral"},
-    {"value": "$12.1B", "label": "Common stock repurchased in 2025", "category": "capital", "phrase": "The company repurchased $12.1 billion of its common stock in 2025", "page": 42, "section": "8", "kind": "neutral"},
-    {"value": "$1.78", "label": "Quarterly dividend per share from March 2026, raised by $0.07", "category": "capital", "phrase": "to $1.78 per share payable in March 2026", "page": 42, "section": "8", "kind": "pos"},
-    {"value": "$40.8B", "label": "Total debt at end of 2025, up from $24.5B a year earlier", "category": "capital", "phrase": "including finance lease liabilities, was $40.8 billion at December 31, 2025", "page": 47, "section": "8", "kind": "neg"},
-    {"value": "$18-19B", "label": "2026 organic capital spending guidance", "category": "capital", "phrase": "2026 organic capex will range from $18 to $19 billion", "page": 49, "section": "8", "kind": "neutral"},
-    {"value": "+12%", "label": "2025 net oil-equivalent production of 3.7M barrels a day, against 2024", "category": "products", "phrase": "12 percent higher than in 2024", "page": 39, "section": "8", "kind": "pos"},
-    {"value": "+7-10%", "label": "2026 production guidance over 2025, at $60 Brent", "category": "products", "phrase": "production in 2026 to increase 7 to 10 percent over 2025", "page": 39, "section": "8", "kind": "pos"},
-    {"value": "+10%", "label": "Permian Basin production growth in 2025, to 1M barrels of oil equivalent a day", "category": "products", "phrase": "Grew production in the Permian Basin by more than 10 percent", "page": 41, "section": "8", "kind": "pos"},
-    {"value": "92.9%", "label": "2025 refinery crude unit utilization, against 87.9% in 2024", "category": "products", "phrase": "Average crude unit distillation capacity utilization was 92.9 percent in 2025", "page": 18, "section": "1", "kind": "pos"},
-    {"value": "$48B", "label": "Purchase price of Hess Corporation, acquired 18 Jul 2025", "category": "stakes", "phrase": "The aggregate purchase price of Hess was approximately $48 billion", "page": 105, "section": "8", "kind": "neutral"},
-    {"value": "30%", "label": "Stake in the Stabroek Block offshore Guyana, gained with Hess", "category": "stakes", "phrase": "Chevron has a 30 percent nonoperated interest in the Stabroek Block", "page": 13, "section": "1", "kind": "neutral"},
-    {"value": "50%", "label": "Stake in Tengizchevroil (TCO) in Kazakhstan", "category": "stakes", "phrase": "Chevron has a 50 percent interest in the TCO affiliate", "page": 16, "section": "1", "kind": "neutral"},
-    {"value": "38%", "label": "Consolidated ownership of Hess Midstream LP", "category": "stakes", "phrase": "approximately 38 percent consolidated ownership interest in Hess Midstream LP", "page": 10, "section": "1", "kind": "neutral"},
-    {"value": "$744.6M", "label": "Louisiana jury award to Plaquemines Parish against Chevron (Rozel), April 2025", "category": "risk", "phrase": "awarded Plaquemines Parish $744.6 million in a trial against Chevron entities", "page": 87, "section": "8", "kind": "neg"},
-    {"value": "34", "label": "Climate change lawsuits naming Chevron entities as codefendants", "category": "risk", "phrase": "codefendants in 34 separate lawsuits filed by various U.S. cities", "page": 86, "section": "8", "kind": "neg"},
-    {"value": "2050", "label": "Chevron says it is not on track for its 2050 upstream net zero aspiration", "category": "risk", "phrase": "Chevron is not on track to achieve the aspiration by 2050", "page": 36, "section": "8", "kind": "neg"},
-    {"value": "4,000", "label": "Patents held, with nearly 3,400 more pending", "category": "tech", "phrase": "holds more than 4,000 patents for new technologies", "page": 20, "section": "1", "kind": "pos"},
-    {"value": "22,000", "label": "Geismar renewable diesel plant capacity in barrels a day, up from 7,000", "category": "tech", "phrase": "increase plant capacity from 7,000 to 22,000 barrels per day", "page": 18, "section": "1", "kind": "pos"},
-    {"value": "135,000", "label": "Net acres acquired in the Smackover Formation for lithium extraction", "category": "tech", "phrase": "acquired approximately 135,000 net acres in the Smackover Formation", "page": 12, "section": "1", "kind": "neutral"},
-    {"value": "Colorado", "label": "Chevron is the largest oil and natural gas producer in Colorado", "category": "rivals", "phrase": "Chevron is the largest oil and natural gas producer in Colorado", "page": 10, "section": "1", "kind": "pos"},
-    {"value": "LNG", "label": "Chevron is the largest LNG producer in Australia", "category": "rivals", "phrase": "Chevron is the largest producer of LNG in Australia", "page": 16, "section": "1", "kind": "pos"}
+    {
+      "value": "$247.4B",
+      "label": "Market value of shares held by non-affiliates on 30 Jun 2025",
+      "category": "capital",
+      "phrase": "$247.4 billion (As of June 30, 2025)",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$12,299M",
+      "label": "2025 net income attributable to Chevron, against $17,661M in 2024",
+      "category": "capital",
+      "phrase": "Net Income (Loss) Attributable to Chevron Corporation 12,299 17,661 21,369",
+      "page": 35,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$184,432M",
+      "label": "2025 sales and other operating revenues, against $193,414M in 2024",
+      "category": "capital",
+      "phrase": "Sales and Other Operating Revenues 184,432 193,414 196,913",
+      "page": 35,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$33.9B",
+      "label": "2025 cash from operating activities, against $31.5B in 2024",
+      "category": "capital",
+      "phrase": "Cash provided by operating activities in 2025 was $33.9 billion",
+      "page": 47,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$17.3B",
+      "label": "2025 capital expenditures, against $16.4B in 2024",
+      "category": "capital",
+      "phrase": "Capital expenditures totaled $17.3 billion in 2025",
+      "page": 47,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$12.1B",
+      "label": "Common stock repurchased in 2025",
+      "category": "capital",
+      "phrase": "The company repurchased $12.1 billion of its common stock in 2025",
+      "page": 42,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.78",
+      "label": "Quarterly dividend per share from March 2026, raised by $0.07",
+      "category": "capital",
+      "phrase": "to $1.78 per share payable in March 2026",
+      "page": 42,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$40.8B",
+      "label": "Total debt at end of 2025, up from $24.5B a year earlier",
+      "category": "capital",
+      "phrase": "including finance lease liabilities, was $40.8 billion at December 31, 2025",
+      "page": 47,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$18-19B",
+      "label": "2026 organic capital spending guidance",
+      "category": "capital",
+      "phrase": "2026 organic capex will range from $18 to $19 billion",
+      "page": 49,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "+12%",
+      "label": "2025 net oil-equivalent production of 3.7M barrels a day, against 2024",
+      "category": "products",
+      "phrase": "12 percent higher than in 2024",
+      "page": 39,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "+7-10%",
+      "label": "2026 production guidance over 2025, at $60 Brent",
+      "category": "products",
+      "phrase": "production in 2026 to increase 7 to 10 percent over 2025",
+      "page": 39,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "+10%",
+      "label": "Permian Basin production growth in 2025, to 1M barrels of oil equivalent a day",
+      "category": "products",
+      "phrase": "Grew production in the Permian Basin by more than 10 percent",
+      "page": 41,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "92.9%",
+      "label": "2025 refinery crude unit utilization, against 87.9% in 2024",
+      "category": "products",
+      "phrase": "Average crude unit distillation capacity utilization was 92.9 percent in 2025",
+      "page": 18,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$48B",
+      "label": "Purchase price of Hess Corporation, acquired 18 Jul 2025",
+      "category": "stakes",
+      "phrase": "The aggregate purchase price of Hess was approximately $48 billion",
+      "page": 105,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "30%",
+      "label": "Stake in the Stabroek Block offshore Guyana, gained with Hess",
+      "category": "stakes",
+      "phrase": "Chevron has a 30 percent nonoperated interest in the Stabroek Block",
+      "page": 13,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "50%",
+      "label": "Stake in Tengizchevroil (TCO) in Kazakhstan",
+      "category": "stakes",
+      "phrase": "Chevron has a 50 percent interest in the TCO affiliate",
+      "page": 16,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "38%",
+      "label": "Consolidated ownership of Hess Midstream LP",
+      "category": "stakes",
+      "phrase": "approximately 38 percent consolidated ownership interest in Hess Midstream LP",
+      "page": 10,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$744.6M",
+      "label": "Louisiana jury award to Plaquemines Parish against Chevron (Rozel), April 2025",
+      "category": "risk",
+      "phrase": "awarded Plaquemines Parish $744.6 million in a trial against Chevron entities",
+      "page": 87,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "34",
+      "label": "Climate change lawsuits naming Chevron entities as codefendants",
+      "category": "risk",
+      "phrase": "codefendants in 34 separate lawsuits filed by various U.S. cities",
+      "page": 86,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "2050",
+      "label": "Chevron says it is not on track for its 2050 upstream net zero aspiration",
+      "category": "risk",
+      "phrase": "Chevron is not on track to achieve the aspiration by 2050",
+      "page": 36,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "4,000",
+      "label": "Patents held, with nearly 3,400 more pending",
+      "category": "tech",
+      "phrase": "holds more than 4,000 patents for new technologies",
+      "page": 20,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "22,000",
+      "label": "Geismar renewable diesel plant capacity in barrels a day, up from 7,000",
+      "category": "tech",
+      "phrase": "increase plant capacity from 7,000 to 22,000 barrels per day",
+      "page": 18,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "135,000",
+      "label": "Net acres acquired in the Smackover Formation for lithium extraction",
+      "category": "tech",
+      "phrase": "acquired approximately 135,000 net acres in the Smackover Formation",
+      "page": 12,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Colorado",
+      "label": "Chevron is the largest oil and natural gas producer in Colorado",
+      "category": "rivals",
+      "phrase": "Chevron is the largest oil and natural gas producer in Colorado",
+      "page": 10,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "LNG",
+      "label": "Chevron is the largest LNG producer in Australia",
+      "category": "rivals",
+      "phrase": "Chevron is the largest producer of LNG in Australia",
+      "page": 16,
+      "section": "1",
+      "kind": "pos"
+    }
   ],
   "competitors": [],
-  "products": ["Chevron", "Texaco", "Caltex", "Nexbase", "Beyond6", "renewable diesel", "biodiesel", "renewable natural gas (RNG)", "sustainable aviation fuel (SAF)"],
-  "technologies": ["high-pressure subsea technology", "hydraulic fracture stimulation", "multi-well pads", "carbon capture and storage", "direct lithium extraction", "anaerobic digester", "artificial intelligence (AI)", "reservoir simulation", "geologic modeling", "seismic processing"]
+  "products": [
+    "Chevron",
+    "Texaco",
+    "Caltex",
+    "Nexbase",
+    "Beyond6",
+    "renewable diesel",
+    "biodiesel",
+    "renewable natural gas (RNG)",
+    "sustainable aviation fuel (SAF)"
+  ],
+  "technologies": [
+    "high-pressure subsea technology",
+    "hydraulic fracture stimulation",
+    "multi-well pads",
+    "carbon capture and storage",
+    "direct lithium extraction",
+    "anaerobic digester",
+    "artificial intelligence (AI)",
+    "reservoir simulation",
+    "geologic modeling",
+    "seismic processing"
+  ],
+  "brief": [
+    "Chevron earned $12,299M in 2025, against $17,661M in 2024, on revenues of $184,432M. Production rose 12% to 3.7M barrels a day, and total debt grew to $40.8B from $24.5B.",
+    "The company completed the $48B purchase of Hess on 18 Jul 2025, gaining a 30% stake in the Stabroek Block offshore Guyana. It faces a $744.6M Louisiana jury award and 34 climate change lawsuits, and says it is not on track for its 2050 upstream net zero aspiration."
+  ]
 }
