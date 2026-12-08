@@ -23,7 +23,7 @@
   function shadow(ctx, sp, S, lift, fn) {
     ctx.save();
     ctx.filter = "blur(" + (2 + lift * 5).toFixed(1) + "px)";
-    ctx.translate((8 + lift * 16) * S, (12 + lift * 24) * S);
+    ctx.translate((8 + lift * 16) * Math.min(S, 2.6), (12 + lift * 24) * Math.min(S, 2.6));
     ctx.globalAlpha = 0.17 - lift * 0.06;
     fn(true);
     ctx.restore();
@@ -93,7 +93,7 @@
     shadow(ctx, sp, S, lift, body);
     // Scan: a cone ahead while flying; over a finding, a laser line sweeps it top to bottom.
     var ex = sp.x + Math.cos(sp.h) * 15 * S, ey = sp.y + Math.sin(sp.h) * 15 * S;
-    if (!hold) cone(ctx, ex, ey, sp.h, 150 * S, 0.42, cc, now, 1);
+    if (!hold) cone(ctx, ex, ey, sp.h, 300, 0.42, cc, now, 1);
     if (hold && E.live) {
       var r = E.live.rects[0], u = (Math.sin(E.live.t * 14) + 1) / 2, ly2 = r.y + r.h * u;
       ctx.strokeStyle = rgba(cc, 0.55); ctx.lineWidth = 1;
