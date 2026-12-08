@@ -1,32 +1,268 @@
 {
- "findings": [
-  {"value": "$27.4B", "label": "2025 revenue; customers served in 180 countries", "category": "capital", "phrase": "With revenues of $27.4 billion in 2025", "page": 2, "section": "1", "kind": "pos"},
-  {"value": "$4,087M", "label": "2025 net income to ordinary shareholders, up 8% on 2024", "category": "capital", "phrase": "Net income attributable to Eaton ordinary shareholders 4,087 8", "page": 81, "section": "16", "kind": "pos"},
-  {"value": "$10.45", "label": "2025 diluted earnings per share, against $9.50 in 2024", "category": "capital", "phrase": "Diluted 10.45 9.50 8.02", "page": 27, "section": "16", "kind": "pos"},
-  {"value": "$12.07", "label": "2025 adjusted earnings per share, up 12% on $10.80 in 2024", "category": "capital", "phrase": "Adjusted earnings per ordinary share 12.07 12", "page": 81, "section": "16", "kind": "pos"},
-  {"value": "37.6%", "label": "2025 gross margin, down from 38.2% on commodity and wage inflation", "category": "capital", "phrase": "Gross profit margin decreased from 38.2% in 2024 to 37.6%", "page": 82, "section": "16", "kind": "neg"},
-  {"value": "$4,472M", "label": "2025 operating cash flow, against $4,327M in 2024", "category": "capital", "phrase": "Net cash provided by operating activities 4,472 4,327 3,624", "page": 30, "section": "16", "kind": "pos"},
-  {"value": "$1.1B", "label": "Expected 2026 capital spending, up from $919M in 2025", "category": "capital", "phrase": "Eaton expects approximately $1.1 billion in capital expenditures in 2026", "page": 89, "section": "16", "kind": "neutral"},
-  {"value": "$7,597M", "label": "Buyback authority left at end-2025; no repurchases planned in 2026", "category": "capital", "phrase": "there is $7,597 million still available for share repurchase", "page": 89, "section": "16", "kind": "neutral"},
-  {"value": "$1.10", "label": "Quarterly dividend declared Feb 2026, 6% above the Q4 2025 dividend", "category": "capital", "phrase": "declared a quarterly dividend of $1.10 per ordinary share", "page": 89, "section": "16", "kind": "pos"},
-  {"value": "$19.8B", "label": "Total firm backlog at end-2025; about 69% due within twelve months", "category": "products", "phrase": "total backlog at December 31, 2025 was approximately $19.8 billion", "page": 42, "section": "16", "kind": "pos"},
-  {"value": "+31%", "label": "Electrical Americas backlog growth in 2025, to $13,246M", "category": "products", "phrase": "Backlog 13,246 10,141 31 28", "page": 83, "section": "16", "kind": "pos"},
-  {"value": "+16%", "label": "Electrical Americas 2025 sales growth, to $13,276M, led by data centers", "category": "products", "phrase": "Net sales 13,276 16 11,436 13 10,098", "page": 83, "section": "16", "kind": "pos"},
-  {"value": "+13%", "label": "Aerospace 2025 sales growth, to $4,249M", "category": "products", "phrase": "Net sales 4,249 13 3,744 10 3,413", "page": 85, "section": "16", "kind": "pos"},
-  {"value": "−10%", "label": "Vehicle 2025 sales change, to $2,505M, on weak North American truck demand", "category": "products", "phrase": "Net sales 2,505 (10) 2,790 (6) 2,965", "page": 86, "section": "16", "kind": "neg"},
-  {"value": "−2.3%", "label": "eMobility 2025 operating margin, against −1.0% in 2024", "category": "products", "phrase": "Operating margin (2.3) (1.0) (3.2)", "page": 86, "section": "16", "kind": "neg"},
-  {"value": "$9.5B", "label": "Agreed price for Boyd Thermal (liquid cooling), expected to close Q2 2026", "category": "stakes", "phrase": "Eaton will pay $9.5 billion for Boyd Thermal", "page": 38, "section": "16", "kind": "neutral"},
-  {"value": "$1.43B", "label": "Price paid for Fibrebond, maker of modular power enclosures, April 2025", "category": "stakes", "phrase": "Eaton acquired Fibrebond Corporation (Fibrebond) for $1.43 billion", "page": 37, "section": "16", "kind": "neutral"},
-  {"value": "$1.53B", "label": "Price paid for aerospace supplier Ultra PCS, January 2026", "category": "stakes", "phrase": "Eaton acquired Ultra PCS Limited (Ultra PCS) for $1.53 billion", "page": 38, "section": "16", "kind": "neutral"},
-  {"value": "2027", "label": "Target for spinning off the Mobility business (end of Q1 2027)", "category": "stakes", "phrase": "anticipated spin-off by the end of the first quarter of 2027", "page": 39, "section": "16", "kind": "neutral"},
-  {"value": "22%", "label": "Share of Electrical segments' 2025 sales made to six large customers", "category": "risk", "phrase": "22% of these segments' sales were made to six large customers", "page": 2, "section": "1", "kind": "neutral"},
-  {"value": "37%", "label": "Share of Vehicle segment 2025 sales made to four large OEMs", "category": "risk", "phrase": "37% of this segment's sales were made to four large", "page": 3, "section": "1", "kind": "neg"},
-  {"value": "$749M", "label": "Extra US taxes the IRS proposes for 2011-2013, plus $110M penalties", "category": "risk", "phrase": "proposing assessments of $749 million in additional taxes plus $110 million", "page": 64, "section": "16", "kind": "neg"},
-  {"value": "201", "label": "Manufacturing locations, in 36 countries", "category": "tech", "phrase": "manufacturing facilities at approximately 201 locations in 36 countries", "page": 14, "section": "1C", "kind": "neutral"},
-  {"value": "$797M", "label": "2025 research and development expense, against $794M in 2024", "category": "tech", "phrase": "Research and development expense 797 794 754", "page": 27, "section": "16", "kind": "neutral"},
-  {"value": "$185M", "label": "Expected construction cost of a new leased manufacturing facility", "category": "tech", "phrase": "Construction costs are expected to be approximately $185 million", "page": 45, "section": "16", "kind": "neutral"}
- ],
- "competitors": [],
- "products": ["pre-integrated modular power enclosures", "standardized power modules", "high voltage inverters", "converters", "superchargers", "clutches", "hybrid power systems", "engine valves", "transmission controls", "fuel tank isolation valves", "commercial vehicle hybrid systems", "air-to-air refueling systems", "fuel inerting products", "electromechanical actuators", "nose wheel steering systems", "golf grips", "hydraulic filters", "wiring devices", "circuit protection", "emergency lighting", "fire detection", "power reliability equipment", "sub-transmission transformers"],
- "technologies": ["solid-state transformer technology", "liquid cooling technology", "thermal monitoring solutions", "artificial intelligence", "generative AI", "machine-learning technology", "NIST"]
+  "findings": [
+    {
+      "value": "$27.4B",
+      "label": "2025 revenue; customers served in 180 countries",
+      "category": "capital",
+      "phrase": "With revenues of $27.4 billion in 2025",
+      "page": 2,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,087M",
+      "label": "2025 net income to ordinary shareholders, up 8% on 2024",
+      "category": "capital",
+      "phrase": "Net income attributable to Eaton ordinary shareholders 4,087 8",
+      "page": 81,
+      "section": "16",
+      "kind": "pos"
+    },
+    {
+      "value": "$10.45",
+      "label": "2025 diluted earnings per share, against $9.50 in 2024",
+      "category": "capital",
+      "phrase": "Diluted 10.45 9.50 8.02",
+      "page": 27,
+      "section": "16",
+      "kind": "pos"
+    },
+    {
+      "value": "$12.07",
+      "label": "2025 adjusted earnings per share, up 12% on $10.80 in 2024",
+      "category": "capital",
+      "phrase": "Adjusted earnings per ordinary share 12.07 12",
+      "page": 81,
+      "section": "16",
+      "kind": "pos"
+    },
+    {
+      "value": "37.6%",
+      "label": "2025 gross margin, down from 38.2% on commodity and wage inflation",
+      "category": "capital",
+      "phrase": "Gross profit margin decreased from 38.2% in 2024 to 37.6%",
+      "page": 82,
+      "section": "16",
+      "kind": "neg"
+    },
+    {
+      "value": "$4,472M",
+      "label": "2025 operating cash flow, against $4,327M in 2024",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 4,472 4,327 3,624",
+      "page": 30,
+      "section": "16",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.1B",
+      "label": "Expected 2026 capital spending, up from $919M in 2025",
+      "category": "capital",
+      "phrase": "Eaton expects approximately $1.1 billion in capital expenditures in 2026",
+      "page": 89,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7,597M",
+      "label": "Buyback authority left at end-2025; no repurchases planned in 2026",
+      "category": "capital",
+      "phrase": "there is $7,597 million still available for share repurchase",
+      "page": 89,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.10",
+      "label": "Quarterly dividend declared Feb 2026, 6% above the Q4 2025 dividend",
+      "category": "capital",
+      "phrase": "declared a quarterly dividend of $1.10 per ordinary share",
+      "page": 89,
+      "section": "16",
+      "kind": "pos"
+    },
+    {
+      "value": "$19.8B",
+      "label": "Total firm backlog at end-2025; about 69% due within twelve months",
+      "category": "products",
+      "phrase": "total backlog at December 31, 2025 was approximately $19.8 billion",
+      "page": 42,
+      "section": "16",
+      "kind": "pos"
+    },
+    {
+      "value": "+31%",
+      "label": "Electrical Americas backlog growth in 2025, to $13,246M",
+      "category": "products",
+      "phrase": "Backlog 13,246 10,141 31 28",
+      "page": 83,
+      "section": "16",
+      "kind": "pos"
+    },
+    {
+      "value": "+16%",
+      "label": "Electrical Americas 2025 sales growth, to $13,276M, led by data centers",
+      "category": "products",
+      "phrase": "Net sales 13,276 16 11,436 13 10,098",
+      "page": 83,
+      "section": "16",
+      "kind": "pos"
+    },
+    {
+      "value": "+13%",
+      "label": "Aerospace 2025 sales growth, to $4,249M",
+      "category": "products",
+      "phrase": "Net sales 4,249 13 3,744 10 3,413",
+      "page": 85,
+      "section": "16",
+      "kind": "pos"
+    },
+    {
+      "value": "−10%",
+      "label": "Vehicle 2025 sales change, to $2,505M, on weak North American truck demand",
+      "category": "products",
+      "phrase": "Net sales 2,505 (10) 2,790 (6) 2,965",
+      "page": 86,
+      "section": "16",
+      "kind": "neg"
+    },
+    {
+      "value": "−2.3%",
+      "label": "eMobility 2025 operating margin, against −1.0% in 2024",
+      "category": "products",
+      "phrase": "Operating margin (2.3) (1.0) (3.2)",
+      "page": 86,
+      "section": "16",
+      "kind": "neg"
+    },
+    {
+      "value": "$9.5B",
+      "label": "Agreed price for Boyd Thermal (liquid cooling), expected to close Q2 2026",
+      "category": "stakes",
+      "phrase": "Eaton will pay $9.5 billion for Boyd Thermal",
+      "page": 38,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.43B",
+      "label": "Price paid for Fibrebond, maker of modular power enclosures, April 2025",
+      "category": "stakes",
+      "phrase": "Eaton acquired Fibrebond Corporation (Fibrebond) for $1.43 billion",
+      "page": 37,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.53B",
+      "label": "Price paid for aerospace supplier Ultra PCS, January 2026",
+      "category": "stakes",
+      "phrase": "Eaton acquired Ultra PCS Limited (Ultra PCS) for $1.53 billion",
+      "page": 38,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "2027",
+      "label": "Target for spinning off the Mobility business (end of Q1 2027)",
+      "category": "stakes",
+      "phrase": "anticipated spin-off by the end of the first quarter of 2027",
+      "page": 39,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "22%",
+      "label": "Share of Electrical segments' 2025 sales made to six large customers",
+      "category": "risk",
+      "phrase": "22% of these segments' sales were made to six large customers",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "37%",
+      "label": "Share of Vehicle segment 2025 sales made to four large OEMs",
+      "category": "risk",
+      "phrase": "37% of this segment's sales were made to four large",
+      "page": 3,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$749M",
+      "label": "Extra US taxes the IRS proposes for 2011-2013, plus $110M penalties",
+      "category": "risk",
+      "phrase": "proposing assessments of $749 million in additional taxes plus $110 million",
+      "page": 64,
+      "section": "16",
+      "kind": "neg"
+    },
+    {
+      "value": "201",
+      "label": "Manufacturing locations, in 36 countries",
+      "category": "tech",
+      "phrase": "manufacturing facilities at approximately 201 locations in 36 countries",
+      "page": 14,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$797M",
+      "label": "2025 research and development expense, against $794M in 2024",
+      "category": "tech",
+      "phrase": "Research and development expense 797 794 754",
+      "page": 27,
+      "section": "16",
+      "kind": "neutral"
+    },
+    {
+      "value": "$185M",
+      "label": "Expected construction cost of a new leased manufacturing facility",
+      "category": "tech",
+      "phrase": "Construction costs are expected to be approximately $185 million",
+      "page": 45,
+      "section": "16",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "pre-integrated modular power enclosures",
+    "standardized power modules",
+    "high voltage inverters",
+    "converters",
+    "superchargers",
+    "clutches",
+    "hybrid power systems",
+    "engine valves",
+    "transmission controls",
+    "fuel tank isolation valves",
+    "commercial vehicle hybrid systems",
+    "air-to-air refueling systems",
+    "fuel inerting products",
+    "electromechanical actuators",
+    "nose wheel steering systems",
+    "golf grips",
+    "hydraulic filters",
+    "wiring devices",
+    "circuit protection",
+    "emergency lighting",
+    "fire detection",
+    "power reliability equipment",
+    "sub-transmission transformers"
+  ],
+  "technologies": [
+    "solid-state transformer technology",
+    "liquid cooling technology",
+    "thermal monitoring solutions",
+    "artificial intelligence",
+    "generative AI",
+    "machine-learning technology",
+    "NIST"
+  ],
+  "brief": [
+    "Eaton's 2025 revenue was $27.4B and net income $4,087M, up 8%, or $10.45 per diluted share. Electrical Americas sales grew 16%, led by data centers, and total backlog reached $19.8B.",
+    "Vehicle sales fell 10% and eMobility ran at a negative margin; the company targets a spin-off of its Mobility business in 2027. It agreed to buy Boyd Thermal for $9.5B, and the IRS proposes $749M of extra taxes for 2011-2013."
+  ]
 }

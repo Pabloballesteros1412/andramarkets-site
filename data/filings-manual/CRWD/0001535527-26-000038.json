@@ -1,238 +1,242 @@
 {
- "findings": [
-  {
-   "value": "+28%",
-   "label": "Q3 fiscal 2027 revenue growth on a year earlier, to $1,583M",
-   "category": "capital",
-   "phrase": "Total revenue increased by $349.2 million, or 28%,",
-   "page": 45,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+29%",
-   "label": "Q3 subscription revenue growth, from new customers and added modules",
-   "category": "products",
-   "phrase": "Subscription revenue increased by $334.2 million, or 29%,",
-   "page": 46,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "16%",
-   "label": "Q3 professional services gross margin, down from 24% on subcontractor costs",
-   "category": "products",
-   "phrase": "Professional services gross margin 16 24 (8)",
-   "page": 46,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "+31%",
-   "label": "Q3 research and development spending growth, to $450M",
-   "category": "tech",
-   "phrase": "Research and development expenses increased by $106.5 million, or 31%,",
-   "page": 47,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$6.3B",
-   "label": "Annual recurring revenue at 31 Oct 2026, up 27% on a year earlier",
-   "category": "capital",
-   "phrase": "ARR grew to $6.3 billion as of October 31, 2026,",
-   "page": 41,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$419.2M",
-   "label": "Net new ARR added in Q3, against $265.3M a year earlier",
-   "category": "capital",
-   "phrase": "of which $419.2 million and $1.0 billion were net new ARR",
-   "page": 41,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$75.7M",
-   "label": "Net income for the nine months, against a $201.9M loss a year earlier",
-   "category": "capital",
-   "phrase": "net income of $75.7 million, adjusted for non-cash charges",
-   "page": 53,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$1.8B",
-   "label": "Operating cash flow for the nine months, up from $1.1B a year earlier",
-   "category": "capital",
-   "phrase": "2026 was $1.8 billion, which resulted from net income",
-   "page": 53,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$5.4B",
-   "label": "Cash and cash equivalents at 31 Oct 2026",
-   "category": "capital",
-   "phrase": "$5.4 billion in cash and cash equivalents, which mainly consists",
-   "page": 52,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$11.7B",
-   "label": "Remaining performance obligations; about 46% due within 12 months",
-   "category": "capital",
-   "phrase": "remaining performance obligations was $11.7 billion",
-   "page": 27,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$750.0M",
-   "label": "3.00% Senior Notes outstanding, maturing February 2029",
-   "category": "capital",
-   "phrase": "$750.0 million in aggregate principal amount of 3.00% Senior Notes",
-   "page": 20,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "65%",
-   "label": "Share of Q3 revenue from the United States, down from 67%",
-   "category": "products",
-   "phrase": "United States 1,024,231 65 826,653 67 2,892,420 65 2,353,180 67",
-   "page": 26,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "Falcon Flex",
-   "label": "Enterprise licensing model letting customers draw down a commitment",
-   "category": "products",
-   "phrase": "A key component of our enterprise strategy is Falcon Flex,",
-   "page": 39,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$277.6M",
-   "label": "Data center equipment bought but not yet in service at 31 Oct 2026",
-   "category": "tech",
-   "phrase": "not yet placed into service was $277.6 million",
-   "page": 18,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "AWS",
-   "label": "Falcon platform hosted mainly on Amazon Web Services plus own colocation",
-   "category": "tech",
-   "phrase": "primarily Amazon Web Services, Inc., or AWS, and our data centers,",
-   "page": 66,
-   "section": "II.1A",
-   "kind": "neutral"
-  },
-  {
-   "value": "Delta",
-   "label": "Delta Air Lines suit over the July 19 outage; discovery ongoing",
-   "category": "risk",
-   "phrase": "filed a complaint against CrowdStrike, Inc. in the Superior Court",
-   "page": 29,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "Closed",
-   "label": "DOJ and SEC probes of revenue and ARR reporting closed, no action taken",
-   "category": "risk",
-   "phrase": "have been closed with no action taken",
-   "page": 29,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "LogScale",
-   "label": "Path traversal flaw in LogScale versions, fixed in April 2026",
-   "category": "risk",
-   "phrase": "path traversal vulnerability that impacted certain versions of LogScale",
-   "page": 64,
-   "section": "II.1A",
-   "kind": "neg"
-  },
-  {
-   "value": "$1,725M",
-   "label": "Zscaler 0% convertible notes due 2028 that would stay outstanding",
-   "category": "risk",
-   "phrase": "Zscaler has outstanding $1,725 million in aggregate principal amount",
-   "page": 52,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "19",
-   "label": "Rivals approached customers and partners after the July 19 outage",
-   "category": "rivals",
-   "phrase": "Certain of our competitors have aggressively approached our current and prospective customers",
-   "page": 59,
-   "section": "II.1A",
-   "kind": "neg"
-  },
-  {
-   "value": "1.135",
-   "label": "CrowdStrike shares per Zscaler share in the all-stock merger",
-   "category": "stakes",
-   "phrase": "the right to receive 1.135 shares of our common stock",
-   "page": 59,
-   "section": "II.1A",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1.4B",
-   "label": "Termination fee Zscaler may owe if the merger agreement ends",
-   "category": "stakes",
-   "phrase": "Zscaler may be required to pay the Company a termination fee",
-   "page": 38,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$627.9M",
-   "label": "Cash paid for identity security firm SGNL, February 2026",
-   "category": "stakes",
-   "phrase": "$627.9 million in cash, net of $9.4 million",
-   "page": 31,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$567.7M",
-   "label": "Total paid for XM Cyber assets, mostly in CrowdStrike shares",
-   "category": "stakes",
-   "phrase": "resulting in total consideration transferred of approximately $567.7 million",
-   "page": 20,
-   "section": "I.1",
-   "kind": "neutral"
-  }
- ],
- "competitors": [],
- "products": [
-  "CrowdStrike Falcon platform",
-  "Falcon Flex",
-  "Falcon Complete",
-  "Falcon sensor",
-  "Security Cloud",
-  "Next-Gen SIEM",
-  "LogScale"
- ],
- "technologies": [
-  "AI",
-  "generative and agentic AI",
-  "SaaS",
-  "Amazon Web Services",
-  "colocation data centers",
-  "FedRAMP"
- ]
+  "findings": [
+    {
+      "value": "+28%",
+      "label": "Q3 fiscal 2027 revenue growth on a year earlier, to $1,583M",
+      "category": "capital",
+      "phrase": "Total revenue increased by $349.2 million, or 28%,",
+      "page": 45,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+29%",
+      "label": "Q3 subscription revenue growth, from new customers and added modules",
+      "category": "products",
+      "phrase": "Subscription revenue increased by $334.2 million, or 29%,",
+      "page": 46,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "16%",
+      "label": "Q3 professional services gross margin, down from 24% on subcontractor costs",
+      "category": "products",
+      "phrase": "Professional services gross margin 16 24 (8)",
+      "page": 46,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+31%",
+      "label": "Q3 research and development spending growth, to $450M",
+      "category": "tech",
+      "phrase": "Research and development expenses increased by $106.5 million, or 31%,",
+      "page": 47,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$6.3B",
+      "label": "Annual recurring revenue at 31 Oct 2026, up 27% on a year earlier",
+      "category": "capital",
+      "phrase": "ARR grew to $6.3 billion as of October 31, 2026,",
+      "page": 41,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$419.2M",
+      "label": "Net new ARR added in Q3, against $265.3M a year earlier",
+      "category": "capital",
+      "phrase": "of which $419.2 million and $1.0 billion were net new ARR",
+      "page": 41,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$75.7M",
+      "label": "Net income for the nine months, against a $201.9M loss a year earlier",
+      "category": "capital",
+      "phrase": "net income of $75.7 million, adjusted for non-cash charges",
+      "page": 53,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.8B",
+      "label": "Operating cash flow for the nine months, up from $1.1B a year earlier",
+      "category": "capital",
+      "phrase": "2026 was $1.8 billion, which resulted from net income",
+      "page": 53,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.4B",
+      "label": "Cash and cash equivalents at 31 Oct 2026",
+      "category": "capital",
+      "phrase": "$5.4 billion in cash and cash equivalents, which mainly consists",
+      "page": 52,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$11.7B",
+      "label": "Remaining performance obligations; about 46% due within 12 months",
+      "category": "capital",
+      "phrase": "remaining performance obligations was $11.7 billion",
+      "page": 27,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$750.0M",
+      "label": "3.00% Senior Notes outstanding, maturing February 2029",
+      "category": "capital",
+      "phrase": "$750.0 million in aggregate principal amount of 3.00% Senior Notes",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "65%",
+      "label": "Share of Q3 revenue from the United States, down from 67%",
+      "category": "products",
+      "phrase": "United States 1,024,231 65 826,653 67 2,892,420 65 2,353,180 67",
+      "page": 26,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Falcon Flex",
+      "label": "Enterprise licensing model letting customers draw down a commitment",
+      "category": "products",
+      "phrase": "A key component of our enterprise strategy is Falcon Flex,",
+      "page": 39,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$277.6M",
+      "label": "Data center equipment bought but not yet in service at 31 Oct 2026",
+      "category": "tech",
+      "phrase": "not yet placed into service was $277.6 million",
+      "page": 18,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "AWS",
+      "label": "Falcon platform hosted mainly on Amazon Web Services plus own colocation",
+      "category": "tech",
+      "phrase": "primarily Amazon Web Services, Inc., or AWS, and our data centers,",
+      "page": 66,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "Delta",
+      "label": "Delta Air Lines suit over the July 19 outage; discovery ongoing",
+      "category": "risk",
+      "phrase": "filed a complaint against CrowdStrike, Inc. in the Superior Court",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "Closed",
+      "label": "DOJ and SEC probes of revenue and ARR reporting closed, no action taken",
+      "category": "risk",
+      "phrase": "have been closed with no action taken",
+      "page": 29,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "LogScale",
+      "label": "Path traversal flaw in LogScale versions, fixed in April 2026",
+      "category": "risk",
+      "phrase": "path traversal vulnerability that impacted certain versions of LogScale",
+      "page": 64,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$1,725M",
+      "label": "Zscaler 0% convertible notes due 2028 that would stay outstanding",
+      "category": "risk",
+      "phrase": "Zscaler has outstanding $1,725 million in aggregate principal amount",
+      "page": 52,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "19",
+      "label": "Rivals approached customers and partners after the July 19 outage",
+      "category": "rivals",
+      "phrase": "Certain of our competitors have aggressively approached our current and prospective customers",
+      "page": 59,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "1.135",
+      "label": "CrowdStrike shares per Zscaler share in the all-stock merger",
+      "category": "stakes",
+      "phrase": "the right to receive 1.135 shares of our common stock",
+      "page": 59,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.4B",
+      "label": "Termination fee Zscaler may owe if the merger agreement ends",
+      "category": "stakes",
+      "phrase": "Zscaler may be required to pay the Company a termination fee",
+      "page": 38,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$627.9M",
+      "label": "Cash paid for identity security firm SGNL, February 2026",
+      "category": "stakes",
+      "phrase": "$627.9 million in cash, net of $9.4 million",
+      "page": 31,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$567.7M",
+      "label": "Total paid for XM Cyber assets, mostly in CrowdStrike shares",
+      "category": "stakes",
+      "phrase": "resulting in total consideration transferred of approximately $567.7 million",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "CrowdStrike Falcon platform",
+    "Falcon Flex",
+    "Falcon Complete",
+    "Falcon sensor",
+    "Security Cloud",
+    "Next-Gen SIEM",
+    "LogScale"
+  ],
+  "technologies": [
+    "AI",
+    "generative and agentic AI",
+    "SaaS",
+    "Amazon Web Services",
+    "colocation data centers",
+    "FedRAMP"
+  ],
+  "brief": [
+    "CrowdStrike's revenue for the quarter grew 28% to $1,583M, with annual recurring revenue of $6.3B, up 27%. Net income for the nine months was $75.7M, against a $201.9M loss a year earlier.",
+    "The filing covers an all-stock merger with Zscaler, at 1.135 CrowdStrike shares per Zscaler share, with a $1.4B termination fee. The DOJ and SEC probes of revenue and ARR reporting closed with no action, while the Delta Air Lines suit continues."
+  ]
 }

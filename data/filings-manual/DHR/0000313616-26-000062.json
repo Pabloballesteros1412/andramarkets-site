@@ -1,30 +1,265 @@
-{"findings": [
-{"value": "$24,568M", "label": "2025 sales, up 3.0% from $23,875M in 2024", "category": "capital", "phrase": "Total 24,568 23,875 23,890", "page": 40, "section": "7", "kind": "pos"},
-{"value": "+2.0%", "label": "2025 core sales growth (reported revenue up 3.0%)", "category": "capital", "phrase": "overall revenues and core sales increased 3.0% and 2.0%", "page": 37, "section": "7", "kind": "pos"},
-{"value": "$5.03", "label": "2025 diluted EPS from continuing operations, down from $5.29 in 2024", "category": "capital", "phrase": "$5.03 per diluted common share", "page": 38, "section": "7", "kind": "neg"},
-{"value": "19.1%", "label": "2025 operating margin, down 130 basis points from 20.4%", "category": "capital", "phrase": "Operating profit margins decreased 130 basis points", "page": 39, "section": "7", "kind": "neg"},
-{"value": "$6.4B", "label": "2025 operating cash flow from continuing operations, down 4%", "category": "capital", "phrase": "Operating cash flows from continuing operations were approximately $6.4 billion", "page": 49, "section": "7", "kind": "neg"},
-{"value": "$1,156M", "label": "2025 capital spending, down from $1,392M in 2024", "category": "capital", "phrase": "Payments for additions to property, plant and equipment (1,156)", "page": 48, "section": "7", "kind": "neutral"},
-{"value": "$3.1B", "label": "Shares bought back in 2025 (14.5 million shares)", "category": "capital", "phrase": "repurchased 14.5 million shares of the Company’s common stock", "page": 97, "section": "8", "kind": "neutral"},
-{"value": "$18.4B", "label": "Total debt at end of 2025, up from $16.0B a year earlier", "category": "capital", "phrase": "Total debt was approximately $18.4 billion and $16.0 billion", "page": 50, "section": "7", "kind": "neg"},
-{"value": "17.0%", "label": "Expected 2026 effective tax rate, against 15.0% in 2025", "category": "capital", "phrase": "expects its 2026 effective tax rate to be approximately 17.0%", "page": 45, "section": "7", "kind": "neg"},
-{"value": "$300M", "label": "Ceiling on 2025 incremental tariff costs, largely offset", "category": "risk", "phrase": "incremental tariff costs for 2025 of less than $300 million", "page": 38, "section": "7", "kind": "neg"},
-{"value": "11%", "label": "Share of 2025 sales generated in China", "category": "risk", "phrase": "approximately 11% of our sales from continuing operations from China", "page": 18, "section": "1A", "kind": "neutral"},
-{"value": "$326M", "label": "Danish tax assessments for 2004-2015 under appeal (DKK 2.1B)", "category": "risk", "phrase": "approximately $326 million based on the exchange rate", "page": 45, "section": "7", "kind": "neg"},
-{"value": "Hawkins", "label": "Securities class action over bioprocessing revenue statements", "category": "risk", "phrase": "a putative securities class action was filed", "page": 96, "section": "8", "kind": "neg"},
-{"value": "$432M", "label": "2025 impairment of a genomics consumables trade name", "category": "risk", "phrase": "noncash impairment charge of $432 million pretax", "page": 83, "section": "8", "kind": "neg"},
-{"value": "$10.1B", "label": "Carrying value of the reporting unit with only 20% goodwill headroom", "category": "risk", "phrase": "had a carrying value of approximately $10.1 billion", "page": 53, "section": "3", "kind": "neg"},
-{"value": "$9.9B", "label": "Pending cash purchase of Masimo, agreed February 2026", "category": "stakes", "phrase": "aggregate cash purchase price of approximately $9.9 billion", "page": 70, "section": "8", "kind": "neutral"},
-{"value": "$1.5B", "label": "Masimo 2025 revenue, to join the Diagnostics segment", "category": "stakes", "phrase": "Masimo generated revenues of approximately $1.5 billion in 2025", "page": 70, "section": "8", "kind": "neutral"},
-{"value": "$1.4B", "label": "Carrying value of equity-method partnership investments", "category": "stakes", "phrase": "investments in partnerships with a carrying value of approximately $1.4 billion", "page": 84, "section": "8", "kind": "neutral"},
-{"value": "+8.0%", "label": "2025 Biotechnology segment sales growth, led by bioprocessing", "category": "products", "phrase": "total Biotechnology segment sales increased 8.0%", "page": 40, "section": "7", "kind": "pos"},
-{"value": "−490 bp", "label": "Change in Life Sciences operating margin in 2025, to 7.1%", "category": "products", "phrase": "Operating profit margins declined 490 basis points", "page": 42, "section": "7", "kind": "neg"},
-{"value": "$9,941M", "label": "2025 Diagnostics segment sales, the largest segment", "category": "products", "phrase": "Diagnostics 9,941 9,787 9,577", "page": 40, "section": "7", "kind": "neutral"},
-{"value": "$20,127M", "label": "2025 recurring revenue, out of $24,568M total sales", "category": "products", "phrase": "Recurring 6,424 4,844 8,859 20,127", "page": 73, "section": "8", "kind": "neutral"},
-{"value": "$1,598M", "label": "2025 research and development spending, 6.5% of sales", "category": "tech", "phrase": "Research and development expenses (1,598) (1,584) (1,503)", "page": 43, "section": "7", "kind": "neutral"},
-{"value": "194", "label": "Significant facilities worldwide, 77 of them in the United States", "category": "tech", "phrase": "approximately 194 significant administrative, sales, R&D, manufacturing", "page": 33, "section": "2", "kind": "neutral"},
-{"value": "Chinese", "label": "Chinese government policies promote local medical devices over imports", "category": "rivals", "phrase": "promote the development and use of local medical devices", "page": 28, "section": "1A", "kind": "neg"}
-],
-"competitors": [],
-"products": ["CYTIVA", "PALL", "ABCAM", "ALDEVRON", "BECKMAN COULTER", "GENEDATA", "IDT", "LEICA MICROSYSTEMS", "MOLECULAR DEVICES", "PHENOMENEX", "SCIEX", "CEPHEID", "HEMOCUE", "LEICA BIOSYSTEMS", "MAMMOTOME", "RADIOMETER"],
-"technologies": ["DANAHER BUSINESS SYSTEM", "mass spectrometry", "flow cytometry", "next generation sequencing", "CRISPR genome editing", "qPCR", "RNA interference", "chromatography resins", "single-use hardware", "pulse oximetry", "confocal"]}
+{
+  "findings": [
+    {
+      "value": "$24,568M",
+      "label": "2025 sales, up 3.0% from $23,875M in 2024",
+      "category": "capital",
+      "phrase": "Total 24,568 23,875 23,890",
+      "page": 40,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+2.0%",
+      "label": "2025 core sales growth (reported revenue up 3.0%)",
+      "category": "capital",
+      "phrase": "overall revenues and core sales increased 3.0% and 2.0%",
+      "page": 37,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.03",
+      "label": "2025 diluted EPS from continuing operations, down from $5.29 in 2024",
+      "category": "capital",
+      "phrase": "$5.03 per diluted common share",
+      "page": 38,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "19.1%",
+      "label": "2025 operating margin, down 130 basis points from 20.4%",
+      "category": "capital",
+      "phrase": "Operating profit margins decreased 130 basis points",
+      "page": 39,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$6.4B",
+      "label": "2025 operating cash flow from continuing operations, down 4%",
+      "category": "capital",
+      "phrase": "Operating cash flows from continuing operations were approximately $6.4 billion",
+      "page": 49,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$1,156M",
+      "label": "2025 capital spending, down from $1,392M in 2024",
+      "category": "capital",
+      "phrase": "Payments for additions to property, plant and equipment (1,156)",
+      "page": 48,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.1B",
+      "label": "Shares bought back in 2025 (14.5 million shares)",
+      "category": "capital",
+      "phrase": "repurchased 14.5 million shares of the Company’s common stock",
+      "page": 97,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$18.4B",
+      "label": "Total debt at end of 2025, up from $16.0B a year earlier",
+      "category": "capital",
+      "phrase": "Total debt was approximately $18.4 billion and $16.0 billion",
+      "page": 50,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "17.0%",
+      "label": "Expected 2026 effective tax rate, against 15.0% in 2025",
+      "category": "capital",
+      "phrase": "expects its 2026 effective tax rate to be approximately 17.0%",
+      "page": 45,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$300M",
+      "label": "Ceiling on 2025 incremental tariff costs, largely offset",
+      "category": "risk",
+      "phrase": "incremental tariff costs for 2025 of less than $300 million",
+      "page": 38,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "11%",
+      "label": "Share of 2025 sales generated in China",
+      "category": "risk",
+      "phrase": "approximately 11% of our sales from continuing operations from China",
+      "page": 18,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$326M",
+      "label": "Danish tax assessments for 2004-2015 under appeal (DKK 2.1B)",
+      "category": "risk",
+      "phrase": "approximately $326 million based on the exchange rate",
+      "page": 45,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "Hawkins",
+      "label": "Securities class action over bioprocessing revenue statements",
+      "category": "risk",
+      "phrase": "a putative securities class action was filed",
+      "page": 96,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$432M",
+      "label": "2025 impairment of a genomics consumables trade name",
+      "category": "risk",
+      "phrase": "noncash impairment charge of $432 million pretax",
+      "page": 83,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$10.1B",
+      "label": "Carrying value of the reporting unit with only 20% goodwill headroom",
+      "category": "risk",
+      "phrase": "had a carrying value of approximately $10.1 billion",
+      "page": 53,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$9.9B",
+      "label": "Pending cash purchase of Masimo, agreed February 2026",
+      "category": "stakes",
+      "phrase": "aggregate cash purchase price of approximately $9.9 billion",
+      "page": 70,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.5B",
+      "label": "Masimo 2025 revenue, to join the Diagnostics segment",
+      "category": "stakes",
+      "phrase": "Masimo generated revenues of approximately $1.5 billion in 2025",
+      "page": 70,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.4B",
+      "label": "Carrying value of equity-method partnership investments",
+      "category": "stakes",
+      "phrase": "investments in partnerships with a carrying value of approximately $1.4 billion",
+      "page": 84,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "+8.0%",
+      "label": "2025 Biotechnology segment sales growth, led by bioprocessing",
+      "category": "products",
+      "phrase": "total Biotechnology segment sales increased 8.0%",
+      "page": 40,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−490 bp",
+      "label": "Change in Life Sciences operating margin in 2025, to 7.1%",
+      "category": "products",
+      "phrase": "Operating profit margins declined 490 basis points",
+      "page": 42,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$9,941M",
+      "label": "2025 Diagnostics segment sales, the largest segment",
+      "category": "products",
+      "phrase": "Diagnostics 9,941 9,787 9,577",
+      "page": 40,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$20,127M",
+      "label": "2025 recurring revenue, out of $24,568M total sales",
+      "category": "products",
+      "phrase": "Recurring 6,424 4,844 8,859 20,127",
+      "page": 73,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,598M",
+      "label": "2025 research and development spending, 6.5% of sales",
+      "category": "tech",
+      "phrase": "Research and development expenses (1,598) (1,584) (1,503)",
+      "page": 43,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "194",
+      "label": "Significant facilities worldwide, 77 of them in the United States",
+      "category": "tech",
+      "phrase": "approximately 194 significant administrative, sales, R&D, manufacturing",
+      "page": 33,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Chinese",
+      "label": "Chinese government policies promote local medical devices over imports",
+      "category": "rivals",
+      "phrase": "promote the development and use of local medical devices",
+      "page": 28,
+      "section": "1A",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "CYTIVA",
+    "PALL",
+    "ABCAM",
+    "ALDEVRON",
+    "BECKMAN COULTER",
+    "GENEDATA",
+    "IDT",
+    "LEICA MICROSYSTEMS",
+    "MOLECULAR DEVICES",
+    "PHENOMENEX",
+    "SCIEX",
+    "CEPHEID",
+    "HEMOCUE",
+    "LEICA BIOSYSTEMS",
+    "MAMMOTOME",
+    "RADIOMETER"
+  ],
+  "technologies": [
+    "DANAHER BUSINESS SYSTEM",
+    "mass spectrometry",
+    "flow cytometry",
+    "next generation sequencing",
+    "CRISPR genome editing",
+    "qPCR",
+    "RNA interference",
+    "chromatography resins",
+    "single-use hardware",
+    "pulse oximetry",
+    "confocal"
+  ],
+  "brief": [
+    "Danaher's 2025 sales were $24,568M, up 3.0%, with core growth of 2.0% and an operating margin of 19.1%. Biotechnology sales grew 8.0%, while Life Sciences margin fell 490 bp to 7.1%.",
+    "The company agreed in February 2026 to buy Masimo for $9.9B in cash. It took a $432M impairment on a genomics trade name, and one reporting unit carried at $10.1B has only 20% goodwill headroom. China made 11% of sales."
+  ]
+}

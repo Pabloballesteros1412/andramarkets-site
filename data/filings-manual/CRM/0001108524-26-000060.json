@@ -1,263 +1,267 @@
 {
- "findings": [
-  {
-   "value": "$41.5B",
-   "label": "Fiscal 2026 revenue, up 10% on a year earlier",
-   "category": "capital",
-   "phrase": "revenue was $41.5 billion, an increase of ten percent",
-   "page": 37,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "20%",
-   "label": "Fiscal 2026 operating margin, up from about 19% a year earlier",
-   "category": "capital",
-   "phrase": "increased to approximately 20 percent for fiscal 2026",
-   "page": 38,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$7.80",
-   "label": "Fiscal 2026 diluted earnings per share, against $6.36 a year earlier",
-   "category": "capital",
-   "phrase": "diluted net income per share was $7.80",
-   "page": 38,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$7,457M",
-   "label": "Fiscal 2026 net income, against $6,197M a year earlier",
-   "category": "capital",
-   "phrase": "Net income 7,457 6,197 4,136",
-   "page": 58,
-   "section": "8",
-   "kind": "pos"
-  },
-  {
-   "value": "$15.0B",
-   "label": "Fiscal 2026 cash from operations, up 15% on a year earlier",
-   "category": "capital",
-   "phrase": "Cash provided by operations for fiscal 2026 was $15.0 billion",
-   "page": 38,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$72.4B",
-   "label": "Remaining performance obligation at January 31, 2026, up 14%",
-   "category": "capital",
-   "phrase": "was approximately $72.4 billion, an increase of 14 percent",
-   "page": 38,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$12.7B",
-   "label": "Shares bought back in fiscal 2026 (about 50 million), against $7.8B a year earlier",
-   "category": "capital",
-   "phrase": "for approximately $12.7 billion as compared to 30 million shares",
-   "page": 38,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$9,565M",
-   "label": "Cash and marketable securities at year end, down from $14,032M",
-   "category": "capital",
-   "phrase": "Cash, cash equivalents and marketable securities 9,565 14,032",
-   "page": 43,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "$4,000M",
-   "label": "Informatica 364-day loan due November 2026 at 4.42%",
-   "category": "capital",
-   "phrase": "Informatica 364-day Credit Agreement (1) November 2025 November 2026 4.42 4,000",
-   "page": 82,
-   "section": "8",
-   "kind": "neutral"
-  },
-  {
-   "value": "$594M",
-   "label": "Fiscal 2026 capital expenditures, against $658M a year earlier",
-   "category": "capital",
-   "phrase": "capital expenditures of $594 million",
-   "page": 47,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$191.8B",
-   "label": "Market value held by non-affiliates at July 31, 2025",
-   "category": "capital",
-   "phrase": "held by non-affiliates was approximately $191.8 billion",
-   "page": 2,
-   "section": "",
-   "kind": "neutral"
-  },
-  {
-   "value": "923M",
-   "label": "Shares outstanding as of February 25, 2026",
-   "category": "capital",
-   "phrase": "there were approximately 923 million shares",
-   "page": 2,
-   "section": "",
-   "kind": "neutral"
-  },
-  {
-   "value": "SLACK",
-   "label": "Securities class action over Slack's listing still pending in state court",
-   "category": "risk",
-   "phrase": "In re Slack Technologies, Inc. Shareholder Litigation",
-   "page": 90,
-   "section": "8",
-   "kind": "neg"
-  },
-  {
-   "value": "244",
-   "label": "Plaintiffs in six Backpage-related suits consolidated in Illinois federal court",
-   "category": "risk",
-   "phrase": "Six actions have further been filed by 244 plaintiffs",
-   "page": 91,
-   "section": "8",
-   "kind": "neg"
-  },
-  {
-   "value": "22%",
-   "label": "Fiscal 2026 effective tax rate, up from 17% a year earlier",
-   "category": "risk",
-   "phrase": "Effective tax rate 22 17",
-   "page": 46,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "35%",
-   "label": "Share of the strategic investment portfolio in two private holdings",
-   "category": "risk",
-   "phrase": "represented 35 percent of the portfolio in aggregate",
-   "page": 51,
-   "section": "7A",
-   "kind": "neutral"
-  },
-  {
-   "value": "HYPERFORCE",
-   "label": "Infrastructure the Agentforce 360 Platform runs on, for local data residency",
-   "category": "tech",
-   "phrase": "The Agentforce 360 Platform is built on Hyperforce",
-   "page": 5,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$5,993M",
-   "label": "Fiscal 2026 research and development spending, against $5,493M",
-   "category": "tech",
-   "phrase": "Research and development 5,993 5,493 4,906",
-   "page": 58,
-   "section": "8",
-   "kind": "neutral"
-  },
-  {
-   "value": "$16.7B",
-   "label": "Commitments to infrastructure and other providers; $3.7B due within a year",
-   "category": "tech",
-   "phrase": "total commitments under these agreements were approximately $16.7 billion",
-   "page": 49,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$9.6B",
-   "label": "Price of Informatica, acquired in November 2025",
-   "category": "stakes",
-   "phrase": "data management platform, for approximately $9.6 billion",
-   "page": 38,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$818M",
-   "label": "Price of Regrello, an AI process-automation developer, acquired October 2025",
-   "category": "stakes",
-   "phrase": "consideration transferred for Regrello was $818 million",
-   "page": 77,
-   "section": "8",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1.2B",
-   "label": "Fiscal 2026 gain on a single private equity investment",
-   "category": "stakes",
-   "phrase": "$1.2 billion in gains from one privately held equity investment",
-   "page": 45,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "+23%",
-   "label": "Growth of Agentforce 360 Platform, Slack and Other revenue to $8,882M",
-   "category": "products",
-   "phrase": "Agentforce 360 Platform, Slack and Other (2) 8,882 22 7,247 21 23",
-   "page": 44,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "AI-NATIVE",
-   "label": "AI-native startups built on large language models named as competitors",
-   "category": "rivals",
-   "phrase": "AI-native companies and emerging startups that leverage generative AI",
-   "page": 8,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "+3%",
-   "label": "Growth of Agentforce Marketing and Commerce revenue to $5,428M, slowest offering",
-   "category": "products",
-   "phrase": "Agentforce Marketing and Agentforce Commerce 5,428 14 5,281 15 3",
-   "page": 44,
-   "section": "7",
-   "kind": "neutral"
-  }
- ],
- "competitors": [],
- "products": [
-  "Agentforce",
-  "Agentforce 360 Platform",
-  "Agentforce Sales",
-  "Agentforce Service",
-  "Agentforce Marketing",
-  "Agentforce Commerce",
-  "Agentforce Integration",
-  "Agentforce Analytics",
-  "Data 360",
-  "Informatica",
-  "Slack",
-  "Slackbot",
-  "MuleSoft",
-  "MuleSoft Agent Fabric",
-  "Tableau",
-  "Tableau Semantics",
-  "Starter Suite",
-  "Industries AI",
-  "AppExchange",
-  "Trailhead",
-  "Salesforce+",
-  "Dreamforce"
- ],
- "technologies": [
-  "Hyperforce",
-  "Trust Layer",
-  "zero-copy technology",
-  "retrieval-augmented generation",
-  "Large Language Model",
-  "multi-tenant technology architecture",
-  "Infrastructure-as-a-Service"
- ]
+  "findings": [
+    {
+      "value": "$41.5B",
+      "label": "Fiscal 2026 revenue, up 10% on a year earlier",
+      "category": "capital",
+      "phrase": "revenue was $41.5 billion, an increase of ten percent",
+      "page": 37,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "20%",
+      "label": "Fiscal 2026 operating margin, up from about 19% a year earlier",
+      "category": "capital",
+      "phrase": "increased to approximately 20 percent for fiscal 2026",
+      "page": 38,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.80",
+      "label": "Fiscal 2026 diluted earnings per share, against $6.36 a year earlier",
+      "category": "capital",
+      "phrase": "diluted net income per share was $7.80",
+      "page": 38,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$7,457M",
+      "label": "Fiscal 2026 net income, against $6,197M a year earlier",
+      "category": "capital",
+      "phrase": "Net income 7,457 6,197 4,136",
+      "page": 58,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$15.0B",
+      "label": "Fiscal 2026 cash from operations, up 15% on a year earlier",
+      "category": "capital",
+      "phrase": "Cash provided by operations for fiscal 2026 was $15.0 billion",
+      "page": 38,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$72.4B",
+      "label": "Remaining performance obligation at January 31, 2026, up 14%",
+      "category": "capital",
+      "phrase": "was approximately $72.4 billion, an increase of 14 percent",
+      "page": 38,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$12.7B",
+      "label": "Shares bought back in fiscal 2026 (about 50 million), against $7.8B a year earlier",
+      "category": "capital",
+      "phrase": "for approximately $12.7 billion as compared to 30 million shares",
+      "page": 38,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9,565M",
+      "label": "Cash and marketable securities at year end, down from $14,032M",
+      "category": "capital",
+      "phrase": "Cash, cash equivalents and marketable securities 9,565 14,032",
+      "page": 43,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$4,000M",
+      "label": "Informatica 364-day loan due November 2026 at 4.42%",
+      "category": "capital",
+      "phrase": "Informatica 364-day Credit Agreement (1) November 2025 November 2026 4.42 4,000",
+      "page": 82,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$594M",
+      "label": "Fiscal 2026 capital expenditures, against $658M a year earlier",
+      "category": "capital",
+      "phrase": "capital expenditures of $594 million",
+      "page": 47,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$191.8B",
+      "label": "Market value held by non-affiliates at July 31, 2025",
+      "category": "capital",
+      "phrase": "held by non-affiliates was approximately $191.8 billion",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "923M",
+      "label": "Shares outstanding as of February 25, 2026",
+      "category": "capital",
+      "phrase": "there were approximately 923 million shares",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "SLACK",
+      "label": "Securities class action over Slack's listing still pending in state court",
+      "category": "risk",
+      "phrase": "In re Slack Technologies, Inc. Shareholder Litigation",
+      "page": 90,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "244",
+      "label": "Plaintiffs in six Backpage-related suits consolidated in Illinois federal court",
+      "category": "risk",
+      "phrase": "Six actions have further been filed by 244 plaintiffs",
+      "page": 91,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "22%",
+      "label": "Fiscal 2026 effective tax rate, up from 17% a year earlier",
+      "category": "risk",
+      "phrase": "Effective tax rate 22 17",
+      "page": 46,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "35%",
+      "label": "Share of the strategic investment portfolio in two private holdings",
+      "category": "risk",
+      "phrase": "represented 35 percent of the portfolio in aggregate",
+      "page": 51,
+      "section": "7A",
+      "kind": "neutral"
+    },
+    {
+      "value": "HYPERFORCE",
+      "label": "Infrastructure the Agentforce 360 Platform runs on, for local data residency",
+      "category": "tech",
+      "phrase": "The Agentforce 360 Platform is built on Hyperforce",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5,993M",
+      "label": "Fiscal 2026 research and development spending, against $5,493M",
+      "category": "tech",
+      "phrase": "Research and development 5,993 5,493 4,906",
+      "page": 58,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$16.7B",
+      "label": "Commitments to infrastructure and other providers; $3.7B due within a year",
+      "category": "tech",
+      "phrase": "total commitments under these agreements were approximately $16.7 billion",
+      "page": 49,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9.6B",
+      "label": "Price of Informatica, acquired in November 2025",
+      "category": "stakes",
+      "phrase": "data management platform, for approximately $9.6 billion",
+      "page": 38,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$818M",
+      "label": "Price of Regrello, an AI process-automation developer, acquired October 2025",
+      "category": "stakes",
+      "phrase": "consideration transferred for Regrello was $818 million",
+      "page": 77,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.2B",
+      "label": "Fiscal 2026 gain on a single private equity investment",
+      "category": "stakes",
+      "phrase": "$1.2 billion in gains from one privately held equity investment",
+      "page": 45,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+23%",
+      "label": "Growth of Agentforce 360 Platform, Slack and Other revenue to $8,882M",
+      "category": "products",
+      "phrase": "Agentforce 360 Platform, Slack and Other (2) 8,882 22 7,247 21 23",
+      "page": 44,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "AI-NATIVE",
+      "label": "AI-native startups built on large language models named as competitors",
+      "category": "rivals",
+      "phrase": "AI-native companies and emerging startups that leverage generative AI",
+      "page": 8,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+3%",
+      "label": "Growth of Agentforce Marketing and Commerce revenue to $5,428M, slowest offering",
+      "category": "products",
+      "phrase": "Agentforce Marketing and Agentforce Commerce 5,428 14 5,281 15 3",
+      "page": 44,
+      "section": "7",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Agentforce",
+    "Agentforce 360 Platform",
+    "Agentforce Sales",
+    "Agentforce Service",
+    "Agentforce Marketing",
+    "Agentforce Commerce",
+    "Agentforce Integration",
+    "Agentforce Analytics",
+    "Data 360",
+    "Informatica",
+    "Slack",
+    "Slackbot",
+    "MuleSoft",
+    "MuleSoft Agent Fabric",
+    "Tableau",
+    "Tableau Semantics",
+    "Starter Suite",
+    "Industries AI",
+    "AppExchange",
+    "Trailhead",
+    "Salesforce+",
+    "Dreamforce"
+  ],
+  "technologies": [
+    "Hyperforce",
+    "Trust Layer",
+    "zero-copy technology",
+    "retrieval-augmented generation",
+    "Large Language Model",
+    "multi-tenant technology architecture",
+    "Infrastructure-as-a-Service"
+  ],
+  "brief": [
+    "Salesforce's fiscal 2026 revenue was $41.5B, up 10%, with an operating margin of 20% and net income of $7,457M. Cash from operations rose 15% to $15.0B, and the company bought back $12.7B of shares.",
+    "It acquired Informatica for $9.6B, funded in part by a $4,000M loan due November 2026. Agentforce 360 Platform, Slack and Other revenue grew 23%, while Marketing and Commerce grew 3%. AI-native startups are named as competitors."
+  ]
 }
