@@ -1,250 +1,254 @@
 {
- "findings": [
-  {
-   "value": "GB200",
-   "label": "Xockets ITC complaint targets AWS GB200 UltraServers and SageMaker HyperPod",
-   "category": "risk",
-   "phrase": "EC2 P6e-GB200 UltraServers, DGX Cloud with GB200 on AWS",
-   "page": 16,
-   "section": "II.1",
-   "kind": "neg"
-  },
-  {
-   "value": "22",
-   "label": "FTC and 22 state AGs sued in Aug 2026 over sponsored ad auction pricing",
-   "category": "risk",
-   "phrase": "the Federal Trade Commission and 22 state Attorneys General filed",
-   "page": 16,
-   "section": "II.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$180,887M",
-   "label": "Face value of long-term debt at 30 Sep 2026, up from $68,836M",
-   "category": "capital",
-   "phrase": "Total face value of long-term debt 68,836 180,887",
-   "page": 18,
-   "section": "II.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$17.5B",
-   "label": "Term loan signed June 2026 and drawn in September",
-   "category": "capital",
-   "phrase": "we entered into a $17.5 billion unsecured delayed single draw",
-   "page": 19,
-   "section": "II.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$80.0B",
-   "label": "Secured supplier loan facility for tech infrastructure, Q1 2027 to Q3 2028",
-   "category": "tech",
-   "phrase": "of up to approximately $80.0 billion, which accrue interest",
-   "page": 19,
-   "section": "II.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$15.2B",
-   "label": "Discrete tax expense in 9M 2026 from Anthropic stake revaluation",
-   "category": "stakes",
-   "phrase": "which included $15.2 billion of net discrete tax expense",
-   "page": 23,
-   "section": "II.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$7.3B",
-   "label": "Income tax contingencies at 30 Sep 2026, up from $6.6B",
-   "category": "risk",
-   "phrase": "income tax contingencies were approximately $6.6 billion and $7.3 billion",
-   "page": 23,
-   "section": "II.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$313,009M",
-   "label": "AWS property and equipment, net, at 30 Sep 2026, from $190,055M",
-   "category": "tech",
-   "phrase": "AWS 190,055 313,009",
-   "page": 26,
-   "section": "II.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$114.2B",
-   "label": "Cash and marketable securities at 30 Sep 2026, down from $123.0B",
-   "category": "capital",
-   "phrase": "$123.0 billion and $114.2 billion as of December 31, 2025",
-   "page": 28,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$75.9B",
-   "label": "Q3 2026 cash capital expenditures, up from $34.2B a year earlier",
-   "category": "capital",
-   "phrase": "Cash capital expenditures were $34.2 billion and $75.9 billion",
-   "page": 28,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$50.0B",
-   "label": "Invested in OpenAI Series C preferred stock in 9M 2026",
-   "category": "stakes",
-   "phrase": "we invested $50.0 billion in OpenAI's Series C Preferred Stock",
-   "page": 29,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$10.0B",
-   "label": "Invested in Anthropic nonvoting preferred stock in 9M 2026",
-   "category": "stakes",
-   "phrase": "and $10.0 billion in Anthropic nonvoting preferred stock",
-   "page": 29,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$201,944M",
-   "label": "Q3 2026 net sales, up 12% on Q3 2025",
-   "category": "capital",
-   "phrase": "Consolidated 180,169 201,944 503,538 584,069",
-   "page": 30,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+39%",
-   "label": "AWS sales growth in Q3 2026",
-   "category": "products",
-   "phrase": "AWS sales increased 39% in Q3 2026",
-   "page": 31,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+5%",
-   "label": "International sales growth in Q3 2026",
-   "category": "products",
-   "phrase": "International sales increased 5% in Q3 2026",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$28.1B",
-   "label": "Q3 2026 operating income, up from $17.4B",
-   "category": "capital",
-   "phrase": "Operating income increased from $17.4 billion in Q3 2025 to $28.1 billion",
-   "page": 33,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$17,773M",
-   "label": "AWS operating income in Q3 2026, up from $11,434M",
-   "category": "products",
-   "phrase": "AWS 11,434 17,773 33,141 48,555",
-   "page": 33,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$1.7B",
-   "label": "Q3 2026 interest expense, up from $538M on new note issuance",
-   "category": "capital",
-   "phrase": "Interest expense was $538 million and $1.7 billion",
-   "page": 34,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$68.4B",
-   "label": "9M 2026 other income, mainly Anthropic stake revaluation",
-   "category": "stakes",
-   "phrase": "$14.1 billion and $68.4 billion for the nine months",
-   "page": 34,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "−$42,357M",
-   "label": "Trailing-12-month free cash flow to 30 Sep 2026, from $14,788M",
-   "category": "capital",
-   "phrase": "Free cash flow 14,788 (42,357)",
-   "page": 34,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "LOCAL",
-   "label": "Local rivals abroad may hold an edge through better-known local brands",
-   "category": "rivals",
-   "phrase": "Local companies may have a substantial competitive advantage",
-   "page": 40,
-   "section": "II.1A",
-   "kind": "neg"
-  },
-  {
-   "value": "$220B",
-   "label": "Expected 2026 cash capital expenditures",
-   "category": "capital",
-   "phrase": "We continue to expect 2026 cash capital expenditures",
-   "page": 36,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$247.0B",
-   "label": "Top of Q4 2026 net sales guidance ($240.0B to $247.0B)",
-   "category": "capital",
-   "phrase": "Net sales are expected to be between $240.0 billion and $247.0 billion",
-   "page": 36,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$298.8B",
-   "label": "Value of equity and convertible investments, mainly Anthropic and OpenAI",
-   "category": "stakes",
-   "phrase": "in public and private companies was $298.8 billion",
-   "page": 37,
-   "section": "I.3",
-   "kind": "neutral"
-  }
- ],
- "competitors": [],
- "products": [
-  "AWS",
-  "Amazon Prime",
-  "Prime Day",
-  "Audible",
-  "Alexa",
-  "Amazon Photos",
-  "AWS Rekognition",
-  "Amazon Connect",
-  "Just Walk Out",
-  "SageMaker HyperPod",
-  "EC2 P6e-GB200 UltraServers",
-  "DGX Cloud",
-  "EKS",
-  "AWS Nitro System",
-  "A-to-z Guarantee",
-  "Fulfillment by Amazon"
- ],
- "technologies": [
-  "artificial intelligence",
-  "machine learning",
-  "GB200",
-  "GB300",
-  "AWS Nitro System",
-  "graphics processing units",
-  "satellite network for global broadband service",
-  "autonomous vehicles for ride-hailing services",
-  "SOFR"
- ]
+  "findings": [
+    {
+      "value": "GB200",
+      "label": "Xockets ITC complaint targets AWS GB200 UltraServers and SageMaker HyperPod",
+      "category": "risk",
+      "phrase": "EC2 P6e-GB200 UltraServers, DGX Cloud with GB200 on AWS",
+      "page": 16,
+      "section": "II.1",
+      "kind": "neg"
+    },
+    {
+      "value": "22",
+      "label": "FTC and 22 state AGs sued in Aug 2026 over sponsored ad auction pricing",
+      "category": "risk",
+      "phrase": "the Federal Trade Commission and 22 state Attorneys General filed",
+      "page": 16,
+      "section": "II.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$180,887M",
+      "label": "Face value of long-term debt at 30 Sep 2026, up from $68,836M",
+      "category": "capital",
+      "phrase": "Total face value of long-term debt 68,836 180,887",
+      "page": 18,
+      "section": "II.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$17.5B",
+      "label": "Term loan signed June 2026 and drawn in September",
+      "category": "capital",
+      "phrase": "we entered into a $17.5 billion unsecured delayed single draw",
+      "page": 19,
+      "section": "II.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$80.0B",
+      "label": "Secured supplier loan facility for tech infrastructure, Q1 2027 to Q3 2028",
+      "category": "tech",
+      "phrase": "of up to approximately $80.0 billion, which accrue interest",
+      "page": 19,
+      "section": "II.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$15.2B",
+      "label": "Discrete tax expense in 9M 2026 from Anthropic stake revaluation",
+      "category": "stakes",
+      "phrase": "which included $15.2 billion of net discrete tax expense",
+      "page": 23,
+      "section": "II.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$7.3B",
+      "label": "Income tax contingencies at 30 Sep 2026, up from $6.6B",
+      "category": "risk",
+      "phrase": "income tax contingencies were approximately $6.6 billion and $7.3 billion",
+      "page": 23,
+      "section": "II.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$313,009M",
+      "label": "AWS property and equipment, net, at 30 Sep 2026, from $190,055M",
+      "category": "tech",
+      "phrase": "AWS 190,055 313,009",
+      "page": 26,
+      "section": "II.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$114.2B",
+      "label": "Cash and marketable securities at 30 Sep 2026, down from $123.0B",
+      "category": "capital",
+      "phrase": "$123.0 billion and $114.2 billion as of December 31, 2025",
+      "page": 28,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$75.9B",
+      "label": "Q3 2026 cash capital expenditures, up from $34.2B a year earlier",
+      "category": "capital",
+      "phrase": "Cash capital expenditures were $34.2 billion and $75.9 billion",
+      "page": 28,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$50.0B",
+      "label": "Invested in OpenAI Series C preferred stock in 9M 2026",
+      "category": "stakes",
+      "phrase": "we invested $50.0 billion in OpenAI's Series C Preferred Stock",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.0B",
+      "label": "Invested in Anthropic nonvoting preferred stock in 9M 2026",
+      "category": "stakes",
+      "phrase": "and $10.0 billion in Anthropic nonvoting preferred stock",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$201,944M",
+      "label": "Q3 2026 net sales, up 12% on Q3 2025",
+      "category": "capital",
+      "phrase": "Consolidated 180,169 201,944 503,538 584,069",
+      "page": 30,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+39%",
+      "label": "AWS sales growth in Q3 2026",
+      "category": "products",
+      "phrase": "AWS sales increased 39% in Q3 2026",
+      "page": 31,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+5%",
+      "label": "International sales growth in Q3 2026",
+      "category": "products",
+      "phrase": "International sales increased 5% in Q3 2026",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$28.1B",
+      "label": "Q3 2026 operating income, up from $17.4B",
+      "category": "capital",
+      "phrase": "Operating income increased from $17.4 billion in Q3 2025 to $28.1 billion",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$17,773M",
+      "label": "AWS operating income in Q3 2026, up from $11,434M",
+      "category": "products",
+      "phrase": "AWS 11,434 17,773 33,141 48,555",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.7B",
+      "label": "Q3 2026 interest expense, up from $538M on new note issuance",
+      "category": "capital",
+      "phrase": "Interest expense was $538 million and $1.7 billion",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$68.4B",
+      "label": "9M 2026 other income, mainly Anthropic stake revaluation",
+      "category": "stakes",
+      "phrase": "$14.1 billion and $68.4 billion for the nine months",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−$42,357M",
+      "label": "Trailing-12-month free cash flow to 30 Sep 2026, from $14,788M",
+      "category": "capital",
+      "phrase": "Free cash flow 14,788 (42,357)",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "LOCAL",
+      "label": "Local rivals abroad may hold an edge through better-known local brands",
+      "category": "rivals",
+      "phrase": "Local companies may have a substantial competitive advantage",
+      "page": 40,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$220B",
+      "label": "Expected 2026 cash capital expenditures",
+      "category": "capital",
+      "phrase": "We continue to expect 2026 cash capital expenditures",
+      "page": 36,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$247.0B",
+      "label": "Top of Q4 2026 net sales guidance ($240.0B to $247.0B)",
+      "category": "capital",
+      "phrase": "Net sales are expected to be between $240.0 billion and $247.0 billion",
+      "page": 36,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$298.8B",
+      "label": "Value of equity and convertible investments, mainly Anthropic and OpenAI",
+      "category": "stakes",
+      "phrase": "in public and private companies was $298.8 billion",
+      "page": 37,
+      "section": "I.3",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "AWS",
+    "Amazon Prime",
+    "Prime Day",
+    "Audible",
+    "Alexa",
+    "Amazon Photos",
+    "AWS Rekognition",
+    "Amazon Connect",
+    "Just Walk Out",
+    "SageMaker HyperPod",
+    "EC2 P6e-GB200 UltraServers",
+    "DGX Cloud",
+    "EKS",
+    "AWS Nitro System",
+    "A-to-z Guarantee",
+    "Fulfillment by Amazon"
+  ],
+  "technologies": [
+    "artificial intelligence",
+    "machine learning",
+    "GB200",
+    "GB300",
+    "AWS Nitro System",
+    "graphics processing units",
+    "satellite network for global broadband service",
+    "autonomous vehicles for ride-hailing services",
+    "SOFR"
+  ],
+  "brief": [
+    "Amazon's third-quarter 2026 net sales were $201,944M, up 12%, with AWS growing 39% and operating income of $28.1B. Quarterly cash capital expenditures reached $75.9B, and the company expects $220B for the full year.",
+    "Long-term debt rose to $180,887M from $68,836M, and trailing free cash flow turned negative at −$42,357M. The company invested $50.0B in OpenAI and $10.0B in Anthropic, and the FTC and 22 state attorneys general sued over sponsored ad auction pricing."
+  ]
 }

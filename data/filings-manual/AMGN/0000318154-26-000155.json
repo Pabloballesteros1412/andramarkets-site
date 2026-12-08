@@ -1,29 +1,253 @@
-{"findings": [
-{"value": "$10,365M", "label": "Q3 2026 total revenues, up 8% from $9,557M a year earlier", "category": "capital", "phrase": "Total revenues 10,365 9,557 8 29,037 26,885 8", "page": 33, "section": "I.2", "kind": "pos"},
-{"value": "+47%", "label": "Q3 2026 operating income of $3,710M, up from $2,526M", "category": "capital", "phrase": "Operating income 3,710 2,526 47 9,890 6,360 56", "page": 33, "section": "I.2", "kind": "pos"},
-{"value": "$7.08", "label": "Q3 2026 diluted EPS, up 19% from $5.93", "category": "capital", "phrase": "Diluted EPS 7.08 5.93 19 14.79 11.77 26", "page": 33, "section": "I.2", "kind": "pos"},
-{"value": "26.9%", "label": "Q3 2026 cost of sales as a share of total revenues (32.2% a year earlier)", "category": "capital", "phrase": "Cost of sales decreased to 26.9% of total revenues", "page": 42, "section": "I.2", "kind": "pos"},
-{"value": "$13.2B", "label": "Cash and cash equivalents at September 30, 2026 ($9.1B at end of 2025)", "category": "capital", "phrase": "Our balance of cash and cash equivalents was $13.2 billion", "page": 44, "section": "I.2", "kind": "pos"},
-{"value": "$4.0B", "label": "New notes issued in the first nine months of 2026, due 2031 to 2056", "category": "capital", "phrase": "we issued $4.0 billion of debt", "page": 45, "section": "I.2", "kind": "neutral"},
-{"value": "$2.52", "label": "Quarterly dividend declared in October 2026, payable in December", "category": "capital", "phrase": "declared a quarterly cash dividend of $2.52 per share", "page": 45, "section": "I.2", "kind": "pos"},
-{"value": "$10,432M", "label": "Operating cash flow for nine months of 2026, up from $8,355M", "category": "capital", "phrase": "Net cash provided by operating activities 10,432 8,355", "page": 46, "section": "I.2", "kind": "pos"},
-{"value": "+37%", "label": "Repatha Q3 2026 sales of $1,085M, up from $794M", "category": "products", "phrase": "Repatha 1,085 794 37 2,914 2,146 36", "page": 34, "section": "I.2", "kind": "pos"},
-{"value": "+39%", "label": "EVENITY Q3 2026 sales of $751M, up from $541M", "category": "products", "phrase": "EVENITY 751 541 39 2,027 1,501 35", "page": 34, "section": "I.2", "kind": "pos"},
-{"value": "$451M", "label": "UPLIZNA Q3 2026 sales, up from $155M a year earlier", "category": "products", "phrase": "UPLIZNA 451 155 * 1,048 422 *", "page": 34, "section": "I.2", "kind": "pos"},
-{"value": "$406M", "label": "IMDELLTRA/IMDYLLTRA Q3 2026 sales, up from $178M", "category": "products", "phrase": "IMDELLTRA/IMDYLLTRA 406 178 * 952 393 *", "page": 34, "section": "I.2", "kind": "pos"},
-{"value": "DeLLphi-305", "label": "Phase 3 study met its survival endpoint for IMDELLTRA with IMFINZI in lung cancer", "category": "products", "phrase": "we announced results from the Phase 3 DeLLphi-305 study", "page": 32, "section": "I.2", "kind": "pos"},
-{"value": "OASIZ 301", "label": "Phase 3 study of dazodalibep in Sjögren's disease met its primary endpoint", "category": "tech", "phrase": "positive topline results from the Phase 3 OASIZ 301 study", "page": 33, "section": "I.2", "kind": "pos"},
-{"value": "ABP 206", "label": "FDA accepted for review the filing for ABP 206, a biosimilar to OPDIVO", "category": "tech", "phrase": "acceptance for review by the FDA for ABP 206", "page": 33, "section": "I.2", "kind": "pos"},
-{"value": "+11%", "label": "Q3 2026 R&D expense of $2,111M, up from $1,900M", "category": "tech", "phrase": "Research and development 2,111 1,900 11 5,698 5,130 11", "page": 42, "section": "I.2", "kind": "neutral"},
-{"value": "−45%", "label": "Prolia Q3 2026 sales fell to $632M as biosimilars launched", "category": "rivals", "phrase": "Prolia 632 1,139 (45) 2,118 3,360 (37)", "page": 34, "section": "I.2", "kind": "neg"},
-{"value": "−47%", "label": "XGEVA Q3 2026 sales fell to $288M as biosimilars launched", "category": "rivals", "phrase": "XGEVA 288 539 (47) 1,051 1,637 (36)", "page": 34, "section": "I.2", "kind": "neg"},
-{"value": "−53%", "label": "Otezla Q3 2026 sales outside the US, after generic entry in Europe", "category": "rivals", "phrase": "Otezla — ROW 53 112 (53) 192 312 (38)", "page": 37, "section": "I.2", "kind": "neg"},
-{"value": "−19%", "label": "ENBREL net selling price fall in nine months of 2026, after Medicare price setting", "category": "risk", "phrase": "driven by lower net selling price of 19%", "page": 36, "section": "I.2", "kind": "neg"},
-{"value": "TAVNEOS", "label": "FDA's CDER proposed in April 2026 to withdraw TAVNEOS approval; hearing requested", "category": "risk", "phrase": "CDER issued a proposal to withdraw approval of TAVNEOS", "page": 53, "section": "II.1A", "kind": "neg"},
-{"value": "NOPA", "label": "IRS draft notice proposing penalties for 2016-2018, like those for 2013-2015", "category": "risk", "phrase": "we received a draft NOPA from the IRS asserting penalties", "page": 44, "section": "I.2", "kind": "neg"},
-{"value": "2029", "label": "Repatha could face Medicare price setting as early as January 2029", "category": "risk", "phrase": "Repatha may be a candidate for such Medicare price setting", "page": 49, "section": "II.1A", "kind": "neg"},
-{"value": "BeOne", "label": "Lower unrealized gains on the BeOne equity stake cut other income", "category": "stakes", "phrase": "lower net unrealized gains on equity investments, primarily BeOne", "page": 43, "section": "I.2", "kind": "neg"}
-],
-"competitors": [],
-"products": ["Repatha", "Prolia", "EVENITY", "TEPEZZA", "ENBREL", "Otezla", "BLINCYTO", "TEZSPIRE", "Nplate", "KRYSTEXXA", "XGEVA", "UPLIZNA", "Aranesp", "KYPROLIS", "Vectibix", "IMDELLTRA", "PAVBLU", "Neulasta", "AMJEVITA", "MVASI", "TAVNEOS", "LUMAKRAS", "WEZLANA", "dazodalibep", "ABP 234"],
-"technologies": []}
+{
+  "findings": [
+    {
+      "value": "$10,365M",
+      "label": "Q3 2026 total revenues, up 8% from $9,557M a year earlier",
+      "category": "capital",
+      "phrase": "Total revenues 10,365 9,557 8 29,037 26,885 8",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+47%",
+      "label": "Q3 2026 operating income of $3,710M, up from $2,526M",
+      "category": "capital",
+      "phrase": "Operating income 3,710 2,526 47 9,890 6,360 56",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.08",
+      "label": "Q3 2026 diluted EPS, up 19% from $5.93",
+      "category": "capital",
+      "phrase": "Diluted EPS 7.08 5.93 19 14.79 11.77 26",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "26.9%",
+      "label": "Q3 2026 cost of sales as a share of total revenues (32.2% a year earlier)",
+      "category": "capital",
+      "phrase": "Cost of sales decreased to 26.9% of total revenues",
+      "page": 42,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$13.2B",
+      "label": "Cash and cash equivalents at September 30, 2026 ($9.1B at end of 2025)",
+      "category": "capital",
+      "phrase": "Our balance of cash and cash equivalents was $13.2 billion",
+      "page": 44,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.0B",
+      "label": "New notes issued in the first nine months of 2026, due 2031 to 2056",
+      "category": "capital",
+      "phrase": "we issued $4.0 billion of debt",
+      "page": 45,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.52",
+      "label": "Quarterly dividend declared in October 2026, payable in December",
+      "category": "capital",
+      "phrase": "declared a quarterly cash dividend of $2.52 per share",
+      "page": 45,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$10,432M",
+      "label": "Operating cash flow for nine months of 2026, up from $8,355M",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 10,432 8,355",
+      "page": 46,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+37%",
+      "label": "Repatha Q3 2026 sales of $1,085M, up from $794M",
+      "category": "products",
+      "phrase": "Repatha 1,085 794 37 2,914 2,146 36",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+39%",
+      "label": "EVENITY Q3 2026 sales of $751M, up from $541M",
+      "category": "products",
+      "phrase": "EVENITY 751 541 39 2,027 1,501 35",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$451M",
+      "label": "UPLIZNA Q3 2026 sales, up from $155M a year earlier",
+      "category": "products",
+      "phrase": "UPLIZNA 451 155 * 1,048 422 *",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$406M",
+      "label": "IMDELLTRA/IMDYLLTRA Q3 2026 sales, up from $178M",
+      "category": "products",
+      "phrase": "IMDELLTRA/IMDYLLTRA 406 178 * 952 393 *",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "DeLLphi-305",
+      "label": "Phase 3 study met its survival endpoint for IMDELLTRA with IMFINZI in lung cancer",
+      "category": "products",
+      "phrase": "we announced results from the Phase 3 DeLLphi-305 study",
+      "page": 32,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "OASIZ 301",
+      "label": "Phase 3 study of dazodalibep in Sjögren's disease met its primary endpoint",
+      "category": "tech",
+      "phrase": "positive topline results from the Phase 3 OASIZ 301 study",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "ABP 206",
+      "label": "FDA accepted for review the filing for ABP 206, a biosimilar to OPDIVO",
+      "category": "tech",
+      "phrase": "acceptance for review by the FDA for ABP 206",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+11%",
+      "label": "Q3 2026 R&D expense of $2,111M, up from $1,900M",
+      "category": "tech",
+      "phrase": "Research and development 2,111 1,900 11 5,698 5,130 11",
+      "page": 42,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "−45%",
+      "label": "Prolia Q3 2026 sales fell to $632M as biosimilars launched",
+      "category": "rivals",
+      "phrase": "Prolia 632 1,139 (45) 2,118 3,360 (37)",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "−47%",
+      "label": "XGEVA Q3 2026 sales fell to $288M as biosimilars launched",
+      "category": "rivals",
+      "phrase": "XGEVA 288 539 (47) 1,051 1,637 (36)",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "−53%",
+      "label": "Otezla Q3 2026 sales outside the US, after generic entry in Europe",
+      "category": "rivals",
+      "phrase": "Otezla — ROW 53 112 (53) 192 312 (38)",
+      "page": 37,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "−19%",
+      "label": "ENBREL net selling price fall in nine months of 2026, after Medicare price setting",
+      "category": "risk",
+      "phrase": "driven by lower net selling price of 19%",
+      "page": 36,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "TAVNEOS",
+      "label": "FDA's CDER proposed in April 2026 to withdraw TAVNEOS approval; hearing requested",
+      "category": "risk",
+      "phrase": "CDER issued a proposal to withdraw approval of TAVNEOS",
+      "page": 53,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "NOPA",
+      "label": "IRS draft notice proposing penalties for 2016-2018, like those for 2013-2015",
+      "category": "risk",
+      "phrase": "we received a draft NOPA from the IRS asserting penalties",
+      "page": 44,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "2029",
+      "label": "Repatha could face Medicare price setting as early as January 2029",
+      "category": "risk",
+      "phrase": "Repatha may be a candidate for such Medicare price setting",
+      "page": 49,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "BeOne",
+      "label": "Lower unrealized gains on the BeOne equity stake cut other income",
+      "category": "stakes",
+      "phrase": "lower net unrealized gains on equity investments, primarily BeOne",
+      "page": 43,
+      "section": "I.2",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Repatha",
+    "Prolia",
+    "EVENITY",
+    "TEPEZZA",
+    "ENBREL",
+    "Otezla",
+    "BLINCYTO",
+    "TEZSPIRE",
+    "Nplate",
+    "KRYSTEXXA",
+    "XGEVA",
+    "UPLIZNA",
+    "Aranesp",
+    "KYPROLIS",
+    "Vectibix",
+    "IMDELLTRA",
+    "PAVBLU",
+    "Neulasta",
+    "AMJEVITA",
+    "MVASI",
+    "TAVNEOS",
+    "LUMAKRAS",
+    "WEZLANA",
+    "dazodalibep",
+    "ABP 234"
+  ],
+  "technologies": [],
+  "brief": [
+    "Amgen's third-quarter 2026 revenues were $10,365M, up 8%, with operating income up 47% and diluted EPS of $7.08. Repatha grew 37% and EVENITY 39%, and operating cash flow for nine months reached $10,432M.",
+    "Prolia sales fell 45% and XGEVA 47% as biosimilars launched, and Otezla dropped 53% outside the U.S. The FDA proposed in April 2026 to withdraw the approval of TAVNEOS, and Repatha could face Medicare price setting as early as January 2029."
+  ]
+}

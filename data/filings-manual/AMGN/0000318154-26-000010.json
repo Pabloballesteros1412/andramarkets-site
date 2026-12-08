@@ -1,30 +1,292 @@
-{"findings": [
-{"value": "$36,751M", "label": "2025 total revenues, up 10% from $33,424M in 2024", "category": "capital", "phrase": "Total revenues 36,751 10 33,424", "page": 63, "section": "7", "kind": "pos"},
-{"value": "+89%", "label": "2025 net income of $7,711M, up from $4,090M in 2024", "category": "capital", "phrase": "Net income 7,711 89 4,090", "page": 63, "section": "7", "kind": "pos"},
-{"value": "$10.0B", "label": "2025 cash flow from operating activities", "category": "capital", "phrase": "Cash flows from operating activities in 2025 totaled $10.0 billion", "page": 62, "section": "7", "kind": "pos"},
-{"value": "$6.0B", "label": "Debt retired in 2025: $5.0B repaid and $1.0B repurchased", "category": "capital", "phrase": "During 2025, we retired $6.0 billion of debt", "page": 74, "section": "7", "kind": "pos"},
-{"value": "$2.52", "label": "Quarterly dividend declared for Q1 2026, up 6% on a year earlier", "category": "capital", "phrase": "declared a cash dividend of $2.52 per share of common stock", "page": 73, "section": "7", "kind": "pos"},
-{"value": "$2.6B", "label": "Estimated 2026 capital spending, mostly new plants and capacity", "category": "capital", "phrase": "2026 investments in capital projects to be approximately $2.6 billion", "page": 75, "section": "7", "kind": "neutral"},
-{"value": "$1.2B", "label": "2025 impairment charges on the Otezla intangible asset", "category": "capital", "phrase": "Otezla intangible asset impairment charges of $1.2 billion", "page": 71, "section": "7", "kind": "neg"},
-{"value": "$5.1B", "label": "Extra federal tax sought by the IRS for 2013-2015, plus $2.0B penalties", "category": "risk", "phrase": "additional federal tax of approximately $5.1 billion, plus interest", "page": 72, "section": "7", "kind": "neg"},
-{"value": "$3.6B", "label": "Extra federal tax sought by the IRS for 2010-2012 in Tax Court case", "category": "risk", "phrase": "additional federal tax of approximately $3.6 billion plus interest", "page": 72, "section": "7", "kind": "neg"},
-{"value": "77%", "label": "Share of 2025 gross revenues from McKesson, Cencora and Cardinal Health", "category": "risk", "phrase": "these wholesalers accounted for 77%, 77% and 79%", "page": 3, "section": "1", "kind": "neutral"},
-{"value": "−36%", "label": "ENBREL net selling price fall in 2025 (340B mix, Part D redesign)", "category": "risk", "phrase": "primarily driven by lower net selling price of 36%", "page": 66, "section": "7", "kind": "neg"},
-{"value": "TAVNEOS", "label": "FDA asked in Jan 2026 for TAVNEOS to leave the US market; Amgen declined", "category": "risk", "phrase": "the FDA requested that ChemoCentryx voluntarily withdraw TAVNEOS", "page": 2, "section": "1", "kind": "neg"},
-{"value": "Puerto Rico", "label": "Site of most commercial manufacturing, exposed to hurricanes and grid failures", "category": "risk", "phrase": "we currently perform a substantial majority of our commercial manufacturing activities", "page": 50, "section": "1A", "kind": "neg"},
-{"value": "Novartis", "label": "Novartis's LEQVIO competes with Repatha", "category": "rivals", "phrase": "U.S., Europe & Asia Pacific LEQVIO® Novartis AG", "page": 10, "section": "1", "kind": "neutral"},
-{"value": "Regeneron", "label": "DUPIXENT from Regeneron and Sanofi competes with TEZSPIRE", "category": "rivals", "phrase": "U.S. DUPIXENT® Regeneron Pharmaceuticals, Inc.Sanofi", "page": 10, "section": "1", "kind": "neutral"},
-{"value": "Prolia", "label": "Prolia and XGEVA US patents expired; biosimilars launched, sales erosion expected", "category": "rivals", "phrase": "for Prolia and XGEVA expired in February 2025", "page": 9, "section": "1", "kind": "neg"},
-{"value": "+36%", "label": "Repatha 2025 sales of $3,016M, up from $2,222M", "category": "products", "phrase": "Repatha 3,016 36 2,222 36 1,635", "page": 64, "section": "7", "kind": "pos"},
-{"value": "+52%", "label": "TEZSPIRE 2025 US sales of $1,478M, up from $972M", "category": "products", "phrase": "TEZSPIRE (2) 1,478 52 972 71 567", "page": 64, "section": "7", "kind": "pos"},
-{"value": "40%", "label": "Cut in risk of death with IMDELLTRA vs chemotherapy in Phase 3 lung cancer trial", "category": "products", "phrase": "significantly reduced the risk of death by 40%", "page": 1, "section": "1", "kind": "pos"},
-{"value": "+22%", "label": "2025 R&D expense of $7,272M, up from $5,964M, led by MariTide trials", "category": "tech", "phrase": "Research and development 7,272 22 5,964", "page": 70, "section": "7", "kind": "neutral"},
-{"value": "OHIO", "label": "Manufacturing expansions announced in 2025 in New Albany, Ohio and Puerto Rico", "category": "tech", "phrase": "New Albany, Ohio and the U.S. territory of Puerto Rico", "page": 14, "section": "1", "kind": "neutral"},
-{"value": "23", "label": "Phase 3 programs in investigational indications as of Feb 3, 2026 (25 a year earlier)", "category": "tech", "phrase": "we had 23 Phase 3 programs being studied", "page": 21, "section": "1", "kind": "neutral"},
-{"value": "$2.8B", "label": "Paid in 2020 for an equity stake in BeOne as part of a China oncology collaboration", "category": "stakes", "phrase": "equity stake in BeOne for approximately $2.8 billion", "page": 24, "section": "1", "kind": "neutral"},
-{"value": "Kyowa Kirin", "label": "Rocatinlimab collaboration ended; Kyowa Kirin takes global control in 2026", "category": "stakes", "phrase": "we and Kyowa Kirin agreed to terminate the rocatinlimab collaboration agreement", "page": 2, "section": "1", "kind": "neg"},
-{"value": "AstraZeneca", "label": "TEZSPIRE partner; costs, profits and losses shared equally", "category": "stakes", "phrase": "We are in a collaboration with AstraZeneca for the development", "page": 24, "section": "1", "kind": "neutral"}
-],
-"competitors": ["Novartis AG", "Regeneron Pharmaceuticals, Inc.", "Sanofi", "AbbVie Inc.", "Eli Lilly and Company", "Johnson & Johnson Innovative Medicine", "Bristol Myers Squibb Company", "Pfizer Inc.", "Asahi Kasei Pharma", "AstraZeneca", "GSK plc.", "Genentech, Inc.", "Celgene Corporation", "Takeda Oncology", "Legend Biotech", "F. Hoffmann-La Roche Ltd.", "Merck KGaA", "Merck & Co., Inc."],
-"products": ["Prolia", "Repatha", "Otezla", "ENBREL", "EVENITY", "XGEVA", "TEPEZZA", "BLINCYTO", "Nplate", "TEZSPIRE", "KYPROLIS", "Aranesp", "KRYSTEXXA", "Vectibix", "MVASI", "PAVBLU", "UPLIZNA", "IMDELLTRA", "AMJEVITA", "TAVNEOS", "Neulasta", "LUMAKRAS", "WEZLANA", "Aimovig", "MariTide"],
-"technologies": ["BiTE", "XmAb", "antibody-peptide conjugate", "small interfering RNA (siRNA)", "SureClick", "AutoTouch", "ConfiPen", "Neulasta Onpro", "AmgenNow", "generative biology platform"]}
+{
+  "findings": [
+    {
+      "value": "$36,751M",
+      "label": "2025 total revenues, up 10% from $33,424M in 2024",
+      "category": "capital",
+      "phrase": "Total revenues 36,751 10 33,424",
+      "page": 63,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+89%",
+      "label": "2025 net income of $7,711M, up from $4,090M in 2024",
+      "category": "capital",
+      "phrase": "Net income 7,711 89 4,090",
+      "page": 63,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$10.0B",
+      "label": "2025 cash flow from operating activities",
+      "category": "capital",
+      "phrase": "Cash flows from operating activities in 2025 totaled $10.0 billion",
+      "page": 62,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$6.0B",
+      "label": "Debt retired in 2025: $5.0B repaid and $1.0B repurchased",
+      "category": "capital",
+      "phrase": "During 2025, we retired $6.0 billion of debt",
+      "page": 74,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.52",
+      "label": "Quarterly dividend declared for Q1 2026, up 6% on a year earlier",
+      "category": "capital",
+      "phrase": "declared a cash dividend of $2.52 per share of common stock",
+      "page": 73,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.6B",
+      "label": "Estimated 2026 capital spending, mostly new plants and capacity",
+      "category": "capital",
+      "phrase": "2026 investments in capital projects to be approximately $2.6 billion",
+      "page": 75,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.2B",
+      "label": "2025 impairment charges on the Otezla intangible asset",
+      "category": "capital",
+      "phrase": "Otezla intangible asset impairment charges of $1.2 billion",
+      "page": 71,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$5.1B",
+      "label": "Extra federal tax sought by the IRS for 2013-2015, plus $2.0B penalties",
+      "category": "risk",
+      "phrase": "additional federal tax of approximately $5.1 billion, plus interest",
+      "page": 72,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$3.6B",
+      "label": "Extra federal tax sought by the IRS for 2010-2012 in Tax Court case",
+      "category": "risk",
+      "phrase": "additional federal tax of approximately $3.6 billion plus interest",
+      "page": 72,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "77%",
+      "label": "Share of 2025 gross revenues from McKesson, Cencora and Cardinal Health",
+      "category": "risk",
+      "phrase": "these wholesalers accounted for 77%, 77% and 79%",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "−36%",
+      "label": "ENBREL net selling price fall in 2025 (340B mix, Part D redesign)",
+      "category": "risk",
+      "phrase": "primarily driven by lower net selling price of 36%",
+      "page": 66,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "TAVNEOS",
+      "label": "FDA asked in Jan 2026 for TAVNEOS to leave the US market; Amgen declined",
+      "category": "risk",
+      "phrase": "the FDA requested that ChemoCentryx voluntarily withdraw TAVNEOS",
+      "page": 2,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "Puerto Rico",
+      "label": "Site of most commercial manufacturing, exposed to hurricanes and grid failures",
+      "category": "risk",
+      "phrase": "we currently perform a substantial majority of our commercial manufacturing activities",
+      "page": 50,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Novartis",
+      "label": "Novartis's LEQVIO competes with Repatha",
+      "category": "rivals",
+      "phrase": "U.S., Europe & Asia Pacific LEQVIO® Novartis AG",
+      "page": 10,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Regeneron",
+      "label": "DUPIXENT from Regeneron and Sanofi competes with TEZSPIRE",
+      "category": "rivals",
+      "phrase": "U.S. DUPIXENT® Regeneron Pharmaceuticals, Inc.Sanofi",
+      "page": 10,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Prolia",
+      "label": "Prolia and XGEVA US patents expired; biosimilars launched, sales erosion expected",
+      "category": "rivals",
+      "phrase": "for Prolia and XGEVA expired in February 2025",
+      "page": 9,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "+36%",
+      "label": "Repatha 2025 sales of $3,016M, up from $2,222M",
+      "category": "products",
+      "phrase": "Repatha 3,016 36 2,222 36 1,635",
+      "page": 64,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+52%",
+      "label": "TEZSPIRE 2025 US sales of $1,478M, up from $972M",
+      "category": "products",
+      "phrase": "TEZSPIRE (2) 1,478 52 972 71 567",
+      "page": 64,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "40%",
+      "label": "Cut in risk of death with IMDELLTRA vs chemotherapy in Phase 3 lung cancer trial",
+      "category": "products",
+      "phrase": "significantly reduced the risk of death by 40%",
+      "page": 1,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+22%",
+      "label": "2025 R&D expense of $7,272M, up from $5,964M, led by MariTide trials",
+      "category": "tech",
+      "phrase": "Research and development 7,272 22 5,964",
+      "page": 70,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "OHIO",
+      "label": "Manufacturing expansions announced in 2025 in New Albany, Ohio and Puerto Rico",
+      "category": "tech",
+      "phrase": "New Albany, Ohio and the U.S. territory of Puerto Rico",
+      "page": 14,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "23",
+      "label": "Phase 3 programs in investigational indications as of Feb 3, 2026 (25 a year earlier)",
+      "category": "tech",
+      "phrase": "we had 23 Phase 3 programs being studied",
+      "page": 21,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.8B",
+      "label": "Paid in 2020 for an equity stake in BeOne as part of a China oncology collaboration",
+      "category": "stakes",
+      "phrase": "equity stake in BeOne for approximately $2.8 billion",
+      "page": 24,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Kyowa Kirin",
+      "label": "Rocatinlimab collaboration ended; Kyowa Kirin takes global control in 2026",
+      "category": "stakes",
+      "phrase": "we and Kyowa Kirin agreed to terminate the rocatinlimab collaboration agreement",
+      "page": 2,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "AstraZeneca",
+      "label": "TEZSPIRE partner; costs, profits and losses shared equally",
+      "category": "stakes",
+      "phrase": "We are in a collaboration with AstraZeneca for the development",
+      "page": 24,
+      "section": "1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Novartis AG",
+    "Regeneron Pharmaceuticals, Inc.",
+    "Sanofi",
+    "AbbVie Inc.",
+    "Eli Lilly and Company",
+    "Johnson & Johnson Innovative Medicine",
+    "Bristol Myers Squibb Company",
+    "Pfizer Inc.",
+    "Asahi Kasei Pharma",
+    "AstraZeneca",
+    "GSK plc.",
+    "Genentech, Inc.",
+    "Celgene Corporation",
+    "Takeda Oncology",
+    "Legend Biotech",
+    "F. Hoffmann-La Roche Ltd.",
+    "Merck KGaA",
+    "Merck & Co., Inc."
+  ],
+  "products": [
+    "Prolia",
+    "Repatha",
+    "Otezla",
+    "ENBREL",
+    "EVENITY",
+    "XGEVA",
+    "TEPEZZA",
+    "BLINCYTO",
+    "Nplate",
+    "TEZSPIRE",
+    "KYPROLIS",
+    "Aranesp",
+    "KRYSTEXXA",
+    "Vectibix",
+    "MVASI",
+    "PAVBLU",
+    "UPLIZNA",
+    "IMDELLTRA",
+    "AMJEVITA",
+    "TAVNEOS",
+    "Neulasta",
+    "LUMAKRAS",
+    "WEZLANA",
+    "Aimovig",
+    "MariTide"
+  ],
+  "technologies": [
+    "BiTE",
+    "XmAb",
+    "antibody-peptide conjugate",
+    "small interfering RNA (siRNA)",
+    "SureClick",
+    "AutoTouch",
+    "ConfiPen",
+    "Neulasta Onpro",
+    "AmgenNow",
+    "generative biology platform"
+  ],
+  "brief": [
+    "Amgen's 2025 revenues were $36,751M, up 10%, and net income rose 89% to $7,711M. Repatha sales grew 36% and TEZSPIRE's U.S. sales 52%, while ENBREL's net selling price fell 36%. The company retired $6.0B of debt.",
+    "The IRS is seeking $5.1B of extra tax for 2013-2015 plus $2.0B of penalties, and a further $3.6B for 2010-2012. The report also notes a $1.2B impairment on Otezla, biosimilar competition for Prolia and XGEVA, and the FDA's request that TAVNEOS leave the U.S. market."
+  ]
+}

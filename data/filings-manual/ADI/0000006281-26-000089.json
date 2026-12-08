@@ -1,30 +1,245 @@
-{"findings": [
-{"value": "$11.4B", "label": "Total debt outstanding at 31 Oct 2026", "category": "capital", "phrase": "approximately $11.4 billion in outstanding indebtedness", "page": 25, "section": "1A", "kind": "neutral"},
-{"value": "$2.7B", "label": "Further borrowing available under the commercial paper facility", "category": "capital", "phrase": "ability to incur approximately $2.7 billion of additional indebtedness", "page": 25, "section": "1A", "kind": "pos"},
-{"value": "$11.2B", "label": "Senior unsecured notes outstanding (principal), fair value $10.2B", "category": "capital", "phrase": "$11.2 billion in principal amount of senior unsecured notes", "page": 42, "section": "7A", "kind": "neutral"},
-{"value": "$33.4M", "label": "Rise in annual interest expense per 100bp rate increase, up from $14.5M", "category": "capital", "phrase": "annual interest expense would change by approximately $33.4 million", "page": 42, "section": "7A", "kind": "neg"},
-{"value": "$99.8M", "label": "Loss from a 10% adverse currency move on unhedged exposure", "category": "capital", "phrase": "approximately $99.8 million of losses and $89.6 million", "page": 43, "section": "7A", "kind": "neg"},
-{"value": "$8.7B", "label": "Fiscal 2026 sales to distributors, net of price protection and returns", "category": "capital", "phrase": "During 2026, sales to distributors were $8.7 billion net", "page": 45, "section": "7A", "kind": "neutral"},
-{"value": "$1.7B", "label": "Liability for distributor price protection and returns at year end", "category": "capital", "phrase": "liability balance as of October 31, 2026 was $1.7 billion", "page": 45, "section": "7A", "kind": "neutral"},
-{"value": "21%", "label": "Fiscal 2026 effective tax rate was below the 21% US statutory rate", "category": "capital", "phrase": "was below the U.S. federal statutory rate of 21%", "page": 24, "section": "1A", "kind": "pos"},
-{"value": "57%", "label": "Share of fiscal 2026 revenue sold through distributors", "category": "risk", "phrase": "accounted for approximately 57% of our revenue", "page": 14, "section": "1A", "kind": "neutral"},
-{"value": "25%", "label": "Largest distributor's share of revenue; the second took 17%", "category": "risk", "phrase": "two distributors accounted for approximately 25% and 17%", "page": 14, "section": "1A", "kind": "neg"},
-{"value": "TSMC", "label": "More than half of wafers come from outside foundries such as TSMC", "category": "risk", "phrase": "including Taiwan Semiconductor Manufacturing Company (TSMC) and others", "page": 14, "section": "1A", "kind": "neg"},
-{"value": "June 2026", "label": "Cyber incident in which files were exfiltrated; investigation ongoing", "category": "risk", "phrase": "such as the June 2026 incident and other cybersecurity events", "page": 20, "section": "1A", "kind": "neg"},
-{"value": "China", "label": "US export restrictions limit sales to certain Chinese companies", "category": "risk", "phrase": "export restrictions limit our ability to sell to certain Chinese companies", "page": 13, "section": "1A", "kind": "neg"},
-{"value": "232", "label": "Section 232 probe into imported semiconductors may bring new tariffs", "category": "risk", "phrase": "numerous investigations under Section 232 of the Trade Expansion Act", "page": 13, "section": "1A", "kind": "neg"},
-{"value": "15%", "label": "OECD global minimum tax rate applying to the company since fiscal 2025", "category": "risk", "phrase": "implements a minimum global effective tax rate of 15%", "page": 25, "section": "1A", "kind": "neutral"},
-{"value": "4,625", "label": "US patents held at 31 Oct 2026, plus 431 pending applications", "category": "tech", "phrase": "we held 4,625 U.S. patents and 431", "page": 9, "section": "1", "kind": "pos"},
-{"value": "Limerick", "label": "Own wafer fabs in Wilmington, Camas, Beaverton and Limerick", "category": "tech", "phrase": "Beaverton, Oregon; and Limerick, Ireland and also", "page": 9, "section": "1", "kind": "neutral"},
-{"value": "Thailand", "label": "Wafer sort and test facilities in the Philippines and Thailand", "category": "tech", "phrase": "wafer sort and test facilities in the Philippines and Thailand", "page": 9, "section": "1", "kind": "neutral"},
-{"value": "14,500", "label": "Engineers among about 24,800 employees at 31 Oct 2026", "category": "tech", "phrase": "approximately 24,800 employees, of whom approximately 14,500", "page": 10, "section": "1", "kind": "neutral"},
-{"value": "Empower", "label": "Empower Semiconductor bought in July 2026 for AI compute power delivery", "category": "stakes", "phrase": "completed our acquisitions of Empower Semiconductor and Alif Semiconductor", "page": 16, "section": "1A", "kind": "pos"},
-{"value": "Alif", "label": "Alif Semiconductor acquired on 3 Nov 2026, early in fiscal 2027", "category": "stakes", "phrase": "our acquisition of Alif Semiconductor, Inc. on November 3, 2026", "page": 3, "section": "1", "kind": "pos"},
-{"value": "49%", "label": "Industrial share of fiscal 2026 revenue, up from 45%", "category": "products", "phrase": "Industrial 49% 45% 46%", "page": 6, "section": "1", "kind": "neutral"},
-{"value": "25%", "label": "Automotive share of fiscal 2026 revenue, down from 30%", "category": "products", "phrase": "Automotive 25% 30% 30%", "page": 6, "section": "1", "kind": "neutral"},
-{"value": "16%", "label": "Communications share of fiscal 2026 revenue, up from 12%", "category": "products", "phrase": "Communications 16% 12% 11%", "page": 6, "section": "1", "kind": "neutral"},
-{"value": "China", "label": "State-backed Chinese chipmakers add competition and pricing pressure", "category": "rivals", "phrase": "Certain foreign governments, including China, have prioritized semiconductor self-sufficiency", "page": 17, "section": "1A", "kind": "neg"}
-],
-"competitors": [],
-"products": ["CodeFusion Studio 2.0", "Power Studio", "iCoupler"],
-"technologies": ["MEMS", "CMOS", "Physical Intelligence", "Intelligent Edge"]}
+{
+  "findings": [
+    {
+      "value": "$11.4B",
+      "label": "Total debt outstanding at 31 Oct 2026",
+      "category": "capital",
+      "phrase": "approximately $11.4 billion in outstanding indebtedness",
+      "page": 25,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.7B",
+      "label": "Further borrowing available under the commercial paper facility",
+      "category": "capital",
+      "phrase": "ability to incur approximately $2.7 billion of additional indebtedness",
+      "page": 25,
+      "section": "1A",
+      "kind": "pos"
+    },
+    {
+      "value": "$11.2B",
+      "label": "Senior unsecured notes outstanding (principal), fair value $10.2B",
+      "category": "capital",
+      "phrase": "$11.2 billion in principal amount of senior unsecured notes",
+      "page": 42,
+      "section": "7A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$33.4M",
+      "label": "Rise in annual interest expense per 100bp rate increase, up from $14.5M",
+      "category": "capital",
+      "phrase": "annual interest expense would change by approximately $33.4 million",
+      "page": 42,
+      "section": "7A",
+      "kind": "neg"
+    },
+    {
+      "value": "$99.8M",
+      "label": "Loss from a 10% adverse currency move on unhedged exposure",
+      "category": "capital",
+      "phrase": "approximately $99.8 million of losses and $89.6 million",
+      "page": 43,
+      "section": "7A",
+      "kind": "neg"
+    },
+    {
+      "value": "$8.7B",
+      "label": "Fiscal 2026 sales to distributors, net of price protection and returns",
+      "category": "capital",
+      "phrase": "During 2026, sales to distributors were $8.7 billion net",
+      "page": 45,
+      "section": "7A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.7B",
+      "label": "Liability for distributor price protection and returns at year end",
+      "category": "capital",
+      "phrase": "liability balance as of October 31, 2026 was $1.7 billion",
+      "page": 45,
+      "section": "7A",
+      "kind": "neutral"
+    },
+    {
+      "value": "21%",
+      "label": "Fiscal 2026 effective tax rate was below the 21% US statutory rate",
+      "category": "capital",
+      "phrase": "was below the U.S. federal statutory rate of 21%",
+      "page": 24,
+      "section": "1A",
+      "kind": "pos"
+    },
+    {
+      "value": "57%",
+      "label": "Share of fiscal 2026 revenue sold through distributors",
+      "category": "risk",
+      "phrase": "accounted for approximately 57% of our revenue",
+      "page": 14,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "25%",
+      "label": "Largest distributor's share of revenue; the second took 17%",
+      "category": "risk",
+      "phrase": "two distributors accounted for approximately 25% and 17%",
+      "page": 14,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "TSMC",
+      "label": "More than half of wafers come from outside foundries such as TSMC",
+      "category": "risk",
+      "phrase": "including Taiwan Semiconductor Manufacturing Company (TSMC) and others",
+      "page": 14,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "June 2026",
+      "label": "Cyber incident in which files were exfiltrated; investigation ongoing",
+      "category": "risk",
+      "phrase": "such as the June 2026 incident and other cybersecurity events",
+      "page": 20,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "China",
+      "label": "US export restrictions limit sales to certain Chinese companies",
+      "category": "risk",
+      "phrase": "export restrictions limit our ability to sell to certain Chinese companies",
+      "page": 13,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "232",
+      "label": "Section 232 probe into imported semiconductors may bring new tariffs",
+      "category": "risk",
+      "phrase": "numerous investigations under Section 232 of the Trade Expansion Act",
+      "page": 13,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "15%",
+      "label": "OECD global minimum tax rate applying to the company since fiscal 2025",
+      "category": "risk",
+      "phrase": "implements a minimum global effective tax rate of 15%",
+      "page": 25,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "4,625",
+      "label": "US patents held at 31 Oct 2026, plus 431 pending applications",
+      "category": "tech",
+      "phrase": "we held 4,625 U.S. patents and 431",
+      "page": 9,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "Limerick",
+      "label": "Own wafer fabs in Wilmington, Camas, Beaverton and Limerick",
+      "category": "tech",
+      "phrase": "Beaverton, Oregon; and Limerick, Ireland and also",
+      "page": 9,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Thailand",
+      "label": "Wafer sort and test facilities in the Philippines and Thailand",
+      "category": "tech",
+      "phrase": "wafer sort and test facilities in the Philippines and Thailand",
+      "page": 9,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "14,500",
+      "label": "Engineers among about 24,800 employees at 31 Oct 2026",
+      "category": "tech",
+      "phrase": "approximately 24,800 employees, of whom approximately 14,500",
+      "page": 10,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Empower",
+      "label": "Empower Semiconductor bought in July 2026 for AI compute power delivery",
+      "category": "stakes",
+      "phrase": "completed our acquisitions of Empower Semiconductor and Alif Semiconductor",
+      "page": 16,
+      "section": "1A",
+      "kind": "pos"
+    },
+    {
+      "value": "Alif",
+      "label": "Alif Semiconductor acquired on 3 Nov 2026, early in fiscal 2027",
+      "category": "stakes",
+      "phrase": "our acquisition of Alif Semiconductor, Inc. on November 3, 2026",
+      "page": 3,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "49%",
+      "label": "Industrial share of fiscal 2026 revenue, up from 45%",
+      "category": "products",
+      "phrase": "Industrial 49% 45% 46%",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "25%",
+      "label": "Automotive share of fiscal 2026 revenue, down from 30%",
+      "category": "products",
+      "phrase": "Automotive 25% 30% 30%",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "16%",
+      "label": "Communications share of fiscal 2026 revenue, up from 12%",
+      "category": "products",
+      "phrase": "Communications 16% 12% 11%",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "China",
+      "label": "State-backed Chinese chipmakers add competition and pricing pressure",
+      "category": "rivals",
+      "phrase": "Certain foreign governments, including China, have prioritized semiconductor self-sufficiency",
+      "page": 17,
+      "section": "1A",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "CodeFusion Studio 2.0",
+    "Power Studio",
+    "iCoupler"
+  ],
+  "technologies": [
+    "MEMS",
+    "CMOS",
+    "Physical Intelligence",
+    "Intelligent Edge"
+  ],
+  "brief": [
+    "Analog Devices ended fiscal 2026 with $11.4B of total debt and $2.7B of further borrowing available. Industrial made 49% of revenue, Automotive 25% and Communications 16%. Distributors carried 57% of revenue, and the largest one alone 25%.",
+    "The report discloses a June 2026 cyber incident in which files were exfiltrated, still under investigation. It also flags U.S. export restrictions on sales to China, a Section 232 probe that may bring tariffs, and reliance on outside foundries such as TSMC for more than half of its wafers."
+  ]
+}
