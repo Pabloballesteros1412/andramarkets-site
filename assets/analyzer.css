@@ -187,3 +187,20 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:#000 url("s
 .cr-end{background:rgba(0,0,0,.72)}
 .cr-brief{background:transparent}
 .an-gate{background:transparent}
+
+/* ---------- From the reading to the brief (owner, 8 Dec 2026) ----------
+   The filing falls away, the canvas stays over the brief for the drone, and the brief's lines come in one
+   after another. No card in between. */
+.cr-frame.out{z-index:7;pointer-events:none}
+.cr-frame.out .cr-world{opacity:0;scale:.9;transition:opacity .9s ease,scale 1.1s cubic-bezier(.4,0,.2,1)}
+.cr-frame.out .cr-panel,.cr-frame.out .cr-term{opacity:0;transition:opacity .5s ease}
+.cr-card0{display:none}
+.cr-end{background:rgba(0,0,0,.35);animation:none}
+.cr-brief{border-top:0}
+.cr-brief__in{padding-top:clamp(72px,12vh,140px)}
+.cr-brief__p{margin:0 0 14px;max-width:62ch;font-size:1.125rem;line-height:1.55;color:var(--ink)}
+.cr-brief__p:last-of-type{margin-bottom:40px}
+.cr-end.in .cr-brief__in>*:not(#briefBody),.cr-end.in #briefBody>*,.cr-end.in .cr-card{animation:riseIn .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*55ms)}
+@keyframes riseIn{from{opacity:0;transform:translateY(18px)}}
+@media (prefers-reduced-motion:reduce){.cr-end.in *{animation:none!important}.cr-frame.out .cr-world,.cr-frame.out .cr-panel,.cr-frame.out .cr-term{transition:none}}
+.cr-cat h2{align-self:start}
