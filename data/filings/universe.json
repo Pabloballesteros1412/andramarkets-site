@@ -983,6 +983,20 @@
    "name": "ARK Investment Management",
    "kind": "fund",
    "group": "13f"
+  },
+  {
+   "ticker": "F2100119",
+   "cik": 2100119,
+   "name": "Vanguard Capital Management",
+   "kind": "fund",
+   "group": "13f"
+  },
+  {
+   "ticker": "F2100121",
+   "cik": 2100121,
+   "name": "Vanguard Portfolio Management",
+   "kind": "fund",
+   "group": "13f"
   }
  ]
 }

@@ -174,6 +174,12 @@ def process_company(sec, ent, filing, dry_run=False, manual=False):
     }
 
 
+def fund_brief(ent, filing):
+    """The two paragraphs written for this 13F with add_brief.py, if any."""
+    f = MANUAL / ent["ticker"] / f"{filing['accession']}.json"
+    return json.loads(f.read_text()).get("brief", []) if f.exists() else []
+
+
 def process_fund(sec, ent, filing, previous):
     pages, cands, meta = thirteenf.build(sec, ent, filing, previous)
     findings, rejected = extract.verify(cands, pages, check_value=False)
@@ -181,6 +187,7 @@ def process_fund(sec, ent, filing, previous):
     return {"pages_total": len(pages), "sections": {"cover": "Cover and summary page", "table": "Information table"},
             "pages": keep_pages(pages, findings), "findings": findings, "rejected": len(rejected),
             "candidates": len(cands), "manager": meta, "usage": None, "note": None,
+            "brief": fund_brief(ent, filing),
             "compared_with": previous["accession"] if previous else None}
 
 

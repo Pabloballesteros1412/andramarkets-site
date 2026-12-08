@@ -30,6 +30,8 @@ FUNDS = [
     (1167483, "Tiger Global"), (1536411, "Duquesne Family Office"), (1061768, "Baupost Group"),
     (1791786, "Elliott Investment Management"), (1135730, "Coatue Management"),
     (1103804, "Viking Global Investors"), (1697748, "ARK Investment Management"),
+    # Vanguard Group files only a 13F notice since 2026; its two advisers report the holdings.
+    (2100119, "Vanguard Capital Management"), (2100121, "Vanguard Portfolio Management"),
 ]
 
 

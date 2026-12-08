@@ -56,6 +56,18 @@ def holdings(info):
     return out
 
 
+def to_dollars(rows):
+    """Some managers still file values in thousands. True if these rows were scaled to dollars."""
+    plain = [r for r in rows.values() if not r["pc"] and r["type"] == "SH"]
+    shares = sum(r["shares"] for r in plain)
+    thousands = bool(shares) and sum(r["value"] for r in plain) / shares < 1
+    for r in rows.values():
+        r["filed"] = r["value"]
+        if thousands:
+            r["value"] *= 1000
+    return thousands
+
+
 def money(v):
     a = abs(v)
     s = f"${a / 1e9:.1f}B" if a >= 1e9 else f"${a / 1e6:.0f}M" if a >= 1e6 else f"${a / 1e3:.0f}K"
@@ -64,7 +76,7 @@ def money(v):
 
 def row_text(r):
     pc = f" {r['pc']}" if r["pc"] else ""
-    return f"{r['name']} {r['cls']}{pc} {r['cusip']} {r['value']:,} {r['shares']:,} {r['type']}"
+    return f"{r['name']} {r['cls']}{pc} {r['cusip']} {r.get('filed', r['value']):,} {r['shares']:,} {r['type']}"
 
 
 def build(sec, fund, filing, previous=None):
@@ -77,7 +89,9 @@ def build(sec, fund, filing, previous=None):
             prev_rows = holdings(documents(sec, cik, previous["accession"])[1])
         except Exception:
             prev_rows = {}
-    # Values were reported in thousands before 2023; the previous report may be older.
+    # Values were reported in thousands before 2023, and a few managers still do.
+    thousands = to_dollars(rows)
+    to_dollars(prev_rows)
     total = sum(r["value"] for r in rows.values())
     ranked = sorted(rows.values(), key=lambda r: -r["value"])
     manager = find_text(cover, "formData/coverPage/filingManager/name") or fund["name"]
@@ -124,7 +138,8 @@ def build(sec, fund, filing, previous=None):
 
     # Cover figures.
     if value_total.isdigit():
-        findings.append({"value": money(int(value_total)), "label": "Value of all the holdings reported",
+        findings.append({"value": money(int(value_total) * (1000 if thousands else 1)),
+                         "label": "Value of all the holdings reported" + (", filed in thousands of dollars" if thousands else ""),
                          "category": "capital", "phrase": "Form 13F Information Table Value Total:", "kind": "neutral",
                          "section": "cover", "page": "1", "_value_ok": True})
     if entries.isdigit():
@@ -153,5 +168,5 @@ def build(sec, fund, filing, previous=None):
     for r in [r for r in ranked if r["pc"]][:3]:
         add(r, r["pc"], f"{r['pc'].title()} options on {r['name'].title()}, {money(r['value'])} of underlying", "products")
     meta = {"manager": manager, "period": period, "entries": int(entries) if entries.isdigit() else len(rows),
-            "value_total": int(value_total) if value_total.isdigit() else total}
+            "value_total": int(value_total) * (1000 if thousands else 1) if value_total.isdigit() else total}
     return pages, findings, meta
