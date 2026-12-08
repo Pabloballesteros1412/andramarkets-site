@@ -1,30 +1,264 @@
-{"findings": [
-{"value": "$274.5B", "label": "Market value of stock held by non-affiliates at mid-2025", "category": "capital", "phrase": "most recently completed second fiscal quarter was $274.5 billion", "page": 1, "section": "", "kind": "neutral"},
-{"value": "938,034,404", "label": "Shares of common stock outstanding at 10 Feb 2026", "category": "capital", "phrase": "had 938,034,404 shares of common stock outstanding", "page": 1, "section": "", "kind": "neutral"},
-{"value": "2096", "label": "Longest-dated listed debt: 7.125% debentures due in 2096", "category": "capital", "phrase": "7.125% Debentures due 2096 IBM 96", "page": 1, "section": "", "kind": "neutral"},
-{"value": "AWS", "label": "Amazon Web Services named among IBM's strategic partners", "category": "stakes", "phrase": "Our strategic partners include: Adobe, Amazon Web Services (AWS)", "page": 1, "section": "1", "kind": "neutral"},
-{"value": "hundreds", "label": "Number of competitors IBM recognizes across its segments", "category": "rivals", "phrase": "we recognize hundreds of competitors worldwide", "page": 1, "section": "1", "kind": "neutral"},
-{"value": "quantum", "label": "Quantum computing named as the next set of business opportunities", "category": "tech", "phrase": "the next set of business opportunities, such as quantum computing", "page": 1, "section": "1", "kind": "neutral"},
-{"value": "Alphabet", "label": "Software rivals led by Alphabet (Google) and Amazon", "category": "rivals", "phrase": "The principal competitors in this segment include: Alphabet (Google), Amazon", "page": 2, "section": "1", "kind": "neutral"},
-{"value": "Broadcom", "label": "Broadcom, Microsoft and Oracle also named as software rivals", "category": "rivals", "phrase": "BMC, Broadcom, Microsoft, Oracle, Salesforce, SAP and Splunk", "page": 2, "section": "1", "kind": "neutral"},
-{"value": "Accenture", "label": "Consulting rivals include Accenture and Capgemini", "category": "rivals", "phrase": "global firms such as Accenture, Capgemini, India-based service providers", "page": 2, "section": "1", "kind": "neutral"},
-{"value": "Dell", "label": "Infrastructure rivals led by Dell Technologies and HPE", "category": "rivals", "phrase": "Our principal competitors include: Dell Technologies, Hewlett-Packard Enterprise (HPE)", "page": 2, "section": "1", "kind": "neutral"},
-{"value": "Financing", "label": "Financing segment funds clients' purchases of IBM hardware, software, services", "category": "products", "phrase": "Financing provides client and commercial financing, facilitating IBM clients", "page": 2, "section": "1", "kind": "neutral"},
-{"value": "storage", "label": "Infrastructure segment sells on-premises and cloud server and storage systems", "category": "products", "phrase": "providing on-premises and cloud-based server and storage solutions", "page": 2, "section": "1", "kind": "neutral"},
-{"value": "175", "label": "Countries in which IBM does business", "category": "risk", "phrase": "doing business in over 175 countries worldwide", "page": 5, "section": "1A", "kind": "neutral"},
-{"value": "sixty", "label": "About sixty percent of revenue comes from sales outside the United States", "category": "risk", "phrase": "deriving about sixty percent of its revenues from sales outside", "page": 5, "section": "1A", "kind": "neutral"},
-{"value": "single", "label": "Some businesses rely on one or few suppliers, incl. server processors", "category": "risk", "phrase": "rely on a single or a limited number of suppliers", "page": 6, "section": "1A", "kind": "neg"},
-{"value": "OECD", "label": "OECD global minimum tax rules may raise IBM's income taxes", "category": "risk", "phrase": "has issued model rules for a new global minimum tax", "page": 8, "section": "1A", "kind": "neg"},
-{"value": "X-Force", "label": "Security operations draw on IBM's X-Force Exchange threat intelligence", "category": "tech", "phrase": "including the IBM Security X-Force Exchange platform", "page": 10, "section": "1C", "kind": "neutral"},
-{"value": "39M sq ft", "label": "Owned or leased facilities worldwide at end of 2025", "category": "tech", "phrase": "approximately 39 million square feet worldwide", "page": 11, "section": "2", "kind": "neutral"},
-{"value": "17M sq ft", "label": "U.S. floor space at end of 2025, 8M owned and 9M leased", "category": "tech", "phrase": "had aggregate floor space of approximately 17 million square feet", "page": 11, "section": "2", "kind": "neutral"},
-{"value": "22M sq ft", "label": "Floor space outside the U.S., of which 19M square feet leased", "category": "tech", "phrase": "Outside the U.S., facilities totaled approximately 22 million square feet", "page": 11, "section": "2", "kind": "neutral"},
-{"value": "290,491", "label": "Common stockholders of record at 10 Feb 2026", "category": "capital", "phrase": "There were 290,491 common stockholders of record", "page": 12, "section": "4", "kind": "neutral"},
-{"value": "$2,007M", "label": "Buyback authorization left unused; no shares bought in Q4 2025", "category": "capital", "phrase": "October 1, 2025—October 31, 2025 — — — 2,007,611,768", "page": 12, "section": "4", "kind": "neutral"},
-{"value": "suspended", "label": "Share repurchases suspended since the Red Hat closing in 2019", "category": "capital", "phrase": "The company suspended its share repurchase program", "page": 12, "section": "4", "kind": "neutral"},
-{"value": "18", "label": "Acquisitions whose pre-deal equity awards IBM assumed", "category": "stakes", "phrase": "In connection with 18 acquisition transactions", "page": 14, "section": "12", "kind": "neutral"},
-{"value": "HashiCorp", "label": "HashiCorp acquisition closed 27 Feb 2025", "category": "stakes", "phrase": "acquisition of HashiCorp, Inc. on February 27, 2025", "page": 15, "section": "12", "kind": "pos"}
-],
-"competitors": ["Alphabet (Google)", "Amazon", "BMC", "Broadcom", "Microsoft", "Oracle", "Salesforce", "SAP", "Splunk", "Accenture", "Capgemini", "Dell Technologies", "Hewlett-Packard Enterprise (HPE)", "Intel", "NetApp", "Pure Storage"],
-"products": ["IBM Security X-Force Exchange", "Software", "Consulting", "Infrastructure", "Financing"],
-"technologies": ["hybrid cloud", "artificial intelligence (AI)", "quantum computing", "National Institute of Standards and Technology Cybersecurity Framework"]}
+{
+  "findings": [
+    {
+      "value": "$274.5B",
+      "label": "Market value of stock held by non-affiliates at mid-2025",
+      "category": "capital",
+      "phrase": "most recently completed second fiscal quarter was $274.5 billion",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "938,034,404",
+      "label": "Shares of common stock outstanding at 10 Feb 2026",
+      "category": "capital",
+      "phrase": "had 938,034,404 shares of common stock outstanding",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "2096",
+      "label": "Longest-dated listed debt: 7.125% debentures due in 2096",
+      "category": "capital",
+      "phrase": "7.125% Debentures due 2096 IBM 96",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "AWS",
+      "label": "Amazon Web Services named among IBM's strategic partners",
+      "category": "stakes",
+      "phrase": "Our strategic partners include: Adobe, Amazon Web Services (AWS)",
+      "page": 1,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "hundreds",
+      "label": "Number of competitors IBM recognizes across its segments",
+      "category": "rivals",
+      "phrase": "we recognize hundreds of competitors worldwide",
+      "page": 1,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "quantum",
+      "label": "Quantum computing named as the next set of business opportunities",
+      "category": "tech",
+      "phrase": "the next set of business opportunities, such as quantum computing",
+      "page": 1,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Alphabet",
+      "label": "Software rivals led by Alphabet (Google) and Amazon",
+      "category": "rivals",
+      "phrase": "The principal competitors in this segment include: Alphabet (Google), Amazon",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Broadcom",
+      "label": "Broadcom, Microsoft and Oracle also named as software rivals",
+      "category": "rivals",
+      "phrase": "BMC, Broadcom, Microsoft, Oracle, Salesforce, SAP and Splunk",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Accenture",
+      "label": "Consulting rivals include Accenture and Capgemini",
+      "category": "rivals",
+      "phrase": "global firms such as Accenture, Capgemini, India-based service providers",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Dell",
+      "label": "Infrastructure rivals led by Dell Technologies and HPE",
+      "category": "rivals",
+      "phrase": "Our principal competitors include: Dell Technologies, Hewlett-Packard Enterprise (HPE)",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Financing",
+      "label": "Financing segment funds clients' purchases of IBM hardware, software, services",
+      "category": "products",
+      "phrase": "Financing provides client and commercial financing, facilitating IBM clients",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "storage",
+      "label": "Infrastructure segment sells on-premises and cloud server and storage systems",
+      "category": "products",
+      "phrase": "providing on-premises and cloud-based server and storage solutions",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "175",
+      "label": "Countries in which IBM does business",
+      "category": "risk",
+      "phrase": "doing business in over 175 countries worldwide",
+      "page": 5,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "sixty",
+      "label": "About sixty percent of revenue comes from sales outside the United States",
+      "category": "risk",
+      "phrase": "deriving about sixty percent of its revenues from sales outside",
+      "page": 5,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "single",
+      "label": "Some businesses rely on one or few suppliers, incl. server processors",
+      "category": "risk",
+      "phrase": "rely on a single or a limited number of suppliers",
+      "page": 6,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "OECD",
+      "label": "OECD global minimum tax rules may raise IBM's income taxes",
+      "category": "risk",
+      "phrase": "has issued model rules for a new global minimum tax",
+      "page": 8,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "X-Force",
+      "label": "Security operations draw on IBM's X-Force Exchange threat intelligence",
+      "category": "tech",
+      "phrase": "including the IBM Security X-Force Exchange platform",
+      "page": 10,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "39M sq ft",
+      "label": "Owned or leased facilities worldwide at end of 2025",
+      "category": "tech",
+      "phrase": "approximately 39 million square feet worldwide",
+      "page": 11,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "17M sq ft",
+      "label": "U.S. floor space at end of 2025, 8M owned and 9M leased",
+      "category": "tech",
+      "phrase": "had aggregate floor space of approximately 17 million square feet",
+      "page": 11,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "22M sq ft",
+      "label": "Floor space outside the U.S., of which 19M square feet leased",
+      "category": "tech",
+      "phrase": "Outside the U.S., facilities totaled approximately 22 million square feet",
+      "page": 11,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "290,491",
+      "label": "Common stockholders of record at 10 Feb 2026",
+      "category": "capital",
+      "phrase": "There were 290,491 common stockholders of record",
+      "page": 12,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,007M",
+      "label": "Buyback authorization left unused; no shares bought in Q4 2025",
+      "category": "capital",
+      "phrase": "October 1, 2025—October 31, 2025 — — — 2,007,611,768",
+      "page": 12,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "suspended",
+      "label": "Share repurchases suspended since the Red Hat closing in 2019",
+      "category": "capital",
+      "phrase": "The company suspended its share repurchase program",
+      "page": 12,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "18",
+      "label": "Acquisitions whose pre-deal equity awards IBM assumed",
+      "category": "stakes",
+      "phrase": "In connection with 18 acquisition transactions",
+      "page": 14,
+      "section": "12",
+      "kind": "neutral"
+    },
+    {
+      "value": "HashiCorp",
+      "label": "HashiCorp acquisition closed 27 Feb 2025",
+      "category": "stakes",
+      "phrase": "acquisition of HashiCorp, Inc. on February 27, 2025",
+      "page": 15,
+      "section": "12",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "Alphabet (Google)",
+    "Amazon",
+    "BMC",
+    "Broadcom",
+    "Microsoft",
+    "Oracle",
+    "Salesforce",
+    "SAP",
+    "Splunk",
+    "Accenture",
+    "Capgemini",
+    "Dell Technologies",
+    "Hewlett-Packard Enterprise (HPE)",
+    "Intel",
+    "NetApp",
+    "Pure Storage"
+  ],
+  "products": [
+    "IBM Security X-Force Exchange",
+    "Software",
+    "Consulting",
+    "Infrastructure",
+    "Financing"
+  ],
+  "technologies": [
+    "hybrid cloud",
+    "artificial intelligence (AI)",
+    "quantum computing",
+    "National Institute of Standards and Technology Cybersecurity Framework"
+  ],
+  "brief": [
+    "This IBM filing keeps its financial statements in an exhibit, so the findings come from the business description. IBM does business in 175 countries, earns about sixty percent of revenue outside the United States and closed the HashiCorp acquisition on 27 Feb 2025.",
+    "It names Alphabet, Amazon, Broadcom, Microsoft and Oracle as software rivals, Accenture and Capgemini in consulting, and Dell and HPE in infrastructure. Share repurchases have been suspended since the Red Hat closing in 2019, and quantum computing is named as the next opportunity."
+  ]
+}

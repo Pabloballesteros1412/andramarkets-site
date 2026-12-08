@@ -1,32 +1,294 @@
 {
   "findings": [
-    {"value": "$94.2B", "label": "2025 worldwide sales, up 6.0% on 2024", "category": "capital", "phrase": "worldwide sales increased 6.0% to $94.2 billion", "page": 23, "section": "7", "kind": "pos"},
-    {"value": "$26,804M", "label": "2025 net earnings, against $14,066M in 2024", "category": "capital", "phrase": "Net earnings $26,804 14,066 35,153", "page": 44, "section": "8", "kind": "pos"},
-    {"value": "$11.03", "label": "2025 diluted earnings per share, against $5.79 in 2024", "category": "capital", "phrase": "Total net earnings per share - diluted $11.03 5.79 13.72", "page": 44, "section": "8", "kind": "pos"},
-    {"value": "$24.5B", "label": "Cash flow from operations in 2025", "category": "capital", "phrase": "Cash flow from operations of $24.5 billion", "page": 34, "section": "7", "kind": "pos"},
-    {"value": "$4,832M", "label": "2025 additions to property, plant and equipment", "category": "capital", "phrase": "Additions to property, plant and equipment (4,832) (4,424) (4,543)", "page": 47, "section": "8", "kind": "neutral"},
-    {"value": "$27.8B", "label": "Net debt at end of 2025, up from $12.1B a year earlier", "category": "capital", "phrase": "the net debt position was $27.8 billion", "page": 34, "section": "7", "kind": "neg"},
-    {"value": "63rd", "label": "Dividend raised in 2025 for the 63rd year in a row", "category": "capital", "phrase": "increased its dividend in 2025 for the 63rd consecutive year", "page": 36, "section": "7", "kind": "pos"},
-    {"value": "$14.7B", "label": "Research and development spending in 2025", "category": "tech", "phrase": "In 2025, $14.7 billion was invested in research and development", "page": 22, "section": "7", "kind": "neutral"},
-    {"value": "63", "label": "Manufacturing facilities run by subsidiaries, about 10.4M sq ft", "category": "tech", "phrase": "The Company's subsidiaries operate 63 manufacturing facilities", "page": 18, "section": "1C", "kind": "neutral"},
-    {"value": "IVL", "label": "Shockwave's intravascular lithotripsy technology, bought for $12.6B in 2024", "category": "tech", "phrase": "innovative intravascular lithotripsy (IVL) technology", "page": 93, "section": "8", "kind": "neutral"},
-    {"value": "$7B", "label": "Talc reserve reversed after the Texas bankruptcy case was dismissed", "category": "risk", "phrase": "reversed substantially all, or approximately $7 billion", "page": 96, "section": "8", "kind": "pos"},
-    {"value": "74,360", "label": "U.S. plaintiffs with pending talc body powder claims", "category": "risk", "phrase": "Body powders containing talc, primarily JOHNSON’S Baby Powder 74,360", "page": 98, "section": "8", "kind": "neg"},
-    {"value": "$0.8B", "label": "Auris shareholder judgment, accrued in Q4 2025 and paid January 2026", "category": "risk", "phrase": "including a $0.8 billion judgment against the Company", "page": 103, "section": "8", "kind": "neg"},
-    {"value": "−41.3%", "label": "STELARA sales fall in 2025 to $6,078M", "category": "risk", "phrase": "STELARA 6,078 10,361 (41.3) (41.5) 0.2", "page": 25, "section": "7", "kind": "neg"},
-    {"value": "21.8%", "label": "Share of gross revenue through the largest of three wholesalers", "category": "risk", "phrase": "represented approximately 21.8%, 15.5% and 11.1% of the total gross revenues", "page": 24, "section": "7", "kind": "neutral"},
-    {"value": "2026", "label": "Generic competition for OPSUMIT expected in 2026", "category": "risk", "phrase": "expects generic competition for OPSUMIT in 2026", "page": 26, "section": "7", "kind": "neg"},
-    {"value": "15.0%", "label": "Share of 2025 revenue from DARZALEX, the largest product", "category": "products", "phrase": "accounted for approximately 15.0% of the Company's total revenues", "page": 3, "section": "1", "kind": "neutral"},
-    {"value": "+23.0%", "label": "DARZALEX 2025 sales growth, to $14,351M", "category": "products", "phrase": "DARZALEX 14,351 11,670 23.0 22.0 1.0", "page": 25, "section": "7", "kind": "pos"},
-    {"value": "+40.5%", "label": "TREMFYA 2025 sales growth, to $5,155M", "category": "products", "phrase": "TREMFYA 5,155 3,670 40.5 39.8 0.7", "page": 25, "section": "7", "kind": "pos"},
-    {"value": "+95.9%", "label": "CARVYKTI 2025 sales growth, to $1,887M", "category": "products", "phrase": "CARVYKTI 1,887 963 95.9 94.3 1.6", "page": 25, "section": "7", "kind": "pos"},
-    {"value": "$14.5B", "label": "Price of Intra-Cellular Therapies (CAPLYTA), closed April 2025", "category": "stakes", "phrase": "for total consideration transferred of $14.5 billion", "page": 92, "section": "8", "kind": "neutral"},
-    {"value": "$3.05B", "label": "Price of Halda Therapeutics, closed December 2025", "category": "stakes", "phrase": "approximately $3.05 billion, net of cash acquired", "page": 92, "section": "8", "kind": "neutral"},
-    {"value": "18–24 mo", "label": "Target time to separate the Orthopaedics business, announced October 2025", "category": "stakes", "phrase": "with a targeted completion within 18 to 24 months", "page": 2, "section": "1", "kind": "neutral"},
-    {"value": "−6.2%", "label": "Drag on 2025 worldwide sales growth from STELARA biosimilars", "category": "rivals", "phrase": "due to biosimilar competition, was approximately 6.2%, 7.6% and 4.4%", "page": 23, "section": "7", "kind": "neg"},
-    {"value": "BWI", "label": "Jury verdict for Innovative Health in antitrust suit against Biosense Webster", "category": "rivals", "phrase": "a jury returned its verdict in favor of Innovative Health", "page": 103, "section": "8", "kind": "neg"}
+    {
+      "value": "$94.2B",
+      "label": "2025 worldwide sales, up 6.0% on 2024",
+      "category": "capital",
+      "phrase": "worldwide sales increased 6.0% to $94.2 billion",
+      "page": 23,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$26,804M",
+      "label": "2025 net earnings, against $14,066M in 2024",
+      "category": "capital",
+      "phrase": "Net earnings $26,804 14,066 35,153",
+      "page": 44,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$11.03",
+      "label": "2025 diluted earnings per share, against $5.79 in 2024",
+      "category": "capital",
+      "phrase": "Total net earnings per share - diluted $11.03 5.79 13.72",
+      "page": 44,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$24.5B",
+      "label": "Cash flow from operations in 2025",
+      "category": "capital",
+      "phrase": "Cash flow from operations of $24.5 billion",
+      "page": 34,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,832M",
+      "label": "2025 additions to property, plant and equipment",
+      "category": "capital",
+      "phrase": "Additions to property, plant and equipment (4,832) (4,424) (4,543)",
+      "page": 47,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$27.8B",
+      "label": "Net debt at end of 2025, up from $12.1B a year earlier",
+      "category": "capital",
+      "phrase": "the net debt position was $27.8 billion",
+      "page": 34,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "63rd",
+      "label": "Dividend raised in 2025 for the 63rd year in a row",
+      "category": "capital",
+      "phrase": "increased its dividend in 2025 for the 63rd consecutive year",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$14.7B",
+      "label": "Research and development spending in 2025",
+      "category": "tech",
+      "phrase": "In 2025, $14.7 billion was invested in research and development",
+      "page": 22,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "63",
+      "label": "Manufacturing facilities run by subsidiaries, about 10.4M sq ft",
+      "category": "tech",
+      "phrase": "The Company's subsidiaries operate 63 manufacturing facilities",
+      "page": 18,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "IVL",
+      "label": "Shockwave's intravascular lithotripsy technology, bought for $12.6B in 2024",
+      "category": "tech",
+      "phrase": "innovative intravascular lithotripsy (IVL) technology",
+      "page": 93,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7B",
+      "label": "Talc reserve reversed after the Texas bankruptcy case was dismissed",
+      "category": "risk",
+      "phrase": "reversed substantially all, or approximately $7 billion",
+      "page": 96,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "74,360",
+      "label": "U.S. plaintiffs with pending talc body powder claims",
+      "category": "risk",
+      "phrase": "Body powders containing talc, primarily JOHNSON’S Baby Powder 74,360",
+      "page": 98,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$0.8B",
+      "label": "Auris shareholder judgment, accrued in Q4 2025 and paid January 2026",
+      "category": "risk",
+      "phrase": "including a $0.8 billion judgment against the Company",
+      "page": 103,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "−41.3%",
+      "label": "STELARA sales fall in 2025 to $6,078M",
+      "category": "risk",
+      "phrase": "STELARA 6,078 10,361 (41.3) (41.5) 0.2",
+      "page": 25,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "21.8%",
+      "label": "Share of gross revenue through the largest of three wholesalers",
+      "category": "risk",
+      "phrase": "represented approximately 21.8%, 15.5% and 11.1% of the total gross revenues",
+      "page": 24,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "2026",
+      "label": "Generic competition for OPSUMIT expected in 2026",
+      "category": "risk",
+      "phrase": "expects generic competition for OPSUMIT in 2026",
+      "page": 26,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "15.0%",
+      "label": "Share of 2025 revenue from DARZALEX, the largest product",
+      "category": "products",
+      "phrase": "accounted for approximately 15.0% of the Company's total revenues",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+23.0%",
+      "label": "DARZALEX 2025 sales growth, to $14,351M",
+      "category": "products",
+      "phrase": "DARZALEX 14,351 11,670 23.0 22.0 1.0",
+      "page": 25,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+40.5%",
+      "label": "TREMFYA 2025 sales growth, to $5,155M",
+      "category": "products",
+      "phrase": "TREMFYA 5,155 3,670 40.5 39.8 0.7",
+      "page": 25,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+95.9%",
+      "label": "CARVYKTI 2025 sales growth, to $1,887M",
+      "category": "products",
+      "phrase": "CARVYKTI 1,887 963 95.9 94.3 1.6",
+      "page": 25,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$14.5B",
+      "label": "Price of Intra-Cellular Therapies (CAPLYTA), closed April 2025",
+      "category": "stakes",
+      "phrase": "for total consideration transferred of $14.5 billion",
+      "page": 92,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.05B",
+      "label": "Price of Halda Therapeutics, closed December 2025",
+      "category": "stakes",
+      "phrase": "approximately $3.05 billion, net of cash acquired",
+      "page": 92,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "18–24 mo",
+      "label": "Target time to separate the Orthopaedics business, announced October 2025",
+      "category": "stakes",
+      "phrase": "with a targeted completion within 18 to 24 months",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "−6.2%",
+      "label": "Drag on 2025 worldwide sales growth from STELARA biosimilars",
+      "category": "rivals",
+      "phrase": "due to biosimilar competition, was approximately 6.2%, 7.6% and 4.4%",
+      "page": 23,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "BWI",
+      "label": "Jury verdict for Innovative Health in antitrust suit against Biosense Webster",
+      "category": "rivals",
+      "phrase": "a jury returned its verdict in favor of Innovative Health",
+      "page": 103,
+      "section": "8",
+      "kind": "neg"
+    }
   ],
-  "competitors": ["Sandoz Inc.", "Hikma Pharmaceuticals PLC", "Teva Pharmaceuticals USA, Inc.", "Lupin Limited", "Apotex Inc.", "Cipla Ltd.", "Mylan Inc.", "Taro Pharmaceutical Industries Ltd.", "Mankind Pharma Limited", "Alkem Laboratories Ltd.", "Aurobindo Pharma Ltd.", "MSN Laboratories Private Ltd.", "Zydus Lifesciences Ltd.", "Tolmar, Inc.", "Accord Healthcare, Inc.", "Pharmascience Inc.", "Hetero Labs Limited Unit V", "Maquet Cardiovascular LLC", "Innovative Health, LLC"],
-  "products": ["DARZALEX", "DARZALEX FASPRO", "STELARA", "TREMFYA", "CARVYKTI", "ERLEADA", "IMBRUVICA", "RYBREVANT", "LAZCLUZE", "TALVEY", "TECVAYLI", "CAPLYTA", "SPRAVATO", "XARELTO", "OPSUMIT", "UPTRAVI", "SIMPONI", "REMICADE", "INVEGA SUSTENNA", "ICOTYDE", "IMAAVY", "INLEXZO", "ACUVUE", "TECNIS", "Impella"],
-  "technologies": ["chimeric antigen receptor (CAR)-T-cell therapy", "bispecific antibody", "intravascular lithotripsy (IVL)", "Pulsed Field Ablation", "VELYS Robotic assisted solution", "Regulated Induced Proximity TArgeting Chimera", "antibody drug conjugates (ADCs)", "electrophysiology", "mechanical circulatory support", "Endocutters", "generative AI"]
+  "competitors": [
+    "Sandoz Inc.",
+    "Hikma Pharmaceuticals PLC",
+    "Teva Pharmaceuticals USA, Inc.",
+    "Lupin Limited",
+    "Apotex Inc.",
+    "Cipla Ltd.",
+    "Mylan Inc.",
+    "Taro Pharmaceutical Industries Ltd.",
+    "Mankind Pharma Limited",
+    "Alkem Laboratories Ltd.",
+    "Aurobindo Pharma Ltd.",
+    "MSN Laboratories Private Ltd.",
+    "Zydus Lifesciences Ltd.",
+    "Tolmar, Inc.",
+    "Accord Healthcare, Inc.",
+    "Pharmascience Inc.",
+    "Hetero Labs Limited Unit V",
+    "Maquet Cardiovascular LLC",
+    "Innovative Health, LLC"
+  ],
+  "products": [
+    "DARZALEX",
+    "DARZALEX FASPRO",
+    "STELARA",
+    "TREMFYA",
+    "CARVYKTI",
+    "ERLEADA",
+    "IMBRUVICA",
+    "RYBREVANT",
+    "LAZCLUZE",
+    "TALVEY",
+    "TECVAYLI",
+    "CAPLYTA",
+    "SPRAVATO",
+    "XARELTO",
+    "OPSUMIT",
+    "UPTRAVI",
+    "SIMPONI",
+    "REMICADE",
+    "INVEGA SUSTENNA",
+    "ICOTYDE",
+    "IMAAVY",
+    "INLEXZO",
+    "ACUVUE",
+    "TECNIS",
+    "Impella"
+  ],
+  "technologies": [
+    "chimeric antigen receptor (CAR)-T-cell therapy",
+    "bispecific antibody",
+    "intravascular lithotripsy (IVL)",
+    "Pulsed Field Ablation",
+    "VELYS Robotic assisted solution",
+    "Regulated Induced Proximity TArgeting Chimera",
+    "antibody drug conjugates (ADCs)",
+    "electrophysiology",
+    "mechanical circulatory support",
+    "Endocutters",
+    "generative AI"
+  ],
+  "brief": [
+    "Johnson & Johnson's 2025 sales were $94.2B, up 6.0%, with net earnings of $26,804M against $14,066M. DARZALEX grew 23.0% and TREMFYA 40.5%, while STELARA fell 41.3% to biosimilars.",
+    "Earnings included a $7B talc reserve reversal after the Texas bankruptcy case was dismissed, with 74,360 U.S. plaintiffs still pending. Net debt rose to $27.8B after the $14.5B purchase of Intra-Cellular Therapies, and the company plans to separate its Orthopaedics business."
+  ]
 }

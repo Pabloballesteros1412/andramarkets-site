@@ -1,243 +1,247 @@
 {
- "findings": [
-  {
-   "value": "$17.18B",
-   "label": "2025 net earnings, up from $14.28B in 2024",
-   "category": "capital",
-   "phrase": "We generated net earnings of $17.18 billion for 2025",
-   "page": 64,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$51.32",
-   "label": "2025 diluted EPS, up from $40.54 in 2024",
-   "category": "capital",
-   "phrase": "Diluted earnings per common share (EPS) was $51.32 for 2025",
-   "page": 64,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "+9%",
-   "label": "2025 net revenues of $58.28B versus 2024",
-   "category": "capital",
-   "phrase": "Net revenues were $58.28 billion for 2025, 9% higher than 2024",
-   "page": 64,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "15.0%",
-   "label": "2025 return on average common equity, up from 12.7%",
-   "category": "capital",
-   "phrase": "ROE was 15.0% for 2025, compared with 12.7% for 2024",
-   "page": 64,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$16.78B",
-   "label": "Capital returned to common shareholders in 2025",
-   "category": "capital",
-   "phrase": "we returned a total of $16.78 billion of capital to common shareholders",
-   "page": 64,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "+68%",
-   "label": "2025 net interest income of $13.56B versus 2024",
-   "category": "capital",
-   "phrase": "was $13.56 billion for 2025, 68% higher than 2024",
-   "page": 71,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$213.2B",
-   "label": "Market value of common stock held by non-affiliates, June 30, 2025",
-   "category": "capital",
-   "phrase": "held by non-affiliates of the registrant was approximately $213.2 billion",
-   "page": 1,
-   "section": "",
-   "kind": "neutral"
-  },
-  {
-   "value": "296,752,922",
-   "label": "Common shares outstanding as of February 6, 2026",
-   "category": "capital",
-   "phrase": "there were 296,752,922 shares of the registrant’s common stock outstanding",
-   "page": 1,
-   "section": "",
-   "kind": "neutral"
-  },
-  {
-   "value": "$285,500M",
-   "label": "Unsecured long-term borrowings, December 2025, up from $242,634M",
-   "category": "capital",
-   "phrase": "Unsecured long-term borrowings 285,500 242,634",
-   "page": 89,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "−$2.26B",
-   "label": "Platform Solutions revenue hit from Apple Card portfolio markdowns",
-   "category": "products",
-   "phrase": "a reduction in net revenues of $2.26 billion from markdowns",
-   "page": 64,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "24 months",
-   "label": "Expected time to move the Apple Card program to another issuer",
-   "category": "products",
-   "phrase": "The transition is expected to be completed in approximately 24 months.",
-   "page": 5,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "+23%",
-   "label": "2025 Equities net revenues of $16.54B versus 2024",
-   "category": "products",
-   "phrase": "Net revenues in Equities were $16.54 billion, 23% higher than 2024",
-   "page": 78,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "+21%",
-   "label": "2025 investment banking fees of $9.34B versus 2024",
-   "category": "products",
-   "phrase": "Investment banking fees were $9.34 billion, 21% higher than 2024",
-   "page": 78,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$3,328B",
-   "label": "Total assets under supervision, December 2025, up from $2,960B",
-   "category": "products",
-   "phrase": "Total AUS 3,328 2,960 2,678",
-   "page": 83,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$115B",
-   "label": "Third-party commitments raised in alternatives in 2025",
-   "category": "products",
-   "phrase": "In 2025, we raised $115 billion in third-party commitments",
-   "page": 84,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$2.0B",
-   "label": "Price to acquire Innovator Capital Management, an ETF firm",
-   "category": "stakes",
-   "phrase": "The transaction amount consists of approximately $2.0 billion in cash and equity",
-   "page": 79,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$665M",
-   "label": "Price of Industry Ventures, plus up to $300M contingent; closed Jan 2026",
-   "category": "stakes",
-   "phrase": "The transaction amount consists of $665 million and additional contingent consideration",
-   "page": 79,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1B",
-   "label": "Planned investment in T. Rowe Price common stock",
-   "category": "stakes",
-   "phrase": "we agreed to invest up to $1 billion in T. Rowe Price",
-   "page": 79,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1.4B",
-   "label": "Upper end of reasonably possible losses above legal reserves",
-   "category": "risk",
-   "phrase": "to be approximately $1.4 billion in excess of the aggregate reserves",
-   "page": 225,
-   "section": "3",
-   "kind": "neg"
-  },
-  {
-   "value": "$1B",
-   "label": "Malaysia's demand for a final payment under the 1MDB asset guarantee",
-   "category": "risk",
-   "phrase": "made a demand for a final payment of approximately $1 billion",
-   "page": 208,
-   "section": "8",
-   "kind": "neg"
-  },
-  {
-   "value": "4.0%",
-   "label": "G-SIB surcharge range implied by 2025 data, from 3.5% in 2026",
-   "category": "risk",
-   "phrase": "we are in the 4.0% G-SIB surcharge threshold range",
-   "page": 94,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "47,400",
-   "label": "Headcount at December 2025, up 2% on a year earlier",
-   "category": "tech",
-   "phrase": "we had headcount of 47,400, offices in over 35 countries",
-   "page": 7,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "OneGS 3.0",
-   "label": "Multi-year initiative to transform the operating model",
-   "category": "tech",
-   "phrase": "we announced a multi-year initiative, OneGS 3.0, to transform our operating model",
-   "page": 72,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "ELECTRONIC",
-   "label": "Electronic and low-commission trading pressuring commissions",
-   "category": "rivals",
-   "phrase": "the increasing volume of trades executed electronically",
-   "page": 9,
-   "section": "1",
-   "kind": "neg"
-  },
-  {
-   "value": "STABLECOINS",
-   "label": "Rivals may offer digital assets the firm does not provide",
-   "category": "rivals",
-   "phrase": "including cryptocurrencies, stablecoins and other digital assets",
-   "page": 9,
-   "section": "1",
-   "kind": "neg"
-  }
- ],
- "competitors": [],
- "products": [
-  "Apple Card",
-  "Marcus by Goldman Sachs",
-  "Marquee",
-  "Global Banking & Markets",
-  "Asset & Wealth Management",
-  "Platform Solutions"
- ],
- "technologies": [
-  "Marquee",
-  "AI",
-  "distributed ledger technology"
- ]
+  "findings": [
+    {
+      "value": "$17.18B",
+      "label": "2025 net earnings, up from $14.28B in 2024",
+      "category": "capital",
+      "phrase": "We generated net earnings of $17.18 billion for 2025",
+      "page": 64,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$51.32",
+      "label": "2025 diluted EPS, up from $40.54 in 2024",
+      "category": "capital",
+      "phrase": "Diluted earnings per common share (EPS) was $51.32 for 2025",
+      "page": 64,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+9%",
+      "label": "2025 net revenues of $58.28B versus 2024",
+      "category": "capital",
+      "phrase": "Net revenues were $58.28 billion for 2025, 9% higher than 2024",
+      "page": 64,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "15.0%",
+      "label": "2025 return on average common equity, up from 12.7%",
+      "category": "capital",
+      "phrase": "ROE was 15.0% for 2025, compared with 12.7% for 2024",
+      "page": 64,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$16.78B",
+      "label": "Capital returned to common shareholders in 2025",
+      "category": "capital",
+      "phrase": "we returned a total of $16.78 billion of capital to common shareholders",
+      "page": 64,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+68%",
+      "label": "2025 net interest income of $13.56B versus 2024",
+      "category": "capital",
+      "phrase": "was $13.56 billion for 2025, 68% higher than 2024",
+      "page": 71,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$213.2B",
+      "label": "Market value of common stock held by non-affiliates, June 30, 2025",
+      "category": "capital",
+      "phrase": "held by non-affiliates of the registrant was approximately $213.2 billion",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "296,752,922",
+      "label": "Common shares outstanding as of February 6, 2026",
+      "category": "capital",
+      "phrase": "there were 296,752,922 shares of the registrant’s common stock outstanding",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$285,500M",
+      "label": "Unsecured long-term borrowings, December 2025, up from $242,634M",
+      "category": "capital",
+      "phrase": "Unsecured long-term borrowings 285,500 242,634",
+      "page": 89,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$2.26B",
+      "label": "Platform Solutions revenue hit from Apple Card portfolio markdowns",
+      "category": "products",
+      "phrase": "a reduction in net revenues of $2.26 billion from markdowns",
+      "page": 64,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "24 months",
+      "label": "Expected time to move the Apple Card program to another issuer",
+      "category": "products",
+      "phrase": "The transition is expected to be completed in approximately 24 months.",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+23%",
+      "label": "2025 Equities net revenues of $16.54B versus 2024",
+      "category": "products",
+      "phrase": "Net revenues in Equities were $16.54 billion, 23% higher than 2024",
+      "page": 78,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+21%",
+      "label": "2025 investment banking fees of $9.34B versus 2024",
+      "category": "products",
+      "phrase": "Investment banking fees were $9.34 billion, 21% higher than 2024",
+      "page": 78,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$3,328B",
+      "label": "Total assets under supervision, December 2025, up from $2,960B",
+      "category": "products",
+      "phrase": "Total AUS 3,328 2,960 2,678",
+      "page": 83,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$115B",
+      "label": "Third-party commitments raised in alternatives in 2025",
+      "category": "products",
+      "phrase": "In 2025, we raised $115 billion in third-party commitments",
+      "page": 84,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.0B",
+      "label": "Price to acquire Innovator Capital Management, an ETF firm",
+      "category": "stakes",
+      "phrase": "The transaction amount consists of approximately $2.0 billion in cash and equity",
+      "page": 79,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$665M",
+      "label": "Price of Industry Ventures, plus up to $300M contingent; closed Jan 2026",
+      "category": "stakes",
+      "phrase": "The transaction amount consists of $665 million and additional contingent consideration",
+      "page": 79,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1B",
+      "label": "Planned investment in T. Rowe Price common stock",
+      "category": "stakes",
+      "phrase": "we agreed to invest up to $1 billion in T. Rowe Price",
+      "page": 79,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.4B",
+      "label": "Upper end of reasonably possible losses above legal reserves",
+      "category": "risk",
+      "phrase": "to be approximately $1.4 billion in excess of the aggregate reserves",
+      "page": 225,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$1B",
+      "label": "Malaysia's demand for a final payment under the 1MDB asset guarantee",
+      "category": "risk",
+      "phrase": "made a demand for a final payment of approximately $1 billion",
+      "page": 208,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "4.0%",
+      "label": "G-SIB surcharge range implied by 2025 data, from 3.5% in 2026",
+      "category": "risk",
+      "phrase": "we are in the 4.0% G-SIB surcharge threshold range",
+      "page": 94,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "47,400",
+      "label": "Headcount at December 2025, up 2% on a year earlier",
+      "category": "tech",
+      "phrase": "we had headcount of 47,400, offices in over 35 countries",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "OneGS 3.0",
+      "label": "Multi-year initiative to transform the operating model",
+      "category": "tech",
+      "phrase": "we announced a multi-year initiative, OneGS 3.0, to transform our operating model",
+      "page": 72,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "ELECTRONIC",
+      "label": "Electronic and low-commission trading pressuring commissions",
+      "category": "rivals",
+      "phrase": "the increasing volume of trades executed electronically",
+      "page": 9,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "STABLECOINS",
+      "label": "Rivals may offer digital assets the firm does not provide",
+      "category": "rivals",
+      "phrase": "including cryptocurrencies, stablecoins and other digital assets",
+      "page": 9,
+      "section": "1",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Apple Card",
+    "Marcus by Goldman Sachs",
+    "Marquee",
+    "Global Banking & Markets",
+    "Asset & Wealth Management",
+    "Platform Solutions"
+  ],
+  "technologies": [
+    "Marquee",
+    "AI",
+    "distributed ledger technology"
+  ],
+  "brief": [
+    "Goldman Sachs earned $17.18B in 2025, or $51.32 per diluted share, on net revenues of $58.28B, up 9%. Equities revenues grew 23% and investment banking fees 21%, and return on equity rose to 15.0%.",
+    "Apple Card portfolio markdowns cut Platform Solutions revenue by $2.26B, and moving the program to another issuer is expected to take 24 months. Malaysia has demanded a $1B final payment under the 1MDB asset guarantee."
+  ]
 }
