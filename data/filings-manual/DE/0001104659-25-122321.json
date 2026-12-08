@@ -1,0 +1,301 @@
+{
+  "findings": [
+    {
+      "value": "$45,684M",
+      "label": "FY2025 net sales and revenues, down from $51,716M in FY2024",
+      "category": "capital",
+      "phrase": "Net sales and revenues 45,684 51,716 61,251",
+      "page": 45,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$5,027M",
+      "label": "FY2025 net income attributable to Deere, down from $7,100M",
+      "category": "capital",
+      "phrase": "Net Income Attributable to Deere & Company 5,027 7,100 10,166",
+      "page": 47,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$18.50",
+      "label": "FY2025 diluted earnings per share, against $25.62 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted 18.50 25.62 34.63",
+      "page": 47,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "72.4%",
+      "label": "FY2025 cost of sales to net sales, up from 68.8% on tariffs and lower volumes",
+      "category": "capital",
+      "phrase": "Cost of sales to net sales 72.4% 68.8% +5",
+      "page": 34,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$7,459M",
+      "label": "FY2025 cash from operating activities, down from $9,231M",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 7,459 9,231 8,589",
+      "page": 37,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.4B",
+      "label": "Capital expenditures forecast for fiscal 2026",
+      "category": "capital",
+      "phrase": "Capital expenditures are forecasted to be $1.4 billion in 2026.",
+      "page": 37,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8,921M",
+      "label": "Long-term borrowings maturing in fiscal 2026",
+      "category": "capital",
+      "phrase": "2026 – $8,921, 2027 – $8,935, 2028 – $9,220",
+      "page": 72,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "270.4M",
+      "label": "Common shares outstanding at November 2, 2025",
+      "category": "capital",
+      "phrase": "270.4 million common shares were outstanding at November 2, 2025",
+      "page": 73,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$600M",
+      "label": "Direct cost of incremental tariffs in fiscal 2025",
+      "category": "risk",
+      "phrase": "the direct impact of incremental tariffs incurred by us was approximately $600",
+      "page": 33,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "FTC",
+      "label": "FTC and five states sued over access to repair tools; motion to dismiss denied",
+      "category": "risk",
+      "phrase": "On January 15, 2025, the Federal Trade Commission (FTC)",
+      "page": 27,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "$95M",
+      "label": "Q4 2025 addition to accruals for a class action antitrust lawsuit",
+      "category": "risk",
+      "phrase": "class action antitrust lawsuit by $95 pretax",
+      "page": 57,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "China",
+      "label": "Most rare earth minerals for motors and batteries are sourced from China",
+      "category": "risk",
+      "phrase": "a significant majority are sourced from China",
+      "page": 17,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "1.23%",
+      "label": "Non-performing share of financing receivables, up from 1.01%",
+      "category": "risk",
+      "phrase": "Non-performing 1.23% 1.01%",
+      "page": 69,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "7,600",
+      "label": "U.S. workers under a UAW agreement expiring November 1, 2027",
+      "category": "risk",
+      "phrase": "Approximately 7,600 of our active U.S. production and maintenance workers",
+      "page": 10,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "50%",
+      "label": "Stake in Banco John Deere sold to Bradesco in February 2025",
+      "category": "stakes",
+      "phrase": "for Bradesco to invest and become a 50% owner",
+      "page": 56,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "Kreisel",
+      "label": "Put and call options on the rest of battery maker Kreisel fall in 2027",
+      "category": "stakes",
+      "phrase": "the acquisition of Kreisel Electric Inc. (Kreisel) in 2022",
+      "page": 56,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,311M",
+      "label": "FY2025 research and development expenses, up from $2,290M",
+      "category": "tech",
+      "phrase": "Research and development expenses 2,311 2,290 2,177",
+      "page": 45,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$61M",
+      "label": "Q3 2025 impairment on external overseas battery operations",
+      "category": "tech",
+      "phrase": "we recorded a non-cash impairment charge of $61 pretax",
+      "page": 57,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "23",
+      "label": "Factory locations owned in the U.S. and Canada; 45 more outside",
+      "category": "tech",
+      "phrase": "own and operate 23 factory locations",
+      "page": 26,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "Caterpillar",
+      "label": "Named first among global competitors of the Construction & Forestry segment",
+      "category": "rivals",
+      "phrase": "Global competitors of the CF segment include Caterpillar Inc.,",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "AGCO",
+      "label": "Named among global competitors in agriculture and turf",
+      "category": "rivals",
+      "phrase": "such as AGCO Corporation, CLAAS KGaA mbH, CNH Industrial N.V.,",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "−3%",
+      "label": "CF price realization in U.S. and Canada, cut by incentives against competitors",
+      "category": "rivals",
+      "phrase": "Price realization decreased 3% in the U.S. and Canada",
+      "page": 35,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$3.8B",
+      "label": "Construction & Forestry order backlog, up from $2.2B a year earlier",
+      "category": "products",
+      "phrase": "backlog orders for the CF segment was approximately $3.8 billion",
+      "page": 8,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "−17%",
+      "label": "FY2025 Production & Precision Agriculture net sales, to $17,311M",
+      "category": "products",
+      "phrase": "Net sales 17,311 20,834 -17",
+      "page": 35,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+22%",
+      "label": "FY2025 PPA sales volume rise in Brazil, as U.S. and Canada fell 30%",
+      "category": "products",
+      "phrase": "partially offset by an increase of 22% in Brazil",
+      "page": 35,
+      "section": "7",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "AGCO Corporation",
+    "CLAAS KGaA mbH",
+    "CNH Industrial N.V.",
+    "Kubota Tractor Corporation",
+    "The Toro Company",
+    "Caterpillar Inc.",
+    "Doosan Infracore Co., Ltd.",
+    "Doosan Bobcat Inc.",
+    "Fayat Group",
+    "GOMACO Corporation",
+    "Hitachi Construction Machinery",
+    "Komatsu Ltd.",
+    "LGMG",
+    "Liugong",
+    "Ponsse Plc",
+    "SANY Group Co., Ltd.",
+    "SDLG",
+    "Terex",
+    "Tigercat Industries Inc.",
+    "Volvo Construction Equipment",
+    "XCMG"
+  ],
+  "products": [
+    "Hagie",
+    "Mazzotti",
+    "Monosem",
+    "PLA",
+    "King Agro",
+    "Harvest Profit",
+    "Sentera",
+    "Frontier",
+    "Surepoint",
+    "Kemper",
+    "GreenSystem",
+    "Smart Apply",
+    "GUSS",
+    "Wirtgen",
+    "Vögele",
+    "Hamm",
+    "Kleemann",
+    "Benninghoven",
+    "Ciber",
+    "Waratah",
+    "S7 Series Combines",
+    "See & Spray™",
+    "John Deere Store",
+    "TimberManager™",
+    "Sunbelt Outdoor Products"
+  ],
+  "technologies": [
+    "John Deere Operations Center™",
+    "SmartDetect™",
+    "SmartWeigh™",
+    "Smart Grade™",
+    "AutoTrac™",
+    "John Deere Connected Support™",
+    "Wirtgen Performance Tracker",
+    "Mill Assist",
+    "Level Pro",
+    "Vögele Roadscan",
+    "Smart Compact",
+    "WITOS Paving",
+    "Spective Connect",
+    "Intelligent Boom Control",
+    "TimberMatic™ maps",
+    "CF Smart Detect™"
+  ],
+  "brief": [
+    "Deere's fiscal 2025 net sales and revenues fell to $45,684M from $51,716M, and net income to $5,027M from $7,100M. Production & Precision Agriculture sales fell 17%, with volume in the U.S. and Canada down 30%.",
+    "Incremental tariffs cost $600M directly in the year. The FTC and five states sued over access to repair tools, and the company added $95M to accruals for a class action antitrust lawsuit. Non-performing financing receivables rose to 1.23%."
+  ]
+}

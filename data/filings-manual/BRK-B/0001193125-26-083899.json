@@ -1,0 +1,299 @@
+{
+  "findings": [
+    {
+      "value": "$176B",
+      "label": "Insurance float at end of 2025, up from about $138B at end of 2020",
+      "category": "stakes",
+      "phrase": "to approximately $176 billion at the end of 2025",
+      "page": "K-6",
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "11.6%",
+      "label": "GEICO's share of US private auto insurance, third largest (2024 A.M. Best data)",
+      "category": "rivals",
+      "phrase": "with GEICO’s market share being the third largest at approximately 11.6%",
+      "page": "K-3",
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "State Farm",
+      "label": "GEICO's named rivals: State Farm, Progressive, Allstate and USAA",
+      "category": "rivals",
+      "phrase": "including State Farm, Progressive, Allstate and USAA",
+      "page": "K-3",
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "75%",
+      "label": "BHE's interest in a liquefied natural gas export, import and storage facility",
+      "category": "stakes",
+      "phrase": "a 75% interest in a liquefied natural gas export",
+      "page": "K-7",
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "30%",
+      "label": "BNSF target cut in GHG emissions by 2030 from its 2018 baseline",
+      "category": "tech",
+      "phrase": "anticipated to result in a 30% reduction in BNSF Railway’s",
+      "page": "K-7",
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$38.0B",
+      "label": "BHE cumulative investment in owned renewable generation and storage to end-2025",
+      "category": "tech",
+      "phrase": "with cumulative investments of $38.0 billion through December 31, 2025",
+      "page": "K-10",
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Infineum",
+      "label": "Named rival of Lubrizol Additives, with Chevron Oronite and Afton Chemical",
+      "category": "rivals",
+      "phrase": "Lubrizol Additives’ principal competitors are Infineum International Ltd.",
+      "page": "K-12",
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "49,400",
+      "label": "Off-site built homes Clayton shipped in 2025, plus about 10,000 site-built",
+      "category": "products",
+      "phrase": "Clayton shipped approximately 49,400 off-site built homes",
+      "page": "K-16",
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "17.2%",
+      "label": "Walmart's share of McLane's 2025 revenues, its largest customer",
+      "category": "risk",
+      "phrase": "McLane’s major customers during 2025 included Walmart (approximately 17.2% of revenues)",
+      "page": "K-21",
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Abel",
+      "label": "Gregory Abel succeeded Warren Buffett as CEO on 1 January 2026",
+      "category": "risk",
+      "phrase": "appointed Mr. Gregory E. Abel to succeed Mr. Warren E. Buffett",
+      "page": "K-25",
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$15B",
+      "label": "Pre-tax loss ceiling Berkshire seeks to avoid from any single catastrophe",
+      "category": "risk",
+      "phrase": "might aggregate in excess of $15 billion",
+      "page": "K-27",
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$151.8B",
+      "label": "Estimated unpaid property and casualty losses at end of 2025",
+      "category": "risk",
+      "phrase": "are large ($151.8 billion at December 31, 2025)",
+      "page": "K-27",
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$66,968M",
+      "label": "2025 net earnings to Berkshire shareholders, down from $88,995M in 2024",
+      "category": "capital",
+      "phrase": "Net earnings attributable to Berkshire shareholders 66,968",
+      "page": "K-34",
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "−$8,255M",
+      "label": "2025 after-tax impairment of Kraft Heinz and Occidental stakes",
+      "category": "capital",
+      "phrase": "Other-than-temporary impairment of investments in Kraft Heinz and Occidental",
+      "page": "K-34",
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "−8.5%",
+      "label": "Change in after-tax insurance investment income in 2025, down $1.2B",
+      "category": "capital",
+      "phrase": "After-tax earnings from insurance investment income declined $1.2 billion (8.5%)",
+      "page": "K-34",
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+8.8%",
+      "label": "Change in BNSF after-tax earnings in 2025",
+      "category": "capital",
+      "phrase": "After-tax earnings of BNSF increased 8.8% in 2025",
+      "page": "K-34",
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+5.3%",
+      "label": "GEICO premiums written in 2025, up $2.3B on more policies in force",
+      "category": "products",
+      "phrase": "Premiums written increased $2.3 billion (5.3%) in 2025 compared to 2024",
+      "page": "K-36",
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−69.1%",
+      "label": "Change in Pilot pre-tax earnings in 2025, down $424M",
+      "category": "capital",
+      "phrase": "Pilot’s pre-tax earnings declined $424 million (69.1%)",
+      "page": "K-53",
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$717.4B",
+      "label": "Shareholders' equity at end of 2025, up $68.1B in the year",
+      "category": "capital",
+      "phrase": "Berkshire’s shareholders’ equity at December 31, 2025 was $717.4 billion",
+      "page": "K-55",
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$30B",
+      "label": "Cash floor for buybacks; no shares repurchased in 2025",
+      "category": "capital",
+      "phrase": "There were no share repurchases in 2025.",
+      "page": "K-55",
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$369.0B",
+      "label": "Cash, equivalents and Treasury Bills held at end of 2025",
+      "category": "capital",
+      "phrase": "(net of payables for unsettled purchases) of $369.0 billion",
+      "page": "K-55",
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$15B",
+      "label": "BHE and BNSF forecast capital spending for 2026",
+      "category": "capital",
+      "phrase": "BHE and BNSF forecast capital expenditures in 2026 of approximately $15 billion",
+      "page": "K-56",
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9.5B",
+      "label": "Price of OxyChem, Occidental's chemicals business, bought 2 Jan 2026",
+      "category": "stakes",
+      "phrase": "Berkshire acquired Occidental’s chemicals business (“OxyChem”) for approximately $9.5 billion",
+      "page": "K-56",
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$20.2B",
+      "label": "Pilot's estimated fair value vs $18.7B carrying value incl. $6.5B goodwill",
+      "category": "risk",
+      "phrase": "The largest unit was Pilot, which had an estimated fair value",
+      "page": "K-61",
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "65%",
+      "label": "Share of equity portfolio fair value held in five companies at end of 2025",
+      "category": "risk",
+      "phrase": "approximately 65% of the aggregate fair value of our investments",
+      "page": "K-61",
+      "section": "7",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "State Farm",
+    "Progressive",
+    "Allstate",
+    "USAA",
+    "Union Pacific Railroad Company",
+    "Infineum International Ltd.",
+    "Chevron Oronite Company",
+    "Afton Chemical Corporation",
+    "Sandvik",
+    "Kennametal, Inc.",
+    "Kyocera",
+    "Mitsubishi",
+    "Sumitomo",
+    "Ceratizit",
+    "OSG",
+    "Guhring",
+    "Mapal",
+    "YG-1",
+    "Sherwin-Williams Company",
+    "The Pittsburgh Paints Company",
+    "The Home Depot, Inc.",
+    "Lowe’s Companies, Inc",
+    "Farrow & Ball",
+    "Love’s Travel Stops",
+    "TravelCenters of America"
+  ],
+  "products": [
+    "GEICO",
+    "biBERK.com",
+    "NetJets Shares",
+    "NetJets Card Program",
+    "Dairy Queen",
+    "Flying J",
+    "ISCAR",
+    "CrossMod",
+    "Clayton Built",
+    "Fruit of the Loom",
+    "JERZEES",
+    "Russell Athletic",
+    "Spalding",
+    "Brooks",
+    "Aura",
+    "Squishmallows",
+    "XTRA Lease",
+    "Orange Julius",
+    "Larson-Juhl",
+    "Helzberg Diamonds",
+    "Acme Brick",
+    "Coachmen RV",
+    "Starcraft Bus",
+    "TaeguTec",
+    "Berkshire Hathaway HomeServices"
+  ],
+  "technologies": [
+    "investment casting",
+    "ceramic matrix composites",
+    "drag reduction application",
+    "carbon capture and sequestration",
+    "battery-electric and hydrogen locomotives",
+    "renewable diesel fuel",
+    "NX network",
+    "full flight simulators",
+    "Bornhuetter-Ferguson",
+    "chlor-alkali"
+  ],
+  "brief": [
+    "Berkshire Hathaway's 2025 net earnings were $66,968M, down from $88,995M, after an $8,255M after-tax impairment of its Kraft Heinz and Occidental stakes. It held $369.0B in cash and Treasury Bills and repurchased no shares.",
+    "Gregory Abel succeeded Warren Buffett as CEO on 1 January 2026. Insurance float reached $176B, BNSF's after-tax earnings rose 8.8% and Pilot's pre-tax earnings fell 69.1%. Five companies made up 65% of the equity portfolio."
+  ]
+}

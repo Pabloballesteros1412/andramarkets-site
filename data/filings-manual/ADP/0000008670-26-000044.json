@@ -1,0 +1,225 @@
+{
+  "findings": [
+    {
+      "value": "$5,490.7M",
+      "label": "Q1 fiscal 2027 revenue (quarter to Sep 30, 2026), up 6%",
+      "category": "capital",
+      "phrase": "Revenue growth of 6% to $5,490.7 million",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.83",
+      "label": "Q1 fiscal 2027 diluted EPS, up 14% ($2.82 adjusted, up 13%)",
+      "category": "capital",
+      "phrase": "growth of 14% and 13%, to $2.83 and $2.82",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.5B",
+      "label": "Cash returned in the quarter: $0.7B dividends and $0.8B buybacks",
+      "category": "capital",
+      "phrase": "Cash returned via shareholder friendly actions of $1.5B",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+130 bps",
+      "label": "Adjusted EBIT margin change in the quarter, to 26.8% from 25.5%",
+      "category": "capital",
+      "phrase": "Adjusted EBIT Margin 26.8 25.5 130 bps",
+      "page": 26,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$329.3M",
+      "label": "Interest earned on client funds in the quarter, vs $286.8M a year earlier",
+      "category": "capital",
+      "phrase": "interest on funds held for clients of $329.3 million",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.3B",
+      "label": "Cash and cash equivalents at September 30, 2026",
+      "category": "capital",
+      "phrase": "cash and cash equivalents were $3.3 billion",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$269.40",
+      "label": "Average price paid for 2.9M shares repurchased in the quarter",
+      "category": "capital",
+      "phrase": "at an average price per share of $269.40",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$6B",
+      "label": "Share repurchase authorization approved by the Board in January 2026",
+      "category": "capital",
+      "phrase": "approval in January 2026 to repurchase $6 billion",
+      "page": 38,
+      "section": "II.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$225.0M",
+      "label": "Top of fiscal 2027 capital expenditure outlook ($200.0M to $225.0M)",
+      "category": "capital",
+      "phrase": "between $200.0 million and $225.0 million",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+9%",
+      "label": "Rise in quarterly interest expense, to $148.1M from $135.4M",
+      "category": "capital",
+      "phrase": "Interest expense 148.1 135.4 9",
+      "page": 25,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$1,312.8M",
+      "label": "Net unrealized pre-tax losses on securities at Sep 30, 2026, up from $459.2M",
+      "category": "risk",
+      "phrase": "Net unrealized pre-tax gains/(losses) on available-for-sale securities (1,312.8) (459.2)",
+      "page": 36,
+      "section": "I.3",
+      "kind": "neg"
+    },
+    {
+      "value": "$20.0M",
+      "label": "Pre-tax earnings impact of a 25 bp move in short and intermediate rates",
+      "category": "risk",
+      "phrase": "approximately a $20.0 million impact to earnings",
+      "page": 36,
+      "section": "I.3",
+      "kind": "neutral"
+    },
+    {
+      "value": "$327.8M",
+      "label": "Premium paid to Chubb in July 2026 for fiscal 2027 PEO workers' comp reinsurance",
+      "category": "risk",
+      "phrase": "ADP Indemnity paid a premium of $327.8 million",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.1M",
+      "label": "ADP Indemnity actuarial gain in the quarter, down from $4.3M a year earlier",
+      "category": "risk",
+      "phrase": "recorded a pre-tax actuarial gain of $3.1 million",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "100,000",
+      "label": "Clients added to ADP Assist, ADP's generative AI solution, in the quarter",
+      "category": "tech",
+      "phrase": "adding more than 100,000 clients during the quarter",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "Interviewer",
+      "label": "Recruiting AI Interviewer Agent launched within ADP Lyric HCM",
+      "category": "tech",
+      "phrase": "the recently launched Recruiting AI Interviewer Agent",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$251.3M",
+      "label": "Quarterly research and development expense, flat on a year earlier",
+      "category": "tech",
+      "phrase": "Research and development 251.3 251.2 —",
+      "page": 25,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Netherlands",
+      "label": "ADP Lyric HCM extended to firms based in the UK, France, Germany, Netherlands",
+      "category": "products",
+      "phrase": "the United Kingdom, France, Germany, and the Netherlands",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,808.1M",
+      "label": "PEO Services revenue in the quarter, up 7%",
+      "category": "products",
+      "phrase": "PEO Services 1,808.1 1,687.5 7 7",
+      "page": 28,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "36.5%",
+      "label": "Employer Services margin in the quarter, up 130 bps from 35.2%",
+      "category": "products",
+      "phrase": "Employer Services 36.5 35.2 130 bps",
+      "page": 28,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+2%",
+      "label": "U.S. pays per control growth in the quarter (same-store payroll headcount)",
+      "category": "products",
+      "phrase": "grew 2% for the three months ended September 30, 2026",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "64,009",
+      "label": "Maximum securities CEO Maria Black may sell under a 10b5-1 plan adopted Sep 2026",
+      "category": "stakes",
+      "phrase": "Maria Black,President and Chief Executive Officer September 4, 2026",
+      "page": 39,
+      "section": "II.5",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.9M",
+      "label": "Net gain in the quarter on ADP Ventures corporate venture investments",
+      "category": "stakes",
+      "phrase": "net gain of $2.9 million related to investments",
+      "page": 26,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "ADP Assist",
+    "ADP Lyric HCM",
+    "Recruiting AI Interviewer Agent"
+  ],
+  "technologies": [
+    "generative AI",
+    "AI agents"
+  ],
+  "brief": [
+    "ADP's revenue for the quarter to Sep 30, 2026 was $5,490.7M, up 6%, with diluted EPS of $2.83, up 14%. Adjusted EBIT margin rose 130 bps to 26.8%, and interest earned on client funds was $329.3M.",
+    "Net unrealized pre-tax losses on securities grew to $1,312.8M from $459.2M. PEO Services revenue rose 7% to $1,808.1M, U.S. pays per control grew 2%, and the company returned $1.5B through dividends and buybacks."
+  ]
+}

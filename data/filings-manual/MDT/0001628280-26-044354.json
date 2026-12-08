@@ -1,0 +1,278 @@
+{
+  "findings": [
+    {
+      "value": "$120.1B",
+      "label": "Market value held by non-affiliates at 24 Oct 2025, at $93.67 a share",
+      "category": "capital",
+      "phrase": "approximately $120.1 billion",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$250M",
+      "label": "Estimated pre-tax net tariff hit for fiscal 2027 at June 2026 rates",
+      "category": "risk",
+      "phrase": "pre-tax net tariff impact to be $250 million",
+      "page": 34,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "CHINA",
+      "label": "China is about six percent of revenue; IP protection is weaker there",
+      "category": "risk",
+      "phrase": "business in China comprises approximately six percent of our total revenues",
+      "page": 19,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "GLP-1",
+      "label": "Drug makers producing GLP-1s named as competition for device therapies",
+      "category": "rivals",
+      "phrase": "pharmaceutical companies, including those producing GLP-1s",
+      "page": 13,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "150",
+      "label": "Competes in therapeutic and diagnostic markets in more than 150 countries",
+      "category": "rivals",
+      "phrase": "diagnostic medical markets in more than 150 countries throughout the world",
+      "page": 13,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "APR 24",
+      "label": "Unauthorized third party accessed data in some IT systems, announced 24 Apr 2026",
+      "category": "risk",
+      "phrase": "an unauthorized third party accessed data in certain of our",
+      "page": 27,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "10.2M sq ft",
+      "label": "Total manufacturing and research space; about 41% owned",
+      "category": "tech",
+      "phrase": "total manufacturing and research space is approximately 10.2 million square feet",
+      "page": 28,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.72",
+      "label": "Quarterly dividend for Q1 fiscal 2027, up from $0.71",
+      "category": "capital",
+      "phrase": "raising the amount to $0.72 per share",
+      "page": 29,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "$5,426M",
+      "label": "Fiscal 2026 free cash flow, up from $5,185M",
+      "category": "capital",
+      "phrase": "Free cash flow 5,426 5,185",
+      "page": 33,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$36,364M",
+      "label": "Fiscal 2026 total net sales, up 8% from $33,537M",
+      "category": "capital",
+      "phrase": "Total net sales 36,364 33,537 8",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$14.0B",
+      "label": "Cardiovascular net sales in fiscal 2026, up 12%",
+      "category": "products",
+      "phrase": "Cardiovascular's net sales for fiscal year 2026 were $14.0 billion",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+17%",
+      "label": "Cardiac Rhythm & Heart Failure sales growth, led by pulsed field ablation",
+      "category": "products",
+      "phrase": "Cardiac Rhythm & Heart Failure (CRHF) net sales increased 17 percent",
+      "page": 37,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "HUGO",
+      "label": "Hugo robotic surgery system cleared by U.S. FDA for urologic procedures, Dec 2025",
+      "category": "products",
+      "phrase": "The Hugo RAS system received U.S. FDA clearance",
+      "page": 41,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+13%",
+      "label": "Diabetes net sales growth to $3.1B, driven by MiniMed 780G abroad",
+      "category": "products",
+      "phrase": "Diabetes' net sales for fiscal year 2026 were $3.1 billion",
+      "page": 41,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.9B",
+      "label": "Fiscal 2026 research and development expense, up from $2.7B",
+      "category": "tech",
+      "phrase": "Research and development expense for fiscal year 2026 was $2.9 billion",
+      "page": 42,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "21.2%",
+      "label": "Effective tax rate in fiscal 2026, up from 16.6%",
+      "category": "capital",
+      "phrase": "Our effective tax rate for fiscal year 2026 was 21.2 percent",
+      "page": 43,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$28.0B",
+      "label": "Total debt at 24 Apr 2026, down from $28.5B",
+      "category": "capital",
+      "phrase": "Total debt at April 24, 2026 was $28.0 billion",
+      "page": 45,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "90.03%",
+      "label": "Medtronic's stake in MiniMed after the March 2026 IPO",
+      "category": "stakes",
+      "phrase": "approximately 90.03% of the total outstanding shares of MiniMed Common Stock",
+      "page": 48,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$525M",
+      "label": "Consideration for the rest of CathWorks, bought 20 Apr 2026",
+      "category": "stakes",
+      "phrase": "for $525 million of consideration transferred",
+      "page": 48,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$550M",
+      "label": "Up-front price for Scientia Vascular, closed 12 Jun 2026, plus up to $375M",
+      "category": "stakes",
+      "phrase": "comprised of approximately $550 million up-front",
+      "page": 48,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$650M",
+      "label": "Expected price for SPR Therapeutics, a nerve-stimulation company",
+      "category": "stakes",
+      "phrase": "consideration for the business to be approximately $650 million",
+      "page": 48,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "12%",
+      "label": "Medical Surgical unit's fair value cushion over carrying value incl. goodwill",
+      "category": "risk",
+      "phrase": "exceeded its carrying value, including goodwill, by approximately 12%",
+      "page": 49,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.951B",
+      "label": "Uncertain tax position reserves, largely the Puerto Rico IRS dispute",
+      "category": "risk",
+      "phrase": "uncertain tax positions as of April 24, 2026 were $2.951 billion",
+      "page": 54,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$3.73",
+      "label": "Fiscal 2026 diluted earnings per share, up from $3.61",
+      "category": "capital",
+      "phrase": "Diluted earnings per share 3.73 3.61 2.76",
+      "page": 55,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$382M",
+      "label": "Jury award to Applied Medical in antitrust case, to be trebled",
+      "category": "risk",
+      "phrase": "awarding Applied $382 million in damages",
+      "page": 106,
+      "section": "8",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Micra",
+    "Aurora Extravascular-ICD",
+    "Affera Sphere-9",
+    "Affera Sphere-360",
+    "PulseSelect",
+    "Evolut FX+",
+    "LINQ II",
+    "TYRX",
+    "Symplicity Spyral",
+    "Penditure LAA exclusion system",
+    "Onyx Frontier",
+    "StealthStation S8",
+    "Stealth AXiS",
+    "Mazor",
+    "O-arm",
+    "Pipeline Vantage",
+    "Solitaire",
+    "InterStim X",
+    "Inceptiv",
+    "Percept",
+    "Hugo",
+    "LigaSure",
+    "Signia",
+    "Nellcor",
+    "MiniMed 780G"
+  ],
+  "technologies": [
+    "BlueSync",
+    "pulsed field ablation",
+    "AccuRhythm AI",
+    "AiBLE",
+    "UNiD adaptive spine intelligence",
+    "BrainSense",
+    "SureScan MRI Technology",
+    "Tri-Staple",
+    "Touch Surgery Enterprise",
+    "GI Genius",
+    "nanoLOCK",
+    "Thermosphere",
+    "OxiMax",
+    "AdaptiveStim",
+    "Shield Technology"
+  ],
+  "brief": [
+    "Medtronic's fiscal 2026 net sales were $36,364M, up 8%, with Cardiovascular up 12% to $14.0B and Diabetes up 13%. Diluted EPS was $3.73 and free cash flow $5,426M.",
+    "The company estimates a $250M tariff hit for fiscal 2027 and disclosed that an unauthorized third party accessed data in some IT systems. A jury awarded $382M to Applied Medical in an antitrust case, to be trebled, and MiniMed was listed in a March 2026 IPO."
+  ]
+}

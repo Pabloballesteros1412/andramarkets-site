@@ -1,0 +1,259 @@
+{
+  "findings": [
+    {
+      "value": "$126.9B",
+      "label": "Market value of common stock held by non-affiliates, August 1, 2025",
+      "category": "capital",
+      "phrase": "registrant was $126.9 billion based on the closing sale price",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "1,759",
+      "label": "Home improvement stores and outlets operated in the US at fiscal 2025 year end",
+      "category": "products",
+      "phrase": "Lowe’s operated 1,759 home improvement stores and outlets",
+      "page": 1,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "SECOND",
+      "label": "Lowe's describes itself as the world's second largest home improvement retailer",
+      "category": "rivals",
+      "phrase": "the world’s second largest home improvement retailer",
+      "page": 1,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "FRAGMENTED",
+      "label": "The home improvement market it serves is described as highly fragmented",
+      "category": "rivals",
+      "phrase": "The home improvement market in which we operate is highly fragmented",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "540",
+      "label": "Branch locations serving larger Pro customers after the FBM and ADG deals",
+      "category": "products",
+      "phrase": "Lowe’s has over 540 branch locations that serve larger Pro customers",
+      "page": 3,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "120",
+      "label": "Supply chain facilities owned and operated in the network",
+      "category": "tech",
+      "phrase": "we own and operate more than 120 supply chain facilities",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$400M",
+      "label": "Invested over three years in HVAC, building systems, automation and LED lighting",
+      "category": "tech",
+      "phrase": "we have invested more than $400 million across multiple projects",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "ONLINE",
+      "label": "Growing competition from online and omnichannel retailers",
+      "category": "rivals",
+      "phrase": "We face growing competition from online and omnichannel retailers",
+      "page": 9,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "CHINA",
+      "label": "China and Mexico are the dominant import sources, exposed to tariffs",
+      "category": "risk",
+      "phrase": "with China and Mexico being the dominant import sources",
+      "page": 11,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "AI",
+      "label": "AI framework across how Lowe's sells, shops and works",
+      "category": "tech",
+      "phrase": "We have developed an AI framework designed to enhance the customer experience",
+      "page": 14,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$12,500,000",
+      "label": "Civil penalty agreed Nov 2025 to settle EPA lead-safe practices matter",
+      "category": "risk",
+      "phrase": "payment of a civil penalty of $12,500,000",
+      "page": 20,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$86.3B",
+      "label": "Fiscal 2025 net sales, up 3.1% on fiscal 2024",
+      "category": "capital",
+      "phrase": "increased 3.1% from fiscal 2024 to $86.3 billion",
+      "page": 24,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−4.4%",
+      "label": "Fiscal 2025 net earnings change, to $6.7B",
+      "category": "capital",
+      "phrase": "Net earnings for fiscal 2025 decreased 4.4% to $6.7 billion",
+      "page": 24,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$11.85",
+      "label": "Fiscal 2025 diluted EPS, down 3.1% from $12.23",
+      "category": "capital",
+      "phrase": "Diluted earnings per common share decreased 3.1% in fiscal 2025 to $11.85",
+      "page": 24,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$9.9B",
+      "label": "Fiscal 2025 cash flow from operating activities",
+      "category": "capital",
+      "phrase": "cash flows from operating activities were $9.9 billion",
+      "page": 24,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "11.77%",
+      "label": "Fiscal 2025 operating margin, down 74 basis points from 12.51%",
+      "category": "capital",
+      "phrase": "Operating income 11.77 12.51 13.38 (74) (87)",
+      "page": 25,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.5B",
+      "label": "Capital expenditure guidance for fiscal 2026",
+      "category": "capital",
+      "phrase": "our guidance for capital expenditures is approximately $2.5 billion",
+      "page": 29,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.0B",
+      "label": "Unsecured notes issued in fiscal 2025, partly to finance FBM",
+      "category": "capital",
+      "phrase": "the Company issued $5.0 billion of unsecured notes",
+      "page": 29,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.8B",
+      "label": "Left under the buyback program, paused in fiscal 2025",
+      "category": "capital",
+      "phrase": "we had $10.8 billion remaining under our share repurchase program",
+      "page": 30,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.20",
+      "label": "Quarterly dividend per share after a 4% raise in Q3 fiscal 2025",
+      "category": "capital",
+      "phrase": "we increased our quarterly dividend payment by 4% to $1.20 per share",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.3B",
+      "label": "Cash price for Artisan Design Group, acquired June 2, 2025",
+      "category": "stakes",
+      "phrase": "acquisition of ADG for an aggregate cash purchase price of $1.3 billion",
+      "page": 48,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.8B",
+      "label": "Cash price for Foundation Building Materials, acquired October 9, 2025",
+      "category": "stakes",
+      "phrase": "acquisition of FBM for an aggregate cash purchase price of $8.8 billion",
+      "page": 48,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,542M",
+      "label": "Fiscal 2025 services revenue, up from $1,934M",
+      "category": "products",
+      "phrase": "Services 2,542 1,934 2,097",
+      "page": 50,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "−$70M",
+      "label": "Fiscal 2025 operating loss of the Other segment (FBM and ADG)",
+      "category": "stakes",
+      "phrase": "Operating income 10,223 12.16 (70) (3.17) 10,153 11.77",
+      "page": 69,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "IEEPA",
+      "label": "Supreme Court struck down IEEPA tariffs on Feb 20, 2026; impact not yet estimable",
+      "category": "risk",
+      "phrase": "tariffs imposed under the International Emergency Economic Powers Act (IEEPA)",
+      "page": 69,
+      "section": "8",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "MyLowe’s Rewards",
+    "Kobalt",
+    "STAINMASTER",
+    "allen+roth",
+    "Lowe’s protection plans",
+    "Lowe’s Outlet",
+    "Lowes.com",
+    "Foundation Building Materials",
+    "Artisan Design Group",
+    "Track to the Trades",
+    "Lowe's University",
+    "ENERGY STAR",
+    "WaterSense"
+  ],
+  "technologies": [
+    "AI",
+    "machine learning",
+    "generative AI",
+    "gig provider network",
+    "Freight Flow",
+    "SmartWay",
+    "building management systems",
+    "LED lighting"
+  ],
+  "brief": [
+    "Lowe's fiscal 2025 net sales were $86.3B, up 3.1%, while net earnings fell 4.4% to $6.7B and operating margin slipped 74 basis points to 11.77%. Diluted EPS was $11.85.",
+    "The company paid $8.8B for Foundation Building Materials and $1.3B for Artisan Design Group, issuing $5.0B of notes and pausing buybacks. China and Mexico are its dominant import sources, and the effect of the Supreme Court ruling on IEEPA tariffs is not yet estimable."
+  ]
+}

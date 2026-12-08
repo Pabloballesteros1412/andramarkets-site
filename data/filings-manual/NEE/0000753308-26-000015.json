@@ -1,0 +1,255 @@
+{
+  "findings": [
+    {
+      "value": "$142,860M",
+      "label": "Market value of NEE common equity held by non-affiliates, June 30, 2025",
+      "category": "capital",
+      "phrase": "held by non-affiliates at June 30, 2025",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "80 GW",
+      "label": "Net generation and storage capacity across NEE at end of 2025",
+      "category": "products",
+      "phrase": "NEE had approximately 80 gigawatts of net generation and storage",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "35,963 MW",
+      "label": "FPL net generating capacity at end of 2025, serving 6M+ customer accounts",
+      "category": "products",
+      "phrase": "FPL had 35,963 MW of net generating capacity",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "5%",
+      "label": "Share of FPL revenue from wholesale and industrial customers, where it faces rivals",
+      "category": "rivals",
+      "phrase": "represented approximately 5% of FPL's total operating revenues",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$945M",
+      "label": "Annual retail base revenue increase from January 2026 under 2025 rate agreement",
+      "category": "capital",
+      "phrase": "$945 million beginning January 1, 2026; and",
+      "page": 9,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "10.95%",
+      "label": "FPL authorized regulatory return on equity, 2026 to 2029",
+      "category": "products",
+      "phrase": "FPL's authorized regulatory ROE is 10.95%",
+      "page": 9,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "50 MW",
+      "label": "New tariff for large-load customers such as data centers of 50 MW or more",
+      "category": "products",
+      "phrase": "FPL will implement tariffs for large-load customers",
+      "page": 9,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "2029",
+      "label": "Target restart date for Duane Arnold nuclear plant, with a 25-year PPA",
+      "category": "tech",
+      "phrase": "with an estimated commercial operation date in 2029",
+      "page": 15,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "5,177 MW",
+      "label": "NEER battery storage capacity at end of 2025, after adding 1,799 MW in the year",
+      "category": "tech",
+      "phrase": "approximately 5,177 MW of battery storage capacity",
+      "page": 15,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "Jul 5 2026",
+      "label": "Wind and solar must begin construction by this date for full tax credits (OBBBA)",
+      "category": "risk",
+      "phrase": "if such facilities begin construction before July 5, 2026",
+      "page": 15,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "36.02%",
+      "label": "NEE stake in Mountain Valley Pipeline after January 2026 increase",
+      "category": "stakes",
+      "phrase": "increased its ownership interest to 36.02%",
+      "page": 17,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Eagles",
+      "label": "NEER subsidiary on probation over eagle collisions with wind turbines",
+      "category": "risk",
+      "phrase": "currently on probation as a result of accidental collisions of eagles",
+      "page": 25,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$0.6232",
+      "label": "New quarterly dividend per share announced February 2026, up from $0.5665",
+      "category": "capital",
+      "phrase": "from $0.5665 per share to $0.6232 per share",
+      "page": 38,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "18.2%",
+      "label": "NEE five-year total shareholder return, vs 59.1% for S&P 500 Utilities",
+      "category": "rivals",
+      "phrase": "NEE delivered a total shareholder return of approximately 18.2%",
+      "page": 39,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$6.84B",
+      "label": "2025 net income attributable to NEE, down from $6.95B in 2024",
+      "category": "capital",
+      "phrase": "Net income attributable to NEE for 2025 was $6.84 billion",
+      "page": 41,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+$469M",
+      "label": "Rise in FPL 2025 net income, to $5,012M",
+      "category": "capital",
+      "phrase": "representing an increase of $469 million",
+      "page": 41,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.2B",
+      "label": "Storm costs and reserve refill for 2024 hurricanes, collected by surcharge in 2025",
+      "category": "risk",
+      "phrase": "related to Hurricanes Debby, Helene and Milton which impacted FPL's",
+      "page": 41,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+$676M",
+      "label": "Rise in NEER 2025 net income, to $2,975M",
+      "category": "capital",
+      "phrase": "resulting in an increase in 2025 of $676 million",
+      "page": 43,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "52.5%",
+      "label": "NEE noncontrolling interest in XPLR Infrastructure at end of 2025",
+      "category": "stakes",
+      "phrase": "NEE had an approximately 52.5% noncontrolling interest in XPLR",
+      "page": 44,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$12,485M",
+      "label": "2025 cash flow from operating activities, down from $13,260M",
+      "category": "capital",
+      "phrase": "Cash flows from operating activities 12,485 13,260 11,301",
+      "page": 45,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$24,606M",
+      "label": "2025 capital expenditures, investments and nuclear fuel purchases",
+      "category": "capital",
+      "phrase": "and nuclear fuel purchases 24,606 24,729 25,113",
+      "page": 45,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.30",
+      "label": "2025 diluted earnings per share, down from $3.37",
+      "category": "capital",
+      "phrase": "Assuming dilution 3.30 3.37 3.60",
+      "page": 64,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$0.7B",
+      "label": "2025 impairment of the XPLR investment after its units fell to $9.50",
+      "category": "stakes",
+      "phrase": "resulting in an impairment charge of $0.7 billion ($0.5 billion",
+      "page": 94,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$805M",
+      "label": "Cash paid for Symmetry Energy Solutions, acquired January 2026",
+      "category": "stakes",
+      "phrase": "The purchase price included $805 million in cash consideration",
+      "page": 97,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$350M",
+      "label": "Damages sought in Avangrid antitrust suit, trebled if monopolization found",
+      "category": "risk",
+      "phrase": "The original complaint sought damages of $350 million",
+      "page": 114,
+      "section": "8",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [
+    "Avangrid, Inc."
+  ],
+  "products": [
+    "SolarTogether®",
+    "Solar and Battery Base Rate Adjustment (SoBRA)",
+    "Solar Base Rate Adjustment",
+    "Symmetry Energy Solutions",
+    "Sabal Trail",
+    "Florida Southeast Connection",
+    "Mountain Valley Pipeline",
+    "Lowman Pipeline"
+  ],
+  "technologies": [
+    "artificial intelligence",
+    "battery storage",
+    "photovoltaic",
+    "solar thermal",
+    "dry storage casks",
+    "renewable natural gas",
+    "landfill gas-to-electric"
+  ],
+  "brief": [
+    "NextEra Energy's 2025 net income was $6.84B, slightly down, with diluted EPS of $3.30. FPL's net income rose $469M to $5,012M and NEER's $676M to $2,975M, while an impairment of the XPLR investment cost $0.7B.",
+    "FPL's 2025 rate agreement adds $945M of annual base revenue from January 2026 at a 10.95% authorized return. Wind and solar must begin construction by Jul 5 2026 for full tax credits, and the Duane Arnold nuclear plant is targeted to restart in 2029."
+  ]
+}

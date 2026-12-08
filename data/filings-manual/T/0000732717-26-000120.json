@@ -1,0 +1,262 @@
+{
+  "findings": [
+    {
+      "value": "$125,648M",
+      "label": "2025 operating revenue, up 2.7% from $122,336M in 2024",
+      "category": "capital",
+      "phrase": "AT&T Operating Revenues 125,648 122,336 122,428",
+      "page": 20,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$21,953M",
+      "label": "2025 net income attributable to AT&T, against $10,948M in 2024",
+      "category": "capital",
+      "phrase": "Net Income Attributable to AT&T 21,953 10,948 14,400",
+      "page": 42,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.04",
+      "label": "2025 diluted earnings per share, against $1.49 in 2024",
+      "category": "capital",
+      "phrase": "Diluted Earnings Per Share Attributable to Common Stock 3.04 1.49",
+      "page": 42,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$40,284M",
+      "label": "2025 cash from operations, up from $38,771M in 2024",
+      "category": "capital",
+      "phrase": "cash provided by operating activities was $40,284",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$24,000M",
+      "label": "Top of 2026 capital investment guidance ($23,000M to $24,000M)",
+      "category": "capital",
+      "phrase": "will be in the $23,000 to $24,000 range",
+      "page": 32,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$136,100M",
+      "label": "Total debt at end of 2025, up from $123,532M a year earlier",
+      "category": "capital",
+      "phrase": "Total debt 136,100 123,532",
+      "page": 31,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$18,234M",
+      "label": "Cash and equivalents at end of 2025, held for pending deals",
+      "category": "capital",
+      "phrase": "We had $18,234 in cash and cash equivalents",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,269M",
+      "label": "Common stock bought back in 2025 (about 159 million shares)",
+      "category": "capital",
+      "phrase": "repurchased approximately 159 million shares totaling $4,269",
+      "page": 33,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$5,600M",
+      "label": "Gain on the July 2025 sale of the remaining DIRECTV interest to TPG",
+      "category": "stakes",
+      "phrase": "a gain of approximately $5,600 recognized on the sale",
+      "page": 22,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$23,000M",
+      "label": "Agreed price for EchoStar 600 MHz and 3.45 GHz spectrum licenses",
+      "category": "stakes",
+      "phrase": "600 MHz and 3.45 GHz bands from EchoStar for approximately $23,000",
+      "page": 32,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5,750M",
+      "label": "Cash price for Lumen's Mass Markets fiber business, closed Feb 2026",
+      "category": "stakes",
+      "phrase": "Lumen’s Mass Markets fiber business for $5,750 in cash",
+      "page": 32,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "16.6%",
+      "label": "Stake held in DriveNets, a networking equipment maker",
+      "category": "stakes",
+      "phrase": "We hold a 16.6% interest in DriveNets",
+      "page": 63,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "10.4M",
+      "label": "Fiber consumer broadband customers at end of 2025, 1.1M added",
+      "category": "products",
+      "phrase": "we had 10.4 million fiber consumer wireline broadband customers",
+      "page": 2,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "120M",
+      "label": "Mobility subscribers in the U.S. at end of 2025",
+      "category": "products",
+      "phrase": "we served 120 million Mobility subscribers",
+      "page": 3,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "0.90%",
+      "label": "2025 monthly postpaid phone churn, up from 0.76% in 2024",
+      "category": "products",
+      "phrase": "Postpaid Phone Churn4 0.90 0.76 0.81",
+      "page": 23,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "−8.4%",
+      "label": "Change in 2025 Business Wireline revenue, to $17,231M",
+      "category": "products",
+      "phrase": "Business Wireline 17,231 18,819 20,883 (8.4) (9.9)",
+      "page": 22,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+17.0%",
+      "label": "Rise in Consumer Wireline fiber revenue in 2025",
+      "category": "products",
+      "phrase": "driven by an increase in fiber revenues of 17.0%",
+      "page": 25,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "43%",
+      "label": "Share of the workforce represented by unions at end of 2025",
+      "category": "risk",
+      "phrase": "approximately 43% of our workforce was represented",
+      "page": 11,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$440M",
+      "label": "Apportioned legal settlements charged to 2025 operating costs",
+      "category": "risk",
+      "phrase": "approximately $440 of apportioned legal settlements during 2025",
+      "page": 21,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$9,011M",
+      "label": "Long-term debt maturing within one year at end of 2025",
+      "category": "risk",
+      "phrase": "we had $9,011 of long-term debt maturing within one year",
+      "page": 33,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "América",
+      "label": "América Móvil holds the largest market share in Mexican wireless",
+      "category": "rivals",
+      "phrase": "the most significant market share controlled by América Móvil",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "two",
+      "label": "U.S. wireless rivals include two national wireless providers",
+      "category": "rivals",
+      "phrase": "Our competitors include two national wireless providers",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "cable",
+      "label": "Broadband competes with large cable companies in most U.S. markets",
+      "category": "rivals",
+      "phrase": "we compete for customers with large cable companies and wireless",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "322M",
+      "label": "People in the U.S. covered by the 5G network",
+      "category": "tech",
+      "phrase": "more than 322 million people with our 5G technology",
+      "page": 2,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$843M",
+      "label": "2025 research and development expense, down from $955M in 2024",
+      "category": "tech",
+      "phrase": "Research and development expenses were $843 in 2025",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "América Móvil"
+  ],
+  "products": [
+    "AT&T Internet Air",
+    "AT&T Fiber",
+    "Cricket",
+    "AT&T PREPAID",
+    "AT&T Business",
+    "FirstNet",
+    "AT&T Dedicated Internet",
+    "Unefon",
+    "IP Voice"
+  ],
+  "technologies": [
+    "5G",
+    "4G LTE",
+    "fiber",
+    "Open RAN",
+    "software defined network (SDN)",
+    "network function virtualization (NFV)",
+    "C-Band",
+    "3.45 GHz",
+    "600 MHz",
+    "VoIP",
+    "Internet of Things (IoT)",
+    "fixed wireless access",
+    "artificial intelligence (AI)"
+  ],
+  "brief": [
+    "AT&T reported 2025 operating revenue of $125,648 million, up 2.7% from $122,336 million, and net income attributable to AT&T of $21,953 million against $10,948 million in 2024. The year included a $5,600 million gain on the sale of the remaining DIRECTV interest.",
+    "Total debt ended 2025 at $136,100 million, up from $123,532 million. The company agreed to pay $23,000 million for EchoStar spectrum licenses and $5,750 million for Lumen's Mass Markets fiber business. Fiber consumer broadband customers reached 10.4 million."
+  ]
+}

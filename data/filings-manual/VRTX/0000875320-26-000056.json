@@ -1,0 +1,266 @@
+{
+  "findings": [
+    {
+      "value": "$113.4B",
+      "label": "Market value of stock held by non-affiliates at June 30, 2025",
+      "category": "capital",
+      "phrase": "second fiscal quarter of 2025) was $113.4 billion.",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "550,000",
+      "label": "JOURNAVX prescriptions filled from its March 2025 launch to year-end",
+      "category": "products",
+      "phrase": "more than 550,000 prescriptions were written and filled",
+      "page": 5,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.0B",
+      "label": "Price paid for Alpine Immune Sciences in 2024, source of povetacicept",
+      "category": "stakes",
+      "phrase": "In 2024, we acquired Alpine for approximately $5.0 billion.",
+      "page": 10,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "60%",
+      "label": "Vertex's share of CASGEVY net profits and losses; CRISPR takes 40%",
+      "category": "stakes",
+      "phrase": "are allocated 60% to us and 40% to CRISPR",
+      "page": 11,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "2037",
+      "label": "Year the basic U.S. patent on TRIKAFTA/KAFTRIO expires",
+      "category": "rivals",
+      "phrase": "TRIKAFTA/KAFTRIO 2037 2037",
+      "page": 13,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "ToolGen",
+      "label": "ToolGen suing in U.S., U.K. and Netherlands over CASGEVY manufacturing",
+      "category": "risk",
+      "phrase": "engaged in patent litigation against ToolGen",
+      "page": 14,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "6,400",
+      "label": "Employees at December 31, 2025, about 5,200 of them in the U.S.",
+      "category": "tech",
+      "phrase": "we had approximately 6,400 employees",
+      "page": 21,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "CF",
+      "label": "Substantially all product revenue comes from cystic fibrosis medicines",
+      "category": "risk",
+      "phrase": "Substantially all our net product revenues have been derived",
+      "page": 25,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Colorado",
+      "label": "Colorado drug affordability board put TRIKAFTA under review in 2023",
+      "category": "risk",
+      "phrase": "the Colorado PDAB selected five drugs for an affordability review",
+      "page": 26,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Russia",
+      "label": "Copy product infringing Vertex patents is on sale in Russia",
+      "category": "rivals",
+      "phrase": "a copy product that infringes our patents has been made available",
+      "page": 30,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "China",
+      "label": "Parts of the supply chain depend on China-based suppliers",
+      "category": "risk",
+      "phrase": "we depend on China-based suppliers for portions of our supply chain",
+      "page": 32,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "348,000",
+      "label": "Square feet of labs and offices in Leiden II, due to open late 2026",
+      "category": "tech",
+      "phrase": "which will include approximately 348,000 square feet of office and laboratory space",
+      "page": 41,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$12.0B",
+      "label": "2025 total revenue, up from $11.0B in 2024",
+      "category": "capital",
+      "phrase": "our total revenues increased to $12.0 billion",
+      "page": 44,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$12.3B",
+      "label": "Cash, cash equivalents and marketable securities at end of 2025",
+      "category": "capital",
+      "phrase": "marketable securities increased to $12.3 billion",
+      "page": 44,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$115.8M",
+      "label": "2025 CASGEVY revenue, from 64 patients infused",
+      "category": "products",
+      "phrase": "we recorded $115.8 million of CASGEVY product revenues",
+      "page": 45,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$10,312.7M",
+      "label": "2025 TRIKAFTA/KAFTRIO revenue, up 1% on 2024",
+      "category": "products",
+      "phrase": "TRIKAFTA/KAFTRIO $10,312.7 1% $10,238.6 14% $8,944.7",
+      "page": 49,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$59.6M",
+      "label": "JOURNAVX revenue in its first year on the market",
+      "category": "products",
+      "phrase": "$115.8 million from CASGEVY and $59.6 million from JOURNAVX",
+      "page": 50,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+13%",
+      "label": "Rise in 2025 U.S. revenue to $7,548.6M; ex-U.S. up 3%",
+      "category": "products",
+      "phrase": "Our U.S. total revenues increased 13% in 2025",
+      "page": 50,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "8%",
+      "label": "Royalty Pharma claims ALYFTREK royalty is ~8%, not Vertex's 4%, in arbitration",
+      "category": "risk",
+      "phrase": "alleging the royalty burden on ALYFTREK is approximately 8%",
+      "page": 50,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$3,909.5M",
+      "label": "2025 research and development expenses, up 8%",
+      "category": "tech",
+      "phrase": "Total research and development expenses $3,909.5 8% $3,630.3 15% $3,162.9",
+      "page": 51,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$379.0M",
+      "label": "Write-off of VX-264 type 1 diabetes program after failed trial",
+      "category": "risk",
+      "phrase": "we recorded a full intangible asset impairment charge of $379.0 million",
+      "page": 53,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$3.6B",
+      "label": "Operating cash flow in 2025, against an outflow of $492.6M in 2024",
+      "category": "capital",
+      "phrase": "Cash provided by operating activities was $3.6 billion in 2025",
+      "page": 54,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "130,000",
+      "label": "Square feet of the Lonza-run T1D cell therapy plant in New Hampshire",
+      "category": "tech",
+      "phrase": "build a 130,000 square foot dedicated new facility operated by Lonza",
+      "page": 56,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$15.32",
+      "label": "2025 diluted earnings per share, after a $2.08 loss per share in 2024",
+      "category": "capital",
+      "phrase": "Diluted $15.32 $(2.08) $13.89",
+      "page": "F-3",
+      "section": "16",
+      "kind": "pos"
+    },
+    {
+      "value": "22%",
+      "label": "Share of 2025 gross product revenue from McKesson, down from 26%",
+      "category": "risk",
+      "phrase": "McKesson Corporation 22% 26% 26% 19% 17%",
+      "page": "F-48",
+      "section": "16",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "TRIKAFTA",
+    "KAFTRIO",
+    "ALYFTREK",
+    "SYMDEKO",
+    "SYMKEVI",
+    "ORKAMBI",
+    "KALYDECO",
+    "CASGEVY",
+    "JOURNAVX",
+    "povetacicept",
+    "inaxaplin",
+    "suzetrigine",
+    "zimislecel",
+    "VX-522",
+    "VX-670",
+    "VX-407",
+    "VX-828",
+    "VX-581",
+    "VX-993",
+    "VX-264"
+  ],
+  "technologies": [
+    "CRISPR/Cas9",
+    "mRNA",
+    "NaV1.8",
+    "NaV1.7",
+    "CFTR modulators",
+    "gene-editing",
+    "islet cell therapy",
+    "cGMP"
+  ],
+  "brief": [
+    "Vertex reported 2025 total revenue of $12.0 billion, up from $11.0 billion in 2024, with TRIKAFTA/KAFTRIO contributing $10,312.7 million. Diluted earnings per share were $15.32, after a loss of $2.08 per share in 2024.",
+    "Among newer products, CASGEVY brought in $115.8 million and JOURNAVX $59.6 million in its first year. Research and development expenses rose 8% to $3,909.5 million, and the company wrote off $379.0 million on the VX-264 program. Cash and marketable securities stood at $12.3 billion."
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "findings": [
+    {
+      "value": "$44,556M",
+      "label": "2025 revenues, up 4% from $42,879M in 2024 (organic growth 2%)",
+      "category": "capital",
+      "phrase": "Revenues 44,556 42,879 4",
+      "page": 20,
+      "section": "1C",
+      "kind": "pos"
+    },
+    {
+      "value": "$17.74",
+      "label": "2025 diluted EPS, up from $16.53 in 2024",
+      "category": "capital",
+      "phrase": "Diluted earnings per share 17.74 16.53 15.45",
+      "page": 55,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$6,337M",
+      "label": "2025 free cash flow, down from $7,324M in 2024",
+      "category": "capital",
+      "phrase": "Free cash flow (non-GAAP measure) 6,337 7,324",
+      "page": 23,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "$9,852M",
+      "label": "Cash and cash equivalents at end of 2025, up from $4,009M",
+      "category": "capital",
+      "phrase": "Cash and cash equivalents 9,852 4,009",
+      "page": 33,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$39.38B",
+      "label": "Outstanding indebtedness at December 31, 2025",
+      "category": "capital",
+      "phrase": "approximately $39.38 billion in outstanding indebtedness",
+      "page": 17,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.80B",
+      "label": "Senior notes issued in the first quarter of 2026",
+      "category": "capital",
+      "phrase": "the company issued $3.80 billion of senior notes",
+      "page": 24,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.00B",
+      "label": "Shares bought back early in Q1 2026 (4.9 million shares)",
+      "category": "capital",
+      "phrase": "the company repurchased $3.00 billion (4.9 million shares)",
+      "page": 19,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.8B–$2.0B",
+      "label": "Expected 2026 capital spending, net of disposals",
+      "category": "capital",
+      "phrase": "will be between $1.8 billion and $2.0 billion",
+      "page": 23,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "−11%",
+      "label": "2025 Analytical Instruments segment income, $1,736M vs $1,955M",
+      "category": "capital",
+      "phrase": "Segment income 1,736 1,955 (11)",
+      "page": 21,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "$223M",
+      "label": "Accrual for product liability and injury matters (range $218M-$376M)",
+      "category": "risk",
+      "phrase": "The company’s accrual for these matters totaled $223 million",
+      "page": 52,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$86M",
+      "label": "Accrued environmental liabilities at end of 2025",
+      "category": "risk",
+      "phrase": "Accrued liabilities for environmental matters totaled $86 million",
+      "page": 6,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.10B",
+      "label": "Goodwill of filtration unit whose fair value is not well above book",
+      "category": "risk",
+      "phrase": "had $2.10 billion of goodwill",
+      "page": 27,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "China",
+      "label": "2025 sales declined in China while other regions grew",
+      "category": "risk",
+      "phrase": "sales grew in North America, Europe and Asia-Pacific, but declined in China",
+      "page": 20,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "shutdown",
+      "label": "October 2025 US federal shutdown cited as a risk to customer spending",
+      "category": "risk",
+      "phrase": "the federal government entered a shutdown",
+      "page": 10,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.93B",
+      "label": "Equity hit from a 10% fall in functional currencies against the dollar",
+      "category": "risk",
+      "phrase": "reduction of shareholders’ equity of approximately $2.93 billion",
+      "page": 28,
+      "section": "7A",
+      "kind": "neg"
+    },
+    {
+      "value": "$250M",
+      "label": "Further restructuring charges expected, mainly in 2026",
+      "category": "risk",
+      "phrase": "additional charges of approximately $250 million",
+      "page": 54,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$8.875B",
+      "label": "Cash price of pending Clario acquisition, expected by mid-2026",
+      "category": "stakes",
+      "phrase": "acquire Clario Holdings, Inc. for approximately $8.875 billion",
+      "page": 66,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3,944M",
+      "label": "Cash paid for Solventum's filtration and separation business, Sep 2025",
+      "category": "stakes",
+      "phrase": "Cash paid 3,944",
+      "page": 66,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "60%",
+      "label": "Stake in consolidated subsidiary PPD-SNBL K.K.; 40% held by a partner",
+      "category": "stakes",
+      "phrase": "The company owns 60% of its consolidated subsidiary PPD-SNBL K.K.",
+      "page": 38,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,397M",
+      "label": "2025 research and development expenses",
+      "category": "tech",
+      "phrase": "Research and development expenses 1,397 1,390 1,337",
+      "page": 34,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.52B",
+      "label": "2025 spending on property, plant and equipment for capacity",
+      "category": "tech",
+      "phrase": "$1.52 billion for the purchase of property, plant and equipment",
+      "page": 23,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "sterile",
+      "label": "Acquired a sterile fill-finish and packaging plant for US capacity in 2025",
+      "category": "tech",
+      "phrase": "a sterile fill finishing and packaging facility",
+      "page": 67,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$3,200M",
+      "label": "2025 BioProduction revenue, up from $2,652M in 2024",
+      "category": "products",
+      "phrase": "BioProduction 3,200 2,652 2,923",
+      "page": 53,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$27.92B",
+      "label": "Remaining performance obligations at end of 2025, 52% due within a year",
+      "category": "products",
+      "phrase": "open customer contracts as of December 31, 2025 was $27.92 billion",
+      "page": 45,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$22,240M",
+      "label": "2025 revenue from US customers, about half of the total",
+      "category": "products",
+      "phrase": "United States 22,240 21,755 22,013",
+      "page": 65,
+      "section": "8",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Thermo Scientific",
+    "Applied Biosystems",
+    "Invitrogen",
+    "Fisher Scientific",
+    "Unity Lab Services",
+    "Patheon",
+    "PPD"
+  ],
+  "technologies": [
+    "electron microscopy",
+    "chromatography and mass spectrometry",
+    "next-generation proteomics",
+    "AI",
+    "machine learning",
+    "Practical Process Improvement (PPI) Business System"
+  ],
+  "brief": [
+    "Thermo Fisher reported 2025 revenues of $44,556 million, up 4% from $42,879 million in 2024, with organic growth of 2%. Diluted EPS was $17.74 against $16.53, and free cash flow was $6,337 million, down from $7,324 million.",
+    "Indebtedness stood at $39.38 billion at December 31, 2025. The company paid $3,944 million for Solventum's filtration and separation business and has agreed to buy Clario for $8.875 billion in cash. Analytical Instruments segment income fell 11%."
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "findings": [
+    {
+      "value": "1,576,000",
+      "label": "Full- and part-time employees at 31 Dec 2025",
+      "category": "products",
+      "phrase": "we employed approximately 1,576,000 full-time and part-time employees",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "SEARCH",
+      "label": "Web search engines and social networks listed among competitor types",
+      "category": "rivals",
+      "phrase": "web search engines, comparison shopping websites, social networks",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "10",
+      "label": "Ten groups of competitors listed, from retailers to healthcare",
+      "category": "rivals",
+      "phrase": "Our current and potential competitors include: (1) physical",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "CHINA",
+      "label": "China-based sellers are a significant part of seller and ad revenue",
+      "category": "risk",
+      "phrase": "because China-based sellers account for significant portions of our third-party seller services",
+      "page": 8,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "LIMITED",
+      "label": "Limited group of suppliers for semiconductors, including AI GPUs",
+      "category": "tech",
+      "phrase": "we rely on a limited group of suppliers for semiconductor products",
+      "page": 12,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "474,128",
+      "label": "Thousand sq ft leased for fulfillment and data centers, North America",
+      "category": "tech",
+      "phrase": "Fulfillment, data centers, and other 474,128 45,803 North America",
+      "page": 18,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "615",
+      "label": "North America physical stores at 31 Dec 2025",
+      "category": "products",
+      "phrase": "This includes 615 North America and 8 International stores",
+      "page": 18,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$123.0B",
+      "label": "Cash, equivalents and marketable securities at end of 2025",
+      "category": "capital",
+      "phrase": "$101.2 billion and $123.0 billion as of December 31, 2024 and 2025",
+      "page": 22,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$139.5B",
+      "label": "2025 operating cash flow, up from $115.9B in 2024",
+      "category": "capital",
+      "phrase": "operating activities was $115.9 billion and $139.5 billion in 2024 and 2025",
+      "page": 22,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$128.3B",
+      "label": "2025 cash capital expenditures, up from $77.7B; set to rise in 2026",
+      "category": "capital",
+      "phrase": "Cash capital expenditures were $77.7 billion, and $128.3 billion",
+      "page": 23,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.7B",
+      "label": "Invested in Anthropic convertible notes in 2025",
+      "category": "stakes",
+      "phrase": "including $2.7 billion we invested in 2025",
+      "page": 23,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$716,924M",
+      "label": "2025 net sales, up 12% on 2024",
+      "category": "capital",
+      "phrase": "Consolidated 637,959 716,924",
+      "page": 24,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+20%",
+      "label": "AWS sales growth in 2025",
+      "category": "products",
+      "phrase": "AWS sales increased 20% in 2025, compared to the prior year",
+      "page": 25,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.6B",
+      "label": "Other operating expense in 2025, mainly the FTC lawsuit settlement",
+      "category": "risk",
+      "phrase": "Other operating expense (income), net was $763 million and $4.6 billion",
+      "page": 27,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$80.0B",
+      "label": "2025 operating income, up from $68.6B in 2024",
+      "category": "capital",
+      "phrase": "Operating income was $68.6 billion and $80.0 billion for 2024 and 2025",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.7B",
+      "label": "Estimated severance costs in 2025 for planned role eliminations",
+      "category": "capital",
+      "phrase": "of estimated severance costs primarily related to planned role eliminations",
+      "page": 27,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$65.6B",
+      "label": "Long-term debt at end of 2025, up from $52.6B",
+      "category": "capital",
+      "phrase": "Our long-term debt was $52.6 billion and $65.6 billion",
+      "page": 27,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$15.2B",
+      "label": "2025 other income, mainly from the Anthropic stake revaluation",
+      "category": "stakes",
+      "phrase": "The net gain of $15.2 billion in 2025 is primarily from",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$11,194M",
+      "label": "2025 free cash flow, down from $38,219M in 2024",
+      "category": "capital",
+      "phrase": "Free cash flow 38,219 11,194",
+      "page": 28,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$178.5B",
+      "label": "Top of Q1 2026 net sales guidance ($173.5B to $178.5B)",
+      "category": "capital",
+      "phrase": "Net sales are expected to be between $173.5 billion and $178.5 billion",
+      "page": 30,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1B",
+      "label": "Higher year-on-year Amazon Leo satellite costs in Q1 2026 guidance",
+      "category": "tech",
+      "phrase": "approximately $1 billion of higher year-over-year Amazon Leo costs",
+      "page": 30,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$69.1B",
+      "label": "Value of equity, warrant and convertible investments, mostly Anthropic",
+      "category": "stakes",
+      "phrase": "in public and private companies was $69.1 billion",
+      "page": 32,
+      "section": "7A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$525M",
+      "label": "Jury damages awarded to Kove over S3 and DynamoDB patents, under appeal",
+      "category": "risk",
+      "phrase": "awarded Kove $525 million in damages",
+      "page": 60,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "€752M",
+      "label": "Italian competition fine as reduced by the TAR, appealed",
+      "category": "risk",
+      "phrase": "affirmed the ICA's decision but reduced the fine to €752 million",
+      "page": 61,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$68,635M",
+      "label": "2025 advertising services sales, up from $56,214M",
+      "category": "products",
+      "phrase": "Advertising services (4) 46,906 56,214 68,635",
+      "page": 69,
+      "section": "3",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Amazon Prime",
+    "Alexa",
+    "Kindle",
+    "Fire tablet",
+    "Fire TV",
+    "Echo",
+    "Ring",
+    "Blink",
+    "eero",
+    "Twitch",
+    "AWS",
+    "Amazon Leo",
+    "Amazon S3",
+    "DynamoDB",
+    "AWS Nitro System",
+    "Prime Video",
+    "Amazon EMR",
+    "Amazon EC2",
+    "Amazon EBS",
+    "Amazon FSx for Lustre",
+    "Amazon Photos",
+    "Amazon Connect",
+    "Just Walk Out",
+    "A-to-z Guarantee",
+    "Amazon Career Choice"
+  ],
+  "technologies": [
+    "artificial intelligence",
+    "machine learning",
+    "graphics processing units",
+    "satellite network for global broadband service",
+    "autonomous vehicles for ride-hailing services",
+    "digital rights management technology",
+    "AWS Nitro System"
+  ],
+  "brief": [
+    "Amazon's 2025 net sales were $716,924M, up 12%, with AWS growing 20% and operating income of $80.0B. Cash capital expenditures rose to $128.3B from $77.7B, and free cash flow fell to $11,194M from $38,219M.",
+    "Other income of $15.2B came mainly from revaluing the Anthropic stake, and investments of this kind were valued at $69.1B. The report also records a $4.6B expense tied mainly to the FTC lawsuit settlement and $2.7B of estimated severance costs."
+  ]
+}

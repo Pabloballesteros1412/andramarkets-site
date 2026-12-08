@@ -1,0 +1,280 @@
+{
+  "findings": [
+    {
+      "value": "$221.8B",
+      "label": "Market value of voting shares held by non-affiliates, 30 June 2025",
+      "category": "capital",
+      "phrase": "was approximately $221.8 billion based on the closing sale price",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "686,614,005",
+      "label": "Common shares outstanding on 30 January 2026",
+      "category": "capital",
+      "phrase": "there were 686,614,005 common shares of the registrant outstanding",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,670B",
+      "label": "Worldwide billed business on American Express-issued cards in 2025",
+      "category": "products",
+      "phrase": "American Express cards issued by us) was $1,670 billion",
+      "page": 2,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "Center",
+      "label": "Expense management software company acquired in 2025",
+      "category": "stakes",
+      "phrase": "through our 2025 acquisition of Center, an expense management software company",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "13%",
+      "label": "Share of worldwide billed business on the Delta cobrand portfolio",
+      "category": "risk",
+      "phrase": "approximately 13 percent of worldwide billed business",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "fourth",
+      "label": "Rank among general-purpose card networks by purchase volume",
+      "category": "rivals",
+      "phrase": "We are the fourth largest general-purpose card network globally",
+      "page": 9,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Capital One",
+      "label": "Owner of rival networks Discover and Diners Club International",
+      "category": "rivals",
+      "phrase": "the last two of which are owned by Capital One",
+      "page": 9,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$76B",
+      "label": "Cross-jurisdictional activity at end-2025; $75B trailing average means Category II",
+      "category": "risk",
+      "phrase": "Our cross-jurisdictional activity was $76 billion as of December 31, 2025",
+      "page": 12,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "Visa",
+      "label": "Visa and Mastercard are larger than Amex in most countries by purchase volume",
+      "category": "rivals",
+      "phrase": "We believe Visa and Mastercard are larger than we are",
+      "page": 23,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "26%",
+      "label": "Share of 2025 worldwide billed business from all cobrand portfolios",
+      "category": "risk",
+      "phrase": "approximately 26 percent of our worldwide billed business for the year",
+      "page": 24,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "Amazon",
+      "label": "Amazon and Lowe's small business cobrand portfolios moved to held for sale",
+      "category": "risk",
+      "phrase": "such as our Amazon and Lowe’s small business cobrand portfolios",
+      "page": 24,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "49%",
+      "label": "Ownership interest in the 2.2 million sq ft Manhattan headquarters building",
+      "category": "stakes",
+      "phrase": "We have an approximately 49 percent ownership interest in the building",
+      "page": 39,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$15.38",
+      "label": "2025 diluted earnings per share, up from $14.01",
+      "category": "capital",
+      "phrase": "Earnings per common share — diluted (b) 15.38 14.01 11.21",
+      "page": 43,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$10.8B",
+      "label": "2025 net income, up from $10.1B in 2024",
+      "category": "capital",
+      "phrase": "Net income for the year was $10.8 billion",
+      "page": 44,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+10%",
+      "label": "Growth in 2025 revenues net of interest expense, to $72.2B",
+      "category": "capital",
+      "phrase": "Total revenues net of interest expense increased 10 percent",
+      "page": 44,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+14%",
+      "label": "International Card Services billed business growth in 2025",
+      "category": "products",
+      "phrase": "International Card Services billed business grew 14 percent",
+      "page": 44,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "Swisscard",
+      "label": "Partner's stake in Swiss joint venture bought on 12 Jan 2026; now wholly owned",
+      "category": "stakes",
+      "phrase": "we acquired our partner’s interest in our Switzerland joint venture",
+      "page": 57,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "−10%",
+      "label": "Global Merchant and Network Services pretax income change in 2025",
+      "category": "products",
+      "phrase": "Pretax segment income 3,968 4,398 3,656 (430) (10) 742 20",
+      "page": 60,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$7.6B",
+      "label": "Capital returned in 2025: $5.3B buybacks and $2.3B dividends",
+      "category": "capital",
+      "phrase": "we returned $7.6 billion to our shareholders",
+      "page": 63,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "+16%",
+      "label": "Planned rise in quarterly dividend from Q1 2026, 82 to 95 cents",
+      "category": "capital",
+      "phrase": "by approximately 16 percent, from 82 cents to 95 cents per share",
+      "page": 63,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$18,428M",
+      "label": "Net cash from operating activities in 2025",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 18,428 14,050 18,559",
+      "page": 95,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$6,114M",
+      "label": "Long-term debt maturing in 2026",
+      "category": "capital",
+      "phrase": "6,114 12,078 8,120 7,763 3,400 19,151 56,626",
+      "page": 123,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$746M",
+      "label": "Sum the Kabbage wind-down estate seeks to recover in fraudulent-transfer suit",
+      "category": "risk",
+      "phrase": "seeking to recover up to approximately $746 million",
+      "page": 129,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$2,986M",
+      "label": "2025 data processing and equipment expense",
+      "category": "tech",
+      "phrase": "Data processing and equipment 2,986 2,888 2,805",
+      "page": 141,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$185M",
+      "label": "Extra U.S. tax the IRS proposes for 2017-2018 over transfer pricing",
+      "category": "risk",
+      "phrase": "additional estimated U.S. federal income tax payment of approximately $185 million",
+      "page": 144,
+      "section": "8",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [
+    "Visa",
+    "China UnionPay",
+    "Mastercard",
+    "JCB",
+    "Discover",
+    "Diners Club International",
+    "Capital One",
+    "Alipay",
+    "PayPal",
+    "Shop Pay",
+    "National Payments Corporation of India"
+  ],
+  "products": [
+    "Membership Rewards",
+    "Amex Offers",
+    "Amex Travel App",
+    "Platinum",
+    "Business Platinum",
+    "Resy",
+    "Tock",
+    "Rooam",
+    "OptBlue",
+    "Shop Small",
+    "Small Business Saturday",
+    "Fine Hotels and Resorts",
+    "Pay with Points",
+    "Pay Over Time",
+    "Plan It",
+    "Expanded Buying Power",
+    "Travelers Cheque",
+    "Amex Ventures",
+    "Center"
+  ],
+  "technologies": [
+    "generative artificial intelligence (AI)",
+    "agentic commerce",
+    "tokenization",
+    "blockchain",
+    "stablecoins",
+    "open banking",
+    "real-time settlement",
+    "Technology Risk and Information Security (TRIS)",
+    "Cyber Crisis Response Plan",
+    "EMV",
+    "quantum computing"
+  ],
+  "brief": [
+    "American Express earned $10.8B in 2025, or $15.38 per diluted share, on revenues up 10% to $72.2B. Billed business on its own cards reached $1,670B, and it returned $7.6B to shareholders.",
+    "Cobrand portfolios made 26% of billed business, with Delta alone at 13%. The report notes that Visa and Mastercard are larger in most countries, that a Kabbage estate seeks to recover $746M, and that the IRS proposes $185M of extra tax over transfer pricing."
+  ]
+}

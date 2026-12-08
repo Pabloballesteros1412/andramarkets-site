@@ -1,0 +1,274 @@
+{
+  "findings": [
+    {
+      "value": "$331,839M",
+      "label": "FY2026 revenue, up 18% from $281,724M",
+      "category": "capital",
+      "phrase": "Revenue 331,839 281,724 18%",
+      "page": 37,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$133,749M",
+      "label": "FY2026 net income, up 31% on a year earlier",
+      "category": "capital",
+      "phrase": "Net income 133,749 101,832 31%",
+      "page": 37,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$17.95",
+      "label": "FY2026 diluted earnings per share, up 32% from $13.64",
+      "category": "capital",
+      "phrase": "Diluted earnings per share 17.95 13.64 32%",
+      "page": 37,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "66%",
+      "label": "Microsoft Cloud gross margin, lower on AI infrastructure spending",
+      "category": "capital",
+      "phrase": "Microsoft Cloud gross margin percentage decreased to 66%",
+      "page": 37,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$182.9B",
+      "label": "FY2026 cash from operations, up $46.8B",
+      "category": "capital",
+      "phrase": "Cash from operations increased $46.8 billion to $182.9 billion",
+      "page": 43,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$115,948M",
+      "label": "FY2026 additions to property and equipment, up from $64,551M",
+      "category": "capital",
+      "phrase": "Additions to property and equipment (115,948 (64,551 (44,477",
+      "page": 53,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$16.7B",
+      "label": "FY2026 share repurchases (36 million shares)",
+      "category": "capital",
+      "phrase": "common stock for $16.7 billion and $13.0 billion, respectively",
+      "page": 44,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9,250M",
+      "label": "Long-term debt principal due in fiscal 2027, of $46,136M total",
+      "category": "capital",
+      "phrase": "Principal payments 9,250 36,886 46,136",
+      "page": 44,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$214.4B",
+      "label": "FY2026 Microsoft Cloud revenue, up 27%",
+      "category": "products",
+      "phrase": "Microsoft Cloud revenue increased 27% to $214.4 billion.",
+      "page": 34,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$678B",
+      "label": "Commercial remaining performance obligation, up 84%",
+      "category": "products",
+      "phrase": "Commercial remaining performance obligation increased 84% to $678 billion.",
+      "page": 34,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+41%",
+      "label": "FY2026 growth in Azure and other cloud services revenue",
+      "category": "products",
+      "phrase": "Azure and other cloud services revenue grew 41% driven by demand",
+      "page": 39,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+6%",
+      "label": "Growth in Microsoft 365 Commercial paid seats in FY2026",
+      "category": "products",
+      "phrase": "Microsoft 365 Commercial seats grew 6% driven by small and medium businesses",
+      "page": 38,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−29%",
+      "label": "FY2026 change in XBOX hardware revenue on fewer consoles sold",
+      "category": "products",
+      "phrase": "XBOX hardware revenue decreased 29% driven by lower volume of consoles sold.",
+      "page": 39,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "25%",
+      "label": "Approximate as-converted stake in OpenAI, held under the equity method",
+      "category": "stakes",
+      "phrase": "represents an approximate 25% interest on an as-converted basis",
+      "page": 60,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$24.1B",
+      "label": "FY2026 revenue from commercial arrangements with OpenAI",
+      "category": "stakes",
+      "phrase": "inclusive of revenue-sharing payments, of $24.1 billion",
+      "page": 60,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$13.0B",
+      "label": "Total funding commitments to OpenAI, $11.9B funded by June 30, 2026",
+      "category": "stakes",
+      "phrase": "We have made total funding commitments of $13.0 billion",
+      "page": 60,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$6.5B",
+      "label": "FY2026 net gains from OpenAI investments, mainly a dilution gain",
+      "category": "stakes",
+      "phrase": "Other income (expense), net included $6.5 billion of net gains",
+      "page": 41,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$28.9B",
+      "label": "Additional tax the IRS seeks for 2004-2013, plus penalties and interest",
+      "category": "risk",
+      "phrase": "the IRS is seeking an additional tax payment of $28.9 billion",
+      "page": 42,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$400M",
+      "label": "Reasonably possible legal losses beyond the $553M accrued",
+      "category": "risk",
+      "phrase": "could reach approximately $400 million in aggregate beyond recorded amounts",
+      "page": 79,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "GDPR",
+      "label": "Irish regulator fined LinkedIn over targeted ads; LinkedIn appealed",
+      "category": "risk",
+      "phrase": "provided LinkedIn with a final decision alleging GDPR violations",
+      "page": 79,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "81%",
+      "label": "Share of FY2026 foreign pre-tax income generated by the Ireland center",
+      "category": "risk",
+      "phrase": "generated 81%, 81%, and 83%, respectively, of our foreign income",
+      "page": 75,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$329.1B",
+      "label": "Leases not yet commenced, mainly datacenters, starting FY2027 to FY2033",
+      "category": "tech",
+      "phrase": "that had not yet commenced of $329.1 billion",
+      "page": 78,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$34.6B",
+      "label": "Committed for construction of new buildings, mainly datacenters",
+      "category": "tech",
+      "phrase": "we have committed $34.6 billion for the construction of new buildings",
+      "page": 69,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$35,562M",
+      "label": "FY2026 research and development expense, up 9%",
+      "category": "tech",
+      "phrase": "Research and development 35,562 32,488 9%",
+      "page": 40,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "hyperscalers",
+      "label": "AI offerings compete with hyperscalers and frontier model providers",
+      "category": "rivals",
+      "phrase": "Our AI offerings compete with AI products from hyperscalers, open-source offerings,",
+      "page": 15,
+      "section": "1A",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Azure",
+    "Azure AI Foundry",
+    "Microsoft 365 Copilot",
+    "Microsoft 365 Commercial",
+    "Microsoft 365 Consumer",
+    "Microsoft Teams",
+    "LinkedIn",
+    "Dynamics 365",
+    "Power BI",
+    "Power Apps",
+    "Power Automate",
+    "GitHub",
+    "SQL Server",
+    "Windows Server",
+    "Visual Studio",
+    "Windows",
+    "Surface",
+    "Copilot+ PCs",
+    "XBOX Game Pass",
+    "XBOX Cloud Gaming",
+    "Bing",
+    "Microsoft Edge",
+    "Copilot",
+    "Microsoft Defender for Endpoint",
+    "Office 365"
+  ],
+  "technologies": [
+    "custom-built silicon",
+    "graphics processing units",
+    "infrastructure-as-a-service",
+    "platform-as-a-service",
+    "software-as-a-service",
+    "agentic computing",
+    "Linux",
+    "Unix",
+    "Internet of Things",
+    "Secure Future Initiative",
+    "Security Development Lifecycle"
+  ],
+  "brief": [
+    "Microsoft's fiscal 2026 revenue was $331,839M, up 18%, with net income up 31% to $133,749M. Microsoft Cloud revenue grew 27% to $214.4B, and Azure and other cloud services 41%.",
+    "Additions to property and equipment rose to $115,948M from $64,551M, and Cloud gross margin fell to 66% on AI infrastructure. Revenue from OpenAI arrangements was $24.1B, and the commercial backlog grew 84% to $678B. The IRS seeks $28.9B of additional tax for 2004-2013."
+  ]
+}

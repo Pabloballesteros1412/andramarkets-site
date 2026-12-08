@@ -1,0 +1,233 @@
+{
+  "findings": [
+    {
+      "value": "4,106M",
+      "label": "Shares outstanding at 30 Sep 2026 (4,106,325,903)",
+      "category": "stakes",
+      "phrase": "there were 4,106,325,903 shares of the registrant’s common stock",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.87",
+      "label": "Q3 2026 diluted EPS, against $0.59 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted 0.87 0.59 2.90 1.97",
+      "page": 3,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$602,158K",
+      "label": "Capital work-in-progress at 30 Sep 2026, up from $285,010K at end-2025",
+      "category": "tech",
+      "phrase": "Capital work-in-progress 602,158 285,010",
+      "page": 12,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$587M",
+      "label": "Purchase price of a business acquired for cash in March 2026",
+      "category": "stakes",
+      "phrase": "a total purchase price of approximately $587 million",
+      "page": 13,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "WBD",
+      "label": "Warner Bros. Discovery ended its merger deal with Netflix to join Paramount Skydance",
+      "category": "stakes",
+      "phrase": "WBD provided notice to the Company that it had terminated",
+      "page": 13,
+      "section": "",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.8B",
+      "label": "Termination fee paid to Netflix after the WBD deal ended, booked in Q1 2026",
+      "category": "stakes",
+      "phrase": "paid a $2.8 billion termination fee owed to Netflix",
+      "page": 13,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$15,132M",
+      "label": "Outstanding senior notes at 30 Sep 2026, up from $14,463M at end-2025",
+      "category": "capital",
+      "phrase": "the Company had aggregate outstanding notes of $15,132 million",
+      "page": 14,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$25.2B",
+      "label": "Total content obligations at 30 Sep 2026, $19.6B of them off the balance sheet",
+      "category": "capital",
+      "phrase": "the Company had $25.2 billion of obligations comprised of",
+      "page": 20,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.7B",
+      "label": "Stock bought back in the first nine months of 2026 (130.3M shares)",
+      "category": "capital",
+      "phrase": "repurchased 63,917,979 and 130,349,765 shares of common stock",
+      "page": 22,
+      "section": "II.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "34.6%",
+      "label": "Q3 2026 operating margin, against 28.2% a year earlier",
+      "category": "capital",
+      "phrase": "Operating margin 34.6 28.2 6.4",
+      "page": 27,
+      "section": "II.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+44%",
+      "label": "Q3 2026 net income ($3,664M), up on a year earlier",
+      "category": "capital",
+      "phrase": "Net income 3,663,927 2,546,916 1,117,011 44",
+      "page": 27,
+      "section": "II.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1–$37",
+      "label": "Monthly price range of streaming plans worldwide, in US dollar terms",
+      "category": "products",
+      "phrase": "the U.S. dollar equivalent of $1 to $37 per month",
+      "page": 28,
+      "section": "II.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+12%",
+      "label": "Q3 2026 revenue growth, to $12,874M",
+      "category": "capital",
+      "phrase": "Revenues for the three months ended September 30, 2026 increased 12%",
+      "page": 28,
+      "section": "II.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+$256M",
+      "label": "Rise in Q3 2026 advertising revenue on a year earlier",
+      "category": "products",
+      "phrase": "an increase of $256 million in advertising revenue",
+      "page": 28,
+      "section": "II.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+17%",
+      "label": "Q3 2026 Latin America revenue growth, the fastest of the four regions",
+      "category": "products",
+      "phrase": "Latin America (LATAM) 1,602,603 1,370,913 231,690 17",
+      "page": 28,
+      "section": "II.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+19%",
+      "label": "Nine-month 2026 Latin America revenue growth, to $4,684M",
+      "category": "products",
+      "phrase": "Latin America (LATAM) 4,683,951 3,939,582 744,369 19",
+      "page": 29,
+      "section": "II.2",
+      "kind": "pos"
+    },
+    {
+      "value": "OPEN CONNECT",
+      "label": "Netflix's own content delivery network for streaming",
+      "category": "tech",
+      "phrase": "We have built our own Open Connect network",
+      "page": 30,
+      "section": "II.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+21%",
+      "label": "Q3 2026 technology and development spending, to $1,033M",
+      "category": "tech",
+      "phrase": "Technology and development 1,033,142 853,584 179,558 21",
+      "page": 31,
+      "section": "II.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1–4B",
+      "label": "Estimated unrecorded payments for unknown future titles over three years",
+      "category": "risk",
+      "phrase": "approximately $1 billion to $4 billion over the next three years",
+      "page": 35,
+      "section": "II.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$10,196M",
+      "label": "Operating cash flow, first nine months of 2026, up 27%",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 10,196,296 8,037,631 2,158,665 27",
+      "page": 36,
+      "section": "II.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$729M",
+      "label": "Payments in 2026 on non-income tax assessments in Brazil for prior periods",
+      "category": "risk",
+      "phrase": "$729 million of non-routine payments made in connection",
+      "page": 36,
+      "section": "II.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+$245M",
+      "label": "Rise in nine-month 2026 spending on property and equipment",
+      "category": "tech",
+      "phrase": "purchases of property and equipment increased $245 million",
+      "page": 36,
+      "section": "II.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$24M",
+      "label": "Added yearly interest expense from a 1% rise in SOFR on swapped debt",
+      "category": "risk",
+      "phrase": "would increase our annual interest expense by approximately $24 million",
+      "page": 38,
+      "section": "II.3",
+      "kind": "neutral"
+    },
+    {
+      "value": "57%",
+      "label": "Share of nine-month 2026 revenue in currencies other than the US dollar",
+      "category": "risk",
+      "phrase": "accounted for 57% of revenue and 30% of operating expenses",
+      "page": 38,
+      "section": "II.3",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Netflix",
+    "HBO Max",
+    "HBO"
+  ],
+  "technologies": [
+    "Open Connect"
+  ],
+  "brief": [
+    "Netflix's third-quarter 2026 revenue grew 12% to $12,874M, with an operating margin of 34.6% and net income up 44%. The company bought back $10.7B of stock in nine months.",
+    "Warner Bros. Discovery ended its merger deal with Netflix to join Paramount Skydance, and Netflix received a $2.8B termination fee. Content obligations stand at $25.2B, and the company paid $729M on Brazilian non-income tax assessments."
+  ]
+}

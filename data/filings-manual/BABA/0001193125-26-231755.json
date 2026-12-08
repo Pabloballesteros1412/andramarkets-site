@@ -1,0 +1,283 @@
+{
+  "findings": [
+    {
+      "value": "40%",
+      "label": "Cloud external revenue growth in the March 2026 quarter; AI products 30% of it",
+      "category": "products",
+      "phrase": "external revenue growth accelerated to 40% in the final quarter",
+      "page": "ii",
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "NVIDIA",
+      "label": "US export limits on advanced Nvidia chips restrict Alibaba's access to AI compute",
+      "category": "risk",
+      "phrase": "restrictions on advanced computing chips of Nvidia",
+      "page": 27,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "6%",
+      "label": "Maximum EU Digital Services Act fine over AliExpress, as share of worldwide turnover",
+      "category": "risk",
+      "phrase": "is up to 6% of the total worldwide annual turnover",
+      "page": 31,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "JD.COM",
+      "label": "JD.com antitrust suit over alleged exclusive arrangements; proceedings now concluded",
+      "category": "rivals",
+      "phrase": "another e-commerce player in China has brought suit against us",
+      "page": 41,
+      "section": "3",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.2B",
+      "label": "Convertible senior notes outstanding at March 31, 2026; delisting could force repurchase",
+      "category": "risk",
+      "phrase": "approximately US$8.2 billion in aggregate principal amount of convertible senior notes",
+      "page": 55,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "FOURTH",
+      "label": "World's fourth largest IaaS provider by 2025 revenue (Gartner), largest in Asia Pacific",
+      "category": "rivals",
+      "phrase": "is the world’s fourth largest and Asia Pacific’s largest",
+      "page": 80,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "32%",
+      "label": "Qwen's share of enterprise large-model invocation in China, 2H 2025 (Frost & Sullivan)",
+      "category": "rivals",
+      "phrase": "Qwen ranked first with a 32% market share",
+      "page": 88,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "35.8%",
+      "label": "Alibaba Cloud's share of China's AI cloud market, 1H 2025 (Omdia)",
+      "category": "rivals",
+      "phrase": "Alibaba Cloud ranked first, capturing 35.8% market share",
+      "page": 88,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "T-HEAD",
+      "label": "T-Head chip unit's own GPU now in volume production for AI training and inference",
+      "category": "tech",
+      "phrase": "has brought its proprietary GPU into production at scale",
+      "page": 88,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "36M",
+      "label": "DingTalk paying daily active users in March 2026, now folded into Wukong agent platform",
+      "category": "products",
+      "phrase": "DingTalk’s paying active daily users surpassed 36 million",
+      "page": 89,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "$148,401M",
+      "label": "Fiscal 2026 revenue (RMB1,023,670M), up 3% on fiscal 2025",
+      "category": "capital",
+      "phrase": "further increased by 3% to RMB1,023,670 million",
+      "page": 122,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "−19%",
+      "label": "Fiscal 2026 net income fell 19% to RMB102,127M",
+      "category": "capital",
+      "phrase": "decreased by 19% to RMB102,127 million",
+      "page": 122,
+      "section": "5",
+      "kind": "neg"
+    },
+    {
+      "value": "85%",
+      "label": "Stake in Trendyol GO (Türkiye local services) sold for about US$0.7B",
+      "category": "stakes",
+      "phrase": "we agreed to sell 85% of the equity interest in Trendyol GO",
+      "page": 127,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$6,757M",
+      "label": "Fiscal 2026 free cash flow turned negative (RMB46,609M outflow) from RMB73,870M",
+      "category": "capital",
+      "phrase": "Free cash flow 156,210 73,870 (46,609 (6,757",
+      "page": 137,
+      "section": "5",
+      "kind": "neg"
+    },
+    {
+      "value": "+47%",
+      "label": "Quick commerce revenue growth in fiscal 2026, to RMB78,520M",
+      "category": "products",
+      "phrase": "increased by 47% compared to RMB53,588 million",
+      "page": 139,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "−44%",
+      "label": "China E-commerce Group adjusted EBITA fell 44% on quick commerce investment",
+      "category": "capital",
+      "phrase": "Alibaba China E-commerce Group adjusted EBITA decreased by 44%",
+      "page": 139,
+      "section": "5",
+      "kind": "neg"
+    },
+    {
+      "value": "+34%",
+      "label": "Cloud Intelligence Group revenue growth in fiscal 2026, to RMB158,132M",
+      "category": "products",
+      "phrase": "increased by 34% compared to RMB118,028 million",
+      "page": 140,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "+70%",
+      "label": "Sales and marketing expenses in fiscal 2026, to RMB245,023M (24% of revenue)",
+      "category": "capital",
+      "phrase": "Our sales and marketing expenses increased by 70% from RMB144,021 million",
+      "page": 141,
+      "section": "5",
+      "kind": "neg"
+    },
+    {
+      "value": "−64%",
+      "label": "Fiscal 2026 income from operations fell 64% to RMB50,150M, 5% of revenue",
+      "category": "capital",
+      "phrase": "Our income from operations decreased by 64% from RMB140,905 million",
+      "page": 142,
+      "section": "5",
+      "kind": "neg"
+    },
+    {
+      "value": "$18,275M",
+      "label": "Fiscal 2026 capital spending (RMB126,063M), mainly cloud and AI infrastructure",
+      "category": "tech",
+      "phrase": "our capital expenditures totaled RMB32,087 million, RMB85,972 million and RMB126,063 million",
+      "page": 147,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "33%",
+      "label": "Alibaba's equity interest in Ant Group, held under the equity method",
+      "category": "stakes",
+      "phrase": "we held 33% and other shareholders held the remaining equity interest",
+      "page": 174,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$433.5M",
+      "label": "Paid to settle US shareholder class action over Ant IPO and antitrust disclosures",
+      "category": "risk",
+      "phrase": "we agreed to pay US$433.5 million to settle the lawsuit",
+      "page": 183,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.5B",
+      "label": "Fiscal 2026 regular dividend of US$1.05 per ADS; no special dividend this year",
+      "category": "capital",
+      "phrase": "For fiscal year 2026, we declared an annual regular cash dividend",
+      "page": 184,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "36%",
+      "label": "Stake in AI start-up Moonshot AI, bought for about US$0.8B",
+      "category": "stakes",
+      "phrase": "for an approximately 36% equity interest",
+      "page": "F-36",
+      "section": "19",
+      "kind": "neutral"
+    },
+    {
+      "value": "RMB238,760M",
+      "label": "Computer equipment and software at cost, March 2026, up from RMB157,252M",
+      "category": "tech",
+      "phrase": "Computer equipment and software 157,252 238,760",
+      "page": "F-60",
+      "section": "19",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "JD.com"
+  ],
+  "products": [
+    "Taobao",
+    "Tmall",
+    "Taobao Instant Commerce",
+    "Xianyu",
+    "1688.com",
+    "AliExpress",
+    "Trendyol",
+    "Lazada",
+    "Alibaba.com",
+    "Daraz",
+    "Qwen app",
+    "Wukong",
+    "DingTalk",
+    "Amap",
+    "Cainiao",
+    "Freshippo",
+    "Alibaba Health",
+    "Youku",
+    "Damai",
+    "Fliggy",
+    "Tmall Global",
+    "Tmall Supermarket",
+    "Accio",
+    "Alimama",
+    "ZeeBot"
+  ],
+  "technologies": [
+    "Qwen3.7-Max",
+    "T-Head",
+    "HappyOyster",
+    "HappyHorse",
+    "Apsara",
+    "Shenlong Compute",
+    "Pangu",
+    "Luoshen",
+    "Lingjun Intelligent Computing Service",
+    "Platform for AI (PAI)",
+    "PolarDB",
+    "AnalyticDB",
+    "LakeBase",
+    "OpenLake",
+    "Fuyuan",
+    "TANX",
+    "Bailian",
+    "MaaS"
+  ],
+  "brief": [
+    "Alibaba's fiscal 2026 revenue was $148,401M, up 3%, while net income fell 19% and income from operations 64%. Free cash flow turned negative at −$6,757M after $18,275M of capital spending, mainly on cloud and AI infrastructure.",
+    "Cloud Intelligence Group revenue grew 34%, while China E-commerce Group adjusted EBITA fell 44% on quick commerce investment. The report notes that U.S. export limits on Nvidia chips restrict its access to AI compute, and that its own T-Head GPU is now in volume production."
+  ]
+}

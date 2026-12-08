@@ -1,0 +1,270 @@
+{
+  "findings": [
+    {
+      "value": "$18,528M",
+      "label": "Adjusted Earnings for 2025, down from $23,716M in 2024",
+      "category": "capital",
+      "phrase": "Adjusted Earnings*[A] [B] [C] 18,528 23,716 28,250",
+      "page": 32,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "52%",
+      "label": "Share of cash flow from operations paid to shareholders in 2025",
+      "category": "capital",
+      "phrase": "we distributed 52% of cash flow from operations to shareholders",
+      "page": 9,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$45,687M",
+      "label": "Net debt at year end, up from $38,809M a year earlier",
+      "category": "capital",
+      "phrase": "Net debt* at December 31 [E] 45,687 38,809 43,542",
+      "page": 32,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$26,052M",
+      "label": "Free cash flow for 2025, against $39,533M in 2024",
+      "category": "capital",
+      "phrase": "Free cash flow 26,052 39,533 36,457",
+      "page": 319,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$5.1B",
+      "label": "Structural cost reductions reached by end of 2025 compared with 2022",
+      "category": "capital",
+      "phrase": "We reached $5.1 billion in structural cost reductions",
+      "page": 11,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$0.372",
+      "label": "Fourth quarter 2025 dividend per share, 4% above the prior quarter",
+      "category": "capital",
+      "phrase": "dividend of $0.372 per ordinary share",
+      "page": 36,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "30+",
+      "label": "Climate lawsuits naming Shell as a defendant pending in the USA",
+      "category": "risk",
+      "phrase": "more than 30 lawsuits naming Shell as a defendant",
+      "page": 283,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "€1.5B",
+      "label": "Monetary relief sought in a Russian court claim against Shell Energy Europe",
+      "category": "risk",
+      "phrase": "monetary relief of approximately €1.5 billion",
+      "page": 284,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$15-19B",
+      "label": "Shortfall in Integrated Gas recoverable amounts under a net zero price scenario",
+      "category": "risk",
+      "phrase": "recoverable amounts that are $15-19 billion",
+      "page": 97,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "8,123",
+      "label": "Total proved reserves in million boe at end of 2025, down from 9,620",
+      "category": "risk",
+      "phrase": "Total 8,123 9,620 9,787",
+      "page": 20,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$4,203M",
+      "label": "Cost of biofuel compliance in 2025, up from $2,942M",
+      "category": "risk",
+      "phrase": "Biofuels [A] 4,203 2,942 2,581",
+      "page": 236,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$1,170M",
+      "label": "Research and development spending in 2025",
+      "category": "tech",
+      "phrase": "In 2025, we invested $1,170 million in R&D",
+      "page": 83,
+      "section": "3",
+      "kind": "neutral"
+    },
+    {
+      "value": "1 Mt/yr",
+      "label": "CO2 captured each year by Quest CCS at the oil sands upgrader",
+      "category": "tech",
+      "phrase": "Quest CCS captures about 1 million tonnes per year",
+      "page": 72,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "85%",
+      "label": "Ormen Lange recovery rate expected after sub-sea compression, from 75%",
+      "category": "tech",
+      "phrase": "expected to increase the field recovery rate from 75% to 85%",
+      "page": 84,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "61.35%",
+      "label": "Working interest in the Ursa platform, up from 45.39%",
+      "category": "stakes",
+      "phrase": "our working interest in the Ursa platform increased from 45.39% to 61.35%",
+      "page": 49,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "44%",
+      "label": "Shell interest in the Raízen joint venture in Brazil",
+      "category": "stakes",
+      "phrase": "Raízen (Shell interest 44%)",
+      "page": 68,
+      "section": "3",
+      "kind": "neutral"
+    },
+    {
+      "value": "40%",
+      "label": "Shell interest in LNG Canada, which shipped its first cargo in June 2025",
+      "category": "stakes",
+      "phrase": "LNG Canada joint venture facility (Shell interest 40%)",
+      "page": 43,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "16.1%",
+      "label": "Interest in Colonial Enterprises that Shell sold",
+      "category": "stakes",
+      "phrase": "sale of our 16.1% interest in Colonial Enterprises",
+      "page": 72,
+      "section": "3",
+      "kind": "neutral"
+    },
+    {
+      "value": "19 years",
+      "label": "Years as number one global finished lubricants supplier by market share",
+      "category": "rivals",
+      "phrase": "for 19 consecutive years",
+      "page": 67,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "29",
+      "label": "Locations in what Shell calls the world's largest LNG bunkering network",
+      "category": "rivals",
+      "phrase": "world's largest LNG bunkering network with 29 locations",
+      "page": 68,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "42,724",
+      "label": "Shell-branded mobility locations at end of 2025, down from 44,109",
+      "category": "rivals",
+      "phrase": "fell to 42,724 from 44,109",
+      "page": 67,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "72.9 Mt",
+      "label": "LNG sales volumes in 2025, up from 65.8 million tonnes",
+      "category": "products",
+      "phrase": "LNG sales volumes (million tonnes) 72.9 65.8 67.1",
+      "page": 42,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "88,000",
+      "label": "Electric vehicle charge points owned or Shell-branded, up from 73,000",
+      "category": "products",
+      "phrase": "almost 88,000 compared with almost 73,000",
+      "page": 67,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "−22%",
+      "label": "Chemicals sales volumes against 2024",
+      "category": "products",
+      "phrase": "Chemicals sales volumes were 22% lower",
+      "page": 72,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "4.2 GW",
+      "label": "Shell share of renewable power capacity in operation at end of 2025",
+      "category": "products",
+      "phrase": "4.2 GW in operation and 1.9 GW in development",
+      "page": 80,
+      "section": "3",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "bp",
+    "Chevron",
+    "ExxonMobil",
+    "TotalEnergies"
+  ],
+  "products": [
+    "Shell V-Power",
+    "Shell LiveWire",
+    "Shell E-Fluids",
+    "Shell Fleet Solutions",
+    "Shell Mobility",
+    "Shell Lubricants",
+    "Shell Marine",
+    "Shell Aviation",
+    "Avelia",
+    "BioLNG",
+    "Pennzoil",
+    "Pearl GTL",
+    "LNG Canada",
+    "Prelude"
+  ],
+  "technologies": [
+    "GTL",
+    "Quest CCS",
+    "Northern Lights",
+    "Holland Hydrogen I",
+    "REFHYNE II",
+    "carbon capture and storage",
+    "sub-sea compression",
+    "pyrolysis oil",
+    "T-Pulse",
+    "generative AI",
+    "immersion cooling",
+    "liquefied hydrogen carrier",
+    "blockchain"
+  ],
+  "brief": [
+    "Shell reported Adjusted Earnings of $18,528 million for 2025, down from $23,716 million in 2024, and free cash flow of $26,052 million against $39,533 million. Net debt ended the year at $45,687 million, up from $38,809 million.",
+    "Shareholders received 52% of cash flow from operations in 2025. Total proved reserves fell to 8,123 million boe from 9,620. LNG sales volumes rose to 72.9 million tonnes from 65.8, while chemicals sales volumes fell 22% against 2024."
+  ]
+}

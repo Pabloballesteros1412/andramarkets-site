@@ -1,0 +1,271 @@
+{
+  "findings": [
+    {
+      "value": "$220B",
+      "label": "Market value of shares held by non-affiliates at June 30, 2025",
+      "category": "capital",
+      "phrase": "held by non-affiliates as of June 30, 2025, was approximately $220 billion",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "463,394,156",
+      "label": "Ordinary shares outstanding at January 31, 2026",
+      "category": "capital",
+      "phrase": "463,394,156 ordinary shares of €0.001 nominal value per share",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "64%",
+      "label": "Share of 2025 sales made outside the United States",
+      "category": "risk",
+      "phrase": "approximately 64% of its 2025 sales outside of the United States",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Air Liquide",
+      "label": "Named competitor in industrial gases",
+      "category": "rivals",
+      "phrase": "global and regional companies such as L’Air Liquide S.A.",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Messer",
+      "label": "Named competitor in industrial gases",
+      "category": "rivals",
+      "phrase": "Air Products and Chemicals, Inc., Messer Group GmbH",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Zero Trust",
+      "label": "Security model behind the company's cybersecurity upgrades",
+      "category": "tech",
+      "phrase": "a series of security enhancements based on the Zero Trust principle",
+      "page": 13,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "350",
+      "label": "Americas production facilities, mainly air separation, hydrogen and CO2 plants",
+      "category": "tech",
+      "phrase": "approximately 350 of which are mainly cryogenic air separation plants",
+      "page": 14,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7.3B",
+      "label": "Buyback authority still unused under the $15B 2023 program at year end",
+      "category": "capital",
+      "phrase": "$7.3 billion of share repurchases remain authorized under the 2023 program",
+      "page": 15,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "$33,986M",
+      "label": "2025 sales, up 3% from $33,005M in 2024",
+      "category": "capital",
+      "phrase": "Sales of $33,986 million were 3% above 2024 sales",
+      "page": 19,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$6,898M",
+      "label": "2025 net income attributable to Linde plc, up from $6,565M",
+      "category": "capital",
+      "phrase": "Net income - Linde plc of $6,898 million",
+      "page": 19,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$14.61",
+      "label": "2025 diluted EPS, up from $13.62 in 2024",
+      "category": "capital",
+      "phrase": "diluted earnings per share of $14.61 increased from $6,565 million and $13.62",
+      "page": 19,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$10,350M",
+      "label": "2025 cash flow from operations, up $927M on 2024",
+      "category": "capital",
+      "phrase": "Cash flow from operations of $10,350 million was $927 million above 2024",
+      "page": 19,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$150M",
+      "label": "2025 income from equity investments, down from $170M",
+      "category": "stakes",
+      "phrase": "Reported income from equity investments for 2025 was $150 million",
+      "page": 22,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "+5%",
+      "label": "Americas segment sales growth in 2025, to $15,208M",
+      "category": "products",
+      "phrase": "Sales for the Americas segment increased $766 million, or 5%",
+      "page": 26,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "+10%",
+      "label": "EMEA segment operating profit growth in 2025",
+      "category": "products",
+      "phrase": "Operating Profit for the EMEA segment increased $275 million, or 10%",
+      "page": 27,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "−3%",
+      "label": "Engineering segment sales change in 2025, on project timing",
+      "category": "products",
+      "phrase": "Engineering segment sales decreased $72 million, or 3%",
+      "page": 28,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$5,261M",
+      "label": "2025 capital expenditures, up $764M on 2024",
+      "category": "capital",
+      "phrase": "Capital expenditures in 2025 were $5,261 million",
+      "page": 30,
+      "section": "3",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7.3B",
+      "label": "Sale-of-gas backlog of large projects under construction",
+      "category": "products",
+      "phrase": "sale of gas backlog of large projects under construction",
+      "page": 31,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "$412M",
+      "label": "2025 acquisitions net of cash, mainly in EMEA and APAC",
+      "category": "stakes",
+      "phrase": "Acquisitions, net of cash acquired for 2025 were $412 million",
+      "page": 31,
+      "section": "3",
+      "kind": "neutral"
+    },
+    {
+      "value": "$21,933M",
+      "label": "Net debt at end of 2025, up $5,160M on a year earlier",
+      "category": "capital",
+      "phrase": "Linde’s total net debt outstanding at December 31, 2025 was $21,933 million",
+      "page": 31,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "+8%",
+      "label": "Rise in dividends per share to $6.00 in 2025",
+      "category": "capital",
+      "phrase": "an 8% increase in dividends per share to $6.00 per share",
+      "page": 31,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "€189.46",
+      "label": "Linde AG squeeze-out price challenged by former shareholders on appeal",
+      "category": "risk",
+      "phrase": "minority shareholders for €189.46 per share",
+      "page": 83,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.9B",
+      "label": "Liabilities recorded for Russian claims by RusChemAlliance",
+      "category": "risk",
+      "phrase": "given the combined $1.9 billion liabilities recorded",
+      "page": 84,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$0.7B",
+      "label": "Contingent liability for the Amur GPP fire claims by Gazprom",
+      "category": "risk",
+      "phrase": "Linde has a contingent liability of $0.7 billion",
+      "page": 85,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$62B",
+      "label": "Contracted minimum purchases and plant sales still to be earned",
+      "category": "products",
+      "phrase": "minimum purchase requirements and plant sales was approximately $62 billion",
+      "page": 90,
+      "section": "8",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "L’Air Liquide S.A.",
+    "Air Products and Chemicals, Inc.",
+    "Messer Group GmbH",
+    "Mitsubishi Chemical Holdings Corporation",
+    "Taiyo Nippon Sanso Corporation"
+  ],
+  "products": [
+    "oxygen",
+    "nitrogen",
+    "argon",
+    "hydrogen",
+    "helium",
+    "carbon dioxide",
+    "carbon monoxide",
+    "electronic gases",
+    "specialty gases",
+    "acetylene",
+    "krypton",
+    "neon",
+    "xenon",
+    "air separation plants",
+    "olefin plants",
+    "natural gas plants",
+    "Packaged Gases",
+    "Linde Advanced Materials Technology"
+  ],
+  "technologies": [
+    "cryogenic air separation",
+    "vacuum pressure swing adsorption",
+    "membrane separation technology",
+    "steam methane reformation",
+    "auto-thermal reforming",
+    "electrolysis",
+    "oxyfuel combustion technology",
+    "Zero Trust",
+    "ISO 27001"
+  ],
+  "brief": [
+    "Linde's 2025 sales were $33,986M, up 3%, with net income of $6,898M and diluted EPS of $14.61. Cash flow from operations reached $10,350M and capital expenditures $5,261M.",
+    "Net debt rose $5,160M to $21,933M. The report records $1.9B of liabilities for Russian claims by RusChemAlliance and a $0.7B contingent liability for the Amur GPP fire claims by Gazprom. It holds a $7.3B backlog of large projects under construction."
+  ]
+}

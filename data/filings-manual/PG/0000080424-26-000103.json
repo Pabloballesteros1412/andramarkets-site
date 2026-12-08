@@ -1,0 +1,265 @@
+{
+  "findings": [
+    {
+      "value": "$87.0B",
+      "label": "Fiscal 2026 net sales, up 3% on the prior year",
+      "category": "capital",
+      "phrase": "Net sales increased 3% to $87.0 billion versus the prior year.",
+      "page": 19,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "22.7%",
+      "label": "Fiscal 2026 operating margin, down 160 basis points",
+      "category": "capital",
+      "phrase": "operating margin decreased 160 basis points to 22.7%",
+      "page": 21,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$6.62",
+      "label": "Fiscal 2026 diluted EPS, up 2%",
+      "category": "capital",
+      "phrase": "Diluted EPS increased 2% to $6.62",
+      "page": 19,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$19.6B",
+      "label": "Fiscal 2026 operating cash flow, up 10%",
+      "category": "capital",
+      "phrase": "Operating cash flow was $19.6 billion in 2026, a 10% increase",
+      "page": 26,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$15.8B",
+      "label": "Fiscal 2026 adjusted free cash flow, up 8%",
+      "category": "capital",
+      "phrase": "Adjusted free cash flow was $15.8 billion in 2026",
+      "page": 26,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$5B",
+      "label": "Shares repurchased under the fiscal 2026 buyback plan",
+      "category": "capital",
+      "phrase": "shares purchased under the share repurchase plan was $5 billion.",
+      "page": 12,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "$11,296M",
+      "label": "Debt due within one year at June 30, 2026",
+      "category": "capital",
+      "phrase": "Debt due within one year 11,296 9,513",
+      "page": 39,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$333B",
+      "label": "Market value of voting stock held by non-affiliates, Dec 31, 2025",
+      "category": "capital",
+      "phrase": "held by non-affiliates amounted to $333 billion",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.5-2.0B",
+      "label": "Expected before-tax cost of the two-year restructuring plan",
+      "category": "capital",
+      "phrase": "approximately $1.5 to $2.0 billion in before-tax restructuring costs",
+      "page": 18,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "16%",
+      "label": "Share of total sales made to Walmart and its affiliates",
+      "category": "risk",
+      "phrase": "Sales to Walmart Inc. and its affiliates represent approximately 16%",
+      "page": 1,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$12.8B",
+      "label": "Gillette brand intangible, described as susceptible to impairment",
+      "category": "risk",
+      "phrase": "carrying value of the Gillette indefinite-lived intangible asset was $12.8 billion.",
+      "page": 29,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$2M",
+      "label": "Ceiling of UK civil penalty proposed over London site emissions permit",
+      "category": "risk",
+      "phrase": "intent to impose a civil penalty of less than $2 million",
+      "page": 10,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$200M",
+      "label": "IEEPA tariffs paid that may be recoverable after Supreme Court ruling",
+      "category": "risk",
+      "phrase": "previously paid approximately $200 million in IEEPA tariffs",
+      "page": 18,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "7,000",
+      "label": "Planned cut in non-manufacturing overhead staff by end of fiscal 2027",
+      "category": "risk",
+      "phrase": "reduction of up to 7,000 non-manufacturing overhead personnel",
+      "page": 18,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "24",
+      "label": "Manufacturing sites owned in the U.S., across 18 states",
+      "category": "tech",
+      "phrase": "we own and operate 24 manufacturing sites located in 18 different states",
+      "page": 10,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.1B",
+      "label": "Research and development spending in fiscal 2026",
+      "category": "tech",
+      "phrase": "were $2.1 billion in 2026 and 2025",
+      "page": 42,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "180 bps",
+      "label": "Gross margin help from manufacturing productivity savings",
+      "category": "tech",
+      "phrase": "180 basis points of manufacturing productivity savings,",
+      "page": 21,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.8B",
+      "label": "Agreed price to acquire wellness and supplement brand Thorne",
+      "category": "stakes",
+      "phrase": "agreement to acquire Thorne, a premium wellness and supplement brand",
+      "page": 18,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$476M",
+      "label": "Clorox bought P&G's minority stake in the Glad joint venture",
+      "category": "stakes",
+      "phrase": "at fair market value for $476 million",
+      "page": 18,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$131M",
+      "label": "Non-cash charge on substantial liquidation of operations in Pakistan",
+      "category": "stakes",
+      "phrase": "substantially liquidated its operations in Pakistan",
+      "page": 48,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "50%",
+      "label": "Global grooming market share, held at more than this level",
+      "category": "rivals",
+      "phrase": "where we hold more than 50% share",
+      "page": 16,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "35%",
+      "label": "Fabric care market share where it competes, above this level",
+      "category": "rivals",
+      "phrase": "global market leader with over 35% market share",
+      "page": 16,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−0.3",
+      "label": "Change in Beauty segment global market share, in points",
+      "category": "rivals",
+      "phrase": "Global market share of the Beauty segment decreased 0.3 points.",
+      "page": 23,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+7%",
+      "label": "Beauty net sales growth in fiscal 2026, to $16.0B",
+      "category": "products",
+      "phrase": "Beauty net sales increased 7% to $16.0 billion",
+      "page": 23,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+20%",
+      "label": "Baby care organic sales growth in Greater China",
+      "category": "products",
+      "phrase": "a 20% increase in Greater China",
+      "page": 25,
+      "section": "7",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Head & Shoulders",
+    "Herbal Essences",
+    "Pantene",
+    "Native",
+    "Old Spice",
+    "Secret",
+    "Olay",
+    "SK-II",
+    "Gillette",
+    "Venus",
+    "Braun",
+    "Crest",
+    "Oral-B",
+    "Vicks",
+    "Metamucil",
+    "Pepto-Bismol",
+    "Tide",
+    "Ariel",
+    "Downy",
+    "Dawn",
+    "Febreze",
+    "Swiffer",
+    "Pampers",
+    "Always",
+    "Charmin"
+  ],
+  "technologies": [
+    "RiskManager™",
+    "RiskMetrics™"
+  ],
+  "brief": [
+    "Procter & Gamble's fiscal 2026 net sales were $87.0B, up 3%, with diluted EPS of $6.62, up 2%, and operating cash flow of $19.6B. Operating margin fell 160 basis points to 22.7%.",
+    "The company plans a two-year restructuring costing $1.5-2.0B and a cut of 7,000 non-manufacturing overhead staff. Walmart made 16% of sales, the $12.8B Gillette intangible is described as susceptible to impairment, and it agreed to buy Thorne for $3.8B."
+  ]
+}

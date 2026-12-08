@@ -1,0 +1,258 @@
+{
+  "findings": [
+    {
+      "value": "$299.3B",
+      "label": "Market value of stock held by non-affiliates at 30 June 2025",
+      "category": "capital",
+      "phrase": "on such date was approximately $299.3 billion",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "+56%",
+      "label": "2025 revenue of $4.5B, up from $2.9B in 2024",
+      "category": "capital",
+      "phrase": "we generated $4.5 billion in revenue, reflecting a 56% growth rate",
+      "page": 67,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.4B",
+      "label": "2025 income from operations, against $310.4M in 2024",
+      "category": "capital",
+      "phrase": "we generated income from operations of $1.4 billion",
+      "page": 67,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "82%",
+      "label": "2025 gross margin, up from 80% in 2024",
+      "category": "capital",
+      "phrase": "reflecting a gross margin of 82%, or 84% when excluding",
+      "page": 67,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "954",
+      "label": "Customers at end of 2025, up from 711 a year earlier",
+      "category": "products",
+      "phrase": "we had 954 customers, including companies in various commercial sectors",
+      "page": 68,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$11.2B",
+      "label": "Total remaining deal value at end of 2025, up 105% from $5.4B",
+      "category": "capital",
+      "phrase": "was $11.2 billion, up 105% from December 31, 2024",
+      "page": 69,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+53%",
+      "label": "2025 government revenue growth, to $2.4B",
+      "category": "products",
+      "phrase": "Revenue from government customers increased by $832.7 million, or 53%",
+      "page": 75,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+109%",
+      "label": "2025 U.S. commercial revenue growth, to $1.5B from $702.3M",
+      "category": "products",
+      "phrase": "same period in 2024, a 109% increase",
+      "page": 75,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.2B",
+      "label": "Cash, cash equivalents and short-term Treasuries at end of 2025",
+      "category": "capital",
+      "phrase": "short-term U.S. Treasury securities totaling $7.2 billion",
+      "page": 77,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.1B",
+      "label": "2025 operating cash flow, up from $1.2B in 2024",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities was $2.1 billion",
+      "page": 77,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,634,644K",
+      "label": "2025 net income, up from $467.9M in 2024",
+      "category": "capital",
+      "phrase": "Net income 1,634,644 467,918 217,375",
+      "page": 86,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$33,882K",
+      "label": "2025 spending on property and equipment, up from $12.6M",
+      "category": "capital",
+      "phrase": "Purchases of property and equipment (33,882) (12,634) (15,114)",
+      "page": 89,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "AIP",
+      "label": "Artificial Intelligence Platform, deployed since 2023, links LLMs to customer data",
+      "category": "tech",
+      "phrase": "In 2023, we began deploying our newest offering, AIP",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "INTERNAL",
+      "label": "Main competition is customers' own in-house software development",
+      "category": "rivals",
+      "phrase": "We are fundamentally competing with the internal software development efforts",
+      "page": 10,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "16%",
+      "label": "Share of 2025 revenue from the top three customers (17% in 2024)",
+      "category": "risk",
+      "phrase": "Our top three customers together accounted for 16% and 17%",
+      "page": 14,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "ARMY",
+      "label": "Chosen in March 2024 to build the Army's TITAN ground station system",
+      "category": "products",
+      "phrase": "we were selected by the U.S. Army to develop and deliver",
+      "page": 25,
+      "section": "1A",
+      "kind": "pos"
+    },
+    {
+      "value": "CHINA",
+      "label": "Does not host its platforms in China or sell to the Chinese communist party",
+      "category": "risk",
+      "phrase": "have chosen not to host our platforms in China",
+      "page": 26,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "HYUNDAI",
+      "label": "Controlled joint venture in South Korea with HD Hyundai since December 2022",
+      "category": "stakes",
+      "phrase": "a jointly-owned entity in South Korea with HD Hyundai Co. Ltd.",
+      "page": 26,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "IL6",
+      "label": "Holds FedRAMP and IL2 to IL6 government security authorizations",
+      "category": "tech",
+      "phrase": "our existing FedRAMP, IL2, IL4, IL5, and IL6 authorizations",
+      "page": 47,
+      "section": "1A",
+      "kind": "pos"
+    },
+    {
+      "value": "FASA",
+      "label": "Federal rule favouring commercial software has driven U.S. government business",
+      "category": "risk",
+      "phrase": "The enforcement of FASA has resulted in a significant increase",
+      "page": 50,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$170.0M",
+      "label": "Privately-held equity securities at end of 2025, up from $64.9M",
+      "category": "stakes",
+      "phrase": "we held privately-held equity securities valued at $170.0 million",
+      "page": 80,
+      "section": "7A",
+      "kind": "neutral"
+    },
+    {
+      "value": "25%",
+      "label": "Share of accounts receivable owed by one customer at end of 2025",
+      "category": "risk",
+      "phrase": "Customer I represented 25% and 26% of total accounts receivable",
+      "page": 91,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$15.3M",
+      "label": "2025 revenue from Strategic Commercial Contracts with investees, down from $52.3M",
+      "category": "stakes",
+      "phrase": "revenue recognized from Strategic Commercial Contracts was $15.3 million",
+      "page": 99,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.95B",
+      "label": "Minimum cloud hosting spend committed over ten contract years through 2033",
+      "category": "tech",
+      "phrase": "committed to spend at least $1.95 billion over ten contract years",
+      "page": 102,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "49.999999%",
+      "label": "Share of total voting power the three Founders can control via Class F stock",
+      "category": "stakes",
+      "phrase": "ability to control up to 49.999999% of the total voting power",
+      "page": 103,
+      "section": "8",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Palantir Gotham",
+    "Palantir Foundry",
+    "Palantir Apollo",
+    "Artificial Intelligence Platform",
+    "Palantir Ontology",
+    "Palantir Cloud",
+    "On-Premises Software",
+    "Developer Tier",
+    "FedStart",
+    "Fujitsu Uvance",
+    "Tactical Intelligence Targeting Access Node"
+  ],
+  "technologies": [
+    "large language models",
+    "generative artificial intelligence",
+    "agentic AI",
+    "machine learning",
+    "Amazon Web Services",
+    "Microsoft Azure",
+    "FedRAMP",
+    "IL6",
+    "Palantir Ontology"
+  ],
+  "brief": [
+    "Palantir's 2025 revenue grew 56% to $4.5B, with income from operations of $1.4B against $310.4M. U.S. commercial revenue grew 109% and government revenue 53%, and total remaining deal value rose 105% to $11.2B.",
+    "The top three customers made 16% of revenue, and one customer owed 25% of receivables. The three Founders can control 49.999999% of voting power through Class F stock, and the company says its main competition is customers' own in-house software development."
+  ]
+}

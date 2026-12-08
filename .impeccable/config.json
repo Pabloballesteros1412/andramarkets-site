@@ -206,6 +206,24 @@
         ],
         "createdAt": "2026-12-06T12:32:17.918Z",
         "reason": "The Live dot marks real streams (mempool.space, Binance) in the built pages; it stops when paused and under reduced motion"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "docs/proposals/crawler/crawler.css"
+        ],
+        "createdAt": "2026-12-03T22:45:14.822Z",
+        "reason": "owner's reference video (andra_crawler_intel_v4.mp4), which the owner asked to match exactly, puts a 4px category bar on each finding row"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "docs/proposals/crawler/crawler.css"
+        ],
+        "createdAt": "2026-12-03T22:45:14.833Z",
+        "reason": "the flagged rule is the category tab underline (no border-radius on it), copied from the owner's reference video the owner asked to match exactly"
       }
     ]
   },

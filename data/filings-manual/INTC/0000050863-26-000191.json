@@ -1,0 +1,239 @@
+{
+  "findings": [
+    {
+      "value": "$16.5B",
+      "label": "Q3 2026 revenue, up $2.9B on a year earlier",
+      "category": "capital",
+      "phrase": "Our revenue was $16.5 billion in Q3 2026, up $2.9 billion",
+      "page": 38,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "43.0%",
+      "label": "Gross margin in Q3 2026, up from 38.2%",
+      "category": "capital",
+      "phrase": "Gross profit 7,096 43.0 5,218 38.2",
+      "page": 37,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "$22.6B",
+      "label": "Raised in an August share sale of about 242M new shares",
+      "category": "capital",
+      "phrase": "issued approximately 242 million shares of our common stock",
+      "page": 31,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$54,005M",
+      "label": "Cash and short-term investments, up from $37,416M at year end",
+      "category": "capital",
+      "phrase": "Total cash and short-term investments 54,005 37,416",
+      "page": 43,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "−$12.6B",
+      "label": "Year-to-date loss on shares held in escrow for the government",
+      "category": "capital",
+      "phrase": "we recognized a loss of $12.6 billion",
+      "page": 32,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.9B",
+      "label": "Intel Foundry operating loss in Q3 2026 ($2.3B a year earlier)",
+      "category": "capital",
+      "phrase": "Operating loss was $1.9 billion in Q3 2026",
+      "page": 35,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "$3.9B",
+      "label": "Goodwill written off so far in 2026, mostly Mobileye",
+      "category": "capital",
+      "phrase": "non-cash goodwill impairment charges of $3.9 billion",
+      "page": 41,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "ISRAEL",
+      "label": "Accident halted the Kiryat Gat fab in October",
+      "category": "risk",
+      "phrase": "an accident at our manufacturing facility in Kiryat Gat, Israel",
+      "page": 32,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "IRAN",
+      "label": "Iran named Intel among US firms it would target",
+      "category": "risk",
+      "phrase": "Intel being near the top of that list",
+      "page": 32,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "WAR",
+      "label": "Not insured for war-related business interruption",
+      "category": "risk",
+      "phrase": "we are not insured for business interruptions resulting from war",
+      "page": 32,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "HELIUM",
+      "label": "Strikes in Qatar caused a shortage of a gas fabs need",
+      "category": "risk",
+      "phrase": "resulted in a global shortage of this gas",
+      "page": 32,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "Q4 2026",
+      "label": "Weaker PC demand expected to worsen and last into 2027",
+      "category": "risk",
+      "phrase": "We expect these trends to worsen in Q4 2026",
+      "page": 31,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "COMMERCE",
+      "label": "Shareholder suit seeks to void the government share deal",
+      "category": "risk",
+      "phrase": "Plaintiff seeks invalidation of the agreement",
+      "page": 26,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.0B",
+      "label": "Damages claimed by EireOg against Intel's customers",
+      "category": "risk",
+      "phrase": "EireOg alleges past and future damages in excess of $2.0 billion",
+      "page": 28,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "14A",
+      "label": "Intel committed to finishing development of Intel 14A",
+      "category": "tech",
+      "phrase": "we committed to completing development of Intel 14A",
+      "page": 31,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "18A-P",
+      "label": "Next version of 18A entered risk production in June",
+      "category": "tech",
+      "phrase": "entered into risk production of products on such node in June 2026",
+      "page": 31,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "$411M",
+      "label": "Foundry revenue from outside customers in Q3, one-off contract",
+      "category": "tech",
+      "phrase": "External revenue was $411 million in Q3 2026",
+      "page": 35,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$14.2B",
+      "label": "Paid to buy out the minority stake in the Ireland fab venture",
+      "category": "stakes",
+      "phrase": "aggregate cash consideration of $14.2 billion",
+      "page": 43,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.9B",
+      "label": "Deal to buy all of Classiq Technologies",
+      "category": "stakes",
+      "phrase": "acquire 100% of Classiq Technologies Ltd.",
+      "page": 44,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+78%",
+      "label": "Data center (DCAI) revenue growth in Q3 2026",
+      "category": "products",
+      "phrase": "DCAI revenue increased 78% from Q3 2025",
+      "page": 38,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "+54%",
+      "label": "Rise in server average selling prices in Q3 2026",
+      "category": "products",
+      "phrase": "due to ASP increases of 54%",
+      "page": 33,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "−14%",
+      "label": "Drop in PC chip volume in Q3 2026",
+      "category": "products",
+      "phrase": "driven by a 14% decrease in volume",
+      "page": 33,
+      "section": "2",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.7B",
+      "label": "Customer deposits for long-term supply deals",
+      "category": "products",
+      "phrase": "deposits totaling $1.7 billion",
+      "page": 44,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "CCPG",
+      "label": "PC group renamed Client Computing and Physical AI",
+      "category": "products",
+      "phrase": "Client Computing and Physical AI Group, or CCPG",
+      "page": 33,
+      "section": "2",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Intel Core Ultra",
+    "Intel Xeon",
+    "Mobileye",
+    "EyeQ"
+  ],
+  "technologies": [
+    "Intel 18A",
+    "Intel 18A-P",
+    "Intel 14A",
+    "Intel 7",
+    "Intel 3",
+    "Intel 4"
+  ],
+  "brief": [
+    "Intel's third-quarter 2026 revenue was $16.5B, up $2.9B, with gross margin at 43.0%. Data center revenue grew 78%, while PC chip volume fell 14%. An August share sale raised $22.6B.",
+    "The foundry lost $1.9B in the quarter, and $3.9B of goodwill has been written off in 2026, mostly Mobileye. The filing reports an accident that halted the Kiryat Gat fab, a helium shortage after strikes in Qatar, and weaker PC demand expected to last into 2027."
+  ]
+}

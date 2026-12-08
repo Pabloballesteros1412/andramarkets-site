@@ -47,6 +47,8 @@ window.AndraLeague = (function () {
         }, function () { return { ok: false, error: "offline" }; });
       });
     },
-    play: function (body) { return token().then(function (t) { return t ? post(API + "/functions/v1/league", body, t) : { error: "signin" }; }); }
+    play: function (body) { return token().then(function (t) { return t ? post(API + "/functions/v1/league", body, t) : { error: "signin" }; }); },
+    // another Edge Function of the project, with the reader's token: fn("filings", {f})
+    fn: function (name, body) { return token().then(function (t) { return t ? post(API + "/functions/v1/" + name, body, t) : { error: "signin" }; }); }
   };
 })();

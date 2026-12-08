@@ -1,0 +1,256 @@
+{
+  "findings": [
+    {
+      "value": "$26.9B",
+      "label": "2025 consolidated revenues, up 4% (2% in constant currencies)",
+      "category": "capital",
+      "phrase": "Consolidated revenues increased 4% (2% in constant currencies) to $26.9 billion",
+      "page": 8,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$8,563M",
+      "label": "2025 net income, up 4% (3% in constant currencies)",
+      "category": "capital",
+      "phrase": "net income increased 4% (3% in constant currencies) to $8,563 million",
+      "page": 13,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$11.95",
+      "label": "2025 diluted earnings per share, up 5% on 2024",
+      "category": "capital",
+      "phrase": "Diluted earnings per share of $11.95 increased 5%",
+      "page": 8,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "46.1%",
+      "label": "2025 operating margin, up from 45.2% in 2024",
+      "category": "capital",
+      "phrase": "increased from 45.2% in 2024 to 46.1% in 2025",
+      "page": 8,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+3.1%",
+      "label": "2025 global comparable sales growth",
+      "category": "capital",
+      "phrase": "In 2025, global comparable sales increased 3.1%",
+      "page": 8,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$10,551M",
+      "label": "2025 cash provided by operations, against $9,447M in 2024",
+      "category": "capital",
+      "phrase": "Cash provided by operations 10,551 9,447 9,612",
+      "page": 42,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.7–3.9B",
+      "label": "Expected 2026 capital expenditures, mostly for new restaurants",
+      "category": "capital",
+      "phrase": "2026 capital expenditures to be between $3.7 and $3.9 billion",
+      "page": 11,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7.44",
+      "label": "Annual dividend per share after a 5% quarterly increase to $1.86",
+      "category": "capital",
+      "phrase": "equivalent to an annual dividend of $7.44 per share",
+      "page": 8,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$40.0B",
+      "label": "Debt obligations at end of 2025, against $38.4B a year earlier",
+      "category": "capital",
+      "phrase": "Debt obligations at December 31, 2025 totaled $40.0 billion",
+      "page": 22,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "20.3%",
+      "label": "After-tax ROIC for 2025, down from 21.8% in 2024 and 25.2% in 2023",
+      "category": "capital",
+      "phrase": "was 20.3%, 21.8% and 25.2% as of December 31",
+      "page": 22,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "68%",
+      "label": "Share of operating income earned outside the U.S.",
+      "category": "risk",
+      "phrase": "where it earns approximately 68% of its operating income",
+      "page": 23,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "−14%",
+      "label": "2025 change in U.S. Company-owned and operated margins, to $360M",
+      "category": "risk",
+      "phrase": "U.S. 360 417 488 (14) (15) (14) (15)",
+      "page": 15,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$414M",
+      "label": "Gross unrecognized tax benefits at end of 2025, incl. transfer pricing",
+      "category": "risk",
+      "phrase": "gross unrecognized tax benefits totaled $414 million and $461 million",
+      "page": 59,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "2016–2021",
+      "label": "Tax years still open in the IRS examination",
+      "category": "risk",
+      "phrase": "Examination years 2016 through 2021 remain open",
+      "page": 59,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$250M",
+      "label": "Restructuring charges expected in 2026 for Accelerating the Organization",
+      "category": "risk",
+      "phrase": "expects to incur approximately $250 million of restructuring charges in 2026",
+      "page": 56,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "30%",
+      "label": "Target share of Systemwide delivery sales via the mobile app by 2027",
+      "category": "tech",
+      "phrase": "originating from our mobile app to 30% by the end of 2027",
+      "page": 9,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,061M",
+      "label": "Capitalized software at end of 2025, up from $907M in 2024",
+      "category": "tech",
+      "phrase": "(in millions): 2025-$1,061; 2024-$907; 2023-$836",
+      "page": 46,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "250M",
+      "label": "Target for 90-day active loyalty users by the end of 2027",
+      "category": "tech",
+      "phrase": "90-day active users to 250 million by the end of 2027",
+      "page": 9,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "48%",
+      "label": "Stake in Grand Foods Holding (mainland China, Hong Kong, Macau)",
+      "category": "stakes",
+      "phrase": "Grand Foods Holding 48 N/A 2,048 48 N/A 1,973",
+      "page": 57,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "35%",
+      "label": "Stake in McDonald's Japan Holdings, fair value $1,915M",
+      "category": "stakes",
+      "phrase": "McDonald's Japan Holdings Co., Ltd 35 1,915 657 35 1,849 590",
+      "page": 57,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "IEO",
+      "label": "Competes mainly in the informal eating out segment",
+      "category": "rivals",
+      "phrase": "We compete primarily in the IEO segment, which is highly competitive",
+      "page": 27,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "100%",
+      "label": "Competitive set includes 100% home delivery/takeaway providers",
+      "category": "rivals",
+      "phrase": "includes 100% home delivery/takeaway providers, convenience stores, street stalls or kiosks",
+      "page": 6,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "45,356",
+      "label": "McDonald's restaurants at year-end 2025, about 95% franchised",
+      "category": "products",
+      "phrase": "Of the 45,356 McDonald's restaurants at year-end 2025",
+      "page": 3,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "2,600",
+      "label": "Restaurants the Company expects to open globally in 2026",
+      "category": "products",
+      "phrase": "expects to open approximately 2,600 restaurants in 2026",
+      "page": 11,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$139.4B",
+      "label": "2025 Systemwide sales, up 7% (5% in constant currencies)",
+      "category": "products",
+      "phrase": "Systemwide sales increased 7% (5% in constant currencies) to $139.4 billion",
+      "page": 8,
+      "section": "7",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Big Mac",
+    "Quarter Pounder with Cheese",
+    "Filet-O-Fish",
+    "McChicken",
+    "McCrispy",
+    "McSpicy",
+    "Chicken McNuggets",
+    "World Famous Fries",
+    "McFlurry",
+    "McCafé",
+    "Egg McMuffin",
+    "Sausage McMuffin with Egg",
+    "McGriddles",
+    "Ready on Arrival"
+  ],
+  "technologies": [
+    "Ready on Arrival",
+    "NIST",
+    "cloud-based technology",
+    "point-of-sale"
+  ],
+  "brief": [
+    "McDonald's 2025 revenues were $26.9B, up 4%, with net income of $8,563M and an operating margin of 46.1%. Global comparable sales grew 3.1%, and Systemwide sales reached $139.4B.",
+    "Margins at U.S. Company-owned restaurants fell 14%, and after-tax ROIC slipped to 20.3% from 21.8%. The company expects to open 2,600 restaurants in 2026 and to book $250M of restructuring charges."
+  ]
+}

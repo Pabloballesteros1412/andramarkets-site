@@ -1,0 +1,258 @@
+{
+  "findings": [
+    {
+      "value": "$74.2B",
+      "label": "Fiscal 2026 revenue, up 6% in U.S. dollars and 5% in local currency",
+      "category": "capital",
+      "phrase": "Revenues of $74.2 billion, an increase of 6%",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$84.5B",
+      "label": "Fiscal 2026 new bookings, up 5% in U.S. dollars",
+      "category": "capital",
+      "phrase": "New bookings of $84.5 billion, an increase of 5%",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "15.4%",
+      "label": "Fiscal 2026 operating margin, against 14.7% a year earlier",
+      "category": "capital",
+      "phrase": "Operating margin of 15.4%, compared to 14.7%",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$13.56",
+      "label": "Fiscal 2026 diluted earnings per share, up 12% from $12.15",
+      "category": "capital",
+      "phrase": "Diluted earnings per share of $13.56, a 12% increase",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "25.1%",
+      "label": "Fiscal 2026 effective tax rate, up from 23.7%",
+      "category": "capital",
+      "phrase": "The effective tax rate for fiscal 2026 was 25.1%",
+      "page": 37,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$12.8B",
+      "label": "Cash and cash equivalents at 31 Aug 2026, against $11.5B a year earlier",
+      "category": "capital",
+      "phrase": "Cash and cash equivalents were $12.8 billion",
+      "page": 39,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$12,363M",
+      "label": "Fiscal 2026 cash from operating activities, up $889M",
+      "category": "capital",
+      "phrase": "Operating activities 12,363 11,474 889",
+      "page": 39,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$10B",
+      "label": "Senior unsecured notes outstanding, maturing 2027 through 2036",
+      "category": "capital",
+      "phrase": "an aggregate principal amount of $10 billion",
+      "page": 39,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.9B",
+      "label": "Spent on 17 strategic acquisitions in fiscal 2026",
+      "category": "stakes",
+      "phrase": "we invested $4.9 billion across 17 strategic acquisitions",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Dragos",
+      "label": "Acquired operational technology security business",
+      "category": "stakes",
+      "phrase": "operational technology security (through our acquisition of Dragos),",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "DLB",
+      "label": "Majority acquisition giving a data centers business",
+      "category": "stakes",
+      "phrase": "data centers (through our majority acquisition of DLB),",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Ookla",
+      "label": "Acquired data business in the network of businesses",
+      "category": "stakes",
+      "phrase": "data (through our acquisition of Ookla),",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "65%",
+      "label": "Share of fiscal 2026 revenue tied to 18 key ecosystem partners",
+      "category": "risk",
+      "phrase": "Our key 18 ecosystem partners represented approximately 65%",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "30 days",
+      "label": "Notice on which many consulting contracts can be terminated",
+      "category": "risk",
+      "phrase": "with as little as 30 days’ notice",
+      "page": 12,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Pillar Two",
+      "label": "Global minimum tax enacted in Ireland, applying from fiscal 2025",
+      "category": "risk",
+      "phrase": "Ireland has enacted Pillar Two, the OECD’s global minimum tax rate",
+      "page": 18,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "India",
+      "label": "Largest share of delivery capability and people sits in India",
+      "category": "risk",
+      "phrase": "large portions of our delivery capability in India and the Philippines",
+      "page": 19,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "AFS",
+      "label": "DOJ civil and criminal investigation after Accenture Federal Services disclosure",
+      "category": "risk",
+      "phrase": "Department of Justice initiated a civil and criminal investigation",
+      "page": 22,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.0B",
+      "label": "Fiscal 2026 R&D spending, against $0.8B in fiscal 2025",
+      "category": "tech",
+      "phrase": "on which we spent $1.0 billion, $0.8 billion and $1.2 billion",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "110,000",
+      "label": "Skilled AI and data practitioners at the end of fiscal 2026",
+      "category": "tech",
+      "phrase": "nearly 110,000 skilled AI and data practitioners",
+      "page": 7,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "317",
+      "label": "Diamond clients, the company's largest client relationships",
+      "category": "products",
+      "phrase": "have 317 Diamond clients, our largest client relationships",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+8%",
+      "label": "Fiscal 2026 managed services revenue growth in U.S. dollars",
+      "category": "products",
+      "phrase": "In our managed services business, revenues for fiscal 2026 increased 8%",
+      "page": 31,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+11%",
+      "label": "Communications, Media & Technology revenue growth in fiscal 2026",
+      "category": "products",
+      "phrase": "Communications, Media & Technology 12,674 11,454 11 10",
+      "page": 35,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "India",
+      "label": "Offshore IT service providers in India named among competitors",
+      "category": "rivals",
+      "phrase": "offshore IT service providers in lower-cost locations, particularly in India;",
+      "page": 15,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "AI-native",
+      "label": "AI-native companies competing in AI, which can reduce demand",
+      "category": "rivals",
+      "phrase": "as well as AI-native companies, which can lead to reduced demand",
+      "page": 12,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "GCCs",
+      "label": "Clients setting up in-house global capability centers compete for work",
+      "category": "rivals",
+      "phrase": "the growing number of companies that are setting up GCCs.",
+      "page": 15,
+      "section": "1A",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "GenWizard",
+    "SynOps",
+    "reinvention.AI",
+    "Accenture Construct",
+    "Accenture LearnVantage",
+    "Accenture Edge",
+    "Avanade",
+    "Alfahealth",
+    "Accenture Cybersecurity",
+    "Accenture Ventures",
+    "Accenture Labs",
+    "Accenture Research"
+  ],
+  "technologies": [
+    "ISO 27001/27701",
+    "NIST Cyber Security Framework",
+    "CSA Security Trust and Assurance Registry",
+    "CIS Critical Security Controls",
+    "generative, agentic and physical AI",
+    "quantum",
+    "edge computing",
+    "robotics"
+  ],
+  "brief": [
+    "Accenture's fiscal 2026 revenue was $74.2B, up 6%, with new bookings of $84.5B and an operating margin of 15.4%. Diluted earnings per share rose 12% to $13.56, and operating cash flow was $12,363M.",
+    "The company spent $4.9B on 17 acquisitions, among them Dragos, DLB and Ookla. The report notes that 65% of revenue is tied to 18 ecosystem partners, that many consulting contracts can be ended on 30 days' notice, and that AI-native firms and clients' in-house centers compete for work."
+  ]
+}

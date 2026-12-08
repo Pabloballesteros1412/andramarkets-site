@@ -1,0 +1,262 @@
+{
+  "findings": [
+    {
+      "value": "€21,023M",
+      "label": "Cloud revenue in 2025 (IFRS)",
+      "category": "capital",
+      "phrase": "Cloud 21,023 637 21,661 17,141",
+      "page": 12,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "€36,800M",
+      "label": "Total revenue in 2025 (IFRS)",
+      "category": "capital",
+      "phrase": "Total revenue 36,800 1,004 37,804 34,176",
+      "page": 12,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "€8.24B",
+      "label": "Free cash flow for 2025, up 95% from €4.22 billion",
+      "category": "capital",
+      "phrase": "free cash flow increased 95% to €8.24 billion",
+      "page": 45,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "26.1%",
+      "label": "Operating margin in 2025, up 12.5 points",
+      "category": "capital",
+      "phrase": "operating margin improved by 12.5pp to 26.1%",
+      "page": 49,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "€6.10",
+      "label": "Diluted earnings per share from continuing operations in 2025",
+      "category": "capital",
+      "phrase": "diluted (in €) from continuing operations (C.6) 6.10 2.65 3.08",
+      "page": "F-5",
+      "section": "18",
+      "kind": "pos"
+    },
+    {
+      "value": "€77B",
+      "label": "Total cloud backlog at year-end, up 30% at constant currencies",
+      "category": "capital",
+      "phrase": "increasing 30% at constant currencies to €77 billion",
+      "page": 46,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "€90.5B",
+      "label": "Remaining performance obligations at year-end 2025",
+      "category": "capital",
+      "phrase": "was €90.5 billion (December 31, 2024: €78.4 billion)",
+      "page": "F-18",
+      "section": "18",
+      "kind": "pos"
+    },
+    {
+      "value": "€26.2B",
+      "label": "Top of the 2026 cloud revenue outlook range",
+      "category": "capital",
+      "phrase": "Cloud revenue €21.02 billion €25.8 billion to €26.2 billion",
+      "page": 64,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "€10B",
+      "label": "New share repurchase program announced in January 2026",
+      "category": "capital",
+      "phrase": "share repurchase program with an aggregate volume of up to €10 billion",
+      "page": 57,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "€2.50",
+      "label": "Proposed total dividend per share for 2025",
+      "category": "capital",
+      "phrase": "that the total dividend be €2.50 per share",
+      "page": 16,
+      "section": "3",
+      "kind": "pos"
+    },
+    {
+      "value": "€387M",
+      "label": "Provision recorded for the Teradata litigation",
+      "category": "risk",
+      "phrase": "We have recorded a provision of €387 million",
+      "page": "F-90",
+      "section": "18",
+      "kind": "neg"
+    },
+    {
+      "value": "EC",
+      "label": "European Commission opened formal proceedings on on-premise maintenance policies",
+      "category": "risk",
+      "phrase": "the European Commission (EC) started formal proceedings",
+      "page": "F-91",
+      "section": "18",
+      "kind": "neg"
+    },
+    {
+      "value": "€1,187M",
+      "label": "Possible extra tax expense if all income tax disputes were lost",
+      "category": "risk",
+      "phrase": "additional expense of approximately €1,187 million",
+      "page": "F-42",
+      "section": "18",
+      "kind": "neg"
+    },
+    {
+      "value": "eight",
+      "label": "Notifiable data protection incidents reported in 2025",
+      "category": "risk",
+      "phrase": "there were a total of eight notifiable data protection incidents",
+      "page": 36,
+      "section": "4",
+      "kind": "neg"
+    },
+    {
+      "value": "nine",
+      "label": "Customer Net Promoter Score in 2025, below the 12 to 16 target",
+      "category": "risk",
+      "phrase": "Customer NPS decreased three points year over year to nine",
+      "page": 30,
+      "section": "4",
+      "kind": "neg"
+    },
+    {
+      "value": "−3.0pp",
+      "label": "Expected currency effect on 2026 cloud revenue growth",
+      "category": "risk",
+      "phrase": "Cloud revenue growth –3.0pp",
+      "page": 65,
+      "section": "5",
+      "kind": "neg"
+    },
+    {
+      "value": "30",
+      "label": "Joule Agents released in 2025",
+      "category": "tech",
+      "phrase": "In 2025, we released 30 Joule Agents.",
+      "page": 27,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "37,965",
+      "label": "Development headcount at year-end 2025",
+      "category": "tech",
+      "phrase": "headcount in development was 37,965 (2024: 37,590)",
+      "page": 31,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "13,000",
+      "label": "Validated patents held worldwide at year-end 2025",
+      "category": "tech",
+      "phrase": "SAP held almost 13,000 (2024: more than 13,000) validated patents",
+      "page": 31,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "two-thirds",
+      "label": "Share of cloud order entry that included SAP Business AI",
+      "category": "tech",
+      "phrase": "more than two-thirds of our cloud order entry containing SAP Business AI",
+      "page": 46,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "6.3%",
+      "label": "BlackRock's stake in SAP",
+      "category": "stakes",
+      "phrase": "BlackRock, Inc.3 76,782,227 6.3",
+      "page": 101,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "5.1%",
+      "label": "Stake held by Dietmar Hopp and related entities",
+      "category": "stakes",
+      "phrase": "Dietmar Hopp, collectively1 62,548,065 5.1",
+      "page": 101,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "US$70M",
+      "label": "Damages sought by Celonis in its U.S. antitrust lawsuit",
+      "category": "rivals",
+      "phrase": "Celonis is currently seeking damages of around US$70 million",
+      "page": "F-91",
+      "section": "18",
+      "kind": "neg"
+    },
+    {
+      "value": "€753M",
+      "label": "Price paid for SmartRecruiters, completed in September 2025",
+      "category": "products",
+      "phrase": "The consideration transferred amounted to US$878 million (€753 million)",
+      "page": "F-44",
+      "section": "18",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Celonis",
+    "Teradata"
+  ],
+  "products": [
+    "SAP Business Suite",
+    "SAP S/4HANA",
+    "SAP Business Technology Platform",
+    "SAP Business Data Cloud",
+    "Joule",
+    "Joule Agents",
+    "RISE with SAP",
+    "SAP SuccessFactors",
+    "SAP Ariba",
+    "SAP Concur",
+    "SAP Fieldglass",
+    "SAP Signavio",
+    "SAP LeanIX",
+    "WalkMe",
+    "SmartRecruiters",
+    "SAP Analytics Cloud",
+    "SAP Datasphere",
+    "SAP Business Warehouse",
+    "SAP Integration Suite",
+    "SAP Build",
+    "SAP Cloud ERP"
+  ],
+  "technologies": [
+    "SAP HANA",
+    "SAP Knowledge Graph",
+    "SAP Databricks",
+    "Joule Studio",
+    "ABAP",
+    "SAP Sovereign Cloud",
+    "Google BigQuery",
+    "Snowflake",
+    "Databricks"
+  ],
+  "brief": [
+    "SAP reported total revenue of €36,800 million for 2025 under IFRS, of which cloud revenue was €21,023 million. Operating margin was 26.1%, up 12.5 points, and free cash flow rose 95% to €8.24 billion.",
+    "Total cloud backlog ended the year at €77 billion, up 30% at constant currencies. The company announced a €10 billion share repurchase program in January 2026 and proposed a dividend of €2.50 per share. It recorded a €387 million provision for the Teradata litigation."
+  ]
+}

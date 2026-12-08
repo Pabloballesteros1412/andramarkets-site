@@ -24,6 +24,7 @@ __pycache__/
 /contact/
 /account/
 /leagues/
+/analyzer/
 /fed-rates/
 /careers/
 /break-into-wall-street/
@@ -67,3 +68,9 @@ __pycache__/
 tools/minify/node_modules/
 /hedge-fund-data/
 /forum/
+
+# Filing text written for manual reading (scripts/filings/run.py --manual).
+/data/filings-manual/_text/
+
+# Screen recordings of proposals are sent to the owner, not published.
+/docs/proposals/**/*.webm

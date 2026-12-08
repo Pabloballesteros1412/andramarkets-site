@@ -1,0 +1,254 @@
+{
+  "findings": [
+    {
+      "value": "+24%",
+      "label": "Q1 fiscal 2027 total revenue of $18.5B, up on a year earlier",
+      "category": "capital",
+      "phrase": "Total revenue was $18.5 billion, an increase of 24%",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,552M",
+      "label": "Net income for the quarter, against $2,860M a year earlier",
+      "category": "capital",
+      "phrase": "NET INCOME 4,552 2,860",
+      "page": 4,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+58%",
+      "label": "Diluted earnings per share rose to $1.14 from $0.72",
+      "category": "capital",
+      "phrase": "Earnings per share—diluted 1.14 0.72 58",
+      "page": 32,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "63.7%",
+      "label": "Gross margin, down 1.8 points from 65.5% a year earlier",
+      "category": "capital",
+      "phrase": "Gross margin percentage 63.7 65.5 (1.8) pts",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$3,855M",
+      "label": "Free cash flow for the quarter, against $2,889M a year earlier",
+      "category": "capital",
+      "phrase": "Free cash flow 3,855 2,889",
+      "page": 46,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$8.4B",
+      "label": "Commercial paper outstanding, up from $6.7B at fiscal year end",
+      "category": "capital",
+      "phrase": "We had $8.4 billion and $6.7 billion in commercial paper notes",
+      "page": 49,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,002M",
+      "label": "Shares bought back in the quarter: 18M at an average $112.38",
+      "category": "capital",
+      "phrase": "October 24, 2026 18 112.38 2,002",
+      "page": 27,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$21.5B",
+      "label": "Senior unsecured notes outstanding, maturing from 2027 through 2064",
+      "category": "capital",
+      "phrase": "aggregate principal amount of $21.5 billion that mature",
+      "page": 65,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "+27%",
+      "label": "Rise in inventory purchase commitments since fiscal year end, to $21.9B",
+      "category": "risk",
+      "phrase": "inventory purchase commitments with contract manufacturers and suppliers increased by 27%",
+      "page": 47,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "MEMORY",
+      "label": "Memory shortages expected to continue through fiscal 2027, raising costs",
+      "category": "risk",
+      "phrase": "the memory shortages experienced in fiscal 2026",
+      "page": 56,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Hyperscaler",
+      "label": "AI infrastructure sales concentrated among a few cloud and hyperscaler buyers",
+      "category": "risk",
+      "phrase": "increasingly concentrated among a limited number of customers",
+      "page": 57,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$994M",
+      "label": "Interest claimed by Brazilian tax authorities over alleged import tax evasion",
+      "category": "risk",
+      "phrase": "$994 million for interest",
+      "page": 26,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "Centripetal",
+      "label": "Patent plaintiff took its case to the U.S. Supreme Court; Paris ruling due",
+      "category": "risk",
+      "phrase": "Centripetal filed a petition for writ of certiorari",
+      "page": 26,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,380M",
+      "label": "Inventory deposits and advance payments to suppliers, up from $1,104M",
+      "category": "risk",
+      "phrase": "Inventory deposits and advance payments 1,380 1,104 276",
+      "page": 47,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "Silicon One",
+      "label": "AI Infrastructure offerings, built on Cisco Silicon One, grew triple digits",
+      "category": "tech",
+      "phrase": "which include Cisco Silicon One based systems and optics",
+      "page": 40,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$502M",
+      "label": "Capital spending on property and equipment, up from $323M",
+      "category": "tech",
+      "phrase": "Acquisition of property and equipment (502) (323)",
+      "page": 46,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1B",
+      "label": "Restructuring plan to shift spending to silicon, optics, security and AI",
+      "category": "tech",
+      "phrase": "invest in key growth opportunities including silicon, optics, security and AI",
+      "page": 44,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$121M",
+      "label": "Purchase consideration for an acquisition completed in the quarter",
+      "category": "stakes",
+      "phrase": "Allocation of purchase consideration 121 — 40 81",
+      "page": 11,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.1B",
+      "label": "Carrying value of stakes in private companies and venture funds",
+      "category": "stakes",
+      "phrase": "non-marketable equity securities was $4.1 billion",
+      "page": 52,
+      "section": "I.3",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.1B",
+      "label": "Investments held in unconsolidated variable interest entities",
+      "category": "stakes",
+      "phrase": "$1.1 billion of such investments are considered to be in variable",
+      "page": 21,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "CHINA",
+      "label": "Price-focused competition from Asian rivals, especially from China",
+      "category": "rivals",
+      "phrase": "price-focused competition from competitors in Asia, especially from China",
+      "page": 58,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "White box",
+      "label": "Rivals sell networking products built on commoditized white box hardware",
+      "category": "rivals",
+      "phrase": "referred to as “white box” hardware",
+      "page": 58,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "+43%",
+      "label": "Networking product revenue growth, $3.4B more than a year earlier",
+      "category": "products",
+      "phrase": "Revenue from the Networking product category increased by 43%",
+      "page": 40,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+40%",
+      "label": "Product revenue growth in the United States in the quarter",
+      "category": "products",
+      "phrase": "Canada, Mexico and Brazil by 40%, 16%, 19% and 10%, respectively",
+      "page": 39,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Cisco Silicon One",
+    "Splunk",
+    "Webex Suite",
+    "Collaboration Devices",
+    "Contact Center",
+    "Cloud Contact Center",
+    "Communication Platform as a Service (CPaaS)",
+    "Secure Access Service Edge (SASE)",
+    "Identity and Access Management",
+    "Identity and Agentic Security",
+    "Network Security",
+    "AI Infrastructure",
+    "Campus Networking",
+    "Data Center Switching",
+    "Cisco Capital"
+  ],
+  "technologies": [
+    "artificial intelligence (AI)",
+    "software-defined networking (SDN)",
+    "software-as-a-service (SaaS)",
+    "Agentic AI",
+    "post-quantum cryptography",
+    "optics",
+    "switching",
+    "routing",
+    "wireless",
+    "memory"
+  ],
+  "brief": [
+    "Cisco's revenue for the quarter was $18.5B, up 24%, with net income of $4,552M and diluted earnings up 58% to $1.14 per share. Networking product revenue grew 43%, while gross margin fell 1.8 points to 63.7%.",
+    "Memory shortages are expected to continue through fiscal 2027, and inventory purchase commitments rose to $21.9B. The filing notes that AI infrastructure sales are concentrated among a few cloud and hyperscaler buyers."
+  ]
+}

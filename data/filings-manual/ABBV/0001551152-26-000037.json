@@ -1,0 +1,257 @@
+{
+  "findings": [
+    {
+      "value": "$49.4B",
+      "label": "Net revenues for the nine months to Sep 30, 2026",
+      "category": "capital",
+      "phrase": "delivering worldwide net revenues of $49.4 billion",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+11%",
+      "label": "Nine-month 2026 revenue growth, reported (10% at constant currency)",
+      "category": "capital",
+      "phrase": "Worldwide net revenues increased 11% on a reported basis",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$14.9B",
+      "label": "Cash flows from operations, first nine months of 2026",
+      "category": "capital",
+      "phrase": "cash flows from operations of $14.9 billion",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.7B",
+      "label": "Nine-month 2026 charge for change in fair value of contingent consideration",
+      "category": "capital",
+      "phrase": "$4.7 billion for the change in fair value",
+      "page": 25,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "75%",
+      "label": "Q3 2026 gross margin as a share of revenue, against 66% a year earlier",
+      "category": "capital",
+      "phrase": "as a % of net revenues 75 66 74 69",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "16%",
+      "label": "Nine-month 2026 effective tax rate, against 39% a year earlier",
+      "category": "capital",
+      "phrase": "16% for the nine months ended September 30, 2026",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$18.0B",
+      "label": "Unsecured senior notes issued in the first nine months of 2026",
+      "category": "capital",
+      "phrase": "issuance of unsecured senior notes totaling $18.0 billion",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.0B",
+      "label": "364-day term loan facility for the Apogee deal, later terminated",
+      "category": "capital",
+      "phrase": "AbbVie entered into a $10.0 billion 364-day senior unsecured term loan",
+      "page": 35,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.82",
+      "label": "Quarterly dividend per share from February 2027, up from $1.73",
+      "category": "capital",
+      "phrase": "quarterly dividend from $1.73 to $1.82 per share",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$10.6B",
+      "label": "Cash paid for acquisitions, mainly Apogee Therapeutics, net of cash",
+      "category": "stakes",
+      "phrase": "acquired of $10.6 billion primarily related to the acquisition of Apogee",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$650M",
+      "label": "Upfront charge for a license agreement with RemeGen",
+      "category": "stakes",
+      "phrase": "upfront charge of $650 million related to a license agreement with RemeGen",
+      "page": 33,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "50%",
+      "label": "AbbVie's share of Imbruvica profit outside the U.S.",
+      "category": "stakes",
+      "phrase": "AbbVie’s 50% share of Imbruvica profit",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Botox",
+      "label": "Court vacated Medicare price-negotiation selection of Botox; appeal possible",
+      "category": "risk",
+      "phrase": "vacated and set aside CMS's selection of Botox",
+      "page": 26,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "CRL",
+      "label": "FDA Complete Response Letter for trenibotulinumtoxinE on manufacturing",
+      "category": "risk",
+      "phrase": "received a Complete Response Letter (CRL) from the U.S. FDA",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "DLBCL-1",
+      "label": "Epkinly Phase 3 trial missed a significant overall survival gain",
+      "category": "risk",
+      "phrase": "Phase 3 EPCORE DLBCL-1 trial evaluating Epkinly",
+      "page": 27,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$100B",
+      "label": "Pledged U.S. R&D and capital investment over the next decade",
+      "category": "tech",
+      "phrase": "AbbVie pledged $100 billion in U.S.-based research",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "100",
+      "label": "Compounds, devices or indications in the pipeline, up from about 90",
+      "category": "tech",
+      "phrase": "pipeline currently includes approximately 100 compounds",
+      "page": 26,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "Illinois",
+      "label": "Two new manufacturing plants for neuroscience and obesity medicines",
+      "category": "tech",
+      "phrase": "add two new manufacturing facilities in Illinois",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Arizona",
+      "label": "Device manufacturing facility acquired, deal closed in July 2026",
+      "category": "tech",
+      "phrase": "acquire a device manufacturing facility in Arizona",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+23%",
+      "label": "Skyrizi Q3 2026 revenue growth at constant currency (25% over nine months)",
+      "category": "products",
+      "phrase": "Net revenues for Skyrizi increased 23% for the three months",
+      "page": 32,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+24%",
+      "label": "Rinvoq Q3 2026 revenue growth at constant currency",
+      "category": "products",
+      "phrase": "Net revenues for Rinvoq increased 24% for the three months",
+      "page": 32,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−31%",
+      "label": "Humira Q3 2026 revenue change, from biosimilar competition",
+      "category": "products",
+      "phrase": "Net revenues for Humira decreased 31% for the three months",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "−26%",
+      "label": "Imbruvica Q3 2026 global revenue change",
+      "category": "products",
+      "phrase": "AbbVie's global Imbruvica revenues decreased 26%",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "Juvmo",
+      "label": "FDA approved Juvmo (tavapadon) for Parkinson's disease in Sep 2026",
+      "category": "products",
+      "phrase": "U.S. FDA approved Juvmo (tavapadon)",
+      "page": 27,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Skyrizi",
+    "Rinvoq",
+    "Humira",
+    "Vraylar",
+    "Botox Therapeutic",
+    "Ubrelvy",
+    "Qulipta",
+    "Vyalev",
+    "Venclexta",
+    "Imbruvica",
+    "Elahere",
+    "Epkinly",
+    "Botox Cosmetic",
+    "Juvederm Collection",
+    "Mavyret",
+    "Creon",
+    "Linzess",
+    "Juvmo",
+    "Decnupaz",
+    "Boey",
+    "Aquipta",
+    "Tepkinly",
+    "Venclyxto",
+    "Skinvive",
+    "Maviret"
+  ],
+  "technologies": [
+    "BCMA x CD3 bispecific T-cell engager",
+    "subcutaneous induction",
+    "artificial intelligence"
+  ],
+  "brief": [
+    "AbbVie's net revenues for the nine months to September 2026 were $49.4B, up 11%, with $14.9B of operating cash flow. Skyrizi grew 23% and Rinvoq 24% in the quarter, while Humira fell 31% and Imbruvica 26%.",
+    "The company issued $18.0B of senior notes and paid $10.6B for acquisitions, mainly Apogee Therapeutics. The filing also reports an FDA Complete Response Letter for trenibotulinumtoxinE, a missed Epkinly trial and the approval of Juvmo for Parkinson's disease."
+  ]
+}

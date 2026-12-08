@@ -1,0 +1,292 @@
+{
+  "findings": [
+    {
+      "value": "$65.0B",
+      "label": "2025 worldwide sales, up 1% on 2024",
+      "category": "capital",
+      "phrase": "Worldwide sales were $65.0 billion in 2025, an increase of 1%",
+      "page": 48,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$18,254M",
+      "label": "2025 net income attributable to Merck, up from $17,117M in 2024",
+      "category": "capital",
+      "phrase": "Net Income Attributable to Merck & Co., Inc. 18,254 17,117 365",
+      "page": 77,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$16.5B",
+      "label": "2025 cash from operations, down from $21.5B in 2024",
+      "category": "capital",
+      "phrase": "Cash provided by operating activities was $16.5 billion in 2025",
+      "page": 66,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$46,750M",
+      "label": "Long-term debt at end of 2025, up from $34,462M a year earlier",
+      "category": "capital",
+      "phrase": "Long-Term Debt 46,750 34,462",
+      "page": 78,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "74.8%",
+      "label": "2025 gross margin, down from 76.3% in 2024",
+      "category": "capital",
+      "phrase": "Gross margin was 74.8% in 2025 compared with 76.3% in 2024",
+      "page": 60,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$198,051M",
+      "label": "Market value of shares held by non-affiliates on 30 June 2025",
+      "category": "capital",
+      "phrase": "second fiscal quarter: approximately $198,051,000,000.",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "2,472M",
+      "label": "Common shares outstanding on 31 January 2026",
+      "category": "capital",
+      "phrase": "outstanding as of January 31, 2026: 2,472,392,003.",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "49%",
+      "label": "Keytruda's share of total company sales in 2025",
+      "category": "risk",
+      "phrase": "sales of Keytruda represented 49% of the Company’s total sales",
+      "page": 29,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "2029",
+      "label": "Year a government-set Medicare price for Keytruda is expected to take effect",
+      "category": "risk",
+      "phrase": "with such price to become effective on January 1, 2029",
+      "page": 31,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Dec 2028",
+      "label": "When U.S. biosimilar competition to Keytruda could begin",
+      "category": "risk",
+      "phrase": "biosimilar competition could begin in December 2028",
+      "page": 29,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.3B",
+      "label": "Added transition tax the IRS proposes for 2017-2018, contested by Merck",
+      "category": "risk",
+      "phrase": "undistributed earnings of foreign subsidiaries by approximately $1.3 billion",
+      "page": 63,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "GERMANY",
+      "label": "Country where Halozyme won a preliminary injunction halting Keytruda SC sales",
+      "category": "risk",
+      "phrase": "a preliminary injunction was awarded against the Company prohibiting sales in Germany",
+      "page": 116,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "22%",
+      "label": "McKesson's share of accounts receivable at end of 2025 (Cencora 21%, Cardinal 13%)",
+      "category": "risk",
+      "phrase": "which represented approximately 22%, 21% and 13%, respectively, of total accounts receivable",
+      "page": 104,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$20B",
+      "label": "Planned capital projects for 2025-2029, over $12B of it in the U.S.",
+      "category": "tech",
+      "phrase": "invest approximately $20 billion in capital projects from 2025-2029",
+      "page": 66,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "24,700",
+      "label": "People employed in research activities at end of 2025",
+      "category": "tech",
+      "phrase": "approximately 24,700 people were employed in the Company’s research activities",
+      "page": 16,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "80",
+      "label": "Phase 3 studies underway; 21 new Phase 3 trials started in 2025",
+      "category": "tech",
+      "phrase": "The Company now has approximately 80 Phase 3 studies underway.",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$9.2B",
+      "label": "Price of Cidara Therapeutics, acquired January 2026 for its flu antiviral MK-1406",
+      "category": "stakes",
+      "phrase": "Merck acquired Cidara, a biotechnology company developing drug-Fc conjugate",
+      "page": 65,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.4B",
+      "label": "Price of Verona Pharma, acquired October 2025, bringing COPD drug Ohtuvayre",
+      "category": "stakes",
+      "phrase": "for total consideration of $10.4 billion",
+      "page": 87,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$700M",
+      "label": "Blackstone funding for 2026 development of sacituzumab tirumotecan",
+      "category": "stakes",
+      "phrase": "Blackstone will pay Merck up to $700 million in the fourth quarter",
+      "page": 65,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "ARGENTINA",
+      "label": "Country where a biosimilar of Keytruda has launched",
+      "category": "rivals",
+      "phrase": "a biosimilar of Keytruda has launched in Argentina",
+      "page": 53,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "−27%",
+      "label": "Dificid sales change in 2025 after U.S. generic entry in July 2025",
+      "category": "rivals",
+      "phrase": "declined 27% in 2025 due to generic competition in the U.S.",
+      "page": 58,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+7%",
+      "label": "Keytruda/Keytruda Qlex sales growth in 2025, to $31,680M",
+      "category": "products",
+      "phrase": "Combined global sales of Keytruda/Keytruda Qlex grew 7% in 2025",
+      "page": 53,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−39%",
+      "label": "Gardasil/Gardasil 9 sales change in 2025, driven by lower demand in China",
+      "category": "products",
+      "phrase": "declined 39% in 2025 primarily driven by lower demand in China",
+      "page": 56,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.4B",
+      "label": "Winrevair sales in 2025, its second year on the market",
+      "category": "products",
+      "phrase": "Sales of Winrevair rose to $1.4 billion in 2025",
+      "page": 58,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$759M",
+      "label": "Capvaxive pneumococcal vaccine sales in 2025, up from $97M",
+      "category": "products",
+      "phrase": "increased to $759 million in 2025 primarily due to continued uptake",
+      "page": 57,
+      "section": "7",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "Sun Pharmaceuticals",
+    "Shilpa Medicare Ltd.",
+    "Dr. Reddy’s Laboratories",
+    "Torrent Pharmaceuticals",
+    "Natco Pharma Limited",
+    "Sandoz Inc.",
+    "Cipla USA, Inc",
+    "Zydus Pharmaceuticals (USA) Inc.",
+    "Sawai Pharmaceuticals Co., Ltd.",
+    "Azurity Pharmaceuticals, Inc.",
+    "Halozyme, Inc."
+  ],
+  "products": [
+    "Keytruda",
+    "Keytruda Qlex",
+    "Gardasil 9",
+    "Winrevair",
+    "Capvaxive",
+    "Welireg",
+    "Lynparza",
+    "Lenvima",
+    "Bridion",
+    "Prevymis",
+    "Vaxneuvance",
+    "Januvia",
+    "Janumet",
+    "Enflonsia",
+    "Ohtuvayre",
+    "Bravecto",
+    "Lagevrio",
+    "Reblozyl",
+    "Koselugo",
+    "ProQuad",
+    "Varivax",
+    "Dificid",
+    "Adempas",
+    "Verquvo",
+    "Numelvi"
+  ],
+  "technologies": [
+    "anti-PD-1",
+    "antibody-drug conjugate",
+    "drug-Fc conjugate",
+    "individualized neoantigen therapy",
+    "mRNA-4157",
+    "T-cell engagers",
+    "DNA-based vaccine",
+    "bispecific antibody",
+    "tri-specific antibody",
+    "PARP inhibitor",
+    "KRAS G12C inhibitor",
+    "PCSK9",
+    "subcutaneous administration",
+    "Allflex Livestock Intelligence",
+    "SAP",
+    "green-by-design",
+    "adaptive Phase 2/3 trial design"
+  ],
+  "brief": [
+    "Merck's 2025 sales were $65.0B, up 1%, with net income of $18,254M. Keytruda grew 7% to $31,680M and made 49% of sales, while Gardasil fell 39% on lower demand in China.",
+    "The report sets out Keytruda's horizon: U.S. biosimilar competition could begin in Dec 2028, with a Medicare price expected from 2029. Long-term debt rose to $46,750M after the $10.4B purchase of Verona Pharma, with Cidara acquired for $9.2B in January 2026."
+  ]
+}

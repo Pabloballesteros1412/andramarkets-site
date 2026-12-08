@@ -1,0 +1,281 @@
+{
+  "findings": [
+    {
+      "value": "$18.1B",
+      "label": "Q3 2026 worldwide sales, up 5% on a year earlier",
+      "category": "capital",
+      "phrase": "Worldwide sales were $18.1 billion and $51.0 billion",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−$510M",
+      "label": "Net loss attributable to Merck for the first nine months of 2026",
+      "category": "capital",
+      "phrase": "Net Income (Loss) Attributable to Merck & Co., Inc. 5,065 5,785 (510)",
+      "page": 3,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.04",
+      "label": "Q3 2026 diluted EPS, against $2.32 a year earlier",
+      "category": "capital",
+      "phrase": "Common Shareholders 2.04 2.32 (0.21) 6.08",
+      "page": 3,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$26.9B",
+      "label": "R&D expense in the first nine months of 2026, against $11.9B a year earlier",
+      "category": "capital",
+      "phrase": "R&D expenses increased to $26.9 billion in the first nine months",
+      "page": 41,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "72.9%",
+      "label": "Q3 2026 gross margin, against 77.7% a year earlier",
+      "category": "capital",
+      "phrase": "Gross margin was 72.9% in the third quarter of 2026",
+      "page": 40,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$15.8B",
+      "label": "Operating cash flow in the first nine months of 2026, against $13.6B",
+      "category": "capital",
+      "phrase": "Cash provided by operating activities was $15.8 billion",
+      "page": 3,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.1B",
+      "label": "Share buyback authorization remaining at September 30, 2026",
+      "category": "capital",
+      "phrase": "the Company’s remaining share repurchase authorization was $5.1 billion",
+      "page": 4,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.0B",
+      "label": "Annual cost savings targeted by the end of 2027 from optimization",
+      "category": "capital",
+      "phrase": "anticipated to achieve $3.0 billion in annual cost savings",
+      "page": 41,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "138.2%",
+      "label": "Nine-month 2026 effective tax rate, lifted by untaxed deal charges",
+      "category": "risk",
+      "phrase": "resulted in an effective income tax rate of 138.2%",
+      "page": 42,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.3B",
+      "label": "Extra transition tax the IRS proposes, plus about $260M of penalties",
+      "category": "risk",
+      "phrase": "Merck received Notices of Proposed Adjustment (NOPAs)",
+      "page": 26,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "Halozyme",
+      "label": "Dutch injunction on Keytruda SC sales and launches in several EU countries",
+      "category": "risk",
+      "phrase": "an injunction against the Company was handed down on October 7, 2026",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "830",
+      "label": "Dr. Scholl's talc product liability cases pending at September 30, 2026",
+      "category": "risk",
+      "phrase": "approximately 830 cases were pending against Merck",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "2027",
+      "label": "Year Keytruda is expected to be selected for Medicare price setting",
+      "category": "risk",
+      "phrase": "the Company expects that Keytruda (pembrolizumab) will be selected in 2027",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "I-DXd",
+      "label": "US accelerated approval filing for ifinatamab deruxtecan withdrawn",
+      "category": "risk",
+      "phrase": "has been voluntarily withdrawn",
+      "page": 2,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$9.2B",
+      "label": "Price of the January 2026 Cidara Therapeutics acquisition",
+      "category": "stakes",
+      "phrase": "Merck acquired Cidara Therapeutics, Inc. (Cidara), a biotechnology company",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$6.8B",
+      "label": "Price of the May 2026 Terns Pharmaceuticals acquisition",
+      "category": "stakes",
+      "phrase": "Merck acquired Terns Pharmaceuticals, Inc. (Terns), a clinical-stage oncology company",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$700M",
+      "label": "Blackstone funding for sac-TMT development, due in Q4 2026",
+      "category": "stakes",
+      "phrase": "Blackstone will pay Merck $700 million in the fourth quarter of 2026",
+      "page": 7,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$275M",
+      "label": "Value put on TARGAN's WingScan poultry vision technology",
+      "category": "tech",
+      "phrase": "an intangible asset of $275 million for the WingScan technology",
+      "page": 6,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$759M",
+      "label": "Dundalk, Ireland vaccine plant from WuXi recorded as construction",
+      "category": "tech",
+      "phrase": "resulted in $759 million being recorded as assets under construction",
+      "page": 8,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "2030",
+      "label": "Date generic Lenvima makers may enter the US under settlements",
+      "category": "rivals",
+      "phrase": "in the U.S. in July 2030 or earlier",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "ARGENTINA",
+      "label": "First market where a Keytruda biosimilar launched, in 2025",
+      "category": "rivals",
+      "phrase": "a biosimilar of Keytruda launched in Argentina in 2025",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "−67%",
+      "label": "Q3 2026 Bridion sales after US generics arrived in July 2026",
+      "category": "products",
+      "phrase": "declined 67% and 17% in the third quarter",
+      "page": 38,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+93%",
+      "label": "Q3 2026 Winrevair sales growth on a year earlier",
+      "category": "products",
+      "phrase": "Sales of Winrevair rose 93% and 85% in the third quarter",
+      "page": 39,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+56%",
+      "label": "Q3 2026 Welireg sales growth on a year earlier",
+      "category": "products",
+      "phrase": "Sales of Welireg rose 56% and 57% in the third quarter",
+      "page": 36,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−39%",
+      "label": "Q3 2026 Januvia/Janumet sales after US exclusivity ended in May 2026",
+      "category": "products",
+      "phrase": "declined 39% and 32% in the third quarter and first nine months",
+      "page": 39,
+      "section": "I.2",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [
+    "Sun Pharmaceuticals",
+    "Shilpa Medicare Ltd.",
+    "Dr. Reddy’s Laboratories",
+    "Torrent Pharmaceuticals",
+    "Zydus Pharmaceuticals (USA) Inc",
+    "Natco Pharma Limited",
+    "Sandoz Inc.",
+    "Cipla USA, Inc"
+  ],
+  "products": [
+    "Keytruda",
+    "Keytruda Qlex",
+    "Keytruda SC",
+    "Welireg",
+    "Lynparza",
+    "Lenvima",
+    "Reblozyl",
+    "Koselugo",
+    "Gardasil 9",
+    "ProQuad",
+    "Capvaxive",
+    "Vaxneuvance",
+    "Bridion",
+    "Prevymis",
+    "Enflonsia",
+    "Dificid",
+    "Lagevrio",
+    "Winrevair",
+    "Januvia",
+    "Janumet",
+    "Ohtuvayre",
+    "Lipfendra",
+    "Idvynso",
+    "Bravecto",
+    "Numelvi"
+  ],
+  "technologies": [
+    "WingScan",
+    "drug-Fc conjugate",
+    "antibody drug conjugate",
+    "DXd ADC",
+    "T-cell engager",
+    "molecular glue",
+    "individualized neoantigen therapy",
+    "macrocyclic peptide",
+    "MDASE"
+  ],
+  "brief": [
+    "Merck's third-quarter 2026 sales were $18.1B, up 5%, but the first nine months show a net loss of $510M after R&D expense of $26.9B, against $11.9B a year earlier, on deal charges. Gross margin fell to 72.9%.",
+    "Winrevair grew 93% and Welireg 56%, while Bridion fell 67% and Januvia 39% after losing U.S. exclusivity. Halozyme won an injunction on Keytruda SC sales in several EU countries, and the company targets $3.0B of annual cost savings by the end of 2027."
+  ]
+}

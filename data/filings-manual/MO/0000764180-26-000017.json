@@ -1,0 +1,265 @@
+{
+  "findings": [
+    {
+      "value": "−3.1%",
+      "label": "2025 net revenues fell $739M to $23,279M versus 2024",
+      "category": "capital",
+      "phrase": "decreased $739 million (3.1%), due primarily to lower net revenues",
+      "page": 31,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "−38.3%",
+      "label": "2025 reported net earnings of $6,947M, down $4,317M on 2024",
+      "category": "capital",
+      "phrase": "Reported net earnings of $6,947 million decreased $4,317 million (38.3%)",
+      "page": 32,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$5.42",
+      "label": "2025 adjusted diluted EPS, up 4.4% on 2024",
+      "category": "capital",
+      "phrase": "Adjusted diluted EPS of $5.42 increased by 4.4%",
+      "page": 32,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$9.3B",
+      "label": "2025 net cash from operating activities, versus $8.8B in 2024",
+      "category": "capital",
+      "phrase": "net cash provided by operating activities was $9.3 billion",
+      "page": 49,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+52.1%",
+      "label": "2025 capital expenditures rose to $216M; 2026 guided at $300M to $375M",
+      "category": "capital",
+      "phrase": "Capital expenditures for 2025 increased 52.1% to $216 million",
+      "page": 49,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$25.7B",
+      "label": "Total long-term debt at end of 2025, versus $24.9B a year earlier",
+      "category": "capital",
+      "phrase": "our total long-term debt was $25.7 billion and $24.9 billion",
+      "page": 47,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.24",
+      "label": "Annualized dividend per share after a 3.9% raise in Q3 2025",
+      "category": "capital",
+      "phrase": "Our current annualized dividend rate is $4.24 per share.",
+      "page": 49,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,128M",
+      "label": "2025 impairment charges on e-vapor (NJOY) goodwill and intangibles",
+      "category": "risk",
+      "phrase": "We recorded non-cash, pre-tax impairment charges of $2,128 million",
+      "page": 31,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "ITC",
+      "label": "ITC bans on importing and selling NJOY ACE in the US, under appeal",
+      "category": "risk",
+      "phrase": "the ITC imposed bans on the importation of NJOY ACE",
+      "page": 11,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "70%",
+      "label": "Estimated share of the e-vapor category held by flavored disposables",
+      "category": "risk",
+      "phrase": "represent approximately 70% of the e-vapor category",
+      "page": 22,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "23%",
+      "label": "Share of 2025 consolidated net revenues from the largest customer",
+      "category": "risk",
+      "phrase": "one customer that accounted for approximately 23%, 22% and 25%",
+      "page": 83,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.0B",
+      "label": "2025 cost of sales charges under the State Settlement Agreements",
+      "category": "risk",
+      "phrase": "Our subsidiaries recorded approximately $3.0 billion and $3.5 billion of charges",
+      "page": 27,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$600M",
+      "label": "Cumulative savings expected from the Optimize & Accelerate initiative by 2029",
+      "category": "tech",
+      "phrase": "cumulative savings of at least $600 million by the end of 2029",
+      "page": 21,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$195M",
+      "label": "2025 R&D expense, mostly on new product platforms and technologies",
+      "category": "tech",
+      "phrase": "pre-tax R&D expense of $195 million and $208 million",
+      "page": 84,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "Nashville",
+      "label": "Site of a main oral tobacco manufacturing facility, with Hopkinsville, KY",
+      "category": "tech",
+      "phrase": "located in Nashville, Tennessee and Hopkinsville, Kentucky",
+      "page": 17,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "75%",
+      "label": "Altria's economic interest in Horizon, its heated tobacco JV with Japan Tobacco",
+      "category": "stakes",
+      "phrase": "we owned a 75% economic interest in Horizon Innovations LLC",
+      "page": 1,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "8.2%",
+      "label": "Ownership interest in Anheuser-Busch InBev at end of 2025",
+      "category": "stakes",
+      "phrase": "we had an approximate 8.2% ownership interest in ABI",
+      "page": 68,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "41.0%",
+      "label": "Ownership interest in Canadian cannabinoid company Cronos at end of 2025",
+      "category": "stakes",
+      "phrase": "we had an approximate 41.0% ownership interest in Cronos",
+      "page": 69,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "JUUL",
+      "label": "Rival suing over NJOY Daily patents in Arizona and at the ITC",
+      "category": "rivals",
+      "phrase": "JUUL filed an additional lawsuit against Altria",
+      "page": 98,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "31.8%",
+      "label": "2025 discount brands' share of US cigarettes, up 2.2 points",
+      "category": "rivals",
+      "phrase": "Total cigarettes industry discount category retail share was 31.8%",
+      "page": 43,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "15.4%",
+      "label": "on! share of the US nicotine pouch category in 2025, down 3.4 points",
+      "category": "rivals",
+      "phrase": "share of the nicotine pouch category was 15.4%",
+      "page": 46,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "−10.0%",
+      "label": "2025 domestic cigarette shipment volume change versus 2024",
+      "category": "products",
+      "phrase": "reported domestic cigarettes shipment volume decreased 10.0%",
+      "page": 43,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "59.4%",
+      "label": "Marlboro's 2025 retail share of the premium cigarette segment",
+      "category": "products",
+      "phrase": "retail share of the premium segment was 59.4%",
+      "page": 43,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "31.9%",
+      "label": "2025 oral tobacco retail share, down 5.4 points on MST declines",
+      "category": "products",
+      "phrase": "Our oral tobacco products segment’s retail share was 31.9%",
+      "page": 46,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "on! PLUS",
+      "label": "Nicotine pouches that won FDA marketing orders in December 2025",
+      "category": "products",
+      "phrase": "the FDA issued MGOs with respect to on! PLUS oral nicotine pouches",
+      "page": 34,
+      "section": "1",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "JUUL Labs, Inc.",
+    "R.J. Reynolds Tobacco Company",
+    "ITG Brands, LLC"
+  ],
+  "products": [
+    "Marlboro",
+    "Black & Mild",
+    "Copenhagen",
+    "Skoal",
+    "Red Seal",
+    "Husky",
+    "on!",
+    "on! PLUS",
+    "NJOY ACE",
+    "NJOY Daily",
+    "Virginia Slims",
+    "Parliament",
+    "L&M",
+    "Basic",
+    "Marlboro Black",
+    "Ploom",
+    "IQOS"
+  ],
+  "technologies": [
+    "heated tobacco stick",
+    "IQOS Tobacco Heating System",
+    "JUUL Heated Tobacco IP",
+    "NIST Cybersecurity Framework",
+    "oral nicotine pouches",
+    "e-vapor"
+  ],
+  "brief": [
+    "Altria's 2025 net revenues fell 3.1% to $23,279M and reported net earnings 38.3%, after $2,128M of impairment charges on its NJOY e-vapor business. Adjusted diluted EPS rose 4.4% to $5.42.",
+    "Domestic cigarette shipments fell 10.0% and discount brands gained 2.2 points of share. The ITC banned imports and sales of NJOY ACE, flavored disposables hold an estimated 70% of e-vapor, and on! lost 3.4 points of nicotine pouch share."
+  ]
+}

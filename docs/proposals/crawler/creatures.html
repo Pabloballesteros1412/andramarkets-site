@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Filing Crawler: four creatures instead of the spider (proposal)</title>
+<style>
+@font-face{font-family:"Inter";src:url("../../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-2:#a3a8aa;--ink-3:#8a8f92;--rule:rgba(242,243,243,.10);
+  --c-capital:#9AA1A6;--c-risk:#F28C38;--c-tech:#9AA1A6;--c-stakes:#9AA1A6;--c-rivals:#9AA1A6;--c-products:#9AA1A6}
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased;padding:40px 32px 56px}
+h1{font-size:30px;line-height:1.1;font-weight:700;letter-spacing:-.02em;margin:0 0 8px}
+.lede{color:var(--ink-2);margin:0 0 32px;max-width:62ch;font-size:15px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px}
+.opt h2{font-size:18px;font-weight:700;margin:0 0 4px}
+.opt p{color:var(--ink-3);font-size:13px;line-height:1.45;margin:0 0 12px;min-height:3.6em}
+.stage{position:relative;height:360px;background:#141414;overflow:hidden}
+.page{position:absolute;inset:18px 18px 0;background:#f7f7f3;padding:22px 20px}
+.ln{height:7px;background:#d9d9d4;margin:0 0 11px}
+.ln.s{width:62%}.ln.m{width:84%}
+.find{position:absolute;height:24px;border:2px solid;opacity:0;transform:scale(.6);transition:opacity .35s,transform .35s cubic-bezier(.2,.8,.2,1)}
+.find.on{opacity:1;transform:none}
+.find.glow{box-shadow:0 0 18px 4px currentColor;border-color:transparent;background:color-mix(in srgb,currentColor 22%,transparent)}
+.bug{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;z-index:3;will-change:transform;pointer-events:none}
+.trail{position:absolute;inset:0;z-index:2;pointer-events:none}
+.beam{position:absolute;left:-30px;top:0;width:60px;height:60px;border-radius:50%;background:radial-gradient(circle,rgba(255,240,150,.55),rgba(255,240,150,0) 70%);pointer-events:none;z-index:2}
+.note{margin-top:36px;color:var(--ink-3);font-size:12px;line-height:1.5;max-width:70ch}
+</style>
+</head>
+<body>
+<h1>¿Quién lee los informes en lugar de la araña?</h1>
+<p class="lede">Cuatro ejemplos sobre la misma página. Cada uno va de hallazgo en hallazgo y lo marca con el color de su categoría, como hacía la araña. Elige uno, o mezcla ideas, y lo paso al mock completo.</p>
+<div class="grid">
+  <section class="opt" data-kind="drone"><h2>Dron</h2><p>Sobrevuela la página, se para encima de cada hallazgo y lo escanea con un haz.</p><div class="stage"></div></section>
+  <section class="opt" data-kind="butterfly"><h2>Mariposa</h2><p>Revolotea de hallazgo en hallazgo y se posa en cada uno, como en una flor.</p><div class="stage"></div></section>
+  <section class="opt" data-kind="ufo"><h2>Ovni</h2><p>Llega flotando, ilumina cada hallazgo con su rayo y lo deja marcado.</p><div class="stage"></div></section>
+  <section class="opt" data-kind="bird"><h2>Pájaro</h2><p>Vuela en curva de un hallazgo a otro y lo picotea antes de seguir.</p><div class="stage"></div></section>
+</div>
+<p class="note">Propuesta para aprobar; nada de esto está en el sitio. Las criaturas van en tinta oscura sobre la página blanca, y los colores de las cajas son los seis de categoría del crawler.</p>
+<script>
+(function(){
+var INK='#1b1b1b';
+var SVG={
+ drone:'<svg viewBox="0 0 44 44"><g fill="none" stroke="'+INK+'" stroke-width="2"><line x1="10" y1="10" x2="34" y2="34"/><line x1="34" y1="10" x2="10" y2="34"/></g><g class="rot" fill="'+INK+'"><ellipse cx="10" cy="10" rx="8" ry="2"/><ellipse cx="34" cy="10" rx="8" ry="2"/><ellipse cx="10" cy="34" rx="8" ry="2"/><ellipse cx="34" cy="34" rx="8" ry="2"/></g><rect x="16" y="16" width="12" height="12" rx="3" fill="'+INK+'"/><circle cx="22" cy="22" r="2.2" fill="#4C8DFF"/></svg>',
+ butterfly:'<svg viewBox="0 0 44 44"><g class="wing" fill="'+INK+'"><path d="M22 21C16 8 4 8 6 18c1 5 9 6 16 3z"/><path d="M22 23c-6 2-13 3-12 10 1 5 9 3 12-10z"/></g><g class="wing r" fill="'+INK+'"><path d="M22 21c6-13 18-13 16-3-1 5-9 6-16 3z"/><path d="M22 23c6 2 13 3 12 10-1 5-9 3-12-10z"/></g><rect x="21" y="14" width="2" height="18" rx="1" fill="'+INK+'"/><path d="M22 14l-3-5M22 14l3-5" stroke="'+INK+'" stroke-width="1.2" fill="none"/></svg>',
+ ufo:'<svg viewBox="0 0 44 44"><path d="M15 20a7 7 0 0114 0z" fill="#8a8f92"/><ellipse cx="22" cy="22" rx="17" ry="5.5" fill="'+INK+'"/><g fill="#f7f7f3"><circle cx="12" cy="22" r="1.3"/><circle cx="22" cy="23.5" r="1.3"/><circle cx="32" cy="22" r="1.3"/></g></svg>',
+ bird:'<svg viewBox="0 0 44 44"><g fill="'+INK+'"><ellipse cx="21" cy="24" rx="10" ry="6"/><circle cx="31" cy="19" r="5"/><path d="M36 19l6 1.5-6 1.5z"/><path d="M11 23l-8-4 2 7z"/></g><path class="flap" d="M18 22C14 12 22 8 26 20z" fill="#3a3a3a"/><circle cx="32.5" cy="18" r="1" fill="#f7f7f3"/></svg>'
+};
+var CATS=['--c-capital','--c-risk','--c-tech','--c-stakes','--c-rivals','--c-products'];
+// findings: [left%, top px, width%]
+var F=[[8,62,46],[30,134,52],[12,206,38],[44,262,40]];
+function lines(page){var c=['m','','s','','m','','','s','','m','','','s','','m','','',''];c.forEach(function(k){var d=document.createElement('div');d.className='ln '+k;page.appendChild(d)})}
+document.querySelectorAll('.opt').forEach(function(opt,oi){
+ var kind=opt.dataset.kind,st=opt.querySelector('.stage');
+ var page=document.createElement('div');page.className='page';st.appendChild(page);lines(page);
+ var boxes=F.map(function(f,i){var b=document.createElement('div');b.className='find'+(kind==='ufo'||kind==='drone'?' glow':'');
+  b.style.left=f[0]+'%';b.style.top=f[1]+'px';b.style.width=f[2]+'%';b.style.color=getComputedStyle(document.documentElement).getPropertyValue(CATS[(i+oi)%6]);page.appendChild(b);return b});
+ var bug=document.createElement('div');bug.className='bug';bug.innerHTML=SVG[kind];st.appendChild(bug);
+ var beam=null;if(kind==='ufo'||kind==='drone'){beam=document.createElement('div');beam.className='beam';beam.style.opacity=0;st.appendChild(beam)}
+ var wings=bug.querySelectorAll('.wing'),rot=bug.querySelector('.rot'),flap=bug.querySelector('.flap');
+ var W=st.clientWidth,P={x:-40,y:40},i=0,t0=performance.now(),from=P,to=null,phase='fly',hold=0;
+ function target(k){var f=F[k],pw=W-36;return{x:18+pw*(f[0]+f[2]/2)/100,y:18+f[1]+(kind==='butterfly'||kind==='bird'?0:-26)}}
+ function next(){if(i>=F.length){boxes.forEach(function(b){b.classList.remove('on')});i=0}to=target(i);from={x:P.x,y:P.y};t0=performance.now();phase='fly'}
+ next();
+ function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+ function frame(now){
+  var dur=kind==='butterfly'?1500:kind==='bird'?1100:1300,tt=Math.min(1,(now-t0)/dur),e=ease(tt);
+  if(phase==='fly'){
+   var x=from.x+(to.x-from.x)*e,y=from.y+(to.y-from.y)*e;
+   if(kind==='butterfly'){x+=Math.sin(tt*Math.PI*4)*10*(1-tt);y+=Math.cos(tt*Math.PI*6)*12*(1-tt)}
+   if(kind==='bird'){y-=Math.sin(tt*Math.PI)*60}
+   if(kind==='ufo'||kind==='drone'){y+=Math.sin(now/260)*3}
+   P={x:x,y:y};if(tt>=1){phase='hold';hold=now;boxes[i].classList.add('on')}
+  }else{
+   if(kind==='ufo'||kind==='drone')P.y=to.y+Math.sin(now/260)*3;
+   if(now-hold>(kind==='butterfly'?900:700)){i++;next()}
+  }
+  var flip=(to.x<from.x&&kind==='bird')?' scaleX(-1)':'';
+  var tilt=kind==='drone'&&phase==='fly'?' rotate('+((to.x-from.x)>0?8:-8)+'deg)':'';
+  bug.style.transform='translate('+P.x+'px,'+P.y+'px)'+flip+tilt;
+  if(wings.length){var s=phase==='hold'?.85+.15*Math.sin(now/300):.35+.65*Math.abs(Math.sin(now/70));wings.forEach(function(w){w.style.transformOrigin='22px 22px';w.style.transform='scaleX('+s+')'})}
+  if(rot)rot.style.opacity=.55+.45*Math.abs(Math.sin(now/30));
+  if(flap){flap.style.transformOrigin='22px 22px';flap.style.transform='scaleY('+(phase==='fly'?Math.sin(now/60):.3)+')'}
+  if(beam){beam.style.opacity=phase==='hold'?1:0;beam.style.transform='translate('+P.x+'px,'+(P.y+14)+'px)';beam.style.top='0';beam.style.width=kind==='ufo'?'70px':'54px';beam.style.left=kind==='ufo'?'-35px':'-27px'}
+  requestAnimationFrame(frame);
+ }
+ requestAnimationFrame(frame);
+});
+})();
+</script>
+</body>
+</html>

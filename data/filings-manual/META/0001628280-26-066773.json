@@ -1,0 +1,262 @@
+{
+  "findings": [
+    {
+      "value": "$64.60B",
+      "label": "Q3 2026 revenue, up 26% on a year earlier on higher advertising revenue",
+      "category": "capital",
+      "phrase": "Total revenue for the third quarter of 2026 was $64.60 billion",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−37%",
+      "label": "Q3 2026 income from operations fell $7.55B to $12.99B",
+      "category": "capital",
+      "phrase": "a decrease of $7.55 billion, or 37%",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$9.86B",
+      "label": "Q3 2026 net income, with diluted EPS of $3.83 (Q3 2025: $1.05)",
+      "category": "capital",
+      "phrase": "Net income was $9.86 billion, with diluted earnings per share",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$135–145B",
+      "label": "Expected 2026 capital expenditures to support AI efforts and core business",
+      "category": "capital",
+      "phrase": "capital expenditures of approximately $135 billion to $145 billion in 2026",
+      "page": 50,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$96,873M",
+      "label": "Operating cash flow, first nine months of 2026 (2025: $79,586M)",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 96,873 79,586",
+      "page": 10,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$25.00B",
+      "label": "Senior unsecured notes issued in May 2026, in six series; total notes $84.00B",
+      "category": "capital",
+      "phrase": "we issued an aggregate of $25.00 billion of fixed-rate senior unsecured notes",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9.89B",
+      "label": "Q3 charge for the August 2026 multistate attorneys general agreement",
+      "category": "risk",
+      "phrase": "including the $9.89 billion charge related to the August 2026",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$25B",
+      "label": "Civil penalty ordered in New Mexico Attorney General case (Oct 2026); Meta to appeal",
+      "category": "risk",
+      "phrase": "imposing a civil penalty in the amount of $25 billion",
+      "page": 22,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$18.59B",
+      "label": "Maximum payments under the 52 attorneys general teen mental health agreement",
+      "category": "risk",
+      "phrase": "payments of up to approximately $18.59 billion",
+      "page": 26,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$15.89B",
+      "label": "Extra tax the IRS asserts for 2017-2019, plus interest and penalties",
+      "category": "risk",
+      "phrase": "asserting an additional $15.89 billion in tax",
+      "page": 31,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "€542M",
+      "label": "Damages awarded to Spanish news media (AMI) for unfair competition; under appeal",
+      "category": "risk",
+      "phrase": "awarding damages of approximately EUR €542 million",
+      "page": 25,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$454.52B",
+      "label": "Non-cancelable contractual commitments, mostly cloud capacity and servers",
+      "category": "tech",
+      "phrase": "we had $454.52 billion of non-cancelable contractual commitments",
+      "page": 21,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$89,499M",
+      "label": "Construction in progress, mostly data centers and servers (Dec 2025: $50,521M)",
+      "category": "tech",
+      "phrase": "Construction in progress (1) 89,499 50,521",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Muse",
+      "label": "Agentic AI launched by Meta, to be scaled over time",
+      "category": "tech",
+      "phrase": "we have launched Muse, an agentic AI",
+      "page": 37,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "20%",
+      "label": "Meta's stake in the Texas data center venture formed in July 2026",
+      "category": "stakes",
+      "phrase": "we hold a 20% membership interest in the Texas Venture",
+      "page": 17,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Manus",
+      "label": "Divestiture completed in August 2026 after a Chinese regulator ordered an unwind",
+      "category": "stakes",
+      "phrase": "we completed our divestiture of Manus in August 2026",
+      "page": 82,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Class C",
+      "label": "New non-voting share class, one share to be paid per Class A and B share",
+      "category": "stakes",
+      "phrase": "establish a new class of non-voting Class C common stock",
+      "page": 33,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "TikTok",
+      "label": "Named competitor that has reduced some users' engagement with Meta's products",
+      "category": "rivals",
+      "phrase": "competitive products and services, such as TikTok",
+      "page": 62,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "YouTube",
+      "label": "$5.3B of the AG deal is due only if peers like YouTube and TikTok follow",
+      "category": "rivals",
+      "phrase": "our industry peers such as YouTube and TikTok",
+      "page": 26,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Apple",
+      "label": "Apple and Google build competing products into iOS and Android",
+      "category": "rivals",
+      "phrase": "each of Apple and Google have integrated competitive products",
+      "page": 72,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "3.64B",
+      "label": "Family daily active people, September 2026 average, up 3% year over year",
+      "category": "products",
+      "phrase": "Worldwide DAP increased 3% to 3.64 billion",
+      "page": 39,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$17.72",
+      "label": "Q3 2026 average revenue per person, up 23% on a year earlier",
+      "category": "products",
+      "phrase": "worldwide ARPP was $17.72, an increase of 23%",
+      "page": 40,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+14%",
+      "label": "Q3 2026 average price per ad; ad impressions rose 10%",
+      "category": "products",
+      "phrase": "of 2026 increased by 14% year-over-year",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−6%",
+      "label": "Q3 2026 Reality Labs revenue, on lower Meta Quest sales",
+      "category": "products",
+      "phrase": "decreased $27 million, or 6%",
+      "page": 45,
+      "section": "I.2",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [
+    "TikTok",
+    "YouTube",
+    "Apple",
+    "Google"
+  ],
+  "products": [
+    "Facebook",
+    "Instagram",
+    "Messenger",
+    "WhatsApp",
+    "Reels",
+    "Meta Quest",
+    "AI glasses",
+    "Muse",
+    "Facebook Marketplace",
+    "WhatsApp Business API",
+    "Feed",
+    "Stories",
+    "Horizon",
+    "less personalized ads (LPA)",
+    "subscription for no ads"
+  ],
+  "technologies": [
+    "generative AI",
+    "agentic AI",
+    "superintelligence",
+    "machine learning",
+    "end-to-end encryption",
+    "iOS",
+    "Android",
+    "Safari",
+    "Chrome",
+    "privacy enhancing technologies",
+    "neural interfaces",
+    "Meta Superintelligence Scaling Framework",
+    "virtual and augmented reality"
+  ],
+  "brief": [
+    "Meta's third-quarter 2026 revenue was $64.60B, up 26%, but income from operations fell 37% to $12.99B after a $9.89B charge for the August 2026 multistate attorneys general agreement. Net income was $9.86B.",
+    "A New Mexico court ordered a $25B civil penalty in Oct 2026, which Meta will appeal. Capital expenditures are now expected at $135–145B for 2026, with $454.52B of contractual commitments, and the company divested Manus after a Chinese regulator ordered an unwind."
+  ]
+}

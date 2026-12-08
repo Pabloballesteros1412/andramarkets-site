@@ -1,0 +1,260 @@
+{
+  "findings": [
+    {
+      "value": "$96.2B",
+      "label": "Q2 FY2027 revenue",
+      "category": "capital",
+      "phrase": "Revenue was $96.2 billion, up 106% from",
+      "page": 28,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+106%",
+      "label": "Q2 FY2027 revenue change on a year earlier; up 18% on the prior quarter",
+      "category": "capital",
+      "phrase": "up 106% from a year ago and up 18% sequentially",
+      "page": 28,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$89.0B",
+      "label": "Q2 Data Center revenue, up 117% on a year earlier",
+      "category": "products",
+      "phrase": "Data Center revenue was $89.0 billion, up 117%",
+      "page": 28,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+138%",
+      "label": "AI Clouds, Industrial & Enterprise revenue change on a year earlier",
+      "category": "products",
+      "phrase": "ACIE revenue increased 138% from a year ago",
+      "page": 28,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "75.0%",
+      "label": "Q2 gross margin, against 72.4% a year earlier",
+      "category": "capital",
+      "phrase": "Gross margin increased to 75.0% for the second quarter",
+      "page": 30,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$59,688M",
+      "label": "Q2 net income, against $26,422M a year earlier",
+      "category": "capital",
+      "phrase": "Net income 59,688 26,422 118,010 45,197",
+      "page": 3,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.46",
+      "label": "Q2 diluted earnings per share, against $1.08 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted 2.46 1.08 4.85 1.84",
+      "page": 3,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$74,421M",
+      "label": "Operating cash flow in the first half of FY2027",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 74,421 42,779",
+      "page": 8,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$279B",
+      "label": "Supply and capacity commitments, up from $119B a quarter earlier",
+      "category": "tech",
+      "phrase": "increasing supply commitments from $119 billion last quarter to $279 billion",
+      "page": 18,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$105B",
+      "label": "Cap on guarantees for SB Energy's Ohio campus leased to OpenAI",
+      "category": "risk",
+      "phrase": "capped at a total of $105 billion",
+      "page": 19,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$99B",
+      "label": "Equity investments in the ecosystem as of July 26, 2026",
+      "category": "stakes",
+      "phrase": "These include equity investments of $99 billion",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$36B",
+      "label": "Cloud service commitments to AI cloud partners, typically six years",
+      "category": "risk",
+      "phrase": "totaled $36 billion as of July 26, 2026,",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$25.0B",
+      "label": "Senior unsecured notes issued in June 2026 in seven tranches",
+      "category": "capital",
+      "phrase": "we issued an aggregate of $25.0 billion of senior unsecured notes",
+      "page": 17,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$19.7B",
+      "label": "Shares repurchased in Q2 (94 million shares); $39.8B in the first half",
+      "category": "capital",
+      "phrase": "shares of our common stock for $19.7 billion and $39.8 billion",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$80.0B",
+      "label": "Added share repurchase authorization approved on May 18, 2026",
+      "category": "capital",
+      "phrase": "approved an additional $80.0 billion in share repurchase authorization",
+      "page": 39,
+      "section": "II.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.25",
+      "label": "New quarterly dividend per share, raised from $0.01",
+      "category": "capital",
+      "phrase": "from $0.01 per share to $0.25 per share",
+      "page": 40,
+      "section": "II.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "16%",
+      "label": "Share of Q2 revenue from one direct customer",
+      "category": "risk",
+      "phrase": "one direct customer represented 16% of total revenue",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$0.4B",
+      "label": "First-half charge for H200 excess inventory and purchase obligations",
+      "category": "risk",
+      "phrase": "we incurred a $0.4 billion charge associated with H200",
+      "page": 37,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "25%",
+      "label": "Tariff on H200s shipped to China under the US licensing program",
+      "category": "risk",
+      "phrase": "subject to a 25% tariff upon importation into the United States",
+      "page": 27,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "RUBIN",
+      "label": "Next Data Center architecture, Vera Rubin, began production shipments in Q3",
+      "category": "products",
+      "phrase": "Our next-generation Data Center architecture, Vera Rubin, began production",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "CHINA",
+      "label": "Effectively shut out of China's data center market, helping competitors",
+      "category": "rivals",
+      "phrase": "effectively foreclosed from competing in China’s data center computing/compute market",
+      "page": 37,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "MELLANOX",
+      "label": "China's regulators found terms of the Mellanox approval violated",
+      "category": "risk",
+      "phrase": "violated the terms of China’s approval of our Mellanox acquisition",
+      "page": 36,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "+127%",
+      "label": "Rise in R&D compute infrastructure spending in Q2",
+      "category": "tech",
+      "phrase": "driven by a 127% and 120% increase in compute infrastructure",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$51,157M",
+      "label": "Non-marketable securities held, up from $22,251M in January",
+      "category": "stakes",
+      "phrase": "Non-marketable securities 51,157 22,251",
+      "page": 5,
+      "section": "I.1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Blackwell",
+    "Blackwell Ultra",
+    "Vera Rubin",
+    "Rubin",
+    "Hopper",
+    "H200",
+    "H20",
+    "H100",
+    "A100",
+    "A800",
+    "H800",
+    "L40S",
+    "RTX 4090",
+    "GB200 NVL72",
+    "B200",
+    "GB200",
+    "GB300",
+    "GeForce",
+    "Quadro/NVIDIA RTX",
+    "DGX",
+    "NVIDIA Nemotron",
+    "Cosmos",
+    "GR00T",
+    "NVIDIA AI infrastructure"
+  ],
+  "technologies": [
+    "accelerated computing",
+    "GPU architecture",
+    "Blackwell architecture",
+    "high-speed network interconnects",
+    "generative AI",
+    "digital twin",
+    "LLMs"
+  ],
+  "brief": [
+    "NVIDIA's revenue for the quarter was $96.2B, up 106% on a year earlier, with Data Center at $89.0B and gross margin at 75.0%. Net income was $59,688M.",
+    "Supply and capacity commitments rose to $279B from $119B in a quarter. The company holds $99B of ecosystem equity investments, guarantees up to $105B for a campus leased to OpenAI, and says it is effectively shut out of China's data center market."
+  ]
+}
