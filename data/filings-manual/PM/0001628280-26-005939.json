@@ -1,30 +1,277 @@
-{"findings": [
-{"value": "$283B", "label": "Market value of stock held by non-affiliates, 30 Jun 2025", "category": "capital", "phrase": "held by non-affiliates of the registrant was approximately $283 billion", "page": 2, "section": "", "kind": "neutral"},
-{"value": "$40.6B", "label": "2025 net revenues, up $2.8B or 7.3% on 2024", "category": "capital", "phrase": "Net revenues of $40.6 billion for the year ended December 31, 2025", "page": 26, "section": "7", "kind": "pos"},
-{"value": "+60.8%", "label": "2025 net earnings attributable to PMI, up to $11.3B after 2024 RBH impairment", "category": "capital", "phrase": "increased by $4.3 billion or 60.8%", "page": 39, "section": "7", "kind": "pos"},
-{"value": "$13.5B", "label": "Expected 2026 net cash from operating activities", "category": "capital", "phrase": "net cash provided by operating activities of around $13.5 billion", "page": 61, "section": "7", "kind": "pos"},
-{"value": "$1.6B", "label": "2025 capital expenditures, mainly smoke-free manufacturing capacity", "category": "capital", "phrase": "Our capital expenditures were $1.6 billion in 2025", "page": 61, "section": "7", "kind": "neutral"},
-{"value": "$48.8B", "label": "Total debt at end of 2025, up from $45.7B", "category": "capital", "phrase": "Our total debt was $48.8 billion at December 31, 2025", "page": 62, "section": "7", "kind": "neg"},
-{"value": "+8.9%", "label": "Quarterly dividend raise to $1.47 per share in Q3 2025", "category": "capital", "phrase": "approved a 8.9% increase in the quarterly dividend to $1.47", "page": 63, "section": "7", "kind": "pos"},
-{"value": "6%", "label": "Russia's share of 2025 net revenues; 9% of cigarette and HTU volume", "category": "risk", "phrase": "and around 6% of our total net revenues", "page": 12, "section": "1A", "kind": "neg"},
-{"value": "Kentucky", "label": "One plant supplies substantially all ZYN capacity for the U.S.", "category": "risk", "phrase": "our ZYN production facility in Kentucky", "page": 13, "section": "1A", "kind": "neg"},
-{"value": "€721M", "label": "Disputed German heated tobacco surcharge paid in January 2025", "category": "risk", "phrase": "to pay the amount outstanding of EUR 721 million", "page": 40, "section": "7", "kind": "neg"},
-{"value": "12%", "label": "Share of 2025 net revenues from one Europe customer", "category": "risk", "phrase": "one customer in the Europe segment that accounted for 12%", "page": 99, "section": "8", "kind": "neutral"},
-{"value": "15%", "label": "Estimated illicit share of cigarette consumption outside China and U.S.", "category": "risk", "phrase": "illicit trade may account for as much as 15% of global", "page": 56, "section": "7", "kind": "neg"},
-{"value": "$16B", "label": "Invested since 2008 to develop and commercialize smoke-free products", "category": "tech", "phrase": "we have invested over $16 billion to develop", "page": 1, "section": "1", "kind": "neutral"},
-{"value": "$756M", "label": "2025 research and development expense, nearly all smoke-free", "category": "tech", "phrase": "Research and development expense 756 759 709", "page": 110, "section": "8", "kind": "neutral"},
-{"value": "50", "label": "Manufacturing facilities at end of 2025; 11 make heated tobacco units", "category": "tech", "phrase": "we operated and owned a total of 50 manufacturing facilities", "page": 20, "section": "2", "kind": "neutral"},
-{"value": "ILUMA", "label": "Induction IQOS still awaiting FDA authorization for the U.S.", "category": "tech", "phrase": "waiting for authorization to market IQOS ILUMA, the induction version", "page": 48, "section": "7", "kind": "neg"},
-{"value": "$536M", "label": "Dividend from deconsolidated Canadian unit RBH after CCAA plan, Sep 2025", "category": "stakes", "phrase": "RBH paid a dividend of CAD $750 million (approximately $536 million)", "page": 83, "section": "8", "kind": "pos"},
-{"value": "23%", "label": "Stake in JSC TK Megapolis, PMI's distributor in Russia", "category": "stakes", "phrase": "PMI holds a 23% equity interest in JSC TK Megapolis", "page": 81, "section": "8", "kind": "neutral"},
-{"value": "$2.8B", "label": "Paid to Altria to reacquire full U.S. IQOS rights", "category": "stakes", "phrase": "agreed to pay a total cash consideration of $2.8 billion", "page": 78, "section": "8", "kind": "neutral"},
-{"value": "Altria", "label": "Named competitors include Altria, BAT, Japan Tobacco and Imperial Brands", "category": "rivals", "phrase": "Competitors in our industry include Altria Group, Inc., British American Tobacco plc", "page": 4, "section": "1", "kind": "neutral"},
-{"value": "29.2%", "label": "2025 international cigarette and HTU market share, from 29.0%", "category": "rivals", "phrase": "Total International Market Share (1) 29.2% 29.0% 28.6%", "page": 3, "section": "1", "kind": "pos"},
-{"value": "46.4%", "label": "2025 market share in Turkey, down from 52.0%", "category": "rivals", "phrase": "Turkey 160.2 150.5 74.3 78.2 74.3 78.2 — — 46.4 52.0", "page": 38, "section": "7", "kind": "neg"},
-{"value": "+12.8%", "label": "2025 smoke-free shipment volume growth; cigarettes down 1.5%", "category": "products", "phrase": "with smoke-free volumes up by 12.8%", "page": 37, "section": "7", "kind": "pos"},
-{"value": "+29.4%", "label": "2025 Americas oral shipments to 930M cans, led by ZYN in the U.S.", "category": "products", "phrase": "Oral SFP shipments increased by 29.4% to 930 million cans", "page": 45, "section": "7", "kind": "pos"},
-{"value": "20", "label": "ZYN pouch varieties the FDA authorized for U.S. sale in Jan 2025", "category": "products", "phrase": "all 20 ZYN nicotine pouch varieties currently marketed in the U.S.", "page": 53, "section": "7", "kind": "pos"}
-],
-"competitors": ["Altria Group, Inc.", "British American Tobacco plc", "Japan Tobacco Inc.", "Imperial Brands plc", "KT&G"],
-"products": ["IQOS", "IQOS ILUMA", "IQOS 3.0", "ZYN", "VEEV", "TEREA", "HEETS", "BLENDS", "DELIA", "SENTIA", "LEVIA", "BONDS by IQOS", "Fiit", "Miix", "General snus", "Marlboro", "Parliament", "Chesterfield", "L&M", "Philip Morris", "Dji Sam Soe", "Sampoerna A", "Fortune", "Jackpot", "Marlboro Sienna HeatSticks"],
-"technologies": ["heat-not-burn", "induction heating", "external resistive heating", "Tobacco Heating System", "e-vapor", "nicotine pouches", "snus", "susceptors"]}
+{
+  "findings": [
+    {
+      "value": "$283B",
+      "label": "Market value of stock held by non-affiliates, 30 Jun 2025",
+      "category": "capital",
+      "phrase": "held by non-affiliates of the registrant was approximately $283 billion",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$40.6B",
+      "label": "2025 net revenues, up $2.8B or 7.3% on 2024",
+      "category": "capital",
+      "phrase": "Net revenues of $40.6 billion for the year ended December 31, 2025",
+      "page": 26,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+60.8%",
+      "label": "2025 net earnings attributable to PMI, up to $11.3B after 2024 RBH impairment",
+      "category": "capital",
+      "phrase": "increased by $4.3 billion or 60.8%",
+      "page": 39,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$13.5B",
+      "label": "Expected 2026 net cash from operating activities",
+      "category": "capital",
+      "phrase": "net cash provided by operating activities of around $13.5 billion",
+      "page": 61,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.6B",
+      "label": "2025 capital expenditures, mainly smoke-free manufacturing capacity",
+      "category": "capital",
+      "phrase": "Our capital expenditures were $1.6 billion in 2025",
+      "page": 61,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$48.8B",
+      "label": "Total debt at end of 2025, up from $45.7B",
+      "category": "capital",
+      "phrase": "Our total debt was $48.8 billion at December 31, 2025",
+      "page": 62,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+8.9%",
+      "label": "Quarterly dividend raise to $1.47 per share in Q3 2025",
+      "category": "capital",
+      "phrase": "approved a 8.9% increase in the quarterly dividend to $1.47",
+      "page": 63,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "6%",
+      "label": "Russia's share of 2025 net revenues; 9% of cigarette and HTU volume",
+      "category": "risk",
+      "phrase": "and around 6% of our total net revenues",
+      "page": 12,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Kentucky",
+      "label": "One plant supplies substantially all ZYN capacity for the U.S.",
+      "category": "risk",
+      "phrase": "our ZYN production facility in Kentucky",
+      "page": 13,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "€721M",
+      "label": "Disputed German heated tobacco surcharge paid in January 2025",
+      "category": "risk",
+      "phrase": "to pay the amount outstanding of EUR 721 million",
+      "page": 40,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "12%",
+      "label": "Share of 2025 net revenues from one Europe customer",
+      "category": "risk",
+      "phrase": "one customer in the Europe segment that accounted for 12%",
+      "page": 99,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "15%",
+      "label": "Estimated illicit share of cigarette consumption outside China and U.S.",
+      "category": "risk",
+      "phrase": "illicit trade may account for as much as 15% of global",
+      "page": 56,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$16B",
+      "label": "Invested since 2008 to develop and commercialize smoke-free products",
+      "category": "tech",
+      "phrase": "we have invested over $16 billion to develop",
+      "page": 1,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$756M",
+      "label": "2025 research and development expense, nearly all smoke-free",
+      "category": "tech",
+      "phrase": "Research and development expense 756 759 709",
+      "page": 110,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "50",
+      "label": "Manufacturing facilities at end of 2025; 11 make heated tobacco units",
+      "category": "tech",
+      "phrase": "we operated and owned a total of 50 manufacturing facilities",
+      "page": 20,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "ILUMA",
+      "label": "Induction IQOS still awaiting FDA authorization for the U.S.",
+      "category": "tech",
+      "phrase": "waiting for authorization to market IQOS ILUMA, the induction version",
+      "page": 48,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$536M",
+      "label": "Dividend from deconsolidated Canadian unit RBH after CCAA plan, Sep 2025",
+      "category": "stakes",
+      "phrase": "RBH paid a dividend of CAD $750 million (approximately $536 million)",
+      "page": 83,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "23%",
+      "label": "Stake in JSC TK Megapolis, PMI's distributor in Russia",
+      "category": "stakes",
+      "phrase": "PMI holds a 23% equity interest in JSC TK Megapolis",
+      "page": 81,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.8B",
+      "label": "Paid to Altria to reacquire full U.S. IQOS rights",
+      "category": "stakes",
+      "phrase": "agreed to pay a total cash consideration of $2.8 billion",
+      "page": 78,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "Altria",
+      "label": "Named competitors include Altria, BAT, Japan Tobacco and Imperial Brands",
+      "category": "rivals",
+      "phrase": "Competitors in our industry include Altria Group, Inc., British American Tobacco plc",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "29.2%",
+      "label": "2025 international cigarette and HTU market share, from 29.0%",
+      "category": "rivals",
+      "phrase": "Total International Market Share (1) 29.2% 29.0% 28.6%",
+      "page": 3,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "46.4%",
+      "label": "2025 market share in Turkey, down from 52.0%",
+      "category": "rivals",
+      "phrase": "Turkey 160.2 150.5 74.3 78.2 74.3 78.2 — — 46.4 52.0",
+      "page": 38,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+12.8%",
+      "label": "2025 smoke-free shipment volume growth; cigarettes down 1.5%",
+      "category": "products",
+      "phrase": "with smoke-free volumes up by 12.8%",
+      "page": 37,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+29.4%",
+      "label": "2025 Americas oral shipments to 930M cans, led by ZYN in the U.S.",
+      "category": "products",
+      "phrase": "Oral SFP shipments increased by 29.4% to 930 million cans",
+      "page": 45,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "20",
+      "label": "ZYN pouch varieties the FDA authorized for U.S. sale in Jan 2025",
+      "category": "products",
+      "phrase": "all 20 ZYN nicotine pouch varieties currently marketed in the U.S.",
+      "page": 53,
+      "section": "7",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "Altria Group, Inc.",
+    "British American Tobacco plc",
+    "Japan Tobacco Inc.",
+    "Imperial Brands plc",
+    "KT&G"
+  ],
+  "products": [
+    "IQOS",
+    "IQOS ILUMA",
+    "IQOS 3.0",
+    "ZYN",
+    "VEEV",
+    "TEREA",
+    "HEETS",
+    "BLENDS",
+    "DELIA",
+    "SENTIA",
+    "LEVIA",
+    "BONDS by IQOS",
+    "Fiit",
+    "Miix",
+    "General snus",
+    "Marlboro",
+    "Parliament",
+    "Chesterfield",
+    "L&M",
+    "Philip Morris",
+    "Dji Sam Soe",
+    "Sampoerna A",
+    "Fortune",
+    "Jackpot",
+    "Marlboro Sienna HeatSticks"
+  ],
+  "technologies": [
+    "heat-not-burn",
+    "induction heating",
+    "external resistive heating",
+    "Tobacco Heating System",
+    "e-vapor",
+    "nicotine pouches",
+    "snus",
+    "susceptors"
+  ],
+  "brief": [
+    "Philip Morris International's 2025 net revenues were $40.6B, up 7.3%, and net earnings rose 60.8% to $11.3B after an impairment the year before. Smoke-free shipment volume grew 12.8% while cigarettes fell 1.5%.",
+    "Americas oral shipments grew 29.4%, led by ZYN, with one Kentucky plant supplying substantially all U.S. capacity. Russia made 6% of revenues, total debt rose to $48.8B, and the induction IQOS device still awaits FDA authorization."
+  ]
+}

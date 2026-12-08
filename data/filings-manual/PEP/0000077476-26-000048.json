@@ -1,29 +1,241 @@
-{"findings": [
-{"value": "$25,274M", "label": "Q3 2026 net revenue (12 weeks), up from $23,937M a year earlier", "category": "capital", "phrase": "Net Revenue 25,274 23,937 68,898 64,582", "page": 2, "section": "I.1", "kind": "pos"},
-{"value": "+19%", "label": "Q3 2026 operating profit change, helped by productivity savings and tariff refunds", "category": "capital", "phrase": "Operating profit increased 19%, primarily driven by productivity savings", "page": 37, "section": "I.2", "kind": "pos"},
-{"value": "16.9%", "label": "Q3 2026 operating margin, against 14.9% a year earlier", "category": "capital", "phrase": "Operating margin 16.9 14.9 2.0 16.7 12.3 4.4", "page": 37, "section": "I.2", "kind": "pos"},
-{"value": "$2.23", "label": "Q3 2026 diluted EPS, up 17% from $1.90", "category": "capital", "phrase": "Net income attributable to PepsiCo per common share – diluted 2.23", "page": 37, "section": "I.2", "kind": "pos"},
-{"value": "$8.0B", "label": "Operating cash flow in the first 36 weeks of 2026, against $5.5B a year earlier", "category": "capital", "phrase": "net cash provided by operating activities was $8.0 billion", "page": 48, "section": "I.2", "kind": "pos"},
-{"value": "$5,857M", "label": "Free cash flow in the first 36 weeks of 2026, against $3,241M a year earlier", "category": "capital", "phrase": "Free cash flow, non-GAAP measure 5,857 3,241", "page": 49, "section": "I.2", "kind": "pos"},
-{"value": "$10B", "label": "Share repurchase program announced February 2026, running to February 2030", "category": "capital", "phrase": "repurchase of up to $10 billion of PepsiCo common stock", "page": 49, "section": "I.2", "kind": "neutral"},
-{"value": "+4%", "label": "Rise in the annualized dividend, to $5.92 per share from $5.69", "category": "capital", "phrase": "a 4% increase in our annualized dividend to $5.92 per share", "page": 49, "section": "I.2", "kind": "pos"},
-{"value": "$8.9B", "label": "Expected cash returned to shareholders in 2026 through dividends and buybacks", "category": "capital", "phrase": "return a total of approximately $8.9 billion to shareholders in 2026", "page": 49, "section": "I.2", "kind": "neutral"},
-{"value": "$144M", "label": "Q3 2026 pre-tax U.S. pension settlement charge from lump sum distributions", "category": "capital", "phrase": "we recognized a pre-tax settlement charge of $144 million", "page": 18, "section": "I.1", "kind": "neg"},
-{"value": "20%", "label": "Share of consolidated cash and cash equivalents held in Russia at 5 Sep 2026", "category": "risk", "phrase": "Russia accounted for 20% of our consolidated cash and cash equivalents", "page": 48, "section": "I.2", "kind": "neg"},
-{"value": "6%", "label": "Share of Q3 2026 net revenue from operations in Russia", "category": "risk", "phrase": "Our operations in Russia accounted for 6% and 5%", "page": 34, "section": "I.2", "kind": "neg"},
-{"value": "15%", "label": "OECD global minimum tax in effect from 2026, raising the income tax provision", "category": "risk", "phrase": "global minimum tax rate of 15% came into effect", "page": 36, "section": "I.2", "kind": "neg"},
-{"value": "IEEPA", "label": "Refunds received after U.S. Supreme Court struck down many IEEPA tariffs", "category": "risk", "phrase": "received substantially all of the refunds of such tariffs", "page": 35, "section": "I.2", "kind": "pos"},
-{"value": "Baltimore", "label": "Baltimore lawsuit dismissed in July 2026; plaintiffs appealed in August", "category": "risk", "phrase": "the plaintiffs filed a notice of appeal as to all claims", "page": 52, "section": "II.1", "kind": "neg"},
-{"value": "$6.15B", "label": "Expected total pre-tax charges of the automation and productivity plan through 2030", "category": "tech", "phrase": "we expect to incur pre-tax charges of approximately $6.15 billion", "page": 14, "section": "I.1", "kind": "neutral"},
-{"value": "ERP", "label": "Financial processing systems being migrated to an ERP solution in phases", "category": "tech", "phrase": "financial processing systems to an Enterprise Resource Planning (ERP) solution", "page": 51, "section": "I.4", "kind": "neutral"},
-{"value": "−$328M", "label": "Unrealized loss on the Celsius preferred stake in the first 36 weeks of 2026", "category": "stakes", "phrase": "Net unrealized gain/(loss) 43 535 (328) 722", "page": 22, "section": "I.1", "kind": "neg"},
-{"value": "$300M", "label": "Payment due to poppi sellers only if milestones are met by Q3 2027", "category": "stakes", "phrase": "make a payment of $300 million if certain performance milestones", "page": 23, "section": "I.1", "kind": "neutral"},
-{"value": "$1.9B", "label": "Cash paid for prebiotic soda maker poppi in May 2025", "category": "stakes", "phrase": "for cash consideration of $1.9 billion and contingent consideration", "page": 30, "section": "I.1", "kind": "neutral"},
-{"value": "+45%", "label": "Q3 2026 operating profit change at PepsiCo Beverages North America", "category": "products", "phrase": "Operating profit increased 45%, primarily driven by a favorable net impact", "page": 41, "section": "I.2", "kind": "pos"},
-{"value": "−13%", "label": "Q3 2026 operating profit change at PepsiCo Foods North America", "category": "products", "phrase": "Operating profit decreased 13%, primarily reflecting certain operating cost increases", "page": 41, "section": "I.2", "kind": "neg"},
-{"value": "+14%", "label": "Q3 2026 net revenue change at Latin America Foods, 8 points from currency", "category": "products", "phrase": "Net revenue increased 14%, reflecting an 8-percentage-point impact", "page": 43, "section": "I.2", "kind": "pos"},
-{"value": "+11%", "label": "Q3 2026 unit volume change at Asia Pacific Foods, led by India", "category": "products", "phrase": "Unit volume grew 11%, primarily reflecting broad-based increases, led by India.", "page": 43, "section": "I.2", "kind": "pos"}
-],
-"competitors": [],
-"products": ["Rockstar", "Be & Cheery", "Alani Nu", "SodaStream", "Siete", "poppi", "PepsiCo Foods North America", "PepsiCo Beverages North America", "International Beverages Franchise", "Latin America Foods", "Asia Pacific Foods"],
-"technologies": ["Enterprise Resource Planning (ERP)"]}
+{
+  "findings": [
+    {
+      "value": "$25,274M",
+      "label": "Q3 2026 net revenue (12 weeks), up from $23,937M a year earlier",
+      "category": "capital",
+      "phrase": "Net Revenue 25,274 23,937 68,898 64,582",
+      "page": 2,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+19%",
+      "label": "Q3 2026 operating profit change, helped by productivity savings and tariff refunds",
+      "category": "capital",
+      "phrase": "Operating profit increased 19%, primarily driven by productivity savings",
+      "page": 37,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "16.9%",
+      "label": "Q3 2026 operating margin, against 14.9% a year earlier",
+      "category": "capital",
+      "phrase": "Operating margin 16.9 14.9 2.0 16.7 12.3 4.4",
+      "page": 37,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.23",
+      "label": "Q3 2026 diluted EPS, up 17% from $1.90",
+      "category": "capital",
+      "phrase": "Net income attributable to PepsiCo per common share – diluted 2.23",
+      "page": 37,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$8.0B",
+      "label": "Operating cash flow in the first 36 weeks of 2026, against $5.5B a year earlier",
+      "category": "capital",
+      "phrase": "net cash provided by operating activities was $8.0 billion",
+      "page": 48,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$5,857M",
+      "label": "Free cash flow in the first 36 weeks of 2026, against $3,241M a year earlier",
+      "category": "capital",
+      "phrase": "Free cash flow, non-GAAP measure 5,857 3,241",
+      "page": 49,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$10B",
+      "label": "Share repurchase program announced February 2026, running to February 2030",
+      "category": "capital",
+      "phrase": "repurchase of up to $10 billion of PepsiCo common stock",
+      "page": 49,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+4%",
+      "label": "Rise in the annualized dividend, to $5.92 per share from $5.69",
+      "category": "capital",
+      "phrase": "a 4% increase in our annualized dividend to $5.92 per share",
+      "page": 49,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$8.9B",
+      "label": "Expected cash returned to shareholders in 2026 through dividends and buybacks",
+      "category": "capital",
+      "phrase": "return a total of approximately $8.9 billion to shareholders in 2026",
+      "page": 49,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$144M",
+      "label": "Q3 2026 pre-tax U.S. pension settlement charge from lump sum distributions",
+      "category": "capital",
+      "phrase": "we recognized a pre-tax settlement charge of $144 million",
+      "page": 18,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "20%",
+      "label": "Share of consolidated cash and cash equivalents held in Russia at 5 Sep 2026",
+      "category": "risk",
+      "phrase": "Russia accounted for 20% of our consolidated cash and cash equivalents",
+      "page": 48,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "6%",
+      "label": "Share of Q3 2026 net revenue from operations in Russia",
+      "category": "risk",
+      "phrase": "Our operations in Russia accounted for 6% and 5%",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "15%",
+      "label": "OECD global minimum tax in effect from 2026, raising the income tax provision",
+      "category": "risk",
+      "phrase": "global minimum tax rate of 15% came into effect",
+      "page": 36,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "IEEPA",
+      "label": "Refunds received after U.S. Supreme Court struck down many IEEPA tariffs",
+      "category": "risk",
+      "phrase": "received substantially all of the refunds of such tariffs",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "Baltimore",
+      "label": "Baltimore lawsuit dismissed in July 2026; plaintiffs appealed in August",
+      "category": "risk",
+      "phrase": "the plaintiffs filed a notice of appeal as to all claims",
+      "page": 52,
+      "section": "II.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$6.15B",
+      "label": "Expected total pre-tax charges of the automation and productivity plan through 2030",
+      "category": "tech",
+      "phrase": "we expect to incur pre-tax charges of approximately $6.15 billion",
+      "page": 14,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "ERP",
+      "label": "Financial processing systems being migrated to an ERP solution in phases",
+      "category": "tech",
+      "phrase": "financial processing systems to an Enterprise Resource Planning (ERP) solution",
+      "page": 51,
+      "section": "I.4",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$328M",
+      "label": "Unrealized loss on the Celsius preferred stake in the first 36 weeks of 2026",
+      "category": "stakes",
+      "phrase": "Net unrealized gain/(loss) 43 535 (328) 722",
+      "page": 22,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$300M",
+      "label": "Payment due to poppi sellers only if milestones are met by Q3 2027",
+      "category": "stakes",
+      "phrase": "make a payment of $300 million if certain performance milestones",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.9B",
+      "label": "Cash paid for prebiotic soda maker poppi in May 2025",
+      "category": "stakes",
+      "phrase": "for cash consideration of $1.9 billion and contingent consideration",
+      "page": 30,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+45%",
+      "label": "Q3 2026 operating profit change at PepsiCo Beverages North America",
+      "category": "products",
+      "phrase": "Operating profit increased 45%, primarily driven by a favorable net impact",
+      "page": 41,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−13%",
+      "label": "Q3 2026 operating profit change at PepsiCo Foods North America",
+      "category": "products",
+      "phrase": "Operating profit decreased 13%, primarily reflecting certain operating cost increases",
+      "page": 41,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+14%",
+      "label": "Q3 2026 net revenue change at Latin America Foods, 8 points from currency",
+      "category": "products",
+      "phrase": "Net revenue increased 14%, reflecting an 8-percentage-point impact",
+      "page": 43,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+11%",
+      "label": "Q3 2026 unit volume change at Asia Pacific Foods, led by India",
+      "category": "products",
+      "phrase": "Unit volume grew 11%, primarily reflecting broad-based increases, led by India.",
+      "page": 43,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Rockstar",
+    "Be & Cheery",
+    "Alani Nu",
+    "SodaStream",
+    "Siete",
+    "poppi",
+    "PepsiCo Foods North America",
+    "PepsiCo Beverages North America",
+    "International Beverages Franchise",
+    "Latin America Foods",
+    "Asia Pacific Foods"
+  ],
+  "technologies": [
+    "Enterprise Resource Planning (ERP)"
+  ],
+  "brief": [
+    "PepsiCo's net revenue for the quarter was $25,274M, up from $23,937M, with operating profit up 19% and diluted EPS up 17% to $2.23, helped by productivity savings and tariff refunds.",
+    "Operating profit rose 45% at PepsiCo Beverages North America and fell 13% at PepsiCo Foods North America. Russia held 20% of consolidated cash, and the automation and productivity plan is expected to cost $6.15B through 2030."
+  ]
+}

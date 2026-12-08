@@ -1,31 +1,274 @@
-{"findings": [
-{"value": "+36%", "label": "Wegovy revenue growth in 2025, its fifth year after launch", "category": "products", "phrase": "Wegovy®, grew 36%, to DKK 79 billion", "page": 5, "section": "4", "kind": "pos"},
-{"value": "2026", "label": "Wegovy Pill launched in the first quarter of 2026", "category": "products", "phrase": "recently launched in the first quarter of 2026", "page": 5, "section": "4", "kind": "pos"},
-{"value": "GLP-1", "label": "Lost volume market share in GLP-1 for obesity and diabetes in 2025", "category": "rivals", "phrase": "Novo Nordisk has lost volume market share in the GLP-1 market places", "page": 5, "section": "4", "kind": "neg"},
-{"value": "$4.7B", "label": "Akero Therapeutics acquired for $54 a share in cash, closed 9 Dec 2025", "category": "stakes", "phrase": "cash (or aggregated value of 4.7 billion USD)", "page": 6, "section": "4", "kind": "neutral"},
-{"value": "$0.5B", "label": "Further CVR payment due on US approval of Akero's EFX in MASH cirrhosis", "category": "stakes", "phrase": "an additional payment of 6 USD per share in cash", "page": 6, "section": "4", "kind": "neutral"},
-{"value": "LILLY", "label": "Eli Lilly named as the other leading company in global diabetes care", "category": "rivals", "phrase": "In the global diabetes market, Novo Nordisk and Eli Lilly", "page": 6, "section": "4", "kind": "neutral"},
-{"value": "2025", "label": "Wegovy lost its lead in US obesity prescriptions to a rival GLP-1", "category": "rivals", "phrase": "overtaken by a competing GLP-1 based product in the beginning of 2025", "page": 6, "section": "4", "kind": "neg"},
-{"value": "DKK 127B", "label": "Ozempic global sales in 2025, the company's best-selling product", "category": "products", "phrase": "with global sales of more than DKK 127 billion in 2025", "page": 6, "section": "4", "kind": "pos"},
-{"value": "doubled", "label": "Global branded obesity market volume in 2025", "category": "products", "phrase": "The global branded obesity market doubled by volume in 2025.", "page": 6, "section": "4", "kind": "neutral"},
-{"value": "compounding", "label": "Unapproved compounded copies of its GLP-1 drugs persist in the US", "category": "rivals", "phrase": "following the resolution of the GLP-1 shortage, compounding has illicitly continued", "page": 6, "section": "4", "kind": "neg"},
-{"value": "2027", "label": "Negotiated Medicare Part D prices for semaglutide drugs take effect", "category": "risk", "phrase": "Medicare Part D will go into effect in 2027", "page": 7, "section": "4", "kind": "neg"},
-{"value": "2026", "label": "Expiry of certain patents could start to affect sales", "category": "risk", "phrase": "could impact sales starting in 2026", "page": 7, "section": "4", "kind": "neg"},
-{"value": "DKK 3,020M", "label": "Victoza sales in 2025, down from DKK 5,482M after generic entry", "category": "risk", "phrase": "The total sales of Victoza® were DKK 3,020 million in 2025", "page": 7, "section": "4", "kind": "neg"},
-{"value": "CHINA", "label": "Semaglutide compound patent upheld by China's Supreme People's Court", "category": "risk", "phrase": "In China, Novo Nordisk´s semaglutide compound patent", "page": 8, "section": "4", "kind": "pos"},
-{"value": "DKK 82,347M", "label": "Obesity care sales (Saxenda and Wegovy) in 2025, vs DKK 65,146M in 2024", "category": "products", "phrase": "were DKK 82,347 million in 2025", "page": 8, "section": "4", "kind": "pos"},
-{"value": "2032", "label": "US compound patent expiry for Ozempic, Rybelsus and Wegovy", "category": "risk", "phrase": "Ozempic®, Rybelsus®, and Wegovy® - is 2032", "page": 8, "section": "4", "kind": "neutral"},
-{"value": "DKK 49.6B", "label": "Kalundborg API plant expansion budget, fully operational in 2029", "category": "tech", "phrase": "approximately DKK 49.6 billion with realised spend of DKK 23.1 billion", "page": 10, "section": "4", "kind": "neutral"},
-{"value": "DKK 27.0B", "label": "Clayton, North Carolina expansion budget, fully operational in 2029", "category": "tech", "phrase": "approximately DKK 27.0 billion with realised spend of DKK 13.4 billion", "page": 11, "section": "4", "kind": "neutral"},
-{"value": "10,000", "label": "R&D organisation headcount at 31 December 2025", "category": "tech", "phrase": "comprising more than 10,000 employees as of 31 December 2025", "page": 13, "section": "5", "kind": "neutral"},
-{"value": "15-17%", "label": "R&D spending as a share of sales, expected to expand modestly", "category": "capital", "phrase": "current expenditure level of around 15-17% of sales", "page": 13, "section": "5", "kind": "neutral"},
-{"value": "declined", "label": "US average prices after rebates fell in 2025", "category": "risk", "phrase": "in 2025 in the United States declined.", "page": 15, "section": "5", "kind": "neg"},
-{"value": "$4.2B", "label": "340B provision to be recognised as revenue in Q1 2026", "category": "capital", "phrase": "recognise revenue of USD 4.2 billion", "page": 15, "section": "5", "kind": "pos"},
-{"value": "76.02%", "label": "Share of total votes held by Novo Holdings A/S through all A shares", "category": "stakes", "phrase": "A shares Novo Holdings A/S 1,074,872,000 100.00 76.02", "page": 23, "section": "8", "kind": "neutral"},
-{"value": "$11.7B", "label": "Price of three Catalent fill-finish sites bought from Novo Holdings in 2024", "category": "stakes", "phrase": "The purchase price of the three sites totalled USD 11.7 billion", "page": 23, "section": "8", "kind": "neutral"},
-{"value": "DKK 20B", "label": "2024 buyback completed Feb 2025; no new programme started in 2025", "category": "capital", "phrase": "equal to a transaction value of DKK 20 billion", "page": 31, "section": "16D", "kind": "neutral"}
-],
-"competitors": ["Eli Lilly", "Teva", "Hikma Pharmaceuticals PLC"],
-"products": ["Ozempic®", "Wegovy®", "Wegovy® Pill", "Rybelsus®", "Saxenda®", "Victoza®", "Awiqli®", "Fiasp®", "Levemir®", "Norditropin®", "NovoRapid®", "NovoLog®", "NovoSeven®", "Tresiba®", "Xultophy®", "Ryzodeg®", "Alhemo®", "NovoFine® Plus", "Cagrisema", "IcoSema", "Mim8", "efruxifermin", "Ziltivekimab", "Coramitug", "Etavopivat"],
-"technologies": ["GLP-1", "RNAi", "small molecules", "protein engineering", "advanced protein chemistry", "aseptic production", "Integrated Assessment Model"]
+{
+  "findings": [
+    {
+      "value": "+36%",
+      "label": "Wegovy revenue growth in 2025, its fifth year after launch",
+      "category": "products",
+      "phrase": "Wegovy®, grew 36%, to DKK 79 billion",
+      "page": 5,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "2026",
+      "label": "Wegovy Pill launched in the first quarter of 2026",
+      "category": "products",
+      "phrase": "recently launched in the first quarter of 2026",
+      "page": 5,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "GLP-1",
+      "label": "Lost volume market share in GLP-1 for obesity and diabetes in 2025",
+      "category": "rivals",
+      "phrase": "Novo Nordisk has lost volume market share in the GLP-1 market places",
+      "page": 5,
+      "section": "4",
+      "kind": "neg"
+    },
+    {
+      "value": "$4.7B",
+      "label": "Akero Therapeutics acquired for $54 a share in cash, closed 9 Dec 2025",
+      "category": "stakes",
+      "phrase": "cash (or aggregated value of 4.7 billion USD)",
+      "page": 6,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.5B",
+      "label": "Further CVR payment due on US approval of Akero's EFX in MASH cirrhosis",
+      "category": "stakes",
+      "phrase": "an additional payment of 6 USD per share in cash",
+      "page": 6,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "LILLY",
+      "label": "Eli Lilly named as the other leading company in global diabetes care",
+      "category": "rivals",
+      "phrase": "In the global diabetes market, Novo Nordisk and Eli Lilly",
+      "page": 6,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "2025",
+      "label": "Wegovy lost its lead in US obesity prescriptions to a rival GLP-1",
+      "category": "rivals",
+      "phrase": "overtaken by a competing GLP-1 based product in the beginning of 2025",
+      "page": 6,
+      "section": "4",
+      "kind": "neg"
+    },
+    {
+      "value": "DKK 127B",
+      "label": "Ozempic global sales in 2025, the company's best-selling product",
+      "category": "products",
+      "phrase": "with global sales of more than DKK 127 billion in 2025",
+      "page": 6,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "doubled",
+      "label": "Global branded obesity market volume in 2025",
+      "category": "products",
+      "phrase": "The global branded obesity market doubled by volume in 2025.",
+      "page": 6,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "compounding",
+      "label": "Unapproved compounded copies of its GLP-1 drugs persist in the US",
+      "category": "rivals",
+      "phrase": "following the resolution of the GLP-1 shortage, compounding has illicitly continued",
+      "page": 6,
+      "section": "4",
+      "kind": "neg"
+    },
+    {
+      "value": "2027",
+      "label": "Negotiated Medicare Part D prices for semaglutide drugs take effect",
+      "category": "risk",
+      "phrase": "Medicare Part D will go into effect in 2027",
+      "page": 7,
+      "section": "4",
+      "kind": "neg"
+    },
+    {
+      "value": "2026",
+      "label": "Expiry of certain patents could start to affect sales",
+      "category": "risk",
+      "phrase": "could impact sales starting in 2026",
+      "page": 7,
+      "section": "4",
+      "kind": "neg"
+    },
+    {
+      "value": "DKK 3,020M",
+      "label": "Victoza sales in 2025, down from DKK 5,482M after generic entry",
+      "category": "risk",
+      "phrase": "The total sales of Victoza® were DKK 3,020 million in 2025",
+      "page": 7,
+      "section": "4",
+      "kind": "neg"
+    },
+    {
+      "value": "CHINA",
+      "label": "Semaglutide compound patent upheld by China's Supreme People's Court",
+      "category": "risk",
+      "phrase": "In China, Novo Nordisk´s semaglutide compound patent",
+      "page": 8,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "DKK 82,347M",
+      "label": "Obesity care sales (Saxenda and Wegovy) in 2025, vs DKK 65,146M in 2024",
+      "category": "products",
+      "phrase": "were DKK 82,347 million in 2025",
+      "page": 8,
+      "section": "4",
+      "kind": "pos"
+    },
+    {
+      "value": "2032",
+      "label": "US compound patent expiry for Ozempic, Rybelsus and Wegovy",
+      "category": "risk",
+      "phrase": "Ozempic®, Rybelsus®, and Wegovy® - is 2032",
+      "page": 8,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "DKK 49.6B",
+      "label": "Kalundborg API plant expansion budget, fully operational in 2029",
+      "category": "tech",
+      "phrase": "approximately DKK 49.6 billion with realised spend of DKK 23.1 billion",
+      "page": 10,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "DKK 27.0B",
+      "label": "Clayton, North Carolina expansion budget, fully operational in 2029",
+      "category": "tech",
+      "phrase": "approximately DKK 27.0 billion with realised spend of DKK 13.4 billion",
+      "page": 11,
+      "section": "4",
+      "kind": "neutral"
+    },
+    {
+      "value": "10,000",
+      "label": "R&D organisation headcount at 31 December 2025",
+      "category": "tech",
+      "phrase": "comprising more than 10,000 employees as of 31 December 2025",
+      "page": 13,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "15-17%",
+      "label": "R&D spending as a share of sales, expected to expand modestly",
+      "category": "capital",
+      "phrase": "current expenditure level of around 15-17% of sales",
+      "page": 13,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "declined",
+      "label": "US average prices after rebates fell in 2025",
+      "category": "risk",
+      "phrase": "in 2025 in the United States declined.",
+      "page": 15,
+      "section": "5",
+      "kind": "neg"
+    },
+    {
+      "value": "$4.2B",
+      "label": "340B provision to be recognised as revenue in Q1 2026",
+      "category": "capital",
+      "phrase": "recognise revenue of USD 4.2 billion",
+      "page": 15,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "76.02%",
+      "label": "Share of total votes held by Novo Holdings A/S through all A shares",
+      "category": "stakes",
+      "phrase": "A shares Novo Holdings A/S 1,074,872,000 100.00 76.02",
+      "page": 23,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$11.7B",
+      "label": "Price of three Catalent fill-finish sites bought from Novo Holdings in 2024",
+      "category": "stakes",
+      "phrase": "The purchase price of the three sites totalled USD 11.7 billion",
+      "page": 23,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "DKK 20B",
+      "label": "2024 buyback completed Feb 2025; no new programme started in 2025",
+      "category": "capital",
+      "phrase": "equal to a transaction value of DKK 20 billion",
+      "page": 31,
+      "section": "16D",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Eli Lilly",
+    "Teva",
+    "Hikma Pharmaceuticals PLC"
+  ],
+  "products": [
+    "Ozempic®",
+    "Wegovy®",
+    "Wegovy® Pill",
+    "Rybelsus®",
+    "Saxenda®",
+    "Victoza®",
+    "Awiqli®",
+    "Fiasp®",
+    "Levemir®",
+    "Norditropin®",
+    "NovoRapid®",
+    "NovoLog®",
+    "NovoSeven®",
+    "Tresiba®",
+    "Xultophy®",
+    "Ryzodeg®",
+    "Alhemo®",
+    "NovoFine® Plus",
+    "Cagrisema",
+    "IcoSema",
+    "Mim8",
+    "efruxifermin",
+    "Ziltivekimab",
+    "Coramitug",
+    "Etavopivat"
+  ],
+  "technologies": [
+    "GLP-1",
+    "RNAi",
+    "small molecules",
+    "protein engineering",
+    "advanced protein chemistry",
+    "aseptic production",
+    "Integrated Assessment Model"
+  ],
+  "brief": [
+    "Novo Nordisk's Wegovy revenue grew 36% in 2025 and obesity care sales reached DKK 82,347M, with Ozempic its best seller at DKK 127B. Even so, the company lost volume share in GLP-1 and Wegovy lost its lead in U.S. obesity prescriptions to a rival.",
+    "U.S. prices after rebates declined, compounded copies of its drugs persist, and negotiated Medicare prices for semaglutide take effect in 2027. The company bought Akero Therapeutics for $4.7B and is expanding plants in Kalundborg and North Carolina. This filing keeps its financial statements in an exhibit."
+  ]
 }

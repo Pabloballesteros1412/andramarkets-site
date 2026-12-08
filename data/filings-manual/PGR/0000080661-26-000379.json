@@ -1,29 +1,236 @@
-{"findings": [
-{"value": "$2,542M", "label": "Q3 2026 net income, down $73M from $2,615M a year earlier", "category": "capital", "phrase": "Net income 2,542 2,615 8,671 8,357", "page": 1, "section": "I.1", "kind": "neg"},
-{"value": "$14.83", "label": "Diluted EPS for the first nine months of 2026, up from $14.21", "category": "capital", "phrase": "Diluted: Earnings per common share 4.37 4.45 14.83 14.21", "page": 1, "section": "I.1", "kind": "pos"},
-{"value": "$12,492M", "label": "Operating cash flow, nine months 2026, down from $14,378M", "category": "capital", "phrase": "Net cash provided by operating activities 12,492 14,378", "page": 4, "section": "I.1", "kind": "neg"},
-{"value": "$13.50", "label": "Annual-variable dividend per share declared Dec 2025, paid Jan 2026 ($7,913M)", "category": "capital", "phrase": "December 2025 January 2026 13.50 7,913", "page": 26, "section": "I.1", "kind": "neutral"},
-{"value": "5.15%", "label": "Coupon on $1B of senior notes due 2036, issued March 2026", "category": "capital", "phrase": "$1 billion of 5.15% Senior Notes due 2036", "page": 18, "section": "I.1", "kind": "neutral"},
-{"value": "$1,536M", "label": "Favorable prior-year reserve development, first nine months of 2026", "category": "capital", "phrase": "We experienced favorable reserve development of $1,536 million", "page": 19, "section": "I.1", "kind": "pos"},
-{"value": "19.6%", "label": "Debt-to-total capital at Sept 30, 2026, up from 16.3% a year earlier", "category": "capital", "phrase": "Our debt-to-total capital ratio was 19.6%", "page": 30, "section": "I.2", "kind": "neutral"},
-{"value": "$1.6B", "label": "Cost of 7.7 million common shares repurchased in the first nine months of 2026", "category": "capital", "phrase": "repurchased 7.7 million common shares, at a total cost of $1.6 billion", "page": 30, "section": "I.2", "kind": "neutral"},
-{"value": "+18%", "label": "Q3 2026 advertising expense of $1.6B, up on a year earlier", "category": "capital", "phrase": "advertising expense was $1.6 billion, or 18% higher", "page": 28, "section": "I.2", "kind": "neutral"},
-{"value": "Colorado", "label": "One of three states with certified class actions over total-loss valuation", "category": "risk", "phrase": "applying a negotiation adjustment in Colorado, North Carolina, and Ohio", "page": 25, "section": "I.1", "kind": "neg"},
-{"value": "+16%", "label": "Q3 2026 personal injury protection severity change, driven by New York", "category": "risk", "phrase": "Personal injury protection 16 6", "page": 35, "section": "I.2", "kind": "neg"},
-{"value": "$1.2B", "label": "Florida policyholder credits paid in Q1 2026, cutting operating cash flow", "category": "risk", "phrase": "the $1.2 billion Florida policyholder credits paid", "page": 30, "section": "I.2", "kind": "neg"},
-{"value": "$2,730M", "label": "After-tax net unrealized loss on fixed maturities at Sept 30, 2026", "category": "risk", "phrase": "of $2,730 million, compared to a total after-tax net unrealized gain", "page": 43, "section": "I.2", "kind": "neg"},
-{"value": "$1.9B", "label": "Property catastrophe reinsurance coverage in losses and ALAE", "category": "risk", "phrase": "includes coverage for $1.9 billion in losses and ALAE", "page": 34, "section": "I.2", "kind": "neutral"},
-{"value": "85%", "label": "Share of personal auto premiums in states with the latest Snapshot segmentation model", "category": "tech", "phrase": "85% of countrywide personal auto net premiums written", "page": 28, "section": "I.2", "kind": "neutral"},
-{"value": "California", "label": "Only state where the Snapshot usage-based program is not available", "category": "tech", "phrase": "Snapshot is available in all states, other than California", "page": 28, "section": "I.2", "kind": "neutral"},
-{"value": "$5.8B", "label": "Investments held in a non-insurance subsidiary of the holding company", "category": "stakes", "phrase": "$5.8 billion of investments in a consolidated, non-insurance subsidiary", "page": 31, "section": "I.2", "kind": "neutral"},
-{"value": "Russell 1000", "label": "Index the common equity portfolio primarily tracks", "category": "stakes", "phrase": "Our common equities portfolio is primarily indexed to the Russell 1000.", "page": 43, "section": "I.2", "kind": "neutral"},
-{"value": "−9%", "label": "Personal auto policy life expectancy change in Q3 2026, tied to competition", "category": "rivals", "phrase": "12-month total personal auto policy life expectancy decreased 9% year over year", "page": 29, "section": "I.2", "kind": "neg"},
-{"value": "−7%", "label": "Personal property policy life expectancy change, amid more competition", "category": "rivals", "phrase": "Our trailing 12-month policy life expectancy was down 7%", "page": 29, "section": "I.2", "kind": "neg"},
-{"value": "11.3%", "label": "Companywide underwriting profit margin, Q3 2026 (goal: 4%)", "category": "products", "phrase": "producing a companywide underwriting profit margin of 11.3%", "page": 27, "section": "I.2", "kind": "pos"},
-{"value": "$22.3B", "label": "Q3 2026 companywide net premiums written, up 4%", "category": "products", "phrase": "Companywide net premiums written were $22.3 billion", "page": 27, "section": "I.2", "kind": "pos"},
-{"value": "+2.4M", "label": "Policies in force added over the year to Sept 30, 2026 (up 6%)", "category": "products", "phrase": "Policies in force increased 6%, or by 2.4 million policies", "page": 27, "section": "I.2", "kind": "pos"},
-{"value": "7.4%", "label": "Commercial Lines underwriting margin in Q3 2026, down from 10.8%", "category": "products", "phrase": "Total Commercial Lines generated an underwriting profit margin of 7.4%", "page": 28, "section": "I.2", "kind": "neg"}
-],
-"competitors": [],
-"products": ["Snapshot", "Personal Lines", "Commercial Lines", "Progressive Fleet & Specialty Programs", "business owners’ policy"],
-"technologies": ["usage-based insurance", "mobile application"]}
+{
+  "findings": [
+    {
+      "value": "$2,542M",
+      "label": "Q3 2026 net income, down $73M from $2,615M a year earlier",
+      "category": "capital",
+      "phrase": "Net income 2,542 2,615 8,671 8,357",
+      "page": 1,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$14.83",
+      "label": "Diluted EPS for the first nine months of 2026, up from $14.21",
+      "category": "capital",
+      "phrase": "Diluted: Earnings per common share 4.37 4.45 14.83 14.21",
+      "page": 1,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$12,492M",
+      "label": "Operating cash flow, nine months 2026, down from $14,378M",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 12,492 14,378",
+      "page": 4,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$13.50",
+      "label": "Annual-variable dividend per share declared Dec 2025, paid Jan 2026 ($7,913M)",
+      "category": "capital",
+      "phrase": "December 2025 January 2026 13.50 7,913",
+      "page": 26,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "5.15%",
+      "label": "Coupon on $1B of senior notes due 2036, issued March 2026",
+      "category": "capital",
+      "phrase": "$1 billion of 5.15% Senior Notes due 2036",
+      "page": 18,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,536M",
+      "label": "Favorable prior-year reserve development, first nine months of 2026",
+      "category": "capital",
+      "phrase": "We experienced favorable reserve development of $1,536 million",
+      "page": 19,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "19.6%",
+      "label": "Debt-to-total capital at Sept 30, 2026, up from 16.3% a year earlier",
+      "category": "capital",
+      "phrase": "Our debt-to-total capital ratio was 19.6%",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.6B",
+      "label": "Cost of 7.7 million common shares repurchased in the first nine months of 2026",
+      "category": "capital",
+      "phrase": "repurchased 7.7 million common shares, at a total cost of $1.6 billion",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+18%",
+      "label": "Q3 2026 advertising expense of $1.6B, up on a year earlier",
+      "category": "capital",
+      "phrase": "advertising expense was $1.6 billion, or 18% higher",
+      "page": 28,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Colorado",
+      "label": "One of three states with certified class actions over total-loss valuation",
+      "category": "risk",
+      "phrase": "applying a negotiation adjustment in Colorado, North Carolina, and Ohio",
+      "page": 25,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "+16%",
+      "label": "Q3 2026 personal injury protection severity change, driven by New York",
+      "category": "risk",
+      "phrase": "Personal injury protection 16 6",
+      "page": 35,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.2B",
+      "label": "Florida policyholder credits paid in Q1 2026, cutting operating cash flow",
+      "category": "risk",
+      "phrase": "the $1.2 billion Florida policyholder credits paid",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$2,730M",
+      "label": "After-tax net unrealized loss on fixed maturities at Sept 30, 2026",
+      "category": "risk",
+      "phrase": "of $2,730 million, compared to a total after-tax net unrealized gain",
+      "page": 43,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.9B",
+      "label": "Property catastrophe reinsurance coverage in losses and ALAE",
+      "category": "risk",
+      "phrase": "includes coverage for $1.9 billion in losses and ALAE",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "85%",
+      "label": "Share of personal auto premiums in states with the latest Snapshot segmentation model",
+      "category": "tech",
+      "phrase": "85% of countrywide personal auto net premiums written",
+      "page": 28,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "California",
+      "label": "Only state where the Snapshot usage-based program is not available",
+      "category": "tech",
+      "phrase": "Snapshot is available in all states, other than California",
+      "page": 28,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.8B",
+      "label": "Investments held in a non-insurance subsidiary of the holding company",
+      "category": "stakes",
+      "phrase": "$5.8 billion of investments in a consolidated, non-insurance subsidiary",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Russell 1000",
+      "label": "Index the common equity portfolio primarily tracks",
+      "category": "stakes",
+      "phrase": "Our common equities portfolio is primarily indexed to the Russell 1000.",
+      "page": 43,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "−9%",
+      "label": "Personal auto policy life expectancy change in Q3 2026, tied to competition",
+      "category": "rivals",
+      "phrase": "12-month total personal auto policy life expectancy decreased 9% year over year",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "−7%",
+      "label": "Personal property policy life expectancy change, amid more competition",
+      "category": "rivals",
+      "phrase": "Our trailing 12-month policy life expectancy was down 7%",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "11.3%",
+      "label": "Companywide underwriting profit margin, Q3 2026 (goal: 4%)",
+      "category": "products",
+      "phrase": "producing a companywide underwriting profit margin of 11.3%",
+      "page": 27,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$22.3B",
+      "label": "Q3 2026 companywide net premiums written, up 4%",
+      "category": "products",
+      "phrase": "Companywide net premiums written were $22.3 billion",
+      "page": 27,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+2.4M",
+      "label": "Policies in force added over the year to Sept 30, 2026 (up 6%)",
+      "category": "products",
+      "phrase": "Policies in force increased 6%, or by 2.4 million policies",
+      "page": 27,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "7.4%",
+      "label": "Commercial Lines underwriting margin in Q3 2026, down from 10.8%",
+      "category": "products",
+      "phrase": "Total Commercial Lines generated an underwriting profit margin of 7.4%",
+      "page": 28,
+      "section": "I.2",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Snapshot",
+    "Personal Lines",
+    "Commercial Lines",
+    "Progressive Fleet & Specialty Programs",
+    "business owners’ policy"
+  ],
+  "technologies": [
+    "usage-based insurance",
+    "mobile application"
+  ],
+  "brief": [
+    "Progressive's third-quarter 2026 net income was $2,542M, slightly down, on net premiums written of $22.3B, up 4%. The companywide underwriting margin was 11.3%, against a goal of 4%.",
+    "Policy life expectancy fell 9% in personal auto and 7% in property amid more competition, and advertising expense rose 18%. The company paid $1.2B of Florida policyholder credits and carries a $2,730M unrealized loss on fixed maturities."
+  ]
+}

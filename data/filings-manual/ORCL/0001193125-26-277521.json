@@ -1,30 +1,300 @@
-{"findings": [
-{"value": "$67,357M", "label": "FY2026 revenue (year to 31 May 2026), against $57,399M a year earlier", "category": "capital", "phrase": "Total revenues 67,357 57,399 52,961", "page": 65, "section": "15", "kind": "pos"},
-{"value": "$17,087M", "label": "FY2026 net income, against $12,443M a year earlier", "category": "capital", "phrase": "Net income 17,087 12,443 10,467", "page": 65, "section": "15", "kind": "pos"},
-{"value": "$5.83", "label": "FY2026 diluted earnings per share, against $4.34 a year earlier", "category": "capital", "phrase": "Diluted 5.83 4.34 3.71", "page": 65, "section": "15", "kind": "pos"},
-{"value": "$638B", "label": "Remaining performance obligations at 31 May 2026, up from $138B a year earlier", "category": "capital", "phrase": "Remaining performance obligations were $638 billion and $138 billion", "page": 55, "section": "1", "kind": "pos"},
-{"value": "$55.7B", "label": "FY2026 cash spent on capital expenditures, up from $21.2B, for data centers", "category": "capital", "phrase": "increased from $21.2 billion in fiscal 2025 to $55.7 billion", "page": 55, "section": "1", "kind": "neutral"},
-{"value": "−$23,686M", "label": "FY2026 free cash flow, against −$394M a year earlier", "category": "capital", "phrase": "Free cash flow (23,686 * (394", "page": 53, "section": "1", "kind": "neg"},
-{"value": "$31,977M", "label": "FY2026 cash from operations, up 54% on a year earlier", "category": "capital", "phrase": "Net cash provided by operating activities 31,977 54% 20,821", "page": 52, "section": "1", "kind": "pos"},
-{"value": "$129.5B", "label": "Outstanding debt at 31 May 2026, maturing between 2026 and 2066", "category": "risk", "phrase": "an aggregate of $129.5 billion of outstanding indebtedness", "page": 32, "section": "1A", "kind": "neg"},
-{"value": "$260B", "label": "Lease commitments not yet begun, mostly data centers, for 15 to 19 years", "category": "risk", "phrase": "we had $260 billion of additional lease commitments", "page": 90, "section": "15", "kind": "neg"},
-{"value": "$933M", "label": "FY2026 tax charge from the One, Big, Beautiful Bill Act", "category": "risk", "phrase": "we recorded a net tax expense of $933 million", "page": 100, "section": "15", "kind": "neg"},
-{"value": "Delaware", "label": "Securities class action over cloud infrastructure statements, filed Feb 2026", "category": "risk", "phrase": "a putative class action, brought by an alleged stockholder", "page": 104, "section": "3", "kind": "neg"},
-{"value": "€500", "label": "Damages sought per Dutch internet user in the Netherlands privacy class action", "category": "risk", "phrase": "fixed amount of €500 per Dutch internet user", "page": 104, "section": "3", "kind": "neg"},
-{"value": "$2.1B", "label": "Total expected cost of the 2026 restructuring plan, tied to AI adoption", "category": "risk", "phrase": "associated with the 2026 Restructuring Plan are up to $2.1 billion", "page": 86, "section": "15", "kind": "neg"},
-{"value": "$2.7B", "label": "Gain on selling the Ampere stake to SoftBank for $4.3B in cash", "category": "stakes", "phrase": "We recorded $2.7 billion of realized gain", "page": 74, "section": "15", "kind": "pos"},
-{"value": "15%", "label": "Oracle's stake in TikTok USDS Joint Venture LLC", "category": "stakes", "phrase": "in which we have an ownership interest of 15%", "page": 74, "section": "15", "kind": "neutral"},
-{"value": "$5.0B", "label": "Net proceeds from 6.50% Series D Mandatory Convertible Preferred Stock, Feb 2026", "category": "stakes", "phrase": "We received cash proceeds of $5.0 billion, net of issuance costs.", "page": 53, "section": "1", "kind": "neutral"},
-{"value": "$20B", "label": "At-the-market common stock program set up Feb 2026; no shares sold by May", "category": "stakes", "phrase": "aggregate sales proceeds of up to $20 billion", "page": 53, "section": "1", "kind": "neutral"},
-{"value": "181", "label": "Data center locations worldwide, substantially all leased, for Oracle Cloud", "category": "tech", "phrase": "approximately 181 data center locations globally", "page": 36, "section": "2", "kind": "neutral"},
-{"value": "$10.3B", "label": "FY2026 research and development spending, up from $9.9B", "category": "tech", "phrase": "we invested $10.3 billion, $9.9 billion and $8.9 billion", "page": 2, "section": "1", "kind": "neutral"},
-{"value": "$19B", "label": "Purchase commitments for cloud infrastructure signed after year end, five years", "category": "tech", "phrase": "an additional $19 billion of unconditional purchase commitments", "page": 90, "section": "15", "kind": "neutral"},
-{"value": "+77%", "label": "FY2026 cloud infrastructure revenue growth, to $18,101M", "category": "products", "phrase": "Cloud infrastructure 18,101 77% 75% 10,234", "page": 46, "section": "1", "kind": "pos"},
-{"value": "51%", "label": "Cloud share of total revenue in FY2026, up from 43% and 37%", "category": "products", "phrase": "cloud revenues represented 51%, 43% and 37%", "page": 2, "section": "1", "kind": "pos"},
-{"value": "−9%", "label": "FY2026 software license revenue change, to $4,737M", "category": "products", "phrase": "Software license 4,737 -9% -10% 5,201", "page": 46, "section": "1", "kind": "neg"},
-{"value": "SAP", "label": "Named among the largest competitors, with Microsoft, Amazon and Salesforce", "category": "rivals", "phrase": "Salesforce, Inc. and SAP SE", "page": 11, "section": "1", "kind": "neutral"},
-{"value": "Epic", "label": "Healthcare IT competitor named after the Cerner acquisition", "category": "rivals", "phrase": "Epic Systems Corporation and InterSystems Corporation", "page": 11, "section": "1", "kind": "neutral"}
-],
-"competitors": ["Adobe Systems Incorporated", "Alphabet Inc.", "Amazon.com, Inc.", "Cisco Systems, Inc.", "Intel Corporation", "International Business Machines Corporation", "Microsoft Corporation", "Salesforce, Inc.", "SAP SE", "Hewlett-Packard Enterprise", "Workday, Inc.", "Allscripts Healthcare Solutions, Inc.", "Arcadia Solutions", "athenahealth, Inc.", "Epic Systems Corporation", "InterSystems Corporation", "Microsoft Azure", "Amazon Web Services", "Google Cloud"],
-"products": ["Oracle Cloud Infrastructure", "Oracle Cloud Applications", "Oracle Fusion Cloud Enterprise Resource Planning", "Oracle Fusion Cloud Human Capital Management", "Oracle Fusion Cloud Customer Experience", "NetSuite Applications Suite", "Oracle Health", "Oracle AI Database", "Oracle Autonomous AI Database", "MySQL HeatWave", "Oracle Exadata Cloud@Customer", "Oracle Exadata Database Machine", "OCI Dedicated Region", "OCI Sovereign Cloud", "Oracle Alloy", "Oracle Compute Cloud@Customer", "Oracle Roving Edge Infrastructure", "Oracle Middleware", "Oracle WebLogic Server", "Oracle Identity Manager", "Oracle Linux", "Oracle Enterprise Manager", "Oracle E-Business Suite", "PeopleSoft", "JD Edwards"],
-"technologies": ["Java", "SQL", "HTML5", "AI Vector Search", "Select AI", "Private AI Agent Factory", "Oracle APEX", "Oracle Engineered Systems", "generative AI", "agentic AI", "machine learning", "blockchain", "Service-Oriented Architecture", "Oracle Zero Data Loss Autonomous Recovery Service", "Oracle Analytics Cloud", "Oracle Cloud Observability and Management", "graphics processing unit"]}
+{
+  "findings": [
+    {
+      "value": "$67,357M",
+      "label": "FY2026 revenue (year to 31 May 2026), against $57,399M a year earlier",
+      "category": "capital",
+      "phrase": "Total revenues 67,357 57,399 52,961",
+      "page": 65,
+      "section": "15",
+      "kind": "pos"
+    },
+    {
+      "value": "$17,087M",
+      "label": "FY2026 net income, against $12,443M a year earlier",
+      "category": "capital",
+      "phrase": "Net income 17,087 12,443 10,467",
+      "page": 65,
+      "section": "15",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.83",
+      "label": "FY2026 diluted earnings per share, against $4.34 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted 5.83 4.34 3.71",
+      "page": 65,
+      "section": "15",
+      "kind": "pos"
+    },
+    {
+      "value": "$638B",
+      "label": "Remaining performance obligations at 31 May 2026, up from $138B a year earlier",
+      "category": "capital",
+      "phrase": "Remaining performance obligations were $638 billion and $138 billion",
+      "page": 55,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$55.7B",
+      "label": "FY2026 cash spent on capital expenditures, up from $21.2B, for data centers",
+      "category": "capital",
+      "phrase": "increased from $21.2 billion in fiscal 2025 to $55.7 billion",
+      "page": 55,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$23,686M",
+      "label": "FY2026 free cash flow, against −$394M a year earlier",
+      "category": "capital",
+      "phrase": "Free cash flow (23,686 * (394",
+      "page": 53,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$31,977M",
+      "label": "FY2026 cash from operations, up 54% on a year earlier",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 31,977 54% 20,821",
+      "page": 52,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$129.5B",
+      "label": "Outstanding debt at 31 May 2026, maturing between 2026 and 2066",
+      "category": "risk",
+      "phrase": "an aggregate of $129.5 billion of outstanding indebtedness",
+      "page": 32,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$260B",
+      "label": "Lease commitments not yet begun, mostly data centers, for 15 to 19 years",
+      "category": "risk",
+      "phrase": "we had $260 billion of additional lease commitments",
+      "page": 90,
+      "section": "15",
+      "kind": "neg"
+    },
+    {
+      "value": "$933M",
+      "label": "FY2026 tax charge from the One, Big, Beautiful Bill Act",
+      "category": "risk",
+      "phrase": "we recorded a net tax expense of $933 million",
+      "page": 100,
+      "section": "15",
+      "kind": "neg"
+    },
+    {
+      "value": "Delaware",
+      "label": "Securities class action over cloud infrastructure statements, filed Feb 2026",
+      "category": "risk",
+      "phrase": "a putative class action, brought by an alleged stockholder",
+      "page": 104,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "€500",
+      "label": "Damages sought per Dutch internet user in the Netherlands privacy class action",
+      "category": "risk",
+      "phrase": "fixed amount of €500 per Dutch internet user",
+      "page": 104,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.1B",
+      "label": "Total expected cost of the 2026 restructuring plan, tied to AI adoption",
+      "category": "risk",
+      "phrase": "associated with the 2026 Restructuring Plan are up to $2.1 billion",
+      "page": 86,
+      "section": "15",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.7B",
+      "label": "Gain on selling the Ampere stake to SoftBank for $4.3B in cash",
+      "category": "stakes",
+      "phrase": "We recorded $2.7 billion of realized gain",
+      "page": 74,
+      "section": "15",
+      "kind": "pos"
+    },
+    {
+      "value": "15%",
+      "label": "Oracle's stake in TikTok USDS Joint Venture LLC",
+      "category": "stakes",
+      "phrase": "in which we have an ownership interest of 15%",
+      "page": 74,
+      "section": "15",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.0B",
+      "label": "Net proceeds from 6.50% Series D Mandatory Convertible Preferred Stock, Feb 2026",
+      "category": "stakes",
+      "phrase": "We received cash proceeds of $5.0 billion, net of issuance costs.",
+      "page": 53,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$20B",
+      "label": "At-the-market common stock program set up Feb 2026; no shares sold by May",
+      "category": "stakes",
+      "phrase": "aggregate sales proceeds of up to $20 billion",
+      "page": 53,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "181",
+      "label": "Data center locations worldwide, substantially all leased, for Oracle Cloud",
+      "category": "tech",
+      "phrase": "approximately 181 data center locations globally",
+      "page": 36,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.3B",
+      "label": "FY2026 research and development spending, up from $9.9B",
+      "category": "tech",
+      "phrase": "we invested $10.3 billion, $9.9 billion and $8.9 billion",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$19B",
+      "label": "Purchase commitments for cloud infrastructure signed after year end, five years",
+      "category": "tech",
+      "phrase": "an additional $19 billion of unconditional purchase commitments",
+      "page": 90,
+      "section": "15",
+      "kind": "neutral"
+    },
+    {
+      "value": "+77%",
+      "label": "FY2026 cloud infrastructure revenue growth, to $18,101M",
+      "category": "products",
+      "phrase": "Cloud infrastructure 18,101 77% 75% 10,234",
+      "page": 46,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "51%",
+      "label": "Cloud share of total revenue in FY2026, up from 43% and 37%",
+      "category": "products",
+      "phrase": "cloud revenues represented 51%, 43% and 37%",
+      "page": 2,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "−9%",
+      "label": "FY2026 software license revenue change, to $4,737M",
+      "category": "products",
+      "phrase": "Software license 4,737 -9% -10% 5,201",
+      "page": 46,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "SAP",
+      "label": "Named among the largest competitors, with Microsoft, Amazon and Salesforce",
+      "category": "rivals",
+      "phrase": "Salesforce, Inc. and SAP SE",
+      "page": 11,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Epic",
+      "label": "Healthcare IT competitor named after the Cerner acquisition",
+      "category": "rivals",
+      "phrase": "Epic Systems Corporation and InterSystems Corporation",
+      "page": 11,
+      "section": "1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Adobe Systems Incorporated",
+    "Alphabet Inc.",
+    "Amazon.com, Inc.",
+    "Cisco Systems, Inc.",
+    "Intel Corporation",
+    "International Business Machines Corporation",
+    "Microsoft Corporation",
+    "Salesforce, Inc.",
+    "SAP SE",
+    "Hewlett-Packard Enterprise",
+    "Workday, Inc.",
+    "Allscripts Healthcare Solutions, Inc.",
+    "Arcadia Solutions",
+    "athenahealth, Inc.",
+    "Epic Systems Corporation",
+    "InterSystems Corporation",
+    "Microsoft Azure",
+    "Amazon Web Services",
+    "Google Cloud"
+  ],
+  "products": [
+    "Oracle Cloud Infrastructure",
+    "Oracle Cloud Applications",
+    "Oracle Fusion Cloud Enterprise Resource Planning",
+    "Oracle Fusion Cloud Human Capital Management",
+    "Oracle Fusion Cloud Customer Experience",
+    "NetSuite Applications Suite",
+    "Oracle Health",
+    "Oracle AI Database",
+    "Oracle Autonomous AI Database",
+    "MySQL HeatWave",
+    "Oracle Exadata Cloud@Customer",
+    "Oracle Exadata Database Machine",
+    "OCI Dedicated Region",
+    "OCI Sovereign Cloud",
+    "Oracle Alloy",
+    "Oracle Compute Cloud@Customer",
+    "Oracle Roving Edge Infrastructure",
+    "Oracle Middleware",
+    "Oracle WebLogic Server",
+    "Oracle Identity Manager",
+    "Oracle Linux",
+    "Oracle Enterprise Manager",
+    "Oracle E-Business Suite",
+    "PeopleSoft",
+    "JD Edwards"
+  ],
+  "technologies": [
+    "Java",
+    "SQL",
+    "HTML5",
+    "AI Vector Search",
+    "Select AI",
+    "Private AI Agent Factory",
+    "Oracle APEX",
+    "Oracle Engineered Systems",
+    "generative AI",
+    "agentic AI",
+    "machine learning",
+    "blockchain",
+    "Service-Oriented Architecture",
+    "Oracle Zero Data Loss Autonomous Recovery Service",
+    "Oracle Analytics Cloud",
+    "Oracle Cloud Observability and Management",
+    "graphics processing unit"
+  ],
+  "brief": [
+    "Oracle's fiscal 2026 revenue was $67,357M, against $57,399M, with net income of $17,087M. Cloud infrastructure revenue grew 77%, and remaining performance obligations jumped to $638B from $138B.",
+    "Capital expenditures rose to $55.7B from $21.2B, turning free cash flow to −$23,686M. Debt stood at $129.5B, with $260B of data center lease commitments not yet begun. The company raised preferred stock and announced a restructuring plan expected to cost $2.1B."
+  ]
+}
