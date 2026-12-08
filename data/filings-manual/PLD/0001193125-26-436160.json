@@ -1,30 +1,247 @@
-{"findings": [
-{"value": "$2,857M", "label": "Net earnings to common stockholders, nine months 2026 (vs $1,924M)", "category": "capital", "phrase": "Net earnings attributable to common stockholders 2,857 1,924", "page": 53, "section": "I.2", "kind": "pos"},
-{"value": "$3.04", "label": "Diluted EPS, nine months 2026 (vs $2.06); Q3 $0.86 vs $0.82", "category": "capital", "phrase": "Diluted 0.86 0.82 3.04 2.06", "page": 21, "section": "I.1", "kind": "pos"},
-{"value": "$4,544M", "label": "Core FFO to common stockholders/unitholders, nine months 2026 (vs $4,178M)", "category": "capital", "phrase": "Core FFO attributable to common stockholders/unitholders 4,544 4,178", "page": 53, "section": "I.2", "kind": "pos"},
-{"value": "$4,393M", "label": "Operating cash flow, nine months 2026 (vs $3,850M)", "category": "capital", "phrase": "Net cash provided by (used in) operating activities 4,393 3,850", "page": 49, "section": "I.2", "kind": "pos"},
-{"value": "$36.8B", "label": "Total debt at Sep 30, 2026, 8-year average term at 3.2%", "category": "capital", "phrase": "our total debt was $36.8 billion with a weighted average term", "page": 37, "section": "I.2", "kind": "neutral"},
-{"value": "$8.8B", "label": "Total available liquidity at Sep 30, 2026", "category": "capital", "phrase": "we had total available liquidity of $8.8 billion", "page": 36, "section": "I.2", "kind": "pos"},
-{"value": "$2.4B", "label": "Net proceeds from August 2026 offering of 17.25 million shares", "category": "capital", "phrase": "We received approximately $2.4 billion in net proceeds from the Offering.", "page": 12, "section": "I.1", "kind": "neutral"},
-{"value": "$1.07", "label": "Quarterly dividend per common share in 2026, up from $1.01", "category": "capital", "phrase": "We paid quarterly cash dividends of $1.07 and $1.01", "page": 51, "section": "I.2", "kind": "pos"},
-{"value": "A2", "label": "Moody's credit rating (A from S&P), both with stable outlooks", "category": "capital", "phrase": "A from Standard and Poor's and A2 from Moody's", "page": 48, "section": "I.2", "kind": "pos"},
-{"value": "£3.6B", "label": "2026 Term Loan commitments, available only on closing of SEGRO deal", "category": "capital", "phrase": "with aggregate commitments of £3.6 billion ($4.7 billion", "page": 37, "section": "I.2", "kind": "neutral"},
-{"value": "$1.2B", "label": "Scheduled debt principal due in rest of 2026; $2.0B due in 2027", "category": "risk", "phrase": "scheduled principal payments of $1.2 billion in the remainder of 2026", "page": 46, "section": "I.2", "kind": "neutral"},
-{"value": "2027", "label": "SEGRO deal still needs regulatory approvals; completion expected first half 2027", "category": "risk", "phrase": "the Acquisition will be completed in the first half of 2027.", "page": 34, "section": "I.2", "kind": "neutral"},
-{"value": "$148M", "label": "Cash payment on FX contracts if the U.S. dollar weakened 10%", "category": "risk", "phrase": "could result in a $148 million cash payment", "page": 54, "section": "I.3", "kind": "neg"},
-{"value": "22.8%", "label": "Estimated development margin on 2026 stabilizations, down from 27.7%", "category": "risk", "phrase": "Estimated weighted average margin (2) 22.8 27.7", "page": 40, "section": "I.2", "kind": "neg"},
-{"value": "SEGRO", "label": "Agreed in August 2026 to acquire all of UK-listed SEGRO plc", "category": "stakes", "phrase": "Co-operation Agreement with SEGRO to acquire the entire issued", "page": 34, "section": "I.2", "kind": "neutral"},
-{"value": "0.0920", "label": "Prologis shares offered for each SEGRO share", "category": "stakes", "phrase": "SEGRO shareholders will receive 0.0920 shares of Prologis common stock", "page": 12, "section": "I.1", "kind": "neutral"},
-{"value": "£3.5B", "label": "SEGRO partial cash alternative, 25% of total consideration", "category": "stakes", "phrase": "partial cash alternative of up to approximately £3.5 billion", "page": 34, "section": "I.2", "kind": "neutral"},
-{"value": "74", "label": "Properties consolidated after buying partner out of an Asia venture (23M sq ft)", "category": "stakes", "phrase": "consolidated 74 operating properties aggregating 23 million square feet", "page": 15, "section": "I.1", "kind": "pos"},
-{"value": "$62.8B", "label": "Gross book value of portfolio held by unconsolidated co-investment ventures", "category": "stakes", "phrase": "co-investment ventures was $62.8 billion across an aggregate", "page": 36, "section": "I.2", "kind": "neutral"},
-{"value": "680 MW", "label": "Power capacity of data centers in the development portfolio ($2.6B TEI)", "category": "tech", "phrase": "data centers with power capacity of 680 megawatts", "page": 40, "section": "I.2", "kind": "pos"},
-{"value": "$2.1B", "label": "Data center developments among $3.9B of 2026 development starts", "category": "tech", "phrase": "including $2.1 billion of data center developments", "page": 37, "section": "I.2", "kind": "pos"},
-{"value": "95.5%", "label": "Operating portfolio occupancy at Sep 30, 2026 (our share)", "category": "products", "phrase": "occupancy in our operating portfolio of 95.5%", "page": 36, "section": "I.2", "kind": "pos"},
-{"value": "+38.0%", "label": "Net effective rent change on Q3 2026 lease rollovers", "category": "products", "phrase": "resulted in increases of 38.0% in NER", "page": 35, "section": "I.2", "kind": "pos"},
-{"value": "16%", "label": "Estimated amount by which market rents exceed in-place rents", "category": "products", "phrase": "remaining lease mark-to-market is approximately 16%", "page": 35, "section": "I.2", "kind": "pos"},
-{"value": "1.3B sq ft", "label": "Size of the logistics portfolio across 20 countries", "category": "products", "phrase": "Our 1.3 billion square foot portfolio serves as the foundation", "page": 33, "section": "I.2", "kind": "neutral"}
-],
-"competitors": [],
-"products": ["Nippon Prologis REIT, Inc.", "China AMC Prologis Logistics REIT", "FIBRA Prologis", "Prologis U.S. Logistics Venture", "Prologis Ventures", "Covered Land Plays"],
-"technologies": ["solar", "electric vehicle charging", "energy storage"]}
+{
+  "findings": [
+    {
+      "value": "$2,857M",
+      "label": "Net earnings to common stockholders, nine months 2026 (vs $1,924M)",
+      "category": "capital",
+      "phrase": "Net earnings attributable to common stockholders 2,857 1,924",
+      "page": 53,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.04",
+      "label": "Diluted EPS, nine months 2026 (vs $2.06); Q3 $0.86 vs $0.82",
+      "category": "capital",
+      "phrase": "Diluted 0.86 0.82 3.04 2.06",
+      "page": 21,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,544M",
+      "label": "Core FFO to common stockholders/unitholders, nine months 2026 (vs $4,178M)",
+      "category": "capital",
+      "phrase": "Core FFO attributable to common stockholders/unitholders 4,544 4,178",
+      "page": 53,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,393M",
+      "label": "Operating cash flow, nine months 2026 (vs $3,850M)",
+      "category": "capital",
+      "phrase": "Net cash provided by (used in) operating activities 4,393 3,850",
+      "page": 49,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$36.8B",
+      "label": "Total debt at Sep 30, 2026, 8-year average term at 3.2%",
+      "category": "capital",
+      "phrase": "our total debt was $36.8 billion with a weighted average term",
+      "page": 37,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.8B",
+      "label": "Total available liquidity at Sep 30, 2026",
+      "category": "capital",
+      "phrase": "we had total available liquidity of $8.8 billion",
+      "page": 36,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.4B",
+      "label": "Net proceeds from August 2026 offering of 17.25 million shares",
+      "category": "capital",
+      "phrase": "We received approximately $2.4 billion in net proceeds from the Offering.",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.07",
+      "label": "Quarterly dividend per common share in 2026, up from $1.01",
+      "category": "capital",
+      "phrase": "We paid quarterly cash dividends of $1.07 and $1.01",
+      "page": 51,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "A2",
+      "label": "Moody's credit rating (A from S&P), both with stable outlooks",
+      "category": "capital",
+      "phrase": "A from Standard and Poor's and A2 from Moody's",
+      "page": 48,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "£3.6B",
+      "label": "2026 Term Loan commitments, available only on closing of SEGRO deal",
+      "category": "capital",
+      "phrase": "with aggregate commitments of £3.6 billion ($4.7 billion",
+      "page": 37,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.2B",
+      "label": "Scheduled debt principal due in rest of 2026; $2.0B due in 2027",
+      "category": "risk",
+      "phrase": "scheduled principal payments of $1.2 billion in the remainder of 2026",
+      "page": 46,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "2027",
+      "label": "SEGRO deal still needs regulatory approvals; completion expected first half 2027",
+      "category": "risk",
+      "phrase": "the Acquisition will be completed in the first half of 2027.",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$148M",
+      "label": "Cash payment on FX contracts if the U.S. dollar weakened 10%",
+      "category": "risk",
+      "phrase": "could result in a $148 million cash payment",
+      "page": 54,
+      "section": "I.3",
+      "kind": "neg"
+    },
+    {
+      "value": "22.8%",
+      "label": "Estimated development margin on 2026 stabilizations, down from 27.7%",
+      "category": "risk",
+      "phrase": "Estimated weighted average margin (2) 22.8 27.7",
+      "page": 40,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "SEGRO",
+      "label": "Agreed in August 2026 to acquire all of UK-listed SEGRO plc",
+      "category": "stakes",
+      "phrase": "Co-operation Agreement with SEGRO to acquire the entire issued",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "0.0920",
+      "label": "Prologis shares offered for each SEGRO share",
+      "category": "stakes",
+      "phrase": "SEGRO shareholders will receive 0.0920 shares of Prologis common stock",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "£3.5B",
+      "label": "SEGRO partial cash alternative, 25% of total consideration",
+      "category": "stakes",
+      "phrase": "partial cash alternative of up to approximately £3.5 billion",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "74",
+      "label": "Properties consolidated after buying partner out of an Asia venture (23M sq ft)",
+      "category": "stakes",
+      "phrase": "consolidated 74 operating properties aggregating 23 million square feet",
+      "page": 15,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$62.8B",
+      "label": "Gross book value of portfolio held by unconsolidated co-investment ventures",
+      "category": "stakes",
+      "phrase": "co-investment ventures was $62.8 billion across an aggregate",
+      "page": 36,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "680 MW",
+      "label": "Power capacity of data centers in the development portfolio ($2.6B TEI)",
+      "category": "tech",
+      "phrase": "data centers with power capacity of 680 megawatts",
+      "page": 40,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.1B",
+      "label": "Data center developments among $3.9B of 2026 development starts",
+      "category": "tech",
+      "phrase": "including $2.1 billion of data center developments",
+      "page": 37,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "95.5%",
+      "label": "Operating portfolio occupancy at Sep 30, 2026 (our share)",
+      "category": "products",
+      "phrase": "occupancy in our operating portfolio of 95.5%",
+      "page": 36,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+38.0%",
+      "label": "Net effective rent change on Q3 2026 lease rollovers",
+      "category": "products",
+      "phrase": "resulted in increases of 38.0% in NER",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "16%",
+      "label": "Estimated amount by which market rents exceed in-place rents",
+      "category": "products",
+      "phrase": "remaining lease mark-to-market is approximately 16%",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "1.3B sq ft",
+      "label": "Size of the logistics portfolio across 20 countries",
+      "category": "products",
+      "phrase": "Our 1.3 billion square foot portfolio serves as the foundation",
+      "page": 33,
+      "section": "I.2",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Nippon Prologis REIT, Inc.",
+    "China AMC Prologis Logistics REIT",
+    "FIBRA Prologis",
+    "Prologis U.S. Logistics Venture",
+    "Prologis Ventures",
+    "Covered Land Plays"
+  ],
+  "technologies": [
+    "solar",
+    "electric vehicle charging",
+    "energy storage"
+  ],
+  "brief": [
+    "Prologis earned $2,857M in the first nine months of 2026, against $1,924M, with Core FFO of $4,544M. Occupancy was 95.5%, and rents on lease rollovers rose 38.0%.",
+    "The company agreed in August 2026 to acquire UK-listed SEGRO, offering 0.0920 Prologis shares per SEGRO share with a partial cash alternative, with completion expected in the first half of 2027. Data centers made $2.1B of $3.9B of development starts."
+  ]
+}

@@ -1,247 +1,251 @@
 {
- "findings": [
-  {
-   "value": "$2.3B",
-   "label": "Q3 2026 revenue, up 96% on Q3 2025",
-   "category": "capital",
-   "phrase": "we generated $2.3 billion in revenue, reflecting a 96% growth rate",
-   "page": 23,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "$1,134,441K",
-   "label": "Q3 2026 net income, against $476.7M a year earlier",
-   "category": "capital",
-   "phrase": "Net income 1,134,441 476,748 3,076,805 1,023,037",
-   "page": 4,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "$0.44",
-   "label": "Q3 2026 diluted earnings per share, against $0.18 a year earlier",
-   "category": "capital",
-   "phrase": "common stockholders, diluted 0.44 0.18 1.19 0.40",
-   "page": 4,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "83%",
-   "label": "Q3 2026 gross margin, against 82% a year earlier",
-   "category": "capital",
-   "phrase": "reflecting a gross margin of 83% and 82%, respectively,",
-   "page": 23,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "$3.3B",
-   "label": "Operating cash flow in the first nine months of 2026, against $1.4B",
-   "category": "capital",
-   "phrase": "Net cash provided by operating activities was $3.3 billion",
-   "page": 33,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "$10.4B",
-   "label": "Cash, cash equivalents and Treasuries at 30 Sep 2026; no debt drawn",
-   "category": "capital",
-   "phrase": "U.S. Treasury securities totaling $10.4 billion",
-   "page": 32,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "$4.9B",
-   "label": "Remaining performance obligations at 30 Sep 2026; about 44% due in 12 months",
-   "category": "capital",
-   "phrase": "remaining performance obligations were $4.9 billion as of September 30, 2026",
-   "page": 11,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "+113%",
-   "label": "Q3 2026 commercial revenue growth, up $619M on a year earlier",
-   "category": "products",
-   "phrase": "Revenue from commercial customers increased by $619 million, or 113%,",
-   "page": 30,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "+148%",
-   "label": "Q3 2026 U.S. commercial revenue growth, to $984M",
-   "category": "products",
-   "phrase": "$397 million for the same period in 2025, a 148% increase",
-   "page": 30,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "+81%",
-   "label": "Q3 2026 government revenue growth, up $513M on a year earlier",
-   "category": "products",
-   "phrase": "Revenue from government customers increased by $513 million, or 81%,",
-   "page": 30,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "1,090",
-   "label": "Customers over the trailing twelve months, against 911 a year earlier",
-   "category": "products",
-   "phrase": "we had 1,090 and 911 customers, respectively,",
-   "page": 23,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "$146M",
-   "label": "Average trailing-year revenue per top-20 customer, up 76%",
-   "category": "products",
-   "phrase": "was $146 million, which grew 76% from an average",
-   "page": 23,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "27%",
-   "label": "Share of accounts receivable owed by one customer (Customer I)",
-   "category": "risk",
-   "phrase": "Customer I represented 27% and 25% of total accounts receivable",
-   "page": 10,
-   "section": "1",
-   "kind": "neg"
-  },
-  {
-   "value": "16%",
-   "label": "Share of nine-month 2026 revenue from the top three customers",
-   "category": "risk",
-   "phrase": "Our top three customers together accounted for 16% and 17%",
-   "page": 38,
-   "section": "II.1A",
-   "kind": "neutral"
-  },
-  {
-   "value": "81%",
-   "label": "Share of nine-month 2026 revenue from U.S. customers",
-   "category": "risk",
-   "phrase": "we generated 81% of our revenue from customers in the United States",
-   "page": 23,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "Cupat",
-   "label": "Securities class action dismissed; plaintiffs' appeal argued in March 2026",
-   "category": "risk",
-   "phrase": "On April 4, 2025, the Court dismissed the Cupat matter with prejudice",
-   "page": 14,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$5.6B",
-   "label": "Minimum spend committed under an amended cloud hosting deal through 2036",
-   "category": "tech",
-   "phrase": "the Company has committed to spend at least $5.6 billion",
-   "page": 13,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "AIP",
-   "label": "Generative AI platform deployed since 2023, linking LLMs to customer data",
-   "category": "tech",
-   "phrase": "In 2023, we began deploying our newest offering, AIP,",
-   "page": 22,
-   "section": "2",
-   "kind": "pos"
-  },
-  {
-   "value": "IL6",
-   "label": "Highest of the government security authorizations the platforms hold",
-   "category": "tech",
-   "phrase": "our existing FedRAMP, IL2, IL4, IL5, and IL6 authorizations",
-   "page": 72,
-   "section": "II.1A",
-   "kind": "pos"
-  },
-  {
-   "value": "49.999999%",
-   "label": "Voting power the founders can control through Class F stock",
-   "category": "stakes",
-   "phrase": "control up to 49.999999% of the total voting power",
-   "page": 15,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "22%",
-   "label": "Founders' voting power excluding Class F stock, at 26 Oct 2026",
-   "category": "stakes",
-   "phrase": "approximately 22% of the voting power of our outstanding capital stock",
-   "page": 81,
-   "section": "II.1A",
-   "kind": "neutral"
-  },
-  {
-   "value": "$326M",
-   "label": "Total value of commercial contracts tied to its strategic investments",
-   "category": "stakes",
-   "phrase": "the remaining deal value of such contracts, was $326 million",
-   "page": 55,
-   "section": "II.1A",
-   "kind": "neutral"
-  },
-  {
-   "value": "HD Hyundai",
-   "label": "Partner in a controlled joint venture in South Korea, formed Dec 2022",
-   "category": "stakes",
-   "phrase": "a jointly-owned entity in South Korea with HD Hyundai Co. Ltd.",
-   "page": 51,
-   "section": "II.1A",
-   "kind": "neutral"
-  },
-  {
-   "value": "integrators",
-   "label": "Named rival types: enterprise software firms, government contractors, integrators",
-   "category": "rivals",
-   "phrase": "our competitors include large enterprise software companies, government contractors, and system integrators",
-   "page": 48,
-   "section": "II.1A",
-   "kind": "neutral"
-  }
- ],
- "competitors": [],
- "products": [
-  "Gotham",
-  "Foundry",
-  "Apollo",
-  "Artificial Intelligence Platform",
-  "AIP",
-  "Palantir Cloud",
-  "On-Premises Software",
-  "Ontology",
-  "FedStart",
-  "Sovereign AI",
-  "Tactical Intelligence Targeting Access Node"
- ],
- "technologies": [
-  "large language models",
-  "generative AI",
-  "machine learning",
-  "Ontology",
-  "FedRAMP",
-  "IL2",
-  "IL4",
-  "IL5",
-  "IL6",
-  "Amazon Web Services",
-  "Microsoft Azure"
- ]
+  "findings": [
+    {
+      "value": "$2.3B",
+      "label": "Q3 2026 revenue, up 96% on Q3 2025",
+      "category": "capital",
+      "phrase": "we generated $2.3 billion in revenue, reflecting a 96% growth rate",
+      "page": 23,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,134,441K",
+      "label": "Q3 2026 net income, against $476.7M a year earlier",
+      "category": "capital",
+      "phrase": "Net income 1,134,441 476,748 3,076,805 1,023,037",
+      "page": 4,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$0.44",
+      "label": "Q3 2026 diluted earnings per share, against $0.18 a year earlier",
+      "category": "capital",
+      "phrase": "common stockholders, diluted 0.44 0.18 1.19 0.40",
+      "page": 4,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "83%",
+      "label": "Q3 2026 gross margin, against 82% a year earlier",
+      "category": "capital",
+      "phrase": "reflecting a gross margin of 83% and 82%, respectively,",
+      "page": 23,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.3B",
+      "label": "Operating cash flow in the first nine months of 2026, against $1.4B",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities was $3.3 billion",
+      "page": 33,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$10.4B",
+      "label": "Cash, cash equivalents and Treasuries at 30 Sep 2026; no debt drawn",
+      "category": "capital",
+      "phrase": "U.S. Treasury securities totaling $10.4 billion",
+      "page": 32,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.9B",
+      "label": "Remaining performance obligations at 30 Sep 2026; about 44% due in 12 months",
+      "category": "capital",
+      "phrase": "remaining performance obligations were $4.9 billion as of September 30, 2026",
+      "page": 11,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+113%",
+      "label": "Q3 2026 commercial revenue growth, up $619M on a year earlier",
+      "category": "products",
+      "phrase": "Revenue from commercial customers increased by $619 million, or 113%,",
+      "page": 30,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+148%",
+      "label": "Q3 2026 U.S. commercial revenue growth, to $984M",
+      "category": "products",
+      "phrase": "$397 million for the same period in 2025, a 148% increase",
+      "page": 30,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+81%",
+      "label": "Q3 2026 government revenue growth, up $513M on a year earlier",
+      "category": "products",
+      "phrase": "Revenue from government customers increased by $513 million, or 81%,",
+      "page": 30,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "1,090",
+      "label": "Customers over the trailing twelve months, against 911 a year earlier",
+      "category": "products",
+      "phrase": "we had 1,090 and 911 customers, respectively,",
+      "page": 23,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$146M",
+      "label": "Average trailing-year revenue per top-20 customer, up 76%",
+      "category": "products",
+      "phrase": "was $146 million, which grew 76% from an average",
+      "page": 23,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "27%",
+      "label": "Share of accounts receivable owed by one customer (Customer I)",
+      "category": "risk",
+      "phrase": "Customer I represented 27% and 25% of total accounts receivable",
+      "page": 10,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "16%",
+      "label": "Share of nine-month 2026 revenue from the top three customers",
+      "category": "risk",
+      "phrase": "Our top three customers together accounted for 16% and 17%",
+      "page": 38,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "81%",
+      "label": "Share of nine-month 2026 revenue from U.S. customers",
+      "category": "risk",
+      "phrase": "we generated 81% of our revenue from customers in the United States",
+      "page": 23,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Cupat",
+      "label": "Securities class action dismissed; plaintiffs' appeal argued in March 2026",
+      "category": "risk",
+      "phrase": "On April 4, 2025, the Court dismissed the Cupat matter with prejudice",
+      "page": 14,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.6B",
+      "label": "Minimum spend committed under an amended cloud hosting deal through 2036",
+      "category": "tech",
+      "phrase": "the Company has committed to spend at least $5.6 billion",
+      "page": 13,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "AIP",
+      "label": "Generative AI platform deployed since 2023, linking LLMs to customer data",
+      "category": "tech",
+      "phrase": "In 2023, we began deploying our newest offering, AIP,",
+      "page": 22,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "IL6",
+      "label": "Highest of the government security authorizations the platforms hold",
+      "category": "tech",
+      "phrase": "our existing FedRAMP, IL2, IL4, IL5, and IL6 authorizations",
+      "page": 72,
+      "section": "II.1A",
+      "kind": "pos"
+    },
+    {
+      "value": "49.999999%",
+      "label": "Voting power the founders can control through Class F stock",
+      "category": "stakes",
+      "phrase": "control up to 49.999999% of the total voting power",
+      "page": 15,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "22%",
+      "label": "Founders' voting power excluding Class F stock, at 26 Oct 2026",
+      "category": "stakes",
+      "phrase": "approximately 22% of the voting power of our outstanding capital stock",
+      "page": 81,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$326M",
+      "label": "Total value of commercial contracts tied to its strategic investments",
+      "category": "stakes",
+      "phrase": "the remaining deal value of such contracts, was $326 million",
+      "page": 55,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "HD Hyundai",
+      "label": "Partner in a controlled joint venture in South Korea, formed Dec 2022",
+      "category": "stakes",
+      "phrase": "a jointly-owned entity in South Korea with HD Hyundai Co. Ltd.",
+      "page": 51,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "integrators",
+      "label": "Named rival types: enterprise software firms, government contractors, integrators",
+      "category": "rivals",
+      "phrase": "our competitors include large enterprise software companies, government contractors, and system integrators",
+      "page": 48,
+      "section": "II.1A",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Gotham",
+    "Foundry",
+    "Apollo",
+    "Artificial Intelligence Platform",
+    "AIP",
+    "Palantir Cloud",
+    "On-Premises Software",
+    "Ontology",
+    "FedStart",
+    "Sovereign AI",
+    "Tactical Intelligence Targeting Access Node"
+  ],
+  "technologies": [
+    "large language models",
+    "generative AI",
+    "machine learning",
+    "Ontology",
+    "FedRAMP",
+    "IL2",
+    "IL4",
+    "IL5",
+    "IL6",
+    "Amazon Web Services",
+    "Microsoft Azure"
+  ],
+  "brief": [
+    "Palantir's third-quarter 2026 revenue was $2.3B, up 96%, with U.S. commercial revenue up 148% and government revenue up 81%. Gross margin was 83%, and cash and Treasuries reached $10.4B with no debt drawn.",
+    "U.S. customers made 81% of nine-month revenue, and one customer owed 27% of receivables. The company committed to a minimum spend of $5.6B under a cloud hosting deal through 2036."
+  ]
 }
