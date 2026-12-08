@@ -1,31 +1,269 @@
-{"findings": [
-{"value": "$61.2B", "label": "2025 worldwide net revenues", "category": "capital", "phrase": "delivering worldwide net revenues of $61.2 billion", "page": 35, "section": "7", "kind": "pos"},
-{"value": "+9%", "label": "2025 net revenue growth, reported and at constant currency", "category": "capital", "phrase": "Worldwide net revenues increased by 9% on a reported", "page": 35, "section": "7", "kind": "pos"},
-{"value": "$19.0B", "label": "2025 cash flows from operations", "category": "capital", "phrase": "cash flows from operations of $19.0 billion", "page": 35, "section": "7", "kind": "pos"},
-{"value": "$6.5B", "label": "2025 charge for change in fair value of contingent consideration", "category": "capital", "phrase": "$6.5 billion for the change in fair value", "page": 35, "section": "7", "kind": "neg"},
-{"value": "36%", "label": "2025 effective income tax rate, against (15)% in 2024", "category": "capital", "phrase": "The effective income tax rate was 36% in 2025", "page": 43, "section": "7", "kind": "neg"},
-{"value": "$11.7B", "label": "Cash dividends paid in 2025, up from $11.0B in 2024", "category": "capital", "phrase": "cash dividend payments of $11.7 billion in 2025", "page": 44, "section": "7", "kind": "neutral"},
-{"value": "$64,503M", "label": "Long-term debt including current portion at end of 2025", "category": "capital", "phrase": "Long-term debt, including current portion 64,503", "page": 45, "section": "7", "kind": "neutral"},
-{"value": "A2", "label": "Moody's upgraded senior unsecured rating to A2 from A3 in Feb 2026", "category": "capital", "phrase": "upgraded AbbVie’s senior unsecured long-term credit rating to A2", "page": 45, "section": "7", "kind": "pos"},
-{"value": "+5.5%", "label": "Quarterly dividend raised from $1.64 to $1.73 per share", "category": "capital", "phrase": "increase of approximately 5.5% over the previous quarterly rate", "page": 46, "section": "7", "kind": "pos"},
-{"value": "$100B", "label": "Pledged U.S. R&D and capital investment over the next decade", "category": "tech", "phrase": "AbbVie pledged $100 billion in U.S.-based research", "page": 35, "section": "7", "kind": "neutral"},
-{"value": "600", "label": "Facilities owned or leased worldwide, about 19.4M square feet", "category": "tech", "phrase": "AbbVie owns or leases approximately 600 facilities worldwide", "page": 29, "section": "1C", "kind": "neutral"},
-{"value": "90", "label": "Compounds, devices or indications in the development pipeline", "category": "tech", "phrase": "AbbVie’s pipeline currently includes approximately 90 compounds", "page": 36, "section": "7", "kind": "pos"},
-{"value": "42%", "label": "Share of 2025 net revenues from Skyrizi and Rinvoq together", "category": "risk", "phrase": "these products accounted for approximately 42% of total net revenues", "page": 15, "section": "1A", "kind": "neg"},
-{"value": "43%", "label": "Largest single wholesaler's maximum share of 2025 U.S. gross revenues", "category": "risk", "phrase": "No individual wholesaler accounted for greater than 43%", "page": 5, "section": "1", "kind": "neg"},
-{"value": "2028", "label": "Botox picked for Medicare government-set prices from 2028", "category": "risk", "phrase": "Botox was selected as one of 15 medicines", "page": 17, "section": "1A", "kind": "neg"},
-{"value": "24%", "label": "Share of 2025 net revenues earned outside the United States", "category": "risk", "phrase": "Net revenues outside of the United States made up approximately 24%", "page": 21, "section": "1A", "kind": "neutral"},
-{"value": "$52.6B", "label": "Developed product rights and other intangibles exposed to impairment", "category": "risk", "phrase": "developed product rights and other intangible assets was $52.6 billion", "page": 23, "section": "1A", "kind": "neutral"},
-{"value": "$5.6B", "label": "Liabilities for unrecognized tax benefits at end of 2025", "category": "risk", "phrase": "Liabilities for unrecognized tax benefits totaled $5.6 billion", "page": 46, "section": "7", "kind": "neg"},
-{"value": "2037", "label": "No generic Rinvoq tablets expected in the U.S. before April 2037", "category": "risk", "phrase": "Rinvoq tablets is expected prior to April 2037", "page": 35, "section": "7", "kind": "pos"},
-{"value": "$1.9B", "label": "Upfront charge for the acquisition of Capstan Therapeutics", "category": "stakes", "phrase": "upfront charges of $1.9 billion related to the acquisition of Capstan", "page": 42, "section": "7", "kind": "neutral"},
-{"value": "$906M", "label": "Upfront charge for the acquisition of Gilgamesh Pharmaceuticals", "category": "stakes", "phrase": "$906 million related to the acquisition of Gilgamesh Pharmaceuticals", "page": 42, "section": "7", "kind": "neutral"},
-{"value": "50%", "label": "AbbVie's share of Imbruvica profit outside the U.S.", "category": "stakes", "phrase": "AbbVie's 50% share of Imbruvica profit", "page": 41, "section": "7", "kind": "neutral"},
-{"value": "+50%", "label": "Skyrizi 2025 net revenue growth at constant currency", "category": "products", "phrase": "Net revenues for Skyrizi increased 50% in 2025", "page": 41, "section": "7", "kind": "pos"},
-{"value": "−49%", "label": "Humira 2025 net revenue change, after biosimilar competition", "category": "products", "phrase": "Net revenues for Humira decreased 49% in 2025", "page": 41, "section": "7", "kind": "neg"},
-{"value": "+57%", "label": "Qulipta 2025 net revenue growth at constant currency", "category": "products", "phrase": "Net revenues for Qulipta increased 57% in 2025", "page": 41, "section": "7", "kind": "pos"}
-],
-"competitors": [],
-"products": ["Skyrizi", "Rinvoq", "Humira", "Vraylar", "Botox Therapeutic", "Ubrelvy", "Qulipta", "Vyalev", "Duodopa", "Imbruvica", "Venclexta", "Elahere", "Epkinly", "Emrelis", "Botox Cosmetic", "Juvederm Collection", "Ozurdex", "Lumigan", "Alphagan", "Mavyret", "Creon", "Linzess", "Emblaveo", "Aquipta", "CoolSculpting"],
-"technologies": ["antibody-drug conjugate", "JAK inhibitor", "biosimilars", "on-body injector", "NIST Cybersecurity Framework", "artificial intelligence"]
+{
+  "findings": [
+    {
+      "value": "$61.2B",
+      "label": "2025 worldwide net revenues",
+      "category": "capital",
+      "phrase": "delivering worldwide net revenues of $61.2 billion",
+      "page": 35,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+9%",
+      "label": "2025 net revenue growth, reported and at constant currency",
+      "category": "capital",
+      "phrase": "Worldwide net revenues increased by 9% on a reported",
+      "page": 35,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$19.0B",
+      "label": "2025 cash flows from operations",
+      "category": "capital",
+      "phrase": "cash flows from operations of $19.0 billion",
+      "page": 35,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$6.5B",
+      "label": "2025 charge for change in fair value of contingent consideration",
+      "category": "capital",
+      "phrase": "$6.5 billion for the change in fair value",
+      "page": 35,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "36%",
+      "label": "2025 effective income tax rate, against (15)% in 2024",
+      "category": "capital",
+      "phrase": "The effective income tax rate was 36% in 2025",
+      "page": 43,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$11.7B",
+      "label": "Cash dividends paid in 2025, up from $11.0B in 2024",
+      "category": "capital",
+      "phrase": "cash dividend payments of $11.7 billion in 2025",
+      "page": 44,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$64,503M",
+      "label": "Long-term debt including current portion at end of 2025",
+      "category": "capital",
+      "phrase": "Long-term debt, including current portion 64,503",
+      "page": 45,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "A2",
+      "label": "Moody's upgraded senior unsecured rating to A2 from A3 in Feb 2026",
+      "category": "capital",
+      "phrase": "upgraded AbbVie’s senior unsecured long-term credit rating to A2",
+      "page": 45,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+5.5%",
+      "label": "Quarterly dividend raised from $1.64 to $1.73 per share",
+      "category": "capital",
+      "phrase": "increase of approximately 5.5% over the previous quarterly rate",
+      "page": 46,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$100B",
+      "label": "Pledged U.S. R&D and capital investment over the next decade",
+      "category": "tech",
+      "phrase": "AbbVie pledged $100 billion in U.S.-based research",
+      "page": 35,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "600",
+      "label": "Facilities owned or leased worldwide, about 19.4M square feet",
+      "category": "tech",
+      "phrase": "AbbVie owns or leases approximately 600 facilities worldwide",
+      "page": 29,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "90",
+      "label": "Compounds, devices or indications in the development pipeline",
+      "category": "tech",
+      "phrase": "AbbVie’s pipeline currently includes approximately 90 compounds",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "42%",
+      "label": "Share of 2025 net revenues from Skyrizi and Rinvoq together",
+      "category": "risk",
+      "phrase": "these products accounted for approximately 42% of total net revenues",
+      "page": 15,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "43%",
+      "label": "Largest single wholesaler's maximum share of 2025 U.S. gross revenues",
+      "category": "risk",
+      "phrase": "No individual wholesaler accounted for greater than 43%",
+      "page": 5,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "2028",
+      "label": "Botox picked for Medicare government-set prices from 2028",
+      "category": "risk",
+      "phrase": "Botox was selected as one of 15 medicines",
+      "page": 17,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "24%",
+      "label": "Share of 2025 net revenues earned outside the United States",
+      "category": "risk",
+      "phrase": "Net revenues outside of the United States made up approximately 24%",
+      "page": 21,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$52.6B",
+      "label": "Developed product rights and other intangibles exposed to impairment",
+      "category": "risk",
+      "phrase": "developed product rights and other intangible assets was $52.6 billion",
+      "page": 23,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.6B",
+      "label": "Liabilities for unrecognized tax benefits at end of 2025",
+      "category": "risk",
+      "phrase": "Liabilities for unrecognized tax benefits totaled $5.6 billion",
+      "page": 46,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "2037",
+      "label": "No generic Rinvoq tablets expected in the U.S. before April 2037",
+      "category": "risk",
+      "phrase": "Rinvoq tablets is expected prior to April 2037",
+      "page": 35,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.9B",
+      "label": "Upfront charge for the acquisition of Capstan Therapeutics",
+      "category": "stakes",
+      "phrase": "upfront charges of $1.9 billion related to the acquisition of Capstan",
+      "page": 42,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$906M",
+      "label": "Upfront charge for the acquisition of Gilgamesh Pharmaceuticals",
+      "category": "stakes",
+      "phrase": "$906 million related to the acquisition of Gilgamesh Pharmaceuticals",
+      "page": 42,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "50%",
+      "label": "AbbVie's share of Imbruvica profit outside the U.S.",
+      "category": "stakes",
+      "phrase": "AbbVie's 50% share of Imbruvica profit",
+      "page": 41,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "+50%",
+      "label": "Skyrizi 2025 net revenue growth at constant currency",
+      "category": "products",
+      "phrase": "Net revenues for Skyrizi increased 50% in 2025",
+      "page": 41,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−49%",
+      "label": "Humira 2025 net revenue change, after biosimilar competition",
+      "category": "products",
+      "phrase": "Net revenues for Humira decreased 49% in 2025",
+      "page": 41,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "+57%",
+      "label": "Qulipta 2025 net revenue growth at constant currency",
+      "category": "products",
+      "phrase": "Net revenues for Qulipta increased 57% in 2025",
+      "page": 41,
+      "section": "7",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Skyrizi",
+    "Rinvoq",
+    "Humira",
+    "Vraylar",
+    "Botox Therapeutic",
+    "Ubrelvy",
+    "Qulipta",
+    "Vyalev",
+    "Duodopa",
+    "Imbruvica",
+    "Venclexta",
+    "Elahere",
+    "Epkinly",
+    "Emrelis",
+    "Botox Cosmetic",
+    "Juvederm Collection",
+    "Ozurdex",
+    "Lumigan",
+    "Alphagan",
+    "Mavyret",
+    "Creon",
+    "Linzess",
+    "Emblaveo",
+    "Aquipta",
+    "CoolSculpting"
+  ],
+  "technologies": [
+    "antibody-drug conjugate",
+    "JAK inhibitor",
+    "biosimilars",
+    "on-body injector",
+    "NIST Cybersecurity Framework",
+    "artificial intelligence"
+  ],
+  "brief": [
+    "AbbVie reported 2025 net revenues of $61.2B, up 9%, and $19.0B of operating cash flow. Skyrizi and Rinvoq together made 42% of revenue, while Humira fell 49% after biosimilar competition. Long-term debt stood at $64,503M.",
+    "The report records a $6.5B charge for contingent consideration and upfront charges for the Capstan and Gilgamesh acquisitions. Botox has been picked for Medicare government-set prices from 2028, and no generic Rinvoq is expected in the U.S. before April 2037."
+  ]
 }

@@ -1,246 +1,250 @@
 {
- "findings": [
-  {
-   "value": "$13,013M",
-   "label": "Q3 2026 net sales, up 14.5% from $11,369M a year earlier",
-   "category": "capital",
-   "phrase": "Net Sales 13,013 11,369 14.5 (0.3) 14.8",
-   "page": 27,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "50.3%",
-   "label": "Q3 2026 gross margin, down from 51.7% a year earlier",
-   "category": "capital",
-   "phrase": "The gross profit margin percentage was 50.3 percent",
-   "page": 28,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$297M",
-   "label": "Q3 2026 net interest expense, up $253M on acquisition debt",
-   "category": "capital",
-   "phrase": "increased by $253 million to $297 million in the third quarter",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$4.1B",
-   "label": "Cash at 30 Sep 2026, down from $8.5B at the end of 2025",
-   "category": "capital",
-   "phrase": "to $4.1 billion at September 30, 2026",
-   "page": 32,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$5.5B",
-   "label": "Operating cash flow in the first nine months, down about $700M",
-   "category": "capital",
-   "phrase": "for the first nine months of 2026 totaled $5.5 billion",
-   "page": 32,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$20.0B",
-   "label": "Long-term debt issued in March 2026 to fund Exact Sciences",
-   "category": "capital",
-   "phrase": "issuance of $20.0 billion of long-term debt in March 2026",
-   "page": 30,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1.0B",
-   "label": "Shares repurchased in the first nine months (about 11.6M shares)",
-   "category": "capital",
-   "phrase": "repurchased approximately 11.6 million of its common shares for $1.0 billion",
-   "page": 32,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$0.63",
-   "label": "Quarterly dividend in 2026, up 6.8% from $0.59",
-   "category": "capital",
-   "phrase": "declared a quarterly dividend of $0.63 per share",
-   "page": 32,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$20.6B",
-   "label": "Price of the Exact Sciences acquisition, completed 23 Mar 2026",
-   "category": "stakes",
-   "phrase": "completed the acquisition of Exact Sciences for approximately $20.6 billion",
-   "page": 30,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$16.0B",
-   "label": "Intangible assets acquired with Exact Sciences (preliminary)",
-   "category": "stakes",
-   "phrase": "Acquired intangible assets, non-deductible 16.0",
-   "page": 30,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$8.9B",
-   "label": "Goodwill recorded on the Exact Sciences acquisition (preliminary)",
-   "category": "stakes",
-   "phrase": "Goodwill, non-deductible 8.9",
-   "page": 30,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "2027",
-   "label": "Planned spin-off of the Nutrition business, by end of 2027",
-   "category": "stakes",
-   "phrase": "expects to complete the transaction by the end of 2027",
-   "page": 32,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1,983M",
-   "label": "Cancer Diagnostics (Exact Sciences) sales, first nine months 2026",
-   "category": "products",
-   "phrase": "Cancer Diagnostics 1,983 — n/a n/a n/a",
-   "page": 28,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+46.7%",
-   "label": "Q3 2026 Diagnostic Products sales growth, with Exact Sciences",
-   "category": "products",
-   "phrase": "Diagnostic Products 3,305 2,253 46.7 0.1 46.6",
-   "page": 27,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$6.2B",
-   "label": "CGM sales in the first nine months, up from $5.6B",
-   "category": "products",
-   "phrase": "CGM systems sales totaled $6.2 billion and $5.6 billion",
-   "page": 29,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+13.8%",
-   "label": "Electrophysiology sales growth in nine months, excluding currency",
-   "category": "products",
-   "phrase": "Electrophysiology sales increased 13.8 percent",
-   "page": 29,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "−2.1%",
-   "label": "Nutritional Products sales change in nine months, excluding currency",
-   "category": "products",
-   "phrase": "first nine months of 2026 decreased 2.1 percent",
-   "page": 29,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "−5.4%",
-   "label": "Rapid and Molecular Diagnostics sales change in nine months",
-   "category": "products",
-   "phrase": "sales decreased 5.4 percent in the first nine months of 2026",
-   "page": 29,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "Libre Duo",
-   "label": "FDA approval in August 2026 for a glucose-ketone sensor",
-   "category": "products",
-   "phrase": "approval for Libre® Duo, its dual glucose-ketone biowearable sensor",
-   "page": 29,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "SimpleScreen",
-   "label": "Blood-based colorectal cancer screening test launched Sep 2026",
-   "category": "products",
-   "phrase": "launched SimpleScreen™ CRC, an FDA approved blood-based colorectal cancer screening test",
-   "page": 29,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$413M",
-   "label": "Malaysian tax assessment for 2023, upheld in court; under appeal",
-   "category": "risk",
-   "phrase": "Abbott received a $413 million tax assessment from the Malaysian tax authorities",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$443M",
-   "label": "IRS deficiency notice for the 2020 tax year, contested in Tax Court",
-   "category": "risk",
-   "phrase": "assessing an additional $443 million of income tax",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "China",
-   "label": "Core Laboratory sales lower in China on market conditions",
-   "category": "risk",
-   "phrase": "lower sales in China due to continued challenging market conditions",
-   "page": 29,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$920M",
-   "label": "Q3 2026 R&D spending, up 20.1% with Exact Sciences added",
-   "category": "tech",
-   "phrase": "increased $154 million to $920 million, or 20.1 percent",
-   "page": 29,
-   "section": "I.2",
-   "kind": "neutral"
-  }
- ],
- "competitors": [],
- "products": [
-  "Libre® Duo",
-  "Amulet 360™",
-  "Similac® 360 Total Care® Made With Whole Milk",
-  "TactiFlex™ Duo Ablation Catheter",
-  "SimpleScreen™ CRC",
-  "Cologuard®",
-  "Oncotype DX®",
-  "Cancerguard®",
-  "Aveir®",
-  "Alinity®",
-  "Amplatzer Amulet",
-  "Similac®",
-  "PediaSure®",
-  "Pedialyte®",
-  "Glucerna®",
-  "Ensure®"
- ],
- "technologies": [
-  "continuous glucose monitoring",
-  "pulsed field ablation",
-  "radiofrequency",
-  "blood-based colorectal cancer screening",
-  "glucose-ketone biowearable sensor"
- ]
+  "findings": [
+    {
+      "value": "$13,013M",
+      "label": "Q3 2026 net sales, up 14.5% from $11,369M a year earlier",
+      "category": "capital",
+      "phrase": "Net Sales 13,013 11,369 14.5 (0.3) 14.8",
+      "page": 27,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "50.3%",
+      "label": "Q3 2026 gross margin, down from 51.7% a year earlier",
+      "category": "capital",
+      "phrase": "The gross profit margin percentage was 50.3 percent",
+      "page": 28,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$297M",
+      "label": "Q3 2026 net interest expense, up $253M on acquisition debt",
+      "category": "capital",
+      "phrase": "increased by $253 million to $297 million in the third quarter",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$4.1B",
+      "label": "Cash at 30 Sep 2026, down from $8.5B at the end of 2025",
+      "category": "capital",
+      "phrase": "to $4.1 billion at September 30, 2026",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$5.5B",
+      "label": "Operating cash flow in the first nine months, down about $700M",
+      "category": "capital",
+      "phrase": "for the first nine months of 2026 totaled $5.5 billion",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$20.0B",
+      "label": "Long-term debt issued in March 2026 to fund Exact Sciences",
+      "category": "capital",
+      "phrase": "issuance of $20.0 billion of long-term debt in March 2026",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.0B",
+      "label": "Shares repurchased in the first nine months (about 11.6M shares)",
+      "category": "capital",
+      "phrase": "repurchased approximately 11.6 million of its common shares for $1.0 billion",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.63",
+      "label": "Quarterly dividend in 2026, up 6.8% from $0.59",
+      "category": "capital",
+      "phrase": "declared a quarterly dividend of $0.63 per share",
+      "page": 32,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$20.6B",
+      "label": "Price of the Exact Sciences acquisition, completed 23 Mar 2026",
+      "category": "stakes",
+      "phrase": "completed the acquisition of Exact Sciences for approximately $20.6 billion",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$16.0B",
+      "label": "Intangible assets acquired with Exact Sciences (preliminary)",
+      "category": "stakes",
+      "phrase": "Acquired intangible assets, non-deductible 16.0",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.9B",
+      "label": "Goodwill recorded on the Exact Sciences acquisition (preliminary)",
+      "category": "stakes",
+      "phrase": "Goodwill, non-deductible 8.9",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "2027",
+      "label": "Planned spin-off of the Nutrition business, by end of 2027",
+      "category": "stakes",
+      "phrase": "expects to complete the transaction by the end of 2027",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,983M",
+      "label": "Cancer Diagnostics (Exact Sciences) sales, first nine months 2026",
+      "category": "products",
+      "phrase": "Cancer Diagnostics 1,983 — n/a n/a n/a",
+      "page": 28,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+46.7%",
+      "label": "Q3 2026 Diagnostic Products sales growth, with Exact Sciences",
+      "category": "products",
+      "phrase": "Diagnostic Products 3,305 2,253 46.7 0.1 46.6",
+      "page": 27,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$6.2B",
+      "label": "CGM sales in the first nine months, up from $5.6B",
+      "category": "products",
+      "phrase": "CGM systems sales totaled $6.2 billion and $5.6 billion",
+      "page": 29,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+13.8%",
+      "label": "Electrophysiology sales growth in nine months, excluding currency",
+      "category": "products",
+      "phrase": "Electrophysiology sales increased 13.8 percent",
+      "page": 29,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−2.1%",
+      "label": "Nutritional Products sales change in nine months, excluding currency",
+      "category": "products",
+      "phrase": "first nine months of 2026 decreased 2.1 percent",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "−5.4%",
+      "label": "Rapid and Molecular Diagnostics sales change in nine months",
+      "category": "products",
+      "phrase": "sales decreased 5.4 percent in the first nine months of 2026",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "Libre Duo",
+      "label": "FDA approval in August 2026 for a glucose-ketone sensor",
+      "category": "products",
+      "phrase": "approval for Libre® Duo, its dual glucose-ketone biowearable sensor",
+      "page": 29,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "SimpleScreen",
+      "label": "Blood-based colorectal cancer screening test launched Sep 2026",
+      "category": "products",
+      "phrase": "launched SimpleScreen™ CRC, an FDA approved blood-based colorectal cancer screening test",
+      "page": 29,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$413M",
+      "label": "Malaysian tax assessment for 2023, upheld in court; under appeal",
+      "category": "risk",
+      "phrase": "Abbott received a $413 million tax assessment from the Malaysian tax authorities",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$443M",
+      "label": "IRS deficiency notice for the 2020 tax year, contested in Tax Court",
+      "category": "risk",
+      "phrase": "assessing an additional $443 million of income tax",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "China",
+      "label": "Core Laboratory sales lower in China on market conditions",
+      "category": "risk",
+      "phrase": "lower sales in China due to continued challenging market conditions",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$920M",
+      "label": "Q3 2026 R&D spending, up 20.1% with Exact Sciences added",
+      "category": "tech",
+      "phrase": "increased $154 million to $920 million, or 20.1 percent",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Libre® Duo",
+    "Amulet 360™",
+    "Similac® 360 Total Care® Made With Whole Milk",
+    "TactiFlex™ Duo Ablation Catheter",
+    "SimpleScreen™ CRC",
+    "Cologuard®",
+    "Oncotype DX®",
+    "Cancerguard®",
+    "Aveir®",
+    "Alinity®",
+    "Amplatzer Amulet",
+    "Similac®",
+    "PediaSure®",
+    "Pedialyte®",
+    "Glucerna®",
+    "Ensure®"
+  ],
+  "technologies": [
+    "continuous glucose monitoring",
+    "pulsed field ablation",
+    "radiofrequency",
+    "blood-based colorectal cancer screening",
+    "glucose-ketone biowearable sensor"
+  ],
+  "brief": [
+    "Abbott's third-quarter 2026 net sales were $13,013M, up 14.5%, with gross margin down to 50.3%. The Exact Sciences acquisition closed on 23 Mar 2026 for $20.6B and was funded with $20.0B of long-term debt, which lifted net interest expense to $297M.",
+    "Diagnostic Products sales grew 46.7% with Exact Sciences included, and glucose monitor sales reached $6.2B in nine months. Nutritional Products fell 2.1%, and the company plans to spin off the Nutrition business by the end of 2027."
+  ]
 }

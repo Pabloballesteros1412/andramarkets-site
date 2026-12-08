@@ -1,30 +1,262 @@
-{"findings": [
-{"value": "$21,947.4M", "label": "Fiscal 2026 revenue, up 7% (6% organic constant currency)", "category": "capital", "phrase": "Revenue growth of 7% to $21,947.4 million", "page": 27, "section": "7", "kind": "pos"},
-{"value": "$10.94", "label": "Fiscal 2026 diluted EPS, up 10% ($11.12 adjusted, up 11%)", "category": "capital", "phrase": "respectively, to $10.94 and $11.12, respectively", "page": 27, "section": "7", "kind": "pos"},
-{"value": "$4.7B", "label": "Cash returned in fiscal 2026: $2.6B dividends and $2.1B buybacks", "category": "capital", "phrase": "Cash returned via shareholder friendly actions of $4.7B", "page": 27, "section": "7", "kind": "pos"},
-{"value": "26.8%", "label": "Fiscal 2026 adjusted EBIT margin, up 80 bps from 26.0%", "category": "capital", "phrase": "Adjusted EBIT Margin 26.8 26.0 80 bps", "page": 30, "section": "7", "kind": "pos"},
-{"value": "$1,354.8M", "label": "Interest earned on client funds in fiscal 2026, vs $1,189.1M a year earlier", "category": "capital", "phrase": "interest on funds held for clients of $1,354.8 million", "page": 27, "section": "7", "kind": "pos"},
-{"value": "−110 bps", "label": "PEO Services margin change in fiscal 2026, to 13.1% from 14.2%", "category": "capital", "phrase": "PEO Services 13.1 14.2 (110) bps", "page": 31, "section": "7", "kind": "neg"},
-{"value": "$5,441.2M", "label": "Fiscal 2026 cash from operating activities, up $501.5M", "category": "capital", "phrase": "Operating activities 5,441.2 4,939.7 501.5", "page": 35, "section": "7", "kind": "pos"},
-{"value": "$225.0M", "label": "Top of fiscal 2027 capital expenditure outlook ($200.0M to $225.0M)", "category": "capital", "phrase": "between $200.0 million and $225.0 million", "page": 37, "section": "7", "kind": "neutral"},
-{"value": "$91.1M", "label": "Q4 2026 business alignment program charge, mostly severance", "category": "capital", "phrase": "we incurred a charge of $91.1 million", "page": 35, "section": "7", "kind": "neg"},
-{"value": "$18.0M", "label": "Non-recurring net legal settlement charged in fiscal 2026", "category": "risk", "phrase": "a non-recurring net legal settlement of $18.0 million", "page": 29, "section": "7", "kind": "neg"},
-{"value": "$327.8M", "label": "Premium paid to Chubb in July 2026 for fiscal 2027 PEO workers' comp reinsurance", "category": "risk", "phrase": "paid a premium of $327.8 million in July 2026, to enter", "page": 33, "section": "7", "kind": "neutral"},
-{"value": "$774.3M", "label": "ADP Indemnity's actuarially estimated unpaid workers' comp losses", "category": "risk", "phrase": "actuarially estimated unpaid losses of $774.3 million", "page": 38, "section": "7", "kind": "neutral"},
-{"value": "$21.0M", "label": "Pre-tax earnings impact of a 25 bp move in short and intermediate rates", "category": "risk", "phrase": "approximately an $21.0 million impact to earnings", "page": 39, "section": "7A", "kind": "neutral"},
-{"value": "$459.2M", "label": "Net unrealized pre-tax losses on available-for-sale securities at June 30, 2026", "category": "risk", "phrase": "Net unrealized pre-tax losses on available-for-sale securities (459.2) (425.7)", "page": 39, "section": "7A", "kind": "neg"},
-{"value": "2%", "label": "No single client or affiliated group exceeded 2% of fiscal 2026 revenue", "category": "risk", "phrase": "accounted for revenues in excess of 2%", "page": 12, "section": "1", "kind": "pos"},
-{"value": "14117", "label": "DOJ Data Security Program under Executive Order 14117 limits data transfers", "category": "risk", "phrase": "Data Security Program under Executive Order 14117", "page": 17, "section": "1A", "kind": "neutral"},
-{"value": "$1.405B", "label": "Research and development investment in fiscal 2026, vs $1.388B in 2025", "category": "tech", "phrase": "we invested approximately $1.405 billion, $1.388 billion", "page": 10, "section": "1", "kind": "neutral"},
-{"value": "1.1M", "label": "ADP Assist AI agents made accessible to nearly all of ADP's clients", "category": "tech", "phrase": "accessible to nearly all of our more than 1.1 million clients", "page": 27, "section": "7", "kind": "pos"},
-{"value": "$74.4M", "label": "Rise in hosting, cloud service and software license costs in fiscal 2026", "category": "tech", "phrase": "$74.4 million million primarily due to higher hosting", "page": 28, "section": "7", "kind": "neg"},
-{"value": "980,000", "label": "Small businesses served by RUN Powered by ADP", "category": "products", "phrase": "RUN Powered by ADP®, serving over 980,000 small businesses", "page": 7, "section": "1", "kind": "neutral"},
-{"value": "770,000", "label": "Worksite employees in ADP TotalSource PEO, across more than 19,000 clients", "category": "products", "phrase": "more than 770,000 worksite employees in all 50 U.S. states", "page": 9, "section": "1", "kind": "neutral"},
-{"value": "92.1%", "label": "Employer Services client revenue retention in fiscal 2026", "category": "products", "phrase": "our ES client revenue retention was 92.1%", "page": 27, "section": "7", "kind": "pos"},
-{"value": "Pequity", "label": "Compensation planning company acquired in 2025", "category": "stakes", "phrase": "expanded in 2025 with the acquisition of Pequity", "page": 8, "section": "1", "kind": "neutral"},
-{"value": "$8.4M", "label": "Fiscal 2026 net gain on ADP Ventures corporate venture investments", "category": "stakes", "phrase": "net gain of $8.4 million related to investments", "page": 29, "section": "7", "kind": "pos"},
-{"value": "ERP", "label": "Competes with ERP providers, cloud HCM vendors, outsourcers and banks", "category": "rivals", "phrase": "companies providing ERP services, providers of cloud-based HCM solutions", "page": 10, "section": "1", "kind": "neutral"}
-],
-"competitors": [],
-"products": ["ADP Assist", "RUN Powered by ADP", "ADP Workforce Now", "ADP Lyric HCM", "ADP TotalSource", "ADP SmartCompliance", "Wisely by ADP", "ADP Global Payroll", "ADP iHCM", "ADP Comprehensive Services", "ADP Comprehensive Outsourcing Services", "ADP Marketplace", "ADP WorkForce Suite", "StandOut", "Pay-by-Pay", "ADPCheck", "ADP Retirement Services"],
-"technologies": ["generative and agentic AI", "machine learning", "cloud-based HCM", "quantum computing", "NIST Cybersecurity Framework", "Binding Corporate Rules", "biometrics"]}
+{
+  "findings": [
+    {
+      "value": "$21,947.4M",
+      "label": "Fiscal 2026 revenue, up 7% (6% organic constant currency)",
+      "category": "capital",
+      "phrase": "Revenue growth of 7% to $21,947.4 million",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$10.94",
+      "label": "Fiscal 2026 diluted EPS, up 10% ($11.12 adjusted, up 11%)",
+      "category": "capital",
+      "phrase": "respectively, to $10.94 and $11.12, respectively",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.7B",
+      "label": "Cash returned in fiscal 2026: $2.6B dividends and $2.1B buybacks",
+      "category": "capital",
+      "phrase": "Cash returned via shareholder friendly actions of $4.7B",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "26.8%",
+      "label": "Fiscal 2026 adjusted EBIT margin, up 80 bps from 26.0%",
+      "category": "capital",
+      "phrase": "Adjusted EBIT Margin 26.8 26.0 80 bps",
+      "page": 30,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,354.8M",
+      "label": "Interest earned on client funds in fiscal 2026, vs $1,189.1M a year earlier",
+      "category": "capital",
+      "phrase": "interest on funds held for clients of $1,354.8 million",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−110 bps",
+      "label": "PEO Services margin change in fiscal 2026, to 13.1% from 14.2%",
+      "category": "capital",
+      "phrase": "PEO Services 13.1 14.2 (110) bps",
+      "page": 31,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$5,441.2M",
+      "label": "Fiscal 2026 cash from operating activities, up $501.5M",
+      "category": "capital",
+      "phrase": "Operating activities 5,441.2 4,939.7 501.5",
+      "page": 35,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$225.0M",
+      "label": "Top of fiscal 2027 capital expenditure outlook ($200.0M to $225.0M)",
+      "category": "capital",
+      "phrase": "between $200.0 million and $225.0 million",
+      "page": 37,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$91.1M",
+      "label": "Q4 2026 business alignment program charge, mostly severance",
+      "category": "capital",
+      "phrase": "we incurred a charge of $91.1 million",
+      "page": 35,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$18.0M",
+      "label": "Non-recurring net legal settlement charged in fiscal 2026",
+      "category": "risk",
+      "phrase": "a non-recurring net legal settlement of $18.0 million",
+      "page": 29,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$327.8M",
+      "label": "Premium paid to Chubb in July 2026 for fiscal 2027 PEO workers' comp reinsurance",
+      "category": "risk",
+      "phrase": "paid a premium of $327.8 million in July 2026, to enter",
+      "page": 33,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$774.3M",
+      "label": "ADP Indemnity's actuarially estimated unpaid workers' comp losses",
+      "category": "risk",
+      "phrase": "actuarially estimated unpaid losses of $774.3 million",
+      "page": 38,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$21.0M",
+      "label": "Pre-tax earnings impact of a 25 bp move in short and intermediate rates",
+      "category": "risk",
+      "phrase": "approximately an $21.0 million impact to earnings",
+      "page": 39,
+      "section": "7A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$459.2M",
+      "label": "Net unrealized pre-tax losses on available-for-sale securities at June 30, 2026",
+      "category": "risk",
+      "phrase": "Net unrealized pre-tax losses on available-for-sale securities (459.2) (425.7)",
+      "page": 39,
+      "section": "7A",
+      "kind": "neg"
+    },
+    {
+      "value": "2%",
+      "label": "No single client or affiliated group exceeded 2% of fiscal 2026 revenue",
+      "category": "risk",
+      "phrase": "accounted for revenues in excess of 2%",
+      "page": 12,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "14117",
+      "label": "DOJ Data Security Program under Executive Order 14117 limits data transfers",
+      "category": "risk",
+      "phrase": "Data Security Program under Executive Order 14117",
+      "page": 17,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.405B",
+      "label": "Research and development investment in fiscal 2026, vs $1.388B in 2025",
+      "category": "tech",
+      "phrase": "we invested approximately $1.405 billion, $1.388 billion",
+      "page": 10,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "1.1M",
+      "label": "ADP Assist AI agents made accessible to nearly all of ADP's clients",
+      "category": "tech",
+      "phrase": "accessible to nearly all of our more than 1.1 million clients",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$74.4M",
+      "label": "Rise in hosting, cloud service and software license costs in fiscal 2026",
+      "category": "tech",
+      "phrase": "$74.4 million million primarily due to higher hosting",
+      "page": 28,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "980,000",
+      "label": "Small businesses served by RUN Powered by ADP",
+      "category": "products",
+      "phrase": "RUN Powered by ADP®, serving over 980,000 small businesses",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "770,000",
+      "label": "Worksite employees in ADP TotalSource PEO, across more than 19,000 clients",
+      "category": "products",
+      "phrase": "more than 770,000 worksite employees in all 50 U.S. states",
+      "page": 9,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "92.1%",
+      "label": "Employer Services client revenue retention in fiscal 2026",
+      "category": "products",
+      "phrase": "our ES client revenue retention was 92.1%",
+      "page": 27,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "Pequity",
+      "label": "Compensation planning company acquired in 2025",
+      "category": "stakes",
+      "phrase": "expanded in 2025 with the acquisition of Pequity",
+      "page": 8,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.4M",
+      "label": "Fiscal 2026 net gain on ADP Ventures corporate venture investments",
+      "category": "stakes",
+      "phrase": "net gain of $8.4 million related to investments",
+      "page": 29,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "ERP",
+      "label": "Competes with ERP providers, cloud HCM vendors, outsourcers and banks",
+      "category": "rivals",
+      "phrase": "companies providing ERP services, providers of cloud-based HCM solutions",
+      "page": 10,
+      "section": "1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "ADP Assist",
+    "RUN Powered by ADP",
+    "ADP Workforce Now",
+    "ADP Lyric HCM",
+    "ADP TotalSource",
+    "ADP SmartCompliance",
+    "Wisely by ADP",
+    "ADP Global Payroll",
+    "ADP iHCM",
+    "ADP Comprehensive Services",
+    "ADP Comprehensive Outsourcing Services",
+    "ADP Marketplace",
+    "ADP WorkForce Suite",
+    "StandOut",
+    "Pay-by-Pay",
+    "ADPCheck",
+    "ADP Retirement Services"
+  ],
+  "technologies": [
+    "generative and agentic AI",
+    "machine learning",
+    "cloud-based HCM",
+    "quantum computing",
+    "NIST Cybersecurity Framework",
+    "Binding Corporate Rules",
+    "biometrics"
+  ],
+  "brief": [
+    "ADP's fiscal 2026 revenue was $21,947.4M, up 7%, with diluted EPS of $10.94, up 10%. Interest earned on client funds reached $1,354.8M, and the company returned $4.7B to shareholders through dividends and buybacks.",
+    "PEO Services margin fell 110 bps to 13.1%, and the fourth quarter carried a $91.1M business alignment charge, mostly severance. Client revenue retention in Employer Services was 92.1%, and no single client exceeded 2% of revenue."
+  ]
+}

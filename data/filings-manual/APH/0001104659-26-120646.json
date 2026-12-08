@@ -1,235 +1,239 @@
 {
- "findings": [
-  {
-   "value": "+65%",
-   "label": "Q3 2026 net sales growth in U.S. dollars on a year earlier",
-   "category": "capital",
-   "phrase": "representing an increase of 65% in U.S. dollars",
-   "page": 36,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+37%",
-   "label": "Q3 2026 organic net sales growth, excluding currency and acquisitions",
-   "category": "capital",
-   "phrase": "65% in constant currencies and 37% organically",
-   "page": 36,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$2,034.3M",
-   "label": "Q3 2026 net income attributable to Amphenol, up from $1,245.7M",
-   "category": "capital",
-   "phrase": "Net income attributable to Amphenol Corporation 2,034.3 1,245.7 4,736.5 3,074.8",
-   "page": 3,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$0.79",
-   "label": "Q3 2026 diluted EPS, against $0.49 a year earlier (split-adjusted)",
-   "category": "capital",
-   "phrase": "$2,034.3 and $0.79, respectively, for the third quarter of 2026",
-   "page": 39,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "29.5%",
-   "label": "Q3 2026 operating margin, against 27.5% a year earlier",
-   "category": "capital",
-   "phrase": "Operating income was $3,020.8, or 29.5% of net sales",
-   "page": 38,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$4,757.2M",
-   "label": "Operating cash flow, first nine months of 2026, up from $3,652.5M",
-   "category": "capital",
-   "phrase": "was $4,757.2 in the first nine months of 2026",
-   "page": 42,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$1,104.3M",
-   "label": "Capital expenditures, first nine months of 2026, against $742.9M",
-   "category": "capital",
-   "phrase": "Capital expenditures (1,104.3) (742.9)",
-   "page": 5,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$17,870.8M",
-   "label": "Total debt at 30 Sep 2026, up from $15,502.0M at end of 2025",
-   "category": "capital",
-   "phrase": "Total debt 17,870.8 17,009.6 15,502.0 15,412.8",
-   "page": 8,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$212.3M",
-   "label": "Q3 2026 interest expense, against $80.7M a year earlier",
-   "category": "capital",
-   "phrase": "first nine months of 2026 was $212.3 and $633.9",
-   "page": 39,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$5,301.4M",
-   "label": "Cash and short-term investments at 30 Sep 2026, down from $11,434.2M",
-   "category": "capital",
-   "phrase": "cash, cash equivalents and short-term investments of $5,301.4 and $11,434.2",
-   "page": 40,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$4.0B",
-   "label": "New buyback authorised for 2027 to 2029",
-   "category": "capital",
-   "phrase": "may purchase up to $4.0 billion of the Company’s Common Stock",
-   "page": 54,
-   "section": "II.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$0.15",
-   "label": "Quarterly dividend raised from $0.125 per share from Q4 2026",
-   "category": "capital",
-   "phrase": "from $0.125 per share to $0.15 per share",
-   "page": 48,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$230.0M",
-   "label": "China tax payment notices after unfavourable determinations, paid in Q2",
-   "category": "risk",
-   "phrase": "the Company received tax payment notices totaling $230.0",
-   "page": 15,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$160.0M",
-   "label": "Extra China-related tax obligations recorded in the first nine months",
-   "category": "risk",
-   "phrase": "recording $160.0 of additional tax obligations",
-   "page": 15,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "30.3%",
-   "label": "Nine-month 2026 effective tax rate, against 21.6% a year earlier",
-   "category": "risk",
-   "phrase": "effective tax rate of 27.4% and 30.3%, respectively",
-   "page": 39,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$1,441.1M",
-   "label": "Q3 2026 net sales shipped to China, up from $948.6M",
-   "category": "risk",
-   "phrase": "China 991.3 577.5 170.8 126.1 279.0 245.0 1,441.1 948.6",
-   "page": 31,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$11,055.8M",
-   "label": "Paid for four acquisitions in 2026, mainly CommScope's CCS business",
-   "category": "stakes",
-   "phrase": "for approximately $11,055.8, net of cash acquired, including the acquisition",
-   "page": 23,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$3,683.3M",
-   "label": "CommScope net sales from the 9 Jan 2026 closing to 30 Sep",
-   "category": "stakes",
-   "phrase": "Net sales and Net income from CommScope during this period",
-   "page": 24,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$1,200.0M",
-   "label": "Agreed price for three more companies, closings expected by Q1 2027",
-   "category": "stakes",
-   "phrase": "acquire three companies for a combined purchase price of approximately $1,200.0",
-   "page": 49,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "FIBER",
-   "label": "CommScope adds fiber optic interconnect for IT datacom and networks",
-   "category": "tech",
-   "phrase": "adds significant fiber optic interconnect capabilities",
-   "page": 24,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "AI",
-   "label": "Q3 growth in IT datacom led by AI-related applications",
-   "category": "tech",
-   "phrase": "with particular strength in artificial intelligence",
-   "page": 36,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+99%",
-   "label": "Q3 2026 Communications Solutions sales growth; about 64% of net sales",
-   "category": "products",
-   "phrase": "increased 99% in U.S. dollars, 98% in constant currencies",
-   "page": 36,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+35%",
-   "label": "Q3 2026 Harsh Environment Solutions sales growth",
-   "category": "products",
-   "phrase": "increased 35% in U.S. dollars, 35% in constant currencies",
-   "page": 36,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+17%",
-   "label": "Q3 2026 Interconnect and Sensor Systems sales growth",
-   "category": "products",
-   "phrase": "increased 17% in U.S. dollars, 17% in constant currencies",
-   "page": 37,
-   "section": "I.2",
-   "kind": "pos"
-  }
- ],
- "competitors": [],
- "products": [
-  "connector and interconnect systems",
-  "antennas",
-  "sensors",
-  "specialty cable",
-  "printed circuit assemblies",
-  "ruggedized interconnect products",
-  "coaxial, fiber optic and high-speed cable"
- ],
- "technologies": [
-  "fiber optic",
-  "radio frequency",
-  "artificial intelligence"
- ]
+  "findings": [
+    {
+      "value": "+65%",
+      "label": "Q3 2026 net sales growth in U.S. dollars on a year earlier",
+      "category": "capital",
+      "phrase": "representing an increase of 65% in U.S. dollars",
+      "page": 36,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+37%",
+      "label": "Q3 2026 organic net sales growth, excluding currency and acquisitions",
+      "category": "capital",
+      "phrase": "65% in constant currencies and 37% organically",
+      "page": 36,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,034.3M",
+      "label": "Q3 2026 net income attributable to Amphenol, up from $1,245.7M",
+      "category": "capital",
+      "phrase": "Net income attributable to Amphenol Corporation 2,034.3 1,245.7 4,736.5 3,074.8",
+      "page": 3,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$0.79",
+      "label": "Q3 2026 diluted EPS, against $0.49 a year earlier (split-adjusted)",
+      "category": "capital",
+      "phrase": "$2,034.3 and $0.79, respectively, for the third quarter of 2026",
+      "page": 39,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "29.5%",
+      "label": "Q3 2026 operating margin, against 27.5% a year earlier",
+      "category": "capital",
+      "phrase": "Operating income was $3,020.8, or 29.5% of net sales",
+      "page": 38,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,757.2M",
+      "label": "Operating cash flow, first nine months of 2026, up from $3,652.5M",
+      "category": "capital",
+      "phrase": "was $4,757.2 in the first nine months of 2026",
+      "page": 42,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,104.3M",
+      "label": "Capital expenditures, first nine months of 2026, against $742.9M",
+      "category": "capital",
+      "phrase": "Capital expenditures (1,104.3) (742.9)",
+      "page": 5,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$17,870.8M",
+      "label": "Total debt at 30 Sep 2026, up from $15,502.0M at end of 2025",
+      "category": "capital",
+      "phrase": "Total debt 17,870.8 17,009.6 15,502.0 15,412.8",
+      "page": 8,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$212.3M",
+      "label": "Q3 2026 interest expense, against $80.7M a year earlier",
+      "category": "capital",
+      "phrase": "first nine months of 2026 was $212.3 and $633.9",
+      "page": 39,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$5,301.4M",
+      "label": "Cash and short-term investments at 30 Sep 2026, down from $11,434.2M",
+      "category": "capital",
+      "phrase": "cash, cash equivalents and short-term investments of $5,301.4 and $11,434.2",
+      "page": 40,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.0B",
+      "label": "New buyback authorised for 2027 to 2029",
+      "category": "capital",
+      "phrase": "may purchase up to $4.0 billion of the Company’s Common Stock",
+      "page": 54,
+      "section": "II.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$0.15",
+      "label": "Quarterly dividend raised from $0.125 per share from Q4 2026",
+      "category": "capital",
+      "phrase": "from $0.125 per share to $0.15 per share",
+      "page": 48,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$230.0M",
+      "label": "China tax payment notices after unfavourable determinations, paid in Q2",
+      "category": "risk",
+      "phrase": "the Company received tax payment notices totaling $230.0",
+      "page": 15,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$160.0M",
+      "label": "Extra China-related tax obligations recorded in the first nine months",
+      "category": "risk",
+      "phrase": "recording $160.0 of additional tax obligations",
+      "page": 15,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "30.3%",
+      "label": "Nine-month 2026 effective tax rate, against 21.6% a year earlier",
+      "category": "risk",
+      "phrase": "effective tax rate of 27.4% and 30.3%, respectively",
+      "page": 39,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$1,441.1M",
+      "label": "Q3 2026 net sales shipped to China, up from $948.6M",
+      "category": "risk",
+      "phrase": "China 991.3 577.5 170.8 126.1 279.0 245.0 1,441.1 948.6",
+      "page": 31,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$11,055.8M",
+      "label": "Paid for four acquisitions in 2026, mainly CommScope's CCS business",
+      "category": "stakes",
+      "phrase": "for approximately $11,055.8, net of cash acquired, including the acquisition",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3,683.3M",
+      "label": "CommScope net sales from the 9 Jan 2026 closing to 30 Sep",
+      "category": "stakes",
+      "phrase": "Net sales and Net income from CommScope during this period",
+      "page": 24,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,200.0M",
+      "label": "Agreed price for three more companies, closings expected by Q1 2027",
+      "category": "stakes",
+      "phrase": "acquire three companies for a combined purchase price of approximately $1,200.0",
+      "page": 49,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "FIBER",
+      "label": "CommScope adds fiber optic interconnect for IT datacom and networks",
+      "category": "tech",
+      "phrase": "adds significant fiber optic interconnect capabilities",
+      "page": 24,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "AI",
+      "label": "Q3 growth in IT datacom led by AI-related applications",
+      "category": "tech",
+      "phrase": "with particular strength in artificial intelligence",
+      "page": 36,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+99%",
+      "label": "Q3 2026 Communications Solutions sales growth; about 64% of net sales",
+      "category": "products",
+      "phrase": "increased 99% in U.S. dollars, 98% in constant currencies",
+      "page": 36,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+35%",
+      "label": "Q3 2026 Harsh Environment Solutions sales growth",
+      "category": "products",
+      "phrase": "increased 35% in U.S. dollars, 35% in constant currencies",
+      "page": 36,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+17%",
+      "label": "Q3 2026 Interconnect and Sensor Systems sales growth",
+      "category": "products",
+      "phrase": "increased 17% in U.S. dollars, 17% in constant currencies",
+      "page": 37,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "connector and interconnect systems",
+    "antennas",
+    "sensors",
+    "specialty cable",
+    "printed circuit assemblies",
+    "ruggedized interconnect products",
+    "coaxial, fiber optic and high-speed cable"
+  ],
+  "technologies": [
+    "fiber optic",
+    "radio frequency",
+    "artificial intelligence"
+  ],
+  "brief": [
+    "Amphenol's third-quarter 2026 net sales grew 65%, or 37% organically, and net income reached $2,034.3M. Operating margin was 29.5%, and Communications Solutions, about 64% of sales, grew 99%.",
+    "Total debt rose to $17,870.8M and quarterly interest expense to $212.3M after $11,055.8M of acquisitions, mainly CommScope's business. Cash fell to $5,301.4M, and China-related tax matters lifted the nine-month effective tax rate to 30.3%."
+  ]
 }

@@ -1,30 +1,256 @@
-{"findings": [
-{"value": "$102.7B", "label": "Market value of stock held by non-affiliates on June 30, 2025", "category": "capital", "phrase": "was $102.7 billion based on the closing sales price", "page": 2, "section": "", "kind": "neutral"},
-{"value": "+70%", "label": "2025 revenue growth, up $2.3B to $5.48B", "category": "capital", "phrase": "our revenue increased by $2.3 billion, or 70%", "page": 42, "section": "7", "kind": "pos"},
-{"value": "82.3%", "label": "2025 adjusted EBITDA margin, against 74.8% in 2024", "category": "capital", "phrase": "Adjusted EBITDA margin 82.3% 74.8% 67.1%", "page": 38, "section": "7", "kind": "pos"},
-{"value": "$3.3B", "label": "2025 net income, against $1.6B in 2024", "category": "capital", "phrase": "primarily consisting of $3.3 billion of net income", "page": 45, "section": "7", "kind": "pos"},
-{"value": "$9.75", "label": "2025 diluted earnings per share, against $4.53 in 2024", "category": "capital", "phrase": "Diluted net income per share 9.75 4.53 0.98", "page": 54, "section": "8", "kind": "pos"},
-{"value": "$4.0B", "label": "2025 operating cash flow, against $2.1B in 2024", "category": "capital", "phrase": "Net cash provided by operating activities was $4.0 billion for 2025", "page": 45, "section": "7", "kind": "pos"},
-{"value": "$2.5B", "label": "Cash and cash equivalents at end of 2025", "category": "capital", "phrase": "we had cash and cash equivalents of $2.5 billion", "page": 45, "section": "7", "kind": "neutral"},
-{"value": "$3.6B", "label": "Senior unsecured notes outstanding, maturing 2029 to 2054", "category": "capital", "phrase": "we had $3.6 billion of senior unsecured notes outstanding", "page": 46, "section": "7", "kind": "neutral"},
-{"value": "$2.2B", "label": "Spent in 2025 buying back and retiring 5.5 million shares", "category": "capital", "phrase": "5.5 million shares of Class A common stock for $2.2 billion", "page": 46, "section": "7", "kind": "neutral"},
-{"value": "+$497.3M", "label": "Rise in the 2025 income tax provision, partly from global minimum tax", "category": "capital", "phrase": "provision for income taxes increased by $497.3 million", "page": 44, "section": "7", "kind": "neg"},
-{"value": "22%", "label": "Stake in Tripledot received for the Apps business, valued at $285.0M", "category": "stakes", "phrase": "representing approximately a 22% ownership interest", "page": 60, "section": "8", "kind": "neutral"},
-{"value": "$188.9M", "label": "Goodwill impairment on the Apps business before its sale", "category": "stakes", "phrase": "recorded a non-cash goodwill impairment charge of $188.9 million", "page": 65, "section": "8", "kind": "neg"},
-{"value": "$50.0M", "label": "Investment in Humans, Inc. written down in full in 2025", "category": "stakes", "phrase": "full impairment of its $50.0 million investment in Humans, Inc.", "page": 79, "section": "8", "kind": "neg"},
-{"value": "67%", "label": "Voting power held by Adam Foroughi and Herald Chen's voting group", "category": "stakes", "phrase": "collectively held approximately 67% of the voting power", "page": 29, "section": "1A", "kind": "neutral"},
-{"value": "Brownback", "label": "Securities class action over growth statements; dismissal hearing March 2026", "category": "risk", "phrase": "Ben Brownback filed the second complaint", "page": 34, "section": "3", "kind": "neg"},
-{"value": "META", "label": "Revenue relies on a few platforms, among them Apple, Google and Meta", "category": "risk", "phrase": "such as the Apple App Store, the Google Play Store, and Meta", "page": 16, "section": "1A", "kind": "neg"},
-{"value": "$272.1M", "label": "2025 tax saved by Singapore incentives, which expire in June 2028", "category": "risk", "phrase": "decreased the provision for income taxes by approximately $272.1 million", "page": 76, "section": "8", "kind": "neutral"},
-{"value": "UNITY", "label": "Named competitors include Meta, Google, Amazon and Unity Software", "category": "rivals", "phrase": "include Meta, Google, Amazon, and Unity Software, as well", "page": 5, "section": "1", "kind": "neutral"},
-{"value": "AMAZON", "label": "Amazon named among competitors, some of which are also clients", "category": "rivals", "phrase": "These companies vary in size and include Meta, Google, Amazon", "page": 14, "section": "1A", "kind": "neutral"},
-{"value": "GOOGLE", "label": "Meta and Google are advertising clients as well as rivals", "category": "rivals", "phrase": "some of the largest global internet platforms, such as Meta and Google", "page": 37, "section": "7", "kind": "neutral"},
-{"value": "AXON", "label": "Axon Ads Manager brings in substantially all revenue", "category": "products", "phrase": "Revenue from Axon Ads Manager comprises substantially all of our revenue.", "page": 3, "section": "1", "kind": "neutral"},
-{"value": "+72%", "label": "2025 rise in net revenue per installation; installs grew 3%", "category": "products", "phrase": "net revenue per installation increased 72%", "page": 42, "section": "7", "kind": "pos"},
-{"value": "$2,827M", "label": "2025 revenue from users in the United States, of $5,481M in total", "category": "products", "phrase": "United States 2,827,248 1,726,202 1,015,897", "page": 60, "section": "8", "kind": "neutral"},
-{"value": "$1.3B", "label": "Minimum cloud computing spend committed over three years from August 2024", "category": "tech", "phrase": "committing to spending a minimum of $1.3 billion over a three-year period", "page": 66, "section": "8", "kind": "neutral"},
-{"value": "42%", "label": "Share of the 898 staff in research and development, about 380 people", "category": "tech", "phrase": "approximately 380 employees, or 42% of our total headcount", "page": 5, "section": "1", "kind": "neutral"}
-],
-"competitors": ["Meta", "Google", "Amazon", "Unity Software"],
-"products": ["Axon Ads Manager", "MAX", "Adjust", "Wurl", "AdPool", "Global FAST Pass (GFP)", "Axon"],
-"technologies": ["Axon AI", "MAX SDK", "IDFA", "Privacy Sandbox", "Tracking Protection", "Monte Carlo simulation model"]}
+{
+  "findings": [
+    {
+      "value": "$102.7B",
+      "label": "Market value of stock held by non-affiliates on June 30, 2025",
+      "category": "capital",
+      "phrase": "was $102.7 billion based on the closing sales price",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "+70%",
+      "label": "2025 revenue growth, up $2.3B to $5.48B",
+      "category": "capital",
+      "phrase": "our revenue increased by $2.3 billion, or 70%",
+      "page": 42,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "82.3%",
+      "label": "2025 adjusted EBITDA margin, against 74.8% in 2024",
+      "category": "capital",
+      "phrase": "Adjusted EBITDA margin 82.3% 74.8% 67.1%",
+      "page": 38,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.3B",
+      "label": "2025 net income, against $1.6B in 2024",
+      "category": "capital",
+      "phrase": "primarily consisting of $3.3 billion of net income",
+      "page": 45,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$9.75",
+      "label": "2025 diluted earnings per share, against $4.53 in 2024",
+      "category": "capital",
+      "phrase": "Diluted net income per share 9.75 4.53 0.98",
+      "page": 54,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.0B",
+      "label": "2025 operating cash flow, against $2.1B in 2024",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities was $4.0 billion for 2025",
+      "page": 45,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.5B",
+      "label": "Cash and cash equivalents at end of 2025",
+      "category": "capital",
+      "phrase": "we had cash and cash equivalents of $2.5 billion",
+      "page": 45,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.6B",
+      "label": "Senior unsecured notes outstanding, maturing 2029 to 2054",
+      "category": "capital",
+      "phrase": "we had $3.6 billion of senior unsecured notes outstanding",
+      "page": 46,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.2B",
+      "label": "Spent in 2025 buying back and retiring 5.5 million shares",
+      "category": "capital",
+      "phrase": "5.5 million shares of Class A common stock for $2.2 billion",
+      "page": 46,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "+$497.3M",
+      "label": "Rise in the 2025 income tax provision, partly from global minimum tax",
+      "category": "capital",
+      "phrase": "provision for income taxes increased by $497.3 million",
+      "page": 44,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "22%",
+      "label": "Stake in Tripledot received for the Apps business, valued at $285.0M",
+      "category": "stakes",
+      "phrase": "representing approximately a 22% ownership interest",
+      "page": 60,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$188.9M",
+      "label": "Goodwill impairment on the Apps business before its sale",
+      "category": "stakes",
+      "phrase": "recorded a non-cash goodwill impairment charge of $188.9 million",
+      "page": 65,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$50.0M",
+      "label": "Investment in Humans, Inc. written down in full in 2025",
+      "category": "stakes",
+      "phrase": "full impairment of its $50.0 million investment in Humans, Inc.",
+      "page": 79,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "67%",
+      "label": "Voting power held by Adam Foroughi and Herald Chen's voting group",
+      "category": "stakes",
+      "phrase": "collectively held approximately 67% of the voting power",
+      "page": 29,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "Brownback",
+      "label": "Securities class action over growth statements; dismissal hearing March 2026",
+      "category": "risk",
+      "phrase": "Ben Brownback filed the second complaint",
+      "page": 34,
+      "section": "3",
+      "kind": "neg"
+    },
+    {
+      "value": "META",
+      "label": "Revenue relies on a few platforms, among them Apple, Google and Meta",
+      "category": "risk",
+      "phrase": "such as the Apple App Store, the Google Play Store, and Meta",
+      "page": 16,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$272.1M",
+      "label": "2025 tax saved by Singapore incentives, which expire in June 2028",
+      "category": "risk",
+      "phrase": "decreased the provision for income taxes by approximately $272.1 million",
+      "page": 76,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "UNITY",
+      "label": "Named competitors include Meta, Google, Amazon and Unity Software",
+      "category": "rivals",
+      "phrase": "include Meta, Google, Amazon, and Unity Software, as well",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "AMAZON",
+      "label": "Amazon named among competitors, some of which are also clients",
+      "category": "rivals",
+      "phrase": "These companies vary in size and include Meta, Google, Amazon",
+      "page": 14,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "GOOGLE",
+      "label": "Meta and Google are advertising clients as well as rivals",
+      "category": "rivals",
+      "phrase": "some of the largest global internet platforms, such as Meta and Google",
+      "page": 37,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "AXON",
+      "label": "Axon Ads Manager brings in substantially all revenue",
+      "category": "products",
+      "phrase": "Revenue from Axon Ads Manager comprises substantially all of our revenue.",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+72%",
+      "label": "2025 rise in net revenue per installation; installs grew 3%",
+      "category": "products",
+      "phrase": "net revenue per installation increased 72%",
+      "page": 42,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,827M",
+      "label": "2025 revenue from users in the United States, of $5,481M in total",
+      "category": "products",
+      "phrase": "United States 2,827,248 1,726,202 1,015,897",
+      "page": 60,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.3B",
+      "label": "Minimum cloud computing spend committed over three years from August 2024",
+      "category": "tech",
+      "phrase": "committing to spending a minimum of $1.3 billion over a three-year period",
+      "page": 66,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "42%",
+      "label": "Share of the 898 staff in research and development, about 380 people",
+      "category": "tech",
+      "phrase": "approximately 380 employees, or 42% of our total headcount",
+      "page": 5,
+      "section": "1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Meta",
+    "Google",
+    "Amazon",
+    "Unity Software"
+  ],
+  "products": [
+    "Axon Ads Manager",
+    "MAX",
+    "Adjust",
+    "Wurl",
+    "AdPool",
+    "Global FAST Pass (GFP)",
+    "Axon"
+  ],
+  "technologies": [
+    "Axon AI",
+    "MAX SDK",
+    "IDFA",
+    "Privacy Sandbox",
+    "Tracking Protection",
+    "Monte Carlo simulation model"
+  ],
+  "brief": [
+    "AppLovin's 2025 revenue grew 70% to $5.48B, with an adjusted EBITDA margin of 82.3% and net income of $3.3B. Operating cash flow was $4.0B, and the company spent $2.2B on buybacks.",
+    "Axon Ads Manager brings in substantially all revenue, which relies on a few platforms such as Apple, Google and Meta. The Apps business was sold for a 22% stake in Tripledot after a $188.9M goodwill impairment, and a securities class action over growth statements is pending."
+  ]
+}

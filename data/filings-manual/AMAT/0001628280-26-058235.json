@@ -1,233 +1,237 @@
 {
- "findings": [
-  {
-   "value": "$9,115M",
-   "label": "Q3 fiscal 2026 revenue, up $1,813M (25%) on a year earlier",
-   "category": "capital",
-   "phrase": "Revenue 9,115 7,302 1,813 24,037 21,568 2,469",
-   "page": 35,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "50.3%",
-   "label": "Q3 fiscal 2026 gross margin, up 1.5 points from 48.8%",
-   "category": "capital",
-   "phrase": "Gross margin 50.3 48.8 1.5 points 49.8 48.9 0.9 points",
-   "page": 35,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$2,538M",
-   "label": "Q3 fiscal 2026 net income, up $759M on a year earlier",
-   "category": "capital",
-   "phrase": "Net income 2,538 1,779 759 7,370 5,101 2,269",
-   "page": 35,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "12.7%",
-   "label": "Q3 fiscal 2026 effective tax rate, against 30.6% a year earlier",
-   "category": "capital",
-   "phrase": "Effective income tax rate 12.7 30.6 (17.9) points",
-   "page": 37,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "37.7%",
-   "label": "Q3 fiscal 2026 Semiconductor Systems operating margin, up 4.7 points",
-   "category": "capital",
-   "phrase": "Semiconductor Systems 37.7 33.0 4.7 points 34.0 33.1 0.9 points",
-   "page": 38,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$14,501M",
-   "label": "Cash, cash equivalents and investments at 26 Jul 2026, from $12,900M",
-   "category": "capital",
-   "phrase": "Total cash, cash equivalents and investments 14,501 12,900",
-   "page": 40,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$2.0B",
-   "label": "Capital expenditures in the first nine months of fiscal 2026",
-   "category": "capital",
-   "phrase": "Capital expenditures totaled $2.0 billion",
-   "page": 40,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1.2B",
-   "label": "Common stock repurchased in the first nine months of fiscal 2026",
-   "category": "capital",
-   "phrase": "cash used for repurchases of common stock of $1.2 billion",
-   "page": 40,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$253M",
-   "label": "Paid to the Commerce Department's BIS to settle a China export controls inquiry",
-   "category": "risk",
-   "phrase": "agreed to pay BIS $253 million",
-   "page": 48,
-   "section": "II.1A",
-   "kind": "neg"
-  },
-  {
-   "value": "−2%",
-   "label": "Change in Q3 revenue from China, to $2,506M (28% of total)",
-   "category": "risk",
-   "phrase": "China 2,506 28 2,548 35 (2) 6,688 28 6,565 30 2",
-   "page": 36,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "85%",
-   "label": "Share of Q3 fiscal 2026 revenue from customers outside the United States",
-   "category": "risk",
-   "phrase": "approximately 85% of our revenue was from customers outside",
-   "page": 47,
-   "section": "II.1A",
-   "kind": "neutral"
-  },
-  {
-   "value": "SINGAPORE",
-   "label": "Global minimum tax in Singapore raises foreign taxes from fiscal 2026",
-   "category": "risk",
-   "phrase": "implementation of the global minimum tax regime in Singapore",
-   "page": 42,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$1,100M",
-   "label": "Q3 fiscal 2026 research, development and engineering spending, up $199M",
-   "category": "tech",
-   "phrase": "Research, development and engineering (RD&E) 1,100 901 199",
-   "page": 36,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "DRAM",
-   "label": "Memory spending rose on customer investment in DRAM technology transitions",
-   "category": "tech",
-   "phrase": "increased customer investments in DRAM technology transitions",
-   "page": 36,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "35%",
-   "label": "US chip manufacturing investment tax credit raised from 25% by the OBBBA",
-   "category": "tech",
-   "phrase": "increase in the investment tax credit from 25% to 35%",
-   "page": 41,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+27%",
-   "label": "Change in Q3 Semiconductor Systems revenue, to $7,040M",
-   "category": "products",
-   "phrase": "Semiconductor Systems 7,040 77 5,564 76 27 18,146 75 16,562 77 10",
-   "page": 35,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+22%",
-   "label": "Change in Q3 Applied Global Services revenue, to $1,781M",
-   "category": "products",
-   "phrase": "Applied Global Services 1,781 20 1,463 20 22",
-   "page": 35,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "26%",
-   "label": "DRAM share of Q3 Semiconductor Systems revenue, from 22% a year earlier",
-   "category": "products",
-   "phrase": "Dynamic random-access memory (DRAM) 26 22 29 25",
-   "page": 35,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "200mm",
-   "label": "200mm equipment business moved from AGS to Semiconductor Systems in fiscal 2026",
-   "category": "products",
-   "phrase": "we have moved our 200 millimeter (200mm) equipment business",
-   "page": 34,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "CHINESE",
-   "label": "Export rules raised exposure to foreign and Chinese domestic competitors",
-   "category": "rivals",
-   "phrase": "increased our exposure to foreign and Chinese domestic competition",
-   "page": 48,
-   "section": "II.1A",
-   "kind": "neg"
-  },
-  {
-   "value": "LITHOGRAPHY",
-   "label": "Customer capital spending on lithography, a segment the company does not serve",
-   "category": "rivals",
-   "phrase": "market segments we do not serve, such as lithography",
-   "page": 51,
-   "section": "II.1A",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1.2B",
-   "label": "CHIPS Act investment tax credits recorded at 26 Jul 2026",
-   "category": "stakes",
-   "phrase": "we have recorded $1.2 billion of investment tax credits",
-   "page": 41,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$262M",
-   "label": "Net cash paid for acquisitions in the first nine months of fiscal 2026",
-   "category": "stakes",
-   "phrase": "net cash paid for acquisitions was $262 million",
-   "page": 40,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "−$496M",
-   "label": "Q3 swing in interest and other income, mainly unrealized losses on equity stakes",
-   "category": "stakes",
-   "phrase": "Interest and other income (expense), net (100) 396 (496) 1,237 625 612",
-   "page": 37,
-   "section": "I.2",
-   "kind": "neg"
-  }
- ],
- "competitors": [],
- "products": [
-  "Semiconductor Systems",
-  "Applied Global Services"
- ],
- "technologies": [
-  "DRAM",
-  "NAND",
-  "200mm",
-  "advanced packaging",
-  "AI agents",
-  "factory automation software"
- ]
+  "findings": [
+    {
+      "value": "$9,115M",
+      "label": "Q3 fiscal 2026 revenue, up $1,813M (25%) on a year earlier",
+      "category": "capital",
+      "phrase": "Revenue 9,115 7,302 1,813 24,037 21,568 2,469",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "50.3%",
+      "label": "Q3 fiscal 2026 gross margin, up 1.5 points from 48.8%",
+      "category": "capital",
+      "phrase": "Gross margin 50.3 48.8 1.5 points 49.8 48.9 0.9 points",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,538M",
+      "label": "Q3 fiscal 2026 net income, up $759M on a year earlier",
+      "category": "capital",
+      "phrase": "Net income 2,538 1,779 759 7,370 5,101 2,269",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "12.7%",
+      "label": "Q3 fiscal 2026 effective tax rate, against 30.6% a year earlier",
+      "category": "capital",
+      "phrase": "Effective income tax rate 12.7 30.6 (17.9) points",
+      "page": 37,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "37.7%",
+      "label": "Q3 fiscal 2026 Semiconductor Systems operating margin, up 4.7 points",
+      "category": "capital",
+      "phrase": "Semiconductor Systems 37.7 33.0 4.7 points 34.0 33.1 0.9 points",
+      "page": 38,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$14,501M",
+      "label": "Cash, cash equivalents and investments at 26 Jul 2026, from $12,900M",
+      "category": "capital",
+      "phrase": "Total cash, cash equivalents and investments 14,501 12,900",
+      "page": 40,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.0B",
+      "label": "Capital expenditures in the first nine months of fiscal 2026",
+      "category": "capital",
+      "phrase": "Capital expenditures totaled $2.0 billion",
+      "page": 40,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.2B",
+      "label": "Common stock repurchased in the first nine months of fiscal 2026",
+      "category": "capital",
+      "phrase": "cash used for repurchases of common stock of $1.2 billion",
+      "page": 40,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$253M",
+      "label": "Paid to the Commerce Department's BIS to settle a China export controls inquiry",
+      "category": "risk",
+      "phrase": "agreed to pay BIS $253 million",
+      "page": 48,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "−2%",
+      "label": "Change in Q3 revenue from China, to $2,506M (28% of total)",
+      "category": "risk",
+      "phrase": "China 2,506 28 2,548 35 (2) 6,688 28 6,565 30 2",
+      "page": 36,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "85%",
+      "label": "Share of Q3 fiscal 2026 revenue from customers outside the United States",
+      "category": "risk",
+      "phrase": "approximately 85% of our revenue was from customers outside",
+      "page": 47,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "SINGAPORE",
+      "label": "Global minimum tax in Singapore raises foreign taxes from fiscal 2026",
+      "category": "risk",
+      "phrase": "implementation of the global minimum tax regime in Singapore",
+      "page": 42,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$1,100M",
+      "label": "Q3 fiscal 2026 research, development and engineering spending, up $199M",
+      "category": "tech",
+      "phrase": "Research, development and engineering (RD&E) 1,100 901 199",
+      "page": 36,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "DRAM",
+      "label": "Memory spending rose on customer investment in DRAM technology transitions",
+      "category": "tech",
+      "phrase": "increased customer investments in DRAM technology transitions",
+      "page": 36,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "35%",
+      "label": "US chip manufacturing investment tax credit raised from 25% by the OBBBA",
+      "category": "tech",
+      "phrase": "increase in the investment tax credit from 25% to 35%",
+      "page": 41,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+27%",
+      "label": "Change in Q3 Semiconductor Systems revenue, to $7,040M",
+      "category": "products",
+      "phrase": "Semiconductor Systems 7,040 77 5,564 76 27 18,146 75 16,562 77 10",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+22%",
+      "label": "Change in Q3 Applied Global Services revenue, to $1,781M",
+      "category": "products",
+      "phrase": "Applied Global Services 1,781 20 1,463 20 22",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "26%",
+      "label": "DRAM share of Q3 Semiconductor Systems revenue, from 22% a year earlier",
+      "category": "products",
+      "phrase": "Dynamic random-access memory (DRAM) 26 22 29 25",
+      "page": 35,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "200mm",
+      "label": "200mm equipment business moved from AGS to Semiconductor Systems in fiscal 2026",
+      "category": "products",
+      "phrase": "we have moved our 200 millimeter (200mm) equipment business",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "CHINESE",
+      "label": "Export rules raised exposure to foreign and Chinese domestic competitors",
+      "category": "rivals",
+      "phrase": "increased our exposure to foreign and Chinese domestic competition",
+      "page": 48,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "LITHOGRAPHY",
+      "label": "Customer capital spending on lithography, a segment the company does not serve",
+      "category": "rivals",
+      "phrase": "market segments we do not serve, such as lithography",
+      "page": 51,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.2B",
+      "label": "CHIPS Act investment tax credits recorded at 26 Jul 2026",
+      "category": "stakes",
+      "phrase": "we have recorded $1.2 billion of investment tax credits",
+      "page": 41,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$262M",
+      "label": "Net cash paid for acquisitions in the first nine months of fiscal 2026",
+      "category": "stakes",
+      "phrase": "net cash paid for acquisitions was $262 million",
+      "page": 40,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$496M",
+      "label": "Q3 swing in interest and other income, mainly unrealized losses on equity stakes",
+      "category": "stakes",
+      "phrase": "Interest and other income (expense), net (100) 396 (496) 1,237 625 612",
+      "page": 37,
+      "section": "I.2",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Semiconductor Systems",
+    "Applied Global Services"
+  ],
+  "technologies": [
+    "DRAM",
+    "NAND",
+    "200mm",
+    "advanced packaging",
+    "AI agents",
+    "factory automation software"
+  ],
+  "brief": [
+    "Applied Materials' third-quarter fiscal 2026 revenue was $9,115M, up 25%, with gross margin at 50.3% and net income of $2,538M. Semiconductor Systems grew 27% to $7,040M and services 22% to $1,781M.",
+    "The company paid $253M to the Commerce Department's BIS to settle a China export controls inquiry. Revenue from China fell 2% to $2,506M, 28% of the total, and interest and other income swung by −$496M on unrealized losses on equity stakes."
+  ]
 }
