@@ -383,7 +383,7 @@
     near(sp.x, sp.y, 170, function (i) {
       if (W.seen[i]) return;
       W.seen[i] = 1; wordsScanned++;
-      if (W.cat[i]) boxes.push({ i: i, t0: now, keep: true });
+      boxes.push({ i: i, t0: now, keep: !!W.cat[i] });
     });
     curPage = pageAt(sp.y); updateSub();
 
@@ -459,7 +459,7 @@
       if (bx.keep) {
         var kk = Math.min(1, age / 0.28), sc = 0.55 + 0.45 * (1 - Math.pow(1 - kk, 3)) + Math.sin(kk * Math.PI) * 0.12;
         var col = CAT_RGB[W.cat[i]], cxw = x + w / 2, cyw = y + h / 2;
-        ctx.fillStyle = rgba(col, 0.14); ctx.strokeStyle = rgba(col, 0.4);
+        ctx.fillStyle = rgba(col, 0.38); ctx.strokeStyle = rgba(col, 1);
         ctx.fillRect(cxw - w * sc / 2, cyw - h * sc / 2, w * sc, h * sc);
         ctx.strokeRect(cxw - w * sc / 2 + 0.5, cyw - h * sc / 2 + 0.5, w * sc - 1, h * sc - 1);
       } else {
@@ -476,7 +476,7 @@
       paths[W.cat[j]].rect(W.x[j] - 1.5, W.y[j] + 1.5, W.w[j] + 3, W.h[j] - 2);
     }
     ctx.strokeStyle = "rgba(120,124,128,0.24)"; ctx.stroke(paths[""]);
-    TONES.forEach(function (c) { ctx.fillStyle = rgba(CAT_RGB[c], c === "data" ? 0.08 : 0.14); ctx.fill(paths[c]); ctx.strokeStyle = rgba(CAT_RGB[c], c === "data" ? 0.2 : 0.4); ctx.stroke(paths[c]); });
+    TONES.forEach(function (c) { ctx.fillStyle = rgba(CAT_RGB[c], c === "data" ? 0.22 : 0.38); ctx.fill(paths[c]); ctx.strokeStyle = rgba(CAT_RGB[c], 1); ctx.stroke(paths[c]); });
 
     // Kept marks: the phrase stays lit, its pill above it.
     marks.forEach(function (m) {
