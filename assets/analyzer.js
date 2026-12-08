@@ -38,7 +38,7 @@
   var GROUP_A = [0, 3, 5, 6];                 // one tetrapod (legs: L1 R1 L2 R2 L3 R3 L4 R4)
   var KNEE = ["#8FA3B8", "#F2C14E", "#F28C38", "#F29BB7", "#A98BFF", "#4C8DFF", "#F28C38", "#F2C14E"];
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
-  var FW = 1080, PB = 152, S = 2;             // frame width, panel bottom, craft scale
+  var FW = 1080, PB = 152, S = 2, WIDE = false, SIDE = 440, TOP = 0;             // frame width, panel bottom, craft scale
   var BUG = "drone", API = window.AndraLeague;
   window.AnalyzerDrone = { drone: window.AnalyzerDrone };
   var BS = BUG === "drone" ? 1.7 : BUG === "horsetop" ? 1.75 : BUG === "horse" ? 2.1 : BUG === "mantis" ? 1.9 : 1;      // the drone is drawn at the craft's size, legs and all
@@ -193,7 +193,7 @@
     li.innerHTML = '<span class="v">' + esc(f.value) + '</span><span class="t"><span class="l">' + esc(f.label) + '</span><span class="w">' +
       esc(CAT_NAME[f.category].toUpperCase() + "  ·  " + whereOf(f) + ", " + pageRef(f.page)) + "</span></span>";
     var ol = $("found"); ol.insertBefore(li, ol.firstChild);
-    while (ol.children.length > 3) ol.removeChild(ol.lastChild);
+    while (ol.children.length > (WIDE ? 40 : 3)) ol.removeChild(ol.lastChild);
     var b = $("stFound"); b.textContent = pad2(found.length);
     b.classList.add("hot"); b.style.color = fcol(f);
     requestAnimationFrame(function () { requestAnimationFrame(function () { b.classList.remove("hot"); b.style.color = ""; }); });
@@ -223,11 +223,21 @@
   // ---------- Frame and canvas ----------
   var DPR = Math.min(1.5, window.devicePixelRatio || 1), scale = 1, H = 1920;
   function resize() {
-    var vw = innerWidth, vh = innerHeight;
-    scale = Math.min(vw / FW, vw > 700 ? vh / 1350 : 9);
-    H = vh / scale;
+    // Under the site's header. On a wide screen the filing stands at the left and the banner becomes a column
+    // at the right, out of the scaled frame, listing every finding; on a narrow one it is the slim banner on top.
+    var vw = innerWidth, vh = innerHeight, hd = document.querySelector(".site-header"), panel = $("panel");
+    TOP = hd ? Math.max(0, Math.round(hd.getBoundingClientRect().bottom)) : 0;
+    WIDE = vw >= 1100; PB = WIDE ? 0 : 152;
+    document.documentElement.classList.toggle("an-wide", WIDE);
+    document.documentElement.style.setProperty("--an-top", TOP + "px");
+    if (WIDE && panel.parentNode === frame) $("cr").appendChild(panel);
+    else if (!WIDE && panel.parentNode !== frame) frame.insertBefore(panel, canvas);
+    var area = WIDE ? vw - SIDE : vw;
+    scale = WIDE ? Math.min((area - 64) / FW, 0.9) : Math.min(vw / FW, vw > 700 ? (vh - TOP) / 1350 : 9);
+    H = (vh - TOP) / scale;
     frame.style.transform = "scale(" + scale + ")";
-    frame.style.left = ((vw - FW * scale) / 2) + "px";
+    frame.style.top = TOP + "px";
+    frame.style.left = ((area - FW * scale) / 2) + "px";
     frame.style.height = H + "px";
     canvas.style.height = H + "px";
     canvas.width = Math.round(FW * scale * DPR); canvas.height = Math.round(H * scale * DPR);
@@ -280,7 +290,7 @@
     found = []; lastCat = ""; $("found").innerHTML = ""; $("stFound").textContent = "00"; $("brief").hidden = true;
     tq = []; tlines = []; typing = null; tcol = ""; logEl.innerHTML = "";
     ripples = []; boxes = []; marks = []; confetti = []; waves = []; flights = []; live = null;
-    out = null; frame.classList.remove("out"); $("brief").classList.remove("in");
+    out = null; setOut(false); $("brief").classList.remove("in");
     if (W) W.seen.fill(0);
     settled = [];
     wordsScanned = 0; stepIdx = 0; effectIdx = 0; curPage = 0;
@@ -708,6 +718,7 @@
   // The drone leaves the page and rises; the filing falls away behind it; every finding it marked flies to it as
   // a point of light in the finding's colour and takes its place in a column, while the count climbs; the column
   // becomes the brief and the drone parks in the corner. fast (Skip, reduced motion) goes straight to the last frame.
+  function setOut(on) { frame.classList.toggle("out", on); $("cr").classList.toggle("out", on); }
   var out = null, T_RISE = 0.9, T_FLY = 0.75, T_SHOW = 2.7, T_PARK = 0.9;
   function ease(x) { x = Math.max(0, Math.min(1, x)); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
   function finish(fast) {
@@ -718,7 +729,7 @@
         w: 200 + ((i * 97) % 300), t0: 0.45 + (n > 1 ? i / (n - 1) : 0) * 1.0, seen: r.y > cam.y + PB && r.y < cam.y + H };
     }) };
     world.style.transformOrigin = "540px " + (cam.y + H / 2).toFixed(0) + "px";
-    frame.classList.add("out");
+    setOut(true);
     state = "outro"; timer = fast ? T_SHOW + T_PARK : 0; sp.v = 0;
     if (fast) outro();
   }
@@ -729,7 +740,7 @@
     if (t >= T_SHOW) {
       if (!o.shown) { o.shown = true; showEnd(); }
       var p = ease((t - T_SHOW) / T_PARK);
-      sp.x = o.cx + (FW - 120 - o.cx) * p; sp.y = o.cy + (o.top + 190 - o.cy) * p; o.k = 1 - 0.5 * p;
+      sp.x = o.cx + ((WIDE ? 130 : FW - 120) - o.cx) * p;   // beside the brief, never over it sp.y = o.cy + (o.top + 190 - o.cy) * p; o.k = 1 - 0.5 * p;
       if (t >= T_SHOW + T_PARK) state = "rest";
     }
   }
@@ -817,7 +828,7 @@
   $("briefBody").addEventListener("click", function (e) {
     var b = e.target.closest("[data-go]"); if (!b) return;
     var f = doc.findings[+b.dataset.go], r = phraseRects(f)[0];
-    $("brief").hidden = true; out = null; frame.classList.remove("out");
+    $("brief").hidden = true; out = null; setOut(false);
     if (r) { cam.y = Math.max(0, r.y - (PB + (H - PB) * 0.35)); cam.v = 0; world.style.transform = "translate3d(0," + (-cam.y) + "px,0)"; craft.x = r.x + 80; craft.y = r.y + 90; }
     state = "look";
   });

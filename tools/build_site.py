@@ -4505,7 +4505,8 @@ def analyzer_page():
 </div>
 </main>""",
                  home="../", base="../", path="analyzer/", scripts=("league-api.js", "analyzer-drone.js", "analyzer.js"),
-                 nav=False, footer=False, scene=False, index=False, bare=("analyzer.css",))
+                 footer=False, scene=False, index=False,
+                 head=f'\n<link rel="stylesheet" href="../assets/analyzer.css?v={ver("analyzer.css")}">')
 
 
 def analyzer_summary_page():
