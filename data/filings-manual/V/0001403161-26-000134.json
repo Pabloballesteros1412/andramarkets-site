@@ -1,32 +1,294 @@
 {
   "findings": [
-    {"value": "+15%", "label": "Fiscal 2026 net revenue growth, to $45.9B, led by cross-border volume", "category": "capital", "phrase": "Net revenue increased 15% over the prior year", "page": 39, "section": "7", "kind": "pos"},
-    {"value": "$23,504M", "label": "Fiscal 2026 net income, up 17% from $20,058M", "category": "capital", "phrase": "Net income 23,504 20,058 19,743 17 2", "page": 39, "section": "7", "kind": "pos"},
-    {"value": "$12.32", "label": "Fiscal 2026 diluted earnings per class A share, up 21%", "category": "capital", "phrase": "Diluted earnings per share 12.32 10.20 9.73 21 5", "page": 39, "section": "7", "kind": "pos"},
-    {"value": "$23,728M", "label": "Cash from operating activities in fiscal 2026", "category": "capital", "phrase": "Operating activities 23,728 23,059 19,950", "page": 48, "section": "7", "kind": "pos"},
-    {"value": "$1,671M", "label": "Capital spending on property, equipment and technology in fiscal 2026", "category": "capital", "phrase": "Purchases of property, equipment and technology (1,671) (1,482) (1,257)", "page": 64, "section": "8", "kind": "neutral"},
-    {"value": "$20.5B", "label": "Class A shares bought back in fiscal 2026 (61 million shares)", "category": "capital", "phrase": "in the open market for $20.5 billion", "page": 40, "section": "7", "kind": "neutral"},
-    {"value": "+16%", "label": "Rise in the quarterly dividend, to $0.78 a share, declared October 2026", "category": "capital", "phrase": "declared a 16% increase in our quarterly cash dividend", "page": 49, "section": "7", "kind": "pos"},
-    {"value": "$2.75B", "label": "Senior note principal due April to September 2027, of $22.6B outstanding", "category": "capital", "phrase": "Principal payments on our senior notes totaling $2.75 billion", "page": 50, "section": "7", "kind": "neutral"},
-    {"value": "$15.9B", "label": "Interchange fees at issue in unresolved U.S. covered litigation claims", "category": "risk", "phrase": "was approximately $15.9 billion(1) as of October 1, 2026", "page": 40, "section": "7", "kind": "neg"},
-    {"value": "$1.6B", "label": "Additional accruals for the interchange multidistrict litigation in fiscal 2026", "category": "risk", "phrase": "we recorded additional accruals of $1.6 billion", "page": 40, "section": "7", "kind": "neg"},
-    {"value": "11%", "label": "Share of total net revenue from a single client in fiscal 2026", "category": "risk", "phrase": "one client that accounted for 11% of its total net revenue", "page": 87, "section": "8", "kind": "neg"},
-    {"value": "RUSSIA", "label": "Operations suspended since March 2022; no revenue from Russia", "category": "risk", "phrase": "we suspended our operations in Russia in response to economic sanctions", "page": 29, "section": "1A", "kind": "neg"},
-    {"value": "$3,901M", "label": "Payments for legal matters in fiscal 2026, up from $1,278M", "category": "risk", "phrase": "Payments for legal matters (3,901) (1,278)", "page": 99, "section": "8", "kind": "neg"},
-    {"value": "$2.4B", "label": "Agreed cash price for fraud-intelligence firm BioCatch, pending approvals", "category": "stakes", "phrase": "multi-signal fraud intelligence, for $2.4 billion in cash", "page": 39, "section": "7", "kind": "neutral"},
-    {"value": "$1.5B", "label": "Cash paid for Prisma and Newpay in Argentina, February 2026", "category": "stakes", "phrase": "in Argentina for a total purchase consideration of $1.5 billion in cash", "page": 40, "section": "7", "kind": "neutral"},
-    {"value": "$501.7B", "label": "Market value of class A stock held by non-affiliates, March 31, 2026", "category": "stakes", "phrase": "was approximately $501.7 billion", "page": 1, "section": "", "kind": "neutral"},
-    {"value": "$14,567B", "label": "Visa 2025 payments volume; Mastercard's was $8,812B", "category": "rivals", "phrase": "Payments Volume ($B) 14,567 1,888 257 342 8,812", "page": 18, "section": "1", "kind": "neutral"},
-    {"value": "UNIONPAY", "label": "Predominant domestic processor and acceptance network in China", "category": "rivals", "phrase": "In China, UnionPay remains the predominant domestic processor", "page": 23, "section": "1A", "kind": "neg"},
-    {"value": "100", "label": "Countries where real-time payment networks have launched, competing with Visa", "category": "rivals", "phrase": "RTP networks have launched in over 100 countries", "page": 19, "section": "1", "kind": "neg"},
-    {"value": "84%", "label": "Share of global face-to-face Visa transactions made by tap, September 2026", "category": "tech", "phrase": "comprising 84% and 76% of face-to-face transactions globally", "page": 9, "section": "1", "kind": "pos"},
-    {"value": "60%", "label": "Share of ecommerce transactions tokenized as of September 30, 2026", "category": "tech", "phrase": "over 60% of ecommerce transactions were tokenized", "page": 9, "section": "1", "kind": "pos"},
-    {"value": "950", "label": "Cybersecurity professionals in Visa's global security organization", "category": "tech", "phrase": "comprises of approximately 950 professionals globally", "page": 36, "section": "1C", "kind": "neutral"},
-    {"value": "+31%", "label": "Value-added services revenue growth in fiscal 2026, to $14.2B", "category": "products", "phrase": "Value-added services revenue in fiscal 2026 increased 31%", "page": 43, "section": "7", "kind": "pos"},
-    {"value": "281B", "label": "Transactions processed by Visa in fiscal 2026, of 355B Visa-brand total", "category": "products", "phrase": "281 billion were processed by Visa", "page": 4, "section": "1", "kind": "neutral"},
-    {"value": "15B", "label": "Transactions processed by Visa Direct in fiscal 2026, for 800+ clients", "category": "products", "phrase": "Visa Direct processed more than 15 billion transactions", "page": 12, "section": "1", "kind": "pos"}
+    {
+      "value": "+15%",
+      "label": "Fiscal 2026 net revenue growth, to $45.9B, led by cross-border volume",
+      "category": "capital",
+      "phrase": "Net revenue increased 15% over the prior year",
+      "page": 39,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$23,504M",
+      "label": "Fiscal 2026 net income, up 17% from $20,058M",
+      "category": "capital",
+      "phrase": "Net income 23,504 20,058 19,743 17 2",
+      "page": 39,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$12.32",
+      "label": "Fiscal 2026 diluted earnings per class A share, up 21%",
+      "category": "capital",
+      "phrase": "Diluted earnings per share 12.32 10.20 9.73 21 5",
+      "page": 39,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$23,728M",
+      "label": "Cash from operating activities in fiscal 2026",
+      "category": "capital",
+      "phrase": "Operating activities 23,728 23,059 19,950",
+      "page": 48,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,671M",
+      "label": "Capital spending on property, equipment and technology in fiscal 2026",
+      "category": "capital",
+      "phrase": "Purchases of property, equipment and technology (1,671) (1,482) (1,257)",
+      "page": 64,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$20.5B",
+      "label": "Class A shares bought back in fiscal 2026 (61 million shares)",
+      "category": "capital",
+      "phrase": "in the open market for $20.5 billion",
+      "page": 40,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "+16%",
+      "label": "Rise in the quarterly dividend, to $0.78 a share, declared October 2026",
+      "category": "capital",
+      "phrase": "declared a 16% increase in our quarterly cash dividend",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.75B",
+      "label": "Senior note principal due April to September 2027, of $22.6B outstanding",
+      "category": "capital",
+      "phrase": "Principal payments on our senior notes totaling $2.75 billion",
+      "page": 50,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$15.9B",
+      "label": "Interchange fees at issue in unresolved U.S. covered litigation claims",
+      "category": "risk",
+      "phrase": "was approximately $15.9 billion(1) as of October 1, 2026",
+      "page": 40,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.6B",
+      "label": "Additional accruals for the interchange multidistrict litigation in fiscal 2026",
+      "category": "risk",
+      "phrase": "we recorded additional accruals of $1.6 billion",
+      "page": 40,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "11%",
+      "label": "Share of total net revenue from a single client in fiscal 2026",
+      "category": "risk",
+      "phrase": "one client that accounted for 11% of its total net revenue",
+      "page": 87,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "RUSSIA",
+      "label": "Operations suspended since March 2022; no revenue from Russia",
+      "category": "risk",
+      "phrase": "we suspended our operations in Russia in response to economic sanctions",
+      "page": 29,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$3,901M",
+      "label": "Payments for legal matters in fiscal 2026, up from $1,278M",
+      "category": "risk",
+      "phrase": "Payments for legal matters (3,901) (1,278)",
+      "page": 99,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.4B",
+      "label": "Agreed cash price for fraud-intelligence firm BioCatch, pending approvals",
+      "category": "stakes",
+      "phrase": "multi-signal fraud intelligence, for $2.4 billion in cash",
+      "page": 39,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.5B",
+      "label": "Cash paid for Prisma and Newpay in Argentina, February 2026",
+      "category": "stakes",
+      "phrase": "in Argentina for a total purchase consideration of $1.5 billion in cash",
+      "page": 40,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$501.7B",
+      "label": "Market value of class A stock held by non-affiliates, March 31, 2026",
+      "category": "stakes",
+      "phrase": "was approximately $501.7 billion",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$14,567B",
+      "label": "Visa 2025 payments volume; Mastercard's was $8,812B",
+      "category": "rivals",
+      "phrase": "Payments Volume ($B) 14,567 1,888 257 342 8,812",
+      "page": 18,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "UNIONPAY",
+      "label": "Predominant domestic processor and acceptance network in China",
+      "category": "rivals",
+      "phrase": "In China, UnionPay remains the predominant domestic processor",
+      "page": 23,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "100",
+      "label": "Countries where real-time payment networks have launched, competing with Visa",
+      "category": "rivals",
+      "phrase": "RTP networks have launched in over 100 countries",
+      "page": 19,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "84%",
+      "label": "Share of global face-to-face Visa transactions made by tap, September 2026",
+      "category": "tech",
+      "phrase": "comprising 84% and 76% of face-to-face transactions globally",
+      "page": 9,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "60%",
+      "label": "Share of ecommerce transactions tokenized as of September 30, 2026",
+      "category": "tech",
+      "phrase": "over 60% of ecommerce transactions were tokenized",
+      "page": 9,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "950",
+      "label": "Cybersecurity professionals in Visa's global security organization",
+      "category": "tech",
+      "phrase": "comprises of approximately 950 professionals globally",
+      "page": 36,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "+31%",
+      "label": "Value-added services revenue growth in fiscal 2026, to $14.2B",
+      "category": "products",
+      "phrase": "Value-added services revenue in fiscal 2026 increased 31%",
+      "page": 43,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "281B",
+      "label": "Transactions processed by Visa in fiscal 2026, of 355B Visa-brand total",
+      "category": "products",
+      "phrase": "281 billion were processed by Visa",
+      "page": 4,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "15B",
+      "label": "Transactions processed by Visa Direct in fiscal 2026, for 800+ clients",
+      "category": "products",
+      "phrase": "Visa Direct processed more than 15 billion transactions",
+      "page": 12,
+      "section": "1",
+      "kind": "pos"
+    }
   ],
-  "competitors": ["American Express", "Diners Club/Discover", "Capital One", "JCB", "Mastercard", "UnionPay", "NYCE", "Pulse", "STAR", "Interac", "eftpos", "Alipay", "WeChat Pay", "FedNow", "PIX", "Unified Payments Interface (UPI)", "PayNow"],
-  "products": ["Visa Direct", "Visa Commercial Solutions", "Visa Intelligent Commerce", "Visa Stablecoin Platform", "Visa Pay", "Visa Flex Credential", "Infinite", "Tap to Pay", "Tap to Phone", "Tink", "Visa DPS", "Pismo", "Cybersource", "Authorize.net", "Visa Protect", "Visa Intelligent Authorization", "Click to Pay", "Visa Payment Passkey", "Visa Accounts Receivable Manager", "Currencycloud", "YellowPepper", "Verifi", "Visa Resolve Online", "Visa Consulting and Analytics (VCA)", "Visa/PLUS Global ATM network"],
-  "technologies": ["VisaNet", "Visa Token Service (VTS)", "Visa Cloud Token Framework", "Model Context Protocol (MCP)", "Trusted Agent Protocol", "Large Transaction Model", "Visa Agentic Toolchain", "Visa Vulnerability Agentic Harness", "Smarter Stand-In Processing", "Token Management Service", "Visa as a Service", "Zero Trust Architecture", "Open USD"]
+  "competitors": [
+    "American Express",
+    "Diners Club/Discover",
+    "Capital One",
+    "JCB",
+    "Mastercard",
+    "UnionPay",
+    "NYCE",
+    "Pulse",
+    "STAR",
+    "Interac",
+    "eftpos",
+    "Alipay",
+    "WeChat Pay",
+    "FedNow",
+    "PIX",
+    "Unified Payments Interface (UPI)",
+    "PayNow"
+  ],
+  "products": [
+    "Visa Direct",
+    "Visa Commercial Solutions",
+    "Visa Intelligent Commerce",
+    "Visa Stablecoin Platform",
+    "Visa Pay",
+    "Visa Flex Credential",
+    "Infinite",
+    "Tap to Pay",
+    "Tap to Phone",
+    "Tink",
+    "Visa DPS",
+    "Pismo",
+    "Cybersource",
+    "Authorize.net",
+    "Visa Protect",
+    "Visa Intelligent Authorization",
+    "Click to Pay",
+    "Visa Payment Passkey",
+    "Visa Accounts Receivable Manager",
+    "Currencycloud",
+    "YellowPepper",
+    "Verifi",
+    "Visa Resolve Online",
+    "Visa Consulting and Analytics (VCA)",
+    "Visa/PLUS Global ATM network"
+  ],
+  "technologies": [
+    "VisaNet",
+    "Visa Token Service (VTS)",
+    "Visa Cloud Token Framework",
+    "Model Context Protocol (MCP)",
+    "Trusted Agent Protocol",
+    "Large Transaction Model",
+    "Visa Agentic Toolchain",
+    "Visa Vulnerability Agentic Harness",
+    "Smarter Stand-In Processing",
+    "Token Management Service",
+    "Visa as a Service",
+    "Zero Trust Architecture",
+    "Open USD"
+  ],
+  "brief": [
+    "Visa reported fiscal 2026 net revenue of $45.9 billion, up 15%, led by cross-border volume. Net income rose 17% to $23,504 million from $20,058 million, and diluted earnings per class A share rose 21% to $12.32.",
+    "The company bought back $20.5 billion of class A shares and raised its quarterly dividend 16% to $0.78. It added $1.6 billion of accruals for the interchange multidistrict litigation, and payments for legal matters rose to $3,901 million from $1,278 million. Value-added services revenue grew 31%."
+  ]
 }

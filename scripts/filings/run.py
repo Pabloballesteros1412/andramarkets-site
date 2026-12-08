@@ -169,6 +169,8 @@ def process_company(sec, ent, filing, dry_run=False, manual=False):
         "findings": findings, "full": FULL,
         "rejected": len(rejected), "candidates": len(raw["findings"]), "words_read": words,
         "usage": usage, "note": note,
+        # Two paragraphs for the PDF summary, written with the findings (add_brief.py checks them).
+        "brief": raw.get("brief") or [],
     }
 
 

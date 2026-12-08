@@ -1,29 +1,239 @@
-{"findings": [
-{"value": "+5.2%", "label": "Q3 FY2027 total revenues, up $9.3B to $188.8B on a year earlier", "category": "capital", "phrase": "Our total revenues increased $9.3 billion or 5.2%", "page": 25, "section": "I.2", "kind": "pos"},
-{"value": "+16.0%", "label": "Q3 operating income change on a year earlier, to $7.8B", "category": "capital", "phrase": "Percentage change from comparable period 16.0 (0.2) 16.7 (1.7)", "page": 22, "section": "I.2", "kind": "pos"},
-{"value": "−$0.15", "label": "Q3 diluted EPS fell to $0.62 from $0.77 a year earlier", "category": "capital", "phrase": "which represents a decrease of $0.15 and $0.11", "page": 26, "section": "I.2", "kind": "neg"},
-{"value": "$1.3B", "label": "Nine-month net investment losses, against $4.2B of gains a year earlier", "category": "capital", "phrase": "consisted of net losses of $0.3 billion and $1.3 billion", "page": 25, "section": "I.2", "kind": "neg"},
-{"value": "+28bp", "label": "Q3 gross profit rate change, to 24.5% of net sales", "category": "capital", "phrase": "Gross profit rate increased 28 and 44 basis points", "page": 25, "section": "I.2", "kind": "pos"},
-{"value": "$3.0B", "label": "US tariff refunds received in nine months, booked against cost of sales", "category": "capital", "phrase": "tariff refunds of approximately $0.1 billion and $3.0 billion", "page": 20, "section": "I.2", "kind": "pos"},
-{"value": "$29.4B", "label": "Nine-month operating cash flow, up $2.0B on a year earlier", "category": "capital", "phrase": "Net cash provided by operating activities was $29.4 billion", "page": 24, "section": "I.2", "kind": "pos"},
-{"value": "$6.8B", "label": "Nine-month free cash flow, down $2.0B as capital spending rose", "category": "capital", "phrase": "was $6.8 billion, which represents a decrease of $2.0 billion", "page": 24, "section": "I.2", "kind": "neg"},
-{"value": "$22,621M", "label": "Nine-month capital expenditures, against $18,627M a year earlier", "category": "capital", "phrase": "Capital expenditures 8,440 7,218 22,621 18,627", "page": 18, "section": "II.1", "kind": "neutral"},
-{"value": "+$7.0B", "label": "Rise in total long-term debt over nine months, to $45.2B", "category": "capital", "phrase": "our total outstanding long-term debt increased $7.0 billion", "page": 31, "section": "I.2", "kind": "neutral"},
-{"value": "$7.8B", "label": "Shares repurchased in nine months, up $0.8B on a year earlier", "category": "capital", "phrase": "the Company repurchased $7.8 billion in shares of its common stock", "page": 31, "section": "I.2", "kind": "neutral"},
-{"value": "$0.99", "label": "Fiscal 2027 annual dividend per share, up from $0.94", "category": "capital", "phrase": "approved the fiscal 2027 annual dividend of $0.99 per share", "page": 31, "section": "I.2", "kind": "pos"},
-{"value": "China", "label": "Largest source of US imports; under a third of US sales is imported", "category": "risk", "phrase": "most of our imports coming from China, Vietnam, Mexico", "page": 20, "section": "I.2", "kind": "neutral"},
-{"value": "77,000", "label": "Current and former Asda workers bringing equal value pay claims", "category": "risk", "phrase": "approximately 77,000 current and former Asda store employees", "page": 14, "section": "II.1", "kind": "neg"},
-{"value": "100", "label": "Opioid cases against Walmart in the federal MDL as of Nov 20, 2026", "category": "risk", "phrase": "includes approximately 100 cases with claims against the Company", "page": 34, "section": "II.1", "kind": "neg"},
-{"value": "Flipkart", "label": "India unit faces foreign direct investment show cause notices", "category": "risk", "phrase": "acquisition of a majority stake in Flipkart in 2018", "page": 15, "section": "II.1", "kind": "neg"},
-{"value": "$1.0B", "label": "Net cash paid for Vibe.co, acquired in August 2026", "category": "stakes", "phrase": "net cash consideration of approximately $1.0 billion in the Walmart", "page": 30, "section": "I.2", "kind": "neutral"},
-{"value": "$12,284M", "label": "Nine-month US capex on supply chain, technology and customer initiatives", "category": "tech", "phrase": "Supply chain, customer-facing initiatives, technology and other 12,284 11,286", "page": 23, "section": "I.2", "kind": "neutral"},
-{"value": "$5,682M", "label": "Nine-month capex on store and club remodels, against $4,472M", "category": "tech", "phrase": "Store and club remodels 5,682 4,472", "page": 23, "section": "I.2", "kind": "neutral"},
-{"value": "11,019", "label": "Stores and clubs worldwide at Oct 31, 2026, against 10,822", "category": "tech", "phrase": "Unit counts at period end 11,019 10,822 11,019 10,822", "page": 25, "section": "I.2", "kind": "neutral"},
-{"value": "+17%", "label": "Q3 eCommerce net sales growth, up $6.7B on a year earlier", "category": "products", "phrase": "eCommerce net sales grew $6.7 billion or 17%", "page": 25, "section": "I.2", "kind": "pos"},
-{"value": "+3.4%", "label": "Walmart U.S. Q3 comparable sales growth", "category": "products", "phrase": "Walmart U.S. comparable sales increased 3.4% and 3.6%", "page": 21, "section": "I.2", "kind": "pos"},
-{"value": "+9.8%", "label": "Sam's Club U.S. Q3 comparable sales growth, with fuel", "category": "products", "phrase": "Sam's Club U.S. comparable sales increased 9.8% and 8.2%", "page": 21, "section": "I.2", "kind": "pos"},
-{"value": "+7.0%", "label": "Walmart International Q3 net sales growth, up $2.3B", "category": "products", "phrase": "Walmart International segment increased $2.3 billion or 7.0%", "page": 28, "section": "I.2", "kind": "pos"}
-],
-"competitors": [],
-"products": ["Walmart+", "Sam's Club Plus", "Sam's Club", "Spark Driver", "Flipkart", "The Big Billion Days", "PhonePe", "Sam's Cash", "Walmex"],
-"technologies": ["artificial intelligence"]}
+{
+  "findings": [
+    {
+      "value": "+5.2%",
+      "label": "Q3 FY2027 total revenues, up $9.3B to $188.8B on a year earlier",
+      "category": "capital",
+      "phrase": "Our total revenues increased $9.3 billion or 5.2%",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+16.0%",
+      "label": "Q3 operating income change on a year earlier, to $7.8B",
+      "category": "capital",
+      "phrase": "Percentage change from comparable period 16.0 (0.2) 16.7 (1.7)",
+      "page": 22,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−$0.15",
+      "label": "Q3 diluted EPS fell to $0.62 from $0.77 a year earlier",
+      "category": "capital",
+      "phrase": "which represents a decrease of $0.15 and $0.11",
+      "page": 26,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.3B",
+      "label": "Nine-month net investment losses, against $4.2B of gains a year earlier",
+      "category": "capital",
+      "phrase": "consisted of net losses of $0.3 billion and $1.3 billion",
+      "page": 25,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+28bp",
+      "label": "Q3 gross profit rate change, to 24.5% of net sales",
+      "category": "capital",
+      "phrase": "Gross profit rate increased 28 and 44 basis points",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.0B",
+      "label": "US tariff refunds received in nine months, booked against cost of sales",
+      "category": "capital",
+      "phrase": "tariff refunds of approximately $0.1 billion and $3.0 billion",
+      "page": 20,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$29.4B",
+      "label": "Nine-month operating cash flow, up $2.0B on a year earlier",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities was $29.4 billion",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$6.8B",
+      "label": "Nine-month free cash flow, down $2.0B as capital spending rose",
+      "category": "capital",
+      "phrase": "was $6.8 billion, which represents a decrease of $2.0 billion",
+      "page": 24,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$22,621M",
+      "label": "Nine-month capital expenditures, against $18,627M a year earlier",
+      "category": "capital",
+      "phrase": "Capital expenditures 8,440 7,218 22,621 18,627",
+      "page": 18,
+      "section": "II.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+$7.0B",
+      "label": "Rise in total long-term debt over nine months, to $45.2B",
+      "category": "capital",
+      "phrase": "our total outstanding long-term debt increased $7.0 billion",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7.8B",
+      "label": "Shares repurchased in nine months, up $0.8B on a year earlier",
+      "category": "capital",
+      "phrase": "the Company repurchased $7.8 billion in shares of its common stock",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.99",
+      "label": "Fiscal 2027 annual dividend per share, up from $0.94",
+      "category": "capital",
+      "phrase": "approved the fiscal 2027 annual dividend of $0.99 per share",
+      "page": 31,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "China",
+      "label": "Largest source of US imports; under a third of US sales is imported",
+      "category": "risk",
+      "phrase": "most of our imports coming from China, Vietnam, Mexico",
+      "page": 20,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "77,000",
+      "label": "Current and former Asda workers bringing equal value pay claims",
+      "category": "risk",
+      "phrase": "approximately 77,000 current and former Asda store employees",
+      "page": 14,
+      "section": "II.1",
+      "kind": "neg"
+    },
+    {
+      "value": "100",
+      "label": "Opioid cases against Walmart in the federal MDL as of Nov 20, 2026",
+      "category": "risk",
+      "phrase": "includes approximately 100 cases with claims against the Company",
+      "page": 34,
+      "section": "II.1",
+      "kind": "neg"
+    },
+    {
+      "value": "Flipkart",
+      "label": "India unit faces foreign direct investment show cause notices",
+      "category": "risk",
+      "phrase": "acquisition of a majority stake in Flipkart in 2018",
+      "page": 15,
+      "section": "II.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.0B",
+      "label": "Net cash paid for Vibe.co, acquired in August 2026",
+      "category": "stakes",
+      "phrase": "net cash consideration of approximately $1.0 billion in the Walmart",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$12,284M",
+      "label": "Nine-month US capex on supply chain, technology and customer initiatives",
+      "category": "tech",
+      "phrase": "Supply chain, customer-facing initiatives, technology and other 12,284 11,286",
+      "page": 23,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5,682M",
+      "label": "Nine-month capex on store and club remodels, against $4,472M",
+      "category": "tech",
+      "phrase": "Store and club remodels 5,682 4,472",
+      "page": 23,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "11,019",
+      "label": "Stores and clubs worldwide at Oct 31, 2026, against 10,822",
+      "category": "tech",
+      "phrase": "Unit counts at period end 11,019 10,822 11,019 10,822",
+      "page": 25,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+17%",
+      "label": "Q3 eCommerce net sales growth, up $6.7B on a year earlier",
+      "category": "products",
+      "phrase": "eCommerce net sales grew $6.7 billion or 17%",
+      "page": 25,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+3.4%",
+      "label": "Walmart U.S. Q3 comparable sales growth",
+      "category": "products",
+      "phrase": "Walmart U.S. comparable sales increased 3.4% and 3.6%",
+      "page": 21,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+9.8%",
+      "label": "Sam's Club U.S. Q3 comparable sales growth, with fuel",
+      "category": "products",
+      "phrase": "Sam's Club U.S. comparable sales increased 9.8% and 8.2%",
+      "page": 21,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+7.0%",
+      "label": "Walmart International Q3 net sales growth, up $2.3B",
+      "category": "products",
+      "phrase": "Walmart International segment increased $2.3 billion or 7.0%",
+      "page": 28,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Walmart+",
+    "Sam's Club Plus",
+    "Sam's Club",
+    "Spark Driver",
+    "Flipkart",
+    "The Big Billion Days",
+    "PhonePe",
+    "Sam's Cash",
+    "Walmex"
+  ],
+  "technologies": [
+    "artificial intelligence"
+  ],
+  "brief": [
+    "Total revenues for the third quarter of fiscal 2027 rose 5.2% to $188.8 billion, and operating income rose 16.0% to $7.8 billion. Diluted EPS fell to $0.62 from $0.77 a year earlier; the nine months carried $1.3 billion of net investment losses, against $4.2 billion of gains.",
+    "eCommerce net sales grew 17% and Walmart U.S. comparable sales 3.4%. Nine-month capital expenditures rose to $22,621 million from $18,627 million, and free cash flow fell to $6.8 billion. The company received $3.0 billion of US tariff refunds, booked against cost of sales."
+  ]
+}
