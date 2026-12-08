@@ -1,29 +1,250 @@
-{"findings": [
-{"value": "$12,137M", "label": "Q3 2026 revenue, up from $11,122M a year earlier", "category": "capital", "phrase": "Total revenues 12,137 11,122 35,136 32,341", "page": 4, "section": "I.1", "kind": "pos"},
-{"value": "$4.64", "label": "Q3 2026 GAAP diluted EPS, against $4.27 a year earlier", "category": "capital", "phrase": "GAAP diluted earnings per share attributable to Thermo Fisher Scientific Inc.", "page": 31, "section": "I.2", "kind": "pos"},
-{"value": "24.5%", "label": "Q3 2026 adjusted operating margin, from 23.3% a year earlier", "category": "capital", "phrase": "Adjusted operating income margin (non-GAAP measure) 24.5 23.3", "page": 31, "section": "I.2", "kind": "pos"},
-{"value": "+6%", "label": "Q3 2026 organic revenue growth (4% for nine months)", "category": "capital", "phrase": "Organic revenue growth (non-GAAP measure) 6 4", "page": 31, "section": "I.2", "kind": "pos"},
-{"value": "$5,867M", "label": "Operating cash flow, first nine months of 2026 ($4,361M a year earlier)", "category": "capital", "phrase": "Net cash provided by operating activities 5,867 4,361", "page": 6, "section": "I.1", "kind": "pos"},
-{"value": "$4,618M", "label": "Free cash flow, first nine months of 2026 ($3,319M a year earlier)", "category": "capital", "phrase": "Free cash flow (non-GAAP measure) 4,618 3,319", "page": 37, "section": "I.2", "kind": "pos"},
-{"value": "$1.9–2.0B", "label": "Expected 2026 capital spending, net of disposals", "category": "capital", "phrase": "will be between $1.9 billion and $2.0 billion", "page": 37, "section": "I.2", "kind": "neutral"},
-{"value": "$4.00B", "label": "Shares bought back in the first nine months of 2026 (6.9M shares)", "category": "capital", "phrase": "repurchase of $4.00 billion of the company’s common stock", "page": 37, "section": "I.2", "kind": "neutral"},
-{"value": "$41,370M", "label": "Total debt at 26 Sep 2026, up from $39,384M at end of 2025", "category": "capital", "phrase": "Total debt 41,370 39,384", "page": 36, "section": "I.2", "kind": "neg"},
-{"value": "9–11%", "label": "Expected 2026 GAAP effective tax rate", "category": "capital", "phrase": "GAAP effective tax rate in 2026 will be between 9% and 11%", "page": 36, "section": "I.2", "kind": "neutral"},
-{"value": "$29.87B", "label": "Remaining performance obligations; about 52% due within twelve months", "category": "products", "phrase": "open customer contracts as of September 26, 2026, was $29.87 billion", "page": 10, "section": "I.1", "kind": "pos"},
-{"value": "$180M", "label": "Further restructuring charges expected, mainly in 2026", "category": "risk", "phrase": "additional charges of approximately $180 million", "page": 18, "section": "I.1", "kind": "neg"},
-{"value": "2%", "label": "Share of workforce hit by 2026 severance actions", "category": "risk", "phrase": "affected approximately 2% of the company’s workforce", "page": 18, "section": "I.1", "kind": "neg"},
-{"value": "$171M", "label": "Q3 2026 tax expense on the gain from the microbiology sale", "category": "risk", "phrase": "recorded a $171 million tax expense", "page": 20, "section": "I.1", "kind": "neg"},
-{"value": "$244M", "label": "Q3 2026 held-for-sale loss on a pharma services plant being sold", "category": "risk", "phrase": "recognized a held-for-sale loss of $244 million", "page": 29, "section": "I.1", "kind": "neg"},
-{"value": "Clario", "label": "Clinical-trial endpoint data provider acquired on 24 Mar 2026", "category": "stakes", "phrase": "Clario Holdings, Inc., a U.S.-based leading provider of endpoint data solutions", "page": 28, "section": "I.1", "kind": "neutral"},
-{"value": "$5,811M", "label": "Cash paid for Clario; total preliminary price $9,102M", "category": "stakes", "phrase": "Cash paid 5,811", "page": 28, "section": "I.1", "kind": "neutral"},
-{"value": "$1.07B", "label": "Microbiology business sold to Astorg on 12 Aug 2026", "category": "stakes", "phrase": "sold its microbiology business to Astorg for approximately $1.07 billion", "page": 29, "section": "I.1", "kind": "neutral"},
-{"value": "$3,939M", "label": "Cash paid for Solventum's filtration and separation business (2025)", "category": "stakes", "phrase": "Cash paid 3,939", "page": 29, "section": "I.1", "kind": "neutral"},
-{"value": "two", "label": "Proteomics software companies bought in 2026, in the U.S. and Germany", "category": "tech", "phrase": "two proteomics software companies including one in the U.S.", "page": 28, "section": "I.1", "kind": "neutral"},
-{"value": "$348M", "label": "Q3 2026 research and development expense ($346M a year earlier)", "category": "tech", "phrase": "Research and development expenses 348 346 1,048 1,041", "page": 4, "section": "I.1", "kind": "neutral"},
-{"value": "+$94M", "label": "Q3 2026 rise in electron microscopy revenue", "category": "products", "phrase": "mass spectrometry businesses increased $94 million and $18 million", "page": 33, "section": "I.2", "kind": "pos"},
-{"value": "+$425M", "label": "Q3 2026 rise in clinical research revenue, mainly from Clario", "category": "products", "phrase": "the clinical research business grew $425 million", "page": 34, "section": "I.2", "kind": "pos"},
-{"value": "−6%", "label": "Q3 2026 Specialty Diagnostics revenue change after the microbiology sale", "category": "products", "phrase": "Revenues 1,098 1,174 (6) (6) 0 0", "page": 34, "section": "I.2", "kind": "neg"}
-],
-"competitors": [],
-"products": ["Biosciences", "Genetic sciences", "BioProduction", "Chromatography and mass spectrometry", "Chemical analysis", "Electron microscopy", "Clinical diagnostics", "ImmunoDiagnostics", "Microbiology", "Transplant diagnostics", "Healthcare market channel", "Laboratory products", "Research and safety market channel", "Pharma services", "Clinical research"],
-"technologies": ["Practical Process Improvement (PPI) Business System", "mass spectrometry", "proteomics software", "endpoint data solutions", "filtration technologies", "membrane solutions"]}
+{
+  "findings": [
+    {
+      "value": "$12,137M",
+      "label": "Q3 2026 revenue, up from $11,122M a year earlier",
+      "category": "capital",
+      "phrase": "Total revenues 12,137 11,122 35,136 32,341",
+      "page": 4,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.64",
+      "label": "Q3 2026 GAAP diluted EPS, against $4.27 a year earlier",
+      "category": "capital",
+      "phrase": "GAAP diluted earnings per share attributable to Thermo Fisher Scientific Inc.",
+      "page": 31,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "24.5%",
+      "label": "Q3 2026 adjusted operating margin, from 23.3% a year earlier",
+      "category": "capital",
+      "phrase": "Adjusted operating income margin (non-GAAP measure) 24.5 23.3",
+      "page": 31,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+6%",
+      "label": "Q3 2026 organic revenue growth (4% for nine months)",
+      "category": "capital",
+      "phrase": "Organic revenue growth (non-GAAP measure) 6 4",
+      "page": 31,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$5,867M",
+      "label": "Operating cash flow, first nine months of 2026 ($4,361M a year earlier)",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 5,867 4,361",
+      "page": 6,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,618M",
+      "label": "Free cash flow, first nine months of 2026 ($3,319M a year earlier)",
+      "category": "capital",
+      "phrase": "Free cash flow (non-GAAP measure) 4,618 3,319",
+      "page": 37,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.9–2.0B",
+      "label": "Expected 2026 capital spending, net of disposals",
+      "category": "capital",
+      "phrase": "will be between $1.9 billion and $2.0 billion",
+      "page": 37,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.00B",
+      "label": "Shares bought back in the first nine months of 2026 (6.9M shares)",
+      "category": "capital",
+      "phrase": "repurchase of $4.00 billion of the company’s common stock",
+      "page": 37,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$41,370M",
+      "label": "Total debt at 26 Sep 2026, up from $39,384M at end of 2025",
+      "category": "capital",
+      "phrase": "Total debt 41,370 39,384",
+      "page": 36,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "9–11%",
+      "label": "Expected 2026 GAAP effective tax rate",
+      "category": "capital",
+      "phrase": "GAAP effective tax rate in 2026 will be between 9% and 11%",
+      "page": 36,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$29.87B",
+      "label": "Remaining performance obligations; about 52% due within twelve months",
+      "category": "products",
+      "phrase": "open customer contracts as of September 26, 2026, was $29.87 billion",
+      "page": 10,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$180M",
+      "label": "Further restructuring charges expected, mainly in 2026",
+      "category": "risk",
+      "phrase": "additional charges of approximately $180 million",
+      "page": 18,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "2%",
+      "label": "Share of workforce hit by 2026 severance actions",
+      "category": "risk",
+      "phrase": "affected approximately 2% of the company’s workforce",
+      "page": 18,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$171M",
+      "label": "Q3 2026 tax expense on the gain from the microbiology sale",
+      "category": "risk",
+      "phrase": "recorded a $171 million tax expense",
+      "page": 20,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$244M",
+      "label": "Q3 2026 held-for-sale loss on a pharma services plant being sold",
+      "category": "risk",
+      "phrase": "recognized a held-for-sale loss of $244 million",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "Clario",
+      "label": "Clinical-trial endpoint data provider acquired on 24 Mar 2026",
+      "category": "stakes",
+      "phrase": "Clario Holdings, Inc., a U.S.-based leading provider of endpoint data solutions",
+      "page": 28,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5,811M",
+      "label": "Cash paid for Clario; total preliminary price $9,102M",
+      "category": "stakes",
+      "phrase": "Cash paid 5,811",
+      "page": 28,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.07B",
+      "label": "Microbiology business sold to Astorg on 12 Aug 2026",
+      "category": "stakes",
+      "phrase": "sold its microbiology business to Astorg for approximately $1.07 billion",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3,939M",
+      "label": "Cash paid for Solventum's filtration and separation business (2025)",
+      "category": "stakes",
+      "phrase": "Cash paid 3,939",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "two",
+      "label": "Proteomics software companies bought in 2026, in the U.S. and Germany",
+      "category": "tech",
+      "phrase": "two proteomics software companies including one in the U.S.",
+      "page": 28,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$348M",
+      "label": "Q3 2026 research and development expense ($346M a year earlier)",
+      "category": "tech",
+      "phrase": "Research and development expenses 348 346 1,048 1,041",
+      "page": 4,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+$94M",
+      "label": "Q3 2026 rise in electron microscopy revenue",
+      "category": "products",
+      "phrase": "mass spectrometry businesses increased $94 million and $18 million",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+$425M",
+      "label": "Q3 2026 rise in clinical research revenue, mainly from Clario",
+      "category": "products",
+      "phrase": "the clinical research business grew $425 million",
+      "page": 34,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−6%",
+      "label": "Q3 2026 Specialty Diagnostics revenue change after the microbiology sale",
+      "category": "products",
+      "phrase": "Revenues 1,098 1,174 (6) (6) 0 0",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Biosciences",
+    "Genetic sciences",
+    "BioProduction",
+    "Chromatography and mass spectrometry",
+    "Chemical analysis",
+    "Electron microscopy",
+    "Clinical diagnostics",
+    "ImmunoDiagnostics",
+    "Microbiology",
+    "Transplant diagnostics",
+    "Healthcare market channel",
+    "Laboratory products",
+    "Research and safety market channel",
+    "Pharma services",
+    "Clinical research"
+  ],
+  "technologies": [
+    "Practical Process Improvement (PPI) Business System",
+    "mass spectrometry",
+    "proteomics software",
+    "endpoint data solutions",
+    "filtration technologies",
+    "membrane solutions"
+  ],
+  "brief": [
+    "Revenue for the third quarter of 2026 was $12,137 million, up from $11,122 million a year earlier, with organic growth of 6%. GAAP diluted EPS was $4.64 against $4.27 and the adjusted operating margin was 24.5%, from 23.3%.",
+    "Clario was acquired on 24 Mar 2026 for a preliminary price of $9,102 million, and the microbiology business was sold to Astorg for $1.07 billion. Total debt rose to $41,370 million from $39,384 million at the end of 2025. Buybacks reached $4.00 billion in nine months."
+  ]
+}

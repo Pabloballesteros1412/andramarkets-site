@@ -1,247 +1,251 @@
 {
- "findings": [
-  {
-   "value": "$65.0B",
-   "label": "Market value of shares held by non-affiliates, 2 Jan 2026",
-   "category": "capital",
-   "phrase": "was approximately $65.0 billion based upon the closing price",
-   "page": 1,
-   "section": "",
-   "kind": "neutral"
-  },
-  {
-   "value": "$12.2B",
-   "label": "FY2026 revenue (53 weeks to 3 Jul 2026)",
-   "category": "capital",
-   "phrase": "We generated revenue of approximately $12.2 billion",
-   "page": 36,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "+34%",
-   "label": "FY2026 revenue growth, up $3.1B on FY2025",
-   "category": "capital",
-   "phrase": "Revenue in fiscal year 2026 increased approximately 34%",
-   "page": 37,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "46%",
-   "label": "FY2026 gross margin, up 11 points from 35%",
-   "category": "capital",
-   "phrase": "with a gross margin of 46%",
-   "page": 36,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$3.2B",
-   "label": "FY2026 net income, against $1.5B in FY2025",
-   "category": "capital",
-   "phrase": "net income of $3.2 billion",
-   "page": 36,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$13.90",
-   "label": "FY2026 diluted earnings per share, against $6.77",
-   "category": "capital",
-   "phrase": "Diluted 13.90 6.77 1.58",
-   "page": 48,
-   "section": "8",
-   "kind": "pos"
-  },
-  {
-   "value": "$3.7B",
-   "label": "FY2026 operating cash flow",
-   "category": "capital",
-   "phrase": "Our operating cash flow was $3.7 billion",
-   "page": 36,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$569M",
-   "label": "FY2026 capital spending on property and equipment",
-   "category": "capital",
-   "phrase": "leasehold improvements of $569 million",
-   "page": 40,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "−$1.4B",
-   "label": "Debt cut in FY2026 via 2028 Notes exchanges and repurchases",
-   "category": "capital",
-   "phrase": "We reduced our outstanding debt by $1.4 billion",
-   "page": 36,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "14%",
-   "label": "Share of FY2026 revenue from a single customer",
-   "category": "risk",
-   "phrase": "one customer accounted for approximately 14% of our consolidated revenue",
-   "page": 13,
-   "section": "1A",
-   "kind": "neg"
-  },
-  {
-   "value": "$175M",
-   "label": "Securities class action settled; $105M charge after insurers' share",
-   "category": "risk",
-   "phrase": "resolve the matter for a total amount of $175 million",
-   "page": 73,
-   "section": "8",
-   "kind": "neg"
-  },
-  {
-   "value": "$300M",
-   "label": "BIS penalty over hard drive sales to Huawei, paid quarterly over five years",
-   "category": "risk",
-   "phrase": "Seagate has agreed to pay $300 million to BIS",
-   "page": 73,
-   "section": "8",
-   "kind": "neg"
-  },
-  {
-   "value": "China",
-   "label": "Rare earth elements critical to its drives are mostly sourced from China",
-   "category": "risk",
-   "phrase": "Many of these rare earth elements are sourced from China",
-   "page": 18,
-   "section": "1A",
-   "kind": "neg"
-  },
-  {
-   "value": "13.73%",
-   "label": "FY2026 effective tax rate, up from 2.91% with Pillar Two minimum tax",
-   "category": "risk",
-   "phrase": "Our effective tax rate was 13.73% for fiscal year 2026",
-   "page": 39,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "HAMR",
-   "label": "Mozaic platform uses heat-assisted magnetic recording to raise capacity",
-   "category": "tech",
-   "phrase": "Through innovations such as our Mozaic platform",
-   "page": 5,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "3,036",
-   "label": "U.S. patents held at 3 Jul 2026",
-   "category": "tech",
-   "phrase": "we held approximately 3,036 U.S. patents",
-   "page": 6,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "Korat",
-   "label": "Largest site: 2.7M sq ft drive plant in Thailand",
-   "category": "tech",
-   "phrase": "Korat Owned/Leased 2,706,000 Manufacture of drives and drive subassemblies",
-   "page": 32,
-   "section": "2",
-   "kind": "neutral"
-  },
-  {
-   "value": "Western",
-   "label": "Western Digital named as a hard drive competitor",
-   "category": "rivals",
-   "phrase": "HDD manufacturers such as Western Digital Corporation",
-   "page": 6,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "Toshiba",
-   "label": "Toshiba Electronics Devices & Storage named as a hard drive competitor",
-   "category": "rivals",
-   "phrase": "Toshiba Electronics Devices & Storage Corporation",
-   "page": 6,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "SSD",
-   "label": "Solid-state storage displacing lower capacity hard drives at the edge",
-   "category": "rivals",
-   "phrase": "solid-state storage continues to displace lower capacity HDDs",
-   "page": 13,
-   "section": "1A",
-   "kind": "neg"
-  },
-  {
-   "value": "80%",
-   "label": "Data Center share of FY2026 revenue, up from 75%",
-   "category": "products",
-   "phrase": "Data Center 80 75",
-   "page": 37,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "789 EB",
-   "label": "HDD exabytes shipped in FY2026, against 595 a year earlier",
-   "category": "products",
-   "phrase": "we shipped 789 exabytes of HDD storage capacity",
-   "page": 36,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$119M",
-   "label": "Acquisition of Intevac, thin-film processing systems supplier",
-   "category": "stakes",
-   "phrase": "for total consideration of $119 million",
-   "page": 76,
-   "section": "8",
-   "kind": "neutral"
-  },
-  {
-   "value": "12.6M",
-   "label": "Shares issued in FY2026 exchanges of the 2028 exchangeable notes",
-   "category": "stakes",
-   "phrase": "approximately 12.6 million of our ordinary shares",
-   "page": 36,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "44TB",
-   "label": "Largest Data Center hard drive capacity offered",
-   "category": "products",
-   "phrase": "high-capacity HDDs of up to 44TB",
-   "page": 4,
-   "section": "1",
-   "kind": "pos"
-  }
- ],
- "competitors": [
-  "Western Digital Corporation",
-  "Toshiba Electronics Devices & Storage Corporation"
- ],
- "products": [
-  "Mozaic",
-  "LaCie",
-  "MACH.2",
-  "Seagate"
- ],
- "technologies": [
-  "heat-assisted magnetic recording",
-  "HAMR",
-  "multi-actuation",
-  "photonics",
-  "NAND flash",
-  "SSD"
- ]
+  "findings": [
+    {
+      "value": "$65.0B",
+      "label": "Market value of shares held by non-affiliates, 2 Jan 2026",
+      "category": "capital",
+      "phrase": "was approximately $65.0 billion based upon the closing price",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$12.2B",
+      "label": "FY2026 revenue (53 weeks to 3 Jul 2026)",
+      "category": "capital",
+      "phrase": "We generated revenue of approximately $12.2 billion",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "+34%",
+      "label": "FY2026 revenue growth, up $3.1B on FY2025",
+      "category": "capital",
+      "phrase": "Revenue in fiscal year 2026 increased approximately 34%",
+      "page": 37,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "46%",
+      "label": "FY2026 gross margin, up 11 points from 35%",
+      "category": "capital",
+      "phrase": "with a gross margin of 46%",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.2B",
+      "label": "FY2026 net income, against $1.5B in FY2025",
+      "category": "capital",
+      "phrase": "net income of $3.2 billion",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$13.90",
+      "label": "FY2026 diluted earnings per share, against $6.77",
+      "category": "capital",
+      "phrase": "Diluted 13.90 6.77 1.58",
+      "page": 48,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.7B",
+      "label": "FY2026 operating cash flow",
+      "category": "capital",
+      "phrase": "Our operating cash flow was $3.7 billion",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$569M",
+      "label": "FY2026 capital spending on property and equipment",
+      "category": "capital",
+      "phrase": "leasehold improvements of $569 million",
+      "page": 40,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$1.4B",
+      "label": "Debt cut in FY2026 via 2028 Notes exchanges and repurchases",
+      "category": "capital",
+      "phrase": "We reduced our outstanding debt by $1.4 billion",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "14%",
+      "label": "Share of FY2026 revenue from a single customer",
+      "category": "risk",
+      "phrase": "one customer accounted for approximately 14% of our consolidated revenue",
+      "page": 13,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$175M",
+      "label": "Securities class action settled; $105M charge after insurers' share",
+      "category": "risk",
+      "phrase": "resolve the matter for a total amount of $175 million",
+      "page": 73,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$300M",
+      "label": "BIS penalty over hard drive sales to Huawei, paid quarterly over five years",
+      "category": "risk",
+      "phrase": "Seagate has agreed to pay $300 million to BIS",
+      "page": 73,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "China",
+      "label": "Rare earth elements critical to its drives are mostly sourced from China",
+      "category": "risk",
+      "phrase": "Many of these rare earth elements are sourced from China",
+      "page": 18,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "13.73%",
+      "label": "FY2026 effective tax rate, up from 2.91% with Pillar Two minimum tax",
+      "category": "risk",
+      "phrase": "Our effective tax rate was 13.73% for fiscal year 2026",
+      "page": 39,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "HAMR",
+      "label": "Mozaic platform uses heat-assisted magnetic recording to raise capacity",
+      "category": "tech",
+      "phrase": "Through innovations such as our Mozaic platform",
+      "page": 5,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "3,036",
+      "label": "U.S. patents held at 3 Jul 2026",
+      "category": "tech",
+      "phrase": "we held approximately 3,036 U.S. patents",
+      "page": 6,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "Korat",
+      "label": "Largest site: 2.7M sq ft drive plant in Thailand",
+      "category": "tech",
+      "phrase": "Korat Owned/Leased 2,706,000 Manufacture of drives and drive subassemblies",
+      "page": 32,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Western",
+      "label": "Western Digital named as a hard drive competitor",
+      "category": "rivals",
+      "phrase": "HDD manufacturers such as Western Digital Corporation",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Toshiba",
+      "label": "Toshiba Electronics Devices & Storage named as a hard drive competitor",
+      "category": "rivals",
+      "phrase": "Toshiba Electronics Devices & Storage Corporation",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "SSD",
+      "label": "Solid-state storage displacing lower capacity hard drives at the edge",
+      "category": "rivals",
+      "phrase": "solid-state storage continues to displace lower capacity HDDs",
+      "page": 13,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "80%",
+      "label": "Data Center share of FY2026 revenue, up from 75%",
+      "category": "products",
+      "phrase": "Data Center 80 75",
+      "page": 37,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "789 EB",
+      "label": "HDD exabytes shipped in FY2026, against 595 a year earlier",
+      "category": "products",
+      "phrase": "we shipped 789 exabytes of HDD storage capacity",
+      "page": 36,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$119M",
+      "label": "Acquisition of Intevac, thin-film processing systems supplier",
+      "category": "stakes",
+      "phrase": "for total consideration of $119 million",
+      "page": 76,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "12.6M",
+      "label": "Shares issued in FY2026 exchanges of the 2028 exchangeable notes",
+      "category": "stakes",
+      "phrase": "approximately 12.6 million of our ordinary shares",
+      "page": 36,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "44TB",
+      "label": "Largest Data Center hard drive capacity offered",
+      "category": "products",
+      "phrase": "high-capacity HDDs of up to 44TB",
+      "page": 4,
+      "section": "1",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "Western Digital Corporation",
+    "Toshiba Electronics Devices & Storage Corporation"
+  ],
+  "products": [
+    "Mozaic",
+    "LaCie",
+    "MACH.2",
+    "Seagate"
+  ],
+  "technologies": [
+    "heat-assisted magnetic recording",
+    "HAMR",
+    "multi-actuation",
+    "photonics",
+    "NAND flash",
+    "SSD"
+  ],
+  "brief": [
+    "Seagate reported fiscal 2026 revenue of $12.2 billion, up 34% on fiscal 2025, with gross margin of 46% against 35%. Net income was $3.2 billion against $1.5 billion, and diluted earnings per share were $13.90 against $6.77.",
+    "Data Center accounted for 80% of revenue, up from 75%, and HDD shipments reached 789 exabytes against 595. Debt was cut by $1.4 billion. The company settled a securities class action for $175 million and is paying a $300 million BIS penalty over hard drive sales to Huawei."
+  ]
 }

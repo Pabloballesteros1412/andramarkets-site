@@ -1,29 +1,258 @@
-{"findings": [
-{"value": "$3,678M", "label": "Q3 2026 revenue, against $3,443M a year earlier", "category": "capital", "phrase": "Revenue 3,678 3,443 11,074 10,117", "page": 4, "section": "I.1", "kind": "pos"},
-{"value": "+26%", "label": "Q3 2026 operating profit change on a year earlier, to $1,956M", "category": "capital", "phrase": "Operating profit 2 1,956 1,556 26% 5,627 4,476 26%", "page": 35, "section": "I.2", "kind": "pos"},
-{"value": "$4.45", "label": "Q3 2026 diluted EPS from continuing operations, against $3.54", "category": "capital", "phrase": "Diluted earnings per share from continuing operations 4.45 3.54 26%", "page": 35, "section": "I.2", "kind": "pos"},
-{"value": "$1,240M", "label": "Q3 2026 net income attributable to S&P Global, against $1,176M", "category": "capital", "phrase": "Net income attributable to S&P Global Inc. $1,240 1,176 3,852 3,337", "page": 4, "section": "I.1", "kind": "pos"},
-{"value": "$3,299M", "label": "Free cash flow in the first nine months of 2026, up $349M", "category": "capital", "phrase": "free cash flow increased $349 million to $3,299 million", "page": 54, "section": "I.2", "kind": "pos"},
-{"value": "$4.1B", "label": "Cash spent buying back 8.5 million shares in the first nine months of 2026", "category": "capital", "phrase": "purchased a total of 8.5 million shares for $4.1 billion", "page": 22, "section": "I.1", "kind": "neutral"},
-{"value": "$13,062M", "label": "Total debt at 30 September 2026", "category": "capital", "phrase": "Total debt 13,062 13,088", "page": 16, "section": "I.1", "kind": "neutral"},
-{"value": "289.9M", "label": "Shares outstanding on 23 October 2026", "category": "capital", "phrase": "289.9 million shares of the issuer's classes of common stock", "page": 1, "section": "", "kind": "neutral"},
-{"value": "Australia", "label": "Class action over CDOs rated before the financial crisis, filed in Australia", "category": "risk", "phrase": "A class action lawsuit was filed in Australia", "page": 32, "section": "I.1", "kind": "neg"},
-{"value": "24.9%", "label": "Q3 2026 effective tax rate, against 21.1% a year earlier", "category": "risk", "phrase": "The effective income tax rate was 24.9% and 22.7%", "page": 15, "section": "I.1", "kind": "neg"},
-{"value": "20%", "label": "CME Group can require S&P Global to buy at least 20% of its Indices share", "category": "risk", "phrase": "at least 20% of their share in S&P Dow Jones Indices LLC", "page": 23, "section": "I.1", "kind": "neg"},
-{"value": "+0.25%", "label": "Rate step-up on 2029 sustainability-linked notes from 1 March 2026", "category": "risk", "phrase": "increased by 25 basis points (0.25%) per annum", "page": 16, "section": "I.1", "kind": "neg"},
-{"value": "100%", "label": "Share of Mobility Global distributed to shareholders in the 1 July 2026 spin-off", "category": "stakes", "phrase": "of 100% of the shares of Mobility Global common stock", "page": 10, "section": "I.1", "kind": "neutral"},
-{"value": "$200M", "label": "Pre-tax gain on selling Energy's geoscience software portfolio to SLB", "category": "stakes", "phrase": "pre-tax gain of $200 million ($136 million after-tax) in Gain on dispositions", "page": 12, "section": "I.1", "kind": "pos"},
-{"value": "$172M", "label": "Pre-tax gain on selling Enterprise Data Management and thinkFolio to STG", "category": "stakes", "phrase": "we recorded a pre-tax gain of $172 million", "page": 13, "section": "I.1", "kind": "pos"},
-{"value": "Agusto", "label": "Agreed majority stake in Pan-African rating agency Agusto & Co.", "category": "stakes", "phrase": "agreement to acquire a majority stake in Agusto & Co.", "page": 12, "section": "I.1", "kind": "neutral"},
-{"value": "27%", "label": "Share of S&P Dow Jones Indices LLC held by minority partners", "category": "stakes", "phrase": "minority partners that own 27% of our S&P Dow Jones Indices LLC", "page": 23, "section": "I.1", "kind": "neutral"},
-{"value": "Enertel", "label": "Bought Enertel AI, AI-driven power price forecasting, in March 2026", "category": "tech", "phrase": "we completed the acquisition of Enertel AI Corporation", "page": 12, "section": "I.1", "kind": "neutral"},
-{"value": "datacenter", "label": "Bought datacenterHawk, data center market intelligence, in September 2026", "category": "tech", "phrase": "we completed the acquisition of datacenterHawk", "page": 12, "section": "I.1", "kind": "neutral"},
-{"value": "OpenZeppelin", "label": "Bought OpenZeppelin, onchain security, for Ratings in October 2026", "category": "tech", "phrase": "the acquisition of OpenZeppelin, the security standard for onchain finance", "page": 12, "section": "I.1", "kind": "neutral"},
-{"value": "+20%", "label": "Q3 2026 Indices revenue change on a year earlier", "category": "products", "phrase": "Revenue at Indices increased 20% primarily due to", "page": 49, "section": "I.2", "kind": "pos"},
-{"value": "$6.517T", "label": "Ending ETF assets tied to S&P indices at 30 September 2026, up 26%", "category": "products", "phrase": "Ending AUM for ETFs increased 26% to $6.517 trillion", "page": 49, "section": "I.2", "kind": "pos"},
-{"value": "+28%", "label": "Q3 2026 investment-grade billed issuance rated, on a year earlier", "category": "products", "phrase": "Investment-grade billed issuance* 503 392 28% 1,663 1,261 32%", "page": 48, "section": "I.2", "kind": "pos"},
-{"value": "+88%", "label": "Q3 2026 Energy operating profit change, including the $200M disposal gain", "category": "products", "phrase": "Operating profit increased 88%. Excluding the impact of a gain", "page": 51, "section": "I.2", "kind": "pos"}
-],
-"competitors": [],
-"products": ["S&P Global Ratings", "S&P Dow Jones Indices", "S&P Global Energy", "S&P Global Market Intelligence", "Platts", "CERA", "CERAWeek", "Kensho Data & Platforms", "Capital IQ", "S&P Capital IQ Pro", "RatingsXpress®", "RatingsDirect®", "Credit Analytics", "Wall Street Office", "Information Mosaic", "iLevel", "451 Research", "Maritime & Trade", "Crisil", "With Intelligence", "datacenterHawk", "Enertel AI Corporation", "OpenZeppelin", "Ratings Evaluation Service"],
-"technologies": ["AI", "blockchain", "quantum computing", "Automatic Identification System (AIS)", "Kensho"]}
+{
+  "findings": [
+    {
+      "value": "$3,678M",
+      "label": "Q3 2026 revenue, against $3,443M a year earlier",
+      "category": "capital",
+      "phrase": "Revenue 3,678 3,443 11,074 10,117",
+      "page": 4,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+26%",
+      "label": "Q3 2026 operating profit change on a year earlier, to $1,956M",
+      "category": "capital",
+      "phrase": "Operating profit 2 1,956 1,556 26% 5,627 4,476 26%",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.45",
+      "label": "Q3 2026 diluted EPS from continuing operations, against $3.54",
+      "category": "capital",
+      "phrase": "Diluted earnings per share from continuing operations 4.45 3.54 26%",
+      "page": 35,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,240M",
+      "label": "Q3 2026 net income attributable to S&P Global, against $1,176M",
+      "category": "capital",
+      "phrase": "Net income attributable to S&P Global Inc. $1,240 1,176 3,852 3,337",
+      "page": 4,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$3,299M",
+      "label": "Free cash flow in the first nine months of 2026, up $349M",
+      "category": "capital",
+      "phrase": "free cash flow increased $349 million to $3,299 million",
+      "page": 54,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.1B",
+      "label": "Cash spent buying back 8.5 million shares in the first nine months of 2026",
+      "category": "capital",
+      "phrase": "purchased a total of 8.5 million shares for $4.1 billion",
+      "page": 22,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$13,062M",
+      "label": "Total debt at 30 September 2026",
+      "category": "capital",
+      "phrase": "Total debt 13,062 13,088",
+      "page": 16,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "289.9M",
+      "label": "Shares outstanding on 23 October 2026",
+      "category": "capital",
+      "phrase": "289.9 million shares of the issuer's classes of common stock",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "Australia",
+      "label": "Class action over CDOs rated before the financial crisis, filed in Australia",
+      "category": "risk",
+      "phrase": "A class action lawsuit was filed in Australia",
+      "page": 32,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "24.9%",
+      "label": "Q3 2026 effective tax rate, against 21.1% a year earlier",
+      "category": "risk",
+      "phrase": "The effective income tax rate was 24.9% and 22.7%",
+      "page": 15,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "20%",
+      "label": "CME Group can require S&P Global to buy at least 20% of its Indices share",
+      "category": "risk",
+      "phrase": "at least 20% of their share in S&P Dow Jones Indices LLC",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "+0.25%",
+      "label": "Rate step-up on 2029 sustainability-linked notes from 1 March 2026",
+      "category": "risk",
+      "phrase": "increased by 25 basis points (0.25%) per annum",
+      "page": 16,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "100%",
+      "label": "Share of Mobility Global distributed to shareholders in the 1 July 2026 spin-off",
+      "category": "stakes",
+      "phrase": "of 100% of the shares of Mobility Global common stock",
+      "page": 10,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$200M",
+      "label": "Pre-tax gain on selling Energy's geoscience software portfolio to SLB",
+      "category": "stakes",
+      "phrase": "pre-tax gain of $200 million ($136 million after-tax) in Gain on dispositions",
+      "page": 12,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$172M",
+      "label": "Pre-tax gain on selling Enterprise Data Management and thinkFolio to STG",
+      "category": "stakes",
+      "phrase": "we recorded a pre-tax gain of $172 million",
+      "page": 13,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "Agusto",
+      "label": "Agreed majority stake in Pan-African rating agency Agusto & Co.",
+      "category": "stakes",
+      "phrase": "agreement to acquire a majority stake in Agusto & Co.",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "27%",
+      "label": "Share of S&P Dow Jones Indices LLC held by minority partners",
+      "category": "stakes",
+      "phrase": "minority partners that own 27% of our S&P Dow Jones Indices LLC",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Enertel",
+      "label": "Bought Enertel AI, AI-driven power price forecasting, in March 2026",
+      "category": "tech",
+      "phrase": "we completed the acquisition of Enertel AI Corporation",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "datacenter",
+      "label": "Bought datacenterHawk, data center market intelligence, in September 2026",
+      "category": "tech",
+      "phrase": "we completed the acquisition of datacenterHawk",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "OpenZeppelin",
+      "label": "Bought OpenZeppelin, onchain security, for Ratings in October 2026",
+      "category": "tech",
+      "phrase": "the acquisition of OpenZeppelin, the security standard for onchain finance",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+20%",
+      "label": "Q3 2026 Indices revenue change on a year earlier",
+      "category": "products",
+      "phrase": "Revenue at Indices increased 20% primarily due to",
+      "page": 49,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$6.517T",
+      "label": "Ending ETF assets tied to S&P indices at 30 September 2026, up 26%",
+      "category": "products",
+      "phrase": "Ending AUM for ETFs increased 26% to $6.517 trillion",
+      "page": 49,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+28%",
+      "label": "Q3 2026 investment-grade billed issuance rated, on a year earlier",
+      "category": "products",
+      "phrase": "Investment-grade billed issuance* 503 392 28% 1,663 1,261 32%",
+      "page": 48,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+88%",
+      "label": "Q3 2026 Energy operating profit change, including the $200M disposal gain",
+      "category": "products",
+      "phrase": "Operating profit increased 88%. Excluding the impact of a gain",
+      "page": 51,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "S&P Global Ratings",
+    "S&P Dow Jones Indices",
+    "S&P Global Energy",
+    "S&P Global Market Intelligence",
+    "Platts",
+    "CERA",
+    "CERAWeek",
+    "Kensho Data & Platforms",
+    "Capital IQ",
+    "S&P Capital IQ Pro",
+    "RatingsXpress®",
+    "RatingsDirect®",
+    "Credit Analytics",
+    "Wall Street Office",
+    "Information Mosaic",
+    "iLevel",
+    "451 Research",
+    "Maritime & Trade",
+    "Crisil",
+    "With Intelligence",
+    "datacenterHawk",
+    "Enertel AI Corporation",
+    "OpenZeppelin",
+    "Ratings Evaluation Service"
+  ],
+  "technologies": [
+    "AI",
+    "blockchain",
+    "quantum computing",
+    "Automatic Identification System (AIS)",
+    "Kensho"
+  ],
+  "brief": [
+    "Revenue for the third quarter of 2026 was $3,678 million, against $3,443 million a year earlier, and operating profit rose 26% to $1,956 million. Diluted EPS from continuing operations was $4.45 against $3.54.",
+    "The Mobility business was distributed to shareholders in a spin-off on 1 July 2026. The company booked pre-tax gains of $200 million and $172 million on two disposals and spent $4.1 billion on buybacks in the first nine months. Total debt was $13,062 million at 30 September 2026."
+  ]
+}
