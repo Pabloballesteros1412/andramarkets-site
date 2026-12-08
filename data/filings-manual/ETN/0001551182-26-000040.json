@@ -1,31 +1,239 @@
 {
   "findings": [
-    {"value": "388.5M", "label": "Ordinary shares outstanding at 30 September 2026", "category": "capital", "phrase": "There were 388.5 million ordinary shares outstanding", "page": 2, "section": "", "kind": "neutral"},
-    {"value": "$8,947M", "label": "Q3 2026 net sales, up from $6,988M a year earlier", "category": "capital", "phrase": "Net sales 8,947 6,988 24,929 20,393", "page": 2, "section": "I.1", "kind": "pos"},
-    {"value": "$2.77", "label": "Q3 2026 diluted earnings per share, against $2.59 a year earlier", "category": "capital", "phrase": "Diluted 2.77 2.59 7.10 7.54", "page": 2, "section": "I.1", "kind": "pos"},
-    {"value": "$3.68", "label": "Q3 2026 adjusted earnings per share, up 20% on a year earlier", "category": "capital", "phrase": "Adjusted earnings per ordinary share 3.68 3.07 20 9.64 8.74 10", "page": 29, "section": "I.2", "kind": "pos"},
-    {"value": "34.7%", "label": "Q3 2026 gross margin, down from 38.3% a year earlier", "category": "capital", "phrase": "Gross profit margin decreased from 38.3% in the third quarter", "page": 30, "section": "I.2", "kind": "neg"},
-    {"value": "$2,943M", "label": "Operating cash flow, first nine months of 2026", "category": "capital", "phrase": "Net cash provided by operating activities 2,943 2,507", "page": 5, "section": "I.1", "kind": "pos"},
-    {"value": "$1.15B", "label": "Capital expenditures expected for 2026 to expand capacity", "category": "capital", "phrase": "Eaton expects approximately $1.15 billion in capital expenditures in 2026", "page": 38, "section": "I.2", "kind": "neutral"},
-    {"value": "$290M", "label": "Additional U.S. taxes proposed by the IRS for 2014-2016, plus $120M penalties", "category": "risk", "phrase": "proposing assessments of $290 million in additional taxes", "page": 17, "section": "I.1", "kind": "neg"},
-    {"value": "23.5%", "label": "Effective tax rate, first nine months of 2026, against 18.7% a year earlier", "category": "risk", "phrase": "first nine months of 2026 was expense of 21.3% and 23.5%", "page": 30, "section": "I.2", "kind": "neg"},
-    {"value": "−360bp", "label": "Q3 gross margin hit from commodity and wage inflation", "category": "risk", "phrase": "a 360 basis point decline from higher commodity and wage inflation", "page": 30, "section": "I.2", "kind": "neg"},
-    {"value": "+196%", "label": "Q3 2026 net interest expense rise, to $198M from $67M", "category": "risk", "phrase": "Interest expense - net 198 67 196 505 171 195", "page": 35, "section": "I.2", "kind": "neg"},
-    {"value": "Dana", "label": "Mobility separation and merger with Dana may not close or on time", "category": "risk", "phrase": "merger with Dana Incorporated or complete the transaction", "page": 41, "section": "II.1A", "kind": "neg"},
-    {"value": "$9.55B", "label": "Price paid for Boyd Thermal, closed March 2026", "category": "stakes", "phrase": "Eaton acquired Boyd Thermal for $9.55 billion", "page": 9, "section": "I.1", "kind": "neutral"},
-    {"value": "$1.53B", "label": "Price paid for Ultra PCS, aerospace controls maker, January 2026", "category": "stakes", "phrase": "Eaton acquired Ultra PCS Limited (Ultra PCS) for $1.53 billion", "page": 8, "section": "I.1", "kind": "neutral"},
-    {"value": "7%", "label": "Stake in SPAN bought for $75M in January 2026", "category": "stakes", "phrase": "Eaton invested $75 million in SPAN for a stake", "page": 8, "section": "I.1", "kind": "neutral"},
-    {"value": "€810M", "label": "Agreed price for Italy's COL Group, closing expected Q1 2027", "category": "stakes", "phrase": "Eaton will pay €810 million ($921 million", "page": 10, "section": "I.1", "kind": "neutral"},
-    {"value": "50.1%", "label": "Eaton holders' share of the combined Mobility-Dana company", "category": "stakes", "phrase": "Eaton shareholders are expected to own 50.1%", "page": 10, "section": "I.1", "kind": "neutral"},
-    {"value": "$26.2B", "label": "Total firm backlog at 30 September 2026", "category": "products", "phrase": "total backlog at September 30, 2026 was approximately $26.2 billion", "page": 12, "section": "I.1", "kind": "pos"},
-    {"value": "+58%", "label": "Electrical Global Q3 2026 net sales growth, with Boyd Thermal", "category": "products", "phrase": "Net sales 2,727 1,724 58 7,189 5,086 41", "page": 33, "section": "I.2", "kind": "pos"},
-    {"value": "+33%", "label": "Electrical Americas backlog change, to $15,993M at 30 September", "category": "products", "phrase": "Backlog 15,993 12,009 33 20", "page": 32, "section": "I.2", "kind": "pos"},
-    {"value": "+51%", "label": "Electrical Global organic change in customer orders, trailing twelve months", "category": "products", "phrase": "Organic change in customer orders 51 2", "page": 33, "section": "I.2", "kind": "pos"},
-    {"value": "6,000", "label": "Boyd Thermal staff; thermal components for data centers and aerospace", "category": "tech", "phrase": "employs more than 6,000 people with manufacturing sites", "page": 9, "section": "I.1", "kind": "neutral"},
-    {"value": "$86M", "label": "Resilient Power bought for solid-state transformer technology", "category": "tech", "phrase": "including solid-state transformer-based technology", "page": 8, "section": "I.1", "kind": "neutral"},
-    {"value": "$238M", "label": "Q3 2026 research and development expense, up from $203M", "category": "tech", "phrase": "Research and development expense 238 203 676 594", "page": 2, "section": "I.1", "kind": "neutral"}
+    {
+      "value": "388.5M",
+      "label": "Ordinary shares outstanding at 30 September 2026",
+      "category": "capital",
+      "phrase": "There were 388.5 million ordinary shares outstanding",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8,947M",
+      "label": "Q3 2026 net sales, up from $6,988M a year earlier",
+      "category": "capital",
+      "phrase": "Net sales 8,947 6,988 24,929 20,393",
+      "page": 2,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.77",
+      "label": "Q3 2026 diluted earnings per share, against $2.59 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted 2.77 2.59 7.10 7.54",
+      "page": 2,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.68",
+      "label": "Q3 2026 adjusted earnings per share, up 20% on a year earlier",
+      "category": "capital",
+      "phrase": "Adjusted earnings per ordinary share 3.68 3.07 20 9.64 8.74 10",
+      "page": 29,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "34.7%",
+      "label": "Q3 2026 gross margin, down from 38.3% a year earlier",
+      "category": "capital",
+      "phrase": "Gross profit margin decreased from 38.3% in the third quarter",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$2,943M",
+      "label": "Operating cash flow, first nine months of 2026",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 2,943 2,507",
+      "page": 5,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.15B",
+      "label": "Capital expenditures expected for 2026 to expand capacity",
+      "category": "capital",
+      "phrase": "Eaton expects approximately $1.15 billion in capital expenditures in 2026",
+      "page": 38,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$290M",
+      "label": "Additional U.S. taxes proposed by the IRS for 2014-2016, plus $120M penalties",
+      "category": "risk",
+      "phrase": "proposing assessments of $290 million in additional taxes",
+      "page": 17,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "23.5%",
+      "label": "Effective tax rate, first nine months of 2026, against 18.7% a year earlier",
+      "category": "risk",
+      "phrase": "first nine months of 2026 was expense of 21.3% and 23.5%",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "−360bp",
+      "label": "Q3 gross margin hit from commodity and wage inflation",
+      "category": "risk",
+      "phrase": "a 360 basis point decline from higher commodity and wage inflation",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+196%",
+      "label": "Q3 2026 net interest expense rise, to $198M from $67M",
+      "category": "risk",
+      "phrase": "Interest expense - net 198 67 196 505 171 195",
+      "page": 35,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "Dana",
+      "label": "Mobility separation and merger with Dana may not close or on time",
+      "category": "risk",
+      "phrase": "merger with Dana Incorporated or complete the transaction",
+      "page": 41,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$9.55B",
+      "label": "Price paid for Boyd Thermal, closed March 2026",
+      "category": "stakes",
+      "phrase": "Eaton acquired Boyd Thermal for $9.55 billion",
+      "page": 9,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.53B",
+      "label": "Price paid for Ultra PCS, aerospace controls maker, January 2026",
+      "category": "stakes",
+      "phrase": "Eaton acquired Ultra PCS Limited (Ultra PCS) for $1.53 billion",
+      "page": 8,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "7%",
+      "label": "Stake in SPAN bought for $75M in January 2026",
+      "category": "stakes",
+      "phrase": "Eaton invested $75 million in SPAN for a stake",
+      "page": 8,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "€810M",
+      "label": "Agreed price for Italy's COL Group, closing expected Q1 2027",
+      "category": "stakes",
+      "phrase": "Eaton will pay €810 million ($921 million",
+      "page": 10,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "50.1%",
+      "label": "Eaton holders' share of the combined Mobility-Dana company",
+      "category": "stakes",
+      "phrase": "Eaton shareholders are expected to own 50.1%",
+      "page": 10,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$26.2B",
+      "label": "Total firm backlog at 30 September 2026",
+      "category": "products",
+      "phrase": "total backlog at September 30, 2026 was approximately $26.2 billion",
+      "page": 12,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+58%",
+      "label": "Electrical Global Q3 2026 net sales growth, with Boyd Thermal",
+      "category": "products",
+      "phrase": "Net sales 2,727 1,724 58 7,189 5,086 41",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+33%",
+      "label": "Electrical Americas backlog change, to $15,993M at 30 September",
+      "category": "products",
+      "phrase": "Backlog 15,993 12,009 33 20",
+      "page": 32,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+51%",
+      "label": "Electrical Global organic change in customer orders, trailing twelve months",
+      "category": "products",
+      "phrase": "Organic change in customer orders 51 2",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "6,000",
+      "label": "Boyd Thermal staff; thermal components for data centers and aerospace",
+      "category": "tech",
+      "phrase": "employs more than 6,000 people with manufacturing sites",
+      "page": 9,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$86M",
+      "label": "Resilient Power bought for solid-state transformer technology",
+      "category": "tech",
+      "phrase": "including solid-state transformer-based technology",
+      "page": 8,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$238M",
+      "label": "Q3 2026 research and development expense, up from $203M",
+      "category": "tech",
+      "phrase": "Research and development expense 238 203 676 594",
+      "page": 2,
+      "section": "I.1",
+      "kind": "neutral"
+    }
   ],
   "competitors": [],
-  "products": ["pre-integrated modular power enclosures", "SF₆-free switchgear", "smart panel", "air-to-air refueling systems", "golf grips", "electromechanical actuators", "nose wheel steering systems"],
-  "technologies": ["solid-state transformer-based technology", "grid automation technologies", "power controls technology"]
+  "products": [
+    "pre-integrated modular power enclosures",
+    "SF₆-free switchgear",
+    "smart panel",
+    "air-to-air refueling systems",
+    "golf grips",
+    "electromechanical actuators",
+    "nose wheel steering systems"
+  ],
+  "technologies": [
+    "solid-state transformer-based technology",
+    "grid automation technologies",
+    "power controls technology"
+  ],
+  "brief": [
+    "Eaton's third-quarter 2026 net sales were $8,947M, up from $6,988M, with adjusted earnings per share up 20% to $3.68. Gross margin fell to 34.7% from 38.3% on commodity and wage inflation, and backlog reached $26.2B.",
+    "The company paid $9.55B for Boyd Thermal in March 2026, and net interest expense rose 196% to $198M. It plans to separate its Mobility business and merge it with Dana, and warns the deal may not close or close on time."
+  ]
 }

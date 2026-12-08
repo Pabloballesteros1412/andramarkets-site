@@ -1,252 +1,256 @@
 {
- "findings": [
-  {
-   "value": "$127.6B",
-   "label": "Q3 2026 revenue, up 25% on Q3 2025",
-   "category": "capital",
-   "phrase": "Revenues were $127.6 billion, an increase of 25%",
-   "page": 48,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+30%",
-   "label": "Q3 2026 operating income growth, to $40,576M",
-   "category": "capital",
-   "phrase": "Operating income 31,228 40,576 9,348 30",
-   "page": 48,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "−25%",
-   "label": "Q3 2026 net income to common holders, down to $26,170M on equity losses",
-   "category": "capital",
-   "phrase": "Net income available to common stockholders 34,979 26,170 (8,809) (25)",
-   "page": 48,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$132.0B",
-   "label": "Capital spending in the first nine months of 2026 ($63.6B a year earlier)",
-   "category": "capital",
-   "phrase": "we spent $63.6 billion and $132.0 billion on capital expenditures",
-   "page": 55,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$265.1B",
-   "label": "Cash, cash equivalents and short-term securities at 30 Sep 2026",
-   "category": "capital",
-   "phrase": "we had $265.1 billion in cash, cash equivalents",
-   "page": 54,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$125.1B",
-   "label": "Long-term debt outstanding at 30 Sep 2026",
-   "category": "capital",
-   "phrase": "long-term debt outstanding with a total carrying value of $125.1 billion",
-   "page": 56,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$924.4B",
-   "label": "Material purchase commitments, mostly fulfilled through 2031",
-   "category": "capital",
-   "phrase": "$924.4 billion material purchase commitments, of which $802.1 billion",
-   "page": 57,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$5.2B",
-   "label": "EC Android fine and interest, upheld in July 2026 and paid",
-   "category": "risk",
-   "phrase": "The court-imposed fine and interest of $5.2 billion",
-   "page": 48,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$13.8B",
-   "label": "Short-term accrued legal and regulatory fines and settlements, 30 Sep 2026",
-   "category": "risk",
-   "phrase": "accrued legal and regulatory fines and settlements of $13.8 billion",
-   "page": 57,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$75.7B",
-   "label": "Backstop obligations for data center leases and energy costs",
-   "category": "risk",
-   "phrase": "$75.7 billion of financial support in the form of backstop",
-   "page": 57,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$40B",
-   "label": "At-the-market share sale program that could dilute holders",
-   "category": "risk",
-   "phrase": "we may offer and sell up to $40 billion of shares",
-   "page": 65,
-   "section": "II.1A",
-   "kind": "neg"
-  },
-  {
-   "value": "DIVESTITURE",
-   "label": "Antitrust remedies could include divesting ad technology assets",
-   "category": "risk",
-   "phrase": "structural relief such as the required divestiture",
-   "page": 63,
-   "section": "II.1A",
-   "kind": "neg"
-  },
-  {
-   "value": "$29.5B",
-   "label": "Wiz acquisition completed on 11 Mar 2026, now in Google Cloud",
-   "category": "stakes",
-   "phrase": "we completed our acquisition of Wiz for $29.5 billion",
-   "page": 58,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$5.9B",
-   "label": "Intersect acquisition completed on 10 Mar 2026",
-   "category": "stakes",
-   "phrase": "we completed our acquisition of Intersect for $5.9 billion",
-   "page": 58,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "49.99%",
-   "label": "Equity interest to be kept in GFiber's new entity, plus $1.5B cash",
-   "category": "stakes",
-   "phrase": "a $2.0 billion note receivable, and a 49.99% equity interest",
-   "page": 58,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$10.0B",
-   "label": "Private placement of Class A and C shares to a Berkshire Hathaway affiliate",
-   "category": "stakes",
-   "phrase": "completed a $10.0 billion private placement of 14 million Class A",
-   "page": 56,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "−$8,664M",
-   "label": "Q3 2026 loss on equity securities, largely unrealized losses on SpaceX",
-   "category": "stakes",
-   "phrase": "Gain (loss) on equity securities, net 10,734 (8,664) 21,778 127,282",
-   "page": 53,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "2027",
-   "label": "Most revenue from TPU system supply deals to be recognized in 2027",
-   "category": "tech",
-   "phrase": "with the significant majority to be recognized in 2027",
-   "page": 46,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$130.5B",
-   "label": "Leases not yet started, mainly data centers and energy, through 2031",
-   "category": "tech",
-   "phrase": "not yet commenced with future lease payments of $130.5 billion",
-   "page": 56,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "+$5.5B",
-   "label": "Rise in Q3 2026 R&D expenses, to $20,640M",
-   "category": "tech",
-   "phrase": "Research and development expenses increased $5.5 billion and $13.4 billion",
-   "page": 51,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "DOJ",
-   "label": "Antitrust remedies may require sharing search data and syndication with rivals",
-   "category": "rivals",
-   "phrase": "share or license search data and provide syndication services to rivals",
-   "page": 63,
-   "section": "II.1A",
-   "kind": "neg"
-  },
-  {
-   "value": "Android",
-   "label": "EU DMA requires Android access for third-party AI companies",
-   "category": "rivals",
-   "phrase": "interoperable access to the Android operating system by third-party AI companies",
-   "page": 64,
-   "section": "II.1A",
-   "kind": "neg"
-  },
-  {
-   "value": "+103%",
-   "label": "Google Cloud revenue growth in Q3 2026, up $15.6B",
-   "category": "products",
-   "phrase": "Google Cloud revenues of $15.6 billion, or 103%",
-   "page": 48,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$11,121M",
-   "label": "Google Cloud operating income in Q3 2026, up from $3,594M",
-   "category": "products",
-   "phrase": "Google Cloud 3,594 11,121 8,597 26,533",
-   "page": 52,
-   "section": "I.2",
-   "kind": "pos"
-  }
- ],
- "competitors": [],
- "products": [
-  "Google Search",
-  "YouTube",
-  "Google Cloud Platform",
-  "Google Workspace",
-  "Gemini Enterprise",
-  "Gemini for Google Workspace",
-  "Vertex AI",
-  "YouTube TV",
-  "YouTube Music",
-  "NFL Sunday Ticket",
-  "Google One",
-  "Google Play",
-  "Pixel",
-  "AdMob",
-  "AdSense",
-  "Google Ad Manager",
-  "Gmail",
-  "Google Maps",
-  "TPU systems",
-  "Waymo",
-  "GFiber",
-  "Android"
- ],
- "technologies": [
-  "TPUs",
-  "TPU systems",
-  "AI agents",
-  "agentic AI",
-  "AI-optimized infrastructure"
- ]
+  "findings": [
+    {
+      "value": "$127.6B",
+      "label": "Q3 2026 revenue, up 25% on Q3 2025",
+      "category": "capital",
+      "phrase": "Revenues were $127.6 billion, an increase of 25%",
+      "page": 48,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+30%",
+      "label": "Q3 2026 operating income growth, to $40,576M",
+      "category": "capital",
+      "phrase": "Operating income 31,228 40,576 9,348 30",
+      "page": 48,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−25%",
+      "label": "Q3 2026 net income to common holders, down to $26,170M on equity losses",
+      "category": "capital",
+      "phrase": "Net income available to common stockholders 34,979 26,170 (8,809) (25)",
+      "page": 48,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$132.0B",
+      "label": "Capital spending in the first nine months of 2026 ($63.6B a year earlier)",
+      "category": "capital",
+      "phrase": "we spent $63.6 billion and $132.0 billion on capital expenditures",
+      "page": 55,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$265.1B",
+      "label": "Cash, cash equivalents and short-term securities at 30 Sep 2026",
+      "category": "capital",
+      "phrase": "we had $265.1 billion in cash, cash equivalents",
+      "page": 54,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$125.1B",
+      "label": "Long-term debt outstanding at 30 Sep 2026",
+      "category": "capital",
+      "phrase": "long-term debt outstanding with a total carrying value of $125.1 billion",
+      "page": 56,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$924.4B",
+      "label": "Material purchase commitments, mostly fulfilled through 2031",
+      "category": "capital",
+      "phrase": "$924.4 billion material purchase commitments, of which $802.1 billion",
+      "page": 57,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.2B",
+      "label": "EC Android fine and interest, upheld in July 2026 and paid",
+      "category": "risk",
+      "phrase": "The court-imposed fine and interest of $5.2 billion",
+      "page": 48,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$13.8B",
+      "label": "Short-term accrued legal and regulatory fines and settlements, 30 Sep 2026",
+      "category": "risk",
+      "phrase": "accrued legal and regulatory fines and settlements of $13.8 billion",
+      "page": 57,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$75.7B",
+      "label": "Backstop obligations for data center leases and energy costs",
+      "category": "risk",
+      "phrase": "$75.7 billion of financial support in the form of backstop",
+      "page": 57,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$40B",
+      "label": "At-the-market share sale program that could dilute holders",
+      "category": "risk",
+      "phrase": "we may offer and sell up to $40 billion of shares",
+      "page": 65,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "DIVESTITURE",
+      "label": "Antitrust remedies could include divesting ad technology assets",
+      "category": "risk",
+      "phrase": "structural relief such as the required divestiture",
+      "page": 63,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$29.5B",
+      "label": "Wiz acquisition completed on 11 Mar 2026, now in Google Cloud",
+      "category": "stakes",
+      "phrase": "we completed our acquisition of Wiz for $29.5 billion",
+      "page": 58,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.9B",
+      "label": "Intersect acquisition completed on 10 Mar 2026",
+      "category": "stakes",
+      "phrase": "we completed our acquisition of Intersect for $5.9 billion",
+      "page": 58,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "49.99%",
+      "label": "Equity interest to be kept in GFiber's new entity, plus $1.5B cash",
+      "category": "stakes",
+      "phrase": "a $2.0 billion note receivable, and a 49.99% equity interest",
+      "page": 58,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.0B",
+      "label": "Private placement of Class A and C shares to a Berkshire Hathaway affiliate",
+      "category": "stakes",
+      "phrase": "completed a $10.0 billion private placement of 14 million Class A",
+      "page": 56,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$8,664M",
+      "label": "Q3 2026 loss on equity securities, largely unrealized losses on SpaceX",
+      "category": "stakes",
+      "phrase": "Gain (loss) on equity securities, net 10,734 (8,664) 21,778 127,282",
+      "page": 53,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "2027",
+      "label": "Most revenue from TPU system supply deals to be recognized in 2027",
+      "category": "tech",
+      "phrase": "with the significant majority to be recognized in 2027",
+      "page": 46,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$130.5B",
+      "label": "Leases not yet started, mainly data centers and energy, through 2031",
+      "category": "tech",
+      "phrase": "not yet commenced with future lease payments of $130.5 billion",
+      "page": 56,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "+$5.5B",
+      "label": "Rise in Q3 2026 R&D expenses, to $20,640M",
+      "category": "tech",
+      "phrase": "Research and development expenses increased $5.5 billion and $13.4 billion",
+      "page": 51,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "DOJ",
+      "label": "Antitrust remedies may require sharing search data and syndication with rivals",
+      "category": "rivals",
+      "phrase": "share or license search data and provide syndication services to rivals",
+      "page": 63,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Android",
+      "label": "EU DMA requires Android access for third-party AI companies",
+      "category": "rivals",
+      "phrase": "interoperable access to the Android operating system by third-party AI companies",
+      "page": 64,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "+103%",
+      "label": "Google Cloud revenue growth in Q3 2026, up $15.6B",
+      "category": "products",
+      "phrase": "Google Cloud revenues of $15.6 billion, or 103%",
+      "page": 48,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$11,121M",
+      "label": "Google Cloud operating income in Q3 2026, up from $3,594M",
+      "category": "products",
+      "phrase": "Google Cloud 3,594 11,121 8,597 26,533",
+      "page": 52,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Google Search",
+    "YouTube",
+    "Google Cloud Platform",
+    "Google Workspace",
+    "Gemini Enterprise",
+    "Gemini for Google Workspace",
+    "Vertex AI",
+    "YouTube TV",
+    "YouTube Music",
+    "NFL Sunday Ticket",
+    "Google One",
+    "Google Play",
+    "Pixel",
+    "AdMob",
+    "AdSense",
+    "Google Ad Manager",
+    "Gmail",
+    "Google Maps",
+    "TPU systems",
+    "Waymo",
+    "GFiber",
+    "Android"
+  ],
+  "technologies": [
+    "TPUs",
+    "TPU systems",
+    "AI agents",
+    "agentic AI",
+    "AI-optimized infrastructure"
+  ],
+  "brief": [
+    "Alphabet's third-quarter 2026 revenue was $127.6B, up 25%, and operating income grew 30%. Net income fell 25% on an $8,664M loss on equity securities, largely SpaceX. Google Cloud revenue grew 103%.",
+    "Capital spending reached $132.0B in nine months, and long-term debt stood at $125.1B. The filing lists $924.4B of purchase commitments, $130.5B of leases not yet started and $75.7B of backstop obligations for data center leases and energy costs."
+  ]
 }

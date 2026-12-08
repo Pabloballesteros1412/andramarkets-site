@@ -1,29 +1,235 @@
-{"findings": [
-{"value": "$18.68B", "label": "Q3 2026 net revenues, up 23% on Q3 2025", "category": "capital", "phrase": "Net revenues were $18.68 billion for the third quarter of 2026", "page": 99, "section": "I.2", "kind": "pos"},
-{"value": "$5.29B", "label": "Q3 2026 net earnings, against $4.10B a year earlier", "category": "capital", "phrase": "net earnings of $5.29 billion for the third quarter", "page": 99, "section": "I.2", "kind": "pos"},
-{"value": "$17.01", "label": "Q3 2026 diluted earnings per share, against $12.25 a year earlier", "category": "capital", "phrase": "Diluted earnings per common share (EPS) was $17.01", "page": 99, "section": "I.2", "kind": "pos"},
-{"value": "$4.49B", "label": "Capital returned to common shareholders in Q3 2026 (buybacks and dividends)", "category": "capital", "phrase": "returned a total of $4.49 billion of capital to common shareholders", "page": 100, "section": "I.2", "kind": "pos"},
-{"value": "12.4%", "label": "Standardized CET1 capital ratio at September 2026 (13.6% under Advanced rules)", "category": "capital", "phrase": "capital ratio was 12.4% under the Standardized Capital Rules", "page": 100, "section": "I.2", "kind": "neutral"},
-{"value": "$5.00", "label": "Quarterly common dividend per share from Q3 2026, raised from $4.50", "category": "capital", "phrase": "quarterly common stock dividend from $4.50 to $5.00 per share", "page": 128, "section": "I.2", "kind": "pos"},
-{"value": "+72%", "label": "Q3 2026 Equities net revenues of $6.44B against Q3 2025", "category": "products", "phrase": "Net revenues in Equities were $6.44 billion, 72% higher", "page": 115, "section": "I.2", "kind": "pos"},
-{"value": "+21%", "label": "Q3 2026 investment banking fees of $3.22B against Q3 2025", "category": "products", "phrase": "Investment banking fees were $3.22 billion, 21% higher", "page": 114, "section": "I.2", "kind": "pos"},
-{"value": "$4,097B", "label": "Assets under supervision at September 2026, against $3,452B a year earlier", "category": "products", "phrase": "Total AUS 4,097 3,452", "page": 119, "section": "I.2", "kind": "pos"},
-{"value": "$150B", "label": "Expected full-year 2026 fundraising in the alternatives business", "category": "products", "phrase": "expect fundraising for full year 2026 to be approximately $150 billion", "page": 121, "section": "I.2", "kind": "pos"},
-{"value": "−72%", "label": "Q3 2026 Platform Solutions net revenues ($170M), hit by Apple Card markdowns", "category": "products", "phrase": "$170 million for the third quarter of 2026, 72% lower", "page": 122, "section": "I.2", "kind": "neg"},
-{"value": "24 months", "label": "Expected time to move the Apple Card program to another issuer from Dec 2025", "category": "stakes", "phrase": "The transition is expected to be completed in approximately 24 months", "page": 122, "section": "I.2", "kind": "neutral"},
-{"value": "$1.50B", "label": "Cash paid for ETF sponsor Innovator Capital Management, closed in Q2 2026", "category": "stakes", "phrase": "cash of approximately $1.50 billion", "page": 58, "section": "I.1", "kind": "neutral"},
-{"value": "$360M", "label": "Cash paid for venture capital platform Industry Ventures, closed in Q1 2026", "category": "stakes", "phrase": "cash of approximately $360 million", "page": 58, "section": "I.1", "kind": "neutral"},
-{"value": "$2.25B", "label": "Maximum price for options-based ETF provider NEOS, expected to close Q4 2026", "category": "stakes", "phrase": "up to approximately $2.25 billion in cash and equity", "page": 58, "section": "I.1", "kind": "neutral"},
-{"value": "$410M", "label": "Maximum price for real estate manager LCN Capital Partners, close by Q1 2027", "category": "stakes", "phrase": "up to approximately $410 million in cash and equity", "page": 58, "section": "I.1", "kind": "neutral"},
-{"value": "$1B", "label": "Final payment Malaysia demanded under the 1MDB asset recovery guarantee", "category": "risk", "phrase": "a demand for a final payment of approximately $1 billion", "page": 72, "section": "I.1", "kind": "neg"},
-{"value": "$1.1B", "label": "Upper end of reasonably possible legal losses above reserves", "category": "risk", "phrase": "approximately $1.1 billion in excess of the aggregate reserves", "page": 86, "section": "II.1", "kind": "neg"},
-{"value": "Iranian", "label": "Middle East conflict since February 2026 lifted oil prices and recession risk", "category": "risk", "phrase": "The Iranian conflict that began in February 2026", "page": 137, "section": "I.2", "kind": "neg"},
-{"value": "$126M", "label": "Q3 2026 average daily value-at-risk, up from $91M a year earlier", "category": "risk", "phrase": "Our average daily VaR increased to $126 million", "page": 152, "section": "I.2", "kind": "neg"},
-{"value": "4.0%", "label": "Expected G-SIB capital surcharge from 2028, up from 3.5% in 2026 and 2027", "category": "risk", "phrase": "We expect that our surcharge will be 4.0% beginning in 2028", "page": 129, "section": "I.2", "kind": "neg"},
-{"value": "$674M", "label": "Q3 2026 communications and technology expense, against $545M a year earlier", "category": "tech", "phrase": "Communications and technology 674 545 1,892 1,581", "page": 108, "section": "I.2", "kind": "neutral"},
-{"value": "AI", "label": "Firmwide committee oversees the risks of the firm's use of AI", "category": "tech", "phrase": "Firmwide Artificial Intelligence Risk Committee is responsible for overseeing", "page": 142, "section": "I.2", "kind": "neutral"},
-{"value": "AI-enabled", "label": "Extra phishing training and continuity resources against AI-enabled fraud", "category": "tech", "phrase": "the proliferation of AI-enabled fraud and ransomware attacks", "page": 166, "section": "I.2", "kind": "neutral"}
-],
-"competitors": [],
-"products": ["Marcus by Goldman Sachs", "Apple Card", "Goldman Sachs Private Bank Select", "Series AA Preferred Stock"],
-"technologies": ["Modeled Liquidity Outflow", "Intraday Liquidity Model"]}
+{
+  "findings": [
+    {
+      "value": "$18.68B",
+      "label": "Q3 2026 net revenues, up 23% on Q3 2025",
+      "category": "capital",
+      "phrase": "Net revenues were $18.68 billion for the third quarter of 2026",
+      "page": 99,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.29B",
+      "label": "Q3 2026 net earnings, against $4.10B a year earlier",
+      "category": "capital",
+      "phrase": "net earnings of $5.29 billion for the third quarter",
+      "page": 99,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$17.01",
+      "label": "Q3 2026 diluted earnings per share, against $12.25 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted earnings per common share (EPS) was $17.01",
+      "page": 99,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.49B",
+      "label": "Capital returned to common shareholders in Q3 2026 (buybacks and dividends)",
+      "category": "capital",
+      "phrase": "returned a total of $4.49 billion of capital to common shareholders",
+      "page": 100,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "12.4%",
+      "label": "Standardized CET1 capital ratio at September 2026 (13.6% under Advanced rules)",
+      "category": "capital",
+      "phrase": "capital ratio was 12.4% under the Standardized Capital Rules",
+      "page": 100,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.00",
+      "label": "Quarterly common dividend per share from Q3 2026, raised from $4.50",
+      "category": "capital",
+      "phrase": "quarterly common stock dividend from $4.50 to $5.00 per share",
+      "page": 128,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+72%",
+      "label": "Q3 2026 Equities net revenues of $6.44B against Q3 2025",
+      "category": "products",
+      "phrase": "Net revenues in Equities were $6.44 billion, 72% higher",
+      "page": 115,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+21%",
+      "label": "Q3 2026 investment banking fees of $3.22B against Q3 2025",
+      "category": "products",
+      "phrase": "Investment banking fees were $3.22 billion, 21% higher",
+      "page": 114,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,097B",
+      "label": "Assets under supervision at September 2026, against $3,452B a year earlier",
+      "category": "products",
+      "phrase": "Total AUS 4,097 3,452",
+      "page": 119,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$150B",
+      "label": "Expected full-year 2026 fundraising in the alternatives business",
+      "category": "products",
+      "phrase": "expect fundraising for full year 2026 to be approximately $150 billion",
+      "page": 121,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−72%",
+      "label": "Q3 2026 Platform Solutions net revenues ($170M), hit by Apple Card markdowns",
+      "category": "products",
+      "phrase": "$170 million for the third quarter of 2026, 72% lower",
+      "page": 122,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "24 months",
+      "label": "Expected time to move the Apple Card program to another issuer from Dec 2025",
+      "category": "stakes",
+      "phrase": "The transition is expected to be completed in approximately 24 months",
+      "page": 122,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.50B",
+      "label": "Cash paid for ETF sponsor Innovator Capital Management, closed in Q2 2026",
+      "category": "stakes",
+      "phrase": "cash of approximately $1.50 billion",
+      "page": 58,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$360M",
+      "label": "Cash paid for venture capital platform Industry Ventures, closed in Q1 2026",
+      "category": "stakes",
+      "phrase": "cash of approximately $360 million",
+      "page": 58,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.25B",
+      "label": "Maximum price for options-based ETF provider NEOS, expected to close Q4 2026",
+      "category": "stakes",
+      "phrase": "up to approximately $2.25 billion in cash and equity",
+      "page": 58,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$410M",
+      "label": "Maximum price for real estate manager LCN Capital Partners, close by Q1 2027",
+      "category": "stakes",
+      "phrase": "up to approximately $410 million in cash and equity",
+      "page": 58,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1B",
+      "label": "Final payment Malaysia demanded under the 1MDB asset recovery guarantee",
+      "category": "risk",
+      "phrase": "a demand for a final payment of approximately $1 billion",
+      "page": 72,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.1B",
+      "label": "Upper end of reasonably possible legal losses above reserves",
+      "category": "risk",
+      "phrase": "approximately $1.1 billion in excess of the aggregate reserves",
+      "page": 86,
+      "section": "II.1",
+      "kind": "neg"
+    },
+    {
+      "value": "Iranian",
+      "label": "Middle East conflict since February 2026 lifted oil prices and recession risk",
+      "category": "risk",
+      "phrase": "The Iranian conflict that began in February 2026",
+      "page": 137,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$126M",
+      "label": "Q3 2026 average daily value-at-risk, up from $91M a year earlier",
+      "category": "risk",
+      "phrase": "Our average daily VaR increased to $126 million",
+      "page": 152,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "4.0%",
+      "label": "Expected G-SIB capital surcharge from 2028, up from 3.5% in 2026 and 2027",
+      "category": "risk",
+      "phrase": "We expect that our surcharge will be 4.0% beginning in 2028",
+      "page": 129,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$674M",
+      "label": "Q3 2026 communications and technology expense, against $545M a year earlier",
+      "category": "tech",
+      "phrase": "Communications and technology 674 545 1,892 1,581",
+      "page": 108,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "AI",
+      "label": "Firmwide committee oversees the risks of the firm's use of AI",
+      "category": "tech",
+      "phrase": "Firmwide Artificial Intelligence Risk Committee is responsible for overseeing",
+      "page": 142,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "AI-enabled",
+      "label": "Extra phishing training and continuity resources against AI-enabled fraud",
+      "category": "tech",
+      "phrase": "the proliferation of AI-enabled fraud and ransomware attacks",
+      "page": 166,
+      "section": "I.2",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Marcus by Goldman Sachs",
+    "Apple Card",
+    "Goldman Sachs Private Bank Select",
+    "Series AA Preferred Stock"
+  ],
+  "technologies": [
+    "Modeled Liquidity Outflow",
+    "Intraday Liquidity Model"
+  ],
+  "brief": [
+    "Goldman Sachs' third-quarter 2026 net revenues were $18.68B, up 23%, with net earnings of $5.29B. Equities revenues grew 72% and investment banking fees 21%, and assets under supervision reached $4,097B.",
+    "Platform Solutions revenues fell 72% on Apple Card markdowns. Average daily value-at-risk rose to $126M from $91M, and the filing notes that the Middle East conflict since February 2026 lifted oil prices and recession risk."
+  ]
+}

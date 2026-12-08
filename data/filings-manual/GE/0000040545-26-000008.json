@@ -1,30 +1,267 @@
-{"findings": [
-{"value": "+18%", "label": "2025 total revenue growth, up $7.2B on 2024 to $45.9B", "category": "capital", "phrase": "total revenue increased $7.2 billion, or 18%", "page": 8, "section": "", "kind": "pos"},
-{"value": "$8.05", "label": "2025 diluted EPS from continuing operations, versus $6.09 in 2024", "category": "capital", "phrase": "Continuing EPS 8.05 6.09 8.33", "page": 8, "section": "", "kind": "pos"},
-{"value": "21.8%", "label": "2025 profit margin, up 210 basis points on 2024", "category": "capital", "phrase": "Profit margin was 21.8%, an increase of 210 basis points", "page": 9, "section": "", "kind": "pos"},
-{"value": "$7.7B", "label": "2025 free cash flow, versus $6.2B in 2024", "category": "capital", "phrase": "Free cash flow* (FCF) was $7.7 billion", "page": 13, "section": "", "kind": "pos"},
-{"value": "$7.4B", "label": "Spent on share repurchases in 2025 (29.6 million shares)", "category": "capital", "phrase": "we repurchased 29.6 million shares for $7.4 billion", "page": 13, "section": "", "kind": "neutral"},
-{"value": "$20B", "label": "New share repurchase authorization approved by the Board in December 2025", "category": "capital", "phrase": "a new authorization for up to $20 billion", "page": 22, "section": "", "kind": "neutral"},
-{"value": "$20.5B", "label": "Total borrowings at end of 2025, up $1.2B on a year earlier", "category": "capital", "phrase": "Consolidated total borrowings were $20.5 billion", "page": 13, "section": "", "kind": "neutral"},
-{"value": "$270.2B", "label": "Market value of common equity held by non-affiliates, mid-2025", "category": "capital", "phrase": "was at least $270.2 billion", "page": 1, "section": "", "kind": "neutral"},
-{"value": "$2,334M", "label": "Estimated total losses for Bank BPH borrower litigation in Poland", "category": "risk", "phrase": "total losses for borrower litigation at Bank BPH was $2,334 million", "page": 46, "section": "1C", "kind": "neg"},
-{"value": "$2,129M", "label": "Reserves for environmental remediation and worker exposure claims, end 2025", "category": "risk", "phrase": "worker exposure claims were $2,129 million", "page": 71, "section": "1C", "kind": "neg"},
-{"value": "$25,792M", "label": "Run-off insurance liability for long-term care policies", "category": "risk", "phrase": "includes $25,792 million for long term care policies", "page": 34, "section": "1C", "kind": "neg"},
-{"value": "10%", "label": "Share of 2025 revenue from U.S. Government agencies", "category": "risk", "phrase": "agencies of the U.S. Government were 10%, 12% and 14%", "page": 72, "section": "1C", "kind": "neutral"},
-{"value": "−$213M", "label": "Unfavorable change in service agreement profitability, incl. tariff impact", "category": "risk", "phrase": "net unfavorable changes in estimated profitability of $213 million", "page": 51, "section": "1C", "kind": "neg"},
-{"value": "$8,300M", "label": "GE Vernova obligations still backed by GE Aerospace credit support", "category": "risk", "phrase": "credit support to be approximately $8,300 million", "page": 69, "section": "1C", "kind": "neg"},
-{"value": "$2,989M", "label": "Total 2025 research and development, company plus customer funded", "category": "tech", "phrase": "Total Research and development 2,989 2,699 2,476", "page": 6, "section": "", "kind": "neutral"},
-{"value": "350", "label": "Tests completed in CFM's RISE program toward ground and flight tests", "category": "tech", "phrase": "with more than 350 tests completed toward ground and flight tests", "page": 4, "section": "", "kind": "pos"},
-{"value": "70", "label": "Manufacturing and service facilities in the U.S. and Puerto Rico", "category": "tech", "phrase": "Manufacturing and service operations are carried out at 70 facilities", "page": 4, "section": "", "kind": "neutral"},
-{"value": "$1B", "label": "Investment to increase MRO capacity, $500M of it for LEAP", "category": "tech", "phrase": "We are investing $1 billion to increase our MRO capacity", "page": 8, "section": "", "kind": "neutral"},
-{"value": "50-50", "label": "GE share of CFM International, joint venture with Safran Aircraft Engines", "category": "stakes", "phrase": "a 50-50 non-consolidated joint venture with Safran Aircraft Engines", "page": 4, "section": "", "kind": "neutral"},
-{"value": "$295M", "label": "2025 investment income from the stake in BETA Technologies", "category": "stakes", "phrase": "investment income of $295 million related to our investment in BETA", "page": 66, "section": "1C", "kind": "pos"},
-{"value": "MRO", "label": "Third-party maintenance shops compete with GE in engine services", "category": "rivals", "phrase": "Key competitors in commercial engine services also include third-party MRO shops", "page": 6, "section": "", "kind": "neutral"},
-{"value": "$190,564M", "label": "Remaining performance obligation (backlog) at end of 2025, up 11%", "category": "products", "phrase": "Total RPO 190,564 171,635 154,003", "page": 9, "section": "", "kind": "pos"},
-{"value": "+24%", "label": "2025 Commercial Engines & Services revenue growth, up $6.4B", "category": "products", "phrase": "revenue was up $6.4 billion, or 24%", "page": 9, "section": "", "kind": "pos"},
-{"value": "$5B", "label": "U.S. Air Force IDIQ contract ceiling for F110-GE-129 engines", "category": "products", "phrase": "valued up to $5 billion to support foreign military sales", "page": 10, "section": "", "kind": "pos"},
-{"value": "1,802", "label": "LEAP engines delivered in 2025, versus 1,407 in 2024", "category": "products", "phrase": "LEAP Engines(a) 1,802 1,407 1,570", "page": 9, "section": "", "kind": "pos"}
-],
-"competitors": [],
-"products": ["LEAP", "CFM56", "CF6", "GE90", "GEnx", "GE9X", "F110", "F404", "F414", "T408", "T700", "T901", "LM2500", "F110-GE-129", "F404-GE-IN20", "EJ200", "Avio Aero", "Unison", "Dowty Propellers", "Colibrium Additive"],
-"technologies": ["RISE", "Open Fan", "compact core", "hybrid electric systems", "ceramic matrix composites", "additive manufacturing", "FLIGHT DECK", "adaptive cycle combat engines", "artificial intelligence"]}
+{
+  "findings": [
+    {
+      "value": "+18%",
+      "label": "2025 total revenue growth, up $7.2B on 2024 to $45.9B",
+      "category": "capital",
+      "phrase": "total revenue increased $7.2 billion, or 18%",
+      "page": 8,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$8.05",
+      "label": "2025 diluted EPS from continuing operations, versus $6.09 in 2024",
+      "category": "capital",
+      "phrase": "Continuing EPS 8.05 6.09 8.33",
+      "page": 8,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "21.8%",
+      "label": "2025 profit margin, up 210 basis points on 2024",
+      "category": "capital",
+      "phrase": "Profit margin was 21.8%, an increase of 210 basis points",
+      "page": 9,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.7B",
+      "label": "2025 free cash flow, versus $6.2B in 2024",
+      "category": "capital",
+      "phrase": "Free cash flow* (FCF) was $7.7 billion",
+      "page": 13,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.4B",
+      "label": "Spent on share repurchases in 2025 (29.6 million shares)",
+      "category": "capital",
+      "phrase": "we repurchased 29.6 million shares for $7.4 billion",
+      "page": 13,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$20B",
+      "label": "New share repurchase authorization approved by the Board in December 2025",
+      "category": "capital",
+      "phrase": "a new authorization for up to $20 billion",
+      "page": 22,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$20.5B",
+      "label": "Total borrowings at end of 2025, up $1.2B on a year earlier",
+      "category": "capital",
+      "phrase": "Consolidated total borrowings were $20.5 billion",
+      "page": 13,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$270.2B",
+      "label": "Market value of common equity held by non-affiliates, mid-2025",
+      "category": "capital",
+      "phrase": "was at least $270.2 billion",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,334M",
+      "label": "Estimated total losses for Bank BPH borrower litigation in Poland",
+      "category": "risk",
+      "phrase": "total losses for borrower litigation at Bank BPH was $2,334 million",
+      "page": 46,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "$2,129M",
+      "label": "Reserves for environmental remediation and worker exposure claims, end 2025",
+      "category": "risk",
+      "phrase": "worker exposure claims were $2,129 million",
+      "page": 71,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "$25,792M",
+      "label": "Run-off insurance liability for long-term care policies",
+      "category": "risk",
+      "phrase": "includes $25,792 million for long term care policies",
+      "page": 34,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "10%",
+      "label": "Share of 2025 revenue from U.S. Government agencies",
+      "category": "risk",
+      "phrase": "agencies of the U.S. Government were 10%, 12% and 14%",
+      "page": 72,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$213M",
+      "label": "Unfavorable change in service agreement profitability, incl. tariff impact",
+      "category": "risk",
+      "phrase": "net unfavorable changes in estimated profitability of $213 million",
+      "page": 51,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "$8,300M",
+      "label": "GE Vernova obligations still backed by GE Aerospace credit support",
+      "category": "risk",
+      "phrase": "credit support to be approximately $8,300 million",
+      "page": 69,
+      "section": "1C",
+      "kind": "neg"
+    },
+    {
+      "value": "$2,989M",
+      "label": "Total 2025 research and development, company plus customer funded",
+      "category": "tech",
+      "phrase": "Total Research and development 2,989 2,699 2,476",
+      "page": 6,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "350",
+      "label": "Tests completed in CFM's RISE program toward ground and flight tests",
+      "category": "tech",
+      "phrase": "with more than 350 tests completed toward ground and flight tests",
+      "page": 4,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "70",
+      "label": "Manufacturing and service facilities in the U.S. and Puerto Rico",
+      "category": "tech",
+      "phrase": "Manufacturing and service operations are carried out at 70 facilities",
+      "page": 4,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1B",
+      "label": "Investment to increase MRO capacity, $500M of it for LEAP",
+      "category": "tech",
+      "phrase": "We are investing $1 billion to increase our MRO capacity",
+      "page": 8,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "50-50",
+      "label": "GE share of CFM International, joint venture with Safran Aircraft Engines",
+      "category": "stakes",
+      "phrase": "a 50-50 non-consolidated joint venture with Safran Aircraft Engines",
+      "page": 4,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$295M",
+      "label": "2025 investment income from the stake in BETA Technologies",
+      "category": "stakes",
+      "phrase": "investment income of $295 million related to our investment in BETA",
+      "page": 66,
+      "section": "1C",
+      "kind": "pos"
+    },
+    {
+      "value": "MRO",
+      "label": "Third-party maintenance shops compete with GE in engine services",
+      "category": "rivals",
+      "phrase": "Key competitors in commercial engine services also include third-party MRO shops",
+      "page": 6,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$190,564M",
+      "label": "Remaining performance obligation (backlog) at end of 2025, up 11%",
+      "category": "products",
+      "phrase": "Total RPO 190,564 171,635 154,003",
+      "page": 9,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "+24%",
+      "label": "2025 Commercial Engines & Services revenue growth, up $6.4B",
+      "category": "products",
+      "phrase": "revenue was up $6.4 billion, or 24%",
+      "page": 9,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$5B",
+      "label": "U.S. Air Force IDIQ contract ceiling for F110-GE-129 engines",
+      "category": "products",
+      "phrase": "valued up to $5 billion to support foreign military sales",
+      "page": 10,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "1,802",
+      "label": "LEAP engines delivered in 2025, versus 1,407 in 2024",
+      "category": "products",
+      "phrase": "LEAP Engines(a) 1,802 1,407 1,570",
+      "page": 9,
+      "section": "",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "LEAP",
+    "CFM56",
+    "CF6",
+    "GE90",
+    "GEnx",
+    "GE9X",
+    "F110",
+    "F404",
+    "F414",
+    "T408",
+    "T700",
+    "T901",
+    "LM2500",
+    "F110-GE-129",
+    "F404-GE-IN20",
+    "EJ200",
+    "Avio Aero",
+    "Unison",
+    "Dowty Propellers",
+    "Colibrium Additive"
+  ],
+  "technologies": [
+    "RISE",
+    "Open Fan",
+    "compact core",
+    "hybrid electric systems",
+    "ceramic matrix composites",
+    "additive manufacturing",
+    "FLIGHT DECK",
+    "adaptive cycle combat engines",
+    "artificial intelligence"
+  ],
+  "brief": [
+    "GE Aerospace's 2025 revenue grew 18% to $45.9B, with a profit margin of 21.8% and free cash flow of $7.7B. Commercial Engines & Services revenue rose 24%, and 1,802 LEAP engines were delivered against 1,407.",
+    "Backlog reached $190,564M, up 11%. The report still carries legacy items: a $25,792M run-off insurance liability for long-term care policies, $2,334M of estimated losses on Bank BPH litigation in Poland and $8,300M of GE Vernova obligations backed by its credit support."
+  ]
+}
