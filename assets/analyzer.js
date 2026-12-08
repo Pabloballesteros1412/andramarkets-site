@@ -280,6 +280,7 @@
     found = []; lastCat = ""; $("found").innerHTML = ""; $("stFound").textContent = "00"; $("brief").hidden = true;
     tq = []; tlines = []; typing = null; tcol = ""; logEl.innerHTML = "";
     ripples = []; boxes = []; marks = []; confetti = []; waves = []; flights = []; live = null;
+    out = null; frame.classList.remove("out"); $("brief").classList.remove("in");
     if (W) W.seen.fill(0);
     settled = [];
     wordsScanned = 0; stepIdx = 0; effectIdx = 0; curPage = 0;
@@ -299,7 +300,7 @@
     spider.legs.forEach(function (L) { L.foot = legRest(spider, L); });
     state = REDUCED ? "end" : "intro"; timer = 0;
     world.style.transform = "translate3d(0," + (-cam.y).toFixed(1) + "px,0)";
-    if (REDUCED) { plan.forEach(function (f) { found.push(f); }); showEnd(); }
+    if (REDUCED) { plan.forEach(function (f) { found.push(f); }); finish(true); }
   }
   function pageAt(y) {
     for (var i = 0; i < sheets.length; i++) if (y < sheets[i].bottom + 17) return i;
@@ -308,9 +309,10 @@
 
   function update(dt, now) {
     tick(dt);
-    if (!spider || state === "idle" || state === "end") return;
+    if (!spider || state === "idle" || state === "end" || state === "rest") return;
     var sp = spider;
     timer += dt;
+    if (state === "outro") return outro();
 
     if (state === "intro") {
       if (timer > 0.45) { state = "drop"; timer = 0; say("  " + BUG + " deployed"); }
@@ -363,7 +365,7 @@
       }
       if (live.t >= 0.45 + 0.27) { live = null; stepIdx++; state = "walk"; timer = 0; }
     } else if (state === "done") {
-      if (timer > 1 && !flights.length) showEnd();
+      if (timer > 1 && !flights.length) finish(false);
     }
 
     // Scan what lies near: keywords keep a box in their colour; other words keep a faint grey frame.
@@ -429,6 +431,7 @@
     ctx.setTransform(k, 0, 0, k, 0, 0);
     ctx.clearRect(0, 0, FW, H);
     if (!spider || !W) return;
+    if (out) return drawOutro(now);
     ctx.save();
     ctx.beginPath(); ctx.rect(0, PB + 2, FW, H - PB); ctx.clip();
     ctx.translate(0, -cam.y);
@@ -701,8 +704,76 @@
   // ---------- The end card and the brief (templates over the findings; no AI) ----------
   function fmtDate(p, short) { var d = new Date(p + "T12:00:00Z"); return isNaN(d) ? p : d.toLocaleDateString("en-US", { day: "numeric", month: short ? "short" : "long", year: "numeric", timeZone: "UTC" }); }
   function signClass(v) { return /^\+/.test(v) ? "up" : /^[−-]\d/.test(v) ? "dn" : ""; }
+  // ---------- From the reading to the brief ----------
+  // The drone leaves the page and rises; the filing falls away behind it; every finding it marked flies to it as
+  // a point of light in the finding's colour and takes its place in a column, while the count climbs; the column
+  // becomes the brief and the drone parks in the corner. fast (Skip, reduced motion) goes straight to the last frame.
+  var out = null, T_RISE = 0.9, T_FLY = 0.75, T_SHOW = 2.7, T_PARK = 0.9;
+  function ease(x) { x = Math.max(0, Math.min(1, x)); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
+  function finish(fast) {
+    var sp = spider, n = marks.length, cy = cam.y + Math.min(H * 0.24, 360), gap = Math.min(26, (H - (cy - cam.y) - 300) / Math.max(1, n));
+    out = { x0: sp.x, y0: sp.y, cx: FW / 2, cy: cy, k: 1, n: 0, shown: false, top: cam.y, motes: marks.map(function (m, i) {
+      var r = m.rects[0];
+      return { f: m.f, x0: r.x + r.w / 2, y0: Math.max(cam.y - 80, Math.min(cam.y + H + 80, r.y + r.h / 2)), x1: FW / 2 - 250, y1: cy + 250 + i * gap,
+        w: 200 + ((i * 97) % 300), t0: 0.45 + (n > 1 ? i / (n - 1) : 0) * 1.0, seen: r.y > cam.y + PB && r.y < cam.y + H };
+    }) };
+    world.style.transformOrigin = "540px " + (cam.y + H / 2).toFixed(0) + "px";
+    frame.classList.add("out");
+    state = "outro"; timer = fast ? T_SHOW + T_PARK : 0; sp.v = 0;
+    if (fast) outro();
+  }
+  function outro() {
+    var sp = spider, o = out, t = timer, e = ease(t / T_RISE);
+    sp.x = o.x0 + (o.cx - o.x0) * e; sp.y = o.y0 + (o.cy - o.y0) * e;
+    o.n = o.motes.filter(function (m) { return t >= m.t0 + T_FLY; }).length;
+    if (t >= T_SHOW) {
+      if (!o.shown) { o.shown = true; showEnd(); }
+      var p = ease((t - T_SHOW) / T_PARK);
+      sp.x = o.cx + (FW - 120 - o.cx) * p; sp.y = o.cy + (o.top + 190 - o.cy) * p; o.k = 1 - 0.5 * p;
+      if (t >= T_SHOW + T_PARK) state = "rest";
+    }
+  }
+  function drawOutro(now) {
+    var o = out, t = timer, fade = 1 - Math.min(1, Math.max(0, (t - T_SHOW) / 0.5));
+    ctx.save(); ctx.translate(0, -cam.y);
+    // The marks on the page go out as their lights leave them.
+    o.motes.forEach(function (m, i) {
+      var a = 1 - Math.min(1, t / m.t0), mk = marks[i];
+      if (a <= 0 || !m.seen) return;
+      mk.rects.forEach(function (r) { ctx.fillStyle = rgba(frgb(m.f), 0.46 * a); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); });
+    });
+    // The column: each light lands at the head of its row and the row draws itself out.
+    o.motes.forEach(function (m) {
+      var u = (t - m.t0) / T_FLY, c = frgb(m.f);
+      if (u <= 0) return;
+      if (u < 1) {
+        var q = ease(u), mx = (m.x0 + o.cx) / 2 + (m.x0 < o.cx ? -120 : 120), my = Math.min(m.y0, o.cy) - 60;
+        var x = (1 - q) * (1 - q) * m.x0 + 2 * (1 - q) * q * mx + q * q * m.x1, y = (1 - q) * (1 - q) * m.y0 + 2 * (1 - q) * q * my + q * q * m.y1;
+        var g = ctx.createRadialGradient(x, y, 0, x, y, 26); g.addColorStop(0, rgba(c, 0.9)); g.addColorStop(1, rgba(c, 0));
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, 26, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(x, y, 3.5, 0, Math.PI * 2); ctx.fill();
+      } else {
+        var grow = Math.min(1, (u - 1) / 0.5), w = m.w * (1 - Math.pow(1 - grow, 3));
+        ctx.globalAlpha = fade;
+        ctx.fillStyle = rgba(c, 1); ctx.beginPath(); ctx.arc(m.x1, m.y1, 5, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = rgba(c, 0.55); ctx.fillRect(m.x1 + 16, m.y1 - 3, w, 6);
+        ctx.globalAlpha = 1;
+      }
+    });
+    // The count, under the drone.
+    if (t > 0.4 && fade > 0) {
+      ctx.globalAlpha = Math.min(1, (t - 0.4) / 0.4) * fade; ctx.textAlign = "center";
+      ctx.fillStyle = "#f2f3f3"; ctx.font = "800 64px Inter, sans-serif"; ctx.fillText(String(o.n), o.cx, o.cy + 196);
+      ctx.fillStyle = "#a3a8aa"; ctx.font = "600 13px Inter, sans-serif"; ctx.fillText(o.n === 1 ? "F I N D I N G" : "F I N D I N G S", o.cx, o.cy + 222);
+      ctx.globalAlpha = 1; ctx.textAlign = "left";
+    }
+    var ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 4, cf = ct - Math.floor(ct), ca = TONE_RGB[TONES[ci]], cb = TONE_RGB[TONES[(ci + 1) % 4]];
+    var cc = [ca[0] + (cb[0] - ca[0]) * cf | 0, ca[1] + (cb[1] - ca[1]) * cf | 0, ca[2] + (cb[2] - ca[2]) * cf | 0];
+    window.CrawlerBugs[BUG](ctx, spider, now, { S: S * BS * o.k, cc: cc, state: state, live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol });
+    ctx.restore();
+  }
+
   function showEnd() {
-    state = "end";
     var d = doc, fs = choosePlan(d), name = docName(d);
     var by = {}; fs.forEach(function (f) { (by[f.category] = by[f.category] || []).push(f); });
     $("endN").textContent = fs.length;
@@ -722,6 +793,7 @@
     $("briefLede").textContent = fs.length + (fs.length === 1 ? " finding" : " findings") + " from the " + (d.kind === "fund" ? "holdings report" : "filing") +
       " in the subjects you chose, " + subj.join(", ") + ", in the order the " + (d.kind === "fund" ? "report" : "filing") + " gives them.";
     var body = $("briefBody"); body.innerHTML = "";
+    (d.brief || []).forEach(function (x) { var p = document.createElement("p"); p.className = "cr-brief__p"; p.textContent = x; body.appendChild(p); });
     CATS.forEach(function (c) {
       if (!by[c]) return;
       var sec = document.createElement("section"); sec.className = "cr-cat"; sec.style.setProperty("--c", CAT_COL[c]);
@@ -737,12 +809,15 @@
     });
     $("briefSource").textContent = "Source: SEC EDGAR, accession " + d.accession + ", filed " + fmtDate(d.filed) + ".";
     $("brief").hidden = false; $("brief").scrollTop = 0;
+    // Each line of the brief comes in after the one above it.
+    Array.prototype.forEach.call(document.querySelectorAll(".cr-brief__in > *, #briefBody > *, .cr-card"), function (el, i) { el.style.setProperty("--i", Math.min(i, 40)); });
+    $("brief").classList.add("in");
   }
   $("btnRead").addEventListener("click", function () { $("briefSec").scrollIntoView({ behavior: REDUCED ? "auto" : "smooth" }); });
   $("briefBody").addEventListener("click", function (e) {
     var b = e.target.closest("[data-go]"); if (!b) return;
     var f = doc.findings[+b.dataset.go], r = phraseRects(f)[0];
-    $("brief").hidden = true;
+    $("brief").hidden = true; out = null; frame.classList.remove("out");
     if (r) { cam.y = Math.max(0, r.y - (PB + (H - PB) * 0.35)); cam.v = 0; world.style.transform = "translate3d(0," + (-cam.y) + "px,0)"; spider.x = r.x + 80; spider.y = r.y + 90; }
     state = "look";
   });
@@ -793,7 +868,7 @@
   $("coBtn").addEventListener("click", openSetup);
   $("btnSetup2").addEventListener("click", openSetup);
   [$("btnReplay"), $("btnReplay2"), $("btnReplay3")].forEach(function (b) { b.addEventListener("click", function () { if (doc) start(); }); });
-  $("btnSkip").addEventListener("click", function () { if (!doc) return; flights.forEach(function (F) { addRow(F.f); }); flights = []; showEnd(); });
+  $("btnSkip").addEventListener("click", function () { if (!doc) return; flights.forEach(function (F) { addRow(F.f); }); flights = []; if (!out) finish(true); });
   function go() { $("setup").hidden = true; saveProfile(profile); open(profile.t); }
 
   function open(t) {
