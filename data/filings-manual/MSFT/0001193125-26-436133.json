@@ -1,31 +1,262 @@
 {
   "findings": [
-    {"value": "$92,279M", "label": "Q1 FY2027 revenue (quarter to 30 Sep 2026), against $77,673M a year earlier", "category": "capital", "phrase": "Total revenue 92,279 77,673", "page": 3, "section": "I.1", "kind": "pos"},
-    {"value": "$4.92", "label": "Diluted earnings per share for the quarter, against $3.72 a year earlier", "category": "capital", "phrase": "Diluted 4.92 3.72", "page": 3, "section": "I.1", "kind": "pos"},
-    {"value": "+32%", "label": "Net income rise to $36,629M on the same quarter a year earlier", "category": "capital", "phrase": "Net income 36,629 27,747 32%", "page": 32, "section": "I.2", "kind": "pos"},
-    {"value": "$58.0B", "label": "Cash from operations in the quarter, up $12.9B on a year earlier", "category": "capital", "phrase": "Cash from operations increased $12.9 billion to $58.0 billion", "page": 37, "section": "I.2", "kind": "pos"},
-    {"value": "$39,367M", "label": "Additions to property and equipment in the quarter, against $19,394M a year earlier", "category": "capital", "phrase": "Additions to property and equipment (39,367 (19,394", "page": 6, "section": "I.1", "kind": "neutral"},
-    {"value": "$64.5B", "label": "Cash and short-term investments at 30 Sep 2026, down from $76.8B in June", "category": "capital", "phrase": "short-term investments totaled $64.5 billion and $76.8 billion", "page": 37, "section": "I.2", "kind": "neutral"},
-    {"value": "$37.7B", "label": "Left in the $60.0B share repurchase program at 30 Sep 2026", "category": "capital", "phrase": "$37.7 billion remained of this $60.0 billion share repurchase program", "page": 23, "section": "I.1", "kind": "neutral"},
-    {"value": "+73%", "label": "Rise in commercial remaining performance obligation, to $677B", "category": "capital", "phrase": "Commercial remaining performance obligation increased 73% to $677 billion.", "page": 28, "section": "I.2", "kind": "pos"},
-    {"value": "$28.9B", "label": "Extra tax the IRS seeks for 2004 to 2013, plus penalties and interest", "category": "risk", "phrase": "the IRS is seeking an additional tax payment of $28.9 billion", "page": 21, "section": "I.1", "kind": "neg"},
-    {"value": "$582M", "label": "Aggregate legal liabilities accrued at 30 Sep 2026", "category": "risk", "phrase": "we accrued aggregate legal liabilities of $582 million", "page": 23, "section": "I.1", "kind": "neg"},
-    {"value": "GDPR", "label": "Irish regulator fined LinkedIn over targeted advertising; appeal under way", "category": "risk", "phrase": "provided LinkedIn with a final decision alleging GDPR violations", "page": 23, "section": "I.1", "kind": "neg"},
-    {"value": "$14,451M", "label": "Hit to earnings from a 10% fall in foreign exchange rates, per sensitivity table", "category": "risk", "phrase": "Foreign currency – Revenue 10% decrease in foreign exchange rates", "page": 42, "section": "I.3", "kind": "neg"},
-    {"value": "$364.6B", "label": "Leases not yet commenced, mainly datacenters, starting FY2027 to FY2034", "category": "tech", "phrase": "that had not yet commenced of $364.6 billion", "page": 22, "section": "I.1", "kind": "neutral"},
-    {"value": "$244,840M", "label": "Servers, network equipment and software at cost, up from $215,874M in June", "category": "tech", "phrase": "Servers, network equipment, and software 244,840 215,874", "page": 18, "section": "I.1", "kind": "neutral"},
-    {"value": "$35.7B", "label": "Receivables tied to buying server components, up from $27.8B in June", "category": "tech", "phrase": "facilitate the purchase of server components was $35.7 billion", "page": 10, "section": "I.1", "kind": "neutral"},
-    {"value": "24%", "label": "Microsoft's approximate as-converted interest in OpenAI", "category": "stakes", "phrase": "an approximate 24% interest on an as-converted basis", "page": 9, "section": "I.1", "kind": "neutral"},
-    {"value": "$10.0B", "label": "Quarterly revenue from commercial arrangements with OpenAI", "category": "stakes", "phrase": "inclusive of revenue-sharing payments, of $10.0 billion", "page": 9, "section": "I.1", "kind": "pos"},
-    {"value": "$13.0B", "label": "Total funding committed to OpenAI, of which $12.0B funded", "category": "stakes", "phrase": "We have made total funding commitments of $13.0 billion", "page": 9, "section": "I.1", "kind": "neutral"},
-    {"value": "$272M", "label": "Net gains from OpenAI investments in the quarter, after $4.1B of losses a year earlier", "category": "stakes", "phrase": "included $272 million of net gains and $4.1 billion", "page": 11, "section": "I.1", "kind": "pos"},
-    {"value": "+48%", "label": "Azure revenue growth in the quarter, up $10.8B", "category": "products", "phrase": "Azure revenue increased $10.8 billion or 48%", "page": 33, "section": "I.2", "kind": "pos"},
-    {"value": "+25%", "label": "Agents and Infra segment revenue growth, to $76,795M", "category": "products", "phrase": "Revenue 76,795 61,672 25%", "page": 33, "section": "I.2", "kind": "pos"},
-    {"value": "−22%", "label": "Windows OEM and devices revenue change in the quarter", "category": "products", "phrase": "Windows OEM and devices revenue decreased 22%.", "page": 28, "section": "I.2", "kind": "neg"},
-    {"value": "−14%", "label": "XBOX hardware revenue change, on fewer consoles sold", "category": "products", "phrase": "XBOX hardware revenue declined 14%", "page": 34, "section": "I.2", "kind": "neg"},
-    {"value": "hyperscalers", "label": "AI offerings compete with hyperscalers, open-source and frontier model providers", "category": "rivals", "phrase": "Our AI offerings compete with AI products from hyperscalers", "page": 44, "section": "II.1A", "kind": "neutral"}
+    {
+      "value": "$92,279M",
+      "label": "Q1 FY2027 revenue (quarter to 30 Sep 2026), against $77,673M a year earlier",
+      "category": "capital",
+      "phrase": "Total revenue 92,279 77,673",
+      "page": 3,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.92",
+      "label": "Diluted earnings per share for the quarter, against $3.72 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted 4.92 3.72",
+      "page": 3,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+32%",
+      "label": "Net income rise to $36,629M on the same quarter a year earlier",
+      "category": "capital",
+      "phrase": "Net income 36,629 27,747 32%",
+      "page": 32,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$58.0B",
+      "label": "Cash from operations in the quarter, up $12.9B on a year earlier",
+      "category": "capital",
+      "phrase": "Cash from operations increased $12.9 billion to $58.0 billion",
+      "page": 37,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$39,367M",
+      "label": "Additions to property and equipment in the quarter, against $19,394M a year earlier",
+      "category": "capital",
+      "phrase": "Additions to property and equipment (39,367 (19,394",
+      "page": 6,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$64.5B",
+      "label": "Cash and short-term investments at 30 Sep 2026, down from $76.8B in June",
+      "category": "capital",
+      "phrase": "short-term investments totaled $64.5 billion and $76.8 billion",
+      "page": 37,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$37.7B",
+      "label": "Left in the $60.0B share repurchase program at 30 Sep 2026",
+      "category": "capital",
+      "phrase": "$37.7 billion remained of this $60.0 billion share repurchase program",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+73%",
+      "label": "Rise in commercial remaining performance obligation, to $677B",
+      "category": "capital",
+      "phrase": "Commercial remaining performance obligation increased 73% to $677 billion.",
+      "page": 28,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$28.9B",
+      "label": "Extra tax the IRS seeks for 2004 to 2013, plus penalties and interest",
+      "category": "risk",
+      "phrase": "the IRS is seeking an additional tax payment of $28.9 billion",
+      "page": 21,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$582M",
+      "label": "Aggregate legal liabilities accrued at 30 Sep 2026",
+      "category": "risk",
+      "phrase": "we accrued aggregate legal liabilities of $582 million",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "GDPR",
+      "label": "Irish regulator fined LinkedIn over targeted advertising; appeal under way",
+      "category": "risk",
+      "phrase": "provided LinkedIn with a final decision alleging GDPR violations",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$14,451M",
+      "label": "Hit to earnings from a 10% fall in foreign exchange rates, per sensitivity table",
+      "category": "risk",
+      "phrase": "Foreign currency – Revenue 10% decrease in foreign exchange rates",
+      "page": 42,
+      "section": "I.3",
+      "kind": "neg"
+    },
+    {
+      "value": "$364.6B",
+      "label": "Leases not yet commenced, mainly datacenters, starting FY2027 to FY2034",
+      "category": "tech",
+      "phrase": "that had not yet commenced of $364.6 billion",
+      "page": 22,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$244,840M",
+      "label": "Servers, network equipment and software at cost, up from $215,874M in June",
+      "category": "tech",
+      "phrase": "Servers, network equipment, and software 244,840 215,874",
+      "page": 18,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$35.7B",
+      "label": "Receivables tied to buying server components, up from $27.8B in June",
+      "category": "tech",
+      "phrase": "facilitate the purchase of server components was $35.7 billion",
+      "page": 10,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "24%",
+      "label": "Microsoft's approximate as-converted interest in OpenAI",
+      "category": "stakes",
+      "phrase": "an approximate 24% interest on an as-converted basis",
+      "page": 9,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$10.0B",
+      "label": "Quarterly revenue from commercial arrangements with OpenAI",
+      "category": "stakes",
+      "phrase": "inclusive of revenue-sharing payments, of $10.0 billion",
+      "page": 9,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$13.0B",
+      "label": "Total funding committed to OpenAI, of which $12.0B funded",
+      "category": "stakes",
+      "phrase": "We have made total funding commitments of $13.0 billion",
+      "page": 9,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$272M",
+      "label": "Net gains from OpenAI investments in the quarter, after $4.1B of losses a year earlier",
+      "category": "stakes",
+      "phrase": "included $272 million of net gains and $4.1 billion",
+      "page": 11,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+48%",
+      "label": "Azure revenue growth in the quarter, up $10.8B",
+      "category": "products",
+      "phrase": "Azure revenue increased $10.8 billion or 48%",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+25%",
+      "label": "Agents and Infra segment revenue growth, to $76,795M",
+      "category": "products",
+      "phrase": "Revenue 76,795 61,672 25%",
+      "page": 33,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−22%",
+      "label": "Windows OEM and devices revenue change in the quarter",
+      "category": "products",
+      "phrase": "Windows OEM and devices revenue decreased 22%.",
+      "page": 28,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "−14%",
+      "label": "XBOX hardware revenue change, on fewer consoles sold",
+      "category": "products",
+      "phrase": "XBOX hardware revenue declined 14%",
+      "page": 34,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "hyperscalers",
+      "label": "AI offerings compete with hyperscalers, open-source and frontier model providers",
+      "category": "rivals",
+      "phrase": "Our AI offerings compete with AI products from hyperscalers",
+      "page": 44,
+      "section": "II.1A",
+      "kind": "neutral"
+    }
   ],
   "competitors": [],
-  "products": ["Azure", "Microsoft 365", "Microsoft 365 Copilot", "GitHub Copilot", "Agent 365", "Security Copilot", "Foundry", "SQL Server", "Windows Server", "Visual Studio", "System Center", "Dynamics 365", "Power Apps", "Power Automate", "LinkedIn Talent Solutions", "Bing", "Microsoft Edge", "MSN", "XBOX Game Pass", "XBOX Cloud Gaming", "Surface", "Office 365", "Exchange Server", "GitHub", "Windows"],
-  "technologies": ["GPU infrastructure-as-a-service", "graphics processing units", "agentic computing", "agentic AI", "AI agents", "multi-model system", "open-source software", "Inline XBRL"]
+  "products": [
+    "Azure",
+    "Microsoft 365",
+    "Microsoft 365 Copilot",
+    "GitHub Copilot",
+    "Agent 365",
+    "Security Copilot",
+    "Foundry",
+    "SQL Server",
+    "Windows Server",
+    "Visual Studio",
+    "System Center",
+    "Dynamics 365",
+    "Power Apps",
+    "Power Automate",
+    "LinkedIn Talent Solutions",
+    "Bing",
+    "Microsoft Edge",
+    "MSN",
+    "XBOX Game Pass",
+    "XBOX Cloud Gaming",
+    "Surface",
+    "Office 365",
+    "Exchange Server",
+    "GitHub",
+    "Windows"
+  ],
+  "technologies": [
+    "GPU infrastructure-as-a-service",
+    "graphics processing units",
+    "agentic computing",
+    "agentic AI",
+    "AI agents",
+    "multi-model system",
+    "open-source software",
+    "Inline XBRL"
+  ],
+  "brief": [
+    "Microsoft's revenue for the quarter to 30 Sep 2026 was $92,279M, against $77,673M, with net income up 32% to $36,629M. Azure revenue grew 48%, while Windows OEM and devices fell 22%.",
+    "Additions to property and equipment doubled to $39,367M, and leases not yet commenced reached $364.6B, mainly datacenters. Revenue from OpenAI arrangements was $10.0B in the quarter, and Microsoft's interest in OpenAI stands at about 24%."
+  ]
 }

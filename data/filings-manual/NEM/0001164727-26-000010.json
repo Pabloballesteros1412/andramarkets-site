@@ -1,32 +1,247 @@
 {
   "findings": [
-    {"value": "$22,669M", "label": "Sales in 2025, up from $18,682M in 2024", "category": "capital", "phrase": "Sales 22,669 18,682 11,812", "page": 2, "section": "", "kind": "pos"},
-    {"value": "$7,299M", "label": "Free cash flow in 2025, against $2,916M in 2024", "category": "capital", "phrase": "Free cash flow (2) 7,299 2,916 88", "page": 2, "section": "", "kind": "pos"},
-    {"value": "+55%", "label": "Rise in Adjusted EBITDA from the prior year", "category": "capital", "phrase": "an increase of 55% from the prior year", "page": 5, "section": "", "kind": "pos"},
-    {"value": "$7.6B", "label": "Consolidated cash at year end 2025", "category": "capital", "phrase": "Ended the year with $7.6 billion of consolidated cash", "page": 5, "section": "", "kind": "pos"},
-    {"value": "$3.4B", "label": "Senior notes redeemed during 2025", "category": "capital", "phrase": "redeemed $3.4 billion of senior notes", "page": 5, "section": "", "kind": "neutral"},
-    {"value": "$3B", "label": "Additional stock repurchase program authorized by the Board", "category": "capital", "phrase": "authorized an additional $3 billion stock repurchase program", "page": 100, "section": "6", "kind": "pos"},
-    {"value": "$11,647M", "label": "Total liquidity at year end 2025, against $7,664M a year earlier", "category": "capital", "phrase": "Total liquidity 11,647 7,664", "page": 100, "section": "6", "kind": "pos"},
-    {"value": "$4,596M", "label": "Income and mining tax expense in 2025", "category": "capital", "phrase": "Income and mining tax benefit (expense) (Note 10) (4,596) (1,397) (526)", "page": 128, "section": "8", "kind": "neg"},
-    {"value": "5,530", "label": "Thousand ounces of attributable gold produced in 2025, down from 6,545", "category": "products", "phrase": "Produced 5,530 6,545 5,401", "page": 3, "section": "", "kind": "neg"},
-    {"value": "$3,498", "label": "Average realized gold price per ounce in 2025", "category": "products", "phrase": "Gold (per ounce) 3,498 2,408 1,954", "page": 3, "section": "", "kind": "pos"},
-    {"value": "118.2M oz", "label": "Attributable proven and probable gold reserves", "category": "products", "phrase": "attributable proven and probable gold reserves of 118.2 million ounces", "page": 6, "section": "1", "kind": "neutral"},
-    {"value": "85%", "label": "Share of 2025 Sales attributable to gold", "category": "products", "phrase": "85%, 85% and 89%, respectively, of our Sales were attributable to gold", "page": 7, "section": "1", "kind": "neutral"},
-    {"value": "5%", "label": "Approximate share of world gold production as the top producer", "category": "rivals", "phrase": "We currently rank as the top gold producer with approximately 5%", "page": 9, "section": "1", "kind": "pos"},
-    {"value": "25%", "label": "Share of world gold production held by the top 10 producers", "category": "rivals", "phrase": "The top 10 producers of gold comprise approximately 25%", "page": 9, "section": "1", "kind": "neutral"},
-    {"value": "38.5%", "label": "Proportionate interest in Nevada Gold Mines", "category": "stakes", "phrase": "its 38.5% proportionate interest in Nevada Gold Mines", "page": 6, "section": "1", "kind": "neutral"},
-    {"value": "Barrick", "label": "Notice of default sent to the Nevada Gold Mines partner", "category": "stakes", "phrase": "we sent Barrick a notice of default", "page": 23, "section": "1A", "kind": "neg"},
-    {"value": "32%", "label": "Interest held in Lundin Gold", "category": "stakes", "phrase": "holds a 32% interest", "page": 4, "section": "", "kind": "neutral"},
-    {"value": "$6,404M", "label": "Carrying value of the investment in Lundin Gold", "category": "stakes", "phrase": "investment in Lundin Gold was $6,404", "page": 175, "section": "8", "kind": "neutral"},
-    {"value": "70%", "label": "Interest held in the Red Chris operation", "category": "stakes", "phrase": "We hold a 70% interest in the Red Chris operation", "page": 43, "section": "1A", "kind": "neutral"},
-    {"value": "$350M", "label": "Royalty payments alleged in a lawsuit over a royalty interest", "category": "risk", "phrase": "$350 in alleged royalty payments", "page": 184, "section": "8", "kind": "neg"},
-    {"value": "$9,894M", "label": "Remediation and reclamation liabilities", "category": "risk", "phrase": "Remediation and reclamation liabilities (3) 9,894 922 8,972", "page": 104, "section": "6", "kind": "neg"},
-    {"value": "59%", "label": "Share of Costs applicable to sales paid in non-US dollar currencies", "category": "risk", "phrase": "approximately 59% of Costs applicable to sales were paid", "page": 98, "section": "6", "kind": "neutral"},
-    {"value": "41", "label": "Autonomous haulage trucks in production at Boddington", "category": "tech", "phrase": "a fleet of 41 production autonomous haulage trucks", "page": 56, "section": "2", "kind": "neutral"},
-    {"value": "15-year", "label": "Term of the Cadia renewable power purchase agreement", "category": "tech", "phrase": "The Cadia PPA is a 15-year renewable power purchase agreement", "page": 173, "section": "8", "kind": "neutral"},
-    {"value": "1,460 meter", "label": "Depth of the Tanami Expansion 2 hoisting shaft", "category": "tech", "phrase": "1,460 meter hoisting shaft", "page": 5, "section": "", "kind": "neutral"}
+    {
+      "value": "$22,669M",
+      "label": "Sales in 2025, up from $18,682M in 2024",
+      "category": "capital",
+      "phrase": "Sales 22,669 18,682 11,812",
+      "page": 2,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$7,299M",
+      "label": "Free cash flow in 2025, against $2,916M in 2024",
+      "category": "capital",
+      "phrase": "Free cash flow (2) 7,299 2,916 88",
+      "page": 2,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "+55%",
+      "label": "Rise in Adjusted EBITDA from the prior year",
+      "category": "capital",
+      "phrase": "an increase of 55% from the prior year",
+      "page": 5,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.6B",
+      "label": "Consolidated cash at year end 2025",
+      "category": "capital",
+      "phrase": "Ended the year with $7.6 billion of consolidated cash",
+      "page": 5,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.4B",
+      "label": "Senior notes redeemed during 2025",
+      "category": "capital",
+      "phrase": "redeemed $3.4 billion of senior notes",
+      "page": 5,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3B",
+      "label": "Additional stock repurchase program authorized by the Board",
+      "category": "capital",
+      "phrase": "authorized an additional $3 billion stock repurchase program",
+      "page": 100,
+      "section": "6",
+      "kind": "pos"
+    },
+    {
+      "value": "$11,647M",
+      "label": "Total liquidity at year end 2025, against $7,664M a year earlier",
+      "category": "capital",
+      "phrase": "Total liquidity 11,647 7,664",
+      "page": 100,
+      "section": "6",
+      "kind": "pos"
+    },
+    {
+      "value": "$4,596M",
+      "label": "Income and mining tax expense in 2025",
+      "category": "capital",
+      "phrase": "Income and mining tax benefit (expense) (Note 10) (4,596) (1,397) (526)",
+      "page": 128,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "5,530",
+      "label": "Thousand ounces of attributable gold produced in 2025, down from 6,545",
+      "category": "products",
+      "phrase": "Produced 5,530 6,545 5,401",
+      "page": 3,
+      "section": "",
+      "kind": "neg"
+    },
+    {
+      "value": "$3,498",
+      "label": "Average realized gold price per ounce in 2025",
+      "category": "products",
+      "phrase": "Gold (per ounce) 3,498 2,408 1,954",
+      "page": 3,
+      "section": "",
+      "kind": "pos"
+    },
+    {
+      "value": "118.2M oz",
+      "label": "Attributable proven and probable gold reserves",
+      "category": "products",
+      "phrase": "attributable proven and probable gold reserves of 118.2 million ounces",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "85%",
+      "label": "Share of 2025 Sales attributable to gold",
+      "category": "products",
+      "phrase": "85%, 85% and 89%, respectively, of our Sales were attributable to gold",
+      "page": 7,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "5%",
+      "label": "Approximate share of world gold production as the top producer",
+      "category": "rivals",
+      "phrase": "We currently rank as the top gold producer with approximately 5%",
+      "page": 9,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "25%",
+      "label": "Share of world gold production held by the top 10 producers",
+      "category": "rivals",
+      "phrase": "The top 10 producers of gold comprise approximately 25%",
+      "page": 9,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "38.5%",
+      "label": "Proportionate interest in Nevada Gold Mines",
+      "category": "stakes",
+      "phrase": "its 38.5% proportionate interest in Nevada Gold Mines",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Barrick",
+      "label": "Notice of default sent to the Nevada Gold Mines partner",
+      "category": "stakes",
+      "phrase": "we sent Barrick a notice of default",
+      "page": 23,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "32%",
+      "label": "Interest held in Lundin Gold",
+      "category": "stakes",
+      "phrase": "holds a 32% interest",
+      "page": 4,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$6,404M",
+      "label": "Carrying value of the investment in Lundin Gold",
+      "category": "stakes",
+      "phrase": "investment in Lundin Gold was $6,404",
+      "page": 175,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "70%",
+      "label": "Interest held in the Red Chris operation",
+      "category": "stakes",
+      "phrase": "We hold a 70% interest in the Red Chris operation",
+      "page": 43,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "$350M",
+      "label": "Royalty payments alleged in a lawsuit over a royalty interest",
+      "category": "risk",
+      "phrase": "$350 in alleged royalty payments",
+      "page": 184,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$9,894M",
+      "label": "Remediation and reclamation liabilities",
+      "category": "risk",
+      "phrase": "Remediation and reclamation liabilities (3) 9,894 922 8,972",
+      "page": 104,
+      "section": "6",
+      "kind": "neg"
+    },
+    {
+      "value": "59%",
+      "label": "Share of Costs applicable to sales paid in non-US dollar currencies",
+      "category": "risk",
+      "phrase": "approximately 59% of Costs applicable to sales were paid",
+      "page": 98,
+      "section": "6",
+      "kind": "neutral"
+    },
+    {
+      "value": "41",
+      "label": "Autonomous haulage trucks in production at Boddington",
+      "category": "tech",
+      "phrase": "a fleet of 41 production autonomous haulage trucks",
+      "page": 56,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "15-year",
+      "label": "Term of the Cadia renewable power purchase agreement",
+      "category": "tech",
+      "phrase": "The Cadia PPA is a 15-year renewable power purchase agreement",
+      "page": 173,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "1,460 meter",
+      "label": "Depth of the Tanami Expansion 2 hoisting shaft",
+      "category": "tech",
+      "phrase": "1,460 meter hoisting shaft",
+      "page": 5,
+      "section": "",
+      "kind": "neutral"
+    }
   ],
   "competitors": [],
-  "products": ["Gold", "Copper", "Silver", "Lead", "Zinc", "Molybdenum"],
-  "technologies": ["Autonomous Haulage System", "heap leaching", "deep-sea tailings placement"]
+  "products": [
+    "Gold",
+    "Copper",
+    "Silver",
+    "Lead",
+    "Zinc",
+    "Molybdenum"
+  ],
+  "technologies": [
+    "Autonomous Haulage System",
+    "heap leaching",
+    "deep-sea tailings placement"
+  ],
+  "brief": [
+    "Newmont's 2025 sales were $22,669M, up from $18,682M, and free cash flow rose to $7,299M from $2,916M, at an average realized gold price of $3,498 per ounce. Attributable gold production fell to 5,530 thousand ounces from 6,545.",
+    "The company redeemed $3.4B of senior notes and authorized a further $3B of buybacks. It sent a notice of default to Barrick, its partner in Nevada Gold Mines, and carries $9,894M of remediation and reclamation liabilities."
+  ]
 }

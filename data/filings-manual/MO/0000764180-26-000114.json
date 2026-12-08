@@ -1,29 +1,254 @@
-{"findings": [
-{"value": "$6,132M", "label": "Q3 2026 net revenues, up from $6,072M a year earlier", "category": "capital", "phrase": "Net revenues 17,671 17,433 6,132 6,072", "page": 5, "section": "I.1", "kind": "pos"},
-{"value": "$1.51", "label": "Q3 2026 basic and diluted EPS, versus $1.41 a year earlier", "category": "capital", "phrase": "Basic and diluted earnings per share 4.18 3.45 1.51 1.41", "page": 5, "section": "I.1", "kind": "pos"},
-{"value": "+20.1%", "label": "Nine-month net earnings rose to $6,999M, partly as 2025 had an impairment", "category": "capital", "phrase": "increased $1,169 million (20.1%), due primarily to higher operating income", "page": 40, "section": "I.1", "kind": "pos"},
-{"value": "$6,151M", "label": "Operating cash flow, first nine months of 2026 ($6,019M a year earlier)", "category": "capital", "phrase": "net cash provided by operating activities was $6,151 million", "page": 58, "section": "I.1", "kind": "pos"},
-{"value": "$259M", "label": "Capital expenditures, first nine months of 2026, up from $124M", "category": "capital", "phrase": "Capital expenditures (259) (124)", "page": 9, "section": "I.1", "kind": "neutral"},
-{"value": "+4.7%", "label": "Quarterly dividend raised to $1.11 a share in August 2026", "category": "capital", "phrase": "approved a 4.7% increase in the quarterly dividend rate", "page": 30, "section": "I.1", "kind": "pos"},
-{"value": "$24.1B", "label": "Total long-term debt at Sep 30, 2026, down from $25.7B at year end", "category": "capital", "phrase": "our total long-term debt was $24.1 billion", "page": 57, "section": "I.1", "kind": "neutral"},
-{"value": "39.5%", "label": "Marlboro share of the US cigarette category in Q3, down 1.0 point", "category": "products", "phrase": "Marlboro’s retail share of the total cigarette category was 39.5%", "page": 53, "section": "I.1", "kind": "neg"},
-{"value": "+13.3%", "label": "on! nicotine pouch can shipments, Q3 2026 versus Q3 2025", "category": "products", "phrase": "on! 143.9 133.6 7.7 47.8 42.2 13.3", "page": 55, "section": "I.1", "kind": "pos"},
-{"value": "−10.1%", "label": "Copenhagen can shipments, Q3 2026 versus Q3 2025", "category": "products", "phrase": "Copenhagen 245.6 274.4 (10.5) 79.8 88.8 (10.1)", "page": 55, "section": "I.1", "kind": "neg"},
-{"value": "61.2%", "label": "Nicotine pouches' share of the US oral tobacco category in Q3 2026", "category": "products", "phrase": "The U.S. nicotine pouch category grew to 61.2%", "page": 56, "section": "I.1", "kind": "neutral"},
-{"value": "MGOs", "label": "FDA authorized on! pouches in three more flavors in August 2026", "category": "products", "phrase": "the FDA issued MGOs with respect to on! oral nicotine pouches", "page": 44, "section": "I.1", "kind": "pos"},
-{"value": "$50M", "label": "Lipp Engle verdict against PM USA, Sep 2026 ($38M its share); appeal planned", "category": "risk", "phrase": "Lipp September 2026 PM USA Miami-Dade $50 million", "page": 25, "section": "I.1", "kind": "neg"},
-{"value": "282", "label": "Individual smoking and health cases pending, up from 181 a year earlier", "category": "risk", "phrase": "Individual Smoking and Health Cases (1) 282 181 178", "page": 23, "section": "I.1", "kind": "neg"},
-{"value": "ITC", "label": "ITC order bars import and sale of NJOY ACE in the US over JUUL patents", "category": "risk", "phrase": "issued an exclusion order and cease-and-desist orders prohibiting the importation", "page": 28, "section": "I.1", "kind": "neg"},
-{"value": "$150M", "label": "E-vapor goodwill charge a 1% higher discount rate would have caused", "category": "risk", "phrase": "would have resulted in a goodwill impairment charge of approximately $150 million", "page": 36, "section": "I.1", "kind": "neg"},
-{"value": "5.25%", "label": "Court-ordered royalty R.J. Reynolds owes on infringing e-vapor sales", "category": "rivals", "phrase": "the court ordered R.J. Reynolds to pay ALCS a 5.25% royalty", "page": 29, "section": "I.1", "kind": "pos"},
-{"value": "JUUL", "label": "NJOY's patent suit against rival JUUL; trial set for June 2027", "category": "rivals", "phrase": "NJOY filed a complaint against JUUL", "page": 28, "section": "I.1", "kind": "neutral"},
-{"value": "34.1%", "label": "Discount brands' share of US cigarettes in Q3, up 2.0 points", "category": "rivals", "phrase": "Total cigarettes industry discount category retail share was 34.1%", "page": 53, "section": "I.1", "kind": "neg"},
-{"value": "8.1%", "label": "Altria's ownership interest in brewer AB InBev at Sep 30, 2026", "category": "stakes", "phrase": "we had an approximate 8.1% ownership interest in ABI", "page": 13, "section": "I.1", "kind": "neutral"},
-{"value": "42.6%", "label": "Altria's ownership interest in cannabinoid company Cronos", "category": "stakes", "phrase": "we had an approximate 42.6% ownership interest in Cronos", "page": 13, "section": "I.1", "kind": "neutral"},
-{"value": "75%", "label": "Stake in Horizon, heated tobacco joint venture with Japan Tobacco", "category": "stakes", "phrase": "we owned a 75% economic interest in Horizon Innovations LLC", "page": 10, "section": "I.1", "kind": "neutral"},
-{"value": "$180M", "label": "Expected cost of moving USSTC's Nashville plant to Hopkinsville, Kentucky", "category": "tech", "phrase": "USSTC Facilities Consolidation to be approximately $180 million", "page": 12, "section": "I.1", "kind": "neg"},
-{"value": "ONE", "label": "Nicotine for smoke-free products comes from tobacco grown in one country", "category": "tech", "phrase": "extracted from tobacco produced in one country", "page": 50, "section": "I.1", "kind": "neg"}
-],
-"competitors": ["R.J. Reynolds", "JUUL", "ITG Brands, LLC"],
-"products": ["Marlboro", "Black & Mild", "Copenhagen", "Skoal", "on!", "on! PLUS", "NJOY", "NJOY ACE", "NJOY Daily", "Virginia Slims", "Parliament", "L&M", "Basic", "Red Seal", "Husky", "Marlboro Black"],
-"technologies": ["oral nicotine pouches", "e-vapor", "heated tobacco stick products", "synthetic nicotine", "PMTA"]}
+{
+  "findings": [
+    {
+      "value": "$6,132M",
+      "label": "Q3 2026 net revenues, up from $6,072M a year earlier",
+      "category": "capital",
+      "phrase": "Net revenues 17,671 17,433 6,132 6,072",
+      "page": 5,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.51",
+      "label": "Q3 2026 basic and diluted EPS, versus $1.41 a year earlier",
+      "category": "capital",
+      "phrase": "Basic and diluted earnings per share 4.18 3.45 1.51 1.41",
+      "page": 5,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+20.1%",
+      "label": "Nine-month net earnings rose to $6,999M, partly as 2025 had an impairment",
+      "category": "capital",
+      "phrase": "increased $1,169 million (20.1%), due primarily to higher operating income",
+      "page": 40,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$6,151M",
+      "label": "Operating cash flow, first nine months of 2026 ($6,019M a year earlier)",
+      "category": "capital",
+      "phrase": "net cash provided by operating activities was $6,151 million",
+      "page": 58,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$259M",
+      "label": "Capital expenditures, first nine months of 2026, up from $124M",
+      "category": "capital",
+      "phrase": "Capital expenditures (259) (124)",
+      "page": 9,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "+4.7%",
+      "label": "Quarterly dividend raised to $1.11 a share in August 2026",
+      "category": "capital",
+      "phrase": "approved a 4.7% increase in the quarterly dividend rate",
+      "page": 30,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$24.1B",
+      "label": "Total long-term debt at Sep 30, 2026, down from $25.7B at year end",
+      "category": "capital",
+      "phrase": "our total long-term debt was $24.1 billion",
+      "page": 57,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "39.5%",
+      "label": "Marlboro share of the US cigarette category in Q3, down 1.0 point",
+      "category": "products",
+      "phrase": "Marlboro’s retail share of the total cigarette category was 39.5%",
+      "page": 53,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "+13.3%",
+      "label": "on! nicotine pouch can shipments, Q3 2026 versus Q3 2025",
+      "category": "products",
+      "phrase": "on! 143.9 133.6 7.7 47.8 42.2 13.3",
+      "page": 55,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "−10.1%",
+      "label": "Copenhagen can shipments, Q3 2026 versus Q3 2025",
+      "category": "products",
+      "phrase": "Copenhagen 245.6 274.4 (10.5) 79.8 88.8 (10.1)",
+      "page": 55,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "61.2%",
+      "label": "Nicotine pouches' share of the US oral tobacco category in Q3 2026",
+      "category": "products",
+      "phrase": "The U.S. nicotine pouch category grew to 61.2%",
+      "page": 56,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "MGOs",
+      "label": "FDA authorized on! pouches in three more flavors in August 2026",
+      "category": "products",
+      "phrase": "the FDA issued MGOs with respect to on! oral nicotine pouches",
+      "page": 44,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$50M",
+      "label": "Lipp Engle verdict against PM USA, Sep 2026 ($38M its share); appeal planned",
+      "category": "risk",
+      "phrase": "Lipp September 2026 PM USA Miami-Dade $50 million",
+      "page": 25,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "282",
+      "label": "Individual smoking and health cases pending, up from 181 a year earlier",
+      "category": "risk",
+      "phrase": "Individual Smoking and Health Cases (1) 282 181 178",
+      "page": 23,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "ITC",
+      "label": "ITC order bars import and sale of NJOY ACE in the US over JUUL patents",
+      "category": "risk",
+      "phrase": "issued an exclusion order and cease-and-desist orders prohibiting the importation",
+      "page": 28,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$150M",
+      "label": "E-vapor goodwill charge a 1% higher discount rate would have caused",
+      "category": "risk",
+      "phrase": "would have resulted in a goodwill impairment charge of approximately $150 million",
+      "page": 36,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "5.25%",
+      "label": "Court-ordered royalty R.J. Reynolds owes on infringing e-vapor sales",
+      "category": "rivals",
+      "phrase": "the court ordered R.J. Reynolds to pay ALCS a 5.25% royalty",
+      "page": 29,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "JUUL",
+      "label": "NJOY's patent suit against rival JUUL; trial set for June 2027",
+      "category": "rivals",
+      "phrase": "NJOY filed a complaint against JUUL",
+      "page": 28,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "34.1%",
+      "label": "Discount brands' share of US cigarettes in Q3, up 2.0 points",
+      "category": "rivals",
+      "phrase": "Total cigarettes industry discount category retail share was 34.1%",
+      "page": 53,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "8.1%",
+      "label": "Altria's ownership interest in brewer AB InBev at Sep 30, 2026",
+      "category": "stakes",
+      "phrase": "we had an approximate 8.1% ownership interest in ABI",
+      "page": 13,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "42.6%",
+      "label": "Altria's ownership interest in cannabinoid company Cronos",
+      "category": "stakes",
+      "phrase": "we had an approximate 42.6% ownership interest in Cronos",
+      "page": 13,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "75%",
+      "label": "Stake in Horizon, heated tobacco joint venture with Japan Tobacco",
+      "category": "stakes",
+      "phrase": "we owned a 75% economic interest in Horizon Innovations LLC",
+      "page": 10,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$180M",
+      "label": "Expected cost of moving USSTC's Nashville plant to Hopkinsville, Kentucky",
+      "category": "tech",
+      "phrase": "USSTC Facilities Consolidation to be approximately $180 million",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "ONE",
+      "label": "Nicotine for smoke-free products comes from tobacco grown in one country",
+      "category": "tech",
+      "phrase": "extracted from tobacco produced in one country",
+      "page": 50,
+      "section": "I.1",
+      "kind": "neg"
+    }
+  ],
+  "competitors": [
+    "R.J. Reynolds",
+    "JUUL",
+    "ITG Brands, LLC"
+  ],
+  "products": [
+    "Marlboro",
+    "Black & Mild",
+    "Copenhagen",
+    "Skoal",
+    "on!",
+    "on! PLUS",
+    "NJOY",
+    "NJOY ACE",
+    "NJOY Daily",
+    "Virginia Slims",
+    "Parliament",
+    "L&M",
+    "Basic",
+    "Red Seal",
+    "Husky",
+    "Marlboro Black"
+  ],
+  "technologies": [
+    "oral nicotine pouches",
+    "e-vapor",
+    "heated tobacco stick products",
+    "synthetic nicotine",
+    "PMTA"
+  ],
+  "brief": [
+    "Altria's third-quarter 2026 net revenues were $6,132M, slightly up, with EPS of $1.51 against $1.41. The quarterly dividend was raised 4.7% and long-term debt fell to $24.1B from $25.7B.",
+    "Marlboro's share of the cigarette category fell 1.0 point to 39.5% as discount brands reached 34.1%. on! pouch shipments grew 13.3% while Copenhagen fell 10.1%, and pending smoking and health cases rose to 282 from 181."
+  ]
+}
