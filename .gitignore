@@ -67,3 +67,6 @@ tools/minify/node_modules/
 
 # Filing text written for manual reading (scripts/filings/run.py --manual).
 /data/filings-manual/_text/
+
+# Screen recordings of proposals are sent to the owner, not published.
+/docs/proposals/**/*.webm
