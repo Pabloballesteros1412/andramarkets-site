@@ -20,7 +20,16 @@
   // Subjects have no colour of their own any more, except risk.
   var CAT_COL = { capital: TONE.data, risk: TONE.risk, tech: TONE.data, stakes: TONE.data, rivals: TONE.data, products: TONE.data };
   var CAT_RGB = {};
-  CATS.forEach(function (c) { var h = CAT_COL[c]; CAT_RGB[c] = [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; });
+  TONES.forEach(function (t) { CAT_COL[t] = TONE[t]; });
+  // Words are coloured by what they say too: a keyword of the risk subject is orange, a word of gain green, a word of loss red.
+  var GOOD_W = /^(growth|grew|grow|grows|increase[ds]?|increasing|higher|record|profit(s|able|ability)?|gains?|gained|improve[ds]?|improvements?|strong(er)?|strength|exceed(ed|s)?|expand(ed|s|ing)?|expansion|benefit(s|ed)?|leading|leadership|success(ful|fully)?|advantages?|opportunit(y|ies)|award(ed|s)?|innovati(on|ons|ve))$/;
+  var BAD_W = /^(loss(es)?|decline[ds]?|declining|decrease[ds]?|lower|impairments?|adverse(ly)?|weak(er|ness)?|delay(s|ed)?|shortages?|litigation|lawsuits?|penalt(y|ies)|default|fail(ed|s|ure|ures)?|harm(ed|ful)?|negative(ly)?|restructuring|layoffs?|disruptions?|discontinu(e|ed|ation)|slowed|deficit)$/;
+  function wordTone(el) {
+    var t = (el.textContent || "").toLowerCase().replace(/[^a-z]/g, "");
+    if (el.dataset.c === "risk") return "risk";
+    return GOOD_W.test(t) ? "good" : BAD_W.test(t) ? "bad" : el.dataset.c ? "data" : "";
+  }
+  CATS.concat(TONES).forEach(function (c) { var h = CAT_COL[c]; CAT_RGB[c] = [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; });
   var DEPTH = { quick: { n: 6, name: "Quick" }, standard: { n: 12, name: "Standard" }, deep: { n: 99, name: "Deep" } };
   var EFFECTS = ["marker", "circle", "brackets", "wave", "redact", "callout"];
   var LEGS = [38, 78, 112, 148];              // degrees from the heading, front to back
@@ -127,7 +136,7 @@
     for (var i = 0; i < spans.length; i++) {
       var r = spans[i].getBoundingClientRect();
       W.x[i] = (r.left - base.left) * k; W.y[i] = (r.top - base.top) * k; W.w[i] = r.width * k; W.h[i] = r.height * k;
-      W.cat[i] = spans[i].dataset.c || "";
+      W.cat[i] = wordTone(spans[i]);
       W.key[spans[i].dataset.k] = i;
       var gk = ((W.x[i] + W.w[i] / 2) >> 6) + ":" + ((W.y[i] + W.h[i] / 2) >> 6);
       (W.grid[gk] || (W.grid[gk] = [])).push(i);
@@ -441,7 +450,7 @@
       if (bx.keep) {
         var kk = Math.min(1, age / 0.28), sc = 0.55 + 0.45 * (1 - Math.pow(1 - kk, 3)) + Math.sin(kk * Math.PI) * 0.12;
         var col = CAT_RGB[W.cat[i]], cxw = x + w / 2, cyw = y + h / 2;
-        ctx.fillStyle = rgba(col, 0.2); ctx.strokeStyle = rgba(col, 0.9);
+        ctx.fillStyle = rgba(col, 0.3); ctx.strokeStyle = rgba(col, 0.95);
         ctx.fillRect(cxw - w * sc / 2, cyw - h * sc / 2, w * sc, h * sc);
         ctx.strokeRect(cxw - w * sc / 2 + 0.5, cyw - h * sc / 2 + 0.5, w * sc - 1, h * sc - 1);
       } else {
@@ -451,20 +460,20 @@
       }
     }
     var paths = { "": new Path2D() };
-    CATS.forEach(function (c) { paths[c] = new Path2D(); });
+    TONES.forEach(function (c) { paths[c] = new Path2D(); });
     for (var n = 0; n < settled.length; n++) {
       var j = settled[n];
       if (W.y[j] < top || W.y[j] > bot) continue;
       paths[W.cat[j]].rect(W.x[j] - 1.5, W.y[j] + 1.5, W.w[j] + 3, W.h[j] - 2);
     }
     ctx.strokeStyle = "rgba(120,124,128,0.24)"; ctx.stroke(paths[""]);
-    CATS.forEach(function (c) { ctx.fillStyle = rgba(CAT_RGB[c], 0.2); ctx.fill(paths[c]); ctx.strokeStyle = rgba(CAT_RGB[c], 0.9); ctx.stroke(paths[c]); });
+    TONES.forEach(function (c) { ctx.fillStyle = rgba(CAT_RGB[c], c === "data" ? 0.22 : 0.3); ctx.fill(paths[c]); ctx.strokeStyle = rgba(CAT_RGB[c], 0.95); ctx.stroke(paths[c]); });
 
     // Kept marks: the phrase stays lit, its pill above it.
     marks.forEach(function (m) {
       var col = frgb(m.f), r0 = m.rects[0];
       if (r0.y < top - 100 || r0.y > bot + 100) return;
-      m.rects.forEach(function (r) { ctx.fillStyle = rgba(col, 0.34); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); });
+      m.rects.forEach(function (r) { ctx.fillStyle = rgba(col, 0.46); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); });
       pill(r0.x + 6, r0.y - 20, CAT_NAME[m.f.category].toUpperCase(), fcol(m.f), 12);
     });
 
