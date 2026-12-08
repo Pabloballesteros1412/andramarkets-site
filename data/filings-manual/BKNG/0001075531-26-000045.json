@@ -1,0 +1,235 @@
+{
+ "findings": [
+  {
+   "value": "$8,893M",
+   "label": "Q3 2026 total revenues, down 1.3% from $9,008M a year earlier",
+   "category": "capital",
+   "phrase": "Total revenues 8,893 9,008 21,777 20,568",
+   "page": 5,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "−$900M",
+   "label": "Q3 2026 revenue reduction recorded for the FTC matter at Priceline",
+   "category": "capital",
+   "phrase": "FTC matter (see Note 13) (900) — (900) —",
+   "page": 5,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$3.61",
+   "label": "Q3 2026 diluted EPS, against $3.38 a year earlier",
+   "category": "capital",
+   "phrase": "per diluted common share 3.61 3.38 7.45 4.86",
+   "page": 5,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$8,071M",
+   "label": "Operating cash flow for the first nine months of 2026, against $7,919M",
+   "category": "capital",
+   "phrase": "Net cash provided by operating activities 8,071 7,919",
+   "page": 9,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$9.9B",
+   "label": "Shares repurchased in the first nine months of 2026",
+   "category": "capital",
+   "phrase": "the repurchase of common stock of $9.9 billion",
+   "page": 31,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$20.2B",
+   "label": "Senior notes outstanding at 30 Sep 2026, up from $18.9B at end of 2025",
+   "category": "capital",
+   "phrase": "aggregate principal amount of $20.2 billion and $18.9 billion",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "+9.6%",
+   "label": "Q3 2026 total gross bookings of $54,461M, change on a year earlier",
+   "category": "capital",
+   "phrase": "Total gross bookings 54,461 49,668 9.6 159,177 143,074 11.3",
+   "page": 26,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$650M",
+   "label": "Expected annual run-rate savings from the Transformation Program",
+   "category": "capital",
+   "phrase": "increased our expected annual run-rate savings to approximately $650 million",
+   "page": 24,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "$4,601M",
+   "label": "Q3 2026 segment Adjusted EBITDA less Capex, against $4,217M",
+   "category": "capital",
+   "phrase": "Segment Adjusted EBITDA less Capex 4,601 4,217 8,494 7,696",
+   "page": 19,
+   "section": "I.1",
+   "kind": "pos"
+  },
+  {
+   "value": "$100M",
+   "label": "Loss accrued in G&A for the FTC matter, on top of the revenue reduction",
+   "category": "risk",
+   "phrase": "accrued a loss of $100 million related to this matter",
+   "page": 17,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "$469M",
+   "label": "Liability recorded for the Spanish CNMC fine and restrictions, under appeal",
+   "category": "risk",
+   "phrase": "it recorded a liability for this matter with $469 million",
+   "page": 17,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "DSA",
+   "label": "EU opened a Digital Services Act probe into Booking.com in Oct 2026",
+   "category": "risk",
+   "phrase": "the European Commission opened an investigation into whether certain practices",
+   "page": 16,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "April 2026",
+   "label": "Data incident: third parties accessed some guests' booking information",
+   "category": "risk",
+   "phrase": "unauthorized third parties were able to access certain guests' booking information",
+   "page": 18,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "SEO",
+   "label": "Company expects organic search traffic to decline in the short to medium term",
+   "category": "risk",
+   "phrase": "we expect SEO traffic to decline in the short to medium term",
+   "page": 23,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "gatekeeper",
+   "label": "EU designated the company a gatekeeper under the Digital Markets Act",
+   "category": "risk",
+   "phrase": "designated the Company as a \"gatekeeper\" and Booking.com",
+   "page": 24,
+   "section": "I.2",
+   "kind": "neg"
+  },
+  {
+   "value": "+6.7%",
+   "label": "Q3 2026 room nights of 345M, change on a year earlier",
+   "category": "products",
+   "phrase": "Room nights 345 323 6.7 1,007 951 6.0",
+   "page": 26,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "+19.4%",
+   "label": "Q3 2026 flight tickets of 21M, change on a year earlier",
+   "category": "products",
+   "phrase": "Flight tickets 21 17 19.4 58 50 17.2",
+   "page": 26,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "4.7M",
+   "label": "Properties on Booking.com at 30 Sep 2026, up from 4.4M a year earlier",
+   "category": "products",
+   "phrase": "approximately 4.7 million total properties on its website",
+   "page": 23,
+   "section": "I.2",
+   "kind": "pos"
+  },
+  {
+   "value": "37%",
+   "label": "Share of Booking.com Q3 2026 room nights in alternative accommodation",
+   "category": "products",
+   "phrase": "in the third quarter of 2026 was approximately 37%",
+   "page": 23,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "+25.2%",
+   "label": "Q3 2026 IT expense rise, on cloud, software and generative AI costs",
+   "category": "tech",
+   "phrase": "Information technology 302 242 25.2 805 661 21.8",
+   "page": 28,
+   "section": "I.2",
+   "kind": "neutral"
+  },
+  {
+   "value": "$435M",
+   "label": "Carrying value of long-term equity investments at 30 Sep 2026",
+   "category": "stakes",
+   "phrase": "Total long-term investments 832 270 (667) 435",
+   "page": 11,
+   "section": "I.1",
+   "kind": "neutral"
+  },
+  {
+   "value": "$180M",
+   "label": "2025 goodwill impairment charge related to KAYAK",
+   "category": "stakes",
+   "phrase": "goodwill impairment charge of $180 million",
+   "page": 13,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "−$150M",
+   "label": "Net losses on listed equity securities in the first nine months of 2026",
+   "category": "stakes",
+   "phrase": "net losses on equity securities with readily determinable fair values",
+   "page": 20,
+   "section": "I.1",
+   "kind": "neg"
+  },
+  {
+   "value": "Asia",
+   "label": "Discounting and couponing by competitors is most common in Asia",
+   "category": "rivals",
+   "phrase": "Discounting and couponing (i.e., merchandising) occurs across the major regions",
+   "page": 23,
+   "section": "I.2",
+   "kind": "neg"
+  }
+ ],
+ "competitors": [],
+ "products": [
+  "Booking.com",
+  "Priceline",
+  "Agoda",
+  "KAYAK",
+  "OpenTable",
+  "Connected Trip"
+ ],
+ "technologies": [
+  "generative artificial intelligence",
+  "generative AI",
+  "cloud computing",
+  "mobile apps"
+ ]
+}
