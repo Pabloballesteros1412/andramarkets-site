@@ -20,7 +20,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .arr{margin-left:.6em}
 
-/* ---------- The film: a 1080-wide frame, scaled to the screen, as in the reference video ---------- */
+/* ---------- The film: a 1080-wide frame, scaled to the screen ---------- */
 .cr-frame{position:fixed;top:0;left:0;width:1080px;transform-origin:0 0;overflow:hidden;background:#141414}
 .cr-world{position:absolute;left:0;top:0;width:1080px;padding:505px 0 1200px;will-change:transform}
 .cr-sheet{position:relative;width:1000px;min-height:1294px;margin:0 40px 35px;background:#f7f7f3;color:#1b1b1b;padding:26px 60px 96px;font-size:15.5px;line-height:21px}

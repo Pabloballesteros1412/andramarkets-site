@@ -8,7 +8,7 @@
   function rgba(c, a) { return "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + a + ")"; }
   function hex(h) { return [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; }
 
-  // Shared: the scan cone ahead of the creature, as on the craft.
+  // Shared: the scan cone ahead of the creature, over the words.
   function cone(ctx, ex, ey, h, R, spread, cc, now, a) {
     var g = ctx.createRadialGradient(ex, ey, 6, ex, ey, R);
     g.addColorStop(0, rgba(cc, 0.3 * a)); g.addColorStop(1, rgba(cc, 0));

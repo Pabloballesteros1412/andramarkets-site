@@ -11,7 +11,7 @@ Reads 10-K, 10-Q, 20-F and 13F filings from SEC EDGAR and writes what the
 | `edgar.py` | EDGAR client: User-Agent with `SEC_CONTACT_EMAIL`, eight requests a second. |
 | `parse.py` | Filing HTML to pages of blocks, each with its section (Item 1A, 7, ...). Handles CSS page breaks and print-converted layouts (one box per page, one div per line). |
 | `extract.py` | One Claude call per filing (structured output), then the literal check: a finding is kept only if its phrase is in one block word for word, has 2 to 12 words, and its value is in that block. |
-| `keywords.py` | Rule-based tags (figures, risk, technology, stakes, rivals, products words, and the names Claude found) for the boxes the craft leaves. |
+| `keywords.py` | Rule-based tags (figures, risk, technology, stakes, rivals, products words, and the names Claude found) for the boxes the drone leaves. |
 | `thirteenf.py` | 13F holdings reports without AI: cover, information table combined by CUSIP, findings from the figures and the previous report. |
 | `run.py` | The orchestrator. `--only INTC`, `--dry-run`, `--force`, `--manual`, `--no-funds`, `--no-companies`. |
 

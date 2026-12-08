@@ -33,16 +33,11 @@
   CATS.concat(TONES).forEach(function (c) { var h = CAT_COL[c]; CAT_RGB[c] = [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; });
   var DEPTH = { quick: { n: 6, name: "Quick" }, standard: { n: 12, name: "Standard" }, deep: { n: 99, name: "Deep" } };
   var EFFECTS = ["marker", "circle", "brackets", "wave", "redact", "callout"];
-  var LEGS = [38, 78, 112, 148];              // degrees from the heading, front to back
-  var REACH = [160, 136, 128, 152];           // at the craft's base size
-  var GROUP_A = [0, 3, 5, 6];                 // one tetrapod (legs: L1 R1 L2 R2 L3 R3 L4 R4)
-  var KNEE = ["#8FA3B8", "#F2C14E", "#F28C38", "#F29BB7", "#A98BFF", "#4C8DFF", "#F28C38", "#F2C14E"];
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
   var MARK = 0.6, HOLD = 0.25;                 // seconds the laser takes to select a phrase, and the rest on it after
-  var FW = 1080, PB = 152, S = 2, WIDE = false, SIDE = 440, TOP = 0;             // frame width, panel bottom, craft scale
-  var BUG = "drone", API = window.AndraLeague;
-  window.AnalyzerDrone = { drone: window.AnalyzerDrone };
-  var BS = BUG === "drone" ? 1.7 : BUG === "horsetop" ? 1.75 : BUG === "horse" ? 2.1 : BUG === "mantis" ? 1.9 : 1;      // the drone is drawn at the craft's size, legs and all
+  var FW = 1080, PB = 152, S = 2, WIDE = false, SIDE = 440, TOP = 0;             // frame width, banner bottom, drawing scale
+  var API = window.AndraLeague, fly = window.AnalyzerDrone;
+  var BS = 1.7;                               // the drone's size against the frame's unit
   var REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   var $ = function (id) { return document.getElementById(id); };
@@ -246,24 +241,9 @@
   var cam = { y: 0, v: 0 };
   function camTarget() { return Math.max(0, Math.min(W.height - H, craft.y - (PB + (H - PB) * 0.42))); }
 
-  // ---------- The craft ----------
+  // ---------- The drone (drawn by assets/analyzer-drone.js) ----------
   var craft = null;
-  function makeDrone(x, y) {
-    var legs = [];
-    for (var i = 0; i < 8; i++) {
-      var pair = i >> 1, side = i % 2 === 0 ? -1 : 1;
-      legs.push({ pair: pair, side: side, ang: LEGS[pair] * Math.PI / 180, reach: REACH[pair], foot: null, from: null, to: null, t: 1, dur: 5, col: KNEE[i], lift: 0 });
-    }
-    return { x: x, y: y, h: Math.PI / 2, v: 0, legs: legs, group: 0, gTick: 0, silk: 1 };
-  }
-  function legRest(sp, L) {
-    var a = sp.h + L.side * L.ang, r = L.reach * S * 0.8;
-    return [sp.x + Math.cos(a) * r, sp.y + Math.sin(a) * r];
-  }
-  function legHip(sp, L) {
-    var a = sp.h + L.side * (0.35 + L.pair * 0.5), r = 9 * S;
-    return [sp.x + Math.cos(sp.h) * 4 * S + Math.cos(a) * r, sp.y + Math.sin(sp.h) * 4 * S + Math.sin(a) * r];
-  }
+  function makeDrone(x, y) { return { x: x, y: y, h: Math.PI / 2, v: 0, silk: 1 }; }
   function snapToWord(x, y) {
     var best = -1, bd = 1e9;
     near(x, y, 34 * S + 8, function (i, d2) { if (d2 < bd) { bd = d2; best = i; } });
@@ -302,13 +282,12 @@
     say("$ andra analyze --cik " + cik + " --form " + form + (doc.kind === "fund" ? " --period " + doc.period : " --fy " + doc.period.slice(0, 4)));
     say("  fetched filing · " + doc.pages_total + "+ pages · indexing…", "d");
     var first = plan[0] ? phraseRects(plan[0])[0] : null, sh = sheets[plan[0] ? plan[0].at[0] : 0] || sheets[0];
-    // As in the video: the first page is shown from its top and the craft comes down on its thread there.
+    // The first page is shown from its top and the drone comes down onto it.
     var lx = first && first.y < sh.top + 700 ? Math.min(sh.right - 140, Math.max(sh.left + 180, first.x + 120)) : sh.left + 300;
     var ly = first && first.y < sh.top + 700 ? Math.max(sh.top + 260, first.y - 140) : sh.top + 330;
     cam.y = Math.max(0, Math.min(W.height - H, sh.top - 505));
     craft = makeDrone(lx, cam.y + PB - 120);
     craft.dropFrom = craft.y; craft.dropTo = ly;
-    craft.legs.forEach(function (L) { L.foot = legRest(craft, L); });
     state = REDUCED ? "end" : "intro"; timer = 0;
     world.style.transform = "translate3d(0," + (-cam.y).toFixed(1) + "px,0)";
     if (REDUCED) { plan.forEach(function (f) { found.push(f); }); finish(true); }
@@ -328,12 +307,11 @@
     if (state === "outro") return outro();
 
     if (state === "intro") {
-      if (timer > 0.45) { state = "drop"; timer = 0; say("  " + BUG + " deployed"); }
+      if (timer > 0.45) { state = "drop"; timer = 0; say("  drone deployed"); }
     } else if (state === "drop") {
       var k = Math.min(1, timer / 0.9), e = 1 - Math.pow(1 - k, 3);
       sp.y = sp.dropFrom + (sp.dropTo - sp.dropFrom) * e;
-      if (BUG === "craft") sp.legs.forEach(function (L) { var r = legRest(sp, L); L.foot = [sp.x + (r[0] - sp.x) * (0.5 + 0.5 * e), sp.y + (r[1] - sp.y) * (0.5 + 0.5 * e) + (1 - e) * 12 * S]; });
-      if (k >= 1) { state = "walk"; timer = 0; if (BUG === "craft") sp.legs.forEach(function (L) { var s = snapToWord(L.foot[0], L.foot[1]); L.foot = [s.x, s.y]; ripple(s.x, s.y, s.cat); }); }
+      if (k >= 1) { state = "walk"; timer = 0; }
     } else if (state === "walk") {
       sp.silk = Math.max(0, sp.silk - dt * 1.5);
       var f = plan[stepIdx];
@@ -344,7 +322,7 @@
       var shp0 = sheets[f.at[0]];
       var tx = Math.min(shp0.right - 60, Math.max(L0.x + Math.min(L0.w, 160) * 0.5, shp0.left + 80)), ty = L0.y + L0.h + 95;   // well under the phrase, so the beams are seen reaching it
       var dx = tx - sp.x, dy = ty - sp.y, dist = Math.hypot(dx, dy);
-      var far = dist > 900, vmax = far ? 2000 : 2600;   // the craft's darting between findings, at a pace down the pages that can be followed (owner, 8 Dec 2026)
+      var far = dist > 900, vmax = far ? 2000 : 2600;   // quick starts and darting between findings, at a pace down the pages that can be followed (owner, 8 Dec 2026)
       var want0 = Math.min(vmax, 340 + dist * 9);
       sp.v = sp.v > want0 ? want0 : sp.v + (want0 - sp.v) * Math.min(1, dt * 12);
       var want = Math.atan2(dy + dx * (dist > 200 ? wob0(now, far, dist) : 0), dx - dy * (dist > 200 ? wob0(now, far, dist) : 0)), dh = ((want - sp.h + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
@@ -389,44 +367,16 @@
     });
     curPage = pageAt(sp.y); updateSub();
 
-    // Flyers: the air they push leaves a ring on the words under their shadow, as footsteps do.
-    if (BUG !== "craft" && BUG.indexOf("horse") && BUG !== "mantis" && state === "walk") {
+    // The air it pushes leaves a ring on the words under its shadow.
+    if (state === "walk") {
       sp.wash = (sp.wash || 0) + dt;
-      // One ring under each rotor in turn, on the word below it, as the craft's feet leave them.
+      // One ring under each rotor in turn, on the word below it.
       if (sp.wash > 0.07) {
         sp.wash = 0; sp.rk = ((sp.rk || 0) + 1) % 4;
         var qx = sp.rk < 2 ? 1 : -1, qy = sp.rk % 2 ? 1 : -1, ro = 19 * S * BS, ch0 = Math.cos(sp.h), sh0 = Math.sin(sp.h);
         var sw0 = snapToWord(sp.x + (qx * ch0 - qy * sh0) * ro, sp.y + (qx * sh0 + qy * ch0) * ro); ripple(sw0.x, sw0.y, sw0.cat);
       }
     }
-    // Gait: alternating tetrapod, the groups swap every four to six frames.
-    var moving = BUG === "craft" && state === "walk" && sp.v > 16;
-    sp.gTick++;
-    var stepFrames = sp.v > 1400 ? 4 : sp.v > 500 ? 5 : 6;
-    if (moving && sp.gTick >= stepFrames) {
-      sp.gTick = 0; sp.group ^= 1;
-      sp.legs.forEach(function (L, i) {
-        if ((sp.group === 0) !== (GROUP_A.indexOf(i) >= 0)) return;
-        var r = legRest(sp, L), lead = Math.min(0.1, 70 / Math.max(sp.v, 1));
-        var gx = r[0] + Math.cos(sp.h) * sp.v * lead, gy = r[1] + Math.sin(sp.h) * sp.v * lead;
-        if (Math.hypot(L.foot[0] - gx, L.foot[1] - gy) < L.reach * S * 0.16) return;
-        var s = snapToWord(gx, gy);
-        L.from = L.foot.slice(); L.to = [s.x, s.y]; L.toCat = s.cat; L.t = 0; L.dur = stepFrames;
-      });
-    }
-    if (BUG === "craft") sp.legs.forEach(function (L) {
-      if (L.t < 1) {
-        L.t = Math.min(1, L.t + 1 / L.dur);
-        var e = L.t < 0.5 ? 2 * L.t * L.t : 1 - Math.pow(-2 * L.t + 2, 2) / 2;
-        L.foot = [L.from[0] + (L.to[0] - L.from[0]) * e, L.from[1] + (L.to[1] - L.from[1]) * e];
-        L.lift = Math.sin(Math.PI * L.t);
-        if (L.t >= 1) { L.lift = 0; ripple(L.to[0], L.to[1], L.toCat); }
-      } else if (!moving && state !== "drop" && state !== "intro") {
-        var r2 = legRest(sp, L);
-        if (Math.hypot(L.foot[0] - r2[0], L.foot[1] - r2[1]) > L.reach * S * 0.55) { var s2 = snapToWord(r2[0], r2[1]); L.from = L.foot.slice(); L.to = [s2.x, s2.y]; L.toCat = s2.cat; L.t = 0; L.dur = 7; }
-      }
-    });
-
     // Camera: a soft spring.
     if (state !== "intro") {
       var tgt = camTarget();
@@ -512,11 +462,10 @@
     }
     ctx.globalAlpha = 1;
 
-    if (BUG === "craft") drawDrone(craft, now);
-    else {
+    {
       var ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 4, cf = ct - Math.floor(ct), ca = TONE_RGB[TONES[ci]], cb = TONE_RGB[TONES[(ci + 1) % 4]];
       var cc = [ca[0] + (cb[0] - ca[0]) * cf | 0, ca[1] + (cb[1] - ca[1]) * cf | 0, ca[2] + (cb[2] - ca[2]) * cf | 0];
-      window.AnalyzerDrone[BUG](ctx, craft, now, { S: S * BS, cc: cc, state: state, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK });
+      fly(ctx, craft, now, { S: S * BS, cc: cc, state: state, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK });
     }
     ctx.restore();
 
@@ -613,107 +562,6 @@
     }
   }
 
-  function taper(ax, ay, bx, by, wa, wb, fill) {
-    var dx = bx - ax, dy = by - ay, d = Math.hypot(dx, dy) || 1, nx = -dy / d, ny = dx / d;
-    ctx.beginPath();
-    ctx.moveTo(ax + nx * wa, ay + ny * wa); ctx.lineTo(bx + nx * wb, by + ny * wb);
-    ctx.lineTo(bx - nx * wb, by - ny * wb); ctx.lineTo(ax - nx * wa, ay - ny * wa);
-    ctx.closePath(); ctx.fillStyle = fill; ctx.fill();
-  }
-  function ik(hx, hy, fx, fy, l1, l2, outX, outY, open) {
-    var dx = fx - hx, dy = fy - hy, d = Math.min(l1 + l2 - 0.5, Math.max(Math.abs(l1 - l2) + 0.5, Math.hypot(dx, dy)));
-    d *= 1 - 0.14 * open;  // a lifted foot opens the knee
-    var a = Math.atan2(dy, dx), c = (l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), b = Math.acos(Math.max(-1, Math.min(1, c)));
-    var k1 = [hx + Math.cos(a + b) * l1, hy + Math.sin(a + b) * l1], k2 = [hx + Math.cos(a - b) * l1, hy + Math.sin(a - b) * l1];
-    var s1 = (k1[0] - outX) * (k1[0] - outX) + (k1[1] - outY) * (k1[1] - outY), s2 = (k2[0] - outX) * (k2[0] - outX) + (k2[1] - outY) * (k2[1] - outY);
-    return s1 > s2 ? k1 : k2;
-  }
-  function legPoints(sp, L) {
-    var hp = legHip(sp, L), f = L.foot, l1 = L.reach * S * 0.42, l2 = L.reach * S * 0.6;
-    var kn = ik(hp[0], hp[1], f[0], f[1], l1, l2, sp.x, sp.y, L.lift);
-    var tx = kn[0] + (f[0] - kn[0]) * 0.7, ty = kn[1] + (f[1] - kn[1]) * 0.7;
-    var nx = -(f[1] - kn[1]), ny = f[0] - kn[0], nd = Math.hypot(nx, ny) || 1, side = ((tx - sp.x) * nx + (ty - sp.y) * ny) > 0 ? 1 : -1;
-    tx += nx / nd * 4 * S * side; ty += ny / nd * 4 * S * side;
-    return { hp: hp, kn: kn, tb: [tx, ty], f: f };
-  }
-  function drawLeg(P, shade) {
-    var a = shade ? "rgba(0,0,0,0.15)" : null;
-    taper(P.hp[0], P.hp[1], P.kn[0], P.kn[1], 2.6 * S, 2.0 * S, a || "#1b1c1e");
-    taper(P.kn[0], P.kn[1], P.tb[0], P.tb[1], 2.0 * S, 1.3 * S, a || "#131415");
-    taper(P.tb[0], P.tb[1], P.f[0], P.f[1], 1.2 * S, 0.3 * S, a || "#0c0d0e");
-  }
-
-  function drawDrone(sp, now) {
-    var ch = Math.cos(sp.h), sh = Math.sin(sp.h);
-    if (sp.silk > 0) {
-      ctx.strokeStyle = "rgba(110,110,110," + (0.75 * sp.silk) + ")"; ctx.lineWidth = 1.4;
-      ctx.beginPath(); ctx.moveTo(sp.x, cam.y + PB); ctx.lineTo(sp.x, sp.y); ctx.stroke();
-    }
-    // Scan cone ahead of the eyes, its colour turning slowly, a line sweeping side to side
-    var ex = sp.x + ch * 18 * S, ey = sp.y + sh * 18 * S, ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 6, cf = ct - Math.floor(ct);
-    var ca = TONE_RGB[TONES[ci % 4]], cb = TONE_RGB[TONES[(ci + 1) % 4]];
-    var cc = [ca[0] + (cb[0] - ca[0]) * cf | 0, ca[1] + (cb[1] - ca[1]) * cf | 0, ca[2] + (cb[2] - ca[2]) * cf | 0];
-    var R = 150 * S, spread = 0.42;
-    var g = ctx.createRadialGradient(ex, ey, 6, ex, ey, R);
-    g.addColorStop(0, rgba(cc, 0.3)); g.addColorStop(1, rgba(cc, 0));
-    ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(ex, ey); ctx.arc(ex, ey, R, sp.h - spread, sp.h + spread); ctx.closePath(); ctx.fill();
-    var sw = sp.h + Math.sin(now / 420) * spread;
-    ctx.strokeStyle = rgba(cc, 0.8); ctx.lineWidth = 1.5;
-    ctx.beginPath(); ctx.moveTo(ex, ey); ctx.lineTo(ex + Math.cos(sw) * R, ey + Math.sin(sw) * R); ctx.stroke();
-
-    var pts = sp.legs.map(function (L) { return legPoints(sp, L); });
-    // Shadow (9, 13) at 0.15: body and legs
-    ctx.save(); ctx.translate(9 * S, 13 * S);
-    pts.forEach(function (P) { drawLeg(P, true); });
-    ctx.fillStyle = "rgba(0,0,0,0.15)";
-    ctx.save(); ctx.translate(sp.x, sp.y); ctx.rotate(sp.h);
-    ctx.beginPath(); ctx.ellipse(-22 * S, 0, 19 * S, 14.5 * S, 0, 0, Math.PI * 2); ctx.ellipse(2 * S, 0, 12 * S, 9.5 * S, 0, 0, Math.PI * 2); ctx.fill();
-    ctx.restore(); ctx.restore();
-
-    // Legs: three tapered segments, hairs on the tibia, a coloured ring at the knee
-    pts.forEach(function (P, i) {
-      drawLeg(P, false);
-      var kn = P.kn, tb = P.tb, base = Math.atan2(tb[1] - kn[1], tb[0] - kn[0]);
-      ctx.strokeStyle = "rgba(28,29,31,0.95)"; ctx.lineWidth = 1.1;
-      for (var hI = 1; hI <= 6; hI++) {
-        var u = hI / 7, hx = kn[0] + (tb[0] - kn[0]) * u, hy = kn[1] + (tb[1] - kn[1]) * u, ang = base + (hI % 2 ? 2.3 : -2.3);
-        ctx.beginPath(); ctx.moveTo(hx, hy); ctx.lineTo(hx + Math.cos(ang) * 5 * S, hy + Math.sin(ang) * 5 * S); ctx.stroke();
-      }
-      ctx.fillStyle = "#202224"; ctx.beginPath(); ctx.arc(kn[0], kn[1], 2.8 * S, 0, Math.PI * 2); ctx.fill();
-      ctx.strokeStyle = sp.legs[i].col; ctx.lineWidth = 2.2; ctx.beginPath(); ctx.arc(kn[0], kn[1], 3.2 * S, 0, Math.PI * 2); ctx.stroke();
-    });
-
-    ctx.save(); ctx.translate(sp.x, sp.y); ctx.rotate(sp.h); ctx.scale(S, S);
-    // Abdomen 38 x 29, behind
-    var ga = ctx.createRadialGradient(-27, -6, 1, -22, 0, 21);
-    ga.addColorStop(0, "#5a5e62"); ga.addColorStop(0.45, "#1d1e20"); ga.addColorStop(1, "#030303");
-    ctx.fillStyle = ga; ctx.beginPath(); ctx.ellipse(-22, 0, 19, 14.5, 0, 0, Math.PI * 2); ctx.fill();
-    // Four chevrons pointing forward: lime, yellow, cyan, magenta from the back
-    ["#A98BFF", "#F2C14E", "#4C8DFF", "#F28C38"].forEach(function (c, i) {
-      var x = -33 + i * 5.6, w = 5.6 - Math.abs(i - 1.5) * 0.5;
-      ctx.strokeStyle = c; ctx.lineWidth = 1.8; ctx.lineCap = "round"; ctx.lineJoin = "round";
-      ctx.beginPath(); ctx.moveTo(x - 2.6, -w); ctx.lineTo(x + 1.4, 0); ctx.lineTo(x - 2.6, w); ctx.stroke();
-    });
-    ctx.fillStyle = "rgba(255,255,255,0.2)"; ctx.beginPath(); ctx.ellipse(-28, -7, 6, 2.6, -0.25, 0, Math.PI * 2); ctx.fill();
-    // Pedipalps and chelicerae
-    ctx.strokeStyle = "#1b1c1e"; ctx.lineWidth = 2; ctx.lineCap = "round";
-    ctx.beginPath(); ctx.moveTo(10, -5); ctx.quadraticCurveTo(17, -9, 21, -6); ctx.moveTo(10, 5); ctx.quadraticCurveTo(17, 9, 21, 6); ctx.stroke();
-    ctx.fillStyle = "#0b0b0c"; ctx.beginPath(); ctx.ellipse(13, -2.6, 3.4, 2, 0.2, 0, Math.PI * 2); ctx.ellipse(13, 2.6, 3.4, 2, -0.2, 0, Math.PI * 2); ctx.fill();
-    // Cephalothorax 24 x 19
-    var gc = ctx.createRadialGradient(-2, -4, 1, 0, 0, 13);
-    gc.addColorStop(0, "#5c6064"); gc.addColorStop(0.55, "#1e1f21"); gc.addColorStop(1, "#040404");
-    ctx.fillStyle = gc; ctx.beginPath(); ctx.ellipse(0, 0, 12, 9.5, 0, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = "rgba(255,255,255,0.26)"; ctx.beginPath(); ctx.ellipse(-3, -4.2, 3.6, 1.6, -0.2, 0, Math.PI * 2); ctx.fill();
-    // Six red-orange eyes with a pulsing halo
-    var pulse = 0.5 + 0.5 * Math.sin(now / 300);
-    [[8, -3.2, 1.8], [8, 3.2, 1.8], [5.6, -5.4, 1.3], [5.6, 5.4, 1.3], [9.8, -1.1, 1.2], [9.8, 1.1, 1.2]].forEach(function (e) {
-      ctx.fillStyle = "rgba(255,80,30," + (0.2 + 0.25 * pulse) + ")"; ctx.beginPath(); ctx.arc(e[0], e[1], e[2] + 1.6 + pulse, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = "#ff4a1c"; ctx.beginPath(); ctx.arc(e[0], e[1], e[2], 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = "rgba(255,236,214,0.9)"; ctx.beginPath(); ctx.arc(e[0] - e[2] * 0.35, e[1] - e[2] * 0.35, e[2] * 0.35, 0, Math.PI * 2); ctx.fill();
-    });
-    ctx.restore();
-  }
-
   // ---------- The end card and the brief (templates over the findings; no AI) ----------
   function fmtDate(p, short) { var d = new Date(p + "T12:00:00Z"); return isNaN(d) ? p : d.toLocaleDateString("en-US", { day: "numeric", month: short ? "short" : "long", year: "numeric", timeZone: "UTC" }); }
   function signClass(v) { return /^\+/.test(v) ? "up" : /^[−-]\d/.test(v) ? "dn" : ""; }
@@ -783,7 +631,7 @@
     }
     var ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 4, cf = ct - Math.floor(ct), ca = TONE_RGB[TONES[ci]], cb = TONE_RGB[TONES[(ci + 1) % 4]];
     var cc = [ca[0] + (cb[0] - ca[0]) * cf | 0, ca[1] + (cb[1] - ca[1]) * cf | 0, ca[2] + (cb[2] - ca[2]) * cf | 0];
-    window.AnalyzerDrone[BUG](ctx, craft, now, { S: S * BS * o.k, cc: cc, state: state, live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol });
+    fly(ctx, craft, now, { S: S * BS * o.k, cc: cc, state: state, live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol });
     ctx.restore();
   }
 

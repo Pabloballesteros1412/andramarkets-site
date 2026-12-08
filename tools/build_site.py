@@ -4579,7 +4579,7 @@ def analyzer_page():
     return shell("Filing Analyzer", "A closed preview.", f"""<main id="main">
 <section class="an-gate" id="gate" hidden><h1>Filing Analyzer</h1><p data-why></p><a href="../account/" hidden>Sign in<span aria-hidden="true"> →</span></a></section>
 <div class="cr" id="cr" hidden data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
-  <!-- The film: one 1080-wide frame, laid out as in the reference video, scaled to the screen -->
+  <!-- The film: one 1080-wide frame, scaled to the screen -->
   <div class="cr-frame" id="frame">
     <div class="cr-world" id="world"></div>
     <div class="cr-shade" aria-hidden="true"></div>

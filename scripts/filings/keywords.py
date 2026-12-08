@@ -1,4 +1,4 @@
-"""Rule-based keyword tags for the coloured boxes the craft leaves behind.
+"""Rule-based keyword tags for the coloured boxes the drone leaves behind.
 
 Each block's text is split on single spaces (the page does the same), and a
 token gets a category when it is a figure (capital), a word from one of the

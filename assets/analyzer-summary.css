@@ -1,5 +1,5 @@
 /* Filing Analyzer, the summary to print (analyzer/summary/): A4 pages on black, the layout the owner
-   approved as a PDF sample (docs/proposals/analyzer/summary). The browser prints it; no file is published. */
+   approved as a PDF sample. The browser prints it; no file is published. */
 @font-face{font-family:"Inter";src:url("fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 @page{size:A4;margin:0}
 :root{--bg:#000;--ink:#f2f3f3;--ink2:#a3a8aa;--ink3:#74797c;--rule:#2a2d2f;--strong:#f2f3f3;--up:#1fd27a;--down:#ff4b52;--glow:radial-gradient(120% 40% at 50% 108%,rgba(242,243,243,.15),transparent 70%)}
