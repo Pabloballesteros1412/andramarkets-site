@@ -36,6 +36,8 @@ window.AndraLeague = (function () {
     // a function of the database: league_state, league_table, league_mine ...
     rpc: function (name, args) { return token().then(function (t) { return post(API + "/rest/v1/rpc/" + name, args, t); }); },
     // the Edge Function: {action: "start"} or {action: "submit", fills}
-    play: function (body) { return token().then(function (t) { return t ? post(API + "/functions/v1/league", body, t) : { error: "signin" }; }); }
+    play: function (body) { return token().then(function (t) { return t ? post(API + "/functions/v1/league", body, t) : { error: "signin" }; }); },
+    // another Edge Function of the project, with the reader's token: fn("filings", {f})
+    fn: function (name, body) { return token().then(function (t) { return t ? post(API + "/functions/v1/" + name, body, t) : { error: "signin" }; }); }
   };
 })();
