@@ -18,7 +18,7 @@
   var INK = "#f2f3f3", INK_RGB = [242, 243, 243], GREEN = "#00E06A", RED = "#FF2D3F";
   var TONE = { good: GREEN, bad: RED }, TONES = ["good", "bad"], TONE_RGB = { good: [0, 224, 106], bad: [255, 45, 63] };
   var BAD_CUE = /\b(down|fell|loss(es)?|lower|decline[ds]?|decrease[ds]?|owed|deficit|impairments?|litigation|lawsuits?)\b|^[−-]\d/i;
-  function tone(f) { return f.category === "risk" || f.kind === "neg" ? "bad" : f.kind === "pos" ? "good" : BAD_CUE.test(f.value + " " + f.label) ? "bad" : "good"; }
+  function tone(f) { return f._t ? f._t : f.category === "risk" || f.kind === "neg" ? "bad" : f.kind === "pos" ? "good" : BAD_CUE.test(f.value + " " + f.label) ? "bad" : "good"; }
   function fcol(f) { return TONE[tone(f)]; }
   function frgb(f) { return TONE_RGB[tone(f)]; }
   // Subjects have no colour of their own: ink.
@@ -249,7 +249,7 @@
   var craft = null;
   function makeDrone(x, y) { return { x: x, y: y, h: Math.PI / 2, v: 0, silk: 1 }; }
   // The team: drones that roam the page in view and underline the words they pass.
-  var swarm = [];
+  var swarm = [], sweeps = [];
   function makeSwarm() {
     swarm = [];
     for (var n = WIDE ? 9 : 5, i = 0; i < n; i++) {
@@ -266,20 +266,54 @@
     d.x += dx * inv * mv; d.y += dy * inv * mv;
     return dist - mv;
   }
+  // The run of words on one line around a point: what a drone of the team underlines in one pass.
+  function lineAt(x, y) {
+    var best = -1, bd = 1e12;
+    near(x, y, 200, function (i, d2) { if (d2 < bd) { bd = d2; best = i; } });
+    if (best < 0) return null;
+    var y0 = W.y[best], x0 = W.x[best], x1 = x0 + W.w[best], good = 0, bad = 0, ids = [];
+    near(W.x[best] + W.w[best] / 2, y0 + W.h[best] / 2, 300, function (i) {
+      if (Math.abs(W.y[i] - y0) > 4) return;
+      ids.push(i); x0 = Math.min(x0, W.x[i]); x1 = Math.max(x1, W.x[i] + W.w[i]);
+      if (W.cat[i] === "bad") bad++; else if (W.cat[i] === "good") good++;
+    });
+    return { f: { _t: bad && bad >= good ? "bad" : "good" }, rects: [{ x: x0, y: y0, r: x1, w: x1 - x0, h: W.h[best] }], ids: ids, t: 0, fx: "marker" };
+  }
   function updateSwarm(dt, now) {
     var y0 = cam.y + PB + 130, y1 = cam.y + H - RB - 130;
     swarm.forEach(function (d) {
-      {
-        var off = d.y < y0 - 260 || d.y > y1 + 260;
-        d.wait -= dt;
-        if (d.tx == null || off && !d.rush || d.wait < 0 && d.arr) {
-          var sh = sheets[pageAt((y0 + y1) / 2)] || { left: 60, right: FW - 60 };
-          d.tx = sh.left + 70 + Math.random() * (sh.right - sh.left - 140); d.ty = y0 + Math.random() * Math.max(60, y1 - y0); d.arr = false; d.rush = off;
+      var off = d.y < y0 - 260 || d.y > y1 + 260;
+      if (d.live) {
+        // Over its line: both beams run along it and the underline is burnt in behind them.
+        var r = d.live.rects[0], want = Math.atan2(r.y + r.h / 2 - d.y, (r.x + r.r) / 2 - d.x), dh = ((want - d.h + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
+        d.h += dh * Math.min(1, dt * 5); d.v = 0;
+        d.live.t += dt;
+        if (d.live.t >= MARK) {
+          sweeps.push(d.live);
+          d.live.ids.forEach(function (i) { if (!W.seen[i]) { W.seen[i] = 1; wordsScanned++; settled.push(i); } });
+          d.live = null; d.tx = null;
         }
-        if (!d.arr && steer(d, d.tx, d.ty, d.rush ? 2800 : 900, dt) < 10) { d.arr = true; d.rush = false; d.wait = 0.1 + Math.random() * 0.5; d.v = 0; }
-        if (d.rush) d.ty += (cam.v || 0) * Math.min(2, dt * 60);
-        near(d.x, d.y, 150, function (i) { if (W.seen[i]) return; W.seen[i] = 1; wordsScanned++; boxes.push({ i: i, t0: now, keep: !!W.cat[i] }); });
+        return;
       }
+      if (d.tx == null || off && !d.rush) {
+        // The next line: of a few places in view, the one farthest from the rest of the team, so they spread out.
+        var sh = sheets[pageAt((y0 + y1) / 2)] || { left: 60, right: FW - 60 }, pick = null, pd = -1;
+        for (var n = 0; n < 5; n++) {
+          var cx = sh.left + 90 + Math.random() * (sh.right - sh.left - 180), cy = y0 + Math.random() * Math.max(60, y1 - y0), md = 1e12;
+          swarm.forEach(function (o) { if (o !== d) md = Math.min(md, Math.hypot((o.tx == null ? o.x : o.tx) - cx, (o.ty == null ? o.y : o.ty) - cy)); });
+          md = Math.min(md, Math.hypot(craft.x - cx, craft.y - cy));
+          if (md > pd) { pd = md; pick = [cx, cy]; }
+        }
+        d.line = lineAt(pick[0], pick[1]);
+        if (d.line) { var L = d.line.rects[0]; d.tx = L.x + Math.min(L.w, 160) * 0.5; d.ty = L.y + L.h + 80; }
+        else { d.tx = pick[0]; d.ty = pick[1]; }
+        d.rush = off;
+      }
+      if (steer(d, d.tx, d.ty, d.rush ? 2800 : 1100, dt) < 12) {
+        if (d.line && !off) { d.live = d.line; d.live.t = 0; d.line = null; } else d.tx = null;
+        d.rush = false;
+      }
+      near(d.x, d.y, 150, function (i) { if (W.seen[i]) return; W.seen[i] = 1; wordsScanned++; boxes.push({ i: i, t0: now, keep: !!W.cat[i] }); });
     });
   }
   function snapToWord(x, y) {
@@ -308,7 +342,7 @@
   function start() {
     found = []; lastCat = ""; $("found").innerHTML = ""; $("stFound").textContent = "00"; $("brief").hidden = true;
     tq = []; tlines = []; typing = null; tcol = ""; logEl.innerHTML = "";
-    ripples = []; boxes = []; marks = []; confetti = []; waves = []; flights = []; live = null;
+    ripples = []; boxes = []; marks = []; confetti = []; waves = []; flights = []; live = null; sweeps = [];
     $("reportList").innerHTML = ""; $("reportTitle").textContent = docName(doc) + ", " + doc.form + " " + fy(doc);
     out = null; setOut(false); $("brief").classList.remove("in");
     if (W) W.seen.fill(0);
@@ -501,12 +535,15 @@
       ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.t * 7); ctx.fillRect(-p.sz / 2, -p.sz / 2, p.sz, p.sz); ctx.restore();
     }
     ctx.globalAlpha = 1;
+    // The lines the team has underlined, and the ones it is underlining now.
+    sweeps.forEach(function (w) { var r = w.rects[0]; if (r.y < top || r.y > bot) return; var c = frgb(w.f); ctx.fillStyle = rgba(c, 0.3); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); ctx.fillStyle = rgba(c, 1); ctx.fillRect(r.x - 2, r.y + r.h, r.w + 4, 3); });
+    swarm.forEach(function (d) { if (d.live) drawEffect(d.live, now); });
     if (live) drawEffect(live, now);
     ctx.restore();
 
     // Over everything: the team.
     ctx.save(); ctx.translate(0, -cam.y);
-    swarm.forEach(function (d, n) { fly(ctx, d, now, { S: S * BS, cc: n % 2 ? TONE_RGB.bad : TONE_RGB.good, state: "walk", nocone: true, live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK }); });
+    swarm.forEach(function (d, n) { fly(ctx, d, now, { S: S * BS, cc: d.live ? frgb(d.live.f) : n % 2 ? TONE_RGB.bad : TONE_RGB.good, state: d.live ? "mark" : "walk", nocone: true, live: d.live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK }); });
     fly(ctx, craft, now, { S: S * BS, cc: live ? frgb(live.f) : TONE_RGB.good, state: state, nocone: true, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK });
     ctx.restore();
 
