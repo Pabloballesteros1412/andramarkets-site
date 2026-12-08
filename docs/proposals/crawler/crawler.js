@@ -23,8 +23,10 @@
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
   var FW = 1080, PB = 465, S = 2;             // frame width, panel bottom, spider scale
   var DATA_ROOT = "../../../data/filings/";
-  var BUG = (new URLSearchParams(location.search).get("bug") || "spider").toLowerCase();
-  if (BUG !== "spider" && !(window.CrawlerBugs && window.CrawlerBugs[BUG])) BUG = "spider";
+  // The drone reads by default; the spider stays behind ?bug=spider until the page is built.
+  var HAS = window.CrawlerBugs || {};
+  var BUG = (new URLSearchParams(location.search).get("bug") || "drone").toLowerCase();
+  if (BUG !== "spider" && !HAS[BUG]) BUG = HAS.drone ? "drone" : "spider";
   var BS = BUG === "drone" ? 2.3 : BUG === "horsetop" ? 1.75 : BUG === "horse" ? 2.1 : BUG === "mantis" ? 1.9 : 1;      // the drone is drawn at the spider's size, legs and all
   var REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 

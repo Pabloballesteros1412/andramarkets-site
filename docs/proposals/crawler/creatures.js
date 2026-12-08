@@ -36,7 +36,21 @@
     return sp._bank;
   }
 
-  // ---------- Drone: a quadcopter. Rotors blur, it banks into turns, LEDs blink, the gimbal lens takes the scan colour.
+  // ---------- Drone: a quadcopter with twin laser cannons. Rotors blur, it banks into turns, LEDs blink.
+  // In flight it fires short bolts at the words ahead; over a finding the two beams meet on the line and
+  // burn the highlight across it, with sparks where they hit.
+  function laser(ctx, x0, y0, x1, y1, c, w, a) {
+    ctx.lineCap = "round";
+    ctx.strokeStyle = rgba(c, 0.16 * a); ctx.lineWidth = w * 5; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+    ctx.strokeStyle = rgba([c[0] * 0.72 | 0, c[1] * 0.72 | 0, c[2] * 0.72 | 0], 0.9 * a); ctx.lineWidth = w * 1.9; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+    ctx.strokeStyle = rgba(c, a); ctx.lineWidth = w * 1.2; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+    ctx.strokeStyle = "rgba(255,255,255," + 0.9 * a + ")"; ctx.lineWidth = w * 0.4; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+  }
+  function flare(ctx, x, y, c, R, a) {
+    var g = ctx.createRadialGradient(x, y, 0, x, y, R);
+    g.addColorStop(0, "rgba(255,255,255," + a + ")"); g.addColorStop(0.25, rgba(c, 0.85 * a)); g.addColorStop(1, rgba(c, 0));
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, R, 0, TAU); ctx.fill();
+  }
   function drone(ctx, sp, now, E) {
     var S = E.S, cc = E.cc, mv = Math.min(1, sp.v / 900), b = bank(sp);
     var hold = E.state === "mark", lift = hold ? 0.55 : 0.85 + Math.sin(now / 380) * 0.05;
@@ -83,6 +97,14 @@
       for (var v = -3; v <= 3; v++) { ctx.beginPath(); ctx.moveTo(-10, v * 1.6); ctx.lineTo(-6, v * 1.6); ctx.stroke(); }
       ctx.fillStyle = rgba(cc, 0.9); ctx.fillRect(-4, -1, 8, 2);
       ctx.fillStyle = "rgba(255,255,255,0.22)"; ctx.beginPath(); ctx.ellipse(-2, -4.6, 5, 1.6, -0.1, 0, TAU); ctx.fill();
+      // Twin cannons either side of the nose: a barrel, a collar and a muzzle that glows when it fires
+      [-1, 1].forEach(function (k) {
+        var kick = sp._kick && sp._kick[k] ? sp._kick[k] : 0, bx = 6 - kick * 2.2;
+        ctx.fillStyle = "#0c0d0e"; ctx.fillRect(bx, k * 7.2 - 1.5, 11, 3);
+        ctx.fillStyle = "#3a3d40"; ctx.fillRect(bx + 2, k * 7.2 - 2.1, 2.2, 4.2);
+        ctx.fillStyle = "rgba(255,255,255,0.18)"; ctx.fillRect(bx, k * 7.2 - 1.5, 11, 0.7);
+        ctx.fillStyle = rgba(cc, 0.35 + 0.65 * kick); ctx.beginPath(); ctx.arc(bx + 11.4, k * 7.2, 1.3 + kick * 1.2, 0, TAU); ctx.fill();
+      });
       // Gimbal and lens at the nose
       ctx.fillStyle = "#0b0b0c"; ctx.beginPath(); ctx.arc(13, 0, 4.4, 0, TAU); ctx.fill();
       var gl = ctx.createRadialGradient(13.6, -0.6, 0.2, 13, 0, 3);
@@ -91,15 +113,62 @@
       ctx.restore();
     }
     shadow(ctx, sp, S, lift, body);
-    // Scan: a cone ahead while flying; over a finding, a laser line sweeps it top to bottom.
-    var ex = sp.x + Math.cos(sp.h) * 15 * S, ey = sp.y + Math.sin(sp.h) * 15 * S;
-    if (!hold) cone(ctx, ex, ey, sp.h, 300, 0.42, cc, now, 1);
-    if (hold && E.live) {
-      var r = E.live.rects[0], u = (Math.sin(E.live.t * 14) + 1) / 2, ly2 = r.y + r.h * u;
-      ctx.strokeStyle = rgba(cc, 0.55); ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.moveTo(ex, ey); ctx.lineTo(r.x - 4, ly2); ctx.moveTo(ex, ey); ctx.lineTo(r.r + 4, ly2); ctx.stroke();
-      ctx.fillStyle = rgba(cc, 0.18); ctx.beginPath(); ctx.moveTo(ex, ey); ctx.lineTo(r.x - 4, ly2); ctx.lineTo(r.r + 4, ly2); ctx.closePath(); ctx.fill();
-      ctx.strokeStyle = rgba(cc, 0.95); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(r.x - 4, ly2); ctx.lineTo(r.r + 4, ly2); ctx.stroke();
+    var ch = Math.cos(sp.h), sh = Math.sin(sp.h), dt = 1 / 60;
+    function muzzle(k) { return [sp.x + (17.4 * ch - k * 7.2 * sh) * S, sp.y + (17.4 * sh + k * 7.2 * ch) * S]; }
+    function colOf(cat) { return cat && E.col[cat] ? hex(E.col[cat]) : cc; }
+    var D = sp._las || (sp._las = { bolts: [], sparks: [], cool: 0.4, side: 1 });
+    sp._kick = sp._kick || { "-1": 0, "1": 0 };
+    sp._kick[-1] *= 0.82; sp._kick[1] *= 0.82;
+    var ex = sp.x + ch * 15 * S, ey = sp.y + sh * 15 * S;
+
+    // In flight: a faint cone to show where it looks, and a bolt every so often at a word inside it.
+    if (E.state === "walk") {
+      cone(ctx, ex, ey, sp.h, 300, 0.42, cc, now, 0.45);
+      D.cool -= dt;
+      if (D.cool <= 0) {
+        D.cool = 0.13 + Math.random() * 0.2; D.side = -D.side;
+        var an = sp.h + (Math.random() - 0.5) * 0.7, ds = (60 + Math.random() * 120) * Math.min(S, 2.2);
+        var w = E.snap(sp.x + Math.cos(an) * ds, sp.y + Math.sin(an) * ds), m = muzzle(D.side);
+        D.bolts.push({ k: D.side, x0: m[0], y0: m[1], x1: w.x, y1: w.y, cat: w.cat, t: 0, dur: 0.11 });
+        sp._kick[D.side] = 1;
+      }
+    }
+    for (var bi = D.bolts.length - 1; bi >= 0; bi--) {
+      var B = D.bolts[bi]; B.t += dt;
+      var u1 = Math.min(1, B.t / B.dur), u0 = Math.max(0, u1 - 0.38), bc = colOf(B.cat);
+      laser(ctx, B.x0 + (B.x1 - B.x0) * u0, B.y0 + (B.y1 - B.y0) * u0, B.x0 + (B.x1 - B.x0) * u1, B.y0 + (B.y1 - B.y0) * u1, bc, 1.9, 1);
+      if (u1 >= 1) {
+        E.ripple(B.x1, B.y1, B.cat);
+        for (var n = 0; n < 4; n++) { var sa = Math.random() * TAU, sv = 60 + Math.random() * 140; D.sparks.push({ x: B.x1, y: B.y1, vx: Math.cos(sa) * sv, vy: Math.sin(sa) * sv, t: 0, life: 0.14 + Math.random() * 0.12, c: bc }); }
+        D.bolts.splice(bi, 1);
+      }
+    }
+
+    // Over a finding: both beams meet on a point that runs along the line, and the highlight is burnt in behind it.
+    if (hold && E.live && E.live.t < 0.45) {
+      var rs = E.live.rects, fc = colOf(E.live.f.category), tot = 0, i2;
+      for (i2 = 0; i2 < rs.length; i2++) tot += rs[i2].r - rs[i2].x;
+      var uu = Math.min(1, E.live.t / 0.42), run = (1 - Math.pow(1 - uu, 2)) * tot, px = rs[0].x, py = rs[0].y + rs[0].h / 2;
+      for (i2 = 0; i2 < rs.length; i2++) {
+        var R0 = rs[i2], wd = R0.r - R0.x, done = Math.min(wd, run);
+        if (done > 0) {
+          ctx.fillStyle = rgba(fc, 0.32); ctx.fillRect(R0.x - 2, R0.y - 1, done + 2, R0.h + 2);
+          ctx.strokeStyle = rgba(fc, 0.95); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(R0.x - 2, R0.y + R0.h + 1); ctx.lineTo(R0.x + done, R0.y + R0.h + 1); ctx.stroke();
+          px = R0.x + done; py = R0.y + R0.h / 2;
+        }
+        run -= wd; if (run <= 0) break;
+      }
+      var fk = 0.85 + Math.random() * 0.3;
+      [-1, 1].forEach(function (k) { var m2 = muzzle(k); laser(ctx, m2[0], m2[1], px, py, fc, 2.3 * fk, 1); flare(ctx, m2[0], m2[1], fc, 7 * S, 0.9); sp._kick[k] = 0.6 + Math.random() * 0.4; });
+      flare(ctx, px, py, fc, (13 + Math.random() * 7) * Math.min(S, 2), 1);
+      for (var n2 = 0; n2 < 3; n2++) { var a2 = -Math.PI / 2 + (Math.random() - 0.5) * 2.6, v2 = 90 + Math.random() * 260; D.sparks.push({ x: px, y: py, vx: Math.cos(a2) * v2, vy: Math.sin(a2) * v2, t: 0, life: 0.18 + Math.random() * 0.2, c: fc }); }
+    }
+    for (var si = D.sparks.length - 1; si >= 0; si--) {
+      var P = D.sparks[si]; P.t += dt;
+      if (P.t > P.life) { D.sparks.splice(si, 1); continue; }
+      P.vy += 520 * dt; var ox = P.x, oy = P.y; P.x += P.vx * dt; P.y += P.vy * dt;
+      ctx.strokeStyle = rgba(P.c, 1 - P.t / P.life); ctx.lineWidth = 1.6; ctx.lineCap = "round";
+      ctx.beginPath(); ctx.moveTo(ox - P.vx * dt, oy - P.vy * dt); ctx.lineTo(P.x, P.y); ctx.stroke();
     }
     body(false);
   }
