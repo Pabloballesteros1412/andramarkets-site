@@ -25,7 +25,7 @@
   var DATA_ROOT = "../../../data/filings/";
   var BUG = (new URLSearchParams(location.search).get("bug") || "spider").toLowerCase();
   if (BUG !== "spider" && !(window.CrawlerBugs && window.CrawlerBugs[BUG])) BUG = "spider";
-  var BS = BUG === "drone" ? 2.3 : BUG === "horsetop" ? 1.75 : BUG === "horse" ? 2.1 : 1;      // the drone is drawn at the spider's size, legs and all
+  var BS = BUG === "drone" ? 2.3 : BUG === "horsetop" ? 1.75 : BUG === "horse" ? 2.1 : BUG === "mantis" ? 1.9 : 1;      // the drone is drawn at the spider's size, legs and all
   var REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   var $ = function (id) { return document.getElementById(id); };
@@ -362,7 +362,7 @@
     curPage = pageAt(sp.y); updateSub();
 
     // Flyers: the air they push leaves a ring on the words under their shadow, as footsteps do.
-    if (BUG !== "spider" && BUG.indexOf("horse") && state === "walk") {
+    if (BUG !== "spider" && BUG.indexOf("horse") && BUG !== "mantis" && state === "walk") {
       sp.wash = (sp.wash || 0) + dt;
       // One ring under each rotor in turn, on the word below it, as the spider's feet leave them.
       if (sp.wash > 0.07) {

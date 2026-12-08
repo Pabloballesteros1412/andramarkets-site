@@ -645,6 +645,140 @@
     if (v > 600 && Math.sin(c) > 0.96) { var n0 = world(48, -22); H.dust.push({ x: n0[0], y: n0[1], vx: fs * 90, vy: -20, t: 0.2 }); }
   }
 
-  window.CrawlerBugs = { drone: drone, butterfly: butterfly, ufo: ufo, bird: bird, horsetop: horse, horse: horseSide };
+
+  // ---------- Mantis, from above, at the spider's size. Four long walking legs planted on the words, stepping in
+  // diagonal pairs and leaving a ring at each step; the body sways from side to side as a mantis does. The
+  // triangular head swivels to look where it is going, its eyes carry the scan colour, the antennae sweep. At a
+  // finding the folded forelegs strike out and seize the phrase, and the wings flare open in the six colours.
+  var M_HIP = [[3, -3.5], [3, 3.5], [-5, -3.5], [-5, 3.5]], M_REST = [[16, -36], [16, 36], [-36, -30], [-36, 30]];
+  var M_KNEE = ["#FFD600", "#FF2E88", "#17E0FF", "#9BFF3A"];
+  function mantis(ctx, sp, now, E) {
+    var S = E.S, cc = E.cc, hold = E.state === "mark", dt = 1 / 60;
+    var H = sp._m || (sp._m = { px: sp.x, py: sp.y, ph: 0, v: 0, legs: null, fl: 0, st: 0, look: 0 });
+    var mvx = sp.x - H.px, mvy = sp.y - H.py; H.px = sp.x; H.py = sp.y;
+    H.v += (Math.hypot(mvx, mvy) * 60 - H.v) * 0.25;
+    var v = H.v, moving = v > 24, turn = bank(sp);
+    var sway = (moving ? Math.sin(H.ph * TAU) * 2.2 : Math.sin(now / 520) * 1.3);
+    var ch = Math.cos(sp.h), sh = Math.sin(sp.h);
+    function W(p) { return [sp.x + (p[0] * ch - p[1] * sh) * S, sp.y + (p[0] * sh + p[1] * ch) * S]; }
+    if (!H.legs) H.legs = M_REST.map(function (r) { var w = W(r); return { f: w, from: w, to: w, t: 1, dur: 0.14, cyc: -1, cat: "" }; });
+    var freq = Math.max(1.6, Math.min(4.5, v / 300)), stride = Math.min(v / freq, 26 * S), reach = 50 * S, OFF = [0, 0.5, 0.5, 0];
+    if (moving) H.ph += freq * dt;
+    H.legs.forEach(function (L, i) {
+      var rest = W(M_REST[i]), hip = W(M_HIP[i]);
+      if (L.t >= 1) {
+        var go = false, tx = rest[0], ty = rest[1], n = Math.hypot(mvx, mvy) || 1;
+        var off = Math.hypot(L.f[0] - rest[0], L.f[1] - rest[1]);
+        if (moving) { var c = Math.floor(H.ph - OFF[i]); if (c > L.cyc || off > 24 * S) { L.cyc = c; go = true; tx += mvx / n * stride * 0.5; ty += mvy / n * stride * 0.5; } }
+        else if (Math.hypot(L.f[0] - rest[0], L.f[1] - rest[1]) > 9 * S && !H.legs.some(function (o) { return o.t < 1; })) go = true;
+        if (go) { var sn = E.snap(tx, ty); L.from = L.f.slice(); L.to = [sn.x, sn.y]; L.cat = sn.cat; L.t = 0; L.dur = Math.min(0.2, 0.4 / freq); }
+      }
+      if (L.t < 1) {
+        L.t = Math.min(1, L.t + dt / L.dur);
+        var e = L.t < 0.5 ? 2 * L.t * L.t : 1 - Math.pow(-2 * L.t + 2, 2) / 2;
+        L.f = [L.from[0] + (L.to[0] - L.from[0]) * e, L.from[1] + (L.to[1] - L.from[1]) * e];
+        if (L.t >= 1) E.ripple(L.to[0], L.to[1], L.cat);
+      }
+      var dx = L.f[0] - hip[0], dy = L.f[1] - hip[1], dd = Math.hypot(dx, dy);
+      if (dd > reach) { L.f = [hip[0] + dx / dd * reach, hip[1] + dy / dd * reach]; if (L.t < 1) L.to = L.f.slice(); }
+    });
+    // Strike and wing display at a finding
+    var lt = hold && E.live ? E.live.t : 0, sT = hold ? Math.min(1, Math.max(0, (lt - 0.22) / 0.14)) : 0;
+    H.st += (sT - H.st) * (sT > H.st ? 0.6 : 0.12); H.fl += ((hold && lt > 0.3 ? 1 : 0) - H.fl) * 0.16;
+    if (hold && lt >= 0.4 && !H.hit) { H.hit = 1; var tip = W([74, 0]); E.ripple(tip[0], tip[1], E.live.f.category); E.ripple(tip[0], tip[1], E.live.f.category); }
+    if (!hold) H.hit = 0;
+    H.look += ((hold ? 0 : turn * 0.9 + Math.sin(now / 1300) * 0.25) - H.look) * 0.1;
+    var st = H.st + (hold ? 0 : 0.06 + 0.05 * Math.sin(now / 400)), fl = H.fl, pulse = 0.5 + 0.5 * Math.sin(now / 300);
+
+    function walkLegs(shade) {
+      H.legs.forEach(function (L, i) {
+        var hip = W([M_HIP[i][0], M_HIP[i][1] + sway * 0.6]), f = L.f, lift = L.t < 1 ? Math.sin(Math.PI * L.t) : 0;
+        var dx = f[0] - hip[0], dy = f[1] - hip[1], d = Math.min(reach - 0.5, Math.hypot(dx, dy)) || 1, l1 = reach * 0.46, l2 = reach * 0.54;
+        d *= 1 - 0.12 * lift;
+        var a = Math.atan2(dy, dx), b = Math.acos(Math.max(-1, Math.min(1, (l1 * l1 + d * d - l2 * l2) / (2 * l1 * d))));
+        var side = i % 2 ? 1 : -1, fwd = i < 2 ? -1 : 1, kA = a + b * side * fwd * (i < 2 ? 1 : -1) * -1;
+        var kn = [hip[0] + Math.cos(kA) * l1, hip[1] + Math.sin(kA) * l1];
+        var tb = [kn[0] + (f[0] - kn[0]) * 0.82, kn[1] + (f[1] - kn[1]) * 0.82];
+        ctx.lineCap = "round"; ctx.lineJoin = "round";
+        ctx.strokeStyle = shade ? "#000" : "#1b1c1e"; ctx.lineWidth = 2.5 * S; ctx.beginPath(); ctx.moveTo(hip[0], hip[1]); ctx.lineTo(kn[0], kn[1]); ctx.stroke();
+        ctx.strokeStyle = shade ? "#000" : "#131415"; ctx.lineWidth = 1.6 * S; ctx.beginPath(); ctx.moveTo(kn[0], kn[1]); ctx.lineTo(tb[0], tb[1]); ctx.stroke();
+        ctx.lineWidth = 0.8 * S; ctx.beginPath(); ctx.moveTo(tb[0], tb[1]); ctx.lineTo(f[0], f[1]); ctx.stroke();
+        if (shade) return;
+        ctx.fillStyle = "#202224"; ctx.beginPath(); ctx.arc(kn[0], kn[1], 1.9 * S, 0, TAU); ctx.fill();
+        ctx.strokeStyle = M_KNEE[i]; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(kn[0], kn[1], 2.3 * S, 0, TAU); ctx.stroke();
+      });
+    }
+    function body(shade) {
+      ctx.save(); ctx.translate(sp.x, sp.y); ctx.rotate(sp.h); ctx.scale(S, S); ctx.translate(0, sway);
+      ctx.lineCap = "round"; ctx.lineJoin = "round";
+      function coat(r) { if (shade) return "#000"; var g = ctx.createLinearGradient(0, -r, 0, r); g.addColorStop(0, "#5c6064"); g.addColorStop(0.4, "#232527"); g.addColorStop(1, "#040404"); return g; }
+      // Hind wings: fanned out in the six colours when it displays
+      if (fl > 0.02) [-1, 1].forEach(function (k) {
+        for (var w = 0; w < 6; w++) {
+          var a0 = Math.PI - k * (0.12 + (w / 6) * 1.25 * fl), a1 = Math.PI - k * (0.12 + ((w + 1) / 6) * 1.25 * fl), R = 44 * (0.5 + 0.5 * fl);
+          ctx.fillStyle = shade ? "#000" : rgba(hex(CATS[w]), 0.7 * fl); ctx.beginPath(); ctx.moveTo(-4, k * 2); ctx.arc(-4, k * 2, R, Math.min(a0, a1), Math.max(a0, a1)); ctx.closePath(); ctx.fill();
+          if (!shade) { ctx.strokeStyle = "rgba(10,10,11," + 0.6 * fl + ")"; ctx.lineWidth = 0.5; ctx.beginPath(); ctx.moveTo(-4, k * 2); ctx.lineTo(-4 + Math.cos(a1) * R, k * 2 + Math.sin(a1) * R); ctx.stroke(); }
+        }
+      });
+      // Abdomen: a long leaf, segmented
+      ctx.beginPath(); ctx.moveTo(-5, -4.8); ctx.bezierCurveTo(-16, -9.5, -34, -8, -46, 0); ctx.bezierCurveTo(-34, 8, -16, 9.5, -5, 4.8); ctx.closePath(); ctx.fillStyle = coat(9); ctx.fill();
+      if (!shade) { ctx.strokeStyle = "rgba(0,0,0,0.6)"; ctx.lineWidth = 0.6; for (var sgi = 0; sgi < 7; sgi++) { var x = -11 - sgi * 4.6, w2 = 8.4 - Math.abs(sgi - 2) * 1.1; ctx.beginPath(); ctx.moveTo(x, -w2); ctx.quadraticCurveTo(x - 1.6, 0, x, w2); ctx.stroke(); } }
+      // Fore wings folded over the back; they swing out with the display
+      [-1, 1].forEach(function (k) {
+        ctx.save(); ctx.translate(-3, k * 1.5); ctx.rotate(-k * fl * 1.05);
+        ctx.beginPath(); ctx.moveTo(0, 0); ctx.bezierCurveTo(-10, k * 7.5, -30, k * 7, -42, k * 1); ctx.bezierCurveTo(-30, -k * 0.6, -12, -k * 0.6, 0, 0); ctx.closePath();
+        if (shade) { ctx.fillStyle = "#000"; ctx.fill(); ctx.restore(); return; }
+        var g = ctx.createLinearGradient(0, 0, -42, k * 6); g.addColorStop(0, "#34373a"); g.addColorStop(1, "#0c0d0e"); ctx.fillStyle = g; ctx.fill();
+        ctx.strokeStyle = "rgba(255,255,255,0.14)"; ctx.lineWidth = 0.45;
+        for (var vn = 1; vn <= 5; vn++) { ctx.beginPath(); ctx.moveTo(-1, k * 0.4); ctx.quadraticCurveTo(-18, k * (0.6 + vn * 1.25), -38 + vn, k * (0.6 + vn * 0.9)); ctx.stroke(); }
+        ctx.strokeStyle = rgba(cc, 0.9); ctx.lineWidth = 0.9; ctx.beginPath(); ctx.moveTo(-3, k * 2.4); ctx.quadraticCurveTo(-16, k * 7, -32, k * 5.4); ctx.stroke();
+        ctx.fillStyle = "rgba(255,255,255,0.14)"; ctx.beginPath(); ctx.ellipse(-12, k * 3, 7, 1, k * 0.2, 0, TAU); ctx.fill();
+        ctx.restore();
+      });
+      // Thorax, then the long prothorax with four chevrons along it
+      ctx.fillStyle = coat(5); ctx.beginPath(); ctx.ellipse(0, 0, 8, 5, 0, 0, TAU); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(4, -3.6); ctx.quadraticCurveTo(18, -4.6, 30, -2.6); ctx.lineTo(30, 2.6); ctx.quadraticCurveTo(18, 4.6, 4, 3.6); ctx.closePath(); ctx.fillStyle = coat(4.5); ctx.fill();
+      if (!shade) ["#9BFF3A", "#FFD600", "#17E0FF", "#FF2E88"].forEach(function (c, i) { var x = 9 + i * 5; ctx.strokeStyle = c; ctx.lineWidth = 1.3; ctx.beginPath(); ctx.moveTo(x - 1.6, -2.6); ctx.lineTo(x + 1, 0); ctx.lineTo(x - 1.6, 2.6); ctx.stroke(); });
+      // Raptorial forelegs: folded in prayer, or thrown forward to seize the phrase
+      [-1, 1].forEach(function (k) {
+        function mix(a, b) { return [a[0] + (b[0] - a[0]) * st, k * (a[1] + (b[1] - a[1]) * st)]; }
+        var B = [27, k * 2.6], C = mix([35, 8.5], [39, 6]), F = mix([49, 9.5], [58, 4.6]), T = mix([38.5, 12], [75, 1.2]);
+        ctx.strokeStyle = shade ? "#000" : "#1b1c1e"; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(B[0], B[1]); ctx.lineTo(C[0], C[1]); ctx.stroke();
+        ctx.lineWidth = 4.2; ctx.beginPath(); ctx.moveTo(C[0], C[1]); ctx.lineTo(F[0], F[1]); ctx.stroke();
+        ctx.strokeStyle = shade ? "#000" : "#101112"; ctx.lineWidth = 2.2; ctx.beginPath(); ctx.moveTo(F[0], F[1]); ctx.lineTo(T[0], T[1]); ctx.stroke();
+        if (shade) return;
+        // Spines along femur and tibia, a coloured ring at each joint, a claw at the tip
+        ctx.strokeStyle = "#0a0a0b"; ctx.lineWidth = 0.6;
+        [[C, F, 6, 2.6], [F, T, 7, 2]].forEach(function (sg) {
+          var ax = sg[1][0] - sg[0][0], ay = sg[1][1] - sg[0][1], n = Math.hypot(ax, ay) || 1, nx = -ay / n * k, ny = ax / n * k;
+          for (var q = 1; q <= sg[2]; q++) { var u = q / (sg[2] + 1), px = sg[0][0] + ax * u, py = sg[0][1] + ay * u; ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(px - nx * sg[3] + ax / n, py - ny * sg[3] + ay / n); ctx.stroke(); }
+        });
+        ctx.strokeStyle = k < 0 ? "#FF7A1A" : "#B38FFF"; ctx.lineWidth = 1.1; ctx.beginPath(); ctx.arc(C[0], C[1], 2.3, 0, TAU); ctx.stroke();
+        ctx.strokeStyle = rgba(cc, 1); ctx.beginPath(); ctx.arc(F[0], F[1], 2, 0, TAU); ctx.stroke();
+        ctx.fillStyle = "rgba(255,255,255,0.22)"; ctx.beginPath(); ctx.ellipse((C[0] + F[0]) / 2, (C[1] + F[1]) / 2 - 0.9, 5, 0.7, Math.atan2(F[1] - C[1], F[0] - C[0]), 0, TAU); ctx.fill();
+      });
+      // Head: a triangle on a thin neck that swivels; antennae; eyes with the dark spot that seems to follow you
+      ctx.save(); ctx.translate(33, 0); ctx.rotate(H.look);
+      if (!shade) { var aw = Math.sin(now / 260) * 4; ctx.strokeStyle = "#151617"; ctx.lineWidth = 0.6;
+        [-1, 1].forEach(function (k) { ctx.beginPath(); ctx.moveTo(3, k * 1.6); ctx.bezierCurveTo(14, k * 5, 26, k * (13 + aw * k * 0.4), 40, k * (9 + aw * k)); ctx.stroke(); }); }
+      ctx.beginPath(); ctx.moveTo(-2.4, -6.6); ctx.quadraticCurveTo(4, -5.4, 8.2, 0); ctx.quadraticCurveTo(4, 5.4, -2.4, 6.6); ctx.quadraticCurveTo(-4.2, 0, -2.4, -6.6); ctx.closePath(); ctx.fillStyle = coat(6.5); ctx.fill();
+      if (shade) { ctx.restore(); ctx.restore(); return; }
+      [-1, 1].forEach(function (k) {
+        ctx.fillStyle = rgba(cc, 0.22 + 0.25 * pulse); ctx.beginPath(); ctx.ellipse(-0.6, k * 5.6, 4.2 + pulse, 3.6 + pulse, k * 0.5, 0, TAU); ctx.fill();
+        var ge = ctx.createRadialGradient(-1.2, k * 5.2, 0.2, -0.6, k * 5.6, 3.4); ge.addColorStop(0, "#fff"); ge.addColorStop(0.3, rgba(cc, 1)); ge.addColorStop(1, rgba([cc[0] >> 1, cc[1] >> 1, cc[2] >> 1], 1));
+        ctx.fillStyle = ge; ctx.beginPath(); ctx.ellipse(-0.6, k * 5.6, 3.3, 2.7, k * 0.5, 0, TAU); ctx.fill();
+        ctx.fillStyle = "#050505"; ctx.beginPath(); ctx.arc(0.9 - H.look * 1.5, k * 5.4, 0.8, 0, TAU); ctx.fill();
+      });
+      ctx.fillStyle = "#FF7A1A"; [[2.2, 0], [1, -1.3], [1, 1.3]].forEach(function (o) { ctx.beginPath(); ctx.arc(o[0], o[1], 0.55, 0, TAU); ctx.fill(); });
+      ctx.fillStyle = "#0a0a0b"; ctx.beginPath(); ctx.moveTo(7.4, -1.1); ctx.lineTo(9.8, 0); ctx.lineTo(7.4, 1.1); ctx.closePath(); ctx.fill();
+      ctx.restore(); ctx.restore();
+    }
+    ctx.save(); ctx.filter = "blur(3px)"; ctx.translate(9 * 2, 13 * 2); ctx.globalAlpha = 0.15; walkLegs(true); body(true); ctx.restore(); ctx.filter = "none";
+    var hx = sp.x + ch * 40 * S, hy = sp.y + sh * 40 * S;
+    if (!hold) cone(ctx, hx, hy, sp.h + H.look, 300, 0.42, cc, now, 1);
+    walkLegs(false); body(false);
+  }
+
+  window.CrawlerBugs = { drone: drone, butterfly: butterfly, ufo: ufo, bird: bird, horsetop: horse, horse: horseSide, mantis: mantis };
   window.CrawlerBugNames = { spider: "spider", drone: "drone", butterfly: "butterfly", ufo: "ufo", bird: "bird" };
 })();
