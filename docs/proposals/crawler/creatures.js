@@ -82,7 +82,7 @@
         ctx.fillStyle = "#0e0f10"; ctx.beginPath(); ctx.arc(x, y, 2.6, 0, TAU); ctx.fill();
         ctx.fillStyle = "rgba(255,255,255,0.35)"; ctx.beginPath(); ctx.arc(x - 0.8, y - 0.8, 0.9, 0, TAU); ctx.fill();
         // LED at the motor: front pair cyan, back pair magenta, blinking out of step
-        var on = 0.45 + 0.55 * (Math.sin(now / 160 + i * 1.7) > 0 ? 1 : 0.25), col = hex(q[0] > 0 ? "#4C8DFF" : "#F28C38");
+        var on = 0.45 + 0.55 * (Math.sin(now / 160 + i * 1.7) > 0 ? 1 : 0.25), col = hex(q[0] > 0 ? "#F2F3F3" : "#F28C38");
         var lx = q[0] * (ARM - 5.5), ly = q[1] * (ARM - 5.5);
         ctx.fillStyle = rgba(col, 0.28 * on); ctx.beginPath(); ctx.arc(lx, ly, 4.2, 0, TAU); ctx.fill();
         ctx.fillStyle = rgba(col, on); ctx.beginPath(); ctx.arc(lx, ly, 1.5, 0, TAU); ctx.fill();
@@ -146,7 +146,7 @@
 
     // Over a finding: both beams meet on a point that runs along the line, and the highlight is burnt in behind it.
     if (hold && E.live && E.live.t < 0.45) {
-      var rs = E.live.rects, fc = colOf(E.live.f.category), tot = 0, i2;
+      var rs = E.live.rects, fc = E.fcol ? hex(E.fcol(E.live.f)) : colOf(E.live.f.category), tot = 0, i2;
       for (i2 = 0; i2 < rs.length; i2++) tot += rs[i2].r - rs[i2].x;
       var uu = Math.min(1, E.live.t / 0.42), run = (1 - Math.pow(1 - uu, 2)) * tot, px = rs[0].x, py = rs[0].y + rs[0].h / 2;
       for (i2 = 0; i2 < rs.length; i2++) {

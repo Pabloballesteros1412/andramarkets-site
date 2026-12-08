@@ -7,7 +7,7 @@
   --ground:#000;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#8a8f92;
   --rule:rgba(242,243,243,.10);--rule-strong:rgba(242,243,243,.26);
   --up-text:#1fd27a;--down-text:#ff4b52;
-  --c-capital:#F2C14E;--c-risk:#F28C38;--c-tech:#4C8DFF;--c-stakes:#A98BFF;--c-rivals:#8FA3B8;--c-products:#F29BB7;
+  --c-capital:#9AA1A6;--c-risk:#F28C38;--c-tech:#9AA1A6;--c-stakes:#9AA1A6;--c-rivals:#9AA1A6;--c-products:#9AA1A6;
   --panel-h:150px;
 }
 *{box-sizing:border-box}
@@ -65,7 +65,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .cr-found .w{font-size:11px;font-weight:600;letter-spacing:.16em;color:#8a8f92;text-transform:uppercase;white-space:nowrap}
 @keyframes rowIn{from{opacity:0;transform:translateY(-10px)}}
 @keyframes rowTint{0%{opacity:.16}100%{opacity:.06}}
-.cr-progress{position:absolute;left:0;top:463px;height:4px;width:0;background:linear-gradient(90deg,#F28C38,#F2C14E,#4C8DFF,#A98BFF,#8FA3B8,#F29BB7);transition:width .6s ease}
+.cr-progress{position:absolute;left:0;top:463px;height:4px;width:0;background:#f2f3f3;transition:width .6s ease}
 .cr-panel::after{content:"";position:absolute;left:0;right:0;top:463px;height:4px;background:#262626;z-index:-1}
 
 .cr-canvas{position:absolute;left:0;top:0;width:1080px;z-index:4;pointer-events:none}

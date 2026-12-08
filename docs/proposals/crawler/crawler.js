@@ -11,7 +11,14 @@
   // ---------- Constants ----------
   var CATS = ["capital", "risk", "tech", "stakes", "rivals", "products"];
   var CAT_NAME = { capital: "Capital", risk: "Risk", tech: "Fabs", stakes: "Stakes", rivals: "Rivals", products: "Products" };
-  var CAT_COL = { capital: "#F2C14E", risk: "#F28C38", tech: "#4C8DFF", stakes: "#A98BFF", rivals: "#8FA3B8", products: "#F29BB7" };
+  // Colour says what a finding means, not its subject: green good, red bad, orange a risk, grey a plain fact.
+  var TONE = { good: "#1FD27A", bad: "#FF4B52", risk: "#F28C38", data: "#9AA1A6" }, TONES = ["good", "risk", "bad", "data"], TONE_RGB = {};
+  TONES.forEach(function (t) { var h = TONE[t]; TONE_RGB[t] = [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; });
+  function tone(f) { return f.category === "risk" ? "risk" : f.kind === "pos" ? "good" : f.kind === "neg" ? "bad" : "data"; }
+  function fcol(f) { return TONE[tone(f)]; }
+  function frgb(f) { return TONE_RGB[tone(f)]; }
+  // Subjects have no colour of their own any more, except risk.
+  var CAT_COL = { capital: TONE.data, risk: TONE.risk, tech: TONE.data, stakes: TONE.data, rivals: TONE.data, products: TONE.data };
   var CAT_RGB = {};
   CATS.forEach(function (c) { var h = CAT_COL[c]; CAT_RGB[c] = [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; });
   var DEPTH = { quick: { n: 6, name: "Quick" }, standard: { n: 12, name: "Standard" }, deep: { n: 99, name: "Deep" } };
@@ -178,13 +185,13 @@
   }
   function addRow(f) {
     found.push(f); lastCat = f.category;
-    var li = document.createElement("li"); li.style.setProperty("--c", CAT_COL[f.category]);
+    var li = document.createElement("li"); li.style.setProperty("--c", fcol(f));
     li.innerHTML = '<span class="v">' + esc(f.value) + '</span><span class="t"><span class="l">' + esc(f.label) + '</span><span class="w">' +
       esc(CAT_NAME[f.category].toUpperCase() + "  ·  " + whereOf(f) + ", " + pageRef(f.page)) + "</span></span>";
     var ol = $("found"); ol.insertBefore(li, ol.firstChild);
     while (ol.children.length > 3) ol.removeChild(ol.lastChild);
     var b = $("stFound"); b.textContent = pad2(found.length);
-    b.classList.add("hot"); b.style.color = CAT_COL[f.category];
+    b.classList.add("hot"); b.style.color = fcol(f);
     requestAnimationFrame(function () { requestAnimationFrame(function () { b.classList.remove("hot"); b.style.color = ""; }); });
     renderTabs();
   }
@@ -331,7 +338,7 @@
       if (dist < 22) {
         state = "mark"; timer = 0; sp.v = 0;
         f._fx = EFFECTS[effectIdx++ % EFFECTS.length];
-        say('  match "' + (f.phrase.length > 40 ? f.phrase.slice(0, 40) : f.phrase) + '"', "", CAT_COL[f.category]);
+        say('  match "' + (f.phrase.length > 40 ? f.phrase.slice(0, 40) : f.phrase) + '"', "", fcol(f));
         live = { f: f, rects: rs, t: 0, fx: f._fx };
       }
     } else if (state === "mark") {
@@ -341,12 +348,12 @@
       live.t += dt;
       if (live.t >= 0.45 && !live.burst) {
         live.burst = true;
-        var f2 = live.f, col = CAT_RGB[f2.category];
+        var f2 = live.f, col = frgb(f2);
         marks.push({ f: f2, rects: lr, fx: live.fx, t0: now });
         waves.push({ x: cx, y: cy, t: 0, col: col });
         for (var c = 0; c < 26; c++) {
           var a = Math.random() * Math.PI * 2, s = 120 + Math.random() * 320;
-          confetti.push({ x: cx, y: cy, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 160, t: 0, life: 0.9 + Math.random() * 0.6, sz: 5 + Math.random() * 5, col: CAT_COL[CATS[(Math.random() * 6) | 0]] });
+          confetti.push({ x: cx, y: cy, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 160, t: 0, life: 0.9 + Math.random() * 0.6, sz: 5 + Math.random() * 5, col: fcol(f2) });
         }
         flights.push({ f: f2, x0: lr[0].x, y0: lr[0].y - 8, t: 0 });
       }
@@ -455,10 +462,10 @@
 
     // Kept marks: the phrase stays lit, its pill above it.
     marks.forEach(function (m) {
-      var col = CAT_RGB[m.f.category], r0 = m.rects[0];
+      var col = frgb(m.f), r0 = m.rects[0];
       if (r0.y < top - 100 || r0.y > bot + 100) return;
       m.rects.forEach(function (r) { ctx.fillStyle = rgba(col, 0.34); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); });
-      pill(r0.x + 6, r0.y - 20, CAT_NAME[m.f.category].toUpperCase(), CAT_COL[m.f.category], 12);
+      pill(r0.x + 6, r0.y - 20, CAT_NAME[m.f.category].toUpperCase(), fcol(m.f), 12);
     });
 
     if (live) drawEffect(live, now);
@@ -487,9 +494,9 @@
 
     if (BUG === "spider") drawSpider(spider, now);
     else {
-      var ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 6, cf = ct - Math.floor(ct), ca = CAT_RGB[CATS[ci]], cb = CAT_RGB[CATS[(ci + 1) % 6]];
+      var ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 4, cf = ct - Math.floor(ct), ca = TONE_RGB[TONES[ci]], cb = TONE_RGB[TONES[(ci + 1) % 4]];
       var cc = [ca[0] + (cb[0] - ca[0]) * cf | 0, ca[1] + (cb[1] - ca[1]) * cf | 0, ca[2] + (cb[2] - ca[2]) * cf | 0];
-      window.CrawlerBugs[BUG](ctx, spider, now, { S: S * BS, cc: cc, state: state, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL });
+      window.CrawlerBugs[BUG](ctx, spider, now, { S: S * BS, cc: cc, state: state, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol });
     }
     ctx.restore();
 
@@ -500,7 +507,7 @@
       var k2 = Math.min(1, F.t), e2 = k2 < 0.5 ? 4 * k2 * k2 * k2 : 1 - Math.pow(-2 * k2 + 2, 3) / 2;
       var mx = (fx0 + tx) / 2 + 180, my = Math.min(fy0, ty) + 60;
       var bez = function (u) { return [(1 - u) * (1 - u) * fx0 + 2 * (1 - u) * u * mx + u * u * tx, (1 - u) * (1 - u) * fy0 + 2 * (1 - u) * u * my + u * u * ty]; };
-      var col2 = CAT_COL[F.f.category];
+      var col2 = fcol(F.f);
       ctx.strokeStyle = col2; ctx.globalAlpha = 0.8 * (1 - Math.max(0, k2 - 0.75) * 4); ctx.lineWidth = 1.5;
       ctx.beginPath(); ctx.moveTo(fx0, fy0);
       for (var s = 1; s <= 20; s++) { var pt = bez(e2 * s / 20); ctx.lineTo(pt[0], pt[1]); }
@@ -532,7 +539,7 @@
   }
 
   function drawEffect(L, now) {
-    var f = L.f, col = CAT_RGB[f.category], hex = CAT_COL[f.category], rs = L.rects, k = Math.min(1, L.t / 0.45);
+    var f = L.f, col = frgb(f), hex = fcol(f), rs = L.rects, k = Math.min(1, L.t / 0.45);
     var ek = 1 - Math.pow(1 - k, 3);
     var minX = Math.min.apply(null, rs.map(function (r) { return r.x; })), maxX = Math.max.apply(null, rs.map(function (r) { return r.r; }));
     var minY = rs[0].y, maxY = rs[rs.length - 1].y + rs[rs.length - 1].h;
@@ -624,7 +631,7 @@
     }
     // Scan cone ahead of the eyes, its colour turning slowly, a line sweeping side to side
     var ex = sp.x + ch * 18 * S, ey = sp.y + sh * 18 * S, ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 6, cf = ct - Math.floor(ct);
-    var ca = CAT_RGB[CATS[ci]], cb = CAT_RGB[CATS[(ci + 1) % 6]];
+    var ca = TONE_RGB[TONES[ci % 4]], cb = TONE_RGB[TONES[(ci + 1) % 4]];
     var cc = [ca[0] + (cb[0] - ca[0]) * cf | 0, ca[1] + (cb[1] - ca[1]) * cf | 0, ca[2] + (cb[2] - ca[2]) * cf | 0];
     var R = 150 * S, spread = 0.42;
     var g = ctx.createRadialGradient(ex, ey, 6, ex, ey, R);
