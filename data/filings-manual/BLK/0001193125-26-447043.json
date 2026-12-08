@@ -1,237 +1,241 @@
 {
- "findings": [
-  {
-   "value": "+19%",
-   "label": "Q3 2026 revenue growth on a year earlier, up $1.2B",
-   "category": "capital",
-   "phrase": "Revenue increased $1.2 billion, or 19%, from the three",
-   "page": 56,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$1,659M",
-   "label": "Q3 2026 net income attributable to BlackRock, vs $1,323M a year earlier",
-   "category": "capital",
-   "phrase": "Net income attributable to BlackRock, Inc. 1,659 1,323 5,785 4,426",
-   "page": 2,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "+25%",
-   "label": "Q3 2026 diluted EPS growth on a year earlier, up $2.14",
-   "category": "capital",
-   "phrase": "Earnings per diluted common share increased $2.14, or 25%,",
-   "page": 40,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "47.8%",
-   "label": "Q3 2026 operating margin, as adjusted, up 320 bps on a year earlier",
-   "category": "capital",
-   "phrase": "operating margin of 47.8% increased 320 bps",
-   "page": 41,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$564M",
-   "label": "Q3 2026 noncash expense from contingent consideration for GIP and HPS",
-   "category": "capital",
-   "phrase": "Change in fair value of contingent consideration(1) of $564 million",
-   "page": 58,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$2,953M",
-   "label": "Operating cash flow, nine months to Sep 2026, vs $1,650M a year earlier",
-   "category": "capital",
-   "phrase": "Net cash provided by/(used in) operating activities 2,953 1,650",
-   "page": 6,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$1.4B",
-   "label": "Shares repurchased in the first nine months of 2026 (1.3 million shares)",
-   "category": "capital",
-   "phrase": "repurchased an aggregate of 1.3 million shares and share equivalents",
-   "page": 36,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$12.8B",
-   "label": "Principal of long-term notes outstanding at Sep 30, 2026",
-   "category": "capital",
-   "phrase": "the principal amount of long-term notes outstanding was $12.8 billion",
-   "page": 67,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$15.5T",
-   "label": "Assets under management at Sep 30, 2026",
-   "category": "products",
-   "phrase": "investment management firm with $15.5 trillion of AUM",
-   "page": 39,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$175B",
-   "label": "Q3 2026 long-term net inflows",
-   "category": "products",
-   "phrase": "Long-term net inflows of $175 billion were comprised of",
-   "page": 48,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$444B",
-   "label": "ETF net inflows in the first nine months of 2026",
-   "category": "products",
-   "phrase": "ETFs net inflows of $444 billion were led by",
-   "page": 51,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "Aperio",
-   "label": "Retail Q3 inflows driven by demand for Aperio and SpiderRock",
-   "category": "products",
-   "phrase": "driven by demand for Aperio and SpiderRock",
-   "page": 48,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "−$104B",
-   "label": "Institutional index net outflows, nine months to Sep 2026",
-   "category": "risk",
-   "phrase": "Institutional index net outflows of $104 billion were concentrated",
-   "page": 51,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "thirteen",
-   "label": "Antitrust suit by thirteen state Attorneys General over coal supply",
-   "category": "risk",
-   "phrase": "lawsuit filed by thirteen state Attorneys General",
-   "page": 29,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$441B",
-   "label": "Securities on loan covered by BlackRock lending indemnification",
-   "category": "risk",
-   "phrase": "subject to this type of indemnification was approximately $441 billion",
-   "page": 29,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$128M",
-   "label": "Estimated hit from a 10% adverse move in prices on equity investments",
-   "category": "risk",
-   "phrase": "would result in a decrease of approximately $128 million",
-   "page": 72,
-   "section": "I.3",
-   "kind": "neutral"
-  },
-  {
-   "value": "Vanguard",
-   "label": "Vanguard and State Street are co-defendants in the coal antitrust suit",
-   "category": "rivals",
-   "phrase": "against BlackRock, State Street, and Vanguard,",
-   "page": 29,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$588M",
-   "label": "Q3 2026 technology services and subscription revenue, up $73M",
-   "category": "tech",
-   "phrase": "Technology services and subscription revenue of $588 million increased $73 million",
-   "page": 56,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$621M",
-   "label": "Technology revenue still to be recognized under contracts at Sep 30, 2026",
-   "category": "tech",
-   "phrase": "Technology services and subscription revenue(2)(3) 77 219 140 86 99 621",
-   "page": 31,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$2.6B",
-   "label": "HPS contingent consideration moved from liabilities to equity in Q3 2026",
-   "category": "stakes",
-   "phrase": "consisting of a fixed amount of 2.8 million Subco Units",
-   "page": 12,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$4.75B",
-   "label": "Fair value of contingent payments still due for the GIP acquisition",
-   "category": "stakes",
-   "phrase": "including $4.75 billion and $0.9 billion related to the GIP",
-   "page": 28,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "21%",
-   "label": "BlackRock's ownership interest in iCapital at Sep 30, 2026, down from 22%",
-   "category": "stakes",
-   "phrase": "ownership interest in its minority investment in iCapital Network Inc.",
-   "page": 26,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$80M",
-   "label": "Q3 2026 noncash pre-tax gain on the minority investment in Securitize",
-   "category": "stakes",
-   "phrase": "$80 million in connection with the Company's minority investment in Securitize",
-   "page": 59,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$3.2B",
-   "label": "Cash price of the Preqin private markets data acquisition, March 2025",
-   "category": "stakes",
-   "phrase": "a leading provider of private markets data, for £2.5 billion",
-   "page": 13,
-   "section": "I.1",
-   "kind": "neutral"
-  }
- ],
- "competitors": [],
- "products": [
-  "iShares",
-  "Aladdin",
-  "Aladdin Wealth",
-  "eFront",
-  "Preqin",
-  "Cachematrix",
-  "LifePath",
-  "Aperio",
-  "SpiderRock"
- ],
- "technologies": [
-  "Aladdin",
-  "eFront",
-  "Cachematrix"
- ]
+  "findings": [
+    {
+      "value": "+19%",
+      "label": "Q3 2026 revenue growth on a year earlier, up $1.2B",
+      "category": "capital",
+      "phrase": "Revenue increased $1.2 billion, or 19%, from the three",
+      "page": 56,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,659M",
+      "label": "Q3 2026 net income attributable to BlackRock, vs $1,323M a year earlier",
+      "category": "capital",
+      "phrase": "Net income attributable to BlackRock, Inc. 1,659 1,323 5,785 4,426",
+      "page": 2,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+25%",
+      "label": "Q3 2026 diluted EPS growth on a year earlier, up $2.14",
+      "category": "capital",
+      "phrase": "Earnings per diluted common share increased $2.14, or 25%,",
+      "page": 40,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "47.8%",
+      "label": "Q3 2026 operating margin, as adjusted, up 320 bps on a year earlier",
+      "category": "capital",
+      "phrase": "operating margin of 47.8% increased 320 bps",
+      "page": 41,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$564M",
+      "label": "Q3 2026 noncash expense from contingent consideration for GIP and HPS",
+      "category": "capital",
+      "phrase": "Change in fair value of contingent consideration(1) of $564 million",
+      "page": 58,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$2,953M",
+      "label": "Operating cash flow, nine months to Sep 2026, vs $1,650M a year earlier",
+      "category": "capital",
+      "phrase": "Net cash provided by/(used in) operating activities 2,953 1,650",
+      "page": 6,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.4B",
+      "label": "Shares repurchased in the first nine months of 2026 (1.3 million shares)",
+      "category": "capital",
+      "phrase": "repurchased an aggregate of 1.3 million shares and share equivalents",
+      "page": 36,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$12.8B",
+      "label": "Principal of long-term notes outstanding at Sep 30, 2026",
+      "category": "capital",
+      "phrase": "the principal amount of long-term notes outstanding was $12.8 billion",
+      "page": 67,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$15.5T",
+      "label": "Assets under management at Sep 30, 2026",
+      "category": "products",
+      "phrase": "investment management firm with $15.5 trillion of AUM",
+      "page": 39,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$175B",
+      "label": "Q3 2026 long-term net inflows",
+      "category": "products",
+      "phrase": "Long-term net inflows of $175 billion were comprised of",
+      "page": 48,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$444B",
+      "label": "ETF net inflows in the first nine months of 2026",
+      "category": "products",
+      "phrase": "ETFs net inflows of $444 billion were led by",
+      "page": 51,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "Aperio",
+      "label": "Retail Q3 inflows driven by demand for Aperio and SpiderRock",
+      "category": "products",
+      "phrase": "driven by demand for Aperio and SpiderRock",
+      "page": 48,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−$104B",
+      "label": "Institutional index net outflows, nine months to Sep 2026",
+      "category": "risk",
+      "phrase": "Institutional index net outflows of $104 billion were concentrated",
+      "page": 51,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "thirteen",
+      "label": "Antitrust suit by thirteen state Attorneys General over coal supply",
+      "category": "risk",
+      "phrase": "lawsuit filed by thirteen state Attorneys General",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$441B",
+      "label": "Securities on loan covered by BlackRock lending indemnification",
+      "category": "risk",
+      "phrase": "subject to this type of indemnification was approximately $441 billion",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$128M",
+      "label": "Estimated hit from a 10% adverse move in prices on equity investments",
+      "category": "risk",
+      "phrase": "would result in a decrease of approximately $128 million",
+      "page": 72,
+      "section": "I.3",
+      "kind": "neutral"
+    },
+    {
+      "value": "Vanguard",
+      "label": "Vanguard and State Street are co-defendants in the coal antitrust suit",
+      "category": "rivals",
+      "phrase": "against BlackRock, State Street, and Vanguard,",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$588M",
+      "label": "Q3 2026 technology services and subscription revenue, up $73M",
+      "category": "tech",
+      "phrase": "Technology services and subscription revenue of $588 million increased $73 million",
+      "page": 56,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$621M",
+      "label": "Technology revenue still to be recognized under contracts at Sep 30, 2026",
+      "category": "tech",
+      "phrase": "Technology services and subscription revenue(2)(3) 77 219 140 86 99 621",
+      "page": 31,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.6B",
+      "label": "HPS contingent consideration moved from liabilities to equity in Q3 2026",
+      "category": "stakes",
+      "phrase": "consisting of a fixed amount of 2.8 million Subco Units",
+      "page": 12,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.75B",
+      "label": "Fair value of contingent payments still due for the GIP acquisition",
+      "category": "stakes",
+      "phrase": "including $4.75 billion and $0.9 billion related to the GIP",
+      "page": 28,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "21%",
+      "label": "BlackRock's ownership interest in iCapital at Sep 30, 2026, down from 22%",
+      "category": "stakes",
+      "phrase": "ownership interest in its minority investment in iCapital Network Inc.",
+      "page": 26,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$80M",
+      "label": "Q3 2026 noncash pre-tax gain on the minority investment in Securitize",
+      "category": "stakes",
+      "phrase": "$80 million in connection with the Company's minority investment in Securitize",
+      "page": 59,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.2B",
+      "label": "Cash price of the Preqin private markets data acquisition, March 2025",
+      "category": "stakes",
+      "phrase": "a leading provider of private markets data, for £2.5 billion",
+      "page": 13,
+      "section": "I.1",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "iShares",
+    "Aladdin",
+    "Aladdin Wealth",
+    "eFront",
+    "Preqin",
+    "Cachematrix",
+    "LifePath",
+    "Aperio",
+    "SpiderRock"
+  ],
+  "technologies": [
+    "Aladdin",
+    "eFront",
+    "Cachematrix"
+  ],
+  "brief": [
+    "BlackRock's third-quarter 2026 revenue grew 19% and diluted EPS 25%, with net income of $1,659M. Assets under management reached $15.5T, with $175B of long-term net inflows in the quarter.",
+    "The quarter carried a $564M noncash expense from contingent consideration for GIP and HPS. Institutional index strategies saw $104B of net outflows over nine months, and the coal antitrust suit by thirteen state attorneys general continues, with Vanguard and State Street as co-defendants."
+  ]
 }

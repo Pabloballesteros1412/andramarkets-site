@@ -1,31 +1,240 @@
 {
   "findings": [
-    {"value": "$5.2B", "label": "Q3 2026 net income, against $3.8B a year earlier", "category": "capital", "phrase": "Citigroup reported net income of $5.2 billion, or $2.85 per share", "page": 8, "section": "I.2", "kind": "pos"},
-    {"value": "$23.8B", "label": "Q3 2026 revenues, up 8% on a year earlier", "category": "capital", "phrase": "Citigroup revenues of $23.8 billion increased 8%", "page": 8, "section": "I.2", "kind": "pos"},
-    {"value": "$4.1B", "label": "Returned to common shareholders in Q3 via buybacks ($3.0B) and dividends", "category": "capital", "phrase": "Citi returned $4.1 billion to common shareholders", "page": 8, "section": "I.2", "kind": "neutral"},
-    {"value": "12.8%", "label": "CET1 capital ratio at Sept 30, 2026, down from 13.3% a year earlier", "category": "capital", "phrase": "Citigroup's CET1 Capital ratio was 12.8% as of September 30, 2026", "page": 9, "section": "I.2", "kind": "neutral"},
-    {"value": "11.5%", "label": "Q3 2026 return on tangible common equity, up from 8.0%", "category": "capital", "phrase": "Return on tangible common equity (RoTCE)(4) 11.5 8.0 12.6 8.6", "page": 12, "section": "I.2", "kind": "pos"},
-    {"value": "+15%", "label": "Services revenue growth in Q3 2026, led by TTS and Securities Services", "category": "products", "phrase": "Revenues increased 15%, driven by growth in TTS and Securities Services", "page": 20, "section": "I.2", "kind": "pos"},
-    {"value": "+77%", "label": "Equity capital markets (ECM) revenue growth in Q3 2026", "category": "products", "phrase": "ECM revenues increased 77%, driven by fee growth across products", "page": 26, "section": "I.2", "kind": "pos"},
-    {"value": "$38B", "label": "Wealth net new investment assets in Q3 2026", "category": "products", "phrase": "NNIA generation was $38 billion for the third quarter", "page": 29, "section": "I.2", "kind": "pos"},
-    {"value": "−8%", "label": "U.S. Consumer Cards Q3 net income change, to $851M", "category": "products", "phrase": "Net income of $851 million decreased 8%.", "page": 32, "section": "I.2", "kind": "neg"},
-    {"value": "51%", "label": "Citi's remaining share of Banamex voting stock after the 24% stake sale", "category": "stakes", "phrase": "Citi currently owns 51% of the voting stock of Banamex", "page": 33, "section": "I.2", "kind": "neutral"},
-    {"value": "$9B", "label": "Unrealized CTA losses tied to Banamex, to hit earnings at deconsolidation", "category": "stakes", "phrase": "approximately $9 billion of unrealized cumulative translation adjustment (CTA) losses", "page": 33, "section": "I.2", "kind": "neg"},
-    {"value": "+46%", "label": "Q3 rise in All Other net credit losses, on Mexico Consumer volume and seasoning", "category": "risk", "phrase": "Net credit losses increased 46%, driven by higher volume", "page": 35, "section": "I.2", "kind": "neg"},
-    {"value": "$1.1T", "label": "Available liquidity resources at Sept 30, 2026", "category": "capital", "phrase": "Citigroup had approximately $1.1 trillion of available liquidity resources", "page": 68, "section": "I.2", "kind": "pos"},
-    {"value": "$35.9B", "label": "Long-term debt maturing in 2027, of $345.8B outstanding", "category": "capital", "phrase": "Total LTD 86.9 10.9 35.9 62.2 43.1 28.5 29.1 136.1 345.8", "page": 71, "section": "I.2", "kind": "neutral"},
-    {"value": "$78.4B", "label": "Exposure to Mexico, Citi's second-largest outside the U.S.", "category": "risk", "phrase": "Mexico 8.9 32.1 10.7 8.7 (2.3) 20.3 78.4 80.8 3.9", "page": 85, "section": "I.2", "kind": "neutral"},
-    {"value": "$4.5B", "label": "Added credit reserves if the downside scenario got 100% weight", "category": "risk", "phrase": "hypothetical incremental increase in the ACL of approximately $4.5 billion", "page": 89, "section": "I.2", "kind": "neg"},
-    {"value": "AI", "label": "Risk of relying on a few third-party AI vendors and model providers", "category": "tech", "phrase": "reliance on a limited number of third-party AI vendors", "page": 91, "section": "I.2", "kind": "neg"},
-    {"value": "$2,346M", "label": "Q3 2026 technology and communication expense", "category": "tech", "phrase": "Technology/communication 2,346 2,325 6,950 6,994", "page": 95, "section": "8", "kind": "neutral"},
-    {"value": "−$22,175M", "label": "Operating cash flow, first nine months of 2026", "category": "capital", "phrase": "Net cash provided by (used in) operating activities of continuing operations (22,175)", "page": 101, "section": "8", "kind": "neutral"},
-    {"value": "$4,473M", "label": "Capital spending on premises, equipment and software, nine months 2026", "category": "capital", "phrase": "Capital expenditures on premises and equipment and capitalized software (4,473)", "page": 101, "section": "8", "kind": "neutral"},
-    {"value": "$1.2B", "label": "Pretax loss on the sale of AO Citibank, Citi's Russia unit, to RenCap", "category": "stakes", "phrase": "pretax loss on sale of approximately $1.2 billion", "page": 105, "section": "8", "kind": "neg"},
-    {"value": "$2.4B", "label": "Cash received for the 24% Banamex stake sold to investors", "category": "stakes", "phrase": "Citi received total cash consideration of approximately $2.4 billion", "page": 105, "section": "8", "kind": "pos"},
-    {"value": "$7B", "label": "Additional American Airlines co-branded card portfolio bought in Q2 2026", "category": "stakes", "phrase": "acquisition of approximately $7 billion of the additional American Airlines", "page": 132, "section": "8", "kind": "neutral"},
-    {"value": "$1.1B", "label": "Upper estimate of reasonably possible unaccrued legal losses", "category": "risk", "phrase": "reasonably possible unaccrued loss for these matters ranges up to approximately", "page": 198, "section": "8", "kind": "neg"}
+    {
+      "value": "$5.2B",
+      "label": "Q3 2026 net income, against $3.8B a year earlier",
+      "category": "capital",
+      "phrase": "Citigroup reported net income of $5.2 billion, or $2.85 per share",
+      "page": 8,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$23.8B",
+      "label": "Q3 2026 revenues, up 8% on a year earlier",
+      "category": "capital",
+      "phrase": "Citigroup revenues of $23.8 billion increased 8%",
+      "page": 8,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$4.1B",
+      "label": "Returned to common shareholders in Q3 via buybacks ($3.0B) and dividends",
+      "category": "capital",
+      "phrase": "Citi returned $4.1 billion to common shareholders",
+      "page": 8,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "12.8%",
+      "label": "CET1 capital ratio at Sept 30, 2026, down from 13.3% a year earlier",
+      "category": "capital",
+      "phrase": "Citigroup's CET1 Capital ratio was 12.8% as of September 30, 2026",
+      "page": 9,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "11.5%",
+      "label": "Q3 2026 return on tangible common equity, up from 8.0%",
+      "category": "capital",
+      "phrase": "Return on tangible common equity (RoTCE)(4) 11.5 8.0 12.6 8.6",
+      "page": 12,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+15%",
+      "label": "Services revenue growth in Q3 2026, led by TTS and Securities Services",
+      "category": "products",
+      "phrase": "Revenues increased 15%, driven by growth in TTS and Securities Services",
+      "page": 20,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+77%",
+      "label": "Equity capital markets (ECM) revenue growth in Q3 2026",
+      "category": "products",
+      "phrase": "ECM revenues increased 77%, driven by fee growth across products",
+      "page": 26,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$38B",
+      "label": "Wealth net new investment assets in Q3 2026",
+      "category": "products",
+      "phrase": "NNIA generation was $38 billion for the third quarter",
+      "page": 29,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−8%",
+      "label": "U.S. Consumer Cards Q3 net income change, to $851M",
+      "category": "products",
+      "phrase": "Net income of $851 million decreased 8%.",
+      "page": 32,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "51%",
+      "label": "Citi's remaining share of Banamex voting stock after the 24% stake sale",
+      "category": "stakes",
+      "phrase": "Citi currently owns 51% of the voting stock of Banamex",
+      "page": 33,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9B",
+      "label": "Unrealized CTA losses tied to Banamex, to hit earnings at deconsolidation",
+      "category": "stakes",
+      "phrase": "approximately $9 billion of unrealized cumulative translation adjustment (CTA) losses",
+      "page": 33,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+46%",
+      "label": "Q3 rise in All Other net credit losses, on Mexico Consumer volume and seasoning",
+      "category": "risk",
+      "phrase": "Net credit losses increased 46%, driven by higher volume",
+      "page": 35,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$1.1T",
+      "label": "Available liquidity resources at Sept 30, 2026",
+      "category": "capital",
+      "phrase": "Citigroup had approximately $1.1 trillion of available liquidity resources",
+      "page": 68,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$35.9B",
+      "label": "Long-term debt maturing in 2027, of $345.8B outstanding",
+      "category": "capital",
+      "phrase": "Total LTD 86.9 10.9 35.9 62.2 43.1 28.5 29.1 136.1 345.8",
+      "page": 71,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$78.4B",
+      "label": "Exposure to Mexico, Citi's second-largest outside the U.S.",
+      "category": "risk",
+      "phrase": "Mexico 8.9 32.1 10.7 8.7 (2.3) 20.3 78.4 80.8 3.9",
+      "page": 85,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4.5B",
+      "label": "Added credit reserves if the downside scenario got 100% weight",
+      "category": "risk",
+      "phrase": "hypothetical incremental increase in the ACL of approximately $4.5 billion",
+      "page": 89,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "AI",
+      "label": "Risk of relying on a few third-party AI vendors and model providers",
+      "category": "tech",
+      "phrase": "reliance on a limited number of third-party AI vendors",
+      "page": 91,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$2,346M",
+      "label": "Q3 2026 technology and communication expense",
+      "category": "tech",
+      "phrase": "Technology/communication 2,346 2,325 6,950 6,994",
+      "page": 95,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$22,175M",
+      "label": "Operating cash flow, first nine months of 2026",
+      "category": "capital",
+      "phrase": "Net cash provided by (used in) operating activities of continuing operations (22,175)",
+      "page": 101,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$4,473M",
+      "label": "Capital spending on premises, equipment and software, nine months 2026",
+      "category": "capital",
+      "phrase": "Capital expenditures on premises and equipment and capitalized software (4,473)",
+      "page": 101,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.2B",
+      "label": "Pretax loss on the sale of AO Citibank, Citi's Russia unit, to RenCap",
+      "category": "stakes",
+      "phrase": "pretax loss on sale of approximately $1.2 billion",
+      "page": 105,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.4B",
+      "label": "Cash received for the 24% Banamex stake sold to investors",
+      "category": "stakes",
+      "phrase": "Citi received total cash consideration of approximately $2.4 billion",
+      "page": 105,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$7B",
+      "label": "Additional American Airlines co-branded card portfolio bought in Q2 2026",
+      "category": "stakes",
+      "phrase": "acquisition of approximately $7 billion of the additional American Airlines",
+      "page": 132,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.1B",
+      "label": "Upper estimate of reasonably possible unaccrued legal losses",
+      "category": "risk",
+      "phrase": "reasonably possible unaccrued loss for these matters ranges up to approximately",
+      "page": 198,
+      "section": "8",
+      "kind": "neg"
+    }
   ],
   "competitors": [],
-  "products": ["Treasury and Trade Solutions", "Securities Services", "Citigold", "Private Bank", "Wealth at Work", "General Purpose Credit Cards", "Private Label Credit Cards", "Installment Lending", "American Airlines co-branded card"],
-  "technologies": ["Agentic AI", "Frontier AI"]
+  "products": [
+    "Treasury and Trade Solutions",
+    "Securities Services",
+    "Citigold",
+    "Private Bank",
+    "Wealth at Work",
+    "General Purpose Credit Cards",
+    "Private Label Credit Cards",
+    "Installment Lending",
+    "American Airlines co-branded card"
+  ],
+  "technologies": [
+    "Agentic AI",
+    "Frontier AI"
+  ],
+  "brief": [
+    "Citigroup's third-quarter 2026 net income was $5.2B on revenues of $23.8B, up 8%. Services revenue grew 15% and equity capital markets 77%, and return on tangible common equity rose to 11.5%.",
+    "The CET1 ratio slipped to 12.8%. Citi keeps 51% of Banamex's voting stock, with $9B of unrealized losses to hit earnings at deconsolidation, and recorded a $1.2B pretax loss on the sale of its Russia unit."
+  ]
 }

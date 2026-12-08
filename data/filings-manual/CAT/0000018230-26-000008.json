@@ -1,298 +1,302 @@
 {
- "findings": [
-  {
-   "value": "$67.589B",
-   "label": "2025 sales and revenues, up 4% on $64.809B in 2024",
-   "category": "capital",
-   "phrase": "Sales and revenues for 2025 were $67.589 billion",
-   "page": 28,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$18.81",
-   "label": "2025 profit per diluted share, against $22.05 in 2024",
-   "category": "capital",
-   "phrase": "Profit per share was $18.81 in 2025",
-   "page": 28,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "16.5%",
-   "label": "2025 operating profit margin, against 20.2% in 2024",
-   "category": "capital",
-   "phrase": "Operating profit margin was 16.5 percent in 2025",
-   "page": 33,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "$11.739B",
-   "label": "2025 consolidated operating cash flow, down $296M on 2024",
-   "category": "capital",
-   "phrase": "Consolidated operating cash flow for 2025 was $11.739 billion",
-   "page": 38,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$43.330B",
-   "label": "Total debt at end of 2025, up $4.921B on a year earlier",
-   "category": "capital",
-   "phrase": "Total debt as of December 31, 2025 was $43.330 billion",
-   "page": 38,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "$5.190B",
-   "label": "Caterpillar common stock repurchased in 2025",
-   "category": "capital",
-   "phrase": "In 2025, we repurchased $5.190 billion of Caterpillar common stock",
-   "page": 41,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$9,484M",
-   "label": "2025 Machinery, Power & Energy free cash flow, against $9,449M in 2024",
-   "category": "capital",
-   "phrase": "MP&E free cash flow 9,484 9,449",
-   "page": 49,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "7%",
-   "label": "2026 sales and revenues expected near top of 5% to 7% growth target",
-   "category": "capital",
-   "phrase": "grow around the top end of our 5 to 7 percent",
-   "page": 29,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$3.5B",
-   "label": "Expected 2026 capital expenditures, against $2.794B in 2025",
-   "category": "capital",
-   "phrase": "We expect MP&E’s capital expenditures in 2026 to be about $3.5 billion",
-   "page": 40,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$180.9B",
-   "label": "Market value of stock held by non-affiliates at June 30, 2025",
-   "category": "capital",
-   "phrase": "was approximately $180.9 billion",
-   "page": 2,
-   "section": "",
-   "kind": "neutral"
-  },
-  {
-   "value": "$2.6B",
-   "label": "Expected tariff cost in 2026, $800M more than in 2025",
-   "category": "risk",
-   "phrase": "expect the impact from tariffs to be around $2.6 billion in 2026",
-   "page": 29,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "−$2.148B",
-   "label": "Hit to 2025 operating profit from manufacturing costs, mostly tariffs",
-   "category": "risk",
-   "phrase": "unfavorable manufacturing costs of $2.148 billion",
-   "page": 33,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "−$1.136B",
-   "label": "Price realization hit to 2025 Construction Industries sales",
-   "category": "risk",
-   "phrase": "unfavorable price realization of $1.136 billion",
-   "page": 34,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "−$497M",
-   "label": "2025 revenue cut from higher dealer discounts on prior-period sales",
-   "category": "risk",
-   "phrase": "we recognized a decrease in revenue of $497 million",
-   "page": 67,
-   "section": "8",
-   "kind": "neg"
-  },
-  {
-   "value": "Brazil",
-   "label": "Tax and customs disputes with Brazilian authorities over export activities",
-   "category": "risk",
-   "phrase": "tax and customs disputes with federal, state and municipal authorities in Brazil",
-   "page": 115,
-   "section": "8",
-   "kind": "neutral"
-  },
-  {
-   "value": "Komatsu",
-   "label": "Named global competitor in construction machinery",
-   "category": "rivals",
-   "phrase": "Komatsu Ltd., Kubota Farm & Industrial Machinery",
-   "page": 2,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "Cummins",
-   "label": "Named principal global competitor in reciprocating engines and turbines",
-   "category": "rivals",
-   "phrase": "Principal global competitors include Cummins Inc., Deutz AG",
-   "page": 3,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "Wabtec",
-   "label": "Named global competitor in rail-related businesses",
-   "category": "rivals",
-   "phrase": "our global competitors include Wabtec Corp",
-   "page": 3,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$51.2B",
-   "label": "Firm order backlog at end of 2025, against $30.0B a year earlier",
-   "category": "products",
-   "phrase": "backlog believed to be firm was approximately $51.2 billion",
-   "page": 6,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "+32%",
-   "label": "2025 Power Generation sales growth, to $10,275M",
-   "category": "products",
-   "phrase": "Power Generation 10,275 7,756 2,519 32",
-   "page": 35,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "AI",
-   "label": "2026 power generation growth seen from data centers for cloud and AI",
-   "category": "products",
-   "phrase": "generative Artificial Intelligence (AI)",
-   "page": 29,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$790M",
-   "label": "Purchase price of mining software company RPMGlobal, court-approved Feb 2026",
-   "category": "stakes",
-   "phrase": "with a purchase price of approximately $790 million",
-   "page": 41,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "80%",
-   "label": "Share of the Japanese market covered by the company-owned Japan dealer",
-   "category": "stakes",
-   "phrase": "covers approximately 80% of the Japanese market",
-   "page": 6,
-   "section": "1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$2,148M",
-   "label": "2025 research and development expenses, against $2,107M in 2024",
-   "category": "tech",
-   "phrase": "Research and development expenses 2,148 2,107 2,108",
-   "page": 58,
-   "section": "8",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1,774M",
-   "label": "2025 Power & Energy capital expenditures, against $1,279M in 2024",
-   "category": "tech",
-   "phrase": "Power & Energy 1,774 1,279 944",
-   "page": 122,
-   "section": "8",
-   "kind": "neutral"
-  }
- ],
- "competitors": [
-  "CASE",
-  "Deere & Company",
-  "Doosan Bobcat",
-  "Hitachi Construction Machinery Co., Ltd.",
-  "Hyundai Construction Equipment Co., Ltd.",
-  "J.C. Bamford Excavators Ltd.",
-  "Kobelco Construction Machinery",
-  "Komatsu Ltd.",
-  "Kubota Corporation",
-  "Sany Heavy Industry Co., Ltd.",
-  "Volvo Construction Equipment",
-  "Guangxi LiuGong Machinery Co., Ltd.",
-  "XCMG Construction Machinery Co., Ltd.",
-  "Epiroc AB",
-  "Liebherr-International AG",
-  "Sandvik AB",
-  "Cummins Inc.",
-  "Deutz AG",
-  "Rolls-Royce Power Systems AG",
-  "Siemens Energy AG",
-  "GE Vernova Inc.",
-  "INNIO Group",
-  "Generac Holdings Inc.",
-  "Wabtec Corp",
-  "Alstom SA"
- ],
- "products": [
-  "Cat Financial",
-  "SEM",
-  "Perkins",
-  "FG Wilson",
-  "EMD",
-  "MWM",
-  "Progress Rail",
-  "Solar Turbines",
-  "asphalt pavers",
-  "backhoe loaders",
-  "motor graders",
-  "track-type tractors",
-  "wheel loaders",
-  "skid steer loaders",
-  "telehandlers",
-  "large mining trucks",
-  "off-highway trucks",
-  "hydraulic shovels",
-  "electric rope shovels",
-  "draglines",
-  "rotary drills",
-  "generator sets",
-  "diesel-electric locomotives",
-  "centrifugal gas compressors",
-  "turbines"
- ],
- "technologies": [
-  "autonomous machine capabilities",
-  "fleet management",
-  "equipment management analytics",
-  "electrified powertrain",
-  "zero-emission power sources",
-  "reciprocating engines",
-  "gas compression",
-  "hybrid locomotives",
-  "generative Artificial Intelligence",
-  "cloud computing",
-  "mining software solutions",
-  "NIST",
-  "ISO 27001"
- ]
+  "findings": [
+    {
+      "value": "$67.589B",
+      "label": "2025 sales and revenues, up 4% on $64.809B in 2024",
+      "category": "capital",
+      "phrase": "Sales and revenues for 2025 were $67.589 billion",
+      "page": 28,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$18.81",
+      "label": "2025 profit per diluted share, against $22.05 in 2024",
+      "category": "capital",
+      "phrase": "Profit per share was $18.81 in 2025",
+      "page": 28,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "16.5%",
+      "label": "2025 operating profit margin, against 20.2% in 2024",
+      "category": "capital",
+      "phrase": "Operating profit margin was 16.5 percent in 2025",
+      "page": 33,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$11.739B",
+      "label": "2025 consolidated operating cash flow, down $296M on 2024",
+      "category": "capital",
+      "phrase": "Consolidated operating cash flow for 2025 was $11.739 billion",
+      "page": 38,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$43.330B",
+      "label": "Total debt at end of 2025, up $4.921B on a year earlier",
+      "category": "capital",
+      "phrase": "Total debt as of December 31, 2025 was $43.330 billion",
+      "page": 38,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$5.190B",
+      "label": "Caterpillar common stock repurchased in 2025",
+      "category": "capital",
+      "phrase": "In 2025, we repurchased $5.190 billion of Caterpillar common stock",
+      "page": 41,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$9,484M",
+      "label": "2025 Machinery, Power & Energy free cash flow, against $9,449M in 2024",
+      "category": "capital",
+      "phrase": "MP&E free cash flow 9,484 9,449",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "7%",
+      "label": "2026 sales and revenues expected near top of 5% to 7% growth target",
+      "category": "capital",
+      "phrase": "grow around the top end of our 5 to 7 percent",
+      "page": 29,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.5B",
+      "label": "Expected 2026 capital expenditures, against $2.794B in 2025",
+      "category": "capital",
+      "phrase": "We expect MP&E’s capital expenditures in 2026 to be about $3.5 billion",
+      "page": 40,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$180.9B",
+      "label": "Market value of stock held by non-affiliates at June 30, 2025",
+      "category": "capital",
+      "phrase": "was approximately $180.9 billion",
+      "page": 2,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.6B",
+      "label": "Expected tariff cost in 2026, $800M more than in 2025",
+      "category": "risk",
+      "phrase": "expect the impact from tariffs to be around $2.6 billion in 2026",
+      "page": 29,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "−$2.148B",
+      "label": "Hit to 2025 operating profit from manufacturing costs, mostly tariffs",
+      "category": "risk",
+      "phrase": "unfavorable manufacturing costs of $2.148 billion",
+      "page": 33,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "−$1.136B",
+      "label": "Price realization hit to 2025 Construction Industries sales",
+      "category": "risk",
+      "phrase": "unfavorable price realization of $1.136 billion",
+      "page": 34,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "−$497M",
+      "label": "2025 revenue cut from higher dealer discounts on prior-period sales",
+      "category": "risk",
+      "phrase": "we recognized a decrease in revenue of $497 million",
+      "page": 67,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "Brazil",
+      "label": "Tax and customs disputes with Brazilian authorities over export activities",
+      "category": "risk",
+      "phrase": "tax and customs disputes with federal, state and municipal authorities in Brazil",
+      "page": 115,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "Komatsu",
+      "label": "Named global competitor in construction machinery",
+      "category": "rivals",
+      "phrase": "Komatsu Ltd., Kubota Farm & Industrial Machinery",
+      "page": 2,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Cummins",
+      "label": "Named principal global competitor in reciprocating engines and turbines",
+      "category": "rivals",
+      "phrase": "Principal global competitors include Cummins Inc., Deutz AG",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "Wabtec",
+      "label": "Named global competitor in rail-related businesses",
+      "category": "rivals",
+      "phrase": "our global competitors include Wabtec Corp",
+      "page": 3,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$51.2B",
+      "label": "Firm order backlog at end of 2025, against $30.0B a year earlier",
+      "category": "products",
+      "phrase": "backlog believed to be firm was approximately $51.2 billion",
+      "page": 6,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+32%",
+      "label": "2025 Power Generation sales growth, to $10,275M",
+      "category": "products",
+      "phrase": "Power Generation 10,275 7,756 2,519 32",
+      "page": 35,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "AI",
+      "label": "2026 power generation growth seen from data centers for cloud and AI",
+      "category": "products",
+      "phrase": "generative Artificial Intelligence (AI)",
+      "page": 29,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$790M",
+      "label": "Purchase price of mining software company RPMGlobal, court-approved Feb 2026",
+      "category": "stakes",
+      "phrase": "with a purchase price of approximately $790 million",
+      "page": 41,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "80%",
+      "label": "Share of the Japanese market covered by the company-owned Japan dealer",
+      "category": "stakes",
+      "phrase": "covers approximately 80% of the Japanese market",
+      "page": 6,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2,148M",
+      "label": "2025 research and development expenses, against $2,107M in 2024",
+      "category": "tech",
+      "phrase": "Research and development expenses 2,148 2,107 2,108",
+      "page": 58,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,774M",
+      "label": "2025 Power & Energy capital expenditures, against $1,279M in 2024",
+      "category": "tech",
+      "phrase": "Power & Energy 1,774 1,279 944",
+      "page": 122,
+      "section": "8",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "CASE",
+    "Deere & Company",
+    "Doosan Bobcat",
+    "Hitachi Construction Machinery Co., Ltd.",
+    "Hyundai Construction Equipment Co., Ltd.",
+    "J.C. Bamford Excavators Ltd.",
+    "Kobelco Construction Machinery",
+    "Komatsu Ltd.",
+    "Kubota Corporation",
+    "Sany Heavy Industry Co., Ltd.",
+    "Volvo Construction Equipment",
+    "Guangxi LiuGong Machinery Co., Ltd.",
+    "XCMG Construction Machinery Co., Ltd.",
+    "Epiroc AB",
+    "Liebherr-International AG",
+    "Sandvik AB",
+    "Cummins Inc.",
+    "Deutz AG",
+    "Rolls-Royce Power Systems AG",
+    "Siemens Energy AG",
+    "GE Vernova Inc.",
+    "INNIO Group",
+    "Generac Holdings Inc.",
+    "Wabtec Corp",
+    "Alstom SA"
+  ],
+  "products": [
+    "Cat Financial",
+    "SEM",
+    "Perkins",
+    "FG Wilson",
+    "EMD",
+    "MWM",
+    "Progress Rail",
+    "Solar Turbines",
+    "asphalt pavers",
+    "backhoe loaders",
+    "motor graders",
+    "track-type tractors",
+    "wheel loaders",
+    "skid steer loaders",
+    "telehandlers",
+    "large mining trucks",
+    "off-highway trucks",
+    "hydraulic shovels",
+    "electric rope shovels",
+    "draglines",
+    "rotary drills",
+    "generator sets",
+    "diesel-electric locomotives",
+    "centrifugal gas compressors",
+    "turbines"
+  ],
+  "technologies": [
+    "autonomous machine capabilities",
+    "fleet management",
+    "equipment management analytics",
+    "electrified powertrain",
+    "zero-emission power sources",
+    "reciprocating engines",
+    "gas compression",
+    "hybrid locomotives",
+    "generative Artificial Intelligence",
+    "cloud computing",
+    "mining software solutions",
+    "NIST",
+    "ISO 27001"
+  ],
+  "brief": [
+    "Caterpillar's 2025 sales and revenues were $67.589B, up 4%, but profit per share fell to $18.81 from $22.05 and operating margin to 16.5%. Manufacturing costs, mostly tariffs, took $2.148B off operating profit.",
+    "The company expects tariffs to cost $2.6B in 2026. Backlog rose to $51.2B from $30.0B, and Power Generation sales grew 32%, with further growth seen from data centers for cloud and AI."
+  ]
 }

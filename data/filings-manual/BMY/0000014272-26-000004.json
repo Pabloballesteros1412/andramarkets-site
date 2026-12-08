@@ -1,32 +1,291 @@
 {
   "findings": [
-    {"value": "$48,194M", "label": "2025 total revenues, roughly flat on $48,300M in 2024", "category": "capital", "phrase": "Total Revenues 48,194 48,300 45,006", "page": 73, "section": "8", "kind": "neutral"},
-    {"value": "$3.46", "label": "2025 diluted EPS, against a loss of $4.41 a share in 2024", "category": "capital", "phrase": "Diluted 3.46 (4.41) 3.86", "page": 73, "section": "8", "kind": "pos"},
-    {"value": "$14,156M", "label": "2025 operating cash flow, down from $15,190M in 2024", "category": "capital", "phrase": "Net cash provided by operating activities 14,156 15,190 13,860", "page": 75, "section": "8", "kind": "neutral"},
-    {"value": "$1.3B", "label": "Capital expenditures expected in 2026, about level with 2025", "category": "capital", "phrase": "are expected to be approximately $1.3 billion in 2026", "page": 60, "section": "7", "kind": "neutral"},
-    {"value": "−$4.4B", "label": "Fall in net debt during 2025, to $34.0B", "category": "capital", "phrase": "our net debt position decreased by $4.4 billion", "page": 59, "section": "7", "kind": "pos"},
-    {"value": "$2.0B", "label": "Cost savings targeted by end of 2027 from the productivity initiative", "category": "capital", "phrase": "realize approximately $2.0 billion in cost savings", "page": 41, "section": "7", "kind": "pos"},
-    {"value": "$94,188M", "label": "Market value of shares held by non-affiliates at mid-2025", "category": "capital", "phrase": "registrant’s most recently completed second fiscal quarter was approximately", "page": 1, "section": "", "kind": "neutral"},
-    {"value": "Orencia", "label": "Orencia picked by HHS for Medicare price negotiation from 2028", "category": "risk", "phrase": "the HHS selected Orencia as a medicine subject to", "page": 42, "section": "7", "kind": "neg"},
-    {"value": "80%", "label": "Cash-pay discounts off list price agreed with the U.S. government", "category": "risk", "phrase": "at discounts approximately 80% off current list prices", "page": 19, "section": "1", "kind": "neg"},
-    {"value": "$2.7B", "label": "2025 pretax income from royalties; Keytruda and Tecentriq streams end in 2026", "category": "risk", "phrase": "Pretax income generated from royalties was approximately $2.7 billion", "page": 32, "section": "1A", "kind": "neutral"},
-    {"value": "87%", "label": "Share of gross U.S. revenues from the three largest wholesalers", "category": "risk", "phrase": "three largest wholesalers currently account for approximately 87%", "page": 62, "section": "7", "kind": "neg"},
-    {"value": "$6.4B", "label": "Celgene CVR obligation at the centre of the trustee's lawsuit", "category": "risk", "phrase": "allegedly avoiding a $6.4 billion potential obligation", "page": 118, "section": "8", "kind": "neg"},
-    {"value": "−11%", "label": "2025 R&D expense of $9,951M, down from $11,159M", "category": "tech", "phrase": "Research and development 9,951 11,159 (11)", "page": 54, "section": "7", "kind": "neutral"},
-    {"value": "45", "label": "Unique assets in development in the pipeline", "category": "tech", "phrase": "We have a broad pipeline with over 45 unique assets", "page": 9, "section": "1", "kind": "pos"},
-    {"value": "Indianapolis", "label": "Radiopharmaceutical manufacturing site opened in 2025", "category": "tech", "phrase": "opened a radiopharmaceutical manufacturing facility in Indianapolis, Indiana in 2025", "page": 9, "section": "1", "kind": "pos"},
-    {"value": "Leiden", "label": "New cell therapy manufacturing plant completed in 2025", "category": "tech", "phrase": "cell therapy manufacturing facility in Leiden, Netherlands", "page": 20, "section": "1", "kind": "pos"},
-    {"value": "$1.5B", "label": "Upfront paid to BioNTech for the pumitamig collaboration", "category": "stakes", "phrase": "BMS made an upfront payment to BioNTech of $1.5 billion", "page": 85, "section": "8", "kind": "neutral"},
-    {"value": "$1.7B", "label": "All-cash price for Orbital Therapeutics, completed December 2025", "category": "stakes", "phrase": "in an all-cash transaction for total consideration of $1.7 billion", "page": 87, "section": "8", "kind": "neutral"},
-    {"value": "$18.3B", "label": "Potential contingent R&D milestone payments owed to third parties", "category": "stakes", "phrase": "We are committed to an aggregate $18.3 billion", "page": 61, "section": "7", "kind": "neutral"},
-    {"value": "−14%", "label": "Abecma U.S. revenue fall on competition in BCMA therapies", "category": "rivals", "phrase": "lower demand from increased competition in BCMA targeted therapies", "page": 51, "section": "7", "kind": "neg"},
-    {"value": "Azurity", "label": "Filed to market apixaban, challenging an Eliquis formulation patent", "category": "rivals", "phrase": "BMS received a Notice Letter from Azurity Pharmaceuticals", "page": 117, "section": "8", "kind": "neg"},
-    {"value": "Sandoz", "label": "Sought to market generic pomalidomide; case settled November 2025", "category": "rivals", "phrase": "Celgene received a Notice Letter from Sandoz Inc.", "page": 117, "section": "8", "kind": "neutral"},
-    {"value": "+17%", "label": "Growth Portfolio revenue rise in 2025, to $26,409M", "category": "products", "phrase": "Total Growth Portfolio 26,409 22,563 17", "page": 49, "section": "7", "kind": "pos"},
-    {"value": "$14,443M", "label": "2025 Eliquis revenue, the largest product, up 8%", "category": "products", "phrase": "Eliquis 14,443 13,333 8", "page": 49, "section": "7", "kind": "pos"},
-    {"value": "−49%", "label": "Revlimid revenue fall in 2025 on generic erosion", "category": "products", "phrase": "Revlimid 2,951 5,773 (49)", "page": 49, "section": "7", "kind": "neg"}
+    {
+      "value": "$48,194M",
+      "label": "2025 total revenues, roughly flat on $48,300M in 2024",
+      "category": "capital",
+      "phrase": "Total Revenues 48,194 48,300 45,006",
+      "page": 73,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.46",
+      "label": "2025 diluted EPS, against a loss of $4.41 a share in 2024",
+      "category": "capital",
+      "phrase": "Diluted 3.46 (4.41) 3.86",
+      "page": 73,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$14,156M",
+      "label": "2025 operating cash flow, down from $15,190M in 2024",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 14,156 15,190 13,860",
+      "page": 75,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.3B",
+      "label": "Capital expenditures expected in 2026, about level with 2025",
+      "category": "capital",
+      "phrase": "are expected to be approximately $1.3 billion in 2026",
+      "page": 60,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$4.4B",
+      "label": "Fall in net debt during 2025, to $34.0B",
+      "category": "capital",
+      "phrase": "our net debt position decreased by $4.4 billion",
+      "page": 59,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.0B",
+      "label": "Cost savings targeted by end of 2027 from the productivity initiative",
+      "category": "capital",
+      "phrase": "realize approximately $2.0 billion in cost savings",
+      "page": 41,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$94,188M",
+      "label": "Market value of shares held by non-affiliates at mid-2025",
+      "category": "capital",
+      "phrase": "registrant’s most recently completed second fiscal quarter was approximately",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    },
+    {
+      "value": "Orencia",
+      "label": "Orencia picked by HHS for Medicare price negotiation from 2028",
+      "category": "risk",
+      "phrase": "the HHS selected Orencia as a medicine subject to",
+      "page": 42,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "80%",
+      "label": "Cash-pay discounts off list price agreed with the U.S. government",
+      "category": "risk",
+      "phrase": "at discounts approximately 80% off current list prices",
+      "page": 19,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.7B",
+      "label": "2025 pretax income from royalties; Keytruda and Tecentriq streams end in 2026",
+      "category": "risk",
+      "phrase": "Pretax income generated from royalties was approximately $2.7 billion",
+      "page": 32,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "87%",
+      "label": "Share of gross U.S. revenues from the three largest wholesalers",
+      "category": "risk",
+      "phrase": "three largest wholesalers currently account for approximately 87%",
+      "page": 62,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$6.4B",
+      "label": "Celgene CVR obligation at the centre of the trustee's lawsuit",
+      "category": "risk",
+      "phrase": "allegedly avoiding a $6.4 billion potential obligation",
+      "page": 118,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "−11%",
+      "label": "2025 R&D expense of $9,951M, down from $11,159M",
+      "category": "tech",
+      "phrase": "Research and development 9,951 11,159 (11)",
+      "page": 54,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "45",
+      "label": "Unique assets in development in the pipeline",
+      "category": "tech",
+      "phrase": "We have a broad pipeline with over 45 unique assets",
+      "page": 9,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "Indianapolis",
+      "label": "Radiopharmaceutical manufacturing site opened in 2025",
+      "category": "tech",
+      "phrase": "opened a radiopharmaceutical manufacturing facility in Indianapolis, Indiana in 2025",
+      "page": 9,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "Leiden",
+      "label": "New cell therapy manufacturing plant completed in 2025",
+      "category": "tech",
+      "phrase": "cell therapy manufacturing facility in Leiden, Netherlands",
+      "page": 20,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.5B",
+      "label": "Upfront paid to BioNTech for the pumitamig collaboration",
+      "category": "stakes",
+      "phrase": "BMS made an upfront payment to BioNTech of $1.5 billion",
+      "page": 85,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.7B",
+      "label": "All-cash price for Orbital Therapeutics, completed December 2025",
+      "category": "stakes",
+      "phrase": "in an all-cash transaction for total consideration of $1.7 billion",
+      "page": 87,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "$18.3B",
+      "label": "Potential contingent R&D milestone payments owed to third parties",
+      "category": "stakes",
+      "phrase": "We are committed to an aggregate $18.3 billion",
+      "page": 61,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "−14%",
+      "label": "Abecma U.S. revenue fall on competition in BCMA therapies",
+      "category": "rivals",
+      "phrase": "lower demand from increased competition in BCMA targeted therapies",
+      "page": 51,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "Azurity",
+      "label": "Filed to market apixaban, challenging an Eliquis formulation patent",
+      "category": "rivals",
+      "phrase": "BMS received a Notice Letter from Azurity Pharmaceuticals",
+      "page": 117,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "Sandoz",
+      "label": "Sought to market generic pomalidomide; case settled November 2025",
+      "category": "rivals",
+      "phrase": "Celgene received a Notice Letter from Sandoz Inc.",
+      "page": 117,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "+17%",
+      "label": "Growth Portfolio revenue rise in 2025, to $26,409M",
+      "category": "products",
+      "phrase": "Total Growth Portfolio 26,409 22,563 17",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$14,443M",
+      "label": "2025 Eliquis revenue, the largest product, up 8%",
+      "category": "products",
+      "phrase": "Eliquis 14,443 13,333 8",
+      "page": 49,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "−49%",
+      "label": "Revlimid revenue fall in 2025 on generic erosion",
+      "category": "products",
+      "phrase": "Revlimid 2,951 5,773 (49)",
+      "page": 49,
+      "section": "7",
+      "kind": "neg"
+    }
   ],
-  "competitors": ["Azurity Pharmaceuticals", "Sandoz", "Synthon", "Apotex", "Merck", "Roche", "AbbVie", "Amgen", "AstraZeneca", "Gilead", "GlaxoSmithKline", "Eli Lilly", "Novartis", "Regeneron", "Sanofi"],
-  "products": ["Opdivo", "Opdivo Qvantig", "Orencia", "Yervoy", "Reblozyl", "Breyanzi", "Opdualag", "Camzyos", "Zeposia", "Abecma", "Sotyktu", "Krazati", "Cobenfy", "Eliquis", "Revlimid", "Pomalyst", "Sprycel", "Abraxane", "Augtyro", "Onureg", "Inrebic", "Nulojix", "Empliciti", "Winrevair"],
-  "technologies": ["CAR-T", "CELMoD", "NEX-T", "Nab", "BrainTransporter", "ADC", "radiopharmaceutical", "protein degraders", "Ligand Directed Degrader", "in vivo CAR T-cell therapy", "bispecific antibody", "RNA medicines", "artificial intelligence"]
+  "competitors": [
+    "Azurity Pharmaceuticals",
+    "Sandoz",
+    "Synthon",
+    "Apotex",
+    "Merck",
+    "Roche",
+    "AbbVie",
+    "Amgen",
+    "AstraZeneca",
+    "Gilead",
+    "GlaxoSmithKline",
+    "Eli Lilly",
+    "Novartis",
+    "Regeneron",
+    "Sanofi"
+  ],
+  "products": [
+    "Opdivo",
+    "Opdivo Qvantig",
+    "Orencia",
+    "Yervoy",
+    "Reblozyl",
+    "Breyanzi",
+    "Opdualag",
+    "Camzyos",
+    "Zeposia",
+    "Abecma",
+    "Sotyktu",
+    "Krazati",
+    "Cobenfy",
+    "Eliquis",
+    "Revlimid",
+    "Pomalyst",
+    "Sprycel",
+    "Abraxane",
+    "Augtyro",
+    "Onureg",
+    "Inrebic",
+    "Nulojix",
+    "Empliciti",
+    "Winrevair"
+  ],
+  "technologies": [
+    "CAR-T",
+    "CELMoD",
+    "NEX-T",
+    "Nab",
+    "BrainTransporter",
+    "ADC",
+    "radiopharmaceutical",
+    "protein degraders",
+    "Ligand Directed Degrader",
+    "in vivo CAR T-cell therapy",
+    "bispecific antibody",
+    "RNA medicines",
+    "artificial intelligence"
+  ],
+  "brief": [
+    "Bristol Myers Squibb's 2025 revenues were $48,194M, roughly flat, with diluted EPS of $3.46 after a loss in 2024. Growth Portfolio revenue rose 17% to $26,409M, while Revlimid fell 49% on generic erosion.",
+    "Royalty streams from Keytruda and Tecentriq end in 2026, and Orencia has been picked for Medicare price negotiation from 2028. A trustee's lawsuit centres on a $6.4B Celgene CVR obligation, and the company targets $2.0B of cost savings by the end of 2027."
+  ]
 }
