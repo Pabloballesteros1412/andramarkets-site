@@ -797,6 +797,8 @@ The Company profile section was merged into Companies (owner's request, 30 Oct 2
 - **The white page.** The filing's text is shown as the document it is, dark ink on white, inside the black frame. Nothing else on the site uses a white ground.
 - **Four tones, the analyzer's own exception to the Rise and Fall Rule:** green for a finding that is good for the company, red for one that is bad, orange for a risk the company itself warns about, grey for a plain fact. Each highlight carries its figure and its label, so colour is never the only cue. Nothing else on the site borrows these.
 - **The summary** (`analyzer/summary/`) is the brief laid out on black A4 pages for the browser to print as a PDF: cover with the horse, The essentials, the findings with their source text, and the legal note. There red and green go back to the site rule: only on figures with a + or − sign.
+- **The banner is slim** (owner, 8 Dec 2026): three short rows over the filing, so the document fills the screen, and the site's space stands behind the frame.
+- **From the reading to the brief** (owner-approved, 8 Dec 2026): the drone rises, the filing falls away, each marked finding flies to it as a light in its tone while the count climbs, the lights line up and become the brief, and the drone parks in the corner. About three and a half seconds; Skip and reduced motion go straight to the brief.
 - No buy or sell advice anywhere: the reader's choices decide what is read, never what to do.
 
 ### Asset versions
