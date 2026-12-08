@@ -25,7 +25,7 @@
   var DATA_ROOT = "../../../data/filings/";
   var BUG = (new URLSearchParams(location.search).get("bug") || "spider").toLowerCase();
   if (BUG !== "spider" && !(window.CrawlerBugs && window.CrawlerBugs[BUG])) BUG = "spider";
-  var BS = BUG === "drone" ? 2.3 : 1;      // the drone is drawn at the spider's size, legs and all
+  var BS = BUG === "drone" ? 2.3 : BUG === "horse" ? 1.75 : 1;      // the drone is drawn at the spider's size, legs and all
   var REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   var $ = function (id) { return document.getElementById(id); };
@@ -362,7 +362,7 @@
     curPage = pageAt(sp.y); updateSub();
 
     // Flyers: the air they push leaves a ring on the words under their shadow, as footsteps do.
-    if (BUG !== "spider" && state === "walk") {
+    if (BUG !== "spider" && BUG !== "horse" && state === "walk") {
       sp.wash = (sp.wash || 0) + dt;
       // One ring under each rotor in turn, on the word below it, as the spider's feet leave them.
       if (sp.wash > 0.07) {
@@ -487,7 +487,7 @@
     else {
       var ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 6, cf = ct - Math.floor(ct), ca = CAT_RGB[CATS[ci]], cb = CAT_RGB[CATS[(ci + 1) % 6]];
       var cc = [ca[0] + (cb[0] - ca[0]) * cf | 0, ca[1] + (cb[1] - ca[1]) * cf | 0, ca[2] + (cb[2] - ca[2]) * cf | 0];
-      window.CrawlerBugs[BUG](ctx, spider, now, { S: S * BS, cc: cc, state: state, live: live, ripple: ripple });
+      window.CrawlerBugs[BUG](ctx, spider, now, { S: S * BS, cc: cc, state: state, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL });
     }
     ctx.restore();
 

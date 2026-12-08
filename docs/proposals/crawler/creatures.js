@@ -325,6 +325,177 @@
     all(false);
   }
 
-  window.CrawlerBugs = { drone: drone, butterfly: butterfly, ufo: ufo, bird: bird };
+
+  // ---------- Horse: Andra's animal, seen from above, at the spider's size. Its four hooves are planted on the
+  // words and step in a real gait (trot when close, gallop on long runs); every landing leaves a ring and a
+  // horseshoe print in the colour of the word under it. Mane and tail stream with speed, the head nods with the
+  // stride, a saddle cloth carries the four chevrons the spider had on its back. At a finding it lowers its head
+  // to the phrase and stamps a front hoof.
+  var FET = ["#FF7A1A", "#FFD600", "#17E0FF", "#9BFF3A"];
+  var HIP = [[15, -8.5], [15, 8.5], [-17, -10], [-17, 10]];        // FL FR HL HR, body units
+  var REST = [[23, -21], [23, 21], [-24, -23], [-24, 23]];
+  function horse(ctx, sp, now, E) {
+    var S = E.S, cc = E.cc, hold = E.state === "mark", dt = 1 / 60;
+    var ch = Math.cos(sp.h), sh = Math.sin(sp.h);
+    function W(p) { return [sp.x + (p[0] * ch - p[1] * sh) * S, sp.y + (p[0] * sh + p[1] * ch) * S]; }
+    var H = sp._h || (sp._h = { px: sp.x, py: sp.y, ph: 0, v: 0, legs: null, prints: [], dust: [], nod: 0 });
+    var mvx = sp.x - H.px, mvy = sp.y - H.py; H.px = sp.x; H.py = sp.y;
+    var spd = Math.hypot(mvx, mvy) * 60; H.v += (spd - H.v) * 0.25;
+    var v = H.v, gallop = v > 520, moving = v > 24;
+    if (!H.legs) H.legs = REST.map(function (r) { var w = W(r); return { f: w, from: w, to: w, t: 1, dur: 0.14, cyc: -1, cat: "" }; });
+    var freq = Math.max(1.5, Math.min(3.6, v / 240)), stride = Math.min(v / freq, 46 * S);
+    if (moving) H.ph += freq * dt;
+    var OFF = gallop ? [0.45, 0.57, 0, 0.12] : [0, 0.5, 0.52, 0.02];
+    var reach = 31 * S;
+    H.legs.forEach(function (L, i) {
+      var rest = W(REST[i]), hip = W(HIP[i]);
+      if (L.t >= 1) {
+        var go = false, tx = rest[0], ty = rest[1];
+        if (moving) {
+          var c = Math.floor(H.ph - OFF[i]);
+          if (c > L.cyc) { L.cyc = c; go = true; var ux = mvx / (Math.hypot(mvx, mvy) || 1), uy = mvy / (Math.hypot(mvx, mvy) || 1); tx += ux * stride * 0.5; ty += uy * stride * 0.5; }
+        } else if (Math.hypot(L.f[0] - rest[0], L.f[1] - rest[1]) > 7 * S && !H.legs.some(function (o) { return o.t < 1; })) go = true;
+        if (go) { var sn = E.snap(tx, ty); if (Math.hypot(sn.x - tx, sn.y - ty) > 12 * S) sn = { x: tx, y: ty, cat: "" }; L.from = L.f.slice(); L.to = [sn.x, sn.y]; L.cat = sn.cat; L.t = 0; L.dur = Math.min(0.2, 0.42 / freq); }
+      }
+      if (L.t < 1) {
+        L.t = Math.min(1, L.t + dt / L.dur);
+        var e = L.t < 0.5 ? 2 * L.t * L.t : 1 - Math.pow(-2 * L.t + 2, 2) / 2;
+        L.f = [L.from[0] + (L.to[0] - L.from[0]) * e, L.from[1] + (L.to[1] - L.from[1]) * e];
+        if (L.t >= 1) {
+          E.ripple(L.to[0], L.to[1], L.cat);
+          H.prints.push({ x: L.to[0], y: L.to[1], a: sp.h, cat: L.cat, t0: now });
+          if (H.prints.length > 700) H.prints.shift();
+          if (gallop) for (var d = 0; d < 3; d++) H.dust.push({ x: L.to[0], y: L.to[1], vx: -ch * 60 + (Math.random() - 0.5) * 80, vy: -sh * 60 + (Math.random() - 0.5) * 80, t: 0 });
+        }
+      }
+      // A planted hoof never stretches past the leg: at a full run it is drawn along.
+      var dx = L.f[0] - hip[0], dy = L.f[1] - hip[1], dd = Math.hypot(dx, dy);
+      if (dd > reach) { L.f = [hip[0] + dx / dd * reach, hip[1] + dy / dd * reach]; if (L.t < 1) L.to = L.f.slice(); }
+    });
+    // At a finding: one front hoof paws the page, then stamps as the mark bursts.
+    var paw = 0;
+    if (hold && E.live) {
+      var lt = E.live.t; paw = lt < 0.42 ? Math.abs(Math.sin(lt * 15)) : 0;
+      if (lt >= 0.42 && !H.stamped) { H.stamped = 1; var fl = H.legs[1].f; E.ripple(fl[0], fl[1], E.live.f.category); E.ripple(fl[0], fl[1], E.live.f.category); H.prints.push({ x: fl[0], y: fl[1], a: sp.h, cat: E.live.f.category, t0: now, big: 1 }); }
+    } else H.stamped = 0;
+
+    // Hoofprints: a horseshoe, open to the rear; grey ones fade, coloured ones stay.
+    for (var p = H.prints.length - 1; p >= 0; p--) {
+      var P = H.prints[p], age = (now - P.t0) / 1000;
+      if (!P.cat && age > 5) { H.prints.splice(p, 1); continue; }
+      var col = P.cat ? hex(E.col[P.cat]) : [120, 124, 128], al = P.cat ? 0.9 : 0.5 * (1 - age / 5);
+      var pop = Math.min(1, age / 0.18), r = (P.big ? 6.2 : 4.2) * S * (0.6 + 0.4 * pop);
+      ctx.strokeStyle = rgba(col, al); ctx.lineWidth = (P.big ? 1.3 : 0.95) * S; ctx.lineCap = "round";
+      ctx.beginPath(); ctx.arc(P.x, P.y, r, P.a + Math.PI * 0.36, P.a - Math.PI * 0.36 + TAU, true); ctx.stroke();
+      if (P.cat) { ctx.fillStyle = rgba(col, 0.16); ctx.beginPath(); ctx.arc(P.x, P.y, r, 0, TAU); ctx.fill(); }
+    }
+    for (var q = H.dust.length - 1; q >= 0; q--) {
+      var D = H.dust[q]; D.t += dt; if (D.t > 0.5) { H.dust.splice(q, 1); continue; }
+      D.x += D.vx * dt; D.y += D.vy * dt;
+      ctx.fillStyle = "rgba(120,124,128," + (0.3 * (1 - D.t / 0.5)) + ")"; ctx.beginPath(); ctx.arc(D.x, D.y, (2 + D.t * 14) * S * 0.5, 0, TAU); ctx.fill();
+    }
+
+    var cyc = H.ph * TAU, bob = moving ? Math.sin(cyc * 2) : Math.sin(now / 700) * 0.3;
+    H.nod += ((hold ? 1 : 0) - H.nod) * 0.12;
+    var turn = bank(sp), neckLen = 20 + (moving ? bob * (gallop ? 2.6 : 1.2) : 0) + H.nod * 5, neckA = turn * 0.5 + (hold ? 0.38 : 0) * H.nod + Math.sin(now / 900) * 0.03;
+    var stream = Math.min(1, v / 900), wind = Math.sin(now / 110) * (0.4 + stream), wind2 = Math.cos(now / 150) * (0.4 + stream);
+
+    function legs(shade) {
+      H.legs.forEach(function (L, i) {
+        var hip = W(HIP[i]), f = L.f.slice(), lift = L.t < 1 ? Math.sin(Math.PI * L.t) : 0;
+        if (i === 1 && paw) { lift = paw; f = [f[0] + ch * paw * 5 * S, f[1] + sh * paw * 5 * S]; }
+        var dx = f[0] - hip[0], dy = f[1] - hip[1], d = Math.min(reach - 0.5, Math.hypot(dx, dy)) || 1, l = reach / 2;
+        var hgt = Math.sqrt(Math.max(0, l * l - d * d / 4)) * (0.55 + 0.45 * lift), side = i % 2 ? 1 : -1, back = i < 2 ? 1 : -1;
+        var nx = -dy / d, ny = dx / d, sgn = ((nx * -sh + ny * ch) * side > 0 ? 1 : -1) * 0.6;
+        var kn = [hip[0] + dx / 2 + nx * hgt * sgn - ch * hgt * 0.5 * back, hip[1] + dy / 2 + ny * hgt * sgn - sh * hgt * 0.5 * back];
+        var ink = shade ? "rgba(0,0,0,1)" : null;
+        ctx.lineCap = "round"; ctx.lineJoin = "round";
+        ctx.strokeStyle = ink || "#1b1c1e"; ctx.lineWidth = 5.2 * S; ctx.beginPath(); ctx.moveTo(hip[0], hip[1]); ctx.lineTo(kn[0], kn[1]); ctx.stroke();
+        ctx.strokeStyle = ink || "#141516"; ctx.lineWidth = 3 * S; ctx.beginPath(); ctx.moveTo(kn[0], kn[1]); ctx.lineTo(f[0], f[1]); ctx.stroke();
+        var hs = (3.3 + lift * 0.9) * S, ha = Math.atan2(f[1] - kn[1], f[0] - kn[0]);
+        ctx.fillStyle = ink || "#060606"; ctx.beginPath(); ctx.ellipse(f[0], f[1], hs * 1.15, hs, ha, 0, TAU); ctx.fill();
+        if (shade) return;
+        ctx.fillStyle = "#26282b"; ctx.beginPath(); ctx.arc(kn[0], kn[1], 2.5 * S, 0, TAU); ctx.fill();
+        // Fetlock band in a category colour, as the spider's knees had
+        var bx = f[0] - Math.cos(ha) * hs * 1.5, by = f[1] - Math.sin(ha) * hs * 1.5;
+        ctx.strokeStyle = FET[i]; ctx.lineWidth = 1.5 * S; ctx.beginPath(); ctx.moveTo(bx - Math.sin(ha) * 2.2 * S, by + Math.cos(ha) * 2.2 * S); ctx.lineTo(bx + Math.sin(ha) * 2.2 * S, by - Math.cos(ha) * 2.2 * S); ctx.stroke();
+        ctx.fillStyle = "rgba(255,255,255,0.22)"; ctx.beginPath(); ctx.ellipse(f[0] - hs * 0.2, f[1] - hs * 0.3, hs * 0.5, hs * 0.25, ha, 0, TAU); ctx.fill();
+      });
+    }
+    function body(shade) {
+      ctx.save(); ctx.translate(sp.x, sp.y); ctx.rotate(sp.h); ctx.scale(S, S * 1.28);
+      var sq = 1 + (moving ? Math.sin(cyc * 2) * 0.025 : 0);
+      // Tail: strands that stream out behind and whip with the stride
+      var tl = 20 + stream * 14;
+      for (var t = 0; t < 9; t++) {
+        var o = (t - 4) / 4, ex = -28 - tl + Math.abs(o) * 6, ey = o * (7 - stream * 3) + wind * (3 + Math.abs(o) * 2);
+        ctx.strokeStyle = shade ? "#000" : t % 3 === 1 ? "#33363a" : "#0e0f10"; ctx.lineWidth = 2.2 - Math.abs(o) * 0.8; ctx.lineCap = "round";
+        ctx.beginPath(); ctx.moveTo(-29, o * 1.6); ctx.bezierCurveTo(-38, o * 5 + wind2 * 3, -28 - tl * 0.7, o * 6 - wind * 4, ex, ey); ctx.stroke();
+      }
+      // Coat: quarters, barrel, shoulders in one outline
+      ctx.beginPath(); ctx.moveTo(26, 0);
+      ctx.bezierCurveTo(25, -8 * sq, 18, -10.5 * sq, 10, -9.6 * sq); ctx.bezierCurveTo(2, -8.6 * sq, -4, -9 * sq, -12, -11 * sq);
+      ctx.bezierCurveTo(-24, -12.5 * sq, -31, -7, -31, 0); ctx.bezierCurveTo(-31, 7, -24, 12.5 * sq, -12, 11 * sq);
+      ctx.bezierCurveTo(-4, 9 * sq, 2, 8.6 * sq, 10, 9.6 * sq); ctx.bezierCurveTo(18, 10.5 * sq, 25, 8 * sq, 26, 0); ctx.closePath();
+      if (shade) { ctx.fillStyle = "#000"; ctx.fill(); }
+      else {
+        var g = ctx.createLinearGradient(0, -12, 0, 12); g.addColorStop(0, "#4d5155"); g.addColorStop(0.3, "#232527"); g.addColorStop(0.75, "#0d0e0f"); g.addColorStop(1, "#030303");
+        ctx.fillStyle = g; ctx.fill();
+        ctx.fillStyle = "rgba(255,255,255,0.16)"; ctx.beginPath(); ctx.ellipse(-17, -5.5, 8, 2.4, 0.12, 0, TAU); ctx.fill(); ctx.beginPath(); ctx.ellipse(13, -5, 6, 2, -0.1, 0, TAU); ctx.fill();
+        ctx.strokeStyle = "rgba(0,0,0,0.55)"; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.moveTo(-29, 0); ctx.lineTo(-10, 0); ctx.stroke();
+        // Saddle cloth with the four chevrons, pointing forward
+        ctx.fillStyle = "#0a0a0b"; ctx.beginPath(); ctx.moveTo(-9, -9.4 * sq); ctx.quadraticCurveTo(0, -8.4 * sq, 9, -9.4 * sq); ctx.lineTo(9, 9.4 * sq); ctx.quadraticCurveTo(0, 8.4 * sq, -9, 9.4 * sq); ctx.closePath(); ctx.fill();
+        ctx.strokeStyle = "rgba(255,255,255,0.18)"; ctx.lineWidth = 0.5; ctx.stroke();
+        ["#9BFF3A", "#FFD600", "#17E0FF", "#FF2E88"].forEach(function (c, i) {
+          var x = -5.5 + i * 3.8; ctx.strokeStyle = c; ctx.lineWidth = 1.5; ctx.lineCap = "round"; ctx.lineJoin = "round";
+          ctx.beginPath(); ctx.moveTo(x - 2, -5.4); ctx.lineTo(x + 1.2, 0); ctx.lineTo(x - 2, 5.4); ctx.stroke();
+        });
+      }
+      // Neck and head, turning into the bend and reaching down to the phrase at a finding
+      ctx.save(); ctx.translate(20, 0); ctx.rotate(neckA);
+      ctx.beginPath(); ctx.moveTo(-3, -7.5); ctx.quadraticCurveTo(neckLen * 0.5, -5.4, neckLen, -3.8); ctx.lineTo(neckLen, 3.8); ctx.quadraticCurveTo(neckLen * 0.5, 5.4, -3, 7.5); ctx.closePath();
+      if (shade) { ctx.fillStyle = "#000"; ctx.fill(); }
+      else { var gn = ctx.createLinearGradient(0, -7, 0, 7); gn.addColorStop(0, "#474b4f"); gn.addColorStop(0.4, "#1d1f21"); gn.addColorStop(1, "#040404"); ctx.fillStyle = gn; ctx.fill(); }
+      // Mane: strands off the crest, streaming back; every third one in a category colour
+      if (!shade) for (var m = 0; m < 11; m++) {
+        var mx = -1 + m * (neckLen - 1) / 10, len = 9 + (m % 3) * 2.5 + stream * 6, my = 3.5 + Math.sin(now / 130 + m * 0.9) * (1.2 + stream * 2.2);
+        ctx.strokeStyle = m % 3 === 1 ? CATS[(m / 3 | 0) % 6] : "#0b0b0c"; ctx.lineWidth = m % 3 === 1 ? 1.1 : 1.9; ctx.lineCap = "round";
+        ctx.beginPath(); ctx.moveTo(mx, -0.5); ctx.quadraticCurveTo(mx - len * 0.35, my * 0.9, mx - len * (0.5 + stream * 0.5), my + 4 + (1 - stream) * 3); ctx.stroke();
+      }
+      ctx.translate(neckLen, 0); ctx.rotate(neckA * 0.6 + Math.sin(now / 520) * 0.04);
+      // Ears, flicking
+      [-1, 1].forEach(function (k) {
+        var fl = Math.sin(now / 340 + k) > 0.92 ? 0.5 : 0;
+        ctx.fillStyle = shade ? "#000" : "#151617"; ctx.beginPath(); ctx.moveTo(-1.5, k * 2.2); ctx.lineTo(-3.4 - fl, k * (6 + fl)); ctx.lineTo(1.8, k * 3.6); ctx.closePath(); ctx.fill();
+      });
+      // Skull tapering to the muzzle
+      ctx.beginPath(); ctx.moveTo(-3, -4.6); ctx.bezierCurveTo(4, -5.2, 10, -3.4, 15, -2.6); ctx.quadraticCurveTo(18.5, 0, 15, 2.6); ctx.bezierCurveTo(10, 3.4, 4, 5.2, -3, 4.6); ctx.closePath();
+      if (shade) { ctx.fillStyle = "#000"; ctx.fill(); ctx.restore(); ctx.restore(); return; }
+      var gh = ctx.createLinearGradient(0, -5, 0, 5); gh.addColorStop(0, "#565a5e"); gh.addColorStop(0.45, "#1e2022"); gh.addColorStop(1, "#050505");
+      ctx.fillStyle = gh; ctx.fill();
+      // Blaze, forelock, nostrils
+      ctx.fillStyle = "rgba(247,247,243,0.9)"; ctx.beginPath(); ctx.moveTo(1, 0); ctx.quadraticCurveTo(7, -1.5, 13, 0); ctx.quadraticCurveTo(7, 1.5, 1, 0); ctx.fill();
+      ctx.strokeStyle = "#0b0b0c"; ctx.lineWidth = 1.6; ctx.lineCap = "round";
+      [-1.6, 0, 1.6].forEach(function (o, i) { ctx.beginPath(); ctx.moveTo(-2.5, o); ctx.quadraticCurveTo(1, o + wind * 0.6, 4 - i % 2, o * 1.5 + wind); ctx.stroke(); });
+      ctx.fillStyle = "#020202"; ctx.beginPath(); ctx.ellipse(15, -1.5, 0.9, 0.6, 0.5, 0, TAU); ctx.ellipse(15, 1.5, 0.9, 0.6, -0.5, 0, TAU); ctx.fill();
+      // Eyes on the sides of the head, lit in the scan colour, with a pulsing halo
+      var pulse = 0.5 + 0.5 * Math.sin(now / 300);
+      [-1, 1].forEach(function (k) {
+        ctx.fillStyle = rgba(cc, 0.22 + 0.25 * pulse); ctx.beginPath(); ctx.arc(3.6, k * 4.3, 2.6 + pulse, 0, TAU); ctx.fill();
+        ctx.fillStyle = rgba(cc, 1); ctx.beginPath(); ctx.arc(3.6, k * 4.3, 1.5, 0, TAU); ctx.fill();
+        ctx.fillStyle = "rgba(255,255,255,0.9)"; ctx.beginPath(); ctx.arc(3.1, k * 4.3 - 0.5, 0.5, 0, TAU); ctx.fill();
+      });
+      ctx.restore(); ctx.restore();
+    }
+    // Shadow close under it: it stands on the page
+    ctx.save(); ctx.filter = "blur(3px)"; ctx.translate(5 * S, 7 * S); ctx.globalAlpha = 0.16; legs(true); body(true); ctx.restore(); ctx.filter = "none";
+    var hx = sp.x + Math.cos(sp.h + neckA) * (38 + neckLen) * S * 0.9, hy = sp.y + Math.sin(sp.h + neckA) * (38 + neckLen) * S * 0.9;
+    if (!hold) cone(ctx, hx, hy, sp.h + neckA, 300, 0.42, cc, now, 1);
+    // Breath: two puffs from the nostrils at a gallop
+    if (gallop && Math.sin(cyc) > 0.95) H.dust.push({ x: hx, y: hy, vx: ch * 120 + (Math.random() - 0.5) * 60, vy: sh * 120 + (Math.random() - 0.5) * 60, t: 0 });
+    legs(false); body(false);
+  }
+
+  window.CrawlerBugs = { drone: drone, butterfly: butterfly, ufo: ufo, bird: bird, horse: horse };
   window.CrawlerBugNames = { spider: "spider", drone: "drone", butterfly: "butterfly", ufo: "ufo", bird: "bird" };
 })();
