@@ -23,6 +23,8 @@
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
   var FW = 1080, PB = 465, S = 2;             // frame width, panel bottom, spider scale
   var DATA_ROOT = "../../../data/filings/";
+  var BUG = (new URLSearchParams(location.search).get("bug") || "spider").toLowerCase();
+  if (BUG !== "spider" && !(window.CrawlerBugs && window.CrawlerBugs[BUG])) BUG = "spider";
   var REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   var $ = function (id) { return document.getElementById(id); };
@@ -297,12 +299,12 @@
     timer += dt;
 
     if (state === "intro") {
-      if (timer > 0.45) { state = "drop"; timer = 0; say("  spider deployed"); }
+      if (timer > 0.45) { state = "drop"; timer = 0; say("  " + BUG + " deployed"); }
     } else if (state === "drop") {
       var k = Math.min(1, timer / 0.9), e = 1 - Math.pow(1 - k, 3);
       sp.y = sp.dropFrom + (sp.dropTo - sp.dropFrom) * e;
-      sp.legs.forEach(function (L) { var r = legRest(sp, L); L.foot = [sp.x + (r[0] - sp.x) * (0.5 + 0.5 * e), sp.y + (r[1] - sp.y) * (0.5 + 0.5 * e) + (1 - e) * 12 * S]; });
-      if (k >= 1) { state = "walk"; timer = 0; sp.legs.forEach(function (L) { var s = snapToWord(L.foot[0], L.foot[1]); L.foot = [s.x, s.y]; ripple(s.x, s.y, s.cat); }); }
+      if (BUG === "spider") sp.legs.forEach(function (L) { var r = legRest(sp, L); L.foot = [sp.x + (r[0] - sp.x) * (0.5 + 0.5 * e), sp.y + (r[1] - sp.y) * (0.5 + 0.5 * e) + (1 - e) * 12 * S]; });
+      if (k >= 1) { state = "walk"; timer = 0; if (BUG === "spider") sp.legs.forEach(function (L) { var s = snapToWord(L.foot[0], L.foot[1]); L.foot = [s.x, s.y]; ripple(s.x, s.y, s.cat); }); }
     } else if (state === "walk") {
       sp.silk = Math.max(0, sp.silk - dt * 1.5);
       var f = plan[stepIdx];
@@ -358,8 +360,13 @@
     });
     curPage = pageAt(sp.y); updateSub();
 
+    // Flyers: the air they push leaves a ring on the words under their shadow, as footsteps do.
+    if (BUG !== "spider" && state === "walk") {
+      sp.wash = (sp.wash || 0) + dt;
+      if (sp.wash > 0.2) { sp.wash = 0; var sw0 = snapToWord(sp.x + 20 * S, sp.y + 30 * S); ripple(sw0.x, sw0.y, sw0.cat); }
+    }
     // Gait: alternating tetrapod, the groups swap every four to six frames.
-    var moving = state === "walk" && sp.v > 16;
+    var moving = BUG === "spider" && state === "walk" && sp.v > 16;
     sp.gTick++;
     var stepFrames = sp.v > 1400 ? 4 : sp.v > 500 ? 5 : 6;
     if (moving && sp.gTick >= stepFrames) {
@@ -373,7 +380,7 @@
         L.from = L.foot.slice(); L.to = [s.x, s.y]; L.toCat = s.cat; L.t = 0; L.dur = stepFrames;
       });
     }
-    sp.legs.forEach(function (L) {
+    if (BUG === "spider") sp.legs.forEach(function (L) {
       if (L.t < 1) {
         L.t = Math.min(1, L.t + 1 / L.dur);
         var e = L.t < 0.5 ? 2 * L.t * L.t : 1 - Math.pow(-2 * L.t + 2, 2) / 2;
@@ -470,7 +477,12 @@
     }
     ctx.globalAlpha = 1;
 
-    drawSpider(spider, now);
+    if (BUG === "spider") drawSpider(spider, now);
+    else {
+      var ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 6, cf = ct - Math.floor(ct), ca = CAT_RGB[CATS[ci]], cb = CAT_RGB[CATS[(ci + 1) % 6]];
+      var cc = [ca[0] + (cb[0] - ca[0]) * cf | 0, ca[1] + (cb[1] - ca[1]) * cf | 0, ca[2] + (cb[2] - ca[2]) * cf | 0];
+      window.CrawlerBugs[BUG](ctx, spider, now, { S: S, cc: cc, state: state, live: live, ripple: ripple });
+    }
     ctx.restore();
 
     // Values flying to the panel, over the panel
