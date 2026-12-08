@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#000000">
-<title>Proposal: Filing Crawler</title>
+<title>Proposal: Filing Analyzer</title>
 <!-- Design proposal, 3 Dec 2026. Mock only: not linked from any real page, nothing is published.
      Laid out after the owner's reference video (andra_crawler_intel_v4.mp4). The text is the real text of
      Intel's 10-K for fiscal 2025 (accession 0000050863-26-000011) as scripts/filings/parse.py reads it; the
@@ -34,7 +34,7 @@
     </header>
     <canvas class="cr-canvas" id="canvas" aria-hidden="true"></canvas>
     <div class="cr-term" aria-hidden="true">
-      <div class="cr-term__bar"><i style="background:#74797c"></i><i style="background:#74797c"></i><i style="background:#74797c"></i><span>andra-crawler · live</span></div>
+      <div class="cr-term__bar"><i style="background:#74797c"></i><i style="background:#74797c"></i><i style="background:#74797c"></i><span>andra-analyzer · live</span></div>
       <pre id="log"></pre>
     </div>
   </div>
@@ -66,7 +66,7 @@
   <!-- Who and what to read -->
   <div class="cr-setup" id="setup" role="dialog" aria-modal="true" aria-labelledby="setupTitle" hidden>
     <div class="cr-setup__in">
-      <p class="cr-setup__k" id="setupTitle">What should the crawler read?</p>
+      <p class="cr-setup__k" id="setupTitle">What should the analyzer read?</p>
       <label class="cr-field"><span class="vh">Company or manager</span>
         <input id="q" type="search" placeholder="Company, ticker or fund" autocomplete="off" spellcheck="false">
       </label>
@@ -75,8 +75,8 @@
       <div class="cr-chips" id="chips"></div>
       <p class="cr-setup__k">Depth</p>
       <div class="cr-chips cr-chips--depth" id="depth"></div>
-      <button type="button" class="cr-go" id="go">Crawl the filing<span class="arr" aria-hidden="true">→</span></button>
-      <p class="cr-setup__note">Your choice decides what the crawler reads, never what to do. It is kept in this browser.</p>
+      <button type="button" class="cr-go" id="go">Analyze the filing<span class="arr" aria-hidden="true">→</span></button>
+      <p class="cr-setup__note">Your choice decides what the analyzer reads, never what to do. It is kept in this browser.</p>
     </div>
   </div>
 </div>

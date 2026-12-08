@@ -292,7 +292,7 @@
     plan = choosePlan(doc); renderTabs(); updateSub();
     cam.y = 0; cam.v = 0;
     var form = doc.form, cik = String(doc.cik || "").padStart(10, "0");
-    say("$ andra crawl --cik " + cik + " --form " + form + (doc.kind === "fund" ? " --period " + doc.period : " --fy " + doc.period.slice(0, 4)));
+    say("$ andra analyze --cik " + cik + " --form " + form + (doc.kind === "fund" ? " --period " + doc.period : " --fy " + doc.period.slice(0, 4)));
     say("  fetched filing · " + doc.pages_total + "+ pages · indexing…", "d");
     var first = plan[0] ? phraseRects(plan[0])[0] : null, sh = sheets[plan[0] ? plan[0].at[0] : 0] || sheets[0];
     // As in the video: the first page is shown from its top and the spider comes down on its thread there.
