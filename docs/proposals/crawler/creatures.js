@@ -6,7 +6,7 @@
 (function () {
   "use strict";
   var TAU = Math.PI * 2;
-  var CATS = ["#FFD600", "#FF2E88", "#17E0FF", "#9BFF3A", "#FF7A1A", "#B38FFF"];
+  var CATS = ["#F2C14E", "#F28C38", "#4C8DFF", "#A98BFF", "#8FA3B8", "#F29BB7"];
   function rgba(c, a) { return "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + a + ")"; }
   function hex(h) { return [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; }
 
@@ -82,7 +82,7 @@
         ctx.fillStyle = "#0e0f10"; ctx.beginPath(); ctx.arc(x, y, 2.6, 0, TAU); ctx.fill();
         ctx.fillStyle = "rgba(255,255,255,0.35)"; ctx.beginPath(); ctx.arc(x - 0.8, y - 0.8, 0.9, 0, TAU); ctx.fill();
         // LED at the motor: front pair cyan, back pair magenta, blinking out of step
-        var on = 0.45 + 0.55 * (Math.sin(now / 160 + i * 1.7) > 0 ? 1 : 0.25), col = hex(q[0] > 0 ? "#17E0FF" : "#FF2E88");
+        var on = 0.45 + 0.55 * (Math.sin(now / 160 + i * 1.7) > 0 ? 1 : 0.25), col = hex(q[0] > 0 ? "#4C8DFF" : "#F28C38");
         var lx = q[0] * (ARM - 5.5), ly = q[1] * (ARM - 5.5);
         ctx.fillStyle = rgba(col, 0.28 * on); ctx.beginPath(); ctx.arc(lx, ly, 4.2, 0, TAU); ctx.fill();
         ctx.fillStyle = rgba(col, on); ctx.beginPath(); ctx.arc(lx, ly, 1.5, 0, TAU); ctx.fill();
@@ -205,18 +205,18 @@
         if (wi) {
           // Fore wing: a long band shading from cyan to violet, and three white margin dots
           var gb = ctx.createLinearGradient(2, 8, 14, 34);
-          gb.addColorStop(0, "#17E0FF"); gb.addColorStop(1, "#B38FFF");
+          gb.addColorStop(0, "#4C8DFF"); gb.addColorStop(1, "#F29BB7");
           ctx.fillStyle = gb; ctx.beginPath(); ctx.ellipse(6, 22, 4.2, 13, -0.38, 0, TAU); ctx.fill();
-          ctx.fillStyle = "#FFD600"; ctx.beginPath(); ctx.arc(12.5, 35, 2.2, 0, TAU); ctx.fill();
+          ctx.fillStyle = "#F2C14E"; ctx.beginPath(); ctx.arc(12.5, 35, 2.2, 0, TAU); ctx.fill();
           ctx.fillStyle = "rgba(247,247,243,0.9)";
           [[8, 40.5], [2, 41.5], [-3.5, 38]].forEach(function (d) { ctx.beginPath(); ctx.arc(d[0], d[1], 1.1, 0, TAU); ctx.fill(); });
         } else {
           // Hind wing: an eyespot, magenta inside a yellow ring, and a lime crescent at the edge
-          ctx.fillStyle = "#FFD600"; ctx.beginPath(); ctx.arc(-18, 22, 5.6, 0, TAU); ctx.fill();
-          ctx.fillStyle = "#FF2E88"; ctx.beginPath(); ctx.arc(-18, 22, 3.6, 0, TAU); ctx.fill();
+          ctx.fillStyle = "#F2C14E"; ctx.beginPath(); ctx.arc(-18, 22, 5.6, 0, TAU); ctx.fill();
+          ctx.fillStyle = "#F28C38"; ctx.beginPath(); ctx.arc(-18, 22, 3.6, 0, TAU); ctx.fill();
           ctx.fillStyle = "#0a0a0b"; ctx.beginPath(); ctx.arc(-18, 22, 1.7, 0, TAU); ctx.fill();
           ctx.fillStyle = "rgba(255,255,255,0.85)"; ctx.beginPath(); ctx.arc(-18.7, 21.2, 0.7, 0, TAU); ctx.fill();
-          ctx.strokeStyle = "#9BFF3A"; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.arc(-21, 24, 10.5, 0.7, 1.9); ctx.stroke();
+          ctx.strokeStyle = "#A98BFF"; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.arc(-21, 24, 10.5, 0.7, 1.9); ctx.stroke();
         }
         // Veins from the root
         ctx.strokeStyle = "rgba(0,0,0,0.55)"; ctx.lineWidth = 0.6;
@@ -350,7 +350,7 @@
         var g = ctx.createLinearGradient(0, 0, 0, 34); g.addColorStop(0, "#22262d"); g.addColorStop(1, "#0b0c0f");
         ctx.fillStyle = g; ctx.fill();
         // Iridescent band across the coverts, shading through the scan colour
-        var gb = ctx.createLinearGradient(-6, 6, 4, 16); gb.addColorStop(0, "#17E0FF"); gb.addColorStop(0.5, rgba(cc, 1)); gb.addColorStop(1, "#B38FFF");
+        var gb = ctx.createLinearGradient(-6, 6, 4, 16); gb.addColorStop(0, "#4C8DFF"); gb.addColorStop(0.5, rgba(cc, 1)); gb.addColorStop(1, "#F29BB7");
         ctx.fillStyle = gb; ctx.globalAlpha = 0.85; ctx.beginPath(); ctx.moveTo(-1, 7); ctx.bezierCurveTo(3, 9, 4, 14, 3, 17); ctx.lineTo(-7, 15); ctx.bezierCurveTo(-8, 12, -7, 9, -6, 6); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
         ctx.strokeStyle = "rgba(255,255,255,0.09)"; ctx.lineWidth = 0.6;
         for (var f = 0; f < 5; f++) { ctx.beginPath(); ctx.moveTo(-8 + f * 1.6, 2 + f * 0.4); ctx.lineTo(-7 + f * 1.8, 26 - f); ctx.stroke(); }
@@ -378,7 +378,7 @@
       if (shade) { ctx.fillStyle = "#000"; ctx.fill(); ctx.beginPath(); ctx.arc(hx, 0, 4.6, 0, TAU); ctx.fill(); ctx.restore(); return; }
       var gb = ctx.createRadialGradient(0, -2, 0.5, 0, 0, 12); gb.addColorStop(0, "#3d4450"); gb.addColorStop(0.6, "#161a20"); gb.addColorStop(1, "#07080a");
       ctx.fillStyle = gb; ctx.fill();
-      ctx.fillStyle = "#FF7A1A"; ctx.beginPath(); ctx.ellipse(hx + 0.5, 0, 2.6, 3.4, 0, 0, TAU); ctx.fill();
+      ctx.fillStyle = "#8FA3B8"; ctx.beginPath(); ctx.ellipse(hx + 0.5, 0, 2.6, 3.4, 0, 0, TAU); ctx.fill();
       var gh = ctx.createRadialGradient(hx - 1, -1.5, 0.3, hx, 0, 4.8); gh.addColorStop(0, "#4a5260"); gh.addColorStop(1, "#08090b");
       ctx.fillStyle = gh; ctx.beginPath(); ctx.arc(hx - 1.2, 0, 4.4, 0, TAU); ctx.fill();
       ctx.fillStyle = "#121314"; ctx.beginPath(); ctx.moveTo(hx + 2.6, -1.4); ctx.lineTo(hx + 8.5, 0); ctx.lineTo(hx + 2.6, 1.4); ctx.closePath(); ctx.fill();
@@ -400,7 +400,7 @@
   // horseshoe print in the colour of the word under it. Mane and tail stream with speed, the head nods with the
   // stride, a saddle cloth carries the four chevrons the spider had on its back. At a finding it lowers its head
   // to the phrase and stamps a front hoof.
-  var FET = ["#FF7A1A", "#FFD600", "#17E0FF", "#9BFF3A"];
+  var FET = ["#8FA3B8", "#F2C14E", "#4C8DFF", "#A98BFF"];
   var HIP = [[15, -8.5], [15, 8.5], [-17, -10], [-17, 10]];        // FL FR HL HR, body units
   var REST = [[23, -21], [23, 21], [-24, -23], [-24, 23]];
   function horse(ctx, sp, now, E) {
@@ -515,7 +515,7 @@
         // Saddle cloth with the four chevrons, pointing forward
         ctx.fillStyle = "#0a0a0b"; ctx.beginPath(); ctx.moveTo(-9, -9.4 * sq); ctx.quadraticCurveTo(0, -8.4 * sq, 9, -9.4 * sq); ctx.lineTo(9, 9.4 * sq); ctx.quadraticCurveTo(0, 8.4 * sq, -9, 9.4 * sq); ctx.closePath(); ctx.fill();
         ctx.strokeStyle = "rgba(255,255,255,0.18)"; ctx.lineWidth = 0.5; ctx.stroke();
-        ["#9BFF3A", "#FFD600", "#17E0FF", "#FF2E88"].forEach(function (c, i) {
+        ["#A98BFF", "#F2C14E", "#4C8DFF", "#F28C38"].forEach(function (c, i) {
           var x = -5.5 + i * 3.8; ctx.strokeStyle = c; ctx.lineWidth = 1.5; ctx.lineCap = "round"; ctx.lineJoin = "round";
           ctx.beginPath(); ctx.moveTo(x - 2, -5.4); ctx.lineTo(x + 1.2, 0); ctx.lineTo(x - 2, 5.4); ctx.stroke();
         });
@@ -669,7 +669,7 @@
     // Saddle cloth with the four chevrons, pointing the way it runs
     ctx.fillStyle = "#070708"; ctx.beginPath(); ctx.moveTo(-7.5, -9.9); ctx.quadraticCurveTo(1, -8.9, 9.5, -10.3); ctx.lineTo(9.5, 0.5); ctx.quadraticCurveTo(1, 2, -7.5, 0.5); ctx.closePath(); ctx.fill();
     ctx.strokeStyle = "rgba(255,255,255,0.22)"; ctx.lineWidth = 0.5; ctx.stroke();
-    ["#9BFF3A", "#FFD600", "#17E0FF", "#FF2E88"].forEach(function (cl, i) { var x = -4.2 + i * 3.6; ctx.strokeStyle = cl; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(x - 1.8, -7.6); ctx.lineTo(x + 1.3, -4); ctx.lineTo(x - 1.8, -0.6); ctx.stroke(); });
+    ["#A98BFF", "#F2C14E", "#4C8DFF", "#F28C38"].forEach(function (cl, i) { var x = -4.2 + i * 3.6; ctx.strokeStyle = cl; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(x - 1.8, -7.6); ctx.lineTo(x + 1.3, -4); ctx.lineTo(x - 1.8, -0.6); ctx.stroke(); });
     // Neck and head: they reach forward with each stride and come down to the phrase at a finding
     var na = Math.sin(c + 1.2) * 0.1 * g + stream * 0.22 + H.nod * 1.05 + Math.sin(now / 800) * 0.02 * (1 - g);
     ctx.save(); ctx.translate(17, -7); ctx.rotate(na);
@@ -720,7 +720,7 @@
   // triangular head swivels to look where it is going, its eyes carry the scan colour, the antennae sweep. At a
   // finding the folded forelegs strike out and seize the phrase, and the wings flare open in the six colours.
   var M_HIP = [[3, -3.5], [3, 3.5], [-5, -3.5], [-5, 3.5]], M_REST = [[16, -36], [16, 36], [-36, -30], [-36, 30]];
-  var M_KNEE = ["#FFD600", "#FF2E88", "#17E0FF", "#9BFF3A"];
+  var M_KNEE = ["#F2C14E", "#F28C38", "#4C8DFF", "#A98BFF"];
   function mantis(ctx, sp, now, E) {
     var S = E.S, cc = E.cc, hold = E.state === "mark", dt = 1 / 60;
     var H = sp._m || (sp._m = { px: sp.x, py: sp.y, ph: 0, v: 0, legs: null, fl: 0, st: 0, look: 0 });
@@ -807,7 +807,7 @@
       // Thorax, then the long prothorax with four chevrons along it
       ctx.fillStyle = coat(5); ctx.beginPath(); ctx.ellipse(0, 0, 8, 5, 0, 0, TAU); ctx.fill();
       ctx.beginPath(); ctx.moveTo(4, -3.6); ctx.quadraticCurveTo(18, -4.6, 30, -2.6); ctx.lineTo(30, 2.6); ctx.quadraticCurveTo(18, 4.6, 4, 3.6); ctx.closePath(); ctx.fillStyle = coat(4.5); ctx.fill();
-      if (!shade) ["#9BFF3A", "#FFD600", "#17E0FF", "#FF2E88"].forEach(function (c, i) { var x = 9 + i * 5; ctx.strokeStyle = c; ctx.lineWidth = 1.3; ctx.beginPath(); ctx.moveTo(x - 1.6, -2.6); ctx.lineTo(x + 1, 0); ctx.lineTo(x - 1.6, 2.6); ctx.stroke(); });
+      if (!shade) ["#A98BFF", "#F2C14E", "#4C8DFF", "#F28C38"].forEach(function (c, i) { var x = 9 + i * 5; ctx.strokeStyle = c; ctx.lineWidth = 1.3; ctx.beginPath(); ctx.moveTo(x - 1.6, -2.6); ctx.lineTo(x + 1, 0); ctx.lineTo(x - 1.6, 2.6); ctx.stroke(); });
       // Raptorial forelegs: folded in prayer, or thrown forward to seize the phrase
       [-1, 1].forEach(function (k) {
         function mix(a, b) { return [a[0] + (b[0] - a[0]) * st, k * (a[1] + (b[1] - a[1]) * st)]; }
@@ -822,7 +822,7 @@
           var ax = sg[1][0] - sg[0][0], ay = sg[1][1] - sg[0][1], n = Math.hypot(ax, ay) || 1, nx = -ay / n * k, ny = ax / n * k;
           for (var q = 1; q <= sg[2]; q++) { var u = q / (sg[2] + 1), px = sg[0][0] + ax * u, py = sg[0][1] + ay * u; ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(px - nx * sg[3] + ax / n, py - ny * sg[3] + ay / n); ctx.stroke(); }
         });
-        ctx.strokeStyle = k < 0 ? "#FF7A1A" : "#B38FFF"; ctx.lineWidth = 1.1; ctx.beginPath(); ctx.arc(C[0], C[1], 2.3, 0, TAU); ctx.stroke();
+        ctx.strokeStyle = k < 0 ? "#8FA3B8" : "#F29BB7"; ctx.lineWidth = 1.1; ctx.beginPath(); ctx.arc(C[0], C[1], 2.3, 0, TAU); ctx.stroke();
         ctx.strokeStyle = rgba(cc, 1); ctx.beginPath(); ctx.arc(F[0], F[1], 2, 0, TAU); ctx.stroke();
         ctx.fillStyle = "rgba(255,255,255,0.22)"; ctx.beginPath(); ctx.ellipse((C[0] + F[0]) / 2, (C[1] + F[1]) / 2 - 0.9, 5, 0.7, Math.atan2(F[1] - C[1], F[0] - C[0]), 0, TAU); ctx.fill();
       });
@@ -838,7 +838,7 @@
         ctx.fillStyle = ge; ctx.beginPath(); ctx.ellipse(-0.6, k * 5.6, 3.3, 2.7, k * 0.5, 0, TAU); ctx.fill();
         ctx.fillStyle = "#050505"; ctx.beginPath(); ctx.arc(0.9 - H.look * 1.5, k * 5.4, 0.8, 0, TAU); ctx.fill();
       });
-      ctx.fillStyle = "#FF7A1A"; [[2.2, 0], [1, -1.3], [1, 1.3]].forEach(function (o) { ctx.beginPath(); ctx.arc(o[0], o[1], 0.55, 0, TAU); ctx.fill(); });
+      ctx.fillStyle = "#8FA3B8"; [[2.2, 0], [1, -1.3], [1, 1.3]].forEach(function (o) { ctx.beginPath(); ctx.arc(o[0], o[1], 0.55, 0, TAU); ctx.fill(); });
       ctx.fillStyle = "#0a0a0b"; ctx.beginPath(); ctx.moveTo(7.4, -1.1); ctx.lineTo(9.8, 0); ctx.lineTo(7.4, 1.1); ctx.closePath(); ctx.fill();
       ctx.restore(); ctx.restore();
     }

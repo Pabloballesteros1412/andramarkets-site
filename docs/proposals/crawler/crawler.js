@@ -11,7 +11,7 @@
   // ---------- Constants ----------
   var CATS = ["capital", "risk", "tech", "stakes", "rivals", "products"];
   var CAT_NAME = { capital: "Capital", risk: "Risk", tech: "Fabs", stakes: "Stakes", rivals: "Rivals", products: "Products" };
-  var CAT_COL = { capital: "#FFD600", risk: "#FF2E88", tech: "#17E0FF", stakes: "#9BFF3A", rivals: "#FF7A1A", products: "#B38FFF" };
+  var CAT_COL = { capital: "#F2C14E", risk: "#F28C38", tech: "#4C8DFF", stakes: "#A98BFF", rivals: "#8FA3B8", products: "#F29BB7" };
   var CAT_RGB = {};
   CATS.forEach(function (c) { var h = CAT_COL[c]; CAT_RGB[c] = [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; });
   var DEPTH = { quick: { n: 6, name: "Quick" }, standard: { n: 12, name: "Standard" }, deep: { n: 99, name: "Deep" } };
@@ -19,7 +19,7 @@
   var LEGS = [38, 78, 112, 148];              // degrees from the heading, front to back
   var REACH = [160, 136, 128, 152];           // at the spider's base size
   var GROUP_A = [0, 3, 5, 6];                 // one tetrapod (legs: L1 R1 L2 R2 L3 R3 L4 R4)
-  var KNEE = ["#FF7A1A", "#FFD600", "#FF2E88", "#B38FFF", "#9BFF3A", "#17E0FF", "#FF2E88", "#FFD600"];
+  var KNEE = ["#8FA3B8", "#F2C14E", "#F28C38", "#F29BB7", "#A98BFF", "#4C8DFF", "#F28C38", "#F2C14E"];
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
   var FW = 1080, PB = 465, S = 2;             // frame width, panel bottom, spider scale
   var DATA_ROOT = "../../../data/filings/";
@@ -27,7 +27,7 @@
   var HAS = window.CrawlerBugs || {};
   var BUG = (new URLSearchParams(location.search).get("bug") || "drone").toLowerCase();
   if (BUG !== "spider" && !HAS[BUG]) BUG = HAS.drone ? "drone" : "spider";
-  var BS = BUG === "drone" ? 2.3 : BUG === "horsetop" ? 1.75 : BUG === "horse" ? 2.1 : BUG === "mantis" ? 1.9 : 1;      // the drone is drawn at the spider's size, legs and all
+  var BS = BUG === "drone" ? 1.7 : BUG === "horsetop" ? 1.75 : BUG === "horse" ? 2.1 : BUG === "mantis" ? 1.9 : 1;      // the drone is drawn at the spider's size, legs and all
   var REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   var $ = function (id) { return document.getElementById(id); };
@@ -662,7 +662,7 @@
     ga.addColorStop(0, "#5a5e62"); ga.addColorStop(0.45, "#1d1e20"); ga.addColorStop(1, "#030303");
     ctx.fillStyle = ga; ctx.beginPath(); ctx.ellipse(-22, 0, 19, 14.5, 0, 0, Math.PI * 2); ctx.fill();
     // Four chevrons pointing forward: lime, yellow, cyan, magenta from the back
-    ["#9BFF3A", "#FFD600", "#17E0FF", "#FF2E88"].forEach(function (c, i) {
+    ["#A98BFF", "#F2C14E", "#4C8DFF", "#F28C38"].forEach(function (c, i) {
       var x = -33 + i * 5.6, w = 5.6 - Math.abs(i - 1.5) * 0.5;
       ctx.strokeStyle = c; ctx.lineWidth = 1.8; ctx.lineCap = "round"; ctx.lineJoin = "round";
       ctx.beginPath(); ctx.moveTo(x - 2.6, -w); ctx.lineTo(x + 1.4, 0); ctx.lineTo(x - 2.6, w); ctx.stroke();
