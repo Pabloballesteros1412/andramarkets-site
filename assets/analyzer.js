@@ -38,7 +38,7 @@
   var GROUP_A = [0, 3, 5, 6];                 // one tetrapod (legs: L1 R1 L2 R2 L3 R3 L4 R4)
   var KNEE = ["#8FA3B8", "#F2C14E", "#F28C38", "#F29BB7", "#A98BFF", "#4C8DFF", "#F28C38", "#F2C14E"];
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
-  var MARK = 1.7, HOLD = 1.3;                 // seconds the laser takes to select a phrase, and the rest on it after
+  var MARK = 0.8, HOLD = 0.3;                 // seconds the laser takes to select a phrase, and the rest on it after
   var FW = 1080, PB = 152, S = 2, WIDE = false, SIDE = 440, TOP = 0;             // frame width, panel bottom, craft scale
   var BUG = "drone", API = window.AndraLeague;
   window.AnalyzerDrone = { drone: window.AnalyzerDrone };
@@ -343,8 +343,8 @@
       var shp0 = sheets[f.at[0]];
       var tx = Math.min(shp0.right - 60, Math.max(L0.x + Math.min(L0.w, 160) * 0.5, shp0.left + 80)), ty = L0.y + L0.h + 150;   // well under the phrase, so the beams are seen reaching it
       var dx = tx - sp.x, dy = ty - sp.y, dist = Math.hypot(dx, dy);
-      var far = dist > 900, vmax = Math.max(620, Math.min(6500, dist * 1.2));   // slow near a finding (owner, 8 Dec 2026), quick over the pages with none
-      var want0 = Math.min(vmax, 150 + dist * 3);
+      var far = dist > 900, vmax = 1250;   // one even pace down the pages, as the craft walked them (owner, 8 Dec 2026): about a page a second, never a leap
+      var want0 = Math.min(vmax, 260 + dist * 4);
       sp.v = sp.v > want0 ? want0 : sp.v + (want0 - sp.v) * Math.min(1, dt * 4);
       var want = Math.atan2(dy, dx), dh = ((want - sp.h + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
       sp.h += dh * Math.min(1, dt * (dist < 200 ? 12 : far ? 3 : 6));
