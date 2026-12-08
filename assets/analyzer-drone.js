@@ -39,10 +39,10 @@
   // burn the highlight across it, with sparks where they hit.
   function laser(ctx, x0, y0, x1, y1, c, w, a) {
     ctx.lineCap = "round";
-    ctx.strokeStyle = rgba(c, 0.16 * a); ctx.lineWidth = w * 5; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+    ctx.strokeStyle = rgba(c, 0.22 * a); ctx.lineWidth = w * 7; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
     ctx.strokeStyle = rgba([c[0] * 0.72 | 0, c[1] * 0.72 | 0, c[2] * 0.72 | 0], 0.9 * a); ctx.lineWidth = w * 1.9; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
     ctx.strokeStyle = rgba(c, a); ctx.lineWidth = w * 1.2; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
-    ctx.strokeStyle = "rgba(255,255,255," + 0.9 * a + ")"; ctx.lineWidth = w * 0.4; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+    ctx.strokeStyle = rgba([(c[0] + 255) >> 1, (c[1] + 255) >> 1, (c[2] + 255) >> 1], 0.95 * a); ctx.lineWidth = w * 0.45; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
   }
   function flare(ctx, x, y, c, R, a) {
     var g = ctx.createRadialGradient(x, y, 0, x, y, R);
@@ -143,22 +143,23 @@
     }
 
     // Over a finding: both beams meet on a point that runs along the line, and the highlight is burnt in behind it.
-    if (hold && E.live && E.live.t < 0.45) {
+    var MK = E.mark || 0.45;
+    if (hold && E.live && E.live.t < MK) {
       var rs = E.live.rects, fc = E.fcol ? hex(E.fcol(E.live.f)) : colOf(E.live.f.category), tot = 0, i2;
       for (i2 = 0; i2 < rs.length; i2++) tot += rs[i2].r - rs[i2].x;
-      var uu = Math.min(1, E.live.t / 0.42), run = (1 - Math.pow(1 - uu, 2)) * tot, px = rs[0].x, py = rs[0].y + rs[0].h / 2;
+      var uu = Math.min(1, E.live.t / MK), run = uu * tot, px = rs[0].x, py = rs[0].y + rs[0].h / 2;
       for (i2 = 0; i2 < rs.length; i2++) {
         var R0 = rs[i2], wd = R0.r - R0.x, done = Math.min(wd, run);
         if (done > 0) {
-          ctx.fillStyle = rgba(fc, 0.32); ctx.fillRect(R0.x - 2, R0.y - 1, done + 2, R0.h + 2);
-          ctx.strokeStyle = rgba(fc, 0.95); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(R0.x - 2, R0.y + R0.h + 1); ctx.lineTo(R0.x + done, R0.y + R0.h + 1); ctx.stroke();
+          ctx.fillStyle = rgba(fc, 0.18); ctx.fillRect(R0.x - 2, R0.y - 1, done + 2, R0.h + 2);
+          ctx.strokeStyle = rgba(fc, 1); ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(R0.x - 2, R0.y + R0.h + 1); ctx.lineTo(R0.x + done, R0.y + R0.h + 1); ctx.stroke();
           px = R0.x + done; py = R0.y + R0.h / 2;
         }
         run -= wd; if (run <= 0) break;
       }
       var fk = 0.85 + Math.random() * 0.3;
-      [-1, 1].forEach(function (k) { var m2 = muzzle(k); laser(ctx, m2[0], m2[1], px, py, fc, 2.3 * fk, 1); flare(ctx, m2[0], m2[1], fc, 7 * S, 0.9); sp._kick[k] = 0.6 + Math.random() * 0.4; });
-      flare(ctx, px, py, fc, (13 + Math.random() * 7) * Math.min(S, 2), 1);
+      [-1, 1].forEach(function (k) { var m2 = muzzle(k); laser(ctx, m2[0], m2[1], px, py, fc, 3.6 * fk, 1); flare(ctx, m2[0], m2[1], fc, 8 * S, 0.9); sp._kick[k] = 0.6 + Math.random() * 0.4; });
+      flare(ctx, px, py, fc, (20 + Math.random() * 9) * Math.min(S, 2), 1);
       for (var n2 = 0; n2 < 3; n2++) { var a2 = -Math.PI / 2 + (Math.random() - 0.5) * 2.6, v2 = 90 + Math.random() * 260; D.sparks.push({ x: px, y: py, vx: Math.cos(a2) * v2, vy: Math.sin(a2) * v2, t: 0, life: 0.18 + Math.random() * 0.2, c: fc }); }
     }
     for (var si = D.sparks.length - 1; si >= 0; si--) {

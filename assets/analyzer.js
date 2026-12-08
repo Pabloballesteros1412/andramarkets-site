@@ -13,7 +13,7 @@
   var CATS = ["capital", "risk", "tech", "stakes", "rivals", "products"];
   var CAT_NAME = { capital: "Capital", risk: "Risk", tech: "Fabs", stakes: "Stakes", rivals: "Rivals", products: "Products" };
   // Colour says what a finding means, not its subject: green good, red bad, orange a risk, grey a plain fact.
-  var TONE = { good: "#1FD27A", bad: "#FF4B52", risk: "#F28C38", data: "#9AA1A6" }, TONES = ["good", "risk", "bad", "data"], TONE_RGB = {};
+  var TONE = { good: "#00E06A", bad: "#FF2D3F", risk: "#FF8A00", data: "#7C8A99" }, TONES = ["good", "risk", "bad", "data"], TONE_RGB = {};
   TONES.forEach(function (t) { var h = TONE[t]; TONE_RGB[t] = [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; });
   function tone(f) { return f.category === "risk" ? "risk" : f.kind === "pos" ? "good" : f.kind === "neg" ? "bad" : "data"; }
   function fcol(f) { return TONE[tone(f)]; }
@@ -38,6 +38,7 @@
   var GROUP_A = [0, 3, 5, 6];                 // one tetrapod (legs: L1 R1 L2 R2 L3 R3 L4 R4)
   var KNEE = ["#8FA3B8", "#F2C14E", "#F28C38", "#F29BB7", "#A98BFF", "#4C8DFF", "#F28C38", "#F2C14E"];
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
+  var MARK = 1.7, HOLD = 1.3;                 // seconds the laser takes to select a phrase, and the rest on it after
   var FW = 1080, PB = 152, S = 2, WIDE = false, SIDE = 440, TOP = 0;             // frame width, panel bottom, craft scale
   var BUG = "drone", API = window.AndraLeague;
   window.AnalyzerDrone = { drone: window.AnalyzerDrone };
@@ -340,11 +341,11 @@
       if (!L0) { stepIdx++; return; }
       if (!f._logged) { f._logged = true; say("> seek " + pageRef(f.page).toLowerCase() + " · " + whereOf(f).toLowerCase(), "d"); }
       var shp0 = sheets[f.at[0]];
-      var tx = Math.min(shp0.right - 60, Math.max(L0.x + Math.min(L0.w, 160) * 0.5, shp0.left + 80)), ty = L0.y + L0.h + 70;
+      var tx = Math.min(shp0.right - 60, Math.max(L0.x + Math.min(L0.w, 160) * 0.5, shp0.left + 80)), ty = L0.y + L0.h + 150;   // well under the phrase, so the beams are seen reaching it
       var dx = tx - sp.x, dy = ty - sp.y, dist = Math.hypot(dx, dy);
-      var far = dist > 900, vmax = far ? 5200 : 2600;
-      var want0 = Math.min(vmax, 340 + dist * 9);
-      sp.v = sp.v > want0 ? want0 : sp.v + (want0 - sp.v) * Math.min(1, dt * 12);
+      var far = dist > 900, vmax = Math.max(620, Math.min(6500, dist * 1.2));   // slow near a finding (owner, 8 Dec 2026), quick over the pages with none
+      var want0 = Math.min(vmax, 150 + dist * 3);
+      sp.v = sp.v > want0 ? want0 : sp.v + (want0 - sp.v) * Math.min(1, dt * 4);
       var want = Math.atan2(dy, dx), dh = ((want - sp.h + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
       sp.h += dh * Math.min(1, dt * (dist < 200 ? 12 : far ? 3 : 6));
       var wob = Math.sin(now / 240) * 0.2 * (far ? 0.2 : 1) * Math.min(1, dist / 300);
@@ -354,7 +355,7 @@
       var shp = sheets[pageAt(sp.y)]; if (shp) sp.x = Math.max(shp.left + 50, Math.min(shp.right - 50, sp.x));
       if (dist < 22) {
         state = "mark"; timer = 0; sp.v = 0;
-        f._fx = EFFECTS[effectIdx++ % EFFECTS.length];
+        f._fx = "marker";   // one way of marking: the laser selects the phrase
         say('  match "' + (f.phrase.length > 40 ? f.phrase.slice(0, 40) : f.phrase) + '"', "", fcol(f));
         live = { f: f, rects: rs, t: 0, fx: f._fx };
       }
@@ -363,18 +364,17 @@
       var want2 = Math.atan2(cy - sp.y, cx - sp.x), dh2 = ((want2 - sp.h + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
       sp.h += dh2 * Math.min(1, dt * 5);
       live.t += dt;
-      if (live.t >= 0.45 && !live.burst) {
+      if (live.t >= MARK && !live.burst) {
         live.burst = true;
         var f2 = live.f, col = frgb(f2);
         marks.push({ f: f2, rects: lr, fx: live.fx, t0: now });
-        waves.push({ x: cx, y: cy, t: 0, col: col });
-        for (var c = 0; c < 26; c++) {
+        for (var c = 0; c < 0; c++) {   // no confetti: the phrase is the picture
           var a = Math.random() * Math.PI * 2, s = 120 + Math.random() * 320;
           confetti.push({ x: cx, y: cy, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 160, t: 0, life: 0.9 + Math.random() * 0.6, sz: 5 + Math.random() * 5, col: fcol(f2) });
         }
-        flights.push({ f: f2, x0: lr[0].x, y0: lr[0].y - 8, t: 0 });
+        flights.push({ f: f2, x0: lr[0].x, y0: lr[0].y - 52, t: 0 });   // above the phrase, never over it
       }
-      if (live.t >= 0.45 + 0.27) { live = null; stepIdx++; state = "walk"; timer = 0; }
+      if (live.t >= MARK + HOLD) { live = null; stepIdx++; state = "walk"; timer = 0; }
     } else if (state === "done") {
       if (timer > 1 && !flights.length) finish(false);
     }
@@ -383,7 +383,7 @@
     near(sp.x, sp.y, 170, function (i) {
       if (W.seen[i]) return;
       W.seen[i] = 1; wordsScanned++;
-      boxes.push({ i: i, t0: now, keep: !!W.cat[i] });
+      if (W.cat[i]) boxes.push({ i: i, t0: now, keep: true });
     });
     curPage = pageAt(sp.y); updateSub();
 
@@ -459,7 +459,7 @@
       if (bx.keep) {
         var kk = Math.min(1, age / 0.28), sc = 0.55 + 0.45 * (1 - Math.pow(1 - kk, 3)) + Math.sin(kk * Math.PI) * 0.12;
         var col = CAT_RGB[W.cat[i]], cxw = x + w / 2, cyw = y + h / 2;
-        ctx.fillStyle = rgba(col, 0.3); ctx.strokeStyle = rgba(col, 0.95);
+        ctx.fillStyle = rgba(col, 0.14); ctx.strokeStyle = rgba(col, 0.4);
         ctx.fillRect(cxw - w * sc / 2, cyw - h * sc / 2, w * sc, h * sc);
         ctx.strokeRect(cxw - w * sc / 2 + 0.5, cyw - h * sc / 2 + 0.5, w * sc - 1, h * sc - 1);
       } else {
@@ -476,13 +476,13 @@
       paths[W.cat[j]].rect(W.x[j] - 1.5, W.y[j] + 1.5, W.w[j] + 3, W.h[j] - 2);
     }
     ctx.strokeStyle = "rgba(120,124,128,0.24)"; ctx.stroke(paths[""]);
-    TONES.forEach(function (c) { ctx.fillStyle = rgba(CAT_RGB[c], c === "data" ? 0.22 : 0.3); ctx.fill(paths[c]); ctx.strokeStyle = rgba(CAT_RGB[c], 0.95); ctx.stroke(paths[c]); });
+    TONES.forEach(function (c) { ctx.fillStyle = rgba(CAT_RGB[c], c === "data" ? 0.08 : 0.14); ctx.fill(paths[c]); ctx.strokeStyle = rgba(CAT_RGB[c], c === "data" ? 0.2 : 0.4); ctx.stroke(paths[c]); });
 
     // Kept marks: the phrase stays lit, its pill above it.
     marks.forEach(function (m) {
       var col = frgb(m.f), r0 = m.rects[0];
       if (r0.y < top - 100 || r0.y > bot + 100) return;
-      m.rects.forEach(function (r) { ctx.fillStyle = rgba(col, 0.46); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); });
+      m.rects.forEach(function (r) { ctx.fillStyle = rgba(col, 0.62); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); ctx.fillStyle = rgba(col, 1); ctx.fillRect(r.x - 2, r.y + r.h, r.w + 4, 2.5); });
       pill(r0.x + 6, r0.y - 20, CAT_NAME[m.f.category].toUpperCase(), fcol(m.f), 12);
     });
 
@@ -514,7 +514,7 @@
     else {
       var ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 4, cf = ct - Math.floor(ct), ca = TONE_RGB[TONES[ci]], cb = TONE_RGB[TONES[(ci + 1) % 4]];
       var cc = [ca[0] + (cb[0] - ca[0]) * cf | 0, ca[1] + (cb[1] - ca[1]) * cf | 0, ca[2] + (cb[2] - ca[2]) * cf | 0];
-      window.AnalyzerDrone[BUG](ctx, craft, now, { S: S * BS, cc: cc, state: state, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol });
+      window.AnalyzerDrone[BUG](ctx, craft, now, { S: S * BS, cc: cc, state: state, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK });
     }
     ctx.restore();
 
@@ -557,14 +557,14 @@
   }
 
   function drawEffect(L, now) {
-    var f = L.f, col = frgb(f), hex = fcol(f), rs = L.rects, k = Math.min(1, L.t / 0.45);
-    var ek = 1 - Math.pow(1 - k, 3);
+    var f = L.f, col = frgb(f), hex = fcol(f), rs = L.rects, k = Math.min(1, L.t / MARK);
+    var ek = k;   // in step with the laser's point
     var minX = Math.min.apply(null, rs.map(function (r) { return r.x; })), maxX = Math.max.apply(null, rs.map(function (r) { return r.r; }));
     var minY = rs[0].y, maxY = rs[rs.length - 1].y + rs[rs.length - 1].h;
     var total = rs.reduce(function (a, r) { return a + r.w; }, 0);
     if (L.fx === "marker") {
       var left = total * ek;
-      rs.forEach(function (r) { var w = Math.max(0, Math.min(r.w + 4, left)); left -= r.w; ctx.fillStyle = rgba(col, 0.45); ctx.fillRect(r.x - 2, r.y + 1, w, r.h - 1); });
+      rs.forEach(function (r) { var w = Math.max(0, Math.min(r.w + 4, left)); left -= r.w; ctx.fillStyle = rgba(col, 0.62); ctx.fillRect(r.x - 2, r.y + 1, w, r.h - 1); });
     } else if (L.fx === "circle") {
       var cx = (minX + maxX) / 2, cy = (minY + maxY) / 2, rx = (maxX - minX) / 2 + 18, ry = (maxY - minY) / 2 + 12;
       ctx.strokeStyle = hex; ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.beginPath();
@@ -752,7 +752,7 @@
     o.motes.forEach(function (m, i) {
       var a = 1 - Math.min(1, t / m.t0), mk = marks[i];
       if (a <= 0 || !m.seen) return;
-      mk.rects.forEach(function (r) { ctx.fillStyle = rgba(frgb(m.f), 0.46 * a); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); });
+      mk.rects.forEach(function (r) { ctx.fillStyle = rgba(frgb(m.f), 0.62 * a); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); });
     });
     // The column: each light lands at the head of its row and the row draws itself out.
     o.motes.forEach(function (m) {
