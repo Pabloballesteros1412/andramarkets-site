@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Sample of the PDF the crawler hands over at the end. Writes
-summary-light.html and summary-dark.html for one filing; print them to A4."""
+summary-dark.html for one filing; print it to A4."""
 import datetime, html, json, re, sys
 from pathlib import Path
 
@@ -73,7 +73,7 @@ def main(ticker, acc):
     pages = [cover, ess] + fp
     n = len(pages)
     out = "".join(p.replace("</section>", '<footer><span>andramarkets.com</span><span>%d / %d</span></footer></section>' % (j + 1, n)) for j, p in enumerate(pages))
-    for theme in ("light", "dark"):
+    for theme in ("dark",):
         (HERE / ("summary-%s.html" % theme)).write_text(
             TEMPLATE.replace("{{BODY}}", out).replace("{{THEME}}", theme).replace("{{TITLE}}", e("%s %s summary" % (m["name"], m["form"]))))
 
