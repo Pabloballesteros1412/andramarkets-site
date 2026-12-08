@@ -25,6 +25,7 @@
   var DATA_ROOT = "../../../data/filings/";
   var BUG = (new URLSearchParams(location.search).get("bug") || "drone").toLowerCase();
   if (BUG !== "spider" && !(window.CrawlerBugs && window.CrawlerBugs[BUG])) BUG = "spider";
+  var DRONE = BUG === "drone", MARK_BURST = DRONE ? 1.25 : 0.45, MARK_END = DRONE ? 2.1 : 0.72;
   var REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   var $ = function (id) { return document.getElementById(id); };
@@ -112,12 +113,13 @@
   function measure() {
     var base = world.getBoundingClientRect(), k = 1 / scale;
     var spans = world.querySelectorAll("span[data-k]");
-    W = { x: new Float32Array(spans.length), y: new Float32Array(spans.length), w: new Float32Array(spans.length), h: new Float32Array(spans.length),
+    W = { txt: [], x: new Float32Array(spans.length), y: new Float32Array(spans.length), w: new Float32Array(spans.length), h: new Float32Array(spans.length),
           cat: new Array(spans.length), key: {}, grid: {}, seen: new Uint8Array(spans.length), el: spans };
     for (var i = 0; i < spans.length; i++) {
       var r = spans[i].getBoundingClientRect();
       W.x[i] = (r.left - base.left) * k; W.y[i] = (r.top - base.top) * k; W.w[i] = r.width * k; W.h[i] = r.height * k;
       W.cat[i] = spans[i].dataset.c || "";
+      W.txt[i] = spans[i].textContent || "";
       W.key[spans[i].dataset.k] = i;
       var gk = ((W.x[i] + W.w[i] / 2) >> 6) + ":" + ((W.y[i] + W.h[i] / 2) >> 6);
       (W.grid[gk] || (W.grid[gk] = [])).push(i);
@@ -248,6 +250,7 @@
 
   // ---------- Effects and particles ----------
   // Drone: every word it flies over is underlined, left to right, by a laser from its lens, in all six colours.
+  var sparks = [], pings = [], pingT = 0;
   var unders = [], underSet = [[], [], [], [], [], []], underKey = [[], [], [], [], [], []], uSeq = 0;
   var settled = [], ripples = [], boxes = [], marks = [], confetti = [], waves = [], flights = [], live = null;
   function ripple(x, y, cat) { ripples.push({ x: x, y: y, t: 0, col: cat ? CAT_RGB[cat] : [150, 150, 150] }); }
@@ -267,6 +270,7 @@
   function start() {
     found = []; lastCat = ""; $("found").innerHTML = ""; $("stFound").textContent = "00"; $("brief").hidden = true;
     tq = []; tlines = []; typing = null; tcol = ""; logEl.innerHTML = "";
+    sparks = []; pings = []; pingT = 0;
     unders = []; underSet = [[], [], [], [], [], []]; underKey = [[], [], [], [], [], []]; uSeq = 0;
     ripples = []; boxes = []; marks = []; confetti = []; waves = []; flights = []; live = null;
     if (W) W.seen.fill(0);
@@ -318,11 +322,12 @@
       var shp0 = sheets[f.at[0]];
       var tx = Math.min(shp0.right - 60, Math.max(L0.x + Math.min(L0.w, 160) * 0.5, shp0.left + 80)), ty = L0.y + L0.h + 70;
       var dx = tx - sp.x, dy = ty - sp.y, dist = Math.hypot(dx, dy);
-      var far = dist > 900, vmax = far ? 5200 : 2600;
-      var want0 = Math.min(vmax, 340 + dist * 9);
-      sp.v = sp.v > want0 ? want0 : sp.v + (want0 - sp.v) * Math.min(1, dt * 12);
+      var far = dist > 900, vmax = DRONE ? (far ? 1500 : 480) : far ? 5200 : 2600;
+      var want0 = DRONE ? Math.min(vmax, 90 + dist * 2) : Math.min(vmax, 340 + dist * 9);
+      sp.v = sp.v > want0 ? want0 : sp.v + (want0 - sp.v) * Math.min(1, dt * (DRONE ? 2.5 : 12));
+      sp.tgt = L0;
       var want = Math.atan2(dy, dx), dh = ((want - sp.h + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
-      sp.h += dh * Math.min(1, dt * (dist < 200 ? 12 : far ? 3 : 6));
+      sp.h += dh * Math.min(1, dt * (DRONE ? 3 : dist < 200 ? 12 : far ? 3 : 6));
       var wob = Math.sin(now / 240) * 0.2 * (far ? 0.2 : 1) * Math.min(1, dist / 300);
       var mv = Math.min(dist, sp.v * dt);
       var inv = dist > 0.001 ? 1 / dist : 0, ux = dx * inv, uy = dy * inv, sway = dist > 200 ? wob : 0;
@@ -339,7 +344,7 @@
       var want2 = Math.atan2(cy - sp.y, cx - sp.x), dh2 = ((want2 - sp.h + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
       sp.h += dh2 * Math.min(1, dt * 5);
       live.t += dt;
-      if (live.t >= 0.45 && !live.burst) {
+      if (live.t >= MARK_BURST && !live.burst) {
         live.burst = true;
         var f2 = live.f, col = CAT_RGB[f2.category];
         marks.push({ f: f2, rects: lr, fx: live.fx, t0: now });
@@ -350,7 +355,7 @@
         }
         flights.push({ f: f2, x0: lr[0].x, y0: lr[0].y - 8, t: 0 });
       }
-      if (live.t >= 0.45 + 0.27) { live = null; stepIdx++; state = "walk"; timer = 0; }
+      if (live.t >= MARK_END) { live = null; stepIdx++; state = "walk"; timer = 0; }
     } else if (state === "done") {
       if (timer > 1 && !flights.length) showEnd();
     }
@@ -362,8 +367,11 @@
       W.seen[i] = 1; wordsScanned++;
       if (DR) {
         // Colours run along the line in turn, so neighbouring words never share one; keywords take their own.
+        // Not every word: keywords, figures, and about one long word in four.
+        var tx = W.txt[i], hsh = (i * 2654435761) >>> 28;
+        if (!W.cat[i] && !/\d/.test(tx) && !(tx.length >= 7 && hsh < 4)) return;
         var ci = W.cat[i] ? CATS.indexOf(W.cat[i]) : (uSeq++ + ((W.y[i] / 21) | 0)) % 6;
-        unders.push({ i: i, t0: now + Math.sqrt(d2) * 0.7, c: ci, key: !!W.cat[i] });
+        unders.push({ i: i, t0: now + Math.sqrt(d2) * 2.2, c: ci, key: !!W.cat[i] });
         if (W.cat[i]) boxes.push({ i: i, t0: now, keep: true });
       } else boxes.push({ i: i, t0: now, keep: !!W.cat[i] });
     });
@@ -409,6 +417,63 @@
       cam.y += cam.v * Math.min(2, dt * 60);
     }
     world.style.transform = "translate3d(0," + (-cam.y).toFixed(1) + "px,0)";
+  }
+
+  // ---------- Drone effects: radar pings, the next target marked ahead, the lock-on, sparks ----------
+  function droneFx(now, top, bot) {
+    var sp = spider, ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 6, cc = CAT_RGB[CATS[ci]];
+    // Radar ping every 1.1 s while it flies
+    if (state === "walk" && now - pingT > 1100) { pingT = now; pings.push({ x: sp.x, y: sp.y, t: 0, c: cc }); }
+    for (var p = pings.length - 1; p >= 0; p--) {
+      var P = pings[p]; P.t += 1 / 60;
+      if (P.t > 1.4) { pings.splice(p, 1); continue; }
+      var e = 1 - Math.pow(1 - P.t / 1.4, 2);
+      ctx.strokeStyle = rgba(P.c, 0.55 * (1 - P.t / 1.4)); ctx.lineWidth = 2 - e;
+      ctx.beginPath(); ctx.arc(P.x, P.y, 30 + e * 230, 0, Math.PI * 2); ctx.stroke();
+      ctx.setLineDash([3, 9]); ctx.beginPath(); ctx.arc(P.x, P.y, 20 + e * 170, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
+    }
+    // The next target: a dashed route and pulsing corner marks around it
+    var T = sp.tgt, tf = plan[stepIdx];
+    if (state === "walk" && T && tf) {
+      var tc = CAT_RGB[tf.category], pulse = 0.5 + 0.5 * Math.sin(now / 180);
+      ctx.strokeStyle = rgba(tc, 0.5); ctx.lineWidth = 1.2; ctx.setLineDash([6, 8]); ctx.lineDashOffset = -now / 30;
+      ctx.beginPath(); ctx.moveTo(sp.x, sp.y); ctx.lineTo(T.x + Math.min(T.w, 160) / 2, T.y + T.h / 2); ctx.stroke(); ctx.setLineDash([]);
+      corners(T.x - 8 - pulse * 6, T.y - 6 - pulse * 6, Math.min(T.w, 300) + 16 + pulse * 12, T.h + 12 + pulse * 12, 10, rgba(tc, 0.6 + 0.4 * pulse), 2);
+    }
+    // Lock-on: the corners close in, a grid scans the phrase, a ring fills round the drone, then a flash
+    if (state === "mark" && live) {
+      var r = live.rects[0], lt = live.t, lc = CAT_RGB[live.f.category], k = Math.min(1, lt / 0.9), ek = 1 - Math.pow(1 - k, 3);
+      var gap = (1 - ek) * 60, rw = Math.min(r.w, 520);
+      corners(r.x - 6 - gap, r.y - 5 - gap, rw + 12 + gap * 2, r.h + 10 + gap * 2, 12, rgba(lc, 0.95), 2.5);
+      if (lt < MARK_BURST) {
+        ctx.save(); ctx.beginPath(); ctx.rect(r.x - 6, r.y - 5, rw + 12, r.h + 10); ctx.clip();
+        ctx.strokeStyle = rgba(lc, 0.25); ctx.lineWidth = 1;
+        for (var gx = r.x - 6 + ((lt * 80) % 12); gx < r.x + rw + 6; gx += 12) { ctx.beginPath(); ctx.moveTo(gx, r.y - 5); ctx.lineTo(gx, r.y + r.h + 5); ctx.stroke(); }
+        ctx.restore();
+        ctx.strokeStyle = rgba(lc, 0.9); ctx.lineWidth = 3;
+        ctx.beginPath(); ctx.arc(sp.x, sp.y, 64, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.min(1, lt / MARK_BURST)); ctx.stroke();
+        ctx.font = "700 13px " + MONO; ctx.fillStyle = rgba(lc, 0.95);
+        ctx.fillText("SCAN " + Math.min(100, Math.round(lt / MARK_BURST * 100)) + "%", r.x - 6, r.y + r.h + 22);
+      } else if (lt < MARK_BURST + 0.3) {
+        var fl = 1 - (lt - MARK_BURST) / 0.3;
+        ctx.fillStyle = rgba(lc, 0.35 * fl); ctx.fillRect(r.x - 10, r.y - 8, rw + 20, r.h + 16);
+        ctx.font = "700 13px " + MONO; ctx.fillStyle = rgba(lc, fl); ctx.fillText("LOCKED", r.x - 6, r.y + r.h + 22);
+      }
+    }
+    for (var s = sparks.length - 1; s >= 0; s--) {
+      var Q = sparks[s]; Q.t += 1 / 60;
+      if (Q.t > 0.6) { sparks.splice(s, 1); continue; }
+      Q.vy += 9; Q.x += Q.vx / 60; Q.y += Q.vy / 60;
+      ctx.globalAlpha = 1 - Q.t / 0.6; ctx.fillStyle = Q.c; ctx.fillRect(Q.x - 1.5, Q.y - 1.5, 3, 3);
+    }
+    ctx.globalAlpha = 1;
+  }
+  function corners(x, y, w, h, l, col, lw) {
+    ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.beginPath();
+    ctx.moveTo(x, y + l); ctx.lineTo(x, y); ctx.lineTo(x + l, y);
+    ctx.moveTo(x + w - l, y); ctx.lineTo(x + w, y); ctx.lineTo(x + w, y + l);
+    ctx.moveTo(x + w, y + h - l); ctx.lineTo(x + w, y + h); ctx.lineTo(x + w - l, y + h);
+    ctx.moveTo(x + l, y + h); ctx.lineTo(x, y + h); ctx.lineTo(x, y + h - l); ctx.stroke();
   }
 
   // ---------- Drawing ----------
@@ -460,9 +525,9 @@
       for (var u = unders.length - 1; u >= 0; u--) {
         var U = unders[u], ua = (now - U.t0) / 1000, wi = U.i;
         if (ua < 0) continue;
-        if (ua > 0.24) { (U.key ? underKey : underSet)[U.c].push(wi); unders.splice(u, 1); continue; }
+        if (ua > 0.62) { (U.key ? underKey : underSet)[U.c].push(wi); unders.splice(u, 1); for (var sk = 0; sk < 5; sk++) sparks.push({ x: W.x[wi] + W.w[wi], y: W.y[wi] + W.h[wi], vx: 40 + Math.random() * 120, vy: -60 - Math.random() * 120, t: 0, c: CAT_COL[CATS[U.c]] }); continue; }
         if (W.y[wi] < top || W.y[wi] > bot) continue;
-        var pk = Math.min(1, ua / 0.2), pe = 1 - Math.pow(1 - pk, 3), uc = CAT_RGB[CATS[U.c]];
+        var pk = Math.min(1, ua / 0.55), pe = pk < 0.5 ? 2 * pk * pk : 1 - Math.pow(-2 * pk + 2, 2) / 2, uc = CAT_RGB[CATS[U.c]];
         var ux = W.x[wi] - 1, uy = W.y[wi] + W.h[wi] - 1, uw = (W.w[wi] + 2) * pe, th = U.key ? 3.4 : 2.4;
         ctx.fillStyle = rgba(uc, 0.95); ctx.fillRect(ux, uy, uw, th);
         ctx.fillStyle = rgba(uc, 0.35); ctx.beginPath(); ctx.arc(ux + uw, uy + th / 2, 5, 0, Math.PI * 2); ctx.fill();
@@ -478,6 +543,7 @@
         ctx.fillStyle = rgba(CAT_RGB[CATS[uc2]], 0.78); ctx.fill(pa);
         ctx.fillStyle = rgba(CAT_RGB[CATS[uc2]], 1); ctx.fill(pk2);
       }
+      droneFx(now, top, bot);
     }
 
     // Kept marks: the phrase stays lit, its pill above it.
@@ -559,7 +625,7 @@
   }
 
   function drawEffect(L, now) {
-    var f = L.f, col = CAT_RGB[f.category], hex = CAT_COL[f.category], rs = L.rects, k = Math.min(1, L.t / 0.45);
+    var f = L.f, col = CAT_RGB[f.category], hex = CAT_COL[f.category], rs = L.rects, k = Math.min(1, Math.max(0, L.t - (MARK_BURST - 0.45)) / 0.45);
     var ek = 1 - Math.pow(1 - k, 3);
     var minX = Math.min.apply(null, rs.map(function (r) { return r.x; })), maxX = Math.max.apply(null, rs.map(function (r) { return r.r; }));
     var minY = rs[0].y, maxY = rs[rs.length - 1].y + rs[rs.length - 1].h;
