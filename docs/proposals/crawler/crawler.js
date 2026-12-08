@@ -23,7 +23,7 @@
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
   var FW = 1080, PB = 465, S = 2;             // frame width, panel bottom, spider scale
   var DATA_ROOT = "../../../data/filings/";
-  var BUG = (new URLSearchParams(location.search).get("bug") || "spider").toLowerCase();
+  var BUG = (new URLSearchParams(location.search).get("bug") || "drone").toLowerCase();
   if (BUG !== "spider" && !(window.CrawlerBugs && window.CrawlerBugs[BUG])) BUG = "spider";
   var REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -247,6 +247,8 @@
   }
 
   // ---------- Effects and particles ----------
+  // Drone: every word it flies over is underlined, left to right, by a laser from its lens, in all six colours.
+  var unders = [], underSet = [[], [], [], [], [], []], underKey = [[], [], [], [], [], []], uSeq = 0;
   var settled = [], ripples = [], boxes = [], marks = [], confetti = [], waves = [], flights = [], live = null;
   function ripple(x, y, cat) { ripples.push({ x: x, y: y, t: 0, col: cat ? CAT_RGB[cat] : [150, 150, 150] }); }
 
@@ -265,6 +267,7 @@
   function start() {
     found = []; lastCat = ""; $("found").innerHTML = ""; $("stFound").textContent = "00"; $("brief").hidden = true;
     tq = []; tlines = []; typing = null; tcol = ""; logEl.innerHTML = "";
+    unders = []; underSet = [[], [], [], [], [], []]; underKey = [[], [], [], [], [], []]; uSeq = 0;
     ripples = []; boxes = []; marks = []; confetti = []; waves = []; flights = []; live = null;
     if (W) W.seen.fill(0);
     settled = [];
@@ -353,10 +356,16 @@
     }
 
     // Scan what lies near: keywords keep a box in their colour; other words keep a faint grey frame.
-    near(sp.x, sp.y, 170, function (i) {
+    var DR = BUG === "drone";
+    near(sp.x, sp.y, DR ? 240 : 170, function (i, d2) {
       if (W.seen[i]) return;
       W.seen[i] = 1; wordsScanned++;
-      boxes.push({ i: i, t0: now, keep: !!W.cat[i] });
+      if (DR) {
+        // Colours run along the line in turn, so neighbouring words never share one; keywords take their own.
+        var ci = W.cat[i] ? CATS.indexOf(W.cat[i]) : (uSeq++ + ((W.y[i] / 21) | 0)) % 6;
+        unders.push({ i: i, t0: now + Math.sqrt(d2) * 0.7, c: ci, key: !!W.cat[i] });
+        if (W.cat[i]) boxes.push({ i: i, t0: now, keep: true });
+      } else boxes.push({ i: i, t0: now, keep: !!W.cat[i] });
     });
     curPage = pageAt(sp.y); updateSub();
 
@@ -444,6 +453,32 @@
     }
     ctx.strokeStyle = "rgba(120,124,128,0.24)"; ctx.stroke(paths[""]);
     CATS.forEach(function (c) { ctx.fillStyle = rgba(CAT_RGB[c], 0.2); ctx.fill(paths[c]); ctx.strokeStyle = rgba(CAT_RGB[c], 0.9); ctx.stroke(paths[c]); });
+
+    // Drone underlines: drawn in by the laser, then kept, one path per colour.
+    if (BUG === "drone") {
+      var lens = [spider.x + Math.cos(spider.h) * 26, spider.y + Math.sin(spider.h) * 26], beams = 0;
+      for (var u = unders.length - 1; u >= 0; u--) {
+        var U = unders[u], ua = (now - U.t0) / 1000, wi = U.i;
+        if (ua < 0) continue;
+        if (ua > 0.24) { (U.key ? underKey : underSet)[U.c].push(wi); unders.splice(u, 1); continue; }
+        if (W.y[wi] < top || W.y[wi] > bot) continue;
+        var pk = Math.min(1, ua / 0.2), pe = 1 - Math.pow(1 - pk, 3), uc = CAT_RGB[CATS[U.c]];
+        var ux = W.x[wi] - 1, uy = W.y[wi] + W.h[wi] - 1, uw = (W.w[wi] + 2) * pe, th = U.key ? 3.4 : 2.4;
+        ctx.fillStyle = rgba(uc, 0.95); ctx.fillRect(ux, uy, uw, th);
+        ctx.fillStyle = rgba(uc, 0.35); ctx.beginPath(); ctx.arc(ux + uw, uy + th / 2, 5, 0, Math.PI * 2); ctx.fill();
+        if (beams++ < 14) {
+          ctx.strokeStyle = rgba(uc, 0.5 * (1 - pk * 0.6)); ctx.lineWidth = 1;
+          ctx.beginPath(); ctx.moveTo(lens[0], lens[1]); ctx.lineTo(ux + uw, uy + th / 2); ctx.stroke();
+        }
+      }
+      for (var uc2 = 0; uc2 < 6; uc2++) {
+        var pa = new Path2D(), pk2 = new Path2D(), L1 = underSet[uc2], L2 = underKey[uc2];
+        for (var q = 0; q < L1.length; q++) { var a = L1[q]; if (W.y[a] >= top && W.y[a] <= bot) pa.rect(W.x[a] - 1, W.y[a] + W.h[a] - 1, W.w[a] + 2, 2.4); }
+        for (var q2 = 0; q2 < L2.length; q2++) { var a2 = L2[q2]; if (W.y[a2] >= top && W.y[a2] <= bot) pk2.rect(W.x[a2] - 1, W.y[a2] + W.h[a2] - 1, W.w[a2] + 2, 3.4); }
+        ctx.fillStyle = rgba(CAT_RGB[CATS[uc2]], 0.78); ctx.fill(pa);
+        ctx.fillStyle = rgba(CAT_RGB[CATS[uc2]], 1); ctx.fill(pk2);
+      }
+    }
 
     // Kept marks: the phrase stays lit, its pill above it.
     marks.forEach(function (m) {
