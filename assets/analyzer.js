@@ -38,7 +38,7 @@
   var GROUP_A = [0, 3, 5, 6];                 // one tetrapod (legs: L1 R1 L2 R2 L3 R3 L4 R4)
   var KNEE = ["#8FA3B8", "#F2C14E", "#F28C38", "#F29BB7", "#A98BFF", "#4C8DFF", "#F28C38", "#F2C14E"];
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
-  var FW = 1080, PB = 465, S = 2;             // frame width, panel bottom, spider scale
+  var FW = 1080, PB = 152, S = 2;             // frame width, panel bottom, spider scale
   var BUG = "drone", API = window.AndraLeague;
   window.CrawlerBugs = { drone: window.AnalyzerDrone };
   var BS = BUG === "drone" ? 1.7 : BUG === "horsetop" ? 1.75 : BUG === "horse" ? 2.1 : BUG === "mantis" ? 1.9 : 1;      // the drone is drawn at the spider's size, legs and all
