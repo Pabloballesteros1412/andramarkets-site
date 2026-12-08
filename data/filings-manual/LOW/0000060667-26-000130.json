@@ -1,246 +1,250 @@
 {
- "findings": [
-  {
-   "value": "+9.3%",
-   "label": "Q3 fiscal 2026 net sales growth, to $22.8B from $20.8B",
-   "category": "capital",
-   "phrase": "Net sales in the third quarter of fiscal 2026 improved 9.3%",
-   "page": 19,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$1,673M",
-   "label": "Q3 net earnings, against $1,616M a year earlier",
-   "category": "capital",
-   "phrase": "Net earnings 1,673 7.35% 1,616 7.77%",
-   "page": 1,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$2.98",
-   "label": "Q3 diluted EPS, against $2.88 a year earlier",
-   "category": "capital",
-   "phrase": "Diluted earnings per common share were $2.98",
-   "page": 19,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$3.10",
-   "label": "Q3 adjusted diluted EPS (non-GAAP), against $3.06 a year earlier",
-   "category": "capital",
-   "phrase": "adjusted diluted earnings per common share were $3.10 and $3.06",
-   "page": 19,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "−124 bp",
-   "label": "Q3 gross margin change as a share of sales, to 32.95%",
-   "category": "capital",
-   "phrase": "gross margin as a percentage of sales decreased 124 basis points",
-   "page": 23,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "+1.8%",
-   "label": "Q3 comparable sales growth",
-   "category": "products",
-   "phrase": "Comparable sales increased 1.8%, consisting of a 3.5% increase",
-   "page": 23,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "−1.7%",
-   "label": "Q3 change in comparable customer transactions",
-   "category": "products",
-   "phrase": "partially offset by a 1.7% decline in comparable customer transactions",
-   "page": 23,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "$8,690M",
-   "label": "Operating cash flow, first nine months of fiscal 2026 (vs $8,297M)",
-   "category": "capital",
-   "phrase": "Net cash provided by operating activities 8,690 8,297",
-   "page": 5,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$2.5B",
-   "label": "Fiscal 2026 capital expenditure guidance",
-   "category": "capital",
-   "phrase": "our guidance for capital expenditures is approximately $2.5 billion",
-   "page": 24,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$3.4B",
-   "label": "Cash and cash equivalents at October 30, 2026",
-   "category": "capital",
-   "phrase": "we held $3.4 billion of cash and cash equivalents",
-   "page": 24,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$34,478M",
-   "label": "Long-term debt excluding current maturities, down from $37,490M in January",
-   "category": "capital",
-   "phrase": "Long-term debt, excluding current maturities 34,478 37,498 37,490",
-   "page": 2,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$10.5B",
-   "label": "Left under the share repurchase program, with no expiration date",
-   "category": "capital",
-   "phrase": "we had $10.5 billion remaining available under our share repurchase program",
-   "page": 25,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1.25",
-   "label": "Q3 cash dividend declared per share, up from $1.20",
-   "category": "capital",
-   "phrase": "Cash dividends declared, $1.25 per share",
-   "page": 3,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$251M",
-   "label": "Q3 pre-tax income from IEEPA tariff refunds, inclusive of interest",
-   "category": "risk",
-   "phrase": "we recognized $251 million of pre-tax income for IEEPA tariff refunds",
-   "page": 20,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "IEEPA",
-   "label": "Supreme Court ruled tariffs under this act invalid in February 2026",
-   "category": "risk",
-   "phrase": "the United States Supreme Court ruled that tariffs imposed under",
-   "page": 6,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "fuel",
-   "label": "Q3 hit by elevated fuel and transportation costs; big-ticket projects pressured",
-   "category": "risk",
-   "phrase": "elevated fuel and transportation costs",
-   "page": 19,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "BBB+",
-   "label": "S&P senior debt rating (Moody's Baa1), outlook stable",
-   "category": "risk",
-   "phrase": "Senior Debt BBB+ Baa1",
-   "page": 25,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1,655M",
-   "label": "Supplier payment obligations financed through third-party institutions",
-   "category": "risk",
-   "phrase": "Financed payment obligations 1,655 1,705 1,440",
-   "page": 11,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$8.8B",
-   "label": "Cash price paid for Foundation Building Materials (FBM), October 2025",
-   "category": "stakes",
-   "phrase": "the Company completed the acquisition of FBM for an aggregate",
-   "page": 7,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1.3B",
-   "label": "Cash price paid for Artisan Design Group (ADG), June 2025",
-   "category": "stakes",
-   "phrase": "for an aggregate cash purchase price of $1.3 billion",
-   "page": 6,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$813M",
-   "label": "FBM goodwill allocated to Retail Home Improvement for expected synergies",
-   "category": "stakes",
-   "phrase": "$813 million of goodwill was allocated to the Retail Home Improvement",
-   "page": 10,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$1,975M",
-   "label": "Q3 net sales of the Other segment (FBM and ADG), against $411M",
-   "category": "products",
-   "phrase": "Other segment net sales 1,975 8.7 411 2.0",
-   "page": 8,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "1,762",
-   "label": "Retail stores at the end of the period, against 1,756",
-   "category": "products",
-   "phrase": "Number of retail stores 1,762 1,756",
-   "page": 21,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "multi-year",
-   "label": "Technology transformation of distribution, replenishment and finance systems",
-   "category": "tech",
-   "phrase": "The Company is undergoing a multi-year technology transformation",
-   "page": 26,
-   "section": "I.4",
-   "kind": "neutral"
-  }
- ],
- "competitors": [],
- "products": [
-  "Lowe’s protection plans",
-  "Home Décor",
-  "Building Products",
-  "Hardlines",
-  "Appliances",
-  "Flooring",
-  "Kitchens & Bath",
-  "Paint",
-  "Building Materials",
-  "Electrical",
-  "Lumber",
-  "Millwork",
-  "Rough Plumbing",
-  "Lawn & Garden",
-  "Power Equipment",
-  "Seasonal & Cleaning",
-  "Tools & Hardware",
-  "Total Home",
-  "Home Services",
-  "Ceilings and Wall Systems",
-  "Commercial Doors and Hardware",
-  "Interior Finishes"
- ],
- "technologies": []
+  "findings": [
+    {
+      "value": "+9.3%",
+      "label": "Q3 fiscal 2026 net sales growth, to $22.8B from $20.8B",
+      "category": "capital",
+      "phrase": "Net sales in the third quarter of fiscal 2026 improved 9.3%",
+      "page": 19,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1,673M",
+      "label": "Q3 net earnings, against $1,616M a year earlier",
+      "category": "capital",
+      "phrase": "Net earnings 1,673 7.35% 1,616 7.77%",
+      "page": 1,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.98",
+      "label": "Q3 diluted EPS, against $2.88 a year earlier",
+      "category": "capital",
+      "phrase": "Diluted earnings per common share were $2.98",
+      "page": 19,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.10",
+      "label": "Q3 adjusted diluted EPS (non-GAAP), against $3.06 a year earlier",
+      "category": "capital",
+      "phrase": "adjusted diluted earnings per common share were $3.10 and $3.06",
+      "page": 19,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−124 bp",
+      "label": "Q3 gross margin change as a share of sales, to 32.95%",
+      "category": "capital",
+      "phrase": "gross margin as a percentage of sales decreased 124 basis points",
+      "page": 23,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+1.8%",
+      "label": "Q3 comparable sales growth",
+      "category": "products",
+      "phrase": "Comparable sales increased 1.8%, consisting of a 3.5% increase",
+      "page": 23,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−1.7%",
+      "label": "Q3 change in comparable customer transactions",
+      "category": "products",
+      "phrase": "partially offset by a 1.7% decline in comparable customer transactions",
+      "page": 23,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$8,690M",
+      "label": "Operating cash flow, first nine months of fiscal 2026 (vs $8,297M)",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 8,690 8,297",
+      "page": 5,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.5B",
+      "label": "Fiscal 2026 capital expenditure guidance",
+      "category": "capital",
+      "phrase": "our guidance for capital expenditures is approximately $2.5 billion",
+      "page": 24,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.4B",
+      "label": "Cash and cash equivalents at October 30, 2026",
+      "category": "capital",
+      "phrase": "we held $3.4 billion of cash and cash equivalents",
+      "page": 24,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$34,478M",
+      "label": "Long-term debt excluding current maturities, down from $37,490M in January",
+      "category": "capital",
+      "phrase": "Long-term debt, excluding current maturities 34,478 37,498 37,490",
+      "page": 2,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$10.5B",
+      "label": "Left under the share repurchase program, with no expiration date",
+      "category": "capital",
+      "phrase": "we had $10.5 billion remaining available under our share repurchase program",
+      "page": 25,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.25",
+      "label": "Q3 cash dividend declared per share, up from $1.20",
+      "category": "capital",
+      "phrase": "Cash dividends declared, $1.25 per share",
+      "page": 3,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$251M",
+      "label": "Q3 pre-tax income from IEEPA tariff refunds, inclusive of interest",
+      "category": "risk",
+      "phrase": "we recognized $251 million of pre-tax income for IEEPA tariff refunds",
+      "page": 20,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "IEEPA",
+      "label": "Supreme Court ruled tariffs under this act invalid in February 2026",
+      "category": "risk",
+      "phrase": "the United States Supreme Court ruled that tariffs imposed under",
+      "page": 6,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "fuel",
+      "label": "Q3 hit by elevated fuel and transportation costs; big-ticket projects pressured",
+      "category": "risk",
+      "phrase": "elevated fuel and transportation costs",
+      "page": 19,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "BBB+",
+      "label": "S&P senior debt rating (Moody's Baa1), outlook stable",
+      "category": "risk",
+      "phrase": "Senior Debt BBB+ Baa1",
+      "page": 25,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,655M",
+      "label": "Supplier payment obligations financed through third-party institutions",
+      "category": "risk",
+      "phrase": "Financed payment obligations 1,655 1,705 1,440",
+      "page": 11,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.8B",
+      "label": "Cash price paid for Foundation Building Materials (FBM), October 2025",
+      "category": "stakes",
+      "phrase": "the Company completed the acquisition of FBM for an aggregate",
+      "page": 7,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.3B",
+      "label": "Cash price paid for Artisan Design Group (ADG), June 2025",
+      "category": "stakes",
+      "phrase": "for an aggregate cash purchase price of $1.3 billion",
+      "page": 6,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$813M",
+      "label": "FBM goodwill allocated to Retail Home Improvement for expected synergies",
+      "category": "stakes",
+      "phrase": "$813 million of goodwill was allocated to the Retail Home Improvement",
+      "page": 10,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1,975M",
+      "label": "Q3 net sales of the Other segment (FBM and ADG), against $411M",
+      "category": "products",
+      "phrase": "Other segment net sales 1,975 8.7 411 2.0",
+      "page": 8,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "1,762",
+      "label": "Retail stores at the end of the period, against 1,756",
+      "category": "products",
+      "phrase": "Number of retail stores 1,762 1,756",
+      "page": 21,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "multi-year",
+      "label": "Technology transformation of distribution, replenishment and finance systems",
+      "category": "tech",
+      "phrase": "The Company is undergoing a multi-year technology transformation",
+      "page": 26,
+      "section": "I.4",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "Lowe’s protection plans",
+    "Home Décor",
+    "Building Products",
+    "Hardlines",
+    "Appliances",
+    "Flooring",
+    "Kitchens & Bath",
+    "Paint",
+    "Building Materials",
+    "Electrical",
+    "Lumber",
+    "Millwork",
+    "Rough Plumbing",
+    "Lawn & Garden",
+    "Power Equipment",
+    "Seasonal & Cleaning",
+    "Tools & Hardware",
+    "Total Home",
+    "Home Services",
+    "Ceilings and Wall Systems",
+    "Commercial Doors and Hardware",
+    "Interior Finishes"
+  ],
+  "technologies": [],
+  "brief": [
+    "Lowe's net sales for the quarter grew 9.3% to $22.8B, with comparable sales up 1.8% and net earnings of $1,673M. Gross margin fell 124 bp to 32.95%.",
+    "Comparable customer transactions fell 1.7%, and the quarter was hit by elevated fuel and transportation costs. The company booked $251M of income from IEEPA tariff refunds, and long-term debt fell to $34,478M from $37,490M."
+  ]
 }

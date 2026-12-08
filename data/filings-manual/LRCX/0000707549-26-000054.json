@@ -1,31 +1,236 @@
 {
   "findings": [
-    {"value": "$8,219M", "label": "Revenue in the September 2026 quarter, against $5,324M a year earlier", "category": "capital", "phrase": "Revenue (in millions) 8,219 6,722 5,324", "page": 18, "section": "I.2", "kind": "pos"},
-    {"value": "+22%", "label": "Revenue growth over the June 2026 quarter", "category": "capital", "phrase": "revenue increased 22% compared to the three months ended", "page": 17, "section": "I.2", "kind": "pos"},
-    {"value": "52.3%", "label": "Gross margin in the September 2026 quarter, up from 51.7%", "category": "capital", "phrase": "Gross margin as a percent of total revenue 52.3 51.7", "page": 17, "section": "I.2", "kind": "pos"},
-    {"value": "$2.19", "label": "Diluted earnings per share, Sept 2026 quarter, up from $1.81 in June quarter", "category": "capital", "phrase": "Diluted net income per share 2.19 1.81", "page": 17, "section": "I.2", "kind": "pos"},
-    {"value": "$2,753,138K", "label": "Net income in the September 2026 quarter, against $1,568,660K a year earlier", "category": "capital", "phrase": "Net income 2,753,138 1,568,660", "page": 4, "section": "I.1", "kind": "pos"},
-    {"value": "$3.50B", "label": "Operating cash flow in the quarter, up from $1.78B a year earlier", "category": "capital", "phrase": "Net cash provided by operating activities of $3.50 billion", "page": 21, "section": "I.2", "kind": "pos"},
-    {"value": "$7.45B", "label": "Cash, equivalents and restricted cash at quarter end, up from $5.60B", "category": "capital", "phrase": "restricted cash balances increased to $7.45 billion", "page": 17, "section": "I.2", "kind": "pos"},
-    {"value": "$257.7M", "label": "Capital expenditures in the September 2026 quarter", "category": "capital", "phrase": "and $257.7 million in capital expenditures", "page": 21, "section": "I.2", "kind": "neutral"},
-    {"value": "$1.00B", "label": "Accelerated share repurchases signed with two banks in the quarter", "category": "capital", "phrase": "to repurchase a total of $1.00 billion of Common Stock", "page": 14, "section": "II.1", "kind": "neutral"},
-    {"value": "$0.33", "label": "Quarterly cash dividend declared per share, up from $0.26 a year earlier", "category": "capital", "phrase": "Cash dividends declared ($0.33 per common share)", "page": 8, "section": "I.1", "kind": "pos"},
-    {"value": "$3.75B", "label": "Senior unsecured notes outstanding", "category": "capital", "phrase": "We have $3.75 billion in aggregate principal amount", "page": 37, "section": "II.1A", "kind": "neutral"},
-    {"value": "16.9%", "label": "Effective tax rate in the quarter, up from 10.9% in the June quarter", "category": "capital", "phrase": "Effective tax rate 16.9 10.9 15.6", "page": 20, "section": "I.2", "kind": "neg"},
-    {"value": "+62%", "label": "Systems revenue growth on a year earlier, up $2.19B", "category": "products", "phrase": "Systems revenue increased by $2.19 billion, or 62%,", "page": 18, "section": "I.2", "kind": "pos"},
-    {"value": "+40%", "label": "Customer support-related revenue growth on a year earlier, up $709.9M", "category": "products", "phrase": "increased by $709.9 million, or 40%,", "page": 18, "section": "I.2", "kind": "pos"},
-    {"value": "46%", "label": "Memory share of equipment revenue in the quarter, up from 34% a year earlier", "category": "products", "phrase": "Memory 46 46 34", "page": 18, "section": "I.2", "kind": "neutral"},
-    {"value": "$2.66B", "label": "Deferred revenue at quarter end, up from $2.43B in June", "category": "products", "phrase": "The deferred revenue balance was $2.66 billion", "page": 18, "section": "I.2", "kind": "pos"},
-    {"value": "35%", "label": "Share of revenue from China in the September 2026 quarter", "category": "risk", "phrase": "represented approximately 35%, 34%, and 34% of our total revenue", "page": 35, "section": "II.1A", "kind": "neutral"},
-    {"value": "92%", "label": "Share of revenue from outside the U.S. in the quarter", "category": "risk", "phrase": "Non-U.S. sales accounted for approximately 92%, 93%, and 93%", "page": 29, "section": "II.1A", "kind": "neutral"},
-    {"value": "Huawei", "label": "U.S. foreign direct product rule tied to Huawei can require export licenses", "category": "risk", "phrase": "if Huawei Technologies Co. Ltd (“Huawei”) or its affiliates", "page": 35, "section": "II.1A", "kind": "neg"},
-    {"value": "Hormuz", "label": "Conflict with Iran since Feb 2026 disrupted commodities the industry uses", "category": "risk", "phrase": "including the closure of or restrictions on the Strait of Hormuz", "page": 29, "section": "II.1A", "kind": "neg"},
-    {"value": "November", "label": "Chinese rare earth export controls suspended only in part until Nov 2026", "category": "risk", "phrase": "suspended in part until November 2026 (unless extended)", "page": 30, "section": "II.1A", "kind": "neg"},
-    {"value": "$666,398K", "label": "R&D spending in the quarter, 8.1% of revenue, against $576,446K a year earlier", "category": "tech", "phrase": "Research & development (“R&D”) 666,398 642,922 576,446", "page": 19, "section": "I.2", "kind": "neutral"},
-    {"value": "$267.0M", "label": "Investing cash, mainly for manufacturing capacity and lab infrastructure", "category": "tech", "phrase": "capital expenditures for manufacturing capacity and lab infrastructure investments", "page": 22, "section": "I.2", "kind": "neutral"},
-    {"value": "Regional", "label": "New regional competitors, some state-backed, add competitive pressure", "category": "rivals", "phrase": "emergence and strengthening of new, regional competitors", "page": 25, "section": "II.1A", "kind": "neg"}
+    {
+      "value": "$8,219M",
+      "label": "Revenue in the September 2026 quarter, against $5,324M a year earlier",
+      "category": "capital",
+      "phrase": "Revenue (in millions) 8,219 6,722 5,324",
+      "page": 18,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+22%",
+      "label": "Revenue growth over the June 2026 quarter",
+      "category": "capital",
+      "phrase": "revenue increased 22% compared to the three months ended",
+      "page": 17,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "52.3%",
+      "label": "Gross margin in the September 2026 quarter, up from 51.7%",
+      "category": "capital",
+      "phrase": "Gross margin as a percent of total revenue 52.3 51.7",
+      "page": 17,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.19",
+      "label": "Diluted earnings per share, Sept 2026 quarter, up from $1.81 in June quarter",
+      "category": "capital",
+      "phrase": "Diluted net income per share 2.19 1.81",
+      "page": 17,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,753,138K",
+      "label": "Net income in the September 2026 quarter, against $1,568,660K a year earlier",
+      "category": "capital",
+      "phrase": "Net income 2,753,138 1,568,660",
+      "page": 4,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.50B",
+      "label": "Operating cash flow in the quarter, up from $1.78B a year earlier",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities of $3.50 billion",
+      "page": 21,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$7.45B",
+      "label": "Cash, equivalents and restricted cash at quarter end, up from $5.60B",
+      "category": "capital",
+      "phrase": "restricted cash balances increased to $7.45 billion",
+      "page": 17,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$257.7M",
+      "label": "Capital expenditures in the September 2026 quarter",
+      "category": "capital",
+      "phrase": "and $257.7 million in capital expenditures",
+      "page": 21,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.00B",
+      "label": "Accelerated share repurchases signed with two banks in the quarter",
+      "category": "capital",
+      "phrase": "to repurchase a total of $1.00 billion of Common Stock",
+      "page": 14,
+      "section": "II.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.33",
+      "label": "Quarterly cash dividend declared per share, up from $0.26 a year earlier",
+      "category": "capital",
+      "phrase": "Cash dividends declared ($0.33 per common share)",
+      "page": 8,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.75B",
+      "label": "Senior unsecured notes outstanding",
+      "category": "capital",
+      "phrase": "We have $3.75 billion in aggregate principal amount",
+      "page": 37,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "16.9%",
+      "label": "Effective tax rate in the quarter, up from 10.9% in the June quarter",
+      "category": "capital",
+      "phrase": "Effective tax rate 16.9 10.9 15.6",
+      "page": 20,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+62%",
+      "label": "Systems revenue growth on a year earlier, up $2.19B",
+      "category": "products",
+      "phrase": "Systems revenue increased by $2.19 billion, or 62%,",
+      "page": 18,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+40%",
+      "label": "Customer support-related revenue growth on a year earlier, up $709.9M",
+      "category": "products",
+      "phrase": "increased by $709.9 million, or 40%,",
+      "page": 18,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "46%",
+      "label": "Memory share of equipment revenue in the quarter, up from 34% a year earlier",
+      "category": "products",
+      "phrase": "Memory 46 46 34",
+      "page": 18,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$2.66B",
+      "label": "Deferred revenue at quarter end, up from $2.43B in June",
+      "category": "products",
+      "phrase": "The deferred revenue balance was $2.66 billion",
+      "page": 18,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "35%",
+      "label": "Share of revenue from China in the September 2026 quarter",
+      "category": "risk",
+      "phrase": "represented approximately 35%, 34%, and 34% of our total revenue",
+      "page": 35,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "92%",
+      "label": "Share of revenue from outside the U.S. in the quarter",
+      "category": "risk",
+      "phrase": "Non-U.S. sales accounted for approximately 92%, 93%, and 93%",
+      "page": 29,
+      "section": "II.1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "Huawei",
+      "label": "U.S. foreign direct product rule tied to Huawei can require export licenses",
+      "category": "risk",
+      "phrase": "if Huawei Technologies Co. Ltd (“Huawei”) or its affiliates",
+      "page": 35,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Hormuz",
+      "label": "Conflict with Iran since Feb 2026 disrupted commodities the industry uses",
+      "category": "risk",
+      "phrase": "including the closure of or restrictions on the Strait of Hormuz",
+      "page": 29,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "November",
+      "label": "Chinese rare earth export controls suspended only in part until Nov 2026",
+      "category": "risk",
+      "phrase": "suspended in part until November 2026 (unless extended)",
+      "page": 30,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$666,398K",
+      "label": "R&D spending in the quarter, 8.1% of revenue, against $576,446K a year earlier",
+      "category": "tech",
+      "phrase": "Research & development (“R&D”) 666,398 642,922 576,446",
+      "page": 19,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$267.0M",
+      "label": "Investing cash, mainly for manufacturing capacity and lab infrastructure",
+      "category": "tech",
+      "phrase": "capital expenditures for manufacturing capacity and lab infrastructure investments",
+      "page": 22,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Regional",
+      "label": "New regional competitors, some state-backed, add competitive pressure",
+      "category": "rivals",
+      "phrase": "emergence and strengthening of new, regional competitors",
+      "page": 25,
+      "section": "II.1A",
+      "kind": "neg"
+    }
   ],
   "competitors": [],
-  "products": ["Reliant"],
-  "technologies": ["3D device scaling", "multiple patterning", "advanced packaging chip integration", "machine learning", "agentic AI", "large language models"]
+  "products": [
+    "Reliant"
+  ],
+  "technologies": [
+    "3D device scaling",
+    "multiple patterning",
+    "advanced packaging chip integration",
+    "machine learning",
+    "agentic AI",
+    "large language models"
+  ],
+  "brief": [
+    "Lam Research's revenue for the September 2026 quarter was $8,219M, against $5,324M a year earlier, with gross margin at 52.3%. Systems revenue grew 62%, and memory rose to 46% of equipment revenue.",
+    "China made 35% of revenue. The filing notes U.S. export rules tied to Huawei, Chinese rare earth export controls suspended only in part, disruption from the conflict with Iran and new regional competitors, some state-backed."
+  ]
 }

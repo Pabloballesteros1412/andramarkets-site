@@ -1,30 +1,246 @@
-{"findings": [
-{"value": "$7,157M", "label": "Q3 2026 total revenues, against $7,078M a year earlier", "category": "capital", "phrase": "Total revenues 7,157 7,078 20,773 19,876", "page": 4, "section": "I.1", "kind": "pos"},
-{"value": "+9%", "label": "Q3 2026 net income growth, to $2,486M", "category": "capital", "phrase": "net income increased 9% (9% in constant currencies) to $2,486 million", "page": 22, "section": "I.2", "kind": "pos"},
-{"value": "$3.51", "label": "Q3 2026 diluted earnings per share, up 10% on a year earlier", "category": "capital", "phrase": "increased 10% (11% in constant currencies) to $3.51", "page": 22, "section": "I.2", "kind": "pos"},
-{"value": "47.6%", "label": "Operating margin for the nine months of 2026, against 46.5% a year earlier", "category": "capital", "phrase": "Operating margin 47.6 46.5", "page": 28, "section": "I.2", "kind": "pos"},
-{"value": "+1.5%", "label": "Global comparable sales change in Q3 2026", "category": "products", "phrase": "Global comparable sales increased 1.5% for the quarter", "page": 18, "section": "I.2", "kind": "pos"},
-{"value": "−0.2%", "label": "U.S. comparable sales change in Q3 2026, with fewer guests", "category": "products", "phrase": "U.S. comparable sales decreased 0.2% for the quarter", "page": 18, "section": "I.2", "kind": "neg"},
-{"value": "+4.2%", "label": "Developmental Licensed Markets comparable sales in Q3 2026, led by Japan", "category": "products", "phrase": "International Developmental Licensed Markets comparable sales increased 4.2%", "page": 18, "section": "I.2", "kind": "pos"},
-{"value": "CHINA", "label": "Market with negative comparable sales in Q3 and the nine months", "category": "risk", "phrase": "partly offset by negative comparable sales in China.", "page": 18, "section": "I.2", "kind": "neg"},
-{"value": "FRANCE", "label": "Operated market with negative comparable sales in both periods", "category": "risk", "phrase": "negative comparable sales in France for both periods", "page": 18, "section": "I.2", "kind": "neg"},
-{"value": "+4%", "label": "Quarterly dividend raise declared in September 2026, to $1.93 a share", "category": "capital", "phrase": "declared a 4% increase in its quarterly cash dividend", "page": 22, "section": "I.2", "kind": "pos"},
-{"value": "$1.8B", "label": "Share buybacks in the first nine months of 2026", "category": "capital", "phrase": "6.2 million shares, or $1.8 billion", "page": 22, "section": "I.2", "kind": "neutral"},
-{"value": "$8.3B", "label": "Cash from operations, first nine months of 2026", "category": "capital", "phrase": "Cash provided by operations totaled $8.3 billion", "page": 29, "section": "I.2", "kind": "pos"},
-{"value": "$39,820M", "label": "Long-term debt at September 30, 2026", "category": "capital", "phrase": "Long-term debt 39,820 39,973", "page": 3, "section": "I.1", "kind": "neutral"},
-{"value": "$3.7B", "label": "Expected 2026 capital expenditures, mostly for new restaurants", "category": "capital", "phrase": "expects 2026 capital expenditures to be about $3.7 billion", "page": 30, "section": "I.2", "kind": "neutral"},
-{"value": "2,500", "label": "Restaurants the company expects to open worldwide in 2026", "category": "products", "phrase": "expects to open about 2,500 restaurants in 2026", "page": 30, "section": "I.2", "kind": "pos"},
-{"value": "50,000", "label": "Target for global restaurant units by the end of 2028", "category": "products", "phrase": "The Company is targeting 50,000 global units", "page": 30, "section": "I.2", "kind": "neutral"},
-{"value": "50%", "label": "Operating margin target by end of 2030: low-to-mid 50% range", "category": "capital", "phrase": "operating margin percent to be in the low-to-mid 50% range", "page": 30, "section": "I.2", "kind": "neutral"},
-{"value": "$8.5B", "label": "Cash partnering support for franchisees planned through the end of 2036", "category": "capital", "phrase": "approximately $8.5 billion in total cash partnering support", "page": 18, "section": "I.2", "kind": "neutral"},
-{"value": "48%", "label": "Stake in Grand Foods Holding, which runs McDonald's in mainland China", "category": "stakes", "phrase": "Grand Foods Holding 48 N/A 2,177 48 N/A 2,048", "page": 11, "section": "I.1", "kind": "neutral"},
-{"value": "35%", "label": "Stake in McDonald's Japan Holdings, carried at $700M", "category": "stakes", "phrase": "McDonald's Japan Holdings Co., Ltd 35 2,252 700 35 1,915 657", "page": 11, "section": "I.1", "kind": "neutral"},
-{"value": "ArchIQ", "label": "New generative AI restaurant operating system to be deployed at scale", "category": "tech", "phrase": "our new generative AI restaurant operating system, ArchIQ,", "page": 17, "section": "I.2", "kind": "neutral"},
-{"value": "250 bps", "label": "Expected gross restaurant-level efficiency gains from Restaurant > NEXT", "category": "tech", "phrase": "deliver approximately 250 basis points of gross restaurant-level efficiency gains", "page": 18, "section": "I.2", "kind": "pos"},
-{"value": "GLP-1", "label": "Weight-loss medications named as a risk to demand for some menu items", "category": "risk", "phrase": "increased use of weight-loss medications such as GLP-1s", "page": 32, "section": "II.1A", "kind": "neg"},
-{"value": "$154M", "label": "Restructuring charges in nine months of 2026 for Accelerating the Organization", "category": "risk", "phrase": "The Company incurred $154 million and $152 million of restructuring charges", "page": 10, "section": "I.1", "kind": "neg"},
-{"value": "IEO", "label": "Main competitive arena: the informal eating out segment", "category": "rivals", "phrase": "We compete primarily in the IEO segment", "page": 33, "section": "II.1A", "kind": "neutral"}
-],
-"competitors": [],
-"products": ["McDonald's", "McDonald’s > NEXT", "Make It Golden", "Menu > NEXT", "Restaurant > NEXT"],
-"technologies": ["ArchIQ", "generative AI", "point-of-sale"]}
+{
+  "findings": [
+    {
+      "value": "$7,157M",
+      "label": "Q3 2026 total revenues, against $7,078M a year earlier",
+      "category": "capital",
+      "phrase": "Total revenues 7,157 7,078 20,773 19,876",
+      "page": 4,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "+9%",
+      "label": "Q3 2026 net income growth, to $2,486M",
+      "category": "capital",
+      "phrase": "net income increased 9% (9% in constant currencies) to $2,486 million",
+      "page": 22,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$3.51",
+      "label": "Q3 2026 diluted earnings per share, up 10% on a year earlier",
+      "category": "capital",
+      "phrase": "increased 10% (11% in constant currencies) to $3.51",
+      "page": 22,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "47.6%",
+      "label": "Operating margin for the nine months of 2026, against 46.5% a year earlier",
+      "category": "capital",
+      "phrase": "Operating margin 47.6 46.5",
+      "page": 28,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+1.5%",
+      "label": "Global comparable sales change in Q3 2026",
+      "category": "products",
+      "phrase": "Global comparable sales increased 1.5% for the quarter",
+      "page": 18,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−0.2%",
+      "label": "U.S. comparable sales change in Q3 2026, with fewer guests",
+      "category": "products",
+      "phrase": "U.S. comparable sales decreased 0.2% for the quarter",
+      "page": 18,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+4.2%",
+      "label": "Developmental Licensed Markets comparable sales in Q3 2026, led by Japan",
+      "category": "products",
+      "phrase": "International Developmental Licensed Markets comparable sales increased 4.2%",
+      "page": 18,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "CHINA",
+      "label": "Market with negative comparable sales in Q3 and the nine months",
+      "category": "risk",
+      "phrase": "partly offset by negative comparable sales in China.",
+      "page": 18,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "FRANCE",
+      "label": "Operated market with negative comparable sales in both periods",
+      "category": "risk",
+      "phrase": "negative comparable sales in France for both periods",
+      "page": 18,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+4%",
+      "label": "Quarterly dividend raise declared in September 2026, to $1.93 a share",
+      "category": "capital",
+      "phrase": "declared a 4% increase in its quarterly cash dividend",
+      "page": 22,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.8B",
+      "label": "Share buybacks in the first nine months of 2026",
+      "category": "capital",
+      "phrase": "6.2 million shares, or $1.8 billion",
+      "page": 22,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.3B",
+      "label": "Cash from operations, first nine months of 2026",
+      "category": "capital",
+      "phrase": "Cash provided by operations totaled $8.3 billion",
+      "page": 29,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$39,820M",
+      "label": "Long-term debt at September 30, 2026",
+      "category": "capital",
+      "phrase": "Long-term debt 39,820 39,973",
+      "page": 3,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.7B",
+      "label": "Expected 2026 capital expenditures, mostly for new restaurants",
+      "category": "capital",
+      "phrase": "expects 2026 capital expenditures to be about $3.7 billion",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "2,500",
+      "label": "Restaurants the company expects to open worldwide in 2026",
+      "category": "products",
+      "phrase": "expects to open about 2,500 restaurants in 2026",
+      "page": 30,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "50,000",
+      "label": "Target for global restaurant units by the end of 2028",
+      "category": "products",
+      "phrase": "The Company is targeting 50,000 global units",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "50%",
+      "label": "Operating margin target by end of 2030: low-to-mid 50% range",
+      "category": "capital",
+      "phrase": "operating margin percent to be in the low-to-mid 50% range",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.5B",
+      "label": "Cash partnering support for franchisees planned through the end of 2036",
+      "category": "capital",
+      "phrase": "approximately $8.5 billion in total cash partnering support",
+      "page": 18,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "48%",
+      "label": "Stake in Grand Foods Holding, which runs McDonald's in mainland China",
+      "category": "stakes",
+      "phrase": "Grand Foods Holding 48 N/A 2,177 48 N/A 2,048",
+      "page": 11,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "35%",
+      "label": "Stake in McDonald's Japan Holdings, carried at $700M",
+      "category": "stakes",
+      "phrase": "McDonald's Japan Holdings Co., Ltd 35 2,252 700 35 1,915 657",
+      "page": 11,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "ArchIQ",
+      "label": "New generative AI restaurant operating system to be deployed at scale",
+      "category": "tech",
+      "phrase": "our new generative AI restaurant operating system, ArchIQ,",
+      "page": 17,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "250 bps",
+      "label": "Expected gross restaurant-level efficiency gains from Restaurant > NEXT",
+      "category": "tech",
+      "phrase": "deliver approximately 250 basis points of gross restaurant-level efficiency gains",
+      "page": 18,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "GLP-1",
+      "label": "Weight-loss medications named as a risk to demand for some menu items",
+      "category": "risk",
+      "phrase": "increased use of weight-loss medications such as GLP-1s",
+      "page": 32,
+      "section": "II.1A",
+      "kind": "neg"
+    },
+    {
+      "value": "$154M",
+      "label": "Restructuring charges in nine months of 2026 for Accelerating the Organization",
+      "category": "risk",
+      "phrase": "The Company incurred $154 million and $152 million of restructuring charges",
+      "page": 10,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "IEO",
+      "label": "Main competitive arena: the informal eating out segment",
+      "category": "rivals",
+      "phrase": "We compete primarily in the IEO segment",
+      "page": 33,
+      "section": "II.1A",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "McDonald's",
+    "McDonald’s > NEXT",
+    "Make It Golden",
+    "Menu > NEXT",
+    "Restaurant > NEXT"
+  ],
+  "technologies": [
+    "ArchIQ",
+    "generative AI",
+    "point-of-sale"
+  ],
+  "brief": [
+    "McDonald's third-quarter 2026 revenues were $7,157M, with net income up 9% to $2,486M. Global comparable sales rose 1.5%, while U.S. comparable sales fell 0.2% with fewer guests.",
+    "China and France showed negative comparable sales. The filing names GLP-1 weight-loss medications as a risk to demand, sets a target of 50,000 restaurants by the end of 2028 and plans $8.5B of support for franchisees through 2036."
+  ]
+}
