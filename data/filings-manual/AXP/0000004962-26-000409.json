@@ -1,248 +1,252 @@
 {
- "findings": [
-  {
-   "value": "$20,062M",
-   "label": "Q3 2026 revenues net of interest expense, up 9% from $18,426M",
-   "category": "capital",
-   "phrase": "Total revenues net of interest expense 20,062 18,426",
-   "page": 2,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+28%",
-   "label": "Q3 2026 net income rise to $3,712M from $2,902M",
-   "category": "capital",
-   "phrase": "Net income 3,712 2,902 810 28 9,794",
-   "page": 2,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$0.95",
-   "label": "Q3 2026 dividend declared per common share, up 16% from $0.82",
-   "category": "capital",
-   "phrase": "Cash dividends declared per common share 0.95 0.82",
-   "page": 2,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "10.9%",
-   "label": "Common Equity Tier 1 capital ratio at 30 Sep 2026, target 10-11%",
-   "category": "capital",
-   "phrase": "Common Equity Tier 1 10.9 10.5",
-   "page": 2,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$5.42",
-   "label": "Q3 2026 earnings per share, against $4.14 a year earlier",
-   "category": "capital",
-   "phrase": "or $5.42 per share, compared with net income of $2.9 billion",
-   "page": 3,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "$336M",
-   "label": "Q3 2026 restructuring charge for efficiency initiatives",
-   "category": "capital",
-   "phrase": "resulting in a restructuring charge of $336 million",
-   "page": 3,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "+8%",
-   "label": "Q3 2026 billed business growth on a year earlier",
-   "category": "products",
-   "phrase": "Billed business grew 8 percent year-over-year",
-   "page": 3,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+16%",
-   "label": "Q3 2026 net card fee growth, helped by U.S. Platinum refresh",
-   "category": "products",
-   "phrase": "Net card fees grew 16 percent",
-   "page": 3,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "+11%",
-   "label": "Q3 2026 billed business growth at International Card Services",
-   "category": "products",
-   "phrase": "our fastest-growing segment, grew 11 percent",
-   "page": 3,
-   "section": "I.2",
-   "kind": "pos"
-  },
-  {
-   "value": "Swisscard",
-   "label": "Bought partner's stake in Swiss joint venture on 12 Jan 2026",
-   "category": "stakes",
-   "phrase": "we acquired our partner’s interest in our Switzerland joint venture",
-   "page": 15,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$7,442M",
-   "label": "Capital returned to shareholders in first nine months of 2026",
-   "category": "capital",
-   "phrase": "we returned $2,240 million and $7,442 million, respectively",
-   "page": 22,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$350M",
-   "label": "Civil money penalty AENB agreed to pay the OCC over financial crimes compliance",
-   "category": "risk",
-   "phrase": "agreed to pay a civil money penalty of $350 million",
-   "page": 29,
-   "section": "I.2",
-   "kind": "neg"
-  },
-  {
-   "value": "Visa",
-   "label": "Named among payment networks whose interchange fees regulators target",
-   "category": "rivals",
-   "phrase": "in payment networks like Visa and Mastercard",
-   "page": 30,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "Australia",
-   "label": "Merchant surcharging no longer permitted in Australia from 1 Oct 2026",
-   "category": "risk",
-   "phrase": "we no longer permit surcharging by merchants in Australia",
-   "page": 31,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "Agentic",
-   "label": "Agentic commerce developer kit for embedding Amex payments in AI ecosystems",
-   "category": "tech",
-   "phrase": "through the Amex Agentic Commerce Experiences™ developer kit",
-   "page": 37,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "Resy",
-   "label": "AI-powered experiences being developed in the Resy dining app",
-   "category": "tech",
-   "phrase": "developing AI-powered experiences in the Resy app",
-   "page": 38,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "TheFork",
-   "label": "Proposed acquisition pending regulatory approvals",
-   "category": "stakes",
-   "phrase": "our proposed acquisition of TheFork",
-   "page": 38,
-   "section": "I.2",
-   "kind": "neutral"
-  },
-  {
-   "value": "$982M",
-   "label": "Pre-tax gain on sale of ~30% stake in GBTG on 29 Sep 2026",
-   "category": "stakes",
-   "phrase": "resulted in a pre-tax gain of $982 million",
-   "page": 46,
-   "section": "I.1",
-   "kind": "pos"
-  },
-  {
-   "value": "$2.8B",
-   "label": "Construction commitment for new 1.95M sq ft New York headquarters",
-   "category": "tech",
-   "phrase": "we entered into a commitment of up to $2.8 billion",
-   "page": 46,
-   "section": "I.1",
-   "kind": "neutral"
-  },
-  {
-   "value": "$746M",
-   "label": "Sum Kabbage wind-down estate seeks to recover in fraudulent transfer suit",
-   "category": "risk",
-   "phrase": "seeking to recover up to approximately $746 million",
-   "page": 60,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$400M",
-   "label": "Q3 2026 increase in legal reserves, incl. rest of OCC penalty",
-   "category": "risk",
-   "phrase": "Includes a $400 million increase in legal reserves",
-   "page": 68,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "$185M",
-   "label": "Extra U.S. tax proposed by IRS over 2017-18 transfer pricing",
-   "category": "risk",
-   "phrase": "additional estimated U.S. federal income tax payment of approximately $185 million",
-   "page": 69,
-   "section": "I.1",
-   "kind": "neg"
-  },
-  {
-   "value": "−$655M",
-   "label": "Annual net interest income change under a +200bp rate shock",
-   "category": "risk",
-   "phrase": "(655) (210) 131 266",
-   "page": 74,
-   "section": "I.3",
-   "kind": "neg"
-  },
-  {
-   "value": "670,552,018",
-   "label": "Common shares outstanding at 15 Oct 2026",
-   "category": "capital",
-   "phrase": "Common Shares (par value $0.20 per share) 670,552,018 Shares",
-   "page": 1,
-   "section": "",
-   "kind": "neutral"
-  }
- ],
- "competitors": [
-  "Visa",
-  "Mastercard",
-  "EFTPOS"
- ],
- "products": [
-  "U.S. Platinum Cards",
-  "U.S. Business Platinum",
-  "Membership Rewards",
-  "Resy",
-  "TheFork",
-  "Pay Over Time",
-  "Plan It",
-  "Expanded Buying Power",
-  "Amex Agentic Commerce Experiences",
-  "Amex Agent Purchase Protection",
-  "OptBlue Program",
-  "Small Business Saturday",
-  "Swisscard",
-  "Amex Ventures"
- ],
- "technologies": [
-  "AI",
-  "machine learning",
-  "agentic commerce",
-  "authorization platform",
-  "data & analytics platforms"
- ]
+  "findings": [
+    {
+      "value": "$20,062M",
+      "label": "Q3 2026 revenues net of interest expense, up 9% from $18,426M",
+      "category": "capital",
+      "phrase": "Total revenues net of interest expense 20,062 18,426",
+      "page": 2,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+28%",
+      "label": "Q3 2026 net income rise to $3,712M from $2,902M",
+      "category": "capital",
+      "phrase": "Net income 3,712 2,902 810 28 9,794",
+      "page": 2,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$0.95",
+      "label": "Q3 2026 dividend declared per common share, up 16% from $0.82",
+      "category": "capital",
+      "phrase": "Cash dividends declared per common share 0.95 0.82",
+      "page": 2,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "10.9%",
+      "label": "Common Equity Tier 1 capital ratio at 30 Sep 2026, target 10-11%",
+      "category": "capital",
+      "phrase": "Common Equity Tier 1 10.9 10.5",
+      "page": 2,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.42",
+      "label": "Q3 2026 earnings per share, against $4.14 a year earlier",
+      "category": "capital",
+      "phrase": "or $5.42 per share, compared with net income of $2.9 billion",
+      "page": 3,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$336M",
+      "label": "Q3 2026 restructuring charge for efficiency initiatives",
+      "category": "capital",
+      "phrase": "resulting in a restructuring charge of $336 million",
+      "page": 3,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "+8%",
+      "label": "Q3 2026 billed business growth on a year earlier",
+      "category": "products",
+      "phrase": "Billed business grew 8 percent year-over-year",
+      "page": 3,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+16%",
+      "label": "Q3 2026 net card fee growth, helped by U.S. Platinum refresh",
+      "category": "products",
+      "phrase": "Net card fees grew 16 percent",
+      "page": 3,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+11%",
+      "label": "Q3 2026 billed business growth at International Card Services",
+      "category": "products",
+      "phrase": "our fastest-growing segment, grew 11 percent",
+      "page": 3,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "Swisscard",
+      "label": "Bought partner's stake in Swiss joint venture on 12 Jan 2026",
+      "category": "stakes",
+      "phrase": "we acquired our partner’s interest in our Switzerland joint venture",
+      "page": 15,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$7,442M",
+      "label": "Capital returned to shareholders in first nine months of 2026",
+      "category": "capital",
+      "phrase": "we returned $2,240 million and $7,442 million, respectively",
+      "page": 22,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$350M",
+      "label": "Civil money penalty AENB agreed to pay the OCC over financial crimes compliance",
+      "category": "risk",
+      "phrase": "agreed to pay a civil money penalty of $350 million",
+      "page": 29,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "Visa",
+      "label": "Named among payment networks whose interchange fees regulators target",
+      "category": "rivals",
+      "phrase": "in payment networks like Visa and Mastercard",
+      "page": 30,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Australia",
+      "label": "Merchant surcharging no longer permitted in Australia from 1 Oct 2026",
+      "category": "risk",
+      "phrase": "we no longer permit surcharging by merchants in Australia",
+      "page": 31,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Agentic",
+      "label": "Agentic commerce developer kit for embedding Amex payments in AI ecosystems",
+      "category": "tech",
+      "phrase": "through the Amex Agentic Commerce Experiences™ developer kit",
+      "page": 37,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "Resy",
+      "label": "AI-powered experiences being developed in the Resy dining app",
+      "category": "tech",
+      "phrase": "developing AI-powered experiences in the Resy app",
+      "page": 38,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "TheFork",
+      "label": "Proposed acquisition pending regulatory approvals",
+      "category": "stakes",
+      "phrase": "our proposed acquisition of TheFork",
+      "page": 38,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$982M",
+      "label": "Pre-tax gain on sale of ~30% stake in GBTG on 29 Sep 2026",
+      "category": "stakes",
+      "phrase": "resulted in a pre-tax gain of $982 million",
+      "page": 46,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.8B",
+      "label": "Construction commitment for new 1.95M sq ft New York headquarters",
+      "category": "tech",
+      "phrase": "we entered into a commitment of up to $2.8 billion",
+      "page": 46,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$746M",
+      "label": "Sum Kabbage wind-down estate seeks to recover in fraudulent transfer suit",
+      "category": "risk",
+      "phrase": "seeking to recover up to approximately $746 million",
+      "page": 60,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$400M",
+      "label": "Q3 2026 increase in legal reserves, incl. rest of OCC penalty",
+      "category": "risk",
+      "phrase": "Includes a $400 million increase in legal reserves",
+      "page": 68,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$185M",
+      "label": "Extra U.S. tax proposed by IRS over 2017-18 transfer pricing",
+      "category": "risk",
+      "phrase": "additional estimated U.S. federal income tax payment of approximately $185 million",
+      "page": 69,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "−$655M",
+      "label": "Annual net interest income change under a +200bp rate shock",
+      "category": "risk",
+      "phrase": "(655) (210) 131 266",
+      "page": 74,
+      "section": "I.3",
+      "kind": "neg"
+    },
+    {
+      "value": "670,552,018",
+      "label": "Common shares outstanding at 15 Oct 2026",
+      "category": "capital",
+      "phrase": "Common Shares (par value $0.20 per share) 670,552,018 Shares",
+      "page": 1,
+      "section": "",
+      "kind": "neutral"
+    }
+  ],
+  "competitors": [
+    "Visa",
+    "Mastercard",
+    "EFTPOS"
+  ],
+  "products": [
+    "U.S. Platinum Cards",
+    "U.S. Business Platinum",
+    "Membership Rewards",
+    "Resy",
+    "TheFork",
+    "Pay Over Time",
+    "Plan It",
+    "Expanded Buying Power",
+    "Amex Agentic Commerce Experiences",
+    "Amex Agent Purchase Protection",
+    "OptBlue Program",
+    "Small Business Saturday",
+    "Swisscard",
+    "Amex Ventures"
+  ],
+  "technologies": [
+    "AI",
+    "machine learning",
+    "agentic commerce",
+    "authorization platform",
+    "data & analytics platforms"
+  ],
+  "brief": [
+    "American Express's third-quarter 2026 revenues were $20,062M, up 9%, and net income rose 28% to $3,712M. Billed business grew 8% and net card fees 16%, helped by the U.S. Platinum refresh.",
+    "The quarter included a $336M restructuring charge, a $400M increase in legal reserves and a $350M penalty agreed with the OCC over financial crimes compliance. It also booked a $982M gain on the sale of its GBTG stake."
+  ]
 }

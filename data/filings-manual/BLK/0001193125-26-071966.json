@@ -1,253 +1,257 @@
 {
- "findings": [
-  {
-   "value": "$14.0T",
-   "label": "Assets under management at December 31, 2025",
-   "category": "products",
-   "phrase": "$14.0 trillion of assets under management",
-   "page": 1,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "+19%",
-   "label": "2025 revenue rise on 2024, up $3.8B to $24.2B",
-   "category": "capital",
-   "phrase": "Revenue increased $3.8 billion, or 19%, from 2024",
-   "page": 52,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$5,553M",
-   "label": "2025 GAAP net income attributable to BlackRock, down from $6,369M",
-   "category": "capital",
-   "phrase": "Net income attributable to BlackRock 5,553 6,369",
-   "page": 41,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "−16%",
-   "label": "Fall in 2025 GAAP diluted EPS ($35.31), down $6.70 on 2024",
-   "category": "capital",
-   "phrase": "Earnings per diluted common share decreased $6.70, or 16%, from 2024",
-   "page": 42,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "$48.09",
-   "label": "2025 as-adjusted diluted EPS, against $43.61 in 2024",
-   "category": "capital",
-   "phrase": "Diluted earnings per common share(3) 48.09 43.61",
-   "page": 41,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "29.1%",
-   "label": "2025 GAAP operating margin, down 800 bps on acquisition costs",
-   "category": "capital",
-   "phrase": "operating margin of 29.1% decreased 800 bps from 2024",
-   "page": 41,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "$3,927M",
-   "label": "2025 GAAP cash from operating activities",
-   "category": "capital",
-   "phrase": "Net cash provided by/(used in) operating activities 3,927 (3,536 7,463",
-   "page": 56,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$5.73",
-   "label": "Quarterly dividend per share approved January 2026, up from $5.21",
-   "category": "capital",
-   "phrase": "quarterly dividend of $5.73 per share",
-   "page": 37,
-   "section": "5",
-   "kind": "pos"
-  },
-  {
-   "value": "9.2M",
-   "label": "Shares authorized for buyback after 7M added in January 2026",
-   "category": "capital",
-   "phrase": "for a total of up to approximately 9.2 million shares",
-   "page": 57,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$12.9B",
-   "label": "Long-term borrowings principal; none due within 12 months",
-   "category": "capital",
-   "phrase": "aggregate principal amount of $12.9 billion, none of which",
-   "page": 59,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$698B",
-   "label": "Record total net inflows in 2025",
-   "category": "products",
-   "phrase": "a record $698 billion of net inflows in 2025",
-   "page": 39,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "$5.5T",
-   "label": "iShares ETF AUM at end of 2025; ETF net inflows of $527B",
-   "category": "products",
-   "phrase": "$5.5 trillion of iShares ETF AUM",
-   "page": 4,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "$400B",
-   "label": "Private markets fundraising ambition by 2030",
-   "category": "products",
-   "phrase": "ambition to raise $400 billion in private markets by 2030",
-   "page": 40,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "+24%",
-   "label": "2025 technology services and subscription revenue growth, to $2.0B",
-   "category": "tech",
-   "phrase": "Technology services and subscription revenue of $2.0 billion was up 24% year-over-year",
-   "page": 10,
-   "section": "1",
-   "kind": "pos"
-  },
-  {
-   "value": "+16%",
-   "label": "Organic growth in technology annual contract value (ACV)",
-   "category": "tech",
-   "phrase": "grew 16% organically, reflecting both new and expanded client relationships",
-   "page": 39,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "Azure",
-   "label": "Aladdin is hosted on Microsoft Azure and Amazon Web Services",
-   "category": "tech",
-   "phrase": "hosted on Microsoft Azure and Amazon Web Services",
-   "page": 28,
-   "section": "1A",
-   "kind": "neutral"
-  },
-  {
-   "value": "43,000 sq ft",
-   "label": "Owned data center in Amherst, New York",
-   "category": "tech",
-   "phrase": "a 43,000 square foot data center in Amherst, New York",
-   "page": 36,
-   "section": "1C",
-   "kind": "neutral"
-  },
-  {
-   "value": "$8.5B",
-   "label": "Value of 8.5M Subco Units paid at close for HPS (July 2025)",
-   "category": "stakes",
-   "phrase": "HPS and valued at $8.5 billion",
-   "page": 39,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$3.2B",
-   "label": "Cash price for Preqin, acquired March 2025 (£2.5B)",
-   "category": "stakes",
-   "phrase": "for £2.5 billion (or approximately $3.2 billion) in cash",
-   "page": 38,
-   "section": "7",
-   "kind": "neutral"
-  },
-  {
-   "value": "$8.4B",
-   "label": "Contingent consideration owed for GIP ($4.8B) and HPS ($3.5B) deals",
-   "category": "stakes",
-   "phrase": "contingent payments at December 31, 2025 totaled $8.4 billion",
-   "page": 59,
-   "section": "7",
-   "kind": "neg"
-  },
-  {
-   "value": "$100M",
-   "label": "2025 noncash pre-tax gain on minority stake in Circle",
-   "category": "stakes",
-   "phrase": "minority investments in Circle of approximately $100 million",
-   "page": 53,
-   "section": "7",
-   "kind": "pos"
-  },
-  {
-   "value": "Texas",
-   "label": "13 state AGs sue in Texas federal court alleging coal-supply antitrust conspiracy",
-   "category": "risk",
-   "phrase": "Federal Court in the Eastern District of Texas",
-   "page": 107,
-   "section": "16",
-   "kind": "neg"
-  },
-  {
-   "value": "$353B",
-   "label": "Securities on loan covered by borrower-default indemnification",
-   "category": "risk",
-   "phrase": "subject to this type of indemnification was approximately $353 billion",
-   "page": 21,
-   "section": "1A",
-   "kind": "neutral"
-  },
-  {
-   "value": "−$62B",
-   "label": "2025 Asia-Pacific net outflows, mostly one client's partial redemption",
-   "category": "risk",
-   "phrase": "Asia-Pacific net outflows of $62 billion",
-   "page": 9,
-   "section": "1",
-   "kind": "neg"
-  },
-  {
-   "value": "$676B",
-   "label": "Alternatives client assets, ranking it a top five alternatives provider",
-   "category": "rivals",
-   "phrase": "approximately $676 billion in client assets",
-   "page": 40,
-   "section": "7",
-   "kind": "pos"
-  }
- ],
- "competitors": [],
- "products": [
-  "iShares",
-  "Aladdin",
-  "Aladdin Wealth",
-  "Aladdin Enterprise",
-  "Aladdin Risk",
-  "eFront",
-  "Preqin",
-  "Cachematrix",
-  "LifePath",
-  "LifePath Paycheck",
-  "Aperio",
-  "Global Allocation",
-  "Multi-Asset Income",
-  "H-Series"
- ],
- "technologies": [
-  "Microsoft Azure",
-  "Amazon Web Services",
-  "Aladdin AI copilots",
-  "NIST Cybersecurity Framework",
-  "ISO/IEC 27001/27002"
- ]
+  "findings": [
+    {
+      "value": "$14.0T",
+      "label": "Assets under management at December 31, 2025",
+      "category": "products",
+      "phrase": "$14.0 trillion of assets under management",
+      "page": 1,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+19%",
+      "label": "2025 revenue rise on 2024, up $3.8B to $24.2B",
+      "category": "capital",
+      "phrase": "Revenue increased $3.8 billion, or 19%, from 2024",
+      "page": 52,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$5,553M",
+      "label": "2025 GAAP net income attributable to BlackRock, down from $6,369M",
+      "category": "capital",
+      "phrase": "Net income attributable to BlackRock 5,553 6,369",
+      "page": 41,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "−16%",
+      "label": "Fall in 2025 GAAP diluted EPS ($35.31), down $6.70 on 2024",
+      "category": "capital",
+      "phrase": "Earnings per diluted common share decreased $6.70, or 16%, from 2024",
+      "page": 42,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$48.09",
+      "label": "2025 as-adjusted diluted EPS, against $43.61 in 2024",
+      "category": "capital",
+      "phrase": "Diluted earnings per common share(3) 48.09 43.61",
+      "page": 41,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "29.1%",
+      "label": "2025 GAAP operating margin, down 800 bps on acquisition costs",
+      "category": "capital",
+      "phrase": "operating margin of 29.1% decreased 800 bps from 2024",
+      "page": 41,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$3,927M",
+      "label": "2025 GAAP cash from operating activities",
+      "category": "capital",
+      "phrase": "Net cash provided by/(used in) operating activities 3,927 (3,536 7,463",
+      "page": 56,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$5.73",
+      "label": "Quarterly dividend per share approved January 2026, up from $5.21",
+      "category": "capital",
+      "phrase": "quarterly dividend of $5.73 per share",
+      "page": 37,
+      "section": "5",
+      "kind": "pos"
+    },
+    {
+      "value": "9.2M",
+      "label": "Shares authorized for buyback after 7M added in January 2026",
+      "category": "capital",
+      "phrase": "for a total of up to approximately 9.2 million shares",
+      "page": 57,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$12.9B",
+      "label": "Long-term borrowings principal; none due within 12 months",
+      "category": "capital",
+      "phrase": "aggregate principal amount of $12.9 billion, none of which",
+      "page": 59,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$698B",
+      "label": "Record total net inflows in 2025",
+      "category": "products",
+      "phrase": "a record $698 billion of net inflows in 2025",
+      "page": 39,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$5.5T",
+      "label": "iShares ETF AUM at end of 2025; ETF net inflows of $527B",
+      "category": "products",
+      "phrase": "$5.5 trillion of iShares ETF AUM",
+      "page": 4,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$400B",
+      "label": "Private markets fundraising ambition by 2030",
+      "category": "products",
+      "phrase": "ambition to raise $400 billion in private markets by 2030",
+      "page": 40,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "+24%",
+      "label": "2025 technology services and subscription revenue growth, to $2.0B",
+      "category": "tech",
+      "phrase": "Technology services and subscription revenue of $2.0 billion was up 24% year-over-year",
+      "page": 10,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+16%",
+      "label": "Organic growth in technology annual contract value (ACV)",
+      "category": "tech",
+      "phrase": "grew 16% organically, reflecting both new and expanded client relationships",
+      "page": 39,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "Azure",
+      "label": "Aladdin is hosted on Microsoft Azure and Amazon Web Services",
+      "category": "tech",
+      "phrase": "hosted on Microsoft Azure and Amazon Web Services",
+      "page": 28,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "43,000 sq ft",
+      "label": "Owned data center in Amherst, New York",
+      "category": "tech",
+      "phrase": "a 43,000 square foot data center in Amherst, New York",
+      "page": 36,
+      "section": "1C",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.5B",
+      "label": "Value of 8.5M Subco Units paid at close for HPS (July 2025)",
+      "category": "stakes",
+      "phrase": "HPS and valued at $8.5 billion",
+      "page": 39,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$3.2B",
+      "label": "Cash price for Preqin, acquired March 2025 (£2.5B)",
+      "category": "stakes",
+      "phrase": "for £2.5 billion (or approximately $3.2 billion) in cash",
+      "page": 38,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$8.4B",
+      "label": "Contingent consideration owed for GIP ($4.8B) and HPS ($3.5B) deals",
+      "category": "stakes",
+      "phrase": "contingent payments at December 31, 2025 totaled $8.4 billion",
+      "page": 59,
+      "section": "7",
+      "kind": "neg"
+    },
+    {
+      "value": "$100M",
+      "label": "2025 noncash pre-tax gain on minority stake in Circle",
+      "category": "stakes",
+      "phrase": "minority investments in Circle of approximately $100 million",
+      "page": 53,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "Texas",
+      "label": "13 state AGs sue in Texas federal court alleging coal-supply antitrust conspiracy",
+      "category": "risk",
+      "phrase": "Federal Court in the Eastern District of Texas",
+      "page": 107,
+      "section": "16",
+      "kind": "neg"
+    },
+    {
+      "value": "$353B",
+      "label": "Securities on loan covered by borrower-default indemnification",
+      "category": "risk",
+      "phrase": "subject to this type of indemnification was approximately $353 billion",
+      "page": 21,
+      "section": "1A",
+      "kind": "neutral"
+    },
+    {
+      "value": "−$62B",
+      "label": "2025 Asia-Pacific net outflows, mostly one client's partial redemption",
+      "category": "risk",
+      "phrase": "Asia-Pacific net outflows of $62 billion",
+      "page": 9,
+      "section": "1",
+      "kind": "neg"
+    },
+    {
+      "value": "$676B",
+      "label": "Alternatives client assets, ranking it a top five alternatives provider",
+      "category": "rivals",
+      "phrase": "approximately $676 billion in client assets",
+      "page": 40,
+      "section": "7",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [],
+  "products": [
+    "iShares",
+    "Aladdin",
+    "Aladdin Wealth",
+    "Aladdin Enterprise",
+    "Aladdin Risk",
+    "eFront",
+    "Preqin",
+    "Cachematrix",
+    "LifePath",
+    "LifePath Paycheck",
+    "Aperio",
+    "Global Allocation",
+    "Multi-Asset Income",
+    "H-Series"
+  ],
+  "technologies": [
+    "Microsoft Azure",
+    "Amazon Web Services",
+    "Aladdin AI copilots",
+    "NIST Cybersecurity Framework",
+    "ISO/IEC 27001/27002"
+  ],
+  "brief": [
+    "BlackRock ended 2025 with $14.0T of assets under management after record net inflows of $698B. Revenue rose 19% to $24.2B, while GAAP net income fell to $5,553M and operating margin dropped 800 bps on acquisition costs.",
+    "The year included the HPS and Preqin acquisitions, leaving $8.4B of contingent consideration owed for GIP and HPS. Asia-Pacific saw $62B of net outflows, mostly one client's partial redemption, and 13 state attorneys general are suing over an alleged coal-supply conspiracy."
+  ]
 }
