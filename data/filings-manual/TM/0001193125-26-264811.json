@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {"value": "2014", "label": "Toyota found seven models tested off government standards since 2014", "category": "risk", "phrase": "confirmed that since 2014 seven models", "page": 2, "section": "3", "kind": "neg"},
+    {"value": "9,595K", "label": "Vehicles sold on a consolidated basis in fiscal 2026", "category": "products", "phrase": "Toyota sold 9,595 thousand vehicles in fiscal 2026", "page": 7, "section": "4", "kind": "pos"},
+    {"value": "¥50,684.9B", "label": "Fiscal 2026 sales revenues", "category": "capital", "phrase": "Toyota had sales revenues of ¥50,684.9 billion", "page": 7, "section": "4", "kind": "pos"},
+    {"value": "2027", "label": "All-solid-state batteries targeted for commercialization in 2027-2028", "category": "tech", "phrase": "are targeted for commercialization between 2027 and 2028", "page": 12, "section": "4", "kind": "pos"},
+    {"value": "RAV4", "label": "All-new 6th generation RAV4 launched in fiscal 2026, built on Arene", "category": "products", "phrase": "Toyota launched the all-new 6th generation RAV4", "page": 16, "section": "4", "kind": "pos"},
+    {"value": "50.9%", "label": "Toyota's retail share of the Japanese market in fiscal 2026", "category": "rivals", "phrase": "50.4% in fiscal 2025, and 50.9% in fiscal 2026", "page": 17, "section": "4", "kind": "pos"},
+    {"value": "15.1%", "label": "Toyota's North American market share in 2025, up from 14.4%", "category": "rivals", "phrase": "Toyota market share 14.3 14.4 15.1", "page": 17, "section": "4", "kind": "pos"},
+    {"value": "TBMNC", "label": "North Carolina battery plant, Toyota's first battery plant outside Japan", "category": "tech", "phrase": "TBMNC is Toyota’s eleventh U.S. plant", "page": 18, "section": "4", "kind": "pos"},
+    {"value": "7.4%", "label": "Toyota's share of China's domestically produced passenger car market in 2025", "category": "rivals", "phrase": "Toyota had a 7.4% market share", "page": 19, "section": "4", "kind": "neutral"},
+    {"value": "3.5M", "label": "Target for global BEV sales by 2030", "category": "products", "phrase": "Toyota is targeting global BEV sales of 3.5 million units by 2030", "page": 22, "section": "4", "kind": "neutral"},
+    {"value": "66.16%", "label": "Toyota's voting stake in Hino, deconsolidated from 1 April 2026", "category": "stakes", "phrase": "of which Toyota owns 66.16% of the voting interests", "page": 68, "section": "8", "kind": "neutral"},
+    {"value": "¥281,140M", "label": "Costs booked in fiscal 2025 for Hino's engine certification issues", "category": "risk", "phrase": "Toyota recorded ¥281,140 million in costs and expenses", "page": 69, "section": "8", "kind": "neg"},
+    {"value": "−21.5%", "label": "Fiscal 2026 operating income, down ¥1,029.3B to ¥3,766.2B", "category": "capital", "phrase": "operating income decreased by ¥1,029.3 billion, or 21.5%", "page": 77, "section": "5", "kind": "neg"},
+    {"value": "¥1,380.0B", "label": "Hit to fiscal 2026 operating income from U.S. tariffs", "category": "risk", "phrase": "includes the ¥1,380.0 billion impact of U.S. tariffs", "page": 77, "section": "5", "kind": "neg"},
+    {"value": "−19.2%", "label": "Fiscal 2026 net income attributable to Toyota, down to ¥3,848.0B", "category": "capital", "phrase": "Toyota Motor Corporation decreased by ¥916.9 billion, or 19.2%", "page": 78, "section": "5", "kind": "neg"},
+    {"value": "¥192,554M", "label": "North America operating loss in fiscal 2026, after ¥108,808M profit", "category": "risk", "phrase": "Operating income (loss) 108,808 (192,554 (301,362 —", "page": 83, "section": "5", "kind": "neg"},
+    {"value": "¥5,472.9B", "label": "Fiscal 2026 operating cash flow, up ¥1,775.9B", "category": "capital", "phrase": "operating activities increased by ¥1,775.9 billion to ¥5,472.9 billion", "page": 86, "section": "5", "kind": "pos"},
+    {"value": "¥2,300.0B", "label": "Expected fiscal 2027 investment in property, plant and equipment", "category": "capital", "phrase": "to be approximately ¥2,300.0 billion during fiscal 2027", "page": 86, "section": "5", "kind": "neutral"},
+    {"value": "¥1,522.8B", "label": "Research and development expenditures in fiscal 2026", "category": "tech", "phrase": "approximately ¥1,522.8 billion in fiscal 2026", "page": 95, "section": "5", "kind": "neutral"},
+    {"value": "¥3.65T", "label": "Tender offer buyback of 1.19B shares at ¥3,067, March to April 2026", "category": "capital", "phrase": "for an aggregate purchase price of approximately 3.65 trillion yen", "page": 116, "section": "7", "kind": "neutral"},
+    {"value": "9.17%", "label": "Toyota Industries' stake in Toyota before tendering it in the buyback", "category": "stakes", "phrase": "Toyota Industries Corporation* 1,192,331 9.17", "page": 116, "section": "7", "kind": "neutral"},
+    {"value": "¥95", "label": "Annual dividend per share for fiscal 2026 (¥45 interim, ¥50 year-end)", "category": "capital", "phrase": "the annual dividend was 95 yen per share", "page": 118, "section": "8", "kind": "pos"},
+    {"value": "¥295.25", "label": "Fiscal 2026 basic and diluted EPS, after ¥359.56 a year earlier", "category": "capital", "phrase": "Basic and Diluted 30 365.94 359.56 295.25", "page": "F-6", "section": "16D", "kind": "neg"},
+    {"value": "¥989,627M", "label": "Fair value of Toyota's stake in KDDI at 31 March 2026", "category": "stakes", "phrase": "KDDI CORPORATION 959,347 989,627", "page": "F-31", "section": "16D", "kind": "neutral"},
+    {"value": "LF-ZC", "label": "Development of the LF-ZC Lexus BEV discontinued in May 2026", "category": "products", "phrase": "to discontinue the development of LF-ZC", "page": "F-88", "section": "16D", "kind": "neg"}
+  ],
+  "competitors": [],
+  "products": ["Corolla", "Land Cruiser", "RAV4", "Camry", "Tacoma", "Highlander", "Hilux", "Lexus LBX", "Alphard", "Vellfire", "Crown Estate", "Century", "Mirai", "bZ4X", "bZ3", "bZ3X", "Yaris", "C-HR", "Hiace", "Vios", "IMV Origin", "LF-ZC", "KINTO", "TOYOTA Wallet", "GAZOO.com"],
+  "technologies": ["Arene", "Arene SDK", "Toyota Safety Sense", "Toyota Production System", "all-solid-state batteries", "Bipolar Lithium-ion Battery", "lithium iron phosphate (LFP)", "giga casting", "digital twin", "Software Defined Vehicles", "hydrogen engines", "fuel-cell unit", "CASE"]
+}
