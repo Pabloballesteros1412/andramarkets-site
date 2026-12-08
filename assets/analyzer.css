@@ -242,3 +242,22 @@ html.an-wide .cr-actions button{min-height:32px}
 
 /* The command console is gone (owner, 8 Dec 2026): nothing stands over the filing. */
 .cr-term{display:none}
+
+/* The team of drones (owner, 8 Dec 2026): no colour in the film. On a phone the report is built under the page
+   and the banner keeps only its controls; on a wide screen the column at the right is the report. */
+html:not(.an-wide) .cr-panel{height:104px}
+html:not(.an-wide) .cr-panel::after{top:102px}
+html:not(.an-wide) .cr-panel .cr-found{display:none}
+.cr-report{position:absolute;left:0;right:0;bottom:0;height:520px;z-index:3;margin:0;padding:34px 48px 0;background:#000;border-top:2px solid #262626}
+.cr-report__k{margin:0;font-size:17px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#8a8f92}
+.cr-report h2{margin:10px 0 16px;font-size:44px;font-weight:800;letter-spacing:-.02em;color:#f2f3f3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cr-report ol{list-style:none;margin:0;padding:0}
+.cr-report li{display:grid;grid-template-columns:270px 1fr;align-items:baseline;gap:22px;padding:20px 0;border-top:1px solid #1d1d1d;animation:rowIn .45s cubic-bezier(.2,.8,.2,1)}
+.cr-report .v{font:700 34px/1 var(--mono);color:#f2f3f3;white-space:nowrap;overflow:hidden}
+.cr-report .l{font-size:26px;line-height:1.25;color:#f2f3f3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cr-report .v.up,.cr-found .v.up{color:var(--up-text)}
+.cr-report .v.dn,.cr-found .v.dn{color:var(--down-text)}
+html.an-wide .cr-report{display:none}
+.cr-frame.out .cr-report{opacity:0;transition:opacity .5s ease}
+.cr-found li::before,.cr-found li::after{display:none}
+@media (prefers-reduced-motion:reduce){.cr-report li{animation:none}}

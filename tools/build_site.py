@@ -4596,6 +4596,11 @@ def analyzer_page():
       <ol class="cr-found" id="found" aria-live="polite"></ol>
       <div class="cr-progress" id="progress"></div>
     </header>
+    <section class="cr-report" id="report" aria-live="polite">
+      <p class="cr-report__k">The report, being built</p>
+      <h2 id="reportTitle"></h2>
+      <ol id="reportList"></ol>
+    </section>
     <canvas class="cr-canvas" id="canvas" aria-hidden="true"></canvas>
     <div class="cr-term" aria-hidden="true">
       <div class="cr-term__bar"><i style="background:#74797c"></i><i style="background:#74797c"></i><i style="background:#74797c"></i><span>andra-analyzer · live</span></div>

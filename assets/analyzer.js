@@ -1,5 +1,5 @@
-/* Filing Analyzer (analyzer/). A drone flies over a filing's real text and stops at each finding
-   of the subjects the reader chose; an end card counts them and a brief is built from them with
+/* Filing Analyzer (analyzer/). A team of drones flies over a filing's real text; at each finding of the subjects
+   the reader chose one of them lifts the phrase off the page and carries it to the report being built; an end card counts them and a brief is built from them with
    templates. No AI runs in the browser: the text and the findings are the records that
    scripts/filings/run.py writes, handed over by the Edge Function "filings" to the accounts of
    the preview only (assets/league-api.js). The drone itself is assets/analyzer-drone.js.
@@ -13,8 +13,11 @@
   var CATS = ["capital", "risk", "tech", "stakes", "rivals", "products"];
   var CAT_NAME = { capital: "Capital", risk: "Risk", tech: "Fabs", stakes: "Stakes", rivals: "Rivals", products: "Products" };
   // Colour says what a finding means, not its subject: green good, red bad, orange a risk, pink a plain fact.
-  var TONE = { good: "#00E06A", bad: "#FF2D3F", risk: "#FF8A00", data: "#FF4FA3" }, TONES = ["good", "risk", "bad", "data"], TONE_RGB = {};
-  TONES.forEach(function (t) { var h = TONE[t]; TONE_RGB[t] = [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; });
+  // The film has no colour of its own (owner, 8 Dec 2026): ink on the black ground, grey on the page. Only a
+  // figure that shows a rise or a fall is green or red, with its sign.
+  var INK = "#f2f3f3", INK_RGB = [242, 243, 243], PAGE_RGB = [70, 74, 78];
+  var TONE = { good: INK, bad: INK, risk: INK, data: INK }, TONES = ["good", "risk", "bad", "data"], TONE_RGB = {};
+  TONES.forEach(function (t) { TONE_RGB[t] = PAGE_RGB; });
   function tone(f) { return f.category === "risk" ? "risk" : f.kind === "pos" ? "good" : f.kind === "neg" ? "bad" : "data"; }
   function fcol(f) { return TONE[tone(f)]; }
   function frgb(f) { return TONE_RGB[tone(f)]; }
@@ -26,18 +29,16 @@
   var GOOD_W = /^(growth|grew|grow|grows|increase[ds]?|increasing|higher|record|profit(s|able|ability)?|gains?|gained|improve[ds]?|improvements?|strong(er)?|strength|exceed(ed|s)?|expand(ed|s|ing)?|expansion|benefit(s|ed)?|leading|leadership|success(ful|fully)?|advantages?|opportunit(y|ies)|award(ed|s)?|innovati(on|ons|ve))$/;
   var BAD_W = /^(loss(es)?|decline[ds]?|declining|decrease[ds]?|lower|impairments?|adverse(ly)?|weak(er|ness)?|delay(s|ed)?|shortages?|litigation|lawsuits?|penalt(y|ies)|default|fail(ed|s|ure|ures)?|harm(ed|ful)?|negative(ly)?|restructuring|layoffs?|disruptions?|discontinu(e|ed|ation)|slowed|deficit)$/;
   function wordTone(el) {
-    var t = (el.textContent || "").toLowerCase().replace(/[^a-z]/g, "");
-    if (el.dataset.c === "risk") return "risk";
-    return GOOD_W.test(t) ? "good" : BAD_W.test(t) ? "bad" : el.dataset.c ? "data" : "";
+    return "";   // no word is singled out by colour any more
   }
-  CATS.concat(TONES).forEach(function (c) { var h = CAT_COL[c]; CAT_RGB[c] = [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; });
+  CATS.concat(TONES).forEach(function (c) { CAT_RGB[c] = PAGE_RGB; });
   var DEPTH = { quick: { n: 6, name: "Quick" }, standard: { n: 12, name: "Standard" }, deep: { n: 99, name: "Deep" } };
   var EFFECTS = ["marker", "circle", "brackets", "wave", "redact", "callout"];
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
   var MARK = 0.6, HOLD = 0.25;                 // seconds the laser takes to select a phrase, and the rest on it after
-  var FW = 1080, PB = 152, S = 2, WIDE = false, SIDE = 440, TOP = 0;             // frame width, banner bottom, drawing scale
+  var FW = 1080, PB = 104, RB = 520, S = 2, WIDE = false, SIDE = 440, TOP = 0;             // frame width, banner bottom, drawing scale
   var API = window.AndraLeague, fly = window.AnalyzerDrone;
-  var BS = 1.7;                               // the drone's size against the frame's unit
+  var BS = 1.15;                               // the drone's size against the frame's unit
   var REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   var $ = function (id) { return document.getElementById(id); };
@@ -186,12 +187,15 @@
   function addRow(f) {
     found.push(f); lastCat = f.category;
     var li = document.createElement("li"); li.style.setProperty("--c", fcol(f));
-    li.innerHTML = '<span class="v">' + esc(f.value) + '</span><span class="t"><span class="l">' + esc(f.label) + '</span><span class="w">' +
+    var rl = $("reportList"), ri = document.createElement("li");
+    ri.innerHTML = '<span class="v ' + signClass(f.value) + '">' + esc(f.value) + '</span><span class="l">' + esc(f.label) + "</span>";
+    rl.insertBefore(ri, rl.firstChild); while (rl.children.length > 3) rl.removeChild(rl.lastChild);
+    li.innerHTML = '<span class="v ' + signClass(f.value) + '">' + esc(f.value) + '</span><span class="t"><span class="l">' + esc(f.label) + '</span><span class="w">' +
       esc(CAT_NAME[f.category].toUpperCase() + "  ·  " + whereOf(f) + ", " + pageRef(f.page)) + "</span></span>";
     var ol = $("found"); ol.insertBefore(li, ol.firstChild);
     while (ol.children.length > (WIDE ? 40 : 3)) ol.removeChild(ol.lastChild);
     var b = $("stFound"); b.textContent = pad2(found.length);
-    b.classList.add("hot"); b.style.color = fcol(f);
+    b.classList.add("hot");
     requestAnimationFrame(function () { requestAnimationFrame(function () { b.classList.remove("hot"); b.style.color = ""; }); });
     renderTabs();
   }
@@ -223,7 +227,7 @@
     // at the right, out of the scaled frame, listing every finding; on a narrow one it is the slim banner on top.
     var vw = innerWidth, vh = innerHeight, hd = document.querySelector(".site-header"), panel = $("panel");
     TOP = hd ? Math.max(0, Math.round(hd.getBoundingClientRect().bottom)) : 0;
-    WIDE = vw >= 1100; PB = WIDE ? 0 : 152;
+    WIDE = vw >= 1100; PB = WIDE ? 0 : 104; RB = WIDE ? 0 : 520;
     document.documentElement.classList.toggle("an-wide", WIDE);
     document.documentElement.style.setProperty("--an-top", TOP + "px");
     if (WIDE && panel.parentNode === frame) $("cr").appendChild(panel);
@@ -239,11 +243,61 @@
     canvas.width = Math.round(FW * scale * DPR); canvas.height = Math.round(H * scale * DPR);
   }
   var cam = { y: 0, v: 0 };
-  function camTarget() { return Math.max(0, Math.min(W.height - H, craft.y - (PB + (H - PB) * 0.42))); }
+  function camTarget() { return Math.max(0, Math.min(W.height - H, craft.y - (PB + (H - PB - RB) * 0.42))); }
 
   // ---------- The drone (drawn by assets/analyzer-drone.js) ----------
   var craft = null;
   function makeDrone(x, y) { return { x: x, y: y, h: Math.PI / 2, v: 0, silk: 1 }; }
+  // The team: drones that roam the page in view; when a phrase is lifted the nearest free one fetches it and
+  // carries it to the report (the block under the page on a phone, the column at the right on a wide screen).
+  var swarm = [], cargos = [];
+  function makeSwarm() {
+    swarm = [];
+    for (var n = WIDE ? 9 : 5, i = 0; i < n; i++) {
+      var d = makeDrone(80 + Math.random() * (FW - 160), cam.y - 200 - Math.random() * 500); d.silk = 0; d.mode = "roam"; d.wait = 0; swarm.push(d);
+    }
+  }
+  function steer(d, tx, ty, vmax, dt) {
+    var dx = tx - d.x, dy = ty - d.y, dist = Math.hypot(dx, dy);
+    var want = Math.min(vmax, 160 + dist * 6);
+    d.v += (want - d.v) * Math.min(1, dt * 8);
+    if (dist > 6) { var dh = ((Math.atan2(dy, dx) - d.h + Math.PI * 3) % (Math.PI * 2)) - Math.PI; d.h += dh * Math.min(1, dt * 7); }
+    var mv = Math.min(dist, d.v * dt), inv = dist > 0.001 ? 1 / dist : 0;
+    d.vx = dx * inv * mv / Math.max(dt, 0.001);
+    d.x += dx * inv * mv; d.y += dy * inv * mv;
+    return dist - mv;
+  }
+  function dropPoint() { return WIDE ? [FW + 160, cam.y + Math.min(H * 0.3, 320)] : [FW * 0.42, cam.y + H - RB + 150]; }
+  function updateSwarm(dt, now) {
+    var y0 = cam.y + PB + 130, y1 = cam.y + H - RB - 130;
+    cargos.forEach(function (c) {
+      if (c.by || c.st !== "wait") return;
+      var best = null, bd = 1e12;
+      swarm.forEach(function (d) { if (d.mode !== "roam") return; var q = Math.hypot(d.x - c.x, d.y - c.y); if (q < bd) { bd = q; best = d; } });
+      if (best) { best.mode = "fetch"; best.job = c; c.by = best; }
+    });
+    swarm.forEach(function (d) {
+      if (d.mode === "fetch") {
+        var c = d.job;
+        if (steer(d, c.x + (c.w || 300) / 2, c.y - 64, 2600, dt) < 14) { d.mode = "carry"; c.st = "carry"; }
+      } else if (d.mode === "carry") {
+        var c2 = d.job, dp = dropPoint();
+        var left = steer(d, dp[0], dp[1], 1250, dt);
+        c2.x = d.x - (c2.w || 300) / 2; c2.y = d.y + 64; c2.sw = (c2.sw || 0) + (Math.max(-0.22, Math.min(0.22, -(d.vx || 0) * 0.00022)) - (c2.sw || 0)) * Math.min(1, dt * 6);
+        if (left < 26) { cargos.splice(cargos.indexOf(c2), 1); addRow(c2.f); d.mode = "roam"; d.job = null; d.tx = null; }
+      } else {
+        var off = d.y < y0 - 260 || d.y > y1 + 260;
+        d.wait -= dt;
+        if (d.tx == null || off && !d.rush || d.wait < 0 && d.arr) {
+          var sh = sheets[pageAt((y0 + y1) / 2)] || { left: 60, right: FW - 60 };
+          d.tx = sh.left + 70 + Math.random() * (sh.right - sh.left - 140); d.ty = y0 + Math.random() * Math.max(60, y1 - y0); d.arr = false; d.rush = off;
+        }
+        if (!d.arr && steer(d, d.tx, d.ty, d.rush ? 2800 : 620, dt) < 10) { d.arr = true; d.rush = false; d.wait = 0.3 + Math.random() * 1.1; d.v = 0; }
+        if (d.rush) d.ty += (cam.v || 0) * Math.min(2, dt * 60);
+        near(d.x, d.y, 120, function (i) { if (W.seen[i]) return; W.seen[i] = 1; wordsScanned++; boxes.push({ i: i, t0: now, keep: false }); });
+      }
+    });
+  }
   function snapToWord(x, y) {
     var best = -1, bd = 1e9;
     near(x, y, 34 * S + 8, function (i, d2) { if (d2 < bd) { bd = d2; best = i; } });
@@ -270,7 +324,8 @@
   function start() {
     found = []; lastCat = ""; $("found").innerHTML = ""; $("stFound").textContent = "00"; $("brief").hidden = true;
     tq = []; tlines = []; typing = null; tcol = ""; logEl.innerHTML = "";
-    ripples = []; boxes = []; marks = []; confetti = []; waves = []; flights = []; live = null;
+    ripples = []; boxes = []; marks = []; confetti = []; waves = []; flights = []; live = null; cargos = [];
+    $("reportList").innerHTML = ""; $("reportTitle").textContent = docName(doc) + ", " + doc.form + " " + fy(doc);
     out = null; setOut(false); $("brief").classList.remove("in");
     if (W) W.seen.fill(0);
     settled = [];
@@ -286,6 +341,7 @@
     var lx = first && first.y < sh.top + 700 ? Math.min(sh.right - 140, Math.max(sh.left + 180, first.x + 120)) : sh.left + 300;
     var ly = first && first.y < sh.top + 700 ? Math.max(sh.top + 260, first.y - 140) : sh.top + 330;
     cam.y = Math.max(0, Math.min(W.height - H, sh.top - 505));
+    makeSwarm();
     craft = makeDrone(lx, cam.y + PB - 120);
     craft.dropFrom = craft.y; craft.dropTo = ly;
     state = REDUCED ? "end" : "intro"; timer = 0;
@@ -301,6 +357,7 @@
   function update(dt, now) {
     if (picking) return;
     tick(dt);
+    if (craft && W && state !== "idle" && state !== "end" && state !== "rest" && state !== "outro" && state !== "intro") updateSwarm(dt, now);
     if (!craft || state === "idle" || state === "end" || state === "rest") return;
     var sp = craft;
     timer += dt;
@@ -320,7 +377,7 @@
       if (!L0) { stepIdx++; return; }
       if (!f._logged) { f._logged = true; say("> seek " + pageRef(f.page).toLowerCase() + " · " + whereOf(f).toLowerCase(), "d"); }
       var shp0 = sheets[f.at[0]];
-      var tx = Math.min(shp0.right - 60, Math.max(L0.x + Math.min(L0.w, 160) * 0.5, shp0.left + 80)), ty = L0.y + L0.h + 95;   // well under the phrase, so the beams are seen reaching it
+      var tx = Math.min(shp0.right - 60, Math.max(L0.x + Math.min(L0.w, 160) * 0.5, shp0.left + 80)), ty = L0.y + L0.h + 70;   // just under the phrase it is about to lift
       var dx = tx - sp.x, dy = ty - sp.y, dist = Math.hypot(dx, dy);
       var far = dist > 900, vmax = far ? 2000 : 2600;   // quick starts and darting between findings, at a pace down the pages that can be followed (owner, 8 Dec 2026)
       var want0 = Math.min(vmax, 340 + dist * 9);
@@ -352,11 +409,11 @@
           var a = Math.random() * Math.PI * 2, s = 120 + Math.random() * 320;
           confetti.push({ x: cx, y: cy, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 160, t: 0, life: 0.9 + Math.random() * 0.6, sz: 5 + Math.random() * 5, col: fcol(f2) });
         }
-        flights.push({ f: f2, x0: lr[0].x, y0: lr[0].y - 52, t: 0 });   // above the phrase, never over it
+        cargos.push({ f: f2, x: lr[0].x - 8, y: lr[0].y - 22, st: "wait", text: f2.phrase.length > 30 ? f2.phrase.slice(0, 29).replace(/\s+\S*$/, "") + "…" : f2.phrase });
       }
       if (live.t >= MARK + HOLD) { live = null; stepIdx++; state = "walk"; timer = 0; }
     } else if (state === "done") {
-      if (timer > 1 && !flights.length) finish(false);
+      if (timer > 1 && !cargos.length) finish(false);
     }
 
     // Scan what lies near: keywords keep a box in their colour; other words keep a faint grey frame.
@@ -434,11 +491,13 @@
     marks.forEach(function (m) {
       var col = frgb(m.f), r0 = m.rects[0];
       if (r0.y < top - 100 || r0.y > bot + 100) return;
-      m.rects.forEach(function (r) { ctx.fillStyle = rgba(col, 0.62); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); ctx.fillStyle = rgba(col, 1); ctx.fillRect(r.x - 2, r.y + r.h, r.w + 4, 2.5); });
-      pill(r0.x + 6, r0.y - 20, CAT_NAME[m.f.category].toUpperCase(), fcol(m.f), 12);
+      // Where a phrase was taken the words stay, pale, over a dotted line.
+      m.rects.forEach(function (r) {
+        ctx.fillStyle = "rgba(247,246,242,0.55)"; ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1);
+        ctx.strokeStyle = rgba(col, 0.7); ctx.lineWidth = 2; ctx.setLineDash([7, 6]); ctx.beginPath(); ctx.moveTo(r.x - 2, r.y + r.h + 1); ctx.lineTo(r.x + r.w + 2, r.y + r.h + 1); ctx.stroke(); ctx.setLineDash([]);
+      });
     });
 
-    if (live) drawEffect(live, now);
 
     for (var r = ripples.length - 1; r >= 0; r--) {
       var rp = ripples[r]; rp.t += 1 / 60;
@@ -462,11 +521,15 @@
     }
     ctx.globalAlpha = 1;
 
-    {
-      var ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 4, cf = ct - Math.floor(ct), ca = TONE_RGB[TONES[ci]], cb = TONE_RGB[TONES[(ci + 1) % 4]];
-      var cc = [ca[0] + (cb[0] - ca[0]) * cf | 0, ca[1] + (cb[1] - ca[1]) * cf | 0, ca[2] + (cb[2] - ca[2]) * cf | 0];
-      fly(ctx, craft, now, { S: S * BS, cc: cc, state: state, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK });
-    }
+    ctx.restore();
+
+    // Over everything, the banner and the report included: the phrases in the air and the team.
+    ctx.save(); ctx.translate(0, -cam.y);
+    if (live) { var lk = Math.min(1, live.t / MARK), lr0 = live.rects[0]; chip(lr0.x - 8, lr0.y - 22 * lk, live.f.phrase.length > 30 ? live.f.phrase.slice(0, 29).replace(/\s+\S*$/, "") + "…" : live.f.phrase, 0, lk, null); }
+    cargos.forEach(function (c) { c.w = chip(c.x, c.y, c.text, c.sw || 0, 1, c.st === "carry" ? c.by : null); });
+    var env = { S: S * BS, cc: INK_RGB, state: "rest", live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK };
+    swarm.forEach(function (d) { fly(ctx, d, now, env); });
+    fly(ctx, craft, now, env);
     ctx.restore();
 
     // Values flying to the panel, over the panel
@@ -490,6 +553,22 @@
     }
   }
 
+  // A phrase off the page: a strip of the paper with its words, hung from the drone that carries it.
+  function chip(x, y, text, ang, k, by) {
+    var fs = WIDE ? 20 : 24;
+    ctx.font = "600 " + fs + "px Inter, sans-serif";
+    var w = ctx.measureText(text).width + fs * 1.1, h = fs * 1.7;
+    x = Math.max(8, Math.min(FW - w - 8, x));
+    if (by) { ctx.strokeStyle = "rgba(200,204,208,0.9)"; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(by.x - 14, by.y); ctx.lineTo(x + w * 0.2, y + 4); ctx.moveTo(by.x + 14, by.y); ctx.lineTo(x + w * 0.8, y + 4); ctx.stroke(); }
+    ctx.save(); ctx.translate(x + w / 2, y + h / 2); ctx.rotate(ang);
+    ctx.shadowColor = "rgba(0,0,0," + (0.45 * k).toFixed(2) + ")"; ctx.shadowBlur = 26 * k * scale * DPR; ctx.shadowOffsetY = 12 * k * scale * DPR;
+    ctx.fillStyle = "#fbfaf7"; ctx.fillRect(-w / 2, -h / 2, w, h);
+    ctx.shadowColor = "transparent"; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+    ctx.strokeStyle = "rgba(70,74,78,0.5)"; ctx.lineWidth = 1; ctx.strokeRect(-w / 2 + 0.5, -h / 2 + 0.5, w - 1, h - 1);
+    ctx.fillStyle = "#16181a"; ctx.textBaseline = "middle"; ctx.fillText(text, -w / 2 + fs * 0.55, 1); ctx.textBaseline = "alphabetic";
+    ctx.restore();
+    return w;
+  }
   function pill(x, y, text, col, size) {
     ctx.font = "700 " + size + "px Inter, sans-serif";
     var w = ctx.measureText(text).width + size * 1.4 + text.length * 1.2, h = size + 8;
@@ -602,11 +681,11 @@
     o.motes.forEach(function (m, i) {
       var a = 1 - Math.min(1, t / m.t0), mk = marks[i];
       if (a <= 0 || !m.seen) return;
-      mk.rects.forEach(function (r) { ctx.fillStyle = rgba(frgb(m.f), 0.62 * a); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); });
+      mk.rects.forEach(function (r) { ctx.fillStyle = rgba(PAGE_RGB, 0.25 * a); ctx.fillRect(r.x - 2, r.y + 1, r.w + 4, r.h - 1); });
     });
     // The column: each light lands at the head of its row and the row draws itself out.
     o.motes.forEach(function (m) {
-      var u = (t - m.t0) / T_FLY, c = frgb(m.f);
+      var u = (t - m.t0) / T_FLY, c = INK_RGB;
       if (u <= 0) return;
       if (u < 1) {
         var q = ease(u), mx = (m.x0 + o.cx) / 2 + (m.x0 < o.cx ? -120 : 120), my = Math.min(m.y0, o.cy) - 60;
@@ -629,9 +708,9 @@
       ctx.fillStyle = "#a3a8aa"; ctx.font = "600 13px Inter, sans-serif"; ctx.fillText(o.n === 1 ? "F I N D I N G" : "F I N D I N G S", o.cx, o.cy + 222);
       ctx.globalAlpha = 1; ctx.textAlign = "left";
     }
-    var ct = (now / 1000) / 1.8, ci = Math.floor(ct) % 4, cf = ct - Math.floor(ct), ca = TONE_RGB[TONES[ci]], cb = TONE_RGB[TONES[(ci + 1) % 4]];
-    var cc = [ca[0] + (cb[0] - ca[0]) * cf | 0, ca[1] + (cb[1] - ca[1]) * cf | 0, ca[2] + (cb[2] - ca[2]) * cf | 0];
-    fly(ctx, craft, now, { S: S * BS * o.k, cc: cc, state: state, live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol });
+    var gone = ease(t / 1.1);
+    swarm.forEach(function (d, i) { if (gone < 1) fly(ctx, { x: d.x + (i % 2 ? 1 : -1) * 500 * gone, y: d.y - (H + 300) * gone, h: -Math.PI / 2, v: 900, silk: 0 }, now, { S: S * BS, cc: INK_RGB, state: "rest", live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol }); });
+    fly(ctx, craft, now, { S: S * 1.7 * o.k, cc: INK_RGB, state: "rest", live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol });
     ctx.restore();
   }
 
@@ -732,7 +811,7 @@
   $("coBtn").addEventListener("click", openSetup);
   $("btnSetup2").addEventListener("click", openSetup);
   [$("btnReplay"), $("btnReplay2"), $("btnReplay3")].forEach(function (b) { b.addEventListener("click", function () { if (doc) start(); }); });
-  $("btnSkip").addEventListener("click", function () { if (!doc) return; flights.forEach(function (F) { addRow(F.f); }); flights = []; if (!out) finish(true); });
+  $("btnSkip").addEventListener("click", function () { if (!doc) return; cargos.forEach(function (c) { addRow(c.f); }); cargos = []; if (!out) finish(true); });
   function go() { picking = false; $("cr").classList.remove("wait"); $("setup").hidden = true; saveProfile(profile); open(profile.t); }
 
   function open(t) {

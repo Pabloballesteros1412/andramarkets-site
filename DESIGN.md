@@ -864,6 +864,13 @@ The Company profile section was merged into Companies (owner's request, 30 Oct 2
 - **Loading and errors:** each part loads on its own. Loading: blocks in `--ground-2` with the shape of the content, fading between full and half opacity over 1.6s (still under reduced motion). Error: a `--rule-strong` box with the warning icon, a sentence in ink saying what did not load, a note in ink-2 on why and what happens next, and a ghost "Try again" button; when the source is busy it retries on its own. Errors are never red. A saved copy served during an outage carries its date in the source line.
 
 ### Filing Analyzer (owner-approved, 8 Dec 2026; closed preview)
+
+**The team of drones (owner-approved, 8 Dec 2026; supersedes the single drone and its lasers below).** Several
+drones of one kind roam the page in view. At a finding one of them lifts the phrase off the page as a strip of
+the paper and carries it, hung under it, to the report being built: the block under the page on a phone, the
+column at the right on a wide screen. The words that were taken stay on the page, pale, over a dotted line.
+The film has no colour: ink on the black ground, grey on the page, no beams. Only a figure that shows a rise or
+a fall is green or red, with its sign. The PDF summary still uses the four tones.
 `analyzer/` shows a drone reading a filing and marking what it finds, then a brief. It is built by `analyzer_page()` from `assets/analyzer.js`, `analyzer-drone.js` and `analyzer.css`, is not linked from anywhere and is marked `noindex`. Its data comes from the Edge Function `filings`, which answers only the accounts of the preview (`docs/analyzer.sql`); no data file is published.
 - **The drone** is the analyzer's creature: twin cannons, bolts at the words ahead, and two beams that meet on a finding and burn its highlight. It is drawn on a canvas and takes the colour of the finding it marks. The horse stays the brand mark; the drone never replaces it.
 - **The white page.** The filing's text is shown as the document it is, dark ink on white, inside the black frame. Nothing else on the site uses a white ground.
