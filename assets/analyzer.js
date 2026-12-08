@@ -227,7 +227,7 @@
     // at the right, out of the scaled frame, listing every finding; on a narrow one it is the slim banner on top.
     var vw = innerWidth, vh = innerHeight, hd = document.querySelector(".site-header"), panel = $("panel");
     TOP = hd ? Math.max(0, Math.round(hd.getBoundingClientRect().bottom)) : 0;
-    WIDE = vw >= 1100; PB = WIDE ? 0 : 104; RB = WIDE ? 0 : 520;
+    WIDE = vw >= 1100; PB = WIDE ? 0 : 104; RB = WIDE || getComputedStyle($("report")).display === "none" ? 0 : 520;   // no report in view: the page takes its room
     document.documentElement.classList.toggle("an-wide", WIDE);
     document.documentElement.style.setProperty("--an-top", TOP + "px");
     if (WIDE && panel.parentNode === frame) $("cr").appendChild(panel);
@@ -267,7 +267,7 @@
     d.x += dx * inv * mv; d.y += dy * inv * mv;
     return dist - mv;
   }
-  function dropPoint() { return WIDE ? [FW + 160, cam.y + Math.min(H * 0.3, 320)] : [FW * 0.42, cam.y + H - RB + 150]; }
+  function dropPoint() { return WIDE ? [FW + 160, cam.y + Math.min(H * 0.3, 320)] : RB ? [FW * 0.42, cam.y + H - RB + 150] : [FW * 0.5, cam.y + H + 260]; }
   function updateSwarm(dt, now) {
     var y0 = cam.y + PB + 130, y1 = cam.y + H - RB - 130;
     cargos.forEach(function (c) {
@@ -282,7 +282,7 @@
         if (steer(d, c.x + (c.w || 300) / 2, c.y - 64, 2600, dt) < 14) { d.mode = "carry"; c.st = "carry"; }
       } else if (d.mode === "carry") {
         var c2 = d.job, dp = dropPoint();
-        var left = steer(d, dp[0], dp[1], 1250, dt);
+        var left = steer(d, dp[0], dp[1], Math.abs(dp[1] - d.y) > 1500 ? 3200 : 1250, dt);   // it catches up when the page has moved on
         c2.x = d.x - (c2.w || 300) / 2; c2.y = d.y + 64; c2.sw = (c2.sw || 0) + (Math.max(-0.22, Math.min(0.22, -(d.vx || 0) * 0.00022)) - (c2.sw || 0)) * Math.min(1, dt * 6);
         if (left < 26) { cargos.splice(cargos.indexOf(c2), 1); addRow(c2.f); d.mode = "roam"; d.job = null; d.tx = null; }
       } else {
