@@ -38,7 +38,7 @@
   var GROUP_A = [0, 3, 5, 6];                 // one tetrapod (legs: L1 R1 L2 R2 L3 R3 L4 R4)
   var KNEE = ["#8FA3B8", "#F2C14E", "#F28C38", "#F29BB7", "#A98BFF", "#4C8DFF", "#F28C38", "#F2C14E"];
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
-  var MARK = 0.8, HOLD = 0.3;                 // seconds the laser takes to select a phrase, and the rest on it after
+  var MARK = 0.6, HOLD = 0.25;                 // seconds the laser takes to select a phrase, and the rest on it after
   var FW = 1080, PB = 152, S = 2, WIDE = false, SIDE = 440, TOP = 0;             // frame width, panel bottom, craft scale
   var BUG = "drone", API = window.AndraLeague;
   window.AnalyzerDrone = { drone: window.AnalyzerDrone };
@@ -318,6 +318,7 @@
     return sheets.length - 1;
   }
 
+  function wob0(now, far, dist) { return Math.sin(now / (far ? 330 : 240)) * (far ? 0.8 : 0.3) * Math.min(1, dist / 300); }
   function update(dt, now) {
     if (picking) return;
     tick(dt);
@@ -341,14 +342,15 @@
       if (!L0) { stepIdx++; return; }
       if (!f._logged) { f._logged = true; say("> seek " + pageRef(f.page).toLowerCase() + " · " + whereOf(f).toLowerCase(), "d"); }
       var shp0 = sheets[f.at[0]];
-      var tx = Math.min(shp0.right - 60, Math.max(L0.x + Math.min(L0.w, 160) * 0.5, shp0.left + 80)), ty = L0.y + L0.h + 150;   // well under the phrase, so the beams are seen reaching it
+      var tx = Math.min(shp0.right - 60, Math.max(L0.x + Math.min(L0.w, 160) * 0.5, shp0.left + 80)), ty = L0.y + L0.h + 95;   // well under the phrase, so the beams are seen reaching it
       var dx = tx - sp.x, dy = ty - sp.y, dist = Math.hypot(dx, dy);
-      var far = dist > 900, vmax = 1250;   // one even pace down the pages, as the craft walked them (owner, 8 Dec 2026): about a page a second, never a leap
-      var want0 = Math.min(vmax, 260 + dist * 4);
-      sp.v = sp.v > want0 ? want0 : sp.v + (want0 - sp.v) * Math.min(1, dt * 4);
-      var want = Math.atan2(dy, dx), dh = ((want - sp.h + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
-      sp.h += dh * Math.min(1, dt * (dist < 200 ? 12 : far ? 3 : 6));
-      var wob = Math.sin(now / 240) * 0.2 * (far ? 0.2 : 1) * Math.min(1, dist / 300);
+      var far = dist > 900, vmax = far ? 2000 : 2600;   // the craft's darting between findings, at a pace down the pages that can be followed (owner, 8 Dec 2026)
+      var want0 = Math.min(vmax, 340 + dist * 9);
+      sp.v = sp.v > want0 ? want0 : sp.v + (want0 - sp.v) * Math.min(1, dt * 12);
+      var want = Math.atan2(dy + dx * (dist > 200 ? wob0(now, far, dist) : 0), dx - dy * (dist > 200 ? wob0(now, far, dist) : 0)), dh = ((want - sp.h + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
+      sp.h += dh * Math.min(1, dt * (dist < 200 ? 12 : 7));
+      // It weaves across the page as it goes down, nose into the turn, and sweeps the words on both sides.
+      var wob = Math.sin(now / (far ? 330 : 240)) * (far ? 0.8 : 0.3) * Math.min(1, dist / 300);
       var mv = Math.min(dist, sp.v * dt);
       var inv = dist > 0.001 ? 1 / dist : 0, ux = dx * inv, uy = dy * inv, sway = dist > 200 ? wob : 0;
       sp.x += (ux - uy * sway) * mv; sp.y += (uy + ux * sway) * mv;
