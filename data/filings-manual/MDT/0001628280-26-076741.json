@@ -1,30 +1,269 @@
-{"findings": [
-{"value": "$9,364M", "label": "Q2 FY2027 net sales, up from $8,961M a year earlier", "category": "capital", "phrase": "Net sales 9,364 8,961 19,120 17,539", "page": 1, "section": "I.1", "kind": "pos"},
-{"value": "$2.20", "label": "Q2 diluted EPS, against $1.07 a year earlier (includes MiniMed gain)", "category": "capital", "phrase": "Diluted earnings per share 2.20 1.07 3.34 1.87", "page": 1, "section": "I.1", "kind": "pos"},
-{"value": "$3,515M", "label": "Operating cash flow for the six months, up from $2,013M", "category": "capital", "phrase": "Net cash provided by operating activities 3,515 2,013", "page": 5, "section": "I.1", "kind": "pos"},
-{"value": "$2,621M", "label": "Free cash flow for the six months, against $1,041M a year earlier", "category": "capital", "phrase": "Free cash flow 2,621 1,041", "page": 42, "section": "I.2", "kind": "pos"},
-{"value": "$27.4B", "label": "Total debt at 30 Oct 2026, down from $28.0B in April", "category": "capital", "phrase": "Total debt at October 30, 2026 was $27.4 billion", "page": 53, "section": "I.2", "kind": "neutral"},
-{"value": "$0.8B", "label": "Remaining under the $5.0B share repurchase authorization", "category": "capital", "phrase": "approximately $0.8 billion remaining under the share repurchase program", "page": 54, "section": "I.2", "kind": "neutral"},
-{"value": "$0.72", "label": "Quarterly dividend per ordinary share", "category": "capital", "phrase": "Dividends to shareholders ($0.72 per ordinary share)", "page": 4, "section": "I.1", "kind": "neutral"},
-{"value": "$382M", "label": "Applied Medical antitrust jury award, to be trebled; no liability recorded", "category": "risk", "phrase": "awarding Applied $382 million in damages", "page": 29, "section": "I.1", "kind": "neg"},
-{"value": "$88M", "label": "First hernia mesh MDL jury verdict against the company (Aug 2026)", "category": "risk", "phrase": "awarding $88 million in damages", "page": 29, "section": "I.1", "kind": "neg"},
-{"value": "10,800", "label": "Individual plaintiffs in hernia mesh lawsuits", "category": "risk", "phrase": "approximately 10,800 individual plaintiffs", "page": 28, "section": "I.1", "kind": "neg"},
-{"value": "12%", "label": "Medical Surgical unit fair value headroom over carrying value", "category": "risk", "phrase": "exceeded its carrying value, including goodwill, by approximately 12%", "page": 56, "section": "I.2", "kind": "neg"},
-{"value": "CHINA", "label": "Tender pricing named as a pricing pressure, particularly in China", "category": "rivals", "phrase": "national and provincial tender pricing for certain products, particularly in China", "page": 42, "section": "I.2", "kind": "neg"},
-{"value": "Applied", "label": "Applied Medical alleges anticompetitive conduct in advanced bipolar devices", "category": "rivals", "phrase": "brought by Applied Medical Resources Corporation (Applied)", "page": 29, "section": "I.1", "kind": "neg"},
-{"value": "+18%", "label": "Electrophysiology Therapies Q2 sales growth, led by pulsed field ablation", "category": "products", "phrase": "increased 18 percent and 24 percent, respectively", "page": 45, "section": "I.2", "kind": "pos"},
-{"value": "+10%", "label": "Cardiovascular Q2 net sales growth, to $3.8B", "category": "products", "phrase": "an increase of 10 percent and 15 percent", "page": 45, "section": "I.2", "kind": "pos"},
-{"value": "−21%", "label": "Q2 Other revenue, incl. Diabetes, after the MiniMed separation", "category": "products", "phrase": "Other(1) 629 792 (21) 1,500 1,547 (3)", "page": 44, "section": "I.2", "kind": "neg"},
-{"value": "$2.0B", "label": "Noncash gain on deconsolidating MiniMed via the exchange offer", "category": "stakes", "phrase": "recognized a noncash gain of $2.0 billion upon deconsolidation of MiniMed", "page": 37, "section": "I.1", "kind": "pos"},
-{"value": "$681M", "label": "Total consideration for Scientia Vascular (neurovascular access products)", "category": "stakes", "phrase": "for $681 million of total consideration transferred", "page": 55, "section": "I.2", "kind": "neutral"},
-{"value": "$654M", "label": "Total consideration for SPR Therapeutics (peripheral nerve stimulation)", "category": "stakes", "phrase": "for $654 million of total consideration transferred", "page": 55, "section": "I.2", "kind": "neutral"},
-{"value": "$650M", "label": "Cash paid for investment in Cornerstone Robotics partnership", "category": "stakes", "phrase": "The Company paid approximately $650 million in cash", "page": 17, "section": "I.1", "kind": "neutral"},
-{"value": "$380M", "label": "Value of option to acquire Contego Medical, announced Nov 2026", "category": "stakes", "phrase": "The acquisition option is valued at $380 million", "page": 55, "section": "I.2", "kind": "neutral"},
-{"value": "HUGO", "label": "Hugo robotic surgery system cleared by U.S. FDA for urologic and general surgery", "category": "tech", "phrase": "The Hugo RAS system received U.S. FDA clearance", "page": 49, "section": "I.2", "kind": "pos"},
-{"value": "Sphere-360", "label": "Pulsed field ablation single-shot catheter received CE Mark in Jan 2026", "category": "tech", "phrase": "In January 2026, Sphere-360 received CE Mark", "page": 46, "section": "I.2", "kind": "pos"},
-{"value": "AI", "label": "Touch Surgery Enterprise AI-powered surgical video and analytics platform", "category": "tech", "phrase": "the first artificial intelligence (AI) powered surgical videos", "page": 50, "section": "I.2", "kind": "pos"}
-],
-"competitors": ["Applied Medical Resources Corporation"],
-"products": ["Hugo RAS system", "Aurora EV-ICD", "Micra", "Azure", "Reveal LINQ", "LINQ II", "PulseSelect", "Affera Mapping and Ablation System", "Sphere-9", "Sphere-360", "CoreValve Evolut", "Evolut FX+", "Onyx Frontier", "Endurant II", "Symplicity Spyral", "VitalFlow ECMO", "Neuroguard IEP", "Stealth AXiS", "InterStim", "Altaviva", "Inceptiv", "Percept", "LigaSure", "Nellcor", "Sentire"],
-"technologies": ["pulsed field ablation", "conduction system pacing", "BrainSense", "AiBLE", "Mazor", "StealthStation", "O-arm", "Nanolock", "OxiMax", "Microstream Capnography", "Touch Surgery Enterprise", "renal denervation", "closed-loop"]
+{
+  "findings": [
+    {
+      "value": "$9,364M",
+      "label": "Q2 FY2027 net sales, up from $8,961M a year earlier",
+      "category": "capital",
+      "phrase": "Net sales 9,364 8,961 19,120 17,539",
+      "page": 1,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2.20",
+      "label": "Q2 diluted EPS, against $1.07 a year earlier (includes MiniMed gain)",
+      "category": "capital",
+      "phrase": "Diluted earnings per share 2.20 1.07 3.34 1.87",
+      "page": 1,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$3,515M",
+      "label": "Operating cash flow for the six months, up from $2,013M",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 3,515 2,013",
+      "page": 5,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$2,621M",
+      "label": "Free cash flow for the six months, against $1,041M a year earlier",
+      "category": "capital",
+      "phrase": "Free cash flow 2,621 1,041",
+      "page": 42,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "$27.4B",
+      "label": "Total debt at 30 Oct 2026, down from $28.0B in April",
+      "category": "capital",
+      "phrase": "Total debt at October 30, 2026 was $27.4 billion",
+      "page": 53,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.8B",
+      "label": "Remaining under the $5.0B share repurchase authorization",
+      "category": "capital",
+      "phrase": "approximately $0.8 billion remaining under the share repurchase program",
+      "page": 54,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$0.72",
+      "label": "Quarterly dividend per ordinary share",
+      "category": "capital",
+      "phrase": "Dividends to shareholders ($0.72 per ordinary share)",
+      "page": 4,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$382M",
+      "label": "Applied Medical antitrust jury award, to be trebled; no liability recorded",
+      "category": "risk",
+      "phrase": "awarding Applied $382 million in damages",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "$88M",
+      "label": "First hernia mesh MDL jury verdict against the company (Aug 2026)",
+      "category": "risk",
+      "phrase": "awarding $88 million in damages",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "10,800",
+      "label": "Individual plaintiffs in hernia mesh lawsuits",
+      "category": "risk",
+      "phrase": "approximately 10,800 individual plaintiffs",
+      "page": 28,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "12%",
+      "label": "Medical Surgical unit fair value headroom over carrying value",
+      "category": "risk",
+      "phrase": "exceeded its carrying value, including goodwill, by approximately 12%",
+      "page": 56,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "CHINA",
+      "label": "Tender pricing named as a pricing pressure, particularly in China",
+      "category": "rivals",
+      "phrase": "national and provincial tender pricing for certain products, particularly in China",
+      "page": 42,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "Applied",
+      "label": "Applied Medical alleges anticompetitive conduct in advanced bipolar devices",
+      "category": "rivals",
+      "phrase": "brought by Applied Medical Resources Corporation (Applied)",
+      "page": 29,
+      "section": "I.1",
+      "kind": "neg"
+    },
+    {
+      "value": "+18%",
+      "label": "Electrophysiology Therapies Q2 sales growth, led by pulsed field ablation",
+      "category": "products",
+      "phrase": "increased 18 percent and 24 percent, respectively",
+      "page": 45,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "+10%",
+      "label": "Cardiovascular Q2 net sales growth, to $3.8B",
+      "category": "products",
+      "phrase": "an increase of 10 percent and 15 percent",
+      "page": 45,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "−21%",
+      "label": "Q2 Other revenue, incl. Diabetes, after the MiniMed separation",
+      "category": "products",
+      "phrase": "Other(1) 629 792 (21) 1,500 1,547 (3)",
+      "page": 44,
+      "section": "I.2",
+      "kind": "neg"
+    },
+    {
+      "value": "$2.0B",
+      "label": "Noncash gain on deconsolidating MiniMed via the exchange offer",
+      "category": "stakes",
+      "phrase": "recognized a noncash gain of $2.0 billion upon deconsolidation of MiniMed",
+      "page": 37,
+      "section": "I.1",
+      "kind": "pos"
+    },
+    {
+      "value": "$681M",
+      "label": "Total consideration for Scientia Vascular (neurovascular access products)",
+      "category": "stakes",
+      "phrase": "for $681 million of total consideration transferred",
+      "page": 55,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$654M",
+      "label": "Total consideration for SPR Therapeutics (peripheral nerve stimulation)",
+      "category": "stakes",
+      "phrase": "for $654 million of total consideration transferred",
+      "page": 55,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$650M",
+      "label": "Cash paid for investment in Cornerstone Robotics partnership",
+      "category": "stakes",
+      "phrase": "The Company paid approximately $650 million in cash",
+      "page": 17,
+      "section": "I.1",
+      "kind": "neutral"
+    },
+    {
+      "value": "$380M",
+      "label": "Value of option to acquire Contego Medical, announced Nov 2026",
+      "category": "stakes",
+      "phrase": "The acquisition option is valued at $380 million",
+      "page": 55,
+      "section": "I.2",
+      "kind": "neutral"
+    },
+    {
+      "value": "HUGO",
+      "label": "Hugo robotic surgery system cleared by U.S. FDA for urologic and general surgery",
+      "category": "tech",
+      "phrase": "The Hugo RAS system received U.S. FDA clearance",
+      "page": 49,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "Sphere-360",
+      "label": "Pulsed field ablation single-shot catheter received CE Mark in Jan 2026",
+      "category": "tech",
+      "phrase": "In January 2026, Sphere-360 received CE Mark",
+      "page": 46,
+      "section": "I.2",
+      "kind": "pos"
+    },
+    {
+      "value": "AI",
+      "label": "Touch Surgery Enterprise AI-powered surgical video and analytics platform",
+      "category": "tech",
+      "phrase": "the first artificial intelligence (AI) powered surgical videos",
+      "page": 50,
+      "section": "I.2",
+      "kind": "pos"
+    }
+  ],
+  "competitors": [
+    "Applied Medical Resources Corporation"
+  ],
+  "products": [
+    "Hugo RAS system",
+    "Aurora EV-ICD",
+    "Micra",
+    "Azure",
+    "Reveal LINQ",
+    "LINQ II",
+    "PulseSelect",
+    "Affera Mapping and Ablation System",
+    "Sphere-9",
+    "Sphere-360",
+    "CoreValve Evolut",
+    "Evolut FX+",
+    "Onyx Frontier",
+    "Endurant II",
+    "Symplicity Spyral",
+    "VitalFlow ECMO",
+    "Neuroguard IEP",
+    "Stealth AXiS",
+    "InterStim",
+    "Altaviva",
+    "Inceptiv",
+    "Percept",
+    "LigaSure",
+    "Nellcor",
+    "Sentire"
+  ],
+  "technologies": [
+    "pulsed field ablation",
+    "conduction system pacing",
+    "BrainSense",
+    "AiBLE",
+    "Mazor",
+    "StealthStation",
+    "O-arm",
+    "Nanolock",
+    "OxiMax",
+    "Microstream Capnography",
+    "Touch Surgery Enterprise",
+    "renal denervation",
+    "closed-loop"
+  ],
+  "brief": [
+    "Medtronic's net sales for the quarter were $9,364M, up from $8,961M, with diluted EPS of $2.20 against $1.07, helped by a $2.0B noncash gain on deconsolidating MiniMed. Cardiovascular sales grew 10% to $3.8B.",
+    "Litigation is building: a $382M antitrust jury award to Applied Medical, to be trebled, and an $88M first verdict in the hernia mesh cases, where 10,800 plaintiffs have sued. Total debt fell to $27.4B from $28.0B."
+  ]
 }

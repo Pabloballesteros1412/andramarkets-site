@@ -1,32 +1,275 @@
 {
   "findings": [
-    {"value": "+256%", "label": "Fiscal 2026 revenue growth on 2025, to $133,188M, on DRAM and NAND sales", "category": "capital", "phrase": "Total revenue for 2026 increased 256% as compared to 2025", "page": 56, "section": "7", "kind": "pos"},
-    {"value": "81%", "label": "Fiscal 2026 gross margin, up from 40% in 2025", "category": "capital", "phrase": "consolidated gross margin percentage improved to 81% for 2026", "page": 56, "section": "7", "kind": "pos"},
-    {"value": "$84,969M", "label": "Fiscal 2026 net income, against $8,539M in 2025", "category": "capital", "phrase": "Net income 84,969 8,539 778", "page": 67, "section": "8", "kind": "pos"},
-    {"value": "$74.33", "label": "Fiscal 2026 diluted earnings per share, against $7.59 in 2025", "category": "capital", "phrase": "Diluted 74.33 7.59 0.70", "page": 67, "section": "8", "kind": "pos"},
-    {"value": "$89,675M", "label": "Fiscal 2026 net cash from operating activities, against $17,525M in 2025", "category": "capital", "phrase": "Net cash provided by operating activities 89,675 17,525 8,507", "page": 62, "section": "7", "kind": "pos"},
-    {"value": "$73.45B", "label": "Cash and marketable investments at 3 Sep 2026, up from $11.94B", "category": "capital", "phrase": "Cash and marketable investments totaled $73.45 billion", "page": 59, "section": "7", "kind": "pos"},
-    {"value": "$25B", "label": "Expected net capital spending in the first six months of fiscal 2027", "category": "capital", "phrase": "approximately $25 billion in the first six months of 2027", "page": 60, "section": "7", "kind": "neutral"},
-    {"value": "$35.16B", "label": "Share repurchase authorization raised on 8 Oct 2026", "category": "capital", "phrase": "for a total authorization of $35.16 billion", "page": 52, "section": "5", "kind": "neutral"},
-    {"value": "60%", "label": "Share of fiscal 2026 revenue from the data center end market", "category": "risk", "phrase": "approximately 60% of our total revenue was concentrated", "page": 33, "section": "1A", "kind": "neg"},
-    {"value": "Taiwan", "label": "Most fiscal 2026 DRAM output came from fabs in Taiwan", "category": "risk", "phrase": "A majority of our DRAM production output in 2026", "page": 27, "section": "1A", "kind": "neg"},
-    {"value": "Germany", "label": "Munich court ordered a halt to accused 3D NAND products in Germany", "category": "risk", "phrase": "cease and desist offering, marketing, importing, or possessing", "page": 82, "section": "8", "kind": "neg"},
-    {"value": "Sherman Act", "label": "Class action alleges Micron, Samsung and SK hynix fixed DRAM prices", "category": "risk", "phrase": "conspired to restrict the supply of, and fix prices for", "page": 82, "section": "8", "kind": "neg"},
-    {"value": "$9.03B", "label": "Singapore Pillar Two top-up taxes that largely offset tax incentives", "category": "risk", "phrase": "$9.03 billion of qualified domestic minimum top-up taxes", "page": 90, "section": "8", "kind": "neg"},
-    {"value": "$500M", "label": "Fiscal 2026 patent license charges, up from $57M in 2025", "category": "risk", "phrase": "Patent license charges 500 57 —", "page": 89, "section": "8", "kind": "neg"},
-    {"value": "1γ", "label": "Most DRAM bits in Q4 2026 made on the 1γ node, Micron's first with EUV", "category": "tech", "phrase": "The majority of our DRAM bit production in the fourth quarter", "page": 7, "section": "1", "kind": "pos"},
-    {"value": "$10B", "label": "Planned spend over a decade on the new Micron Research Labs in Boise", "category": "tech", "phrase": "planned investment of approximately $10 billion over the next decade", "page": 16, "section": "1", "kind": "neutral"},
-    {"value": "2027", "label": "First DRAM wafer output from the new Boise, Idaho fab expected mid-2027", "category": "tech", "phrase": "first DRAM wafer output projected in mid-calendar 2027", "page": 49, "section": "2", "kind": "neutral"},
-    {"value": "$1.8B", "label": "Cash paid in March 2026 for the Tongluo, Taiwan fab from Powerchip", "category": "stakes", "phrase": "Powerchip Semiconductor Manufacturing Corporation for cash consideration of $1.8 billion", "page": 50, "section": "2", "kind": "neutral"},
-    {"value": "$6.4B", "label": "Total U.S. CHIPS Act grants for Idaho, New York and Virginia fabs", "category": "stakes", "phrase": "total CHIPS Act grants of up to $6.4 billion", "page": 50, "section": "2", "kind": "pos"},
-    {"value": "$1.30B", "label": "Non-marketable equity stakes, mainly AI and technology companies", "category": "stakes", "phrase": "we had $1.30 billion and $194 million of non-marketable equity investments", "page": 76, "section": "8", "kind": "neutral"},
-    {"value": "Samsung", "label": "Named memory competitors include Samsung and SK hynix", "category": "rivals", "phrase": "including Samsung Electronics Co., Ltd.; SK hynix Inc.;", "page": 12, "section": "1", "kind": "neutral"},
-    {"value": "YMTC", "label": "Rival YMTC sues over 3D NAND and DDR5 products in U.S. court", "category": "rivals", "phrase": "eleven U.S. patents are infringed by certain of our 3D NAND", "page": 81, "section": "8", "kind": "neg"},
-    {"value": "$100.68B", "label": "Fiscal 2026 DRAM revenue, up from $28.58B in 2025", "category": "products", "phrase": "Total reported DRAM revenue was $100.68 billion in 2026", "page": 8, "section": "1", "kind": "pos"},
-    {"value": "+420%", "label": "Fiscal 2026 growth in Core Data Center Business Unit revenue", "category": "products", "phrase": "CDBU revenue increased 420% primarily due to increases", "page": 57, "section": "7", "kind": "pos"},
-    {"value": "HBM4E", "label": "Next-generation HBM on the 1γ node, volume ramp expected in 2027", "category": "products", "phrase": "Development of HBM4E, our next-generation HBM product leveraging", "page": 8, "section": "1", "kind": "pos"}
+    {
+      "value": "+256%",
+      "label": "Fiscal 2026 revenue growth on 2025, to $133,188M, on DRAM and NAND sales",
+      "category": "capital",
+      "phrase": "Total revenue for 2026 increased 256% as compared to 2025",
+      "page": 56,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "81%",
+      "label": "Fiscal 2026 gross margin, up from 40% in 2025",
+      "category": "capital",
+      "phrase": "consolidated gross margin percentage improved to 81% for 2026",
+      "page": 56,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$84,969M",
+      "label": "Fiscal 2026 net income, against $8,539M in 2025",
+      "category": "capital",
+      "phrase": "Net income 84,969 8,539 778",
+      "page": 67,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$74.33",
+      "label": "Fiscal 2026 diluted earnings per share, against $7.59 in 2025",
+      "category": "capital",
+      "phrase": "Diluted 74.33 7.59 0.70",
+      "page": 67,
+      "section": "8",
+      "kind": "pos"
+    },
+    {
+      "value": "$89,675M",
+      "label": "Fiscal 2026 net cash from operating activities, against $17,525M in 2025",
+      "category": "capital",
+      "phrase": "Net cash provided by operating activities 89,675 17,525 8,507",
+      "page": 62,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$73.45B",
+      "label": "Cash and marketable investments at 3 Sep 2026, up from $11.94B",
+      "category": "capital",
+      "phrase": "Cash and marketable investments totaled $73.45 billion",
+      "page": 59,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "$25B",
+      "label": "Expected net capital spending in the first six months of fiscal 2027",
+      "category": "capital",
+      "phrase": "approximately $25 billion in the first six months of 2027",
+      "page": 60,
+      "section": "7",
+      "kind": "neutral"
+    },
+    {
+      "value": "$35.16B",
+      "label": "Share repurchase authorization raised on 8 Oct 2026",
+      "category": "capital",
+      "phrase": "for a total authorization of $35.16 billion",
+      "page": 52,
+      "section": "5",
+      "kind": "neutral"
+    },
+    {
+      "value": "60%",
+      "label": "Share of fiscal 2026 revenue from the data center end market",
+      "category": "risk",
+      "phrase": "approximately 60% of our total revenue was concentrated",
+      "page": 33,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Taiwan",
+      "label": "Most fiscal 2026 DRAM output came from fabs in Taiwan",
+      "category": "risk",
+      "phrase": "A majority of our DRAM production output in 2026",
+      "page": 27,
+      "section": "1A",
+      "kind": "neg"
+    },
+    {
+      "value": "Germany",
+      "label": "Munich court ordered a halt to accused 3D NAND products in Germany",
+      "category": "risk",
+      "phrase": "cease and desist offering, marketing, importing, or possessing",
+      "page": 82,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "Sherman Act",
+      "label": "Class action alleges Micron, Samsung and SK hynix fixed DRAM prices",
+      "category": "risk",
+      "phrase": "conspired to restrict the supply of, and fix prices for",
+      "page": 82,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$9.03B",
+      "label": "Singapore Pillar Two top-up taxes that largely offset tax incentives",
+      "category": "risk",
+      "phrase": "$9.03 billion of qualified domestic minimum top-up taxes",
+      "page": 90,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$500M",
+      "label": "Fiscal 2026 patent license charges, up from $57M in 2025",
+      "category": "risk",
+      "phrase": "Patent license charges 500 57 —",
+      "page": 89,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "1γ",
+      "label": "Most DRAM bits in Q4 2026 made on the 1γ node, Micron's first with EUV",
+      "category": "tech",
+      "phrase": "The majority of our DRAM bit production in the fourth quarter",
+      "page": 7,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "$10B",
+      "label": "Planned spend over a decade on the new Micron Research Labs in Boise",
+      "category": "tech",
+      "phrase": "planned investment of approximately $10 billion over the next decade",
+      "page": 16,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "2027",
+      "label": "First DRAM wafer output from the new Boise, Idaho fab expected mid-2027",
+      "category": "tech",
+      "phrase": "first DRAM wafer output projected in mid-calendar 2027",
+      "page": 49,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$1.8B",
+      "label": "Cash paid in March 2026 for the Tongluo, Taiwan fab from Powerchip",
+      "category": "stakes",
+      "phrase": "Powerchip Semiconductor Manufacturing Corporation for cash consideration of $1.8 billion",
+      "page": 50,
+      "section": "2",
+      "kind": "neutral"
+    },
+    {
+      "value": "$6.4B",
+      "label": "Total U.S. CHIPS Act grants for Idaho, New York and Virginia fabs",
+      "category": "stakes",
+      "phrase": "total CHIPS Act grants of up to $6.4 billion",
+      "page": 50,
+      "section": "2",
+      "kind": "pos"
+    },
+    {
+      "value": "$1.30B",
+      "label": "Non-marketable equity stakes, mainly AI and technology companies",
+      "category": "stakes",
+      "phrase": "we had $1.30 billion and $194 million of non-marketable equity investments",
+      "page": 76,
+      "section": "8",
+      "kind": "neutral"
+    },
+    {
+      "value": "Samsung",
+      "label": "Named memory competitors include Samsung and SK hynix",
+      "category": "rivals",
+      "phrase": "including Samsung Electronics Co., Ltd.; SK hynix Inc.;",
+      "page": 12,
+      "section": "1",
+      "kind": "neutral"
+    },
+    {
+      "value": "YMTC",
+      "label": "Rival YMTC sues over 3D NAND and DDR5 products in U.S. court",
+      "category": "rivals",
+      "phrase": "eleven U.S. patents are infringed by certain of our 3D NAND",
+      "page": 81,
+      "section": "8",
+      "kind": "neg"
+    },
+    {
+      "value": "$100.68B",
+      "label": "Fiscal 2026 DRAM revenue, up from $28.58B in 2025",
+      "category": "products",
+      "phrase": "Total reported DRAM revenue was $100.68 billion in 2026",
+      "page": 8,
+      "section": "1",
+      "kind": "pos"
+    },
+    {
+      "value": "+420%",
+      "label": "Fiscal 2026 growth in Core Data Center Business Unit revenue",
+      "category": "products",
+      "phrase": "CDBU revenue increased 420% primarily due to increases",
+      "page": 57,
+      "section": "7",
+      "kind": "pos"
+    },
+    {
+      "value": "HBM4E",
+      "label": "Next-generation HBM on the 1γ node, volume ramp expected in 2027",
+      "category": "products",
+      "phrase": "Development of HBM4E, our next-generation HBM product leveraging",
+      "page": 8,
+      "section": "1",
+      "kind": "pos"
+    }
   ],
-  "competitors": ["Samsung Electronics Co., Ltd.", "SK hynix Inc.", "Kioxia Holdings Corporation", "Sandisk Corporation", "ChangXin Memory Technologies, Inc.", "Yangtze Memory Technologies Co., Ltd."],
-  "products": ["HBM3E", "HBM4", "HBM4E", "DDR5", "DDR4", "LPDDR5X", "LPDDR6", "GDDR6", "6600 ION", "6550 ION", "Micron G9 NAND", "Crucial", "AMBYX", "UFS 4.1", "RDIMMs", "LRDIMMs", "e.MMC", "SSDs"],
-  "technologies": ["1γ (1-gamma)", "1β (1-beta)", "1δ (1-delta)", "1α (1-alpha)", "EUV lithography", "3D NAND", "QLC", "TLC", "PCIe Gen6", "CMOS", "through-silicon via", "Micron G8"]
+  "competitors": [
+    "Samsung Electronics Co., Ltd.",
+    "SK hynix Inc.",
+    "Kioxia Holdings Corporation",
+    "Sandisk Corporation",
+    "ChangXin Memory Technologies, Inc.",
+    "Yangtze Memory Technologies Co., Ltd."
+  ],
+  "products": [
+    "HBM3E",
+    "HBM4",
+    "HBM4E",
+    "DDR5",
+    "DDR4",
+    "LPDDR5X",
+    "LPDDR6",
+    "GDDR6",
+    "6600 ION",
+    "6550 ION",
+    "Micron G9 NAND",
+    "Crucial",
+    "AMBYX",
+    "UFS 4.1",
+    "RDIMMs",
+    "LRDIMMs",
+    "e.MMC",
+    "SSDs"
+  ],
+  "technologies": [
+    "1γ (1-gamma)",
+    "1β (1-beta)",
+    "1δ (1-delta)",
+    "1α (1-alpha)",
+    "EUV lithography",
+    "3D NAND",
+    "QLC",
+    "TLC",
+    "PCIe Gen6",
+    "CMOS",
+    "through-silicon via",
+    "Micron G8"
+  ],
+  "brief": [
+    "Micron's fiscal 2026 revenue grew 256% to $133,188M, with gross margin at 81% against 40% and net income of $84,969M. Data center made 60% of revenue, and cash and investments rose to $73.45B.",
+    "The company expects $25B of net capital spending in the first six months of fiscal 2027. A class action alleges it fixed DRAM prices with Samsung and SK hynix, a Munich court ordered a halt to accused 3D NAND products in Germany, and most DRAM output comes from Taiwan."
+  ]
 }
