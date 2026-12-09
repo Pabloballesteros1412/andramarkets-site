@@ -143,6 +143,27 @@ dialog .links a:hover,dialog .links button:hover{color:var(--ink)}
 .pb .side2{display:flex;flex-direction:column;align-items:center;gap:14px}
 .pb .row:first-child{margin-top:0}
 
+/* C (third pass, 9 Dec 2026: "noto que faltan cosas, no te parece que hay mucho espacio?"): more to say at the
+   left, and at the right how the others see it, as it is written */
+.pc{width:min(100%,62rem);margin-top:clamp(22px,4vh,40px);display:grid;grid-template-columns:minmax(0,1fr) 24rem;gap:clamp(36px,6vw,88px);align-items:start}
+.pc .av{width:76px;height:76px}
+.pc .who{gap:18px}.pc .who>div{flex:1;min-width:0}
+.pc .name{font-size:1.5rem;font-weight:700;letter-spacing:-.03em;padding:0 0 4px;border-bottom-color:transparent}
+.pc .two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.pc .row{margin-top:18px}
+.see h2{font-size:.75rem;font-weight:400;letter-spacing:.02em;color:var(--ink-3);margin:0 0 10px}
+.see .m{margin:0 0 26px}
+.see .b{max-width:100%}
+.see .m .av{width:36px;height:36px;position:absolute}
+.crd{border:1px solid var(--rule-strong);border-radius:12px;padding:22px;background:rgba(0,0,0,.55)}
+.crd .av{width:60px;height:60px}
+.crd h3{font-size:1.25rem;font-weight:700;letter-spacing:-.03em}
+.crd .d{color:var(--ink-3);font-size:.8125rem;margin-top:1px}
+.crd .hl{margin-top:14px;font-size:.9375rem;color:var(--ink)}
+.crd .at{font-size:.8125rem;color:var(--ink-3);margin-top:2px}
+.crd .bio{margin-top:10px;font-size:.875rem}
+.crd dl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--rule)}
+.crd dt{font-size:.6875rem;color:var(--ink-3)}.crd dd{font-size:1.125rem;font-weight:300}
 @media (max-width:1100px){.room{grid-template-columns:minmax(0,1fr)}.side{display:none}.top nav{display:none}.top .r{margin-left:auto}}
 @media (max-width:640px){
   .top .r a:not(:last-child){display:none}
@@ -151,7 +172,7 @@ dialog .links a:hover,dialog .links button:hover{color:var(--ink)}
   .m{padding-left:36px}.m.me{padding-left:0}
   .av{width:28px;height:28px;font-size:.75rem}
   .foot{padding:6px 8px 10px}
-  .pb{grid-template-columns:1fr;gap:20px}.pb .av{width:104px;height:104px}
+  .pc{grid-template-columns:1fr}.pc .two{grid-template-columns:1fr}.pb{grid-template-columns:1fr;gap:20px}.pb .av{width:104px;height:104px}
   .afoot{position:static;margin-top:auto;padding:28px 0 18px;width:100%}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -165,6 +186,7 @@ dialog .links a:hover,dialog .links button:hover{color:var(--ink)}
   <button data-see="card" aria-pressed="false">2. A reader's card</button>
   <button data-see="profile-a" aria-pressed="false">3A. Your profile, as the card</button>
   <button data-see="profile-b" aria-pressed="false">3B. Your profile, photo at the left</button>
+  <button data-see="profile-c" aria-pressed="false">3C. Your profile, fuller</button>
 </div>
 
 <header class="top">
@@ -279,12 +301,51 @@ Here mostly for the close notes and the Fed days. Happy to talk about spring wee
   <div class="afoot"><span>© 2026 Andra Markets</span><span>Delete my account · Privacy and cookies</span></div>
 </main>
 
+<!-- 3C. third pass: more to say, and how the others see it -->
+<main class="acct" id="profile-c" hidden>
+  <h1>Your profile.</h1>
+  <div class="pc">
+    <div>
+      <div class="who">
+        <button class="pic" aria-label="Change photo"><span class="av"><img src="profile-mock/p3.jpg" alt=""></span></button>
+        <div><input class="f name" value="pablo_b" aria-label="Public name"><p class="small">Trot · member since Nov 2026 · <button>Remove photo</button></p></div>
+      </div>
+      <div class="row"><label class="lab" for="c-hl">Headline <b>41 / 80</b></label><input class="f" id="c-hl" value="Equity research, semis and European banks"></div>
+      <div class="two">
+        <div class="row"><label class="lab" for="c-at">Studying or working at</label><input class="f" id="c-at" value="IE University"></div>
+        <div class="row"><label class="lab" for="c-in">Based in</label><input class="f" id="c-in" value="Madrid"></div>
+      </div>
+      <div class="row"><label class="lab" for="c-bio">About you <b>139 / 500</b></label><textarea class="f" id="c-bio" rows="3">Learning to trade the open in the simulator; here for the close notes and the Fed days. Happy to talk about how I prepared the technicals.</textarea></div>
+      <div class="two">
+        <div class="row"><label class="lab" for="c-ln">LinkedIn</label><input class="f" id="c-ln" value="linkedin.com/in/pablo-b"></div>
+        <div class="row"><label class="lab" for="c-x">X</label><input class="f" id="c-x" placeholder="x.com/your-name"></div>
+      </div>
+      <div class="acts"><a class="go" href="#">Save <svg viewBox="0 0 48 10" fill="none" stroke="currentColor"><path d="M0 5h47M42 1l5 4-5 4"/></svg></a><button class="quiet">Back to your account</button></div>
+    </div>
+    <div class="see">
+      <h2>In the forum</h2>
+      <div class="m first"><span class="av"><img src="profile-mock/p3.jpg" alt=""></span>
+        <div class="b"><p class="n"><span class="h">pablo_b</span><span class="d">Trot</span></p>Watch the two-year more than the ten-year.<span class="time">16:20</span></div></div>
+      <h2>Your card</h2>
+      <div class="crd">
+        <div class="who"><span class="av"><img src="profile-mock/p3.jpg" alt=""></span><div><h3>pablo_b</h3><p class="d">Trot · member since Nov 2026</p></div></div>
+        <p class="hl">Equity research, semis and European banks</p>
+        <p class="at">IE University · Madrid</p>
+        <p class="bio">Learning to trade the open in the simulator; here for the close notes and the Fed days. Happy to talk about how I prepared the technicals.</p>
+        <a class="ln" href="#">LinkedIn →</a>
+        <dl><div><dt>Messages</dt><dd>212</dd></div><div><dt>Reactions</dt><dd>540</dd></div><div><dt>Division</dt><dd>Trot</dd></div></dl>
+      </div>
+    </div>
+  </div>
+  <div class="afoot"><span>© 2026 Andra Markets</span><span>Delete my account · Privacy and cookies</span></div>
+</main>
+
 <script>
 (function () {
-  var forum = document.getElementById("forum"), card = document.getElementById("card"), pa = document.getElementById("profile-a"), pb = document.getElementById("profile-b");
+  var forum = document.getElementById("forum"), card = document.getElementById("card"), pa = document.getElementById("profile-a"), pb = document.getElementById("profile-b"), pc = document.getElementById("profile-c");
   function see(v) {
     [].forEach.call(document.querySelectorAll("[data-see]"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-see") === v); });
-    pa.hidden = v !== "profile-a"; pb.hidden = v !== "profile-b"; forum.hidden = !(pa.hidden && pb.hidden);
+    pa.hidden = v !== "profile-a"; pb.hidden = v !== "profile-b"; pc.hidden = v !== "profile-c"; forum.hidden = !(pa.hidden && pb.hidden && pc.hidden);
     if (v === "card") card.showModal(); else if (card.open) card.close();
   }
   document.addEventListener("click", function (e) {
@@ -293,7 +354,7 @@ Here mostly for the close notes and the Fed days. Happy to talk about spring wee
     if (e.target === card || e.target.closest("[data-close]")) see("forum");
   });
   card.addEventListener("close", function () { if (!forum.hidden) see("forum"); });
-  if (/^#(card|profile-a|profile-b)$/.test(location.hash)) see(location.hash.slice(1));
+  if (/^#(card|profile-a|profile-b|profile-c)$/.test(location.hash)) see(location.hash.slice(1));
 })();
 </script>
 </body>
