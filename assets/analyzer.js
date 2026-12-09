@@ -1,8 +1,8 @@
 /* Filing Analyzer (analyzer/). A team of drones flies over a filing's real text; they underline what they pass in two colours and
    burn a mark over each finding of the subjects the reader chose; an end card counts them and a brief is built from them with
    templates. No AI runs in the browser: the text and the findings are the records that
-   scripts/filings/run.py writes, handed over by the Edge Function "filings" to the accounts of
-   the preview only (assets/league-api.js). The drone itself is assets/analyzer-drone.js.
+   scripts/filings/run.py writes, handed over by the Edge Function "filings" to signed-in
+   readers (assets/league-api.js). The drone itself is assets/analyzer-drone.js.
 
    The film is one frame 1080 units wide, scaled to the screen. Every coordinate below is in
    those units. */
@@ -227,7 +227,7 @@
     // at the right, out of the scaled frame, listing every finding; on a narrow one it is the slim banner on top.
     var vw = innerWidth, vh = innerHeight, hd = document.querySelector(".site-header"), panel = $("panel");
     TOP = hd ? Math.max(0, Math.round(hd.getBoundingClientRect().bottom)) : 0;
-    WIDE = vw >= 1100; PB = WIDE ? 0 : 104; RB = WIDE || getComputedStyle($("report")).display === "none" ? 0 : 520;   // no report in view: the page takes its room
+    WIDE = vw >= 1100; BS = WIDE ? 0.62 : 1.15; PB = WIDE ? 0 : 104; RB = WIDE || getComputedStyle($("report")).display === "none" ? 0 : 520;   // no report in view: the page takes its room
     document.documentElement.classList.toggle("an-wide", WIDE);
     document.documentElement.style.setProperty("--an-top", TOP + "px");
     if (WIDE && panel.parentNode === frame) $("cr").appendChild(panel);

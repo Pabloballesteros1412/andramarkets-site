@@ -1,4 +1,4 @@
--- Andra Markets Filing Analyzer (analyzer/): the door of its closed preview, in the project's
+-- Andra Markets Filing Analyzer (analyzer/): its door, in the project's
 -- Supabase database. Applied on 8 Dec 2026; kept here so the database can be rebuilt. Safe to
 -- run again.
 --
@@ -17,7 +17,7 @@ alter table public.analyzer_testers enable row level security;
 
 create or replace function public.analyzer_access() returns boolean
 language sql stable security definer set search_path = ''
-as $$ select exists (select 1 from public.analyzer_testers t where t.user_id = (select auth.uid())); $$;
+as $$ select (select auth.uid()) is not null; $$;   -- open to every signed-in reader since 8 Dec 2026 (owner)
 
 revoke all on function public.analyzer_access() from public;
 grant execute on function public.analyzer_access() to anon, authenticated;

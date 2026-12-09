@@ -261,3 +261,8 @@ html.an-wide .cr-report{display:none}
 .cr-frame.out .cr-report{opacity:0;transition:opacity .5s ease}
 .cr-found li::before,.cr-found li::after{display:none}
 @media (prefers-reduced-motion:reduce){.cr-report li{animation:none}}
+
+/* A long figure keeps to its own column in the brief. */
+.cr-card{grid-template-columns:10.5rem 1fr}
+.cr-card .v{overflow-wrap:anywhere;font-size:1.1rem}
+@media (max-width:720px){.cr-card{grid-template-columns:1fr}}

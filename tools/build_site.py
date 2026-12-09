@@ -1467,7 +1467,8 @@ NAV_GROUPS = (
         ("Chart of the day", "chart-of-the-day/", "One chart from each session's close note."),
         ("Central banks", "central-banks/", "The Fed, ECB, BoE and BoJ: rates, last moves, next meetings."),
         ("Recession watch", "recession-watch/", "The curve, the Sahm rule, claims, credit and conditions."),
-        ("Market history", "market-history/", "The S&amp;P 500 since 1928, episode by episode."))),
+        ("Market history", "market-history/", "The S&amp;P 500 since 1928, episode by episode."),
+        ("Filing Analyzer", "analyzer/", "A team of drones reads a company's SEC filing and marks what matters."))),
     # A sixth group (owner, 28 Nov 2026), third in the menu: alternative data, each kind on its own full screen.
     ("hedge-fund-data", "Hedge Fund Data", "What ships, jets, satellites, filings, bets and readers show.", (
         ("Ships", "hedge-fund-data/ships/", "Vessels at sea, and the transits of the world's chokepoints."),
@@ -2004,6 +2005,7 @@ def research_map_page(notes):
           ("Financial conditions", "recession-watch/#rw-nfci"))),
         ("market-history", "Market history", "market-history/",
          (("Since 1928", "market-history/#mh-over-t"), ("Every episode", "market-history/#mh-tl-t"))),
+        ("analyzer", "Filing Analyzer", "analyzer/", (("Read a filing", "analyzer/"),)),
     )
     groups = "".join(
         f'<li data-key="{key}"><a class="tools-map__name" href="../{href}">{name}</a><ol>'
@@ -4572,11 +4574,11 @@ def privacy_page():
 
 def analyzer_page():
     """analyzer/: the Filing Analyzer. A drone reads a company's annual report, or a manager's
-    13F, and marks what it finds; then the brief. It is a closed preview: assets/analyzer.js asks
+    13F, and marks what it finds; then the brief. It is open to every signed-in reader: assets/analyzer.js asks
     the Edge Function "filings" (supabase/functions/filings, docs/analyzer.sql) for the data, and
     the function answers only the accounts in analyzer_testers. Nothing links here and no data
     file is published. DESIGN.md, Filing Analyzer."""
-    return shell("Filing Analyzer", "A closed preview.", f"""<main id="main">
+    return shell("Filing Analyzer", "A team of drones reads a company's SEC filing and marks what matters, then hands you a brief. Analysis, not investment advice.", f"""<main id="main">
 <section class="an-gate" id="gate" hidden><h1>Filing Analyzer</h1><p data-why></p><a href="../account/" hidden>Sign in<span aria-hidden="true"> →</span></a></section>
 <div class="cr" id="cr" hidden data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
   <!-- The film: one 1080-wide frame, scaled to the screen -->
@@ -4651,7 +4653,7 @@ def analyzer_page():
 </div>
 </main>""",
                  home="../", base="../", path="analyzer/", scripts=("league-api.js", "analyzer-drone.js", "analyzer.js"),
-                 footer=False, scene=False, index=False,
+                 footer=False, scene=False,
                  head=f'\n<link rel="stylesheet" href="../assets/analyzer.css?v={ver("analyzer.css")}">')
 
 
