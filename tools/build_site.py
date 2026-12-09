@@ -4777,6 +4777,28 @@ def account_page():
 </ul><div class="acct-acts"><button class="go" type="button" data-act="export">Download your data{HOME_ARROW}</button><span class="acct-small">A JSON file, made in your browser. Nothing is emailed.</span></div>
 <p class="acct-note" role="status" data-note="data"></p></section>
 </div>
+<div data-view="setup" hidden><div class="acct-up">
+<div class="acct-bar" data-bar aria-hidden="true"><b></b><b></b><b></b><b></b><i></i></div>
+<p class="acct-count" data-count-step></p>
+<section data-step="1"><p class="acct-say">The name the forum will know you by, and a photo if you like.</p>
+<div class="acct-face"><button type="button" class="acct-pic" data-up="photo" aria-label="Choose a photo"><span class="acct-av" data-up-av></span></button>
+<input class="acct-f acct-name" data-up-f="handle" maxlength="20" placeholder="Public name" aria-label="Public name" autocomplete="off" autocapitalize="none" spellcheck="false"></div>
+<p class="acct-small">3 to 20 letters, numbers, dots or underscores</p></section>
+<section data-step="2" hidden><p class="acct-say">So others know who they are talking to.</p>
+<div class="acct-two"><div><label class="acct-lab" for="acct-up-org">Studying or working at</label><input class="acct-f" id="acct-up-org" data-up-f="org" maxlength="60" autocomplete="organization"></div>
+<div><label class="acct-lab" for="acct-up-city">Based in</label><input class="acct-f" id="acct-up-city" data-up-f="city" maxlength="60" autocomplete="address-level2"></div></div>
+<p class="acct-plab">Where you are</p><div class="acct-pick" role="group" aria-label="Where you are" data-pick="stage"><button type="button" data-val="1" aria-pressed="false">Student</button><button type="button" data-val="2" aria-pressed="false">Intern</button><button type="button" data-val="3" aria-pressed="false">Analyst or associate</button><button type="button" data-val="4" aria-pressed="false">Changing career</button><button type="button" data-val="5" aria-pressed="false">Here for the markets</button></div></section>
+<section data-step="3" hidden><p class="acct-say">Choose one. You can change it whenever you like.</p><div class="acct-pick" role="group" aria-label="What you are aiming for" data-pick="aim"><button type="button" data-val="1" aria-pressed="false">Investment banking</button><button type="button" data-val="2" aria-pressed="false">Sales and trading</button><button type="button" data-val="3" aria-pressed="false">Asset management and research</button><button type="button" data-val="4" aria-pressed="false">Quant</button><button type="button" data-val="5" aria-pressed="false">Hedge funds</button></div></section>
+<section data-step="4" hidden><p class="acct-say">A line for your card, and more if you want to.</p>
+<div><label class="acct-lab" for="acct-up-hl">Headline <b data-up-n="headline">0 / 80</b></label><input class="acct-f" id="acct-up-hl" data-up-f="headline" maxlength="80" autocomplete="off"></div>
+<div class="acct-set"><label class="acct-lab" for="acct-up-bio">About you <b data-up-n="bio">0 / 500</b></label><textarea class="acct-f" id="acct-up-bio" data-up-f="bio" rows="2" maxlength="500" placeholder="What you follow, what you are learning"></textarea></div>
+<div class="acct-set"><label class="acct-lab" for="acct-up-ln">LinkedIn</label><input class="acct-f" id="acct-up-ln" data-up-f="linkedin" maxlength="200" placeholder="linkedin.com/in/your-name" autocomplete="off" autocapitalize="none" spellcheck="false" inputmode="url"></div></section>
+<section data-step="5" hidden><p class="acct-say">This is how the forum will show you.</p>
+<div class="acct-done"><div class="acct-done__who"><span class="acct-av" data-up-av></span><div><h2 data-up-see="name"></h2><p data-up-see="meta"></p></div></div>
+<p class="acct-done__hl" data-up-see="hl"></p><p class="acct-done__at" data-up-see="at"></p><p class="acct-done__bio" data-up-see="bio"></p></div></section>
+<div class="acct-steps"><button type="button" class="acct-quiet" data-up="back">Back</button><button type="button" class="go" data-up="go"><span data-up-go>Continue</span>{HOME_ARROW}</button><button type="button" class="acct-quiet" data-up="skip">Skip</button></div>
+<p class="acct-note" data-note="setup" role="status"></p>
+</div></div>
 <div data-view="delete" hidden><p class="acct-copy">Your account and its email address are removed for good. What you keep in this browser stays here.</p>
 <button class="go" type="button" data-act="delete">Delete it{HOME_ARROW}</button>
 <p class="acct-note" role="status"></p>

@@ -612,7 +612,8 @@ keys sent change) records it. Privacy's words are kept as they are chosen;
 Sign-in changes the email address and the password through Supabase Auth, after
 checking the current password; Your data saves the answer of `profile_export` as
 a file. A reader who signs in with no public name yet is taken once to set up
-their profile (the browser remembers it under `andra-setup`). Deleting an
+their profile step by step (four steps, each kept with `profile_save` as it is
+left; the browser remembers it under `andra-setup`). Deleting an
 account removes the profile's row, and the page removes the photo's file first.
 
 There is no Realtime connection: the page asks `forum_feed` every 3 seconds

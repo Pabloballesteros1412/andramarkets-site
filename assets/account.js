@@ -33,7 +33,7 @@
   var html = document.documentElement, title = root.querySelector("h1"), del = document.getElementById("acct-del");
   var BACK = "?redirect_to=" + encodeURIComponent(location.origin + location.pathname), pending = null;
   var TITLES = { signin: "Sign in.", create: "Create your account.", forgot: "Reset your password.", sent: "Check your email.",
-    newpw: "Choose a new password.", account: "Your account.", settings: "Settings.", "delete": "Delete your account?" };
+    newpw: "Choose a new password.", account: "Your account.", settings: "Settings.", setup: "Set up your profile.", "delete": "Delete your account?" };
   // the line under each form, until a message takes its place
   var HELP = { signin: "", create: "At least 8 characters.", forgot: "We email you a link to choose a new one.", sent: "", newpw: "At least 8 characters.", "delete": "" };
   var WHY = { signup: "Open it to confirm your address.", recovery: "Open it to choose a new password." };
@@ -67,7 +67,7 @@
     title.textContent = TITLES[view]; document.title = TITLES[view].replace(/[.?]$/, "") + ": Andra Markets";
     del.hidden = true; html.classList.add("acct-ready");  // Delete my account is a row of Settings, Sign-in
     // Settings has the most on it: its horizon sits lower, at the foot of the page (assets/horizon.js)
-    var low = view === "settings";
+    var low = view === "settings" || view === "setup";
     if (low !== html.classList.contains("acct-low")) { html.classList.toggle("acct-low", low); scrollTo(0, 0); if (window.AndraHorizon) window.AndraHorizon.draw(); }
     if (focus) { var f = root.querySelector('[data-view="' + view + '"] input'); (f || title).focus(); }
   }
@@ -92,7 +92,7 @@
   // to the public bucket "avatars" under the reader's own file name on Save.
   var V = root.querySelector('[data-view="settings"]'), P = null;
   if (V) P = { form: V.querySelector('[data-form="profile"]'), av: V.querySelector("[data-av]"), meta: V.querySelector("[data-meta]"), no: V.querySelector('[data-act="nophoto"]'),
-    file: V.querySelector("[data-file]"), back: V.querySelector("[data-back]"), parts: V.querySelector("[data-parts]"), mine: null, blob: undefined, url: "", setup: false, part: "profile" };
+    file: V.querySelector("[data-file]"), back: V.querySelector("[data-back]"), parts: V.querySelector("[data-parts]"), mine: null, blob: undefined, url: "", part: "profile" };
   var DIV = ["", "Andra", "Gallop", "Canter", "Trot", "Walk"], PUBLIC = "Public: anyone in the forum can see your photo, name and what you write here.";
   var AIM = ["", "investment banking", "sales and trading", "asset management and research", "quant", "hedge funds"];
   var STAGE = ["", "Student", "Intern", "Analyst or associate", "Changing career", "Here for the markets"];
@@ -102,7 +102,7 @@
     shape: "A name is 3 to 20 letters, numbers, dots or underscores.", taken: "That name is taken. Try another." };
   function rpc(name, args, s) { return ask("/rest/v1/rpc/" + name, args || {}, s.access_token); }
   function fld(n) { return P.form.elements[n]; }
-  function say(part, text) { var n = V.querySelector('[data-note="' + part + '"]'); if (n) n.textContent = text; }
+  function say(part, text) { var n = root.querySelector('[data-note="' + part + '"]'); if (n) n.textContent = text; }
   function photoSrc() {
     return P.blob ? P.url : P.blob === undefined && P.mine && typeof P.mine.p === "string" && /^[0-9a-f-]{36}\.jpg\?v=\d{1,12}$/.test(P.mine.p) ? API + "/storage/v1/object/public/avatars/" + P.mine.p : "";
   }
@@ -154,16 +154,15 @@
     [].forEach.call(V.querySelectorAll("[data-part-view]"), function (s) { s.hidden = s.getAttribute("data-part-view") !== name; });
     if (name === "profile") paint();
   }
-  // setup: a reader who has just signed in and has no public name yet sees the Profile alone, to fill in or leave
-  function settings(setup) {
-    P.setup = !!setup; P.blob = undefined; P.parts.hidden = P.setup; P.back.textContent = P.setup ? "Not now" : "Back to your account";
+  function settings() {
+    P.blob = undefined;
     ["profile", "signin", "privacy", "data"].forEach(function (k) { say(k, k === "profile" ? PUBLIC : ""); });
     [].forEach.call(V.querySelectorAll("[data-open]"), function (b) { opened(b, false); });
     var s0 = load(); [].forEach.call(V.querySelectorAll("[data-email]"), function (e) { e.textContent = s0 ? s0.email : ""; });
     part("profile"); V.classList.add("is-loading");
     return fresh().then(function (s) {
       return rpc("profile_mine", {}, s).then(function (a) {
-        show("settings", false); title.textContent = P.setup ? "Set up your profile." : TITLES.settings; title.focus();
+        show("settings", false); title.textContent = TITLES.settings; title.focus();
         V.classList.remove("is-loading");
         if (!a.ok || !a.j || !a.j.file) { P.mine = null; say("profile", a.status === 404 ? "Profiles are not open yet." : fail(a, "We could not open your settings. Try again.")); return; }
         fill(a.j);
@@ -177,7 +176,81 @@
     rpc("profile_mine", {}, s).then(function (a) {
       if (!a.ok || !a.j || !a.j.file || a.j.handle) return;
       try { localStorage.setItem(KEY2, "1"); } catch (e) { /* private mode */ }
-      if (!root.querySelector('[data-view="account"]').hidden) settings(true);
+      if (!root.querySelector('[data-view="account"]').hidden) setup(a.j);
+    });
+  }
+  // Setting up, step by step (owner-approved mock, 9 Dec 2026: docs/proposals/account-setup.html): four questions
+  // and a last screen. Each step is kept as it is left with Continue; Skip leaves it as it was.
+  var U = root.querySelector('[data-view="setup"]'), UT = ["", "Choose your name.", "Where are you now?", "What are you aiming for?", "Say something about you.", "You are set."], un = 1;
+  function uf(k) { return U.querySelector('[data-up-f="' + k + '"]'); }
+  function ub(k) { return U.querySelector('[data-up="' + k + '"]'); }
+  function upick(k) { var b = U.querySelector('[data-pick="' + k + '"] [aria-pressed="true"]'); return b ? +b.getAttribute("data-val") : 0; }
+  function upaint() {
+    var src = photoSrc(), name = uf("handle").value.trim(), letter = (name.replace(/^[^A-Za-z0-9]+/, "").charAt(0) || "?").toUpperCase(), m = P.mine || {};
+    [].forEach.call(U.querySelectorAll("[data-up-av]"), function (el) {
+      el.textContent = ""; if (src) { var i = new Image(); i.alt = ""; i.src = src; el.appendChild(i); } else el.textContent = letter;
+    });
+    U.querySelector('[data-up-n="headline"]').textContent = uf("headline").value.length + " / 80";
+    U.querySelector('[data-up-n="bio"]').textContent = uf("bio").value.length + " / 500";
+    var b = uf("bio"); b.style.height = "auto"; b.style.height = b.scrollHeight + "px";
+    var see = function (k, t) { U.querySelector('[data-up-see="' + k + '"]').textContent = t; };
+    see("name", m.handle || name); see("meta", (DIV[m.d] || "Walk") + " · " + since(m)); see("hl", m.hl || "");
+    see("at", place(m.org || "", m.city || "", m.stage || 0, m.aim || 0)); see("bio", m.bio || "");
+  }
+  function ustep(n) {
+    un = n; title.textContent = UT[n]; say("setup", "");
+    [].forEach.call(U.querySelectorAll("[data-step]"), function (x) { x.hidden = +x.getAttribute("data-step") !== n; });
+    U.querySelector("[data-bar]").style.setProperty("--at", (n < 5 ? n * 25 - 12.5 : 100) + "%");
+    U.querySelector("[data-count-step]").textContent = n < 5 ? "Step " + n + " of 4" : "Done";
+    ub("back").style.visibility = n > 1 && n < 5 ? "visible" : "hidden";
+    ub("skip").textContent = n === 1 ? "Not now" : n < 5 ? "Skip" : "Your account";
+    U.querySelector("[data-up-go]").textContent = n < 4 ? "Continue" : n === 4 ? "Finish" : "Open the forum";
+    upaint(); scrollTo(0, 0); title.focus();
+  }
+  function setup(m) {
+    P.mine = m; P.blob = undefined;
+    ["handle", "org", "city", "headline", "bio"].forEach(function (k) { uf(k).value = m[k === "headline" ? "hl" : k] || ""; });
+    uf("linkedin").value = (m.ln || "").replace(/^https:\/\/www\./, "");
+    ["stage", "aim"].forEach(function (k) { [].forEach.call(U.querySelector('[data-pick="' + k + '"]').children, function (b) { b.setAttribute("aria-pressed", +b.getAttribute("data-val") === (m[k] || 0)); }); });
+    show("setup", false); ustep(1);
+  }
+  // what a step keeps, then the next one
+  function ukeep() {
+    var go = ub("go"), n = un, stop = function (text, at) { go.disabled = false; say("setup", text); if (at) at.focus(); };
+    if (n === 5) { location.href = "../forum/"; return; }
+    var name = uf("handle").value.trim();
+    if (n === 1 && !name) return stop("Choose a public name first.", uf("handle"));
+    go.disabled = true; say("setup", "");
+    var p = n === 2 ? { org: uf("org").value, city: uf("city").value, stage: upick("stage") } : n === 3 ? { aim: upick("aim") } :
+      n === 4 ? { headline: uf("headline").value, bio: uf("bio").value, linkedin: uf("linkedin").value.trim() } : null;
+    fresh().then(function (s) {
+      var first = n !== 1 || name === P.mine.handle ? Promise.resolve({ ok: true, j: { ok: true } }) : rpc("league_set_handle", { h: name }, s);
+      return first.then(function (a) {
+        if (!a.ok || !a.j.ok) return stop(PWHY[a.j && a.j.error] || fail(a, "That name did not work. Try another."), uf("handle"));
+        if (n === 1) P.mine.handle = name;
+        var sent = n === 1 && P.blob ? storage("POST", s, P.blob) : Promise.resolve(true);
+        return sent.then(function (ok) {
+          if (!ok) return stop("The photo could not be sent. Try again.");
+          if (n === 1) p = P.blob ? { photo: true } : null;
+          return (p ? rpc("profile_save", { p: p }, s) : Promise.resolve({ ok: true, j: Object.assign({ ok: true }, P.mine) })).then(function (b) {
+            if (!b.ok || !b.j.ok) return stop(PWHY[b.j && b.j.error] || fail(b, "That did not work. Try again."), b.j && b.j.error === "linkedin" ? uf("linkedin") : null);
+            P.mine = b.j; P.blob = undefined; go.disabled = false; ustep(n + 1);
+          });
+        });
+      });
+    }, function () { signedOut(); });
+  }
+  if (U) {
+    U.addEventListener("input", function () { say("setup", ""); upaint(); });
+    U.addEventListener("keydown", function (e) { if (e.key === "Enter" && e.target.tagName === "INPUT") { e.preventDefault(); ukeep(); } });
+    U.addEventListener("click", function (e) {
+      var b = e.target.closest("button"); if (!b) return;
+      if (b.parentNode.hasAttribute("data-pick")) { var was = b.getAttribute("aria-pressed") === "true"; [].forEach.call(b.parentNode.children, function (x) { x.setAttribute("aria-pressed", x === b && !was); }); return; }
+      var k = b.getAttribute("data-up");
+      if (k === "photo") { P.file.click(); }
+      else if (k === "go") ukeep();
+      else if (k === "back") ustep(un - 1);
+      else if (k === "skip") { if (un === 1 || un === 5) { var s = load(); if (s) account(s, true); else signedOut(); } else ustep(un + 1); }
     });
   }
   // the photo as it will be kept: the middle square of the picture, 256px, JPEG
@@ -219,7 +292,6 @@
           return rpc("profile_save", { p: p }, s).then(function (b) {
             if (!b.ok || !b.j.ok) { stop(PWHY[b.j && b.j.error] || fail(b, "That did not work. Try again.")); if (b.j && b.j.error === "linkedin") fld("linkedin").focus(); return; }
             P.blob = undefined; fill(b.j);
-            if (P.setup) { P.setup = false; account(s, true); return; }
             stop("Saved.");
           });
         });
@@ -263,8 +335,10 @@
       var f = P.file.files[0]; P.file.value = ""; if (!f) return;
       square(f).then(function (b) {
         if (P.url) URL.revokeObjectURL(P.url);
-        P.blob = b; P.url = URL.createObjectURL(b); paint(); say("profile", "Save to keep the new photo.");
-      }, function () { say("profile", "That file is not a picture we can read. Try a JPEG or a PNG."); });
+        P.blob = b; P.url = URL.createObjectURL(b);
+        if (U && !U.hidden) return upaint();
+        paint(); say("profile", "Save to keep the new photo.");
+      }, function () { say(U && !U.hidden ? "setup" : "profile", "That file is not a picture we can read. Try a JPEG or a PNG."); });
     });
     V.addEventListener("click", function (e) {
       var b = e.target.closest("button"); if (!b) return;
