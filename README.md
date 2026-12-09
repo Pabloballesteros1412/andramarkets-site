@@ -585,7 +585,8 @@ from `auth.users`).
 Supabase project, by **`docs/forum.sql`**: five `forum_*` tables with row
 level security on and no policy, and the functions the page calls
 (`forum_feed`, `forum_post`, `forum_react`, `forum_report`, `forum_delete`,
-`forum_shut_out`, `forum_person`, `forum_reported`, and `forum_chart`, which
+`forum_shut_out`, `forum_person`, `forum_reported`, the profiles' `profile_mine`,
+`profile_save` and `profile_clear`, and `forum_chart`, which
 checks a chart from the chart maker, `assets/forum-chart.js`, before
 `forum_post` keeps it). It needs the leagues'
 tables (`docs/leagues.sql`): readers write under their Leagues public name, and
@@ -593,6 +594,16 @@ the forum's administrators are the rows of `league_admins`. **Until
 `docs/forum.sql` has been run in the SQL Editor the page says "The forum is not
 open yet."** It can be run again after a change. It was run in the project on
 6 Dec 2026 (with charts).
+
+Profiles (9 Dec 2026): the same file makes the table `profiles` (a description
+of up to 500 characters, a linkedin.com/in/ address, and when the photo was last
+changed) and the public Storage bucket `avatars` (JPEG, 150 KB at most), where a
+reader may write one file only, `<their id>.jpg`. The forum shows the photo
+beside a reader's messages and on their card; its Content Security Policy opens
+images to that bucket alone. **`docs/forum.sql` has to be run again in the SQL
+Editor for this**; until then the forum works as before, with initials in place
+of photos. Deleting an account removes the profile's row; the photo's file has
+to be removed by the page before it deletes the account.
 
 There is no Realtime connection: the page asks `forum_feed` every 3 seconds
 while it is open and visible (every 20 when hidden), and the answer is a few

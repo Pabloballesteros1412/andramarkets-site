@@ -3586,7 +3586,7 @@ def forum_page(sim=None, risk=None, notes=()):
       <div data-f="reportsBox" hidden><h2>Reported</h2><ul class="fm-reports" data-f="reports"></ul></div>
     </aside>
   </div>
-  <dialog class="fm-person" data-f="person" aria-labelledby="fm-ph"><h2 id="fm-ph" data-f="ph"></h2><p data-f="pd"></p><dl data-f="pf"></dl><div class="fm-person__links" data-f="pl2"></div></dialog>
+  <dialog class="fm-person" data-f="person" aria-labelledby="fm-ph"><div class="fm-who"><span class="fm-av" data-f="pa" aria-hidden="true"></span><div><h2 id="fm-ph" data-f="ph"></h2><p data-f="pd"></p></div></div><p class="fm-bio" data-f="pb" hidden></p><a class="fm-ln" data-f="pn" target="_blank" rel="noopener nofollow ugc" hidden>LinkedIn →</a><dl data-f="pf"></dl><div class="fm-person__links" data-f="pl2"></div></dialog>
   <noscript><p class="fm-sys">The forum needs JavaScript.</p></noscript>
   <script type="application/json" id="fm-config">{config}</script>
 </main>"""
@@ -8300,6 +8300,9 @@ def csp_policy(page_html):
     accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
     # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
+    # Profile photos (owner, 9 Dec 2026): the forum shows them from the project's public bucket "avatars", and
+    # nothing else of that host is opened to images.
+    photos = f" {SUPABASE_URL}/storage/v1/object/public/avatars/" if "assets/forum.js" in page_html else ""
     maps = sorted(set(re.findall(r"https://[a-z0-9.-]+", html.unescape(m.group(1))))
                   | {"https://gibs.earthdata.nasa.gov"}) if (m := re.search(r'<meta name="hf-tiles" content="([^"]*)">', page_html)) else []
     return "; ".join([
@@ -8308,7 +8311,7 @@ def csp_policy(page_html):
         " ".join(["script-src 'self'"] + ([BEACON_SRC] if counted else []) + ([GA_SCRIPT] if measured else [])
                  + ([TV_SCRIPTS] if live else []) + inline_hashes(page_html)),
         "style-src 'self' 'unsafe-inline'",
-        "img-src 'self' data: blob:" + (f" {GA_REPORT}" if measured else "") + "".join(f" {h}" for h in maps),
+        "img-src 'self' data: blob:" + (f" {GA_REPORT}" if measured else "") + photos + "".join(f" {h}" for h in maps),
         "font-src 'self'",
         "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "") + (f" {GA_REPORT}" if measured else "") + accounts + feeds
         + "".join(f" {h}" for h in maps),

@@ -75,6 +75,46 @@ create trigger forum_reactions_bump after insert or update or delete on public.f
 drop trigger if exists forum_shut_bump on public.forum_shut;
 create trigger forum_shut_bump after insert or update or delete on public.forum_shut for each statement execute function public.forum_bump();
 
+-- Profiles (owner, 9 Dec 2026: docs/proposals/account-profile.html): a photo, a description and a link to
+-- LinkedIn, shown beside a reader's messages and on their card. The photo itself is a file of the public
+-- Storage bucket "avatars", named after the reader (<their id>.jpg, which only they may write); photo is the
+-- moment it was last changed, so a new photo has a new address, or null when there is none.
+create table if not exists public.profiles (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  bio text not null default '' check (char_length(bio) <= 500),
+  linkedin text check (linkedin is null or linkedin ~ '^https://www\.linkedin\.com/in/[A-Za-z0-9%_-]{3,100}$'),
+  photo bigint,
+  updated_at timestamptz not null default now()
+);
+alter table public.profiles enable row level security;
+revoke all on public.profiles from anon, authenticated;
+drop trigger if exists profiles_bump on public.profiles;
+create trigger profiles_bump after insert or update or delete on public.profiles for each statement execute function public.forum_bump();
+
+-- The photos: 256px squares made in the reader's browser, 150 KB at most, JPEG only.
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+  values ('avatars', 'avatars', true, 153600, array['image/jpeg'])
+  on conflict (id) do update set public = true, file_size_limit = 153600, allowed_mime_types = array['image/jpeg'];
+drop policy if exists "avatars: read your own" on storage.objects;
+create policy "avatars: read your own" on storage.objects for select to authenticated
+  using (bucket_id = 'avatars' and name = (select auth.uid())::text || '.jpg');
+drop policy if exists "avatars: add your own" on storage.objects;
+create policy "avatars: add your own" on storage.objects for insert to authenticated
+  with check (bucket_id = 'avatars' and name = (select auth.uid())::text || '.jpg');
+drop policy if exists "avatars: change your own" on storage.objects;
+create policy "avatars: change your own" on storage.objects for update to authenticated
+  using (bucket_id = 'avatars' and name = (select auth.uid())::text || '.jpg')
+  with check (bucket_id = 'avatars' and name = (select auth.uid())::text || '.jpg');
+drop policy if exists "avatars: remove your own" on storage.objects;
+create policy "avatars: remove your own" on storage.objects for delete to authenticated
+  using (bucket_id = 'avatars' and name = (select auth.uid())::text || '.jpg');
+
+-- Where a reader's photo is, inside the bucket, or null: "<id>.jpg?v=<when it was changed>".
+create or replace function public.forum_photo(who uuid) returns text
+language sql stable security definer set search_path = '' as $$
+  select who::text || '.jpg?v=' || f.photo from public.profiles f where f.user_id = who and f.photo is not null
+$$;
+
 -- A message as the page draws it.
 create or replace function public.forum_json(m public.forum_messages, me uuid) returns jsonb
 language sql stable security definer set search_path = '' as $$
@@ -83,6 +123,7 @@ language sql stable security definer set search_path = '' as $$
     'at', m.created_at,
     'h', coalesce(p.handle, 'someone'),
     'd', p.division,
+    'p', public.forum_photo(m.user_id),
     'staff', exists (select 1 from public.league_admins a where a.user_id = m.user_id),
     'own', m.user_id = me,
     'x', m.deleted_at is not null,
@@ -109,7 +150,7 @@ begin
     insert into public.forum_seen (user_id, at) values (uid, now()) on conflict (user_id) do update set at = excluded.at;
   end if;
   select r.rev into cur from public.forum_rev r where r.id = 1;
-  select coalesce(jsonb_agg(jsonb_build_object('h', p.handle, 'd', p.division) order by s.at desc), '[]'::jsonb) into here
+  select coalesce(jsonb_agg(jsonb_build_object('h', p.handle, 'd', p.division, 'p', public.forum_photo(p.user_id)) order by s.at desc), '[]'::jsonb) into here
     from public.forum_seen s join public.league_players p on p.user_id = s.user_id
     where s.at > now() - interval '45 seconds' and not exists (select 1 from public.forum_shut f where f.user_id = s.user_id);
   -- 0 is the page's first ask: it always gets the room, even before the first message (the counter is still 0)
@@ -119,7 +160,7 @@ begin
   select coalesce(jsonb_agg(public.forum_json(m, uid) order by m.id), '[]'::jsonb) into msgs
     from (select * from public.forum_messages x where before is null or x.id < before order by x.id desc limit 80) m;
   if uid is not null then
-    select jsonb_build_object('handle', p.handle, 'd', p.division,
+    select jsonb_build_object('handle', p.handle, 'd', p.division, 'p', public.forum_photo(uid),
              'admin', exists (select 1 from public.league_admins a where a.user_id = uid),
              'shut', exists (select 1 from public.forum_shut f where f.user_id = uid))
       into me from (select 1) one left join public.league_players p on p.user_id = uid;
@@ -251,16 +292,74 @@ begin
   return jsonb_build_object('ok', true);
 end $$;
 
--- A reader's card: their public name, division, when they joined and how much they have said.
+-- A reader's card: their public name, photo, description, LinkedIn, division, when they joined and how much
+-- they have said.
 create or replace function public.forum_person(h text) returns jsonb
 language sql stable security definer set search_path = '' as $$
   select jsonb_build_object('h', p.handle, 'd', p.division, 'since', p.created_at::date,
+    'p', public.forum_photo(p.user_id),
+    'bio', (select f.bio from public.profiles f where f.user_id = p.user_id),
+    'ln', (select f.linkedin from public.profiles f where f.user_id = p.user_id),
     'msgs', (select count(*) from public.forum_messages m where m.user_id = p.user_id and m.deleted_at is null),
     'rx', (select count(*) from public.forum_reactions r join public.forum_messages m on m.id = r.message_id where m.user_id = p.user_id),
     'staff', exists (select 1 from public.league_admins a where a.user_id = p.user_id),
     'shut', exists (select 1 from public.forum_shut f where f.user_id = p.user_id))
   from public.league_players p where p.handle_key = lower(btrim(h)) and not p.bot
 $$;
+
+-- The reader's own profile, for account/: {handle, d, bio, ln, p, file}. file is the name their photo must be
+-- sent to the bucket under.
+create or replace function public.profile_mine() returns jsonb
+language sql stable security definer set search_path = '' as $$
+  select jsonb_build_object('handle', p.handle, 'd', p.division, 'since', p.created_at::date, 'bio', coalesce(f.bio, ''), 'ln', f.linkedin,
+    'p', public.forum_photo(auth.uid()), 'file', auth.uid()::text || '.jpg')
+  from (select 1) one left join public.league_players p on p.user_id = auth.uid()
+    left join public.profiles f on f.user_id = auth.uid()
+  where auth.uid() is not null
+$$;
+
+-- Save it. bio: up to 500 characters of plain text. linkedin: a linkedin.com/in/ address, however it was typed
+-- (with or without https, www or a country), kept in one form; '' removes it. photo: true after sending a new
+-- photo to the bucket, false to show none, null to leave it as it is.
+create or replace function public.profile_save(bio text, linkedin text, photo boolean default null) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare uid uuid := auth.uid(); b text := btrim(regexp_replace(coalesce(bio, ''), E'\\n{3,}', E'\n\n', 'g'));
+        l text := btrim(coalesce(linkedin, '')); slug text; ph bigint;
+begin
+  if uid is null then return jsonb_build_object('error', 'signin'); end if;
+  if exists (select 1 from public.forum_shut f where f.user_id = uid) then return jsonb_build_object('error', 'shut'); end if;
+  if char_length(b) > 500 then return jsonb_build_object('error', 'long'); end if;
+  if l = '' then l := null;
+  else
+    slug := substring(l from '^(?:https?://)?(?:[a-z]{2,3}\.)?linkedin\.com/in/([A-Za-z0-9%_-]{3,100})/?(?:\?.*)?$');
+    if slug is null then return jsonb_build_object('error', 'linkedin'); end if;
+    l := 'https://www.linkedin.com/in/' || slug;
+  end if;
+  select f.photo into ph from public.profiles f where f.user_id = uid;
+  if photo is false then ph := null;
+  elsif photo then
+    if not exists (select 1 from storage.objects o where o.bucket_id = 'avatars' and o.name = uid::text || '.jpg') then
+      return jsonb_build_object('error', 'photo');
+    end if;
+    ph := floor(extract(epoch from now()))::bigint;
+  end if;
+  insert into public.profiles (user_id, bio, linkedin, photo, updated_at) values (uid, b, l, ph, now())
+    on conflict (user_id) do update set bio = excluded.bio, linkedin = excluded.linkedin, photo = excluded.photo, updated_at = now();
+  return jsonb_build_object('ok', true, 'bio', b, 'ln', l, 'p', public.forum_photo(uid));
+end $$;
+
+-- Take a reader's photo, description and link off the forum (administrators only). The file stays in the
+-- bucket, unshown, until its owner replaces or removes it.
+create or replace function public.profile_clear(h text) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare who uuid;
+begin
+  if not exists (select 1 from public.league_admins a where a.user_id = auth.uid()) then return jsonb_build_object('error', 'admin'); end if;
+  select p.user_id into who from public.league_players p where p.handle_key = lower(btrim(h)) and not p.bot;
+  if who is null then return jsonb_build_object('error', 'none'); end if;
+  update public.profiles f set bio = '', linkedin = null, photo = null, updated_at = now() where f.user_id = who;
+  return jsonb_build_object('ok', true);
+end $$;
 
 -- What has been reported and not deleted, newest first (administrators only).
 create or replace function public.forum_reported() returns jsonb
@@ -272,7 +371,9 @@ language sql stable security definer set search_path = '' as $$
     group by m.id) s
 $$;
 
-revoke execute on function public.forum_bump(), public.forum_json(public.forum_messages, uuid), public.forum_chart(jsonb) from public, anon, authenticated;
+revoke execute on function public.forum_bump(), public.forum_json(public.forum_messages, uuid), public.forum_chart(jsonb), public.forum_photo(uuid) from public, anon, authenticated;
+grant execute on function public.profile_mine(), public.profile_save(text, text, boolean), public.profile_clear(text) to authenticated;
+revoke execute on function public.profile_mine(), public.profile_save(text, text, boolean), public.profile_clear(text) from public, anon;
 grant execute on function public.forum_feed(bigint, bigint), public.forum_person(text) to anon, authenticated;
 grant execute on function public.forum_post(text, bigint, text, jsonb), public.forum_react(bigint, text), public.forum_report(bigint),
   public.forum_delete(bigint), public.forum_shut_out(text, boolean), public.forum_reported() to authenticated;
