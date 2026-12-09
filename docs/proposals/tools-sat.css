@@ -1,8 +1,7 @@
 /* Proposal, 9 Dec 2026: Tools, Mars rising from the bottom left corner and the sections either side. Mock only: three.js 0.170 and the Mars map (Solar System Scope, CC BY 4.0) are not in the repository yet, so it runs only where both are served under /_s/. */
 .ts{position:relative}.ts .page__title{text-align:center;margin:0}
-.ts__stage{margin:8px calc(50% - 50vw) 0}
-.ts__sat{display:block;width:min(100%,560px);height:auto;margin:0 auto;mix-blend-mode:screen}
-.ts__gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ts__stage{position:relative;height:min(84vw,380px);margin:8px calc(50% - 50vw) 0}
+.ts__gl{position:absolute;inset:0;width:100%;height:100%;display:block;filter:grayscale(.8)}
 .ts__nav{display:grid;gap:40px;text-align:center}
 .ts .ts__name{display:block;font-size:2rem;font-weight:700!important;letter-spacing:-.035em;line-height:1.1;color:var(--ink-head,#c9cccd);text-decoration:none}
 .ts__sub{margin:6px 0 18px;font-size:.875rem;color:var(--ink-3)}
@@ -12,8 +11,7 @@
 @media (min-width:900px){
  .ts{height:clamp(640px,calc(100vh - 150px),920px)}
  /* the stage is wider and taller than the satellite, so no part of it meets the canvas's edge */
- .ts__stage{position:absolute;left:38%;right:24%;top:84px;margin:0;display:flex;justify-content:center}
- .ts__sat{width:min(100%,480px)}
+ .ts__stage{position:absolute;left:30%;right:22%;top:70px;height:560px;margin:0}
  .ts__nav{position:absolute;left:max(0px,calc(50% - 664px));right:max(0px,calc(50% - 664px));top:84px;bottom:0;display:flex;align-items:flex-start;padding-top:36px;justify-content:space-between;pointer-events:none;text-align:left}
  .ts__col{pointer-events:auto;width:21%}.ts__col--l{text-align:right}
  .ts__col ul{margin-bottom:14px}.ts__col li a{padding:4px 0}
