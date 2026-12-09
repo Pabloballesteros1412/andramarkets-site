@@ -97,7 +97,7 @@
     ".cks__row{display:flex;margin-top:30px}" +
     // the screen stands on the space alone: the page under it is put away while it is open
     "html.ck-open,html.ck-open body{overflow:hidden}html.ck-open body>:not(.cks):not(.space){visibility:hidden}" +
-    "@media(max-width:700px){.ck{padding-bottom:20px}.ck div{gap:8px 28px;flex-wrap:wrap}.cks{padding-top:84px}.cks li{flex-direction:column;gap:6px}}" +
+    "@media(max-width:700px){.ck{gap:4px;padding:36px 20px max(12px,env(safe-area-inset-bottom));background:linear-gradient(to top,#000 calc(100% - 24px),rgba(0,0,0,0))}.ck p{font-size:.875rem;line-height:1.4}.ck div{width:100%;gap:0 24px;justify-content:space-between}.ck__go{gap:10px}.ck__go svg{width:28px}.ck__quiet{font-size:.9375rem}.cks{padding-top:84px}.cks li{flex-direction:column;gap:6px}}" +
     "@media(prefers-reduced-motion:reduce){.ck{animation:none}.ck__go svg{transition:none}}";
   document.head.appendChild(style);
 
