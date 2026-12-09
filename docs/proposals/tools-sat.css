@@ -1,6 +1,6 @@
-/* Proposal, 9 Dec 2026: Tools, a real satellite in the middle and the tools either side. Mock only. */ The model is NASA's Hubble.glb (assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/h/Hubble.glb, 11 MB) and three.js 0.170; neither is in the repository yet, so the mock runs only where both are served under /_s/.
+/* Proposal, 9 Dec 2026: Tools, Mars rising from the bottom left corner and the sections either side. Mock only: three.js 0.170 and the Mars map (Solar System Scope, CC BY 4.0) are not in the repository yet, so it runs only where both are served under /_s/. */
 .ts{position:relative}.ts .page__title{text-align:center;margin:0}
-.ts__stage{position:relative;height:max(420px,calc(100svh - 215px));margin:0 calc(50% - 50vw)}
+.ts__stage{height:36px}
 .ts__gl{position:absolute;inset:0;width:100%;height:100%;display:block}
 .ts__nav{display:grid;gap:40px;text-align:center}
 .ts .ts__name{display:block;font-size:2rem;font-weight:700!important;letter-spacing:-.035em;line-height:1.1;color:var(--ink-head,#c9cccd);text-decoration:none}
