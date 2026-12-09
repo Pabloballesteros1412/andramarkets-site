@@ -24,19 +24,30 @@ html.signed:not(.acct-ready) .acct{visibility:hidden}
 .acct-links a{font-size:1.0625rem;font-weight:300;color:var(--ink-2);transition:color .3s}
 .acct-links a:hover{color:var(--ink)}
 .acct-row--top{margin-top:4px}.acct-row--top .acct-quiet{padding:6px 0;text-decoration:underline 1px rgba(242,243,243,.26);text-underline-offset:.3em}
-/* "Your profile." (owner-approved mock, 9 Dec 2026: docs/proposals/account-profile.html, 3A): the reader's card as
-   the forum shows it, written in place. The one screen set from the left, in a 27rem column, and the one whose
-   horizon sits lower (html.acct-low, assets/horizon.js) */
-.acct-prof{width:min(100%,27rem);margin:clamp(24px,4.5vh,44px) auto 0;text-align:left}
+/* "Settings." (owner-approved mock, 9 Dec 2026: docs/proposals/account-settings.html): four parts chosen by words
+   under the headline (Profile, Sign-in, Privacy, Your data). The one screen set from the left and the one that may
+   be taller than the window: its horizon is drawn low and lies at the foot of the page, under what the screen
+   holds (html.acct-low; assets/horizon.js). */
+html.acct-low body{position:relative}
+html.acct-low #scene{position:absolute;inset:auto 0 0;height:100svh}
+html.acct-low .sec--hero:has(.acct){align-items:flex-start;padding-block:clamp(96px,13vh,128px) 27svh}
+html.acct-low .sec--hero .acct{width:100%}
+.acct-parts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px clamp(20px,3vw,40px);margin-top:18px}
+.acct-parts button{padding:6px 0;border:0;border-bottom:1px solid transparent;background:none;color:var(--ink-2);font:300 1rem/1.5 var(--display);cursor:pointer;transition:color .3s}
+.acct-parts button:hover{color:var(--ink)}
+.acct-parts button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+/* Profile: the form at the left, how the others see it at the right */
+.acct-pc{width:min(100%,62rem);margin:clamp(22px,4vh,38px) auto 0;display:grid;grid-template-columns:minmax(0,1fr) 24rem;gap:clamp(36px,6vw,88px);align-items:start;text-align:left}
 .acct-who{display:flex;align-items:center;gap:18px}
 .acct-who>div{flex:1;min-width:0}
 .acct-pic{position:relative;flex:none;padding:0;border:0;border-radius:50%;background:none;color:var(--ink);cursor:pointer}
 .acct-pic::after{content:"Change";position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.62);font:400 .8125rem var(--display);letter-spacing:.04em;opacity:0;transition:opacity .2s}
 .acct-pic:hover::after,.acct-pic:focus-visible::after{opacity:1}
-.acct-pic:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
-.acct-av{display:grid;place-items:center;width:76px;height:76px;border-radius:50%;overflow:hidden;background:#141618;font-size:1.5rem;font-weight:600;color:var(--ink-2)}
+.acct-av{flex:none;display:grid;place-items:center;width:76px;height:76px;border-radius:50%;overflow:hidden;background:#141618;font-size:1.5rem;font-weight:600;line-height:1;color:var(--ink-2)}
 .acct-av img{display:block;width:100%;height:100%;object-fit:cover}
-.acct-f{display:block;width:100%;padding:6px 0 10px;border:0;border-bottom:1px solid rgba(242,243,243,.26);border-radius:0;background:none;color:var(--ink);font:300 1.0625rem/1.5 var(--display);outline:0;resize:none;transition:border-color .3s}
+.acct-f{display:block;width:100%;padding:6px 0 10px;border:0;border-bottom:1px solid rgba(242,243,243,.26);border-radius:0;background:none;color:var(--ink);font:300 1.0625rem/1.5 var(--display);outline:0;resize:none;appearance:none;transition:border-color .3s}
+select.acct-f{padding-right:20px;text-overflow:ellipsis;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23a3a8aa'/%3E%3C/svg%3E") right 2px center/10px no-repeat}
+select.acct-f option{background:#000;color:var(--ink)}
 .acct-f::placeholder{color:var(--ink-3);opacity:1}
 .acct-f:hover{border-bottom-color:var(--ink-2)}
 .acct-f:focus-visible{border-bottom-color:var(--ink)}
@@ -45,16 +56,60 @@ html.signed:not(.acct-ready) .acct{visibility:hidden}
 .acct-small button{padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;transition:color .3s}
 .acct-small button::before{content:"·";margin:0 .4em}
 .acct-small button:hover{color:var(--ink)}
-.acct-small button:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
-.acct-set{margin-top:22px}
+.acct-set{margin-top:16px}
+.acct-two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
 .acct-lab{display:block;margin-bottom:4px;font-size:.75rem;font-weight:400;letter-spacing:.02em;color:var(--ink-3)}
 .acct-lab b{float:right;font-weight:400;font-variant-numeric:tabular-nums}
-.acct-acts{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 20px;margin-top:28px}
-.acct .acct-acts .go{margin-top:0}
+.acct-acts{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;margin-top:26px}
+.acct .acct-acts .go,.acct .acct-open .go{margin-top:0}
 .acct-acts .acct-quiet{font-size:.9375rem}
-.acct-prof .acct-note{margin:12px 0 0;max-width:none}
-html.acct-low .sec--hero:has(.acct){padding-block:clamp(84px,12vh,120px) 22svh}
-@media(max-width:860px){html.acct-low .sec--hero:has(.acct){padding-block:84px 16svh}.acct-av{width:64px;height:64px}.acct-small button{display:block;margin-top:2px}.acct-small button::before{content:none}}
+.acct-pc .acct-note,.acct-rows .acct-note{margin:12px 0 0;max-width:none;min-height:1.3em}
+.acct-see h2{margin:0 0 10px;font-size:.75rem;font-weight:400;letter-spacing:.02em;color:var(--ink-3)}
+/* a message as the forum draws it (assets/forum.css): the one bubble on this page */
+.acct-m{position:relative;padding-left:46px;margin:0 0 24px}
+.acct-m .acct-av{position:absolute;left:0;top:0;width:36px;height:36px;font-size:.875rem}
+.acct-b{background:#141618;padding:7px 10px 7px 12px;border-radius:4px 14px 14px;font-weight:400;overflow-wrap:anywhere}
+.acct-b p{display:flex;gap:8px;align-items:baseline;margin:0 0 2px;font-size:.8125rem}
+.acct-b p b{font-weight:600;color:var(--ink-2)}.acct-b p span{font-size:.75rem;color:var(--ink-3)}
+.acct-time{float:right;margin:8px 0 -4px 12px;font-size:.6875rem;color:#9a9fa2}
+/* the card as the forum's dialog shows it, here without its frame, under a hairline */
+.acct-crd{border-top:1px solid rgba(242,243,243,.26);padding-top:18px}
+.acct-crd .acct-av{width:60px;height:60px;font-size:1.25rem}
+.acct-crd h3{margin:0;font-size:1.25rem;font-weight:700;letter-spacing:-.03em;overflow-wrap:anywhere}
+.acct-crd p{margin:0}
+.acct-crd .acct-who p{margin-top:1px;font-size:.8125rem;color:var(--ink-3)}
+.acct-crd__hl{padding-top:14px;font-size:.9375rem;font-weight:400}
+.acct-crd__at{padding-top:2px;font-size:.8125rem;color:var(--ink-3)}
+.acct-crd__bio{padding-top:10px;font-size:.875rem;line-height:1.55;color:var(--ink-2);white-space:pre-line;overflow-wrap:anywhere}
+.acct-crd__ln{padding-top:10px;font-size:.875rem;text-decoration:underline 1px rgba(242,243,243,.26);text-underline-offset:.22em}
+.acct-crd p:empty{display:none}
+.acct-crd dl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 0;padding:12px 0 0;border-top:1px solid rgba(242,243,243,.1)}
+.acct-crd dt{font-size:.6875rem;color:var(--ink-3)}.acct-crd dd{margin:0;font-size:1.125rem;font-weight:300;font-variant-numeric:tabular-nums}
+/* Sign-in, Privacy, Your data: ruled rows, the Cookies screen's pattern */
+.acct-rows{width:min(100%,44rem);margin:clamp(22px,4vh,38px) auto 0;text-align:left}
+.acct-rows ul{list-style:none;margin:0;padding:0}
+.acct-lede{margin:0 0 18px;max-width:36em;font-size:1.0625rem;font-weight:300;color:var(--ink-2)}
+.acct-rows li{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 28px;padding:16px 0;border-top:1px solid rgba(242,243,243,.1)}
+.acct-rows li:last-child{border-bottom:1px solid rgba(242,243,243,.1)}
+.acct-rows li>div:first-child{flex:1;min-width:14rem}
+.acct-rows li b{display:block;font-weight:400}
+.acct-rows li>div>span{display:block;margin-top:1px;font-size:.875rem;font-weight:300;color:var(--ink-2);overflow-wrap:anywhere}
+.acct-num{font-size:1.0625rem;font-weight:300;font-variant-numeric:tabular-nums}
+.acct-act{padding:4px 0;border:0;background:none;color:var(--ink);font:400 .9375rem/1.5 var(--display);text-decoration:underline 1px rgba(242,243,243,.26);text-underline-offset:.3em;cursor:pointer;transition:text-decoration-color .3s}
+.acct-act:hover{text-decoration-color:var(--ink)}
+.acct-act[disabled]{opacity:.5;cursor:default}
+.acct-sw{display:flex;gap:18px}
+.acct-sw button{padding:4px 0;border:0;border-bottom:1px solid transparent;background:none;color:var(--ink-3);font:400 .9375rem/1.5 var(--display);cursor:pointer;transition:color .3s}
+.acct-sw button:hover{color:var(--ink-2)}
+.acct-sw button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.acct-open{flex-basis:100%;display:grid;grid-template-columns:1fr 1fr auto;gap:0 24px;align-items:end;padding:2px 0 6px}
+.acct-open .go{padding-bottom:12px}
+.acct-open .acct-small{grid-column:1/-1;margin-top:10px}
+.acct-open .acct-small button::before{content:none}
+.acct-parts button:focus-visible,.acct-pic:focus-visible,.acct-small button:focus-visible,.acct-act:focus-visible,.acct-sw button:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+@media(max-width:960px){.acct-pc{grid-template-columns:minmax(0,1fr);width:min(100%,34rem)}}
+@media(max-width:860px){html.acct-low .sec--hero:has(.acct){padding-block:88px 26svh}}
+@media(max-width:640px){.acct-two,.acct-open{grid-template-columns:1fr}.acct-open .go{margin-top:18px!important}.acct-pc>form .acct-av{width:64px;height:64px}.acct-small button{display:block;margin-top:2px}.acct-small button::before{content:none}}
 /* quiet words under the action: the other ways from this screen */
 .acct-row{display:flex;flex-wrap:wrap;justify-content:center;gap:0 clamp(24px,4vw,48px);margin:10px 0 0}
 .acct-quiet{padding:10px 0;border:0;background:none;color:var(--ink-2);font:300 1rem/1.5 var(--display);cursor:pointer;transition:color .3s}

@@ -343,3 +343,7 @@ button.fm-av:hover { box-shadow: 0 0 0 1px var(--ink-2); }
   .fm-sitec { left: 8px; right: 8px; }
   .fm-sitec__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+/* the reader's card: their line and where they are, between the name and the description (Settings, Profile) */
+.fm-person .fm-hl { margin: 18px 0 0; font-size: 1rem; line-height: 1.4; color: var(--ink); overflow-wrap: anywhere; }
+.fm-person .fm-at { margin: 6px 0 0; font-size: 0.8125rem; line-height: 1.5; color: var(--ink-3, var(--ink-2)); overflow-wrap: anywhere; }
+.fm-person .fm-hl + .fm-bio, .fm-person .fm-at + .fm-bio { margin-top: 12px; }

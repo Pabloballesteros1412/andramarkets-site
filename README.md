@@ -586,7 +586,7 @@ Supabase project, by **`docs/forum.sql`**: five `forum_*` tables with row
 level security on and no policy, and the functions the page calls
 (`forum_feed`, `forum_post`, `forum_react`, `forum_report`, `forum_delete`,
 `forum_shut_out`, `forum_person`, `forum_reported`, the profiles' `profile_mine`,
-`profile_save` and `profile_clear`, and `forum_chart`, which
+`profile_save`, `profile_export` and `profile_clear`, and `forum_chart`, which
 checks a chart from the chart maker, `assets/forum-chart.js`, before
 `forum_post` keeps it). It needs the leagues'
 tables (`docs/leagues.sql`): readers write under their Leagues public name, and
@@ -595,18 +595,25 @@ the forum's administrators are the rows of `league_admins`. **Until
 open yet."** It can be run again after a change. It was run in the project on
 6 Dec 2026 (with charts).
 
-Profiles (9 Dec 2026): the same file makes the table `profiles` (a description
-of up to 500 characters, a linkedin.com/in/ address, and when the photo was last
-changed) and the public Storage bucket `avatars` (JPEG, 150 KB at most), where a
-reader may write one file only, `<their id>.jpg`. The forum shows the photo
-beside a reader's messages and on their card; its Content Security Policy opens
-images to that bucket alone. **`docs/forum.sql` has to be run again in the SQL
-Editor for this**; until then the forum works as before, with initials in place
-of photos, and "Your profile." on the account page says "Profiles are not open
-yet." A reader fills theirs in there (`assets/account.js`): the photo is cut to
-a 256px square JPEG in the browser and sent to the bucket on Save, then
-`profile_save` records it. Deleting an account removes the profile's row, and
-the page removes the photo's file first.
+Profiles and Settings (9 Dec 2026): the same file makes the table `profiles`
+(a headline, where the reader studies or works, a city, what they aim for and
+where they are, a description of up to 500 characters, a linkedin.com/in/
+address, when the photo was last changed, and five choices of Privacy) and the
+public Storage bucket `avatars` (JPEG, 150 KB at most), where a reader may write
+one file only, `<their id>.jpg`. The forum shows the photo beside a reader's
+messages and on their card; its Content Security Policy opens images to that
+bucket alone. **`docs/forum.sql` has to be run again in the SQL Editor for
+this**, after `docs/leagues.sql` and `docs/interviews.sql`; until then the forum
+works as before, with initials in place of photos, and "Settings." on the
+account page says "Profiles are not open yet." A reader fills theirs in there
+(`assets/account.js`): the photo is cut to a 256px square JPEG in the browser
+and sent to the bucket on Save, then `profile_save` (one JSON argument; only the
+keys sent change) records it. Privacy's words are kept as they are chosen;
+Sign-in changes the email address and the password through Supabase Auth, after
+checking the current password; Your data saves the answer of `profile_export` as
+a file. A reader who signs in with no public name yet is taken once to set up
+their profile (the browser remembers it under `andra-setup`). Deleting an
+account removes the profile's row, and the page removes the photo's file first.
 
 There is no Realtime connection: the page asks `forum_feed` every 3 seconds
 while it is open and visible (every 20 when hidden), and the answer is a few

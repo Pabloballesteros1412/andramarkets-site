@@ -3586,7 +3586,7 @@ def forum_page(sim=None, risk=None, notes=()):
       <div data-f="reportsBox" hidden><h2>Reported</h2><ul class="fm-reports" data-f="reports"></ul></div>
     </aside>
   </div>
-  <dialog class="fm-person" data-f="person" aria-labelledby="fm-ph"><div class="fm-who"><span class="fm-av" data-f="pa" aria-hidden="true"></span><div><h2 id="fm-ph" data-f="ph"></h2><p data-f="pd"></p></div></div><p class="fm-bio" data-f="pb" hidden></p><a class="fm-ln" data-f="pn" target="_blank" rel="noopener nofollow ugc" hidden>LinkedIn →</a><dl data-f="pf"></dl><div class="fm-person__links" data-f="pl2"></div></dialog>
+  <dialog class="fm-person" data-f="person" aria-labelledby="fm-ph"><div class="fm-who"><span class="fm-av" data-f="pa" aria-hidden="true"></span><div><h2 id="fm-ph" data-f="ph"></h2><p data-f="pd"></p></div></div><p class="fm-hl" data-f="phl" hidden></p><p class="fm-at" data-f="pat" hidden></p><p class="fm-bio" data-f="pb" hidden></p><a class="fm-ln" data-f="pn" target="_blank" rel="noopener nofollow ugc" hidden>LinkedIn →</a><dl data-f="pf"></dl><div class="fm-person__links" data-f="pl2"></div></dialog>
   <noscript><p class="fm-sys">The forum needs JavaScript.</p></noscript>
   <script type="application/json" id="fm-config">{config}</script>
 </main>"""
@@ -4681,8 +4681,9 @@ def account_page():
         ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
         ("Division test", "division-test/"), ("CV builder", "cv-builder/"), ("Forum", "forum/")))
     year = dt.datetime.now(dt.timezone.utc).year
-    # "Your profile." (owner-approved mock, 9 Dec 2026: docs/proposals/account-profile.html, 3A): the reader's card
-    # as the forum shows it, written in place; reached from "Edit your profile" under the address
+    # "Settings." (owner-approved mock, 9 Dec 2026: docs/proposals/account-settings.html): Profile, Sign-in, Privacy
+    # and Your data, reached from "Settings" under the address; a reader who signs in with no public name yet is
+    # taken to its Profile first ("Set up your profile.")
     return shell(
         title="Sign in: Andra Markets",
         desc="Sign in to your Andra Markets account, or create one.",
@@ -4721,21 +4722,61 @@ def account_page():
 <button class="go" type="submit">Save it{HOME_ARROW}</button></form>
 <p class="acct-note" role="status">At least 8 characters.</p></div>
 <div data-view="account" hidden><p class="acct-copy" data-email></p>
-<p class="acct-row acct-row--top"><button class="acct-quiet" type="button" data-go="profile">Edit your profile</button></p>
+<p class="acct-row acct-row--top"><button class="acct-quiet" type="button" data-go="settings">Settings</button></p>
 <p class="acct-division" data-division hidden><span>Your division</span> <a href="../division-test/"></a> <span data-division-pct></span></p>
 <ul class="acct-links">{things}</ul>
 <button class="go" type="button" data-act="out">Sign out{HOME_ARROW}</button></div>
-<div data-view="profile" hidden><form class="acct-prof" data-form="profile" novalidate>
+<div data-view="settings" hidden>
+<div class="acct-parts" role="group" aria-label="Settings" data-parts><button type="button" data-part="profile" aria-pressed="true">Profile</button><button type="button" data-part="signin" aria-pressed="false">Sign-in</button><button type="button" data-part="privacy" aria-pressed="false">Privacy</button><button type="button" data-part="data" aria-pressed="false">Your data</button></div>
+<section class="acct-pc" data-part-view="profile"><form data-form="profile" novalidate>
 <div class="acct-who"><button type="button" class="acct-pic" data-act="photo" aria-label="Change photo"><span class="acct-av" data-av></span></button>
 <div><input class="acct-f acct-name" name="handle" maxlength="20" placeholder="Public name" aria-label="Public name" autocomplete="off" autocapitalize="none" spellcheck="false">
 <p class="acct-small"><span data-meta></span><button type="button" data-act="nophoto" hidden>Remove photo</button></p></div></div>
 <input type="file" accept="image/jpeg,image/png,image/webp" data-file hidden>
-<div class="acct-set"><label class="acct-lab" for="acct-bio">About you <b data-count>0 / 500</b></label>
-<textarea class="acct-f" id="acct-bio" name="bio" rows="3" maxlength="500"></textarea></div>
-<div class="acct-set"><label class="acct-lab" for="acct-ln">LinkedIn</label>
-<input class="acct-f" id="acct-ln" name="linkedin" inputmode="url" placeholder="linkedin.com/in/your-name" autocomplete="off" autocapitalize="none" spellcheck="false"></div>
-<div class="acct-acts"><button class="go" type="submit">Save{HOME_ARROW}</button><button class="acct-quiet" type="button" data-go="account">Back to your account</button></div>
-<p class="acct-note" role="status">Public: anyone in the forum can see your photo, name and description.</p></form></div>
+<div class="acct-set"><label class="acct-lab" for="acct-hl">Headline <b data-count="headline">0 / 80</b></label><input class="acct-f" id="acct-hl" name="headline" maxlength="80" autocomplete="off"></div>
+<div class="acct-two"><div class="acct-set"><label class="acct-lab" for="acct-org">Studying or working at</label><input class="acct-f" id="acct-org" name="org" maxlength="60" autocomplete="organization"></div>
+<div class="acct-set"><label class="acct-lab" for="acct-city">Based in</label><input class="acct-f" id="acct-city" name="city" maxlength="60" autocomplete="address-level2"></div></div>
+<div class="acct-two"><div class="acct-set"><label class="acct-lab" for="acct-aim">Aiming for</label><select class="acct-f" id="acct-aim" name="aim"><option value="0">Not said</option><option value="1">Investment banking</option><option value="2">Sales and trading</option><option value="3">Asset management and research</option><option value="4">Quant</option><option value="5">Hedge funds</option></select></div>
+<div class="acct-set"><label class="acct-lab" for="acct-stage">Where you are</label><select class="acct-f" id="acct-stage" name="stage"><option value="0">Not said</option><option value="1">Student</option><option value="2">Intern</option><option value="3">Analyst or associate</option><option value="4">Changing career</option><option value="5">Here for the markets</option></select></div></div>
+<div class="acct-set"><label class="acct-lab" for="acct-bio">About you <b data-count="bio">0 / 500</b></label><textarea class="acct-f" id="acct-bio" name="bio" rows="3" maxlength="500"></textarea></div>
+<div class="acct-set"><label class="acct-lab" for="acct-ln">LinkedIn</label><input class="acct-f" id="acct-ln" name="linkedin" inputmode="url" placeholder="linkedin.com/in/your-name" autocomplete="off" autocapitalize="none" spellcheck="false"></div>
+<div class="acct-acts"><button class="go" type="submit">Save{HOME_ARROW}</button><button class="acct-quiet" type="button" data-go="account" data-back>Back to your account</button></div>
+<p class="acct-note" role="status" data-note="profile"></p></form>
+<div class="acct-see" aria-label="How others see you"><h2>In the forum</h2>
+<div class="acct-m"><span class="acct-av" data-see="av"></span><div class="acct-b"><p><b data-see="name"></b><span data-see="div"></span></p>Watch the two-year more than the ten-year.<span class="acct-time">16:20</span></div></div>
+<h2>Your card</h2>
+<div class="acct-crd"><div class="acct-who"><span class="acct-av" data-see="av2"></span><div><h3 data-see="name2"></h3><p data-see="meta"></p></div></div>
+<p class="acct-crd__hl" data-see="hl"></p><p class="acct-crd__at" data-see="at"></p><p class="acct-crd__bio" data-see="bio"></p><p class="acct-crd__ln" data-see="ln">LinkedIn →</p>
+<dl><div><dt>Messages</dt><dd data-see="msgs">0</dd></div><div><dt>Reactions</dt><dd data-see="rx">0</dd></div><div><dt>Division</dt><dd data-see="d">–</dd></div></dl></div></div></section>
+<section class="acct-rows" data-part-view="signin" hidden><ul>
+<li><div><b>Email</b><span data-email></span></div><button type="button" class="acct-act" data-open="email" aria-expanded="false">Change</button>
+<form class="acct-open" data-form="email" novalidate hidden><div><label class="acct-lab" for="acct-ne">New email</label><input class="acct-f" id="acct-ne" type="email" name="email" autocomplete="email" autocapitalize="none" spellcheck="false" required></div>
+<div><label class="acct-lab" for="acct-ep">Your password</label><input class="acct-f" id="acct-ep" type="password" name="password" autocomplete="current-password" required></div>
+<button class="go" type="submit">Send the link{HOME_ARROW}</button><p class="acct-small">We send a link to the new address. It replaces the old one once you open it.</p></form></li>
+<li><div><b>Password</b><span>Choose a new one. You stay signed in here.</span></div><button type="button" class="acct-act" data-open="password" aria-expanded="false">Change</button>
+<form class="acct-open" data-form="password" novalidate hidden><div><label class="acct-lab" for="acct-op">Your password</label><input class="acct-f" id="acct-op" type="password" name="password" autocomplete="current-password" required></div>
+<div><label class="acct-lab" for="acct-np">New password</label><input class="acct-f" id="acct-np" type="password" name="next" autocomplete="new-password" minlength="8" required></div>
+<button class="go" type="submit">Save it{HOME_ARROW}</button><p class="acct-small">At least 8 characters.</p></form></li>
+<li><div><b>Where you are signed in</b><span>This browser, and any other where you signed in.</span></div><button type="button" class="acct-act" data-act="outall">Sign out everywhere</button></li>
+<li><div><b>Sign out</b><span>Of this browser only.</span></div><button type="button" class="acct-act" data-act="out">Sign out</button></li>
+<li><div><b>Delete your account</b><span>The account, your profile and everything kept with it, for good.</span></div><button type="button" class="acct-act" data-go="delete">Delete</button></li>
+</ul><p class="acct-note" role="status" data-note="signin"></p></section>
+<section class="acct-rows" data-part-view="privacy" hidden><ul>
+<li><div><b>Who can see your card</b><span>Your photo and name always show beside your messages.</span></div><span class="acct-sw" role="group" data-key="signed"><button type="button" data-val="1" aria-pressed="false">Everyone</button><button type="button" data-val="0" aria-pressed="false">Signed-in readers</button></span></li>
+<li><div><b>Show me in Here now</b><span>Your name in the forum&rsquo;s list while you have it open.</span></div><span class="acct-sw" role="group" data-key="here"><button type="button" data-val="1" aria-pressed="false">On</button><button type="button" data-val="0" aria-pressed="false">Off</button></span></li>
+<li><div><b>League record on my card</b><span>The link to your division, scores and sessions.</span></div><span class="acct-sw" role="group" data-key="league"><button type="button" data-val="1" aria-pressed="false">On</button><button type="button" data-val="0" aria-pressed="false">Off</button></span></li>
+<li><div><b>Division test on my card</b><span data-dv>Take the test to have a result to show.</span></div><span class="acct-sw" role="group" data-key="division"><button type="button" data-val="1" aria-pressed="false">On</button><button type="button" data-val="0" aria-pressed="false">Off</button></span></li>
+<li><div><b>Best interview on my card</b><span data-iv>Finish a mock interview to have a score to show.</span></div><span class="acct-sw" role="group" data-key="interview"><button type="button" data-val="1" aria-pressed="false">On</button><button type="button" data-val="0" aria-pressed="false">Off</button></span></li>
+</ul><p class="acct-note" role="status" data-note="privacy"></p></section>
+<section class="acct-rows" data-part-view="data" hidden><p class="acct-lede">Everything Andra Markets keeps with your account, in one file you can open or keep.</p><ul>
+<li><div><b>Profile</b><span>Photo, name, headline, description and link.</span></div><span class="acct-num" data-n="profile">1</span></li>
+<li><div><b>Forum</b><span>Your messages and reactions.</span></div><span class="acct-num" data-n="forum">0</span></li>
+<li><div><b>Leagues</b><span>Your sessions and scores.</span></div><span class="acct-num" data-n="sessions">0</span></li>
+<li><div><b>Interviews</b><span>Your mock interview reports.</span></div><span class="acct-num" data-n="interviews">0</span></li>
+<li><div><b>Division test</b><span>Your result and answers.</span></div><span class="acct-num" data-n="division">0</span></li>
+</ul><div class="acct-acts"><button class="go" type="button" data-act="export">Download your data{HOME_ARROW}</button><span class="acct-small">A JSON file, made in your browser. Nothing is emailed.</span></div>
+<p class="acct-note" role="status" data-note="data"></p></section>
+</div>
 <div data-view="delete" hidden><p class="acct-copy">Your account and its email address are removed for good. What you keep in this browser stays here.</p>
 <button class="go" type="button" data-act="delete">Delete it{HOME_ARROW}</button>
 <p class="acct-note" role="status"></p>

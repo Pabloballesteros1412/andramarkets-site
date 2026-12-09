@@ -421,23 +421,31 @@
     });
     place(btn, p);
   }
+  var AIM = ["", "investment banking", "sales and trading", "asset management and research", "quant", "hedge funds"];
+  var STAGE = ["", "Student", "Intern", "Analyst or associate", "Changing career", "Here for the markets"];
   function person(h) {
-    F.ph.textContent = h; F.pd.textContent = ""; F.pf.innerHTML = ""; F.pl2.innerHTML = ""; F.pa.innerHTML = face({ h: h }); F.pb.hidden = F.pn.hidden = true;
+    F.ph.textContent = h; F.pd.textContent = ""; F.pf.innerHTML = ""; F.pl2.innerHTML = ""; F.pa.innerHTML = face({ h: h }); F.pb.hidden = F.pn.hidden = F.phl.hidden = F.pat.hidden = true;
     if (F.person.showModal) F.person.showModal(); else F.person.setAttribute("open", "");
     L.rpc("forum_person", { h: h }).then(function (p) {
       if (!p || p.error || !p.h) { F.pd.textContent = "This name is not in the forum."; return; }
       F.ph.textContent = p.h;
       F.pa.innerHTML = face(p, p.staff);
-      F.pb.textContent = p.bio || ""; F.pb.hidden = !p.bio;
+      // what the reader chose to say of themselves, as text: a line, where they are, and a description
+      var way = STAGE[p.stage] ? STAGE[p.stage] + (AIM[p.aim] ? ", aiming for " + AIM[p.aim] : "") : AIM[p.aim] ? "Aiming for " + AIM[p.aim] : "";
+      var at = [p.org, p.city, way].filter(Boolean).join(" · ");
+      F.phl.textContent = p.hl || ""; F.phl.hidden = !p.hl; F.pat.textContent = at; F.pat.hidden = !at;
+      F.pb.textContent = p.hidden ? "This reader shows their profile to signed-in readers only." : p.bio || ""; F.pb.hidden = !(p.bio || p.hidden);
       // only an address the database made is linked
       var ln = typeof p.ln === "string" && /^https:\/\/www\.linkedin\.com\/in\/[A-Za-z0-9%_-]{3,100}$/.test(p.ln) ? p.ln : "";
       F.pn.hidden = !ln; if (ln) F.pn.href = ln;
       F.pd.textContent = (p.staff ? "Andra Markets" : DIV[p.d] || "") + " · member since " + new Date(p.since + "T12:00:00").toLocaleDateString("en-GB", { month: "short", year: "numeric" }) + (p.shut ? " · shut out of the forum" : "");
-      F.pf.innerHTML = "<div><dt>Messages</dt><dd>" + Number(p.msgs).toLocaleString("en-US") + "</dd></div><div><dt>Reactions</dt><dd>" + Number(p.rx).toLocaleString("en-US") + "</dd></div><div><dt>Division</dt><dd>" + (DIV[p.d] || "–") + "</dd></div>";
+      var cell = function (k, v) { return "<div><dt>" + k + "</dt><dd>" + esc(v) + "</dd></div>"; };
+      F.pf.innerHTML = p.hidden ? "" : cell("Messages", Number(p.msgs).toLocaleString("en-US")) + cell("Reactions", Number(p.rx).toLocaleString("en-US")) + cell("Division", DIV[p.d] || "–") +
+        (p.dv && p.dv.name ? cell("Division test", String(p.dv.name).slice(0, 40)) : "") + (p.iv && isFinite(p.iv.score) ? cell("Best interview", Math.round(p.iv.score) + "%") : "");
       var admin = S.me && S.me.admin && !(S.me.handle && S.me.handle.toLowerCase() === p.h.toLowerCase());
-      F.pl2.innerHTML = '<a href="' + BASE + "leagues/?p=" + encodeURIComponent(p.h) + '">League record →</a>' +
+      F.pl2.innerHTML = (p.league === false || p.hidden ? "" : '<a href="' + BASE + "leagues/?p=" + encodeURIComponent(p.h) + '">League record →</a>') +
         (admin ? '<button type="button" data-shut="' + (p.shut ? "0" : "1") + '">' + (p.shut ? "Let back in" : "Shut out of the forum") + "</button>" : "") +
-        (admin && (p.p || p.bio || p.ln) ? '<button type="button" data-clear>Remove photo and description</button>' : "") +
+        (admin && (p.p || p.bio || p.ln || p.hl || p.org || p.city) ? '<button type="button" data-clear>Remove photo and description</button>' : "") +
         '<button type="button" data-close>Close</button>';
       var sb = F.pl2.querySelector("[data-shut]");
       if (sb) sb.addEventListener("click", function () {
