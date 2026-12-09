@@ -1762,7 +1762,7 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
 <meta property="og:image:alt" content="{og_alt}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="{base}assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-{"".join(f'<link rel="stylesheet" href="{base}assets/{c}?v={ver(c)}">' for c in (bare or ("site.css", "theme.css")))}{head}
+{"".join(f'<link rel="stylesheet" href="{base}assets/{c}?v={ver(c)}">' for c in (*(bare or ("site.css", "theme.css")), *(() if "analyzer-summary.css" in (bare or ()) else ("dim.css",))))}{head}
 {SPECULATION}
 </head>
 <body data-base="{base}"{f' data-ga="{GA_ID}"' if GA_ID else ""}{' class="has-scene"' if scene else ""}>
