@@ -12,8 +12,8 @@
 @media (min-width:900px){
  .ts{height:clamp(640px,calc(100vh - 150px),920px)}
  /* the stage is wider and taller than the satellite, so no part of it meets the canvas's edge */
- .ts__stage{position:absolute;left:31%;right:23%;top:96px;margin:0;display:flex;justify-content:center}
- .ts__sat{width:min(100%,540px)}
+ .ts__stage{position:absolute;left:38%;right:24%;top:84px;margin:0;display:flex;justify-content:center}
+ .ts__sat{width:min(100%,480px)}
  .ts__nav{position:absolute;left:max(0px,calc(50% - 664px));right:max(0px,calc(50% - 664px));top:84px;bottom:0;display:flex;align-items:flex-start;padding-top:36px;justify-content:space-between;pointer-events:none;text-align:left}
  .ts__col{pointer-events:auto;width:21%}.ts__col--l{text-align:right}
  .ts__col ul{margin-bottom:14px}.ts__col li a{padding:4px 0}
