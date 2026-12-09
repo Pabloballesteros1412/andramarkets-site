@@ -187,8 +187,6 @@ Ink on black, one slightly raised tone, and a red and green pair for rises and f
 
 **Theme mechanics.** Every page ships `data-theme="dark"` and `theme-color` `#000000`. `assets/site.css` still defines its tokens for `:root` and for `[data-theme="dark"]`; `assets/theme.css` sets the values below for all of them, so nothing depends on the attribute. The homepage defines its own tokens in `assets/home.css` with the same values.
 
-**The whole site at 70% brightness** (owner's choice, 9 Dec 2026: "¿podemos bajarle un poco el brillo a toda la página?", shown 100, 90, 80 and 70% and chose 70). `assets/dim.css`, loaded last on every page (by `shell()` in `tools/build_site.py`) but the Filing Analyzer's summary to print, sets `filter: brightness(.7)` on the root, on screens only: text, the horizon, the horse, the space, charts, canvases and the TradingView widgets all dim together, and printed pages keep their colours. The values in the tables below are the ones written; on screen each lands at 70% of it. So the faint text stays above WCAG AA, `dim.css` writes three tokens brighter by 1/0.7, and on screen they land at `--ink-3` `#74797c` (as before, 4.8:1), `--ink-2` (and `--plate-ink-2`) `#7e8284` (5.4:1, under the headlines' `#86888b`) and `--down-text` `#b26163` (4.8:1). `--up-text` lands at `#169355` (5.3:1) as written. A new colour for text dimmer than `--ink-2` needs the same treatment.
-
 | Token | Value | Role |
 |---|---|---|
 | `--ground` | `#000000` | The page. |
