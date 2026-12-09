@@ -1,0 +1,53 @@
+/* Proposals of 9 Dec 2026, second pass: every group's front on the Crypto front's pattern (a real body
+   in the middle, the sections by name alone either side), and the two calendars as what a day and a
+   year are. Mocks only: linked from no real page. They load the site's own site.css and theme.css. */
+.cg.ch__globe img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.ch__list--2{grid-template-rows:repeat(var(--n),auto)!important}
+@media (min-width:900px){.ch__list--2 li a{margin-left:0!important;text-align:left!important}.ch__list--2 li.l a{margin-left:auto!important;text-align:right!important}}
+.ch__sub{display:block;font-size:.9375rem;letter-spacing:0;color:var(--ink-3);margin-top:2px}
+.ch__list a.ch__big{font-size:2rem;font-weight:700;letter-spacing:-.035em;opacity:.95}
+.mock{position:fixed;left:0;bottom:0;margin:0;padding:6px 10px;font-size:.6875rem;color:var(--ink-3);background:#000;z-index:9}
+.page.chp{background:none}
+@media (max-width:899px){.cg.ch__globe{height:min(92vw,440px);margin-top:8px}}
+
+/* The day: the Earth from above the pole, turning New York towards what is coming. */
+.dy{position:relative;margin:0 auto;max-width:1180px}
+.dy svg{display:block;width:100%;height:auto;overflow:visible}
+.dy text{font-family:inherit;fill:var(--ink-2);font-size:13px}
+.dy .hr{fill:var(--ink-3);font-size:11px;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.dy .ev{fill:var(--ink);font-size:17px;font-weight:600;letter-spacing:-.01em}
+.dy .ev--2{font-weight:400;fill:var(--ink-2);font-size:15px}
+.dy .wh{fill:var(--ink-3);font-size:12.5px;font-variant-numeric:tabular-nums}
+.dy .city{fill:var(--ink);font-size:12.5px}
+.dy__next{text-align:center;margin:0 0 6px;font-size:clamp(1.125rem,2vw,1.375rem);font-weight:300;color:var(--ink)}
+.dy__next b{font-weight:600;font-variant-numeric:tabular-nums}
+.cal-head .page__title{text-align:center}.cal-head{text-align:center;padding-bottom:18px}
+.cal-head p{margin:14px 0 0;font-size:.875rem;color:var(--ink-3)}
+.wkl{max-width:1180px;margin:34px auto 0}
+.wkl__days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--rule-strong)}
+.wkl__days a{display:grid;gap:2px;padding:16px 0 15px;color:var(--ink-3);font-size:.8125rem;text-decoration:none;position:relative}
+.wkl__days a b{font-size:1.0625rem;font-weight:500;color:var(--ink-2)}
+.wkl__days a.on{color:var(--ink-2)}.wkl__days a.on b{color:var(--ink)}
+.wkl__days a.on::after{content:"";position:absolute;left:0;right:24px;top:-1px;height:1px;background:var(--ink)}
+.wkl__r{display:grid;grid-template-columns:120px minmax(0,1fr) 170px 190px;column-gap:24px;align-items:baseline;padding:15px 0;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.wkl__r small{display:block;font-size:.8125rem;color:var(--ink-3)}
+.wkl__r .n{font-size:1.0625rem;color:var(--ink-2)}.wkl__r.hi .n{color:var(--ink);font-weight:600}
+.wkl__r .f{font-size:.9375rem;color:var(--ink-2)}
+.wkl__h{margin:30px 0 0;padding-bottom:10px;font-size:.8125rem;font-weight:500;color:var(--ink-3)}
+.up{color:var(--up-text)}.down{color:var(--down-text)}
+@media (max-width:760px){.dy text{font-size:20px}.dy .hr{font-size:17px}.dy .ev{font-size:25px}.dy .ev--2{font-size:22px}.dy .wh,.dy .city{font-size:19px}
+ .wkl__days{grid-template-columns:repeat(5,minmax(70px,1fr));overflow-x:auto}.wkl__days a{font-size:.75rem}
+ .wkl__r{grid-template-columns:78px minmax(0,1fr);column-gap:14px;row-gap:4px}.wkl__r .f{grid-column:2}.wkl__r .f small{display:inline;margin-right:8px}}
+
+/* The year: the Earth's orbit, with every closing date where the Earth will be that day. */
+.yr{position:relative;margin:0 auto;max-width:1240px}
+.yr svg{display:block;width:100%;height:auto;overflow:visible}
+.yr text{font-family:inherit}
+.yr .mo{fill:var(--ink-3);font-size:11px;letter-spacing:.14em}
+.yr .fm{fill:var(--ink);font-size:15px;font-weight:600}
+.yr .dt{fill:var(--ink-2);font-size:12.5px;font-variant-numeric:tabular-nums}
+.yr .today{fill:var(--ink);font-size:13px}
+@media (max-width:760px){.yr .mo{font-size:19px}.yr .fm{font-size:25px}.yr .dt,.yr .today{font-size:20px}}
+body{background:none}
+.dy svg,.yr svg{max-height:calc(100vh - 330px);min-height:420px;margin-inline:auto}
+@media (max-width:760px){.dy svg,.yr svg{max-height:none;min-height:0}}
