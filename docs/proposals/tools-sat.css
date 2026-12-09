@@ -1,0 +1,17 @@
+/* Proposal, 9 Dec 2026: Tools, a real satellite in the middle and the tools either side. Mock only. */ The model is NASA's Hubble.glb (assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/h/Hubble.glb, 11 MB) and three.js 0.170; neither is in the repository yet, so the mock runs only where both are served under /_s/.
+.ts{position:relative}.ts .page__title{text-align:center;margin:0}
+.ts__stage{position:relative;height:min(92vw,460px);margin:8px calc(50% - 50vw) 0}
+.ts__gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ts__nav{display:grid;gap:40px;text-align:center}
+.ts .ts__name{display:block;font-size:2rem;font-weight:700!important;letter-spacing:-.035em;line-height:1.1;color:var(--ink-head,#c9cccd);text-decoration:none}
+.ts__sub{margin:6px 0 18px;font-size:.875rem;color:var(--ink-3)}
+.ts__col ul{list-style:none;margin:0 0 16px;padding:0}
+.ts__col li a{display:inline-block;padding:6px 0;font-size:1.0625rem;font-weight:400;color:var(--ink-2);text-decoration:none;transition:color .15s}
+.ts__col li a:hover,.ts__col li a:focus-visible,.ts__name:hover{color:var(--ink)}
+@media (min-width:900px){
+ .ts{height:clamp(640px,calc(100vh - 150px),920px)}
+ .ts__stage{position:absolute;left:21%;right:21%;top:70px;bottom:0;height:auto;margin:0}
+ .ts__nav{position:absolute;left:max(0px,calc(50% - 664px));right:max(0px,calc(50% - 664px));top:84px;bottom:0;display:flex;align-items:center;justify-content:space-between;pointer-events:none;text-align:left}
+ .ts__col{pointer-events:auto;width:21%}.ts__col--l{text-align:right}
+ .ts__col ul{margin-bottom:14px}.ts__col li a{padding:4px 0}
+}
