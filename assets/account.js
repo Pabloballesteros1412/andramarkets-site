@@ -33,7 +33,7 @@
   var html = document.documentElement, title = root.querySelector("h1"), del = document.getElementById("acct-del");
   var BACK = "?redirect_to=" + encodeURIComponent(location.origin + location.pathname), pending = null;
   var TITLES = { signin: "Sign in.", create: "Create your account.", forgot: "Reset your password.", sent: "Check your email.",
-    newpw: "Choose a new password.", account: "Your account.", "delete": "Delete your account?" };
+    newpw: "Choose a new password.", account: "Your account.", profile: "Your profile.", "delete": "Delete your account?" };
   // the line under each form, until a message takes its place
   var HELP = { signin: "", create: "At least 8 characters.", forgot: "We email you a link to choose a new one.", sent: "", newpw: "At least 8 characters.", "delete": "" };
   var WHY = { signup: "Open it to confirm your address.", recovery: "Open it to choose a new password." };
@@ -66,9 +66,12 @@
     [].forEach.call(root.querySelectorAll("[data-view]"), function (v) { v.hidden = v.getAttribute("data-view") !== view; });
     title.textContent = TITLES[view]; document.title = TITLES[view].replace(/[.?]$/, "") + ": Andra Markets";
     del.hidden = view !== "account"; html.classList.add("acct-ready");
+    // the profile has the most on it: its horizon sits lower (assets/horizon.js)
+    var low = view === "profile";
+    if (low !== html.classList.contains("acct-low")) { html.classList.toggle("acct-low", low); if (window.AndraHorizon) window.AndraHorizon.draw(); }
     if (focus) { var f = root.querySelector('[data-view="' + view + '"] input'); (f || title).focus(); }
   }
-  function go(view) { if (view in HELP) note(view, HELP[view]); show(view, true); }
+  function go(view) { if (view in HELP) note(view, HELP[view]); if (view === "profile") return profile(); show(view, true); }
   function account(s, focus) { root.querySelector('[data-view="account"] [data-email]').textContent = s.email; show("account", false); if (focus) title.focus(); division(s); }
   // The division test's result, kept in the account's own user data (assets/division-test.js).
   function division(s) {
@@ -81,6 +84,99 @@
       el.hidden = false;
     });
   }
+  // ---------------------------------------------------------------- "Your profile."
+  // The reader's card as the forum shows it, written in place (owner-approved mock, 9 Dec 2026:
+  // docs/proposals/account-profile.html, 3A): a photo, the public name (the Leagues' own), a description and a
+  // link to LinkedIn, kept by docs/forum.sql (profile_mine, profile_save). The photo is cut to a square of 256px
+  // here, in the browser, and sent to the public bucket "avatars" under the reader's own file name on Save.
+  var P = (function () {
+    var v = root.querySelector('[data-view="profile"]'); if (!v) return null;
+    return { form: v.querySelector("form"), av: v.querySelector("[data-av]"), meta: v.querySelector("[data-meta]"), no: v.querySelector('[data-act="nophoto"]'),
+      file: v.querySelector("[data-file]"), count: v.querySelector("[data-count]"), name: v.querySelector('[name="handle"]'), bio: v.querySelector('[name="bio"]'),
+      ln: v.querySelector('[name="linkedin"]'), save: v.querySelector('[type="submit"]'), mine: null, blob: undefined, url: "" };
+  })();
+  var DIV = ["", "Andra", "Gallop", "Canter", "Trot", "Walk"], PUBLIC = "Public: anyone in the forum can see your photo, name and description.";
+  var PWHY = { signin: "Sign in again.", shut: "You were shut out of the forum, so your profile cannot be changed.", "long": "That is over 500 characters.",
+    linkedin: "Use your LinkedIn address: linkedin.com/in/your-name.", photo: "The photo did not arrive. Choose it again.",
+    shape: "A name is 3 to 20 letters, numbers, dots or underscores.", taken: "That name is taken. Try another." };
+  function rpc(name, args, s) { return ask("/rest/v1/rpc/" + name, args || {}, s.access_token); }
+  function face() {
+    var src = P.blob ? P.url : P.blob === undefined && P.mine && typeof P.mine.p === "string" && /^[0-9a-f-]{36}\.jpg\?v=\d{1,12}$/.test(P.mine.p) ? API + "/storage/v1/object/public/avatars/" + P.mine.p : "";
+    P.av.textContent = "";
+    if (src) { var i = new Image(); i.alt = ""; i.src = src; P.av.appendChild(i); }
+    else P.av.textContent = (P.name.value.replace(/^[^A-Za-z0-9]+/, "").charAt(0) || "?").toUpperCase();
+    P.no.hidden = !src;
+  }
+  // the count, and the field as tall as what is written in it
+  function counted() { P.count.textContent = P.bio.value.length + " / 500"; P.bio.style.height = "auto"; P.bio.style.height = Math.max(P.bio.scrollHeight, 0) + "px"; }
+  function profile() {
+    note("profile", PUBLIC); P.blob = undefined; P.save.disabled = true;
+    fresh().then(function (s) {
+      return rpc("profile_mine", {}, s).then(function (a) {
+        show("profile", false); title.focus();
+        if (!a.ok || !a.j || !a.j.file) { note("profile", a.status === 404 ? "Profiles are not open yet." : fail(a, "We could not open your profile. Try again.")); return; }
+        var m = P.mine = a.j;
+        P.name.value = m.handle || ""; P.bio.value = m.bio || ""; P.ln.value = (m.ln || "").replace(/^https:\/\/www\./, "");
+        P.meta.textContent = m.handle ? (DIV[m.d] || "") + " · member since " + new Date(m.since + "T12:00:00").toLocaleDateString("en-GB", { month: "short", year: "numeric" }) : "The name you will be known by";
+        counted(); face(); P.save.disabled = false;
+      });
+    }, function () { signedOut(); });
+  }
+  // the photo as it will be kept: the middle square of the picture, 256px, JPEG
+  function square(file) {
+    return new Promise(function (ok, no) {
+      var img = new Image(), u = URL.createObjectURL(file);
+      img.onload = function () {
+        var n = Math.min(img.naturalWidth, img.naturalHeight), c = document.createElement("canvas"); c.width = c.height = 256;
+        var x = c.getContext("2d"); x.fillStyle = "#000"; x.fillRect(0, 0, 256, 256);
+        x.imageSmoothingQuality = "high"; x.drawImage(img, (img.naturalWidth - n) / 2, (img.naturalHeight - n) / 2, n, n, 0, 0, 256, 256);
+        URL.revokeObjectURL(u); c.toBlob(function (b) { if (b) ok(b); else no(); }, "image/jpeg", 0.86);
+      };
+      img.onerror = function () { URL.revokeObjectURL(u); no(); };
+      img.src = u;
+    });
+  }
+  if (P) {
+    P.bio.addEventListener("input", counted);
+    P.name.addEventListener("input", function () { if (!P.av.querySelector("img")) face(); });
+    P.file.addEventListener("change", function () {
+      var f = P.file.files[0]; P.file.value = ""; if (!f) return;
+      square(f).then(function (b) {
+        if (P.url) URL.revokeObjectURL(P.url);
+        P.blob = b; P.url = URL.createObjectURL(b); face(); note("profile", "Save to keep the new photo.");
+      }, function () { note("profile", "That file is not a picture we can read. Try a JPEG or a PNG."); });
+    });
+  }
+  function storage(method, s, body) {
+    var h = { apikey: KEY, Authorization: "Bearer " + s.access_token }; if (body) { h["Content-Type"] = "image/jpeg"; h["x-upsert"] = "true"; h["Cache-Control"] = "max-age=31536000"; }
+    return fetch(API + "/storage/v1/object/avatars/" + P.mine.file, { method: method, headers: h, body: body }).then(function (r) { return r.ok; }, function () { return false; });
+  }
+  function saveProfile() {
+    if (!P.mine) return;
+    var name = P.name.value.trim();
+    if (!name) { note("profile", "Choose a public name first."); P.name.focus(); return; }
+    P.save.disabled = true; note("profile", "");
+    var stop = function (text) { P.save.disabled = false; note("profile", text); };
+    fresh().then(function (s) {
+      // the name first (it is what the rest hangs from), then the photo's file, then the words
+      var named = name === P.mine.handle ? Promise.resolve({ ok: true, j: { ok: true } }) : rpc("league_set_handle", { h: name }, s);
+      return named.then(function (a) {
+        if (!a.ok || !a.j.ok) { stop(PWHY[a.j && a.j.error] || fail(a, "That name did not work. Try another.")); if (a.j && a.j.error) P.name.focus(); return; }
+        P.mine.handle = name;
+        var sentPhoto = P.blob ? storage("POST", s, P.blob) : P.blob === null ? storage("DELETE", s).then(function () { return true; }) : Promise.resolve(true);
+        return sentPhoto.then(function (ok) {
+          if (!ok) return stop("The photo could not be sent. Try again.");
+          return rpc("profile_save", { bio: P.bio.value, linkedin: P.ln.value.trim(), photo: P.blob ? true : P.blob === null ? false : null }, s).then(function (b) {
+            if (!b.ok || !b.j.ok) { stop(PWHY[b.j && b.j.error] || fail(b, "That did not work. Try again.")); if (b.j && b.j.error === "linkedin") P.ln.focus(); return; }
+            P.mine.bio = b.j.bio; P.mine.ln = b.j.ln; P.mine.p = b.j.p; P.blob = undefined;
+            P.bio.value = b.j.bio || ""; P.ln.value = (b.j.ln || "").replace(/^https:\/\/www\./, ""); counted(); face();
+            stop("Saved.");
+          });
+        });
+      });
+    }, function () { signedOut(); });
+  }
+
   function signedOut(text) { save(null); note("signin", text || ""); show("signin", true); }
   function sent(email, kind) {
     pending = { email: email, kind: kind };
@@ -129,7 +225,9 @@
     }
   };
   root.addEventListener("submit", function (e) {
-    var form = e.target, kind = form.getAttribute("data-form"); if (!SUBMIT[kind]) return;
+    var form = e.target, kind = form.getAttribute("data-form");
+    if (kind === "profile") { e.preventDefault(); return saveProfile(); }
+    if (!SUBMIT[kind]) return;
     e.preventDefault();
     var v = {}, bad = null, btn = form.querySelector("button");
     [].forEach.call(form.querySelectorAll("input"), function (i) { v[i.name] = i.type === "email" ? i.value.trim() : i.value; if (!bad && !i.checkValidity()) bad = i; });
@@ -144,6 +242,8 @@
   root.addEventListener("click", function (e) {
     var g = e.target.closest("[data-go]"); if (g) return go(g.getAttribute("data-go"));
     var b = e.target.closest("[data-act]"), act = b && b.getAttribute("data-act"); if (!act) return;
+    if (act === "photo") return P.file.click();
+    if (act === "nophoto") { P.blob = null; face(); note("profile", "Save to remove the photo."); return P.form.querySelector(".acct-pic").focus(); }
     b.disabled = true;
     if (act === "again") {
       (pending.kind === "signup" ? ask("/auth/v1/resend" + BACK, { type: "signup", email: pending.email }) : ask("/auth/v1/recover" + BACK, { email: pending.email }))
@@ -153,7 +253,13 @@
       fresh().then(function (s) { return call("/auth/v1/logout?scope=local", {}, s.access_token); }).then(null, function () { }).then(function () { b.disabled = false; signedOut(); });
     }
     if (act === "delete") {
-      fresh().then(function (s) { return ask("/rest/v1/rpc/delete_account", {}, s.access_token); }).then(function (a) {
+      fresh().then(function (s) {
+        // the photo's file goes first: once the account is gone nobody may remove it
+        return rpc("profile_mine", {}, s).then(function (m) {
+          if (!(m.ok && m.j && m.j.p)) return;
+          return fetch(API + "/storage/v1/object/avatars/" + m.j.file, { method: "DELETE", headers: { apikey: KEY, Authorization: "Bearer " + s.access_token } }).then(null, function () { });
+        }).then(function () { return ask("/rest/v1/rpc/delete_account", {}, s.access_token); });
+      }).then(function (a) {
         b.disabled = false;
         if (a.ok) signedOut("Your account has been deleted.");
         else note("delete", fail(a, "We could not delete it. Write to andramarkets@gmail.com and we will."));

@@ -23,6 +23,38 @@ html.signed:not(.acct-ready) .acct{visibility:hidden}
 .acct-links{list-style:none;margin:40px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px clamp(28px,4vw,56px)}
 .acct-links a{font-size:1.0625rem;font-weight:300;color:var(--ink-2);transition:color .3s}
 .acct-links a:hover{color:var(--ink)}
+.acct-row--top{margin-top:4px}.acct-row--top .acct-quiet{padding:6px 0;text-decoration:underline 1px rgba(242,243,243,.26);text-underline-offset:.3em}
+/* "Your profile." (owner-approved mock, 9 Dec 2026: docs/proposals/account-profile.html, 3A): the reader's card as
+   the forum shows it, written in place. The one screen set from the left, in a 27rem column, and the one whose
+   horizon sits lower (html.acct-low, assets/horizon.js) */
+.acct-prof{width:min(100%,27rem);margin:clamp(24px,4.5vh,44px) auto 0;text-align:left}
+.acct-who{display:flex;align-items:center;gap:18px}
+.acct-who>div{flex:1;min-width:0}
+.acct-pic{position:relative;flex:none;padding:0;border:0;border-radius:50%;background:none;color:var(--ink);cursor:pointer}
+.acct-pic::after{content:"Change";position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.62);font:400 .8125rem var(--display);letter-spacing:.04em;opacity:0;transition:opacity .2s}
+.acct-pic:hover::after,.acct-pic:focus-visible::after{opacity:1}
+.acct-pic:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+.acct-av{display:grid;place-items:center;width:76px;height:76px;border-radius:50%;overflow:hidden;background:#141618;font-size:1.5rem;font-weight:600;color:var(--ink-2)}
+.acct-av img{display:block;width:100%;height:100%;object-fit:cover}
+.acct-f{display:block;width:100%;padding:6px 0 10px;border:0;border-bottom:1px solid rgba(242,243,243,.26);border-radius:0;background:none;color:var(--ink);font:300 1.0625rem/1.5 var(--display);outline:0;resize:none;transition:border-color .3s}
+.acct-f::placeholder{color:var(--ink-3);opacity:1}
+.acct-f:hover{border-bottom-color:var(--ink-2)}
+.acct-f:focus-visible{border-bottom-color:var(--ink)}
+.acct-name{padding:0 0 4px;border-bottom-color:transparent;font-size:1.5rem;font-weight:700;letter-spacing:-.03em;line-height:1.3}
+.acct-small{margin:2px 0 0;font-size:.8125rem;font-weight:400;color:var(--ink-3)}
+.acct-small button{padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;transition:color .3s}
+.acct-small button::before{content:"·";margin:0 .4em}
+.acct-small button:hover{color:var(--ink)}
+.acct-small button:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+.acct-set{margin-top:22px}
+.acct-lab{display:block;margin-bottom:4px;font-size:.75rem;font-weight:400;letter-spacing:.02em;color:var(--ink-3)}
+.acct-lab b{float:right;font-weight:400;font-variant-numeric:tabular-nums}
+.acct-acts{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 20px;margin-top:28px}
+.acct .acct-acts .go{margin-top:0}
+.acct-acts .acct-quiet{font-size:.9375rem}
+.acct-prof .acct-note{margin:12px 0 0;max-width:none}
+html.acct-low .sec--hero:has(.acct){padding-block:clamp(84px,12vh,120px) 22svh}
+@media(max-width:860px){html.acct-low .sec--hero:has(.acct){padding-block:84px 16svh}.acct-av{width:64px;height:64px}.acct-small button{display:block;margin-top:2px}.acct-small button::before{content:none}}
 /* quiet words under the action: the other ways from this screen */
 .acct-row{display:flex;flex-wrap:wrap;justify-content:center;gap:0 clamp(24px,4vw,48px);margin:10px 0 0}
 .acct-quiet{padding:10px 0;border:0;background:none;color:var(--ink-2);font:300 1rem/1.5 var(--display);cursor:pointer;transition:color .3s}

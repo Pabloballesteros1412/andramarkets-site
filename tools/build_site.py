@@ -4681,6 +4681,8 @@ def account_page():
         ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
         ("Division test", "division-test/"), ("CV builder", "cv-builder/"), ("Forum", "forum/")))
     year = dt.datetime.now(dt.timezone.utc).year
+    # "Your profile." (owner-approved mock, 9 Dec 2026: docs/proposals/account-profile.html, 3A): the reader's card
+    # as the forum shows it, written in place; reached from "Edit your profile" under the address
     return shell(
         title="Sign in: Andra Markets",
         desc="Sign in to your Andra Markets account, or create one.",
@@ -4719,9 +4721,21 @@ def account_page():
 <button class="go" type="submit">Save it{HOME_ARROW}</button></form>
 <p class="acct-note" role="status">At least 8 characters.</p></div>
 <div data-view="account" hidden><p class="acct-copy" data-email></p>
+<p class="acct-row acct-row--top"><button class="acct-quiet" type="button" data-go="profile">Edit your profile</button></p>
 <p class="acct-division" data-division hidden><span>Your division</span> <a href="../division-test/"></a> <span data-division-pct></span></p>
 <ul class="acct-links">{things}</ul>
 <button class="go" type="button" data-act="out">Sign out{HOME_ARROW}</button></div>
+<div data-view="profile" hidden><form class="acct-prof" data-form="profile" novalidate>
+<div class="acct-who"><button type="button" class="acct-pic" data-act="photo" aria-label="Change photo"><span class="acct-av" data-av></span></button>
+<div><input class="acct-f acct-name" name="handle" maxlength="20" placeholder="Public name" aria-label="Public name" autocomplete="off" autocapitalize="none" spellcheck="false">
+<p class="acct-small"><span data-meta></span><button type="button" data-act="nophoto" hidden>Remove photo</button></p></div></div>
+<input type="file" accept="image/jpeg,image/png,image/webp" data-file hidden>
+<div class="acct-set"><label class="acct-lab" for="acct-bio">About you <b data-count>0 / 500</b></label>
+<textarea class="acct-f" id="acct-bio" name="bio" rows="3" maxlength="500"></textarea></div>
+<div class="acct-set"><label class="acct-lab" for="acct-ln">LinkedIn</label>
+<input class="acct-f" id="acct-ln" name="linkedin" inputmode="url" placeholder="linkedin.com/in/your-name" autocomplete="off" autocapitalize="none" spellcheck="false"></div>
+<div class="acct-acts"><button class="go" type="submit">Save{HOME_ARROW}</button><button class="acct-quiet" type="button" data-go="account">Back to your account</button></div>
+<p class="acct-note" role="status">Public: anyone in the forum can see your photo, name and description.</p></form></div>
 <div data-view="delete" hidden><p class="acct-copy">Your account and its email address are removed for good. What you keep in this browser stays here.</p>
 <button class="go" type="button" data-act="delete">Delete it{HOME_ARROW}</button>
 <p class="acct-note" role="status"></p>
@@ -8300,9 +8314,9 @@ def csp_policy(page_html):
     accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
     # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
-    # Profile photos (owner, 9 Dec 2026): the forum shows them from the project's public bucket "avatars", and
+    # Profile photos (owner, 9 Dec 2026): the forum and the account page show them from the project's public bucket "avatars", and
     # nothing else of that host is opened to images.
-    photos = f" {SUPABASE_URL}/storage/v1/object/public/avatars/" if "assets/forum.js" in page_html else ""
+    photos = f" {SUPABASE_URL}/storage/v1/object/public/avatars/" if "assets/forum.js" in page_html or "assets/account.js" in page_html else ""
     maps = sorted(set(re.findall(r"https://[a-z0-9.-]+", html.unescape(m.group(1))))
                   | {"https://gibs.earthdata.nasa.gov"}) if (m := re.search(r'<meta name="hf-tiles" content="([^"]*)">', page_html)) else []
     return "; ".join([

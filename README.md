@@ -602,8 +602,11 @@ reader may write one file only, `<their id>.jpg`. The forum shows the photo
 beside a reader's messages and on their card; its Content Security Policy opens
 images to that bucket alone. **`docs/forum.sql` has to be run again in the SQL
 Editor for this**; until then the forum works as before, with initials in place
-of photos. Deleting an account removes the profile's row; the photo's file has
-to be removed by the page before it deletes the account.
+of photos, and "Your profile." on the account page says "Profiles are not open
+yet." A reader fills theirs in there (`assets/account.js`): the photo is cut to
+a 256px square JPEG in the browser and sent to the bucket on Save, then
+`profile_save` records it. Deleting an account removes the profile's row, and
+the page removes the photo's file first.
 
 There is no Realtime connection: the page asks `forum_feed` every 3 seconds
 while it is open and visible (every 20 when hidden), and the answer is a few

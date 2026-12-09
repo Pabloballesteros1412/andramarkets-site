@@ -36,8 +36,10 @@
     var asp = W / H, port = asp < 0.85, ox = port ? 0 : Math.min(0.8, asp * 0.43) * 0.86, oy = port ? 0.4 : 0.06;
     gl.uniform2f(u("uRes"), cv.width, cv.height); gl.uniform1f(u("uAspect"), asp);
     gl.uniform2f(u("uC"), ox * 2.75 / 3.4 / asp, oy * 2.75 / 3.4);
-    gl.uniform2f(u("uH"), 0, port ? -0.12 : -0.3); gl.uniform1f(u("uR"), port ? 2.2 : 3.4);
+    // "Your profile." has more on it than the other screens of the account: its horizon sits lower (html.acct-low)
+    var low = document.documentElement.classList.contains("acct-low");
+    gl.uniform2f(u("uH"), 0, (port ? -0.12 : -0.3) - (low ? (port ? 0.5 : 0.36) : 0)); gl.uniform1f(u("uR"), port ? 2.2 : 3.4);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
   }
-  draw(); addEventListener("resize", draw);
+  draw(); addEventListener("resize", draw); window.AndraHorizon = { draw: draw };
 })();
