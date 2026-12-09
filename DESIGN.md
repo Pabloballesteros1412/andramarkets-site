@@ -872,6 +872,8 @@ a finding is burnt in the same two. Names, headings and labels stay in ink. On a
 under the page, on a wide screen in the column at the right. Carrying the phrases away was tried and dropped
 the same day. The PDF summary still uses the four tones.
 
+**The saucer (owner-approved, 9 Dec 2026).** The setup dialog asks "Who reads it": Drones (the default) or Saucer, kept in the reader's profile as `k`. The saucer is one craft of brushed metal seen from above (`assets/analyzer-saucer.js`), with a ring of chasing lights and a dark glass dome. It takes the lead drone's place and the team is not drawn: it fires a laser from its rim to each line being underlined, four at a time, and to the finding it is on. Lasers and underlines keep the film's strong green and strong red.
+
 ### Asset versions
 Every page links its stylesheets (`site.css` and `theme.css`, or `home.css` on the homepage), its scripts and the particle map with `?v=` and a short hash of the file (`ver()` in `build_site.py`), so a browser fetches them again whenever they change instead of showing a new page with an old stylesheet.
 

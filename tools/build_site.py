@@ -4646,13 +4646,15 @@ def analyzer_page():
       <div class="cr-chips" id="chips"></div>
       <p class="cr-setup__k">Depth</p>
       <div class="cr-chips cr-chips--depth" id="depth"></div>
+      <p class="cr-setup__k">Who reads it</p>
+      <div class="cr-chips cr-chips--depth" id="kind"></div>
       <button type="button" class="cr-go" id="go">Analyze the filing<span class="arr" aria-hidden="true">→</span></button>
       <p class="cr-setup__note">Your choice decides what the analyzer reads, never what to do. It is kept in this browser.</p>
     </div>
   </div>
 </div>
 </main>""",
-                 home="../", base="../", path="analyzer/", scripts=("league-api.js", "analyzer-drone.js", "analyzer.js"),
+                 home="../", base="../", path="analyzer/", scripts=("league-api.js", "analyzer-drone.js", "analyzer-saucer.js", "analyzer.js"),
                  footer=False, scene=False,
                  head=f'\n<link rel="stylesheet" href="../assets/analyzer.css?v={ver("analyzer.css")}">')
 
