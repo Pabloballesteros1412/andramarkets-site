@@ -69,7 +69,18 @@
     if (focus) { var f = root.querySelector('[data-view="' + view + '"] input'); (f || title).focus(); }
   }
   function go(view) { if (view in HELP) note(view, HELP[view]); show(view, true); }
-  function account(s, focus) { root.querySelector('[data-view="account"] [data-email]').textContent = s.email; show("account", false); if (focus) title.focus(); division(s); }
+  function account(s, focus) { root.querySelector('[data-view="account"] [data-email]').textContent = s.name || s.email; show("account", false); if (focus) title.focus(); division(s); name(s); }
+  // The reader's public name (the one of the leagues and the Forum) stands under the headline; the
+  // email address only until one is chosen. Kept with the session so it is there at the first paint.
+  function name(s) {
+    ask("/rest/v1/rpc/account_name", {}, s.access_token).then(function (a) {
+      if (!a.ok) return;
+      var n = typeof a.j === "string" ? a.j : "", cur = load();
+      if (cur && cur.access_token === s.access_token && (cur.name || "") !== n) { cur.name = n; save(cur); }
+      s.name = n;
+      root.querySelector('[data-view="account"] [data-email]').textContent = n || s.email;
+    });
+  }
   // The division test's result, kept in the account's own user data (assets/division-test.js).
   function division(s) {
     var el = root.querySelector("[data-division]"); if (!el) return;

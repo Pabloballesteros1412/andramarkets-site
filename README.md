@@ -611,6 +611,9 @@ account deletes its messages and reactions.
 2. **SQL Editor.** Paste `docs/accounts.sql` and run it once. It adds the
    function behind "Delete my account". Until it runs, that button answers
    "We could not delete it" and nothing is deleted.
+   Run it again after 9 Dec 2026: it also adds `account_name()`, the reader's
+   public name, which the account page shows under "Your account." Until it
+   runs, the page shows the email address as before.
 3. **Authentication, Emails, SMTP Settings.** Supabase's built-in sender is
    for testing only: it delivers to the project's own team members and only a
    few messages an hour. Before telling readers about accounts, connect a
