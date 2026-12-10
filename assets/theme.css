@@ -32,7 +32,7 @@ h1,h2{font-weight:700}h3,h4{font-weight:600}
 .lede{font-weight:400;color:var(--ink-2)}
 strong,b{font-weight:600}
 /* Headlines in light grey so they sit in the dark ground (owner, 27 Nov 2026). */
-h1,h2,.page__title,.report__title,.section-title,.sim-title,.nav__title,.cn__name,.atom__name,.ic__title{color:var(--ink-head)!important}
+h1,h2,.page__title,.report__title,.section-title,.sim-title,.nav__title,.cn__name,.ic__title{color:var(--ink-head)!important}
 /* header */
 .brand__name{font-size:.8125rem!important;font-weight:400!important;letter-spacing:.3em!important;text-transform:uppercase}
 .nav__btn{font-size:.8125rem;font-weight:400;letter-spacing:.02em;color:var(--ink-2)}
@@ -665,34 +665,28 @@ a.nav__btn{display:inline-flex}
 @media (max-width:899px){.wp__plot{height:auto}.wp-name{font-size:19px;fill:var(--ink)}.wp{margin-top:20px}}
 @media (prefers-reduced-motion:reduce){.wp-line,.wp-stop,.wp-sky,.wp-win--live{animation:none;stroke-dashoffset:0;transition:none}}
 
-/* Tools: two atoms, the Lab and Simulators (assets/tools-atoms.js), laid out from the page's own list of links. */
-.atoms ol{list-style:none;margin:0;padding:0}
-.atoms>ol>li{padding:18px 0;border-top:1px solid var(--rule)}
-.atoms__name{font-size:1.375rem;color:var(--ink);text-decoration:none}
-.atoms__sub,.atoms__theme{display:block;margin:6px 0 2px;font-size:.8125rem;color:var(--ink-3)}
-.atoms ol ol ol a{display:inline-block;padding:6px 0;color:var(--ink-2);text-decoration:none}
-.has-atoms .page__head{border-bottom:0;padding-bottom:0}
-.atoms.is-live{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,64px);margin-top:8px}
-.atom{min-width:0}
-.atom__stage{position:relative;height:clamp(380px,calc(100vh - 25rem),500px)}
-.atom__stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.atom__core{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%}
-.atom__tool{position:absolute;width:max-content;max-width:8.5rem;font-size:.8125rem;line-height:1.3;color:var(--ink-2);text-decoration:none!important;text-wrap:balance;transition:color .2s}
-.atom__tool:hover,.atom__tool:focus-visible{color:var(--ink)}
-.atom__tool:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
-.atom__foot{text-align:center;margin-top:4px}
-.atom__name{display:inline-block;font-size:clamp(2rem,3.4vw,2.75rem);font-weight:700;letter-spacing:-.03em;line-height:1.1;color:var(--ink);text-decoration:none!important}
-.atom__name::after{content:"";display:block;height:1px;margin-top:6px;background:var(--ink);transform:scaleX(0);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
-.atom__name:hover::after,.atom__name:focus-visible::after{transform:scaleX(1)}
-.atom__sub{margin:12px 0 0}
-@media (max-width:899px){
-  .atoms.is-live{display:block;overflow:hidden;margin-inline:max(-20px,calc(-1 * var(--gutter)));padding-inline:min(20px,var(--gutter))}
-  .atom+.atom{margin-top:56px}
-  .atom__stage{height:min(84vw,360px)}
-  .atom__tool{max-width:6.75rem;font-size:.75rem}
-  .atom__foot{margin-top:-28px}
+/* Tools front (tools-map/; owner-approved mock, 10 Dec 2026): Mars in the bottom left corner (assets/tools-front.js), the Lab and Simulators either side, level, and between them on wide screens the efficient frontier in light. */
+.page:has(.ts){background:none}
+.ts{position:relative}.ts .page__title{text-align:center;margin:0}
+.ts__planet{position:absolute;top:0;left:0;width:100%;height:100vh;height:100svh;z-index:-1;display:block;pointer-events:none;opacity:0;transition:opacity 1.2s ease;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}
+.ts__planet.is-on{opacity:1}
+.ts__stage{height:36px}.ts__fr{display:none}
+.ts__nav{display:grid;gap:40px;text-align:center}
+.ts .ts__name{display:block;font-size:2rem;font-weight:700!important;letter-spacing:-.035em;line-height:1.1;color:var(--ink-head);text-decoration:none}
+.ts__sub{margin:6px 0 18px;font-size:.875rem;color:var(--ink-3)}
+.ts__col ul{list-style:none;margin:0 0 16px;padding:0;scroll-margin-top:120px}
+.ts__col li a{display:inline-block;padding:6px 0;font-size:1.0625rem;font-weight:400;color:var(--ink-2);text-decoration:none!important;transition:color .15s}
+.ts__col li a:hover,.ts__col li a:focus-visible,.ts .ts__name:hover,.ts__col ul:target a{color:var(--ink)}
+.ts__col a:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+@media (min-width:900px){
+  .ts{min-height:clamp(640px,calc(100vh - 150px),920px)}
+  .ts__stage{position:absolute;left:50%;top:84px;width:min(800px,58%);height:auto;transform:translateX(-50%);pointer-events:none}
+  .ts__fr{display:block;width:100%;aspect-ratio:4/3}
+  .ts__nav{position:relative;display:flex;align-items:flex-start;justify-content:space-between;margin-inline:max(0px,calc(50% - 664px));padding:36px 0 48px;text-align:left;pointer-events:none}
+  .ts__col{pointer-events:auto;width:21%}.ts__col--l{text-align:right}
+  .ts__col ul{margin-bottom:14px;scroll-margin-top:100vh}.ts__col li a{padding:4px 0}
 }
-@media (prefers-reduced-motion:reduce){.atom__name::after,.atom__tool{transition:none}}
+@media (prefers-reduced-motion:reduce){.ts__planet,.ts__col li a{transition:none}}
 
 /* The question games (assets/quiz-game.js): what a round shows, and its choices. */
 .sim-page .up{color:var(--up-text)}.sim-page .down{color:var(--down-text)}

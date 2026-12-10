@@ -1875,42 +1875,43 @@ def tool_groups(groups, row):
 
 
 def tools_map_page():
-    """Tools as two atoms, the Lab and Simulators (owner, 25 Nov 2026; until then one map of the six themes, from
-    which nothing led to those two pages). Each atom's orbits are its themes and its electrons their tools.
-    assets/tools-atoms.js lays this nested list out; without the script it is the list."""
+    """The Tools front (owner-approved mock, 10 Dec 2026; until then two atoms, and before them one map of the six
+    themes): Mars rising from the bottom left corner, the Lab at the left and Simulators at the right, level, each
+    a list of its tools in its themes, and between them, on wide screens, the efficient frontier in light.
+    assets/tools-front.js draws the planet and the frontier; without it the page is the two lists. Each theme's
+    list carries the name the old section addresses arrive at (tools-map/#options)."""
     def tool(slug):
         if any(t[0] == slug for t in LAB_TOOLS):
             return f'<li><a href="../lab/{slug}/">{next(t for t in LAB_TOOLS if t[0] == slug)[2]}</a></li>'
         return f'<li><a href="../simulators/{slug}/">{next(x for x in SIMULATORS if x[0] == slug)[1]}</a></li>'
 
-    def atom(key, name, noun, themes, extra=""):
-        n = sum(len(slugs) for _, _, slugs in themes)
-        inner = "".join(f'<li data-key="{k}"><span class="atoms__theme">{label}</span><ol>{"".join(tool(x) for x in slugs)}</ol></li>'
-                        for k, label, slugs in themes)
-        more = ", leagues" if extra else ""
-        return (f'<li><a class="atoms__name" href="../{key}/">{name}</a>'
-                f'<p class="atoms__sub">{n} {noun}: {", ".join(label.lower() for _, label, _ in themes)}{more}</p><ol>{inner}{extra}</ol></li>')
-    # Leagues, an orbit of the Simulators atom (owner, 3 Dec 2026: "añade una sección dentro del grupo tools que sea
-    # leagues", then "tiene que ir en el mismo átomo que simulator"): the daily session and the league's tabs
-    leagues = ('<li data-key="leagues"><span class="atoms__theme">Leagues</span><ol>' + "".join(
+    page_of = {key: page.rstrip("/").split("/")[-1] for key, page, *_ in TOOL_THEMES}
+
+    def col(side, key, name, sub, themes, extra=""):
+        lists = "".join(f'<ul id="{page_of[k]}" aria-label="{label}">{"".join(tool(x) for x in slugs)}</ul>' for k, label, slugs in themes)
+        return (f'<div class="ts__col ts__col--{side}"><a class="ts__name" href="../{key}/">{name}</a>'
+                f'<p class="ts__sub">{sub}</p>{lists}{extra}</div>')
+    n_lab = sum(len(slugs) for _, _, slugs in LAB_GROUPS)
+    n_sim = sum(len(slugs) for _, _, slugs in SIM_GROUPS)
+    # Leagues, with Simulators (owner, 3 Dec 2026): the daily session and the league's pages
+    leagues = '<ul id="leagues" aria-label="Leagues">' + "".join(
         f'<li><a href="../{h}">{t}</a></li>' for t, h in (("Today's session", "simulators/trading-simulator/?league=1"), ("Divisions", "leagues/"),
-                                                          ("Everyone", "leagues/?tab=all"), ("Private leagues", "leagues/?tab=priv"),
-                                                          ("Honours", "leagues/?tab=hon"))) + '</ol></li>')
-    groups = atom("lab", "Lab", "tools", LAB_GROUPS) + atom("simulators", "Simulators", "simulators", SIM_GROUPS, leagues)
+                                                          ("Private leagues", "leagues/?tab=priv"))) + '</ul>'
+    cols = (col("l", "lab", "Lab", f"{n_lab} tools", LAB_GROUPS)
+            + col("r", "simulators", "Simulators", f"{n_sim} simulators and the leagues", SIM_GROUPS, leagues))
 
     total = sum(len(t[4]) for t in TOOL_THEMES)
-    body = f"""<main id="main" class="page">
-  <div class="wrap">
-    <header class="page__head">
-      <h1 class="page__title">Tools</h1>
-      <p class="lede">{total} tools and simulators that run in your browser, and the leagues.</p>
-    </header>
-    <nav class="atoms" aria-label="Tools"><ol>{groups}</ol></nav>
-  </div>
+    body = f"""<canvas class="ts__planet" data-tex="../assets/mars.jpg?v={ver("mars.jpg")}" aria-hidden="true"></canvas>
+<main id="main" class="page chp">
+  <div class="wrap"><section class="ts">
+    <h1 class="page__title">Tools</h1>
+    <div class="ts__stage"><canvas class="ts__fr" aria-hidden="true"></canvas></div>
+    <nav class="ts__nav" aria-label="Tools">{cols}</nav>
+  </section></div>
 </main>"""
     return shell(title="Tools: Andra Markets", desc=f"{total} interactive tools and simulators that run in your browser: options, bonds, "
                  "risk and portfolio, valuation and growth in the Lab; market replays and strategy games in Simulators.",
-                 body=body, home="../", base="../", path="tools-map/", scripts=("tools-atoms.js",))
+                 body=body, home="../", base="../", path="tools-map/", scripts=("tools-front.js",))
 
 
 # The Careers map (owner, 19 Nov 2026: "the same as Tools"): each section and the parts of it a
@@ -4394,9 +4395,9 @@ DATA_SOURCES = [
     # The Crypto globe's pictures are CC BY 4.0, which asks for credit: given here since the Crypto
     # front no longer carries a source line (owner, 28 Nov 2026); Where it trades still credits them.
     ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
-     "The Earth's surface, clouds and city lights on the Crypto globe, from NASA imagery, under "
-     '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
-     "Crypto", "Fixed pictures"),
+     "The Earth's surface, clouds and city lights on the Crypto globe, and the surface of Mars on the Tools "
+     'front, from NASA imagery, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
+     "Crypto, Tools", "Fixed pictures"),
     # Crypto (tools/crypto_data.py) and Hedge Fund Data (tools/*_data.py, hedgefund-data.yml): each
     # screen credits its source where it is read; listed here as well so this page is complete.
     ("CoinGecko", "https://www.coingecko.com/",
