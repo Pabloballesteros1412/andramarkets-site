@@ -1,7 +1,7 @@
 /* Proposal, 9 Dec 2026: Tools, Mars rising from the bottom left corner and the sections either side. Mock only: three.js 0.170 and the Mars map (Solar System Scope, CC BY 4.0) are not in the repository yet, so it runs only where both are served under /_s/. */
 .ts{position:relative}.ts .page__title{text-align:center;margin:0}
-.ts__stage{margin:28px 0 36px}
-.ts__fr{display:block;width:100%;aspect-ratio:4/3;max-width:460px;margin:0 auto}
+.ts__stage{height:36px}
+.ts__fr{display:none}
 .ts__nav{display:grid;gap:40px;text-align:center}
 .ts .ts__name{display:block;font-size:2rem;font-weight:700!important;letter-spacing:-.035em;line-height:1.1;color:var(--ink-head,#c9cccd);text-decoration:none}
 .ts__sub{margin:6px 0 18px;font-size:.875rem;color:var(--ink-3)}
@@ -11,7 +11,7 @@
 @media (min-width:900px){
  .ts{height:clamp(640px,calc(100vh - 150px),920px)}
  .ts__stage{position:absolute;left:50%;top:84px;width:min(800px,58%);margin:0;transform:translateX(-50%);pointer-events:none}
- .ts__fr{max-width:none}
+ .ts__stage{height:auto}.ts__fr{display:block;width:100%;aspect-ratio:4/3}
  .ts__nav{position:absolute;left:max(0px,calc(50% - 664px));right:max(0px,calc(50% - 664px));top:84px;bottom:0;display:flex;align-items:flex-start;padding-top:36px;justify-content:space-between;pointer-events:none;text-align:left}
  .ts__col{pointer-events:auto;width:21%}.ts__col--l{text-align:right}
  .ts__col ul{margin-bottom:14px}.ts__col li a{padding:4px 0}
