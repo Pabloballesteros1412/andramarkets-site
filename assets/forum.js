@@ -2,7 +2,8 @@
    One chat room for everyone. The messages live in the database (docs/forum.sql); this file asks for
    them every few seconds (forum_feed answers "nothing new" in a few bytes when nothing has changed), sends
    messages, reactions and reports, and draws the room. It signs in with the reader's account through
-   assets/league-api.js and writes under their Leagues public name. No photos or videos: links are made only to
+   assets/league-api.js and writes under their Leagues public name. No photos or videos in messages (a reader's profile photo sits
+   beside them; owner, 9 Dec 2026): links are made only to
    the site's own pages (andramarkets.com addresses and the pages of assets/search-index.js) and to $TICKER, and
    charts come from the chart maker (assets/forum-chart.js, window.AndraChart), drawn from the site's own prices,
    or are the charts of the close notes themselves ({r: date, g: chart}; owner, 6 Dec 2026:
@@ -14,6 +15,14 @@
   var CFG = {}; try { CFG = JSON.parse(document.getElementById("fm-config").textContent); } catch (e) { /* defaults */ }
   var BASE = root.getAttribute("data-base") || "../", EMO = CFG.emoji || ["👍", "❤️", "😂", "😮", "🔥", "📈", "📉"];
   var DIV = ["", "Andra", "Gallop", "Canter", "Trot", "Walk"];
+  // Profile photos (owner, 9 Dec 2026: docs/proposals/account-profile.html): a file of the public bucket "avatars"
+  // (docs/forum.sql), named by the database as "<id>.jpg?v=<when>"; anything else is not asked for.
+  var PHOTOS = (root.getAttribute("data-league-api") || "") + "/storage/v1/object/public/avatars/";
+  function face(p, staff) {
+    if (typeof p.p === "string" && /^[0-9a-f-]{36}\.jpg\?v=\d{1,12}$/.test(p.p)) return '<img src="' + PHOTOS + p.p + '" alt="" loading="lazy" decoding="async">';
+    if (staff) return '<img class="fm-av__mark" src="' + BASE + 'assets/andra-horse.png" alt="">';
+    return esc(String(p.h || "?").replace(/^[^A-Za-z0-9]+/, "").charAt(0).toUpperCase() || "?");
+  }
   var F = {}; root.querySelectorAll("[data-f]").forEach(function (el) { F[el.getAttribute("data-f")] = el; });
   var ICON = {
     react: '<svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M128 24a104 104 0 1 0 104 104A104.11 104.11 0 0 0 128 24Zm0 192a88 88 0 1 1 88-88 88.1 88.1 0 0 1-88 88Zm-48-100a12 12 0 1 1 12 12 12 12 0 0 1-12-12Zm72 0a12 12 0 1 1 12 12 12 12 0 0 1-12-12Zm24.49 41.58c-10.29 17.79-28.4 28.42-48.49 28.42s-38.2-10.63-48.49-28.42a8 8 0 0 1 13.85-8C101.19 162.18 113.88 172 128 172s26.81-9.82 34.64-22.42a8 8 0 1 1 13.85 8Z"/></svg>',
@@ -158,7 +167,10 @@
   }
   function bubble(m, prev) {
     var at = new Date(m.at), me = m.own, first = !prev || prev.h !== m.h || dayKey(new Date(prev.at)) !== dayKey(at) || at - new Date(prev.at) > 6e5;
-    var h = '<div class="fm-m' + (me ? " is-me" : "") + (first ? " is-first" : "") + '" data-id="' + m.id + '"><div class="fm-b">';
+    var h = '<div class="fm-m' + (me ? " is-me" : "") + (first ? " is-first" : "") + '" data-id="' + m.id + '">' +
+      // the photo, beside the first message of a run from someone else
+      (first && !me && !m.x ? '<button type="button" class="fm-av" data-person="' + esc(m.h) + '" aria-label="' + esc(m.h) + ', see the profile">' + face(m, m.staff) + "</button>" : "") +
+      '<div class="fm-b">';
     if (m.x) return h + '<span class="fm-t fm-gone">This message was deleted</span><span class="fm-time">' + hhmm(at) + "</span></div></div>";
     if (first && !me) h += '<p class="fm-n"><button type="button" data-person="' + esc(m.h) + '">' + esc(m.h) + "</button>" + (m.staff ? '<span class="fm-staff">Andra Markets</span>' : (m.d ? '<span class="fm-d">' + DIV[m.d] + "</span>" : "")) + "</p>";
     if (m.rq) h += '<button type="button" class="fm-q" data-go="' + m.re + '">' + quote(m.rq) + "</button>";
@@ -209,7 +221,7 @@
   function people() {
     F.hereN.textContent = S.here.length ? S.here.length + " here now" : "Forum";
     F.here.innerHTML = S.here.length ? S.here.map(function (p) {
-      return '<li><button type="button" data-person="' + esc(p.h) + '">' + esc(p.h) + "</button><span>" + (DIV[p.d] || "") + "</span></li>";
+      return '<li><button type="button" data-person="' + esc(p.h) + '"><span class="fm-av" aria-hidden="true">' + face(p) + "</span>" + esc(p.h) + "</button><span>" + (DIV[p.d] || "") + "</span></li>";
     }).join("") : '<li><span>Nobody signed in right now.</span></li>';
   }
 
@@ -409,22 +421,41 @@
     });
     place(btn, p);
   }
+  var AIM = ["", "investment banking", "sales and trading", "asset management and research", "quant", "hedge funds"];
+  var STAGE = ["", "Student", "Intern", "Analyst or associate", "Changing career", "Here for the markets"];
   function person(h) {
-    F.ph.textContent = h; F.pd.textContent = ""; F.pf.innerHTML = ""; F.pl2.innerHTML = "";
+    F.ph.textContent = h; F.pd.textContent = ""; F.pf.innerHTML = ""; F.pl2.innerHTML = ""; F.pa.innerHTML = face({ h: h }); F.pb.hidden = F.pn.hidden = F.phl.hidden = F.pat.hidden = true;
     if (F.person.showModal) F.person.showModal(); else F.person.setAttribute("open", "");
     L.rpc("forum_person", { h: h }).then(function (p) {
       if (!p || p.error || !p.h) { F.pd.textContent = "This name is not in the forum."; return; }
       F.ph.textContent = p.h;
+      F.pa.innerHTML = face(p, p.staff);
+      // what the reader chose to say of themselves, as text: a line, where they are, and a description
+      var way = STAGE[p.stage] ? STAGE[p.stage] + (AIM[p.aim] ? ", aiming for " + AIM[p.aim] : "") : AIM[p.aim] ? "Aiming for " + AIM[p.aim] : "";
+      var at = [p.org, p.city, way].filter(Boolean).join(" · ");
+      F.phl.textContent = p.hl || ""; F.phl.hidden = !p.hl; F.pat.textContent = at; F.pat.hidden = !at;
+      F.pb.textContent = p.hidden ? "This reader shows their profile to signed-in readers only." : p.bio || ""; F.pb.hidden = !(p.bio || p.hidden);
+      // only an address the database made is linked
+      var ln = typeof p.ln === "string" && /^https:\/\/www\.linkedin\.com\/in\/[A-Za-z0-9%_-]{3,100}$/.test(p.ln) ? p.ln : "";
+      F.pn.hidden = !ln; if (ln) F.pn.href = ln;
       F.pd.textContent = (p.staff ? "Andra Markets" : DIV[p.d] || "") + " · member since " + new Date(p.since + "T12:00:00").toLocaleDateString("en-GB", { month: "short", year: "numeric" }) + (p.shut ? " · shut out of the forum" : "");
-      F.pf.innerHTML = "<div><dt>Messages</dt><dd>" + Number(p.msgs).toLocaleString("en-US") + "</dd></div><div><dt>Reactions</dt><dd>" + Number(p.rx).toLocaleString("en-US") + "</dd></div><div><dt>Division</dt><dd>" + (DIV[p.d] || "–") + "</dd></div>";
+      var cell = function (k, v) { return "<div><dt>" + k + "</dt><dd>" + esc(v) + "</dd></div>"; };
+      F.pf.innerHTML = p.hidden ? "" : cell("Messages", Number(p.msgs).toLocaleString("en-US")) + cell("Reactions", Number(p.rx).toLocaleString("en-US")) + cell("Division", DIV[p.d] || "–") +
+        (p.dv && p.dv.name ? cell("Division test", String(p.dv.name).slice(0, 40)) : "") + (p.iv && isFinite(p.iv.score) ? cell("Best interview", Math.round(p.iv.score) + "%") : "");
       var admin = S.me && S.me.admin && !(S.me.handle && S.me.handle.toLowerCase() === p.h.toLowerCase());
-      F.pl2.innerHTML = '<a href="' + BASE + "leagues/?p=" + encodeURIComponent(p.h) + '">League record →</a>' +
+      F.pl2.innerHTML = (p.league === false || p.hidden ? "" : '<a href="' + BASE + "leagues/?p=" + encodeURIComponent(p.h) + '">League record →</a>') +
         (admin ? '<button type="button" data-shut="' + (p.shut ? "0" : "1") + '">' + (p.shut ? "Let back in" : "Shut out of the forum") + "</button>" : "") +
+        (admin && (p.p || p.bio || p.ln || p.hl || p.org || p.city) ? '<button type="button" data-clear>Remove photo and description</button>' : "") +
         '<button type="button" data-close>Close</button>';
       var sb = F.pl2.querySelector("[data-shut]");
       if (sb) sb.addEventListener("click", function () {
         if (!sb.classList.contains("is-sure")) { sb.classList.add("is-sure"); sb.textContent += "? Choose again"; return; }
         L.rpc("forum_shut_out", { h: p.h, shut: sb.getAttribute("data-shut") === "1" }).then(function () { person(p.h); });
+      });
+      var cb = F.pl2.querySelector("[data-clear]");
+      if (cb) cb.addEventListener("click", function () {
+        if (!cb.classList.contains("is-sure")) { cb.classList.add("is-sure"); cb.textContent += "? Choose again"; return; }
+        L.rpc("profile_clear", { h: p.h }).then(function () { person(p.h); poll(); });
       });
     });
   }

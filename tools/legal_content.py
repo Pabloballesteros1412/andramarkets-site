@@ -7,7 +7,7 @@ cookie, a vendor or the newsletter changes, change the privacy policy too.
 Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
-LEGAL_UPDATED = "2026-12-06"
+LEGAL_UPDATED = "2026-12-09"
 PRIVACY_UPDATED = "2026-12-06"
 
 LEGAL = [
@@ -133,7 +133,8 @@ LEGAL = [
      "<li><b>No promotion.</b> No advertising, referral links, paid groups, spam, or schemes to move a price.</li></ol>"
      "<p>Also not allowed: anything illegal, other people's personal data, and pretending to be someone else, including Andra Markets. "
      "The forum takes text, charts made in its chart maker from this site's prices (the rules apply to the words and drawings on a chart too) and the charts of this site's close notes, "
-     "and links only to pages of this site. No photos, videos or files.</p>"
+     "and links only to pages of this site. No photos, videos or files in messages. "
+     "Everything on a profile (the photo, the line about you, the description, the LinkedIn link and the rest) follows these rules too: the photo must be your own or one you may use, and nobody else's likeness.</p>"
      "<p>Anyone signed in can report a message from its menu. Administrators read the reports and may delete any message and shut a reader out of the forum, "
      "without notice when a rule is clearly broken. To ask about a decision, or to report something unlawful, write to the address in Who publishes this site.</p>"),
     ("links", "Links to other websites",
@@ -186,6 +187,20 @@ PRIVACY = [
      "shown. While the forum is open in your browser we also note when you were last there, to show who "
      "is here now. A message you or an administrator delete leaves only the words &ldquo;This message was "
      "deleted&rdquo;. Reports you send are seen only by administrators.</p>"
+     "<p>If you fill in <b>your profile</b> in Settings on the account page, we keep what you put there: a photo, a line about you "
+     "of up to 80 characters, where you study or work, the city you are based in, the field you are aiming for and where you are "
+     "in your career (each chosen from a short list), a description of up to 500 characters and the address of your LinkedIn "
+     "page. All of it is optional and public: the photo is shown beside your messages in the forum, and the rest on your card "
+     "there, to anyone, signed in or not, unless you choose in Settings, Privacy to show your card to signed-in readers only; your "
+     "photo, public name and division are shown to everyone either way. The photo is cut to a small square in your browser before "
+     "it is sent; the picture you chose is never sent. You can change or remove any of it at any time in Settings, and an "
+     "administrator may remove it if it breaks the forum rules.</p>"
+     "<p>In <b>Settings, Privacy</b> you also choose whether you are listed in the forum&rsquo;s &ldquo;Here now&rdquo;, whether "
+     "your card links to your League record, and whether it shows the division your division test recommended or your best mock "
+     "interview score. The last two are off until you turn them on. We keep those choices with your profile. In Settings, Your "
+     "data you can download, as one file made for you at that moment, what your account holds: its email address and dates, your "
+     "profile, your league sessions and trades, your forum messages and reactions, the reports you sent and your mock interview "
+     "reports.</p>"
      "<p>If you take the <a href=\"../division-test/\">division test</a>, we keep its result with your "
      "account: the division it recommends, the share each division scored, your answers and the date. Only "
      "you see it, on the test's page and the account page; taking the test again replaces it.</p>"
@@ -196,7 +211,7 @@ PRIVACY = [
      "reports, in <a href=\"../account/interviews/\">Your interviews</a>, where you can delete one or all "
      "of them; we keep the last 300.</p>"
      "<p>You can delete your account at any time on the account page (Delete my account). The account, "
-     "its email address, any division test result, your mock interview reports, your forum messages and "
+     "its email address, your profile and its photo, any division test result, your mock interview reports, your forum messages and "
      "reactions and, if you played in the leagues, your public name and your scores are then removed at once.</p>"),
 
     ("collect", "What we collect",
@@ -272,7 +287,7 @@ PRIVACY = [
      "in. It writes the emails that confirm an address and reset a password, which Brevo delivers (below). When you sign in, your browser connects to it and it processes your IP address to "
      "answer and to limit excessive requests. It also keeps and serves the leagues: the public names, "
      "scores and tables, which your browser asks it for when you open the Leagues page or play a league "
-     "session. It keeps the result of the division test with the account of whoever takes it, and the reports of the mock interviews of the Interview simulator with the account of whoever finishes them signed in. Nothing is sent to it unless you use the account page, the division test, the Interview simulator or Your interviews while signed in, the Leagues page or the league session of the Trading Simulator.</li>"
+     "session. It keeps and serves the forum's messages and the profiles of those who fill one in, photo included. It keeps the result of the division test with the account of whoever takes it, and the reports of the mock interviews of the Interview simulator with the account of whoever finishes them signed in. Nothing is sent to it unless you use the account page, the division test, the Interview simulator or Your interviews while signed in, the Leagues page or the league session of the Trading Simulator.</li>"
      "<li><b>Your browser's speech recognition</b> writes down what you say when you choose to answer aloud in the "
      "<a href=\"../interview-simulator/\">Interview simulator</a>. It is part of your browser, not of this site: "
      "the page asks the browser to listen, and the browser asks you for the microphone. Most browsers send the "

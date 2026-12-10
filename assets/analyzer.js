@@ -37,7 +37,8 @@
   var MONO = 'ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace';
   var MARK = 0.6, HOLD = 0.25;                 // seconds the laser takes to select a phrase, and the rest on it after
   var FW = 1080, PB = 104, RB = 520, S = 2, WIDE = false, SIDE = 440, TOP = 0;             // frame width, banner bottom, drawing scale
-  var API = window.AndraLeague, fly = window.AnalyzerDrone;
+  var API = window.AndraLeague, fly = window.AnalyzerDrone, saucer = window.AnalyzerSaucer;
+  var KINDS = { drones: "Drones", saucer: "Saucer" };   // who reads the filing
   var BS = 1.15;                               // the drone's size against the frame's unit
   var REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -46,19 +47,21 @@
 
   // ---------- Profile (localStorage, wrapped) and the URL ----------
   function loadProfile() {
-    var p = { t: "INTC", c: CATS.slice(), d: "deep" };
+    var p = { t: "INTC", c: CATS.slice(), d: "deep", k: "drones" };
     try { var s = JSON.parse(localStorage.getItem("andra.analyzer") || "null"); if (s) p = Object.assign(p, s); } catch (e) { /* private mode */ }
     var q = new URLSearchParams(location.search);
     if (q.get("t")) p.t = q.get("t").toUpperCase();
     if (q.get("c")) p.c = q.get("c").split(",").filter(function (c) { return CATS.indexOf(c) >= 0; });
     if (q.get("d") && DEPTH[q.get("d")]) p.d = q.get("d");
+    if (q.get("k")) p.k = q.get("k");
+    if (!KINDS[p.k]) p.k = "drones";
     if (!p.c || !p.c.length) p.c = CATS.slice();
     return p;
   }
   function saveProfile(p) {
     try { localStorage.setItem("andra.analyzer", JSON.stringify(p)); } catch (e) { /* private mode */ }
     var q = new URLSearchParams(location.search);
-    q.set("t", p.t); q.set("c", p.c.join(",")); q.set("d", p.d);
+    q.set("t", p.t); q.set("c", p.c.join(",")); q.set("d", p.d); q.set("k", p.k);
     try { history.replaceState(null, "", "?" + q.toString()); } catch (e) { /* file: */ }
   }
   var profile = loadProfile();
@@ -252,7 +255,7 @@
   var swarm = [], sweeps = [];
   function makeSwarm() {
     swarm = [];
-    for (var n = WIDE ? 9 : 5, i = 0; i < n; i++) {
+    for (var n = profile.k === "saucer" ? 4 : WIDE ? 9 : 5, i = 0; i < n; i++) {   // the saucer fires at four lines at a time
       var d = makeDrone(80 + Math.random() * (FW - 160), cam.y - 200 - Math.random() * 500); d.silk = 0; d.mode = "roam"; d.wait = 0; swarm.push(d);
     }
   }
@@ -543,8 +546,15 @@
 
     // Over everything: the team.
     ctx.save(); ctx.translate(0, -cam.y);
-    swarm.forEach(function (d, n) { fly(ctx, d, now, { S: S * BS, cc: d.live ? frgb(d.live.f) : n % 2 ? TONE_RGB.bad : TONE_RGB.good, state: d.live ? "mark" : "walk", nocone: true, live: d.live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK }); });
-    fly(ctx, craft, now, { S: S * BS, cc: live ? frgb(live.f) : TONE_RGB.good, state: state, nocone: true, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK });
+    if (profile.k === "saucer") {
+      // One saucer: a laser from its rim to each line it is underlining, and to the finding it is on.
+      swarm.forEach(function (d) { if (d.live) laser(d.live); });
+      if (live) laser(live);
+      saucer(ctx, craft, now, { S: S * BS * 1.3, cc: live ? frgb(live.f) : TONE_RGB.good });
+    } else {
+      swarm.forEach(function (d, n) { fly(ctx, d, now, { S: S * BS, cc: d.live ? frgb(d.live.f) : n % 2 ? TONE_RGB.bad : TONE_RGB.good, state: d.live ? "mark" : "walk", nocone: true, live: d.live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK }); });
+      fly(ctx, craft, now, { S: S * BS, cc: live ? frgb(live.f) : TONE_RGB.good, state: state, nocone: true, live: live, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol, mark: MARK });
+    }
     ctx.restore();
 
     // Values flying to the panel, over the panel
@@ -585,6 +595,21 @@
     ctx.fillStyle = col; ctx.fillText(text, x + 7, y + 5);
   }
 
+  // Where the mark has got to on a finding or a line: the point the laser burns.
+  function headOf(L) {
+    var rs = L.rects, left = rs.reduce(function (a, r) { return a + r.w; }, 0) * Math.min(1, L.t / MARK);
+    for (var i = 0; i < rs.length; i++) { if (left <= rs[i].w || i === rs.length - 1) return { x: rs[i].x + Math.min(rs[i].w, left), y: rs[i].y + rs[i].h }; left -= rs[i].w; }
+  }
+  function laser(L) {
+    var h = headOf(L), c = frgb(L.f), a = Math.atan2(h.y - craft.y, h.x - craft.x), r = 23 * S * BS * 1.3;
+    var x0 = craft.x + Math.cos(a) * r, y0 = craft.y + Math.sin(a) * r;
+    ctx.lineCap = "round";
+    ctx.strokeStyle = rgba(c, 0.22); ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(h.x, h.y); ctx.stroke();
+    ctx.strokeStyle = rgba(c, 1); ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(h.x, h.y); ctx.stroke();
+    ctx.strokeStyle = "rgba(255,255,255,.85)"; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(h.x, h.y); ctx.stroke();
+    var g = ctx.createRadialGradient(h.x, h.y, 0, h.x, h.y, 16); g.addColorStop(0, "rgba(255,255,255,.95)"); g.addColorStop(0.25, rgba(c, 0.8)); g.addColorStop(1, rgba(c, 0));
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(h.x, h.y, 16, 0, Math.PI * 2); ctx.fill();
+  }
   function drawEffect(L, now) {
     var f = L.f, col = frgb(f), hex = fcol(f), rs = L.rects, k = Math.min(1, L.t / MARK);
     var ek = k;   // in step with the laser's point
@@ -708,8 +733,11 @@
       ctx.globalAlpha = 1; ctx.textAlign = "left";
     }
     var gone = ease(t / 1.1);
-    swarm.forEach(function (d, i) { if (gone < 1) fly(ctx, { x: d.x + (i % 2 ? 1 : -1) * 500 * gone, y: d.y - (H + 300) * gone, h: -Math.PI / 2, v: 900, silk: 0 }, now, { S: S * BS, cc: INK_RGB, state: "rest", live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol }); });
-    fly(ctx, craft, now, { S: S * 1.7 * o.k, cc: INK_RGB, state: "rest", live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol });
+    if (profile.k === "saucer") saucer(ctx, craft, now, { S: S * 1.9 * o.k, cc: INK_RGB });
+    else {
+      swarm.forEach(function (d, i) { if (gone < 1) fly(ctx, { x: d.x + (i % 2 ? 1 : -1) * 500 * gone, y: d.y - (H + 300) * gone, h: -Math.PI / 2, v: 900, silk: 0 }, now, { S: S * BS, cc: INK_RGB, state: "rest", live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol }); });
+      fly(ctx, craft, now, { S: S * 1.7 * o.k, cc: INK_RGB, state: "rest", live: null, ripple: ripple, snap: snapToWord, col: CAT_COL, fcol: fcol });
+    }
     ctx.restore();
   }
 
@@ -789,6 +817,13 @@
         renderChips();
       });
       ch.appendChild(b);
+    });
+    var kd = $("kind"); kd.innerHTML = "";
+    Object.keys(KINDS).forEach(function (k) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "cr-chip"; b.textContent = KINDS[k];
+      b.setAttribute("aria-pressed", profile.k === k ? "true" : "false");
+      b.addEventListener("click", function () { profile.k = k; renderChips(); });
+      kd.appendChild(b);
     });
     var dp = $("depth"); dp.innerHTML = "";
     Object.keys(DEPTH).forEach(function (k) {
