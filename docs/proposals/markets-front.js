@@ -34,7 +34,7 @@
       var r = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight; if (!w || !h) return;
       cv.width = Math.round(w * r); cv.height = Math.round(h * r); gl.viewport(0, 0, cv.width, cv.height);
       var wide = w > h, rad = wide ? h * 0.8 : w * 0.8;                      // a little under a third of a wide screen
-      gl.uniform3f(uc, (wide ? w * 0.92 : w * 0.98) * r, (wide ? -h * 0.42 : -rad * 0.62) * r, rad * r);
+      gl.uniform3f(uc, (wide ? w * 0.92 : w * 0.98) * r, (wide ? -h * 0.42 : -rad * 0.42) * r, rad * r);
     }
     function draw(t) { gl.uniform1f(ur, 1.2 + (still ? 0 : (t - t0) / 1000 * 0.012)); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLES, 0, 3); }
     function frame(t) { raf = 0; if (!ready || !seen) return; if (t - last > 60) { last = t; draw(t); } if (!still) raf = requestAnimationFrame(frame); }
