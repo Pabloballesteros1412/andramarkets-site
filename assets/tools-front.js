@@ -34,9 +34,11 @@
         });
       }
       stroke(0, 0.6, 1); stroke(-0.6, 0, 0.38);                                // the efficient half brighter
+      if (window.frontPoint) return;                                           // the point is the reader's to move (front-point.js)
       g.shadowBlur = 30; g.shadowColor = "#cfd9ff"; g.fillStyle = "#fff";
       for (var n = 0; n < 3; n++) { g.beginPath(); g.arc(X(s0), Y(0), 3.2, 0, 7); g.fill(); }
     }
     draw(); addEventListener("resize", draw);
+    if (window.frontPoint) window.frontPoint(c, function (w, h) { var a = [], j, m; for (j = 0; j <= 160; j++) { m = 0.46 - 0.92 * j / 160; a.push([w * (0.27 + sig(m) - s0), h * (0.5 - m * 0.7)]); } return a; }, 0.5);
   })();
 })();
