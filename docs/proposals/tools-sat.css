@@ -1,6 +1,6 @@
 /* Proposal, 9 Dec 2026: Tools, Mars rising from the bottom left corner and the sections either side. Mock only: three.js 0.170 and the Mars map (Solar System Scope, CC BY 4.0) are not in the repository yet, so it runs only where both are served under /_s/. */
 .ts{position:relative}.ts .page__title{text-align:center;margin:0}
-.ts__stage{height:max(380px,calc(100svh - 215px))}
+.ts__stage{height:36px}
 .ts__gl{position:absolute;inset:0;width:100%;height:100%;display:block}
 .ts__nav{display:grid;gap:40px;text-align:center}
 .ts .ts__name{display:block;font-size:2rem;font-weight:700!important;letter-spacing:-.035em;line-height:1.1;color:var(--ink-head,#c9cccd);text-decoration:none}
@@ -18,10 +18,3 @@
 }
 
 .ts__planet{position:absolute;top:0;left:0;width:100%;height:100vh;height:100svh;z-index:-1;display:block;pointer-events:none}
-/* the Sun at the planet's edge: a small white core, a warm halo, one long streak of light towards the middle */
-.ts__sun{position:absolute;top:0;left:0;z-index:-1;width:100%;height:100vh;height:100svh;overflow:hidden;pointer-events:none;mix-blend-mode:screen}
-.ts__sun i{position:absolute;left:var(--x,0);top:var(--y,0);transform:translate(-50%,-50%);border-radius:50%}
-.ts__sun i:nth-child(1){width:1500px;height:1500px;background:radial-gradient(closest-side,rgba(255,226,196,.22),rgba(255,206,170,.07) 38%,rgba(255,200,160,0) 70%)}
-.ts__sun i:nth-child(2){width:240px;height:240px;background:radial-gradient(closest-side,#fff 0,#fff 5%,rgba(255,244,228,.85) 11%,rgba(255,224,190,.32) 30%,rgba(255,214,176,0) 100%)}
-.ts__sun i:nth-child(3){width:1700px;height:5px;border-radius:0;background:linear-gradient(90deg,rgba(255,236,214,0) 44%,rgba(255,240,222,.5) 48.5%,#fff 50%,rgba(255,240,222,.5) 56%,rgba(255,236,214,.16) 68%,rgba(255,236,214,0) 80%);filter:blur(1px);transform:translate(-50%,-50%) rotate(-14deg)}
-@media (max-width:899px){.ts__sun i:nth-child(1){width:800px;height:800px}.ts__sun i:nth-child(2){width:190px;height:190px}.ts__sun i:nth-child(3){width:760px;height:3px}}
