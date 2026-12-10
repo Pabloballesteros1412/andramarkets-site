@@ -744,6 +744,20 @@
       "status": "published",
       "v": 2
     },
+    "16343242547": {
+      "created_at": "2026-12-09T22:48:38Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 48421434363,
+      "status": "rejected",
+      "v": 2
+    },
+    "16346460523": {
+      "created_at": "2026-12-09T23:11:03Z",
+      "date": "2026-12-09",
+      "run_id": 48426959343,
+      "status": "published",
+      "v": 2
+    },
     "9427841672": {
       "created_at": "2026-08-20T23:06:56Z",
       "date": "2026-08-20",
