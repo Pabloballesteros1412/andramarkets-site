@@ -69,6 +69,7 @@ tools, an economic calendar, a daily close note, a research library, interview p
 - `assets/terminal.js`, `assets/terminal.css`: the paper trading terminal behind the Trading Simulator, Trade the History and the Panic Test (`simulators/trading-simulator/`, `simulators/trade-the-history/`, `simulators/panic-test/`; DESIGN.md, The terminal). Its markup is `terminal_page()` in `tools/build_site.py`; `docs/proposals/trading-terminal.html` is the mock the owner approved, kept for reference with made-up prices.
 - `assets/fed-game.js`, `assets/portfolio-game.js`, `tools/sim_data.py`, `tools/sim_content.py`: Guess the Fed and the Portfolio Builder, the Simulators' history fetched at deploy time and the historical episodes the games reveal (below).
 - `assets/calendar.js`: the calendar's week tabs, filters and today mark.
+- `assets/calendar-days.js`: the calendar page by day (`calendar/`): one week at a time as a strip of days, the chosen day as a list, one line of filters, and the countdown to the next event of high importance. `assets/calendar.js` now serves only the week pages, and `assets/calendar-next.js` no page.
 - `assets/profile.js`, `worker/`: the live company data on the Companies pages (search, live price, news, analysts, other US companies) and the Cloudflare Worker it reads from (below).
 - `tools/make_mark.py`: makes the transparent header and footer marks from `andra-horse.png`.
 - `tools/make_horse_particles.py`: makes `assets/horse-particles.webp`, the horse the homepage forms from particles and then shows (from `andra-horse.png`).

@@ -5684,6 +5684,82 @@ def cal_table(days, sources, now, today, label="Calendar"):
             f'{bodies}</table><p class="cl__empty" hidden>Nothing matches these filters this week.</p></div>')
 
 
+def cal_item(e, sources, now):
+    """One event of the calendar page's day lists (owner-approved mock, 10 Dec 2026): the clock, the name, and the
+    figures at the right. The same facts as cal_row, which the week pages and the homepage keep."""
+    kind, market = e.get("kind", "macro"), e.get("market", "us")
+    stamp = None
+    if kind == "earnings" and market != "us" and e.get("timing") in ("before", "after") and e.get("stamp"):
+        stamp = e["stamp"]
+    elif kind != "earnings" and e.get("utc"):
+        stamp = e["utc"]
+    if stamp:
+        t = dt.datetime.fromisoformat(stamp)
+        when = f'<time datetime="{stamp}">{clock(t.astimezone(NY))}</time><small>{clock(t.astimezone(MADRID))} Madrid</small>'
+    elif kind == "earnings":
+        when = TIMING[e.get("timing") or "none"]
+    else:
+        when = "Time not given" if e.get("no_time") else "All day"
+    sub = [esc(e["country"]), dict(CAL_TYPES)[kind]]
+    if kind == "earnings":
+        sub.append("Estimated date" if e.get("status") != "confirmed" else "Confirmed date")
+        if e.get("report_type"):
+            sub.append(esc(e["report_type"]))
+        if stamp:
+            sub.append(f'{"Before" if e["timing"] == "before" else "After"} the local {"open" if e["timing"] == "before" else "close"}')
+    else:
+        sub.append(esc(sources.get(e["src"], {}).get("name", "")))
+    figure = mv if e.get("ind") in CAL_MOVES else (lambda x: x)
+    prev = figure(esc(e.get("previous") or ""))
+    if prev and e.get("prev_period") and kind == "earnings":
+        prev += f", {esc(e['prev_period'])}"
+    released = now >= (dt.datetime.fromisoformat(e["utc"]) if e.get("utc")
+                       else dt.datetime.combine(dt.date.fromisoformat(e["date"]), dt.time(23, 59), NY))
+    if e.get("actual"):
+        actual = f'<a class="cw__act" href="{esc(e.get("actual_url") or e["url"])}">{figure(esc(e["actual"]))} {icon("arrow-up-right")}</a>'
+    elif released and (e.get("ind") or kind == "earnings") and (e.get("previous") or kind == "earnings"):
+        actual = '<span class="cw__pending">Figures pending</span>'
+    else:
+        actual = ""
+    figs = ""
+    if prev:
+        figs += f'<div class="cw__fig"><span>{"Estimate" if kind == "earnings" else "Previous"}</span>{prev}</div>'
+    if actual:
+        figs += f'<div class="cw__fig"><span>Actual</span>{actual}</div>'
+    react = cal_reaction(e, now) if kind == "earnings" else ""
+    title = esc(e["title"])
+    if e.get("url") and kind != "earnings":
+        title = f'<a href="{esc(e["url"])}">{title}</a>'
+    er = f' data-er="{market}"' if kind == "earnings" else ""
+    return (f'<li class="cw__row{" is-high" if e["imp"] == "High" else ""}" data-kind="{kind}" '
+            f'data-region="{esc(region_chip(e["country"]))}"{er} data-imp="{e["imp"]}">'
+            f'<div class="cw__time">{when}</div>'
+            f'<div class="cw__what"><p class="cw__title">{title}</p><p class="cw__sub">{" · ".join(x for x in sub if x)}</p></div>'
+            f'<div class="cw__figs">{figs}{react}</div></li>')
+
+
+def cal_week_view(days, monday, i, sources, now, today):
+    """One week of the calendar page: its days as a strip of large numbers and one list per day. Monday to Friday
+    always, the weekend only when something falls on it."""
+    span = [monday + dt.timedelta(days=k) for k in range(7)]
+    span = [d for d in span if d.weekday() < 5 or days.get(d)]
+    first = today if today in span else next((d for d in span if days.get(d)), span[0])
+    strip = panels = ""
+    for d in span:
+        ev = sorted(days.get(d, []), key=cal_sort)
+        high = sum(e["imp"] == "High" for e in ev)
+        strip += (f'<button type="button" class="cw__day" data-day="{d}" aria-pressed="{"true" if d == first else "false"}">'
+                  f'<span class="cw__dow">{"Today" if d == today else f"{d:%A}"}</span><span class="cw__num">{d.day}</span>'
+                  f'<span class="cw__count">{len(ev)} event{"" if len(ev) == 1 else "s"}{f" · {high} high" if high else ""}</span></button>')
+        head = f"Today, {cal_day_label(d)}" if d == today else cal_day_label(d)
+        panels += (f'<section class="cw__panel" id="d-{d}" data-day="{d}" data-label="{cal_day_label(d)}"><h2 class="cw__h">{head}</h2>'
+                   f'<ol class="cw__list">{"".join(cal_item(e, sources, now) for e in ev)}</ol>'
+                   f'<p class="cw__none"{" hidden" if ev else ""}>Nothing scheduled.</p></section>')
+    name = ("This week, " if i == 0 else "Next week, " if i == 1 else "") + week_label(monday)
+    return (f'<div class="cw__wk" data-week="{monday}" data-name="{name}"><h2 class="cw__wkname">{name}</h2>'
+            f'<div class="cw__strip" role="group" aria-label="Day" hidden>{strip}</div>{panels}</div>')
+
+
 def cal_days(events, start, end):
     days = {}
     for e in events:
@@ -5769,35 +5845,37 @@ def cal_updated(cal):
 
 
 def calendar_page(cal, now):
+    """The calendar by day (owner-approved mock, 10 Dec 2026: "esto si me gusta, pero manten todo el fondo
+    estrellado"): the next event with its countdown, the week as a strip of days, one line of filters and the
+    chosen day as a list. assets/calendar-days.js picks the week, the day and the filter and runs the countdown;
+    without it every week and day is listed in full. The week pages and the homepage keep the table."""
     today = cal_today()
     first = week_of(today)
     weeks = [first + dt.timedelta(weeks=i) for i in range(CAL_WEEKS)]
-    end = weeks[-1] + dt.timedelta(days=6)
     events = list(cal.get("events", {}).values())
-    days = cal_days(events, first, end)
-    tabs = "".join(
-        f'<button type="button" class="chip" data-week="{w}" aria-pressed="{"true" if i == 0 else "false"}">'
-        f'{"This week, " if i == 0 else "Next week, " if i == 1 else ""}{week_label(w)}</button>'
-        for i, w in enumerate(weeks))
-    body = f"""<main id="main" class="page cl">
+    days = cal_days(events, first, weeks[-1] + dt.timedelta(days=6))
+    views = "".join(cal_week_view(days, w, i, CAL_SOURCES, now, today) for i, w in enumerate(weeks))
+    kinds = "".join(f'<button type="button" class="cw__f" data-f="{k}" aria-pressed="{"true" if k == "all" else "false"}">{label}</button>'
+                    for k, label in [("all", "Everything"), ("high", "High importance")] + CAL_TYPES)
+    regions = "".join(f'<option value="{r}">{r}</option>' for r in CAL_REGIONS)
+    body = f"""<main id="main" class="page cw">
   <div class="wrap">
-    <header class="page__head cl__head">
+    <header class="cw__head">
       <h1 class="page__title">Calendar</h1>
-      <p class="lede">Releases, central banks, market structure and the earnings of the largest companies in the US, Europe and Asia, five weeks ahead. Times in New York and Madrid.</p>
-      <p class="note__meta">{cal_updated(cal)}</p>
+      <p class="note__meta">{cal_updated(cal)} Times in New York and Madrid.</p>
+      <a class="cw__next" hidden><span class="cw__label">Next</span><span class="cw__clock" role="timer" aria-live="off"></span><b class="cw__nexttitle"></b><span class="cw__nextsub"></span></a>
     </header>
-    <div class="cl__controls" hidden>
-      <div class="filters cl__weeks" role="group" aria-label="Week">{tabs}</div>
-      {cal_filters()}
-    </div>
-    {cal_table(days, CAL_SOURCES, now, today) if days else '<p class="cl__none">The calendar fills at the next deploy.</p>'}
+    <div class="cw__weekbar" hidden><button type="button" class="cw__arrow" data-step="-1" aria-label="Previous week">{icon("arrow-right")}</button><p class="cw__week" aria-live="polite"></p><button type="button" class="cw__arrow" data-step="1" aria-label="Next week">{icon("arrow-right")}</button></div>
+    <div class="cw__filters" hidden><div class="cw__kinds" role="group" aria-label="Show">{kinds}</div><label class="cw__region"><span class="visually-hidden">Region</span><select><option value="all">Every region</option>{regions}</select></label></div>
+    <p class="visually-hidden cw__status" role="status" aria-live="polite"></p>
+    {views if days else '<p class="cw__none">The calendar fills at the next deploy.</p>'}
     {cal_sources_section(cal)}
   </div>
 </main>"""
     return shell(
         title="Calendar: Andra Markets",
         desc="Market-moving releases, central bank meetings, market structure and the earnings of the largest companies in the US, Europe and Asia, five weeks ahead, in New York and Madrid time.",
-        body=body, home="../", base="../", path="calendar/", scripts=("calendar.js", "calendar-next.js"))
+        body=body, home="../", base="../", path="calendar/", scripts=("calendar-days.js",))
 
 
 def calendar_week(cal, monday, now, weeks):
