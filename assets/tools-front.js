@@ -1,63 +1,9 @@
-/* Andra Markets: the Tools front (tools-map/; owner-approved mock, 10 Dec 2026). Mars rising from the
-   bottom left corner, lit from the right and turning very slowly: one WebGL shader casts each pixel
-   at the sphere and reads the planet's map (Solar System Scope, CC BY 4.0, from NASA imagery; credited
-   in Sources). Between the Lab and Simulators, on wide screens only, the efficient frontier in light:
-   a cloud of portfolios (risk across, return up) and the edge none of them passes, on a 2D canvas.
-   With no WebGL the planet's canvas stays empty and the page is its two lists. */
+/* Andra Markets: the Tools front (tools-map/; owner-approved mock, 10 Dec 2026). Mars is drawn by
+   assets/front-planet.js. This is what stands between the Lab and Simulators, on wide screens only: the
+   efficient frontier in light, a cloud of portfolios (risk across, return up) and the edge none of them
+   passes, on a 2D canvas. */
 (function () {
   "use strict";
-  var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  (function mars() {
-    var cv = document.querySelector(".ts__planet"); if (!cv) return;
-    var gl = cv.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: false }); if (!gl) return;
-    function sh(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
-    var pr = gl.createProgram();
-    gl.attachShader(pr, sh(gl.VERTEX_SHADER, "attribute vec2 a; void main(){ gl_Position = vec4(a, 0., 1.); }"));
-    gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, [
-      "precision highp float; uniform sampler2D map; uniform vec3 c; uniform float rot;",   // c: centre x, y and radius, in device pixels
-      "const vec3 L = vec3(.8386, -.1048, -.5451); const float PI = 3.14159265;",
-      "vec3 lin(vec3 v){ return mix(v / 12.92, pow((v + .055) / 1.055, vec3(2.4)), step(.04045, v)); }",
-      "vec3 enc(vec3 v){ v = clamp(v, 0., 1.); return mix(v * 12.92, 1.055 * pow(v, vec3(1. / 2.4)) - .055, step(.0031308, v)); }",
-      "void main(){ vec2 p = (gl_FragCoord.xy - c.xy) / c.z; float d = length(p), px = 1.5 / c.z;",
-      " if (d < 1.) { vec3 N = vec3(p, sqrt(1. - d * d)); float l = dot(N, L), lit = smoothstep(-.1, .25, l);",
-      "  float cx = cos(.3), sx = sin(.3); vec3 o = vec3(N.x, N.y * cx + N.z * sx, N.z * cx - N.y * sx);",   // the planet's tilt, undone
-      "  float cy = cos(rot), sy = sin(rot); o = vec3(o.x * cy - o.z * sy, o.y, o.z * cy + o.x * sy);",       // and its turn
-      "  vec2 uv = vec2(fract(atan(o.z, -o.x) / (2. * PI)), 1. - acos(clamp(o.y, -1., 1.)) / PI);",
-      "  vec3 col = lin(texture2D(map, uv).rgb) * (.006 + 1.25 * smoothstep(-.02, .7, l));",
-      "  col += vec3(.95, .62, .42) * pow(1. - N.z, 4.) * lit * .35;",
-      "  gl_FragColor = vec4(enc(col), 1.) * smoothstep(1., 1. - px, d); }",
-      " else { float q = d / 1.02; if (q >= 1.) { gl_FragColor = vec4(0.); return; }",                        // the thin air at the edge
-      "  float z = sqrt(1. - q * q), g = pow(clamp(z / .2, 0., 1.), 3.5) * .3 * smoothstep(-.2, .3, dot(vec3(p / 1.02, z), L));",
-      "  vec3 a = enc(vec3(.9, .6, .45) * g) * g; gl_FragColor = vec4(a, max(a.r, a.g)); } }"
-    ].join("\n")));
-    gl.linkProgram(pr); if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return;
-    gl.useProgram(pr);
-    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
-    var a = gl.getAttribLocation(pr, "a"); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0);
-    var uc = gl.getUniformLocation(pr, "c"), ur = gl.getUniformLocation(pr, "rot"), ready = false, seen = true, raf = 0, t0 = performance.now(), last = 0;
-    function size() {
-      var r = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight; if (!w || !h) return;
-      cv.width = Math.round(w * r); cv.height = Math.round(h * r); gl.viewport(0, 0, cv.width, cv.height);
-      var wide = w > h, rad = wide ? h * 0.74 : w * 0.88;                      // a little under a third of a wide screen
-      gl.uniform3f(uc, (wide ? w * 0.06 : w * 0.02) * r, (wide ? -h * 0.2 : -rad * 0.3) * r, rad * r);
-    }
-    function draw(t) { gl.uniform1f(ur, 1.2 + (still ? 0 : (t - t0) / 1000 * 0.004)); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLES, 0, 3); }
-    function frame(t) { raf = 0; if (!ready || !seen) return; if (t - last > 60) { last = t; draw(t); } if (!still) raf = requestAnimationFrame(frame); }
-    function go() { if (!raf) raf = requestAnimationFrame(frame); }
-    var img = new Image();
-    img.onload = function () {
-      gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
-      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, img);
-      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
-      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-      ready = true; size(); last = 0; draw(performance.now()); cv.classList.add("is-on"); go();
-    };
-    img.src = cv.getAttribute("data-tex");
-    addEventListener("resize", function () { if (ready) { size(); draw(performance.now()); } });
-    if (window.IntersectionObserver) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; if (seen) go(); }).observe(cv);
-  })();
-
   (function frontier() {
     var c = document.querySelector(".ts__fr"); if (!c) return;
     var seed = 7; function rnd() { return (seed = (seed * 16807) % 2147483647) / 2147483647; }

@@ -666,10 +666,10 @@ a.nav__btn{display:inline-flex}
 @media (prefers-reduced-motion:reduce){.wp-line,.wp-stop,.wp-sky,.wp-win--live{animation:none;stroke-dashoffset:0;transition:none}}
 
 /* Tools front (tools-map/; owner-approved mock, 10 Dec 2026): Mars in the bottom left corner (assets/tools-front.js), the Lab and Simulators either side, level, and between them on wide screens the efficient frontier in light. */
-.page:has(.ts){background:none}
+.page:has(.ts),.page:has(.mf){background:none}
 .ts{position:relative}.ts .page__title{text-align:center;margin:0}
-.ts__planet{position:absolute;top:0;left:0;width:100%;height:100vh;height:100svh;z-index:-1;display:block;pointer-events:none;opacity:0;transition:opacity 1.2s ease;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}
-.ts__planet.is-on{opacity:1}
+.front-planet{position:absolute;top:0;left:0;width:100%;height:100vh;height:100svh;z-index:-1;display:block;pointer-events:none;opacity:0;transition:opacity 1.2s ease;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}
+.front-planet.is-on{opacity:1}
 .ts__stage{height:36px}.ts__fr{display:none}
 .ts__nav{display:grid;gap:40px;text-align:center}
 .ts .ts__name{display:block;font-size:2rem;font-weight:700!important;letter-spacing:-.035em;line-height:1.1;color:var(--ink-head);text-decoration:none}
@@ -686,7 +686,22 @@ a.nav__btn{display:inline-flex}
   .ts__col{pointer-events:auto;width:21%}.ts__col--l{text-align:right}
   .ts__col ul{margin-bottom:14px;scroll-margin-top:100vh}.ts__col li a{padding:4px 0}
 }
-@media (prefers-reduced-motion:reduce){.ts__planet,.ts__col li a{transition:none}}
+@media (prefers-reduced-motion:reduce){.front-planet,.ts__col li a,.mf .mf__name{transition:none}}
+/* Markets front (markets/; owner-approved mock, 10 Dec 2026): Jupiter in the bottom right corner (assets/front-planet.js), three sections at each side and Live Markets under a price line in light (assets/markets-front.js); names only. */
+.mf{position:relative;min-height:calc(100vh - 150px);min-height:calc(100svh - 150px)}.mf .page__title{text-align:center;margin:0}
+.mf__stage{height:36px}.mf__line{display:none}
+.mf__nav,.mf__col{display:grid;gap:26px;text-align:center}
+.mf .mf__name{display:block;font-size:2rem;font-weight:700!important;letter-spacing:-.03em;line-height:1.1;color:var(--ink-head);text-decoration:none!important;transition:color .15s}
+.mf .mf__name:hover,.mf .mf__name:focus-visible{color:var(--ink)!important}
+.mf .mf__name:focus-visible{outline:1px solid var(--ink);outline-offset:6px}
+@media (min-width:900px){
+  .mf{min-height:clamp(640px,calc(100vh - 150px),920px)}
+  .mf__stage{position:absolute;left:50%;top:150px;width:min(720px,50%);height:auto;transform:translateX(-50%);pointer-events:none}
+  .mf__line{display:block;width:100%;aspect-ratio:16/9}
+  .mf__nav{position:relative;display:flex;align-items:flex-start;justify-content:space-between;margin-inline:max(0px,calc(50% - 664px));padding:36px 0 48px;text-align:left;pointer-events:none}
+  .mf__col{pointer-events:auto;width:23%;gap:34px}.mf__col--l{text-align:right}.mf__col--r{text-align:left}
+  .mf__col--c{position:absolute;left:50%;top:calc(66px + min(720px,50vw) * .5625 - 56px);width:auto;transform:translateX(-50%);text-align:center}
+}
 
 /* The question games (assets/quiz-game.js): what a round shows, and its choices. */
 .sim-page .up{color:var(--up-text)}.sim-page .down{color:var(--down-text)}

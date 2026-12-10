@@ -51,9 +51,11 @@ tools, an economic calendar, a daily close note, a research library, interview p
   (Solar System Scope, CC BY 4.0, from NASA imagery; credited on the page). A 2D canvas on top draws the
   Board and the twelve Reserve Banks, the arcs between them and the light on the arcs. Banks voting on
   the FOMC this year are brighter, by the committee's rotation; a click goes to the policy panel.
-- `assets/tools-front.js`, `assets/mars.jpg`: the Tools front (`tools-map/`). Mars in the bottom left corner, drawn by one WebGL
-  shader from the planet's map (Solar System Scope, CC BY 4.0, from NASA imagery; credited in Data sources), and on wide
-  screens the efficient frontier in light on a 2D canvas. Without WebGL the page is its two lists.
+- `assets/front-planet.js`, `assets/mars.jpg`, `assets/jupiter.jpg`: the planet of a group's front (Mars on `tools-map/`, Jupiter on
+  `markets/`), drawn by one WebGL shader from the planet's map (Solar System Scope, CC BY 4.0, from NASA imagery; credited in
+  Data sources); the canvas's `data-planet` says where it stands and how it is lit. Without WebGL the page is its links.
+- `assets/tools-front.js`, `assets/markets-front.js`: what stands in the middle of those fronts on wide screens, on a 2D canvas:
+  the efficient frontier in light (Tools) and a price line in light (Markets, a drawing, not market data).
 - `assets/earth.js`, `assets/earth-geo.js`, `assets/earth-day.jpg`, `assets/earth-night.jpg`, `assets/earth-relief.jpg`: the Earth on the World markets page. A WebGL sphere textured with NASA's Blue Marble and Black Marble imagery (public domain; greyscale, 2048 by 1024) and a relief map, lit where it is day; the 50 markets' countries (Natural Earth outlines, public domain) are painted over it, coloured for their last session. A click on a country adds it to the comparison. Its data (`world_globe` in `tools/build_site.py`) comes from `tools/world_data.py`, which keeps each index's last move (`d1`) and a year of weekly returns (`wk`) beside the radar's figures. With no WebGL the section stays hidden.
 - `assets/globe.js`: the globe on the Companies index: every company as a point on a turning sphere, joined to the companies it moves with; a click opens the company's page. Its ties are measured at build time (`globe_data` in `tools/build_site.py`) from the Lab's closes, weekly over 104 weeks.
 - `assets/banks-map.js`: the map at the top of Central banks. It reads the page's table of every central bank the BIS follows (38) and draws each as a knot of light on the rim, tied to its region's knot in the middle, with its economy, policy rate and last move beside it; a bank that moved lately is brighter. Pointing at one shows its rises and cuts since 2015; a press goes to its row. `tools/centralbanks_data.py` reads the BIS series for every area.

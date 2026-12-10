@@ -1874,11 +1874,17 @@ def tool_groups(groups, row):
         for key, name, slugs in groups) + "</div>"
 
 
+def front_planet(tex, **look):
+    """The planet behind a group's front (assets/front-planet.js): its map and what differs from one to the next."""
+    look["tex"] = f"../assets/{tex}?v={ver(tex)}"
+    return f"<canvas class=\"front-planet\" data-planet='{json.dumps(look)}' aria-hidden=\"true\"></canvas>"
+
+
 def tools_map_page():
     """The Tools front (owner-approved mock, 10 Dec 2026; until then two atoms, and before them one map of the six
     themes): Mars rising from the bottom left corner, the Lab at the left and Simulators at the right, level, each
     a list of its tools in its themes, and between them, on wide screens, the efficient frontier in light.
-    assets/tools-front.js draws the planet and the frontier; without it the page is the two lists. Each theme's
+    assets/front-planet.js draws the planet and assets/tools-front.js the frontier; without it the page is the two lists. Each theme's
     list carries the name the old section addresses arrive at (tools-map/#options)."""
     def tool(slug):
         if any(t[0] == slug for t in LAB_TOOLS):
@@ -1901,7 +1907,9 @@ def tools_map_page():
             + col("r", "simulators", "Simulators", f"{n_sim} simulators and the leagues", SIM_GROUPS, leagues))
 
     total = sum(len(t[4]) for t in TOOL_THEMES)
-    body = f"""<canvas class="ts__planet" data-tex="../assets/mars.jpg?v={ver("mars.jpg")}" aria-hidden="true"></canvas>
+    mars = front_planet("mars.jpg", light=[.8, -.1, -.52], tilt=.3, rim=[.95, .62, .42, .35], air=[.9, .6, .45],
+                        wide=[.06, -.2, .74], tall=[.02, -.3, .88], turn=1.2, spin=.004)
+    body = f"""{mars}
 <main id="main" class="page chp">
   <div class="wrap"><section class="ts">
     <h1 class="page__title">Tools</h1>
@@ -1911,7 +1919,7 @@ def tools_map_page():
 </main>"""
     return shell(title="Tools: Andra Markets", desc=f"{total} interactive tools and simulators that run in your browser: options, bonds, "
                  "risk and portfolio, valuation and growth in the Lab; market replays and strategy games in Simulators.",
-                 body=body, home="../", base="../", path="tools-map/", scripts=("tools-front.js",))
+                 body=body, home="../", base="../", path="tools-map/", scripts=("front-planet.js", "tools-front.js"))
 
 
 # The Careers map (owner, 19 Nov 2026: "the same as Tools"): each section and the parts of it a
@@ -1944,7 +1952,10 @@ CAREERS_MAP = (
 
 
 def markets_map_page():
-    """Every Markets section and its parts on one map, drawn by the Tools map's script in violet."""
+    """The Markets front (owner-approved mock, 10 Dec 2026; until then a map of every section and its parts, which
+    read badly on phones): Jupiter rising from the bottom right corner, three sections at each side and Live Markets
+    under a price line in light, names only (owner: "quita los subtitulos"; the parts stay here for the record and
+    are reached from each section). assets/front-planet.js draws the planet, assets/markets-front.js the line."""
     groups_ = (
         ("live-markets", "Live Markets", "live-markets/",
          (("Chart", "live-markets/#lm-chart"), ("Market overview", "live-markets/#lm-overview"),
@@ -1967,22 +1978,20 @@ def markets_map_page():
          (("The globe", "companies/#co-globe-h"), ("Technology", "companies/#technology"),
           ("Financials", "companies/#financials"), ("Health care", "companies/#health-care"), ("Energy", "companies/#energy"))),
     )
-    groups = "".join(
-        f'<li data-key="{key}"><a class="tools-map__name" href="../{href}">{name}</a><ol>'
-        + "".join(f'<li><a href="../{h}">{label}</a></li>' for label, h in parts) + "</ol></li>"
-        for key, name, href, parts in groups_)
-    body = f"""<main id="main" class="page">
-  <div class="wrap">
-    <header class="page__head">
-      <h1 class="page__title">Markets</h1>
-      <p class="lede">Prices, rates and what is coming.<span class="tool-map__hint"> Drag a section where you like.</span><span class="tools-map__touch"> Spread two fingers to enlarge the map.</span></p>
-    </header>
-    <nav class="tools-map tools-map--violet" data-page="markets" data-tint='["208,190,255","172,144,255","132,104,255"]' aria-label="Markets"><ol>{groups}</ol></nav>
-  </div>
+    name = {key: f'<a class="mf__name" href="../{href}">{name}</a>' for key, name, href, _ in groups_}
+    jupiter = front_planet("jupiter.jpg", light=[-.8, .1, -.52], tilt=.75, rim=[.9, .8, .7, .2], air=[.85, .8, .75],
+                           wide=[.92, -.42, .8], tall=[.98, -.42, .8], turn=1.2, spin=.012)
+    body = f"""{jupiter}
+<main id="main" class="page chp">
+  <div class="wrap"><section class="mf">
+    <h1 class="page__title">Markets</h1>
+    <div class="mf__stage"><canvas class="mf__line" aria-hidden="true"></canvas></div>
+    <nav class="mf__nav" aria-label="Markets"><div class="mf__col mf__col--c">{name["live-markets"]}</div><div class="mf__col mf__col--l">{name["dashboards"]}{name["fed-rates"]}{name["calendar"]}</div><div class="mf__col mf__col--r">{name["world"]}{name["fx"]}{name["companies"]}</div></nav>
+  </section></div>
 </main>"""
     return shell(title="Markets: Andra Markets", desc="Prices, rates and what is coming: dashboards, the Fed and rates, the calendar, "
                  f"fifty world markets, thirty-nine currencies and {CO_TOTAL} companies. By Andra Markets.",
-                 body=body, home="../", base="../", path="markets/", scripts=("tools-map.js",))
+                 body=body, home="../", base="../", path="markets/", scripts=("front-planet.js", "markets-front.js"))
 
 
 def research_map_page(notes):
@@ -4395,9 +4404,9 @@ DATA_SOURCES = [
     # The Crypto globe's pictures are CC BY 4.0, which asks for credit: given here since the Crypto
     # front no longer carries a source line (owner, 28 Nov 2026); Where it trades still credits them.
     ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
-     "The Earth's surface, clouds and city lights on the Crypto globe, and the surface of Mars on the Tools "
-     'front, from NASA imagery, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
-     "Crypto, Tools", "Fixed pictures"),
+     "The Earth's surface, clouds and city lights on the Crypto globe, Mars on the Tools front and Jupiter on "
+     'the Markets front, from NASA imagery, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
+     "Crypto, Tools, Markets", "Fixed pictures"),
     # Crypto (tools/crypto_data.py) and Hedge Fund Data (tools/*_data.py, hedgefund-data.yml): each
     # screen credits its source where it is read; listed here as well so this page is complete.
     ("CoinGecko", "https://www.coingecko.com/",
