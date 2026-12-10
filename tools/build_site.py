@@ -1995,7 +1995,10 @@ def markets_map_page():
 
 
 def research_map_page(notes):
-    """Every Research section and its parts on one map, drawn by the Tools map's script in warm gold."""
+    """The Research front (owner-approved mock, 10 Dec 2026; until then a gold map of every section and its parts):
+    the Moon as a horizon along the foot, three sections at each side and the Filing Analyzer under a bell curve in
+    light, names only (the parts stay here for the record). assets/front-planet.js draws the Moon,
+    assets/research-front.js the curve."""
     latest = max((n["date"] for n in notes), default=None)
     month = f"reports/#m-{latest[:7]}" if latest else "reports/"
     groups_ = (
@@ -2017,22 +2020,20 @@ def research_map_page(notes):
          (("Since 1928", "market-history/#mh-over-t"), ("Every episode", "market-history/#mh-tl-t"))),
         ("analyzer", "Filing Analyzer", "analyzer/", (("Read a filing", "analyzer/"),)),
     )
-    groups = "".join(
-        f'<li data-key="{key}"><a class="tools-map__name" href="../{href}">{name}</a><ol>'
-        + "".join(f'<li><a href="../{h}">{label}</a></li>' for label, h in parts) + "</ol></li>"
-        for key, name, href, parts in groups_)
-    body = f"""<main id="main" class="page">
-  <div class="wrap">
-    <header class="page__head">
-      <h1 class="page__title">Research</h1>
-      <p class="lede">What happened and why, on the record.<span class="tool-map__hint"> Drag a section where you like.</span><span class="tools-map__touch"> Spread two fingers to enlarge the map.</span></p>
-    </header>
-    <nav class="tools-map tools-map--gold" data-page="research" data-tint='["255,214,150","255,190,110","255,160,70"]' aria-label="Research"><ol>{groups}</ol></nav>
-  </div>
+    name = {key: f'<a class="mf__name" href="../{href}">{name}</a>' for key, name, href, _ in groups_}
+    moon = front_planet("moon.jpg", light=[-.75, .42, -.2], tilt=.2, rim=[0, 0, 0, 0], air=[0, 0, 0],
+                        wide=[.5, -1.28, 1.5], tall=[.5, -.78, 1.6], turn=2.2, spin=.003)
+    body = f"""{moon}
+<main id="main" class="page chp">
+  <div class="wrap"><section class="mf">
+    <h1 class="page__title">Research</h1>
+    <div class="mf__stage"><canvas class="mf__line rf__bell" aria-hidden="true"></canvas></div>
+    <nav class="mf__nav" aria-label="Research"><div class="mf__col mf__col--l">{name["reports"]}{name["research"]}{name["chart-of-the-day"]}</div><div class="mf__col mf__col--r">{name["central-banks"]}{name["recession-watch"]}{name["market-history"]}</div><div class="mf__col mf__col--c">{name["analyzer"]}</div></nav>
+  </section></div>
 </main>"""
     return shell(title="Research: Andra Markets", desc="What happened and why, on the record: the daily note, the Research Library, the "
                  "chart of the day, central banks, recession watch and market history. By Andra Markets.",
-                 body=body, home="../", base="../", path="research-map/", scripts=("tools-map.js",))
+                 body=body, home="../", base="../", path="research-map/", scripts=("front-planet.js", "research-front.js"))
 
 
 def careers_map_page():
@@ -4404,9 +4405,9 @@ DATA_SOURCES = [
     # The Crypto globe's pictures are CC BY 4.0, which asks for credit: given here since the Crypto
     # front no longer carries a source line (owner, 28 Nov 2026); Where it trades still credits them.
     ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
-     "The Earth's surface, clouds and city lights on the Crypto globe, Mars on the Tools front and Jupiter on "
-     'the Markets front, from NASA imagery, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
-     "Crypto, Tools, Markets", "Fixed pictures"),
+     "The Earth's surface, clouds and city lights on the Crypto globe, Mars on the Tools front, Jupiter on the "
+     'Markets front and the Moon on the Research front, from NASA imagery, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
+     "Crypto, Tools, Markets, Research", "Fixed pictures"),
     # Crypto (tools/crypto_data.py) and Hedge Fund Data (tools/*_data.py, hedgefund-data.yml): each
     # screen credits its source where it is read; listed here as well so this page is complete.
     ("CoinGecko", "https://www.coingecko.com/",
