@@ -35,16 +35,20 @@ const still = matchMedia("(prefers-reduced-motion: reduce)").matches, t0 = perfo
     const g = c.getContext("2d"); g.scale(r, r); g.clearRect(0, 0, w, h);
     const X = s => w * (.27 + (s - s0) * 1.0), Y = m => h * (.5 - m * .7);
     g.globalCompositeOperation = "lighter";
-    for (const [rad, al] of [[.26, .30], [.12, .28]]) { const cx = X(s0) + w * .05, a = g.createRadialGradient(cx, Y(0), 0, cx, Y(0), w * rad);          // the aura
+    for (const [rad, al] of [[.31, .5], [.2, .45], [.09, .6]]) { const cx = X(s0) + w * .05, a = g.createRadialGradient(cx, Y(0), 0, cx, Y(0), w * rad);          // the aura
       a.addColorStop(0, "rgba(170,190,255," + al + ")"); a.addColorStop(.45, "rgba(140,160,255," + al * .3 + ")"); a.addColorStop(1, "rgba(120,140,255,0)"); g.fillStyle = a; g.fillRect(0, 0, w, h); }
     for (const [s, m, q] of pts) { const x = X(s), y = Y(m); if (x > w * .96) continue; const near = Math.exp(-(s - sig(m)) * 9), f = 1 - x / w;
-      g.fillStyle = "rgba(225,232,255," + (.10 + .6 * near * q) * f + ")"; g.beginPath(); g.arc(x, y, .5 + 1.1 * q * near, 0, 7); g.fill(); }
+      g.fillStyle = "rgba(225,232,255," + (.14 + .8 * near * q) * f + ")"; g.beginPath(); g.arc(x, y, .5 + 1.1 * q * near, 0, 7); g.fill(); }
+    for (let i = 0; i < 9; i++) { const m = (i / 8 - .5) * .9, cx = X(sig(m) + .07), cy = Y(m), rr = w * (.16 - Math.abs(m) * .12), a = g.createRadialGradient(cx, cy, 0, cx, cy, rr), al = .16 * (1 - Math.abs(m) * 1.5);   // gas inside the curve
+      a.addColorStop(0, "rgba(150,172,255," + al + ")"); a.addColorStop(1, "rgba(120,140,255,0)"); g.fillStyle = a; g.fillRect(0, 0, w, h); }
     const path = (m0, m1) => { g.beginPath(); for (let i = 0; i <= 80; i++) { const m = m0 + (m1 - m0) * i / 80; g[i ? "lineTo" : "moveTo"](X(sig(m)), Y(m)); } };
-    const stroke = (m0, m1, al) => { for (const [lw, bl, o] of [[14, 44, .10], [5, 20, .34], [1.8, 8, 1]]) { path(m0, m1);
+    const stroke = (m0, m1, al) => { for (const [lw, bl, o] of [[46, 90, .07], [22, 60, .12], [8, 28, .4], [2.2, 10, 1]]) { path(m0, m1);
       const gr = g.createLinearGradient(X(s0), 0, w * .9, 0); gr.addColorStop(0, "rgba(255,255,255," + o * al + ")"); gr.addColorStop(.45, "rgba(235,240,255," + o * al * .8 + ")"); gr.addColorStop(1, "rgba(200,212,255,0)");
       g.strokeStyle = gr; g.lineWidth = lw; g.lineCap = "round"; g.shadowColor = "rgba(170,190,255,.9)"; g.shadowBlur = bl; g.stroke(); } };
     stroke(0, .6, 1); stroke(-.6, 0, .38);
-    g.shadowBlur = 30; g.shadowColor = "#cfd9ff"; g.fillStyle = "#fff"; for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(X(s0), Y(0), 3.2, 0, 7); g.fill(); }
+    g.shadowBlur = 30; g.shadowColor = "#cfd9ff"; g.fillStyle = "#fff"; for (let i = 0; i < 4; i++) { g.beginPath(); g.arc(X(s0), Y(0), 3.6, 0, 7); g.fill(); }
+    g.shadowBlur = 0; for (const [dx, dy, len] of [[1, 0, .2], [0, 1, .13]]) { const L = w * len, x = X(s0), y = Y(0), gr = g.createLinearGradient(x - dx * L, y - dy * L, x + dx * L, y + dy * L);   // the star at the turn
+      gr.addColorStop(0, "rgba(200,212,255,0)"); gr.addColorStop(.5, "rgba(255,255,255,.9)"); gr.addColorStop(1, "rgba(200,212,255,0)"); g.strokeStyle = gr; g.lineWidth = 1.2; g.beginPath(); g.moveTo(x - dx * L, y - dy * L); g.lineTo(x + dx * L, y + dy * L); g.stroke(); }
   }
   draw(); addEventListener("resize", draw);
 })();
