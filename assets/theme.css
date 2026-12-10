@@ -670,6 +670,7 @@ a.nav__btn{display:inline-flex}
 .ts{position:relative}.ts .page__title{text-align:center;margin:0}
 .front-planet{position:absolute;top:0;left:0;width:100%;height:100vh;height:100svh;z-index:-1;display:block;pointer-events:none;opacity:0;transition:opacity 1.2s ease;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}
 .front-planet.is-on{opacity:1}
+@media (max-width:899px){.page:has(>.front-planet){position:relative}.page>.front-planet{top:auto;bottom:0}.ts{padding-bottom:230px}}
 .ts__stage{height:36px}.ts__fr{display:none}
 .ts__nav{display:grid;gap:40px;text-align:center}
 .ts .ts__name{display:block;font-size:2rem;font-weight:700!important;letter-spacing:-.035em;line-height:1.1;color:var(--ink-head);text-decoration:none}

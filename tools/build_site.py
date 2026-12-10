@@ -1909,8 +1909,8 @@ def tools_map_page():
     total = sum(len(t[4]) for t in TOOL_THEMES)
     mars = front_planet("mars.jpg", light=[.8, -.1, -.52], tilt=.3, rim=[.95, .62, .42, .35], air=[.9, .6, .45],
                         wide=[.06, -.2, .74], tall=[.02, -.3, .88], turn=1.2, spin=.004)
-    body = f"""{mars}
-<main id="main" class="page chp">
+    body = f"""<main id="main" class="page chp">
+  {mars}
   <div class="wrap"><section class="ts">
     <h1 class="page__title">Tools</h1>
     <div class="ts__stage"><canvas class="ts__fr" aria-hidden="true"></canvas></div>
