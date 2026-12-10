@@ -2037,23 +2037,33 @@ def research_map_page(notes):
 
 
 def careers_map_page():
-    """Every Careers section and its parts on one map, drawn by the Tools map's script."""
-    groups = "".join(
-        f'<li data-key="{key}"><a class="tools-map__name" href="../{href}">{name}</a><ol>'
-        + "".join(f'<li><a href="../{h}">{label}</a></li>' for label, h in parts) + "</ol></li>"
-        for key, name, href, parts in CAREERS_MAP)
-    body = f"""<main id="main" class="page">
-  <div class="wrap">
-    <header class="page__head">
-      <h1 class="page__title">Careers</h1>
-      <p class="lede">For students breaking into markets.<span class="tool-map__hint"> Drag a section where you like.</span><span class="tools-map__touch"> Spread two fingers to enlarge the map.</span></p>
-    </header>
-    <nav class="tools-map tools-map--blue" data-page="careers" data-tint='["120,185,255","60,140,255","30,100,255"]' aria-label="Careers"><ol>{groups}</ol></nav>
-  </div>
+    """The Careers front (owner-approved mock, 10 Dec 2026; until then a blue map of every section and its parts):
+    Neptune as a horizon along the foot, lit from behind so only a blue edge shows, four sections at each side and a
+    flight of steps in light between them, names only (the parts in CAREERS_MAP stay for the record and are reached
+    from each section). assets/front-planet.js draws the planet, assets/careers-front.js the steps."""
+    names = [(name, href) for _key, name, href, _parts in CAREERS_MAP]
+    order = ["Interview prep", "Interview simulator", "Break into Wall Street", "Division test",
+             "Recruiting calendar", "Firms", "Application tracker", "CV builder"]
+    by = dict(names)
+    assert sorted(order) == sorted(by), "the Careers front must name every section of CAREERS_MAP"
+
+    def col(side, items):
+        return (f'<div class="mf__col mf__col--{side}">'
+                + "".join(f'<a class="mf__name" href="../{by[n]}">{n}</a>' for n in items) + "</div>")
+
+    neptune = front_planet("neptune.jpg", light=[.12, .36, -.93], tilt=.45, rim=[.5, .68, 1, .7], air=[.4, .6, 1],
+                           wide=[.5, -1.3, 1.5], tall=[.5, -.8, 1.6], turn=1.0, spin=.004)
+    body = f"""{neptune}
+<main id="main" class="page chp">
+  <div class="wrap"><section class="mf">
+    <h1 class="page__title">Careers</h1>
+    <div class="mf__stage"><canvas class="mf__line cf__steps" aria-hidden="true"></canvas></div>
+    <nav class="mf__nav" aria-label="Careers">{col("l", order[:4])}{col("r", order[4:])}</nav>
+  </section></div>
 </main>"""
     return shell(title="Careers: Andra Markets", desc="For students breaking into markets: interview prep, a mock interview, the guide "
                  "to breaking into Wall Street, the recruiting calendar, the firms that hire and an application tracker. By Andra Markets.",
-                 body=body, home="../", base="../", path="careers/", scripts=("tools-map.js",))
+                 body=body, home="../", base="../", path="careers/", scripts=("front-planet.js", "front-point.js", "careers-front.js"))
 
 
 LAB_TOOLS = [
@@ -4406,8 +4416,8 @@ DATA_SOURCES = [
     # front no longer carries a source line (owner, 28 Nov 2026); Where it trades still credits them.
     ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
      "The Earth's surface, clouds and city lights on the Crypto globe, Mars on the Tools front, Jupiter on the "
-     'Markets front and the Moon on the Research front, from NASA imagery, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
-     "Crypto, Tools, Markets, Research", "Fixed pictures"),
+     'Markets front, the Moon on the Research front and Neptune on the Careers front, from NASA imagery, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
+     "Crypto, Tools, Markets, Research, Careers", "Fixed pictures"),
     # Crypto (tools/crypto_data.py) and Hedge Fund Data (tools/*_data.py, hedgefund-data.yml): each
     # screen credits its source where it is read; listed here as well so this page is complete.
     ("CoinGecko", "https://www.coingecko.com/",
