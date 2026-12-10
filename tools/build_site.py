@@ -1919,7 +1919,7 @@ def tools_map_page():
 </main>"""
     return shell(title="Tools: Andra Markets", desc=f"{total} interactive tools and simulators that run in your browser: options, bonds, "
                  "risk and portfolio, valuation and growth in the Lab; market replays and strategy games in Simulators.",
-                 body=body, home="../", base="../", path="tools-map/", scripts=("front-planet.js", "tools-front.js"))
+                 body=body, home="../", base="../", path="tools-map/", scripts=("front-planet.js", "front-point.js", "tools-front.js"))
 
 
 # The Careers map (owner, 19 Nov 2026: "the same as Tools"): each section and the parts of it a
@@ -1991,7 +1991,7 @@ def markets_map_page():
 </main>"""
     return shell(title="Markets: Andra Markets", desc="Prices, rates and what is coming: dashboards, the Fed and rates, the calendar, "
                  f"fifty world markets, thirty-nine currencies and {CO_TOTAL} companies. By Andra Markets.",
-                 body=body, home="../", base="../", path="markets/", scripts=("front-planet.js", "markets-front.js"))
+                 body=body, home="../", base="../", path="markets/", scripts=("front-planet.js", "front-point.js", "markets-front.js"))
 
 
 def research_map_page(notes):
@@ -2033,7 +2033,7 @@ def research_map_page(notes):
 </main>"""
     return shell(title="Research: Andra Markets", desc="What happened and why, on the record: the daily note, the Research Library, the "
                  "chart of the day, central banks, recession watch and market history. By Andra Markets.",
-                 body=body, home="../", base="../", path="research-map/", scripts=("front-planet.js", "research-front.js"))
+                 body=body, home="../", base="../", path="research-map/", scripts=("front-planet.js", "front-point.js", "research-front.js"))
 
 
 def careers_map_page():

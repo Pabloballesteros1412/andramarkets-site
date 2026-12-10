@@ -23,8 +23,10 @@
         g.beginPath(); for (i = 0; i < N; i++) g[i ? "lineTo" : "moveTo"](X(i), Y(i));
         var gr = g.createLinearGradient(X(0), 0, ex, 0); gr.addColorStop(0, "rgba(200,212,255,0)"); gr.addColorStop(0.55, "rgba(235,240,255," + s[2] * 0.7 + ")"); gr.addColorStop(1, "rgba(255,255,255," + s[2] + ")");
         g.strokeStyle = gr; g.lineWidth = s[0]; g.lineJoin = g.lineCap = "round"; g.shadowColor = "rgba(170,190,255,.9)"; g.shadowBlur = s[1]; g.stroke(); });
+      if (window.frontPoint) return;                                           // the point is the reader's to move (front-point.js)
       g.shadowBlur = 30; g.shadowColor = "#cfd9ff"; g.fillStyle = "#fff"; for (i = 0; i < 3; i++) { g.beginPath(); g.arc(ex, ey, 3.2, 0, 7); g.fill(); }
     }
     draw(); addEventListener("resize", draw);
+    if (window.frontPoint) window.frontPoint(c, function (w, h) { var a = [], k; for (k = 40; k < N; k++) a.push([w * (0.06 + 0.8 * k / (N - 1)), h * (0.86 - 0.7 * (v[k] - lo) / (hi - lo))]); return a; }, 1);
   })();
 })();
