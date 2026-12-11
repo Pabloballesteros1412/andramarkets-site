@@ -1,6 +1,28 @@
 {
   "reports": [
     {
+      "slug": "2026-175-fear-at-a-discount",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Fear at a Discount: The VIX Sits Below What the Market Is Doing",
+      "summary": "The VIX closed at 23.25 after 26.23 on Thursday, still below the S&P 500’s 27.8 realised volatility since 23 Nov. The futures curve is flat at about 23 out to June, and single stocks and the Nasdaq carry the fear.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-174-metals-without-a-bid",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Metals Without a Bid: Copper 19% Off Its Record, Silver 62%",
+      "summary": "Copper is 19% below its September record after its worst month in 15 years; silver, platinum and palladium are down 55-62% from January. The dollar and the Fed are selling; a tariff not yet decided holds copper up.",
+      "tags": [
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-173-carry-without-a-cushion",
       "date": "2026-12-11",
       "type": "research",
