@@ -1,6 +1,30 @@
 {
   "reports": [
     {
+      "slug": "2026-173-carry-without-a-cushion",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Carry Without a Cushion: EM Currencies Meet a Hiking Fed",
+      "summary": "Since the Fed’s first hike, a LatAm FX basket has lost 10.6% and the peso closed above 20. Brazil and Turkey held, India hiked; Banxico, Chile and Colombia decide next week. Rate gaps, real rates and the carry math.",
+      "tags": [
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-172-cheaper-gas-emptier-tanks",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Cheaper Gas, Emptier Tanks: Europe Drains Its Storage as US LNG Caps the Price",
+      "summary": "TTF fell 29% from its 30 October high to about €74 as record US LNG arrived, while EU storage drained at a record pace to near 59%. Henry Hub jumped 9% to $4. Storage, LNG, the spread and Europe’s inflation.",
+      "tags": [
+        "commodities",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-171-nine-down-days",
       "date": "2026-12-11",
       "type": "research",
