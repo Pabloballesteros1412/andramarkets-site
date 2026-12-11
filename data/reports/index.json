@@ -1,6 +1,54 @@
 {
   "reports": [
     {
+      "slug": "2026-193-full-buildings-dear-money",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Full Buildings, Dear Money: Data Centres as Real Estate",
+      "summary": "Data-centre vacancy is a record 1.4% and rents are rising, yet Digital Realty is 20% off its high and data-centre ABS and CMBS issuance fell 20% over three months. Landlords hold; builders cannot borrow.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-192-record-clicks-thin-cushions",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Record Clicks, Thin Cushions: The US Consumer Into the Holidays",
+      "summary": "Adobe counted a record $15.6bn on Cyber Monday and sentiment rose to 55.7, but real spending was flat in October, the saving rate is 4.1% and late household debt is the highest since 2016.",
+      "tags": [
+        "macro",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-191-borrowing-big",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Borrowing Big: Germany’s €210 Billion Year and a Bund the ECB Now Drives",
+      "summary": "Germany will borrow €210bn in 2027, near its 2021 record, yet the 10-year Bund is at 3.24%, 169bp below Treasuries. The fiscal premium was paid in 2025; in 2026 the ECB drove yields, and GDP grew 0.1% in Q3.",
+      "tags": [
+        "rates",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-190-shipping-still-at-war",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Shipping Is Still at War: Freight Keeps Its Premium as Brent Lets Go",
+      "summary": "Freight has not left the war: tankers were hit off Fujairah on 4-5 Dec, Frontline booked Q4 VLCCs at $562,600 a day and Drewry’s index rose 7%, while Brent fell 8.3% to $82.74 on 11 Dec.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-185-seats-versus-agents",
       "date": "2026-12-11",
       "type": "research",
