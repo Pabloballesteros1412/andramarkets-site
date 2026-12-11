@@ -71,17 +71,25 @@
   var style = document.createElement("style");
   style.textContent =
     ".ck,.cks{font-family:inherit;-webkit-font-smoothing:antialiased}" +
-    ".ck{position:fixed;left:0;right:0;bottom:0;z-index:900;display:flex;align-items:center;justify-content:space-between;gap:20px 48px;flex-wrap:wrap;" +
-    "padding:56px max(24px,var(--gut,24px)) 26px;background:linear-gradient(to top,#000 62%,rgba(0,0,0,0));animation:ck-in .6s ease both}" +
+    // a long, low pane of frosted glass (owner-approved mock, 11 Dec 2026: docs/proposals/cookie-glass.css)
+    ".ck{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:900;box-sizing:border-box;width:min(1280px,calc(100vw - 56px));display:flex;align-items:center;justify-content:space-between;gap:32px;" +
+    "padding:12px 36px;isolation:isolate;overflow:hidden;border:1px solid rgba(255,255,255,.26);border-radius:999px;" +
+    "background:linear-gradient(135deg,rgba(255,255,255,.17),rgba(255,255,255,.06) 46%,rgba(255,255,255,.10));" +
+    "-webkit-backdrop-filter:blur(30px) saturate(1.6) brightness(1.4);backdrop-filter:blur(30px) saturate(1.6) brightness(1.4);" +
+    "box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.38);animation:ck-in .6s ease both}" +
+    ".ck::after{content:\"\";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background:radial-gradient(120% 90% at 0% 0%,rgba(255,255,255,.16),rgba(255,255,255,0) 55%)}" +
+    // without the blur the pane would not hold its words over a page: a dark ground instead
+    "@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.ck{background:rgba(24,26,28,.94)}}" +
     ".ck--late{animation-delay:2.6s}" +
     "@keyframes ck-in{from{opacity:0}to{opacity:1}}" +
-    ".ck p{margin:0;max-width:62ch;font-size:.9375rem;font-weight:300;line-height:1.5;color:#a3a8aa}" +
+    ".ck p{flex:1 1 auto;margin:0;font-size:.9375rem;font-weight:300;line-height:1.5;color:rgba(242,243,243,.88)}" +
     ".ck a,.cks a{color:inherit;text-decoration:underline;text-decoration-color:rgba(242,243,243,.26);text-underline-offset:.22em}" +
-    ".ck div{display:flex;align-items:center;gap:40px}" +
+    ".ck a{white-space:nowrap;text-decoration-color:rgba(242,243,243,.4)}" +
+    ".ck div{flex:none;display:flex;align-items:center;gap:28px}" +
     ".ck button,.cks button{font:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;border-radius:0}" +
     ".ck__go{display:inline-flex;align-items:center;gap:14px;min-height:44px;font-size:.8125rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:#f2f3f3}" +
     ".ck__go svg{width:44px;height:10px;transition:transform .3s ease}.ck__go:hover svg{transform:translateX(8px)}" +
-    ".ck__quiet{min-height:44px;font-size:1rem;font-weight:300;color:#a3a8aa}.ck__quiet:hover{color:#f2f3f3}" +
+    ".ck__quiet{min-height:44px;font-size:1rem;font-weight:300;color:rgba(242,243,243,.7)}.ck__quiet:hover{color:#f2f3f3}" +
     ".ck button:focus-visible,.cks button:focus-visible{outline:2px solid #f2f3f3;outline-offset:3px}" +
     ".cks{position:fixed;inset:0;z-index:910;display:flex;flex-direction:column;padding:96px max(24px,var(--gut,24px)) 40px;overflow:auto;color:#f2f3f3}" +
     ".cks__in{width:min(720px,100%);margin:auto}" +
@@ -97,7 +105,8 @@
     ".cks__row{display:flex;margin-top:30px}" +
     // the screen stands on the space alone: the page under it is put away while it is open
     "html.ck-open,html.ck-open body{overflow:hidden}html.ck-open body>:not(.cks):not(.space){visibility:hidden}" +
-    "@media(max-width:700px){.ck{gap:4px;padding:36px 20px max(12px,env(safe-area-inset-bottom));background:linear-gradient(to top,#000 calc(100% - 24px),rgba(0,0,0,0))}.ck p{font-size:.875rem;line-height:1.4}.ck div{width:100%;gap:0 24px;justify-content:space-between}.ck__go{gap:10px}.ck__go svg{width:28px}.ck__quiet{font-size:.9375rem}.cks{padding-top:84px}.cks li{flex-direction:column;gap:6px}}" +
+    "@media(min-width:701px) and (max-width:1100px){.ck{flex-wrap:wrap;gap:4px 32px;padding:18px 28px 10px;border-radius:28px}}" +
+    "@media(max-width:700px){.ck{left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));transform:none;width:auto;display:block;padding:14px 18px 4px;border-radius:22px}.ck p{font-size:.875rem;line-height:1.4}.ck div{margin-top:2px;gap:0 22px;justify-content:space-between}.ck__go{gap:10px}.ck__go svg{width:28px}.ck__quiet{font-size:.9375rem}.cks{padding-top:84px}.cks li{flex-direction:column;gap:6px}}" +
     "@media(prefers-reduced-motion:reduce){.ck{animation:none}.ck__go svg{transition:none}}";
   document.head.appendChild(style);
 

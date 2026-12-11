@@ -1,0 +1,21 @@
+/* Proposal 3 (11 Dec 2026): the cookie notice as a pane of frosted glass, with the site's own type and actions
+   (light sentence, uppercase words with the long arrow, the quiet Choose). Overrides assets/consent.js's own styles. */
+.ck{left:50%;right:auto;bottom:24px;transform:translateX(-50%);width:min(1280px,calc(100vw - 56px));display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:32px;padding:12px 36px;isolation:isolate;overflow:hidden;
+  background:linear-gradient(135deg,rgba(255,255,255,.17),rgba(255,255,255,.06) 46%,rgba(255,255,255,.10));
+  -webkit-backdrop-filter:blur(30px) saturate(1.6) brightness(1.4);backdrop-filter:blur(30px) saturate(1.6) brightness(1.4);
+  border:1px solid rgba(255,255,255,.26);border-radius:999px;
+  box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.38)}
+.ck::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(120% 90% at 0% 0%,rgba(255,255,255,.16),rgba(255,255,255,0) 55%)}
+.ck p{max-width:none;font-size:1rem;font-weight:300;line-height:1.55;color:rgba(242,243,243,.88)}
+.ck a{text-decoration-color:rgba(242,243,243,.4)}
+.ck p{flex:1 1 auto;font-size:.9375rem}
+.ck a{white-space:nowrap}
+.ck div{flex:none;gap:28px}
+.ck .ck__quiet{color:rgba(242,243,243,.7)}
+.ck .ck__quiet:hover{color:#f2f3f3}
+@media(max-width:700px){.ck{left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));transform:none;width:auto;display:block;padding:14px 18px 4px;border-radius:22px;
+    background:linear-gradient(135deg,rgba(255,255,255,.17),rgba(255,255,255,.06) 46%,rgba(255,255,255,.10))}
+  .ck p{font-size:.875rem;line-height:1.4}.ck div{width:auto;gap:0 22px;margin-top:2px;justify-content:space-between}}
+@media(min-width:701px) and (max-width:1100px){.ck{flex-wrap:wrap;gap:4px 32px;border-radius:28px;padding:18px 28px 10px}}
+@keyframes ck-in{from{opacity:0}to{opacity:1}}
