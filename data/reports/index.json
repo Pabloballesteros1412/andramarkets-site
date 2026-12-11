@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-181-autos-lost-year",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Stalled: A Lost Year for the World’s Carmakers",
+      "summary": "European autos down 21% while the market rose 9%; Stellantis −68%, Tesla hit by the end of the SpaceX talks. Chinese brands, tariffs and 7.5% car loans took the profit. A maker-by-maker read.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-180-private-credit-hiking-fed",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Gates and Marks: Private Credit Meets a Hiking Fed",
+      "summary": "BDCs down 17% in 2026 and Blue Owl 40%, as redemption gates, record Fitch defaults (6.3%) and two Fed hikes test private credit. We read the queue, the loan books and the discounts to NAV.",
+      "tags": [
+        "credit",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-175-fear-at-a-discount",
       "date": "2026-12-11",
       "type": "research",
