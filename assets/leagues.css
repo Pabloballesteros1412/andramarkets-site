@@ -61,7 +61,6 @@
 .lg-chips button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
 .lg-para{font-size:.9375rem;color:var(--ink-2);max-width:70ch;margin-top:10px!important}
 .lg-para b{color:var(--ink);font-weight:600}
-.lg-bot{font-size:.75rem;color:var(--ink-3);margin-left:8px;font-weight:400}
 
 /* the track: every player of the group placed by the week's points */
 .lg-track{position:relative;overflow:hidden;height:150px;margin-top:18px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}

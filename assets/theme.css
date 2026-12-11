@@ -1036,6 +1036,10 @@ td.cs-cmp,th.cs-cmp{margin:0;text-align:right}
 /* A map is a picture of light on the whole sky: no veil over it. */
 .page:has(.tools-map){background:none}
 .page.has-map{background:linear-gradient(to bottom,rgba(0,0,0,0) 100vh,rgba(0,0,0,.58) calc(100vh + 360px))}
+/* The foot carries the same veil the page ends in, so the sky does not change at the rule. */
+.site-footer{background:rgba(0,0,0,.58)}
+.page:has(.tools-map,.cw__wk)~.site-footer{background:none}
+@media (max-width:899px){.page:has(.ts,.mf)~.site-footer{background:none}}
 
 /* Calendar by day (calendar/; owner-approved mock, 10 Dec 2026). The sky shows all the way down: no veil. */
 .page:has(.cw__wk){background:none}

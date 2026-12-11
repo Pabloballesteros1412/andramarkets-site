@@ -18,7 +18,7 @@
   function sg(v, d) { var r = +(+v).toFixed(d == null ? 1 : d); return '<span class="' + (r > 0 ? "lg-up" : r < 0 ? "lg-dn" : "") + '">' + num(v, d) + "</span>"; }
   function ord(n) { var v = n % 100, s = v > 10 && v < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"; return n + s; }
   function moved(was, place) { var n = was == null ? 0 : was - place; return n > 0 ? '<span class="lg-up">▲ ' + n + "</span>" : n < 0 ? '<span class="lg-dn">▼ ' + (-n) + "</span>" : '<span class="lg-mut">–</span>'; }
-  function who(r) { return '<button type="button" class="lg-name-b" data-prof="' + esc(r.h) + '">' + esc(r.me ? "You (" + r.h + ")" : r.h) + "</button>" + (r.b ? '<span class="lg-bot">bot</span>' : ""); }
+  function who(r) { return '<button type="button" class="lg-name-b" data-prof="' + esc(r.h) + '">' + esc(r.me ? "You (" + r.h + ")" : r.h) + "</button>"; }
   function longDay(iso) { return DAYN[dow(iso)] + " " + (+iso.slice(8)) + " " + MON[+iso.slice(5, 7) - 1] + (iso.slice(0, 4) !== S.day.slice(0, 4) ? " " + iso.slice(0, 4) : ""); }
   function status(text) { $("status").textContent = text || ""; }
   var WHY = { signin: "Sign in first.", shape: "Use 3 to 20 letters, figures, dots or underscores.", taken: "That name is taken. Try another.", name: "Choose your public name first.",
@@ -236,7 +236,7 @@
     if (hn.months && hn.months.length) won.push("Champion of " + hn.months.map(function (m) { return MON[+m.slice(5) - 1] + " " + m.slice(0, 4); }).join(", "));
     if (hn.weeks) won.push(hn.weeks + (hn.weeks === 1 ? " week" : " weeks") + " won in their group");
     if (hn.ups) won.push(hn.ups + (hn.ups === 1 ? " promotion" : " promotions"));
-    var h = '<div class="lg-sh"><h2>' + esc(p.handle) + (p.bot ? '<span class="lg-bot">bot</span>' : "") + "</h2><p>" + DIV[p.division] + (p.own ? " · your record" : "") + (p.banned ? " · shut out of the leagues" : "") + '</p><span class="lg-grow"></span>' +
+    var h = '<div class="lg-sh"><h2>' + esc(p.handle) + "</h2><p>" + DIV[p.division] + (p.own ? " · your record" : "") + (p.banned ? " · shut out of the leagues" : "") + '</p><span class="lg-grow"></span>' +
       (X.admin && !p.bot && !p.own ? '<button type="button" class="lg-lnk" data-ban="' + esc(p.handle) + '" data-shut="' + (p.banned ? "0" : "1") + '">' + (p.banned ? "Let back into the leagues" : "Shut out of the leagues") + "</button>" : "") + "</div>" +
       '<dl class="lg-figs">' + f.map(function (x) { return "<div><dt>" + x[0] + "</dt><dd>" + x[1] + "</dd><small>" + x[2] + "</small></div>"; }).join("") + "</dl>" +
       (won.length ? '<p class="lg-para"><b>Honours.</b> ' + esc(won.join(" · ")) + ".</p>" : "") +
