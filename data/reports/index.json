@@ -49,6 +49,53 @@
       "pages": 6
     },
     {
+      "slug": "2026-189-power-and-utilities",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Record Demand, Falling Shares: How Power Stocks Lost Their AI Premium",
+      "summary": "US power use hits a record and PJM capacity clears at its cap, yet Constellation is down 36% in 2026, NRG 39% and Vistra 22%. Demand, PJM, the Texas backlash, nuclear deals, GE Vernova and a ten-year near 5%.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-188-food-and-farm",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Cheaper Grain, Dearer Groceries: The Farm Markets and Food Inflation",
+      "summary": "Wheat is 27% below its August high and corn flat for 2026, yet US food CPI rose 3.4% and groceries 3.1% in November. The December WASDE, soybeans and China, the softs, fertiliser and the lag to the shelf.",
+      "tags": [
+        "commodities",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-187-oil-majors",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "After the War Premium: What the Oil Majors Keep When Brent Falls Below $85",
+      "summary": "Brent fell below $85, 30% under its October close, but the oil majors gave up only half as much. Q3 results, payouts at lower prices, 2027 budgets, refining margins and Britain’s windfall taxes.",
+      "tags": [
+        "equities",
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-186-big-banks-2026",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Record Profits, Falling Shares: America’s Big Banks in 2026",
+      "summary": "Five of the six big US banks grew profits, yet their index fell 8% in 2026. Since the Fed’s September hike it has lost 18% against 7% for the S&P. A flat curve, a capital rule, 2027 guidance.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-185-seats-versus-agents",
       "date": "2026-12-11",
       "type": "research",
