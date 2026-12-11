@@ -1,6 +1,28 @@
 {
   "reports": [
     {
+      "slug": "2026-185-seats-versus-agents",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Seats Versus Agents: Software’s Lost Year Is a Split, Not a Crash",
+      "summary": "IGV is down only 8.1%, but seat-priced software is down 39.5% and data, security and AI platforms are up 20.2%. ServiceNow −26.9% on results, Agentforce ARR dropped, Adobe at 7.4x. The split and its lenders.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-184-tsmc-taiwan",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Growing 64%, Falling 22%: TSMC and the Market It Carries",
+      "summary": "TSMC’s November sales rose 63.5% and Taiwan’s exports 44.8%, yet TSMC is 22% off its high and the TAIEX 26%, with ten 4% days since November. Sales, 2nm, Arizona, the Taiwan dollar and a 40% weight.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-183-zero-for-now",
       "date": "2026-12-11",
       "type": "research",
