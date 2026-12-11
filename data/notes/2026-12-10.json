@@ -1,0 +1,496 @@
+{
+  "date": "2026-12-10",
+  "published": true,
+  "edition": "74",
+  "figure_check": "passed",
+  "text_source": "agent",
+  "note": {
+    "headline": "Risk barometer flips to Risk off as S&P falls 2.91% and VIX jumps 26.53%",
+    "standfirst": "Equities sold off across every region that was open, with US indices down between 2.91% and 3.25% and breadth collapsing to 2 advancers against 24 decliners. The risk barometer turned to Risk off from Constructive, and the move looks broad rather than narrow: small caps, financials and industrials all gave up more than large-cap tech benchmarks in percentage terms, while credit, gold and bitcoin sold off together.",
+    "takeaways": [
+      "The S&P 500 fell 2.91% to 7046.57, now 6.32% below its 50-session average and 9.88% off its 52-week high.",
+      "Every European benchmark we track closed lower, led down by the BEL 20 at -1.48%, with the STOXX 600 off 1.25%.",
+      "Asia-Pacific closed mixed, with the Jakarta Composite the best performer at +0.95% and the Nifty 50 the worst at -0.94%.",
+      "The VIX jumped 26.53% to 26.23 and the MOVE index eased 2.99%, showing the stress concentrated in equity vol rather than rates.",
+      "Bitcoin fell 5.69% alongside the equity selloff, consistent with its 0.46 60-session correlation to the S&P 500."
+    ],
+    "desk_view": "The session confirms a broad risk-off move rather than a single-sector story. The S&P 500 equal weight index fell 2.75% against the headline index's 2.91%, so cap-weight did worse than equal-weight, the opposite of a mega-cap-led selloff. Value held up better than growth, with the Value minus Growth spread at +0.64% on the day and the Russell 1000 Value down 2.65% against Growth's 3.29% decline. Momentum and quality factors fell more than the broad market (momentum -3.52%, quality -3.18%). We read this as a rotation out of crowded momentum and quality positioning into more defensive names, though testing that would take position or flow data the desk does not have.\n\nThe level that decides whether this is a one-day air pocket or the start of something worse is the S&P 500's 200-session average at 7373.26. The index closed at 7046.57, already 4.43% below that average and 6.32% below its 50-session average of 7521.68, with both moving averages now above the closing price. The index is down one session after a two-session winning streak, not yet a sustained decline, but the daily move knocked it 9.88% below its 52-week high of 7818.93. A close that reclaims the 50-session average would argue for mean reversion. A failure to hold even the 11.08% cushion above the 52-week low of 6343.72 would argue the other way.",
+    "watching": [
+      "2:00am UK, Friday: GDP, monthly, for October 2026, prior period +0.3% m/m.",
+      "Whether the S&P 500 can stabilize above its 52-week low of 6343.72, now 11.08% below Friday's close.",
+      "Whether the VIX term structure (9-day at 28.34 against 3-month at 25.83) continues to signal near-term stress.",
+      "Credit ETF follow-through: HYG and JNK both sit at 52-week lows after today's declines.",
+      "Dollar index behavior near its 6-month high of 105.67, printed today."
+    ],
+    "equities": "All six major US indices closed lower, led by the Nasdaq 100 at -3.25% and the Dow at -3.13%, with the S&P 500 down 2.91% to 7046.57. Breadth was thin: 2 advancers against 24 decliners in the 12-name risk barometer basket, and dispersion read 1.82. The equal-weight S&P 500 fell 2.75% against the cap-weighted index's 2.91% decline, so the loss was not worse among the largest names.\n\nSector losses were led by Materials (-3.92%) and Technology (-4.15%), with Energy the relative laggard at -1.64%. Among single names, AMD fell 6.94% and Nvidia 5.46%, the two worst performers in the movers list, while Broadcom rose 1.99% against the grain. Value outperformed growth on the day (Russell 1000 Value -2.65% versus Growth -3.29%), and defensive factor ETFs held up better too: minimum volatility fell 2.10% against momentum's 3.52% decline. The S&P 500 broke its two-session winning streak with today's decline and now sits 6.32% below its 50-day average.",
+    "rates": "The Treasury curve twist-flattened: the 10-year yield rose 1bp to 4.93% while the 30-year fell 1bp to 5.30%, and the front end held unchanged at 4.78% for both the 2-year and 5-year. The 2s10s spread widened slightly to 15bp and the 3m10y spread widened 3bp to 57bp, both staying positive. This is not a parallel move: the curve's own classification confirms the front end was unchanged while the long end diverged from the belly.\n\nBreakevens ticked higher: the 10-year breakeven rose 2bp to 2.13% and the 5y5y forward rose 4bp to 2.12%, while the 5-year breakeven held flat at 2.14%. Real yields eased slightly, the 10-year TIPS yield down 1bp to 2.80%. The MOVE index, the rates-vol gauge, fell 2.99% to 86.09 even as equity volatility spiked, a divergence we see as rates markets staying comparatively calm through the equity selloff.",
+    "credit": "Credit ETFs were mixed but skewed weak. US high yield (HYG) fell 0.51% to 75.95, a 52-week low, with JNK also at a 52-week low after falling 0.61%. Investment grade (LQD) rose 0.09%, a small divergence from the high-yield weakness. EM sovereign dollar debt (EMB) fell 0.32% and leveraged loans (BKLN) fell 0.29%. Long Treasuries (TLT) rose 0.59% and 7-10 year Treasuries (IEF) rose 0.28%, both gaining as equities and high yield sold off together.",
+    "fx": "The dollar index rose 0.97% to 105.67, a fresh 6-month high, gaining against every G10 currency we track. The euro fell 1.22% against the dollar to 1.0761, sterling fell 1.15% to 1.2906, and the Swiss franc weakened 1.52% in USD/CHF terms. The yen was the relative outperformer among majors, with USD/JPY up only 0.38%, while the Australian dollar fell 1.48% against the dollar, the weakest G10 currency on the day. In EM, the Mexican peso fell 1.37% against the dollar, the Brazilian real fell 1.68%, and the Turkish lira was nearly flat, down 0.09%. The Chinese yuan held close to flat, down 0.06%.",
+    "commodities": "Precious metals fell broadly: silver dropped 3.42%, platinum fell 3.87%, palladium fell 2.40% and gold fell 1.47% to 3745.80, now 5.15% below its 50-day average. Energy was mixed, WTI nearly flat at -0.12% while Brent rose 0.54%; natural gas jumped 8.94%. Industrial metals weakened, with copper down 1.86% and aluminium's last available print (9 December) up 1.49%. Agricultural markets were mixed: corn fell 2.14% and cocoa fell 4.15%, while wheat and soybeans both edged higher.",
+    "volatility": "The VIX jumped 26.53% to 26.23, with the 9-day measure up even more sharply at 30.66% to 28.34, putting the near-term curve into backwardation against the 3-month reading of 25.83. VVIX, the vol-of-vol gauge, rose 16.30% and SKEW rose 2.26%, both consistent with elevated near-term hedging demand. The MOVE index, by contrast, fell 2.99% to 86.09, showing the volatility spike was concentrated in equities rather than rates.",
+    "digital": "Bitcoin fell 5.69% to 47287.24, now 28.73% below its 50-day average and 45.40% off its 52-week high. Ether fell 2.71%, Solana fell 5.14% and XRP fell 3.10%, a broad decline across the major tokens. Bitcoin's 60-session correlation to the S&P 500 stands at 0.46, consistent with today's joint decline in both risk assets.",
+    "international": "Asia-Pacific closed mixed and modestly positive on average, up 0.05% across nine indices tracked, with 5 advancers against 4 decliners. The Jakarta Composite led at +0.95% and the Nifty 50 lagged at -0.94%. Three markets, the Nikkei, KOSPI and NZX 50, are excluded from the regional average: their closes are late. The Nikkei's last available print was Wednesday's 59,354.99, down 1.10% on that session. Hang Seng was essentially flat at -0.08% while Shanghai added 0.49%.\n\nEurope then sold off outright, every one of the eleven indices we track finishing lower for an average decline of 1.30%. The FTSE 100 was the relative outperformer at -0.92% and the BEL 20 the laggard at -1.48%, with the STOXX 600 down 1.25%. The euro's own decline against the dollar (-1.22%) compounded local losses for dollar-based investors: the STOXX 600 fell 2.46% in dollar terms against 1.25% locally. New York then extended the decline sharply, all six US indices lower for an average of -3.04%, the worst session of the three regions. The S&P 500's 60-session correlation to the STOXX 600 stands at 0.63 and to the FTSE 100 at 0.46, both consistent with the common direction across the day.",
+    "correlation": "Bitcoin's 60-session correlation to the S&P 500 held at 0.46, and today's moves, a 5.69% decline in bitcoin against a 2.91% decline in the S&P 500, sit within that usual relationship rather than breaking it. Gold's 60-session correlation to the dollar index stands at -0.13, a weak negative link; today both gold fell 1.47% and the dollar index rose 0.97%, consistent with that relationship rather than a break.\n\nA genuine break would show up as bitcoin and equities diverging sharply, or gold and the dollar moving together for a sustained run. Testing whether today's broad selloff reflects crowded positioning unwinding across risk assets, rather than a shared reaction to a single catalyst, would need position or flow data that is not in this pack."
+  },
+  "closes": {
+    "spx": {
+      "last": 7046.57,
+      "chg": -2.91,
+      "stale": false
+    },
+    "ndx": {
+      "last": 25980.12,
+      "chg": -3.25,
+      "stale": false
+    },
+    "rut": {
+      "last": 2653.03,
+      "chg": -2.99,
+      "stale": false
+    },
+    "sx5e": {
+      "last": 6120.96,
+      "chg": -1.44,
+      "stale": false
+    },
+    "nky": {
+      "last": 59354.99,
+      "chg": -1.1,
+      "stale": false
+    },
+    "vix": {
+      "last": 26.23,
+      "chg": 26.53,
+      "stale": false
+    },
+    "ust10y": {
+      "last": 4.93,
+      "chg": 1.0,
+      "stale": false
+    },
+    "eurusd": {
+      "last": 1.0761,
+      "chg": -1.22,
+      "stale": false
+    },
+    "wti": {
+      "last": 81.91,
+      "chg": -0.12,
+      "stale": false
+    },
+    "gold": {
+      "last": 3745.8,
+      "chg": -1.47,
+      "stale": false
+    }
+  },
+  "charts": {
+    "v": 2,
+    "bars": {
+      "sectors": {
+        "rows": [
+          [
+            "Technology",
+            154.2,
+            -4.15
+          ],
+          [
+            "Financials",
+            54.67,
+            -2.72
+          ],
+          [
+            "Health care",
+            179.64,
+            -2.27
+          ],
+          [
+            "Cons. discretionary",
+            114.36,
+            -2.01
+          ],
+          [
+            "Cons. staples",
+            89.91,
+            -1.62
+          ],
+          [
+            "Energy",
+            61.79,
+            -1.64
+          ],
+          [
+            "Industrials",
+            162.46,
+            -3.63
+          ],
+          [
+            "Materials",
+            49.75,
+            -3.92
+          ],
+          [
+            "Real estate",
+            43.37,
+            -1.88
+          ],
+          [
+            "Utilities",
+            42.88,
+            -1.92
+          ],
+          [
+            "Communications",
+            109.53,
+            -1.63
+          ]
+        ],
+        "left_out": 0
+      },
+      "credit": {
+        "rows": [
+          [
+            "US IG (LQD)",
+            103.75,
+            0.09
+          ],
+          [
+            "US HY (HYG)",
+            75.95,
+            -0.51
+          ],
+          [
+            "EM USD (EMB)",
+            90.15,
+            -0.32
+          ],
+          [
+            "Loans (BKLN)",
+            20.45,
+            -0.29
+          ],
+          [
+            "7-10Y UST (IEF)",
+            91.52,
+            0.28
+          ],
+          [
+            "Long UST (TLT)",
+            81.55,
+            0.59
+          ]
+        ],
+        "left_out": 0
+      },
+      "volatility": {
+        "rows": [
+          [
+            "VIX",
+            26.23,
+            26.53
+          ],
+          [
+            "VIX 9-day",
+            28.34,
+            30.66
+          ],
+          [
+            "VIX 3-month",
+            25.83,
+            16.98
+          ],
+          [
+            "VVIX",
+            115.52,
+            16.3
+          ],
+          [
+            "MOVE",
+            86.09,
+            -2.99
+          ]
+        ],
+        "left_out": 0
+      },
+      "commodities": {
+        "rows": [
+          [
+            "WTI crude",
+            81.91,
+            -0.12
+          ],
+          [
+            "Brent",
+            90.18,
+            0.54
+          ],
+          [
+            "Natural gas",
+            3.97,
+            8.94
+          ],
+          [
+            "Gold",
+            3745.8,
+            -1.47
+          ],
+          [
+            "Silver",
+            44.32,
+            -3.42
+          ],
+          [
+            "Copper",
+            5.55,
+            -1.86
+          ]
+        ],
+        "left_out": 0
+      },
+      "fx": {
+        "rows": [
+          [
+            "Dollar index",
+            105.67,
+            0.97
+          ],
+          [
+            "EUR/USD",
+            1.0761,
+            -1.22
+          ],
+          [
+            "USD/JPY",
+            161.719,
+            0.38
+          ],
+          [
+            "GBP/USD",
+            1.2906,
+            -1.15
+          ],
+          [
+            "USD/CNY",
+            6.6776,
+            0.06
+          ],
+          [
+            "USD/MXN",
+            20.0211,
+            1.39
+          ]
+        ],
+        "left_out": 0
+      },
+      "international": {
+        "rows": [
+          [
+            "Euro Stoxx 50",
+            6120.96,
+            -1.44
+          ],
+          [
+            "DAX 40",
+            25605.05,
+            -1.43
+          ],
+          [
+            "FTSE 100",
+            10877.32,
+            -0.92
+          ],
+          [
+            "Nikkei 225",
+            59354.99,
+            -1.1
+          ],
+          [
+            "Hang Seng",
+            22424.43,
+            -0.08
+          ],
+          [
+            "KOSPI",
+            5260.88,
+            -1.27
+          ],
+          [
+            "Bovespa",
+            165566.44,
+            -1.51
+          ],
+          [
+            "S&P/TSX",
+            34845.65,
+            -2.34
+          ]
+        ],
+        "left_out": 0
+      },
+      "digital": {
+        "rows": [
+          [
+            "Bitcoin",
+            47287.24,
+            -5.69
+          ],
+          [
+            "Ether",
+            1462.7,
+            -2.71
+          ],
+          [
+            "Solana",
+            58.84,
+            -5.14
+          ],
+          [
+            "XRP",
+            0.789,
+            -3.1
+          ]
+        ],
+        "left_out": 0
+      }
+    },
+    "movers": {
+      "leaders": [
+        [
+          "AVGO",
+          1.99
+        ],
+        [
+          "NFLX",
+          0.08
+        ],
+        [
+          "META",
+          -0.28
+        ],
+        [
+          "TSLA",
+          -0.33
+        ],
+        [
+          "KO",
+          -0.94
+        ]
+      ],
+      "laggards": [
+        [
+          "AMD",
+          -6.94
+        ],
+        [
+          "NVDA",
+          -5.46
+        ],
+        [
+          "UNH",
+          -3.8
+        ],
+        [
+          "GOOGL",
+          -3.74
+        ],
+        [
+          "MS",
+          -3.6
+        ]
+      ]
+    },
+    "curve": [
+      {
+        "key": "ust1m",
+        "tenor": "1 month",
+        "last": 4.29,
+        "chg": -1.0,
+        "stale": false
+      },
+      {
+        "key": "ust3m",
+        "tenor": "3 month",
+        "last": 4.36,
+        "chg": -2.0,
+        "stale": false
+      },
+      {
+        "key": "ust6m",
+        "tenor": "6 month",
+        "last": 4.54,
+        "chg": 0.0,
+        "stale": false
+      },
+      {
+        "key": "ust1y",
+        "tenor": "1 year",
+        "last": 4.7,
+        "chg": 0.0,
+        "stale": false
+      },
+      {
+        "key": "ust2y",
+        "tenor": "2 year",
+        "last": 4.78,
+        "chg": 0.0,
+        "stale": false
+      },
+      {
+        "key": "ust3y",
+        "tenor": "3 year",
+        "last": 4.75,
+        "chg": 1.0,
+        "stale": false
+      },
+      {
+        "key": "ust5y",
+        "tenor": "5 year",
+        "last": 4.78,
+        "chg": 0.0,
+        "stale": false
+      },
+      {
+        "key": "ust7y",
+        "tenor": "7 year",
+        "last": 4.84,
+        "chg": 0.0,
+        "stale": false
+      },
+      {
+        "key": "ust10y",
+        "tenor": "10 year",
+        "last": 4.93,
+        "chg": 1.0,
+        "stale": false
+      },
+      {
+        "key": "ust20y",
+        "tenor": "20 year",
+        "last": 5.35,
+        "chg": 0.0,
+        "stale": false
+      },
+      {
+        "key": "ust30y",
+        "tenor": "30 year",
+        "last": 5.3,
+        "chg": -1.0,
+        "stale": false
+      }
+    ],
+    "risk": {
+      "score": -1.32,
+      "label": "Risk off"
+    },
+    "breadth": {
+      "advancers": 2,
+      "decliners": 24
+    }
+  },
+  "source": {
+    "repo": "Pabloballesteros1412/andramarkets",
+    "run_id": 48684036361,
+    "artifact_id": 16472398905,
+    "created_at": "2026-12-11T00:47:24Z"
+  }
+}

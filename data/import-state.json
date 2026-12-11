@@ -758,6 +758,27 @@
       "status": "published",
       "v": 2
     },
+    "16470661726": {
+      "created_at": "2026-12-11T00:08:07Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 48668516096,
+      "status": "rejected",
+      "v": 2
+    },
+    "16472398905": {
+      "created_at": "2026-12-11T00:47:24Z",
+      "date": "2026-12-10",
+      "run_id": 48684036361,
+      "status": "published",
+      "v": 2
+    },
+    "16472551674": {
+      "created_at": "2026-12-11T00:35:44Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 48682297995,
+      "status": "rejected",
+      "v": 2
+    },
     "9427841672": {
       "created_at": "2026-08-20T23:06:56Z",
       "date": "2026-08-20",
