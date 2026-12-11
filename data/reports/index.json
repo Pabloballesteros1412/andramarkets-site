@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-183-zero-for-now",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Zero, for Now: The SNB Holds as Swiss Inflation Climbs and the Franc Lets Go",
+      "summary": "The SNB held at 0% on 10 December but flagged ‘initial signs of broader inflation dynamics’ as CPI hit 1.4%. The franc is flat on the euro and down 8.9% on the dollar. Interventions, rate gaps and a 2027 hike.",
+      "tags": [
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-182-the-hiding-place",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "The Hiding Place: Health Care Beats the Market as Lilly Runs Away From Novo",
+      "summary": "XLV is up 15.9% against 3.2% for the S&P 500 and beat it on 24 of the index’s 30 worst days. Lilly is up 28%, Novo down 12%. The obesity race, Proclamation 11020’s tariffs, Europe’s pharma lead and a 19x multiple.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-181-autos-lost-year",
       "date": "2026-12-11",
       "type": "research",
