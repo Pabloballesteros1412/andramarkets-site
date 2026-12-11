@@ -15,6 +15,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Andra Markets">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="Leagues: Andra Markets">
 <meta property="og:description" content="The Trading Simulator's daily session as a league: five divisions with promotion and relegation every week, tables for the day, the month and the year, and leagues among friends.">
 <meta property="og:image" content="../assets/og-image.png">
@@ -23,8 +24,8 @@
 <meta property="og:image:alt" content="The Andra Markets engraved horse beside the line Markets, on the record.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=77e45b06f2"><link rel="stylesheet" href="../assets/theme.css?v=277e58fe25">
-<link rel="stylesheet" href="../assets/leagues.css?v=37f6c33e2a">
+<link rel="stylesheet" href="../assets/site.css?v=77e45b06f2"><link rel="stylesheet" href="../assets/theme.css?v=967d13b33e">
+<link rel="stylesheet" href="../assets/leagues.css?v=a4b7498437">
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"a[href$=\".pdf\"], a[download], a[target]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body data-base="../" data-ga="G-WCE2TNGWQR" class="has-scene">
@@ -45,11 +46,13 @@
       <div class="nav__group"><a class="nav__btn" href="../crypto/">Crypto</a></div>
       <div class="nav__group"><a class="nav__btn" href="../careers/">Careers</a></div>
       <div class="nav__group"><a class="nav__btn" href="../forum/">Forum</a></div>
+      <nav class="langs nav__langs" aria-label="Language" translate="no"><a href="{{lang:en}}" hreflang="en" lang="en" aria-current="true">English</a><a href="{{lang:es}}" hreflang="es" lang="es">Español</a><a href="{{lang:pt}}" hreflang="pt" lang="pt">Português</a><a href="{{lang:fr}}" hreflang="fr" lang="fr">Français</a><a href="{{lang:de}}" hreflang="de" lang="de">Deutsch</a></nav>
     </nav>
     <button class="search-btn" type="button" aria-haspopup="dialog" aria-label="Search Andra Markets" hidden>
       <svg class="icon" aria-hidden="true"><use href="#i-magnifying-glass"/></svg><span>Search</span>
     </button>
     
+    <div class="lang" translate="no"><button class="lang__btn" type="button" aria-expanded="false" aria-controls="lang-list" aria-label="Language"><span data-lang-code>EN</span><svg class="lang__caret" viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></button><ul class="lang__list" id="lang-list"><li><a href="{{lang:en}}" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="{{lang:es}}" hreflang="es" lang="es">Español</a></li><li><a href="{{lang:pt}}" hreflang="pt" lang="pt">Português</a></li><li><a href="{{lang:fr}}" hreflang="fr" lang="fr">Français</a></li><li><a href="{{lang:de}}" hreflang="de" lang="de">Deutsch</a></li></ul></div>
     <a class="btn btn--sm btn--ghost contact-btn" href="../contact/">Contact us</a>
     <a class="btn btn--sm btn--ghost contact-btn" href="../account/"><span class="acct-out">Sign in</span><span class="acct-in">Account</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -166,7 +169,7 @@
         <p class="lg-para"><b>The score.</b> Your return on the session less the S&amp;P 500's own, in points. Holding the index from the open to the close scores 0. Borrowing more does not help by itself: it adds to losses as much as to gains.</p>
         <p class="lg-para"><b>The fills.</b> Every order goes to the server, which fills it at the open of the next minute, the first price nobody has seen yet, and works your score out from its own fills. A stop or a limit is sent when its price is touched and filled the same way. Close the tab and the session runs on: it is scored at its end with what you held.</p>
         <p class="lg-para"><b>Divisions.</b> Five, named after a horse's gaits: Walk, Trot, Canter, Gallop, and Andra at the top. Each week you sit in a group of 30. A week runs Monday to Friday and counts your best four sessions; when it closes, the first five go up and the last five go down.</p>
-        <p class="lg-para"><b>Bots.</b> A group always has 30 seats. The ones no player has taken are held by bots, marked "bot" wherever they appear: they score a little above or below the market each day, and one leaves each time a player joins the group.</p>
+        <p class="lg-para"><b>Bots.</b> A group always has 30 seats. The ones no player has taken are held by bots: they score a little above or below the market each day, and one leaves each time a player joins the group.</p>
         <p class="lg-para"><b>Your leagues.</b> Start one, send the link, and the same scores make a table among you: today, the week, the month, the year. Up to 50 players a league.</p>
         <p class="lg-para"><b>Records and honours.</b> Every player has a page with their sessions and weeks. Once a league day is over, anyone can watch any session of it, trade by trade; the best of the day is shown on the first tab. A month is a season: its champion and the year's are written in Honours.</p>
         <p class="lg-para"><b>Fair play.</b> The player who starts a league can expel a member from it. Andra Markets can shut a player out of the leagues; their scores are then deleted.</p>
@@ -214,7 +217,7 @@
       <div class="foot__group"><p class="foot__gt">Research</p><a href="../research-map/">All research</a></div>
       <div class="foot__group"><p class="foot__gt">Hedge Fund Data</p><a href="../hedge-fund-data/">All eight screens</a></div>
       <div class="foot__group"><p class="foot__gt">Tools</p><a href="../tools-map/">All tools</a></div>
-      <div class="foot__group"><p class="foot__gt">Crypto</p><a href="../crypto/exchanges/">Where it trades</a><a href="../crypto/prices/">Prices</a><a href="../crypto/compare/">Compare</a><a href="../crypto/bitcoin/">Bitcoin</a><a href="../crypto/pulse/">Pulse</a><a href="../crypto/liquidations/">Liquidations</a><a href="../crypto/derivatives/">Derivatives</a><a href="../crypto/network/">Network</a><a href="../crypto/stablecoins/">Stablecoins &amp; DeFi</a></div>
+      <div class="foot__group"><p class="foot__gt">Crypto</p><a href="../crypto/">All crypto</a></div>
       <div class="foot__group"><p class="foot__gt">Careers</p><a href="../careers/">All of Careers</a></div>
       <div class="foot__group"><p class="foot__gt">Andra Markets</p><a href="../methodology/">Methodology</a><a href="../sources/">Data sources</a><a href="../legal/">Legal notice</a><a href="../privacy/">Privacy and cookies</a><a href="../privacy/#storage" data-ck-open>Cookie settings</a></div>
     </nav>
@@ -225,10 +228,11 @@
     <div class="foot__legal">
       <span>&copy; 2026 Andra Markets</span>
       <span><a href="../legal/">For information only. Not investment advice.</a></span>
+      <nav class="langs foot__langs" aria-label="Language" translate="no"><a href="{{lang:en}}" hreflang="en" lang="en" aria-current="true">English</a><a href="{{lang:es}}" hreflang="es" lang="es">Español</a><a href="{{lang:pt}}" hreflang="pt" lang="pt">Português</a><a href="{{lang:fr}}" hreflang="fr" lang="fr">Français</a><a href="{{lang:de}}" hreflang="de" lang="de">Deutsch</a></nav>
     </div>
   </div>
 </footer>
 
-<script src="../assets/consent.js?v=38091ecb02" defer></script><script src="../assets/site.js?v=b0e5e33310" defer></script><script src="../assets/space.js?v=955bf487d0" defer></script><script src="../assets/league-api.js?v=7bf841adaf" defer></script><script src="../assets/leagues.js?v=fc6fc90a4b" defer></script>
+<script src="../assets/consent.js?v=60f69811af" defer></script><script src="../assets/lang.js?v=0ca09490f0" defer></script><script src="../assets/site.js?v=aa81e4c94d" defer></script><script src="../assets/space.js?v=955bf487d0" defer></script><script src="../assets/league-api.js?v=797a9cb1b8" defer></script><script src="../assets/leagues.js?v=efb8fbf8fa" defer></script>
 </body>
 </html>

@@ -188,7 +188,7 @@ def day_block(site, rec, field, noun, newer, older, here):
              f'{site.icon("caret-down")}</a>') if newer else '<span class="cotd__step cotd__step--next" aria-hidden="true">' + site.icon("caret-down") + "</span>"
     line1 = first_line(site, field, rec, noun)
     quote = second_line(rec, field)
-    quote_html = (f'<blockquote class="cotd__quote"><p>“{esc(quote[0])}”</p>'
+    quote_html = (f'<blockquote class="cotd__quote"><p translate="no">“{esc(quote[0])}”</p>'
                   f'<footer>The close note, {quote[1]}</footer></blockquote>') if quote else ""
     title = html.unescape(chart_title(site, field))
     url = f"{here}{rec['date']}/"
@@ -196,11 +196,11 @@ def day_block(site, rec, field, noun, newer, older, here):
     failed = f" {FAILED}" if rec.get("figure_check") == "failed" else ""
     return f"""<article class="cotd__day" aria-labelledby="cotd-title">
       <div class="cotd__bar">
-        <p class="cotd__date"><time datetime="{rec['date']}">{site.day_long(d)}</time></p>
+        <p class="cotd__date"><time datetime="{rec['date']}">{site.day_long(d)}</time>{site.IN_ENGLISH}</p>
         <nav class="cotd__nav" aria-label="Other sessions">{prev_}{next_}</nav>
       </div>
       {figure(site, field, rec)}
-      {f'<p class="cotd__read">{line1}</p>' if line1 else ""}
+      {f'<p class="cotd__read" translate="no">{line1}</p>' if line1 else ""}
       {quote_html}
       <div class="cotd__acts">
         <a class="link" href="{here}../reports/{rec['date']}/">Read the close note {site.icon("arrow-right")}</a>

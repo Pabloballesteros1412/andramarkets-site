@@ -789,6 +789,39 @@ Pages → Custom domain**, set `SITE_URL`, and add the domain to
 then run **Deploy profile API** once. Submit `https://<domain>/sitemap.xml`
 in Google Search Console and Bing Webmaster Tools.
 
+## Languages
+
+The site is in English, Spanish, Portuguese, French and German (owner, 11 Dec
+2026). English stays at the root; every other language is a static copy of
+each page in its folder (`es/`, `pt/`, `fr/`, `de/`), written at the end of
+`tools/build_site.py` by `tools/i18n.py` from the English pages. Each copy
+carries its own `lang`, canonical and `og:locale`, and every page lists the
+five as `hreflang` alternates (with `SITE_URL`). The sitemap lists every page
+in all five.
+
+- **Translations** live in `data/i18n/<lang>.json`: English text as the key,
+  with `<0>…</0>` for the page's own elements and `{0}` for figures and dates,
+  which each language formats itself. Text with no translation stays in
+  English. `data/i18n/GLOSSARY.md` fixes the voice (tú, você, vous, du), the
+  site's names and the market terms.
+- **Text written by scripts** (dashboards, tools, simulators) is translated in
+  the browser by `assets/i18n.js` from `assets/i18n/<lang>.js` and one chunk
+  per script, written by the build from `data/i18n/runtime.json`.
+- **Kept in English:** close notes, FX analyses, chart of the day, interviews
+  and research, marked `translate="no"` in the build; and the motto "Markets,
+  on the record.".
+- **New text:** `python3 tools/i18n_extract.py` (needs Node; `npm ci` in
+  `tools/i18n_js/` and Playwright) collects every text of the built site into
+  `data/i18n/source.json` and `runtime.json`; `python3 tools/i18n_translate.py
+  missing` says what each language lacks. With `ANTHROPIC_API_KEY` set,
+  `python3 tools/i18n_translate.py auto` translates whatever is new into
+  `.cache/i18n/` and the build uses it; a translation in `data/i18n/` always
+  wins, so a correction is made there.
+- **Switcher:** the language code in the header and the five names in the
+  footer and the phone menu (`assets/lang.js`). The site never redirects by
+  browser language; a choice is remembered and offered once on the English
+  homepage.
+
 ## Cookie notice and Google Analytics
 
 `assets/consent.js` (owner-approved mock, 2 Dec 2026) asks on every page, on the first

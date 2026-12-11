@@ -63,8 +63,9 @@ def check_notes():
 
 def nav_links(html, pattern):
     m = re.search(pattern, html, re.S)
-    # page links only: the menu's icons are <use href="#i-..."> too
-    return re.findall(r'<a [^>]*href="(?:\.\./)*([^"]*)"', m.group(1)) if m else []
+    # page links only: the menu's icons are <use href="#i-..."> too, and the language row
+    # (links with hreflang: the same page in another language) is not a section
+    return [h for a, h in re.findall(r'(<a [^>]*href="(?:\.\./)*([^"]*)"[^>]*>)', m.group(1)) if "hreflang" not in a] if m else []
 
 
 def check_home():

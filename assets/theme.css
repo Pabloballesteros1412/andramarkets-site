@@ -1097,3 +1097,36 @@ td.cs-cmp,th.cs-cmp{margin:0;text-align:right}
   .cw__figs{grid-column:2;justify-content:flex-start;text-align:left;gap:6px 28px}
 }
 @media (prefers-reduced-motion:reduce){.cw__day,.cw__num,.cw__f,.cw__nexttitle{transition:none}}
+
+/* Languages (owner-approved, 11 Dec 2026: docs/proposals/languages.html). In the bar the language's
+   code, which opens the five languages in a list with no box, on the bar's own black; in the footer
+   and at the foot of the phone menu the five in a row, each named in its own language, the current
+   one in ink and underlined like a chosen filter. No flags, no globe. */
+.lang{position:relative;flex:none}
+.lang__btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0;border:0;background:none;cursor:pointer;font:inherit;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.lang__btn:hover,.lang__btn[aria-expanded="true"]{color:var(--ink)}
+.lang__caret{width:.75em;height:.75em;fill:currentColor;transition:transform 200ms var(--ease-out)}
+.lang__btn[aria-expanded="true"] .lang__caret{transform:rotate(180deg)}
+.lang__list{position:absolute;right:-24px;top:calc(100% + 10px);z-index:5;margin:0;padding:18px 24px 14px;list-style:none;min-width:180px;background:linear-gradient(#000 0%,#000 80%,transparent);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity 200ms var(--ease-out),transform 200ms var(--ease-out),visibility 0s linear 200ms}
+.lang.is-open .lang__list,html:not(.js) .lang:hover .lang__list,html:not(.js) .lang:focus-within .lang__list{opacity:1;visibility:visible;transform:none;transition:opacity 200ms var(--ease-out),transform 200ms var(--ease-out),visibility 0s}
+.lang__list a{display:flex;align-items:center;min-height:40px;color:var(--ink-2);font-size:.9375rem;letter-spacing:normal;text-transform:none;text-decoration:none}
+.lang__list a:hover{color:var(--ink)}
+.lang__list a[aria-current]{color:var(--ink);text-decoration:underline 1px;text-underline-offset:.5em}
+.langs{display:flex;flex-wrap:wrap;gap:0 22px}
+.langs a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink-3);text-decoration:none}
+.langs a:hover{color:var(--ink)}
+.langs a[aria-current]{color:var(--ink);background:linear-gradient(var(--ink),var(--ink)) left calc(100% - 9px)/100% 1px no-repeat}
+.foot__legal{align-items:center}
+.foot__langs{margin-left:auto}
+.nav__langs{display:none}
+@media(prefers-reduced-motion:reduce){.lang__list,.lang__caret{transition:none!important}}
+/* 960px and below the bar keeps the mark and Menu: the languages are at the foot of the menu */
+@media(max-width:960px){
+  .site-header .lang{display:none}
+  .nav__langs{display:flex;gap:0 18px;margin-top:18px;border-top:1px solid var(--rule-strong);padding-top:8px;font-size:.875rem}
+  html.js .nav{grid-template-rows:auto minmax(0,1fr) auto}
+  html.js .nav__langs{grid-column:1 / -1;grid-row:3;margin-top:0;padding-bottom:max(12px,env(safe-area-inset-bottom,0px))}
+  .foot__langs{margin-left:0;width:100%}
+}
+/* "In English" beside the date of what stays in English in the other languages (build_site.IN_ENGLISH) */
+html[lang="en"] .in-en{display:none}

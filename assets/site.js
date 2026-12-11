@@ -162,6 +162,8 @@
     vt.finished.catch(function () {});
     var dest = new URL(to);
     var home = new URL(document.body.getAttribute("data-base") || "./", location.href).pathname;
+    var lg = document.documentElement.lang;
+    if (lg && lg !== "en" && dest.pathname.indexOf(home + lg + "/") === 0) home += lg + "/";
     if (dest.pathname === home || dest.pathname === home + "account/") {
       try { vt.types.delete("section"); } catch (err) { /* the header then fades with the rest */ }
       return;
@@ -389,6 +391,9 @@
   var menuShut = 0;
   function pageGroup() {
     var home = new URL(document.body.getAttribute("data-base") || "./", location.href).pathname;
+    // a page in another language (es/, pt/, fr/, de/; tools/i18n.py) has its sections under its folder
+    var lg = document.documentElement.lang;
+    if (lg && lg !== "en") home += lg + "/";
     var best = groupBtns[0], len = 0;
     groupBtns.forEach(function (b) {
       b.parentNode.querySelectorAll(".nav__panel a").forEach(function (a) {

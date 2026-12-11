@@ -67,6 +67,7 @@ import page_application_tracker  # noqa: E402
 import page_division_test  # noqa: E402
 import page_cv_builder  # noqa: E402
 import page_hedgefund  # noqa: E402
+import i18n  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT
@@ -1256,20 +1257,20 @@ def page(notes, cal):
         desc="Andra Markets is a markets research platform: dashboards, quant tools, an economic calendar, a daily close note, research and a guide to breaking into Wall Street.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="#top" aria-label="Andra Markets, home"><img src="assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
-<nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a><a href="contact/">Contact</a><a href="account/">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
-<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="forum/">Forum</a><a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a></nav>
+<nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a><a href="contact/">Contact</a><a href="account/">{ACCOUNT_WORDS}</a></nav>{lang_menu()}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="forum/">Forum</a><a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a>{lang_row("langs sheet__langs")}</nav>
 <nav class="rail" aria-label="Page sections"><a href="#top" aria-label="Top"></a><a href="#record" aria-label="The record"></a>{"".join(f'<a href="#{key}" aria-label="{name}"></a>' for key, name, _, _ in NAV_GROUPS)}<a href="#forum" aria-label="Forum"></a><a href="#contact" aria-label="Contact"></a></nav>
 <main id="main">
-<section class="sec sec--hero" id="top" data-shape="0"><div class="sec__in"><h1>Markets, on the record.</h1></div>
+<section class="sec sec--hero" id="top" data-shape="0"><div class="sec__in"><h1 translate="no">Markets, on the record.</h1></div>
 <div class="home-tape"><a class="home-tape__go" href="live-markets/">Live Markets{HOME_ARROW}</a>
 <div class="tv tv--tape" data-tv="tape" data-tv-defer><div class="tv__frame" role="group" aria-label="Live quotes, from TradingView"></div></div>
 <a class="home-tape__hit" href="live-markets/" tabindex="-1" aria-hidden="true"></a></div></section>
-<section class="sec statement" id="record" data-shape="0"><p class="state">{words}</p></section>
+<section class="sec statement" id="record" data-shape="0"><p class="state" data-i18n-words>{words}</p></section>
 {groups}<section class="sec sec--l sec--forum" id="forum" data-shape="7"><div class="sec__in"><h2><a class="sec__name" href="forum/">Forum</a></h2>
 <ul class="links"><li><a href="forum/">Open the forum</a></li></ul></div><div class="hf-room" id="hf-room" aria-hidden="true"></div></section>
 <section class="sec sec--end" id="contact" data-shape="7"><div class="sec__in"><h2>On the record, every trading day.</h2>
 <p class="gos"><a class="go" href="forum/">Forum{HOME_ARROW}</a><a class="go" href="contact/">Contact us{HOME_ARROW}</a></p></div>
-<footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="legal/">For information only. Not investment advice.</a> &middot; <a href="privacy/">Privacy and cookies</a> &middot; <a href="privacy/#storage" data-ck-open>Cookie settings</a></span></footer></section>
+<footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="legal/">For information only. Not investment advice.</a> &middot; <a href="privacy/">Privacy and cookies</a> &middot; <a href="privacy/#storage" data-ck-open>Cookie settings</a></span>{lang_row("langs foot__langs")}</footer></section>
 </main>
 <script type="application/json" id="home-data">{json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")}</script>""",
         home="",
@@ -1585,8 +1586,37 @@ def nav_menu(base):
       </div>""")
     for name, href in NAV_LINKS:
         groups.append(f'<div class="nav__group"><a class="nav__btn" href="{base}{href}">{name}</a></div>')
+    groups.append(lang_row("langs nav__langs"))
     sep = "\n      "
     return f'<nav class="nav" id="site-nav" aria-label="Primary">{sep}{sep.join(groups)}\n    </nav>'
+
+
+# Languages (owner-approved, 11 Dec 2026: docs/proposals/languages.html). The switcher's links
+# carry the placeholder {{lang:xx}}, which tools/i18n.py turns into the address of this same
+# page in that language once every page is written; each copy of a page in es/, pt/, fr/ and
+# de/ is then made from the English page (tools/i18n.py), so the markup here is the only one.
+# Beside the date of what stays in English in every language (a close note, an FX analysis, the
+# week's block of Interview Prep): hidden in English, translated in the others (theme.css).
+IN_ENGLISH = '<span class="in-en">In English</span>'
+LANG_CARET = ('<svg class="lang__caret" viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0'
+              'l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg>')
+
+
+def lang_row(cls="langs"):
+    """The five languages in a row, each named in its own language: the footer, the foot of the
+    phone menu, the homepage's closing screen."""
+    links = "".join(f'<a href="{{{{lang:{c}}}}}" hreflang="{c}" lang="{c}"{" aria-current=\"true\"" if c == "en" else ""}>{n}</a>'
+                    for c, n, *_ in i18n.LANGS)
+    return f'<nav class="{cls}" aria-label="Language" translate="no">{links}</nav>'
+
+
+def lang_menu():
+    """The language's code in the bar, which opens the list (assets/site.js, assets/home.js)."""
+    items = "".join(f'<li><a href="{{{{lang:{c}}}}}" hreflang="{c}" lang="{c}"{" aria-current=\"true\"" if c == "en" else ""}>{n}</a></li>'
+                    for c, n, *_ in i18n.LANGS)
+    return (f'<div class="lang" translate="no"><button class="lang__btn" type="button" aria-expanded="false" aria-controls="lang-list" '
+            f'aria-label="Language"><span data-lang-code>EN</span>{LANG_CARET}</button>'
+            f'<ul class="lang__list" id="lang-list">{items}</ul></div>')
 
 
 def site_header(home, base, nav=True):
@@ -1619,6 +1649,7 @@ def site_header(home, base, nav=True):
     {menu}
     {search}
     {legal}
+    {lang_menu()}
     {contact}
     <a class="btn btn--sm btn--ghost contact-btn" href="{base}account/">{ACCOUNT_WORDS}</a>
     {menu_btn}
@@ -1658,6 +1689,7 @@ def site_footer(home, base):
     <div class="foot__legal">
       <span>&copy; {dt.datetime.now(dt.timezone.utc).year} Andra Markets</span>
       <span><a href="{base}legal/">For information only. Not investment advice.</a></span>
+      {lang_row("langs foot__langs")}
     </div>
   </div>
 </footer>"""
@@ -1702,7 +1734,7 @@ def ld_org():
 
 
 def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=True, head="", scene=None,
-          index=True, ld=None, published=None, og=None, bare=None):
+          index=True, ld=None, published=None, og=None, bare=None, daily=False):
     """One page. index=False (redirects) keeps it out of search engines and the sitemap;
     ld is the page's schema.org structured data; published (ISO) marks an article.
     og: (image path from the site root, alt text) for a page with a share image of its
@@ -1722,6 +1754,10 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
     # after the page's own head (the homepage's preload and boot script must stay first)
     if SITE_URL:
         head += f'\n<link rel="alternate" type="application/rss+xml" title="Andra Markets" href="{abs_url("feed.xml")}">'
+    if SITE_URL and index:
+        # the same page in every language (tools/i18n.py writes the copies)
+        head += "".join(f'\n<link rel="alternate" hreflang="{c}" href="{abs_url((c + "/" if c != "en" else "") + path)}">' for c, *_ in i18n.LANGS)
+        head += f'\n<link rel="alternate" hreflang="x-default" href="{url}">'
     if ld:
         head += ld_json(ld)
     # "scene" marks the section pages: they carry the has-scene class and the scripts and
@@ -1754,6 +1790,7 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
 <link rel="apple-touch-icon" href="{base}assets/apple-touch-icon.png">
 {canonical}<meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Andra Markets">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{og_image}">
@@ -1765,7 +1802,7 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
 {"".join(f'<link rel="stylesheet" href="{base}assets/{c}?v={ver(c)}">' for c in (bare or ("site.css", "theme.css")))}{head}
 {SPECULATION}
 </head>
-<body data-base="{base}"{f' data-ga="{GA_ID}"' if GA_ID else ""}{' class="has-scene"' if scene else ""}>
+<body data-base="{base}"{' data-daily' if daily else ""}{f' data-ga="{GA_ID}"' if GA_ID else ""}{' class="has-scene"' if scene else ""}>
 {scene_html}{"" if bare else sprite()}
 <a class="skip" href="#main">Skip to content</a>
 
@@ -1775,7 +1812,7 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
 
 {site_footer(home, base) if footer else ""}
 
-<script src="{base}assets/consent.js?v={ver("consent.js")}" defer></script>{"" if bare else f'<script src="{base}assets/site.js?v={ver("site.js")}" defer></script><script src="{base}assets/space.js?v={ver("space.js")}" defer></script>'}{"".join(f'<script src="{base}assets/{js}?v={ver(js)}" defer></script>' for js in scripts)}{beacon}
+<script src="{base}assets/consent.js?v={ver("consent.js")}" defer></script><script src="{base}assets/lang.js?v={ver("lang.js")}" defer></script>{"" if bare else f'<script src="{base}assets/site.js?v={ver("site.js")}" defer></script><script src="{base}assets/space.js?v={ver("space.js")}" defer></script>'}{"".join(f'<script src="{base}assets/{js}?v={ver(js)}" defer></script>' for js in scripts)}{beacon}
 </body>
 </html>
 """
@@ -4022,7 +4059,7 @@ def archive(notes):
         f'<h2 id="m-{y}-{m:02d}">{dt.date(y, m, 1):%B %Y}</h2><ol class="note-list">'
         + "".join(
             f'<li><a href="{r["date"]}/"{ribbon_attrs(r)}><time datetime="{r["date"]}">{r["day"].day} {r["day"]:%b}</time>'
-            f'<span class="note-list__title">{esc(r["note"]["headline"])}</span>{icon("arrow-right")}</a></li>'
+            f'<span class="note-list__title" translate="no">{esc(r["note"]["headline"])}</span>{icon("arrow-right")}</a></li>'
             for r in rows
         )
         + "</ol></section>"
@@ -4147,8 +4184,8 @@ def library_page(library):
         lead_html = f"""<section class="grid lib-lead" aria-labelledby="lib-lead-t">
       <div class="lib-lead__main">
         <p class="lib-lead__kicker"><span>Latest weekly market review</span><span>Week {wk} · {span}</span></p>
-        <h2 class="lib-lead__title" id="lib-lead-t"><a {lib_link(lead)}>{esc(lead["title"])}</a></h2>
-        <p class="lede">{esc(lead["summary"])}</p>
+        <h2 class="lib-lead__title" id="lib-lead-t" translate="no"><a {lib_link(lead)}>{esc(lead["title"])}</a></h2>
+        <p class="lede" translate="no">{esc(lead["summary"])}</p>
         <p class="note__meta"><time datetime="{lead["date"]}">{day_long(lead["day"])}</time><span>{lib_file(lead)}</span>{f"<span>{tags(lead)}</span>" if lead["tags"] else ""}</p>
         <div class="lib-lead__acts">
           <a class="btn" {lib_link(lead)}>Open the PDF {icon("arrow-up-right")}</a>
@@ -4160,15 +4197,15 @@ def library_page(library):
         wk, span = lib_week(r["day"])
         return (f'<li class="lib-issue" {lib_attrs(r)}><a {lib_link(r)}>'
                 f'<span class="lib-issue__n">Week {wk}</span><span class="lib-issue__d">{span}</span>'
-                f'<span class="lib-issue__t">{esc(r["title"])}</span><span class="lib-issue__s">{esc(r["summary"])}</span>'
+                f'<span class="lib-issue__t" translate="no">{esc(r["title"])}</span><span class="lib-issue__s" translate="no">{esc(r["summary"])}</span>'
                 f'<span class="lib-issue__f"><span>{tags(r)}</span><span>{lib_file(r)}</span></span>'
                 f'{icon("arrow-up-right")}</a></li>')
 
     def study(r):
         topic = LIB_TAG_NAME[r["tags"][0]] if r["tags"] else "Research"
         return (f'<li {lib_attrs(r)}><a {lib_link(r)}><span class="lib-res__topic">{topic}</span>'
-                f'<span class="lib-res__body"><span class="lib-res__t">{esc(r["title"])}</span>'
-                f'<span class="lib-res__s">{esc(r["summary"])}</span>'
+                f'<span class="lib-res__body"><span class="lib-res__t" translate="no">{esc(r["title"])}</span>'
+                f'<span class="lib-res__s" translate="no">{esc(r["summary"])}</span>'
                 f'<span class="lib-res__m"><time datetime="{r["date"]}">{day_med(r["day"])}</time> · {lib_file(r)}</span></span>'
                 f'{icon("arrow-up-right")}</a></li>')
 
@@ -4295,9 +4332,9 @@ def interview_page(notes):
         follow = f'<p class="ip-follow"><b>Likely follow-up:</b> {esc(q["follow"])}</p>' if q.get("follow") else ""
         items += (f'<div class="acc__item" data-cat="{q["cat"]}">'
                   f'<h3><button type="button" class="acc__btn" id="ip-b{i}" aria-expanded="false" aria-controls="ip-p{i}">'
-                  f'<span><span class="ip-q__cat">{cat_name[q["cat"]]}</span>{esc(q["q"])}</span>'
+                  f'<span><span class="ip-q__cat">{cat_name[q["cat"]]}</span><span translate="no">{esc(q["q"])}</span></span>'
                   f'<span class="acc__plus" aria-hidden="true"></span></button></h3>'
-                  f'<div class="acc__panel" id="ip-p{i}" role="region" aria-labelledby="ip-b{i}"><div>'
+                  f'<div class="acc__panel" id="ip-p{i}" role="region" aria-labelledby="ip-b{i}"><div translate="no">'
                   f'{ip_blocks(q["a"])}{follow}</div></div></div>')
     updated = dt.date.fromisoformat(week["updated"])
     body = f"""<main id="main" class="page ip">
@@ -4309,9 +4346,9 @@ def interview_page(notes):
     <div class="page__body">
       <section aria-labelledby="ip-week">
         <h2 id="ip-week">What you need to know this week</h2>
-        <p class="note__meta"><span>Week of {day_long(monday)}</span><span>Updated <time datetime="{week["updated"]}">{day_med(updated)}</time></span></p>
-        <p>{esc(week["intro"])}</p>
-        <ol class="ip-week">{topics}</ol>
+        <p class="note__meta"><span>Week of {day_long(monday)}</span><span>Updated <time datetime="{week["updated"]}">{day_med(updated)}</time></span>{IN_ENGLISH}</p>
+        <p translate="no">{esc(week["intro"])}</p>
+        <ol class="ip-week" translate="no">{topics}</ol>
       </section>
       <section aria-labelledby="ip-bank">
         <h2 id="ip-bank">Question bank</h2>
@@ -4638,7 +4675,7 @@ def analyzer_page():
       <p class="k" id="endK"></p>
       <div class="cr-pills" id="endPills"></div>
       <p class="b">ANDRA MARKETS</p>
-      <p class="s">Markets, on the record</p>
+      <p class="s" translate="no">Markets, on the record</p>
       <p class="u">andramarkets.com</p>
       <p class="src"><span id="endSrc"></span><br>Analysis, not investment advice.</p>
       <div class="acts"><button type="button" id="btnRead">Read your brief<span class="arr" aria-hidden="true">↓</span></button><button type="button" id="btnReplay3">Replay<span class="arr" aria-hidden="true">→</span></button></div>
@@ -4712,8 +4749,8 @@ def account_page():
         desc="Sign in to your Andra Markets account, or create one.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="../" aria-label="Andra Markets, home"><img src="../assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
-<nav class="nav" aria-label="Sections">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact</a><a href="./" aria-current="page">{ACCOUNT_WORDS}</a></nav><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
-<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact us</a><a href="./">{ACCOUNT_WORDS}</a></nav>
+<nav class="nav" aria-label="Sections">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact</a><a href="./" aria-current="page">{ACCOUNT_WORDS}</a></nav>{lang_menu()}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact us</a><a href="./">{ACCOUNT_WORDS}</a>{lang_row("langs sheet__langs")}</nav>
 <main id="main">
 <section class="sec sec--hero"><div class="sec__in acct" id="acct" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}">
 <h1 tabindex="-1">Sign in.</h1>
@@ -4827,7 +4864,7 @@ def account_page():
 <p class="acct-note" role="status"></p>
 <p class="acct-row"><button class="acct-quiet" type="button" data-go="account">Keep it</button></p></div>
 </div>
-<footer class="foot"><span>&copy; {year} Andra Markets</span><span><button type="button" id="acct-del" hidden>Delete my account &middot;&nbsp;</button><a href="../privacy/">Privacy and cookies</a> &middot; <a href="../privacy/#storage" data-ck-open>Cookie settings</a></span></footer></section>
+<footer class="foot"><span>&copy; {year} Andra Markets</span><span><button type="button" id="acct-del" hidden>Delete my account &middot;&nbsp;</button><a href="../privacy/">Privacy and cookies</a> &middot; <a href="../privacy/#storage" data-ck-open>Cookie settings</a></span>{lang_row("langs foot__langs")}</footer></section>
 </main>""",
         home="../", base="../", path="account/", scripts=("space.js", "horizon.js", "account.js"),
         nav=False, footer=False, scene=False, index=False, bare=("home.css", "account.css"),
@@ -5086,11 +5123,12 @@ def report(rec, newer, older, cal):
     meta = f'<time datetime="{rec["date"]}">{day_long(d)}</time>'
     if rec.get("edition"):
         meta += f'<span>Edition {esc(rec["edition"])}</span>'
-    meta += f"<span>{read_minutes(rec)} min read</span>"
+    meta += f"<span>{read_minutes(rec)} min read</span>" + IN_ENGLISH
     sections = ""
     for field, heading in SECTIONS:
         v = n.get(field)
-        chart = margin_chart(field, rec, "../../forum/")
+        # the chart's description lists the session's own moves: daily content, kept in English
+        chart = margin_chart(field, rec, "../../forum/").replace("<svg ", '<svg translate="no" ')
         if not v and not chart:
             continue
         sid = f"s-{field.replace('_', '-')}"
@@ -5098,9 +5136,10 @@ def report(rec, newer, older, cal):
             # The chart has data but the note has no text here (quantitative mode).
             content = "<p>No commentary for this section in this edition.</p>"
         elif isinstance(v, list):
-            content = '<ol class="ruled">' + "".join(f"<li>{esc(t)}</li>" for t in v) + "</ol>"
+            content = '<ol class="ruled" translate="no">' + "".join(f"<li>{esc(t)}</li>" for t in v) + "</ol>"
         else:
-            content = paragraphs(v)
+            # the note's text stays in English in every language (owner, 11 Dec 2026)
+            content = paragraphs(v).replace("<p>", '<p translate="no">')
         sections += f'\n      <section aria-labelledby="{sid}"><h2 id="{sid}">{heading}</h2>{content}</section>'
         sections += chart
     checked = "Every figure in this note was checked against the session's verified fact pack."
@@ -5127,8 +5166,8 @@ def report(rec, newer, older, cal):
   <div class="wrap">
     <article class="report__grid">
       <header class="page__head">
-        <h1 class="page__title report__title">{esc(n["headline"])}</h1>
-        {f'<p class="lede">{esc(standfirst)}</p>' if standfirst else ""}
+        <h1 class="page__title report__title" translate="no">{esc(n["headline"])}</h1>
+        {f'<p class="lede" translate="no">{esc(standfirst)}</p>' if standfirst else ""}
         <p class="note__meta">{meta}</p>
         {share_row("note")}
       </header>
@@ -5148,6 +5187,7 @@ def report(rec, newer, older, cal):
         home="../../",
         base="../../",
         path=f"reports/{rec['date']}/",
+        daily=True,
         published=note_published(rec),
         ld=ld_article(n["headline"], standfirst or f"The Andra Markets close note for {day_long(d)}.",
                       note_published(rec), f"reports/{rec['date']}/", og_path),
@@ -5319,7 +5359,7 @@ def fx_meta(a):
 def fx_page(a, newer, older):
     sections = ""
     if a["takeaways"]:
-        sections += ('<section aria-labelledby="fx-take"><h2 id="fx-take">Takeaways</h2><ol class="ruled">'
+        sections += ('<section aria-labelledby="fx-take"><h2 id="fx-take">Takeaways</h2><ol class="ruled" translate="no">'
                      + "".join(f"<li>{esc(t)}</li>" for t in a["takeaways"]) + "</ol></section>")
     for sec in a["sections"]:
         if not sec["paragraphs"]:
@@ -5327,9 +5367,9 @@ def fx_page(a, newer, older):
         sid = f'fx-{sec["id"]}'
         title = esc(sec["title"] or sec["id"].title())
         if sec["id"] == "levels":
-            content = '<ul class="ruled">' + "".join(f"<li>{esc(p)}</li>" for p in sec["paragraphs"]) + "</ul>"
+            content = '<ul class="ruled" translate="no">' + "".join(f"<li>{esc(p)}</li>" for p in sec["paragraphs"]) + "</ul>"
         else:
-            content = "".join(f"<p>{esc(p)}</p>" for p in sec["paragraphs"])
+            content = "".join(f'<p translate="no">{esc(p)}</p>' for p in sec["paragraphs"])
         sections += f'<section aria-labelledby="{sid}"><h2 id="{sid}">{title}</h2>{content}</section>'
     sections += (f'<section aria-labelledby="fx-pairs"><h2 id="fx-pairs">Every pair</h2>'
                  f'{fx_table(a["pairs"], "Every pair on " + day_med(a["day"]), policy=True)}'
@@ -5364,9 +5404,9 @@ def fx_page(a, newer, older):
     <article class="report__grid">
       <header class="page__head">
         <p class="dd__crumbs"><a href="../">FX</a> <span aria-hidden="true">/</span> Daily analysis</p>
-        <h1 class="page__title report__title">{esc(a["headline"])}</h1>
-        {f'<p class="lede">{esc(a["standfirst"])}</p>' if a["standfirst"] else ""}
-        <p class="note__meta">{fx_meta(a)}</p>
+        <h1 class="page__title report__title" translate="no">{esc(a["headline"])}</h1>
+        {f'<p class="lede" translate="no">{esc(a["standfirst"])}</p>' if a["standfirst"] else ""}
+        <p class="note__meta">{fx_meta(a)}{IN_ENGLISH}</p>
         <div class="report__share" hidden>
           <button class="btn" type="button" data-share><span class="swap"><span class="swap__a">{icon("link")}Share this analysis</span><span class="swap__b" aria-hidden="true">{icon("check")}Link copied</span></span></button>
           <p class="report__share-status" role="status" aria-live="polite"></p>
@@ -5380,7 +5420,7 @@ def fx_page(a, newer, older):
 </main>"""
     return shell(title=f"{esc(a['headline'])}: Andra Markets FX analysis, {day_med(a['day'])}",
                  desc=esc(a["standfirst"] or f"The Andra Markets FX analysis for {day_long(a['day'])}."),
-                 body=body, home="../../", base="../../", path=f"fx/{a['date']}/", published=a["date"],
+                 body=body, home="../../", base="../../", path=f"fx/{a['date']}/", published=a["date"], daily=True,
                  ld=ld_article(a["headline"], a["standfirst"] or f"The Andra Markets FX analysis for {day_long(a['day'])}.",
                                a["date"], f"fx/{a['date']}/"))
 
@@ -5469,8 +5509,8 @@ def fx_index(fx):
     if items:
         a = items[0]
         latest = (f'<section class="fx-latest" aria-labelledby="fx-latest-t"><h2 class="visually-hidden" id="fx-latest-t">Latest analysis</h2>'
-                  f'<article><h3 class="note__title fx-latest__title"><a href="{a["date"]}/">{esc(a["headline"])}</a></h3>'
-                  + (f'<p class="fx-latest__sum">{esc(a["standfirst"])}</p>' if a["standfirst"] else "")
+                  f'<article><h3 class="note__title fx-latest__title" translate="no"><a href="{a["date"]}/">{esc(a["headline"])}</a></h3>'
+                  + (f'<p class="fx-latest__sum" translate="no">{esc(a["standfirst"])}</p>' if a["standfirst"] else "")
                   + f'<p class="note__meta">{fx_meta(a)}</p>'
                   f'<a class="btn" href="{a["date"]}/">Read the analysis {icon("arrow-right")}</a></article></section>')
     market = ""
@@ -5493,7 +5533,7 @@ def fx_index(fx):
                             f'<section class="archive__month" aria-labelledby="fx-m-{y}-{m:02d}"><h3 id="fx-m-{y}-{m:02d}">{dt.date(y, m, 1):%B %Y}</h3>'
                             f'<ol class="note-list">' + "".join(
                                 f'<li><a href="{a["date"]}/"><time datetime="{a["date"]}">{a["day"].day} {a["day"]:%b}</time>'
-                                f'<span class="note-list__title">{esc(a["headline"])}</span>{icon("arrow-right")}</a></li>' for a in rs)
+                                f'<span class="note-list__title" translate="no">{esc(a["headline"])}</span>{icon("arrow-right")}</a></li>' for a in rs)
                             + "</ol></section>" for (y, m), rs in months.items())
                         + "</div></section>")
     earth = ""
@@ -6409,11 +6449,11 @@ def company_page(t, data, cal):
     peers_all = co_mates(t, data)
     if len(peers_all) >= 4:
         peers = peers_all
-        peers_lede = (f"{esc(name)} (filled) against the other {len(peers) - 1} {esc(SHORT_SECTOR.get(sector, sector).lower())} "
+        peers_lede = (f"<span translate='no'>{esc(name)}</span> (filled) against the other {len(peers) - 1} {esc(SHORT_SECTOR.get(sector, sector).lower())} "
                       f"companies among {CO_FOLLOWED.get(market, CO_FOLLOWED['us'])}. Tap or hover a dot to read it.")
     else:
         peers = [x for x in data["order"] if data["co"][x]["market"] == market]
-        peers_lede = (f"{esc(name)} (filled) against {CO_FOLLOWED.get(market, CO_FOLLOWED['us'])}; too few in its sector "
+        peers_lede = (f"<span translate='no'>{esc(name)}</span> (filled) against {CO_FOLLOWED.get(market, CO_FOLLOWED['us'])}; too few in its sector "
                       f"to compare on their own. Tap or hover a dot to read it.")
     flow = co_flow(rec)
     cagr, _ = co_cagr(rec)
@@ -6500,9 +6540,9 @@ def company_page(t, data, cal):
         keep = comp["ni"] / comp["rev"] * 100
         c = cur_sym(fcur)
         if comp["ni"] >= 0:
-            comp_line = f"Of every {c}100 of revenue in the year to {fy}, {esc(name)} kept {c}{keep:.0f} as net income."
+            comp_line = f"Of every {c}100 of revenue in the year to {fy}, <span translate='no'>{esc(name)}</span> kept {c}{keep:.0f} as net income."
         else:
-            comp_line = f"In the year to {fy} costs exceeded revenue: {esc(name)} lost {c}{-keep:.0f} for every {c}100 of revenue."
+            comp_line = f"In the year to {fy} costs exceeded revenue: <span translate='no'>{esc(name)}</span> lost {c}{-keep:.0f} for every {c}100 of revenue."
         if comp["extra"] > 0:
             comp_line += f" That includes {fmoney(comp['extra'] * 1e9)} of income on top of revenue, such as interest and investment gains."
         flow_sec = (f'<p class="co-lead">{comp_line}</p><div class="co-chart" id="co-flow"></div>'
@@ -6594,7 +6634,7 @@ def company_page(t, data, cal):
   <div class="wrap dd__grid">
     <header class="page__head dd__head{" co-head--logo" if logo_html else ""}">
       <p class="dd__crumbs"><a href="../">Companies</a> <span aria-hidden="true">/</span> {esc(SHORT_SECTOR.get(sector, sector))}</p>
-      <h1 class="page__title">{esc(name)}</h1>
+      <h1 class="page__title"><span translate="no">{esc(name)}</span></h1>
       {logo_html}
       <p class="co-quote"><span class="co-px"{ids("px")}>{price_txt(m["price"], cur)}</span><span class="co-chg"{ids("chg")}>{chg} on the day</span><span class="note__meta"{ids("qmeta")}>{esc(t)}, {esc(rec.get("exchange") or "")}. Close {day_med(d)}.</span></p>
       <p class="lede">{lede}</p>
@@ -6652,9 +6692,9 @@ def company_page(t, data, cal):
         <div class="co-two">
           <section aria-labelledby="co-ctx-t">
             <h2 id="co-ctx-t">Against the market</h2>
-            <p>{esc(name)} and the {bench_name} over the past year, both rebased to 100, each in its own currency.{spx_note}</p>
+            <p><span translate="no">{esc(name)}</span> and the {bench_name} over the past year, both rebased to 100, each in its own currency.{spx_note}</p>
             <div class="co-chart" id="co-ctx"></div>
-            <p class="key"><span><i class="k-solid"></i>{esc(name)}</span><span><i class="k-dash"></i>{bench_name}</span></p>
+            <p class="key"><span><i class="k-solid"></i><span translate="no">{esc(name)}</span></span><span><i class="k-dash"></i>{bench_name}</span></p>
             <p class="co-read" id="co-ctx-read" aria-live="polite"></p>
             <p class="co-src">Yahoo Finance, daily closes to {day_med(d)}.</p>
           </section>
@@ -6673,7 +6713,7 @@ def company_page(t, data, cal):
         <section aria-labelledby="co-memo-t">
           <h2 id="co-memo-t">Investment memo</h2>
           <div class="co-gate">
-            <p>Coming with the Andra Markets subscription: a full memo on {esc(name)}, written for professionals.</p>
+            <p>Coming with the Andra Markets subscription: a full memo on <span translate="no">{esc(name)}</span>, written for professionals.</p>
             <ul>
               <li>The thesis and what would change it</li>
               <li>Segment by segment, with the model's full workings</li>
@@ -6692,6 +6732,7 @@ def company_page(t, data, cal):
         title=esc(co_title(name, t)),
         desc=esc(f"{co_short(name)} ({t}) stock: valuation, peers, revenue to profit and the share price against the market. {html.unescape(lede)}"),
         body=body, home=base, base=base, path=f"companies/{co_slug(t)}/", scripts=("company.js", "profile.js") if live else ("company.js",),
+        daily=True,  # its title and description are made of the company's name and figures: kept in English
     )
 
 
@@ -8149,9 +8190,11 @@ def rfc822(iso):
 
 def sitemap_xml():
     paths = sorted(SITEMAP, key=lambda p: (p != "", p))  # the homepage first
+    # each page again in every other language (es/..., pt/...; tools/i18n.py), with the same date
+    paths = [(p, p) for p in paths] + [(f"{lang}/{p}", p) for lang in i18n.OTHER for p in paths]
     rows = "".join(
-        f"<url><loc>{xesc(abs_url(p))}</loc>" + (f"<lastmod>{SITEMAP[p]}</lastmod>" if SITEMAP[p] else "") + "</url>\n"
-        for p in paths)
+        f"<url><loc>{xesc(abs_url(p))}</loc>" + (f"<lastmod>{SITEMAP[k]}</lastmod>" if SITEMAP[k] else "") + "</url>\n"
+        for p, k in paths)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}</urlset>\n')
 
@@ -8195,7 +8238,7 @@ def write_discovery(notes, library):
     (OUT / "sitemap.xml").write_text(sitemap_xml(), encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {abs_url('sitemap.xml')}\n", encoding="utf-8")
     (OUT / "feed.xml").write_text(feed_xml(notes, library), encoding="utf-8")
-    print(f"wrote sitemap.xml ({len(SITEMAP)} pages), robots.txt and feed.xml")
+    print(f"wrote sitemap.xml ({len(SITEMAP)} pages in each of {1 + len(i18n.OTHER)} languages), robots.txt and feed.xml")
 
 
 # Section pages built in their own modules (tools/page_*.py), each returning
@@ -8344,6 +8387,8 @@ def main():
         for path, html_out in mod.pages(sys.modules[__name__]).items():
             (OUT / path).mkdir(parents=True, exist_ok=True)
             (OUT / path / "index.html").write_text(html_out)
+    n_lang = i18n.localize_site(OUT, [g for g in GENERATED if "." not in g], list(generated_pages()))
+    print(f"wrote {n_lang} pages in each of {', '.join(i18n.OTHER)}")
     write_discovery(notes, library)
     print(f"Content Security Policy on {secure_pages()} pages")
     print(f"wrote index.html, methodology/index.html, reports/index.html, {len(DASHBOARDS)} dashboard pages, "
@@ -8369,7 +8414,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
              "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "analyzer", "forum", "tools-map", "research-map", "markets", "live-markets",
-             "hedge-fund-data", "404.html")
+             "hedge-fund-data", "404.html") + i18n.OTHER
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.
 DATA_SCRIPTS = ("application/json", "application/ld+json")
