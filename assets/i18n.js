@@ -25,7 +25,7 @@
   var LETTERS = /[A-Za-z]{2}/;
   var FIGURE_ONLY = /^[\s\d{}+\-−–—%$€£¥.,:;\/()×x~≈<>|·*#&@!?'’"=\[\]]*(?:bp|bps|pp|pts?|[kKmMbBtT]|bn|tn|mn|yr?s?|[dwmyDWMY]|[YQH]\d?)?[\s\d{}%.,)]*$/;
   var INLINE = toSet("a abbr b bdi bdo br cite code data dfn em i kbd mark q s samp small span strong sub sup time u var wbr img svg label del ins");
-  var ATOMIC = toSet("code kbd samp var img svg br wbr input select textarea button canvas math iframe video audio object");
+  var ATOMIC = toSet("code kbd samp var img svg br wbr input select textarea canvas math iframe video audio object");
   var RAW = toSet("script style textarea title noscript template");
   var ATTRS = ["title", "alt", "aria-label", "placeholder", "aria-description", "aria-roledescription", "aria-valuetext", "data-tip", "data-title"];
   function toSet(s) { var o = {}; s.split(" ").forEach(function (k) { o[k.toUpperCase()] = 1; }); return o; }
@@ -163,6 +163,9 @@
     var filled = fill(t, toks), parent = run[0].parentNode, first = run[0];
     var lead = run[0].nodeType === 3 ? /^\s*/.exec(run[0].nodeValue)[0] : "", last = run[run.length - 1];
     var trail = last.nodeType === 3 ? /\s*$/.exec(last.nodeValue)[0] : "";
+    // mark the place first: building the fragment moves the run's own elements into it
+    var anchor = document.createTextNode("");
+    parent.insertBefore(anchor, first);
     var frag = document.createDocumentFragment(), stack = [frag], re = /<(\/?)(\d+)(\/?)>/g, pos = 0, m;
     function addText(s) { if (!s) return; var tn = document.createTextNode(s); done.set(tn, s); stack[stack.length - 1].appendChild(tn); }
     addText(lead);
@@ -178,8 +181,6 @@
     addText(filled.slice(pos));
     stack = [frag];
     addText(trail);
-    var anchor = document.createTextNode("");
-    parent.insertBefore(anchor, first);
     run.forEach(function (n) { if (n.parentNode === parent) parent.removeChild(n); });
     parent.insertBefore(frag, anchor);
     parent.removeChild(anchor);

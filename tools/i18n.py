@@ -272,7 +272,7 @@ VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "met
 RAW = {"script", "style", "textarea", "title"}
 INLINE = {"a", "abbr", "b", "bdi", "bdo", "br", "cite", "code", "data", "dfn", "em", "i", "kbd", "mark", "q", "s",
           "samp", "small", "span", "strong", "sub", "sup", "time", "u", "var", "wbr", "img", "svg", "label", "del", "ins"}
-ATOMIC = {"code", "kbd", "samp", "var", "img", "svg", "br", "wbr", "input", "select", "textarea", "button", "canvas", "math", "iframe", "video", "audio", "object"}
+ATOMIC = {"code", "kbd", "samp", "var", "img", "svg", "br", "wbr", "input", "select", "textarea", "canvas", "math", "iframe", "video", "audio", "object"}
 ATTRS = ("title", "alt", "aria-label", "placeholder", "aria-description", "aria-roledescription", "aria-valuetext", "data-tip", "data-title")
 TOK_RE = re.compile(r"<!--.*?-->|<!\w[^>]*>|<(/?)([a-zA-Z][\w:-]*)((?:\s+[^\s=/>]+(?:\s*=\s*(?:\"[^\"]*\"|'[^']*'|[^\s>]+))?)*)\s*(/?)>|[^<]+|<", re.S)
 ATTR_RE = re.compile(r"([^\s=/>]+)(?:\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+))?")
@@ -699,11 +699,16 @@ def localize_page(src, page_path, lang, site, chunks):
     """The copy of one English page in lang. page_path: site path of the file ('dashboards/index.html')."""
     page_dir = page_path.rsplit("/", 1)[0] + "/" if "/" in page_path else ""
     src = words_phrase(src, lang)
+    # two passes: a translated run is rebuilt from the source it was parsed from, so the
+    # attributes and addresses inside it are settled first, then the text is translated
+    root = parse(src)
+    edits = Edits()
+    translate_attrs(src, root, lang, edits, page_path)
+    rewrite_urls(src, root, page_dir, lang, site, edits)
+    src = edits.apply(src)
     root = parse(src)
     edits = Edits()
     translate_tree(src, root, lang, edits, page_path)
-    translate_attrs(src, root, lang, edits, page_path)
-    rewrite_urls(src, root, page_dir, lang, site, edits)
     out = edits.apply(src)
     # the document's language, and the language word in the switcher
     out = re.sub(r'<html lang="en"', f'<html lang="{lang}"', out, count=1)
