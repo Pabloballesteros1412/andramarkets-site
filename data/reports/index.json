@@ -1,6 +1,18 @@
 {
   "reports": [
     {
+      "slug": "2026-154-a-second-dose",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "A Second Dose: The Fed Hikes to 4.25% and Pencils In Two More for 2027",
+      "summary": "The Fed raised rates to 4.00-4.25% on 9 December by 12 votes to none, and the median official now sees 4.6% at the end of 2027. The decision, the dots, Warsh’s case and what markets price.",
+      "tags": [
+        "rates",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-153-post-ai-encryption",
       "date": "2026-12-03",
       "type": "research",
