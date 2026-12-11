@@ -1,6 +1,77 @@
 {
   "reports": [
     {
+      "slug": "2026-171-nine-down-days",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Nine Down Days: Regional Banks, Small Caps and the Cost of Higher for Longer",
+      "summary": "KRE fell nine sessions in a row to 10 December, its longest run since 2006, as the Fed hiked and United Fidelity failed on apartment loans. Floating-rate small caps, CRE at small banks and what higher for longer costs.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-170-the-memory-paradox",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "The Memory Paradox: Chip Prices Still Rising, Memory Stocks Down by Half",
+      "summary": "Samsung raised DRAM prices about 20% for the fourth quarter and Korea’s chip exports hit a record, yet SK hynix is 60% off its June high and Micron 42%. We read the memory cycle ahead of Micron’s results on 17 December.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-169-oracle-664-billion-question",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Oracle’s $664 Billion Question: Monday’s Results, a Spent Funding Cap and a Stock 61% Off Its High",
+      "summary": "Oracle reports on 14 December with its stock 61% below its June high and its CDS at a record. We set out guidance, the $664bn backlog, negative free cash flow, a $20bn funding cap already used and five numbers to watch.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 5
+    },
+    {
+      "slug": "2026-168-europes-quiet-lead",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Europe’s Quiet Lead: Records in London, a Gap Over Wall Street and a Euro That Takes It Back",
+      "summary": "The STOXX 600 is up 9.3% this year against 2.9% for the S&P 500, and the FTSE 100 hit records. The lead is two months old, built on oil, utilities and health care, and in dollars the STOXX 600 trails Wall Street.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-165-the-year-of-the-cost",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "The Year of the Cost: Our 2027 Outlook for Rates, Stocks, Oil and the AI Build-Out",
+      "summary": "Our 2027 outlook: two more Fed hikes to 4.75%, growth near 1.5%, a ten-year near 4.8% and the S&P 500 at 7,600, below every major bank’s target. Scenarios, the AI capex bill, oil, the dollar and the key dates.",
+      "tags": [
+        "macro",
+        "equities",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-164-hiking-into-a-falling-ten-year",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Hiking Into a Falling Ten-Year: A Flat Curve and the Buyers Who Left",
+      "summary": "The ten-year Treasury yield has fallen 38 basis points from its October high while the Fed hiked twice. Real yields drove 2026’s rise, the 2s10s curve is at 15 bp, and Japan and official holders are selling.",
+      "tags": [
+        "rates",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-163-brent-below-85",
       "date": "2026-12-11",
       "type": "research",
