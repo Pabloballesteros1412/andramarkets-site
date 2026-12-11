@@ -1130,3 +1130,6 @@ td.cs-cmp,th.cs-cmp{margin:0;text-align:right}
 }
 /* "In English" beside the date of what stays in English in the other languages (build_site.IN_ENGLISH) */
 html[lang="en"] .in-en{display:none}
+/* the header's language code only where the bar has room for it (English needs 1261px with it);
+   below, the language row in the footer and the phone menu offers the change */
+@media(max-width:1280px){.site-header .lang{display:none}}
