@@ -7,7 +7,7 @@
 -- bars and writes the score). A week is Monday to Friday and counts a player's best
 -- four sessions. Players sit in groups of 30 inside one of five divisions (1 is the
 -- top); when a new week opens, the first five of each group go up and the last five
--- go down. Groups are filled with bots (marked as bots wherever they are shown) so a
+-- go down. Groups are filled with bots (not marked in the tables since 11 Dec 2026; How it works says they exist) so a
 -- table is never empty; a bot leaves when a person takes its seat.
 --
 -- Nothing here can be read or written from the browser except through the functions

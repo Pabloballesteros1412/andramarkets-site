@@ -355,8 +355,9 @@ large companies with made-up prices. The tickers are real names; the page says
 that the prices never happened.
 
 Empty seats are held by bots so a table is never empty (owner: "llénalo de
-bots al principio"). They are marked "bot" wherever they appear and the rules
-say what they are: a reader is never shown a made-up player as a person.
+bots al principio"). They were marked "bot" wherever they appeared until 11 Dec 2026, when the
+owner removed the mark ("no quiero que ponga bot"). How it works still says
+that empty seats are held by bots and what they do.
 
 An on-demand equity research agent is a possible later tier. Not planned now.
 
