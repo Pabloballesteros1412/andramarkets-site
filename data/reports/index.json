@@ -1,6 +1,90 @@
 {
   "reports": [
     {
+      "slug": "2026-163-brent-below-85",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Brent Below $85, Gold a Third Off Its Peak: The Risk Premium Leaves Both Markets",
+      "summary": "Brent fell 7% to about $83.50 on 11 December, its lowest since August, as a House vote on Iran and Israel’s new government cut the war premium. OPEC+ has deferred 2027 quotas; gold is 29% below January.",
+      "tags": [
+        "commodities",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-162-bitcoin-below-50-000",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Bitcoin Below $50,000: A Lost Year, a Weekend at $41,000 and the Buyers Who Stepped Back",
+      "summary": "Bitcoin broke $50,000 on 4 December and touched $40,864, its lowest since January 2024. We trace the fall from $97,000, six weeks of ETF outflows, Strategy’s buybacks, miners, the Fed and the encryption scare.",
+      "tags": [
+        "fx",
+        "equities"
+      ],
+      "pages": 5
+    },
+    {
+      "slug": "2026-161-tokyo-heads-for-1-5",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Tokyo Heads for 1.5%: The Bank of Japan’s Third Hike of the Year, With the Yen at 161",
+      "summary": "The BoJ meets on 17-18 December with a hike to 1.5% all but announced. We preview the decision, a yen at 161, Katayama’s warnings, a Nikkei 20% off its high and why a hike alone won’t steady the yen.",
+      "tags": [
+        "rates",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-160-one-last-hike",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "One Last Hike? The ECB Goes to 2.75% as Inflation Turns and France Calms",
+      "summary": "The ECB meets on 17 December and all 73 economists polled by Reuters expect a third hike, to 2.75%. Inflation fell to 3.7% in November and France’s spread has narrowed; the new projections decide whether it is the last.",
+      "tags": [
+        "rates",
+        "macro"
+      ],
+      "pages": 5
+    },
+    {
+      "slug": "2026-159-cracks-at-the-bottom",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Cracks at the Bottom: Junk Funds at One-Year Lows, CCC Spreads Near 14% and AI Debt Under Strain",
+      "summary": "HYG and JNK closed at 52-week lows on 10 December. The high-yield spread has widened from 2.76% to 3.65% since September and CCC spreads peaked at 14.17%, while strain gathers in AI debt: Oracle, CoreWeave and Nscale.",
+      "tags": [
+        "credit",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-156-minus-six-thousand",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Minus Six Thousand: November Payrolls Fall as the Labour Force Shrinks",
+      "summary": "US payrolls fell by 6,000 in November against forecasts near 86,000, with 78,000 revised away. Unemployment fell to 4.0% only as 178,000 people left the labour force, and wages rose 3.0%, the least since 2021.",
+      "tags": [
+        "macro",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-155-paused-for-funding",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Paused for Funding: Nscale, Nvidia and the AI Trade’s Week of Doubt",
+      "summary": "Nscale paused Anthropic’s West Virginia campus to seek financing, Nvidia filed late with weak controls and Broadcom beat yet rose only 2%. Chip stocks fell 12.1% in a week, and Korea and Taiwan fell 5% in a day, twice.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-154-a-second-dose",
       "date": "2026-12-11",
       "type": "research",
