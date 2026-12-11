@@ -1971,7 +1971,7 @@ def markets_map_page():
         ("calendar", "Calendar", "calendar/",
          (("This week", "calendar/"), ("Macro", "calendar/#macro"), ("Earnings", "calendar/#earnings"))),
         ("world", "World", "world/",
-         (("The Earth", "world/"), ("Each market", "world/#wm-each"), ("Every figure", "world/#wm-all"))),
+         (("The Earth", "world/"), ("Every figure", "world/#wm-all"))),
         ("fx", "FX", "fx/",
          (("The Earth", "fx/"), ("Every pair", "fx/#fx-market-t"), ("Charts", "fx/#fx-ch-t"))),
         ("companies", "Companies", "companies/",
@@ -6935,37 +6935,6 @@ def world_scale(figs):
     return out
 
 
-def world_mini(iso, figs, scale):
-    """A small static radar of one market, on the shared scale."""
-    size, c, R = 120, 60, 46
-    n = len(WORLD_AXES)
-    rings = "".join(f'<circle class="grid-line wm-ring" cx="{c}" cy="{c}" r="{R * k / 4:.1f}"/>' for k in (1, 2, 3, 4))
-    spokes, pts = "", []
-    for i, a in enumerate(WORLD_AXES):
-        ang = -math.pi / 2 + 2 * math.pi * i / n
-        spokes += f'<line class="grid-line" x1="{c}" y1="{c}" x2="{c + R * math.cos(ang):.1f}" y2="{c + R * math.sin(ang):.1f}"/>'
-        rec, sc = figs.get(iso, {}).get(a), scale.get(a)
-        if rec and sc:
-            t = 0.5 if sc["hi"] == sc["lo"] else (rec["v"] - sc["lo"]) / (sc["hi"] - sc["lo"])
-            r = R * (0.12 + 0.88 * t)
-            pts.append((c + r * math.cos(ang), c + r * math.sin(ang)))
-        else:
-            pts.append(None)
-    # Draw only between neighbouring axes that both have a figure.
-    segs = ""
-    for i in range(n):
-        a, b = pts[i], pts[(i + 1) % n]
-        if a and b:
-            segs += f'<line class="wm-edge" x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}"/>'
-    # Each point names what it measures (a native tooltip; world.js adds a readout).
-    dots = "".join(
-        f'<circle class="dot" cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="2.2"><title>{WORLD_AXIS[a][1]}: '
-        f'{html.unescape(re.sub(r"<[^>]+>", "", world_fig(a, figs[iso][a])))}, {world_when(figs[iso][a])}</title></circle>'
-        for a, p in zip(WORLD_AXES, pts) if p)
-    return (f'<svg class="chart wm-mini__svg" viewBox="0 0 {size} {size}" aria-hidden="true">'
-            f'{rings}{spokes}{segs}{dots}</svg>')
-
-
 def world_page(w):
     names = {m[0]: m[1] for m in WORLD_MARKETS}
     index = {m[0]: m[3] for m in WORLD_MARKETS}
@@ -6997,12 +6966,6 @@ def world_page(w):
         f'<span class="kpi__level">{world_fig(a, {"v": sc["lo"]})} to {world_fig(a, {"v": sc["hi"]})}</span>'
         f'<span class="kpi__chg">{esc(names[sc["lo_m"]])} to {esc(names[sc["hi_m"]])}</span></li>'
         for a, sc in scale.items())
-    minis = "".join(
-        f'<li><button type="button" class="wm-mini" data-m="{iso}" aria-pressed="{"true" if iso in WORLD_DEFAULT else "false"}">'
-        f'{world_mini(iso, figs, scale)}<span class="wm-mini__name">{esc(names[iso])}</span>'
-        f'<span class="wm-mini__idx">{esc(index[iso])}</span>'
-        f'<span class="wm-mini__read" aria-hidden="true"></span></button></li>'
-        for iso in names)
     head = "".join(f'<th scope="col" class="num">{WORLD_AXIS[a][1]}</th>' for a in WORLD_AXES)
     rows = "".join(
         f'<tr><th scope="row">{esc(names[iso])}<span>{esc(index[iso])}</span></th>'
@@ -7053,8 +7016,6 @@ def world_page(w):
       <p class="report__src">Each axis runs from the lowest figure among the 50 markets, near the centre, to the highest, at the edge.</p>
     </aside>
     <div class="page__body dd__text wm-text">
-      <section aria-labelledby="wm-each"><h2 id="wm-each">Each market</h2>
-        <ul class="wm-minis">{minis}</ul></section>
       <section aria-labelledby="wm-all"><h2 id="wm-all">Every figure</h2>
         <div class="wm-tab__wrap" tabindex="0"><table class="wm-tab"><caption class="visually-hidden">Eight measures for 50 markets</caption>
           <thead><tr><th scope="col">Market</th>{head}</tr></thead><tbody>{rows}</tbody></table></div></section>
