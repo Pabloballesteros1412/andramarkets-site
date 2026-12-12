@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Propuesta: idiomas</title>
+<style>
+@font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--ground:#000;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#74797c;--rule:rgba(242,243,243,.10);--rule-strong:rgba(242,243,243,.26);--font:"Inter","Helvetica Neue",Arial,sans-serif;--ease-out:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink-2);font:400 1rem/1.55 var(--font)}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+h1{color:var(--ink-head);font-size:clamp(2rem,4vw,3rem);font-weight:700;letter-spacing:-.03em;margin:72px 0 8px}
+h2{color:var(--ink-head);font-size:1.375rem;font-weight:600;letter-spacing:-.02em;margin:72px 0 6px}
+p.note{max-width:68ch;margin:0 0 22px}
+.stage{border-top:1px solid var(--rule);padding:28px 0 8px;position:relative}
+.cap{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin:0 0 18px}
+/* the bar, as on the site */
+.bar{display:flex;align-items:center;gap:28px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:600;letter-spacing:-.01em;margin-right:auto}
+.brand img{width:22px;height:auto}
+.bar a,.bar button{font:inherit;background:none;border:0;padding:0;cursor:pointer}
+.g{font-size:.9375rem;font-weight:550;color:var(--ink-2)}
+.g:hover{color:var(--ink)}
+.w{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+/* the language word */
+.lang{position:relative}
+.lang__btn{font-size:.8125rem!important;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)!important;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.lang__btn:hover,.lang__btn[aria-expanded="true"]{color:var(--ink)!important}
+.lang__btn svg{width:.75em;height:.75em;fill:currentColor;transition:transform 200ms var(--ease-out)}
+.lang__btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.lang__list{position:absolute;right:-24px;top:calc(100% + 10px);margin:0;padding:18px 24px 14px;list-style:none;background:linear-gradient(#000 0%,#000 80%,transparent);min-width:180px;opacity:0;transform:translateY(-4px);pointer-events:none;transition:opacity 200ms var(--ease-out),transform 200ms var(--ease-out)}
+.lang__list.open{opacity:1;transform:none;pointer-events:auto}
+.lang__list a{display:flex;min-height:40px;align-items:center;color:var(--ink-2);text-decoration:none;font-size:.9375rem}
+.lang__list a:hover{color:var(--ink)}
+.lang__list a[aria-current]{color:var(--ink);text-decoration:underline 1px;text-underline-offset:.5em}
+/* footer row */
+.foot{border-top:1px solid var(--rule);padding:28px 0 36px;display:flex;flex-wrap:wrap;gap:12px 40px;align-items:baseline;font-size:.875rem;color:var(--ink-3)}
+.foot .langs{display:flex;gap:4px 22px;flex-wrap:wrap;margin-left:auto}
+.langs a{color:var(--ink-3);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.langs a:hover{color:var(--ink)}
+.langs a[aria-current]{color:var(--ink);background:linear-gradient(var(--ink),var(--ink)) left calc(100% - 9px)/100% 1px no-repeat}
+/* phone */
+.phone{width:360px;max-width:100%;border:1px solid var(--rule);padding:8px 20px 24px;margin-top:4px}
+.phone .bar{gap:16px}
+.sheet .groups{display:flex;gap:20px;font-size:.9375rem;font-weight:550;color:var(--ink-2);margin:18px 0 10px}
+.sheet .groups b{color:var(--ink);font-weight:550;text-decoration:underline 1px;text-underline-offset:.5em}
+.sheet ul{list-style:none;margin:0 0 22px;padding:0}
+.sheet li{min-height:44px;display:flex;align-items:center;color:var(--ink);border-top:1px solid var(--rule)}
+.sheet .langs{border-top:1px solid var(--rule-strong);padding-top:12px;gap:4px 18px;display:flex;flex-wrap:wrap;font-size:.875rem}
+.nb{font-size:.875rem;color:var(--ink-3);margin:14px 0 0}
+ol.q{max-width:72ch;padding-left:1.2em}
+ol.q li{margin:0 0 14px}
+ol.q b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1>Idiomas: dónde se elige</h1>
+<p class="note">Propuesta, 11 dic 2026, solo una maqueta que no enlaza ninguna página real. Cinco idiomas: English, Español, Português, Français y Deutsch. Cada idioma vive en su carpeta (<code>/es/</code>, <code>/pt/</code>, <code>/fr/</code>, <code>/de/</code>) y el inglés sigue en la raíz. Al cambiar de idioma vas <em>a la misma página</em> en el otro idioma, no a la portada.</p>
+
+<h2>1. En la barra: el código del idioma</h2>
+<p class="note">Dos letras en mayúsculas, con el mismo estilo de palabras que Contact us, entre la búsqueda y Contact us. Al pulsarlas cae una lista sin caja, sobre el mismo negro que difumina la barra, con el idioma actual subrayado como un filtro elegido. Se cierra con Escape, con un clic fuera o al elegir. (Pulsa EN.)</p>
+<div class="stage">
+  <p class="cap">Escritorio, por encima de 960px</p>
+  <div class="bar">
+    <span class="brand"><img src="../../assets/andra-mark-dark.png" alt="">Andra Markets</span>
+    <a class="g">Markets</a><a class="g">Tools</a><a class="g">Research</a><a class="g">Careers</a><a class="g">Forum</a>
+    <a class="g">Search</a>
+    <div class="lang">
+      <button class="lang__btn" type="button" aria-expanded="false" aria-controls="ll" aria-label="Language: English">EN<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></button>
+      <ul class="lang__list" id="ll">
+        <li><a href="#" aria-current="true" lang="en">English</a></li>
+        <li><a href="#" lang="es">Español</a></li>
+        <li><a href="#" lang="pt">Português</a></li>
+        <li><a href="#" lang="fr">Français</a></li>
+        <li><a href="#" lang="de">Deutsch</a></li>
+      </ul>
+    </div>
+    <a class="w">Contact us</a><a class="w">Account</a>
+  </div>
+  <div style="height:220px"></div>
+</div>
+
+<h2>2. En el pie: los cinco idiomas, a la vista</h2>
+<p class="note">Una fila a la derecha de la línea del copyright, con los nombres escritos en su propio idioma (nunca banderas). El idioma actual va en ink y subrayado.</p>
+<div class="stage">
+  <div class="foot">
+    <span>© 2026 Andra Markets</span><span>For information only. Not investment advice.</span>
+    <nav class="langs" aria-label="Language">
+      <a href="#" aria-current="true" lang="en">English</a><a href="#" lang="es">Español</a><a href="#" lang="pt">Português</a><a href="#" lang="fr">Français</a><a href="#" lang="de">Deutsch</a>
+    </nav>
+  </div>
+</div>
+
+<h2>3. En el móvil: al pie del menú</h2>
+<p class="note">En la barra del móvil ya solo caben la marca y Menu, así que el idioma va al final de la hoja del menú, tras una línea, con la misma fila que en el pie. La portada (que no tiene pie) la lleva en su pantalla final, junto a Privacy and cookies.</p>
+<div class="stage">
+  <div class="phone">
+    <div class="bar"><span class="brand"><img src="../../assets/andra-mark-dark.png" alt="">Andra Markets</span><span class="w">Menú</span></div>
+    <div class="sheet">
+      <div class="groups"><b>Mercados</b><span>Herramientas</span><span>Análisis</span></div>
+      <ul><li>Paneles</li><li>Fed y tipos</li><li>Calendario</li><li>Mundo</li><li>Divisas</li><li>Empresas</li></ul>
+      <nav class="langs" aria-label="Idioma"><a href="#" lang="en">English</a><a href="#" aria-current="true" lang="es">Español</a><a href="#" lang="pt">Português</a><a href="#" lang="fr">Français</a><a href="#" lang="de">Deutsch</a></nav>
+    </div>
+  </div>
+  <p class="nb">Así se vería la hoja en /es/.</p>
+</div>
+
+<h2>Lo que pido aprobar</h2>
+<ol class="q">
+  <li><b>El selector:</b> las tres piezas de arriba (código en la barra, fila en el pie y fila al pie del menú del móvil). Sin banderas y sin iconos de globo.</li>
+  <li><b>Sin redirección automática:</b> la web no te cambia de idioma por la configuración de tu navegador. Recuerda tu elección (localStorage, sin cookie) solo para cuando entras por la portada en inglés: ahí aparece una vez una línea discreta, “Ver Andra Markets en español”, en lugar de saltar de página. Recomendado: así Google indexa bien cada idioma y nadie acaba en una página que no ha pedido.</li>
+  <li><b>Cifras y fechas en el formato de cada idioma:</b> 1.234,5 y 11 dic 2026 en español, portugués y alemán, y 1 234,5 en francés. Los signos + y − y el rojo y el verde no cambian (la regla de subidas y bajadas sigue igual). Recomendado.</li>
+  <li><b>Contenido diario en inglés:</b> las notas de cierre, los análisis FX, la Research Library y el Forum se quedan en inglés. En las versiones traducidas, cada una lleva una etiqueta pequeña en ink-3, “En inglés”, junto a la fecha.</li>
+  <li><b>Tono:</b> tú en español y en portugués, <em>vous</em> en francés y <em>du</em> en alemán (el tono directo de la web). Los nombres de las secciones se traducen (Your fund → Tu fondo); “Andra Markets” y los tickers no.</li>
+  <li><b>Tipografía:</b> Inter ya trae todos los acentos (á, ñ, ã, ç, œ, ß…); no hace falta cargar otra fuente ni más peso.</li>
+</ol>
+<div style="height:96px"></div>
+</main>
+<script>
+const b=document.querySelector('.lang__btn'),l=document.getElementById('ll');
+b.addEventListener('click',e=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);l.classList.toggle('open',!o);e.stopPropagation()});
+document.addEventListener('click',()=>{b.setAttribute('aria-expanded','false');l.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){b.setAttribute('aria-expanded','false');l.classList.remove('open');b.focus()}});
+document.querySelectorAll('a[href="#"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()));
+</script>
+</body>
+</html>

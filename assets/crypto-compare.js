@@ -40,7 +40,7 @@
 
   function load(id) {
     if (cache[id]) return Promise.resolve(cache[id]);
-    return fetch("data/" + id + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    return fetch((document.body.getAttribute("data-base") || "../../") + "crypto/compare/data/" + id + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { cache[id] = { t0: Date.parse(j.s), p: j.p }; return cache[id]; });
   }
 

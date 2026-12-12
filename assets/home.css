@@ -80,9 +80,6 @@ h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
 .sheet{position:fixed;inset:0;z-index:19;display:flex;flex-direction:column;justify-content:center;gap:20px;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px));background:#000;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s}
 .sheet.open{opacity:1;visibility:visible}
 .sheet a{font-size:2.5rem;font-weight:300;letter-spacing:-.035em;line-height:1.1}
-/* the two small links at its foot: Contact us and the account */
-.sheet a:nth-last-child(-n+2){font-size:1rem;letter-spacing:.02em;color:var(--ink-2)}
-.sheet a:nth-last-child(2){margin-top:18px}
 /* the account link: "Sign in", or "Account" for a signed-in reader (html.signed, set in the head) */
 .acct-in,html.signed .acct-out{display:none}html.signed .acct-in{display:inline}
 @media(min-width:861px){.sheet{display:none}}
@@ -151,3 +148,36 @@ h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
 .hf-typing.hf-bye{transition:opacity .25s ease,transform .25s ease;opacity:0;transform:scale(.9)}
 @media(max-width:860px){.sec--forum{flex-direction:column;align-items:stretch;justify-content:flex-end;gap:28px;padding-right:max(var(--gut),env(safe-area-inset-right,0px))}.hf-room{flex:none;height:46svh;order:-1}}
 @media(prefers-reduced-motion:reduce){.hf-new>.hf-b,.hf-new>.hf-typing,.hf-rx span,.hf-typing i{animation:none!important}}
+/* Languages (owner-approved, 11 Dec 2026: docs/proposals/languages.html): the code in the bar, which
+   opens the five in a list with no box; the five in a row at the foot of the closing screen and of
+   the phone menu, each named in its own language, the current one in ink and underlined. */
+.bar .nav{margin-left:auto}
+.bar .lang{position:relative;margin-left:calc(clamp(20px,3vw,44px) - 32px)}
+.lang__btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0;border:0;background:none;cursor:pointer;font:400 .8125rem/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);transition:color .3s}
+.lang__btn:hover,.lang__btn[aria-expanded="true"]{color:var(--ink)}
+.lang__btn:focus-visible,.langs a:focus-visible,.lang__list a:focus-visible{outline:1px solid var(--ink);outline-offset:6px}
+.lang__caret{width:.75em;height:.75em;fill:currentColor;transition:transform .2s cubic-bezier(.22,1,.36,1)}
+.lang__btn[aria-expanded="true"] .lang__caret{transform:rotate(180deg)}
+.lang__list{position:absolute;right:-24px;top:calc(100% + 10px);margin:0;padding:18px 24px 14px;list-style:none;min-width:180px;background:linear-gradient(#000 0%,#000 80%,transparent);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .2s cubic-bezier(.22,1,.36,1),transform .2s cubic-bezier(.22,1,.36,1),visibility 0s linear .2s}
+.lang.is-open .lang__list{opacity:1;visibility:visible;transform:none;transition:opacity .2s cubic-bezier(.22,1,.36,1),transform .2s cubic-bezier(.22,1,.36,1),visibility 0s}
+.lang__list a{display:flex;align-items:center;min-height:40px;color:var(--ink-2);font-size:.9375rem;text-decoration:none}
+.lang__list a:hover{color:var(--ink)}
+.lang__list a[aria-current]{color:var(--ink);text-decoration:underline 1px;text-underline-offset:.5em}
+.langs{display:flex;flex-wrap:wrap;gap:0 18px}
+.langs a{display:inline-flex;align-items:center;min-height:24px;color:var(--ink-3);text-decoration:none;transition:color .3s}
+.langs a:hover{color:var(--ink)}
+.langs a[aria-current]{color:var(--ink);text-decoration:underline 1px;text-underline-offset:.45em}
+/* the two small links at the sheet's foot: Contact us and the account */
+.sheet>a:nth-last-of-type(-n+2){font-size:1rem;letter-spacing:.02em;color:var(--ink-2)}
+.sheet>a:nth-last-of-type(2){margin-top:18px}
+.sheet .langs{margin-top:22px;padding-top:10px;border-top:1px solid var(--rule-strong,rgba(242,243,243,.26))}
+.sheet .langs a{font-size:.875rem;font-weight:400;letter-spacing:.02em;line-height:1;min-height:44px}
+/* the one line offered on the English homepage to a reader who chose another language before (assets/lang.js) */
+.lang-hint{margin:26px 0 0;font-size:.875rem;color:var(--ink-2);opacity:0;transition:opacity .6s ease}
+.lang-hint.on{opacity:1}
+.lang-hint a{text-decoration:underline 1px;text-decoration-color:rgba(242,243,243,.26);text-underline-offset:.22em}
+.lang-hint a:hover{color:var(--ink)}
+@media(max-width:860px){.bar .lang{display:none}}
+@media(prefers-reduced-motion:reduce){.lang__list,.lang__caret,.lang-hint{transition:none}}
+/* the other languages' longer menu leaves no room for the code below 1000px: the closing screen and the phone menu carry the row */
+@media(max-width:1000px){html:not([lang="en"]) .bar .lang{display:none}}

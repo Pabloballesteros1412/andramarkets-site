@@ -66,6 +66,12 @@ __pycache__/
 
 # esbuild for the deploy-time minify (tools/minify/package.json)
 tools/minify/node_modules/
+tools/i18n_js/node_modules/
+/es/
+/pt/
+/fr/
+/de/
+/assets/i18n/
 /hedge-fund-data/
 /forum/
 
@@ -74,3 +80,4 @@ tools/minify/node_modules/
 
 # Screen recordings of proposals are sent to the owner, not published.
 /docs/proposals/**/*.webm
+/.i18n-work/

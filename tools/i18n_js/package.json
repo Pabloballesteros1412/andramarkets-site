@@ -1,0 +1,9 @@
+{
+  "name": "andra-i18n-tools",
+  "private": true,
+  "description": "Reads the text the site's scripts write (tools/i18n_extract.py). Not used by the build or the deploy.",
+  "dependencies": {
+    "acorn": "8.15.0",
+    "acorn-walk": "8.3.4"
+  }
+}
