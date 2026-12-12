@@ -179,3 +179,5 @@ h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
 .lang-hint a:hover{color:var(--ink)}
 @media(max-width:860px){.bar .lang{display:none}}
 @media(prefers-reduced-motion:reduce){.lang__list,.lang__caret,.lang-hint{transition:none}}
+/* the other languages' longer menu leaves no room for the code below 1000px: the closing screen and the phone menu carry the row */
+@media(max-width:1000px){html:not([lang="en"]) .bar .lang{display:none}}
