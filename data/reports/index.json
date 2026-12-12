@@ -992,6 +992,20 @@
       "pages": 10
     },
     {
+      "slug": "2026-209-election-week-whiplash",
+      "date": "2026-11-08",
+      "type": "weekly",
+      "title": "Election-Week Whiplash: A Rally, a $2 Trillion Rout and a Jobs Blowout, and What We Expect in a Week of CPI",
+      "summary": "S&P 500 −2.7% in a week with the Dow's best day and the S&P's worst since April 2025: Democratic sweep, a chip rout (SOX −12.2%), 165k payrolls. Brent −16% to $98. Base case: a nervous range into Tuesday's CPI.",
+      "tags": [
+        "equities",
+        "macro",
+        "rates",
+        "commodities"
+      ],
+      "pages": 5
+    },
+    {
       "slug": "2026-105-nvidia-ceo-investigation",
       "date": "2026-11-08",
       "type": "research",
@@ -1119,6 +1133,19 @@
         "equities"
       ],
       "pages": 12
+    },
+    {
+      "slug": "2026-208-the-chip-rally-breaks",
+      "date": "2026-11-01",
+      "type": "weekly",
+      "title": "Intel Breaks the Chip Rally, and What We Expect in a Week of Midterms and Payrolls",
+      "summary": "Intel's guide sank chips 7.2% on Friday and the S&P 500 1.8% to 7,580; small caps and equal weight rose for the week as Alphabet fell 12.6%. Fed 10-2 hold, PCE 3.6%, gold below $3,900; midterms and payrolls ahead.",
+      "tags": [
+        "equities",
+        "macro",
+        "rates"
+      ],
+      "pages": 5
     },
     {
       "slug": "2026-84-charts-of-2026",
