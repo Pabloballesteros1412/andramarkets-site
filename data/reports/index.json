@@ -653,6 +653,19 @@
       "pages": 4
     },
     {
+      "slug": "2026-211-huang-comes-back",
+      "date": "2026-11-29",
+      "type": "weekly",
+      "title": "Huang Comes Back, and So Do the Buyers: The S&P 500 Gains 5.6% in Four Sessions, and What We Expect From Payrolls and the Hearings",
+      "summary": "The S&P 500 rose 5.6% in four sessions after Huang's reinstatement, and the VIX fell 34%. Last week's relief-rally base case came true, but the 2-year rose and core PCE hit 3.3%. Base case: consolidation.",
+      "tags": [
+        "equities",
+        "rates",
+        "macro"
+      ],
+      "pages": 5
+    },
+    {
       "slug": "2026-150-opec-decides-2027",
       "date": "2026-11-28",
       "type": "research",
@@ -914,6 +927,19 @@
         "macro"
       ],
       "pages": 7
+    },
+    {
+      "slug": "2026-210-a-rally-without-its-leader",
+      "date": "2026-11-15",
+      "type": "weekly",
+      "title": "A Rally Without Its Leader: The S&P 500 Gains 2.5% as Nvidia Loses Its Founder, and What We Expect in Nvidia’s Results Week",
+      "summary": "The S&P 500 rose 2.5% as investors sold Nvidia (−12.7%) after Huang resigned and bought AMD, Broadcom and Micron, while the 2-year yield jumped 37bp on hot inflation. Base case: range-bound.",
+      "tags": [
+        "equities",
+        "rates",
+        "macro"
+      ],
+      "pages": 5
     },
     {
       "slug": "2026-122-is-the-cuda-moat-cracking-anthropics",
