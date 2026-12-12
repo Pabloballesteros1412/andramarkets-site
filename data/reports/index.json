@@ -1,6 +1,28 @@
 {
   "reports": [
     {
+      "slug": "2026-203-coast-to-coast-at-a-price",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Coast to Coast, at a Price: Where the Great Rail Merger Stands",
+      "summary": "The STB accepted 54 rival requests for conditions on 11 Dec; final briefs are due 28 May 2027. NSC trades 17% below the offer. The docket, what CSX, BNSF, CPKC and CN want, rail traffic and the shares.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-202-equal-weight-wins",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Seven Points Ahead: The Year the Equal-Weight S&P 500 Won",
+      "summary": "The equal-weight S&P 500 is up 10.3% in 2026, the index 3.2%. Since the 6 Oct record the ten largest stocks cost 7.7 of the 9.6-point fall, Nvidia 4.0. Weights, breadth, index risk and SPY flows.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-199-brazil-after-the-vote",
       "date": "2026-12-11",
       "type": "research",
