@@ -11,6 +11,7 @@
    page keeps its text, tables and Latest panel. */
 (function () {
   "use strict";
+  function tr(s) { return window.AndraI18n ? window.AndraI18n.t(s) : s; }
   var src = document.getElementById("dv-data"); if (!src) return;
   var J; try { J = JSON.parse(src.textContent); } catch (e) { return; }
   var MIN = "−", DAY = 864e5, MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -49,7 +50,7 @@
       var lr = null; for (i = sel; i >= 0 && lr == null; i--) lr = RV[i];
       if (!narrow) { c.textAlign = "left"; c.font = "500 14px" + FONT; c.fillStyle = "#f2f3f3"; c.fillText("Expected  " + V[end].toFixed(0) + "%", hx + 16, hy - 4); if (lr != null && f >= 1) { c.font = "300 13px" + FONT; c.fillStyle = "#a3a8aa"; c.fillText("Actual  " + RV[N - 1 - (RV[N - 1] == null ? 1 : 0)].toFixed(0) + "%", hx + 16, hy + 16); } }
       fig.textContent = f < 1 || at != null ? V[sel].toFixed(1) + "%" : figNow;
-      read.textContent = (at != null ? day(T[sel]) : f >= 1 ? "Today" : day(T[end])) + ": expected " + V[sel].toFixed(1) + "% a year" + (lr != null ? " · actual, the 30 days before, " + lr.toFixed(1) + "%" : "") + " · the grey line is what the price did";
+      read.textContent = (at != null ? day(T[sel]) : f >= 1 ? tr("Today") : day(T[end])) + ": " + tr("expected " + V[sel].toFixed(1) + "% a year") + (lr != null ? " · " + tr("actual, the 30 days before, " + lr.toFixed(1) + "%") : "") + " · " + tr("the grey line is what the price did");
     }
     function play() { cancelAnimationFrame(raf); at = null; if (still) { f = 1; draw(); return; } var s0 = performance.now(); f = 0; (function tick(n) { f = Math.max(0, Math.min(1, (n - s0) / 6000)); draw(); if (f < 1) raf = requestAnimationFrame(tick); })(s0); }
     function pick(e) { if (f < 1) return; var b = cv.getBoundingClientRect(), x = e.clientX - b.left; if (x < geo.X0 - 10 || x > geo.X1 + 10) { if (at != null) { at = null; draw(); } return; }
@@ -88,7 +89,7 @@
     var f0 = Date.parse(J.fund.start), pts = J.fund.d.map(function (k, i) { return [f0 + k * DAY, J.fund.v[i]]; }), n = pts.length, read = document.querySelector('[data-read="fund"]'), base = read.innerHTML, at = null, geo = null;
     var m = 0; pts.forEach(function (p) { m = Math.max(m, Math.abs(p[1])); }); var top = Math.max(10, Math.ceil(m / 10) * 10), xt = [], d = new Date(pts[0][0]); d.setUTCDate(1);
     for (var k = 0; k < 40; k++) { d.setUTCMonth(d.getUTCMonth() + 1); if (d.getTime() > pts[n - 1][0]) break; xt.push([d.getTime(), MON[d.getUTCMonth()] + (d.getUTCMonth() === 0 ? " " + d.getUTCFullYear() : "")]); }
-    function draw() { geo = plot(fe, { label: "The perpetual's funding rate each day, as a yearly rate.", h: 260, right: 104, x0: pts[0][0], x1: pts[n - 1][0], y0: -top, y1: top, pts: pts, fill: true, zero: true, at: at, end: sgn(pts[n - 1][1]) + "% a year",
+    function draw() { geo = plot(fe, { label: tr("The perpetual's funding rate each day, as a yearly rate."), h: 260, right: 104, x0: pts[0][0], x1: pts[n - 1][0], y0: -top, y1: top, pts: pts, fill: true, zero: true, at: at, end: sgn(pts[n - 1][1]) + "% a year",
         yticks: [[-top, MIN + top + "%"], [0, "0%"], [top, "+" + top + "%"]], xticks: xt });
       if (at != null) { var v = pts[at][1], r = Math.round(v * 10) / 10; read.innerHTML = day(pts[at][0]) + ': <span class="' + (r > 0 ? "up" : r < 0 ? "down" : "") + '">' + sgn(v) + "%</span> a year · " + (r > 0 ? "longs paid shorts" : r < 0 ? "shorts paid longs" : "no one paid"); } else read.innerHTML = base; }
     fonts(function () { draw(); if (!geo) return; var cv = geo.cv; cv.tabIndex = 0;
@@ -102,7 +103,7 @@
   if (ce && J.curve && J.curve.length > 1) (function () {
     var pts = J.curve.map(function (r) { return [r[0], r[1]]; }), lo = Math.min(0, Math.min.apply(0, pts.map(function (p) { return p[1]; }))), hi = Math.max(0, Math.max.apply(0, pts.map(function (p) { return p[1]; }))), st = nice(lo, hi, 4), y0 = Math.floor(lo / st) * st, y1 = Math.ceil(hi / st) * st + st * 0.6, yt = [];
     for (var v = y0; v <= y1 + 1e-9; v += st) yt.push([v, sgn(v, st < 1 ? 1 : 0) + "%"]);
-    function draw() { plot(ce, { label: "Each future's premium over Bitcoin's price, as a yearly rate, by expiry.", h: 240, x0: 0, x1: pts[pts.length - 1][0] * 1.03, y0: y0, y1: y1, pts: pts, zero: true, dots: true, yticks: yt,
+    function draw() { plot(ce, { label: tr("Each future's premium over Bitcoin's price, as a yearly rate, by expiry."), h: 240, x0: 0, x1: pts[pts.length - 1][0] * 1.03, y0: y0, y1: y1, pts: pts, zero: true, dots: true, yticks: yt,
         xticks: J.curve.map(function (r) { var d = new Date(r[2]); return [r[0], d.getUTCDate() + " " + MON[d.getUTCMonth()] + " " + String(d.getUTCFullYear()).slice(2)]; }) }); }
     fonts(draw); if ("ResizeObserver" in window) new ResizeObserver(draw).observe(ce);
   })();
@@ -112,7 +113,7 @@
     var pts = J.smile, lo = Math.floor(Math.min.apply(0, pts.map(function (p) { return p[1]; })) / 10) * 10, hi = Math.ceil(Math.max.apply(0, pts.map(function (p) { return p[1]; })) / 10) * 10, yt = [], xt = [], st = hi - lo > 60 ? 20 : 10;
     for (var v = lo; v <= hi; v += st) yt.push([v, v + "%"]); var x0 = pts[0][0], x1 = pts[pts.length - 1][0], xs = nice(x0, x1, 7);
     for (var k = Math.ceil(x0 / xs) * xs; k <= x1; k += xs) xt.push([k, "$" + (k / 1000) + "k"]);
-    function draw() { plot(se, { label: "The volatility options price in at each strike for the largest expiry.", h: 280, x0: x0, x1: x1, y0: lo, y1: hi, pts: pts, yticks: yt, xticks: xt, vline: [J.und, "Bitcoin now"] }); }
+    function draw() { plot(se, { label: tr("The volatility options price in at each strike for the largest expiry."), h: 280, x0: x0, x1: x1, y0: lo, y1: hi, pts: pts, yticks: yt, xticks: xt, vline: [J.und, "Bitcoin now"] }); }
     fonts(draw); if ("ResizeObserver" in window) new ResizeObserver(draw).observe(se);
   })();
 })();
