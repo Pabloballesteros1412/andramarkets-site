@@ -31,7 +31,7 @@ The site's own names and the terms that recur, in the four languages besides Eng
 |---|---|---|---|---|
 | Markets | Mercados | Mercados | Marchés | Märkte |
 | Research | Análisis | Análises | Recherche | Research |
-| Hedge Fund Data | Datos de hedge funds | Dados de hedge funds | Données de hedge funds | Hedgefonds-Daten |
+| Hedge Fund Data | Hedge fund | Hedge fund | Hedge fund | Hedgefonds-Daten |
 | Tools | Herramientas | Ferramentas | Outils | Tools |
 | Crypto | Cripto | Cripto | Crypto | Krypto |
 | Careers | Carreras | Carreiras | Carrières | Karriere |

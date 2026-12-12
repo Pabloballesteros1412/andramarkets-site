@@ -1134,3 +1134,5 @@ html[lang="en"] .in-en{display:none}
 /* the header's language code only where the bar has room for it (English needs 1261px with it);
    below, the language row in the footer and the phone menu offers the change */
 @media(max-width:1280px){.site-header .lang{display:none}}
+/* French: Search keeps only its glass at 1300px and below, so the full bar fits (English does so at 1100px) */
+@media(max-width:1300px){html[lang="fr"] .site-header .search-btn span{display:none}}
