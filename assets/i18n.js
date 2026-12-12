@@ -37,10 +37,49 @@
   function unitPrefix(text, s) { var two = text.slice(Math.max(0, s - 2), s); return two === "US" || two === "C$" || two === "A$" || two === "HK" || two === "R$" || "$€£¥₹".indexOf(text.charAt(s - 1)) >= 0; }
 
   // the tag placeholders of a run (<0>, </0>, <1/>) are left as they are
-  function tokenize(text) {
+  // with names (namesRe()), each of the page's names is a slot too, kept as it is
+  function tokenize(text, names) {
     var toks = [], parts = text.split(/(<\/?\d+\/?>)/), out = "";
-    for (var i = 0; i < parts.length; i++) out += i % 2 ? parts[i] : tokenizePart(parts[i], toks);
+    for (var i = 0; i < parts.length; i++) {
+      if (i % 2) { out += parts[i]; continue; }
+      if (!names) { out += tokenizePart(parts[i], toks); continue; }
+      var p = parts[i], pos = 0, m;
+      names.lastIndex = 0;
+      while ((m = names.exec(p))) {
+        // no lookbehind in older Safari: a name glued to a letter before it is no name
+        if (m.index && /\w/.test(p.charAt(m.index - 1))) { names.lastIndex = m.index + 1; continue; }
+        out += tokenizePart(p.slice(pos, m.index), toks) + "{" + toks.length + "}";
+        toks.push(["x", m[0]]);
+        pos = m.index + m[0].length;
+      }
+      out += tokenizePart(p.slice(pos), toks);
+    }
     return [out, toks];
+  }
+  // The page's names: the text of its translate="no" elements (a company's or a coin's name,
+  // a ticker), as tools/i18n.py page_names. A sentence with one in it and no translation of its
+  // own is looked up again with the name as a slot, so one translation serves every company.
+  var namesN = -1, namesR = null;
+  function namesRe() {
+    var els = document.querySelectorAll('[translate="no"],.notranslate');
+    if (els.length === namesN) return namesR;
+    namesN = els.length;
+    var seen = {}, list = [];
+    for (var i = 0; i < els.length; i++) {
+      var t = (els[i].textContent || "").replace(/\s+/g, " ").trim();
+      if (t.length >= 2 && t.length <= 80 && /[A-Za-z]/.test(t) && !seen[t]) { seen[t] = 1; list.push(t); }
+    }
+    list.sort(function (a, b) { return b.length - a.length; });
+    namesR = list.length ? new RegExp("(?:" + list.map(function (t) { return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }).join("|") + ")(?![\\w])", "g") : null;
+    return namesR;
+  }
+  function lookNamed(core, part) {
+    var re = namesRe();
+    if (!re) return null;
+    re.lastIndex = 0;
+    if (!re.test(core)) return null;
+    var tt = tokenize(core, re), t = look(tt[0], part);
+    return t ? [t, tt[1]] : null;
   }
   function tokenizePart(text, toks) {
     var re = new RegExp(TOKEN_SRC, "g"), out = "", pos = 0, m;
@@ -68,6 +107,7 @@
   }
 
   function fmtTok(tok) {
+    if (tok[0] === "x") return tok[1];
     if (tok[0] === "n") return tok[1].replace(/,/g, "\u0000").replace(/\./g, F.dec).replace(/\u0000/g, F.grp);
     var v = tok[1], mname = v[4] ? F.month[v[2]] : F.mon[v[2]], s;
     if (v[1] === null) s = F.my.replace("{m}", mname).replace("{y}", v[3]);
@@ -93,7 +133,11 @@
     if (core) {
       var tt = tokenize(core), tpl = tt[0], toks = tt[1];
       if (!LETTERS.test(tpl)) { if (figures && toks.length && FIGURE_ONLY.test(tpl)) r = mm[1] + fill(tpl, toks) + mm[3]; }
-      else { var t = look(tpl, part); if (t) r = mm[1] + fill(t, toks) + mm[3]; }
+      else {
+        var t = look(tpl, part);
+        if (!t) { var nt = lookNamed(core, part); if (nt) { t = nt[0]; toks = nt[1]; } }
+        if (t) r = mm[1] + fill(t, toks) + mm[3];
+      }
     }
     if (memo.size > 20000) memo.clear();
     memo.set(k, r);
@@ -110,6 +154,7 @@
     if (n.nodeType === 3) return true;
     if (n.nodeType !== 1) return n.nodeType === 8;
     var tag = n.tagName.toUpperCase();
+    if (n.hasAttribute("data-i18n-run")) return false; // its text is translated on its own (tools/i18n.py is_inline)
     if (ATOMIC[tag]) return tag !== "SVG" || !hasSvgText(n);
     if (!INLINE[tag] || noTr(n)) return !!INLINE[tag] && noTr(n);
     for (var c = n.firstChild; c; c = c.nextSibling) if (!inlineNode(c)) return false;
@@ -155,6 +200,7 @@
       return;
     }
     var t = look(tpl);
+    if (!t) { var nt = lookNamed(core); if (nt) { t = nt[0]; toks = nt[1]; } }
     if (!t) {
       ts.forEach(function (n) { if (done.get(n) === n.nodeValue) return; var r = tr(n.nodeValue, true, ts.length > 1 || run.length > 1); if (r !== null) setText(n, r); else done.set(n, n.nodeValue); });
       return;
