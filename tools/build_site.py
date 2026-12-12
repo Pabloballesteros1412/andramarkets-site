@@ -6638,7 +6638,7 @@ def company_page(t, data, cal):
       <p class="dd__crumbs"><a href="../">Companies</a> <span aria-hidden="true">/</span> {esc(SHORT_SECTOR.get(sector, sector))}</p>
       <h1 class="page__title"><span translate="no">{esc(name)}</span></h1>
       {logo_html}
-      <p class="co-quote"><span class="co-px"{ids("px")}>{price_txt(m["price"], cur)}</span><span class="co-chg"{ids("chg")}>{chg} on the day</span><span class="note__meta"{ids("qmeta")}><span translate="no">{esc(t)}, {esc(rec.get("exchange") or "")}</span>. Close {day_med(d)}.</span></p>
+      <p class="co-quote"><span class="co-px"{ids("px")}>{price_txt(m["price"], cur)}</span><span class="co-chg"{ids("chg")}>{chg} <span data-i18n-run>on the day</span></span><span class="note__meta" data-i18n-run{ids("qmeta")}><span translate="no">{esc(t)}, {esc(rec.get("exchange") or "")}</span>. Close {day_med(d)}.</span></p>
       <p class="lede">{lede}</p>
       <div class="co-acts">
         <button class="btn" type="button" data-soon="The portfolio monitor is coming soon: you will be able to follow {esc(name)} and your other holdings here.">Add to portfolio monitor</button>
