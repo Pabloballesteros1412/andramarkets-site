@@ -8217,7 +8217,12 @@ def feed_xml(notes, library):
                       f"<category>Research</category>{cats}<description>{xesc(r.get('summary') or '')}</description></item>"))
     # newest first; a bare date counts as noon UTC, as in pubDate
     items.sort(key=lambda i: i[0] if "T" in i[0] else i[0] + "T12:00:00Z", reverse=True)
+    newest_note = max((i for i in items if "<category>Close note</category>" in i[1]), key=lambda i: i[0], default=None)
     items = items[:FEED_ITEMS]
+    # a day of many research reports must not push the newest close note out of the feed
+    if newest_note and newest_note not in items:
+        items = sorted(items[:FEED_ITEMS - 1] + [newest_note],
+                       key=lambda i: i[0] if "T" in i[0] else i[0] + "T12:00:00Z", reverse=True)
     built = f"<lastBuildDate>{rfc822(items[0][0])}</lastBuildDate>" if items else ""
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>\n'
