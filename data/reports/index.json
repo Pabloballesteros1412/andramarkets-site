@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-199-brazil-after-the-vote",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Lula Again: How Brazil’s Markets Are Pricing a Fourth Term",
+      "summary": "Lula won a fourth term and the Ibovespa fell 13.9% the next day; it is 19.5% below its pre-vote close and the real 12% weaker. The Selic on hold at 13.75%, debt at 83.7% of GDP, the spending cap, Petrobras and Vale.",
+      "tags": [
+        "macro",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-198-luxury-goods",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Jewels Over Handbags: The Great Luxury Selloff of 2026",
+      "summary": "Hermès, LVMH and Kering are down about 40% in 2026 on near-flat sales, while Richemont, the Cartier owner, is almost unchanged. Q3 sales, China and the US, jewellery, tariffs, the euro and valuations.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-193-full-buildings-dear-money",
       "date": "2026-12-11",
       "type": "research",
