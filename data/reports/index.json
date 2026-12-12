@@ -1,6 +1,20 @@
 {
   "reports": [
     {
+      "slug": "2026-213-hike-then-slide",
+      "date": "2026-12-12",
+      "type": "weekly",
+      "title": "Hike, Then Slide: The S&P 500 Loses 3.2% in the Fed’s Week and What We Expect as Three Central Banks Follow",
+      "summary": "The S&P 500 fell 3.2% to 7,066 as the Fed hiked, CPI held at 3.7% and a data-centre builder paused for funding. What bonds, oil and the dollar said, and what we expect from Oracle, Micron and three central banks.",
+      "tags": [
+        "equities",
+        "rates",
+        "macro",
+        "credit"
+      ],
+      "pages": 5
+    },
+    {
       "slug": "2026-203-coast-to-coast-at-a-price",
       "date": "2026-12-11",
       "type": "research",
@@ -589,6 +603,19 @@
         "macro"
       ],
       "pages": 6
+    },
+    {
+      "slug": "2026-212-flat-on-the-week",
+      "date": "2026-12-06",
+      "type": "weekly",
+      "title": "Flat on the Week, Broken on Friday: Nvidia’s Late Filing, a Jobs Miss and What We Expect From the Fed",
+      "summary": "The S&P 500 ended the week unchanged at 7,297 as Nvidia's late filing and an OpenAI report hit AI stocks on Friday and payrolls fell 6,000. Cross-asset moves and what we expect from the Fed, CPI and Broadcom.",
+      "tags": [
+        "equities",
+        "rates",
+        "macro"
+      ],
+      "pages": 5
     },
     {
       "slug": "2026-153-post-ai-encryption",
