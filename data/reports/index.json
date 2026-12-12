@@ -1431,6 +1431,20 @@
       "pages": 6
     },
     {
+      "slug": "2026-207-oil-meta",
+      "date": "2026-10-25",
+      "type": "weekly",
+      "title": "Oil at a Six-Month High, Meta Takes the AI Trade Down, and What We Expect From the Fed and Big Tech",
+      "summary": "Brent rose 6.2% to $116.72 and Meta fell 9.4% after raising its capex range; the 10-year fell to 5.00%. Our outlook for a week of the Fed, Alphabet, Microsoft, Amazon and Q3 GDP and PCE.",
+      "tags": [
+        "equities",
+        "commodities",
+        "rates",
+        "macro"
+      ],
+      "pages": 5
+    },
+    {
       "slug": "2026-63-uk-inflation-gilts",
       "date": "2026-10-21",
       "type": "research",
@@ -1478,6 +1492,19 @@
         "macro"
       ],
       "pages": 9
+    },
+    {
+      "slug": "2026-206-chips-break",
+      "date": "2026-10-18",
+      "type": "weekly",
+      "title": "Chips Break: The Semiconductor Index Loses 11.4% in a Week, and What We Expect From Meta",
+      "summary": "The chip index fell 11.4% in Week 42 as a hot September CPI (3.7%) revived Fed-hike talk; the S&P 500 lost 2.0% while yields fell. Our outlook for a week of Meta, Tesla and Netflix results.",
+      "tags": [
+        "equities",
+        "rates",
+        "commodities"
+      ],
+      "pages": 5
     },
     {
       "slug": "2026-56-anthropic",
