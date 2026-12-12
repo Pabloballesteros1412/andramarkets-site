@@ -3755,6 +3755,8 @@
   "Last {0} months",
   "Listed since",
   "Live, {0} ET.",
+  "Live, {0}:{1} am ET.",
+  "Live, {0}:{1} pm ET.",
   "Mar",
   "March",
   "May",
