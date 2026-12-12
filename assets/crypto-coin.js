@@ -52,8 +52,8 @@
   function peers() {
     var box = document.querySelector(".cc-peers"), P = D.peers; if (!box || !P) return;
     var read = document.querySelector(".cc-peers-read");
-    box.innerHTML = P.m.map(function (m) { var v = m.v[P.me]; return '<div class="pe-row"><span>' + m.label + '</span><canvas data-k="' + m.k + '" aria-hidden="true"></canvas><span>' +
-      (v == null ? '<span class="cs-none">' + (m.k === "issued" ? "No maximum" : "n/a") + "</span>" : m.move ? '<span class="' + cls(v) + '">' + sgn(v, 1) + "%</span>" : v.toFixed(1) + "%") + "</span></div>"; }).join("");
+    box.innerHTML = P.m.map(function (m) { var v = m.v[P.me]; return '<div class="pe-row"><span>' + tr(m.label) + '</span><canvas data-k="' + m.k + '" aria-hidden="true"></canvas><span>' +
+      (v == null ? '<span class="cs-none">' + tr(m.k === "issued" ? "No maximum" : "n/a") + "</span>" : m.move ? '<span class="' + cls(v) + '">' + sgn(v, 1) + "%</span>" : v.toFixed(1) + "%") + "</span></div>"; }).join("");
     [].forEach.call(box.querySelectorAll("canvas"), function (cv) {
       var m = P.m.filter(function (x) { return x.k === cv.getAttribute("data-k"); })[0], vals = m.v.filter(function (v) { return v != null; }).sort(function (a, b) { return a - b; }); if (vals.length < 5) return;
       var lo = vals[Math.floor(vals.length * 0.05)], hi = vals[Math.floor(vals.length * 0.95)], med = vals[Math.floor(vals.length / 2)], pts = [];
