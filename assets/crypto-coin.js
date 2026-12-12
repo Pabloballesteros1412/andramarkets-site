@@ -6,6 +6,7 @@
    happened. Tables and figures are in the page without it. Red and green only on a signed move. */
 (function () {
   "use strict";
+  function tr(s) { return window.AndraI18n ? window.AndraI18n.t(s) : s; }
   var src = document.getElementById("btc-data"); if (!src) return;
   var D; try { D = JSON.parse(src.textContent); } catch (e) { return; }
   var MIN = "−", DAY = 864e5, MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -45,7 +46,7 @@
     var S = setup(el, 200), c = S.c, b = D.bins || [], mx = Math.max.apply(0, b.concat([1])), L = 8, R = S.w - 8, T = 8, Bt = S.h - 26, w = (R - L) / 31;
     b.forEach(function (n, k) { var h = n / mx * (Bt - T), x = L + k * w; c.fillStyle = k < 15 ? "rgba(255,75,82,.75)" : "rgba(31,210,122,.75)"; c.fillRect(x + 1, Bt - h, Math.max(1, w - 2), h); });
     c.fillStyle = "#a3a8aa"; c.textAlign = "center"; [-15, -10, -5, 0, 5, 10, 15].forEach(function (v) { if (S.narrow && Math.abs(v) === 5) return; c.fillText((v > 0 ? "+" : v < 0 ? MIN : "") + Math.abs(v) + "%" + (Math.abs(v) === 15 ? "+" : ""), L + (v + 15.5) * w, Bt + 16); });
-    S.cv.setAttribute("aria-label", "How often each size of daily move has happened, from 15% down to 15% up.");
+    S.cv.setAttribute("aria-label", tr("How often each size of daily move has happened, from 15% down to 15% up."));
   }
   // the coin against the other 99
   function peers() {
@@ -77,7 +78,7 @@
     el.addEventListener("pointerleave", function () { if (document.activeElement !== el) { el._at = null; line(el, D.charts[k], null); } });
     // The arrow keys read the chart day by day (Shift for a month at a time), as on Bitcoin's page.
     el.tabIndex = 0; el.setAttribute("role", "group");
-    el.setAttribute("aria-label", (el.getAttribute("data-name") || (el.closest("section") && el.closest("section").querySelector("h2") || {}).textContent || "Chart") + ". Use the left and right arrow keys to read a day.");
+    el.setAttribute("aria-label", tr(el.getAttribute("data-name") || (el.closest("section") && el.closest("section").querySelector("h2") || {}).textContent || "Chart") + ". " + tr("Use the left and right arrow keys to read a day."));
     var read = document.querySelector('[data-read="' + k + '"]'); if (read) read.setAttribute("aria-live", "polite");
     el.addEventListener("keydown", function (e) { var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d || !el._n) return; e.preventDefault();
       var stepK = e.shiftKey ? Math.max(1, Math.round(30 / D.charts[k].step)) : 1;
