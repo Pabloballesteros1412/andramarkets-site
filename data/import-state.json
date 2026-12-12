@@ -779,6 +779,13 @@
       "status": "rejected",
       "v": 2
     },
+    "16584218611": {
+      "created_at": "2026-12-12T00:07:56Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 48897841696,
+      "status": "rejected",
+      "v": 2
+    },
     "9427841672": {
       "created_at": "2026-08-20T23:06:56Z",
       "date": "2026-08-20",
