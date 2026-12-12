@@ -23,6 +23,30 @@
       "pages": 6
     },
     {
+      "slug": "2026-201-year-end",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "Waiting for Santa: The Odds for the Last Three Weeks of 2026",
+      "summary": "The S&P 500 lost 3.8% in the first 11 days of December, its third-worst start since 1950. Seasonality, what followed starts like this, tax-loss candidates, flows, VIX and the calendar to January.",
+      "tags": [
+        "equities",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-200-reinsurance",
+      "date": "2026-12-11",
+      "type": "research",
+      "title": "A Quiet Year Buys a Cheaper Renewal: The Reinsurers Into 2027",
+      "summary": "2026 is heading for its lowest insured catastrophe losses since 2019 and reinsurers for a record year. The prize: a third round of price cuts at 1 January, record capital and cat bonds, and shares down 8% in two weeks.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-199-brazil-after-the-vote",
       "date": "2026-12-11",
       "type": "research",
