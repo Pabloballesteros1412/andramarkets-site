@@ -6479,7 +6479,8 @@ def company_page(t, data, cal):
     json_payload = json.dumps(payload, separators=(",", ":")).replace("<", "\\u003c")
 
     chg = f'{mv(("+" if m["chg"] >= 0 else MINUS) + price_txt(abs(m["chg"]), cur))} ({mv(signed(m["chg_pct"], 2, "%"))})'
-    lede = f"{esc(SHORT_SECTOR.get(sector, sector))}{(', ' + esc(rec['industry'])) if rec.get('industry') else ''}. Revenue of {fmoney(m['rev'])} in the year to {fy}"
+    # the sector and industry are translated on their own (data-i18n-run), apart from the figures
+    lede = f"<span data-i18n-run>{esc(SHORT_SECTOR.get(sector, sector))}{(', ' + esc(rec['industry'])) if rec.get('industry') else ''}.</span> Revenue of {fmoney(m['rev'])} in the year to {fy}"
     if m["revg"] is not None:
         lede += f", {'up' if m['revg'] >= 0 else 'down'} {abs(m['revg']):.1f}%"
     if m["om"] is not None:
