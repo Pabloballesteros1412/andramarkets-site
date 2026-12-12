@@ -308,7 +308,9 @@
   // the focus is on a section, so it is easy to take, and every opening starts from the same
   // places. It runs only while the group is open. Reduced motion: the sections stand still in
   // their places.
-  var wideMenu = window.matchMedia("(min-width: 961px)");
+  // 960px, or wider where a language's longer section names need it (<html data-menu-at>, tools/i18n.py)
+  var menuAt = +document.documentElement.getAttribute("data-menu-at") || 960;
+  var wideMenu = window.matchMedia("(min-width: " + (menuAt + 1) + "px)");
   var ORBIT_TURN = 120;
   function orbit(g) {
     var ul = g.querySelector(".nav__links");

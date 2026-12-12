@@ -81,3 +81,6 @@ tools/i18n_js/node_modules/
 # Screen recordings of proposals are sent to the owner, not published.
 /docs/proposals/**/*.webm
 /.i18n-work/
+/assets/*.es.css
+/assets/*.pt.css
+/assets/*.fr.css
