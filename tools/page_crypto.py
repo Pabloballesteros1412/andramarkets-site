@@ -48,7 +48,7 @@ def tv_live(c, slot_id, cls="fr__panel"):
     return (f'<section class="{cls + " " if cls else ""}cs-tv cs-live" aria-labelledby="{slot_id}-h">{head}'
             f'<div class="cs-live__in"><div class="dd__ctl cs-live__r"><div class="dd__cgroup"><span class="cl__glabel" id="{slot_id}-r">Range</span>'
             f'<div class="filters dd__ranges" role="group" aria-labelledby="{slot_id}-r" data-tv-ranges="{slot_id}">{ranges}</div></div></div>'
-            + tv_slot("candles", f"{c['name']} in candles, live, from TradingView", f' id="{slot_id}" data-tv-symbol="{tv_symbol(c)}" data-tv-range="1D"')
+            + tv_slot("candles", "Candles, live, from TradingView", f' id="{slot_id}" data-tv-symbol="{tv_symbol(c)}" data-tv-range="1D"')
             + "</div></section>")
 
 
@@ -592,6 +592,7 @@ def coin_pages(site, d, btc_hist, when, today):
         rec = recs.get(c["id"])
         path = coin_path(c)
         name, sym = site.esc(c["name"]), site.esc(c["symbol"])
+        nm = f'<span translate="no">{name}</span>'  # the coin's name in prose: as it is in every language
         share = c["cap"] / total * 100 if total else 0
         if not rec:
             body = f"""<main id="main" class="page dd co cs-page"><div class="wrap"><header class="page__head"><p class="dd__crumbs"><a href="../">Crypto</a> <span aria-hidden="true">/</span> <a href="../prices/">Prices</a></p>
@@ -609,7 +610,7 @@ def coin_pages(site, d, btc_hist, when, today):
         chg = c.get("change")
         quote = (f'<span class="co-px">{money(c["price"])}</span><span class="co-chg">'
                  + (f'<span class="{"up" if round(c["day"], 1) > 0 else "down" if round(c["day"], 1) < 0 else ""}">{"+" if chg > 0 else MINUS if chg < 0 else ""}{money(abs(chg))}</span> ({move(c["day"])})' if chg is not None and c.get("day") is not None else move(c.get("day")))
-                 + f' in 24 hours</span><span class="note__meta">{sym}. Number {rank} by market value. {when}.</span>')
+                 + f' in 24 hours</span><span class="note__meta"><span translate="no">{sym}</span>. Number {rank} by market value. {when}.</span>')
         below = (c["price"] / p[rec_i] - 1) * 100
         ordinal = {2: "second", 3: "third", 4: "fourth", 5: "fifth", 6: "sixth", 7: "seventh", 8: "eighth", 9: "ninth", 10: "tenth"}.get(rank)
         lede = (f"The {ordinal + ' largest coin' if ordinal else f'number {rank} coin by market value'}, {share:.1f}% of all crypto."
@@ -625,7 +626,7 @@ def coin_pages(site, d, btc_hist, when, today):
                      ("Record", money(c["ath"]) if c.get("ath") else "n/a", f"{day_name(c['ath_date'])}, within a day" if c.get("ath_date") else ""),
                      ("Lowest ever", money(c["atl"]) if c.get("atl") else "n/a", day_name(c["atl_date"]) if c.get("atl_date") else "")))
         logo = coin_logo(site, c["id"])
-        logo_html = f'<span class="co-logo"><img src="logo{logo.suffix}" alt="{name} logo" width="200" height="200"></span>' if logo else ""
+        logo_html = f'<span class="co-logo"><img src="logo{logo.suffix}" alt="" width="200" height="200"></span>' if logo else ""
         # returns
         def ret_from(d0, series, s0):
             a = at_date(s0, series, d0)
@@ -693,7 +694,7 @@ def coin_pages(site, d, btc_hist, when, today):
             tot = sum(e["vol"] for _, e in exs) or 1
             rows = "".join(f'<tr><th scope="row">{site.esc(k)}</th><td>{site.esc(e["pair"])}</td><td>{big(e["vol"])}</td><td>{e["vol"] / tot * 100:.1f}%</td></tr>' for k, e in exs[:10])
             tick_html = f"""
-      <section aria-labelledby="ct-h"><h2 id="ct-h">Where it trades</h2><p>The exchanges where the most {name} changed hands in the last 24 hours, as each reports it.</p>
+      <section aria-labelledby="ct-h"><h2 id="ct-h">Where it trades</h2><p>The exchanges where the most {nm} changed hands in the last 24 hours, as each reports it.</p>
         <div class="cs-scroll"><table class="cs-tab"><thead><tr><th scope="col">Exchange</th><th scope="col">Main pair</th><th scope="col">Traded</th><th scope="col">Share</th></tr></thead><tbody>{rows}</tbody></table></div>
         <p class="co-src">CoinGecko, {when}. Volumes as the exchanges report them; some are known to count generously.</p></section>"""
         # charts drawn in the browser
@@ -745,37 +746,37 @@ def coin_pages(site, d, btc_hist, when, today):
                 charts[m] = {"t0": s0, "step": st, "fmt": "k", "y0": 0 if m != "SplyCur" else None, "s": [{"v": [None if x is None else float(f"{x:.4g}") for x in v[::st]], "label": "now"}]}
                 parts.append(f'<div class="cc-plot" data-chart="{m}" data-name="{labels[m][0]}"></div><p class="co-read" data-read="{m}"></p>')
             net_html = f"""
-      <section aria-labelledby="cn-h"><h2 id="cn-h">Network activity</h2><p>How much the {name} network itself is used: {", ".join(labels[m][0].lower() for m in NET_METRICS if m in rec["net"])}.</p>
+      <section aria-labelledby="cn-h"><h2 id="cn-h">Network activity</h2><p>How much the {nm} network itself is used: {", ".join(labels[m][0].lower() for m in NET_METRICS if m in rec["net"])}.</p>
         {"".join(parts)}<p class="co-src">Coin Metrics Community Data ({", ".join(m for m in NET_METRICS if m in rec["net"])}), daily.</p></section>"""
         peers = {"me": rank - 1, "m": [{"k": k, "label": lab, "move": mv_, "v": [None if x is None else round(x, 2) for x in vals[k]]} for k, lab, mv_, _ in meas], "names": [x["name"] for x in coins]}
         data = {"name": c["name"], "start": start.isoformat(), "p": p, "now": [today.isoformat(), c["price"]], "halvings": [], "fallCut": FALL_CUT, "charts": charts, "peers": peers, "bins": bins}
         supply = (f'<div class="su"><i><b style="width:{min(100, c["circ"] / c["max_supply"] * 100):.2f}%"></b></i><p>{c["circ"] / c["max_supply"] * 100:.0f}% issued: {c["circ"]:,.0f} of {c["max_supply"]:,.0f} at most. {c["max_supply"] - c["circ"]:,.0f} are still to come.</p></div>'
                   if c.get("circ") and c.get("max_supply") else
-                  f'<div class="su"><p>{c.get("circ") or 0:,.0f} {sym} in circulation, with no maximum set: more can be issued. For comparison, Bitcoin has issued {btc["circ"] / 21e6 * 100:.1f}% of its 21 million.</p></div>' if btc.get("circ") else "")
+                  f'<div class="su"><p>{c.get("circ") or 0:,.0f} <span translate="no">{sym}</span> in circulation, with no maximum set: more can be issued. For comparison, Bitcoin has issued {btc["circ"] / 21e6 * 100:.1f}% of its 21 million.</p></div>' if btc.get("circ") else "")
         body = f"""<main id="main" class="page dd co cs-page">
   <div class="wrap dd__grid">
     <header class="page__head dd__head{' co-head--logo' if logo else ''}">
       <p class="dd__crumbs"><a href="../">Crypto</a> <span aria-hidden="true">/</span> <a href="../prices/">Prices</a></p>
-      <h1 class="page__title">{name}</h1>{logo_html}
+      <h1 class="page__title"><span translate="no">{name}</span></h1>{logo_html}
       <p class="co-quote">{quote}</p>
       <p class="lede">{site.esc(lede)}</p>
-      <p class="cs-cmp"><a href="../compare/?c=bitcoin,{c['id']}">Compare {name} with Bitcoin and others</a></p>
+      <p class="cs-cmp"><a href="../compare/?c=bitcoin,{c['id']}">Compare {nm} with Bitcoin and others</a></p>
     </header>
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Key figures</h2><ul class="kpi">{side}</ul><p class="report__src">CoinGecko, {when}.</p></aside>
     <div class="page__body co__body dd__main btc">
       {tv_live(c, "co-live", "")}
-      <section aria-labelledby="cp-h"><h2 id="cp-h">Price</h2><p>{name} in US dollars, every day since {since}{"" if full else ", as far back as CoinGecko gives without a key"}.</p>
+      <section aria-labelledby="cp-h"><h2 id="cp-h">Price</h2><p>{nm} in US dollars, every day since {since}{"" if full else ", as far back as CoinGecko gives without a key"}.</p>
         <div class="fr__range dd__ctl" hidden><div class="dd__cgroup"><span class="cl__glabel" id="cr-l">Range</span><div class="filters dd__ranges" role="group" aria-labelledby="cr-l">{"".join(f'<button type="button" class="chip" data-range="{r}" aria-pressed="{"true" if r == "Max" else "false"}">{r}</button>' for r in ("1M", "3M", "1Y", "4Y", "Max"))}</div></div>
         <div class="dd__cgroup"><span class="cl__glabel" id="cs-l">Scale</span><div class="filters dd__ranges" role="group" aria-labelledby="cs-l"><button type="button" class="chip" data-scale="lin" aria-pressed="true">Dollars</button><button type="button" class="chip" data-scale="log" aria-pressed="false">Log</button></div></div></div>
         <div class="btc__plot" data-chart="price"></div><p class="co-read btc__read" aria-live="polite"></p>
         <p class="co-src">{"Coin Metrics Community Data (PriceUSD), daily closes" if full else "CoinGecko, daily prices for the last year"}; CoinGecko for today.</p></section>
-      <section aria-labelledby="cr-h"><h2 id="cr-h">Returns</h2><p>What {name} gained or lost over each period, and Bitcoin over the same one.</p>
-        <div class="cs-scroll"><table class="cs-tab cc-ret"><thead><tr><th scope="col">Period</th><th scope="col">{name}</th><th scope="col">Bitcoin</th></tr></thead><tbody>{ret_rows}</tbody></table></div><p class="co-src">Daily closes; CoinGecko for today.</p></section>
+      <section aria-labelledby="cr-h"><h2 id="cr-h">Returns</h2><p>What {nm} gained or lost over each period, and Bitcoin over the same one.</p>
+        <div class="cs-scroll"><table class="cs-tab cc-ret"><thead><tr><th scope="col">Period</th><th scope="col" translate="no">{name}</th><th scope="col">Bitcoin</th></tr></thead><tbody>{ret_rows}</tbody></table></div><p class="co-src">Daily closes; CoinGecko for today.</p></section>
       <section aria-labelledby="cm-h"><h2 id="cm-h">Months and years</h2><p>Every month since {since}, and each year in full. Green a rise, red a fall, deeper for a larger move.</p>
         <div class="cs-scroll"><table class="cc-cal">{cal}</table></div><p class="co-src">Andra Markets calculation from month-end closes.</p></section>
-      <section aria-labelledby="co-h"><h2 id="co-h">Against the others</h2><p>{name} (filled) against the other 99 of the hundred largest coins. The dashed tick is the middle coin. Point at a dot to read it.</p>
+      <section aria-labelledby="co-h"><h2 id="co-h">Against the others</h2><p>{nm} (filled) against the other 99 of the hundred largest coins. The dashed tick is the middle coin. Point at a dot to read it.</p>
         <div class="cc-peers"></div><p class="co-read cc-peers-read" aria-live="polite"></p><p class="co-src">CoinGecko, {when}; volatility from a year of daily closes; turnover is a day's trading as a share of market value.</p></section>
-      {"" if not bp else f'''<section aria-labelledby="cb-h"><h2 id="cb-h">Against Bitcoin</h2><p>{name} priced in bitcoin: when the line rises, it is gaining on Bitcoin. Then how closely their daily moves have followed each other over the last 90 days (1 in step, 0 unrelated).</p>
+      {"" if not bp else f'''<section aria-labelledby="cb-h"><h2 id="cb-h">Against Bitcoin</h2><p>{nm} priced in bitcoin: when the line rises, it is gaining on Bitcoin. Then how closely their daily moves have followed each other over the last 90 days (1 in step, 0 unrelated).</p>
         <div class="cc-plot" data-chart="vsbtc" data-name="Priced in bitcoin"></div><p class="co-read" data-read="vsbtc"></p><div class="cc-plot" data-chart="corr" data-name="Moving with Bitcoin"></div><p class="co-read" data-read="corr"></p><p class="co-src">Andra Markets calculation from daily closes.</p></section>
       <section aria-labelledby="cv-h"><h2 id="cv-h">Volatility</h2><p>How much the price swings: the spread of daily moves over the last 30 days, scaled to a year. Bitcoin dashed for comparison.</p>
         <div class="cc-plot" data-chart="vol" data-name="Volatility"></div><p class="co-read" data-read="vol"></p><p class="co-src">Andra Markets calculation from daily closes.</p></section>'''}
@@ -784,7 +785,7 @@ def coin_pages(site, d, btc_hist, when, today):
       {tick_html}
       <section aria-labelledby="cd-h"><h2 id="cd-h">The biggest days</h2><p>The five largest one-day rises and falls since {since}.</p><div class="cc-days"><div><h3>Rises</h3><ol>{best}</ol></div><div><h3>Falls</h3><ol>{worst}</ol></div></div><p class="co-src">Daily closes.</p></section>
       <section aria-labelledby="ch-h"><h2 id="ch-h">Daily moves</h2><p>How often each size of daily move has happened since {since}, in steps of one percent.</p>
-        <div class="cc-plot" data-chart="hist" data-name="Daily moves"></div><p class="co-read">{name} rose on {ups / max(1, len(dm)) * 100:.0f}% of days{f"; one day in {round(len(dm) / tens)} it moved 10% or more either way" if tens else "; it never moved 10% in a day"}.</p><p class="co-src">Andra Markets calculation from daily closes.</p></section>
+        <div class="cc-plot" data-chart="hist" data-name="Daily moves"></div><p class="co-read">{nm} rose on {ups / max(1, len(dm)) * 100:.0f}% of days{f"; one day in {round(len(dm) / tens)} it moved 10% or more either way" if tens else "; it never moved 10% in a day"}.</p><p class="co-src">Andra Markets calculation from daily closes.</p></section>
       <section aria-labelledby="ci-h"><h2 id="ci-h">If you had put in $1,000</h2><p>All at once at the start of each period, or the same $1,000 spread over its months in equal parts.</p>
         <div class="cs-scroll"><table class="cs-tab cc-inv"><thead><tr><th scope="col">From</th><th scope="col">At once</th><th scope="col">Change</th><th scope="col">Monthly</th><th scope="col">Change</th></tr></thead><tbody>{inv_rows}</tbody></table></div><p class="co-src">Andra Markets calculation from daily closes, before fees and taxes. Not investment advice.</p></section>
       <section aria-labelledby="cdd-h"><h2 id="cdd-h">Below the record</h2><p>How far the price stood under its highest close so far, each day.</p><div class="btc__plot" data-chart="dd"></div><p class="co-read btc__read" aria-live="polite"></p><p class="co-src">Andra Markets calculation from daily closes.</p></section>

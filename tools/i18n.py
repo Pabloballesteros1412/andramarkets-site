@@ -72,17 +72,49 @@ def _day(name):
 TAG_PIECE = re.compile(r"(</?\d+/?>)")
 
 
-def tokenize(text):
+def tokenize(text, names=None):
     """(template, tokens): figures and dates replaced by {0}, {1}, ...; each token is
     ("n", "1,234.5") or ("d", (weekday or None, day or None, month, year or None, long month?, long day?)).
-    The tag placeholders of a run (<0>, </0>, <1/>) are left as they are."""
+    The tag placeholders of a run (<0>, </0>, <1/>) are left as they are. With names (a
+    pattern of the page's names, see page_names), each name is a slot too: ("x", name)."""
     out, toks = [], []
     for piece in TAG_PIECE.split(text):
         if TAG_PIECE.fullmatch(piece):
             out.append(piece)
-        else:
+        elif names is None:
             out.append(_tokenize(piece, toks))
+        else:
+            pos = 0
+            for m in names.finditer(piece):
+                out.append(_tokenize(piece[pos:m.start()], toks))
+                out.append("{%d}" % len(toks))
+                toks.append(("x", m.group(0)))
+                pos = m.end()
+            out.append(_tokenize(piece[pos:], toks))
     return "".join(out), toks
+
+
+# The names on the page being localized: the text of its translate="no" elements (a company's
+# or a coin's name, a ticker). A sentence with one in it that has no translation of its own is
+# looked up again with the name as a slot, so one translation serves every company and coin.
+PAGE_NAMES = None
+
+
+def page_names(root, src):
+    found = set()
+    for n in iter_tags(root):
+        if n.tag != "#text" and no_translate(n) and n.inner_start is not None:
+            t = WS.sub(" ", html.unescape(re.sub(r"<[^>]*>", "", src[n.inner_start:n.inner_end]))).strip()
+            if 2 <= len(t) <= 80 and re.search(r"[A-Za-z]", t):
+                found.add(t)
+    return names_pattern(found)
+
+
+def names_pattern(found):
+    if not found:
+        return None
+    alts = "|".join(re.escape(t) for t in sorted(found, key=len, reverse=True))
+    return re.compile(r"(?<![\w])(?:" + alts + r")(?![\w])")
 
 
 def _tokenize(text, toks):
@@ -147,6 +179,8 @@ FMT = {
 
 def fmt_token(tok, lang):
     kind, v = tok
+    if kind == "x":
+        return v
     if lang == "en":
         raise ValueError
     f = FMT[lang]
@@ -255,7 +289,13 @@ def translate_text(text, lang, where=""):
         if toks and FIGURE_ONLY.match(tpl):
             return lead + fill(tpl, toks, lang) + trail
         return None
-    t = translate_key(tpl, lang, where)
+    if PAGE_NAMES is not None and PAGE_NAMES.search(norm):
+        t = translate_key(tpl, lang, None)
+        if t is None:
+            tpl, toks = tokenize(norm, PAGE_NAMES)
+            t = translate_key(tpl, lang, where)
+    else:
+        t = translate_key(tpl, lang, where)
     if t is None:
         return None
     return lead + fill(t, toks, lang) + trail
@@ -363,7 +403,9 @@ def is_inline(node, memo):
         return True
     if id(node) in memo:
         return memo[id(node)]
-    if node.tag in ATOMIC:
+    if "data-i18n-run" in attr_map(node.attrs):
+        r = False  # its text is translated on its own, apart from the sentence around it
+    elif node.tag in ATOMIC:
         r = node.tag != "svg" or not _has_svg_text(node)
     elif node.tag not in INLINE or node.raw or no_translate(node):
         r = node.tag in INLINE and no_translate(node)  # an untranslated inline element is atomic
@@ -481,7 +523,15 @@ def translate_tree(src, root, lang, edits, where):
                     if t is not None:
                         edits.add(n.start, n.end, _esc(t))
             return
-        t = translate_key(tpl, lang, where)
+        if PAGE_NAMES is not None and PAGE_NAMES.search(core):
+            t = translate_key(tpl, lang, None)
+            if t is None:
+                tpl2, toks2 = tokenize(core, PAGE_NAMES)
+                t = translate_key(tpl2, lang, where)
+                if t is not None:
+                    tpl, toks = tpl2, toks2
+        else:
+            t = translate_key(tpl, lang, where)
         if t is None:
             # no translation for the whole run: try each text node on its own
             if len(run) > 1 or run[0].tag != "#text":
@@ -569,7 +619,7 @@ def _set_attr(attrs, name, value):
 
 # ---------------------------------------------------------------------------- addresses
 
-URL_ATTRS = ("href", "src", "action", "poster", "data-src", "data-href", "srcset", "data-tex", "data-sign", "data-horse", "imagesrcset")
+URL_ATTRS = ("href", "src", "action", "poster", "data-src", "data-href", "srcset", "data-tex", "data-sign", "data-horse", "data-space", "imagesrcset")
 
 
 class Site:
@@ -647,6 +697,12 @@ def rewrite_urls(src, root, page_dir, lang, site, edits):
                 nv = rewrite_url(v, page_dir, lang, site, lang_link)
             if nv != v:
                 new = _set_attr(new, k, nv)
+        for k, v in a.items():
+            # JSON in a data attribute (a planet's data-planet): its addresses as well
+            if k.startswith("data-") and k not in URL_ATTRS and "assets/" in v and v.lstrip()[:1] in "{[":
+                nv = JSON_ADDR.sub(lambda m: '"' + rewrite_url(m.group(1), page_dir, lang, site) + '"', v)
+                if nv != v:
+                    new = _set_attr(new, k, nv)
         if n.tag == "body" and "data-base" in a:
             new = _set_attr(new, "data-base", "../" + a["data-base"])
         for k, v in a.items():
@@ -695,13 +751,23 @@ def words_phrase(src, lang):
     return WORDS.sub(one, src)
 
 
+JSON_SCRIPT = re.compile(r'(<script[^>]*type="application/json"[^>]*>)(.*?)(</script>)', re.S)
+JSON_ADDR = re.compile(r'"((?:\.\./)*assets/[^"]*)"')
+
+
 def localize_page(src, page_path, lang, site, chunks):
     """The copy of one English page in lang. page_path: site path of the file ('dashboards/index.html')."""
     page_dir = page_path.rsplit("/", 1)[0] + "/" if "/" in page_path else ""
     src = words_phrase(src, lang)
+    # addresses inside a page's JSON data (the homepage's horse, the planets' textures): the
+    # same rewrite as an attribute's, so the copy one folder deeper still finds them
+    src = JSON_SCRIPT.sub(lambda m: m.group(1) + JSON_ADDR.sub(
+        lambda a: '"' + rewrite_url(a.group(1), page_dir, lang, site) + '"', m.group(2)) + m.group(3), src)
     # two passes: a translated run is rebuilt from the source it was parsed from, so the
     # attributes and addresses inside it are settled first, then the text is translated
     root = parse(src)
+    global PAGE_NAMES
+    PAGE_NAMES = page_names(root, src)
     edits = Edits()
     translate_attrs(src, root, lang, edits, page_path)
     rewrite_urls(src, root, page_dir, lang, site, edits)

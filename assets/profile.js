@@ -307,7 +307,10 @@
     var exch = F && F.profile.exchange ? F.profile.exchange : main.getAttribute("data-exchange");
     // Finnhub stamps a closed session's last price 4:00 pm ET even on a half day
     // (1:00 pm close), so an old price gives its day only.
-    var when = (fresh ? "Live, " + etTime(d.time) + " ET. " : "Last price at the close of " + etDay(d.time) + ". ") + T + (exch ? ", " + exch : "") + ". Finnhub.";
+    var lead = fresh ? "Live, " + etTime(d.time) + " ET." : "Last price at the close of " + etDay(d.time) + ".";
+    // the sentence is translated on its own: the ticker and the exchange stay as they are
+    if (window.AndraI18n) lead = window.AndraI18n.t(lead);
+    var when = lead + " " + T + (exch ? ", " + exch : "") + ". Finnhub.";
     // One text run: the meta line is a flex row with gaps between its children.
     meta.appendChild(fresh ? h("span", { "class": "pf-live" }, when) : document.createTextNode(when));
     state(quotePart, "ok");
