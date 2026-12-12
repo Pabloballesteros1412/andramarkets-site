@@ -62,8 +62,7 @@ h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
 .rail a{display:block;width:22px;height:11px;position:relative}
 .rail a::after{content:"";position:absolute;right:0;top:5px;width:8px;height:1px;background:var(--ink-3);transition:width .4s,background .4s}
 .rail a.on::after{width:22px;background:var(--ink)}
-@media(max-width:860px){.nav,.rail{display:none}.menu-btn{display:block}.bar{height:64px}}
-@media(max-width:860px){
+@media(max-width:860px){.nav,.rail{display:none}.menu-btn{display:block}.bar{height:64px}
  .sec{align-items:flex-end;padding-block:96px 64px}.sec--r{justify-content:flex-start}
  .links{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;margin-top:28px}.links a{font-size:1rem}
  .statement{min-height:170svh;align-items:flex-start}.state{align-content:flex-end;padding-bottom:72px;max-width:none}.sec--end{padding-bottom:120px}.go{margin-top:32px}}
@@ -180,5 +179,3 @@ h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
 .lang-hint a:hover{color:var(--ink)}
 @media(max-width:860px){.bar .lang{display:none}}
 @media(prefers-reduced-motion:reduce){.lang__list,.lang__caret,.lang-hint{transition:none}}
-/* the other languages' longer menu leaves no room for the code below 1000px: the closing screen and the phone menu carry the row */
-@media(max-width:1000px){html:not([lang="en"]) .bar .lang{display:none}}

@@ -726,7 +726,7 @@ def localize_page(src, page_path, lang, site, chunks):
     if "</head>" in out and ("<script" in out.split("</head>", 1)[1]):
         tags = runtime_tags(out, lang, up, chunks)
         out = out.replace("</head>", tags + "</head>", 1)
-    return use_menu_css(out, lang, chunks.get("menu", {}))
+    return out
 
 
 def localize_site(out, page_dirs, english_pages, write=True):
@@ -736,7 +736,6 @@ def localize_site(out, page_dirs, english_pages, write=True):
     for lang in OTHER:
         shutil.rmtree(out / lang, ignore_errors=True)
     chunks = write_runtime(out, page_dirs)
-    chunks["menu"] = write_menu_css(out)
     n = 0
     pages = [p for p in english_pages if p.relative_to(out).parts[0] not in OTHER]
     texts = {}
@@ -808,96 +807,6 @@ def write_runtime(out, page_dirs=()):
             (d / lang / name).write_text(body, encoding="utf-8")
             vers[lang][name] = hashlib.sha1(body.encode()).hexdigest()[:10]
     return vers
-
-
-# The header's Menu button sooner where the section names are longer (owner, 12 Dec 2026): in these
-# languages the bar collapses to the mark and Menu, as at 960px and below, from the width where its
-# row no longer fits (measured every 20px from 1600px down to 961px). The homepage's own bar
-# (assets/home.css) folds at 860px; French needs it at 900px.
-MENU_AT = {"es": 1340, "pt": 1360, "fr": 1420}
-MENU_CSS = ("site.css", "theme.css")
-MENU_HOME_AT = {"fr": 900}
-HEADER_SEL = re.compile(r"\.(?:nav|nav__[\w-]+|nav-[\w-]+|site-header|menu-btn|brand|brand__[\w-]+|search-btn|contact-btn"
-                        r"|lang|lang__[\w-]+|bar|sheet|rail)(?![\w-])")
-
-
-def _blocks(css):
-    """Top-level at-rule blocks: (start, prelude end, end) of each, comments and strings skipped."""
-    i, n, depth, start, pre = 0, len(css), 0, None, None
-    while i < n:
-        c = css[i]
-        if css.startswith("/*", i):
-            i = css.find("*/", i + 2)
-            i = n if i < 0 else i + 2
-            continue
-        if c in "\"'":
-            j = i + 1
-            while j < n and css[j] != c:
-                j += 2 if css[j] == "\\" else 1
-            i = j + 1
-            continue
-        if c == "{":
-            if depth == 0:
-                pre = i
-            depth += 1
-        elif c == "}":
-            depth -= 1
-            if depth == 0 and start is not None:
-                yield start, pre, i + 1
-                start = None
-        elif depth == 0 and c == "@" and start is None:
-            start = i
-        elif depth == 0 and not c.isspace() and start is None:
-            start = -1  # an ordinary rule: skipped
-        if depth == 0 and c == "}" and start == -1:
-            start = None
-        i += 1
-
-
-def menu_css(css, at, base=960, also=()):
-    """css with the header's own base/base+1px media blocks moved to at/at+1px, and its max-width blocks
-    at the widths in also (the bar's other steps below the fold, e.g. Search as its glass) to at too;
-    every other rule as it was."""
-    widths = "|".join(str(w) for w in (base, base + 1) + tuple(also))
-    q_re = re.compile(r"\((max|min)-width:\s*(%s)px\)" % widths)
-    out, pos = [], 0
-    for a, b, e in _blocks(css):
-        if a < 0 or not css.startswith("@media", a) or not q_re.search(css[a:b]):
-            continue
-        body = re.sub(r"/\*.*?\*/", "", css[b + 1:e - 1], flags=re.S)
-        sels = [m.group(1).strip() for m in re.finditer(r"([^{};]+)\{", body)]
-        sels = [x for x in sels if not x.startswith("@")]
-        if not sels or not all(HEADER_SEL.search(part) for x in sels for part in x.split(",")):
-            continue
-        q = q_re.sub(lambda m: f"({m.group(1)}-width: {at + 1 if m.group(2) == str(base + 1) else at}px)", css[a:b])
-        out.append(css[pos:a] + q)
-        pos = b
-    out.append(css[pos:])
-    return "".join(out)
-
-
-def write_menu_css(out):
-    """assets/<name>.<lang>.css for each language whose bar collapses sooner; returns {lang: {name: version}}."""
-    import hashlib
-    vers = {}
-    jobs = [(lang, name, at, 960, (1100,)) for lang, at in MENU_AT.items() for name in MENU_CSS]
-    jobs += [(lang, "home.css", at, 860, ()) for lang, at in MENU_HOME_AT.items()]
-    for lang, name, at, base, also in jobs:
-        body = menu_css((out / "assets" / name).read_text(encoding="utf-8"), at, base, also)
-        (out / "assets" / f"{name.rsplit('.', 1)[0]}.{lang}.css").write_text(body, encoding="utf-8")
-        vers.setdefault(lang, {})[name] = hashlib.sha1(body.encode()).hexdigest()[:10]
-    return vers
-
-
-def use_menu_css(html, lang, vers):
-    """Point a page in lang at its header stylesheets and tell site.js where the menu collapses."""
-    for name, v in vers.get(lang, {}).items():
-        stem = name.rsplit(".", 1)[0]
-        html = re.sub(r'(href="[^"]*?assets/)' + re.escape(name) + r'(?:\?v=\w+)?"',
-                      lambda m: f'{m.group(1)}{stem}.{lang}.css?v={v}"', html)
-    if lang in MENU_AT:
-        html = re.sub(r"<html\b", f'<html data-menu-at="{MENU_AT[lang]}"', html, count=1)
-    return html
 
 
 SCRIPT_SRC = re.compile(r'<script[^>]*\ssrc="[^"]*?assets/((?:hf/)?[\w.-]+\.js)(?:\?[^"]*)?"')

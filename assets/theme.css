@@ -1124,11 +1124,10 @@ td.cs-cmp,th.cs-cmp{margin:0;text-align:right}
 @media(max-width:960px){
   .site-header .lang{display:none}
   .nav__langs{display:flex;gap:0 18px;margin-top:18px;border-top:1px solid var(--rule-strong);padding-top:8px;font-size:.875rem}
-  /* the language row closes the sheet at its foot, in place of the room the sheet kept under its groups */
-  html.js .nav{grid-template-rows:auto minmax(0,1fr) auto;padding-bottom:0}
+  html.js .nav{grid-template-rows:auto minmax(0,1fr) auto}
   html.js .nav__langs{grid-column:1 / -1;grid-row:3;margin-top:0;padding-bottom:max(12px,env(safe-area-inset-bottom,0px))}
+  .foot__langs{margin-left:0;width:100%}
 }
-@media(max-width:960px){.foot__langs{margin-left:0;width:100%}}
 /* "In English" beside the date of what stays in English in the other languages (build_site.IN_ENGLISH) */
 html[lang="en"] .in-en{display:none}
 /* the header's language code only where the bar has room for it (English needs 1261px with it);
