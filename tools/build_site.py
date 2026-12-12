@@ -5640,7 +5640,7 @@ def cal_reaction(e, now):
     rise or a fall, and its benchmark's move that session (DESIGN.md, Calendar)."""
     r = e.get("reaction")
     if r:
-        bench = (f", {esc(r['bench'])} {mv(signed(r['bench_move'], 2, '%'))}" if r.get("bench_move") is not None else "")
+        bench = (f", <span translate='no'>{esc(r['bench'])}</span> {mv(signed(r['bench_move'], 2, '%'))}" if r.get("bench_move") is not None else "")
         return (f'<span class="cl__react"><span class="cl__rlabel">First session</span> '
                 f'{mv(signed(r["move"], 2, "%"))}<span class="cl__bench">{bench}</span></span>')
     day = dt.date.fromisoformat(e.get("local_day") or e["date"])
@@ -5697,7 +5697,8 @@ def cal_row(e, sources, now):
         actual += cal_reaction(e, now)
     label = "Estimate" if kind == "earnings" else "Previous"
     type_label = dict(CAL_TYPES)[kind]
-    title = esc(e["title"])
+    # a company's name and ticker stay as they are in every language
+    title = f'<span translate="no">{esc(e["title"])}</span>' if kind == "earnings" else esc(e["title"])
     if e.get("url") and kind != "earnings":
         title = f'<a class="cl__src" href="{esc(e["url"])}">{title}</a>'
     er = f' data-er="{market}"' if kind == "earnings" else ""
@@ -5767,7 +5768,7 @@ def cal_item(e, sources, now):
     if actual:
         figs += f'<div class="cw__fig"><span>Actual</span>{actual}</div>'
     react = cal_reaction(e, now) if kind == "earnings" else ""
-    title = esc(e["title"])
+    title = f'<span translate="no">{esc(e["title"])}</span>' if kind == "earnings" else esc(e["title"])
     if e.get("url") and kind != "earnings":
         title = f'<a href="{esc(e["url"])}">{title}</a>'
     er = f' data-er="{market}"' if kind == "earnings" else ""
@@ -6552,7 +6553,7 @@ def company_page(t, data, cal):
     logo_html = ""
     logo_file = co_logo(t)
     if logo_file:
-        logo_html = f'<span class="co-logo"><img src="logo{logo_file.suffix}" alt="{esc(name)} logo" width="200" height="200"></span>'
+        logo_html = f'<span class="co-logo"><img src="logo{logo_file.suffix}" alt="" width="200" height="200"></span>'
     hist = co_hist(rec)
     quarters = co_quarters(rec)
     pe_hist = co_pe_hist(rec)
@@ -6624,7 +6625,7 @@ def company_page(t, data, cal):
     live_attrs = (f' data-mode="company" data-api="{esc(PROFILE_API)}" data-t="{fin_ticker(t)}" data-name="{esc(name)}"'
                   f' data-exchange="{esc(rec.get("exchange") or "")}"') if live else ""
     ids = (lambda k: f' id="pf-{k}"') if live else (lambda k: "")
-    s_live = pf_news_analysts(esc(name)) if live else ""
+    s_live = pf_news_analysts(f'<span translate="no">{esc(name)}</span>') if live else ""
     tab_list = [("overview", "Overview"), ("valuation", "Valuation"), ("income", "Income"), ("balance", "Balance and cash"),
                 ("price", "Price and risk")] + ([("news", "News and analysts")] if live else []) + [("ahead", "Ahead"), ("memo", "Memo")]
     tabs_html = "".join(f'<button type="button" role="tab" id="co-tab-{k}" aria-controls="co-pane-{k}" aria-selected="{"true" if k == "overview" else "false"}" data-tab="{k}">{lab}</button>'
@@ -6636,7 +6637,7 @@ def company_page(t, data, cal):
       <p class="dd__crumbs"><a href="../">Companies</a> <span aria-hidden="true">/</span> {esc(SHORT_SECTOR.get(sector, sector))}</p>
       <h1 class="page__title"><span translate="no">{esc(name)}</span></h1>
       {logo_html}
-      <p class="co-quote"><span class="co-px"{ids("px")}>{price_txt(m["price"], cur)}</span><span class="co-chg"{ids("chg")}>{chg} on the day</span><span class="note__meta"{ids("qmeta")}>{esc(t)}, {esc(rec.get("exchange") or "")}. Close {day_med(d)}.</span></p>
+      <p class="co-quote"><span class="co-px"{ids("px")}>{price_txt(m["price"], cur)}</span><span class="co-chg"{ids("chg")}>{chg} on the day</span><span class="note__meta"{ids("qmeta")}><span translate="no">{esc(t)}, {esc(rec.get("exchange") or "")}</span>. Close {day_med(d)}.</span></p>
       <p class="lede">{lede}</p>
       <div class="co-acts">
         <button class="btn" type="button" data-soon="The portfolio monitor is coming soon: you will be able to follow {esc(name)} and your other holdings here.">Add to portfolio monitor</button>

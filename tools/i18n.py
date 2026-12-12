@@ -569,7 +569,7 @@ def _set_attr(attrs, name, value):
 
 # ---------------------------------------------------------------------------- addresses
 
-URL_ATTRS = ("href", "src", "action", "poster", "data-src", "data-href", "srcset", "data-tex", "data-sign", "data-horse", "imagesrcset")
+URL_ATTRS = ("href", "src", "action", "poster", "data-src", "data-href", "srcset", "data-tex", "data-sign", "data-horse", "data-space", "imagesrcset")
 
 
 class Site:
@@ -647,6 +647,12 @@ def rewrite_urls(src, root, page_dir, lang, site, edits):
                 nv = rewrite_url(v, page_dir, lang, site, lang_link)
             if nv != v:
                 new = _set_attr(new, k, nv)
+        for k, v in a.items():
+            # JSON in a data attribute (a planet's data-planet): its addresses as well
+            if k.startswith("data-") and k not in URL_ATTRS and "assets/" in v and v.lstrip()[:1] in "{[":
+                nv = JSON_ADDR.sub(lambda m: '"' + rewrite_url(m.group(1), page_dir, lang, site) + '"', v)
+                if nv != v:
+                    new = _set_attr(new, k, nv)
         if n.tag == "body" and "data-base" in a:
             new = _set_attr(new, "data-base", "../" + a["data-base"])
         for k, v in a.items():
@@ -695,10 +701,18 @@ def words_phrase(src, lang):
     return WORDS.sub(one, src)
 
 
+JSON_SCRIPT = re.compile(r'(<script[^>]*type="application/json"[^>]*>)(.*?)(</script>)', re.S)
+JSON_ADDR = re.compile(r'"((?:\.\./)*assets/[^"]*)"')
+
+
 def localize_page(src, page_path, lang, site, chunks):
     """The copy of one English page in lang. page_path: site path of the file ('dashboards/index.html')."""
     page_dir = page_path.rsplit("/", 1)[0] + "/" if "/" in page_path else ""
     src = words_phrase(src, lang)
+    # addresses inside a page's JSON data (the homepage's horse, the planets' textures): the
+    # same rewrite as an attribute's, so the copy one folder deeper still finds them
+    src = JSON_SCRIPT.sub(lambda m: m.group(1) + JSON_ADDR.sub(
+        lambda a: '"' + rewrite_url(a.group(1), page_dir, lang, site) + '"', m.group(2)) + m.group(3), src)
     # two passes: a translated run is rebuilt from the source it was parsed from, so the
     # attributes and addresses inside it are settled first, then the text is translated
     root = parse(src)
