@@ -300,7 +300,7 @@
       chg.appendChild(mv((d.change > 0 ? "+" : d.change < 0 ? MINUS : "") + Math.abs(d.change).toFixed(2)));
       chg.appendChild(document.createTextNode(" ("));
       chg.appendChild(mv(signed(d.changePct, 2, "%")));
-      chg.appendChild(document.createTextNode(") on the day"));
+      chg.appendChild(document.createTextNode(") " + (window.AndraI18n ? window.AndraI18n.t("on the day") : "on the day")));
     }
     var meta = $("pf-qmeta"), fresh = Date.now() / 1000 - d.time < 15 * 60;
     meta.textContent = "";
