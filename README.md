@@ -684,17 +684,19 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
   banks, Recession watch, the dashboards, the company pages, World markets and FX carry in their pages, and each Hedge Fund Data screen's `data.js`). So
   it follows the site with no deploy of its own, **and it breaks if those change shape**: a change to
   the calendar's row markup (`cw__row`, `cw__time`, `cw__title`, `cw__sub`, `cw__fig`), to the ids
-  `fr-data`, `cb-data`, `rw-data`, `co-data`, `dd-data`, `wm-data`, `fx-data`, to `window.ANDRA_SEARCH` or to a `data.js` needs the matching
+  `fr-data`, `cb-data`, `rw-data`, `co-data`, `dd-data`, `wm-data`, `fx-data`, `btc-data`, `dv-data`, `sd-data`, `nw-data`, to `window.ANDRA_SEARCH` or to a `data.js` needs the matching
   change in `server.js`.
 - **Yahoo Finance's figures are handed on too** (owner, 13 Dec 2026), as the pages carry them, end
   of day and with their dates: the company pages (`co-data`), the nine dashboards (`dd-data`), World
   markets (`wm-data`), the FX table (`fx-data`) and the calendar's earnings estimates, results and
-  first-session moves. Yahoo's terms do not grant redistribution; this was put to the owner, who asked for the
+  first-session moves. Crypto is handed on as well (`get_crypto`): the coin pages (`btc-data`), the
+  market and moves of `crypto/prices/`, derivatives (`dv-data`), stablecoins (`sd-data`) and the
+  network (`nw-data`), from CoinGecko, Coin Metrics and Deribit. Yahoo's terms do not grant redistribution; this was put to the owner, who asked for the
   figures all the same. Not here: live quotes, news and analysts (the profile API's Finnhub and FMP keys and free quota are
   for the site's own pages) and TradingView's widgets, which give the site no data to pass on. A
   close note is handed out only when the site lists it, so a draft in `data/notes/` never is.
-- **Its eighteen tools**: `search_site`, `list_close_notes`, `get_close_note`, `list_research`,
-  `get_calendar`, `get_company`, `get_dashboard`, `get_world_markets`, `get_fx`, `get_fed_rates`,
+- **Its nineteen tools**: `search_site`, `list_close_notes`, `get_close_note`, `list_research`,
+  `get_calendar`, `get_company`, `get_dashboard`, `get_world_markets`, `get_fx`, `get_crypto`, `get_fed_rates`,
   `get_central_banks`, `get_recession_watch`,
   `get_weekly_markets_brief`, `search_interview_questions`, `get_technical_topic`,
   `get_careers_guide`, `get_recruiting_calendar` and `get_hedge_fund_data` (twelve data sets). An

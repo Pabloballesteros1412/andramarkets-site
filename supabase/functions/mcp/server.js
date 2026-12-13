@@ -13,7 +13,8 @@
 
    It also hands on what the site's pages show from Yahoo Finance (owner, 13 Dec 2026): the nine
    dashboards, the company pages' figures, World markets, the FX table and the calendar's earnings
-   estimates and results, each as the page carries it (end of day, with its date). Still not here:
+   estimates and results, each as the page carries it (end of day, with its date), and the crypto
+   pages' figures (CoinGecko, Coin Metrics, Deribit). Still not here:
    live quotes, news and analysts (the profile API's Finnhub and FMP keys are for the site's own pages
    and their free quota), and TradingView's widgets, which give the site no data to pass on.
 
@@ -594,6 +595,63 @@ async function getFx(a, ctx) {
   };
 }
 
+// ---------- crypto ----------
+
+const CRYPTO = ["market", "derivatives", "stablecoins", "network"];
+const dayPlus = (start, n) => new Date(Date.parse(start + "T00:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+const unixDay = (t) => new Date(t * 1000).toISOString().slice(0, 10);
+
+async function getCrypto(a, ctx) {
+  const coin = str(a.coin), section = oneOf(a.section, "section", CRYPTO) || "market", n = int(a.history, 0, 0, 365), limit = int(a.limit, 30, 1, 60);
+  if (coin) {
+    const idx = await searchIndex(ctx), q = coin.toLowerCase();
+    const coins = idx.filter((e) => /^crypto\/[a-z0-9-]+\/$/.test(e.u) && (/^Crypto, /.test(e.m || "") || e.u === "crypto/bitcoin/"));
+    const sym = (e) => e.u === "crypto/bitcoin/" ? "btc" : (e.m || "").slice(8).toLowerCase();
+    const hit = coins.find((e) => sym(e) === q) || coins.find((e) => e.t.toLowerCase() === q || e.u === "crypto/" + q + "/") || coins.find((e) => has(e.t, q));
+    if (!hit) throw new ToolError("No page for a coin called \"" + coin + "\". The site covers the hundred largest: try its symbol.");
+    const d = await pageJson(ctx, hit.u, "btc-data"), p = (d.p || []).slice();
+    // The daily series ends yesterday on some pages and today on others: the page's last price is today's point
+    if (d.now && dayPlus(d.start, p.length - 1) < d.now[0]) p.push(d.now[1]);
+    const price = d.now ? d.now[1] : last(p), top = Math.max(...p, price);
+    const back = (k) => p.length > k && p[p.length - 1 - k] ? Math.round((price / p[p.length - 1 - k] - 1) * 1e4) / 100 : null;
+    const out = { coin: d.name || hit.t, symbol: sym(hit).toUpperCase(), url: SITE + "/" + hit.u, price_usd: price, date: d.now ? d.now[0] : dayPlus(d.start, p.length - 1), change_pct: { day: back(1), week: back(7), month: back(30), year: back(365) }, record_high_usd: top, below_record_pct: Math.round((price / top - 1) * 1e4) / 100, history_starts: d.start, halvings: d.halvings && d.halvings.length ? d.halvings : undefined, note: "Daily prices from Coin Metrics or CoinGecko, as on the coin's page; the price is the page's last, not a live quote." };
+    if (n) out.daily_closes = tail(p, n).map((v, i, arr) => [dayPlus(d.start, p.length - arr.length + i), v]);
+    return out;
+  }
+  if (section === "market") {
+    const html = await siteText(ctx, "crypto/prices/"), seen = new Set(), moves = [];
+    for (const m of html.matchAll(/<tr><th scope="row"><a href="[^"]*crypto\/([a-z0-9-]+)\/">([\s\S]*?)<\/a>\s*<span class="cs-sym">([\s\S]*?)<\/span><\/th>([\s\S]*?)<\/tr>/g)) {
+      if (seen.has(m[1])) continue;
+      seen.add(m[1]);
+      const c = (m[4].match(/<td[^>]*>[\s\S]*?<\/td>/g) || []).map(text);
+      moves.push({ coin: text(m[2]), symbol: text(m[3]), day: c[0], week: c[1], month: c[2], year: c[3] });
+    }
+    const size = /The whole crypto market, ([^,<]+),/.exec(html), meta = /<p class="note__meta">([\s\S]*?)<\/p>/.exec(html);
+    return {
+      updated: meta ? text(meta[1].replace(/<\/span>/g, "</span> · ")).replace(/\s*·\s*$/, "") : null, market_value: size ? size[1] : null,
+      shares: [...html.matchAll(/<div class="mk-row"><span>([\s\S]*?)<\/span>[\s\S]*?<span>([\s\S]*?)<\/span><\/div>/g)].map((m) => ({ part: text(m[1]), share: text(m[2]) })),
+      moves: moves.slice(0, limit), note: "The largest coins' change in price over a day, a week, a month and a year (CoinGecko). Ask with coin for one coin's price and history; the other sections are " + CRYPTO.slice(1).join(", ") + ".", url: SITE + "/crypto/prices/",
+    };
+  }
+  if (section === "derivatives") {
+    const d = await pageJson(ctx, "crypto/derivatives/", "dv-data"), at = (arr) => { const i = lastAt(arr || []); return i < 0 ? null : { date: dayPlus(d.start, d.d[i]), value: arr[i] }; }, f = d.fund;
+    return {
+      source: "Deribit, Bitcoin", bitcoin_usd: d.und, implied_volatility_dvol: { unit: "% a year, the next 30 days as options price them", ...at(d.dvol) }, realised_volatility_30d: { unit: "% a year", ...at(d.real) },
+      perpetual_funding: f ? { unit: "% a year; above zero, longs pay shorts", date: dayPlus(f.start, last(f.d)), value: last(f.v), ...(n ? { history: tail(f.v, n).map((v, i, arr) => [dayPlus(f.start, f.d[f.d.length - arr.length + i]), v]) } : {}) } : null,
+      futures_curve: { columns: ["days_to_expiry", "premium_over_bitcoin_pct", "expiry"], rows: d.curve }, volatility_smile: { columns: ["strike_usd", "implied_volatility_pct"], rows: (d.smile || []).filter((_, i, arr) => i % Math.ceil(arr.length / 14) === 0) }, url: SITE + "/crypto/derivatives/",
+    };
+  }
+  if (section === "stablecoins") {
+    const d = await pageJson(ctx, "crypto/stablecoins/", "sd-data"), one = (x) => x && x.v.length ? { date: unixDay(last(x.t)), value: last(x.v), a_year_before: x.v.length > 365 ? x.v[x.v.length - 366] : null, ...(n ? { history: tail(x.v, n).map((v, i, arr) => [unixDay(x.t[x.t.length - arr.length + i]), v]) } : {}) } : null;
+    return { unit: "$ billion", stablecoins_in_circulation: one(d.total), value_locked_in_defi: one(d.tvl), url: SITE + "/crypto/stablecoins/" };
+  }
+  const d = await pageJson(ctx, "crypto/network/", "nw-data"), h = d.hash || {}, fe = d.fees || {};
+  return {
+    bitcoin_hash_rate: h.v && h.v.length ? { unit: "EH/s", date: dayPlus(h.start, (h.v.length - 1) * (h.step || 1)), value: last(h.v) } : null,
+    fees: fe.t && fe.t.length ? { unit: "sat/vB", at: new Date(last(fe.t) * 1000).toISOString(), median: last(fe.mid), top_of_block: last(fe.top) } : null, halvings: h.halvings, url: SITE + "/crypto/network/",
+  };
+}
+
 // ---------- the tool list ----------
 
 const S = (description, extra = {}) => ({ type: "string", description, ...extra });
@@ -638,6 +696,9 @@ export const TOOLS = [
   { name: "get_fx", title: "FX rates", run: getFx,
     description: "Forty currency pairs and the dollar index: the last end-of-day rate and the move over a day, a week, a month and the year to date. With no pair, all of them.",
     inputSchema: obj({ pair: S("A pair as EURUSD, or a currency code or group (major, for example)."), history: I("Past daily rates to add.", 0, 250, 0) }) },
+  { name: "get_crypto", title: "Crypto markets", run: getCrypto,
+    description: "Crypto as on the site. With coin: one of the hundred largest coins' price, its change over a day, week, month and year, its record high and its daily history. Without: a section. market (the default): the whole market's value, Bitcoin's and stablecoins' share, and the largest coins' moves. derivatives: Bitcoin's implied and realised volatility, the perpetual's funding rate, the futures curve and the smile (Deribit). stablecoins: stablecoins in circulation and the value locked in DeFi. network: Bitcoin's hash rate and fees.",
+    inputSchema: obj({ coin: S("A coin's symbol or name, for example BTC or Solana."), section: S("What to read when no coin is given.", { enum: CRYPTO }), history: I("Past daily observations to add.", 0, 365, 0), limit: I("How many coins in the market's moves.", 1, 60, 30) }) },
   { name: "get_weekly_markets_brief", title: "This week in markets, for interviews", run: weeklyBrief,
     description: "Interview Prep's weekly block: the things that moved markets this week, each with what happened, why it matters and how to talk about it in a markets interview.",
     inputSchema: obj({}) },
@@ -661,7 +722,7 @@ export const TOOLS = [
 const BY_NAME = Object.fromEntries(TOOLS.map((t) => [t.name, t]));
 const LISTED = TOOLS.map(({ name, title, description, inputSchema }) => ({ name, title, description, inputSchema, annotations: { title, readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } }));
 
-const INSTRUCTIONS = "Andra Markets (andramarkets.com) is a markets research platform. This server reads what it publishes: the daily US close note, the research library, the economic calendar, Fed and central bank rates, recession indicators, alternative data (positioning, insiders, prediction markets, shipping and more), and a careers guide with interview questions and a recruiting calendar. It also reads the site's company pages (about 3,000 companies), market dashboards, world markets and FX rates. Everything is read-only and dated: say the date of what you quote and link the page the tool returns. Prices are end of day, never live quotes. Nothing here is investment advice.";
+const INSTRUCTIONS = "Andra Markets (andramarkets.com) is a markets research platform. This server reads what it publishes: the daily US close note, the research library, the economic calendar, Fed and central bank rates, recession indicators, alternative data (positioning, insiders, prediction markets, shipping and more), and a careers guide with interview questions and a recruiting calendar. It also reads the site's company pages (about 3,000 companies), market dashboards, world markets, FX rates and crypto. Everything is read-only and dated: say the date of what you quote and link the page the tool returns. Prices are end of day, never live quotes. Nothing here is investment advice.";
 
 /** Runs one tool and returns its MCP result. */
 export async function callTool(name, args, ctx) {
