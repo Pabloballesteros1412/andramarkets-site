@@ -78,6 +78,12 @@ tools/i18n_js/node_modules/
 # Filing text written for manual reading (scripts/filings/run.py --manual).
 /data/filings-manual/_text/
 
+# The Filing Analyzer's data lives in the private Storage bucket "filings", not this public
+# repo (moved 13 Dec 2026). run.py still writes it locally and bucket_sync.py pushes it up, so
+# ignore everything the reader writes under data/filings/ except the universe it reads as input.
+/data/filings/*
+!/data/filings/universe.json
+
 # Screen recordings of proposals are sent to the owner, not published.
 /docs/proposals/**/*.webm
 /.i18n-work/

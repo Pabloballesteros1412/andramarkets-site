@@ -1,9 +1,14 @@
 name: Filing Analyzer data
 
 # Reads new 10-K, 10-Q, 20-F and 13F filings from SEC EDGAR for the Filing Analyzer
-# (scripts/filings/run.py), once a week, and commits the JSON under data/filings/.
-# Only filings whose accession number is not yet in data/filings/index.json are read,
-# so a week without new filings costs a few submissions requests and no Claude call.
+# (scripts/filings/run.py), once a week, and uploads the JSON to the private Supabase
+# Storage bucket "filings" (the analyzer's data lives there, not in this public repo).
+# The current index is pulled from the bucket first, so only filings whose accession
+# number is not yet indexed are read; a week without new filings costs a few submissions
+# requests and no Claude call.
+#
+# To re-enable this: add the repo secret SUPABASE_SERVICE_ROLE_KEY (Supabase → Project
+# Settings → API → service_role) and uncomment the weekly schedule below.
 #
 # Secrets: SEC_CONTACT_EMAIL (the contact the SEC requires in the User-Agent, already
 # used by Hedge Fund Data's insiders) and ANTHROPIC_API_KEY (one Claude call per
@@ -44,18 +49,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     permissions:
-      contents: write
-    outputs:
-      changed: ${{ steps.commit.outputs.changed }}
+      contents: read
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: ${{ github.event_name == 'push' && github.ref || 'main' }}
+          persist-credentials: false
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
       - name: Install the HTML reader and the Claude SDK
         run: pip install lxml==6.1.3 anthropic==2.16.0
+      # The analyzer's data lives in the private Storage bucket, not the repo. Bring the current
+      # index down so run.py reads only genuinely new filings; the results go back up below.
+      - name: Pull the current index from the bucket
+        if: ${{ github.event_name != 'push' }}
+        env:
+          SUPABASE_URL: https://dykflnzntjqfrkiickfl.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python3 scripts/filings/bucket_sync.py pull-index
       - name: Read new filings
         env:
           SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
@@ -74,31 +86,12 @@ jobs:
           name: filings-test
           path: data/filings
           retention-days: 1
-      - name: Commit
-        id: commit
+      # Upload the new and changed filings to the private bucket. This replaces committing them
+      # to the repo (where they would be public). The analyzer reads from the bucket and the data
+      # is not part of the built site, so no Pages rebuild is needed.
+      - name: Upload to the bucket
         if: ${{ github.event_name != 'push' }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/filings
-          if git diff --cached --quiet; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "No new filings."
-          else
-            n=$(git diff --cached --name-only -- 'data/filings/*/*.json' | wc -l)
-            git commit -m "Filing Analyzer: $n filings read from EDGAR"
-            git push origin HEAD:main
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
-
-  # A push made by a workflow does not start other workflows: deploy from here.
-  deploy:
-    needs: read
-    if: ${{ needs.read.outputs.changed == 'true' }}
-    uses: ./.github/workflows/pages.yml
-    secrets:
-      FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
+        env:
+          SUPABASE_URL: https://dykflnzntjqfrkiickfl.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python3 scripts/filings/bucket_sync.py push
