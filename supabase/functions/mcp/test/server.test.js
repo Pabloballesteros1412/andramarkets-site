@@ -12,7 +12,7 @@ const CAL = `<main><p class="note__meta">Official schedules. Updated 13 Dec 2026
 </ol></section>
 <section class="cw__panel" id="d-2026-12-08" data-day="2026-12-08"><ol class="cw__list"><li class="cw__row" data-kind="market" data-region="US" data-imp="Medium"><div class="cw__time">All day</div><div class="cw__what"><p class="cw__title"><a href="https://fed">Fed blackout period ends at midnight</a></p><p class="cw__sub">US · Market structure · Federal Reserve, blackout policy</p></div><div class="cw__figs"></div></li></ol></section></main>`;
 const FILES = {
-  [SITE + "/assets/search-index.js"]: 'window.ANDRA_SEARCH=[{g:"Companies",t:"Est\\xE9e Lauder",m:"EL",u:"companies/el/",k:"EL cosmetics"},{g:"Close notes",t:"Asia sells off",m:"11 Dec 2026",u:"reports/2026-12-11/",k:"Friday"},{g:"Close notes",t:"Risk off",m:"10 Dec 2026",u:"reports/2026-12-10/",k:"Thursday"},{g:"Pages",t:"Fed \\u2019 Rates",m:"Markets",u:"fed-rates/",k:"yield curve"}];',
+  [SITE + "/assets/search-index.js"]: 'window.ANDRA_SEARCH=[{g:"Companies",t:"Est\\xE9e Lauder",m:"EL",u:"companies/el/",k:"EL cosmetics"},{g:"Close notes",t:"Asia sells off",m:"11 Dec 2026",u:"reports/2026-12-11/",k:"Friday"},{g:"Close notes",t:"Risk off",m:"10 Dec 2026",u:"reports/2026-12-10/",k:"Thursday"},{g:"Pages",t:"Bitcoin",m:"Page",u:"crypto/bitcoin/",k:"btc"},{g:"Pages",t:"Solana",m:"Crypto, SOL",u:"crypto/solana/",k:"sol"},{g:"Pages",t:"Fed \\u2019 Rates",m:"Markets",u:"fed-rates/",k:"yield curve"}];',
   [REPO + "/notes/2026-12-11.json"]: JSON.stringify(NOTE),
   [REPO + "/notes/2026-12-10.json"]: JSON.stringify({ ...NOTE, date: "2026-12-10", published: false }),
   [REPO + "/reports/index.json"]: JSON.stringify({ reports: [{ slug: "a-nvidia", date: "2026-10-01", type: "research", title: "Nvidia", summary: "Chips", tags: ["equities"], pages: 7 }, { slug: "b-week", date: "2026-12-12", type: "weekly", title: "Hike, then slide", summary: "The Fed", tags: ["rates"], pages: 9 }] }),
@@ -23,6 +23,8 @@ const FILES = {
   [SITE + "/dashboards/commodities/"]: '<script type="application/json" id="dd-data">' + JSON.stringify({ kind: "lines", dates: ["2026-12-10", "2026-12-11"], series: [{ name: "WTI crude", values: [81.9, 77.2] }, { name: "Gold", values: [3740, null] }] }) + "</script>",
   [SITE + "/world/"]: '<script type="application/json" id="wm-data">' + JSON.stringify({ axes: [{ k: "ytd", label: "Index return, year to date", unit: "%" }], markets: [{ iso: "JPN", name: "Japan", index: "Nikkei 225" }, { iso: "USA", name: "United States", index: "S&P 500" }], figures: { JPN: { ytd: { v: 14.35, when: "11 Dec 2026", src: "Yahoo Finance" } }, USA: {} } }) + "</script>",
   [SITE + "/fx/"]: '<script type="application/json" id="fx-data">' + JSON.stringify({ pairs: [{ key: "eurusd", name: "EUR/USD", quote: "USD per EUR", group: "major", ccy: "EUR" }], hist: { dates: ["2026-12-10", "2026-12-11"], series: { eurusd: [1.0892, 1.0762] } }, moves: { eurusd: { d1: -1.195, w1: -0.4, m1: -3.6, ytd: -8.4 } } }) + "</script>",
+  [SITE + "/crypto/bitcoin/"]: '<script type="application/json" id="btc-data">' + JSON.stringify({ start: "2026-12-09", p: [50000, 40000, 44000, 46900], now: ["2026-12-13", 48235], halvings: ["2024-04-20"] }) + "</script>",
+  [SITE + "/crypto/prices/"]: '<p class="note__meta"><span>CoinGecko</span><span>Updated 13 Dec 2026, 09:48 UTC</span></p><p class="fr__intro">The whole crypto market, $1.78tn, and who holds what share of it.</p><div class="mk-row"><span>Bitcoin</span><i><b style="width:54.53%"></b></i><span>54.5%</span></div><table><tbody><tr><th scope="row"><a href="../../crypto/bitcoin/">Bitcoin</a> <span class="cs-sym">BTC</span></th><td style="background:rgba(1,2,3,0.1)">+1.3%</td><td>+9.9%</td><td>−29.5%</td><td>−46.5%</td></tr></tbody></table><table><tbody><tr><th scope="row"><a href="../../crypto/bitcoin/">Bitcoin</a> <span class="cs-sym">BTC</span></th><td>+1.3%</td><td>+9.9%</td><td>−29.5%</td><td>−46.5%</td></tr></tbody></table>',
   [SITE + "/hedge-fund-data/ships/data.js"]: 'window.HFDATA={"PW":{"dates":["2026-11-29","2026-12-06"],"n":8,"cp":[{"name":"Suez Canal","t":[40,41,42,43,44,45,46,47],"tk":[1,1,1,1,1,1,1,1],"ct":[2,2,2,2,2,2,2,2],"db":[3,3,3,3,3,3,3,3],"gc":[0,0,0,0,0,0,0,0],"live":0}]},"AIS":{"sampled":"x","v":[[1,2,3]]}};',
   [SITE + "/hedge-fund-data/insiders/data.js"]: 'window.HFDATA={"fetched":"2026-12-13T15:27:36Z","trades":[{"t":"NVDA","c":"Nvidia Corp","d":"2026-11-19","k":"S","sh":10,"px":150,"v":1500,"roles":["Officer"],"o":["1"]},{"t":"ANTX","c":"AN2","d":"2026-12-04","k":"P","sh":5,"px":7,"v":35,"roles":["Director"],"o":[]}],"acts":[]}',
 };
@@ -176,4 +178,19 @@ test("dashboards, world markets and FX", async () => {
   const p = (await call("get_fx", { pair: "EUR/USD" })).data.pairs[0];
   assert.equal(p.rate, 1.0762);
   assert.equal(p.change_pct.day, -1.195);
+});
+
+test("get_crypto: the market, and a coin with today's price as its last point", async () => {
+  const m = (await call("get_crypto", {})).data;
+  assert.equal(m.market_value, "$1.78tn");
+  assert.equal(m.updated, "CoinGecko · Updated 13 Dec 2026, 09:48 UTC");
+  assert.deepEqual(m.shares, [{ part: "Bitcoin", share: "54.5%" }]);
+  assert.deepEqual(m.moves, [{ coin: "Bitcoin", symbol: "BTC", day: "+1.3%", week: "+9.9%", month: "−29.5%", year: "−46.5%" }]);
+  const b = (await call("get_crypto", { coin: "BTC", history: 2 })).data;
+  assert.equal(b.price_usd, 48235);
+  assert.equal(b.change_pct.day, 2.85);
+  assert.equal(b.record_high_usd, 50000);
+  assert.deepEqual(b.daily_closes, [["2026-12-12", 46900], ["2026-12-13", 48235]]);
+  assert.equal((await call("get_crypto", { coin: "dogecoin" })).error, true);
+  assert.equal((await call("get_crypto", { section: "wallets" })).error, true);
 });
