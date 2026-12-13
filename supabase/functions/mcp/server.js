@@ -11,9 +11,11 @@
        Fed & Rates, Central banks and Recession watch carry in their pages, and each Hedge Fund Data
        screen's data.js.
 
-   Left out on purpose: what the site draws from Yahoo Finance, Finnhub, FMP and TradingView (quotes,
-   company figures, dashboards, the earnings estimates and results of the calendar), whose terms do not
-   allow handing it on through an API. A company's report date stays: it is the company's own.
+   It also hands on what the site's pages show from Yahoo Finance (owner, 13 Dec 2026): the nine
+   dashboards, the company pages' figures, World markets, the FX table and the calendar's earnings
+   estimates and results, each as the page carries it (end of day, with its date). Still not here:
+   live quotes, news and analysts (the profile API's Finnhub and FMP keys are for the site's own pages
+   and their free quota), and TradingView's widgets, which give the site no data to pass on.
 
    Plain JavaScript on web APIs only (fetch, Request, Response), so the same file runs in Deno (the
    Edge Function, index.ts) and in Node (test/server.test.js). */
@@ -23,6 +25,7 @@ export const REPO = "https://raw.githubusercontent.com/pabloballesteros1412/andr
 const VERSION = "1.0.0";
 const PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"];
 const TTL = 600e3;           // ten minutes: the site rebuilds every 15 minutes in US hours at most
+const MAX_CACHED = 120;      // sources kept in memory at once
 const MAX_BODY = 64 * 1024;  // a tool call is a few hundred bytes
 const MAX_TEXT = 60000;      // the most one answer may weigh, so a reply never floods the reader's context
 
@@ -37,7 +40,10 @@ async function cached(key, load) {
   if (hit && now - hit.at < TTL) return hit.value;
   try {
     const value = await load();
+    cache.delete(key);
     cache.set(key, { at: now, value });
+    // 3,000 company pages could be asked for one by one: only the newest answers are kept
+    while (cache.size > MAX_CACHED) cache.delete(cache.keys().next().value);
     return value;
   } catch (e) {
     if (hit) return hit.value;
@@ -61,7 +67,7 @@ const siteText = (ctx, path) => cached("site:" + path, async () => (await get(ct
 
 /** The JSON a page carries in <script type="application/json" id="..."> */
 async function pageJson(ctx, path, id) {
-  return cached("json:" + path, async () => {
+  return cached("json:" + path + "#" + id, async () => {
     const html = await (await get(ctx, SITE + "/" + path)).text();
     const m = new RegExp('<script type="application/json" id="' + id + '">([\\s\\S]*?)</script>').exec(html);
     if (!m) throw new ToolError("This section is being rebuilt. Try again in a few minutes.");
@@ -221,13 +227,13 @@ async function calendarRows(ctx) {
         const title = /<p class="cw__title">([\s\S]*?)<\/p>/.exec(li), sub = text((/<p class="cw__sub">([\s\S]*?)<\/p>/.exec(li) || [])[1]).split(" · ");
         const time = /<div class="cw__time">([\s\S]*?)<\/div>/.exec(li), stamp = time && /datetime="([^"]+)"/.exec(time[1]);
         const row = { date: day, time_new_york: time ? text(time[1].replace(/<small>[\s\S]*?<\/small>/, "")) : null, time_utc: stamp ? stamp[1] : null, title: title ? text(title[1]) : "", region: attr(head, "data-region"), kind, importance: attr(head, "data-imp"), source: sub.slice(2).join(" · ") || null, link: title ? attr(title[1], "href") : null };
-        // Earnings rows carry Yahoo Finance's estimate, result and first-session move: not handed on.
-        if (kind !== "earnings") {
-          for (const f of li.match(/<div class="cw__fig">[\s\S]*?<\/div>/g) || []) {
-            const label = text((/<span>([\s\S]*?)<\/span>/.exec(f) || [])[1]).toLowerCase(), value = text(f.replace(/<span>[\s\S]*?<\/span>/, ""));
-            if (label && value) row[label] = value;
-          }
+        for (const f of li.match(/<div class="cw__fig">[\s\S]*?<\/div>/g) || []) {
+          const label = text((/<span>([\s\S]*?)<\/span>/.exec(f) || [])[1]).toLowerCase(), value = text(f.replace(/<span>[\s\S]*?<\/span>/, ""));
+          if (label && value) row[label] = value;
         }
+        // An earnings row: the share price's move on the first full session after the report
+        const react = /<span class="cl__react">([\s\S]*?)<\/span>\s*<\/span>/.exec(li);
+        if (react) row.first_session = text(react[1].replace(/<span class="cl__rlabel">[\s\S]*?<\/span>/, ""));
         rows.push(row);
       }
     }
@@ -242,7 +248,7 @@ async function getCalendar(a, ctx) {
   // Company reports are most of the rows: they are left out unless asked for by kind or by name.
   const all = rows.filter((r) => (kind ? r.kind === kind : q ? true : r.kind !== "earnings") && (!from || r.date >= from) && (!to || r.date <= to) && (!region || r.region === region) && (!imp || r.importance === imp) && (!q || has(r.title, q)));
   return {
-    note: updated.replace(/\s*Times in New York and Madrid\.?/, "") + " Times are New York time. The calendar covers about five weeks around today; earnings rows give the report date only." + (kind || q ? "" : " Company earnings are left out: ask with kind \"earnings\" or a company name in query."),
+    note: updated.replace(/\s*Times in New York and Madrid\.?/, "") + " Times are New York time. The calendar covers about five weeks around today. Earnings estimates and results are Yahoo Finance's." + (kind || q ? "" : " Company earnings are left out: ask with kind \"earnings\" or a company name in query."),
     covers: rows.length ? { from: rows[0].date, to: last(rows).date } : null, total: all.length, events: all.slice(0, limit), url: SITE + "/calendar/",
   };
 }
@@ -508,6 +514,86 @@ async function hedgeFundData(a, ctx) {
   return { dataset: set, ...(await HF[set].run(a, ctx)), url: SITE + "/hedge-fund-data/" };
 }
 
+// ---------- what the pages show from Yahoo Finance ----------
+
+const r4 = (v) => typeof v === "number" ? Math.round(v * 1e4) / 1e4 : v;
+const lastAt = (values) => { let i = values.length - 1; while (i >= 0 && values[i] === null) i--; return i; };
+const DASHBOARDS = ["sector-heatmap", "volatility-term-structure", "global-indices", "fx-majors", "commodities", "credit-spreads", "inflation-and-labour", "watchlist-breadth", "cross-asset-correlation"];
+
+async function getDashboard(a, ctx) {
+  const slug = oneOf(a.dashboard, "dashboard", DASHBOARDS), n = int(a.history, 0, 0, 120);
+  if (!slug) throw new ToolError("dashboard is required: one of " + DASHBOARDS.join(", ") + ".");
+  const d = await pageJson(ctx, "dashboards/" + slug + "/", "dd-data"), out = { dashboard: slug, url: SITE + "/dashboards/" + slug + "/" };
+  const series = (dates, list) => (list || []).map((x) => { const i = lastAt(x.values); return i < 0 ? { name: x.name } : { name: x.name, date: dates[i], value: r4(x.values[i]), ...(n ? { history: dates.slice(Math.max(0, i - n + 1), i + 1).map((dt, j) => [dt, r4(x.values[Math.max(0, i - n + 1) + j])]) } : {}) }; });
+  if (d.kind === "perf") {
+    out.unit = d.sign ? "the dollar's % change against each currency over each range: above zero is a stronger dollar" : "% change over each range"; out.names = d.names;
+    out.ranges = Object.fromEntries(Object.entries(d.ranges || {}).map(([k, v]) => [k, { from: v.from && v.from[0], to: v.to && v.to[0], values: v.values.map(r4) }]));
+    if (n && d.hist) out.levels = series(d.hist.dates, d.hist.series);
+  } else if (d.kind === "curve") {
+    Object.assign(out, { labels: d.labels, date: d.date, values: d.values.map(r4), before: Object.fromEntries(Object.entries(d.compare || {}).map(([k, v]) => [k, { date: v.date, values: v.values.map(r4) }])) });
+    if (n && d.hist) out.history = series(d.hist.dates, d.hist.series);
+  } else if (d.kind === "lines") {
+    if (d.unit) out.unit = d.unit;
+    out.series = series(d.dates, d.series);
+  } else if (d.kind === "breadth") {
+    out.columns = ["date", "advancers", "decliners", "unchanged"]; out.sessions = tail(d.sessions || [], n || 10);
+  } else if (d.kind === "matrix") {
+    out.note = "Correlation of daily returns over each window."; out.names = d.names; out.windows = d.windows;
+  } else if (d.kind === "macro") {
+    out.series = series(d.dates, [...(d.measures || []), { name: "Unemployment rate", values: d.unrate || [] }, { name: "Payrolls, monthly change, thousands", values: d.jobs || [] }]);
+  } else throw new ToolError("This dashboard is being rebuilt. Try again in a few minutes.");
+  out.source = "As shown on the dashboard page, which names its source (mostly Yahoo Finance, end of day, and FRED).";
+  return out;
+}
+
+async function getCompany(a, ctx) {
+  const q = str(a.company), n = int(a.history, 0, 0, 250);
+  if (!q) throw new ToolError("company is required: a ticker or a name.");
+  const cos = (await searchIndex(ctx)).filter((e) => e.g === "Companies");
+  const hit = cos.find((e) => (e.m || "").toUpperCase() === q.toUpperCase()) || cos.find((e) => e.t.toLowerCase() === q.toLowerCase()) || cos.find((e) => has(e.t + " " + (e.k || ""), q));
+  if (!hit) throw new ToolError("No company page for \"" + q + "\". The site covers the S&P 1500, the STOXX Europe 600 and the 900 largest in six Asian markets; try the ticker.");
+  if (!/^companies\/[a-z0-9.-]+\/$/.test(hit.u)) throw new ToolError("Not found.");
+  const d = await pageJson(ctx, hit.u, "co-data"), hist = d.hist || [], me = (d.peers || []).find((p) => p.t === d.t);
+  const ratios = (p) => ({ ticker: p.t, name: p.n, pe: p.pe, revenue_growth_pct: p.g, operating_margin_pct: p.om, debt_to_equity_pct: p.de, dividend_yield_pct: p.dy });
+  const chg = (k) => hist.length > k ? Math.round((last(hist)[1] / hist[hist.length - 1 - k][1] - 1) * 1e4) / 100 : null;
+  const out = {
+    ticker: d.t, name: d.name, about: hit.k || null, url: SITE + "/" + hit.u, price: d.price, price_date: d.date, currency: d.cur, statements_currency: d.fcur, benchmark: d.bn,
+    price_change_pct: { "1_session": chg(1), "1_month": chg(21), "3_months": chg(63), "1_year": hist.length > 1 ? Math.round((last(hist)[1] / hist[0][1] - 1) * 1e4) / 100 : null },
+    ratios: me ? ratios(me) : null, pe_latest: d.pe && d.pe.length ? { date: last(d.pe)[0], pe: last(d.pe)[1] } : null,
+    fiscal_year: d.fy, income_breakdown_bn: d.comp ? { revenue: d.comp.rev, costs: d.comp.parts, net_income: d.comp.ni } : null,
+    annual_bn: d.years || null, quarterly: d.quarters ? { quarters: d.quarters.labels, revenue_bn: d.quarters.rev, eps: d.quarters.eps } : null, dcf_inputs: d.dcf || null,
+    sector_peers: (d.peers || []).filter((p) => p.t !== d.t).slice(0, 8).map(ratios),
+    note: "Yahoo Finance, as on the company page: the price is the close on price_date, not a live quote. annual_bn is in billions of the statements' currency (eps per share). ratios: P/E on the last four quarters' diluted EPS; growth and margin for the last fiscal year.",
+  };
+  if (n) out.closes = tail(hist, n);
+  return out;
+}
+
+async function getWorldMarkets(a, ctx) {
+  const q = str(a.country), d = await pageJson(ctx, "world/", "wm-data"), axes = d.axes || [];
+  const list = (d.markets || []).filter((m) => !q || m.iso === q.toUpperCase() || has(m.name + " " + m.index, q));
+  if (q && !list.length) throw new ToolError("No market called \"" + q + "\". The page covers " + (d.markets || []).length + " markets: use the country's name.");
+  const detail = q && list.length <= 3;
+  return {
+    measures: Object.fromEntries(axes.map((x) => [x.k, x.label + ", " + x.unit])), total: list.length,
+    markets: list.map((m) => ({ country: m.name, index: m.index, ...Object.fromEntries(axes.filter((x) => (d.figures[m.iso] || {})[x.k]).map((x) => { const f = d.figures[m.iso][x.k]; return [x.k, detail ? { value: f.v, when: f.when, source: f.src } : f.v]; })) })),
+    note: detail ? undefined : "Ask for one country to see each figure's date and source (Yahoo Finance for the index, the OECD and the World Bank for the economy).", url: SITE + "/world/",
+  };
+}
+
+async function getFx(a, ctx) {
+  const q = str(a.pair).toLowerCase().replace(/[^a-z0-9 ]/g, ""), n = int(a.history, 0, 0, 250), d = await pageJson(ctx, "fx/", "fx-data"), dates = (d.hist || {}).dates || [];
+  const list = (d.pairs || []).filter((p) => !q || p.key === q.replace(/ /g, "") || has(p.name + " " + (p.ccy || "") + " " + p.group, q));
+  if (q && !list.length) throw new ToolError("No pair called \"" + q + "\". Try a pair as EURUSD or a currency code.");
+  return {
+    total: list.length, pairs: list.map((p) => {
+      const v = ((d.hist || {}).series || {})[p.key] || [], i = lastAt(v), m = (d.moves || {})[p.key] || {};
+      return { pair: p.name, quote: p.quote, group: p.group, ...(i >= 0 ? { rate: v[i], date: dates[i] } : {}), change_pct: { day: m.d1, week: m.w1, month: m.m1, year_to_date: m.ytd }, ...(n && i >= 0 ? { history: dates.slice(Math.max(0, i - n + 1), i + 1).map((dt, j) => [dt, v[Math.max(0, i - n + 1) + j]]) } : {}) };
+    }),
+    note: "End-of-day rates as on the FX page (Yahoo Finance and central bank reference rates), not live quotes. change_pct is the move in the pair as quoted.", url: SITE + "/fx/",
+  };
+}
+
 // ---------- the tool list ----------
 
 const S = (description, extra = {}) => ({ type: "string", description, ...extra });
@@ -517,7 +603,7 @@ const obj = (properties, required = []) => ({ type: "object", properties, requir
 
 export const TOOLS = [
   { name: "search_site", title: "Search Andra Markets", run: searchSite,
-    description: "Search everything on andramarkets.com by words: close notes, research reports, pages and tools, dashboards and the 3,000 company pages. Returns titles and links, not the content. Use it to find a page to send the reader to, or a report or note to read with the other tools.",
+    description: "Search everything on andramarkets.com by words: close notes, research reports, pages and tools, dashboards and the 3,000 company pages. Returns titles and links, not the content. Use it to find a page to send the reader to, or a report, note or company to read with the other tools.",
     inputSchema: obj({ query: S("Words to look for, for example \"yield curve\" or \"Nvidia\"."), section: S("Only this part of the site.", { enum: SECTIONS }), limit: I("How many results.", 1, 50, 10) }, ["query"]) },
   { name: "list_close_notes", title: "List the daily close notes", run: listCloseNotes,
     description: "The daily US market close notes Andra Markets has published, newest first, with each note's date and headline. One note per US trading day.",
@@ -529,8 +615,8 @@ export const TOOLS = [
     description: "The Research Library: Andra Markets' research reports and weekly market reviews, newest first, each with its summary, topics and a link to its PDF. The summary is all this tool reads: the report itself is the PDF.",
     inputSchema: obj({ query: S("Words in the title or summary."), type: S("research: a report on a company, deal or theme. weekly: a weekly market review.", { enum: ["research", "weekly"] }), tag: S("Only this asset class.", { enum: ["equities", "macro", "rates", "fx", "credit", "commodities"] }), from: D("Published on or after"), to: D("Published on or before"), limit: I("How many reports.", 1, 100, 15) }) },
   { name: "get_calendar", title: "Economic calendar", run: getCalendar,
-    description: "The market calendar for about five weeks around today: economic releases for the US, euro area, UK, Japan and China with the previous and actual figures, central bank decisions and speeches, Treasury auctions, market holidays and options expiry, and the dates companies report earnings (dates only). Times are New York time. There are no consensus forecasts.",
-    inputSchema: obj({ from: D("First day"), to: D("Last day"), region: S("Only this region.", { enum: REGIONS }), kind: S("macro: releases, central banks, auctions. market: holidays, expiry, index changes. earnings: company report dates (left out unless asked for).", { enum: KINDS }), importance: S("Only events of this importance.", { enum: ["High", "Medium"] }), query: S("Words in the event's title, for example \"CPI\" or a company's name."), limit: I("How many events.", 1, 200, 40) }) },
+    description: "The market calendar for about five weeks around today: economic releases for the US, euro area, UK, Japan and China with the previous and actual figures, central bank decisions and speeches, Treasury auctions, market holidays and options expiry, and company earnings with the EPS estimate, the result and the share's move on its first session. Times are New York time. There are no consensus forecasts for economic releases.",
+    inputSchema: obj({ from: D("First day"), to: D("Last day"), region: S("Only this region.", { enum: REGIONS }), kind: S("macro: releases, central banks, auctions. market: holidays, expiry, index changes. earnings: company reports (left out unless asked for by kind or by name in query).", { enum: KINDS }), importance: S("Only events of this importance.", { enum: ["High", "Medium"] }), query: S("Words in the event's title, for example \"CPI\" or a company's name."), limit: I("How many events.", 1, 200, 40) }) },
   { name: "get_fed_rates", title: "Fed and Treasury rates", run: getFedRates,
     description: "US rates today: the Treasury yield curve from 1 month to 30 years against a week, a month and a year ago; the fed funds path futures imply after each coming FOMC meeting; the 2s10s and 3m10y spreads; fed funds against inflation and unemployment; the 10-year real yield and breakevens.",
     inputSchema: obj({ history: I("Past observations to add to each series (spreads, macro, real yields).", 0, 260, 0) }) },
@@ -540,6 +626,18 @@ export const TOOLS = [
   { name: "get_recession_watch", title: "US recession indicators", run: getRecessionWatch,
     description: "Five US recession indicators at their latest reading: the 10-year minus 3-month Treasury spread, the Sahm rule, jobless claims, the Baa credit spread and the Chicago Fed's financial conditions index, with the NBER's recession dates since 1970.",
     inputSchema: obj({ history: I("Past observations to add to each indicator.", 0, 260, 0) }) },
+  { name: "get_company", title: "Company figures", run: getCompany,
+    description: "One company's page: the last close, its move over a session, a month, three months and a year, valuation and quality ratios against sector peers, four fiscal years of revenue, net income, cash flow, debt, dividends, buybacks and EPS, the last five quarters, and the inputs of a DCF. Covers about 3,000 companies: the S&P 1500, the STOXX Europe 600 and the largest in Japan, Taiwan, South Korea, Hong Kong, China and India. End of day, not a live quote.",
+    inputSchema: obj({ company: S("A ticker (AAPL) or a name (Apple)."), history: I("Past daily closes to add.", 0, 250, 0) }, ["company"]) },
+  { name: "get_dashboard", title: "Market dashboards", run: getDashboard,
+    description: "One of the nine market dashboards: sector-heatmap (S&P 500 sectors' performance), volatility-term-structure (the VIX curve), global-indices, fx-majors, commodities, credit-spreads, inflation-and-labour, watchlist-breadth (advancers and decliners) and cross-asset-correlation. End-of-day figures with their dates.",
+    inputSchema: obj({ dashboard: S("The dashboard.", { enum: DASHBOARDS }), history: I("Past observations to add to each series.", 0, 120, 0) }, ["dashboard"]) },
+  { name: "get_world_markets", title: "World markets by country", run: getWorldMarkets,
+    description: "Fifty countries' markets side by side: the main index's return over a month and the year to date, its volatility, the currency against the dollar, the 10-year yield, GDP growth, inflation and unemployment. With no country, all fifty.",
+    inputSchema: obj({ country: S("A country's name or its three-letter ISO code, for example \"Japan\" or JPN.") }) },
+  { name: "get_fx", title: "FX rates", run: getFx,
+    description: "Forty currency pairs and the dollar index: the last end-of-day rate and the move over a day, a week, a month and the year to date. With no pair, all of them.",
+    inputSchema: obj({ pair: S("A pair as EURUSD, or a currency code or group (major, for example)."), history: I("Past daily rates to add.", 0, 250, 0) }) },
   { name: "get_weekly_markets_brief", title: "This week in markets, for interviews", run: weeklyBrief,
     description: "Interview Prep's weekly block: the things that moved markets this week, each with what happened, why it matters and how to talk about it in a markets interview.",
     inputSchema: obj({}) },
@@ -563,7 +661,7 @@ export const TOOLS = [
 const BY_NAME = Object.fromEntries(TOOLS.map((t) => [t.name, t]));
 const LISTED = TOOLS.map(({ name, title, description, inputSchema }) => ({ name, title, description, inputSchema, annotations: { title, readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } }));
 
-const INSTRUCTIONS = "Andra Markets (andramarkets.com) is a markets research platform. This server reads what it publishes: the daily US close note, the research library, the economic calendar, Fed and central bank rates, recession indicators, alternative data (positioning, insiders, prediction markets, shipping and more), and a careers guide with interview questions and a recruiting calendar. Everything is read-only and dated: say the date of what you quote and link the page the tool returns. It holds no live quotes or company financials. Nothing here is investment advice.";
+const INSTRUCTIONS = "Andra Markets (andramarkets.com) is a markets research platform. This server reads what it publishes: the daily US close note, the research library, the economic calendar, Fed and central bank rates, recession indicators, alternative data (positioning, insiders, prediction markets, shipping and more), and a careers guide with interview questions and a recruiting calendar. It also reads the site's company pages (about 3,000 companies), market dashboards, world markets and FX rates. Everything is read-only and dated: say the date of what you quote and link the page the tool returns. Prices are end of day, never live quotes. Nothing here is investment advice.";
 
 /** Runs one tool and returns its MCP result. */
 export async function callTool(name, args, ctx) {

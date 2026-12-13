@@ -681,18 +681,21 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
   two places that are already public: the repository's `data/` on `main` (close notes, the research
   index, Interview Prep, Break into Wall Street, the technical topics, the recruiting calendar) and
   the live site (the header's search index, the calendar's rows, the JSON that Fed & Rates, Central
-  banks and Recession watch carry in their pages, and each Hedge Fund Data screen's `data.js`). So
+  banks, Recession watch, the dashboards, the company pages, World markets and FX carry in their pages, and each Hedge Fund Data screen's `data.js`). So
   it follows the site with no deploy of its own, **and it breaks if those change shape**: a change to
   the calendar's row markup (`cw__row`, `cw__time`, `cw__title`, `cw__sub`, `cw__fig`), to the ids
-  `fr-data`, `cb-data`, `rw-data`, to `window.ANDRA_SEARCH` or to a `data.js` needs the matching
+  `fr-data`, `cb-data`, `rw-data`, `co-data`, `dd-data`, `wm-data`, `fx-data`, to `window.ANDRA_SEARCH` or to a `data.js` needs the matching
   change in `server.js`.
-- **What it leaves out, on purpose.** What the site draws from Yahoo Finance, Finnhub, FMP and
-  TradingView (quotes, company figures, the dashboards, the calendar's earnings estimates, results
-  and first-session moves): their terms do not allow handing it on through an API. A company's report
-  date stays. A close note is handed out only when the site lists it, so a draft in `data/notes/`
-  never is.
-- **Its fourteen tools**: `search_site`, `list_close_notes`, `get_close_note`, `list_research`,
-  `get_calendar`, `get_fed_rates`, `get_central_banks`, `get_recession_watch`,
+- **Yahoo Finance's figures are handed on too** (owner, 13 Dec 2026), as the pages carry them, end
+  of day and with their dates: the company pages (`co-data`), the nine dashboards (`dd-data`), World
+  markets (`wm-data`), the FX table (`fx-data`) and the calendar's earnings estimates, results and
+  first-session moves. Yahoo's terms do not grant redistribution; this was put to the owner, who asked for the
+  figures all the same. Not here: live quotes, news and analysts (the profile API's Finnhub and FMP keys and free quota are
+  for the site's own pages) and TradingView's widgets, which give the site no data to pass on. A
+  close note is handed out only when the site lists it, so a draft in `data/notes/` never is.
+- **Its eighteen tools**: `search_site`, `list_close_notes`, `get_close_note`, `list_research`,
+  `get_calendar`, `get_company`, `get_dashboard`, `get_world_markets`, `get_fx`, `get_fed_rates`,
+  `get_central_banks`, `get_recession_watch`,
   `get_weekly_markets_brief`, `search_interview_questions`, `get_technical_topic`,
   `get_careers_guide`, `get_recruiting_calendar` and `get_hedge_fund_data` (twelve data sets). An
   answer is capped at 60,000 characters; a longer one asks the assistant to narrow its question.

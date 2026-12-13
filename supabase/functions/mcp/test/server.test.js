@@ -18,6 +18,11 @@ const FILES = {
   [REPO + "/reports/index.json"]: JSON.stringify({ reports: [{ slug: "a-nvidia", date: "2026-10-01", type: "research", title: "Nvidia", summary: "Chips", tags: ["equities"], pages: 7 }, { slug: "b-week", date: "2026-12-12", type: "weekly", title: "Hike, then slide", summary: "The Fed", tags: ["rates"], pages: 9 }] }),
   [SITE + "/calendar/"]: CAL,
   [SITE + "/fed-rates/"]: '<script type="application/json" id="fr-data">' + JSON.stringify({ curve: { tenors: ["2Y", "10Y"], dates: { now: "11 Dec 2026" }, curves: { now: [4.74, 4.88] } }, path: { meetings: ["Jan '27"], now: [4.34], ago: [4.3], ago_label: "Priced 13 Nov 2026", ref: 4.14 }, spreads: { dates: ["2026-12-10", "2026-12-11"], series: [{ name: "2s10s", values: [0.15, 0.14] }] } }) + "</script>",
+  [SITE + "/companies/el/"]: '<script type="application/json" id="co-data">' + JSON.stringify({ t: "EL", name: "Estée Lauder", price: 110, date: "2026-12-08", cur: "$", fcur: "$", bn: "S&P 500", peers: [{ t: "EL", n: "Estée Lauder", pe: 30, g: 2, om: 10, de: 150, dy: 1.2 }, { t: "PG", n: "Procter", pe: 25, g: 3, om: 22, de: 60, dy: 2.4 }], fy: "Jun 2026", years: { years: ["Jun 2026"], rev: [15.2] }, hist: [["2026-12-05", 100], ["2026-12-08", 110]] }) + "</script>",
+  [SITE + "/dashboards/fx-majors/"]: '<script type="application/json" id="dd-data">' + JSON.stringify({ kind: "perf", sign: true, names: ["Euro"], ranges: { "1D": { values: [1.19512], from: ["2026-12-10"], to: ["2026-12-11"] } } }) + "</script>",
+  [SITE + "/dashboards/commodities/"]: '<script type="application/json" id="dd-data">' + JSON.stringify({ kind: "lines", dates: ["2026-12-10", "2026-12-11"], series: [{ name: "WTI crude", values: [81.9, 77.2] }, { name: "Gold", values: [3740, null] }] }) + "</script>",
+  [SITE + "/world/"]: '<script type="application/json" id="wm-data">' + JSON.stringify({ axes: [{ k: "ytd", label: "Index return, year to date", unit: "%" }], markets: [{ iso: "JPN", name: "Japan", index: "Nikkei 225" }, { iso: "USA", name: "United States", index: "S&P 500" }], figures: { JPN: { ytd: { v: 14.35, when: "11 Dec 2026", src: "Yahoo Finance" } }, USA: {} } }) + "</script>",
+  [SITE + "/fx/"]: '<script type="application/json" id="fx-data">' + JSON.stringify({ pairs: [{ key: "eurusd", name: "EUR/USD", quote: "USD per EUR", group: "major", ccy: "EUR" }], hist: { dates: ["2026-12-10", "2026-12-11"], series: { eurusd: [1.0892, 1.0762] } }, moves: { eurusd: { d1: -1.195, w1: -0.4, m1: -3.6, ytd: -8.4 } } }) + "</script>",
   [SITE + "/hedge-fund-data/ships/data.js"]: 'window.HFDATA={"PW":{"dates":["2026-11-29","2026-12-06"],"n":8,"cp":[{"name":"Suez Canal","t":[40,41,42,43,44,45,46,47],"tk":[1,1,1,1,1,1,1,1],"ct":[2,2,2,2,2,2,2,2],"db":[3,3,3,3,3,3,3,3],"gc":[0,0,0,0,0,0,0,0],"live":0}]},"AIS":{"sampled":"x","v":[[1,2,3]]}};',
   [SITE + "/hedge-fund-data/insiders/data.js"]: 'window.HFDATA={"fetched":"2026-12-13T15:27:36Z","trades":[{"t":"NVDA","c":"Nvidia Corp","d":"2026-11-19","k":"S","sh":10,"px":150,"v":1500,"roles":["Officer"],"o":["1"]},{"t":"ANTX","c":"AN2","d":"2026-12-04","k":"P","sh":5,"px":7,"v":35,"roles":["Director"],"o":[]}],"acts":[]}',
 };
@@ -105,15 +110,15 @@ test("list_research filters and links the PDF", async () => {
   assert.equal((await call("list_research", { query: "nvidia", tag: "equities" })).data.total, 1);
 });
 
-test("get_calendar reads the rows and keeps Yahoo's earnings figures out", async () => {
+test("get_calendar reads the rows, earnings with their figures", async () => {
   const c = (await call("get_calendar", {})).data;
   assert.deepEqual(c.events.map((e) => e.kind), ["macro", "market"]);
   assert.deepEqual({ ...c.events[0] }, { date: "2026-12-07", time_new_york: "5:00 am", time_utc: "2026-12-07T10:00:00+00:00", title: "GDP, update, Q3 2026", region: "Euro area", kind: "macro", importance: "High", source: "Eurostat", link: "https://ec.europa.eu/eurostat", previous: "+0.6% q/q", actual: "+0.4% q/q" });
   const e = (await call("get_calendar", { query: "toll" })).data.events[0];
   assert.equal(e.title, "Toll Brothers, Inc., TOL");
-  assert.equal(e.estimate, undefined);
-  assert.equal(e.actual, undefined);
-  assert.ok(!JSON.stringify(e).includes("4.11") && !JSON.stringify(e).includes("5.48"));
+  assert.equal(e.estimate, "Est. EPS 4.85");
+  assert.equal(e.actual, "EPS 4.11");
+  assert.equal(e.first_session, "−5.48%");
   assert.equal((await call("get_calendar", { from: "2026-12-08" })).data.total, 1);
   assert.equal((await call("get_calendar", { from: "8 Dec" })).error, true);
 });
@@ -142,4 +147,33 @@ test("a source that fails gives a tool error, and answers are kept between calls
   await call("list_research", {});
   await call("list_research", { type: "weekly" });
   assert.equal(fetched.filter((u) => u.endsWith("reports/index.json")).length, 1);
+});
+
+test("get_company finds a page by ticker or name and reads its figures", async () => {
+  const c = (await call("get_company", { company: "el", history: 1 })).data;
+  assert.equal(c.name, "Estée Lauder");
+  assert.equal(c.price_date, "2026-12-08");
+  assert.equal(c.price_change_pct["1_session"], 10);
+  assert.equal(c.ratios.pe, 30);
+  assert.deepEqual(c.sector_peers.map((p) => p.ticker), ["PG"]);
+  assert.deepEqual(c.closes, [["2026-12-08", 110]]);
+  assert.equal((await call("get_company", { company: "lauder" })).data.ticker, "EL");
+  assert.equal((await call("get_company", { company: "../fed-rates" })).error, true);
+  assert.equal((await call("get_company", {})).error, true);
+});
+
+test("dashboards, world markets and FX", async () => {
+  const fx = (await call("get_dashboard", { dashboard: "fx-majors" })).data;
+  assert.match(fx.unit, /stronger dollar/);
+  assert.deepEqual(fx.ranges["1D"], { from: "2026-12-10", to: "2026-12-11", values: [1.1951] });
+  const co = (await call("get_dashboard", { dashboard: "commodities", history: 2 })).data;
+  assert.deepEqual(co.series[0], { name: "WTI crude", date: "2026-12-11", value: 77.2, history: [["2026-12-10", 81.9], ["2026-12-11", 77.2]] });
+  assert.equal(co.series[1].date, "2026-12-10"); // the last day it has a figure for
+  assert.equal((await call("get_dashboard", { dashboard: "secrets" })).error, true);
+  assert.equal((await call("get_world_markets", {})).data.markets[0].ytd, 14.35);
+  assert.deepEqual((await call("get_world_markets", { country: "jpn" })).data.markets[0].ytd, { value: 14.35, when: "11 Dec 2026", source: "Yahoo Finance" });
+  assert.equal((await call("get_world_markets", { country: "atlantis" })).error, true);
+  const p = (await call("get_fx", { pair: "EUR/USD" })).data.pairs[0];
+  assert.equal(p.rate, 1.0762);
+  assert.equal(p.change_pct.day, -1.195);
 });
