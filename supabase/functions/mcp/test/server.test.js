@@ -1,0 +1,145 @@
+// The MCP server against a pretend site and repository: node --test supabase/functions/mcp/test/*.test.js
+import { test, beforeEach } from "node:test";
+import assert from "node:assert/strict";
+import { handle, clearCache, TOOLS, SITE, REPO } from "../server.js";
+
+const NOTE = { date: "2026-12-11", published: true, edition: "75", note: { headline: "Asia sells off", standfirst: "S", takeaways: ["a"], desk_view: "d", watching: ["w"], equities: "E", rates: "R" },
+  closes: { spx: { last: 7066.17, chg: 0.28, stale: false }, ust10y: { last: 4.88, chg: -5, stale: false } }, charts: { movers: { leaders: [["AVGO", 2.1]], laggards: [["CVX", -3]] }, risk: { score: 0.03, label: "Neutral" } }, source: { repo: "x" } };
+const CAL = `<main><p class="note__meta">Official schedules. Updated 13 Dec 2026, 4:20 am ET. Times in New York and Madrid.</p>
+<section class="cw__panel" id="d-2026-12-07" data-day="2026-12-07" data-label="Monday 7 Dec"><ol class="cw__list">
+<li class="cw__row is-high" data-kind="macro" data-region="Euro area" data-imp="High"><div class="cw__time"><time datetime="2026-12-07T10:00:00+00:00">5:00 am</time><small>11:00 am Madrid</small></div><div class="cw__what"><p class="cw__title"><a href="https://ec.europa.eu/eurostat">GDP, update, Q3 2026</a></p><p class="cw__sub">Euro area · Macro · Eurostat</p></div><div class="cw__figs"><div class="cw__fig"><span>Previous</span><span class="mv mv--up">+0.6%</span> q/q</div><div class="cw__fig"><span>Actual</span><a class="cw__act" href="x"><span class="mv mv--up">+0.4%</span> q/q <svg class="icon"><use href="#i"/></svg></a></div></div></li>
+<li class="cw__row" data-kind="earnings" data-region="US" data-er="us" data-imp="Medium"><div class="cw__time">After close</div><div class="cw__what"><p class="cw__title"><span translate="no">Toll Brothers, Inc., TOL</span></p><p class="cw__sub">US · Earnings · Confirmed date · Quarterly results</p></div><div class="cw__figs"><div class="cw__fig"><span>Estimate</span>Est. EPS 4.85</div><div class="cw__fig"><span>Actual</span><a class="cw__act" href="y">EPS 4.11</a></div><span class="cl__react"><span class="cl__rlabel">First session</span> <span class="mv mv--down">−5.48%</span></span></div></li>
+</ol></section>
+<section class="cw__panel" id="d-2026-12-08" data-day="2026-12-08"><ol class="cw__list"><li class="cw__row" data-kind="market" data-region="US" data-imp="Medium"><div class="cw__time">All day</div><div class="cw__what"><p class="cw__title"><a href="https://fed">Fed blackout period ends at midnight</a></p><p class="cw__sub">US · Market structure · Federal Reserve, blackout policy</p></div><div class="cw__figs"></div></li></ol></section></main>`;
+const FILES = {
+  [SITE + "/assets/search-index.js"]: 'window.ANDRA_SEARCH=[{g:"Companies",t:"Est\\xE9e Lauder",m:"EL",u:"companies/el/",k:"EL cosmetics"},{g:"Close notes",t:"Asia sells off",m:"11 Dec 2026",u:"reports/2026-12-11/",k:"Friday"},{g:"Close notes",t:"Risk off",m:"10 Dec 2026",u:"reports/2026-12-10/",k:"Thursday"},{g:"Pages",t:"Fed \\u2019 Rates",m:"Markets",u:"fed-rates/",k:"yield curve"}];',
+  [REPO + "/notes/2026-12-11.json"]: JSON.stringify(NOTE),
+  [REPO + "/notes/2026-12-10.json"]: JSON.stringify({ ...NOTE, date: "2026-12-10", published: false }),
+  [REPO + "/reports/index.json"]: JSON.stringify({ reports: [{ slug: "a-nvidia", date: "2026-10-01", type: "research", title: "Nvidia", summary: "Chips", tags: ["equities"], pages: 7 }, { slug: "b-week", date: "2026-12-12", type: "weekly", title: "Hike, then slide", summary: "The Fed", tags: ["rates"], pages: 9 }] }),
+  [SITE + "/calendar/"]: CAL,
+  [SITE + "/fed-rates/"]: '<script type="application/json" id="fr-data">' + JSON.stringify({ curve: { tenors: ["2Y", "10Y"], dates: { now: "11 Dec 2026" }, curves: { now: [4.74, 4.88] } }, path: { meetings: ["Jan '27"], now: [4.34], ago: [4.3], ago_label: "Priced 13 Nov 2026", ref: 4.14 }, spreads: { dates: ["2026-12-10", "2026-12-11"], series: [{ name: "2s10s", values: [0.15, 0.14] }] } }) + "</script>",
+  [SITE + "/hedge-fund-data/ships/data.js"]: 'window.HFDATA={"PW":{"dates":["2026-11-29","2026-12-06"],"n":8,"cp":[{"name":"Suez Canal","t":[40,41,42,43,44,45,46,47],"tk":[1,1,1,1,1,1,1,1],"ct":[2,2,2,2,2,2,2,2],"db":[3,3,3,3,3,3,3,3],"gc":[0,0,0,0,0,0,0,0],"live":0}]},"AIS":{"sampled":"x","v":[[1,2,3]]}};',
+  [SITE + "/hedge-fund-data/insiders/data.js"]: 'window.HFDATA={"fetched":"2026-12-13T15:27:36Z","trades":[{"t":"NVDA","c":"Nvidia Corp","d":"2026-11-19","k":"S","sh":10,"px":150,"v":1500,"roles":["Officer"],"o":["1"]},{"t":"ANTX","c":"AN2","d":"2026-12-04","k":"P","sh":5,"px":7,"v":35,"roles":["Director"],"o":[]}],"acts":[]}',
+};
+let fetched = [];
+const ctx = { fetch: async (url) => { fetched.push(url); return url in FILES ? new Response(FILES[url]) : new Response("no", { status: 404 }); } };
+beforeEach(() => { clearCache(); fetched = []; });
+
+const post = (body, headers = {}) => handle(new Request("https://x/functions/v1/mcp", { method: "POST", headers: { "Content-Type": "application/json", ...headers }, body: typeof body === "string" ? body : JSON.stringify(body) }), ctx);
+async function call(name, args) {
+  const r = await (await post({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name, arguments: args } })).json();
+  return { error: !!r.result.isError, data: r.result.isError ? r.result.content[0].text : JSON.parse(r.result.content[0].text) };
+}
+
+test("initialize answers with the asked protocol version, or the newest it knows", async () => {
+  const a = await (await post({ jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-03-26" } })).json();
+  assert.equal(a.result.protocolVersion, "2025-03-26");
+  assert.equal(a.result.serverInfo.name, "andra-markets");
+  assert.ok(a.result.capabilities.tools);
+  const b = await (await post({ jsonrpc: "2.0", id: 2, method: "initialize", params: { protocolVersion: "2099-01-01" } })).json();
+  assert.equal(b.result.protocolVersion, "2025-06-18");
+});
+
+test("tools/list: every tool is read-only and has an object schema", async () => {
+  const r = await (await post({ jsonrpc: "2.0", id: 1, method: "tools/list" })).json();
+  assert.equal(r.result.tools.length, TOOLS.length);
+  for (const t of r.result.tools) {
+    assert.match(t.name, /^[a-z_]+$/);
+    assert.equal(t.inputSchema.type, "object");
+    assert.equal(t.annotations.readOnlyHint, true);
+    assert.equal(t.run, undefined);
+  }
+});
+
+test("the transport: notifications, batches, bad input, other methods", async () => {
+  assert.equal((await post({ jsonrpc: "2.0", method: "notifications/initialized" })).status, 202);
+  assert.equal((await (await post({ jsonrpc: "2.0", id: 5, method: "ping" })).json()).id, 5);
+  const batch = await (await post([{ jsonrpc: "2.0", id: 1, method: "ping" }, { jsonrpc: "2.0", method: "notifications/x" }, { jsonrpc: "2.0", id: 2, method: "nope" }])).json();
+  assert.deepEqual(batch.map((x) => x.id), [1, 2]);
+  assert.equal(batch[1].error.code, -32601);
+  const bad = await post("{nope");
+  assert.equal(bad.status, 400);
+  assert.equal((await bad.json()).error.code, -32700);
+  assert.equal((await post("x".repeat(70000))).status, 413);
+  assert.equal((await (await post({ id: 1, method: "ping" })).json()).error.code, -32600);
+  assert.equal((await (await post({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "drop_tables" } })).json()).error.code, -32602);
+  const get = (h) => handle(new Request("https://x/mcp", { headers: h }), ctx);
+  assert.equal((await get({ Accept: "text/event-stream" })).status, 405);
+  assert.equal((await (await get({})).json()).site, SITE);
+  const pre = await handle(new Request("https://x/mcp", { method: "OPTIONS" }), ctx);
+  assert.equal(pre.status, 204);
+  assert.match(pre.headers.get("Access-Control-Allow-Headers"), /mcp-protocol-version/);
+  assert.equal((await handle(new Request("https://x/mcp", { method: "DELETE" }), ctx)).status, 405);
+});
+
+test("search_site reads the minified index and ranks titles first", async () => {
+  const a = await call("search_site", { query: "lauder" });
+  assert.equal(a.data.results[0].title, "Estée Lauder");
+  assert.equal(a.data.results[0].url, SITE + "/companies/el/");
+  assert.equal((await call("search_site", { query: "yield curve" })).data.results[0].title, "Fed ’ Rates");
+  assert.equal((await call("search_site", {})).error, true);
+  assert.equal((await call("search_site", { query: "a", section: "Secrets" })).error, true);
+});
+
+test("close notes: the latest by default, and only notes the site lists", async () => {
+  assert.deepEqual((await call("list_close_notes", { from: "2026-12-11" })).data.notes.map((n) => n.date), ["2026-12-11"]);
+  const n = (await call("get_close_note", {})).data;
+  assert.equal(n.date, "2026-12-11");
+  assert.equal(n.sections.rates, "R");
+  assert.deepEqual(n.closes.ust10y, { last: 4.88, change: -5, unit: "bp" });
+  assert.equal(n.source, undefined);
+  // listed on the site but marked unpublished in the repository: not handed out
+  assert.equal((await call("get_close_note", { date: "2026-12-10" })).error, true);
+  // not listed: the file is never asked for
+  fetched = [];
+  const miss = await call("get_close_note", { date: "2026-12-09" });
+  assert.equal(miss.error, true);
+  assert.ok(!fetched.some((u) => u.includes("2026-12-09")));
+  assert.equal((await call("get_close_note", { date: "../../secrets" })).error, true);
+});
+
+test("list_research filters and links the PDF", async () => {
+  const r = (await call("list_research", { type: "weekly" })).data;
+  assert.equal(r.total, 1);
+  assert.equal(r.reports[0].pdf, SITE + "/research/pdf/b-week.pdf");
+  assert.equal((await call("list_research", { query: "nvidia", tag: "equities" })).data.total, 1);
+});
+
+test("get_calendar reads the rows and keeps Yahoo's earnings figures out", async () => {
+  const c = (await call("get_calendar", {})).data;
+  assert.deepEqual(c.events.map((e) => e.kind), ["macro", "market"]);
+  assert.deepEqual({ ...c.events[0] }, { date: "2026-12-07", time_new_york: "5:00 am", time_utc: "2026-12-07T10:00:00+00:00", title: "GDP, update, Q3 2026", region: "Euro area", kind: "macro", importance: "High", source: "Eurostat", link: "https://ec.europa.eu/eurostat", previous: "+0.6% q/q", actual: "+0.4% q/q" });
+  const e = (await call("get_calendar", { query: "toll" })).data.events[0];
+  assert.equal(e.title, "Toll Brothers, Inc., TOL");
+  assert.equal(e.estimate, undefined);
+  assert.equal(e.actual, undefined);
+  assert.ok(!JSON.stringify(e).includes("4.11") && !JSON.stringify(e).includes("5.48"));
+  assert.equal((await call("get_calendar", { from: "2026-12-08" })).data.total, 1);
+  assert.equal((await call("get_calendar", { from: "8 Dec" })).error, true);
+});
+
+test("get_fed_rates reads the page's JSON", async () => {
+  const f = (await call("get_fed_rates", { history: 2 })).data;
+  assert.deepEqual(f.treasury_curve.curves.now, [4.74, 4.88]);
+  assert.deepEqual(f.curve_spreads.series[0], { name: "2s10s", date: "2026-12-11", value: 0.14, history: [["2026-12-10", 0.15], ["2026-12-11", 0.14]] });
+});
+
+test("hedge fund data: the list, a filter, and ships without the vessel positions", async () => {
+  assert.ok((await call("get_hedge_fund_data", {})).data.datasets.insider_trades);
+  const s = (await call("get_hedge_fund_data", { dataset: "shipping_chokepoints", query: "suez" })).data;
+  assert.equal(s.chokepoints[0].average_7d, 44);
+  assert.deepEqual(s.chokepoints[0].total_last_days, [41, 42, 43, 44, 45, 46, 47]);
+  const t = (await call("get_hedge_fund_data", { dataset: "insider_trades", query: "nvda", side: "sell" })).data;
+  assert.equal(t.total, 1);
+  assert.equal(t.trades[0].side, "sell");
+  assert.equal((await call("get_hedge_fund_data", { dataset: "everything" })).error, true);
+});
+
+test("a source that fails gives a tool error, and answers are kept between calls", async () => {
+  const down = await call("get_central_banks", {});
+  assert.equal(down.error, true);
+  assert.doesNotMatch(down.data, /andramarkets\.com|github/);
+  await call("list_research", {});
+  await call("list_research", { type: "weekly" });
+  assert.equal(fetched.filter((u) => u.endsWith("reports/index.json")).length, 1);
+});

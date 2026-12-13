@@ -657,6 +657,43 @@ account deletes its messages and reactions.
    address. The page asks for 8 characters or more; set the same minimum
    there (**Minimum password length**), where the default is 6.
 
+## MCP server
+
+`supabase/functions/mcp/`: a Model Context Protocol server, so a reader can add Andra Markets to an
+assistant (Claude, ChatGPT, Cursor and others) and ask about what the site publishes. Read-only, no
+sign-in, Streamable HTTP, stateless. Its address once deployed:
+
+    https://dykflnzntjqfrkiickfl.supabase.co/functions/v1/mcp
+
+- **What it reads.** It keeps no data. Each answer is read, and kept in memory for ten minutes, from
+  two places that are already public: the repository's `data/` on `main` (close notes, the research
+  index, Interview Prep, Break into Wall Street, the technical topics, the recruiting calendar) and
+  the live site (the header's search index, the calendar's rows, the JSON that Fed & Rates, Central
+  banks and Recession watch carry in their pages, and each Hedge Fund Data screen's `data.js`). So
+  it follows the site with no deploy of its own, **and it breaks if those change shape**: a change to
+  the calendar's row markup (`cw__row`, `cw__time`, `cw__title`, `cw__sub`, `cw__fig`), to the ids
+  `fr-data`, `cb-data`, `rw-data`, to `window.ANDRA_SEARCH` or to a `data.js` needs the matching
+  change in `server.js`.
+- **What it leaves out, on purpose.** What the site draws from Yahoo Finance, Finnhub, FMP and
+  TradingView (quotes, company figures, the dashboards, the calendar's earnings estimates, results
+  and first-session moves): their terms do not allow handing it on through an API. A company's report
+  date stays. A close note is handed out only when the site lists it, so a draft in `data/notes/`
+  never is.
+- **Its fourteen tools**: `search_site`, `list_close_notes`, `get_close_note`, `list_research`,
+  `get_calendar`, `get_fed_rates`, `get_central_banks`, `get_recession_watch`,
+  `get_weekly_markets_brief`, `search_interview_questions`, `get_technical_topic`,
+  `get_careers_guide`, `get_recruiting_calendar` and `get_hedge_fund_data` (twelve data sets). An
+  answer is capped at 60,000 characters; a longer one asks the assistant to narrow its question.
+- **Files.** `server.js` is the whole server, plain JavaScript on web APIs, so it also runs in Node;
+  `index.ts` hands Deno's requests to it. Tests: `node --test supabase/functions/mcp/test/*.test.js`
+  (a pretend site and repository, no network).
+- **Deploying.** Like the other Edge Functions, by hand, with JWT verification off (the server is
+  public and holds no secret): `supabase functions deploy mcp --no-verify-jwt`. There is no rate
+  limit of its own: every call counts against the Supabase plan's Edge Function invocations, so
+  watch the function's usage after it is announced.
+- **Connecting.** In Claude: Settings, Connectors, Add custom connector, paste the address. In
+  Claude Code: `claude mcp add --transport http andra <address>`. No key and no account.
+
 ## FRED API key
 
 The dashboards, the calendar, Central banks and Recession watch read FRED through its official API
