@@ -661,7 +661,7 @@ account deletes its messages and reactions.
 
 `supabase/functions/mcp/`: a Model Context Protocol server, so a reader can add Andra Markets to an
 assistant (Claude, ChatGPT, Cursor and others) and ask about what the site publishes. Read-only, no
-sign-in, Streamable HTTP, stateless. Its address once deployed:
+sign-in, Streamable HTTP, stateless. Its address:
 
     https://dykflnzntjqfrkiickfl.supabase.co/functions/v1/mcp
 
@@ -693,7 +693,10 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
   `index.ts` hands Deno's requests to it. Tests: `node --test supabase/functions/mcp/test/*.test.js`
   (a pretend site and repository, no network).
 - **Deploying.** Like the other Edge Functions, by hand, with JWT verification off (the server is
-  public and holds no secret): `supabase functions deploy mcp --no-verify-jwt`. There is no rate
+  public and holds no secret): `supabase functions deploy mcp --no-verify-jwt`. The copy deployed on
+  13 Dec 2026 has an `index.ts` that imports `server.js` from this repository at commit `479d89d`
+  (a raw.githubusercontent.com address, bundled when it was deployed), so what runs is that commit's
+  file: after a change to `server.js`, deploy again. There is no rate
   limit of its own: every call counts against the Supabase plan's Edge Function invocations, so
   watch the function's usage after it is announced.
 - **Connecting.** In Claude: Settings, Connectors, Add custom connector, paste the address. In
