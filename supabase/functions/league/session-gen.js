@@ -92,8 +92,11 @@
     }
     return { o: o, h: h, l: l, c: c, v: v };
   }
-  function session(dayRand, pathRand) {
-    var G = regime(dayRand), F = factors(G, pathRand, N), out = {}, gapM = 0.25 * G.vol * normal(pathRand);
+  // regimeOverride (optional): a regime built by the caller instead of from dayRand. The league uses
+  // it to keep the day's kind shared but draw the direction per player (see the Edge Function "league").
+  // Called with two arguments (the Trading Simulator) it behaves exactly as before.
+  function session(dayRand, pathRand, regimeOverride) {
+    var G = regimeOverride || regime(dayRand), F = factors(G, pathRand, N), out = {}, gapM = 0.25 * G.vol * normal(pathRand);
     UNI.forEach(function (u) { out[u.k] = build(u, F, pathRand, N, u.base, u.beta * gapM + 0.3 * u.vol * normal(pathRand) * 0.4); });
     return out;
   }

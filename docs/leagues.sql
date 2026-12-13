@@ -575,3 +575,70 @@ begin
   end;
   return jsonb_build_object('ok', true);
 end $$;
+
+-- ================================================================ added 13 Dec 2026 (security hardening)
+-- Persistent bans. An administrator's ban must survive the banned reader deleting and recreating their
+-- account (delete_account cascades league_players, which previously also removed the ban). The row is
+-- keyed by a hash of the email, not by user_id, so the ban outlives the account; league_set_handle()
+-- refuses to create a new player for a banned email. A different email still evades it, so this stops
+-- casual evasion, not a determined one.
+create table if not exists public.league_bans (
+  email_hash text primary key,
+  at timestamptz not null default now()
+);
+alter table public.league_bans enable row level security;
+revoke all on public.league_bans from anon, authenticated;
+
+-- The hash a ban is keyed by: the lowercased email, hashed. md5 is enough to recognise the same address
+-- again; it is not meant to hide it. Only the definer functions below ever read auth.users.
+create or replace function public.league_email_hash(uid uuid) returns text
+language sql stable security definer set search_path = '' as $$
+  select md5(lower(u.email)) from auth.users u where u.id = uid
+$$;
+revoke execute on function public.league_email_hash(uuid) from public, anon, authenticated;
+
+-- An administrator shuts a player out (as before), and now also records a persistent ban by email; letting
+-- them back lifts it. (Replaces the earlier league_admin_ban.)
+create or replace function public.league_admin_ban(h text, shut boolean) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare tgt uuid; uid uuid; eh text;
+begin
+  if not public.league_is_admin() then return jsonb_build_object('error', 'admin'); end if;
+  select id, user_id into tgt, uid from public.league_players where handle_key = lower(btrim(coalesce(h, ''))) and not bot;
+  if tgt is null then return jsonb_build_object('error', 'none'); end if;
+  update public.league_players set banned = shut where id = tgt;
+  eh := public.league_email_hash(uid);
+  if shut then
+    if eh is not null then insert into public.league_bans (email_hash) values (eh) on conflict do nothing; end if;
+    delete from public.league_results where player_id = tgt;
+    delete from public.league_fills where player_id = tgt;
+    delete from public.league_groups where player_id = tgt;
+    delete from public.league_members where player_id = tgt;
+    delete from public.leagues where owner = tgt;
+  else
+    if eh is not null then delete from public.league_bans where email_hash = eh; end if;
+  end if;
+  return jsonb_build_object('ok', true);
+end $$;
+
+-- Choosing a public name also creates the player row the first time. A banned email may not create a new
+-- one. (Replaces the 6 Dec league_set_handle; same behaviour otherwise.)
+create or replace function public.league_set_handle(h text) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare uid uuid := auth.uid(); k text := lower(btrim(coalesce(h, '')));
+begin
+  if uid is null then return jsonb_build_object('error', 'signin'); end if;
+  if k !~ '^[a-z0-9_.]{3,20}$' then return jsonb_build_object('error', 'shape'); end if;
+  if k ~ '(andra|admin|moderator|support|official|^bot|bot$)'
+     and not exists (select 1 from public.league_admins where user_id = uid) then return jsonb_build_object('error', 'taken'); end if;
+  if not exists (select 1 from public.league_players where user_id = uid)
+     and exists (select 1 from public.league_bans b where b.email_hash = public.league_email_hash(uid)) then
+    return jsonb_build_object('error', 'banned');
+  end if;
+  begin
+    insert into public.league_players (user_id, handle, handle_key) values (uid, btrim(h), k)
+      on conflict (user_id) do update set handle = excluded.handle, handle_key = excluded.handle_key;
+  exception when unique_violation then return jsonb_build_object('error', 'taken');
+  end;
+  return jsonb_build_object('ok', true);
+end $$;

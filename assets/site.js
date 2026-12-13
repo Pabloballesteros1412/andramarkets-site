@@ -6,6 +6,18 @@
 (function () {
   var root = document.documentElement;
   root.classList.add("js");
+  // Clickjacking guard for the pages that carry account actions. GitHub Pages serves no response
+  // headers, and a <meta> CSP cannot set frame-ancestors, so a page cannot forbid being framed there.
+  // If one of these pages is loaded inside a frame it is not meant to be in, break out (or, if the
+  // framing is cross-origin and we cannot, hide it) so a hidden frame cannot trick a click.
+  if (window.top !== window.self && /^\/(account|forum|leagues)(\/|$)/.test(location.pathname)) {
+    try {
+      if (window.top.location.href !== window.self.location.href) window.top.location = window.self.location.href;
+    } catch (e) {
+      root.style.display = "none";
+      try { document.addEventListener("DOMContentLoaded", function () { document.body.style.display = "none"; }); } catch (e2) {}
+    }
+  }
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
   function still() {
     return reduce.matches;

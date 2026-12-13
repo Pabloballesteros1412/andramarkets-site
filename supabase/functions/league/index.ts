@@ -48,12 +48,34 @@ async function stream(secret: string, label: string, count: number) {
   let i = 0;
   return () => { if (i >= count) i = 0; return view.getUint32(4 * i++) / 4294967296; };
 }
+// Hybrid regime (from HYBRID_FROM on): the day's kind — how volatile it is, when the shock lands and how
+// big it is — is the same for everyone, but the DIRECTION of the trend and of the news shock is drawn per
+// player. So a second account no longer reveals which way the day goes, while every player still trades a
+// day of the same difficulty. Days before the cutoff keep the old shared regime exactly, so sessions
+// already played and their replays are unchanged. Set HYBRID_FROM to the first league day this is live for.
+const HYBRID_FROM = "2026-12-15";
+const regimeCache = new Map<string, unknown>();
+async function regimeOf(seed: string, day: string, player: string) {
+  const id = day + ":" + player, hit = regimeCache.get(id);
+  if (hit) return hit;
+  // deno-lint-ignore no-explicit-any
+  const G: any = Gen.regime(await stream(seed, "day", 64));
+  if (day >= HYBRID_FROM) {
+    const r = await stream(seed, "sign:" + player, 8);
+    G.trend = Math.abs(G.trend) * (r() < 0.5 ? -1 : 1);
+    if (G.news) G.news.size = Math.abs(G.news.size) * (r() < 0.5 ? -1 : 1);
+  }
+  if (regimeCache.size > 200) regimeCache.delete(regimeCache.keys().next().value as string);
+  regimeCache.set(id, G);
+  return G;
+}
+
 const made = new Map<string, Session>();
-// The day's kind is the same for everyone; the path is the player's own.
+// The day's kind is the same for everyone; the direction and the path are the player's own.
 async function session(seed: string, day: string, player: string): Promise<Session> {
   const id = day + ":" + player, hit = made.get(id);
   if (hit) return hit;
-  const s: Session = Gen.session(await stream(seed, "day", 64), await stream(seed, "path:" + player, 220000));
+  const s: Session = Gen.session(null, await stream(seed, "path:" + player, 220000), await regimeOf(seed, day, player));
   if (made.size > 40) made.delete(made.keys().next().value as string);
   made.set(id, s);
   return s;
@@ -165,7 +187,7 @@ Deno.serve(async (req) => {
       if (dow === 0 || dow === 6) return json({ error: "closed" }, 400);
       const seed0 = (await seedOf(day, true))!;
       // the day's calendar: when the news comes, not what it says (the figures come with the bars, at their minute)
-      const cal = Gen.calendar(Gen.regime(await stream(seed0, "day", 64))).map((e: { m: number; n: string; w: number; exp: string | null; prev: string | null }) => ({ m: e.m, n: e.n, w: e.w, exp: e.exp, prev: e.prev }));
+      const cal = Gen.calendar(await regimeOf(seed0, day, player.id)).map((e: { m: number; n: string; w: number; exp: string | null; prev: string | null }) => ({ m: e.m, n: e.n, w: e.w, exp: e.exp, prev: e.prev }));
       if (began && released >= N) { const out = await settle(player.id, day); return json({ error: "played", points: out?.points }, 400); }
       if (!began) await db.from("league_starts").insert({ player_id: player.id, day });
       return json({ day, dt: DT, n: began ? released : 1, fills: began ? await fillsOf(player.id, day) : [], cal });
@@ -178,7 +200,7 @@ Deno.serve(async (req) => {
     if (body.action === "bars") {
       const from = Math.max(0, Math.min(N, Math.floor(+body.from) || 0)), bars = [];
       for (let i = from; i < released; i++) bars.push(row(S, i));
-      const news = Gen.calendar(Gen.regime(await stream(seed, "day", 64))).filter((e: { m: number }) => e.m < released).map((e: { m: number; act: string | null }) => ({ m: e.m, act: e.act }));
+      const news = Gen.calendar(await regimeOf(seed, day, player.id)).filter((e: { m: number }) => e.m < released).map((e: { m: number; act: string | null }) => ({ m: e.m, act: e.act }));
       return json({ from, n: released, bars, news, wait: released >= N ? 0 : Math.max(60, t0 + released * DT - Date.now() + 40) });
     }
     if (body.action === "order") {
