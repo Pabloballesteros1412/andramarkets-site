@@ -81,7 +81,7 @@ export default {
       return json({ error: { code: "bad_request", message: e.message } }, 400, cors);
     }
     if (env.LIMITER) {
-      const ip = request.headers.get("CF-Connecting-IP") || "anon";
+      const ip = ipKey(request);
       const { success } = await env.LIMITER.limit({ key: ip });
       if (!success) return json({ error: { code: "busy", message: "Too many requests. Try again in a minute.", retryAfter: 60 } }, 429, { ...cors, "Retry-After": "60" });
     }
@@ -98,7 +98,7 @@ export default {
     // peers: up to 13) gets a second, stricter per-IP limit, so a script that
     // walks made-up tickers cannot spend the day's free quota for everyone.
     if (env.HEAVY && HEAVY_ROUTES.has(name)) {
-      const ip = request.headers.get("CF-Connecting-IP") || "anon";
+      const ip = ipKey(request);
       const { success } = await env.HEAVY.limit({ key: ip });
       if (!success) return json({ error: { code: "busy", message: "Too many requests. Try again in a minute.", retryAfter: 60 } }, 429, { ...cors, "Retry-After": "60" });
     }
@@ -391,6 +391,20 @@ class ApiError extends Error {
     this.code = code;
     this.retryAfter = retryAfter;
   }
+}
+
+// The rate-limit key: the visitor's IP, but an IPv6 client is keyed by its /64
+// prefix (the first four hextets). A single person is handed a whole /64, so
+// keying by the full address would let one client rotate through 2^64 addresses
+// and slip the limit; the /64 keeps the whole allocation under one bucket.
+function ipKey(request) {
+  const ip = request.headers.get("CF-Connecting-IP") || "anon";
+  if (ip.includes(":")) {
+    const head = ip.split(":").slice(0, 4);
+    while (head.length < 4) head.push("0");
+    return head.join(":") + "::/64";
+  }
+  return ip;
 }
 
 function corsHeaders(origin, env) {

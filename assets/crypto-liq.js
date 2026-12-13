@@ -178,7 +178,7 @@
     var r = c.getBoundingClientRect(), mx = ev.clientX - r.left, my = ev.clientY - r.top, best = null, bd = Infinity;
     S.ev.forEach(function (o) { if (o.sx == null || !pass(o)) return; var d = Math.hypot(o.sx - mx, o.sy - my); if (d < Math.max(8, o.r) && d < bd) { bd = d; best = o; } });
     S.hover = best;
-    $(".lq__read").innerHTML = best ? "<b>" + best.c + "</b> " + (best.side === "L" ? "long" : "short") + " closed at <b>$" + (best.at >= 100 ? fmt(best.at) : best.at.toPrecision(4)) + "</b>: <b>" + usd(best.v) + "</b> · " + (S.rp ? new Date(best.t).toTimeString().slice(0, 8) : Math.round((Date.now() - best.t) / 1000) + "s ago") : "Point at a bubble to read it.";
+    $(".lq__read").innerHTML = best ? "<b>" + String(best.c).replace(/[<&]/g, "") + "</b> " + (best.side === "L" ? "long" : "short") + " closed at <b>$" + (best.at >= 100 ? fmt(best.at) : best.at.toPrecision(4)) + "</b>: <b>" + usd(best.v) + "</b> · " + (S.rp ? new Date(best.t).toTimeString().slice(0, 8) : Math.round((Date.now() - best.t) / 1000) + "s ago") : "Point at a bubble to read it.";
   });
   c.addEventListener("pointerleave", function () { S.hover = null; });
   root.querySelectorAll("[data-c]").forEach(function (b) {

@@ -487,7 +487,7 @@ def bitcoin_page(site, d, h, mk=None):
         <div class="cs-scroll"><table class="cs-tab btc-falls"><thead><tr><th scope="col">Record</th><th scope="col">Its close</th><th scope="col">Low</th><th scope="col">Its close</th><th scope="col">Fall</th><th scope="col">Days to the low</th><th scope="col">Days back to the record</th></tr></thead><tbody>{rows}</tbody></table></div>
         <p class="fr__src">Andra Markets calculation from Coin Metrics, daily closes. The record here is a closing price; CoinGecko's record, {money(btc.get("ath") or 0)} on {day_name(btc["ath_date"]) if btc.get("ath_date") else "n/a"}, is the highest trade within a day.</p></section>
 {('<h2 class="cs-h btc-vs" id="markets">Beside the markets</h2>' + chr(10) + mk["panels"] + mk["script"]) if mk else ""}      {more(site, "crypto/bitcoin/", "../../")}
-      <script type="application/json" id="btc-data">{json.dumps(data, separators=(",", ":"))}</script>
+      <script type="application/json" id="btc-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>
     </div>
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Latest</h2><ul class="kpi">{side}</ul><p class="report__src">CoinGecko, {when}; mempool.space for the block height.</p></aside>
   </div>
@@ -792,7 +792,7 @@ def coin_pages(site, d, btc_hist, when, today):
       <section aria-labelledby="cf-h"><h2 id="cf-h">Every great fall</h2><p>From a record close to the lowest close before the next record: every fall of more than half, and one under way.</p>
         <div class="cs-scroll"><table class="cs-tab cc-falls"><thead><tr><th scope="col">Record</th><th scope="col">Close</th><th scope="col">Low</th><th scope="col">Close</th><th scope="col">Fall</th><th scope="col">Days down</th><th scope="col">Days back</th></tr></thead><tbody>{fall_rows or '<tr><td colspan="7">No fall of more than half since ' + since + '.</td></tr>'}</tbody></table></div><p class="co-src">Andra Markets calculation from daily closes.</p></section>
       {more(site, path, "../../")}
-      <script type="application/json" id="btc-data">{json.dumps(data, separators=(",", ":"))}</script>
+      <script type="application/json" id="btc-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>
     </div>
   </div>
 </main>"""
@@ -1012,7 +1012,7 @@ def markets_parts(site, d, hist, mk):
         <div class="cs-scroll"><table class="cs-tab vm-t"><thead><tr><th scope="col">Bitcoin's share</th><th scope="col">$10,000 became</th><th scope="col">A year, on average</th><th scope="col">Volatility</th><th scope="col">Deepest fall</th><th scope="col">Worst year</th></tr></thead><tbody>{port_rows}</tbody></table></div>
         <p class="fr__src">The S&amp;P 500 (price level) and long Treasuries (TLT), rebalanced monthly, before fees and taxes. What happened says nothing certain of what will. For information only. Not investment advice.</p></section>
 """
-    script = f"""      <script type="application/json" id="vm-data">{json.dumps(data, separators=(",", ":"))}</script>
+    script = f"""      <script type="application/json" id="vm-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>
 """
     return {"race": race, "panels": panels, "script": script, "side": side, "last": last_day}
 
@@ -1129,7 +1129,7 @@ def derivs_page(site, d, hist, dv):
         <div class="cs-scroll"><table class="cs-tab vm-t"><thead><tr><th scope="col">Expiry</th><th scope="col">In</th><th scope="col">Calls</th><th scope="col">Puts</th><th scope="col">Puts per call</th><th scope="col">Worth</th><th scope="col">Max pain</th></tr></thead><tbody>{exp_rows}</tbody></table></div>
         <p class="fr__src">Deribit, {when}. Deribit holds most of the world's Bitcoin options, but not the futures of CME or other exchanges: these are its figures alone. For information only. Not investment advice.</p></section>
       {more(site, path, "../../")}
-      <script type="application/json" id="dv-data">{json.dumps(data, separators=(",", ":"))}</script>
+      <script type="application/json" id="dv-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>
     </div>
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Latest</h2><ul class="kpi">{side}</ul><p class="report__src">Deribit, {when}.</p></aside>
   </div>
@@ -1230,7 +1230,7 @@ def network_page(site, d, nw):
         <div class="cs-scroll"><table class="cs-tab vm-t"><thead><tr><th scope="col">Country</th><th scope="col">Nodes</th><th scope="col">Share</th><th scope="col">In channels</th></tr></thead><tbody>{ln_rows}</tbody></table></div>
         <p class="fr__src">mempool.space. Of {ln["node_count"]:,} nodes, {ln.get("tor_nodes", 0):,} are reached only through Tor and have no place; a node's place is where its address says it is. The Earth: Solar System Scope (CC BY 4.0), from NASA imagery. For information only. Not investment advice.</p></section>
       {more(site, path, "../../")}
-      <script type="application/json" id="nw-data">{json.dumps(data, separators=(",", ":"))}</script>
+      <script type="application/json" id="nw-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>
     </div>
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Latest</h2><ul class="kpi">{side}</ul><p class="report__src">mempool.space, {when}.</p></aside>
   </div>
@@ -1321,7 +1321,7 @@ def defi_page(site, d, df):
         <div class="cs-scroll"><table class="cs-tab vm-t"><thead><tr><th scope="col">Protocol</th><th scope="col" class="sd-l">What it does</th><th scope="col">Locked</th><th scope="col">Week</th></tr></thead><tbody>{prot_rows}</tbody></table></div>
         <p class="fr__src">DefiLlama, {when}. Exchanges are left out. For information only. Not investment advice.</p></section>
       {more(site, path, "../../")}
-      <script type="application/json" id="sd-data">{json.dumps(data, separators=(",", ":"))}</script>
+      <script type="application/json" id="sd-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>
     </div>
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Latest</h2><ul class="kpi">{side}</ul><p class="report__src">DefiLlama, {when}.</p></aside>
   </div>

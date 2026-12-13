@@ -47,6 +47,17 @@ function cors(request, env) {
   const ok = String(env.ALLOWED_ORIGINS || "").split(",").map((s) => s.trim()).filter(Boolean);
   return ok.includes(origin) ? { "Access-Control-Allow-Origin": origin, Vary: "Origin" } : {};
 }
+// The rate-limit key: the visitor's IP, but an IPv6 client is keyed by its /64
+// prefix, so one client cannot rotate through its allocation to slip the limit.
+function ipKey(request) {
+  const ip = request.headers.get("CF-Connecting-IP") || "anon";
+  if (ip.includes(":")) {
+    const head = ip.split(":").slice(0, 4);
+    while (head.length < 4) head.push("0");
+    return head.join(":") + "::/64";
+  }
+  return ip;
+}
 function json(body, status, extra) {
   return new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json; charset=utf-8", ...extra } });
 }
@@ -135,6 +146,10 @@ export default {
     if (request.method !== "GET") return json({ error: { code: "bad_request" } }, 405, head);
     const path = new URL(request.url).pathname.replace(/^\/api/, "");
     if (!/^\/(cascades(\/\d{10,15})?|status)$/.test(path)) return json({ error: { code: "not_found" } }, 404, head);
+    if (env.LIMITER) {
+      const { success } = await env.LIMITER.limit({ key: ipKey(request) });
+      if (!success) return json({ error: { code: "busy" } }, 429, { ...head, "Retry-After": "60" });
+    }
     const r = await listener(env).fetch("https://listener" + path);
     const body = await r.text();
     const cache = r.status !== 200 ? "no-store" : /\/\d+$/.test(path) ? "public, max-age=86400, immutable" : "public, max-age=30";

@@ -159,7 +159,7 @@ window.AndraIv = (function () {
       return "<details" + (i === 0 ? " open" : "") + "><summary>" + esc(it.q) + "<span>" + meta + "</span></summary><p>" + (it.x ? esc(it.x) : '<span class="iv-small">No answer written down: answered aloud without the microphone.</span>') + "</p></details>";
     }).join("");
     return '<div class="iv-col">'
-      + '<div class="iv-score"><p class="iv-lab">' + esc(trackName(rep.track)) + " · " + rep.len + " minutes · " + esc(longDay(rep.d)) + "</p>"
+      + '<div class="iv-score"><p class="iv-lab">' + esc(trackName(rep.track)) + " · " + (parseInt(rep.len, 10) || 0) + " minutes · " + esc(longDay(rep.d)) + "</p>"
       + '<h2 tabindex="-1" class="iv-score__h"><b>' + num(t.pts) + '<small> of ' + t.asked + "</small></b></h2><p>" + esc(line) + "</p>"
       + (t.asked < (rep.planned || t.asked) ? '<p class="iv-small" style="margin-top:6px">Ended after ' + t.asked + " of " + rep.planned + " questions.</p>" : "") + "</div>"
       + '<div class="iv-gap--s"></div><p class="iv-lab">By topic</p>'

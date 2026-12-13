@@ -11,8 +11,8 @@
 import { createClient } from "jsr:@supabase/supabase-js@2";
 
 const REPO = "https://raw.githubusercontent.com/pabloballesteros1412/andramarkets-site/";
-// The site's branch first; the branch the analyzer was built on until it is merged.
-const REFS = ["main", "claude/serene-hamilton-pu02tc"];
+// The site's live branch. (A build branch can be added here temporarily while it is unmerged.)
+const REFS = ["main"];
 const FILE = /^(index\.json|[A-Z0-9][A-Z0-9.-]{0,11}\/[0-9]{10}-[0-9]{2}-[0-9]{6}\.json)$/;
 
 const CORS = {

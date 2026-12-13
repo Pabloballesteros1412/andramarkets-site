@@ -10,6 +10,20 @@ workers_dev = true
 # Only the site's pages may read the recordings from a browser.
 ALLOWED_ORIGINS = "https://andramarkets.com,https://www.andramarkets.com"
 
+# Per-visitor rate limit (index.js reads it as env.LIMITER), keyed by the
+# visitor's IP or, for IPv6, its /64. The Origin check alone stops nothing: any
+# client can send an Origin header, so this is what caps a script that hammers
+# the recorder. 120 reads a minute is far more than a reader opens. Counted per
+# Cloudflare location, so it is a loose limit, not an exact one. Needs
+# Wrangler 4.36 or later (pinned in cascades-api.yml).
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "2001"
+
+  [ratelimits.simple]
+  limit = 120
+  period = 60
+
 # One Durable Object keeps the connection to OKX and the recordings (SQLite storage,
 # available on the Workers Free plan).
 [[durable_objects.bindings]]
