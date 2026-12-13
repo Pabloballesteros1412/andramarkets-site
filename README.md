@@ -692,13 +692,15 @@ sign-in, Streamable HTTP, stateless. Its address:
 - **Files.** `server.js` is the whole server, plain JavaScript on web APIs, so it also runs in Node;
   `index.ts` hands Deno's requests to it. Tests: `node --test supabase/functions/mcp/test/*.test.js`
   (a pretend site and repository, no network).
-- **Deploying.** Like the other Edge Functions, by hand, with JWT verification off (the server is
-  public and holds no secret): `supabase functions deploy mcp --no-verify-jwt`. The copy deployed on
-  13 Dec 2026 has an `index.ts` that imports `server.js` from this repository at commit `479d89d`
-  (a raw.githubusercontent.com address, bundled when it was deployed), so what runs is that commit's
-  file: after a change to `server.js`, deploy again. There is no rate
-  limit of its own: every call counts against the Supabase plan's Edge Function invocations, so
-  watch the function's usage after it is announced.
+- **Deploying.** `.github/workflows/mcp.yml` tests and deploys it at every change to
+  `supabase/functions/mcp/` merged into `main` (JWT verification off: the server is public and holds
+  no secret), then checks that it answers. It needs one repository secret, `SUPABASE_ACCESS_TOKEN`:
+  a personal access token from supabase.com/dashboard/account/tokens. Until that secret is set and
+  the function is on `main`, the copy running is the one deployed by hand on 13 Dec 2026 (commit
+  `479d89d`). The Edge runtime cannot load code at run time (tried: a module outside the deployed
+  bundle is "not found"), so following the repository means deploying, which the workflow does.
+  There is no rate limit of its own: every call counts against the Supabase plan's Edge Function
+  invocations, so watch the function's usage after it is announced.
 - **Connecting.** In Claude: Settings, Connectors, Add custom connector, paste the address. In
   Claude Code: `claude mcp add --transport http andra <address>`. No key and no account.
 
