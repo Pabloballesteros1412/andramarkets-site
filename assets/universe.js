@@ -51,7 +51,7 @@
       dir = norm(dir); dir = norm([dir[0] + gauss() * spread, dir[1] + gauss() * spread, dir[2] + gauss() * spread]);
       var rad = 1.75 + Math.pow(rnd(), 0.8), w = r.k === "w" ? 2 : r.k === "r" ? 1 : 0, y = 1 - i / (N - 1);
       return { r: r, i: i, g: g, w: w, pos: [dir[0] * rad, dir[1] * rad, dir[2] * rad], sx: 0, sy: 0, vis: false, near: [],
-        size: [0.075, 0.095, 0.125][w] * (0.72 + y * 0.45), bright: (w ? 0.75 : 0.55) + y * y * 0.6, col: mixc([0.97, 0.98, 1], [0.74, 0.82, 1], Math.min(1, (1 - y) * 1.2)), phase: rnd() * 6.283 };
+        size: [0.06, 0.078, 0.1][w] * (0.72 + y * 0.45), bright: (w ? 0.75 : 0.55) + y * y * 0.6, col: mixc([0.97, 0.98, 1], [0.74, 0.82, 1], Math.min(1, (1 - y) * 1.2)), phase: rnd() * 6.283 };
     });
     R.forEach(function (a) {   // its four nearest relatives: same region, the same company first
       var l = [];
@@ -103,18 +103,21 @@
         "float fbm(vec2 p){ float s = 0., a = .5; for (int i = 0; i < 5; i++) { s += a * n(p); p = p * 2.03 + vec2(17., 9.); a *= .5; } return s; }",
         "void main(){ float r = length(vP); if (r > 1.) discard;",
         "  float c = cos(uT * .035), s = sin(uT * .035); vec2 q = vec2(c * vP.x + s * vP.y, c * vP.y - s * vP.x);",
-        "  float th = atan(q.y, q.x), w = fbm(q * 2.6 + 40.) - .5;",
-        "  float ph = 2. * (th - 3.3 * log(r + .035)) + w * 2.6, on = smoothstep(.04, .2, r);",
-        "  float arm = pow(.5 + .5 * cos(ph), 2.2), thin = pow(.5 + .5 * cos(ph + .25), 9.);",
-        "  float dust = pow(.5 + .5 * cos(ph + 1.2), 3.) * smoothstep(.34, .66, fbm(q * 7. + 3.));",
-        "  float disk = exp(-r * 3.6), I = disk * (.16 + 1.5 * arm * on + 1.3 * thin * on * fbm(q * 9. + 80.)) * (.8 + .4 * fbm(q * 15. + 20.));",
-        "  I *= 1. - .78 * dust * on;",
-        "  float bulge = exp(-r * r * 90.) * 1.1 + exp(-r * 11.) * .5;",
-        "  vec3 col = mix(vec3(.66, .78, 1.), vec3(.9, .94, 1.), thin) * I * 1.5 + vec3(1., .88, .72) * bulge;",
+        "  float L = log(r + .035), ths = atan(q.y, q.x) - 3.3 * L, w = fbm(q * 2.6 + 40.) - .5; vec2 d = vec2(cos(ths), sin(ths));",   // the spiral unwound: what runs out from the centre here runs along an arm
+        "  float ph = 2. * ths + w * 2.4, on = smoothstep(.04, .2, r);",
+        "  float arm = pow(.5 + .5 * cos(ph), 2.), thin = pow(.5 + .5 * cos(ph + .25), 8.);",
+        "  float fil = fbm(d * 13. + r * 5. + w * 2.), fea = fbm(d * 27. + r * 10. + 9.);",
+        "  float dust = pow(.5 + .5 * cos(ph + 1.15), 2.5) * smoothstep(.3, .58, fil) + .5 * smoothstep(.52, .74, fea);",
+        "  float disk = exp(-r * 3.5), I = disk * (.2 + 1.5 * arm * on * (.5 + fil) + 1.1 * thin * on * fbm(q * 9. + 80.)) * (.72 + .56 * fbm(q * 42. + 20.));",
+        "  vec3 base = mix(vec3(1., .85, .64), vec3(.8, .87, 1.), smoothstep(.08, .5, r) * (.35 + .65 * arm));",
+        "  vec3 col = base * I * 1.7 * exp(-dust * on * vec3(1.5, 2., 2.7));",   // dust dims blue most, so the lanes go brown
+        "  vec2 g = q * 170., f = fract(g) - .5; float hh = h(floor(g));",
+        "  col += mix(vec3(1., .9, .78), vec3(.85, .92, 1.), fract(hh * 7.)) * step(.9, hh) * exp(-dot(f, f) * 16.) * (I * 3.2 + disk * .25) * (1. - .7 * dust * on);",
+        "  col += vec3(1., .8, .52) * (exp(-r * r * 85.) * 1.25 + exp(-r * 9.5) * .6);",
         "  gl_FragColor = vec4(col * smoothstep(1., .55, r) * uK, 0.); }"].join("\n"));
     var glowP = program(
       "attribute vec2 a; uniform vec3 uR, uU; uniform mat4 uVP; uniform float uSize; varying vec2 vP; void main(){ vP = a * 2.; gl_Position = uVP * vec4((uR * a.x + uU * a.y) * uSize, 1.); }",
-      "precision highp float; varying vec2 vP; uniform float uK; void main(){ float d = length(vP); float g = exp(-d * d * 9.) * .55 + exp(-d * 3.2) * .16 * (1. - smoothstep(.6, 1., d)); gl_FragColor = vec4(vec3(1., .9, .76) * g * uK, 0.); }");
+      "precision highp float; varying vec2 vP; uniform float uK; void main(){ float d = length(vP); float g = exp(-d * d * 9.) * .55 + exp(-d * 3.2) * .16 * (1. - smoothstep(.6, 1., d)); gl_FragColor = vec4(vec3(1., .8, .54) * g * uK, 0.); }");
     // a point of light: a small hard core and a faint halo, never smaller than a couple of pixels
     var pointP = program(
       ["attribute vec3 aPos, aColor; attribute float aSize, aBright, aPhase, aDim; uniform mat4 uV, uP, uM; uniform float uTime, uScale, uIn, uPR; varying vec3 vC; varying float vA, vS;",
@@ -342,7 +345,7 @@
       gl.uniformMatrix4fv(discP.u.uVP, false, VPm); gl.uniformMatrix3fv(discP.u.uL, false, LEANM); gl.uniform1f(discP.u.uSize, 5.6); gl.uniform1f(discP.u.uT, still ? 0 : t); gl.uniform1f(discP.u.uK, tin);
       attr(discP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       gl.useProgram(glowP.p);
-      gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 1.5); gl.uniform1f(glowP.u.uK, tin * 0.3);
+      gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 2.6); gl.uniform1f(glowP.u.uK, tin * 0.42);
       attr(glowP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       gl.useProgram(pointP.p);
       gl.uniformMatrix4fv(pointP.u.uV, false, Vm); gl.uniformMatrix4fv(pointP.u.uP, false, Pm); gl.uniformMatrix4fv(pointP.u.uM, false, ID);
