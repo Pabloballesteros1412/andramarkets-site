@@ -114,7 +114,12 @@
       "precision highp float; varying float vA; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float a = exp(-d * 5.5) * vA; gl_FragColor = vec4(vC * a, 0.); }");
     var glowP = program(
       "attribute vec2 a; uniform vec3 uR, uU; uniform mat4 uVP; uniform float uSize; varying vec2 vP; void main(){ vP = a * 2.; gl_Position = uVP * vec4((uR * a.x + uU * a.y) * uSize, 1.); }",
-      "precision highp float; varying vec2 vP; uniform float uK; void main(){ float d = length(vP); float g = exp(-d * d * 9.) * .55 + exp(-d * 3.2) * .16 * (1. - smoothstep(.6, 1., d)); gl_FragColor = vec4(vec3(1., .74, .4) * g * uK, 0.); }");
+      ["precision highp float; varying vec2 vP; uniform float uK;",
+        "void main(){ float d = length(vP), e = 1. - smoothstep(.55, 1., d);",
+        "  float heart = exp(-d * d * 900.) * 1.6 + exp(-d * d * 140.) * .7, bloom = exp(-d * d * 22.) * .34 + exp(-d * 4.) * .12;",
+        "  float streak = exp(-abs(vP.y) * 150.) * exp(-abs(vP.x) * 3.4) * .85 + exp(-abs(vP.y) * 40.) * exp(-abs(vP.x) * 6.) * .22;",
+        "  vec3 c = vec3(1., .96, .88) * heart + vec3(1., .72, .38) * bloom + vec3(1., .84, .6) * streak;",
+        "  gl_FragColor = vec4(c * e * uK, 0.); }"].join("\n"));
     // a point of light: a small hard core and a faint halo, never smaller than a couple of pixels
     var pointP = program(
       ["attribute vec3 aPos, aColor; attribute float aSize, aBright, aPhase, aDim; uniform mat4 uV, uP, uM; uniform float uTime, uScale, uIn, uPR, uMin; varying vec3 vC; varying float vA, vS;",
@@ -148,7 +153,9 @@
     var WHITE = [0.97, 0.98, 1], GN = window.innerWidth < 900 ? 80000 : 230000, gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
     (function () {
       var at = sampler(2.6, 0, 0.98);
+      var GH = Math.floor(GN * 0.035);
       for (var n = 0; n < GN; n++) {
+        if (n >= GN - GH) { var hx = gauss() * 1.7, hy = gauss() * 1.1, hz = gauss() * 1.7; gA.set([Math.sqrt(hx * hx + hz * hz), Math.atan2(hz, hx), hy, 0], n * 4); gB.set([0.012 + rnd() * 0.012, 0.25 + rnd() * 0.4, rnd()], n * 3); gC.set(mixc([1, 0.9, 0.78], [0.8, 0.88, 1], rnd()), n * 3); continue; }
         var q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = rnd() < 0.02, near = Math.min(1, rn / 0.2);
         gA.set([r, Math.atan2(z, x), gauss() * (0.018 + 0.13 * Math.exp(-rn * 10)), 0], n * 4);
         gB.set([big ? 0.02 + rnd() * 0.014 : 0.008 + rnd() * 0.006, (big ? 0.85 : 0.2 + rnd() * 0.3) * (0.8 + 0.2 * near), rnd()], n * 3); gC.set(q.col, n * 3);
@@ -160,6 +167,7 @@
 
     // the web between related documents (drawn anew each frame, as they move), and the lines of the one in hand
     var seen = {}, links = [];
+    R.forEach(function (a) { a.near.slice(0, 2).forEach(function (b) { var k = Math.min(a.i, b.i) + "-" + Math.max(a.i, b.i); if (!seen[k] && dist2(a.pos, b.pos) < 0.5 * 0.5) { seen[k] = 1; links.push(a, b); } }); });
     var webN = links.length, webA = new Float32Array(webN * 3), webB = buffer(webA, true), ones = new Float32Array(Math.max(webN, 8)); for (i = 0; i < ones.length; i++) ones[i] = 1;
     var onesB = buffer(ones), hotA = new Float32Array(24), hotB = buffer(hotA, true), docA = 0, docS = 0;
     function drift(t, dtm) {   // the documents turn with the galaxy; all of it stops while one is in hand
@@ -167,14 +175,16 @@
       var c = Math.cos(docA), s = Math.sin(docA), tw = still ? 0 : t, n, p, g;
       for (n = 0; n < R.length; n++) { p = R[n]; g = p.gp;
         p.w = lean([g[0] * c - g[2] * s, g[1] + Math.sin(tw * p.f[1] + p.phase) * 0.015, g[0] * s + g[2] * c]); stars.pos.set(p.w, n * 3); }
+      for (n = 0; n < webN; n++) webA.set(links[n].w, n * 3);
       gl.bindBuffer(gl.ARRAY_BUFFER, stars.bPos); gl.bufferSubData(gl.ARRAY_BUFFER, 0, stars.pos);
+      gl.bindBuffer(gl.ARRAY_BUFFER, webB); gl.bufferSubData(gl.ARRAY_BUFFER, 0, webA);
     }
 
     // bodies in orbit, each with its trail
-    var K = 44, comets = [], trailA = new Float32Array(9 * K * 3), alphaA = new Float32Array(9 * K), headL = [];
+    var K = 72, comets = [], trailA = new Float32Array(9 * K * 3), alphaA = new Float32Array(9 * K), headL = [];
     for (i = 0; i < 9; i++) {
       var a1 = rnd() * 3.14, a2 = rnd() * 3.14, a3 = rnd() * 3.14, c1 = Math.cos(a1), s1 = Math.sin(a1), c2 = Math.cos(a2), s2 = Math.sin(a2), c3 = Math.cos(a3), s3 = Math.sin(a3);
-      comets.push({ rad: 3.1 + rnd() * 1.5, span: 0.35 + rnd() * 0.5, ang: rnd() * 6.283, sp: (0.05 + rnd() * 0.06) * (rnd() < 0.5 ? -1 : 1),
+      comets.push({ rad: 3.9 + rnd() * 2.2, span: 0.7 + rnd() * 0.9, ang: rnd() * 6.283, sp: (0.05 + rnd() * 0.06) * (rnd() < 0.5 ? -1 : 1),
         m: [c2 * c3, -c2 * s3, s2, c1 * s3 + s1 * s2 * c3, c1 * c3 - s1 * s2 * s3, -s1 * c2, s1 * s3 - c1 * s2 * c3, s1 * c3 + c1 * s2 * s3, c1 * c2] });
       for (var j = 0; j < K; j++) alphaA[i * K + j] = Math.pow(1 - j / (K - 1), 1.6);
       headL.push({ pos: [0, 0, 0], size: 0.1, bright: 1.1, col: WHITE });
@@ -330,7 +340,7 @@
       gl.uniform1f(galP.u.uGlow, 1); gl.drawArrays(gl.POINTS, 0, Math.floor(GN / 7));   // a soft light of its own colours under the points
       gl.uniform1f(galP.u.uGlow, 0); gl.drawArrays(gl.POINTS, 0, GN);
       gl.useProgram(glowP.p);
-      gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 2.4); gl.uniform1f(glowP.u.uK, tin * 0.5 * selK);
+      gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 5.2); gl.uniform1f(glowP.u.uK, tin * (0.55 + 0.45 * selK));
       attr(glowP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       gl.useProgram(pointP.p);
       gl.uniformMatrix4fv(pointP.u.uV, false, Vm); gl.uniformMatrix4fv(pointP.u.uP, false, Pm); gl.uniformMatrix4fv(pointP.u.uM, false, ID);
@@ -342,15 +352,16 @@
       var show = sel || hot;
       // its lines, the documents, the orbits
       gl.useProgram(lineP.p); additive(); gl.uniformMatrix4fv(lineP.u.uVP, false, VPm);
+      gl.uniform1f(lineP.u.uK, 0.13 * tin * (sel ? 0.4 : 1)); attr(lineP, "aPos", webB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, webN);
       if (show) { hotA.fill(0); show.near.forEach(function (b, n) { hotA.set(show.w, n * 6); hotA.set(b.w, n * 6 + 3); });
         gl.bindBuffer(gl.ARRAY_BUFFER, hotB); gl.bufferSubData(gl.ARRAY_BUFFER, 0, hotA);
         gl.uniform1f(lineP.u.uK, 0.5); attr(lineP, "aPos", hotB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, 8); }
-      gl.uniform1f(lineP.u.uK, 0.55 * tin * (sel ? 0.4 : 1)); attr(lineP, "aPos", trailB, 3); attr(lineP, "aA", alphaB, 1);
+      gl.uniform1f(lineP.u.uK, 0.8 * tin * (sel ? 0.4 : 1)); attr(lineP, "aPos", trailB, 3); attr(lineP, "aA", alphaB, 1);
       for (k = 0; k < comets.length; k++) gl.drawArrays(gl.LINE_STRIP, k * K, K);
       gl.useProgram(pointP.p); drawCloud(stars); drawCloud(heads);
 
       if (hot && hot !== sel) {
-        tip.style.transform = "translate(" + Math.round(hot.sx) + "px," + Math.round(Math.max(96, Math.min(H - 90, hot.sy))) + "px)"; tip.classList.toggle("is-left", hot.sx > W * 0.6);
+        tip.style.transform = "translate(" + Math.round(hot.sx) + "px," + Math.round(Math.max(96, Math.min(H - 90, hot.sy))) + "px)"; tip.classList.toggle("is-left", hot.sx > W * (sel && W > 900 ? 0.38 : 0.6));
         if (tipFor !== hot) { tipFor = hot; tip.querySelector("b").textContent = hot.r.t; tip.querySelector("em").textContent = (hot.w ? tags(hot) : kind(hot)) + " · " + fmt(hot.r.d); }
         tip.classList.add("is-on");
       } else tip.classList.remove("is-on");
