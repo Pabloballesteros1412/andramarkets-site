@@ -4411,6 +4411,13 @@ DATA_SOURCES = [
      "Simulators", "At most once a day, at deploy"),
     # The Crypto globe's pictures are CC BY 4.0, which asks for credit: given here since the Crypto
     # front no longer carries a source line (owner, 28 Nov 2026); Where it trades still credits them.
+    ("ESO", "https://www.eso.org/public/images/eso9845d/",
+     "The galaxy in the middle of the Research Library: the spiral galaxy NGC 1232, photographed with the Very Large "
+     "Telescope; a photograph and not data. Credit: ESO. Used under "
+     '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; Andra Markets cropped it on the core, took out the '
+     "background and laid it on a turning disc.",
+     "Research Library",
+     "A photograph"),
     ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
      "The Earth's surface, clouds and city lights on the Crypto globe, Mars on the Tools front, Jupiter on the "
      'Markets front, the Moon on the Research front and Neptune on the Careers front, from NASA imagery, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',

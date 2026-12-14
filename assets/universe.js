@@ -5,8 +5,8 @@
    of the reports, company filings, fund holdings and daily notes). A document sits between the regions it belongs
    to; thin lines tie it to its nearest relatives; a few bodies orbit the whole, each with its trail. Drag to turn,
    wheel or pinch to come closer, press a point to read what it is and open it.
-   Drawn with WebGL and no library. The galaxy is smooth light shaded on a disc in its plane: two arms, the dust
-   along their inner edge, a warm bulge, turning whole so the arms never wind up; a few thousand fine points and a
+   Drawn with WebGL and no library. The galaxy is a real one: ESO's photograph of NGC 1232, cleaned of its
+   background and laid on a disc in the galaxy's plane, turning whole and slowly; a few thousand fine points and a
    glow at the core give it depth. The documents circle the galaxy slowly, each swaying about its place; they stop
    while one is in hand.
    Everything adds its light over the site's sky, dimmed behind the picture so the points read clean.
@@ -93,31 +93,21 @@
         "  vA = aB.y * born * min(1., s * s / (m * m)) * (.85 + .15 * sin(uT * 1.3 + ph * 3.));",
         "  vC = mix(vec3(1., .95, .88), vec3(.78, .87, 1.), aB.w); gl_Position = uP * mv; }"].join("\n"),
       "precision highp float; varying float vA; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float a = exp(-d * 4.2) * vA; gl_FragColor = vec4(vC * a, 0.); }");
-    // the galaxy's light, drawn smooth on a disc lying in its plane: two arms, the dust along their inner edge, the
-    // knots of young stars, a warm bulge. It turns whole, so the arms never wind up
+    // the galaxy: a photograph of a real one (NGC 1232, ESO) laid on a disc in its plane, turning whole and slowly;
+    // fine stars sown through its light flicker, each in its own time
     var discP = program(
       "attribute vec2 a; uniform mat4 uVP; uniform mat3 uL; uniform float uSize; varying vec2 vP; void main(){ vP = a * 2.; gl_Position = uVP * vec4(uL * vec3(a.x, 0., a.y) * uSize, 1.); }",
-      ["precision highp float; varying vec2 vP; uniform float uT, uK;",
+      ["precision highp float; varying vec2 vP; uniform float uT, uK; uniform sampler2D uTex;",
         "float h(vec2 p){ p = fract(p * vec2(.1031, .1030)); p += dot(p, p.yx + 33.33); return fract((p.x + p.y) * p.x); }",
-        "float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(h(i), h(i + vec2(1., 0.)), f.x), mix(h(i + vec2(0., 1.)), h(i + vec2(1., 1.)), f.x), f.y); }",
-        "float fbm(vec2 p){ float s = 0., a = .5; for (int i = 0; i < 5; i++) { s += a * n(p); p = p * 2.03 + vec2(17., 9.); a *= .5; } return s; }",
         "void main(){ float r = length(vP); if (r > 1.) discard;",
-        "  float c = cos(uT * .035), s = sin(uT * .035); vec2 q = vec2(c * vP.x + s * vP.y, c * vP.y - s * vP.x);",
-        "  float L = log(r + .035), ths = atan(q.y, q.x) - 3.3 * L, w = fbm(q * 2.6 + 40.) - .5; vec2 d = vec2(cos(ths), sin(ths));",   // the spiral unwound: what runs out from the centre here runs along an arm
-        "  float ph = 2. * ths + w * 2.4, on = smoothstep(.04, .2, r);",
-        "  float arm = pow(.5 + .5 * cos(ph), 2.), thin = pow(.5 + .5 * cos(ph + .25), 8.);",
-        "  float fil = fbm(d * 13. + r * 5. + w * 2.), fea = fbm(d * 27. + r * 10. + 9.);",
-        "  float dust = pow(.5 + .5 * cos(ph + 1.15), 2.5) * smoothstep(.3, .58, fil) + .5 * smoothstep(.52, .74, fea);",
-        "  float disk = exp(-r * 3.5), I = disk * (.2 + 1.5 * arm * on * (.5 + fil) + 1.1 * thin * on * fbm(q * 9. + 80.)) * (.72 + .56 * fbm(q * 42. + 20.));",
-        "  vec3 base = mix(vec3(1., .85, .64), vec3(.8, .87, 1.), smoothstep(.08, .5, r) * (.35 + .65 * arm));",
-        "  vec3 col = base * I * 1.7 * exp(-dust * on * vec3(1.5, 2., 2.7));",   // dust dims blue most, so the lanes go brown
-        "  vec2 g = q * 170., f = fract(g) - .5; float hh = h(floor(g));",
-        "  col += mix(vec3(1., .9, .78), vec3(.85, .92, 1.), fract(hh * 7.)) * step(.9, hh) * exp(-dot(f, f) * 16.) * (I * 3.2 + disk * .25) * (1. - .7 * dust * on);",
-        "  col += vec3(1., .8, .52) * (exp(-r * r * 85.) * 1.25 + exp(-r * 9.5) * .6);",
-        "  gl_FragColor = vec4(col * smoothstep(1., .55, r) * uK, 0.); }"].join("\n"));
+        "  float c = cos(uT * .03), s = sin(uT * .03); vec2 q = vec2(c * vP.x + s * vP.y, c * vP.y - s * vP.x);",
+        "  vec3 col = texture2D(uTex, q * .5 + .5).rgb; float l = dot(col, vec3(.3, .5, .2));",
+        "  vec2 g = q * 190., f = fract(g) - .5; float hh = h(floor(g));",
+        "  col += vec3(.9, .94, 1.) * step(.88, hh) * exp(-dot(f, f) * 18.) * l * 1.6 * (.5 + .5 * sin(uT * (.6 + hh * 2.) + hh * 40.));",
+        "  col = pow(col, vec3(1.12)); gl_FragColor = vec4(col * .98 * uK, 0.); }"].join("\n"));
     var glowP = program(
       "attribute vec2 a; uniform vec3 uR, uU; uniform mat4 uVP; uniform float uSize; varying vec2 vP; void main(){ vP = a * 2.; gl_Position = uVP * vec4((uR * a.x + uU * a.y) * uSize, 1.); }",
-      "precision highp float; varying vec2 vP; uniform float uK; void main(){ float d = length(vP); float g = exp(-d * d * 9.) * .55 + exp(-d * 3.2) * .16 * (1. - smoothstep(.6, 1., d)); gl_FragColor = vec4(vec3(1., .8, .54) * g * uK, 0.); }");
+      "precision highp float; varying vec2 vP; uniform float uK; void main(){ float d = length(vP); float g = exp(-d * d * 9.) * .55 + exp(-d * 3.2) * .16 * (1. - smoothstep(.6, 1., d)); gl_FragColor = vec4(vec3(1., .86, .7) * g * uK, 0.); }");
     // a point of light: a small hard core and a faint halo, never smaller than a couple of pixels
     var pointP = program(
       ["attribute vec3 aPos, aColor; attribute float aSize, aBright, aPhase, aDim; uniform mat4 uV, uP, uM; uniform float uTime, uScale, uIn, uPR; varying vec3 vC; varying float vA, vS;",
@@ -144,6 +134,14 @@
       attr(pointP, "aPos", o.bPos, 3); attr(pointP, "aColor", o.bCol, 3); attr(pointP, "aSize", o.bSize, 1); attr(pointP, "aBright", o.bBright, 1); attr(pointP, "aPhase", o.bPhase, 1); attr(pointP, "aDim", o.bDim, 1);
       gl.drawArrays(gl.POINTS, 0, o.n);
     }
+    var galTex = null, galAt = 0, photo = new Image();
+    photo.onload = function () {
+      galTex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, galTex);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, photo); gl.generateMipmap(gl.TEXTURE_2D);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    };
+    photo.src = site + "assets/galaxy-ngc1232.webp";
     var quad = buffer(new Float32Array([-0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5]));
 
     // the galaxy's lean, and its points: a bulge, a thin haze, field stars
@@ -341,11 +339,13 @@
       gl.uniformMatrix4fv(galP.u.uV, false, Vm); gl.uniformMatrix4fv(galP.u.uP, false, Pm); gl.uniformMatrix3fv(galP.u.uL, false, LEANM);
       gl.uniform1f(galP.u.uT, still ? 0 : t); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
       attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 4); gl.drawArrays(gl.POINTS, 0, GN);
-      gl.useProgram(discP.p);
-      gl.uniformMatrix4fv(discP.u.uVP, false, VPm); gl.uniformMatrix3fv(discP.u.uL, false, LEANM); gl.uniform1f(discP.u.uSize, 5.6); gl.uniform1f(discP.u.uT, still ? 0 : t); gl.uniform1f(discP.u.uK, tin);
-      attr(discP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      if (galTex) { if (!galAt) galAt = t; gl.useProgram(discP.p);
+        gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, galTex); gl.uniform1i(discP.u.uTex, 0);
+        gl.uniformMatrix4fv(discP.u.uVP, false, VPm); gl.uniformMatrix3fv(discP.u.uL, false, LEANM); gl.uniform1f(discP.u.uSize, 4.6); gl.uniform1f(discP.u.uT, still ? 0 : t);
+        gl.uniform1f(discP.u.uK, tin * Math.min(1, still ? 1 : (t - galAt) / 1.2 + 0.001));
+        attr(discP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); }
       gl.useProgram(glowP.p);
-      gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 2.6); gl.uniform1f(glowP.u.uK, tin * 0.42);
+      gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 1.6); gl.uniform1f(glowP.u.uK, tin * 0.14);
       attr(glowP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       gl.useProgram(pointP.p);
       gl.uniformMatrix4fv(pointP.u.uV, false, Vm); gl.uniformMatrix4fv(pointP.u.uP, false, Pm); gl.uniformMatrix4fv(pointP.u.uM, false, ID);
