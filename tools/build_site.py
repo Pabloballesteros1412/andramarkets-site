@@ -1465,7 +1465,7 @@ NAV_GROUPS = (
         ("Companies", "companies/", f"Earnings and figures for {CO_TOTAL} companies."))),
     ("research", "Research", "What happened and why, on the record.", (
         ("Daily note", "reports/", "One note every US trading day, after the close."),
-        ("Research Library", "research/", "Every report, filing and close note, as a universe of points."),
+        ("Research Library", "research/", "Every report, filing and close note, as the stars of a galaxy."),
         ("Chart of the day", "chart-of-the-day/", "One chart from each session's close note."),
         ("Central banks", "central-banks/", "The Fed, ECB, BoE and BoJ: rates, last moves, next meetings."),
         ("Recession watch", "recession-watch/", "The curve, the Sahm rule, claims, credit and conditions."),
@@ -4142,7 +4142,7 @@ def lib_href(r):
     return f'pdf/{r["slug"]}.pdf'
 
 
-# The universe (owner-approved, 14 Dec 2026): the page is a spiral galaxy and, around it, every document the
+# The universe (owner, 14 Dec 2026): the page is a spiral galaxy of points whose brighter stars are every document the
 # site holds as a point of light: the library's reports, every filing the Filing Analyzer has read and every
 # close note. assets/universe.js draws it from research/universe.json (written by the build); the same documents sit
 # in the page as a plain list, for readers without the picture and for search engines.
@@ -4201,7 +4201,7 @@ def library_page(docs):
         f'<ol>{"".join(row(x) for x in docs if k in x["g"])}</ol></section>'
         for k, name, unit in UNI_GROUPS if count[k])
     body = f"""<main id="main" class="page chp uni" data-groups='{json.dumps([[k, name, unit] for k, name, unit in UNI_GROUPS])}'>
-  <canvas class="uni__sky" role="img" aria-label="The Research Library: a spiral galaxy and, around it, every document as a point of light. Every document is also in the list."></canvas>
+  <canvas class="uni__sky" role="img" aria-label="The Research Library: a spiral galaxy of points of light in which every document is a star. Every document is also in the list."></canvas>
   <div class="uni__names"></div>
   <div class="uni__ring" aria-hidden="true"></div>
   <div class="uni__tip" aria-hidden="true"><div><b translate="no"></b><em></em></div></div>
@@ -4221,7 +4221,7 @@ def library_page(docs):
 </main>"""
     return shell(
         title="Research Library: Andra Markets",
-        desc="Every report, filing and close note from Andra Markets as a point of light around a galaxy: "
+        desc="Every report, filing and close note from Andra Markets as a star in a galaxy of points: "
              "weekly market reviews and research as PDFs, the filings read by the Filing Analyzer and the daily notes.",
         body=body,
         home="../",
@@ -4412,10 +4412,10 @@ DATA_SOURCES = [
     # The Crypto globe's pictures are CC BY 4.0, which asks for credit: given here since the Crypto
     # front no longer carries a source line (owner, 28 Nov 2026); Where it trades still credits them.
     ("ESO", "https://www.eso.org/public/images/eso9845d/",
-     "The galaxy in the middle of the Research Library: the spiral galaxy NGC 1232, photographed with the Very Large "
-     "Telescope; a photograph and not data. Credit: ESO. Used under "
+     "The shape and colours of the galaxy of points in the Research Library: the spiral galaxy NGC 1232, photographed with the "
+     "Very Large Telescope; a photograph and not data. Credit: ESO. Used under "
      '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; Andra Markets cropped it on the core, took out the '
-     "background and laid it on a turning disc.",
+     "background and placed and coloured every point from it; the photograph itself is not shown.",
      "Research Library",
      "A photograph"),
     ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
