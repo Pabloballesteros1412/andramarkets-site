@@ -4411,14 +4411,6 @@ DATA_SOURCES = [
      "Simulators", "At most once a day, at deploy"),
     # The Crypto globe's pictures are CC BY 4.0, which asks for credit: given here since the Crypto
     # front no longer carries a source line (owner, 28 Nov 2026); Where it trades still credits them.
-    ("ESA/Hubble", "https://esahubble.org/images/heic0602a/",
-     "The galaxy in the middle of the Research Library: Hubble's mosaic of the Pinwheel Galaxy, M101, a photograph and not data. "
-     "Credit: European Space Agency and NASA; acknowledgement: K.D. Kuntz (GSFC), F. Bresolin (University of Hawaii), J. Trauger (JPL), "
-     "J. Mould (NOAO) and Y.-H. Chu (University of Illinois, Urbana), with CFHT and NOAO images. Used under "
-     '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; Andra Markets cropped it on the core, took out the '
-     "background and laid it on a turning disc.",
-     "Research Library",
-     "A photograph"),
     ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
      "The Earth's surface, clouds and city lights on the Crypto globe, Mars on the Tools front, Jupiter on the "
      'Markets front, the Moon on the Research front and Neptune on the Careers front, from NASA imagery, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
