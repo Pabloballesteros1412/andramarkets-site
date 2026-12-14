@@ -5,10 +5,10 @@
    of the reports, company filings, fund holdings and daily notes). A document sits between the regions it belongs
    to; thin lines tie it to its nearest relatives; a few bodies orbit the whole, each with its trail. Drag to turn,
    wheel or pinch to come closer, press a point to read what it is and open it.
-   Drawn with WebGL and no library. The galaxy is some sixty thousand fine points of light, each moved by the
-   graphics card: two arms and their spurs turning together as one pattern (so they never wind up), a bright
-   bulge and a thin haze turning faster the nearer the centre, every point also drifting a little round its own
-   place. The documents circle the galaxy slowly, each swaying about its place; they stop while one is in hand.
+   Drawn with WebGL and no library. The galaxy is smooth light shaded on a disc in its plane: two arms, the dust
+   along their inner edge, a warm bulge, turning whole so the arms never wind up; a few thousand fine points and a
+   glow at the core give it depth. The documents circle the galaxy slowly, each swaying about its place; they stop
+   while one is in hand.
    Everything adds its light over the site's sky, dimmed behind the picture so the points read clean.
    The documents come from research/universe.json (tools/build_site.py, universe_docs). Without WebGL the page
    keeps its plain list of every document, which is also one press away ("All documents as a list"). */
@@ -79,8 +79,8 @@
     function buffer(data, dynamic) { var b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, data, dynamic ? gl.DYNAMIC_DRAW : gl.STATIC_DRAW); return b; }
     function attr(pg, name, buf, size) { var l = pg.a[name]; if (l === undefined || l < 0) return; gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, size, gl.FLOAT, false, 0, 0); }
 
-    // the galaxy: fine points in orbit. aA: radius, angle, height, kind (0 an arm, turning with the pattern; 1 bulge or
-    // haze, turning faster the nearer the centre). aB: size, brightness, phase, tint (0 warm white, 1 cool white)
+    // the galaxy's fine points (bulge, haze, field stars), in orbit. aA: radius, angle, height, kind (1: turning faster
+    // the nearer the centre). aB: size, brightness, phase, tint (0 warm white, 1 cool white)
     var galP = program(
       ["attribute vec4 aA, aB; uniform mat4 uV, uP; uniform mat3 uL; uniform float uT, uScale, uPR, uIn; varying float vA; varying vec3 vC;",
         "void main(){ float r = aA.x * 1.18, ph = aB.z * 6.2831853;",
@@ -93,6 +93,25 @@
         "  vA = aB.y * born * min(1., s * s / (m * m)) * (.85 + .15 * sin(uT * 1.3 + ph * 3.));",
         "  vC = mix(vec3(1., .95, .88), vec3(.78, .87, 1.), aB.w); gl_Position = uP * mv; }"].join("\n"),
       "precision highp float; varying float vA; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float a = exp(-d * 4.2) * vA; gl_FragColor = vec4(vC * a, 0.); }");
+    // the galaxy's light, drawn smooth on a disc lying in its plane: two arms, the dust along their inner edge, the
+    // knots of young stars, a warm bulge. It turns whole, so the arms never wind up
+    var discP = program(
+      "attribute vec2 a; uniform mat4 uVP; uniform mat3 uL; uniform float uSize; varying vec2 vP; void main(){ vP = a * 2.; gl_Position = uVP * vec4(uL * vec3(a.x, 0., a.y) * uSize, 1.); }",
+      ["precision highp float; varying vec2 vP; uniform float uT, uK;",
+        "float h(vec2 p){ p = fract(p * vec2(.1031, .1030)); p += dot(p, p.yx + 33.33); return fract((p.x + p.y) * p.x); }",
+        "float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(h(i), h(i + vec2(1., 0.)), f.x), mix(h(i + vec2(0., 1.)), h(i + vec2(1., 1.)), f.x), f.y); }",
+        "float fbm(vec2 p){ float s = 0., a = .5; for (int i = 0; i < 5; i++) { s += a * n(p); p = p * 2.03 + vec2(17., 9.); a *= .5; } return s; }",
+        "void main(){ float r = length(vP); if (r > 1.) discard;",
+        "  float c = cos(uT * .035), s = sin(uT * .035); vec2 q = vec2(c * vP.x + s * vP.y, c * vP.y - s * vP.x);",
+        "  float th = atan(q.y, q.x), w = fbm(q * 2.6 + 40.) - .5;",
+        "  float ph = 2. * (th - 3.3 * log(r + .035)) + w * 2.6, on = smoothstep(.04, .2, r);",
+        "  float arm = pow(.5 + .5 * cos(ph), 2.2), thin = pow(.5 + .5 * cos(ph + .25), 9.);",
+        "  float dust = pow(.5 + .5 * cos(ph + 1.2), 3.) * smoothstep(.34, .66, fbm(q * 7. + 3.));",
+        "  float disk = exp(-r * 3.6), I = disk * (.16 + 1.5 * arm * on + 1.3 * thin * on * fbm(q * 9. + 80.)) * (.8 + .4 * fbm(q * 15. + 20.));",
+        "  I *= 1. - .78 * dust * on;",
+        "  float bulge = exp(-r * r * 90.) * 1.1 + exp(-r * 11.) * .5;",
+        "  vec3 col = mix(vec3(.66, .78, 1.), vec3(.9, .94, 1.), thin) * I * 1.5 + vec3(1., .88, .72) * bulge;",
+        "  gl_FragColor = vec4(col * smoothstep(1., .55, r) * uK, 0.); }"].join("\n"));
     var glowP = program(
       "attribute vec2 a; uniform vec3 uR, uU; uniform mat4 uVP; uniform float uSize; varying vec2 vP; void main(){ vP = a * 2.; gl_Position = uVP * vec4((uR * a.x + uU * a.y) * uSize, 1.); }",
       "precision highp float; varying vec2 vP; uniform float uK; void main(){ float d = length(vP); float g = exp(-d * d * 9.) * .55 + exp(-d * 3.2) * .16 * (1. - smoothstep(.6, 1., d)); gl_FragColor = vec4(vec3(1., .9, .76) * g * uK, 0.); }");
@@ -110,7 +129,7 @@
     var lineP = program(
       "attribute vec3 aPos; attribute float aA; uniform mat4 uVP; varying float vA; void main(){ vA = aA; gl_Position = uVP * vec4(aPos, 1.); }",
       "precision highp float; varying float vA; uniform float uK; void main(){ gl_FragColor = vec4(vec3(vA * uK), 0.); }");
-    if (!galP || !glowP || !pointP || !lineP) return;
+    if (!galP || !discP || !glowP || !pointP || !lineP) return;
 
     function cloud(list, dynamic) {
       var n = list.length, o = { n: n, pos: new Float32Array(n * 3), col: new Float32Array(n * 3), size: new Float32Array(n), bright: new Float32Array(n), phase: new Float32Array(n), dim: new Float32Array(n) };
@@ -124,22 +143,17 @@
     }
     var quad = buffer(new Float32Array([-0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5]));
 
-    // the galaxy's lean, and its points: two arms with their spurs, a bulge, a thin haze
+    // the galaxy's lean, and its points: a bulge, a thin haze, field stars
     var cx = Math.cos(0.05), sx = Math.sin(0.05), cz = Math.cos(-0.12), sz = Math.sin(-0.12);
     var LEAN = [cz, -sz, 0, cx * sz, cx * cz, -sx, sx * sz, sx * cz, cx], ID = new Float32Array([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
     var LEANM = new Float32Array([LEAN[0], LEAN[3], LEAN[6], LEAN[1], LEAN[4], LEAN[7], LEAN[2], LEAN[5], LEAN[8]]);
-    var WHITE = [0.97, 0.98, 1], GN = window.innerWidth < 900 ? 45000 : 110000, gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 4);
+    var WHITE = [0.97, 0.98, 1], GN = window.innerWidth < 900 ? 3000 : 5000, gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 4);
     (function () {
       for (var n = 0; n < GN; n++) {
         var u = rnd(), r, th, y, kind = 1, size, bright, tint;
         if (u < 0.15) { r = Math.abs(gauss()) * 0.12 + 0.004; th = rnd() * 6.2832; y = gauss() * 0.055 * Math.exp(-r * 4); size = 0.009 + rnd() * 0.006; bright = 0.2 + rnd() * 0.25; tint = rnd() * 0.25; }
-        else if (u < 0.36) { r = Math.min(1.7, -Math.log(1 - rnd() * 0.985) * 0.4 + 0.05); th = rnd() * 6.2832; y = gauss() * 0.014; size = 0.01 + rnd() * 0.006; bright = 0.1 + rnd() * 0.12; tint = 0.35 + rnd() * 0.4; }
-        else {
-          kind = 0; var spur = rnd() < 0.28, r0 = 0.16 + Math.pow(rnd(), 0.8) * 1.5, a = (rnd() < 0.5 ? 0 : Math.PI) + (spur ? 1.5708 : 0) + 2.55 * Math.log(r0 / 0.16);
-          var sc = (spur ? 0.05 : 0.028) + 0.05 * r0, x = Math.cos(a) * r0 + gauss() * sc, z = Math.sin(a) * r0 + gauss() * sc;
-          r = Math.sqrt(x * x + z * z); th = Math.atan2(z, x); y = gauss() * 0.012; var knot = rnd() < 0.035;
-          size = knot ? 0.022 + rnd() * 0.014 : 0.011 + rnd() * 0.007; bright = (knot ? 0.8 : 0.22 + rnd() * 0.3) * (spur ? 0.55 : 1) * (1 - 0.35 * Math.min(1, r0 / 1.66)); tint = 0.55 + rnd() * 0.45;
-        }
+        else if (u < 0.36) { r = Math.min(1.7, -Math.log(1 - rnd() * 0.985) * 0.4 + 0.05); th = rnd() * 6.2832; y = gauss() * 0.014; size = 0.01 + rnd() * 0.006; bright = 0.05 + rnd() * 0.06; tint = 0.35 + rnd() * 0.4; }
+        else { r = 0.1 + Math.sqrt(rnd()) * 1.45; th = rnd() * 6.2832; y = gauss() * 0.02; size = 0.014 + rnd() * 0.012; bright = (0.3 + rnd() * 0.5) * Math.exp(-r * 1.6); tint = 0.4 + rnd() * 0.6; }
         gA.set([r, th, y, kind], n * 4); gB.set([size, bright, rnd(), tint], n * 4);
       }
     })();
@@ -324,8 +338,11 @@
       gl.uniformMatrix4fv(galP.u.uV, false, Vm); gl.uniformMatrix4fv(galP.u.uP, false, Pm); gl.uniformMatrix3fv(galP.u.uL, false, LEANM);
       gl.uniform1f(galP.u.uT, still ? 0 : t); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
       attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 4); gl.drawArrays(gl.POINTS, 0, GN);
+      gl.useProgram(discP.p);
+      gl.uniformMatrix4fv(discP.u.uVP, false, VPm); gl.uniformMatrix3fv(discP.u.uL, false, LEANM); gl.uniform1f(discP.u.uSize, 5.6); gl.uniform1f(discP.u.uT, still ? 0 : t); gl.uniform1f(discP.u.uK, tin);
+      attr(discP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       gl.useProgram(glowP.p);
-      gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 1.7); gl.uniform1f(glowP.u.uK, tin * 0.5);
+      gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 1.5); gl.uniform1f(glowP.u.uK, tin * 0.3);
       attr(glowP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       gl.useProgram(pointP.p);
       gl.uniformMatrix4fv(pointP.u.uV, false, Vm); gl.uniformMatrix4fv(pointP.u.uP, false, Pm); gl.uniformMatrix4fv(pointP.u.uM, false, ID);
