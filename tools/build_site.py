@@ -4151,6 +4151,9 @@ UNI_GROUPS = [("equities", "Equities", "reports"), ("macro", "Macro", "reports")
               ("filings", "Company filings", "filings"), ("funds", "Fund holdings", "filings"),
               ("notes", "Daily notes", "notes")]
 FILINGS = ROOT / "data" / "filings"
+# Where readers connect their own AI to the library (MCP). The server is not built yet: the address is the one
+# of the approved mock and answers nothing until it is.
+MCP_ADDRESS = "mcp.andramarkets.com"
 
 
 def universe_docs(library, notes):
@@ -4194,7 +4197,7 @@ def library_page(docs):
                 f'<a href="../{x["u"]}"{file} translate="no">{esc(x["t"])}</a><span>{kind(x)}</span></li>')
 
     listing = "".join(
-        f'<section id="{k}" aria-labelledby="uni-{k}"><h2 id="uni-{k}">{name} <span>{count[k]} {unit}</span></h2>'
+        f'<section aria-labelledby="uni-{k}"><h2 id="uni-{k}">{name} <span>{count[k]} {unit}</span></h2>'
         f'<ol>{"".join(row(x) for x in docs if k in x["g"])}</ol></section>'
         for k, name, unit in UNI_GROUPS if count[k])
     body = f"""<main id="main" class="page chp uni" data-groups='{json.dumps([[k, name, unit] for k, name, unit in UNI_GROUPS])}'>
@@ -4205,7 +4208,8 @@ def library_page(docs):
   <div class="wrap"><section class="mf uni__front">
     <h1 class="page__title">Research Library</h1>
   </section></div>
-  <p class="uni__foot"><button type="button" class="link" data-uni-list aria-expanded="false" aria-controls="uni-list">All {len(docs)} documents as a list</button></p>
+  <p class="uni__conn"><span class="uni__cta">Connect your AI</span><span class="uni__url" translate="no">{MCP_ADDRESS}</span><button type="button" class="uni__copy">Copy</button></p>
+  <p class="uni__foot"><button type="button" data-uni-list aria-expanded="false" aria-controls="uni-list">All {len(docs)} documents as a list</button></p>
   <aside class="uni__panel" aria-live="polite"><p class="k"></p><h2 translate="no"></h2><p class="s" translate="no"></p><p class="m"></p>
     <p class="a"><a class="btn" href="#"></a><button type="button" class="link" data-close>Back</button></p>
     <h3>Nearest documents</h3><ol></ol></aside>

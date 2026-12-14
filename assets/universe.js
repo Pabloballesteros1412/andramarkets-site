@@ -270,10 +270,16 @@
     document.addEventListener("pointerleave", function () { mx = my = -99; });
     canvas.addEventListener("wheel", function (e) { e.preventDefault(); go.dist = Math.max(3, Math.min(16, go.dist * Math.exp(e.deltaY * 0.0012))); }, { passive: false });
 
+    var copy = $(".uni__copy");
+    if (copy) copy.addEventListener("click", function () {
+      copy.textContent = "Copied"; setTimeout(function () { copy.textContent = "Copy"; }, 1600);
+      if (navigator.clipboard) navigator.clipboard.writeText($(".uni__url").textContent).catch(function () { /* no clipboard */ });
+    });
+
     // the plain list, one press away
     var listed = false, back = $(".uni__back");
     function setList(on) {
-      listed = on; root.classList.toggle("is-list", on); if (back) back.hidden = !on;
+      listed = on; root.classList.toggle("is-list", on); document.documentElement.classList.toggle("uni-on", !on); if (back) back.hidden = !on;
       [].forEach.call(root.querySelectorAll("[data-uni-list]"), function (b) { if (b.hasAttribute("aria-expanded")) b.setAttribute("aria-expanded", on ? "true" : "false"); });
       if (on) { select(null); window.scrollTo(0, 0); } else { last = performance.now(); requestAnimationFrame(frame); }
     }
@@ -312,7 +318,7 @@
       gl.uniformMatrix4fv(pointP.u.uV, false, Vm); gl.uniformMatrix4fv(pointP.u.uP, false, Pm); gl.uniform1f(pointP.u.uTime, tt); gl.uniform1f(pointP.u.uScale, uScale); gl.uniform1f(pointP.u.uIn, tin); gl.uniform1f(pointP.u.uPR, PR);
       drawCloud(dust);
       gl.useProgram(lineP.p); gl.uniformMatrix4fv(lineP.u.uVP, false, VPm);
-      gl.uniform1f(lineP.u.uK, 0.02 * tin * (topic || sel ? 0.35 : 1)); attr(lineP, "aPos", webB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, webN);
+      gl.uniform1f(lineP.u.uK, 0.15 * tin * (topic || sel ? 0.35 : 1)); attr(lineP, "aPos", webB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, webN);
       // the hole: its shadow hides what is behind it
       gl.useProgram(holeP.p); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
       gl.uniformMatrix4fv(holeP.u.uVP, false, VPm); gl.uniform3fv(holeP.u.uR, rt); gl.uniform3fv(holeP.u.uU, upv); gl.uniform3fv(holeP.u.uCam, eye);
@@ -327,7 +333,7 @@
       gl.useProgram(lineP.p); additive();
       if (show) { hotA.fill(0); show.near.forEach(function (b, n) { hotA.set(show.pos, n * 6); hotA.set(b.pos, n * 6 + 3); });
         gl.bindBuffer(gl.ARRAY_BUFFER, hotB); gl.bufferSubData(gl.ARRAY_BUFFER, 0, hotA);
-        gl.uniform1f(lineP.u.uK, 0.22); attr(lineP, "aPos", hotB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, 8); }
+        gl.uniform1f(lineP.u.uK, 0.5); attr(lineP, "aPos", hotB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, 8); }
       gl.uniform1f(lineP.u.uK, 0.55 * tin * (sel ? 0.4 : 1)); attr(lineP, "aPos", trailB, 3); attr(lineP, "aA", alphaB, 1);
       for (k = 0; k < comets.length; k++) gl.drawArrays(gl.LINE_STRIP, k * K, K);
       gl.useProgram(pointP.p); drawCloud(stars); drawCloud(heads);
@@ -350,7 +356,7 @@
       });
       requestAnimationFrame(frame);
     }
-    root.classList.add("is-live");
+    root.classList.add("is-live"); document.documentElement.classList.add("uni-on"); window.scrollTo(0, 0);
     if (C[location.hash.slice(1)]) setPin(location.hash.slice(1)); else setDim();
     requestAnimationFrame(frame);
   }

@@ -170,8 +170,8 @@ record. The daily note is one module among others, not the centrepiece.
   plain list. Reports live in `data/reports/` (index.json plus one PDF each
   in `pdf/`, added by `tools/import_report.py`). Planned, not built: readers
   connect their own AI to the library through an MCP server and use these
-  documents as data (owner, 14 Dec 2026); the server does not exist yet and
-  the page says nothing about it until it does.
+  documents as data (owner, 14 Dec 2026); the page carries the line "Connect your AI" with
+  the server's address, but the server does not exist yet.
 - Markets Interview Prep (`interview-prep/`, 30 Oct 2026): for students
   preparing for IB, S&T and asset management interviews. A weekly "What you
   need to know this week" block (five to seven topics, figures only from the
