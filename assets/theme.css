@@ -398,26 +398,15 @@ html.js .nav__group:not(.is-open) .nav__links{visibility:hidden!important}
 @media (hover:none){.tools-map__touch{display:inline}}
 @media (max-width:899px){.tools-map.is-live{margin-top:0}.tools-map.is-live .tools-map__name{font-size:1.3125rem}.tools-map.is-live ol ol a{font-size:1.125rem}}
 
-/* Research Library: the reports as a map of light (assets/library-map.js), over the list it is drawn from. */
+/* The frame of a picture at the head of a page, with its link down to the rest (first the Research Library's map of light, now the universe below; other sections still use it). */
 .lib-map{position:relative;height:100vh;min-height:720px;max-height:1100px;margin:0 calc(50% - 50vw) 8px;overflow:hidden}
-.lib.has-map .page__head{position:relative;z-index:1;border-bottom:0;padding-bottom:0;pointer-events:none}
-.lib.has-map .lib-map{margin-top:-15.5rem}
 .lib-map__down{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:1;display:inline-flex;align-items:center;gap:.5em;padding:10px 14px;font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);text-decoration:none!important;transition:color .2s}
 .lib-map__down:hover,.lib-map__down:focus-visible{color:var(--ink)}
 .lib-map__down::after{content:"";width:7px;height:7px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg) translateY(-2px)}
 .lib-map[hidden]{display:none}
 .lib-map canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;-webkit-mask-image:linear-gradient(transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(transparent,#000 6%,#000 94%,transparent)}
-.lib-map__names{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none}
-.lib-map__name{position:absolute;white-space:nowrap;font-size:1.125rem;font-weight:300;line-height:1.2;color:var(--ink);transition:opacity .3s}
-.lib-map__name i{margin-left:.5em;font-style:normal;font-size:.75rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
-.lib-map__name.is-dim{opacity:.35}
-.lib-map__card{position:absolute;display:block;padding:10px 12px;margin:-10px -12px;border-radius:12px;color:var(--ink);text-decoration:none!important;opacity:0;pointer-events:none;transition:opacity .2s;background:radial-gradient(closest-side,rgba(0,0,0,.88) 60%,rgba(0,0,0,0))}
-.lib-map__card.is-on{opacity:1;pointer-events:auto}
-.lib-map__card b{display:block;font-weight:400;font-size:1.0625rem;line-height:1.25;letter-spacing:-.01em}
-.lib-map__card span{display:block;margin-top:6px;font-size:.8125rem;color:var(--ink-2)}
-.lib-map__card em{display:block;margin-top:8px;font-style:normal;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
 .lib-map.is-zoom,.lib-map.is-zoom *{touch-action:none}
-@media (max-width:899px){.lib-map{height:auto;min-height:0;max-height:none}.lib.has-map .lib-map{margin-top:8px}.lib.has-map .page__head{pointer-events:auto}.lib-map__down{position:static;transform:none;display:flex;justify-content:center}.lib-map__name{font-size:2rem}.lib-map__card b{font-size:1rem}}
+@media (max-width:899px){.lib-map{height:auto;min-height:0;max-height:none}.lib-map__down{position:static;transform:none;display:flex;justify-content:center}.lib-map__name{font-size:2rem}.lib-map__card b{font-size:1rem}}
 
 /* Daily close notes: the sessions as a ribbon of light (assets/notes-ribbon.js), over the archive it is drawn from. */
 .nr{position:relative;height:100vh;min-height:680px;max-height:1000px;margin:-13rem calc(50% - 50vw) 0;overflow:hidden;text-align:left}
@@ -1136,3 +1125,54 @@ html[lang="en"] .in-en{display:none}
 @media(max-width:1280px){.site-header .lang{display:none}}
 /* French: Search keeps only its glass at 1300px and below, so the full bar fits (English does so at 1100px) */
 @media(max-width:1300px){html[lang="fr"] .site-header .search-btn span{display:none}}
+
+/* Research Library: the universe (research/; owner-approved mock, 14 Dec 2026). assets/universe.js draws a black hole and
+   every document as a point of light on a canvas that fills the screen, the site's sky showing through; the names of the
+   regions, the note beside a point and the document's panel are text over it. Until the picture is running (.is-live), and
+   whenever the reader asks for it (.is-list), the page is its plain list of every document. */
+.uni__sky,.uni__names,.uni__ring,.uni__tip,.uni__foot,.uni__panel{display:none}
+.uni.is-live:not(.is-list){min-height:100svh}
+.uni.is-live:not(.is-list) .uni__sky{display:block;position:fixed;inset:0;width:100%;height:100%;cursor:grab;touch-action:none;z-index:0}
+.uni.is-live:not(.is-list) .uni__sky:active{cursor:grabbing}
+.uni.is-live:not(.is-list) .uni__list,.uni.is-live:not(.is-list)~.site-footer{display:none}
+.uni.is-live:not(.is-list) .wrap{position:relative;z-index:1;pointer-events:none}
+.uni.is-list .mf,.uni:not(.is-live) .mf{min-height:0}
+.uni__front{transition:opacity .45s}.uni.has-sel .uni__front,.uni.has-sel .uni__foot{opacity:0;pointer-events:none}
+.uni.is-live:not(.is-list) .uni__names{display:block;position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.uni__name{position:absolute;left:0;top:0;font:inherit;color:var(--ink);background:none;border:0;padding:6px 10px;cursor:pointer;pointer-events:auto;text-align:center;white-space:nowrap;text-shadow:0 0 10px #000,0 0 4px #000;transition:opacity .3s}
+.uni__name b{display:block;font-size:.9375rem;font-weight:700;letter-spacing:-.01em}.uni__name small{display:block;font-size:.75rem;color:var(--ink-2);margin-top:2px}
+.uni__name.is-off b,.uni__name.is-off small{color:var(--ink-3)}
+.uni__name:focus-visible{outline:1px solid var(--ink);outline-offset:2px}
+.uni.is-live:not(.is-list) .uni__foot{display:flex;position:fixed;left:0;right:0;bottom:30px;margin:0;z-index:2;justify-content:center;font-size:.9375rem;transition:opacity .4s;pointer-events:none}
+.uni__foot>*{pointer-events:auto}
+.uni.is-live:not(.is-list) .uni__ring{display:block;position:fixed;left:-11px;top:-11px;width:22px;height:22px;border:1px solid #fff;border-radius:50%;pointer-events:none;opacity:0;transition:opacity .2s;z-index:2}.uni__ring.is-on{opacity:.85!important}
+.uni.is-live:not(.is-list) .uni__tip{display:block;position:fixed;left:0;top:0;pointer-events:none;opacity:0;transition:opacity .16s;z-index:2}.uni__tip.is-on{opacity:1!important}
+.uni__tip div{position:absolute;left:22px;top:-11px;width:18rem;max-width:42vw;text-shadow:0 0 12px #000,0 0 5px #000,0 0 2px #000}.uni__tip.is-left div{left:auto;right:22px;text-align:right}
+.uni__tip b{display:block;font-size:1rem;font-weight:700;line-height:1.22;letter-spacing:-.015em;color:var(--ink)}
+.uni__tip em{display:block;font-style:normal;font-size:.8125rem;color:var(--ink-2);margin-top:5px}
+.uni.is-live:not(.is-list) .uni__panel{display:flex;position:fixed;right:0;top:0;bottom:0;width:min(34rem,100%);padding:40px 56px 40px 80px;flex-direction:column;justify-content:center;background:linear-gradient(90deg,rgba(0,0,0,0),rgba(0,0,0,.8) 32%,rgba(0,0,0,.92));opacity:0;visibility:hidden;transform:translateX(20px);transition:opacity .45s,transform .6s cubic-bezier(.22,1,.36,1),visibility 0s .6s;z-index:3}
+.uni.is-live.has-sel:not(.is-list) .uni__panel{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.uni__panel .k{font-size:.875rem;color:var(--ink-2);margin:0}
+.uni__panel h2{font-size:2rem;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:12px 0 0}
+.uni__panel .s{color:var(--ink-2);font-size:1.0625rem;line-height:1.55;margin:16px 0 0}.uni__panel .m{font-size:.875rem;color:var(--ink-3);margin:12px 0 0}
+.uni__panel .a{display:flex;gap:28px;align-items:center;margin:28px 0 0}
+.uni__panel h3{font-size:.875rem;font-weight:400;color:var(--ink-3);margin:44px 0 6px}
+.uni__panel ol{list-style:none;padding:0;margin:0}.uni__panel li{border-top:1px solid var(--rule)}
+.uni__panel li button{display:flex;gap:16px;width:100%;padding:12px 0;font:inherit;font-size:.9375rem;line-height:1.35;text-align:left;color:var(--ink-2);background:none;border:0;cursor:pointer}
+.uni__panel li button:hover,.uni__panel li button:focus-visible{color:var(--ink)}
+.uni__panel li span:first-child{flex:none;width:3.6rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.uni__list{max-width:1120px!important;padding-bottom:96px}
+.uni__list .lede{margin:28px auto 0;text-align:center}.uni__back{text-align:center;margin:20px 0 0}
+.uni__list section{margin-top:72px}
+.uni__list h2{font-size:2rem;letter-spacing:-.03em;margin:0 0 14px}.uni__list h2 span{font-size:.9375rem;font-weight:400;letter-spacing:0;color:var(--ink-3);margin-left:10px}
+.uni__list ol{list-style:none;padding:0;margin:0}
+.uni__list li{display:grid;grid-template-columns:7rem 1fr auto;gap:8px 24px;align-items:baseline;padding:13px 0;border-top:1px solid var(--rule);font-size:1rem;line-height:1.4}
+.uni__list li time,.uni__list li span{font-size:.875rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.uni__list li a{color:var(--ink);text-decoration:none}.uni__list li a:hover,.uni__list li a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:899px){
+  .uni.is-live:not(.is-list) .uni__panel{top:auto;left:0;width:100%;max-height:64svh;overflow:auto;justify-content:flex-start;padding:56px 24px 28px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.84) 48px,rgba(0,0,0,.95));transform:translateY(20px)}
+  .uni__panel h2{font-size:1.5rem}.uni__panel .s{font-size:1rem}.uni__panel h3{margin-top:28px}
+  .uni__name b{font-size:.8125rem}.uni__name small{font-size:.6875rem}
+  .uni__list li{grid-template-columns:1fr auto}.uni__list li a{grid-column:1/-1;grid-row:1}
+}
+@media (prefers-reduced-motion:reduce){.uni__front,.uni__foot,.uni__name,.uni__ring,.uni__tip,.uni.is-live:not(.is-list) .uni__panel{transition:none}}

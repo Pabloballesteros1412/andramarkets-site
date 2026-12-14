@@ -159,14 +159,19 @@ record. The daily note is one module among others, not the centrepiece.
   latest on top with an archive by date, shown only when its figure check
   passed and its session's close note is published; and a table of the dollar
   index, majors and key EM pairs with their moves, linked to the FX dashboard.
-- Research Library (`research/`, owner-approved 30 Oct 2026): the reports
-  that are not the daily note, weekly market reviews and research, never the
-  close notes (which keep their archive at `reports/`). Searchable and
-  filtered by topic, newest first. Each report is published as its PDF, as it
-  is, free to open and download (owner, 31 Oct 2026): the list links straight
-  to the PDF, with its title, summary, date, page count and size; there is no
-  web version of the text. Reports live in `data/reports/` (index.json plus
-  one PDF each in `pdf/`, added by `tools/import_report.py`).
+- Research Library (`research/`; a universe since 14 Dec 2026, owner-approved):
+  every document the site holds, each a point of light round a black hole:
+  the weekly market reviews and research (owner-approved 30 Oct 2026), every
+  filing read by the Filing Analyzer and every close note (which keep their
+  archive at `reports/`). Pressing a point shows what it is and opens it: a
+  report as its PDF, as it is, free to open and download (owner, 31 Oct
+  2026; there is no web version of the text), a filing in the Filing
+  Analyzer, a note on its page. The same documents are one press away as a
+  plain list. Reports live in `data/reports/` (index.json plus one PDF each
+  in `pdf/`, added by `tools/import_report.py`). Planned, not built: readers
+  connect their own AI to the library through an MCP server and use these
+  documents as data (owner, 14 Dec 2026); the server does not exist yet and
+  the page says nothing about it until it does.
 - Markets Interview Prep (`interview-prep/`, 30 Oct 2026): for students
   preparing for IB, S&T and asset management interviews. A weekly "What you
   need to know this week" block (five to seven topics, figures only from the
