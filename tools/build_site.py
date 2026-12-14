@@ -4142,7 +4142,7 @@ def lib_href(r):
     return f'pdf/{r["slug"]}.pdf'
 
 
-# The universe (owner-approved, 14 Dec 2026): the page is a black hole and, around it, every document the
+# The universe (owner-approved, 14 Dec 2026): the page is a spiral galaxy and, around it, every document the
 # site holds as a point of light: the library's reports, every filing the Filing Analyzer has read and every
 # close note. assets/universe.js draws it from research/universe.json (written by the build); the same documents sit
 # in the page as a plain list, for readers without the picture and for search engines.
@@ -4201,7 +4201,7 @@ def library_page(docs):
         f'<ol>{"".join(row(x) for x in docs if k in x["g"])}</ol></section>'
         for k, name, unit in UNI_GROUPS if count[k])
     body = f"""<main id="main" class="page chp uni" data-groups='{json.dumps([[k, name, unit] for k, name, unit in UNI_GROUPS])}'>
-  <canvas class="uni__sky" role="img" aria-label="The Research Library: a black hole and, around it, every document as a point of light. Every document is also in the list."></canvas>
+  <canvas class="uni__sky" role="img" aria-label="The Research Library: a spiral galaxy and, around it, every document as a point of light. Every document is also in the list."></canvas>
   <div class="uni__names"></div>
   <div class="uni__ring" aria-hidden="true"></div>
   <div class="uni__tip" aria-hidden="true"><div><b translate="no"></b><em></em></div></div>
@@ -4221,7 +4221,7 @@ def library_page(docs):
 </main>"""
     return shell(
         title="Research Library: Andra Markets",
-        desc="Every report, filing and close note from Andra Markets as a point of light around a black hole: "
+        desc="Every report, filing and close note from Andra Markets as a point of light around a galaxy: "
              "weekly market reviews and research as PDFs, the filings read by the Filing Analyzer and the daily notes.",
         body=body,
         home="../",
@@ -4411,6 +4411,14 @@ DATA_SOURCES = [
      "Simulators", "At most once a day, at deploy"),
     # The Crypto globe's pictures are CC BY 4.0, which asks for credit: given here since the Crypto
     # front no longer carries a source line (owner, 28 Nov 2026); Where it trades still credits them.
+    ("ESA/Hubble", "https://esahubble.org/images/heic0602a/",
+     "The galaxy in the middle of the Research Library: Hubble's mosaic of the Pinwheel Galaxy, M101, a photograph and not data. "
+     "Credit: European Space Agency and NASA; acknowledgement: K.D. Kuntz (GSFC), F. Bresolin (University of Hawaii), J. Trauger (JPL), "
+     "J. Mould (NOAO) and Y.-H. Chu (University of Illinois, Urbana), with CFHT and NOAO images. Used under "
+     '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; Andra Markets cropped it on the core, took out the '
+     "background and laid it on a turning disc.",
+     "Research Library",
+     "A photograph"),
     ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
      "The Earth's surface, clouds and city lights on the Crypto globe, Mars on the Tools front, Jupiter on the "
      'Markets front, the Moon on the Research front and Neptune on the Careers front, from NASA imagery, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',

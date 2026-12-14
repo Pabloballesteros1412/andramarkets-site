@@ -1,11 +1,15 @@
-/* Andra Markets: the Research Library as a universe (research/; owner-approved mock, 14 Dec 2026).
-   A black hole in the centre and, around it, every document the site holds as a point of light: the library's
+/* Andra Markets: the Research Library as a universe (research/; owner-approved mock, 14 Dec 2026; the centre a
+   galaxy, owner, 14 Dec 2026).
+   A spiral galaxy in the centre and, around it, every document the site holds as a point of light: the library's
    reports, the filings read by the Filing Analyzer and the close notes, gathered in nine regions (the six topics
    of the reports, company filings, fund holdings and daily notes). A document sits between the regions it belongs
    to; thin lines tie it to its nearest relatives; a few bodies orbit the whole, each with its trail. Drag to turn,
    wheel or pinch to come closer, press a point to read what it is and open it.
-   Drawn with WebGL and no library: the hole is one shader that bends each ray of sight round it through a thin
-   disc of hot matter; the points, the lines and the trails add their light on top, so the site's sky shows through.
+   Drawn with WebGL and no library. The galaxy is a photograph, not a drawing: Hubble's mosaic of the Pinwheel
+   Galaxy, M101 (assets/galaxy-m101.webp; credited in Data sources), laid on a disc that leans and turns very
+   slowly, with a few thousand stars placed where the photograph is bright, a little above and below the disc,
+   and a soft glow at the core, so it keeps its depth when seen from the side. The points, the lines and the
+   trails add their light on top, and the site's sky shows through.
    The documents come from research/universe.json (tools/build_site.py, universe_docs). Without WebGL the page
    keeps its plain list of every document, which is also one press away ("All documents as a list"). */
 (function () {
@@ -21,7 +25,7 @@
   var OPEN = { w: "Open the PDF", r: "Open the PDF", f: "Open in the Filing Analyzer", h: "Open in the Filing Analyzer", n: "Read the note" };
   var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-  fetch(site + "research/universe.json").then(function (r) { return r.json(); }).then(start).catch(function () { /* the list stays */ });
+  fetch(site + "research/universe.json").then(function (r) { return r.json(); }).then(start).catch(function (e) { if (window.console) console.error(e); /* the list stays */ });
 
   function start(D) {
     var N = D.length; if (N < 3) return;
@@ -75,53 +79,23 @@
     function buffer(data, dynamic) { var b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, data, dynamic ? gl.DYNAMIC_DRAW : gl.STATIC_DRAW); return b; }
     function attr(pg, name, buf, size) { var l = pg.a[name]; if (l === undefined || l < 0) return; gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, size, gl.FLOAT, false, 0, 0); }
 
-    // the black hole: each ray of sight bent by its gravity, through a thin disc of hot matter
-    var BH = 0.125, HSIZE = BH * 38;
-    var holeP = program(
-      "attribute vec2 a; uniform vec3 uR, uU; uniform mat4 uVP; uniform float uSize; varying vec3 vW; void main(){ vW = (uR * a.x + uU * a.y) * uSize; gl_Position = uVP * vec4(vW, 1.); }",
-      ["precision highp float; varying vec3 vW; uniform vec3 uCam; uniform float uS, uT, uIn; uniform mat3 uTilt;",
-        "float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }",
-        // value noise that closes on itself every `per` steps of y, so the disc has no seam where its angle wraps
-        "float pn(vec2 p, float per){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); float y0 = mod(i.y, per), y1 = mod(i.y + 1., per);",
-        "  return mix(mix(hash(vec2(i.x, y0)), hash(vec2(i.x + 1., y0)), f.x), mix(hash(vec2(i.x, y1)), hash(vec2(i.x + 1., y1)), f.x), f.y); }",
-        "float streak(float rr, float ang, float t){ float u = fract((ang + t * 2.2 / pow(rr, 1.5)) / 6.2831853);",
-        "  return .5 + .9 * pn(vec2(rr * 4.5, u * 34.), 34.) * (.4 + pn(vec2(rr * 1.3 + 7., u * 13.), 13.)); }",
-        "void main(){",
-        "  vec3 ro = uTilt * (uCam / uS), rd = uTilt * normalize(vW - uCam);",
-        "  float b = dot(ro, rd), c = dot(ro, ro) - 324.; float disc0 = b * b - c; if (disc0 < 0.) discard;",
-        "  vec3 p = ro + rd * (-b - sqrt(disc0)), v = rd; vec3 h = cross(p, v); float h2 = dot(h, h);",
-        "  vec3 col = vec3(0.); float a = 0., minR = 99.;",
-        // the matter turns faster the nearer it is, which would wind the pattern ever tighter: two copies, half a
-        // cycle apart, each fading out as it winds and back in unwound
-        "  float ph = fract(uT / 46.), w2 = abs(ph * 2. - 1.), t1 = ph * 46., t2 = fract(ph + .5) * 46.;",
-        "  for (int i = 0; i < 110; i++) {",
-        "    float r = length(p); minR = min(minR, r);",
-        "    if (r < 1.) { a = 1.; break; }",
-        "    float dt = clamp(r * .11, .03, .9);",
-        "    v += -1.5 * h2 * p / pow(r, 5.) * dt; vec3 q = p + v * dt;",
-        "    if (p.y * q.y < 0.) { float f = p.y / (p.y - q.y); vec3 x = mix(p, q, f); float rr = length(x.xz);",
-        "      if (rr > 2.5 && rr < 15.) { float ang = atan(x.z, x.x);",
-        "        float rings = .5 + .55 * pn(vec2(rr * 2.3, .5), 64.) + .3 * pn(vec2(rr * 6.1, 3.5), 64.);",
-        "        float st = mix(streak(rr, ang, t1), streak(rr, ang + 2.4, t2), w2);",
-        "        float I = pow(2.5 / rr, 1.75) * rings * st * smoothstep(2.5, 2.9, rr) * smoothstep(15., 7., rr);",
-        "        float dop = 1. + .38 * dot(normalize(vec3(-x.z, 0., x.x)), -v);",
-        "        I *= dop * dop * 4.4; vec3 dc = mix(vec3(1., .5, .2), vec3(1., .9, .72), clamp(I * .6, 0., 1.)) * I;",
-        "        float da = clamp(I * 1.2, 0., .9); col += (1. - a) * dc; a += (1. - a) * da; } }",
-        "    p = q; if (r > 18.5 && dot(p, v) > 0.) break; if (a > .98) break;",
-        "  }",
-        "  col += vec3(1., .8, .58) * (exp(-(minR - 1.5) * 2.3) * .3 * step(1., minR) + exp(-max(minR - 1.5, 0.) * .42) * .06);",
-        "  col = 1. - exp(-col * 1.5);",
-        "  float vis = max(a, max(col.r, max(col.g, col.b)));",
-        "  gl_FragColor = vec4(col * uIn, clamp(vis, 0., 1.) * uIn); }"].join("\n"));
-    // a point of light: a small hard core and a faint halo, never smaller than a couple of pixels; one behind the
-    // hole's shadow is not seen
+    // the galaxy: the photograph on a disc in space, solid where it is bright, and a soft glow at its core
+    var GSIZE = 3.7;
+    var galP = program(
+      "attribute vec2 a; uniform mat4 uVP, uM; uniform float uSize; varying vec2 vUv; void main(){ vUv = a + .5; gl_Position = uVP * uM * vec4(a.x * uSize, 0., a.y * uSize, 1.); }",
+      ["precision highp float; varying vec2 vUv; uniform sampler2D uTex; uniform float uIn;",
+        "void main(){ vec3 c = texture2D(uTex, vUv).rgb; c = pow(c, vec3(.95)) * 1.06; float l = max(c.r, max(c.g, c.b));",
+        "  float a = clamp(l * 1.7, 0., 1.) * .9; gl_FragColor = vec4(min(c, vec3(1.)) * uIn, a * uIn); }"].join("\n"));
+    var glowP = program(
+      "attribute vec2 a; uniform vec3 uR, uU; uniform mat4 uVP; uniform float uSize; varying vec2 vP; void main(){ vP = a * 2.; gl_Position = uVP * vec4((uR * a.x + uU * a.y) * uSize, 1.); }",
+      "precision highp float; varying vec2 vP; uniform float uK; void main(){ float d = length(vP); float g = exp(-d * d * 9.) * .55 + exp(-d * 3.2) * .16 * (1. - smoothstep(.6, 1., d)); gl_FragColor = vec4(vec3(1., .9, .76) * g * uK, 0.); }");
+    // a point of light: a small hard core and a faint halo, never smaller than a couple of pixels
     var pointP = program(
-      ["attribute vec3 aPos, aColor; attribute float aSize, aBright, aPhase, aDim; uniform mat4 uV, uP; uniform float uTime, uScale, uIn, uPR; varying vec3 vC; varying float vA, vS;",
-        "void main(){ vec4 mv = uV * vec4(aPos, 1.); float tw = .9 + .1 * sin(uTime * 1.6 + aPhase) * sin(uTime * .53 + aPhase * 1.9);",
+      ["attribute vec3 aPos, aColor; attribute float aSize, aBright, aPhase, aDim; uniform mat4 uV, uP, uM; uniform float uTime, uScale, uIn, uPR; varying vec3 vC; varying float vA, vS;",
+        "void main(){ vec4 mv = uV * uM * vec4(aPos, 1.); float tw = .9 + .1 * sin(uTime * 1.6 + aPhase) * sin(uTime * .53 + aPhase * 1.9);",
         "  float born = smoothstep(0., 1., uIn * 2.3 - aPhase * .2);",
-        "  vec3 o = (uV * vec4(0., 0., 0., 1.)).xyz, d = normalize(mv.xyz); float t = dot(o, d), hid = t < length(mv.xyz) ? smoothstep(.3, .44, length(o - d * t)) : 1.;",
         "  float s = aSize * uScale / -mv.z; gl_PointSize = max(s, 2.2 * uPR); vS = gl_PointSize / uPR;",
-        "  vA = aBright * tw * aDim * born * hid * min(1., s / (2.2 * uPR)); vC = aColor; gl_Position = uP * mv; }"].join("\n"),
+        "  vA = aBright * tw * aDim * born * min(1., s / (2.2 * uPR)); vC = aColor; gl_Position = uP * mv; }"].join("\n"),
       ["precision highp float; varying vec3 vC; varying float vA, vS;",
         "void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = length(p); if (d > 1.) discard; float px = d * vS * .5, cr = .75 + vS * .07;",
         "  float core = exp(-px * px / (cr * cr)) * 1.7, halo = exp(-d * 5.) * .3 * (1. - d);",
@@ -129,7 +103,7 @@
     var lineP = program(
       "attribute vec3 aPos; attribute float aA; uniform mat4 uVP; varying float vA; void main(){ vA = aA; gl_Position = uVP * vec4(aPos, 1.); }",
       "precision highp float; varying float vA; uniform float uK; void main(){ gl_FragColor = vec4(vec3(vA * uK), 0.); }");
-    if (!holeP || !pointP || !lineP) return;
+    if (!galP || !glowP || !pointP || !lineP) return;
 
     function cloud(list, dynamic) {
       var n = list.length, o = { n: n, pos: new Float32Array(n * 3), col: new Float32Array(n * 3), size: new Float32Array(n), bright: new Float32Array(n), phase: new Float32Array(n), dim: new Float32Array(n) };
@@ -143,16 +117,33 @@
     }
     var quad = buffer(new Float32Array([-0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5]));
 
-    // the hole's lean, and fine matter falling round it in the same plane
+    // the galaxy's lean and slow turn; its photograph, and stars of its own where the photograph is bright
     var cx = Math.cos(0.05), sx = Math.sin(0.05), cz = Math.cos(-0.12), sz = Math.sin(-0.12);
-    var TILT = [cz, -sz, 0, cx * sz, cx * cz, -sx, sx * sz, sx * cz, cx];   // rows of the lean = columns of its inverse
-    function lean(v) { return [TILT[0] * v[0] + TILT[1] * v[1] + TILT[2] * v[2], TILT[3] * v[0] + TILT[4] * v[1] + TILT[5] * v[2], TILT[6] * v[0] + TILT[7] * v[1] + TILT[8] * v[2]]; }
-    var WARM = [1, 0.9, 0.76], WHITE = [0.97, 0.98, 1], dustL = [];
-    for (var i = 0; i < 2600; i++) {
-      var rad = 0.6 + Math.pow(rnd(), 1.7), th = rnd() * 6.283 + rad * 3.2, band = 0.5 + 0.5 * Math.sin(rad * 46);
-      dustL.push({ pos: lean([Math.cos(th) * rad, gauss() * 0.012 * (1 + rad * 2), Math.sin(th) * rad]), size: 0.007 + rnd() * 0.008, bright: (0.1 + rnd() * 0.3) * (0.35 + band * 0.65) * (1.5 - rad), col: mixc(WARM, WHITE, Math.min(1, rad)) });
+    var LEAN = [cz, -sz, 0, cx * sz, cx * cz, -sx, sx * sz, sx * cz, cx], Mg = new Float32Array(16), ID = new Float32Array([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
+    function turn(a) {   // lean × a turn about the disc's own axis, column by column
+      var c = Math.cos(a), s = Math.sin(a), L = LEAN;
+      Mg.set([L[0] * c - L[2] * s, L[3] * c - L[5] * s, L[6] * c - L[8] * s, 0, L[1], L[4], L[7], 0, L[0] * s + L[2] * c, L[3] * s + L[5] * c, L[6] * s + L[8] * c, 0, 0, 0, 0, 1]);
     }
-    var dust = cloud(dustL), stars = cloud(R);
+    var WHITE = [0.97, 0.98, 1], galTex = null, galStars = null, galAt = 0;
+    var photo = new Image();
+    photo.onload = function () {
+      galTex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, galTex);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, photo);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      var S = 256, c2 = document.createElement("canvas"), list = [], px; c2.width = c2.height = S;
+      try { var x2 = c2.getContext("2d"); x2.drawImage(photo, 0, 0, S, S); px = x2.getImageData(0, 0, S, S).data; } catch (e) { px = null; }
+      for (var n = 0, tries = 0; px && n < 7000 && tries < 400000; tries++) {
+        var u = rnd(), v = rnd(), o = ((v * S | 0) * S + (u * S | 0)) * 4, r = px[o] / 255, g = px[o + 1] / 255, b = px[o + 2] / 255, l = Math.max(r, g, b);
+        if (rnd() > Math.pow(l, 1.25) * 1.4) continue;
+        var X = (u - 0.5) * GSIZE, Z = (v - 0.5) * GSIZE, rr = Math.sqrt(X * X + Z * Z), k = 0.55 / Math.max(l, 0.25);
+        list.push({ pos: [X, gauss() * (0.014 + 0.085 * Math.exp(-rr / 0.16)), Z], size: 0.004 + Math.pow(rnd(), 4) * 0.014, bright: 0.07 + Math.pow(rnd(), 2) * 0.3, col: [Math.min(1, r * k + 0.25), Math.min(1, g * k + 0.25), Math.min(1, b * k + 0.25)] }); n++;
+      }
+      if (list.length) galStars = cloud(list);
+      galAt = performance.now();
+    };
+    photo.src = site + "assets/galaxy-m101.webp";
+    var i, stars = cloud(R);
 
     // the web between related documents, and the lines of the one in hand
     var seen = {}, seg = [];
@@ -195,8 +186,8 @@
     });
     function setPin(k) { pin = C[k] ? k : ""; CL.forEach(function (c) { c.el.setAttribute("aria-pressed", pin === c.k ? "true" : "false"); }); setDim();
       try { history.replaceState(null, "", pin ? "#" + pin : location.pathname + location.search); } catch (e) { /* file: */ } }
-    var HOME = { th: 0.5, ph: 1.455, dist: 10.6, cx: 0.5, cy: 0.585 };
-    var st = { th: -0.4, ph: 1.15, dist: 17, tx: 0, ty: 0, tz: 0, cx: 0.5, cy: 0.56 }, go = { th: HOME.th, ph: HOME.ph, dist: HOME.dist, tx: 0, ty: 0, tz: 0, cx: HOME.cx, cy: HOME.cy };
+    var HOME = { th: 0.5, ph: 0.98, dist: 10.6, cx: 0.5, cy: 0.585 };   // from above enough to see the spiral
+    var st = { th: -0.4, ph: 0.7, dist: 17, tx: 0, ty: 0, tz: 0, cx: 0.5, cy: 0.56 }, go = { th: HOME.th, ph: HOME.ph, dist: HOME.dist, tx: 0, ty: 0, tz: 0, cx: HOME.cx, cy: HOME.cy };
     var FOV = 36 * Math.PI / 180, uScale = 1;
     function size() {
       W = window.innerWidth; H = window.innerHeight; var w = Math.round(W * PR), h = Math.round(H * PR);
@@ -233,7 +224,7 @@
           bt.type = "button"; bt.setAttribute("data-i", b.i); d.textContent = fmt(b.r.d, true); t.textContent = b.r.t; t.setAttribute("translate", "no"); bt.appendChild(d); bt.appendChild(t); li.appendChild(bt); ol.appendChild(li);
         });
         go.tx = p.pos[0] * 0.8; go.ty = p.pos[1] * 0.8; go.tz = p.pos[2] * 0.8; go.dist = W > 900 ? 7.2 : 9.5; go.cx = W > 900 ? 0.36 : 0.5; go.cy = W > 900 ? 0.52 : 0.3;
-        go.th = Math.atan2(p.pos[0], p.pos[2]) + 0.5; go.ph = 1.32;
+        go.th = Math.atan2(p.pos[0], p.pos[2]) + 0.5; go.ph = 1.05;
         while (go.th - st.th > Math.PI) go.th -= 2 * Math.PI; while (st.th - go.th > Math.PI) go.th += 2 * Math.PI;
       } else { go.ph = HOME.ph; go.dist = HOME.dist; go.cx = HOME.cx; go.cy = HOME.cy; go.tx = go.ty = go.tz = 0; }
       setDim();
@@ -313,17 +304,26 @@
       var tt = still ? 0 : t;
 
       gl.clear(gl.COLOR_BUFFER_BIT);
-      // dust and the web, under the hole
-      gl.useProgram(pointP.p); additive();
-      gl.uniformMatrix4fv(pointP.u.uV, false, Vm); gl.uniformMatrix4fv(pointP.u.uP, false, Pm); gl.uniform1f(pointP.u.uTime, tt); gl.uniform1f(pointP.u.uScale, uScale); gl.uniform1f(pointP.u.uIn, tin); gl.uniform1f(pointP.u.uPR, PR);
-      drawCloud(dust);
-      gl.useProgram(lineP.p); gl.uniformMatrix4fv(lineP.u.uVP, false, VPm);
+      // the web, under the galaxy
+      gl.useProgram(lineP.p); additive(); gl.uniformMatrix4fv(lineP.u.uVP, false, VPm);
       gl.uniform1f(lineP.u.uK, 0.15 * tin * (topic || sel ? 0.35 : 1)); attr(lineP, "aPos", webB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, webN);
-      // the hole: its shadow hides what is behind it
-      gl.useProgram(holeP.p); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
-      gl.uniformMatrix4fv(holeP.u.uVP, false, VPm); gl.uniform3fv(holeP.u.uR, rt); gl.uniform3fv(holeP.u.uU, upv); gl.uniform3fv(holeP.u.uCam, eye);
-      gl.uniform1f(holeP.u.uSize, HSIZE); gl.uniform1f(holeP.u.uS, BH); gl.uniform1f(holeP.u.uT, tt); gl.uniform1f(holeP.u.uIn, tin); gl.uniformMatrix3fv(holeP.u.uTilt, false, TILT);
-      attr(holeP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      // the galaxy: its photograph, the glow of its core (stronger from the side, where the disc thins), its stars
+      gl.useProgram(pointP.p);
+      gl.uniformMatrix4fv(pointP.u.uV, false, Vm); gl.uniformMatrix4fv(pointP.u.uP, false, Pm); gl.uniform1f(pointP.u.uTime, tt); gl.uniform1f(pointP.u.uScale, uScale); gl.uniform1f(pointP.u.uIn, tin); gl.uniform1f(pointP.u.uPR, PR);
+      if (galTex) {
+        var gin = Math.min(1, (now - galAt) / (still ? 1 : 1600)) * tin; gin = gin * gin * (3 - 2 * gin);
+        turn(still ? 0.6 : 0.6 + t * 0.006);
+        var face = Math.abs((eye[0] - st.tx) * Mg[4] + (eye[1] - st.ty) * Mg[5] + (eye[2] - st.tz) * Mg[6]) / st.dist;   // 1 seen from above, 0 from the side
+        gl.useProgram(galP.p); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+        gl.uniformMatrix4fv(galP.u.uVP, false, VPm); gl.uniformMatrix4fv(galP.u.uM, false, Mg); gl.uniform1f(galP.u.uSize, GSIZE); gl.uniform1f(galP.u.uIn, gin);
+        gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, galTex); gl.uniform1i(galP.u.uTex, 0);
+        attr(galP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        gl.useProgram(glowP.p); additive();
+        gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 1.5); gl.uniform1f(glowP.u.uK, gin * (0.6 - 0.48 * face));
+        attr(glowP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        if (galStars) { gl.useProgram(pointP.p); gl.uniformMatrix4fv(pointP.u.uM, false, Mg); gl.uniform1f(pointP.u.uIn, gin); drawCloud(galStars); gl.uniform1f(pointP.u.uIn, tin); }
+      }
+      gl.useProgram(pointP.p); gl.uniformMatrix4fv(pointP.u.uM, false, ID);
       // where every document is on the screen, and the one under the pointer
       R.forEach(function (p) { p.vis = project(p.pos, scr); p.sx = scr[0]; p.sy = scr[1]; });
       var best = (drag && moved > 5) || mx < 0 ? null : pick(mx, my, 18);

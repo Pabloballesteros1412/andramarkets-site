@@ -160,7 +160,7 @@ record. The daily note is one module among others, not the centrepiece.
   passed and its session's close note is published; and a table of the dollar
   index, majors and key EM pairs with their moves, linked to the FX dashboard.
 - Research Library (`research/`; a universe since 14 Dec 2026, owner-approved):
-  every document the site holds, each a point of light round a black hole:
+  every document the site holds, each a point of light round a galaxy:
   the weekly market reviews and research (owner-approved 30 Oct 2026), every
   filing read by the Filing Analyzer and every close note (which keep their
   archive at `reports/`). Pressing a point shows what it is and opens it: a
