@@ -1,6 +1,233 @@
 {
   "reports": [
     {
+      "slug": "2026-233-sterling-after-the-budget",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Sterling After the Budget: The Fiscal Premium Has Faded, the Dollar Problem Has Not",
+      "summary": "Sterling hit a 20-month low of 1.2848 against the dollar but gained 4.4% against the euro in 2026. The fiscal premium in gilts has faded; we see EUR/GBP as the cleaner trade on Thursday’s BoE decision.",
+      "tags": [
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-232-yen-at-162",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "162 and Counting: Tokyo’s Line in the Sand, and Why It Is Harder to Hold Now",
+      "summary": "USD/JPY touched 162 as a BoJ hike to 1.5% is all but priced. Tokyo spent ¥27.13trn in 2026; with speculators no longer short and a wider rate gap, an intervention near 163–164 would buy weeks, not a turn.",
+      "tags": [
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-231-netflix-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Netflix in 2026: A Better Business, a Cheaper Share",
+      "summary": "Netflix's Q3 margin reached 34.6% and it guides to $51.1bn of 2026 revenue, but the shares are down 36.6% this year: slower growth, ads behind plan, World Cup costs. About 20x earnings excluding the break fee.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-230-tesla-after-spacex",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Tesla Alone Again: What Is Left After the SpaceX Talks",
+      "summary": "Tesla fell 10.4% when the SpaceX talks ended on 7 Dec and is down 19.4% in 2026. Q3 operating margin was 2.6% and spending has doubled, yet the shares trade at about 211 times trailing adjusted earnings.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-229-amazon-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Amazon in 2026: The Cloud Pays, the Stake Glitters, the Cash Runs Out",
+      "summary": "AWS grew 39%, Amazon’s operating margin hit a record and its Anthropic stake is worth about $237bn, but 12-month FCF is −$42.4bn as capex reaches $77bn a quarter. Shares +9.7% in 2026; the best of the big AI spenders.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-228-meta-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Meta in 2026: Advertising Pays, Superintelligence Borrows",
+      "summary": "Meta’s ads grew 26% in Q3, but capex passed cash flow (FCF −$2.1bn) and it raised about $63bn in bonds, forward shares and convertible preferred. The shares are flat on the year. Hold until the 2027 capex figure.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-227-microsoft-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Microsoft in 2026: Azure Grows 48%, the Shares Fall 23%",
+      "summary": "Azure grew 48%, the backlog 73% to $677bn and free cash flow stayed at $18.6bn as capex doubled. The shares are 23.0% below their 4 Nov record, with OpenAI, about 11% of revenue, as the fear. 22x earnings.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-226-apple-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Apple in 2026: The Phone That Carried the Market",
+      "summary": "Apple is up 22.4% in 2026 against 2.0% for the S&P 500. FY26 revenue rose 15% to $478.8bn on an iPhone up 21% and China up 28%, with capex of only $9.0bn. At 37x earnings, the 45-46% margin guide is the risk.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-225-amd-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "AMD in 2026: Up 91% on the Year, 37% Below Its October Peak",
+      "summary": "AMD is up 90.7% in 2026 but 37% below its 6 Oct record. Data Center +97% to $8.5bn, Helios racks at OpenAI and Meta, a ~$17bn Q4 guide. Cash flow fell to $554m as inventory rose. Valuation and Q4.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-224-broadcom-after-the-quarter",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Broadcom After the Quarter: AI Revenue Up 245%, a $125 Billion Outlook and a Share Price Flat for the Year",
+      "summary": "Broadcom's revenue rose 97% and AI chip sales 245%, and it guided AI revenue to $26.0bn. The shares rose 2%, then 8.7%, yet stand +0.6% for 2026. Custom chips, VMware, guidance, the share move, ~20x run-rate.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-223-high-yield-loans",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Defaults by Another Name: High Yield and Leveraged Loans Into 2027",
+      "summary": "High-yield spreads hit a 2026 high of 380bp as stress moved from CCC to BB and B. Defaults run through exchanges, not bankruptcy; loans beat bonds as the Fed hikes. The spread covers losses, not a recession.",
+      "tags": [
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-222-ig-year-end",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "A Record Year, Paid For in Spread: US Investment Grade at Year-End",
+      "summary": "IG spreads are back at 99bp, the 2026 high, after record issuance led by the hyperscalers; AA paper widened most. Buyers stay for a 5.89% yield. We read Oracle’s quarter and the $1.9-2.4tn of 2027 supply.",
+      "tags": [
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-221-tips-breakevens",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Priced for Two Percent: What TIPS Say About Inflation the Fed Has Not Beaten Yet",
+      "summary": "The 5-year breakeven is 2.07%, the lowest of 2026, against CPI at 3.7% and a Fed path near 2.4% in CPI terms. Real yields of 2.6-3.2%, TIPS auctions, oil, the funds and why we prefer 5y TIPS.",
+      "tags": [
+        "rates",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-220-more-bills-same-premium",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "More Bills, Same Premium: Treasury Supply Into 2027",
+      "summary": "The deficit is up 28% and bills are 23.4% of the debt, the most since 2021, yet the ACM term premium is below January’s. December auctions were clean; coupon increases from February are the risk.",
+      "tags": [
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-219-anatomy-of-inflation",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Anatomy of 3.7%: What Is Driving US Inflation, and the Path Into 2027",
+      "summary": "US CPI is 3.7%: energy up 14% on the Iran war, core goods 0.7%, services 3.6%. Base effects take headline to about 2.8% by March, but core runs at a 3.6% three-month pace, so rate relief waits.",
+      "tags": [
+        "macro",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-218-the-shrinking-workforce",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Fewer Jobs, Fewer Workers: The US Labour Market After a Negative Payroll Print",
+      "summary": "US payrolls fell 6,000 in November yet unemployment dropped to 4.0% as 178,000 left the labour force. A low-hire, low-fire market short of workers, with real wages falling, gives a hiking Fed no reason to stop.",
+      "tags": [
+        "macro",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-217-buybacks-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "A Record Without the Giants: Buybacks and Dividends in 2026",
+      "summary": "S&P 500 buybacks hit a record $825bn in Jan–Sep without Alphabet and Meta, which bought nothing. Nvidia, Apple and banks filled the gap. The dividend yield is 1.09% vs 4.86% on the 10-year; 2027 buybacks likely lower.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-216-the-2027-targets",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Twelve Targets, No Bear: What Wall Street’s 2027 Outlooks Assume",
+      "summary": "Twelve 2027 S&P 500 targets average 8,496 (+21.6% from 6,984.58); all see gains. They agree on EPS near $423 but need a ~20x multiple against a forward P/E of 16.6. We place 2027 at 7,600–8,250.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-215-the-2026-scoreboard",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "The 2026 Scoreboard: Oil Up 39%, Bitcoin Down 48%, the S&P 500 Up 2%",
+      "summary": "To 14 Dec: S&P 500 +2.0%, equal weight +9.4%, Brent +39.3%, dollar +7.8%, Taiex +27.8%, gold −15.0%, Bitcoin −47.8%. The 2-year yield is up 125bp. Five dated turning points, from Warsh's nomination to Huang's exit.",
+      "tags": [
+        "equities",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-214-oracle-funded-to-2030",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Oracle Beats, Burns $24 Billion and Says It Is Funded to 2030",
+      "summary": "Oracle's revenue rose 38% to $22.1bn and cloud infrastructure 146%, but capex hit $30.8bn and free cash flow −$24.4bn. The backlog fell to $638bn. 'Fully funded' to 2030 rests on $110bn from customers and suppliers.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-213-hike-then-slide",
       "date": "2026-12-12",
       "type": "weekly",
