@@ -1,6 +1,50 @@
 {
   "reports": [
     {
+      "slug": "2026-231-netflix-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Netflix in 2026: A Better Business, a Cheaper Share",
+      "summary": "Netflix's Q3 margin reached 34.6% and it guides to $51.1bn of 2026 revenue, but the shares are down 36.6% this year: slower growth, ads behind plan, World Cup costs. About 20x earnings excluding the break fee.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-230-tesla-after-spacex",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Tesla Alone Again: What Is Left After the SpaceX Talks",
+      "summary": "Tesla fell 10.4% when the SpaceX talks ended on 7 Dec and is down 19.4% in 2026. Q3 operating margin was 2.6% and spending has doubled, yet the shares trade at about 211 times trailing adjusted earnings.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-229-amazon-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Amazon in 2026: The Cloud Pays, the Stake Glitters, the Cash Runs Out",
+      "summary": "AWS grew 39%, Amazon’s operating margin hit a record and its Anthropic stake is worth about $237bn, but 12-month FCF is −$42.4bn as capex reaches $77bn a quarter. Shares +9.7% in 2026; the best of the big AI spenders.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-228-meta-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Meta in 2026: Advertising Pays, Superintelligence Borrows",
+      "summary": "Meta’s ads grew 26% in Q3, but capex passed cash flow (FCF −$2.1bn) and it raised about $63bn in bonds, forward shares and convertible preferred. The shares are flat on the year. Hold until the 2027 capex figure.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-227-microsoft-in-2026",
       "date": "2026-12-15",
       "type": "research",
