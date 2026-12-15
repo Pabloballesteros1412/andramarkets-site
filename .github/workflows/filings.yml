@@ -98,6 +98,7 @@ jobs:
     uses: ./.github/workflows/pages.yml
     secrets:
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+      CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
     permissions:
       contents: read
       pages: write
