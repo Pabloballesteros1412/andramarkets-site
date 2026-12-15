@@ -3,7 +3,8 @@
    A spiral galaxy made of points of light, and the documents the site holds are its brighter stars: the library's
    reports, the filings read by the Filing Analyzer and the close notes, all together and in no sections (owner,
    14 Dec 2026: the reports form the galaxy, the points coloured, not divided by sections). The whole turns slowly and
-   its disc rises and falls in a long, slow wave. Drag to turn, wheel or pinch to come closer, press a star to read what it is and
+   its disc rises and falls in a long, slow wave. Drag to turn; wheel, pinch or double press to come closer to the place under the pointer, as near as among the
+   stars; right drag, shift drag, two fingers or the arrow keys to move through it; 0 to see the whole again; press a star to read what it is and
    open it; lines then tie it to its nearest documents.
    Drawn with WebGL and no library. Every point's place and colour is read from a photograph of a real galaxy (ESO's
    NGC 1232, never drawn itself): a place is likelier where the photograph is brighter than the rest of its ring, so
@@ -102,17 +103,18 @@
 
     // the galaxy's own points. aA: radius, angle, height. aB: size, brightness, phase. aC: colour
     var galP = program(
-      ["attribute vec4 aA; attribute vec3 aB, aC; uniform mat4 uV, uP; uniform mat3 uL; uniform float uT, uRot, uScale, uPR, uIn, uK, uGlow; varying float vA; varying vec3 vC;",
+      ["attribute vec4 aA; attribute vec3 aB, aC; uniform mat4 uV, uP; uniform mat3 uL; uniform float uT, uRot, uScale, uPR, uIn, uK, uGlow; varying float vA, vS; varying vec3 vC;",
         "void main(){ float r = aA.x, ph = aB.z * 6.2831853;",
         "  float th = aA.y + uRot + .022 * cos(uT * (.16 + aB.z * .14) + ph) / max(r, .3);",
         "  r += .014 * sin(uT * (.16 + aB.z * .14) + ph);",
         "  float wv = .07 * smoothstep(.3, 1.6, r) * sin(1.7 * r - .45 * uT);",   // a long slow wave through the disc
         "  vec4 mv = uV * vec4(uL * vec3(r * cos(th), aA.z + wv, r * sin(th)), 1.);",
         "  float born = smoothstep(0., 1., uIn * 2.6 - aA.x * .4 - aB.z * .3);",   // it lights from the centre outwards
-        "  float s = aB.x * uScale / -mv.z, m = 1.15 * uPR; gl_PointSize = max(s, m) * mix(1., 9., uGlow);",
-        "  vA = aB.y * uK * mix(1., .05, uGlow) * born * min(1., s * s / (m * m)) * (.84 + .16 * sin(uT * .55 + ph * 3.));",
+        "  float s = aB.x * uScale / -mv.z, m = 1.15 * uPR; s = s > 5. * uPR ? 5. * uPR * pow(s / (5. * uPR), .6) : s; gl_PointSize = min(max(s, m), 26. * uPR); vS = gl_PointSize / uPR;",
+        "  vA = aB.y * uK * born * min(1., s * s / (m * m)) * (mv.z > -.12 ? 0. : 1.) * (.84 + .16 * sin(uT * .55 + ph * 3.));",
         "  vC = aC; gl_Position = uP * mv; }"].join("\n"),
-      "precision highp float; varying float vA; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float a = smoothstep(1., .25, d) * vA; gl_FragColor = vec4(vC * a, 0.); }");
+      "precision highp float; varying float vA, vS; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float k = smoothstep(3., 9., vS);"
+      + " float a = mix(smoothstep(1., .25, d), (exp(-d * 9.) * 1.5 + exp(-d * 2.6) * .32) * (1. - d), k) * vA; gl_FragColor = vec4(mix(vC, vec3(1.), k * exp(-d * 14.) * .7) * a, 0.); }");
     var glowP = program(
       "attribute vec2 a; uniform vec3 uR, uU; uniform mat4 uVP; uniform float uSize; varying vec2 vP; void main(){ vP = a * 2.; gl_Position = uVP * vec4((uR * a.x + uU * a.y) * uSize, 1.); }",
       ["precision highp float; varying vec2 vP; uniform float uK;",
@@ -151,7 +153,7 @@
     var quad = buffer(new Float32Array([-0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5]));
 
     // the galaxy's points: thicker at the core, a few of them larger
-    var WHITE = [0.97, 0.98, 1], GN = window.innerWidth < 900 ? 60000 : 170000, gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
+    var WHITE = [0.97, 0.98, 1], GN = window.innerWidth < 900 ? 70000 : 230000, gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
     (function () {
       var at = sampler(4.2, 0, 0.98);
       var GH = 0;
@@ -159,7 +161,7 @@
         if (n >= GN - GH) { var hx = gauss() * 1.7, hy = gauss() * 1.1, hz = gauss() * 1.7; gA.set([Math.sqrt(hx * hx + hz * hz), Math.atan2(hz, hx), hy, 0], n * 4); gB.set([0.012 + rnd() * 0.012, 0.25 + rnd() * 0.4, rnd()], n * 3); gC.set(mixc([1, 0.9, 0.78], [0.8, 0.88, 1], rnd()), n * 3); continue; }
         var q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = rnd() < 0.012, near = Math.min(1, rn / 0.2);
         gA.set([r, Math.atan2(z, x), gauss() * (0.018 + 0.13 * Math.exp(-rn * 10)), 0], n * 4);
-        gB.set([big ? 0.017 + rnd() * 0.01 : 0.0075 + rnd() * 0.0045, (big ? 0.8 : 0.13 + rnd() * 0.17) * (0.8 + 0.2 * near), rnd()], n * 3); gC.set(q.col, n * 3);
+        gB.set([big ? 0.017 + rnd() * 0.01 : 0.0075 + rnd() * 0.0045, (big ? 0.8 : 0.115 + rnd() * 0.15) * (0.8 + 0.2 * near), rnd()], n * 3); gC.set(q.col, n * 3);
       }
     })();
     var gAB = buffer(gA), gBB = buffer(gB), gCB = buffer(gC);
@@ -172,7 +174,7 @@
     var webN = links.length, webA = new Float32Array(webN * 3), webB = buffer(webA, true), ones = new Float32Array(Math.max(webN, 8)); for (i = 0; i < ones.length; i++) ones[i] = 1;
     var onesB = buffer(ones), hotA = new Float32Array(24), hotB = buffer(hotA, true), docA = 0, docS = 0, swA = 0, swB = 0, swK = 0;
     function drift(t, dtm) {   // the documents turn with the galaxy; all of it stops while one is in hand
-      var idle = !drag && !sel && !hot && !still; docS += ((idle ? 0.03 : 0) - docS) * Math.min(1, dtm * 3); docA += docS * dtm;
+      var idle = !drag && !sel && !hot && !still && !keyN; docS += ((idle ? 0.03 * Math.max(0, Math.min(1, (go.dist - 2.5) / 4)) : 0) - docS) * Math.min(1, dtm * 3); docA += docS * dtm;
       var c = Math.cos(docA), s = Math.sin(docA), tw = still ? 0 : t, n, p, g;
       for (n = 0; n < R.length; n++) { p = R[n]; g = p.gp; var gr = Math.sqrt(g[0] * g[0] + g[2] * g[2]), wv = 0.07 * Math.min(1, Math.max(0, (gr - 0.3) / 1.3)); wv = wv * wv / 0.07 * (3 - 2 * wv / 0.07) * Math.sin(1.7 * gr - 0.45 * tw);
         p.w = lean([g[0] * c - g[2] * s, g[1] + wv + Math.sin(tw * p.f[1] + p.phase) * 0.015, g[0] * s + g[2] * c]); stars.pos.set(p.w, n * 3); }
@@ -184,7 +186,7 @@
     // ---- the page round the picture
     function $(s) { return root.querySelector(s); }
     var tip = $(".uni__tip"), ring = $(".uni__ring"), panel = $(".uni__panel"), namesEl = $(".uni__names");
-    var hot = null, sel = null, hover = "", pin = "", topic = "", mx = -99, my = -99, drag = null, moved = 0, W = 1, H = 1, fingers = {}, pinch = 0;
+    var hot = null, sel = null, hover = "", pin = "", topic = "", mx = -99, my = -99, drag = null, moved = 0, W = 1, H = 1, fingers = {}, pinch = 0, pmid = [0, 0], keys = {}, keyN = 0, saved = null, nav = false, labs = [], labT = 0;
     CL.forEach(function (c) {
       var e = document.createElement("button"); e.type = "button"; e.className = "uni__name"; e.setAttribute("aria-pressed", "false");
       var b = document.createElement("b"), s = document.createElement("small"); b.textContent = c.name; s.textContent = c.n + " " + c.unit; e.appendChild(b); e.appendChild(s);
@@ -202,7 +204,7 @@
       W = window.innerWidth; H = window.innerHeight; var w = Math.round(W * PR), h = Math.round(H * PR);
       if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
       gl.viewport(0, 0, w, h); uScale = h / (2 * Math.tan(FOV / 2));
-      HOME.dist = W < 900 ? 13.5 : 9.4; HOME.cy = W < 900 ? 0.5 : 0.585; if (!sel) { go.dist = HOME.dist; go.cy = HOME.cy; }
+      HOME.dist = W < 900 ? 13.5 : 9.4; HOME.cy = W < 900 ? 0.5 : 0.585; if (!sel) { if (!nav) go.dist = HOME.dist; go.cy = HOME.cy; }
     }
     window.addEventListener("resize", size); size();
     function fmt(d, short) { var p = d.split("-"); return +p[2] + " " + MON[+p[1] - 1] + (short ? "" : " " + p[0]); }
@@ -220,6 +222,7 @@
       CL.forEach(function (c) { c.el.classList.toggle("is-off", !!topic && topic !== c.k); });
     }
     function select(p) {
+      if (p && !sel) saved = { th: go.th, ph: go.ph, dist: go.dist, tx: go.tx, ty: go.ty, tz: go.tz };
       sel = p; root.classList.toggle("has-sel", !!p);
       if (p) {
         var r = p.r, a = panel.querySelector(".btn"), file = /\.pdf$/.test(r.u);
@@ -235,7 +238,7 @@
         go.tx = p.w[0] * 0.45; go.ty = p.w[1] * 0.45; go.tz = p.w[2] * 0.45; go.dist = W > 900 ? 9.6 : 12; go.cx = W > 900 ? 0.33 : 0.5; go.cy = W > 900 ? 0.52 : 0.3;
         go.th = Math.atan2(p.w[0], p.w[2]) + 0.5; go.ph = 0.8;
         while (go.th - st.th > Math.PI) go.th -= 2 * Math.PI; while (st.th - go.th > Math.PI) go.th += 2 * Math.PI;
-      } else { go.ph = HOME.ph; go.dist = HOME.dist; go.cx = HOME.cx; go.cy = HOME.cy; go.tx = go.ty = go.tz = 0; }
+      } else { var v = saved || { th: go.th, ph: HOME.ph, dist: HOME.dist, tx: 0, ty: 0, tz: 0 }; saved = null; go.th = v.th; go.ph = v.ph; go.dist = v.dist; go.tx = v.tx; go.ty = v.ty; go.tz = v.tz; go.cx = HOME.cx; go.cy = HOME.cy; }
       setDim();
     }
     panel.addEventListener("click", function (e) {
@@ -248,27 +251,57 @@
       R.forEach(function (p, i) { if (!p.vis || (stars.dim[i] <= 0.2 && p !== hot)) return; var dx = p.sx - x, dy = p.sy - y, d = dx * dx + dy * dy; if (d < bd) { bd = d; best = p; } });
       return best;
     }
+    // moving through the galaxy: closer and further about the place under the pointer, sideways, and back home
+    var NEAR = 0.55, FAR = 16, TF = Math.tan(FOV / 2);
+    function hold() { var r = Math.sqrt(go.tx * go.tx + go.tz * go.tz), m = RG * 1.15; if (r > m) { go.tx *= m / r; go.tz *= m / r; } go.ty = Math.max(-0.7, Math.min(0.7, go.ty)); }
+    function zoomAt(f, x, y) {
+      var nd = Math.max(NEAR, Math.min(FAR, go.dist * f)); f = nd / go.dist; if (sel) { go.dist = nd; return; }
+      if (f < 1) {   // towards the place under the pointer
+        var dx = (x - st.cx * W) / (H / 2) * TF * go.dist, dy = -(y - st.cy * H) / (H / 2) * TF * go.dist;
+        var P = [go.tx + rt[0] * dx + upv[0] * dy, go.ty + rt[1] * dx + upv[1] * dy, go.tz + rt[2] * dx + upv[2] * dy];
+        go.tx = P[0] + (go.tx - P[0]) * f; go.ty = P[1] + (go.ty - P[1]) * f; go.tz = P[2] + (go.tz - P[2]) * f;
+      } else if (go.dist < HOME.dist) {   // and away, back to the centre by the time the whole is in view
+        var k = Math.max(0, Math.min(1, (HOME.dist - nd) / (HOME.dist - go.dist))); go.tx *= k; go.ty *= k; go.tz *= k;
+      }
+      go.dist = nd; hold();
+    }
+    function pan(dx, dy) {   // by pixels of the screen
+      if (sel) return; var k = 2 * TF * go.dist / H;
+      go.tx -= (rt[0] * dx - upv[0] * dy) * k; go.ty -= (rt[1] * dx - upv[1] * dy) * k; go.tz -= (rt[2] * dx - upv[2] * dy) * k; hold();
+    }
+    function home() { if (sel) select(null); saved = null; go.th = HOME.th; go.ph = HOME.ph; go.dist = HOME.dist; go.tx = go.ty = go.tz = 0; }
+    canvas.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+    canvas.addEventListener("dblclick", function (e) { if (!hot && !sel) zoomAt(0.42, e.clientX, e.clientY); });
+    window.addEventListener("keydown", function (e) {
+      if (listed || sel || e.metaKey || e.ctrlKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test((e.target || {}).tagName || "")) return;
+      var k = e.key;
+      if (k === "+" || k === "=") zoomAt(0.75, st.cx * W, st.cy * H); else if (k === "-" || k === "_") zoomAt(1 / 0.75, st.cx * W, st.cy * H);
+      else if (k === "0" || k === "Home") home(); else if (/^Arrow/.test(k)) { keys[k] = 1; e.preventDefault(); }
+    });
+    window.addEventListener("keyup", function (e) { delete keys[e.key]; }); window.addEventListener("blur", function () { keys = {}; });
+    var homeB = $("[data-uni-home]"); if (homeB) homeB.addEventListener("click", home);
+    for (i = 0; i < 9; i++) { var le = document.createElement("span"); le.className = "uni__lab"; le.setAttribute("translate", "no"); namesEl.appendChild(le); labs.push({ el: le, p: null }); }
     canvas.addEventListener("pointerdown", function (e) {
       fingers[e.pointerId] = [e.clientX, e.clientY]; var ids = Object.keys(fingers);
-      if (ids.length === 2) { pinch = Math.hypot(fingers[ids[0]][0] - fingers[ids[1]][0], fingers[ids[0]][1] - fingers[ids[1]][1]) || 1; drag = null; moved = 99; return; }
-      drag = { x: e.clientX, y: e.clientY, th: go.th, ph: go.ph, touch: e.pointerType !== "mouse" }; moved = 0;
+      if (ids.length === 2) { pinch = Math.hypot(fingers[ids[0]][0] - fingers[ids[1]][0], fingers[ids[0]][1] - fingers[ids[1]][1]) || 1; pmid = [(fingers[ids[0]][0] + fingers[ids[1]][0]) / 2, (fingers[ids[0]][1] + fingers[ids[1]][1]) / 2]; drag = null; moved = 99; return; }
+      drag = { x: e.clientX, y: e.clientY, th: go.th, ph: go.ph, touch: e.pointerType !== "mouse", pan: e.button === 2 || e.button === 1 || e.shiftKey, lx: e.clientX, ly: e.clientY }; moved = 0; if (e.button === 1) e.preventDefault();
       try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* gone */ }
     });
     window.addEventListener("pointermove", function (e) {
       if (e.pointerType === "mouse") { mx = e.clientX; my = e.clientY; }
       if (fingers[e.pointerId]) fingers[e.pointerId] = [e.clientX, e.clientY];
       var ids = Object.keys(fingers);
-      if (ids.length === 2) { var d = Math.hypot(fingers[ids[0]][0] - fingers[ids[1]][0], fingers[ids[0]][1] - fingers[ids[1]][1]) || 1; go.dist = Math.max(3, Math.min(16, go.dist * pinch / d)); pinch = d; return; }
-      if (drag) { moved = Math.max(moved, Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y)); if (moved > 5) { go.th = drag.th - (e.clientX - drag.x) * 0.005; go.ph = Math.max(0.3, Math.min(2.8, drag.ph - (e.clientY - drag.y) * 0.004)); } }
+      if (ids.length === 2) { var d = Math.hypot(fingers[ids[0]][0] - fingers[ids[1]][0], fingers[ids[0]][1] - fingers[ids[1]][1]) || 1, mxy = [(fingers[ids[0]][0] + fingers[ids[1]][0]) / 2, (fingers[ids[0]][1] + fingers[ids[1]][1]) / 2]; pan(mxy[0] - pmid[0], mxy[1] - pmid[1]); zoomAt(pinch / d, mxy[0], mxy[1]); pinch = d; pmid = mxy; return; }
+      if (drag) { moved = Math.max(moved, Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y)); if (drag.pan) { pan(e.clientX - drag.lx, e.clientY - drag.ly); drag.lx = e.clientX; drag.ly = e.clientY; } else if (moved > 5) { go.th = drag.th - (e.clientX - drag.x) * 0.005; go.ph = Math.max(0.3, Math.min(2.8, drag.ph - (e.clientY - drag.y) * 0.004)); } }
     });
     function up(e) {
       delete fingers[e.pointerId];
-      if (drag && moved <= 5 && e.type === "pointerup") { var p = drag.touch ? pick(e.clientX, e.clientY, 28) : hot; if (p) select(p); else if (sel) select(null); }
+      if (drag && !drag.pan && moved <= 5 && e.type === "pointerup") { var p = drag.touch ? pick(e.clientX, e.clientY, 28) : hot; if (p) select(p); else if (sel) select(null); }
       drag = null;
     }
     window.addEventListener("pointerup", up); window.addEventListener("pointercancel", up);
     document.addEventListener("pointerleave", function () { mx = my = -99; });
-    canvas.addEventListener("wheel", function (e) { e.preventDefault(); go.dist = Math.max(3, Math.min(16, go.dist * Math.exp(e.deltaY * 0.0012))); }, { passive: false });
+    canvas.addEventListener("wheel", function (e) { e.preventDefault(); zoomAt(Math.exp(Math.max(-120, Math.min(120, e.deltaY * (e.deltaMode ? 30 : 1))) * 0.0016), e.clientX, e.clientY); }, { passive: false });
 
     var copy = $(".uni__copy");
     if (copy) copy.addEventListener("click", function () {
@@ -308,7 +341,10 @@
       if (listed) return;
       var t = (now - t0) / 1000, dtm = Math.min(0.05, Math.max(0, (now - last) / 1000)), tin = Math.min(1, t / (still ? 0.01 : 2.8)), k; last = now;
       for (k in st) st[k] += (go[k] - st[k]) * (still ? 1 : 1 - Math.exp(-dtm * (k === "dist" ? 2.4 : 3.6)));
-      swK += ((still || drag || sel ? 0 : 1) - swK) * Math.min(1, dtm * 1.5); swA = 0.07 * swK * Math.sin(t * 0.11); swB = 0.035 * swK * Math.sin(t * 0.16 + 1);
+      keyN = 0; if (!sel) { var kx = (keys.ArrowRight ? 1 : 0) - (keys.ArrowLeft ? 1 : 0), ky = (keys.ArrowUp ? 1 : 0) - (keys.ArrowDown ? 1 : 0);
+        if (kx || ky) { keyN = 1; var sp2 = go.dist * 0.7 * dtm; go.tx += (rt[0] * kx + rt[2] * ky) * sp2; go.tz += (rt[2] * kx - rt[0] * ky) * sp2; hold(); } }
+      var nv = !sel && (go.dist < HOME.dist * 0.85 || go.tx * go.tx + go.tz * go.tz > 0.04 || Math.abs(go.ph - HOME.ph) > 0.25); if (nv !== nav) { nav = nv; root.classList.toggle("is-nav", nav); if (homeB) homeB.hidden = !nav; }
+      swK += ((still || drag || sel ? 0 : Math.max(0, Math.min(1, (go.dist - 2.5) / 4))) - swK) * Math.min(1, dtm * 1.5); swA = 0.07 * swK * Math.sin(t * 0.11); swB = 0.035 * swK * Math.sin(t * 0.16 + 1);
       camera(); drift(t, dtm); 
       var tt = still ? 0 : t;
 
@@ -344,6 +380,16 @@
         tip.classList.add("is-on");
       } else tip.classList.remove("is-on");
       if (show && show.vis) { ring.style.transform = "translate(" + show.sx + "px," + show.sy + "px)"; ring.classList.add("is-on"); } else ring.classList.remove("is-on");
+      // close in, the nearest documents carry their titles
+      if (++labT % 8 === 0) {
+        var cand = [], used = [];
+        if (!sel && st.dist < 4.6) R.forEach(function (p) { if (p.vis && p !== hot && p.sx > 30 && p.sx < W - 200 && p.sy > 90 && p.sy < H - 110) { p.ed = (p.sx - W * 0.45) * (p.sx - W * 0.45) + (p.sy - H * 0.5) * (p.sy - H * 0.5) * 2.2 - p.size * 9e5; cand.push(p); } });
+        cand.sort(function (a, b) { return a.ed - b.ed; });
+        var keep = []; cand.some(function (p) { if (!keep.some(function (q) { return Math.abs(q.sx - p.sx) < 230 && Math.abs(q.sy - p.sy) < 26; })) keep.push(p); return keep.length >= labs.length; });
+        labs.forEach(function (l) { if (l.p && keep.indexOf(l.p) < 0) { l.p = null; l.el.classList.remove("is-on"); } else if (l.p) used.push(l.p); });
+        keep.forEach(function (p) { if (used.indexOf(p) >= 0) return; var l = labs.filter(function (x) { return !x.p; })[0]; if (l) { l.p = p; l.el.textContent = p.r.t; l.el.classList.add("is-on"); } });
+      }
+      labs.forEach(function (l) { if (l.p) { if (l.p === hot || !l.p.vis || l.p.sy > H - 100 || l.p.sy < 84 || l.p.sx < 24 || l.p.sx > W - 120) l.el.classList.remove("is-on"); else { l.el.classList.add("is-on"); l.el.style.transform = "translate(" + Math.round(l.p.sx + 12) + "px," + Math.round(l.p.sy - 9) + "px)"; } } });
       // the names of the regions: nearer ones brighter, and none on top of another
       CL.forEach(function (c) { c.on = project(c.w, scr); c.x = scr[0]; c.y = scr[1]; c.d = Math.sqrt(dist2(eye, c.w)); });
       for (var it = 0; it < 3; it++) for (var a = 0; a < CL.length; a++) for (var b = a + 1; b < CL.length; b++) {

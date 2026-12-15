@@ -4209,7 +4209,7 @@ def library_page(docs):
     <h1 class="page__title">Research Library</h1>
   </section></div>
   <p class="uni__conn"><span class="uni__cta">Connect your AI</span><span class="uni__url" translate="no">{MCP_ADDRESS}</span><button type="button" class="uni__copy">Copy</button></p>
-  <p class="uni__foot"><button type="button" data-uni-list aria-expanded="false" aria-controls="uni-list">All {len(docs)} documents as a list</button></p>
+  <p class="uni__foot"><button type="button" data-uni-home hidden>See the whole galaxy</button><button type="button" data-uni-list aria-expanded="false" aria-controls="uni-list">All {len(docs)} documents as a list</button></p>
   <aside class="uni__panel" aria-live="polite"><p class="k"></p><h2 translate="no"></h2><p class="s" translate="no"></p><p class="m"></p>
     <p class="a"><a class="btn" href="#"></a><button type="button" class="link" data-close>Back</button></p>
     <h3>Nearest documents</h3><ol></ol></aside>

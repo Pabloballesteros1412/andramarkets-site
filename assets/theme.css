@@ -1149,6 +1149,8 @@ html.uni-on{overflow:hidden}
 .uni__cta{font-size:1.25rem;font-weight:700;letter-spacing:-.025em;color:var(--ink-head)}
 .uni__copy{font:inherit;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--rule-strong);padding:0 0 2px;cursor:pointer}
 .uni.is-live:not(.is-list) .uni__foot{display:block;position:fixed;right:28px;bottom:36px;margin:0;z-index:2;font-size:.8125rem;transition:opacity .4s}
+.uni.is-nav .uni__front{opacity:0;pointer-events:none}.uni__foot button{text-shadow:0 0 8px #000,0 0 3px #000}.uni.is-nav .uni__foot button{color:var(--ink-2)}.uni__foot button+button{margin-left:22px}.uni__foot [hidden]{display:none}
+.uni__lab{position:absolute;left:0;top:0;max-width:15rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.75rem;font-weight:500;letter-spacing:-.005em;color:var(--ink-2);text-shadow:0 0 8px #000,0 0 3px #000;opacity:0;transition:opacity .35s}.uni__lab.is-on{opacity:1}
 .uni__foot button{font:inherit;color:var(--ink-3);background:none;border:0;padding:0;cursor:pointer}.uni__foot button:hover,.uni__foot button:focus-visible{color:var(--ink)}
 @media (max-width:899px){.uni.is-live:not(.is-list) .uni__conn{flex-wrap:wrap;gap:4px 16px;bottom:56px;padding:0 20px}.uni.is-live:not(.is-list) .uni__foot{right:0;left:0;bottom:22px;text-align:center}}
 .uni.is-live:not(.is-list) .uni__ring{display:block;position:fixed;left:-11px;top:-11px;width:22px;height:22px;border:1px solid #fff;border-radius:50%;pointer-events:none;opacity:0;transition:opacity .2s;z-index:2}.uni__ring.is-on{opacity:.85!important}
