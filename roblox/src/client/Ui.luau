@@ -131,6 +131,10 @@ function Ui.button(parent: Instance, s: string, style: ButtonStyle, onClick: () 
 	end
 	local b = Ui.new("TextButton", p)
 	Ui.new("UICorner", { CornerRadius = UDim.new(0, 4), Parent = b })
+	-- long words shrink to fit instead of spilling out of the button
+	b.TextScaled = true
+	Ui.new("UITextSizeConstraint", { MaxTextSize = p.TextSize, MinTextSize = 9, Parent = b })
+	Ui.pad(b, 6, 4)
 	if stroke then
 		Ui.stroke(b, stroke)
 	end

@@ -273,10 +273,12 @@ export type Pitch = { sym: string, side: string, conviction: number }
 
 -- The analyst's idea for one player on day d. Most ideas point at a real catalyst;
 -- conviction tells them apart.
-function Market:pitch(d: number, userId: number): Pitch
+-- `slot` tells apart several analysts' ideas the same day; `hit` is the analyst's
+-- hit rate (their skill), by default the config's.
+function Market:pitch(d: number, userId: number, slot: number?, hit: number?): Pitch
 	local cfg = self.cfg
-	local uid = math.abs(userId) % 2147483647
-	if uniform(d, uid, 4242) < cfg.ANALYST_HIT_RATE then
+	local uid = (math.abs(userId) + (slot or 0) * 7919) % 2147483647
+	if uniform(d, uid, 4242) < (hit or cfg.ANALYST_HIT_RATE) then
 		local cats = self:catalysts(d)
 		local c = cats[1 + math.floor(uniform(d, uid, 4243) * #cats)]
 		local strength = (math.abs(c.tilt) - cfg.CATALYST_MIN) / (cfg.CATALYST_MAX - cfg.CATALYST_MIN)

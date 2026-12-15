@@ -126,7 +126,7 @@ end
 -- right: the open panel
 local panel = Ui.new("Frame", {
 	BackgroundColor3 = Theme.GROUND,
-	BackgroundTransparency = 0.06,
+	BackgroundTransparency = 0.02,
 	BorderSizePixel = 0,
 	AnchorPoint = Vector2.new(1, 0),
 	Position = UDim2.new(1, -24, 0, 84),
@@ -277,23 +277,8 @@ panels.orders = {
 }
 
 panels.pitch = {
-	title = "Idea · ana_quant",
+	title = "Ideas",
 	render = function(s)
-		local p = s.pitch
-		if p.done then
-			Ui.text(body, "Next idea tomorrow", 15, Theme.FONT_MEDIUM, Theme.DIM, { LayoutOrder = 1 })
-			return
-		end
-		local head = Ui.new("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, 0, 0, 40), LayoutOrder = 1, Parent = body })
-		Ui.text(head, p.sym, 32, Theme.FONT_HEAVY, Theme.INK, { Size = UDim2.new(0.6, 0, 1, 0) })
-		Ui.text(head, if p.side == "long" then "Long" else "Short", 16, Theme.FONT_BOLD, Theme.INK, { Position = UDim2.fromScale(0.6, 0), Size = UDim2.new(0.4, 0, 1, 0), TextXAlignment = Enum.TextXAlignment.Right })
-		for _, m in s.market do
-			if m.sym == p.sym then
-				local _, _, r = Ui.row(body, "Today", "", 2)
-				Ui.move(r, m.c)
-			end
-		end
-		Ui.bar(body, "Conviction", p.conviction .. "/5", p.conviction / 5, 3)
 		local sizes = {}
 		for _, q in s.sizes do
 			table.insert(sizes, { text = q .. "%", style = if pitchSize == q then "chipOn" else "chip", onClick = function()
@@ -301,16 +286,37 @@ panels.pitch = {
 				panels.pitch.render(state)
 			end })
 		end
-		Ui.buttons(body, 4, sizes :: any, 26)
-		local verb = if p.side == "long" then "Buy " else "Short "
-		Ui.buttons(body, 5, {
-			{ text = verb .. pitchSize .. "%", style = sideColor(p.side), onClick = function()
-				act("pitch", { accept = true, pct = pitchSize })
-			end },
-			{ text = "Pass", style = "ghost", onClick = function()
-				act("pitch", { accept = false })
-			end },
-		})
+		Ui.buttons(body, 1, sizes :: any, 26)
+		if #s.ideas == 0 then
+			Ui.text(body, "No analysts. Hire one.", 15, Theme.FONT_MEDIUM, Theme.DIM, { LayoutOrder = 2 })
+		end
+		for i, p in s.ideas do
+			local o = i * 10
+			Ui.label(body, p.analyst, o)
+			if p.done then
+				Ui.text(body, "Next idea tomorrow", 14, Theme.FONT_MEDIUM, Theme.DIM, { LayoutOrder = o + 1 })
+			else
+				local head = Ui.new("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, 0, 0, 34), LayoutOrder = o + 1, Parent = body })
+				Ui.text(head, p.sym, 26, Theme.FONT_HEAVY, Theme.INK, { Size = UDim2.new(0.4, 0, 1, 0) })
+				Ui.text(head, if p.side == "long" then "Long" else "Short", 15, Theme.FONT_BOLD, Theme.INK, { Position = UDim2.fromScale(0.4, 0), Size = UDim2.new(0.3, 0, 1, 0) })
+				local chg = Ui.text(head, "", 15, Theme.FONT_BOLD, Theme.INK, { Position = UDim2.fromScale(0.7, 0), Size = UDim2.new(0.3, 0, 1, 0), TextXAlignment = Enum.TextXAlignment.Right })
+				for _, m in s.market do
+					if m.sym == p.sym then
+						Ui.move(chg, m.c)
+					end
+				end
+				Ui.bar(body, "Conviction", p.conviction .. "/5", p.conviction / 5, o + 2)
+				local verb = if p.side == "long" then "Buy " else "Short "
+				Ui.buttons(body, o + 3, {
+					{ text = verb .. pitchSize .. "%", style = sideColor(p.side), onClick = function()
+						act("pitch", { analyst = p.analyst, accept = true, pct = pitchSize })
+					end },
+					{ text = "Pass", style = "ghost", onClick = function()
+						act("pitch", { analyst = p.analyst, accept = false })
+					end },
+				}, 32)
+			end
+		end
 	end,
 }
 
@@ -328,7 +334,9 @@ panels.book = {
 		Ui.move(r, f.total)
 		Ui.row(body, "Worst drawdown", Format.share(f.maxDD, 1), 4)
 		Ui.row(body, "Gross · Net", Format.share(f.gross) .. " · " .. Format.share(f.net), 5)
+		Ui.row(body, "Gross limit", Format.share(f.grossLimit), 5)
 		Ui.row(body, "Cash", Format.money(f.cash), 6)
+		Ui.row(body, "Payroll", Format.money(f.payroll) .. " a day", 6)
 		Ui.label(body, "Positions", 7)
 		for i, p in f.pos do
 			local _, _, pr = Ui.row(body, p.sym .. (if p.qty > 0 then "  Long " else "  Short ") .. Format.share(math.abs(p.w), 1), "", 7 + i)
@@ -340,31 +348,100 @@ panels.book = {
 	end,
 }
 
+local bankPick = 1
+local offerPick: string? = nil
+
 panels.bank = {
 	title = "On the phone",
 	render = function(s)
-		local b = s.bank
-		Ui.text(body, b.name, 22, Theme.FONT_HEAVY, Theme.INK, { LayoutOrder = 1, Size = UDim2.new(1, 0, 0, 28) })
-		Ui.bar(body, "Relationship", s.fund.rel .. "/5", s.fund.rel / 5, 2)
-		Ui.label(body, "S&P 500 put spread", 3)
-		Ui.row(body, "Covers", Format.share(b.spread.cover) .. " of the fund", 4)
-		Ui.row(body, "Protects", Format.MINUS .. Format.share(1 - b.spread.upper) .. " to " .. Format.MINUS .. Format.share(1 - b.spread.lower), 5)
-		Ui.row(body, "Days", tostring(b.spread.days), 6)
-		Ui.row(body, "Price", string.format("%.2f%%", b.price * 100), 7)
-		Ui.buttons(body, 8, {
-			{ text = "Accept", style = "primary", onClick = function()
-				act("bank_accept", { product = "putspread" })
-			end },
-			{ text = if b.tried then "Done" else "Negotiate", style = "ghost", onClick = function()
-				act("bank_negotiate", {})
-			end },
-		})
-		Ui.label(body, "Cheaper borrow", 9)
-		Ui.row(body, "Days", tostring(b.borrow.days), 10)
-		Ui.row(body, "Cost", Format.money(b.borrow.cost), 11)
-		Ui.button(body, if s.fund.cheapBorrow then "Active" else "Accept", if s.fund.cheapBorrow then "ghost" else "primary", function()
-			act("bank_accept", { product = "borrow" })
-		end, { LayoutOrder = 12 })
+		local chips = {}
+		for i, bk in s.banks do
+			table.insert(chips, { text = bk.name, style = if i == bankPick then "chipOn" else "chip", onClick = function()
+				bankPick = i
+				offerPick = nil
+				panels.bank.render(state)
+			end })
+		end
+		Ui.buttons(body, 1, chips :: any, 26)
+		local bk = s.banks[bankPick]
+		Ui.bar(body, "Relationship", bk.rel .. "/5", bk.rel / 5, 2)
+		for i, o in bk.offers do
+			local ord = 10 + i * 10
+			local open = offerPick == o.id
+			local row = Ui.new("TextButton", {
+				Text = "",
+				BackgroundColor3 = if open then Theme.PANEL else Theme.GROUND,
+				BorderSizePixel = 0,
+				AutoButtonColor = true,
+				Size = UDim2.new(1, 0, 0, 32),
+				LayoutOrder = ord,
+				Parent = body,
+			})
+			Ui.new("UICorner", { CornerRadius = UDim.new(0, 4), Parent = row })
+			Ui.stroke(row, if open then Theme.INK else Theme.LINE)
+			Ui.text(row, o.name, 14, Theme.FONT_BOLD, Theme.INK, { Position = UDim2.fromOffset(10, 0), Size = UDim2.new(0.65, -10, 1, 0) })
+			Ui.text(row, o.price, 14, Theme.FONT_BOLD, Theme.INK, { Position = UDim2.fromScale(0.65, 0), Size = UDim2.new(0.35, -10, 1, 0), TextXAlignment = Enum.TextXAlignment.Right })
+			row.Activated:Connect(function()
+				offerPick = if open then nil else o.id
+				panels.bank.render(state)
+			end)
+			if open then
+				for j, r in o.rows do
+					Ui.row(body, r[1], r[2], ord + j, nil, 20)
+				end
+				if o.fair then
+					Ui.row(body, "Fair value", o.fair, ord + 6, nil, 20)
+				end
+				Ui.buttons(body, ord + 7, {
+					{ text = "Accept", style = "primary", onClick = function()
+						act("bank_accept", { bank = bankPick, product = o.id })
+					end },
+					{ text = if o.tried then "Done" else "Negotiate", style = "ghost", onClick = function()
+						act("bank_negotiate", { bank = bankPick, product = o.id })
+					end },
+				}, 32)
+			end
+		end
+	end,
+}
+
+panels.hiring = {
+	title = "Hiring",
+	render = function(s)
+		Ui.label(body, "Candidates", 1)
+		if #s.candidates == 0 then
+			Ui.text(body, "No one left today", 14, Theme.FONT_MEDIUM, Theme.DIM, { LayoutOrder = 2 })
+		end
+		for i, c in s.candidates do
+			local o = 10 + i * 10
+			local head = Ui.new("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, 0, 0, 24), LayoutOrder = o, Parent = body })
+			Ui.text(head, c.id, 16, Theme.FONT_BOLD, Theme.INK, { Size = UDim2.new(0.55, 0, 1, 0) })
+			Ui.text(head, c.role, 13, Theme.FONT_MEDIUM, Theme.DIM, { Position = UDim2.fromScale(0.55, 0), Size = UDim2.new(0.45, 0, 1, 0), TextXAlignment = Enum.TextXAlignment.Right })
+			if c.skill then
+				Ui.bar(body, "Skill", c.skill .. "/5", c.skill / 5, o + 1)
+			else
+				Ui.bar(body, "Skill", c.lo .. "\u{2013}" .. c.hi .. "/5", (c.lo + c.hi) / 10, o + 1)
+			end
+			Ui.row(body, "Asks", Format.money(c.salary) .. " a day", o + 2, nil, 20)
+			Ui.buttons(body, o + 3, {
+				{ text = if c.skill then "Interviewed" else "Interview", style = "ghost", onClick = function()
+					act("interview", { id = c.id })
+				end },
+				{ text = "Hire", style = "primary", onClick = function()
+					act("hire", { id = c.id })
+				end },
+			}, 30)
+		end
+		Ui.label(body, "Your team", 100)
+		for i, m in s.team do
+			local f = Ui.new("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, 0, 0, 26), LayoutOrder = 100 + i, Parent = body })
+			Ui.text(f, m.id, 14, Theme.FONT_BOLD, Theme.INK, { Size = UDim2.new(0.38, 0, 1, 0) })
+			Ui.text(f, m.role .. " " .. m.skill .. "/5", 12, Theme.FONT, Theme.DIM, { Position = UDim2.fromScale(0.38, 0), Size = UDim2.new(0.4, 0, 1, 0) })
+			Ui.button(f, "Let go", "chip", function()
+				act("fire", { id = m.id })
+			end, { Size = UDim2.new(0.22, 0, 0, 22), Position = UDim2.new(0.78, 0, 0, 2) })
+		end
+		Ui.row(body, "Payroll", Format.money(s.fund.payroll) .. " a day", 200)
 	end,
 }
 
@@ -446,7 +523,7 @@ local function open(id: string)
 	panel.Visible = true
 	local cam = workspace.CurrentCamera
 	local h = if cam then cam.ViewportSize.Y / scale.Scale else 860
-	panel.Size = UDim2.fromOffset(340, math.min(560, h - 84 - 40))
+	panel.Size = UDim2.fromOffset(340, math.min(720, h - 84 - 40))
 	render()
 end
 
@@ -596,9 +673,11 @@ StateEvent.OnClientEvent:Connect(function(s: any)
 	Ui.move(totalV, s.fund.total)
 	dayV.Text = s.d .. "  " .. hhmm(s.clock)
 	if bubble then
-		local p = s.pitch
-		bubble.Visible = not p.done
-		bubble.Text = p.sym .. " " .. p.side .. ", " .. pitchSize .. "%?"
+		local p = s.ideas[1]
+		bubble.Visible = p ~= nil and not p.done
+		if p then
+			bubble.Text = p.sym .. " " .. p.side .. ", " .. pitchSize .. "%?"
+		end
 	end
 	drawBook(s)
 	render()
@@ -635,9 +714,18 @@ ToastEvent.OnClientEvent:Connect(function(msg: any)
 	if last.worst then
 		Ui.row(card, "Worst", last.worst .. "  " .. Format.moneyMove(last.worstPnl), 5, Theme.DOWN)
 	end
+	if last.payroll and last.payroll > 0 then
+		Ui.row(card, "Payroll", Format.money(last.payroll), 6)
+	end
+	if last.stopped and #last.stopped > 0 then
+		Ui.row(card, "Risk cut", table.concat(last.stopped, ", "), 7)
+	end
+	if last.called and #last.called > 0 then
+		Ui.row(card, "Note called", table.concat(last.called, ", "), 8)
+	end
 	Ui.button(card, "Next day", "primary", function()
 		card.Visible = false
-	end, { LayoutOrder = 6 })
+	end, { LayoutOrder = 9 })
 	card.Visible = true
 	card.BackgroundTransparency = 1
 	TweenService:Create(card, TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), { BackgroundTransparency = 0.04 }):Play()

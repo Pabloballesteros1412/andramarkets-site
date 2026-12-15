@@ -11,6 +11,8 @@ local Config = require(Shared.Config)
 local Market = require(Shared.Market)
 local Fund = require(Shared.Fund)
 local Format = require(Shared.Format)
+local Pricing = require(Shared.Pricing)
+local Staff = require(Shared.Staff)
 local Floor = require(script.Parent.Floor)
 
 type FundState = Fund.FundState
@@ -94,6 +96,14 @@ local function bookCloses(f: FundState, upTo: number)
 	end
 	for d = f.lastDay + 1, upTo do
 		Fund.endOfDay(f, d, market:closes(d), market:closes(d - 1), Config)
+	end
+	local quotes = (f :: any).quotes
+	if quotes then
+		for key, q in quotes do
+			if q.d <= upTo then
+				quotes[key] = nil -- yesterday's prices are gone
+			end
+		end
 	end
 end
 
@@ -180,16 +190,111 @@ local function clockMinutes(k: number): number
 	return 9 * 60 + 30 + math.floor(k * 390 / Config.TICKS)
 end
 
-local function bankPrice(f: any, d: number): (number, boolean)
-	local q = f.quote
-	if type(q) ~= "table" or q.d ~= d then
-		return Config.PUT_SPREAD.price, false
+local function topLong(f: FundState, px: { [string]: number }): string?
+	local best, bestV = nil, 0
+	for sym, p in f.pos do
+		local v = p.qty * px[sym]
+		if v > bestV then
+			best, bestV = sym, v
+		end
 	end
-	return q.price, q.tried
+	return best
+end
+
+-- Today's quotes from bank number b, with anything negotiated today applied.
+local function offers(f: any, b: number, d: number, px: { [string]: number })
+	local list = Pricing.offers(Config, d, b, px, topLong(f, px))
+	for _, o in list do
+		local q = f.quotes[Config.BANKS[b] .. ":" .. o.id]
+		if q and q.d == d then
+			o.price = q.price
+			o.tried = q.tried
+		end
+	end
+	return list
+end
+
+local function priceText(o): string
+	if o.unit == "money" then
+		return Format.money(o.price)
+	elseif o.unit == "coupon" then
+		return string.format("%.2f%%/day", o.price * 100)
+	end
+	return string.format("%.2f%%", o.price * 100)
+end
+
+local function fairText(o): string
+	local fair = table.clone(o)
+	fair.price = o.fair
+	return priceText(fair)
+end
+
+local function detail(o): { { string } }
+	local P = Config.PRODUCTS
+	local M = Format.MINUS
+	if o.id == "putspread" then
+		return {
+			{ "Covers", Format.share(P.putspread.cover) .. " of the fund" },
+			{ "Protects", M .. Format.share(1 - P.putspread.upper) .. " to " .. M .. Format.share(1 - P.putspread.lower) },
+			{ "Days", tostring(P.putspread.days) },
+		}
+	elseif o.id == "put" then
+		return { { "Covers", "Your " .. o.u }, { "From", M .. Format.share(1 - P.put.strike) }, { "Days", tostring(P.put.days) } }
+	elseif o.id == "leverage" then
+		return { { "Gross limit", Format.share(P.leverage.gross) }, { "Days", tostring(P.leverage.days) } }
+	elseif o.id == "borrow" then
+		return { { "Borrow fee", Format.share(Config.BORROW_CHEAP_DAILY / Config.BORROW_DAILY) .. " of today's" }, { "Days", tostring(P.borrow.days) } }
+	elseif o.id == "note" then
+		return {
+			{ "Invest", Format.share(P.note.size) .. " of the fund" },
+			{ "Called", "At or above today's " .. o.u },
+			{ "Loses below", M .. Format.share(1 - P.note.barrier) },
+			{ "Days", tostring(P.note.days) },
+		}
+	end
+	return {}
+end
+
+local function resetHiring(f: any, d: number)
+	if f.hiring.d ~= d then
+		f.hiring = { d = d, interviewed = {}, hired = {} }
+	end
+end
+
+local function candidates(player: Player, f: any, d: number)
+	resetHiring(f, d)
+	local onTeam = {}
+	for _, m in f.staff do
+		onTeam[m.id] = true
+	end
+	local out = {}
+	for _, c in Staff.candidates(Config, d, player.UserId) do
+		if not onTeam[c.id] and not f.hiring.hired[c.id] then
+			table.insert(out, c)
+		end
+	end
+	return out
+end
+
+local function ideas(player: Player, f: any, d: number)
+	local out = {}
+	local taken = {}
+	for i, a in Staff.analysts(f.staff) do
+		-- each analyst brings a different name
+		local p = market:pitch(d, player.UserId, i, Staff.hitRate(Config, a.skill))
+		local try = 0
+		while taken[p.sym] and try < 20 do
+			try += 1
+			p = market:pitch(d, player.UserId, i + 100 * try, Staff.hitRate(Config, a.skill))
+		end
+		taken[p.sym] = true
+		table.insert(out, { analyst = a.id, sym = p.sym, side = p.side, conviction = p.conviction, done = f.ideasDone[a.id] == d })
+	end
+	return out
 end
 
 local function stateFor(player: Player, d: number, k: number, px: { [string]: number }, prev: { [string]: number })
-	local f = funds[player]
+	local f = funds[player] :: any
 	local nav = Fund.nav(f, px)
 	local unit = nav / f.units
 	local gross, net = Fund.exposure(f, px)
@@ -210,7 +315,7 @@ local function stateFor(player: Player, d: number, k: number, px: { [string]: nu
 	end)
 	local hedges = {}
 	for _, h in f.hedges do
-		table.insert(hedges, { name = "S&P 500 put spread", value = Fund.hedgeValue(h, px[h.u]), left = h.expires - d + 1 })
+		table.insert(hedges, { name = h.name or "Hedge", value = Fund.hedgeValue(h, px[h.u]), left = h.expires - d + 1 })
 	end
 	local lps = {}
 	for _, lp in Config.LPS do
@@ -220,9 +325,39 @@ local function stateFor(player: Player, d: number, k: number, px: { [string]: nu
 	for _, t in Config.TICKERS do
 		table.insert(mk, { sym = t.sym, name = t.name, p = px[t.sym], c = px[t.sym] / prev[t.sym] - 1 })
 	end
-	local pitch = market:pitch(d, player.UserId)
+	local quant = Staff.best(f.staff, "quant") > 0
+	local banks = {}
+	for b, name in Config.BANKS do
+		local list = {}
+		for _, o in offers(f, b, d, px) do
+			table.insert(list, {
+				id = o.id,
+				name = o.name,
+				price = priceText(o),
+				fair = if quant then fairText(o) else nil,
+				tried = o.tried == true,
+				rows = detail(o),
+			})
+		end
+		table.insert(banks, { name = name, rel = f.bankRel[name] or 2, offers = list })
+	end
+	local team = {}
+	for _, m in f.staff do
+		table.insert(team, { id = m.id, role = Config.ROLES[m.role].name, skill = m.skill, pay = m.pay or Staff.salary(Config, m.skill) })
+	end
+	local cands = {}
+	for _, c in candidates(player, f, d) do
+		local seen = f.hiring.interviewed[c.id] == true
+		table.insert(cands, {
+			id = c.id,
+			role = Config.ROLES[c.role].name,
+			lo = c.lo,
+			hi = c.hi,
+			skill = if seen then c.skill else nil,
+			salary = c.salary,
+		})
+	end
 	local tier, nextAum = Fund.tier(Config, nav)
-	local price, tried = bankPrice(f, d)
 	return {
 		d = d,
 		k = k,
@@ -239,17 +374,20 @@ local function stateFor(player: Player, d: number, k: number, px: { [string]: nu
 			nextAum = nextAum,
 			gross = gross / nav,
 			net = net / nav,
+			grossLimit = Fund.maxGross(f, d, Config),
 			pos = pos,
 			hedges = hedges,
 			maxDD = f.maxDD,
 			days = f.days,
 			cheapBorrow = d <= f.cheapBorrowUntil,
-			rel = f.bankRel,
+			payroll = Staff.payroll(Config, f.staff),
 			last = f.lastClose,
 		},
-		pitch = { sym = pitch.sym, side = pitch.side, conviction = pitch.conviction, done = f.pitchDay == d },
+		ideas = ideas(player, f, d),
 		lps = lps,
-		bank = { name = Config.BANKS[1], price = price, fair = Config.PUT_SPREAD.fair, tried = tried, spread = Config.PUT_SPREAD, borrow = Config.CHEAP_BORROW },
+		banks = banks,
+		team = team,
+		candidates = cands,
 		sizes = Config.SIZES,
 	}
 end
@@ -270,14 +408,11 @@ local function onPlayer(player: Player)
 		return funds_store:GetAsync("u" .. player.UserId)
 	end)
 	local f: FundState
-	if type(saved) == "table" and saved.v == 1 then
-		f = saved
-		f.raised = f.raised or {}
-		f.hedges = f.hedges or {}
-		f.hist = f.hist or {}
+	if type(saved) == "table" and (saved.v == 1 or saved.v == 2) then
+		f = Fund.migrate(saved, Config)
 		bookCloses(f, d - 1)
 	else
-		f = Fund.new(Config.START_AUM, d)
+		f = Fund.migrate(Fund.new(Config.START_AUM, d), Config)
 	end
 	local ls = Instance.new("Folder")
 	ls.Name = "leaderstats"
@@ -317,7 +452,11 @@ for _, s in Config.SIZES do
 	VALID_SIZE[s] = true
 end
 
-local handlers: { [string]: (Player, FundState, any) -> (boolean, string) } = {}
+local handlers: { [string]: (Player, any, any) -> (boolean, string) } = {}
+
+local function tradeOpts(f: any)
+	return { commission = Staff.commission(Config, f.staff), maxGross = Fund.maxGross(f, current.d, Config) }
+end
 
 handlers.order = function(_player, f, a)
 	if type(a.sym) ~= "string" or not NAMES[a.sym] then
@@ -329,77 +468,165 @@ handlers.order = function(_player, f, a)
 	if not VALID_SIZE[a.pct] then
 		return false, "Pick a size"
 	end
-	return Fund.order(f, a.sym, a.side, a.pct, current.px, Config)
+	return Fund.order(f, a.sym, a.side, a.pct, current.px, Config, tradeOpts(f))
 end
 
 handlers.close = function(_player, f, a)
 	if type(a.sym) ~= "string" then
 		return false, "No position"
 	end
-	return Fund.closePosition(f, a.sym, current.px, Config)
+	return Fund.closePosition(f, a.sym, current.px, Config, Staff.commission(Config, f.staff))
 end
 
 handlers.pitch = function(player, f, a)
-	if f.pitchDay == current.d then
-		return false, "Next idea tomorrow"
+	for _, idea in ideas(player, f, current.d) do
+		if idea.analyst == a.analyst then
+			if idea.done then
+				return false, "Next idea tomorrow"
+			end
+			f.ideasDone[idea.analyst] = current.d
+			if not a.accept then
+				return true, "Passed"
+			end
+			local pct = if VALID_SIZE[a.pct] then a.pct else 3
+			return Fund.order(f, idea.sym, if idea.side == "long" then "buy" else "short", pct, current.px, Config, tradeOpts(f))
+		end
 	end
-	f.pitchDay = current.d
-	if not a.accept then
-		return true, "Passed"
-	end
-	local idea = market:pitch(current.d, player.UserId)
-	local pct = if VALID_SIZE[a.pct] then a.pct else 3
-	return Fund.order(f, idea.sym, if idea.side == "long" then "buy" else "short", pct, current.px, Config)
+	return false, "No such analyst"
 end
 
-handlers.bank_negotiate = function(_player, f, _a)
-	local price, tried = bankPrice(f, current.d)
-	if tried then
+local function findOffer(f: any, a: any)
+	local b = tonumber(a.bank)
+	if not b or not Config.BANKS[b] then
+		return nil, nil
+	end
+	for _, o in offers(f, b, current.d, current.px) do
+		if o.id == a.product then
+			return o, b
+		end
+	end
+	return nil, b
+end
+
+handlers.bank_negotiate = function(_player, f, a)
+	local o, b = findOffer(f, a)
+	if not o or not b then
+		return false, "Not on offer"
+	end
+	local bank = Config.BANKS[b]
+	local key = bank .. ":" .. o.id
+	if o.tried then
 		return false, "They won't move again today"
 	end
-	local fair = Config.PUT_SPREAD.fair
-	if math.random() < 0.25 + 0.1 * f.bankRel then
-		local better = fair + (price - fair) * 0.4
-		f.quote = { d = current.d, price = better, tried = true }
-		return true, string.format("New price %.2f%%", better * 100)
+	local rel = f.bankRel[bank] or 2
+	local chance = 0.25 + 0.1 * rel + Config.QUANT_NEGOTIATE * Staff.best(f.staff, "quant")
+	if math.random() < chance then
+		local better = if o.unit == "coupon" then o.fair - (o.fair - o.price) * 0.4 else o.fair + (o.price - o.fair) * 0.4
+		f.quotes[key] = { d = current.d, price = better, tried = true }
+		o.price = better
+		return true, "New price " .. priceText(o)
 	end
-	f.quote = { d = current.d, price = price, tried = true }
-	f.bankRel = math.max(0, f.bankRel - 1)
+	f.quotes[key] = { d = current.d, price = o.price, tried = true }
+	f.bankRel[bank] = math.max(0, rel - 1)
 	return false, "No. And they noticed."
 end
 
 handlers.bank_accept = function(_player, f, a)
-	local nav = Fund.nav(f, current.px)
-	if a.product == "putspread" then
-		if #f.hedges >= 3 then
-			return false, "Three hedges is the limit"
+	local o, b = findOffer(f, a)
+	if not o or not b then
+		return false, "Not on offer"
+	end
+	local bank = Config.BANKS[b]
+	local P = Config.PRODUCTS
+	local d, px = current.d, current.px
+	local nav = Fund.nav(f, px)
+	if (o.id == "putspread" or o.id == "put" or o.id == "note") and #f.hedges >= Config.MAX_PRODUCTS then
+		return false, "Four products is the limit"
+	end
+	if o.id == "putspread" then
+		local s0 = px[o.u]
+		local notional = nav * P.putspread.cover
+		Fund.addHedge(f, { kind = "putspread", name = o.name, u = o.u, notional = notional, s0 = s0, k1 = s0 * P.putspread.upper, k2 = s0 * P.putspread.lower, expires = d + P.putspread.days - 1 }, notional * o.price)
+	elseif o.id == "put" then
+		local p = f.pos[o.u]
+		if not p or p.qty <= 0 then
+			return false, "No long to protect"
 		end
-		local ps = Config.PUT_SPREAD
-		local price = bankPrice(f, current.d)
-		local s0 = current.px[Config.INDEX]
-		local notional = nav * ps.cover
-		Fund.addHedge(f, {
-			kind = "putspread",
-			u = Config.INDEX,
-			notional = notional,
-			s0 = s0,
-			k1 = s0 * ps.upper,
-			k2 = s0 * ps.lower,
-			expires = current.d + ps.days - 1,
-		}, notional * price)
-		f.bankRel = math.min(5, f.bankRel + 1)
-		return true, "Hedged"
-	elseif a.product == "borrow" then
-		local b = Config.CHEAP_BORROW
-		if current.d <= f.cheapBorrowUntil then
+		local s0 = px[o.u]
+		local notional = p.qty * s0
+		Fund.addHedge(f, { kind = "put", name = o.name, u = o.u, notional = notional, s0 = s0, k1 = s0 * P.put.strike, k2 = 0, expires = d + P.put.days - 1 }, notional * o.price)
+	elseif o.id == "leverage" then
+		if d <= f.leverageUntil then
 			return false, "You already have it"
 		end
-		f.cash -= b.cost
-		f.cheapBorrowUntil = current.d + b.days - 1
-		f.bankRel = math.min(5, f.bankRel + 1)
-		return true, "Borrow is cheaper"
+		f.cash -= nav * o.price
+		f.leverageUntil = d + P.leverage.days - 1
+	elseif o.id == "borrow" then
+		if d <= f.cheapBorrowUntil then
+			return false, "You already have it"
+		end
+		f.cash -= o.price
+		f.cheapBorrowUntil = d + P.borrow.days - 1
+	elseif o.id == "note" then
+		local s0 = px[o.u]
+		local notional = nav * P.note.size
+		if f.cash < notional then
+			return false, "Not enough cash"
+		end
+		Fund.addHedge(f, { kind = "note", name = o.name, u = o.u, notional = notional, s0 = s0, barrier = s0 * P.note.barrier, coupon = o.price, start = d, expires = d + P.note.days - 1 }, notional)
+	else
+		return false, "Unknown product"
 	end
-	return false, "Unknown product"
+	f.bankRel[bank] = math.min(5, (f.bankRel[bank] or 2) + 1)
+	return true, "Done with " .. bank
+end
+
+handlers.interview = function(player, f, a)
+	for _, c in candidates(player, f, current.d) do
+		if c.id == a.id then
+			f.hiring.interviewed[c.id] = true
+			return true, c.id .. " is a " .. c.skill .. "/5"
+		end
+	end
+	return false, "Gone"
+end
+
+handlers.hire = function(player, f, a)
+	for _, c in candidates(player, f, current.d) do
+		if c.id == a.id then
+			local role = Config.ROLES[c.role]
+			local note = ""
+			if Staff.count(f.staff, c.role) >= role.max then
+				if role.max > 1 then
+					return false, "No seat for another " .. string.lower(role.name)
+				end
+				-- one seat: the newcomer replaces the incumbent, who gets severance
+				for i, m in f.staff do
+					if m.role == c.role then
+						f.cash -= (m.pay or Staff.salary(Config, m.skill)) * Config.SEVERANCE_DAYS
+						note = ", " .. m.id .. " leaves"
+						table.remove(f.staff, i)
+						break
+					end
+				end
+			end
+			table.insert(f.staff, { id = c.id, role = c.role, skill = c.skill, pay = c.salary })
+			f.hiring.hired[c.id] = true
+			return true, "Hired " .. c.id .. note
+		end
+	end
+	return false, "Gone"
+end
+
+handlers.fire = function(_player, f, a)
+	for i, m in f.staff do
+		if m.id == a.id then
+			f.cash -= (m.pay or Staff.salary(Config, m.skill)) * Config.SEVERANCE_DAYS
+			table.remove(f.staff, i)
+			return true, m.id .. " leaves"
+		end
+	end
+	return false, "Not on the team"
 end
 
 handlers.lp_pitch = function(_player, f, a)

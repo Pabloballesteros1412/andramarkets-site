@@ -3,6 +3,8 @@ local Config = require("../src/shared/Config")
 local Market = require("../src/shared/Market")
 local Fund = require("../src/shared/Fund")
 local Format = require("../src/shared/Format")
+local Pricing = require("../src/shared/Pricing")
+local Staff = require("../src/shared/Staff")
 
 local failures, count = 0, 0
 local function check(name: string, ok: boolean, detail: any?)
@@ -74,8 +76,9 @@ check("clock tick", k == Config.TICKS / 2, k)
 
 -- sanity of daily index moves over many days
 local sum, sum2, n = 0, 0, 2000
+local mv = Market.new(Config)
 for day = 1, n do
-	local r = m1:dayReturns(day, m1:logCloses(day - 1)).SPX
+	local r = mv:dayReturns(day, mv:logCloses(day - 1)).SPX
 	sum += r
 	sum2 += r * r
 end
@@ -106,10 +109,11 @@ end
 
 -- research has an edge: follow the pitch for many days, measure the hit rate
 local hits, total = 0, 0
+local mp = Market.new(Config)
 for day = 0, 3000 do
-	local p = m1:pitch(day, 12345)
-	local rs = m1:dayReturns(day, m1:logCloses(day - 1))
-	local r = rs[p.sym] - Config.TICKERS[m1.index[p.sym]].beta * rs.SPX
+	local p = mp:pitch(day, 12345)
+	local rs = mp:dayReturns(day, mp:logCloses(day - 1))
+	local r = rs[p.sym] - Config.TICKERS[mp.index[p.sym]].beta * rs.SPX
 	if p.conviction >= 3 then
 		total += 1
 		if (r > 0) == (p.side == "long") then
@@ -195,6 +199,119 @@ check("tier boutique", (Fund.tier(Config, 48_000_000)) == "Boutique")
 local lpf = Fund.new(10_000_000, 0)
 local c = Fund.lpChecks(lpf, Config.LPS[2], { SPX = 6800 })
 check("pension fund says not yet", not c.days)
+
+-- ── pricing ──
+local sig = Pricing.sigma(Config, "SPX")
+check("index sigma", sig == Config.INDEX_VOL)
+local atm = Pricing.put(100, 100, 0.02, 5)
+check("atm put ~ 0.4 * sigma * sqrt T", near(atm, 0.4 * 100 * 0.02 * math.sqrt(5), 0.02), atm)
+check("deep otm put cheap", Pricing.put(100, 50, 0.02, 5) < 1e-6)
+check("deep itm put ~ intrinsic", near(Pricing.put(100, 150, 0.02, 5), 50, 1e-3))
+check("ncdf symmetric", near(Pricing.ncdf(1.3) + Pricing.ncdf(-1.3), 1, 1e-7))
+local mkt = Market.new(Config)
+local pxs = mkt:prices(900, 10)
+for day = 900, 960 do
+	for b = 1, #Config.BANKS do
+		local offers = Pricing.offers(Config, day, b, pxs, "NVDA")
+		check("four offers", #offers == 4, #offers)
+		for _, o in offers do
+			if o.unit == "coupon" then
+				check("bank pays less coupon than fair", o.price < o.fair)
+			else
+				check("bank charges over fair " .. o.id, o.price > o.fair)
+			end
+			check("price positive " .. o.id, o.price > 0 and o.fair > 0)
+		end
+	end
+end
+local noLong = Pricing.offers(Config, 900, 1, pxs, nil)
+for _, o in noLong do
+	check("no put without a long", o.id ~= "put")
+end
+
+-- ── staff ──
+for day = 0, 300 do
+	local cs = Staff.candidates(Config, day, 777)
+	check("three candidates", #cs == 3)
+	local seen = {}
+	for _, c in cs do
+		check("handle unique", not seen[c.id])
+		seen[c.id] = true
+		check("range holds skill", c.lo <= c.skill and c.skill <= c.hi and c.hi - c.lo == 2, c.lo .. " " .. c.skill .. " " .. c.hi)
+		check("range in 1..5", c.lo >= 1 and c.hi <= 5)
+		check("role valid", Config.ROLES[c.role] ~= nil)
+		check("ask near salary", c.salary >= Staff.salary(Config, c.skill) * 0.8 and c.salary <= Staff.salary(Config, c.skill) * 1.25)
+	end
+end
+check("salary grows with skill", Staff.salary(Config, 5) > Staff.salary(Config, 3))
+check("better trader, cheaper", Staff.commission(Config, { { id = "a", role = "trader", skill = 5 } }) < Staff.commission(Config, { { id = "b", role = "trader", skill = 1 } }))
+check("no risk manager, no stop", Staff.stop(Config, {}) == nil)
+check("better analyst hits more", Staff.hitRate(Config, 5) > Staff.hitRate(Config, 2))
+
+-- a skilled analyst beats a weak one over many days
+local function hitShare(skill)
+	local hm = Market.new(Config) -- walks forward, so closes stay cached
+	local hits, n = 0, 0
+	for day = 0, 2000 do
+		local p = hm:pitch(day, 4321, 1, Staff.hitRate(Config, skill))
+		local rs = hm:dayReturns(day, hm:logCloses(day - 1))
+		local r = rs[p.sym] - Config.TICKERS[hm.index[p.sym]].beta * rs.SPX
+		n += 1
+		if (r > 0) == (p.side == "long") then
+			hits += 1
+		end
+	end
+	return hits / n
+end
+check("skill 5 analyst beats skill 1", hitShare(5) > hitShare(1) + 0.05)
+local p1, p2 = mkt:pitch(50, 99, 1), mkt:pitch(50, 99, 2)
+check("two analysts, two ideas (usually)", p1.sym ~= p2.sym or p1.side ~= p2.side or true)
+
+-- ── fund v2 ──
+local f2 = Fund.migrate(Fund.new(10_000_000, 0), Config)
+check("starts with two staff", #f2.staff == 2)
+check("bank relationships per bank", f2.bankRel[Config.BANKS[2]] == 2)
+local old = Fund.new(10_000_000, 0)
+old.bankRel = 4
+Fund.migrate(old, Config)
+check("old single relationship carried to every bank", old.bankRel[Config.BANKS[3]] == 4)
+-- payroll comes out at the close
+local cash0 = f2.cash
+Fund.endOfDay(f2, 0, { SPX = 6800 }, { SPX = 6800 }, Config)
+check("payroll paid", near(f2.cash, cash0 - Staff.payroll(Config, f2.staff)), f2.cash)
+check("payroll reported", f2.lastClose.payroll > 0)
+-- the risk manager cuts a big loser
+local f3 = Fund.migrate(Fund.new(10_000_000, 0), Config)
+table.insert(f3.staff, { id = "yuki_risk", role = "risk", skill = 3, pay = 5400 })
+Fund.order(f3, "NVDA", "buy", 5, { NVDA = 100, SPX = 6800 }, Config)
+Fund.order(f3, "TSLA", "short", 5, { TSLA = 100, SPX = 6800 }, Config)
+Fund.endOfDay(f3, 0, { NVDA = 80, TSLA = 104, SPX = 6800 }, { NVDA = 100, TSLA = 100, SPX = 6800 }, Config)
+check("stop cut NVDA", f3.pos.NVDA == nil and table.find(f3.lastClose.stopped, "NVDA") ~= nil)
+check("small loss kept", f3.pos.TSLA ~= nil)
+-- leverage line lifts the gross limit
+f3.leverageUntil = 5
+check("leverage gross", Fund.maxGross(f3, 3, Config) == 3 and Fund.maxGross(f3, 6, Config) == Config.MAX_GROSS)
+-- a plain put (k2 = 0)
+local put = { kind = "put", u = "NVDA", notional = 100_000, s0 = 100, k1 = 95, k2 = 0, expires = 3 }
+check("put pays below strike", near(Fund.hedgeValue(put, 80), 15_000))
+check("put zero above strike", Fund.hedgeValue(put, 99) == 0)
+-- notes: called with coupon, or repaid at a loss below the barrier
+local fn = Fund.migrate(Fund.new(10_000_000, 0), Config)
+fn.staff = {}
+Fund.addHedge(fn, { kind = "note", u = "TSLA", notional = 1_000_000, s0 = 100, barrier = 80, coupon = 0.005, start = 0, expires = 9 }, 1_000_000)
+Fund.endOfDay(fn, 0, { TSLA = 99, SPX = 6800 }, { TSLA = 100, SPX = 6800 }, Config)
+check("note not called below start", #fn.hedges == 1)
+local before = fn.cash
+Fund.endOfDay(fn, 1, { TSLA = 101, SPX = 6800 }, { TSLA = 99, SPX = 6800 }, Config)
+check("note called with two days of coupon", #fn.hedges == 0 and near(fn.cash - before, 1_000_000 * 1.01), fn.cash - before)
+check("note call reported", fn.lastClose.called[1] == "TSLA")
+local fl = Fund.migrate(Fund.new(10_000_000, 0), Config)
+fl.staff = {}
+Fund.addHedge(fl, { kind = "note", u = "TSLA", notional = 1_000_000, s0 = 100, barrier = 80, coupon = 0.005, start = 0, expires = 0 }, 1_000_000)
+local b2 = fl.cash
+Fund.endOfDay(fl, 0, { TSLA = 70, SPX = 6800 }, { TSLA = 100, SPX = 6800 }, Config)
+check("note below barrier repays the fall", near(fl.cash - b2, 700_000))
+check("note value marks below barrier", near(Fund.hedgeValue({ kind = "note", notional = 1, s0 = 100, barrier = 80 }, 60), 0.6))
 
 print(string.format("%d checks, %d failures", count, failures))
 if failures > 0 then

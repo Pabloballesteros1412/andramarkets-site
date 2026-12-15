@@ -58,10 +58,52 @@ Config.LPS = {
 	{ id = "sw", name = "Sovereign fund", ticket = 800_000_000, days = 40, ret = 0.25, dd = 0.08 },
 }
 
--- Banks you can call, and what they sell.
+-- Banks you can call. Each quotes four of the products below every day, at its
+-- own markup over fair value; the relationship with each bank is separate.
 Config.BANKS = { "Sterling & Vane", "Halden Brothers", "Meridian Bank" }
-Config.PUT_SPREAD = { cover = 0.5, upper = 0.95, lower = 0.85, days = 5, price = 0.011, fair = 0.008 }
-Config.CHEAP_BORROW = { cost = 25_000, days = 20 }
+Config.MARKUP_MIN = 1.15
+Config.MARKUP_MAX = 1.7
+Config.PRODUCTS = {
+	putspread = { name = "S&P 500 put spread", u = "SPX", cover = 0.5, upper = 0.98, lower = 0.9, days = 5 },
+	put = { name = "Put on your top long", strike = 0.95, days = 5 },
+	leverage = { name = "Leverage line", gross = 3.0, days = 10, cost = 0.002 },
+	borrow = { name = "Cheaper borrow", days = 20, cost = 25_000 },
+	note = { name = "Autocallable note", size = 0.1, barrier = 0.8, days = 10, pool = { "TSLA", "NVDA", "ASML", "INTC", "BA" } },
+}
+Config.PRODUCT_ORDER = { "putspread", "put", "leverage", "borrow", "note" }
+Config.MAX_PRODUCTS = 4 -- hedges and notes held at once
+
+-- Your team. Skill 1..5. Salary per game day = SALARY_K * skill^2, paid at the close.
+Config.ROLES = {
+	analyst = { name = "Analyst", max = 3 },
+	trader = { name = "Trader", max = 1 },
+	risk = { name = "Risk manager", max = 1 },
+	quant = { name = "Quant", max = 1 },
+}
+Config.ROLE_ORDER = { "analyst", "trader", "risk", "quant" }
+Config.SALARY_K = 600
+Config.SEVERANCE_DAYS = 5
+Config.CANDIDATES_PER_DAY = 3
+Config.START_STAFF = {
+	{ id = "ana_quant", role = "analyst", skill = 3 },
+	{ id = "wallst_kid", role = "trader", skill = 3 },
+}
+-- Analyst hit rate = HIT_BASE + HIT_PER_SKILL * skill. Trader commission scales by
+-- (TRADER_BASE - TRADER_PER_SKILL * skill). The risk manager cuts a position at the
+-- close once it is down RISK_STOP_BASE - RISK_STOP_PER_SKILL * skill.
+Config.HIT_BASE = 0.45
+Config.HIT_PER_SKILL = 0.08
+Config.TRADER_BASE = 1.6
+Config.TRADER_PER_SKILL = 0.2
+Config.RISK_STOP_BASE = 0.25
+Config.RISK_STOP_PER_SKILL = 0.03
+Config.QUANT_NEGOTIATE = 0.05 -- extra chance per skill point
+Config.HANDLES = {
+	"nico_trader", "toro_madrid", "lucia.fx", "marta_vol", "kenji_bonds", "sofia_credit",
+	"omar_macro", "ines_quant", "leo_flow", "yuki_risk", "dario_deltas", "elena_eq",
+	"bruno_carry", "noa_stats", "ivan_spreads", "clara_ml", "teo_tape", "maya_greeks",
+	"pau_value", "rin_rates", "hugo_beta", "zoe_alpha", "max_gamma", "lola_lbo",
+}
 
 -- Rooms: the nav and the zones the HUD reads to name where you are.
 Config.ROOMS = {
@@ -72,6 +114,7 @@ Config.ROOMS = {
 	{ id = "meeting", name = "Morning Meeting" },
 	{ id = "banks", name = "Banks" },
 	{ id = "investors", name = "Investors" },
+	{ id = "hiring", name = "Hiring" },
 	{ id = "rankings", name = "Rankings" },
 }
 

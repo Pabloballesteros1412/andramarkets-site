@@ -578,17 +578,13 @@ function Floor.build(): World
 		local phone = part(rooms, "Phone", Vector3.new(1.6, 0.6, 1.2), CFrame.new(64, 3.4, 39.5), Color3.fromRGB(20, 20, 22))
 		phone.CanCollide = false
 		part(rooms, "Handset", Vector3.new(1.6, 0.35, 0.4), CFrame.new(64, 3.85, 39.2), Color3.fromRGB(30, 30, 33)).CanCollide = false
-		local scr = part(rooms, "BankScreen", Vector3.new(16, 7, 0.3), CFrame.new(66, 8.5, HALF_Z - 0.4), Theme.MONITOR)
+		local scr = part(rooms, "BankScreen", Vector3.new(16, 8.4, 0.3), CFrame.new(66, 9, HALF_Z - 0.4), Theme.MONITOR)
 		local bg = surface(scr, Enum.NormalId.Front, 30)
-		text(bg, "TODAY'S OFFERS", 22, Theme.FONT_BOLD, Theme.DIM, UDim2.fromOffset(24, 16), UDim2.fromOffset(400, 30))
-		local offers = {
-			{ "S&P 500 put spread", string.format("%.2f%%", Config.PUT_SPREAD.price * 100) },
-			{ "Cheaper borrow", Format.money(Config.CHEAP_BORROW.cost) },
-		}
-		for i, o in offers do
-			text(bg, o[1], 30, Theme.FONT_BOLD, Theme.INK, UDim2.fromOffset(24, 30 + i * 48), UDim2.fromOffset(330, 40))
-			text(bg, o[2], 30, Theme.FONT_MONO, Theme.INK, UDim2.fromOffset(354, 30 + i * 48), UDim2.fromOffset(100, 40), Enum.TextXAlignment.Right)
+		text(bg, "WHAT BANKS SELL", 22, Theme.FONT_BOLD, Theme.DIM, UDim2.fromOffset(24, 16), UDim2.fromOffset(400, 30))
+		for i, id in Config.PRODUCT_ORDER do
+			text(bg, Config.PRODUCTS[id].name, 26, Theme.FONT_BOLD, Theme.INK, UDim2.fromOffset(24, 16 + i * 34), UDim2.fromOffset(420, 34))
 		end
+		text(bg, #Config.BANKS .. " banks · call to compare", 18, Theme.FONT_MEDIUM, Theme.DIM, UDim2.fromOffset(24, 24 + (#Config.PRODUCT_ORDER + 1) * 34), UDim2.fromOffset(420, 26))
 		Bots.chair(rooms, CFrame.new(66, 0, 43))
 		local a = anchor(rooms, "BankPrompt", Vector3.new(64, 4, 37))
 		prompt(a, "Call a bank", "Phone", "bank")
@@ -620,6 +616,31 @@ function Floor.build(): World
 		sign(rooms, CFrame.new(-65, 17, 26), "INVESTORS", "Raise capital")
 		zone(zones, "investors", -80, -52, 26, 52)
 		spawnPoint(spawns, "investors", Vector3.new(-66, 3, 31), Vector3.new(-66, 3, 44))
+	end
+
+	-- ── hiring (front, right of the entrance) ────────────────────────────────
+	do
+		glassWall(rooms, Vector3.new(22, 0, 36), Vector3.new(40, 0, 36))
+		glassWall(rooms, Vector3.new(22, 0, 36), Vector3.new(22, 0, 44))
+		part(rooms, "InterviewTable", Vector3.new(8, 0.4, 3.4), CFrame.new(34, 2.9, 44.5), Theme.DESK_TOP)
+		part(rooms, "InterviewTableBase", Vector3.new(2, 2.7, 2), CFrame.new(34, 1.35, 44.5), Theme.DESK)
+		-- the candidate faces you across the table
+		Bots.chair(rooms, CFrame.new(34, 0, 47.4))
+		Bots.make(people, CFrame.new(34, 0, 47.8), { seated = true, suit = Theme.SUITS[4], tie = Theme.TIES[3], name = "Candidate", role = "Today's interviews" })
+		Bots.chair(rooms, CFrame.new(31, 0, 41.6) * CFrame.Angles(0, math.pi, 0))
+		local cv = part(rooms, "CvScreen", Vector3.new(10, 6.4, 0.3), CFrame.new(34, 11.5, HALF_Z - 0.4), Theme.MONITOR)
+		local bg = surface(cv, Enum.NormalId.Front, 30)
+		text(bg, "OPEN SEATS", 20, Theme.FONT_BOLD, Theme.DIM, UDim2.fromOffset(20, 12), UDim2.fromOffset(260, 26))
+		for i, id in Config.ROLE_ORDER do
+			text(bg, Config.ROLES[id].name, 24, Theme.FONT_BOLD, Theme.INK, UDim2.fromOffset(20, 14 + i * 30), UDim2.fromOffset(200, 30))
+			text(bg, "x" .. Config.ROLES[id].max, 22, Theme.FONT_MONO, Theme.DIM, UDim2.fromOffset(220, 14 + i * 30), UDim2.fromOffset(60, 30), Enum.TextXAlignment.Right)
+		end
+		local a = anchor(rooms, "HiringPrompt", Vector3.new(34, 4, 41.5))
+		prompt(a, "Interview", "Candidates", "hiring")
+		plant(rooms, Vector3.new(44, 0, 38.5))
+		sign(rooms, CFrame.new(31, 17, 36), "HIRING", "Build your team")
+		zone(zones, "hiring", 22, 46, 36, 52)
+		spawnPoint(spawns, "hiring", Vector3.new(34, 3, 39), Vector3.new(34, 3, 47))
 	end
 
 	-- ── rankings totem by the entrance ──────────────────────────────────────
