@@ -108,7 +108,7 @@
 
     // the galaxy's own points. aA: radius, angle, height. aB: size, brightness, phase. aC: colour
     var galP = program(
-      ["attribute vec4 aA; attribute vec3 aB, aC; uniform mat4 uV, uP; uniform mat3 uL; uniform float uT, uRot, uScale, uPR, uIn, uK, uGlow; varying float vA, vS; varying vec3 vC;",
+      ["attribute vec4 aA; attribute vec3 aB, aC; uniform mat4 uV, uP; uniform mat3 uL; uniform float uT, uRot, uScale, uPR, uIn, uK, uGlow, uAsp, uMK, uPT; uniform vec2 uMouse, uPulse; varying float vA, vS; varying vec3 vC;",
         "void main(){ float r = aA.x, ph = aB.z * 6.2831853;",
         "  float th = aA.y + uRot + .022 * cos(uT * (.16 + aB.z * .14) + ph) / max(r, .3);",
         "  r += .014 * sin(uT * (.16 + aB.z * .14) + ph);",
@@ -117,7 +117,11 @@
         "  float born = smoothstep(0., 1., uIn * 2.6 - aA.x * .4 - aB.z * .3);",   // it lights from the centre outwards
         "  float s = aB.x * uScale / -mv.z, m = .95 * uPR, c = 1.5 * uPR; s = s > c ? c * pow(s / c, .4) : s; s = min(s, (aB.x > .015 ? 4.4 : 2.5) * uPR); gl_PointSize = max(s, m); vS = gl_PointSize / uPR;",   // near, a star stays a point: more of them show, none swells
         "  vA = aB.y * uK * uGlow * born * min(1., s * s / (m * m)) * (mv.z > -.12 ? 0. : 1.) * (.84 + .16 * sin(uT * .55 + ph * 3.));",
-        "  vC = aC; gl_Position = uP * mv; }"].join("\n"),
+        "  vC = aC; vec4 cp = uP * mv; vec2 nd = cp.xy / cp.w, dm = (nd - uMouse) * vec2(uAsp, 1.); float dl = length(dm) + 1e-4;",
+        "  float f = exp(-dl * dl / .013) * uMK;",   // under the pointer the points part a little and light up
+        "  vec2 dq = (nd - uPulse) * vec2(uAsp, 1.); float ql = length(dq) + 1e-4, ring = exp(-pow((ql - uPT * 1.5) / .045, 2.)) * max(0., 1. - uPT) * max(0., 1. - uPT) * step(0., uPT);",   // a press sends a ring of light out through them
+        "  nd += (dm / dl * f * .03 + dq / ql * ring * .014) / vec2(uAsp, 1.); vA *= 1. + .8 * f + 1.7 * ring; vC = mix(vC, vec3(1.), min(1., .15 * f + .4 * ring));",
+        "  gl_Position = vec4(nd * cp.w, cp.zw); }"].join("\n"),
       "precision highp float; varying float vA, vS; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float k = smoothstep(2.2, 4.2, vS);"
       + " float a = mix(smoothstep(1., .55, d), smoothstep(1., .1, d) * (.55 + .9 * exp(-d * 7.)), k) * vA; gl_FragColor = vec4(mix(vC, vec3(1.), k * exp(-d * 7.) * .6) * a, 0.); }");
     var glowP = program(
@@ -465,6 +469,7 @@
     var homeB = $("[data-uni-home]"); if (homeB) homeB.addEventListener("click", home);
     for (i = 0; i < 9; i++) { var le = document.createElement("span"); le.className = "uni__lab"; le.setAttribute("translate", "no"); namesEl.appendChild(le); labs.push({ el: le, p: null }); }
     canvas.addEventListener("pointerdown", function (e) {
+      if (!still && !e.button && !sel) { pulse.x = e.clientX / W * 2 - 1; pulse.y = 1 - e.clientY / H * 2; pulse.t = 0; }
       fingers[e.pointerId] = [e.clientX, e.clientY]; var ids = Object.keys(fingers);
       if (ids.length === 2) { pinch = Math.hypot(fingers[ids[0]][0] - fingers[ids[1]][0], fingers[ids[0]][1] - fingers[ids[1]][1]) || 1; pmid = [(fingers[ids[0]][0] + fingers[ids[1]][0]) / 2, (fingers[ids[0]][1] + fingers[ids[1]][1]) / 2]; drag = null; moved = 99; return; }
       drag = { x: e.clientX, y: e.clientY, th: go.th, ph: go.ph, touch: e.pointerType !== "mouse", pan: e.button === 2 || e.button === 1 || e.shiftKey, lx: e.clientX, ly: e.clientY }; moved = 0; fly = null; if (e.button === 1) e.preventDefault();
@@ -519,6 +524,7 @@
     }
     function additive() { gl.blendFunc(gl.ONE, gl.ONE); }
     var GD = GN, slowT = 0, slowN = 0, last0 = 0;   // how many of the galaxy's points are drawn: fewer on a machine that cannot keep up
+    var ptK = 0, ptX = 0, ptY = 0, pulse = { x: 0, y: 0, t: -1 };
     var selK = 1, t0 = performance.now(), last = t0, scr = [0, 0], tipFor = null;
     gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.clearColor(0, 0, 0, 0);
     function frame(now) {
@@ -546,6 +552,9 @@
       gl.useProgram(galP.p); additive();
       gl.uniformMatrix4fv(galP.u.uV, false, Vm); gl.uniformMatrix4fv(galP.u.uP, false, Pm); gl.uniformMatrix3fv(galP.u.uL, false, LEANM);
       gl.uniform1f(galP.u.uT, still ? 0 : mt); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
+      ptK += ((mx >= 0 && !still && !sel && !(drag && moved > 5) ? 1 : 0) - ptK) * Math.min(1, dtm * 5); if (mx >= 0) { var pmx = mx / W * 2 - 1, pmy = 1 - my / H * 2, pe = ptK < 0.05 ? 1 : Math.min(1, dtm * 14); ptX += (pmx - ptX) * pe; ptY += (pmy - ptY) * pe; }
+      if (pulse.t >= 0) { pulse.t += dtm / 1.5; if (pulse.t > 1) pulse.t = -1; }
+      gl.uniform1f(galP.u.uAsp, W / H); gl.uniform1f(galP.u.uMK, ptK); gl.uniform2f(galP.u.uMouse, ptX, ptY); gl.uniform2f(galP.u.uPulse, pulse.x, pulse.y); gl.uniform1f(galP.u.uPT, pulse.t);
       selK += ((mind.on ? 0.3 : sel ? (go.dist < 5 ? 0.7 : 0.5) : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
       var cl = Math.max(0, Math.min(1, (st.dist - 0.8) / 6)); var edge = Math.min(1, Math.abs(Math.cos(st.ph + swB)) / 0.62); edge = 0.42 + 0.58 * edge * edge * (3 - 2 * edge);   // seen edge on, its stars pile up along the line of sight: less light, so the colour holds
       gl.uniform1f(galP.u.uGlow, (1.3 - 0.3 * cl) * 0.88 * (W < 900 ? 1.5 : 1) * edge); gl.drawArrays(gl.POINTS, 0, GD);
