@@ -10,7 +10,6 @@ per visitor. Writes:
     reports/<date>/index.html  one page per close note, rendered from its text
     research/                  the Research Library: weekly reviews and research (data/reports)
     research/pdf/<slug>.pdf    each report's PDF, copied from data/reports/pdf
-    research/universe.json     every document of the library's universe (reports, filings, close notes)
     interview-prep/            Markets Interview Prep (data/interview_prep.json)
     sources/, legal/, privacy/ data sources, legal notice, privacy and cookies
     contact/                   Contact us: the email address, LinkedIn and TikTok
@@ -4145,7 +4144,7 @@ def lib_href(r):
 
 # The universe (owner, 14 Dec 2026): the page is a spiral galaxy of points whose brighter stars are every document the
 # site holds as a point of light: the library's reports, every filing the Filing Analyzer has read and every
-# close note. assets/universe.js draws it from research/universe.json (written by the build); the same documents sit
+# close note. assets/universe.js draws it from the data block in the page (#uni-data; no data file is published); the same documents sit
 # in the page as a plain list, for readers without the picture and for search engines.
 UNI_GROUPS = [("equities", "Equities", "reports"), ("macro", "Macro", "reports"), ("rates", "Rates", "reports"),
               ("credit", "Credit", "reports"), ("fx", "FX", "reports"), ("commodities", "Commodities", "reports"),
@@ -4215,6 +4214,7 @@ def library_page(docs):
   <aside class="uni__panel" aria-live="polite"><p class="k"></p><h2 translate="no"></h2><p class="m"></p>
     <p class="a"><a class="btn" href="#"></a><button type="button" class="link" data-close>Back</button></p>
     <div class="uni__mine" hidden></div></aside>
+  <script type="application/json" id="uni-data">{json.dumps([{k: v for k, v in d.items() if k != "s"} for d in docs], ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")}</script>
   <div class="wrap uni__list" id="uni-list">
     <p class="lede">Weekly market reviews and research as PDFs, every filing read by the <a href="../analyzer/">Filing Analyzer</a> and every <a href="../reports/">close note</a>.</p>
     <p class="uni__back" hidden><button type="button" class="link" data-uni-list>Back to the universe</button></p>
@@ -8325,7 +8325,6 @@ def main():
     (research_dir / "pdf").mkdir(parents=True)
     universe = universe_docs(library, notes)
     (research_dir / "index.html").write_text(library_page(universe))
-    (research_dir / "universe.json").write_text(json.dumps(universe, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     for r in library:
         shutil.copyfile(r["pdf"], research_dir / "pdf" / f"{r['slug']}.pdf")
     for slug, make in (("interview-prep", lambda: interview_page(notes)), ("sources", sources_page),

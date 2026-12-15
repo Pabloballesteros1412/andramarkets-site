@@ -11,7 +11,7 @@
    the arms stand out, and takes the colour it has there, gold at the core to blue in the outer arms. The whole
    turns slowly as one, each point drifting a little; it stops while a document is in hand.
    Everything adds its light over the site's sky, dimmed behind the picture so the points read clean.
-   The documents come from research/universe.json (tools/build_site.py, universe_docs). Without WebGL the page
+   The documents come from the data block in the page (#uni-data; tools/build_site.py, universe_docs). Without WebGL the page
    keeps its plain list of every document. */
 (function () {
   "use strict";
@@ -27,7 +27,7 @@
   var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
   // the documents, and the photograph whose light says where every point goes and what colour it is
-  var photo = new Image(), data = fetch(site + "research/universe.json").then(function (r) { return r.json(); });
+  var photo = new Image(), data = new Promise(function (ok) { ok(JSON.parse(document.getElementById("uni-data").textContent)); });
   photo.onload = function () { data.then(function (D) { start(D, photo); }).catch(function (e) { if (window.console) console.error(e); /* the list stays */ }); };
   photo.src = site + "assets/galaxy-ngc1232.webp";
 
