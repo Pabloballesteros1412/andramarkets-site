@@ -23,6 +23,28 @@
       "pages": 6
     },
     {
+      "slug": "2026-225-amd-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "AMD in 2026: Up 91% on the Year, 37% Below Its October Peak",
+      "summary": "AMD is up 90.7% in 2026 but 37% below its 6 Oct record. Data Center +97% to $8.5bn, Helios racks at OpenAI and Meta, a ~$17bn Q4 guide. Cash flow fell to $554m as inventory rose. Valuation and Q4.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-224-broadcom-after-the-quarter",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Broadcom After the Quarter: AI Revenue Up 245%, a $125 Billion Outlook and a Share Price Flat for the Year",
+      "summary": "Broadcom's revenue rose 97% and AI chip sales 245%, and it guided AI revenue to $26.0bn. The shares rose 2%, then 8.7%, yet stand +0.6% for 2026. Custom chips, VMware, guidance, the share move, ~20x run-rate.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-215-the-2026-scoreboard",
       "date": "2026-12-15",
       "type": "research",
