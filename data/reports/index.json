@@ -1,6 +1,17 @@
 {
   "reports": [
     {
+      "slug": "2026-236-intel-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Intel in 2026: A Turnaround Priced at $141, Sold at $52",
+      "summary": "Intel is up 40.5% in 2026 at $51.86 but 63.2% below its June high. Q3 data centre revenue rose 78% and Intel raised $23bn at $95 a share. Q4 guide: $15.0-16.0bn at a 38% margin. Hold until a 14A customer.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-233-sterling-after-the-budget",
       "date": "2026-12-15",
       "type": "research",
