@@ -1,6 +1,28 @@
 {
   "reports": [
     {
+      "slug": "2026-243-softbank-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "SoftBank in 2026: OpenAI, Arm and a Discount That Is Not Yet a Bargain",
+      "summary": "SoftBank paid the last $10bn of its $64.6bn OpenAI stake in October; Arm has since fallen to $151.90. We estimate NAV at about ¥40tn against a ¥20tn market value, a 50% discount, with LTV near 24%.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-242-boeing-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Boeing in 2026: More Planes, Less Cash, and a Share Price at the Year’s Low",
+      "summary": "Boeing closed at a 2026 low of $151.17 on 14 Dec, −30.4% this year, after a failed 777X engine fix. Deliveries are the most since 2018, but rate 47 slips and $10bn of free cash flow waits for 2029.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-237-asml-in-2026",
       "date": "2026-12-15",
       "type": "research",
