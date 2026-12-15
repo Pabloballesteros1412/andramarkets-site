@@ -2,8 +2,8 @@
    galaxy, clean and moving, owner, 14 Dec 2026).
    A spiral galaxy made of points of light, and the documents the site holds are its brighter stars: the library's
    reports, the filings read by the Filing Analyzer and the close notes, all together and in no sections (owner,
-   14 Dec 2026: the reports form the galaxy, the points coloured, not divided by sections). A few bodies orbit the
-   whole, each with its trail. Drag to turn, wheel or pinch to come closer, press a star to read what it is and
+   14 Dec 2026: the reports form the galaxy, the points coloured, not divided by sections). The whole turns slowly and
+   its disc rises and falls in a long, slow wave. Drag to turn, wheel or pinch to come closer, press a star to read what it is and
    open it; lines then tie it to its nearest documents.
    Drawn with WebGL and no library. Every point's place and colour is read from a photograph of a real galaxy (ESO's
    NGC 1232, never drawn itself): a place is likelier where the photograph is brighter than the rest of its ring, so
@@ -57,9 +57,9 @@
       return function () {
         var u = rnd() * acc, lo = 0, hi = S * S - 1, mid; while (lo < hi) { mid = (lo + hi) >> 1; if (cdf[mid] < u) lo = mid + 1; else hi = mid; }
         var o = lo * 4, r = px[o] / 255, g = px[o + 1] / 255, b = px[o + 2] / 255, m = Math.max(r, g, b, 0.02); r /= m; g /= m; b /= m;
-        var a = (r + g + b) / 3, k = 1.75;   // its colour, made plain: full brightness, more than its own saturation
-        var rr = radA[lo], pal = rr < 0.16 ? mixc([1, 0.74, 0.36], [1, 0.72, 0.6], rr / 0.16) : rr < 0.5 ? mixc([1, 0.72, 0.6], [0.62, 0.76, 1], (rr - 0.16) / 0.34) : mixc([0.62, 0.76, 1], [0.36, 0.56, 1], Math.min(1, (rr - 0.5) / 0.4));
-        var c = mixc([Math.max(0, Math.min(1, a + (r - a) * k)), Math.max(0, Math.min(1, a + (g - a) * k)), Math.max(0, Math.min(1, a + (b - a) * k))], pal, rr < 0.16 ? 0.75 : 0.42);
+        var a = (r + g + b) / 3, k = 2.6;   // its colour, made plain: full brightness, more than its own saturation
+        var rr = radA[lo], pal = rr < 0.16 ? mixc([1, 0.68, 0.2], [1, 0.42, 0.5], rr / 0.16) : rr < 0.36 ? mixc([1, 0.42, 0.5], [0.7, 0.45, 1], (rr - 0.16) / 0.2) : rr < 0.6 ? mixc([0.7, 0.45, 1], [0.3, 0.62, 1], (rr - 0.36) / 0.24) : mixc([0.3, 0.62, 1], [0.2, 0.85, 1], Math.min(1, (rr - 0.6) / 0.35));
+        var c = mixc([Math.max(0, Math.min(1, a + (r - a) * k)), Math.max(0, Math.min(1, a + (g - a) * k)), Math.max(0, Math.min(1, a + (b - a) * k))], pal, rr < 0.16 ? 0.8 : 0.62);
         return { x: ((lo % S) + rnd()) / S * 2 - 1, z: (Math.floor(lo / S) + rnd()) / S * 2 - 1, col: c };
       };
     }
@@ -104,12 +104,13 @@
     var galP = program(
       ["attribute vec4 aA; attribute vec3 aB, aC; uniform mat4 uV, uP; uniform mat3 uL; uniform float uT, uRot, uScale, uPR, uIn, uK, uGlow; varying float vA; varying vec3 vC;",
         "void main(){ float r = aA.x, ph = aB.z * 6.2831853;",
-        "  float th = aA.y + uRot + .012 * cos(uT * (.35 + aB.z * .3) + ph) / max(r, .3);",
-        "  r += .008 * sin(uT * (.35 + aB.z * .3) + ph);",
-        "  vec4 mv = uV * vec4(uL * vec3(r * cos(th), aA.z, r * sin(th)), 1.);",
+        "  float th = aA.y + uRot + .022 * cos(uT * (.16 + aB.z * .14) + ph) / max(r, .3);",
+        "  r += .014 * sin(uT * (.16 + aB.z * .14) + ph);",
+        "  float wv = .07 * smoothstep(.3, 1.6, r) * sin(1.7 * r - .45 * uT);",   // a long slow wave through the disc
+        "  vec4 mv = uV * vec4(uL * vec3(r * cos(th), aA.z + wv, r * sin(th)), 1.);",
         "  float born = smoothstep(0., 1., uIn * 2.6 - aA.x * .4 - aB.z * .3);",   // it lights from the centre outwards
         "  float s = aB.x * uScale / -mv.z, m = 1.15 * uPR; gl_PointSize = max(s, m) * mix(1., 9., uGlow);",
-        "  vA = aB.y * uK * mix(1., .05, uGlow) * born * min(1., s * s / (m * m)) * (.8 + .2 * sin(uT * 1.3 + ph * 3.));",
+        "  vA = aB.y * uK * mix(1., .05, uGlow) * born * min(1., s * s / (m * m)) * (.84 + .16 * sin(uT * .55 + ph * 3.));",
         "  vC = aC; gl_Position = uP * mv; }"].join("\n"),
       "precision highp float; varying float vA; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float a = smoothstep(1., .25, d) * vA; gl_FragColor = vec4(vC * a, 0.); }");
     var glowP = program(
@@ -169,36 +170,15 @@
     var seen = {}, links = [];
     R.forEach(function (a) { a.near.slice(0, 2).forEach(function (b) { var k = Math.min(a.i, b.i) + "-" + Math.max(a.i, b.i); if (!seen[k] && dist2(a.pos, b.pos) < 0.5 * 0.5) { seen[k] = 1; links.push(a, b); } }); });
     var webN = links.length, webA = new Float32Array(webN * 3), webB = buffer(webA, true), ones = new Float32Array(Math.max(webN, 8)); for (i = 0; i < ones.length; i++) ones[i] = 1;
-    var onesB = buffer(ones), hotA = new Float32Array(24), hotB = buffer(hotA, true), docA = 0, docS = 0;
+    var onesB = buffer(ones), hotA = new Float32Array(24), hotB = buffer(hotA, true), docA = 0, docS = 0, swA = 0, swB = 0, swK = 0;
     function drift(t, dtm) {   // the documents turn with the galaxy; all of it stops while one is in hand
       var idle = !drag && !sel && !hot && !still; docS += ((idle ? 0.03 : 0) - docS) * Math.min(1, dtm * 3); docA += docS * dtm;
       var c = Math.cos(docA), s = Math.sin(docA), tw = still ? 0 : t, n, p, g;
-      for (n = 0; n < R.length; n++) { p = R[n]; g = p.gp;
-        p.w = lean([g[0] * c - g[2] * s, g[1] + Math.sin(tw * p.f[1] + p.phase) * 0.015, g[0] * s + g[2] * c]); stars.pos.set(p.w, n * 3); }
+      for (n = 0; n < R.length; n++) { p = R[n]; g = p.gp; var gr = Math.sqrt(g[0] * g[0] + g[2] * g[2]), wv = 0.07 * Math.min(1, Math.max(0, (gr - 0.3) / 1.3)); wv = wv * wv / 0.07 * (3 - 2 * wv / 0.07) * Math.sin(1.7 * gr - 0.45 * tw);
+        p.w = lean([g[0] * c - g[2] * s, g[1] + wv + Math.sin(tw * p.f[1] + p.phase) * 0.015, g[0] * s + g[2] * c]); stars.pos.set(p.w, n * 3); }
       for (n = 0; n < webN; n++) webA.set(links[n].w, n * 3);
       gl.bindBuffer(gl.ARRAY_BUFFER, stars.bPos); gl.bufferSubData(gl.ARRAY_BUFFER, 0, stars.pos);
       gl.bindBuffer(gl.ARRAY_BUFFER, webB); gl.bufferSubData(gl.ARRAY_BUFFER, 0, webA);
-    }
-
-    // bodies in orbit, each with its trail
-    var K = 72, comets = [], trailA = new Float32Array(9 * K * 3), alphaA = new Float32Array(9 * K), headL = [];
-    for (i = 0; i < 9; i++) {
-      var a1 = rnd() * 3.14, a2 = rnd() * 3.14, a3 = rnd() * 3.14, c1 = Math.cos(a1), s1 = Math.sin(a1), c2 = Math.cos(a2), s2 = Math.sin(a2), c3 = Math.cos(a3), s3 = Math.sin(a3);
-      comets.push({ rad: 3.9 + rnd() * 2.2, span: 0.7 + rnd() * 0.9, ang: rnd() * 6.283, sp: (0.05 + rnd() * 0.06) * (rnd() < 0.5 ? -1 : 1),
-        m: [c2 * c3, -c2 * s3, s2, c1 * s3 + s1 * s2 * c3, c1 * c3 - s1 * s2 * s3, -s1 * c2, s1 * s3 - c1 * s2 * c3, s1 * c3 + c1 * s2 * s3, c1 * c2] });
-      for (var j = 0; j < K; j++) alphaA[i * K + j] = Math.pow(1 - j / (K - 1), 1.6);
-      headL.push({ pos: [0, 0, 0], size: 0.1, bright: 1.1, col: WHITE });
-    }
-    var trailB = buffer(trailA, true), alphaB = buffer(alphaA), heads = cloud(headL, true);
-    function orbit(dtm) {
-      comets.forEach(function (c, n) {
-        c.ang += c.sp * dtm; var m = c.m, d = c.sp < 0 ? -1 : 1;
-        for (var j = 0; j < K; j++) { var a = c.ang - d * (j / (K - 1)) * c.span, x = Math.cos(a) * c.rad, z = Math.sin(a) * c.rad, o = (n * K + j) * 3;
-          trailA[o] = m[0] * x + m[2] * z; trailA[o + 1] = m[3] * x + m[5] * z; trailA[o + 2] = m[6] * x + m[8] * z; }
-        heads.pos[n * 3] = trailA[n * K * 3]; heads.pos[n * 3 + 1] = trailA[n * K * 3 + 1]; heads.pos[n * 3 + 2] = trailA[n * K * 3 + 2];
-      });
-      gl.bindBuffer(gl.ARRAY_BUFFER, trailB); gl.bufferSubData(gl.ARRAY_BUFFER, 0, trailA);
-      gl.bindBuffer(gl.ARRAY_BUFFER, heads.bPos); gl.bufferSubData(gl.ARRAY_BUFFER, 0, heads.pos);
     }
 
     // ---- the page round the picture
@@ -308,7 +288,7 @@
     // ---- each frame
     var Vm = new Float32Array(16), Pm = new Float32Array(16), VPm = new Float32Array(16), eye = [0, 0, 1], rt = [1, 0, 0], upv = [0, 1, 0];
     function camera() {
-      var sp = Math.sin(st.ph); eye = [st.tx + sp * Math.sin(st.th) * st.dist, st.ty + Math.cos(st.ph) * st.dist, st.tz + sp * Math.cos(st.th) * st.dist];
+      var th = st.th + swA, ph = st.ph + swB, sp = Math.sin(ph); eye = [st.tx + sp * Math.sin(th) * st.dist, st.ty + Math.cos(ph) * st.dist, st.tz + sp * Math.cos(th) * st.dist];
       var f = norm([st.tx - eye[0], st.ty - eye[1], st.tz - eye[2]]); rt = norm([-f[2], 0, f[0]]);   // forward × up(0,1,0)
       upv = [rt[1] * f[2] - rt[2] * f[1], rt[2] * f[0] - rt[0] * f[2], rt[0] * f[1] - rt[1] * f[0]];
       Vm.set([rt[0], upv[0], -f[0], 0, rt[1], upv[1], -f[1], 0, rt[2], upv[2], -f[2], 0,
@@ -328,7 +308,8 @@
       if (listed) return;
       var t = (now - t0) / 1000, dtm = Math.min(0.05, Math.max(0, (now - last) / 1000)), tin = Math.min(1, t / (still ? 0.01 : 2.8)), k; last = now;
       for (k in st) st[k] += (go[k] - st[k]) * (still ? 1 : 1 - Math.exp(-dtm * (k === "dist" ? 2.4 : 3.6)));
-      camera(); drift(t, dtm); if (!still) orbit(dtm); else if (t < 1) orbit(0);
+      swK += ((still || drag || sel ? 0 : 1) - swK) * Math.min(1, dtm * 1.5); swA = 0.07 * swK * Math.sin(t * 0.11); swB = 0.035 * swK * Math.sin(t * 0.16 + 1);
+      camera(); drift(t, dtm); 
       var tt = still ? 0 : t;
 
       gl.clear(gl.COLOR_BUFFER_BIT);
@@ -349,15 +330,13 @@
       var best = (drag && moved > 5) || mx < 0 ? null : pick(mx, my, 18);
       if (best !== hot) { hot = best; setDim(); canvas.style.cursor = hot ? "pointer" : ""; }
       var show = sel || hot;
-      // its lines, the documents, the orbits
+      // its lines and the documents
       gl.useProgram(lineP.p); additive(); gl.uniformMatrix4fv(lineP.u.uVP, false, VPm);
       gl.uniform1f(lineP.u.uK, 0.13 * tin * (sel ? 0.4 : 1)); attr(lineP, "aPos", webB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, webN);
       if (show) { hotA.fill(0); show.near.forEach(function (b, n) { hotA.set(show.w, n * 6); hotA.set(b.w, n * 6 + 3); });
         gl.bindBuffer(gl.ARRAY_BUFFER, hotB); gl.bufferSubData(gl.ARRAY_BUFFER, 0, hotA);
         gl.uniform1f(lineP.u.uK, 0.5); attr(lineP, "aPos", hotB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, 8); }
-      gl.uniform1f(lineP.u.uK, 0.8 * tin * (sel ? 0.4 : 1)); attr(lineP, "aPos", trailB, 3); attr(lineP, "aA", alphaB, 1);
-      for (k = 0; k < comets.length; k++) gl.drawArrays(gl.LINE_STRIP, k * K, K);
-      gl.useProgram(pointP.p); drawCloud(stars); drawCloud(heads);
+      gl.useProgram(pointP.p); drawCloud(stars);
 
       if (hot && hot !== sel) {
         tip.style.transform = "translate(" + Math.round(hot.sx) + "px," + Math.round(Math.max(96, Math.min(H - 90, hot.sy))) + "px)"; tip.classList.toggle("is-left", hot.sx > W * (sel && W > 900 ? 0.38 : 0.6));
