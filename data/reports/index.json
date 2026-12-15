@@ -1,6 +1,18 @@
 {
   "reports": [
     {
+      "slug": "2026-232-yen-at-162",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "162 and Counting: Tokyo’s Line in the Sand, and Why It Is Harder to Hold Now",
+      "summary": "USD/JPY touched 162 as a BoJ hike to 1.5% is all but priced. Tokyo spent ¥27.13trn in 2026; with speculators no longer short and a wider rate gap, an intervention near 163–164 would buy weeks, not a turn.",
+      "tags": [
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-231-netflix-2026",
       "date": "2026-12-15",
       "type": "research",
