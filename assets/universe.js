@@ -61,7 +61,7 @@
         var a = (r + g + b) / 3, k = 2.6;   // its colour, made plain: full brightness, more than its own saturation
         var rr = radA[lo], pal = rr < 0.16 ? mixc([1, 0.68, 0.2], [1, 0.42, 0.5], rr / 0.16) : rr < 0.36 ? mixc([1, 0.42, 0.5], [0.7, 0.45, 1], (rr - 0.16) / 0.2) : rr < 0.6 ? mixc([0.7, 0.45, 1], [0.3, 0.62, 1], (rr - 0.36) / 0.24) : mixc([0.3, 0.62, 1], [0.2, 0.85, 1], Math.min(1, (rr - 0.6) / 0.35));
         var c = mixc([Math.max(0, Math.min(1, a + (r - a) * k)), Math.max(0, Math.min(1, a + (g - a) * k)), Math.max(0, Math.min(1, a + (b - a) * k))], pal, rr < 0.16 ? 0.8 : 0.62);
-        return { x: ((lo % S) + rnd()) / S * 2 - 1, z: (Math.floor(lo / S) + rnd()) / S * 2 - 1, col: c };
+        return { x: ((lo % S) + 0.5 + gauss() * 0.75) / S * 2 - 1, z: (Math.floor(lo / S) + 0.5 + gauss() * 0.75) / S * 2 - 1, col: c };   // spread past its own cell, so no grid shows close in
       };
     }
     var RG = 3.2, cx = Math.cos(0.05), sx = Math.sin(0.05), cz = Math.cos(-0.12), sz = Math.sin(-0.12);
@@ -110,11 +110,11 @@
         "  float wv = .07 * smoothstep(.3, 1.6, r) * sin(1.7 * r - .45 * uT);",   // a long slow wave through the disc
         "  vec4 mv = uV * vec4(uL * vec3(r * cos(th), aA.z + wv, r * sin(th)), 1.);",
         "  float born = smoothstep(0., 1., uIn * 2.6 - aA.x * .4 - aB.z * .3);",   // it lights from the centre outwards
-        "  float s = aB.x * uScale / -mv.z, m = 1.15 * uPR; s = s > 5. * uPR ? 5. * uPR * pow(s / (5. * uPR), .6) : s; gl_PointSize = min(max(s, m), 26. * uPR); vS = gl_PointSize / uPR;",
-        "  vA = aB.y * uK * born * min(1., s * s / (m * m)) * (mv.z > -.12 ? 0. : 1.) * (.84 + .16 * sin(uT * .55 + ph * 3.));",
+        "  float s = aB.x * uScale / -mv.z, m = 1.15 * uPR, c = 1.5 * uPR; s = s > c ? c * pow(s / c, .4) : s; s = min(s, (aB.x > .015 ? 4.4 : 2.5) * uPR); gl_PointSize = max(s, m); vS = gl_PointSize / uPR;",   // near, a star stays a point: more of them show, none swells
+        "  vA = aB.y * uK * uGlow * born * min(1., s * s / (m * m)) * (mv.z > -.12 ? 0. : 1.) * (.84 + .16 * sin(uT * .55 + ph * 3.));",
         "  vC = aC; gl_Position = uP * mv; }"].join("\n"),
-      "precision highp float; varying float vA, vS; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float k = smoothstep(3., 9., vS);"
-      + " float a = mix(smoothstep(1., .25, d), (exp(-d * 9.) * 1.5 + exp(-d * 2.6) * .32) * (1. - d), k) * vA; gl_FragColor = vec4(mix(vC, vec3(1.), k * exp(-d * 14.) * .7) * a, 0.); }");
+      "precision highp float; varying float vA, vS; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float k = smoothstep(2.2, 4.2, vS);"
+      + " float a = mix(smoothstep(1., .25, d), smoothstep(1., .1, d) * (.55 + .9 * exp(-d * 7.)), k) * vA; gl_FragColor = vec4(mix(vC, vec3(1.), k * exp(-d * 7.) * .6) * a, 0.); }");
     var glowP = program(
       "attribute vec2 a; uniform vec3 uR, uU; uniform mat4 uVP; uniform float uSize; varying vec2 vP; void main(){ vP = a * 2.; gl_Position = uVP * vec4((uR * a.x + uU * a.y) * uSize, 1.); }",
       ["precision highp float; varying vec2 vP; uniform float uK;",
@@ -128,7 +128,7 @@
       ["attribute vec3 aPos, aColor; attribute float aSize, aBright, aPhase, aDim; uniform mat4 uV, uP, uM; uniform float uTime, uScale, uIn, uPR, uMin; varying vec3 vC; varying float vA, vS;",
         "void main(){ vec4 mv = uV * uM * vec4(aPos, 1.); float tw = .9 + .1 * sin(uTime * 1.6 + aPhase) * sin(uTime * .53 + aPhase * 1.9);",
         "  float born = smoothstep(0., 1., uIn * 2.3 - aPhase * .2);",
-        "  float s = aSize * uScale / -mv.z, s0 = max(s, uMin * uPR); gl_PointSize = s0 * 3.; vS = s0 / uPR;",
+        "  float s = aSize * uScale / -mv.z, c = 3.2 * uPR; s = s > c ? c * pow(s / c, .45) : s; float s0 = max(s, uMin * uPR); gl_PointSize = s0 * 3.; vS = s0 / uPR;",
         "  vA = aBright * tw * aDim * born * min(1., s / (uMin * uPR)); vC = aColor; gl_Position = uP * mv; }"].join("\n"),
       ["precision highp float; varying vec3 vC; varying float vA, vS;",
         "void main(){ vec2 p = (gl_PointCoord - .5) * 6.; float d = length(p); if (d > 3.) discard; float px = d * vS * .5, cr = .75 + vS * .07;",
@@ -153,15 +153,15 @@
     var quad = buffer(new Float32Array([-0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5]));
 
     // the galaxy's points: thicker at the core, a few of them larger
-    var WHITE = [0.97, 0.98, 1], GN = window.innerWidth < 900 ? 70000 : 230000, gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
+    var WHITE = [0.97, 0.98, 1], GB = window.innerWidth < 900 ? 70000 : 230000, GN = GB + (window.innerWidth < 900 ? 130000 : 420000), gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
     (function () {
       var at = sampler(4.2, 0, 0.98);
       var GH = 0;
       for (var n = 0; n < GN; n++) {
         if (n >= GN - GH) { var hx = gauss() * 1.7, hy = gauss() * 1.1, hz = gauss() * 1.7; gA.set([Math.sqrt(hx * hx + hz * hz), Math.atan2(hz, hx), hy, 0], n * 4); gB.set([0.012 + rnd() * 0.012, 0.25 + rnd() * 0.4, rnd()], n * 3); gC.set(mixc([1, 0.9, 0.78], [0.8, 0.88, 1], rnd()), n * 3); continue; }
-        var q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = rnd() < 0.012, near = Math.min(1, rn / 0.2);
+        var fine = n >= GB, q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = !fine && rnd() < 0.012, near = Math.min(1, rn / 0.2);
         gA.set([r, Math.atan2(z, x), gauss() * (0.018 + 0.13 * Math.exp(-rn * 10)), 0], n * 4);
-        gB.set([big ? 0.017 + rnd() * 0.01 : 0.0075 + rnd() * 0.0045, (big ? 0.8 : 0.115 + rnd() * 0.15) * (0.8 + 0.2 * near), rnd()], n * 3); gC.set(q.col, n * 3);
+        gB.set([big ? 0.017 + rnd() * 0.01 : fine ? 0.002 + rnd() * 0.0022 : 0.0075 + rnd() * 0.0045, (big ? 0.8 : fine ? 0.2 + rnd() * 0.3 : 0.115 + rnd() * 0.15) * (0.8 + 0.2 * near), rnd()], n * 3); gC.set(q.col, n * 3);
       }
     })();
     var gAB = buffer(gA), gBB = buffer(gB), gCB = buffer(gC);
@@ -355,9 +355,9 @@
       gl.uniformMatrix4fv(galP.u.uV, false, Vm); gl.uniformMatrix4fv(galP.u.uP, false, Pm); gl.uniformMatrix3fv(galP.u.uL, false, LEANM);
       gl.uniform1f(galP.u.uT, still ? 0 : mt); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
       selK += ((sel ? 0.5 : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
-      gl.uniform1f(galP.u.uGlow, 0); gl.drawArrays(gl.POINTS, 0, GN);
+      var cl = Math.max(0, Math.min(1, (st.dist - 0.8) / 6)); gl.uniform1f(galP.u.uGlow, 1.3 - 0.3 * cl); gl.drawArrays(gl.POINTS, 0, GN);
       gl.useProgram(glowP.p);
-      gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 5.2); gl.uniform1f(glowP.u.uK, tin * (0.55 + 0.45 * selK));
+      gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 5.2 * Math.pow(Math.min(1, st.dist / HOME.dist), 0.7)); gl.uniform1f(glowP.u.uK, tin * (0.55 + 0.45 * selK) * (0.6 + 0.4 * Math.min(1, st.dist / 5)));
       attr(glowP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       gl.useProgram(pointP.p);
       gl.uniformMatrix4fv(pointP.u.uV, false, Vm); gl.uniformMatrix4fv(pointP.u.uP, false, Pm); gl.uniformMatrix4fv(pointP.u.uM, false, ID);
@@ -391,7 +391,7 @@
         labs.forEach(function (l) { if (l.p && keep.indexOf(l.p) < 0) { l.p = null; l.el.classList.remove("is-on"); } else if (l.p) used.push(l.p); });
         keep.forEach(function (p) { if (used.indexOf(p) >= 0) return; var l = labs.filter(function (x) { return !x.p; })[0]; if (l) { l.p = p; l.el.textContent = p.r.t; l.el.classList.add("is-on"); } });
       }
-      labs.forEach(function (l) { if (l.p) { if (l.p === hot || !l.p.vis || l.p.sy > H - 100 || l.p.sy < 84 || l.p.sx < 24 || l.p.sx > W - 120) l.el.classList.remove("is-on"); else { l.el.classList.add("is-on"); l.el.style.transform = "translate(" + Math.round(l.p.sx + 12) + "px," + Math.round(l.p.sy - 9) + "px)"; } } });
+      labs.forEach(function (l) { if (l.p) { if (l.p === hot || !l.p.vis || l.p.sy > H - 100 || l.p.sy < 84 || l.p.sx < 24 || l.p.sx > W - 120 || (hot && Math.abs(l.p.sy - hot.sy - 20) < 70 && (tip.classList.contains("is-left") ? l.p.sx < hot.sx + 20 && l.p.sx > hot.sx - 560 : l.p.sx > hot.sx - 250 && l.p.sx < hot.sx + 330))) l.el.classList.remove("is-on"); else { l.el.classList.add("is-on"); l.el.style.transform = "translate(" + Math.round(l.p.sx + 12) + "px," + Math.round(l.p.sy - 9) + "px)"; } } });
       // the names of the regions: nearer ones brighter, and none on top of another
       CL.forEach(function (c) { c.on = project(c.w, scr); c.x = scr[0]; c.y = scr[1]; c.d = Math.sqrt(dist2(eye, c.w)); });
       for (var it = 0; it < 3; it++) for (var a = 0; a < CL.length; a++) for (var b = a + 1; b < CL.length; b++) {
