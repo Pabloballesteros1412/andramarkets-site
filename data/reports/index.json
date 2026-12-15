@@ -23,6 +23,29 @@
       "pages": 6
     },
     {
+      "slug": "2026-257-ether-and-the-altcoins",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Worse Than Bitcoin: Ether and the Altcoins in 2026",
+      "summary": "Ether −53.4% in 2026 to $1,383, worse than Bitcoin; Solana −55%, XRP −60%, only Hyperliquid up. Ether ETFs −$1.8bn, 36.5% of ETH staked, Ethereum fees down to $170m, drawdowns of 70-90%.",
+      "tags": [
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-256-stablecoins-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "The Year the Dollar Tokens Stopped Growing: Stablecoins in 2026",
+      "summary": "Stablecoins fell 7% in 2026 to $281bn after a record $312bn in May; USDT holds 61%, USDC 25%. Tether holds $123bn of T-bills, Circle is down 45%, GENIUS rules start 18 Jan and payments keep growing.",
+      "tags": [
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-253-lithium-short-recovery",
       "date": "2026-12-15",
       "type": "research",
