@@ -1160,27 +1160,33 @@ def load_fear(site):
 
 def fear_page(site, d=None, hist=None):
     """Under the head, as Derivatives draws its pulse: today's figure with its word and the last year as a line of
-    amber light, Bitcoin's price dim behind it. Then the year by mood, every spell of extreme fear or greed with what
+    amber light, Bitcoin's price dim behind it; at the right, three months, a year or every day kept. Then the year by mood, every spell of extreme fear or greed with what
     Bitcoin did during it, and the Latest panel. From .cache/crypto/feargreed.json (tools/crypto_data.py,
     CoinMarketCap, the secret CMC_API_KEY); without it the page says its data is pending."""
     days = load_fear(site)
     if not days:
         return pending(site, FEAR, "Fear &amp; Greed")
-    days = [(x, round(v)) for x, v in days[-366:]]
-    n, d0, (last_day, last) = len(days), dt.date.fromisoformat(days[0][0]), days[-1]
-    word, when = fear_name(last), day_name(last_day)
+    # every day CoinMarketCap has kept goes to the line; the panels and Latest read the last year
+    full = [(x, round(v)) for x, v in days]
+    f0 = dt.date.fromisoformat(full[0][0])
     # Bitcoin's close on each of those days; today's is the live price, which the daily closes do not hold yet
-    px = [None] * n
+    pall = [None] * len(full)
     if hist:
         h0 = dt.date.fromisoformat(hist["start"])
-        for i, (x, _) in enumerate(days):
+        for i, (x, _) in enumerate(full):
             k = (dt.date.fromisoformat(x) - h0).days
-            px[i] = hist["p"][k] if 0 <= k < len(hist["p"]) else None
-    if d and px[-1] is None:
-        px[-1] = d["coins"][0]["price"]
-    has_px = sum(1 for v in px if v) > n * 0.8
-    data = {"start": days[0][0], "d": [(dt.date.fromisoformat(x) - d0).days for x, _ in days], "v": [v for _, v in days],
-            "p": [round(v) if v else None for v in px] if has_px else None}
+            pall[i] = hist["p"][k] if 0 <= k < len(hist["p"]) else None
+    if d and pall[-1] is None:
+        pall[-1] = d["coins"][0]["price"]
+    has_px = sum(1 for v in pall if v) > len(full) * 0.8
+    data = {"start": full[0][0], "d": [(dt.date.fromisoformat(x) - f0).days for x, _ in full], "v": [v for _, v in full],
+            "p": [round(v) if v else None for v in pall] if has_px else None}
+    days, px = full[-366:], pall[-366:]
+    n, (last_day, last) = len(days), days[-1]
+    word, when = fear_name(last), day_name(last_day)
+    span = (dt.date.fromisoformat(last_day) - f0).days
+    chips = "".join(f'<button type="button" class="chip" data-back="{b}" aria-pressed="{"true" if b == 365 else "false"}">{lab}</button>'
+                    for b, lab in ((91, "3M"), (365, "1Y"), (0, "All")) if b == 365 or span > 400)
 
     def ago(k):
         want = (dt.date.fromisoformat(last_day) - dt.timedelta(days=k)).isoformat()
@@ -1218,9 +1224,9 @@ def fear_page(site, d=None, hist=None):
       <p class="lede">The mood of the crypto market, from 0, extreme fear, to 100, extreme greed.</p>
       <p class="note__meta"><span>CoinMarketCap</span><span>{when}</span><span>Refreshed at every deploy</span></p>
       <section class="vr dvh fgh" aria-label="The Fear and Greed Index over the last year" hidden>
-        <canvas class="vr__c" role="img" aria-label="CoinMarketCap's Fear and Greed Index each day since {day_name(days[0][0])}{", with Bitcoin's price behind it" if has_px else ""}. On {when} it stood at {last}, {word.lower()}."></canvas>
+        <canvas class="vr__c" role="img" aria-label="CoinMarketCap's Fear and Greed Index each day since {day_name(full[0][0])}{", with Bitcoin's price behind it" if has_px else ""}. On {when} it stood at {last}, {word.lower()}."></canvas>
         <p class="vr__date dvh__fig"><b>{last}</b><span>{word}</span></p>
-        <div class="vr__ctl"><button class="btn btn--ghost vr__replay" type="button">Replay</button></div>
+        <div class="vr__ctl"><div class="filters dd__ranges" role="group" aria-label="Days on show">{chips}</div><button class="btn btn--ghost vr__replay" type="button">Replay</button></div>
         <p class="lens-read vr__read" aria-live="polite"></p>
       </section>
     </header>
@@ -1234,7 +1240,7 @@ def fear_page(site, d=None, hist=None):
   </div>
   <script type="application/json" id="fg-data">{json.dumps(data, separators=(",", ":"))}</script>
 </main>"""
-    return site.shell(title="Fear &amp; Greed: Crypto: Andra Markets", desc=f"CoinMarketCap's Fear and Greed Index for crypto: {last} of 100, {word.lower()}, on {when}, with every day of the last year beside Bitcoin's price.",
+    return site.shell(title="Fear &amp; Greed: Crypto: Andra Markets", desc=f"CoinMarketCap's Fear and Greed Index for crypto: {last} of 100, {word.lower()}, on {when}, with every day since {day_name(full[0][0])} beside Bitcoin's price.",
                       body=body, home="../../", base="../../", path=FEAR, scripts=("crypto-fear.js",))
 
 
