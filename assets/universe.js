@@ -59,8 +59,8 @@
         var u = rnd() * acc, lo = 0, hi = S * S - 1, mid; while (lo < hi) { mid = (lo + hi) >> 1; if (cdf[mid] < u) lo = mid + 1; else hi = mid; }
         var o = lo * 4, r = px[o] / 255, g = px[o + 1] / 255, b = px[o + 2] / 255, m = Math.max(r, g, b, 0.02); r /= m; g /= m; b /= m;
         var a = (r + g + b) / 3, k = 3.4;   // its colour, made plain: full brightness, more than its own saturation
-        var rr = radA[lo], pal = rr < 0.16 ? mixc([1, 0.6, 0.1], [1, 0.3, 0.42], rr / 0.16) : rr < 0.36 ? mixc([1, 0.3, 0.42], [0.58, 0.3, 1], (rr - 0.16) / 0.2) : rr < 0.6 ? mixc([0.58, 0.3, 1], [0.16, 0.48, 1], (rr - 0.36) / 0.24) : mixc([0.16, 0.48, 1], [0.08, 0.78, 1], Math.min(1, (rr - 0.6) / 0.35));
-        var c = mixc([Math.max(0, Math.min(1, a + (r - a) * k)), Math.max(0, Math.min(1, a + (g - a) * k)), Math.max(0, Math.min(1, a + (b - a) * k))], pal, rr < 0.16 ? 0.86 : 0.76);
+        var rr = radA[lo], pal = rr < 0.16 ? mixc([0.92, 0.62, 1], [1, 0.28, 0.72], rr / 0.16) : rr < 0.36 ? mixc([1, 0.28, 0.72], [0.58, 0.3, 1], (rr - 0.16) / 0.2) : rr < 0.6 ? mixc([0.58, 0.3, 1], [0.16, 0.48, 1], (rr - 0.36) / 0.24) : mixc([0.16, 0.48, 1], [0.08, 0.78, 1], Math.min(1, (rr - 0.6) / 0.35));
+        var c = mixc([Math.max(0, Math.min(1, a + (r - a) * k)), Math.max(0, Math.min(1, a + (g - a) * k)), Math.max(0, Math.min(1, a + (b - a) * k))], pal, rr < 0.3 ? 1 : 0.76 + 0.24 * Math.max(0, (0.45 - rr) / 0.15));
         return { x: ((lo % S) + 0.5 + gauss() * 0.75) / S * 2 - 1, z: (Math.floor(lo / S) + 0.5 + gauss() * 0.75) / S * 2 - 1, col: c };   // spread past its own cell, so no grid shows close in
       };
     }
@@ -158,12 +158,12 @@
       var at = sampler(4.2, 0, 0.98);
       var GH = 0;
       for (var n = 0; n < GN; n++) {
-        if (n >= GN - GH) { var hx = gauss() * 1.7, hy = gauss() * 1.1, hz = gauss() * 1.7; gA.set([Math.sqrt(hx * hx + hz * hz), Math.atan2(hz, hx), hy, 0], n * 4); gB.set([0.012 + rnd() * 0.012, 0.25 + rnd() * 0.4, rnd()], n * 3); gC.set(mixc([1, 0.9, 0.78], [0.8, 0.88, 1], rnd()), n * 3); continue; }
+        if (n >= GN - GH) { var hx = gauss() * 1.7, hy = gauss() * 1.1, hz = gauss() * 1.7; gA.set([Math.sqrt(hx * hx + hz * hz), Math.atan2(hz, hx), hy, 0], n * 4); gB.set([0.012 + rnd() * 0.012, 0.25 + rnd() * 0.4, rnd()], n * 3); gC.set(mixc([1, 0.94, 1], [0.8, 0.88, 1], rnd()), n * 3); continue; }
         var fine = n >= GB, q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = !fine && rnd() < 0.012, near = Math.min(1, rn / 0.2);
         var bul = rnd() < (fine ? 0.07 : 0.1), by = 0;
         if (bul) {   // the bulge: a ball of old gold stars about the core, flatter than it is wide
           var bs = rnd() < 0.28 ? 0.6 : 0.3; x = gauss() * bs; z = gauss() * bs; by = gauss() * bs * 0.72; r = Math.sqrt(x * x + z * z); rn = r / RG; near = Math.min(1, rn / 0.2);
-          var br = Math.min(1, Math.sqrt(r * r + by * by * 2.8) / 0.95); q = { col: mixc(mixc([1, 0.7, 0.24], [1, 0.4, 0.34], br), [1, 0.93, 0.8], rnd() * 0.18) };
+          var br = Math.min(1, Math.sqrt(r * r + by * by * 2.8) / 0.95); q = { col: mixc(mixc([0.9, 0.66, 1], [1, 0.3, 0.72], br), [1, 0.95, 1], rnd() * 0.18) };
         }
         gA.set([r, Math.atan2(z, x), bul ? by : gauss() * (0.03 + 0.012 * rn + 0.16 * Math.exp(-rn * 8)), 0], n * 4);
         gB.set([big ? 0.017 + rnd() * 0.01 : fine ? 0.002 + rnd() * 0.0022 : 0.0075 + rnd() * 0.0045, (big ? 0.8 : fine ? 0.2 + rnd() * 0.3 : 0.115 + rnd() * 0.15) * (0.8 + 0.2 * near), rnd()], n * 3); gC.set(q.col, n * 3);
