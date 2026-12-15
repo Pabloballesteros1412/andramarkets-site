@@ -52,7 +52,7 @@
     function sampler(pow, rmin, rmax) {
       var cdf = new Float32Array(S * S), acc = 0, n, rr, mean, l;
       for (n = 0; n < S * S; n++) { rr = radA[n]; l = 0;
-        if (rr >= rmin && rr <= rmax) { mean = ringS[Math.floor(rr * 71)] / Math.max(1, ringN[Math.floor(rr * 71)]) + 0.02; l = Math.pow(Math.min(2.2, lumA[n] / mean), pow) * Math.pow(mean, 0.85) * Math.max(0, lumA[n] - 0.05); }
+        if (rr >= rmin && rr <= rmax) { mean = ringS[Math.floor(rr * 71)] / Math.max(1, ringN[Math.floor(rr * 71)]) + 0.02; l = Math.pow(Math.min(1.35, lumA[n] / mean), pow) * Math.pow(mean, 0.8) * Math.max(0, lumA[n] - 0.07); }
         acc += l; cdf[n] = acc; }
       return function () {
         var u = rnd() * acc, lo = 0, hi = S * S - 1, mid; while (lo < hi) { mid = (lo + hi) >> 1; if (cdf[mid] < u) lo = mid + 1; else hi = mid; }
@@ -108,16 +108,16 @@
         "  r += .008 * sin(uT * (.35 + aB.z * .3) + ph);",
         "  vec4 mv = uV * vec4(uL * vec3(r * cos(th), aA.z, r * sin(th)), 1.);",
         "  float born = smoothstep(0., 1., uIn * 2.6 - aA.x * .4 - aB.z * .3);",   // it lights from the centre outwards
-        "  float s = aB.x * uScale / -mv.z, m = 1.5 * uPR; gl_PointSize = max(s, m) * mix(1., 9., uGlow);",
+        "  float s = aB.x * uScale / -mv.z, m = 1.15 * uPR; gl_PointSize = max(s, m) * mix(1., 9., uGlow);",
         "  vA = aB.y * uK * mix(1., .05, uGlow) * born * min(1., s * s / (m * m)) * (.8 + .2 * sin(uT * 1.3 + ph * 3.));",
         "  vC = aC; gl_Position = uP * mv; }"].join("\n"),
-      "precision highp float; varying float vA; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float a = exp(-d * 5.5) * vA; gl_FragColor = vec4(vC * a, 0.); }");
+      "precision highp float; varying float vA; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float a = smoothstep(1., .25, d) * vA; gl_FragColor = vec4(vC * a, 0.); }");
     var glowP = program(
       "attribute vec2 a; uniform vec3 uR, uU; uniform mat4 uVP; uniform float uSize; varying vec2 vP; void main(){ vP = a * 2.; gl_Position = uVP * vec4((uR * a.x + uU * a.y) * uSize, 1.); }",
       ["precision highp float; varying vec2 vP; uniform float uK;",
         "void main(){ float d = length(vP), e = 1. - smoothstep(.55, 1., d);",
-        "  float heart = exp(-d * d * 900.) * 1.6 + exp(-d * d * 140.) * .7, bloom = exp(-d * d * 22.) * .34 + exp(-d * 4.) * .12;",
-        "  float streak = exp(-abs(vP.y) * 150.) * exp(-abs(vP.x) * 3.4) * .85 + exp(-abs(vP.y) * 40.) * exp(-abs(vP.x) * 6.) * .22;",
+        "  float heart = exp(-d * d * 1600.) * 1.6 + exp(-d * d * 300.) * .5, bloom = exp(-d * d * 60.) * .22 + exp(-d * 7.) * .05;",
+        "  float streak = exp(-abs(vP.y) * 220.) * exp(-abs(vP.x) * 4.5) * .7;",
         "  vec3 c = vec3(1., .96, .88) * heart + vec3(1., .72, .38) * bloom + vec3(1., .84, .6) * streak;",
         "  gl_FragColor = vec4(c * e * uK, 0.); }"].join("\n"));
     // a point of light: a small hard core and a faint halo, never smaller than a couple of pixels
@@ -129,7 +129,7 @@
         "  vA = aBright * tw * aDim * born * min(1., s / (uMin * uPR)); vC = aColor; gl_Position = uP * mv; }"].join("\n"),
       ["precision highp float; varying vec3 vC; varying float vA, vS;",
         "void main(){ vec2 p = (gl_PointCoord - .5) * 6.; float d = length(p); if (d > 3.) discard; float px = d * vS * .5, cr = .75 + vS * .07;",
-        "  float core = exp(-px * px / (cr * cr)) * 1.7, halo = exp(-d * 4.) * .34;",
+        "  float core = exp(-px * px / (cr * cr)) * 1.7, halo = exp(-d * 6.) * .16;",
         "  vec2 q = abs(p); float ray = (exp(-q.y * vS * 1.3) * exp(-q.x * 1.5) + exp(-q.x * vS * 1.3) * exp(-q.y * 1.5)) * .5 * smoothstep(3., 1.2, d);",
         "  float a = (core + halo + ray) * vA; gl_FragColor = vec4(mix(vC, vec3(1.), clamp(core * .7 + ray * .5, 0., 1.)) * a, 0.); }"].join("\n"));
     var lineP = program(
@@ -150,15 +150,15 @@
     var quad = buffer(new Float32Array([-0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5]));
 
     // the galaxy's points: thicker at the core, a few of them larger
-    var WHITE = [0.97, 0.98, 1], GN = window.innerWidth < 900 ? 80000 : 230000, gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
+    var WHITE = [0.97, 0.98, 1], GN = window.innerWidth < 900 ? 60000 : 170000, gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
     (function () {
-      var at = sampler(2.6, 0, 0.98);
-      var GH = Math.floor(GN * 0.035);
+      var at = sampler(4.2, 0, 0.98);
+      var GH = 0;
       for (var n = 0; n < GN; n++) {
         if (n >= GN - GH) { var hx = gauss() * 1.7, hy = gauss() * 1.1, hz = gauss() * 1.7; gA.set([Math.sqrt(hx * hx + hz * hz), Math.atan2(hz, hx), hy, 0], n * 4); gB.set([0.012 + rnd() * 0.012, 0.25 + rnd() * 0.4, rnd()], n * 3); gC.set(mixc([1, 0.9, 0.78], [0.8, 0.88, 1], rnd()), n * 3); continue; }
-        var q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = rnd() < 0.02, near = Math.min(1, rn / 0.2);
+        var q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = rnd() < 0.012, near = Math.min(1, rn / 0.2);
         gA.set([r, Math.atan2(z, x), gauss() * (0.018 + 0.13 * Math.exp(-rn * 10)), 0], n * 4);
-        gB.set([big ? 0.02 + rnd() * 0.014 : 0.008 + rnd() * 0.006, (big ? 0.85 : 0.2 + rnd() * 0.3) * (0.8 + 0.2 * near), rnd()], n * 3); gC.set(q.col, n * 3);
+        gB.set([big ? 0.017 + rnd() * 0.01 : 0.0075 + rnd() * 0.0045, (big ? 0.8 : 0.13 + rnd() * 0.17) * (0.8 + 0.2 * near), rnd()], n * 3); gC.set(q.col, n * 3);
       }
     })();
     var gAB = buffer(gA), gBB = buffer(gB), gCB = buffer(gC);
@@ -337,7 +337,6 @@
       gl.uniformMatrix4fv(galP.u.uV, false, Vm); gl.uniformMatrix4fv(galP.u.uP, false, Pm); gl.uniformMatrix3fv(galP.u.uL, false, LEANM);
       gl.uniform1f(galP.u.uT, still ? 0 : t); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
       selK += ((sel ? 0.5 : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
-      gl.uniform1f(galP.u.uGlow, 1); gl.drawArrays(gl.POINTS, 0, Math.floor(GN / 7));   // a soft light of its own colours under the points
       gl.uniform1f(galP.u.uGlow, 0); gl.drawArrays(gl.POINTS, 0, GN);
       gl.useProgram(glowP.p);
       gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 5.2); gl.uniform1f(glowP.u.uK, tin * (0.55 + 0.45 * selK));
