@@ -89,6 +89,30 @@
       "pages": 6
     },
     {
+      "slug": "2026-219-anatomy-of-inflation",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Anatomy of 3.7%: What Is Driving US Inflation, and the Path Into 2027",
+      "summary": "US CPI is 3.7%: energy up 14% on the Iran war, core goods 0.7%, services 3.6%. Base effects take headline to about 2.8% by March, but core runs at a 3.6% three-month pace, so rate relief waits.",
+      "tags": [
+        "macro",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-218-the-shrinking-workforce",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Fewer Jobs, Fewer Workers: The US Labour Market After a Negative Payroll Print",
+      "summary": "US payrolls fell 6,000 in November yet unemployment dropped to 4.0% as 178,000 left the labour force. A low-hire, low-fire market short of workers, with real wages falling, gives a hiking Fed no reason to stop.",
+      "tags": [
+        "macro",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-217-buybacks-2026",
       "date": "2026-12-15",
       "type": "research",
