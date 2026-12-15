@@ -23,6 +23,30 @@
       "pages": 6
     },
     {
+      "slug": "2026-215-the-2026-scoreboard",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "The 2026 Scoreboard: Oil Up 39%, Bitcoin Down 48%, the S&P 500 Up 2%",
+      "summary": "To 14 Dec: S&P 500 +2.0%, equal weight +9.4%, Brent +39.3%, dollar +7.8%, Taiex +27.8%, gold −15.0%, Bitcoin −47.8%. The 2-year yield is up 125bp. Five dated turning points, from Warsh's nomination to Huang's exit.",
+      "tags": [
+        "equities",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-214-oracle-funded-to-2030",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Oracle Beats, Burns $24 Billion and Says It Is Funded to 2030",
+      "summary": "Oracle's revenue rose 38% to $22.1bn and cloud infrastructure 146%, but capex hit $30.8bn and free cash flow −$24.4bn. The backlog fell to $638bn. 'Fully funded' to 2030 rests on $110bn from customers and suppliers.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-213-hike-then-slide",
       "date": "2026-12-12",
       "type": "weekly",
