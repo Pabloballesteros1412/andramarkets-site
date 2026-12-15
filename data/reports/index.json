@@ -1,6 +1,17 @@
 {
   "reports": [
     {
+      "slug": "2026-258-robotics-and-humanoids",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Robots in 2026: Arms That Earn, Humanoids Priced on Hope",
+      "summary": "Record 603,307 robots installed in 2025, China 59%. Fanuc at 22.5x earnings; Unitree ≈$44bn at ~170x sales; Agility $2.6bn on $0.36m sales; UBTech −47%. Optimus production began, no units disclosed.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-253-lithium-short-recovery",
       "date": "2026-12-15",
       "type": "research",
