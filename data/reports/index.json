@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-263-carriers-vs-satellites",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "A Fourth Network Overhead: AT&T, Verizon and T-Mobile Against the Satellites",
+      "summary": "SpaceX's 800 MHz deal cut T-Mobile 13.3% in a day; Verizon is up 19% in 2026, T-Mobile down 22%, AST down 68%. The spectrum deals, Starlink's 13.6m subscribers, Amazon Leo and what carrier prices assume.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-262-fees-up-shares-down",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Fees Up, Shares Down: The Alternative Asset Managers in 2026",
+      "summary": "Six alternative managers grew Q3 fee earnings 6% to 27% and raised $211bn, yet five shares fell 23% to 42% in 2026. The queues at semi-liquid credit funds, insurance spreads and what the prices now assume.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-259-quantum-stocks",
       "date": "2026-12-15",
       "type": "research",
