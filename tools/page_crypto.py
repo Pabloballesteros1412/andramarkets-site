@@ -90,8 +90,9 @@ def pages(site):
         out = {"crypto/": cshell(site, title="Crypto: Andra Markets", desc="Where the coins trade, and what they are worth.",
                                      body=body, home="../", base="../", path="crypto/")}
         for path, title in SECTIONS:
-            if path not in (PULSE, LIQ):
+            if path not in (PULSE, LIQ, FEAR):
                 out[path] = pending(site, path, title)
+        out[FEAR] = fear_page(site)
         out[PULSE] = pulse_page(site)
         out[LIQ] = liq_page(site)
         return out
@@ -170,6 +171,7 @@ def pages(site):
     out["crypto/stablecoins/"] = defi_page(site, d, load_defi(site))
     out[PULSE] = pulse_page(site)
     out[LIQ] = liq_page(site)
+    out[FEAR] = fear_page(site)
     return out
 
 
@@ -274,7 +276,7 @@ def net_layer(nw):
 
 
 def landing(site, d, when, trade, nw):
-    """The group's front: the Earth in the middle, the seven sections either side of it, by name alone (owner, 28 Nov 2026)."""
+    """The group's front: the Earth in the middle, the sections either side of it, five and five, by name alone (owner, 28 Nov 2026)."""
     layers = {}
     if trade:
         layers["trade"] = {"places": trade["places"]}
@@ -308,7 +310,8 @@ TRADES = "crypto/exchanges/"
 COMPARE = "crypto/compare/"
 PULSE = "crypto/pulse/"
 LIQ = "crypto/liquidations/"
-SECTIONS = ((TRADES, "Where it trades"), ("crypto/prices/", "Prices"), (COMPARE, "Compare"), ("crypto/bitcoin/", "Bitcoin"), (PULSE, "Pulse"), (LIQ, "Liquidations"), ("crypto/derivatives/", "Derivatives"), ("crypto/network/", "Network"), ("crypto/stablecoins/", "Stablecoins &amp; DeFi"))
+FEAR = "crypto/fear-greed/"
+SECTIONS = ((TRADES, "Where it trades"), ("crypto/prices/", "Prices"), (COMPARE, "Compare"), ("crypto/bitcoin/", "Bitcoin"), (PULSE, "Pulse"), (LIQ, "Liquidations"), ("crypto/derivatives/", "Derivatives"), ("crypto/network/", "Network"), ("crypto/stablecoins/", "Stablecoins &amp; DeFi"), (FEAR, "Fear &amp; Greed"))
 HALVINGS = (("2012-11-28", 210000), ("2016-07-09", 420000), ("2020-05-11", 630000), ("2024-04-20", 840000))
 MON = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
 
@@ -1136,6 +1139,54 @@ def derivs_page(site, d, hist, dv):
 </main>"""
     return cshell(site, title="Derivatives: Crypto: Andra Markets", desc=f"Bitcoin's derivatives on Deribit: DVOL at {last_dvol:.0f}%, the perpetual's funding, the futures curve, the volatility smile and every option expiry with its max pain.",
                       body=body, home="../../", base="../../", path=path, scripts=("crypto-derivs.js",))
+
+
+# ---- Fear & Greed (crypto/fear-greed/; owner, 15 Dec 2026, asked for by a reader of the Forum: a section of its
+# own at the right of the front, in the group's amber light, with "not one line that is not needed") ----
+def fear_name(v):
+    """CoinMarketCap's own five bands of its index."""
+    return "Extreme fear" if v < 20 else "Fear" if v < 40 else "Neutral" if v < 60 else "Greed" if v < 80 else "Extreme greed"
+
+
+def load_fear(site):
+    try:
+        m = json.loads((site.ROOT / ".cache" / "crypto" / "feargreed.json").read_text(encoding="utf-8"))
+        days = sorted((k, v) for k, v in (m.get("days") or {}).items() if isinstance(v, (int, float)))
+        dt.date.fromisoformat(days[0][0]), dt.date.fromisoformat(days[-1][0])
+        return days if len(days) >= 30 else None
+    except (OSError, ValueError, IndexError, AttributeError):
+        return None
+
+
+def fear_page(site):
+    """The figure, its word and the last year as a line of amber light under the head, as Derivatives draws its
+    pulse. Nothing else: no grid, no axes, no panels. From .cache/crypto/feargreed.json (tools/crypto_data.py,
+    CoinMarketCap, the secret CMC_API_KEY); without it the page says its data is pending."""
+    days = load_fear(site)
+    if not days:
+        return pending(site, FEAR, "Fear &amp; Greed")
+    days = days[-366:]
+    d0, (last_day, last) = dt.date.fromisoformat(days[0][0]), days[-1]
+    data = {"start": days[0][0], "d": [(dt.date.fromisoformat(x) - d0).days for x, _ in days], "v": [round(v) for _, v in days]}
+    word, when = fear_name(last), day_name(last_day)
+    body = f"""<main id="main" class="page dd cs-page fgp">
+  <div class="wrap">
+    <header class="page__head dd__head">
+      <h1 class="page__title">Fear &amp; Greed</h1>
+      <p class="lede">The mood of the crypto market, from 0, extreme fear, to 100, extreme greed.</p>
+      <p class="note__meta"><span>CoinMarketCap</span><span>{when}</span><span>Refreshed at every deploy</span></p>
+      <section class="vr dvh fgh" aria-label="The Fear and Greed Index over the last year" hidden>
+        <canvas class="vr__c" role="img" aria-label="CoinMarketCap's Fear and Greed Index each day since {day_name(days[0][0])}. On {when} it stood at {round(last)}, {word.lower()}."></canvas>
+        <p class="vr__date dvh__fig" aria-live="polite"><b>{round(last)}</b><span>{word}</span></p>
+      </section>
+      <noscript><p class="lede">On {when} it stood at {round(last)}, {word.lower()}.</p></noscript>
+    </header>
+    {more(site, FEAR, "../../")}
+  </div>
+  <script type="application/json" id="fg-data">{json.dumps(data, separators=(",", ":"))}</script>
+</main>"""
+    return site.shell(title="Fear &amp; Greed: Crypto: Andra Markets", desc=f"CoinMarketCap's Fear and Greed Index for crypto: {round(last)} of 100, {word.lower()}, on {when}, and every day of the last year.",
+                      body=body, home="../../", base="../../", path=FEAR, scripts=("crypto-fear.js",))
 
 
 # ---- Network (crypto/network/; owner-approved sketch, 28 Nov 2026: both pieces, the Lightning nodes on the whole
