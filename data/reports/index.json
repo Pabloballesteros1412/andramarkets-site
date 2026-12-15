@@ -1,6 +1,30 @@
 {
   "reports": [
     {
+      "slug": "2026-253-lithium-short-recovery",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Lithium’s Short Recovery: Prices Halve, the Stocks Lose 45%, 2027 Turns to Surplus",
+      "summary": "China lithium carbonate fell 52% from its 26 Jan high to ¥86,900. Albemarle is −44.7% and CATL −43.4%. Storage demand is up 73%, EV sales only 5%. The CATL mine is idle and 2027 forecasts show a small surplus.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-252-uranium-at-90",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Uranium at $90, Miners Down a Third: The Fuel Holds, the Equities Break",
+      "summary": "Spot uranium is up 10% in 2026 and the term price is a record $98.50, yet Cameco is down 31%, URNM 33% and the Sprott trust trades 19% below NAV. Demand, Kazatomprom, Cameco and why the equities broke.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-243-softbank-in-2026",
       "date": "2026-12-15",
       "type": "research",
