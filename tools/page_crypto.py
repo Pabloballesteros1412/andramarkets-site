@@ -1220,6 +1220,7 @@ def fear_page(site, d=None, hist=None):
       <section class="vr dvh fgh" aria-label="The Fear and Greed Index over the last year" hidden>
         <canvas class="vr__c" role="img" aria-label="CoinMarketCap's Fear and Greed Index each day since {day_name(days[0][0])}{", with Bitcoin's price behind it" if has_px else ""}. On {when} it stood at {last}, {word.lower()}."></canvas>
         <p class="vr__date dvh__fig"><b>{last}</b><span>{word}</span></p>
+        <div class="vr__ctl"><button class="btn btn--ghost vr__replay" type="button">Replay</button></div>
         <p class="lens-read vr__read" aria-live="polite"></p>
       </section>
     </header>

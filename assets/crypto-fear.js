@@ -1,10 +1,11 @@
 /* Crypto: Fear & Greed (crypto/fear-greed/; owner, 15 Dec 2026: a section of its own, in the group's light, with
    "not one line that is not needed"). From the JSON in the page (CoinMarketCap's index, one reading a day).
    Under the page head, the last year as a line of amber light with a soft fall of light under it, drawn from its
-   first day to today in about three seconds, as Derivatives draws its pulse. Today's figure stands large at the
+   first day to today in five seconds, as Derivatives draws its pulse; Replay draws it again. Once drawn it stays
+   alive while it is on screen: today's light breathes and every eight seconds a beat of light runs along the line. Today's figure stands large at the
    left with its word; behind the line, dim, Bitcoin's price on its own scale. No grid and no axes: the index is
    always 0 to 100, and the year's highest and lowest days carry their level and date. Once drawn, pointing at the line or the arrow keys read out any day in the figure
-   itself. Under reduced motion it is drawn at once.
+   itself. Under reduced motion it is drawn at once and nothing moves.
    Amber is the group's light, not a rise; the index is a level, so nothing here is red or green. Without this
    script the page keeps its head, its panels and Latest. */
 (function () {
@@ -22,6 +23,7 @@
   var cv = box.querySelector(".vr__c"), fig = box.querySelector(".dvh__fig b"), say = box.querySelector(".dvh__fig span");
   var t0 = Date.parse(J.start), T = J.d.map(function (k) { return t0 + k * DAY; }), V = J.v, N = V.length;
   var f = still ? 1 : 0, raf = 0, at = null, geo = {}, hi = 0, lo = 0;
+  var beat = 0.5, run = null, seen = false, t1 = 0;  // today's light breathing (0 to 1), the beat's place on the line (0 to 1, or none), whether the piece is on screen
   V.forEach(function (v, i) { if (v > V[hi]) hi = i; if (v < V[lo]) lo = i; });
   var P = J.p && J.p.length === N ? J.p : null, pmin = 1e18, pmax = 0, read = box.querySelector(".vr__read");
   if (P) P.forEach(function (v) { if (v != null) { pmin = Math.min(pmin, v); pmax = Math.max(pmax, v); } }); if (P && !(pmax > pmin)) P = null;
@@ -40,14 +42,25 @@
     var grd = c.createLinearGradient(0, Tp, 0, B); grd.addColorStop(0, "rgba(255,176,72,.20)"); grd.addColorStop(1, "rgba(255,176,72,0)");
     c.beginPath(); c.moveTo(X(0), B); for (var i = 0; i <= end; i++) c.lineTo(X(i), Y(V[i])); c.lineTo(X(end), B); c.closePath(); c.fillStyle = grd; c.fill();
     c.globalCompositeOperation = "lighter"; [[16, 0.05], [6, 0.12], [2.2, 0.95]].forEach(function (p) { c.beginPath(); for (var k = 0; k <= end; k++) k ? c.lineTo(X(k), Y(V[k])) : c.moveTo(X(k), Y(V[k])); c.strokeStyle = "rgba(255,176,72," + p[1] + ")"; c.lineWidth = p[0]; c.lineJoin = "round"; c.stroke(); });
-    var hx = X(end), hy = Y(V[end]), gr = c.createRadialGradient(hx, hy, 0, hx, hy, 26); gr.addColorStop(0, "rgba(255,200,120,.95)"); gr.addColorStop(0.25, "rgba(255,176,72,.3)"); gr.addColorStop(1, "rgba(255,176,72,0)"); c.fillStyle = gr; c.beginPath(); c.arc(hx, hy, 26, 0, 7); c.fill(); c.globalCompositeOperation = "source-over";
+    // a beat of light that runs along the line, and today's light, which breathes
+    if (run != null) { var rp = run * (N - 1), r0 = Math.floor(rp), r1 = Math.min(N - 1, r0 + 1), rx = X(r0) + (X(r1) - X(r0)) * (rp - r0), ry = Y(V[r0]) + (Y(V[r1]) - Y(V[r0])) * (rp - r0), fade = Math.sin(Math.PI * run), rg = c.createRadialGradient(rx, ry, 0, rx, ry, 18); rg.addColorStop(0, "rgba(255,225,170," + (0.9 * fade).toFixed(3) + ")"); rg.addColorStop(0.3, "rgba(255,176,72," + (0.28 * fade).toFixed(3) + ")"); rg.addColorStop(1, "rgba(255,176,72,0)"); c.fillStyle = rg; c.beginPath(); c.arc(rx, ry, 18, 0, 7); c.fill(); }
+    var hx = X(end), hy = Y(V[end]), hr = 22 + 12 * beat, gr = c.createRadialGradient(hx, hy, 0, hx, hy, hr); gr.addColorStop(0, "rgba(255,200,120,.95)"); gr.addColorStop(0.25, "rgba(255,176,72," + (0.22 + 0.2 * beat).toFixed(3) + ")"); gr.addColorStop(1, "rgba(255,176,72,0)"); c.fillStyle = gr; c.beginPath(); c.arc(hx, hy, hr, 0, 7); c.fill(); c.globalCompositeOperation = "source-over";
     marks.forEach(function (m) { var p = m[0], s = m[1]; if (p > end) return; var x = X(p), y = Y(V[p]); c.fillStyle = "#ffd99a"; c.beginPath(); c.arc(x, y, 3, 0, 7); c.fill();
       var tx = Math.max(X0 + 38, Math.min(X1 - 38, x)); c.textAlign = "center"; c.font = "400 13px" + FONT; c.fillStyle = "#f2f3f3"; c.fillText(V[p], tx, y + (s < 0 ? -30 : 16)); c.font = "300 12px" + FONT; c.fillStyle = "#a3a8aa"; c.fillText(day(T[p]), tx, y + (s < 0 ? -14 : 32)); });
     if (at != null) { c.fillStyle = "#ffd99a"; c.beginPath(); c.arc(X(at), Y(V[at]), 4, 0, 7); c.fill(); }
     if (read) { var bp = null; if (P) for (var r = sel; r >= 0 && bp == null; r--) bp = P[r]; read.textContent = P ? (at != null ? day(T[sel]) + ": " + V[sel] + ", " + word(V[sel]).toLowerCase() + " · " + tr("Bitcoin") + " " + usd(bp) : tr("The grey line is Bitcoin's price, on its own scale")) : ""; }
     fig.textContent = V[sel]; say.textContent = at != null || f < 1 ? word(V[sel]) + " · " + day(T[sel]) : word(V[sel]);
   }
-  function play() { cancelAnimationFrame(raf); at = null; if (still) { f = 1; draw(); return; } var s0 = performance.now(); f = 0; (function tick(n) { f = Math.max(0, Math.min(1, (n - s0) / 3000)); draw(); if (f < 1) raf = requestAnimationFrame(tick); })(s0); }
+  function ease(x) { return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
+  // drawn from its first day to today in five seconds; then it stays alive while it is on screen: today's light
+  // breathes and, every eight seconds, a beat of light runs the length of the line
+  function frame(n) {
+    raf = 0; if (f < 1) { f = ease(Math.max(0, Math.min(1, (n - t1) / 5000))); if (n - t1 >= 5000) { f = 1; t1 = n; } }
+    else { var k = ((n - t1) % 8000) / 2600; run = k < 1 ? k : null; beat = 0.5 + 0.5 * Math.sin((n - t1) / 900); }
+    draw(); if (seen && !document.hidden) raf = requestAnimationFrame(frame);
+  }
+  function wake() { if (!raf && started && !still && seen && !document.hidden) raf = requestAnimationFrame(frame); }
+  function play() { cancelAnimationFrame(raf); raf = 0; at = null; run = null; beat = 0.5; if (still) { f = 1; draw(); return; } f = 0; t1 = performance.now(); raf = requestAnimationFrame(frame); }
   function pick(e) { if (f < 1) return; var b = cv.getBoundingClientRect(), x = e.clientX - b.left; if (x < geo.X0 - 10 || x > geo.X1 + 10) { if (at != null) { at = null; draw(); } return; }
     var t = T[0] + Math.max(0, Math.min(1, (x - geo.X0) / (geo.X1 - geo.X0))) * (T[N - 1] - T[0]), best = 0; for (var i = 1; i < N; i++) if (Math.abs(T[i] - t) < Math.abs(T[best] - t)) best = i; if (best !== at) { at = best; draw(); } }
   cv.addEventListener("pointermove", pick); cv.addEventListener("pointerdown", pick); cv.addEventListener("pointerleave", function () { if (at != null) { at = null; draw(); } });
@@ -55,6 +68,8 @@
   cv.addEventListener("blur", function () { if (at != null) { at = null; draw(); } });
   box.hidden = false; document.querySelector("main").classList.add("has-race");
   var started = false, go = function () { if (started) return; started = true; play(); };
-  fonts(function () { if ("IntersectionObserver" in window) new IntersectionObserver(function (en, ob) { if (en[0].isIntersecting) { ob.disconnect(); go(); } }).observe(box); else go(); });
+  var rep = box.querySelector(".vr__replay"); if (rep) rep.addEventListener("click", function () { started = true; play(); });
+  fonts(function () { if ("IntersectionObserver" in window) new IntersectionObserver(function (en) { seen = en[0].isIntersecting; if (seen) { go(); wake(); } }).observe(box); else { seen = true; go(); } });
+  document.addEventListener("visibilitychange", wake);
   if ("ResizeObserver" in window) new ResizeObserver(function () { if (started) draw(); }).observe(box);
 })();
