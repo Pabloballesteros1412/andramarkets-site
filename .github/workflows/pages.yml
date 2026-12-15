@@ -48,6 +48,9 @@ on:
         required: false
       ARCGIS_API_KEY:
         required: false
+      # Crypto's Fear & Greed (CoinMarketCap). Callers that fetch everything pass it; a strip_only call does not need it.
+      CMC_API_KEY:
+        required: false
 
 permissions:
   contents: read
