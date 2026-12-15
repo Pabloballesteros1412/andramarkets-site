@@ -2,11 +2,11 @@
    "not one line that is not needed"). From the JSON in the page (CoinMarketCap's index, one reading a day).
    Under the page head, the last year as a line of amber light with a soft fall of light under it, drawn from its
    first day to today in about three seconds, as Derivatives draws its pulse. Today's figure stands large at the
-   left with its word. No grid and no axes: the scale is always 0 to 100, and the year's highest and lowest days
-   carry their level and date. Once drawn, pointing at the line or the arrow keys read out any day in the figure
+   left with its word; behind the line, dim, Bitcoin's price on its own scale. No grid and no axes: the index is
+   always 0 to 100, and the year's highest and lowest days carry their level and date. Once drawn, pointing at the line or the arrow keys read out any day in the figure
    itself. Under reduced motion it is drawn at once.
    Amber is the group's light, not a rise; the index is a level, so nothing here is red or green. Without this
-   script the page keeps its head and a sentence with today's figure. */
+   script the page keeps its head, its panels and Latest. */
 (function () {
   "use strict";
   function tr(s) { return window.AndraI18n ? window.AndraI18n.t(s) : s; }
@@ -23,6 +23,9 @@
   var t0 = Date.parse(J.start), T = J.d.map(function (k) { return t0 + k * DAY; }), V = J.v, N = V.length;
   var f = still ? 1 : 0, raf = 0, at = null, geo = {}, hi = 0, lo = 0;
   V.forEach(function (v, i) { if (v > V[hi]) hi = i; if (v < V[lo]) lo = i; });
+  var P = J.p && J.p.length === N ? J.p : null, pmin = 1e18, pmax = 0, read = box.querySelector(".vr__read");
+  if (P) P.forEach(function (v) { if (v != null) { pmin = Math.min(pmin, v); pmax = Math.max(pmax, v); } }); if (P && !(pmax > pmin)) P = null;
+  function usd(v) { return "$" + Math.round(v).toLocaleString("en-US"); }
   // a mark for the year's high and low; the low is left alone when it sits on today's light or on the high
   var gap = Math.round(N / 12), marks = [[hi, -1]]; if (N - 1 - lo > gap && Math.abs(lo - hi) > gap) marks.push([lo, 1]);
 
@@ -31,6 +34,8 @@
     cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); var c = cv.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.textBaseline = "middle";
     var narrow = w < 700, pad = Math.max(narrow ? 16 : 24, (w - 1328) / 2), X0 = pad, X1 = w - pad - 30, Tp = narrow ? 150 : 140, B = h - 44, end = Math.round(f * (N - 1)), sel = at != null ? at : end;
     function X(i) { return X0 + (T[i] - T[0]) / (T[N - 1] - T[0]) * (X1 - X0); } function Y(v) { return B - v / 100 * (B - Tp); } geo = { X0: X0, X1: X1 };
+    // Bitcoin's price behind, dim, on its own scale
+    if (P) { c.beginPath(); var on = false; for (var q = 0; q <= end; q++) { if (P[q] == null) { on = false; continue; } var py = B - (P[q] - pmin) / (pmax - pmin) * (B - Tp); on ? c.lineTo(X(q), py) : c.moveTo(X(q), py); on = true; } c.strokeStyle = "rgba(242,243,243,.3)"; c.lineWidth = 1; c.stroke(); }
     // the line and the light that falls from it
     var grd = c.createLinearGradient(0, Tp, 0, B); grd.addColorStop(0, "rgba(255,176,72,.20)"); grd.addColorStop(1, "rgba(255,176,72,0)");
     c.beginPath(); c.moveTo(X(0), B); for (var i = 0; i <= end; i++) c.lineTo(X(i), Y(V[i])); c.lineTo(X(end), B); c.closePath(); c.fillStyle = grd; c.fill();
@@ -39,6 +44,7 @@
     marks.forEach(function (m) { var p = m[0], s = m[1]; if (p > end) return; var x = X(p), y = Y(V[p]); c.fillStyle = "#ffd99a"; c.beginPath(); c.arc(x, y, 3, 0, 7); c.fill();
       var tx = Math.max(X0 + 38, Math.min(X1 - 38, x)); c.textAlign = "center"; c.font = "400 13px" + FONT; c.fillStyle = "#f2f3f3"; c.fillText(V[p], tx, y + (s < 0 ? -30 : 16)); c.font = "300 12px" + FONT; c.fillStyle = "#a3a8aa"; c.fillText(day(T[p]), tx, y + (s < 0 ? -14 : 32)); });
     if (at != null) { c.fillStyle = "#ffd99a"; c.beginPath(); c.arc(X(at), Y(V[at]), 4, 0, 7); c.fill(); }
+    if (read) { var bp = null; if (P) for (var r = sel; r >= 0 && bp == null; r--) bp = P[r]; read.textContent = P ? (at != null ? day(T[sel]) + ": " + V[sel] + ", " + word(V[sel]).toLowerCase() + " · " + tr("Bitcoin") + " " + usd(bp) : tr("The grey line is Bitcoin's price, on its own scale")) : ""; }
     fig.textContent = V[sel]; say.textContent = at != null || f < 1 ? word(V[sel]) + " · " + day(T[sel]) : word(V[sel]);
   }
   function play() { cancelAnimationFrame(raf); at = null; if (still) { f = 1; draw(); return; } var s0 = performance.now(); f = 0; (function tick(n) { f = Math.max(0, Math.min(1, (n - s0) / 3000)); draw(); if (f < 1) raf = requestAnimationFrame(tick); })(s0); }

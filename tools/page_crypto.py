@@ -92,7 +92,7 @@ def pages(site):
         for path, title in SECTIONS:
             if path not in (PULSE, LIQ, FEAR):
                 out[path] = pending(site, path, title)
-        out[FEAR] = fear_page(site)
+        out[FEAR] = fear_page(site, None, load_history(site))
         out[PULSE] = pulse_page(site)
         out[LIQ] = liq_page(site)
         return out
@@ -171,7 +171,7 @@ def pages(site):
     out["crypto/stablecoins/"] = defi_page(site, d, load_defi(site))
     out[PULSE] = pulse_page(site)
     out[LIQ] = liq_page(site)
-    out[FEAR] = fear_page(site)
+    out[FEAR] = fear_page(site, d, hist)
     return out
 
 
@@ -1158,34 +1158,82 @@ def load_fear(site):
         return None
 
 
-def fear_page(site):
-    """The figure, its word and the last year as a line of amber light under the head, as Derivatives draws its
-    pulse. Nothing else: no grid, no axes, no panels. From .cache/crypto/feargreed.json (tools/crypto_data.py,
+def fear_page(site, d=None, hist=None):
+    """Under the head, as Derivatives draws its pulse: today's figure with its word and the last year as a line of
+    amber light, Bitcoin's price dim behind it. Then the year by mood, every spell of extreme fear or greed with what
+    Bitcoin did during it, and the Latest panel. From .cache/crypto/feargreed.json (tools/crypto_data.py,
     CoinMarketCap, the secret CMC_API_KEY); without it the page says its data is pending."""
     days = load_fear(site)
     if not days:
         return pending(site, FEAR, "Fear &amp; Greed")
-    days = days[-366:]
-    d0, (last_day, last) = dt.date.fromisoformat(days[0][0]), days[-1]
-    data = {"start": days[0][0], "d": [(dt.date.fromisoformat(x) - d0).days for x, _ in days], "v": [round(v) for _, v in days]}
+    days = [(x, round(v)) for x, v in days[-366:]]
+    n, d0, (last_day, last) = len(days), dt.date.fromisoformat(days[0][0]), days[-1]
     word, when = fear_name(last), day_name(last_day)
-    body = f"""<main id="main" class="page dd cs-page fgp">
-  <div class="wrap">
+    # Bitcoin's close on each of those days; today's is the live price, which the daily closes do not hold yet
+    px = [None] * n
+    if hist:
+        h0 = dt.date.fromisoformat(hist["start"])
+        for i, (x, _) in enumerate(days):
+            k = (dt.date.fromisoformat(x) - h0).days
+            px[i] = hist["p"][k] if 0 <= k < len(hist["p"]) else None
+    if d and px[-1] is None:
+        px[-1] = d["coins"][0]["price"]
+    has_px = sum(1 for v in px if v) > n * 0.8
+    data = {"start": days[0][0], "d": [(dt.date.fromisoformat(x) - d0).days for x, _ in days], "v": [v for _, v in days],
+            "p": [round(v) if v else None for v in px] if has_px else None}
+
+    def ago(k):
+        want = (dt.date.fromisoformat(last_day) - dt.timedelta(days=k)).isoformat()
+        return next((v for x, v in reversed(days) if x <= want), None)
+    hi, lo = max(days, key=lambda r: r[1]), min(days, key=lambda r: r[1])
+    run = next((i for i, (_, v) in enumerate(reversed(days)) if fear_name(v) != word), n)
+    names = ("Extreme fear", "Fear", "Neutral", "Greed", "Extreme greed")
+    count = {nm: sum(1 for _, v in days if fear_name(v) == nm) for nm in names}
+    lvl = lambda v: ("n/a", "") if v is None else (str(v), fear_name(v).lower())
+    side = kpis((("Today", str(last), word.lower()), ("Yesterday", *lvl(ago(1))), ("A week ago", *lvl(ago(7))), ("A month ago", *lvl(ago(30))),
+                 ("The year's high", str(hi[1]), day_name(hi[0])), ("The year's low", str(lo[1]), day_name(lo[0])),
+                 (f"In {word.lower()}", f"{run} day{'' if run == 1 else 's'}", "running"), ("Days of extreme fear", f"{count['Extreme fear']} of {n}", "the last year")))
+    bars = "".join(f'<div class="mk-row"><span>{nm}</span><i><b style="width:{count[nm] / n * 100:.2f}%"></b></i><span>{count[nm] / n * 100:.0f}%</span></div>' for nm in names)
+    # every spell of at least three days running at either extreme, the newest first
+    spells, i = [], 0
+    while i < n:
+        nm = fear_name(days[i][1])
+        j = i
+        while j + 1 < n and fear_name(days[j + 1][1]) == nm:
+            j += 1
+        if nm in ("Extreme fear", "Extreme greed") and j - i + 1 >= 3:
+            vals = [v for _, v in days[i:j + 1]]
+            spells.append((i, j, nm, min(vals) if nm == "Extreme fear" else max(vals)))
+        i = j + 1
+    rows = "".join(
+        f'<tr><th scope="row">{day_name(days[a][0])}</th><td class="sd-l">{nm}</td><td>{b - a + 1}{" so far" if b == n - 1 else ""}</td><td>{ext}</td>'
+        f'<td>{money(px[a]) if px[a] else "n/a"}</td><td>{move((px[b] / px[a] - 1) * 100 if px[a] and px[b] else None)}</td></tr>' for a, b, nm, ext in reversed(spells))
+    table = (f'<section class="fr__panel" aria-labelledby="fg-sp-h"><div class="fr__ph"><h2 id="fg-sp-h">At the extremes</h2></div><p class="fr__intro">Every spell of three days or more in extreme fear or extreme greed over the last year, with what Bitcoin did from its first day to its last.</p>'
+             f'<div class="cs-scroll"><table class="cs-tab vm-t"><thead><tr><th scope="col">Began</th><th scope="col" class="sd-l">Mood</th><th scope="col">Days</th><th scope="col">Furthest</th><th scope="col">Bitcoin then</th><th scope="col">Bitcoin during it</th></tr></thead><tbody>{rows}</tbody></table></div>'
+             f'<p class="fr__src">CoinMarketCap for the index; Coin Metrics daily closes for Bitcoin, CoinGecko for today. What happened, not what will. For information only. Not investment advice.</p></section>') if rows else ""
+    body = f"""<main id="main" class="page dd fr cs-page vm fgp">
+  <div class="wrap dd__grid">
     <header class="page__head dd__head">
       <h1 class="page__title">Fear &amp; Greed</h1>
       <p class="lede">The mood of the crypto market, from 0, extreme fear, to 100, extreme greed.</p>
       <p class="note__meta"><span>CoinMarketCap</span><span>{when}</span><span>Refreshed at every deploy</span></p>
       <section class="vr dvh fgh" aria-label="The Fear and Greed Index over the last year" hidden>
-        <canvas class="vr__c" role="img" aria-label="CoinMarketCap's Fear and Greed Index each day since {day_name(days[0][0])}. On {when} it stood at {round(last)}, {word.lower()}."></canvas>
-        <p class="vr__date dvh__fig" aria-live="polite"><b>{round(last)}</b><span>{word}</span></p>
+        <canvas class="vr__c" role="img" aria-label="CoinMarketCap's Fear and Greed Index each day since {day_name(days[0][0])}{", with Bitcoin's price behind it" if has_px else ""}. On {when} it stood at {last}, {word.lower()}."></canvas>
+        <p class="vr__date dvh__fig"><b>{last}</b><span>{word}</span></p>
+        <p class="lens-read vr__read" aria-live="polite"></p>
       </section>
-      <noscript><p class="lede">On {when} it stood at {round(last)}, {word.lower()}.</p></noscript>
     </header>
-    {more(site, FEAR, "../../")}
+    <div class="dd__main fr__main">
+      <section class="fr__panel" aria-labelledby="fg-mood-h"><div class="fr__ph"><h2 id="fg-mood-h">The year by mood</h2></div><p class="fr__intro">How the last {n} days divide among the index's five bands: under 20 is extreme fear, under 40 fear, under 60 neutral, under 80 greed, and from 80 extreme greed.</p>
+        <div class="mk-bars">{bars}</div><p class="fr__src">CoinMarketCap Fear and Greed Index, one reading a day, {day_name(days[0][0])} to {when}.</p></section>
+      {table}
+      {more(site, FEAR, "../../")}
+    </div>
+    <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Latest</h2><ul class="kpi">{side}</ul><p class="report__src">CoinMarketCap, {when}.</p></aside>
   </div>
   <script type="application/json" id="fg-data">{json.dumps(data, separators=(",", ":"))}</script>
 </main>"""
-    return site.shell(title="Fear &amp; Greed: Crypto: Andra Markets", desc=f"CoinMarketCap's Fear and Greed Index for crypto: {round(last)} of 100, {word.lower()}, on {when}, and every day of the last year.",
+    return site.shell(title="Fear &amp; Greed: Crypto: Andra Markets", desc=f"CoinMarketCap's Fear and Greed Index for crypto: {last} of 100, {word.lower()}, on {when}, with every day of the last year beside Bitcoin's price.",
                       body=body, home="../../", base="../../", path=FEAR, scripts=("crypto-fear.js",))
 
 
