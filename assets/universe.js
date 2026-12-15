@@ -92,7 +92,7 @@
       size: 0.092 * (window.innerWidth < 900 ? 0.62 : 1), bright: 1.15, col: [1, 1, 1], phase: rnd() * 6.283 }; R.push(po); POOL.push(po); }
 
     // ---- WebGL
-    var PR = Math.min(2, window.devicePixelRatio || 1);
+    var DPR = window.devicePixelRatio || 1, PRMAX = Math.max(1, Math.min(3, DPR)), PR = PRMAX;   // one point of the picture for each of the screen's, up to three to a CSS pixel: drawn finer and brought down it only goes soft
     function program(vs, fs) {
       function sh(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
       var p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(p);
@@ -115,16 +115,16 @@
         "  float wv = .07 * smoothstep(.3, 1.6, r) * sin(1.7 * r - .45 * uT);",   // a long slow wave through the disc
         "  vec4 mv = uV * vec4(uL * vec3(r * cos(th), aA.z + wv, r * sin(th)), 1.);",
         "  float born = smoothstep(0., 1., uIn * 2.6 - aA.x * .4 - aB.z * .3);",   // it lights from the centre outwards
-        "  float s = aB.x * uScale / -mv.z, m = 1.15 * uPR, c = 1.5 * uPR; s = s > c ? c * pow(s / c, .4) : s; s = min(s, (aB.x > .015 ? 4.4 : 2.5) * uPR); gl_PointSize = max(s, m); vS = gl_PointSize / uPR;",   // near, a star stays a point: more of them show, none swells
+        "  float s = aB.x * uScale / -mv.z, m = .95 * uPR, c = 1.5 * uPR; s = s > c ? c * pow(s / c, .4) : s; s = min(s, (aB.x > .015 ? 4.4 : 2.5) * uPR); gl_PointSize = max(s, m); vS = gl_PointSize / uPR;",   // near, a star stays a point: more of them show, none swells
         "  vA = aB.y * uK * uGlow * born * min(1., s * s / (m * m)) * (mv.z > -.12 ? 0. : 1.) * (.84 + .16 * sin(uT * .55 + ph * 3.));",
         "  vC = aC; gl_Position = uP * mv; }"].join("\n"),
       "precision highp float; varying float vA, vS; varying vec3 vC; void main(){ vec2 p = (gl_PointCoord - .5) * 2.; float d = dot(p, p); if (d > 1.) discard; float k = smoothstep(2.2, 4.2, vS);"
-      + " float a = mix(smoothstep(1., .25, d), smoothstep(1., .1, d) * (.55 + .9 * exp(-d * 7.)), k) * vA; gl_FragColor = vec4(mix(vC, vec3(1.), k * exp(-d * 7.) * .6) * a, 0.); }");
+      + " float a = mix(smoothstep(1., .55, d), smoothstep(1., .1, d) * (.55 + .9 * exp(-d * 7.)), k) * vA; gl_FragColor = vec4(mix(vC, vec3(1.), k * exp(-d * 7.) * .6) * a, 0.); }");
     var glowP = program(
       "attribute vec2 a; uniform vec3 uR, uU; uniform mat4 uVP; uniform float uSize; varying vec2 vP; void main(){ vP = a * 2.; gl_Position = uVP * vec4((uR * a.x + uU * a.y) * uSize, 1.); }",
       ["precision highp float; varying vec2 vP; uniform float uK;",
         "void main(){ float d = length(vP), e = 1. - smoothstep(.55, 1., d);",
-        "  float heart = exp(-d * d * 1600.) * 1.6 + exp(-d * d * 300.) * .5, bloom = exp(-d * d * 60.) * .22 + exp(-d * 7.) * .05;",
+        "  float heart = exp(-d * d * 1600.) * 1.6 + exp(-d * d * 300.) * .5, bloom = exp(-d * d * 60.) * .1 + exp(-d * 7.) * .02;",
         "  float streak = exp(-abs(vP.y) * 220.) * exp(-abs(vP.x) * 4.5) * .7;",
         "  vec3 c = vec3(1.) * heart + vec3(.86, .9, 1.) * bloom + vec3(.92, .95, 1.) * streak;",
         "  gl_FragColor = vec4(c * e * uK, 0.); }"].join("\n"));
@@ -137,7 +137,7 @@
         "  vA = aBright * tw * aDim * born * min(1., s / (uMin * uPR)); vC = aColor; gl_Position = uP * mv; }"].join("\n"),
       ["precision highp float; varying vec3 vC; varying float vA, vS;",
         "void main(){ vec2 p = (gl_PointCoord - .5) * 6.; float d = length(p); if (d > 3.) discard; float px = d * vS * .5, cr = .75 + vS * .07;",
-        "  float core = exp(-px * px / (cr * cr)) * 1.7, halo = exp(-d * 6.) * .16;",
+        "  float core = exp(-px * px / (cr * cr)) * 1.7, halo = exp(-d * 6.) * .07;",
         "  vec2 q = abs(p); float ray = (exp(-q.y * vS * 1.3) * exp(-q.x * 1.5) + exp(-q.x * vS * 1.3) * exp(-q.y * 1.5)) * .5 * smoothstep(3., 1.2, d);",
         "  float a = (core + halo + ray) * vA; gl_FragColor = vec4(mix(vC, vec3(1.), clamp(core * .7 + ray * .5, 0., 1.)) * a, 0.); }"].join("\n"));
     var lineP = program(
@@ -165,7 +165,7 @@
       for (var n = 0; n < GN; n++) {
         if (n >= GN - GH) { var hx = gauss() * 1.7, hy = gauss() * 1.1, hz = gauss() * 1.7; gA.set([Math.sqrt(hx * hx + hz * hz), Math.atan2(hz, hx), hy, 0], n * 4); gB.set([0.012 + rnd() * 0.012, 0.25 + rnd() * 0.4, rnd()], n * 3); gC.set(mixc([1, 0.94, 1], [0.8, 0.88, 1], rnd()), n * 3); continue; }
         var fine = n >= GB, q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = !fine && rnd() < 0.012, near = Math.min(1, rn / 0.2);
-        var bul = rnd() < (fine ? 0.07 : 0.1), by = 0;
+        var bul = rnd() < (fine ? 0.045 : 0.065), by = 0;
         if (bul) {   // the bulge: a ball of old gold stars about the core, flatter than it is wide
           var bs = rnd() < 0.28 ? 0.6 : 0.3; x = gauss() * bs; z = gauss() * bs; by = gauss() * bs * 0.72; r = Math.sqrt(x * x + z * z); rn = r / RG; near = Math.min(1, rn / 0.2);
           var br = Math.min(1, Math.sqrt(r * r + by * by * 2.8) / 0.95); q = { col: mixc(mixc([0.9, 0.66, 1], [1, 0.3, 0.72], br), [1, 0.95, 1], rnd() * 0.18) };
@@ -212,7 +212,7 @@
     var st = { th: -0.4, ph: 0.7, dist: 17, tx: 0, ty: 0, tz: 0, cx: 0.5, cy: 0.56 }, go = { th: HOME.th, ph: HOME.ph, dist: HOME.dist, tx: 0, ty: 0, tz: 0, cx: HOME.cx, cy: HOME.cy };
     var FOV = 36 * Math.PI / 180, uScale = 1;
     function size() {
-      W = window.innerWidth; H = window.innerHeight; var w = Math.round(W * PR), h = Math.round(H * PR);
+      W = window.innerWidth; H = window.innerHeight; PR = Math.max(1, Math.min(PRMAX, Math.sqrt(9e6 / (W * H)))); var w = Math.round(W * PR), h = Math.round(H * PR);
       if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
       gl.viewport(0, 0, w, h); uScale = h / (2 * Math.tan(FOV / 2));
       HOME.dist = W < 900 ? 13.5 : 11.8; HOME.cy = W < 900 ? 0.5 : 0.585; if (!sel) { if (!nav) go.dist = HOME.dist; go.cy = HOME.cy; }
@@ -525,7 +525,7 @@
       if (listed) return;
       var t = (now - t0) / 1000, dtm = Math.min(0.05, Math.max(0, (now - last) / 1000)), tin = Math.min(1, t / (still ? 0.01 : 2.8)), k; last = now;
       if (t > 4 && !still) { slowT += Math.min(100, now - (last0 || now)); if (++slowN === 40) { var ms = slowT / 40; slowT = slowN = 0;
-        if (ms > 40 && GD > GB * 0.5) GD = Math.max(Math.floor(GB * 0.5), Math.floor(GD * 0.72)); else if (ms < 19 && GD < GN) GD = Math.min(GN, Math.floor(GD * 1.12)); } }
+        if (ms > 40 && PRMAX > Math.max(1, Math.min(2, DPR))) { PRMAX = Math.max(1, Math.min(2, DPR)); size(); } else if (ms > 40 && GD > GB * 0.5) GD = Math.max(Math.floor(GB * 0.5), Math.floor(GD * 0.72)); else if (ms < 19 && GD < GN) GD = Math.min(GN, Math.floor(GD * 1.12)); } }
       last0 = now;
       if (sel) { go.tx = sel.w[0] * selF; go.ty = sel.w[1] * selF; go.tz = sel.w[2] * selF; }
       if (fly && !still) {
@@ -548,7 +548,7 @@
       gl.uniform1f(galP.u.uT, still ? 0 : mt); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
       selK += ((mind.on ? 0.3 : sel ? (go.dist < 5 ? 0.7 : 0.5) : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
       var cl = Math.max(0, Math.min(1, (st.dist - 0.8) / 6)); var edge = Math.min(1, Math.abs(Math.cos(st.ph + swB)) / 0.62); edge = 0.42 + 0.58 * edge * edge * (3 - 2 * edge);   // seen edge on, its stars pile up along the line of sight: less light, so the colour holds
-      gl.uniform1f(galP.u.uGlow, (1.3 - 0.3 * cl) * (W < 900 ? 1.5 : 1) * edge); gl.drawArrays(gl.POINTS, 0, GD);
+      gl.uniform1f(galP.u.uGlow, (1.3 - 0.3 * cl) * 0.88 * (W < 900 ? 1.5 : 1) * edge); gl.drawArrays(gl.POINTS, 0, GD);
       gl.useProgram(glowP.p);
       gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 5.2 * Math.pow(Math.min(1, st.dist / HOME.dist), 0.7)); gl.uniform1f(glowP.u.uK, tin * (0.55 + 0.45 * selK) * (0.6 + 0.4 * Math.min(1, st.dist / 5)));
       attr(glowP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
