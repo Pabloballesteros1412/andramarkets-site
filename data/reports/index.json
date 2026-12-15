@@ -1,6 +1,28 @@
 {
   "reports": [
     {
+      "slug": "2026-227-microsoft-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Microsoft in 2026: Azure Grows 48%, the Shares Fall 23%",
+      "summary": "Azure grew 48%, the backlog 73% to $677bn and free cash flow stayed at $18.6bn as capex doubled. The shares are 23.0% below their 4 Nov record, with OpenAI, about 11% of revenue, as the fear. 22x earnings.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-226-apple-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Apple in 2026: The Phone That Carried the Market",
+      "summary": "Apple is up 22.4% in 2026 against 2.0% for the S&P 500. FY26 revenue rose 15% to $478.8bn on an iPhone up 21% and China up 28%, with capex of only $9.0bn. At 37x earnings, the 45-46% margin guide is the risk.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-213-hike-then-slide",
       "date": "2026-12-12",
       "type": "weekly",
