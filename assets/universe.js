@@ -172,7 +172,7 @@
     var seen = {}, links = [];
     R.forEach(function (a) { a.near.slice(0, 2).forEach(function (b) { var k = Math.min(a.i, b.i) + "-" + Math.max(a.i, b.i); if (!seen[k] && dist2(a.pos, b.pos) < 0.5 * 0.5) { seen[k] = 1; links.push(a, b); } }); });
     var webN = links.length, webA = new Float32Array(webN * 3), webB = buffer(webA, true), ones = new Float32Array(Math.max(webN, 8)); for (i = 0; i < ones.length; i++) ones[i] = 1;
-    var onesB = buffer(ones), hotA = new Float32Array(24), hotB = buffer(hotA, true), docA = 0, docS = 0, swA = 0, swB = 0, swK = 0;
+    var onesB = buffer(ones), hotA = new Float32Array(24), hotB = buffer(hotA, true), docA = 0, docS = 0, swA = 0, swB = 0, swK = 0, mt = 0, mr = 1;
     function drift(t, dtm) {   // the documents turn with the galaxy; all of it stops while one is in hand
       var idle = !drag && !sel && !hot && !still && !keyN; docS += ((idle ? 0.03 * Math.max(0, Math.min(1, (go.dist - 2.5) / 4)) : 0) - docS) * Math.min(1, dtm * 3); docA += docS * dtm;
       var c = Math.cos(docA), s = Math.sin(docA), tw = still ? 0 : t, n, p, g;
@@ -204,7 +204,7 @@
       W = window.innerWidth; H = window.innerHeight; var w = Math.round(W * PR), h = Math.round(H * PR);
       if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
       gl.viewport(0, 0, w, h); uScale = h / (2 * Math.tan(FOV / 2));
-      HOME.dist = W < 900 ? 13.5 : 9.4; HOME.cy = W < 900 ? 0.5 : 0.585; if (!sel) { if (!nav) go.dist = HOME.dist; go.cy = HOME.cy; }
+      HOME.dist = W < 900 ? 13.5 : 11.8; HOME.cy = W < 900 ? 0.5 : 0.585; if (!sel) { if (!nav) go.dist = HOME.dist; go.cy = HOME.cy; }
     }
     window.addEventListener("resize", size); size();
     function fmt(d, short) { var p = d.split("-"); return +p[2] + " " + MON[+p[1] - 1] + (short ? "" : " " + p[0]); }
@@ -345,14 +345,15 @@
         if (kx || ky) { keyN = 1; var sp2 = go.dist * 0.7 * dtm; go.tx += (rt[0] * kx + rt[2] * ky) * sp2; go.tz += (rt[2] * kx - rt[0] * ky) * sp2; hold(); } }
       var nv = !sel && (go.dist < HOME.dist * 0.85 || go.tx * go.tx + go.tz * go.tz > 0.04 || Math.abs(go.ph - HOME.ph) > 0.25); if (nv !== nav) { nav = nv; root.classList.toggle("is-nav", nav); if (homeB) homeB.hidden = !nav; }
       swK += ((still || drag || sel ? 0 : Math.max(0, Math.min(1, (go.dist - 2.5) / 4))) - swK) * Math.min(1, dtm * 1.5); swA = 0.07 * swK * Math.sin(t * 0.11); swB = 0.035 * swK * Math.sin(t * 0.16 + 1);
-      camera(); drift(t, dtm); 
+      mr += ((hot || sel ? 0 : 1) - mr) * Math.min(1, dtm * 6); mt += mr * dtm;   // the wave and the drift hold still while a document is in hand
+      camera(); drift(mt, dtm); 
       var tt = still ? 0 : t;
 
       gl.clear(gl.COLOR_BUFFER_BIT);
       // the galaxy: its points, and a soft glow at the core
       gl.useProgram(galP.p); additive();
       gl.uniformMatrix4fv(galP.u.uV, false, Vm); gl.uniformMatrix4fv(galP.u.uP, false, Pm); gl.uniformMatrix3fv(galP.u.uL, false, LEANM);
-      gl.uniform1f(galP.u.uT, still ? 0 : t); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
+      gl.uniform1f(galP.u.uT, still ? 0 : mt); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
       selK += ((sel ? 0.5 : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
       gl.uniform1f(galP.u.uGlow, 0); gl.drawArrays(gl.POINTS, 0, GN);
       gl.useProgram(glowP.p);
@@ -364,6 +365,7 @@
       // where every document is on the screen, and the one under the pointer
       R.forEach(function (p) { p.vis = project(p.w, scr); p.sx = scr[0]; p.sy = scr[1]; });
       var best = (drag && moved > 5) || mx < 0 ? null : pick(mx, my, 18);
+      if (!best && hot && hot.vis && mx >= 0 && !(drag && moved > 5) && (hot.sx - mx) * (hot.sx - mx) + (hot.sy - my) * (hot.sy - my) < 900) best = hot;   // it keeps hold a little further out than it takes hold
       if (best !== hot) { hot = best; setDim(); canvas.style.cursor = hot ? "pointer" : ""; }
       var show = sel || hot;
       // its lines and the documents
