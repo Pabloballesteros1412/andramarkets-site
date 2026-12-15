@@ -1498,7 +1498,8 @@ NAV_GROUPS = (
         ("Liquidations", "crypto/liquidations/", "Leveraged traders closed out on Binance, live, as they happen."),
         ("Derivatives", "crypto/derivatives/", "The swing the market expects, funding, futures and options."),
         ("Network", "crypto/network/", "Lightning on the Earth, the hashrate, miners and fees."),
-        ("Stablecoins &amp; DeFi", "crypto/stablecoins/", "The dollars on blockchains and the money at work there."),)),
+        ("Stablecoins &amp; DeFi", "crypto/stablecoins/", "The dollars on blockchains and the money at work there."),
+        ("Fear &amp; Greed", "crypto/fear-greed/", "The market's mood from 0 to 100, day by day."),)),
     ("careers", "Careers", "For students breaking into markets.", (
         ("Interview prep", "interview-prep/", "This week's markets and the questions interviewers ask."),
         ("Interview simulator", "interview-simulator/", "A mock interview in six divisions, answered aloud or typed, with a report kept in your account."),
@@ -4445,6 +4446,9 @@ DATA_SOURCES = [
     ("DefiLlama", "https://defillama.com/",
      "Stablecoin supply and decentralised finance figures.",
      "Crypto: Stablecoins &amp; DeFi", "At every deploy"),
+    ("CoinMarketCap", "https://coinmarketcap.com/charts/fear-and-greed-index/",
+     "The Fear and Greed Index for crypto, one reading a day.",
+     "Crypto: Fear &amp; Greed", "At every deploy"),
     ("Polymarket", "https://polymarket.com/",
      "Public market data: the most traded open markets on economic and political questions, the probability "
      "each outcome is priced at, its daily change and volume. Shown as data only, not as an invitation to trade.",
@@ -8094,6 +8098,7 @@ SEARCH_PAGES = [
     ("Crypto derivatives", "crypto/derivatives/", "Page"),
     ("Bitcoin network", "crypto/network/", "Page"),
     ("Stablecoins and DeFi", "crypto/stablecoins/", "Page"),
+    ("Crypto Fear and Greed Index", "crypto/fear-greed/", "Page"),
     ("Companies", "companies/", "Page"),
     ("Economic calendar", "calendar/", "Page"),
     ("World markets", "world/", "Page"),

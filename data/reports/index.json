@@ -1,6 +1,574 @@
 {
   "reports": [
     {
+      "slug": "2026-263-carriers-vs-satellites",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "A Fourth Network Overhead: AT&T, Verizon and T-Mobile Against the Satellites",
+      "summary": "SpaceX's 800 MHz deal cut T-Mobile 13.3% in a day; Verizon is up 19% in 2026, T-Mobile down 22%, AST down 68%. The spectrum deals, Starlink's 13.6m subscribers, Amazon Leo and what carrier prices assume.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-262-fees-up-shares-down",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Fees Up, Shares Down: The Alternative Asset Managers in 2026",
+      "summary": "Six alternative managers grew Q3 fee earnings 6% to 27% and raised $211bn, yet five shares fell 23% to 42% in 2026. The queues at semi-liquid credit funds, insurance spreads and what the prices now assume.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-261-cybersecurity-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Cybersecurity in 2026: The Software AI Made Busier",
+      "summary": "The BUG cyber fund is up 74.3% while IGV software is down 9.2%: AI went from threat to demand. CrowdStrike buys Zscaler for $43.9bn, Palo Alto is up 133.5%, and sales multiples run from 8x to 37x.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-260-biotech-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Biotech in 2026: Bought, Approved and Unmoved by Rates",
+      "summary": "The XBI is up 27.9% in 2026 against 2.0% for the S&P 500, carried by about $170bn of buyouts and 59 FDA approvals rather than rates; Lilly beat Novo, and the deal floor now sets the sector's price.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-259-quantum-stocks",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Quantum Stocks in 2026: More Shares, More Cash, Less Value",
+      "summary": "IonQ −37%, Rigetti −55%, D-Wave −67%, QCi −49% in 2026. Share counts 2.3-2.9x end-2023 on $6.0bn cash; QCi trades below its cash, Rigetti and D-Wave above 200x sales.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-258-robotics-and-humanoids",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Robots in 2026: Arms That Earn, Humanoids Priced on Hope",
+      "summary": "Record 603,307 robots installed in 2025, China 59%. Fanuc at 22.5x earnings; Unitree ≈$44bn at ~170x sales; Agility $2.6bn on $0.36m sales; UBTech −47%. Optimus production began, no units disclosed.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-257-ether-and-the-altcoins",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Worse Than Bitcoin: Ether and the Altcoins in 2026",
+      "summary": "Ether −53.4% in 2026 to $1,383, worse than Bitcoin; Solana −55%, XRP −60%, only Hyperliquid up. Ether ETFs −$1.8bn, 36.5% of ETH staked, Ethereum fees down to $170m, drawdowns of 70-90%.",
+      "tags": [
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-256-stablecoins-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "The Year the Dollar Tokens Stopped Growing: Stablecoins in 2026",
+      "summary": "Stablecoins fell 7% in 2026 to $281bn after a record $312bn in May; USDT holds 61%, USDC 25%. Tether holds $123bn of T-bills, Circle is down 45%, GENIUS rules start 18 Jan and payments keep growing.",
+      "tags": [
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-255-gulf-markets-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "The Gulf in 2026: War-Priced Oil, a Saudi Market Below 10,000 and a Deficit That Will Not Close",
+      "summary": "Tadawul 9,992.91, -4.7% in 2026 though Brent rose 39%: the war cut Saudi barrels. Dubai +15%. Riyadh sees a SAR 245bn deficit (4.9% of GDP) and borrows; Aramco +11%, IPOs scarce, the pegs import Fed hikes.",
+      "tags": [
+        "equities",
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-254-ftse-100-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "The FTSE 100 in 2026: A Record Built on Oil and Defensives, Half Lost in Dollars",
+      "summary": "FTSE 100 at 10,757.70, +8.3% in 2026 after a 9 Dec record; oil and defensives led, banks fell. Sterling cut the dollar return to 3.5%. ~12x earnings, 3.1% yield, IPOs scarce, funds still selling.",
+      "tags": [
+        "equities",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-253-lithium-short-recovery",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Lithium’s Short Recovery: Prices Halve, the Stocks Lose 45%, 2027 Turns to Surplus",
+      "summary": "China lithium carbonate fell 52% from its 26 Jan high to ¥86,900. Albemarle is −44.7% and CATL −43.4%. Storage demand is up 73%, EV sales only 5%. The CATL mine is idle and 2027 forecasts show a small surplus.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-252-uranium-at-90",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Uranium at $90, Miners Down a Third: The Fuel Holds, the Equities Break",
+      "summary": "Spot uranium is up 10% in 2026 and the term price is a record $98.50, yet Cameco is down 31%, URNM 33% and the Sprott trust trades 19% below NAV. Demand, Kazatomprom, Cameco and why the equities broke.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-251-full-tanks",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Full Tanks, Busy Terminals: US Gas and LNG Into 2027",
+      "summary": "Henry Hub averaged $3.39 in 2026 despite record LNG exports and power burn, because production hit 115.8 Bcf/d and storage ends autumn 4.6% above average. Why the January premium looks rich until 2027 trains start.",
+      "tags": [
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-250-nobody-refinances",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Nobody Refinances: Mortgages and Agency MBS at 7%",
+      "summary": "The 30-year mortgage rate is 7.23%, prepayments are near 6%, net agency MBS supply is the lowest since 2014 and the spread to Treasuries is 230bp. Why the Fed's runoff, not supply, is setting the price.",
+      "tags": [
+        "rates",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-249-the-peso-without-carry",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "The Peso Without Its Carry: Banxico’s Cuts, a Hiking Fed and USD/MXN Near 20",
+      "summary": "USD/MXN is 19.80, the peso −15% since 4 Sep, as Banxico cut to 6.25% and the Fed hiked to 4.25%: a 200bp gap. Carry −6.4% in 2026; remittances +2.6%, USMCA intact, longs cut. We see 19.5-20.5 into Q1.",
+      "tags": [
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-248-oats-before-the-vote",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "OATs Before the Vote: The Spread Has Halved Its Excess, the 2027 Bill Has Not",
+      "summary": "The OAT–Bund spread fell to 131bp from 176bp at the October peak as ratings held and the RN spared the budget. A 5.0% deficit target, debt at 119% and a record €340bn of 2027 supply cap it near 125-135bp.",
+      "tags": [
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-247-spending-has-started",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Spending Has Started, Growth Has Not: Germany’s Markets in 2026",
+      "summary": "DAX +3.5% in 2026, about 5% down in dollars, lagging Europe; autos −36–41%, Rheinmetall −49%. Defence to €139.4bn and output −2.8% in Oct; the ECB, not Berlin, drives Bunds.",
+      "tags": [
+        "equities",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-246-the-round-trip",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "The Round Trip: Korea’s Kospi Doubled on Memory, Then Gave Back Half",
+      "summary": "Kospi +21.8% in 2026 but 44% below its 22 June record of 9,114.55; memory export prices still rise, foreigners sold a record ₩226trn, the won is up 9.2% and the BoK at 3.25%. Value-up is law; the discount remains.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-245-japan-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Japan’s Two Markets, and the Buyers Who Stayed",
+      "summary": "The Nikkei is up 16.6% in 2026 but 19% off its June record. The weak yen did not lift exporters; rate rises lifted banks; companies buying back their own shares outbought foreigners. Own domestic winners.",
+      "tags": [
+        "equities",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-244-alibaba-and-tencent",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "The AI Bill Comes Due: Alibaba and Tencent After a 40% Fall",
+      "summary": "Alibaba and Tencent are down about 40% in 2026, three times the Hang Seng, as AI spending pushed free cash flow negative. Tencent at 10x earnings already pays for it; Alibaba still has to prove it.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-243-softbank-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "SoftBank in 2026: OpenAI, Arm and a Discount That Is Not Yet a Bargain",
+      "summary": "SoftBank paid the last $10bn of its $64.6bn OpenAI stake in October; Arm has since fallen to $151.90. We estimate NAV at about ¥40tn against a ¥20tn market value, a 50% discount, with LTV near 24%.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-242-boeing-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Boeing in 2026: More Planes, Less Cash, and a Share Price at the Year’s Low",
+      "summary": "Boeing closed at a 2026 low of $151.17 on 14 Dec, −30.4% this year, after a failed 777X engine fix. Deliveries are the most since 2018, but rate 47 slips and $10bn of free cash flow waits for 2029.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-241-unitedhealth",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "UnitedHealth in 2026: Repaired Margins, Unrepaired Trust",
+      "summary": "UnitedHealth is up 2.9% after a 68% rally and a 20% November fall: MCR 88.4% from 89.9%, a 2026 guide of at least $20.50, 2027 MA rates +2.48%, the CMS audit rule, 16.6 times earnings, no 2027 guide yet.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-240-visa-mastercard",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Visa and Mastercard in 2026: The Toll Roads Held",
+      "summary": "Visa is up 22.2% and Mastercard 15.0% against 2.0% for the S&P 500: revenue up 15%, cross-border growth split, the swipe-fee settlement and CCCA, stablecoin supply down 7%, 32-33 times earnings.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-239-coreweave",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "CoreWeave in 2026: A $132 Billion Backlog and a Share Below Its IPO Price",
+      "summary": "Backlog is $132.3bn, but debt has more than doubled to $47.5bn and two customers bring in 54% of revenue. The share is $39.55, below its $40 IPO price. We prefer the investment-grade term loans to bonds and equity.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-238-salesforce",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Salesforce in 2026: A Record Quarter, a Missing Number and a Share Down 38%",
+      "summary": "Q3 FY27 revenue rose 13% to $11.6bn, but only 8.8% without Informatica, and Agentforce ARR was not reported. The share is $164.50, down 38% in 2026, at 9.5x guided EPS after a $25bn debt-funded buyback.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-237-asml-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "ASML in 2026: Sold Out for 2027, 29% Below Its June High",
+      "summary": "ASML is up 31.8% in 2026 at €1,214.60 but 29% below its June record. Q3 sales rose 55% to €11.7bn and 2026 guidance went from €34-39bn to €44-45bn. ASML says 2027-28 supply falls short of demand; the MATCH Act looms.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-236-intel-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Intel in 2026: A Turnaround Priced at $141, Sold at $52",
+      "summary": "Intel is up 40.5% in 2026 at $51.86 but 63.2% below its June high. Q3 data centre revenue rose 78% and Intel raised $23bn at $95 a share. Q4 guide: $15.0-16.0bn at a 38% margin. Hold until a 14A customer.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-235-walmart-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Walmart in 2026: A Tech Stock’s Listing, a Grocer’s Growth",
+      "summary": "US e-commerce grew 23% and advertising 37%, but US comps slowed to 2.9% and $3bn of tariff refunds flattered profit. Up 10% since joining the Nasdaq-100, Walmart trades at 43 times adjusted earnings.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-234-costco-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Costco in 2026: More Shoppers, Slower Fees, a $30 Cheque and a Price of 47 Times",
+      "summary": "Underlying comps rose 7.7% in the quarter to 22 November and renewals reached 92.4%, but fee growth slowed to 6.2% as the 2024 increase laps. Up 20.2% in 2026 after a $30 special, Costco trades at 47 times earnings.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-233-sterling-after-the-budget",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Sterling After the Budget: The Fiscal Premium Has Faded, the Dollar Problem Has Not",
+      "summary": "Sterling hit a 20-month low of 1.2848 against the dollar but gained 4.4% against the euro in 2026. The fiscal premium in gilts has faded; we see EUR/GBP as the cleaner trade on Thursday’s BoE decision.",
+      "tags": [
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-232-yen-at-162",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "162 and Counting: Tokyo’s Line in the Sand, and Why It Is Harder to Hold Now",
+      "summary": "USD/JPY touched 162 as a BoJ hike to 1.5% is all but priced. Tokyo spent ¥27.13trn in 2026; with speculators no longer short and a wider rate gap, an intervention near 163–164 would buy weeks, not a turn.",
+      "tags": [
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-231-netflix-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Netflix in 2026: A Better Business, a Cheaper Share",
+      "summary": "Netflix's Q3 margin reached 34.6% and it guides to $51.1bn of 2026 revenue, but the shares are down 36.6% this year: slower growth, ads behind plan, World Cup costs. About 20x earnings excluding the break fee.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-230-tesla-after-spacex",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Tesla Alone Again: What Is Left After the SpaceX Talks",
+      "summary": "Tesla fell 10.4% when the SpaceX talks ended on 7 Dec and is down 19.4% in 2026. Q3 operating margin was 2.6% and spending has doubled, yet the shares trade at about 211 times trailing adjusted earnings.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-229-amazon-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Amazon in 2026: The Cloud Pays, the Stake Glitters, the Cash Runs Out",
+      "summary": "AWS grew 39%, Amazon’s operating margin hit a record and its Anthropic stake is worth about $237bn, but 12-month FCF is −$42.4bn as capex reaches $77bn a quarter. Shares +9.7% in 2026; the best of the big AI spenders.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-228-meta-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Meta in 2026: Advertising Pays, Superintelligence Borrows",
+      "summary": "Meta’s ads grew 26% in Q3, but capex passed cash flow (FCF −$2.1bn) and it raised about $63bn in bonds, forward shares and convertible preferred. The shares are flat on the year. Hold until the 2027 capex figure.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-227-microsoft-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Microsoft in 2026: Azure Grows 48%, the Shares Fall 23%",
+      "summary": "Azure grew 48%, the backlog 73% to $677bn and free cash flow stayed at $18.6bn as capex doubled. The shares are 23.0% below their 4 Nov record, with OpenAI, about 11% of revenue, as the fear. 22x earnings.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-226-apple-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Apple in 2026: The Phone That Carried the Market",
+      "summary": "Apple is up 22.4% in 2026 against 2.0% for the S&P 500. FY26 revenue rose 15% to $478.8bn on an iPhone up 21% and China up 28%, with capex of only $9.0bn. At 37x earnings, the 45-46% margin guide is the risk.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-225-amd-in-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "AMD in 2026: Up 91% on the Year, 37% Below Its October Peak",
+      "summary": "AMD is up 90.7% in 2026 but 37% below its 6 Oct record. Data Center +97% to $8.5bn, Helios racks at OpenAI and Meta, a ~$17bn Q4 guide. Cash flow fell to $554m as inventory rose. Valuation and Q4.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-224-broadcom-after-the-quarter",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Broadcom After the Quarter: AI Revenue Up 245%, a $125 Billion Outlook and a Share Price Flat for the Year",
+      "summary": "Broadcom's revenue rose 97% and AI chip sales 245%, and it guided AI revenue to $26.0bn. The shares rose 2%, then 8.7%, yet stand +0.6% for 2026. Custom chips, VMware, guidance, the share move, ~20x run-rate.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-223-high-yield-loans",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Defaults by Another Name: High Yield and Leveraged Loans Into 2027",
+      "summary": "High-yield spreads hit a 2026 high of 380bp as stress moved from CCC to BB and B. Defaults run through exchanges, not bankruptcy; loans beat bonds as the Fed hikes. The spread covers losses, not a recession.",
+      "tags": [
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-222-ig-year-end",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "A Record Year, Paid For in Spread: US Investment Grade at Year-End",
+      "summary": "IG spreads are back at 99bp, the 2026 high, after record issuance led by the hyperscalers; AA paper widened most. Buyers stay for a 5.89% yield. We read Oracle’s quarter and the $1.9-2.4tn of 2027 supply.",
+      "tags": [
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-221-tips-breakevens",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Priced for Two Percent: What TIPS Say About Inflation the Fed Has Not Beaten Yet",
+      "summary": "The 5-year breakeven is 2.07%, the lowest of 2026, against CPI at 3.7% and a Fed path near 2.4% in CPI terms. Real yields of 2.6-3.2%, TIPS auctions, oil, the funds and why we prefer 5y TIPS.",
+      "tags": [
+        "rates",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-220-more-bills-same-premium",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "More Bills, Same Premium: Treasury Supply Into 2027",
+      "summary": "The deficit is up 28% and bills are 23.4% of the debt, the most since 2021, yet the ACM term premium is below January’s. December auctions were clean; coupon increases from February are the risk.",
+      "tags": [
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-219-anatomy-of-inflation",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Anatomy of 3.7%: What Is Driving US Inflation, and the Path Into 2027",
+      "summary": "US CPI is 3.7%: energy up 14% on the Iran war, core goods 0.7%, services 3.6%. Base effects take headline to about 2.8% by March, but core runs at a 3.6% three-month pace, so rate relief waits.",
+      "tags": [
+        "macro",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-218-the-shrinking-workforce",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Fewer Jobs, Fewer Workers: The US Labour Market After a Negative Payroll Print",
+      "summary": "US payrolls fell 6,000 in November yet unemployment dropped to 4.0% as 178,000 left the labour force. A low-hire, low-fire market short of workers, with real wages falling, gives a hiking Fed no reason to stop.",
+      "tags": [
+        "macro",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-217-buybacks-2026",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "A Record Without the Giants: Buybacks and Dividends in 2026",
+      "summary": "S&P 500 buybacks hit a record $825bn in Jan–Sep without Alphabet and Meta, which bought nothing. Nvidia, Apple and banks filled the gap. The dividend yield is 1.09% vs 4.86% on the 10-year; 2027 buybacks likely lower.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-216-the-2027-targets",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Twelve Targets, No Bear: What Wall Street’s 2027 Outlooks Assume",
+      "summary": "Twelve 2027 S&P 500 targets average 8,496 (+21.6% from 6,984.58); all see gains. They agree on EPS near $423 but need a ~20x multiple against a forward P/E of 16.6. We place 2027 at 7,600–8,250.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-215-the-2026-scoreboard",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "The 2026 Scoreboard: Oil Up 39%, Bitcoin Down 48%, the S&P 500 Up 2%",
+      "summary": "To 14 Dec: S&P 500 +2.0%, equal weight +9.4%, Brent +39.3%, dollar +7.8%, Taiex +27.8%, gold −15.0%, Bitcoin −47.8%. The 2-year yield is up 125bp. Five dated turning points, from Warsh's nomination to Huang's exit.",
+      "tags": [
+        "equities",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-214-oracle-funded-to-2030",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Oracle Beats, Burns $24 Billion and Says It Is Funded to 2030",
+      "summary": "Oracle's revenue rose 38% to $22.1bn and cloud infrastructure 146%, but capex hit $30.8bn and free cash flow −$24.4bn. The backlog fell to $638bn. 'Fully funded' to 2030 rests on $110bn from customers and suppliers.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-213-hike-then-slide",
       "date": "2026-12-12",
       "type": "weekly",

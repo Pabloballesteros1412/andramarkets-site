@@ -19,7 +19,9 @@ Finance), for Bitcoin vs markets. And .cache/crypto/derivs.json: Bitcoin's deriv
 on Deribit (the DVOL index, the perpetual's funding, futures and options), for
 Derivatives. And .cache/crypto/network.json: Bitcoin's network from mempool.space
 (hashrate, difficulty, pools, fees, the queue and the Lightning network), for Network.
-And .cache/crypto/defi.json: stablecoins and DeFi from DefiLlama, for Stablecoins & DeFi. tools/page_crypto.py reads them all; nothing here
+And .cache/crypto/defi.json: stablecoins and DeFi from DefiLlama, for Stablecoins & DeFi. And
+.cache/crypto/feargreed.json: CoinMarketCap's Fear and Greed Index day by day, for Fear & Greed; it is the one
+figure here that needs a key, the secret CMC_API_KEY, and is skipped without it. tools/page_crypto.py reads them all; nothing here
 is published as a file.
 
 Source: CoinGecko's public API, no key (https://www.coingecko.com/en/api). Its
@@ -35,6 +37,7 @@ country, and the run says so, so the table can be extended.
 """
 import datetime as dt
 import json
+import os
 import re
 import sys
 import urllib.error
@@ -52,6 +55,8 @@ TICKERS_FOR = 25  # the largest coins get the table of exchanges; CoinGecko's pu
 COINMETRICS = "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&page_size=10000&start_time=2010-07-18"
 MEMPOOL = "https://mempool.space/api/blocks/tip/height"
 API = "https://api.coingecko.com/api/v3/"
+FEAR = ROOT / ".cache" / "crypto" / "feargreed.json"
+CMC = "https://pro-api.coinmarketcap.com/v3/fear-and-greed/"
 KEEP = 100
 # Another coin under a wrapper: by name, or by a symbol the name does not give away.
 WRAPPED = re.compile(r"wrapped|staked|staking|bridged|restaked|binance-peg", re.I)
@@ -442,6 +447,63 @@ def markets():
     return {"s": out, "source": "Yahoo Finance", "fetched": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
 
 
+def fear_name(v):
+    """CoinMarketCap's own five bands of its index."""
+    return "Extreme fear" if v < 20 else "Fear" if v < 40 else "Neutral" if v < 60 else "Greed" if v < 80 else "Extreme greed"
+
+
+def feargreed(old):
+    """CoinMarketCap's Fear and Greed Index, one reading a day (owner, 15 Dec 2026). Its API needs a key, the
+    secret CMC_API_KEY; without it this returns None and the page keeps what it had. Each run adds its days to
+    the ones already kept."""
+    key = os.environ.get("CMC_API_KEY", "").strip()
+    if not key:
+        return None
+
+    def call(path):
+        req = urllib.request.Request(CMC + path, headers={"User-Agent": "site-build/1.0", "Accept": "application/json", "X-CMC_PRO_API_KEY": key})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read().decode("utf-8")).get("data")
+
+    def day_of(t):
+        t = str(t)
+        if t.isdigit():
+            return dt.datetime.fromtimestamp(int(t) / (1000 if len(t) > 11 else 1), dt.timezone.utc).date().isoformat()
+        return dt.datetime.fromisoformat(t.replace("Z", "+00:00")).astimezone(dt.timezone.utc).date().isoformat()
+
+    days = dict((old or {}).get("days") or {})
+    # The newest 500 days at every run. Until the whole history has been fetched once (the index begins in 2023),
+    # further back too, 500 at a time, to the page that comes back short; "whole" then says so in the file.
+    whole = bool((old or {}).get("whole"))
+    for page in range(1 if whole else 8):
+        try:
+            rows = call(f"historical?start={page * 500 + 1}&limit=500") or []
+        except Exception as e:  # noqa: BLE001  the first page is the one the page cannot do without
+            if page == 0:
+                raise
+            print(f"crypto: fear and greed, older days: {type(e).__name__}: {e}")
+            break
+        got = {}
+        for r in rows:
+            v = r.get("value")
+            if isinstance(v, (int, float)) and 0 <= v <= 100 and r.get("timestamp"):
+                got[day_of(r["timestamp"])] = round(v)
+        days.update(got)
+        if len(rows) < 500:
+            whole = True
+            break
+    try:  # today's reading, which the daily list may not hold yet
+        now = call("latest") or {}
+        v = now.get("value")
+        if isinstance(v, (int, float)) and 0 <= v <= 100:
+            days[day_of(now.get("update_time") or dt.datetime.now(dt.timezone.utc).isoformat())] = round(v)
+    except Exception as e:  # noqa: BLE001  the daily list is enough
+        print(f"crypto: fear and greed, latest: {type(e).__name__}: {e}")
+    if len(days) < 30:
+        raise ValueError("short history of the index")
+    return {"days": dict(sorted(days.items())), "whole": whole, "source": "CoinMarketCap", "fetched": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+
+
 def fetch():
     rows = get("coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250&page=1&sparkline=true&price_change_percentage=24h,7d,30d,1y")
     world = get("global")["data"]
@@ -556,6 +618,18 @@ def main():
         print(f"crypto: defi {df['count']} stablecoins, supply {len(df['total'])} points, TVL {len(df['tvl'])} points, {len(df['protocols'])} protocols")
     except Exception as e:  # noqa: BLE001
         warn(f"crypto: defi: {type(e).__name__}: {e}; keeping the last copy")
+    try:
+        prev = json.loads(FEAR.read_text(encoding="utf-8")) if FEAR.exists() else None
+        fg = feargreed(prev)
+        if fg:
+            FEAR.parent.mkdir(parents=True, exist_ok=True)
+            FEAR.write_text(json.dumps(fg, separators=(",", ":")), encoding="utf-8")
+            last = max(fg["days"])
+            print(f"crypto: fear and greed {len(fg['days'])} days to {last}, {fg['days'][last]}")
+        else:
+            print("crypto: fear and greed skipped, no CMC_API_KEY")
+    except Exception as e:  # noqa: BLE001
+        warn(f"crypto: fear and greed: {type(e).__name__}: {e}; keeping the last copy")
     if not data:
         return 0
     if data_ex:
