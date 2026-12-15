@@ -72,7 +72,7 @@
     var docAt = sampler(3, 0.1, 0.9), taken = [];
     var R = D.map(function (r, i) {
       var q, gp, tries = 0, gap = 0.1, ok;
-      do { q = docAt(); gp = [q.x * RG, gauss() * 0.025, q.z * RG]; ok = true;
+      do { q = docAt(); gp = [q.x * RG, gauss() * 0.045, q.z * RG]; ok = true;
         for (var n = 0; n < taken.length && ok; n++) if (dist2(taken[n], gp) < gap * gap) ok = false;
         if (++tries % 40 === 0) gap *= 0.85; } while (!ok);
       taken.push(gp);
@@ -160,7 +160,12 @@
       for (var n = 0; n < GN; n++) {
         if (n >= GN - GH) { var hx = gauss() * 1.7, hy = gauss() * 1.1, hz = gauss() * 1.7; gA.set([Math.sqrt(hx * hx + hz * hz), Math.atan2(hz, hx), hy, 0], n * 4); gB.set([0.012 + rnd() * 0.012, 0.25 + rnd() * 0.4, rnd()], n * 3); gC.set(mixc([1, 0.9, 0.78], [0.8, 0.88, 1], rnd()), n * 3); continue; }
         var fine = n >= GB, q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = !fine && rnd() < 0.012, near = Math.min(1, rn / 0.2);
-        gA.set([r, Math.atan2(z, x), gauss() * (0.018 + 0.13 * Math.exp(-rn * 10)), 0], n * 4);
+        var bul = rnd() < (fine ? 0.07 : 0.1), by = 0;
+        if (bul) {   // the bulge: a ball of old gold stars about the core, flatter than it is wide
+          var bs = rnd() < 0.28 ? 0.6 : 0.3; x = gauss() * bs; z = gauss() * bs; by = gauss() * bs * 0.72; r = Math.sqrt(x * x + z * z); rn = r / RG; near = Math.min(1, rn / 0.2);
+          var br = Math.min(1, Math.sqrt(r * r + by * by * 2.8) / 0.95); q = { col: mixc(mixc([1, 0.78, 0.36], [1, 0.52, 0.4], br), [1, 0.93, 0.8], rnd() * 0.3) };
+        }
+        gA.set([r, Math.atan2(z, x), bul ? by : gauss() * (0.03 + 0.012 * rn + 0.16 * Math.exp(-rn * 8)), 0], n * 4);
         gB.set([big ? 0.017 + rnd() * 0.01 : fine ? 0.002 + rnd() * 0.0022 : 0.0075 + rnd() * 0.0045, (big ? 0.8 : fine ? 0.2 + rnd() * 0.3 : 0.115 + rnd() * 0.15) * (0.8 + 0.2 * near), rnd()], n * 3); gC.set(q.col, n * 3);
       }
     })();
@@ -359,7 +364,8 @@
       gl.uniformMatrix4fv(galP.u.uV, false, Vm); gl.uniformMatrix4fv(galP.u.uP, false, Pm); gl.uniformMatrix3fv(galP.u.uL, false, LEANM);
       gl.uniform1f(galP.u.uT, still ? 0 : mt); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
       selK += ((sel ? 0.5 : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
-      var cl = Math.max(0, Math.min(1, (st.dist - 0.8) / 6)); gl.uniform1f(galP.u.uGlow, (1.3 - 0.3 * cl) * (W < 900 ? 1.5 : 1)); gl.drawArrays(gl.POINTS, 0, GD);
+      var cl = Math.max(0, Math.min(1, (st.dist - 0.8) / 6)); var edge = Math.min(1, Math.abs(Math.cos(st.ph + swB)) / 0.62); edge = 0.42 + 0.58 * edge * edge * (3 - 2 * edge);   // seen edge on, its stars pile up along the line of sight: less light, so the colour holds
+      gl.uniform1f(galP.u.uGlow, (1.3 - 0.3 * cl) * (W < 900 ? 1.5 : 1) * edge); gl.drawArrays(gl.POINTS, 0, GD);
       gl.useProgram(glowP.p);
       gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 5.2 * Math.pow(Math.min(1, st.dist / HOME.dist), 0.7)); gl.uniform1f(glowP.u.uK, tin * (0.55 + 0.45 * selK) * (0.6 + 0.4 * Math.min(1, st.dist / 5)));
       attr(glowP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
