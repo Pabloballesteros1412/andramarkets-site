@@ -279,7 +279,7 @@
       if (p) {
         var r = p.r, a = panel.querySelector(".btn"), file = /\.pdf$/.test(r.u);
         panel.querySelector(".k").textContent = kind(p) + (p.w ? " · " + tags(p) : "");
-        panel.querySelector("h2").textContent = r.t; panel.querySelector(".s").textContent = r.s; panel.querySelector(".m").textContent = fmt(r.d) + (r.m ? " · " + r.m : "");
+        panel.querySelector("h2").textContent = r.t; panel.querySelector(".m").textContent = fmt(r.d) + (r.m ? " · " + r.m : "");
         a.textContent = OPEN[r.k]; a.href = file ? site + r.u : "../" + r.u;
         if (file) { a.target = "_blank"; a.rel = "noopener"; a.type = "application/pdf"; } else { a.removeAttribute("target"); a.removeAttribute("rel"); a.removeAttribute("type"); }
         var ol = panel.querySelector("ol"); ol.textContent = "";

@@ -1174,7 +1174,7 @@ html.uni-on{overflow:hidden}
 .uni.is-live.has-sel:not(.is-list) .uni__panel{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 .uni__panel .k{font-size:.875rem;color:var(--ink-2);margin:0}
 .uni__panel h2{font-size:2rem;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:12px 0 0}
-.uni__panel .s{color:var(--ink-2);font-size:1.0625rem;line-height:1.55;margin:16px 0 0}.uni__panel .m{font-size:.875rem;color:var(--ink-3);margin:12px 0 0}
+.uni__panel .m{font-size:.875rem;color:var(--ink-3);margin:12px 0 0}
 .uni__panel .a{display:flex;gap:28px;align-items:center;margin:28px 0 0}
 .uni__panel h3{font-size:.875rem;font-weight:400;color:var(--ink-3);margin:44px 0 6px}
 .uni__panel ol{list-style:none;padding:0;margin:0}.uni__panel li{border-top:1px solid var(--rule)}
@@ -1191,7 +1191,7 @@ html.uni-on{overflow:hidden}
 .uni__list li a{color:var(--ink);text-decoration:none}.uni__list li a:hover,.uni__list li a:focus-visible{text-decoration:underline;text-underline-offset:3px}
 @media (max-width:899px){
   .uni.is-live:not(.is-list) .uni__panel{top:auto;left:0;width:100%;max-height:64svh;overflow:auto;justify-content:flex-start;padding:56px 24px 28px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.84) 48px,rgba(0,0,0,.95));transform:translateY(20px)}
-  .uni__panel h2{font-size:1.5rem}.uni__panel .s{font-size:1rem}.uni__panel h3{margin-top:28px}
+  .uni__panel h2{font-size:1.5rem}.uni__panel h3{margin-top:28px}
   .uni__name b{font-size:.8125rem}.uni__name small{font-size:.6875rem}
   .uni__list li{grid-template-columns:1fr auto}.uni__list li a{grid-column:1/-1;grid-row:1}
 }
