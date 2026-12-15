@@ -48,6 +48,9 @@ on:
         required: false
       ARCGIS_API_KEY:
         required: false
+      # Crypto's Fear & Greed (CoinMarketCap). Callers that fetch everything pass it; a strip_only call does not need it.
+      CMC_API_KEY:
+        required: false
 
 permissions:
   contents: read
@@ -273,7 +276,7 @@ jobs:
         with:
           path: .cache/centralbanks
           key: centralbanks-${{ github.run_id }}-${{ github.run_attempt }}
-      # Crypto (tools/crypto_data.py): the largest coins from CoinGecko, no key.
+      # Crypto (tools/crypto_data.py): the largest coins from CoinGecko, no key; Fear & Greed from CoinMarketCap, secret CMC_API_KEY.
       # A failed fetch keeps the last good copy.
       - name: Restore crypto
         uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
@@ -288,6 +291,9 @@ jobs:
         # last copy restored above.
         timeout-minutes: 25
         continue-on-error: true
+        # Fear & Greed is CoinMarketCap's index, which needs a key; without the secret that page says "Data pending".
+        env:
+          CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
         run: python3 tools/crypto_data.py
       - name: Save crypto
         if: ${{ !inputs.strip_only }}
