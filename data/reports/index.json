@@ -1,6 +1,18 @@
 {
   "reports": [
     {
+      "slug": "2026-233-sterling-after-the-budget",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Sterling After the Budget: The Fiscal Premium Has Faded, the Dollar Problem Has Not",
+      "summary": "Sterling hit a 20-month low of 1.2848 against the dollar but gained 4.4% against the euro in 2026. The fiscal premium in gilts has faded; we see EUR/GBP as the cleaner trade on Thursday’s BoE decision.",
+      "tags": [
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-232-yen-at-162",
       "date": "2026-12-15",
       "type": "research",
