@@ -1,6 +1,17 @@
 {
   "reports": [
     {
+      "slug": "2026-259-quantum-stocks",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Quantum Stocks in 2026: More Shares, More Cash, Less Value",
+      "summary": "IonQ −37%, Rigetti −55%, D-Wave −67%, QCi −49% in 2026. Share counts 2.3-2.9x end-2023 on $6.0bn cash; QCi trades below its cash, Rigetti and D-Wave above 200x sales.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-258-robotics-and-humanoids",
       "date": "2026-12-15",
       "type": "research",
