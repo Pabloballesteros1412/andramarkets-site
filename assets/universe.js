@@ -78,7 +78,7 @@
       taken.push(gp);
       var w = r.k === "w" ? 2 : r.k === "r" ? 1 : 0, y = 1 - i / (N - 1);
       return { r: r, i: i, g: r.g.filter(function (k) { return C[k]; }), w: w, gp: gp, pos: lean(gp), sx: 0, sy: 0, vis: false, near: [],
-        size: [0.062, 0.078, 0.098][w] * (0.8 + y * 0.35), bright: (w ? 0.85 : 0.7) + y * y * 0.4, col: mixc(q.col, [1, 1, 1], 0.12), phase: rnd() * 6.283 };
+        size: [0.062, 0.078, 0.098][w] * (0.8 + y * 0.35) * (window.innerWidth < 900 ? 0.62 : 1), bright: (w ? 0.85 : 0.7) + y * y * 0.4, col: mixc(q.col, [1, 1, 1], 0.12), phase: rnd() * 6.283 };
     });
     R.forEach(function (a) {   // its four nearest: the same company first
       var l = [];
@@ -153,7 +153,7 @@
     var quad = buffer(new Float32Array([-0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5]));
 
     // the galaxy's points: thicker at the core, a few of them larger
-    var WHITE = [0.97, 0.98, 1], GB = window.innerWidth < 900 ? 70000 : 230000, GN = GB + (window.innerWidth < 900 ? 130000 : 420000), gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
+    var WHITE = [0.97, 0.98, 1], GB = window.innerWidth < 900 ? 120000 : 230000, GN = GB + (window.innerWidth < 900 ? 130000 : 420000), gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
     (function () {
       var at = sampler(4.2, 0, 0.98);
       var GH = 0;
@@ -335,11 +335,15 @@
       out[0] = ((VPm[0] * p[0] + VPm[4] * p[1] + VPm[8] * p[2] + VPm[12]) / w * 0.5 + 0.5) * W; out[1] = (-(VPm[1] * p[0] + VPm[5] * p[1] + VPm[9] * p[2] + VPm[13]) / w * 0.5 + 0.5) * H; return true;
     }
     function additive() { gl.blendFunc(gl.ONE, gl.ONE); }
+    var GD = GN, slowT = 0, slowN = 0, last0 = 0;   // how many of the galaxy's points are drawn: fewer on a machine that cannot keep up
     var selK = 1, t0 = performance.now(), last = t0, scr = [0, 0], tipFor = null;
     gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.clearColor(0, 0, 0, 0);
     function frame(now) {
       if (listed) return;
       var t = (now - t0) / 1000, dtm = Math.min(0.05, Math.max(0, (now - last) / 1000)), tin = Math.min(1, t / (still ? 0.01 : 2.8)), k; last = now;
+      if (t > 4 && !still) { slowT += Math.min(100, now - (last0 || now)); if (++slowN === 40) { var ms = slowT / 40; slowT = slowN = 0;
+        if (ms > 40 && GD > GB * 0.5) GD = Math.max(Math.floor(GB * 0.5), Math.floor(GD * 0.72)); else if (ms < 19 && GD < GN) GD = Math.min(GN, Math.floor(GD * 1.12)); } }
+      last0 = now;
       for (k in st) st[k] += (go[k] - st[k]) * (still ? 1 : 1 - Math.exp(-dtm * (k === "dist" ? 2.4 : 3.6)));
       keyN = 0; if (!sel) { var kx = (keys.ArrowRight ? 1 : 0) - (keys.ArrowLeft ? 1 : 0), ky = (keys.ArrowUp ? 1 : 0) - (keys.ArrowDown ? 1 : 0);
         if (kx || ky) { keyN = 1; var sp2 = go.dist * 0.7 * dtm; go.tx += (rt[0] * kx + rt[2] * ky) * sp2; go.tz += (rt[2] * kx - rt[0] * ky) * sp2; hold(); } }
@@ -355,13 +359,13 @@
       gl.uniformMatrix4fv(galP.u.uV, false, Vm); gl.uniformMatrix4fv(galP.u.uP, false, Pm); gl.uniformMatrix3fv(galP.u.uL, false, LEANM);
       gl.uniform1f(galP.u.uT, still ? 0 : mt); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
       selK += ((sel ? 0.5 : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
-      var cl = Math.max(0, Math.min(1, (st.dist - 0.8) / 6)); gl.uniform1f(galP.u.uGlow, 1.3 - 0.3 * cl); gl.drawArrays(gl.POINTS, 0, GN);
+      var cl = Math.max(0, Math.min(1, (st.dist - 0.8) / 6)); gl.uniform1f(galP.u.uGlow, (1.3 - 0.3 * cl) * (W < 900 ? 1.5 : 1)); gl.drawArrays(gl.POINTS, 0, GD);
       gl.useProgram(glowP.p);
       gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 5.2 * Math.pow(Math.min(1, st.dist / HOME.dist), 0.7)); gl.uniform1f(glowP.u.uK, tin * (0.55 + 0.45 * selK) * (0.6 + 0.4 * Math.min(1, st.dist / 5)));
       attr(glowP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       gl.useProgram(pointP.p);
       gl.uniformMatrix4fv(pointP.u.uV, false, Vm); gl.uniformMatrix4fv(pointP.u.uP, false, Pm); gl.uniformMatrix4fv(pointP.u.uM, false, ID);
-      gl.uniform1f(pointP.u.uTime, tt); gl.uniform1f(pointP.u.uScale, uScale); gl.uniform1f(pointP.u.uIn, tin); gl.uniform1f(pointP.u.uPR, PR); gl.uniform1f(pointP.u.uMin, W < 900 ? 1.2 : 1.7);
+      gl.uniform1f(pointP.u.uTime, tt); gl.uniform1f(pointP.u.uScale, uScale); gl.uniform1f(pointP.u.uIn, tin); gl.uniform1f(pointP.u.uPR, PR); gl.uniform1f(pointP.u.uMin, W < 900 ? 0.95 : 1.7);
       // where every document is on the screen, and the one under the pointer
       R.forEach(function (p) { p.vis = project(p.w, scr); p.sx = scr[0]; p.sy = scr[1]; });
       var best = (drag && moved > 5) || mx < 0 ? null : pick(mx, my, 18);
@@ -370,7 +374,7 @@
       var show = sel || hot;
       // its lines and the documents
       gl.useProgram(lineP.p); additive(); gl.uniformMatrix4fv(lineP.u.uVP, false, VPm);
-      gl.uniform1f(lineP.u.uK, 0.13 * tin * (sel ? 0.4 : 1)); attr(lineP, "aPos", webB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, webN);
+      gl.uniform1f(lineP.u.uK, (W < 900 ? 0.07 : 0.13) * tin * (sel ? 0.4 : 1)); attr(lineP, "aPos", webB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, webN);
       if (show) { hotA.fill(0); show.near.forEach(function (b, n) { hotA.set(show.w, n * 6); hotA.set(b.w, n * 6 + 3); });
         gl.bindBuffer(gl.ARRAY_BUFFER, hotB); gl.bufferSubData(gl.ARRAY_BUFFER, 0, hotA);
         gl.uniform1f(lineP.u.uK, 0.5); attr(lineP, "aPos", hotB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, 8); }
