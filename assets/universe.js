@@ -282,11 +282,6 @@
         panel.querySelector("h2").textContent = r.t; panel.querySelector(".m").textContent = fmt(r.d) + (r.m ? " · " + r.m : "");
         a.textContent = OPEN[r.k]; a.href = file ? site + r.u : "../" + r.u;
         if (file) { a.target = "_blank"; a.rel = "noopener"; a.type = "application/pdf"; } else { a.removeAttribute("target"); a.removeAttribute("rel"); a.removeAttribute("type"); }
-        var ol = panel.querySelector("ol"); ol.textContent = "";
-        p.near.slice(0, 3).forEach(function (b) {
-          var li = document.createElement("li"), bt = document.createElement("button"), d = document.createElement("span"), t = document.createElement("span");
-          bt.type = "button"; bt.setAttribute("data-i", b.i); d.textContent = fmt(b.r.d, true); t.textContent = b.r.t; t.setAttribute("translate", "no"); bt.appendChild(d); bt.appendChild(t); li.appendChild(bt); ol.appendChild(li);
-        });
         go.dist = W > 900 ? (close ? 4.2 : Math.max(3, Math.min(st.dist, 9.6))) : (close ? 5.5 : 12); selF = W > 900 ? 0.45 + 0.4 * Math.max(0, Math.min(1, (9.6 - go.dist) / 5.4)) : (close ? 0.8 : 0.45);
         go.tx = p.w[0] * selF; go.ty = p.w[1] * selF; go.tz = p.w[2] * selF; go.cx = W > 900 ? 0.33 : 0.5; go.cy = W > 900 ? (close ? 0.6 : 0.52) : 0.3;
         go.th = Math.atan2(p.w[0], p.w[2]) + (close ? 0.22 : 0.5); go.ph = close ? 0.92 : 0.8;
@@ -295,7 +290,6 @@
       setDim(); place(); flyTo();
     }
     panel.addEventListener("click", function (e) {
-      var b = e.target.closest("button[data-i]"); if (b) select(R[+b.getAttribute("data-i")]);
       if (e.target.closest("[data-close]")) select(null);
     });
     window.addEventListener("keydown", function (e) { if (e.key === "Escape" && sel) select(null); });
