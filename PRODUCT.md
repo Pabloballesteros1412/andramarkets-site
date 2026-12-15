@@ -170,7 +170,14 @@ record. The daily note is one module among others, not the centrepiece.
   Analyzer, a note on its page. The same documents are one press away as a
   plain list. A search field finds a document by its title, ticker, form or
   topic, lights the matches in the galaxy and flies to the one chosen
-  (proposal, 15 Dec 2026). Reports live in `data/reports/` (index.json plus one PDF each
+  (proposal, 15 Dec 2026).
+  Your mind (owner, 15 Dec 2026; built as a proposal, hidden): a reader with an
+  account saves documents and writes notes of their own, links them, and sees
+  them as their own stars in the galaxy. It will be a paid feature, so nobody
+  sees it yet: only accounts added by hand to `mind_members` (`docs/mind.sql`,
+  not applied to the database yet). Notes are private to their reader. Before
+  it opens: the privacy page must say what is kept, and the MCP server (not
+  built) would read and write the same tables. Reports live in `data/reports/` (index.json plus one PDF each
   in `pdf/`, added by `tools/import_report.py`). Planned, not built: readers
   connect their own AI to the library through an MCP server and use these
   documents as data (owner, 14 Dec 2026); the page carries the line "Connect your AI" with

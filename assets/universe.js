@@ -22,7 +22,7 @@
   var gl = canvas.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: true });
   if (!gl) return;
   var GROUPS = JSON.parse(root.getAttribute("data-groups"));
-  var KIND = { w: "Weekly market review", r: "Research", f: "Company filing", h: "Fund holdings", n: "Close note" };
+  var KIND = { w: "Weekly market review", r: "Research", f: "Company filing", h: "Fund holdings", n: "Close note", m: "Your note" };
   var OPEN = { w: "Open the PDF", r: "Open the PDF", f: "Open in the Filing Analyzer", h: "Open in the Filing Analyzer", n: "Read the note" };
   var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -85,6 +85,11 @@
       R.forEach(function (b) { if (b !== a) l.push([dist2(a.pos, b.pos) - (a.r.x && a.r.x === b.r.x ? 9 : 0), b]); });
       l.sort(function (p, q) { return p[0] - q[0]; }); a.near = l.slice(0, 4).map(function (p) { return p[1]; });
     });
+
+    // the stars a reader's own notes take (Your mind): kept dark until a note needs one
+    var POOL = [];
+    for (var pn = 0; pn < 240; pn++) { var po = { r: { t: "", d: "2026-01-01", k: "m", u: "", g: [] }, i: R.length, g: [], w: 0, gp: [0, 0, 0], pos: [0, 0, 0], sx: 0, sy: 0, vis: false, near: [], note: true, off: true,
+      size: 0.092 * (window.innerWidth < 900 ? 0.62 : 1), bright: 1.15, col: [1, 1, 1], phase: rnd() * 6.283 }; R.push(po); POOL.push(po); }
 
     // ---- WebGL
     var PR = Math.min(2, window.devicePixelRatio || 1);
@@ -177,6 +182,7 @@
     var seen = {}, links = [];
     R.forEach(function (a) { a.near.slice(0, 2).forEach(function (b) { var k = Math.min(a.i, b.i) + "-" + Math.max(a.i, b.i); if (!seen[k] && dist2(a.pos, b.pos) < 0.5 * 0.5) { seen[k] = 1; links.push(a, b); } }); });
     var webN = links.length, webA = new Float32Array(webN * 3), webB = buffer(webA, true), ones = new Float32Array(Math.max(webN, 8)); for (i = 0; i < ones.length; i++) ones[i] = 1;
+    var mindA = new Float32Array(1200 * 3), mindB2 = buffer(mindA, true), mindOnes = new Float32Array(1200), mindN = 0; for (i = 0; i < 1200; i++) mindOnes[i] = 1; var mindOB = buffer(mindOnes);
     var onesB = buffer(ones), hotA = new Float32Array(24), hotB = buffer(hotA, true), docA = 0, docS = 0, swA = 0, swB = 0, swK = 0, mt = 0, mr = 1;
     function drift(t, dtm) {   // the documents turn with the galaxy; all of it stops while one is in hand
       var idle = !drag && !sel && !hot && !still && !keyN; docS += ((idle ? 0.03 * Math.max(0, Math.min(1, (go.dist - 2.5) / 4)) : 0) - docS) * Math.min(1, dtm * 3); docA += docS * dtm;
@@ -235,6 +241,7 @@
       if (!words.length) { found = null; hits = []; R.forEach(function (p) { p.fd = false; }); }
       else {
         hits = R.filter(function (p) {
+          if (p.note && (p.off || !mind.on)) { p.fd = false; return false; }
           if (!p.hay) { p.ht = fold(p.r.t); p.hay = p.ht + " " + fold((p.r.x || "") + " " + (p.r.f || "") + " " + tags(p) + " " + KIND[p.r.k]); }
           p.fd = words.every(function (w) { return p.hay.indexOf(w) >= 0; });
           if (p.fd) p.rank = (p.ht.indexOf(words[0]) === 0 ? 0 : (" " + p.ht).indexOf(" " + words[0]) >= 0 ? 1 : p.ht.indexOf(words[0]) >= 0 ? 2 : 3);
@@ -244,7 +251,7 @@
       }
       showHits(); setDim(); place();
     }
-    function choose(p) { qEl.value = ""; search(); qEl.blur(); mx = my = -99; select(p, true); }
+    function choose(p) { qEl.value = ""; search(); qEl.blur(); mx = my = -99; if (linking) { var from = linking; linkEnd(); mindLink(from, p); } else select(p, true); }
     if (find) {
       qEl.addEventListener("input", search);
       qEl.addEventListener("keydown", function (e) {
@@ -252,7 +259,7 @@
         if (e.key === "ArrowDown" && n) { act = (act + 1) % n; showHits(); e.preventDefault(); }
         else if (e.key === "ArrowUp" && n) { act = (act + n - 1) % n; showHits(); e.preventDefault(); }
         else if (e.key === "Enter" && hits[act]) { e.preventDefault(); choose(hits[act]); }
-        else if (e.key === "Escape") { e.stopPropagation(); if (qEl.value) { qEl.value = ""; search(); } else qEl.blur(); }
+        else if (e.key === "Escape") { e.stopPropagation(); if (qEl.value) { qEl.value = ""; search(); } else { qEl.blur(); if (linking) linkEnd(); } }
       });
       outEl.addEventListener("pointermove", function (e) { var li = e.target.closest("li[data-i]"); if (li) { var n = [].indexOf.call(outEl.children, li); if (n !== act) { act = n; [].forEach.call(outEl.children, function (c, m) { if (c.hasAttribute("data-i")) c.setAttribute("aria-selected", m === act ? "true" : "false"); }); aim = hits[act]; } } });
       outEl.addEventListener("pointerdown", function (e) { e.preventDefault(); });
@@ -265,20 +272,22 @@
     function setDim() {
       topic = hover || pin; var m = sel ? [sel].concat(sel.near) : null;
       R.forEach(function (p, i) {
-        var hit = (!topic || p.g.indexOf(topic) >= 0) && (!found || p.fd);
-        stars.dim[i] = (hit ? (topic || found ? 1.35 : 1) : 0.12) * (m && m.indexOf(p) < 0 ? 0.4 : 1) * (p === hot || p === sel ? 1.7 : 1);
-        stars.size[i] = p.size * (p === sel ? 2 : p === hot ? 1.7 : 1);
+        var gone = p.note && (p.off || !mind.on), hit = (!topic || p.g.indexOf(topic) >= 0) && (!found || p.fd) && (!mind.on || found || p.mine);
+        stars.dim[i] = gone ? 0 : (hit ? (mind.on && !found ? 2.2 : topic || found ? 1.35 : 1) : mind.on && !found ? 0.05 : 0.12) * (m && m.indexOf(p) < 0 ? 0.4 : 1) * (p === hot || p === sel ? 1.7 : 1);
+        stars.size[i] = p.size * (p === sel ? 2 : p === hot ? 1.7 : mind.on && p.mine && !found ? (p.note ? 2.1 : 1.7) : 1);
       });
       gl.bindBuffer(gl.ARRAY_BUFFER, stars.bDim); gl.bufferSubData(gl.ARRAY_BUFFER, 0, stars.dim);
       gl.bindBuffer(gl.ARRAY_BUFFER, stars.bSize); gl.bufferSubData(gl.ARRAY_BUFFER, 0, stars.size);
       CL.forEach(function (c) { c.el.classList.toggle("is-off", !!topic && topic !== c.k); });
     }
     function select(p, close) {
+      if (sel && sel !== p) mindFlush();
       if (p && !sel) saved = { th: go.th, ph: go.ph, dist: go.dist, tx: go.tx, ty: go.ty, tz: go.tz };
       sel = p; root.classList.toggle("has-sel", !!p);
       if (p) {
         var r = p.r, a = panel.querySelector(".btn"), file = /\.pdf$/.test(r.u);
-        panel.querySelector(".k").textContent = kind(p) + (p.w ? " · " + tags(p) : "");
+        panel.classList.toggle("is-note", !!p.note); a.hidden = !!p.note; panel.querySelector("h2").hidden = !!p.note;
+        panel.querySelector(".k").textContent = p.note ? "Your note" : kind(p) + (tags(p) ? " · " + tags(p) : "");
         panel.querySelector("h2").textContent = r.t; panel.querySelector(".m").textContent = fmt(r.d) + (r.m ? " · " + r.m : "");
         a.textContent = OPEN[r.k]; a.href = file ? site + r.u : "../" + r.u;
         if (file) { a.target = "_blank"; a.rel = "noopener"; a.type = "application/pdf"; } else { a.removeAttribute("target"); a.removeAttribute("rel"); a.removeAttribute("type"); }
@@ -287,8 +296,127 @@
         go.th = Math.atan2(p.w[0], p.w[2]) + (close ? 0.22 : 0.5); go.ph = close ? 0.92 : 0.8;
         while (go.th - st.th > Math.PI) go.th -= 2 * Math.PI; while (st.th - go.th > Math.PI) go.th += 2 * Math.PI;
       } else { var v = saved || { th: go.th, ph: HOME.ph, dist: HOME.dist, tx: 0, ty: 0, tz: 0 }; saved = null; go.th = v.th; go.ph = v.ph; go.dist = v.dist; go.tx = v.tx; go.ty = v.ty; go.tz = v.tz; go.cx = HOME.cx; go.cy = HOME.cy; }
-      setDim(); place(); flyTo();
+      mindPanel(); setDim(); place(); flyTo();
     }
+
+    // ---- Your mind: what a signed-in reader keeps in the galaxy. They save documents and write notes of
+    // their own; each note is a star, and links join them. Kept in their account (Supabase, docs/mind.sql).
+    // It will be a paid feature (owner, 15 Dec 2026): nothing of it shows unless mind_access() says yes.
+    var API = root.getAttribute("data-api"), KEY = root.getAttribute("data-key"), STORE = "andra-session";
+    var mind = { on: false, ok: false, items: {}, links: [], pairs: [] }, linking = null, mineEl = panel.querySelector(".uni__mine"), mindBt = $("[data-uni-mind]"), noteBt = $("[data-uni-note]"), saveT = 0, dirty = null;
+    var DOC = {}; R.forEach(function (p) { if (!p.note) DOC[docKey(p)] = p; });
+    function docKey(p) { return p.r.u + (p.r.f ? "|" + p.r.f + "|" + p.r.d : ""); }
+    function session() { try { return JSON.parse(localStorage.getItem(STORE)); } catch (e) { return null; } }
+    function token() {
+      var s = session(); if (!s || !s.access_token) return Promise.resolve(null);
+      if (s.expires_at - 60 > Date.now() / 1000) return Promise.resolve(s.access_token);
+      return fetch(API + "/auth/v1/token?grant_type=refresh_token", { method: "POST", headers: { apikey: KEY, "Content-Type": "application/json" }, body: JSON.stringify({ refresh_token: s.refresh_token }) })
+        .then(function (r) { if (!r.ok) return null; return r.json().then(function (j) {
+          try { localStorage.setItem(STORE, JSON.stringify({ access_token: j.access_token, refresh_token: j.refresh_token, expires_at: Math.floor(Date.now() / 1000) + (j.expires_in || 3600), email: (j.user && j.user.email) || s.email || "" })); } catch (e) { /* private mode */ }
+          return j.access_token; }); }, function () { return null; });
+    }
+    function db(method, path, body) {
+      return token().then(function (t) {
+        if (!t) return Promise.reject(new Error("signed out"));
+        return fetch(API + "/rest/v1/" + path, { method: method, headers: { apikey: KEY, Authorization: "Bearer " + t, "Content-Type": "application/json", Prefer: "return=representation" }, body: body ? JSON.stringify(body) : undefined });
+      }).then(function (r) { if (!r.ok) return Promise.reject(new Error("refused " + r.status)); return r.status === 204 ? null : r.json(); });
+    }
+    function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+    function hash3(id) { var h = 2166136261, o = []; for (var n = 0; n < 3; n++) { for (var c = 0; c < id.length; c++) { h ^= id.charCodeAt(c) + n * 131; h = Math.imul(h, 16777619); } o.push(((h >>> 0) % 100000) / 100000); } return o; }
+    function noteTitle(it) { return it.title || (it.body || "").split("\n")[0].slice(0, 60) || "Untitled note"; }
+    function adopt(it) {   // a row of the reader's mind takes its star
+      var p = it.kind === "doc" ? DOC[it.doc] : POOL.filter(function (x) { return x.off; })[0]; if (!p) return null;
+      mind.items[it.id] = it; it.p = p; p.mine = it;
+      if (p.note) { p.off = false; p.r = { t: noteTitle(it), d: (it.created_at || "2026-01-01").slice(0, 10), k: "m", u: "", g: [] }; p.hay = null; }
+      return p;
+    }
+    function linked(p) { var o = []; mind.links.forEach(function (l) { var a = mind.items[l.a], b = mind.items[l.b]; if (!a || !b) return; if (a.p === p) o.push({ p: b.p, l: l }); else if (b.p === p) o.push({ p: a.p, l: l }); }); return o; }
+    function layout() {   // a note sits just above what it is linked to; one linked to nothing floats over the disc
+      var notes = POOL.filter(function (p) { return !p.off; });
+      notes.forEach(function (p) { p.set = false; });
+      for (var pass = 0; pass < 3; pass++) notes.forEach(function (p) {
+        if (p.set) return; var h = hash3(p.mine.id), to = linked(p).map(function (x) { return x.p; }).filter(function (q) { return !q.note || q.set; });
+        if (!to.length && pass < 2) return;
+        if (to.length) { var c = [0, 0, 0]; to.forEach(function (q) { c[0] += q.gp[0] / to.length; c[1] += q.gp[1] / to.length; c[2] += q.gp[2] / to.length; });
+          p.gp = [c[0] + (h[0] - 0.5) * 0.3, c[1] + 0.17 + h[1] * 0.12, c[2] + (h[2] - 0.5) * 0.3]; }
+        else { var an = h[0] * 6.283, rr = 0.7 + h[1] * 2; p.gp = [Math.cos(an) * rr, 0.42 + h[2] * 0.3, Math.sin(an) * rr]; }
+        p.set = true; p.pos = lean(p.gp);
+      });
+      notes.forEach(function (p) { p.near = linked(p).map(function (x) { return x.p; }); });
+      mind.pairs = []; mind.links.forEach(function (l) { var a = mind.items[l.a], b = mind.items[l.b]; if (a && b && mind.pairs.length < 1198) mind.pairs.push(a.p, b.p); }); mindN = mind.pairs.length;
+    }
+    function mindSet(on) {
+      mind.on = !!on && mind.ok; root.classList.toggle("is-mind", mind.on); if (mindBt) { mindBt.setAttribute("aria-pressed", mind.on ? "true" : "false"); mindBt.textContent = mind.on ? "The whole library" : "Your mind"; }
+      if (noteBt) noteBt.hidden = !mind.on; if (!mind.on && sel && sel.note) select(null); if (qEl && qEl.value) { qEl.value = ""; search(); }
+      setDim();
+    }
+    function mindFlush() {   // what was typed in a note goes to the account
+      clearTimeout(saveT); var it = dirty; dirty = null; if (!it) return Promise.resolve();
+      var st8 = mineEl && mineEl.querySelector("[data-state]"); if (st8) st8.textContent = "Saving";
+      return db("PATCH", "mind_items?id=eq." + it.id, { title: it.title, body: it.body }).then(function () { if (st8 && !dirty) st8.textContent = "Saved"; }, function () { if (st8) st8.textContent = "Not saved: no connection"; });
+    }
+    function mindSave(p) { return db("POST", "mind_items", { kind: "doc", doc: docKey(p), title: p.r.t.slice(0, 160) }).then(function (rows) { adopt(rows[0]); layout(); setDim(); return p; }); }
+    function mindDrop(p) {
+      var it = p.mine; if (!it) return Promise.resolve();
+      return db("DELETE", "mind_items?id=eq." + it.id).then(function () {
+        delete mind.items[it.id]; p.mine = null; mind.links = mind.links.filter(function (l) { return l.a !== it.id && l.b !== it.id; });
+        if (p.note) { p.off = true; p.near = []; } layout(); setDim();
+      });
+    }
+    function mindLink(from, to) {   // from one of the reader's stars to another, saving a document first if it is not theirs yet
+      if (from === to) return select(from);
+      (to.mine ? Promise.resolve(to) : mindSave(to)).then(function () {
+        var a = from.mine.id, b = to.mine.id, lo = a < b ? a : b, hi = a < b ? b : a;
+        if (mind.links.some(function (l) { return l.a === lo && l.b === hi; })) return null;
+        return db("POST", "mind_links", { a: lo, b: hi }).then(function (rows) { mind.links.push(rows[0]); });
+      }).then(function () { layout(); select(from); }, function () { select(from); mindSay("Not linked: no connection"); });
+    }
+    function mindNote(about) {
+      (about && !about.mine ? mindSave(about) : Promise.resolve()).then(function () { return db("POST", "mind_items", { kind: "note" }); }).then(function (rows) {
+        var p = adopt(rows[0]); if (!p) { mindSay("Your mind holds 240 notes at most for now"); return null; }
+        if (!about) return p;
+        var a = rows[0].id, b = about.mine.id; return db("POST", "mind_links", { a: a < b ? a : b, b: a < b ? b : a }).then(function (l) { mind.links.push(l[0]); return p; });
+      }).then(function (p) { if (!p) return; layout(); if (!mind.on) mindSet(true); select(p, true); var ti = mineEl.querySelector("input"); if (ti) ti.focus(); }, function () { mindSay("Not saved: no connection"); });
+    }
+    function mindSay(t) { var e = mineEl && mineEl.querySelector("[data-state]"); if (e) e.textContent = t; }
+    function linkEnd() { linking = null; root.classList.remove("is-linking"); if (qEl) qEl.placeholder = qEl.getAttribute("data-ph"); }
+    function mindPanel() {   // the part of the record that is the reader's own
+      if (!mineEl) return; mineEl.textContent = ""; mineEl.hidden = !mind.ok || !sel; if (mineEl.hidden) return;
+      var p = sel, it = p.mine, row = el("p", "uni__mine-a"), bt, list = linked(p);
+      function button(text, fn, cls) { var b = el("button", cls || "", text); b.type = "button"; b.addEventListener("click", fn); return b; }
+      if (p.note) {
+        var ti = el("input"), ta = el("textarea"); ti.type = "text"; ti.maxLength = 160; ti.placeholder = "Title"; ti.value = it.title || ""; ti.setAttribute("aria-label", "Title of the note");
+        ta.maxLength = 20000; ta.rows = 7; ta.placeholder = "Write what you think"; ta.value = it.body || ""; ta.setAttribute("aria-label", "The note");
+        var typed = function () { it.title = ti.value; it.body = ta.value; p.r.t = noteTitle(it); p.hay = null; dirty = it; mindSay("…"); clearTimeout(saveT); saveT = setTimeout(mindFlush, 700); };
+        ti.addEventListener("input", typed); ta.addEventListener("input", typed); mineEl.appendChild(ti); mineEl.appendChild(ta);
+        row.appendChild(button("Link it to a document", function () { linking = p; root.classList.add("is-linking"); qEl.placeholder = "Link this note to…"; qEl.focus(); }));
+        var armed = false; bt = button("Delete", function () { if (!armed) { armed = true; bt.textContent = "Delete this note?"; return; } dirty = null; clearTimeout(saveT); mindDrop(p).then(function () { select(null); }, function () { mindSay("Not deleted: no connection"); }); }); row.appendChild(bt);
+      } else {
+        row.appendChild(button(it ? "In your mind · Remove" : "Save to your mind", function () { (it ? mindDrop(p) : mindSave(p)).then(mindPanel, function () { mindSay("Not saved: no connection"); }); }));
+        row.appendChild(button("Write a note on it", function () { mindNote(p); }));
+      }
+      mineEl.appendChild(row);
+      if (list.length) {
+        var ol = el("ol"); list.forEach(function (x) {
+          var li = el("li"), open = button(x.p.r.t, function () { select(x.p); }), k = el("span", "", x.p.note ? "Note" : fmt(x.p.r.d, true)); open.insertBefore(k, open.firstChild); open.setAttribute("translate", "no"); li.appendChild(open);
+          if (p.note) li.appendChild(button("Unlink", function () { db("DELETE", "mind_links?id=eq." + x.l.id).then(function () { mind.links = mind.links.filter(function (l) { return l !== x.l; }); layout(); mindPanel(); }, function () { mindSay("Not unlinked: no connection"); }); }, "x"));
+          ol.appendChild(li);
+        });
+        mineEl.appendChild(el("h3", "", p.note ? "Linked to" : "Your notes on it")); mineEl.appendChild(ol);
+      }
+      var state = el("p", "uni__mine-s"); state.setAttribute("data-state", ""); state.setAttribute("role", "status"); state.textContent = p.note ? "Saved" : ""; mineEl.appendChild(state);
+    }
+    if (qEl) qEl.setAttribute("data-ph", qEl.placeholder);
+    if (mindBt) mindBt.addEventListener("click", function () { mindSet(!mind.on); });
+    if (noteBt) noteBt.addEventListener("click", function () { mindNote(null); });
+    window.addEventListener("pagehide", function () { mindFlush(); });
+    if (API && KEY && mineEl && session()) db("POST", "rpc/mind_access", {}).then(function (ok) {
+      if (ok !== true) return null;
+      return Promise.all([db("GET", "mind_items?select=id,kind,doc,title,body,created_at&order=created_at"), db("GET", "mind_links?select=id,a,b")]).then(function (a) {
+        a[0].forEach(adopt); mind.links = a[1].filter(function (l) { return mind.items[l.a] && mind.items[l.b]; });
+        mind.ok = true; layout(); if (mindBt) mindBt.hidden = false; mindPanel(); setDim();
+      });
+    }).catch(function () { /* signed out, not a member or no connection: the library alone */ });
     panel.addEventListener("click", function (e) {
       if (e.target.closest("[data-close]")) select(null);
     });
@@ -418,7 +546,7 @@
       gl.useProgram(galP.p); additive();
       gl.uniformMatrix4fv(galP.u.uV, false, Vm); gl.uniformMatrix4fv(galP.u.uP, false, Pm); gl.uniformMatrix3fv(galP.u.uL, false, LEANM);
       gl.uniform1f(galP.u.uT, still ? 0 : mt); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
-      selK += ((sel ? (go.dist < 5 ? 0.7 : 0.5) : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
+      selK += ((mind.on ? 0.3 : sel ? (go.dist < 5 ? 0.7 : 0.5) : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
       var cl = Math.max(0, Math.min(1, (st.dist - 0.8) / 6)); var edge = Math.min(1, Math.abs(Math.cos(st.ph + swB)) / 0.62); edge = 0.42 + 0.58 * edge * edge * (3 - 2 * edge);   // seen edge on, its stars pile up along the line of sight: less light, so the colour holds
       gl.uniform1f(galP.u.uGlow, (1.3 - 0.3 * cl) * (W < 900 ? 1.5 : 1) * edge); gl.drawArrays(gl.POINTS, 0, GD);
       gl.useProgram(glowP.p);
@@ -435,22 +563,25 @@
       var show = sel || hot || aim; if (show && !show.near) show = null;
       // its lines and the documents
       gl.useProgram(lineP.p); additive(); gl.uniformMatrix4fv(lineP.u.uVP, false, VPm);
-      gl.uniform1f(lineP.u.uK, (W < 900 ? 0.07 : 0.13) * tin * (sel ? 0.4 : 1)); attr(lineP, "aPos", webB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, webN);
-      if (show) { hotA.fill(0); show.near.forEach(function (b, n) { hotA.set(show.w, n * 6); hotA.set(b.w, n * 6 + 3); });
+      gl.uniform1f(lineP.u.uK, (W < 900 ? 0.07 : 0.13) * tin * (sel ? 0.4 : 1) * (mind.on ? 0 : 1)); attr(lineP, "aPos", webB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, webN);
+      if (mind.on && mindN) { for (var ml = 0; ml < mindN; ml++) mindA.set(mind.pairs[ml].w, ml * 3);
+        gl.bindBuffer(gl.ARRAY_BUFFER, mindB2); gl.bufferSubData(gl.ARRAY_BUFFER, 0, mindA.subarray(0, mindN * 3));
+        gl.uniform1f(lineP.u.uK, 0.7 * tin); attr(lineP, "aPos", mindB2, 3); attr(lineP, "aA", mindOB, 1); gl.drawArrays(gl.LINES, 0, mindN); }
+      if (show) { hotA.fill(0); show.near.slice(0, 4).forEach(function (b, n) { hotA.set(show.w, n * 6); hotA.set(b.w, n * 6 + 3); });
         gl.bindBuffer(gl.ARRAY_BUFFER, hotB); gl.bufferSubData(gl.ARRAY_BUFFER, 0, hotA);
         gl.uniform1f(lineP.u.uK, 0.5); attr(lineP, "aPos", hotB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, 8); }
       gl.useProgram(pointP.p); drawCloud(stars);
 
       if (hot && hot !== sel) {
         tip.style.transform = "translate(" + Math.round(hot.sx) + "px," + Math.round(Math.max(96, Math.min(H - 90, hot.sy))) + "px)"; tip.classList.toggle("is-left", hot.sx > W * (sel && W > 900 ? 0.38 : 0.6));
-        if (tipFor !== hot) { tipFor = hot; tip.querySelector("b").textContent = hot.r.t; tip.querySelector("em").textContent = (hot.w ? tags(hot) : kind(hot)) + " · " + fmt(hot.r.d); }
+        if (tipFor !== hot) { tipFor = hot; tip.querySelector("b").textContent = hot.r.t; tip.querySelector("em").textContent = (hot.note ? "Your note" : tags(hot) || kind(hot)) + " · " + fmt(hot.r.d); }
         tip.classList.add("is-on");
       } else tip.classList.remove("is-on");
       if (show && show.vis) { ring.style.transform = "translate(" + show.sx + "px," + show.sy + "px)"; ring.classList.add("is-on"); } else ring.classList.remove("is-on");
       // close in, the nearest documents carry their titles
       if (++labT % 8 === 0) {
         var cand = [], used = [];
-        if (!sel && st.dist < 4.6) R.forEach(function (p) { if (p.vis && p !== hot && p.sx > 30 && p.sx < W - 200 && p.sy > 90 && p.sy < H - 110) { p.ed = (p.sx - W * 0.45) * (p.sx - W * 0.45) + (p.sy - H * 0.5) * (p.sy - H * 0.5) * 2.2 - p.size * 9e5; cand.push(p); } });
+        if (!sel && st.dist < 4.6) R.forEach(function (p) { if (p.vis && p !== hot && stars.dim[p.i] > 0.2 && p.sx > 30 && p.sx < W - 200 && p.sy > 90 && p.sy < H - 110) { p.ed = (p.sx - W * 0.45) * (p.sx - W * 0.45) + (p.sy - H * 0.5) * (p.sy - H * 0.5) * 2.2 - p.size * 9e5; cand.push(p); } });
         cand.sort(function (a, b) { return a.ed - b.ed; });
         var keep = []; cand.some(function (p) { if (!keep.some(function (q) { return Math.abs(q.sx - p.sx) < 230 && Math.abs(q.sy - p.sy) < 26; })) keep.push(p); return keep.length >= labs.length; });
         labs.forEach(function (l) { if (l.p && keep.indexOf(l.p) < 0) { l.p = null; l.el.classList.remove("is-on"); } else if (l.p) used.push(l.p); });

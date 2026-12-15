@@ -4200,7 +4200,7 @@ def library_page(docs):
         f'<section aria-labelledby="uni-{k}"><h2 id="uni-{k}">{name} <span>{count[k]} {unit}</span></h2>'
         f'<ol>{"".join(row(x) for x in docs if k in x["g"])}</ol></section>'
         for k, name, unit in UNI_GROUPS if count[k])
-    body = f"""<main id="main" class="page chp uni" data-groups='{json.dumps([[k, name, unit] for k, name, unit in UNI_GROUPS])}'>
+    body = f"""<main id="main" class="page chp uni" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}" data-groups='{json.dumps([[k, name, unit] for k, name, unit in UNI_GROUPS])}'>
   <canvas class="uni__sky" role="img" aria-label="The Research Library: a spiral galaxy of points of light in which every document is a star. Every document is also in the list."></canvas>
   <div class="uni__names"></div>
   <div class="uni__ring" aria-hidden="true"></div>
@@ -4210,9 +4210,10 @@ def library_page(docs):
   </section></div>
   <div class="uni__find" role="search"><label for="uni-q">Search the documents</label><input id="uni-q" type="search" placeholder="Search {len(docs)} documents" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-controls="uni-found" aria-expanded="false"><ol id="uni-found" role="listbox" aria-label="Documents found" hidden></ol></div>
   <p class="uni__conn"><span class="uni__cta">Connect your AI</span><span class="uni__url" translate="no">{MCP_ADDRESS}</span><button type="button" class="uni__copy">Copy</button></p>
-  <p class="uni__foot"><button type="button" data-uni-home hidden>See the whole galaxy</button><button type="button" data-uni-list aria-expanded="false" aria-controls="uni-list">All {len(docs)} documents as a list</button></p>
+  <p class="uni__foot"><button type="button" data-uni-note hidden>New note</button><button type="button" data-uni-mind aria-pressed="false" hidden>Your mind</button><button type="button" data-uni-home hidden>See the whole galaxy</button><button type="button" data-uni-list aria-expanded="false" aria-controls="uni-list">All {len(docs)} documents as a list</button></p>
   <aside class="uni__panel" aria-live="polite"><p class="k"></p><h2 translate="no"></h2><p class="m"></p>
-    <p class="a"><a class="btn" href="#"></a><button type="button" class="link" data-close>Back</button></p></aside>
+    <p class="a"><a class="btn" href="#"></a><button type="button" class="link" data-close>Back</button></p>
+    <div class="uni__mine" hidden></div></aside>
   <div class="wrap uni__list" id="uni-list">
     <p class="lede">Weekly market reviews and research as PDFs, every filing read by the <a href="../analyzer/">Filing Analyzer</a> and every <a href="../reports/">close note</a>.</p>
     <p class="uni__back" hidden><button type="button" class="link" data-uni-list>Back to the universe</button></p>
@@ -8463,7 +8464,7 @@ def csp_policy(page_html):
     # Liquidations Binance's futures streams (tools/page_crypto.py, pulse_page and liq_page).
     feeds = ("" if "assets/crypto-pulse.js" not in page_html else " https://mempool.space") + ("" if "assets/crypto-liq.js" not in page_html else f" wss://fstream.binance.com {CASCADES_API}")
     # The account page (assets/account.js) calls Supabase, where the accounts are kept.
-    accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js")) else ""
+    accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js", "universe.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
     # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
     # Profile photos (owner, 9 Dec 2026): the forum and the account page show them from the project's public bucket "avatars", and
