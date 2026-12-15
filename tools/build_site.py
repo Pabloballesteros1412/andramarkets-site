@@ -6638,7 +6638,7 @@ def company_page(t, data, cal):
       <p class="dd__crumbs"><a href="../">Companies</a> <span aria-hidden="true">/</span> {esc(SHORT_SECTOR.get(sector, sector))}</p>
       <h1 class="page__title"><span translate="no">{esc(name)}</span></h1>
       {logo_html}
-      <p class="co-quote"><span class="co-px"{ids("px")}>{price_txt(m["price"], cur)}</span><span class="co-chg"{ids("chg")}>{chg} on the day</span><span class="note__meta"{ids("qmeta")}><span translate="no">{esc(t)}, {esc(rec.get("exchange") or "")}</span>. Close {day_med(d)}.</span></p>
+      <p class="co-quote"><span class="co-px"{ids("px")}>{price_txt(m["price"], cur)}</span><span class="co-chg"{ids("chg")}>{chg} <span data-i18n-run>on the day</span></span><span class="note__meta" data-i18n-run{ids("qmeta")}><span translate="no">{esc(t)}, {esc(rec.get("exchange") or "")}</span>. Close {day_med(d)}.</span></p>
       <p class="lede">{lede}</p>
       <div class="co-acts">
         <button class="btn" type="button" data-soon="The portfolio monitor is coming soon: you will be able to follow {esc(name)} and your other holdings here.">Add to portfolio monitor</button>
@@ -7024,10 +7024,16 @@ def world_page(w):
         missing = [names[iso] for iso in names if a not in figs.get(iso, {})]
         parts = "; ".join(f"{esc(src)}, {', '.join(sorted(set(ds), key=ds.index)[:3])}{' and others' if len(set(ds)) > 3 else ''}"
                           for src, ds in by.items())
-        gap = f" No figure for {', '.join(missing)}: no free official source publishes one." if missing else ""
+        # Each sentence is its own translation run, and so is each country: the dated sources
+        # and the list of countries change from one build to the next.
         if a == "fx" and "United States" in missing:
-            gap = gap.replace("United States", "the United States (its currency is the dollar)")
-        src_rows.append(f'<li><span>{WORLD_AXIS[a][0]}. {WORLD_AXIS[a][4]} {parts}.{gap}</span></li>')
+            missing = [m for m in missing if m != "United States"]
+            fx_note = ' <span data-i18n-run>The United States has no figure: its currency is the dollar.</span>'
+        else:
+            fx_note = ""
+        gap = (' <span data-i18n-run>No free official source publishes a figure for:</span> '
+               + ", ".join(f"<span data-i18n-run>{esc(m)}</span>" for m in missing) + "." if missing else "") + fx_note
+        src_rows.append(f'<li><span><span data-i18n-run>{WORLD_AXIS[a][0]}. {WORLD_AXIS[a][4]}</span> <span data-i18n-run>{parts}.</span>{gap}</span></li>')
     globe = json.dumps(world_globe(figs), separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
     body = f"""<main id="main" class="page dd wm" data-world>
   <div class="wrap dd__grid">

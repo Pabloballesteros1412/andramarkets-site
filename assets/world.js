@@ -9,6 +9,9 @@
   var src = document.getElementById("wm-data");
   if (!page || !src) return;
   var D = JSON.parse(src.textContent);
+  // Labels and market names are written by this script: translated here, on a translated page.
+  function tr(t) { return window.AndraI18n ? window.AndraI18n.t(t) : t; }
+  D.axes.forEach(function (a) { a.label = tr(a.label); a.short = tr(a.short); });
   var plot = page.querySelector(".wm-plot");
   var key = page.querySelector(".dd__key");
   var out = page.querySelector(".dd__read");
@@ -21,7 +24,7 @@
   var picked = D.start.slice();
   var axis = 0;
   var names = {};
-  D.markets.forEach(function (m) { names[m.iso] = m; });
+  D.markets.forEach(function (m) { m.name = tr(m.name); names[m.iso] = m; });
 
   function el(name, attrs, text) {
     var e = document.createElementNS(NS, name);

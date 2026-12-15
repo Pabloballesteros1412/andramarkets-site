@@ -610,7 +610,7 @@ def coin_pages(site, d, btc_hist, when, today):
         chg = c.get("change")
         quote = (f'<span class="co-px">{money(c["price"])}</span><span class="co-chg">'
                  + (f'<span class="{"up" if round(c["day"], 1) > 0 else "down" if round(c["day"], 1) < 0 else ""}">{"+" if chg > 0 else MINUS if chg < 0 else ""}{money(abs(chg))}</span> ({move(c["day"])})' if chg is not None and c.get("day") is not None else move(c.get("day")))
-                 + f' in 24 hours</span><span class="note__meta"><span translate="no">{sym}</span>. Number {rank} by market value. {when}.</span>')
+                 + f' <span data-i18n-run>in 24 hours</span></span><span class="note__meta" data-i18n-run><span translate="no">{sym}</span>. Number {rank} by market value. {when}.</span>')
         below = (c["price"] / p[rec_i] - 1) * 100
         ordinal = {2: "second", 3: "third", 4: "fourth", 5: "fifth", 6: "sixth", 7: "seventh", 8: "eighth", 9: "ninth", 10: "tenth"}.get(rank)
         lede = (f"The {ordinal + ' largest coin' if ordinal else f'number {rank} coin by market value'}, {share:.1f}% of all crypto."
