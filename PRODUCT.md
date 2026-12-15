@@ -168,7 +168,9 @@ record. The daily note is one module among others, not the centrepiece.
   report as its PDF, as it is, free to open and download (owner, 31 Oct
   2026; there is no web version of the text), a filing in the Filing
   Analyzer, a note on its page. The same documents are one press away as a
-  plain list. Reports live in `data/reports/` (index.json plus one PDF each
+  plain list. A search field finds a document by its title, ticker, form or
+  topic, lights the matches in the galaxy and flies to the one chosen
+  (proposal, 15 Dec 2026). Reports live in `data/reports/` (index.json plus one PDF each
   in `pdf/`, added by `tools/import_report.py`). Planned, not built: readers
   connect their own AI to the library through an MCP server and use these
   documents as data (owner, 14 Dec 2026); the page carries the line "Connect your AI" with

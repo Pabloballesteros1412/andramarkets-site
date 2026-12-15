@@ -191,7 +191,7 @@
     // ---- the page round the picture
     function $(s) { return root.querySelector(s); }
     var tip = $(".uni__tip"), ring = $(".uni__ring"), panel = $(".uni__panel"), namesEl = $(".uni__names");
-    var hot = null, sel = null, hover = "", pin = "", topic = "", mx = -99, my = -99, drag = null, moved = 0, W = 1, H = 1, fingers = {}, pinch = 0, pmid = [0, 0], keys = {}, keyN = 0, saved = null, nav = false, labs = [], labT = 0;
+    var hot = null, sel = null, hover = "", pin = "", topic = "", mx = -99, my = -99, drag = null, moved = 0, W = 1, H = 1, fingers = {}, pinch = 0, pmid = [0, 0], keys = {}, keyN = 0, saved = null, nav = false, labs = [], labT = 0, fly = null, selF = 0.45, found = null, aim = null;
     CL.forEach(function (c) {
       var e = document.createElement("button"); e.type = "button"; e.className = "uni__name"; e.setAttribute("aria-pressed", "false");
       var b = document.createElement("b"), s = document.createElement("small"); b.textContent = c.name; s.textContent = c.n + " " + c.unit; e.appendChild(b); e.appendChild(s);
@@ -210,23 +210,70 @@
       if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
       gl.viewport(0, 0, w, h); uScale = h / (2 * Math.tan(FOV / 2));
       HOME.dist = W < 900 ? 13.5 : 11.8; HOME.cy = W < 900 ? 0.5 : 0.585; if (!sel) { if (!nav) go.dist = HOME.dist; go.cy = HOME.cy; }
+      if (typeof place === "function" && find !== undefined) place();
     }
-    window.addEventListener("resize", size); size();
+    // the search: the documents that match stay lit, and choosing one flies there
+    var find = $(".uni__find"), qEl = find && find.querySelector("input"), outEl = find && find.querySelector("ol"), hits = [], act = 0, titleEl = $(".page__title");
+    function place() { if (!find) return; var side = nav || sel || !!found || !titleEl; root.classList.toggle("is-find", !!found); find.classList.toggle("is-side", side && W >= 900);
+      find.style.top = (side ? (W < 900 ? 78 : 104) : Math.round(titleEl.getBoundingClientRect().bottom + (W < 900 ? 12 : 22))) + "px";
+      if (!sel) go.cx = found && W >= 900 ? 0.62 : HOME.cx; }
+    function fold(x) { return x.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+    function showHits() {
+      outEl.textContent = ""; outEl.hidden = !qEl.value.trim(); qEl.setAttribute("aria-expanded", outEl.hidden ? "false" : "true");
+      if (outEl.hidden) { aim = null; return; }
+      if (!hits.length) { var no = document.createElement("li"); no.className = "is-none"; no.textContent = "No document matches"; outEl.appendChild(no); aim = null; return; }
+      hits.slice(0, 7).forEach(function (p, n) {
+        var li = document.createElement("li"), d = document.createElement("span"), b = document.createElement("b"), e = document.createElement("em");
+        li.setAttribute("role", "option"); li.id = "uni-hit-" + n; li.setAttribute("data-i", p.i); li.setAttribute("aria-selected", n === act ? "true" : "false");
+        d.textContent = fmt(p.r.d); b.textContent = p.r.t; b.setAttribute("translate", "no"); e.textContent = kind(p); li.appendChild(d); li.appendChild(b); li.appendChild(e); outEl.appendChild(li);
+      });
+      if (hits.length > 7) { var more = document.createElement("li"); more.className = "is-none"; more.textContent = hits.length + " documents match, lit in the galaxy"; outEl.appendChild(more); }
+      aim = hits[act] || null; qEl.setAttribute("aria-activedescendant", "uni-hit-" + act);
+    }
+    function search() {
+      var words = fold(qEl.value).split(/\s+/).filter(Boolean); act = 0;
+      if (!words.length) { found = null; hits = []; R.forEach(function (p) { p.fd = false; }); }
+      else {
+        hits = R.filter(function (p) {
+          if (!p.hay) { p.ht = fold(p.r.t); p.hay = p.ht + " " + fold((p.r.x || "") + " " + (p.r.f || "") + " " + tags(p) + " " + KIND[p.r.k]); }
+          p.fd = words.every(function (w) { return p.hay.indexOf(w) >= 0; });
+          if (p.fd) p.rank = (p.ht.indexOf(words[0]) === 0 ? 0 : (" " + p.ht).indexOf(" " + words[0]) >= 0 ? 1 : p.ht.indexOf(words[0]) >= 0 ? 2 : 3);
+          return p.fd;
+        }).sort(function (a, b) { return a.rank - b.rank || (a.r.d < b.r.d ? 1 : -1); });
+        found = true;
+      }
+      showHits(); setDim(); place();
+    }
+    function choose(p) { qEl.value = ""; search(); qEl.blur(); mx = my = -99; select(p, true); }
+    if (find) {
+      qEl.addEventListener("input", search);
+      qEl.addEventListener("keydown", function (e) {
+        var n = Math.min(7, hits.length);
+        if (e.key === "ArrowDown" && n) { act = (act + 1) % n; showHits(); e.preventDefault(); }
+        else if (e.key === "ArrowUp" && n) { act = (act + n - 1) % n; showHits(); e.preventDefault(); }
+        else if (e.key === "Enter" && hits[act]) { e.preventDefault(); choose(hits[act]); }
+        else if (e.key === "Escape") { e.stopPropagation(); if (qEl.value) { qEl.value = ""; search(); } else qEl.blur(); }
+      });
+      outEl.addEventListener("pointermove", function (e) { var li = e.target.closest("li[data-i]"); if (li) { var n = [].indexOf.call(outEl.children, li); if (n !== act) { act = n; [].forEach.call(outEl.children, function (c, m) { if (c.hasAttribute("data-i")) c.setAttribute("aria-selected", m === act ? "true" : "false"); }); aim = hits[act]; } } });
+      outEl.addEventListener("pointerdown", function (e) { e.preventDefault(); });
+      outEl.addEventListener("click", function (e) { var li = e.target.closest("li[data-i]"); if (li) choose(R[+li.getAttribute("data-i")]); });
+    }
+    window.addEventListener("resize", size); size(); place();
     function fmt(d, short) { var p = d.split("-"); return +p[2] + " " + MON[+p[1] - 1] + (short ? "" : " " + p[0]); }
     function kind(p) { return KIND[p.r.k] + (p.r.f ? " · " + p.r.f : ""); }
     function tags(p) { return p.g.map(function (k) { return C[k].name; }).join(" · "); }
     function setDim() {
       topic = hover || pin; var m = sel ? [sel].concat(sel.near) : null;
       R.forEach(function (p, i) {
-        var hit = !topic || p.g.indexOf(topic) >= 0;
-        stars.dim[i] = (hit ? (topic ? 1.35 : 1) : 0.12) * (m && m.indexOf(p) < 0 ? 0.4 : 1) * (p === hot || p === sel ? 1.7 : 1);
+        var hit = (!topic || p.g.indexOf(topic) >= 0) && (!found || p.fd);
+        stars.dim[i] = (hit ? (topic || found ? 1.35 : 1) : 0.12) * (m && m.indexOf(p) < 0 ? 0.4 : 1) * (p === hot || p === sel ? 1.7 : 1);
         stars.size[i] = p.size * (p === sel ? 2 : p === hot ? 1.7 : 1);
       });
       gl.bindBuffer(gl.ARRAY_BUFFER, stars.bDim); gl.bufferSubData(gl.ARRAY_BUFFER, 0, stars.dim);
       gl.bindBuffer(gl.ARRAY_BUFFER, stars.bSize); gl.bufferSubData(gl.ARRAY_BUFFER, 0, stars.size);
       CL.forEach(function (c) { c.el.classList.toggle("is-off", !!topic && topic !== c.k); });
     }
-    function select(p) {
+    function select(p, close) {
       if (p && !sel) saved = { th: go.th, ph: go.ph, dist: go.dist, tx: go.tx, ty: go.ty, tz: go.tz };
       sel = p; root.classList.toggle("has-sel", !!p);
       if (p) {
@@ -240,11 +287,12 @@
           var li = document.createElement("li"), bt = document.createElement("button"), d = document.createElement("span"), t = document.createElement("span");
           bt.type = "button"; bt.setAttribute("data-i", b.i); d.textContent = fmt(b.r.d, true); t.textContent = b.r.t; t.setAttribute("translate", "no"); bt.appendChild(d); bt.appendChild(t); li.appendChild(bt); ol.appendChild(li);
         });
-        go.tx = p.w[0] * 0.45; go.ty = p.w[1] * 0.45; go.tz = p.w[2] * 0.45; go.dist = W > 900 ? 9.6 : 12; go.cx = W > 900 ? 0.33 : 0.5; go.cy = W > 900 ? 0.52 : 0.3;
-        go.th = Math.atan2(p.w[0], p.w[2]) + 0.5; go.ph = 0.8;
+        go.dist = W > 900 ? (close ? 4.2 : Math.max(3, Math.min(st.dist, 9.6))) : (close ? 5.5 : 12); selF = W > 900 ? 0.45 + 0.4 * Math.max(0, Math.min(1, (9.6 - go.dist) / 5.4)) : (close ? 0.8 : 0.45);
+        go.tx = p.w[0] * selF; go.ty = p.w[1] * selF; go.tz = p.w[2] * selF; go.cx = W > 900 ? 0.33 : 0.5; go.cy = W > 900 ? (close ? 0.6 : 0.52) : 0.3;
+        go.th = Math.atan2(p.w[0], p.w[2]) + (close ? 0.22 : 0.5); go.ph = close ? 0.92 : 0.8;
         while (go.th - st.th > Math.PI) go.th -= 2 * Math.PI; while (st.th - go.th > Math.PI) go.th += 2 * Math.PI;
       } else { var v = saved || { th: go.th, ph: HOME.ph, dist: HOME.dist, tx: 0, ty: 0, tz: 0 }; saved = null; go.th = v.th; go.ph = v.ph; go.dist = v.dist; go.tx = v.tx; go.ty = v.ty; go.tz = v.tz; go.cx = HOME.cx; go.cy = HOME.cy; }
-      setDim();
+      setDim(); place(); flyTo();
     }
     panel.addEventListener("click", function (e) {
       var b = e.target.closest("button[data-i]"); if (b) select(R[+b.getAttribute("data-i")]);
@@ -256,10 +304,18 @@
       R.forEach(function (p, i) { if (!p.vis || (stars.dim[i] <= 0.2 && p !== hot)) return; var dx = p.sx - x, dy = p.sy - y, d = dx * dx + dy * dy; if (d < bd) { bd = d; best = p; } });
       return best;
     }
+    // a flight of the view: it leaves gently, rises a little when the way is long, and arrives gently
+    function flyTo() {
+      var dx = go.tx - st.tx, dy = go.ty - st.ty, dz = go.tz - st.tz, way = Math.sqrt(dx * dx + dy * dy + dz * dz);
+      var tr = way + Math.abs(go.th - st.th) * 1.2 + Math.abs(go.ph - st.ph) + Math.abs(Math.log(go.dist / st.dist)) * 1.4;
+      fly = { from: { th: st.th, ph: st.ph, dist: st.dist, tx: st.tx, ty: st.ty, tz: st.tz, cx: st.cx, cy: st.cy }, u: 0, dur: Math.max(1.2, Math.min(2.8, 1 + tr * 0.3)),
+        arc: Math.max(0, Math.min(HOME.dist * 0.75 - Math.max(st.dist, go.dist), way * 0.6)) };
+    }
     // moving through the galaxy: closer and further about the place under the pointer, sideways, and back home
     var NEAR = 0.55, FAR = 16, TF = Math.tan(FOV / 2);
     function hold() { var r = Math.sqrt(go.tx * go.tx + go.tz * go.tz), m = RG * 1.15; if (r > m) { go.tx *= m / r; go.tz *= m / r; } go.ty = Math.max(-0.7, Math.min(0.7, go.ty)); }
     function zoomAt(f, x, y) {
+      fly = null;
       var nd = Math.max(NEAR, Math.min(FAR, go.dist * f)); f = nd / go.dist; if (sel) { go.dist = nd; return; }
       if (f < 1) {   // towards the place under the pointer
         var dx = (x - st.cx * W) / (H / 2) * TF * go.dist, dy = -(y - st.cy * H) / (H / 2) * TF * go.dist;
@@ -271,10 +327,10 @@
       go.dist = nd; hold();
     }
     function pan(dx, dy) {   // by pixels of the screen
-      if (sel) return; var k = 2 * TF * go.dist / H;
+      if (sel) return; fly = null; var k = 2 * TF * go.dist / H;
       go.tx -= (rt[0] * dx - upv[0] * dy) * k; go.ty -= (rt[1] * dx - upv[1] * dy) * k; go.tz -= (rt[2] * dx - upv[2] * dy) * k; hold();
     }
-    function home() { if (sel) select(null); saved = null; go.th = HOME.th; go.ph = HOME.ph; go.dist = HOME.dist; go.tx = go.ty = go.tz = 0; }
+    function home() { if (sel) select(null); saved = null; go.th = HOME.th; go.ph = HOME.ph; go.dist = HOME.dist; go.tx = go.ty = go.tz = 0; flyTo(); }
     canvas.addEventListener("contextmenu", function (e) { e.preventDefault(); });
     canvas.addEventListener("dblclick", function (e) { if (!hot && !sel) zoomAt(0.42, e.clientX, e.clientY); });
     window.addEventListener("keydown", function (e) {
@@ -289,11 +345,11 @@
     canvas.addEventListener("pointerdown", function (e) {
       fingers[e.pointerId] = [e.clientX, e.clientY]; var ids = Object.keys(fingers);
       if (ids.length === 2) { pinch = Math.hypot(fingers[ids[0]][0] - fingers[ids[1]][0], fingers[ids[0]][1] - fingers[ids[1]][1]) || 1; pmid = [(fingers[ids[0]][0] + fingers[ids[1]][0]) / 2, (fingers[ids[0]][1] + fingers[ids[1]][1]) / 2]; drag = null; moved = 99; return; }
-      drag = { x: e.clientX, y: e.clientY, th: go.th, ph: go.ph, touch: e.pointerType !== "mouse", pan: e.button === 2 || e.button === 1 || e.shiftKey, lx: e.clientX, ly: e.clientY }; moved = 0; if (e.button === 1) e.preventDefault();
+      drag = { x: e.clientX, y: e.clientY, th: go.th, ph: go.ph, touch: e.pointerType !== "mouse", pan: e.button === 2 || e.button === 1 || e.shiftKey, lx: e.clientX, ly: e.clientY }; moved = 0; fly = null; if (e.button === 1) e.preventDefault();
       try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* gone */ }
     });
     window.addEventListener("pointermove", function (e) {
-      if (e.pointerType === "mouse") { mx = e.clientX; my = e.clientY; }
+      if (e.pointerType === "mouse") { var off = e.target.closest && e.target.closest(".uni__find,.uni__panel,.site-header"); mx = off ? -99 : e.clientX; my = off ? -99 : e.clientY; }
       if (fingers[e.pointerId]) fingers[e.pointerId] = [e.clientX, e.clientY];
       var ids = Object.keys(fingers);
       if (ids.length === 2) { var d = Math.hypot(fingers[ids[0]][0] - fingers[ids[1]][0], fingers[ids[0]][1] - fingers[ids[1]][1]) || 1, mxy = [(fingers[ids[0]][0] + fingers[ids[1]][0]) / 2, (fingers[ids[0]][1] + fingers[ids[1]][1]) / 2]; pan(mxy[0] - pmid[0], mxy[1] - pmid[1]); zoomAt(pinch / d, mxy[0], mxy[1]); pinch = d; pmid = mxy; return; }
@@ -349,10 +405,15 @@
       if (t > 4 && !still) { slowT += Math.min(100, now - (last0 || now)); if (++slowN === 40) { var ms = slowT / 40; slowT = slowN = 0;
         if (ms > 40 && GD > GB * 0.5) GD = Math.max(Math.floor(GB * 0.5), Math.floor(GD * 0.72)); else if (ms < 19 && GD < GN) GD = Math.min(GN, Math.floor(GD * 1.12)); } }
       last0 = now;
-      for (k in st) st[k] += (go[k] - st[k]) * (still ? 1 : 1 - Math.exp(-dtm * (k === "dist" ? 2.4 : 3.6)));
+      if (sel) { go.tx = sel.w[0] * selF; go.ty = sel.w[1] * selF; go.tz = sel.w[2] * selF; }
+      if (fly && !still) {
+        fly.u = Math.min(1, fly.u + dtm / fly.dur); var fu = fly.u, fe = fu * fu * fu * (fu * (fu * 6 - 15) + 10);
+        for (k in st) st[k] = fly.from[k] + (go[k] - fly.from[k]) * fe;
+        st.dist += fly.arc * Math.sin(Math.PI * fe); if (fu >= 1) fly = null;
+      } else for (k in st) st[k] += (go[k] - st[k]) * (still ? 1 : 1 - Math.exp(-dtm * (k === "dist" ? 2.4 : 3.6)));
       keyN = 0; if (!sel) { var kx = (keys.ArrowRight ? 1 : 0) - (keys.ArrowLeft ? 1 : 0), ky = (keys.ArrowUp ? 1 : 0) - (keys.ArrowDown ? 1 : 0);
         if (kx || ky) { keyN = 1; var sp2 = go.dist * 0.7 * dtm; go.tx += (rt[0] * kx + rt[2] * ky) * sp2; go.tz += (rt[2] * kx - rt[0] * ky) * sp2; hold(); } }
-      var nv = !sel && (go.dist < HOME.dist * 0.85 || go.tx * go.tx + go.tz * go.tz > 0.04 || Math.abs(go.ph - HOME.ph) > 0.25); if (nv !== nav) { nav = nv; root.classList.toggle("is-nav", nav); if (homeB) homeB.hidden = !nav; }
+      var nv = !sel && (go.dist < HOME.dist * 0.85 || go.tx * go.tx + go.tz * go.tz > 0.04 || Math.abs(go.ph - HOME.ph) > 0.25); if (nv !== nav) { nav = nv; root.classList.toggle("is-nav", nav); if (homeB) homeB.hidden = !nav; place(); }
       swK += ((still || drag || sel ? 0 : Math.max(0, Math.min(1, (go.dist - 2.5) / 4))) - swK) * Math.min(1, dtm * 1.5); swA = 0.07 * swK * Math.sin(t * 0.11); swB = 0.035 * swK * Math.sin(t * 0.16 + 1);
       mr += ((hot || sel ? 0 : 1) - mr) * Math.min(1, dtm * 6); mt += mr * dtm;   // the wave and the drift hold still while a document is in hand
       camera(); drift(mt, dtm); 
@@ -363,7 +424,7 @@
       gl.useProgram(galP.p); additive();
       gl.uniformMatrix4fv(galP.u.uV, false, Vm); gl.uniformMatrix4fv(galP.u.uP, false, Pm); gl.uniformMatrix3fv(galP.u.uL, false, LEANM);
       gl.uniform1f(galP.u.uT, still ? 0 : mt); gl.uniform1f(galP.u.uScale, uScale); gl.uniform1f(galP.u.uPR, PR); gl.uniform1f(galP.u.uIn, tin);
-      selK += ((sel ? 0.5 : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
+      selK += ((sel ? (go.dist < 5 ? 0.7 : 0.5) : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
       var cl = Math.max(0, Math.min(1, (st.dist - 0.8) / 6)); var edge = Math.min(1, Math.abs(Math.cos(st.ph + swB)) / 0.62); edge = 0.42 + 0.58 * edge * edge * (3 - 2 * edge);   // seen edge on, its stars pile up along the line of sight: less light, so the colour holds
       gl.uniform1f(galP.u.uGlow, (1.3 - 0.3 * cl) * (W < 900 ? 1.5 : 1) * edge); gl.drawArrays(gl.POINTS, 0, GD);
       gl.useProgram(glowP.p);
@@ -374,10 +435,10 @@
       gl.uniform1f(pointP.u.uTime, tt); gl.uniform1f(pointP.u.uScale, uScale); gl.uniform1f(pointP.u.uIn, tin); gl.uniform1f(pointP.u.uPR, PR); gl.uniform1f(pointP.u.uMin, W < 900 ? 0.95 : 1.7);
       // where every document is on the screen, and the one under the pointer
       R.forEach(function (p) { p.vis = project(p.w, scr); p.sx = scr[0]; p.sy = scr[1]; });
-      var best = (drag && moved > 5) || mx < 0 ? null : pick(mx, my, 18);
+      var best = (drag && moved > 5) || mx < 0 || fly ? null : pick(mx, my, 18);
       if (!best && hot && hot.vis && mx >= 0 && !(drag && moved > 5) && (hot.sx - mx) * (hot.sx - mx) + (hot.sy - my) * (hot.sy - my) < 900) best = hot;   // it keeps hold a little further out than it takes hold
       if (best !== hot) { hot = best; setDim(); canvas.style.cursor = hot ? "pointer" : ""; }
-      var show = sel || hot;
+      var show = sel || hot || aim; if (show && !show.near) show = null;
       // its lines and the documents
       gl.useProgram(lineP.p); additive(); gl.uniformMatrix4fv(lineP.u.uVP, false, VPm);
       gl.uniform1f(lineP.u.uK, (W < 900 ? 0.07 : 0.13) * tin * (sel ? 0.4 : 1)); attr(lineP, "aPos", webB, 3); attr(lineP, "aA", onesB, 1); gl.drawArrays(gl.LINES, 0, webN);
