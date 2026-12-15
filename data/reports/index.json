@@ -25,6 +25,29 @@
       "pages": 6
     },
     {
+      "slug": "2026-251-full-tanks",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Full Tanks, Busy Terminals: US Gas and LNG Into 2027",
+      "summary": "Henry Hub averaged $3.39 in 2026 despite record LNG exports and power burn, because production hit 115.8 Bcf/d and storage ends autumn 4.6% above average. Why the January premium looks rich until 2027 trains start.",
+      "tags": [
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-250-nobody-refinances",
+      "date": "2026-12-15",
+      "type": "research",
+      "title": "Nobody Refinances: Mortgages and Agency MBS at 7%",
+      "summary": "The 30-year mortgage rate is 7.23%, prepayments are near 6%, net agency MBS supply is the lowest since 2014 and the spread to Treasuries is 230bp. Why the Fed's runoff, not supply, is setting the price.",
+      "tags": [
+        "rates",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-249-the-peso-without-carry",
       "date": "2026-12-15",
       "type": "research",
