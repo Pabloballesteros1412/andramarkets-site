@@ -1188,6 +1188,8 @@ html.uni-on{overflow:hidden}
 .uni__mine li span{flex:none;width:3.4rem;color:var(--ink-3);font-variant-numeric:tabular-nums}.uni__mine li .x{color:var(--ink-3);font-size:.8125rem}
 .uni__mine-s{font-size:.8125rem;color:var(--ink-3);margin:14px 0 0;min-height:1.2em}
 .uni__foot [aria-pressed="true"]{color:var(--ink)}
+.uni__soon{color:var(--ink-2);text-shadow:0 0 8px #000,0 0 3px #000}.uni__soon em{font-style:normal;color:var(--ink-3);margin-left:8px}
+@media (max-width:899px){.uni__soon{display:block;margin:0 0 6px}}
 
 
 

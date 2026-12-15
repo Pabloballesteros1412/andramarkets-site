@@ -414,7 +414,7 @@
       if (ok !== true) return null;
       return Promise.all([db("GET", "mind_items?select=id,kind,doc,title,body,created_at&order=created_at"), db("GET", "mind_links?select=id,a,b")]).then(function (a) {
         a[0].forEach(adopt); mind.links = a[1].filter(function (l) { return mind.items[l.a] && mind.items[l.b]; });
-        mind.ok = true; layout(); if (mindBt) mindBt.hidden = false; mindPanel(); setDim();
+        mind.ok = true; layout(); if (mindBt) mindBt.hidden = false; var soon = $("[data-uni-soon]"); if (soon) soon.hidden = true; mindPanel(); setDim();
       });
     }).catch(function () { /* signed out, not a member or no connection: the library alone */ });
     panel.addEventListener("click", function (e) {

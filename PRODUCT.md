@@ -174,7 +174,7 @@ record. The daily note is one module among others, not the centrepiece.
   Your mind (owner, 15 Dec 2026; built as a proposal, hidden): a reader with an
   account saves documents and writes notes of their own, links them, and sees
   them as their own stars in the galaxy. It will be a paid feature, so nobody
-  sees it yet: only accounts added by hand to `mind_members` (`docs/mind.sql`,
+  uses it yet and the page says "Your mind, coming soon": only accounts added by hand to `mind_members` (`docs/mind.sql`,
   not applied to the database yet). Notes are private to their reader. Before
   it opens: the privacy page must say what is kept, and the MCP server (not
   built) would read and write the same tables. Reports live in `data/reports/` (index.json plus one PDF each
