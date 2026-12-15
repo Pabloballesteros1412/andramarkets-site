@@ -12,7 +12,7 @@
    turns slowly as one, each point drifting a little; it stops while a document is in hand.
    Everything adds its light over the site's sky, dimmed behind the picture so the points read clean.
    The documents come from research/universe.json (tools/build_site.py, universe_docs). Without WebGL the page
-   keeps its plain list of every document, which is also one press away ("All documents as a list"). */
+   keeps its plain list of every document. */
 (function () {
   "use strict";
   var root = document.querySelector(".uni"); if (!root) return;
