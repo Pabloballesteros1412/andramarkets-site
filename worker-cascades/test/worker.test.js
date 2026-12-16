@@ -26,3 +26,10 @@ test("one cascade is cached for a day; unknown paths are refused", async () => {
   assert.equal((await worker.fetch(req("/cascades/abc"), env)).status, 404);
   assert.equal((await worker.fetch(req("/cascades", undefined, "POST"), env)).status, 405);
 });
+
+test("the sums by coin are served, and cached half a minute", async () => {
+  const r = await worker.fetch(req("/totals"), env);
+  assert.equal(r.status, 200);
+  assert.equal((await r.json()).path, "/totals");
+  assert.equal(r.headers.get("Cache-Control"), "public, max-age=30");
+});
