@@ -27,7 +27,7 @@ Theme.FONT_MONO = Enum.Font.RobotoMono
 
 -- andra-horse.png, uploaded to Roblox as an image. Paste its asset id here
 -- ("rbxassetid://123..."); until then the logo slots stay empty, never redrawn.
-Theme.LOGO = ""
+Theme.LOGO = "rbxassetid://78961090875809" -- andra-horse.png, uploaded to Roblox
 
 -- Colour for a figure by its direction: 1 rise, -1 fall, 0 flat.
 function Theme.dirColor(dir: number): Color3
