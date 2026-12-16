@@ -876,6 +876,8 @@ export async function handle(request, ctx = { fetch: (u, o) => fetch(u, o) }) {
   }
   if (request.method !== "POST") return reply(rpcError(null, -32000, "Method not allowed"), 405, { Allow: "POST, GET, OPTIONS" });
   if (Number(request.headers.get("Content-Length") || 0) > MAX_BODY) return reply(rpcError(null, -32600, "Request too large"), 413);
+  // The use limit (limit.js, docs/mcp.sql): high, by address and for everyone together. Only where index.ts gives one.
+  if (ctx.limit && !(await ctx.limit(request))) return reply(rpcError(null, -32000, "Too many requests to the Andra Markets server just now. Wait a minute and try again."), 429, { "Retry-After": "60" });
   let body;
   try {
     const raw = await request.text();

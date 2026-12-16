@@ -6,5 +6,10 @@
 //
 // Deployed with JWT verification off: the server is public and holds no secret and no reader's data.
 import { handle } from "./server.js";
+import { limiter } from "./limit.js";
 
-Deno.serve((req: Request) => handle(req));
+// The use limit counts in the project's own database (docs/mcp.sql), with the key every Edge Function is given.
+const limit = limiter({ url: Deno.env.get("SUPABASE_URL"), key: Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") });
+const ctx = { fetch: (u: string, o?: RequestInit) => fetch(u, o), ...(limit ? { limit } : {}) };
+
+Deno.serve((req: Request) => handle(req, ctx));

@@ -2,6 +2,7 @@
 import { test, beforeEach } from "node:test";
 import assert from "node:assert/strict";
 import { handle, clearCache, TOOLS, SITE, REPO } from "../server.js";
+import { limiter } from "../limit.js";
 
 const NOTE = { date: "2026-12-11", published: true, edition: "75", note: { headline: "Asia sells off", standfirst: "S", takeaways: ["a"], desk_view: "d", watching: ["w"], equities: "E", rates: "R" },
   closes: { spx: { last: 7066.17, chg: 0.28, stale: false }, ust10y: { last: 4.88, chg: -5, stale: false } }, charts: { movers: { leaders: [["AVGO", 2.1]], laggards: [["CVX", -3]] }, risk: { score: 0.03, label: "Neutral" } }, source: { repo: "x" } };
@@ -245,4 +246,24 @@ test("get_crypto: the market, and a coin with today's price as its last point", 
   assert.deepEqual(b.daily_closes, [["2026-12-12", 46900], ["2026-12-13", 48235]]);
   assert.equal((await call("get_crypto", { coin: "dogecoin" })).error, true);
   assert.equal((await call("get_crypto", { section: "wallets" })).error, true);
+});
+
+test("the use limit: a refused call gets 429, and a limiter that fails lets the call through", async () => {
+  const ping = (c) => handle(new Request("https://x/functions/v1/mcp", { method: "POST", headers: { "Content-Type": "application/json", "x-forwarded-for": "203.0.113.7, 10.0.0.1" }, body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "ping" }) }), c);
+  const sent = [];
+  const db = (answer, status = 200) => async (url, o) => { sent.push({ url, body: JSON.parse(o.body), auth: o.headers.Authorization }); return new Response(JSON.stringify(answer), { status }); };
+  let r = await ping({ ...ctx, limit: limiter({ url: "https://p.supabase.co/", key: "service-key-0123456789abcdef", fetch: db(false) }) });
+  assert.equal(r.status, 429);
+  assert.equal(r.headers.get("Retry-After"), "60");
+  assert.equal(sent[0].url, "https://p.supabase.co/rest/v1/rpc/mcp_hit");
+  assert.match(sent[0].body.p_key, /^[0-9a-f]{32}$/);   // a hash, never the address
+  assert.ok(!JSON.stringify(sent[0]).includes("203.0.113.7"));
+  assert.equal((await ping({ ...ctx, limit: limiter({ url: "https://p.supabase.co", key: "k".repeat(20), fetch: db(true) }) })).status, 200);
+  assert.equal((await ping({ ...ctx, limit: limiter({ url: "https://p.supabase.co", key: "k".repeat(20), fetch: db({ message: "down" }, 500) }) })).status, 200);
+  assert.equal((await ping({ ...ctx, limit: limiter({ url: "https://p.supabase.co", key: "k".repeat(20), fetch: async () => { throw new Error("no network"); } }) })).status, 200);
+  assert.equal(limiter({ url: "", key: "" }), null);
+  // GET and OPTIONS are not counted
+  const n = sent.length;
+  await handle(new Request("https://x/functions/v1/mcp"), { ...ctx, limit: limiter({ url: "https://p.supabase.co", key: "k".repeat(20), fetch: db(false) }) });
+  assert.equal(sent.length, n);
 });

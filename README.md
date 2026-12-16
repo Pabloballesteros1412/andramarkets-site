@@ -713,9 +713,15 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
   `index.ts` hands Deno's requests to it. Tests: `node --test supabase/functions/mcp/test/*.test.js`
   (a pretend site and repository, no network).
 - **Deploying.** Like the other Edge Functions, by hand, with JWT verification off (the server is
-  public and holds no secret): `supabase functions deploy mcp --no-verify-jwt`. There is no rate
-  limit of its own: every call counts against the Supabase plan's Edge Function invocations, so
-  watch the function's usage after it is announced.
+  public): `supabase functions deploy mcp --no-verify-jwt`.
+- **Use limit** (owner, 16 Dec 2026: "ponle un límite de uso a la mcp, pero que sea mas menos alto").
+  Each POST is counted in the database (`docs/mcp.sql`: table `mcp_hits`, function `mcp_hit`, called by
+  `limit.js` with the service key every Edge Function is given): 300 calls a minute and 10,000 a day for
+  one address, and 60,000 a day for everyone together. Over a limit the server answers 429 for that
+  minute or day. The limits are high because an assistant's own servers call for all its users from a
+  few addresses. The address is never stored, only a salted hash, and rows older than two days are
+  deleted. If the count cannot be made the call goes on. To change the limits, change the defaults in
+  `docs/mcp.sql` and run it again; nothing needs deploying.
 - **Connecting.** In Claude: Settings, Connectors, Add custom connector, paste the address. In
   Claude Code: `claude mcp add --transport http andra <address>`. No key and no account.
 
