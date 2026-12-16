@@ -1,0 +1,905 @@
+Andra Markets · Global Markets Research
+US Equities · Semiconductors
+
+Thematic Research
+Report No. 2026-224 · Tuesday, 15 December 2026
+
+Equity Research · Broadcom fiscal Q4 2026, reported 9 December
+
+Broadcom After the Quarter: AI
+Revenue Up 245%, a $125
+Billion Outlook and a Share
+Price Flat for the Year
+Broadcom doubled its revenue in a year, tripled its AI chip sales and guided to another
+doubling in the current quarter. The shares rose 2% on the night of the results and 9% two
+days later, and they still stand where they began 2026. This report reads the quarter, the
+custom-chip customers behind it, the software business, the guidance and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Broadcom reported revenue of $35.44 billion for its fiscal fourth quarter, to 1
+FQ1 guide
+AI $26.0bn
+
+November, up 97% from a year earlier and above its own $34.8 billion guidance. AI semiconductor
+revenue rose 245% to $22.3 billion, 63% of the total, and non-GAAP earnings doubled to $3.91 a
+share. For the quarter to January it guided to $38.7 billion of revenue and $26.0 billion of AI revenue,
+and it lifted its fiscal 2027 AI outlook to $125 billion from $115 billion. The shares rose only 1.99% on
+10 December, a day the S&P 500 fell 2.91%, then 8.72% on 11 December as chip stocks rebounded,
+and closed on 14 December at $348.12: up 0.6% for 2026 and 27.7% below their June record. The
+business has done everything the bulls asked; the share price now depends on whether Broadcom’s
+customers can keep paying for the data centres the chips go into.
+AI semiconductor revenue,
+FQ4
+
+Revenue guidance, FQ1
+FY27
+
+$22.3bn
+
+$38.7bn
+
++245% y/y; guide was
+$21.7bn
+
++100% y/y; AI $26.0bn
+
+Shares, 9 to 11 December
+
+Shares, 2026 to date
+
++10.9%
+
++0.6%
+
+$316.37 to $350.80;
+$348.12 on 14 Dec
+
+S&P 500 +2.0%, chip
+index +25.5%
+
+Exhibit 1. Broadcom, Nvidia, the Philadelphia semiconductor index and the S&P 500 in 2026 (31 December 2025 =
+100), with Broadcom’s gap to the chip index
+BROADCOM (R1) 101
+
+PHLX SEMIS (R1) 125
+
+NVIDIA (R1) 66
+
+S&P 500 (R1) 102
+
+June results: −12.6% in a day
+
+200
+
+150
+125
+102
+101
+100
+
+11 Dec: +8.72%
+
+gap now
+−24.9 pts
+
+66
+
+0
+
+Broadcom minus chip index (pts)
+
+−50
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 14 December 2026. Lower panel: Broadcom minus the semiconductor index,
+index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BROADCOM AFTER THE QUARTER
+
+1 OF 6
+
+revenue +97%
+AI +245%
+
+2026: +0.6%
+record −27.7%
+
+record $481.57
+2 June
+
+1.0 The Quarter: Twice the Size of a Year Ago
+semis $26.5bn
++140%
+
+Revenue +97%, earnings +101%
+
+Broadcom’s fourth fiscal quarter, released after the close on 9 December, was the largest in its history
+by a wide margin. Revenue of $35,442 million was 97% higher than a year earlier and 20% higher than
+in the third quarter. Semiconductor solutions brought in $26,534 million, up 140%, and infrastructure
+software, mostly VMware, $8,908 million, up 28%. Non-GAAP operating income was $23,551
+million, a margin of 66%, and non-GAAP earnings per share rose 101% to $3.91, ahead of the $3.83
+analysts expected; GAAP earnings were $3.22 a share. Free cash flow was $13,344 million, 38% of
+revenue, a lower share than the 46% of the third quarter. For the full fiscal year revenue rose 67% to
+$106.5 billion and free cash flow reached $45.3 billion.
+
+FCF $13.3bn
+38% of sales
+
+Exhibit A. Broadcom, fiscal fourth quarter 2026 against a year earlier ($ million unless stated)
+
+Measure
+
+FQ4 FY26
+
+FQ4 FY25
+
+Change
+
+Fiscal 2026
+
+Change
+
+Revenue
+
+35,442
+
+18,015
+
++97%
+
+106,531
+
++67%
+
+Semiconductor solutions
+
+26,534
+
+11,072
+
++140%
+
+74,897
+
++103%
+
+of which AI semiconductors ($bn)
+
+22.3
+
+≈6.5
+
++245%
+
+≈58.2
+
+≈+188%
+
+Infrastructure software
+
+8,908
+
+6,943
+
++28%
+
+31,634
+
++17%
+
+Operating income, non-GAAP
+
+23,551
+
+n/a
+
+66% margin
+
+n/a
+
+n/a
+
+EPS, non-GAAP ($)
+
+3.91
+
+1.95
+
++101%
+
+11.72
+
++72%
+
+EPS, GAAP ($)
+
+3.22
+
+n/a
+
+n/a
+
+9.31
+
+n/a
+
+Free cash flow
+
+13,344
+
+n/a
+
+38% of revenue
+
+45,281
+
+43% of revenue
+
+Source: Broadcom press release of 9 December 2026. AI revenue for FQ4 FY25 and fiscal 2026 are Andra Markets calculations from the
+reported growth rate and the quarterly AI figures in Exhibit 2; n/a: not used in this note.
+
+Exhibit 2. AI semiconductor revenue by fiscal quarter, 2025 and 2026 ($bn)
+Fiscal 2025
+
+FQ1 FY27 guide
+$26.0bn, +210%
+
+Fiscal 2026
+
+25.0
+
+22.3
+
+20.0
+
+16.7
+
+15.0
+10.8
+
+10.0
+5.0
+0.0
+
+8.4
+4.1
+
+4.4
+
+First quarter
+
+Second quarter
+
+5.2
+
+Third quarter
+
+6.5
+
+Fourth quarter
+
+Sources: Broadcom quarterly releases and earnings calls; FQ4 FY25 derived by Andra Markets from the reported 245% growth. The FQ1
+FY27 guide is $26.0bn.
+
+2.0 Who Buys the Chips
+XPUs +270%
+≈¾ of AI
+
+Six XPU customers, one anchor
+
+Most of the growth is custom accelerators, the XPUs Broadcom designs with a single customer and has
+made by TSMC. They grew about 270% in the quarter and made up about three-quarters of AI
+revenue, CNBC reported; AI networking, the Tomahawk and Jericho switches that link thousands of
+chips, supplied the rest. Google remains the anchor, with its Ironwood TPU in volume production and
+the next version under way. Meta is to receive three generations of its MTIA chips by the end of 2027,
+OpenAI’s first custom chip shipped in the third quarter, and Broadcom said in September that
+Anthropic would become its largest XPU customer in 2027, with plans for 5 gigawatts of capacity that
+year (Andra Markets 2026-37). Six customers stand behind a $125 billion outlook, and several of them
+depend on outside money to build the data centres.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BROADCOM AFTER THE QUARTER
+
+2 OF 6
+
+Google, Meta,
+OpenAI,
+Anthropic
+
+Exhibit 3. Broadcom revenue by business, fiscal fourth quarter 2026 ($bn)
+22.3
+
+AI semiconductors
+
+non-AI chips
+below a year ago
+
+8.9
+
+Infrastructure software
+4.2
+
+Other semiconductors
+
+0.0
+5.0
+10.0
+15.0
+20.0
+25.0
+Source: Broadcom release of 9 December 2026. Other semiconductors (broadband, wireless, storage, industrial) calculated by Andra
+Markets as semiconductor revenue less AI revenue.
+
+other chips
+≈$4.2bn, −8%
+
+Outside AI the picture is quieter. Semiconductors other than AI, the chips for broadband, phones,
+storage and factories, brought in about $4.2 billion, by our arithmetic about 8% less than a year earlier,
+and management has said this business will be roughly flat into 2027. Software did better than it has
+since the VMware purchase settled down: revenue grew 28% in the fourth quarter and 29% in the
+third, against about 5% in the first half by our arithmetic. Software is 25% of revenue but a larger share
+of profit, and it funds part of the dividend, which the board raised by 11% to $0.72 a quarter, payable
+on 31 December to holders on 21 December.
+
+3.0 The Guidance
+FY27 AI
+$115bn →
+$125bn
+
+software +28%
+in FQ4
+
+Another doubling, a thinner margin
+
+Broadcom guided to revenue of $38.7 billion for the quarter to January, 100% more than a year earlier,
+with AI revenue of $26.0 billion and a non-GAAP operating margin of about 66%. Chief executive
+Hock Tan raised the outlook for AI revenue in fiscal 2027 to $125 billion from the $115 billion he gave
+in September, and press reports put the line of sight for fiscal 2028 at about $230 billion. The one weak
+number is the gross margin: 73% in the fourth quarter, guided to about 71%, because complete racks
+carry more memory and other bought-in parts than chips alone. Broadcom is turning from a chip
+designer into a systems supplier, and systems earn less per dollar of revenue. The board also authorised
+a $20 billion buyback running to the end of 2027.
+
+gross margin
+73% → ~71%
+
+Exhibit 4. Broadcom revenue by fiscal quarter, FY2025 to the FQ1 FY2027 guide ($bn)
+
+×2.6 in
+five quarters
+
+38.7
+
+40.0
+
+35.4
+29.6
+
+30.0
+22.2
+
+20.0
+
+14.9
+
+15.0
+
+16.0
+
+Q1 FY25
+
+Q2
+
+Q3
+
+18.0
+
+19.4
+
+10.0
+
+0.0
+
+Q4
+
+Q1 FY26
+
+Q2
+
+Q3
+
+Q4
+
+Q1 FY27 guide
+
+Sources: Broadcom quarterly releases; FQ1 FY26 derived by Andra Markets from the 100% growth guided for FQ1 FY27; FQ1 FY27 is
+the company’s guidance (blue).
+
+Exhibit B. Guidance and outlook
+
+Measure
+
+Guided or outlook
+
+Previous
+
+Implied change
+
+Revenue, FQ1 FY27
+
+$38.7bn
+
+FQ1 FY26: ≈$19.4bn
+
++100% y/y
+
+AI semiconductor revenue, FQ1 FY27
+
+$26.0bn
+
+FQ4 FY26: $22.3bn
+
++17% q/q; +210% y/y
+
+Non-GAAP operating margin, FQ1 FY27
+
+≈66%
+
+FQ4 FY26: 66%
+
+flat
+
+Gross margin, FQ1 FY27
+
+≈71%
+
+FQ4 FY26: 73%
+
+−2 pts
+
+AI revenue outlook, fiscal 2027
+
+$125bn
+
+$115bn (Sept.)
+
+≈+115% on FY26
+
+AI revenue line of sight, fiscal 2028
+
+≈$230bn
+
+≈$230bn (Sept.)
+
+unchanged
+
+$20bn
+
+to end-2027
+
+≈1.2% of value
+
+Share buyback
+
+Sources: Broadcom release of 9 December 2026 (revenue, AI revenue and operating margin guidance; buyback); gross margin, fiscal
+2027 and 2028 outlooks from the earnings call as reported by CNBC and others; fiscal 2028 figure from Andra Markets 2026-37. Change
+columns are Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BROADCOM AFTER THE QUARTER
+
+3 OF 6
+
+4.0 The Share Price: A Beat That Bought 2%, Then 9%
+
+The market grades
+the customers
+
+10 Dec +1.99%
+S&P −2.91%
+
+The market’s first answer was muted. On 10 December, the day after the results, the S&P 500 fell
+2.91% as Nscale paused a data-centre campus for Anthropic to seek financing and Nvidia filed its
+quarterly report late; Broadcom rose 1.99% to $322.66 while the semiconductor index lost 4.69%
+(Andra Markets 2026-155). On 11 December chip stocks rebounded, the index rose 4.24% and
+Broadcom 8.72% to $350.80, its best day since 9 November. It gave back 0.76% on Monday as the
+index fell 3.07% again, to close at $348.12. Broadcom has beaten the chip index on four of the last five
+days, but it is still 27.7% below its record of $481.57, set on 2 June, and only 0.6% above where it
+began the year.
+Exhibit 5. Broadcom’s daily share price change, 1 to 14 December 2026 (%)
+10.0%
+
+11 Dec +8.72%
+SOX +4.24%
+
+results
+after 9 Dec
+
++8.7%
++5.4%
+
+5.0%
++1.1%
+
+0.0%
+
++0.6%
+
++1.4%
+
++2.0%
+
+−0.4%
+
+−0.8%
+−2.2%
+
+−5.0%
+
+−10.0%
+
+−7.8%
+
+1 Dec
+
+2
+
+3
+
+4
+
+7
+
+8
+
+9
+
+10
+
+11
+
+14
+
+Source: Yahoo Finance daily closes. Results were released after the close on 9 December. Andra Markets arithmetic.
+
+June: −12.6%
+Sept: −2.7%
+
+The pattern of the year is that good results have not been enough. The shares fell 12.6% the day after
+the June results and 2.7% after September’s, both times because guidance only met high hopes, and
+they lost 10.4% in the chip rout of 5 November and 12.2% on 20 November, when a reported SEC
+inquiry hit Nvidia, to a low of $291.53. Since then they have recovered 19.4%. What changed in
+December is that the guidance beat by a clear margin at a moment when the market doubted the whole
+AI chain; Oracle’s results on 14 December, $30.8 billion of capital spending in a quarter and a claim to
+be funded to 2030, are the kind of evidence Broadcom’s customers must keep supplying (Andra
+Markets 2026-214).
+
+low $291.53
+5 November
+
+Exhibit 6. Broadcom share price, daily, January 2025 to 14 December 2026 ($)
+Broadcom
+
+flat for 2026,
+up on two years
+
+record close $481.57, 2 Jun 2026
+
+450
+400
+348
+
+350
+300
+250
+200
+
+5 Nov low $291.53
+
+150
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes (split-adjusted).
+
+5.0 Valuation
+29.7x FY26
+≈20x run rate
+
+Twenty times the run rate
+
+At $348.12 Broadcom is worth about $1.66 trillion. It trades at 29.7 times its fiscal 2026 non-GAAP
+earnings of $11.72 and 37.4 times GAAP earnings. The current quarter’s guidance, if repeated for four
+quarters, implies non-GAAP earnings of about $17 a share by our arithmetic, so the shares trade at
+roughly 20 times the run rate, a lower multiple than in October (Andra Markets 2026-37 put it at 21.7
+times forward earnings) even though the outlook has risen. The free cash flow yield on fiscal 2026 is
+2.7% and the dividend yields 0.8%. Nvidia, at $123.62, is 48.3% below its October high and AMD
+37.1% below its own: the whole group has been marked down, and Broadcom by the least.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BROADCOM AFTER THE QUARTER
+
+4 OF 6
+
+≈$1.66tn
+market value
+
+Exhibit C. Broadcom and AI chip peers at 14 December 2026
+
+Company
+
+Close
+
+2026
+
+2026 high
+
+From 2026 high
+
+From 2026 low
+
+Broadcom
+
+$348.12
+
++0.6%
+
+$481.57 (2 Jun)
+
+−27.7%
+
++19.4%
+
+Nvidia
+
+$123.62
+
+−33.7%
+
+$239.24 (6 Oct)
+
+−48.3%
+
++0.0%
+
+AMD
+
+$408.50
+
++90.7%
+
+$649.42 (6 Oct)
+
+−37.1%
+
++113.9%
+
+Marvell
+
+$147.51
+
++73.6%
+
+$316.43 (4 Jun)
+
+−53.4%
+
++100.1%
+
+Alphabet (Class A)
+
+$266.59
+
+−14.8%
+
+$402.62 (13 May)
+
+−33.8%
+
++0.5%
+
+PHLX Semiconductor index
+
+8,886.08
+
++25.5%
+
+14,634.72 (22 Jun)
+
+−39.3%
+
++24.4%
+
+S&P 500
+
+6,984.58
+
++2.0%
+
+7,818.93 (6 Oct)
+
+−10.7%
+
++10.1%
+
+Source: Yahoo Finance daily closes; highs and lows are 2026 closing levels. Andra Markets arithmetic.
+
+6.0 Risks and What to Watch
+Google share
+95% → 65%?
+
+Concentration and financing
+
+Three risks matter. The first is concentration: a handful of customers account for nearly all of the AI
+pipeline, and Google, the largest, has brought in MediaTek for part of its TPU work; Macquarie
+estimates Broadcom’s share of Google’s custom chips could fall from about 95% in 2026 to 65% in
+2028. The second is financing: Anthropic and OpenAI, two of the largest future buyers, build through
+partners that borrow, and the Nscale pause showed what happens when that money hesitates. The third
+is margin, as racks replace chips. The next tests are Micron’s results on 17 December, Nvidia’s overdue
+quarterly report and Broadcom’s own fiscal first quarter in early March.
+
+Micron
+17 Dec
+
+Exhibit 7. Custom-chip capacity two of Broadcom’s customers plan to add in 2027 and 2028 (gigawatts)
+2027
+
+2028
+
+two customers,
+>15 GW by 2028
+
+10.0
+
+10.0
+8.0
+6.0
+
+5.0
+
+5.0
+
+4.0
+1.3
+
+2.0
+0.0
+
+OpenAI
+
+Anthropic
+
+Source: Broadcom FQ3 FY26 earnings call (2 September 2026), as summarised in Andra Markets 2026-37. Anthropic also plans 1
+gigawatt in 2026; OpenAI’s 2028 figure is ‘more than 5 gigawatts’. These are customer plans, not orders.
+
+plans, not
+orders
+
+Exhibit 7 shows why the financing question matters so much to this stock. Two customers alone plan
+more than 15 gigawatts of Broadcom-designed capacity by 2028; at the industry’s rough rule of tens of
+billions of dollars of equipment per gigawatt, that is more than either company has yet raised. Both
+have strong demand for computing, and Anthropic is now a listed company with access to public
+markets. But the chips are only shipped when the buildings and the power are ready, and those are paid
+for by partners such as Nscale that must borrow first.
+Exhibit D. The calendar for Broadcom
+
+Date
+
+Event
+
+Why it matters
+
+17 Dec
+
+Micron fiscal Q1 results
+
+memory cost and AI demand
+
+21 Dec
+
+Dividend record date ($0.72)
+
+first payment at the higher rate
+
+31 Dec
+
+Dividend paid
+
+≈$3.4bn a quarter
+
+Pending
+
+Nvidia’s late quarterly report
+
+sentiment across AI chips
+
+Early March 2027
+
+Broadcom fiscal Q1 results (expected)
+
+AI revenue vs $26.0bn guide
+
+Sources: Broadcom release of 9 December 2026; Micron; Andra Markets 2026-155 and 2026-213. Broadcom’s March date is expected,
+not yet announced; the quarterly dividend cost is Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BROADCOM AFTER THE QUARTER
+
+5 OF 6
+
+7.0 Our Reading
+hold; add on
+funding news
+
+The best results, the cheapest multiple in years
+
+Broadcom is the cleanest way to own the AI build-out that is not Nvidia: its revenue doubled, its
+guidance rose and its multiple fell. We would hold the shares and add on evidence that its largest
+customers have financed 2027, such as completed funding for the paused campuses or Anthropic and
+OpenAI capacity coming online on schedule. We would not chase the two-day rally: the margin is
+slipping as racks replace chips, and a $125 billion outlook is a statement about other companies’
+balance sheets as much as Broadcom’s order book.
+
+reading: the quarter beat, the outlook rose and the multiple fell to about
+20 times the run rate. hold, add on proof that customers have funded
+2027; the risk is their financing, not demand
+Methodology and Source Notes
+Method. This report is based on Broadcom’s press release of 9 December 2026 for its fiscal fourth quarter, to 1 November 2026, and
+fiscal year. AI revenue for earlier quarters is from Broadcom’s quarterly releases and earnings calls as summarised in Andra Markets
+2026-37; FQ4 FY25 AI revenue, fiscal 2026 AI revenue, other semiconductor revenue, FQ1 FY26 revenue and first-half software
+growth are Andra Markets calculations. The gross margin and its guidance, the fiscal 2027 and 2028 AI outlooks, the XPU growth
+rate, consensus estimates ($3.83 a share), the Macquarie estimate and management comments on non-AI chips and software renewals
+are as reported by CNBC and other press coverage of the call and are not independently checked against a transcript. Market value
+uses the share count implied in Andra Markets 2026-37; the run-rate multiple annualises the FQ1 FY27 guidance at the FQ4 ratio of
+net to operating income and is an estimate. The rule of tens of billions of dollars of equipment per gigawatt is a rough industry
+estimate. Share prices are Yahoo Finance daily closes. Anthropic, a customer named by Broadcom, is the developer of the AI model
+used to assist in preparing this note. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Broadcom Inc. (press release, 9 December 2026); CNBC; Macquarie as reported; Yahoo Finance; Andra Markets
+2026-37, 2026-155, 2026-213 and 2026-214.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BROADCOM AFTER THE QUARTER
+
+6 OF 6
+
+risk: customer
+financing

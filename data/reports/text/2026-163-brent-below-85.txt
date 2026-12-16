@@ -1,0 +1,689 @@
+Andra Markets · Global Markets Research
+Commodities · Oil and Gold
+
+Thematic Research
+Report No. 2026-163 · Friday, 11 December 2026
+
+Analysis · Oil After OPEC+, and Gold After the Fed
+
+Brent Below $85, Gold a Third
+Off Its Peak: The Risk Premium
+Leaves Both Markets
+Brent fell 7% on Friday to about $83.50, its lowest since early August, after the US House
+voted to curb the Iran war and Gadi Eisenkot replaced Benjamin Netanyahu as Israel’s
+prime minister. OPEC+ has put off its 2027 quotas until June, and the IEA still sees a
+surplus of 2.5 mb/d next year. Gold is 33% below January’s record and ended a six-day
+rally after the Fed hike. This report reads both markets and what is left of the premium.
+Global Markets Research · Commodities Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. ICE Brent traded at $83.47 at 13:35 GMT on Friday 11 December, down 7.4%
+
+IEA less bearish,
+price fell anyway
+
+from Thursday’s close of $90.18, with WTI at $77.59, down 5.3%. Reuters, via the Express Tribune,
+tied the fall to two events on Thursday: the House of Representatives narrowly backed a resolution to
+stop the US-Israeli war on Iran unless Congress authorises it, and Israel’s parliament approved a
+minority government under former army chief Gadi Eisenkot. The same morning the International
+Energy Agency cut its 2027 surplus to 2.5 mb/d from 3.8 mb/d, a less bearish forecast that the market
+ignored. The fall was about risk, not about barrels. Gold traded at $3,754.90, 29% below its closing
+record of $5,318.40 on 29 January and 33% below the intraday high of $5,586.20, after the Fed’s
+second hike ended a six-session rally. Both commodities that rose on the war are now being priced on
+rates and on a peace that has not happened yet.
+Brent, 11 Dec 13:35 GMT
+
+Gold, 11 Dec 13:35 GMT
+
+IEA 2027 surplus
+
+10-year real yield, 9 Dec
+
+$83.47
+
+$3,754.90
+
+2.5 mb/d
+
+2.81%
+
+−7.4% on the day; Oct
+close $117.64
+
+−29.4% from 29 Jan close
+
+November report: 3.8 mb/d
+
++92 bp since 29 Jan
+
+lowest since
+6 August
+
+gold −29%
+from Jan close
+
+Exhibit 1. Brent and WTI front-month futures since January 2025 ($/bbl; % change over 21 sessions)
+ICE BRENT (R1) 83.47
+
+NYMEX WTI (R1) 77.59
+
+Oct close $117.64
+
+war from late
+February
+
+125.00
+100.00
+83.47
+77.59
+75.00
+
+50.00
+
+$72 before the war
+
+back near
+August levels
+
+Brent, % change over 21 sessions
+
+50
+
+0
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance, ICE Brent (BZ=F) and NYMEX WTI (CL=F) continuous front-month, daily closes, 2 January 2025 to 10
+December 2026; 11 December is the 13:35 GMT price. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRENT BELOW $85
+
+1 OF 6
+
+1.0 The Fall
+
+‘pricing in the
+possibility of
+peace’
+
+A vote in Washington, a new government in Jerusalem
+
+The move came in two steps. In Asian trade Brent was down 2% at $88.38, according to Reuters as
+carried by the Express Tribune, and both benchmarks were heading for weekly losses of more than 3%.
+In the European morning the selling accelerated; Bloomberg reported Brent down as much as 6.1% and
+below $85 for the first time since August, and Yahoo Finance shows an intraday low of $83.03. At
+13:35 GMT Brent was 8.9% below its close of $91.63 a week earlier. The political news that triggered
+it is real but provisional. Priyanka Sachdeva of Phillip Nova put it plainly: ‘markets are pricing in the
+possibility of peace, not peace itself’, and neither development ‘guarantees an immediate end to the
+conflict, or the normalisation of oil flows through the Strait of Hormuz’. The House resolution still
+needs the Senate, and Eisenkot’s coalition is a minority government.
+What makes the fall look like a removal of premium is that the supply news points the other way.
+Daniel Hynes of ANZ told Reuters that strikes on vessels have increased since the end of September
+and have spread beyond Hormuz, including to the ship-to-ship transfer area near the Emirati port of
+Fujairah, and that the attacks have ‘tempered expectations of robust supply towards year-end’. The
+same analysts added the Fed’s hawkish outlook, a firmer dollar and doubts about 2027 demand to the
+list of weights. Brent has now fallen 29% from its October close of $117.64 and is about $11 above its
+level of roughly $72 before the war began in late February (Andra Markets 2026-146, 2026-83). Most
+of the war premium has gone; the question is whether the rest should.
+
+1.5 OPEC+ Decides Not to Decide
+
+Iraq: quota
+4.431 mb/d
+
+Brent −8.9%
+on the week
+
+attacks reach
+Fujairah
+
+No quotas for 2027 until June
+
+The OPEC+ meeting of 29 November, which Andra Markets previewed in 2026-150, ended without
+output targets for 2027. The first independent assessment of members’ capacity, which OPEC
+Secretary General Haitham Al Ghais said had been ‘evaluated and determined for the first time through
+an independent and objective process’, met an objection from Iraq, whose assessed capacity came in
+well below its own claim; reports differ on the gap, with Bloomberg putting the assessment near 5
+mb/d. Ministers referred 2027 targets to the ministerial meeting in June 2027 ‘or earlier depending on
+market conditions’, and asked for consultations with the consultants until the end of March. The seven
+core producers kept their first-quarter targets unchanged. Rystad Energy called it ‘a decision not to
+decide’.
+
+UAE left
+on 1 May
+
+Exhibit A. What OPEC+ decided on 29 November
+
+Item
+
+Outcome
+
+Note
+
+2027 production targets
+
+deferred
+
+to the June 2027 ministerial, or earlier
+
+Q1 2027, core seven
+
+unchanged
+
+Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria, Oman
+
+Capacity assessment
+
+contested
+
+Iraq objected; consultations to end-March
+
+Voluntary cuts
+
+3.85 mb/d unwound
+
+over two years; 2 mb/d group cut runs to 31 Dec
+
+Membership
+
+UAE outside
+
+left OPEC and OPEC+ on 1 May (Andra Markets 2026-150)
+
+Russia, October output
+
+about 8.4 mb/d
+
+quota near 10 mb/d (Rystad Energy estimate)
+
+Sources: OPEC secretariat and OPEC+ statement of 29 November 2026; Reuters via Investing.com; QNA; Saba; Bloomberg; Rystad
+Energy; Andra Markets 2026-150.
+
+The deferral matters less for what it does to supply this winter, which is little, than for what it removes.
+The group now has no framework beyond the first quarter, no agreed measure of who can produce
+what, and one member that has already left. Iraq warned it could follow the UAE out. For a market that
+fears a glut, a cartel that cannot agree on quotas is not a floor. Ministers also warned, according to
+QNA, that freight and insurance now exceed a third of the value of a cargo on some routes, which is a
+reminder that the physical market is still paying for the war even as futures price its end.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRENT BELOW $85
+
+2 OF 6
+
+freight and
+insurance > 1/3
+of cargo value
+
+2.0 The Agency Balance
+2027 supply
+cut 1.3 mb/d
+
+A smaller surplus, still a surplus
+
+The IEA’s December Oil Market Report, published on Friday, revised its picture of next year in a
+direction that should have supported prices. It cut its 2027 supply forecast by 1.3 mb/d to 106.9 mb/d,
+citing attacks on tankers, ports and infrastructure, and now expects demand to recover by about 2 mb/d
+to roughly 104.4 mb/d, which still leaves it below 2025. The implied surplus fell to 2.5 mb/d from 3.8
+mb/d, about 2.4% of demand, and the agency said restoring inventories drawn down by the war could
+take until 2028. In November it had counted the first monthly surplus since the war began, as Gulf
+exports recovered to 18.4 mb/d in October, about 26% below pre-war levels (Oil & Gas Journal). A 2.5
+mb/d surplus is still large by any historical standard; it is just less than the market feared a month ago.
+
+stocks: rebuild
+into 2028
+
+Exhibit B. IEA balances: November and December reports
+
+mb/d
+
+November report
+
+December report
+
+Change
+
+2026 demand, change on year
+
+−2.7
+
+−2.7
+
+0.0
+
+2027 demand
+
+104.3
+
+104.3 to 104.4
+
++0.1 at most
+
+2027 supply
+
+108.1
+
+106.9
+
+−1.3
+
+2027 implied surplus
+
+3.8
+
+2.5
+
+−1.3
+
+Gulf exports, October (ex Oman)
+
+18.4
+
+26% below pre-war
+
+Sources: IEA Oil Market Reports of 13 November and 11 December 2026, via Oil & Gas Journal, Reuters (via Yahoo Finance, CTV) and
+tafs.uz. The two reports round differently, so the change in supply and surplus is the agency’s stated revision.
+
+2.5 Paper and Physical
+
+back to $10.61
+on 8 Dec
+
+Dated Brent still trades above futures
+
+Exhibit 2 shows why we treat the futures price as an expectation rather than a measure of today’s
+scarcity. The spot price of Brent, as reported by the US Energy Information Administration through
+FRED, traded as much as $25.31 above the front-month futures contract on 9 October, at the height of
+the attacks on Gulf infrastructure (Andra Markets 2026-66). The gap closed in early November, when
+the IEA counted the first surplus and prices collapsed, and was briefly negative. It has opened again in
+December: spot was $101.36 on 8 December against $90.75 for futures, a premium of $10.61. Prompt
+barrels are getting dearer while the curve prices peace. That gap is the part of the risk premium that
+Friday’s headlines cannot remove, because it is paid for cargoes that still have to cross the Gulf.
+
+spot premium
+$25 in October
+
+Exhibit 2. Brent spot against front-month futures since September 2026 ($/bbl; spot minus futures, $)
+Brent spot (EIA)
+140
+
+Brent futures
+
+October attacks
+
+120
+101
+
+100
+
+83
+
+80
+
+first surplus, early November
+
+60
+
+premium back
+in December
+
+Spot minus futures ($)
+20
+
+0
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+Sources: US EIA Brent spot price via FRED (DCOILBRENTEU), to 8 December; Yahoo Finance ICE Brent front-month (BZ=F) closes,
+to 11 December 13:35 GMT. Lower panel: Andra Markets arithmetic; spot and futures settle at different times of day.
+
+3.0 Gold After the Fed
+low since Feb:
+$3,515.40
+
+Six days up, then the second hike
+
+Gold futures closed at $3,515.40 on 20 November, their lowest since February, and then rose for six
+straight sessions to $3,801.80 on 9 December, an 8% recovery. The Fed’s quarter-point hike that
+afternoon, with two more in the projections (Andra Markets 2026-154), ended the run: gold closed
+1.5% lower on 10 December and touched $3,662.30 on Friday before recovering to $3,754.90. The
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRENT BELOW $85
+
+3 OF 6
+
+relationship that explains the year is in Exhibit 3. The ten-year inflation-protected Treasury yield was
+1.89% on 29 January, the day of gold’s record close, and 2.81% on 9 December; over the same period
+the Fed’s broad dollar index rose 6.1%. Gold has behaved as a long-duration, dollar-priced asset, not as
+a war hedge, which is the pattern we described in October (Andra Markets 2026-80).
+
+real yield
+1.89 → 2.81
+
+Exhibit 3. Gold futures and the 10-year real Treasury yield since June 2025 ($/oz; basis points)
+
+record close
+29 Jan
+
+COMEX GOLD, $/OZ (L1) 3,755
+5,250
+
+US 10Y REAL YIELD, BP (R1) 281
+300
+
+real yields up a point since January
+
+281
+280
+
+5,000
+4,750
+
+260
+
+4,500
+
+240
+
+4,250
+
+220
+
+4,000
+3,750
+
+200
+3,755
+
+3,500
+
+180
+
+3,250
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, FRED, DAILY, 02JUN2025-11DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance, COMEX gold front-month (GC=F), daily closes to 10 December and 13:35 GMT on 11 December; FRED, 10year Treasury inflation-indexed yield (DFII10), to 9 December.
+
+central banks:
++40t in Oct
+
+The flows confirm it. The World Gold Council reports that global gold ETFs lost $1.6bn in November,
+ending a four-month inflow streak, as holdings fell 21 tonnes to 4,254 tonnes and assets under
+management dropped 7% to $502bn. North American funds lost $1.1bn, and the timing is telling: they
+added $1.2bn between 1 and 17 November, even as gold broke below $4,000, then shed $2.4bn in the
+second half of the month when, in the Council’s words, the technology sell-off and ‘rising expectations
+of higher rates’ prompted ‘broad-based de-grossing as investors sought liquidity’. Year-to-date inflows
+are still $40bn. The steadier buyer is the official sector: central banks added a net 40 tonnes in October,
+according to secondary reports of IMF data, the seventh month of buying in a row, led by China and
+Poland. Gold has lost its momentum buyers, not its strategic ones.
+
+4.0 Two Premiums Compared
+
+silver −62%
+from January
+
+ETFs −$1.6bn,
+−21t
+
+Oil is up on the year, gold is down
+
+Put side by side, the two markets have travelled the same distance from their 2026 peaks by different
+roads. Brent is 29.5% below its closing high of $118.35 on 31 March and gold 29.4% below its
+January record, yet Brent is still 37% higher than at the end of 2025, while gold is 13.5% lower. Oil
+kept a premium because the war cut real supply; gold lost its premium because the policy response to
+the war’s inflation raised real rates. Silver, which rose further in the January speculative peak, has
+fallen furthest, by 62% from its close of $115.08 on 26 January. Exhibit 4 sets the numbers out.
+Exhibit 4. Change in 2026 and drawdown from the 2026 closing high, front-month futures (%)
+
+Brent, change in 2026
+
++37.2%
+
+WTI, change in 2026
+
++35.1%
+−13.5%
+
+Gold, change in 2026
+−37.2%
+
+Silver, change in 2026
+Brent, from 2026 high
+
+−29.5%
+
+WTI, from 2026 high
+
+−31.3%
+
+Gold, from 2026 high
+
+−29.4%
+
+Silver, from 2026 high
+
+same drawdown,
+opposite years
+
+−61.7%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance front-month futures (BZ=F, CL=F, GC=F, SI=F), daily closes; 11 December at 13:35 GMT. Year-to-date from 31
+December 2025. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRENT BELOW $85
+
+4 OF 6
+
+Exhibit C. Commodities in the week of the Fed decision
+
+Market
+
+4 Dec
+
+9 Dec
+
+10 Dec
+
+11 Dec*
+
+2026 close high
+
+Brent, $/bbl
+
+91.63
+
+89.70
+
+90.18
+
+83.47
+
+118.35 (31 Mar)
+
+WTI, $/bbl
+
+83.15
+
+82.01
+
+81.91
+
+77.59
+
+112.95 (7 Apr)
+
+Brent spot (EIA), $/bbl
+
+96.89
+
+n/a
+
+n/a
+
+n/a
+
+138.21 (7 Apr)
+
+3,783.30
+
+3,801.80
+
+3,745.80
+
+3,754.90
+
+5,318.40 (29 Jan)
+
+45.47
+
+43.90
+
+44.03
+
+115.08 (26 Jan)
+
+2.81
+
+n/a
+
+n/a
+
+2.95 (3 Dec)
+
+Gold, $/oz
+Silver, $/oz
+10-year real yield, %
+
+2.90
+
+Sources: Yahoo Finance front-month futures closes; FRED (DCOILBRENTEU to 8 December, DFII10 to 9 December). *11 December
+prices at 13:35 GMT, not settlements.
+
+5.0 What Comes Next
+next OMR:
+mid-January
+
+Three things decide whether the premium keeps draining. The first is political: whether the Senate
+takes up the House resolution before the year ends, which its leaders have not said, and whether
+Eisenkot’s government changes Israel’s posture on Iran. The second is physical: the attacks on shipping
+around Hormuz and Fujairah, which the spot premium in Exhibit 2 says are still being paid for. The
+third is monetary, and it matters most for gold: the Fed meets on 27 January with two more hikes in its
+median projection, and a real yield near 2.8% leaves little room for a recovery in bullion unless
+inflation or the labour market turns first. For oil, the agency balance now sets a gravity point below
+today’s price: a 2.5 mb/d surplus with OPEC+ unable to agree quotas argues for lower prices once the
+Gulf is quiet, and the pre-war level of about $72 is the obvious reference.
+
+6.0 Our Reading
+
+oil: premium
+not gone
+
+The Senate, the Gulf and January’s Fed
+
+The premium is going; the war is not over
+
+Friday’s fall is the market doing what it has done since the beginning of November: pricing the end of
+the war before it arrives. On the fundamentals it is right to. The agency surplus is large, OPEC+ has no
+quotas for next year and the group is losing discipline and members. On the timing it is early. The
+physical market is still paying a war premium of about $10 a barrel, tankers are still being hit and
+neither event on Thursday is a ceasefire. We would expect Brent to trade in a wide range between the
+pre-war $72 and the $95 of late November until the Gulf is quiet, with headline risk on both sides.
+Gold is a different trade. Its fall is about real rates and the dollar, and as long as the Fed is hiking it will
+struggle to recover its January highs, whatever happens in the Gulf; the central-bank bid gives it a
+floor, not a catalyst. The tell for both is the same number: the ten-year real yield. If it rolls over from
+2.8%, gold leads; if it does not, oil’s glut and gold’s rates point the same way, down.
+
+reading: oil is pricing peace early, gold is pricing the fed correctly. brent
+between $72 and $95 until the gulf is quiet; gold needs real yields to
+turn
+Methodology and Source Notes
+Method. This report is based on the OPEC+ statement of 29 November 2026, the IEA Oil Market Reports of 13 November and 11
+December 2026 and the World Gold Council’s gold ETF flows report for November 2026, and on reporting by Reuters (via the
+Express Tribune, Investing.com, Yahoo Finance and CTV), Bloomberg, Oil & Gas Journal, QNA, Saba, Rystad Energy and Andra
+Markets 2026-146 and 2026-150. Prices for 11 December are Yahoo Finance quotes at 13:35 GMT, not settlements, and may differ
+from the close. Futures are continuous front-month series and include contract rolls. The Brent spot price is the EIA series published
+by FRED, available to 8 December; spot and futures are recorded at different times of day, so the premium is approximate. Centralbank purchases for October come from secondary reports of IMF data and were not checked against the primary release. Reports of
+Iraq’s assessed capacity differ; we quote Bloomberg’s figure. Calculations marked Andra Markets arithmetic use rounded published
+figures. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. OPEC secretariat; International Energy Agency; World Gold Council; FRED (EIA Brent spot, DFII10,
+DTWEXBGS); Yahoo Finance; Reuters via the Express Tribune, Investing.com, Yahoo Finance and CTV; Bloomberg; Oil & Gas
+Journal; QNA; Saba; Rystad Energy; Andra Markets 2026-66, 2026-80, 2026-83, 2026-146, 2026-150 and 2026-154.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Fed: 27 Jan
+
+BRENT BELOW $85
+
+5 OF 6
+
+gold: rates,
+not war
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRENT BELOW $85
+
+6 OF 6

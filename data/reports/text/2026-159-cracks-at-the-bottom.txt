@@ -1,0 +1,719 @@
+Andra Markets · Global Markets Research
+Credit · United States
+
+Thematic Research
+Report No. 2026-159 · Friday, 11 December 2026
+
+Analysis · Credit Markets, December
+
+Cracks at the Bottom: Junk
+Funds at One-Year Lows, CCC
+Spreads Near 14% and AI Debt
+Under Strain
+The two largest high-yield bond ETFs closed at 52-week lows on Thursday, the day the
+S&P 500 fell 2.9%. Beneath a junk spread that still looks moderate at 3.65 percentage
+points, the market has split: CCC spreads have widened by almost three points since
+September to the widest in the three years of daily data FRED publishes, while BB spreads
+have moved by about half a point. The stress is concentrated where the AI build-out
+borrows, in Oracle, CoreWeave and now Nscale, and in the banks and lenders that finance
+it. This report measures the cracks and asks whether they spread.
+Global Markets Research · Credit Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. HYG fell 0.51% to 75.95 on 10 December and JNK 0.61% to 90.92, both 52HY +89 bp
+since 15 Sep
+
+week lows (Andra Markets close note), as equities fell 2.9% the day after the Fed’s second hike. The
+ICE BofA high-yield option-adjusted spread has widened from 2.76 to 3.65 percentage points since 15
+September, the eve of the first hike, and investment grade from 0.80 to 0.95. The average hides the
+split: the CCC spread has gone from 10.85 to 13.69 points, after a peak of 14.17 on 26 November,
+while BB has moved from 1.61 to 2.17. The worst of it sits in AI infrastructure. Oracle’s five-year CDS
+reached a record 384.87 basis points on 4 December, CoreWeave’s 2031 notes trade near 74 cents, and
+Nscale paused its $45 billion Anthropic campus on 9 December for lack of financing. Credit is not in
+crisis; it is pricing default risk again, and the price is rising fastest where the money for AI comes from.
+HY spread (OAS)
+
+CCC spread (OAS)
+
+Oracle 5-year CDS
+
+HYG, 10 Dec
+
+3.65%
+
+13.69%
+
+384.87 bp
+
+−0.51%
+
+2.76% on 15 Sep
+
+peak 14.17% on 26 Nov
+
+record, 4 Dec (Markit)
+
+75.95, a 52-week low
+
+HYG, JNK:
+52-week lows
+
+CCC +284 bp
+BB +56 bp
+
+Exhibit 1. US high-yield spreads by rating since January 2025: CCC, single-B and BB (option-adjusted, bp)
+CCC & LOWER (R1) 1,369
+
+SINGLE-B (L1) 404
+
+BB (L1) 217
+
+500
+450
+
+1,369
+
+1,300
+404
+
+400
+
+1,200
+
+350
+
+1,100
+
+300
+
+BB barely
+moved
+
+CCC: widest
+since Dec 2023
+
+1,400
+
+16 Sep: first hike
+
+April 2025 tariff shock
+
+1,000
+
+250
+
+900
+217
+
+800
+
+200
+
+700
+
+150
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED, daily, 02JAN2025-09DEC2026
+
+Andra Markets
+
+Source: ICE BofA US High Yield CCC and Lower, Single-B and BB option-adjusted spreads via FRED (BAMLH0A3HYC,
+BAMLH0A2HYB, BAMLH0A1HYBB), daily, 2 January 2025 to 9 December 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRACKS AT THE BOTTOM
+
+1 OF 6
+
+1.0 The Week Junk Broke Its Lows
+IG up,
+HY down
+
+ETFs at 52-week lows, the day after the hike
+
+The signal came from the exchange-traded funds that most investors use to hold junk. On 10 December
+HYG fell 0.51% to 75.95 and JNK 0.61% to 90.92, both 52-week lows, while LQD, the investmentgrade fund, rose 0.09% and long Treasuries rallied, with TLT up 0.59% (Andra Markets close note, 10
+December). HYG had already printed a 52-week low on 7 December. The two funds are down 6.4%
+and 7.1% from their January highs on price, which is a modest loss for equity investors but a large one
+for an asset class that is bought for its income. The split between investment grade and high yield on
+the day matters more than the size of the move: falling Treasury yields helped higher-rated, longerdated bonds and did nothing for the lowest-rated, where the spread dominates the price. Credit had
+held up during the equity fall of 4 December, when LQD rose 0.26% and HYG 0.03%; by 10
+December it no longer did.
+The Fed noticed before the market did. At his press conference on 9 December Chair Kevin Warsh said
+that since September ‘spreads on the lowest-rated corporate bonds have increased rather considerably’,
+so that ‘the least capitalized firms are finding credit somewhat harder to come by’, and he counted that
+as part of the tightening working as intended (Andra Markets 2026-154). The central bank is
+describing junk-spread widening as a transmission channel, not as a risk. That is the context for the
+next leg: the median official now projects two more hikes in 2027.
+
+1.5 The Split by Rating
+CCC:
+10.85 → 13.69
+
+‘real but
+contained’
+
+Warsh: ‘rather
+considerably’
+
+BB is fine; CCC is not
+
+FRED’s ICE BofA indices show how uneven the move has been. From 15 September to 9 December
+the CCC and lower spread widened 284 basis points to 13.69 percentage points, single-B 119 basis
+points to 4.04 and BB 56 basis points to 2.17. The CCC spread touched 14.17 on 26 November, its
+highest in the daily data FRED publishes, which start in December 2023. The sharpest single week was
+the one to 20 November, when the overall high-yield spread widened 51 basis points, almost double
+the previous weekly record of the year, and 65 bonds from 37 issuers fell five points or more
+(Wallstreetcn via Fixed Income News, 25 November). Even then, the overall spread sat around the
+33rd percentile of its range since 2007, below a median of 431 basis points. The market is not pricing a
+recession; it is pricing the failure of particular borrowers.
+That week set the pattern. By the count of Wallstreetcn, cited by Fixed Income News on 25 November,
+1,753 of the 1,934 bonds in the high-yield index fell, the index lost 0.86% and its return for the year
+stood at −0.32%; CCC spreads on that measure widened 91 basis points in five days, single-B 63 and
+BB 39. Rating-level indices differ between providers, so we chart FRED’s throughout. Investment
+grade moved 10 basis points to 96, still far below its median of 129. Fund managers read it the same
+way: ‘the equity selloff is real but contained so far’, Chris Gunster of Fidelis told Forbes on 24
+November, adding that ‘Treasuries are doing their job as a safe-haven’. Three weeks later the equity
+selloff is larger and the junk funds have made new lows.
+Exhibit A. Spreads by rating, option-adjusted (percentage points)
+
+Index
+
+Treasuries
+rallied
+
+2 Jan 2026
+
+15 Sep
+
+26 Nov
+
+9 Dec
+
+Since 15 Sep
+
+CCC and lower
+
+8.88
+
+10.85
+
+14.17
+
+13.69
+
++284 bp
+
+Single-B
+
+3.02
+
+2.85
+
+4.13
+
+4.04
+
++119 bp
+
+BB
+
+1.71
+
+1.61
+
+2.28
+
+2.17
+
++56 bp
+
+High yield, all
+
+2.83
+
+2.76
+
+3.77
+
+3.65
+
++89 bp
+
+US investment grade
+
+0.79
+
+0.80
+
+0.99
+
+0.95
+
++15 bp
+
+EM corporates
+
+1.57
+
+1.37
+
+2.02
+
+1.91
+
++54 bp
+
+Source: ICE BofA option-adjusted spreads via FRED; 26 November was the 2026 high for every index shown except EM corporates (2.03
+on 25 November). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRACKS AT THE BOTTOM
+
+2 OF 6
+
+33rd percentile
+since 2007
+
+1,753 of 1,934
+bonds fell
+
+Exhibit 2. Change in option-adjusted spreads from 15 September to 9 December 2026 (basis points)
+
+the bottom
+does the moving
+
++284 bp
+
+CCC and lower
++119 bp
+
+Single-B
++89 bp
+
+High yield, all
+BB
+
++56 bp
+
+EM corporates
+
++54 bp
+
+US investment grade
+
+investment grade: +15 bp
+
++15 bp
+
+0 bp
+
++50 bp
+
++100 bp
+
++150 bp
+
++200 bp
+
++250 bp
+
++300 bp
+
+Sources: ICE BofA indices via FRED (BAMLH0A3HYC, BAMLH0A2HYB, BAMLH0A0HYM2, BAMLH0A1HYBB, BAMLEMCBPIOAS,
+BAMLC0A0CM). Andra Markets arithmetic.
+
+2.0 The AI Borrowers
+
+OpenAI ~20%
+short of plan
+
+Nscale needs
+~$30bn
+
+Oracle, CoreWeave and Nscale
+
+The issuers driving the widening are the ones financing data centres. Oracle’s five-year credit default
+swap widened 21.27 basis points to 384.87 on 4 December, a record, according to Markit data reported
+by Reuters, after the Wall Street Journal reported that OpenAI, Oracle’s largest customer, ended
+November about 20% short of its internal revenue outlook. The yield on Oracle’s 2036 bonds reached a
+record 8.91%. In our 25 November note the CDS stood at 356 basis points (Andra Markets 2026-145);
+during the 2008 crisis it peaked near 200. Oracle is still rated BBB−, the lowest investment-grade
+notch, with about $125 billion of debt and some $288 billion of data-centre lease commitments. Its
+shares closed at $96.76 on 10 December, 61% below their June high. The company reports its fiscal
+second quarter on 14 December.
+Further down the capital structure the numbers are distressed. CoreWeave’s 9.75% notes due 2031 fell
+to 74.23 cents on the dollar on 25 November, a yield of 17.91%, according to Tradeweb data cited by
+Reuters, and Deutsche Bank put its five-year CDS above 1,289 basis points. Its shares have lost 68%
+from their May high. On 9 December Nscale, the Nvidia-backed British neocloud, paused construction
+of its Monarch campus in Mason County, West Virginia, built to supply Anthropic under a contract
+worth about $45 billion over six years, while it arranges project financing; talks with Nvidia over
+guarantees for a bridge loan have taken longer than expected, and Nscale expects the financing to close
+in the first quarter of 2027 (Bloomberg, 9 December). A data-centre developer stopping work for want
+of money is the first visible break between AI demand and AI credit.
+
+2036 bond
+8.91%
+
+CoreWeave CDS
+> 1,289 bp
+
+Exhibit 3. Oracle and CoreWeave share prices in 2026 ($)
+ORACLE (L1) 97
+
+COREWEAVE (L1) 44
+
+June: Oracle peaks at $248
+
+250
+
+Oracle −61%
+CoreWeave −68%
+from highs
+
+200
+
+150
+
+100
+97
+
+50
+44
+Apr 2026
+
+Yahoo Finance, daily, 02JAN2026-10DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January to 10 December 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRACKS AT THE BOTTOM
+
+3 OF 6
+
+Exhibit B. AI-linked credit: where the stress shows
+
+Issuer
+
+Gauge
+
+Level Date
+
+Oracle
+
+5-year CDS
+
+Oracle
+
+2036 bond yield
+
+8.91% 4 Dec
+
+Reuters
+
+Oracle
+
+rating
+
+BBB−
+
+per reports
+
+CoreWeave
+
+9.75% 2031 notes
+
+CoreWeave
+
+5-year CDS
+
+Nscale
+
+Monarch campus
+
+384.87 bp 4 Dec
+
+74.23c, 17.91% 25 Nov
+> 1,289 bp late Nov
+paused 9 Dec
+
+Source
+Markit via Reuters
+
+Tradeweb via Reuters
+Deutsche Bank
+Bloomberg
+
+Sources: Reuters (via MarketScreener, Crypto Briefing and Investing.com); Bloomberg via Yahoo Finance and Quartz, 9-10 December
+2026; Andra Markets 2026-145.
+
+2.5 The Funds
+
+EMB −7.8%
+from Feb high
+
+Every credit ETF lower in 2026
+
+On price, every major credit fund is down for the year. Since 2 January HYG has fallen 5.9%, JNK
+6.5%, LQD 5.8% and EMB, the emerging-market sovereign fund, 6.4%; the leveraged-loan fund
+BKLN is down 2.7%, helped by floating coupons (Yahoo Finance closes; price returns exclude
+coupons). The investment-grade loss is mostly duration: LQD is only 0.5% lower since 15 September
+because Treasury yields have fallen since. The high-yield and EM losses are spread. EM corporates
+have widened 54 basis points since September. Flows point the same way: US high-yield funds lost
+$2.31 billion in the week to 18 November, according to LSEG Lipper data reported by Reuters, and
+Goldman Sachs raised its end-2027 high-yield spread forecast to 410 basis points from 316
+(Wallstreetcn via Fixed Income News).
+
+loans: −2.7%
+
+Exhibit 4. Credit ETFs in 2026: HYG, JNK, EMB and LQD (price, 2 January 2026 = 100)
+HYG
+
+JNK
+
+EMB
+
+LQD
+
+since September: LQD steady, junk lower
+
+100
+
+98
+
+52-week lows
+on 10 Dec
+
+96
+94
+94
+
+94
+
+92
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 2 January to 10 December 2026; price only, excluding distributions. Andra Markets arithmetic.
+
+3.0 Banks and Private Credit
+GS −31%
+from July
+
+The lenders behind the borrowers
+
+Equity investors have priced the lenders before the bonds. Goldman Sachs closed at $790.64 on 10
+December, 31% below its July record; Morgan Stanley is 29% lower, Bank of America 30% and
+Citigroup 25%, and the KBE bank fund is down 18% from its August high (Yahoo Finance). The
+Motley Fool described the big banks on 10 December as nearing bear-market territory; on our
+arithmetic most are already past it. Private-credit managers have fallen further: Blue Owl’s shares are
+down 46% from their January high and the BIZD fund of business development companies 20%. The
+private-credit market we described in October as ‘stress, not crisis’ (Andra Markets 2026-53) has
+added defaults since: Houlihan Lokey reports size-weighted private-credit defaults nearly doubling to
+1.5% in the third quarter from 0.8%, and Blue Owl capped redemptions at 5% at two of its BDCs in
+the third quarter (via Yardeni Research).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRACKS AT THE BOTTOM
+
+4 OF 6
+
+Blue Owl
+−46% in 2026
+
+Exhibit 5. Lenders’ shares: fall from 2026 high to 10 December (%)
+−45.8%
+
+Blue Owl
+
+bear market
+= −20%
+
+−31.4%
+
+Goldman Sachs
+
+−30.1%
+
+Bank of America
+
+−29.0%
+
+Morgan Stanley
+
+−25.2%
+
+Citigroup
+BIZD (BDC fund)
+
+−19.6%
+
+five of eight past the
+bear-market line
+
+KBE bank fund
+
+−18.2%
+−17.0%
+
+JPMorgan
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
+Source: Yahoo Finance daily closes; highs are 2026 closing highs (Goldman Sachs and Morgan Stanley 15 July, Bank of America 12
+August, Citigroup 22 June, KBE 14 August, Blue Owl 6 January, BIZD 15 January). Andra Markets arithmetic.
+
+Exhibit C. Private credit: the gauges we watch
+
+Gauge
+
+Latest
+
+Size-weighted default rate
+
+Earlier Source
+
+1.5% (Q3 2026)
+
+0.8% (Q2 2026) Houlihan Lokey
+
+Fitch default rate incl. PIK, extensions
+
+6.3% (Aug 2026), a record
+
+Fitch via 2026-53
+
+Redemption cap at two Blue Owl BDCs
+
+5% of shares (Q3 2026)
+
+Blue Owl via Yardeni
+
+Blue Owl share price, from 2026 high
+
+−45.8%
+
+Yahoo Finance
+
+BIZD (BDC fund), from 2026 high
+
+−19.6%
+
+Yahoo Finance
+
+Sources: Houlihan Lokey and Blue Owl via Yardeni Research; Fitch; Yahoo Finance closes to 10 December 2026; Andra Markets 202653. PIK: interest paid in kind.
+
+4.0 What Would Make It Spread
+
+4% is the
+line we watch
+
+Three tests for the new year
+
+Three things decide whether the cracks stay at the bottom. The first is Oracle’s results on 14
+December: management has capped external financing at $20 billion, split between debt and equity,
+and any change to that cap will move the CDS more than the earnings. The second is the Nscale
+financing: if a bridge loan backed by Nvidia does not close in the first quarter, Anthropic can walk
+away from a $45 billion contract, and lenders will re-price every project of its kind. The third is the
+Fed. With two more hikes in the median dot and the chair counting wider junk spreads as tightening
+that works, the policy rate offers no relief before spring. A high-yield spread above 4 percentage points,
+a level last seen in April 2025, would tell us the stress has moved from CCC into single-B, where most
+of the market sits.
+
+5.0 Our Reading
+BB 2.17
+is not stress
+
+Repricing, not panic
+
+Credit markets are doing what they failed to do in the first half of the year: charging different
+borrowers different prices. BB spreads of about 2.2 points are not a sign of stress, investment grade is
+near its long-run norms and loans have barely moved. What has changed is the price of money for
+weak balance sheets and for the companies that borrowed to build AI capacity, and those two groups
+now overlap. We read the 52-week lows in HYG and JNK as the first time that repricing has reached
+the broad funds, and the Nscale pause as the first time it has stopped a project. Neither makes a credit
+crisis. Both make the next six months more dangerous than the spread on the front page suggests,
+because the Fed is tightening into exactly the part of the market that is already struggling.
+
+reading: a split market, not a broken one. CCC and AI debt are
+repricing; BB and investment grade are not yet. HY above 4% would
+mean it is spreading
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Oracle:
+14 Dec
+
+CRACKS AT THE BOTTOM
+
+5 OF 6
+
+watch: CCC,
+Oracle, Nscale
+
+Methodology and Source Notes
+Method. This report uses ICE BofA option-adjusted spread indices published on FRED (data to 9 December 2026; FRED had not
+published 10 December at the time of writing); FRED makes only the last three years of these daily series available, so ‘widest’ and
+‘peak’ refer to that window, and CCC spreads were wider in earlier crises such as 2020 and Yahoo Finance daily closes for ETFs and
+shares (to 10 December). ETF moves are price returns and exclude distributions. Company credit data come from reporting: Markit
+CDS data and Tradeweb bond prices via Reuters (as relayed by MarketScreener, Crypto Briefing and Investing.com), Deutsche Bank
+via market reports, the Wall Street Journal on OpenAI via Reuters, Bloomberg on Nscale (via Yahoo Finance, Quartz and Bisnow),
+Wallstreetcn via Fixed Income News on weekly spread moves and Goldman Sachs forecasts (its rating-level spreads differ from ICE
+BofA’s, so charts use FRED only), Forbes on 24 November for the Fidelis quote, LSEG Lipper via Reuters on fund flows, Houlihan
+Lokey and Blue Owl via Yardeni Research on private credit, and The Motley Fool on banks. CoreWeave data are from late November
+and may have moved. Calculations marked Andra Markets arithmetic use rounded published figures. Data as of 11 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. FRED (ICE BofA indices); Yahoo Finance; Federal Reserve press conference transcript, 9 December 2026;
+Reuters; Markit; Tradeweb; Deutsche Bank; Wall Street Journal; Bloomberg; Quartz; Bisnow; Wallstreetcn; Fixed Income News;
+Forbes; LSEG Lipper; Houlihan Lokey; Yardeni Research; The Motley Fool; Oracle investor relations; Andra Markets close notes of
+4, 7 and 10 December 2026; Andra Markets 2026-53, 2026-145 and 2026-154.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRACKS AT THE BOTTOM
+
+6 OF 6

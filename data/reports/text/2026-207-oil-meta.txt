@@ -1,0 +1,618 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+Markets · Weekly Review & Outlook
+
+Report No. 2026-207 · Sunday, 25 October 2026
+
+Weekly Review · Week 43
+
+Oil at a Six-Month High, Meta
+Takes the AI Trade Down, and
+What We Expect From the Fed
+and Big Tech
+Brent rose 6.2% in the week to $116.72, its highest close since 29 April, as attacks in the
+Gulf spread to Saudi oil sites, and Meta fell 9.4% after raising its spending range. The
+S&P 500 lost 0.5% and the ten-year yield fell to 5.00%. This report explains the week, the
+cross-asset moves and what we expect from a Fed meeting and four Big Tech reports.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Friday added a third leg to oil’s rally and a second down day for stocks. Brent
+Dhahran
+evacuated
+
+settled 3.1% higher at $116.72, up 6.2% for the week and 89% in 2026, after Houthi attacks on Saudi
+targets made Aramco evacuate its Dhahran headquarters on Thursday. The Dow lost 653 points and the
+S&P 500 0.5% to 7,623.68, 2.5% below its record. The week’s other shock was Meta: it raised the
+bottom of its 2026 capital spending range and fell 7.0% on Thursday, taking the Nasdaq down 2.6%
+and the chip index 6.7% in a day. Yet the ten-year Treasury yield fell 17 basis points that day, below
+5% for the first time since 23 September. Investors bought bonds against oil, not against inflation. For
+the week ahead our base case is a Fed hold on Wednesday and a market that trades on Alphabet,
+Microsoft and Amazon with oil as the ceiling. Oil now sets the mood; Big Tech must earn the rest.
+Brent, Fri
+
+S&P 500, Fri
+
+Meta, week
+
+10-year Treasury
+
+$116.72
+
+7,623.68
+
+−9.4%
+
+5.00%
+
++3.1%; +6.2% week;
+highest close since 29 Apr
+
+−0.5%; −0.5% week;
+−2.5% from record
+
+−7.0% Thu; capex range
+raised to $135-145bn
+
+−9bp week; 4.96% Thu,
+first below 5% since 23 Sep
+
+Brent +6.2%,
+S&P −0.5%
+
+Meta −7.0%
+on Thursday
+
+Exhibit 1. Friday 23 October: index, stock and commodity moves (%)
+
+United Airlines
+
+−3.99%
+
+Friday
+
+Gold
+
+−1.29%
+
+Dow
+
+−1.23%
+−0.52%
+
+S&P 500
+
+−0.21%
+
+Nasdaq
+
++0.44%
+
+Semiconductor index
+
++2.42%
+
+Lockheed Martin
+
++3.14%
+
+Brent
+
++3.82%
+
+WTI
+
++7.08%
+
+SLB
+−4.00%
+
+−2.00%
+
+0.00%
+
++2.00%
+
++4.00%
+
++6.00%
+
++8.00%
+
+Sources: Yahoo Finance closes, 22 and 23 October 2026 (Brent and WTI: ICE and NYMEX front-month settlements; gold: COMEX front
+month). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL AND META
+
+1 OF 5
+
+1.0 What Happened on Friday
+the day
+
+Oil up, the Dow down
+
+Oil set the day. Brent rose 3.1% to $116.72, its highest close since 29 April, and US crude 3.8% to
+$103.27, after a week of Houthi attacks on Saudi targets that on Thursday led Aramco to evacuate its
+Dhahran headquarters. The energy sector fund rose 2.6% to its highest close of the year and SLB 7.1%;
+Lockheed Martin added 2.4% to its post-results gain. Everything that burns fuel or lends money fell.
+United Airlines lost 4.0%, Goldman Sachs 1.8% and JPMorgan 1.5%, and the Dow, heavier in banks
+and industrials, fell 653 points or 1.2% to 52,215. The S&P 500 lost 0.5% to 7,623.68 and the Nasdaq
+only 0.2%, as chips steadied after Thursday’s rout: the semiconductor index rose 0.4%, Micron 2.5%
+and AMD 1.7%. Defensives did not help: health care fell 1.1% and Procter & Gamble 2.8%. Gold lost
+1.3% to $4,008 and the ten-year yield rose 4 basis points to 5.00%, while the yen gained 1.0% to 156.5
+to the dollar. The VIX closed at 19.45.
+Exhibit 2. Brent crude in 2026 ($ a barrel; daily change, %)
+
+2026 high
+$118.35,
+31 March
+
+BRENT FRONT MONTH (R1) 117
+120
+117
+
+war with
+Iran, 28 Feb
+
+Dow −653
+points
+
+100
+80
+
+23 Oct: $116.72
+
+60
+
+Daily change (%)
+
+10
+0
+−10
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+YAHOO FINANCE, DAILY, 06JAN2026-23OCT2026
+
+Oct
+Andra Markets
+
+Sources: Yahoo Finance, ICE Brent front-month settlements, 6 January to 23 October 2026. Lower panel: daily change. Andra Markets
+arithmetic.
+
+2.0 The Week in Context
+
+Nasdaq −2.6%,
+worst day
+since 5 June
+
+Meta’s bill, the Gulf’s risk
+
+The week opened with a bounce. Chips rose 1.6% on Monday and the S&P 500 0.4%, while defence
+stocks gave back part of their gains. On Tuesday GE Aerospace fell 3.7% after its results and 3M rose
+5.8%; after the close Netflix and SpaceX reported, the latter with revenue up 161%, on the day Elon
+Musk confirmed committees to study a merger with Tesla (Andra Markets 2026-62). Wednesday was
+the best day: the S&P 500 rose 0.6%, SpaceX 7.8%, Tesla 3.4% and IBM 3.9%, while Netflix fell
+5.3%; UK inflation rose to 3.5%, above the 3.4% expected (2026-63). Then Meta reported. It raised its
+2026 capital spending range to $135-145 billion from $130-145 billion and showed cash going out
+rather than coming in, and on Thursday its shares fell 7.0%. The market read it as a bill for the whole
+AI chain: the Nasdaq fell 2.6%, the semiconductor index 6.7%, CoreWeave 10.1%, AMD and Intel 8%
+each and ASML 6.9%. On the same day Lockheed Martin rose 7.0% on record orders of $292 billion
+and a higher outlook. For the week the S&P 500 lost 0.5% and the Nasdaq 0.7%, while the Dow gained
+0.4% and the Russell 2000 2.0% as yields fell. Meta lost 9.4%, now 17.4% below its 24 September
+record, Alphabet 6.0% and Netflix 6.6%; Lockheed gained 9.4% and IBM 9.2%. Europe and Japan fell
+about 2% and 4%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL AND META
+
+2 OF 5
+
+−0.5%
+
+Exhibit 3. Weekly change, 16-23 October (%)
+
+Meta
+GE Aerospace
+
+−9.4%
+−9.0%
+−6.6%
+
+Netflix
+
+−6.0%
+
+Alphabet
+Gold
+
+−4.1%
+
+Nikkei 225
+
+−4.0%
+−3.2%
+
+Semiconductor index
+
+−2.2%
+
+Euro Stoxx 50
+Nasdaq
+
+−0.7%
+
+S&P 500
+
+−0.5%
+
+oil and
+defence
+led
+
++0.4%
+
+Dow
+
++2.0%
+
+Russell 2000
+
++4.9%
+
+Tesla
+
++6.2%
+
+Brent
+IBM
+
++9.2%
+
+Lockheed Martin
+
++9.4%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Sources: Yahoo Finance closes, 16 and 23 October 2026 (Brent and gold front-month futures). Andra Markets arithmetic.
+
+3.0 What the Cross-Asset Moves Tell Us
+
+−17bp in
+a day
+
+An oil shock read as a growth risk
+
+Bonds again gave the clearest signal. With oil up 6% the ten-year Treasury yield should have risen;
+instead it fell 9 basis points over the week to 5.00%, after a 17 basis point drop on Thursday to 4.96%,
+the largest one-day fall since March 2023 according to press reports. The two-year slipped 5 basis
+points to 4.69% and the thirty-year 10 to 5.33%, so the curve flattened again, to 31 basis points.
+Investors now treat dearer oil as a threat to growth more than to inflation, and they bought duration as a
+hedge against both the Gulf and the AI trade. Credit was less relaxed: the high-yield spread widened 7
+basis points to 3.38%, a new high for 2026. The dollar index was flat at 101.81, the yen strengthened to
+156.5 and sterling rose 1.0% to $1.34 after the UK inflation surprise. The odd move was gold, which
+fell 4.1% to $4,008 and silver 5.8% in a week of war risk and falling yields, a sign that investors were
+raising cash rather than buying havens. Bitcoin was flat at about $81,000.
+
+gold −4.1%
+
+Exhibit 4. Two-year and ten-year Treasury yields since 28 September (%)
+10-year
+
+2-year
+
+5.20%
+
+22 Oct: −17bp
+
+5.00%
+
+5.00%
+
+4.80%
+4.69%
+
+28 Sep
+
+5 Oct
+
+12 Oct
+
+19 Oct
+
+Source: FRED (DGS2, DGS10), daily, 28 September to 23 October 2026 (no data for Columbus Day, 12 October).
+
+4.0 The Week Ahead
+
+The Fed and four giants
+
+The weekend added risk rather than lost barrels: the Houthis claimed strikes on Aramco’s Yanbu
+facility, the Rabigh refinery and the East-West pipeline, and Saudi Arabia reported intercepting
+missiles without confirming any damage. Monday opens on those claims. The Fed decides on
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL AND META
+
+3 OF 5
+
+Wed: Fed,
+
+Wednesday, with futures pricing about a 90% chance that it holds at 3.75-4.00% after September’s
+hike; the statement and Chair Warsh’s view of oil matter more than the decision. The same evening
+Alphabet and Microsoft report, and on Thursday Amazon and Intel, so three of the largest spenders on
+AI answer Meta’s question in two days; Exxon Mobil and Chevron follow on Friday, and Eli Lilly and
+Robinhood also report. Thursday brings the first estimate of third-quarter growth, expected at 3.0%
+after 2.2%, and September’s PCE prices, with core inflation expected at 3.1% on a year. Abroad, the
+UK Budget is on Wednesday, the ECB decides on Thursday and the Bank of Japan at the end of the
+week. The midterm elections follow on 3 November.
+Exhibit 5. Thursday’s US data: previous reading and consensus (%)
+
+growth up,
+prices sticky
+
+Previous
+
+Consensus
+
+4.0%
+
+3.5%
+
+3.6%
+
+3.0%
+
+3.0%
+
+3.0%
+
+3.1%
+
+2.2%
+
+2.0%
+1.0%
+0.0%
+
+GDP, Q3 (annualized)
+
+PCE prices, Sep (y/y)
+
+Core PCE, Sep (y/y)
+
+Sources: BEA previous readings (second-quarter GDP, annualized; August PCE price indices, on a year earlier); consensus from
+previews of the week (Trading Economics, Reuters polls). Andra Markets selection.
+
+Exhibit A. Calendar, 26-30 October
+
+Day
+
+Data / events
+
+Earnings
+
+Mon 26
+
+first session after the Houthi claims on Saudi sites
+
+—
+
+Tue 27
+
+FOMC meeting begins
+
+—
+
+Wed 28
+
+FOMC decision (hold about 90% priced); UK Budget
+
+Alphabet, Microsoft (after
+close)
+
+Thu 29
+
+Q3 GDP (3.0% expected); September PCE (core 3.1% expected);
+ECB decision
+
+Amazon, Intel (after close)
+
+Fri 30
+
+Bank of Japan decision
+
+Exxon Mobil, Chevron
+
+During
+week
+
+—
+
+Eli Lilly, Robinhood
+
+3 Nov
+
+US midterm elections
+
+—
+
+Sources: Federal Reserve, BEA, ECB and Bank of Japan calendars; CME FedWatch as reported on 22 October; company
+announcements; Andra Markets 2026-63.
+
+5.0 What We Expect
+our view
+
+Base case and alternatives
+
+Our base case is a Fed that holds and sounds cautious, and a market that waits for Big Tech with oil as
+its ceiling. A hold is priced, so the reaction depends on the tone: a Fed that calls dearer oil a risk to
+growth would support the bond rally, one that calls it inflation would reverse it. Alphabet and
+Microsoft are the hinge. After Meta, investors will accept higher spending only where cloud revenue
+shows it paying off, and both companies sell that capacity, unlike Meta; Amazon tests the same idea on
+Thursday. The data are a second test: growth near 3% with core prices at 3.1% would keep the Fed’s
+options open. Oil is the variable we cannot forecast. Until Saudi Arabia confirms or rules out damage,
+Brent will trade on headlines, and a move above its 2026 high of $118.35 would weigh on the index
+whatever the earnings say. We would watch whether the ten-year holds below 5.10% and the S&P 500
+above 7,500.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL AND META
+
+4 OF 5
+
+Alphabet,
+Microsoft
+
+Exhibit B. Andra Markets scenarios for the week
+
+Scenario
+
+What would drive it
+
+What it would look like
+
+Range with oil as
+ceiling (base case)
+
+Fed holds, cautious tone; mixed Big Tech; Brent
+$110-120 on headlines
+
+S&P 500 7,500-7,750; ten-year 4.905.10%
+
+Cloud rescue
+
+Alphabet and Microsoft show cloud paying for
+capex; no damage confirmed in Saudi Arabia
+
+S&P 500 back toward the 7,819
+record; chips +5% or more
+
+Oil shock deepens
+
+damage confirmed at Yanbu or the pipeline; Brent
+above $120; a Fed that sounds hawkish
+
+S&P 500 below 7,450; energy and
+defence lead, airlines and chips lag
+
+Andra Markets scenarios and levels are illustrative and not forecasts; no probabilities assigned. Not a recommendation on any security.
+
+Exhibit C. Signposts to watch
+
+Signal
+
+Constructive
+
+Concerning
+
+Brent
+
+back below $110
+
+above the $118.35 high of 2026
+
+Saudi damage reports
+
+none confirmed
+
+Yanbu or pipeline confirmed hit
+
+Fed statement
+
+oil seen as a growth risk
+
+oil seen as an inflation risk
+
+Cloud revenue growth
+
+faster at Alphabet and Microsoft
+
+slower while capex rises
+
+10-year Treasury
+
+below 5.00%
+
+back above 5.15%
+
+High-yield spread
+
+back near 3.3%
+
+above 3.5%
+
+Andra Markets selection.
+
+6.0 Our Reading
+
+Oil sets the mood
+
+The index barely moved, but its parts told two stories. One is oil: Brent is up 89% in 2026 and the
+attacks now reach Saudi Arabia, the country that holds most of the world’s spare capacity, so every
+barrel of risk lifts energy and defence and hurts airlines, banks and consumers. The other is the cost of
+AI: Meta showed that the spending keeps rising before the cash arrives, and the chip index lost 6.7% in
+a day on it. Bonds tie the two together, because investors now read both as threats to growth and buy
+Treasuries. That gives the Fed room to hold, but it leaves the market with oil as its ceiling and Big
+Tech as its floor, and next week tests the floor. This is analysis, not investment advice.
+
+reading: oil sets the mood and Meta set the bill. we expect a Fed hold
+and a range; Alphabet, Microsoft and Amazon decide whether Big Tech
+is still the floor
+Methodology and Source Notes
+Method. This review uses Yahoo Finance daily closes for indices, stocks, sector funds, bitcoin and overseas markets; ICE Brent and
+NYMEX WTI front-month settlements and COMEX gold and silver futures via Yahoo Finance; FRED for Treasury yields (DGS2,
+DGS10, DGS30) and the ICE BofA US high-yield spread. Meta’s spending range and cash flow, Lockheed Martin’s orders and
+outlook and SpaceX’s revenue are from company releases as reported by the press and earlier Andra Markets reports; the Houthi
+claims and Saudi statements from press reports and unconfirmed. The comparison of Thursday’s yield fall with March 2023 is from
+press reports. The Fed odds are CME FedWatch as reported on 22 October. Consensus figures are pre-release previews. Scenarios and
+levels are illustrative. Data as of 23 October 2026, with weekend news to 25 October. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice. Data as of 25 October 2026. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; FRED (US Treasury, ICE BofA); CME FedWatch; BEA; Federal Reserve; ECB; Bank of Japan;
+Reuters; AP; CNBC; Trading Economics; Meta Platforms; Lockheed Martin; Saudi Aramco; Andra Markets 2026-62 and 2026-63.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL AND META
+
+5 OF 5
+
+the verdict

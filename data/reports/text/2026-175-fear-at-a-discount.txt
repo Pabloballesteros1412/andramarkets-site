@@ -1,0 +1,735 @@
+Andra Markets · Global Markets Research
+Equities · Volatility
+
+Thematic Research
+Report No. 2026-175 · Friday, 11 December 2026
+
+Analysis · Options and Volatility
+
+Fear at a Discount: The VIX Sits
+Below What the Market Is
+Doing
+The VIX jumped to 26.2 on Thursday and fell back to 23.3 on Friday. That is high for a
+year that began at 15, yet it is below the 28 points a year at which the S&P 500 has
+actually been moving. This report reads the volatility market: the term structure, skew,
+single-stock dispersion and what options price into year-end and January.
+Global Markets Research · Derivatives and Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Cboe Volatility Index closed at 23.25 on Friday, after jumping 5.5 points to
+
+below realised
+since 23 Nov
+
+26.23 on Thursday, when the S&P 500 fell 2.91% on a 3.7% inflation print and a 5.5% drop in Nvidia.
+The VIX has averaged 18.7 this year and ended 2025 at 14.95. What stands out is not its level but its
+discount. The S&P 500’s 20-day realised volatility is 27.8, and the VIX has been below it at every
+close since 23 November, the longest stretch of the year; on 2 December the gap reached 13.8 points.
+The futures curve is almost flat at 22.6 to 23.3 from December to June, so the market prices neither a
+quick calm nor a new spike. Options are pricing the moves of the last three weeks as a passing storm,
+while hedging single stocks and the Nasdaq at a premium. The Nasdaq 100 volatility index is 7.8
+points above the VIX, near its widest of the year.
+VIX, 11 Dec close
+
+S&P 500 20-day realised
+
+January VIX future
+
+MOVE index
+
+23.25
+
+27.8
+
+22.65
+
+87.6
+
+26.23 on 10 Dec; 14.95 at
+end-2025
+
+VIX − realised: −4.6 pts
+
+Cboe settlement, 11 Dec;
+June 22.62
+
++37% in 2026; high 115.0
+on 26 Mar
+
+VIX 23.25,
+RV 27.8
+
+VXN − VIX
++7.8 pts
+
+Exhibit 1. VIX since February 2025 (index points; lower panel: VIX minus the S&P 500’s 20-day realised volatility)
+CBOE VIX (R1) 23
+
+S&P 500 20D REALISED 28
+
+the November break
+
+35.89 on
+20 Nov
+
+50
+40
+
+the Iran war, March
+
+30
+28
+23
+20
+10
+20
+
+VIX − realised (pts)
+
+below zero:
+options cheaper
+than the tape
+
+0
+−20
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 04FEB2025-11DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (^VIX, ^GSPC), daily closes, 4 February 2025 to 11 December 2026. Realised volatility is the annualised
+standard deviation of 20 daily log returns. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEAR AT A DISCOUNT
+
+1 OF 6
+
+1.0 The Discount
+S&P −2.91%
+on 10 Dec
+
+RV10 18.6,
+RV60 21.2
+
+Implied below realised, three weeks running
+
+Thursday was the sort of day the VIX exists for. Consumer prices were 3.7% higher than a year earlier,
+Nvidia fell 5.5% and the S&P 500 lost 2.91% to 7,046.57, 9.9% below its October record (Andra
+Markets 2026-154, 2026-165). The VIX rose 5.5 points to 26.23 and gave back about three on Friday,
+when the index rose 0.28%. Yet by one measure options are cheap. The VIX is the price of 30 days of
+S&P 500 options expressed as an annual volatility; realised volatility is what the index has actually
+done, and over the past 20 sessions that is 27.8. The VIX has been below it at every close since 23
+November, and on 2 December the gap reached 13.8 points, the widest of the year. In a normal year the
+relation runs the other way: over 2026 the VIX has averaged 4.7 points above realised volatility, the
+premium sellers of insurance collect for taking the risk.
+Part of the discount is arithmetic. The 20-day window still holds the 3.70% fall of 20 November and
+the 4.73% rebound of 23 November, the two largest moves of the quarter, and both drop out of the
+window before Christmas. Over ten sessions realised volatility is 18.6, below the VIX, and over sixty it
+is 21.2. Option sellers are betting that the November swings were the exception. Cboe’s Mandy Xu
+noted on 30 November that the spread between implied and realised volatility was at one-year lows
+and that the implied move of about 1.7% for Fed day was ‘less than how much the market has been
+moving on average over the past month’. Of the 30 sessions since 1 November, the VIX has closed
+above 20 on 21; before that, it had done so on 38 days all year.
+
+RV20 27.8
+vs VIX 23.3
+−13.8 pts
+on 2 Dec
+
+Cboe: spread
+at 1-year lows
+
+Exhibit A. The four VIX spikes of 2026
+
+Episode
+Iran war, March
+
+VIX peak
+31.05 (27 Mar)
+
+S&P 500 move What drove it
+low 6,343.72 (30 Mar) war with Iran, strikes in the Gulf
+
+5 November
+
+28.18
+
+−4.36% on the day AI sell-off; Nasdaq 100 −6%
+
+20 November
+
+35.89
+
+−3.70% to 6,910.39 AI trade unwinds; VIX high of the year
+
+10 December
+
+26.23
+
+−2.91% to 7,046.57 CPI 3.7%, Nvidia −5.5%, Fed hikes
+
+Sources: Yahoo Finance (^VIX, ^GSPC) daily closes; Bloomberg (5 November); Andra Markets 2026-146, 2026-148 and 2026-154. The
+Nasdaq 100 move is as reported by Bloomberg.
+
+1.5 The Curve
+20 Nov: spot
+35.9 vs Dec
+28.5
+
+Flat at 23, from December to June
+
+VIX futures show how the market expects fear to age. On 6 October, the day of the S&P 500’s record,
+spot VIX was 15.0 and the curve sloped gently upward to 20.6 in June, the normal shape when
+investors pay a little more for protection further out. On 20 November it inverted: spot closed at 35.89,
+the December future settled at 28.46 and June at 23.72, a curve that said the panic would fade. It did,
+and by 9 December the curve was back in contango, from 20.55 in December to 22.08 in June.
+Thursday’s sell-off lifted the front end most, and on Friday the settlements ran from 23.26 for
+December to 22.65 for January and 22.62 for June. That is a flat line at 23: the market sees neither a
+return to the calm of the autumn nor a new spike, and it prices the first half of 2027 at almost exactly
+today’s level.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEAR AT A DISCOUNT
+
+2 OF 6
+
+11 Dec: 22.623.3 out
+to June
+
+Exhibit 2. The VIX futures curve on four dates (spot VIX and monthly futures settlements, index points)
+20 Nov
+
+11 Dec
+
+9 Dec
+
+backwardation:
+panic now,
+calm later
+
+6 Oct
+
+20 Nov
+
+35
+
+30
+
+25
+
+today: flat
+
+24
+23
+22
+21
+
+20
+
+6 Oct: contango
+
+15
+Spot
+
+Dec
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Sources: Cboe Futures Exchange daily settlement prices (VX); Yahoo Finance (^VIX) for spot. December is the contract expiring 16
+December 2026; June expires in June 2027.
+
+2.0 The Short End
+Fed day: 1.0%
+priced, 0.01%
+realised
+
+Paying for days, not months
+
+The shortest gauges tell the story of the week. Before the Fed decision on Wednesday, Saxo’s options
+brief of 9 December worked out that S&P 500 options priced a move of about 1.0% for Fed day and
+1.7% to Friday, roughly 71 and 125 index points. The Fed day itself was a non-event: the index closed
+up 0.01% after the quarter-point hike to 4.00-4.25%. The damage came the next day, and from
+Wednesday’s close to Friday’s the S&P 500 lost 2.6%, half as much again as options had priced. The
+one-day VIX, which measures the price of options expiring the next session, had already risen 14% to
+20.45 on 8 December, the only volatility gauge to rise that day. Traders paid for the event they could
+name and were caught by the one they could not. On Thursday the nine-day VIX closed at 28.34,
+above the 30-day VIX and the three-month VIX at 25.83; by Friday it was back to 23.29, level with the
+VIX and below the three-month at 24.22.
+
+to Friday: 1.7%
+priced, −2.6%
+realised
+
+Exhibit 3. One-day, nine-day, 30-day and three-month VIX since 26 October (index points)
+VIX1D
+50
+45
+
+VIX9D
+
+VIX
+
+VIX3M
+
+short above
+long: an
+inverted curve
+
+20 Nov: every gauge above 30
+
+40
+35
+30
+25
+
+24
+23
+
+20
+15
+10
+26 Oct
+
+2 Nov
+
+9 Nov
+
+16 Nov
+
+23 Nov
+
+30 Nov
+
+7 Dec
+
+Source: Yahoo Finance (^VIX1D, ^VIX9D, ^VIX, ^VIX3M), daily closes, 26 October to 11 December 2026.
+
+20 inverted
+days in 2026
+
+The VIX closed above the three-month VIX, the sign of an inverted curve, on 20 days in 2026, in two
+clusters: March and April, during the war, and from 5 to 25 November. Thursday was a one-day return
+to inversion, and Friday’s close put the curve back in contango with the VIX 0.97 points below the
+three-month index. That is a narrow margin. The three-month VIX began the year at 18.18 and stands
+at 24.22, so the whole curve has moved up, not just the front.
+
+2.5 Skew and Convexity
+skew: 90th
+percentile
+
+Orderly fear
+
+The striking feature of the November panic was how orderly it was. Cboe’s Mandy Xu wrote on 23
+November that the 7.4-point rise in the VIX on 20 November was ‘surprisingly orderly’: about 90% of
+it came from the fall in the index and the rise in fixed-strike volatility, and the repricing of skew and
+convexity added only 0.9 points, whereas demand for downside protection made up almost half of the
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEAR AT A DISCOUNT
+
+3 OF 6
+
+VVIX 106
+
+spike on 5 November, when, Bloomberg reported, the cost of VIX options rose faster than at any time
+since the Volmageddon episode of 2018. Skew has since steepened again. One-month S&P 500 skew
+stood at the 90th percentile on 7 December, Xu reported, and Saxo put the Cboe SKEW index at
+145.27 on 8 December; it closed at 140.92 on Friday, below its record 168.59 of 16 October. The
+VVIX, the volatility of the VIX itself, closed at 106.25, well below the 140.44 of 6 March. Investors
+are buying puts, not lottery tickets on the VIX.
+
+3.0 Dispersion
+DSPX 37.8,
+high 47.5
+in July
+implied corr.
+17.07
+
+Single stocks carry the fear
+
+The index is calmer than its parts. The Cboe S&P 500 Dispersion Index, which measures how far
+single stocks are expected to move relative to each other, closed at 37.82 on Friday, 28% higher than at
+the end of 2025. One-month implied correlation was 17.07 on 8 December, Saxo reported, after
+jumping 22.7% to 18.40 the day Tesla fell 10.4% on the end of SpaceX merger talks and Nvidia 5.7%.
+Low correlation means that big moves in single names largely cancel out in the index: Saxo’s model
+VIX, built from single-stock volatility and correlation, read 19.29, with the VIX 2.54 points above it
+against a usual gap of 3.97. The concentration of the index in a few AI names is what makes the VIX
+look cheap and the Nasdaq look dear. The Nasdaq 100 volatility index, VXN, closed at 31.02, 7.8
+points above the VIX (Andra Markets 2026-155, 2026-162).
+Exhibit 4. Cboe S&P 500 Dispersion Index since June 2025 (index points; lower panel: VXN minus VIX, points)
+CBOE DSPX (R1) 38
+
+47.5 in July
+
+45
+40
+
+38
+
+35
+30
+
+VXN − VIX (pts)
+
+Nasdaq vol
+premium near
+its widest
+
+10
+5
+0
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JUN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance (^DSPX, ^VXN, ^VIX), daily closes, 2 June 2025 to 11 December 2026. Lower panel: Andra Markets arithmetic.
+
+RTY-SPX vol
+spread < 1
+
+Small caps tell the same story from the other side. Cboe’s 7 December digest found the spread between
+one-month Russell 2000 and S&P 500 implied volatility below one point, the first percentile of the past
+ten years against an average of six, with Russell skew at the 99th percentile. With the Russell up 12%
+this year to 4 December against 6% for the S&P 500, small caps are no longer priced as the riskier
+index; the risk premium has moved to the large AI names at the top of the S&P.
+
+3.5 Bonds, Oil and Gold
+MOVE +37%
+in 2026
+
+Every market is more nervous than in January
+
+The rise in volatility is not confined to equities. The ICE BofA MOVE index of Treasury volatility
+closed at 87.59 on Friday, 37% above the end of 2025, with a year high of 115.02 on 26 March, during
+the oil shock. It fell 11 points in the week to 27 November, Cboe noted, and has risen again with two
+Fed hikes and a ten-year yield that reached 5.31% on 5 October (Andra Markets 2026-164). Oil
+volatility, at 40.02, is a third of its March peak of 120.91 but still above where it began the year; gold
+volatility is 29.47. Bond investors are also paying for time: Cboe’s 7 December digest found that
+longer-dated implied volatility on the TLT Treasury ETF had climbed while one-month volatility was
+unchanged, pushing the six-month to one-month spread to the 85th percentile, on ‘greater uncertainty
+over the longer-term rate path’. Exhibit 5 shows the change since the end of 2025: every gauge on the
+page is higher except the SKEW index, and the shortest-dated equity gauges rose most.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RTY skew:
+99th pct
+
+FEAR AT A DISCOUNT
+
+4 OF 6
+
+OVX 120.9
+in March
+
+Exhibit 5. Change in volatility indices from 31 December 2025 to 11 December 2026 (%)
+
+nine-day VIX
+nearly doubled
+
++94.1%
+
+VIX9D (nine-day)
++58.6%
+
+VXN (Nasdaq 100)
+
++55.5%
+
+VIX (30-day)
++37.0%
+
+MOVE (Treasuries)
+VIX3M (three-month)
+
++33.2%
+
+OVX (oil)
+
++32.6%
++28.0%
+
+DSPX (dispersion)
+
++23.2%
+
+GVZ (gold)
+
++14.7%
+
+VVIX (vol of VIX)
+−5.2%
+
+SKEW
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
++100.0%
+
+Source: Yahoo Finance daily closes (^VIX9D, ^VXN, ^VIX, ^MOVE, ^VIX3M, ^OVX, ^DSPX, ^GVZ, ^VVIX, ^SKEW). Andra Markets
+arithmetic.
+
+Exhibit B. The volatility dashboard, 11 December close
+
+Index
+
+11 Dec
+
+10 Dec
+
+End-2025
+
+2026 high
+
+VIX
+
+23.25
+
+26.23
+
+14.95
+
+35.89 (20 Nov)
+
+VIX9D
+
+23.29
+
+28.34
+
+12.00
+
+–
+
+VIX3M
+
+24.22
+
+25.83
+
+18.18
+
+–
+
+VXN
+
+31.02
+
+–
+
+19.56
+
+45.25 (20 Nov)
+
+VVIX
+
+106.25
+
+115.52
+
+92.67
+
+140.44 (6 Mar)
+
+SKEW
+
+140.92
+
+–
+
+148.70
+
+168.59 (16 Oct)
+
+MOVE
+
+87.59
+
+–
+
+63.96
+
+115.02 (26 Mar)
+
+DSPX
+
+37.82
+
+38.35
+
+29.54
+
+47.51 (Jul)
+
+Source: Yahoo Finance daily closes. A dash marks a value not shown. Andra Markets arithmetic.
+
+4.0 Into Year-End and January
+16 Dec: VIX
+expiry
+
+What the calendar carries
+
+Three weeks remain in the year, and the calendar is full. December VIX futures and options expire on
+Wednesday 16 December; the European Central Bank and the Bank of England decide on 17
+December (Andra Markets 2026-160, 2026-167), and the Bank of Japan on 18 December, the same
+day as the quarterly expiry of index futures and options (Andra Markets 2026-161). With the VIX at
+23.25, S&P 500 options imply a daily move of about 1.5% and a move of about 6.7% over the next
+month, either way. The January VIX future, which expires on 20 January, settled at 22.65, so the
+market expects the VIX to be roughly where it is now when the Fed meets on 26-27 January; CME
+data showed about an 80% probability of a third hike at that meeting after Wednesday’s decision.
+Exhibit C. The volatility calendar
+
+Date
+
+Event
+
+Why it matters for volatility
+
+16 Dec
+
+December VIX futures and options expire
+
+the front of the curve resets
+
+17 Dec
+
+ECB and Bank of England decisions
+
+rate volatility abroad
+
+18 Dec
+
+Bank of Japan; quarterly index expiry
+
+yen carry, hedges roll off
+
+18 and 21 Dec
+
+20 and 23 Nov leave the 20-day window
+
+realised volatility falls mechanically
+
+20 Jan 2027
+
+January VIX futures expire (settled 22.65)
+
+where the curve expects the VIX
+
+26-27 Jan 2027
+
+FOMC decision
+
+a third hike priced at about 80%
+
+Sources: Cboe; Andra Markets 2026-154, 2026-160, 2026-161 and 2026-167; Discovery Alert citing CME Group data (Fed probability).
+Window arithmetic by Andra Markets.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEAR AT A DISCOUNT
+
+5 OF 6
+
+18 Dec: quad
+witching, BoJ
+Fed 26-27 Jan
+
+5.0 Our Reading
+
+the risk: a
+second November
+
+Cheap on the past month, fair on the next one
+
+The VIX is not cheap for the reasons it looks cheap. Measured against the past 20 sessions it trades at a
+discount, but those sessions contain the two biggest moves of the quarter, and over the past ten the
+index has moved at 18.6, below today’s VIX. The options market is pricing the next month, not the last
+one, and its price, a flat 23 out to June, is a fair reading of a market that faces two more Fed hikes, a
+slowing AI trade and inflation at 3.7%. Where we think protection is under-priced is in the structure.
+The index is calm because AI stocks are moving against each other; if they move together again, as
+they did on 5 and 20 November, correlation and the VIX would rise together. We would rather own
+index protection than sell it at 23, and we would watch three signals: ten-day realised volatility, the
+Nasdaq’s premium over the VIX and whether the curve inverts again.
+
+reading: the VIX is cheap against the last month and fair against the
+next one. the risk sits in correlation: if the AI names fall together, 23
+will not hold
+Methodology and Source Notes
+Method. This report uses daily closing values of Cboe and ICE volatility indices from Yahoo Finance, which were final for 11
+December at the time of writing. Realised volatility is the annualised standard deviation of daily log returns of the S&P 500 over 10,
+20 and 60 sessions, calculated by Andra Markets; it is a backward-looking measure, while the VIX looks 30 days ahead, so the two are
+not strictly comparable. VIX futures values are Cboe Futures Exchange daily settlement prices. Implied moves are derived from the
+VIX by dividing by the square root of 252 for a day and of 12 for a month; they are approximations. Implied correlation, the model
+VIX and the Fed-day implied moves are as reported by Saxo; skew percentiles, the RTY-SPX spread and the decomposition of the 20
+November VIX move are as reported by Cboe’s Macro Volatility Digest. We could not find a published estimate of December expiry
+notional. Counts of inverted days compare the VIX with the VIX3M at the close. Data as of 11 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Cboe Futures Exchange settlement data; Cboe Macro Volatility Digest (Mandy Xu, 23 and 30
+November, 7 December); Saxo options briefs (8 and 9 December); Bloomberg; Discovery Alert citing CME Group; Andra Markets
+2026-146, 2026-148, 2026-154, 2026-155, 2026-160, 2026-161, 2026-162, 2026-164, 2026-165 and 2026-167.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEAR AT A DISCOUNT
+
+6 OF 6
+
+watch: RV10,
+VXN − VIX,
+the curve

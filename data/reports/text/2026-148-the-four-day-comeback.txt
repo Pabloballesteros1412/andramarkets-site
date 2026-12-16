@@ -1,0 +1,623 @@
+A ndra M arkets · G lobal M arkets R esearch
+Markets · United States
+
+Thematic Research
+
+Report No. 2026-148 · Saturday, 28 November 2026
+
+W eekly R eview · E quities , R ates and V olatility
+
+The Four-Day Comeback: Wall
+Street’s Best Week Since April
+2025, Inside Its Worst November
+Since 2008
+The S&P 500 rose 5.6% in a holiday-shortened week, the Dow had its biggest weekly gain
+since October 2022 and the VIX fell by about a third, as Nvidia’s reinstatement of Jensen
+Huang set off a squeeze in AI shares. Yet the index is still 6.7% below its October record,
+Nvidia is 37% below its own, and markets now price more Federal Reserve hikes than a
+week ago. This report reviews the week day by day, separates the squeeze from the rotation,
+and asks what one good week says about a bad month.
+Global Markets Research · Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The S&P 500 closed Friday’s half session up 1.60% at 7,297.49, ending the
+
+still −6.7%
+from the record
+
+four sessions,
+one big day
+
+week +5.60%; the Nasdaq Composite rose 6.68% to 24,129.50 and the Dow 5.46% to 50,774.94, its
+biggest weekly gain since October 2022 according to CNBC. The S&P 500’s gain was its best since
+April 2025. The VIX closed at 23.81 after falling about 34% on the week. Almost all of the advance
+came on Monday, when Nvidia rose 31.48% after its board reinstated Jensen Huang; Tuesday and
+Wednesday gave back part of it, and Friday’s rally was led by memory, storage and optical stocks
+rather than Nvidia, which rose only 0.8%. One good week has not repaired the month: the S&P
+remains 6.66% below its 6 October record and Reuters says the S&P 500 and Nasdaq are on course for
+their worst November since 2008. The rally was a squeeze and a rotation, not yet a recovery.
+S&P 500, week
+
+D ow , week
+
+VIX
+
+N vidia , week
+
++5.60%
+
++5.46%
+
+23.81
+
++19.9%
+
+7,297.49
+
+best since Oct 2022
+
+≈ −34% on the week
+
+−37% from record
+
++5.6%: best
+since Apr 2025
+
+Exhibit 1. Daily change in the S&P 500 and the Nasdaq Composite , week to 27 November (%)
+
+S&P 500 (%)
+
+Nasdaq Composite (%)
++7%
+
++6.51%
+
++6%
++4.73%
+
++5%
+
+Monday did
+the work
+
++4%
++2.31%
+
+closed: Thanksgiving
+
++1.60%
+
++3%
++2%
++1%
++0%
+
+-0.25%
+
+-0.50%
+
+-0.62%
+
+-1%
+
+-1.48%
+
+Mon 23
+
+Tue 24
+
+Wed 25
+
+Thu 26
+
+Fri 27
+
+-2%
+
+Sources: closing data via Reuters, CNBC and Yahoo Finance; Wednesday final closes per Yahoo Finance (S&P 500 7,182.78; Nasdaq
+23,585.80). Thursday closed for Thanksgiving; Friday closed at 1 p.m. ET.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FOUR-DAY COMEBACK
+
+1 OF 5
+
+1.0 Day by Day
+
+Nasdaq-100:
++6.86% Monday
+
+A squeeze, a retreat and a half-day rally
+
+Monday did most of the work. Nvidia’s board reinstated Jensen Huang, the stock rose 31.48% to
+$165.05, adding roughly $900 billion of market value according to Investopedia, and the S&P 500 rose
+4.73% to 7,237.17, its best day since April 2025 (Andra Markets 2026-138). The Nasdaq-100 rose
+6.86% in one session, and analysis by Ozkar Meyssen attributes much of the move to forced buying as
+leveraged short-Nvidia funds blew up. Tuesday brought the first reversal: Asian chip stocks fell back,
+the S&P slipped 0.50% to 7,201.09 and the Nasdaq 1.48%, although the Dow rose 0.85%. Wednesday
+was the stress test. Core PCE inflation rose to 3.3%, the US proposed tariffs on 14 trading partners,
+credit spreads on Oracle and CoreWeave widened to records, and the S&P fell as much as 3.21%
+before closing down only 0.25% at 7,182.78 (Andra Markets 2026-144 and 2026-145). After
+Thursday’s holiday, Friday’s session closed at 1 p.m. with all eleven S&P sectors higher and 406 of its
+members up against 94 down. Three of the four sessions were about Nvidia; the fourth was about
+everything else.
+
+1.5 Breadth
+
+Wednesday low:
+−3.2%
+
+The equal-weight index lagged, but not by much
+
+A rally led by one stock usually leaves the average stock behind. This one did, though less than
+Monday’s headlines suggested. The equal-weight S&P 500 fund rose 5.27% on the week against
+5.58% for the cap-weighted SPY, according to The Glass Desk, a gap of 0.31 points (Andra Markets
+arithmetic). Of the 100 Nasdaq-100 stocks with comparable closes, 97 rose and three fell, according to
+tastylive, and Nike (+13.4%) and IBM (+10.5%) were among the week’s leaders alongside Nvidia. On
+Friday, Invesco’s equal-weight fund rose 1.22% against 1.60% for the index. Monday’s gain was
+concentrated; Friday’s was broad. Taken together, the week looks less like a single-stock squeeze than
+its first day did, which is the most constructive reading available.
+
+RSP +5.27%
+vs SPY +5.58%
+
+Exhibit 2. Weekly change by index , week to 27 November (%)
+
++6.68%
+
+Nasdaq Composite
++5.60%
+
+S&P 500
+
++5.46%
+
+Dow Jones
+
++5.27%
+breadth
+lagged
+
+S&P 500 equal weight (RSP)
++0%
+
++2%
+
++4%
+
++6%
+
++8%
+
+Sources: Reuters and CNBC via MLQ and The Weekend Spread (S&P 500, Nasdaq Composite, Dow); The Glass Desk (RSP). Small-cap
+figures differ by source and are not shown.
+
+2.0 Friday’s Leaders
+
+SanDisk:
++15.96%
+
+Memory and optics, not Nvidia
+
+Friday’s half session showed where investors were willing to add risk. SanDisk rose 15.96%, Coherent
+about 14%, Lumentum 7.98%, Micron 7.60% and Marvell 7.3%; the semiconductor ETF SMH rose
+4.17% and the Philadelphia Semiconductor Index 4.69%. Dell, the largest server partner in Nvidia’s
+Southeast Asian halt, rose nearly 7%. Nvidia itself traded weakly for most of the session, falling nearly
+3% early, and closed up 0.80% at $150.49 after Bloomberg reported that a restricted GB300 rack had
+turned up in a Shanghai data centre linked to Alice Huang (Andra Markets 2026-149). The pattern is
+consistent with the rest of the week: investors bought the suppliers of the AI build-out — memory,
+storage and optical links, whose prices have been driven up by shortages — while treating Nvidia as a
+governance and export-control risk rather than only a growth stock. Anthropic, listed since 19
+November, rose almost 11% on Friday. Disclosure: this report was prepared with the assistance of
+Claude, an AI model developed by Anthropic; readers should weigh any reference to Anthropic
+accordingly.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FOUR-DAY COMEBACK
+
+2 OF 5
+
+Shanghai rack
+hit Nvidia
+
+Exhibit 3. Selected moves in Friday ’s half session (% change )
++15.96%
+
+SanDisk
++14.00%
+
+Coherent
++7.98%
+
+Lumentum
+Micron
+
++7.60%
+
+Marvell
+
++7.30%
++5.22%
+
+Tesla
++3.96%
+
+Amazon
+Nvidia
+
++0.80%
+
+← Nvidia lagged
+its own+6%
+trade
++0%
++3%
+
++9%
+
++12%
+
++15%
+
++18%
+
+Sources: Reuters via MLQ and The Wall Street Republic (SanDisk, Lumentum, Micron, Marvell, Nvidia); Yahoo Finance (Coherent,
+approximate); Yicai and CNBC via TechFlow (Tesla, Amazon).
+
+2.2 The Global Leg
+
+China chips:
++17.6% Friday
+
+Asia swung harder than New York
+
+Outside the US the week was more violent. South Korea’s Kospi rose 6.32% on Tuesday and fell
+6.16% on Wednesday, triggering a circuit breaker, while Taiwan’s Taiex gained about 9% and then
+gave back 4.80% (Andra Markets 2026-145). SoftBank fell 14.8% in Tokyo on Wednesday as its credit
+spreads widened. China provided the strongest single move: on Friday the CSI 300 rose 4.17%, its best
+day since October 2024, and the CSI Semiconductor index 17.6%, a record, after Premier Li Qiang’s
+State Council promised a bigger role for the state-backed “national team” (Andra Markets 2026-147).
+The common thread is that markets most exposed to the AI supply chain moved two to three times as
+much as the S&P 500 in both directions. Asia is where the AI trade’s leverage now shows.
+
+2.5 Nvidia’s Week
+
+Up a fifth, still down more than a third
+
+Nvidia closed the week at $150.49, up 19.88% from $125.53, but 37.10% below its 6 October record
+close of $239.24. The path matters more than the total: the stock reached $165.05 on Monday and then
+lost $14.56, or 8.8%, over the next three sessions (Andra Markets arithmetic). Every piece of news
+after Monday was negative for the company specifically: the Southeast Asian shipment halt reported
+on Wednesday night, S&P’s negative watch and a reported Moody’s outlook cut, the Shanghai rack on
+Friday, and a BBC Verify review showing at least 44 Nvidia trades in President Trump’s portfolios
+between January and September (Andra Markets 2026-147). The House appearances on 1 December
+and the Senate Banking testimony on 3 December are now the next tests. Reinstating a chief executive
+answered who runs Nvidia, not what Nvidia faces.
+Exhibit 4. How far each market remains below its record close (%)
+
++0%
+-6.66%
+
+-10%
+-12.60%
+
+-20%
+-30%
+
+the bounce
+is a fraction of the fall
+S&P 500
+Nasdaq Composite
+
+-37.10%
+
+Nvidia
+
+-40%
+
+Sources: The Glass Desk (S&P 500 −6.66% from 7,818.93; Nvidia −37.10% from $239.24); Nasdaq Composite from the 27,600 record
+close of 6 October (Andra Markets 2026-145) and Friday’s 24,129.50, Andra Markets arithmetic.
+
+3.0 Volatility and Rates
+VIX 23.81,
+
+Kospi: +6.3%,
+then −6.2%
+
+Calmer equities, more hawkish futures
+
+Volatility fell sharply but unevenly. The VIX closed Friday at 23.81, down about 34% on the week,
+while the Nasdaq volatility index stayed near 34.6, a spread of about eleven points that The Weekend
+Spread notes was its widest in 60 days: broad protection cheapened while protection on technology
+stayed expensive. Rates moved the other way. The rally did not make markets expect easier policy;
+futures now price 68.5 basis points of Fed hikes over the next 12 months, up from 56.5 a week earlier,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FOUR-DAY COMEBACK
+
+3 OF 5
+
+$165.05 →
+$150.49
+
+according to Ozkar Meyssen’s analysis. The explanation is Wednesday’s data, with core PCE at 3.3%
+and third-quarter growth revised to 4.3% (Andra Markets 2026-144), and the fact that higher equity
+prices loosen financial conditions, which the Fed would have to offset. For the first time in this cycle, a
+stock rally made the Fed look more hawkish, not less.
+
++68.5bp of
+hikes priced
+
+Exhibit 5. Federal Reserve tightening priced over the next 12 months (basis points )
+
++12bp of tightening
+
+80
+
+68.5bp
+56.5bp
+
+60
+40
+20
+
+A week earlier
+
+0
+
+After the rally
+
+Source: Ozkar Meyssen, ‘The rally that made the Fed more hawkish’, 28 November 2026, from futures pricing.
+
+3.2 Credit, Oil and the Dollar
+
+Brent: +3%
+on the week
+
+The parts of the market that did not bounce
+
+The equity rebound was not matched everywhere. In credit, Oracle’s five-year default swap reached a
+record 356 basis points on Wednesday and CoreWeave’s 1,314, and no recovery in those spreads had
+been reported by Friday (Andra Markets 2026-145). Oil rose rather than fell: Brent gained about 3%
+on the week, its first weekly rise after three weeks of declines, after a Houthi strike claim on Saudi
+Arabia’s Ras Tanura and Iranian mine claims in Hormuz, while WTI settled at $82.81 on Friday, down
+0.4% on the week (Andra Markets 2026-146). The dollar remains near its highest level in 22 months,
+according to XTB. Ten-year Treasury yields fell about seven basis points on Wednesday, to roughly
+4.82%, as investors sold technology and bought bonds. Each of these markets is pricing a less
+comfortable world than the equity indexes at Friday’s close: tighter money, costlier energy and
+stretched AI borrowers. Stocks priced relief; credit and commodities did not.
+
+3.5 The Year Behind the Week
+
+Oracle CDS:
+356bp record
+
+Defensives and energy still lead 2026
+
+Seen from the start of the year, the AI trade is not where 2026’s returns have been. Total returns to 27
+November, according to The Glass Desk, put energy +40.67%, consumer staples +21.61%, health care
++20.47% and materials +16.47% at the top of the S&P 500’s sectors. The S&P 500 itself is up about
+6.6% on the year. The leaders are the sectors that benefited from the oil shock linked to the war with
+Iran and from the rotation away from expensive technology (Andra Markets 2026-146). Even after the
+week’s rebound, the market’s centre of gravity has moved away from the trade that dominated 20232025.
+
+energy +40.7%
+year to date
+
+Exhibit 6. Best -performing S&P 500 sectors in 2026, total return to 27 November (%)
++40.67%
+
+Energy
++21.61%
+
+Consumer staples
+
++20.47%
+
+Health care
+
++0%
+
+defensives + energy
+
++16.47%
+
+Materials
++5%
+
++10%
+
++15%
+
++20%
+
++25%
+
++30%
+
++35%
+
++40%
+
++45%
+
+Source: The Glass Desk, Weekly Market Review, 27 November 2026 (total returns from 31 December 2025).
+
+4.0 What to Watch
+
+A dense first week of December
+
+The calendar leaves little room for the rally to rest. OPEC+ sets its 2027 framework on Sunday (Andra
+Markets 2026-150). Huang appears before House committees behind closed doors on Tuesday 1
+December and testifies publicly to the Senate Banking Committee on Thursday 3 December. The ISM
+surveys and euro-area flash inflation arrive early in the week, and the November jobs report on Friday
+4 December is the last major data point before the Fed decides on 9 December, when futures price a
+rate increase as near-certain and debate whether it should be larger.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FOUR-DAY COMEBACK
+
+4 OF 5
+
+1, 3, 4 and
+9 December
+
+5.0 Our Reading
+
+A good week, not yet a turn
+
+By the numbers, this was an exceptional week: the S&P 500’s best since April 2025, the Dow’s best
+since October 2022, 97 of 100 Nasdaq-100 stocks higher and volatility down by a third. By its
+composition, it was more fragile. Most of the gain came on a single day driven by one stock and by
+forced buying, the company at the centre of it gave back 8.8% of its price in the following three
+sessions as new problems surfaced, and futures priced more Fed tightening at the end of the week than
+at the start. The broad market and the AI suppliers look healthier than Nvidia itself, which is a change
+from the past three years. Whether the week marks a turn depends on two dates: Huang’s testimony on
+3 December and the jobs report on 4 December. This is analysis, not investment advice.
+Exhibit A. Closing levels
+
+Index
+
+Fri 20 Nov
+
+Mon 23
+
+Tue 24
+
+Wed 25
+
+Fri 27
+
+Week
+
+S&P 500
+
+≈ 6,910
+
+7,237.17
+
+7,201.09
+
+7,182.78
+
+7,297.49
+
++5.60%
+
+Nasdaq Composite
+
+≈ 22,620
+
+24,090
+
+23,733.54
+
+23,585.80
+
+24,129.50
+
++6.68%
+
+Dow Jones
+
+≈ 48,145
+
+≈ 49,595
+
+50,018.70
+
+50,182.95
+
+50,774.94
+
++5.46%
+
+Nvidia ($)
+
+125.53
+
+165.05
+
+155.38
+
+149.30
+
+150.49
+
++19.88%
+
+Sources: Reuters, CNBC, Yahoo Finance, The Glass Desk. Values marked ≈ are implied from published percentage changes (Andra
+Markets arithmetic).
+
+Exhibit B. Calendar
+
+Date
+
+Event
+
+Why it matters
+
+Sun 29 Nov
+
+OPEC+ ministerial meeting
+
+2027 output framework
+
+Tue 1 Dec
+
+Huang before House committees (closed)
+
+Megaspeed, exports, governance
+
+Thu 3 Dec
+
+Huang testifies to Senate Banking
+
+first public testimony
+
+Fri 4 Dec
+
+November jobs report
+
+last labour data before the Fed
+
+8-9 Dec
+
+FOMC
+
+size of the expected hike
+
+Sources: OPEC, congressional schedules, BLS, Federal Reserve.
+
+reading: +5.6% in a week, still −6.7% from the record. the suppliers
+rallied, nvidia lagged and futures priced more hikes. a good week inside a
+bad month
+Methodology and Source Notes
+Method. This report uses closing data from Reuters, CNBC and Yahoo Finance as relayed by MLQ, The Weekend Spread, The Glass
+Desk, tastylive and Investing.com, and futures-based Fed pricing from Ozkar Meyssen’s analysis. Friday 27 November was a half
+session closing at 1 p.m. ET on thin volume. Weekly small-cap returns differ across sources and are omitted. Calculations marked
+Andra Markets arithmetic use rounded published figures. Conflict of interest: this report was prepared with the assistance of Claude,
+an AI model developed by Anthropic, whose shares are mentioned. Data as of 28 November 2026. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Reuters; CNBC; Yahoo Finance; Investopedia; XTB; AP; MLQ; The Weekend Spread; The Glass Desk; tastylive;
+Investing.com; The Wall Street Republic; TechFlow; Ozkar Meyssen; BBC Verify via FinanceFeeds; Andra Markets 2026-138, 2026144, 2026-145, 2026-146, 2026-147, 2026-149 and 2026-150.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FOUR-DAY COMEBACK
+
+5 OF 5
+
+the verdict

@@ -182,10 +182,10 @@ record. The daily note is one module among others, not the centrepiece.
   in `pdf/`, added by `tools/import_report.py`). Readers
   connect their own AI to the library through an MCP server (owner, 14 Dec 2026; open since 16 Dec 2026):
   the page carries the line "Connect your AI" with the server's address, and an AI connected to it can
-  read the close notes in full, list the library's reports with their summary and PDF link, and read the
-  calendar, rates, companies, dashboards and more. Read only, no account. It is the Andra Markets MCP server,
-  an edge function of the Supabase project (not in this repository); it does not yet read the text inside a
-  report's PDF or the Filing Analyzer's findings. README, Connect your AI.
+  read every document of the library: each report's full text, each filing's brief, findings and pages,
+  and each close note, besides the calendar, rates, companies, dashboards and more (owner, 16 Dec 2026:
+  "quiero q la mcp lea todo"). Read only, no account. It is the Andra Markets MCP server, an edge function
+  of the Supabase project (`supabase/functions/mcp/`). README, MCP server.
 - Markets Interview Prep (`interview-prep/`, 30 Oct 2026): for students
   preparing for IB, S&T and asset management interviews. A weekly "What you
   need to know this week" block (five to seven topics, figures only from the

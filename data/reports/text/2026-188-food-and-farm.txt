@@ -1,0 +1,731 @@
+Andra Markets · Global Markets Research
+Commodities · Grains, softs and fertiliser
+
+Thematic Research
+Report No. 2026-188 · Friday, 11 December 2026
+
+Analysis · USDA WASDE and US CPI, 10 December; FAO Food Price Index, 4 December
+
+Cheaper Grain, Dearer
+Groceries: The Farm Markets
+and Food Inflation
+Wheat has given back most of its summer war rally, corn is where it began the year and
+coffee and cocoa are falling, yet US food prices rose 3.4% in the year to November and
+grocery inflation is the highest in more than two years. This report reads the December
+crop estimates, the softs, the fertiliser bill left by the Gulf war and the lag that links all of
+them to the shelf.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The farm markets and the supermarket are telling different stories. Chicago
+
+FAO index
+3rd monthly fall
+
+wheat closed at 560 cents a bushel on 11 December, 27% below its three-year high of 28 August, and
+corn is up only 1% this year after the USDA raised its estimate of US corn stocks on Thursday by 100
+million bushels, to 1.858 billion. Arabica coffee has fallen 23% this year and cocoa 15%. The shelf is
+moving the other way: the US consumer price index for food rose 0.5% in November and 3.4% on the
+year, and food at home rose 3.1%, from 1.8% in September. Two forces explain the gap. Soybeans, up
+23% this year on Chinese buying, and sugar, up 17%, have kept part of the commodity bill rising, and
+nitrogen fertiliser still cost 18% more in October than a year earlier. Retail food prices follow farm
+prices with a lag of months, so this autumn’s fall in grain will reach the shelf in 2027, not this winter.
+Chicago wheat, 11 Dec
+
+Soybeans, 11 Dec
+
+FAO Food Price Index
+
+US food at home, y/y
+
+560¢
+
+1,264¾¢
+
+132.0
+
++3.1%
+
+−27.0% from 28 Aug high;
++10.5% in 2026
+
++22.7% in 2026 on
+Chinese buying
+
+November: −1.3% m/m,
++5.4% y/y
+
+November CPI; +1.8% in
+September
+
+wheat −27%
+from August
+
+groceries
++3.1% y/y
+
+Exhibit 1. Chicago wheat, corn and soybean futures in 2026 (front month, 31 December 2025 = 100)
+WHEAT (R1) 110
+
+SOYBEANS (R1) 123
+
+CORN (R1) 101
+
+Black Sea and drought rally
+
+wheat high
+767¢, 28 Aug
+
+140
+123
+
+120
+
+110
+
+corn back to 100
+
+101
+100
+
+Soybean price ÷ corn price
+
+soy/corn
+2.85
+
+2.00
+
+0.00
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, CBOT, 31DEC2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes of the continuous front-month CBOT contracts (ZW=F, ZC=F, ZS=F), 31 December 2025 to 11
+December 2026; the 11 December values are the last trades at the 13:20 Chicago close. Lower panel: soybean price divided by corn
+price, Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FOOD AND FARM COMMODITIES
+
+1 OF 6
+
+1.0 Grains After the December WASDE
+trade: 1.785bn
+range 1.7101.883
+
+farm price
+$12.10 vs $10.50
+
+More corn than anyone expected
+
+The US Department of Agriculture’s December World Agricultural Supply and Demand Estimates,
+published on Thursday, 10 December, made one large change. It cut its forecast of US corn exports for
+2026/27 by 100 million bushels, to 3.175 billion, and left every other line of the balance sheet alone, so
+ending stocks rose by the same amount to 1.858 billion bushels. Traders had expected 1.785 billion,
+and the figure sits near the top of their range. The crop itself was unchanged at 15.893 billion bushels
+on a yield of 179.6, down 6% from the record 16.964 billion of 2025, and the season-average farm
+price stayed at $4.60. A smaller crop with larger stocks is an export problem, and it explains why corn
+has spent the autumn sliding back towards where it started the year. The front-month contract closed at
+444½ cents on 11 December, up 3.0% on the day after 431¾ cents on Thursday, but only 1.0% higher
+than at the end of 2025 and 18% below its 21 September high of 543 cents.
+Soybeans were the mirror image. The USDA raised exports by 20 million bushels to 1.740 billion and
+cut the domestic crush by the same amount, to 2.760 billion, leaving ending stocks at
+300 million bushels, against 298 million expected, and the season-average price at $12.10, up from
+$10.50 in 2025/26. A harvest of 4.574 billion bushels, 7% more than last season, would normally
+weigh on the price. It has not, because the buyer is back. Exports in 2025/26 had fallen to 1.515 billion
+bushels when China bought nothing from the US harvest; the new forecast is 15% higher. Soybeans
+closed at 1,264¾ cents on 11 December, up 22.7% this year, and the ratio of soybean to corn prices,
+which guides what US farmers plant in the spring, stands at 2.85, near the top of its 2026 range. That
+ratio argues for more soybean acres in 2027.
+
+stocks/use
+11.5%
+
+crush −20m bu
+exports +20m
+
+Exhibit A. The December WASDE: US balance sheets for 2026/27 and the world wheat stock
+
+Item
+
+2025/26
+
+Nov forecast
+
+Dec forecast
+
+Corn exports (m bu)
+
+3,429
+
+3,275
+
+3,175
+
+Corn ending stocks (m bu)
+
+2,095
+
+1,758
+
+1,858
+
+Soybean exports (m bu)
+
+1,515
+
+1,720
+
+1,740
+
+315
+
+300
+
+300
+
+Wheat production (m bu)
+
+1,989
+
+1,534
+
+1,534
+
+Wheat ending stocks (m bu)
+
+920
+
+743
+
+748
+
+747
+
++5
+
+282.85
+
+280.82
+
+282.94
+
+281.5
+
++2.12
+
+Soybean ending stocks (m bu)
+
+World wheat ending stocks (mmt)
+
+Trade guess
+
+Change
+−100
+
+1,785
+
++100
++20
+
+298
+
+0
+0
+
+Sources: USDA, World Agricultural Supply and Demand Estimates, WASDE-678, 10 December 2026 (tables for US wheat, corn and
+soybeans and world wheat); trade guesses are the averages of analyst surveys as reported by DTN (corn, soybeans, US wheat) and Dow
+Jones (world wheat) before the release. Marketing years begin in June for wheat and September for corn and soybeans.
+
+1.5 Wheat: The War Premium Unwinds
+HRW crop
+466m bu, −42%
+
+Russian stocks
+21.1 mmt
+
+A small US crop, a stuck Russian one
+
+Wheat had the most dramatic year of the three. The US crop is 1.534 billion bushels, 23% less than in
+2025, on 42.5 million planted acres and a yield of 48.1 bushels, with hard red winter wheat, the Kansas
+class, down 42% to 466 million after a drought that sent Kansas City futures limit-up on the USDA’s
+first estimate in May. Then the Black Sea turned violent. Drone strikes on Russian export terminals and
+Ukrainian ports in August pushed Chicago wheat up about 16% in the month, its strongest since
+February 2022, to a three-year high of 767 cents on 28 August. The premium has since come out: the
+front month closed at 560 cents on Friday after a 3.5% gain on the day, for which we found no specific
+news, and stands 10.5% above its level at the end of 2025.
+The December balance sheet shows why. World wheat ending stocks for 2026/27 rose to
+282.94 million tonnes, above the 281.5 million analysts expected and slightly above last season’s
+282.85, as the USDA raised its estimates of the Argentine crop to 24.0 million tonnes and the Canadian
+crop to 37.3 million. The war has not destroyed grain; it has trapped it. The USDA cut Russian exports
+to 38.0 million tonnes, from 39.0 million in November and 48.0 million in 2025/26, and Ukraine’s to
+10.5 million, and Russian ending stocks now stand at 21.1 million tonnes, almost double last season’s
+12.0 million. Grain that cannot leave the Black Sea is still grain, and its weight has returned to the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FOOD AND FARM COMMODITIES
+
+2 OF 6
+
+Aug: +16%,
+best month
+since Feb 2022
+Russia exports
+38.0 mmt
+(48.0 in
+2025/26)
+
+price as importers have found it elsewhere. The risk runs the other way too: a fresh strike on
+Novorossiysk would bring the August premium back in a day.
+Exhibit 2. The cost squeeze on farmers: US nitrogen fertiliser prices against world wheat, maize and soybean prices,
+monthly (January 2025 = 100)
+Nitrogen fertiliser PPI
+
+Soybeans
+
+Wheat
+
+Maize
+
+nitrogen PPI
+peak May 2026
+
+Gulf war: Hormuz shut
+
+160
+150
+140
+
+133
+
+130
+
+maize: 101
+in October
+
+121
+
+120
+
+114
+
+110
+
+101
+
+100
+90
+80
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: FRED (BLS producer price index for nitrogenous fertilizer manufacturing, PCU325311325311; IMF Primary Commodity Prices
+for wheat, maize and soybeans, PWHEAMTUSDM, PMAIZMTUSDM, PSOYBUSDM), January 2025 to October 2026. Andra Markets
+arithmetic.
+
+2.0 Fertiliser: The Bill the War Left
+NOLA urea
+$782 peak
+
+Mosaic
+−14.2% in 2026
+
+Down from the peak, not from last year
+
+The Gulf war that began on 28 February hit farmers first through fertiliser. The Gulf is one of the
+world’s largest exporters of urea and ammonia, made from natural gas, and with the Strait of Hormuz
+closed, the price of urea barges at New Orleans rose to $782 in April before collapsing to about $350 a
+tonne by 22 June, after the ceasefire and the return of Chinese exports. The shelf price has not followed
+the barge. The producer price index for nitrogen fertiliser peaked in May and stood in October 17%
+below that peak, but still 18% higher than a year earlier and a third above January 2025. DTN’s survey
+of US retail dealers put urea at $655 a ton in the last week of November, 12% more than a year before.
+Exhibit 2 shows the squeeze: since January 2025, nitrogen has risen by 33% while maize has gone
+nowhere and wheat has risen 14%, which is why the USDA’s wheat acreage is falling and farm
+incomes outside soybeans are under pressure.
+Equity investors have treated the war as a windfall for nitrogen producers and nothing more. CF
+Industries, the largest US maker of ammonia, closed at $107.03 on 11 December, up 38.4% this year
+although 23% below its 2 September high of $139.27, after a 7.4% fall on Friday for which we found
+no company announcement. Nutrien, which sells potash and nitrogen and runs a large retail network, is
+up 4.3%, and Mosaic, a phosphate and potash producer that gained little from the nitrogen squeeze, is
+down 14.2%. The grain traders sit between farmers and food companies: Archer-Daniels-Midland is up
+7.6% and Bunge down 1.4%. The market is pricing nitrogen as a war trade that is fading, not as a
+lasting change in what it costs to grow a bushel of corn.
+Exhibit 3. Farm and food futures in 2026: change from 31 December 2025 to 11 December 2026 (%)
+
+softs fall,
+oilseeds rise
+
+Arabica coffee
+Cocoa
+
+−22.7%
+−15.1%
++1.0%
+
+Corn
+
++10.5%
+
+Chicago wheat
+Soybean meal
+
++16.3%
+
+Raw sugar
+
++16.8%
+
+Kansas City wheat
+
++17.7%
+
+Soybean oil
+
++18.0%
++22.7%
+
+Soybeans
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Source: Yahoo Finance, continuous front-month futures on CBOT (wheat, corn, soybeans, soybean oil and meal), KCBT (Kansas City
+hard red winter wheat) and ICE US (raw sugar No. 11, arabica coffee, cocoa); 11 December values are last trades at each exchange’s
+close. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FOOD AND FARM COMMODITIES
+
+3 OF 6
+
+retail urea
+$655/ton, +12%
+
+CF: −7.4%
+on 11 Dec
+
+2.5 Soybeans and China
+~22m t bought
+~88% of pledge
+
+A promise that is mostly kept
+
+The soybean rally rests on one buyer. Under the truce of last year China committed to buy at least 25
+million tonnes of US soybeans in each of 2026, 2027 and 2028 (Andra Markets 2026-74), and by S&P
+Global’s tally of 3 December it had bought about 22 million tonnes, some 88% of the 2026 pledge,
+including about a million tonnes in a single week for shipment between December and February. US
+exports to China had reached about 10.3 million tonnes by mid-November, against none a year earlier.
+Brazil is still the larger supplier: the USDA expects it to harvest 186 million tonnes this season and
+export 118 million, against 47.4 million from the US, and it supplied 72.1% of China’s imports through
+July. China is buying US soybeans because it promised to, not because they are cheaper, and that
+makes the trade political.
+Politics is the risk. On 25 November the US Trade Representative proposed new Section 301 tariffs on
+China and thirteen other economies (Andra Markets 2026-144), and in a Platts survey 40% of market
+participants thought China could slow its purchases in response. The truce itself was extended
+politically to 10 January, though its legal texts lapsed in November. Soybean oil adds a second,
+domestic leg: it is up 18.0% this year on biofuel demand, though 28% below its 1 June high, and meal
+is up 16.3%. A soybean price that depends on a pledge and a biofuel mandate is a price that can fall
+quickly; we would not chase it above 1,300 cents.
+
+Brazil 186 mmt
+exports 118
+
+Section 301:
+hearings from
+25 January
+
+Exhibit 4. The softs in 2026: arabica coffee, cocoa and raw sugar futures (front month, 31 December 2025 = 100)
+SUGAR (R1) 117
+
+COCOA (R1) 85
+
+cocoa ×2.4
+Feb to Aug
+
+ARABICA (R1) 77
+140
+120
+117
+100
+85
+80
+77
+
+arabica
+−29% from
+24 Aug
+
+60
+
+cocoa’s February low
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, ICE US, 31DEC2025-11DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes of ICE US front-month futures (KC=F, CC=F, SB=F), 31 December 2025 to 11 December 2026.
+Cocoa’s low of $2,798 a tonne was on 27 February and its high of $6,650 on 31 August.
+
+3.0 Coffee, Cocoa and Sugar
+Brazil crop
+72.5m bags
+
+FAO sugar
+−9.7% in Nov
+
+Three softs, three directions
+
+Coffee is the clearest case of supply arriving. Arabica futures closed at 269.5 cents a pound on 11
+December, down 22.7% this year, 29% below their 24 August high and a third below their level a year
+ago, as the USDA’s office in Brasília forecast a record Brazilian crop of 72.5 million bags for 2026/27.
+Cocoa has had two years in one. It fell to $2,798 a tonne on 27 February, more than two-thirds below
+its 2024-25 peaks, then rose 2.4 times to $6,650 by 31 August as dry weather threatened West African
+crops. It closed at $5,151 on Friday, down 15.1% for the year. The fundamentals are split: Ivory Coast
+port arrivals were 47% lower than a year earlier by 22 November, according to Barchart, while ICEcertified stocks reached 3.99 million bags on 8 December, a two-and-a-half-year high.
+Cocoa and coffee face a regulatory date as well. The EU deforestation regulation, postponed twice,
+applies to large operators from 30 December, and the Commission’s review in May left that date
+unchanged; cocoa, coffee and soya imported into the EU must then be shown not to come from
+recently cleared land. Sugar went the other way from the other two. Raw sugar is up 16.8% this year at
+17.53 cents a pound, but well below its 15 October high of 21.13 cents, and the FAO sugar index fell
+9.7% in November after four monthly rises, on prospects of larger Indian exports and a weak Brazilian
+real. For a chocolate maker or a roaster, 2026 has been a year of relief; for a baker, a year of higher
+wheat and sugar.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FOOD AND FARM COMMODITIES
+
+4 OF 6
+
+a year ago:
+405.45¢
+EUDR from
+30 Dec 2026
+
+3.5 From the Field to the Shelf
+food +0.5% m/m
+in Nov
+
+Why groceries rise as grain falls
+
+The November consumer price index, published on 10 December, showed the food index up 0.5% in
+the month for a second month and 3.4% on the year. Food at home rose 0.6% in November and 3.1%
+on the year, the fastest annual rate since mid-2023 and up from 1.8% in September; the Bureau of
+Labor Statistics could not publish annual rates for October because October 2025 prices were never
+collected during the government shutdown. Food away from home rose 3.9%, driven by wages more
+than by ingredients. The big swing items are falling: eggs averaged $2.30 a dozen, 19.6% less than a
+year earlier. What is rising is the processed middle of the basket, where packaging, transport, energy
+and labour are most of the cost and where this year’s diesel and fertiliser shocks are still passing
+through (Andra Markets 2026-140).
+Exhibit 5. US consumer prices for food: total, food at home and food away from home, change on a year earlier (%)
+Food away from home
+
+All food
+
+Food at home
+
+5.0
+4.0
+
+3.9
+
+3.0
+
+3.4
+3.1
+
+eggs −19.6% y/y
+$2.30 a dozen
+
+home +3.1%
+away +3.9%
+
+2.0
+1.0
+
+groceries turn up in November
+
+0.0
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: FRED (BLS CPI-U, seasonally adjusted: CPIUFDSL, CUSR0000SAF11, CUSR0000SEFV), January 2024 to November 2026.
+October 2026 is blank because the BLS collected no October 2025 prices. Andra Markets arithmetic.
+
+FAO cereals
+113.6, −2.8%
+
+The world picture is calmer. The FAO Food Price Index averaged 132.0 in November, 1.3% below a
+revised 133.7 in October and its third monthly decline, though still 5.4% above a year earlier and
+17.6% below its peak of March 2022. Cereals fell 2.8% on the month, vegetable oils 0.5% and sugar
+9.7%, while meat was flat and dairy rose 1.4%. The lag is the key to the outlook. Farm commodities
+are a small share of what a shopper pays for most foods, and they pass through over six to twelve
+months. This autumn’s falls in wheat, corn, coffee and cocoa are a disinflationary force for the second
+half of 2027, while the fertiliser and energy costs of the spring are still working through. That is not
+what the Fed, which raised rates on 9 December (Andra Markets 2026-154), needs to hear this winter.
+
+4.0 What Comes Next
+
+Russia: 21.1
+mmt trapped
+
+Weather, Washington and Beijing
+
+The next three months turn on the South American harvest and on politics. Brazil begins cutting a
+soybean crop the USDA puts at a record 186 million tonnes in January, and a crop of that size would
+test the soybean price as soon as Chinese buyers can switch to it. For wheat, the Black Sea matters
+more than the US balance sheet: the trapped Russian stocks argue for lower prices, and any new strike
+on the export ports would argue the other way. For the softs, the EU deforestation date and West
+African weather during the main harvest are the swing factors, and for fertiliser, spring demand and the
+Gulf. The calendar below sets out the dates we are watching.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+17.6% below
+March 2022
+
+FOOD AND FARM COMMODITIES
+
+5 OF 6
+
+Brazil soy
+harvest from Jan
+
+Exhibit B. The calendar for food and farm markets
+
+Date
+
+Event
+
+Why it matters
+
+Thursdays
+
+USDA weekly export sales
+
+pace of Chinese soybean buying
+
+30 Dec
+
+EU deforestation regulation applies to large operators
+
+cocoa, coffee and soya sourcing
+
+10 Jan 2027
+
+US-China truce, political extension ends
+
+the 25 Mt soybean pledge for 2027
+
+13 Jan 2027
+
+US CPI for December
+
+food at home at 3.1% y/y
+
+January
+2027
+
+USDA WASDE and final 2026 crop estimates (date to be
+set)
+
+corn stocks at 1.858bn bu
+
+25 Jan 2027
+
+Section 301 hearings begin
+
+China’s response, soybean
+purchases
+
+Sources: USDA; European Commission (Regulation 2025/2650 and the May 2026 review); Andra Markets 2026-74 and 2026-144; BLS
+release calendar for 2027. The January 2027 WASDE date had not been published when this report went to press.
+
+5.0 Our Reading
+
+favour: lower
+wheat, coffee
+
+Relief is coming, slowly
+
+The farm markets have already priced the end of this year’s supply shocks; the supermarket has not.
+Corn is back where it started, wheat has lost its war premium and coffee and cocoa are falling on better
+crops, while the soybean complex is held up by a political buyer and a biofuel mandate. We expect
+grain and the softs to stay heavy into the spring, with wheat capped by trapped Russian stocks and
+coffee by Brazil’s record crop, and soybeans to be the most vulnerable of the rallies if China slows its
+purchases after January. US food inflation is likely to stay near 3% through the first half of 2027 before
+the fall in farm prices reaches the shelf. For investors that argues against nitrogen producers after their
+war rally and for patience with the food companies whose costs are about to ease. The risk to this view
+is a new strike on Black Sea ports or a return of Gulf shipping risk, either of which would lift wheat
+and fertiliser together.
+
+reading: grain and softs have priced the end of the shocks; grocery
+inflation near 3% into mid-2027. soybeans most exposed, nitrogen past
+its peak
+Methodology and Source Notes
+Method. This report is based on the USDA’s World Agricultural Supply and Demand Estimates of 10 December 2026 (WASDE-678,
+read in its text tables for US wheat, corn, soybeans and sugar and for world wheat and soybeans), analyst surveys before the release as
+reported by DTN and Dow Jones, the FAO Food Price Index release of 4 December as reported by FAO and Reuters, the BLS
+consumer price index for November via FRED, the BLS producer price index for nitrogen fertiliser and IMF commodity prices via
+FRED, DTN’s retail fertiliser survey for the last week of November, FertilizerDaily for New Orleans urea barge prices, S&P Global
+for Chinese soybean purchases, Barchart for Ivory Coast arrivals and ICE cocoa stocks, Trading Economics for sugar and coffee news,
+and the European Commission and Hogan Lovells for the EU deforestation regulation. Futures and share prices are Yahoo Finance
+daily closes; continuous front-month series roll between contracts. The USDA Brasília coffee forecast and the Platts survey are as
+reported and not independently checked. Calculations marked Andra Markets arithmetic use rounded figures. Data as of 11 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. USDA (WASDE-678); FAO; US Bureau of Labor Statistics; FRED (BLS, IMF); DTN; Dow Jones;
+FertilizerDaily; S&P Global Commodity Insights; Barchart; Trading Economics; European Commission; Hogan Lovells; Yahoo
+Finance; Andra Markets 2026-74, 2026-140, 2026-144 and 2026-154.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FOOD AND FARM COMMODITIES
+
+6 OF 6
+
+watch: China,
+Black Sea

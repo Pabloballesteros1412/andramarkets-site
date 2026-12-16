@@ -1,0 +1,587 @@
+A ndra M arkets · G lobal M arkets R esearch
+Crypto · Bitcoin
+
+Thematic Research
+
+Report No. 2026-120 · Saturday, 14 November 2026
+
+T hematic R esearch · D igital A ssets
+
+Bitcoin Below $67,000: ETF
+Outflows, a Hawkish Fed and
+Strategy’s Index Exit
+Bitcoin fell below $67,000 on Saturday, its lowest since August, down about 12% this week
+and 47% below its October 2025 peak, even as US stocks had their best week since August.
+US spot bitcoin ETFs saw outflows on every day of the week, $1.47 billion of leveraged
+positions were liquidated in 24 hours and MSCI will remove Strategy, the largest corporate
+holder, from its indexes on 30 November. This report explains the drivers, from Fed hike
+expectations and a strong dollar to ETF flows and Strategy’s funding model, the risks and
+the scenarios.
+Global Markets Research · Digital Assets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Bitcoin traded around $66,700 on Saturday morning, after a low near $66,456,
+its lowest level since 19 August, and is down about 12% this week, more than 20% since late October
+and on course for a sixth consecutive weekly loss. US spot bitcoin ETFs recorded net outflows on all
+five trading days, $1.07 billion in total, and $1.91 billion over seven sessions since 5 November,
+according to SoSoValue; Coinbase counts a record $3 billion of outflows since 30 October. Coinbase
+Institutional argues that changing Fed expectations, not the Binance hack, explain the drop: markets
+now price about 64 basis points of hikes over 12 months, up from 37 earlier in November, and the
+dollar index has risen to 103.4, its highest since April 2025. MSCI’s decision to remove Strategy,
+which holds 850,364 bitcoin at an average cost of $75,456, from its indexes on 30 November adds
+pressure on the largest corporate buyer. The Crypto Fear and Greed index stands at 13, extreme fear.
+Bitcoin is trading like a high-beta rate-sensitive asset, not a hedge.
+
+sixth weekly
+loss
+
+B itcoin , 14 N ov
+
+ETF flows , week
+
+F ear and G reed
+
+S trategy MSCI exit
+
+~$66.7k
+
+−$1.07B
+
+13
+
+30 Nov
+
+−12% week; −47% from
+peak
+
+7 straight outflow days
+
+extreme fear
+
+850,364 BTC
+
+decoupled
+from stocks
+
+Exhibit 1. Bitcoin since June ($)
+Bitcoin ($; daily close, 14 Nov intraday)
+$125k
+
+lowest since August
+
+$115k
+$105k
+
+since June
+
+$95k
+$85k
+$75k
+$66.7k
+
+$65k
+$55k
+Jun
+
+Aug
+
+Oct
+
+14 Nov
+
+Sources: Bitstamp daily closes to 11 November; The Crypto Desk (Binance API) for 14 November intraday.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $67K
+
+1 OF 7
+
+1.0 Executive Summary
+
+Eight points
+
+1. Lowest since August. Bitcoin is near $66,700, down 12% this week and 47% from its October 2025
+record of about $126,000. It entered November at $78,050 after a 7.3% October fall.
+
+2. flows
+
+2. Institutions are leaving. Seven consecutive days of ETF outflows totalling about $1.9 billion; 2026
+net flows into the funds have turned negative, according to CoinDesk.
+3. The Fed and the dollar. Hot inflation lifted expected hikes to about 64 basis points over a year and
+the dollar to its highest since April 2025; higher real yields hurt non-yielding assets.
+
+4. leverage
+
+8. Our reading. The drawdown so far is shallower than in 2018 or 2022, but the drivers, a hawkish
+Fed and institutional outflows, are the same ones that deepened those bear markets. Stabilisation likely
+requires a turn in ETF flows or in rate expectations.
+
+2.0 How Far It Has Fallen
+
+−47%
+
+5. Strategy
+
+6. Decoupled from stocks. The S&P 500 rose 2.5% this week while bitcoin fell 12%: crypto has
+tracked rates and the most speculative parts of tech, not the broad market.
+7. Altcoins worse. Ether is near $1,890, Solana near $75 and total crypto market value about $2.31
+trillion.
+
+8. reading
+
+3. Fed
+
+4. Forced selling. $1.47 billion of positions were liquidated in 24 hours, $1.31 billion of them bullish
+bets, according to CoinGlass.
+5. Strategy under pressure. MSCI’s removal could force $1.6 billion to $2.8 billion of passive selling
+of its shares; its mNAV premium has fallen to about 1.08 from 3.4, and its bitcoin is now worth less
+than it paid.
+
+6. decoupling
+
+1. price
+
+Peak, month and week
+
+Bitcoin reached a record of about $126,000 in October 2025. It ended October 2026 down 7.3% for the
+month, began November at $78,050 and has since fallen more than 15%. On 5 November, the day of
+the AI sell-off, it dropped from $78,767 to $75,986 within an hour, according to CryptoTicker; on
+Thursday 12 November, as Nvidia’s chief executive resigned and MSCI’s decision on Strategy landed,
+it fell below $72,000; on Friday it broke $70,000 and on Saturday $67,000, its lowest since 19 August.
+In euros it fell to about €60,600. Analysts cite support near $65,000 to $65,800, and some, including
+Peter Schiff, warn of $50,000.
+Exhibit 2. Bitcoin : peak , start of November and now ($ thousand )
+
+−47% from the peak
+
+Bitcoin ($ thousand)
+$140.0k
+
+$126.0k
+$120.0k
+$100.0k
+
+$78.0k
+
+$80.0k
+
+$66.7k
+
+$60.0k
+$40.0k
+$20.0k
+$0.0k
+
+Oct 2025 peak
+
+1 Nov 2026
+
+14 Nov 2026
+
+Sources: Andra Markets 2026-84 (October 2025 peak ~ $126k); Blockchain.News ($78,050 on 1 Nov); The Crypto Desk (14 Nov).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $67K
+
+2 OF 7
+
+7. altcoins
+
+Exhibit 3. Bitcoin drawdowns in past cycles (%, approximate )
+Bitcoin peak-to-trough decline (%, approximate)
+0%
+
+-20%
+
+-40%
+
+smaller, so far
+
+-60%
+
+-80%
+
+-47%
+
+-77%
+-84%
+
+-100%
+
+2017-18
+
+2021-22
+
+2025-26 (so far)
+
+Sources: widely reported cycle peaks and troughs (2017-18, 2021-22); current from the October 2025 peak. Approximate.
+
+3.0 The ETF Exodus
+
+Institutions on the way out
+
+Spot bitcoin ETFs, launched in January 2024, became the main channel for institutional demand. They
+are now a channel for selling. SoSoValue data show $185.45 million of net outflows on Friday and
+$1.91 billion over seven sessions since 5 November, with BlackRock’s IBIT recording outflows every
+day this week; CryptoTicker counts $1.71 billion over the same period on a slightly different basis, and
+Coinbase a record $3 billion since 30 October. CoinDesk reported that 2026 flows into the funds had
+turned to a net outflow of $1.56 billion. The funds still hold $86.2 billion of assets, with $54.6 billion
+of cumulative net inflows since launch, so the investor base remains large. ETF flows have become the
+best real-time gauge of professional demand, and they point down.
+Exhibit 4. US spot bitcoin ETF net flows ($ billion )
+US spot bitcoin ETF net flows ($ billion)
+
+-0.50B
+
+-0.19B
+
+-1.06B
+-1.50B
+
+seven
+straight outflow days
+-1.91B
+-2.50B
+
+-3.00B
+-3.50B
+
+Friday 13 Nov
+
+This week (5 days)
+
+Seven sessions since 5 Nov Since 30 Oct (record run)
+
+Sources: SoSoValue via Investing.com and The Crypto Desk (Friday, week, seven sessions); Coinbase via Edaface (since 30 October).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $67K
+
+3 OF 7
+
+−$1.9B
+
+Exhibit 5. US spot bitcoin ETFs : cumulative inflows and assets ($ billion )
+US spot bitcoin ETFs ($ billion)
+$100.0B
+
+$86.2B
+$80.0B
+
+$60.0B
+
+$54.6B
+
+$40.0B
+
+$20.0B
+
+$0.0B
+
+Cumulative net inflows since launch
+
+Total net assets
+
+Source: SoSoValue via Investing.com.
+
+4.0 The Macro Squeeze
+
+64bp
+
+Rates, the dollar and leverage
+
+Coinbase Institutional argues in its weekly report that the decline has more to do with changing Fed
+expectations than with the $6.3 billion Binance hack of October (Andra Markets 2026-72 and 202678). After a hot October CPI and Fed talk of a 50 basis point hike (Andra Markets 2026-111), markets
+price about 64 basis points of hikes over the next 12 months, up from 37 earlier in the month. The
+dollar index rose to 103.4, its highest since April 2025, and the 10-year Treasury yield returned above
+5% (Andra Markets 2026-119). Higher real yields raise the opportunity cost of holding an asset that
+pays no income. Leverage amplified the move: CoinGlass recorded $1.47 billion of liquidations in 24
+hours, mostly long positions, and thin order books meant modest selling produced large price moves.
+Exhibit 6. The macro squeeze
+Fed hikes priced over 12 months (bp)
+
+the macro squeeze
+
+Dollar index
+
+120
+
+103.4
+100
+80
+
+64
+60
+40
+
+37
+
+20
+
+Early November
+
+Now
+
+Source: Coinbase Institutional via Edaface (hikes priced; dollar index 103.4).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $67K
+
+4 OF 7
+
+Exhibit 7. Crypto liquidations in 24 hours ($ billion )
+Crypto liquidations, 24 hours to 14 Nov ($ billion)
+$2.00B
+
+$1.50B
+
+$1.47B
+$1.31B
+
+$1.00B
+
+$0.68B
+$0.50B
+
+$0.00B
+
+Total liquidations
+
+Long positions
+
+Bitcoin only
+
+Source: CoinGlass via Investing.com.
+
+5.0 Strategy and the MSCI Exit
+
+The largest corporate buyer under pressure
+
+Strategy, formerly MicroStrategy, holds 850,364 bitcoin bought for $64.16 billion, an average of
+$75,456 per coin, so at about $66,700 its holdings are worth less than their cost. MSCI decided on 11
+November to delete it from the MSCI USA, World and ACWI indexes at the close on 30 November
+under a new rule for non-operating companies. Strategy estimates that tracking funds hold about 13
+million shares, 3.1% of its stock, worth about $1.6 billion; JPMorgan has estimated $2.8 billion of
+selling, and $8.8 billion if other index providers follow. The removal does not oblige Strategy to sell
+bitcoin. The bigger issue is its funding model: Strategy buys bitcoin mainly by issuing shares at a
+premium to the value of its holdings, a multiple called mNAV, which has fallen to about 1.08 from 3.4
+in November 2024. In the week to 8 November it raised $283.8 million but spent only $81.9 million on
+bitcoin and $188.3 million buying back preferred stock, according to AskTraders. A shrinking
+premium means less new money for bitcoin, removing one of the market’s largest buyers.
+Exhibit 8. Strategy : average cost vs bitcoin price ($ per coin )
+
+holdings now below cost
+
+$ per bitcoin
+$90,000
+$75,000
+
+$75,456
+$66,700
+
+$60,000
+$45,000
+$30,000
+$15,000
+$0
+
+Strategy average cost
+
+Bitcoin, 14 Nov
+
+Sources: Coinpaprika and BeInCrypto (850,364 BTC at $75,456 average); The Crypto Desk (price).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $67K
+
+5 OF 7
+
+850,364 BTC
+
+Exhibit 9. Strategy m NAV (x )
+
+the premium engine stalls
+
+Strategy mNAV (market value / bitcoin holdings, x)
+4.00x
+
+3.40x
+3.00x
+
+2.00x
+
+1.08x
+1.00x
+
+0.00x
+
+Peak, Nov 2024
+
+Now
+
+Sources: AskTraders; Coinpaprika.
+
+Exhibit 10. Potential passive selling of Strategy shares ($ billion )
+
+shares, not bitcoin
+
+Potential passive selling of MSTR ($ billion)
+$10.00B
+
+$8.80B
+$8.00B
+
+$6.00B
+
+$4.00B
+
+$2.80B
+$1.57B
+
+$2.00B
+
+$0.00B
+
+Strategy’s own estimate
+
+JPMorgan estimate
+
+If other index providers follow (JPM)
+
+Sources: Strategy via PlayToEarn and KuCoin ($1.57-1.59B); JPMorgan via BeInCrypto ($2.8B; $8.8B if others follow).
+
+6.0 Bitcoin vs Stocks
+
++2.5% vs −12%
+
+A broken correlation?
+
+This week the S&P 500 rose 2.5% and the Dow reached a record while bitcoin fell 12%. Rather than a
+hedge against equity risk, bitcoin has behaved like the most rate-sensitive and speculative parts of the
+market, the same parts hit by the AI sell-off: it fell 5% on 5 November alongside chip stocks and kept
+falling as yields rose. Bitcoin.com News also pointed to turbulence in technology equities and AI
+valuation concerns among its pressures. For investors who held bitcoin as a diversifier, this autumn has
+been a reminder that its correlation with risk assets tends to rise in stress.
+
+7.0 What Could Turn It
+
+Catalysts and scenarios
+
+Exhibit A. Bearish threats and recovery catalysts
+
+Bearish
+
+Recovery
+
+continued ETF outflows
+
+ETF flows turn positive
+
+Fed hikes priced higher
+
+soft November CPI; Fed signals pause
+
+strong dollar, 5% yields
+
+dollar and yields retreat
+
+Strategy index selling to 30 Nov
+
+overhang ends after 30 Nov
+
+thin liquidity, leveraged selling
+
+leverage flushed; open interest lower
+
+AI and tech volatility
+
+risk appetite returns with Nvidia/Anthropic events
+
+Sources: Bitcoin.com News; Coinbase Institutional; 24/7 Wall St.; Andra Markets.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $67K
+
+6 OF 7
+
+Exhibit B. Andra Markets scenarios
+
+Scenario
+
+What happens
+
+Read
+
+Stabilisation
+
+flows turn after 30 Nov; rates steady
+
+range near $65-75k
+
+Grind lower
+
+outflows and hawkish Fed persist
+
+tests $60k; Strategy premium near 1x
+
+Capitulation
+
+large liquidations; Strategy funding stalls
+
+analysts’ $50k scenarios
+
+Andra Markets scenarios; no probabilities assigned.
+
+8.0 Investor FAQ
+
+Short answers
+
+Why is bitcoin falling when stocks rose? It is reacting more to higher expected interest rates, a
+stronger dollar and ETF outflows than to the broad equity market.
+
+Q2
+
+Q1
+
+Does Strategy have to sell bitcoin? No. MSCI’s decision forces index funds to sell Strategy shares,
+not bitcoin. It does make raising new money harder.
+Is this a bear market? A 47% fall from the peak meets most definitions. Past cycles fell further, but
+history is not a forecast. These answers are educational, not recommendations.
+Crypto-asset risk warning. Crypto-assets are highly volatile, largely unregulated outside specific frameworks such as MiCA in the
+EU, and can lose all their value. Exchange failures and hacks can result in total loss of funds. Nothing in this report is a
+recommendation to buy, sell or hold any crypto-asset or to use any trading venue.
+
+reading: bitcoin is trading as a rate-sensitive risk asset. ETF outflows, a
+hawkish Fed and Strategy’s index exit are the pressure points; a turn in
+flows is the first sign to watch
+Methodology and Source Notes
+Method. This report uses market data and reporting from The Crypto Desk, Investing.com (SoSoValue, CoinGlass), CryptoTicker,
+Bitcoin.com News, Blockchain.News (CoinDesk), Edaface (Coinbase Institutional), AskTraders, Coinpaprika, BeInCrypto, KuCoin,
+PlayToEarn, 24/7 Wall St. and Altcoin Buzz, plus Bitstamp price data and earlier Andra Markets reports, as of 14 November 2026. Not
+a recommendation on any crypto-asset or security. Handwritten notes and highlights are informal commentary by the desk. This note
+is analysis, not investment advice.
+Principal sources. SoSoValue; CoinGlass; Coinbase Institutional; CoinDesk; The Crypto Desk; Investing.com; CryptoTicker;
+Bitcoin.com News; Blockchain.News; Edaface; AskTraders; Coinpaprika; BeInCrypto; KuCoin; PlayToEarn; 24/7 Wall St.; Altcoin
+Buzz; Bitstamp; Andra Markets 2026-72, 2026-78, 2026-84, 2026-111 and 2026-119.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $67K
+
+7 OF 7
+
+Q3

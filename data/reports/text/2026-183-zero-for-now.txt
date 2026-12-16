@@ -1,0 +1,829 @@
+Andra Markets · Global Markets Research
+FX · Swiss National Bank
+
+Thematic Research
+Report No. 2026-183 · Friday, 11 December 2026
+
+Analysis · SNB Assessment, 10 December
+
+Zero, for Now: The SNB Holds
+as Swiss Inflation Climbs and
+the Franc Lets Go
+The Swiss National Bank left its policy rate at zero on Thursday for a sixth quarterly
+meeting, but for the first time this year it spoke of ‘initial signs of broader inflation
+dynamics’. Swiss inflation has risen from 0.1% in February to 1.4% in November, the franc
+that the SNB was selling in March to hold down is at a 20-month low against the dollar,
+and every other major central bank is raising rates. This report reads the decision, the
+franc and the case for a first hike in 2027.
+Global Markets Research · FX Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The SNB held its policy rate at 0% on 10 December and kept the line it adopted
+Feb 0.1% →
+Nov 1.4%
+
+in September that it is ‘willing to be active in the foreign exchange market as necessary’. What
+changed was the tone on prices. Inflation reached 1.4% in November, above the 1.2% the SNB had
+pencilled in for the fourth quarter, and its new conditional forecast rises to 0.9% for both 2027 and
+2028. Chairman Martin Schlegel said the bank is ‘closely monitoring’ second-round effects and ‘will
+not hesitate to adjust’. The franc has turned from the problem into part of the answer: after a decade
+high against the euro in March, which drew CHF 3.9bn of interventions, it is flat against the euro this
+year and down 8.9% against the dollar, and the real trade-weighted franc is 3.5% weaker than in
+December. With the Fed, the ECB, the Bank of England and the Bank of Japan all hiking, Switzerland
+now runs the lowest policy rate of the major economies, and one of the most negative real rates.
+SNB policy rate
+
+Swiss CPI, November
+
+USD/CHF, 10 Dec
+
+EUR/CHF, 11 Dec
+
+0%
+
++1.4%
+
+0.8650
+
+0.9304
+
+unchanged since June 2025
+
+February: +0.1%; core
++0.6%
+
+highest since April 2025
+
+−0.1% in 2026; low 0.9016
+in March
+
+6th hold
+at zero
+
+real rate
+≈ −1.4%
+
+Exhibit 1. Francs per euro and per dollar since January 2025, New York close (CHF; %)
+EUR/CHF (R1) 0.93
+
+USD/CHF (R1) 0.86
+
+Dec: 20-month low vs dollar
+
+a rising line
+= weaker franc
+
+1.00
+0.93
+
+0.90
+0.86
+
+0.80
+
+March: franc’s decade high vs euro, SNB buys
+USD/CHF, change since 31 Dec 2025 (%)
+10
+
+USD/CHF
++8.9% in 2026
+
+0
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, HOURLY, NY CLOSE, 01JAN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance hourly data, last bar before 5 p.m. New York time, 1 January 2025 to 11 December 2026. A higher line means a
+weaker franc. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ZERO, FOR NOW
+
+1 OF 6
+
+1.0 The Decision
+‘initial signs’:
+new this quarter
+
+core 0.6%,
+14-month high
+
+A hold, and a new sentence on prices
+
+The assessment published at 9:30 a.m. in Bern kept everything that matters for markets where it was.
+The policy rate stays at zero, where it has been since the cut of June 2025; sight deposits above each
+bank’s threshold still earn a quarter point less; and the bank repeats that it is ‘also willing to be active
+in the foreign exchange market as necessary to ensure appropriate monetary conditions’. The new
+material is in the description of prices. Inflation ‘has risen noticeably’, from 0.8% in August to 1.4% in
+November, driven by oil products, tourism, food, clothing and consumer electronics, and ‘we are
+seeing initial signs of broader inflation dynamics’. The bank qualifies that at once: ‘medium-term
+inflationary pressure has increased only slightly so far’, and monetary conditions, meaning the level of
+rates and the trade-weighted franc, ‘have hardly changed’ since September.
+The conditional forecast, which assumes the rate stays at zero, carries the message. It puts inflation at
+0.7% for 2026, unchanged, and at 0.9% for 2027 and 2028, a tenth higher than in September and four
+tenths above the path the bank drew in March. That is still inside the 0-2% range the SNB equates with
+price stability, and underlying inflation is only 0.6%, though that is its highest in 14 months,
+Bloomberg noted on 9 December. The growth forecast is 1.7% for 2026 and about 1.5% for 2027.
+Third-quarter GDP rose just 0.2% after an ‘exceptionally strong’ second quarter, but the SNB put the
+slowdown down to ‘strong fluctuations in the chemicals/pharmaceuticals industry and wholesale trade’
+and called growth in manufacturing excluding pharmaceuticals and in construction ‘solid’.
+
+0.25 pt discount
+above threshold
+
+2026: 0.7%
+2027-28: 0.9%
+
+Exhibit A. The SNB in 2026, assessment by assessment
+
+Assessment
+
+Rate
+
+Language on the franc
+
+CPI at the time
+
+Forecast 2026 / 27 / 28
+
+19 Mar
+
+0%
+
+willingness to intervene ‘has increased’
+
+0.1% (Feb)
+
+0.5 / 0.5 / 0.6
+
+18 Jun
+
+0%
+
+‘an increased willingness to intervene’
+
+0.6% (May)
+
+0.6 / 0.6 / 0.7
+
+24 Sep
+
+0%
+
+‘willing to be active… as necessary’
+
+0.8% (Aug)
+
+0.7 / 0.8 / 0.8
+
+10 Dec
+
+0%
+
+unchanged from September
+
+1.4% (Nov)
+
+0.7 / 0.9 / 0.9
+
+18 Mar 2027
+
+next assessment
+
+Sources: SNB monetary policy assessments of 19 March, 18 June, 24 September and 10 December 2026. The forecast is the SNB’s
+conditional inflation forecast (annual averages, %), assuming a policy rate of 0% over the horizon.
+
+1.5 The Press Conference
+
+no hike to
+‘reload’
+
+‘The interpretation… is up to you’
+
+Schlegel spent the press conference declining to pre-commit. A minority of local economists had
+argued for a hike now, partly to rebuild room to cut later, and he rejected the logic: ‘Simply adjusting
+them just so you can adjust them again later in the opposite direction makes little sense from a
+monetary policy perspective’, he said, according to Bloomberg. Asked whether a weaker franc gives
+the bank a window to sell some of its foreign currency, he would say only that ‘the statement actually
+did not change… the interpretation of our statement, this is actually up to you’. Vice Chairman Antoine
+Martin had told markets in the run-up that he was watching for second-round effects, and Petra
+Tschudin, the third member of the board, described growth momentum as ‘currently solid’, with the
+main risk coming from ‘developments in the global economy’ and exchange rates ‘a source of
+uncertainty’. Schlegel insisted the economy is not overheating.
+Economists read the message as a hike deferred rather than ruled out. Before the meeting most
+expected the first increase next June, Bloomberg reported; Karsten Junius of Bank J. Safra Sarasin now
+expects moves in March and June, arguing that a zero rate while the ECB hikes ‘will widen the
+interest-rate differential’ and that ‘the SNB could counter any pressure on the franc by selling some of
+its FX reserves’. Bloomberg Economics took the other side: Jean Dalbard expects the bank ‘to remain
+cautious about the timing of its first hike’, citing ‘modest domestic price pressures and risks of
+renewed franc appreciation amid political uncertainty in Europe’. The most quoted line of the week
+came before the decision, from GianLuigi Mandruzzato of EFG: an extraterrestrial arriving in
+Switzerland would be ‘astonished to find the SNB’s policy rate still at zero’.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ZERO, FOR NOW
+
+2 OF 6
+
+Schlegel: not
+overheating
+June 2027 was
+the consensus
+
+2.0 The Inflation Turn
+
+From zero to the upper half of the range
+
+Exhibit 2. Swiss consumer prices, change from a year earlier, January 2024 to November 2026 (%)
+
+above the SNB’s
+Q4 path (1.2%)
+
+Swiss CPI, y/y
+2.0%
+
+top of SNB range
+
+1.5%
+
+the 2025 slide to zero
+
+1.0%
+
+−0.1% in
+May 2025
+
+war premium in oil
+
+1.4%
+
+0.5%
+
+0.0%
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: Federal Statistical Office via SNB data portal (cube plkopr), monthly to October 2026; FSO release of 2 December 2026 for
+November. Dashed lines mark the SNB’s 0-2% range for price stability.
+
+Aug 0.8 → Sep
+1.0
+→ Oct 1.5 →
+Nov 1.4
+
+The rise has been fast by Swiss standards. Consumer prices were flat on the year in November 2025,
+rose 0.1% in February and 0.6% in May, then jumped in the autumn: 0.8% in August, 1.0% in
+September and 1.5% in October on the SNB’s own index data, before easing to 1.4% in November,
+when prices fell 0.3% on the month. Much of the push is imported. Oil products rose with the war
+premium in crude for most of the year (Andra Markets 2026-163), and the franc’s slide against the
+dollar since January raises the franc price of everything invoiced in dollars. That is why the SNB treats
+the episode as ‘broader dynamics’ only in part. Underlying inflation of 0.6% is the number that would
+have to move for a hike, and it is still well below headline. Swiss inflation also remains far below its
+neighbours’: euro-area inflation was 3.7% in November (Andra Markets 2026-160) and British
+inflation 3.6% in October (Andra Markets 2026-167).
+
+2.5 The Franc in 2026
+0.8981 intraday,
+9 March
+
+A haven bid in March, a dollar story since
+
+The year began with the opposite problem. After the United States and Israel attacked Iran, money ran
+to the franc, which reached a decade high of 0.8981 per euro on 9 March, according to Bloomberg; at
+the New York close its strongest level was 0.9016 on 6 March. The SNB said on 19 March that its
+willingness to intervene ‘has increased’ given ‘the conflict in the Middle East’, and its quarterly data
+later showed CHF 3.9bn of foreign-currency purchases in the first quarter, most of it in March, and a
+further CHF 1.4bn in the second. Then the trade turned. As the war premium faded and the Fed began
+to hike, the franc weakened to 0.9467 per euro on 11 September, its softest in 17 months, and in
+September the SNB dropped the ‘increased willingness’ and went back to ‘as necessary’.
+Exhibit B. The franc at the turning points of 2026 (New York close)
+
+Date
+
+Event
+
+31 Dec 2025
+
+EUR/CHF
+
+USD/CHF
+
+EUR/USD
+
+start of the year
+
+0.9310
+
+0.7924
+
+1.1750
+
+27 Jan
+
+dollar low, euro high
+
+0.9160
+
+0.7609
+
+1.2044
+
+6 Mar
+
+strongest franc vs euro
+
+0.9016
+
+0.7753
+
+1.1621
+
+11 Sep
+
+weakest franc vs euro
+
+0.9467
+
+0.8161
+
+1.1600
+
+27 Nov
+
+franc rebound vs euro
+
+0.9143
+
+0.8360
+
+1.0937
+
+10 Dec
+
+SNB holds at zero
+
+0.9311
+
+0.8650
+
+1.0767
+
+11 Dec
+
+latest
+
+0.9304
+
+0.8627
+
+1.0786
+
+−0.1%
+
++8.9%
+
+−8.2%
+
+Change in 2026
+
+Source: Yahoo Finance hourly data, last bar before 5 p.m. New York time; 11 December is a late-session reading. Andra Markets 2026158 uses the Federal Reserve’s noon rates, which differ slightly. A rise in EUR/CHF or USD/CHF is a weaker franc.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Nov −0.3% m/m
+
+ZERO, FOR NOW
+
+3 OF 6
+
+CHF 3.9bn
+bought in Q1
+
+EUR/CHF +1.8%
+since 27 Nov
+
+Since then the franc has been a dollar story. Against the euro it rallied back to 0.9143 on 27 November
+and has given that up again in two weeks, closing at 0.9311 on the day of the decision, within a few
+hundredths of where it began the year. Against the dollar it has fallen almost without a break, from a
+low of 0.7609 francs on 27 January, when the euro peaked at $1.2044, to 0.8650 on 10 December, its
+weakest since April 2025. That is the same move as the euro’s fall to $1.0767, its 2026 low, after the
+Fed’s second hike and a 3.7% US inflation print (Andra Markets 2026-154 and 2026-158). The franc
+has not lost its haven status; it has simply stopped being paid for it while the dollar pays 4.25%.
+
+3.0 The Intervention Ledger
+
+USD/CHF
+0.7609 →
+0.8650
+
+Small purchases, a large hoard
+
+Exhibit 3. SNB foreign-exchange transactions by quarter, 2022 to the second quarter of 2026 (CHF bn; purchases of
+foreign currency positive)
+
+10.0
+
+buying agai5.1n in the war
+
+5.7
+0.3
+
+0.0
+
+0.0
+
+0.1
+
+0.7
+
+0.1
+
+0.1
+
+0.0
+
+3.9
+
+0.0
+
+1.4
+
+−0.7
+
+−10.0
+
+CHF 160bn sold
+in 2022-23
+
+−20.0
+−22.7
+−27.3
+
+−30.0
+
+selling to fight inflation, 2022-23
+
+−32.3
+
+−40.0
+Q1
+2022
+
+Q2
+2022
+
+Q3
+2022
+
+Q4
+2022
+
+Q1
+2023
+
+−37.6
+−40.3
+Q2
+Q3
+Q4
+2023 2023 2023
+
+Q1
+2024
+
+Q2
+2024
+
+Q3
+2024
+
+Q4
+2024
+
+Q1
+2025
+
+Q2
+2025
+
+Q3
+2025
+
+Q4
+2025
+
+Q1
+2026
+
+Q2
+2026
+
+Source: SNB, foreign exchange transactions (cube snbfxtr), published 30 November 2026. Third-quarter 2026 data are due at the end of
+December. Values below CHF 50m are shown as 0.0.
+
+FX reserves
+CHF 797.6bn
+
+The purchases of 2026 are small against what the SNB did the last time inflation was a problem. In
+2022 and 2023 it sold roughly CHF 160bn of foreign currency to strengthen the franc and lean on
+imported prices, and Exhibit 3 shows how abruptly it stopped. Since then it has bought in bursts: CHF
+5.1bn in the second quarter of 2025, after the tariff shock of April, and CHF 5.4bn in the first half of
+this year. Its foreign-currency investments stood at CHF 797.6bn at the end of October, CHF 38bn
+more than in December, but most of that increase is the weaker franc and higher asset prices raising the
+franc value of what it already holds. Gold adds CHF 107.9bn, and banks’ sight deposits at the SNB are
+CHF 426bn. A bank that sold CHF 160bn to fight inflation of 3.5% in 2022 has the means to do the
+same with a fraction of the hoard, which is the option Junius and others think the board is keeping
+open.
+There is a political limit, and it runs through Washington. The US Treasury put Switzerland back on its
+currency monitoring list in 2025, and in a joint statement with the US Treasury the Swiss authorities
+pledged not to use interventions for competitive advantage, Bloomberg reported in June. Selling
+dollars to strengthen the franc would sit comfortably with that pledge; buying them would not. The
+trade relationship has also calmed. The deal of November 2025 cut the US tariff on most Swiss goods
+from 39% to 15%, and Proclamation 11020 of 2 April 2026 caps the Section 232 duty on patented
+medicines from ‘Switzerland and Liechtenstein jointly’ at the same 15%, against 100% for countries
+without a deal. For an economy whose quarterly growth swings with pharmaceutical exports, that
+ceiling matters more than any move in the exchange rate (see Andra Markets 2026-182 on the
+drugmakers).
+
+3.5 The Rate Gap
+gap to ECB:
+250 → 275 bp?
+
+back on the
+monitoring list
+
+Everyone else is hiking
+
+The decision left the SNB alone at zero. The Fed has raised its range twice since September to 4.004.25%; the ECB has taken its deposit rate from 2.00% to 2.50% and is expected to go to 2.75% on 17
+December; the Bank of England hiked to 4% in November and decides the same day; and the Bank of
+Japan is expected to reach 1.5% on 18 December. Swiss money-market rates sit just below the policy
+rate: the SARON overnight fixing was −0.04% on 4 December. Set against inflation, the Swiss real
+policy rate is about minus 1.4 points, against roughly plus half a point in the United States. For the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+mostly valuation,
+not purchases
+
+ZERO, FOR NOW
+
+4 OF 6
+
+SARON −0.04%
+
+franc that cuts both ways. A wider gap discourages demand for the currency, as Bloomberg put it, and
+it explains much of the slide against the dollar; but a gap the SNB can close whenever it chooses is also
+the reason the franc has not fallen much further.
+Exhibit 4. Policy rates at the end of 2025 and now (%)
+End-2025
+
+11 Dec 2026
+
+5.00%
+4.25%
+
+4.00%
+
+3.75%
+
+3.75%
+
+4.00%
+
+3.00%
+
+ECB 2.75%, BoJ 1.5%
+expected next week
+
+2.50%
+2.00%
+
+2.00%
+
+SNB: the only
+zero left
+
+1.25%
+0.75%
+
+1.00%
+
+0.00%
+
+0.00%
+
+Fed
+
+Bank of England
+
+ECB
+
+Bank of Japan
+
+0.00%
+
+SNB
+
+Sources: Federal Reserve (upper bound of the target range), ECB (deposit facility rate), Bank of England (Bank Rate), Bank of Japan
+(short-term policy rate), SNB (policy rate), as of 11 December 2026; Andra Markets 2026-154, 2026-160, 2026-161 and 2026-167.
+
+4.0 The Real Exchange Rate
+
+Low inflation does part of the work
+
+Exhibit 5. The franc against all trading partners: nominal and real (CPI-based) trade-weighted indices, January
+2024 to November 2026 (December 2025 = 100)
+NOMINAL (R1) 99
+
+REAL, CPI-BASED (R1) 97
+
+tariff shock, April 2025
+
+106
+
+peak in February 2026
+
+104
+
+real: −5.6%
+Feb → Sep
+
+102
+100
+99
+
+98
+
+97
+
+96
+94
+92
+90
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+SNB, MONTHLY, JAN2024-NOV2026
+
+Andra Markets
+
+Source: SNB, export-weighted exchange rate indices, overall index (cube devwkieffim), monthly averages, published 7 December 2026;
+rebased by Andra Markets. A lower value means a weaker franc.
+
+SMI +12.1%
+in 2026
+
+Exhibit 5 is the measure the SNB means when it says monetary conditions have ‘hardly changed’.
+Against all its trading partners, the franc in November was only 1.4% weaker in nominal terms than in
+December 2025; in real terms, adjusted for Switzerland’s lower inflation, it was 3.5% weaker, and
+5.6% below its February peak at the September low. Because Swiss prices rise more slowly than those
+abroad, the real franc weakens even when the nominal rate stands still, and that quietly does some of
+the SNB’s easing for it. Swiss equities have taken the hint: the SMI closed at 14,868.78 on 11
+December, 12.1% above its 2025 close, helped by the pharmaceutical heavyweights behind Europe’s
+lead this year (Andra Markets 2026-168). Exporters face a franc no stronger in real terms than at the
+start of 2024, which removes the main argument the SNB has used for keeping rates at zero.
+
+5.0 What Comes Next
+December CPI:
+early January
+
+March, or June
+
+The next assessment is on 18 March. Between now and then the bank will see the December, January
+and February inflation readings, the ECB’s and the Fed’s next moves and, at the end of this month, the
+third-quarter intervention data, which will show whether it bought or sold francs while the currency
+weakened. Three conditions would make March live: underlying inflation rising toward 1%, a franc
+that keeps weakening against the euro as the ECB hikes, and no new flare in the Middle East to send
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ZERO, FOR NOW
+
+5 OF 6
+
+nominal −1.4%
+real −3.5%
+
+money back into Swiss assets. The first is the hardest to meet, with underlying inflation at 0.6%. A
+June move needs less. The conditional forecast already shows inflation near 1% for two years with the
+rate at zero, and the bank has said it will not let that become a habit.
+
+Q3 FX data:
+end-December
+
+Exhibit C. What to watch
+
+Date
+
+Event
+
+Why it matters for the franc
+
+17 Dec
+
+ECB (2.75% expected), Bank of England
+
+widens the gap with the SNB to 2.75 points
+
+18 Dec
+
+Bank of Japan; 1.5% expected
+
+the other haven currency
+
+End-December
+
+SNB third-quarter FX transactions
+
+did it buy or sell as the franc fell?
+
+Early January
+
+Swiss CPI for December (FSO)
+
+a fourth reading above 1%?
+
+27 Jan
+
+Fed decision
+
+the dollar side of USD/CHF
+
+18 Mar 2027
+
+SNB assessment
+
+the first chance to hike
+
+Sources: ECB, Bank of England, Bank of Japan, Federal Reserve and SNB calendars; Andra Markets 2026-154, 2026-160, 2026-161 and
+2026-167. The SNB publishes quarterly intervention data with a lag of one quarter.
+
+6.0 Our Reading
+
+first hike:
+June 2027
+
+The franc has changed sides
+
+For three years the SNB’s problem was a franc that was too strong and inflation that was too low. Both
+have turned. Inflation is in the upper half of the range, the franc is weaker in real terms than at the start
+of 2024, and the bank is the last major central bank at zero. We read Thursday’s statement as the first
+step of a slow exit: the new sentence on ‘broader inflation dynamics’ is the warning, the unchanged
+foreign-exchange wording keeps the option of selling reserves, and Schlegel’s refusal to hike ‘just so
+you can adjust’ says the first move will be made on the data, not on the calendar. We expect the first
+quarter-point hike in June 2027, with March possible only if core inflation reaches 1%. Until then the
+SNB’s cheaper tool is the franc itself: if EUR/CHF moves above its September high of 0.9467 while
+inflation stays above 1%, we would expect the bank to sell foreign currency before it touches the rate.
+
+reading: zero is now a choice, not a necessity. a weak franc and 1.4%
+inflation point to a hike in june; fx sales come first if the franc keeps
+sliding
+Methodology and Source Notes
+Method. This report is based on the SNB’s monetary policy assessments of 19 March, 18 June, 24 September and 10 December 2026
+and the introductory remarks of 10 December; SNB data portal cubes for consumer prices (plkopr), foreign exchange transactions
+(snbfxtr), the balance sheet (snbbipo, October 2026), official interest rates (snbgwdzid, 4 December) and export-weighted exchange
+rate indices (devwkieffim, November 2026); the FSO consumer price release of 2 December; US Proclamation 11020 of 2 April 2026
+(Federal Register 2026-06956); and reporting by Bloomberg via swissinfo.ch (30 June, 24 September, 9 and 10 December). Exchange
+rates are rebuilt from Yahoo Finance hourly data as the last bar before 5 p.m. New York time, because Yahoo’s daily FX bars are
+stamped a day late; 11 December is a late-session reading. The SNB’s real trade-weighted index for November uses estimated prices
+and may be revised. Quotations from the press conference are as reported by Bloomberg; the SNB had not yet published a transcript.
+Rates for other central banks are taken from earlier Andra Markets reports. The real policy rate is the policy rate less the latest annual
+inflation rate. Calculations marked Andra Markets arithmetic use rounded published figures. Data as of 11 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Swiss National Bank (assessments, introductory remarks, data portal); Federal Statistical Office; Federal Register;
+Yahoo Finance; Bloomberg via swissinfo.ch; Andra Markets 2026-154, 2026-158, 2026-160, 2026-161, 2026-163, 2026-167, 2026168 and 2026-182.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ZERO, FOR NOW
+
+6 OF 6
+
+watch: core CPI,
+EUR/CHF 0.95

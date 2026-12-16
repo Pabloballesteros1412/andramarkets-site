@@ -1,0 +1,358 @@
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+TECHNOLOGY · ARTIFICIAL INTELLIGENCE
+
+THEMATIC RESEARCH
+
+REPORT NO. 2026-151 · TUESDAY, 1 DECEMBER 2026
+
+THEMATIC RESEARCH · PHYSICAL AI
+
+Bezos Bets $14.5 Billion That
+Chatbots Cannot Engineer
+Jeff Bezos has used his first extended public appearances as co-chief executive of Project Prometheus to argue
+that the language models behind ChatGPT and Claude fall short at real engineering, and that his $41 billion
+start-up is building the alternative: neural models of physics that design chips, radios and valves in hours. This
+report explains what Prometheus says it has built, what it has not shown, how it is financed, and what it would
+mean for the AI trade and for industrial companies if the claims hold.
+GLOBAL MARKETS RESEARCH · TECHNOLOGY RESEARCH DESK
+
+PREPARED BY ANDRA MARKETS
+
+Coverage summary. Speaking with co-founder Vik Bajaj at Semafor’s Silicon Valley & The World summit in Menlo Park
+on 17 November, and in interviews published since, Jeff Bezos gave the most detailed account yet of Project
+Prometheus, the AI company he co-runs. He said it has about 250 employees and has raised roughly $14.5 billion, much
+of it committed to computing clusters, at a valuation of about $41 billion set in June. Prometheus does not build chatbots
+or humanoid robots, he said; it builds “neural surrogates” that approximate physics simulations and a single multiphysics
+model intended to work across engineering disciplines. According to an attendee’s account, Bezos said the system had
+designed analog chips, radios and valves that would take a large team months, “and we were doing it in 12 hours”. Over
+the weekend he argued that the models behind ChatGPT and Claude fall short in engineering because designing
+physical objects requires knowledge of materials, physics and manufacturing. No product, price, customer list or
+benchmark has been published. The bet is large, early and largely unverified.
+VALUATION
+
+CAPITAL RAISED
+
+EMPLOYEES
+
+PRODUCTS SHIPPED
+
+$41bn
+
+$14.5bn
+
+≈ 250
+
+0
+
+June 2026
+
+per Bezos
+
+from ≈ 150 in June
+
+no benchmarks published
+
+EXHIBIT 1. PROMETHEUS CAPITAL: LAUNCH ROUND, SERIES B AND BEZOS’S STATED TOTAL ($ BILLION)
+
+$14.5bn
+$12.0bn
+
+$16bn
+$12bn
+$8bn
+
+$6.2bn
+
+$4bn
+
+Launch (Nov 2025)
+
+Series B (Jun 2026)
+
+Total stated by Bezos (Nov 2026)
+
+$0bn
+
+Sources: New York Times and PitchBook (launch, November 2025); CNBC (Series B, June 2026); Bezos at Semafor, 17 November 2026, via The Middle East Observer and
+36Kr. The two reported rounds sum to $18.2bn; Bezos put the amount raised at about $14.5bn, a gap the company has not explained.
+
+1.0 What Prometheus Says It Is Building
+
+An ‘artificial general engineer’, not a chatbot
+
+Prometheus describes its goal as an “artificial general engineer”: software that helps design, simulate and manufacture
+physical products such as jet engines, drugs, bridges and spacecraft. Bezos has called it a very modern version of
+computer-aided design. The technical core, as he and Bajaj described it in November, is two things. The first is neural
+surrogates, machine-learning models trained to approximate numerical physics simulations, such as fluid dynamics or
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BEZOS BETS AGAINST CHATBOTS
+
+1 OF 4
+
+electromagnetics, far faster than the solvers engineers use today. The second is a unified multiphysics model meant to
+handle several kinds of physics in one system rather than a separate tool for each. The founders say they have built that
+single model. Bezos also described an experiment in which a former NASA Jet Propulsion Laboratory researcher asked
+the system to redesign a helicopter able to fly in the thin Martian atmosphere. The company says it is not building robots,
+and a holding company that would buy industrial businesses expected to be disrupted by AI is being financed separately,
+according to the Financial Times.
+
+1.5 The Argument Against Chatbots
+
+Why Bezos says language models fall short
+
+Bezos’s pitch rests on a distinction that matters for investors in every AI company. Large language models are trained on
+text; engineering a physical object requires respecting the laws of physics, the properties of materials and the limits of
+manufacturing, much of which is not written down in a form a text model can learn. He said specialised models built for
+engineering could sharply speed up the work, but gave no figure. Prometheus’s data strategy follows from this: rather
+than scrape the internet, it generates simulation data and aims to collect operating data from industrial partners and,
+eventually, from the companies its holding vehicle acquires. The counter-argument is that general models are improving
+quickly at technical work, and that the most capable labs already pair language models with simulation tools. Disclosure:
+this report was prepared with the assistance of Claude, an AI model developed by Anthropic, whose models Bezos
+criticises here; Amazon, which Bezos founded, is also an investor in Anthropic. Readers should weigh this section
+accordingly.
+EXHIBIT 2. PROMETHEUS VALUATION BY FUNDING ROUND ($ BILLION)
+
+$50bn
+$38.0bn
+
+$41.0bn
+
+$40bn
+
+$30.0bn
+
+$30bn
+$20bn
+$10bn
+
+Nov 2025
+
+Apr 2026 (reported)
+
+Jun 2026
+
+$0bn
+
+Sources: Financial Times via PYMNTS ($30bn, November 2025 round); Financial Times via HRIM Journal and The Elec ($38bn, reported for an April 2026 round of $10bn);
+CNBC and Dealroom ($41bn, June 2026 Series B of $12bn).
+
+2.0 The Money
+
+The largest early-stage AI financing outside the big labs
+
+The financing is extraordinary for a company with no product on the market. Prometheus launched in November 2025
+with $6.2 billion, one of the largest seed-stage figures on record, and raised a $12 billion Series B in June 2026 at a
+valuation of about $41 billion; backers named by Dealroom include JPMorgan Chase, Goldman Sachs, BlackRock, DST
+Global and Arch Venture Partners, alongside Bezos himself. The reported rounds sum to $18.2 billion, while Bezos put
+the total raised at about $14.5 billion in November, a discrepancy the company has not explained and that may reflect
+committed rather than drawn capital. The money is going mainly into compute. On our arithmetic, $14.5 billion across
+about 250 employees is roughly $58 million per person, a measure of how much of the bet is on infrastructure rather than
+headcount (Andra Markets arithmetic).
+
+2.5 The Talent
+
+Hired from OpenAI, DeepMind, Meta and xAI
+
+Prometheus has recruited heavily from the language-model labs it now argues against, hiring researchers from Meta,
+OpenAI, Google DeepMind and xAI, and in November 2025 it acquired the agentic-AI start-up General Agents, whose
+chief executive Sherjil Ozair joined with colleagues. It has also missed at least one prominent target: Anima Anandkumar
+and Benedikt Jenik, a husband-and-wife team specialising in neural operators, turned down an offer that reportedly
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BEZOS BETS AGAINST CHATBOTS
+
+2 OF 4
+
+included a 35% stake and more than $2 billion in committed financing, and launched their own physics-first company,
+Accelerated Understanding, in August. That rivalry is a reminder that “physical AI” is becoming a crowded field rather
+than a single bet.
+EXHIBIT 3. PROMETHEUS HEADCOUNT (APPROXIMATE)
+
+300
+
+250
+
+250
+200
+
+150
+
+150
+
+120
+
+100
+
+100
+50
+
+Nov 2025
+
+Dec 2025
+
+Jun 2026
+
+0
+
+Nov 2026
+
+Sources: PitchBook (≈ 100, November 2025); Wikipedia citing company reports (120+, December 2025); founders in June 2026 (≈ 150); Bezos at Semafor, 17 November 2026
+(≈ 250).
+
+3.0 What Has Not Been Shown
+
+The evidence gap
+
+The claims are specific; the evidence is not yet public. Prometheus has published no model, no paper and no benchmark
+that outsiders can test, and its website shows little more than a logo. The figure most often repeated, analog chips, radios
+and valves designed in 12 hours rather than months, comes from Bezos’s own description as relayed by an attendee, not
+from a disclosed comparison with a defined baseline. No availability date, pricing or customer access has been
+announced, and Bezos has said the first beneficiaries would be companies such as his own rocket maker, Blue Origin.
+The valuation therefore rests on expected future technology rather than adoption. That is not unusual for frontier AI, but it
+is a reason to treat the “12 hours” claim as a statement of ambition until it is independently reproduced.
+
+3.5 What It Means for Markets
+
+Three channels
+
+Prometheus is private, so the market consequences run through other companies. First, it is another very large buyer of
+AI compute, adding to the demand that has supported chipmakers and data-centre builders even as their shares have
+fallen (Andra Markets 2026-148). Second, if neural surrogates work at scale, the incumbents most exposed are the
+engineering-simulation and design-software vendors, whose products Prometheus aims to replace, and the long productdevelopment cycles of aerospace, autos and semiconductors, which Bezos says could shrink from a decade to a few
+years. Third, the holding-company plan, to buy industrial businesses and apply the technology to raise margins, would
+make Prometheus a direct competitor of private-equity firms in industrial buy-outs. Each channel depends on results that
+have not yet been published.
+EXHIBIT 4. SCALE IN CONTEXT: VALUATION OF PROMETHEUS AGAINST ANTHROPIC AT ITS LISTING ($ BILLION)
+
+$1,500bn
+
+Anthropic (IPO, Nov 2026)
+Prometheus (Jun 2026)
+
+$41bn
+
+$0bn
+
+$400bn
+
+$800bn
+
+$1,200bn
+
+$1,600bn
+
+Sources: CNBC and Dealroom (Prometheus, June 2026); NPR (Anthropic’s $1.5 trillion valuation at its November 2026 listing). Disclosure: this report was prepared with Claude,
+developed by Anthropic.
+
+4.0 Our Reading
+
+A serious idea, an unproven product
+
+Bezos is making a clear and testable argument: that the next large gain from AI lies in engineering physical things, and
+that text-trained models are the wrong tool for it. The idea is serious, the team and the financing are real, and neural
+surrogates are an active field of research with genuine results elsewhere. But Prometheus has shown nothing that
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BEZOS BETS AGAINST CHATBOTS
+
+3 OF 4
+
+outsiders can check, and its headline claims come from its founders. Its valuation, about $41 billion, is modest beside the
+largest AI labs and large beside any company without a product. The first independent benchmark, paper or named
+customer will matter more than any further funding round. This is analysis, not investment advice.
+EXHIBIT A. PROMETHEUS AT A GLANCE
+ITEM
+
+DETAIL
+
+Founded
+
+Launched November 2025 (seeded within Foresite Labs, late 2024)
+
+Co-CEOs
+
+Jeff Bezos; Vik Bajaj (former Google X, ex-Verily)
+
+Offices
+
+San Francisco, London, Zurich
+
+Focus
+
+Neural surrogates for physics simulation; unified multiphysics model; AI-driven CAD
+
+Investors
+
+Bezos, JPMorgan Chase, Goldman Sachs, BlackRock, DST Global, Arch Venture Partners
+
+Acquisition
+
+General Agents (November 2025)
+
+Not building
+
+Chatbots or humanoid robots (Bezos)
+
+Published
+
+No model, paper, benchmark, price or customer list
+
+Sources: New York Times, CNBC, Dealroom, PitchBook, Wired, Semafor coverage.
+
+EXHIBIT B. CLAIMS AND EVIDENCE
+CLAIM
+
+SOURCE
+
+STATUS
+
+Designs in 12 hours what takes months
+
+Bezos, as relayed by an attendee
+
+not independently verified
+
+Single multiphysics model built
+
+founders
+
+not published
+
+Chatbots fall short in engineering
+
+Bezos
+
+argument; no benchmark given
+
+$14.5bn raised
+
+Bezos
+
+differs from $18.2bn in reported rounds
+
+Sources: Digg/Steve Jurvetson; The Middle East Observer; We Are The Frontier; Andra Markets analysis.
+
+Methodology and Source Notes
+Method. This report is based on coverage of Jeff Bezos and Vik Bajaj’s appearance at Semafor’s Silicon Valley & The World summit on 17 November 2026 and related
+interviews, as reported by The Middle East Observer, 36Kr, TechFlow, Digg, We Are The Frontier and Billionaires.Africa, and on earlier reporting by the New York Times,
+CNBC, the Financial Times, PitchBook, Dealroom, The Elec and Technology.org. Prometheus has not published technical results. Calculations marked Andra Markets
+arithmetic use rounded published figures. Conflict of interest: this report was prepared with the assistance of Claude, an AI model developed by Anthropic, a company
+discussed here and one in which Amazon is an investor. Data as of 1 December 2026. This note is analysis, not investment advice.
+Principal sources. Semafor via The Middle East Observer, 36Kr, TechFlow and Digg; We Are The Frontier; Billionaires.Africa; New York Times; CNBC; Financial Times via
+PYMNTS and HRIM Journal; PitchBook; Dealroom; The Elec; Wired; Technology.org; NPR; Andra Markets 2026-148.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not investment, legal, accounting or tax
+advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or financial instrument. Figures are drawn from public sources believed to be
+reliable but are not independently verified. Views are those of the desk at publication and may change without notice. Past performance is not indicative of future results.
+Andra Markets accepts no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BEZOS BETS AGAINST CHATBOTS
+
+4 OF 4

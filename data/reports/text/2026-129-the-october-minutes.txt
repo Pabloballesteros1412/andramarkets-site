@@ -1,0 +1,690 @@
+A ndra M arkets · G lobal M arkets R esearch
+Macro · Federal Reserve
+
+Thematic Research
+
+Report No. 2026-129 · Thursday, 19 November 2026
+
+T hematic R esearch · FOMC M inutes
+
+The October Minutes: Almost
+All See More Hikes, a Couple
+Float 50bp, and AI Debt Gets Its
+Own Warning
+The minutes of the Fed’s 27-28 October meeting, published on 18 November, show a
+committee closer to tightening than its 10-2 vote to hold rates suggested: ‘some’
+participants, more than the two dissenters, wanted to hike in October, almost all expect
+further increases, a couple are open to more than 25 basis points in December, and the
+staff now expects inflation to reach 2% only in 2028. The minutes also contain the Fed’s
+most detailed warning yet about debt and circular financing in the AI build-out. This report
+reads the minutes section by section, sets them against the data and speeches since the
+meeting, and assesses the implications for 9 December, bonds, equities and the AI trade.
+Global Markets Research · Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Fed held its target range at 3.75% to 4% on 28 October by 10 votes to 2,
+with Governor Lisa Cook and Cleveland Fed president Beth Hammack preferring a quarter-point
+increase. The minutes reveal that ‘some’ participants favoured a hike, a larger group than the
+dissenters; that a few who supported holding saw it as a close call; and that some hawks could accept a
+pause only if markets clearly understood that further tightening was likely. Looking ahead, almost all
+participants judged that further increases would likely be appropriate, broadly in line with September’s
+projections, a couple said more than 25 basis points could warrant consideration in December if
+inflation data were unfavourable, and a few warned a more restrictive stance could become necessary.
+The staff expects inflation to return to about 2% only in 2028. Most participants also flagged rapid,
+opaque growth in AI-related debt. Markets price a December hike with certainty and about 5% to 8%
+odds of 50 basis points; on Wednesday two-year yields rose 1.5 basis points to 4.80% while ten-year
+yields fell 3.5 to 5.07%. The Fed has moved from whether to hike to how fast.
+
+read the
+adjectives
+
+O ctober vote
+
+D ecember hike
+
+S taff inflation path
+
+2- year / 10- year
+
+10-2
+
+~100%
+priced
+
+2% in 2028
+
+4.80% /
+5.07%
+
+Cook, Hammack for +25bp
+
+PCE 3.6%, core 3.1%
+
+50bp odds 5-8%
+
+hold in name,
+in
+hawkish
+substance
+
+curve flattened
+
+Exhibit 1. Treasury yields on minutes day , 18 November (change , basis points )
+Treasury yield change on 18 Nov (basis points)
++3.0bp
+
++1.5bp
+
++0.0bp
+
+-1.4bp
+
+-3.0bp
+
+flattening
+
+-3.5bp
+-4.8bp
+
+-6.0bp
+
+2-year
+
+5-year
+
+10-year
+
+30-year
+
+Source: investingLive Americas wrap, 18 November 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE OCTOBER MINUTES
+
+1 OF 7
+
+1.0 The Policy Debate
+
+the hawks
+were more
+than two
+
+What ‘some’, ‘almost all’ and ‘a couple’ tell us
+
+Fed minutes do not name participants, so markets read the quantifiers. The October minutes use them
+in an unusually hawkish way. On the decision itself, ‘most’ supported holding, with many citing the
+value of more information on AI investment demand, financing conditions, the transmission of
+September’s hike and geopolitics; a couple argued a gradual approach gives households and firms time
+to adjust; several stressed that the path of rates matters more than any single meeting; and some noted
+that market pricing of hikes in December and next year matched their own views, which reduced the
+risk of pausing. But ‘some’ favoured a 25 basis point increase, arguing inflation had stayed too high
+with few signs of abating and that policy was not restrictive enough, and a few warned that delay
+risked entrenching inflation or forcing a larger, more disruptive tightening later. A few of those hawks
+said they could have accepted no change provided it was clearly understood that further tightening was
+likely, a conditionality later echoed by Waller. The statement’s new sentence, that the Committee ‘will
+deliver price stability’, was explicitly intended to show that the pause did not weaken that resolve. On
+the path ahead, the language is the firmest of the year: almost all expected further increases to be
+appropriate under their baseline outlooks, a couple floated more than 25 basis points for December if
+inflation data disappointed, and a few raised the possibility that inflation proves more persistent,
+requiring a more restrictive stance.
+Exhibit A. Key passages on policy
+
+Topic
+
+Language in the minutes
+
+Read
+
+October
+decision
+
+‘most’ supported holding; ‘a few’ called it a close call
+
+narrow majority for
+patience
+
+Hike in October
+
+‘some’ favoured +25bp (two dissented)
+
+hawks outnumber the
+dissents
+
+Conditional
+pause
+
+‘a few’ hawks could accept a hold if markets understood more
+tightening was likely
+
+pause bought with
+guidance
+
+Path ahead
+
+‘almost all’ judged further increases likely appropriate
+
+December hike is the base
+case
+
+Size
+
+‘a couple’: more than 25bp could warrant consideration in
+December
+
+50bp is a minority option
+
+Tail
+
+‘a few’: a more restrictive stance could become necessary
+
+risk of a longer cycle
+
+Source: Minutes of the FOMC, 27-28 October 2026 (Federal Reserve Board).
+
+2.0 The Economy the Committee Saw
+
+Inflation broad, labour market stable, growth strong
+
+The staff estimated that PCE inflation rose to 3.6% in September and core PCE to 3.1%, both higher
+than a year earlier, which it attributed to earlier tariff increases, higher energy prices and upward
+pressure on consumer goods prices from the AI build-out. Participants agreed that inflation remained
+elevated: several saw tariff effects waning, but most said pressures were broad-based, the vast majority
+cited energy, many said demand linked to AI was straining supply and raising prices of technology
+goods, and several judged that price pressures were spreading beyond industries directly tied to datacentre construction. A number pointed to market-based core services inflation. Expectations were
+described as consistent with 2% over the medium term, but a few flagged rising short-term measures
+and some worried that a prolonged overshoot could entrench inflation in household and business
+expectations. The labour market was described as stable and close to maximum employment:
+unemployment edged up to 4.2% in September, payroll gains averaged about 50,000 a month over
+three months and hourly earnings rose 3% on the year, judged consistent with 2% inflation in
+aggregate, although many noted large wage premiums for skilled workers in data-centre construction.
+Growth was strong, led by AI-related investment, manufacturing and consumer spending, while
+housing and other interest-sensitive sectors were weak.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE OCTOBER MINUTES
+
+2 OF 7
+
+PCE 3.6%
+
+Exhibit 2. Inflation in the minutes vs the target (%)
+
+2% not before 2028
+
+Inflation (%)
+4.0%
+
+3.6%
+3.1%
+
+3.0%
+
+2.0%
+
+2.0%
+
+Staff forecast for 2028
+
+Target
+
+2.0%
+
+1.0%
+
+0.0%
+
+PCE, Sept (staff est.)
+
+Core PCE, Sept (staff est.)
+
+Source: Minutes of the FOMC, 27-28 October 2026 (staff estimates and forecast).
+
+Exhibit B. The staff’s economic picture
+
+Indicator
+
+Level in the minutes
+
+PCE inflation (Sep, est.)
+
+3.6%
+
+Core PCE (Sep, est.)
+
+3.1%
+
+Unemployment (Sep)
+
+4.2%
+
+Payrolls, 3-month average
+
+~50,000
+
+Average hourly earnings, 12 months
+
+3.0%
+
+Real GDP
+
+solid; Q3 pickup; AI investment robust
+
+Staff inflation forecast
+
+~2% in 2028; risks to the upside
+
+Unemployment outlook
+
+below longer-run rate through 2029
+
+Source: Minutes of the FOMC, 27-28 October 2026.
+
+3.0 AI: Inflation, Productivity and Over-Investment Three views in one committee
+
+AI as a
+macro force
+
+AI appears throughout the minutes, and the discussion shows a committee that sees it as both a demand
+shock and a potential supply boon. Many participants viewed the AI build-out as a material source of
+inflation risk; some judged that investment could raise demand relative to supply if capacity expanded
+more slowly than expected, and a majority noted that higher costs could be passed through more
+broadly and persistently. A few, by contrast, observed that price pressures could diminish as capacity
+and productivity increased, and some participants judged that stronger productivity would let output
+grow without tightening the labour market, a view close to Chair Warsh’s speech on 16 November
+(Andra Markets 2026-123). A number emphasised uncertainty about the timing and scale of
+productivity gains; several noted the risk that AI investment could be excessive and earn lower-thanexpected returns, a couple that it could crowd out other investment, and a number that greater scrutiny
+of returns and financing could slow AI spending and so ease inflation. That last point is the bridge to
+the financial-stability discussion: the committee sees market discipline on AI investment as a channel
+that could do part of its job, which is consistent with the recent fall in AI-related equity valuations and
+the cut in SemiAnalysis’s AI capex forecasts (Andra Markets 2026-126).
+
+4.0 Financial Stability: The AI Debt
+Warning
+
+Off-balance-sheet leases and circular
+financing
+
+The minutes open with the staff’s financial-stability assessment, and its AI section is the most specific
+the Fed has published. The staff highlighted the rapid growth of debt associated with the AI build-out
+and noted that off-balance-sheet leasing commitments and circular financing arrangements among AIrelated firms could amplify losses if returns on AI investment disappointed. Almost all participants
+discussed a scenario in which AI returns proved disappointing, many the consequences of an AI-related
+asset revaluation, most observed that AI-related debt had grown rapidly through complex and opaque
+financing structures, and a few that exposures were becoming concentrated among a small number of
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE OCTOBER MINUTES
+
+3 OF 7
+
+opaque and
+concentrated
+
+firms. Several cautioned that bank vulnerabilities could emerge quickly despite reassuring stress tests,
+and that supervisors may not fully see banks’ indirect exposure through credit lines to private credit
+funds and other nonbanks. Most named hedge-fund leverage or limited dealer capacity as amplification
+channels, some linked government indebtedness, rising long-term yields and financial stability, and
+some highlighted cyber risk. The staff judged vulnerabilities could amplify shocks somewhat more
+than usual, with elevated asset valuations and hedge-fund leverage most salient, while strong bank and
+household balance sheets provide a buffer. This is precisely the territory Andra Markets has
+documented: Nvidia’s $118 billion of guarantees and expanding stakes in customers (2026-125),
+CoreWeave’s $47 billion of debt (2026-113) and about $419 billion of AI-related bonds this year
+(2026-81). Governor Barr’s Milan speech on circular financing on 16 November now reads as a public
+preview of a committee-wide concern.
+Exhibit C. The financial-stability passages
+
+Theme
+
+Who
+
+What
+
+AI returns disappoint
+
+almost all participants
+
+discussed the scenario
+
+AI debt
+
+most participants
+
+grew rapidly via complex, opaque structures
+
+Concentration
+
+a few
+
+exposures concentrated in a few firms
+
+Circular financing, off-balance-sheet leases
+
+staff
+
+could amplify losses
+
+Hidden bank exposure
+
+several
+
+credit lines to private credit and nonbanks
+
+Amplifiers
+
+most
+
+hedge-fund leverage; dealer capacity
+
+Public debt and long yields
+
+some
+
+less fiscal space to absorb shocks
+
+Source: Minutes of the FOMC, 27-28 October 2026.
+
+5.0 Markets at the Time of the Meeting
+
+desk survey
+
+Futures vs dealers, AI and France
+
+The Open Market Desk’s report is a useful snapshot of what markets expected and why. Futures
+assigned little chance to a hike at the October meeting but high probabilities to a 25 basis point
+increase by year-end and two more by summer 2027. The Desk’s survey of dealers was less hawkish,
+with the median expecting one hike in December, another in March 2027 and a cut early in 2028, and
+the median estimate of the longer-run nominal federal funds rate rose to about 3.4%, attributed to a
+higher neutral real rate. The manager described how risk sentiment deteriorated after two leading AI
+firms reported revenue growth below expectations and a hyperscaler released capex plans requiring
+more financing than expected, and noted a particularly sharp widening in spreads on high-yield bonds
+issued to finance data centres. Internationally, the French-German ten-year spread surged to levels last
+seen in the 2011 euro crisis, and wider rate differentials pushed up the dollar. Reserve management
+purchases were held at zero.
+Exhibit 3. Expected 25bp hikes at the time of the meeting
+Number of 25bp hikes expected at the time of the meeting
+4
+
+markets more hawkish than dealers
+
+3
+
+3
+
+2
+
+2
+
+1
+
+1
+
+0
+
+Futures: by year-end 2026
+
+Futures: by summer 2027
+
+Desk survey median: by Mar 2027
+
+Source: Minutes of the FOMC (manager’s report): futures priced one hike by year-end and two more by summer 2027; Desk survey
+median expected hikes in December and March 2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE OCTOBER MINUTES
+
+4 OF 7
+
+6.0 Since the Meeting
+
+Hot CPI, Waller’s ‘shock’ and a split Wall Street
+
+The minutes are three weeks old, and the data since have strengthened the hawks. October core CPI
+rose 0.3% for a third month (Andra Markets 2026-111), producer prices are up 6.5% on the year, and
+the ten-year yield touched 5.17% on 13 November (2026-119). On the morning of the release,
+Governor Waller said on CNBC that the Fed may need to shock people with a half-point increase in
+December so that businesses and consumers stop treating 3% inflation as normal, adding that a quarterpoint move would be acceptable only if the Fed signalled another increase in January; his remarks
+lifted the two-year yield by more than 4 basis points to about 4.83%. New York Fed president Williams
+has said inflation is far too high and further tightening will likely be needed; San Francisco’s Daly
+pointed to a stable labour market and resilient spending. Chair Warsh, by contrast, spoke on 16
+November about AI and productivity without addressing rates (2026-123).
+Exhibit 4. Core CPI in 2026, monthly (%)
+
+the data since the meeting
+
+Core CPI, month on month, 2026 (%)
+0.5
+
+0.4
+
+0.4
+0.3
+
+0.3
+
+0.2
+
+0.2
+
+0.2
+
+Feb
+
+Mar
+
+0.2
+
+0.3
+
+0.3
+
+0.3
+
+Aug
+
+Sep
+
+Oct
+
+0.2
+
+0.1
+
+0.0
+
+0.0
+
+Jan
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Source: BLS via StockTitan (Andra Markets 2026-111).
+
+7.0 Market Reaction
+
+2s10s 26bp
+
+A flatter curve and certainty about December
+
+Markets took the minutes calmly because the hawkish message had been priced after the CPI and
+Waller’s interview. At the close on 18 November the two-year yield was 4.804%, up 1.5 basis points,
+the five-year 4.888%, down 1.4, the ten-year 5.068%, down 3.5, and the 30-year 5.411%, down 4.8, so
+the gap between two- and ten-year yields narrowed by about 5 basis points to 26, according to
+investingLive; a fall in oil prices helped pull long yields lower. CME FedWatch put the probability of a
+December hike at 100%, with the odds of 50 basis points at about 8.3%, up from 3.1% the day before
+but below 12.7% on 11 November, according to Daily Economics; other readings put it near 5%.
+Equities split: the Dow fell 1.11% to 50,198 and the S&P 500 0.23% to 7,323.63, while the Nasdaq
+rose 0.42%, helped by Nvidia’s results; energy was the weakest sector, down 3.5%. The pattern, short
+rates firm and long rates lower, is the classic market response to a central bank expected to tighten until
+growth slows.
+Exhibit 5. Probability of a 50bp December hike (%)
+Market-implied probability of a 50bp December hike (%)
+15.0%
+
+a hike is 100% priced
+
+12.7%
+10.0%
+
+8.3%
+
+5.0%
+
+3.1%
+
+0.0%
+
+11 Nov
+
+17 Nov
+
+18 Nov
+
+Source: CME FedWatch via Daily Economics (18 Nov 8.3%, up 5.2 points on the day and 4.4 points below 11 Nov). Other measures cited
+~5%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE OCTOBER MINUTES
+
+5 OF 7
+
+data moved
+the hawks’ way
+
+Exhibit 6. Treasury yields at the close , 18 November (%)
+
+2s10s at 26bp
+
+Yield at the close, 18 Nov (%)
+6.00%
+5.00%
+
+5.41%
+
+5.07%
+
+4.80%
+
+4.00%
+3.00%
+2.00%
+1.00%
+0.00%
+
+2-year
+
+10-year
+
+30-year
+
+Source: investingLive Americas wrap.
+
+8.0 What It Means
+
+For 9 December, bonds, stocks and AI
+
+For the December meeting, the minutes make a quarter-point hike the clear base case and leave 50
+basis points as a live option tied to the November CPI and jobs reports, due in early December;
+Waller’s alternative, 25 basis points plus a signal of another hike in January, is a plausible compromise.
+For bonds, a committee intent on tightening until inflation falls tends to flatten the curve, and the twoyear yield will remain the most sensitive instrument; long yields depend more on term premia, fiscal
+concerns and the global bond market, where the minutes’ reference to French spreads at 2011 levels is
+a reminder that sovereign risk is not only an American story. For equities, higher policy rates raise
+discount rates and borrowing costs; the minutes’ explicit concern about opaque AI financing adds a
+regulatory and supervisory dimension to the debate over the sector’s leverage. For the AI trade, the
+committee’s view is double-edged: it expects AI to support growth and productivity but sees the buildout as an inflation risk and its financing as a stability risk, and some participants explicitly welcome
+market discipline that would slow AI spending. That combination argues for continued pressure on the
+most leveraged AI infrastructure names and for a premium on companies that fund growth from cash
+flow or equity, such as Nvidia’s self-funded expansion and Anthropic’s record IPO (2026-125 and
+2026-128).
+
+implications
+
+Exhibit D. Andra Markets scenarios for 9 December
+
+Scenario
+
+Conditions
+
+Market read
+
++25bp with guidance for
+more
+
+November CPI firm but not hot; jobs
+stable
+
+2-year 4.8-5.0%; curve flatter
+
++50bp
+
+November CPI and jobs hot; expectations
+drift up
+
+sharp repricing; dollar up; growth stocks
+hit
+
++25bp, softer tone
+
+inflation cools; AI financing stress spreads
+
+long yields fall; focus shifts to financial
+stability
+
+Andra Markets scenarios; no probabilities assigned. Not a recommendation on any security.
+
+9.0 Our Reading
+
+A committee preparing a longer cycle
+
+The October minutes describe a Fed that paused in form but not in intent. The hawks were more
+numerous than the two dissents showed, the pause was bought with guidance, almost everyone expects
+more hikes, and the staff no longer sees inflation at target before 2028. Two features stand out for
+markets. First, inflation is described as broad-based and partly driven by the AI build-out, so it is
+unlikely to fade on its own as energy prices ease; this supports a longer tightening cycle than the oneand-done path dealers expected. Second, the committee now treats AI financing, through opaque debt,
+off-balance-sheet leases and circular arrangements, as a named financial-stability risk, which raises the
+bar for leverage-driven expansion even as it hopes for productivity gains. Between Warsh’s optimism
+about AI-driven productivity and the committee’s caution about AI-driven prices and debt, the minutes
+show the balance tilting towards caution. This is analysis, not investment advice.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE OCTOBER MINUTES
+
+6 OF 7
+
+the verdict
+
+reading: paused in form, hawkish in substance. almost all expect more
+hikes, 50bp is on the table and AI debt is now a named stability risk
+Methodology and Source Notes
+Method. This report is based on the Minutes of the Federal Open Market Committee of 27-28 October 2026 published by the Federal
+Reserve Board on 18 November 2026, and on market data and reporting by investingLive, Daily Economics, CME FedWatch (as
+reported), TheStreet Pro, CNBC, Bloomberg, XTB, BeInCrypto, Pomegra, QUE.com and Stocktwits, plus earlier Andra Markets
+reports. Not a recommendation on any security. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Federal Reserve Board (FOMC minutes, 27-28 Oct 2026; statement; Warsh speech); investingLive; Daily
+Economics; CME FedWatch; TheStreet Pro; CNBC; Bloomberg; XTB; BeInCrypto; Pomegra; QUE.com; Stocktwits; Andra Markets
+2026-81, 2026-109, 2026-111, 2026-113, 2026-119, 2026-123, 2026-125, 2026-126 and 2026-128.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE OCTOBER MINUTES
+
+7 OF 7

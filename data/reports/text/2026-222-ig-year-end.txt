@@ -1,0 +1,747 @@
+Andra Markets · Global Markets Research
+Credit · US Investment Grade
+
+Thematic Research
+Report No. 2026-222 · Tuesday, 15 December 2026
+
+Analysis · The Credit Desk
+
+A Record Year, Paid For in
+Spread: US Investment Grade at
+Year-End
+American companies have sold more high-grade bonds in 2026 than in any year on record,
+and the market has charged them for it. The index spread is back at 99 basis points, its
+widest since May 2025, and the top-rated bonds have widened the most, because that is
+where the hyperscalers borrow. This report reads the spread, the supply, the ratings,
+Oracle’s quarter and the buyers who still come for a yield near 6%, and asks what $2
+trillion more in 2027 will cost.
+Global Markets Research · Credit Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The ICE BofA US Corporate Index spread closed at 99 basis points on Friday,
+AA +45%
+BBB +23%
+
+level with its 2026 high and 26 points above January’s low. Issuance passed the 2020 record in early
+November, at $1.88 trillion by LSEG’s count, and the five hyperscalers had sold $277 billion by then,
+Fitch says. The supply was absorbed at a widening price, steepest at the top of the ratings scale: AA
+spreads are 45% wider than at the end of 2025, BBB 23%. Buyers have stayed for a 5.89% yield. The
+risk for 2027 is supply of $1.9-2.4 trillion and one rating: Oracle, with $134.9 billion of debt at BBB−,
+burned $24.4 billion of free cash in its quarter. The market will take the bonds; the question is at what
+spread.
+IG index spread, 11 Dec
+
+IG effective yield
+
+IG issuance to 4 Nov
+
+Oracle debt, 30 Nov
+
+99bp
+
+5.89%
+
+$1.88tn
+
+$134.9bn
+
+2026 low 73bp (22 Jan);
+79bp at end-2025
+
+4.84% at end-2025; 6.03%
+peak on 5 Oct
+
+a record, above 2020;
+LSEG via press
+
+BBB− at S&P; $129.5bn
+on 31 May
+
+Exhibit 1. US investment-grade and BBB option-adjusted spreads since January 2024 (bp), with the index effective
+yield (%)
+BBB OAS, BP (R1) 124
+
+IG INDEX OAS, BP (R1) 99
+
+back to the 2026 high
+
+low 73bp,
+22 Jan 2026
+
+99bp, widest
+since May 2025
+
+Oracle FCF
+−$24.4bn in Q2
+
+Apr 2025:
+IG 121bp
+
+140
+124
+
+120
+
+99
+100
+
+80
+
+IG effective yield (%)
+
+yield peak
+6.03%, 5 Oct
+
+5.0
+2.5
+0.0
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+FRED / ICE BOFA, DAILY, 02JAN2024-11DEC2026
+
+Andra Markets
+
+Source: ICE BofA US Corporate Index and BBB US Corporate Index option-adjusted spreads and the US Corporate Index effective yield,
+via FRED (BAMLC0A0CM, BAMLC0A4CBBB, BAMLC0A0CMEY), daily, 2 January 2024 to 11 December 2026. ICE data used with
+permission via FRED.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US INVESTMENT GRADE AT YEAR-END
+
+1 OF 6
+
+1.0 The Spread
++20bp in 2026,
++26bp from
+the low
+
+Wider from the top down
+
+High-grade credit began 2026 at the tightest spreads of the century and has spent the year giving them
+back. The index option-adjusted spread, the extra yield over Treasuries after allowing for call options,
+touched 73 basis points on 22 January, widened to 94 in the March scare over software loans and
+private credit, and was back near 80 in mid-September. The second leg came with the bond sell-off of
+the autumn, when the ten-year Treasury yield peaked at 5.31% on 5 October, took the spread to 94 by
+the end of October and to 99 on 25 November, when AI borrowers’ bonds and default swaps were sold
+hardest (Andra Markets 2026-159). After a rally to 93 on 3 December, the Fed’s hike of 9 December
+and the selling of the lowest-rated debt took it back to 99 on Friday. That is still 22 points short of
+April 2025, when the spread reached 121, and it is a move in price, not in fear: the BBB spread, at 124,
+has widened by about as much as the index.
+
+BBB 124bp,
+widest since
+9 May 2025
+
+Exhibit 2. Investment-grade spreads by rating, end-2025 and 11 December 2026 (option-adjusted, bp)
+31 Dec 2025
+
+11 Dec 2026
+
+101
+
+100
+71
+
+75
+50
+
+AAA +47%
+AA +45%
+A +26%
+BBB +23%
+
+124
+
+125
+
+50
+
+82
+65
+
+49
+
+34
+
+25
+0
+
+AAA
+
+AA
+
+Single A
+
+BBB
+
+Source: ICE BofA AAA, AA, single-A and BBB US Corporate Indices, option-adjusted spreads, via FRED (BAMLC0A1CAAA,
+BAMLC0A2CAA, BAMLC0A3CA, BAMLC0A4CBBB), 31 December 2025 and 11 December 2026.
+
+AA: 22% of
+issuance to Oct
+(Fitch)
+
+The pattern by rating is the unusual part of the year. In a normal sell-off the weakest credits widen
+most in proportion. In 2026 the AAA spread rose from 34 to 50 basis points and the AA spread from 49
+to 71, increases of 47% and 45%, against 26% for single A and 23% for BBB. The top of the ratings
+scale has been repriced by its own supply. Fitch counts AA issuers as 22% of US investment-grade
+issuance through October, a share swollen by Alphabet, Microsoft, Meta and Amazon, which raise
+money in size, at long maturities and often at a concession to their existing bonds. A double-A
+company that needs $25 billion has to pay what a buyer of $25 billion demands, and every other
+double-A bond is marked against it. The widening is a cost of the AI build-out paid by every highgrade issuer, not a judgement on any one of them.
+
+1.5 The Supply
+$1.88tn to 4 Nov;
+2020: $1.86tn
+
+Meta: 6.55%
+for ten years
+
+A record, and a fifth of it AI
+
+The volume is a record however it is counted. LSEG data reported by Reuters put US investment-grade
+bond sales at $1.88 trillion on 4 November, above the full-year record of $1.86 trillion set in 2020,
+when companies borrowed to survive the pandemic. Fitch, which counts only non-financial corporate
+bonds in its universe, has $940 billion through October, 33% more than a year earlier, and the
+outstanding market at $6.6 trillion on 31 October against $6.2 trillion at the end of 2025. Its count for
+Alphabet, Amazon, Meta, Microsoft and Oracle is $277 billion through early November, more than
+double the same period of 2025. In 2020 companies borrowed to hold cash; in 2026 they borrowed to
+spend it, on data centres whose revenue arrives over a decade. We do not repeat the deal list here; the
+hyperscalers’ bonds of October and November are in Andra Markets 2026-178, and the financing gap
+they fill in 2026-50.
+The price of that paper tells the story of the second half. Meta’s ten-year bond of November carries a
+6.55% coupon, 66 basis points above the yield of the whole index today, for a company rated in the
+double-A range; its shares fell 4.1% on Monday to $659.14 and are flat for the year. Every deal of that
+size resets the price of the issuer’s older bonds, which is one reason Amazon chose a $13 billion
+convertible on 1 December, borrowing without adding to the supply of straight bonds.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AA 49 → 71bp
+
+US INVESTMENT GRADE AT YEAR-END
+
+2 OF 6
+
+hyperscalers
+$277bn to early
+Nov (Fitch)
+
+Exhibit A. Investment-grade spreads by rating in 2026 (option-adjusted, bp)
+
+Index
+
+31 Dec 2025
+
+2026 low
+
+2026 high
+
+11 Dec 2026
+
+Change in 2026
+
+US Corporate (all IG)
+
+79
+
+73 (22 Jan)
+
+99 (25 Nov, 11 Dec)
+
+99
+
++20
+
+AAA
+
+34
+
+31 (28 Jan)
+
+50 (11 Dec)
+
+50
+
++16
+
+AA
+
+49
+
+44 (22 Jan)
+
+72 (26 Nov)
+
+71
+
++22
+
+Single A
+
+65
+
+59 (22 Jan)
+
+82 (11 Dec)
+
+82
+
++17
+
+BBB
+
+101
+
+92 (29 May)
+
+124 (11 Dec)
+
+124
+
++23
+
+4.84%
+
+4.71% (23 Feb)
+
+6.03% (5 Oct)
+
+5.89%
+
++1.05 pts
+
+Effective yield, all IG
+
+Source: ICE BofA US Corporate Indices via FRED, daily closes to 11 December 2026 (the 14 December values were not yet published).
+Andra Markets arithmetic.
+
+2.0 The Ratings
+stars $57bn
+angels $36bn
+
+Few fallen angels, one large candidate
+
+Ratings have not been the problem. Barclays counts $57 billion of rising stars, bonds upgraded from
+high yield to investment grade, in 2026 to the end of October, the most since 2019 outside the postpandemic rebound, against $36 billion of fallen angels. The downgrades were concentrated: Centene’s
+$14.7 billion was the ninth-largest fallen angel on record and Paramount added $12.1 billion, together
+73% of the year’s volume. For 2027 Barclays expects $30-50 billion of rising stars and $20-30 billion
+of fallen angels, with Campbell’s and Celara the names its analysts flag. By the market’s usual
+measures, credit quality in high grade is improving; the funds that hold fallen angels have still had a
+poor year, with ANGL down 8.9% on price, because they hold the longest and lowest-rated bonds the
+index lets go.
+
+CNC + PARA:
+73% of angels
+
+Exhibit 3. Ratings migration in 2026 and Oracle’s debt ($ billions)
+
+one issuer,
+3.7 times the
+year’s angels
+
+135
+
+140
+120
+100
+80
+60
+
+57
+36
+
+40
+
+25
+
+20
+0
+
+Rising stars
+2026 to Oct
+
+Fallen angels
+2026 to Oct
+
+Fallen angels
+2027 forecast
+
+Oracle debt
+30 Nov 2026
+
+Sources: Barclays Research as quoted in a fund manager’s October 2026 corporate credit commentary (rising stars and fallen angels to
+end-October; 2027 forecast midpoints); Oracle Q2 FY2027 results, Exhibit 99.1, 14 December 2026 (notes payable and other borrowings
+at 30 November 2026).
+
+BBB− (S&P)
+Baa2 neg
+(Moody’s)
+
+The exception is Oracle. Its notes payable and other borrowings came to $134.9 billion on 30
+November, up from $129.5 billion at the end of May, and it is rated BBB− by S&P and Baa2 with a
+negative outlook by Moody’s (Andra Markets 2026-169). A fall below investment grade would be
+nearly four times this year’s total of fallen angels in one name. The second-quarter results published on
+Monday evening argue both ways. Revenue rose 38% to $22.1 billion and remaining performance
+obligations to $638 billion, but free cash flow was minus $24.4 billion in the quarter as capital
+spending was brought forward, and the company guides to about minus $5 billion in the second half of
+its fiscal year. Against that, it says the $20 billion raised in November, $10 billion of shares at $116 and
+$10 billion of notes, leaves it fully funded through fiscal 2030, excluding refinancing, and that $110
+billion of customer prepayments, customer-supplied hardware and vendor financing will defer cash
+outlays. The operating story was strong: GAAP operating income rose 57% to $7.4 billion, $42 billion
+of new cloud contracts were signed with Google, Meta and others, and the gigawatt campus at Abilene
+was finished early. For a creditor the operative words are ‘excluding refinancing’: $9.9 billion of notes
+and borrowings fall due within a year, and every one of them will be refinanced at today’s spreads. The
+shares closed at $98.60 on Monday, down 49.4% in 2026, and were indicated about 2.6% higher before
+Tuesday’s open.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US INVESTMENT GRADE AT YEAR-END
+
+3 OF 6
+
+FCF −$24.4bn;
+2H FY27 about
+−$5bn
+
+Exhibit B. Oracle’s second quarter of fiscal 2027, read as a creditor
+
+Item
+
+Q2 FY2027 What it means for bondholders
+
+Revenue; cloud infrastructure
+
+$22.1bn, +38%; $10.0bn, +146% contracts turning into sales
+
+Operating cash flow
+
+$6.4bn (+210%) rising, but a fraction of spending
+
+Free cash flow, quarter
+
+−$24.4bn capex pulled forward; FY27 still $90-95bn
+
+Notes and borrowings
+
+$134.9bn +$5.4bn since 31 May; cash $33.9bn
+
+Deferred outlays
+
+about $110bn prepaid $40bn, hardware $45bn, vendor $25bn
+
+Free cash flow guidance
+
+2H FY27 about −$5bn positive in the second half of FY2028
+
+Source: Oracle Corporation, Q2 fiscal 2027 results, press release and financial tables (SEC Form 8-K, Exhibit 99.1, 14 December 2026).
+Oracle’s fiscal year ends on 31 May. Ratings from Andra Markets 2026-169.
+
+2.5 The Buyers
+spread = 17%
+of the yield
+
+They buy the yield, not the spread
+
+Demand has held because most buyers of high grade, the insurers, pension funds and foreign
+institutions, buy a yield rather than a spread. The index yields 5.89%, a point more than at the start of
+the year; in our three-year FRED history it had never closed above 5.78% before late September. Of
+that yield, the spread is 0.99 points, about 17%; the rest is the Treasury curve, and the ten-year has
+risen 70 basis points in 2026 as the Fed turned to hiking. For a buyer who holds to maturity, the
+widening barely registers; for one who marks to market, the year has been poor but not a loss after
+income. The iShares investment-grade fund (LQD) is down 5.6% on price and 1.4% with distributions,
+the long Vanguard fund 2.2%, and the intermediate funds less than 1%. The last fortnight shows the
+trade-off: from 3 to 11 December the spread widened from 93 to 99 basis points while the yield fell
+from 5.99% to 5.89%, because the ten-year Treasury dropped from 5.08% to 4.88% after the Fed’s
+hike. The spread buyer was paid more and the yield buyer less.
+
+LQD: −5.6% price,
+−1.4% with
+income
+
+Exhibit 4. Total return in 2026 to 14 December, bond funds and the S&P 500 (%, with distributions)
+
+−1.4%
+
+LQD, IG corporate
+−2.2%
+
+VCLT, long IG
+IGIB, 5-10y IG
+
+−0.8%
+
+VCIT, 5-10y IG
+
+−0.8%
+
+ANGL, fallen angels
+FALN, fallen angels
+
+loans +3.5%:
+floating rate
+in a hiking year
+
+−3.0%
+−2.5%
+−0.3%
+
+HYG, high yield
+
++3.5%
+
+BKLN, loans
+
++3.1%
+
+SPY, S&P 500
+−3.0%
+
+−2.0%
+
+−1.0%
+
+0.0%
+
++1.0%
+
++2.0%
+
++3.0%
+
++4.0%
+
+Source: Yahoo Finance adjusted closes (dividends reinvested), 31 December 2025 to 14 December 2026. Andra Markets arithmetic.
+Price-only returns are 3-6 points lower for the bond funds.
+
+half pick IG
+as best value
+
+Investors still say high grade is the place to be. In Bloomberg’s Markets Pulse survey of 100
+respondents, taken from 6 to 16 November, half named investment grade as the best value in credit,
+against 12% for high yield and 8% for loans; the median forecast was for the US high-grade spread to
+be 96 basis points by the middle of 2027, against 88 on Bloomberg’s index when the survey closed.
+Friday’s close is already through that forecast. When the consensus favourite misses its year-ahead
+target in a month, the target is the thing to revise. The appetite is real, but it is an appetite for a yield
+near 6%; a Treasury rally that pulled the yield down without the spread narrowing would test it. The
+same survey put the median forecast for the US high-yield spread at 500 basis points by mid-2027,
+from 327, which is where the strain is expected to show (Andra Markets 2026-223).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US INVESTMENT GRADE AT YEAR-END
+
+4 OF 6
+
+median: 96bp
+by mid-2027
+
+Exhibit 5. The investment-grade effective yield, the ten-year Treasury yield and the index spread since January 2024
+(%)
+
+10y 4.88%
+on Friday
+
+IG effective yield
+
+Ten-year Treasury
+
+IG spread
+
+6.0%
+
+5.9%
+
+5.0%
+
+4.9%
+
+4.0%
+3.0%
+2.0%
+1.0%
+
+1.0%
+0.0%
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: ICE BofA US Corporate Index effective yield and option-adjusted spread (BAMLC0A0CMEY, BAMLC0A0CM) and the ten-year
+Treasury constant-maturity yield (DGS10), via FRED, daily, 2 January 2024 to 11 December 2026. The two yields are not of equal
+maturity; the index has a duration of about seven years.
+
+3.0 The 2027 Supply
+JPM: $2.1tn,
+tech and media
+$612bn
+
+Another record, by most counts
+
+The banks’ outlooks agree that next year will be at least as heavy. J.P. Morgan’s strategists forecast a
+record $2.1 trillion of US high-grade issuance, against about $2 trillion expected for 2026, with $612
+billion from technology and media and roughly $450 billion tied to the AI build-out; they expect
+merger-related bonds to fall by about half. Morgan Stanley and TD Securities both forecast $2.4
+trillion, Morgan Stanley with about $1.1 trillion of it net new debt; Bank of America, at $1.9 trillion,
+expects the hyperscalers to spread their borrowing across currencies and structures. Fitch adds the
+refinancing: about $1.5 trillion of investment-grade debt matures between 2027 and 2029 and will be
+replaced at higher coupons. Supply on that scale does not need a credit event to widen spreads; it only
+needs to arrive faster than the yield buyers’ cash.
+
+$1.5tn matures
+2027-29 (Fitch)
+
+Exhibit 6. Forecasts for US investment-grade issuance in 2027, against 2026 ($ trillions, gross)
+
+2.5
+2.0
+
+2.0
+
+2.4
+
+2.4
+
+Morgan Stanley 2027
+
+TD 2027
+
+every bank
+at or near
+a record
+
+2.1
+1.9
+
+1.5
+1.0
+0.5
+0.0
+
+2026 (JPM est.)
+
+BofA 2027
+
+JPM 2027
+
+Sources: J.P. Morgan (13 November 2026), Morgan Stanley, TD Securities and Bank of America 2027 outlooks, as reported by Bloomberg
+and The Private Banker; 2026 estimate is J.P. Morgan’s. Definitions differ slightly between banks.
+
+4.0 What to Watch
+
+January supply, then the agencies
+
+Issuance all but stops for the holidays and returns with force in the first two weeks of January, when
+the year’s largest borrowers usually come. The first hyperscaler deal of 2027 will set the price for the
+rest: how much it pays over its existing bonds, and whether it comes in dollars at all. The rating
+agencies will answer Oracle’s quarter in the coming weeks; S&P’s rating sits one notch above high
+yield and Moody’s two, and the index providers use the middle or the average of the agencies, so a
+single cut would not by itself move the bonds out of the index. A close above 100 basis points would
+take the index spread to its widest since the spring of 2025; a fall back toward 90 would say December
+was the Fed and the lowest-rated borrowers, not high grade.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US INVESTMENT GRADE AT YEAR-END
+
+5 OF 6
+
+watch: IG
+above 100bp
+
+Exhibit C. The calendar for high-grade credit
+
+Date
+
+Event
+
+Why it matters
+
+15-18 Dec
+
+Last issuance days of 2026
+
+whether the year ends above $2tn
+
+Late Dec
+
+Agency reviews after Oracle’s quarter
+
+BBB− at S&P is one notch from high yield
+
+5-16 Jan 2027
+
+January issuance window
+
+the first hyperscaler deal sets the concession
+
+27-28 Jan
+
+FOMC
+
+a third hike would lift the yield buyers’ bar
+
+Late Jan-Feb
+
+Hyperscaler Q4 results
+
+2027 capex budgets: the supply forecast
+
+Mid-Mar
+
+Oracle Q3 FY2027
+
+whether free cash flow turns as guided
+
+Sources: Oracle fiscal calendar and past reporting practice; Federal Reserve 2027 meeting calendar; issuance seasonality from past
+years. Dates other than the FOMC are indicative.
+
+5.0 Our Reading
+prefer A and
+BBB away from
+AI supply
+
+Own the yield, not the top tier
+
+High-grade credit ends 2026 sound and more expensive to borrow in, which is the right way round for
+a lender. Defaults are not the issue and upgrades outnumber downgrades. The issue is supply
+concentrated in a handful of the highest-rated names, and it has made the top of the ratings scale the
+worst place to be in 2026. We would own the yield, which is near the highest in three years, in single-A
+and BBB issuers outside the AI build-out, and stay underweight long-dated hyperscaler paper until
+January shows what the next $2 trillion costs. The tail risk is a single name: a downgrade of Oracle to
+high yield would push about $135 billion into a market whose year of fallen angels came to $36
+billion.
+
+reading: a record year that the market absorbed at a price. own the
+5.9% yield away from the AI issuers; stay light in long hyperscaler
+bonds into January; watch Oracle’s ratings
+Methodology and Source Notes
+Method. Spreads and yields are ICE BofA US Corporate Index option-adjusted spreads and effective yields, by rating, and the tenyear Treasury yield, all downloaded from FRED; FRED’s last value is for 11 December 2026, so the 14 December close is not
+included. Fund returns use Yahoo Finance adjusted closes to 14 December 2026. Oracle’s figures are from its Q2 fiscal 2027 earnings
+release (SEC Form 8-K, Exhibit 99.1, 14 December 2026), read for the items cited; its pre-market indication on 15 December is from
+Yahoo Finance. Not checked against a primary source: the LSEG issuance total (from press reports of Reuters data); Fitch’s issuance,
+outstanding, AA-share, hyperscaler and maturity figures (from a press summary of a Fitch report); Barclays’ rising-star and fallenangel figures (quoted in a fund manager’s commentary); the 2027 issuance forecasts (Bloomberg and The Private Banker); the
+Markets Pulse survey (Bloomberg, via The Star). Meta’s coupon and the hyperscaler deals are from Andra Markets 2026-178.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice. Data as of 15
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. ICE BofA indices and US Treasury via FRED; Oracle Corporation (SEC EDGAR); Yahoo Finance; LSEG and
+Reuters; Fitch Ratings; Barclays; J.P. Morgan; Morgan Stanley; TD Securities; Bank of America; Bloomberg; The Star; The Private
+Banker; Andra Markets 2026-50, 2026-159, 2026-169 and 2026-178.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US INVESTMENT GRADE AT YEAR-END
+
+6 OF 6
+
+the risk: a
+fallen giant

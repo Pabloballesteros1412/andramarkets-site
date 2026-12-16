@@ -498,12 +498,11 @@ secret and run **Deploy profile API** again. Tests: `cd worker && npm test`.
 ## Connect your AI
 
 Readers connect their own AI to Andra Markets through its MCP server (Model Context Protocol), an edge
-function of the site's Supabase project at `<SUPABASE_URL>/functions/v1/mcp`. Its code is not kept in this
-repository. It is read only and needs no account: it reads the close notes in full, lists the library's
-reports with their summary and a link to the PDF, and reads the calendar, rates, companies, dashboards,
-crypto, the careers guide and the Hedge Fund Data sets. The Research Library shows the address under
-"Connect your AI" with a Copy button (`MCP_URL` in `tools/build_site.py`; a repository variable `MCP_URL`
-overrides it). It does not yet read the text inside a report's PDF or the Filing Analyzer's findings.
+function of the site's Supabase project at `<SUPABASE_URL>/functions/v1/mcp`, kept in this
+repository (`supabase/functions/mcp/`; below, MCP server). It is read only and needs no account. The
+Research Library shows the address under "Connect your AI" with a Copy button (`MCP_URL` in
+`tools/build_site.py`; a repository variable `MCP_URL` overrides it). It reads every document of the
+galaxy: the reports' full text, the filings' brief, findings and pages, and the close notes.
 
 ## Liquidation cascades
 
@@ -679,7 +678,8 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
 
 - **What it reads.** It keeps no data. Each answer is read, and kept in memory for ten minutes, from
   two places that are already public: the repository's `data/` on `main` (close notes, the research
-  index, Interview Prep, Break into Wall Street, the technical topics, the recruiting calendar) and
+  index and each report's text in `data/reports/text/`, the filings the Filing Analyzer has read in
+  `data/filings/`, Interview Prep, Break into Wall Street, the technical topics, the recruiting calendar) and
   the live site (the header's search index, the calendar's rows, the JSON that Fed & Rates, Central
   banks, Recession watch, the dashboards, the company pages, World markets and FX carry in their pages, and each Hedge Fund Data screen's `data.js`). So
   it follows the site with no deploy of its own, **and it breaks if those change shape**: a change to
@@ -695,7 +695,15 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
   figures all the same. Not here: live quotes, news and analysts (the profile API's Finnhub and FMP keys and free quota are
   for the site's own pages) and TradingView's widgets, which give the site no data to pass on. A
   close note is handed out only when the site lists it, so a draft in `data/notes/` never is.
-- **Its nineteen tools**: `search_site`, `list_close_notes`, `get_close_note`, `list_research`,
+- **It reads every document of the Research Library** (owner, 16 Dec 2026: "quiero q la mcp lea todo").
+  An assistant cannot open a PDF, so `tools/report_text.py` writes each report's text to
+  `data/reports/text/<slug>.txt` (pdftotext, else pypdf) whenever a report is published
+  (`tools/publish_inbox.py`, `tools/import_report.py`), and `get_research_report` hands it out 40,000
+  characters at a time. `list_filings` and `get_filing` read the Filing Analyzer's work: the brief, every
+  finding with its phrase, section and page and, with `pages`, the filing's own text. Only reports and
+  filings their index lists are read: a slug or ticker is never used as a path by itself.
+- **Its twenty-two tools**: `search_site`, `list_close_notes`, `get_close_note`, `list_research`,
+  `get_research_report`, `list_filings`, `get_filing`,
   `get_calendar`, `get_company`, `get_dashboard`, `get_world_markets`, `get_fx`, `get_crypto`, `get_fed_rates`,
   `get_central_banks`, `get_recession_watch`,
   `get_weekly_markets_brief`, `search_interview_questions`, `get_technical_topic`,

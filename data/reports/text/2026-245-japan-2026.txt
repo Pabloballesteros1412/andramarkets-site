@@ -1,0 +1,840 @@
+Andra Markets · Global Markets Research
+Equities · Japan
+
+Thematic Research
+Report No. 2026-245 · Tuesday, 15 December 2026
+
+Analysis · Japanese equities at the end of 2026
+
+Japan’s Two Markets, and the
+Buyers Who Stayed
+The Nikkei 225 is up 16.6% this year and the Topix 11.9%, yet the Nikkei sits 19% below
+the record it set in June. The weak yen has not carried exporters, the Bank of Japan’s hikes
+have carried the banks, and Japanese companies buying their own shares have been a
+steadier buyer than foreigners. This report reads the indices, the sectors, the flows and
+Friday’s decision.
+Global Markets Research · Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Nikkei 225 closed at 58,683.56 on Monday 14 December, up 1.9% on the
+
+autos +4%,
+banks +23%
+
+day after a strong Tankan, 16.6% higher this year and 18.9% below its record of 72,366.34 on 25 June.
+The broader Topix, at 3,815.36, is up 11.9%. The gap tells the story of 2026: the chip and AI names
+that lifted the Nikkei to its record have since lost a third to a half, while banks, insurers and trading
+houses kept most of their gains. The weak yen did less than usual: with the dollar near 162 yen,
+carmakers are up 4% and machinery makers are down. Foreigners bought a net ¥9.2 trillion of
+Japanese shares from January to November but sold for five straight weeks into December; companies
+bought ¥8.4 trillion, every month. Our reading: a hike to 1.5% on Friday favours the domestic, ratesensitive winners over the exporters, and buybacks put a floor under the market that foreign selling has
+not broken.
+Nikkei 225, 14 Dec
+
+Topix, 14 Dec
+
+Foreign net buying
+
+Company net buying
+
+58,683.56
+
+3,815.36
+
+¥9.2trn
+
+¥8.4trn
+
++16.6% in 2026; record
+72,366.34
+
++11.9% in 2026; 3,408.97
+at end-2025
+
+Jan–Nov 2026; ¥5.4trn in
+2025 (JPX)
+
+Jan–Nov 2026; record
+¥10.5trn in 2025
+
+Nikkei −18.9%
+from 25 Jun
+record
+
+foreigners:
+−¥2.3 trn in
+five weeks
+
+Exhibit 1. Nikkei 225 and Topix since January 2025 (31 December 2025 = 100; Nikkei 225 % below its running high
+below)
+NIKKEI 225 (R1) 117
+
+25 Jun:
+72,366.34
+
+TOPIX (R1) 112
+
+chips lead, then give it back
+
+140
+120
+117
+112
+100
+80
+
+April 2025 tariff low
+
+60
+0
+
+Nikkei 225, % below its running high
+
+below −20%
+on 6 Nov
+
+−10
+−20
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 06JAN2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, Nikkei 225 (^N225) and the Amova Topix exchange-traded fund (1308.T) as the Topix line, 6
+January 2025 to 14 December 2026. Topix closes of 3,408.97 (30 December 2025) and 3,815.36 (14 December 2026) from JPX via
+Investing.com. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S TWO MARKETS
+
+1 OF 6
+
+1.0 A Record, Then a Bear Market
+first close
+above 60,000
+on 27 Apr
+
+TEL −50%
+SoftBank −59%
+from highs
+
+The Nikkei and the Topix part ways
+
+Japanese shares began 2026 at records after a 26.2% rise in the Nikkei and 22.4% in the Topix in 2025.
+The first half added more. The Nikkei closed above 60,000 for the first time on 27 April and reached
+72,366.34 on 25 June, 43.8% above where it started the year, as chip-equipment makers and SoftBank
+Group rode the AI boom. Then it broke. The Nikkei fell 6.0% on 6 November and closed more than
+20% below its record that day, and it fell another 5.1% on 20 November as the chip sell-off that hit
+Asia from 16 November ran on (Andra Markets 2026-124). The Topix, which weights companies by
+value rather than by share price, peaked later, in October, and is about 9% below its high. The Nikkei is
+still up more, because of a few heavy names: its ratio to the Topix has risen from 14.77 to 15.38 this
+year.
+
+NT ratio
+14.77 → 15.38
+
+Those heavy names are the year’s two halves in one. Tokyo Electron is 50.4% below its July high,
+SoftBank Group 59.3% below its June high and Advantest 36.5% below its October high; cable maker
+Fujikura, a favourite of the data-centre trade, has lost 71.4% since May. Yet Advantest is still up 35.4%
+for the year and Fast Retailing, the Nikkei’s largest weight, 36.2%. Monday’s 1.9% gain followed the
+Bank of Japan’s Tankan, in which large manufacturers’ sentiment rose to +27 from +24 in September
+(Andra Markets 2026-232).
+Exhibit A. Japan’s 2026 in numbers
+
+Measure
+
+31 Dec 2025
+
+14 Dec 2026
+
+Change
+
+2026 high (date)
+
+Nikkei 225
+
+50,339.48
+
+58,683.56
+
++16.6%
+
+72,366.34 (25 Jun)
+
+Topix
+
+3,408.97
+
+3,815.36
+
++11.9%
+
+October
+
+MSCI Japan ETF, in dollars (EWJ)
+
+$80.74
+
+$86.36
+
++7.0%
+
+$99.32 (6 Oct)
+
+Currency-hedged Japan ETF (DXJ)
+
+$48.05
+
+$56.72
+
++18.0%
+
+$61.29 (6 Oct)
+
+USD/JPY
+
+156.41
+
+161.41
+
+dollar +3.2%
+
+163.86 (29 Jul)
+
+BoJ policy rate
+
+0.75%
+
+1.25%
+
++0.50 pt
+
+1.5% expected 18 Dec
+
+Sources: Yahoo Finance closes; Topix closes from JPX via Investing.com and, for 30 December 2025, Jiji Press; USD/JPY Yahoo Finance
+daily closes (London; New York close on 14 December 161.80, per Andra Markets 2026-232); policy rate from Andra Markets 2026-161
+(hikes in June and on 24 September). ETF prices exclude dividends; DXJ tracks a dividend-weighted index, not the Topix.
+
+1.5 The Weak Yen
+
+hedged +18%
+unhedged +7%
+
+The textbook says a weak yen lifts Japanese shares by inflating exporters’ overseas profits. In 2026 it
+barely did. The dollar is up 3.2% against the yen and near 162, six yen above the 155.36 that large
+companies assume for the fiscal year in the Tankan, which leaves exporters room to beat their plans.
+But the market has not paid for it: automobile shares are up 4.0% and machinery is down 1.2%, against
+11.9% for the Topix, with US tariffs on Japanese cars and the AI rout in machinery outweighing the
+currency. For a dollar-based investor the weak yen has been a cost. The iShares MSCI Japan fund is up
+7.0% in dollars this year, while the WisdomTree fund that hedges the yen is up 18.0%.
+
+firms assume
+155.36
+
+The yen also brings a policy risk that exporters cannot ignore. Tokyo has spent ¥27.13 trillion
+defending the currency this year, and the desk sees the next line at 163–164 (Andra Markets 2026232). An intervention would strengthen the yen by two or three yen in a day, enough to hit exporters
+for a session but not to change their year.
+
+Tokyo spent
+¥27.13 trn
+
+2.0 Exporters Against Domestic Names
+banks +22.6%
+real estate −1.5%
+
+A tailwind that stopped blowing
+
+Banks win, builders lose
+
+The seventeen Topix sector funds show where the money went. Banks lead with 22.6% and other
+financials, mostly insurers and brokers, follow with 22.4%: each rate hike widens what banks earn on
+loans, and Mizuho is up 26.9% and MUFG 21.6%. Defensives did well too, pharmaceuticals rising
+18.1% with Takeda up 50.1% and foods 15.9%. At the bottom are the sectors that borrow or build: real
+estate, construction and machinery are slightly down, and steel and nonferrous metals have lost 5.1%
+after nearly doubling into June with the data-centre cable makers. The exporters sit in between.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S TWO MARKETS
+
+2 OF 6
+
+Takeda +50%
+Recruit +87%
+
+Exhibit 2. The seventeen Topix sectors in 2026 (% change, 31 December 2025 to 14 December 2026)
+
+Banks
+Financials ex banks
+Raw materials & chemicals
+Pharmaceuticals
+Commercial & wholesale trade
+Foods
+Electric appliances & precision
+IT & services
+Transportation & logistics
+Electric power & gas
+Retail trade
+Automobiles & transport equipment
+Energy resources
+Construction & materials
+Machinery
+Real estate
+Steel & nonferrous
+
++22.6%
++22.4%
++18.7%
++18.1%
++17.4%
++15.9%
++14.3%
++12.6%
++10.1%
+
+exporters in
+the bottom half
+
++7.9%
++6.6%
++4.0%
++1.8%
+−0.3%
+−1.2%
+−1.5%
+−5.1%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
++25.0%
+
+Source: Yahoo Finance daily closes of the NEXT FUNDS Topix-17 sector exchange-traded funds (1617.T to 1633.T), price change only.
+Andra Markets arithmetic.
+
+banks −20%
+from Sep high
+
+The ranking hides how far the leaders have fallen too. The banks fund is 19.6% below its high of 30
+September and electric appliances 23.0% below June’s; even the winners gave back a large part of the
+year in the autumn sell-off. What separates them is where the gains came from: the banks’ came from
+higher rates and the electricals’ from AI, and only one of those is still being paid for.
+Exhibit 3. Four Topix sectors in 2026 (31 December 2025 = 100)
+Banks
+
+Electric appl. & precision
+
+Automobiles
+
+160
+
+AI peak, Jun
+
+150
+
+Real estate
+
+banks peak, 30 Sep
+
+140
+130
+123
+
+120
+
+114
+
+110
+104
+98
+
+100
+90
+80
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes of NEXT FUNDS Topix-17 Banks (1631.T), Electric Appliances & Precision (1625.T), Automobiles &
+Transportation Equipment (1622.T) and Real Estate (1633.T) exchange-traded funds, 30 December 2025 to 14 December 2026.
+
+SoftBank
+−20.2%
+
+The largest companies tell the same story. Toyota, Japan’s biggest exporter, is up 2.8% this year and
+12.5% below its March high, and Sony 3.8%, although both earn much of their profit abroad. Honda,
+up 20.7%, is the exception among carmakers. The best performers among the leaders sell at home or to
+investors: Recruit, the staffing and job-search group, up 87.1%, Takeda 50.1%, Mitsubishi Corporation
+43.5% and Fast Retailing 36.2%. The losers are the AI and defence names of the first half: SoftBank
+Group down 20.2%, Mitsubishi Heavy Industries 21.7% and Nintendo 19.3%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S TWO MARKETS
+
+3 OF 6
+
+Toyota +2.8%
+Honda +20.7%
+
+Exhibit B. Japan’s large caps in 2026 (yen; change from 31 December 2025 and from the 2026 closing high)
+
+Company
+
+14 Dec
+
+2026
+
+From high
+
+High (date) Mainly
+
+Toyota Motor
+
+3,450
+
++2.8%
+
+−12.5%
+
+3,944 (2 Mar) exporter
+
+Sony Group
+
+4,178
+
++3.8%
+
+−7.4%
+
+4,513 (25 Nov) exporter
+
+Tokyo Electron
+
+7,821
+
++13.9%
+
+−50.4%
+
+15,760 (1 Jul) chips
+
+SoftBank Group
+
+3,512
+
+−20.2%
+
+−59.3%
+
+8,632 (2 Jun) AI investor
+
+MUFG
+
+3,031
+
++21.6%
+
+−20.2%
+
+3,799 (27 Jul) bank
+
+Recruit Holdings
+
+16,550
+
++87.1%
+
+−13.8%
+
+19,200 (30 Oct) services
+
+Mitsubishi Heavy Industries
+
+3,005
+
+−21.7%
+
+−42.2%
+
+5,195 (2 Mar) defence, power
+
+Source: Yahoo Finance daily closes, Tokyo listings, price change only. ‘Mainly’ is the desk’s shorthand for what drives each share.
+
+2.5 Governance and the Buyback
+TSE request,
+March 2023
+
+The steady buyer
+
+The most reliable buyer of Japanese shares this year has been Japanese companies themselves. Since
+the Tokyo Stock Exchange asked listed companies in March 2023 to manage with the cost of capital
+and their share price in mind, boards have sold cross-held stakes, raised dividends and bought back
+stock. The exchange’s own data show business corporations as net buyers in every month of 2026, ¥8.4
+trillion from January to November, after a record ¥10.5 trillion in 2025 and ¥7.9 trillion in 2024. Their
+purchases rose to ¥1.7 trillion in August and ¥1.3 trillion in November, when prices fell. Nomura
+counted ¥20.6 trillion of buyback programmes announced in 2026 by 25 August, more than the
+purchases so far, which leaves authority to keep buying into 2027.
+
+every month
+a net buyer
+
+Exhibit C. Who bought Japanese shares, 2022 to 2026 (net purchases, ¥ trillion; Tokyo and Nagoya exchanges)
+
+Investor
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026 (Jan–Nov)
+
+Foreigners
+
+−2.25
+
++3.12
+
++0.15
+
++5.41
+
++9.18
+
+Business corporations (buybacks)
+
++5.19
+
++4.90
+
++7.88
+
++10.47
+
++8.45
+
+Individuals
+
++1.18
+
+−2.92
+
+−2.01
+
+−3.58
+
+−2.41
+
+Trust banks (pensions)
+
+−0.39
+
+−6.02
+
+−3.77
+
+−6.56
+
+−6.57
+
+Investment trusts
+
+−0.12
+
+−1.00
+
+−1.11
+
+−1.39
+
+−2.08
+
+Source: Japan Exchange Group, Trading by Type of Investors (value, Tokyo and Nagoya, cash trading of brokerage clients), annual and
+monthly tables to November 2026. Andra Markets arithmetic. Business corporations’ net buying is the usual market proxy for share
+buybacks.
+
+3.0 Foreign Flows
+April:
++¥5.7 trn
+
+In early, out late
+
+Foreigners did most of their buying early. They bought a net ¥9.2 trillion from January to November,
+more than in any full year since at least 2022, but ¥5.7 trillion of it came in April alone, after the March
+sell-off, and ¥5.2 trillion more in January and February. From June to November they sold a net ¥1.3
+trillion, and they have now sold for five straight weeks, a net ¥2.3 trillion from 2 November to 4
+December, the latest data. Japanese pensions and households were sellers, as they have been for years:
+trust banks sold ¥6.6 trillion and individuals ¥2.4 trillion. Without the companies’ own buying, the
+autumn fall would have met far fewer buyers.
+The weekly data show who took the other side in the sell-off. In the five weeks to 4 December
+foreigners sold ¥2.3 trillion, ¥0.9 trillion of it in the week of 16 November alone, the week the Nikkei
+fell 5.1% in a day. Companies bought ¥1.6 trillion over the same five weeks, and trust banks, sellers
+for most of the year, turned buyers of ¥1.8 trillion, the pattern of pension funds topping up equities
+after a fall. Individuals sold ¥1.5 trillion into the decline. The floor under the market was domestic and
+institutional, and it is the part of the demand that the Bank of Japan’s decision is least likely to move.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S TWO MARKETS
+
+4 OF 6
+
+Nov: −¥1.7 trn
+week to 4 Dec:
+−¥0.6 trn
+
+Exhibit 4. Net purchases of Japanese shares by foreigners and by business corporations, by month in 2026 (¥ trillion)
+Foreigners
+
+Business corporations
+5.7
+
+6.0
+
+companies:
+never a
+net seller
+
+4.0
+2.8
+
+2.4
+
+1.9
+
+2.0
+0.8
+
+0.8
+
+1.7
+0.8
+
+0.6
+
+0.6
+
+0.3
+
+0.4
+
+0.8
+
+0.6
+
+0.9
+0.3
+
+1.3
+0.4
+
+0.0
+−0.7
+
+−0.8
+
+−2.0
+
+−1.7
+−2.3
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Aug
+
+Jul
+
+Sep
+
+Oct
+
+Nov
+
+Source: Japan Exchange Group, Trading by Type of Investors, monthly (Tokyo and Nagoya, value). January to November 2026; the
+December figure is published on 7 January 2027.
+
+3.5 The Bank of Japan on Friday
+1.5%: highest
+since 1995
+
+Good for banks, not for builders
+
+The Bank of Japan announces its decision around midday on Friday 18 December, and a quarter-point
+hike to 1.5%, the third of the year, is close to fully priced (Andra Markets 2026-161 and 2026-232).
+For equities the message matters more than the move. The ten-year government bond yield was
+2.555% on 11 December, and every step up in rates has so far helped banks and insurers and weighed
+on property and construction. A hawkish message would extend that split; a soft one would weaken the
+yen further and help exporters briefly, at the risk of intervention.
+
+10y JGB
+2.555%
+
+Exhibit D. Friday’s outcomes and Japanese shares (desk scenarios)
+
+Scenario
+
+Odds Yen
+
+Likely winners
+
+Likely losers
+
+Hike to 1.5%, ‘gradual’
+
+55% 161–164
+
+exporters, briefly
+
+banks lag
+
+Hike to 1.5%, hawkish
+
+35% toward 158
+
+banks, insurers
+
+real estate, exporters
+
+Hold at 1.25%
+
+10% test of 163.86
+
+real estate, growth
+
+banks; intervention risk
+
+Source: Andra Markets Strategy Desk; odds and yen ranges as in Andra Markets 2026-232. Odds are the desk’s judgement, not market
+pricing.
+
+4.0 Our Reading
+prefer:
+banks, insurers,
+buyback payers
+
+Own the buyers, not the currency
+
+Japan ends 2026 as two markets. One, led by chips and SoftBank, priced an AI boom and has lost a
+fifth of its value since June; the other, made of banks, insurers, trading houses and defensives, has
+gained on rising rates and on companies buying their own shares. We prefer the second into 2027: the
+Bank of Japan is still raising rates, the buyback authority is in place, and the weak yen is no longer a
+reason to own exporters. The Nikkei is the riskier index of the two, because of what it holds. The risk
+to this view is a sharp yen rally, from intervention or from a US slowdown, which in August 2024 hit
+banks as hard as exporters; a second is that foreign selling, five weeks old, outruns the companies.
+Exhibit E. The calendar for Japanese shares
+
+Date
+
+Event
+
+What to watch
+
+17–18 Dec
+
+Bank of Japan meeting; Ueda
+
+1.5%; how far rates go in 2027
+
+Weekly
+
+JPX investor flows (week to 11 Dec next)
+
+whether foreign selling continues
+
+30 Dec
+
+Last session of 2026
+
+the Nikkei’s yearly gain, now 16.6%
+
+7 Jan 2027
+
+JPX flows for December and 2026
+
+foreigners’ and companies’ totals
+
+Late Jan–Feb
+
+Third-quarter results (fiscal year to March)
+
+exporters’ guidance at 162 yen
+
+Sources: Bank of Japan; Japan Exchange Group release calendar for year-end data; Andra Markets 2026-161 and 2026-232. The results
+season is the usual timetable.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S TWO MARKETS
+
+5 OF 6
+
+risk: a sharp
+yen rally
+
+reading: own the domestic winners and the buyback payers, not the yen
+trade. the Nikkei is the riskier index
+Methodology and Source Notes
+Method. Index levels are Yahoo Finance closes for the Nikkei 225; the Topix line in Exhibit 1 is the Amova Topix exchange-traded
+fund, which tracks the index before dividends, and the Topix closes in the text are from JPX data via Investing.com (14 December)
+and Jiji Press (30 December 2025). Sector returns are the NEXT FUNDS Topix-17 sector ETFs, price only. Investor flows are Japan
+Exchange Group’s Trading by Type of Investors (value, Tokyo and Nagoya, brokerage), annual for 2022–2025, monthly for January–
+November 2026 and weekly to 4 December. USD/JPY, the Tankan and the BoJ path follow Andra Markets 2026-161 and 2026-232.
+Nomura’s ¥20.6 trillion buyback tally (27 August 2026) and the 27 April close above 60,000 are from secondary reporting, as is the
+role of US car tariffs. Scenario odds and the preference are the desk’s judgement. Data as of 15 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Japan Exchange Group (Trading by Type of Investors); Yahoo Finance; Investing.com; Jiji Press; Nomura
+Securities; Bank of Japan; Andra Markets 2026-124, 2026-161 and 2026-232.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S TWO MARKETS
+
+6 OF 6

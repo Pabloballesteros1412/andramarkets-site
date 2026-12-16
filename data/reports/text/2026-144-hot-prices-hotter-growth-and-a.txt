@@ -1,0 +1,952 @@
+A ndra M arkets · G lobal M arkets R esearch
+Macro · United States
+
+Thematic Research
+
+Report No. 2026-144 · Wednesday, 25 November 2026
+
+M acro R esearch · I nflation , G rowth and T rade
+
+Hot Prices, Hotter Growth and a
+New Tariff Wall: Three Releases
+That Settle December
+Core PCE inflation rose to 3.3% in October, the highest in three years, on the same
+morning that third-quarter GDP growth was revised up to 4.3% from 3.4% and the US
+Trade Representative proposed new tariffs of 15% to 35% on 14 trading partners. Each
+release alone would support a rate rise; together they leave the 9 December decision a
+question of size, not direction. This report reads the three documents line by line, separates
+what is strong from what is merely loud, and sets out what they mean for the Fed, for prices
+in 2027 and for the trade truce with China that expires on 10 January.
+Global Markets Research · Macro Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. At 8:30 a.m. the Bureau of Economic Analysis published two releases. The first
+
+growth 4.3%,
+not 3.4%
+
+three releases,
+one message
+
+showed the PCE price index up 0.3% in October and 3.8% from a year earlier, in line with forecasts,
+but core PCE up 3.3% on the year, a tenth above consensus and the highest since November 2023. The
+second raised third-quarter real GDP growth to 4.3% annualised from 3.4%, against a 3.5% consensus,
+the fastest quarter in three years, led by software investment and consumer spending. Minutes earlier
+the US Trade Representative had proposed Section 301 tariffs on China, the European Union, Japan
+and eleven other economies, with hearings from 25 January. Weekly jobless claims fell to 189,000 and
+the Fed’s Beige Book reported input costs rising faster than selling prices. Futures put the odds of a
+quarter-point hike on 9 December at about 98%. Demand is running hotter than the Fed knew in
+October, and a new cost shock is now on the calendar.
+C ore PCE (O ct , y / y )
+
+Q3 GDP (2 nd est .)
+
+N ew tariffs
+
+D ecember hike odds
+
+3.3%
+
+4.3%
+
+15-35%
+
+~98%
+
+consensus 3.2%
+
+from 3.4%
+
+on 14 economies
+
+January: 63%
+
+3.3% core:
+3-year high
+
+Exhibit 1. PCE inflation : headline back at its May peak , core breaks out of its range (% change from a year
+earlier )
+PCE price index, 12-month change
+4.0%
+
+Core PCE (ex food and energy)
+
+May peak 3.8%
+3.8%
+
+back at the
+May peak
+
+3.5%
+3.3%
+
+3.0%
+
+core stuck at 3.0-3.2% for 8 months
+
+Fed target is 2.0%: below the bottom of this chart
+2.5%
+Oct 25
+
+Jan 26
+
+Apr
+
+Jul
+
+Oct 26
+
+Source: BEA, Personal Income and Outlays, October 2026 (BEA 26-51), 25 Nov 2026; monthly values read from the BEA chart and
+rounded, as compiled by Voice for Liberty. September headline revised to 3.7% from 3.6%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HOT PRICES, HOTTER GROWTH, NEW TARIFFS
+
+1 OF 8
+
+1.0 The Price Report
+
+0.29% a month
+≈ 3.5% a year
+
+Headline met forecasts; the core did not
+
+The headline number was the least informative part of the release. PCE prices rose 0.3% on the month,
+down from 0.5% in September, because the gasoline shock paused: spending on gasoline and other
+energy goods fell $2.1 billion after adding $45.7 billion to September’s increase as first reported. The
+twelve-month rate still rose to 3.8% from a revised 3.7%, matching the May peak, the highest reading
+since 2023. The core is the story. It rose 0.3% for a second month, and Morningstar puts the unrounded
+figure at 0.29%, which compounds to roughly 3.5% a year (Andra Markets arithmetic), above the 3.3%
+twelve-month rate rather than below it. Core inflation had been confined to a 3.0-3.2% range from
+February to September; October broke it. Part of the two-tenths jump is a base effect, as a small
+increase in October 2025 dropped out of the window, but the monthly run-rate says the break is not
+only arithmetic. A core rate whose three-month pace is above its twelve-month pace is accelerating, not
+plateauing, and that is the reading that matters for a central bank with a 2% target that has now been
+missed for about five and a half years. Revisions made the recent past slightly worse too: the headline
+rates for August and September were each raised a tenth, to 3.5% and 3.7%, so the rate has now risen
+three months running (Andra Markets 2026-140).
+
+1.5 The Household Month
+
+real spending:
+0.0%
+
+Income rose, spending did not
+
+October’s household accounts look generous at first sight. Personal income rose $201.8 billion, or
+0.7%, almost double the 0.4% forecast, and real disposable income rose 0.5% after falling 0.2% in
+September. Consumer spending rose only 0.3%, short of the 0.4% expected, which after inflation
+meant real spending slipped $5.8 billion, a change that rounds to zero. The saving rate rose to 4.1%
+from a revised 3.6%. Two qualifications matter. First, part of the income gain was a one-time Medicare
+premium rebate: $90 paid to about 20.8 million people is roughly $1.9 billion, which BEA’s annualised
+convention turns into about $22 billion, a ninth of the rise in after-tax income (calculation by Voice for
+Liberty from CMS data; without it, disposable income still rose about 0.7%). Second, half of the $63.8
+billion spending increase came from two categories that are not a trip to the shops, ‘other nondurable
+goods’, which includes prescription drugs, and the final expenditures of nonprofit institutions;
+spending on motor vehicles fell $13.9 billion. TD Economics estimates that real goods spending fell
+0.2% while services rose 0.1%. Households earned more in October and bought the same amount.
+Exhibit 2. Income and spending : September versus October (% change from preceding month )
+September (revised)
+
+income up, spending flat: they saved it
+
+October
+
++1.00%
+
++0.7%
+
++0.75%
++0.50%
+
++0.5%
+
++0.6%
+
++0.5%
+
++0.3%
+
++0.3%
+
++0.25%
+
++0.3%
++0.1%
+
++0.0%
+
++0.00%
+-0.25%
+
+-0.2%
+
+-0.50%
+
+Personal income
+
+Real disposable income Nominal spending
+
+Real spending
+
+PCE prices
+
+Source: BEA, Personal Income and Outlays, October 2026, table ‘Personal Income and Related Measures’; September as revised.
+
+Exhibit 3. Personal saving rate , 2026 (%)
+
+5.0%
+
+Personal saving rate (% of disposable income)
+4.4%
+4.3%
+4.2%
+
+4.4%
+
+4.0%
+
+a bounce from a low
+3.9%
+
+3.6%
+
+Aug
+
+Sep
+
+4.1%
+
+3.0%
+2.0%
+1.0%
+0.0%
+
+Apr
+
+May
+
+partly a
+base effect
+
+Jun
+
+Jul
+
+Oct
+
+Source: BEA chart values as compiled by Voice for Liberty; September revised to 3.6% from 3.8%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HOT PRICES, HOTTER GROWTH, NEW TARIFFS
+
+2 OF 8
+
+$90 × 20.8m
+= $1.9bn
+
+2.0 The Growth Revision
+
++0.9 pts: biggest
+in 21 quarters
+
+From 3.4% to 4.3% in one estimate
+
+The second GDP estimate was the surprise of the morning. Real output grew at a 4.3% annualised rate
+in the third quarter, 0.9 points more than first reported and 0.8 points above consensus; quarter on
+quarter the economy grew about 1.1%. The size of the change is unusual: StockTitan’s review of
+BEA’s revision history finds that since 2021 the second estimate has differed from the first by about
+0.2 points on average, and that the largest previous move in 21 quarters was 0.7. Investment excluding
+inventories accounts for about half of the upgrade, its contribution rising from 1.66 to 2.10 points, led
+by intellectual property products and specifically software; equipment spending grew at a 21.8% rate,
+revised from 20.9%, the third consecutive quarter of double-digit growth in business investment.
+Consumer spending was revised to 4.2% from 3.8%, with goods revised up and services, mainly health
+care, revised down. One caution: current-dollar GDP was raised by 0.6 points, to 6.2%, while real GDP
+was raised by 0.9, so roughly a third of the upgrade reflects lower measured prices, largely new BLS
+price data for software, rather than more dollars spent. The economy was stronger than reported, but
+not by the full nine tenths in cash terms.
+
+a third of it
+is deflators
+
+Exhibit 4. Where the upgrade came from : contributions to Q3 real GDP growth (percentage points )
+First estimate (29 Oct)
++3
+
++2.52
+
+Second estimate (25 Nov)
+
+half the upgrade is investment
+
++2.78
++1.66
+
++2
+
++2.10
+
++1.61
+
++1.64
++0.90
+
++1
+
++0.97
+
++0
+-1
+-2
+
+trade still takes 3.2 pts
+
+-3
+-4
+
+Consumer spending
+
+Fixed investment
+
+Inventories
+
+-3.32
+
+Government
+
+-3.21
+
+Net trade
+
+Sources: BEA, GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026 (BEA 26-50); component contributions as compiled by
+StockTitan and Voice for Liberty. Totals: 3.4% and 4.3%; may not sum due to rounding.
+
+2.5 What Is Underneath
+
+ex-inventories:
+≈ 2.7%
+
+Domestic demand at 5.8%, trade taking 3.2 points
+
+The composition is more extreme than the headline. Consumer spending, fixed investment and
+government together contributed 5.85 points to growth (Andra Markets arithmetic from the
+contributions above), and real final sales to private domestic purchasers, the measure the Fed watches
+because it excludes inventories, trade and government, rose 5.8%, revised from 4.9% and the fastest
+since the second quarter of 2021. Against that, net trade subtracted 3.21 points, as imports rose and
+exports fell, and inventories added 1.64. Strip out restocking and growth was about 2.7%; a month ago
+the same calculation gave about 1.8%. The income side agrees with the spending side, which is not
+always the case: real gross domestic income rose 4.4%, against 2.3% in the second quarter. The
+quarterly PCE price index, at 2.1% annualised and 2.5% core, was unchanged, and the broader gross
+domestic purchases index was revised down to 2.7% from 3.0%; those figures describe July to
+September and sit oddly beside October’s 3.8%, a reminder that the summer lull in prices has already
+ended.
+Exhibit 5. Real GDP growth by quarter (annualised %, current BEA estimates )
+
+5.0%
+
+0.2% → 4.3% in three quarters
+4.0%
+
+4.0%
+
+4.3%
+
+3.9%
+
+3.0%
+
+2.5%
+
+2.2%
+
+2.0%
+1.0%
+0.0%
+
+0.2%
+
+0.1%
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: BEA; Q3 2026 second estimate. Year on year the economy was about 2.3% larger, because the series includes the near-zero fourth
+quarter of 2025.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HOT PRICES, HOTTER GROWTH, NEW TARIFFS
+
+3 OF 8
+
+C+I+G
+= 5.85 pts
+
+3.0 Profits Slow as Output Speeds Up
+
+The first look at third-quarter earnings
+
+The release also gave the first estimate of third-quarter corporate profits. Profits from current
+production rose $206.0 billion at an annual rate, after a $384.0 billion increase in the second quarter, a
+figure itself revised down from the $400.9 billion first reported and cited in our labour-share note
+(Andra Markets 2026-143). The increase was a little over half the spring’s, in a quarter when output
+accelerated from 2.2% to 4.3%. Profits are still 21.3% above their level a year earlier on StockTitan’s
+calculation from BEA data, so this is a deceleration from an exceptional pace, not a decline. But it fits
+what the Beige Book reported in the afternoon: input costs are rising faster than the prices firms can
+charge. If that persists, the record margins that underpin equity valuations depend on volumes
+continuing to grow at something like the third quarter’s pace, which few forecasters expect. Navy
+Federal’s Heather Long wrote that this level of GDP growth probably will not be sustained in 2027.
+
+$206bn vs
+$384bn
+
+Exhibit 6. Quarterly increase in corporate profits from current production ($ billion , annual rate )
+Increase in corporate profits from current production ($ billion, annual rate)
+$400B
+
+$384B
+
+$300B
+
+54% of the spring gain
+$206B
+
+$200B
+$100B
+$0B
+
+Q2 2026
+
+Q3 2026
+
+Source: BEA, GDP (Second Estimate) and Corporate Profits, Q3 2026. Q2 revised from $400.9 billion as first reported.
+
+3.5 Claims and the Beige Book
+
+8 of 12
+districts grew
+
+Two further releases completed the picture. Initial jobless claims fell to 189,000 in the week to 21
+November from 203,000, against 200,000 expected, and continuing claims dropped 95,000 to 1.697
+million. Holiday weeks distort the seasonal adjustment, but a claims figure below 200,000 is not what
+a cooling labour market produces. The Beige Book, prepared by the Atlanta Fed from information
+collected up to 16 November, was more mixed: eight of twelve districts reported slight to moderate
+growth and four no change, down from nine growing in October. Consumer spending was little
+changed, auto sales softened on fuel prices and interest rates, and housing weakened. On prices the
+wording was the important part: prices rose moderately, ‘as in the prior reporting period’, but input
+costs, including energy, transport, health care, insurance and tariffs, generally outpaced selling prices
+because customers resisted, and contacts expected both to keep rising. Wage growth was upgraded to
+moderate from modest. St. Louis described price increases as robust and widespread.
+
+4.0 The Tariff Proposal
+
+IEEPA struck
+down in Feb
+
+A labour market that is not loosening
+
+Section 301, fourteen economies, rates of 15% to 35%
+
+The third event of the morning was a trade announcement. The US Trade Representative issued
+determinations in 14 of the 16 Section 301 investigations it opened on 11 March into ‘structural excess
+capacity’ in manufacturing, finding the practices of China, the European Union, Japan, South Korea,
+Taiwan, India, Vietnam, Switzerland, Singapore, Indonesia, Malaysia, Thailand, Cambodia and
+Bangladesh unreasonable and a burden on US commerce; Mexico and Norway remain pending. It
+proposed additional ad valorem tariffs on nearly all imports from each. According to Baker
+McKenzie’s reading of the notices, the proposed rates run from 15% for the EU, Japan, Korea,
+Switzerland and Taiwan to as much as 35% for Vietnam, with twelve of the fourteen at or below 20%.
+China faces up to 20%, or up to 10% on a list of goods in an annex, with a further list exempt. The
+context is legal: the investigations are widely seen as the vehicle for rebuilding the tariff wall after the
+Supreme Court held the emergency-powers tariffs unlawful in February and after the temporary
+Section 122 duties, alongside the forced-labour tariffs of 10% and 12.5% on 60 economies announced
+in July. This is the second large batch of Section 301 tariffs in five months.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+189,000:
+no slack
+
+HOT PRICES, HOTTER GROWTH, NEW TARIFFS
+
+4 OF 8
+
+12 of 14 at
+or below 20%
+
+Exhibit 7. Proposed additional Section 301 tariffs : maximum rate by economy (%)
+Vietnam
+
+35%
+
+India
+
+25%
+
+China
+
+20%
+
+Singapore
+
+20%
+
+Indonesia
+
+18%
+
+Malaysia
+
+18%
+
+Thailand
+
+18%
+
+Cambodia
+
+18%
+
+Bangladesh
+
+18%
+
+European Union
+
+15%
+
+Japan
+
+15%
+
+South Korea
+
+15%
+
+Switzerland
+
+15%
+
+Taiwan
+
+15%
+0%
+
+5%
+
+10%
+
+15%
+
+20%
+
+ceilings, not final rates
+hearings: 25 Jan 2027
+
+25%
+
+30%
+
+35%
+
+40%
+
+Source: USTR notices of 25 Nov 2026 as summarised by Baker McKenzie Global Import Blog. Rates are ceilings (‘up to’), mostly net of
+existing Section 301 tariffs and, for the EU, Japan, Korea, Switzerland and Taiwan, net of MFN rates. Lower rates apply to Vietnam
+(20%), India (17%) and Singapore (10%) if they conclude agreements.
+
+4.5 What the Tariffs Would Do
+
+chips are
+exempt (232)
+
+Three details decide the economic effect. First, stacking. The China rate sits on top of the roughly 25%
+tariffs from the first Trump term on affected goods, so the combined rate on those lines would be about
+45%, and if USTR invokes its alternative rate of up to 40%, about 65% (Andra Markets arithmetic,
+before any netting, which the notices do not fully specify). The 20% figure matches the cap in the truce
+reached in Kuala Lumpur in October 2025, which expires on 10 January, fifteen days before the
+hearings begin; the escalation clause is leverage for that negotiation. Second, exemptions. For thirteen
+of the fourteen economies, goods already under Section 232 tariffs are excluded, which covers steel,
+aluminium, copper, vehicles and parts, wood, patented pharmaceuticals and, importantly for this year’s
+investment boom, semiconductors; the China notice has no such carve-out. Third, timing. Written
+comments are due on 5 January, hearings start on 25 January, and final action is expected in early
+2027, so nothing changes at the border this year. For inflation the proposal is a 2027 risk, not a 2026
+fact, but the Beige Book already lists tariffs among the costs firms cannot fully pass on, and thirdquarter imports rose despite existing duties. China called overcapacity a false issue.
+
+5.0 The Fed: Size, Not Direction
+
+real rate:
+≈ 0.6%
+
+Stacking, exemptions and 10 January
+
+A hike on 9 December and a live debate about January
+
+The federal funds target range is 3.75-4.00% after September’s increase and October’s hold, and the
+minutes released on 18 November showed nearly all officials expecting a quarter-point move in
+December, two raising the possibility of a larger one, and Governor Waller publicly backing a half
+point (Andra Markets 2026-129). Wednesday’s data arrived after that discussion and all of it leans the
+same way. Measured against core PCE, the real policy rate is about 0.6%: a 3.875% midpoint less
+3.3% (Andra Markets arithmetic). Against the headline it is roughly zero. And the policy rate sits 2.3
+points below nominal GDP growth of 6.2%, a gap that historically describes accommodative, not
+restrictive, policy. A quarter point would lift the real rate to about 0.8%. FWDBONDS’s Christopher
+Rupkey told Reuters it is ‘more urgent than ever’ for the Fed to move faster, arguing that inflation now
+looks driven by ordinary strong demand and not only tariffs and energy. RSM’s Joseph Brusuelas
+wrote that the bigger question is whether the Fed also raises in January and March; futures put January
+at about 63%. The counter-arguments are real but thinner: real spending was flat in October, the
+monthly core did not accelerate, and Northlight’s Chris Zaccarelli noted that market stress from the
+tariff announcement could yet argue for caution.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+20 + 25
+≈ 45% on China
+
+HOT PRICES, HOTTER GROWTH, NEW TARIFFS
+
+5 OF 8
+
+Waller: 50bp
+on the table
+
+Exhibit 8. Policy rate against inflation and nominal growth (%)
+
+7.0%
+
+real policy rate ≈ 0.6%
+
+rates 2.3 pts below nominal growth
+6.2%
+
+6.0%
+5.0%
+4.0%
+
+3.875%
+
+3.8%
+3.3%
+
+3.0%
+2.0%
+1.0%
+0.0%
+
+Fed funds (midpoint)
+
+Core PCE (12m)
+
+Headline PCE (12m) Nominal GDP (Q3, annualised)
+
+Sources: Federal Reserve (target range 3.75-4.00%, midpoint 3.875%); BEA (October PCE; Q3 current-dollar GDP 6.2% annualised).
+Real-rate calculations are Andra Markets arithmetic.
+
+5.5 Two Readings of the Same Numbers
+
+Demand boom or supply boom
+
+The administration reads the report differently. National Economic Council director Kevin Hassett said
+he expects more quarters of 4% growth and further upward revisions, and has argued that growth
+driven by new capacity, equipment and software, adds to supply as well as demand and need not
+require higher rates. There is something in this: a 21.8% rise in equipment spending and software-led
+investment do raise potential output, and productivity has been growing at 2.2% a year this cycle
+(Andra Markets 2026-143). But the supply reading has to explain why core inflation is rising at the
+same time, why net trade is subtracting more than three points as demand spills into imports, and why
+claims are below 200,000. Oxford Economics’ Ryan Sweet offered the middle view: the data give the
+Fed room to keep tightening, and tighter financial conditions would not noticeably slow growth until
+the second half of 2027. Markets, notably, did not trade the day as an inflation scare: Treasury yields
+fell, with the ten-year down about seven basis points to roughly 4.82%, as investors fleeing technology
+shares bought bonds (Andra Markets 2026-145).
+
+6.0 What to Watch
+
+Five dates before the tariffs can bite
+
+The sequence is tight. The November jobs report on 4 December is the last employment reading before
+the Fed meets; strong hiring with claims this low would strengthen the case for more than a quarter
+point, while weak hiring alongside 4.3% growth would point to productivity. The decision and new
+projections come on 9 December, with November CPI the next day. On 23 December BEA publishes
+the third GDP estimate and November PCE, which will show whether the saving rate holds without
+October’s one-time payment. In trade, comments close on 5 January, the China truce expires on 10
+January and hearings open on 25 January.
+
+7.0 Our Reading
+
+4 Dec, 9 Dec,
+10 Jan
+
+The data closed the question the minutes left open
+
+Before Wednesday the case for a December hike rested on inflation that was high but arguably energydriven, and on growth that looked solid rather than hot. After Wednesday the core rate is at a three-year
+high and accelerating on a monthly basis, underlying private demand grew 5.8% in the third quarter,
+the labour market shows no slack in the claims data, and firms tell the Fed that costs are outrunning
+prices. On our arithmetic the real policy rate is barely positive and well below nominal growth. That
+combination makes a quarter point on 9 December close to certain and keeps a larger move, and a
+January follow-up, on the table. The qualifications are that October’s income was flattered by a onetime payment, real spending was flat, a third of the GDP upgrade is deflator arithmetic, profits growth
+has halved and the strongest quarter in three years will not be repeated on most forecasts. The tariff
+proposal changes nothing in 2026 but adds a dated cost shock to 2027 and a hard deadline with China
+on 10 January. This is analysis, not investment advice.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Hassett vs
+Rupkey
+
+HOT PRICES, HOTTER GROWTH, NEW TARIFFS
+
+6 OF 8
+
+the verdict
+
+Exhibit A. Wednesday’s releases against expectations
+
+Indicator
+
+Previous
+
+Actual
+
+Consensus Reading
+
+PCE prices, m/m
+
+0.5%
+
+0.3%
+
+0.3% in line
+
+PCE prices, y/y
+
+3.7% (rev.)
+
+3.8%
+
+3.8% in line
+
+Core PCE, m/m
+
+0.3%
+
+0.3%
+
+0.3% in line
+
+Core PCE, y/y
+
+3.1%
+
+3.3%
+
+3.2% hotter
+
+Personal income, m/m
+
+0.3% (rev.)
+
+0.7%
+
+0.4% stronger
+
+Consumer spending, m/m
+
+0.6% (rev.)
+
+0.3%
+
+0.4% weaker
+
+Saving rate
+
+3.6% (rev.)
+
+4.1%
+
+n/a higher
+
+Q3 real GDP, annualised
+
+3.4% (adv.)
+
+4.3%
+
+Final sales to private domestic purchasers
+
+4.9% (adv.)
+
+5.8%
+
+n/a stronger
+
+203,000
+
+189,000
+
+200,000 tighter
+
+Initial jobless claims
+
+3.5% much stronger
+
+Sources: BEA; Department of Labor; consensus as reported by CNBC, Reuters, LSEG and Yahoo Finance.
+
+Exhibit B. Proposed Section 301 rates and the alternatives
+
+Economy
+
+Proposed (up to)
+
+Alternative or conditional rate
+
+China
+
+20% (10% on Annex A
+goods)
+
+up to 40% if engagement is inadequate
+
+Vietnam
+
+35%
+
+20% with a trade agreement
+
+India
+
+25%
+
+17% with a trade agreement
+
+Singapore
+
+20%
+
+10% with a trade agreement
+
+Indonesia, Malaysia, Thailand,
+Cambodia
+
+18%
+
+up to 25% if commitments
+unsatisfactory
+
+Bangladesh
+
+18%
+
+up to 20%
+
+EU, Japan, Switzerland
+
+15% (net of MFN)
+
+up to 20%
+
+South Korea, Taiwan
+
+15% (net of MFN)
+
+up to 25%
+
+Source: USTR notices of 25 November 2026 as summarised by Baker McKenzie. Mexico and Norway: no determination yet.
+
+Exhibit C. Calendar
+
+Date
+
+Event
+
+Why it matters
+
+4 Dec
+
+November jobs report
+
+last labour data before the Fed
+
+8-9 Dec
+
+FOMC meeting and projections
+
+size of the move; 2027 path
+
+10 Dec
+
+November CPI
+
+whether core keeps rising
+
+23 Dec
+
+Q3 GDP (third estimate); November PCE
+
+saving rate without the rebate
+
+5 Jan 2027
+
+Tariff comments due
+
+scope and exclusions
+
+10 Jan 2027
+
+US-China truce expires
+
+20% or 40% for China
+
+25 Jan 2027
+
+USTR hearings open
+
+final action expected early 2027
+
+Sources: BLS, Federal Reserve, BEA and USTR schedules.
+
+reading: core at 3.3% and rising, demand at 5.8%, claims under 200k
+and tariffs dated for January. the real policy rate is about 0.6%.
+december is settled; the argument now is january
+Methodology and Source Notes
+Method. This report is based on the BEA releases ‘Personal Income and Outlays, October 2026’ (BEA 26-51) and ‘GDP (Second
+Estimate) and Corporate Profits, 3rd Quarter 2026’ (BEA 26-50), the Federal Reserve’s November Beige Book, Department of Labor
+claims data and the USTR Section 301 notices of 25 November 2026, read directly where available and otherwise through Baker
+McKenzie, Reuters, CNBC, Fox Business, Yahoo Finance, TD Economics, Morningstar, StockTitan and Voice for Liberty. Monthly
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HOT PRICES, HOTTER GROWTH, NEW TARIFFS
+
+7 OF 8
+
+inflation and saving-rate series are read from BEA charts and rounded. Calculations marked Andra Markets arithmetic use rounded
+published figures and are not official estimates; market-implied probabilities are a snapshot from Wednesday morning. Data as of 25
+November 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. BEA; Federal Reserve (Beige Book, FOMC minutes); US Department of Labor; USTR; CMS; Baker McKenzie
+Global Import Blog; Reuters; CNBC; Fox Business; Yahoo Finance; Benzinga; TD Economics; Morningstar; StockTitan; Voice for
+Liberty; TheStreet; CME FedWatch; Andra Markets 2026-129, 2026-140, 2026-143 and 2026-145.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HOT PRICES, HOTTER GROWTH, NEW TARIFFS
+
+8 OF 8

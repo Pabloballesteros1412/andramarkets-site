@@ -1,0 +1,709 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · Media & Gaming
+
+Thematic Research
+
+Report No. 2026-131 · Friday, 20 November 2026
+
+T hematic R esearch · T ake -T wo & GTA VI
+
+GTA VI’s $2 Billion First Day:
+The Biggest Launch in
+Entertainment History and
+What It Means for Take-Two
+Grand Theft Auto VI launched on 19 November with a 99 Metacritic score and an
+estimated 24.6 million copies and $2.36 billion of sales through its first day, three times
+GTA V’s record. This report measures the launch against Take-Two’s guidance, analyses the
+company’s finances and valuation, and sets out what comes next: GTA Online, the PC
+version and the long tail that made GTA V a $230-million-copy franchise.
+Global Markets Research · Media & Gaming Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Sensor Tower estimates GTA VI sold about 24.6 million copies worth $2.36
+
+the record
+
+billion through launch day, nearly three times GTA V’s first day in 2013 and more than any film has
+taken in its opening weekend. On our arithmetic, the first day alone covers roughly 70% of the units
+JPMorgan believes Take-Two’s guidance assumes for the whole fiscal year, which makes the
+company’s $8.0-8.2 billion bookings outlook look conservative. Yet Take-Two’s shares, around $214,
+remain about 19% below their July high and have barely moved since launch, because investors had
+already priced a blockbuster. The launch has exceeded every expectation; the stock now depends on
+what comes after it.
+
+launch week
+
+D ay - one sales ( est .)
+
+M etacritic
+
+FY27 guidance
+
+TTWO share price
+
+$2.36B
+
+99
+
+$8.0-8.2B
+
+~$214
+
+24.6M copies
+
+best-reviewed ever
+
+net bookings
+
+−19% from July high
+
+Exhibit 1. First -day spending : GTA VI vs GTA V ($ billion )
+First-day consumer spending, Sensor Tower estimates ($ billion)
+$2.36B
+
+$2.50B
+
+$1.84B
+
+$2.00B
+
+x3
+
+$1.50B
+$1.00B
+
+$0.80B
+
+$0.50B
+$0.00B
+
+GTA V, day one (2013)
+
+GTA VI, by Thursday morning
+
+GTA VI, through launch day
+
+Sources: Sensor Tower estimates via Reuters/Investing.com (GTA V ~$0.8B; GTA VI $1.84B by Thursday morning) and Global Brands
+Magazine/GameSpot (24.6M units, $2.36B through launch day). Estimates of consumer spending, not Take-Two figures.
+
+1.0 The Launch in Numbers
+
+24.6M in
+a day
+
+Units, prices, reviews and platforms
+
+GTA VI went live at midnight local time on 19 November on PlayStation 5 and Xbox Series X|S, more
+than thirteen years after GTA V and after two delays, from autumn 2025 to May 2026 and then to
+November. Rockstar released the single-player campaign only: there is no PC version, no physical disc
+at launch beyond code-in-box editions, and no GTA Online mode yet. Sensor Tower estimated 19.1
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GTA VI AND TAKE-TWO
+
+1 OF 7
+
+million digital units and about $1.84 billion of spending by Thursday morning, rising to 24.6 million
+copies and $2.36 billion through the end of launch day, equivalent to about $96 per copy against a
+$79.99 standard price, which implies that a large share of buyers paid $99.99 for the Ultimate Edition.
+Pre-orders, which opened in June and accelerated sixfold after an extended trailer aired on Netflix in
+August, had reached an estimated $1.5 billion. The critical reception is without precedent: a Metacritic
+score of 99 from more than 150 reviews, tying The Legend of Zelda: Ocarina of Time for the highest
+score in the site’s history, with Ocarina reaching it on just 22 reviews. The main criticisms are a 30frames-per-second target on all consoles, clunky combat and a slow opening. Sensor Tower’s prelaunch data split purchases about 74% PlayStation and 26% Xbox. All sales figures so far are thirdparty estimates; Take-Two has said only that demand was ‘unprecedented’.
+Exhibit A. Launch fact sheet
+
+Item
+
+Detail
+
+Source
+
+Release
+
+19 Nov 2026, PS5 and Xbox Series X|S
+
+Rockstar
+
+Price
+
+$79.99 standard; $99.99 Ultimate
+
+PlayStation Store
+
+Day-one sales (est.)
+
+24.6M copies; $2.36B
+
+Sensor Tower
+
+Pre-orders (est.)
+
+~$1.5B
+
+press reports
+
+Metacritic
+
+99 (150+ reviews)
+
+Metacritic
+
+Platform split of pre-orders
+
+~74% PS5 / 26% Xbox
+
+Sensor Tower
+
+PC version
+
+not announced (reports suggest Q1 2027)
+
+Tom’s Hardware (unconfirmed)
+
+GTA Online
+
+not announced (reports suggest Q1 2027)
+
+press reports (unconfirmed)
+
+Development budget
+
+reportedly $1B+ (not disclosed)
+
+Reuters
+
+Sources as listed.
+
+Exhibit 2. How big ? GTA VI against entertainment records ($ billion )
+
+bigger than any film launch
+
+Consumer spending ($ billion)
+$2.50B
+
+$2.36B
+
+$2.00B
+$1.50B
+
+$1.20B
+
+$1.00B
+
+$0.80B
+
+$0.50B
+$0.00B
+
+GTA VI first day (est.) Avengers: Endgame global opening weekend (2019) GTA V first day (2013)
+Sources: Sensor Tower (GTA VI, GTA V); widely reported box-office data (Avengers: Endgame’s ~$1.2B global opening weekend, April
+2019). Spending estimates, not like-for-like revenue.
+
+2.0 What the Launch Means for Take-Two’s
+Numbers
+
+Gross spending, net bookings and
+guidance
+
+Sensor Tower’s figures measure what consumers paid, not what Take-Two books. Digital console sales
+pass through Sony’s and Microsoft’s stores, which keep a share of each sale, typically around 30%, and
+Take-Two reports net bookings after those fees. JPMorgan’s analysis provides a useful bridge: it
+estimated in September that Take-Two’s guidance embedded about 34 million GTA VI units and that
+each additional 5 million units adds about $275 million of bookings, roughly $55 per unit. Applying
+$55 to 24.6 million units suggests day-one net bookings of about $1.35 billion. The company has
+guided its December quarter to net bookings of $3.35 billion to $3.5 billion, against $1.76 billion a
+year earlier; with the rest of the portfolio running at about $1.6 billion a quarter, the guide implies GTA
+VI contributes something like $1.75 billion to $1.9 billion in the quarter. On these assumptions, the
+launch day alone delivered about three-quarters of that, with six weeks of the quarter, including Black
+Friday and Christmas, still to run. Wells Fargo has already raised its fiscal-year forecast to 65 million
+copies and $9.76 billion of net bookings, 19% above its previous estimate and about 20% above the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GTA VI AND TAKE-TWO
+
+2 OF 7
+
+from $2.36B
+to bookings
+
+midpoint of company guidance, and Jefferies models bookings above the top of the range. These are
+estimates and the bridge is approximate, but the direction is clear: barring an unusual collapse in sales
+after launch, Take-Two’s guidance looks conservative.
+Exhibit 3. GTA VI units : guidance , day one and forecasts (million )
+
+day one = 72% of the guide
+
+GTA VI copies (million)
+70.0M
+
+65.0M
+
+60.0M
+50.0M
+40.0M
+
+34.0M
+
+30.0M
+
+24.6M
+
+20.0M
+10.0M
+0.0M
+
+Units in Take-Two guidance (JPMorgan Sold
+est.) through launch day (Sensor Tower)Wells Fargo forecast for fiscal 2027
+Sources: JPMorgan via Yahoo Finance/Investing.com (~34M embedded in guidance); Sensor Tower (24.6M through launch day); Wells
+Fargo via TrendingTopics and The World Data (65M for fiscal 2027).
+
+Exhibit 4. Take -Two net bookings by quarter ($ billion )
+
+the GTA VI quarter
+
+Take-Two net bookings by quarter ($ billion)
+$4.00B
+
+$3.42B
+$3.00B
+
+$2.00B
+
+$1.76B
+
+$1.58B
+
+$1.60B
+
+$1.39B
+
+$1.00B
+
+$0.00B
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Q3 FY27 guide (mid)
+
+Sources: Take-Two earnings releases (Q3 FY26 per Trefis; Q4 FY26, Q1 FY27, Q2 FY27); Q3 FY27 guidance midpoint ($3.35-3.5B).
+
+Exhibit 5. Annual net bookings : actual , guidance and forecasts ($ billion )
+Take-Two net bookings / revenue ($ billion)
+
+$9.76B
+
+$10.00B
+$8.00B
+
+guidance looks conservative
+$9.00B
+
+$8.10B
+$6.72B
+
+$6.00B
+$4.00B
+$2.00B
+$0.00B
+
+FY2026 (actual)
+
+FY2027 guidance (mid)
+
+FY2027 Wells Fargo
+
+FY2028 consensus (revenue)
+
+Sources: Take-Two (FY26 $6.72B; FY27 guidance $8.0-8.2B); Wells Fargo ($9.76B); Motley Fool (FY28 consensus revenue ~$9B).
+
+3.0 Take-Two Before the Launch
+
+Q2: −18%
+
+A weaker core business, waiting for GTA VI
+
+The launch arrives at the right time for Take-Two, because the rest of the business has been soft. In the
+quarter to September, net bookings fell 18% to $1.60 billion, slightly below the company’s own $1.621.67 billion range; recurrent consumer spending, in-game purchases that make up 81% of bookings,
+fell 9%, driven by NBA 2K27, which had the second-highest launch in the series’ history but still came
+in below forecast; mobile bookings, mostly from Zynga, fell 13%; and the company reported a GAAP
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GTA VI AND TAKE-TWO
+
+3 OF 7
+
+net loss of $54 million. Over the first half, operating cash flow was negative $173.5 million as the
+company spent on GTA VI marketing and development, while cash and short-term investments fell to
+$1.67 billion against $2.52 billion of debt. Take-Two had $2.49 billion of capitalised software
+development costs and licences on its balance sheet at the end of September, largely GTA VI; those
+costs will now be amortised against revenue, which is one reason GAAP earnings guidance for the
+fiscal year, $0.57 to $0.75 a share, looks so low relative to bookings. For the December quarter the
+company guides GAAP EPS of $1.30 to $1.44 and EBITDA of $651 million to $698 million, and for
+the year EBITDA of about $1.0 billion to $1.1 billion and operating cash flow above $1 billion. Fiscal
+2026 had itself been strong, with net bookings up 19% to $6.72 billion, about $750 million above
+initial guidance, which suggests management guides conservatively.
+Exhibit 6. Take -Two balance sheet and cash flow ($ billion )
+
+GTA VI sits on the balance sheet
+
+Take-Two balance sheet, 30 Sep 2026 ($ billion)
+
+$2.58B
+
+$2.52B
+
+$2.50B
+
+$1.67B
+$1.50B
+
+$0.50B
+
+$-0.17B
+
+$-0.50B
+
+Cash and short-term investments
+
+Total debt
+
+Capitalised software development
+H1 FY27 operating cash flow
+
+Source: Take-Two Q2 FY27 earnings release (30 September 2026). Capitalised software includes current and non-current portions.
+
+Exhibit B. Take-Two guidance for fiscal 2027 and the December quarter
+
+Metric
+
+Q3 FY27 (Oct-Dec)
+
+FY27 (to Mar 2027)
+
+Net bookings
+
+$3.35-3.50B
+
+$8.0-8.2B
+
+GAAP net revenue
+
+$3.27-3.42B
+
+$7.98-8.18B
+
+GAAP EPS
+
+$1.30-1.44
+
+$0.57-0.75
+
+EBITDA (non-GAAP)
+
+$651-698M
+
+$1,024-1,082M
+
+Operating cash flow
+
+n.a.
+
+over $1.0B
+
+Source: Take-Two Q2 FY27 earnings release (9 November 2026).
+
+4.0 The Stock
+
+Why a record launch did not move it
+
+Take-Two’s shares tell a story of expectations. They hit a 52-week low of $187.63 in March after a
+sector sell-off, rallied to a high of $265.94 on 7 July as pre-orders opened, then fell back on leaked
+footage in August and on weak recurrent spending, closing at $207.40 on 9 November, down 19.5% for
+the year. They rose 8.3% after the second-quarter report, swung around $228 on 13 November, fell
+about 10.5% in the two sessions before launch as hedge funds shorted the stock, according to Mizuho’s
+Jordan Klein, and jumped 6.2% to $216.61 on 18 November when reviews landed; on launch day they
+fell about 1%, in a market that dropped 2%. The Motley Fool notes that Take-Two traded at 1.4 times
+sales when GTA V launched in 2013 but about 5.7 times sales before GTA VI, and on consensus
+earnings of $6.95 a share for fiscal 2027 and $10.09 for fiscal 2028 the shares trade at about 31 and 21
+times earnings. Analysts remain positive, with an average target of about $284 according to Stock
+Analysis, B. Riley at $300 and Bank of America at $368. The paradox is familiar: when an event is
+certain and widely anticipated, its success is largely in the price, and the stock moves on what was not
+expected, which now means the size of the beat against guidance, the timing of GTA Online and the
+PC version, and the health of the rest of the portfolio.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GTA VI AND TAKE-TWO
+
+4 OF 7
+
+priced in
+
+Exhibit 7. Take -Two share price in 2026 ($)
+
+−19% from the July high
+
+Take-Two share price ($)
+$300
+
+$266
+$250
+
+$228
+$207
+
+$200
+
+$204
+
+$188
+
+$217
+
+$214
+
+18 Nov
+
+19 Nov*
+
+$150
+$100
+$50
+$0
+
+27 Mar (low)
+
+7 Jul (high)
+
+9 Nov
+
+13 Nov
+
+17 Nov*
+
+Sources: Admiral Markets (52-week low and high); Investing.com (9 Nov); Simply Wall St (13 Nov); games.gg and The World Data (18
+Nov; ~10.5% fall in prior two sessions). *17 Nov derived and 19 Nov approximate (Reuters: ~1% fall).
+
+Exhibit 8. Valuation then and now : price /sales (x )
+Take-Two price / sales (x)
+7.0x
+
+much is priced in
+5.7x
+
+6.0x
+5.0x
+4.0x
+3.0x
+2.0x
+
+1.4x
+
+1.0x
+0.0x
+
+At GTA V launch (2013)
+
+Before GTA VI launch (2026)
+
+Source: Motley Fool via BBN Times.
+
+Exhibit 9. Price /earnings on consensus estimates at ~$214 (x )
+Price / earnings at ~$214 (x)
+35x
+
+31x
+
+30x
+25x
+
+21x
+
+20x
+15x
+10x
+5x
+0x
+
+FY2027 consensus EPS ($6.95)
+
+FY2028 consensus EPS ($10.09)
+
+Sources: Investing.com (consensus EPS $6.95 FY27 and $10.09 FY28); Andra Markets arithmetic.
+
+5.0 The Long Tail
+
+230M copies
+
+What GTA V teaches about GTA VI’s value
+
+The economic value of a Grand Theft Auto game lies less in its launch than in the decade after it. GTA
+V sold about $800 million on its first day in 2013 and $1 billion in three days, then kept selling across
+three console generations to nearly 230 million copies by 2026, while GTA Online, launched two
+weeks after the game, turned a one-off purchase into a recurring revenue stream; GTA products still
+generated 12.6% of Take-Two’s revenue in the first half of fiscal 2027, thirteen years after release. Red
+Dead Redemption 2 has sold more than 80 million copies since 2018. GTA VI starts from a far larger
+base, with 24.6 million copies on its first day, but two of the levers that made GTA V a cash machine
+are still to come. The first is GTA Online for GTA VI, not yet announced; reports suggest early 2027,
+and analysts expect it to be large, with Bank of America forecasting $2.2 billion of GTA Online
+bookings in fiscal 2028 and Jefferies about $2.6 billion in fiscal 2028 and $3.3 billion in fiscal 2029.
+The second is the PC version, which for GTA V arrived about 18 months after the console launch and
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GTA VI AND TAKE-TWO
+
+5 OF 7
+
+for GTA VI could come as early as the first quarter of 2027 according to unconfirmed reports. The
+Ultimate Edition adds a third: Take-Two classifies the $20 premium over the standard edition as
+recurrent consumer spending, which improves the quality of revenue.
+Exhibit 10. Rockstar franchises : copies sold -in to date (million )
+
+the long tail is the prize
+
+Copies sold-in / sold (million)
+250M
+
+230M
+
+200M
+150M
+100M
+
+80M
+
+50M
+
+25M
+
+0M
+
+GTA V (2013-2026)
+
+Red Dead Redemption 2 (2018-2026)
+
+GTA VI (through launch day)
+
+Sources: Take-Two proxy statement 2026 (GTA V nearly 230M; Red Dead Redemption 2 over 80M); Sensor Tower (GTA VI through
+launch day).
+
+6.0 Beyond Take-Two
+
+Consoles, Sony, Microsoft and the economy
+
+GTA VI is also a hardware event. PS5 unit sales rose 22% in September and hardware revenue 43%,
+according to Circana, as buyers prepared for the launch, while Xbox Series sales fell 27%; Sony ran
+the game’s marketing campaign and a GTA VI PS5 bundle, and Sensor Tower’s data suggest about
+three-quarters of copies were bought for PlayStation. Sony earns a platform fee on every digital copy
+sold through its store, which on the day-one estimates could be worth several hundred million dollars.
+The launch also comes as console prices have risen, with some models at $649.99, partly reflecting
+higher memory costs driven by AI data-centre demand, a reminder that the AI build-out reaches even
+consumer electronics (Andra Markets 2026-125). The broader economic impact is real but small in
+macro terms: GTA VI’s first-day spending exceeds any film opening, and reports of workers taking
+leave to play echo past launches, but $2 billion to $5 billion of spending is a rounding error in a $30
+trillion economy. Its significance is rather as evidence that consumers will still pay premium prices for
+premium entertainment even as inflation squeezes real incomes.
+
+7.0 Risks
+
+consoles
+
+What could still go wrong
+
+Exhibit C. Key risks
+
+Risk
+
+Why it matters
+
+Post-launch decay
+
+sales after the first weeks determine whether guidance is beaten by a little or a lot
+
+Online timing
+
+recurrent spending from GTA VI depends on an online mode not yet announced
+
+Core portfolio
+
+NBA 2K and mobile bookings are falling
+
+Amortisation
+
+$2.5B of capitalised costs will weigh on GAAP earnings
+
+Valuation
+
+5.7x sales and ~31x FY27 earnings already price success
+
+Technical criticism
+
+30 fps target; possible patches and reputational risk
+
+Concentration
+
+one franchise drives most of the investment case
+
+Andra Markets assessment.
+
+8.0 Our Reading
+
+A historic launch, a fully valued stock
+
+On every available measure GTA VI is the most successful launch in entertainment history: the bestreviewed game ever recorded, an estimated 24.6 million copies and $2.36 billion on its first day, and a
+pace that already covers most of what Take-Two’s guidance seems to assume for the year. The financial
+consequence is likely to be guidance raised in February and a fiscal 2028 in which bookings approach
+or exceed $9 billion to $10 billion. The investment debate is different. At around 31 times this year’s
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GTA VI AND TAKE-TWO
+
+6 OF 7
+
+the verdict
+
+and 21 times next year’s consensus earnings, the shares already discount a blockbuster; what can still
+move them is the scale of the beat, the timing and monetisation of GTA Online, the PC release and
+whether the rest of the portfolio stabilises. GTA V showed that the real value of a Grand Theft Auto
+game is built over a decade, not a day. This is analysis, not a recommendation to buy, sell or hold any
+security.
+
+reading: the biggest launch in entertainment history beats Take-Two’s
+own assumptions; the stock already expected it, and now trades on GTA
+Online and the long tail
+Methodology and Source Notes
+Method. This report uses Take-Two’s SEC filings (Q2 FY27 earnings release, 10-Qs and 2026 proxy statement), Sensor Tower
+estimates as reported by Reuters, Investing.com, GameSpot and Global Brands Magazine, review data from Metacritic as reported by
+Forbes, Kotaku and others, analyst estimates from JPMorgan, Wells Fargo, Jefferies, Bank of America, B. Riley and Oppenheimer as
+reported, Circana hardware data, and market data from Investing.com, Simply Wall St, Admiral Markets, Trefis, the Motley Fool and
+Yahoo Finance, as of 20 November 2026. Sales figures are third-party estimates; Take-Two has not published launch figures.
+Conversions from consumer spending to net bookings are Andra Markets estimates. Not a recommendation on any security.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Take-Two SEC filings; Sensor Tower (as reported); Reuters; Investing.com; GameSpot; Global Brands Magazine;
+Metacritic; Forbes; Kotaku; Trending Topics; XTB; games.gg; The World Data; CryptoTicker; BBN Times; Motley Fool; Yahoo
+Finance; Simply Wall St; Admiral Markets; Trefis; TIKR; Invezz; Circana (via Tech Insider); Andra Markets 2026-125.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GTA VI AND TAKE-TWO
+
+7 OF 7

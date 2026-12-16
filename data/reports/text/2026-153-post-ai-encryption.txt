@@ -1,0 +1,647 @@
+A ndra M arkets · G lobal M arkets R esearch
+Technology · Cryptography
+
+Thematic Research
+
+Report No. 2026-153 · Thursday, 3 December 2026
+
+E vent R esearch · AI, E ncryption and M arkets
+
+‘Post-AI’ Encryption: Tech
+Giants Urge an Urgent Upgrade
+as Bitcoin Falls 13%
+Eight of the largest US technology companies, Anthropic among them, urged organisations
+to move to post-quantum cryptography “as soon as possible”, hours after an NSA warning
+about discoveries disclosed by AI companies. The trigger is AI-assisted mathematics, not a
+quantum computer, and the only published result is theoretical. Markets did not wait:
+bitcoin fell 13% and security stocks rose 7%.
+Global Markets Research · Technology Research Desk
+
+Prepared by Andra Markets
+
+Disclosure: this report was prepared with the assistance of Claude, an AI model developed by
+Anthropic, a signatory of the joint statement and the author of research discussed here. Readers
+should weigh the sections on Anthropic accordingly.
+
+Coverage summary. On Wednesday 2 December the National Security Agency told operators of
+
+two NSA texts,
+two messages
+
+fear priced,
+details unknown
+
+national security systems to “immediately” accelerate their move to post-quantum cryptography,
+saying frontier AI companies had “responsibly disclose[d] recent discoveries” affecting cryptography
+in use, a “significant threat” to systems holding sensitive information. A joint statement with the White
+House cyber office and CISA said those advances do not present “an immediate and widespread
+threat”. Late that night eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft,
+OpenAI and Oracle, urged organisations to “accelerate the migration as soon as possible”. Cloudflare’s
+Matthew Prince wrote that the companies had been “briefed on something”, that it is “a big deal”, and
+that systems using RSA or elliptic-curve cryptography should be assumed at risk. The only published
+research, Anthropic’s, has no practical impact on systems in use today. The policy message is urgent,
+the published evidence is theoretical, and the gap between them is where the market is trading. What
+has been disclosed to governments has not been disclosed to investors.
+B itcoin , 24 hours
+
+S ignatories
+
+C yber stocks
+
+−13.4%
+
+8
+
++7.4%
+
+≈ $51,900
+
+incl. Apple, Google, OpenAI
+
+average, pre-market
+
+not a quantum
+computer: AI
+
+S hown attack on MLKEM
+
+>2^1000
+quantum operations
+
+Exhibit 1. Thursday ’s pre -market winners and losers (% change from Wednesday ’s close )
++46.8%
+
+Arqit
++33.9%
+
+SEALSQ
++25.2%
+
+BTQ Technologies
++9.3%
+
+Cloudflare
+Palo Alto Networks
+
++8.4%
+
+CrowdStrike
+
++7.4%
+-11.0%
+
+Coinbase
+Strategy
+-30%
+
+-10%
+
+sellers: anything
+built on keys
+
+crypto: −11 to −17%
+
+-16.9%
+
+-20%
+
+cyber: +7-9%
+
+post-quantum
+small caps
+
++0%
+
++10%
+
++20%
+
++30%
+
++40%
+
++50%
+
+Sources: StockTitan live blog (Arqit, SEALSQ, BTQ, 9:01 a.m. ET); TECHi (Cloudflare, Palo Alto, CrowdStrike, Coinbase, Strategy,
+about 8:31 a.m. ET). Pre-market figures, not closes.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+‘POST-AI’ ENCRYPTION
+
+1 OF 6
+
+1.0 What Anthropic Published
+
+CIRG told
+on 16 Nov
+
+AES: 200-800×,
+impractical
+
+The research at the centre of the episode was published on Monday 30 November: four theoretical
+papers on lattice cryptography, the mathematics behind the NIST standards ML-KEM (FIPS 203) for
+key exchange and ML-DSA (FIPS 204) for signatures, with proofs fully formalised in the Lean 4 proof
+assistant. According to Anthropic, an internal research model found the results. The main paper gives a
+quantum algorithm for the Module-LWE and Module-SIS problems over a family of structured lattices
+whose cost grows more slowly than earlier attacks as the ring dimension rises, and it can recover
+NTRU keys in the same setting. The catch is in the parameters. ML-KEM and ML-DSA fix the ring
+dimension at 256 and add security by increasing the number of modules, and in that regime the
+algorithm is slower than existing attacks. Even under assumptions that favour the attacker, breaking the
+smallest standardised settings would take “far more than 2^1000” quantum operations, according to the
+Cryptography Incident Review Group, with which Anthropic shared the findings on 16 November.
+There is no improvement for attackers using ordinary computers and none against unstructured lattices.
+Anthropic’s own summary is that “the results do not have practical, real-world consequences for
+today’s security systems”. It is a mathematical advance about how lattice schemes scale, not a keyrecovery tool.
+The concern is less this result than the trend it extends. In July Anthropic reported that Claude Mythos
+Preview had improved the best known attack on Hawk, a lattice signature candidate in NIST’s
+additional-signature process, within 60 hours, after the scheme had survived two years and two rounds
+of human review; the attack roughly halved its security level at the 256-bit setting studied, and Hawk
+was later withdrawn. Mythos also found a technique that improves the best attacks on a reduced,
+seven-round version of AES-128 by 200 to 800 times, still “completely impractical” at about 2^105
+chosen plaintexts. Each result was small in practical terms; together they show AI systems finding new
+cryptanalysis faster than the human review cycle that standards rely on. Validation remains the
+bottleneck: Anthropic said the AES attack took about a week to find and nearly a month to verify.
+
+1.5 Why Washington Moved
+
+‘immediately
+accelerate’
+
+Hawk: 60 hours
+after 2 years
+
+Reuters could not
+reconcile them
+
+Eight companies and a briefing nobody will describe
+
+The industry statement is short. The signatories “strongly support” the government guidance, urge
+organisations to “accelerate the migration as soon as possible”, and say they are working to support
+organisations and governments in implementing the change across the internet. Microsoft and Apple
+confirmed their participation to Reuters; Oracle did not respond, and some versions of the list included
+SpaceX while others did not. The most consequential words came from outside it. Prince wrote: “Do
+not ignore this. Do not underestimate it,” adding that the companies had been briefed, that it is a big
+deal, that details cannot yet be shared, and that the new standards might be “more appropriately called
+post-AI”. His advice to treat anything using RSA or elliptic-curve cryptography as at risk goes further
+than any published result: Anthropic’s papers concern lattice schemes, not RSA, and Tom’s Hardware
+notes that RSA remains intact on the public record. The statement asks for action on evidence the
+public has not seen, which is unusual for companies that compete on almost everything else.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+n = 256 is
+fixed in ML-KEM
+
+An urgent advisory and a reassuring one
+
+The government response was unusually fast and internally inconsistent. The NSA advisory told
+owners of national security systems to “prioritize implementation” of its Commercial National Security
+Algorithm Suite 2.0 and to “identify quantum-vulnerable cryptographic dependencies and establish
+modernization plans”, citing AI rather than quantum computers as the reason for urgency. The joint
+statement with ONCD and CISA, published the same day, said recent advances do not pose an
+“immediate and widespread threat” and called for industry and government to “expeditiously
+upgrade”. Reuters said it could not reconcile the two, and some cryptographers read the NSA’s
+wording as a sign that officials had been shown undisclosed results. The policy framework already
+existed: NIST finalised its first three post-quantum standards in August 2024, and President Trump
+signed Executive Order 14412 in June to speed the transition. The UK government said it would issue
+guidance on moving to post-quantum cryptography, and US Homeland Security officials sought talks
+with Anthropic and OpenAI. Governments are not saying encryption is broken; they are saying the
+timetable has shortened.
+
+2.0 The Joint Statement
+
+SpaceX: listed
+in some versions
+
+Four papers, a galactic attack and no practical break
+
+‘POST-AI’ ENCRYPTION
+
+2 OF 6
+
+‘post-AI’
+standards
+
+2.5 Rumour Versus Record
+
+‘Factoring in P’:
+a rumour
+
+What has not been shown
+
+The vacuum has filled with speculation. On 24 November the computer scientist Scott Aaronson wrote,
+in a passage he later struck through, that he had heard rumours that one or both leading labs were
+sitting on “Factoring in P”, a result that would make RSA easy to break; Nature and The Guardian
+quoted him. On 28 November a post on X claimed a frontier lab had cracked 2048-bit RSA, and Elon
+Musk replied that he had heard the same “from a few people”. None of this is supported by any
+published paper, and the US joint statement explicitly rules out an immediate, widespread threat.
+Ciaran Martin, the former head of the UK’s National Cyber Security Centre, called the labs’ silence “a
+clown show”. The Cryptography Incident Review Group has asked AI companies to disclose which
+systems they tested, how much effort each received and which resisted. Until that happens, every claim
+about RSA is unverified, and investors are being asked to price a risk whose size only a few people
+know.
+
+3.0 Crypto Takes the Hit
+
+bitcoin keys:
+elliptic curves
+
+Bitcoin falls 13%, Strategy 17%
+
+Cryptocurrencies were the most direct casualty because their ownership model rests entirely on publickey signatures. Bitcoin and Ether use elliptic-curve signatures, the family Prince singled out and the
+one Shor’s algorithm would break on a large enough quantum computer; moving a blockchain to new
+signature schemes requires coordinated upgrades that take years, and coins in old addresses cannot be
+migrated by anyone but their owners. Bitcoin fell 13.4% in the 24 hours to 13:31 UTC on Thursday, to
+about $51,866, trading between $50,923 and $60,003, according to CoinGecko data compiled by
+TECHi; on its estimate that is about $161 billion of market value. Ether fell 9.1% to about $1,527.
+Before the open, Strategy, the largest corporate bitcoin holder, was down 16.9% and Coinbase 11.0%,
+while the iShares Bitcoin Trust was 12.1% lower. The fall came on top of a long decline: bitcoin is
+58.9% below its October 2025 record of $126,080. A threat that is years away for banks may be more
+immediate for an asset whose security is only its cryptography.
+Exhibit 2. Bitcoin : record , 24-hour range and Thursday ’s level ($ thousand )
+
+−13.4% in 24 hours
+
+$126.1k
+
+$140k
+$120k
+$100k
+$80k
+
+$60.0k
+
+$51.9k
+
+$50.9k
+
+$60k
+$40k
+$20k
+
+Record (Oct 2025)
+
+24h high
+
+24h low
+
+3 Dec, 13:31 UTC
+
+$0k
+
+Source: CoinGecko data via TECHi, 24 hours to 13:31 UTC on 3 December 2026; record from October 2025.
+
+Exhibit 3. Distance below highs : crypto assets and stocks (%)
+Coinbase
+
+−65.3%
+
+Strategy
+
+−64.4%
+−58.9%
+
+Bitcoin
+−0%
+
+−20%
+
+−40%
+
+−60%
+
+two-thirds
+off the top
+−80%
+
+−100%
+
+Source: TECHi. Bitcoin against its October 2025 record; Coinbase and Strategy against their past-year high closes, at Thursday premarket prices.
+
+3.5 The Winners
+
+≈ $76bn added
+
+‘a clown show’
+
+Security vendors, post-quantum specialists and quantum hardware
+
+Money moved to the companies that sell the fix. Before the open, Cloudflare rose 9.3% to $360.56,
+close to its high, Palo Alto Networks 8.4%, CrowdStrike and Zscaler 7.4%, Okta 7.3%, Fortinet 6.9%
+and SentinelOne 5.3%; TECHi estimates the seven added about $76 billion of market value. Small
+post-quantum specialists moved far more: Arqit rose about 47%, SEALSQ 34% and BTQ
+Technologies 25% at 9:01 a.m. ET, according to StockTitan. Quantum computing stocks also rose,
+IonQ and D-Wave by about 8-9% and Rigetti 6-8% in early trading, although the trigger was AI rather
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+‘POST-AI’ ENCRYPTION
+
+3 OF 6
+
+$161bn of
+value in a day
+
+than progress in quantum hardware and the three remain down 31-61% this year. Some of the logic is
+sound: every organisation that follows the guidance needs new certificates, key management and
+network equipment. Some is thematic: the companies whose machines would run the attacks are not
+the ones that benefit from defending against them, and IonQ reported an adjusted EBITDA loss of
+$134 million last quarter.
+
+the threat came
+from AI, not
+qubits
+
+Exhibit 4. Cybersecurity stocks before Thursday ’s open (% change from Wednesday ’s close )
++9.3%
+
+Cloudflare
++8.4%
+
+Palo Alto Networks
++7.4%
+
+CrowdStrike
+Zscaler
+
++7.4%
+
+Okta
+
++7.3%
++6.9%
+
+Fortinet
++5.3%
+
+SentinelOne
++0%
+
++2%
+
++4%
+
++6%
+
+average +7.4%
++8%
+
++10%
+
++12%
+
+Source: TECHi, Dec 2 closes against Dec 3 pre-market prices (about 8:31 a.m. ET).
+
+Exhibit 5. Quantum computing stocks : Thursday ’s jump against the year to date (%)
+
+3 Dec pre-market (%)
+
+Year to date, incl. today (%)
+
++7.7%
+
++7.7%
+
++5.5%
+
++10%
+-10%
+-30%
+
+-30.9%
+
+a bounce inside a bear market
+IonQ
+
+-50%
+
+-50.7%
+-61.4%
+
+Rigetti
+
+D-Wave
+
+-70%
+
+Sources: TECHi (pre-market changes and year-to-date at pre-market prices). Later in the morning 24/7 Wall St. had IonQ and D-Wave up
+about 9% and Rigetti 8%.
+
+4.0 The Broader Market
+
+A risk-off morning with other culprits
+
+Equity futures fell about 1% before the open, and at about 9:50 a.m. ET the S&P 500 was down
+roughly 0.6-0.8%, the Dow 0.7% and the Nasdaq-100 0.1%. Encryption was not the only story:
+Salesforce fell about 9% and C3 AI 17% after results, initial jobless claims dropped to 181,000, which
+supports the case for a Fed rate rise on 9 December, and Jensen Huang testifies in public to the Senate
+Banking Committee today (Andra Markets 2026-152). The encryption news nonetheless explains the
+pattern within sectors: the clearest moves were in crypto, security and quantum, three groups that
+rarely move together on a single headline.
+
+4.5 What Migration Means
+
+hybrid keys:
+classic + PQC
+
+Harvest now, decrypt later
+
+The practical case for urgency does not depend on any secret result. Data encrypted today can be
+stored and decrypted later, the “harvest now, decrypt later” risk, so information that must stay secret
+for a decade is already exposed to whatever cryptanalysis exists in ten years. Reviewers recommend
+the highest standardised security level each application can support, hybrid designs that combine a
+classical and a post-quantum algorithm so that security holds if either survives, such as X25519 with
+ML-KEM-768, and crypto agility, the ability to swap algorithms quickly. NIST has added HQC, a
+code-based scheme, as a backup to ML-KEM and published SLH-DSA, a hash-based signature, so not
+every standard rests on lattices. For banks, payment networks and cloud providers the cost is large but
+spread over years; for blockchains it requires agreement among users. The investment theme is real; its
+timing depends on budgets, not headlines.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+‘POST-AI’ ENCRYPTION
+
+4 OF 6
+
+futures −1%
+
+5.0 Our Reading
+
+Urgency without evidence is a risk in itself
+
+Two things are true at once. The published research, including Anthropic’s, does not break anything in
+use: the lattice attack needs more than 2^1000 quantum operations against the standards, and the
+earlier AI results against Hawk and reduced-round AES were impractical. Yet the NSA, eight of the
+largest technology companies and Cloudflare’s chief executive are telling the world to move faster,
+while referring to a briefing whose content is secret. Markets have responded as if the worst rumours
+might be true, selling bitcoin by 13% and buying security vendors and post-quantum micro-caps. Until
+the undisclosed findings are described, the honest position is uncertainty: the migration is justified on
+its own merits, the price moves are driven by information asymmetry, and the gap between what
+governments know and what investors know is now the main risk. This is analysis, not investment
+advice.
+Exhibit A. Which cryptography is affected by what has been published
+
+System
+
+Used for
+
+Basis
+
+Status on the public record
+
+RSA, elliptic curves (incl.
+bitcoin, Ether)
+
+web, payments,
+signatures, wallets
+
+factoring,
+discrete logs
+
+broken by a large quantum computer
+(Shor); no published AI break
+
+ML-KEM (FIPS 203)
+
+key exchange
+
+Module-LWE
+
+theoretical quantum attack, >2^1000
+operations; safe in practice
+
+ML-DSA (FIPS 204)
+
+signatures
+
+ModuleLWE/SIS
+
+same as ML-KEM
+
+FN-DSA (FIPS 206,
+planned)
+
+signatures
+
+NTRU lattices
+
+NTRU key recovery shown in the
+theoretical setting
+
+SLH-DSA (FIPS 205)
+
+signatures
+
+hash functions
+
+not affected
+
+HQC (backup)
+
+key exchange
+
+error-correcting
+codes
+
+not affected
+
+Hawk (candidate)
+
+signatures
+
+lattices
+
+security halved by Claude Mythos
+(July); withdrawn
+
+AES-128 (7 of 10 rounds)
+
+symmetric encryption
+
+block cipher
+
+attack improved 200-800×; still
+impractical
+
+Sources: Anthropic as reported by The Quantum Insider, CSO Online and PQShield; Cryptography Incident Review Group; NIST.
+
+Exhibit B. Timeline
+
+Date
+
+Event
+
+Aug 2024
+
+NIST finalises ML-KEM, ML-DSA and SLH-DSA
+
+Jun 2026
+
+Executive Order 14412 to speed the transition
+
+Jul 2026
+
+Claude Mythos weakens Hawk; Hawk later withdrawn
+
+16 Nov 2026
+
+Anthropic shares lattice findings with the CIRG
+
+24-28 Nov
+
+Rumours about RSA spread on blogs and X
+
+30 Nov
+
+Anthropic publishes four lattice papers
+
+2 Dec
+
+NSA advisory; NSA/ONCD/CISA joint statement
+
+2-3 Dec (night)
+
+Joint statement by eight technology companies
+
+3 Dec
+
+Bitcoin −13%; cyber and quantum stocks rise
+
+Sources as in the text.
+
+reading: the published attack needs more than 2^1000 quantum
+operations. the warning says move now. the market sold bitcoin 13% on
+a briefing nobody has described
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+‘POST-AI’ ENCRYPTION
+
+5 OF 6
+
+the verdict
+
+Methodology and Source Notes
+Method. This report draws on reporting by Reuters (via The National), Fortune, Al Jazeera, Tom’s Hardware, The Register, CSO
+Online and The Quantum Insider, on PQShield’s technical analysis and on market data from TECHi (CoinGecko), StockTitan and 24/7
+Wall St. Market figures are pre-market or early-session readings on 3 December, not closes. The content of the briefing referred to by
+Cloudflare’s chief executive has not been disclosed; rumours about RSA are reported as rumours. Conflict of interest: this report was
+prepared with the assistance of Claude, an AI model developed by Anthropic, a signatory of the joint statement and the author of the
+research discussed. Data as of about 16:00 CET, 3 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. Reuters via The National; Fortune; Al Jazeera; Bloomberg; Tom’s Hardware; The Register; CSO Online; The
+Quantum Insider; PQShield (Design & Reuse); TECHi; StockTitan; 24/7 Wall St.; NSA; CISA; NIST; Andra Markets 2026-152.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+‘POST-AI’ ENCRYPTION
+
+6 OF 6

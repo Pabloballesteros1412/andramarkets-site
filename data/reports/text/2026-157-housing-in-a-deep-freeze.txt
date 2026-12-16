@@ -1,0 +1,698 @@
+Andra Markets · Global Markets Research
+Macro · US Housing
+
+Thematic Research
+Report No. 2026-157 · Friday, 11 December 2026
+
+Analysis · Existing-Home Sales, November
+
+A Deep Freeze: US Home Sales
+Fall to a 15-Year Low With
+Mortgage Rates Above 7%
+Sales of previously owned homes fell 6.2% in November to an annual rate of 3.49 million,
+the lowest since July 2010, and the median price slipped below its level of a year earlier
+for a second month. The 30-year mortgage rate is 7.23%, a full point above a year ago,
+although the ten-year Treasury yield has barely moved since the Fed began to hike.
+Builders are cutting prices, their shares have fallen hardest in a falling market and Lennar
+reports next week. This report reads the data, the arithmetic of a mortgage payment and
+what the Fed can and cannot do about it.
+Global Markets Research · Economics Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The National Association of Realtors reported on 9 December that existing-
+
+rate spread
+181 → 231 bp
+
+home sales fell to a seasonally adjusted annual rate of 3.49 million in November, down 6.2% from a
+revised 3.72 million in October and 14.7% from a year earlier, with declines in all four regions.
+Inventory rose to 1.50 million homes, or 5.2 months of supply, and the median price fell 0.1% from a
+year earlier to $409,400. The cause is the rate. Freddie Mac’s 30-year fixed rate averaged 7.20% in
+November against 6.24% a year earlier, and the gap between the mortgage rate and the ten-year yield
+has widened by half a point since September, so the Fed’s hikes have reached home buyers even
+though long Treasury yields have not risen. Builders are absorbing the shock with price cuts, and their
+shares show it: Builders FirstSource is down 48% this year and Lennar 26%, against a 2.9% gain in the
+S&P 500. The market is not crashing; it has stopped, and prices are only now starting to give.
+Existing-home sales, Nov
+
+30-year mortgage, 10 Dec
+
+Median existing-home
+
+3.49m
+
+7.23%
+
+price
+
+NAHB builder sentiment,
+Nov
+
+−14.7% y/y; lowest since
+Jul 2010
+
+a year ago: 6.22%
+
+$409,400
+
+25
+
+−0.1% y/y, 2nd straight fall
+
+lowest since April 2012
+
+lowest since
+July 2010
+
+frozen,
+not falling
+
+Exhibit 1. Freddie Mac 30-year mortgage rate and the 10-year Treasury yield since January 2023 (%; bp)
+30Y MORTGAGE RATE (R1) 7.23
+
+US 10Y YIELD (R1) 4.92
+8.00
+
+Treasuries
+flat, mortgages
+up
+
+7.23
+
+Oct 2023 peak: 7.79%
+
+6.00
+
+Feb 2026 low: 5.98%
+
+4.92
+
+4.00
+
+Mortgage rate minus 10-year yield (bp)
+200
+
+spread back at
+2025 levels
+
+0
+2024
+
+2025
+
+2026
+
+FRED, weekly, 05JAN2023-10DEC2026
+
+Andra Markets
+
+Source: FRED (MORTGAGE30US, weekly, to 10 December 2026; DGS10, daily, taken on or before each mortgage survey date, latest 9
+December). Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A DEEP FREEZE
+
+1 OF 6
+
+1.0 The Sales
+Oct revised
+to 3.72m
+
+Fewest closings in fifteen years
+
+November’s figure is the lowest annual rate of sales since July 2010, when the market was still
+working through the foreclosure wave, and it is 14.7% below a year earlier. It was not a surprise to the
+Realtors. ‘Fewer buyers signed contracts in October as mortgage rates climbed to a multiyear high,’
+NAR chief economist Lawrence Yun said in the release. ‘November’s closings largely reflect the
+impact of those higher borrowing costs.’ Pending home sales, which count contracts rather than
+closings, had fallen 4.7% in October to an index of 63.0, the lowest since the series began in 2001 and
+a record low for a second month, so the drop in closings was written a month earlier. Yun added that
+rates ‘have eased modestly since then and may be near a peak’; the weekly survey has hovered
+between 7.11% and 7.28% since early November, which is easing only in the narrowest sense.
+
+contracts signed
+in October
+
+Exhibit 2. Existing-home sales, November 2025 to November 2026 (millions, seasonally adjusted annual rate)
+
+two months, −0.48m
+
+5.00
+4.09
+
+4.27
+
+4.00
+
+4.02
+
+4.13
+
+4.01
+
+4.04
+
+4.19
+
+4.13
+
+4.06
+
+3.97
+
+3.93
+
+3.72
+
+3.49
+
+−14.7%
+in a year
+
+3.00
+2.00
+1.00
+0.00
+
+Nov 25 Dec 25 Jan 26 Feb 26 Mar 26 Apr 26 May 26 Jun 26
+
+Jul 26 Aug 26 Sep 26 Oct 26 Nov 26
+
+Source: National Association of Realtors via FRED (EXHOSLUSM495S); NAR release of 9 December 2026. October is the revised figure.
+
+West −21.3%
+y/y
+
+The decline was national. Sales fell from October in every region, by 3.4% in the Midwest and 4.3% in
+the Northeast, where prices are still rising, and by 7.6% in the South and 7.8% in the West, where they
+are not. On the year the West is down 21.3%, to 590,000, with a median price of $607,600 that is 1.2%
+lower than in November 2025. Homes took 39 days to sell, against 36 a year ago, and first-time buyers
+were 31% of purchases. What the figures do not show is a forced seller. Distressed sales were 3% of
+the total, against 2% a year ago, and Yun was explicit about the comparison: ‘There are 1.5 million
+homes on the market, and distressed sales accounted for just 3%… a far cry from the Great Recession,
+when inventory reached 4 million homes and more than a third of sales were distressed.’ With cash
+buyers at 30% of sales, the market is being cleared by people who do not need a mortgage.
+Exhibit A. Existing-home sales, November 2026 against November 2025
+
+Measure
+
+Nov 2026
+
+Nov 2025
+
+Change
+
+Total sales (SAAR)
+
+3.49m
+
+4.09m
+
+−14.7%
+
+Single-family sales (SAAR)
+
+3.17m
+
+3.72m
+
+−14.8%
+
+$409,400
+
+$410,000
+
+−0.1%
+
+1.50m
+
+1.44m
+
++4.2%
+
+Months’ supply
+
+5.2
+
+4.2
+
++1.0 month
+
+Days on market
+
+39
+
+36
+
++3 days
+
+Distressed share of sales
+
+3%
+
+2%
+
++1 pt
+
+104.3
+
+109.1
+
+−4.8 pts
+
+Median price, all types
+Inventory
+
+Housing Affordability Index
+
+distressed 3%
+vs over a third
+in 2009
+
+Source: National Association of Realtors, existing-home sales release of 9 December 2026. The year-earlier single-family and inventory
+levels are implied by NAR’s published changes (Andra Markets arithmetic). The affordability index has averaged 126.2 since 1981.
+
+1.5 The Rate
+
+The Fed moved; the ten-year did not; mortgages did
+
+When we wrote about housing in October, the 30-year rate had climbed from 5.98% in February to
+7.40%, and the ten-year Treasury yield was near 5% (Andra Markets 2026-52). Two months later the
+Treasury side of that equation has not changed: the ten-year closed at 4.92% on 9 December, 8 basis
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A DEEP FREEZE
+
+2 OF 6
+
+7.40% on
+8 and 15 Oct
+
++47 bp vs
+−8 bp
+
+‘strained’,
+‘suffering’
+
+points below its level of 15 September, the day before the Fed’s first hike. The mortgage rate has risen
+47 basis points over the same stretch, to 7.23%. The difference is the spread that lenders and mortgagebond investors charge over Treasuries, which narrowed to 181 basis points in the week of 10
+September and is now 231, according to our arithmetic on Freddie Mac and FRED data. A Fed that
+hikes while promising more hikes raises the cost of the prepayment and funding risk in a mortgage,
+and that cost lands on the borrower even when the long bond rallies.
+Chair Kevin Warsh was asked about it at his press conference on 9 December, the day the sales figures
+were released. ‘There is no question that the housing market is strained relative to almost all the other
+major sources of wealth,’ he said, and that ‘we understand the housing market is suffering more than
+these other asset markets’. His defence was the ten-year: ‘the risk-free rate for a typical 30-year fixed
+rate mortgage is the ten year. The ten year hasn’t changed much, if at all, since we started our
+tightening, in September.’ That is true, and it is the problem. The rate home buyers pay has risen almost
+half a point while the benchmark the Fed points to has not, and the new dots, with two more hikes in
+2027, give mortgage investors no reason to narrow the gap (Andra Markets 2026-154).
+
+Warsh, 9 Dec
+
+Exhibit B. The monthly payment on the median existing home, 20% down, 30-year fixed
+
+Nov 2025
+
+Nov 2026
+
+Change
+
+Median price
+
+$410,000
+
+$409,400
+
+−0.1%
+
+Loan (80%)
+
+$328,000
+
+$327,520
+
+−0.1%
+
+Freddie Mac rate, monthly average
+
+6.24%
+
+7.20%
+
++96 bp
+
+Principal and interest per month
+
+$2,017
+
+$2,223
+
++10.2%
+
+Extra cost per year
+
+$2,469
+
+Price for last year’s payment at 7.20%
+
+$371,500
+
+−9.3%
+
+Sources: NAR median prices and monthly average Freddie Mac rates for November 2025 and November 2026 (release of 9 December
+2026). Payments exclude taxes and insurance. Andra Markets arithmetic.
+
+Exhibit B puts a number on the freeze. A buyer of the median home with 20% down pays $2,223 a
+month in principal and interest at November’s average rate, 10.2% more than a year ago for a house
+that costs the same. For the payment to return to last year’s level at today’s rate, the median price
+would have to fall by about 9%, to roughly $371,500. That is the gap between what sellers ask and
+what buyers can carry, and it explains why sales have fallen faster than prices. NAR’s Housing
+Affordability Index, which compares the median family income with the income needed for the median
+home, fell to 104.3 from 109.1 a year ago, against an average of 126.2 since 1981. Affordability
+worsened in every region, most in the Northeast, where it fell 8.8%.
+
+2.0 The Prices
+2nd straight
+y/y fall
+
+The median turns lower
+
+The median existing-home price fell 0.1% from a year earlier in November, after a revised 0.2% fall in
+October, the second straight annual decline. ‘Home prices are no longer rising nationwide,’ Yun said,
+‘and sellers are recognizing that they may need to lower their asking price.’ The repeat-sales indices,
+which track the same homes over time and lag by two months, tell a firmer story for now. The S&P
+CoreLogic Case-Shiller national index rose 2.1% in the year to September, up from 0.8% in the spring,
+as the lower rates of late winter fed through to closings. The two measures are not in conflict. A median
+is pulled down when expensive homes stop selling, and the steepest falls in sales are in the West,
+where prices are highest. The index will catch up with November’s market in the data for the turn of
+the year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+prices must
+fall ~9%
+
+A DEEP FREEZE
+
+3 OF 6
+
+Case-Shiller
+still +2.1%
+
+Exhibit 3. S&P CoreLogic Case-Shiller US national home price index, change from a year earlier, 2022 to
+September 2026 (%)
+Case-Shiller national, y/y
+20.0%
+
+2022: the last boom
+
+trough 0.8%
+Feb-Mar 2026
+
+15.0%
+10.0%
+5.0%
+2.1%
+
+0.0%
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: S&P Dow Jones Indices via FRED (CSUSHPINSA, not seasonally adjusted, monthly); Andra Markets arithmetic.
+
+2.5 The Builders
+
+46% cut
+prices
+
+permits
+−7.4% m/m
+
+Cutting prices to keep selling
+
+Builders have a choice resale owners do not: they can cut prices, pay down the buyer’s rate and keep
+moving inventory. The National Association of Home Builders’ sentiment index fell 4 points in
+November to 25, the lowest since April 2012, against a forecast of 29; 46% of builders cut prices, the
+highest share since the pandemic, by an average of 6%, and 68% used incentives of some kind. It
+worked, in its way. New-home sales jumped 14.2% in October to an annual rate of 701,000, according
+to the Census Bureau, while the median new-home price fell 3.2% from a year earlier to $391,300. A
+new home now costs less at the median than an existing one, about $18,000 less than November’s
+resale median, and the gap is paid for out of builders’ margins.
+Construction is beginning to follow. Housing starts rose 9.9% in October to 1.309 million at an annual
+rate, but building permits, which lead starts, fell 7.4% to 1.295 million, well below the consensus of
+1.378 million, and single-family permits fell 8.7% on the month and 12.9% on the year to 772,000.
+Supply of new homes for sale stood at 8.0 months in October, against roughly five for existing homes.
+Builders who are cutting prices on homes already standing have little reason to start new ones, and
+permits say they are not: on FRED’s revised data single-family permits are the lowest since January
+2023. November’s starts and permits are due on 17 December.
+
+new homes
+below resale
+
+Exhibit 4. Housing starts, building permits and single-family permits since January 2022 (thousands, seasonally
+adjusted annual rate)
+Housing starts
+
+Building permits
+
+Single-family permits
+
+permits lead
+starts
+
+1,800
+1,600
+1,400
+1,309
+1,297
+
+1,200
+
+single-family at 777k
+
+1,000
+800
+2022
+
+777
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: U.S. Census Bureau and HUD via FRED (HOUST, PERMIT, PERMIT1), monthly, to October 2026. FRED’s October permits
+(1,297k total, 777k single-family) include revisions to the published 1,295k and 772k.
+
+3.0 The Stocks
+
+Lennar reports on 16 December
+
+The equity market has priced the margin squeeze more harshly than the sales slump. From the end of
+2025 to 10 December, Builders FirstSource, which supplies lumber and components to builders, fell
+48.4%, and Lennar fell 26.2%; the iShares US Home Construction fund lost 5.6% and D.R. Horton
+only 0.6%, while the S&P 500 gained 2.9%. Both of the hardest-hit names fell further on 10 December,
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A DEEP FREEZE
+
+4 OF 6
+
+BLDR −48.4%
+LEN −26.2%
+
+margin 15.8%
+vs 17.5%
+
+Lennar by 4.3% and Builders FirstSource by 6.7%, as the S&P 500 dropped 2.91%. Lennar’s last
+results showed why investors are wary. In the quarter to August, new orders fell 9% to 20,879, the
+average delivered price fell to $372,000 from $383,000, and the gross margin on home sales dropped
+to 15.8% from 17.5%; the company guided to 15.5-16.0% for the fourth quarter. It reports after the
+close on 16 December, with analysts expecting earnings of $1.43 a share, according to MarketBeat.
+Exhibit 5. Housing equities in 2026: Lennar, Builders FirstSource, the ITB home construction fund and the S&P 500
+(31 December 2025 = 100)
+S&P 500 102.9
+
+ITB 94.4
+
+LENNAR 73.8
+
+BUILDERS FIRSTSOURCE 51.6
+120.0
+110.0
+102.9
+
+100.0
+
+94.4
+
+90.0
+
+BLDR −59%
+from its high
+
+80.0
+73.8
+
+70.0
+60.0
+
+the supplier falls hardest
+Jan 2026
+
+Apr 2026
+
+51.6
+
+50.0
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-10DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 10 December 2026; Andra Markets arithmetic.
+
+4.0 What Comes Next
+pending sales
+lead by 1-2
+months
+
+A busy week before the holidays
+
+The next fortnight will show whether November was the bottom. Lennar’s results on 16 December
+come first, and its orders and margin guidance for 2027 will say more about pricing than any survey.
+On 17 December the Census Bureau publishes November starts and permits and NAR publishes
+pending home sales for November, which will show whether contracts recovered as rates came off
+their October high. A third straight record low in pending sales would point to another weak month of
+closings in December. The bigger variable is the Fed. The 2027 dots imply two more quarter-point
+hikes, and the committee meets next on 27 January. A pause would not cut the mortgage rate by itself;
+it would only stop the spread from widening further, which is the most housing can hope for from
+monetary policy in the first half of next year.
+
+Fed: 27 Jan
+
+Exhibit C. The housing calendar
+
+Date
+
+Event
+
+What to watch
+
+16 Dec
+
+Lennar Q4 results (after the close)
+
+orders, gross margin, 2027 guidance
+
+17 Dec
+
+Lennar earnings call, 11 a.m. ET
+
+incentives and pricing
+
+17 Dec
+
+Housing starts and permits, November
+
+single-family permits after −8.7%
+
+17 Dec
+
+Pending home sales, November (NAR)
+
+after a record low of 63.0
+
+Weekly, Thu
+
+Freddie Mac mortgage survey
+
+7.23% on 10 Dec
+
+27 Jan 2027
+
+FOMC decision
+
+a third hike or a pause
+
+Sources: Lennar (announcement of 2 December 2026); NAR release of 18 November 2026; U.S. Census Bureau release schedule; Federal
+Reserve.
+
+5.0 Our Reading
+
+the risk:
+builders’
+margins
+
+A freeze, not a crash, and a long one
+
+Housing is doing exactly what a 7% mortgage rate asks of it. Sales have fallen to a 15-year low
+because owners with cheaper loans will not sell and buyers cannot carry today’s payments, and prices
+are softening slowly because there are few forced sellers: distressed sales are 3% of the market and
+inventory is less than 40% of the 4 million of the last crisis. That is a freeze, not a crash, and freezes
+last. The adjustment runs through builders, who have the inventory, the incentive and the margins to
+cut, and through their suppliers, which is why Builders FirstSource has almost halved. We do not
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A DEEP FREEZE
+
+5 OF 6
+
+watch: spread,
+permits, LEN
+
+expect relief from the Fed, which is tightening into the weakness, or from the ten-year, which has
+already fallen. The one lever that can move quickly is the mortgage spread: if it narrows back towards
+180 basis points as the hiking cycle matures, the rate falls to about 6.7% at today’s yields and sales
+recover. Until then, every month without a price cut is a month without a sale.
+
+reading: a freeze, not a crash. prices have to give about 9% or the
+spread has to narrow by half a point; builders are already cutting,
+resale owners are not yet
+Methodology and Source Notes
+Method. This report is based on the National Association of Realtors’ existing-home sales release for November (9 December 2026)
+and pending home sales release for October (18 November), the U.S. Census Bureau’s new residential construction (18 November)
+and new residential sales releases for October, the NAHB/Wells Fargo Housing Market Index for November (18 November), Lennar’s
+third-quarter 2026 results (form 8-K) and its announcement of 2 December, the Federal Reserve’s press conference transcript of 9
+December, and reporting by HousingWire, MarketBeat and AP via Spectrum News. Market series are FRED (Freddie Mac, Census,
+NAR, S&P CoreLogic Case-Shiller, Treasury yields) and Yahoo Finance daily closes. FRED had not published the ten-year yield for
+10 December at the time of writing, so the latest spread uses 9 December. FRED’s October permit figures include revisions and differ
+slightly from the Census headline. Case-Shiller data run to September and are not seasonally adjusted. NAR’s monthly mortgage rates
+are averages of Freddie Mac’s weekly survey. Payment calculations assume 20% down and a 30-year fixed loan and exclude taxes and
+insurance; figures marked Andra Markets arithmetic use rounded published figures. Data as of 11 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. National Association of Realtors; U.S. Census Bureau; National Association of Home Builders; Freddie Mac;
+Federal Reserve Board (press conference transcript); Lennar Corporation; S&P Dow Jones Indices; FRED; Yahoo Finance;
+HousingWire; MarketBeat; AP via Spectrum News; Andra Markets 2026-52 and 2026-154.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A DEEP FREEZE
+
+6 OF 6

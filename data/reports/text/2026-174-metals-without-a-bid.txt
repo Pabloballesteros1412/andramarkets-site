@@ -1,0 +1,752 @@
+Andra Markets · Global Markets Research
+Commodities · Metals
+
+Thematic Research
+Report No. 2026-174 · Friday, 11 December 2026
+
+Analysis · Industrial and Precious Metals
+
+Metals Without a Bid: Copper
+19% Off Its Record, Silver 62%
+Copper set a record in September and fell 15% in November, its worst month in fifteen
+years. Silver, platinum and palladium are more than half below their January peaks. The
+dollar, two Fed hikes and the AI unwind did the selling; a tariff that does not yet exist is
+holding copper up.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. COMEX copper ended Friday near $5.49 a pound, about $12,100 a tonne, 19%
+
+silver: −31%
+in one day
+
+below its September record and 2.5% lower on the year. On the London Metal Exchange the
+benchmark fell 2.1% to $12,102 on 10 December, the day after the Federal Reserve’s second hike,
+having already lost 15% in November as the AI trade unwound. The precious metals had their
+reckoning earlier: silver fell 31% on 30 January, the day Kevin Warsh was named to lead the Fed, and
+at $43.89 it is 62% below its January close high; platinum is 55% lower and palladium 58%. What has
+changed in copper is the price, not the shortage. US warehouses hold more than a million tonnes ahead
+of a possible 15% duty on refined copper from January, while Chinese importers pay $420 a tonne over
+the LME. The metals are being priced off the dollar and the Fed; the physical market is still being
+priced off a tariff decision.
+COMEX copper, 11 Dec
+
+LME copper, 10 Dec
+
+Silver, 11 Dec
+
+Yangshan premium
+
+$5.49/lb
+
+$12,102
+
+−37.4%
+
+$420/t
+
+−19.3% from Sep high;
+−2.5% in 2026
+
+−2.1% on the day; record
+≈ $14,875
+
+$43.89; −61.9% from Jan
+close high
+
+10 Dec; ≈ $80 in early
+September
+
+−19% from the
+September record
+
+Yangshan
+$420/t
+
+Exhibit 1. COMEX copper front month since January 2025 ($ per pound; lower panel: % below the running record
+close)
+
+record in
+September
+
+COMEX COPPER, $/LB (R1) 5.49
+
+6.80 in Sep: the AI peak
+6.00
+5.49
+
+5.00
+
+the November break
+
+November:
+−15.4%
+
+4.00
+0
+
+Below the record close (%)
+
+−10
+−20
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance (HG=F), daily, 2 January 2025 to 11 December 2026 (11 December late trading). Lower panel: Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+METALS WITHOUT A BID
+
+1 OF 6
+
+1.0 The Turn
+LME record
+≈ $14,875
+
+10 Dec:
+LME −2.1%
+
+A record in September, a rout in November
+
+Copper’s year had two halves. Through the summer the market treated the metal as an AI asset: data
+centres, the grid that feeds them and the war-time scramble for supply chains pushed the LME
+benchmark to a record near $14,875 a tonne in September, and COMEX copper to $6.80 a pound. The
+turn came with the stocks it had been trading alongside. When the AI trade broke in November (Andra
+Markets 2026-135, 2026-155), copper fell 15% in the month, its steepest monthly decline in fifteen
+years, Reuters reported, and on 25 November three-month LME copper touched $11,758, an elevenmonth low and 22% below the record. The metal had been carrying an AI premium, and it came out at
+the same speed as it went in. Speculators went with it: Sucden Financial said LME positioning reached
+its least bullish in more than seven years.
+December has added the Fed to the list. LME copper recovered 4.8% to $12,322 by 3 December, then
+fell 2.1% to $12,102 by 4 p.m. in London on 10 December, after the Federal Reserve raised its target
+range to 4.00-4.25% and pencilled in two more hikes for 2027 (Andra Markets 2026-154). The dollar
+index closed at 105.67 that day, its highest since March 2025 (Andra Markets 2026-158), which raises
+the price of metal for every buyer outside the United States. ING’s Ewa Manthey described the earlyDecember bounce as ‘primarily a recovery from depressed levels rather than a fundamental shift in the
+market’, and Sucden’s Robert Montefusco said speculators ‘need a convincing close above $12,500 to
+get going long again’. It has not come.
+
+−15% in Nov,
+worst in 15 yrs
+11-month low
+$11,758
+
+DXY 105.67,
+highest since
+March 2025
+
+Exhibit A. Copper’s 2026 in six prices (LME three-month, $ per tonne)
+
+Date
+
+Price
+
+Change What moved it
+
+September
+
+≈ 14,875
+
+25 Nov
+
+11,758
+
+−22% from record AI sell-off; November −15%
+
+1 Dec
+
+12,308
+
++1.8% on day softer dollar, tech rebound
+
+3 Dec
+
+12,322
+
+10 Dec
+
+12,102
+
+11 Dec, COMEX
+
+≈ 12,100
+
+record AI and grid demand, tariff stockpiling
+
++4.8% from 25 Nov Chinese premiums
+−2.1% on day Fed hike, dollar at 105.67
+−19% from record $5.49/lb, late trading
+
+Sources: Reuters via Zawya (1 December), ScrapMonster citing Reuters and The Indian Express (2-7 December), Discovery Alert citing
+Reuters (11 December); Yahoo Finance (HG=F). The COMEX price is converted at 2,204.6 pounds a tonne. Andra Markets arithmetic.
+
+1.5 The Tariff Trade
+15% from
+1 Jan 2027?
+
+Shanghai spot
+premium a record
+7,250 yuan
+
+A million tonnes waiting for a decision
+
+The price on the screen is not the whole market. When Washington put a 50% duty on semi-finished
+copper in July 2025 it exempted refined metal, but the proclamation asked the Commerce Department
+to report by 30 June 2026 so that the president could decide on a duty of 15% on refined copper from 1
+January 2027, rising to 30% a year later. No decision has been published. Traders have priced the risk
+by shipping metal to the United States while COMEX trades above London: US imports reached a
+record 271,786 tonnes in October, Census data released on 8 December show, about 40% more than in
+September and well above the previous monthly record of 225,094 tonnes in July; and January to
+October imports of about 1.79 million tonnes already exceed the full-year record of 2025. Combined
+COMEX and LME stocks in US warehouses passed one million tonnes, Reuters reported on 1
+December, and COMEX inventories had risen for 46 consecutive days to about 675,000 tonnes by 10
+December.
+The metal that went to America is the metal China cannot find. The Yangshan premium, what
+importers pay over the LME to land copper in China, was about $80 a tonne in early September and
+$138 in mid-October; it reached a record $500 in November and stood at $420 on 10 December. The
+Shanghai spot premium over futures hit an all-time high of about 7,250 yuan a tonne on 8 December,
+and December Shanghai copper traded more than 5,000 yuan above January, according to Discovery
+Alert. That is a physical shortage in the world’s largest buyer at the same time as a 19% fall in the
+price. In August, Bank of China International’s Amelia Fu had warned that China had limited capacity
+to cover shortages elsewhere because its own demand was strong. Codelco has nevertheless offered
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+METALS WITHOUT A BID
+
+2 OF 6
+
+Oct imports
+271,786 t,
+a record
+
+$80 → $420
+in three months
+
+Asian buyers a smaller premium for 2027 than its record 2026 level, a sign the producer expects the
+squeeze to ease once the tariff question is settled.
+Exhibit 2. The Yangshan copper premium, reported readings in 2026 ($ per tonne over the LME)
+
+500
+400
+
+500
+
+the tariff trade drains Asia
+
+400
+
+405
+
+420
+
+1 Dec
+
+2 Dec
+
+10 Dec
+
+China pays
+up as the price
+falls
+
+360
+
+300
+200
+100
+0
+
+138
+80
+
+early Sep
+
+mid-Oct
+
+19 Nov
+
+Nov record
+
+Sources: Discovery Alert (early September, 19 November and 10 December readings); Mining.com via ScrapMonster (mid-October, 2
+December); The Indian Express via ScrapMonster (November record); Reuters via Zawya (1 December). Readings are as reported, not a
+continuous series.
+
+2.0 China and the Balance
+ICSG: supply
++0.4%, usage
++1.5%
+
+The global balance does not look tight. The International Copper Study Group’s October forecast has
+refined production growing 0.4% this year and usage 1.5%, which still leaves a surplus of about
+104,000 tonnes in 2026; CRU puts the surplus at 639,000 tonnes, and Macquarie, which estimates
+550,000 tonnes held off-exchange in the United States, has cut its forecast for 2026 demand growth to
+1.8% from 2.0%. The surplus sits in American warehouses, the deficit at Chinese ports. Beijing’s
+Central Economic Work Conference, which ended on 10 December, promised a ‘moderately loose’
+monetary policy with cuts in reserve requirements and interest rates, and named the construction of
+‘six networks’, grid among them, as a priority, according to SMM’s summary of the communiqué
+(Andra Markets 2026-166). It did not promise a large stimulus, which is what copper bulls had hoped
+to hear.
+
+2.5 Supply
+Grasberg:
+full output
+early 2028
+
+margins 9% →
+11%
+
+CRU surplus
+639,000 t
+‘six networks’
+
+The mines that did not come back
+
+Supply has been slower to return than the market assumed a year ago. Freeport-McMoRan’s Grasberg
+mine in Indonesia, shut by a deadly mud rush in September 2025, will not return to full output until
+early 2028, the Jakarta Post reported in May; in October Freeport said the ramp-up was on track, with
+Production Block 1S due to restart in mid-2027. Producers are investing through the price fall: Rio
+Tinto plans to spend $2.9 billion over nine years to extend Kennecott in Utah to at least 2041, and
+Hudbay has begun building Copper World in Arizona at more than $2 billion. Goldman Sachs still
+forecasts a 2027 average of about $15,400 a tonne, about 27% above today.
+
+3.0 Silver and Platinum
+30 Jan:
+−31.4%, settle
+$78.53
+
+A surplus on paper, a shortage at the port
+
+Rio $2.9bn,
+Hudbay >$2bn
+
+The January bubble and the long way down
+
+The precious metals peaked in the last week of January. Silver traded above $121 an ounce intraday
+and closed at a record $115.08 on 26 January, platinum at $2,852 and palladium at $2,170, after a
+speculative run. On 30 January President Trump named Kevin Warsh to chair the Fed, and silver fell
+31.4% in a session, settling at $78.53, AP reported. CME had just raised margins on silver futures to
+11% from 9%, which forced leveraged holders to sell into the fall. The metal never recovered the level:
+silver recovered to about $69 in the summer, then fell 12.6% in November alone and closed Friday at
+$43.89, 62% below the January record close and 37% lower on the year.
+Platinum shows how far a supply story can be outrun by flows. The World Platinum Investment
+Council forecast on 18 November that the market would swing from a surplus of 468,000 ounces this
+year to a deficit of 279,000 ounces in 2027, as mine supply falls 1% and demand rises 12%. Spot
+platinum fell 3.4% that day, to about $1,382, Shanghai Metals Market reported. Futures closed at
+$1,290 on Friday, 55% below January. The common thread with silver is the buyer: both were bid by
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+METALS WITHOUT A BID
+
+3 OF 6
+
+WPIC: 2026
+surplus 468k oz,
+2027 deficit
+279k oz
+
+investors who are now sellers, and the dollar’s 7.3% rise this year makes every ounce dearer for the
+buyers who remain.
+Exhibit 3. Metals in 2026, rebased (2 January 2026 = 100)
+Copper
+
+Gold
+
+Silver
+
+Platinum
+
+Palladium
+
+30 Jan: Warsh named
+
+160
+
+copper held up, until November
+
+140
+
+every metal
+below where
+it started
+
+120
+100
+
+97
+87
+
+80
+62
+61
+55
+
+60
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance front-month futures (HG=F, SI=F, PL=F, PA=F, GC=F), daily closes, 2 January to 11 December 2026 (11
+December late trading). Andra Markets arithmetic.
+
+Exhibit 4. COMEX silver front month since January 2025 ($ per ounce; lower panel: daily change, %)
+COMEX SILVER, $/OZ (R1) 44
+
+115.08 on 26 Jan
+
+$43.89: −62%
+from the record
+
+Nov: −12.6%
+
+100
+80
+60
+44
+
+40
+
+30 January:
+−31%
+
+Daily change (%)
+0
+−20
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 02JAN2025-11DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance (SI=F), daily, 2 January 2025 to 11 December 2026 (11 December late trading). Lower panel: Andra Markets
+arithmetic.
+
+3.5 Aluminium
+28 Mar: EGA
+and Alba hit
+
+Aluminium had its own war. Iranian strikes on 28 March hit Emirates Global Aluminium’s Al
+Taweelah smelter and Bahrain’s Alba, and the war (Andra Markets 2026-146) took a large share of
+Gulf supply out of the market. LME aluminium reached $3,707.50 a tonne on 26 May, a four-year
+high, and the US Midwest premium hit a record $2,623 a tonne the next day, Kpler noted, a tariff effect
+more than a war one. The premium has since come out of the price: LME aluminium was $2,817 in
+official trading on 1 December and fell 1.78% on 10 December, SMM reported. EGA said on 1
+December that Al Taweelah was running at 75% of capacity, with a full restart expected in the first
+quarter of 2027. The shortage is being repaired faster than copper’s.
+
+4.0 The Dollar and the Miners
+FCX +0.5%,
+SCCO +4.3%
+in 2026
+
+A war premium, given back
+
+Same year, different scorecards
+
+On the calendar year the losses look smaller than they feel. Copper is down 2.5% in 2026 and the two
+largest US-listed producers are roughly flat, Freeport up 0.5% and Southern Copper up 4.3%, because
+both had a strong first half. From their late-August highs they are down 36% and 34%, and the copper
+miners ETF is 15% lower on the year. Exhibit 5 sets the year side by side: the dollar index is the best
+performer on the page, and every precious metal is in the bottom half. A strong dollar and a hiking Fed
+are the worst combination for metals priced in dollars and held by investors who are paid nothing to
+wait. Gold, down 13.5%, has done best among them, as we described in Andra Markets 2026-163.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+METALS WITHOUT A BID
+
+4 OF 6
+
+$3,707.50 on
+26 May
+Al Taweelah
+at 75%
+
+both −34-36%
+from August
+
+Exhibit 5. Change in 2026 to 11 December, metals, miners and the dollar (%)
+
+the dollar
+on top
+
++7.3%
+
+Dollar index
+
++4.3%
+
+Southern Copper
+
++0.5%
+
+Freeport-McMoRan
+Copper
+
+−2.5%
+
+Aluminium (COMEX)
+
+−3.0%
+−13.5%
+
+Gold
+
+−15.0%
+
+Copper miners ETF
+Platinum
+
+−36.6%
+
+Silver
+
+−37.4%
+−44.0%
+
+Palladium
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026; metals are front-month futures (11 December late trading),
+aluminium is the COMEX contract. Andra Markets arithmetic.
+
+Exhibit B. The metals scoreboard, 11 December
+
+Contract
+
+Latest
+
+2026 high close
+
+From high
+
+2026
+
+Copper, $/lb
+
+5.49
+
+6.80 (Sep)
+
+−19.3%
+
+−2.5%
+
+Aluminium (COMEX), $/t
+
+2,820
+
+4,195 (May)
+
+−32.8%
+
+−3.0%
+
+Gold, $/oz
+
+3,753
+
+5,318 (Jan)
+
+−29.4%
+
+−13.5%
+
+Silver, $/oz
+
+43.89
+
+115.08 (Jan)
+
+−61.9%
+
+−37.4%
+
+Platinum, $/oz
+
+1,290
+
+2,852 (Jan)
+
+−54.8%
+
+−36.6%
+
+Palladium, $/oz
+
+912
+
+2,170 (Jan)
+
+−58.0%
+
+−44.0%
+
+Source: Yahoo Finance front-month futures, daily closes (11 December late trading). The COMEX aluminium contract peaked above the
+LME, whose 2026 high was $3,707.50 on 26 May. Andra Markets arithmetic.
+
+4.5 What to Watch
+the tariff
+decides the
+COMEX premium
+
+One decision, two premiums, one Fed
+
+The next three weeks hold the decision that matters most for copper. If the White House confirms a
+15% duty on refined copper from 1 January, the incentive to ship metal to the United States survives
+and premiums outside it stay high; if it delays or drops the duty, a million tonnes in US warehouses
+becomes a surplus with nowhere to go, and the COMEX premium could vanish. Beyond it, China’s
+November activity data due on 15 December show whether the work conference’s ‘six networks’ are
+already in the numbers, and the Fed meets again on 27 January with a third hike in its dots for 2027.
+LME stocks are the gauge to watch in the meantime: they stood at 343,825 tonnes on 4 December,
+after reaching 352,275 tonnes on 1 December, the highest since June.
+Exhibit C. The metals calendar
+
+Date
+
+Event
+
+What it tells us
+
+Daily
+
+LME and COMEX stocks; Yangshan premium
+
+whether metal leaves US warehouses
+
+15 Dec (expected)
+
+China November activity data
+
+grid and construction demand
+
+By 1 Jan 2027
+
+US decision on a 15% refined copper duty
+
+the COMEX-LME premium
+
+27 Jan 2027
+
+FOMC decision
+
+a third hike; the dollar
+
+Q1 2027
+
+EGA Al Taweelah full restart
+
+aluminium supply
+
+Mid-2027
+
+Grasberg Production Block 1S restart
+
+copper concentrate supply
+
+Sources: the US copper proclamation of July 2025, as reported by Discovery Alert; Reuters via Zawya (EGA); Kitco (Freeport, 2 October
+2026); Federal Reserve calendar. The China data date is expected, not announced.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+METALS WITHOUT A BID
+
+5 OF 6
+
+next FOMC
+27 January
+
+5.0 Our Reading
+
+the risk:
+the tariff is
+dropped
+
+Priced for a strong dollar, stocked for a tariff
+
+The metals market is pricing two different things at once. The futures price reflects a hiking Fed, a
+dollar at its highest since March 2025 and investors who bought copper, silver and platinum as themes
+and are now selling them as themes. The physical market reflects a policy-made shortage: metal pulled
+into the United States ahead of a duty, and Chinese importers paying four times the premium of
+September to replace it. Those two can both be right only until the tariff decision. We expect copper to
+hold between $11,500 and $13,000 a tonne into January, with the dollar setting the direction inside that
+range. A confirmed duty keeps the floor; a dropped one removes it, and we would then expect a test of
+the November low. For silver and platinum the supply forecasts are better than the price, but no
+forecast has mattered this year as much as the flows, and the flows are still out.
+
+reading: the AI premium is gone and the dollar is in charge. copper’s
+floor is a tariff that does not exist yet; watch the decision, the
+Yangshan premium and the dollar
+Methodology and Source Notes
+Method. This report is based on market data and on reporting of the copper, aluminium, silver and platinum markets in 2026. Price
+series are Yahoo Finance front-month futures closes; 11 December values are late-session quotes taken after 21:00 UTC, not
+settlements, and Yahoo’s daily futures bars can be stamped a session early, so peak dates are given by month. LME prices are as
+reported by Reuters (via Zawya, ScrapMonster and Discovery Alert) and SMM; we could not access the LME’s own data. Yangshan
+readings come from several outlets and are not a continuous series. The refined copper tariff is an option under the July 2025 copper
+proclamation, not an enacted duty. Census import figures, the Shanghai spot premium, COMEX stock counts, CRU and Macquarie
+estimates and the Goldman Sachs forecast are as reported by Discovery Alert. WPIC figures are as reported by SMM. Calculations
+marked Andra Markets arithmetic use rounded published figures. Data as of 11 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Reuters (via Zawya, ScrapMonster and Discovery Alert); Shanghai Metals Market; The Indian
+Express; Sucden Financial; ING; International Copper Study Group; CRU; Macquarie; Goldman Sachs; Mining.com; BigMint; AP via
+Philstar; Fortune; World Platinum Investment Council via SMM; Kpler; Kitco; The Jakarta Post; Andra Markets 2026-135, 2026-146,
+2026-154, 2026-155, 2026-158, 2026-163 and 2026-166.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+METALS WITHOUT A BID
+
+6 OF 6
+
+watch: tariff,
+Yangshan, DXY

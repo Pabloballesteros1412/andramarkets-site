@@ -1,0 +1,833 @@
+Andra Markets · Global Markets Research
+US Equities · Managed care
+
+Thematic Research
+Report No. 2026-241 · Tuesday, 15 December 2026
+
+Analysis · Third-quarter results of 13 October, the 10-Q and the CMS and court rulings since
+
+UnitedHealth in 2026: Repaired
+Margins, Unrepaired Trust
+UnitedHealth raised its 2026 forecast three times and ends the year barely above where it
+started. This report reads the medical costs, the Medicare rates, the investigations, the
+promise of 2027 and why the shares gave back more than half of a 68% rally.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. UnitedHealth closed at $339.82 on 14 December, up 2.9% this year against
+
+high 21 Jul
+$436.35
+
+2.0% for the S&P 500 and 15.2% for the health-care fund, XLV. The path was violent: down 19.6% on
+27 January, when the 2026 guide met a near-flat Medicare rate proposal, up 68% from the March low
+to $436.35 on 21 July as rates improved and costs came under control, and down 19.8% in three
+sessions in November after CMS proposed to extrapolate Medicare Advantage audit findings. The
+repair is real: the medical care ratio fell to 88.4% in the third quarter from 89.9%, and the 2026
+earnings guide rose from $17.75 to $20.50. The risk that remains is regulatory, not actuarial. A court
+dismissed the Justice Department’s $2.1 billion billing case on 14 December, but other federal probes
+continue. At 16.6 times this year’s guide, the shares price a 2027 that management has not yet put in
+writing.
+UNH, 2026 to 14 Dec
+
+2026 adjusted EPS guide
+
+Medical care ratio, Q3
+
+Price to 2026 guide floor
+
++2.9%
+
+≥$20.50
+
+88.4%
+
+16.6x
+
+$339.82; 22.1% below the
+21 Jul high of $436.35
+
+raised from >$17.75 in
+Jan; $16.35 in 2025
+
+89.9% a year earlier; incl.
+$610m reserve release
+
+18.6x on the January guide
+at the end of 2025
+
+UNH +2.9%
+XLV +15.2%
+
+EPS floor
+$17.75 →
+$20.50
+
+Exhibit 1. UnitedHealth, XLV and the S&P 500 in 2026 (31 December 2025 = 100), with the gap in points
+UNITEDHEALTH (R1) 102.9
+
+XLV (R1) 115.2
+
+S&P 500 (R1) 102.0
+
+low 27 Mar, $259.02
+
+27 Jan
+−19.6%
+
+high 21 Jul
+120.0
+
+115.2
+102.9
+102.0
+
+100.0
+
+16-19 Nov
+−19.8%
+
+80.0
+20
+
+UnitedHealth minus S&P 500 (pts)
+
+0
+−20
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, UNH, XLV and the S&P 500, 31 December 2025 to 14 December 2026. Lower panel: UnitedHealth
+minus the S&P 500, points. Andra Markets arithmetic.
+
+1.0 Medical Costs: The Repair
+MCR Q3
+89.9% → 88.4%
+
+Pricing, benefit cuts and exits
+
+UnitedHealth’s 2025 was a cost shock: the medical care ratio, the share of premiums paid out in
+claims, rose to 88.9% for the year on an adjusted basis from 85.5%, and reached 92.4% in the fourth
+quarter, when adjusted earnings per share fell to $2.11. In 2026 the company chose margin over size. It
+raised prices, cut benefits and left markets, and the ratio came down in every quarter against a year
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UNITEDHEALTH IN 2026
+
+1 OF 6
+
+earlier: 83.9% in the first quarter, 86.7% in the second and 88.4% in the third, against 84.8%, 89.4%
+and 89.9%. Earnings from operations rose to $6.6 billion in the third quarter from $4.3 billion on
+revenue that slipped 0.4% to $112.7 billion. The improvement was bought partly with members:
+UnitedHealthcare served 48.3 million people at the end of September, 1.8 million fewer than a year
+earlier.
+
+UHC margin
+2.1% → 3.3%
+
+Exhibit 2. Medical care ratio by quarter (% of premiums), first three quarters of 2025 against 2026
+2025
+
+lower in every
+quarter of 2026
+
+2026
+
+92.0
+89.9
+
+89.4
+
+90.0
+
+88.4
+
+88.0
+86.0
+
+86.7
+84.8
+
+84.0
+
+83.9
+
+82.0
+80.0
+
+First quarter
+
+Second quarter
+
+Third quarter
+
+Sources: UnitedHealth Group quarterly results releases (8-K exhibit 99.1) via SEC EDGAR; reported ratios. The fourth quarter of 2025
+was 92.4% reported and 91.5% adjusted; the fourth quarter of 2026 will be reported in January.
+
+$610m reserve
+release in Q3
+
+The quality of the third quarter deserves a footnote. The ratio included $610 million of favourable
+reserve development for earlier months of 2026, without which it would have been about 0.7 of a point
+higher, and the 10-Q is candid that the cost trend has not gone away: care patterns, unit costs and the
+intensity of services are rising, and the commercial trend is ‘elevated’, in part because of arbitration
+under the No Surprises Act and ‘more aggressive billing practices among providers’. Employers’
+claims ran above expectations for a second quarter, according to call coverage, and Medicaid remains
+loss-making as state rates lag the health of the people they cover. The improvement is in Medicare and
+in Optum Health, where operating income rose to $735 million from $41 million as the company shed
+value-based contracts it could not make pay.
+
+commercial trend
+‘elevated’
+
+Exhibit A. Third quarter 2026 by business ($ billion unless stated)
+
+Business
+
+Revenue Q3
+26
+
+Revenue Q3
+Change
+25
+
+Op. income Q3
+26
+
+Op. income Q3
+25
+
+UnitedHealthcare
+
+86.3
+
+87.1
+
+−0.9%
+
+2.8
+
+1.8
+
+of which Medicare &
+Retirement
+
+42.4
+
+43.4
+
+−2.2%
+
+n/a
+
+n/a
+
+Optum Health
+
+22.9
+
+25.4
+
+−10%
+
+0.74
+
+0.04
+
+Optum Insight
+
+5.5
+
+5.3
+
++3%
+
+1.3
+
+0.92
+
+Optum Rx
+
+39.9
+
+39.7
+
++0.5%
+
+1.7
+
+1.5
+
+UnitedHealth Group
+
+112.7
+
+113.2
+
+−0.4%
+
+6.6
+
+4.3
+
+Source: UnitedHealth Group third-quarter 2026 results release of 13 October 2026 and Form 10-Q of 3 November 2026. Optum Health’s
+year-earlier revenue is derived from the reported 10% decline; segments do not sum because of eliminations. Andra Markets arithmetic.
+
+2.0 Medicare Advantage: Rates and Members
+27 Jan
+UNH −19.6%
+
+MA members
+8.44m → 7.61m
+
+From 0.09% to 2.48%
+
+The year’s two biggest moves in the shares were set by the government’s rate book. On 26 January
+CMS proposed an average Medicare Advantage payment change for 2027 of just 0.09%, and the next
+morning UnitedHealth guided 2026 adjusted earnings to more than $17.75 a share on revenue that
+would shrink; the stock fell 19.6%, its worst day of the year, and Humana 21.1%. On 6 April the final
+notice raised the figure to 2.48%, more than $13 billion, because CMS used fresher fee-for-service cost
+data and did not adopt its proposed new risk model. UnitedHealth rose 9.4% the next day. Counting the
+expected rise in risk scores, plans will be paid 4.98% more in 2027. The 10-Q still calls the final notice
+‘below’ the industry’s forward cost trend, after several years of shortfalls.
+The rate relief came with a smaller book. UnitedHealthcare’s Medicare Advantage membership was
+7.61 million at the end of September, down 830,000 or 10% from a year earlier, after the company cut
+hundreds of plans and trimmed benefits for 2026; Medicaid fell by the same proportion as states
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UNITEDHEALTH IN 2026
+
+2 OF 6
+
+7 Apr
+UNH +9.4%
+
+rechecked eligibility. Management says the remaining business should end the year near the top of its
+2% to 4% margin range, according to call coverage. The cost of the retreat shows in quality scores: at
+least 69% of members are in plans rated four stars or more for 2027, which the company calls in line
+with expectations, down from 81% a year earlier according to Healthcare Dive. For 2027, management
+has said only that it sees room to grow again in targeted products such as special needs plans, and has
+held back a membership forecast.
+
+4-star plans
+≥69% for 2027
+
+Exhibit B. How the 2027 Medicare Advantage rate moved from proposal to final (% change on 2026)
+
+Component
+
+Advance Notice, 26 Jan
+
+Rate Announcement, 6 Apr
+
+Effective growth rate
+
++4.97%
+
++5.33%
+
+Rebasing and re-pricing
+
+to be set
+
+−0.17%
+
+Change in star ratings
+
+−0.03%
+
+−0.03%
+
+Risk model revision and normalisation
+
+−3.32%
+
+−1.12%
+
+Sources of diagnoses
+
+−1.53%
+
+−1.53%
+
+Expected average change, excluding risk score trend
+
++0.09%
+
++2.48%
+
+Risk score trend
+
+n/a
+
++2.50%
+
+Total including risk score trend
+
+n/a
+
++4.98%
+
+Source: CMS fact sheets, 2027 Medicare Advantage and Part D Advance Notice (26 January 2026) and Rate Announcement (6 April
+2026).
+
+3.0 The Investigations and the Audits
+14 Dec: DOJ
+case dismissed
+
+One case closed, others open
+
+The legal calendar turned in UnitedHealth’s favour on the eve of this report. On 14 December Judge
+Fernando Olguin of the federal court in Los Angeles dismissed with prejudice the Justice Department’s
+False Claims Act case over Medicare Advantage diagnoses, first brought by a whistleblower in 2011
+and taken over by the government in 2017. The government had argued that Medicare would have paid
+$2.1 billion less from 2009 to 2016 had unsupported codes been deleted; the judge adopted a special
+master’s March 2025 finding that neither the department nor its expert had compared the codes with a
+single medical record. The department can appeal. The ruling does not touch the separate criminal and
+civil inquiries into the company’s Medicare business that UnitedHealth disclosed in July 2025, which
+press reports say remain open, and the 10-Q also records Notices of Proposed Adjustment from the IRS
+in March 2026 over transfer pricing with a foreign subsidiary.
+
+$2.1bn alleged
+2009-2016
+
+Exhibit 3. UnitedHealth’s biggest daily moves of 2026 and what drove them (%)
++9.4%
+
+7 Apr: final 2027 MA rates
+
++7.0%
+
+21 Apr: Q1 results, guide up
+
++4.7%
+
+14 Oct: day after Q3, guide up
++1.2%
+
+16 Jul: Q2 results, guide up
+−5.4%
+
+17 Nov: CMS audit proposal
+
+−5.5%
+
+19 Nov: sell-off continues
+−10.2%
+
+18 Nov: CMS audit proposal
+27 Jan: 2026 guide, MA proposal
+
+Washington
+moved the stock
+more than
+the results
+
+−19.6%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Yahoo Finance daily closes, change on the previous close. Causes as reported at the time: company releases, CMS notices and
+fact sheets, and press coverage. Andra Markets arithmetic.
+
+16-19 Nov
+UNH −19.8%
+
+The bigger regulatory threat arrived in November. On 16 November CMS proposed its ‘CRUSH’
+programme-integrity rule, which would codify extrapolation of risk adjustment data validation audits
+from payment year 2018, without the fee-for-service adjuster insurers have long argued for; a court
+vacated the 2023 version of the policy in 2025, a decision under appeal. CMS estimates it would
+recover an average of about $9 billion per payment year across the industry. UnitedHealth, the largest
+Medicare Advantage insurer, fell 5.4%, 10.2% and 5.6% on 17, 18 and 19 November, and Humana
+13.0% on the middle day. Comments are due by 19 January. Unlike the rate book, which is reset every
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UNITEDHEALTH IN 2026
+
+3 OF 6
+
+≈$9bn a year
+CMS estimate
+
+year, an audit rule reaches back into revenue already booked, and that is why the market has refused to
+pay for the earnings recovery since mid-November.
+Exhibit C. The investigations, audits and disputes that matter for UnitedHealth
+
+Matter
+
+Where it stands
+
+What is at stake
+
+DOJ False Claims Act case (MA
+coding)
+
+dismissed with prejudice 14 Dec 2026
+
+$2.1bn alleged; DOJ may
+appeal
+
+DOJ criminal and civil MA inquiries
+
+disclosed Jul 2025; reported open
+
+MA billing and diagnoses
+
+CMS ‘CRUSH’ rule, RADV
+extrapolation
+
+proposed 16 Nov 2026; comments to 19 ≈$9bn a year, industry-wide
+Jan
+
+2023 RADV rule
+
+vacated 2025; under appeal
+
+extrapolated audit recoveries
+
+CMS and OIG RADV audits
+
+selected local plans under audit
+
+retrospective payment
+adjustments
+
+IRS transfer-pricing notices
+
+received 6 Mar 2026; contested
+
+tax for 2017-2020 and later
+
+Sources: UnitedHealth Form 10-Q of 3 November 2026; CMS fact sheet on CMS-6098-P (16 November 2026) and Federal Register
+2026-23461; ruling of 14 December as reported by Bloomberg and Becker’s. The status of the DOJ inquiries is from press reports.
+
+4.0 Guidance: 2026 Raised, 2027 Pending
+four guides:
+17.75 → 20.50
+
+Three raises and a promise
+
+UnitedHealth raised its 2026 outlook at each results date: from more than $17.75 of adjusted earnings
+per share in January to more than $18.25 in April, $19.50 to $20.00 in July and at least $20.50 on 13
+October, against $16.35 in 2025. Nine-month GAAP earnings per share were $17.50, against $13.21 a
+year earlier. For 2027 there is still no number. On the October call the chief financial officer, Wayne
+DeVeydt, said analysts’ consensus ‘may understate the opportunity ahead’ and called the low end of the
+long-term 13% to 16% growth target a ‘reasonable starting point’. Applied to the $20.50 floor, that is
+$23.17 to $23.78; consensus, as compiled by data providers, was about $22.6 to $22.8 in October. The
+company promised a fuller 2027 outlook before the year-end, according to call coverage; as of 15
+December it has not filed one.
+
+13% on $20.50
+= $23.17
+
+Exhibit 4. UnitedHealth adjusted earnings per share ($): 2024, 2025, the 2026 guide at each update and the 2027
+arithmetic
+
+30.00
+
+2027: not
+guidance
+
+27.66
+23.17
+
+25.00
+20.00
+
+16.35
+
+17.75
+
+18.25
+
+2026 guide Jan
+
+Apr
+
+19.75
+
+20.50
+
+Jul
+
+Oct
+
+15.00
+10.00
+5.00
+0.00
+
+2024
+
+2025
+
+2027 at +13%
+
+Sources: UnitedHealth Group results releases via SEC EDGAR. 2026 bars show the floor of each guide (midpoint for July’s $19.50 to
+$20.00 range). 2027 is Andra Markets arithmetic: 13% growth on the $20.50 floor, the low end of the company’s long-term target, not
+company guidance.
+
+buybacks
+$5.0bn 9M
+
+The balance sheet has room but less than it did. Cash flow from operations was $25.1 billion in the
+nine months, and UnitedHealth bought back $5.0 billion of stock and paid $6.2 billion of dividends;
+debt was 41.7% of capital at the end of September, against a target of about 40% by the year-end. The
+board has also been rebuilt: a new public responsibility committee, a new lead independent director
+and, on 3 November, Madeline Bell, the former head of the Children’s Hospital of Philadelphia, as a
+director. Money is going into reputation as well: $1 billion for the United Health Foundation, a pledge
+to rebate its 2026 profits on individual Affordable Care Act plans to about 1 million members, and a
+promise to remove 30% of prior approval requirements by the end of 2026, the practice that most
+angers patients and doctors. None of it shows in the medical care ratio yet; all of it is aimed at the
+political risk that does.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UNITEDHEALTH IN 2026
+
+4 OF 6
+
+4.8 What to Watch
+comments due
+19 Jan
+
+January again
+
+January will decide the tone, as it did in 2026. The CRUSH comment period closes on 19 January,
+UnitedHealth reports its fourth quarter later that month with what should be its first formal 2027 guide,
+and CMS publishes the Advance Notice of 2028 Medicare Advantage rates soon after. The Justice
+Department has 60 days to decide whether to appeal the dismissal. The fourth-quarter medical care
+ratio will show whether 2026’s repair survived the season in which 2025’s collapsed.
+Exhibit D. The calendar for UnitedHealth shares
+
+Date
+
+Event
+
+Why it matters
+
+19 Jan 2027
+
+CRUSH comment period closes
+
+final rule on RADV extrapolation
+
+Mid to late January
+
+Q4 2026 results and 2027 outlook
+
+Q4 MCR against 92.4% a year ago
+
+27 Jan 2027
+
+Federal Reserve decision
+
+two more hikes pencilled in for 2027
+
+Late Jan to early Feb
+
+CMS Advance Notice, 2028 MA rates
+
+the next rate book
+
+About 12 Feb 2027
+
+deadline for a DOJ appeal
+
+the $2.1bn False Claims Act case
+
+Early April 2027
+
+CMS Rate Announcement, 2028
+
+final 2028 MA payments
+
+Sources: CMS (comment deadline from Federal Register 2026-23461); Andra Markets 2026-154 for the Fed. The results date is expected,
+not yet announced; the appeal deadline assumes the federal government’s 60 days from the 14 December judgment.
+
+5.0 Valuation and Our Reading
+16.6x 2026
+14.7x at $23.17
+
+Cheap for a reason
+
+At $339.82 UnitedHealth trades at 16.6 times its 2026 guide floor and 14.7 times the $23.17 that 13%
+growth would give in 2027, a market value of about $305 billion. At the end of 2025 it traded at 18.6
+times the January guide, so the earnings upgrades have gone into a lower multiple rather than a higher
+price. Two years ago the shares stood at $505.86; they are 32.8% lower. Among peers the year has
+favoured the insurers that were cheapest at the start: Humana is up 59.6% and Centene 46.0%, while
+UnitedHealth, Elevance and CVS are within 5% of where they began and Cigna is down 7.2%. All of
+them fell sharply after the CMS proposal.
+
+2 years:
+UNH −32.8%
+
+Exhibit 5. Managed-care shares in 2026, price change to 14 December (%)
+
++46.0%
+
+Centene
++15.2%
+
+XLV health-care fund
+Elevance Health
+
++4.1%
+
+UnitedHealth
+
++2.9%
++2.0%
+
+S&P 500
+
++0.4%
+
+CVS Health
+Cigna
+
+UNH lags
+the sector
+
++59.6%
+
+Humana
+
+−7.2%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
++60.0%
+
+Source: Yahoo Finance closes of 14 December 2026 against 31 December 2025. XLV is the health-care sector fund. Andra Markets
+arithmetic.
+
+watch: Q4 MCR,
+CRUSH, 2027
+guide
+
+Our reading is that UnitedHealth has fixed what it controls and not what it does not. The cost ratio, the
+Optum Health losses and the earnings trajectory are all better than a year ago, and the dismissal of the
+Justice Department’s oldest case removes one overhang. But the remaining risks, an audit rule that
+reaches into past revenue, open federal inquiries and a rate book written every spring, all sit in
+Washington, and the stock has shown it will trade on them before it trades on earnings. We would hold,
+and buy only after the January guide if it confirms growth of 13% or more and the final CRUSH rule
+softens the extrapolation; until then a multiple of about 15 times next year looks like a fair price for the
+uncertainty rather than a bargain. The arithmetic of the upside is simple: $23.17 at the 18.6 times the
+shares fetched at the start of the year would be about $431, close to the July high, and at today’s 16.6
+times about $385. Both need the guide first.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UNITEDHEALTH IN 2026
+
+5 OF 6
+
+risk: audits
+reach back
+
+Exhibit E. UnitedHealth at 14 December 2026
+
+Measure
+
+UnitedHealth
+
+Close, 14 Dec
+
+$339.82
+
+2026 to date / since 16 Nov
+2026 high / low
+
++2.9% / −17.5%
+$436.35 (21 Jul) / $259.02 (27 Mar)
+
+Market value
+
+≈$305bn
+
+2026 adjusted EPS guide
+
+at least $20.50
+
+Price / 2026 guide floor
+
+16.6x
+
+Same, 31 Dec 2025 (on the January guide)
+
+18.6x
+
+2027 at 13% / 16% growth on $20.50
+
+$23.17 / $23.78
+
+Price / 2027 at 13%
+
+14.7x
+
+Sources: Yahoo Finance closes; UnitedHealth results releases and Form 10-Q via SEC EDGAR (896 million shares at 30 October 2026).
+The 2027 figures are Andra Markets arithmetic, not guidance.
+
+reading: margins repaired, trust not yet. hold unitedhealth; wait for the
+january guide and the final audit rule before paying for 2027
+Methodology and Source Notes
+Method. This report is based on UnitedHealth Group’s quarterly results releases (8-K exhibit 99.1) from January 2025 to 13 October
+2026, its Form 10-Q for the quarter to 30 September 2026 (filed 3 November 2026) and its 8-K of 9 November 2026, all via SEC
+EDGAR; CMS fact sheets on the 2027 Advance Notice (26 January 2026), Rate Announcement (6 April 2026) and the CRUSH
+proposed rule CMS-6098-P (16 November 2026), and Federal Register document 2026-23461. Secondary sources, not checked
+against an official transcript or docket: the chief financial officer’s 2027 remarks and the Medicare Advantage margin comment
+(Stocktwits, Healthcare Dive and call coverage); 2027 consensus estimates (Fiscal.ai and others, as reported); the 14 December
+dismissal (Bloomberg, Becker’s, as reported on 15 December); and the status of the DOJ criminal and civil inquiries (press reports).
+The medical care ratio without reserve development is an approximation. Market value uses 896 million shares. Share prices are
+Yahoo Finance daily closes; price-to-earnings ratios use the floor of the company’s 2026 adjusted earnings guide. Data as of 15
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. UnitedHealth Group (8-K, 10-Q via SEC EDGAR); Centers for Medicare & Medicaid Services; Federal Register;
+Yahoo Finance; Bloomberg; Becker’s Hospital Review; Healthcare Dive; Stocktwits; Andra Markets 2026-154 and 2026-182.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UNITEDHEALTH IN 2026
+
+6 OF 6

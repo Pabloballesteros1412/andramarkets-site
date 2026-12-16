@@ -1,0 +1,819 @@
+Andra Markets · Global Markets Research
+US Equities · Software
+
+Thematic Research
+Report No. 2026-238 · Tuesday, 15 December 2026
+
+Analysis · Q3 FY2027 results of 2 December and the 10-Q
+
+Salesforce in 2026: A Record
+Quarter, a Missing Number and
+a Share Down 38%
+Salesforce beat its own forecast on 2 December, raised its revenue guide and finished a $25
+billion buyback paid for with debt, and its shares fell 14.5% in eight sessions. This report
+reads the fiscal third quarter of 2027, Agentforce and the figure that went missing, the new
+balance sheet, the pressure AI puts on software sold by the seat, and a share price at under
+ten times earnings.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Salesforce reported revenue of $11.63 billion for the quarter to 31 October, up
+Agentforce ARR:
+not reported
+
+13% and above the $11.42 to $11.50 billion it had guided, with contracted revenue for the next twelve
+months up 14% to $33.6 billion. Non-GAAP earnings per share rose 27% to $4.14, helped by a share
+count 14% lower after a $25 billion accelerated buyback funded with $25 billion of new bonds. What
+the release left out mattered more: Agentforce annual recurring revenue, above $1.5 billion in August,
+was not reported, and the fourth-quarter guide slows growth to 8% to 10%. The shares fell 4.9% the
+next day and closed on 14 December at $164.50, down 37.9% this year against 9.2% for the software
+index. The market is pricing Salesforce as a seat business that AI will shrink. At 9.5 times this year’s
+guided earnings and an 11% free cash flow yield, the price already assumes it.
+Salesforce, 2026 to date
+
+Revenue, Q3 FY27
+
+Debt, 31 Oct 2026
+
+Price / FY27 guided EPS
+
+−37.9%
+
++13.4%
+
+$39.3bn
+
+9.5x
+
+$164.50 on 14 Dec; IGV
+−9.2%
+
+$11.63bn; +8.8%
+excluding Informatica
+
+$14.4bn in January; ASR
+at $187.91
+
+non-GAAP $17.31-17.33;
+11.9x ex-gains
+
+Exhibit 1. Salesforce against the software ETF (IGV) and the S&P 500 in 2026 (31 December 2025 = 100), with the
+gap to the S&P 500 in points
+SALESFORCE (R1) 62.1
+
+SOFTWARE ETF IGV (R1) 90.8
+
+S&P 500 (R1) 102.0
+
+102.0
+
+100.0
+
+90.8
+
+80.0
+62.1
+
+60.0
+
+gap now
+−39.9 pts
+
+22 Jun low: $150.12
+0
+
+Salesforce minus S&P 500 (pts)
+
+−20
+−40
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, CRM, IGV and the S&P 500, 31 December 2025 to 14 December 2026. Lower panel: Salesforce
+minus the S&P 500, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SALESFORCE IN 2026
+
+1 OF 6
+
+CRM −37.9%
+in 2026
+
+9.5x FY27
+guided EPS
+
+27 Aug: +22.6%
+after Q2
+
+1.0 The Quarter Beat, the Guide Slowed
+revenue
+$11.63bn, +13%
+
+Fiscal Q3 2027, to 31 October
+
+The quarter reported after the close on 2 December was, on its own terms, the best in Salesforce’s
+history. Revenue rose 13.4% to $11,630 million, ahead of the top of the $11.42 to $11.50 billion guide,
+subscription and support revenue 14% to $11.1 billion and current remaining performance obligation,
+the contracted revenue due within twelve months, 14% to $33.6 billion. GAAP operating income rose
+21% to $2.66 billion and the non-GAAP operating margin reached a record 36.4%. Part of the growth
+was bought: Informatica, acquired in November 2025, added $470 million. Without it revenue grew
+8.8%, against 6.4% in the second quarter, which is the ‘reacceleration in organic growth’ the chief
+financial officer, Robin Washington, promised a year ago. Then the guide took it back: fourth-quarter
+revenue of $12.14 to $12.29 billion is growth of only 8% to 10%, and cRPO growth is guided down to
+about 9% as Informatica enters the comparison.
+
+ex-Informatica
++8.8%
+
+Exhibit 2. Salesforce revenue growth by quarter, year on year (%), with the guide for the quarter to January 2027
+
+%
+ex-Informatica: Q2 +6.4%, Q3 +8.8+12.1%
+
+14.0%
+12.0%
+
+Informatica
+from Nov 2025
+
++13.4%
+
++13.3%
++10.8%
+
++9.8%
+
+10.0%
+
++9.1%
+
++8.6%
++7.6%
+
+8.0%
+6.0%
+4.0%
+2.0%
+0.0%
+
+Q1 FY26
+
+Q2 FY26
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Q3 FY27
+
+Q4 FY27 guide
+
+Sources: Salesforce Forms 10-Q and 10-K via SEC EDGAR (XBRL); fourth quarters derived as the fiscal year less nine months; Q4 FY27
+is the midpoint of the 2 December guide ($12.14-12.29bn). Quarters named by fiscal year, ending January. Andra Markets arithmetic.
+
+Exhibit A. The third quarter against a year earlier ($ million)
+
+Item
+
+Q3 FY27
+
+Q3 FY26
+
+Change
+
+Total revenue
+
+11,630
+
+10,259
+
++13.4%
+
+Apps (Sales, Service, Marketing, Commerce, Slack)
+
+7,397
+
+6,778
+
++9.1%
+
+Data 360, Platform and Other (incl. Informatica)
+
+3,695
+
+2,948
+
++25.3%
+
+Revenue excluding Informatica ($470m)
+
+11,160
+
+10,259
+
++8.8%
+
+GAAP operating income
+
+2,657
+
+2,188
+
++21.4%
+
+Interest expense
+
+467
+
+67
+
++597%
+
+Non-GAAP diluted EPS ($)
+
+4.14
+
+3.25
+
++27.4%
+
+Free cash flow
+
+1,466
+
+2,177
+
+−32.7%
+
+Source: Salesforce Q3 FY27 results release (8-K exhibit 99.1, 2 December 2026) and Form 10-Q for the quarter ended 31 October 2026.
+Andra Markets arithmetic.
+
+2.0 Agentforce and the Missing Number
+Aug: ARR
+> $1.5bn
+
+Work units instead of revenue
+
+For a year Salesforce asked investors to judge its AI strategy by one number. Agentforce annual
+recurring revenue passed half a billion dollars in the quarter to October 2025, reached $800 million in
+January, $1.2 billion in April and more than $1.5 billion in July, though the last figure was on a wider
+definition that added Slackbot and Headless 360. The shares rose 22.6% the day after that August
+release, their best day of the year. The December release dropped the figure, and the combined
+Agentforce and Data 360 number with it, and offered instead 7.2 billion ‘agentic work units’ in the
+quarter, a count that now includes the agents of Fin and Qualified, two companies bought this year. A
+company that wanted to prove agents add revenue chose not to show the revenue (Andra Markets
+2026-185). Usage grew instead: Slackbot passed 2 million monthly users, calls to the MCP servers
+through which outside agents reach Salesforce data rose sixfold, and eight customers signed bookings
+above $10 million, against three. None of these is revenue.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SALESFORCE IN 2026
+
+2 OF 6
+
+Dec: 7.2bn
+work units
+
+Exhibit 3. Agentforce annual recurring revenue as disclosed, by fiscal quarter ($ billion)
+
+1.5
+
+Q3 FY27 (Oct 26): not reported
+
+Q3 FY27:
+no figure
+
+1.5
+1.2
+
+1.0
+
+0.8
+0.5
+
+0.5
+
+0.0
+
+Q3 FY26 (Oct 25)
+
+Q4 FY26 (Jan 26)
+
+Q1 FY27 (Apr 26)
+
+Q2 FY27 (Jul 26)
+
+Sources: Salesforce results releases (8-K exhibits 99.1) of 3 December 2025, 25 February, 27 May, 26 August and 2 December 2026. Q3
+FY26 was given as ‘surpassed half a billion’ and Q2 FY27 as ‘exceeded $1.5 billion’ on a wider definition; Q3 FY27 was not disclosed.
+
+Exhibit B. What Salesforce said about its AI products, quarter by quarter
+
+Quarter
+
+Agentforce ARR
+
+Agentforce + Data 360 ARR
+
+Agentic work units
+
+Q3 FY26, to Oct 2025
+
+> $0.5bn, +330%
+
+≈ $1.4bn
+
+not given
+
+Q4 FY26, to Jan 2026
+
+$0.8bn, +169%
+
+> $2.9bn, incl. $1.1bn
+Informatica
+
+not given
+
+Q1 FY27, to Apr
+2026
+
+$1.2bn, +205%
+
+≈ $3.4bn
+
+not given
+
+Q2 FY27, to Jul 2026
+
+> $1.5bn, +240%
+(wider)
+
+≈ $3.9bn
+
+3.2bn in quarter
+
+Q3 FY27, to Oct 2026
+
+not reported
+
+not reported
+
+7.2bn (incl. Fin,
+Qualified)
+
+Source: Salesforce results releases (8-K exhibits 99.1) via SEC EDGAR. From Q2 FY27 Agentforce ARR includes Slackbot and Headless
+360.
+
+3.0 A Buyback Paid With Bonds
+debt $14.4bn
+→ $39.3bn
+
+The balance sheet changed more than the business
+
+The most important event of Salesforce’s year happened in March. It sold $25.0 billion of bonds, from
+a 4.50% note due 2028 to a 6.70% note due 2066, took out a $6.0 billion term loan to refinance the
+Informatica bridge, and handed $25.0 billion to banks for an accelerated share repurchase. The banks
+delivered 103 million shares at once and 30 million more at final settlement in October: 133 million in
+all, at an average of $187.91, about 14% of the company. At $164.50 the shares bought are worth
+12.5% less than was paid. Debt rose to $39.3 billion from $14.4 billion, interest expense to $467
+million in the quarter from $67 million, and shareholders’ equity fell to $41.0 billion from $59.1
+billion. That buyback, not the business, explains most of the 27% rise in earnings per share: nonGAAP net income rose 10%, and 47 cents of the $4.14 came from gains on strategic investments,
+which over nine months included $3.0 billion on Anthropic.
+Exhibit C. The balance sheet before and after the accelerated repurchase
+
+Item
+
+31 Jan 2026
+
+31 Oct 2026 Note
+
+Total debt
+
+$14.4bn
+
+$39.3bn $25bn of notes, March 2026
+
+Cash and marketable securities
+
+$9.6bn
+
+$7.3bn after $6.2bn of acquisitions
+
+Shareholders’ equity
+
+$59.1bn
+
+$41.0bn treasury stock $59.7bn
+
+Diluted shares, quarter
+
+952m (Q3 FY26)
+
+Strategic investments
+
+$7.6bn
+
+Buyback authorisation left
+
+823m −13.6%
+$12.2bn Anthropic ≈ 42%
+$22.9bn of $50bn approved in Feb
+
+Source: Salesforce Forms 10-Q (31 October 2026) and 10-K via SEC EDGAR; results release of 2 December 2026. Diluted shares are the
+weighted averages for the quarter. Andra Markets arithmetic.
+
+Of the $50 billion of buybacks approved in February, $22.9 billion is left, and cash and securities fell
+to $7.3 billion after $6.2 billion of acquisitions, before the $6.0 billion Braze purchase.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SALESFORCE IN 2026
+
+3 OF 6
+
+133m shares
+at $187.91
+
+notes ≈ 91c
+on the dollar
+
+The debt is affordable but no longer trivial. At the third quarter’s rate interest costs about $1.9 billion a
+year, against non-GAAP operating income of about $16 billion and free cash flow of $14.4 billion over
+the last twelve months, so it is covered many times over. The cost of the borrowing shows in the
+market instead: the 10-Q puts the fair value of the senior notes at $30.5 billion against $33.5 billion of
+principal, about 91 cents on the dollar, as the ten-year Treasury yield rose from about 4.1% in March to
+4.9% in October. The 2056 and 2066 notes, with coupons of 6.55% and 6.70%, lock in the year’s rates
+for four decades. Salesforce has turned some of its equity into debt at the top of the rate cycle, a choice
+that pays only if the shares it bought turn out to have been cheap.
+
+4.0 Software Under AI Pressure
+seat sellers
+−24% to −49%
+
+interest ≈ $1.9bn
+a year
+
+Seats against usage
+
+Salesforce’s fall is part of the year’s largest argument in software: whether AI agents will do the work
+of the people who hold the licences. Companies that charge by the user have been sold hardest.
+ServiceNow is down 49.1% in 2026, Oracle 49.4%, Adobe 41.4% and Workday 24.0%, while the
+software ETF, which holds the data, security and AI platforms as well, is down only 9.2% (Andra
+Markets 2026-185). Salesforce’s answer is to sell to the agents too. On 2 December it published prices
+for ‘headless’ access, so that agents built on Claude, Copilot or ChatGPT can read and act on
+Salesforce data, and it is buying AI businesses: Qualified for $1.2 billion, Fin, formerly Intercom, for
+$3.4 billion and Contentful for $1.5 billion, with Braze to follow for about $6.0 billion. Each deal adds
+revenue the organic growth rate does not have to earn. The 10-Q is candid about the change of model:
+Agentforce and Data 360 are sold by consumption, and the company says it has ‘limited experience
+with determining optimal pricing’ for consumption and outcome-based contracts.
+
+IGV −9.2%
+
+Exhibit F. Salesforce’s acquisitions since the Informatica deal
+
+Company
+
+Date
+
+Price What it sells
+
+Informatica
+
+closed Nov 2025
+
+Qualified
+
+Apr 2026
+
+$1.2bn AI marketing agents
+
+Fin (Intercom)
+
+Sep 2026
+
+$3.4bn AI customer-service agents
+
+Contentful
+
+Sep 2026
+
+$1.5bn composable content platform
+
+Braze
+
+agreed Oct 2026
+
+n/a data management; $470m revenue in Q3
+
+≈ $6.0bn customer engagement; closes FY2028
+
+Source: Salesforce Form 10-Q for the quarter ended 31 October 2026 (Note 6, business combinations; fair value of consideration
+transferred) and Q3 FY27 release. Braze is the equity value at $47.50 a share.
+
+Exhibit 4. Change in 2026 to 14 December, Salesforce, software peers and indices (%)
+Oracle
+
+−49.4%
+
+ServiceNow
+
+−49.1%
+
+mid-pack among
+seat sellers
+
+−41.4%
+
+Adobe
+
+−37.9%
+
+Salesforce
+
+−24.0%
+
+Workday
+
+−11.5%
+
+Microsoft
+
+−9.2%
+
+Software ETF (IGV)
+
++2.0%
+
+S&P 500
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 14 December 2026 (split-adjusted). Andra Markets arithmetic.
+
+5.0 The Share Price in 2026
+3 Sep high
+$264.43
+
+From $266 to $164
+
+The shares began the year at $264.91, after losing 20.8% in 2025, and fell to a low of $150.12 on 22
+June. The August results, with Agentforce revenue still on display, lifted them 22.6% in a day and to
+$264.43 by 3 September. Since then they have lost 37.8%: they fell 9.5% on 17 November, their worst
+day of the year, when the software ETF lost 3.3% and ServiceNow 6.5%, then 4.9% after the
+December results and another 10.1% in the seven sessions to 14 December, when ServiceNow lost
+11.1% and Nvidia 17.9%. The close of $164.50 values Salesforce at $130.9 billion, or about $163
+billion with net debt. Over two years the stock has halved, while the S&P 500 rose 18.8%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SALESFORCE IN 2026
+
+4 OF 6
+
+−37.8%
+since
+
+Exhibit D. Salesforce valuation at 14 December 2026
+
+Measure
+
+Value
+
+Note
+
+Close, 14 Dec
+
+$164.50
+
+−37.9% in 2026; −50.8% in two years
+
+Market value / enterprise value
+
+$130.9bn / $162.9bn
+
+796m shares; net debt $32.0bn
+
+Price / FY27 non-GAAP EPS guide
+
+9.5x
+
+$17.31-17.33
+
+Same, excluding investment gains
+
+11.9x
+
+less $3.47 of nine-month gains
+
+Price / trailing GAAP EPS
+
+14.7x
+
+$11.22, four quarters to Oct 2026
+
+Free cash flow yield, trailing
+
+11.0%
+
+$14.4bn; FY27 guide +4% to 5%
+
+Dividend yield
+
+1.1%
+
+$0.44 a quarter
+
+Sources: Yahoo Finance closes; Salesforce 8-K exhibits 99.1 (25 February and 2 December 2026) and Forms 10-K and 10-Q via SEC
+EDGAR; share count of 27 November 2026 from the 10-Q cover. Andra Markets arithmetic.
+
+bought at $188
+to $192
+
+The company itself has been the largest buyer of its shares, and at higher prices: besides the 133
+million shares of the ASR at $187.91, it bought 11 million in the open market in the quarter to April at
+$192.00, and none in the six months since, when the shares were cheaper.
+Exhibit 5. Salesforce share price over two years ($), with the average price of the accelerated repurchase
+SALESFORCE, $ (R1) 164
+
+ASR: $25bn
+at $187.91
+
+350
+
+300
+
+250
+
+200
+
+ASR average $187.91
+
+two years: −50.8%
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+164
+
+150
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2024-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2024 to 14 December 2026; ASR average price of $187.91 from the Form 10-Q for the
+quarter ended 31 October 2026.
+
+5.5 What to Watch
+Q4 guide
++8% to +10%
+
+February decides
+
+Three things will decide whether the multiple is too low. The first is the fourth quarter, to January,
+guided at 8% to 10% revenue growth and about 9% cRPO growth, and the first guide for fiscal 2028,
+which will show organic growth once Informatica is in both years. The second is whether Agentforce
+revenue returns to the release; its absence will be read as an answer. The third is the balance sheet: the
+Braze purchase is to be paid in cash, $22.9 billion of buyback authority is left, and Anthropic, about
+42% of the investment book at the end of October, listed on 19 November and closed at $123.21 on 14
+December, which could produce another large non-operating gain.
+Exhibit E. The calendar for Salesforce shares
+
+Date
+
+Event
+
+Why it matters
+
+27 Jan 2027
+
+Federal Reserve decision
+
+two more hikes pencilled in for 2027
+
+Late Feb 2027
+
+Q4 FY27 results and FY28 guide
+
+organic growth; Agentforce ARR
+
+FY2028
+
+Braze closing, ≈ $6.0bn cash
+
+more acquired revenue
+
+Open
+
+Anthropic stake
+
+gain on listing; 42% of investments
+
+Open
+
+Seat counts at peers
+
+Adobe, ServiceNow, Workday
+
+Sources: Salesforce Form 10-Q (Braze); Andra Markets 2026-130 and 2026-154; Yahoo Finance (ANT close). The results date is
+expected, not yet announced.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SALESFORCE IN 2026
+
+5 OF 6
+
+6.0 Our Reading
+hold; buy only
+on ARR proof
+
+≈ $139 at 10x
+ex-gains
+
+Cheap, levered and less transparent
+
+At 9.5 times guided earnings Salesforce is priced like a mature business, yet the business underneath is
+growing about 9% organically with a record margin and $14.4 billion of free cash flow. But the
+company has made itself harder to read in the year it most needed to be read clearly: growth now
+depends on acquisitions, earnings per share on a debt-funded buyback and investment gains, and the AI
+figure investors were told to watch has gone. We would hold Salesforce rather than add, and buy only
+if the February results bring back a like-for-like Agentforce revenue figure growing faster than the
+seats it is meant to replace. The risk is that the seat count shrinks first; at 9.5 times earnings the price
+allows for some of that, but not for a business that stops growing.
+The arithmetic frames the range. Strip the investment gains out of this year’s guide and Salesforce
+earns about $13.85 a share on its own measure. At ten times that, still more than the roughly 7 times
+the market pays Adobe for its guided earnings, the shares would be worth about $139, 16% below
+Monday’s close; at twelve times they are worth roughly today’s price; the $252 they reached after the
+August results needed eighteen. The February results will tell investors which of those multiples the
+business deserves, and Agentforce revenue is the number most likely to move it.
+
+reading: a record quarter on borrowed shares and bought revenue. hold;
+buy only when agentforce revenue comes back into the release and grows
+faster than the seats
+Methodology and Source Notes
+Method. This report is based on Salesforce’s third-quarter fiscal 2027 results release (8-K exhibit 99.1, 2 December 2026), its Form
+10-Q for the quarter ended 31 October 2026 (debt, accelerated share repurchase, acquisitions, strategic investments, share count), its
+earlier results releases of 3 December 2025 and 25 February, 27 May and 26 August 2026 for Agentforce disclosures, and Forms 10-K
+and 10-Q via SEC EDGAR (XBRL) for quarterly revenue; fourth quarters are the fiscal year less nine months. Growth excluding
+Informatica is Andra Markets arithmetic from the contribution the company discloses, in reported currency; it still includes Qualified,
+Fin and Contentful. We found no company announcement behind the 9.5% fall of 17 November and do not attribute it. Peer returns are
+split-adjusted Yahoo Finance closes. Price-to-earnings ratios use the company’s non-GAAP guidance and trailing GAAP diluted
+earnings per share; Adobe’s multiple uses its fiscal 2027 guide of $28.00 to $28.20 as reported in Andra Markets 2026-185. The fair
+value of the senior notes is the company’s Level 2 estimate in the 10-Q; Treasury yields are FRED daily data. Data as of 15 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Salesforce, Inc. (8-K, 10-Q, 10-K via SEC EDGAR); Yahoo Finance; FRED (DGS10); Andra Markets 2026-130,
+2026-154, 2026-185 and 2026-212.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SALESFORCE IN 2026
+
+6 OF 6
+
+risk: seats
+shrink

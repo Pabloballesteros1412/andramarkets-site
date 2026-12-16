@@ -1,0 +1,554 @@
+Andra Markets · Global Markets Research
+Markets · Weekly Review & Outlook
+
+Thematic Research
+Report No. 2026-210 · Sunday, 15 November 2026
+
+Weekly Review · Week 46
+
+A Rally Without Its Leader: The
+S&P 500 Gains 2.5% as Nvidia
+Loses Its Founder, and What We
+Expect in Nvidia’s Results Week
+The S&P 500 rose 2.5% this week, ending four weekly declines, while Nvidia lost 12.7%
+and its chief executive, and the two-year Treasury yield had its biggest weekly jump since
+March 2023 on hot October inflation. This report explains why stocks and bonds told
+different stories, what the rotation inside the chip industry means, and what we expect in a
+week that brings Nvidia’s first results without Jensen Huang, Anthropic’s planned IPO and
+the Fed’s minutes.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The S&P 500 closed the week at 7,561.67, up 2.5% and 3.3% below its 6
+
+2-year +37bp
+
+October record, even though its largest company had its worst week of the autumn. Jensen Huang
+resigned on Thursday as Nvidia’s president, chief executive and director; chief financial officer Colette
+Kress is interim chief executive. Nvidia fell 12.7% to $162.85, but investors did not sell the AI trade:
+they sold the company whose leadership was in doubt and bought its rivals, so the semiconductor
+index rose 8.1%, AMD 18.9% and Broadcom 18.2%. The bond market told a harsher story. October
+consumer prices rose 0.4% and core prices 0.3%, both a tenth above forecasts, producer prices were
+6.5% higher than a year earlier, and the two-year yield rose 37 basis points to 4.88% while the ten-year
+closed at 5.15%. For the week ahead our base case is a two-way, range-bound market in which
+Nvidia’s results and Anthropic’s pricing test demand for AI while retail sales and the minutes test rates.
+Stocks are looking past the bond market; the bond market is not looking past inflation.
+S&P 500, Fri
+
+10-year Treasury
+
+Nvidia
+
+Bitcoin, Fri
+
+7,561.67
+
+5.15%
+
+$162.85
+
+$68,249
+
+−0.4%; +2.5% week
+
++29bp week; 2-year 4.88%
+
+−12.7% week; founder
+resigned
+
+−9.9% week; ETF outflows
+
+rotation,
+not retreat
+
+Exhibit 1. Friday 13 November: index and stock moves (%)
+S&P 500 equal weight
+
++0.17%
+
+Dow
+
++0.10%
+
+Russell 2000
+
+−0.40%
+
+S&P 500
+
+−0.91%
+
+Nasdaq
+−2.01%
+
+Nvidia
+
+−2.52%
+
+Micron
+−3.43%
+
+Semiconductor index
+−4.76%
+
+Broadcom
+AMD
+
+Friday
+
+−0.31%
+
+−8.75%
+
+−10.00%
+
+−8.00%
+
+−6.00%
+
+−4.00%
+
+−2.00%
+
+0.00%
+
+Source: Yahoo Finance closes, 12 and 13 November 2026. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A RALLY WITHOUT ITS LEADER
+
+1 OF 5
+
+1.0 What Happened on Friday
+the day
+
+Producer prices and a crowded trade
+
+Friday’s producer price index set the tone for rates and the unwinding of a crowded trade set it for
+stocks. Final-demand producer prices rose 0.3% in October, below the 0.4% consensus, but 6.5% from
+a year earlier, the largest rise since November 2022, with energy up 37.0% on the year; the core
+measure rose 0.3%, as expected. Yields rose anyway: the ten-year Treasury touched about 5.17% and
+closed at 5.15%, five basis points higher on the day (Andra Markets 2026-119). In equities the week’s
+rotation went into reverse. AMD, its biggest winner, fell 8.75% to $534.06, the worst performer in the
+S&P 500, Broadcom fell 4.8%, SanDisk 5.6% and the semiconductor index 3.4%, and Nvidia lost
+another 2.0% to $162.85, leaving its market value below $4 trillion. The S&P 500 slipped 0.40% to
+7,561.67 and the Nasdaq Composite 0.91% to 25,136.27, while the Dow edged up 0.10% to 52,347.55
+and the equal-weighted S&P 500 rose 0.17%; more than 60% of the index’s members rose, according
+to the Associated Press. Consumer staples (+1.4%) and energy (+1.0%) led and technology (−2.0%)
+lagged. A narrow loss with broad gains is a market rotating, not one retreating.
+Exhibit 2. The S&P 500 through the week (close)
+7,700
+
+Monday did the work
+7,600
+
+7,550
+
+7,619
+
+7,592
+7,562
+
+7,521
+
+7,500
+7,400
+
+7,377
+
+7,300
+7,200
+
+Fri 6
+
+Mon 9
+
+Tue 10
+
+Wed 11
+
+Thu 12
+
+Fri 13
+
+Source: Yahoo Finance daily closes (^GSPC), 6 to 13 November 2026.
+
+2.0 The Week in Context
+
+Nvidia −12.7%
+chips +8.1%
+
+The first gain in five weeks
+
+For the week the S&P 500 gained 2.5%, the Dow 2.1%, the Nasdaq 2.3% and the Russell 2000 1.3%,
+the first weekly rise after four declines. Monday did most of the work: the S&P 500 rose 2.35%, its
+best day since April, as Brent fell 5.9% and eased inflation fears, and China extended the suspension of
+its rare-earth export controls to 10 January 2027, a day before it was due to lapse (Andra Markets
+2026-104). Tuesday’s CPI took 0.4% back. On Wednesday, with the bond market shut for Veterans
+Day, CoreWeave’s results, revenue up 168% and a backlog of $132.5 billion (2026-113), lifted AI
+stocks: CoreWeave rose 24.7% and the chip index 5.7%. Thursday brought Huang’s resignation after a
+week of reports about his private life and a board investigation (2026-105, 2026-114 and 2026-115),
+and a Bloomberg report that SpaceX and Tesla are making progress in merger talks (2026-117). The
+pattern inside the week was unusual. Nvidia fell 12.7% while the chip index rose 8.1%: investors sold
+the company whose leadership was in question and bought its rivals and suppliers, AMD up 18.9%,
+Broadcom 18.2% and Micron 12.8%. Abroad, Taiwan’s Taiex rose 10.0% and Japan’s Nikkei 6.5%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A RALLY WITHOUT ITS LEADER
+
+2 OF 5
+
++2.5%
+
+Exhibit 3. Weekly change, 9-13 November (%)
+
+stocks up,
+havens down
+
++8.05%
+
+Semiconductor index
++2.51%
+
+S&P 500
+Nasdaq
+
++2.27%
+
+Dow
+
++2.07%
++1.32%
+
+Russell 2000
+−2.52%
+
+Brent
+−4.63%
+
+Gold
+−9.90%
+
+Bitcoin
+−12.75%
+
+Nvidia
+
+−15.00%
+
+−10.00%
+
+−5.00%
+
+0.00%
+
++5.00%
+
++10.00%
+
+Source: Yahoo Finance closes, 6 and 13 November 2026 (bitcoin: UTC daily close; Brent and gold: front-month futures). Andra Markets
+arithmetic.
+
+3.0 What the Cross-Asset Moves Tell Us
+the price
+of money
+
+Rates did not join the rally
+
+The bond market had its worst week for short maturities in more than three years. The two-year yield
+rose 37 basis points to 4.88%, its largest weekly jump since March 2023, the five-year 34 to 4.98%, the
+ten-year 29 to 5.15%, its highest weekly close since mid-October, and the thirty-year 21 to 5.47%. The
+front end led because the data changed the Fed’s arithmetic: after the CPI, futures fully priced a
+quarter-point hike at the 8-9 December meeting and put the odds of half a point at about 12-14%, after
+Governor Waller said a 50 basis point move should be considered if October looked like the two
+previous months, and Chicago Fed president Goolsbee said the AI build-out was starting to look like
+‘old-fashioned demand overheating’ (2026-109). The dollar index rose 1.1% to 103.41, near its highest
+since April 2025, and the yen weakened to 159.9 per dollar. Gold fell 4.6% to $3,886, silver 5.4% and
+copper 2.2%; Brent finished 2.5% lower at $95.84 after Monday’s slide and a Thursday rebound on
+Iran headlines. Bitcoin fell about 10% to $68,249 at Friday’s close, with US spot funds recording
+outflows on all five days (2026-120). Credit, by contrast, was calm: the high-yield spread narrowed 19
+basis points to 3.23%. A market that buys stocks and credit while it sells bonds and gold is pricing
+growth, not fear, which is why a rate shock is the risk it is least prepared for.
+
+HY spread
+−19bp
+
+Exhibit 4. Treasury yield changes over the week (basis points)
+40bp
+
++37bp
++34bp
++29bp
+
+30bp
+
++21bp
+
+20bp
+10bp
+0bp
+
+2-year
+
+5-year
+
+10-year
+
+30-year
+
+Source: Federal Reserve H.15 via FRED (DGS2, DGS5, DGS10, DGS30), 6 and 13 November 2026. Cash markets were closed on 11
+November.
+
+4.0 The Week Ahead
+
+Two AI tests and a consumer
+
+Two events could set the tone into the year-end. On Tuesday after the close Nvidia reports its fiscal
+third quarter, the first results under interim chief executive Colette Kress; consensus is about $109
+billion of revenue and $2.47 of earnings per share against the company’s own $108 billion guidance.
+The quarter closed on 25 October, before the leadership crisis, so the outlook, China and the succession
+will matter more than the numbers. On Wednesday evening Anthropic is expected to price its IPO, 825
+million shares at $70 to $78 under the ticker ANT, with trading due to start on Thursday; with a private
+placement of about $26 billion from Google, Nvidia, AMD, Broadcom, Micron, Microsoft and TSMC,
+it would be the largest IPO on record and a large amount of AI paper for the market to absorb in one
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A RALLY WITHOUT ITS LEADER
+
+3 OF 5
+
+Tue: Nvidia
+Wed: ANT
+
+week. Rates get their own tests: October retail sales on Tuesday, housing starts on Wednesday and, at 2
+p.m. that day, the minutes of the October meeting, at which the Fed held at 3.75-4.00% on a 10-2 vote,
+with Lisa Cook and Beth Hammack voting for a hike. Fed Chair Kevin Warsh speaks on Monday.
+Retailers fill the rest: Home Depot on Tuesday, Target, TJX and Lowe’s on Wednesday and Walmart on
+Thursday.
+Exhibit 5. Tuesday’s retail sales: previous vs consensus (% month on month)
+September (previous)
+
+the consumer
+slows?
+
+October consensus
+
+1.0%
+
+0.9%
+0.8%
+
+0.8%
+0.6%
+
+0.4%
+
+0.4%
+0.2%
+
+0.2%
+0.0%
+
+Retail sales
+
+Retail sales ex autos
+
+Sources: US Census Bureau (September); consensus as listed by Yahoo Finance on 16 November, provider not named.
+
+Exhibit A. Calendar, 16-20 November
+
+Day
+
+Data / events
+
+Earnings
+
+Mon
+16
+
+Empire State survey (cons. 19, prior 25.5); Warsh speech
+
+Baidu, Tyson Foods
+
+Tue 17
+
+retail sales; industrial production; NAHB index
+
+Home Depot, Disney (am); Nvidia
+(pm)
+
+Wed
+18
+
+housing starts; FOMC minutes (2 p.m.); Anthropic pricing
+(expected)
+
+Target, TJX, Lowe’s (am); Palo Alto
+(pm)
+
+Thu 19
+
+jobless claims; Philadelphia Fed; ANT first trade (expected)
+
+Walmart (am); Intuit, Ross (pm)
+
+Fri 20
+
+consumer sentiment (final); monthly options expiry
+
+—
+
+Sources: Census Bureau; Federal Reserve; Nvidia investor relations; Anthropic S-1/A of 10 November as reported; Schwab Network and
+Yahoo Finance calendars of 15-16 November.
+
+5.0 What We Expect
+our view
+
+Base case and alternatives
+
+Our base case is a two-way week that leaves the S&P 500 in a range around this week’s levels. Several
+things support stocks: the rally broadened this week, credit spreads narrowed, Nvidia’s quarter was
+largely booked before its founder left and its customers are still raising their spending, and the market
+has absorbed a hot CPI, a 5% ten-year and a chief executive’s exit without falling. Against that, the rate
+backdrop has deteriorated: a December hike is fully priced, the two-year has risen almost 40 basis
+points in a week and a hawkish set of minutes would add to it. Anthropic’s offering will draw money
+from other AI shares in the days around its pricing, Nvidia has no permanent chief executive, and
+Friday’s reversal in AMD shows how crowded the rotation has become. Bitcoin’s slide, a sixth weekly
+loss, is a reminder that speculative assets are already struggling with tighter money. Nvidia’s outlook
+on Tuesday is the pivot for equities; the ten-year’s response to the minutes on Wednesday is the pivot
+for everything else.
+Exhibit B. Andra Markets scenarios for the week
+
+Scenario
+
+What would drive it
+
+What it would look like
+
+Range-bound
+(base case)
+
+Nvidia in line; IPO priced in its range; minutes hawkish, as
+expected
+
+S&P 7,450-7,650; chips swing
+both ways
+
+AI relief
+
+Nvidia guides well above consensus; ANT prices at or
+above the top; yields ease
+
+S&P retests its 7,819 record;
+chips extend
+
+Rate and supply
+squeeze
+
+hot retail sales; minutes open the door to 50bp; ten-year
+towards 5.3%; Nvidia’s outlook or the IPO drains tech
+
+S&P gives back the week, 7,3007,400; Nasdaq leads lower
+
+Andra Markets scenarios and levels are illustrative and not forecasts; no probabilities assigned. Not a recommendation on any security.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A RALLY WITHOUT ITS LEADER
+
+4 OF 5
+
+Exhibit C. Signposts to watch
+
+Signal
+
+Constructive
+
+Concerning
+
+Ten-year Treasury
+
+back below 5%
+
+above 5.25%
+
+Two-year Treasury
+
+steady after the minutes
+
+above 5%
+
+Nvidia
+
+outlook above consensus; China clarity
+
+weak outlook or new governance news
+
+Anthropic IPO
+
+prices at or above the range
+
+cut or priced below it
+
+Semiconductor index
+
+holds this week’s gain
+
+gives it back
+
+Dollar index
+
+steady near 103
+
+above 104
+
+Andra Markets selection.
+
+6.0 Our Reading
+
+A rotation, with rates as the risk
+
+This week showed how much of the AI trade now rests on companies other than Nvidia. The market
+lost the founder of its most important company and still rose, because money moved to AMD,
+Broadcom, Micron and the AI clouds rather than out of the theme, and because a fall in oil gave
+Monday a lift. That is resilience, but it is resilience priced against a 5% ten-year and a Fed that is
+debating the size of its next hike, not whether to make it. Inflation is the threat to this rally, not AI
+demand. A good Nvidia outlook and a well-received Anthropic offering would extend the rotation; a
+hawkish set of minutes could undo it faster than any single company headline. This is analysis, not
+investment advice.
+
+reading: the market sold a founder, not the AI trade. nvidia on tuesday
+and anthropic on wednesday test demand; a ten-year above 5% tests
+everything
+Methodology and Source Notes
+Method. This review uses Yahoo Finance daily closes for US indices, stocks, futures, currencies and bitcoin (UTC daily close),
+Federal Reserve H.15 Treasury yields and the ICE BofA US high-yield option-adjusted spread via FRED, and reporting by the
+Associated Press, CNBC, Reuters and Bloomberg as published, the Bureau of Labor Statistics CPI and PPI releases of 10 and 13
+November, and earlier Andra Markets reports, as of 15 November 2026. Fed pricing is from CME FedWatch as reported by CNBC
+and investingLive; consensus figures are from Yahoo Finance, Schwab Network, FXEmpire and investingLive previews and may
+differ by provider; the Anthropic terms are from its amended S-1 as reported. Scenarios and levels are illustrative. Disclosure: Andra
+Markets prepares its research with the assistance of Claude, developed by Anthropic, whose IPO is discussed. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice. Data as of 15 November 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Federal Reserve (H.15) via FRED; ICE BofA via FRED; Bureau of Labor Statistics; Associated
+Press; CNBC; Reuters; Bloomberg (as reported); CME FedWatch (as reported); Schwab Network; FXEmpire; investingLive; Andra
+Markets 2026-104, 2026-105, 2026-109, 2026-113, 2026-114, 2026-115, 2026-117, 2026-119 and 2026-120.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A RALLY WITHOUT ITS LEADER
+
+5 OF 5
+
+the verdict

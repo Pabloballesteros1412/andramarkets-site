@@ -1,0 +1,756 @@
+Andra Markets · Global Markets Research
+Rates · US Treasuries
+
+Thematic Research
+Report No. 2026-164 · Friday, 11 December 2026
+
+Analysis · The Treasury Curve After Two Hikes
+
+Hiking Into a Falling Ten-Year:
+A Flat Curve and the Buyers
+Who Left
+The Federal Reserve has raised rates by half a point since September, and the ten-year
+Treasury yield has fallen. It closed at 4.93% on 10 December, below the 5.31% of 5
+October, while the two-year sits at 4.78% and the gap between them is the narrowest of the
+year. This report takes the 2026 rise in yields apart, reads this week’s $119 billion of
+auctions and the foreign holdings data, and asks what level of long rates the economy can
+carry.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The ten-year Treasury yield began 2026 at 4.18% and ended Thursday at 4.93%,
+real +88 bp
+breakeven −14 bp
+
+according to Treasury’s par yield curve. On the way it fell to 3.97% in February and rose to a closing
+high of 5.31% on 5 October, the highest in the Fed’s daily series since May 2002. The rise came almost
+entirely from real yields, which are up 88 basis points, while ten-year breakeven inflation fell 14 basis
+points to 2.11%. Since the Fed’s first hike on 16 September the policy rate has risen 50 basis points and
+the ten-year has fallen 7, so the curve between two and ten years has flattened to 15 basis points, from
+74 at the end of January. This week Treasury sold $119 billion of three-, ten- and thirty-year debt
+without trouble, but foreign official holdings have fallen $203 billion this year and Japan has cut for
+five straight months. Long yields are capped by a Fed that is slowing the economy, not by a wave of
+new buyers.
+10-year yield, 10 Dec
+
+2s10s curve
+
+Term premium, 4 Dec
+
+Foreign official holdings
+
+4.93%
+
+15 bp
+
+0.90%
+
+−$203bn
+
++75 bp in 2026; high
+5.31% on 5 Oct
+
+74 bp on 30 Jan; lowest of
+2026
+
+peak 1.10% on 5 Oct,
+highest since 2010
+
+Dec 2025 to Sep 2026;
+$3.67trn
+
+closing high
+since May 2002
+2s10s: 74 → 15
+
+Exhibit 1. US 2-, 10- and 30-year Treasury yields since January 2024 (%; 10-year minus 2-year, bp)
+US 30Y YIELD (R1) 5.31
+
+US 10Y YIELD (R1) 4.92
+
+US 2Y YIELD (R1) 4.78
+
+Oct peak
+
+inverted until late 2024
+
+5.31% on 5 Oct,
+5.67% on the 30y
+
+5.31
+
+5.00
+4.92
+4.78
+
+4.00
+
+10-year minus 2-year (bp)
+
+the curve
+flattens again
+
+50
+0
+−50
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+FRED, daily, 02JAN2024-09DEC2026
+
+Andra Markets
+
+Source: FRED (DGS2, DGS10, DGS30), daily, 2 January 2024 to 9 December 2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIKING INTO A FALLING TEN-YEAR
+
+1 OF 6
+
+1.0 The Year in Yields
+low 3.97%,
+27 Feb
+
+Down to February, up to October, down since
+
+The ten-year yield had three phases this year. It fell from 4.18% at the end of 2025 to 3.97% on 27
+February, when the Fed was still on hold after three cuts in late 2025 and markets expected more. It
+then rose for seven months, through the Iran war, an oil price above $100 and a run of hot inflation
+reports, to 5.00% on 15 September, the day before the first hike, and to a closing high of 5.31% on 5
+October; intraday it reached about 5.35% two days later (Andra Markets 2026-119). The thirty-year
+closed at 5.67% on 7 October, its highest since July 2002. Since then the long end has drifted down
+while the Fed kept going: the ten-year fell to 4.84% on 5 November, rose back above 5.1% after the
+October CPI, and has spent December near 4.9%, closing at 4.92% on the day of the second hike and
+4.93% on Thursday.
+The rise was led by the front end. From the last day of 2025 to 10 December the two-year yield rose
+131 basis points to 4.78%, the five-year 105 to 4.78%, the ten-year 75 and the thirty-year 46 to 5.30%.
+That is the shape of a curve repricing the Fed, not one demanding a large new premium for lending
+long. One detail stands out in Exhibit A: the twenty-year now yields more than the thirty-year, 5.35%
+against 5.30% on Thursday, as it has every day since 10 September, a sign of how thinly the twentyyear point trades rather than of any view on 2046. The curve between three months and ten years,
+which the New York Fed uses in its recession model, has narrowed from 109 basis points on 30
+September to 54 on 9 December.
+
+Fed hike
+16 Sep
+
+2y +131 bp
+10y +75 bp
+30y +46 bp
+
+Exhibit A. The Treasury curve at five points in 2026 (%)
+
+Date
+
+3-month
+
+2-year
+
+5-year
+
+10-year
+
+20-year
+
+30-year
+
+31 Dec 2025
+
+3.67
+
+3.47
+
+3.73
+
+4.18
+
+4.79
+
+4.84
+
+27 Feb, 2026 low
+
+3.67
+
+3.38
+
+3.51
+
+3.97
+
+4.57
+
+4.64
+
+15 Sep, eve of first hike
+
+4.11
+
+4.67
+
+4.83
+
+5.00
+
+5.40
+
+5.36
+
+5 Oct, 2026 high
+
+4.22
+
+4.84
+
+5.06
+
+5.31
+
+5.70
+
+5.66
+
+10 Dec
+
+4.36
+
+4.78
+
+4.78
+
+4.93
+
+5.35
+
+5.30
+
+Change in 2026 (bp)
+
++69
+
++131
+
++105
+
++75
+
++56
+
++46
+
+Sources: FRED constant-maturity yields (DGS3MO to DGS30) for 2025 to October; U.S. Treasury daily par yield curve for 10 December.
+Andra Markets arithmetic.
+
+1.5 The Anatomy
+TIPS 10y
+1.93 → 2.81
+
+Real yields up, inflation compensation down
+
+Splitting the nominal yield into a real yield and inflation compensation shows what moved. The tenyear inflation-protected yield rose from 1.93% at the end of 2025 to 2.81% on 9 December, having
+touched 2.95% on 5 October, while ten-year breakeven inflation fell from 2.25% to 2.11% on 10
+December, its lowest reading of the year; they had peaked at 2.50% on 4 May. Investors are asking for
+a higher real return, not more protection against inflation, which is the textbook signature of tighter
+monetary policy and of a fiscal position that has to be financed at a positive real rate. It is also why the
+Fed reads the market as credible: Warsh pointed to the fall in inflation compensation at his press
+conference on 9 December (Andra Markets 2026-154).
+
+breakeven 2.11%,
+lowest of 2026
+
+Exhibit 2. Ten-year nominal yield, real yield and breakeven inflation since January 2025 (%)
+10-year nominal
+
+10-year real (TIPS)
+
+10-year breakeven
+
+real yields carry the rise
+
+5.0%
+4.0%
+
+4.9%
+
+breakeven down since May
+
+3.0%
+
+2.8%
+2.1%
+
+2.0%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: FRED (DGS10, DFII10, T10YIE), daily, 2 January 2025 to 10 December 2026 (nominal and real to 9 December).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIKING INTO A FALLING TEN-YEAR
+
+2 OF 6
+
+the gap is
+inflation
+compensation
+
+2.0 The Term Premium
+Kim-Wright,
+Fed Board
+
+≈ 50 bp from
+the Fed path
+
+Up by a third of a point, then down
+
+The Federal Reserve Board’s Kim-Wright term-premium model, which estimates the extra yield
+investors demand for holding a ten-year note rather than rolling short bills, tells the same story from
+another angle. The premium rose from 0.57 percentage points at the end of 2025 to 1.10 on 5 October,
+its highest since April 2010, and was 0.90 on 4 December. Over the year to 4 December the ten-year
+rose 83 basis points, of which the term premium accounts for 33 and the expected path of short rates
+for about 50 (Andra Markets arithmetic). Two-fifths of this year’s rise was a price for risk and threefifths was the Fed, and since October it is the risk price that has come back down. Supply, which
+Macquarie’s Thierry Wizman called a bigger force than inflation this year, shows up here; so does the
+oil shock, and so, more recently, does the search for safety as equities fell.
+Exhibit 3. Ten-year term premium, Kim-Wright model, monthly averages since 2007 (percentage points)
+
+back to
+2010 levels
+
+Ten-year term premium
+
+2026: 0.46 to 1.10
+
+1.0
+
+0.9
+
+0.8
+0.5
+0.2
+0.0
+−0.2
+−0.5
+
+below zero in 2019-2021
+
+2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+
+Source: Board of Governors of the Federal Reserve System, Kim-Wright model, via FRED (THREEFYTP10), monthly averages of daily
+estimates, January 2007 to December 2026 (to 4 December).
+
+2.5 The Auctions
+
+30y: 7th tail
+in nine
+
+$119 billion, no accidents
+
+This week tested demand at the start of a Fed week. On Monday $58 billion of three-year notes sold at
+4.819%, up from 4.627% in November, with a bid-to-cover of 2.74 against 2.53 a month earlier;
+indirect bidders took 70.2% and dealers were left with 7.9%, a solid start to the week. Tuesday’s $39
+billion ten-year reopening was strong: it cleared at 4.977%, 0.9 basis points below the when-issued
+yield, indirect bidders took 73.4% and dealers were left with 4.0%. Thursday’s $22 billion thirty-year
+reopening cleared at 5.300%, down from 5.441% in November, with a bid-to-cover of 2.57; it tailed by
+1.1 basis points, the seventh tail in nine thirty-year sales, but dealers took only 8.1%. The pattern is
+familiar: the ten-year finds buyers, the far end clears at a concession.
+
+10y: stop-through
+0.9 bp
+
+Exhibit B. The Treasury coupon auctions of 7 to 10 December 2026
+
+Auction
+
+Size
+
+High yield
+
+vs when-issued
+
+Bid-to-cover
+
+Indirect
+
+Dealers
+
+3-year note, 7 Dec
+
+$58bn
+
+4.819%
+
+n/a
+
+2.74
+
+70.2%
+
+7.9%
+
+10-year reopening, 8 Dec
+
+$39bn
+
+4.977%
+
+−0.9 bp
+
+2.64
+
+73.4%
+
+4.0%
+
+30-year reopening, 10 Dec
+
+$22bn
+
+5.300%
+
++1.1 bp tail
+
+2.57
+
+70.8%
+
+8.1%
+
+Total
+
+$119bn
+
+Sources: U.S. Treasury auction results (TreasuryDirect); results against the when-issued yield as reported by Morningstar/Dow Jones and
+Helious (10-year), Wisevoter, TokenPost and MT Newswires via Squawk News (30-year); CNBC (7 December) for the week’s total.
+
+‘at least’
+dropped
+
+Supply is set to rise rather than fall. At its quarterly refunding on 4 November Treasury kept the sizes
+of its notes and bonds unchanged, $58 billion of three-year, $42 billion of ten-year and $25 billion of
+thirty-year paper raising about $28 billion of new cash, but it reworded its guidance to say sizes would
+hold ‘for the next several quarters’, dropping the words ‘at least’. Dealers read that as increases from
+the second half of fiscal 2027. The deficit explains why: the government borrowed $1.99 trillion in
+fiscal 2026 and $588 billion in the first two months of fiscal 2027, $130 billion more than a year
+earlier, according to the Congressional Budget Office (Andra Markets 2026-61). Net interest reached
+$1.14 trillion last year on CBO’s measure, more than defence.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIKING INTO A FALLING TEN-YEAR
+
+3 OF 6
+
+$125bn refunding
+$28bn new cash
+
+3.0 Who Buys
+Japan −$176bn
+since February
+
+Japan and China out, London and Cayman in
+
+The Treasury International Capital data for September, published in November, show where the foreign
+money went. Total foreign holdings fell $75.5 billion in the month to $9.24 trillion. Japan, still the
+largest holder, cut its holdings for a fifth straight month to $1,063 billion, $176 billion below
+February’s $1,239 billion. Mainland China held $563.9 billion, the lowest since 2008, according to
+reports of the release, down $120 billion this year. Official holders as a group, mostly central banks
+and reserve managers, have reduced their Treasuries by $203 billion since December to $3.67 trillion,
+and their bills by more than a third since February. The buyers who replaced them are private and
+price-sensitive: the United Kingdom, where hedge funds and custodians book trades, added $123
+billion and the Cayman Islands $65 billion.
+
+China $563.9bn,
+lowest since 2008
+
+Exhibit 4. Change in foreign holdings of Treasury securities, December 2025 to September 2026 ($ billion)
+United Kingdom
+
++123
+
+hedge-fund centres buy
+
+Cayman Islands
+
++65
++45
+
+India
++31
+
+Belgium
++10
+
+Luxembourg
+
+official
+holders −$203bn
+
+−1
+
+Canada
+−19
+
+Hong Kong
+
+−20
+
+Taiwan
+−37
+
+France
+China, Mainland
+
+−120
+
+Japan
+
+−122
+
+−150
+
+reserve holders sell
+−100
+
+−50
+
+0
+
++50
+
++100
+
++150
+
+Source: U.S. Treasury, TIC Table 5, Major Foreign Holders of Treasury Securities (holdings at end of period), released November 2026.
+Andra Markets arithmetic.
+
+3.5 The Japanese Pull
+JGB 10y
+2.07 → 2.68
+
+A narrower gap and a dearer hedge
+
+Japan’s retreat has a domestic cause. The ten-year Japanese government bond yield, on the Ministry of
+Finance’s reference rates, rose from 2.07% at the end of 2025 to a peak of 3.11% on 7 October, the
+highest since the 1990s, and was 2.68% on 10 December; the thirty-year peaked at 4.17%. With the US
+ten-year at 4.92%, the spread between the two is 223 basis points, against 357 at the start of 2025, and
+a Japanese insurer that hedges its dollars pays a cost set by the gap between short rates, which the Bank
+of Japan is narrowing with a third hike of the year expected on 18 December (Andra Markets 2026161). For the largest foreign holder, a currency-hedged Treasury now yields less than a Japanese bond
+at home (Andra Markets arithmetic). Exhibit 5 shows the two yields moving together in the autumn
+sell-off, which is why Japanese selling adds to US moves rather than cushioning them.
+
+BoJ: 1.5%
+expected 18 Dec
+
+Exhibit 5. US and Japanese 10-year government bond yields since January 2025 (%)
+US 10Y (L1) 4.92
+5.20
+
+JAPAN 10Y (R1) 2.69
+
+Japan’s yields rise faster
+
+gap 357 →
+223 bp
+
+3.00
+2.75
+2.69
+
+5.00
+
+4.92
+2.50
+
+4.80
+
+2.25
+
+4.60
+
+2.00
+
+4.40
+
+1.75
+
+4.20
+
+1.50
+1.25
+
+4.00
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED, MOF JAPAN, DAILY, 06JAN2025-09DEC2026
+
+Andra Markets
+
+Sources: FRED (DGS10) and Japan Ministry of Finance JGB reference rates, daily, 6 January 2025 to 9 December 2026; days on which
+both markets were open.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIKING INTO A FALLING TEN-YEAR
+
+4 OF 6
+
+4.0 What 5% Breaks
+mortgage
+7.23%
+
+Mortgages first, credit next
+
+A ten-year near 5% is not unusual by the standards of the 1990s, but the economy built since 2009 was
+financed at much lower rates, and the strain is showing at the edges. The thirty-year mortgage rate was
+7.23% on 10 December and existing-home sales fell to their lowest since 2010 in November (Andra
+Markets 2026-157). The high-yield spread widened from 2.70 percentage points on 16 September to
+3.76 on 10 December, with the strain gathered in the borrowers that financed AI data centres (Andra
+Markets 2026-155 and 2026-159). For the Treasury itself the cost compounds slowly: the average rate
+on the debt rises as old notes mature, so a ten-year at 5% adds to interest costs for a decade even if the
+Fed reverses course. Equities have the thinnest cushion: Goldman expects the S&P 500 forward
+multiple to stay near 18 times, an earnings yield of about 5.6%, less than a point above the ten-year.
+
+HY spread
+2.70 → 3.76
+
+Exhibit C. What a 5% ten-year costs
+
+Measure
+
+Level
+
+A year earlier or start of 2026 Source
+
+30-year mortgage rate, 10 Dec
+
+7.23%
+
+High-yield spread, 10 Dec
+
+3.76 pp
+
+2.81 pp ICE BofA via FRED
+
+Federal deficit, fiscal 2026
+
+$1.99trn
+
+$1.78trn CBO
+
+Net interest, fiscal 2026
+
+$1.14trn
+
+$1.03trn CBO
+
+Deficit, Oct-Nov 2026
+
+$588bn
+
+$458bn CBO
+
+Fed holdings of Treasuries, 9 Dec
+
+$4.60trn
+
+$4.23trn FRED (TREAST)
+
+6.22% (11 Dec 2025) Freddie Mac
+
+Sources: Freddie Mac PMMS via FRED (MORTGAGE30US); FRED (BAMLH0A0HYM2, TREAST); Congressional Budget Office,
+Monthly Budget Reviews of 8 October, 9 November and 8 December 2026. Year-earlier deficit and interest figures are CBO’s stated
+changes applied to the 2026 totals (Andra Markets arithmetic).
+
+One buyer has grown. The Fed’s holdings of Treasuries rose from $4.23 trillion at the end of 2025 to
+$4.60 trillion on 9 December, but the increase comes from the bill purchases it makes to keep bank
+reserves ‘ample’, which leave the supply of long bonds to the private market. Warsh has argued for a
+smaller balance sheet; UBS and National Bank Financial have warned that a shorter Fed portfolio
+would push the term premium up. That is the risk the market is not pricing: a Fed that stops tightening
+through the policy rate and starts tightening through its balance sheet would hand duration back to
+investors who have already shown they want more yield to hold it.
+
+5.0 Our Reading
+
+range:
+4.6%-5.2%
+
+A cap from the Fed, a floor from the deficit
+
+The ten-year is lower than it was before the Fed began hiking because the market believes the hikes
+will work: breakevens are near their lows of the year, the curve is almost flat and two more hikes are
+priced. That is a cap. The floor is fiscal and foreign. A $2 trillion deficit, coupon sizes likely to rise in
+2027, official holders selling and Japan’s own yields near three-decade highs mean the private buyers
+who clear each auction will keep demanding a real yield near 2.5% or more. We expect the ten-year to
+hold between about 4.6% and 5.2% into the spring, with the curve flat while the Fed hikes and
+steepening, from the long end, if Treasury raises auction sizes or the Fed shrinks its balance sheet. A
+break below 4.5% would need a recession; a break above 5.3% would need the term premium back at
+October’s high.
+
+reading: the Fed is holding the ten-year down by slowing the economy;
+the deficit and the buyers who left hold it up. flat curve now, steeper
+from the long end in 2027
+Methodology and Source Notes
+Method. This report is based on daily Treasury yields from FRED (constant maturities, TIPS yields, breakeven inflation) and the U.S.
+Treasury par yield curve for 10 December, the Federal Reserve Board’s Kim-Wright ten-year term premium via FRED (latest 4
+December), the Treasury International Capital Table 5 for September 2026, the Japan Ministry of Finance JGB reference rates, the
+Treasury’s quarterly refunding statement of 4 November 2026 and the Congressional Budget Office’s Monthly Budget Reviews.
+Auction sizes, yields, bid-to-cover ratios and bidder shares are the Treasury’s own results via TreasuryDirect; results against the when-
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+bills, not
+coupons
+
+HIKING INTO A FALLING TEN-YEAR
+
+5 OF 6
+
+watch: TIC,
+Feb refunding
+
+issued yield are as reported by Morningstar/Dow Jones, Helious, Wisevoter, TokenPost and MT Newswires via Squawk News. China’s
+holdings as the lowest since 2008 rest on reports of the release (MLQ, Finpresso). The decomposition of the rise in yields into term
+premium and expected rates uses the Kim-Wright estimate and is model-dependent. Calculations marked Andra Markets arithmetic
+use rounded published figures. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. U.S. Treasury (par yield curve, TIC Table 5, refunding statement); FRED (Board of Governors, ICE BofA, Freddie
+Mac); Japan Ministry of Finance; Congressional Budget Office; TreasuryDirect; CNBC; Morningstar/Dow Jones; Helious; Wisevoter;
+TokenPost; Squawk News; MLQ; Finpresso; UBS; National Bank Financial; Andra Markets 2026-61, 2026-119, 2026-154, 2026-155,
+2026-157, 2026-159 and 2026-161.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIKING INTO A FALLING TEN-YEAR
+
+6 OF 6

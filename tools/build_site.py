@@ -4152,8 +4152,8 @@ UNI_GROUPS = [("equities", "Equities", "reports"), ("macro", "Macro", "reports")
               ("notes", "Daily notes", "notes")]
 FILINGS = ROOT / "data" / "filings"
 # Where readers connect their own AI: the Andra Markets MCP server, an edge function of the site's Supabase project
-# (not kept in this repository). It reads the close notes, the library's reports, the calendar, rates, companies and
-# more, read only. The repository variable MCP_URL overrides the address at deploy time.
+# (supabase/functions/mcp/). It reads every document of the library, the calendar, rates, companies and more,
+# read only. The repository variable MCP_URL overrides the address at deploy time.
 MCP_URL = (os.environ.get("MCP_URL", "").strip() or f"{SUPABASE_URL}/functions/v1/mcp")
 
 

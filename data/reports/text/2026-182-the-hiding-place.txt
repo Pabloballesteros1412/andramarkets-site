@@ -1,0 +1,754 @@
+Andra Markets · Global Markets Research
+Equities · Health Care
+
+Thematic Research
+Report No. 2026-182 · Friday, 11 December 2026
+
+Analysis · Sector Review, December
+
+The Hiding Place: Health Care
+Beats the Market as Lilly Runs
+Away From Novo
+Health care has been the market’s shelter in 2026. The XLV fund is up 15.9% against 3.2%
+for the S&P 500, it fell less on 24 of the index’s 30 worst days, and in Europe two
+drugmakers now rank second and third by value. But the shelter is narrow and no longer
+cheap: Lilly is up 28% and Novo Nordisk down 12%, a tariff wall and price deals have
+reset the rules, and the sector trades near its highest multiple in a decade. This report
+reads the trade, the obesity race and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The S&P 500 is 9.6% below its October record and up only 3.2% this year; the
+
+−0.39% vs
+−1.69% on
+bad days
+
+Health Care Select Sector fund (XLV) is up 15.9%. Reuters counts health care as the best sector in
+both the United States and Europe since semiconductors peaked in June, as investors moved money out
+of the AI trade. The rally has been a defensive one: on the 30 days this year when the S&P 500 fell 1%
+or more, XLV fell an average of 0.39% against 1.69% for the index. Beneath it sit two different stories.
+Eli Lilly raised its 2026 revenue guidance to $91-92bn on demand for Mounjaro, Zepbound and its
+new pill Foundayo, approved for diabetes on Friday, while Novo Nordisk expects sales flat at best and
+will halve Wegovy’s US list price in January. The policy risk that held the sector back in 2025 has been
+converted into price cuts and capped tariffs, and investors now pay about 19 times forward earnings for
+that clarity.
+XLV, 2026 to 11 Dec
+
+Eli Lilly, 2026
+
+Novo Nordisk B, 2026
+
+S&P health care, fwd P/E
+
++15.9%
+
++27.9%
+
+−12.0%
+
+≈ 19x
+
+S&P 500: +3.2%
+
+$1,374.86; revenue guide
+$91-92bn
+
+DKK 286.2; ADR −20.1%
+
+S&P 500: 17.1x (Reuters)
+
+XLV +15.9%
+S&P +3.2%
+
+Lilly +27.9%
+Novo B −12.0%
+
+Exhibit 1. XLV health-care fund against the S&P 500 since January 2025 (31 December 2025 = 100; points)
+XLV (R1) 116
+
+S&P 500 (R1) 103
+
+S&P record, 6 Oct
+
+the gap opened
+after June
+
+120
+
+116
+103
+
+100
+
+80
+
+30 Mar: S&P low of the year
+
+XLV 115.9
+S&P 103.2
+
+XLV minus S&P 500 (points, 31 Dec 2025 = 0)
+
+10
+0
+−10
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 11 December 2026; price returns, rebased by Andra Markets. Lower panel: XLV
+minus S&P 500, index points.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HIDING PLACE
+
+1 OF 6
+
+1.0 The Trade
+semis −30%
+since June peak
+
+Out of chips, into medicine
+
+The rotation has a start date. Reuters dates it to June, when the Philadelphia semiconductor index
+peaked; since then that index has fallen about 30% while the S&P 500 Health Care index and the
+STOXX health-care index have each risen about 20% to records, it reported on 7 December.
+BlackRock data showed five straight months of inflows into US health-care exchange-traded products
+from June, the longest run in more than four years. ‘There is a good case in particular for the
+healthcare space because of both that rotation, but then also the structural opportunities in healthcare
+innovation,’ said Willem Sels of HSBC Private Bank. The AI sell-off of November and the Nscale
+pause of this week sent more money the same way (Andra Markets 2026-155): on 4 December, when
+technology fell 3.76%, health care rose 1.57%, according to the Andra Markets close note for that day.
+The XLV fund closed at 179.46 on 11 December, 15.9% above its 2025 close and 25.6% above its
+April low of 142.84, though 5.4% below its own high of 4 November. The S&P 500 at 7,066.17 is up
+3.2% for the year and 9.6% below its record of 6 October, after the Fed’s second hike and the sell-off
+that followed (Andra Markets 2026-154). The gap between the two lines in Exhibit 1 opened only in
+the second half; until the summer health care merely kept pace. That matters for how the trade should
+be read. It is not a sector that rerated on its own news in January, but one that absorbed money leaving
+technology once the AI build-out began to look expensive to finance.
+
+5 months of
+ETF inflows
+
+XLV high:
+189.66, 4 Nov
+
+Exhibit 2. Average move on the 30 days in 2026 when the S&P 500 fell 1% or more (%; below each name, days it
+beat the index)
+0.50%
+
++0.27%
+
+AbbVie beat
+on 29 of 30
+
++0.24%
+
+0.00%
+
+−0.01%
+−0.19%
+
+−0.50%
+
+−0.17%
+
+−0.39%
+
+−0.46%
+
+−1.00%
+
+−0.97%
+−1.36%
+
+−1.50%
+
+did not
+pharma held up; tools, insurers and biotech
+
+−1.69%
+
+−2.00%
+S&P 500
+
+XLV
+24/30
+
+Lilly
+24/30
+
+J&J
+26/30
+
+AbbVie
+29/30
+
+Merck
+25/30
+
+Pfizer
+25/30
+
+Amgen
+24/30
+
+UNH
+17/30
+
+−1.99%
+XBI
+18/30
+
+ISRG
+16/30
+
+Source: Yahoo Finance daily closes, 2 January to 11 December 2026; Andra Markets arithmetic. A day counts when the S&P 500 closed
+at least 1% below the previous close.
+
+24 of 30
+for XLV
+
+Exhibit 2 tests the defensive claim on this year’s data. On the 30 sessions when the S&P 500 fell 1% or
+more, the index lost 1.69% on average and XLV 0.39%, and XLV did better than the index on 24 of
+them; UBS made a similar finding, that health care beat the S&P on 85% of days with a fall of 1% or
+more, The Motley Fool reported on 30 November. The protection comes from the large drugmakers.
+Johnson & Johnson and AbbVie rose on average on those days and AbbVie beat the index on 29 of 30.
+The rest of the sector is not defensive at all: the XBI biotech fund fell 1.36% on bad days,
+UnitedHealth 0.97% and Intuitive Surgical 1.99%, more than the market. Investors who bought ‘health
+care’ for shelter bought mostly Lilly, J&J, Merck and AbbVie.
+
+2.0 The Obesity Race
+Q3 revenue
+$24.4bn, +39%
+
+Volume up 53%, price down 15%
+
+Lilly is the sector’s engine and the largest holding in XLV, about 17% of the fund according to The
+Motley Fool. Third-quarter revenue rose 39% to $24.4bn, driven by a 53% increase in volume partly
+offset by a 15% fall in realized prices; Mounjaro sold $10.7bn, up 65%, and Zepbound $5.4bn, up
+49%. The company raised its 2026 revenue range by $5.5bn at the midpoint to $91-92bn, although
+about $900m of the quarter came from one-off milestones and rebate adjustments. ‘Revenue growth
+was driven by broad global consumer demand for Mounjaro and Zepbound, the global launches of
+Foundayo, expanded U.S. coverage for obesity care and a doubling in our newest products,’ said chief
+executive David Ricks. On 7 December the board raised the dividend 15% to $1.99 a quarter and
+authorised a new $30bn buyback on top of about $6bn left on the old one.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+insurers and
+tools: not
+defensive
+
+THE HIDING PLACE
+
+2 OF 6
+
+Mounjaro
+$10.7bn
+Zepbound $5.4bn
+
+Exhibit 3. Health-care shares in 2026, price change to 11 December (%; local currency)
+
+big pharma
+up 20-45%
+
++44.3%
+
+Amgen
++32.2%
+
+Merck
+Eli Lilly
+
++27.9%
+
+AbbVie
+
++27.3%
++24.9%
+
+Johnson & Johnson
+
++20.8%
+
+Novartis (CHF)
+
++17.6%
+
+Sanofi (EUR)
+
++15.9%
+
+XLV health-care fund
+
++11.7%
+
+Pfizer
++4.3%
+
+AstraZeneca (GBp)
+UnitedHealth
+
++3.5%
+
+S&P 500
+
++3.2%
+−12.0%
+
+Novo Nordisk B (DKK)
+Intuitive Surgical
+
+managed care
+and medtech lag
+
+−28.9%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance closes of 11 December (US and London) and 10 December (Copenhagen, Zurich, Paris) against the last close of
+2025; Andra Markets arithmetic. The Novo ADR is down 20.1% in dollars.
+
+Friday added a second indication for the pill. The FDA approved Foundayo, the once-daily
+orforglipron, for adults with type 2 diabetes, after clearing it for weight management in April, Reuters
+reported. It sold only $184m in the third quarter, and Reuters noted that it ‘has fallen short of Wall
+Street’s sales expectations’ as investors watch whether it can overtake Novo’s first-mover advantage in
+oral GLP-1 drugs. The diabetes label puts it head to head with Novo’s Ozempic pill in the larger
+market, and Lilly launched the pill in China on 4 December under the name Muyoda, according to
+press reports.
+Exhibit 4. Eli Lilly and Novo Nordisk (US-listed ADR) since January 2025 (2 January 2025 = 100)
+Eli Lilly
+180
+
+Novo Nordisk ADR
+
+two years, two directions
+
+177
+
+160
+140
+120
+
+Novo ADR
+−36% from
+Jan high
+
+100
+80
+60
+46
+
+40
+
+Wegovy pill launch did not turn it
+
+20
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 11 December 2026; rebased by Andra Markets. Both series in dollars.
+
+Exhibit A. The two obesity leaders, third quarter of 2026
+
+Eli Lilly
+
+Novo Nordisk
+
+Revenue / sales
+
+$24.4bn, +39%
+
+DKK 79.2bn, +4% at CER
+
+Volume / price
+
+volume +53%, price −15%
+
+obesity sales +22% at CER
+
+Lead products
+
+Mounjaro $10.7bn; Zepbound $5.4bn
+
+Wegovy pill DKK 5.4bn
+
+2026 guidance
+
+revenue $91-92bn (was $85-87bn)
+
+adjusted sales −2% to +2% at CER
+
+Profit
+
+non-GAAP EPS $7.48, after $4.57 IPR&D
+
+adjusted operating profit +27% at CER
+
+Shareholders
+
+dividend +15%; $30bn buyback
+
+DKK 15bn buyback under way
+
+Share price, 2026
+
++27.9%
+
+−12.0% (B shares)
+
+Sources: Eli Lilly, third-quarter results (Form 8-K, Exhibit 99.1, 29 October 2026) and Form 8-K of 7 December 2026; Novo Nordisk,
+interim report for the first nine months of 2026 (Form 6-K, 4 November 2026) and share repurchase notice of 7 December; Yahoo
+Finance.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HIDING PLACE
+
+3 OF 6
+
+Foundayo:
+$184m in Q3
+
+sales +4%
+at CER in Q3
+
+Novo’s year has gone the other way. Third-quarter sales rose 4% at constant exchange rates to DKK
+79.2bn and reported operating profit fell 9% after DKK 8.7bn of impairments and restructuring. Its
+2026 outlook is for adjusted sales and operating profit between −2% and +2% at constant rates, held
+back by lower realised prices, the MFN agreement in the United States and the loss of exclusivity for
+semaglutide in some international markets. The Wegovy pill is its bright spot, with DKK 5.4bn of
+third-quarter sales and US self-pay prices of $149 to $299 a month. From 1 January the US list price of
+Wegovy and Ozempic falls to $675 a month, about 50% and 35% below today’s. Chief executive Mike
+Doustdar is preparing the US launch of CagriSema ‘in early 2027, subject to regulatory approval’. The
+B shares are down 12.0% in kroner and 28.7% below their January high; the ADR has lost 20.1%
+because the krone, tied to the euro, has fallen against the dollar.
+
+3.0 The New Rules
+100% headline,
+15% for allies,
+0% with MFN
+
+Capped tariffs, cut prices
+
+The reason investors will pay for drugmakers again is that Washington has written its rules down.
+Proclamation 11020, signed on 2 April and published in the Federal Register on 9 April, imposes a
+100% duty on imported patented medicines and their ingredients under Section 232. It then lowers that
+rate for almost every large company. Firms with approved plans to move production to the United
+States pay 20%, rising to 100% in April 2030; imports from the European Union, Japan, Korea and
+Switzerland pay 15% under existing trade deals, and from Britain 10%; and companies that have
+signed most-favoured-nation pricing agreements with the Department of Health and Human Services
+pay nothing until 20 January 2029. The duties took effect on 31 July for the companies listed in an
+annex and on 29 September for everyone else. Generic drugs are exempt.
+The price of the exemption is the MFN agreement, under which companies match the lowest price paid
+in other rich countries for some sales and sell through the government’s TrumpRx.gov site, launched
+on 5 February. By September, 26 drugmakers covering about 90% of the branded market had signed,
+according to the White House as summarised in public references. The deals explain both halves of
+Exhibit 4. They cost Lilly 15 points of price in the third quarter but bought it volume, Medicare
+coverage for obesity from 1 July and tariff relief. For Novo, which depends more on semaglutide and
+faces copies abroad, the same lower prices arrived without the volume. The Supreme Court’s February
+ruling that the emergency-powers law does not authorise tariffs did not touch Section 232, which is
+why the pharmaceutical duties stand while broader tariffs were struck down.
+Exhibit B. US tariffs on patented medicines under Proclamation 11020
+
+Case
+
+Duty
+
+Condition
+
+Headline rate
+
+100%
+
+patented drugs and ingredients in Annex I
+
+Onshoring plan approved
+
+20%
+
+rises to 100% on 2 April 2030
+
+EU, Japan, Korea, Switzerland
+
+15%
+
+existing trade deals; lower rate if one applies
+
+United Kingdom
+
+10%
+
+falls to zero if a pricing deal requires it
+
+MFN pricing agreement
+
+0%
+
+until 20 January 2029
+
+Generic medicines
+
+0%
+
+not subject to Section 232 at this time
+
+Effective dates
+
+31 July 2026 (Annex III companies); 29 September 2026 (others)
+
+Source: Proclamation 11020 of 2 April 2026, ‘Adjusting Imports of Pharmaceuticals and Pharmaceutical Ingredients into the United
+States’, Federal Register document 2026-06956, 9 April 2026.
+
+4.0 Europe’s Pharma Lead
+
+SMI: ~45%
+health care
+
+Wegovy, Ozempic
+list → $675
+
+Roche second, Novartis third
+
+Europe tells the same story with different names. The STOXX 600 health-care fund is up 12.5% this
+year against 9.3% for the index, most of it since the Fed’s first hike in September, which is one of the
+pillars of Europe’s lead over Wall Street we described in Andra Markets 2026-168. Reuters reports that
+Roche has risen to second place among Europe’s most valuable companies and Novartis to third, both
+overtaking HSBC, while AstraZeneca has passed SAP and LVMH. Novartis is up 20.8% in francs and
+Sanofi 17.6% in euros; AstraZeneca has gained 4.3% in London after a weak spring and GSK 8.0%.
+Switzerland’s SMI, where health care is nearly 45% of the market, is the purest European expression of
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HIDING PLACE
+
+4 OF 6
+
+in force
+31 Jul / 29 Sep
+
+TrumpRx.gov
+from 5 Feb
+
+the trade, and its 15% tariff ceiling is part of why the franc story has calmed (Andra Markets 2026183). Novo, once the region’s most valuable company, is the exception, ‘broadly stable’ since June in
+Reuters’ words but well down on the year.
+
+Novartis
++20.8%
+
+Exhibit 5. STOXX Europe 600 health care against the STOXX 600 since January 2025 (31 December 2025 = 100)
+STOXX 600 HEALTH CARE (R1) 112
+
+STOXX 600 (R1) 109
+115
+
+112
+
+110
+109
+
+HC +12.5%
+STOXX +9.3%
+
+105
+100
+95
+90
+85
+
+health care takes the lead in autumn 80
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 02JAN2025-10DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes of the iShares STOXX Europe 600 Health Care fund (EXV4, Xetra) and the STOXX Europe 600 index,
+2 January 2025 to 10 December 2026; rebased by Andra Markets.
+
+5.0 The Price of Safety
+≈ 20x in Nov,
+10-year high
+
+Twenty times, for 22% growth
+
+Shelter is no longer cheap. The S&P 500 health-care index traded at nearly 20 times forward earnings
+in November, its highest in more than a decade and about 15% above its ten-year average, against 17.1
+times for the S&P 500, Reuters reported; MacroMicro, citing S&P Dow Jones Indices, puts it at 19.0
+times on 4 December. The defence of that multiple is growth. LSEG data show sector profits rising
+about 22% in 2027 after less than 3% this year. The stocks diverge widely around the average. Lilly
+trades at about 39 times the midpoint of its 2026 earnings guidance, or 34 times if the $4.57 of thirdquarter research charges are added back; Novo trades at about 12 times its adjusted earnings of the past
+four quarters (Andra Markets arithmetic). One company is priced for the obesity market it is winning,
+the other for the one it is losing.
+The case against more gains is that the sector now depends on the market staying nervous. BofA
+analysts said further gains in pharmaceutical shares would probably require a broader deterioration in
+the macroeconomic backdrop, according to Reuters, and Inigo Fraser Jenkins of AllianceBernstein said
+health care was no longer the bargain it was a year ago but defended a premium: ‘I can see good
+reasons why healthcare can enjoy a premium multiple for an extended period of time.’ Our 2027
+outlook expects slower growth and two more Fed hikes (Andra Markets 2026-165), a backdrop in
+which defensives usually keep their premium. The risk is a rebound in technology that pulls the money
+back, as on 1 December, when XLV fell 1.37% while technology rose 2.28%, according to the Andra
+Markets close note. On 9 December, when materials and industrials led, health care fell 0.70% and
+lagged with consumer staples.
+Exhibit C. What to watch
+
+Date
+
+Event
+
+Why it matters
+
+17-18 Dec
+
+ECB, Bank of England, Bank of Japan
+
+rates after the Fed’s second hike
+
+1 Jan 2027
+
+Novo cuts US list prices to $675
+
+Wegovy −50%, Ozempic −35%
+
+Early 2027
+
+CagriSema US launch, subject to approval
+
+Novo’s next obesity drug
+
+27 Jan
+
+Fed decision
+
+rates and the defensive trade
+
+Early February
+
+Lilly and Novo full-year results
+
+2027 guidance; the oral GLP-1 race
+
+10 Mar 2027
+
+Lilly’s raised dividend paid
+
+$1.99 a share
+
+20 Jan 2029
+
+MFN tariff exemption ends
+
+the zero rate lapses unless renewed
+
+Sources: Novo Nordisk Form 6-K of 4 November 2026; Eli Lilly Form 8-K of 7 December 2026; Proclamation 11020; Federal Reserve
+calendar. Results dates are expected, not confirmed.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HIDING PLACE
+
+5 OF 6
+
+2027 EPS
++22% (LSEG)
+
+BofA: needs
+a weaker macro
+
+6.0 Our Reading
+own pharma,
+not the sector
+
+A good hiding place, at full price
+
+Health care has earned its year. The policy overhang that kept it cheap in 2025 has become a set of
+known costs, a capped tariff and lower prices traded for volume, and the large drugmakers have
+behaved as a defensive should on every bad day in the market. But the label hides a split. The shelter
+has been big pharma, led by Lilly, while insurers, medical technology and biotech have moved with or
+worse than the market, and the obesity race has created one clear winner and one clear loser. At about
+19 times forward earnings the sector is priced for both the safety and the 22% growth. We would keep
+the large drugmakers as the hedge against a weaker 2027 and not chase the sector as a whole. Lilly’s
+risk is execution on Foundayo at 39 times earnings; Novo’s is that January’s price cut arrives before
+new volume does. If technology rebounds, the money that came in since June can leave just as quickly.
+
+reading: health care is the right shelter for 2027, but it is no longer
+cheap. own the big drugmakers as a hedge; lilly is priced for winning,
+novo for losing
+Methodology and Source Notes
+Method. This report is based on Eli Lilly’s third-quarter 2026 results (Form 8-K, Exhibit 99.1, 29 October) and its Form 8-K of 7
+December; Novo Nordisk’s interim report for the first nine months of 2026 (Form 6-K, 4 November) and its share repurchase notice of
+7 December; Proclamation 11020 (Federal Register document 2026-06956); reporting by Reuters (7 and 11 December, via Mix FM
+and KELO), The Motley Fool (30 November) and MacroMicro (S&P Dow Jones Indices data); and Andra Markets close notes for 1, 4
+and 10 December. Prices are Yahoo Finance daily closes; European closes are for 10 December and the S&P 500 down-day study uses
+closes from 2 January to 11 December 2026. Returns are price returns without dividends. Lilly’s multiple uses the midpoint of its 2026
+non-GAAP EPS guidance; Novo’s uses adjusted diluted EPS for the first nine months plus the third quarter as a proxy for a fourth
+(about DKK 24.4); both are Andra Markets arithmetic, not consensus forecasts. The count of MFN signatories, the TrumpRx.gov
+launch date and the Supreme Court ruling are from secondary summaries and were not checked against primary documents. The China
+launch of orforglipron is from press reports. The UBS statistic is as quoted by The Motley Fool. Data as of 11 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Eli Lilly (SEC filings); Novo Nordisk (SEC filings); Federal Register; Yahoo Finance; Reuters; The Motley Fool;
+MacroMicro; Andra Markets close notes; Andra Markets 2026-154, 2026-155, 2026-165, 2026-168 and 2026-183.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HIDING PLACE
+
+6 OF 6
+
+watch: Foundayo
+scripts, tech

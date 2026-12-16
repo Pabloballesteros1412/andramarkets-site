@@ -1,0 +1,715 @@
+Andra Markets · Global Markets Research
+FX · United Kingdom
+
+Thematic Research
+Report No. 2026-233 · Tuesday, 15 December 2026
+
+Analysis · Sterling before the Bank of England, 17 December
+
+Sterling After the Budget: The
+Fiscal Premium Has Faded, the
+Dollar Problem Has Not
+The pound fell to a 20-month low against the dollar on Monday, yet it has gained 4%
+against the euro this year and gilts no longer carry the fiscal premium of September. This
+report separates the two stories, reads this morning’s jobs data and sets out what
+Thursday’s decision means for cable and EUR/GBP.
+Global Markets Research · FX Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Sterling closed at 1.2848 dollars on Monday 14 December, its weakest since
+5y gilt–UST:
++20bp → −6bp
+
+April 2025 and 4.5% lower this year, while EUR/GBP ended at 0.8359, near its lowest of 2026, so the
+pound is weak only against the dollar. This is a rate story, not a fiscal one. The five-year gilt yielded 20
+basis points more than the five-year Treasury at the end of 2025 and 6 points less on Friday, as the
+Federal Reserve out-hiked the Bank of England, while the gap over Bunds, which drives EUR/GBP,
+has widened. The extra premium gilt investors demanded at ten years peaked before the October
+Budget and has since faded. This morning’s data showed unemployment at 4.7% and regular pay
+growth at 3.4%, and markets price a hike to 4.25% on Thursday at about 81%. Our reading: a hike
+supports the pound against the euro more than against the dollar; a hold would cost cable about two
+cents.
+GBP/USD, 14 Dec close
+
+EUR/GBP, 14 Dec close
+
+Gilt–Bund 10-year
+
+Unemployment, Aug–Oct
+
+1.2848
+
+0.8359
+
+179bp
+
+4.7%
+
+−4.5% in 2026; low since
+Apr 2025
+
+0.8728 at end-2025; pound
++4.4%
+
+11 Dec; 153bp at end-2025
+
+ONS, 15 Dec; regular pay
++3.4%
+
+20-month low,
+14 Dec
+
+hike priced
+~81%
+
+Exhibit 1. GBP/USD since January 2025, and the 5-year gilt yield minus the 5-year Treasury yield (dollars per
+pound; basis points below)
+
+1.3795 at the
+Jan high (noon)
+
+GBP/USD (R1) 1.2848
+1.4000
+1.3500
+1.3000
+
+1.2848
+
+gilts now yield
+less than
+Treasuries
+
+1.2500
+
+weakest since April 2025
+
+1.2376, 2 Jan 2025
+
+1.2000
+50
+
+5-year gilt minus 5-year Treasury (bp)
+
+0
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED H.10, BOE, YAHOO FINANCE, DAILY, 02JAN2025-14DEC2026
+
+Andra Markets
+
+Sources: Federal Reserve H.10 noon buying rates via FRED (DEXUSUK), daily, 2 January 2025 to 11 December 2026, with the 14
+December New York close from Yahoo Finance (GBPUSD=X); Bank of England 5-year nominal par yield (IUDSNPY) and FRED DGS5,
+to 11 December. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STERLING AFTER THE BUDGET
+
+1 OF 6
+
+1.0 A 20-Month Low
+−0.5% on
+Monday
+
+Weak against one currency
+
+The pound fell about 0.5% on Monday to 1.2848, touching 1.2842, the lowest since early April 2025,
+when the US tariff announcements briefly pushed it to 1.27. It is down 4.5% this year from 1.3447, and
+7% below its late-January high of 1.3825 (Andra Markets 2026-167). Reuters put the move down to
+the dollar, which is near a 21-month high on Federal Reserve tightening, demand for havens and flows
+into US technology shares. Against most other currencies the pound has done well: on Friday’s Federal
+Reserve rates it was the fourth-best performer in the G10 against the dollar this year, behind the
+Norwegian krone, the Australian dollar and the yen, and well ahead of the euro, the Swiss franc and the
+Swedish krona (Andra Markets 2026-158).
+
+dollar near a
+21-month high
+
+Exhibit 2. G10 currencies against the US dollar in 2026 (% change, 31 December 2025 to 11 December 2026)
++1.2%
+
+Norwegian krone
+Australian dollar
+
+−2.8%
+
+Japanese yen
+−3.9%
+
+British pound
+
+−4.5%
+
+Canadian dollar
+−6.4%
+
+New Zealand dollar
+−7.9%
+
+Swiss franc
+
+−8.1%
+
+Euro
+Swedish krona
+
+pound: 4th of 9
+
+−2.1%
+
+−11.8%
+
+−12.0%
+
+−10.0%
+
+−8.0%
+
+−6.0%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
++2.0%
+
+Source: Federal Reserve H.10 noon buying rates via FRED (DEXUSEU, DEXJPUS, DEXUSUK, DEXSZUS, DEXCAUS, DEXUSAL,
+DEXUSNZ, DEXSDUS, DEXNOUS). A positive figure is a currency that has gained against the dollar. Andra Markets arithmetic.
+
+1.5 Against the Euro
+0.8728 →
+0.8359
+
+The gap that pays the pound
+
+The cross tells the other half. EUR/GBP has fallen from 0.8728 at the end of 2025 to 0.8359, a 4.4%
+gain for the pound, and touched 0.8331 on 2 December, its lowest this year. The reason is the gap
+between the two central banks. The five-year gilt yielded 149 basis points more than the five-year
+Bund at the end of 2025 and 173 on Friday, after the Bank of England moved first on the energy shock
+and the European Central Bank followed more slowly. In 2026 the correlation between that spread and
+EUR/GBP has been −0.54: when the gilt premium widens, the pound gains against the euro. Both
+banks decide on Thursday, the ECB with a hike to 2.75% expected (Andra Markets 2026-160), so it is
+the relative message that will move the cross.
+
+ECB 2.75%
+expected Thu
+
+Exhibit 3. EUR/GBP and the 5-year gilt–Bund yield spread since January 2025 (pounds per euro, left; basis points,
+right)
+EUR/GBP (left)
+
+5-year gilt minus Bund, bp (right)
+
+corr. −0.54
+in 2026
+
+220
+
+0.883, Nov 2025
+
+0.880
+0.870
+
+200
+
+173bp
+
+0.860
+
+180
+0.850
+0.840
+
+160
+0.836
+
+0.830
+
+0.8359
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+140
+
+Oct 2026
+
+Sources: EUR/GBP derived from Federal Reserve H.10 rates (DEXUSEU / DEXUSUK) via FRED, with 14 December from Yahoo
+Finance (EURGBP=X); Bank of England 5-year nominal par yield (IUDSNPY); Deutsche Bundesbank 5-year Bund yield (Svensson
+method, daily), to 11 December. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STERLING AFTER THE BUDGET
+
+2 OF 6
+
+2.0 The Fiscal Premium
+headroom
+£23.6bn →
+£15bn
+
+premium:
+18bp → 6bp
+
+Priced before the Budget, gone after it
+
+Chancellor John Healey’s first Budget, on 28 October, cut the headroom against the fiscal rule to £15
+billion from £23.6 billion, and the Office for Budget Responsibility said about £50 billion would be
+needed for a 70% chance of meeting it (Andra Markets 2026-167). The market had priced the risk
+beforehand: the 10-year gilt reached 5.43% on 8 October. One way to measure a fiscal premium is to
+ask how much more gilts yield than Bunds at ten years than at five, since the five-year spread mostly
+reflects the two central banks. That extra premium peaked at 18 basis points on 24 September and was
+6 on Friday, close to the 4 points of January 2025. The 10-year gilt yielded 4.99% on Friday, 44 basis
+points below its October peak.
+
+10y peak 5.43%,
+8 Oct
+
+Exhibit 4. A measure of the fiscal premium: the gilt–Bund spread at ten years minus the spread at five years, since
+January 2025 (basis points)
+10-year spread minus 5-year spread
+25
+
+18bp, 24 Sep 2026
+
+22bp, April 2025
+
+Budget,
+28 Oct
+
+Budget
+
+20
+15
+10
+
+6
+
+5
+0
+
+6bp, 11 Dec
+
+−5
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Bank of England nominal par yields (IUDSNPY, IUDMNPY); Deutsche Bundesbank 5- and 10-year Bund yields (Svensson
+method), daily, to 11 December 2026. Andra Markets arithmetic. A rising line means investors demand more to hold long gilts than the
+policy outlook alone explains.
+
+Against Treasuries the long end has also converged: the 10-year gilt yielded 29 basis points more at the
+end of 2025 and 11 on Friday. A currency under fiscal pressure usually falls while its bond yields rise;
+sterling has fallen while the premium shrank, which is why we read the pound’s weakness as a dollar
+story. The fiscal risk has not gone: a weaker economy would eat the £15 billion quickly, and the Spring
+Statement will be judged on that number.
+
+gilt 4.99%,
+UST 4.88%,
+Bund 3.20%
+
+gilt–UST 10y:
+29bp → 11bp
+
+Exhibit 5. Ten-year yields: gilts, Treasuries and Bunds since January 2025 (%; gilt minus Treasury in basis points
+below)
+Gilt (R1) 4.99
+
+Treasury (R1) 4.88
+
+Bund (R1) 3.20
+6.00
+
+gilt 5.43%, 8 Oct
+
+4.99
+5.00
+4.88
+
+4.00
+3.20
+
+3.00
+2.00
+
+10-year gilt minus 10-year Treasury (bp)
+
+50
+
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+BOE, FRED, BUNDESBANK, DAILY, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Sources: Bank of England 10-year nominal par yield (IUDMNPY); FRED DGS10 (US Treasury 10-year constant maturity); Deutsche
+Bundesbank 10-year Bund yield (Svensson method), daily, 2 January 2025 to 11 December 2026. Lower panel: Andra Markets arithmetic.
+
+The chart also shows why the gap with Bunds has widened even as the fiscal premium faded. German
+yields have risen too, from 2.40% at the start of 2025 to 3.20% on Friday, as the ECB began to hike,
+but gilts have risen faster at the short end, where the Bank of England sets the price. The long end now
+trades with Treasuries, 11 basis points apart, and the gap with the dollar is set at the front. That is also
+why a hold on Thursday would hit the pound through the five-year yield rather than through any
+renewed doubt about the public finances.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STERLING AFTER THE BUDGET
+
+3 OF 6
+
+Bund +80bp
+since Jan 2025
+
+2.5 This Morning’s Data
+pay 3.4%,
+private 3.0%
+
+A cooler labour market
+
+The Office for National Statistics published the last labour figures before the vote at 7:00 today.
+Unemployment was 4.7% in August to October, from 4.6% in the three months to September, and
+regular pay growth slowed to 3.4%, with the private sector at 3.0%. Total pay growth of 3.3% was the
+lowest since 2020, and after CPI inflation regular pay was flat on a year earlier. Payrolls were
+unchanged in November and vacancies slipped to 704,000. Nothing here forces a hike, and the ONS
+warned that a change in HMRC payroll data may slightly understate recent earnings growth.
+
+real pay
+0.0%
+
+Exhibit A. The UK labour market, released 15 December 2026
+
+Measure (period)
+
+Latest
+
+Unemployment rate (Aug–Oct)
+
+4.7%
+
+4.6% down 0.3pt on May–Jul
+
+Employment rate, 16–64 (Aug–Oct)
+
+75.3%
+
+n/a up 0.2pt on the quarter
+
+Regular pay, y/y (Aug–Oct)
+
++3.4%
+
++3.5% public +4.7%, private +3.0%
+
+Total pay, y/y (Aug–Oct)
+
++3.3%
+
++3.7% lowest since Aug–Oct 2020
+
+Real regular pay, CPI basis
+
+0.0%
+
+n/a CPIH basis −0.2%
+
++1k m/m
+
++1k m/m −34k on the year
+
+Vacancies (Sep–Nov)
+
+704k
+
+707k −3k on the quarter
+
+Claimant count, Nov
+
+1.697m
+
+n/a up on the month
+
+Payrolled employees, Nov (flash)
+
+Previous Note
+
+Source: Office for National Statistics, Labour market overview, UK: December 2026. ‘Previous’ for unemployment and regular pay is the
+July–September figure reported on 17 November (Andra Markets 2026-167); for total pay it is the previous three-month period as stated
+by the ONS.
+
+3.0 Positioning
+13 Oct: 107k
+contracts short
+
+Not a speculators’ sell-off
+
+The fall in cable has not come from hedge funds selling the pound. Speculators in Chicago sterling
+futures were net short 106,964 contracts on 13 October, the most in our data since 2022, as gilts sold
+off before the Budget. Since then they have covered almost all of it: the net short was 10,735 on 8
+December, while the pound fell from 1.3255 to 1.2848. Short covering did not stop the decline, which
+again points to the dollar. It also means there is little short position left to squeeze if the Bank surprises
+hawkishly, and room to sell again if it does not.
+
+8 Dec:
+10.7k short
+
+Exhibit 6. Speculators’ net position in sterling futures since January 2024 (thousands of contracts, long sterling
+positive; weekly change below)
+
+shorts covered:
+96k since
+13 Oct
+
+Net non-commercial (R1) −11
+
+long 142k, Jul 2024
+100
+0
+−11
+−100
+
+short 107k, 13 Oct
+
+50
+
+Weekly change (thousands)
+
+0
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+CFTC COT, WEEKLY, 02JAN2024-08DEC2026
+
+Andra Markets
+
+Source: CFTC Commitments of Traders, legacy futures-only report, British pound, Chicago Mercantile Exchange (non-commercial long
+minus short), weekly to 8 December 2026. One contract is £62,500. Lower panel: Andra Markets arithmetic.
+
+3.5 Thursday’s Decision
+Bailey: Nov hike
+unlikely the last
+
+Priced, but not by everyone
+
+The Bank announces at noon on 17 December. Markets priced about 81% for a hike to 4.25% on
+Monday, down from close to 90% last week, while Deutsche Bank put the odds nearer 51% and ING
+moved its call from a hold to a hike. Governor Andrew Bailey has said the November hike was
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STERLING AFTER THE BUDGET
+
+4 OF 6
+
+unlikely to be the last without a resolution of the Iran conflict. Our base case remains a 6-3 vote for
+4.25%, with Mr Bailey the swing (Andra Markets 2026-167). November inflation, due on Wednesday
+and expected at 3.7%, is the last test. With a hike mostly priced, the risk is lopsided: a hold would
+move sterling more than a hike.
+
+Nov CPI 16 Dec:
+3.7% expected
+
+Exhibit B. Thursday’s outcomes and sterling (desk scenarios from Monday’s close)
+
+Scenario
+
+Odds GBP/USD
+
+EUR/GBP
+
+Gilts
+
+Hike to 4.25%, 6-3, ‘further’ kept
+
+40% 1.29–1.30
+
+0.830–0.835
+
+5-year higher
+
+Hike to 4.25%, softer guidance
+
+35% 1.28–1.29
+
+0.835–0.840
+
+curve steeper
+
+Hold at 4%, 5-4
+
+25% 1.26–1.27
+
+0.845–0.850
+
+5-year −15bp
+
+Source: Andra Markets FX Strategy Desk. Ranges are judgements for the days after the decision, assuming the ECB hikes to 2.75% the
+same day; they are not forecasts of the end-of-year level. Odds are the desk’s, not market pricing.
+
+4.0 Our Reading
+EUR/GBP:
+the cleaner
+expression
+
+Long the pound against the euro, not the dollar
+
+Two stories have been read as one. Against the dollar the pound is weak because the Federal Reserve
+has raised rates faster than the Bank of England, and the five-year gap has turned against sterling; that
+will not reverse until the Fed stops. Against the euro the pound is firm because the Bank has moved
+ahead of the ECB, and the fiscal premium that threatened gilts before the Budget has faded. The
+cleaner way to hold a view on the Bank is EUR/GBP, which a hike with ‘further’ kept in the guidance
+would push toward 0.83. Cable stays a dollar trade: a hike might lift it a cent, a hold could take it to
+1.26–1.27, the April 2025 lows. The main risk to the euro view is a hawkish ECB on the same
+afternoon.
+
+4.5 What Would Change Our View
+
+a Fed pause
+
+Three signals
+
+Three things would make us rethink. First, a return of the fiscal premium: if the measure in Exhibit 4
+rose back above 15 basis points while sterling fell, the pound would be trading as a fiscal risk again,
+and EUR/GBP would lose its anchor. Second, a Federal Reserve that signals a pause: the five-year gap
+with Treasuries would turn back in sterling’s favour and cable could recover the ground lost since
+October. Third, a labour market that cracks: unemployment rising toward the 5.1% the Bank projects
+for 2028 much sooner would end the hiking cycle in London first, and the support from the gap with
+the ECB with it.
+Exhibit C. The calendar for sterling
+
+Date
+
+Event
+
+What to watch
+
+16 Dec, 7:00
+
+UK CPI, November
+
+3.7% expected; services
+
+17 Dec, 12:00
+
+Bank of England decision and minutes
+
+4.25%? vote split; ‘further’
+
+17 Dec
+
+European Central Bank
+
+hike to 2.75% expected
+
+18 Dec
+
+Bank of Japan; UK retail sales
+
+1.5% expected; consumer after the Budget
+
+1 Jan 2027
+
+Ofgem price cap rises
+
+£2,166, +25.7%
+
+February 2027
+
+Bank of England, Monetary Policy Report
+
+peak inflation; path of rates
+
+Sources: Office for National Statistics; Bank of England; European Central Bank; Bank of Japan; Ofgem; Reuters; Andra Markets 2026160, 2026-161 and 2026-167.
+
+reading: the pound’s weakness is a dollar story; the fiscal premium has
+faded. EUR/GBP is the trade on the Bank, toward 0.83 on a hike with
+‘further’ kept
+Methodology and Source Notes
+Method. Exchange rates are Federal Reserve H.10 noon buying rates via FRED to 11 December, with 14 December New York closes
+and the intraday low from Yahoo Finance hourly data; EUR/GBP is derived from the euro and sterling dollar rates. On this basis the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+cable follows
+the Fed
+
+STERLING AFTER THE BUDGET
+
+5 OF 6
+
+premium back
+above 15bp
+
+pound is down 3.9% this year to 11 December, against the 4.1% in Andra Markets 2026-167, which used Yahoo Finance closes. Gilt
+yields are Bank of England nominal par yields to 11 December (the 14 December values were not yet published); Bund yields are
+Deutsche Bundesbank Svensson-method yields; US yields are FRED DGS5 and DGS10. The fiscal-premium measure in Exhibit 4 is
+the desk’s construction and one of several possible. Positioning is the CFTC legacy futures-only report. Labour data are from the ONS
+release of 15 December. Market pricing of 81%, Deutsche Bank’s estimate, ING’s call, Mr Bailey’s remark and the dollar’s drivers are
+from Reuters reporting of 14 December; the Budget figures are from Andra Markets 2026-167. Scenario odds and ranges are the
+desk’s judgement. Calculations marked Andra Markets arithmetic use rounded published figures. Data as of 15 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Office for National Statistics; Bank of England statistical database; Deutsche Bundesbank; Federal Reserve H.10
+and FRED; CFTC Commitments of Traders; Yahoo Finance; Reuters; FXStreet; Andra Markets 2026-158, 2026-160, 2026-161 and
+2026-167.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STERLING AFTER THE BUDGET
+
+6 OF 6

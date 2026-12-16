@@ -1,0 +1,897 @@
+Andra Markets · Global Markets Research
+US Equities · Autos and Autonomy
+
+Thematic Research
+Report No. 2026-230 · Tuesday, 15 December 2026
+
+Company Analysis · 8-K of 7 December, third-quarter update, proxy of 19 October
+
+Tesla Alone Again: What Is Left
+After the SpaceX Talks
+The merger that was meant to fold Tesla into a $3.5 trillion empire ended in a fourparagraph filing on 7 December. This report looks at the company that remains: car sales
+that have stalled, margins squeezed by an investment wave, robotaxis and robots that are
+real but small, a chief executive whose pay starts at $2 trillion, and a share price that still
+assumes all of it works.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Tesla and SpaceX have stopped talking. An 8-K filed on 7 December said the
+2026: −19.4%
+Nasdaq +0.3%
+
+two special committees ‘have been unable to reach agreement on the terms, including among other
+things, with respect to valuation’, and Tesla’s committee was dissolved. The shares fell 10.4% that day,
+to $368.12, and closed on 14 December at $362.57, 19.4% lower this year while the Nasdaq is up
+0.3%. Without the deal, Tesla has to be valued on its own numbers. Deliveries fell 2.1% in the third
+quarter, operating margin was 2.6% and free cash flow over four quarters only $3.3 billion, because
+spending on AI compute, Cybercab and Optimus has doubled. On those numbers the stock trades at
+about 211 times trailing adjusted earnings. The merger was never the floor under the price; autonomy
+is, and it has to be proved in 2027 without SpaceX’s balance sheet behind it.
+Tesla, 2026
+
+Day the talks ended
+
+Q3 operating margin
+
+Trailing adjusted P/E
+
+−19.4%
+
+−10.4%
+
+2.6%
+
+211x
+
+$362.57 on 14 Dec;
+Nasdaq +0.3%
+
+7 Dec, to $368.12; about
+$168bn of value
+
+5.8% a year earlier; R&D
++69%
+
+$1.72 of non-GAAP EPS
+over four quarters
+
+7 Dec
+−10.4%
+
+op. margin
+2.6%
+
+Exhibit 1. Tesla against the Nasdaq Composite in 2026 (31 December 2025 = 100), with the gap in points
+TESLA (R1) 80.6
+
+NASDAQ COMPOSITE (R1) 100.3
+120.0
+
+low 29 Jul
+$298.32
+
+110.0
+100.3
+100.0
+
+90.0
+80.6
+80.0
+
+Q2 results: −14.5%
+
+70.0
+
+talks end: −10.4%
+
+0
+
+Tesla minus Nasdaq (pts)
+
+gap now
+−19.7 pts
+
+−20
+−40
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 14 December 2026. Lower panel: Tesla minus Nasdaq, points. Andra Markets
+arithmetic.
+
+1.0 The End of the Talks
+8-K, Item 8.01
+7 December
+
+Valuation, in a single word
+
+The filing was short. Tesla said the special committees of both companies had been negotiating a
+possible combination but could not agree on terms, ‘including among other things, with respect to
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TESLA AFTER SPACEX
+
+1 OF 6
+
+valuation’, that discussions had ended and that the Tesla Special Committee has been dissolved. Talks
+had begun in October (Andra Markets 2026-62) and Bloomberg reported on 12 November that a deal
+could come as soon as December (2026-117). Tesla had already slipped 3.3% on 4 December; it lost a
+further 10.4% on 7 December, its third-largest daily fall of the year, and SpaceX 2.9%. Over the week
+to 11 December Tesla fell 15.0%, to $349.17, before recovering 3.8% on Monday. The market priced
+Tesla as the cheaper currency in a deal that would have been done at SpaceX’s valuation; once that
+option was gone, the premium went with it.
+
+SpaceX −2.9%
+Tesla −10.4%
+
+Exhibit 2. Tesla, SpaceX and the Nasdaq Composite since the SpaceX listing (12 June 2026 = 100), with the gap in
+points
+
+SPACEX (R1) 91.3
+
+TESLA (R1) 89.2
+
+all three
+below 12 June
+
+NASDAQ COMPOSITE (R1) 90.0
+
+SpaceX record $211.39, 16 Jun
+
+120.0
+100.0
+91.3
+90.0
+89.2
+
+80.0
+
+gap now
+−2.1 pts
+
+20
+
+Tesla minus SpaceX (pts)
+
+0
+−20
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+YAHOO FINANCE, DAILY, 12JUN2026-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (TSLA, SPCX, ^IXIC), 12 June to 14 December 2026. Lower panel: Tesla minus SpaceX, points.
+Andra Markets arithmetic.
+
+$2.0bn in
+SpaceX shares
+
+The failed deal leaves one link in place. Tesla bought $2,002 million of SpaceX equity in the first
+quarter, which it carries at fair value; it booked an unrealised gain of $1,005 million in the second
+quarter and a loss of $142 million in the third, and SpaceX has fallen a further 2.6% since 30
+September. The two companies still share a chief executive, a director in Ira Ehrenpreis and, through
+Grok in the Cybercab, a product. What Tesla loses is access to SpaceX’s cash flow and AI revenue at a
+time when its own spending is at a record.
+
+2.0 The Car Business Has Stalled
+Q3 deliveries
+486,532, −2.1%
+
+Deliveries, credits, batteries
+
+Tesla delivered 486,532 vehicles in the third quarter, 2.1% fewer than a year earlier, after rises of 6% in
+the first quarter and 25% in the second against a weak 2025. Over nine months it has delivered 1.32
+million cars, 8.8% more than a year earlier, so the third quarter marks a stall rather than a collapse. The
+company says demand is not the constraint: it ended September with ‘the largest backlog for our
+passenger vehicles in four years’ and only 11 days of inventory, and blamed battery availability for
+capping output. Automotive revenue was $20.56 billion, 3.0% lower than a year earlier, and regulatory
+credits, once a pure-profit cushion, brought in just $113 million against $417 million. The cars still pay
+the bills, but they are no longer what the share price is about. Volume Semi production has begun in
+Nevada and a Next Gen Roadster was unveiled on 15 October; neither will move deliveries in 2027.
+
+battery supply
+the limit
+
+Exhibit 3. Tesla vehicle deliveries by quarter, third quarter 2025 to third quarter 2026 (thousands)
+
+500
+
+497
+
+480
+
+486
+
+Q2 2026
+
+Q3 2026
+
+four quarters:
+1.74m
+
+418
+
+400
+
+358
+
+300
+200
+100
+0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Source: Tesla production and deliveries releases and quarterly updates (8-Ks of 2 October and 21 October 2026).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TESLA AFTER SPACEX
+
+2 OF 6
+
+Exhibit A. Tesla by quarter: the numbers behind the story
+
+$ million
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Deliveries
+
+497,099
+
+418,227
+
+358,023
+
+480,126
+
+486,532
+
+Total revenue
+
+28,095
+
+24,901
+
+22,387
+
+28,236
+
+28,046
+
+Energy revenue
+
+3,415
+
+3,837
+
+2,408
+
+3,139
+
+2,881
+
+Gross margin
+
+18.0%
+
+20.1%
+
+21.1%
+
+16.8%
+
+19.6%
+
+Research and development
+
+1,630
+
+1,783
+
+1,946
+
+2,371
+
+2,761
+
+Operating income
+
+1,624
+
+1,409
+
+941
+
+398
+
+718
+
+Operating margin
+
+5.8%
+
+5.7%
+
+4.2%
+
+1.4%
+
+2.6%
+
+Non-GAAP EPS ($)
+
+0.50
+
+0.50
+
+0.41
+
+0.33
+
+0.48
+
+Capital expenditure
+
+2,248
+
+2,393
+
+2,493
+
+5,789
+
+4,732
+
+Free cash flow
+
+3,990
+
+1,420
+
+1,444
+
+−1,092
+
+1,531
+
+Source: Tesla third-quarter 2026 update (8-K of 21 October 2026), financial summary; margins are Andra Markets arithmetic on reported
+figures.
+
+3.0 Margins Under an Investment Wave
+R&D $2.76bn
++69% y/y
+
+Spending first, profits later
+
+The margin problem is not in the factories. Gross margin rose 1.6 points to 19.6% in the third quarter,
+helped by a record $734 million gross profit in services. It is in what Tesla spends to become what it
+calls a ‘physical SI company’. Research and development reached $2,761 million, 69% more than a
+year earlier, and operating expenses $4,776 million, so operating income fell 56% to $718 million.
+Capital spending was $5.8 billion in the second quarter and $4.7 billion in the third, for training
+compute (Tesla targets 400 MW by year-end), Cybercab lines, Optimus, cathode and lithium refining
+and an Austin chip fab to be commissioned in 2027. Free cash flow over four quarters was $3.3 billion.
+On 29 September Tesla signed $30 billion of new bank facilities, a $20 billion three-year term loan and
+$10 billion of revolvers, undrawn at signing. A company with $45.4 billion of cash does not borrow for
+today; it borrows for a capital budget it expects to grow.
+
+capex Q2-Q3 pace
+about $21bn a
+year
+
+Exhibit 4. Research and development, capital expenditure and operating income by quarter ($ million)
+R&D
+
+Capital expenditure
+
+Operating income
+
+spending up,
+profit down
+
+5,789
+
+6,000
+
+4,732
+
+5,000
+4,000
+3,000
+2,000
+
+1,630
+
+1,624
+
+1,783
+
+2,371
+
+1,946
+1,409
+941
+
+1,000
+0
+
+2,761
+
+2,493
+
+2,393
+
+2,248
+
+398
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+718
+
+Q3 2026
+
+Source: Tesla third-quarter 2026 update (8-K of 21 October 2026).
+
+4.0 Robotaxi, FSD and Optimus
+1.74m FSD subs
++67% y/y
+
+Real, growing, still small
+
+The case for the shares rests here, and the third quarter gave it more evidence than any before. Active
+FSD (Supervised) subscriptions reached 1.74 million, up from 1.04 million a year earlier, and FSD is
+now approved in nine EU countries, used by more than 100,000 European customers. Robotaxi rides in
+purpose-built Cybercabs began in Austin on 3 September; cumulative unsupervised miles rose
+eightfold in the quarter to nearly two million, and Cybercab capacity in Texas is above 125,000 a year.
+Cumulative deliveries of all Tesla vehicles reached 10.2 million, half the 20 million in Musk’s first
+operational milestone. Optimus is in ‘early ramp’ in Fremont, with a Texas plant under construction.
+Scale is the caveat: operating hours in Austin run from 6am to midnight, the service is in a handful of
+US cities, and Tesla does not disclose robotaxi revenue. FSD subscriptions are the one autonomy
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TESLA AFTER SPACEX
+
+3 OF 6
+
+nearly 2m
+robotaxi miles
+
+number that already earns money, and at the current pace they would reach Musk’s 10 million
+milestone in about a decade.
+Exhibit 5. Active FSD (Supervised) subscriptions by quarter (millions)
+2.00
+
+pay milestone:
+10 million
+
+1.74
+1.48
+
+1.50
+
+1.28
+1.04
+
+1.10
+
+Q3 2025
+
+Q4 2025
+
+1.00
+0.50
+0.00
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Source: Tesla third-quarter 2026 update (8-K of 21 October 2026), operational summary.
+
+4.5 Energy: The Quiet Business
+13.7 GWh
+in Q3
+
+Megapacks for data centres
+
+Energy storage is the part of Tesla that sells to the AI boom rather than betting on it. Deployments were
+13.7 GWh in the third quarter, 9.6% more than a year earlier, and 50.2 GWh over four quarters, and the
+company reported its ‘highest-ever order rate and backlog’, driven by data centres that need power
+faster than grids can supply it. Megafactory Texas, with 50 GWh of planned capacity, started
+production, and the first Megapacks with Tesla’s own LFP cells from Nevada have shipped. Revenue
+fell to $2,881 million, 15.6% less than a year earlier, which Tesla attributes to tariff-related refunds to
+customers, and lower energy gross profit was one of the drags on the quarter’s operating income. This
+is a business a SpaceX merger would have hidden, and on its own it may deserve more attention than it
+gets.
+
+Megafactory
+Texas
+50 GWh
+
+Exhibit 6. Energy storage deployed by quarter (GWh)
+14.2
+
+15.0
+12.5
+
+10.0
+
+13.5
+
+13.7
+
+Q2 2026
+
+Q3 2026
+
+four quarters:
+50.2 GWh
+
+8.8
+
+5.0
+
+0.0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Source: Tesla third-quarter 2026 update (8-K of 21 October 2026), operational summary.
+
+5.0 Musk’s Pay and Stake
+19.8% owned
+(beneficial)
+
+Twelve tranches, none earned
+
+Elon Musk beneficially owns 699.6 million Tesla shares, or 19.8%, according to the proxy of 19
+October; 207.5 million of them are pledged against personal loans. That count excludes 423.7 million
+restricted shares of the 2025 CEO Performance Award, which he votes under a voting agreement but
+has not earned. The award vests in twelve equal tranches, each needing a market value milestone, from
+$2.0 trillion to $8.5 trillion, measured on six-month and 30-day averages, plus one more operational
+goal per tranche: 20 million vehicles, 10 million FSD subscriptions, a million robotaxis or bots, or
+adjusted EBITDA rising to $400 billion. None has been earned. At today’s share count the first tranche
+needs about $506 a share, 40% above Monday’s close. Shareholders backed him on 3 December: he
+was re-elected with 95.6% of votes cast, chair Robyn Denholm with 75.6%, and the pay vote passed
+with 86.6%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TESLA AFTER SPACEX
+
+4 OF 6
+
+1st tranche:
+$2.0tn
+
+Exhibit B. The 2025 CEO Performance Award against Tesla today
+
+Tranche
+
+Market value needed
+
+Price per share*
+
+From $362.57
+
+Operational goals met
+
+1
+
+$2.0tn
+
+$506
+
++39.6%
+
+any 1 of 12
+
+2
+
+$2.5tn
+
+$633
+
++74.5%
+
+any 2
+
+4
+
+$3.5tn
+
+$885
+
++144.2%
+
+any 4
+
+8
+
+$5.5tn
+
+$1,392
+
++283.8%
+
+any 8
+
+12
+
+$8.5tn
+
+$2,150
+
++493.1%
+
+all 12
+
+Today
+
+$1.43tn
+
+$362.57
+
+none certified
+
+Source: Tesla definitive proxy statement of 19 October 2026 (milestones; 3,952.6 million shares outstanding at 30 September). *Price per
+share at that share count, Andra Markets arithmetic; new issuance would raise it.
+
+6.0 The Share and the Valuation
+$1.43tn
+market value
+
+Priced for the robots
+
+Tesla has had eight days this year with a move of more than 7%, and three of its five largest falls
+followed its own news: the second-quarter deliveries, the second-quarter results and the end of the
+merger talks. At $362.57 the company is worth about $1.43 trillion, 13.8 times trailing revenue, about
+93 times trailing adjusted EBITDA and 211 times trailing non-GAAP earnings. No carmaker in our
+autos report (2026-181) is valued on anything like these multiples. The difference is the price of
+autonomy, energy storage and Optimus, and it has fallen this year only in proportion to the share, not to
+zero.
+
+EV/EBITDA
+about 93x
+
+Exhibit 7. Tesla’s largest one-day moves of 2026 (%)
+23 Jul, Q2 results
+
+−14.5%
+
+5 Nov, AI sell-off
+
+−10.8%
+
+7 Dec, talks end
+
+−10.4%
+
+three of five falls:
+its own news
+
+20 Nov
+
+−7.6%
+
+2 Jul, Q2 deliveries
+
+−7.5%
++7.6%
+
+15 Apr
+
++8.5%
+
+29 Jun
+
++11.5%
+
+23 Nov, market rally
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
+Source: Yahoo Finance daily closes. Triggers from Tesla 8-Ks (deliveries 2 July, results 22 July, talks 7 December) and Andra Markets
+2026-92 (5 November) and market reports (23 November, broad rally).
+
+Exhibit C. Tesla’s valuation at the close of 14 December 2026
+
+Measure
+Market value (3,952.6m shares)
+Cash and investments / debt, 30 Sep
+
+Value
+
+Multiple at $362.57
+
+$1,433bn
+$45.4bn / $9.5bn
+
+net cash $35.9bn
+
+Revenue, four quarters to Q3
+
+$103.6bn
+
+13.8x
+
+Adjusted EBITDA, four quarters
+
+$15.0bn
+
+≈ 93x (EV)
+
+Non-GAAP EPS, four quarters
+
+$1.72
+
+211x
+
+GAAP EPS, four quarters
+
+$0.91
+
+398x
+
+Free cash flow, four quarters
+
+$3.3bn
+
+0.2% yield
+
+$451.67 (5 Jan) / $298.32 (29 Jul)
+
+−19.7% / +21.5%
+
+2026 high / low close
+
+Sources: Tesla quarterly updates and proxy; Yahoo Finance closes. Andra Markets arithmetic; enterprise value = market value less net
+cash.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TESLA AFTER SPACEX
+
+5 OF 6
+
+7.0 What to Watch, and Our Reading
+early Jan:
+Q4 deliveries
+
+Prove it in 2027
+
+The next tests come quickly: fourth-quarter deliveries in the first days of January, results in late
+January with a capital spending plan for 2027, and the pace at which Cybercab moves beyond Austin.
+Without SpaceX, Tesla has to show that autonomy can earn money on its own balance sheet, and it has
+the cash to try. We would not buy the stock on the fall alone: 211 times earnings leaves no room for a
+slower robotaxi roll-out, and car volumes have stalled. We would turn more positive if FSD
+subscriptions keep compounding near 15% a quarter and robotaxi revenue is disclosed, or if the price
+returns to its July low near $300, where much less of the future is in the price.
+Exhibit D. The calendar for Tesla
+
+Date
+
+Event
+
+Why it matters
+
+Early Jan 2027 Fourth-quarter production and deliveries
+
+how fast the backlog converts
+
+Late Jan 2027
+
+Fourth-quarter results and 2027 outlook
+
+capex, margin and robotaxi detail
+
+2027
+
+Cybercab and Robotaxi expansion beyond Austin
+
+first autonomy revenue at scale?
+
+2027
+
+Austin Fab commissioning; Optimus Texas plant
+
+the next wave of spending
+
+Any time
+
+Revival of SpaceX talks
+
+Musk called a merger ‘a good idea’ in October
+
+Sources: Tesla third-quarter 2026 update and 8-K of 7 December 2026; Andra Markets 2026-62. January dates follow Tesla’s usual
+timetable and are not yet confirmed.
+
+reading: the merger is gone, the premium is not. cars stall, spending
+doubles, autonomy grows from a small base. 211x earnings: neutral, we
+would buy nearer the $300 july low
+Methodology and Source Notes
+Method. This report is based on Tesla’s SEC filings: the 8-K of 7 December 2026 (end of the SpaceX talks), the 8-K of 4 December
+2026 (annual meeting votes of 3 December), the third-quarter update and 8-K of 21 October 2026, the production and deliveries 8-K
+of 2 October 2026, the credit facility 8-K of 29 September 2026 and the definitive proxy statement of 19 October 2026. Vote
+percentages are of votes cast for and against. Share prices are Yahoo Finance daily closes to 14 December 2026. The SpaceX share
+loss of 7 December is as reported by CNBC; the causes of the moves of 20 and 23 November and the comparison with other
+carmakers’ multiples are from market reports and Andra Markets 2026-181, not primary sources. Multiples and per-share milestone
+prices are Andra Markets arithmetic. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Tesla, Inc. (SEC EDGAR: 8-Ks, quarterly update, DEF 14A); Yahoo Finance; CNBC; Bloomberg; Andra Markets
+2026-62, 2026-92, 2026-117, 2026-181 and 2026-213.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TESLA AFTER SPACEX
+
+6 OF 6
+
+neutral:
+wait for $300s

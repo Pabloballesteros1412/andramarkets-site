@@ -1,0 +1,705 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+US Equities · Railroads
+
+Report No. 2026-203 · Friday, 11 December 2026
+
+Analysis · STB decision of 11 December; AAR traffic to 5 December
+
+Coast to Coast, at a Price:
+Where the Great Rail Merger
+Stands
+Seventeen months after Union Pacific agreed to buy Norfolk Southern, the regulator has
+accepted 54 requests from rivals and shippers for a piece of the combined network, the
+Justice Department has put off its view until January and a decision is unlikely before late
+summer 2027. Norfolk Southern trades 17% below the deal’s value. This report sets out the
+docket, what CSX, BNSF, CPKC and CN are asking for, the traffic behind it and what the
+shares are pricing.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. On 11 December the Surface Transportation Board accepted for consideration
+final briefs
+28 May 2027
+
+all 54 responsive applications filed in the Union Pacific–Norfolk Southern case by 21 entities, the
+conditions that rivals, short lines and ports want imposed if the merger is approved. The deal itself is
+far from a ruling. Final briefs are due on 28 May 2027, the Board must decide within 90 days of the
+record closing and only after its environmental review, and Union Pacific expects to complete the
+merger in the second half of 2027. The market is sceptical: Norfolk Southern closed at $320.57, while
+one Union Pacific share plus $88.82 in cash was worth $375.42, a discount of 17.1%. The volume
+backdrop is the best in years, with US rail traffic up 4.1% in 2026 and intermodal up 10.7% in the
+latest week, and Union Pacific’s shares are up 23.9% this year. The question is no longer whether the
+railroads can make money; it is how much of the merged network the Board will hand to their rivals.
+NSC discount to deal
+
+Responsive applications
+
+Final briefs due
+
+US rail traffic, 48 weeks
+
+value
+
+54
+
+28 May 2027
+
++4.1%
+
+from 21 filers; accepted 11
+Dec
+
+decision up to 90 days after
+the record closes
+
+intermodal +5.3%,
+carloads +2.7% (AAR)
+
+17.1%
+$54.85 a share on 11 Dec;
+widest 20.9%, 20 Nov
+
+54 requests,
+21 filers
+
+NSC $320.57
+vs $375.42
+
+Exhibit 1. Norfolk Southern against the value of the offer (one Union Pacific share plus $88.82), 29 July 2025 to 11
+December 2026 ($), with the discount
+OFFER VALUE (R1) 375
+
+8.3%: tightest
+30 Sep 2025
+
+NORFOLK SOUTHERN (R1) 321
+
+e
+29 Jul 2025: deal announced at $320 a shar
+
+400
+375
+
+350
+321
+
+the gap widens as UNP rises
+
+16 Jan 2026:
+application
+rejected
+
+300
+
+20
+
+Discount to offer (%)
+
+10
+0
+Oct 2025
+
+Jan 2026
+
+YAHOO FINANCE, DAILY, 29JUL2025-11DEC2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of NSC and UNP; offer terms from Union Pacific’s Form 10-Q for the third quarter of 2026. Lower
+panel: offer value over NSC price minus one (%). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UP–NS AND US RAIL
+
+1 OF 6
+
+1.0 The Docket: Seventeen Months In
+1 UNP share
++ $88.82
+
+DOJ: by
+15 Jan 2027
+
+From application to merits
+
+The terms have not changed since the agreement of 28 July 2025. Each Norfolk Southern share is to
+receive one Union Pacific share and $88.82 in cash, about 225 million new shares and $20 billion of
+cash in all, to be funded with new debt and operating cash flow. Both companies’ shareholders
+approved the deal on 14 November 2025, and either side may owe the other a $2.5 billion termination
+fee in certain circumstances. What has changed is the timetable. The first application, about 7,000
+pages filed on 19 December 2025, was rejected as incomplete on 16 January because it left out parts of
+the merger agreement, including the terms on which Union Pacific could walk away. A revised
+application followed on 30 April and was accepted on 28 May, but the Board held the case in abeyance
+until the railroads supplied more data in July. Only on 18 August did it set a schedule for judging the
+merits.
+Since then the Board has kept the case moving without saying anything about its merits. On 18
+September it denied motions for summary denial filed in August by BNSF, CSX and a group of shipper
+associations, which argued that the railroads had not made even a first case, and noted that the same
+points could be raised again. Comments, protests and requests for conditions were due on 18
+November; FreightWaves counted more than 200 substantive comments. The Justice Department,
+whose preliminary view was due on 3 December, filed nothing of substance and was given until about
+15 January to comment on competition. On 4 December the Board’s environmental office opened the
+scoping of an environmental impact statement, with 14 public meetings in January and comments due
+by 29 January. Under the National Environmental Policy Act the Board cannot rule until that review is
+finished, which is why the statutory 90-day clock after final briefs is a floor, not a promise.
+
+$2.5bn break
+fee each way
+
+summary denial
+refused 18 Sep
+
+Exhibit A. The Union Pacific–Norfolk Southern docket (STB Finance Docket No. 36873)
+
+Date
+
+Step
+
+What it means
+
+28 Jul 2025
+
+Merger agreement signed
+
+valued at $320 a share
+
+19 Dec 2025
+
+First application filed
+
+about 7,000 pages
+
+16 Jan 2026
+
+Rejected as incomplete
+
+merger agreement schedules missing
+
+30 Apr 2026
+
+Revised application
+
+shipper savings put at $3.5bn a year
+
+28 May 2026
+
+Accepted, held in abeyance
+
+more data requested
+
+18 Aug 2026
+
+Procedural schedule adopted
+
+merits review begins
+
+18 Sep 2026
+
+Summary-denial motions denied
+
+BNSF, CSX, shippers
+
+18 Nov 2026
+
+Comments and responsive applications
+
+54 requests from 21 filers
+
+11 Dec 2026
+
+Responsive applications accepted
+
+not a ruling on their merits
+
+Sources: STB press releases 25-38, 26-02, 26-09 and 26-21; STB decisions of 16 January, 18 September and 11 December 2026; Union
+Pacific Form 10-Q (Q3 2026); Union Pacific release of 30 April 2026.
+
+1.5 What the Market Is Pricing
+gap $54.85
+a share
+
+A spread of 17%
+
+A merger that the market expected to close would trade at a small discount, the cost of waiting plus a
+little for risk. Norfolk Southern trades at 17.1% below the offer with perhaps nine months to go, after a
+low of 8.3% at the end of September 2025 and a high of 20.9% on 20 November, the day of the broad
+sell-off. Part of the widening is arithmetic. Because most of the consideration is stock, the offer rises
+with Union Pacific, which is up 23.9% this year, while Norfolk Southern has risen 11.0%: investors are
+paying for Norfolk Southern as a stand-alone railroad with an option on the deal, not for a Union
+Pacific share in waiting. Exhibit 2 turns the spread into an implied chance of completion under
+different assumptions for where Norfolk Southern would trade if the deal failed. At $270, close to its
+price before the first reports of a deal in July 2025, the market prices a 48% chance; at $306, its
+undisturbed price moved in line with the transport index since, only 21%. Put another way, an investor
+who buys Norfolk Southern and sells one Union Pacific share short locks in $54.85 a share if the deal
+closes on today’s terms, about 17% before financing costs, for a holding period the companies put at
+the second half of 2027. Spreads that wide belong to deals whose outcome depends on terms that have
+not yet been argued, and that is where this one stands.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UP–NS AND US RAIL
+
+2 OF 6
+
+20.9% on
+20 Nov
+
+Exhibit 2. Implied probability of completion at Friday’s prices, by assumed Norfolk Southern price if the deal fails
+(%)
+
+below
+evens
+
+70%
+60%
+
+56%
+48%
+
+50%
+40%
+
+36%
+
+30%
+
+21%
+
+20%
+10%
+0%
+
+$250
+
+$270
+
+$290
+
+$306
+
+Sources: Yahoo Finance closes of 11 December 2026 (NSC $320.57; UNP $286.60). Probability = (NSC − fallback) ÷ (offer value −
+fallback), ignoring the time value of money and dividends. $306 is NSC’s close of 17 July 2025 ($269.81) moved by the iShares
+Transportation ETF since. Andra Markets arithmetic.
+
+2.0 The Rivals Want a Price
+BNSF: 851 miles
+ChicagoBethlehem
+
+G&W, ports,
+short lines
+
+54 responsive applications
+
+The responsive applications show what the other Class I railroads think a transcontinental railroad
+would cost them. BNSF, Union Pacific’s western rival, asks for trackage rights over
+about 851 route miles of Norfolk Southern’s main line from Chicago to Bethlehem, Pennsylvania,
+access to three Norfolk Southern intermodal terminals in Pennsylvania and haulage until it can run its
+own trains, in effect its own route into the Northeast. CSX, Norfolk Southern’s eastern rival, asks for a
+50% ownership interest in Union Pacific’s line between Kansas City and East St. Louis, the lease of
+the Neff yard and terminal in Kansas City and trackage rights to Bethlehem and to Norfolk
+International Terminals in Virginia. CN asks for the same Kansas City–St. Louis line, by divestiture or
+trackage rights, and CPKC files nine requests, from protection of its Chicago–Detroit rights over
+Norfolk Southern to Texas and Louisiana access around Union Pacific’s Gulf Coast chemical plants.
+
+CSX: half of
+KC-St Louis
+
+The rest come from short lines owned by Genesee & Wyoming, the Iowa Interstate, the Wheeling &
+Lake Erie, the Reading Blue Mountain & Northern, the Virginia Port Authority and New Orleans
+terminal interests. The Board accepted all of them on 11 December but asked four Genesee &
+Wyoming railroads and the New Orleans Terminal Railroad for more information by 6 January, and it
+stressed that acceptance is not a ruling. The pattern matters more than any single request: every large
+rival wants a route through the merged network, and the Board’s 2001 merger rules ask applicants to
+show that a deal enhances competition, not merely preserves it. Each condition granted would cut into
+the $3.5 billion of annual shipper savings and the growth the railroads have promised.
+Exhibit B. What the other Class I railroads ask for if the merger is approved
+
+Railroad
+
+Filings Main requests
+
+BNSF
+
+1 trackage rights Chicago–Bethlehem (about 851 route miles); three Pennsylvania
+intermodal terminals; interim haulage
+
+CSX
+
+3 50% of UP’s Kansas City–East St. Louis line, Neff yard and terminal; rights
+Lurgan, Pa.–Manville, N.J.; access to Norfolk International Terminals
+
+CN (Illinois
+Central)
+
+9 divestiture of, or rights over, the Kansas City–St. Louis line; Neff yard; rights
+Tuscola–East St. Louis; local access in Illinois
+
+CPKC (incl. KCS,
+Soo Line)
+
+9 Chicago–Detroit rights over NS protected; Gulf Coast and Baton Rouge access;
+Kansas City and St. Louis terminals
+
+Source: STB Decision No. 52, FD 36873, decided 10 December and served 11 December 2026, Appendix A and summaries of the
+responsive applications. CN’s count excludes a joint filing with Iowa Northern.
+
+2.5 The Traffic Behind It
+
+Intermodal at a record pace
+
+The merger is being argued in a good year for freight. In the week ending 5 December US railroads
+moved 548,864 carloads and intermodal units, 7.7% more than a year earlier, with intermodal
+containers and trailers up 10.7% and carloads up 3.9%. Over the first 48 weeks of 2026 traffic is up
+4.1%, intermodal 5.3% and carloads 2.7%, and coal is the only one of the ten carload groups down on
+the year, by 1.7%. Exhibit 3 shows the longer picture. Intermodal, seasonally adjusted, is 10% above
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UP–NS AND US RAIL
+
+3 OF 6
+
+wk 48: +7.7%
+intermodal
++10.7%
+
+coal the only
+group down
+
+its 2019 average, while carloads are still about 7% below, which is the core of the railroads’ case: the
+growth is in long-haul containers competing with trucks, where a single line from Los Angeles to the
+East Coast saves the 24 to 48 hours of an interchange.
+Exhibit 3. US rail carloads and intermodal units, seasonally adjusted, January 2019 to September 2026 (2019
+average = 100)
+Intermodal units
+
+intermodal
+110
+
+Carloads
+
+120
+
+carloads
+93
+
+110
+
+110
+100
+
+93
+
+90
+
+2020: the pandemic
+
+80
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Sources: Bureau of Transportation Statistics via FRED (RAILFRTCARLOADSD11, RAILFRTINTERMODALD11), monthly to September
+2026. Andra Markets arithmetic.
+
+3.0 The Third Quarter: Everyone Is Earning
+UNP OR 59.1%
+
+Fuel surcharges and volume
+
+The four large US railroads all grew revenue by 12% to 15% in the third quarter, helped by fuel
+surcharges after the oil shock and by volume. Union Pacific’s operating ratio, the share of revenue
+consumed by costs, was 59.1%, the best of the group, and it has spent $93 million on the acquisition
+this year. Norfolk Southern’s ratio rose to 67.4% from 64.6%, or 65.4% excluding $42 million of
+merger costs and the East Palestine, Ohio derailment: the target is running worse while it waits, which
+is a cost of the long review. CSX’s improvement is the largest, to 60.9% from 69.7% on a reported
+basis, and BNSF, which reports inside Berkshire Hathaway, grew revenue 14.5% and pre-tax earnings
+18.5%. For the rivals, the merger is a threat to their best year in a long time, which explains the scale of
+what they are asking for.
+
+CSX OR
+69.7% → 60.9%
+
+Exhibit C. The four large US railroads in the third quarter of 2026
+
+Revenue
+($m)
+
+Change,
+y/y
+
+Operating
+ratio
+
+Union Pacific
+
+7,197
+
++15.3%
+
+59.1%
+
+59.2% EPS $3.49 vs $3.01
+
+Norfolk
+Southern
+
+3,526
+
++13.6%
+
+67.4%
+
+64.6% adjusted 65.4%; merger costs $145m
+in nine months
+
+CSX
+
+4,017
+
++12.0%
+
+60.9%
+
+69.7% operating income +44%
+
+BNSF
+
+6,917
+
++14.5%
+
+n/a
+
+Railroad
+
+A year
+Note
+earlier
+
+n/a pre-tax earnings $2,266m, +18.5%
+
+Sources: Forms 10-Q for the third quarter of 2026 of Union Pacific, Norfolk Southern, CSX and Berkshire Hathaway (segment note for
+BNSF). CSX operating ratio is Andra Markets arithmetic from reported revenue and expense.
+
+3.5 The Shares
+CSX +33.4%
+in 2026
+
+CSX leads, the target lags
+
+The share prices rank the railroads by how much the deal costs them. CSX is the best performer of the
+group, up 33.4% this year and 35.5% since the agreement, on its operating recovery and on investors’
+view that it gains whichever way the Board rules, either through conditions or as the partner of the next
+merger. CN is up 23.4% and CPKC 22.4%. Union Pacific, which carries the regulatory risk, has still
+risen 23.9%, and its investors seem to treat the deal as an option rather than a burden. Norfolk
+Southern, the target, is the laggard, up 11.0% this year and 11.9% since the agreement, against 25.0%
+for its buyer. All five railroads have beaten the S&P 500’s 3.2% and the transport index’s 7.1%, a
+reminder that rail has been one of 2026’s quieter winners while the AI trade cracked.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UP–NS AND US RAIL
+
+4 OF 6
+
+since the deal:
+UNP +25.0%
+NSC +11.9%
+
+Exhibit 4. Union Pacific, Norfolk Southern and CSX since the merger agreement (28 July 2025 = 100)
+CSX (R1) 136
+
+rival beats
+both parties
+
+UNION PACIFIC (R1) 125
+
+NORFOLK SOUTHERN (R1) 112
+150
+140
+136
+
+130
+125
+
+120
+112
+
+110
+100
+90
+
+Oct 2025
+
+Jan 2026
+
+YAHOO FINANCE, DAILY, 28JUL2025-11DEC2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 28 July 2025 to 11 December 2026. Andra Markets arithmetic.
+
+4.0 What Comes Next
+
+Justice, rebuttals, a hearing
+
+The next six months decide the conditions, and the conditions decide the value.
+The Justice Department’s comments, due by about 15 January, are the first official view on
+competition and could set the terms of the debate. The railroads answer every opponent on 16
+February, the rivals rebut on 29 March, the Board holds a public hearing in the spring and final briefs
+are due on 28 May. Watch the spread after each step: a narrowing toward 10% would mean the market
+expects approval with manageable conditions; a move above 20% would mean it expects the Board to
+impose terms the railroads might not accept.
+
+watch:
+15 Jan DOJ
+
+Exhibit D. The calendar for the merger
+
+Date
+
+Event
+
+Why it matters
+
+18 Dec
+
+Notice of acceptance in the Federal Register
+
+responsive applications formally open
+
+4-21 Jan
+2027
+
+Environmental scoping meetings (12 in person, 2
+online)
+
+the review that sets the earliest date
+
+6 Jan
+
+More information from four G&W railroads and
+NOTR
+
+Chicago and New Orleans conditions
+
+~15 Jan
+
+Justice Department comments
+
+the government’s view on competition
+
+29 Jan
+
+Scoping comments and safety plan comments due
+
+environmental record
+
+16 Feb
+
+Responses and rebuttal of the applicants
+
+the railroads’ reply to 200+ comments
+
+29 Mar
+
+Rebuttals in support of responsive applications
+
+the rivals’ last word
+
+Spring
+
+Public hearing
+
+date to be set by the Board
+
+28 May
+
+Final briefs
+
+decision up to 90 days after the record
+closes
+
+Sources: STB decisions of 18 August and 11 December 2026 and Notice of Intent of 4 December 2026; FreightWaves on the Justice
+Department’s extension (STB Decision No. 50).
+
+5.0 Our Reading
+prefer CSX
+over NSC
+
+Approval with a price
+
+We think the most likely outcome is approval with conditions, and that the conditions will be heavier
+than the railroads have offered, because every large rival has asked for a route and the Board’s rules
+ask for enhanced competition. That leaves a wide range for Norfolk Southern’s shareholders: the
+spread pays about 17% for a deal that may not close before late 2027 and may close on worse terms.
+We would rather own CSX, which benefits from almost any condition and from the cycle, than Norfolk
+Southern at this discount, and we would hold Union Pacific for its operating ratio rather than for the
+deal. The risk to this view is a Justice Department filing in January that finds no serious competitive
+harm, which would narrow the spread quickly. For investors the merger is now less a bet on one
+railroad than a bet on how the regulator will redraw the map.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UP–NS AND US RAIL
+
+5 OF 6
+
+risk: DOJ
+opposes
+
+reading: approval is likely, but with conditions; the 17% spread is fair
+for the risk. prefer csx; watch the justice department on 15 january
+Methodology and Source Notes
+Method. This report is based on STB decisions in Finance Docket No. 36873 (16 January, 18 August, 18 September and 11 December
+2026), STB press releases 25-38, 26-02, 26-09 and 26-21, the STB’s Notice of Intent to prepare an environmental impact statement of
+4 December 2026, Union Pacific’s release of 30 April 2026 and the Forms 10-Q for the third quarter of 2026 of Union Pacific, Norfolk
+Southern, CSX and Berkshire Hathaway. Weekly rail traffic is the AAR release for the week ending 5 December 2026 as published by
+Railpace; monthly traffic is BTS data via FRED. The Justice Department’s extension, the count of more than 200 comments and the
+conference remarks of Union Pacific’s CFO are as reported by FreightWaves and not independently checked. Share prices are Yahoo
+Finance daily closes. Implied probabilities are illustrative and ignore dividends and the time value of money. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice. Data as of 11 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Surface Transportation Board; Union Pacific; Norfolk Southern; CSX; Berkshire Hathaway (SEC filings);
+Association of American Railroads; Bureau of Transportation Statistics; FRED; FreightWaves; Railpace; Yahoo Finance.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UP–NS AND US RAIL
+
+6 OF 6

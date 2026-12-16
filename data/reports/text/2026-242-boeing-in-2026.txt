@@ -1,0 +1,822 @@
+Andra Markets · Global Markets Research
+US Equities · Aerospace and Defence
+
+Thematic Research
+Report No. 2026-242 · Tuesday, 15 December 2026
+
+Company Analysis · third-quarter 10-Q, November deliveries, the 777X engine news of 14 December
+
+Boeing in 2026: More Planes,
+Less Cash, and a Share Price at
+the Year’s Low
+Boeing is delivering more aircraft than at any time since 2018, the FAA has certified the
+737-7 and 737-10, and Spirit AeroSystems is part of the company again. Yet the shares
+closed on Monday at their lowest of the year. This report looks at the 737 and 787
+production rates, the deliveries, the cash flow plan, the FAA, Spirit and the price, and asks
+what the market is refusing to pay for.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Boeing closed on 14 December at $151.17, 5.4% lower on the day after GE
+2026: −30.4%
+S&P 500 +2.0%
+
+Aerospace said its fix for the 777X engine had failed testing, and at its lowest close of 2026: down
+30.4% this year and 40.0% from the January high, while the S&P 500 is up 2.0% and Airbus 1.1%. The
+operations are better than the price suggests. Boeing delivered 569 aircraft in eleven months, the FAA
+certified the 737-7 in August and the 737-10 in October, and the 787 line is stable at eight a month. But
+every step has come later than planned: the 737 has not stabilised at 47 a month, will miss its target of
+about 500 deliveries, and free cash flow for nine months was −$359 million. On 27 October Boeing set
+a cash path of about $2 billion this year, $3 billion in 2027, $6 billion in 2028 and $10 billion in 2029,
+and the shares fell 10.7%. The market is not doubting the recovery; it is refusing to pay for 2029 until
+2027 goes to plan.
+Boeing, 2026
+
+Deliveries, Jan-Nov
+
+Free cash flow, 9 months
+
+Day of the cash plan
+
+−30.4%
+
+569
+
+−$0.36bn
+
+−10.7%
+
+$151.17 on 14 Dec, the
+year’s low; S&P 500
++2.0%
+
+432 737s and 80 787s;
+most since 2018
+
+target about $2bn for 2026
+
+27 Oct, Q3 results, to
+$168.18
+
+14 Dec
+−5.4%
+
+$10bn FCF
+only in 2029
+
+Exhibit 1. Boeing against the S&P 500 and Airbus in 2026 (31 December 2025 = 100), with the gap to the S&P 500 in
+points
+
+BOEING (R1) 69.6
+
+AIRBUS (R1) 101.1
+
+high 23 Jan
+$252.15
+
+S&P 500 (R1) 102.0
+
+737-7 certified: +8.0%
+
+120.0
+102.0
+101.1
+100.0
+
+80.0
+69.6
+
+Q3 and the cash plan: −10.7%
+
+60.0
+
+Boeing minus S&P 500 (pts)
+
+gap now
+−32.4 pts
+
+0
+−20
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 14 December 2026; Airbus in euros in Paris, carried forward on US trading
+days. Lower panel: Boeing minus S&P 500, points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BOEING IN 2026
+
+1 OF 6
+
+1.0 A Year That Ends at Its Low
+GE9X mid-seal:
+fix failed
+
+Good news priced, bad news punished
+
+Monday’s fall came from an engine, not a factory. GE Aerospace said on Sunday that the solution it
+had designed for a durability problem in the mid-seal of the GE9X, the only engine on the 777X, had
+not met its standards in testing and that it would pursue a different approach; Boeing said it was
+‘working to better understand the test results and the implications for the program’ (CNBC). The
+shares fell 5.4% to $151.17, a 20-month low, and GE Aerospace 1.7%. Boeing’s cash plan assumes the
+777-9 is certified by the middle of 2027. The year has followed one pattern: the stock rose on
+certifications, 8.0% when the FAA approved the 737-7 on 3 August, and fell when a schedule slipped.
+At Monday’s close Boeing is worth about $119.8 billion on 792.4 million shares. It has lost 40% since
+23 January while its own delivery numbers rose.
+
+market value
+$119.8bn
+
+Exhibit 2. Seven days that moved Boeing in 2026 (% change on the day)
+
+every fall:
+a delay
+
+−10.7%
+
+27 Oct, Q3 results and cash plan
+
+−6.9%
+
+28 Sep, FAA holds the 737-10
+
+−5.4%
+
+14 Dec, 777X engine fix fails
+
+−3.7%
+
+16 Sep, ‘not stable yet at 47’
+
++4.8%
+
+28 Jul, Q2 results
+
++5.5%
+
+22 Apr, Q1 results
+
++8.0%
+
+3 Aug, 737-7 certified
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Yahoo Finance daily closes. Triggers: Boeing results releases (22 April, 28 July, 27 October); FAA certification of the 737-7 (3
+August); Ortberg at the Morgan Stanley Laguna conference (16 September, Reuters); FAA hold on 737-10 certification over a software
+issue (28 September, Reuters); GE Aerospace statement (14 December, CNBC).
+
+2.0 The 737: Rate 47 Is Taking Longer
+737 Jan-Nov
+432
+
+Wings, Wichita and a new line
+
+The FAA capped 737 output at 38 a month after the door-plug blowout of January 2024, allowed 42 in
+October 2025 and agreed to a step to 47 in late May 2026, after a review Boeing called its capstone.
+Getting there has been slow. Kelly Ortberg told investors on 16 September that Boeing was ‘not stable
+yet at 47 a month’, and the 10-Q says stability is now expected in 2027, with rate 52 targeted in the
+back half of the year. The constraint is wings in Renton and fuselages in Wichita, where Boeing has
+imposed its own safety and quality plan on the former Spirit plant. Boeing delivered 432 737s in the
+eleven months to November, so the chief financial officer’s warning that the year would ‘come in shy
+of the 500 delivery target’ will be borne out: December would need 68. The upside sits in inventory:
+about 45 737-7s and 737-10s built before certification start delivering early next year, the first 737-10
+reportedly to WestJet, and a fourth line in Everett began low-rate production in July but must be
+certified by the FAA before it delivers.
+
+target ~500:
+missed
+
+Exhibit 3. 737 and 787 deliveries by quarter, fourth quarter 2025 to November 2026 (aircraft)
+737
+
+787
+129
+
+125
+
+117
+
+787: 80 so far,
+90-100 guided
+
+124
+
+114
+
+100
+75
+
+65
+
+50
+27
+
+25
+0
+
+15
+
+Q4 2025
+
+Q1 2026
+
+25
+
+22
+
+18
+
+Q2 2026
+
+Q3 2026
+
+Oct-Nov
+
+Source: Boeing fourth-quarter 2025 and first- to third-quarter 2026 results releases (8-Ks); October and November from Boeing’s orders
+and deliveries data as compiled by Aerospace Global News. Oct-Nov covers two months only.
+
+Nov: 45 jets,
+lowest of 2026
+
+The monthly numbers show the slowdown. Deliveries peaked at 64 in June and fell to 57 in September,
+49 in October and 45 in November, of which 31 were 737 MAXs, the lowest month of the year. Orders
+have not been the problem: Boeing booked 300 net orders in the third quarter and 86 gross orders in
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BOEING IN 2026
+
+2 OF 6
+
+November, and its commercial backlog reached a record $612 billion, more than 6,300 aircraft, at the
+end of September. Airbus, by comparison, delivered 709 aircraft to November (Andra Markets 2026196).
+
+3.0 The 787 and the 777X
+787 at 8/month;
+10 from Dec
+
+Stable at eight, waiting on engines
+
+The 787 line in Charleston slowed briefly in April for want of parts, recovered in May and is now
+stable at eight a month. In the third quarter Boeing delayed its next increase, which it now plans to
+begin in December 2026; Ortberg named engine deliveries as ‘the pacing item for rate 10’, and seat
+certification has made monthly deliveries uneven. Boeing expects 90 to 100 787 deliveries this year,
+‘closer to the lower end’, and had 80 by November. The 777X is the larger risk. The 777-9 is in its last
+phases of certification flight testing, Boeing builds about one a month, and its cash targets assume
+certification by mid-2027. Monday’s engine news goes straight at that assumption; a Gabelli portfolio
+manager told CNBC that a push of first deliveries into 2028 is ‘likely the worst-case scenario’. A
+supplier of wing parts has also disrupted the 777 freighter and 767 tanker lines, with abnormal costs
+expected into the first half of 2027. One regulatory decision went Boeing’s way: the FAA approved up
+to 35 more of the current 777 freighters, beyond 1 January 2028, and Boeing added 21 aircraft to the
+programme’s accounting quantity in the third quarter, so the freighter line keeps earning while the
+777X is certified.
+
+777-9: plan needs
+certification mid2027
+
+Exhibit A. Boeing by quarter: deliveries, earnings and cash
+
+$ million
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+160
+
+143
+
+171
+
+161
+
+of which 737 / 787
+
+117 / 27
+
+114 / 15
+
+129 / 25
+
+124 / 22
+
+Revenue
+
+23,948
+
+22,217
+
+24,560
+
+24,188
+
+Commercial Airplanes operating margin
+
+−5.6%
+
+−6.1%
+
+−2.7%
+
+−6.5%
+
+Core earnings per share ($)
+
+9.92*
+
+−0.20
+
+−0.76
+
+−0.34
+
+Operating cash flow
+
+1,331
+
+−179
+
+1,364
+
+1,496
+
+Capital expenditure
+
+956
+
+1,275
+
+733
+
+1,032
+
+Free cash flow
+
+375
+
+−1,454
+
+631
+
+464
+
+Cash and investments ($bn)
+
+29.4
+
+20.9
+
+20.0
+
+20.7
+
+Consolidated debt ($bn)
+
+54.1
+
+47.2
+
+45.9
+
+45.9
+
+Commercial deliveries
+
+Source: Boeing results releases (8-Ks of 27 January, 22 April, 28 July and 27 October 2026). *Includes a $9.6 billion gain on the sale of
+Digital Aviation Solutions, worth $11.83 a share. Core earnings per share and free cash flow are Boeing’s non-GAAP measures.
+
+4.0 The Cash Flow Plan
+Q4 needs
+≈ $2.4bn
+
+Two, three, six, ten
+
+Boeing burned $1.45 billion in the first quarter and generated $631 million and $464 million in the
+next two, after about $700 million of payments under its Department of Justice settlement in the third.
+Reaching ‘approximately $2 billion’ for the year therefore needs about $2.4 billion in the fourth
+quarter, which Boeing says includes a KC-46A tanker order and advance. On 27 October it gave its
+first multi-year path: about $3 billion in 2027, including spending for the Navy’s F/A-XX fighter, $6
+billion in 2028 and $10 billion in 2029, and the shares fell 10.7% that day. Capital spending is to be
+about $5 billion in 2027 and $4 billion a year after that. The $10 billion rests on 52 737s and ten 787s a
+month and on a 777X that turns cash-positive in 2029, and the 777X alone is expected to be a
+significant use of cash in 2027. Over the four quarters to September free cash flow added up to just $16
+million. For 2027 the chief financial officer listed the drivers: no repeat of the $700 million justice
+payment, more commercial deliveries, ‘modestly improved cash margins’ on the 737 and 787, better
+defence results and steady growth in services, offset by what he called ‘legacy cash drags’ that only
+begin to fade after 2027. Capital spending itself rose to $3.04 billion in the first nine months from
+$1.99 billion a year earlier, mostly for Charleston and St. Louis.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BOEING IN 2026
+
+3 OF 6
+
+capex 2027
+≈ $5bn
+
+Exhibit 4. Boeing free cash flow, actual and targeted, 2024 to 2029 ($ billion)
+10.0
+
+10.0
+
+grey: targets
+
+6.0
+2.0
+
+3.0
+
+2026 target
+
+2027 target
+
+0.0
+−1.9
+
+−10.0
+−14.3
+
+2024
+
+2025
+
+2028 target
+
+2029 target
+
+Source: Boeing fourth-quarter 2025 results release (2024 and 2025); targets from Boeing’s third-quarter 2026 earnings call of 27 October
+2026 (FactSet CallStreet corrected transcript). 2026 to 2029 are company targets, not results.
+
+5.0 Defence and Services Carry the Profits
+BDS backlog
+$101bn
+
+Record backlogs, real margins
+
+While Commercial Airplanes still loses money, the rest of Boeing now earns it. Over nine months
+Global Services made $2,958 million on an 18.2% margin, and Defense, Space & Security turned a
+$379 million profit into $710 million on revenue 16% higher, helped in the third quarter by a $252
+million gain on the sale of HRL Laboratories. Defence backlog reached a record $101 billion, and the
+Navy’s selection of Boeing for the F/A-XX fighter is not yet in it, pending the end of the sourceselection review; Boeing already builds the Air Force’s F-47, which it says is a cost-plus contract. The
+chief financial officer expects defence margins to reach the high single digits by the end of the decade.
+Commercial losses narrowed from 21.4% of revenue to 5.0%, but the 2025 figure included a 777X
+charge, so the improvement is smaller than it looks.
+
+F/A-XX:
+not yet in backlog
+
+Exhibit C. Boeing’s three businesses, first nine months of 2025 and 2026
+
+$ million
+
+Revenue 2025
+
+Revenue 2026
+
+Margin 2025
+
+Margin 2026
+
+Backlog, 30 Sep
+
+Commercial Airplanes
+
+30,115
+
+31,674
+
+−21.4%
+
+−5.0%
+
+$612bn
+
+Defense, Space & Security
+
+19,817
+
+23,017
+
+1.9%
+
+3.1%
+
+$101bn
+
+Global Services
+
+15,714
+
+16,288
+
+18.6%
+
+18.2%
+
+$33bn
+
+Boeing (incl. unallocated)
+
+65,515
+
+70,965
+
+−6.9%
+
+1.3%
+
+$745bn
+
+Source: Boeing third-quarter 2026 results release (8-K of 27 October 2026), segment tables; margins are operating margins as reported.
+
+6.0 Spirit AeroSystems, a Year On
+closed
+8 Dec 2025
+
+Archer stake
+≈ $461m
+
+Bought back, slowed down
+
+Boeing completed its purchase of Spirit AeroSystems on 8 December 2025, eighteen months after
+agreeing it. The 10-Q puts the total consideration at $8,389 million: $4,704 million in Boeing shares,
+$2,589 million of loans and advances to Spirit settled, $948 million of debt repaid on Spirit’s behalf
+and smaller items. Provisional goodwill of $10,598 million sits in Commercial Airplanes, and Boeing
+booked a $1,890 million liability for loss-making customer contracts it inherited. Spirit’s defence work
+added about $160 million to third-quarter defence revenue. In Wichita the integration has slowed
+output on purpose: Ortberg said the safety and quality plan ‘probably slowed them down a little bit’, so
+the stock of finished fuselages is running down faster than planned. Owning the fuselage plant was
+meant to fix quality first and rates second, and that is the order in which it is happening.
+Boeing has also been selling what it does not need. The sale of parts of Digital Aviation Solutions
+brought in $10.6 billion in the fourth quarter of 2025, HRL Laboratories a $252 million gain in the
+third quarter, and on 1 December Boeing completed the sale of Insitu, Wisk Aero and SkyGrid to
+Archer Aviation for 155.3 million Archer shares, 19.75% of the company before the deal, and two
+warrants to buy 32.3 million more shares each at $13.00 and $17.88, according to its Schedule 13D of
+8 December. At Archer’s close of $2.97 on Monday the shares are worth about $461 million, and the
+warrants are far out of the money. Boeing expects to account for the stake under the equity method, so
+Archer’s losses will now pass through its income statement. Much of the cash from the aviation
+software sale went to lenders: consolidated debt fell by $8.2 billion in the first half of 2026, to $45.9
+billion.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BOEING IN 2026
+
+4 OF 6
+
+goodwill
+$10.6bn
+
+Exhibit B. Production rates: where Boeing is and where it plans to be
+
+Programme
+
+Rate now (a
+month)
+
+737
+
+47, not yet
+stable
+
+787
+777-9
+777F / 767
+
+Next step Timing, per Boeing
+
+Constraint
+
+52 second half 2027
+
+wings, Wichita fuselages,
+new line
+
+8, stable
+
+10 transition from December 2026
+
+engines, seat certification
+
+about 1
+
+first delivery 2027; cash plan assumes mid2027 certification
+
+disrupted
+
+Long run
+
+GE9X mid-seal fix
+
+recovery first half 2027
+
+wing parts supplier
+
+737 at 63, 787 no date
+at 14
+
+Charleston expansion,
+late 2027
+
+Sources: Boeing third-quarter 2026 10-Q and earnings call of 27 October 2026; GE Aerospace statement of 13 December as reported by
+CNBC.
+
+7.0 Valuation and the Balance Sheet
+12x the 2029
+cash target
+
+Paying today for 2029
+
+Debt has come down from $54.1 billion at the end of 2025 to $45.9 billion, against $20.7 billion of
+cash and investments, and all three agencies rate Boeing investment grade: BBB- at S&P and at Fitch,
+which has a positive outlook, and Baa3 at Moody’s. At $151.17 the market value is $119.8 billion and
+the enterprise value about $145 billion. That is 60 times the free cash flow targeted for 2026, 40 times
+2027 and 12 times the $10 billion of 2029, or 14.5 times on enterprise value. Two details matter for
+2027. The 6.00% mandatory convertible preferred shares convert on 15 October 2027 into between
+33.5 and 40.2 million common shares, about 5% more stock, and Boeing still carries $14.4 billion of
+deferred 787 production costs to recover from future deliveries. The price is reasonable if 2029 arrives
+on time, and expensive if the 777X slips a year.
+
+BBB-, Baa3:
+investment grade
+
+Exhibit D. Boeing’s valuation at the close of 14 December 2026
+
+Measure
+
+Value
+
+Multiple at $151.17
+
+Market value (792.4m shares, 20 Oct)
+
+$119.8bn
+
+Net debt, 30 Sep ($45.9bn debt less $20.7bn cash)
+
+$25.2bn
+
+EV ≈ $145bn
+
+Free cash flow, 2026 target
+
+≈ $2bn
+
+60x (1.7% yield)
+
+Free cash flow, 2027 target
+
+≈ $3bn
+
+40x (2.5% yield)
+
+Free cash flow, 2029 target
+
+≈ $10bn
+
+12x (8.3%); EV 14.5x
+
+Backlog, 30 Sep
+
+$745bn
+
+6.2x market value
+
+$252.15 (23 Jan) / $151.17 (14 Dec)
+
+−40.0% / at the low
+
+2026 high / low close
+
+Sources: Boeing third-quarter 2026 release and 10-Q; Yahoo Finance closes. Andra Markets arithmetic; enterprise value = market value
+plus net debt, before the preferred conversion and pension liabilities.
+
+8.0 What to Watch, and Our Reading
+Jan: Q4 cash
+and 2027 plan
+
+The engine, then January
+
+The next three tests are close together: GE’s alternative design for the GE9X seal and whether Boeing
+keeps 2027 for the first 777-9, December deliveries and the fourth-quarter cash flow, and the results in
+late January, where Boeing has promised more detail on the plan. We are neutral. The recovery in the
+factories is real, with the most deliveries since 2018, two certifications this year and a defence business
+that is profitable again, but the cash will arrive late and the 777X can still move the whole schedule.
+We would become buyers if the 737 is shown to be stable at 47 and the fourth quarter brings in the
+$2.4 billion it needs, or if a further fall takes the price to about ten times the 2029 target, near $125.
+Asked what a 777X delay into 2028 would do to the $3 billion for 2027, the chief financial officer
+answered that ‘that’s a scenario that would be significant’; after Monday that scenario is no longer
+remote. Until then the shares are likely to keep trading on each certification and each delay, as they
+have all year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BOEING IN 2026
+
+5 OF 6
+
+neutral:
+buy on proof
+
+Exhibit E. The calendar for Boeing
+
+Date
+
+Event
+
+Why it matters
+
+Weeks ahead
+
+GE’s alternative GE9X seal design
+
+keeps or moves the 777-9 into 2028
+
+Mid Jan 2027
+
+December and full-year 2026 deliveries
+
+737 shortfall against about 500
+
+Late Jan 2027
+
+Fourth-quarter results
+
+the ≈ $2.4bn cash quarter, 2027 detail
+
+Early 2027
+
+First 737-10 and 737-7 deliveries
+
+turns about 45 stored jets into cash
+
+2027
+
+737 stable at 47, then 52; 787 at 10
+
+the base of the $10bn plan
+
+15 Oct 2027
+
+Mandatory preferred converts
+
+33.5m to 40.2m new shares
+
+Sources: Boeing 10-Q and earnings call of 27 October 2026; CNBC; Reuters. January dates follow Boeing’s usual timetable and are not
+yet confirmed.
+
+reading: the factories are healing, the cash is late. 569 jets, two
+certifications, a stable 787, but 2029 is the first $10bn year and the
+777X engine just failed a test. neutral; buyers near $125 or on a stable
+rate 47
+Methodology and Source Notes
+Method. This report is based on Boeing’s SEC filings: the results 8-Ks of 27 January, 22 April, 28 July and 27 October 2026, the
+third-quarter 10-Q of 27 October 2026 and the credit agreement 8-K of 24 August 2026, and on the FactSet CallStreet corrected
+transcript of the third-quarter call published by Boeing. Share prices are Yahoo Finance daily closes to 14 December 2026. October
+and November deliveries are Boeing’s orders and deliveries data as compiled by Aerospace Global News and Forecast International;
+the FAA decisions of May, 3 August, 28 September and 20 October and Ortberg’s 16 September remarks are as reported by Reuters,
+AirlineGeeks and Leeham News; the GE9X news is as reported by CNBC on 14 December; the first 737-10 customer is a Reuters
+report. These are secondary sources. Multiples, implied fourth-quarter cash flow and per-share conversion figures are Andra Markets
+arithmetic. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. The Boeing Company (SEC EDGAR: 8-Ks, 10-Q); Boeing third-quarter 2026 earnings call transcript; Yahoo
+Finance; CNBC; Reuters; Aerospace Global News; Forecast International; AirlineGeeks; Leeham News; Andra Markets 2026-74 and
+2026-196.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BOEING IN 2026
+
+6 OF 6

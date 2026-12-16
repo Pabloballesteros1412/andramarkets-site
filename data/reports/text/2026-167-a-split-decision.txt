@@ -1,0 +1,801 @@
+Andra Markets · Global Markets Research
+Rates · United Kingdom
+
+Thematic Research
+Report No. 2026-167 · Friday, 11 December 2026
+
+Preview · Bank of England, 17 December
+
+A Split Decision: The Bank of
+England Weighs a Second Hike
+as Inflation Heads for 5%
+The Bank raised Bank Rate to 4% in November and said more may be needed. Inflation is
+3.6% and the energy cap rises 26% in January, but unemployment is falling, the economy
+stalled in October and economists are split. This report previews the vote of 17 December,
+the data, gilts and sterling.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Bank of England announces its last decision of 2026 at noon on Thursday
+November:
+8-1, Mann for
+50bp
+
+17 December, the same day as the European Central Bank. In November the Monetary Policy
+Committee raised Bank Rate to 4%, its first increase since 2023, by eight votes to one, with Catherine
+Mann wanting half a point, and Andrew Bailey wrote that he could ‘see the argument for a further
+increase’. Since then inflation has risen to 3.6%, unemployment has fallen to 4.6% and the November
+Monetary Policy Report has inflation near 5% by the second quarter of 2027, when a 26% rise in the
+energy price cap feeds through. Against that, regular pay growth slowed to 3.5%, the economy did not
+grow in October and the Budget left less room. Economists are split almost evenly; markets are not:
+they price a hike with close to 90% probability. Our base case is a hike to 4.25% by six votes to three,
+with Mr Bailey the deciding vote.
+Bank Rate
+
+CPI inflation, Oct
+
+10-year gilt, 9 Dec
+
+GBP/USD, 11 Dec
+
+4.00%
+
++3.6%
+
+5.09%
+
+−4.1%
+
+raised 5 Nov, 8-1; 3.75%
+before
+
+core +2.8%; services
++3.7%
+
+5.43% on 8 Oct; 4.47% at
+end-2025
+
+1.2917 in 2026; weakest
+since Apr 2025
+
+decision:
+Thu 17 Dec,
+12:00
+
+Ofgem cap
++25.7% on 1 Jan
+
+Exhibit 1. Bank Rate and gilt yields since January 2025 (%; 10-year yield minus Bank Rate in basis points below)
+20-year (R1) 5.43
+
+10-year (R1) 5.09
+
+5-year (R1) 4.77
+
+Bank Rate (R1) 4.00
+
+10y peak 5.43%,
+8 Oct
+
+5.43
+5.09
+5.00
+4.77
+4.00
+4.00
+
+curve steep:
+10y 109bp over
+Bank Rate
+
+Bank Rate: cut to 3.75% in Dec 2025
+
+hike to 4%, 5 Nov
+
+3.00
+
+10-year gilt minus Bank Rate (bp)
+100
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+BANK OF ENGLAND, DAILY, 02JAN2025-09DEC2026
+
+Andra Markets
+
+Source: Bank of England statistical database (IUDBEDR; nominal par yields IUDSNPY, IUDMNPY, IUDLNPY), daily, 2 January 2025 to
+9 December 2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A SPLIT DECISION
+
+1 OF 6
+
+1.0 The November Hike
+first hike
+since 2023
+
+Pill, 23 Nov:
+act or lose
+credibility
+
+A turn, with the door left open
+
+The committee reversed course on 5 November. A year earlier it had been cutting: Bank Rate fell from
+4.75% in January 2025 to 3.75% in December 2025, and it stayed there until the energy shock of 2026
+lifted the inflation outlook (Andra Markets 2026-63). The hike to 4% passed eight to one, with Ms
+Mann voting for 4.25%. The minutes included a paragraph from the Governor: Mr Bailey wrote that he
+could ‘see the argument for a further increase’, without committing to one. Clare Lombardelli and Huw
+Pill saw a case for further hikes and Megan Greene said more would probably be needed, while Alan
+Taylor and Swati Dhingra described their votes as insurance against second-round effects rather than
+the start of a cycle.
+The speeches since have kept a second move alive. Mr Pill argued on 23 November that the committee
+should act now rather than risk its credibility later, and both Ms Lombardelli and Sarah Breeden said a
+December hike was in play. Mr Bailey told the Treasury Committee on 25 November that inflation
+would peak at about 4.9%, and possibly lower now that oil has fallen. Brent has since dropped below
+$85 (Andra Markets 2026-163). The data since November have gone both ways, which is why the vote
+is hard to call.
+
+Bailey: ‘I can see
+the argument’
+Taylor, Dhingra:
+an insurance hike
+December
+‘in play’
+
+Exhibit A. The UK data since the November decision
+
+Release (date)
+
+Latest
+
+Previous
+
+CPI, y/y, Oct (18 Nov)
+
++3.6%
+
++3.5%
+
+n/a core +2.8%; services +3.7%
+
+Unemployment, Jul-Sep (17 Nov)
+
+4.6%
+
+4.7%
+
+4.7% lowest since Feb-Apr 2025
+
+Regular pay, y/y, Jul-Sep (17 Nov)
+
++3.5%
+
++3.7%
+
+n/a CPI +3.6% in October
+
+Vacancies, Aug-Oct (17 Nov)
+
+690k
+
+697k
+
+n/a payrolls −34k in October
+
+GDP, m/m, Oct (11 Dec)
+
+0.0%
+
++0.3%
+
+DMP 1-year CPI expectation, Nov
+
++3.5%
+
+n/a
+
+Ofgem price cap, from 1 Jan
+
+£2,166
+
+£1,723
+
+due
+
++3.6%
+
+CPI, y/y, Nov (16 Dec)
+
+Expected Note
+
++0.1% three months +0.6%
+n/a own prices +3.8%
+n/a +25.7%
++3.7% the last print before the vote
+
+Sources: Office for National Statistics (series D7G7, DKO8, D7NN, MGSX, KAI9, AP2Y, ECY2); Bank of England Decision Maker Panel;
+Ofgem via Reuters; expectations from Reuters and WSJ polls. Previous cap derived from the published 25.7% rise.
+
+1.5 Inflation
+trough 2.6%
+in June
+
+services
+4.5% → 3.7%
+in a year
+1y expectations
+3.5%; 3y 2.9%
+
+Energy now, services later?
+
+Consumer price inflation rose to 3.6% in October from 3.5%, the Office for National Statistics
+reported, and has climbed a full point from its June low of 2.6%. Prices rose 0.5% on the month. The
+rise is about energy: transport inflation reached 7.5% and diesel a record 199.5 pence a litre.
+Underneath, the picture is calmer than in 2025. Core inflation is 2.8% and services inflation 3.7%,
+against 3.4% and 4.5% a year earlier, so the domestic price pressure the committee fought in 2024 and
+2025 has eased. The question for 17 December is whether the energy shock reverses that.
+The worse months are ahead. Ofgem’s cap rises 25.7% to £2,166 a year for a typical household on 1
+January, and the November Monetary Policy Report has inflation at about 4½% in the first quarter of
+2027 and about 5% in the second. The Budget’s energy support, about £4 billion, takes roughly a
+quarter of a point off that peak, according to the minutes. The committee cannot stop an energy bill
+from rising; what it can influence is whether firms and workers build the jump into their own prices
+and pay. That is where the evidence is mixed. The Decision Maker Panel in November had firms
+expecting to raise their own prices by 3.8% and pay by 3.4% over the next year, and their inflation
+expectations at 3.5% one year ahead but 2.9% three years ahead. Pay settlements are not running away;
+price intentions are firm.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A SPLIT DECISION
+
+2 OF 6
+
+diesel 199.5p,
+a record
+
+Budget support:
+−¼pt by Q2 2027
+
+Exhibit 2. UK consumer prices: headline, core and services, January 2024 to October 2026 (% change on a year
+earlier)
+Services
+
+Headline
+
+MPR: ~5%
+in Q2 2027
+
+Core
+
+7.0%
+
+services: from 6.5% to 3.7%
+
+6.0%
+5.0%
+4.0%
+
+3.6%
+
+3.0%
+2.0%
+1.0%
+
+2.8%
+2% target
+
+headline low 2.6%, June
+Jan 24
+
+May 24
+
+Sep 24
+
+Jan 25
+
+May 25
+
+Sep 25
+
+Jan 26
+
+May 26
+
+Sep 26
+
+Source: Office for National Statistics, CPI annual rates (D7G7 headline, DKO8 excluding energy, food, alcohol and tobacco, D7NN
+services), monthly, latest October 2026, published 18 November.
+
+2.0 Jobs and Growth
+peak 5.2%
+at the turn
+of the year
+
+A labour market that healed, an economy that stalled
+
+The labour market is tighter than the committee expected. Unemployment fell to 4.6% in July to
+September from a peak of 5.2% around the turn of the year, and from 4.7% in the previous three
+months; economists had expected 4.7%. Vacancies are stable near 690,000. Pay is the offsetting fact:
+regular pay growth slowed to 3.5%, from 4.7% a year earlier, barely above inflation, and with CPI at
+3.6% in October and heading higher, real pay is about to fall. Payroll data showed 34,000 fewer
+employees in October, a reminder that the survey and the tax records do not always agree. The next
+labour market release, on 15 December, is the last before the vote.
+
+real pay growth
+near zero
+
+Exhibit 3. Unemployment and regular pay growth, three months to January 2023 to three months to September 2026
+(%)
+Regular pay growth
+
+Unemployment rate
+
+pay peaked at 7.9%, Aug 2023
+
+8.0%
+7.0%
+
+pay ≈ CPI
+
+unemployment 5.2%
+
+6.0%
+5.0%
+4.6%
+
+4.0%
+3.5%
+
+3.0%
+
+Jan 23
+
+Jul 23
+
+Jan 24
+
+Jul 24
+
+Jan 25
+
+Jul 25
+
+Jan 26
+
+Jul 26
+
+Source: Office for National Statistics, Labour Force Survey (MGSX, unemployment rate, 16 and over) and Average Weekly Earnings
+(KAI9, regular pay, three-month average on a year earlier), released 17 November 2026. Both series are dated by the last month of the
+rolling quarter.
+
+Oct GDP 0.0%
+(+0.1% expected)
+
+Growth points the other way. GDP was flat in October, the ONS said this morning, after 0.3% in
+September, and grew 0.6% over the three months. The British Chambers of Commerce said ‘the brakes
+were slammed on’ in the autumn. Higher energy costs, the Budget and the November hike are all in the
+pipeline: the minutes note that two-year fixed mortgage rates have risen about half a point since
+September. The Bank’s own forecast has growth of 1.3% in 2027 and unemployment drifting up to
+5.1% by 2028. A committee that expects slack to open can afford to wait; one that fears second-round
+effects cannot.
+
+2.5 The Budget and Gilts
+headroom
+£23.6bn →
+£15bn
+
+Less headroom, a long end under watch
+
+Chancellor John Healey presented his first Budget on 28 October. It cut the headroom against the fiscal
+rule to £15 billion from £23.6 billion in March, while the Office for Budget Responsibility said about
+£50 billion would be needed for a 70% chance of meeting the rule. The gilt market took it calmly; the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A SPLIT DECISION
+
+3 OF 6
+
+2-year fixes
++~50bp since Sep
+
+10-year yield fell slightly on the day. Gilts had already done their selling: the 10-year par yield reached
+5.43% and the 20-year 5.79% on 8 October, before the Budget, and both have eased since, to 5.09%
+and 5.43% on 9 December. The 10-year still yields 62 basis points more than at the end of 2025, and
+about 109 basis points more than Bank Rate.
+
+5-year 5.00%
+on 17 Nov
+
+The short end carries the decision. The 5-year yield touched 5.00% on 17 November, after the labour
+data, and was 4.77% on 9 December. Pound Sterling Live reported on 25 November that markets
+priced Bank Rate peaking near 4.8% in 2027, while 43 of 57 economists in a Reuters poll saw 4.25%
+as the peak. Either a hike with soft guidance or a hold with hawkish guidance would close part of that
+gap, and the 5-year is where it would show.
+
+3.0 The Committee
+Reuters, 10 Dec:
+30 of 56 hold
+
+OBR: £50bn for
+a 70% chance
+
+Nine votes, one swing
+
+Economists are divided. A Reuters poll published on 10 December found 30 of 56 expecting a hold and
+26 a hike; a Reuters survey of 60 economists published on 11 December had 34 expecting a hike to
+4.25%. Barclays expects a hold by five votes to four. ING and TD Securities expect a hike by six votes
+to three, and TD expects the Bank then to hold through 2027. Most of the calls turn on one person: if
+Ms Mann, Mr Pill, Ms Lombardelli, Ms Greene and Ms Breeden vote to hike, as their recent remarks
+suggest, Mr Bailey decides between 6-3 and 5-4 the other way. Economists polled by Reuters see
+inflation averaging 4.2% next quarter.
+Exhibit B. The Monetary Policy Committee: November votes and latest signals
+
+Member
+
+Role
+
+5 Nov vote Latest signal
+
+Our lean
+
+Andrew Bailey
+
+Governor
+
+4.00% ‘can see the argument’ for more
+
+swing
+
+Sarah Breeden
+
+Deputy Governor
+
+4.00% December ‘in play’
+
+hike
+
+Clare Lombardelli
+
+Deputy Governor
+
+4.00% further hikes; ‘in play’
+
+hike
+
+Dave Ramsden
+
+Deputy Governor
+
+4.00% no recent remarks in our sources
+
+hold
+
+Huw Pill
+
+Chief Economist
+
+4.00% act now or lose credibility
+
+hike
+
+Megan Greene
+
+External
+
+4.00% more probably needed
+
+hike
+
+Catherine Mann
+
+External
+
+4.25% wanted 50bp in November
+
+hike
+
+Alan Taylor
+
+External
+
+4.00% November was insurance
+
+hold
+
+Swati Dhingra
+
+External
+
+4.00% November was insurance
+
+hold
+
+Reuters, 11 Dec:
+34 of 60 hike
+
+ING, TD:
+6-3 hike
+
+Sources: Bank of England, Monetary Policy Summary and minutes, 5 November 2026; speeches and Treasury Committee testimony via
+Reuters and Pound Sterling Live; Andra Markets reading. ‘Our lean’ is a judgement, not a forecast by the members.
+
+ECB 17 Dec,
+BoJ 18 Dec
+
+The rest of the world is moving the same way. The Federal Reserve and the Bank of Canada both
+raised rates on 9 December (Andra Markets 2026-154), the European Central Bank is expected to go to
+2.75% on the same day as the Bank (Andra Markets 2026-160) and the Bank of Japan meets on 18
+December (Andra Markets 2026-161). A hold in London would leave the Bank alone among the major
+central banks, and sterling has already paid for a narrower yield gap.
+
+3.5 Sterling
+1.3825 on
+29 Jan
+
+Weak against the dollar, firm against the euro
+
+The pound traded at 1.2917 on Friday, its weakest since April 2025, down 4.1% this year and 6.6%
+from its January high of 1.3825. This is mostly a dollar story (Andra Markets 2026-158): against the
+euro sterling has gained, with EUR/GBP at 0.835 from 0.872 at the end of 2025. What has changed for
+cable is the yield gap. The 10-year gilt yielded about 60 basis points more than the 10-year Treasury in
+September 2025 and about 17 on 9 December, as the Fed’s hikes pushed Treasury yields up faster than
+gilts (Andra Markets 2026-43).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Fed, BoC hiked
+9 Dec
+
+A SPLIT DECISION
+
+4 OF 6
+
+gilt-UST 10y:
+60bp → 17bp
+
+Exhibit 4. GBP/USD since January 2025, and the 10-year gilt yield minus the 10-year Treasury yield (dollars per
+pound; basis points below)
+GBP/USD (R1) 1.292
+
+−4.1% in 2026
+1.350
+1.300
+1.292
+
+the gap
+narrows
+
+1.250
+
+weakest since April 2025
+
+1.22 in January 2025
+
+10-year gilt minus 10-year Treasury (bp)
+
+50
+
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, BOE, FRED, DAILY, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (GBPUSD=X), daily, 2 January 2025 to 11 December 2026 (11 December intraday); Bank of England 10-year
+nominal par yield and US Treasury 10-year constant maturity yield via FRED (DGS10), to 9 December. Lower panel: Andra Markets
+arithmetic.
+
+a hold:
+sterling lower
+
+The asymmetry is plain. With a hike largely priced, a hold would hit the pound harder than a hike
+would help it, especially if the vote were 5-4 and the guidance soft. A hike by 6-3 with a clear signal of
+more would support sterling against the euro, where the policy gap matters most, more than against a
+dollar backed by a hiking Fed.
+
+4.0 UK Equities
+
+FTSE 250
+−2.8% from Aug
+
+A record for the exporters
+
+The stock market has split along the same line as the economy. The FTSE 100, whose companies earn
+most of their revenue abroad, set a record close of 10,978.2 on 9 December and is up 8.7% this year at
+10,790.9, helped by a weaker pound. The FTSE 250, more exposed to British demand and borrowing
+costs, is up 7.9% but 2.8% below its August peak. Since January 2025 the gap is 13 points. A second
+hike would weigh on the domestic stocks first.
+
+FTSE 100 record
+10,978 on 9 Dec
+
+Exhibit 5. FTSE 100 and FTSE 250 since January 2025 (2 January 2025 = 100)
+FTSE 100
+
+FTSE 250
+
+exporters lead
+
+130
+
+131
+
+120
+
+gap: 13 points
+
+117
+
+110
+100
+90
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes (^FTSE, ^FTMC), 2 January 2025 to 11 December 2026 (11 December intraday). Andra Markets
+arithmetic.
+
+4.5 What to Watch
+
+the minutes,
+not the rate
+
+Three releases, then the vote
+
+Two releases land before the vote: the labour market on 15 December and November inflation on 16
+December, expected at 3.7%. A services figure above 4% would make a hike close to certain; a fall in
+pay growth below 3.5% would strengthen the case to wait. On Thursday the vote split and the minutes
+will matter more than the rate. Watch whether ‘further increase’ survives in the guidance, and how
+many members dissent each way. The February Monetary Policy Report, with the energy cap in the
+data, is the next full reassessment.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A SPLIT DECISION
+
+5 OF 6
+
+Nov CPI:
+3.7% expected
+
+Exhibit C. The calendar for UK rates
+
+Date
+
+Event
+
+What to watch
+
+15 Dec
+
+Labour market, Aug-Oct
+
+unemployment vs 4.6%; regular pay
+
+16 Dec
+
+CPI, November
+
+3.7% expected; services
+
+17 Dec, 12:00
+
+Bank of England decision and minutes
+
+4.25%? vote split; guidance
+
+17 Dec
+
+European Central Bank
+
+hike to 2.75% expected
+
+18 Dec
+
+Bank of Japan
+
+hike to 1.5% expected
+
+1 Jan 2027
+
+Ofgem price cap rises
+
+£2,166, +25.7%
+
+February 2027
+
+Bank of England, Monetary Policy Report
+
+peak inflation; path of rates
+
+Sources: Office for National Statistics release calendar; Bank of England; Ofgem via Reuters; Andra Markets 2026-160 and 2026-161.
+
+5.0 Our Reading
+base case:
+4.25%, 6-3
+
+Hike, and then wait
+
+The Bank faces a supply shock with a labour market that is no longer loose. Inflation is heading for
+about 5% on energy alone, unemployment has fallen and firms expect to raise prices faster than pay.
+Against that, real pay growth has all but gone, the economy stalled in October and mortgage costs are
+rising. We expect the committee to raise Bank Rate to 4.25% by six votes to three, with Mr Bailey
+joining the five members who have argued for more, and to soften the guidance so that 4.25% reads as
+a likely peak rather than a step. A hold is the main risk, most likely if November services inflation
+surprises lower on 16 December. For markets, a hike with soft guidance would favour the 5-year over
+the 20-year and leave sterling steadier against the euro than the dollar; a hold would weaken the pound
+and lift domestic stocks.
+
+reading: a 6-3 hike to 4.25% with softer guidance, Bailey the swing.
+watch services CPI on 16 December and the word ‘further’ in the
+minutes
+Methodology and Source Notes
+Method. This report is based on the Bank of England’s Monetary Policy Summary and minutes of 5 November 2026 and the
+November Monetary Policy Report, Office for National Statistics releases (CPI of 18 November, the labour market of 17 November
+and monthly GDP of 11 December, read from the ONS time series MGSX, KAI9, AP2Y, D7G7, DKO8, D7NN and ECY2), the
+Decision Maker Panel, and reporting by Reuters, the Wall Street Journal, Pound Sterling Live and others on speeches, testimony, the
+Budget and the polls. Gilt yields are Bank of England nominal par yields (IUDSNPY, IUDMNPY, IUDLNPY), which end on 9
+December; Treasury yields are FRED DGS10. Sterling and equity data are Yahoo Finance daily closes, with 11 December values
+intraday. Two Reuters polls a day apart give different majorities and both are reported. The ONS dates labour-force quarters by their
+middle month; Exhibit 3 dates them by their last month. ‘Our lean’ in Exhibit B is the desk’s judgement. Calculations marked Andra
+Markets arithmetic use rounded published figures. Data as of 11 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Bank of England (Monetary Policy Summary, minutes, Monetary Policy Report, statistical database, Decision
+Maker Panel); Office for National Statistics; Office for Budget Responsibility; Ofgem; Reuters; Wall Street Journal; British Chambers
+of Commerce; Pound Sterling Live; ING; Barclays; TD Securities; FRED; Yahoo Finance; Andra Markets 2026-43, 2026-63, 2026154, 2026-158, 2026-160, 2026-161 and 2026-163.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A SPLIT DECISION
+
+6 OF 6
+
+risk: a hold
+after soft CPI

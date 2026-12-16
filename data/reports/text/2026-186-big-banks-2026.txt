@@ -1,0 +1,791 @@
+Andra Markets · Global Markets Research
+Equities · US Banks
+
+Thematic Research
+Report No. 2026-186 · Friday, 11 December 2026
+
+Analysis · The Financials Desk
+
+Record Profits, Falling Shares:
+America’s Big Banks in 2026
+The six largest US banks earned more in the third quarter than a year earlier, made a
+fortune lending to hedge funds and won a lighter capital rule on Thursday. Their shares
+are down for the year anyway, and most of the damage was done after the Fed began to
+hike. This report reads margins, trading desks, capital, buybacks and the guidance given at
+the Goldman Sachs conference this week.
+Global Markets Research · Financials Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The KBW Bank Index closed at 150.98 on 11 December, 8.0% lower than at the
+
+since 15 Sep:
+−17.9% vs
+−6.8%
+
+end of 2025, while the S&P 500 is up 3.2%. Wells Fargo is down 18.9% and Bank of America 17.6%;
+JPMorgan, the best of the six, is down 6.0%. The banks led the market until mid-July and were still
+level with it on 15 September. Since the Fed’s first hike the next day, the bank index has lost 17.9%
+against 6.8% for the S&P 500. The earnings did not turn; the multiple did. Third-quarter profits rose at
+five of the six, net interest income is still growing, and on 10 December the regulators finished a
+capital rule that cuts requirements for the largest banks by 4.1%. What the market is selling is a flat
+curve that caps the margin, bond portfolios marked down by a 4.9% ten-year, a trading boom that is all
+equities, and expense guidance that rose again this week. Good numbers, priced as a peak.
+KBW Bank Index, 2026
+
+Since the first hike
+
+JPMorgan 2027 expenses
+
+CET1 requirement, GSIBs
+
+−8.0%
+
+−17.9%
+
+$116-117bn
+
+−4.1%
+
+150.98 on 11 Dec; S&P
+500 +3.2%
+
+BKX from 15 Sep; S&P
+500 −6.8%
+
+from about $114bn in
+October
+
+final rule, 10 Dec; from 1
+Jan 2028
+
+BKX −8.0%
+S&P +3.2%
+
+capital rule
+final 10 Dec
+
+Exhibit 1. KBW Bank Index and S&P 500 in 2026 (31 December 2025 = 100; gap, points)
+KBW BANK INDEX (R1) 92
+
+banks ahead
+by 6.7 pts,
+16 Jul
+
+S&P 500 (R1) 103
+
+16 Sep: the Fed’s first hike
+110
+103
+
+100
+92
+
+90
+
+Banks minus S&P (pts)
+
+gap now
+−11.3 pts
+
+0
+
+−10
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2026-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^BKX, ^GSPC), 2 January to 11 December 2026. Lower panel: bank index minus S&P 500, rebased
+points. Andra Markets arithmetic.
+
+1.0 The Gap
+5 of 6 grew
+
+Profits up, shares down
+
+The year divides at the end of the summer. Bank shares rose faster than the market into July, when
+Goldman Sachs and Morgan Stanley set their highs, and JPMorgan and Bank of America followed on
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE BIG BANKS IN 2026
+
+1 OF 6
+
+Q3 profit
+
+12 August. From there the bank index has fallen 22.1%, to within 3% of its March low, while the S&P
+500 is 9.6% below a peak it set only in October. Third-quarter results did not cause it: net income rose
+at JPMorgan, Citigroup, Wells Fargo, Goldman Sachs and Morgan Stanley, and Bank of America’s
+dipped only slightly once a $1.2 billion regulatory settlement charge is excluded. But Citi fell 5.6% on
+its results day, 13 October, and Bank of America 4.8% on 14 October. Investors were selling the
+outlook, not the quarter, and Goldman Sachs’ own analysts said as much in late October: shares were
+trading on unrealised bond losses and capital while guidance for interest income was rising into 2027,
+investingLive reported.
+
+GS peak $1,152
+15 Jul; now
+−31.2%
+
+Exhibit 2. Change in 2026 to 11 December, six banks and their benchmarks (%)
+Wells Fargo
+
+−18.9%
+−17.6%
+
+Bank of America
+
+−9.8%
+
+Goldman Sachs
+
+−8.7%
+
+Morgan Stanley
+KBW Bank Index
+
+−8.0%
+
+Citigroup
+
+−7.7%
+
+XLF holds
+Visa, Berkshire
+and insurers
+
+−6.0%
+
+JPMorgan
+
+−3.5%
+
+Regional banks (KRE)
+
+−0.8%
+
+Financials (XLF)
+
++3.2%
+
+S&P 500
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
+Source: Yahoo Finance closes, 31 December 2025 to 11 December 2026, price only. Andra Markets arithmetic.
+
+BAC −23.8%
+JPM −14.1%
+
+Since the Fed’s first hike on 16 September, every one of the six has lost more than twice as much as
+the market. Bank of America fell furthest, 23.8%, followed by Morgan Stanley (21.4%) and Citigroup
+(20.9%), then Goldman Sachs (18.9%), Wells Fargo (15.7%) and JPMorgan (14.1%), against 6.8% for
+the S&P 500. The ranking roughly follows the two exposures Goldman’s analysts named: bond
+portfolios marked down by higher long yields, which weigh most on the deposit-rich consumer banks,
+and capital, which matters most to the trading houses that need it for equity financing. JPMorgan, with
+the most capital and the least appetite for buybacks, has held up best. The past month has been the
+worst stretch: all six fell between 10% and 15% from 11 November, and Bank of America closed at its
+lowest level of the year on Thursday.
+
+S&P 500
+−6.8%
+
+Exhibit 3. The six banks and the S&P 500 since the Fed’s first hike (15 September 2026 = 100)
+S&P
+
+JPM
+
+WFC
+
+GS
+
+MS
+
+C
+
+BAC
+
+100
+95
+
+all six
+below 86
+
+93
+
+90
+86
+
+85
+80
+75
+
+results week, 13-14 Oct
+Oct
+
+76
+
+Nov
+
+Dec
+
+Source: Yahoo Finance daily closes, 15 September to 11 December 2026, price only. Andra Markets arithmetic.
+
+1.5 The Margin
+BAC NII
+$16.4bn, +8%
+
+A hiking Fed meets a flat curve
+
+Higher rates are still helping the big banks’ income statements, just less than the market hoped. Bank
+of America’s net interest income rose 8% in the third quarter to $16.4 billion and its net interest yield
+widened 15 basis points to 2.16%; JPMorgan’s rose 13% to $27.1 billion, or 6% excluding its Markets
+business, on higher deposit and card balances; Wells Fargo’s rose 5%. The limit is the shape of the
+curve. The Fed has raised its range twice, to 4.00-4.25% on 9 December (Andra Markets 2026-154),
+but the ten-year Treasury closed at 4.88% on Friday, below its 5.31% October peak, and the gap
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE BIG BANKS IN 2026
+
+2 OF 6
+
+2s10s: 15 bp
+on 10 Dec
+
+JPM 2027 NII
+ex-Markets
+≈ $107bn
+
+between two-year and ten-year yields was 15 basis points on Thursday, our close notes show (Andra
+Markets 2026-164). Deposit costs follow the Fed; loan and bond yields follow the ten-year, so each
+hike widens the margin less than the last. That is why the guidance is for growth in 2027, but not for
+acceleration.
+Exhibit 4. KBW Bank Index and the ten-year Treasury yield since July 2025 (index; %, right)
+KBW BANK INDEX (R1) 151.0
+
+10y peak
+5.31%, 5 Oct
+
+US 10-YEAR YIELD (R2) 4.9
+
+190.0
+
+5.20%
+5.00%
+
+180.0
+
+banks fall
+as yields
+rise
+
+4.9
+
+4.80%
+
+170.0
+
+4.60%
+160.0
+
+4.40%
+
+150.0
+
+151.0
+
+140.0
+
+4.00%
+
+4.20%
+
+Jul 2025
+
+Oct 2025
+
+YAHOO FINANCE, DAILY, 01JUL2025-11DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^BKX, ^TNX), 1 July 2025 to 11 December 2026.
+
+2.0 The Trading Desks
+GS equities
+$6.44bn, +72%
+
+An equities year, not a bond year
+
+The best part of the year was trading, and it came almost entirely from one side of the floor. Goldman
+Sachs’ equities revenue rose 72% in the third quarter to $6.44 billion, driven by prime and portfolio
+financing for hedge funds; JPMorgan’s rose 49% to $5.0 billion and Morgan Stanley’s 41% to $5.8
+billion. Fixed income went the other way. JPMorgan’s bond, currency and commodity revenue fell 4%,
+Morgan Stanley’s 7% and Bank of America’s 17%, and Goldman’s was flat as mortgages and credit
+dried up; only Citi grew it, by 4%. Equity financing is a balance-sheet business that follows leverage: it
+grows when hedge funds borrow more, and it is the revenue that shrinks first when a falling market
+makes them borrow less, which is what December’s volatility (Andra Markets 2026-175) threatens.
+Exhibit 5. Third-quarter 2026 trading revenue, fixed income and equities ($ billion)
+Fixed income, currencies, commodities
+
+BAC FICC
+−17%
+
+y/y: equities
+up at all five
+
+Equities
+
+6.4
+
+6.0
+
+5.4
+
+5.8
+5.0
+4.4
+
+4.0
+
+3.5
+2.6
+2.0
+
+2.0
+
+0.0
+
+JPMorgan
+
+Goldman Sachs
+
+Morgan Stanley
+
+2.5
+
+1.7
+
+Citigroup
+
+Bank of America
+
+Source: company earnings releases for the third quarter of 2026 (Form 8-K, Exhibit 99.1), 13-14 October 2026. Bank of America’s figures
+include net DVA. Wells Fargo does not report a comparable split.
+
+2.5 The Deal Fees
+GS IB fees
+$3.22bn, +21%
+
+Advisory up, the fourth quarter softer
+
+Investment banking was strong where advisory dominates. Goldman’s fees rose 21% to $3.22 billion
+on completed mergers, and JPMorgan’s 14% to $3.0 billion, keeping it first in global fees with a 9.2%
+share; Citi’s rose 9% on equity underwriting. Bank of America’s fell 11% to $1.8 billion. The fourth
+quarter looks weaker against a hot comparison. At the Goldman Sachs US Financial Services
+Conference on 8-9 December, Brian Moynihan said Bank of America’s fees would fall about 10%
+from a year earlier and put the industry’s decline at 12-13%, Stock Analysis reported; Citi’s finance
+chief Gonzalo Luchetti guided to a similar fall, according to Journal Arta. JPMorgan’s Jeremy Barnum
+was the exception, at up low teens. Trading held up better than dealmaking: Bank of America sees
+markets revenue flat to up 2%, Citi up 1-2%.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE BIG BANKS IN 2026
+
+3 OF 6
+
+BAC Q4 IB
+≈ −10%
+
+Exhibit A. The six banks’ third quarter of 2026
+
+Bank
+
+Net income
+
+Revenue, y/y
+
+CET1 (std.)
+
+Q3 buybacks
+
+Credit provision
+
+JPMorgan
+
+$15.3bn
+
++8%
+
+13.9%
+
+$0.66bn net
+
+$2.7bn
+
+Bank of America
+
+$6.9bn
+
++3%
+
+10.9%
+
+$6.0bn
+
+$1.3bn
+
+Citigroup
+
+$5.2bn
+
++8%
+
+12.8%
+
+$4.1bn incl. div.
+
+$2.6bn
+
+Wells Fargo
+
+$6.0bn
+
++2%
+
+10.0%
+
+$2.5bn
+
+$1.0bn
+
+Goldman Sachs
+
+$5.3bn
+
++23%
+
+12.4%
+
+$3.0bn
+
+$0.37bn
+
+Morgan Stanley
+
+$4.9bn
+
++12%
+
+14.9%
+
+$1.5bn
+
+$0.15bn
+
+Source: company earnings releases, 13-14 October 2026. JPMorgan revenue is managed (reported $50.2bn); Bank of America’s net
+income includes a $1.2bn regulatory settlement charge ($8.1bn adjusted); Citigroup reports capital returned in buybacks and dividends
+combined.
+
+2.8 The Steady Earners
+MS NNA
+$232bn
+
+Wealth management fills the gaps
+
+The least volatile revenue in the group came from managing money. Morgan Stanley’s wealth business
+reported record revenue of $9.1 billion in the third quarter and $232 billion of net new assets, nearly
+three times the $81 billion a year earlier, taking client assets across wealth and investment management
+to $10.5 trillion. JPMorgan’s asset and wealth arm had net inflows of $263 billion and its assets under
+management rose 13% to $5.2 trillion; Bank of America’s wealth revenue rose 13% to $7.1 billion as
+asset management fees rose 16%. Fees on assets rise with markets and fall with them, so this cushion is
+only as thick as the S&P 500, which is 9.6% below its October record. It explains why Morgan Stanley
+earned a 22.6% return on tangible equity and why the market has not paid for it since September.
+
+3.0 The Capital Rule
+vote 4-3;
+Barr, Cook,
+Jefferson
+against
+
+JPM AUM
+$5.2trn, +13%
+
+Basel III, finished at last
+
+The regulatory overhang that weighed on the banks for three years ended on Thursday. On 10
+December the Federal Reserve, the FDIC and the OCC finalised the Basel III endgame, which the Fed
+had re-proposed in March, together with a new method for the surcharge on the eight global
+systemically important banks. Requirements for those banks fall by 4.1% in aggregate, by the Fed’s
+estimate, against an increase of about 16% that the 2023 version would have imposed on large banks.
+The largest banks will calculate capital once rather than twice, and banks with $100 billion or more of
+assets must count unrealised gains and losses on certain securities in capital, with a transition. Vice
+Chair Jefferson voted against, as did Governors Barr and Cook, and Reuters reported a 4-3 vote. A
+looser leverage rule, final in November 2025, has applied since 1 April. The banks fell 3% that day
+anyway, with the S&P 500 down 2.9% after the inflation report.
+
+effective
+1 Jan 2028
+
+Exhibit 6. Change in aggregate CET1 requirements for the largest banks under the final rules (%)
+
+other large
+banks −5.2%;
+smaller −7.9%
+
++0.4%
+
+0.0%
+−0.6%
+
+−2.0%
+−4.0%
+
+−3.9%
+
+Basel III rule
+
+GSIB surcharge
+
+−4.1%
+
+Total
+
+Stress test reforms
+
+Source: Federal Reserve Board, fact sheet and Board memo on the final capital rules, 10 December 2026, Table 1. Largest, most
+internationally active banks (Category I and II).
+
+3.5 Buybacks and Credit
+JPM net
+buybacks
+$664m
+
+Who is spending the capital
+
+The banks are not using their capital the same way. JPMorgan, with a 13.9% CET1 ratio, bought back
+a net $664 million of stock in the third quarter; Jamie Dimon said it had “reduced share repurchases
+this quarter” and warned that “large fiscal deficits, sticky inflation, elevated asset prices, rising interest
+rates and geopolitical conditions continue to shift under the surface.” Bank of America bought $6.0
+billion at 10.9%, and Wells Fargo $2.5 billion, taking its ratio down a full point in a year to 10.0% after
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE BIG BANKS IN 2026
+
+4 OF 6
+
+its asset cap was lifted. Credit is the quieter story. JPMorgan built $539 million of reserves and its card
+charge-off rate was 2.91%; Wells Fargo’s provision rose 51% and Goldman’s reflected impairments on
+corporate loans. None of it is alarming, but none of it is falling, and the weakest corners of credit are
+already cracking (Andra Markets 2026-159 and 2026-180).
+
+4.0 The December Guidance
++$2-3bn of
+investment
+
+WFC CET1
+11.0% → 10.0%
+
+What the banks said this week
+
+The conference season confirmed both halves of the story. Revenue guidance went up: Bank of
+America held its forecast of 8% growth in net interest income this year and more than 8% in 2027,
+built on three Fed hikes to June, and Citi raised its 2026 forecast for interest income outside Markets to
+growth in the mid-to-high 6% range from 5-6%. Costs went up faster. Barnum raised JPMorgan’s 2027
+expense outlook to $116-117 billion from about $114 billion, mainly for consumer banking and
+security work that includes the move to post-quantum cryptography (Andra Markets 2026-153), while
+keeping net interest income outside Markets at about $107 billion, Bloomberg and Zacks reported.
+That is a bank spending its margin before it has earned it, and the market has started to price the whole
+sector that way.
+
+Citi NII:
+mid-to-high
+6% growth
+
+Exhibit B. Guidance at the Goldman Sachs US Financial Services Conference, 8-9 December 2026
+
+Bank
+
+Speaker
+
+What changed
+
+JPMorgan
+
+Jeremy Barnum,
+CFO
+
+2027 expenses $116-117bn (from ≈ $114bn); NII ex-Markets ≈ $107bn;
+Q4 IB fees up low teens
+
+Bank of
+America
+
+Brian Moynihan,
+CEO
+
+NII +8% in 2026, more than 8% in 2027; Q4 IB fees ≈ −10%; markets flat
+to +2%
+
+Citigroup
+
+Gonzalo Luchetti,
+CFO
+
+NII ex-Markets: mid-to-high 6% (from 5-6%); Q4 markets +1-2%
+
+Goldman
+Sachs
+
+Denis Coleman,
+CFO
+
+upbeat on the 2027 deal pipeline; wary of tighter financial conditions
+
+Wells Fargo
+
+Charlie Scharf,
+CEO
+
+presented 9 Dec; we found no detailed report of changed guidance
+
+Sources: Bloomberg, Zacks, Investing.com and MarketBeat (JPMorgan); Stock Analysis and MarketBeat (Bank of America); Journal Arta
+and Investing.com (Citigroup); Reuters via Kitco (Goldman Sachs); Wells Fargo investor events page. Conference remarks as reported,
+not company filings.
+
+4.5 What to Watch
+
+January decides the multiple
+
+The next test comes quickly. Four of the six report on 14 January, Bank of America the next day and
+Goldman Sachs on 19 January, and the 2027 outlooks matter more than the quarter: expenses at
+JPMorgan, buyback plans now that the capital rule is known, and whether the equity-financing boom
+survived a volatile December. The Fed meets on 26-27 January with two more hikes in its projections.
+The bank index closed 2.7% above its March low of 147.06; a close below it would make 2026 a
+losing year for the sector from start to finish.
+Exhibit C. The calendar for the big banks
+
+Date
+
+Event
+
+What it tells us
+
+18 Dec
+
+H.8 bank balance sheets (week to 9 Dec)
+
+deposits at the largest banks after the hike
+
+14 Jan
+
+JPMorgan, Citigroup, Wells Fargo, Morgan Stanley Q4
+
+2027 expenses, NII and buybacks
+
+15 Jan
+
+Bank of America Q4
+
+the NII path and fee recovery
+
+19 Jan
+
+Goldman Sachs Q4
+
+equities financing and the deal pipeline
+
+26-27 Jan
+
+FOMC decision
+
+a third hike, and the curve’s reply
+
+1 Jan 2028
+
+Final capital rules take effect
+
+with transitions for some provisions
+
+Sources: company announcements and investor-events pages (JPMorgan, Citigroup, Wells Fargo, Bank of America, Goldman Sachs;
+Morgan Stanley release of 19 February 2026); Federal Reserve (FOMC calendar; final rule of 10 December 2026).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE BIG BANKS IN 2026
+
+5 OF 6
+
+watch: BKX
+vs 147.06
+(13 Mar low)
+
+5.0 Our Reading
+the risk:
+costs and
+leverage
+
+Priced for the peak, not for the year
+
+The market is not wrong about the big banks, only early. Their earnings are strong and the capital rule
+removes the last regulatory threat to buybacks, but the three things that drove 2026 are all near their
+limits: a margin capped by a flat curve, an equities trading boom that depends on hedge-fund leverage,
+and costs that the biggest bank has just raised again. We would own the banks that are returning capital
+and have little trading exposure, and wait on the trading houses until January shows that the financing
+boom has survived December. The case for the sector is a steeper curve; a Fed hiking into a falling tenyear (Andra Markets 2026-164) is the opposite.
+
+reading: good numbers, priced as a peak. the capital rule is a gift the
+market has not taken; costs, a flat curve and the trading cycle decide
+2027
+Methodology and Source Notes
+Method. This report is based on the six banks’ third-quarter 2026 earnings releases filed with the SEC on Form 8-K (Exhibit 99.1, 1314 October 2026), read in full for the figures cited; Yahoo Finance daily closes for the six banks, the KBW Bank Index (^BKX), XLF,
+KRE, the S&P 500 and the ten-year Treasury yield (^TNX), price only, to the close of 11 December 2026; the Federal Reserve Board’s
+press release, fact sheet, Board memo and governors’ statements on the final capital rules of 10 December 2026, and its eSLR final
+rule of November 2025; Reuters (via VOZ) for the 4-3 vote count; the Fed’s 2023 proposal for the 16% comparison; conference
+remarks of 8-9 December as reported by Bloomberg, Zacks, Investing.com, MarketBeat, Stock Analysis, Journal Arta and Reuters via
+Kitco; Goldman Sachs research as reported by investingLive (27 October); and Andra Markets close notes for the 2s10s spread. We
+did not read the conference transcripts. Results-day moves and changes since 15 September are Andra Markets arithmetic on Yahoo
+closes. Earnings dates are from company announcements and investor-events pages. Data as of 11 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Company filings (SEC EDGAR); Federal Reserve Board; FDIC; OCC; Yahoo Finance; Bloomberg; Reuters;
+Zacks; Investing.com; MarketBeat; Stock Analysis; Journal Arta; Kitco; investingLive; Andra Markets close notes; Andra Markets
+2026-153, 2026-154, 2026-159, 2026-164, 2026-171, 2026-175 and 2026-180.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE BIG BANKS IN 2026
+
+6 OF 6
+
+watch: 14 Jan
+outlooks

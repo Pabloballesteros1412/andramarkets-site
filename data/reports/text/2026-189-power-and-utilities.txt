@@ -1,0 +1,738 @@
+Andra Markets · Global Markets Research
+US Equities · Utilities and power producers
+
+Thematic Research
+Report No. 2026-189 · Friday, 11 December 2026
+
+Analysis · EIA outlook, 8 December; PJM capacity auction closes 15 December
+
+Record Demand, Falling Shares:
+How Power Stocks Lost Their
+AI Premium
+Americans will use more electricity this year than ever, wholesale power in the largest grid
+costs half as much again as in 2025 and the generators have raised their profit forecasts
+twice. Their shares are down by a quarter to two-fifths. This report explains the gap: a
+political backlash against data centres, a capacity market held at its cap and a ten-year
+yield near 5%.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The fundamentals of US power have never looked stronger and its shares have
+PJM West
++48% in 2026
+
+rarely done worse. The Energy Information Administration expects consumption of
+4,311 billion kilowatt-hours in 2026, a record and 2.3% more than in 2025, led by commercial users,
+the category that includes data centres. Wholesale power at PJM’s Western hub, the largest US grid,
+will average $88.93 a megawatt-hour this year against $60.09 in 2025. Constellation and Vistra have
+both raised their 2026 forecasts. Yet Constellation closed at its 2026 low on 11 December, down 36.0%
+this year, NRG is down 39.2% and Vistra 22.2%, while GE Vernova is 41.7% below its June high. Two
+things broke the trade: the midterm vote of 3 November against data centres, which cut 13.8% from
+Vistra in a day, and a ten-year Treasury yield that reached 5.31% in October. The power shortage is
+real; what investors now doubt is who will be allowed to profit from it, and at what discount rate.
+Constellation, 2026
+
+PJM capacity price
+
+US electricity CPI, y/y
+
+10-year Treasury yield
+
+−36.0%
+
+$325
+
++3.7%
+
+4.93%
+
+$225.93 on 11 Dec, its
+2026 low
+
+per MW-day, 2028/29;
+third auction at the cap
+
+November; +11.0% in two
+years
+
+10 Dec; 4.18% at end2025, 5.31% peak
+
+Exhibit 1. Utilities against the market in 2026: the Utilities Select Sector SPDR (XLU) and the S&P 500 (31
+December 2025 = 100), with the ten-year Treasury yield
+UTILITIES XLU (R1) 97.9
+
+115.0
+110.0
+105.0
+
+103.2
+
+100.0
+
+97.9
+
+yields above 5%: utilities trough
+
+10-year
+5.31%, 5 Oct
+
+95.0
+
+Ten-year Treasury yield (%)
+4.00
+2.00
+0.00
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE/FRED, 31DEC2025-11DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026; FRED (DGS10) to 10 December, carried forward one
+day. Lower panel: ten-year Treasury constant-maturity yield (%).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+POWER AND UTILITIES
+
+CEG −36.0%
+NRG −39.2%
+
+XLU peak
+27 Feb
+
+S&P 500 (R1) 103.2
+
+yields at 3.97%: utilities peak
+
+consumption
++2.3% in 2026
+
+1 OF 6
+
+1.0 Demand: The Load Is Real
+
+Commercial users pass households
+
+4,216 → 4,311 The Energy Information Administration’s December Short-Term Energy Outlook, published on 8
+→ 4,368 bn kWh December, leaves no doubt about the direction of demand. US electricity consumption is forecast at
+4,311 billion kilowatt-hours in 2026, 2.3% more than the record 4,216 billion of 2025, and 4,368
+billion in 2027. Sales to commercial customers, the category in which data centres are counted, rise
+3.9% this year to 1,562 billion kilowatt-hours and 2.3% next year, and in the EIA’s table they already
+exceed residential sales, which are 1,548 billion this year and flat in 2027. Data centres, not
+households, are now the marginal customer. A hot summer added to the total: the agency says airconditioning demand lifted gas burned for power by 5% this year. Gas still generates 40% of US
+electricity and nuclear 18%, and the EIA expects solar’s share to rise to 10% in 2027 from 8%.
+
+PJM winter
+$93/MWh
+
+Prices have followed. Residential customers paid an average of 18.15 cents a kilowatt-hour in 2026 in
+the EIA’s estimate, 5.3% more than in 2025, and the agency expects a further 2.8% rise next year,
+faster than general inflation in both years. It attributes the increases mainly to transmission and
+distribution costs, which is to say to grid investment rather than fuel. The consumer price index tells
+the same story: electricity prices rose 0.7% in November and 3.7% on the year, and are 11.0% higher
+than two years ago. In wholesale markets the pressure is regional. PJM, which runs the grid from
+Chicago to Washington and hosts the largest cluster of data centres, is the outlier: the EIA expects its
+Western hub to average $93 a megawatt-hour this winter, against about $40 at the other eight hubs it
+tracks outside the Northeast.
+
+commercial
++3.9% in 2026
+
+residential
+18.15¢/kWh
+
+Exhibit 2. Wholesale electricity prices by hub, annual average, 2025 and 2026 ($ per megawatt-hour)
+
+PJM West
+$60 → $89
+
+2025
+100
+
+2026
+89
+
+80
+60
+
+72
+
+75
+
+76
+
+73
+
+60
+
+54
+47
+
+52
+45
+
+41
+
+47
+37
+
+40
+
+34
+
+29
+
+26
+
+20
+0
+
+PJM West
+
+NYISO
+
+ISO-NE
+
+MISO Ill.
+
+Florida
+
+SERC
+
+ERCOT N.
+
+CAISO
+
+Source: EIA, Short-Term Energy Outlook, December 2026, Table 7a (2026 includes EIA estimates for November and December). Selected
+hubs.
+
+1.5 PJM: A Market Held at Its Cap
+uncapped:
+$554.72
+
+Short of capacity at any allowed price
+
+PJM’s capacity market, which pays generators to be available years ahead, shows the shortage most
+clearly. The auction for 2028/29, announced on 14 July, cleared at the price cap of
+$325 per megawatt-day across the whole footprint for the third year in a row, procuring 138,318
+megawatts, 6,831 megawatts short of the reliability requirement. PJM estimated that without the cap,
+introduced after the ninefold jump of the 2025/26 auction, the price would have been $554.72. The bill,
+about $16.4 billion a year, is unchanged from the previous auction and more than seven times the $2.2
+billion of 2024/25. A capped price stops the bill rising; it does not bring forward the plants, and it puts
+a ceiling on what merchant generators can earn from the shortage. The next auction, for 2029/30,
+closes on 15 December under the same collar, which the Federal Energy Regulatory Commission
+extended in April.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+POWER AND UTILITIES
+
+2 OF 6
+
+6,831 MW
+short
+
+Exhibit A. PJM base residual auctions: price and cost, 2024/25 to 2028/29
+
+Delivery year
+
+Clearing price ($/MW-day)
+
+Annual cost ($bn) Note
+
+2024/25
+
+28.92
+
+2.2
+
+2025/26
+
+269.92
+
+14.7 ninefold rise, most of the footprint
+
+2026/27
+
+329.17
+
+16.1 first auction at the cap
+
+2027/28
+
+333.44
+
+16.4 at the cap
+
+2028/29
+
+325.00
+
+16.4 at the cap; 6,831 MW short
+
+2029/30
+
+auction closes 15 Dec 2026
+
+Sources: PJM Interconnection results announcements and reports (14 July 2026 for 2028/29) as reported by Utility Dive and S&P
+Global; the annual cost is PJM’s product of cleared supply and clearing price, not the cost to consumers.
+
+2.0 Politics: The Backlash Reaches the Share Price
+4 Nov: VST
+−13.8%
+NRG −13.5%
+
+3 November and Texas
+
+The demand case was never the problem. Permission is. On 3 November voters approved restrictions
+in 38 of 39 counted local ballot measures on data centres and elected candidates who promised to curb
+them (Andra Markets 2026-91). The market drew a sharp line the next day. Vistra closed 13.8% lower,
+NRG 13.5%, GE Vernova 9.3% and Constellation 6.7%, while the regulated utilities rose: NextEra by
+4.9% and Duke by 2.4%. Texas explains the split. Vistra and NRG earn much of their profit in ERCOT,
+the state’s grid, where Governor Greg Abbott ordered an audit of every data-centre project in the
+interconnection queue in August and ERCOT paused the energisation of new large data-centre loads
+until it ends, expected this month. The governor-elect, Gina Hinojosa, wants an immediate moratorium
+and a rate freeze, and the legislature meets in January, a week before she takes office on 19 January.
+
+NextEra +4.9%
+Duke +2.4%
+
+Exhibit 3. Power stocks in 2026: change from 31 December 2025 to 11 December 2026 (%)
+NRG Energy
+Constellation
+
+−39.2%
+
+merchants down,
+regulated up
+
+−36.0%
+−22.2%
+
+Vistra
+
+−3.7%
+
+Talen
+
+−2.1%
+
+Utilities (XLU)
+
+−0.3%
+
+NextEra
+
++3.2%
+
+S&P 500
+
++4.8%
+
+GE Vernova
+
++6.0%
+
+Southern
+
++8.2%
+
+Duke
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
+Source: Yahoo Finance daily closes; XLU is the Utilities Select Sector SPDR fund. Andra Markets arithmetic.
+
+Vistra 2027
+EBITDA $7.78.5bn
+
+The earnings have not followed the shares down. Constellation reported adjusted third-quarter earnings
+of $5.06 a share on 9 November, against $3.04 a year earlier and about $3.88 expected, and raised its
+2026 range for the second time, to $12.50-12.80 a share, helped by the Calpine plants it bought in
+January. Vistra’s adjusted EBITDA rose more than 50% in the quarter to $2.38 billion, and it set 2027
+guidance of $7.7 billion to $8.5 billion, above its raised 2026 range of $7.1-7.5 billion; analysts’
+concern was that management trimmed its view of ERCOT load growth to 2030. The multiple has
+fallen, not the profit: investors are refusing to pay for growth in states that may not allow it to be
+connected.
+
+2.5 Nuclear and Gas Turbines
+
+Contracts signed, valuations cut
+
+The hyperscalers have kept signing for nuclear power. Meta agreed in January to 20-year contracts
+with three Vistra nuclear plants as part of up to 6.6 gigawatts of nuclear deals with Vistra, Oklo and
+TerraPower. In October Google signed a 20-year agreement with Constellation to pay for
+890 megawatts of uprates at 11 reactors in PJM, part of a $4.3 billion programme, and Constellation
+holds a conditional federal loan commitment of up to $5 billion for uprates, and Amazon Web Services
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CEG guide
+$12.50-12.80
+
+POWER AND UTILITIES
+
+3 OF 6
+
+Google: 890 MW
+of uprates
+
+~13 GW of
+hyperscaler
+nuclear deals
+
+reportedly agreed to buy 690 megawatts from Calvert Cliffs in Maryland. The Carnegie Endowment
+counted up to 13 gigawatts of announced hyperscaler nuclear agreements by June. Contracts like these
+turn merchant plants into something closer to annuities, which is the case for owning Constellation and
+Talen at today’s prices.
+Exhibit 4. Four power stocks in 2026: Vistra, Constellation, GE Vernova and Duke Energy (31 December 2025 =
+100)
+GE VERNOVA (R1) 105
+
+DUKE (R1) 108
+
+VISTRA (R1) 78
+
+CONSTELLATION (R1) 64
+180
+
+turbine boom peaks in June
+
+GEV −41.7%
+from 30 Jun
+
+160
+140
+120
+
+4 Nov:
+the vote
+
+108
+105
+
+100
+
+80
+78
+64
+
+60
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-11DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026. GE Vernova peaked at $1,174.86 on 30 June; Duke Energy
+is a regulated utility in the Carolinas, Florida and the Midwest.
+
+gas backlog
+53 → 64 GW
+
+GE Vernova shows the same gap between orders and valuation. In the third quarter its orders rose 96%
+organically to $29.3 billion, power orders 178% to $21.8 billion, and the backlog of gas turbines on
+firm order rose to 64 gigawatts from 53, with a further 58 gigawatts held by slot reservations; the
+company expects a total backlog above $200 billion this quarter and at least 130 gigawatts of gas
+equipment under contract by the end of the year. Its shares are still up 4.8% this year but 41.7% below
+their 30 June high, and they fell 6.7% on 10 December, the day the S&P 500 lost 2.91% after the Fed’s
+hike and a 3.7% CPI reading (Andra Markets 2026-154). A turbine sold to a data centre that cannot
+connect is an order at risk, and the market is pricing that risk across the whole chain (Andra Markets
+2026-178).
+
+3.0 Rates: Utilities as Bonds
+
+XLU yield ~3%
+vs 10-year ~5%
+
+10 Dec:
+GEV −6.7%
+
+The other half of the story
+
+The regulated utilities have a different problem: they trade as bond substitutes, and bonds have had a
+poor year. The Utilities Select Sector SPDR peaked on 27 February, the day the ten-year Treasury yield
+touched its 2026 low of 3.97%, and fell 17.8% to its low on 28 September, when the yield was 5.24%;
+the yield’s peak of 5.31% came a week later. Across 2026 the daily returns of the fund and the daily
+change in the ten-year yield have a correlation of −0.31 in our calculation. With the fund yielding
+about 3% against 5% on Treasuries in October, income investors had little reason to own utilities, and
+the Fed’s second hike of the year on 9 December, to 4.00-4.25%, came with officials pencilling in two
+more for 2027 (Andra Markets 2026-154). Utilities are down 2.1% in 2026 and fell 2.5% on 11
+December alone.
+
+correlation
+−0.31
+
+Exhibit 5. US consumer prices: electricity against all items, change on a year earlier (%)
+Electricity
+
+both 3.7%
+in November
+
+All items
+
+electricity above inflation since 2025
+
+12.0
+10.0
+8.0
+6.0
+4.0
+
+3.7
+
+2.0
+2023
+
+2024
+
+2025
+
+2026
+
+Source: FRED (BLS CPI-U, seasonally adjusted: CUSR0000SEHF01, CPIAUCSL), January 2023 to November 2026. October 2026 is
+blank because the BLS collected no October 2025 prices. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+POWER AND UTILITIES
+
+4 OF 6
+
+Duke +8.2%
+Southern +6.0%
+
+Inside the sector the regulated utilities in the Southeast have done best. Duke Energy is up 8.2% this
+year and Southern 6.0%, as both sell power under state-approved tariffs into fast-growing data-centre
+regions and can recover their grid spending in rates. NextEra, which owns Florida Power & Light and
+the largest US renewables developer, is flat on the year and 18.2% below its April high, because its
+development arm depends on cheap capital. Rising bills are the common risk: the EIA’s explanation for
+the price rises, transmission and distribution, is exactly what regulators approve in rate cases, and
+electricity prices that have outpaced inflation in three of the last four years are what voters punished in
+November.
+
+4.0 What Comes Next
+
+NextEra −18.2%
+from April high
+
+An auction, a legislature and the Fed
+
+Three events will decide whether the discount widens. The PJM auction that closes on 15 December
+will show whether the shortfall is growing; another clearing at the cap with a wider shortfall would
+support the generators’ earnings and the politicians’ anger at the same time. In Texas, the end of the
+ERCOT audit and the legislative session from January will set the rules for new large loads, and a
+moratorium would hit Vistra and NRG hardest. The Fed meets on 26 and 27 January; a further hike
+with the ten-year near 5% would keep pressure on the regulated names.
+
+watch: cap
+again on 15 Dec?
+
+Exhibit B. Power stocks at 11 December: price, 2026 change, distance from the 2026 high and the latest fundamental
+
+Company
+
+Close ($)
+
+2026
+
+From high Latest fundamental
+
+Constellation
+
+225.93
+
+−36.0%
+
+−38.3% 2026 EPS guide raised to $12.50-12.80
+
+Vistra
+
+125.45
+
+−22.2%
+
+−30.4% 2027 EBITDA guide $7.7-8.5bn
+
+NRG Energy
+
+96.77
+
+−39.2%
+
+−47.4% fell 13.5% on 4 November
+
+Talen
+
+360.81
+
+−3.7%
+
+−17.6% 1.92 GW supplied to Amazon
+
+GE Vernova
+
+684.93
+
++4.8%
+
+−41.7% gas turbine backlog 64 GW
+
+NextEra
+
+80.04
+
+−0.3%
+
+−18.2% rate-sensitive developer
+
+Duke Energy
+
+126.85
+
++8.2%
+
+−5.0% regulated, Southeast load growth
+
+Southern
+
+92.47
+
++6.0%
+
+−6.7% regulated, Southeast load growth
+
+Sources: Yahoo Finance daily closes; ‘from high’ is the change from the highest close of 2026. Company releases of 6 November (Vistra)
+and 9 November (Constellation); GE Vernova third-quarter Form 8-K; Talen and Amazon (June 2025 agreement). Andra Markets
+arithmetic.
+
+Exhibit C. The calendar for power and utility stocks
+
+Date
+
+Event
+
+Why it matters
+
+15 Dec
+
+PJM 2029/30 capacity auction closes
+
+fourth auction at the cap?
+
+December
+
+ERCOT and PUC audit of data-centre projects due to end
+
+the pause on new large loads
+
+12 Jan 2027
+
+Texas Legislature convenes
+
+large-load rules, a moratorium
+
+13 Jan 2027
+
+US CPI for December
+
+electricity at 3.7% y/y
+
+19 Jan 2027
+
+Gina Hinojosa sworn in as governor of Texas
+
+her pledged moratorium
+
+27 Jan 2027
+
+FOMC decision
+
+a third hike; the ten-year
+
+Sources: PJM; ERCOT and Texas press reports (Texas Tribune, Utility Dive, DatacenterDynamics); Texas Constitution (the regular
+session begins on the second Tuesday of January in odd years); BLS release calendar; Federal Reserve. The PJM results date had not
+been published when this report went to press.
+
+5.0 Our Reading
+
+prefer CEG
+and Duke
+
+Own the contracts, not the queue
+
+The market has stopped paying for electricity demand in general and started paying only for demand
+that has a contract and a connection. That is a sensible correction after two years in which every power
+stock traded on the same AI story. We prefer the generators whose output is already sold, Constellation
+above all, whose nuclear fleet in PJM and contracts with Google and Meta are not exposed to Texas
+politics, and the Southeastern regulated utilities, whose growth regulators have already approved. We
+would avoid Vistra and NRG until Texas writes its rules, and wait for a lower entry into GE Vernova,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+POWER AND UTILITIES
+
+5 OF 6
+
+watch: 15 Dec
+and Texas
+
+whose orders are strong but whose customers face the same permits. Utilities as a group will not
+outperform while the ten-year sits near 5%. The risk to this view is a settlement in Texas that lets data
+centres connect if they pay for their own grid costs, which would make Vistra the cheapest way to own
+the recovery.
+
+reading: demand is real, permission and rates are not. prefer contracted
+nuclear and southeastern regulated utilities; avoid texas merchants until
+the rules are written
+Methodology and Source Notes
+Method. This report is based on the EIA’s Short-Term Energy Outlook of December 2026 (text and Table 7a, modelling completed on
+3 December), PJM’s announcement of 14 July 2026 on the 2028/29 auction and earlier results as reported by Utility Dive, S&P Global
+and Renewable Energy World, the BLS consumer price index via FRED, the ten-year Treasury yield via FRED, company releases for
+Constellation (9 November), Vistra (6 November) and GE Vernova (third quarter, via its Form 8-K), MarketWatch via Morningstar on
+the 4 November selloff, the Texas Tribune, Utility Dive and DatacenterDynamics on the Texas audit and moratorium, POWER
+Magazine, Google and Constellation announcements as reported by SiliconANGLE and the American Nuclear Society, and the
+Carnegie Endowment on hyperscaler nuclear agreements. The AWS-Calvert Cliffs agreement and the XLU dividend yield (24/7 Wall
+St, October) are as reported and not independently checked. Share prices are Yahoo Finance daily closes. Calculations marked Andra
+Markets arithmetic use rounded figures. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by
+the desk. This note is analysis, not investment advice.
+Principal sources. US Energy Information Administration; PJM Interconnection; FERC; US Bureau of Labor Statistics; FRED;
+Constellation Energy; Vistra; GE Vernova (Form 8-K); ERCOT; Texas Tribune; Utility Dive; S&P Global; DatacenterDynamics;
+MarketWatch; Carnegie Endowment; Yahoo Finance; Andra Markets 2026-91, 2026-154 and 2026-178.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+POWER AND UTILITIES
+
+6 OF 6

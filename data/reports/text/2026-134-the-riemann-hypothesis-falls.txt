@@ -1,0 +1,352 @@
+A ndra M arkets · G lobal M arkets R esearch
+Technology · AI & Science
+
+Thematic Research
+
+Report No. 2026-134 · Sunday, 22 November 2026
+
+T hematic R esearch · AI and M athematics
+
+The Riemann Hypothesis Falls:
+The Lean Community Certifies a
+Proof Found With Claude
+A day after Anthropic mathematician Levent Alpöge released a 17-million-line Lean proof
+of the Riemann Hypothesis found with Claude, the Lean and Mathlib communities certified
+that both the statement and the proof are correct. This report explains what was certified
+and how, what remains open, why the result matters and what it means for mathematics, AI
+and Anthropic. Disclosure: prepared with the assistance of Claude, the model credited in
+the proof.
+Global Markets Research · Technology Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. On 21 November a joint statement by the Lean and Mathlib communities,
+endorsed by the Lean FRO and the Mathlib Initiative, said they have full confidence that Alpöge’s
+proof is correct, after dozens of independent compilations, two tools confirming the theorem is exactly
+Mathlib’s statement of the hypothesis, and several independent proof checkers, two of them themselves
+formally proved sound. In formal terms, the most famous open problem in mathematics, posed in
+1859, has been proved. What remains is human understanding: no readable exposition exists yet,
+Imperial College’s Kevin Buzzard says nobody yet understands what the proof shows, and the Clay
+Institute’s $1 million prize requires publication and two years of acceptance. It is the first Millennium
+Prize Problem solved with an AI system, and only the second solved at all.
+
+the status
+
+P roblem
+
+P roof size
+
+C ertified
+
+R eadable paper
+
+1859
+
+17M lines
+
+21 Nov
+
+pending
+
+Riemann Hypothesis
+
+175,187 Lean files
+
+Lean FRO, Mathlib
+
+exposition promised
+
+formally
+proved
+
+Exhibit 1. Share of zeta zeros proved to lie on the critical line (%)
+Share of non-trivial zeta zeros proved to lie on the critical line (%)
+100.0%
+
+100.0%
+80.0%
+60.0%
+40.0%
+
+67.2%
+41.6%
+
+from 42%
+to 100%
+
+20.0%
+0.0%
+
+Proved before August 2026
+
+Claude result, August 2026
+
+Riemann Hypothesis (certified 21 Nov)
+
+Sources: Anthropic research post and Lean repository (August 2026: 41.6% raised to 67.2% by Claude); Lean and Mathlib joint statement
+(21 Nov 2026). The Riemann Hypothesis states that all non-trivial zeros lie on the line.
+
+1.0 What Was Certified
+
+four tests
+
+Four criteria, many checkers, an inert export
+
+The joint statement, published at 13:55 UTC on 21 November, applies four criteria the Lean
+community had set out for judging large formal proofs. First, the statement is correct: the Riemann
+Hypothesis is already defined in Mathlib, Lean’s community library, and that definition has been vetted
+by experts in Lean and number theory. Second, the library compiles: dozens of people reproduced the
+same raw proof export without errors; MIT’s Andrew Sutherland reported all 175,187 modules
+compiling with zero errors. Third, the code proves the right statement: the community wrote a separate
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE RIEMANN HYPOTHESIS FALLS
+
+1 OF 4
+
+file containing only Mathlib’s statement and confirmed with two independent tools, comparator and
+con-leche, that the theorem Alpöge proves is exactly that statement, closing the risk that definitions
+had been quietly altered. Fourth, the proof is valid: the exported proof was checked by Lean’s official
+kernel, by the con-leche and con-ron checkers, which come with a formal proof relative to set theory
+that they cannot accept a false proof, and by independent checkers written in other programming
+languages, all run on an inert export out of reach of any malicious code. Sutherland’s axiom audit
+showed the headline theorems depend only on Lean’s three standard axioms. In the community’s
+words, it hereby certifies that both the statement and the proof are correct.
+Exhibit A. Verification checklist
+
+Check
+
+Result
+
+By
+
+Statement = Mathlib’s Riemann
+Hypothesis
+
+confirmed
+
+comparator; con-leche -compare
+
+Compilation
+
+175,187 modules, zero errors; reproduced by
+dozens
+
+Sutherland (MIT);
+community
+
+Axioms
+
+only propext, Classical.choice, Quot.sound
+
+Sutherland audit
+
+Kernel checks
+
+passed: Lean kernel, con-leche, con-ron, thirdparty checkers
+
+Lean community
+
+Formal certification
+
+issued 21 Nov
+
+Lean FRO, Mathlib
+Initiative
+
+Human exposition
+
+not yet available
+
+Alpöge (promised)
+
+Clay Millennium Prize
+
+not yet eligible
+
+publication + 2 years
+
+Anthropic statement
+
+none reported
+
+press reports
+
+Sources: Lean community blog; MIT verification page (Sutherland); Unite.AI; OfficeChai; Kingy.ai; Startup Fortune.
+
+2.0 What Remains Open
+
+Understanding, exposition and recognition
+
+A formal proof establishes that the theorem is true; it does not explain why. Kevin Buzzard, the
+Imperial College mathematician behind much of Lean’s growth, told Al Jazeera that nobody yet
+understands what the proof actually shows and that it is too early to know what humans had been
+missing. Terence Tao wrote that an initial reading suggests the argument draws on the Langlands
+programme and arithmetic geometry, and that it will take time to see how the pieces fit. Alpöge says he
+intends to simplify the argument and write an exposition number theorists can follow; the machinewritten version runs past 250,000 pages. The Clay Mathematics Institute’s rules require publication in
+a qualifying outlet, at least two years and general acceptance before a prize can be considered, and its
+website still listed the problem as unsolved on 21 November. On the same day, a separate, entirely
+human draft proof by Alessandro Masullo drew attention precisely because it is readable, illustrating
+the gap between formal certainty and mathematical insight. Anthropic has not issued a statement.
+
+3.0 How the Proof Was Found
+
+Stepanov +
+theta lifts
+
+41 days, theta lifts and a 250,000-page draft
+
+According to Alpöge’s four-page note, the route starts from Stepanov’s method, which gave an
+elementary proof of the analogous hypothesis for function fields in the 1960s, and supplies the
+ingredient that had been missing over the integers through long chains of theta lifts, each adding a unit
+of the ‘multiplicity’ the method needs; Claude suggested the required chain length, roughly the square
+root of the length of the prime sum, and by the end was, in Alpöge’s words, well ahead of him. A
+Claude-assembled timeline dates the work from 6 October to 16 November, 41 days. The method also
+covers the Generalized Riemann Hypothesis for Dirichlet L-functions, which Glazer confirmed is what
+the Lean statement contains. The context makes the speed striking: in August, Anthropic reported that
+Claude, working autonomously for about a day and a half, had raised the proven share of zeta zeros on
+the critical line from 41.6% to 67.2%, a result reviewed by outside experts and formalised in Lean; a
+month ago, Terence Tao suggested AI might solve the hypothesis around 2050.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE RIEMANN HYPOTHESIS FALLS
+
+2 OF 4
+
+the ‘why’
+
+4.0 Why It Matters
+
+Primes, mathematics and beyond
+
+The Riemann Hypothesis governs how evenly the primes are distributed: smooth formulas estimate the
+number of primes remarkably well, with 78,498 below one million against an estimate of about 78,628,
+and the hypothesis is equivalent to the error staying as small as possible forever. Hundreds of
+published results assume it; they now become theorems, and the generalised version strengthens results
+in algebraic number theory, the distribution of primes in progressions and the running-time guarantees
+of some algorithms, including deterministic primality tests. The practical effect on encryption is small:
+it gives no new way to factor large numbers. The bigger consequence is for how mathematics is done.
+Only one Millennium problem had been solved before, the Poincaré conjecture by Grigori Perelman
+after years of solitary work; this one fell in six weeks of collaboration between a mathematician and a
+language model, and was formally certified within a day of release.
+
+hundreds of
+theorems
+
+Exhibit 2. How close the smooth prime -count formula gets (primes below one million )
+Count
+
+off by only 130
+78,628
+
+78,498
+
+80,000
+60,000
+40,000
+20,000
+0
+
+Primes below 1 million (actual)
+
+Gauss-type smooth estimate
+
+Source: Quantum Zeitgeist.
+
+5.0 The AI-Lab Race and Anthropic
+
+capability
+signal
+
+What it means for the company
+
+The result caps a year in which AI labs have used famous problems to demonstrate capability. OpenAI
+said in September that its Astra model resolved the Navier-Stokes problem, a claim not yet
+independently verified, and Buzzard has criticised a batch of OpenAI’s AI-generated manuscripts
+whose Lean files did not state the papers’ main theorems; the contrast with a fully certified formal
+proof is one reason this result stands apart. For Anthropic, which listed on Nasdaq on 19 November,
+the certification is a powerful signal that its models can do frontier research, the premise behind
+enterprise demand and its valuation. Markets have not yet reacted: the certification came on Saturday,
+after a Friday on which Anthropic fell 8.5% to $88.91, having touched $83.05, as the S&P 500 fell
+3.7% into a correction and Nvidia lost 14%. Monday will be the first session to price it, in a market
+dominated by the AI sell-off rather than by any single result.
+Exhibit 3. Anthropic ’s share price before the certification ($)
+
+certification came after the close
+
+ANT ($ per share)
+$100.00
+
+$97.17
+$83.00
+
+$88.91
+
+$83.05
+
+$80.00
+$60.00
+$40.00
+$20.00
+$0.00
+
+IPO price
+
+Day-one close (19 Nov)
+
+Friday intraday low
+
+Friday close (20 Nov)
+
+Sources: Anthropic prospectus; Nasdaq via StockTitan; Capp Notes (20 Nov close $88.91, low $83.05).
+
+6.0 Our Reading
+
+A historic result, still to be understood
+
+With the statement matched, the compilation reproduced, the axioms limited to Lean’s standard three
+and the proof checked by independent and formally verified checkers, the Riemann Hypothesis has, on
+the highest standard of mechanical verification available, been proved, by a mathematician working
+with an AI model. That is a historic moment for mathematics and for AI. It is not yet a moment of
+understanding: until a readable argument exists and the community absorbs it, the proof will be certain
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE RIEMANN HYPOTHESIS FALLS
+
+3 OF 4
+
+the verdict
+
+but opaque, and formal recognition, including the Clay prize, is years away. For investors, it
+strengthens the case that frontier AI can create genuinely new knowledge, but it does not change nearterm revenue or the sector’s correction. Disclosure: this report was prepared with the assistance of
+Claude, the AI model credited in the proof, developed by Anthropic; readers should weigh this conflict
+of interest. This is analysis, not a recommendation on any security.
+
+reading: certified in Lean, not yet understood by people. a historic result
+for mathematics and AI, with recognition still years away
+Methodology and Source Notes
+Method. This report is based on the joint statement of the Lean and Mathlib communities (21 November 2026), Andrew Sutherland’s
+MIT verification page as reported, Levent Alpöge’s note as reported, and reporting by Scientific American, Al Jazeera, OfficeChai,
+Unite.AI, Startup Fortune, Kingy.ai, Cellcog, Nacionale, Quantum Zeitgeist and Capp Notes, plus Anthropic’s August 2026 research
+post. Disclosure: Andra Markets prepares its research with the assistance of Claude, developed by Anthropic; Claude is credited in the
+proof discussed. Not a recommendation on any security. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. Lean community blog (joint statement); MIT (Sutherland verification page); Alpöge note; Scientific American; Al
+Jazeera; OfficeChai; Unite.AI; Startup Fortune; Kingy.ai; Cellcog; Nacionale; Quantum Zeitgeist; Capp Notes; Anthropic research
+(Aug 2026); Clay Mathematics Institute.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE RIEMANN HYPOTHESIS FALLS
+
+4 OF 4

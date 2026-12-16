@@ -1,0 +1,817 @@
+Andra Markets · Global Markets Research
+Macro · United States
+
+Thematic Research
+Report No. 2026-218 · Tuesday, 15 December 2026
+
+Macro · US Labour Market
+
+Fewer Jobs, Fewer Workers:
+The US Labour Market After a
+Negative Payroll Print
+November’s payrolls fell by 6,000 and the unemployment rate fell to 4.0%. Both are true,
+and together they describe a labour market that is hiring little, firing less, and losing
+workers. This report reads the trend, the revisions, participation, claims, job openings,
+wages and sectors, and asks what a shrinking labour supply means for a Fed that has just
+raised rates for the second time.
+Global Markets Research · Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. US employers cut 6,000 jobs in November against a consensus of about 86,000
+
+claims 181k:
+lowest since
+≥ 2019
+
+gains, and revisions took 78,000 off September and October. Payrolls have grown by 47,000 a month
+over three months and 63,000 over twelve, the weakest pace outside a recession in years. Yet the
+unemployment rate fell to 4.0%, from 4.5% a year earlier, initial jobless claims touched 181,000, the
+lowest weekly reading since at least 2019, and job openings rose to 7.7 million. The reconciliation is
+supply: participation has fallen from 62.5% to 61.8% in a year and slower immigration has cut the
+number of new jobs needed to hold unemployment steady. The cost shows in pay: hourly earnings are
+up 3.0%, below 3.7% inflation, so real wages have fallen for eight straight months with data. For a Fed
+still hiking, this is a tight market, not a weak one.
+Nonfarm payrolls,
+November
+
+−6k
+3-month avg +47k; SepOct revised −78k
+
+Unemployment rate
+
+Participation rate
+
+Average hourly earnings,
+y/y
+
+4.0%
+
+61.8%
+
+from 4.1%; 4.5% a year
+ago
+
+62.5% a year ago; primeage 83.5%
+
+least since 2021; CPI 3.7%
+
+Unemployment rate 4.0
+4.5%
+4.2%
+
+200.0
+
+4.0
+4.0%
+
+100.0
+
+3.8%
+47.0
+0.0
+
+3.5%
+
+Monthly change in payrolls (k)
+
+7 months of 12
+below +100k
+
+250
+0
+
+2023
+
+2024
+
+2025
+
+2026
+
+US labour market · monthly · to Nov 2026
+
+Andra Markets
+
+Source: BLS Employment Situation via FRED (PAYEMS, UNRATE), seasonally adjusted. No household survey was run for October 2025
+during the federal shutdown, so the unemployment line has a gap. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+real wages
+falling since
+April
+
+3.0%
+
+Exhibit 1. Payrolls and unemployment, January 2023 to November 2026: three-month average change in payrolls
+(thousands, left), unemployment rate (%, right) and the monthly change (lower panel, thousands)
+Payrolls, 3-mo avg (k) 47.0
+
+payrolls −6k
+unemployment
+4.0%
+
+FEWER JOBS, FEWER WORKERS
+
+1 OF 6
+
+Nov: −6k,
+but 4.0%
+
+1.0 A Negative Print in Context
+consensus
+~ +86k
+
+Weak hiring, not a collapse
+
+The November report, published on 4 December, was the third negative payroll print of 2026 after
+February’s −156,000 and July’s −10,000, and it came with downward revisions of 78,000 to the two
+previous months (Andra Markets 2026-212). Private employers added 6,000; government shed 12,000,
+7,000 of them federal. Read alone, the number looks like the start of a recession. Read as a trend, it is
+the continuation of a year in which hiring has been slow and erratic but not falling: monthly gains have
+swung between −156,000 and +214,000, the three-month average has stayed between 28,000 and
+111,000 since the spring, and the twelve months to November added 760,000 jobs, an average of
+63,000. That is about a third of the pace of 2023. The swings matter less than the level, and the level
+has been low and stable for a year.
+
+private +6k
+govt −12k
+
+Exhibit A. The November employment report in numbers
+
+Measure
+
+November
+
+October
+
+November 2025
+
+−6k
+
++144k
+
++41k
+
+private / government
+
++6k / −12k
+
++141k / +3k
+
+—
+
+Unemployment rate
+
+4.0%
+
+4.1%
+
+4.5%
+
+U-6 underemployment rate
+
+7.5%
+
+7.9%
+
+8.7%
+
+Participation rate
+
+61.8%
+
+61.9%
+
+62.5%
+
+Prime-age (25-54) participation
+
+83.5%
+
+83.7%
+
+83.8%
+
+Prime-age employment-population ratio
+
+80.7%
+
+80.7%
+
+80.6%
+
+Average hourly earnings, y/y
+
+3.0%
+
+3.2%
+
+—
+
+Average weekly hours
+
+34.4
+
+34.4
+
+34.3
+
+−178k
+
++421k
+
+—
+
+Nonfarm payrolls, change
+
+Labour force, monthly change
+
+Source: BLS Employment Situation via FRED, seasonally adjusted; October and November as currently published, after revisions.
+Household-survey levels shift with annual population controls; rates are comparable across years. Andra Markets arithmetic.
+
+1.5 Where the Jobs Are
+health & educ.
++482k: 63%
+of all gains
+
+Two sectors carry the year
+
+The gains are narrow. Health care and education added 482,000 jobs in the year to November, 63% of
+the total, and professional and business services 197,000. Manufacturing added 104,000 and
+construction 93,000, helped by reshoring incentives and data-centre building. Against them,
+information lost 109,000, financial activities 103,000 and the federal government 63,000, and leisure
+and hospitality, usually a reliable hirer, is 14,000 lower. In November health and education added
+24,000 and business services 17,000, while leisure and hospitality lost 31,000. The losses sit in the
+white-collar sectors most exposed to software automation and to the federal hiring freeze; the gains sit
+in sectors driven by an ageing population, which do not respond much to interest rates.
+
+information
+−109k
+
+Exhibit 2. Change in payroll employment by sector, November 2025 to November 2026 (thousands)
++482k
+
+Health care & education
++197k
+
+Prof. & business services
++104k
+
+Manufacturing
+
++93k
+
+Construction
++38k
+
+Trade, transport & utilities
+−14k
+
+Leisure & hospitality
+−63k
+
+Federal government
+Financial activities
+
+−103k
+
+Information
+
+−109k
+
+−100k
+
+white-collar
+shrinking
+0k
+
++100k
+
++200k
+
++300k
+
++400k
+
++500k
+
+Source: BLS Current Employment Statistics via FRED (USEHS, USPBS, MANEMP, USCONS, USTRADE, USLAH, CES9091000001,
+USFIRE, USINFO), seasonally adjusted. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEWER JOBS, FEWER WORKERS
+
+2 OF 6
+
+2.0 Why Unemployment Is Falling
+LFPR 62.5%
+→ 61.8%
+
+The supply side
+
+If 63,000 jobs a month were too few, unemployment would be rising. It has fallen half a point in a year.
+The arithmetic only works if the labour force is growing much more slowly than it used to, and the
+data say it is. The participation rate has fallen from 62.5% to 61.8%, partly because the baby-boom
+generation is retiring, and in November alone 178,000 people left the labour force, which is why
+unemployment fell while household employment rose only 22,000. Prime-age participation has slipped
+to 83.5%, but the prime-age employment rate has held at 80.7%, near its highest in two decades. Fewer
+people are looking for work, not fewer people finding it. Net immigration, which added several million
+workers in 2022-2024, has slowed sharply under tighter border policy and deportations. We infer that
+the number of new jobs needed to keep unemployment steady has fallen from well over 100,000 a
+month to below the current pace, perhaps well below; most published estimates now sit between zero
+and 50,000. A month like November is therefore not, by itself, a sign of slack.
+
+breakeven now
+below ~60k:
+our inference
+
+Exhibit 3. Labour supply against February 2020: participation rate, all ages and prime-age (25-54), and the prime-age
+employment-population ratio, January 2021 to November 2026 (percentage points)
+Participation, 16+
+
+Prime-age participation
+
+Prime-age employment rate
+
++1.0
++0.0
+
+older, smaller
+workforce
+
++0.6
++0.3
+
+February 2020 level
+
+−1.0
+−1.5
+
+−2.0
+−3.0
+−4.0
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: BLS Current Population Survey via FRED (CIVPART, LNS11300060, LNS12300060), seasonally adjusted; difference from
+February 2020 (63.3%, 82.9% and 80.4%). October 2025 missing (no survey during the shutdown). Andra Markets arithmetic.
+
+2.5 Low Hiring, Low Firing
+openings
+7.74m, most
+since May 2024
+
+Claims and job openings
+
+The flows say the same. Job openings rose to 7.74 million in October, the most since May 2024, from
+7.53 million in September. Companies are not shedding staff: the layoff rate was 1.0% and initial
+jobless claims fell to 181,000 in the week to 28 November before rising to 193,000 in the week to 5
+December. But they are not hiring much either. The hiring rate of 3.4% is close to its lowest since 2013
+outside the pandemic, and the quits rate of 2.1% shows workers are reluctant to move. This is a market
+that moves slowly in both directions: low turnover keeps unemployment down, but people who lose a
+job take longer to find one, which is why continuing claims, at 1.66 million, remain well above their
+2022 levels.
+
+layoffs 1.0%
+quits 2.1%
+
+Exhibit 4. Hires, quits and layoff rates, January 2019 to October 2026 (% of employment; 2020 spikes cut off)
+Hires rate
+
+Quits rate
+
+Layoffs and discharges rate
+
+hires near
+2013 lows
+
+4.5%
+4.0%
+3.5%
+
+3.4%
+
+3.0%
+2.5%
+2.1%
+
+2.0%
+1.5%
+
+1.0%
+
+1.0%
+0.5%
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: BLS Job Openings and Labor Turnover Survey via FRED (JTSHIR, JTSQUR, JTSLDR), seasonally adjusted, to October 2026.
+Job openings (JTSJOL) are cited in the text.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEWER JOBS, FEWER WORKERS
+
+3 OF 6
+
+Exhibit 5. Weekly jobless claims, June 2025 to 5 December 2026: initial (left) and continuing (right), thousands
+Initial claims (left)
+
+Continuing claims (right)
+
+260k
+
+1,950k
+1,900k
+
+240k
+
+1,850k
+220k
+
+181k on
+28 Nov
+
+1,800k
+1,750k
+
+200k
+
+193k
+1,700k
+
+180k
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+1,661k
+1,650k
+
+Source: US Department of Labor via FRED (ICSA, CCSA), seasonally adjusted; continuing claims to the week of 28 November.
+
+3.0 Wages: The Quiet Squeeze
+AHE 3.0%
+CPI 3.7%
+
+Pay lags prices
+
+Average hourly earnings rose 0.2% in November to $38.10, and 3.0% from a year earlier, the least
+since 2021; production and non-supervisory workers saw 3.4%. Before the war with Iran pushed
+energy prices up from March, pay was rising about 1.2 points faster than prices. Since April it has risen
+more slowly in every month for which both figures exist, and in November the gap was −0.8 points.
+Workers are absorbing the energy shock rather than passing it on, and that matters for the Fed. A wageprice spiral needs wages to chase prices; at 3.0% they are running near the 3-3.5% that is usually
+judged consistent with 2% inflation and productivity growth of 1-1.5%. On this evidence the labour
+market is not the source of today’s inflation, which the companion report (Andra Markets 2026-219)
+traces to energy, food and shelter.
+
+real pay
+−0.8% y/y
+
+Exhibit 6. Average hourly earnings and consumer prices, January 2021 to November 2026 (% y/y), and the real-wage
+gap (lower panel, points)
+Hourly earnings
+
+CPI
+
+8.0%
+6.0%
+4.0%
+
+3.7%
+3.0%
+
+2.0%
+
+gap negative
+since April
+
+Wages minus CPI (points)
+
+2
+0
+−2
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: BLS via FRED (CES0500000003, CPIAUCSL). October 2025 CPI was not collected during the shutdown, so neither October
+2025 nor October 2026 has a year-on-year figure. Andra Markets arithmetic.
+
+4.0 Revisions and the Benchmark
+Sep + Oct
+revised −78k
+
+The number will change
+
+Any single payroll number deserves caution this year. The first estimate is based on a sample whose
+response rate has fallen, and the two revisions that follow have been mostly downward: September and
+October lost 78,000 together in the November report. September now shows a gain of just 3,000. The
+bigger revision comes with the January report in early February, when BLS re-bases payrolls on
+unemployment-insurance tax records for March 2026. In our view the risk is again downward, because
+the model BLS uses to estimate jobs at new and closing businesses tends to overstate hiring when the
+economy slows. A downward benchmark would not change the picture of a tight market, since
+unemployment comes from the household survey; it would lower the trend in payrolls further and
+strengthen the case that labour supply, not demand, is doing the work.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEWER JOBS, FEWER WORKERS
+
+4 OF 6
+
+3 negative
+months in 2026
+
+Exhibit 7. Monthly change in nonfarm payrolls, December 2025 to November 2026, as now published (thousands)
++214k
+
+200k
+
++160k
+
+12-month avg
++63k
+
++186k
++148k
+
+100k
+
++144k
++63k
++31k
+
+0k
+
++3k
+−6k
+
+−10k
+
+−17k
+
+−100k
+−200k
+
+−156k
+
+Dec 25
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Source: BLS Current Employment Statistics via FRED (PAYEMS), seasonally adjusted; October and November 2026 remain subject to
+revision. Andra Markets arithmetic.
+
+Exhibit D. Three readings of the December employment report on 8 January
+
+Scenario
+
+Payrolls
+
+Unemployment What the Fed would likely do
+
+Two-year yield
+
+Soft
+
+below −50k
+
+4.2% or more pause in January; debate a peak
+
+falls toward 4.5%
+
+Middle (our base case)
+
+0 to +100k
+
+Firm
+
+above +100k
+
+4.0-4.1% decision rests on December CPI
+below 4.0% third hike on 27 January
+
+little changed
+rises toward 5%
+
+Source: Andra Markets scenarios. Thresholds, reactions and yield levels are the desk’s judgement, not forecasts from the Fed or the
+market.
+
+4.5 What It Means for the Fed
+SEP: 4.1% at
+end-2026;
+Nov 4.0%
+
+No reason to stop hiking
+
+The Fed raised its target range to 4.00-4.25% on 9 December, its second hike of the cycle, by 12 votes
+to none (Andra Markets 2026-154). Its projections put unemployment at 4.1% at the end of 2026 and
+4.2% in 2027, and the November rate is already below that. Chair Warsh’s case rested on inflation,
+with 52% of the 199 items in the PCE index rising faster than 3%, not on the labour market, and
+nothing in November’s report undermines it. A falling unemployment rate with openings rising says
+the market is not loose, even if hiring is weak. The risk to that reading is a turn in layoffs, which would
+show first in initial claims; at 193,000 there is no sign of one. A second negative print in January would
+test the committee, but a median dot of 4.6% for the end of 2027 implies further hikes. Investors agree:
+two- and ten-year yields fell 7 basis points on the day of the report, but the two-year, at 4.74% on 11
+December, still sits half a point above the top of the new range, which prices more tightening, not less.
+Exhibit B. The Fed’s December projections against the latest data
+
+Measure
+
+SEP, end-2026
+
+SEP, 2027
+
+Latest Read
+
+Unemployment rate
+
+4.1%
+
+4.2%
+
+4.0% (Nov) tighter than projected
+
+PCE inflation
+
+3.7%
+
+2.4%
+
+3.8% (Oct) on track
+
+Core PCE inflation
+
+3.3%
+
+2.7%
+
+3.3% (Oct) on track
+
+Real GDP growth
+
+2.9%
+
+—
+
+Federal funds rate
+
+4.00-4.25%
+
+4.6% (median)
+
+— no new data
+4.00-4.25% more hikes priced by the dots
+
+Source: Federal Reserve Summary of Economic Projections, 9 December 2026, as reported in Andra Markets 2026-154; BLS and BEA
+via FRED. PCE figures are year-on-year for October, the latest published. The read is the desk’s.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEWER JOBS, FEWER WORKERS
+
+5 OF 6
+
+dot for 2027:
+4.6%
+
+Exhibit C. The labour-market calendar into the January FOMC
+
+Date
+
+Release
+
+What to watch
+
+Thursdays
+
+Weekly jobless claims
+
+a sustained move above 225k would signal layoffs
+
+early January
+
+JOLTS, November (expected)
+
+openings above 7.5m; quits
+
+8 January
+
+Employment report, December
+
+a second negative print; participation
+
+13 January
+
+CPI, December
+
+real wages; energy relief
+
+26-27 January
+
+FOMC meeting
+
+a third hike, or a pause
+
+early February
+
+Employment report, January
+
+annual benchmark revision to payrolls
+
+Source: BLS 2027 release schedule (employment report and CPI); Federal Reserve (FOMC). The JOLTS and January-report dates follow
+the usual pattern and were not confirmed. Thresholds are the desk’s.
+
+reading: a low-hire, low-fire market that is short of workers, not of
+work. negative payrolls do not mean slack while unemployment falls; the
+Fed has room to hike again and the bond market knows it
+Methodology and Source Notes
+Method. This report is based on the BLS Employment Situation (establishment and household surveys), the Job Openings and Labor
+Turnover Survey and the Consumer Price Index, and on Department of Labor weekly claims, all seasonally adjusted and taken from
+FRED as published by 15 December 2026. Three-month and twelve-month averages and the real-wage gap are Andra Markets
+arithmetic. No household survey or CPI was collected for October 2025 during the federal shutdown, and the charts leave those
+months blank. Household-survey levels are affected by annual population controls, so we compare rates rather than levels across
+years. The consensus figure for November payrolls (CNBC) and the combined September-October revision (as reported in Andra
+Markets 2026-212) were not checked against the original releases; the statement that net immigration has slowed, the range of
+published breakeven estimates and the 3-3.5% wage norm are secondary; the breakeven pace, the direction of the benchmark revision
+and the scenarios in Exhibit D are the desk’s view. Fed projections are from Andra Markets 2026-154. Release dates for JOLTS and
+the January employment report are expected, not confirmed. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice. Data as of 15 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. US Bureau of Labor Statistics; US Department of Labor; Bureau of Economic Analysis; Federal Reserve Bank of
+St. Louis (FRED); Federal Reserve; Yahoo Finance; CNBC; Andra Markets 2026-154, 2026-212, 2026-213 and 2026-219.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEWER JOBS, FEWER WORKERS
+
+6 OF 6

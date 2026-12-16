@@ -1,0 +1,728 @@
+Andra Markets · Global Markets Research
+Credit · Private Credit
+
+Thematic Research
+Report No. 2026-180 · Friday, 11 December 2026
+
+Analysis · Private Credit, December 2026
+
+Gates and Marks: Private
+Credit Meets a Hiking Fed
+The listed end of private credit has had its worst year since the asset class went
+mainstream. The VanEck BDC fund is down 16.7% in 2026, a day after its lowest close in
+two years, Blue Owl’s shares have lost 40% and the big non-traded funds have spent the
+year rationing withdrawals. Fitch’s default rate for private borrowers hit a record 6.3% in
+the third quarter. This report reads the redemption queue, the loan books and the marks,
+and asks what two Fed hikes do to an asset class that lends at floating rates.
+Global Markets Research · Credit Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Business development companies and the managers that run them have been
+
+41% asked,
+5% allowed
+
+sold all year. The VanEck BDC Income ETF (BIZD) closed at 11.81 on 11 December, 16.7% lower in
+2026 and 34% below its February 2025 peak on price, and the listed lenders trade at 0.59 to 0.96 times
+their September book values. The trigger was a wave of withdrawal requests at non-traded funds in the
+first quarter, after AI coding tools hit the software companies that make up a large share of their loans;
+Blue Owl’s technology fund was asked to return 41% of its shares against a 5% cap. The queue has
+shortened but not cleared: Blackstone’s BCRED received $3.7 billion of requests for the fourth quarter
+and will pay about 55%. Defaults are rising mostly through amendments rather than bankruptcies, and
+the Fed’s hikes of September and December add to borrowers’ interest bills. Income is holding up; the
+marks and the exits are where the strain shows.
+BDC fund (BIZD), 2026
+
+Private credit default
+
+BCRED Q4 requests
+
+Blue Owl (OWL), 2026
+
+−16.7%
+
+rate
+
+$3.7bn
+
+−40.3%
+
+about 9% of shares; 55%
+paid
+
+BX −26.5%, KKR −29.3%
+
+11.81 on 11 Dec; 2026 high
+14.60
+
+6.3%
+Fitch, Q3 record; 6.2% in
+Oct
+
+two-year low:
+11.74 on 10 Dec
+
+BCRED pays
+$2.0bn of $3.7bn
+
+Exhibit 1. VanEck BDC Income ETF (BIZD) since January 2025, price and drawdown from peak (US$; %)
+BIZD US EQUITY (R1) 11.81
+
+peak 17.82, 19 Feb 2025
+
+18.00
+
+2026 high 14.60, 15 Jan
+
+new low on
+10 December
+
+16.00
+14.00
+12.00
+11.81
+0
+
+Drawdown from running peak (%)
+
+price only,
+no distributions
+
+−20
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO, daily, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 11 December 2026. Prices exclude distributions, which have run near 10% a year,
+so the total-return loss is smaller. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GATES AND MARKS
+
+1 OF 6
+
+1.0 The Year in Prices
+
+BXSL at a 2026
+closing low
+
+10 Dec: BX
+−5.5%
+APO −5.8%
+
+The lenders, then the managers
+
+Every large listed lender is lower this year. Ares Capital (ARCC), the biggest, has lost 8.8% to $18.45;
+Main Street (MAIN) 7.4%; Blackstone Secured Lending (BXSL) 17.0%, to $21.85, its lowest close of
+the year, on 11 December; Blue Owl Capital Corp (OBDC) 17.9%; and FS KKR (FSK) 26.9%. The
+index fund that holds them, BIZD, set a new low on 10 December at 11.74. Distributions soften the
+arithmetic, since these companies pay out most of their income, but the losses are far worse than in
+public credit: the iShares high-yield bond ETF (HYG) is down 5.6% on price and the S&P 500 is up
+3.2%. The gap is the market’s estimate of what private loan books are worth, and it has widened in two
+steps, in March and again since the Fed’s first hike in September.
+The managers have fared worse than the funds they run. Since the end of 2025 Blackstone (BX) has
+fallen 26.5%, Apollo (APO) 23.4%, KKR 29.3% and Ares Management (ARES) 19.7%; Blue Owl
+(OWL), the purest bet on private credit fundraising from wealthy individuals, has lost 40.3% to $8.92.
+Four of the five touched their 2026 lows on 12 March, at the height of the redemption scare, and Ares
+had recovered a third of its loss by the autumn. December has undone much of the rebound. On 10
+December, the day after the Fed’s second hike and the day Nscale paused its West Virginia data centre,
+BX fell 5.5%, APO 5.8%, KKR 5.3%, ARES 4.6% and OWL 4.4%. The managers are priced as if fee
+growth from retail private credit is over, not merely slower.
+
+HYG −5.6%
+S&P +3.2%
+
+lows on 12 March
+for BX, APO, KKR
+
+Exhibit 2. Alternative asset managers in 2026: Blackstone, Apollo, KKR, Ares and Blue Owl (31 December 2025 =
+100)
+Ares
+110
+
+the March
+redemption scare
+
+Apollo
+
+Blackstone
+
+KKR
+
+Blue Owl
+
+12 March lows
+
+100
+90
+
+OWL −40%
+
+80
+
+80
+
+74
+
+70
+60
+Jan 2026
+
+60
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026; Andra Markets arithmetic.
+
+1.5 The Redemption Queue
+≈ $500bn of
+SaaS exposure
+
+Software loans, AI code and a 5% gate
+
+The run started with the borrowers. Private credit funds lent heavily to software-as-a-service
+companies, whose recurring revenue made them look like ideal leveraged borrowers; the
+Congressional Research Service puts that exposure at about $500 billion at the end of 2025, in a US
+market of nearly $2 trillion. When automated coding tools began to threaten those companies’ revenue
+early this year, investors in non-traded funds asked for their money back. These funds, sold to wealthy
+individuals through private banks and brokers, promise quarterly liquidity but cap it, usually at 5% of
+net asset value. In the first round of 2026, every large fund in the CRS sample was asked for more than
+it was obliged to pay. Blue Owl’s technology fund received requests for 41% of its shares and its
+flagship credit fund for 22%; Blue Owl ended quarterly redemptions at its smaller Capital Corp II after
+a $1.4 billion asset sale.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GATES AND MARKS
+
+2 OF 6
+
+caps are 5% of
+NAV a quarter
+
+Exhibit 3. Withdrawal requests at non-traded private credit funds in early 2026 (% of shares; fund size in brackets)
+7.9%
+
+Blackstone BCRED ($82bn)
+
+9.3%
+
+HPS Corporate Lending ($26bn)
+Morgan Stanley North Haven ($7.6bn)
+
+10.9%
+
+Apollo Debt Solutions ($15.1bn)
+
+11.2%
+
+Ares Strategic Income ($10.7bn)
+
+11.6%
+
+every one
+above its cap
+
+a 5% cap for most
+
+14.0%
+
+Cliffwater Corporate Lending ($33bn)
+
+22.0%
+
+Blue Owl Credit Income ($36bn)
+
+41.0%
+
+Blue Owl Technology Income ($6.2bn)
+0.0%
+
+10.0%
+
+20.0%
+
+30.0%
+
+40.0%
+
+Source: Congressional Research Service, Insight IN12674 (updated 2 April 2026), Table 1, from media reports. The redemption cap is 5%
+of net asset value a quarter, except Cliffwater at 7%.
+
+2.0 The Queue Since March
+Q4: $3.7bn
+−13% on Q3
+
+Shorter, and still gated
+
+Blackstone’s letter to BCRED shareholders of 4 December, filed with its tender offer, is the best read
+on where the queue stands. Requests for the fourth quarter came to about $3.7 billion, roughly 9% of
+shares, 13% less than in the third quarter and 18% less than in the second. The fund will pay $2.0
+billion, about 55% of what was asked, which is more than its 5% obligation, funded from $3.2 billion
+of loan repayments in the third quarter, inflows of about $650 million in the fourth and more than $17
+billion of liquidity. Leverage is 0.8 times equity. At Blue Owl’s Credit Income Corp, holders asked for
+21.9% of shares in the first quarter and 18.8% in the second, when about 27% of each request was met;
+Blue Owl’s two largest non-traded funds received $4.2 billion of requests in the third quarter, against
+$5.4 billion in the first. The line is shorter each quarter, and each quarter it is still longer than the exit.
+
+9.2% distribution
+rate, Class I
+
+Exhibit A. The redemption queue at the largest non-traded credit funds in 2026
+
+Fund
+
+Quarter
+
+Requested
+
+Paid Note
+
+Blackstone BCRED
+
+Q1
+
+7.9% of shares
+
+n/a 5% cap; CRS sample
+
+Blackstone BCRED
+
+Q2
+
+≈ $4.5bn
+
+n/a derived from Q4 letter
+
+Blackstone BCRED
+
+Q3
+
+≈ $4.25bn
+
+n/a derived from Q4 letter
+
+Blackstone BCRED
+
+Q4
+
+≈ $3.7bn (≈ 9%)
+
+$2.0bn (55%) letter of 4 Dec
+
+Blue Owl Credit Income
+
+Q1
+
+21.9% of shares
+
+5% of shares pro rata
+
+Blue Owl Credit Income
+
+Q2
+
+18.8% of shares
+
+≈ 27% of each request pro rata
+
+Blue Owl, two largest funds
+
+Q3
+
+$4.2bn
+
+n/a Q1 $5.4bn, Q2 $4.7bn
+
+Sources: Blackstone Private Credit Fund, letter to shareholders of 4 December 2026 (SEC Schedule TO-I/A, exhibit (a)(1)(vii)); CRS
+IN12674; Blue Owl Credit Income Corp tender filings; press reports for the Blue Owl third-quarter total. Second and third-quarter
+BCRED figures are Andra Markets arithmetic from the percentages in the letter.
+
+2.5 The Loan Books
+
+49% deferrals
+or PIK changes
+
+Defaults by amendment
+
+Credit quality has worsened, but quietly. Fitch’s US private credit default rate reached a record 6.3% in
+the third quarter and was 6.2% in October, against 5.8% cited by the CRS in April. The composition
+matters more than the level: 49% of defaults were interest deferrals or amendments that switch cash
+interest to payment in kind (PIK), 38% were maturity extensions, 8% were missed payments that were
+not cured and only 5% were bankruptcies, so the bankruptcy-only rate is 0.4%. Lenders are choosing
+to wait rather than to take the keys. The stress sits with small companies: borrowers with less than $25
+million of EBITDA default at 10.7%, those with more than $100 million at 2.4%. That is the segment
+where the large non-traded funds are least exposed and the smaller listed BDCs most.
+The quarterly reports tell the same story company by company. Non-accrual loans, those no longer
+paying interest, rose at Ares Capital to 2.4% of the portfolio at cost from 1.8% at the end of 2025, and
+stand at 2.8% at BXSL and 2.9% at OBDC; FSK, the weakest of the large names, is at 6.4%, down
+from 7.1% in June. At fair value the figures are about half as large, because the loans are already
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GATES AND MARKS
+
+3 OF 6
+
+EBITDA < $25m:
+10.7% default
+FSK: 6.4%
+at cost
+
+OBDC PIK: 6.7%
+of income
+
+marked down. PIK income is meaningful but not rising everywhere: it was 6.7% of OBDC’s thirdquarter investment income and 5.9% at BCRED, against 7.8% a year earlier. Net asset values have
+slipped rather than collapsed, with ARCC at $19.31 a share from $19.94 at the end of 2025 and FSK at
+$18.28 from $20.89. The books say losses are manageable; the share prices say investors do not trust
+the books.
+Exhibit B. Credit quality and dividend cover at the largest BDCs, third quarter 2026
+
+Non-accrual,
+cost
+
+Non-accrual, fair Income vs dividend
+value (per share)
+
+NAV, 30
+Sep
+
+Price /
+NAV
+
+Ares Capital (ARCC)
+
+2.4%
+
+1.4% $0.46 core vs $0.48
+
+$19.31
+
+0.96x
+
+Blackstone Secured
+(BXSL)
+
+2.8%
+
+2.1% $0.68 vs $0.77
+
+$25.25
+
+0.87x
+
+Blue Owl Capital
+(OBDC)
+
+2.9%
+
+0.8% $0.34 vs $0.31 base
+
+$14.32
+
+0.71x
+
+FS KKR (FSK)
+
+6.4%
+
+3.4% $0.46 vs $0.44 + $0.20
+special
+
+$18.28
+
+0.59x
+
+Blackstone BCRED
+(non-traded)
+
+2.7%
+
+1.7% 9.2% distribution rate
+
+n/a
+
+n/a
+
+Lender
+
+Sources: company third-quarter 2026 earnings releases (ARCC 27 October, OBDC 4 November, FSK and BXSL November); BCRED
+letter of 4 December. Price/NAV uses the 11 December close and 30 September NAV; Andra Markets arithmetic.
+
+3.0 The Discount
+
+OBDC dividend
+$0.37 → $0.31
+
+1.0x = book
+
+Where the market marks the loans
+
+The gap between price and book is now the clearest signal in the sector. At 11 December closes, Ares
+Capital trades at 0.96 times its September net asset value, BXSL at 0.87, OBDC at 0.71 and FSK at
+0.59; in October we estimated an average near 0.80 (Andra Markets 2026-53). The discounts track
+dividend cover. OBDC cut its base dividend to $0.31 a quarter from $0.37 a year ago and now earns it;
+BXSL earned $0.68 against a $0.77 payout, 88% cover; Ares earned $0.46 of core income against
+$0.48. A BDC that pays more than it earns is returning capital, and the market charges for it.
+Consolidation is the other response: Ares Capital agreed to buy MidCap Financial (MFIC), with
+completion expected in the first half of 2027, a sign that the biggest lenders see the discounts at smaller
+rivals as an opportunity.
+
+Andra 2026-53:
+≈ 0.80x in Oct
+
+Exhibit 4. Price to net asset value at the large listed BDCs, 11 December 2026 (times)
+0.59x
+
+FS KKR (FSK)
+
+0.71x
+
+Blue Owl Capital (OBDC)
+
+0.87x
+
+Blackstone Secured (BXSL)
+
+41% below book
+
+0.96x
+
+Ares Capital (ARCC)
+0.00x
+
+0.20x
+
+0.40x
+
+0.60x
+
+0.80x
+
+1.00x
+
+Sources: Yahoo Finance closes of 11 December 2026; net asset value per share at 30 September 2026 from the companies’ third-quarter
+releases. Andra Markets arithmetic.
+
+3.5 The Fed
+4.00-4.25%
+since 10 Dec
+
+Floating rates cut both ways
+
+Private loans pay a floating rate, so each Fed hike lifts lenders’ income and borrowers’ bills at the same
+time. The Federal Reserve raised its target range in September and again on 9 December, to 4.004.25%, and its median projection points to two more increases in 2027 (Andra Markets 2026-154). For
+a BDC, 95% of whose loans float as at BCRED, that means more interest income on paper. For the
+borrower it means a higher interest bill against earnings that are growing more slowly; BCRED reports
+portfolio EBITDA up 11% and interest coverage of 2.3 times, comfortable on average but thin for the
+weaker third of any book. The rise in PIK amendments is the visible cost of higher rates: a borrower
+that cannot pay in cash pays in more debt, and the lender books income it has not received. The market
+reads the second effect as larger than the first, which is why BDCs have fallen since September while
+high-yield bonds have barely moved.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GATES AND MARKS
+
+4 OF 6
+
+coverage 2.3x
+at BCRED
+
+Exhibit 5. Listed private credit against public credit and equities in 2026: BIZD, HYG and the S&P 500 (31
+December 2025 = 100)
+S&P 500 INDEX (R1) 103
+
+HYG US EQUITY (R1) 94
+
+BIZD US EQUITY (R1) 83
+
+a 20-point gap
+to the S&P 500
+
+115
+110
+105
+
+103
+
+100
+95
+94
+90
+85
+
+Fed hikes on 16 Sep and 9 Dec
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+83
+
+Oct 2026
+
+YAHOO, daily, 31DEC2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026, prices only; Andra Markets arithmetic.
+
+4.0 The AI Book
+> $200bn to
+AI-related firms
+
+The new loans, and the next test
+
+The managers’ answer to the software problem has been to lend to the AI build-out instead: data
+centres, power and the chips inside them, often through investment-grade private placements. Apollo
+says more than 80% of its $98 billion of third-quarter origination was investment grade, and one
+estimate based on BIS data puts private-credit loans to AI-related companies at more than $200 billion.
+That business is now meeting its own test. On 9 December Nscale paused its Monarch campus in West
+Virginia while it sought funding, despite a contract with Anthropic worth about $45 billion (Andra
+Markets 2026-155), and one report notes that no data-centre asset-backed deal has priced for six
+weeks. If the AI book needs a buyer as the software book did, the gates will be tested again. The
+exposure also reaches beyond the funds: the CRS notes that insurers hold about 8% of their assets in
+private credit and that bank lending to the funds is a channel for spillover into the wider system.
+
+5.0 What to Watch
+
+Tenders, marks and the January Fed
+
+Three things will decide whether 2027 is a repair year or a second leg down. The first is the firstquarter tender round: if BCRED and Blue Owl’s funds can pay most of what is asked, the gates stop
+being news. The second is the fourth-quarter marks in February, where a further rise in non-accruals at
+cost would confirm that amendments were only delaying losses. The third is the Fed, which meets on
+27 January with a third hike in play (Andra Markets 2026-154), and regional banks, which lend to the
+same funds, are already under pressure (Andra Markets 2026-171). A fourth test is the managers’ own
+fundraising: Blue Owl raised nearly $50 billion in the twelve months to September and Blackstone
+reports inflows of more than $270 billion, so a slowdown in institutional money would show the
+problem spreading beyond wealthy individuals.
+Exhibit C. Calendar for private credit, December 2026 to June 2027
+
+Date
+
+Event
+
+Why it matters
+
+13 January
+
+US CPI, December
+
+sets up the January Fed
+
+Mid-January
+
+Fitch private credit default rate, December
+
+record was 6.3% in Q3
+
+27 January
+
+FOMC decision
+
+a third hike would lift borrowers’ bills
+again
+
+Late Jan to Feb
+
+Q4 results: BX, APO, KKR, ARES, OWL and the
+BDCs
+
+flows, marks, non-accruals
+
+FebruaryMarch
+
+Q1 2027 tender offers at non-traded funds
+
+requests against the 5% caps
+
+First half 2027
+
+Ares Capital to complete MFIC purchase
+
+consolidation at a discount
+
+Sources: Federal Reserve and BLS calendars; Fitch; Ares Capital; usual reporting and tender timetables. Dates for company results are
+indicative.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Nscale: Monarch
+campus paused
+
+GATES AND MARKS
+
+5 OF 6
+
+Q1 tenders:
+Feb-Mar
+
+6.0 Our Reading
+
+the risk: a
+second queue
+
+Slow repair, not a crisis
+
+Private credit in 2026 has looked less like a credit crisis than a liquidity mismatch that was always
+there. Borrowers are paying, mostly; bankruptcies are rare; income covers most dividends. What failed
+was the promise of quarterly liquidity on loans that cannot be sold quickly, and the confidence that
+marks near par were the right price. The gates did their job, and that is exactly why investors are now
+pricing them in. With the Fed still tightening, we expect defaults by amendment to keep rising and
+discounts to persist for the weaker lenders, while the largest managers keep raising money from
+institutions and in investment-grade lending. We prefer the lenders trading near book with full dividend
+cover over the deep discounts, and we would treat a data-centre funding shock as the main risk to that
+view.
+
+reading: private credit is not breaking but it is repricing. the gates held;
+the marks and the managers’ fee growth are what investors no longer
+trust
+Methodology and Source Notes
+Method. This report is based on the Congressional Research Service Insight IN12674 (updated 2 April 2026), the Blackstone Private
+Credit Fund shareholder letter of 4 December 2026 filed with the SEC, the third-quarter 2026 earnings releases of Ares Capital, Blue
+Owl Capital Corp, Blackstone Secured Lending, FS KKR Capital and Blue Owl Capital Inc., Blue Owl Credit Income Corp tender
+filings, Fitch Ratings’ private credit default reports, and reporting by AAII and other outlets. Market data are Yahoo Finance daily
+closes, prices only. Price-to-NAV ratios compare 11 December prices with 30 September book values and will move when fourthquarter values are published. BCRED second and third-quarter request totals are derived from percentages in the fourth-quarter letter.
+Calculations marked Andra Markets arithmetic use rounded published figures. Data as of 11 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Congressional Research Service; Blackstone Private Credit Fund (SEC EDGAR); Ares Capital; Blue Owl Capital
+Corp; Blue Owl Credit Income Corp; Blackstone Secured Lending; FS KKR Capital; Blue Owl Capital Inc.; Fitch Ratings; Federal
+Reserve; Yahoo Finance; AAII; Andra Markets 2026-53, 2026-154, 2026-155 and 2026-171.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GATES AND MARKS
+
+6 OF 6
+
+watch: Q1
+tenders,
+FSK, OWL

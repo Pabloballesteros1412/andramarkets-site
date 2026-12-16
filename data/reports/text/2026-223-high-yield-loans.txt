@@ -1,0 +1,686 @@
+Andra Markets · Global Markets Research
+Credit · High Yield and Leveraged Loans
+
+Thematic Research
+Report No. 2026-223 · Tuesday, 15 December 2026
+
+Analysis · The Credit Desk
+
+Defaults by Another Name:
+High Yield and Leveraged
+Loans Into 2027
+The high-yield spread closed on Friday at its widest of the year, and the selling that began
+in the lowest-rated bonds has moved up to BB and single B. Defaults are rising, but mostly
+through exchanges, amendments and interest paid in kind rather than bankruptcy, which is
+why the default rates disagree. This report reads the spreads, the agencies’ counts, the loan
+market, the sectors at risk and where public junk meets private credit, and asks whether
+8.6% pays for what is coming.
+Global Markets Research · Credit Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The ICE BofA US High Yield spread closed at 380 basis points on Friday, its
+BB 230, B 421:
+2026 highs
+
+widest since April 2025 and 99 points wider than at the end of 2025, and the index yields 8.56%. Since
+our last report (Andra Markets 2026-159) the stress has climbed the ladder: CCC spreads are below
+their November peak, while BB and single-B closed at their 2026 highs. Defaults depend on who
+counts. Moody’s US speculative-grade rate was 5.2% in October; Fitch’s was 2.6% for bonds and 4.0%
+for loans, and it expects 3.0-3.5% and 5.5-6.0% in 2027. Most of the gap is distressed exchanges,
+which some measures count and others do not. Loans have returned 3.5% this year and bonds −0.3%,
+because a hiking Fed raises loan coupons, but the same hikes squeeze the borrowers. The spread still
+pays for expected losses; it does not pay for a recession.
+US HY spread, 11 Dec
+
+HY effective yield
+
+Moody’s US defaults
+
+Fitch loan defaults, 2027
+
+380bp
+
+8.56%
+
+5.2%
+
+5.5-6.0%
+
+2026 high; 281bp at end2025, low 260bp
+
+6.53% at end-2025;
+highest close since at least
+Dec 2023
+
+speculative grade, 12
+months to October
+
+forecast; 4.0% to endOctober
+
+Exhibit 1. US high-yield spreads by rating since January 2024: the index, BB and single B (bp), with CCC and lower
+(bp)
+SINGLE B (R1) 421
+
+HY INDEX (R1) 380
+
+BB (R1) 230
+
+BB and B at 2026 highs
+
+HY low 260bp,
+28 Aug 2026
+
+380bp, widest
+since Apr 2025
+
+Moody’s US 5.2%
+Fitch HY 2.6%
+loans 4.0%
+
+Apr 2025:
+HY 461bp
+
+500
+421
+400
+380
+
+300
+230
+
+200
+
+CCC peak
+1,417bp,
+25-26 Nov
+
+CCC & lower OAS (bp)
+1000
+
+0
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+FRED / ICE BOFA, DAILY, 02JAN2024-11DEC2026
+
+Andra Markets
+
+Source: ICE BofA US High Yield, BB, single-B and CCC & Lower indices, option-adjusted spreads, via FRED (BAMLH0A0HYM2,
+BAMLH0A1HYBB, BAMLH0A2HYB, BAMLH0A3HYC), daily, 2 January 2024 to 11 December 2026. ICE data used with permission via
+FRED.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIGH YIELD AND LOANS INTO 2027
+
+1 OF 6
+
+1.0 The Spread
+HY +99bp
+in 2026; +120bp
+from the low
+
+yield 8.56%:
+above Apr 2025’s
+8.51%
+
+From CCC up the ladder
+
+High yield had a calm first eight months. The index spread touched its low of 260 basis points on 28
+August, below the 281 of the end of 2025, before the bond sell-off of the autumn and the Fed’s first
+hike in September turned it. By 25 November it was at 377 and the CCC & Lower index, the bonds
+closest to default, at a peak of 1,417. That was the selling we described on 11 December (Andra
+Markets 2026-159), concentrated in the weakest credits and in AI borrowers. What has changed since
+is the breadth. In the six sessions to Friday, after a rally into 3 December, the BB spread widened by 26
+points to 230 and single B by 40 to 421, both 2026 highs, while CCC, at 1,380, stayed below its peak.
+When the better-rated half of the market widens faster than the worst, the market is pricing an
+economy, not a handful of companies. The index, at 380, is the widest since 30 April 2025 and still 81
+points short of the tariff shock of April 2025.
+
+since 3 Dec:
+BB +26, B +40
+CCC +30
+
+The yield tells the same story more loudly. At 8.56% the index yields two points more than at the end
+of 2025 and more than at any close since at least December 2023, the start of the FRED history we
+hold, above the 8.51% of 7 April 2025. The ten-year Treasury fell from 5.08% on 3 December to
+4.88% on Friday, through the Fed’s hike, and the high-yield yield rose from 8.42% to 8.56%
+regardless: in junk, the spread now does all the work. Goldman Sachs has raised its end-2027 spread
+forecast to 410 basis points, and our watch line of 400 (2026-159) is 20 points away.
+Exhibit 2. Five default rates for US speculative-grade borrowers (trailing 12 months, %)
+7.0
+
+same market,
+a threefold
+spread of counts
+
+6.2
+
+6.0
+5.2
+
+5.0
+4.0
+
+4.0
+3.0
+
+2.6
+
+3.0
+
+2.0
+1.0
+0.0
+
+Fitch HY
+bonds, Oct
+
+LSTA loans
+incl. LMEs, Sep
+
+Fitch
+loans, Oct
+
+Moody’s US
+spec-grade, Oct
+
+Fitch private
+credit, Oct
+
+Sources: Moody’s, as reported by First Trust Advisors (24 November 2026); Fitch Ratings 2027 default outlook, as reported (6 December
+2026); Morningstar LSTA index rate including out-of-court restructurings, from Oxford Lane Capital’s semi-annual report (SEC Form NCSRS, 30 September 2026); Fitch US Private Credit Default Rate, as reported by ABF Journal (18 November 2026).
+
+1.5 The Defaults
+Moody’s: US
+5.2% → 4.8%
+by December
+
+Exchanges, not bankruptcies
+
+The agencies agree that defaults are elevated and disagree by a factor of two on how elevated.
+Moody’s, which counts issuers of bonds and loans and includes distressed exchanges, had the US
+speculative-grade rate at 5.2% in October and the global rate at 4.3%, close to the long-run average of
+4.2%; its baseline sees the US rate easing to 4.8% by December. Fitch, which measures bonds and
+loans separately and by volume, had 2.6% for US high-yield bonds and 4.0% for leveraged loans in the
+twelve months to October. The difference is mostly in what is counted. A distressed exchange, in which
+lenders accept less than they were promised to avoid a bankruptcy, is a default to Moody’s and to the
+loan holders who took the loss, and they are most common among loan borrowers. Fitch expects
+‘liability-management transactions, consensual restructurings and distressed debt exchanges to remain
+prevalent in 2027’, and its list of loans of top market concern grew to 8.3% of the market at the end of
+October from 6.2% at the end of 2025.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIGH YIELD AND LOANS INTO 2027
+
+2 OF 6
+
+Fitch list:
+8.3% of loans
+vs 6.2%
+
+Exhibit A. What each default rate counts
+
+Measure
+
+Latest Counts
+
+Includes exchanges and LMEs
+
+Moody’s US speculative grade
+
+5.2% (Oct) issuers, bonds and loans
+
+yes
+
+Moody’s global speculative
+grade
+
+4.3% (Oct) issuers, bonds and loans
+
+yes
+
+Fitch US high-yield bonds
+
+2.6% (Oct) volume of bonds
+
+distressed exchanges only
+
+Fitch US leveraged loans
+
+4.0% (Oct) volume of loans
+
+distressed exchanges only
+
+Morningstar LSTA loan index
+
+2.97% loans in the index
+(Sep)
+
+yes, out-of-court and sub-par
+buybacks
+
+Fitch US private credit (PCDR)
+
+6.2% (Oct) issuers with private
+ratings
+
+yes, incl. PIK and deferrals
+
+Sources: as Exhibit 2. Definitions are summarised from the agencies’ published methodologies and the reports cited; Moody’s and Fitch
+figures were taken from press summaries and not checked against the agencies’ own releases.
+
+2.0 The Loans
+loans +3.5%
+bonds −0.3%
+
+Floating rate, both ways
+
+Leveraged loans have been the better place to hold junk this year, and the reason is the Fed. Loans pay
+a floating coupon over SOFR, so each hike raises their income while it lowers the price of fixed-rate
+bonds. The Invesco Senior Loan fund (BKLN) has returned 3.5% in 2026 with distributions and the
+SPDR Blackstone loan fund 3.3%, against −0.3% for the iShares high-yield bond fund (HYG) and
+−0.4% for SPDR’s (JNK). It was not so in the spring. Loans fell first, when automated coding tools hit
+the software companies that are among the largest loan borrowers: the Morningstar LSTA index lost
+0.55% in the first quarter, its weakest start since 2020, and loans trailed bonds by 3.4 points at the end
+of February. They have led since the Fed began to hike in September, by 3.8 points now.
+
+Feb-Mar:
+software loans
+sold first
+
+Exhibit 3. Loans against high-yield bonds in 2026: BKLN and HYG total return (31 December 2025 = 100) and the
+gap (points)
+Loans (BKLN)
+
+High-yield bonds (HYG)
+104
+
+103
+
+Fed hikes:
+Sep and 9 Dec
+
+102
+101
+100
+
+loans behind
+by 3.4 pts,
+27 Feb
+
+100
+
+99
+98
+97
+4
+
+Loans minus bonds (points)
+
+2
+0
+−2
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance adjusted closes (distributions reinvested), 31 December 2025 to 14 December 2026, for the Invesco Senior Loan
+ETF (BKLN) and the iShares iBoxx $ High Yield Corporate Bond ETF (HYG). Lower panel: BKLN minus HYG. Andra Markets
+arithmetic.
+
+Q1 issuance
+$241bn, −32%
+
+The coupon that pays the lender is a cost to the borrower. A single-B company with a loan at SOFR
+plus 3.5% is paying about 7.5% after two hikes, and the lowest-rated borrowers were already
+struggling to cover interest. The repricing wave of 2025, when borrowers cut their loan margins
+because loans traded above par, did not return: institutional loan issuance was $241 billion in the first
+quarter, about 32% behind 2025, with the shortfall in refinancing and repricing, and the LSTA index
+was still at 95.32 cents at the end of September, too low for anyone to reprice. Repricing needs loans
+above par; at 95, the window is shut. The buyers are still there: collateralised loan obligations, the
+largest holders of US loans, issued $79 billion of new deals in the six months to September and reset or
+refinanced about $180 billion, and PitchBook describes November as the strongest month for new US
+CLOs in over a year.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIGH YIELD AND LOANS INTO 2027
+
+3 OF 6
+
+CLOs: $79bn new,
+$180bn reset
+(Apr-Sep)
+
+2.5 The Sectors
+each about
+a fifth of
+the vote
+
+Software, telecoms, consumers
+
+Investors know where they expect trouble. In Bloomberg’s Markets Pulse survey of 100 respondents in
+November, telecoms, consumer cyclicals, capital goods, software and water each drew about a fifth of
+the votes as the sectors set to do worst, and more than 90% expect the default rate of the lowest-rated
+borrowers to be higher at the end of 2027. Software is the sector the market has already marked: its
+loans led the spring sell-off and it is the largest exposure of private credit funds (Andra Markets 2026180). The AI borrowers are the newest: CoreWeave’s shares are down 44.8% this year, its 2031 notes
+traded at 74 cents in December and its default swaps above 1,289 basis points (2026-159). The defaults
+have come so far from old leveraged buyouts; the spreads are now pricing the new borrowers too.
+
+CoreWeave
+−44.8% in 2026
+
+Exhibit 4. Fitch private credit default rates by borrower size and sector, twelve months to October 2026 (%)
+
+EBITDA under $25m
+
+Industrial and manufacturing
+
+9.8%
+
+Retail
+
+9.7%
+
+5.9%
+
+EBITDA $26-50m
+
+2.4%
+
+EBITDA over $100m
+
+0.0%
+
+software 0.6%,
+but six techdriven
+defaults elsewhere
+
+8.7%
+
+Healthcare providers
+
+Technology software
+
+small firms:
+10.7%
+
+10.7%
+
+0.6%
+
+2.0%
+
+4.0%
+
+6.0%
+
+8.0%
+
+10.0%
+
+12.0%
+
+Source: Fitch Ratings US Private Credit Default Rate for October 2026, as reported by ABF Journal (18 November 2026). EBITDA
+cohorts and sectors as defined by Fitch.
+
+3.0 The Overlap
+PCDR 6.2%;
+6.3% record
+in September
+
+55%: ‘a few
+setbacks’;
+13%: a bubble
+
+Private credit, the same borrowers
+
+Private credit is the third market for the same borrowers, and it is where defaults are highest. Fitch’s
+US private credit default rate was 6.2% in the twelve months to October, after a record 6.3% in
+September, with 90 companies in default; it has been at or above 6% since April. Almost half of the
+default events, 49%, were interest deferrals or payment in kind instead of cash, and 38% were maturity
+extensions under stress; counting only bankruptcies, liquidations and restructurings, the rate would be
+0.4%. Private credit defaults by postponing, which keeps losses off the books and money in the loans,
+and it explains why marks rather than defaults drove the listed lenders down: the VanEck BDC fund
+(BIZD) closed at 11.92 on Monday, 15.9% lower this year on price and 7.8% with distributions, near
+the two-year low of 11.74 of 10 December (2026-180). The smallest borrowers, with less than $25
+million of EBITDA, default at 10.7%, four times the rate of those above $100 million.
+The overlap runs through the investors too. Insurers and CLOs own high-yield bonds, syndicated loans
+and private loans at once, and wealthy individuals have been asking for their money back from nontraded private credit funds all year. In the Markets Pulse survey 55% expect private credit to
+‘experience a few setbacks’ and 13% call it a bubble. A forced seller in one market sells what it can in
+the others, which is one reason the selling has spread from CCC bonds into BB. The queue at those
+funds is shorter than in the spring but still longer than the exit: Blackstone’s BCRED received about
+$3.7 billion of requests for the fourth quarter and will pay about 55% of them, and Blue Owl’s shares
+are down about 40% this year (2026-180). Every quarter of gated withdrawals is a quarter in which
+private lenders extend rather than refinance, and extensions under stress are already 38% of Fitch’s
+private credit defaults.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIGH YIELD AND LOANS INTO 2027
+
+4 OF 6
+
+PIK and
+deferrals: 49%
+of events
+
+Exhibit B. Forecasts for 2027
+
+Source
+
+Date
+
+Forecast
+
+Fitch, US leveraged loans
+
+6 Dec
+
+default rate 5.5-6.0% (4.0% to Oct)
+
+Fitch, US high-yield bonds
+
+6 Dec
+
+default rate 3.0-3.5% (2.6% to Oct)
+
+Fitch, Europe loans and high yield
+
+6 Dec
+
+4.5-5.0% and 3.5-4.0% (4.1% and 2.7%)
+
+Moody’s, US speculative grade
+
+Nov
+
+4.8% by December 2026 (5.2% in Oct)
+
+Goldman Sachs, US HY spread
+
+Dec
+
+410bp at end-2027 (from 316bp)
+
+Markets Pulse survey, median
+
+6-16 Nov
+
+US HY 500bp by mid-2027 (327bp then)
+
+Markets Pulse survey
+
+6-16 Nov
+
+>90% see CCC default rates higher at end-2027
+
+Sources: Fitch Ratings, as reported by Wisevoter (6 December 2026); Moody’s, as reported by First Trust Advisors (24 November 2026);
+Goldman Sachs as cited in Andra Markets 2026-159; Bloomberg Markets Pulse survey, as reported by The Star (3 December 2026).
+Survey spread levels are on Bloomberg’s index.
+
+4.0 What the Spread Pays For
+3.25% × 60%
+≈ 2.0 pts
+
+1,190bp,
+27 Nov
+
+Losses, yes; a recession, no
+
+The arithmetic of a junk spread is default rate times loss. If Fitch is right and 3.0-3.5% of high-yield
+bonds default in 2027, and holders recover 40 cents, a round figure for unsecured bonds that we
+assume rather than observe, the expected loss is about 2 percentage points, against a spread of 3.8. The
+1.8 points left over is the pay for bearing the risk, thin but positive. In a recession year default rates
+have reached 10% or more; then the same spread would not cover the losses. At 380 the market is
+priced for a bad credit year, not a bad economy. The structure says the same: CCC bonds pay 1,150
+points more than BB, up from 716 at the end of 2025 and near November’s widest gap, so the risk is
+concentrated and priced where defaults will come from. Loans fit the same frame with different
+numbers: Fitch’s 5.5-6.0% forecast default rate is higher, but first-lien loans recover more; at an
+assumed 60 cents the expected loss is a little over 2 points a year, against the 3-4 points over SOFR
+that a typical single-B loan pays: a thinner cushion than in bonds.
+
+CCC: 1,150bp
+over BB
+
+Exhibit 5. The extra spread on CCC & lower over BB since January 2024 (bp)
+CCC & lower minus BB (bp)
+1300
+1200
+
+1150
+
+1100
+1000
+
+716bp at
+end-2025
+
+900
+800
+700
+600
+500
+400
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: ICE BofA US High Yield CCC & Lower and BB indices, option-adjusted spreads, via FRED (BAMLH0A3HYC minus
+BAMLH0A1HYBB), daily, 2 January 2024 to 11 December 2026. Andra Markets arithmetic.
+
+5.0 What to Watch
+
+400bp and the November counts
+
+Three things over the next six weeks. The November default reports from Moody’s and Fitch, due in
+the second half of December, will show whether Moody’s easing to 4.8% is happening. The high-yield
+spread is 20 points from 400, a level it last held in April 2025. And the Fed’s meeting of 27-28 January
+decides whether loan coupons rise again. A third hike would help loan holders for a quarter and hurt
+loan borrowers for a year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIGH YIELD AND LOANS INTO 2027
+
+5 OF 6
+
+watch: HY
+above 400bp
+
+Exhibit C. The calendar for high yield and loans
+
+Date
+
+Event
+
+Why it matters
+
+Mid-late Dec
+
+Moody’s and Fitch November default reports
+
+is the US rate easing toward 4.8%?
+
+Mid-Dec
+
+Fitch private credit rate for November
+
+PIK and deferrals, after 6.2% in October
+
+Early Jan
+
+LSTA and CLO December data
+
+the year’s loan default and issuance totals
+
+Jan 2027
+
+Loan maturities and amend-and-extend deals
+
+where 2027’s LMEs will come from
+
+27-28 Jan
+
+FOMC
+
+a third hike raises loan coupons again
+
+Feb
+
+Q4 results of the BDCs
+
+non-accruals and marks in private credit
+
+Sources: agency and index publication patterns from past months; Federal Reserve 2027 meeting calendar. Dates other than the FOMC
+are indicative.
+
+6.0 Our Reading
+prefer BB
+bonds
+
+Up in quality, keep some loans
+
+High yield is entering 2027 with its highest yield in three years and a default cycle that is real but slow,
+run through exchanges and payment in kind rather than courtrooms. We would own the BB end of the
+market, where an 8% index yield is not needed and a spread of 230 pays for little default risk, keep a
+share of loans while the Fed is hiking, and avoid CCC bonds and loans to small private borrowers,
+where the defaults are already arriving. The risk to that view is an economy that turns: the BB and
+single-B widening of the last week is the first sign the market has begun to price one.
+
+reading: a slow default cycle, run through exchanges. the 380bp spread
+covers expected losses, not a recession; own BB, keep some loans, avoid
+CCC and small private borrowers
+Methodology and Source Notes
+Method. Spreads and yields are ICE BofA US High Yield index option-adjusted spreads and effective yields, by rating, downloaded
+from FRED; FRED’s last value is for 11 December 2026, so the 14 December close is not included. Fund returns use Yahoo Finance
+adjusted closes to 14 December 2026. The Morningstar LSTA default rate, index prices and CLO volumes are from Oxford Lane
+Capital’s semi-annual report (Form N-CSRS) and the first-quarter loan issuance and index return from Sound Point Meridian Capital’s
+annual report (Form N-CSR), both on SEC EDGAR. Not checked against a primary source: Moody’s default rates and forecasts (First
+Trust Advisors’ summary); Fitch’s default rates, forecasts and Top Market Concern list (press summary of Fitch’s 2027 outlook);
+Fitch’s private credit default rate and its breakdown (ABF Journal); PitchBook’s description of November CLO issuance (report
+headline); the Markets Pulse survey (Bloomberg, via The Star); Goldman Sachs’ forecast and CoreWeave’s bond and swap levels
+(Andra Markets 2026-159). The 40% recovery and the coupon example are assumptions. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice. Data as of 15 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. ICE BofA indices via FRED; Yahoo Finance; Moody’s; Fitch Ratings; Morningstar LSTA; Oxford Lane Capital
+and Sound Point Meridian Capital (SEC EDGAR); PitchBook; First Trust Advisors; ABF Journal; Wisevoter; Bloomberg; The Star;
+Goldman Sachs; Andra Markets 2026-159 and 2026-180.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIGH YIELD AND LOANS INTO 2027
+
+6 OF 6
+
+avoid CCC
+and small
+private loans

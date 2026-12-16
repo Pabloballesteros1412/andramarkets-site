@@ -1,0 +1,529 @@
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+ASIA · AI AND MARKETS
+
+THEMATIC RESEARCH
+
+REPORT NO. 2026-147 · FRIDAY, 27 NOVEMBER 2026
+
+THEMATIC RESEARCH · EXPORT CONTROLS AND CHINA
+
+Cut Off and Propped Up: Washington
+Closes China’s Cloud Loophole as
+Beijing Rescues Its Chip Stocks
+Nvidia has told Dell and Supermicro to stop shipping AI servers to Malaysia, Singapore, Thailand and Indonesia,
+according to the Financial Times, after a US rule made those countries licence destinations on 19 November.
+On the same Friday, China’s cabinet named the “national team” as a market stabiliser for the first time, and
+Chinese chip stocks had their biggest one-day gain on record. This report explains the rule, what it puts at risk in
+Southeast Asia, what Beijing actually promised, and why the two stories are the same story.
+GLOBAL MARKETS RESEARCH · ASIA RESEARCH DESK
+
+PREPARED BY ANDRA MARKETS
+
+Coverage summary. The Financial Times reported on 26 November, citing three people familiar with the matter, that
+Nvidia had told manufacturing partners including Dell and Supermicro not to ship servers containing its chips to buyers in
+Malaysia, Singapore, Thailand and Indonesia. The trigger is a Commerce Department rule, in force since 19 November,
+that requires a US licence for advanced AI chips sent to those four countries and Brazil and that targets data centres
+renting compute to Chinese companies. Neither Nvidia, Dell, Supermicro nor the Commerce Department has confirmed
+the halt. Twenty-four hours later, Premier Li Qiang’s State Council pledged a bigger role for state-backed funds, and the
+CSI Semiconductor index rose 17.6%, its biggest gain on record, while the CSI 300 rose 4.17%, its best day since
+October 2024. Washington is cutting China off from rented American compute; Beijing is bidding up the companies meant
+to replace it. One policy closes a loophole; the other props up the substitute.
+CSI SEMICONDUCTOR
+
+CSI 300
+
+LICENCE COUNTRIES
+
+NVIDIA VIA SINGAPORE
+
++17.6%
+
++4.17%
+
+4 + Brazil
+
+$104bn
+
+record one-day gain
+
+still −13% in 2026
+
+since 19 Nov
+
+2025 revenue, +72%
+
+EXHIBIT 1. CHINA AND HONG KONG ON FRIDAY 27 NOVEMBER: ONE-DAY CHANGE (%)
+
++17.60%
+
+CSI Semiconductor
++6.00%
+
+Hang Seng Tech (intraday)
++4.17%
+
+CSI 300
+
++3.70%
+
+Shanghai Composite
+Hang Seng
+0%
+
++2.11%
+
+5%
+
+10%
+
+15%
+
+20%
+
+Sources: CNBC and Chip Dispatch citing Wind/LSEG (CSI Semiconductor 17.60%, CSI 300 4.17% to 4,063.06, Hang Seng 2.11%); Reuters (Shanghai Composite 3.7%,
+corrected; Hang Seng Tech 6% intraday).
+
+1.0 The Rule
+
+From shipping chips to renting them
+
+The Bureau of Industry and Security released the interim final rule “Addressing Remote Access to Advanced
+Semiconductors” on 16 November, and it took effect on publication in the Federal Register on 19 November, with public
+comments due by mid-January. It does two things. First, it requires a licence to export advanced chips to data centres
+anywhere in the world that supply more than 12 million aggregate TPP of computing power to companies headquartered
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CUT OFF AND PROPPED UP
+
+1 OF 6
+
+in China, Macau or other Country Group D:5 destinations, closing the route by which Chinese firms rented capacity they
+could not import. Second, it adds a destination licence requirement for advanced chips, and the servers that contain
+them, to or within Indonesia, Malaysia, Singapore, Thailand and Brazil, which BIS describes as presenting a higher-thannormal risk of diversion. There is an exclusion for US-headquartered end users, provided the exporter files monthly
+reports. The rule also formally rescinds the Biden-era AI Diffusion Rule. The control is no longer at China’s border; it is at
+the data centre door, wherever that door is.
+Why these four countries is a matter of arithmetic. Chinese AI labs have for years reached Nvidia’s most powerful chips
+by renting them through cloud providers in Southeast Asia, and the Institute for Progress, cited by the Wall Street
+Journal, estimates that remote data centres of this kind supply about 24% of China’s AI computing power. On
+Wednesday BIS added seven businesses from Malaysia, Thailand and Singapore to its Entity List for diversion risk,
+including Megaspeed’s units in Singapore, Indonesia and Thailand, its Malaysian subsidiary Speedmatrix, MSFusion,
+Swiftdata and Apex Enterprise Solutions, an Alibaba subsidiary. Megaspeed is the company at the centre of the New
+York Times report on Chinese state money tied to the circle around Alice Huang (Andra Markets 2026-136). YTL Power
+has called reports that Megaspeed operated Nvidia chips at its Johor site for Alibaba speculative and completely untrue.
+
+1.5 What Nvidia Did
+
+A halt reported, not announced
+
+What is known about the halt comes from reporting rather than statements. The FT says Dell and Supermicro told buyers
+in the four countries that Nvidia would not authorise delivery of their orders; the Wall Street Journal describes a pause for
+an unspecified period while Nvidia assesses whether regional partners meet US requirements. It is unclear whether the
+pause is temporary, and whether shipments to US-headquartered buyers, which the rule allows with monthly reporting,
+continue. The rule gives existing cloud providers 90 days to apply for a licence and show that their customers include no
+restricted entities, which takes the decision point to mid-February on our arithmetic. The scale of what is at stake for
+Nvidia is visible in its accounts: the company booked $104 billion of revenue through its Singapore subsidiary in 2025, up
+72% on the year, according to Engadget. Billing location is not the same as where chips end up, since Singapore is a
+regional invoicing hub, but the number shows how much of Nvidia’s business passes through the region now under
+licence. Nvidia is choosing to over-comply rather than be caught again, in the same week its chief executive was
+reinstated amid federal investigations (Andra Markets 2026-138).
+EXHIBIT 2. NVIDIA REVENUE BOOKED THROUGH ITS SINGAPORE SUBSIDIARY ($ BILLION)
+
+$104.0bn
+
+$120bn
+$100bn
+$80bn
+
+$60.5bn
+
+$60bn
+$40bn
+$20bn
+
+2024 (implied)
+
+2025
+
+$0bn
+
+Source: Engadget, citing Nvidia filings: $104 billion in 2025, up 72%. 2024 is implied by Andra Markets arithmetic ($104bn / 1.72 ≈ $60.5bn). Billing location, not necessarily final
+destination.
+
+2.0 Southeast Asia’s Bill
+
+Data centres, loans and a secondary market
+
+The region built a data-centre industry partly on Chinese demand for chips China cannot import, and the money moved
+before Nvidia did. Malaysia approved RM123.5 billion of data-centre and cloud investment in the first nine months of
+2026, 35.2% of all approved investment, according to the Malaysian Investment Development Authority, and about
+RM385.7 billion since 2021, concentrated in Johor and the Klang Valley. Bloomberg reported on 18 November that
+bankers at five lenders had frozen a $480 million loan Aolani was arranging to buy Nvidia GPUs for a Malaysian data
+centre serving ByteDance; two ByteDance-linked Malaysian loans worth $968 million in total have stalled. YTL Power’s
+Johor build-out with Nvidia, the country’s flagship, is backed by a reported RM10 billion. Asia Times reports that
+ByteDance-backed DayOne Data Centers has shelved its US listing plans and that a BlackRock consortium is weighing a
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CUT OFF AND PROPPED UP
+
+2 OF 6
+
+lower bid for regional assets. Hong Leong Investment Bank says Malaysian sentiment remains pressured by the curbs,
+foreign outflows and US tech volatility. A data centre whose anchor tenant is Chinese is now an asset without a buyer
+until a licence says otherwise.
+EXHIBIT 3. SOUTHEAST ASIAN AI FINANCING CAUGHT BY THE RULE ($ MILLION)
+
+$968m
+
+ByteDance-linked loans stalled
+Aolani GPU loan frozen
+
+$480m
+$2,360m
+
+YTL-Nvidia Johor build-out
+$0m
+
+$500m
+
+$1,000m
+
+$1,500m
+
+$2,000m
+
+$2,500m
+
+Sources: Bloomberg via Business Model Analyst (Aolani $480m; ByteDance-linked loans $968m); YTL-Nvidia Johor build-out reported at RM10bn (≈ $2.36bn), not reported as
+frozen.
+
+The chips are looking for new homes. Dealers have listed an unusually large number of Nvidia GPUs for sale since the
+rule, including thousands of B300s originally meant for data centres with Chinese customers, and Liquid Compute’s chief
+executive said a “staggering number” of neoclouds had asked to remarket B300 capacity pledged to offtakers with
+Chinese ties. Its B300 rental index fell from $7.72 per GPU-hour at the end of October to $7.19 on 24 November, a 6.9%
+decline (Andra Markets arithmetic). That is modest, and it is the right signal to watch: if displaced capacity floods the
+market, rental prices for the newest chips fall and the economics of every neocloud that borrowed to buy them weaken,
+which is the credit channel already visible in CoreWeave’s bonds (Andra Markets 2026-145).
+EXHIBIT 4. RENTAL PRICE OF NVIDIA B300 CAPACITY ($ PER GPU-HOUR)
+
+$7.72
+
+$7.19
+
+End-October
+
+24 November
+
+$9
+$8
+$7
+$6
+$5
+$4
+$3
+$2
+$1
+$0
+
+Source: Liquid Compute B300 index as reported by The Next Web via Archyde. Change is Andra Markets arithmetic.
+
+3.0 Beijing’s Friday
+
+The first State Council mention of the national team
+
+In Beijing, Friday’s message was unusually direct. An executive meeting of the State Council chaired by Premier Li Qiang
+said capital markets were crucial to the broader economy, called for strengthening the stabilising role of the “national
+team” of state-backed investors, and said Central Huijin, the domestic arm of sovereign fund China Investment Corp,
+should enhance its role as a quasi-stabilisation fund to ensure ample liquidity. Xinhua said it was the first time the term
+had appeared in a State Council executive meeting release and that Central Huijin has plenty of firepower at its disposal.
+The meeting also urged listed companies to raise dividends and buybacks, called for policies to bring long-term funds
+into equities, and promised to guard against listings by “pseudo-tech” companies. Lotus Asset Management’s Hong Hao
+said the message effectively institutionalised Central Huijin’s role as a state stabilisation fund. The timing mattered: on
+Thursday the CSI 300 had fallen to its lowest level since the US-China tariff war escalated in the spring of 2025, and the
+market had been at 16-month lows. No yuan amount was announced; the pledge was of willingness, not of size.
+
+3.5 The Rally in Numbers
+
+Chips first, platforms last
+
+The market read the pledge as a chip trade. The CSI 300 closed up 4.17% at 4,063.06 and the Shanghai Composite
+3.7%, both the biggest gains since October 2024, when Beijing launched its last large stimulus package. The CSI
+Semiconductor index of 40 chip stocks rose 17.6% to 6,685.06, beating the previous record of nearly 17% in late 2024.
+Hua Hong Semiconductor, equipment makers AMEC, Piotech and Hwatsing and designer VeriSilicon all closed at the
+20% daily limit in Shanghai; Cambricon rose 18.68%, Hygon 18.05% and SMIC 15.38%, with SMIC up 16.39% in Hong
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CUT OFF AND PROPPED UP
+
+3 OF 6
+
+Kong. Accounts of the STAR 50 board range from 12% intraday to about 15% at the close, so we leave it out of our
+charts. The platform companies that rent compute abroad rose far less: Alibaba gained 5%, JD.com 3.6% and Baidu 3%
+in Hong Kong. The yuan firmed to a three-week high and is near its strongest level in four years. Everbright’s Kenny Ng
+called the meeting a shot in the arm but said US-China relations, tariffs and chip supply would decide the trend.
+EXHIBIT 5. FRIDAY’S LEADERS: SELECTED CHINESE CHIP STOCKS AND ALIBABA (ONE-DAY CHANGE, %)
++20.69%
+
+Hua Hong (Hong Kong)
+
++20.00%
+
+Hua Hong (Shanghai)
+
++18.68%
+
+Cambricon
+
++18.05%
+
+Hygon
+
++16.39%
+
+SMIC (Hong Kong)
+Montage
+
++15.69%
+
+SMIC (Shanghai)
+
++15.38%
++5.00%
+
+Alibaba (Hong Kong)
+0%
+
+5%
+
+10%
+
+15%
+
+20%
+
+25%
+
+Sources: Chip Dispatch and MLQ citing exchange data; Alibaba via Gotrade citing CNBC. A-share daily limit is 20% for STAR and ChiNext stocks.
+
+4.0 Why It Is One Story
+
+Substitution, priced in a day
+
+Read together, the two Fridays show the logic of the chip war. Every tightening of US controls on Nvidia hardware raises
+the strategic value of China’s own chipmakers, because Chinese AI firms that lose rented access to Nvidia capacity in
+Johor or Singapore must turn to domestic accelerators and domestic foundries. Cambricon, Hygon and SMIC are the
+companies that capture that demand, and they led Friday’s rally; Alibaba, a buyer of compute with a subsidiary now on
+the Entity List, lagged. The state’s pledge explains the timing of the rally, but the composition reflects the rule. There is
+also a hard limit to substitution. SMIC cannot buy the most advanced lithography tools, and on the day the US rule took
+effect TSMC and Samsung reportedly paused some shipments to Chinese customers while licences were sought, though
+neither confirmed it. A record day for Chinese chip shares measures expected demand, not proven supply. For investors
+outside China, the same logic cuts the other way: Nvidia’s China-linked revenue, direct and indirect, is shrinking by
+regulation rather than by competition.
+
+4.5 Markets: What Each Side Prices
+
+An AI rebound with a geography problem
+
+Global markets took the Chinese rally as relief. US futures rose sharply before the shortened Black Friday session, with
+Nvidia up 4-5% before the open at about $156.60 and Micron up about 6%; Nvidia has fallen 27% in November and
+trades at roughly nine times next year’s expected earnings after the sell-off, according to Invezz. Before Friday the S&P
+500 was up 3.9% on the week and 4.9% for the year, while the CSI 300, even after Friday, is down about 13% in 2026,
+on course for its worst year since 2022. The two markets are pricing different things: in New York, whether Nvidia’s
+governance, credit rating and legal cases stabilise; in Shanghai, whether the state will put a floor under prices. The
+Southeast Asian halt sits between them as a direct cost to Nvidia’s top line, a stranded-asset problem for regional
+lenders, and an opportunity for Chinese suppliers. S&P has Nvidia’s rating on watch negative over governance and keyperson risk, and Moody’s has reportedly moved its outlook to stable from positive.
+EXHIBIT 6. NVIDIA THIS WEEK ($ PER SHARE)
+
+$165.05
+
+$155.38
+
+$149.30
+
+$156.60
+
+Tue 24
+
+Wed 25
+
+Fri 27 pre-mkt
+
+$125.53
+
+Fri 20 Nov
+
+Mon 23
+
+$180
+$160
+$140
+$120
+$100
+$80
+$60
+$40
+$20
+$0
+
+Sources: closes via CNBC and Longbridge; Friday 20 November implied from Monday’s +31.48%; Friday 27 November premarket via PremarketDaily (4:11 a.m. ET), not a
+close.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CUT OFF AND PROPPED UP
+
+4 OF 6
+
+EXHIBIT 7. YEAR-TO-DATE PERFORMANCE: US INDEXES AGAINST CHINA’S CSI 300 (%)
+
++10%
++4.93%
+
++4.41%
+
++5%
++1.51%
+
++0%
+
+-5%
+
+-10%
+-13.00%
+
+S&P 500
+
+Dow
+
+Nasdaq
+
+CSI 300
+
+-15%
+
+Sources: US indexes through 25 November via BigGo Finance; CSI 300 for 2026 including Friday’s gain via Time News citing Moneycontrol (approximate).
+
+5.0 What to Watch
+
+Licences, hearings and a truce
+
+The calendar is dense. Nvidia’s chief executive is due before House committees on 1-2 December, where Megaspeed
+and the Southeast Asian channel are likely to come up. BIS takes comments on the rule until mid-January, and the 90day licence window for existing cloud providers runs to about 17 February on our arithmetic; the first licences granted or
+refused will show whether the halt is a pause or a policy. The US-China truce on tariffs expires on 10 January, two weeks
+before hearings on the new Section 301 duties, which propose up to 20% on Chinese goods (Andra Markets 2026-144).
+In China, the test is whether Central Huijin’s buying appears in ETF flows next week and whether a specific amount
+follows the words.
+
+6.0 Our Reading
+
+A wall and a floor
+
+This week Washington built a wall around rented American compute and Beijing promised a floor under its stock market,
+and Chinese chipmakers stand where the two meet. The US rule is the more durable of the two: it is in force, it covers
+five countries and any the Commerce Secretary adds, and Nvidia appears to be enforcing it more strictly than the text
+requires. Its costs are already visible in frozen loans, a secondary market in B300s and a sell-off in Malaysian datacentre stocks, although the size of Nvidia’s exposure is unclear because Singapore billing overstates what is used there.
+Beijing’s pledge is real but unquantified; its last comparable signal, in October 2024, produced a sharp rally that did not
+hold. A record day for Chinese chip shares says investors expect substitution; it does not show that China can make
+enough advanced chips to deliver it. This is analysis, not investment advice.
+EXHIBIT A. THE RULE AT A GLANCE
+ELEMENT
+
+WHAT IT DOES
+
+Title
+
+“Addressing Remote Access to Advanced Semiconductors” (interim final rule)
+
+Dates
+
+Released 16 Nov; effective 19 Nov 2026; comments to mid-January 2027
+
+Remote-access control
+
+Licence for advanced chips to data centres supplying >12m aggregate TPP to China/D:5-headquartered firms
+
+New destinations
+
+Indonesia, Malaysia, Singapore, Thailand, Brazil (more may be designated)
+
+Exclusion
+
+US-headquartered end users, with monthly reports by the exporter
+
+Also
+
+Rescinds the 2025 AI Diffusion Rule; tightens foundry and packaging controls
+
+Entity List (25 Nov)
+
+Seven Malaysian, Thai and Singaporean firms, incl. Megaspeed units and an Alibaba subsidiary
+
+Sources: Federal Register 91 FR 74970 via VLSI; Pillsbury, Akin Gump, Morrison Foerster, Gibson Dunn; Developing Telecoms.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CUT OFF AND PROPPED UP
+
+5 OF 6
+
+EXHIBIT B. CALENDAR
+DATE
+
+EVENT
+
+WHY IT MATTERS
+
+1-2 Dec
+
+Huang testifies to House committees
+
+Megaspeed and Southeast Asia
+
+9 Dec
+
+FOMC
+
+rates for a rally built on duration
+
+10 Jan 2027
+
+US-China tariff truce expires
+
+20% Section 301 proposal
+
+Mid-Jan 2027
+
+Comment deadline on the BIS rule
+
+scope of the exclusions
+
+≈ 17 Feb 2027
+
+90-day licence window ends
+
+pause or policy
+
+Sources: BIS; USTR; Federal Reserve; congressional schedules. Dates marked ≈ are Andra Markets arithmetic.
+
+Methodology and Source Notes
+Method. This report is based on the BIS interim final rule as summarised by law firms (Pillsbury, Akin Gump, Morrison Foerster, Gibson Dunn, Nixon Peabody), reporting by
+the Financial Times, Wall Street Journal, Reuters, Bloomberg and CNBC as relayed by the sources listed, and exchange data via Wind and LSEG. The halt in Nvidia
+shipments is reported, not confirmed by Nvidia, Dell, Supermicro or BIS. Figures for the STAR 50 differ by source and are excluded from charts; the Hang Seng Tech figure
+is intraday. Calculations marked Andra Markets arithmetic use rounded published figures. Charts and layout follow the Andra Markets terminal style. Data as of 13:30 CET,
+27 November 2026, before the US open. This note is analysis, not investment advice.
+Principal sources. BIS / Federal Register; Pillsbury; Akin Gump; Morrison Foerster; Gibson Dunn; Nixon Peabody; Lexology; Financial Times, WSJ, Reuters, Bloomberg
+and CNBC via Tom’s Hardware, Engadget, TechCrunch, The Next Web, heise, The Decoder, Asia Times, The Rakyat Post, Business Model Analyst, Archyde,
+TheTechlantis; Xinhua; Chip Dispatch; MLQ; Gotrade; Time News; Invezz; PremarketDaily; Andra Markets 2026-136, 2026-138, 2026-144 and 2026-145.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not investment, legal, accounting or tax
+advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or financial instrument. Figures are drawn from public sources believed to be
+reliable but are not independently verified. Views are those of the desk at publication and may change without notice. Past performance is not indicative of future results.
+Andra Markets accepts no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CUT OFF AND PROPPED UP
+
+6 OF 6

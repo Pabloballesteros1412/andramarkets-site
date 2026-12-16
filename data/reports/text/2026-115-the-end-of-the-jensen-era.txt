@@ -1,0 +1,783 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · Semiconductors
+
+Thematic Research
+
+Report No. 2026-115 · Thursday, 12 November 2026
+
+S pecial R eport · L eadership C hange
+
+The End of the Jensen Era:
+Huang Resigns, Kress Steps In
+and Nvidia Searches for Its
+Second CEO
+Jensen Huang resigned on 12 November as president, chief executive and director of
+Nvidia, the company he co-founded in 1993 and led to become the centre of the AI
+economy. Chief financial officer Colette Kress becomes interim CEO, Harvey C. Jones
+becomes the board’s first-ever chair, and the board will consider internal and external
+candidates. Shares closed 4.3% lower. This report covers what was announced and why,
+the people now in charge, the succession race, Wall Street’s verdict, the knock-on effects for
+AI and policy, and what to watch at the 17 November results.
+Global Markets Research · Equity Research Desk
+
+~9%
+
+the founder
+is gone
+
+Prepared by Andra Markets
+
+Coverage summary. Nvidia’s board announced that Huang resigned with immediate effect from all
+three roles. Colette Kress, executive vice-president and CFO, will serve as interim chief executive
+while remaining CFO until a permanent successor is named; the board is starting a search that will
+consider internal and external candidates; and Harvey C. Jones was appointed the board’s first-ever
+chair. Kress said she was committed to building on the extraordinary foundation Jensen created over
+the last 33 years. The decision came four days after Huang admitted an affair with Alice Huang, whom
+US intelligence reportedly suspects of working for China’s Ministry of State Security, and a day after
+the New York Times reported a relationship with Kimberly Powell, a vice-president who reported to
+him; the Wall Street Journal then reported the board was preparing to oust him. The shares were down
+about 9% before the announcement and 14% after it, then closed 4.3% lower; Nvidia has lost more
+than $2 trillion of value since its October record. The allegations remain unproven, and China has
+denied the espionage claims. Nvidia reports third-quarter results on 17 November, its first under a new
+leader in 33 years.
+I nterim CEO
+
+F irst board chair
+
+S hares , 12 N ov
+
+R esults
+
+Colette
+Kress
+
+Harvey C.
+Jones
+
+−4.3%
+
+17 Nov
+
+close; −14% intraday
+
+2 p.m. PT call
+
+remains CFO
+
+new role
+
+33 years,
+four days
+
+Exhibit 1. NVIDIA share price this week ($)
+
+$200
+
+NVIDIA share price ($)
+$187
+
+−4.3% at the close
+$179
+
+$169
+
+$174
+
+$166
+
+Mon 9 Nov
+
+Tue 10 Nov
+
+Wed 11 Nov
+
+Thu 12 Nov (close)
+
+$150
+$100
+$50
+$0
+
+Fri 6 Nov
+
+Sources: The Wall Street Republic; Motley Fool; investingLive; Yahoo Finance. 12 Nov is the close, −4.3% from Wednesday’s $173.73
+close (Andra Markets arithmetic; corrected 15 December 2026 from the intraday −11% first shown).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE END OF THE JENSEN ERA
+
+1 OF 7
+
+the week
+
+1.0 Executive Summary
+
+Ten points
+
+~4%
+
+1. A complete exit. Huang left as president, CEO and director at once; he remains a shareholder with
+about 4% of the company, according to Forbes.
+
+2. Kress
+
+2. Continuity at the top. Kress, the most visible executive to investors, combines the CEO and CFO
+roles on an interim basis, a choice analysts at Citi and Cantor had anticipated.
+3. A governance reset. Appointing a board chair for the first time addresses one of the weaknesses
+critics highlighted: a board without independent leadership and with decades-long ties to the founder.
+
+4. search
+
+4. An open succession race. The board will consider internal and external candidates. Analysts name
+Ian Buck, who runs hyperscale and high-performance computing, as a logical internal successor;
+Bloomberg reported a candidate from Apple among options considered.
+
+~$200
+
+5. Wall Street cut targets. Bernstein downgraded to market perform and halved its target to $200; Citi
+cut to $225, Cantor to $250 and Stifel to $205; Oppenheimer and William Blair downgraded.
+
+6. premium
+
+6. The ‘Jensen premium’ priced out. Wedbush’s Dan Ives valued Nvidia at $300 a share with Huang
+and $225 without him, a 25% premium for the founder.
+
+~$50B
+
+7. Rivals may gain. AMD and Broadcom rose before the open; Bloomberg Intelligence sees Google’s
+TPUs potentially gaining share, eyeing a $50 billion opportunity.
+
+8. policy
+
+8. Policy questions remain. The Justice Department probe into Megaspeed, the class action and
+congressional scrutiny continue; Cantor’s analyst called Huang’s exit a win for China in the technology
+race.
+
+~$108B
+
+9. The business is unchanged for now. Nvidia guided $108 billion of quarterly revenue; Cantor sees
+its 2027-28 earnings forecasts as largely locked in by existing commitments.
+
+10. reading
+
+10. Our reading. The board chose governance over continuity. The near-term question is execution
+without the founder who set strategy and personally managed key relationships; the long-term question
+is whether Nvidia’s position rests on Huang or on the platform he built.
+
+2.0 What Was Announced
+
+three decisions
+
+The board statement
+
+The statement, issued on the morning of 12 November, made three decisions. First, Huang resigned as
+president, chief executive and director, effective immediately. Second, Colette Kress agreed to serve as
+interim chief executive while continuing as executive vice-president and CFO until a permanent
+successor is named. Third, the board appointed Harvey C. Jones as its first-ever chair. The board also
+said it is initiating a search for a permanent CEO that will consider internal and external candidates.
+Kress said Nvidia’s strength has always come from its people and that, with the leadership team, she is
+committed to building on the foundation Huang created. The statement did not describe the findings of
+the investigation led by Wachtell, Lipton, Rosen & Katz and former acting US attorney Joon H. Kim.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE END OF THE JENSEN ERA
+
+2 OF 7
+
+1. exit
+
+3. chair
+
+5. Wall St
+
+~$300
+7. rivals
+
+9. business
+
+Exhibit A. How it unfolded
+
+Date
+
+Event
+
+8 Nov
+
+Huang memo admits affair; board opens independent investigation
+
+9 Nov
+
+shares −4.3%; Bernstein flags key-person risk
+
+10 Nov
+
+The Information reports $7.5B chip allegation; shares −5.5%; board hires Wachtell, Joon H.
+Kim; class action
+
+11 Nov
+
+NYT reports relationship with Kimberly Powell; WSJ: board preparing to oust Huang; shares
+fall after hours
+
+11 Nov
+(evening)
+
+board meets (CNBC)
+
+12 Nov
+
+Huang resigns; Kress interim CEO; Jones chair
+
+17 Nov
+
+Q3 FY27 results
+
+18 Nov
+
+requested congressional briefing
+
+Sources: Nvidia; New York Times; Wall Street Journal; The Information; CNBC; Andra Markets 2026-105, 2026-112 and 2026-114.
+
+3.0 The People Now in Charge
+
+Kress and Jones
+
+Colette Kress has been Nvidia’s CFO since 2013 and is the executive most familiar to investors,
+having presented results alongside Huang through the AI boom. Her appointment signals financial
+continuity ahead of the results and the earnings call. Combining the CEO and CFO roles is demanding,
+however, and her experience is in finance rather than in product and engineering, which Huang
+personally directed. Harvey C. Jones, a long-serving Nvidia director, becomes the first board chair, a
+role that typically leads the board, oversees management and runs the CEO search. Separating the chair
+from the founder is the most important governance change in Nvidia’s history.
+
+4.0 The Succession Race
+
+Buck?
+
+Kress
+
+Inside or outside
+
+The board said it will consider internal and external candidates. Inside, Ian Buck, who runs the
+hyperscale and high-performance computing business and helped create CUDA, has been named by
+analysts as a possible leader: Cantor’s C.J. Muse saw him or Kress as the likely interim choice, and
+analyst Colello called him the ‘logical successor’, according to Yahoo Finance. Bloomberg reported
+that the board was weighing an interim CEO and a candidate from Apple and had hired an outside
+search firm. The challenge is structural: Huang ran Nvidia with about 60 direct reports and no
+designated number two, so any successor will inherit an organisation designed around one person.
+Cantor’s analyst highlighted the lack of succession planning as a key problem.
+Exhibit B. Succession options, as discussed by analysts and reports
+
+Option
+
+Who
+
+Considerations
+
+Interim (now)
+
+Colette Kress, CFO
+
+continuity with investors; finance background
+
+Internal
+
+Ian Buck, hyperscale and HPC
+
+technical credibility; CUDA heritage
+
+External
+
+candidate from Apple (Bloomberg report)
+
+scale and operations; cultural fit
+
+Search
+
+outside firm retained (Bloomberg)
+
+timing unknown
+
+Sources: Nvidia; Cantor via Benzinga; Colello via Yahoo Finance; Bloomberg via 24/7 Wall St. Not predictions.
+
+5.0 Wall Street’s Verdict
+
+~$400
+
+Downgrades and target cuts
+
+Analysts moved quickly. Bernstein’s Stacy Rasgon downgraded Nvidia to market perform and cut his
+target from $400 to $200. Citi’s Atif Malik, who called a forced exit the end of an era, cut to $225 from
+$285 while keeping a buy rating. Cantor Fitzgerald’s C.J. Muse cut to $250 from $350 in a note titled
+‘A Very Sad Day’, keeping overweight. Stifel cut to $205. Oppenheimer downgraded and removed its
+target; William Blair downgraded to market perform, calling the situation a significant overhang.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE END OF THE JENSEN ERA
+
+3 OF 7
+
+−20% to −50%
+
+Wedbush’s Dan Ives valued the stock at $300 with Huang and $225 without. Several analysts told
+CNBC a removal could take 20% off the share price. The common thread: earnings estimates are
+intact; the multiple investors will pay is not.
+Exhibit 2. Analyst price targets before and after ($)
+Previous target ($)
+
+targets cut 20-50%
+
+New target ($)
+
+$450
+$400
+
+$400
+$350
+
+$350
+
+$250
+
+$250
+$200
+
+$300
+
+$285
+
+$300
+
+$225
+
+$225
+
+$205
+
+$200
+
+$150
+$100
+$50
+
+Bernstein
+
+Cantor
+
+Citi
+
+Stifel Wedbush (Ives) with / without Hu
+
+Sources: CNBC; Benzinga; Yahoo Finance; TheFly via Yahoo Finance. Stifel previous target not reported (blank).
+
+Exhibit 3. Wedbush ’s ‘Jensen premium ’ ($ per share )
+
+a 25% ‘Jensen premium’
+
+Wedbush (Dan Ives) value per share ($)
+$350
+
+$300
+
+$300
+$250
+
+$225
+
+$200
+$150
+$100
+$50
+$0
+
+With Huang as CEO
+
+Without Huang
+
+Source: Dan Ives (Wedbush) via CNBC and Yahoo Finance.
+
+Exhibit 4. NVIDIA market value lost ($ billion )
+
+the cost of the crisis
+
+NVIDIA market value lost ($ billion)
+$2,500B
+
+$2,000B+
+
+$2,000B+
+
+$1,500B
+
+$1,000B
+
+$600B
+$500B
+
+$321B
+
+$0B
+
+Since the October record
+
+Since Huang’s admission (8 Nov)
+
+Pre-market, 12 Nov
+
+Sources: Yahoo Finance (more than $2 trillion since the October record); Chartmill (more than $600 billion since the admission);
+StockTitan citing CNBC ($321 billion pre-market).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE END OF THE JENSEN ERA
+
+4 OF 7
+
+6.0 Knock-On Effects
+
+TPUs
+
+Rivals, the AI trade and policy
+
+The immediate winners are competitors. AMD and Broadcom rose 1.4% and 1% before the open while
+Intel, Marvell, Arm and Qualcomm fell, according to CNBC. Bloomberg Intelligence said Google’s
+TPUs could gain share from the turmoil, eyeing a $50 billion opportunity. For the broader AI trade,
+Saxo’s Neil Wilson had warned that removing the key man in AI would be a big negative for the stock
+and the sector. Because Nvidia is one of the largest weights in US indices, its fall drags the S&P 500
+and Nasdaq. On policy, Cantor’s Muse framed the exit as a significant win for China in the most
+consequential technology race; at the same time, a new leadership may find it easier to repair relations
+with Washington on export controls.
+
+~1.4%
+
+Exhibit 5. Chip stocks around the announcement (%)
+
+AMD
+
+pre-market / early
+
++1.4%
+
+Broadcom
+
++1.0%
+
+Intel
+
+Nvidia
+
+-4.0%
+
+-11.0%
+-12%
+
+-9%
+
+-6%
+
+-3%
+
+0%
+
+3%
+
+Sources: CNBC (AMD, Broadcom pre-market); 24/7 Wall St. (Intel); investingLive (Nvidia around −11%). Approximate.
+
+6.5 The Overhangs That Remain
+
+~$7.5B
+
+Legal, political and competitive
+
+Huang’s departure does not close the issues around him. The Justice Department’s reported criminal
+investigation into Megaspeed continues, as does scrutiny of the allegation that at least $7.5 billion of
+Nvidia chips reached Chinese firms through a network linked to Alice Huang, which Megaspeed and
+China deny (Andra Markets 2026-112). A proposed securities class action alleges misleading
+disclosures. House committee chairs had requested a briefing for 18 November and prepared
+subpoenas, and senators in both parties have raised national-security concerns. The board’s
+investigation, led by Wachtell Lipton, has not published findings. For investors, these are the channels
+through which the episode could still affect the company: legal costs and settlements, tighter export
+rules for overseas partners, and reputational damage with governments that buy sovereign AI systems.
+Exhibit C. Open issues after the resignation
+
+Issue
+
+Status
+
+Possible impact
+
+Board investigation (Wachtell, Joon H.
+Kim)
+
+ongoing; findings not published
+
+governance, disclosures
+
+DOJ probe of Megaspeed (reported)
+
+ongoing
+
+export-compliance
+controls
+
+$7.5B chip allegation (The Information)
+
+unverified; denied by Megaspeed and
+China
+
+policy, reputation
+
+Securities class action
+
+filed
+
+legal costs
+
+Congressional scrutiny
+
+briefing requested 18 Nov; subpoenas
+prepared
+
+policy pressure
+
+Sources: Andra Markets 2026-105, 2026-112 and 2026-114 and the sources cited there.
+
+6.7 What Huang Built, and What Stays
+
+the platform
+
+The CUDA moat
+
+The strongest argument that Nvidia can outlast its founder is the platform he built. CUDA, Nvidia’s
+programming model launched in 2006, is used by millions of developers and is the default software
+layer for AI training and inference; combined with Nvidia’s networking, systems and software stack, it
+makes switching to rivals costly. Customers have signed multi-year commitments, and analysts such as
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE END OF THE JENSEN ERA
+
+5 OF 7
+
+still open
+
+Cantor see earnings for 2027 and 2028 as largely locked in. The weakest point is the organisation:
+Huang personally set product strategy, negotiated with the largest customers and governments and
+managed about 60 direct reports. Platforms outlive founders; organisations built around one person
+often struggle, which is why the identity of the permanent CEO and the speed of the search will matter.
+
+7.0 The Jensen Era in Numbers
+
+~$1.0T
+
+1993-2026
+
+Huang co-founded Nvidia in 1993 and led it for 33 years, through the graphics era, the creation of the
+CUDA programming platform in 2006 and the AI boom that began with ChatGPT in late 2022. Under
+his leadership Nvidia became the first chipmaker worth $1 trillion in May 2023, passed $3 trillion in
+June 2024, $4 trillion in July 2025 and $5 trillion in October 2025. Revenue has more than doubled in
+18 months to a guided $108 billion a quarter. Few founders have created as much shareholder value;
+few have left under such circumstances.
+
+$5T
+
+Exhibit 6. NVIDIA market value milestones ($ trillion )
+
+the Jensen era
+
+NVIDIA market value milestones under Huang ($ trillion)
+$6T
+
+$5T
+
+$5T
+
+$4T
+
+$4T
+
+$3T
+
+$3T
+$2T
+
+$1T
+
+$1T
+$0T
+
+May 2023
+
+Jun 2024
+
+Jul 2025
+
+Oct 2025
+
+Sources: widely reported market-value milestones.
+
+Exhibit 7. NVIDIA quarterly revenue ($ billion )
+NVIDIA quarterly revenue ($ billion)
+$120B
+
+$108B
+$96B
+
+$100B
+
+$82B
+$80B
+
+$68B
+$57B
+
+$60B
+
+$44B
+
+$47B
+
+Q1 FY26
+
+Q2 FY26
+
+$40B
+$20B
+$0B
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Q3 FY27 guide
+
+Source: NVIDIA releases; Q3 FY27 guidance.
+
+8.0 What to Watch on 17 November
+
+five tests
+
+The first call without Huang
+
+The results call will be Nvidia’s first without its founder. Investors will look for: confirmation that
+third-quarter revenue met the $108 billion guide; fourth-quarter guidance, as a sign of whether
+customers have hesitated; Kress’s plan for the interim period and the timetable for the CEO search; any
+update on the board investigation and export-compliance controls for overseas partners; and how the
+company intends to keep key engineers and customer relationships. The following day, lawmakers
+expect a briefing originally requested from Huang.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE END OF THE JENSEN ERA
+
+6 OF 7
+
+~$108B
+
+Exhibit D. Andra Markets scenarios
+
+Scenario
+
+What happens
+
+Read
+
+Orderly transition
+
+strong results; credible plan; respected permanent CEO
+named within months
+
+discount narrows; focus returns to
+fundamentals
+
+Prolonged
+uncertainty
+
+search drags on; investigation and legal headlines
+continue
+
+persistent discount; rivals gain
+mindshare
+
+Execution slips
+
+product delays or customer hesitation
+
+earnings estimates cut; deeper derating
+
+Andra Markets scenarios; no probabilities assigned; no finding on any allegation. Not a recommendation on any security.
+
+8.5 Lessons for Investors
+
+~$75
+
+Key-person risk, priced
+
+The episode is a case study in key-person risk. A company can have dominant products, contracted
+revenue and record margins and still lose a fifth of its value in days when its leadership is in question.
+Analysts’ estimates of a ‘founder premium’, from Wedbush’s $75 a share to the 20% fall several
+analysts told CNBC to expect, show how much of Nvidia’s valuation was attached to one person. It
+also illustrates the role of governance: boards without independent chairs and with long-standing ties to
+a founder can be slow to act, and then act abruptly. For index investors, Nvidia’s weight in the S&P
+500 and Nasdaq means company-specific risk becomes market risk. This is general education, not
+investment advice.
+
+9.0 Investor FAQ
+
+Short answers
+
+Was Huang fired? Nvidia says he resigned; the Wall Street Journal had reported the board was
+preparing to oust him.
+
+Q2
+
+Q1
+
+Who runs Nvidia now? Colette Kress as interim CEO, while remaining CFO; Harvey C. Jones chairs
+the board.
+Were the allegations proven? No. They are press reports; China denies the espionage claims, and the
+board has not published findings.
+
+Q4
+
+key-person
+risk
+
+Does demand for Nvidia chips change? Not immediately; analysts see near-term earnings as largely
+contracted. The risks are execution, competition and policy. These answers are educational, not
+recommendations.
+
+reading: the board chose governance over continuity. Nvidia’s platform
+is intact; the test is whether it can run without the founder who built
+it
+Methodology and Source Notes
+Method. This report uses Nvidia’s announcement of 12 November 2026 (GlobeNewswire), reporting by the New York Times, Wall
+Street Journal, Bloomberg, CNBC, CNN, Variety, Yahoo Finance, Benzinga, investingLive, Chartmill, StockTitan, 24/7 Wall St. and
+Business Upturn, and analyst notes as reported. Allegations are unproven and denied by China; Andra Markets makes no finding of
+fact about any person. Not a recommendation on any security. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. NVIDIA (announcement, filings); New York Times; Wall Street Journal; Bloomberg; Bloomberg Intelligence;
+CNBC; CNN; Variety; Yahoo Finance; Benzinga; investingLive; Chartmill; StockTitan; 24/7 Wall St.; Business Upturn; Bernstein;
+Citi; Cantor Fitzgerald; Stifel; Oppenheimer; William Blair; Wedbush; Saxo; Andra Markets 2026-105, 2026-112 and 2026-114.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE END OF THE JENSEN ERA
+
+7 OF 7
+
+Q3

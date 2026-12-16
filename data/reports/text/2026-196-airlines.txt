@@ -1,0 +1,818 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+Equities · Airlines and travel
+
+Report No. 2026-196 · Friday, 11 December 2026
+
+Analysis · Jet fuel, fares and the 2027 schedule
+
+Cheaper Fuel, Dearer Seats: The
+Airlines Into 2027
+Airline shares had their best day in months on Friday as Brent fell below $85. Jet fuel on
+the Gulf Coast is already 37% below its September high, yet every large US carrier guided
+its fourth quarter on fuel near $4.25-4.80 a gallon and fares are up almost 30% on a year
+ago. This report reads fuel, guidance, fares, demand, hedging, the industry’s 2027 outlook
+and the planemakers, and asks how much of the relief the shares have already taken.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The airlines are the purest equity trade on a smaller war premium, and on Friday
+jet fuel
+−37% from
+15 Sep
+
+they traded like it. The US Global Jets ETF rose 7.2%, United 10.8%, American 9.3% and Air FranceKLM 7.2% to its 2026 high as Brent fell 8.3% to $82.74 (Andra Markets 2026-163). The fuel that
+matters had moved first: US Gulf Coast jet fuel was $2.96 a gallon on 8 December, against $4.71 on 15
+September and $1.91 at the end of 2025. The fourth-quarter guidance was set at the top: United
+assumed about $4.80 all-in, American $4.70, Southwest $4.55 and Delta $4.25 after its refinery. Fares
+have done the rest; US airline fares in the consumer price index were up 29.7% on the year in
+November. The question for 2027 is whether fares stay up once the fuel that justified them has come
+down.
+US Gulf Coast jet fuel, 8
+Dec
+
+$2.96
+a gallon; $4.71 on 15 Sep;
+$1.91 at end-2025
+
+United Q4 fuel assumption
+
+US CPI airline fares, Nov
+
+$4.80
+
++29.7%
+
+all-in, curve of 16 Oct; 1¢
+≈ 2.5¢ of EPS
+
+on a year earlier; all items
++3.7%
+
+JETS +7.2%
+on Friday
+
+CPI airfares
++29.7% y/y
+
+US Global Jets ETF, 11
+Dec
+
++7.2%
+on the day, to $29.23;
++4.1% in 2026
+
+Exhibit 1. US Global Jets ETF against US Gulf Coast jet fuel since January 2025 ($; daily change in the ETF, %)
+
+fuel x2.5 by
+15 Sep
+
+JETS ETF, $ (L) 29.2
+
+GULF COAST JET FUEL, $/GAL (R) 3.0
+
+28 Feb: war begins
+30.0
+
+4.0
+29.2
+
+25.0
+
+3.0
+3.0
+
+JETS +4.1%
+in 2026
+
+20.0
+2.0
+
+JETS daily change (%)
+10
+0
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE; FRED (EIA), DAILY, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes for the US Global Jets ETF (JETS), 2 January 2025 to 11 December 2026; FRED, US Gulf Coast
+kerosene-type jet fuel spot price (DJFUELUSGULF, EIA), dollars a gallon, to 8 December 2026, carried forward to 11 December. Lower
+panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE AIRLINES INTO 2027
+
+1 OF 6
+
+1.0 The Friday Rally
+UAL +10.8%
+AAL +9.3%
+
+AF-KLM at its
+2026 high
+
+Unhedged carriers lead
+
+The order of Friday’s gains is a map of fuel exposure. US airlines hedge little or nothing, so a lower
+fuel price reaches their earnings almost at once, and they rose most: United 10.8% to $113.19,
+American 9.3% to $12.92, Delta and Southwest 6.8% each. Ryanair, 80% hedged for its financial year
+to March at about $67 a barrel but unhedged on the rest, rose 7.3% in Dublin, and Air France-KLM
+7.2% in Paris. IAG, which had 71% of its fourth-quarter fuel hedged, rose 3.4% in London and
+Lufthansa 4.5% in Frankfurt. The planemakers barely moved: Boeing rose 1.2% and Airbus 0.7%,
+because their problem is building aircraft, not selling them.
+
+IAG +3.4%,
+hedged 71%
+
+Exhibit 2. Change in 2026: airlines, planemakers and the S&P 500 (%, 31 December 2025 to 11 December 2026)
++40.5%
+
+Air France-KLM
++23.3%
+
+Delta
++13.6%
+
+IAG
+
++10.6%
+
+Lufthansa
+
++5.8%
+
+Southwest
+
++4.1%
+
+JETS ETF
+S&P 500
+
++3.2%
+
+Airbus
+
++2.1%
+
+−7.4%
+
+Ryanair
+−15.7%
+
+American
+Boeing
+
+Boeing −37%
+from 23 Jan
+
++1.2%
+
+United
+
+−26.4%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
+Source: Yahoo Finance closes in local currency: DAL, UAL, AAL, LUV, JETS, BA (New York); RYA.IR (Dublin); IAG.L (London);
+LHA.DE (Xetra); AF.PA and AIR.PA (Paris); ^GSPC. Andra Markets arithmetic.
+
+DAL +23%,
+AAL −16%
+
+Over the whole year the spread is about balance sheets and premium cabins, not fuel. Delta is up
+23.3% in 2026 and Air France-KLM 40.5%; American, the only one of the four expecting a loss for
+2026, is down 15.7% and Ryanair 7.4%. Delta expects a pre-tax profit of about $4.5 billion this year
+while absorbing $6 billion of extra fuel, and its September-quarter release shows premium ticket
+revenue up 18% against 12% for the main cabin. American expects an adjusted loss of $1.00-1.60 a
+share for 2026. The market has paid for carriers that can pass the fuel bill on, and Friday’s rally was
+largest in the names that could not.
+
+1.5 The Fuel Gap
+
+curves of
+2-19 Oct
+
+Guided at the top of the curve
+
+The four large US carriers set their fourth-quarter guidance in October, when the forward curve was
+close to its peak. Delta used the curve of 2 October, Southwest 15 October, United 16 October and
+American 19 October; on those days Gulf Coast spot jet fuel was between $4.31 and $4.57 a gallon.
+Spot then fell. It averaged $4.48 in October, $3.80 in November and $3.11 in the first six trading days
+of December, or $4.03 for the quarter to 8 December. The carriers’ all-in prices include taxes, pipeline
+and into-plane costs that spot does not, worth roughly 15-35 cents on the October gaps between each
+assumption and spot, so the comparison is not exact. But on any reasonable markup the quarter is
+running well below the prices the guidance assumed.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+$6bn more
+fuel at Delta
+
+THE AIRLINES INTO 2027
+
+2 OF 6
+
+Oct avg $4.48
+Dec avg $3.11
+
+Exhibit 3. Fourth-quarter fuel: each carrier’s assumption against Gulf Coast spot ($ a gallon)
+Q4 assumption, all-in
+
+Spot on the curve date
+
+5.00
+4.25
+
+4.00
+
+4.31
+
+4.55
+
+4.80
+4.03
+
+2.96
+
+Spot, 8 Dec
+4.70
+
+4.52
+
+4.43
+
+4.03
+
+3.00
+
+Spot, Q4 average to 8 Dec
+
+2.96
+
+spot now
+−$1.84 vs UAL
+
+4.57
+
+4.03
+
+4.03
+
+2.96
+
+2.96
+
+2.00
+1.00
+0.00
+
+Delta
+
+Southwest
+
+United
+
+American
+
+Sources: Delta (9 October; all-in after a refinery benefit of about $0.40), Southwest (21 October), United (20 October) and American (22
+October) third-quarter releases and investor updates filed with the SEC; FRED (EIA) US Gulf Coast jet fuel spot. Spot excludes taxes,
+transport and into-plane costs. Andra Markets arithmetic.
+
+consensus
+fuel $4.35
+
+United is the most explicit. Its investor update says that in the short term every cent on the fuel price is
+worth about 2.5 cents of fourth-quarter earnings per share, and that consensus already assumed $4.35 a
+gallon, about $1.00 a share above its own $0.50-1.50 range. On that sensitivity every 10 cents of fuel
+below $4.80 adds about 25 cents. Delta guided $1.15-1.65 on $4.25, Southwest $0.55-0.80 on $4.55,
+and American a loss of $0.50-1.10 on $4.70, with its fuel bill up $2.8 billion on the year. We expect
+January’s reports to beat on fuel, and the shares already know it: the JETS ETF is up 14% from its
+2026 low of 19 October, the day American took its fuel curve.
+
+10¢ ≈ 25¢
+a share
+
+Exhibit A. The four large US carriers: third quarter and fourth-quarter guidance
+
+Carrier
+
+Q3 revenue Q3 fuel ($/gal) Q3 adj. EPS
+
+Q4 revenue / unit rev.
+
+Q4 EPS guide Q4 fuel
+
+Delta
+
+$17.6bn, +16%
+
+3.61
+
+$1.72
+
+revenue ≈ +20%
+
+$1.15-1.65
+
+4.25
+
+United
+
+$17.9bn, +17%
+
+3.90
+
+$2.54
+
+revenue > +20%
+
+$0.50-1.50
+
+4.80
+
+American
+
+$16.3bn, +19%
+
+3.85
+
+−$0.28
+
+revenue +19.5-22.5% −$1.10 to −0.50
+
+4.70
+
+Southwest
+
+$8.4bn, +21%
+
+3.92
+
+$0.66
+
+RASM +19-21%
+
+$0.55-0.80
+
+4.55
+
+Sources: company third-quarter 2026 releases and investor updates filed with the SEC (Delta 9 October, United 20 October, Southwest 21
+October, American 22 October). Delta revenue and fuel are adjusted (fuel after a 13-cent refinery benefit); Southwest’s adjusted EPS as
+reported by the press. Fuel assumptions are all-in.
+
+2.0 Fares and Demand
+
+A shortage of seats, priced
+
+Exhibit 4. US consumer prices: airline fares and all items (% change on a year earlier, monthly)
+Airline fares
+30%
+
+Nov 2025
+−5.4%
+
+Nov 2026
++29.7%
+
+All items
+
+fares follow fuel, with a lag
+
+30%
+
+20%
+
+10%
+4%
+
+0%
+
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: FRED (BLS CPI-U): airline fares, not seasonally adjusted (CUUR0000SETG01), and all items, seasonally adjusted
+(CPIAUCSL), January 2024 to November 2026. October 2026 is blank because the BLS collected no October 2025 prices. Andra Markets
+arithmetic.
+
+17.8m at
+Thanksgiving
+
+Fares rose because capacity did not. Airline fares in the consumer price index were up 29.7% on the
+year in November, against a 5.4% fall a year earlier, while all prices rose 3.7%. Travellers kept flying,
+but not in record numbers: the TSA screened about 17.8 million people over the Thanksgiving week of
+24-30 November, above its forecast of 17.6 million, and 3,043,874 on Sunday 29 November, the fifthbusiest day it has recorded but below the 3,134,613 of 30 November 2025. Revenue is doing the work:
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE AIRLINES INTO 2027
+
+3 OF 6
+
+Delta expects fourth-quarter revenue up about 20% on seats up less than 2%, Southwest unit revenue
+up 19-21% and United revenue up more than 20%. This is pricing power bought with scarcity, and
+scarcity is a choice that cheaper fuel makes harder to keep.
+
+2.5 Europe and the Hedge
+
+FY28 25%
+at ~$95
+
+Delta seats
+< +2% in Q4
+
+Protected going up, slower coming down
+
+European airlines hedge a year or more ahead, which protected them on the way up and slows the
+relief on the way down. Ryanair’s results of 2 November show the trade-off. Its profit after tax for the
+six months to September fell 15% to €2.15 billion as the 20% of its fuel it had not hedged doubled to
+about $130 a barrel and the average fare fell 4% to €55.70, but the other 80% of its fuel for the year to
+March 2027 is hedged at about $67 a barrel. It has since bought 25% of the following year at about
+$95, above Friday’s Brent of $82.74. IAG had 71% of its fourth-quarter fuel hedged, falling to 34% by
+the fourth quarter of 2027. The US carriers took the whole shock and get the whole relief; the
+Europeans took part of the shock and will feel the relief late.
+
+FY27 80% at
+~$67/bbl
+
+Exhibit 6. US and European airline shares since the war began, against Brent (27 February 2026 = 100)
+US FOUR 106
+
+EUROPEAN FOUR 111
+
+BRENT 114
+
+Europe +11%,
+US +6%
+
+160
+
+140
+
+both troughs
+in March
+
+120
+
+114
+111
+106
+
+100
+
+both baskets below 85 in March
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+80
+Dec
+
+YAHOO FINANCE, DAILY, 27FEB2026-11DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes in local currency, 27 February to 11 December 2026. US: equal-weighted average of DAL, UAL,
+AAL and LUV; Europe: equal-weighted average of RYA.IR, IAG.L, LHA.DE and AF.PA; Brent front-month futures (BZ=F). Andra Markets
+arithmetic.
+
+IATA: hedging
+edge fades
+
+Capacity discipline is visible in Europe too. Ryanair cut its target for the year to March 2027 from 216
+million to 214 million passengers to limit its unhedged fuel, so its winter traffic will be broadly flat,
+and plans only 3% growth next year, to more than 220 million, when its first 16 Boeing 737 MAX-10s
+arrive. IATA expects Europe’s airlines to earn $5.5 billion in 2027 against $8.7 billion this year and
+says 2027 will ‘test how effectively European airlines can maintain margins in the face of diminished
+fuel-hedging and currency advantages’. Hedges bought at war prices become a cost if the war premium
+keeps falling.
+
+3.0 IATA’s 2027
+world: $21.6bn
+→ $13.9bn
+
+winter traffic
+flat y/y
+
+A forecast written at $102 Brent
+
+Exhibit 5. Airline net profit by region, IATA estimate for 2026 and forecast for 2027 ($ billion)
+2026 estimate
+12.5
+10.0
+
+2027 forecast
+
+10.9
+8.0
+
+7.5
+
+8.7
+
+only the Middle
+East improves
+
+5.5
+4.1
+
+5.0
+2.5
+
+0.9
+
+0.4
+
+0.6
+
+0.0
+
+0.0
+−0.5
+
+−2.5
+
+−0.1
+
+−2.9
+
+North
+America
+
+Europe
+
+Asia
+Pacific
+
+Middle
+East
+
+Latin
+America
+
+Africa
+
+Source: IATA, Global Outlook for Air Transport, press release of 8 December 2026. The forecast assumes Brent at $102 and jet fuel at
+$162 a barrel on average in 2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE AIRLINES INTO 2027
+
+4 OF 6
+
+$162 vs
+~$124 now
+
+The industry’s own forecast, published on 8 December, is gloomier than the share prices. IATA expects
+net profit to fall to $13.9 billion in 2027 from $21.6 billion, a margin of 1.1% or $2.70 a passenger,
+with a record fuel bill of $438 billion, 34.3% of costs. It assumes Brent at $102 and jet fuel at
+$162 a barrel; Gulf Coast jet fuel on 8 December was about $124 a barrel, and Brent closed Friday at
+$82.74. Its reason is the crack spread: ‘even a full resolution of the war in the Middle East is unlikely
+to produce a return to pre-war pricing, supply, or refining conditions during the course of 2027.’ On
+our arithmetic jet fuel was $33 a barrel above Brent on 8 December, against $19 at the end of 2025 and
+$89 on 15 September. If the crack keeps narrowing, the 2027 fuel bill is too high.
+
+3.5 The Planemakers
+
+161 needed
+in December
+
+ROIC 3.3%,
+WACC 8.9%
+
+Seats are scarce because jets are
+
+The capacity the airlines are rationing is also capacity they cannot get. Airbus delivered 88 aircraft in
+November, 69 of them A320neo-family jets, for 709 in the first eleven months against a target of about
+870, so it needs 161 in December. Boeing delivered 45, including 31 737 MAXs, for 569 this year, and
+its monthly deliveries have fallen since the second quarter; it took 86 gross orders in November against
+Airbus’s 23 (Forecast International). The FAA has certified the 737 MAX-10, which Ryanair expects
+EASA to follow. IATA counts a backlog of more than 18,000 aircraft, 60% of the active fleet. Late jets
+keep fares high for the airlines and keep Boeing’s shares low: Boeing is 26.4% down in 2026 and 37%
+below its January high.
+
+Airbus 88,
+Boeing 45
+
+Exhibit B. Deliveries and backlog, November 2026
+
+Nov
+deliveries
+
+of which
+narrowbody
+
+2026 to
+date
+
+2026
+target
+
+Backlog
+(aircraft)
+
+Shares in
+2026
+
+Airbus
+
+88
+
+79
+
+709
+
+≈ 870
+
+9,366
+
++2.1%
+
+Boeing
+
+45
+
+32
+
+569
+
+n/a
+
+7,010
+
+−26.4%
+
+Planemaker
+
+Sources: Forecast International (11 December 2026), from Airbus and Boeing monthly disclosures; narrowbody includes Airbus’s A220s
+and one Boeing 737-800A; Yahoo Finance (AIR.PA, BA). Boeing does not publish a total delivery target.
+
+4.0 What to Watch
+2027 growth:
+AAL slows
+
+January sets the 2027 tone
+
+Three things will decide whether Friday’s rally holds. The first is capacity: American has already said
+its network growth will slow in 2027, Ryanair plans 3% and IATA 0.7% growth in North American
+seat capacity. If cheaper fuel tempts carriers to add seats, fares will fall faster than fuel. The second is
+the fuel curve for 2027, which the carriers will set out with their fourth-quarter results in January; a
+2027 guide on a $3 curve rather than a $4.50 one would be the largest earnings upgrade in the sector
+since the war began. The third is the consumer: IATA warns that household purchasing power is the
+defining question for 2027.
+Exhibit C. The calendar for airlines and planemakers
+
+Date
+
+Event
+
+Why it matters
+
+Weekly
+
+EIA Gulf Coast jet fuel
+
+the quarter’s fuel bill against guidance
+
+Early Jan
+
+Airbus and Boeing 2026 deliveries
+
+whether Airbus reaches about 870
+
+Jan 2027
+
+US carriers’ Q4 results, 2027 guidance
+
+the fuel curve and the capacity plan
+
+Jan 2027
+
+December CPI
+
+whether airline fares keep rising
+
+Feb 2027
+
+Ryanair interim dividend; €800m buyback
+
+the windfall paid out
+
+2 Mar 2027
+
+Southwest capital markets day
+
+a multi-year margin framework
+
+Spring 2027
+
+First Ryanair 737 MAX-10s
+
+growth back to 3%
+
+Sources: EIA via FRED; company releases and investor updates (Delta, United, American, Southwest, Ryanair); Forecast International;
+BLS. Dates of US carriers’ January results not yet announced.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE AIRLINES INTO 2027
+
+5 OF 6
+
+LUV investor
+day 2 Mar
+
+5.0 Our Reading
+
+prefer DAL,
+UAL to AAL
+
+Buy the fuel, watch the seats
+
+The airlines enter 2027 with the best mix they have had since the war began: fuel 37% off its high,
+fares near 30% above last year and capacity held back by both the planemakers and the carriers
+themselves. The fourth quarter will beat on fuel, because every large US carrier guided at the top of the
+curve. The risk is the one IATA names in its own forecast: a consumer who pays 30% more to fly on
+wages that are not rising 30%. We prefer carriers with premium revenue and loyalty income, Delta and
+United, to American, whose earnings depend most on fuel staying low. In Europe, hedges bought at
+war prices delay the benefit, so we would not chase Air France-KLM at its high.
+
+reading: the fourth quarter beats on fuel and 2027 guidance should rise.
+the risk is fares, not fuel. prefer Delta and United; Europe gets the
+relief later
+Methodology and Source Notes
+Method. This report uses the third-quarter 2026 releases and investor updates of Delta (9 October), United (20 October), Southwest
+(21 October) and American (22 October) as filed with the SEC on Form 8-K; Southwest’s adjusted EPS of $0.66 is as reported by the
+press. Ryanair’s half-year release of 2 November is read on its corporate website. IAG’s hedge ratios are as reported by the trade press
+(Travel Extra, Morningstar) and were not read in IAG’s own release. IATA’s outlook is its press release of 8 December. TSA screening
+figures are as reported by The Bulkhead Seat (30 November), because tsa.gov could not be read. Deliveries and backlog are Forecast
+International’s compilation of Airbus and Boeing disclosures. Jet fuel is the EIA’s US Gulf Coast spot price via FRED, to 8 December;
+the all-in prices airlines pay include taxes and delivery costs that spot excludes, so comparisons with guidance are approximate. Share
+prices are Yahoo Finance closes of 11 December in local currency. Crack spreads, averages and returns are Andra Markets arithmetic.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice. Data as of 11
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Delta Air Lines; United Airlines; American Airlines; Southwest Airlines; Ryanair; IAG; IATA; FRED (EIA, BLS);
+TSA via The Bulkhead Seat; Forecast International; Travel Extra; Morningstar; Yahoo Finance; Andra Markets 2026-163.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE AIRLINES INTO 2027
+
+6 OF 6
+
+Europe: later
+relief

@@ -1,0 +1,743 @@
+Andra Markets · Global Markets Research
+Rates · Bank of Canada and Reserve Bank of Australia
+
+Thematic Research
+Report No. 2026-179 · Friday, 11 December 2026
+
+Analysis · Bank of Canada, 9 December; RBA, 8 December
+
+Canada and Australia: Two
+Hikers, Two Housing Slumps,
+Two Weaker Currencies
+The Bank of Canada raised its policy rate to 2.75% on Wednesday, its second increase in
+six weeks, a day after the Reserve Bank of Australia held at 4.85% after five hikes this year.
+Both are tightening into falling house prices, and both currencies have lost ground to a
+dollar backed by a Fed that hiked the same afternoon. This report compares the banks, the
+data, the currencies and what comes next.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Two commodity economies that cut together in 2025 have spent 2026
+RBA: five
+hikes in 2026
+
+tightening, but not for the same reason. The Bank of Canada lifted its overnight rate to 2.75% on 9
+December, after a first increase to 2.50% on 28 October, on growth that left ‘less slack’ than it
+expected, while its measure of inflation excluding gasoline stood at 2.2%. The Reserve Bank of
+Australia has raised its cash rate five times this year, to 4.85%, against inflation of 4.9% in October,
+and held on 8 December as the housing market ‘weakened significantly’. Neither has been able to
+protect its currency: at noon in New York on 11 December the Canadian dollar was 4.5% weaker
+against the US dollar than at the end of 2025 and the Australian dollar 2.1% weaker, 10.1% below its
+May high. The Federal Reserve’s hike to 4.00-4.25% on the same Wednesday (Andra Markets 2026154) leaves Canada 150 basis points below the US upper bound and Australia only 60 above it. Both
+banks are near the end of their cycles; the Fed is not, and that is what the two currencies are trading.
+BoC overnight rate
+
+RBA cash rate
+
+Canadian dollar, 2026
+
+Australian dollar, 2026
+
+2.75%
+
+4.85%
+
+−4.5%
+
+−2.1%
+
++25 bp on 9 Dec; 2.50%
+on 28 Oct
+
+held 8 Dec; +125 bp in
+2026
+
+USD/CAD 1.4366, 11 Dec
+noon
+
+AUD/USD 0.6531;
+−10.1% from May
+
+2nd hike in
+six weeks
+
+AUD −10.1%
+from 13 May
+
+Exhibit 1. The Canadian and Australian dollars against the US dollar in 2026 (31 December 2025 = 100; higher is a
+stronger local currency)
+AUD IN USD (R1) 97.9
+
+AUD peak
+0.7263, 13 May
+
+CAD IN USD (R1) 95.5
+107.5
+105.0
+102.5
+100.0
+
+three RBA hikes by May
+
+November:
+AUD −6.2%
+
+both below 100
+
+97.9
+
+97.5
+
+95.5
+
+95.0
+
+RBA cash rate minus Fed upper bound (percentage points)
+0.50
+0.00
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED/YAHOO, NOON NY, 31DEC2025-11DEC2026
+
+Andra Markets
+
+Sources: FRED (DEXCAUS, DEXUSAL), noon buying rates in New York, 31 December 2025 to 4 December 2026; Yahoo Finance hourly
+quotes at 16:00 UTC (noon New York) for 7 to 11 December. Lower panel: RBA cash rate minus the Fed funds upper bound (FRED
+DFEDTARU), Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CANADA AND AUSTRALIA
+
+1 OF 6
+
+1.0 The Bank of Canada
+Bank Rate 3%
+deposit 2.70%
+
+exports to US
+−5.4% in Oct
+
+A second hike, to the middle of neutral
+
+The Bank of Canada’s decision on Wednesday moved the target for the overnight rate to 2.75%, with
+the Bank Rate at 3% and the deposit rate at 2.70%. It was the second quarter-point increase in a row:
+the first, on 28 October, ended a hold at 2.25% that had lasted a year and was the bank’s first hike since
+July 2023. The statement rests on growth rather than prices. Third-quarter GDP rose at an annualised
+2.2%, and after revisions the economy grew at a 2.4% pace over the first three quarters, which the bank
+said leaves ‘less slack’ than it had assumed. The inflation case is thinner: consumer prices rose 3.1% in
+the year to October, but excluding gasoline the rate was 2.2%, close to the 2% target. Governor Tiff
+Macklem described 2.75% as the midpoint of the bank’s estimate of the neutral range, a level that
+neither restrains nor stimulates the economy.
+The statement is unusually direct about the outside world. ‘The Canadian dollar and most other
+currencies have depreciated against a strong US dollar,’ it says, and the bank expects fourth-quarter
+growth to slow ‘as exports are dragged down by new US tariffs’. Those tariffs are the 50% duties the
+White House imposed under Section 338 of the Tariff Act of 1930 on 20 July, without the usual
+exemption for goods traded under the USMCA (energy and potash were excluded), and widened on 8
+September after Canada retaliated on about $20 billion of US goods, with import bans on some
+Canadian alcohol and dairy from 29 September. The October trade data released on 8 December show
+the effect: exports fell 1.6% to C$77.4 billion, exports to the US fell 5.4%, and the surplus with the US
+narrowed to C$10.3 billion from C$12.8 billion. The share of exports going elsewhere rose to 32.5%,
+against 24.3% on average in 2024. Canada is finding new buyers, but not fast enough to replace its
+largest one.
+
+Q3 GDP +2.2%
+annualised
+
+Section 338:
+50% tariffs
+
+Exhibit A. Two central banks in 2026, decision by decision
+
+Date
+
+Bank of Canada
+
+Rate Date
+
+Reserve Bank of Australia
+
+Rate
+
+Jan to Sep
+
+holds
+
+2.25% 3 Feb, 17 Mar, 5 May
+
+three hikes of 25 bp
+
+4.35%
+
+16 Jun, 11 Aug
+
+holds
+
+4.35%
+
+29 Sep
+
+hike 25 bp, unanimous
+
+4.60%
+
+28 Oct
+
+hike 25 bp, first since 2023
+
+2.50% 3 Nov
+
+hike 25 bp, 6-3
+
+4.85%
+
+9 Dec
+
+hike 25 bp
+
+2.75% 8 Dec
+
+hold, unanimous
+
+4.85%
+
+27 Jan 2027
+
+next decision
+
+Feb 2027
+
+next decision
+
+Sources: Bank of Canada announcements of 28 October and 9 December 2026 (full statement via investingLive); Reserve Bank of
+Australia media releases, 2026; Andra Markets 2026-46 and 2026-45. Canadian rates are the target for the overnight rate; Australian
+rates are the cash rate target.
+
+1.5 The Reserve Bank of Australia
+CPI 4.9%
+trimmed mean
+3.8%
+
+GDP +0.3% q/q
+(0.5% expected)
+
+Five hikes, then a pause in a falling market
+
+The Reserve Bank of Australia has done far more. Its cash rate entered the year at 3.60% after three
+cuts in 2025 and has risen in February, March, May, September and November, to 4.85%. The
+November increase was carried by six votes to three, with three members preferring to hold, and the
+board held unanimously on 8 December. The inflation it is fighting is broad. The monthly consumer
+price index rose 4.9% in the year to October, up from 4.3% in September, and the trimmed mean rose
+to 3.8% from 3.6%, with a monthly gain of 0.5% against 0.3% expected. The December statement calls
+inflation ‘broadly based’ and expects it ‘to return to the top of the 2–3 per cent target band in late
+2027’, after remaining above 3% for most of next year. That is why the bank says it is ‘appropriate for
+financial conditions to remain restrictive for a time’, even as the economy slows.
+It is slowing. Unemployment rose to 4.9% in October, its highest since October 2021, as employment
+fell by 44,000, and the statement concedes it has ‘risen a bit more than expected’. Third-quarter GDP
+grew 0.3% on the quarter and 1.9% on the year, against forecasts of 0.5% and 2.1%, with imports of
+data-centre equipment weighing on the figure. The pressure is visible in prices rather than in activity:
+an economy growing below 2% with inflation near 5% is the combination central banks like least, and
+it explains why the board stopped in December without signalling cuts. The next inputs are
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CANADA AND AUSTRALIA
+
+2 OF 6
+
+3 Nov: three
+voted to hold
+unemployment
+4.9%, highest
+since Oct 2021
+
+November’s labour force survey on 17 December and November’s CPI on 6 January; the board does
+not meet again until February.
+Exhibit 2. Policy rates since January 2025: Bank of Canada, Reserve Bank of Australia and the Fed’s upper bound
+(%)
+RBA cash rate
+
+Fed funds upper bound
+
+BoC overnight rate
+
+five RBA hikes
+
+5.00
+
+RBA − Fed:
++60 bp
+
+4.85
+
+4.50
+4.25
+
+4.00
+
+BoC − Fed:
+−150 bp
+
+3.50
+3.00
+2.75
+
+2.50
+2.00
+
+all three cut in 2025
+
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Bank of Canada press releases (2025: 29 January, 12 March, 17 September, 29 October, 10 December; 2026: 28 October, 9
+December); Reserve Bank of Australia media releases; FRED (DFEDTARU) for the Fed. Weekly steps, 1 January 2025 to 11 December
+2026.
+
+2.0 Housing and Households
+8th straight
+monthly fall
+
+MLS HPI
+−3.1% y/y
+
+Higher rates have reached Australian housing quickly. Cotality’s national index fell 1.7% in November,
+its eighth monthly decline in a row, leaving values 8.5% below their April peak and 5.8% lower than a
+year earlier, the largest downturn since the mid-1980s. The five capitals fell 1.9%, led by Brisbane at
+3.0%, Perth at 2.5% and Sydney at 2.0%, while Melbourne fell 0.9%. Sales volumes over three months
+were about 113,600, down 28% on a year. CBA and AMP expect a fall of about 15% from peak to
+trough and Capital Economics up to 20%. A cash rate at 4.85% is now being felt by every borrower,
+since most Australian mortgages carry variable rates, and that is the bank’s main argument for waiting.
+Canada’s slide is slower but comes from a more indebted starting point. Statistics Canada’s national
+balance sheet, published on Friday, puts household credit-market debt at 177.2% of disposable income
+in the third quarter, up from 176.2%, with a debt-service ratio of 14.45% and a saving rate of 3.0%.
+Household net worth slipped 0.1% to C$19.5 trillion as residential real estate lost 0.6%, to C$8,741.4
+billion. The Canadian Real Estate Association’s October figures show sales 10.6% lower than a year
+earlier, the MLS home price index down 3.1% and an average price of C$678,584; November’s release
+is due on 15 December. The difference from Australia is the mortgage. Canadian borrowers mostly
+reset at renewal, so a hike reaches them over several years, not within months.
+
+2.5 Labour Markets
++24k jobs
+6.7% → 6.4%
+
+Two property markets in reverse
+
+peak 6.9%
+in April
+
+Carry that does not pay
+
+The two currencies show how little a domestic hike buys when the Fed is also hiking. The Canadian
+dollar has weakened in a straight line since October; on 10 December, the day after both North
+American decisions, the US dollar fetched C$1.4385 at noon in New York, the most since March 2025,
+and the Australian dollar fell to US$0.6529, its lowest since November 2025. The Australian dollar’s
+year has been more dramatic. It rose to 0.7263 on 13 May, after three RBA hikes, then fell 6.2% in
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+debt 177.2%
+of income
+
+Canada improves, Australia turns
+
+The labour data run the other way from the policy rates. Canada’s November survey, released on 4
+December, showed employment up about 24,000 and the unemployment rate down to 6.4% from 6.7%,
+against 6.6% expected; the number of people looking for work fell by 57,000. The rate had peaked at
+6.9% in April. Australia’s unemployment rate, at 4.9%, is still lower than Canada’s, but it is rising
+while Canada’s falls, and employment fell by 44,000 in October while participation held at 66.6%.
+Canada hikes with a labour market that is healing; Australia holds with one that is cracking, and that
+asymmetry is the clearest guide to which bank moves again first.
+
+3.0 The Currencies
+
+Brisbane −3.0%
+Perth −2.5%
+Sydney −2.0%
+
+CANADA AND AUSTRALIA
+
+3 OF 6
+
+CAD 1.4385:
+weakest since
+March 2025
+
+AUD 0.6529:
+lowest since
+Nov 2025
+
+November alone, the month of the split 6-3 vote and the start of the housing slump. A higher cash rate
+has not protected it, because the US rate has risen as well and the dollar has strengthened against
+almost everything (Andra Markets 2026-158). Australia still offers 60 basis points over the Fed’s upper
+bound, and Canada 150 basis points less; in a year when the dollar index rose to its highest since
+March 2025, neither figure decided the outcome.
+Exhibit 3. Canada and Australia side by side: policy rate, inflation, unemployment and house prices (latest, %)
+
+inflation:
+Australia’s
+problem
+
+Canada
+
+Australia
+
+7.5
+
+6.4
+4.9
+
+4.8
+
+5.0
+
+4.9
+
+3.8
+
+3.1
+
+2.8
+
+2.2
+
+2.5
+0.0
+−2.5
+
+−3.1
+
+jobs: Canada’s problem
+
+−5.0
+
+CPI, y/y
+
+Policy rate
+
+Core measure, y/y
+
+−5.8
+
+Unemployment
+
+House prices, y/y
+
+Sources: Bank of Canada; Statistics Canada (CPI and labour force survey); CREA (MLS HPI, October); Reserve Bank of Australia;
+Australian Bureau of Statistics (monthly CPI and trimmed mean, October; labour force, October); Cotality (November). Canada’s core
+measure is CPI excluding gasoline.
+
+Longer yields tell the same story with more nuance. In October, the latest month in the OECD series
+on FRED, Australia’s ten-year government yield averaged 5.27%, above the US ten-year Treasury
+average of 5.13%, while Canada’s averaged 3.87%. Australian bonds have paid more than US
+Treasuries in every month since August 2025, but the premium has narrowed from 68 basis points in
+March to 13 in October, and the currency fell as it shrank. Canada’s 126-basis-point discount to
+Treasuries is the cost of an economy facing 50% tariffs and a central bank that will stop at neutral;
+investors are not paid to hold Canadian dollars, and the trade war gives them a reason not to. Our
+earlier quantitative reviews of both pairs (Andra Markets 2026-46 and 2026-45) found the Canadian
+dollar no longer moving with oil and the Australian dollar moving with risk appetite; both findings
+have held since October.
+
+10-year, Oct:
+AU 5.27%
+US 5.13%
+CA 3.87%
+
+Exhibit 4. Equities in 2026: S&P/TSX Composite, S&P/ASX 200 and S&P 500 in local currency (31 December 2025
+= 100)
+S&P/TSX (R1) 109.5
+
+S&P 500 (R1) 103.2
+
+TSX record
+36,957.60
+25 Aug
+
+S&P/ASX 200 (R1) 101.8
+
+Toronto leads, Sydney lags
+
+115.0
+110.0
+109.5
+105.0
+103.2
+101.8
+
+ASX −2.44%
+on 11 Dec
+
+100.0
+95.0
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-11DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026; the ASX 200 is carried forward on days without a Sydney
+session and its 11 December close precedes the New York session. Andra Markets arithmetic.
+
+3.5 Stocks and Commodities
+TSX +9.5%
+ASX +1.8%
+
+Copper and gas help, iron ore does not
+
+Equity markets have priced the two economies more kindly than the currencies. The S&P/TSX
+Composite closed at 34,711.97 on 11 December, up 9.5% this year and ahead of the S&P 500’s 3.2%,
+though 6.1% below its 25 August record; Royal Bank of Canada is up 12.1%. The S&P/ASX 200 is up
+only 1.8% at 8,874.8 after a 2.44% fall on 11 December, the Sydney session that followed Wall Street’s
+2.91% fall of 10 December (Andra Markets 2026-154). Its two largest stocks split: BHP is up 23.3%
+this year and Commonwealth Bank 4.1%, nearly 9% below its April high, as the rate cycle turned from
+a support for bank margins to a threat to loan quality. Toronto has the better index mix for this year,
+with banks, energy and miners, and Sydney the heavier bank weight in a housing downturn.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CANADA AND AUSTRALIA
+
+4 OF 6
+
+BHP +23.3%
+CBA +4.1%
+
+iron ore exports
+−32.1% in Oct
+
+Commodities explain why the currencies have not collapsed. Asian LNG prices in October were more
+than twice their January 2025 level and copper 62% higher, both important Australian exports, and
+West Texas crude averaged about $102 a barrel in October before easing to $84.21 on 8 December
+(Andra Markets 2026-146). The exception is the one that matters most to Australia: iron ore averaged
+$94.31 a tonne in October, 9% below January 2025 and 12% below a year earlier, and Canada’s own
+iron ore exports fell 32.1% in the month. Energy and potash also sit outside the US Section 338 tariffs,
+which shields Canada’s largest commodity flows. The terms of trade are holding up; it is the rate gap
+with the US that is not.
+Exhibit 5. Export prices: iron ore, Asian LNG, copper and WTI crude, monthly (January 2025 = 100)
+Asian LNG
+
+Copper
+
+WTI crude
+
+Iron ore
+205
+
+200
+180
+160
+
+iron ore: the one that fell
+
+iron ore
+$94.31/t, Oct
+
+LNG Asia
+$28.98/MMBtu
+
+162
+
+140
+
+135
+
+120
+100
+
+91
+
+80
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: FRED (IMF Primary Commodity Prices: PIORECRUSDM, PNGASJPUSDM, PCOPPUSDM; monthly average of daily
+DCOILWTICO), January 2025 to October 2026. Andra Markets arithmetic.
+
+4.0 What Comes Next
+CIBC: pause
+on 27 Jan
+
+Fed median
+4.6% for 2027
+
+Two banks near the end, one that is not
+
+The Bank of Canada has reached the midpoint of its neutral range and its own inflation measure is near
+target, so the bar for a third hike is high; CIBC expects a pause on 27 January, and we agree. The risk
+to that view is the currency, since a further fall would lift import prices. In Australia the debate is about
+how long the bank holds. With housing falling and unemployment rising, a further hike would need
+November’s CPI on 6 January to show the trimmed mean still climbing. A cut before mid-2027 looks
+just as unlikely, since the bank does not see inflation in the band until late 2027. The Fed’s dots imply
+two more hikes next year (Andra Markets 2026-154), which keeps both currencies on the defensive
+until US inflation turns.
+Three developments would change this view. The first is the tariff wall: the White House tied the
+stacked duties of September to Canada’s retaliation, after trade talks broke down in August, so a
+resumption of talks would lift the main weight on Canadian exports and on the currency with it. The
+second is the Australian trimmed mean: a further rise in November’s figure, due on 6 January, would
+push the board towards a sixth hike despite the housing slump, and the Australian dollar would likely
+rise with it. The third is the Fed. Its median official sees 4.6% at the end of 2027; if US inflation falls
+faster and the Fed stops short of that, the gaps that have done most of the damage this year would stop
+widening, and both currencies would recover part of their losses.
+Exhibit B. The calendar to the next decisions
+
+Date
+
+Country
+
+Release or event
+
+Why it matters
+
+15 Dec
+
+Canada
+
+CREA home sales, November
+
+Toronto prices −4.4% y/y
+
+17 Dec
+
+Australia
+
+Labour force, November
+
+unemployment at 4.9%
+
+6 Jan
+
+Australia
+
+Monthly CPI, November
+
+trimmed mean at 3.8%
+
+8 Jan
+
+Canada
+
+Labour force survey, December
+
+unemployment at 6.4%
+
+27 Jan
+
+Canada / US
+
+Bank of Canada and FOMC decisions
+
+pause or a third hike
+
+Feb 2027
+
+Australia
+
+RBA, first meeting of 2027
+
+hold expected
+
+Sources: CREA; Australian Bureau of Statistics; Statistics Canada; Bank of Canada; Federal Reserve; RBA. Toronto figure: Toronto
+Regional Real Estate Board, November.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CANADA AND AUSTRALIA
+
+5 OF 6
+
+first RBA move
+2027? not agreed
+talks broke
+down in August
+
+5.0 Our Reading
+
+favour AUD
+over CAD
+
+The dollar sets the price of both
+
+Canada and Australia show the limits of a small central bank in a year of a hiking Fed. Both have
+raised rates, both face falling house prices, and both currencies are weaker than they began the year.
+The difference is where each bank stands. The Bank of Canada has hiked into neutral with core
+inflation near target and a trade war at its border; we expect it to stop here, and with a 150-basis-point
+discount to the US and 50% tariffs, the Canadian dollar has no obvious support beyond oil. The RBA is
+restrictive against an inflation problem that is real, and its housing market will pay for it. We prefer the
+Australian dollar to the Canadian over the next quarter, on carry, long yields above Treasuries and
+copper and gas prices, but neither against the US dollar until the Fed’s path softens. The risk to that
+view is the Australian housing market: a fall towards 15% would bring the cut that markets are not yet
+pricing.
+
+reading: Canada has hiked to neutral and should stop; Australia must
+stay restrictive into a housing slump. prefer the Aussie to the loonie,
+not either to the dollar
+Methodology and Source Notes
+Method. This report is based on the Bank of Canada’s decision of 9 December 2026 (full statement as published by investingLive; the
+bank’s own site could not be reached) and of 28 October, the Reserve Bank of Australia’s media releases for 2026 and its statement of
+8 December, Statistics Canada’s releases of 4 December (labour force), 8 December (trade) and 11 December (national balance sheet),
+CREA’s October statistics, the Australian Bureau of Statistics’ releases of 19 November (labour force), 25 November (monthly CPI)
+and 2 December (national accounts), Cotality’s November home value index and White House fact sheets of 20 July, 8 September and
+23 October. Exchange rates are FRED noon buying rates to 4 December and Yahoo Finance hourly quotes at noon New York
+thereafter; ten-year yields are OECD monthly averages via FRED. Bank forecasts (CIBC, CBA, AMP, Capital Economics) are as
+reported and not independently checked. The Bank of Canada’s 2025 path is taken from its press releases of 29 January (cut to 3%), 12
+March (2.75%), 17 September (2.50%), 29 October (2.25%) and 10 December 2025 (held at 2.25%), as listed on bankofcanada.ca in
+search results; the 2026 statements were read through investingLive. Calculations marked Andra Markets arithmetic use rounded
+figures. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. Bank of Canada (rate announcement press releases, 2025 and 2026); Reserve Bank of Australia; Statistics Canada;
+Australian Bureau of Statistics; CREA; Toronto Regional Real Estate Board; Cotality; The White House; FRED (Board of Governors,
+IMF, OECD, EIA); Yahoo Finance; investingLive; CIBC; Andra Markets 2026-45, 2026-46, 2026-146, 2026-154 and 2026-158.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CANADA AND AUSTRALIA
+
+6 OF 6
+
+watch: 6 Jan
+CPI, tariffs

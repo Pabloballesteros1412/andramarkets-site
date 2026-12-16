@@ -1,0 +1,753 @@
+Andra Markets · Global Markets Research
+Equities · US Small Caps and Banks
+
+Thematic Research
+Report No. 2026-171 · Friday, 11 December 2026
+
+Analysis · The Bottom of the Market
+
+Nine Down Days: Regional
+Banks, Small Caps and the Cost
+of Higher for Longer
+The regional bank index fell for nine sessions in a row to 10 December, its longest losing
+run since the fund was launched in 2006, as the Fed hiked and an Indiana lender became
+the biggest bank failure in two and a half years. Small caps are still ahead of the S&P 500
+for the year, but not by much. This report looks at the part of the market that borrows at
+floating rates and lends against apartments.
+Global Markets Research · US Equity Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The SPDR S&P Regional Banking ETF (KRE) closed at $63.75 on 10
+R2000 −2.99%
+on 10 Dec
+
+December, down for a ninth straight session and 9.4% below its close of 27 November. No losing run
+in the fund’s history since 2006 has been longer; four lasted eight days, the last in April 2022. The
+Russell 2000 fell 2.99% on the same day, its worst since 5 November, and is 13.5% below its August
+record. The pressure comes through three channels. Funding costs rise with every Fed hike, and the
+Fed raised its range to 4.00-4.25% on 9 December with two more increases pencilled in for 2027
+(Andra Markets 2026-154). About a third of small-company debt is at floating rates. And commercial
+property, two thirds of it financed by smaller banks, is producing losses again: United Fidelity Bank
+failed on 27 November with apartment loans at the centre. The bottom of the market is where higher
+for longer is paid for first.
+KRE, 10 Dec
+
+Russell 2000, 10 Dec
+
+CRE at small banks
+
+Office CMBS delinquency
+
+$63.75
+
+−2.99%
+
+$2.12trn
+
+11.87%
+
+9th straight fall; −9.4%
+since 27 Nov
+
+2,653.03; −13.5% from 14
+Aug
+
+67% of bank CRE; 30% of
+their assets
+
+Trepp, November; overall
+7.73%
+
+longest run
+since 2006
+
+UFB: $5.9bn,
+FDIC cost
+$1.83bn
+
+Exhibit 1. SPDR S&P Regional Banking ETF (KRE) since January 2025 ($; daily change, %)
+
+high $77.93
+14 Aug
+
+KRE, USD (R1) 63.75
+
+70.00
+63.75
+
+60.00
+
+lowest close since 30 March
+
+April 2025: tariffs
+
+50.00
+
+Daily change (%)
+
+nine reds
+at the end
+
+0
+
+−10
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-10DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 10 December 2026. Lower panel: daily percentage change, Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NINE DOWN DAYS
+
+1 OF 6
+
+1.0 The Streak
+27 Nov $70.35
+→ $63.75
+
+Nine sessions, no news, one direction
+
+The streak began on the Monday after Thanksgiving and did not need a headline. KRE fell 1.32% on
+30 November and then every day to 10 December, by 0.14% on the quietest day and 2.15% on the
+worst; by the seventh session it had lost 6.71%, with Flagstar Bank leading and six other regional
+lenders at 52-week lows on volume of 34.5 million shares, nearly double the previous day, 24/7 Wall
+St. reported. The Fed’s decision on 9 December did not interrupt it, and the inflation report the next
+day extended it. By the close of 10 December the fund was at $63.75, its lowest since 30 March, and it
+was trading 1.7% lower again on Friday morning. Nothing broke; everything leaked, which is the
+pattern of a sector being repriced for a rate path rather than for an event.
+
+7 days to 8 Dec:
+volume 34.5m
+
+Exhibit 2. KRE’s daily changes, 27 November to 10 December 2026 (%)
+1.00%
+
++0.74%
+
+not one up day after Thanksgiving week
+
+9 Dec: the
+hike, −0.73%
+
+0.00%
+−0.37%
+
+−0.64%
+
+−0.76%
+
+−1.00%
+
+−0.14%
+−0.73%
+
+−1.32%
+
+−1.57%
+
+−2.00%
+
+−2.09%
+
+27 Nov
+
+30 Nov
+
+1 Dec
+
+2 Dec
+
+3 Dec
+
+−2.15%
+
+4 Dec
+
+7 Dec
+
+8 Dec
+
+9 Dec
+
+10 Dec
+
+Source: Yahoo Finance closes; Andra Markets arithmetic.
+
+Exhibit A. KRE’s longest losing streaks since its launch in June 2006
+
+Sessions
+
+From the close of
+
+To
+
+Change Backdrop
+
+9
+
+27 Nov 2026
+
+10 Dec 2026
+
+−9.4% second Fed hike; UFB failure
+
+8
+
+9 Oct 2007
+
+19 Oct 2007
+
+−11.9% start of the credit crisis
+
+8
+
+29 Dec 2015
+
+11 Jan 2016
+
+−10.8% oil and China sell-off
+
+8
+
+20 Sep 2018
+
+2 Oct 2018
+
+−6.8% Fed hiking into a flat curve
+
+8
+
+29 Mar 2022
+
+8 Apr 2022
+
+−10.3% first hikes of 2022
+
+Source: Yahoo Finance daily closes since 22 June 2006 (price only, excluding dividends); Andra Markets arithmetic. A streak counts
+consecutive lower closes.
+
+1.5 The Funding Squeeze
+2s10s: 14 bp
+on 9 Dec
+
+Regional banks earn the gap between what they pay depositors and what they charge borrowers, and
+the Fed is narrowing it from both sides. Deposit costs follow short-term rates up: the secured overnight
+financing rate rose to 4.15% on 10 December from 3.91% the day before, and the prime rate, set by
+convention three points above the Fed’s upper bound, moves to 7.25%. Lending yields follow longer
+rates, and those have not risen: the ten-year Treasury yielded 4.92% on 9 December, only 14 basis
+points above the two-year, narrower than the 18 basis points that 24/7 Wall St. called the flattest gap in
+nearly two years the day before. Bank margins were built while the Fed was still cutting, in 2025.
+Every hike since September has eaten into it, and the dots promise two more.
+
+2.0 The Property Book
+small banks:
+CRE = 30%
+of assets
+
+A flat curve and a rising floor
+
+Where the smaller banks are exposed
+
+The second channel is commercial real estate, and it runs almost entirely through the smaller banks.
+Banks outside the 25 largest held $2.12 trillion of commercial property loans on 25 November,
+according to the Federal Reserve’s H.8 data, against $918 billion at the largest banks. That is two thirds
+of all bank CRE lending, and 30% of the smaller banks’ total assets against 6% at the large ones.
+Small-bank CRE books have grown by 61% since the end of 2019 while the large banks’ have barely
+moved, so the risk has migrated to the balance sheets with the least diversification. The Federal
+Reserve’s November Financial Stability Report found commercial property prices down 1.3% in the
+year to June and called refinancing risk in the sector prominent.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOFR 3.91% →
+4.15% (10 Dec)
+
+NINE DOWN DAYS
+
+2 OF 6
+
+large banks:
+5.9%
+
+Exhibit 3. Commercial real estate loans at small and large US banks since December 2019 ($ billion)
+SMALL BANKS (R1) 2,119
+
+LARGE BANKS (R1) 918
+
++61% since
+2019
+
+2,119
+
+2,000
+1,800
+1,600
+1,400
+
+large banks: flat for seven years
+
+1,200
+1,000
+
+918
+
+2020
+
+2021
+
+FRED, WEEKLY, 04DEC2019-25NOV2026
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Andra Markets
+
+Source: Federal Reserve H.8 via FRED (CRESCBW027SBOG, CRELCBW027SBOG), weekly, seasonally adjusted, 4 December 2019 to
+25 November 2026. Small banks are domestically chartered banks outside the 25 largest; the series include reclassifications between
+groups.
+
+office 11.87%
+apartments
+8.25%
+
+The delinquency figures show where the stress has moved. Trepp’s CMBS delinquency rate fell 14
+basis points in November to 7.73%, its second monthly decline after a peak of 8.02% in September,
+and office loans improved by 46 basis points to 11.87%, still the worst of the five main property types.
+Apartment loans went the other way, to 8.25%. That is the newer problem. CRED iQ estimated after
+the September hike that loans holding 31% of the $136 billion of agency and CMBS apartment debt
+maturing by the end of 2028 would need $6.8 billion of fresh equity to refinance, and that each further
+quarter point adds about $900 million. Apartments were the asset banks considered safe; at today’s
+rates many of them do not cover their debt.
+
+Sep peak
+8.02%
+
+Exhibit B. CMBS delinquency rates by property type, November 2026 (%)
+
+Property type
+
+November
+
+Change on month Note
+
+Office
+
+11.87
+
+−0.46 pt most distressed, improving
+
+Multifamily
+
+8.25
+
+rising the newer problem
+
+Retail
+
+7.39
+
+rising
+
+Lodging
+
+5.94
+
+unchanged
+
+Industrial
+
+1.07
+
+falling
+
+All CMBS
+
+7.73
+
+−0.14 pt peak 8.02% in September
+
+Source: Trepp CMBS delinquency report for November 2026, as reported by Connect CRE, Multi-Housing News and Yahoo Finance;
+changes on month for the smaller sectors are as described in those reports.
+
+2.5 The Failure
+
+noncurrent loans
+$16.7m (Jun)
+→ $2.16bn (Q3)
+
+DSCR 0.74x
+
+United Fidelity, and Flagstar
+
+The streak began on the first trading day after regulators closed United Fidelity Bank of Evansville,
+Indiana, on Friday 27 November. First Citizens took over its $5.4 billion of deposits and most of its
+$5.9 billion of assets, and the FDIC estimated the cost to the deposit insurance fund at $1.83 billion,
+31% of assets. It was the seventh bank failure of the year and the largest since Republic First in April
+2024. Nearly 90% of its loans were secured by apartment buildings, Fortune reported, and noncurrent
+loans went from $16.7 million at the end of June to about $2.16 billion in the third quarter; the OCC
+had declared it critically undercapitalised in September. It did not fail because depositors ran; it failed
+because its borrowers stopped paying, which is why the market did not treat it as an isolated case.
+
+7th failure
+of 2026
+
+Flagstar is the listed version of the same story. The former New York Community Bancorp told
+investors in October that $1.7 billion of its $8.1 billion of loans on rent-regulated New York apartment
+buildings were on nonaccrual, with an average debt service coverage ratio of 0.74 times, meaning the
+rents cover less than three quarters of the interest and principal due; total nonaccrual loans were about
+$2.8 billion, and the bank pushed its turnaround into 2028. A rent freeze on stabilised buildings in New
+York has hardened the discount on those properties, GlobeSt reported on 30 November. For a bank
+whose collateral cannot raise rents, every rate increase is a straight loss of coverage.
+
+Flagstar: $1.7bn
+of $8.1bn rentregulated in
+nonaccrual
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NINE DOWN DAYS
+
+3 OF 6
+
+3.0 Small Caps
+R2000 +6.9%
+YTD
+S&P +2.9%
+
+Still ahead for the year, losing the second half
+
+The premise that small caps have been crushed is wrong for the year and right for the half. The Russell
+2000 closed at 2,653.03 on 10 December, 6.9% above the end of 2025, against 2.9% for the S&P 500;
+it led the large-cap index until late June, when the ratio between the two peaked. Since then the rate
+path has done the work. FTSE Russell reported that the Russell 2000 fell 7.2% in the third quarter
+while the Russell 1000 gained 1.8%, and attributed the gap to rising bond yields and expectations of
+further Fed increases. The two-year Treasury yield has risen from 3.47% at the end of 2025 to 4.78%,
+and the small-cap index has given back its whole relative gain. It fell for four sessions into the Fed
+meeting, rose 0.68% on the day of the hike and lost 2.99% the day after.
+
+Q3: R2000 −7.2%
+R1000 +1.8%
+
+Exhibit 4. Russell 2000 relative to the S&P 500 (2 January 2025 = 100) and the two-year Treasury yield (%, right)
+Russell 2000 / S&P 500
+
+relative peak
+26 Jun
+
+2-year Treasury yield (right)
+
+108
+4.8%
+105
+
+2y: 3.47% →
+4.78%
+
+4.6%
+
+102
+
+4.4%
+
+100
+
+4.2%
+99
+4.0%
+
+98
+
+3.8%
+
+95
+
+the hikes begin
+
+92
+
+3.6%
+3.4%
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes (^RUT, ^GSPC), 2 January 2025 to 10 December 2026; FRED (DGS2) to 9 December. A rising line
+means small caps are outperforming. Andra Markets arithmetic.
+
+≈ 1/3 floating
+vs 6-8% for
+the S&P 500
+
+The reason is the balance sheet. About a third of Russell 2000 company debt carries a floating rate,
+against 6% to 8% for S&P 500 companies, by Goldman Sachs Asset Management’s estimate, so the
+Fed’s hikes reach small-company income statements within a quarter rather than at the next
+refinancing. Around 40% of the index’s members have no earnings, according to FTSE Russell and
+Bloomberg data cited by Moneta, and interest expense absorbs about 31% of members’ earnings before
+interest, tax and depreciation, the heaviest share in at least six years, according to data cited by
+Benzinga. Profits are still growing: Royce Investment Partners reports that Russell 2000 earnings per
+share rose 19.5% in the third quarter. But the market is valuing the interest bill, not the growth, and the
+interest bill rises with every dot.
+Exhibit C. Where higher rates reach the bottom of the market
+
+Measure
+Floating-rate share of debt, Russell 2000
+
+Level Source
+≈ 30-33% GSAM (2025), 24/7 Wall St.
+
+Floating-rate share of debt, S&P 500
+
+≈ 6-8% GSAM (2025), 24/7 Wall St.
+
+Russell 2000 members without earnings
+
+≈ 40% FTSE Russell; Bloomberg via Moneta (30 Sep)
+
+Interest expense / EBITDA, Russell 2000
+
+≈ 31% Benzinga via IBKR Campus
+
+Average small-business short-term loan rate
+
+8.9% NFIB, November (+0.4 pt)
+
+Banks tightening C&I standards, small firms
+Prime rate
+
+net 5.1% Fed SLOOS, October (July: 1.8%)
+7.25% upper bound + 3 points, from 10 Dec
+
+Sources as listed; index-level estimates differ by provider and date and should be read as approximate. NFIB Small Business Economic
+Trends, 8 December 2026; Federal Reserve Senior Loan Officer Opinion Survey, October 2026.
+
+3.5 Main Street
+NFIB 95.2:
+lowest since
+Oct 2024
+
+The borrowers behind the banks
+
+The companies that regional banks lend to are saying the same thing. The NFIB small business
+optimism index fell 2.6 points to 95.2 in November, its fourth straight decline and the lowest since
+October 2024, against a consensus of 98.2; owners expecting better business conditions fell by a net 17
+points, hiring plans dropped three points and the average rate paid on short-term loans rose to 8.9%,
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NINE DOWN DAYS
+
+4 OF 6
+
+≈ 40%
+unprofitable
+
+the highest since January. Banks are starting to lean the same way: in the Fed’s October loan officer
+survey a net 5.1% tightened standards on commercial loans to small firms, up from 1.8% in July,
+against 1.7% for large and mid-sized companies. The tightening is mild, but it is aimed at the smallest
+borrowers, and it was measured before the December hike and before November’s payroll fall (Andra
+Markets 2026-156).
+
+expected
+conditions
+−17 pts
+
+Exhibit 5. Net share of banks tightening standards on commercial and industrial loans, by size of borrower (%)
+Small firms
+
+Large and middle-market firms
+
+40
+
+turning up
+again
+
+2023: the bank failures
+
+20
+5
+2
+
+0
+
+Q1 22
+
+Q3 22
+
+Q1 23
+
+Q3 23
+
+Q1 24
+
+Q3 24
+
+Q1 25
+
+Q3 25
+
+Q1 26
+
+Q3 26
+
+Source: Federal Reserve Senior Loan Officer Opinion Survey via FRED (DRTSCIS, DRTSCILM), quarterly, January 2022 to October
+2026 surveys.
+
+4.0 What to Watch
+
+recon: after
+the close today
+
+Index changes, deposits and January
+
+Three things decide whether the streak becomes a trend. The first is mechanical: FTSE Russell’s first
+December reconstitution in more than three decades takes effect after the close today, with about 125
+companies joining the Russell 2000 on its preliminary lists, so Friday’s volumes will be large and
+Monday’s prices more informative. The second is deposits: the weekly H.8 data will show whether
+small banks are paying up to keep funding after the hike. The third is the fourth-quarter results in
+January, when provisions for apartment and office loans will show whether United Fidelity was an
+outlier. KRE’s close of 30 March, $63.61, is the level that would make this the lowest close of the year,
+and the Fed meets again on 27 January.
+
+watch: KRE
+vs $63.61
+
+Exhibit D. The calendar for the bottom of the market
+
+Date
+
+Event
+
+What it tells us
+
+11 Dec, after close
+
+Russell US indexes reconstitution
+
+about 125 additions to the Russell 2000
+
+18 Dec
+
+H.8 bank balance sheets (week to 9 Dec)
+
+small-bank deposits into the hike
+
+Early Jan
+
+Trepp December CMBS delinquencies
+
+whether apartments keep rising
+
+12 Jan
+
+NFIB small business survey, December
+
+loan rates and expected conditions
+
+Mid-Jan
+
+Fourth-quarter bank results begin
+
+provisions for apartment and office loans
+
+27 Jan
+
+FOMC decision
+
+a third hike, or the pause small caps need
+
+Sources: FTSE Russell (13 November 2026); Federal Reserve release calendar; NFIB (second Tuesday of the month). Dates marked early
+or mid are Andra Markets expectations based on past reporting, not announced dates.
+
+5.0 Our Reading
+the risk:
+apartments,
+not deposits
+
+Not 2023, but not over
+
+This is not 2023. There is no run on deposits, the failure was a concentrated thrift resolved over a
+weekend, and small-cap earnings are still growing. But the market has correctly identified where
+higher for longer is paid for: banks whose margins are squeezed by a flat curve, whose collateral is
+apartment buildings that no longer cover their debt, and borrowers who pay floating rates. Each of
+those gets worse with each hike the Fed has pencilled in, and none gets better until the curve steepens
+or the Fed stops. We expect regional banks to underperform until fourth-quarter results show the size
+of the apartment problem, and small caps to trade with the two-year yield rather than with earnings.
+The case for buying the bottom of the market is a Fed that pauses in January; the dots say it will not.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NINE DOWN DAYS
+
+5 OF 6
+
+watch: H.8,
+January
+provisions
+
+reading: not a run, a repricing. the bottom of the market pays for
+higher for longer first; small banks and floating-rate borrowers lag
+until the Fed stops
+Methodology and Source Notes
+Method. This report is based on Yahoo Finance daily closes for KRE, the Russell 2000, the Russell 1000 and the S&P 500 (KRE
+history since 22 June 2006, price only); FRED series for Treasury yields (DGS2, DGS10), SOFR, the prime rate, commercial real
+estate loans by bank size (H.8) and the Senior Loan Officer Opinion Survey; the NFIB Small Business Economic Trends report for
+November (8 December); the Federal Reserve’s November 2026 Financial Stability Report; Trepp’s November CMBS delinquency
+report as reported by Connect CRE, Multi-Housing News and Yahoo Finance; CRED iQ’s apartment refinancing analysis via CRE
+Daily; FDIC and OCC statements on United Fidelity Bank as reported by ABA Banking Journal, Fortune, Bisnow and Fox Business;
+Flagstar’s third-quarter call (Yahoo Finance, Investing.com); 24/7 Wall St. (9 December), FTSE Russell, Royce, Moneta, Goldman
+Sachs Asset Management and Benzinga. Index-level balance-sheet estimates come from different providers and dates. The prime rate
+after the hike is the conventional upper bound plus three points; FRED had not yet published it. KRE’s streak record is Andra Markets
+arithmetic on Yahoo closes. The KRE price on 11 December is intraday. Data as of 11 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Federal Reserve Board (H.8, SLOOS, Financial Stability Report); FRED; FDIC; OCC; Yahoo Finance; NFIB;
+Trepp; CRED iQ; FTSE Russell; Royce Investment Partners; Goldman Sachs Asset Management; 24/7 Wall St.; ABA Banking
+Journal; Fortune; Bisnow; Fox Business; GlobeSt; Connect CRE; Multi-Housing News; CRE Daily; Moneta; Benzinga; Andra
+Markets 2026-53, 2026-154, 2026-156 and 2026-159.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NINE DOWN DAYS
+
+6 OF 6

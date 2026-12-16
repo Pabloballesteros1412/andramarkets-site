@@ -1,0 +1,814 @@
+Andra Markets · Global Markets Research
+Equities · European Defence
+
+Thematic Research
+Report No. 2026-195 · Friday, 11 December 2026
+
+Analysis · The Rearmament Trade in 2026
+
+Bigger Budgets, Fewer Winners:
+Europe’s Defence Stocks Split in
+2026
+Germany has just voted its largest defence budget since the Cold War, the order books of
+the large European groups are at records and NATO’s new target runs to 2035. Yet
+Rheinmetall, the stock that led the rearmament trade, has lost almost half its value this
+year and Czechoslovak Group two-thirds of its listing price, while Saab, Thales and BAE
+Systems keep climbing. This report explains the split: execution, not demand, now sets the
+prices. It reads the results, the budgets, the valuations, and what peace in Ukraine or war
+in the Gulf does to each name.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. In 2025 the sector rose together: Rheinmetall gained 154% and Saab 130%. In
+RHM −58%
+from 19 Jan
+
+Saab x3.1
+since 2024
+
+2026 it has come apart. Saab is up 33.7% this year, Dassault Aviation 30.2%, BAE Systems 24.3% and
+Thales 19.0%, while Rheinmetall has fallen 48.0% to €811 and is 58% below its January high. The
+demand is not in question. Rheinmetall’s backlog is €78.0 billion, Saab’s is up 80% in a year and the
+Bundestag has just set Germany’s 2027 defence spending at €139.4 billion. What the market now
+punishes is a missed delivery or a lost contract: Rheinmetall has cut its guidance twice and lost a
+frigate programme, and CSG has cut its margin target. A European sector index is up only about 7% in
+euros.
+Rheinmetall, 11 Dec
+
+Saab B, 2026
+
+German defence, 2027
+
+−48.0%
+
++33.7%
+
+€139.4bn
+
+€811 in 2026; €1,920 high
+on 19 Jan
+
+SEK 718.90; backlog SEK
+364bn, +80% y/y
+
+core €109.7bn + special
+fund €29.6bn
+
+2025: RHM
++154%
+Saab +130%
+
+two cuts, one
+frigate lost
+
+Europe A&D ETF (EUAD),
+2026
+
+−2.0%
+in dollars; about +7% in
+euros; +73.8% in 2025
+
+Exhibit 1. Five European defence stocks and a sector ETF since 2024 (31 December 2024 = 100; Rheinmetall in 2026,
+%)
+SAAB 309
+
+LEONARDO 218
+
+THALES 199
+
+BAE 185
+
+EUAD ($) 169
+
+RHEINMETALL 134
+
+Rheinmetall’s peak: autumn 2025
+
+309
+
+300
+
+RHM: from x3.3
+to x1.3
+
+250
+218
+199
+200
+185
+169
+
+150
+
+134
+
+100
+
+Rheinmetall change in 2026 (%)
+0
+
+−50
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2024-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes in local currency: Rheinmetall (Xetra), Saab B (Stockholm), BAE Systems (London), Thales (Paris),
+Leonardo (Milan) and the Select STOXX Europe Aerospace & Defense ETF (EUAD, in dollars), 31 December 2024 to 11 December 2026.
+Lower panel: Rheinmetall against its last 2025 close.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S DEFENCE STOCKS IN 2026
+
+1 OF 6
+
+1.0 The Split
+STOXX 600
++8.6%
+
+Same budgets, opposite years
+
+The rearmament trade of 2025 was a single bet on bigger budgets, and every name paid. This year the
+market has started to price the companies one by one. Of the ten European names in Exhibit 2, seven
+have beaten the STOXX Europe 600, up 8.6%, and three have lost heavily. The winners make aircraft,
+radars, missiles, submarines and air defence; the losers make land vehicles, ammunition and the
+gearboxes for tanks. In the United States the split runs the same way: Lockheed Martin is up 26.2%
+while Northrop Grumman is flat. In dollars the sector ETF EUAD is down 2.0%, because the euro has
+fallen 8.4% against the dollar (Andra Markets 2026-194); in euros it is up about 7%.
+Exhibit 2. Change in 2026: European defence stocks, US peers and the STOXX Europe 600 (%, local currency, 31
+December 2025 to 11 December 2026)
++33.7%
+
+Saab
+TKMS
+
++30.1%
+
+Hensoldt
+
++28.3%
+
+Lockheed Martin (US)
+
++26.2%
+
+BAE Systems
+
++24.3%
++19.0%
+
+Thales
+
++15.7%
+
+Leonardo
+
++12.3%
+
+RTX (US)
+
++8.6%
+
+STOXX Europe 600
+−0.3%
+
+Northrop Grumman (US)
+−30.2%
+
+Renk
+−48.0%
+
+Rheinmetall
+CSG (from €25 IPO price)
+
+air, sea and
+sensors on top
+
++30.2%
+
+Dassault Aviation
+
+land and
+ammunition last
+
+Lockheed +26%,
+Northrop flat
+
+−66.1%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance closes. CSG is measured from its €25 listing price of 23 January 2026. Kongsberg is left out because the demerger
+of Kongsberg Maritime in April makes its 2026 price change not comparable. Andra Markets arithmetic.
+
+1.5 Rheinmetall
+
+Growth of 38% is not enough
+
+sales +38%
+op. result +69%
+
+Rheinmetall’s problem is not growth. In the first nine months its sales rose 38% to €8.4 billion and its
+operating result 69% to €1.34 billion, and its backlog, including framework agreements, reached €78.0
+billion against €56.7 billion a year earlier. The problem is timing. On 5 November it cut its 2026 sales
+guidance for the second time, to about €13.2 billion from €13.7-14.2 billion, and its margin target to
+about 18.5% from 19%, because Germany’s Arminius order for Boxer vehicles ‘cannot be
+commissioned until next year’ and artillery ammunition is waiting for lot acceptance tests. Operating
+free cash flow was minus €1.7 billion as inventories were built. The shares fell 16.1% that day
+(Rheinmetall; Dow Jones).
+
+24 Jun:
+RHM −18.7%
+
+The larger blow came in June. On 24 June Germany scrapped the F126 frigate programme, which
+Rheinmetall was expected to lead, citing delays and cost overruns, and turned to TKMS for eight
+smaller MEKO A-200 frigates. Rheinmetall closed 18.7% lower that day; TKMS rose (Reuters via
+gCaptain; Yahoo Finance). Rheinmetall later took about €300 million out of its naval sales forecast
+(Breaking Defense). Its shares are now worth about 2.9 times this year’s sales guidance, on 28.5 times
+trailing earnings, below Thales, BAE Systems and Saab. A stock that sold for its backlog in 2025 now
+sells for its deliveries.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S DEFENCE STOCKS IN 2026
+
+2 OF 6
+
+FCF
+€−1.7bn
+
+8 MEKO A-200s
+to TKMS
+
+frigate to
+TKMS, 24 Jun
+
+Exhibit 3. Rheinmetall, TKMS, Hensoldt and Renk since June 2026 (1 June 2026 = 100; Rheinmetall daily change,
+%)
+TKMS 109
+
+HENSOLDT 113
+
+RENK 71
+
+RHEINMETALL 67
+120
+
+113
+109
+
+100
+80
+
+guidance cut,
+5 Nov
+
+71
+67
+
+60
+
+Rheinmetall daily change (%)
+0
+−10
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+YAHOO FINANCE, DAILY, 01JUN2026-11DEC2026
+
+Oct
+
+Nov
+
+Dec
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (Xetra), 1 June to 11 December 2026. Andra Markets rebasing and arithmetic.
+
+2.0 The Order Books
+
+Records everywhere
+
+Exhibit 4. Sales growth in the latest reported period (%)
++50.0%
+
+Kongsberg (Q3)
++38.0%
+
+Rheinmetall (9M)
++30.6%
+
+Saab (Q3, organic)
++14.2%
+
+Leonardo (9M)
+BAE Systems (2026 guide)
+
++9.0%
+
+Thales (9M, organic)
+
++8.1%
+
+CSG (9M)
+0.0%
+
+Kongsberg:
+NASAMS, JSM
+
++6.1%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
+Sources: Kongsberg Q3 2026 revenue (29 October); Rheinmetall nine-month sales (5 November); Saab Q3 organic sales growth (23
+October); Leonardo nine-month revenues (5 November, via Euronews and Il Sole 24 Ore); BAE Systems 2026 sales guidance, midpoint of
++8% to +10% (12 November); Thales nine-month organic sales growth (22 October); CSG nine-month revenue (via ČTK, 13 November).
+
+Gripen E for
+Ukraine SEK
+24.6bn
+
+The order books have never been larger. Saab booked SEK 65.8 billion of orders in the third quarter
+alone, against SEK 20.9 billion a year earlier, including SEK 24.6 billion for Gripen E fighters for
+Ukraine, SEK 10.1 billion for GlobalEye and SEK 8.7 billion for systems on German frigates, and its
+backlog reached SEK 364.2 billion. Kongsberg’s revenue grew 50% in the quarter and its backlog
+reached a record NOK 174.2 billion, with a NOK 10 billion NASAMS air-defence order from
+Belgium, a US Air Force order for Joint Strike Missiles and a framework agreement with the US
+Marine Corps. Thales’s orders rose 15% organically to €19.1 billion in nine months, Leonardo’s
+backlog passed €60 billion for the first time and BAE Systems has booked £33 billion of orders so far
+in 2026.
+Exhibit A. The latest results
+
+Company
+
+Period
+
+Growth
+
+Orders or backlog
+
+Guidance
+
+Rheinmetall
+
+9M
+
+sales +38%
+
+backlog €78.0bn
+
+cut: ~€13.2bn, ~18.5%
+
+Saab
+
+Q3
+
+sales +30.6% org.
+
+backlog SEK 364.2bn
+
+2023-27 targets kept
+
+Kongsberg
+
+Q3
+
+revenue +50%
+
+backlog NOK 174.2bn
+
+deliveries first
+
+Thales
+
+9M
+
+sales +8.1% org.
+
+orders €19.1bn
+
+top of +6-7%
+
+Leonardo
+
+9M
+
+revenue +14.2%
+
+backlog > €60bn
+
+orders up to ~€29.5bn
+
+BAE Systems
+
+2026
+
+guide +8-10%
+
+orders £33bn
+
+FCF up to ~£3.0bn
+
+CSG
+
+9M
+
+revenue +6.1%
+
+backlog €18bn
+
+margin cut to ~21%
+
+Sources: company releases of Rheinmetall (5 November), Saab (23 October), Kongsberg (29 October), Thales (22 October, via Hürriyet
+Daily News/AP) and BAE Systems (12 November); Leonardo via Euronews and Il Sole 24 Ore (5 November); CSG via ČTK and Expats.cz
+(13 November); Saab targets via Quartr.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S DEFENCE STOCKS IN 2026
+
+3 OF 6
+
+NASAMS: 18th
+nation, Belgium
+
+2.5 The Budgets
+
+The money is voted
+
+Exhibit 5. Germany’s core defence budget, 2026-2030 (€ billion; excludes the 2022 special fund)
+
++33% in 2027;
+x2.2 by 2030
+
+200.0
+
+183.7
+162.9
+
+153.9
+
+150.0
+109.7
+
+100.0
+
+82.7
+
+50.0
+
+0.0
+
+2026
+
+2027
+
+2028 (plan)
+
+2029 (plan)
+
+2030 (plan)
+
+Sources: Bundestag defence budget summary as reported by The Defense Post (28 November 2026): 2026 and 2027; federal financial
+plan for 2028-2030 as cited by the Atlas Institute (4 December 2026). The special fund adds €29.6 billion in 2027 and is to be spent by the
+end of 2027.
+
+procurement
+> €60bn
+
+On 27 November the Bundestag passed the 2027 budget by 316 votes to 260. Defence gets
+€139.4 billion, the most since the end of the Cold War: €109.7 billion in the core budget, up from
+€82.7 billion, and €29.6 billion from the special fund created in 2022, which runs out at the end of
+2027. More than €60 billion is earmarked for procurement. The financial plan lifts the core budget to
+€183.7 billion by 2030 (The Defense Post; Atlas Institute). Across NATO, the alliance’s July estimates
+show European allies and Canada spending about 2.5% of GDP on core defence this year, against the
+3.5% they agreed to reach by 2035. The budgets give the sector a decade of demand, but they reward
+the companies that can turn money into deliveries now.
+
+3.0 Valuations
+
+316 to 260,
+27 Nov
+
+The market pays for scarcity
+
+Exhibit 6. Trailing price-to-earnings ratios, 11 December 2026 (times)
+Hensoldt
+TKMS
+Kongsberg
+Renk
+Saab
+Thales
+RTX (US)
+BAE Systems
+Rheinmetall
+Dassault Aviation
+Leonardo
+Lockheed Martin (US)
+Northrop Grumman (US)
+CSG
+0.0x
+
+67.8x
+67.7x
+59.0x
+53.4x
+51.7x
+
+RHM 28.5x:
+below the pack
+
+37.7x
+33.4x
+30.9x
+28.5x
+28.1x
+25.8x
+21.7x
+17.9x
+8.4x
+
+10.0x
+
+20.0x
+
+30.0x
+
+40.0x
+
+50.0x
+
+60.0x
+
+70.0x
+
+Source: Yahoo Finance quote data, trailing twelve-month earnings per share, as of 11 December 2026. Consensus forward estimates are
+not shown because Yahoo’s coverage of them is uneven for European names.
+
+Hensoldt 68x,
+Kongsberg 59x
+
+The highest multiples now belong to the companies with scarce products: Hensoldt’s radars and
+sensors at 67.8 times trailing earnings, TKMS’s submarines and frigates at 67.7, Kongsberg’s missiles
+and air defence at 59.0 and Saab at 51.7. Thales and BAE Systems, with broad portfolios and steady
+cash, sit near 31-38 times. Rheinmetall, at 28.5, is now valued in line with Dassault Aviation and
+Leonardo and below BAE Systems, Thales, Saab, Kongsberg and Hensoldt. At the bottom is CSG, at
+8.4 times. It listed in Amsterdam in January at €25, the largest defence IPO on record, and is at €8.48.
+A short-seller’s report in May questioned the listing, and on 11 November it cut its 2026 operating
+margin target to about 21% from 24-25% as cheaper standard ammunition took a larger share; the
+shares fell 21.6% that day (ČTK; Yahoo Finance).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S DEFENCE STOCKS IN 2026
+
+4 OF 6
+
+CSG 8.4x,
+−66% from IPO
+
+Exhibit B. The scorecard, 11 December 2026
+
+Company
+
+Market value
+
+2026 change
+
+From 2026 high Main products
+
+BAE Systems
+
+£62.2bn
+
++24.3%
+
+Thales
+
+€56.2bn
+
++19.0%
+
+Saab
+
+SEK 388bn
+
++33.7%
+
+−1.5% Gripen, GlobalEye, missiles
+
+Rheinmetall
+
+€37.8bn
+
+−48.0%
+
+−57.8% vehicles, ammunition, air defence
+
+Leonardo
+
+€32.8bn
+
++15.7%
+
+−11.5% helicopters, electronics, vehicles
+
+Dassault Aviation
+
+€27.2bn
+
++30.2%
+
+at a high Rafale
+
+Hensoldt
+
+€10.9bn
+
++28.3%
+
+−2.0% radars and sensors
+
+CSG
+
+€8.5bn
+
+−66.1%*
+
+−74.3% ammunition, land systems
+
+TKMS
+
+€5.5bn
+
++30.1%
+
+−17.3% submarines, frigates
+
+Renk
+
+€3.7bn
+
+−30.2%
+
+−43.5% tank transmissions
+
+−8.6% submarines, munitions, combat aircraft
+at a high radars, air defence, space
+
+Sources: Yahoo Finance (market values and closes, 11 December 2026). *CSG from its €25 listing price. Kongsberg (NOK 341bn) is
+omitted from the price columns because of its April demerger. Andra Markets arithmetic.
+
+4.0 Peace and War
+10 Apr truce:
+RHM −5.6%
+
+Which names each one moves
+
+Two wars move these shares, and they move different names. Talk of peace in Ukraine hits the landsystems companies hardest: on 10 April, when Russia and Ukraine agreed an Easter truce, Rheinmetall
+fell 5.6%, Hensoldt 5.9% and Leonardo 5.3%, against 2.2% for Saab. The Gulf war lifts the missile
+and air-defence makers: on 2 March, the first trading day after the war began, BAE Systems rose 6.1%
+and Hensoldt 4.9% while Rheinmetall fell 2.2%. The Ukraine talks have since slowed. The last round,
+in Abu Dhabi on 10-11 November, produced a prisoner exchange, and on 9 December the Kremlin said
+it hoped they would resume by early 2027. A ceasefire would hit the sector for days; it would not cut
+budgets voted to 2030, and Europe would still have to rebuild its stocks.
+
+2 Mar: BAE
++6.1%
+
+Exhibit C. What to watch
+
+Date
+
+Event
+
+What it tells us
+
+1 Jan 2027
+
+German 2027 budget takes effect
+
+€109.7bn core, €29.6bn special fund
+
+Early 2027
+
+Arminius Boxer order
+
+whether Rheinmetall’s delayed sales arrive
+
+Early 2027
+
+Trilateral Ukraine talks
+
+the Kremlin hopes they resume
+
+19 Feb 2027
+
+BAE Systems full-year results
+
+cash and the 2027 guidance
+
+Q1 2027
+
+Full-year results across the sector
+
+2027 guidance after a year of cuts
+
+Sources: Bundestag via The Defense Post; Rheinmetall (5 November); Kremlin via Xinhua and A News (9 December); BAE Systems (12
+November).
+
+5.0 Our Reading
+prefer air,
+sea, sensors
+
+Pay for deliveries, not for backlog
+
+The rearmament trade has matured from a bet on budgets into a test of delivery. Demand is voted and
+long, so the risk has moved to execution: contracts that slip, programmes that are cancelled, margins
+diluted by cheaper products. We prefer the companies whose products are scarce and whose cash is
+coming in, Saab, Thales and BAE Systems, and we would pay up for air defence and sensors.
+Rheinmetall is now the cheapest large name in Europe and its backlog is real, but we would wait for
+the Arminius contract and a quarter of positive cash flow before buying. A Ukraine ceasefire would be
+a buying opportunity for the scarce names, not for those already late on their deliveries.
+
+r
+reading: the money is voted, so the market now pays for deliveries. prefe
+saab, thales and bae; wait for arminius and cash before rheinmetall
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S DEFENCE STOCKS IN 2026
+
+5 OF 6
+
+RHM: wait for
+Arminius
+
+Methodology and Source Notes
+Method. Share prices, market values and trailing price-to-earnings ratios are from Yahoo Finance as of 11 December 2026, in local
+currency; 2025 and 2026 changes use the last close of each year. Kongsberg’s shares are excluded from price comparisons because
+Kongsberg Maritime was demerged in April 2026 (Oslo Børs notices). Company figures are from the companies’ own releases for
+Rheinmetall, Saab, Kongsberg and BAE Systems; Thales’s from its release as reported by AP via Hürriyet Daily News; Leonardo’s
+from Euronews and Il Sole 24 Ore; CSG’s from ČTK via Expats.cz. The F126 decision is from Reuters as carried by gCaptain and
+Euronews; the Rheinmetall naval forecast from Breaking Defense; the German budget from the Bundestag summary as reported by
+The Defense Post and the Atlas Institute; NATO estimates as reported by Reuters (July); the Ukraine talks from Xinhua and A News.
+These secondary sources were not read in the original. Data as of 11 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Rheinmetall; Saab; Kongsberg; BAE Systems; Thales; Leonardo; CSG; Dow Jones; Reuters;
+gCaptain; Breaking Defense; Euronews; Il Sole 24 Ore; ČTK; Expats.cz; Hürriyet Daily News; The Defense Post; Atlas Institute;
+NATO; Xinhua; A News; Oslo Børs; Andra Markets 2026-194.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S DEFENCE STOCKS IN 2026
+
+6 OF 6

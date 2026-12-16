@@ -1,0 +1,733 @@
+A ndra M arkets · G lobal M arkets R esearch
+Technology · AI Infrastructure
+
+Thematic Research
+
+Report No. 2026-126 · Wednesday, 18 November 2026
+
+T hematic R esearch · AI C apex
+
+The Capex Curve Bends:
+SemiAnalysis Cuts 2028 AI Chip
+Spending by 28%, Nvidia Raises
+Its Outlook Anyway
+Days before Nvidia’s results, SemiAnalysis, one of the most closely followed independent
+semiconductor research firms, cut its forecast for global AI accelerator spending in 2028
+by 28% to $758 billion and in 2029-30 by about 40%, citing slower revenue growth at
+frontier AI labs, tighter financing and US construction delays. Nvidia answered on Tuesday
+by raising its fiscal 2028 growth outlook to about 75%. Bank of America’s fund managers
+cut tech exposure by the most since 2006. This report examines the cut in detail, tests it
+against the evidence, reconciles it with Nvidia’s guidance and sets out what it means for
+chips, memory, power and the AI trade.
+Global Markets Research · Technology Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. In an update to its Accelerator and HBM Model dated 13 November, analysts
+Myron Xie and Ivan Chiam left SemiAnalysis’s 2026 estimate of global AI accelerator spending
+broadly unchanged at about $392 billion but cut 2027 by 19% to $627 billion, 2028 by 28% to $758
+billion from $1.054 trillion, 2029 by 41% and 2030 by 40% to $923 billion, a reduction of $608 billion
+in the final year. Spending still rises every year, 60% in 2027 and 21% in 2028, but only 5% in 2029,
+against 37% and 28% previously. SemiAnalysis names three causes: a deceleration in net new
+annualised revenue at frontier AI labs in the third quarter, reduced appetite among debt and equity
+investors for data-centre projects without hyperscaler commitments, and US construction delays after
+the midterms, which it treats as an additional rather than primary factor. On Tuesday Nvidia raised its
+fiscal 2028 growth outlook to about 75%, implying roughly $741 billion of revenue, 7% above
+consensus. Two credible views of the same boom now differ by hundreds of billions of dollars, and
+markets must decide which one to price.
+
+forecast vs
+guidance
+
+2028 forecast
+
+2030 forecast
+
+N vidia FY28 outlook
+
+B of A tech overweight
+
+$758B
+
+$923B
+
+~+75%
+
+12%
+
+from $1.054T (−28%)
+
+−40%; still 2.4x 2026
+
+≈ $741B revenue
+
+from 37%; biggest cut since
+2006
+
+growth slows,
+not stops
+
+Exhibit 1. Semi Analysis global AI accelerator spending forecast ($ billion )
+Previous model ($ billion)
+1,600
+1,200
+800
+400
+0
+
+Updated model, 13 Nov ($ billion)
+
+$770B
+$392B
+
+$392B
+
+2026
+
+$1,054B
+$627B
+
+2027
+
+$1,531B
+
+$1,349B
+$758B
+
+2028
+
+$796B
+
+2029
+
+$923B
+
+old vs new
+
+2030
+
+Sources: SemiAnalysis Accelerator & HBM Model update (13 Nov 2026) as reported by BigGo Finance, OfficeChai, KuCoin/ChainThink
+and 456X Research. 2029 values derived from reported growth rates.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CAPEX CURVE BENDS
+
+1 OF 7
+
+1.0 What SemiAnalysis Changed
+
+the model
+
+Spending, shipments, memory and power
+
+SemiAnalysis’s accelerator model is used by investors and companies as a bottom-up estimate of how
+much the world will spend on AI chips, built from supply-chain data such as wafer starts, packaging
+capacity and memory shipments. The update arrived only eleven days after the previous version, which
+itself signals how quickly the inputs changed. The near term barely moved: 2026 stays near $392
+billion, and the 2027 total power forecast is almost unchanged, although spending for that year falls
+19%, implying cheaper systems or a different mix. The large changes are concentrated in 2028 to 2030,
+the years that depend on new data centres being financed and built. On SemiAnalysis’s numbers,
+spending still roughly doubles in two years and reaches $923 billion by 2030, more than twice the
+2026 level, so this is a forecast of slower growth, not of contraction. But the shape changes materially:
+in the previous model, annual growth stayed above 25% through 2029; now it falls to 21% in 2028 and
+5% in 2029 before recovering, a profile that looks less like an exponential and more like the first wave
+of a capital cycle followed by digestion.
+Exhibit 2. Annual growth in AI accelerator spending : previous vs updated model (%)
+
+100%
+
+Previous growth (%)
+96%
+
+Updated growth (%)
+
+the curve flattens after 2027
+
+80%
+
+60%
+
+60%
+
+37%
+
+40%
+
+28%
+21%
+
+20%
+
+16%
+
+14%
+5%
+
+0%
+
+2027
+
+2028
+
+2029
+
+2030
+
+Sources: OfficeChai and 456X Research (updated growth: 60%, 21%, 5%, 16%; previous 2028 37% and 2029 28%); previous 2027 and
+2030 growth derived from reported levels.
+
+The distribution of the cuts is as important as the total. Nvidia bears most of them: its shipments,
+measured by compute revenue, were cut 22% for 2027 and 39% for 2028, and it accounts for about
+66% of the reduction in accelerator silicon area over five years. AMD’s spending outlook was cut 29%,
+35% and 32% for 2028, 2029 and 2030, and its total-power outlook by up to 57%. Broadcom, which
+designs custom accelerators for Google, Meta and others, was cut only 11% across 2026 to 2030, and
+several commentators described it as resilient, consistent with the view that hyperscalers with their
+own chips and contracted capacity are better able to finance spending than independent AI clouds. The
+memory and power implications are significant: high-bandwidth memory bit demand for 2028 falls
+30%, slightly more than spending, and AI accelerator power demand in 2030 falls 34%, which matters
+for utilities, gas-turbine makers and data-centre developers whose plans assumed the earlier curve
+(Andra Markets 2026-110).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CAPEX CURVE BENDS
+
+2 OF 7
+
+who loses
+
+Exhibit 3. Semi Analysis forecast cuts by company and component (%)
+
+Nvidia and-35%
+AMD hit hardest
+
+AMD spend 2029
+AMD spend 2028
+
+-29%
+
+Nvidia shipments 2028
+
+-39%
+
+Nvidia shipments 2027
+
+-22%
+
+HBM bit demand 2028
+
+-30%
+
+Power demand 2030
+
+-34%
+
+Wafer area 2026-30
+
+-17%
+
+Broadcom custom 2026-30
+
+-11%
+-45%
+
+-40%
+
+-35%
+
+-30%
+
+-25%
+
+-20%
+
+-15%
+
+-10%
+
+-5%
+
+0%
+
+Sources: Yahoo Finance/TIKR (Nvidia shipments, Broadcom); Toobit and Longbridge (AMD spending); Futu and BigGo (HBM, power,
+wafer area).
+
+2.0 Why: The Three Causes
+
+1. lab ARR
+
+Lab revenue, financing and politics
+
+Slower lab monetisation. SemiAnalysis says net new annualised recurring revenue among frontier AI
+labs decelerated in the third quarter, so it reset its expectations for token revenue across the ecosystem
+and trimmed compute additions to levels that revenue can realistically cover. The firm stresses that it
+remains more bullish than consensus on the labs’ long-run monetisation, but that average market
+expectations ultimately determine whether infrastructure can be financed. Public data support the
+observation at the largest lab with disclosed numbers. Anthropic’s revenue rose from about $4.7 billion
+in the first quarter to $11.6 billion in the second and $17.0 billion in the third, according to its S-1; on
+our arithmetic the dollar increase fell from about $6.8 billion in the second quarter to $5.4 billion in the
+third, a 21% decline in net new revenue even as total revenue kept climbing. Percentage growth fell
+from roughly 144% quarter on quarter to 47%. That is still extraordinary growth, but it is the kind of
+second-derivative slowdown that capital markets notice when they are being asked to fund trilliondollar build-outs.
+Exhibit 4. Anthropic quarterly revenue and net new revenue ($ billion )
+
+growth slows in dollars, too
+
+Anthropic quarterly revenue ($ billion)
+
+Net new revenue vs prior quarter ($ billion)
+
+$20.00B
+
+$16.96B
+$16.00B
+
+$11.56B
+
+$12.00B
+$8.00B
+
+$6.83B
+$5.40B
+
+$4.73B
+$4.00B
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: Anthropic S-1 and S-1/A (H1 2026 $16.29B, Q2 $11.56B, Q3 $16.96B); Q1 derived; net new revenue is Andra Markets
+arithmetic.
+
+Tighter financing. The second cause is reduced appetite from debt and equity providers for datacentre projects that lack purchase commitments from major cloud companies. This is the channel
+Andra Markets has tracked all autumn: CoreWeave’s unsecured bonds yielded close to 16% in October
+and its debt has reached $47 billion with quarterly interest above $1 billion (2026-81 and 2026-113);
+AI-related bond issuance has reached about $419 billion this year; and the 10-year Treasury yield is
+back above 5% (2026-119). Nvidia itself is increasingly underwriting demand: it disclosed $118 billion
+of guarantees at the end of the third quarter, including $105 billion of credit support for land, power
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CAPEX CURVE BENDS
+
+3 OF 7
+
+2. financing
+
+and shell capacity at the PORTS-Pike campus in Ohio, and its holdings of private AI companies have
+nearly tripled this year (2026-125). When suppliers must guarantee their customers’ financing, that is
+evidence that the market alone is not providing it on acceptable terms.
+
+3. politics
+
+Construction delays. The third factor is politics. Voters restricted data centres in 38 of 39 local ballot
+measures on 3 November, and governors-elect in Texas, Michigan and Georgia have discussed
+moratoria (Andra Markets 2026-91); UBS estimated that about 30% of 2028 capacity additions could
+be delayed. SemiAnalysis incorporates expected US construction delays but treats them as an added
+headwind rather than the main driver, and BigGo notes the firm stresses that slowing revenue and
+tighter financing dominate. The Federal Reserve adds a fourth, related pressure: officials now describe
+the AI build-out as a source of demand overheating, and markets price further rate rises (2026-109 and
+2026-123), raising the cost of capital for exactly the projects SemiAnalysis is marking down.
+
+3.0 Nvidia’s Answer
+
+75% growth and a $2.5 trillion backlog
+
+Nvidia’s results on Tuesday offered the opposite reading. Interim CEO Colette Kress raised the
+company’s fiscal 2028 revenue growth outlook to about 75% from 70%, off a higher fiscal 2027 base;
+CNBC calculates that this implies about $741 billion of revenue, roughly 7% above the FactSet
+consensus of $692 billion. Kress said the outlook takes into account data-centre readiness, the strength
+and durability of end-customer demand and customers’ access to capital, precisely the variables
+SemiAnalysis cut, and that supply of chips, advanced packaging and memory is coming together. She
+added that hyperscalers’ cloud backlog had risen to $2.5 trillion from $2 trillion three months earlier
+and that hyperscale revenue grew 23% sequentially to $60 billion, with ACIE revenue, which includes
+AI clouds and labs, up 18% to $47 billion and nearly three times its level a year earlier. Board chair
+Harvey Jones also said the board has no intention of reinstating Jensen Huang. Nvidia’s shares rose
+about 3% to 5% after hours and before the open on Wednesday.
+Exhibit 5. Hyperscalers ’ cloud backlog cited by Nvidia ($ trillion )
+Hyperscalers’ cloud backlog cited by Nvidia ($ trillion)
+$3.0T
+
+$2.5T
+
+$2.5T
+$2.0T
+
+Nvidia’s counter-evidence
+
+$2.0T
+
+$1.5T
+$1.0T
+$0.5T
+$0.0T
+
+Three months earlier
+
+End of Q3 FY27
+
+Source: Kress on the Q3 FY27 call as reported by Digital Today.
+
+4.0 Reconciling the Two Views
+
+not like
+for like
+
+Calendars, definitions and who carries the risk
+
+At first sight the numbers are irreconcilable. Nvidia’s fiscal 2028 runs from February 2027 to January
+2028, roughly calendar 2027, and its implied revenue of about $741 billion exceeds SemiAnalysis’s
+estimate of $627 billion for all AI accelerator spending in 2027, across every vendor. But the measures
+differ. Nvidia’s revenue includes networking, CPUs, complete rack systems, software and its Edge
+business, while SemiAnalysis’s accelerator spend is a narrower category; Nvidia also books revenue
+when it ships to cloud providers and manufacturers, sometimes before systems are deployed. The two
+can be broadly consistent if networking and systems content per accelerator rises sharply, as it does
+with rack-scale Vera Rubin. The more meaningful divergence is in 2028 and beyond, where
+SemiAnalysis sees growth of 21% and 5% and Nvidia has given no guidance. In other words, Nvidia’s
+raised outlook and SemiAnalysis’s cut can both be right for 2027, with the disagreement concentrated
+in what happens once the current wave of contracted capacity has been delivered. The test will come in
+2027, when hyperscalers set 2028 budgets and when neoclouds seek to refinance the debt raised in
+2025-26.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CAPEX CURVE BENDS
+
+4 OF 7
+
++75%
+
+Exhibit 6. Nvidia ’s implied FY28 revenue vs Semi Analysis ’s 2027 market estimate ($ billion )
+
+not like for like, but telling
+
+$ billion
+800
+
+$741B
+
+$692B
+
+700
+
+$627B
+
+600
+500
+400
+300
+200
+100
+0
+
+Nvidia FY28 implied (+75%)
+
+FactSet FY28 consensus
+SemiAnalysis 2027 total accelerator capex (all ven
+
+Sources: CNBC (Nvidia FY28 ~$741.4B at +75%; FactSet consensus $692.35B); SemiAnalysis (2027 $627B). Definitions differ: Nvidia
+revenue includes networking, CPUs, systems and Edge; SemiAnalysis covers accelerator spending.
+
+Exhibit 7. 2028 AI spending forecasts : Semi Analysis vs consensus tracked by Bernstein ($ billion )
+AI accelerator / AI capex forecast for 2028 ($ billion)
+1,800
+
+a gap of ~$850B
+$1,600B
+
+1,500
+1,200
+900
+
+$758B
+
+600
+300
+0
+
+SemiAnalysis 2028
+
+Bernstein-tracked consensus 2028
+
+Sources: SemiAnalysis via OfficeChai; Bernstein tracker via OfficeChai (consensus 2028 capex ~$1.6T, a broader capex measure). Not
+directly comparable; shown to illustrate the range of views.
+
+5.0 The Investor Mood
+
+Fund managers cut tech by the most since 2006
+
+The SemiAnalysis update landed in a market already reducing exposure. Bank of America’s November
+fund manager survey, conducted from 6 to 12 November among about 170 to 190 managers running
+roughly $460 billion to $530 billion, found the net share overweight technology fell to 12% from 37%,
+the largest one-month drop since June 2006. A record net 38% said companies are overinvesting, 52%
+expect at least one AI hyperscaler to announce a capex cut within six months, up from 30%, and only
+16% want companies to spend more on capital projects, the lowest since May 2020. An AI bubble was
+named the top tail risk by 34%, and an AI hyperscaler credit event by 31%. BofA’s Michael Hartnett
+summarised the message as ‘pause AI capex’. Yet cash levels fell to 3.6% and only 3% expect a
+recession, so investors are rotating within equities rather than leaving them; long semiconductors
+remains the most crowded trade at 39%, which leaves room for further selling if the narrative
+deteriorates.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CAPEX CURVE BENDS
+
+5 OF 7
+
+37% → 12%
+
+Exhibit 8. Bank of America fund manager survey (%)
+October
+
+the mood turned in a month
+
+November
+
+60%
+
+52%
+50%
+40%
+
+38%
+
+37%
+
+34%
+30%
+
+30%
+
+23%
+20%
+
+12%
+10%
+
+Overweight tech (net %)
+Expect a hyperscaler capex
+Saycutcompanies
+(%)
+overinvest (net %, record)
+AI bubble top tail risk (%)
+Sources: BofA Global Fund Manager Survey, November 2026, as reported by Bloomberg, Crypto Briefing, Startup Fortune, Poland
+Insight and MLQ. October value for ‘overinvest’ not reported (blank).
+
+6.0 Who Is Exposed
+
+Chips, memory, power and the neoclouds
+
+Exhibit A. Read-across of the SemiAnalysis cut
+
+Group
+
+Exposure
+
+Why
+
+Nvidia
+
+high (model), low
+(near term)
+
+largest share of cuts in 2027-28; but FY28 guide
+raised
+
+AMD
+
+high
+
+spending cut ~30%+ for 2028-30; challenger
+depends on new capacity
+
+Broadcom, custom chips
+
+lower
+
+hyperscaler-backed programmes more
+financeable
+
+HBM makers (SK Hynix, Samsung,
+Micron)
+
+medium-high
+
+2028 bit demand −30%, after a pricing boom
+
+Power and equipment (CEG, NRG, GE
+Vernova, Vertiv)
+
+medium
+
+2030 power demand −34%; contracted capacity
+safer
+
+Neoclouds (CoreWeave, Nebius)
+
+high
+
+financing is the binding constraint
+
+TSMC
+
+medium
+
+wafer area 2026-30 −17%; diversified
+customers
+
+Andra Markets assessment based on SemiAnalysis’s reported revisions; illustrative.
+
+the weak
+link
+
+The common thread is financing. Companies whose customers are hyperscalers with large cash flows,
+such as Broadcom’s custom-chip business and TSMC, are least exposed to a world in which capital
+becomes more selective. Companies whose growth depends on independent AI clouds and labs that
+must raise money, such as CoreWeave, Nebius and, at the margin, Nvidia’s ACIE segment, are most
+exposed. Memory makers face a double risk: lower 2028 volumes after a year in which prices rose so
+fast that they squeezed even Nvidia’s margins (Andra Markets 2026-125). Power producers with longterm, customer-funded contracts, like Constellation and NRG, are relatively protected, while
+developers building on speculation are not.
+
+7.0 History: How Capex Forecasts Turn
+
+The telecom precedent
+
+Infrastructure cycles rarely end with a sudden collapse in demand; they end when the cost of financing
+future capacity rises faster than the revenue it can earn. In 1999-2000, forecasts of internet traffic
+growth justified record telecom capex; when carriers struggled to finance more fibre, orders for
+equipment from Cisco, Lucent and Nortel fell abruptly, even though traffic kept growing (Andra
+Markets 2026-92 and 2026-109). The AI cycle differs in important ways: the largest buyers are
+profitable, AI revenue is real and growing quickly, and chips depreciate over a few years rather than
+decades. But the mechanism SemiAnalysis describes, a revenue second derivative that slows while
+financing tightens, is the same one that turned that cycle. The key difference this time is visibility:
+forecasters are cutting in advance, and the market is pricing it before orders fall.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CAPEX CURVE BENDS
+
+6 OF 7
+
+2000-01
+
+8.0 What to Watch
+
+Evidence that will settle the debate
+
+Exhibit B. Signals
+
+Signal
+
+Bull reading
+
+Bear reading
+
+When
+
+Anthropic IPO pricing and
+trading
+
+priced above range; trades well
+
+weak debut; cost of capital
+up
+
+18-19 Nov
+
+Frontier lab revenue
+disclosures
+
+net new ARR re-accelerates
+
+further deceleration
+
+quarterly
+
+Hyperscaler 2027 capex
+guidance
+
+above $1T
+
+flat or cut (52% expect a
+cut)
+
+late Jan-Feb
+2027
+
+Neocloud financing
+
+spreads narrow; refinancings
+succeed
+
+failed deals; guarantees
+grow
+
+ongoing
+
+Nvidia receivables and
+guarantees
+
+stable
+
+rising faster than revenue
+
+quarterly
+
+Fed path
+
+pause
+
+more hikes
+
+9 Dec
+
+Andra Markets selection.
+
+9.0 Our Reading
+
+A healthier, slower curve or the start of digestion?
+
+SemiAnalysis has not called the end of the AI build-out; it has called the end of the assumption that
+spending can keep doubling regardless of who pays for it. Its forecast still has accelerator spending
+more than doubling between 2026 and 2030. What it removes is the steep middle of the curve, and
+with it some of the earnings that markets had begun to extrapolate for Nvidia, AMD, memory makers
+and power suppliers in 2028-30. Nvidia’s raised outlook is credible for the next fourteen months
+because it rests on contracted orders, a $2.5 trillion cloud backlog and secured supply; it says less
+about 2029. For investors, the practical implication is that the AI trade is splitting by financing quality:
+suppliers to cash-rich hyperscalers look more resilient than businesses that depend on capital markets
+funding independent AI labs and clouds. The Anthropic IPO, pricing tonight, is therefore more than a
+single company event: a strong reception would ease financing for the whole lab ecosystem and argue
+against SemiAnalysis’s cut; a weak one would confirm it. This is analysis, not investment advice.
+
+reading: an independent model cut the AI capex curve as Nvidia raised
+its outlook. both can be right for 2027; financing will decide 2028-30
+Methodology and Source Notes
+Method. This report summarises SemiAnalysis’s Accelerator & HBM Model update of 13 November 2026 as reported by BigGo
+Finance, OfficeChai, KuCoin/ChainThink, Futu, Toobit, Longbridge, 456X Research, Yahoo Finance/TIKR and Stocktwits, NVIDIA’s
+Q3 FY27 results and call as reported by CNBC, GuruFocus, Investing.com, CoinDesk and Digital Today, Bank of America’s
+November Fund Manager Survey as reported by Bloomberg, Crypto Briefing, Startup Fortune, Poland Insight and MLQ, and
+Anthropic’s S-1 filings. We have not had access to the SemiAnalysis model itself. Disclosure: Andra Markets prepares its research
+with the assistance of Claude, developed by Anthropic, which is discussed in this report. Not a recommendation on any security.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. SemiAnalysis (as reported); BigGo Finance; OfficeChai; KuCoin/ChainThink; Futu; Toobit; Longbridge; 456X
+Research; Yahoo Finance/TIKR; Stocktwits; CNBC; GuruFocus; Investing.com; CoinDesk; Digital Today; Bank of America (via
+Bloomberg and others); Anthropic S-1; Andra Markets 2026-81, 2026-91, 2026-92, 2026-109, 2026-110, 2026-113, 2026-119, 2026123 and 2026-125.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CAPEX CURVE BENDS
+
+7 OF 7
+
+the verdict

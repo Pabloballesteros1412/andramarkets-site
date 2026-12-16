@@ -1,0 +1,769 @@
+Andra Markets · Global Markets Research
+Macro · China
+
+Thematic Research
+Report No. 2026-166 · Friday, 11 December 2026
+
+Analysis · China in December
+
+Booming Abroad, Stalling at
+Home: China Ends 2026 at Two
+Speeds
+Exports rose 30.2% in November, factory-gate prices are up 5.3% and the yuan has gained
+4.7% this year against a strong dollar. At home, retail sales grew 0.4% in October,
+investment is down 8.1% and bank lending shrank. The work conference of 9-10 December
+chose jobs and stability over a large stimulus. This report reads the data, the conference
+and the markets.
+Global Markets Research · Asia Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. China ends 2026 as two economies. The one the world sees is booming:
+
+loans: first
+October
+contraction
+
+customs data on 8 December showed exports up 30.2% from a year earlier and imports up 41.8%, the
+fastest since May 2021, and the trade surplus for the first eleven months reached a record $1.16 trillion.
+Factory-gate prices rose 5.3%, pushed by energy and AI hardware. The one households live in is not:
+retail sales rose 0.4% in October, fixed-asset investment fell 8.1% in the first ten months, new home
+prices are still falling and banks recorded their first October contraction in new loans. The work
+conference chose not to bridge the gap with money: it put employment first, promised to ‘stabilise
+investment and reverse its decline’ and kept the deficit ‘appropriate’. Investors read it as no fresh
+stimulus. The Hang Seng is 20.5% below its January high, while the yuan holds near 6.68 per dollar
+against the strongest dollar since March 2025.
+Exports, November
+
+Producer prices, Nov
+
+USD/CNY, 11 Dec
+
+Hang Seng, 11 Dec
+
++30.2%
+
++5.3%
+
+6.68
+
+−20.5%
+
+imports +41.8%; year on
+year, $
+
+CPI +0.6%; October PPI
++5.7%
+
+yuan +4.7% in 2026; DXY
++7.3%
+
+22,227; from 27,968 on 29
+Jan
+
+surplus
+$1.16trn, a
+record
+
+CEWC:
+9-10 Dec
+
+Exhibit 1. USD/CNY since January 2025, and the dollar index (yuan per dollar; DXY % change from 31 December
+2024)
+
+≈ 6.65 in early
+November
+
+USD/CNY (R1) 6.68
+
+7.20
+
+FX reserve ratio raised, 3 Nov
+
+7.35 in April 2025
+
+7.00
+6.80
+6.68
+
+dollar up,
+yuan holds
+
+Dollar index, % change from 31 Dec 2024
+
+0
+−5
+−10
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily data (CNY=X, DX-Y.NYB), 2 January 2025 to 11 December 2026 (11 December intraday). A falling line is a
+stronger yuan. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BOOMING ABROAD, STALLING AT HOME
+
+1 OF 6
+
+1.0 The Trade Boom
+forecast +30.5%;
+October +35.2%
+
+to the US +40.2%
+(low base)
+
+Imports catch up with exports
+
+The General Administration of Customs reported on 8 December that exports rose 30.2% in dollar
+terms in November to $429.7 billion, a touch below the 30.5% median of a Reuters poll and slower
+than October’s 35.2%. Imports rose 41.8% to $312.2 billion, beating the 40% forecast, and have now
+outpaced exports for two months. The monthly surplus was $117.5 billion, below the $122 billion
+expected. What China sells has changed: high-tech products rose 57.6% and made up 32.3% of
+November exports, 5.6 points more than a year earlier, and over eleven months exports of integrated
+circuits and 3D printers doubled. Much of that is price. Semiconductor export value rose about 112%
+in eleven months while volumes grew about 3.1%, according to customs data cited by Reuters, as a
+global memory shortage lifted chip prices.
+By destination, exports to the United States rose 40.2% from a base depressed by last year’s tariffs and
+those to the European Union 24.6%, the AP reported, while trade with ASEAN rose 24.8% in yuan
+terms over eleven months. Imports of electromechanical products, which include chips, rose 35.8% in
+eleven months, and Feng Lin of Orient Golden Credit Rating told the Global Times that net exports
+should still add about 1.3 percentage points to fourth-quarter growth. The surplus is the part the rest of
+the world reacts to: at $1.16 trillion it is on course to beat last year’s record of nearly $1.2 trillion, and
+Barclays expects about $1.25 trillion.
+Exhibit A. November’s data against expectations
+
+Release (date)
+
+November
+
+October
+
+Forecast Note
+
+Exports, $ y/y (8 Dec)
+
++30.2%
+
++35.2%
+
++30.5% high-tech +57.6%
+
+Imports, $ y/y (8 Dec)
+
++41.8%
+
++41.6%
+
++40.0% fastest since May 2021
+
+Trade surplus (8 Dec)
+
+$117.5bn
+
+$105.3bn
+
+≈ $122bn 11 months: $1.16trn
+
+CPI, y/y (10 Dec)
+
++0.6%
+
++0.7%
+
++0.6% food −3.7%
+
+PPI, y/y (10 Dec)
+
++5.3%
+
++5.7%
+
++5.2% m/m −0.3%
+
+Manufacturing PMI (30 Nov)
+
+49.4
+
+49.3
+
+New yuan loans (14 Dec)
+
+due
+
+−¥100bn
+
+high-tech
+32.3% of exports
+chips: value
++112%,
+volume +3.1%
+
+net exports:
++1.3 pts of Q4
+GDP
+
+n/a new orders 49.4
++¥145bn first October contraction
+
+Sources: General Administration of Customs via Reuters, AP and MLQ.ai; National Bureau of Statistics (CPI, PPI and PMI releases);
+People’s Bank of China via Trading Economics; forecasts are Reuters polls.
+
+Exhibit 2. China’s exports and imports, seasonally adjusted, January 2024 to September 2026 ($ billion; surplus
+below)
+Exports
+400
+
+Imports
+430
+
+the 2026 jump
+
+300
+
+both legs up
+in 2026
+
+292
+
+200
+Trade surplus ($ billion)
+100
+0
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026
+
+Source: OECD Main Economic Indicators via FRED (XTEXVA01CNM667S, XTIMVA01CNM667S), monthly, seasonally adjusted, latest
+September 2026. October and November customs data are not yet in the series. Lower panel: Andra Markets arithmetic.
+
+1.5 The Prices
+PPI negative
+until March
+
+Inflation at the factory, not in the shops
+
+The price data show where the boom comes from. Producer prices rose 5.3% on the year in November,
+down from 5.7% in October, the highest in more than four years, and slightly above the 5.2% expected.
+Only in March did they stop falling, after 41 months of declines. The National Bureau of Statistics puts
+nearly all of the rise in the means of production: mining prices are up 22.8% and raw materials 11.6%,
+while consumer-goods prices fell 0.4%. Producers’ own purchase prices rose 8.4%, with fuel and
+power up 21.8%, more than the 5.3% they charge, so the squeeze falls on the middle of the chain. The
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BOOMING ABROAD, STALLING AT HOME
+
+2 OF 6
+
+mining +22.8%
+fuel, power
++21.8%
+
+bureau tied October’s rise to ‘higher international energy prices, seasonal demand for heating fuels,
+and growing demand from artificial intelligence’; November’s first monthly fall since July followed
+the drop in oil (Andra Markets 2026-163).
+Exhibit 3. Consumer and producer prices, July 2025 to November 2026 (% change on a year earlier)
+Producer prices
+6.0%
+4.0%
+
+Consumer prices
+
+PPI: 5.7% in October, a four-year high
+
+5.3%
+
+gap: 4.7 pts
+
+2.0%
+0.6%
+
+0.0%
+−2.0%
+−4.0%
+
+PPI turns positive, March
+Jul 25
+
+Sep 25
+
+Nov 25
+
+Jan 26
+
+Mar 26
+
+May 26
+
+Jul 26
+
+Sep 26
+
+Nov 26
+
+Source: National Bureau of Statistics of China, monthly CPI and PPI releases (latest 10 December 2026). From January 2026 both
+indices use 2025 as the base period; the bureau estimates the effect on annual rates at under 0.1 point.
+
+vegetables −23.6%
+pork −9.0%
+
+Consumer prices tell the other story. The CPI rose 0.6% in November, as forecast, and fell 0.2% on the
+month; food prices fell 3.7% on the year, with fresh vegetables down 23.6% and pork 9%, while
+services rose 1.0% and core inflation held at 0.8%. Over eleven months the CPI has averaged 0.9%,
+against an official goal of about 2%. A gap of 4.7 points between factory and shop prices is not a sign
+of strong demand: it means firms that buy energy and components cannot pass the cost to households,
+who are not spending. That reading is consistent with the non-manufacturing survey, where the inputprice index fell to 49.1 and the sales-price index to 47.7 in November.
+
+2.0 The Home Economy
+target 4.5-5%,
+lowest on record
+
+IP, retail sales:
+both missed
+loan growth
+4.7%, Oct
+
+11-month CPI
+average 0.9%
+
+Shoppers, builders and banks
+
+Growth is on target on paper. Gross domestic product rose 4.5% in the third quarter and 4.6% in the
+first nine months, inside the 4.5-5% range set in March, the lowest target on record. The monthly data
+are weaker. In October industrial output grew 4.8%, against 5.3% expected, and retail sales 0.4%,
+against 0.8%; urban sales rose only 0.2%. Fixed-asset investment fell 8.1% in the first ten months, with
+property development down 21.6%, infrastructure 5.1%, manufacturing 2.9% and private investment
+11.4%. The strength is in industry and technology: high-tech manufacturing output rose 17.6% in
+October and investment in information services 20.5% this year. The November PMIs, at 49.4 for
+manufacturing and 49.7 for non-manufacturing, do not suggest a turn.
+Credit confirms it. New yuan loans fell by a net ¥100 billion in October, the first contraction ever
+recorded for that month, against a forecast of a ¥20 billion increase, and outstanding loans grew 4.7%
+on the year. November’s figures are due on 14 December; a Reuters preview put the consensus at ¥145
+billion of new loans and about ¥1.9 trillion of total social financing. Household loans fell by about
+¥430 billion in October, on Trading Economics data, and the one-year and five-year loan prime rates
+have been held at 3.0% and 3.5% for 18 months, despite the central bank’s January pledge to cut
+reserve requirements and interest rates this year.
+
+Nov data:
+14 Dec
+
+Exhibit 4. China’s economy by component, January to October 2026 (% change on a year earlier)
+Investment in information services
+High-tech investment
+Industrial output
+Retail sales of goods and services
+Retail sales of consumer goods
+Manufacturing investment
+Infrastructure investment
+Fixed-asset investment
+Private investment
+Property investment
+
++20.5%
++4.0%
++5.3%
++2.5%
++1.0%
+
+technology up, building down
+
+−2.9%
+−5.1%
+−8.1%
+−11.4%
+−21.6%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Source: National Bureau of Statistics of China, ‘National Economy was Generally Stable…’, 16 November 2026. Output and sales are
+cumulative growth rates; retail sales of consumer goods; investment excludes rural households.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BOOMING ABROAD, STALLING AT HOME
+
+3 OF 6
+
+property
+−21.6%
+
+2.5 Property and Huafa
+
+sales −14.3%
+by value
+108 bond sales
+cancelled,
+¥63.9bn
+
+The test for local-government debt
+
+The property slump is slowing, not ending. New home prices fell 0.1% in October and 2.4% on the
+year, the smallest annual fall since November 2025, Reuters calculated from official data; among the
+largest cities only Shanghai recorded rises for both new and resale homes. Sales of new buildings fell
+13.7% by floor area and 14.3% by value in the first ten months. Resale prices in the first-tier cities
+have risen for eight months; in the words of Centaline’s Zhang Dawei, ‘Completed homes that buyers
+can see and touch have become a kind of hard currency’.
+The new risk is in the state sector. Zhuhai Huafa Group, a city-owned conglomerate with about $61
+billion of debt, missed a payment on a trust product that matured in November and sought extensions
+on bank loans, Reuters reported on 9 December. Since its troubles became public, Chinese issuers have
+cancelled 108 bond sales worth ¥63.9 billion, the most since 2022, and average spreads on localgovernment financing vehicle bonds rose to 73 basis points at the end of November. Huafa is still
+paying its public bonds; Zhuhai says it has provided ¥40 billion and will coordinate nearly ¥70 billion
+more. ‘Will officials allow an LGFV to default on a bond or not?’ asks Gavekal’s Christopher Beddor,
+who calls it the litmus test. Fitch estimates the vehicles owe more than ¥60 trillion.
+
+3.0 The Work Conference
+
+RRR and
+rate cuts
+
+new homes −2.4%
+y/y
+Shanghai the
+exception
+
+LGFV spreads
+73 bp, 21-month
+high
+
+Jobs first, money later
+
+The Central Economic Work Conference met in Beijing on 9 and 10 December, with Xi Jinping
+speaking and Li Qiang closing. Its communiqué says the economy ‘forged ahead steadily’ and that
+‘changes unseen in a century are unfolding across the world at a faster pace’. For 2027 it keeps a ‘more
+proactive’ fiscal policy, with the deficit and debt kept ‘appropriate’, and a ‘moderately loose’ monetary
+policy that combines cuts in reserve requirements and interest rates. New, according to the CF40 think
+tank, is a separate priority for ‘strengthening the employment-first policy’. It promises to ‘stabilise
+investment and reverse its decline’ through 109 major projects and ‘six networks’ of infrastructure,
+higher basic pensions and one-off allowances before year-end, and on property to ‘firmly control new
+supply’ and reduce inventories.
+
+employment-first:
+a separate
+priority
+
+109 major
+projects
+
+Exhibit B. What the work conference promised for 2027
+
+Area
+
+Wording
+
+What it means
+
+Fiscal policy
+
+‘more proactive and effective’; deficit ‘appropriate’
+
+numbers wait for March
+
+Monetary policy
+
+‘moderately loose’; RRR and rate cuts
+
+same as 2026
+
+Jobs
+
+‘strengthening the employment-first policy’
+
+new stand-alone priority
+
+Investment
+
+‘stabilise investment and reverse its decline’
+
+109 projects, ‘six networks’
+
+Property
+
+‘firmly control new supply’, cut inventories
+
+no rescue of prices
+
+Local debt
+
+financing vehicles to ‘exit on schedule’
+
+Huafa is the test
+
+Sources: Xinhua (10 December 2026); CF40 Research, ‘Five Observations on the Communiqué’; Global Times via Yahoo Finance; Andra
+Markets reading.
+
+CSI 300
+−1.2% by midday
+
+CF40 reads the communiqué as a leadership ‘broadly satisfied’ with the economy, which treats the gap
+between strong technology and weak property as structural rather than cyclical, and expects the
+intensity of support to stay ‘broadly stable’. Markets drew the same conclusion. The CSI 300 was
+down 1.2% at the midday break on Friday, and Reuters reported that the meeting offered investors little
+sign of fresh stimulus. The figures that matter, the deficit and the growth target, come at the National
+People’s Congress in March, after a year in which the official deficit was 4% of GDP and the target the
+lowest on record.
+
+3.5 The Yuan
+
+Strong, and held back
+
+The yuan is one of two major currencies that have gained on the dollar this year (Andra Markets 2026158). It traded near 6.68 per dollar on Friday, 4.7% stronger than at the end of 2025, while the dollar
+index rose 7.3%; since the Federal Reserve’s first hike on 15 September the dollar index is up 5.2%
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NPC sets the
+numbers in
+March
+
+BOOMING ABROAD, STALLING AT HOME
+
+4 OF 6
+
+since 15 Sep:
+DXY +5.2%, CNY
++0.5%
+
+FX RRR
+4% → 6%
+
+Goldman: 6.30
+in 12 months
+
+and the yuan 0.5% (Andra Markets arithmetic on Yahoo Finance data). The central bank has been
+slowing it, not pushing it. On 3 November it raised the reserve requirement on banks’ foreign-currency
+deposits to 6% from 4%, the first increase in nearly five years, after 14 straight days of gains; the
+onshore yuan closed that day at 6.6765, 307 pips weaker (Xinhua). Its daily fixing of 6.7052 on 3
+December was the strongest since July 2022 but far weaker than the 6.6606 that models expected,
+investingLive reported (Andra Markets 2026-47).
+The pressure comes from trade. Exporters sitting on a record surplus have been converting more of
+their dollars, and Goldman Sachs argues the rise in their conversion ratio reflects ‘bullish expectations
+for the RMB’ more than any need for local currency; it expects USD/CNY at 6.30 in twelve months.
+UBS sees 6.6 at the end of this year and 6.25 at the end of 2027. Fitch’s Jeremy Zook expects ‘a
+gradual appreciation’ that the authorities will ‘lean against’ to protect exports. That is the trade-off: a
+stronger yuan would help households’ purchasing power and hurt the only part of the economy that is
+growing fast.
+
+4.0 The Stock Markets
+
+STAR 50 −40%
+from June
+
+A bear market in Hong Kong
+
+The equity markets price the domestic economy, not the export boom. The Hang Seng closed at
+22,227.41 on Friday, 20.5% below its record of 27,968 on 29 January and 13.3% lower this year; it
+first closed more than 20% below the high on 24 November. The Shanghai Composite, at 3,629.10, is
+14.5% below its 13 May peak. CNN reported on 30 October that the STAR 50 index of chip and AI
+companies had fallen more than 40% since June and that Beijing had put about $19 billion into
+exchange-traded funds; it also intervened in chip stocks in November (Andra Markets 2026-147). A
+conference that offered no new money did not change the mood.
+Exhibit 5. Hang Seng and Shanghai Composite since January 2025 (2 January 2025 = 100; Hang Seng % below its
+high)
+HANG SENG (R1) 113
+
+UBS: 6.25
+end-2027
+
+SHANGHAI COMP (R1) 111
+
+Hong Kong: a bear market since 24 Nov
+
+140
+
+HSI: bear market
+since 24 Nov close
+
+29 Jan high
+27,968
+
+120
+113
+111
+
+100
+0
+
+Hang Seng, % below its running high
+
+−20.5% now
+
+−10
+−20
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 02JAN2025-11DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^HSI, 000001.SS), 2 January 2025 to 11 December 2026. Lower panel: Hang Seng distance from its
+running high. Andra Markets arithmetic.
+
+ING: a negative
+wealth effect
+
+That matters beyond investors. About 70% of household wealth is in property, CNN noted, and savers
+who moved into shares now lose there too; ING’s Lynn Song warned that equity underperformance
+‘could contribute to a negative wealth effect that further softens household confidence’. This week the
+Hang Seng lost 0.2% and the Shanghai Composite gained 0.3%, with chipmakers SMIC and Hua Hong
+down 2% to 4% on Friday as US AI-financing worries spread to Asia (Andra Markets 2026-155).
+Without a household-income policy, the market treats every rally as a chance to sell.
+
+4.5 What to Watch
+
+US: 20% under
+Section 301
+
+Miami, credit and the next fixing
+
+The next test is in Miami, where Donald Trump and Xi Jinping meet at the G20 on 14 and 15
+December. Trump said on 10 December that the trade truce will be extended past its 10 January expiry;
+Beijing has confirmed Xi’s attendance but not the extension (Andra Markets 2026-74 and 2026-104).
+Washington’s new Section 301 regime puts a 20% levy on Chinese goods, within the truce, and
+threatens 40% if talks fail, Al Jazeera reported. Chips are the risk: export controls and the Nvidia
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HSI −0.2%
+on the week
+
+BOOMING ABROAD, STALLING AT HOME
+
+5 OF 6
+
+truce ends
+10 Jan 2027
+
+smuggling cases (Andra Markets 2026-152) could end the pause. At home, November credit, activity
+data and the December loan prime rate follow within a week.
+Exhibit C. The calendar for China
+
+Date
+
+Event
+
+What to watch
+
+14 Dec
+
+November credit data
+
+loans vs ¥145bn consensus
+
+14-15 Dec
+
+G20 summit, Miami
+
+Trump-Xi; truce extension
+
+15 Dec (expected)
+
+November activity data
+
+retail sales, investment
+
+21 Dec (expected)
+
+Loan prime rates
+
+first cut since May 2025?
+
+10 Jan 2027
+
+US-China truce expires
+
+extension in writing
+
+March 2027
+
+National People’s Congress
+
+deficit and growth target
+
+Sources: Trading Economics and Reuters (credit calendar); AP and Particle (G20); National Bureau of Statistics release pattern; Andra
+Markets 2026-74. Dates marked expected follow past practice and were not confirmed at the time of writing.
+
+5.0 Our Reading
+
+the risk: an
+LGFV bond
+default
+
+Two economies, one policy
+
+China’s growth in 2026 has been made abroad. Exports of AI hardware, higher chip prices and a record
+surplus carried output and lifted factory prices, while households, builders and local governments
+retrenched. The work conference confirmed that Beijing is comfortable with that division: it promises
+jobs, projects and targeted transfers, and leaves the size of the deficit to March. The yuan is the
+pressure valve, and the central bank is managing it to protect exporters. We expect a gradual
+appreciation, slower than the forecasts of 6.25-6.30 imply, while the dollar stays strong. The risks are
+concentrated: a Huafa bond default would test the oldest assumption in Chinese credit, and a
+breakdown in Miami would hit the one engine that works. Until domestic credit turns, we would treat
+rallies in Chinese equities as trading opportunities, not a new trend.
+
+reading: an export boom with a domestic slump; Beijing chose stability
+over stimulus. watch credit on 14 December, Huafa’s bonds and the
+yuan fixing; Miami decides the engine
+Methodology and Source Notes
+Method. This report is based on National Bureau of Statistics releases (CPI and PPI for July 2025 to November 2026, the November
+PMI of 30 November, the October activity release of 16 November and the third-quarter GDP release of 21 October), customs data for
+November as reported by Reuters, AP, the Global Times and MLQ.ai, the Xinhua report on the Central Economic Work Conference
+and CF40 Research’s reading of the communiqué, People’s Bank of China statements via Xinhua and Trading Economics, and
+reporting by Reuters, CNN, Al Jazeera, The Standard and investingLive. Trade series in Exhibit 2 are OECD seasonally adjusted data
+via FRED, which end in September. Market data are Yahoo Finance daily closes; the 11 December values for USD/CNY are intraday
+and Yahoo Finance did not provide a history for the CSI 300, so the report charts the Shanghai Composite. Credit forecasts are a
+Reuters preview. Calculations marked Andra Markets arithmetic use rounded published figures. Data as of 11 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. National Bureau of Statistics of China; General Administration of Customs; People’s Bank of China; Xinhua;
+CF40 Research; Reuters (via KELO, WHTC, Investing.com and The Standard); AP via The Boston Report; Global Times; MLQ.ai;
+CNN; Al Jazeera; investingLive; Trading Economics; OECD via FRED; Yahoo Finance; Andra Markets 2026-47, 2026-74, 2026-104,
+2026-147, 2026-152, 2026-155, 2026-158 and 2026-163.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BOOMING ABROAD, STALLING AT HOME
+
+6 OF 6
+
+watch: loans,
+Huafa, fixing

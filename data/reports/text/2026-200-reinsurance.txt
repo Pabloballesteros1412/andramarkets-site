@@ -1,0 +1,757 @@
+Andra Markets · Global Markets Research
+Equities · Insurance and Reinsurance
+
+Thematic Research
+Report No. 2026-200 · Friday, 11 December 2026
+
+Analysis · The Financials Desk
+
+A Quiet Year Buys a Cheaper
+Renewal: The Reinsurers Into
+2027
+2026 is heading for the lowest catastrophe losses in seven years, and the reinsurers have
+booked one of their best years on record. The reward is a third round of price cuts at the 1
+January renewals, record capital chasing the same risks and, this week, a sector that has
+started to fall. This report reads the loss year, the results, the renewal, cat bonds and what
+a 4.9% ten-year adds to the float.
+Global Markets Research · Financials Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Insured natural catastrophe losses reached $92 billion in the first nine months of
+
+Swiss Re
+nat cat $0.64bn
+vs $1.6bn budget
+
+2026, 29% below the ten-year average and the lowest since 2019, Gallagher Re estimates, and the only
+Atlantic hurricane to make landfall, Isaias, is expected to cost the industry $1-4.5 billion. The
+reinsurers turned that into record profits: Munich Re raised its 2026 target to €6.6 billion and Swiss
+Re’s large natural catastrophe losses were $640 million against a full-year budget of $1.6 billion. A
+quiet year is now the price of the next one. Property catastrophe rates fell 12% at the 1 January 2026
+renewals and 16% by July, and Hannover Re sees at least as much softening again on 1 January. The
+KBW Nasdaq Insurance Index is still up 5.9% for the year, but it has fallen 8.3% since 27 November
+and 5.3% in the two sessions after Fitch cut its 2027 outlook for US property and casualty insurers to
+deteriorating. Earnings have peaked; the market has begun to say so.
+Insured nat cat losses, 9M
+2026
+
+Property cat rates, July
+2026
+
+$92bn
+
+−16%
+
+29% below the ten-year
+average
+
+Guy Carpenter index;
+−12% at 1 January
+
+Cat bonds outstanding
+
+$66bn
+a record; Artemis, 17
+November
+
+9M: $92bn
+vs $128bn avg
+
+KIX −8.3%
+since 27 Nov
+
+KBW Insurance, since 27
+Nov
+
+−8.3%
+605.05 on 11 Dec; +5.9%
+in 2026
+
+Exhibit 1. KBW Nasdaq Insurance Index and the S&P 500 in 2026 (31 December 2025 = 100; gap, points)
+KBW NASDAQ INSURANCE (R1) 106
+
+insurers ahead
+by 10.2 pts,
+20 Nov
+
+S&P 500 (R1) 103
+
+9 Dec: Fitch turns on US P&C
+
+115
+110
+106
+105
+103
+
+100
+95
+10
+
+Insurers minus S&P (pts)
+
+gap now
++2.7 pts
+
+0
+−10
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2026-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^KIX, ^GSPC), 2 January to 11 December 2026, price only. Lower panel: insurance index minus
+S&P 500, rebased points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE REINSURERS INTO 2027
+
+1 OF 6
+
+1.0 The Loss Year
+H1: $46bn
+vs $64bn avg
+
+Frequency normal, severity not
+
+2026 was not a year without disasters. Gallagher Re counted 54 natural catastrophes that each caused
+at least $1 billion of economic damage in the first nine months, slightly more than the ten-year average
+of 52, and 24 that cost insurers more than $1 billion. What was missing was the big one: six
+consecutive quarters have passed without a single event costing insurers more than $10 billion, one of
+the longest such runs in decades. Severe convective storms, the hail and tornadoes of the American
+spring, produced almost 60% of the year’s insured losses and at least $43 billion in the United States
+alone, the fourth year in a row above $40 billion. The costliest outbreak, from 22 April to 1 May, cost
+insurers more than $6 billion. That is expensive for primary insurers, who keep most of it, and almost
+invisible to reinsurers, whose covers attach far higher.
+
+6 quarters,
+no $10bn event
+
+Exhibit 2. Global insured natural catastrophe losses in 2026 against the ten-year average ($ billions)
+2026
+
+Ten-year average
+
+lowest since
+2019
+
+128
+
+125
+92
+
+100
+75
+50
+
+64
+46
+
+25
+0
+
+First half
+
+January to September
+
+Source: Gallagher Re, Natural Catastrophe and Climate Reports for H1 and Q3 2026, as reported by Insurance Business and
+Reinsurance News. The nine-month total excludes Hurricane Isaias (9 October).
+
+Isaias: Cat 2,
+Destin, 9 Oct
+
+The Atlantic season ended on 30 November with ten named storms and one hurricane. El Niño’s wind
+shear kept the basin quiet until Isaias came ashore near Destin, Florida, on 9 October as a Category 2
+storm, the first US hurricane landfall since Milton in October 2024. Verisk puts its insured cost at $1-2
+billion, Cotality at $2-3 billion and Moody’s RMS at $2.5-4.5 billion, and Florida carriers had reported
+$651 million to the state regulator two weeks after landfall. A storm of that size is an earnings event for
+a Florida insurer and a rounding error for a reinsurer. The man-made side was heavier. The war with
+Iran and the explosion at Ras Laffan in Qatar cost RenaissanceRe $135 million in the third quarter, and
+an earthquake in Colombia in August weighed on Swiss Re and RenRe alike.
+
+1.5 The Results
+MR target
+€6.3bn →
+€6.6bn
+
+RNR: net loss
+$161m, operating
+income $513m
+
+Record profits, budgets unspent
+
+The European reinsurers are having the year their catastrophe budgets were built to protect. Munich Re
+made a net €1.74 billion in the third quarter and €5.67 billion in nine months, raised its 2026 target to
+€6.6 billion and now expects a combined ratio below 80% in property-casualty reinsurance. Swiss Re
+earned $4.2 billion in nine months, a 22.5% return on equity, with a P&C Re combined ratio of 77.3%
+against a target below 85%. Hannover Re’s net income rose 6.9% to €2.1 billion with a combined ratio
+of 83.7%, and it booked its full large-loss budget although actual losses came in below it. The leading
+indicator is the one that fell: Swiss Re’s margin on new business dropped to $2.8 billion from $3.9
+billion as it renewed treaties at lower prices. The profits are this year’s; the prices are next year’s.
+The Bermuda names show both sides of the cycle in one release. RenaissanceRe’s catastrophe book ran
+at a combined ratio of 10.1% in the third quarter, helped by $178 million released from the losses of
+2021, 2022 and 2024, and the property segment at 32.4%. Yet it wrote 19.9% less catastrophe premium
+in nine months, cut by price, and reported a net loss of $161 million because rising yields marked its
+bond portfolio down by $900 million. Everest strengthened casualty reserves again, by a net $268
+million, taking its group ratio to 107.1%, and bought back $474 million of stock in the quarter.
+Property is the best business in insurance and it is shrinking; casualty is the one still producing
+surprises, and it is the reason Fitch is cautious on 2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RMS best
+estimate $3.5bn
+
+THE REINSURERS INTO 2027
+
+2 OF 6
+
+SR new-business
+CSM $3.9bn →
+$2.8bn
+
+cat premium
+9M −19.9%
+
+Exhibit 3. Combined ratios, 2026 against 2025 (%; below 100 is an underwriting profit)
+2026
+
+2025
+
+120.0
+
+107.1
+
+100.0
+80.0
+
+80.0
+
+77.6
+
+77.3
+
+83.7
+
+86.0
+
+RenRe cat
+class: 10.1%
+
+103.4
+
+79.7
+68.4
+
+62.7
+
+60.0
+
+Everest: $268m
+reserve charge
+
+40.0
+
+32.4
+15.5
+
+20.0
+0.0
+
+Swiss Re
+P&C Re, 9M
+
+Munich Re
+P&C re, Q3
+
+Hannover Re
+P&C, 9M
+
+RenRe
+group, Q3
+
+RenRe
+property, Q3
+
+Everest
+group, Q3
+
+Sources: Munich Re quarterly statement (12 November 2026); Swiss Re nine-month results (5 November) and Hannover Re nine-month
+results as reported by Reinsurance News; RenaissanceRe and Everest third-quarter earnings releases (SEC Form 8-K, Exhibit 99.1, 27
+and 28 October 2026).
+
+Exhibit A. The reinsurers’ third quarter
+
+Company
+
+Net income
+
+Combined ratio Large or cat losses
+
+Capital return
+
+Munich Re
+
+€1.74bn (€2.00bn)
+
+80.0% P&C re major losses below
+expectation
+
+2026 target €6.6bn
+
+Swiss Re
+
+$1.3bn; 9M $4.2bn
+
+77.3% P&C Re, nat cat $640m vs $1.6bn
+9M budget
+
+2026 target $4.5bn
+
+Hannover Re
+
+9M €2.1bn (+6.9%)
+
+83.7% P&C, 9M full budget booked
+
+2026 guide ≥ €2.7bn
+
+RenaissanceRe
+
+−$161m; operating
+$513m
+
+Everest
+
+$233m ($255m)
+
+79.7% group $191m from 2026 large
+losses
+
+$454m bought back to
+23 Oct
+
+107.1% group cat $322m; reserves
+$268m
+
+$474m bought back
+
+Sources: company releases (Munich Re, 12 November; RenaissanceRe and Everest Form 8-K, 27-28 October 2026); Swiss Re and
+Hannover Re nine-month results as reported by Reinsurance News and Quartr. Prior-year quarter in brackets.
+
+2.0 The Renewal
+capital
+$688bn, a record
+
+A third year of cuts
+
+1 January is the year’s largest reinsurance renewal date, and the negotiation is being held on the
+buyers’ terms. Dedicated reinsurance capital reached a record $688 billion at mid-year, Gallagher Re
+estimates, and alternative capital more than $144 billion, Fitch says. Guy Carpenter’s global property
+catastrophe rate-on-line index fell 12% at the start of 2026 and 16% at the midyear renewals. At Monte
+Carlo in September Hannover Re guided to ‘slightly lower prices’ on 1 January; at its investor day in
+late November Sven Althoff went further: ‘The early data points we have in the renewal would not
+confirm’ a slowdown, ‘so we see at least the same sort of softening we have also seen in 2026’. Fitch’s
+survey of 93 market participants found 60% expecting lower property catastrophe prices, most by no
+more than 10%, and 86% expecting terms to loosen, through lower attachment points or broader event
+definitions rather than headline price.
+Exhibit B. What the market expects at 1 January 2027
+
+Source
+
+Date
+
+View on property catastrophe
+
+Guy Carpenter index
+
+Jul 2026
+
+rate on line −12% at 1 Jan 2026, −16% at midyear
+
+Hannover Re
+
+7 Sep
+
+‘slightly lower prices’, terms broadly stable
+
+Fitch survey (Monte Carlo)
+
+Sep
+
+60% see falls, most ≤ 10%; 86% see looser terms
+
+Hannover Re investor day
+
+late Nov
+
+‘at least the same’ softening as in 2026
+
+J.P. Morgan
+
+Nov
+
+rates down by up to 20%
+
+Fitch, US P&C outlook
+
+9 Dec
+
+deteriorating; combined ratio 96-97% in 2027 from 92.6%
+
+Sources: Guy Carpenter via J.P. Morgan and Insurance Business; Hannover Re press release (7 September 2026); Fitch Ratings survey
+and outlooks as reported by Reinsurance News (23 September, 9 December); Hannover Re investor day as reported by Reinsurance News
+(26 November); J.P. Morgan as reported by Beinsure.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE REINSURERS INTO 2027
+
+3 OF 6
+
+Fitch survey:
+60% see falls,
+most ≤ 10%
+
+US casualty:
+1% first choice
+
+Casualty is moving the other way. Fitch names commercial casualty, with rising claim severity and
+adverse reserve development, as its particular concern, and in its survey only 1% of respondents
+ranked US casualty first for new capital. Reinsurers are cutting prices where they have made money
+and holding them where they have not.
+
+2.5 Cat Bonds
+$20.4bn
+by 17 Nov
+
+The capital that sets the price
+
+The pressure on price comes as much from outside the reinsurers as from within. Artemis counted
+$20.4 billion of catastrophe bonds settled by 17 November, the fastest pace it has recorded, with the
+outstanding market above $66 billion for the first time; the pipeline points to about $23.7 billion for the
+year, short of 2025’s record $25.6 billion. Investors have been paid well for it: the Swiss Re cat bond
+index returned 7.6% to August after 11.4% in 2025, Sage Advisory calculates, with no down month in
+2026. Every quiet quarter makes the next bond cheaper to issue, and the sponsors know it. Florida
+Citizens bought its 2026 cover roughly 30% cheaper than a year earlier.
+
+3.0 The Shares
+
+2025 record
+$25.6bn
+
+Up for the year, down for the month
+
+Exhibit 4. Insurers and reinsurers in 2026 to 11 December (%, local currency)
+AIG
+Progressive
+Munich Re
+S&P 500
+Arch Capital
+KBW Insurance
+Stoxx 600
+Hannover Re
+Swiss Re
+RenaissanceRe
+Chubb
+Everest
+Allstate
+SCOR
+Travelers
+
+−12.9%
+−2.0%
++2.8%
++3.2%
++4.4%
++5.9%
++8.6%
++10.2%
++11.1%
++13.6%
++14.1%
++14.4%
+
+SCOR +28.6%,
+Travelers +30.9%
++20.6%
++28.6%
++30.9%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Source: Yahoo Finance closes, 31 December 2025 to 11 December 2026, price only, local currency; 11 December closes for single stocks
+from Yahoo’s quote record where the daily bar was missing. Andra Markets arithmetic.
+
+US P&C peak
+27 Nov
+
+The shares had the year the results deserved until three weeks ago. Travelers is up 30.9% and SCOR, a
+recovery story, 28.6%, and the insurance index was 10.2 points ahead of the S&P 500 on 20 November.
+The turn came at the end of the month. Since the index peaked at 660.12 on 27 November it has lost
+8.3% against 3.2% for the S&P 500, and Everest, AIG and Arch Capital are down 9-11%. The two
+sessions after Fitch’s outlook change were the worst: insurers fell 5.3% on 10 and 11 December, and
+2.1% on Friday, when the S&P 500 rose 0.3%. Munich Re, Swiss Re and Hannover Re peaked on 5
+November and have fallen less, 3-7%. A sector that was a hiding place in a falling market is now being
+sold with it (Andra Markets 2026-182).
+Exhibit 5. Change since 27 November, the insurance index’s 2026 high (%)
+
+Europe held;
+America sold
+
+Everest
+AIG
+Arch Capital
+KBW Insurance
+Allstate
+RenaissanceRe
+Travelers
+Progressive
+Chubb
+Swiss Re
+S&P 500
+Munich Re
+Hannover Re
+Stoxx 600
+SCOR
+
+−10.9%
+−9.8%
+−9.2%
+−8.3%
+−7.9%
+−7.0%
+−6.8%
+−6.7%
+−6.5%
+−4.3%
+−3.2%
+−1.3%
+−0.6%
+0.0%
++2.4%
+
+−12.0%
+
+−10.0%
+
+−8.0%
+
+−6.0%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
+Source: Yahoo Finance closes, 27 November to 11 December 2026, price only, local currency. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE REINSURERS INTO 2027
+
+4 OF 6
+
+Europe
+peaked 5 Nov
+
+3.5 The Float
+RNR yield to
+maturity 5.8%,
++1.0 pt
+
+What a 4.9% ten-year pays
+
+Higher yields are the other half of the reinsurers’ case. The ten-year Treasury closed at 4.88% on
+Friday, 72 basis points above the end of 2025, and the money insurers hold between premium and
+claim is being reinvested at those rates. RenaissanceRe’s portfolio now yields 5.8% to maturity, a full
+point more than in December, and its net investment income was $441 million in the quarter; Everest’s
+rose to $634 million from $540 million. Fitch expects higher reinvestment yields to support 2027
+earnings but not to offset weaker underwriting. The same rise that lifts income marks the bonds down
+first: RenRe lost $900 million on its fixed-income book in the third quarter, and a Fed that expects two
+more hikes in 2027 (Andra Markets 2026-154) means more of that before the income catches up.
+
+EG investment
+income $634m
+vs $540m
+
+Exhibit 6. The four European reinsurers and the Stoxx Europe 600 in 2026 (31 December 2025 = 100)
+MUNICH RE 103
+
+SWISS RE 111
+
+HANNOVER RE 110
+
+SCOR 129
+
+STOXX 600 109
+
+all three
+big ones peaked
+5 Nov
+
+130
+129
+120
+111
+110
+110
+109
+103
+
+100
+90
+80
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 02JAN2026-11DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (MUV2.DE, SREN.SW, HNR1.DE, SCR.PA, ^STOXX), local currency, price only, 2 January to 11
+December 2026.
+
+4.0 What to Watch
+
+The renewal reports, then the quarter
+
+The renewal itself happens on New Year’s Day, and the first numbers arrive within days, when the
+brokers publish their indices. The questions are how far property catastrophe rates fell, whether
+attachment points held, and how much casualty business moved. Then come the fourth-quarter results
+from late January, with reserve reviews that tend to land at year-end, and the European reinsurers’ own
+renewal statistics with their annual figures. A fall of 10% would confirm the slowdown Fitch expects;
+another 15-20% would put 2027 margins in question.
+
+watch: the
+broker reports,
+early January
+
+Exhibit C. The calendar for insurers and reinsurers
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Main reinsurance renewal date
+
+the largest repricing of the year
+
+Early Jan
+
+Broker renewal reports
+
+the size of the cut and terms
+
+Late Jan
+
+US insurers’ Q4 results begin
+
+reserves, pricing, 2027 buybacks
+
+Jan-Feb
+
+Q4 catastrophe tallies
+
+the full-year loss figure, Isaias included
+
+Feb-Mar
+
+European reinsurers’ annual results
+
+1 January renewal statistics
+
+1 Apr / 1 Jun
+
+Japan, then Florida renewals
+
+whether the softening spreads
+
+Sources: Hannover Re, Munich Re and Swiss Re financial calendars and past practice; broker and loss-tally timing from past years.
+Dates are indicative, not confirmed.
+
+5.0 Our Reading
+the risk: one
+big hurricane
+in 2027
+
+Sell the renewal, keep the float
+
+The reinsurers are in their strongest position in a decade and that is the problem: capital is abundant,
+losses are light and prices are falling into the 1 January renewal for a third year. Earnings will hold up
+in 2027 because the business written at high prices in 2023 and 2024 is still earning out and the float is
+reinvesting at higher yields, but new-business margins are shrinking now. We prefer the diversified
+European groups, whose life and health books cushion the property cycle and whose shares have fallen
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE REINSURERS INTO 2027
+
+5 OF 6
+
+prefer
+diversified
+Europeans
+
+least, over the property catastrophe specialists, and we would be careful with US casualty writers until
+the year-end reserve reviews are out. The one thing that would reverse it all is a large loss; NOAA
+gives La Niña about a one-in-three chance of returning by next summer.
+
+reading: a record year that buys a cheaper renewal. profits hold into
+2027 on old prices and new yields; prefer diversified Europeans to
+property-cat specialists and wait on casualty
+Methodology and Source Notes
+Method. This report is based on RenaissanceRe’s and Everest’s third-quarter 2026 earnings releases filed with the SEC on Form 8-K
+(Exhibit 99.1, 27 and 28 October 2026) and Munich Re’s quarterly statement of 12 November 2026, read in full for the figures cited;
+Hannover Re’s Monte Carlo press release of 7 September 2026; Yahoo Finance daily closes, price only, in local currency, to 11
+December 2026 (for single stocks whose 11 December daily bar was empty, the close is taken from Yahoo’s quote record); and the tenyear Treasury yield (^TNX). Swiss Re’s and Hannover Re’s nine-month figures, Gallagher Re’s loss estimates, the Guy Carpenter
+index, the Fitch survey and outlooks, Hannover Re’s investor-day remarks, J.P. Morgan’s forecast, the Sage Advisory index return and
+the Artemis issuance counts are taken from trade press (Reinsurance News, Insurance Business, Artemis, Beinsure, Quartr) and were
+not checked against the original reports. Isaias loss estimates are as reported by Tech Times from Verisk, Cotality and Moody’s RMS.
+Calendar dates are indicative. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. RenaissanceRe and Everest (SEC EDGAR); Munich Re; Hannover Re; Swiss Re; Gallagher Re; Guy Carpenter;
+Fitch Ratings; J.P. Morgan; Artemis; Reinsurance News; Insurance Business; Beinsure; Quartr; Sage Advisory; Tech Times; NOAA;
+Yahoo Finance; Andra Markets 2026-154 and 2026-182.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE REINSURERS INTO 2027
+
+6 OF 6

@@ -1,0 +1,793 @@
+Andra Markets · Global Markets Research
+Commodities · Shipping
+
+Thematic Research
+Report No. 2026-190 · Friday, 11 December 2026
+
+Analysis · Freight and the Gulf
+
+Shipping Is Still at War: Freight
+Keeps Its Premium as Brent
+Lets Go
+Oil traders spent Friday pricing a peace that has not been signed: Brent fell more than 8%.
+Freight markets cannot do the same. Tankers were set on fire off Fujairah a week ago,
+Frontline has booked its fourth quarter at record rates, container freight is rising again as
+ships return to Suez and dry bulk is at a two-month high. This report reads tankers, boxes,
+bulk, insurance and the shipping stocks, and asks what a smaller war premium would
+really change.
+Global Markets Research · Commodities and Transport Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The premise that shipping now trades ‘after’ the Gulf war is wrong. The war is
+Brent −8.3%
+on Friday
+
+not over at sea: UKMTO logged four attacks on tankers anchored off the United Arab Emirates on 4
+and 5 December, and Iran’s Revolutionary Guard said five ‘violating’ tankers had been struck. What
+has changed is the price of risk on land. Brent fell from $90.18 to $82.74 in late trading on Friday after
+the US House voted to curb the war and Israel changed prime minister (Andra Markets 2026-163).
+Freight has split. Crude tankers loading inside the Gulf still earn extreme rates, those outside it have
+fallen back to pre-September levels, Drewry’s container index rose 7% last week and the Baltic Dry
+Index reached 3,336 on 8 December. Shipping stocks fell with oil on Friday, but they are pricing less
+peace than oil is.
+Brent, 11 Dec, late
+
+Frontline Q4 VLCC
+
+Drewry WCI, 3 Dec
+
+Baltic Dry Index, 8 Dec
+
+trading
+
+booked
+
+$82.74
+
+$562,600
+
+$4,308
+
+3,336
+highest since 25 September
+
+−8.3% from $90.18; 2026
+high $118.35
+
+a day, 68% of days; Q3
+earned $148,500
+
+per 40ft box, +7% in a
+week
+
+4 attacks off
+the UAE, 4-5 Dec
+
+Frontline
+−6.5% on Friday
+
+Exhibit 1. Frontline shares against Brent crude since June 2025 ($; daily change in Frontline, %)
+FRONTLINE, $ (L) 45
+
+FRO x2.1
+in 2026
+
+BRENT, $/BBL (R) 83
+120
+
+60
+50
+
+100
+45
+
+28 Feb: war begins
+
+40
+
+83
+
+80
+
+30
+
+Sept: pipeline attacks
+
+20
+
+Brent −30%
+from its high
+
+60
+10
+
+Frontline daily change (%)
+
+5
+0
+−5
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JUN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes for Frontline (FRO, NYSE) and ICE Brent front month (BZ=F), 2 June 2025 to 11 December 2026;
+the 11 December Brent figure is a late-trading quote (21:59 UTC). Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SHIPPING IS STILL AT WAR
+
+1 OF 6
+
+1.0 The Premise
+28 Feb, June
+deal, 27 Jun
+
+Marisks: no
+longer
+a safe anchorage
+
+Peace on the screen, fire at anchor
+
+The war that began on 28 February has had a truce, a peace deal in June and a relapse on 27 June, but
+it has never left the water. The latest phase moved outside the Strait of Hormuz. On Friday 4 and
+Saturday 5 December UKMTO reported attacks on tankers off Fujairah and Dibba, one of them 9
+nautical miles east of Fujairah, injuring crew, and another 18 miles out that caught fire after an
+unknown projectile hit it. Iran’s naval forces said five tankers that were ‘using unauthorised routes and
+transferring cargo to larger vessels’ had been ‘struck by explosions and intense fires’ (IRNA, via Al
+Jazeera). The targets were the ship-to-ship transfers that carry Gulf oil from shuttle tankers to the wider
+fleet.
+That matters more than the number of hulls hit. Fujairah and Sohar are where cautious owners, Indian,
+Japanese and Western lines among them, have waited to collect cargoes without entering the strait.
+‘Fujairah anchorage can no longer be considered a reliably safe waiting area for commercial shipping’,
+the security consultancy Marisks told clients (Bloomberg, via gCaptain, 7 December). Oil Brokerage’s
+Anoop Singh expected ‘a pause in ship-to-ship activity immediately’. Four days later the oil market
+went the other way: Brent lost 8.3% on Friday to its lowest since August, as Andra Markets 2026-163
+describes, because Washington and Jerusalem made a wider war less likely. A smaller chance of
+escalation is not the same as safe water.
+
+IRGC: ‘violating’
+tankers
+
+Brent: lowest
+since August
+
+Exhibit A. The war at sea in 2026: the events that set freight and insurance
+
+Date
+
+Event
+
+What it did to shipping
+
+28 Feb
+
+US-Israeli war on Iran begins
+
+Hormuz traffic collapses; Gulf rates detach
+
+5 Mar
+
+Insurers cancel war cover
+
+listed area extended to the whole Gulf
+
+June
+
+Peace deal
+
+war-risk premium eases to 3-4% of hull value
+
+27 Jun
+
+Hostilities resume
+
+shuttle fleet grows from about 30 VLCCs
+
+Sept
+
+Houthi strikes on Saudi East-West pipeline
+
+crude rerouted into the Gulf; rates surge
+
+Oct
+
+Hormuz energy flows peak
+
+Brent closes at its October high
+
+4-5 Dec
+
+Attacks off Fujairah and Dibba
+
+ship-to-ship hub under fire
+
+10 Dec
+
+House war-powers vote; Eisenkot elected
+
+Brent −8.3% the next day
+
+Sources: Andra Markets 2026-146 and 2026-163; Marsh; Kpler (1 December); UKMTO and IRNA via Al Jazeera (5 December);
+Bloomberg via gCaptain (7 December); Yahoo Finance.
+
+1.5 Tankers
+
+~75 VLCCs
+ballasting
+
+ton-miles
+−25% y/y
+
+One fleet, three prices
+
+The crude tanker market has split in two, as Kpler’s Matt Wright showed on 1 December. VLCC rates
+for cargoes loaded inside the Gulf and for those loaded in the Gulf of Oman now differ by more than
+$20 a barrel. Outside the strait rates have fallen back to where they were before the September attacks
+on the East-West pipeline, because Saudi loadings fell, Atlantic demand weakened and about 75 empty
+VLCCs piled up in the Gulf of Oman. Inside, the market ‘has not been governed by conventional
+supply-demand fundamentals since 28 February’: what counts is the number of ships whose ‘owners,
+charterers, insurers and crews are willing and able’ to go in. The shuttle fleet has grown from about 30
+VLCCs in June to more than 100, but the number of owners willing to run it has grown far less.
+Kpler is blunt about the September spike: ‘conventional fundamentals never justified’ it. Gulf VLCC
+ton-mile demand was down 25% on the year and ton-day demand down 14%. It reads the correction
+outside the Gulf as ‘a return to underlying market fundamentals rather than a significant change in the
+structural drivers’, and notes that the market read the US midterms as lowering the risk of escalation.
+Signal Ocean data put the benchmark Gulf-to-China route near $1.06 million a day at the start of
+December, near its November low but still a war rate. The premium that is fading is the scarcity
+outside the Gulf, not the danger inside it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SHIPPING IS STILL AT WAR
+
+2 OF 6
+
+spread above
+$20 a barrel
+
+Kpler: back to
+fundamentals
+
+Exhibit 2. Frontline’s spot earnings: third quarter earned against fourth quarter booked ($ thousand a day)
+Q3 2026, earned
+600
+
+Q4 2026, booked so far
+
+a record, not yet earned
+
+563
+
+500
+400
+
+x3.8 for
+VLCCs
+
+324
+
+300
+200
+
+191
+
+148
+102
+
+100
+0
+
+VLCC
+
+68
+
+Suezmax
+
+LR2 / Aframax
+
+Source: Frontline third-quarter 2026 results, as reported by Baird Maritime (23 November 2026). Q4 figures are bookings for 68%
+(VLCC, LR2/Aframax) and 69% (Suezmax) of spot days on a load-to-discharge basis; the company expects the full quarter to come in
+lower because of ballast days.
+
+profit $641.4m;
+$2.38 dividend
+
+The owners have locked in the spike. Frontline booked 68% of its fourth-quarter VLCC spot days at
+$562,600 a day, almost four times the $148,500 it earned in the third quarter, with Suezmaxes at
+$324,300 and LR2s at $190,800 (Baird Maritime, 23 November). DHT fixed 68% of its VLCC days at
+$579,900. Frontline earned $641.4 million in the third quarter and declared $2.38 a share, payable
+around 18 December. But it warned that the full quarter would come in below the booked rate because
+of ballast days, and chief executive Lars Barstad said investors ‘should expect Frontline to have a
+much higher degree of time charter coverage’. Owners who lock in long charters are telling you they
+do not expect the spike to last.
+
+2.0 Containers
+
+Genoa +16%,
+Rotterdam +15%
+
+667 ballast
+days at end-Q3
+
+Suez reopens, rates go up
+
+Container freight should be the clearest winner from calmer water, since lines that went round the Cape
+of Good Hope can return to Suez. The opposite happened in the short run. Drewry’s World Container
+Index rose 7% to $4,308 per 40-foot box on 3 December, its first rise after five weekly falls, led by
+Shanghai to Genoa (+16%, to $5,577) and Shanghai to Rotterdam (+15%), according to ShipUniverse.
+Drewry cited firm Asia-Europe demand, rate increases on 1 December and congestion in European
+ports as ships returning through Suez arrive together with those still on the long route. A shorter route
+first creates a bunching of arrivals, and with it a few weeks of scarce capacity.
+
+first rise after
+5 weekly falls
+
+Exhibit 3. Drewry World Container Index by route, 26 November and 3 December 2026 ($ per 40-foot container)
+26 Nov
+
+3 Dec
+7,615
+
+8,000
+6,437
+
+only New York
+fell (−3%)
+
+6,000
+
+7,405
+
+6,696
+
+5,577
+4,802
+
+4,000
+
+4,032
+
+4,308
+
+3,994
+3,485
+
+2,000
+
+0
+
+Composite
+
+ShanghaiRotterdam
+
+ShanghaiGenoa
+
+ShanghaiLos Angeles
+
+ShanghaiNew York
+
+Source: Drewry World Container Index, as reported by ShipUniverse (3 December 2026).
+
+1,397.63 a
+year earlier
+
+The Shanghai index tells the same story with a split by ocean. The SCFI rose 1.88% to 3,569.54 on 27
+November, ending three weekly falls, as Mediterranean rates jumped 15.9% and North Europe 8.1%
+while both US coasts fell more than 5% (Exhibit B). A year earlier, on 5 December 2025, it stood near
+1,398. Linerlytica put transpacific rates about 15% lower over four weeks. Europe is paying for the
+return to Suez; America is paying less because its ships never used it. Clarksons estimated that Suez
+carried about 753,000 TEU a week in early October against 1.46 million in 2023, and Seatrade
+reported that lines expect a full return by the first quarter of 2027. BIMCO counts Red Sea transits at
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SHIPPING IS STILL AT WAR
+
+3 OF 6
+
+SCFI 3,569.54,
+27 Nov
+
+more than half their level before the Iran war, and the Houthis now say they restrict only Saudi-linked
+shipping.
+
+2.5 The Lines
+EBITDA guide
+$14.0-14.5bn
+
+Record guidance, falling shares
+
+Maersk’s third quarter shows what the market thinks of war profits. On 5 November it reported
+EBITDA of $4.7 billion, up from $2.7 billion but below the $5.04 billion LSEG consensus, revenue up
+27% to $18.1 billion and volumes about 1% lower, and it raised its full-year guidance to $14.0-14.5
+billion of underlying EBITDA from $10.5-12.5 billion. The shares fell about 11% that day. Investors
+sold the upgrade because they read it as a peak: rates are high because ships are tied up on longer or
+riskier routes, and each return to Suez releases capacity into a market that has been ordering new ships
+for three years. Maersk’s own outlook assumes market volumes grow only about 4%.
+
+shares −11%
+on the day
+
+Exhibit B. Shanghai Containerized Freight Index, 20 and 27 November 2026
+
+Route from Shanghai
+
+Unit
+
+20 Nov
+
+27 Nov
+
+Change
+
+Mediterranean
+
+$ per TEU
+
+3,678
+
+4,261
+
++15.9%
+
+North Europe
+
+$ per TEU
+
+2,253
+
+2,435
+
++8.1%
+
+US West Coast
+
+$ per FEU
+
+6,711
+
+6,357
+
+−5.3%
+
+US East Coast
+
+$ per FEU
+
+8,776
+
+8,262
+
+−5.9%
+
+SCFI composite
+
+points
+
+3,503.78
+
+3,569.54
+
++1.9%
+
+Source: Shanghai Shipping Exchange, as reported by ShipUniverse (27 November 2026). European routes are quoted per 20-foot
+container and US routes per 40-foot container, so the dollar levels are not comparable across rows.
+
+Exhibit 4. Container line shares in 2026 against the S&P 500 (31 December 2025 = 100)
+MAERSK B 142
+
+HAPAG-LLOYD 114
+
+ZIM 151
+
+COSCO SHIPPING H 122
+
+S&P 500 103
+
+Maersk +42%,
+Hapag +14%
+
+170
+
+every line beats the index
+
+160
+151
+150
+142
+
+140
+130
+
+122
+
+120
+
+114
+
+110
+103
+
+100
+90
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes: A.P. Møller-Maersk B (Copenhagen), Hapag-Lloyd (Xetra), ZIM (NYSE), COSCO Shipping Holdings
+H (Hong Kong) and the S&P 500, 31 December 2025 to 11 December 2026; Maersk and Hapag-Lloyd on 11 December are late-trading
+quotes (about 16:00 UTC). Andra Markets rebasing.
+
+3.0 Dry Bulk
+3,049 on 1 Dec
+→ 3,336 on 8
+Dec
+
+The cargo that is not about the war
+
+Dry bulk barely trades through Hormuz, so its strength is a useful control. The Baltic Dry Index rose
+from 3,049 on 1 December to 3,336 on 8 December, its highest since 25 September, on Trading
+Economics data, after a 7.1% gain in the first week of the month; it was 2,898 on 20 November, so it
+has risen 15% in under three weeks. Star Bulk shares are up 41% this year and the Breakwave dry bulk
+freight-futures fund, BDRY, 56%. Longer voyages help here too, as some coal and grain avoids the
+Red Sea, but the main drivers are iron ore, bauxite and Chinese stockpiling. A peace deal would
+remove little from this market, which is why its shares fell least on Friday: Star Bulk lost 2.2%.
+Matson, which carries boxes between the US mainland, Hawaii and China and never needed Suez, is
+up 61%: not every gain in shipping this year came from the war.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SHIPPING IS STILL AT WAR
+
+4 OF 6
+
+SBLK +41%,
+BDRY +56%
+
+3.5 Insurance
+pre-war
+≈ 0.25%
+
+The premium that sets the route
+
+Freight is only half of the war bill; the other half is insurance. Most war cover was cancelled on 5
+March and the Joint War Committee extended its listed area to the whole Gulf. After the June deal
+Marsh put the additional war-risk premium at about 3-4% of hull value per transit, down from 4.5-6%
+at the peak and against about 0.25% before the war; on a $100 million VLCC that is $3-4 million a
+voyage. In November Marsh said Middle East war losses had passed $2 billion against about $2.5
+billion of premium, and that underwriters were already cutting Gulf prices. OPEC+ ministers said
+freight and insurance exceed a third of cargo value on some routes (Andra Markets 2026-163). The
+Fujairah attacks hit the one area insurers had treated as safe.
+
+losses > $2bn
+on ~$2.5bn
+
+Exhibit 5. Change in 2026: shipping shares, Brent and the S&P 500 (%, 31 December 2025 to 11 December 2026)
+
+tankers first,
+boxes last
+
++105%
+
+Frontline
++76%
+
+DHT
++61%
+
+Matson
+
++56%
+
+BDRY (dry bulk freight)
+Scorpio Tankers
+
++52%
+
+ZIM
+
++51%
+
+Maersk B
+
++42%
+
+Star Bulk
+
++41%
++36%
+
+Brent
++22%
+
+COSCO Shipping H
++14%
+
+Hapag-Lloyd
+S&P 500
+
++3%
+
+0%
+
++20%
+
++40%
+
++60%
+
++80%
+
++100%
+
++120%
+
+Source: Yahoo Finance closes (FRO, DHT, STNG, MATX, ZIM, SBLK, BDRY, MAERSK-B.CO, 1919.HK, HLAG.DE, BZ=F, ^GSPC);
+late-trading quotes on 11 December for Maersk, Hapag-Lloyd and Brent. Andra Markets arithmetic.
+
+4.0 A Smaller Premium
+
+1: insurance
+2: Gulf tankers
+
+Gulf exports
+−26% in Oct
+
+Asia gains
+more than Brent
+
+What peace would change, and in what order
+
+The shares have started to price it. Frontline is 24% below its 12 October close of $59.19, DHT 19%
+below its high and Maersk 16% below its October peak, while Brent is 30% off its March high. If the
+war premium keeps shrinking, we expect it to leave in a set order. Insurance goes first, because
+underwriters already lose money in the Gulf and will compete for business as soon as the attacks stop.
+Gulf tanker rates follow, as more owners join the shuttle trade and the $20 spread collapses towards the
+Gulf of Oman rate. Container rates fall last, and furthest, because a full return to Suez releases roughly
+a tenth of global capacity into an oversupplied fleet once the port congestion clears.
+Two things cut the other way. First, Gulf exports were still 18.4 million barrels a day in October, 26%
+below their pre-war level (Andra Markets 2026-163), so a durable peace means more barrels to move,
+and long-haul barrels from the Gulf to Asia are good business at normal rates. Second, owners have
+spent the windfall on dividends and debt rather than new tankers, so the fleet will not be loose when
+the premium goes. The tanker trade loses its war rate but keeps its volume; the container trade loses
+both its rate and its route. That is why we prefer tankers to container lines into 2027, and why we
+would watch ship-to-ship volumes off Fujairah, not Brent, for the first sign that the sea is calmer.
+There is also a consequence for oil that the Brent price hides. A spread of more than $20 a barrel
+between Gulf and Gulf of Oman freight is worth about a quarter of Friday’s Brent price (Andra
+Markets arithmetic), and it is paid by whoever buys Gulf crude delivered in Asia. When the premium
+goes, the delivered cost of a Gulf barrel in China or India falls by more than the benchmark does, so
+Asian refiners gain more from peace than the futures screen shows. The reverse also holds: Brent can
+fall $7 in a day on a vote in Washington, but the freight on a Gulf barrel is set by owners, insurers and
+crews.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SHIPPING IS STILL AT WAR
+
+5 OF 6
+
+FRO −24%
+from its high
+
+watch: STS
+volumes
+
+$20 on $82.74
+≈ a quarter
+
+Exhibit C. What to watch
+
+Date
+
+Event
+
+What it tells us
+
+Weekly
+
+UKMTO and JMIC notices
+
+whether attacks off Fujairah continue
+
+Mid-Dec
+
+Carriers’ announced rate increases
+
+whether the Asia-Europe rebound holds
+
+17 Dec (Thu)
+
+Drewry World Container Index
+
+the second week of the rebound
+
+18 Dec (Fri)
+
+SCFI; Frontline pays $2.38 a share
+
+Europe against US routes; the windfall paid out
+
+6 Feb 2027
+
+Lunar New Year
+
+the pre-holiday peak in Asian exports
+
+Q1 2027
+
+Full return of container lines to Suez
+
+the release of capacity
+
+Sources: UKMTO; Joint Maritime Information Center; Drewry; Shanghai Shipping Exchange; Frontline via Baird Maritime; Seatrade
+Maritime (14 October); Andra Markets.
+
+5.0 Our Reading
+
+prefer tankers
+to boxes
+
+Freight lags the peace
+
+Shipping is not yet trading ‘after’ the Gulf war; it is trading a war that has moved from the strait to the
+anchorages outside it. Oil can price lower odds of escalation within a day, as it did on Friday. Freight
+cannot, because a ship needs an owner, an insurer and a crew willing to go, and those come back
+slowly. We expect the war premium to leave shipping in stages: insurance first, Gulf tanker rates next,
+container rates last but by the most. Tanker shares have already given back a quarter from their
+October highs and still have a booked fourth quarter to report; container lines face the loss of both their
+rate and their detour. Dry bulk is the least exposed to either outcome.
+
+reading: the war has moved to the anchorages. freight will lose its
+premium in stages, insurance first and boxes last, so we prefer tankers
+to container lines into 2027
+Methodology and Source Notes
+Method. This report uses UKMTO notices and IRNA statements as reported by Al Jazeera (5 December); Bloomberg via gCaptain (7
+December) for Marisks and Oil Brokerage; Kpler’s blog of 1 December (Baltic Exchange and Kpler data); Signal Ocean data as
+summarised in search results (not read in the original); Frontline’s third-quarter results as reported by Baird Maritime (23 November)
+and DHT’s as reported by Seatrade Maritime; Drewry’s World Container Index and the Shanghai Shipping Exchange’s SCFI as
+reported by ShipUniverse (3 December and 27 November), the 2025 SCFI level from UDN; Linerlytica and Clarksons as reported by
+Seatrade Maritime; Maersk’s third-quarter results as reported by the press (LSEG consensus); Baltic Dry Index readings from Trading
+Economics; Marsh commentary as reported by the trade press (June and November). Share prices, Brent and the S&P 500 are Yahoo
+Finance closes; on 11 December Maersk and Hapag-Lloyd are late-trading quotes near 16:00 UTC and Brent is a late-trading quote at
+21:59 UTC. No December war-risk premium was published; the 3-4% figure dates from June. Data as of 11 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. UKMTO; IRNA; Al Jazeera; Bloomberg; gCaptain; Marisks; Kpler; Baltic Exchange; Signal Ocean; Frontline;
+DHT; Baird Maritime; Seatrade Maritime; Drewry; Shanghai Shipping Exchange; ShipUniverse; UDN; Linerlytica; Clarksons; A.P.
+Møller-Maersk; LSEG; Trading Economics; Marsh; Yahoo Finance; Andra Markets 2026-146 and 2026-163.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SHIPPING IS STILL AT WAR
+
+6 OF 6
+
+watch Fujairah,
+not Brent

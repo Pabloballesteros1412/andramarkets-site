@@ -1,0 +1,732 @@
+Andra Markets · Global Markets Research
+Credit · Data Centres
+
+Thematic Research
+Report No. 2026-193 · Friday, 11 December 2026
+
+Analysis · Data Centres as Real Estate, December 2026
+
+Full Buildings, Dear Money:
+Data Centres as Real Estate
+By the measures a property investor uses, data centres have never been stronger: vacancy
+in North America’s main markets is a record 1.4%, rents are rising and the listed landlords
+report record backlogs. Yet Digital Realty’s shares are 20% below their April high,
+securitised data-centre issuance has slowed sharply since the summer and a developer
+building for Anthropic has stopped work to look for money. This report separates the
+buildings from the borrowing: demand, rents and power, the landlords and the builders, the
+debt markets and what higher rates do to the build.
+Global Markets Research · Credit Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The shortage of data-centre space has not eased. CBRE puts vacancy across
+
+10-year: 4.93%
+on 10 Dec
+
+North America’s primary markets at a record low of 1.4% in the first half of 2026, and 0.3% in
+Northern Virginia, even as capacity under construction reached a record 7,481 megawatts, more than
+80% of it leased in advance. Equinix and Digital Realty raised their forecasts in October. What has
+changed is the price of money. The ten-year Treasury yield ended 2025 at 4.18% and reached 5.31% in
+October; spreads on data-centre bonds widened by about a quarter between June and October; and US
+data-centre ABS and CMBS issuance in August to October was 20% below a year earlier. The
+landlords with investment-grade balance sheets have slipped; the builders that depend on project
+finance have collapsed, with Applied Digital down 78% from its high. The buildings are full; the
+question is who can still afford to build the next ones.
+Vacancy, NA markets
+
+DC ABS + CMBS, Jan-Oct
+
+Digital Realty from high
+
+US 10-year yield
+
+1.4%
+
+$21.9bn
+
+−20.2%
+
+4.93%
+
+CBRE, H1 2026; N.
+Virginia 0.3%
+
++7% y/y; last 3 months
+−20.2%
+
+162.65 on 11 Dec; Equinix
+−11.7%
+
+10 Dec; 4.18% end-2025,
+5.31% peak
+
+a record low;
+1.6% a year ago
+
+DLR −20.2%
+from April high
+
+Exhibit 1. Data-centre landlords since January 2025: Equinix, Digital Realty and Iron Mountain (31 December 2025
+= 100; Digital Realty drawdown below, %)
+IRM US EQUITY (R1) 124
+
+EQIX US EQUITY (R1) 129
+
+EQIX still
++28.7% in 2026
+
+DLR US EQUITY (R1) 105
+160
+
+10 Dec: DLR −5.1%
+
+140
+129
+124
+
+120
+
+105
+
+100
+0
+
+DLR drawdown from running peak (%)
+
+DLR peaked
+20 April
+
+−10
+−20
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO, daily, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 11 December 2026, prices only. Lower panel: Digital Realty’s fall from its running
+peak, Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FULL BUILDINGS, DEAR MONEY
+
+1 OF 6
+
+1.0 The Buildings
+supply +33.7%
+to 10,903 MW
+
+Record construction, record scarcity
+
+Start with the property. CBRE’s survey of North America’s primary data-centre markets found 10,903
+megawatts of operating supply in the first half of 2026, a third more than a year earlier, and a record
+7,481 megawatts under construction, up 24.8%. Normally that much new space would loosen a market.
+Instead vacancy fell to 1.4% from 1.6%, because more than 80% of what is being built is leased before
+it is finished; CBRE estimates less than six months of available supply at the current pace of demand.
+Northern Virginia, the world’s largest market, is effectively full, at 0.3%, with Atlanta at 1.0%, DallasFort Worth at 1.8% and Chicago at 2.2%. CBRE’s global report expects slow construction to limit US
+supply through 2030.
+
+> 80%
+pre-leased
+
+Exhibit 2. Vacancy in North American data-centre markets, first half of 2026 (% of operating capacity)
+Northern Virginia
+
+0.3%
+
+0.3%: almost
+nothing to let
+
+1.0%
+
+Atlanta
+
+1.4%
+
+Primary markets, total
+
+1.8%
+
+Dallas-Fort Worth
+
+2.2%
+
+Chicago
+0.0%
+
+0.5%
+
+1.0%
+
+1.5%
+
+2.0%
+
+2.5%
+
+Source: CBRE, North America Data Center Trends H1 2026, as reported by Construction Dive and other outlets (market figures as of the
+first quarter). CBRE also publishes 0.24% for Northern Virginia colocation on a different basis.
+
+3-10 MW
+rents +8.3%
+
+Scarcity shows up in rents. CBRE reports asking rates rising in every size band in the first half, led by
+8.3% for 3-10 megawatt requirements; at the end of 2025 the benchmark for a 250-500 kilowatt
+deployment was $196.25 per kilowatt a month, up 6.6% on a year earlier. The listed landlords are
+passing it on: Digital Realty signed renewals in the third quarter at cash rents 11.8% above the expiring
+ones. At that benchmark a megawatt leased for a year brings in about $2.4 million of rent. This is a
+landlord’s market by any historical standard, and it is why the operators keep buying land: Digital
+Realty spent $742 million on sites in the third quarter, including enough in Indianapolis for more than
+a gigawatt.
+Exhibit 3. North American primary markets: operating supply and capacity under construction, first half of 2025 and
+2026 (megawatts)
+
+≈ 69% of supply
+now under way
+
+H1 2025
+
+H1 2026
+
+12,000
+
+10,903
+
+10,000
+8,155
+
+7,481
+
+8,000
+5,994
+
+6,000
+4,000
+2,000
+0
+
+Operating supply
+
+Under construction
+
+Source: CBRE, North America Data Center Trends H1 2026. First-half 2025 values are Andra Markets arithmetic from the growth rates
+CBRE reports (+33.7% and +24.8%).
+
+1.5 The Power
+
+$325/MW-day:
+the cap, again
+
+The binding constraint
+
+Land and steel are not what limits supply; electricity is. In PJM, the grid that serves Northern Virginia
+and much of the eastern United States, the capacity auction for 2028/29 cleared in July at the price cap
+of $325 per megawatt-day for the third year running and, for the second year, failed to procure enough
+capacity to meet its reliability target. PJM planned a backstop purchase of 6.8 gigawatts of new
+capacity, which was delayed after a ruling by federal regulators, and the auction for 2029/30 is due this
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FULL BUILDINGS, DEAR MONEY
+
+2 OF 6
+
+$196.25 per
+kW a month
+
+month. A site without a grid connection is not a data centre; it is a field with a fence. CBRE’s Northern
+Virginia team calls power the deciding factor, and grid delays have already cost projects tenants:
+Microsoft walked away from Nscale’s site at Loughton in England in October over late power.
+
+2.0 The Landlords
+DLR backlog
+$2.5bn, a record
+
+Investment-grade and still growing
+
+The two largest data-centre REITs reported strong third quarters at the end of October. Digital Realty
+signed $855 million of new annual rent at full share, a record backlog of $2.5 billion waiting to start,
+and raised its 2026 forecast for core funds from operations to $8.30-8.35 a share. Equinix, which rents
+smaller spaces and sells the interconnection between them, grew revenue 11% to $2.57 billion and
+adjusted funds from operations per share 18%, and lifted its full-year revenue forecast to $10.33-10.37
+billion. Neither company has a demand problem. Both fund themselves with investment-grade bonds,
+equity and joint ventures with pension and sovereign funds, rather than with construction loans tied to
+a single tenant, which is why they can keep buying land while smaller builders cannot.
+Exhibit A. The listed landlords: third quarter 2026 and share prices to 11 December
+
+Digital Realty (DLR)
+
+Equinix (EQIX)
+
+Iron Mountain (IRM)
+
+bookings $855m (100% share)
+
+revenue $2.57bn, +11%
+
+n/a
+
+$2.5bn backlog, a record
+
+AFFO/share $11.64, +18%
+
+n/a
+
+2026 guidance
+
+core FFO $8.30-8.35
+
+revenue $10.33-10.37bn
+
+n/a
+
+Price, 11 Dec
+
+$162.65
+
+$985.81
+
+$102.46
+
+Change in 2026
+
++5.1%
+
++28.7%
+
++23.5%
+
+−20.2% (20 Apr)
+
+−11.7% (22 Jun)
+
+−23.0% (23 Jun)
+
+Q3 headline
+Backlog / growth
+
+From 52-week high
+
+2029/30 auction:
+December
+
+EQIX
+AFFO/share
++18%
+
+Sources: Digital Realty and Equinix third-quarter 2026 results (29 and 28 October); Yahoo Finance daily closes, prices only, Andra
+Markets arithmetic. Iron Mountain’s data-centre unit is a minority of its revenue; its results are not summarised here.
+
+2.5 The Builders
+
+APLD −56.5%
+in 2026
+
+Where project finance bites
+
+The pain is concentrated in the companies that build for a single tenant and borrow against the lease.
+Applied Digital, which develops AI campuses, has fallen 78.5% from its May high and 56.5% this
+year, including 10.8% on 10 December and 26.4% in a week; Core Scientific, a bitcoin miner turned
+AI host, is 63% below its June high. The private builders are under the same strain. Nscale has begun a
+managed ramp-down of its Monarch campus in West Virginia, built for Anthropic under a contract
+worth about $45 billion over six years, while it arranges financing it expects to close in the first quarter
+of 2027 (Andra Markets 2026-155). Its prospectus said binding finance for the equipment was not yet
+in place, and the listing has been pushed into 2027. The tenant is not the problem; the developer’s cost
+and access to capital are.
+
+Nscale: close
+in Q1 2027
+
+Exhibit 4. Landlords and builders in 2026: Equinix and Digital Realty against Applied Digital and Core Scientific
+(31 December 2025 = 100)
+EQIX US EQUITY (R1) 129
+
+DLR US EQUITY (R1) 105
+
+CORZ US EQUITY (R1) 74
+
+APLD US EQUITY (R1) 44
+200
+175
+
+APLD from 202
+to 43.5
+
+150
+129
+
+125
+
+105
+
+100
+
+74
+75
+
+the builders doubled, then gave it all back
+Jan 2026
+
+Apr 2026
+
+YAHOO, daily, 31DEC2025-11DEC2026
+
+Jul 2026
+
+Oct 2026
+
+50
+
+44
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026, prices only; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FULL BUILDINGS, DEAR MONEY
+
+3 OF 6
+
+3.0 The Debt Markets
+
+$113bn in June,
+$23bn in Sept
+
+A slowdown that began in the summer
+
+Data centres became one of the largest users of securitised credit in 2026, and that market has turned.
+The Commercial Real Estate Finance Council counts $21.9 billion of US data-centre ABS and CMBS
+through October, 7% more than a year earlier, but issuance in the latest three months was 20.2% lower
+than in the same months of 2025. The slowdown predates Nscale’s pause. Morgan Stanley data show
+AI-linked debt issuance falling from a record $113 billion in June to $23 billion in September; Trepp’s
+spread on fixed-rate data-centre bonds widened from 128 basis points in late June to 161 by 16
+October, and on 21 October alone 39 of 88 rated data-centre bonds were marked wider. Investors are
+still buying, but they are charging more and choosing more carefully. Barclays counted $44.2 billion of
+data-centre ABS, $22.4 billion of CMBS and about $116 billion of secured project bonds outstanding
+in early October.
+
+128 → 161 bp,
+June to October
+
+Exhibit B. The financing tracker: data-centre and AI debt in 2026
+
+Measure
+
+Latest
+
+Earlier Source
+
+$21.9bn, Jan-Oct
+
++7% y/y CREFC
+
+of which last three months
+
+−20.2% y/y
+
+CREFC
+
+AI-linked debt issuance, monthly
+
+$23bn (Sep)
+
+US data-centre ABS + CMBS issuance
+
+$113bn (Jun), record Morgan Stanley via FT
+
+Fixed-rate data-centre spread
+
+161 bp (16 Oct)
+
+128 bp (late Jun) Trepp
+
+AAA data-centre CMBS spread
+
+≈ 165 bp (Sep)
+
+over floating benchmark press reports
+
+Outstanding: ABS / CMBS
+
+$44.2bn / $22.4bn
+
+8 October Barclays
+
+≈ $116bn
+
+8 October Barclays
+
+Outstanding: secured project bonds
+
+Sources: Commercial Real Estate Finance Council (CREFC), as reported by Connect Money; Morgan Stanley data as reported by the
+Financial Times and Private Equity Wire; Trepp, as reported by the press; Propmodo; Barclays, as reported by the press. Figures use
+different definitions and are not additive.
+
+SocGen: €7.2bn
+book sold down
+
+The banks that warehouse construction loans before they are refinanced in the bond market are pulling
+back too. Reuters reported in November that lenders and credit investors were scrutinising AI deals
+more closely after the autumn sell-off; Barclays has bought credit insurance on AI infrastructure loans
+and Société Générale has been selling down its €7.2 billion data-centre book. LSEG describes a
+dramatic slowdown in data-centre debt issuance over the past two months. Problems at single projects
+travel quickly: power-access difficulties at Oracle’s Project Jupiter in New Mexico have put about $18
+billion of related loans under pressure, and Oracle’s own credit has been at the centre of the widening
+in high-yield spreads (Andra Markets 2026-159). When the warehouse lenders hesitate, the builders
+without balance sheets are the first to wait.
+
+3.5 The Rate Arithmetic
+
+≈ 5.7% → 6.7%,
+June to October
+
+SRVR −25.5%
+from May high
+
+What higher rates do to the build
+
+Higher rates hit a data-centre build twice. The first blow is the cost of debt. Adding Trepp’s spread to
+the ten-year Treasury yield, a rough proxy, the cost of fixed-rate data-centre debt rose from about 5.7%
+at the end of June to about 6.7% in mid-October, a full point in four months, and the Fed has since
+raised short rates to 4.00-4.25% (Andra Markets 2026-154). On an illustrative build costing $10
+million a megawatt and 60% debt-financed, a point on the rate adds $60,000 a year of interest per
+megawatt, about 2.5% of the $2.4 million of annual rent at CBRE’s benchmark. The second blow is
+valuation: property is priced off bond yields, and REIT shares fall when the ten-year rises even if rents
+keep climbing. That is the pattern in Exhibit 5: Digital Realty peaked in April with the yield near 4.3%,
+and fell as it rose to 5.3%.
+The wider market shows the same split. The Vanguard Real Estate ETF (VNQ) is up 7.2% this year,
+but the Pacer data-centre and infrastructure fund (SRVR) is down 7.0% and 25.5% below its May high;
+on 10 December, the day after the Fed’s hike, SRVR fell 3.1% and VNQ 1.9%. Investors are not selling
+property; they are selling the part of it that must borrow most to grow.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Oracle Jupiter:
+≈ $18bn of loans
+
+FULL BUILDINGS, DEAR MONEY
+
+4 OF 6
+
+4.00-4.25%
+since 10 Dec
+
+5.31% on
+5 October
+
+Exhibit 5. US ten-year Treasury yield and Digital Realty share price, January 2025 to December 2026 (%, left;
+US$, right)
+US 10-year yield (%, left)
+
+Digital Realty (US$, right)
+
+yield up, landlord down
+
+5.2
+
+200
+
+5.0
+
+4.9
+180
+
+4.8
+4.5
+
+160
+
+4.2
+140
+
+4.0
+Apr 2025
+
+Oct 2025
+
+Jul 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Federal Reserve H.15 via FRED (DGS10), to 10 December 2026; Yahoo Finance daily closes for Digital Realty.
+
+Exhibit 6. Data-centre and property shares in 2026, change in price to 11 December (%)
+Equinix (EQIX)
+Iron Mountain (IRM)
+American Tower (AMT)
+Real estate ETF (VNQ)
+Digital Realty (DLR)
+S&P 500
+Data-centre ETF (SRVR)
+Core Scientific (CORZ)
+Applied Digital (APLD)
+
++28.7%
++23.5%
+
+landlords up,
+builders down
+
++7.8%
++7.2%
++5.1%
++3.2%
+−7.0%
+−25.9%
+−56.5%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026, prices only; Andra Markets arithmetic.
+
+4.0 What to Watch
+
+Power, Oracle and the first quarter
+
+Three tests arrive before the spring. PJM’s auction for 2029/30, due this month, will show whether the
+grid serving the largest market can add capacity at a price below the cap. Oracle’s results on 14
+December will show how a tenant that has borrowed heavily to lease data centres is funding them
+(Andra Markets 2026-178). And Nscale’s financing, expected in the first quarter, is the test of whether
+a single-tenant AI campus can still be funded at all. For the landlords, the fourth-quarter results in
+February will show whether bookings and rents held up as financing tightened, and CBRE’s survey of
+the second half, usually published early in the new year, will show whether vacancy has finally
+stopped falling.
+
+Nscale’s
+financing: Q1
+
+Exhibit C. Calendar for data centres, December 2026 to March 2027
+
+Date
+
+Event
+
+Why it matters
+
+14 December
+
+Oracle FQ2 fiscal 2027 results
+
+capex funding; lease
+commitments
+
+December (results date to be
+confirmed)
+
+PJM capacity auction, 2029/30
+
+price cap of $325/MW-day
+
+27 January
+
+FOMC decision
+
+a third hike; the cost of debt
+
+February (usual)
+
+Digital Realty and Equinix Q4 results; 2027
+guidance
+
+bookings, rents, funding
+
+Q1 2027
+
+Nscale financing close
+
+restart of Monarch work
+
+Early 2027 (usual)
+
+CBRE North America Data Center Trends,
+H2 2026
+
+vacancy, rents, construction
+
+Sources: Oracle; PJM Interconnection; Federal Reserve; Nscale via Bloomberg; usual company and CBRE timetables. Dates marked
+usual are Andra Markets expectations, not announced dates.
+
+5.0 Our Reading
+
+Own the landlords, not the leverage
+
+Data centres are the tightest property market in America and the hardest to finance at the margin.
+Those two facts are less contradictory than they look: scarcity of power and space protects the owners
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FULL BUILDINGS, DEAR MONEY
+
+5 OF 6
+
+prefer EQIX,
+DLR to builders
+
+risk: a tenant
+walks
+
+of existing buildings, while the cost and availability of credit decide who adds the next ones. We
+expect vacancy to stay near record lows through 2027, rents to keep rising and new supply to slow, not
+because demand fades but because fewer builders can fund projects at today’s rates and spreads. That
+favours the investment-grade landlords, whose shares already discount higher yields, over singletenant developers that need project finance. The main risk to the view is a large tenant cancelling or
+delaying leases, which would turn a financing problem into a demand problem.
+
+reading: the buildings are full and rents are rising; the strain is in the
+financing. landlords with investment-grade balance sheets win, singletenant builders wait
+Methodology and Source Notes
+Method. This report draws on CBRE’s North America Data Center Trends H1 2026 and its global data centre report as covered by
+Construction Dive, Data Center Frontier and other outlets; PJM Interconnection’s announcement of the 2028/29 capacity auction and
+trade press coverage; Digital Realty and Equinix third-quarter 2026 results; CREFC, Morgan Stanley, Trepp and Barclays figures as
+reported by Connect Money, the Financial Times, Private Equity Wire, Propmodo and other outlets; Reuters, LSEG and Finimize
+reporting on bank lending; and Bloomberg’s reporting on Nscale as used in Andra Markets 2026-155. We did not read CBRE’s or
+CREFC’s full reports directly. Market data are Yahoo Finance daily closes, prices only, and the ten-year yield is FRED’s DGS10. The
+cost-of-debt proxy adds Trepp’s spread to the ten-year yield and is approximate, and the $10 million-a-megawatt build cost is an
+illustration, not an estimate. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. CBRE; PJM Interconnection; Digital Realty; Equinix; Commercial Real Estate Finance Council; Morgan Stanley;
+Trepp; Barclays; LSEG; Reuters; Bloomberg; Federal Reserve (FRED); Yahoo Finance; Andra Markets 2026-154, 2026-155, 2026159 and 2026-178.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FULL BUILDINGS, DEAR MONEY
+
+6 OF 6

@@ -16,6 +16,13 @@ const FILES = {
   [REPO + "/notes/2026-12-11.json"]: JSON.stringify(NOTE),
   [REPO + "/notes/2026-12-10.json"]: JSON.stringify({ ...NOTE, date: "2026-12-10", published: false }),
   [REPO + "/reports/index.json"]: JSON.stringify({ reports: [{ slug: "a-nvidia", date: "2026-10-01", type: "research", title: "Nvidia", summary: "Chips", tags: ["equities"], pages: 7 }, { slug: "b-week", date: "2026-12-12", type: "weekly", title: "Hike, then slide", summary: "The Fed", tags: ["rates"], pages: 9 }] }),
+  [REPO + "/reports/text/a-nvidia.txt"]: "N".repeat(50000),
+  [REPO + "/filings/index.json"]: JSON.stringify({ entities: [
+    { ticker: "AAPL", name: "Apple Inc.", kind: "company", filings: [{ form: "10-Q", period: "2026-06-27", filed: "2026-08-01", accession: "0001", file: "AAPL/0001.json", findings: 1 }, { form: "10-K", period: "2026-09-26", filed: "2026-11-03", accession: "0002", file: "AAPL/0002.json", findings: 2 }] },
+    { ticker: "F1067983", name: "Berkshire Hathaway", kind: "fund", filings: [{ form: "13F-HR", period: "2026-09-30", filed: "2026-11-16", accession: "0003", file: "F1067983/0003.json", findings: 0 }] }] }),
+  [REPO + "/filings/AAPL/0002.json"]: JSON.stringify({ url: "https://www.sec.gov/x.htm", pages_total: 3, sections: { "1A": "Risk Factors" }, brief: ["Sales up 15%."], usage: { model: "m" },
+    findings: [{ value: "60%", label: "Indirect sales", category: "products", phrase: "about 60%", kind: "neutral", section: "1A", page: "4", at: [1, 2, 3, 4] }, { value: "$100B", label: "Buyback", category: "capital", phrase: "a new $100B program", kind: "good", section: "5", page: "20" }],
+    pages: [{ n: 1, label: "1", blocks: [{ t: "FORM 10-K" }, { t: "Apple Inc." }] }, { n: 2, label: "2", blocks: [{ t: "P".repeat(30000) }] }, { n: 3, label: "3", blocks: [{ t: "Q".repeat(30000) }] }] }),
   [SITE + "/calendar/"]: CAL,
   [SITE + "/fed-rates/"]: '<script type="application/json" id="fr-data">' + JSON.stringify({ curve: { tenors: ["2Y", "10Y"], dates: { now: "11 Dec 2026" }, curves: { now: [4.74, 4.88] } }, path: { meetings: ["Jan '27"], now: [4.34], ago: [4.3], ago_label: "Priced 13 Nov 2026", ref: 4.14 }, spreads: { dates: ["2026-12-10", "2026-12-11"], series: [{ name: "2s10s", values: [0.15, 0.14] }] } }) + "</script>",
   [SITE + "/companies/el/"]: '<script type="application/json" id="co-data">' + JSON.stringify({ t: "EL", name: "Estée Lauder", price: 110, date: "2026-12-08", cur: "$", fcur: "$", bn: "S&P 500", peers: [{ t: "EL", n: "Estée Lauder", pe: 30, g: 2, om: 10, de: 150, dy: 1.2 }, { t: "PG", n: "Procter", pe: 25, g: 3, om: 22, de: 60, dy: 2.4 }], fy: "Jun 2026", years: { years: ["Jun 2026"], rev: [15.2] }, hist: [["2026-12-05", 100], ["2026-12-08", 110]] }) + "</script>",
@@ -103,6 +110,51 @@ test("close notes: the latest by default, and only notes the site lists", async 
   assert.equal(miss.error, true);
   assert.ok(!fetched.some((u) => u.includes("2026-12-09")));
   assert.equal((await call("get_close_note", { date: "../../secrets" })).error, true);
+});
+
+test("get_research_report reads a report's text in parts, and only a listed one", async () => {
+  let r = (await call("get_research_report", { slug: "a-nvidia" })).data;
+  assert.equal(r.title, "Nvidia");
+  assert.equal(r.text.length, 40000);
+  assert.equal(r.next_offset, 40000);
+  assert.equal(r.pdf, SITE + "/research/pdf/a-nvidia.pdf");
+  r = (await call("get_research_report", { slug: "a-nvidia", offset: 40000 })).data;
+  assert.equal(r.text.length, 10000);
+  assert.equal(r.next_offset, undefined);
+  for (const slug of ["../notes/2026-12-10", "nope", "", 5]) assert.equal((await call("get_research_report", { slug })).error, true);
+  assert.ok(!fetched.some((u) => u.includes("..") || u.includes("nope")));
+  const missing = await call("get_research_report", { slug: "b-week" });   // listed, its text not written yet
+  assert.equal(missing.error, true);
+  assert.match(missing.data, /not ready yet.*The Fed/);
+});
+
+test("list_filings lists what the Analyzer has read, newest first", async () => {
+  let r = (await call("list_filings", {})).data;
+  assert.deepEqual(r.filings.map((f) => f.accession), ["0003", "0002", "0001"]);
+  assert.equal(r.filings[1].url, SITE + "/analyzer/?t=AAPL");
+  r = (await call("list_filings", { query: "apple", form: "10-k" })).data;
+  assert.deepEqual(r.filings.map((f) => f.accession), ["0002"]);
+  assert.equal((await call("list_filings", { kind: "fund" })).data.total, 1);
+  assert.equal((await call("list_filings", { from: "2026-11-10" })).data.total, 1);
+  assert.equal((await call("list_filings", { kind: "bank" })).error, true);
+});
+
+test("get_filing reads the brief and findings, then the filing's own pages", async () => {
+  let r = (await call("get_filing", { ticker: "aapl" })).data;
+  assert.equal(r.accession, "0002");   // the latest
+  assert.deepEqual(r.brief, ["Sales up 15%."]);
+  assert.deepEqual(r.findings[0], { value: "60%", label: "Indirect sales", category: "products", reads: "neutral", phrase: "about 60%", section: "Risk Factors", page: "4" });
+  assert.equal(r.sec, "https://www.sec.gov/x.htm");
+  assert.equal(r.other_filings[0].accession, "0001");
+  assert.equal(r.pages, undefined);
+  r = (await call("get_filing", { ticker: "AAPL", pages: "1" })).data;
+  assert.deepEqual(r.pages, [{ page: 1, label: "1", text: "FORM 10-K\nApple Inc." }]);
+  assert.equal(r.findings, undefined);
+  r = (await call("get_filing", { ticker: "AAPL", pages: "2-3" })).data;   // two long pages: one now, the other on asking
+  assert.equal(r.pages.length, 1);
+  assert.match(r.more, /pages 3-3/);
+  for (const a of [{ ticker: "ZZZ" }, { ticker: "AAPL", accession: "9999" }, { ticker: "AAPL", pages: "9" }, { ticker: "AAPL", pages: "x" }, { ticker: "../x" }, {}]) assert.equal((await call("get_filing", a)).error, true);
+  assert.ok(!fetched.some((u) => u.includes("..")));
 });
 
 test("list_research filters and links the PDF", async () => {

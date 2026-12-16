@@ -1,0 +1,884 @@
+Andra Markets · Global Markets Research
+Crypto · Stablecoins
+
+Thematic Research
+Report No. 2026-256 · Tuesday, 15 December 2026
+
+Thematic Research · Digital Assets, closes of Monday 14 December
+
+The Year the Dollar Tokens
+Stopped Growing: Stablecoins
+in 2026
+Stablecoins in circulation added $100 billion in 2025 and are set to end 2026 about $21
+billion smaller, at $281 billion, after the second-largest monthly fall on record in
+November. Tether and Circle still issue six dollars in seven, still hold about $197 billion of
+bills, Treasury repo and money-fund shares between them, and face federal rules from 18
+January. This report reads the supply, the reserves, the rules, Circle’s shares and the
+payments that are growing anyway.
+Global Markets Research · Digital Assets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The supply of stablecoins tracked by DefiLlama was $281.1 billion on 14
+Nov: −$15.3bn,
+worst since
+Terra
+
+December, 7.1% below the $302.4 billion of the end of 2025 and 10% below the record of $312.3
+billion set on 17 May. The fall came in two waves, $15 billion in June and July as the crypto market
+slid and $22 billion in October and November after the Binance breach (Andra Markets 2026-72) and
+Bitcoin’s break below $50,000 (2026-162); November’s $15.3 billion drop is the largest since the
+collapse of TerraUSD in May 2022. The two leaders lost in step: Tether’s USDT is down 8.0% to
+$172.4 billion and Circle’s USDC 8.3% to $69.7 billion, so their shares barely moved. The reserves
+behind them are now a smaller buyer of bills: stablecoins equal 3.7% of the $7.6 trillion of bills
+outstanding, against 4.6% a year ago. Circle’s shares are down 45.3%. Payments are the part that is
+growing: Visa now settles more than $25 billion a year in stablecoins, ten times a year ago.
+Stablecoins in circulation
+
+Tether (USDT) share
+
+$281bn
+
+61.3%
+
+−7.1% in 2026; record
+$312bn on 17 May
+
+61.9% at end-2025; USDC
+24.8%
+
+Tether’s direct T-bills, 30
+Sep
+
+$122.8bn
+$132.4bn with repo; BDO
+attestation
+
+$302bn →
+$281bn
+peak $312bn, 17
+May
+
+4.6% → 3.7%
+of all bills
+
+Circle (CRCL), 2026
+
+−45.3%
+$43.35; 83.5% below June
+2025 record
+
+Exhibit 1. Stablecoins in circulation since January 2024, weekly ($ billion; four-week change, $ billion)
+STABLECOIN SUPPLY $BN (R1) 281
+
+17 May: $312bn
+
+2025: +$100bn
+2026: −$21bn
+
+300
+
+281
+
+$130bn in January 2024
+
+250
+200
+150
+
+the Binance
+breach, late
+October
+
+20
+
+Four-week change ($bn)
+
+0
+
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+DEFILLAMA, WEEKLY, 01JAN2024-14DEC2026
+
+Andra Markets
+
+Source: DefiLlama, total circulating stablecoins valued in dollars, Mondays from 1 January 2024 to 14 December 2026. Lower panel:
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STABLECOINS IN 2026
+
+1 OF 6
+
+1.0 The Supply
++49% in 2025
+−7% in 2026
+
+Two waves of redemptions
+
+A stablecoin is a token that promises to be worth one dollar, backed by cash and short-term debt, and
+its supply moves with demand for dollars inside crypto. That demand was enormous in 2025, when
+supply rose by half, from $202 billion to $302 billion, helped by rising prices and by the GENIUS Act
+that President Trump signed in July. In 2026 it stopped. Supply kept climbing to $312.3 billion on 17
+May while Bitcoin fell, as traders parked proceeds in dollars on-chain, and then turned. Holders
+redeemed $15 billion in June and July and, after a summer pause, $22 billion in October and
+November. November alone took $15.3 billion, the largest monthly fall since May 2022, when
+TerraUSD failed, and it followed the Binance breach of late October, when Tether and Circle froze
+about $1.8 billion of tokens within hours (Andra Markets 2026-72). Supply has been flat at about $281
+billion in December. These redemptions are orderly: no large dollar token lost its peg this year, and the
+money left crypto rather than the stablecoins.
+
+Jun-Jul −$15bn
+Oct-Nov −$22bn
+
+Exhibit A. The largest dollar stablecoins, end of 2025 and 14 December 2026 ($ billion)
+
+Token
+
+Issuer
+
+31 Dec 2025
+
+14 Dec 2026
+
+Change
+
+Share
+
+USDT
+
+Tether
+
+187.3
+
+172.4
+
+−8.0%
+
+61.3%
+
+USDC
+
+Circle
+
+76.0
+
+69.7
+
+−8.3%
+
+24.8%
+
+USDe
+
+Ethena
+
+6.3
+
+4.7
+
+−24.6%
+
+1.7%
+
+USDS
+
+Sky
+
+6.0
+
+4.1
+
+−31.1%
+
+1.5%
+
+DAI
+
+Sky
+
+4.1
+
+3.6
+
+−12.7%
+
+1.3%
+
+RLUSD
+
+Ripple
+
+1.3
+
+3.0
+
++120%
+
+1.0%
+
+PYUSD
+
+PayPal / Paxos
+
+3.5
+
+2.5
+
+−29.7%
+
+0.9%
+
+USD1
+
+World Liberty Financial
+
+3.4
+
+2.1
+
+−38.4%
+
+0.7%
+
+302.4
+
+281.1
+
+−7.1%
+
+100%
+
+All stablecoins
+
+Source: DefiLlama, circulating supply at the UTC day’s end. Shares are of all stablecoins. Andra Markets arithmetic.
+
+1.5 Tether and Circle
+
+Tron +$10bn
+Ethereum −$29bn
+
+Six dollars in seven, unchanged
+
+The year has not changed the order. USDT ended 2025 with 61.9% of supply and has 61.3%; USDC
+has 24.8% against 25.1%. Both peaked in spring, USDC on 18 March at $79.6 billion and USDT on 20
+May at $190.4 billion, and both have shed about 8% since January. Together they hold 86.1% of the
+market, against 89.5% at the start of 2025; the share lost went to a long tail of newer tokens, of which
+only Ripple’s RLUSD has grown this year, to $3.0 billion. The tokens tied to crypto trading and yield
+fell hardest: Ethena’s USDe is a third of its October 2025 peak of $14.8 billion, and USD1, linked to
+the Trump family’s World Liberty Financial, has lost 38%. Where the tokens sit has moved more than
+who issues them. Stablecoins on Ethereum fell from $159 billion to $130 billion, while those on Tron,
+the low-fee network used for transfers in emerging markets, rose by $10 billion to $92 billion. Trading
+balances shrank; payment balances did not, and the new chains built by payment companies, Circle’s
+Arc and Stripe’s Tempo, already hold $3 billion between them.
+
+USDT −$14.9bn
+USDC −$6.3bn
+
+Exhibit 2. USDT and USDC in circulation since January 2025, weekly ($ billion)
+USDT, left
+
+USDC, right
+80
+
+190
+
+both peaked
+in spring
+
+75
+
+180
+
+70
+170
+
+65
+
+160
+
+60
+
+150
+
+55
+
+USDC peak: $79.6bn, 18 Mar
+
+140
+
+50
+45
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: DefiLlama, Mondays from 6 January 2025 to 14 December 2026. USDC is shown on the right-hand scale.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STABLECOINS IN 2026
+
+2 OF 6
+
+Exhibit 3. Change in stablecoins held on each blockchain in 2026, 31 December 2025 to 14 December 2026 ($ billion)
++10.5
+
+Tron
+Arc (Circle)
+
++1.9
+
+X Layer (OKX)
+
++1.4
+
+Tempo (Stripe)
+
++1.1
+
+Robinhood Chain
+
++1.0
+
+Hyperliquid
+
++0.9
+
+BNB Chain
+
++0.3
++0.3
+
+Base
+−1.1
+
+Plasma
+
+−1.4
+
+Solana
+−4.9
+
+Arbitrum
+Ethereum
+
+the new chains
+of payment
+companies
+
+−29.4
+
+−30.0
+
+−20.0
+
+−10.0
+
+0.0
+
++10.0
+
+Source: DefiLlama, dollar-pegged stablecoins by blockchain. Arc (Circle), Tempo (Stripe) and Robinhood Chain started during 2026.
+Andra Markets arithmetic.
+
+2.0 The Bills
+Tether T-bills
+$122.3bn →
+$122.8bn
+
+A large holder, no longer a growing one
+
+The reserves are where stablecoins meet the rates market. Tether’s attestation for 30 September,
+prepared by BDO, shows $122.8 billion of Treasury bills held directly and $132.4 billion including
+reverse repo, out of $191.5 billion of assets; the rest is $19.1 billion of gold, $14.2 billion of secured
+loans and $8.4 billion of bitcoin, which back the $183.5 billion of tokens with a buffer of $7.95 billion.
+At the end of 2025 its direct bills were about $122 billion and its total Treasury exposure $141 billion,
+so the holding has stopped growing and the repo part has shrunk. Circle keeps most USDC reserves in
+the Circle Reserve Fund, a money-market fund run by BlackRock that holds bills and Treasury repo:
+$62.5 billion at the end of September, down from $66.3 billion, plus $2.1 billion of Treasuries held
+directly. Together the two hold about $197 billion of bills, repo and money-fund shares, more than all
+but a handful of foreign governments. Tether earned $4.5 billion in the first nine months, $1.5 billion
+of it in the third quarter.
+Exhibit B. The reserves of the two largest issuers ($ billion)
+
+31 Dec 2025
+Tether: Treasury bills held directly
+
+≈ 122
+
+30 Sep 2026 Note
+122.8 BDO attestation
+
+Tether: bills, repo and other Treasury exposure
+
+141
+
+132.4 repo down
+
+Tether: gold
+
+n/a
+
+19.1 precious metals
+
+Tether: bitcoin
+
+n/a
+
+8.4
+
+Tether: excess reserves
+
+6.3
+
+7.95 assets less tokens issued
+
+Circle: Circle Reserve Fund
+
+66.3
+
+62.5 BlackRock money-market fund
+
+Circle: Treasuries held directly
+
+nil
+
+2.1 outside the fund
+
+Circle: reserve return rate, third quarter
+
+4.2%
+
+3.5% 2025 vs 2026
+
+Sources: Tether, Q4 2025 and Q3 2026 attestation releases (30 January and 30 October 2026); Circle Internet Group, Form 10-Q for the
+quarter to 30 September 2026. Gold and bitcoin at end-2025 were not in Tether’s release.
+
+bills: 23.4% of
+marketable debt
+
+Exhibit 4 below shows why the shrinking supply has not mattered for the bill market. Treasury has
+paid for a deficit running 28% above last year by selling bills (Andra Markets 2026-220): bills
+outstanding rose from $6.55 trillion at the end of 2025 to $7.61 trillion at the end of November, while
+stablecoins fell $22 billion over the same months. Money-market funds and the Fed’s reservemanagement purchases absorbed the extra paper. The rules about to take effect will make stablecoin
+demand for bills more uniform rather than larger: reserve Treasuries must mature within 93 days,
+which suits bills and rules out notes. A growing market would buy bills; this one has been a small net
+seller, and a further 10% fall in supply would release about $28 billion, less than Treasury sells in
+three-month bills at a single weekly auction. For the issuers the arithmetic runs the other way: with
+three-month bills near 4.4% on Monday, every $10 billion of tokens earns about $440 million a year
+before costs, so the stock of tokens matters far more to them than how often the tokens move.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STABLECOINS IN 2026
+
+3 OF 6
+
+Circle fund
+$66.3bn →
+$62.5bn
+
+Exhibit 4. Treasury bills outstanding and stablecoins in circulation, month-end, since January 2024 ($ trillion; $
+billion)
+Bills outstanding, $trn, left
+
+bills +$1.06trn
+stablecoins
+−$22bn
+
+Stablecoins, $bn, right
+300
+
+7.5
+
+275
+7.0
+
+250
+225
+
+6.5
+
+200
+175
+
+6.0
+
+bills grew, stablecoins did not
+
+150
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: Bureau of the Fiscal Service, Monthly Statement of the Public Debt (marketable bills, to 30 November 2026); DefiLlama
+(stablecoins, right-hand scale).
+
+3.0 The Rules
+
+T-bills ≤ 93 days
+redeem in 2 days
+
+GENIUS takes effect on 18 January
+
+The GENIUS Act takes effect on 18 January 2027, eighteen months after it was signed, and the
+agencies are writing its rules in a hurry. The Office of the Comptroller of the Currency was first: its
+final rule of 21 October sets what a federally supervised issuer may hold, cash, central-bank balances,
+deposits, Treasuries maturing within 93 days, overnight repo and government money funds, with at
+least 5% available on demand and redemption within two business days. It dropped the proposal’s
+presumption that rewards paid by partners, such as Coinbase’s on USDC, are disguised interest, and
+will judge them case by case. The FDIC (April) and the Fed (September) have only proposals out, and
+Treasury’s anti-money-laundering rules are still proposals. The industry’s broader bill, the CLARITY
+Act, stalled after a failed Senate procedural vote in September. Tether has answered with USAT, a US
+token issued by Anchorage Digital since January, which has only $0.2 billion in circulation; USDT
+itself must qualify as a foreign issuer.
+
+OCC final rule
+21 Oct, 721 pages
+
+Exhibit C. Putting the GENIUS Act into practice
+
+Date
+
+Step
+
+Status
+
+18 Jul 2025
+
+GENIUS Act signed
+
+law
+
+Late Jan 2026
+
+Tether launches USAT, issued by Anchorage Digital
+
+$0.2bn in circulation
+
+2 Mar 2026
+
+OCC proposed rule published
+
+superseded
+
+Apr 2026
+
+FDIC proposal; FinCEN and OFAC anti-money-laundering proposal
+
+proposed
+
+9 Jul 2026
+
+OCC approves Circle’s national trust bank (opened 24 July)
+
+done
+
+29 Sep 2026
+
+Federal Reserve proposal; comments closed 30 November
+
+proposed
+
+30 Sep 2026
+
+Treasury interim final rule on state certification
+
+in force
+
+21 Oct 2026
+
+OCC final rule: reserves, redemption, capital
+
+final
+
+18 Jan 2027
+
+Act and OCC rule take effect
+
+five weeks away
+
+Sources: OCC final rule and news release; Davis Polk summary (CLS Blue Sky Blog, 17 November 2026); The Block; Circle Form 10-Q;
+Anchorage Digital attestation via The Block; DefiLlama.
+
+4.0 Circle’s Shares
+$79.30 →
+$43.35
+
+A rate bet on a shrinking base
+
+Circle closed at $43.35 on Monday, 45.3% lower this year and 83.5% below its record close of $263.45
+on 23 June 2025, less than three weeks after it listed. The shares follow two things, the stock of USDC
+and the interest rate earned on its reserves. Both worked against them until September: average USDC
+rose only 8% on the year in the third quarter while the reserve return rate fell from 4.2% to 3.5%, so
+reserve income dropped 8% to $658 million. The company has offset it with costs and new revenue;
+revenue less distribution costs, mostly payments to Coinbase, rose 55% to $453 million and net income
+was $226 million, helped by $182 million from the presale of the ARC token for its own blockchain.
+Since the results on 4 November the stock has fallen from $76.12 as USDC shrank by $5 billion. Two
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STABLECOINS IN 2026
+
+4 OF 6
+
+≈ $11bn market
+value
+
+Fed hikes since September raise the yield on reserves, which is the case for the shares if supply stops
+falling. At about $11 billion of market value they price a business that does not grow.
+Exhibit 5. Circle’s share price since its listing in June 2025 ($), and USDC in circulation ($ billion)
+CIRCLE (CRCL) $ (R1) 43
+
+record close $263.45, 23 Jun 2025
+
+March high
+$132.84 with
+USDC’s peak
+
+250
+
+4 Nov results: $76.12
+
+200
+150
+100
+50
+43
+
+USDC in circulation ($bn)
+50
+
+0
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DEFILLAMA, DAILY, 05JUN2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 5 June 2025 to 14 December 2026; DefiLlama (lower panel).
+
+Exhibit D. Circle in the third quarter ($ million unless stated)
+
+Q3 2025
+
+Q3 2026
+
+Change
+
+USDC in circulation, average ($bn)
+
+67.8
+
+73.3
+
++8%
+
+Reserve return rate
+
+4.2%
+
+3.5%
+
+−61 bp
+
+Reserve income
+
+≈ 715
+
+658
+
+−8%
+
+Total revenue and reserve income
+
+740
+
+865
+
++17%
+
+Revenue less distribution costs
+
+292
+
+453
+
++55%
+
+Net income, continuing operations
+
+214
+
+226
+
++5%
+
+Adjusted EBITDA
+
+166
+
+317
+
++90%
+
+USDC on-chain transaction volume ($trn)
+
+≈ 9.3
+
+13.9
+
++49%
+
+Source: Circle Internet Group, results release (Form 8-K) and Form 10-Q of 4 November 2026. Q3 2025 reserve income and transaction
+volume derived from the reported percentage changes; Andra Markets arithmetic.
+
+5.0 Payments
+
+CPN: $41.3bn
+annualised
+
+If trading balances are shrinking, payments are not. Visa told investors on 27 October that its
+stablecoin settlement was running at more than $25 billion a year, about ten times a year earlier, in
+USDC, PayPal’s PYUSD, Paxos’s USDG and two other tokens across ten blockchains (Andra Markets
+2026-240). Circle’s own payments network, which settles between financial institutions, was running
+at $41.3 billion a year in the third quarter, and USDC changed hands $13.9 trillion on-chain, 49% more
+than a year earlier, though most of that is trading and automated transfers. These are small numbers
+against the $15.3 trillion of payments Visa’s network carried in its last fiscal year, but they rose steeply
+in a year when the tokens themselves did not. The growth is in movement, not in balances: a business
+that settles $25 billion a year needs only a few billion of tokens outstanding. That is why payments will
+not refill the supply quickly.
+
+6.0 Our Reading
+watch:
+18 Jan 2027
+
+The use that grew while supply fell
+
+Smaller, regulated and rate-sensitive
+
+Stablecoins are behaving like the cash leg of the crypto market, which is what most of them still are.
+Supply rose with prices into May, fell when Bitcoin broke down and has steadied with it in December.
+We do not expect regulation to change that quickly: the GENIUS Act makes the tokens safer and their
+reserves shorter, it does not create demand, and the market-structure bill that would have widened their
+use has stalled. We expect supply to stay between $270 and $300 billion in the first half of 2027 and
+Tether to keep its share. For the rates market the message is simple: stablecoins are a large holder of
+bills, but no longer a growing one, and Treasury’s bill financing does not depend on them. For Circle,
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Visa: >$25bn
+a year, ×10
+
+STABLECOINS IN 2026
+
+5 OF 6
+
+flat supply
+in 2027 H1
+
+higher Fed rates help only once USDC stops shrinking; we would wait for two months of stable supply
+before buying the shares.
+Exhibit E. What to watch into 2027
+
+When
+
+Event
+
+Why it matters
+
+18 Jan 2027
+
+GENIUS Act and OCC rule take effect
+
+reserve, redemption and capital rules bind
+
+Late Jan 2027
+
+Tether’s fourth-quarter attestation
+
+bill holdings, buffer, gold and bitcoin
+
+27 Jan 2027
+
+FOMC meeting
+
+reserve yields; the dots imply two more hikes
+
+3 Feb 2027
+
+Treasury refunding statement
+
+bill share and coupon sizes (2026-220)
+
+February 2027
+
+Circle’s fourth-quarter results
+
+USDC, reserve rate, ARC token
+
+During 2027
+
+FDIC, Fed and Treasury final rules
+
+bank-issued tokens; anti-money-laundering
+
+18 Jul 2028
+
+Three years after enactment
+
+US platforms may offer only permitted stablecoins
+
+Sources: GENIUS Act; OCC; Federal Reserve FOMC calendar; U.S. Treasury; Tether and Circle reporting calendars of 2026 (expected
+dates, not announced). Andra Markets 2026-154 and 2026-220.
+
+reading: the tokens grew with prices and shrank with them; rules from
+18 January make them safer, not bigger. Payments are the real growth,
+and they need few tokens outstanding
+Methodology and Source Notes
+Method. Stablecoin supply is DefiLlama’s total of circulating stablecoins valued in dollars, by token and by blockchain, to 14
+December; its figures can differ from issuers’ own counts (Circle reports $73.9 billion of USDC on 30 September, DefiLlama $74.6
+billion). Tether’s reserves are from its BDO attestation releases, Circle’s from its Form 10-Q and results release of 4 November;
+attestations are not audits. Treasury bills outstanding are from the Monthly Statement of the Public Debt to 30 November. Share prices
+are Yahoo Finance closes to 14 December. Regulatory dates are from the OCC and from law-firm and press summaries. Secondary or
+interpretive: Tether’s end-2025 direct bill holding (‘more than $122 billion’ in its release), the description of the Circle Reserve Fund’s
+holdings, the dates of the FDIC, Fed, Treasury and FinCEN proposals and of the CLARITY vote (press and law-firm summaries),
+USAT’s launch, Visa’s run rate (from the earnings call, as reported, not an official transcript); the comparison with foreign official
+holders and the supply range for 2027 are Andra Markets judgement. Calculations marked Andra Markets arithmetic use published
+figures. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. DefiLlama; Tether (attestation releases of 30 January and 30 October 2026); Circle Internet Group (Form 10-Q and
+Form 8-K, 4 November 2026); Bureau of the Fiscal Service; Office of the Comptroller of the Currency; Davis Polk via CLS Blue Sky
+Blog; The Block; Yahoo Finance; Visa; Andra Markets 2026-72, 2026-162, 2026-220 and 2026-240.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STABLECOINS IN 2026
+
+6 OF 6

@@ -1,0 +1,1295 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · Software
+
+Thematic Research
+
+Report No. 2026-87 · Tuesday, 3 November 2026
+
+L ong -F orm R esearch · E arnings
+
+Palantir Q3 2026: The Best
+Quarter in Its History, and Why
+the Stock Fell
+Palantir reported revenue up 96% to $2.31 billion on 2 November, its fastest growth ever,
+with US commercial revenue overtaking US government revenue for the first time and fullyear guidance raised to 91% growth. The shares fell in after-hours trading. This long-form
+report covers the quarter segment by segment, the profitability and cash flow, the contract
+pipeline, the guidance, the valuation debate and what the results say about enterprise
+demand for AI. It contains no recommendation.
+Global Markets Research · Equity Strategy Desk
+
+~$2.3B
+
+10th straight
+beat
+
+Prepared by Andra Markets
+
+Coverage summary. Third-quarter revenue rose 96% to $2.313 billion, against company guidance of
+about $2.16 billion, and crossed $2 billion for the first time. US commercial revenue grew 148% to
+$984 million and for the first time exceeded US government revenue, which grew 96% to $953
+million. GAAP operating income passed $1 billion for the first time, at $1.085 billion or a 47% margin;
+adjusted operating margin was 62%, adjusted free cash flow $1.216 billion and the Rule of 40 score
+158%. Palantir raised its 2026 revenue guidance to about $8.53 billion, 91% growth, from 82% three
+months ago and 61% in February, and guided fourth-quarter revenue to about $2.65 billion. The shares
+still fell about 3% to 7.5% after hours, to about $165 and a market value near $429 billion, as investors
+focused on a valuation of roughly 50 times this year’s revenue and on total contract value that grew
+only 6%.
+R evenue , Q3
+
+US commercial
+
+R ule of 40
+
+FY26 guide
+
+$2.31B
+
+$984M
+
+158%
+
+$8.53B
+
++96% y/y; +20% q/q
+
++148%; > US government
+
+62% adj. op. margin
+
++91%; was +82%
+
+record growth,
+lower stock
+
+Exhibit 1. Palantir quarterly revenue ($ million )
+Palantir quarterly revenue, $ million
+2,500
+
+$2,313M
+
+x3.2 in two years
+$1,935M
+
+2,000
+
+$1,633M
+1,500
+
+$1,407M
+
+x3 in
+two years
+
+$1,181M
+$1,004M
+
+1,000
+
+$726M
+
+$828M
+
+$884M
+
+500
+
+0
+
+Q3 24
+
+Q4 24
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Palantir quarterly earnings releases (8-K), Q3 2024 to Q3 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR Q3 2026
+
+1 OF 12
+
+1.0 Executive Summary
+
+~96%
+2. crossover
+
+Eight takeaways
+
+1. Record growth. Revenue growth accelerated for a ninth consecutive quarter, to 96% year on year
+and 20% quarter on quarter, both the highest in the company’s history. Revenue beat Palantir’s own
+guidance by about 7%.
+2. The crossover. US commercial revenue overtook US government revenue for the first time, $984
+million against $953 million, and has more than quintupled in two years. Commercial revenue overall
+passed $1 billion.
+
+~$1.1B
+
+3. Profits at scale. GAAP net income was $1.128 billion, a 49% margin, and GAAP EPS $0.44
+matched adjusted EPS, against a $0.41 consensus. Adjusted gross margin was 85%.
+
+4. guide
+
+4. Guidance raised again. Full-year revenue guidance rose to $8.530-8.534 billion, 91% growth, and
+US commercial to more than $3.559 billion, at least 143% growth. Adjusted free cash flow guidance
+rose to $4.8-5.0 billion.
+
+~6%
+
+5. The watch point: bookings. Total contract value grew 6% to $2.918 billion and US commercial
+TCV 11%, far slower than revenue; US commercial remaining deal value grew 79% to $6.5 billion, but
+only 4% from the previous quarter.
+
+6. cash
+
+6. Cash flow flattened sequentially. Adjusted free cash flow was $1.216 billion, a 53% margin,
+almost unchanged from the second quarter while revenue rose 20%. The company holds $10.4 billion
+of cash and Treasuries and no debt.
+
+~$429B
+
+7. Valuation dominates the reaction. At about $429 billion, the stock trades near 50 times guided
+2026 revenue and close to 90 times guided adjusted free cash flow on our arithmetic; reports cite a
+forward P/E around 230.
+
+8. reading
+
+8. Our reading. The quarter confirms the strongest enterprise AI demand signal outside the
+hyperscalers. The share reaction says the market already priced it, and that slower bookings and flat
+sequential cash flow are now the lines that matter.
+
+1.5 What Palantir Sells
+
+Two years ago US government revenue was almost twice US commercial; this quarter commercial
+overtook it. Government revenue has nonetheless accelerated too, to 96% growth. International
+revenue, particularly commercial, has lagged, growing 21%.
+
+2.0 The Quarter in Detail
+
+US: +119%
+
+3. profit
+
+~$8.5
+5. bookings
+
+~$1.2B
+7. valuation
+
+four
+platforms
+
+~96%
+
+Segment by segment
+
+US revenue grew 119% to $1.937 billion, 84% of the total. US commercial revenue grew 148% and
+29% sequentially to $984M; US government revenue grew 96% and 18% sequentially to $953 million.
+International commercial revenue grew a much slower 21% to $184 million. Palantir closed 212 deals
+worth at least $1 million, 107 worth at least $5 million and 64 worth at least $10 million. Trailing
+revenue from the top 20 customers rose 76% to $146 million per customer. Chief executive Alex Karp
+framed the quarter around what he calls the Sovereign AI movement, arguing that institutions are being
+sorted into those that adopt AI infrastructure and those that fall behind, and told CNBC the business is
+succeeding without salespeople.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+~$984M
+
+The business in plain words
+
+Palantir sells software that lets organisations integrate their data and act on it. Gotham, its original
+platform, serves defence and intelligence agencies; Foundry serves commercial companies; Apollo
+deploys and updates software across clouds, classified networks and edge devices; and AIP, launched
+in 2023, connects large language models to a customer’s data and operations through Palantir’s
+Ontology, a model of the organisation’s objects, processes and decisions. Customers typically start
+with short ‘bootcamps’ and expand into multi-year contracts. AIP is what turned Palantir from a
+government contractor into an enterprise AI platform, and US commercial revenue is the clearest
+measure of that shift.
+
+from contractor
+to platform
+
+1. record
+
+PALANTIR Q3 2026
+
+2 OF 12
+
+~119%
+
+Exhibit 2. US commercial vs US government revenue ($ million )
+US commercial revenue ($M)
+
+US government revenue ($M)
+
+the crossover:
+commercial > government
+
+1,000
+
+984
+953
+
+800
+
+600
+
+400
+
+200
+
+0
+Q3 24
+
+Q4 24
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Palantir earnings releases; Q2 2026 US government derived from reported growth rates.
+
+Exhibit 3. Revenue growth by segment , Q3 2026 (% year on year )
+Q3 2026 revenue growth, year on year (%)
+160%
+
+the US is the story
+
+148%
+
+120%
+
+the US
+is the story
+
+96%
+80%
+
+40%
+
+21%
+0%
+
+US commercial
+
+US government
+
+International commercial
+
+Source: Palantir Q3 2026 earnings release.
+
+Exhibit 4. Q3 2026 revenue by segment ($ million )
+
+US commercial
+
+$984M
+
+US government
+
+$953M
+
+International government
+
+$192M
+
+International commercial
+
+$184M
+0
+
+200
+
+US = 84%
+400
+
+600
+
+800
+
+1,000
+
+Source: Palantir Q3 2026 earnings release; international government derived as the remainder.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR Q3 2026
+
+3 OF 12
+
+Exhibit 5. US commercial as a share of total revenue (%)
+US commercial as a share of total revenue (%)
+50%
+43%
+
+40%
+34%
+
+30%
+25%
+
+43%
+
+39%
+36%
+
+36%
+
+Q4 25
+
+Q1 26
+
+30%
+
+29%
+26%
+
+20%
+
+10%
+
+0%
+Q3 24
+
+Q4 24
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q2 26
+
+Q3 26
+
+Sources: Palantir earnings releases; Andra Markets calculations.
+
+Exhibit 6. Large deals closed in the quarter (number )
+Q4 2025
+
+Q3 2026
+
+250
+
+deals closed in the quarter
+
+212
+200
+
+180
+
+150
+
+107
+100
+
+84
+64
+
+61
+50
+0
+
+≥ $1M
+
+≥ $5M
+
+≥ $10M
+
+Sources: Palantir earnings releases (Q4 2025, Q3 2026).
+
+Exhibit 7. Revenue growth , year on year (%)
+Revenue growth, year on year (%)
+
+100%
+
+nine quarters of acceleration
+
+93%
+
+96%
+
+96%
+
+85%
+
+80%
+70%
+63%
+
+60%
+48%
+
+40%
+
+36%
+
+39%
+
+30%
+
+20%
+
+0%
+Q3 24
+
+Q4 24
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Palantir earnings releases; Andra Markets calculations for 2024-25 quarters.
+
+3.0 Profitability
+
+GAAP > $1B
+
+Margins at software-plus levels
+
+Profitability rose with growth. GAAP operating income was $1.085 billion, a 47% margin, up from
+$393 million and 33% a year earlier; adjusted operating income, which excludes stock-based
+compensation and related payroll taxes, was $1.427 billion, a 62% margin. Stock-based compensation
+was $319 million in the quarter. GAAP net income of $1.128 billion was nearly eight times the level of
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR Q3 2026
+
+4 OF 12
+
+~$1.1B
+
+two years earlier. The Rule of 40, revenue growth plus adjusted operating margin, reached 158%, the
+thirteenth consecutive quarterly increase; Palantir compares itself on that measure with AI hardware
+companies such as Nvidia, Micron and SK Hynix rather than with software peers.
+Exhibit 8. Adjusted operating margin (%)
+Adjusted operating margin (%)
+70%
+
+60%
+
+60%
+
+62%
+
+62%
+
+Q2 26
+
+Q3 26
+
+62%
+
+57%
+51%
+
+50%
+45%
+
+44%
+
+Q4 24
+
+Q1 25
+
+46%
+
+40%38%
+
+30%
+
+20%
+Q3 24
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Sources: Palantir earnings releases.
+
+Exhibit 9. Rule of 40 score
+Rule of 40 score (growth + adjusted operating margin)
+180
+
+13 straight quarters up
+145
+
+150
+
+158
+
+155
+
+127
+120
+
+158
+
+114
+
+90
+60
+30
+0
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Palantir earnings releases; Q3 2025 derived (63% growth + 51% margin).
+
+4.0 Guidance
+
+~61%
+
+Raised for the third time this year
+
+Palantir has raised its full-year revenue growth guidance at every report this year: from 61% in
+February to 71% in May, 82% in August and 91% now, a total of 30 points. The new range of $8.5308.534 billion compares with as much as $8.2 billion three months ago. Fourth-quarter revenue
+guidance of $2.645-2.653 billion implies growth of about 88%, and adjusted operating income
+guidance of $1.640-1.644 billion implies a margin near 62%. US commercial revenue is now guided
+above $3.559 billion for the year, at least 143% growth, and adjusted free cash flow at $4.8-5.0 billion.
+The pattern of conservative guides followed by large beats is now well understood by the market,
+which is one reason a beat moves the stock less than it used to.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR Q3 2026
+
+5 OF 12
+
+61 → 91
+
+Exhibit 10. Full -year 2026 revenue growth guidance , by report (%)
+Full-year 2026 revenue growth guidance (%)
+100%
+
++30 points in nine months
+
+91%
+82%
+
+80%
+
+60%
+
+71%
+61%
+
+40%
+
+20%
+
+0%
+
+Feb 2026
+
+May 2026
+
+Aug 2026
+
+Nov 2026
+
+Sources: Palantir earnings releases (Feb, May, Aug, Nov 2026).
+
+Exhibit 11. Palantir annual revenue ($ billion )
+Palantir annual revenue, $ billion
+10
+
+x3 in two years
+
+$8.53B
+
+8
+
+6
+
+$4.48B
+4
+
+$2.87B
+2
+
+0
+
+2024
+
+2025
+
+2026 (guidance)
+
+Sources: Palantir annual results (2024, 2025); 2026 guidance midpoint.
+
+5.0 The Pipeline
+
+TCV +6%
+
+Bookings are the watch point
+
+The weakest numbers in the release are the forward-looking ones. Total contract value closed in the
+quarter was $2.918 billion, up only 6%, and US commercial TCV $1.463 billion, up 11%; commercial
+TCV grew 17% to $1.652 billion. Total remaining deal value was $13.4 billion, and US commercial
+remaining deal value $6.517 billion, up 79% from a year earlier but only 4% from the second quarter.
+Bookings are lumpy and Palantir’s revenue is increasingly driven by consumption within existing
+contracts, which net dollar retention of 165%, up eight points, supports. But revenue growing 96% on
+bookings growing 6% is the gap sceptics point to. The US commercial customer count rose 29% to 686
+and total customers 20% to 1,090.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR Q3 2026
+
+6 OF 12
+
+~$2.9B
+
+Exhibit 12. Revenue growth vs bookings growth , Q3 2026 (% year on year )
+
+100%
+
+Q3 2026, year on year (%)
+96%
+
+bookings lag revenue
+
+80%
+
+the gap
+
+60%
+
+40%
+
+20%
+
+11%
+
+6%
+
+0%
+
+Revenue growth
+
+US commercial TCV growth
+
+Total TCV growth
+
+Source: Palantir Q3 2026 earnings release.
+
+Exhibit 13. US commercial remaining deal value ($ billion )
+US commercial remaining deal value, $ billion
+8
+
++79% y/y
+
+$6.52B
+
+6
+
+$4.92B
+$4.38B
+4
+
+2
+
+0
+
+Q4 25
+
+Q1 26
+
+Q3 26
+
+Sources: Palantir earnings releases (Q4 2025, Q1 2026, Q3 2026).
+
+Exhibit 14. Customer count , trailing twelve months , Q3 2026
+Customer count, Q3 2026
+1,200
+1,000
+
++22% / +29% / +20%1,090
+904
+
+800
+
+686
+
+600
+400
+200
+0
+
+Commercial customers
+
+US commercial customers
+
+Total customers
+
+Sources: Palantir Q3 2026 earnings call and slides via Investing.com and GuruFocus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR Q3 2026
+
+7 OF 12
+
+Exhibit 15. Net dollar retention (%)
+Net dollar retention (%)
+180%
+
+165%
+
+157%
+150%
+120%
+90%
+60%
+30%
+0%
+
+Q2 26
+
+Q3 26
+
+Sources: Palantir earnings calls (Q2 and Q3 2026).
+
+6.0 Cash Flow and Balance Sheet
+
+53% FCF
+margin
+
+The opposite of the hyperscalers
+
+Palantir generated $1.205 billion of operating cash flow and $1.216 billion of adjusted free cash flow
+in the quarter, margins of 52% and 53%. That is about 125% more than a year earlier but almost
+unchanged from the second quarter, when the margin was 63%, a point analysts noted after the report.
+Cash, cash equivalents and US Treasuries reached $10.4 billion with no debt. Palantir is the mirror
+image of the AI infrastructure builders: it spends little on capital equipment, rents compute from
+clouds and converts most of its revenue into cash, while the hyperscalers and Anthropic carry the
+capital cost of the models and data centres it uses.
+Exhibit 16. Adjusted free cash flow by quarter ($ million )
+Adjusted free cash flow, $ million
+1,500
+
+flat q/q as revenue +20%
+
+1,250
+1,000
+
+$1,220M
+
+$1,216M
+
+Q2 26
+
+Q3 26
+
+$925M
+$791M
+
+750
+500
+250
+0
+
+Q4 25
+
+Q1 26
+
+Sources: Palantir earnings releases; Q2 2026 via INDmoney.
+
+Exhibit 17. Cash and US Treasury securities ($ billion )
+Cash and US Treasuries, $ billion
+12
+
+no debt
+
+$10.4B
+
+10
+8
+
+$7.2B
+
+6
+4
+2
+0
+
+Q4 25
+
+Q3 26
+
+Sources: Palantir earnings releases.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR Q3 2026
+
+8 OF 12
+
+~$1.2B
+
+Exhibit 18. Free cash flow margin : Palantir vs the hyperscalers , Q3 2026 (%)
+Q3 2026 free cash flow margin (%)
+60%
+
+capital-light vs capital-heavy
+
++53%
+
+40%
+
++20%
+
+20%
+
+0%
+
+-7%
+-20%
+
+Palantir (adj. FCF margin)
+
+Microsoft (FCF/revenue)
+
+Alphabet (FCF/revenue)
+
+-17%
+Amazon (FCF/revenue)
+
+Sources: Palantir Q3 2026; Andra Markets 2026-73 (Microsoft $18.6B FCF on $92.3B revenue; Alphabet −$9.1B on $127.6B; Amazon
+quarterly −$33.5B on $201.9B). Definitions differ; illustrative.
+
+7.0 Why the Stock Fell
+
+~3%
+
+Valuation and expectations
+
+The shares fell about 3% to 7.5% in after-hours trading on 2 November, to about $165, with a market
+value near $429 billion, according to Sharesify and other reports. The reasons were familiar. On our
+arithmetic, the market value is about 50x guided 2026 revenue and close to 90 times guided adjusted
+free cash flow; Startup Fortune cites a forward P/E of about 230. The stock had risen about 60% in the
+third quarter even as its earnings multiple fell by half, as profits grew faster than the price. Bookings
+growth of 6% and flat sequential free cash flow gave sceptics specific numbers. The broader backdrop
+mattered too: the Nasdaq had its worst day since June on 30 October, US PCE inflation is 3.6% and the
+Fed is likely to raise rates in December, which weighs on long-duration growth stocks.
+Exhibit 19. Valuation multiples , approximate (x )
+Valuation multiples, approx. (x)
+250
+
+Andra calc. on ~$429B
+
+230x
+
+200
+
+150
+
+100
+
+50
+
+87x
+50x
+
+0
+
+Market value / FY26 revenue
+
+Market value / FY26 adj. FCF
+
+Forward P/E (reported)
+
+Sources: Andra Markets calculations on a ~$428.6B market value (Sharesify, 3 Nov 2026) and company 2026 guidance midpoints;
+forward P/E as reported by Startup Fortune. Illustrative.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR Q3 2026
+
+9 OF 12
+
+~50x sales
+
+Exhibit 20. Size of the Q3 beat (%)
+Q3 2026 beat (%)
+12%
+10%
+
++8.3%
+8%
+
++7.0%
+
+6%
+4%
+2%
+0%
+
+Revenue vs guidance
+
+EPS vs consensus
+
+Sources: Palantir guidance ($2.162B midpoint) and consensus EPS ($0.4061) via Fortune and Startup Fortune.
+
+8.0 What the Quarter Says About AI
+
+AI demand,
+software side
+
+Enterprise demand outside the clouds
+
+Palantir’s numbers are one of the clearest signals of enterprise AI demand at the application layer. Its
+AIP platform, which connects large language models to a company’s data and workflows through its
+Ontology, is what Karp credits for the acceleration, and the prospectus of Anthropic, filed a week
+earlier, shows similar momentum in enterprise use of models. Together they support the demand case
+for the AI build-out examined in Andra Markets 2026-73. The difference is in capital intensity: Palantir
+earns a 53% free-cash-flow margin, while the model developers and cloud providers carry hundreds of
+billions of compute commitments. For investors, the AI value chain is splitting between capital-light
+winners and capital-heavy builders, and the market is currently paying a premium for the former.
+
+9.0 Risks and What to Watch
+
+The next twelve months
+
+Exhibit A. Key risks
+
+Risk
+
+Why it matters
+
+Signal
+
+Valuation
+
+~50x revenue leaves little room for
+disappointment
+
+multiple vs growth; reaction to
+beats
+
+Bookings slowdown
+
+TCV +6% vs revenue +96%
+
+TCV and RDV growth next quarter
+
+Government budgets
+
+US government ~41% of revenue
+
+defence budget, procurement
+cycles
+
+International weakness
+
+international commercial +21%
+
+Europe and Asia deal flow
+
+Competition
+
+model providers moving into applications
+
+AIP pricing; win rates
+
+Stock-based
+compensation
+
+$319M in Q3
+
+dilution vs buybacks
+
+Sources: Palantir Q3 2026 results; Andra Markets selection.
+
+Exhibit B. Scenarios to the next reports
+
+Scenario
+
+What happens
+
+Likely read
+
+Acceleration
+continues
+
+growth stays near 90%; bookings re-accelerate
+
+valuation debate eases
+
+Growth normalises
+
+growth slows towards 60-70% in 2027; margins
+hold
+
+multiple compresses even as profits
+rise
+
+Demand air pocket
+
+enterprise AI budgets pause; government delays
+
+sharp de-rating
+
+Andra Markets scenarios; no probabilities assigned. Not a recommendation on any security.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR Q3 2026
+
+10 OF 12
+
+~53%
+
+Exhibit C. Q3 2026 in numbers
+
+Metric
+
+Q3 2026
+
+Change
+
+Revenue
+
+$2.313B
+
++96% y/y; +20% q/q
+
+US revenue
+
+$1.937B
+
++119%
+
+US commercial
+
+$984M
+
++148%; +29% q/q
+
+US government
+
+$953M
+
++96%
+
+International commercial
+
+$184M
+
++21%
+
+GAAP operating income
+
+$1.085B (47%)
+
+from $393M (33%)
+
+Adjusted operating income
+
+$1.427B (62%)
+
+from $601M (51%)
+
+GAAP net income
+
+$1.128B (49%)
+
+~8x two years ago
+
+EPS (GAAP = adjusted)
+
+$0.44
+
+vs $0.41 consensus
+
+Adjusted free cash flow
+
+$1.216B (53%)
+
++125% y/y
+
+TCV
+
+$2.918B
+
++6%
+
+US commercial RDV
+
+$6.517B
+
++79%
+
+Net dollar retention
+
+165%
+
++8 pts q/q
+
+Cash and Treasuries
+
+$10.4B
+
+no debt
+
+FY26 revenue guide
+
+$8.530-8.534B
+
++91%
+
+Source: Palantir Q3 2026 earnings release and call.
+
+10.0 Investor FAQ
+
+Short answers
+
+~6%
+
+Why did the stock fall on a record quarter? Because the valuation already assumed exceptional
+results. At roughly 50 times guided revenue, a beat-and-raise is expected; investors focused instead on
+6% bookings growth and flat sequential free cash flow.
+
+Q2
+
+Is growth sustainable? Revenue growth has accelerated for nine quarters and guidance implies about
+88% in the fourth quarter. Remaining deal value of $13.4 billion and net dollar retention of 165%
+support near-term growth; bookings will show whether 2027 can sustain it.
+
+~47%
+
+How profitable is it? Very: a 47% GAAP operating margin, 62% adjusted, and a 53% free-cash-flow
+margin, with $10.4 billion of cash and no debt. Stock-based compensation of $319 million a quarter is
+the main gap between adjusted and GAAP profit.
+
+Q4
+
+How exposed is it to government? US government is about 41% of revenue. Defence and federal
+demand are strong, but budgets, procurement cycles and politics, including the outcome of today’s
+midterm elections, can affect timing.
+
+~$33B
+
+How does it compare with Anthropic? Anthropic’s revenue is larger, about $33 billion in nine
+months, and growing much faster, but it carries nearly $900 billion of compute commitments. Palantir
+is far smaller but converts more than half its revenue into cash. These answers describe the companies
+and are not recommendations.
+Exhibit D. Glossary
+
+Term
+
+Meaning
+
+TCV
+
+total contract value of deals closed in the period
+
+RDV
+
+remaining deal value: contracted value not yet recognised as revenue
+
+Net dollar retention
+
+revenue from existing customers vs a year ago
+
+Rule of 40
+
+revenue growth plus adjusted operating margin; above 40 is considered strong
+
+Adjusted operating margin
+
+operating margin excluding stock-based compensation and related taxes
+
+AIP
+
+Palantir’s Artificial Intelligence Platform
+
+Ontology
+
+Palantir’s data model linking an organisation’s objects, processes and decisions
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR Q3 2026
+
+11 OF 12
+
+Q1
+
+~88%
+Q3
+
+~41%
+Q5
+
+reading: the best quarter in Palantir’s history met a stock already
+priced for it. bookings and sequential cash flow are now the lines to
+watch
+Methodology and Source Notes
+Method. This report uses Palantir’s Q3 2026 earnings release, business update and call transcript, earlier quarterly releases and press
+reports on the share price reaction, as available on 3 November 2026. Valuation multiples are illustrative Andra Markets calculations.
+Some 2024-25 figures are compiled from prior releases. This is not a recommendation to buy, sell or hold any security. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Palantir 8-K releases (Feb, May, Aug, Nov 2026) and Q3 2026 business update; Motley Fool and Benzinga
+transcripts; CNBC; Fortune; Investing.com; GuruFocus; 24/7 Wall St.; Startup Fortune; Sharesify; INDmoney; Yahoo Finance; Andra
+Markets 2026-73 and 2026-86.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR Q3 2026
+
+12 OF 12

@@ -1,0 +1,680 @@
+Andra Markets · Global Markets Research
+Crypto · Bitcoin
+
+Thematic Research
+Report No. 2026-162 · Friday, 11 December 2026
+
+Thematic Research · Digital Assets
+
+Bitcoin Below $50,000: A Lost
+Year, a Weekend at $41,000 and
+the Buyers Who Stepped Back
+Bitcoin traded near $46,700 on Friday, 52% below its January high of about $97,000 and
+63% below its October 2025 record. It broke $50,000 on 4 December for the first time
+since August 2024 and touched $40,864 the next day, as an encryption scare met a hiking
+Fed and six straight weeks of ETF outflows. A rebound to $50,420 on 9 December did not
+last. This report traces the fall, the buyers who stepped back and what would mark a floor.
+Global Markets Research · Digital Assets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Bitcoin has lost almost half its value this year: it closed 2025 near $87,500,
+NSA warning,
+2 Dec
+
+peaked at $96,929 on 14 January and stood at $46,674 on Friday morning, down 47.9% since the first
+trading day of 2026. The decisive week began on 2 December, when a National Security Agency
+warning about AI-assisted cryptanalysis knocked 13% off the price in a day (Andra Markets 2026153). On 3 December bitcoin set a 52-week low; on 4 December it fell below $50,000 for the first time
+since 5 August 2024, and on Saturday 5 December it touched $40,864, its lowest since January 2024.
+Every source of demand that carried the 2024-25 rally weakened at once: US spot ETFs lost about $1.8
+billion in the week to 4 December, Strategy spent six times more buying back its own preferred stock
+than buying bitcoin, and the Fed raised rates on 9 December with two more hikes in its projections.
+Bitcoin is trading as a leveraged bet on liquidity, and liquidity is being withdrawn.
+Bitcoin, 11 Dec
+
+Low, Saturday 5 Dec
+
+ETF flows, week to 4 Dec
+
+Strategy holdings
+
+$46,674
+
+$40,864
+
+−$1.8B
+
+853,000 BTC
+
+−62.6% from Oct 2025
+record
+
+lowest since January 2024
+
+sixth weekly outflow in a
+row
+
+average cost $75,409
+
+−47.9%
+in 2026
+
+$40,864 =
+lowest since
+Jan 2024
+
+Exhibit 1. Bitcoin since January 2025 ($; drawdown from the record close, %)
+BITCOIN, USD (R1) 46,674
+
+record close, 6 Oct 2025: 124,753
+
+120,000
+100,000
+80,000
+
+Strategy’s average cost, 75,409
+
+60,000
+
+50,000
+
+5 Dec low
+
+Drawdown from record close (%)
+
+−63% from
+the record
+
+46,674
+
+40,000
+0
+−25
+−50
+
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 01JAN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (UTC), 1 January 2025 to 11 December 2026 (11 December intraday). Strategy’s average cost from
+its 8-K of 7 December 2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $50,000
+
+1 OF 5
+
+below Strategy’s
+cost again
+
+1.0 The Break
+−13% on
+the NSA text
+
++6.6% on
+9 Dec, −7.0%
+on 10 Dec
+
+Five days in December
+
+The fall below $50,000 was fast, but it did not come from nowhere. Bitcoin entered December at about
+$59,500, already 39% below its January high, after a six-week slide that Andra Markets followed in
+November (2026-120). On 2 December the NSA told operators of national security systems to
+accelerate their move to post-quantum cryptography, citing discoveries disclosed by AI companies, and
+eight technology groups urged everyone else to follow; the price fell 13% in 24 hours, to about
+$51,900 (Andra Markets 2026-153). The next day it set a 52-week low, and on 4 December it broke
+$50,000 for the first time since 5 August 2024, the day the yen carry trade unwound. Over the weekend
+it reached $40,864, on Yahoo Finance’s daily data, its lowest since January 2024.
+Leverage did the rest. Reports of forced selling in crypto derivatives over the weekend ranged from
+$3.5 billion in 24 hours to $5.6 billion over Saturday and Sunday, mostly long positions, according to
+figures cited by crypto news outlets. The rebound was just as mechanical: as short positions were
+squeezed, bitcoin climbed back to $50,420 on 9 December, a 6.6% gain on the day, and CNBC
+reported Strategy up 8% and Coinbase up 9%. It lasted one session. After the Fed’s hike and a 3.7%
+US inflation print, bitcoin fell 7.0% on 10 December, to $46,877, and the Nasdaq Composite lost
+3.03%. A market that can move 7% a day in both directions has not found its buyers yet.
+
+first < $50k
+since 5 Aug 2024
+liquidations:
+$3.5-5.6B
+
+Exhibit A. The road from the record
+
+Date
+
+Bitcoin ($)
+
+Since record Event
+
+6 Oct 2025
+
+124,753
+
+record close
+
+31 Dec 2025
+
+87,509
+
+−29.9% end of 2025
+
+14 Jan 2026
+
+96,929
+
+−22.3% high of 2026
+
+14 Nov 2026
+
+≈ 66,700
+
+2 Dec 2026
+
+58,868
+
+−52.8% NSA warning on encryption
+
+4 Dec 2026
+
+45,358
+
+−63.6% first close below $50,000 since Feb 2024
+
+5 Dec 2026
+
+40,864 (low)
+
+9 Dec 2026
+
+50,420
+
+−46.5% below $67,000 (Andra Markets 2026-120)
+
+−67.2% lowest since January 2024
+−59.6% Fed hikes; short squeeze
+
+Sources: Yahoo Finance daily closes (UTC days; 5 December is the intraday low; 11 December intraday); Andra Markets 2026-120 and
+2026-153; Andra Markets arithmetic.
+
+1.5 The Year
+Nasdaq +0.4%,
+bitcoin −47.9%
+
+A crypto bear market inside a flat Nasdaq
+
+What makes 2026 unusual is that the losses have stayed inside crypto. From the first trading day of the
+year to 10 December the Nasdaq Composite is up 0.4%, even after its December sell-off, while bitcoin
+is down 47.9%, ether 53.7%, Coinbase 57.5% and Strategy 59.1%. Exhibit 2 shows how the gap
+opened in two stages: a first leg down between January and the spring, a recovery to about $83,500 at
+the end of September, and then an uninterrupted fall from October, when the Fed’s September hike
+began to bite and the outflows from ETFs started. Bitcoin did not need a stock market crash to halve; it
+needed only tighter money and the departure of the marginal buyer.
+
+Strategy
+−59%
+
+Exhibit 2. Bitcoin, Strategy, a miner and the Nasdaq in 2026 (2 January 2026 = 100)
+Nasdaq Composite
+
+Bitcoin
+
+Strategy (MSTR)
+
+the Nasdaq
+held up until
+December
+
+MARA Holdings
+
+140
+120
+100
+
+100
+80
+60
+
+the October slide begins
+
+40
+Apr 2026
+
+Jul 2026
+
+52
+51
+41
+
+Oct 2026
+
+Source: Yahoo Finance daily closes on Nasdaq trading days, 2 January to 10 December 2026; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $50,000
+
+2 OF 5
+
+2.0 The ETFs
+
+IBIT −$1.54B
+in one week
+
+The buyer of 2024 became the seller of 2026
+
+The spot ETFs that drove the rally after their launch in January 2024 are now its largest source of
+supply. US spot bitcoin funds lost about $1.8 billion in the week to 4 December, their sixth consecutive
+weekly outflow and $7.8 billion over the six weeks, according to Farside data reported by Stock
+Analysis. BlackRock’s IBIT accounted for $1.54 billion, about 85% of the total and its largest weekly
+outflow since it opened. The worst day was 3 December, when $715.6 million left the funds, the most
+since 27 May. The selling has been concentrated in the largest and most institutional fund, which
+suggests advisers and model portfolios cutting exposure rather than retail capitulation. Ether funds lost
+$364.6 million in the same week, their tenth consecutive weekly outflow.
+This week the flow turned. The funds took in $213.9 million on 7 December, ending two days of
+outflows, and $418.1 million on 8 December, the largest daily intake since October, led by Fidelity’s
+FBTC with $298.2 million, according to SoSoValue data reported by TokenPost; one tracker shows a
+further $177.1 million on 9 December. Three days of inflows do not reverse six weeks of selling, and
+they came before the Fed meeting and the 7% fall of 10 December, for which no flow figures were
+available at the time of writing.
+
+6 weeks:
+−$7.8B
+
+3 days in,
+≈ $0.8B
+
+Exhibit B. US spot bitcoin ETF net flows, early December ($ million)
+
+Day
+
+Net flow Note
+
+Source
+
+Tue 1 Dec
+
+−314.4 tenth straight day of outflows
+
+SoSoValue
+
+Wed 2 Dec
+
++190.2 streak broken
+
+SoSoValue
+
+Thu 3 Dec
+
+−715.6 largest since 27 May
+
+Farside
+
+Fri 4 Dec
+
+−535.7 IBIT −528.4
+
+Farside
+
+Week to 4 Dec
+
+≈ −1,800 sixth weekly outflow; IBIT −1,540
+
+Farside
+
+Mon 7 Dec
+
++213.9 FBTC led
+
+SoSoValue
+
+Tue 8 Dec
+
++418.1 largest since October
+
+SoSoValue
+
+Wed 9 Dec
+
++177.1 single tracker, unconfirmed
+
+TFTC
+
+Sources: Farside via Stock Analysis; SoSoValue via CoinDesk, TokenPost and Bloomingbit; TFTC. Farside and SoSoValue differ slightly
+in method; daily figures are as reported and do not sum to the weekly total, which includes 30 November.
+
+2.5 Strategy
+853,000 BTC
+@ $75,409
+
+The largest holder is buying its own paper
+
+Strategy, the largest corporate holder, still owns 853,000 bitcoin, bought for $64.32 billion at an
+average of $75,409, according to its filing of 7 December. At Friday’s price the holding is worth about
+$39.8 billion, a paper loss of roughly $24.5 billion or 38% (Andra Markets arithmetic). The company
+has not sold, but it has changed what it buys. In the week to 6 December it sold $319.7 million of
+common stock and used $292.7 million to repurchase its STRC preferred stock and $24.1 million to
+buy 500 bitcoin, at $48,270 each. Over the past four weekly filings it has bought back $959.7 million
+of STRC and spent $158.6 million on 2,637 bitcoin. It also holds a $3.70 billion dollar reserve for
+dividends and interest. MSCI removed the stock from its indexes on 30 November (Andra Markets
+2026-120).
+
+≈ −$24.5B
+on paper
+
+Exhibit 3. Strategy’s weekly uses of cash: STRC buybacks and bitcoin purchases ($ million)
+STRC preferred repurchased
+
+Bitcoin purchased
+
+buybacks dwarf the bitcoin
+
+300
+228
+
+293
+
+6x more on
+buybacks
+
+227
+
+212
+
+200
+100
+0
+
+72
+33
+
+30
+
+Week to 15 Nov
+($68,887)
+
+Week to 22 Nov
+($64,898)
+
+24
+
+Week to 29 Nov
+($59,842)
+
+Week to 6 Dec
+($48,270)
+
+Source: Strategy Inc, Forms 8-K of 16, 23 and 30 November and 7 December 2026 (weeks ending on the dates shown). Average bitcoin
+purchase price in brackets.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $50,000
+
+3 OF 5
+
+3.0 The Miners
+hashprice
+−29.7% in 30
+days
+
+only Riot
+is up
+
+Revenue per terahash at record lows
+
+The miners feel the price directly. Hashprice, the revenue a miner earns per unit of computing power,
+was down 29.7% in 30 days and 41.3% on a year earlier in early December, averaging $26.18 so far in
+the month against $30.08 in November, according to Bitcoin Magazine, and that was before bitcoin
+broke $50,000. Shares have followed: MARA Holdings is down 48.7% this year and CleanSpark
+55.6%. The exception is Riot Platforms, up 25.8%, which has been repositioning part of its power
+capacity toward data centres for AI customers; the market is paying for megawatts, not for mining. If
+hashprice stays this low, the least efficient machines will be switched off, network difficulty will fall
+and some selling of mined coins will follow, a pressure that historically eases only after several weeks.
+
+Riot: the AI
+exception
+
+Exhibit 4. Crypto assets and crypto equities in 2026 (% change, 2 January to 10 December)
+
++25.8%
+
+Riot Platforms
++0.4%
+
+Nasdaq Composite
+−15.1%
+
+Gold (GLD)
+iShares Bitcoin Trust
+
+−47.5%
+
+Bitcoin
+
+−47.9%
+
+MARA Holdings
+
+−48.7%
+
+Ether
+CleanSpark
+
+−53.7%
+−55.6%
+
+Coinbase
+
+−57.5%
+
+Strategy
+
+−59.1%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes; Andra Markets arithmetic. Bitcoin and ether on UTC days; gold is the SPDR Gold Shares fund
+(GLD).
+
+3.5 The Macro
+
+‘bad actors’,
+Warsh, 9 Dec
+
+A risk asset in a hiking cycle
+
+The macro case against bitcoin is simple. The Fed raised its target range to 4.00-4.25% on 9 December,
+its second hike since September, and its median projection now has two more in 2027 (Andra Markets
+2026-154). Higher real yields raise the cost of holding an asset that pays no income, and the tradeweighted dollar has risen almost 5% since September. Bitcoin has not behaved as a hedge against any
+of this: its 60-session correlation with the Nasdaq Composite is 0.53, against an average of 0.48 in
+2025, while its correlation with gold is 0.27. It trades with technology stocks, only more so. Asked
+about the encryption scare, Chair Warsh said that ‘we and the institutions we regulate are concerned
+about bad actors’, and that the Fed is working with banks on ‘preparation and resilience’; he did not
+mention digital assets.
+
+60-day corr.
+0.53
+
+Exhibit 5. Bitcoin’s 60-session correlation with the Nasdaq and with gold (daily returns)
+BTC VS NASDAQ (R1) 0.5
+
+BTC VS GOLD (R1) 0.3
+
+0.6
+
+a tech stock,
+not a hedge
+
+0.5
+
+0.4
+0.3
+
+0.2
+0
+
+0.0
+
+gold: no stable link
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+YAHOO FINANCE, DAILY, 60-SESSION WINDOW, MAR2025-10DEC2026
+
+Apr 2026
+
+−0.2
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, December 2024 to 10 December 2026, on days when all three trade; correlation of daily log returns
+over the previous 60 sessions. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $50,000
+
+4 OF 5
+
+4.0 The Encryption Question
+
+Satoshi’s coins:
+≈ $48B
+
+A tail risk that now has a price
+
+The scare of 2 December gave a name to a risk the market had ignored. Bitcoin’s signatures rely on
+elliptic-curve cryptography, the family Cloudflare’s chief executive said should be assumed at risk; the
+only published research, Anthropic’s, is theoretical and has no practical impact on systems in use today
+(Andra Markets 2026-153). Nothing has been broken. But the coins most exposed to a future break are
+the oldest, including those attributed to Satoshi Nakamoto, worth about $48 billion at last weekend’s
+price according to TipRanks, and a migration to new signatures would need slow-moving consensus.
+Until there is a credible migration plan, a discount for that uncertainty is likely to stay in the price.
+
+5.0 What Would Mark a Floor
+
+theory, not
+an attack
+
+Four signals, none yet in place
+
+Exhibit C. Signals we are watching
+
+Signal
+
+Now
+
+Floor would look like
+
+Spot ETF flows
+
+inflows 7-9 Dec after 6 weeks out
+
+two weeks of net inflows
+
+Strategy’s weekly 8-K
+
+500 BTC; $292.7M of STRC
+
+bitcoin bought exceeds buybacks
+
+Fed and dollar
+
+two hikes pencilled for 2027
+
+a softer CPI on 13 January
+
+Hashprice and difficulty
+
+−29.7% in 30 days
+
+difficulty cut; miner selling eases
+
+Encryption
+
+NSA warning, no attack
+
+a published migration plan
+
+Sources: Andra Markets; Strategy Inc Form 8-K (7 December 2026); Farside; SoSoValue; Bitcoin Magazine; Andra Markets 2026-153
+and 2026-154.
+
+6.0 Our Reading
+
+range:
+$41k-$51k
+
+Washed out, not yet bought
+
+The weekend at $41,000 had the marks of capitulation: forced liquidations in the billions, record
+outflows from the largest ETF and a fall through a level last seen in the carry-trade crash of 2024.
+Capitulation is necessary for a bottom but not sufficient. The buyers who carried bitcoin to $125,000,
+the ETFs and Strategy, are not yet back in size, and the Fed is still tightening into a market that trades
+like a leveraged technology stock. We expect a range between the weekend low and the $50,000 line to
+hold into January, with direction set by the December inflation report on 13 January and by whether
+ETF inflows persist. A sustained move back above $50,000 needs a turn in rate expectations; a break of
+$40,864 would put Strategy’s funding model, already reliant on selling common stock, under renewed
+scrutiny.
+
+reading: capitulation happened, the buyers have not come back. range
+$41k-$51k into January; ETF flows and Strategy’s filings are the tells
+Methodology and Source Notes
+Method. This report is based on Strategy Inc’s Forms 8-K of 16, 23 and 30 November and 7 December 2026 (SEC EDGAR); the
+Federal Reserve’s press conference transcript of 9 December; ETF flows from Farside and SoSoValue as reported by the outlets listed
+below, with one TFTC figure for 9 December that we could not confirm; Bitcoin Magazine for hashprice; CNBC for 9 December
+moves; and TipRanks for the value of coins attributed to Satoshi Nakamoto. Prices are Yahoo Finance daily closes; bitcoin and ether
+are on UTC days, so daily changes differ from New York-close figures such as those in Andra Markets close notes, and 11 December
+prices are intraday. Liquidation totals vary by source and are quoted as a range. Data as of 11 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Strategy Inc (SEC filings); Federal Reserve (press conference transcript, 9 December 2026); Farside Investors;
+SoSoValue; Stock Analysis; CoinDesk; TokenPost; Bloomingbit; TFTC; Bitcoin Magazine; CNBC; TipRanks; Yahoo Finance; Andra
+Markets 2026-120, 2026-153 and 2026-154.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN BELOW $50,000
+
+5 OF 5
+
+watch: ETFs,
+Strategy, CPI

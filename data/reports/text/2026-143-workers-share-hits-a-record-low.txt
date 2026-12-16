@@ -1,0 +1,627 @@
+A ndra M arkets · G lobal M arkets R esearch
+Macro · United States
+
+Thematic Research
+
+Report No. 2026-143 · Tuesday, 24 November 2026
+
+M acro R esearch · D istribution
+
+Workers’ Share Hits a Record
+Low: Productivity Is Booming,
+Pay Is Not, and AI May Widen
+the Gap
+Workers’ share of US business output fell to 53.0% in the third quarter, the lowest since
+records began in 1947, in the same quarter that productivity grew 3.6% and corporate
+margins sat at a record. This report explains what the labour share measures, why it has
+fallen, how much is real, whether AI will push it lower, and what a shrinking share of
+income going to workers means for consumption, inflation, politics and markets.
+Global Markets Research · Macro Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Bureau of Labor Statistics reported on 5 November that nonfarm business
+productivity rose at a 3.6% annualised rate in the third quarter, as output grew 3.7% with hours almost
+flat, while hourly compensation rose 2.9% and the labour share fell to 53.0%, a record low in a series
+that begins in 1947. Corporate margins reached a record 14.9% of GDP earlier this year. Goldman
+Sachs estimates that of the roughly 7.5-point fall in the labour share over recent decades, about 4.5
+points are a real shift towards capital, driven by markups, automation and weaker bargaining power,
+and expects AI to push it lower still. Fed Governor Barr calls AI’s effect on who gets paid an open
+question. The productivity boom is real; so far it is accruing to margins, not paychecks.
+
+the split
+
+L abour share (Q3)
+
+P roductivity (Q3)
+
+C orporate margins
+
+R eal shift (G oldman )
+
+53.0%
+
++3.6%
+annualised
+
+14.9% of
+GDP
+
+~4.5pp
+
+lowest since 1947
+
+more output,
+smaller slice
+
+of a ~7.5pp fall
+
+record
+
+Exhibit 1. US labour share of nonfarm business output (%)
+
+60.0%
+55.0%
+50.0%
+45.0%
+40.0%
+35.0%
+30.0%
+25.0%
+20.0%
+15.0%
+10.0%
+5.0%
+0.0%
+
+Labour share of nonfarm business output (%)
+57.0%
+
+lowest since 1947
+52.8%
+
+53.0%
+
+a long slide
+2000 (approx.)
+
+Q2 2026 (as first reported)
+
+Q3 2026 (record low)
+
+Sources: BLS Productivity and Costs (Q3 2026 preliminary, 53.0%; Q2 2026 as first reported, 52.8%) via Indeed Hiring Lab, Fortune and
+MAS Economics; ~57% in 2000 per Macro Notes. Series revised in November; levels approximate.
+
+1.0 What the Labour Share Measures
+
+$53 of
+every $100
+
+Who gets each dollar of output
+
+Every dollar of output produced by US businesses is paid either to workers, as wages, salaries and
+benefits, or to the owners of capital, as profits, interest and depreciation. The labour share is the first
+part. On the BLS measure for the nonfarm business sector, workers received about $53 of every $100
+of output in the third quarter of 2026, the fourth record low in four quarters according to MAS
+Economics. Every point lost by labour reappears as capital income, and in 2026 it appeared most
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WORKERS’ SHARE HITS A RECORD LOW
+
+1 OF 6
+
+clearly in corporate profits: profits from current production rose $400.9 billion in the second quarter,
+more than five times the first-quarter increase, while real GDP grew 1.5% annualised. The labour share
+is not a measure of wages alone: it can fall while wages rise, if output and profits rise faster, which is
+exactly what has happened.
+Exhibit 1. Increase in corporate profits from current production ($ billion )
+Increase in corporate profits from current production ($ billion)
+
+×5 in one quarter
+$401B
+
+$400B
+$300B
+$200B
+
+$74B
+
+$100B
+$0B
+
+Q1 2026
+
+Q2 2026
+
+Source: BEA via AI2.work.
+
+1.5 Seventy-Nine Years of Data
+
+From a ‘stylised fact’ to a record low
+
+For most of the post-war period the labour share was so stable that economists treated it as a law. In
+1957 Nicholas Kaldor listed a constant labour share among the ‘stylised facts’ any growth theory had
+to explain, and standard models assumed workers receive about two-thirds of output. The BLS series
+supports that view until 2000: the share started near 65% in 1947, reached 66.2% at the end of 1960
+and 64.3% at the 1973 peak, and swung with the business cycle between about 60% and 66%,
+averaging 62.9% from 1947 to 2000. It tends to rise in recessions, when profits fall faster than wages,
+and fall in recoveries. The break came after the 2001 recession: having peaked at about 64%, the share
+fell below 60% for the first time in 2004 and never returned, then slid to about 53.6% in the first
+quarter of 2026 and 53.0% in the third. A ten-point fall means roughly a sixth less of each dollar of
+output goes to workers than in the post-war decades.
+
+62.9% →
+53.0%
+
+Exhibit 2. The labour share over time (%)
+
+70.0%
+65.0%
+60.0%
+55.0%
+50.0%
+45.0%
+40.0%
+35.0%
+30.0%
+25.0%
+20.0%
+15.0%
+10.0%
+5.0%
+0.0%
+
+US labour share, nonfarm business (%)
+66.2%
+65.2%
+
+1947
+
+1960 (end)
+
+avg 62.9% in 1947-2000
+64.3%
+
+1973 (Q4)
+
+64.0%
+
+2001 (recession peak)
+
+53.6%
+
+53.0%
+
+Q1 2026
+
+Q3 2026
+
+Sources: BLS (Monthly Labor Review; The Economics Daily); MAS Economics (1947-2000 average 62.9%; Q1 2026 ~53.6%); Yahoo
+Finance; 1023 Jack (1960 66.2%). Annual or quarterly as labelled; series revised over time.
+
+2.0 The Productivity Puzzle
+
+Output up, hours flat, pay lagging
+
+The third-quarter productivity report captures the paradox. Output rose 3.7% annualised while hours
+worked rose 0.1%, so output per hour jumped 3.6%; hourly compensation rose 2.9%, less than
+productivity, so unit labour costs fell 0.7%. Over the current business cycle, since the fourth quarter of
+2019, productivity has grown at an annual rate of 2.2%, against 1.5% in 2007-2019, a meaningful
+acceleration that Fed officials have welcomed (Andra Markets 2026-123). But Indeed’s Hiring Lab
+notes that since the pandemic productivity growth has outpaced real compensation gains. EYParthenon’s Gregory Daco puts it simply: productivity growth protects margins, not income, and he
+notes that most of the gains driving the divergence predate the AI boom. In the late 1990s, productivity
+gains from cheaper software eventually spread through the economy and pulled wages up; Daco warns
+AI is not guaranteed to follow the same timetable.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WORKERS’ SHARE HITS A RECORD LOW
+
+2 OF 6
+
+3.6% vs
+2.9%
+
+Exhibit 3. Nonfarm business sector , Q3 2026 (annualised %)
+
+output without hours
+
+Nonfarm business, Q3 2026, annualised (%)
++4.0%
+
++3.7%
+
++3.6%
+
++2.9%
+
++3.0%
++2.0%
++1.0%
+
++0.1%
+
++0.0%
+-1.0%
+
+Productivity
+
+Output
+
+Hours worked
+
+Hourly compensation
+
+-0.7%
+Unit labour costs
+
+Source: BLS Productivity and Costs, Third Quarter 2026, Preliminary (5 Nov 2026).
+
+Exhibit 4. Productivity growth by business cycle (% a year )
+
+a faster productivity cycle
+
+Average annual productivity growth (%)
+3.0%
+2.5%
+2.0%
+1.5%
+1.0%
+0.5%
+0.0%
+
+2.2%
+1.5%
+
+2007-2019 cycle
+
+Q4 2019-Q3 2026
+
+Source: BLS (current cycle from Q4 2019 to Q3 2026: 2.2%; 2007-2019: 1.5%).
+
+3.0 Why It Has Fallen
+
+40% quirk,
+60% real
+
+Measurement, markups, machines and bargaining power
+
+Goldman Sachs economist Pooja Duggirala, in a report titled ‘What Explains the Decline in the Labor
+Share of Income?’, estimates that roughly 40% of the 7.5-point fall reflects measurement quirks in how
+the government counts wages and profits, for example the treatment of self-employment income and
+depreciation, and is not an actual transfer from workers to owners. The remaining 60%, about 4.5
+points, is real and traces mostly to three forces. First, rising corporate markups, as concentrated
+industries price above cost. Second, automation, as firms substitute capital for labour. Third, the long
+erosion of workers’ bargaining power, from lower unionisation to global competition. Goldman’s
+conclusion is that the economy is rewarding capital ownership over labour, and that most Americans do
+not own enough capital to benefit. The Dallas Fed has found that AI is simultaneously augmenting
+some workers and replacing others, with the aggregate trajectory pointing to further compression.
+Exhibit 5. Goldman ’s decomposition of the labour -share decline (percentage points )
+Decline in the labour share explained (percentage points)
+9.0pp
+8.0pp
+7.0pp
+6.0pp
+5.0pp
+4.0pp
+3.0pp
+2.0pp
+1.0pp
+0.0pp
+
+60% is real
+7.5pp
+
+4.5pp
+3.0pp
+
+Measurement effects
+
+Real shift (markups, automation, bargaining)
+
+Total decline
+
+Source: Goldman Sachs (Duggirala) via Fortune (16 Sep 2026); 40% of ~7.5pp ≈ 3.0pp shown.
+
+3.5 The Academic Debate
+
+four
+theories
+
+Four explanations, one trend
+
+Economists have spent a decade debating why the labour share fell, and Goldman’s decomposition
+draws on that work. Loukas Karabarbounis and Brent Neiman (2014) linked the global decline to the
+falling relative price of investment goods, which encourages firms to replace labour with capital.
+Michael Elsby, Bart Hobijn and Ayşegül Şahin (2013) pointed to offshoring of the labour-intensive
+parts of supply chains. David Autor and co-authors (2020) argued that ‘superstar firms’, highly
+productive companies with low labour shares that win most of their markets, have shifted activity
+towards firms where workers take a smaller slice. Jan De Loecker, Jan Eeckhout and Gabriel Unger
+(2020) documented a large rise in average markups since 1980, consistent with growing market power.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WORKERS’ SHARE HITS A RECORD LOW
+
+3 OF 6
+
+These explanations are complementary rather than competing, and the IMF’s 2017 World Economic
+Outlook found labour shares declining across most advanced economies since the 1980s, with
+technology and global integration as the main drivers. AI fits several of these channels at once: it is
+cheap capital, it is produced by a handful of superstar firms, and it gives them pricing power.
+Exhibit A. Explanations for the falling labour share
+
+Explanation
+
+Key work
+
+Mechanism
+
+Cheaper capital
+
+Karabarbounis & Neiman (2014)
+
+falling price of investment goods; substitution
+
+Offshoring
+
+Elsby, Hobijn & Şahin (2013)
+
+labour-intensive tasks move abroad
+
+Superstar firms
+
+Autor et al. (2020)
+
+market share shifts to low-labour-share firms
+
+Markups
+
+De Loecker, Eeckhout & Unger (2020)
+
+rising market power since 1980
+
+Measurement
+
+Goldman Sachs (2026)
+
+~40% of the decline is accounting
+
+Sources: published academic literature as cited; Goldman Sachs via Fortune.
+
+3.6 Where the Profits Are
+
+Concentration at the top
+
+The superstar story is visible in this year’s numbers. The AI build-out has concentrated extraordinary
+profits in a few companies: Nvidia alone reported quarterly revenue of $115.8 billion with a nonGAAP gross margin near 75% and operating income of about $78 billion (Andra Markets 2026-125),
+while memory makers enjoyed record pricing power from shortages (Andra Markets 2026-140).
+Corporate margins for the economy as a whole reached a record 14.9% of GDP, and EY-Parthenon’s
+Daco notes that gains are concentrated within a certain number of firms. This matters for the labour
+share because these firms employ relatively few people per dollar of output; as they grow, the
+economy-wide share falls even if no individual worker’s pay is cut. It also matters for markets: when a
+handful of companies generate a large share of profits, as last week’s sell-off and Monday’s rebound
+showed, their fortunes drive the whole index (Andra Markets 2026-138).
+
+4.0 Will AI Push It Lower?
+
+Two directions, one open question
+
+AI could move the labour share either way. If it mainly substitutes for workers, as in customer service,
+coding or administrative tasks, more income flows to the firms that own the models and the data
+centres; Goldman Sachs estimated in 2023 that about a quarter of current work tasks could be
+automated. If it mainly augments workers, raising their productivity and creating new tasks, wages
+could follow, as they did after earlier waves of technology. Fed Governor Michael Barr said this month
+that it is unclear whether AI will increase returns to capital as labour’s share declines. Chair Kevin
+Warsh has argued that AI could produce a burst of productivity that benefits the whole economy
+(Andra Markets 2026-123), while Daco warns there may be no floor if gains stay concentrated in a few
+firms. The early evidence leans towards capital: investment in AI is booming, margins are at records
+and hiring is weak, with payroll gains averaging about 50,000 a month. A further twist is that much AI
+spending does not stay in the US: net imports of servers reached about $450 billion annualised in
+September, against about $50 billion a year through 2023, so a large part of AI investment adds to
+imports rather than domestic labour income.
+Exhibit 6. US net imports of servers ($ billion )
+US net imports of servers ($ billion)
+
+AI capex leaks abroad
+$450B
+
+$500B
+$400B
+$300B
+$200B
+$100B
+
+$50B
+
+$0B
+
+Through 2023 (annual)
+
+Sep 2026 (annualised)
+
+Source: Outsource Accelerator citing EY-Parthenon/Daco analysis.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+superstars
+
+WORKERS’ SHARE HITS A RECORD LOW
+
+4 OF 6
+
+Barr: ‘open
+question’
+
+5.0 Why It Matters
+
+four
+channels
+
+Consumption, inflation, politics and markets
+
+A falling labour share matters beyond fairness. For consumption, labour income funds most household
+spending; if it grows more slowly than output, demand depends more on wealthier households whose
+income comes from capital, making spending more sensitive to the stock market, a fragility visible in
+last week’s sell-off (Andra Markets 2026-135). For inflation, a low labour share means wages are not
+driving prices, which is why unit labour costs fell even as inflation stayed high; the inflation of 2026 is
+about tariffs, energy and AI demand, and arguably about markups, not wages (Andra Markets 2026140). For politics, the gap between record profits and stagnant real pay feeds discontent; voters this
+month restricted data centres in local ballots and gave Democrats both chambers of Congress,
+outcomes several analysts linked to cost-of-living concerns (Andra Markets 2026-91). For markets,
+record margins depend partly on a low labour share; if bargaining power or policy shifted, through
+minimum wages, taxes or a tighter labour market, margins would be the first casualty. Margins at
+14.9% of GDP assume the split stays where it is.
+Exhibit B. Implications of a record-low labour share
+
+Channel
+
+Effect
+
+What to watch
+
+Consumption
+
+spending depends more on asset-rich households
+
+wealth effects; real wages
+
+Inflation
+
+wages are not the driver; markups may be
+
+unit labour costs; margins
+
+Fiscal
+
+tax base shifts from payroll to capital
+
+tax debate; deficits
+
+Politics
+
+pressure for redistribution and regulation
+
+new Congress agenda
+
+Markets
+
+record margins vulnerable to mean reversion
+
+labour-market tightness; policy
+
+Andra Markets assessment.
+
+6.0 What Could Reverse It
+
+Three paths back
+
+History suggests three ways the labour share can recover. A tight labour market, like the late 1990s,
+forces firms to share productivity gains; today’s weak hiring points the other way. Diffusion: if AI’s
+gains spread from a few firms to the whole economy, competition can push prices down and real wages
+up, as with earlier general-purpose technologies, though with a lag. Policy: taxes, labour law and
+competition policy can shift bargaining power or markups. The Goldman finding that 40% of the
+decline is measurement also warns against overreading the data: part of the record low reflects how
+income is counted. The revised third-quarter estimate on 8 December will update the figure.
+
+6.5 What to Watch
+
+Data and debates ahead
+
+The next update to the labour share arrives with the revised third-quarter productivity report on 8
+December, and fourth-quarter figures follow in early 2027. Beyond the data, three debates will shape
+the trend. First, monetary policy: a Fed that keeps hiking cools the labour market, which historically
+lowers workers’ bargaining power, while the new chair argues that AI-driven productivity can lift real
+incomes without inflation (Andra Markets 2026-123). Second, fiscal policy: with a new Congress
+taking office in January, proposals touching payroll and capital taxation, minimum wages and AI
+regulation will test whether policy leans against the shift to capital. Third, corporate behaviour:
+whether firms share AI gains through pay, as some have done through bonuses and equity grants, or
+retain them as margins.
+Exhibit C. Signals to watch
+
+When
+
+Indicator
+
+Why it matters
+
+8 Dec 2026
+
+revised Q3 productivity and labour share
+
+confirms or revises the record low
+
+Monthly
+
+real average hourly earnings
+
+whether pay catches up with prices
+
+Quarterly
+
+corporate profits (BEA)
+
+whether margins keep rising
+
+2027
+
+Q4 2026 and Q1 2027 productivity
+
+whether AI gains broaden
+
+2027
+
+new Congress agenda
+
+tax, wage and AI policy
+
+Andra Markets selection.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+three
+paths
+
+WORKERS’ SHARE HITS A RECORD LOW
+
+5 OF 6
+
+next data
+
+7.0 Our Reading
+
+A productivity boom without a pay boom, so far
+
+The US is enjoying the productivity acceleration that economists hoped AI and digitalisation would
+bring, but its fruits are flowing mainly to profits: the labour share is at a record low, margins at a record
+high and real pay barely keeping up with inflation. Part of the decline is a statistical artefact, and part
+reflects forces, markups, automation and weaker bargaining power, that long predate AI. Whether AI
+widens the gap depends on whether it substitutes for or augments workers, and on how quickly its
+gains diffuse; the early evidence favours capital. For investors, record margins are both a strength and a
+risk; for policymakers, the low labour share is a key reason why the AI boom has not translated into
+broad prosperity or consumer confidence. This is analysis, not investment advice.
+
+reading: productivity up 3.6%, workers’ share at a record low. the gains
+are going to margins; AI could widen or narrow the gap, and the early
+evidence favours capital
+Methodology and Source Notes
+Method. This report draws on BLS Productivity and Costs releases, BEA profits data, and analysis from Goldman Sachs, EYParthenon, the Federal Reserve (Barr, Warsh, Dallas Fed), Indeed Hiring Lab, MAS Economics and others as reported by Fortune,
+Crypto Briefing, FourWeekMBA, Outsource Accelerator, AI2.work and The News, as of 24 November 2026. Not investment advice.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. BLS; BEA; Goldman Sachs; EY-Parthenon; Federal Reserve; Dallas Fed; Indeed Hiring Lab; MAS Economics;
+Fortune; Crypto Briefing; FourWeekMBA; Outsource Accelerator; AI2.work; The News; Macro Notes; Andra Markets 2026-91, 2026123, 2026-135 and 2026-140.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WORKERS’ SHARE HITS A RECORD LOW
+
+6 OF 6
+
+the verdict

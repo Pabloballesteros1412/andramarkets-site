@@ -1,0 +1,860 @@
+Andra Markets · Global Markets Research
+US Equities · Semiconductors
+
+Thematic Research
+Report No. 2026-236 · Tuesday, 15 December 2026
+
+Equity Research · Intel in 2026: the turnaround, the foundry and the new shareholders
+
+Intel in 2026: A Turnaround
+Priced at $141, Sold at $52
+Intel beat its own guidance in every quarter of 2026, grew data-centre revenue 78% and
+put its first 18A chips into volume. Its shares nearly quadrupled to June and have since lost
+almost two-thirds. This report covers the results, the foundry, the government and partner
+stakes, the cash and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Intel closed on 14 December at $51.86, up 40.5% in 2026 against 25.5% for the
+from June high
+−63.2%
+
+semiconductor index, but 63.2% below its closing high of $140.94 on 22 June. The business improved
+through the year. Third-quarter revenue rose 21% to $16.5 billion, Data Center and AI revenue rose
+78% to $7.3 billion and the non-GAAP gross margin reached 44.1%, the fourth quarter in a row above
+guidance. The foundry still lost $1.85 billion. Intel raised $23 billion of new equity at $95 a share in
+August, while the shares the US government, Nvidia and SoftBank bought at about $20 to $23 in 2025
+are worth more than twice what they paid. Then the fourth-quarter guide, $15.0 to $16.0 billion with a
+38% margin, took 28.6% off the shares in a day. Intel has shown it can sell more chips; it has not yet
+shown a customer that will fill its fabs.
+Shares, 2026 to date
+
+Since Q3 results, 29 Oct
+
+Data Center and AI, Q3
+
+Equity raised, August
+
++40.5%
+
+−43.7%
+
+$7.3bn
+
+$23.0bn
+
+$36.90 to $51.86; peak
+$140.94, 22 Jun
+
+$92.07 to $51.86; −28.6%
+on 30 Oct
+
++78% y/y; 44% of revenue
+
+242m shares at $95.00
+
+Exhibit 1. Intel, AMD, the Philadelphia semiconductor index and the S&P 500 in 2026 (31 December 2025 = 100),
+with Intel’s lead over the chip index
+INTEL (R1) 141
+
+PHLX SEMIS (R1) 125
+
+AMD (R1) 191
+
+S&P 500 (R1) 102
+
+Q1 results: +23.6% in a day
+300
+200
+191
+141
+125
+102
+100
+
+Intel minus chip index (pts)
+
+lead now
++15.1 pts
+
+100
+0
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 14 December 2026. Lower panel: Intel minus the semiconductor index, index
+points. Andra Markets arithmetic.
+
+1.0 The Year in the Share Price
+low close
+$39.37, 5 Jan
+
+Up 282%, then down 63%
+
+Intel ended 2025 at $36.90 and lost 17.0% on 23 January, when it guided first-quarter revenue to $11.7
+billion to $12.7 billion and warned that supply would be at its lowest in that quarter. Three months later
+it reported $13.6 billion, and the shares rose 23.6% on 24 April, their best day of the year. Demand for
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INTEL IN 2026
+
+1 OF 6
+
+2026 +40.5%
+SOX +25.5%
+
+Q4 guide
+$15.5bn mid
+
+closing high
+$140.94, 22 June
+
+server processors, the spread of AI agents that run on CPUs and the first 18A products carried them to
+a closing high of $140.94 on 22 June, 3.8 times the price at the start of the year and a market value of
+about $720 billion on the share count of the time. The fall came in steps: 21% in a week in early July
+on doubts about 18A yields, according to press reports; 28.6% on 30 October on the fourth-quarter
+guide; 10.3% in the chip rout of 5 November. The shares have lost 43.7% since the third-quarter
+results, a bigger fall than the 37.1% AMD has lost from its peak.
+
+≈$720bn at
+the peak
+
+Exhibit 2. Intel’s four largest daily rises and falls of 2026 (%)
++23.6%
+
+24 Apr: Q1 results
++16.3%
+
+23 Nov: Huang reinstated
+
++14.0%
+
+8 May
+
++12.1%
+
+21 Sep: CPU rally
+5 Nov: chip rout
+
+−10.3%
+
+5 Jun: chip sell-off
+
+−11.3%
+−17.0%
+
+23 Jan: Q4 2025 results
+30 Oct: Q3 results, Q4 guide
+
+three of eight
+on results
+
+−28.6%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Source: Yahoo Finance daily closes; causes from Intel releases, Andra Markets 2026-75, 2026-92 and 2026-138 and press reports (21
+September, 5 June). Andra Markets arithmetic.
+
+2.0 The Third Quarter
+guide $15.816.8bn
+actual $16.5bn
+
+The best quarter in years, and a warning
+
+Intel reported on 29 October. Revenue rose 21% to $16,513 million, the non-GAAP gross margin rose
+4.1 points to 44.1% and non-GAAP earnings per share more than doubled to $0.52; GAAP earnings
+were $0.60, helped by a $1.0 billion gain on the shares held in escrow for the government. Data Center
+and AI grew 78% to $7.3 billion and earned $3.0 billion of operating income, more than the PC
+business for the second quarter running. Client revenue fell 5% to $8.1 billion. Lip-Bu Tan said the
+priority is to “unlock additional supply to meet extraordinary demand for our Xeon family”. Intel’s
+problem in the third quarter was not demand but capacity, and the PC market that pays for it.
+Exhibit A. Intel, third quarter of 2026 ($ million unless stated)
+
+Measure
+
+Q3 2026
+
+Q2 2026
+
+Q3 2025
+
+Y/Y
+
+Q/Q
+
+Revenue
+
+16,513
+
+16,128
+
+13,653
+
++21%
+
++2%
+
+Client Computing and Physical AI
+
+8,097
+
+8,877
+
+8,535
+
+−5%
+
+−9%
+
+Data Center and AI
+
+7,318
+
+6,262
+
+4,117
+
++78%
+
++17%
+
+Intel Foundry (incl. internal)
+
+6,697
+
+5,765
+
+4,235
+
++58%
+
++16%
+
+Gross margin, non-GAAP
+
+44.1%
+
+41.8%
+
+40.0%
+
++4.1 pts
+
++2.3 pts
+
+Operating margin, non-GAAP
+
+19.6%
+
+17.2%
+
+11.2%
+
++8.4 pts
+
++2.4 pts
+
+Foundry operating income
+
+−1,853
+
+−2,089
+
+−2,321
+
++468
+
++236
+
+EPS, non-GAAP ($)
+
+0.52
+
+0.42
+
+0.23
+
++126%
+
++24%
+
+Adjusted free cash flow
+
+1,639
+
+−8,419
+
+896
+
++743
+
++10,058
+
+Source: Intel earnings releases of 29 October and 23 July 2026 (Form 8-K, Exhibit 99.1). Foundry revenue includes sales to Intel
+Products. Q2 free cash flow includes the $14.2 billion buyback of Apollo’s stake in Fab 34.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INTEL IN 2026
+
+2 OF 6
+
+non-GAAP EPS
+$0.52, +126%
+
+Exhibit 3. Intel revenue by segment and quarter, Q3 2025 to Q3 2026 ($bn)
+Client (CCPG)
+10.0
+
+8.5
+
+Data Center and AI
+
+8.9
+
+8.2
+
+8.1
+
+7.7
+
+8.0
+
+PCs flat
+
+7.3
+6.3
+
+6.0
+4.1
+
+4.0
+
+4.2
+
+DCAI
+×1.8 in a year
+
+Intel Foundry
+
+4.7
+
+5.0
+
+4.5
+
+5.4
+
+6.7
+
+5.8
+
+2.0
+0.0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Source: Intel earnings releases, supplemental operating segment results. Foundry includes intersegment revenue, so segments do not add
+to the total.
+
+3.0 Guidance and the Fourth Quarter
+Q4 guide
+$15.0-16.0bn
+
+Four beats, one bad guide
+
+Intel has beaten the midpoint of its own revenue guide in every quarter since the end of 2025, by $1.4
+billion in the first quarter and $1.8 billion in the second. The fourth-quarter guide breaks the pattern:
+revenue of $15.0 billion to $16.0 billion, below the third quarter, a non-GAAP gross margin of about
+38% and non-GAAP earnings of $0.25 a share. Management cited PC demand that stays weak at least
+through the first half of 2027, as memory costs raise PC prices, and supply limits in servers. The 10-Q
+added a reason: an accident in mid-October at the Kiryat Gat fab in Israel, which caused casualties and
+halted production for about two weeks, will weigh on costs in the fourth quarter and through the first
+half of 2027. The margin falls six points in one quarter, back to where it was a year ago.
+
+margin
+44.1% → 38%
+
+Exhibit 4. Intel revenue: guidance midpoint against the result, by quarter ($bn)
+Guidance midpoint
+
+Result
+16.3
+
+16.1
+
+15.0
+
+13.3
+
+13.7
+12.2
+
+13.6
+
+beat by
+$1.8bn in Q2
+
+16.5
+
+14.3
+
+10.0
+5.0
+0.0
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Source: Intel earnings releases. The Q4 2026 guide is $15.0-16.0bn, midpoint $15.5bn. Non-GAAP gross margins: Q4 2025 37.9%, Q1
+41.0%, Q2 41.8%, Q3 44.1%, Q4 guide about 38%.
+
+4.0 The Foundry, 18A and 14A
+loss −$1.85bn
+from −$2.51bn
+
+Smaller losses, no named customer
+
+Intel put 18A, its most advanced process, into high-volume production at the start of 2026 with the
+Core Ultra Series 3 laptop chips, followed by Xeon 6+, its first 18A server processor. Its derivative,
+18A-P, entered risk production in June. In the second quarter Intel committed to finishing 14A, the
+next node, and released version 0.9 of the 14A design kit in October; the 10-Q says the scale of 14A
+capacity will depend on the demand it can win from outside customers. Foundry revenue rose 58% to
+$6.7 billion, most of it from Intel itself, and the operating loss narrowed to $1.85 billion from $2.51
+billion in the fourth quarter of 2025. In April Intel paid $14.2 billion to buy back Apollo’s 49% of its
+Irish Fab 34. No large external 14A customer has been announced; management said in October that it
+expects to name a couple within two quarters, according to press reports.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INTEL IN 2026
+
+3 OF 6
+
+Fab 34 bought
+back, $14.2bn
+
+Exhibit 5. Intel Foundry revenue and operating income by quarter ($bn)
+Revenue
+
+Operating income
+
+8.00
+
+6.70
+5.77
+
+5.42
+
+6.00
+
+4.51
+
+4.24
+
+4.00
+
+loss narrowing,
+slowly
+
+2.00
+0.00
+−2.00
+
+−2.32
+
+Q3 2025
+
+−2.09
+
+−2.44
+
+−2.51
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+−1.85
+
+Q3 2026
+
+Source: Intel earnings releases, supplemental operating segment results. Revenue includes sales to Intel Products.
+
+5.0 The Government, the Partners and the Offering
+
+Early buyers up, late
+buyers down
+
+US stake
+≈8% of shares
+
+Intel’s register changed in a year. Under the agreement of August 2025, the US Department of
+Commerce takes up to 433.3 million shares for $8.87 billion of CHIPS Act money, about $20.47 a
+share; 158.7 million of them sit in escrow and are released as Secure Enclave payments arrive, and
+their mark-to-market cost Intel a $12.5 billion GAAP loss in the second quarter. The government also
+holds warrants for 240.5 million shares at $20 that become exercisable only if Intel’s stake in its
+foundry falls below 51%. SoftBank paid $2.0 billion for 87 million shares and Nvidia $5.0 billion for
+215 million. In August Intel sold 242.1 million shares to the public at $95.00, raising $23.0 billion
+gross. At $51.86 the government’s shares are worth about $22.5 billion; the August buyers have lost
+45%.
+
+$95 buyers
+−45%
+
+Exhibit B. Intel’s new shareholders since August 2025, valued at the 14 December close
+
+Holder
+
+Date
+
+Shares (m)
+
+Price paid
+
+Cost ($bn)
+
+Value now ($bn)
+
+Change
+
+US government (DOC)
+
+Aug 2025
+
+433.3
+
+$20.47
+
+8.87
+
+22.47
+
++153%
+
+Nvidia
+
+Dec 2025
+
+215.0
+
+$23.28
+
+5.00
+
+11.15
+
++123%
+
+SoftBank Group
+
+Sep 2025
+
+87.0
+
+$23.00
+
+2.00
+
+4.51
+
++126%
+
+Public offering
+
+Aug 2026
+
+242.1
+
+$95.00
+
+23.00
+
+12.56
+
+−45%
+
+All shares outstanding
+
+26 Sep 2026
+
+5,310
+
+275.4
+
+Sources: Intel Form 8-K of 25 August 2025 and 12 August 2026; Form 10-Q for Q3 2026. Government shares include about 134 million
+still in escrow. Values assume the shares are still held, which Andra Markets has not verified for Nvidia and SoftBank.
+
+6.0 Cash, Debt and Capital Spending
+cash $54.0bn
+debt $50.1bn
+
+A fortress, built with other people’s money
+
+The equity raise rebuilt the balance sheet. Cash and short-term investments were $54.0 billion at the
+end of September, against $37.4 billion at the end of 2025, and total debt was $50.1 billion, including
+$6.5 billion of bonds sold in April, the size of the bridge loan that financed the Apollo deal. Operating
+cash flow was $13.2 billion in nine months and gross capital spending $10.2 billion, less than a year
+earlier, though Intel says it is increasing spending on equipment, clean rooms and substrates. Adjusted
+free cash flow was $1.6 billion in the third quarter. Intel no longer needs money to survive; it needs
+customers to justify spending what it has raised.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INTEL IN 2026
+
+4 OF 6
+
+capex 9 mths
+$10.2bn
+
+Exhibit 6. Intel share price, daily, January 2025 to 14 December 2026, against the prices paid by its new shareholders
+($)
+
+offering at $95:
+10 August
+
+Intel
+140
+120
+100 $95: August 2026 offering
+80
+60
+
+government deal, Aug 2025
+52
+
+40
+20
+0
+
+$20.47: price paid by the US government
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes; prices paid from Intel filings. Government average price of $20.47 across issued and escrowed
+shares.
+
+7.0 Valuation
+≈$275bn
+market value
+
+Cheap on the past, not on the guide
+
+At $51.86 Intel is worth about $275 billion on 5.31 billion shares. Adding the fourth-quarter guide of
+$0.25 to the first three quarters gives non-GAAP earnings of about $1.48 a share for 2026 and a
+multiple of 35 times; on the fourth quarter alone, multiplied by four, it is 52 times. The book value of
+Intel’s equity is $114.9 billion, so the shares trade at 2.4 times book. The market is paying for datacentre demand and a foundry option, and has removed most of the premium it paid in June for 18A.
+Exhibit C. Intel and its peers at 14 December 2026
+
+Company
+
+Close
+
+2026
+
+From 2026 high Basis of comparison
+
+Intel
+
+$51.86
+
++40.5%
+
+−63.2% ≈35x 2026 non-GAAP EPS incl. Q4 guide
+
+AMD
+
+$408.50
+
++90.7%
+
+−37.1% ≈49x Q3 run rate (2026-225)
+
+Nvidia
+
+$123.62
+
+−33.7%
+
+−48.3% quarterly report overdue
+
+TSMC (ADR)
+
+$323.20
+
++6.4%
+
+−33.5% Intel’s rival foundry
+
+PHLX Semiconductor index
+
+8,886.08
+
++25.5%
+
+−39.3%
+
+S&P 500
+
+6,984.58
+
++2.0%
+
+−10.7%
+
+Source: Yahoo Finance daily closes; highs are 2026 closing highs. Multiples are Andra Markets calculations from company results and
+guidance, not consensus forecasts.
+
+8.0 Risks and the Calendar
+Q4 results
+late Jan
+
+PCs, Israel, 14A
+
+The near-term risks are PC demand squeezed by memory prices, the cost of the Israel stoppage and
+server supply that cannot keep up. The long-term risk is 14A: if no large outside customer signs, Intel
+must choose between building capacity for itself alone and slowing the node, and the government’s
+warrants make a sale of the foundry expensive. Two outside events matter too: the price of memory,
+which Micron will update on 17 December, and the US export bill now stalled in Congress, which
+would tighten rules on chip tools for China. The next test is the fourth-quarter report in late January,
+where Intel will also set out its capital spending for 2027.
+Exhibit D. The calendar for Intel
+
+Date
+
+Event
+
+Why it matters
+
+17 Dec
+
+Micron fiscal Q1 results
+
+memory prices, which set PC costs
+
+Early Jan 2027
+
+CES, Las Vegas
+
+Core Ultra Series 3 laptops on 18A
+
+Late Jan 2027
+
+Intel Q4 and full-year results (expected)
+
+$15.5bn guide; 2027 capital spending
+
+H1 2027
+
+Kiryat Gat back to normal output
+
+margin recovery
+
+By Q2 2027
+
+14A customer announcements
+
+the case for the foundry
+
+Sources: Intel releases and Form 10-Q; Micron; press reports of Intel’s October call. Intel’s January date is expected, not yet announced.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INTEL IN 2026
+
+5 OF 6
+
+35x 2026
+non-GAAP EPS
+
+9.0 Our Reading
+hold
+
+Hold; wait for a 14A name
+
+Intel ends 2026 a stronger company in a weaker share price. We would hold rather than buy: the fourth
+quarter will be weak by Intel’s own guide, and the shares will move on news of outside customers for
+14A more than on servers. A signed customer would change the case; another year of internal wafers
+would not.
+
+reading: the products recovered, the foundry has not yet. hold; a named
+14A customer is the signal to buy, the Q4 margin the number to watch
+Methodology and Source Notes
+Method. This report is based on Intel’s earnings releases for the fourth quarter of 2025 and the first three quarters of 2026 (Form 8-K,
+Exhibit 99.1), its Form 10-Q for the third quarter, and its Forms 8-K on the government agreement (25 August 2025), the Fab 34
+repurchase (8 April 2026), the April bond issue and the August share offering, all from SEC EDGAR. Guidance midpoints, beats,
+share values, market value, multiples and the 2026 earnings figure (three reported quarters plus the fourth-quarter guide) are Andra
+Markets calculations. Holdings of Nvidia and SoftBank are as issued and not checked against later filings. Causes of the July fall, the
+21 September rise and 5 June fall, and management’s comment on 14A customers are from press reports, not primary sources. Share
+prices are Yahoo Finance daily closes. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by
+the desk. This note is analysis, not investment advice.
+Principal sources. Intel Corporation (earnings releases of 22 January, 23 April, 23 July and 29 October 2026; Form 10-Q for the
+quarter to 26 September 2026; Forms 8-K of 25 August 2025, 8 April, 30 April and 12 August 2026), via SEC EDGAR; Yahoo
+Finance; The Motley Fool; Trefis; Andra Markets 2026-75, 2026-92, 2026-138, 2026-208 and 2026-225.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INTEL IN 2026
+
+6 OF 6
+
+upgrade on a
+14A customer

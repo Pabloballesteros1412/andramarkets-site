@@ -1,0 +1,725 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · Semiconductors
+
+Thematic Research
+
+Report No. 2026-122 · Sunday, 15 November 2026
+
+T hematic R esearch · AI C hips
+
+Is the CUDA Moat Cracking?
+Anthropic’s Three-Day AMD
+Port and the Battle for AI
+Compute
+In its IPO roadshow, Anthropic said its Claude Mythos Preview model brought up one
+Claude model’s prompt processing on AMD MI355X chips in about three days, writing or
+porting almost all the kernels with little human help, work it says traditionally took six to
+twelve months. The claim goes to the heart of Nvidia’s competitive advantage, its CUDA
+software ecosystem, at a moment when Nvidia has lost its founder. This report explains the
+claim and its limits, why CUDA matters, what it could mean for AMD, Nvidia and custom
+chips, and what to watch.
+Global Markets Research · Technology Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Anthropic’s co-founder and chief compute officer Tom Brown said in the
+investor presentation that Mythos got Claude running on AMD in just three days with basically no
+human intervention, with Claude porting or writing almost 100% of the kernels, the low-level routines
+that run calculations on a chip. A footnote narrows the claim: the three days were the approximate time
+to bring up prompt processing for one Anthropic model on AMD MI355X GPUs at a useful level of
+performance, not a full migration of training and serving. Anthropic says such work traditionally took
+six to twelve months and dozens of engineers, and that it now trains and runs Claude across four chip
+families: Nvidia GPUs, AMD GPUs, Google TPUs and AWS Trainium. Commentators, including
+Yahoo Finance’s Deirdre Bosa and the Motley Fool, read it as a challenge to Nvidia’s CUDA moat;
+independent verification is not available. If AI can write the software layer for any chip, the hardware
+becomes more interchangeable, and price-performance matters more. Disclosure: this report was
+prepared with the assistance of Claude, a model developed by Anthropic, the company making the
+claim.
+
+a claim, with
+a footnote
+
+R eported port time
+
+T raditional
+
+K ernels by M ythos
+
+C hip families
+
+~3 days
+
+6-12 months
+
+~100%
+
+4
+
+one workload, MI355X
+
+per Anthropic
+
+ported or written
+
+Nvidia, AMD, TPU,
+Trainium
+
+software was
+the moat
+
+Exhibit 1. Time to bring up a workload on a new chip (days )
+
+400 days
+
+Time to bring up one workload on a new chip (days)
+365 days
+
+a claim, one workload
+
+300 days
+200 days
+
+180 days
+
+100 days
+
+3 days
+
+0 days
+
+Traditional (low)
+
+Traditional (high)
+
+Mythos (reported)
+
+Sources: Anthropic investor presentation via Yahoo Finance, Digitimes, Cellcog and Lapaas Voice. Traditional range is Anthropic’s
+description. Not independently verified.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CUDA MOAT
+
+1 OF 7
+
+days vs
+months
+
+1.0 Executive Summary
+
+Seven points
+
+1. The claim. An Anthropic model wrote nearly all the chip-specific code to run one Claude model’s
+prompt processing on AMD hardware in about three days.
+
+2. limits
+
+2. The limits. One model, one part of the workload, one chip, and a company-reported result made
+during an IPO roadshow; full training and serving are harder.
+3. Why it matters. Nvidia’s CUDA software, built since 2006, has made it costly to move AI
+workloads to other chips; lowering that cost weakens lock-in.
+
+4. AMD
+
+5. scale
+
+6. The real bottleneck may be elsewhere. Citi argues advanced foundry capacity at TSMC is the
+constraint whichever chips customers choose.
+7. Our reading. The moat is not gone, but it is no longer only Nvidia’s to defend: AI labs with strong
+models can now reduce their own switching costs, which increases buyers’ bargaining power across the
+industry.
+
+2.0 What Anthropic Said
+
+the slide
+
+3. CUDA
+
+4. AMD’s opening. AMD’s Helios systems reportedly cost about $20 billion per gigawatt against
+about $40 billion for Nvidia’s Vera Rubin; easier software could make price-performance decisive.
+5. But scale still favours Nvidia. Nvidia’s data-centre revenue was $89 billion in its latest quarter,
+about ten times AMD’s $8.5 billion.
+
+6. bottleneck
+
+1. claim
+
+And what the footnote says
+
+The claim appears in Anthropic’s IPO roadshow video and an investor slide. Brown explained that
+Anthropic trains and runs Claude across four chip families and that each requires its own software and
+inference stack, which is expensive to build; the company says it has become very good at bringing up
+new chips. This year it began working with AMD GPUs for the first time and let Mythos do the work.
+The slide’s footnote defines the three days as the time for Claude Mythos Preview to bring up prompt
+processing for one Anthropic model on AMD MI355X GPUs at a useful performance level. Yahoo
+Finance noted the three-day result covers a specific workload rather than a complete migration.
+Anthropic also describes an ‘Anthropic Direct’ programme of leasing chips and operating them in
+purpose-built data centres to lower costs, and a goal of a fungible compute pool that can bring any chip
+up to speed within days.
+Exhibit 2. The four chip families Anthropic says it trains and runs Claude on
+
+Chip family
+
+Maker
+
+Type
+
+Software stack
+
+GPUs (e.g. Blackwell)
+
+Nvidia
+
+general-purpose AI accelerator
+
+CUDA
+
+Instinct GPUs (e.g. MI355X)
+
+AMD
+
+general-purpose AI accelerator
+
+ROCm
+
+TPUs
+
+Google
+
+custom AI chip (ASIC)
+
+XLA / JAX
+
+Trainium
+
+Amazon Web Services
+
+custom AI chip (ASIC)
+
+Neuron SDK
+
+Source: Anthropic IPO materials via Yahoo Finance and Reeldrush (chip families); software stacks as publicly documented by each
+vendor.
+
+Exhibit A. The claim and its scope
+
+Element
+
+What Anthropic says
+
+Caveat
+
+Time
+
+about three days
+
+approximate; one workload
+
+Workload
+
+prompt processing (prefill) for one model
+
+not full training or all serving
+
+Hardware
+
+AMD Instinct MI355X
+
+one chip generation
+
+Code
+
+Mythos ported or wrote ~100% of kernels
+
+company-reported
+
+Human role
+
+basically no human intervention
+
+not independently verified
+
+Baseline
+
+6-12 months, dozens of engineers
+
+Anthropic’s estimate
+
+Sources: Cellcog; Superpower Daily; Lapaas Voice; Yahoo Finance.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CUDA MOAT
+
+2 OF 7
+
+7. reading
+
+3.0 Why CUDA Has Been Nvidia’s Moat
+
+Software, not just silicon
+
+Nvidia’s dominance rests as much on software as on chips. CUDA, its programming platform launched
+in 2006, and the libraries built on it have become the default for AI researchers and engineers. Code
+written for CUDA does not run directly on rival chips, and rewriting and tuning the kernels that make
+models run efficiently has required scarce engineering talent and months of work. That switching cost
+has let Nvidia sell at premium prices and margins above 70%. The Motley Fool’s Geoffrey Seiler
+argues that Anthropic has built a bridge across this moat; Yahoo Finance’s Bosa said it makes Nvidia
+more vulnerable at a key moment. If the cost of switching falls, the premium for staying falls with it.
+
+4.0 What It Could Mean for AMD
+
+$20B vs $40B
+
+Price-performance moves to the centre
+
+AMD has been gaining in AI accelerators: its data-centre revenue rose 97% to $8.5 billion in the third
+quarter and it guided fourth-quarter revenue to about $17 billion, above consensus (Andra Markets
+2026-91). Its Helios rack-scale system is rolling out, and the Motley Fool cites estimates of about $20
+billion per gigawatt for Helios against about $40 billion for Nvidia’s Vera Rubin. Even if Helios lags in
+absolute performance, lower software switching costs could tilt buyers towards the cheaper option.
+AMD is also reported among the strategic investors in Anthropic’s IPO. Its shares have been volatile:
+up 13% on 9 November after an upgrade, down 8.75% on 13 November in a chip sell-off.
+Exhibit 3. Estimated AI system cost per gigawatt ($ billion )
+Estimated system cost per gigawatt ($ billion)
+$50B
+
+$40B
+
+half the price, per reports
+
+$40B
+
+$30B
+
+$20B
+
+$20B
+
+$10B
+
+$0B
+
+Nvidia Vera Rubin
+
+AMD Helios
+
+Source: Motley Fool (Geoffrey Seiler), 15 November 2026. Estimates; actual pricing varies by contract.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CUDA MOAT
+
+3 OF 7
+
+since 2006
+
+Exhibit 4. Quarterly data -centre revenue ($ billion )
+
+a 10x gap
+
+Quarterly data-centre revenue ($ billion)
+$100.0B
+
+$89.0B
+$80.0B
+
+$60.0B
+
+$40.0B
+
+$20.0B
+
+$8.5B
+$0.0B
+
+NVIDIA data centre (Q2 FY27)
+
+AMD data centre (Q3 2026)
+
+Sources: NVIDIA Q2 FY27 results; AMD Q3 2026 results (Andra Markets 2026-91).
+
+Exhibit 5. Share -price moves (%)
+
+AMD (Mon 9 Nov, upgrade)
+
+volatile, not a one-way trade
+
+AMD (Fri 13 Nov)
+
+Nvidia (week to 13 Nov)
+
++13.26%
+
+-8.75%
+
+-12.70%
+
+Nvidia (Fri 13 Nov)
+
+-2.00%
+
+-15%
+
+-10%
+
+-5%
+
+0%
+
+5%
+
+10%
+
+15%
+
+Sources: Andra Markets 2026-110 (AMD 9 Nov); KuCoin (13 Nov); Andra Markets 2026-118 (Nvidia week).
+
+4.5 Past Attempts to Cross the Moat
+
+ROCm, Triton, XLA and PyTorch
+
+Anthropic is not the first to try to reduce CUDA lock-in. AMD has developed ROCm, its open
+software platform, since 2016; OpenAI released Triton, a language for writing GPU kernels with less
+hardware-specific code, in 2021; Google’s XLA compiler and TPU software let models run on its own
+chips; and frameworks such as PyTorch have added support for multiple back-ends. Each narrowed the
+gap but none removed it, because performance still depends on hand-tuned kernels for each chip. What
+is new in Anthropic’s claim is the actor: an AI model writing those kernels itself, at a speed that
+changes the economics of supporting a new chip. If that capability spreads to other labs, it would be
+the most serious challenge yet to the software advantage that has defined Nvidia’s position.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CUDA MOAT
+
+4 OF 7
+
+a long siege
+
+Exhibit D. Efforts to reduce CUDA lock-in
+
+Effort
+
+Owner
+
+Approach
+
+ROCm
+
+AMD
+
+open GPU software stack (since 2016)
+
+Triton
+
+OpenAI
+
+kernel language across hardware (2021)
+
+XLA / TPU software
+
+Google
+
+compiler for TPUs and other back-ends
+
+PyTorch back-ends
+
+Meta and community
+
+framework-level portability
+
+AI-written kernels
+
+Anthropic (claimed)
+
+model writes chip-specific code
+
+Sources: widely reported; Anthropic claim as reported. Simplified.
+
+4.7 What It Means for Anthropic
+
+buyer power
+
+Bargaining power and the IPO story
+
+For Anthropic itself, the claim serves a commercial purpose. The company has disclosed about $895
+billion of compute and infrastructure commitments (Andra Markets 2026-86 and 2026-116), so any
+reduction in the cost of compute, or in dependence on a single supplier, matters greatly to its margins.
+Being able to bring up new chips quickly strengthens its hand in negotiations with Nvidia, AMD,
+Google and Amazon, and supports the multi-chip strategy it presented to IPO investors. It is also,
+inevitably, a marketing message during a roadshow, which is why independent evidence will matter.
+
+5.0 The Case for Nvidia
+
+Why the moat may hold
+
+There are strong counter-arguments. First, scope: prompt processing is one part of inference, and
+training large models at scale involves networking, memory management, compilers and reliability
+work beyond kernels. Second, ecosystem: Nvidia’s advantage includes its NVLink networking, system
+design, software libraries and supply relationships, not just CUDA kernels. Third, scale: Nvidia’s datacentre revenue is roughly ten times AMD’s. Fourth, only the most capable AI labs have models like
+Mythos; most enterprises still rely on CUDA-based tools. Fifth, capacity: Citi argues advanced foundry
+capacity is the bottleneck whichever chip wins, which limits how fast any competitor can scale.
+
+6.0 Implications Across the Chain
+
+more than
+kernels
+
+Who wins if compute becomes fungible
+
+Exhibit B. Possible winners and losers if switching costs fall
+
+Group
+
+Possible effect
+
+Why
+
+AI labs and hyperscalers
+
+more bargaining power
+
+can multi-source chips
+
+AMD
+
+share gains possible
+
+price-performance matters more
+
+Custom chips (TPU, Trainium)
+
+stronger case
+
+software barrier lower
+
+Nvidia
+
+pricing pressure over time
+
+weaker lock-in; still scale leader
+
+TSMC
+
+largely neutral to positive
+
+makes most of the chips either way
+
+Memory makers
+
+neutral to positive
+
+demand tied to total compute
+
+Andra Markets assessment; illustrative, not a recommendation.
+
+6.5 What It Means for the AI Trade
+
+Margins, pricing and the market
+
+For investors, the issue is less about who sells the most chips next quarter than about margins over the
+next few years. Nvidia’s gross margins above 70% reflect pricing power that rests partly on switching
+costs; if large buyers can credibly threaten to move workloads, that pricing power may erode even if
+Nvidia keeps most of the volume. For AMD and custom-chip makers, lower switching costs widen the
+addressable market but also intensify price competition. For the AI labs and cloud providers, cheaper
+and more interchangeable compute would improve the economics of products that today run at thin or
+negative margins, as Anthropic’s third-quarter operating loss showed. The timing adds to the
+significance: the claim surfaced in the same week Nvidia lost its founder, and the market will read
+Nvidia’s gross-margin guidance on 17 November partly through this lens.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CUDA MOAT
+
+5 OF 7
+
+margins
+
+Exhibit E. Margin channels
+
+Company type
+
+Channel
+
+Direction if switching costs fall
+
+Nvidia
+
+pricing power, gross margin
+
+pressure over time
+
+AMD, custom chips
+
+share vs price competition
+
+more volume, thinner premium
+
+AI labs, clouds
+
+compute cost per token
+
+improves
+
+Enterprises
+
+choice of providers
+
+improves
+
+Andra Markets assessment; illustrative.
+
+7.0 What to Watch
+
+Evidence, not slides
+
+Exhibit C. Signals
+
+Signal
+
+Why
+
+Independent replications of AI-written kernels
+
+verifies the claim
+
+Anthropic’s capex and chip mix after the IPO
+
+shows real multi-sourcing
+
+Nvidia’s 17 Nov results and gross margin
+
+pricing power
+
+AMD Helios orders and deployments
+
+adoption at scale
+
+Hyperscaler commentary on custom silicon
+
+TPU and Trainium share
+
+Andra Markets selection.
+
+8.0 Investor FAQ
+
+Short answers
+
+Did Anthropic move Claude to AMD in three days? It says its model brought up one part of one
+Claude model on AMD chips in about three days. Full migration is a larger task.
+
+Q2
+
+Q1
+
+What is CUDA? Nvidia’s programming platform for its GPUs, the standard software layer for most AI
+development.
+Is Nvidia’s moat gone? Not on current evidence, but the cost of switching appears to be falling for the
+most capable labs. These answers are educational, not recommendations.
+Exhibit G. Glossary
+
+Term
+
+Meaning
+
+CUDA
+
+Nvidia’s programming platform for its GPUs
+
+Kernel
+
+a low-level routine that runs a calculation on a chip
+
+Prompt processing (prefill)
+
+the stage where a model reads the input before generating a reply
+
+MI355X
+
+AMD’s Instinct AI accelerator
+
+TPU / Trainium
+
+custom AI chips from Google and Amazon
+
+Moat
+
+a durable competitive advantage
+
+Switching cost
+
+the cost for a customer of moving to a rival
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CUDA MOAT
+
+6 OF 7
+
+Q3
+
+Exhibit H. The AI chip race this autumn
+
+Date
+
+Event
+
+20 Oct
+
+SpaceX reports AI segment overtaking Starlink
+
+4 Nov
+
+AMD guides Q4 above consensus
+
+5 Nov
+
+chip stocks fall 12% in a day (2026-92)
+
+9 Nov
+
+AMD +13% on upgrade
+
+11 Nov
+
+Anthropic roadshow: three-day AMD port claim
+
+12 Nov
+
+Nvidia’s CEO resigns (2026-115)
+
+13 Nov
+
+AMD −8.75%; Nvidia sixth weekly loss
+
+17 Nov
+
+Nvidia results
+
+Sources: Andra Markets reports; Yahoo Finance; KuCoin.
+
+reading: a company-reported claim with a narrow footnote, but a real
+shift: AI is lowering the cost of leaving CUDA, and that favours buyers
+and challengers
+Methodology and Source Notes
+Method. This report summarises Anthropic’s IPO roadshow materials as reported by Yahoo Finance, Digitimes, Cellcog, Superpower
+Daily, Lapaas Voice, Reeldrush and the Motley Fool, plus company results and earlier Andra Markets reports, as of 15 November
+2026. Claims are company-reported and not independently verified. Disclosure: this report was prepared with the assistance of Claude,
+developed by Anthropic, whose claim it analyses. Not a recommendation on any security. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Anthropic (IPO roadshow and investor presentation, as reported); Yahoo Finance; Digitimes; Cellcog; Superpower
+Daily; Lapaas Voice; Reeldrush; Motley Fool; 456X (Citi, as cited); NVIDIA and AMD results; Andra Markets 2026-91, 2026-110,
+2026-115, 2026-116 and 2026-118.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE CUDA MOAT
+
+7 OF 7

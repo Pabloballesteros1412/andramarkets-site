@@ -1,0 +1,750 @@
+Andra Markets · Global Markets Research
+US Equities · Index structure
+
+Thematic Research
+Report No. 2026-202 · Friday, 11 December 2026
+
+Strategy · S&P 500 concentration, closes of 11 December
+
+Seven Points Ahead: The Year
+the Equal-Weight S&P 500 Won
+For three years the ten largest companies carried the S&P 500. In 2026 they held it back.
+The equal-weighted index is up 10.3% and the market-cap index 3.2%, and since the 6
+October record the ten biggest stocks account for four-fifths of the fall. This report
+measures the concentration, what the AI sell-off did to index risk, the breadth underneath
+and the passive money that owns it all.
+Global Markets Research · Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The S&P 500 closed at 7,066.17 on 11 December, up 3.2% this year. The S&P
+
+6 Oct peak
+7,818.93
+
+500 Equal Weight index, which holds the same companies at the same weight, is up 10.3%, a lead of
+7.1 points and the first year since 2022 in which the average stock has beaten the index. The reversal
+came late. On 7 October the equal-weight index was four points behind; since the cap-weighted index
+peaked at 7,818.93 on 6 October it has fallen 9.6% while the equal-weight version is down 0.5%. Ten
+companies explain almost all of the difference: the ten largest on 6 October cost the index 7.7 of those
+9.6 points, Nvidia alone 4.0. Their combined weight has fallen from about 41% to 37.3%, and 309 of
+the 500 members are up this year. Concentration has not gone away; it has turned from the index’s
+engine into its main source of risk.
+Equal weight minus S&P
+500
+
++7.1 pts
+2026 to 11 Dec: +10.3%
+against +3.2%
+
+Ten largest companies
+
+S&P 500 since 6 Oct peak
+
+Members above 200-day
+
+37.3%
+
+−9.6%
+
+average
+
+of SPY on 10 Dec; about
+41% on 6 Oct
+
+ten largest: −7.7 points of
+it
+
++10.3% vs +3.2%
+
+Nvidia:
+−4.0 pts since
+6 Oct
+
+48.8%
+11 Dec; 73.4% on 13 Aug
+
+Exhibit 1. The S&P 500 and the S&P 500 Equal Weight index in 2026 (31 December 2025 = 100), with the gap
+between them
+
+S&P 500 EQUAL WEIGHT (R1) 110.3
+
+S&P 500 (R1) 103.2
+
+the top ten carry the index to October
+
+gap −4.0
+7 Oct
+
+115.0
+110.3
+110.0
+
+105.0
+
+103.2
+
+100.0
+
+then the average stock wins
+
+95.0
+
+Equal weight minus S&P 500 (pts)
+5
+
+gap +7.9
+4 Dec
+
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-11DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of ^GSPC and ^SPXEW, 31 December 2025 to 11 December 2026; price indices, dividends excluded.
+Lower panel: equal weight minus market cap, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONCENTRATION IN 2026
+
+1 OF 6
+
+1.0 The Year: From Engine to Brake
+2023-25: cap
+weight ahead
+by 6-13 pts a
+year
+
+top ten: −1.6
+the rest: +5.6
+
+Who added and who took away
+
+Between 2023 and 2025 the market-cap S&P 500 beat its equal-weighted twin by 12.6, 12.4 and 7.1
+points a year, because the largest companies rose fastest and every gain raised their weight further.
+2026 started the same way. At the end of December 2025 the ten largest companies made up about
+41% of the index on our estimate, and in the first half Micron, AMD and Broadcom joined the old
+leaders as the AI trade broadened into chips and memory. What changed is that the leaders stopped
+agreeing. Nvidia is down 31.6% this year, Alphabet 14.1%, Microsoft 9.0% and Tesla 22.4%, while
+Apple is up 24.6% and Eli Lilly 27.9%. Underneath, the index has been healthier than its headline:
+309 of the 500 members are up this year, 279 have beaten the index and the median stock has gained
+6.1%, almost twice the S&P 500’s 3.2%.
+Exhibit 2 splits the year’s return into contributions, each company’s weight at the end of 2025 times its
+price change. Nvidia has taken 2.44 points off the index on its own, more than Alphabet, Microsoft,
+Tesla and Oracle together. Apple has added 1.67 and Micron 0.91. Taken as a group, the ten largest
+companies at the start of the year have subtracted about 1.6 points, and the other 490 have added about
+5.6. For the first time in four years the S&P 500 has risen in spite of its biggest members, not because
+of them. Software, which we covered on 11 December (Andra Markets 2026-185), adds Oracle, Intuit,
+Salesforce and ServiceNow to the list of drags.
+
+309 of 500
+up in 2026
+Nvidia −2.44 pts
+Apple +1.67
+
+Exhibit 2. Contribution to the S&P 500’s price return in 2026: the seven largest drags and the seven largest lifts
+(index points)
+
+AI chips split:
+Nvidia vs Micron
+and AMD
+
+Nvidia
+Alphabet
+Microsoft
+Tesla
+Oracle
+Netflix
+Intuit
+Cisco
+Palo Alto Networks
+Amazon
+Eli Lilly
+AMD
+Micron
+Apple
+
+−2.44
+−0.84
+−0.56
+−0.49
+−0.33
+−0.23
+−0.18
++0.27
++0.36
++0.36
++0.41
++0.58
++0.91
+
+Nvidia alone: −2.44 points
+
+−3.00
+
+−2.00
+
+−1.00
+
++1.67
+
+0.00
+
++1.00
+
++2.00
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026; index shares from SPY’s holdings of 10 December 2026,
+held constant. Andra Markets arithmetic on current members; the sum (+4.0 points) differs from the index’s +3.2% because of changes in
+membership and share counts during the year.
+
+1.5 How Narrow It Got
+effective N:
+42.7 → 40.5
+→ 48.8
+
+Forty-one per cent in ten names
+
+Concentration is easiest to see in weights. State Street’s SPDR S&P 500 ETF, which holds the index in
+full, listed Apple at 8.18%, Microsoft at 5.38% and Nvidia at 4.99% on 10 December, and the ten
+largest companies, counting Alphabet’s two share classes once, at 37.3%. Holding those share counts
+constant and repricing them, the same ten weighed about 41% at the end of 2025 and again on 6
+October, close to the 41.9% of October 2025 that is the highest in our series. Nvidia alone was 8.6% of
+the index at its peak. A second measure, the effective number of stocks (one divided by the sum of
+squared weights), tells the same story: the S&P 500 behaved like a portfolio of 40.5 equal holdings on
+6 October, against 42.7 at the start of the year and 48.8 now. The fall from 40.5 to 48.8 in two months
+is the largest move in our series, and the index got there by losing value at the top, not by gaining it
+elsewhere.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONCENTRATION IN 2026
+
+2 OF 6
+
+Nvidia 8.6%
+on 6 Oct
+
+Exhibit 3. Weight of the ten largest companies in the S&P 500, 30 June 2025 to 11 December 2026 (%)
+
+41.9% peak
+29 Oct 2025
+
+Ten largest companies, share of the index
+42%
+
+40%
+
+38%
+
+38%
+
+the top falls, the index thins out
+
+36%
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: SPY holdings of 10 December 2026 (State Street Global Advisors) and Yahoo Finance daily closes; share counts held at their 10
+December level, so the series is an estimate before that date. Andra Markets arithmetic.
+
+Exhibit A. The ten largest companies in the S&P 500
+
+Company
+
+Weight, 10 Dec
+
+Weight, 31 Dec 2025 (est.)
+
+2026 to 11 Dec
+
+Since 6 Oct
+
+Apple
+
+8.18%
+
+6.79%
+
++24.6%
+
++1.5%
+
+Microsoft
+
+5.38%
+
+6.15%
+
+−9.0%
+
+−16.9%
+
+Nvidia
+
+4.99%
+
+7.72%
+
+−31.6%
+
+−46.7%
+
+Alphabet (A and C)
+
+4.72%
+
+5.70%
+
+−14.1%
+
+−22.7%
+
+Amazon
+
+4.03%
+
+3.88%
+
++9.3%
+
+−1.5%
+
+Broadcom
+
+2.52%
+
+2.82%
+
++1.4%
+
+−6.7%
+
+Meta
+
+2.35%
+
+2.49%
+
++4.1%
+
+−7.0%
+
+Eli Lilly
+
+1.80%
+
+1.47%
+
++27.9%
+
++18.8%
+
+Berkshire Hathaway
+
+1.72%
+
+1.60%
+
++11.6%
+
++10.9%
+
+Tesla
+
+1.61%
+
+2.17%
+
+−22.4%
+
+−8.3%
+
+Ten largest
+
+37.3%
+
+40.8%
+
+Sources: SPY holdings of 10 December 2026 (weights of net assets); Yahoo Finance closes. End-2025 weights are Andra Markets
+estimates at 10 December share counts. Alphabet’s weight combines GOOGL and GOOG; returns are for GOOGL.
+
+2.0 The AI Sell-Off and Index Risk
+5 Nov: −4.36%
+equal wt −2.89%
+
+realised vol
+22.8% vs 17.2%
+
+Since 6 October
+
+The concentration became a risk on the way down. From the record of 6 October to 11 December the
+S&P 500 fell 9.6%, and 7.7 points of that came from the ten companies that were largest on the day of
+the peak: Nvidia, down 46.7% since then, Alphabet, Microsoft, AMD and Micron above all. The equalweight index fell 0.5% over the same period and made its own record on 4 November, a month after
+the cap-weighted one. The worst days show the pattern. On 5 November, the session we reconstructed
+in Andra Markets 2026-92, the S&P 500 lost 4.36% and the equal-weight index 2.89%; on 20
+November the figures were 3.70% and 2.04%. Only on 10 December, the day of the Fed’s hike, did the
+average stock fall almost as far as the index, 2.76% against 2.91%, because rates hit everything at once
+(Andra Markets 2026-154).
+Volatility followed the weights. Since 1 October the S&P 500’s daily moves annualise to 22.8%,
+against 17.2% for the equal-weight index; in the first half of the year the figures were 14.3% and
+12.5%. An index fund that tracks market capitalisation now carries more risk than the average of its
+holdings, because its largest positions are the most volatile and move together. The average daily
+correlation between the ten largest stocks, 0.31 in the first half and 0.16 in the summer, when the AI
+trade split into winners and losers, has been 0.44 since October: the leaders diverged on the way up and
+fell together on the way down. The VIX, which closed 2025 at 14.95, peaked at 35.89 on 20 November
+and closed on Friday at 23.25 (Andra Markets 2026-175). The best day of the year, a 4.73% rise on 23
+November, came from the same names: concentration magnifies the rebounds as well as the falls,
+which is what a market does when ten companies decide its direction.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONCENTRATION IN 2026
+
+3 OF 6
+
+top ten:
+−7.7 of −9.6
+
+VIX 35.89
+20 Nov
+
+2.5 Breadth: A Record Made by Few
+6 Oct record:
+only 46.6%
+above 200d
+
+The 200-day average
+
+Breadth warned before the index did. The share of S&P 500 members trading above their 200-day
+average peaked at 73.4% on 13 August and had fallen to 40.4% by 30 September.
+On 6 October, the day of the record, it was 46.6%: fewer than half the members were in an uptrend
+while the index made a new high. Then the two moved in opposite directions. As the AI leaders fell,
+money rotated into health care, banks before the hike and the industrial and consumer names that had
+lagged, and breadth recovered to 66.0% on 4 November, the equal-weight index’s record. It is 48.8%
+now, after the Fed’s hike and four weeks of falling small caps (Andra Markets 2026-171). A market in
+which half the stocks are in uptrends and the largest are in downtrends is not a bear market; it is a
+change of leadership with a weak index on top.
+Exhibit 4. Share of S&P 500 members above their 200-day moving average, 20 October 2025 to 11 December 2026
+(%)
+Members above 200-day average
+80%
+
+4 Nov: 66.0%
+
+73.4% peak
+13 Aug
+
+70%
+60%
+50%
+
+half
+
+49%
+
+40%
+
+6 Oct: record on 46.6%
+
+30%
+
+Jan 2026
+
+Apr 2026
+
+Oct 2026
+
+Jul 2026
+
+Sources: Yahoo Finance daily closes of current members (SPY holdings, 10 December 2026). Andra Markets arithmetic; current members
+only, so earlier readings exclude companies that have since left the index.
+
+3.0 Equal Weight Against Cap Weight
+RSP +10.6%
+SPY +3.4%
+
+Five years in one chart
+
+The two funds investors use to choose between the methods tell the same story as the indices.
+Invesco’s equal-weight ETF (RSP) is up 10.6% in price this year and SPY 3.4%. Exhibit 5 puts 2026 in
+context. Equal weight last won in 2022, when rising rates hit the expensive leaders hardest and the
+index fell 19.4% against 13.1%. In each of the next three years it lost by between 7 and 13 points. The
+pattern is not random: equal weight wins when the largest stocks fall or rates rise, because it holds less
+of the long-duration growth companies and more of the cyclical middle of the market. Both conditions
+hold in 2026. Equal weight has costs of its own. It rebalances every quarter, selling winners and buying
+losers, it charges more and it holds more of the smaller and more indebted members that a higher Fed
+rate hurts most.
+
+2022: equal wt
+also ahead
+
+Exhibit 5. Annual price return of the S&P 500 and the S&P 500 Equal Weight index, 2022 to 2026 (%)
+S&P 500
+
+first win
+since 2022
+
+S&P 500 Equal Weight
+
+30.0
+
+24.2
+
+23.3
+
+20.0
+
+16.4
+11.6
+
+10.9
+
+10.3
+
+9.3
+
+10.0
+
+3.2
+
+0.0
+−10.0
+−13.1
+
+−20.0
+
+−19.4
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026 to date
+
+Sources: Yahoo Finance year-end closes of ^GSPC and ^SPXEW; 2026 to 11 December. Price returns, dividends excluded.
+
+3.5 Passive Money: Buyers, Not Sellers
+SPY: +$9.2bn
+in 2026
+
+SPY’s creations and redemptions
+
+Index funds are often blamed for concentration because they buy the largest companies in proportion to
+their size. The flows into the largest of them do not show a stampede either way. SPY’s shares
+outstanding, which State Street publishes daily, imply net creations of about $9.2 billion this year to 10
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONCENTRATION IN 2026
+
+4 OF 6
+
+December, after net redemptions of $10.4 billion in 2025, on assets of $742 billion. Investors bought
+the dip in November, adding $11.3 billion as the index fell, and took $10.8 billion out in the first eight
+sessions of December. Two points matter more than the totals. A cap-weighted fund never has to sell a
+falling leader: Nvidia’s weight fell from 8.6% to 5.1% without index funds having to sell, so passive
+ownership cushions a fall rather than forcing one. And SPY is also the market’s main trading vehicle,
+so its flows mix long-term savings with hedging and short-term positioning.
+
+Nov +$11.3bn
+Dec −$10.8bn
+
+Exhibit 6. Net creations and redemptions of SPY by month, 2026 ($ billion)
++14.7
+
++14.6
+
+10.0
+
+bought
+the dip
+
++11.3
+
++9.8
++6.5
++2.5
+
+0.0
+−4.8
+
+−5.2
+
+−10.0
+
+−5.3
+
+−10.8
+
+−10.8
+
+−13.3
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec*
+
+Sources: State Street Global Advisors, SPY NAV history (daily shares outstanding and NAV) to 10 December 2026; flow = change in
+shares outstanding × NAV. *December to 10 December. Andra Markets arithmetic.
+
+4.0 What Comes Next
+18 Dec: quad
+witching
+
+Rebalance, results, rates
+
+The next test is mechanical. December’s quarterly rebalance of S&P indices takes effect after the close
+on Friday 18 December, the same day as the quarterly expiry of index options and futures, so the
+session will be heavy whatever the news. For the equal-weight index the rebalance is not small:
+it resets every member to 0.2%, which this quarter means selling the quarter’s winners, such as Lilly
+and Berkshire, and buying the AI names that have fallen. In January the Fed’s meeting on 26-27
+January and the large technology companies’ fourth-quarter results will decide whether the leaders
+resume their role. Nvidia’s weight, now 5.1%, is the single number to watch: back above 7% would
+mean the old market has returned; below 5% would mean the rotation has room to run.
+
+watch: Nvidia
+weight vs 5%
+
+Exhibit B. The calendar for index concentration
+
+Date
+
+Event
+
+Why it matters
+
+18 Dec
+
+Quarterly index rebalance; options and futures expiry
+
+equal weight resets to 0.2% each
+
+21 Dec
+
+Rebalanced weights in effect at the open
+
+the first session of the new weights
+
+13 Jan 2027
+
+US CPI for December
+
+rates and the long-duration leaders
+
+26-27 Jan
+
+FOMC decision
+
+a third hike, or a pause
+
+late Jan
+
+Microsoft, Meta, Apple, Alphabet, Amazon results
+
+capex and AI revenue for 2027
+
+late Feb
+
+Nvidia fourth-quarter results
+
+the stock that cost the index 2.4 points
+
+Sources: S&P Dow Jones Indices quarterly rebalance schedule (third Friday of the quarter’s last month); Federal Reserve; BLS release
+calendar. Company dates are expected, not yet confirmed.
+
+5.0 Our Reading
+prefer equal
+weight into 2027
+
+Own the index, mind the top
+
+The S&P 500 is less concentrated than at any point in our eighteen-month series, because its largest
+members fell, and a market led by falling giants is a fragile one. We would keep an equal-weight tilt
+into 2027, because both conditions that favour it, rising rates and a split among the leaders, are still in
+place, and because it has carried a third less volatility than the cap-weighted index since October. We
+would not call the end of the large companies’ dominance: Apple, Lilly and Amazon are near their
+highs, and the ten largest still make up more than a third of the index. The risk to this view is a quick
+recovery in Nvidia and Alphabet on strong fourth-quarter results, which would close the gap as fast as
+it opened. For index investors the lesson of 2026 is that a cap-weighted fund is a concentrated bet in
+good years and bad.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONCENTRATION IN 2026
+
+5 OF 6
+
+risk: Nvidia
+rebounds
+
+reading: the top ten went from engine to brake. keep an equal-weight
+tilt into 2027; watch nvidia's weight, 5.1% now
+Methodology and Source Notes
+Method. This report uses Yahoo Finance daily closes for the S&P 500 (^GSPC), the S&P 500 Equal Weight index (^SPXEW), SPY,
+RSP, the VIX and the 500 current members, to 11 December 2026. Weights and share counts come from State Street Global Advisors’
+SPY holdings file of 10 December 2026, and fund flows from its SPY NAV history (daily shares outstanding and NAV). Weights
+before 10 December, contributions and breadth are Andra Markets estimates that hold current share counts and membership constant;
+they are not S&P Dow Jones Indices data, and the sum of contributions differs from the index’s return because of changes in
+membership and shares. Realised volatility is the annualised standard deviation of daily log returns. Index returns are price returns.
+The rebalance schedule is S&P Dow Jones Indices’ standing practice; company results dates in January and February are expected, not
+confirmed. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice. Data
+as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. State Street Global Advisors (SPY holdings and NAV history); S&P Dow Jones Indices; Yahoo Finance; Cboe
+(VIX); Federal Reserve; US Bureau of Labor Statistics; Andra Markets 2026-92, 2026-154, 2026-171, 2026-175 and 2026-185.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONCENTRATION IN 2026
+
+6 OF 6

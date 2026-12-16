@@ -1,0 +1,749 @@
+Andra Markets · Global Markets Research
+Macro · India
+
+Thematic Research
+Report No. 2026-176 · Friday, 11 December 2026
+
+Analysis · Reserve Bank of India, 4 December
+
+Tightening Into a Rally: India’s
+Half-Point Hike Meets a
+Stronger Rupee
+The Reserve Bank of India raised its repo rate by half a point to 6.00% on 4 December, its
+second increase in two meetings, after inflation broke through the 6% ceiling for the first
+time in two years. The rupee has gained 3.8% on the dollar since mid-September, foreign
+investors put a record ₹1.54 lakh crore into Indian shares in November, and the Nifty is up
+12% from its October low. This report reads the decision, the data behind it, the AI trade
+that is reshaping Indian flows and the tariff threat that is not yet priced.
+Global Markets Research · Asia Research Desk
+
+2nd hike;
++75 bp since Oct
+
+Prepared by Andra Markets
+
+Coverage summary. The Monetary Policy Committee voted 5-1 on 4 December to lift the repo rate
+to 6.00%, with the standing deposit facility at 5.75% and the marginal standing facility at 6.25%, and
+kept the stance of ‘calibrated tightening’ it adopted in October. Consumer prices rose 6.1% in October,
+food 8.9%, and the RBI raised its inflation forecast for the fiscal year to 5.3% while lifting growth to
+7.5% after a 7.9% second quarter. The market reaction has been the opposite of a tightening scare. The
+rupee has gained more on the dollar than any of the sixteen emerging currencies we follow since the
+Fed’s first hike (Andra Markets 2026-173), at 92.3 on Friday against a record low near 96.8 in October,
+and foreign investors, rotating out of AI-heavy markets such as Korea, made India the largest
+emerging-market recipient of equity money in November. India is hiking because it is growing too fast,
+and money is arriving because India is the market least tied to the AI trade.
+Repo rate
+
+CPI inflation, October
+
+Rupee since 15 Sep
+
+6.00%
+
+6.1%
+
++3.8%
+
++50 bp on 4 Dec; vote 5-1
+
+September 5.5%; band 26%
+
+92.32 per dollar, 11 Dec
+
+CPI 6.1%:
+above the band
+
+FPI Nov:
+₹1.54 lakh cr
+
+FPI equity flows,
+November
+
++₹1.54trn
+
+a monthly record (NSDL)
+
+Exhibit 1. Rupees per US dollar since January 2025, and the rupee’s change since the end of 2025 (INR; %)
+USD/INR (R1) 92.3
+
+8 Oct: 96.78
+
+record lows near
+96.8, May-Oct
+
+95.0
+92.3
+
+4 Dec hike
+
+90.0
+
+85.0
+
+Rupee vs 31 Dec 2025 (%)
+
+November: best
+month in 8 years
+
+5
+0
+−5
+
+Apr 2025
+
+Jul 2025
+
+YAHOO, NY CLOSE, 02JAN2025-11DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance hourly quotes at the New York close, 2 January 2025 to 11 December 2026 (11 December: last quote, about 20:00
+UTC). A higher line is a weaker rupee. Lower panel: rupee value against 31 December 2025, positive = stronger; Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TIGHTENING INTO A RALLY
+
+1 OF 6
+
+1.0 The Decision
+5 for 50 bp,
+Kumar for 25
+
+dollar ‘appreciated
+sharply’
+
+Half a point, and no promise of where it ends
+
+The 64th meeting of the committee ran from 2 to 4 December under Governor Sanjay Malhotra. The
+resolution is blunt about why it moved twice the October step: the ‘altered growth-inflation dynamics
+requires the MPC to act decisively to rein in inflation and anchor inflation expectations’. Five members
+voted for 50 basis points; Nagesh Kumar voted for 25. On the stance the split ran the other way, with
+Ram Singh again preferring neutral. The statement promises nothing about the next step: ‘The quantum
+and duration of the tightening cycle is unknown at this juncture and will depend on incoming data.’
+With October’s quarter point (Andra Markets 2026-173 covered that move among the emergingmarket banks), the repo rate is 75 basis points above the 5.25% it held through most of 2026 and back
+where it stood in April 2025.
+The global paragraph reads like a description of the Fed’s week. ‘The US dollar has appreciated
+sharply, supported by elevated yields and hawkish commentary by the Federal Reserve,’ the RBI
+wrote, and most advanced-economy central banks ‘remained in tightening mode’; uncertainty around
+‘trade tensions and repricing of AI stock valuations’ is named as a risk to the outlook. Five days later
+the Fed raised its range to 4.00-4.25% and pencilled in two more increases for 2027 (Andra Markets
+2026-154), which keeps the policy gap between Mumbai and Washington at about 175 basis points,
+narrow by Indian standards and a reason the RBI could not afford a smaller step.
+
+SDF 5.75%
+MSF 6.25%
+
+minutes:
+18 Dec
+
+Exhibit A. The RBI’s policy rate since 2025
+
+Meeting
+
+Decision
+
+Repo rate
+
+Vote
+
+Feb 2025
+
+cut 25 bp
+
+6.25%
+
+neutral
+
+Apr 2025
+
+cut 25 bp
+
+6.00%
+
+accommodative
+
+Jun 2025
+
+cut 50 bp
+
+5.50%
+
+neutral
+
+Dec 2025
+
+cut 25 bp
+
+5.25%
+
+neutral
+
+Feb to Aug 2026
+
+four holds
+
+5.25%
+
+neutral
+
+7 Oct 2026
+
+hike 25 bp
+
+5.50%
+
+calibrated tightening
+
+4 Dec 2026
+
+hike 50 bp
+
+6.00%
+
+3-5 Feb 2027
+
+next meeting
+
+5-1
+
+Stance
+
+calibrated tightening (5-1)
+
+Sources: Reserve Bank of India, monetary policy statements; RBI press release 2026-2027/1638 of 4 December 2026 for the votes.
+October was the first increase since February 2023.
+
+1.5 The Inflation Case
+Jan 2.75%
+→ Oct 6.09%
+
+core ex gold
+3.2 → 3.8%
+
+Food first, but no longer only food
+
+The numbers explain the size of the move. Consumer prices, on the new 2024 base, rose 6.09% from a
+year earlier in October, up from 5.54% in September and 2.75% in January, with food at 8.94%, rural
+inflation at 6.63% and onion prices more than doubled, according to the statistics ministry. A strong El
+Niño has hit farm output, and the RBI expects low reservoirs to damage the winter crop. What changed
+the committee’s tone was the spread beyond food. Core inflation rose to 4.5% from 4.3%, and to 3.8%
+from 3.2% once precious metals are excluded, and ‘more than half and about one third of the CPI
+basket’ is now rising faster than 4% and 6% respectively. ‘Inflationary pressures are becoming more
+entrenched and broad-based,’ the statement says. The RBI’s own path puts inflation at 6.3% this
+quarter and 6.1% in the next, above the band until spring, before it eases to 5.3% by the middle of
+2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TIGHTENING INTO A RALLY
+
+2 OF 6
+
+onions
++116%
+
+Exhibit 2. The repo rate and the 10-year government bond yield since January 2025 (%, monthly)
+10-year yield
+
+Repo rate
+
+7.50
+
+10y led
+the RBI
+
+7.38
+
+7.00
+6.50
+6.00
+5.50
+5.00
+Jan 2025
+
+6.00
+
+10y +111 bp from the May 2025 low
+100 bp of cuts in 2025
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Reserve Bank of India (repo rate, end of month; December after the 4 December decision); OECD via FRED
+(INDIRLTLT01STM, monthly average, to October 2026). The 10-year traded near 7.38-7.39% after the December decision (market
+reports).
+
+2.0 The Growth Case
+
+GFCF +10.4%
+exports +15.3%
+
+Why the RBI can hike without fear
+
+A central bank facing 6% inflation and a slowing economy has a dilemma; this one does not. GDP
+grew 7.9% in the July-September quarter, the statistics ministry reported on 30 November, after 7.8%
+in the first quarter of the fiscal year. Fixed investment rose 10.4%, exports 15.3% and manufacturing
+9.3%, while private consumption grew 7.1%. The weak spots are narrow: farm output rose only 2.1%,
+mining fell 5.2% and government consumption 0.9%, and the RBI notes that ‘rural economic activity
+continues to show some weakness’. The committee raised its growth forecast for the year to 7.5% and
+sees 7.2-7.3% in the first half of 2027-28. Its own sentence is the argument for the hike: ‘reining in
+inflation is the best guarantee of sustainable growth over the medium term.’
+
+GDP Q2:
+7.9%
+
+Exhibit B. What the RBI now projects, and what the data show
+
+Measure
+
+Latest
+
+RBI, Q3 FY27
+
+RBI, Q4 FY27
+
+RBI, FY27
+
+RBI, Q2 FY28
+
+CPI inflation
+
+6.1% (Oct)
+
+6.3%
+
+6.1%
+
+5.3%
+
+5.3%
+
+Core inflation
+
+4.5% (Oct)
+
+Real GDP growth
+
+7.9% (Jul-Sep)
+
+Repo rate
+
+6.00%
+
+Real repo rate
+
+−0.1%
+
+4.3%
+7.5%
+
+7.1%
+
+7.5%
+
+7.3%
+
+Sources: RBI statement of 4 December 2026 (projections; the fiscal year runs April to March); MoSPI (CPI, 12 November; GDP, 30
+November). Real repo rate: repo less October CPI, Andra Markets arithmetic.
+
+2.5 The Rupee’s Turn
+96.78 on 8 Oct
+→ 92.32
+
+From record lows to the best month in eight years
+
+For most of the year the rupee was Asia’s weak link. It closed at a record 96.83 per dollar on 20 May,
+according to press reports at the time, and spent the summer near that level; on our New York-close
+series its weakest finish was 96.78 on 8 October, the day after the first hike. Then it turned. November
+brought a gain of about 3%, the best month in eight years (Free Press Journal), and on 1 December the
+currency touched 91.56, an eight-month high (The Edge). The hike has not added to the rally so much
+as protected it: the rupee eased to about 92.96 by the close on 4 December and stood at 92.32 on
+Friday, 3.8% stronger than on 15 September. It is still 2.7% weaker than at the end of 2025, so the turn
+has recovered most, not all, of the year’s fall. Exhibit 1 shows how quickly the panel moved from a
+loss of more than 7% to one of under 3%.
+
+3.0 The Flows
+
+A record month, and where it came from
+
+Foreign portfolio investors bought a net ₹1.54 lakh crore of Indian equities in November, about $17
+billion and more than twice the previous monthly record of November 2020, according to NSDL data.
+They had sold ₹70,704 crore in September and October. Buying continued into December, with
+₹12,733 crore in the first four sessions, cutting net equity outflows for 2026 to about ₹1.26 lakh crore
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+still −2.7%
+in 2026
+
+TIGHTENING INTO A RALLY
+
+3 OF 6
+
+prior record:
+Nov 2020
+
+Sep+Oct:
+−₹70,704 cr
+
+from roughly ₹3 lakh crore a few weeks earlier. Bloomberg-compiled data made India the largest
+recipient of any emerging market, at a time when the IIF counted a fourth monthly outflow from EM
+portfolios as a whole (Andra Markets 2026-173). Bond investors have not followed: debt holdings fell
+by ₹6,055 crore in the first days of December, which is what a hiking cycle and a 7.4% yield that has
+not yet peaked tend to produce.
+Exhibit 3. Nifty 50 and Korea’s KOSPI in 2026, and the Nifty’s performance relative to the KOSPI (31 December
+2025 = 100; %)
+KOSPI (R1) 120
+
+NIFTY 50 (R1) 99
+
+S&P 500 (R1) 103
+
+the AI trade, and its unwinding
+
+Dec 1-4:
++₹12,733 cr
+KOSPI peak
++116%, 22 Jun
+
+200
+
+150
+120
+103
+99
+100
+
+0
+
+Nifty relative to KOSPI (%)
+
+relative: −57%
+in June, −18%
+now
+
+−25
+−50
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO, DAILY, 31DEC2025-11DEC2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026 (11 December: closing values). Lower panel: Nifty 50 index
+divided by KOSPI index, change since 31 December 2025; Andra Markets arithmetic.
+
+KOSPI −24%
+since 15 Sep
+
+The reason the money came is visible in Exhibit 3. Korea’s KOSPI, the purest equity play on AI
+hardware, more than doubled in the first half of 2026, then lost 24% between 15 September and Friday,
+while the Nifty, which had lagged all year, gained 12%. Reporting on the November flows attributes
+them to a global AI sell-off and to domestic earnings. India was the market that had missed the boom
+and therefore had the least to lose from its unwinding. Friday was a fair sample: after Nvidia’s 5.5%
+fall in New York on Thursday, the KOSPI closed 5.4% lower at 5,064 and the Nifty rose 0.8% to
+25,921.80, with the Sensex at 84,623.56. India has become, for now, the emerging-market hedge
+against the AI trade, which is a different thing from a growth story and can reverse as quickly.
+
+3.5 The AI Exposure
+
+TCS: AI revenue
+above $3bn
+
+11 Dec: Nifty
++0.8%
+
+IT services: the victims that recovered
+
+The one part of the Indian market that is exposed to AI is exposed on the wrong side. IT services
+companies sell the labour that coding agents promise to replace, and the Nifty IT index fell 34% from
+its 16 January high to its low on 1 July, through the February scare over AI coding tools and a second
+one in the summer. Since then it has risen 33%. TCS’s second-quarter results in October, with profit up
+15%, deal wins of $9.6 billion and AI revenue above $3 billion, persuaded investors that the large
+firms would sell the transition rather than be replaced by it, and foreign investors bought ₹13,514 crore
+of IT shares in October and ₹9,029 crore in November. On 7 December the index jumped 4.6%, its
+highest close since February. The year is still a loss: Nifty IT is down 9.7%, TCS 17.5% and Infosys
+25.5%, as Exhibit 5 shows.
+
+Nifty IT
+−34% to 1 Jul
+
+Exhibit 4. Nifty 50, Nifty IT and Nifty Bank in 2026 (31 December 2025 = 100)
+Nifty Bank
+
+Nifty 50
+
+Nifty IT
+
+110
+
+108
+
+100
+
+99
+
+90
+
+90
+
+80
+70
+60
+Jan 2026
+
+1 Jul: IT low, −34%
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026 (NSE indices).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TIGHTENING INTO A RALLY
+
+4 OF 6
+
+banks: the
+hike’s winners
+
+Exhibit 5. Change in 2026 to 11 December: Indian indices, stocks and the rupee against regional benchmarks (%)
++20.2%
+
+Korea, KOSPI
++8.3%
+
+Nifty Bank
++4.7%
+
+EM equities (EEM, $)
+
++3.2%
+
+S&P 500
+−0.7%
+
+Sensex
+
+−0.8%
+
+Nifty 50
+
+−2.7%
+
+Rupee vs dollar
+
+IT: the year’s
+losers
+
+−9.7%
+
+Nifty IT
+−17.5%
+
+TCS
+Infosys
+
+−25.5%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Source: Yahoo Finance closes, 31 December 2025 to 11 December 2026; rupee from New York-close quotes (positive = stronger rupee).
+Local-currency returns except EEM. Andra Markets arithmetic.
+
+4.0 The Trade Risk
+
+surplus with
+the US $34bn
+
+exports to US
++0.9% in FY26
+
+Up to 25% on everything, or 17% with a deal
+
+The risk the market is not pricing sits in Washington. On 25 November the US Trade Representative
+proposed Section 301 duties on fourteen economies it accuses of excess capacity, and India drew the
+highest rate on the list: up to 25% on all goods, net of the 12.5% forced-labour tariff already in force
+since July, or 17% if India concludes an Agreement on Reciprocal Trade. The notice singles out solar
+modules, where it says Indian capacity is about three times domestic demand, along with
+petrochemicals and steel. India sold $87.3 billion of goods to the United States in the year to March
+2026 and bought $52.9 billion, a surplus of $34.4 billion. Comments are due on 5 January and hearings
+begin on 25 January. The February framework that cut India’s tariff to 18% lost its legal base when the
+Supreme Court struck down the IEEPA tariffs that month (Andra Markets 2026-177 follows the
+regime). The 17% option is the incentive to sign; the 25% is the cost of not signing (Andra Markets
+2026-144 read the notice the day it appeared), and the RBI’s line on exports ‘notwithstanding
+heightened tariff uncertainty’ assumes India signs.
+India has absorbed one tariff shock this year already. After the Supreme Court’s ruling on 20 February
+the administration replaced the IEEPA duties with a 10% global tariff under Section 122, which lapsed
+on 24 July, and then with the Section 301 forced-labour duties on sixty economies, which put India at
+12.5%. Indian exports to the United States still grew 0.9% in 2025-26, and exports of goods and
+services in the national accounts rose 15.3% in the July-September quarter, helped, the RBI says, by
+free trade agreements. A 25% rate is a different order of shock, and it would fall hardest on the goods
+the notice names, which are also the ones India’s industrial policy has spent five years building. For the
+rupee the arithmetic is simple: the whole surplus with the US is worth about two months of foreign
+equity buying at November’s pace.
+Exhibit C. What comes next
+
+Date
+
+Event
+
+Why it matters
+
+14 Dec
+
+November CPI (MoSPI)
+
+a second print above 6% is the RBI’s base case
+
+18 Dec
+
+Minutes of the December MPC
+
+how many members want more
+
+5 Jan 2027
+
+USTR comment deadline
+
+India’s answer on the 17% deal
+
+10 Jan 2027
+
+US-China truce expires
+
+sets the tone for the Section 301 round
+
+Mid-January
+
+TCS, Infosys, Wipro results
+
+AI revenue versus lost work
+
+25 Jan 2027
+
+USTR hearings begin
+
+rates on India final after this
+
+1 Feb 2027
+
+Union Budget
+
+borrowing and the 10-year yield
+
+3-5 Feb 2027
+
+Next MPC meeting
+
+a third hike, or a pause at 6%
+
+Sources: RBI; MoSPI release calendar; USTR notice of 25 November 2026; company calendars (indicative); Government of India.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TIGHTENING INTO A RALLY
+
+5 OF 6
+
+USTR, 25 Nov:
+‘up to 25%’
+
+comments
+by 5 Jan
+
+Section 122:
+expired 24 Jul
+
+5.0 Our Reading
+real repo
+still ≈ 0
+
+Right to hike, lucky in the timing
+
+The RBI made the right call for the right reasons. With growth near 8%, core inflation rising and a
+third of the basket above 6%, a repo rate of 6% is barely positive in real terms, and the committee was
+correct to refuse to promise a pause. It has also been lucky. A half-point hike in a year of record rupee
+lows would normally be read as a defence of the currency; arriving in a month of record inflows, it
+reads as confidence. That luck is borrowed from the AI trade: the money that came in November came
+because India is not Korea, and a recovery in AI hardware or a 25% US tariff would test it. We expect
+one more quarter-point hike in February if November and December inflation stay above 6%, a rupee
+that holds between 91 and 94 while the US tariff question is open, and an equity market that has earned
+its rerating relative to Asia but not yet relative to its own history: the Nifty is still below where it began
+the year.
+
+reading: a correct hike that the market has rewarded for the wrong
+reason. india is the hedge against AI, not yet the winner. one more in
+february; the 25% tariff is the risk
+Methodology and Source Notes
+Method. This report is based on the Reserve Bank of India’s monetary policy statement and resolution of 4 December 2026 (press
+release 2026-2027/1638), the statistics ministry’s CPI release for October (12 November) and GDP estimate for July-September (30
+November), NSDL foreign portfolio investment data as reported by Business Standard, Moneycontrol and The Economic Times, and
+the US Trade Representative’s Section 301 notice of 25 November 2026. Market series are Yahoo Finance daily closes for equity
+indices and stocks; 11 December values are closing quotes taken after the Indian close (the KOSPI at its close). The rupee uses Yahoo
+hourly quotes at the New York close, because Yahoo’s daily currency bars are stamped a day late; the record of 96.83 on 20 May is the
+onshore close reported at the time and the 91.56 high on 1 December is intraday (The Edge). The 10-year yield is the OECD monthly
+average via FRED, which ends in October. Records for FPI flows differ by source for November 2020 (₹60,358 crore or ₹70,896
+crore); either way November 2026 is more than twice as large. The real repo rate uses the October CPI. Trade figures are India’s
+commerce ministry data for 2025-26. Calculations marked Andra Markets arithmetic use rounded published figures. Data as of 11
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Reserve Bank of India; Ministry of Statistics and Programme Implementation; NSDL; Office of the US Trade
+Representative; Ministry of Commerce and Industry; Yahoo Finance; OECD via FRED; Reuters; Bloomberg; Business Standard;
+Deccan Herald; The Economic Times; Moneycontrol; Free Press Journal; The Edge; Kotak Securities; Institute of International
+Finance; Andra Markets 2026-144, 2026-154, 2026-173 and 2026-177.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TIGHTENING INTO A RALLY
+
+6 OF 6
+
+watch: 14 Dec
+CPI, USTR

@@ -1,0 +1,998 @@
+Andra Markets · Global Markets Research
+US Equities · Cybersecurity
+
+Thematic Research
+Report No. 2026-261 · Tuesday, 15 December 2026
+
+Analysis · The security year to 14 December
+
+Cybersecurity in 2026: The
+Software AI Made Busier
+The BUG cybersecurity fund is up 74.3% this year while the IGV software fund is down
+9.2%. AI was first sold as a threat to security vendors and became their best argument.
+CrowdStrike agreed to buy Zscaler, Palo Alto kept buying, and growth now costs between 8
+and 37 times sales.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Security is the part of software that AI helped in 2026. The Global X
+10 Apr low,
+then +127.9%
+
+Cybersecurity ETF, BUG, closed on 14 December at 53.09, up 74.3% for the year, against a 9.2% fall
+for the IGV software fund and a 2.0% gain for the S&P 500. It got there the hard way: down 23.5% by
+10 April, after Anthropic’s Claude Code Security was read as a threat, then up 127.9% from that low as
+the same models were shown to find flaws faster than anyone could patch them. Palo Alto Networks is
+up 133.5%, Okta 127.0% and Fortinet 112.0%; CrowdStrike agreed on 23 November to buy Zscaler
+for $43.9 billion in shares. But the growth is not the same everywhere: the latest quarters ran from 12%
+at Okta to 39% at Cloudflare, and prices from 8 to 37 times annualised sales. AI raised the demand for
+security; it did not make every vendor a winner.
+BUG cybersecurity fund,
+2026
+
++74.3%
+53.09 on 14 Dec; IGV
+software −9.2%
+
+CrowdStrike–Zscaler
+
+Palo Alto Networks, 2026
+
+Price / sales, seven
+
+$43.9bn
+
++133.5%
+
+leaders
+
+all stock, 1.135 shares;
+spread 1.7%
+
+best of the large names;
+$430.13
+
+IGV SOFTWARE (R1) 90.8
+
+latest quarter annualised;
+$909bn in all
+
+S&P 500 (R1) 102.0
+
+10 Apr low: 76.5, then a doubling
+
+174.3
+175.0
+
+150.0
+125.0
+102.0
+100.0
+90.8
+
+gap now
++83.5 pts
+
+75.0
+
+BUG minus IGV (pts)
+50
+
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, BUG (Global X Cybersecurity ETF), IGV (iShares Expanded Tech-Software Sector ETF) and the
+S&P 500, 31 December 2025 to 14 December 2026; price returns. Lower panel: BUG minus IGV, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRWD–ZS
+$43.9bn
+
+8–37x
+
+Exhibit 1. The BUG cybersecurity fund against the IGV software fund and the S&P 500 in 2026 (31 December 2025
+= 100), with the gap between BUG and IGV in points
+BUG CYBER (R1) 174.3
+
+BUG +74.3%
+IGV −9.2%
+
+CYBERSECURITY IN 2026
+
+1 OF 6
+
+8 Dec high,
+now −9.2%
+
+1.0 The Year in the Index
+20–23 Feb:
+CRWD −16.9%
+
+Sold on AI in February, bought on it by June
+
+The year began with the fear that AI would do the security vendors’ work. On 20 February Anthropic
+released Claude Code Security, a tool that reads code for flaws; CrowdStrike fell 7.9% and Cloudflare
+8.0% that day, and on the next trading day CrowdStrike fell another 9.8% and Zscaler 10.3%. BUG
+lost 17.6% in the first quarter and reached its low on 10 April, 23.5% down on the year. The turn came
+from the same source. On 7 April Anthropic launched Project Glasswing, giving its Claude Mythos
+Preview model to a dozen launch partners, CrowdStrike and Palo Alto Networks among them, to find
+and fix flaws in critical software; CrowdStrike rose 6.2% that day. Models that find vulnerabilities
+faster create more work for the people who must defend against them, and the fund rose 52.1% in the
+second quarter, 20.9% in the third and 15.0% so far in the fourth. It reached its high on 8 December
+and is 9.2% below it.
+
+Q2
++52.1%
+
+Exhibit 2. Cybersecurity shares and funds in 2026, change to 14 December (%)
+Palo Alto Networks
+Okta
+Tenable
+Fortinet
+SentinelOne
+CrowdStrike
+Netskope
+Qualys
+BUG fund
+HACK fund
+Cloudflare
+Varonis
+CIBR fund
+Rubrik
+SailPoint
+Zscaler
+S&P 500
+Check Point
+IGV software
+
+Zscaler: the
+target lags
+
+−8.9%
+−9.2%
+
+−25.0%
+
++30.2%
++20.3%
++12.8%
++2.0%
+
+0.0%
+
++25.0%
+
++133.5%
++127.0%
++121.9%
++112.0%
++102.2%
++94.0%
++87.1%
++74.9%
++74.3%
++67.0%
++58.0%
++51.5%
++47.0%
+
++50.0%
+
++75.0%
+
++100.0%
+
++125.0%
+
+PANW, OKTA and
+FTNT doubled
+
++150.0%
+
+Source: Yahoo Finance closes of 31 December 2025 and 14 December 2026; CrowdStrike adjusted for its 4-for-1 split of 2 July 2026;
+Netskope and SailPoint listed shares. Andra Markets arithmetic.
+
+Exhibit A. The BUG fund’s largest daily moves of 2026, and what else happened that day
+
+Date
+
+BUG
+
+IGV
+
+S&P 500 Same day
+
+3 Dec
+
++11.5%
+
++1.8%
+
++0.1% US warning on encryption; PANW +14.2%, ZS +14.3%
+
+14 Sep
+
++10.7%
+
++5.0%
+
+−0.5% no single company cause found; CRWD +13.9%
+
+27 Aug
+
++10.4%
+
++7.7%
+
++0.7% CrowdStrike second-quarter results; CRWD +20.5%
+
+5 Nov
+
+−6.7%
+
+−4.4%
+
+−4.4% AI-led market sell-off; CRWD −9.9%
+
+23 Feb
+
+−5.0%
+
+−4.8%
+
+−1.0% second day after Claude Code Security; ZS −10.3%
+
+20 Feb
+
+−4.9%
+
+−1.2%
+
++0.7% Claude Code Security released; CRWD −7.9%
+
+Sources: Yahoo Finance daily closes (BUG, IGV, S&P 500, CRWD, PANW, ZS); CrowdStrike 8-K of 26 August 2026 (results after the
+close); Anthropic; Andra Markets 2026-135 and 2026-185. Andra Markets arithmetic.
+
+2.0 How AI Changes the Security Budget
+17,000 flaws
+vs 4,000
+
+More flaws, more agents, more traffic
+
+AI reaches the security budget in three ways. The first is volume: CrowdStrike’s chief executive
+George Kurtz told CNBC on 3 December that about 17,000 vulnerabilities had been found this year
+against about 4,000 last year, and that almost half of attacks are now AI-assisted. The second is new
+things to protect: every AI agent with access to company systems is an identity and an endpoint.
+Gartner expects spending on securing AI to rise from $2.8 billion in 2026 to $4.8 billion in 2027,
+within a security market of about $244 billion growing 11.6% this year. The third is the pricing model.
+Unlike the application companies that charge by the user (Andra Markets 2026-185), security vendors
+charge by endpoint, workload or traffic, so an agent that replaces a worker adds to the bill rather than
+removing a seat. CrowdStrike’s Falcon Guardian, which secures AI agents, passed $100 million of
+annual recurring revenue in its first year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CYBERSECURITY IN 2026
+
+2 OF 6
+
+securing AI:
+$2.8bn →
+$4.8bn
+
+Exhibit 3. Revenue growth in each company’s latest quarter, year on year (%)
+
++39%
+
+Palo Alto (reported)
++28%
+
+CrowdStrike
++25%
+
+Palo Alto ex-CyberArk
++22%
+
+SentinelOne
+
++20%
+
+Zscaler
+
++20%
+
+Fortinet
++12%
+
+Okta
+0%
+
+Cloudflare grows
+like an AI name
+
++39%
+
+Cloudflare
+
++5%
+
++10%
+
++15%
+
++20%
+
++25%
+
++30%
+
++35%
+
++40%
+
+Sources: company results releases (SEC EDGAR, Form 8-K exhibit 99.1), October to December 2026. Palo Alto’s reported growth
+includes CyberArk from 11 February; the figure without it subtracts the $353 million CyberArk contributed, from the 10-Q.
+
+AI company
+buys CPUs
+
+The clearest case of AI as a customer came on the last day of the period. Cloudflare announced on 14
+December a seven-year agreement worth more than $8.6 billion with a US AI company it did not
+name: $7.9 billion for CPU computing capacity and more than $750 million of cloud services, or over
+$1.2 billion a year, against $782.5 million of revenue in its latest quarter. It will spend about $2.3
+billion on equipment to deliver it.
+
+3.0 What the Latest Quarter Showed
+
+Growth held; the market graded the guide
+
+Exhibit B. The latest quarter at seven security companies, and the first-session reaction
+
+Company
+
+Quarter
+
+Revenue Growth Key measure
+
+Guidance (non-GAAP)
+
+Reaction
+
+CrowdStrike Q3, 23
+Nov
+
+$1.58bn
+
++28% ARR $6.26bn, +27%
+
+FY27 EPS $1.28
+
+−8.9%*
+
+Palo Alto
+
+Q1, 18
+Nov
+
+$3.44bn
+
++39% NGS ARR $9.73bn,
++66%
+
+FY27 sales $14.5–
+14.6bn
+
++6.4%
+
+Zscaler
+
+Q1, 23
+Nov
+
+$949m
+
++20% ARR $3.88bn, +21%
+
+withdrawn (merger)
+
++17.7%*
+
+Fortinet
+
+Q3, 28 Oct
+
+$2.08bn
+
++20% billings $2.34bn, +29%
+
+2026 EPS $3.54–3.58
+
+−20.1%
+
+Cloudflare
+
+Q3, 5 Nov
+
+$783m
+
++39% op. margin 17.5%
+
+2026 EPS $1.35
+
++9.9%
+
+Okta
+
+Q3, 1 Dec
+
+$834m
+
++12% cRPO +15%
+
+FY27 EPS $3.98–4.00
+
++2.0%
+
+SentinelOne
+
+Q3, 3 Dec
+
+$315m
+
++22% ARR $1.28bn
+
+FY27 EPS $0.34
+
++20.0%
+
+Sources: company results releases and 10-Qs (SEC EDGAR). Reaction: change in the first session after the release, Yahoo Finance closes.
+*Same session as the CrowdStrike–Zscaler announcement. Quarters are fiscal: years end in January (CrowdStrike, Okta, SentinelOne;
+FY27) or July (Palo Alto, Zscaler; FY27).
+
+PANW: +25%
+without CyberArk
+
+Exhibit B shows that the quarter was graded on the outlook more than the result. Fortinet lifted product
+sales 37%, but its firewall refresh was read as peaking and the shares fell 20.1% the next day. Palo Alto
+grew 39%, about 25% without CyberArk, which it closed on 11 February, and its next-generation
+security ARR rose 66% to $9.73 billion; the shares rose 6.4%. CrowdStrike added a record $419.2
+million of net new ARR and $474.4 million of free cash flow, but announced the Zscaler deal on the
+same day and fell 8.9%. The smaller companies were rewarded for steadiness: SentinelOne rose 20.0%
+on a 22% quarter and a $300 million buyback, Cloudflare 9.9% on 39% growth. Okta, the slowest
+grower, rose 2.0%, and has gained 127.0% on the year as investors priced it as the identity layer for AI
+agents.
+
+4.0 The Deals
+34% premium,
+84.1% / 15.9%
+
+Platforms buy the pieces they lack
+
+The year’s defining deal is CrowdStrike’s purchase of Zscaler, announced on 23 November: 1.135
+CrowdStrike shares for each Zscaler share, worth about $260.41 and a 34% premium at signing, or
+$43.9 billion in all. CrowdStrike’s holders will own 84.1% of the company, which will have more than
+$10 billion of ARR, and the deal is expected to close in the second half of CrowdStrike’s fiscal 2028. It
+joins endpoint protection to Zscaler’s network security, the step Palo Alto took on a larger scale when it
+closed its $21.1 billion purchase of CyberArk in February and then bought five more companies, the
+last of them Applied Compute for $4.5 billion in shares on 18 November. Exhibit 4 shows the market’s
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Fortinet −20.1%
+on 29 Oct
+
+CYBERSECURITY IN 2026
+
+3 OF 6
+
+spread 1.7%
+on 14 Dec
+
+verdict: Zscaler trades just 1.7% below the value of the CrowdStrike shares it will receive, so investors
+see little risk to the deal; CrowdStrike, down 8.9% on the day, is now 0.9% below its close before the
+announcement.
+Exhibit C. The largest security acquisitions announced or closed in 2026
+
+Date
+
+Buyer
+
+Target
+
+Value Terms
+
+What it adds
+
+23 Nov
+
+CrowdStrike Zscaler
+
+$43.9bn all stock, 1.135
+shares
+
+network and zero
+trust
+
+Mar (closed)
+
+Google
+
+Wiz
+
+$32.0bn cash
+
+cloud security
+
+11 Feb
+(closed)
+
+Palo Alto
+
+CyberArk
+
+$21.1bn $45 + 2.2005 shares
+
+identity
+
+(closed 2026)
+
+ServiceNow
+
+Armis
+
+$7.75bn cash
+
+device security
+
+18 Nov
+
+Palo Alto
+
+Applied Compute
+
+$4.5bn stock
+
+AI agents
+
+Jan
+
+Palo Alto
+
+Chronosphere
+
+$3.0bn cash and stock
+
+observability
+
+2026
+
+Palo Alto
+
+Console;
+Embrace
+
+$393m; cash
+$292m
+
+AI security tools
+
+Sources: CrowdStrike and Zscaler release and 8-K (23 November 2026); Palo Alto Networks 10-K and 10-Q (CyberArk consideration,
+Chronosphere, Applied Compute, Console, Embrace). Google–Wiz and ServiceNow–Armis from press reports, not checked against filings.
+
+Exhibit 4. Zscaler’s share price and the value of 1.135 CrowdStrike shares since 1 September ($), with the gap
+between them (%)
+1.135 × CRWD, $ (R1) 258
+
+ZSCALER, $ (R1) 254
+
+23 Nov: gap
+33.7% → 3.5%
+
+300
+275
+258
+254
+250
+
+225
+200
+175
+
+Gap, % of ZS price
+40
+20
+0
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+YAHOO FINANCE, DAILY, 01SEP2026-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of ZS and CRWD, 1 September to 14 December 2026; exchange ratio from the merger release of 23
+November. Lower panel: 1.135 × CRWD divided by ZS, minus one; before 23 November the ratio is shown for reference only. Andra
+Markets arithmetic.
+
+5.0 Growth Against Valuation
+$909bn for
+seven names
+
+Paying 37x for 28%, 8x for 22%
+
+The rally has left the sector expensive and unevenly so. At Monday’s closes the seven companies in
+Exhibit B are worth $909 billion together. On their latest quarter’s revenue multiplied by four,
+CrowdStrike trades at 37.0 times sales and Cloudflare at 35.7 times, Palo Alto at 25.7, Fortinet at 14.9,
+Zscaler at 11.0 (held to CrowdStrike’s price by the deal), Okta at 10.3 and SentinelOne at 8.4. On the
+companies’ own earnings guidance the range is wider: 47 times for Fortinet, 100 for Palo Alto, 178 for
+CrowdStrike and 231 for Cloudflare. Dividing the sales multiple by revenue growth gives a rough
+price for each point of growth (Exhibit D): CrowdStrike costs 1.32 times sales per point, SentinelOne
+0.38. The market is paying for scale, platform breadth and free cash flow: CrowdStrike turned 30% of
+last quarter’s revenue into free cash flow ($474.4 million) and Zscaler 44% ($416.5 million), against
+about 10% at Cloudflare ($82.1 million), which is spending on capacity.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CYBERSECURITY IN 2026
+
+4 OF 6
+
+P/E 47x to
+231x
+
+Exhibit 5. Price / sales on the latest quarter’s revenue annualised, 14 December 2026 (times)
+
+4x spread
+top to bottom
+
+37.0x
+
+CrowdStrike
+
+35.7x
+
+Cloudflare
+25.7x
+
+Palo Alto
+14.9x
+
+Fortinet
+11.0x
+
+Zscaler
+
+10.3x
+
+Okta
+8.4x
+
+SentinelOne
+0.0x
+
+5.0x
+
+10.0x
+
+15.0x
+
+20.0x
+
+25.0x
+
+30.0x
+
+35.0x
+
+40.0x
+
+Source: Exhibit D. Andra Markets arithmetic.
+
+Exhibit D. Value, growth and multiples at the closes of 14 December 2026
+
+Company
+
+Market value
+
+2026
+
+Growth
+
+Price / sales
+
+Per point of growth
+
+P/E on guide
+
+Palo Alto
+
+$353.1bn
+
++133.5%
+
++25%†
+
+25.7x
+
+1.03
+
+100x
+
+CrowdStrike
+
+$234.3bn
+
++94.0%
+
++28%
+
+37.0x
+
+1.32
+
+178x
+
+Fortinet
+
+$123.7bn
+
++112.0%
+
++20%
+
+14.9x
+
+0.74
+
+47x
+
+Cloudflare
+
+$111.7bn
+
++58.0%
+
++39%
+
+35.7x
+
+0.91
+
+231x
+
+Zscaler
+
+$41.6bn
+
++12.8%
+
++20%
+
+11.0x
+
+0.55
+
+n.a.
+
+Okta
+
+$34.4bn
+
++127.0%
+
++12%
+
+10.3x
+
+0.86
+
+49x
+
+SentinelOne
+
+$10.5bn
+
++102.2%
+
++22%
+
+8.4x
+
+0.38
+
+89x
+
+Sources: Yahoo Finance closes of 14 December 2026; shares outstanding from each company’s latest 10-Q cover (Cloudflare Class A and
+B); revenue and non-GAAP EPS guidance (midpoints) from the releases in Exhibit B. Price / sales uses the latest quarter’s revenue × 4.
+†Palo Alto without CyberArk. Andra Markets arithmetic; not forecasts.
+
+5.5 Two Years, One Rally
+2025: BUG
+−5.1%,
+IGV +5.6%
+
+A 38% fall before the doubling
+
+Over two years the picture is less one-sided than 2026 alone suggests. BUG fell 5.1% in 2025 while
+IGV rose 5.6%, and by 10 April this year the fund was 37.7% below its July 2025 high, a fall as deep
+as any in the software crash. Exhibit 6 shows that most of this year’s gain is a recovery from that hole:
+the fund is 65.4% above its level at the end of 2024 and 41.9% above its 2025 high, against a 4.1% loss
+for IGV and an 18.8% gain for the S&P 500. Security shares were cheap in April because the market
+feared AI would replace them; they are dear now because it expects AI to feed them.
+
+−37.7% from
+Jul 2025 high
+
+Exhibit 6. The BUG cybersecurity fund and the IGV software fund since the end of 2024 (31 December 2024 = 100),
+with BUG’s fall from its running high (%)
+BUG CYBER (R1) 165
+
+IGV SOFTWARE (R1) 96
+175
+
+165
+
+150
+125
+100
+96
+75
+
+10 Apr 2026:
+−37.7%
+
+0
+
+BUG drawdown from running high (%)
+
+−20
+
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 31DEC2024-14DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of BUG and IGV, 31 December 2024 to 14 December 2026; price returns. Lower panel: BUG’s
+percentage distance from its highest close to date. Andra Markets arithmetic.
+
+6.0 Our Reading
+AI = demand,
+not substitute
+
+Demand is real; price is the question
+
+Cybersecurity’s year settled the question that sank it in February. AI did not replace the security
+vendors; it multiplied the flaws they find, the agents they protect and the traffic they carry, and the
+latest quarters show demand holding at 20% to 39% growth at most of the large names. We prefer the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CYBERSECURITY IN 2026
+
+5 OF 6
+
+platforms with free cash flow and a usage-based price to the single-product vendors, and would rather
+own Palo Alto, whose growth without CyberArk still justifies a lower multiple than CrowdStrike’s,
+than pay 37 times sales for CrowdStrike while it absorbs Zscaler. The risks are the price, after a year in
+which Palo Alto and Fortinet more than doubled, and integration: two of the sector’s largest companies
+are now digesting the largest acquisitions in their history.
+
+gap to IGV
++83.5 pts
+
+The prices say how much is assumed. BUG leads the software fund by 83.5 points, close to its widest
+of the year, and the 3 December rally, when the fund rose 11.5% in a session and every large name
+gained more than 10% on a US warning about the threat to encryption, shows how quickly news of a
+new threat is now bought. A sector priced for every new threat is exposed to a quarter in which
+budgets, not threats, set the pace.
+Exhibit E. The calendar for security shares into 2027
+
+Date
+
+Event
+
+Why it matters
+
+Q4 2026–Q3 2027
+
+Cloudflare spends ≈ $2.3bn of capex
+
+first 45% of capacity mid-2027
+
+27 Jan 2027
+
+Federal Reserve decision
+
+long-duration growth multiples
+
+Early Feb 2027
+
+Fortinet and Check Point results
+
+whether the firewall cycle has peaked
+
+Late Feb 2027
+
+Palo Alto Q2 FY27; Zscaler Q2
+
+first quarters after the deal news
+
+Early Mar 2027
+
+CrowdStrike Q4 FY27, Okta, SentinelOne
+
+the FY28 guides; the merger timetable
+
+2H FY28
+
+CrowdStrike–Zscaler closing
+
+the 1.7% spread
+
+Sources: CrowdStrike–Zscaler merger release; Cloudflare 8-K of 14 December 2026; Andra Markets 2026-154 (Federal Reserve). Results
+dates are expected from last year’s pattern, not confirmed.
+
+reading: AI turned out to be demand for security, not a substitute for
+it. own the platforms with cash flow; palo alto over crowdstrike at
+today’s prices. the risk is paying for every new threat
+Methodology and Source Notes
+Method. Prices are Yahoo Finance daily closes to Monday 14 December 2026; returns are price returns against the close of 31
+December 2025, and CrowdStrike’s history is adjusted for its 4-for-1 split of 2 July 2026. Company figures are from the results
+releases filed with the SEC (Form 8-K exhibit 99.1) by CrowdStrike (23 November), Palo Alto Networks (18 November), Zscaler (23
+November), Fortinet (28 October), Cloudflare (5 November), Okta (1 December) and SentinelOne (3 December); the CyberArk
+contribution and deal terms from Palo Alto’s 10-K and 10-Q; the merger terms from the CrowdStrike and Zscaler release of 23
+November; the Cloudflare agreement from its release and 8-K of 14 December. Market values use shares on each latest 10-Q cover.
+Project Glasswing is described from Anthropic’s announcement of 7 April. Secondary sources, not checked against primary
+documents: George Kurtz’s vulnerability and attack figures (CNBC, 3 December); Gartner’s spending forecasts (Gartner abstract and
+IT Brief); the Google–Wiz and ServiceNow–Armis values; the description of the 2 December US warning on encryption; the reasons
+given for Fortinet’s fall. Multiples are Andra Markets arithmetic and use the midpoint of non-GAAP guidance. Data as of 15
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. CrowdStrike, Palo Alto Networks, Zscaler, Fortinet, Cloudflare, Okta and SentinelOne (SEC EDGAR); Anthropic;
+Yahoo Finance; Gartner; CNBC; IT Brief; Andra Markets 2026-135, 2026-154 and 2026-185.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CYBERSECURITY IN 2026
+
+6 OF 6
+
+risks: price,
+integration

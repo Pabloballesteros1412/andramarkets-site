@@ -1,0 +1,657 @@
+A ndra M arkets · G lobal M arkets R esearch
+Rates · US Treasuries
+
+Thematic Research
+
+Report No. 2026-119 · Saturday, 14 November 2026
+
+T hematic R esearch · B ond M arket
+
+Back Above 5%: Why the 10Year Treasury Yield Is Rising
+Again and What It Means
+The 10-year Treasury yield climbed back above 5% this week, reaching 5.17% on Friday,
+after the October CPI showed a third hot month for core inflation and Fed officials
+signalled more hikes. The two-year yield had its biggest weekly jump since March 2023.
+Long-term rates are near their highest since 2007, mortgage rates are above 7% and the
+selloff is global. This report explains the drivers, from the Fed and inflation to heavy
+issuance and the AI boom, the consequences for stocks, housing and borrowers, and what
+could reverse it.
+Global Markets Research · Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The 10-year yield rose 4 basis points to 5.143% on Friday after touching
+
+5% is back
+
+5.174%, CNBC reported, a day after jumping more than 13 basis points above 5%; the two-year yield
+held near 4.86% and the 30-year rose to 5.47%. The combined jump in two-year yields on Tuesday and
+Thursday, with cash markets closed on Wednesday, was the largest since March 2023, and the rise in
+ten-year yields the steepest since April 2025, according to The Edge Markets. The move reverses a dip
+to 4.84% on 5 November and brings yields back towards the 5.35% peak of 7 October, the highest
+since 2002. The drivers are a hot October CPI, a producer price index up 6.5% on the year, Fed
+officials discussing a 50 basis point December hike, heavy government and corporate borrowing, and
+the AI investment boom. Brandywine’s Tracy Chen sees 5.5% as a possible target before consolidation.
+Higher long rates are the most important headwind for stocks that few are watching: the S&P 500 is
+near its record, but its valuation now competes with a risk-free 5%.
+
+the price
+of money
+
+10- year , 13 N ov
+
+2- year
+
+30- year
+
+M ortgage rate
+
+5.14%
+
+4.86%
+
+5.47%
+
+above 7%
+
+high 5.174%
+
+biggest weekly jump since
+Mar 2023
+
+high 5.70% in Oct
+
+7.49% on 7 Oct
+
+Exhibit 1. US 10-year Treasury yield since 1990 (%)
+US 10-year Treasury yield (%; monthly average to Sep 2026, then daily points)
+9%
+
+back to 2007 levels
+
+8%
+7%
+6%
+
+5.14%
+
+5%
+4%
+3%
+2%
+1%
+0%
+1990
+
+2000
+
+2007
+
+2020
+
+2026
+
+Sources: Federal Reserve data (monthly averages to September 2026); Forbes (7 Oct, 5.35%); Yahoo Finance via Vantage (5 Nov close
+4.84%); CNBC (13 Nov 5.143%).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BACK ABOVE 5%
+
+1 OF 7
+
+since 1990
+
+1.0 Executive Summary
+
+Eight points
+
+1. Back above 5%. The 10-year closed above 5% in September for the first time since 2007, peaked at
+5.35% on 7 October, fell to 4.84% in early November and is back at about 5.14%.
+
+2. Fed
+
+2. The Fed is the main driver this week. The hot October CPI and talk of a 50 basis point hike
+pushed the two-year yield up the most since March 2023.
+3. Supply matters too. Macquarie’s Thierry Wizman argues heavy government and corporate bond
+issuance has become a bigger driver than inflation this year; AI companies alone have issued hundreds
+of billions of dollars of bonds.
+
+4. global
+
+8. Our reading. Yields near 5% are a return to pre-2008 norms, not a crisis on their own. The risk is
+speed: fast rises in long rates have historically tested equity valuations and leveraged borrowers.
+
+2.0 The Week in the Bond Market
+
+Tue-Fri
+
+5. housing
+
+6. Stocks have not cracked yet. The S&P 500 is 3.3% below its record despite the yield rise;
+DoubleLine’s Jeffrey Gundlach warned in October that stocks are deteriorating beneath the surface.
+7. A direct hit to the AI trade. Higher long rates raise discount rates on long-duration growth stocks
+and borrowing costs for AI builders such as CoreWeave, whose debt now stands at $47 billion.
+
+8. reading
+
+3. supply
+
+4. It is global. Japan’s 10-year yield reached 3.11%, a three-decade high, British gilt yields are the
+highest since 2008 and France’s 10-year approached 5%.
+5. Borrowers feel it. The 30-year mortgage rate rose above 7% in September and to 7.49% in October;
+auto and credit-card rates follow.
+
+6. stocks
+
+1. level
+
+From CPI to PPI
+
+On Tuesday the October CPI rose 0.4% with core at 0.3% for a third month, and the two-year yield
+jumped 14 to 17 basis points (Andra Markets 2026-111). Markets were closed on Wednesday for
+Veterans Day. On Thursday, as Nvidia’s chief executive resigned, the ten-year yield rose more than 13
+basis points to above 5% and the two-year more than 15 basis points. On Friday the October producer
+price index came in slightly below forecasts on the month but up 6.5% on the year; the ten-year still
+rose to 5.143%, while the two-year was little changed at 4.859%. The Edge Markets reported that
+traders recalibrated their expectations for further hikes after hawkish signals from Fed officials,
+including Governor Waller’s comment that a 50 basis point move should be considered.
+Exhibit 2. The 10-year yield in autumn 2026 (%)
+10-year yield, key points in 2026 (%)
+5.50%
+
+down to 4.84%, back above 5%
+
+5.35
+
+5.25%
+
+5.23
+5.14
+5.10
+
+4.99
+
+5.00%
+
+4.84
+
+4.75%
+
+4.50%
+Sep avg
+
+7 Oct peak
+
+5 Nov
+
+13 Nov
+
+Sources: Federal Reserve (September average); CNBC (25 Sep, 5.23%); Forbes (7 Oct, 5.35%); Vantage (5 Nov, 4.84%); Nocta (12 Nov
+~5.10%); CNBC (13 Nov, 5.143%).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BACK ABOVE 5%
+
+2 OF 7
+
+7. AI
+
+Exhibit 3. Treasury yields across the curve (%)
+13 Nov (%)
+
+30-year near 5.5%
+
+2026 high (%)
+
+6.00%
+5.00%
+
+4.86%
+
+4.86%
+
+5.14%
+
+5.35%
+
+5.47%
+
+5.70%
+
+4.00%
+3.00%
+2.00%
+1.00%
+0.00%
+
+2-year
+
+10-year
+
+30-year
+
+Sources: CNBC (13 Nov); Forbes and CNN (2026 highs: 10-year 5.35%, 30-year 5.70%; 2-year high approximated by current level).
+
+Exhibit 4. Weekly moves in Treasury yields , 9-13 November (basis points , approximate )
+Weekly move, 9-13 Nov (bp)
++35bp
++30bp
+
+biggest 2-year jump since Mar 2023
+
++29bp
+
++25bp
++20bp
++15bp
+
++13bp
+
++10bp
++5bp
++0bp
+
+2-year (Tue+Thu)
+
+10-year (Thu)
+
+Sources: CNT Trading and Bitcoin Foundation (2-year +14-17bp Tue); CNBC (2-year +15bp, 10-year +13bp Thu); combined
+approximate.
+
+3.0 Why Yields Are Rising
+
+Four drivers
+
+Four forces explain the rise. First, monetary policy: the Fed raised rates in September, kept a hiking
+bias in October and markets now expect another increase in December, possibly by 50 basis points;
+models used by the University of Hawaii’s UHERO attribute most of this year’s rise in long yields to
+higher expected short-term rates. Second, inflation: CPI is running near 4% and producer prices at
+6.5%, driven initially by energy and now broadening. Third, supply: the government is running large
+deficits, and corporate borrowing has surged, including about $419 billion of AI-related bonds this year
+(Andra Markets 2026-81); Macquarie’s Wizman says issuance has become a bigger driver than
+inflation. Fourth, the term premium, the extra return investors demand to hold long-dated bonds, which
+rose earlier in the year as fiscal and inflation uncertainty grew. The AI boom feeds all four: it adds
+demand, inflation pressure, bond supply and uncertainty.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BACK ABOVE 5%
+
+3 OF 7
+
+four forces
+
+Exhibit 5. Decomposing the 10-year yield (illustrative )
+What drives the 10-year (illustrative share of 2026 rise, %)
+~80%
+
+illustrative
+
+~60%
+
+~60%
+
+~40%
+
+~25%
+~20%
+
+~15%
+
+~0%
+
+Expected short rates (models)
+
+Term premium
+
+Inflation compensation (10y breakeven)
+
+Source: Andra Markets illustration based on UHERO’s finding that expected short-term rates explain most of the 2026 rise; shares are
+illustrative, not estimates.
+
+Exhibit 6. Competing supply : AI-related corporate bonds in 2026 ($ billion )
+Supply competing for investors
+$500B
+
+$419B
+$400B
+$300B
+$200B
+$100B
+
+record deficits
+
+rd deficits
+
+Treasuries
+
+AI-related bonds (2026)
+
+Sources: Andra Markets 2026-81 (AI-related bonds ~$419B); Treasury deficits shown qualitatively.
+
+4.0 A Global Selloff
+
+JGB 3.11%
+
+Japan, Britain, France
+
+US yields are not rising alone. Forbes noted in October that Japan’s 10-year yield had risen to 3.11%,
+its highest in three decades as the Bank of Japan raises rates (Andra Markets 2026-82), British gilt
+yields were the highest since 2008 and France’s 10-year was approaching 5%. Brandywine’s Tracy
+Chen told The Edge Markets that the selloff in developed-market sovereign bonds is far from over. A
+global rise in yields matters because it reduces the pool of foreign buyers for Treasuries: when
+Japanese investors can earn 3% at home, they have less reason to buy US bonds.
+Exhibit 7. Ten -year government bond yields (%)
+
+a global selloff
+
+Yield (%)
+6.00%
+
+5.14%
+
+4.90%
+
+5.00%
+4.00%
+
+3.11%
+3.00%
+2.00%
+1.00%
+0.00%
+
+US 10-year
+
+Japan 10-year (Oct)
+
+France 10-year (Oct)
+
+Sources: CNBC (US, 13 Nov); Forbes (Japan 3.11% and France approaching 5%, October 2026).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BACK ABOVE 5%
+
+4 OF 7
+
+5.0 Who Feels It
+
+Housing, borrowers and companies
+
+Mortgage rates follow the 10-year yield. The average 30-year fixed rate rose above 7% in September
+for the first time since early 2025 and to 7.49% by 7 October, according to Forbes; Morningstar’s
+Dominic Pappalardo notes that mortgages, auto loans and other consumer borrowing move almost in
+lockstep with Treasury yields. Highly indebted companies face higher refinancing costs, and the AI
+build-out, which depends heavily on borrowed money, is exposed: CoreWeave expects interest expense
+above $1 billion in the fourth quarter (Andra Markets 2026-113). For savers and bond buyers, by
+contrast, a 10-year yield above 5% offers the highest income since before the financial crisis.
+
+7%+
+
+Exhibit 8. 30-year fixed mortgage rate (%)
+
+above 7% again
+
+30-year fixed mortgage rate (%)
+8.00%
+7.00%
+
+7.00%
+
+7.00%
+
+Early 2025
+
+Sep 2026
+
+7.49%
+
+6.00%
+5.00%
+4.00%
+3.00%
+2.00%
+1.00%
+0.00%
+
+7 Oct 2026
+
+Sources: UHERO and Quartz (above 7% in September, first since early 2025); Forbes (7.49% on 7 October). Early 2025 level
+approximate.
+
+6.0 Stocks vs Bonds
+
+valuation
+squeeze
+
+The 5% hurdle
+
+Equities have so far shrugged off the move: the S&P 500 rose 2.5% this week and ended only 3.3%
+below its record, with all 11 sectors higher. But higher risk-free yields raise the hurdle for equities,
+especially for richly valued growth stocks whose cash flows lie far in the future. Yahoo Finance noted
+last week that technology stocks had become cheaper than the S&P 500 for the first time since 2017,
+partly reflecting that pressure. DoubleLine’s Gundlach warned in October that stocks were
+deteriorating beneath the surface. History offers a mixed guide: the 10-year was above 5% in 2006-07,
+when stocks rose until the credit crisis, and in 2000, when the Fed’s hikes coincided with the end of the
+dot-com boom (Andra Markets 2026-109).
+
+6.5 The Other Side: Bonds as an Opportunity
+
+Income at a 19-year high
+
+High yields are a cost for borrowers but an opportunity for savers and bond investors, as CNBC noted
+when the 10-year first passed 5% in September. A 10-year Treasury bought at 5.14% pays that income
+annually; its price moves inversely with yields, with a sensitivity, or duration, of roughly 7.8 years. On
+our illustrative arithmetic, if yields fell by one percentage point over a year, the total return would be
+about 13%; if they rose by one point, about −2.7%; if unchanged, the 5.14% coupon. The asymmetry,
+where income cushions moderate rises in yields, is why some investors see value at these levels, while
+others, such as Brandywine’s Chen, expect yields to rise further first. For the first time since 2007,
+cash and bonds offer a real alternative to equities, which is itself one reason equity valuations face a
+higher bar.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BACK ABOVE 5%
+
+5 OF 7
+
+5% income
+
+Exhibit 8a . Illustrative one -year total return on a 10-year Treasury at 5.14% (%)
+
+income cushions small rises
+
+Illustrative 12-month total return on a 10-year Treasury bought at 5.14% (%)
++14.0%
+
++12.9%
+
++12.0%
++10.0%
+
++9.0%
+
++8.0%
++6.0%
+
++5.1%
+
++4.0%
+
++1.2%
+
++2.0%
++0.0%
+-2.0%
+
+-2.7%
+
+-4.0%
+
+Yields −100bp
+
+−50bp
+
+Unchanged
+
++50bp
+
++100bp
+
+Source: Andra Markets illustration: return ≈ yield − duration × change in yield, with duration of about 7.8. Ignores convexity and rolldown; not a forecast.
+
+7.0 What Could Reverse It
+
+Scenarios
+
+Exhibit A. Andra Markets scenarios
+
+Scenario
+
+What happens
+
+10-year range
+
+Peak and
+retreat
+
+inflation cools in November data; Fed hikes once and signals pause; oil
+stays lower
+
+4.6-5.0%
+
+Grind higher
+
+core stays at 0.3%; more hikes; heavy issuance continues
+
+5.2-5.5%
+
+Disorderly
+
+weak auctions, fiscal worries or a global selloff
+
+above 5.5%; equity
+stress
+
+Andra Markets scenarios; no probabilities assigned. Not a recommendation on any security.
+
+Exhibit B. What to watch
+
+Date
+
+Event
+
+Why it matters
+
+17-19 Nov
+
+Nvidia results; Anthropic IPO
+
+risk appetite
+
+18 Nov
+
+FOMC minutes
+
+how many officials favour more hikes
+
+Late Nov
+
+Treasury auctions (2, 5, 7-year)
+
+demand for supply
+
+4 Dec
+
+November jobs
+
+Fed
+
+9 Dec
+
+Fed decision
+
+25 or 50bp
+
+10 Dec (approx.)
+
+November CPI
+
+inflation trend
+
+Andra Markets selection.
+
+8.0 Investor FAQ
+
+Short answers
+
+Why do yields rise when the economy is strong? Investors expect the Fed to keep rates higher and
+demand more compensation for inflation and for lending long-term.
+
+Q2
+
+Q1
+
+Is 5% unusual? Not historically: the 10-year was above 5% for most of 1990-2001 and again in 200607. It is high relative to the 2010s, when yields were near record lows.
+What does it mean for my mortgage? Mortgage rates track the 10-year yield and are above 7%. This
+is general information, not financial advice.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BACK ABOVE 5%
+
+6 OF 7
+
+Q3
+
+Exhibit G. Glossary
+
+Term
+
+Meaning
+
+Yield
+
+the annual return on a bond at its current price
+
+Basis point
+
+0.01 percentage point
+
+Term premium
+
+extra return for holding long-dated bonds
+
+Breakeven inflation
+
+inflation implied by nominal vs inflation-linked bonds
+
+Curve
+
+yields across maturities
+
+reading: the 10-year is back above 5% on a hawkish Fed, hot inflation
+and heavy borrowing. the AI trade now competes with a risk-free 5%
+Methodology and Source Notes
+Method. This report uses Treasury market data and reporting from CNBC, Forbes, CNN, Quartz, UHERO, The Edge Markets (via
+Azat TV), CME Group, Morningstar and Macquarie as cited, Federal Reserve historical data and earlier Andra Markets reports, as of
+14 November 2026. Decomposition shares are illustrative. Not a recommendation on any security. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. CNBC; Forbes; CNN; Quartz; UHERO; The Edge Markets via Azat TV; CME Group; Morningstar; Macquarie;
+Brandywine; DoubleLine; Federal Reserve; Andra Markets 2026-81, 2026-82, 2026-109, 2026-111 and 2026-113.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BACK ABOVE 5%
+
+7 OF 7

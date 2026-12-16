@@ -1,0 +1,636 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+Markets · Weekly Review & Outlook
+
+Report No. 2026-204 · Sunday, 4 October 2026
+
+Weekly Review · Week 40
+
+Twenty-Nine Thousand Jobs
+Cool the Fed as Long Yields Hit
+a 24-Year High, and What We
+Expect From the Minutes
+The S&P 500 rose 0.7% on Friday to 7,722.72, within 1% of its August record, after the
+economy added only 29,000 jobs in September and traders cut the odds of an October rate
+increase from 64% to about 24%. It still lost 0.3% on a week in which ten- and thirty-year
+Treasury yields reached their highest since 2002. This report explains the week, what the
+bond market is saying, and what we expect in a quieter week led by the Fed’s September
+minutes, ISM services and the first third-quarter results.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Friday rescued a poor week. Payrolls rose by 29,000 in September against about
+Oct hike odds
+64% → 24%
+
+84,000 expected, unemployment rose to 4.2% and July and August were revised down by a combined
+60,000. Traders read it as a Fed that can wait: CME pricing for an increase at the 27–28 October
+meeting fell to about 24% from 64% a week earlier. The S&P 500 gained 0.7% to 7,722.72 and the
+Nasdaq 1.2%, led by chips, but the S&P still ended the week 0.3% lower and the Dow 1.3% lower. The
+bond market did not join the relief: the ten-year yield finished Friday up 4 basis points at 5.28%, 11
+higher on the week, after long yields touched their highest since 2002 on Thursday. For the week ahead
+our base case is a test of the record as hike bets fade, with Wednesday’s minutes and two long-bond
+auctions as the risks. Soft jobs bought the Fed time; they did not buy cheaper long-term money.
+S&P 500, Fri
+
+September payrolls
+
+10-year Treasury
+
+October hike odds
+
+7,722.72
+
++29k
+
+5.28%
+
+≈24%
+
++0.7%; −0.3% week;
+record 7,798.99
+
+≈84k expected; jobless rate
+4.2%
+
++11bp week; 30-year
+5.63%
+
+CME FedWatch; 64% a
+week earlier
+
+jobs: 29k
+vs 84k
+
+10y 5.28%,
++11bp week
+
+Exhibit 1. Friday 2 October: index and stock moves (%)
+Tesla
+Broadcom
+Oracle
+TSMC (ADR)
+AMD
+Semiconductor index
+Nvidia
+Nasdaq
+Russell 2000
+S&P 500
+Dow
+Micron
+Nike
+Seagate
+Western Digital
+
++4.65%
++3.35%
++3.06%
++2.96%
++2.95%
++2.40%
++1.34%
++1.19%
++0.94%
++0.73%
++0.49%
+
+chips led,
+storage sold
+
+−2.05%
+−3.64%
+−10.21%
+−10.22%
+
+−10.00%
+
+−7.50%
+
+−5.00%
+
+−2.50%
+
+0.00%
+
++2.50%
+
++5.00%
+
+Sources: Yahoo Finance daily closes; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TWENTY-NINE THOUSAND
+
+1 OF 5
+
+1.0 What Happened on Friday
+the day
+
+Bad news for jobs, good news for the Fed
+
+The Bureau of Labor Statistics reported at 8:30 a.m. that nonfarm payrolls rose by just 29,000 in
+September, against 84,000 in the Dow Jones consensus and about 90,000 in Reuters’ poll. The
+unemployment rate rose to 4.2% from 4.1%, average hourly earnings rose only 0.1% on the month and
+3.0% on the year, and revisions cut July to a loss of 10,000 and August to 133,000 from 162,000. The
+CME FedWatch probability of an October increase fell to about 24% from 64% a week earlier. Stocks
+rallied: the S&P 500 rose 0.73% to 7,722.72, the Nasdaq 1.19% to 27,190.86 after an intraday record,
+and the Dow 0.49%. Chips led, with the semiconductor index up 2.4% and Broadcom, AMD and
+TSMC up about 3%; Tesla gained 4.7% after third-quarter deliveries of 486,532 beat estimates.
+Western Digital and Seagate fell about 10% each, and Nike lost 3.6% after guiding to a steeper fall in
+annual revenue. Oil eased after the G7 agreed to release 100 million barrels of crude and diesel over
+four months, and the VIX fell 6.6% to 15.31.
+Exhibit 2. The S&P 500 day by day, 28 September to 2 October (% change)
+
+four soft days,
+one strong one
+
++0.73%
+
+0.75%
+0.50%
++0.19%
+
+0.25%
+0.00%
+−0.25%
+
+−0.17%
+
+−0.25%
+
+−0.50%
+−0.75%
+
+−0.77%
+
+Mon 28
+
+Tue 29
+
+Wed 30
+
+Thu 1
+
+Fri 2
+
+Sources: Yahoo Finance daily closes; Andra Markets arithmetic.
+
+2.0 The Week in Context
+
+confidence
+lowest since
+2014
+
+Rates up, chips up, everything else down
+
+For the week the S&P 500 lost 0.27%, the Dow 1.26% and the Russell 2000 0.16%, while the Nasdaq
+gained 0.45% for a third weekly rise and the semiconductor index 3.7%. The pressure came from
+bonds. On Monday the ten-year yield rose to 5.23%, its highest since 2007, and the S&P fell 0.8%
+even as Nvidia announced a large buyback. Tuesday’s data argued against an overheating economy:
+job openings fell to 7.08 million and the Conference Board’s confidence index dropped to 81.9 against
+89.2 expected, its lowest since 2014; New York Fed President John Williams said one more increase
+this year may be enough. On Wednesday second-quarter growth was revised up to 2.2% from 1.5% on
+data-centre investment while August core PCE prices rose only 0.2%, and the quarter ended with the
+S&P up 2.0% for the third quarter but the Dow at its lowest since early June. Thursday’s ISM survey
+showed manufacturers’ prices paid jumping to 77.9 from 71.1, the highest since May.
+
+−0.3%
+
+Exhibit 3. Weekly change, 28 September to 2 October (%)
++3.69%
+
+Semiconductor index
+Nikkei 225
++1.80%
+
+Technology (XLK)
++0.45%
+
+Nasdaq
+Russell 2000
+
+−0.16%
+
+S&P 500
+
+−0.27%
+−0.71%
+
+S&P 500 equal weight
+
+−1.02%
+
+Euro Stoxx 50
+
+−1.26%
+
+Dow
+Hang Seng
+Financials (XLF)
+Health care (XLV)
+
+a market of
+chips and
+everything else
+
++2.93%
+
+−2.19%
+−2.46%
+−2.65%
+
+−3.00%
+
+−2.00%
+
+−1.00%
+
+0.00%
+
++1.00%
+
++2.00%
+
++3.00%
+
++4.00%
+
+Sources: Yahoo Finance daily closes (local currency); Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TWENTY-NINE THOUSAND
+
+2 OF 5
+
+3.0 What the Cross-Asset Moves Tell Us
+a bear
+steepener
+
+The long end sets the terms
+
+The most important move of the week was at the long end. The ten-year yield rose 11 basis points to
+5.28% and the thirty-year 14 to 5.63%, while the two-year rose only 2 to 4.83% and the three-month
+bill fell, so the gap between two- and ten-year yields widened to 45 basis points from 36. On Thursday,
+after the ISM prices index, the thirty-year traded as high as 5.69% and Reuters reported ten- and thirtyyear yields at their highest since 2002. Even the weak jobs report did not hold yields down: the tenyear fell below 5.17% after the data and closed at 5.28%. A curve that steepens from the long end
+while the front end is calm is a demand for more compensation to hold duration, not a bet on more Fed
+increases. The dollar index rose 1.0% to 101.93 and the euro fell 1.1% to about $1.125. Gold futures
+lost 3.7% to $4,162.30 and silver 6.6%, a poor week for hedges against falling rates. Brent fell 2.0% to
+$102.25 after Washington offered another 40 million barrels from its reserve and the G7 its own
+release, and bitcoin was flat at about $84,500.
+Exhibit 4. Treasury yields: change over the week (basis points)
+
+the long end
+did the work
+
++14bp
+
+15bp
+
+30y 5.69%
+intraday Thu
+
++11bp
+
+10bp
+
++9bp
+
++8bp
+
+5bp
++2bp
+
+0bp
+−5bp
+
+−5bp
+
+3-month
+
+2-year
+
+5-year
+
+10-year
+
+30-year
+
+10-year real
+
+Sources: FRED (DGS3MO, DGS2, DGS5, DGS10, DGS30, DFII10), 25 September to 2 October 2026; Andra Markets arithmetic.
+
+Exhibit 5. Cross-asset moves over the week (%)
++0.95%
+
+Dollar index
+
+no shelter
+in metals
+
++0.56%
+
+Yen against the dollar
+
++0.55%
+
+Bitcoin
+−1.10%
+
+Euro against the dollar
+
+−1.41%
+
+WTI crude
+
+−1.98%
+
+Brent crude
+−3.04%
+
+Copper
+
+−3.68%
+
+Gold
+−5.04%
+
+Natural gas
+Silver
+
+−6.64%
+
+−6.00%
+
+−4.00%
+
+−2.00%
+
+0.00%
+
++2.00%
+
+Sources: Yahoo Finance (ICE dollar index, front-month futures for oil, gas and metals, spot currencies, bitcoin in dollars), 25 September
+to 2 October 2026; Andra Markets arithmetic.
+
+4.0 The Week Ahead
+
+Minutes, services and the first results
+
+The calendar is lighter. Monday brings the ISM services index for September, expected at 55.1 against
+55.4, with its prices component the part to watch after Thursday’s manufacturing jump. Tuesday has
+the August trade balance and the completion of Paramount’s takeover of Warner Bros. Discovery
+(Andra Markets 2026-22). The main event is Wednesday’s release of the minutes of the 15–16
+September meeting, at which the Fed raised its range by a quarter point to 3.75–4.00%; investors want
+to know how many officials see a second increase this year and why. The Treasury sells ten-year notes
+on Wednesday and thirty-year bonds on Thursday, a test of demand at the highest yields in a
+generation. PepsiCo reports on Thursday and Delta on Friday, the unofficial start of the third-quarter
+season, and Friday ends with the University of Michigan’s October sentiment survey and Canada’s
+jobs report.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TWENTY-NINE THOUSAND
+
+3 OF 5
+
+Wed 2 p.m.
+
+Exhibit 6. The week’s main data: previous reading against consensus
+
+services and
+sentiment hold;
+a wider deficit
+
+Previous
+
+Consensus
+
+100.0
+
+88.6
+
+95.2
+
+80.0
+55.4
+
+60.0
+
+55.1
+48.1
+
+48.1
+
+40.0
+20.0
+0.0
+
+ISM services (index)
+
+Michigan sentiment (index)
+
+Trade deficit ($bn)
+
+Sources: investingLive economic calendar of 2 October 2026 (consensus); ISM, University of Michigan and US Census Bureau (previous
+readings).
+
+Exhibit A. Calendar, 5–9 October
+
+Day
+
+Data and events
+
+Earnings
+
+Mon 5
+
+ISM services (Sep), final services PMIs
+
+—
+
+Tue 6
+
+trade balance (Aug); Paramount–Warner Bros. deal closes
+
+Constellation Brands
+
+Wed 7
+
+FOMC minutes (2 p.m.); 10-year note auction
+
+Levi Strauss
+
+Thu 8
+
+jobless claims; ECB accounts; 30-year bond auction
+
+PepsiCo (before the open)
+
+Fri 9
+
+Michigan sentiment (prelim. Oct); Canada jobs (Sep)
+
+Delta Air Lines
+
+27–28 Oct
+
+next FOMC decision
+
+—
+
+3 Nov
+
+US midterm elections
+
+—
+
+Sources: Federal Reserve; US Treasury; investingLive; CMC Markets; company announcements.
+
+5.0 What We Expect
+our view
+
+Base case and alternatives
+
+Our base case is a market that grinds toward its record of 7,798.99 set on 13 August. The jobs report
+has moved the next increase from October to December in most forecasts, and markets that stop
+fearing an imminent hike usually reward the growth stocks that suffered from it; the Nasdaq is already
+at its high. The minutes should confirm what is priced, a committee that mostly expects one more
+increase this year, and a quieter data week leaves room for that. The risk is the bond market, not the
+Fed. Two long-dated auctions at the highest yields since 2002 will show whether buyers demand still
+more, and oil remains one headline from Hormuz away from another spike. Breadth is a warning: the
+equal-weighted S&P fell 0.7% while chips rose 3.7%, so a rally led by a few names is more fragile
+than the index suggests. We would expect banks and small companies to keep lagging while long
+yields stay above 5.2%.
+Exhibit B. Andra Markets scenarios for the week
+
+Scenario
+
+What would drive it
+
+What it would look like
+
+Record test (base
+case)
+
+minutes confirm one more hike, not two; calm S&P 500 retests 7,799; 10-year 5.15–5.35%;
+auctions; ISM steady
+chips lead
+
+Yields break out
+
+hawkish minutes; weak 10- and 30-year
+auctions; oil back up
+
+10-year above 5.35%, 30-year above 5.70%;
+S&P back toward 7,600
+
+Growth scare
+
+ISM services and jobless claims confirm the
+jobs slowdown
+
+10-year below 5.15%; defensives lead; dollar
+eases
+
+Andra Markets scenarios and levels are illustrative and not forecasts; no probabilities assigned. Not a recommendation on any security.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TWENTY-NINE THOUSAND
+
+4 OF 5
+
+Exhibit C. Signposts to watch
+
+Signal
+
+Constructive
+
+Concerning
+
+10-year Treasury
+
+back below 5.20%
+
+above Thursday’s 5.35%
+
+30-year Treasury
+
+below 5.55%
+
+above 5.70%
+
+October hike odds (CME)
+
+stay below 25%
+
+back above 50%
+
+Brent crude
+
+below $100
+
+above $105
+
+Breadth
+
+equal weight keeps pace
+
+only chips rise
+
+Dollar index
+
+below 101.5
+
+above 102.5
+
+Andra Markets selection.
+
+6.0 Our Reading
+
+A pause priced, a bond market unconvinced
+
+The week split the market in two. The labour data are cooling, wages are barely rising and consumer
+confidence is at an eleven-year low, which is why traders now expect the Fed to wait until December.
+But inflation pressure is still visible in factory prices and oil, the economy grew faster in the spring
+than thought, and investors are demanding more to lend for ten and thirty years whatever the Fed does
+next. Stocks can climb in that world, as Friday showed, but the climb is narrow and depends on a
+handful of AI and chip names whose valuations are most sensitive to long rates. We expect the record
+to be tested this week; we would trust it more if the ten-year yield fell with it. This is analysis, not
+investment advice.
+
+reading: weak jobs bought the Fed time, not the bond market a lower
+yield; expect a test of the record, led by chips, with the 30-year at 5.7%
+as the ceiling
+Methodology and Source Notes
+Method. This review uses closing prices from Yahoo Finance (indices, stocks, sector funds, front-month futures, currencies and
+bitcoin) and Treasury yields from FRED, with weekly changes measured from Friday 25 September to Friday 2 October 2026.
+Economic data are as published by the Bureau of Labor Statistics (employment, job openings), the Bureau of Economic Analysis
+(GDP, PCE), ISM and the Conference Board. Market commentary, intraday levels and fed funds futures probabilities are as reported
+by the Associated Press, Reuters (via Kitco News and The Spokesman-Review), Sharecast, investingLive and Stocktwits, and were
+not independently verified. Consensus forecasts are from investingLive and CMC Markets as of 2 October. Scenarios and levels are
+illustrative. Data as of 4 October 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. Yahoo Finance; FRED; US Bureau of Labor Statistics; US Bureau of Economic Analysis; Institute for Supply
+Management; The Conference Board; Federal Reserve; CME FedWatch (as reported); Associated Press; Reuters; Sharecast;
+investingLive; CMC Markets; Stocktwits; Andra Markets 2026-22 and 2026-23.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TWENTY-NINE THOUSAND
+
+5 OF 5
+
+the verdict

@@ -1,0 +1,571 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · IPOs
+
+Thematic Research
+
+Report No. 2026-128 · Wednesday, 18 November 2026
+
+IPO U pdate · A nthropic P ricing
+
+Anthropic Prices at $83: Above
+the Range, Upsized and on Track
+for the Largest IPO Ever
+Anthropic priced its IPO at $83 a share on Wednesday evening, above its $70-78 marketed
+range, and increased the size of the offering, according to Bloomberg and CNBC. With
+institutional orders of about $400 billion and retail orders near $100 billion, the deal
+values the Claude maker at about $1.09 trillion on basic shares and roughly $1.5 trillion
+fully diluted, and, with a $26 billion strategic placement, is set to surpass SpaceX’s record.
+Trading starts on Nasdaq as ANT on Thursday. This update covers the pricing, demand,
+valuation, what it means for AI capital markets and what to watch on the first day.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Bloomberg reported that Anthropic priced at $83 and that the size of the offering
+had increased; CNBC confirmed the price. The final prospectus had not been filed at the time of
+writing, so the new share count is not yet known. On the 825 million shares originally offered, $83
+raises about $68.5 billion; the underwriters also have an option on up to 123.75 million additional
+shares, worth about $10.3 billion at this price, and seven strategic partners will buy $26 billion of nonvoting Class N stock at the IPO price. Together, even before the reported upsize, that is more than the
+roughly $86 billion SpaceX raised in June including its over-allotment, making this the largest IPO on
+record. On the 13.09 billion shares the S-1/A lists as outstanding after the offering, $83 implies a
+market value of about $1.09 trillion; on a fully diluted basis, scaling CNBC’s $1.405 trillion at $78,
+about $1.5 trillion. CNBC reported institutional demand of about $400 billion and retail demand
+approaching $100 billion. The price lands 6% above the top of the range, 10% below Morningstar’s
+$92 fair-value estimate and about 14% below the $97 at which third-party perpetual futures traded on
+Tuesday. Investors paid up for a frontier AI lab in the same week they cut AI exposure elsewhere.
+Disclosure: this report was prepared with the assistance of Claude, developed by Anthropic.
+
+priced
+
+IPO price
+
+V alue ( basic )
+
+O rders
+
+F irst trade
+
+$83
+
+~$1.09T
+
+~$500B
+
+Thu 19 Nov
+
+range $70-78
+
+~$1.5T fully diluted
+
+~$400B inst., ~$100B retail
+
+Nasdaq: ANT
+
+demand beat
+the doubts
+
+Exhibit 1. The $83 IPO price against the range and outside markers ($ per share )
+$ per share
+$100
+$80
+$60
+$40
+$20
+$0
+
+$70
+
+Range low
+
+$74
+
+Midpoint
+
+$78
+
+Range high
+
+$83
+
+IPO price
+
+$92
+
+Morningstar FV
+
+$97
+
+Perps (17 Nov)
+
+Sources: Anthropic S-1/A; Bloomberg and CNBC (final price, as reported); Motley Fool (Morningstar fair value $92); Motley Fool
+(Hyperliquid perps $96.93, 17 Nov).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC PRICES
+
+1 OF 6
+
+where $83
+sits
+
+1.0 How the Price Was Set
+
+the path
+
+From $70-78 to $83 in a week
+
+The pricing path tells the story of the roadshow. Anthropic set its $70 to $78 range on 10 November,
+after markets had marked down AI stocks and discussion of a $2 trillion valuation had faded. Within a
+day the Financial Times reported bankers weighing a price above $78; Bloomberg reported six-fold
+coverage on 12 November and close to seven-fold by 17 November; CNBC’s David Faber reported on
+Tuesday that pricing above the range was likely and, on Wednesday, that Anthropic was considering
+increasing the number of shares. On Wednesday afternoon the Wall Street Journal reported a possible
+price of about $80, Bloomberg a range of $80 to $85, and in the evening both Bloomberg and CNBC
+reported $83. Pricing at $83 rather than $85 leaves some of the demand unmet, which bankers typically
+do to support trading in the first days. The backdrop made the result notable: Yahoo Finance described
+the week as unusually turbulent, with Treasury yields surging, a widespread Microsoft Outlook outage
+hampering communications and the ouster of Nvidia’s chief executive, whose company is both an
+Anthropic investor and a supplier.
+Exhibit A. The pricing timeline
+
+Date
+
+Development
+
+Source
+
+10 Nov
+
+range set at $70-78; roadshow launched
+
+S-1/A; CNBC
+
+11 Nov
+
+bankers weigh pricing above $78
+
+Financial Times
+
+12 Nov
+
+book about six times covered
+
+Bloomberg
+
+17 Nov
+
+guidance to top or above; ~7x; books close
+
+Bloomberg; CNBC
+
+18 Nov (day)
+
+$80 to $85 considered; upsizing discussed
+
+WSJ; Bloomberg; CNBC
+
+18 Nov (evening)
+
+priced at $83; offering increased
+
+Bloomberg; CNBC
+
+19 Nov
+
+first trade on Nasdaq as ANT
+
+Anthropic
+
+Sources as listed.
+
+2.0 The Size of the Deal
+
+A new record
+
+At $83, the original 825 million shares raise about $68.5 billion, of which about $66.5 billion goes to
+Anthropic from 801.35 million new shares and about $2.0 billion to selling shareholders. If the
+underwriters exercise their full option of 123.75 million shares, gross proceeds rise by about $10.3
+billion to roughly $78.8 billion, and the $26 billion strategic placement brings the total to about $104.8
+billion; without the option, the total is about $94.5 billion. Those figures exclude the increase in size
+Bloomberg reported, whose details were not yet public. SpaceX raised $75 billion in its base offering
+in June, or about $86 billion including the over-allotment. On any of these measures, Anthropic’s deal
+is the largest IPO ever, and it puts more permanent equity behind a single AI company than any
+transaction in history. Anthropic said it will use the proceeds for general corporate purposes, including
+compute and infrastructure, consistent with the roughly $895 billion of commitments in its filing
+(Andra Markets 2026-86).
+Exhibit 2. Capital raised : Anthropic at $83 vs Space X ($ billion )
+
+before the reported upsize
+
+Capital raised ($ billion)
+$120.0B
+
+$104.8B
+$100.0B
+$80.0B
+
+$78.8B
+$68.5B
+
+$86.2B
+$75.0B
+
+$60.0B
+$40.0B
+$20.0B
+$0.0B
+
+Anthropic base (825M ×+$83)
+full underwriters’ option
++ $26B strategic placementSpaceX base (June)
+
+SpaceX incl. option
+
+Sources: Andra Markets arithmetic from the S-1/A (825M shares; 123.75M option; $26B placement), before the reported upsize;
+Benzinga/Bloomberg and Wikipedia for SpaceX ($75B base; ~$86.2B including option).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC PRICES
+
+2 OF 6
+
+$94.5B+
+
+2.5 In Historical Context
+
+Three times the pre-2026 record
+
+Until this year the largest IPO on record was Saudi Aramco’s in December 2019, which raised about
+$25.6 billion, or about $29.4 billion after its over-allotment option was exercised; before that, Alibaba
+raised $25 billion in New York in 2014 and SoftBank’s mobile unit about $23.5 billion in Tokyo in
+2018. SpaceX tripled that record in June, and Anthropic, on Wednesday’s pricing, raises more again.
+The scale reflects two features of the AI era. First, companies are staying private far longer and raising
+unprecedented sums before listing: Anthropic had raised about $125 billion privately, including a $65
+billion Series H in May, before its IPO. Second, the capital intensity of frontier AI means that even
+record listings fund only a fraction of committed spending; at roughly $95 billion, the IPO and
+placement cover about a ninth of Anthropic’s disclosed compute and infrastructure commitments.
+Public markets are therefore becoming an extension of the private funding chain rather than an exit
+from it, which is why the trading of these mega-listings matters for the financing of the whole AI
+build-out.
+Exhibit 2a . The largest IPOs on record ($ billion raised )
+
+Anthropic 2026 (incl. placement, before upsize)
+
+$94.5B
+
+SpaceX 2026 (incl. option)
+
+$86.2B
+
+Saudi Aramco 2019 (incl. option)
+
+$29.4B
+
+Alibaba 2014
+
+$25.0B
+
+SoftBank Corp 2018
+
+$23.5B
+0
+
+20
+
+40
+
+60
+
+a new scale
+
+80
+
+100
+
+Sources: widely reported historical IPO sizes (Aramco, Alibaba, SoftBank Corp); Wikipedia/Benzinga (SpaceX); Andra Markets
+arithmetic for Anthropic at $83 (825M shares plus $26B placement, before the reported upsize and the underwriters’ option).
+
+3.0 Demand
+
+~7x
+
+About $500 billion of orders
+
+CNBC reported that institutional demand was around $400 billion and retail demand approaching $100
+billion, roughly seven times the value of the base offering at $83. Vanda Research estimated about
+$250 million of net retail buying on the first trading day, twice its forecast for SpaceX. Large IPO
+order books are inflated by investors who expect to be cut back, so coverage measures enthusiasm
+rather than committed money, but the scale is still striking given the context: in the same week, Bank
+of America’s survey showed fund managers cutting tech to a 12% net overweight from 37%, the largest
+one-month cut since 2006, and SemiAnalysis cut its 2028 AI accelerator forecast by 28% on slower
+revenue growth at frontier labs (Andra Markets 2026-126). The two can coexist: investors appear to be
+selling exposure to the AI supply chain and to software companies threatened by AI, and buying direct
+exposure to a leading model developer.
+Exhibit 3. Orders vs the base offering at $83 ($ billion )
+
+≈ 7x covered
+
+$ billion
+$400B
+
+$400B
+
+$300B
+
+$200B
+
+$100B
+
+$100B
+
+$68B
+
+$0B
+
+Institutional orders
+
+Retail orders
+
+Shares on offer at $83 (base)
+
+Sources: CNBC (institutional ~$400B, retail approaching $100B); Andra Markets arithmetic for the offering value.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC PRICES
+
+3 OF 6
+
+x3
+
+4.0 The Valuation
+
+What $83 implies
+
+At $83, the 13.09 billion shares listed as outstanding after the offering are worth about $1.09 trillion, or
+about $1.10 trillion including the full underwriters’ option; on a fully diluted basis, scaling CNBC’s
+$1.405 trillion at $78, the value is roughly $1.5 trillion, the figure Bloomberg-linked reports cited. That
+is about 13% above the $965 billion of the May Series H round and well below the $2 trillion
+discussed in October. Measured against revenue, Anthropic’s annualised run-rate was $81 billion at the
+end of October, up from $71 billion a month earlier, according to figures reported by Crypto Briefing;
+that puts the basic valuation at about 13 times run-rate revenue and the fully diluted value at about 18
+times. For comparison, Nvidia trades at roughly eight times annualised revenue with a 67% operating
+margin; Anthropic reported a small GAAP operating loss in the third quarter and about $2.5 billion of
+adjusted operating income. Morningstar’s fair value of $92 a share implies about $1.7 trillion; its bear
+case of $25 and bull case of $188 show how wide the range of reasonable outcomes is.
+Exhibit 4. Anthropic valuation milestones ($ trillion )
+
+up 13% on May, below the peak talk
+
+Anthropic valuation ($ trillion)
+$2.50T
+
+$2.00T
+
+$2.00T
+
+$1.49T
+
+$1.50T
+$1.00T
+
+$1.09T
+
+$0.96T
+
+$0.50T
+$0.00T
+
+Series H (May)
+
+IPO, basic ($83)
+
+IPO, fully diluted (approx.)
+
+Talk in October
+
+Sources: Anthropic (Series H); Andra Markets arithmetic at $83 (basic, 13.09B shares; fully diluted scaled from CNBC’s $1.405T at $78);
+press reports (October).
+
+Exhibit 5. Annualised revenue run -rate ($ billion )
+Anthropic annualised revenue run-rate ($ billion)
+$100B
+$80B
+
++$10B in a month
+$81B
+
+$71B
+
+$60B
+$40B
+$20B
+$0B
+
+Run-rate, 30 Sep
+
+Run-rate, 31 Oct
+
+Source: Crypto Briefing, citing company figures (30 September $71B; 31 October $81B).
+
+Exhibit 6. Valuation as a multiple of October run -rate revenue (x )
+Multiple of annualised revenue (x)
+25.0x
+20.0x
+15.0x
+
+18.4x
+13.4x
+
+10.0x
+5.0x
+0.0x
+
+Basic value / Oct run-rate
+
+Fully diluted / Oct run-rate
+
+Source: Andra Markets arithmetic. Illustrative.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC PRICES
+
+4 OF 6
+
+13x-18x
+run-rate
+
+5.0 Ownership and Governance
+
+Amazon,
+Google
+
+Who owns what after the IPO
+
+The IPO crystallises large paper gains for Anthropic’s strategic investors. CNBC reports that Amazon
+and Google each own stakes valued at more than $100 billion; the Motley Fool estimates Amazon’s
+economic stake at about 20% after investing about $18.6 billion since 2023, and expects Google to
+own about 13.7% after the offering and placement. The seven companies in the $26 billion placement,
+Google, Nvidia, AMD, Broadcom, Micron, Microsoft and TSMC, are also suppliers of chips, memory
+and cloud capacity, which ties Anthropic’s capital base to its supply chain. Public Class A shareholders
+will hold a small float, about 6.3% of the company according to Google Finance’s data, and a minority
+of votes: the founders retain 50.1% of voting power through a Class F share and the Long-Term
+Benefit Trust elects a majority of the board. Kiplinger highlighted that some non-founder insiders may
+sell up to 10% of their holdings from the first trading day, with further scheduled releases during the
+first year, a structure some investors criticise.
+
+6.0 The First Day
+
+What to watch on Thursday
+
+The first trade will follow Nasdaq’s opening auction, which for large IPOs can take hours: SpaceX’s
+first trade came at 11:46 a.m. New York time in June. SpaceX priced at $135, closed its first day at
+$161, up 19%, and on 12 November closed at $140.63, barely above its offer price. Several markers
+will frame Anthropic’s debut: the $83 offer, the $92 Morningstar fair value and the third-party
+perpetual futures on Hyperliquid, which traded around $96 to $97 this week and will converge to the
+listed price; PANews reported that the largest short position in those perps had grown to about $94
+million. Retail flows, the size of the opening pop and whether the stock holds above $83 in the first
+days will shape sentiment towards the whole AI-lab ecosystem, including OpenAI, whose chief
+executive Sam Altman said at the DealBook summit that it plans to go public at some point.
+Exhibit 7. The Space X precedent ($ per share )
+
++19% day one, then faded
+
+SpaceX share price ($)
+$161
+
+$160
+
+$141
+
+$135
+$120
+$80
+$40
+$0
+
+IPO price
+
+First-day close
+
+12 Nov close
+
+Sources: Wikipedia (IPO price $135; first-day close $161, +19%); MarketScreener (12 Nov close $140.63).
+
+7.0 What It Means for the AI Trade
+
+cost of
+capital
+
+Equity, not debt
+
+Beyond the headline, the significance of the deal is financial. This autumn the AI build-out has
+increasingly relied on debt, supplier guarantees and vendor financing: Nvidia disclosed $118 billion of
+guarantees, CoreWeave’s debt reached $47 billion and SemiAnalysis cut its forecasts partly because
+financing for projects without hyperscaler commitments has tightened (Andra Markets 2026-113,
+2026-125 and 2026-126). An IPO of close to $100 billion, priced above range, shows that public equity
+investors are willing to fund a leading AI lab directly at a trillion-dollar-plus valuation. That should
+lower the cost of capital for Anthropic and support confidence in its ability to meet its compute
+commitments, which in turn supports its suppliers. The open question is breadth: whether strong
+demand for the best-known lab extends to the wider ecosystem, or whether investors concentrate their
+AI exposure in a few perceived winners while continuing to sell software and second-tier
+infrastructure, as Tuesday’s software sell-off suggested.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC PRICES
+
+5 OF 6
+
+opening
+auction
+
+8.0 Our Reading
+
+A vote of confidence, with conditions
+
+Pricing at $83, above the range and with a larger offering, is the clearest evidence this month that
+investors still want direct exposure to frontier AI, even as they cut exposure to the companies that
+supply it and the software businesses it threatens. At about $1.1 trillion on basic shares and about 13
+times October run-rate revenue, the valuation is high but not extreme for a company that has added $10
+billion of run-rate revenue in a single month; on a fully diluted basis, closer to $1.5 trillion, it leaves
+less margin for disappointment. The first trading days will show how much of the demand was durable;
+the main risks remain the slowdown in net new revenue, about $895 billion of compute commitments,
+competition from OpenAI and Google, a small public float controlled by the founders, and early
+insider sales. For the AI trade more broadly, a successful listing eases one of the constraints
+SemiAnalysis identified, financing, while leaving the other, the pace of lab revenue growth, to be
+proven in Anthropic’s first quarters as a public company. This is analysis, not a recommendation to
+buy, sell or subscribe to any security.
+
+reading: priced above range and upsized on about $500B of orders. the
+largest IPO ever funds a frontier AI lab with equity; day one will test
+how durable the demand is
+Methodology and Source Notes
+Method. This update is based on reports by Bloomberg and CNBC of the pricing on 18 November 2026, Anthropic’s S-1/A filings,
+and reporting by Yahoo Finance, Seeking Alpha, FourWeekMBA, Crypto Briefing, the Motley Fool, Kiplinger, Benzinga,
+Investing.com, PANews, Google Finance and Wikipedia. The final prospectus and the upsized share count had not been published at
+the time of writing; figures marked as Andra arithmetic are based on the S-1/A share counts. Disclosure: Andra Markets prepares its
+research with the assistance of Claude, developed by Anthropic, the subject of this report; readers should weigh this potential conflict
+of interest. Not a recommendation to buy, sell or subscribe to any security. Handwritten notes and highlights are informal commentary
+by the desk. This note is analysis, not investment advice.
+Principal sources. Bloomberg; CNBC; Anthropic S-1/A; Yahoo Finance; Seeking Alpha; FourWeekMBA; Crypto Briefing; Motley
+Fool; Kiplinger; Benzinga; Investing.com; PANews; Google Finance; Wikipedia (SpaceX IPO); MarketScreener; Vanda Research (via
+CNBC); Andra Markets 2026-86, 2026-113, 2026-116, 2026-125, 2026-126 and 2026-127.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC PRICES
+
+6 OF 6
+
+the verdict

@@ -5,8 +5,9 @@
    Markets publishes. It keeps no data of its own. Every answer is read, and kept in memory for a few
    minutes, from one of two places that are already public:
 
-     the repository (raw.githubusercontent.com, branch main): the close notes, the research index,
-       Interview Prep, Break into Wall Street, its technical topics and the recruiting calendar;
+     the repository (raw.githubusercontent.com, branch main): the close notes, the research index and
+       each report's text (data/reports/text, written by tools/report_text.py), the filings the Filing
+       Analyzer has read (data/filings), Interview Prep, Break into Wall Street, its technical topics and the recruiting calendar;
      the live site (andramarkets.com): the header's search index, the calendar's rows, the JSON that
        Fed & Rates, Central banks and Recession watch carry in their pages, and each Hedge Fund Data
        screen's data.js.
@@ -63,6 +64,7 @@ async function get(ctx, url) {
   if (!r.ok) throw new ToolError("The source did not answer (" + r.status + "). Try again in a minute.");
   return r;
 }
+const repoText = (ctx, path) => cached("text:" + path, async () => (await get(ctx, REPO + "/" + path)).text());
 const repoJson = (ctx, path) => cached("repo:" + path, async () => (await get(ctx, REPO + "/" + path)).json());
 const siteText = (ctx, path) => cached("site:" + path, async () => (await get(ctx, SITE + "/" + path)).text());
 
@@ -206,13 +208,91 @@ async function listResearch(a, ctx) {
   const type = oneOf(a.type, "type", ["research", "weekly"]), tag = oneOf(a.tag, "tag", ["equities", "macro", "rates", "fx", "credit", "commodities"]);
   const from = date(a.from, "from"), to = date(a.to, "to"), limit = int(a.limit, 15, 1, 100), q = str(a.query);
   const all = ((await repoJson(ctx, "reports/index.json")).reports || [])
-    .filter((r) => (!type || r.type === type) && (!tag || (r.tags || []).includes(tag)) && (!from || r.date >= from) && (!to || r.date <= to) && (!q || has(r.title + " " + r.summary, q)))
+    .filter((r) => r.published !== false && (!type || r.type === type) && (!tag || (r.tags || []).includes(tag)) && (!from || r.date >= from) && (!to || r.date <= to) && (!q || has(r.title + " " + r.summary, q)))
     .sort((x, y) => (x.date < y.date ? 1 : -1));
   return {
     total: all.length,
-    reports: all.slice(0, limit).map((r) => ({ title: r.title, date: r.date, type: r.type === "weekly" ? "weekly market review" : "research", summary: r.summary, tags: r.tags, pages: r.pages, pdf: SITE + "/research/pdf/" + r.slug + ".pdf" })),
+    reports: all.slice(0, limit).map((r) => ({ title: r.title, date: r.date, type: r.type === "weekly" ? "weekly market review" : "research", slug: r.slug, summary: r.summary, tags: r.tags, pages: r.pages, pdf: SITE + "/research/pdf/" + r.slug + ".pdf" })),
     library: SITE + "/research/",
+    read: "get_research_report with a report's slug reads its full text.",
   };
+}
+
+const PART = 40000;   // a report or a run of pages is handed out this many characters at a time
+
+async function getResearchReport(a, ctx) {
+  const slug = str(a.slug).toLowerCase(), offset = int(a.offset, 0, 0, 5e6);
+  if (!slug) throw new ToolError("Give the report's slug, as list_research returns it.");
+  // Only reports the index lists as published are handed out, and the slug is never used as a path unless it is one of them.
+  const r = ((await repoJson(ctx, "reports/index.json")).reports || []).find((x) => x.slug === slug && x.published !== false);
+  if (!r) throw new ToolError("No report has that slug. Use list_research to find one.");
+  const pdf = SITE + "/research/pdf/" + r.slug + ".pdf";
+  let all;
+  try { all = await repoText(ctx, "reports/text/" + r.slug + ".txt"); } catch (e) {
+    if (e instanceof ToolError && e.message === "Not found.") throw new ToolError("The text of this report is not ready yet. Its summary: " + r.summary + " Its PDF: " + pdf);
+    throw e;
+  }
+  const text = all.slice(offset, offset + PART), next = offset + text.length;
+  const out = { title: r.title, date: r.date, type: r.type === "weekly" ? "weekly market review" : "research", summary: r.summary, tags: r.tags, pages: r.pages, pdf, characters: all.length, offset, text };
+  if (next < all.length) { out.next_offset = next; out.more = "There is more: call again with this slug and offset " + next + "."; }
+  return out;
+}
+
+// The Filing Analyzer's reading of SEC filings: for each one a brief, its findings with the phrase and the page they
+// come from, and the filing's own pages.
+const FORMS_NOTE = "10-K and 10-Q for companies, 13F-HR for funds, and whatever else the Analyzer has read";
+const filingsIndex = async (ctx) => ((await repoJson(ctx, "filings/index.json")).entities || []);
+const filingUrl = (t) => SITE + "/analyzer/?t=" + encodeURIComponent(t);
+
+async function listFilings(a, ctx) {
+  const kind = oneOf(a.kind, "kind", ["company", "fund"]), q = str(a.query), form = str(a.form).toUpperCase();
+  const from = date(a.from, "from"), to = date(a.to, "to"), limit = int(a.limit, 20, 1, 100);
+  const all = [];
+  for (const e of await filingsIndex(ctx)) {
+    if ((kind && (e.kind === "fund" ? "fund" : "company") !== kind) || (q && !has(e.ticker + " " + e.name, q))) continue;
+    for (const f of e.filings || []) {
+      if ((form && String(f.form).toUpperCase() !== form) || (from && f.filed < from) || (to && f.filed > to)) continue;
+      all.push({ ticker: e.ticker, name: e.name, kind: e.kind === "fund" ? "fund" : "company", form: f.form, period: f.period, filed: f.filed, accession: f.accession, findings: f.findings, url: filingUrl(e.ticker) });
+    }
+  }
+  all.sort((x, y) => (x.filed < y.filed ? 1 : x.filed > y.filed ? -1 : x.ticker < y.ticker ? -1 : 1));
+  return { total: all.length, filings: all.slice(0, limit), read: "get_filing with a ticker (and an accession, when an entity has several) reads the brief, the findings and, with pages, the filing's own text." };
+}
+
+async function getFiling(a, ctx) {
+  const t = str(a.ticker).toUpperCase(), acc = str(a.accession), pages = str(a.pages);
+  if (!t) throw new ToolError("Give a ticker, as list_filings returns it.");
+  const e = (await filingsIndex(ctx)).find((x) => String(x.ticker).toUpperCase() === t);
+  if (!e || !(e.filings || []).length) throw new ToolError("The Filing Analyzer has read no filing for " + t + ". Use list_filings to see which it has.");
+  const sorted = [...e.filings].sort((x, y) => (x.filed < y.filed ? 1 : -1)), f = acc ? sorted.find((x) => x.accession === acc) : sorted[0];
+  if (!f) throw new ToolError("No filing of " + t + " has that accession. It has: " + sorted.map((x) => x.accession + " (" + x.form + ", filed " + x.filed + ")").join(", ") + ".");
+  // The path comes from the index, never from the caller. Only what is handed out is kept in memory, not the whole file.
+  const d = await cached("filing:" + f.file, async () => {
+    const j = await (await get(ctx, REPO + "/filings/" + f.file)).json();
+    return { url: j.url, pages_total: j.pages_total, sections: j.sections || {}, brief: j.brief || [], note: j.note || null,
+      findings: (j.findings || []).map((x) => ({ value: x.value, label: x.label, category: x.category, reads: x.kind, phrase: x.phrase, section: (j.sections || {})[x.section] || x.section, page: x.page })),
+      pages: (j.pages || []).map((p) => ({ label: String(p.label ?? p.n), text: (p.blocks || []).map((b) => b.t).filter(Boolean).join("\n") })) };
+  });
+  const out = { ticker: e.ticker, name: e.name, kind: e.kind === "fund" ? "fund" : "company", form: f.form, period: f.period, filed: f.filed, accession: f.accession, url: filingUrl(e.ticker), sec: d.url, pages_total: d.pages_total || d.pages.length };
+  if (sorted.length > 1) out.other_filings = sorted.filter((x) => x !== f).map((x) => ({ form: x.form, period: x.period, filed: x.filed, accession: x.accession }));
+  if (!pages) {
+    out.brief = d.brief; out.findings = d.findings; out.sections = Object.values(d.sections);
+    if (d.note) out.note = d.note;
+    if (d.pages.length) out.read_pages = "Pass pages (for example \"12-15\") to read the filing's own text, a few pages at a time.";
+    return out;
+  }
+  const m = /^(\d{1,4})(?:\s*-\s*(\d{1,4}))?$/.exec(pages);
+  if (!m) throw new ToolError("pages is one page or a range by position, for example \"12\" or \"12-15\".");
+  const first = +m[1], lastP = Math.min(+(m[2] || m[1]), d.pages.length);
+  if (!d.pages.length) throw new ToolError("The pages of this filing are not kept. It is at the SEC: " + d.url);
+  if (first < 1 || first > d.pages.length || lastP < first) throw new ToolError("This filing has pages 1 to " + d.pages.length + ".");
+  out.pages = []; let size = 0;
+  for (let i = first; i <= lastP; i++) {
+    const p = d.pages[i - 1];
+    if (size + p.text.length > PART && out.pages.length) { out.more = "These are pages " + first + " to " + (i - 1) + ". Ask for pages " + i + "-" + lastP + " to read on."; break; }
+    out.pages.push({ page: i, label: p.label, text: p.text.slice(0, PART) }); size += p.text.length;
+  }
+  return out;
 }
 
 const REGIONS = ["US", "Euro area", "UK", "Japan", "China", "India"], KINDS = ["macro", "market", "earnings"];
@@ -670,8 +750,17 @@ export const TOOLS = [
     description: "The full text of one daily US market close note: headline, takeaways, the desk view, what to watch next, a paragraph for each asset class (equities, rates, credit, FX, commodities, volatility, digital assets, international), the session's closes, and the S&P 500's leaders and laggards. With no date, the latest note.",
     inputSchema: obj({ date: D("The session's date; leave out for the latest note") }) },
   { name: "list_research", title: "List research reports", run: listResearch,
-    description: "The Research Library: Andra Markets' research reports and weekly market reviews, newest first, each with its summary, topics and a link to its PDF. The summary is all this tool reads: the report itself is the PDF.",
+    description: "The Research Library: Andra Markets' research reports and weekly market reviews, newest first, each with its slug, summary, topics and a link to its PDF. To read a report itself, pass its slug to get_research_report.",
     inputSchema: obj({ query: S("Words in the title or summary."), type: S("research: a report on a company, deal or theme. weekly: a weekly market review.", { enum: ["research", "weekly"] }), tag: S("Only this asset class.", { enum: ["equities", "macro", "rates", "fx", "credit", "commodities"] }), from: D("Published on or after"), to: D("Published on or before"), limit: I("How many reports.", 1, 100, 15) }) },
+  { name: "get_research_report", title: "Read a research report", run: getResearchReport,
+    description: "The full text of one report or weekly review of the Research Library, read from its PDF, by the slug list_research returns. A long report comes in parts: pass the offset the answer names to read on. Charts and tables' layout are not in the text; the PDF link is.",
+    inputSchema: obj({ slug: S("The report's slug, as list_research returns it, for example \"2026-103-berkshire-q3\"."), offset: I("Where to start, in characters.", 0, 5000000, 0) }, ["slug"]) },
+  { name: "list_filings", title: "List the filings the Filing Analyzer has read", run: listFilings,
+    description: "The SEC filings Andra Markets' Filing Analyzer has read, newest first: " + FORMS_NOTE + ". Each with its company or fund, form, period, filing date and how many findings it holds.",
+    inputSchema: obj({ query: S("A ticker or words in the company's or fund's name, for example \"AAPL\" or \"Berkshire\"."), kind: S("company: a company's own reports. fund: a fund's holdings (13F).", { enum: ["company", "fund"] }), form: S("Only this form, for example 10-K, 10-Q or 13F-HR."), from: D("Filed on or after"), to: D("Filed on or before"), limit: I("How many filings.", 1, 100, 20) }) },
+  { name: "get_filing", title: "Read a filing's analysis and pages", run: getFiling,
+    description: "One SEC filing as the Filing Analyzer read it: a brief in plain words, every finding (a figure or fact, what it is, whether it reads well, badly or as a risk, the phrase it comes from, its section and page) and a link to the filing at the SEC. With pages, the filing's own text for those pages instead. With no accession, the entity's latest filing.",
+    inputSchema: obj({ ticker: S("The ticker, as list_filings returns it (funds have an id in its place)."), accession: S("The filing's accession number, when the entity has several."), pages: S("One page or a range by position to read from the filing itself, for example \"12\" or \"12-15\". Leave out for the brief and findings.") }, ["ticker"]) },
   { name: "get_calendar", title: "Economic calendar", run: getCalendar,
     description: "The market calendar for about five weeks around today: economic releases for the US, euro area, UK, Japan and China with the previous and actual figures, central bank decisions and speeches, Treasury auctions, market holidays and options expiry, and company earnings with the EPS estimate, the result and the share's move on its first session. Times are New York time. There are no consensus forecasts for economic releases.",
     inputSchema: obj({ from: D("First day"), to: D("Last day"), region: S("Only this region.", { enum: REGIONS }), kind: S("macro: releases, central banks, auctions. market: holidays, expiry, index changes. earnings: company reports (left out unless asked for by kind or by name in query).", { enum: KINDS }), importance: S("Only events of this importance.", { enum: ["High", "Medium"] }), query: S("Words in the event's title, for example \"CPI\" or a company's name."), limit: I("How many events.", 1, 200, 40) }) },
@@ -722,7 +811,7 @@ export const TOOLS = [
 const BY_NAME = Object.fromEntries(TOOLS.map((t) => [t.name, t]));
 const LISTED = TOOLS.map(({ name, title, description, inputSchema }) => ({ name, title, description, inputSchema, annotations: { title, readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } }));
 
-const INSTRUCTIONS = "Andra Markets (andramarkets.com) is a markets research platform. This server reads what it publishes: the daily US close note, the research library, the economic calendar, Fed and central bank rates, recession indicators, alternative data (positioning, insiders, prediction markets, shipping and more), and a careers guide with interview questions and a recruiting calendar. It also reads the site's company pages (about 3,000 companies), market dashboards, world markets, FX rates and crypto. Everything is read-only and dated: say the date of what you quote and link the page the tool returns. Prices are end of day, never live quotes. Nothing here is investment advice.";
+const INSTRUCTIONS = "Andra Markets (andramarkets.com) is a markets research platform. This server reads what it publishes: the daily US close note, the research library with each report's full text, the SEC filings its Filing Analyzer has read (brief, findings and the filing's pages), the economic calendar, Fed and central bank rates, recession indicators, alternative data (positioning, insiders, prediction markets, shipping and more), and a careers guide with interview questions and a recruiting calendar. It also reads the site's company pages (about 3,000 companies), market dashboards, world markets, FX rates and crypto. Everything is read-only and dated: say the date of what you quote and link the page the tool returns. Prices are end of day, never live quotes. Nothing here is investment advice.";
 
 /** Runs one tool and returns its MCP result. */
 export async function callTool(name, args, ctx) {

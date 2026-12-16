@@ -1,0 +1,787 @@
+Andra Markets · Global Markets Research
+Equities · Semiconductors and AI
+
+Thematic Research
+Report No. 2026-155 · Friday, 11 December 2026
+
+Analysis · The AI Trade, 3 to 10 December
+
+Paused for Funding: Nscale,
+Nvidia and the AI Trade’s Week
+of Doubt
+A data-centre builder for Anthropic stopped work while it looks for money, Nvidia filed its
+quarterly report late with controls found wanting, and Broadcom beat its own forecast and
+rose only 2%. The Philadelphia semiconductor index lost 12.1% in a week and Korea and
+Taiwan fell 5% in a day, twice. This report reads the week, and the debt underneath it.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Between the close of 3 December and the close of 10 December the
+4 Dec and
+10 Dec
+
+Philadelphia Semiconductor Index fell 12.1%, Nvidia 16.6%, AMD 16.9%, Ciena 20.4% and
+CoreWeave 19.6%, while the S&P 500 lost 4.9%. Two sessions did most of the damage. On 4
+December Korea’s KOSPI fell 5.01% on a report that OpenAI’s revenue growth had stalled, Nvidia
+said it could not file its quarterly report on time, and Oracle, AMD, Broadcom and Nvidia each lost
+between 7.8% and 9.4%. On 10 December Nscale confirmed a ‘managed ramp-down’ of its West
+Virginia campus for Anthropic while it arranges financing, and Nvidia fell 5.46%. Broadcom’s results,
+the best in the group, bought it a gain of 1.99%. High-yield credit funds closed at 52-week lows. The
+market has stopped asking whether AI demand is real and started asking who pays for the buildings.
+SOX index, 3-10 Dec
+
+Nvidia, 10 Dec
+
+Broadcom AI revenue,
+FQ4
+
+−12.1%
+
+−5.46%
+
+8,794.95; −40% from 22
+Jun
+
+$125.57; −48% from 6 Oct
+
+$22.3bn
++245%; stock +1.99%
+
+SOX −40%
+from June peak
+
+HYG 75.95,
+52-week low
+
+TAIEX, 7 Dec
+
+−5.07%
+38,886.28; −5.31% again
+on 11 Dec
+
+Exhibit 1. Philadelphia Semiconductor Index and Nvidia in 2026 (index; $; daily % change)
+PHLX SEMICONDUCTOR (L1) 8,795
+14,000
+
+SOX peak
+14,634.72, 22 Jun
+
+NVIDIA, $ (R1) 126
+
+first half: the run
+200
+
+12,000
+10,000
+
+8,795
+150
+
+8,000
+
+126
+
+Nvidia, daily change (%)
+20
+
+20 Nov: −14%
+23 Nov: +31%
+
+0
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Yahoo Finance, daily, 02JAN2026-10DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^SOX, NVDA), 2 January to 10 December 2026. Lower panel: Nvidia daily change, Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAUSED FOR FUNDING
+
+1 OF 6
+
+1.0 The Pause
+Monarch campus,
+West Virginia
+
+S&P 500
+−2.91%
+
+A campus for Anthropic, waiting for money
+
+The week’s defining headline came from a company most investors had not heard of a year ago.
+Nscale, the British data-centre developer, said it had begun a ‘managed ramp-down of work at the
+Monarch Compute Campus’ in West Virginia, with construction expected to pause while it addresses
+project financing, which it expects to close in the first quarter of 2027, Bloomberg reported on 9
+December. The campus is built for Anthropic, which has committed about $45bn over six years and
+can walk away if the computing capacity arrives late. Bloomberg, Quartz and Business Standard
+described the strains behind the pause: a credit backstop from Nvidia that took longer than planned, a
+listing that was put off, a hiring freeze, delayed payments to suppliers and an abandoned $1.65bn deal
+for Anyscale. None of this says that Anthropic wants less computing power; all of it says that the
+developer could not borrow fast enough to build it.
+The market read it as a warning about every project of its kind. On 10 December, a day already made
+difficult by November’s inflation report and the Fed’s new projections (Andra Markets 2026-154),
+Nvidia fell 5.46% to $125.57, AMD 6.94% to $407.45, CoreWeave 6.41% and Micron 3.97%. Ciena,
+whose optical gear connects the data halls, fell 11.61% to $233.57 after reporting profit below
+forecasts, according to the AP. The semiconductor index lost 4.69% to 8,794.95 and the S&P 500
+2.91%, with the technology sector down 4.15% in the Andra close. Broadcom, which had reported the
+night before, was the only large chip stock to rise. The pattern is the one we described in Andra
+Markets 2026-126 when the capital-spending curve began to bend: the suppliers of the build-out trade
+on the financing of their customers’ customers.
+
+financing to
+close in Q1 2027
+
+Ciena
+−11.61%
+
+Exhibit A. The week day by day: daily change (%) and closing level on 10 December
+
+Stock or index
+
+4 Dec
+
+7 Dec
+
+8 Dec
+
+9 Dec
+
+10 Dec
+
+Close, 10 Dec
+
+Nvidia
+
+−7.81
+
+−5.72
+
+−0.77
+
++2.28
+
+−5.46
+
+125.57
+
+AMD
+
+−8.01
+
+−4.98
+
+−2.27
+
++4.51
+
+−6.94
+
+407.45
+
+Broadcom
+
+−7.82
+
+−2.19
+
++0.59
+
++1.39
+
++1.99
+
+322.66
+
+Oracle
+
+−9.44
+
+−2.79
+
++2.51
+
++2.23
+
+−2.61
+
+96.76
+
+Ciena
+
+−5.25
+
+−2.74
+
+−2.46
+
++0.19
+
+−11.61
+
+233.57
+
+CoreWeave
+
+−12.23
+
+−5.65
+
+−0.80
+
++4.61
+
+−6.41
+
+43.93
+
+PHLX Semiconductor
+
+−6.40
+
+−3.96
+
+−0.65
+
++3.29
+
+−4.69
+
+8,794.95
+
+S&P 500
+
+−1.47
+
+−1.02
+
++0.48
+
++0.01
+
+−2.91
+
+7,046.57
+
+Source: Yahoo Finance daily closes, 3 to 10 December 2026; Andra Markets arithmetic. Prices in US dollars.
+
+1.5 The Week
+KOSPI −5.01%
+to 5,241.55
+
+It started in Seoul
+
+The sell-off began in Asia on Friday 4 December, when the KOSPI fell 5.01% after the Seoul
+Economic Daily reported that OpenAI’s revenue growth had stalled; Samsung Electronics and SK
+hynix each fell more than 6%. New York followed. Oracle lost 9.44%, to its lowest close in more than
+three years, AMD 8.01%, Broadcom 7.82%, Nvidia 7.81% and CoreWeave 12.23%, and the Nasdaq
+100 fell 2.59%. It was a sell-off of a theme rather than of the market: the equal-weight S&P 500 lost
+only 0.07% while the cap-weighted index fell 1.47%, and health care and staples rose, as our close
+note recorded. November’s payroll report, released the same morning, was weak (Andra Markets
+2026-156), but bonds rallied on it and the small caps barely moved, so the jobs data was not what
+drove chip stocks down. Exhibit 2 puts the whole week side by side.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAUSED FOR FUNDING
+
+2 OF 6
+
+equal-weight
+S&P −0.07%
+
+Exhibit 2. Change from the close of 3 December to the close of 10 December 2026 (%)
+Ciena
+CoreWeave
+
+−20.4%
+−19.6%
+
+AMD
+
+−16.9%
+
+Nvidia
+
+−16.6%
+−12.1%
+
+PHLX Semiconductor
+
+Broadcom fell
+least
+
+−10.1%
+
+Oracle
+
+−6.7%
+
+Micron
+Broadcom
+
+the network, the cloud, the chips
+
+−6.2%
+−4.9%
+
+S&P 500
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
+Source: Yahoo Finance daily closes; Andra Markets arithmetic.
+
+2.0 Nvidia
+
+Megaspeed,
+Taiwan shipments
+
+Late, and with weak controls
+
+Nvidia’s problems this week were of its own making and had nothing to do with demand. On 4
+December it told the Securities and Exchange Commission it would not file its quarterly report on
+time, citing material weaknesses in internal controls linked to the board’s investigation of dealings with
+Megaspeed and of the conduct of an executive, Ajay Puri, and saying it was ‘re-evaluating certain
+shipments of controlled products in Taiwan’. CNBC noted it was the company’s first late quarterly
+filing since September 2006. The 10-Q arrived on 9 December, with controls judged not effective and
+disclosures of inquiries by the SEC, the Justice Department, the Commerce Department and state
+authorities. A week earlier, on 1 December, Jensen Huang had testified behind closed doors to the
+House Foreign Affairs Committee and the Select Committee on China, and Representative Gregory
+Meeks said afterwards that Huang had conceded some Nvidia chips reached China (Andra Markets
+2026-149 and 2026-152).
+The share price has absorbed all of it. Nvidia closed at $125.57 on 10 December, 48% below its record
+of $239.24 on 6 October and 33% lower than on the first trading day of 2026, after a 14% fall on 20
+November on Reuters’ report of an SEC accounting inquiry and a 31% rebound when Huang was
+reinstated (Andra Markets 2026-136 and 2026-148), so the company that defined the AI trade is now
+among its worst performers this year. The governance questions raised in November have become filed
+facts, and the Taiwan review explains why the sell-off travelled so quickly to Taipei. An investigation
+can be priced; a company that cannot say where its products went is harder to value, and until the
+controls are fixed every export headline will hit the stock twice.
+
+2.5 Korea and Taiwan
+
+TSMC −5.3%
+to NT$2,140
+
+−48% from
+6 Oct peak
+
+Two 5% days, and a third this morning
+
+Asia’s chip markets carry the AI trade at higher leverage than New York. Taiwan’s TAIEX fell 2.57%
+on 4 December and then 5.07% on Monday 7 December, losing 2,077.18 points to close at its low of
+38,886.28, Focus Taiwan reported, on the first day of new trading rules and as Nvidia’s review of
+Taiwan shipments sank in. TSMC fell 5.3% to NT$2,140 and Hon Hai about 4%, according to Chip
+Dispatch. The week then ended as it began. On Friday 11 December, after Wall Street’s fall, the KOSPI
+lost 5.36% to 5,064.32, with SK hynix down 8.12% and Samsung 5.89%, and the TAIEX 5.31% to
+36,814.39. The KOSPI is now 44% below its June peak and the TAIEX 26% below its October high,
+though Korea is still up about 18% for the year, which shows how far the first half carried it (Andra
+Markets 2026-124).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+first late 10-Q
+since Sep 2006
+
+PAUSED FOR FUNDING
+
+3 OF 6
+
+11 Dec: KOSPI
+−5.36%, TAIEX
+−5.31%
+
+Exhibit 3. KOSPI and TAIEX in 2026 (2 January 2026 = 100)
+
+KOSPI more than
+doubled by June
+
+KOSPI
+220
+200
+
+TAIEX
+
+KOSPI −44% since June
+
+the AI run, in Seoul
+
+180
+160
+140
+125
+118
+
+120
+100
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes (^KS11, ^TWII), 2 January to 11 December 2026; Andra Markets arithmetic.
+
+3.0 Broadcom
+
+FY27 AI:
+$115bn →
+$125bn
+
+The beat that bought 2%
+
+Broadcom’s fiscal fourth quarter, reported after the close on 9 December, was everything the sector’s
+bulls had asked for. Revenue rose 97% to $35.44bn against the company’s own guidance of $34.8bn,
+and AI semiconductor revenue rose 245% to $22.3bn, above both its $21.7bn guide and the $21.3bn
+StreetAccount consensus, CNBC reported. Custom accelerators, the XPUs Broadcom designs for
+individual customers, grew 270% and made up about three-quarters of AI sales. For the current quarter
+Broadcom guided to $38.7bn of revenue and $26.0bn from AI, and it raised its outlook for fiscal 2027
+AI revenue to $125bn from $115bn. The only blemish was margin: gross margin of 73% is guided to
+about 71% as more memory goes into each system. The board added a $20bn buyback running to the
+end of 2027.
+
+AI = 63%
+of revenue
+
+Exhibit B. Broadcom, fiscal fourth quarter 2026 and outlook
+
+Measure
+
+Reported or guided
+
+Guidance or consensus
+
+Change, y/y
+
+Revenue, FQ4
+
+$35.44bn
+
+$34.8bn guided
+
++97%
+
+AI semiconductor revenue, FQ4
+
+$22.3bn
+
+$21.7bn guided; $21.3bn consensus
+
++245%
+
+$3.91
+
+n/a
+
+n/a
+
+Adjusted EPS, FQ4
+Revenue guidance, FQ1 2027
+
+$38.7bn
+
++100%
+
+AI revenue guidance, FQ1 2027
+
+$26.0bn
+
+n/a
+
+AI revenue outlook, fiscal 2027
+
+$125bn
+
+$115bn previously
+
+Gross margin
+
+73%
+
+about 71% guided for FQ1
+
+Share buyback
+
+$20bn
+
+through end-2027
+
+n/a
+
+Sources: Broadcom Form 8-K and press release, 9 December 2026; CNBC (9 December; StreetAccount consensus); Zacks and Trend &
+Ticker (10 December).
+
+And yet the stock rose only 1.99%, to $322.66, which leaves it a third below its record of $481.57 on 2
+June. When we last wrote about Broadcom in detail (Andra Markets 2026-37) the debate was whether
+custom chips would take share from Nvidia; this week they plainly did, and it barely mattered.
+Investors now treat the guidance as a statement about Broadcom’s customers’ ability to keep spending,
+and a $125bn outlook is only as good as the financing of the data centres that will hold the chips.
+Exhibit 4 shows that the market has marked down the whole chain since June, the best results along
+with the worst.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAUSED FOR FUNDING
+
+4 OF 6
+
+−33% from
+2 Jun peak
+
+Exhibit 4. Four AI suppliers since 1 June 2026 (1 June = 100)
+Broadcom
+
+Nvidia
+
+140
+
+AMD
+
+Ciena
+
+AMD’s autumn rally
+
+120
+
+100
+
+Ciena −59%
+since 1 June
+
+80
+
+80
+
+70
+
+60
+
+56
+41
+
+40
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+Source: Yahoo Finance daily closes, 1 June to 10 December 2026; Andra Markets arithmetic.
+
+4.0 The Debt
+RPO $664bn
+capex $90-95bn
+
+Oracle, CoreWeave and the credit market
+
+Nscale is small, but its problem is the sector’s. Oracle, which reports its fiscal second quarter on
+Monday 14 December, carries $664bn of contracted future revenue and has guided to $90bn to $95bn
+of capital spending this fiscal year, which it is paying for partly with outside money: it has added a
+$20bn at-the-market share sale to its bond issuance. Its five-year credit default swaps reached a record
+of about 356 basis points on 25 November, as we noted in Andra Markets 2026-145, and the stock
+closed at $96.76 on 10 December, 61% below its June high. CoreWeave, the most leveraged of the AI
+clouds, trades 68% below its May peak; late in November its five-year CDS were quoted near 1,314
+basis points and its 2031 notes yielded more than 17%. Goldman Sachs has counted more than $700bn
+of AI-linked debt issued this year. The equity sell-off is the visible part of a repricing that started in
+credit.
+
+CDS ≈ 356 bp
+25 Nov, a record
+
+Exhibit 5. Oracle and CoreWeave share prices in 2026 ($)
+ORACLE, $ (L1) 97
+
+COREWEAVE, $ (R1) 44
+140
+
+240
+120
+
+220
+200
+
+both near
+2026 lows
+
+100
+
+180
+160
+
+80
+
+140
+60
+
+120
+100
+
+the borrowers of the build-out
+Apr 2026
+
+44
+97
+40
+
+Jul 2026
+
+Oct 2026
+
+Yahoo Finance, daily, 02JAN2026-10DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (ORCL, CRWV), 2 January to 10 December 2026.
+
+HY spread
+3.65 pts, 9 Dec
+
+The broader credit market is starting to agree. The iShares high-yield bond fund closed at 75.95 on 10
+December, a 52-week low, with the SPDR junk fund also at a low, after both had touched 52-week
+lows on 7 December; investment-grade bonds rose slightly. The ICE BofA high-yield spread stood at
+3.65 percentage points on 9 December, up from 2.76 in mid-September, which Fed chair Kevin Warsh
+cited as evidence that tighter policy is working and that some sectors face questions over ‘whether the
+scale of investment will be justified by expected revenues’ (Andra Markets 2026-154). A Fed that
+welcomes wider spreads is not going to rescue the borrowers who pay them.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAUSED FOR FUNDING
+
+5 OF 6
+
+HYG 75.95
+JNK: 52-week lows
+
+5.0 What Comes Next
+Oracle guide:
+cloud +65-71%
+
+Oracle on Monday, financing in the new year
+
+The next test is Oracle. It has guided to total revenue growth of 30% to 34% and cloud growth of 65%
+to 71% for the quarter, and the figures that matter on Monday are the ones about money rather than
+demand: free cash flow, the funding mix and any change to the capital budget. After that the calendar is
+thin until the new year, when Nscale has to show that its financing closes and Nvidia faces lawmakers
+again. Each of these is a question about balance sheets, and that is the shift this week made plain.
+Exhibit C. The calendar for the AI trade
+
+Date
+
+Event
+
+What to watch
+
+14 Dec
+
+Oracle FQ2 fiscal 2027 results
+
+capex, free cash flow, funding mix
+
+Mid-December
+
+Micron FQ1 results (date to be confirmed)
+
+memory pricing; HBM demand
+
+27 Jan
+
+FOMC decision
+
+a third hike; Warsh on credit
+
+Q1 2027
+
+Nscale financing close
+
+restart of Monarch campus work
+
+2027, date not set
+
+Huang testimony, Senate Banking Committee
+
+export controls; Megaspeed
+
+Late February (usual)
+
+Nvidia fiscal Q4 results
+
+controls remediation; China
+
+Sources: Oracle investor relations; Bloomberg (Nscale); Federal Reserve calendar; congressional reporting via SiliconANGLE and
+Sinclair stations. Dates marked as usual or to be confirmed are Andra Markets expectations, not announced dates.
+
+6.0 Our Reading
+
+the risk:
+a funding chain
+
+Demand intact, funding in question
+
+This was not the week the AI story broke; it was the week the market changed the question.
+Broadcom’s results and guidance say demand for AI chips is still rising fast. Nscale’s pause, Oracle’s
+swaps and CoreWeave’s bonds say the money to build the data centres that house those chips is getting
+harder to raise, at a time when the Fed is raising rates and welcoming wider spreads. Nvidia’s filing
+adds a governance discount to the leader of the trade. When demand is strong and financing is scarce,
+the weakest borrower sets the price for everyone, and that is why the best report of the quarter bought
+Broadcom 2%. We would not call the bottom on the chips until the credit tells us to: if Oracle shows a
+funded path on Monday and high-yield spreads stop widening, the sell-off has done its work; if another
+project pauses for money, the suppliers have further to fall.
+
+reading: the chips are still selling; the buildings are not getting financed.
+credit decides the bottom, not earnings
+Methodology and Source Notes
+Method. This report is based on Broadcom’s Form 8-K and release of 9 December 2026; Nvidia’s notification of late filing (4
+December) and quarterly report (9 December) as reported by CNBC; Bloomberg’s report of 9 December on Nscale, with detail from
+Quartz, Business Standard, CoinDesk and Stock Analysis; Focus Taiwan, Chip Dispatch and the Seoul Economic Daily on Asian
+markets; the AP on Ciena; SiliconANGLE and Sinclair stations on Huang’s 1 December testimony; and Andra Markets close notes of
+4, 7 and 10 December. Prices are Yahoo Finance daily closes; Asian closes for 11 December were taken the same day. Ciena’s results
+were not checked against the company’s release; we report only the AP’s description. Oracle and CoreWeave CDS and bond levels are
+from late November reporting (S&P Global via Disruption Banking; single outlets) and were not refreshed for December. The
+Anthropic commitment and the Nscale financing gap are as reported, not disclosed by the companies. Calculations marked Andra
+Markets arithmetic use published, rounded figures. Data as of 11 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Broadcom Inc. (Form 8-K, 9 December 2026); Nvidia SEC filings via CNBC; Bloomberg; Quartz; Business
+Standard; CoinDesk; Stock Analysis; CNBC; AP; Zacks; Trend & Ticker; Focus Taiwan; Chip Dispatch; Seoul Economic Daily;
+SiliconANGLE; Sinclair stations; Yahoo Finance; FRED; Andra Markets close notes; Andra Markets 2026-37, 2026-124, 2026-126,
+2026-136, 2026-145, 2026-148, 2026-149, 2026-152, 2026-154 and 2026-156.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAUSED FOR FUNDING
+
+6 OF 6
+
+watch: Oracle
+FCF, HY spreads

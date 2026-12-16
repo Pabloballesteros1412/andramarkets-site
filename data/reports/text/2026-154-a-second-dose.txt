@@ -1,0 +1,794 @@
+Andra Markets · Global Markets Research
+Rates · Federal Reserve
+
+Thematic Research
+Report No. 2026-154 · Friday, 11 December 2026
+
+Analysis · FOMC Decision, 9 December
+
+A Second Dose: The Fed Hikes
+to 4.25% and Pencils In Two
+More for 2027
+The Federal Reserve raised its target range by a quarter point to 4.00-4.25% on
+Wednesday, its second increase since September, by a unanimous 12-0 vote. The new
+projections put the median rate at 4.6% at the end of 2027, half a point above September’s,
+with 17 of 18 officials above today’s level. Stocks shrugged on the day and fell 2.9% on the
+next, when November’s inflation report kept the annual rate at 3.7%. This report reads the
+decision, the dots and the press conference, and what is now priced.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Federal Open Market Committee lifted the federal funds target range to
+‘a second dose
+of accommodation’
+
+4.00-4.25% on 9 December, effective the next day, with interest on reserves at 4.15% and the discount
+rate at 4.25%. Chair Kevin Warsh called it removing ‘a second dose of accommodation’, after the first
+hike on 16 September and a 10-2 hold on 28 October. The Summary of Economic Projections raised
+the median path for 2027 to 4.6% from 4.1%, which is two more quarter-point hikes, and lifted 2026
+growth to 2.9% and core inflation for 2027 to 2.7%. The vote was unanimous; the dots were not: nine
+officials see 4.625% at the end of next year, eight see 4.875% and one sees cuts. Markets took the hike
+calmly and the forecasts less so. The S&P 500 closed flat at 7,258.07 after a 1.4% intraday fall, then
+lost 2.91% on 10 December as consumer prices rose 3.7% from a year earlier and Nvidia fell 5.5%.
+The Fed is tightening into a softening labour market and a falling stock market, and says it will keep
+going.
+Target range
+
+Vote
+
+Median rate, end-2027
+
+S&P 500, 10 Dec
+
+4.00-4.25%
+
+12-0
+
+4.6%
+
+−2.91%
+
++25 bp, effective 10 Dec
+
+after 10-2 in October
+
+September: 4.1%
+
+7,046.57; flat on 9 Dec
+
+2nd hike since
+September
+
+9 at 4.625
+8 at 4.875
+1 below
+
+Exhibit 1. Fed funds upper bound, 2-year and 10-year Treasury yields since January 2025 (%; bp)
+US 10Y YIELD (R1) 4.92
+
+US 2Y YIELD (R1) 4.78
+
+FED FUNDS UPPER (R1) 4.00
+
+three cuts in late 2025
+
+cuts in 2025,
+hikes in 2026
+
+5.00
+4.92
+4.78
+4.50
+4.00
+4.00
+
+16 Sep: first hike
+
+3.50
+100
+
+2Y yield minus effective fed funds (bp)
+
+2y still prices
+more hikes
+
+0
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED, daily, 02JAN2025-09DEC2026
+
+Andra Markets
+
+Source: FRED (DFEDTARU, DFF, DGS2, DGS10), daily, 2 January 2025 to 9 December 2026; the new upper bound of 4.25% took effect
+on 10 December. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A SECOND DOSE
+
+1 OF 6
+
+1.0 The Decision
+three paragraphs,
+the decision first
+
+A quarter point, by twelve votes to none
+
+The statement released at 2 p.m. on Wednesday runs to three paragraphs, the decision first. ‘Economic
+activity is expanding at a strong pace,’ it says; productivity growth is strong, capital investment robust,
+job gains have ‘kept pace with the workforce’ and ‘inflation remains elevated’. It closes on one
+sentence of intent: ‘The Committee will deliver price stability.’ The implementation note moves every
+administered rate by 25 basis points from 10 December: interest on reserve balances to 4.15%, the
+standing repo facility to 4.25%, the overnight reverse repo offering rate to 4.00% and the primary
+credit rate to 4.25%. The Desk keeps buying Treasury bills to hold reserves ‘ample’, so the balance
+sheet is not part of the tightening.
+The decision was expected. CNBC put the odds of a quarter-point move at about 95% on the morning
+of the meeting, with the rest on half a point, and the 12-0 vote closes the split of 28 October, when
+Governor Lisa Cook and Cleveland Fed president Beth Hammack dissented in favour of the hike that
+came six weeks later (Andra Markets 2026-67). The minutes of that meeting showed almost all
+participants expected further increases and ‘a couple’ were open to 50 basis points (Andra Markets
+2026-129); a question on why the Committee did not do more drew an answer about the Bank of
+Japan. The path to Wednesday ran through November’s data: October payrolls of 165,000 put the move
+back in play (Andra Markets 2026-95), and core prices had risen 0.3% a month for three months
+(Andra Markets 2026-140).
+
+IORB 4.15%
+SRF 4.25%
+RRP 4.00%
+Cook, Hammack
+wanted it in Oct
+
+Exhibit A. The Fed in 2026, meeting by meeting
+
+Meeting
+
+Decision
+
+Target range
+
+Vote
+
+Note
+
+Dec 2025
+
+cut 25 bp
+
+3.50-3.75%
+
+third cut of 2025
+
+Jan to Jul 2026
+
+five holds
+
+3.50-3.75%
+
+first five meetings of 2026
+
+16 Sep
+
+hike 25 bp
+
+3.75-4.00%
+
+12-0
+
+first hike since July 2023
+
+28 Oct
+
+hold
+
+3.75-4.00%
+
+10-2
+
+Cook and Hammack for a hike
+
+9 Dec
+
+hike 25 bp
+
+4.00-4.25%
+
+12-0
+
+IORB 4.15% from 10 Dec
+
+27 Jan 2027
+
+next meeting
+
+first of 2027
+
+Sources: Federal Reserve statements of 16 September, 28 October and 9 December 2026; Fox Business and Axios (16 September); Stock
+Analysis and The Nation (28 October); Andra Markets 2026-67.
+
+1.5 The Dots
+
+17 of 18 above
+today’s 4.125
+
+Two more hikes, and a committee split on a third
+
+Warsh again did not submit a projection, so the dot plot holds 18 participants. All 18 put the end of
+2026 at 4.125%, the midpoint of the new range, and all but one put the end of 2027 higher. Nine sit at
+4.625%, two more quarter-point hikes, and eight at 4.875%, three more; one participant projects
+3.625%, a full point of cuts. The median of 4.6% compares with 4.1% in September, when the
+September dots implied a single further hike in 2026 and none in 2027. Beyond next year the
+committee expects to reverse course, to a median of 4.1% in 2028 and 3.6% in 2029, and it nudged its
+estimate of the longer-run rate up again, to 3.4% from 3.2%. Warsh said he expects the committee to
+settle ‘a different practice’ for the dots in the new year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A SECOND DOSE
+
+2 OF 6
+
+Warsh: no dot
+of his own
+
+Exhibit 2. Where the 18 participants see the funds rate at the end of 2027 (number of participants at each midpoint)
+10
+
+9
+8
+
+8
+
+nobody at today’s level
+
+6
+4
+
+median 4.6%
+(Sep: 4.1%)
+
+one dove
+
+2
+0
+
+1
+
+3.625%
+
+0
+
+0
+
+0
+
+3.875%
+
+4.125%
+
+4.375%
+
+4.625%
+
+4.875%
+
+Source: Federal Reserve, Summary of Economic Projections, 9 December 2026, Figure 2. The chair did not submit a projection. The
+midpoint of the current range is 4.125%.
+
+2.0 The Projections
+GDP 2026:
+2.3% → 2.9%
+
+Faster growth, slower disinflation
+
+The forecasts explain the dots. Growth for 2026 was raised to 2.9% from 2.3%, after third-quarter GDP
+rose at an annual rate of more than 4%, and to 2.5% for 2027. Unemployment is seen at 4.1% at the
+end of this year and 4.2% next. Headline PCE inflation is projected at 3.7% this year and 2.4% next,
+but core inflation for 2027 was raised to 2.7% from 2.5%, and the committee now sees core at 2% only
+in 2029. In other words, the Fed expects an economy that runs faster than it thought three months ago
+and an inflation rate that comes down more slowly, and it is answering with a higher rate rather than
+more patience. The longer-run growth estimate also rose, to 2.2% from 2.0%, which is the committee’s
+first formal nod to the productivity gains Warsh has been describing since his San Francisco speech
+(Andra Markets 2026-123).
+
+core 2027
+2.5% → 2.7%
+
+Exhibit B. Summary of Economic Projections, medians, December 2026 (September in brackets)
+
+Variable (%)
+
+2026
+
+2027
+
+2028
+
+2029
+
+Longer run
+
+Real GDP growth
+
+2.9 (2.3)
+
+2.5 (2.4)
+
+2.2 (2.2)
+
+2.3 (2.1)
+
+2.2 (2.0)
+
+Unemployment rate
+
+4.1 (4.1)
+
+4.2 (4.1)
+
+4.2 (4.1)
+
+4.2 (4.1)
+
+4.2 (4.2)
+
+PCE inflation
+
+3.7 (3.7)
+
+2.4 (2.3)
+
+2.2 (2.1)
+
+2.0 (2.0)
+
+2.0 (2.0)
+
+Core PCE inflation
+
+3.3 (3.4)
+
+2.7 (2.5)
+
+2.3 (2.2)
+
+2.0 (2.0)
+
+n/a
+
+Federal funds rate
+
+4.1 (4.1)
+
+4.6 (4.1)
+
+4.1 (3.9)
+
+3.6 (3.6)
+
+3.4 (3.2)
+
+Source: Federal Reserve, Summary of Economic Projections, Table 1, 9 December 2026. Growth and inflation are fourth quarter on
+fourth quarter; the rate is the year-end median.
+
+2.5 Warsh’s Case
+
+52% of PCE items
+above 3%
+
+The ‘Jackson Hole standard’
+
+The press conference was built around one test, which Warsh set out at Jackson Hole in August: the
+committee must be confident that underlying inflation ‘is moving to our objective clearly and at
+sufficient speed’. By that standard, he said, ‘the trends going into today’s meeting showed that further
+action was needed’. He cited PCE inflation of 3.8% and core of 3.3% over twelve months, and a
+breadth measure of his own: of 199 PCE components, 52% rose more than 3% over the past year,
+against 32% in the two decades before the pandemic. The six-month readings have improved, he
+allowed, ‘but I wouldn’t take too much from that’. Asked whether the Fed is behind the curve, he
+answered that critics are ‘wrong’, and he denied that inflation is deteriorating: it is ‘at a level which is
+too high’, and the test is ‘what will we see in the real economy in 2027’.
+The more revealing part was his audit of how the tightening is working. Ten-year yields, he noted, are
+‘basically flat’ since September, so the transmission has run through other channels: spreads on the
+lowest-rated corporate bonds ‘have increased rather considerably’, some sectors face scrutiny over
+‘whether the scale of investment will be justified by expected revenues’, and the dollar has risen ‘by
+nearly 5 percent on a trade-weighted basis’, which he welcomed as downward pressure on import
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A SECOND DOSE
+
+3 OF 6
+
+‘not behind
+the curve’
+
+dollar +5%
+since September
+
+prices. Market-based inflation expectations have fallen. Overall financial conditions, he concluded, are
+tighter but not tight. Exhibit 3 checks each claim against the data.
+Exhibit 3. What has moved since the first hike: change from 15 September to 9 December 2026 (basis points)
++89 bp
+
+High-yield spread
+
+junk spreads
++89 bp
+
++47 bp
+
+30-year mortgage rate
++15 bp
+
+Investment-grade spread
+
++11 bp
+
+2-year Treasury
+−5 bp
+
+30-year Treasury
+
+inflation expectations down
+
+−8 bp
+
+10-year Treasury
+−27 bp
+
+5-year breakeven inflation
+
+−40 bp
+
+−20 bp
+
+0 bp
+
++20 bp
+
++40 bp
+
++60 bp
+
++80 bp
+
++100 bp
+
+Sources: FRED (DGS2, DGS10, DGS30, ICE BofA US High Yield and US Corporate option-adjusted spreads, 5-year breakeven inflation,
+Freddie Mac 30-year mortgage rate to 10 December). The trade-weighted dollar index rose 4.8% (15 September to 4 December). Andra
+Markets arithmetic.
+
+3.0 The Transmission
+
+10y: 5.00 →
+4.92
+
+Tighter for some, not for all
+
+Warsh’s description holds up. From 15 September, the day before the first hike, to 9 December the ICE
+BofA high-yield option-adjusted spread widened from 2.76 to 3.65 percentage points, close to its 2026
+high of 3.77 on 26 November, while the investment-grade spread moved only from 0.80 to 0.95. The
+two-year yield rose 11 basis points to 4.78%, but the ten-year fell to 4.92% from 5.00% and the thirtyyear to 5.31% from 5.36%, so the curve flattened as the policy rate rose. Five-year breakeven inflation
+fell 27 basis points to 2.14%, which is the ‘decline in inflation compensation’ Warsh pointed to. The
+households that borrow at long rates did not get relief: Freddie Mac’s 30-year mortgage rate was
+7.23% on 10 December, against 6.76% in early September, and Warsh conceded that housing ‘is
+suffering more than these other asset markets’ after existing home sales disappointed on the day.
+
+HY OAS
+2.76 → 3.65
+
+Exhibit 4. High-yield credit spread and the trade-weighted dollar in 2026 (bp; index)
+HY OAS, BP (L1) 355
+
+BROAD DOLLAR (R1) 125
+
+380
+360
+
+125
+
+124.0
+
+the channels Warsh named
+
+355
+
+both rising
+since September
+
+123.0
+
+340
+
+122.0
+
+320
+
+121.0
+
+300
+
+120.0
+119.0
+
+280
+
+118.0
+260
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED, daily, 02JAN2026-04DEC2026
+
+Andra Markets
+
+Sources: ICE BofA US High Yield Index option-adjusted spread (BAMLH0A0HYM2) and Federal Reserve nominal broad dollar index
+(DTWEXBGS) via FRED, daily, 2 January to 4 December 2026.
+
+3.5 The Market Reaction
+S&P low −1.4%,
+close +0.01%
+
+Calm on the day, a sell-off on the next
+
+On Wednesday the decision itself moved little. The S&P 500 closed at 7,258.07, up 0.01%, after falling
+as much as 1.4% during the press conference; the Nasdaq Composite rose 0.16% and the Dow slipped
+3.63 points to 50,735.17. Treasuries rallied, with the ten-year closing at 4.92%, nine basis points lower
+on the day, and the two-year at 4.78%. Bank stocks did not join in: the KBE and KRE regional-bank
+funds were on course for an eighth straight decline, according to CNBC, and KRE was already 12%
+below its level of 15 September. Strategists split on the call. Cem Karsan of Kai Wealth told CNBC
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A SECOND DOSE
+
+4 OF 6
+
+banks: 8th
+straight fall
+
+‘this is a policy mistake’; Seema Shah of Principal Asset Management noted that ‘the dot plot points to
+50 basis points of tightening next year, and inflation forecasts were revised higher’.
+
+CPI −0.1% m/m
+3.7% y/y
+
+Thursday did the repricing. November’s consumer price index, published at 8:30 a.m., fell 0.1% on the
+month as gasoline dropped 8.6%, but rose 3.7% on the year; core prices rose 0.2%, in line with
+forecasts, taking the annual core rate to 2.9%, and shelter rose 0.4%. The numbers were close to
+consensus, but they gave no reason to doubt the new dots, and the AP reported that traders briefly
+raised bets on three hikes in 2027. The equity market then met a second shock, the pause of an AI datacentre project by Nscale while it sought funding, which took Nvidia down 5.5%. The S&P 500 fell
+2.91% to 7,046.57, the Dow 3.13% and the Nasdaq 3.03%, with nearly 95% of S&P stocks lower; the
+VIX closed at 26.23. The S&P now stands 9.9% below its 6 October record of 7,818.93.
+
+Nscale pause,
+Nvidia −5.5%
+
+Exhibit 5. US equities since the first hike: S&P 500, Russell 2000 and the KRE regional-bank fund (15 September
+2026 = 100)
+S&P 500
+
+Russell 2000
+
+KRE regional banks
+
+record close, 6 Oct
+
+102
+100
+98
+
+regional banks
+−14%
+
+95
+93
+
+92
+90
+
+9 Dec hike, 10 Dec CPI →
+
+88
+Oct
+
+Nov
+
+86
+
+Dec
+
+Source: Yahoo Finance daily closes, 15 September to 10 December 2026; Andra Markets arithmetic.
+
+4.0 The Politics
+‘I did not receive
+one of those
+emails’
+
+The hike came a day after President Trump wrote to Fed officials, through his aide Natalie Harp,
+calling US rates ‘ridiculous and unfair’ relative to other countries, according to the New York Times
+and Yahoo Finance. Warsh said he had not received one of the emails and had heard about them from
+colleagues, who did not take them as ‘that consequential of news’. He described his relationship with
+the president as ‘very good’ and repeated that ‘independent does not mean isolated’. Trump answered
+on Truth Social with ‘LOWER INTEREST RATES!’. The committee has now raised rates twice
+against explicit pressure from the president who appointed its chair, both times unanimously, which
+makes the institutional point more strongly than anything said at the podium.
+
+5.0 What Is Priced
+
+next CPI:
+13 January
+
+A hike in defiance, and emails to governors
+
+The two-year has done the Fed’s arithmetic
+
+The two-year Treasury yield is the cleanest read of the expected path. On 9 December it stood at
+4.78%, 89 basis points above the effective funds rate of 3.89%; with the new range in force the
+effective rate should settle near 4.14%, leaving the two-year about 65 basis points above it, roughly
+two and a half quarter-point hikes once a term premium is allowed for (Andra Markets arithmetic).
+That is close to the median dot, so the market is not fighting the Fed; it is pricing the hawkish half of a
+divided committee. The next decision is on 27 January. Before it come December payrolls, after
+November’s surprise loss of 6,000 jobs and a fall in unemployment to 4.0% that came mostly from a
+shrinking labour force, and the December CPI on 13 January. With wages up about 3% on the year, the
+slowest since 2021, the case for a third hike rests on inflation, not on the labour market.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A SECOND DOSE
+
+5 OF 6
+
+≈ 65 bp
+above funds
+
+Exhibit C. Markets around the decision
+
+Market
+
+8 Dec
+
+9 Dec
+
+10 Dec
+
+Since 15 Sep
+
+S&P 500
+
+7,257.08
+
+7,258.07
+
+7,046.57
+
+−7.1%
+
+Russell 2000
+
+2,716.49
+
+2,734.86
+
+2,653.03
+
+−7.6%
+
+KRE regional banks
+
+65.63
+
+65.15
+
+63.75
+
+−13.9%
+
+VIX
+
+21.83
+
+20.73
+
+26.23
+
++9.0 pts
+
+2-year Treasury
+
+4.83%
+
+4.78%
+
+n/a
+
++11 bp
+
+10-year Treasury
+
+5.01%
+
+4.92%
+
+4.92% (AP)
+
+−8 bp
+
+High-yield spread
+
+3.60
+
+3.65
+
+n/a
+
++89 bp
+
+Sources: Yahoo Finance closes; FRED (Treasury yields, ICE BofA spreads, percentage points); AP via Spectrum News for the 10-year on
+10 December. ‘Since 15 Sep’ runs to the latest close shown. Andra Markets arithmetic.
+
+6.0 Our Reading
+
+the risk:
+over-tightening
+
+A credible Fed, and a costly one
+
+Wednesday settled the question of resolve. A unanimous hike, delivered against public pressure and
+with two more pencilled in, leaves no doubt that this committee will tighten until core inflation moves,
+and the bond market believes it: long yields fell and breakevens are near their lowest of the year. What
+it does not settle is the cost. The Fed is projecting faster growth while payrolls fell in November, wages
+are slowing, the housing market is frozen, regional banks are down 14% and junk spreads have
+widened by almost 90 basis points. Those are the channels the chair says are working, and they are also
+the ones that break first. We read the decision as correct on the inflation data the Fed has and the
+projections as too confident about the economy it will get. The tell will be credit: if the high-yield
+spread holds below its November high while core inflation keeps drifting, January brings a third hike;
+if spreads push through 4 percentage points, the 2027 dots will not survive the first quarter.
+
+reading: the Fed is right on inflation and early on the cost. two more
+hikes are in the dots; credit spreads, not the stock market, decide
+whether they happen
+Methodology and Source Notes
+Method. This report is based on the Federal Reserve’s statement, implementation note and Summary of Economic Projections of 9
+December 2026, the preliminary transcript of Chairman Warsh’s press conference, the BLS consumer price index for November 2026
+(10 December) and the employment situation for November (4 December), and on reporting by CNBC, AP (via Spectrum News),
+Yahoo Finance, The Motley Fool, Fox Business, Axios, Stock Analysis and The Nation. Market series are FRED (Board of Governors,
+ICE BofA, Freddie Mac) and Yahoo Finance daily closes. FRED had not published Treasury yields or spreads for 10 December at the
+time of writing; the 10-year figure for that day is AP’s. The effective funds rate after the hike is an estimate (previous effective rate
+plus 25 basis points). Calculations marked Andra Markets arithmetic use rounded published figures. Data as of 11 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Federal Reserve Board (statement, implementation note, SEP Table 1 and Figure 2, press conference transcript);
+U.S. Bureau of Labor Statistics; FRED; Yahoo Finance; CNBC; AP via Spectrum News; Yahoo Finance live coverage; The Motley
+Fool; Fox Business; Axios; Stock Analysis; The Nation; New York Times via Yahoo Finance; Andra Markets 2026-67, 2026-95, 2026123, 2026-129 and 2026-140.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A SECOND DOSE
+
+6 OF 6
+
+watch: HY,
+KRE, payrolls

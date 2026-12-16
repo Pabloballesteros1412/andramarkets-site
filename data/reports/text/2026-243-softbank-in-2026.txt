@@ -1,0 +1,826 @@
+Andra Markets · Global Markets Research
+Japan Equities · Technology Investment
+
+Thematic Research
+Report No. 2026-243 · Tuesday, 15 December 2026
+
+Company Analysis · results and investor briefing of 10 November, Tokyo close of 14 December
+
+SoftBank in 2026: OpenAI, Arm
+and a Discount That Is Not Yet a
+Bargain
+SoftBank Group finished paying for its OpenAI stake in October, and by late November its
+shares had lost more than half their value since the end of September. This report looks at
+what it owns, how it paid, what it has promised to build for OpenAI, how much its net asset
+value has fallen with Arm, and why the market now prices the company at about half of
+what its holdings are worth.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. SoftBank Group closed at ¥3,512 in Tokyo on Monday 14 December, and at the
+
+OpenAI
+$64.6bn, ~13%
+
+same price on Tuesday: 20.2% lower this year while the Nikkei 225 is up 16.6%, and 59.3% below its
+2 June high. In October it paid the last $10 billion of a $64.6 billion investment in OpenAI, about 13%
+of the company, funded by a record $56.5 billion of borrowing and asset sales in a single quarter. Since
+then the two assets that make up most of its value have been marked down: Arm has fallen from
+$289.66 at the end of September to $151.90, and OpenAI, still carried at its March price, has been hit
+by reports that its growth has stalled. SoftBank put its net asset value at ¥44.7 trillion on 9 November;
+on Monday’s Arm price we estimate about ¥40 trillion, against a market value of ¥20.0 trillion. The
+50% discount is wide, but with loan-to-value near the 25% ceiling it pays for leverage, not for neglect.
+SoftBank Group, 2026
+
+From the June high
+
+Discount to NAV
+
+Loan-to-value
+
+−20.2%
+
+−59.3%
+
+≈ 50%
+
+≈ 24%
+
+¥3,512 on 14 Dec; Nikkei
++16.6%
+
+¥8,632 on 2 Jun; low
+¥2,696.5 on 25 Nov
+
+Andra estimate; 38.7% at
+30 Sep
+
+estimate; 15.9% reported
+at 30 Sep; ceiling 25%
+
+2026: −20.2%
+Nikkei +16.6%
+
+NAV ≈ ¥40tn
+mkt value ¥20tn
+
+Exhibit 1. SoftBank Group, the Nikkei 225 and Arm in 2026 (30 December 2025 = 100), with SoftBank’s gap to the
+Nikkei in points
+SOFTBANK GROUP (R1) 80
+
+ARM (R1) 144
+
+high 2 Jun
+¥8,632
+
+NIKKEI 225 (R1) 117
+
+Arm peak, 18 Jun: $439.46
+
+400
+300
+200
+
+25 Nov low: −14.8% on the day
+SoftBank minus Nikkei 225 (pts)
+
+gap now
+−36.8 pts
+
+144
+117
+100
+80
+
+50
+0
+−50
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 30DEC2025-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 30 December 2025 to 14 December 2026 (9984.T, ^N225 in Tokyo; Arm in New York, previous close
+on each Tokyo date, rebased to its 31 December 2025 close). Prices adjusted for SoftBank’s four-for-one split of 1 January 2026. Lower
+panel: SoftBank minus Nikkei, points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOFTBANK IN 2026
+
+1 OF 6
+
+1.0 A Round Trip in Six Months
+25 Nov: −14.8%
+CDS above 500
+
+Up 96%, then down 69%
+
+SoftBank’s year has been two years. From ¥4,400 at the end of 2025 (¥17,600 before the four-for-one
+split of 1 January) the shares nearly doubled to ¥8,632 on 2 June, carried by Arm, which more than
+quadrupled from its February low to $439.46 on 18 June, and by the rising value of OpenAI. They then
+fell 68.8% to ¥2,696.5 on 25 November, when the stock lost 14.8% in a day as credit spreads on the
+companies that borrow for AI widened: Reuters reported SoftBank’s five-year credit default swap at
+about 501 basis points that day (Andra Markets 2026-145), and Bloomberg put it near 585 on 5
+December, the highest since 2009, according to press reports. On 4 December a Korean report that
+OpenAI’s revenue growth had stalled cost the shares 7.0% (2026-212). Since the November low they
+have recovered 30.2%. At ¥3,512 SoftBank is worth ¥20.0 trillion, about $124 billion, on 5,699 million
+shares. Every large move this year has come from Arm, OpenAI or the cost of credit, not from
+SoftBank’s own operations.
+
+market value
+¥20.0tn ≈
+$124bn
+
+Exhibit 2. SoftBank Group’s largest one-day moves of 2026 (%, Tokyo closes)
+25 Nov, AI credit sell-off
+
+−14.8%
+
+20 Nov
+
+−14.5%
+
+26 Jun
+
+seven moves
+above 10%
+
+−12.5%
+−10.8%
+
+6 Nov, after Arm’s results
+
+−7.0%
+
+4 Dec, OpenAI growth report
+
++13.9%
+
+10 Nov, results day
+
++18.4%
+
+7 May
+
++19.8%
+
+21 May
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes of 9984.T. Triggers: credit and AI sell-off in Asia (25 November, Andra Markets 2026-145); fall in
+Arm after its results of 4 November (6 November); Korean report on OpenAI’s growth (4 December, 2026-212); SoftBank results and
+investor briefing (10 November). Other days are shown without an attributed cause.
+
+2.0 OpenAI: $64.6 Billion for About 13%
+fair value
+$99.6bn at 30
+Sep
+
+Paid in full, marked at March
+
+SoftBank’s commitment to OpenAI is now fully paid. It invested $2.2 billion in the year to March
+2025 and $32.4 billion in the year to March 2026, then $10 billion each in April, July and on 1
+October, for a cumulative $64.6 billion and, on SoftBank’s calculation, about 13% of OpenAI after the
+$122 billion round OpenAI announced in February. At 30 September the stake, then $54.6 billion at
+cost, was carried at a fair value of $99.6 billion, a cumulative gain of $45.0 billion, almost all of it
+booked last year. SoftBank recorded no gain or loss on OpenAI in the six months to September
+because the valuation was unchanged from March, when the round valued the company at $852 billion
+(Andra Markets 2026-41). The briefing cites OpenAI’s own figures: annualised revenue of about $50
+billion in September, after growth of more than 70% between July and September, and enterprise
+customers at about half of revenue. No price has been set for OpenAI since March, and the reports of
+slower growth in December are the first test of that mark.
+
+ARR ≈ $50bn
+in September
+
+Exhibit 3. SoftBank’s cumulative investment in OpenAI ($ billion)
+
+about 13%
+ownership
+
+64.6
+
+60.0
+
+54.6
+44.6
+
+40.0
+
+34.6
+
+20.0
+2.2
+
+0.0
+
+FY2024
+
+FY2025
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: SoftBank Group investor briefing, 10 November 2026 (cumulative investment cost, including indirect investments, net of
+disposals; the October tranche is a subsequent event).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOFTBANK IN 2026
+
+2 OF 6
+
+3.0 Paying for It: A Record Quarter of Financing
+$40bn bridge
+repaid early
+
+Bridge out, margin loans in
+
+To pay for OpenAI SoftBank signed a $40 billion bridge loan in March, drew $30 billion of it, repaid it
+in full six months before maturity and cancelled the undrawn $10 billion on 30 September. The money
+came from a record $56.5 billion raised in the July to September quarter: an $11.9 billion senior term
+loan, $11.1 billion of foreign-currency bonds, a record ¥1 trillion domestic retail bond, $7.4 billion of
+prepaid forward contracts on its Intel shares, a $5 billion increase in the margin loan on its Arm shares
+to a $25 billion facility, $4.2 billion of asset-backed finance at Vision Fund 2 and a $10 billion, twoyear loan from 18 lenders that uses OpenAI shares. That last loan pledges no shares, but a margin call
+is triggered by the value of the OpenAI preferred shares that Vision Fund 2 holds. Interest costs show
+the price: SoftBank’s own interest expense rose by ¥407.2 billion to ¥676.4 billion in the half. The
+group borrowed against every liquid asset it owns; S&P rates it BB+ with a stable outlook since 16
+July, and Fitch assigned BB+ in September.
+
+BB+ at S&P
+and Fitch
+
+Exhibit A. How SoftBank financed the quarter to September 2026
+
+Source of funds
+
+$ billion Use of funds
+
+$ billion
+
+Senior term loan
+
+11.9 2026 bridge loan repaid (Q2)
+
+26.4
+
+Foreign-currency bonds
+
+11.1 OpenAI, second tranche (July)
+
+10.0
+
+Loan using OpenAI shares
+
+10.0 OpenAI, third tranche (1 October)
+
+10.0
+
+Intel prepaid forwards
+
+7.4 DigitalBridge acquisition
+
+3.1
+
+Domestic bonds (incl. ¥1tn retail)
+
+6.9 Bond redemptions
+
+3.2
+
+Arm margin loan increase
+
+5.0
+
+Vision Fund 2 asset-backed finance
+
+4.2
+
+Total raised
+
+56.5
+
+Source: SoftBank Group investor briefing, 10 November 2026 (key financial and investment activities, Q2 financings). The third OpenAI
+tranche was paid after the quarter end; the bridge loan drawn in the quarter was repaid within it.
+
+3.5 The Half-Year: A Loss Despite the Gains
+net loss
+¥768.0bn
+
+Interest, write-offs, warrants
+
+The cost of the OpenAI bet shows in the income statement before any of its value does. In the six
+months to September SoftBank made ¥1,725.8 billion of investment gains, most of it ¥1,062.8 billion
+on Intel, whose shares rose from $44.13 to $120.23, and ¥705.6 billion at the Vision Funds. Yet it
+reported a net loss of ¥768.0 billion, against a profit of ¥2,924.1 billion a year earlier. Finance costs
+more than doubled to ¥790.7 billion; the power-equipment write-off cost ¥597.2 billion; derivatives
+lost ¥433.3 billion, mainly on the prepaid forwards that hedge the Intel shares and the OpenAI
+warrants; and administrative costs rose by ¥751.9 billion, largely share-based pay at Arm and the
+purchase of Ampere. Changes in the share prices of Arm and SoftBank Corp., which are consolidated,
+do not pass through profit at all, so the income statement says little about the net asset value. A year
+ago OpenAI’s revaluation made the half; this year there was no revaluation, and the bill for paying for
+it arrived.
+Exhibit B. SoftBank Group’s results, six months to September (¥ billion)
+
+¥ billion
+
+H1 FY2025
+
+H1 FY2026
+
+Change
+
+Total gain on investments
+
+3,926.7
+
+1,725.8
+
+−2,200.9
+
+Selling, general and administrative
+
+−1,616.9
+
+−2,368.8
+
+−751.9
+
+Finance cost
+
+−340.0
+
+−790.7
+
+−450.6
+
+Derivative gain/loss (excl. investments)
+
+208.1
+
+−433.3
+
+−641.4
+
+Other gain/loss
+
+145.8
+
+−663.8
+
+−809.6
+
+Income before income tax
+
+3,686.4
+
+−438.7
+
+−4,125.1
+
+Net income attributable to owners
+
+2,924.1
+
+−768.0
+
+−3,692.1
+
+Source: SoftBank Group investor briefing, 10 November 2026 (consolidated results; selected lines, so items do not add to the totals).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOFTBANK IN 2026
+
+3 OF 6
+
+finance cost
+¥790.7bn
+
+4.0 Arm: The Asset That Fell Furthest
+Arm stake
+$140bn
+
+Good results, a lower price
+
+Arm is still SoftBank’s largest holding and the reason the net asset value moves so much. At 30
+September SoftBank valued its Arm shares at $267.3 billion, at $289.66 each; at Monday’s close of
+$151.90 the same holding is worth about $140 billion, and $24.8 billion of it is owed under the margin
+loan. The fall has little to do with the business. Arm’s results of 4 November showed revenue up 27%
+to $1,443 million and adjusted earnings per share up 33% to $0.52, and it expects Arm-based chips to
+make up more than 60% of servers at the largest cloud companies by the end of 2026. The shares fell
+13.1% the next day and 14.1% on 20 November, as the market cut the price of everything tied to AI
+spending. Arm is still 39.0% higher this year, but 65.4% below its June high. Each $10 move in Arm
+changes SoftBank’s net asset value by about ¥1.5 trillion, or ¥262 a share.
+
+Arm −65.4%
+from 18 Jun
+
+Exhibit 4. SoftBank’s equity value of holdings by asset, after asset-backed finance (¥ trillion)
+30 Sep
+40.0
+
+9 Nov (pro forma)
+
+14 Dec (estimate)
+
+Arm: from 38.2
+to about 18.6
+
+38.2
+
+30.0
+
+24.5
+
+23.3
+
+24.6
+
+26.2
+
+18.6
+
+20.0
+10.0
+
+3.4
+
+0.0
+
+Arm
+
+Vision Funds
+
+3.4
+
+5.1
+
+3.4
+
+4.7
+
+4.7
+
+Others
+
+SoftBank Corp.
+
+Source: SoftBank Group investor briefing, 10 November 2026 (30 September and pro forma at 9 November prices). 14 December is an
+Andra Markets estimate that marks only Arm to its close of $151.90 at ¥161.41 per dollar, net of the $24.8 billion Arm margin loan, and
+adds the $10 billion October OpenAI payment to the Vision Funds; other assets are kept at their 9 November values.
+
+5.0 The Stargate Commitments
+PORTS-Pike
+8.0 GW-IT
+
+Land, power and leases for OpenAI
+
+When Stargate was announced in January 2025, SoftBank took financial responsibility and OpenAI the
+operations. In 2026 the commitment became specific sites, built by SoftBank and leased to OpenAI. In
+Milam County, Texas, a 753 MW-IT campus is under construction on a 15-year OpenAI contract. On
+17 August SB Energy signed a 20-year lease with OpenAI for the full 8.0 GW-IT of the PORTS-Pike
+campus in Ohio, where Nvidia guarantees the leases on the first 4.25 GW-IT and has committed $3.0
+billion of equity to SB Energy, half of it funded; SB Energy filed for a listing on 31 August. SoftBank
+says the sites are to be financed with project debt without recourse to the parent, but the costs have
+already reached its accounts. A subsidiary paid $9.5 billion in advance for power equipment; after the
+plans changed, SoftBank wrote off $3.7 billion (¥597.2 billion) of it, and warrants that Energy Global
+granted OpenAI as a lease incentive cost a further ¥203.8 billion. Stargate has become SoftBank
+building data centres for one tenant, OpenAI, which is also its largest investment.
+Exhibit C. SoftBank’s exposure to OpenAI, all channels
+
+Channel
+Equity (Vision Fund 2 and direct)
+Loan using OpenAI shares
+
+Size Detail
+$64.6bn cost about 13%; $99.6bn fair value on $54.6bn at 30 Sep
+$10.0bn two years from Aug 2026; margin call on OpenAI value
+
+PORTS-Pike, Ohio (SB Energy)
+
+8.0 GW-IT 20-year OpenAI lease; Nvidia credit support on 4.25 GWIT
+
+Milam County, Texas
+
+753 MW-IT under construction; 15-year OpenAI contract
+
+Power equipment (SB7)
+
+$9.5bn paid $6.6bn kept for PORTS-Pike; $3.7bn loss booked
+
+Warrants to OpenAI (Energy
+Global)
+
+¥203.8bn lease incentive; partly forfeited in August
+loss
+
+Source: SoftBank Group earnings presentation and investor briefing, 10 November 2026; SB Energy S-1 of 31 August 2026 as cited by
+SoftBank. Sizes are SoftBank’s figures.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOFTBANK IN 2026
+
+4 OF 6
+
+power gear
+loss $3.7bn
+
+6.0 Net Asset Value and the Discount
+NAV/share
+≈ ¥7,000
+
+Half price, for a reason
+
+SoftBank’s net asset value, its holdings less net debt, was ¥40.1 trillion in March, ¥72.3 trillion in June
+and ¥59.8 trillion at the end of September, and the company put it at ¥44.7 trillion on 9 November
+prices. Marking Arm to Monday’s close takes it to about ¥40 trillion, or roughly ¥7,000 a share against
+a price of ¥3,512, a discount of about 50%. The discount was 38.7% at the end of September and
+53.0% at the end of June, so the price has not simply followed the assets. The ratio that matters more is
+loan-to-value. SoftBank reported 15.9% at 30 September and aims to stay below 25% ‘in normal
+circumstances’ and 35% in extraordinary ones. On 9 November values it would be about 20%; after the
+October OpenAI payment and Arm’s further fall we estimate about 24%. A discount is a bargain only if
+the assets are worth their marks and the debt can wait: here Arm can fall further, OpenAI has no
+market price, and the lenders are secured on both.
+
+LTV ceiling
+25%
+
+Exhibit 5. Net asset value against market value (¥ trillion)
+Net asset value
+80.0
+
+Market value
+
+59.8
+
+60.0
+40.0
+
+discount
+≈ 50%
+
+72.3
+
+44.7
+
+40.1
+20.3
+
+20.0
+0.0
+
+31 Mar
+
+40.0
+
+36.6
+
+34.0
+
+20.0
+
+19.4
+
+30 Jun
+
+30 Sep
+
+9 Nov
+
+14 Dec (est.)
+
+Source: SoftBank Group investor briefing, 10 November 2026 (NAV at 31 March, 30 June and 30 September 2026, pro forma at 9
+November); Yahoo Finance closes of 9984.T on each date; 14 December NAV is an Andra Markets estimate. Market value uses 5,699
+million shares outstanding.
+
+Exhibit D. SoftBank Group’s key ratios through 2026
+
+31 Mar
+
+30 Jun
+
+30 Sep
+
+9 Nov*
+
+14 Dec†
+
+Equity value of holdings (¥tn)
+
+48.3
+
+83.1
+
+71.1
+
+56.0
+
+≈ 52.9
+
+Net debt (¥tn)
+
+8.2
+
+10.8
+
+11.3
+
+11.3
+
+≈ 12.9
+
+Net asset value (¥tn)
+
+40.1
+
+72.3
+
+59.8
+
+44.7
+
+≈ 40.0
+
+Loan-to-value
+
+17.0%
+
+13.0%
+
+15.9%
+
+≈ 20%
+
+≈ 24%
+
+Share price (¥)
+
+3,555
+
+5,963
+
+6,430
+
+3,400
+
+3,512
+
+Market value (¥tn)
+
+20.3
+
+34.0
+
+36.6
+
+19.4
+
+20.0
+
+Discount to NAV
+
+49.5%
+
+53.0%
+
+38.7%
+
+56.6%
+
+≈ 50%
+
+Sources: SoftBank Group investor briefing, 10 November 2026; Yahoo Finance. *SoftBank’s pro forma at 9 November prices, with net
+debt as at 30 September. †Andra Markets estimate: Arm marked to $151.90, the October OpenAI payment of $10 billion added to net debt
+and to holdings. Discounts and market values are Andra Markets arithmetic.
+
+7.0 What to Watch, and Our Reading
+BoJ 18 Dec;
+Feb results
+
+A price for OpenAI
+
+Three things would change the picture. The first is a new price for OpenAI: a funding round or
+secondary sale above the March level would lift both the net asset value and the collateral behind the
+$10 billion loan, and one below it would do the opposite. The second is Arm, which reports again in
+early February and guided to adjusted earnings of $0.56 a share, plus or minus $0.04, for the current
+quarter. The third is the cost of credit, which moves with the Bank of Japan, the swap market and the
+next bond deals. SoftBank has also agreed to spend $5.4 billion on ABB’s robotics business from this
+quarter. We are neutral. At half of net asset value the shares are cheap on paper, but the discount was
+56.6% on 9 November, the leverage is close to SoftBank’s own limit, and the largest asset has no
+market price. We would turn positive on a fresh OpenAI valuation at or above March’s, or on loan-tovalue back below 20% through asset sales.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOFTBANK IN 2026
+
+5 OF 6
+
+neutral:
+wait for a mark
+
+Exhibit E. The calendar for SoftBank Group
+
+Date
+
+Event
+
+Why it matters
+
+18 Dec
+
+Bank of Japan decision
+
+yen and funding costs (2026-161)
+
+Early Feb 2027
+
+Arm third-quarter results
+
+the largest asset; guide $0.56 ± $0.04
+
+Feb 2027
+
+SoftBank results to December
+
+first OpenAI mark since March; NAV, LTV
+
+From Q3 FY2026
+
+ABB robotics purchase, $5.4bn
+
+more cash out, partly LBO-financed
+
+2027
+
+SB Energy listing; PORTS-Pike build
+
+funding of the OpenAI data centres
+
+Any time
+
+OpenAI funding round or sale
+
+the price behind 40% of NAV
+
+Sources: SoftBank Group investor briefing and earnings presentation, 10 November 2026; Andra Markets 2026-161. February dates
+follow the companies’ usual timetables and are not yet confirmed.
+
+reading: SoftBank is now a leveraged bet on two assets, Arm and
+OpenAI. NAV about ¥40tn, market value ¥20tn, LTV near 24%. cheap
+on paper, not yet safe. neutral until OpenAI gets a new price
+Methodology and Source Notes
+Method. This report is based on SoftBank Group’s materials of 10 November 2026: the consolidated financial report for the six
+months to 30 September 2026, the earnings presentation and the investor briefing, including its NAV, LTV, OpenAI and financing
+slides. Share prices are Yahoo Finance closes: 9984.T and the Nikkei 225 in Tokyo on 14 December 2026 (SoftBank also closed at
+¥3,512 on 15 December), Arm and USD/JPY (¥161.41) on 14 December in New York, adjusted for the four-for-one split. The 14
+December net asset value and loan-to-value are Andra Markets estimates that update only Arm and the October OpenAI payment;
+Vision Fund holdings, SoftBank Corp., Intel and currency effects on debt are left at SoftBank’s 9 November figures. Credit default
+swap levels are Bloomberg and Reuters data as reported in the press and in Andra Markets 2026-145; the Korean report on OpenAI
+and the causes of daily moves are from Andra Markets 2026-145 and 2026-212; Arm’s results are as cited by SoftBank. These are
+secondary sources. The OpenAI loan and ratings are as SoftBank reports them, which supersedes the description in Andra Markets
+2026-50. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. SoftBank Group Corp. (financial report, earnings presentation and investor briefing, 10 November 2026); Arm
+Holdings; Yahoo Finance; Bloomberg and Reuters via press reports; Andra Markets 2026-41, 2026-50, 2026-145, 2026-161 and 2026212.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOFTBANK IN 2026
+
+6 OF 6

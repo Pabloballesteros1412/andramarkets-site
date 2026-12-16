@@ -1,0 +1,787 @@
+Andra Markets · Global Markets Research
+US Equities · Amazon.com
+
+Thematic Research
+Report No. 2026-229 · Tuesday, 15 December 2026
+
+Company Research · Q3 results, AWS, the Anthropic stake, capex and the holiday quarter
+
+Amazon in 2026: The Cloud
+Pays, the Stake Glitters, the
+Cash Runs Out
+Amazon is the best-performing of the big four spenders this year. AWS is growing 39%, the
+shops earn their best margins yet and Anthropic’s listing has turned an $18 billion
+investment into more than $230 billion. Against that, free cash flow is negative $42 billion
+over twelve months and the bill is being paid with $128 billion of new debt. This report
+reads the quarter, the cloud, the retail margins, the stake, the cash and the valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Amazon has done what investors now ask of the AI spenders: it shows the
+
+FCF −$42.4bn
+trailing
+
+revenue. AWS sales rose 39% to $46.0 billion in the third quarter, the fastest in nearly five years, and
+Andy Jassy expects more than 40% in both 2027 and 2028. Group operating margin reached a record
+13.9%, and North American retail earned 7.7%. The price is cash: Amazon spent $77.3 billion on
+property and equipment in the quarter, and free cash flow over twelve months was −$42.4 billion. Its
+Anthropic shares, 1.92 billion of them on press reports, were worth about $237 billion at Monday’s
+close. The shares are up 9.7% this year, against 2.0% for the S&P 500. Amazon is being paid for
+capacity it can rent, and the stake is a cushion under the debt, not a reason to buy the shares.
+Amazon, 2026 to 14 Dec
+
+AWS, Q3 growth
+
+Free cash flow, 12 months
+
+Anthropic stake, 14 Dec
+
++9.7%
+
++39%
+
+−$42.4bn
+
+≈ $237bn
+
+$253.28; S&P 500 +2.0%;
+−10.8% from 3 Aug high
+
+$46.0bn; operating margin
+38.7%
+
+capex net $210.7bn; OCF
+$168.3bn
+
+1.92bn shares at $123.21;
+≈ 8.6% of Amazon
+
+AWS +39%
+$184bn run rate
+
+ANT stake
+≈ $237bn
+
+Exhibit 1. Amazon and the S&P 500 in 2026 (31 December 2025 = 100), with Amazon’s daily change below (%)
+AMZN (R1) 110
+
+31 Jul +15.3%
+on Q2
+
+S&P 500 (R1) 102
+120
+
+110
+110
+102
+
+100
+
+results day
+30 Oct −1.4%
+
+90
+
+lows in February and March
+Amazon, daily change (%)
+
+10
+
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 14 December 2026. Results were released after the close on 5 February, 29
+April, 30 July and 29 October. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMAZON IN 2026
+
+1 OF 6
+
+1.0 The Third Quarter: A Record Margin
+sales $201.9bn
++12%
+
+Prime Day moved, profit did not
+
+Amazon reported on 29 October. Net sales rose 12% to $201.9 billion, or 13% excluding currency, and
+the company said growth would have been about four points higher had Prime Day not moved into the
+second quarter this year. Operating income rose 61% to $28.1 billion, a margin of 13.9%, the highest
+Amazon has reported. All three segments contributed: North America earned $8.7 billion against $4.8
+billion, International $1.6 billion against $1.2 billion and AWS $17.8 billion against $11.4 billion. Net
+income fell slightly, to $20.7 billion or $1.89 a share, only because a year earlier included $9.5 billion
+of pre-tax gains on Anthropic. This was the quarter in which every part of Amazon made more money
+at once, and the shares still fell 1.4% the next day, after dropping as much as 7% in late trading (Andra
+Markets 2026-208).
+
+op. income
+$28.1bn, +61%
+
+Exhibit A. Amazon’s third quarter of 2026 by segment
+
+Segment
+
+Net sales
+
+Growth
+
+Ex-FX
+
+Operating income
+
+Margin
+
+A year ago
+
+North America
+
+$112.9bn
+
++6%
+
++6%
+
+$8.7bn
+
+7.7%
+
+4.5%
+
+International
+
+$43.1bn
+
++5%
+
++8%
+
+$1.6bn
+
+3.7%
+
+2.9%
+
+AWS
+
+$46.0bn
+
++39%
+
++39%
+
+$17.8bn
+
+38.7%
+
+34.6%
+
+Group
+
+$201.9bn
+
++12%
+
++13%
+
+$28.1bn
+
+13.9%
+
+9.7%
+
+Advertising services
+
+$19.6bn
+
++11%
+
++12%
+
+n/a
+
+n/a
+
+n/a
+
+Online stores
+
+$68.5bn
+
++2%
+
++2%
+
+n/a
+
+n/a
+
+n/a
+
+Source: Amazon third-quarter 2026 results, 8-K exhibit 99.1 of 29 October 2026, segment information and supplemental metrics, via SEC
+EDGAR.
+
+2.0 AWS: Growth and Capacity
+backlog
+$578bn
+
+$184bn a year and rising
+
+AWS has accelerated in each of the last six quarters, from 17% growth excluding currency in the
+second quarter of 2025 to 39% in the third of 2026, and now runs at $184 billion a year. It is also more
+profitable as it grows: its margin rose to 38.7% from 34.6%. The demand is contracted. Amazon’s
+performance obligations not yet recognised, mostly AWS, were about $578 billion at 30 September,
+with a weighted remaining life of 6.1 years, after OpenAI expanded its commitment by $100 billion
+over eight years in the first quarter and Anthropic by more than $100 billion over ten in the second.
+Bedrock, its AI model service, processed nearly 17 times more tokens than a year earlier. The
+constraint is supply, not customers: Jassy’s forecast of more than 40% growth in 2027 and 2028
+assumes the data centres and Trainium chips arrive on time.
+
+Jassy: >40%
+in 2027 and 2028
+
+Exhibit 2. AWS net sales by quarter ($ billion), with growth excluding currency
+50.0
+
++17% → +39%
+in six quarters
+
+46.0
+42.2
+
+40.0
+30.9
+
+37.6
+
+35.6
+
+33.0
+
+30.0
+20.0
+10.0
+0.0
+
+Q2 25
++17%
+
+Q3 25
++20%
+
+Q4 25
++24%
+
+Q1 26
++28%
+
+Q2 26
++37%
+
+Q3 26
++39%
+
+Source: Amazon quarterly supplemental metrics, 8-K exhibit 99.1 of 29 October 2026. Growth on the same quarter a year earlier,
+excluding foreign exchange.
+
+3.0 Retail Margins: The Shops Grow Up
+N. America
+8.2% TTM
+
+Ads and robots
+
+The retail business has quietly become a profitable one. North America’s operating margin over twelve
+months reached 8.2%, from 6.6% a year earlier, and International’s 3.3%. Part of it is advertising,
+almost all profit, which brought in $19.6 billion in the quarter; its growth slowed to 12% excluding
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMAZON IN 2026
+
+2 OF 6
+
+currency from 26% in the second quarter, which Amazon put down to the timing of Prime Day, and it
+expects growth ‘in the high teens’ in the fourth. Part is cost: sales grew 12% while fulfilment costs
+grew 8%, and headcount rose only 4%, to 1.64 million. The weak line is volume. Online store sales
+rose 2% in the quarter, and 6% growth in North America is modest for a company that took share.
+Retail now funds itself and some of the build-out, which is new for Amazon.
+Exhibit 3. Operating margin by segment, quarterly (% of segment net sales)
+AWS
+
+North America
+
+ads +11%
+‘high teens’ in Q4
+
+AWS near 39%
+
+International
+
+40.0%
+
+38.7%
+
+30.0%
+
+20.0%
+
+shops 4-9%
+
+10.0%
+
+7.7%
+3.7%
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: Amazon quarterly supplemental metrics, 8-K exhibit 99.1 of 29 October 2026.
+
+4.0 The Holiday Quarter
+op. income
+$28.5-33.5bn
+
+Guide $240-247bn
+
+For the fourth quarter Amazon guides to net sales of $240 to $247 billion, 12% to 16% more than a
+year earlier, and operating income of $28.5 to $33.5 billion against $25.0 billion. The season has
+started well in dollars. Adobe counted a record $15.6 billion of US online spending on Cyber Monday,
+9.5% more than in 2025, and $48.6 billion over Cyber Week (Andra Markets 2026-192). Volumes were
+bought with discounts, and real retail sales fell 0.1% in October, so the guidance relies more on AWS
+and advertising than on shoppers. The top of the range would make 2026 Amazon’s first year above
+$100 billion of operating income: $79.4 billion in nine months plus $33.5 billion comes to $112.9
+billion, and the bottom to $107.9 billion. November retail sales are due on 16 December.
+
+5.0 Capex and the Cash
+Q3 capex
+$77.3bn
+
+Cyber Monday
+$15.6bn, +9.5%
+
+Spending passes cash flow
+
+The build-out is the reason the cash has gone. Amazon spent $77.3 billion on property and equipment
+in the third quarter, more than twice the $35.1 billion of a year earlier and more than its $42.4 billion of
+operating cash flow for the quarter. It expects about $220 billion of cash capital spending in 2026 and,
+on its call, ‘meaningfully more’ in 2027 (Andra Markets 2026-178). Taken literally, $220 billion less
+$172.2 billion spent net in nine months leaves only about $48 billion for the fourth quarter, well below
+the third; either spending pauses or the year ends above guidance. Depreciation rose 25% to $20.9
+billion in the quarter and will keep rising. Over twelve months operating cash flow grew 29% to
+$168.3 billion, but net capital spending grew 82% to $210.7 billion.
+
+2026 ≈ $220bn;
+2027 ‘more’
+
+Exhibit 4. Operating cash flow and purchases of property and equipment by quarter ($ billion)
+Operating cash flow
+
+Purchases of property and equipment
+
+60.0
+
+54.5
+
+40.0
+
+32.5
+
+32.2
+
+35.5
+
+35.1
+
+54.2
+
+0.0
+
+44.2
+
+39.5
+
+45.4
+
+42.4
+
+26.0
+
+25.0
+
+20.0
+
+capex above
+cash all 2026
+
+77.3
+
+80.0
+
+17.0
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Amazon XBRL cash flow data and quarterly results via SEC EDGAR; fourth quarter 2025 derived from annual less nine-month
+totals. Gross purchases, before proceeds and incentives.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMAZON IN 2026
+
+3 OF 6
+
+debt raised
+$115.1bn in 9M
+
+The gap is filled with debt. Amazon raised $115.1 billion of long-term debt in the first nine months,
+including £4.25 billion of sterling notes in September, and long-term debt rose to $173.1 billion from
+$65.6 billion at the end of 2025. On 1 December it priced $13 billion of 0.75% convertible notes due
+January 2030, convertible at about $341.23 a share, 30% above that day’s $262.48, and spent about
+$1.39 billion of the $12.96 billion of net proceeds on capped calls that limit the dilution. Including the
+convertible, borrowing this year reaches about $128 billion. Cash and marketable securities were
+$114.2 billion at 30 September. The balance sheet can carry this, but it is no longer the net-cash
+fortress it was.
+
+convertible
+$341.23
+
+Exhibit 5. Amazon free cash flow over the trailing twelve months, by quarter ($ billion)
+20.0
+
++18.2
+
++14.8
+
+from +$18.2bn
+to −$42.4bn
+
++11.2
++1.2
+
+0.0
+−7.6
+
+−20.0
+
+−40.0
+−42.4
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: Amazon quarterly supplemental metrics (operating cash flow less purchases of property and equipment net of proceeds and
+incentives), 8-K exhibit 99.1 of 29 October 2026.
+
+6.0 The Anthropic Stake
+invested
+$18.0bn
+
+$18bn in, ≈ $237bn now
+
+Amazon put $8.0 billion into Anthropic convertible notes between 2023 and 2025 and $10.0 billion
+into Series G and Series H preferred stock in the second quarter of 2026, $18.0 billion in all. Anthropic
+listed on 19 November at $83 a share and closed on Monday at $123.21, 48.4% above the offer and
+26.8% above its first close of $97.17 (Andra Markets 2026-130). On the 1.92 billion non-voting shares
+Forbes reports Amazon holds, about 14.6% of Anthropic, the stake was worth about $236.6 billion, or
+8.6% of Amazon’s own value. The surprise is in the 10-Q: at 30 September Amazon already carried the
+preferred at $92.5 billion and the notes at $146.2 billion, about $238.7 billion together, having booked
+$67.3 billion of gains through earnings in nine months and holding $140.3 billion of unrealised gain on
+the notes in other comprehensive income. The listing confirmed the value; it will not add another
+windfall to fourth-quarter profit unless the price rises from here.
+Exhibit 6. Anthropic since listing ($ per share), with the value of Amazon’s 1.92 billion shares less its $238.7 billion
+book value at 30 September below ($ billion)
+ANT (R1) 123
+
+dashed: the 83 offer
+
+123
+
+120
+110
+100
+90
+
+low $81.91
+24 November
+
+80
+0
+
+Stake value less 30 Sep book value ($bn)
+
+−50
+
+23 Nov
+
+30 Nov
+
+7 Dec
+
+YAHOO FINANCE, DAILY, 19NOV2026-14DEC2026
+
+14 Dec
+Andra Markets
+
+Sources: Yahoo Finance daily closes for ANT, 19 November to 14 December 2026; share count as reported by Forbes (Andra Markets
+2026-130); book value of notes and preferred from Amazon’s 10-Q. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMAZON IN 2026
+
+4 OF 6
+
+book, 30 Sep
+≈ $238.7bn
+
++48.4% on
+the $83 offer
+
+Exhibit B. Amazon’s position in Anthropic
+
+Item
+
+Amount Source
+
+Convertible notes bought, Q3 2023 to Q4 2025
+
+$8.0bn 10-Q, Q3 2026
+
+Series G and Series H preferred, Q2 2026
+
+$10.0bn 10-Q, Q3 2026
+
+Carrying value of notes and preferred, 30 Sep
+
+≈ $238.7bn 10-Q, Q3 2026
+
+Gains through earnings, nine months 2026
+
+≈ $67.3bn 10-Q, Q3 2026
+
+Undrawn financing facility for Anthropic
+
+$15.0bn 10-Q, Q3 2026
+
+Anthropic AWS commitment added in Q2 2026
+
+> $100bn, 10 years 10-Q, Q3 2026
+
+Shares held (non-voting), per press reports
+
+1.92bn, ≈ 14.6% Forbes; StockTitan
+
+Value at $123.21 on 14 December
+
+≈ $236.6bn Andra Markets arithmetic
+
+Sources: Amazon 10-Q for the quarter to 30 September 2026 (Note 1 and Note 2), via SEC EDGAR; press reports cited in Andra Markets
+2026-130; Yahoo Finance.
+
+7.0 Valuation
+26x operating
+income
+
+Cheaper than it looks, dearer than it was
+
+At $253.28 Amazon is worth about $2.74 trillion. Reported earnings flatter it: the $12.37 of earnings
+per share over twelve months gives a multiple of 20.5, but those earnings include about $70 billion of
+non-operating income, almost all of it Anthropic. A cleaner measure is value against operating income,
+$104.4 billion over twelve months: 26 times, or about 24 times once the Anthropic stake is set aside,
+on our arithmetic. For a company whose cloud grows near 40% and whose shops are improving their
+margins, that is reasonable, and it explains why Amazon is the only one of the four big spenders ahead
+of the index this year. The risk is the one in Exhibit 5: free cash flow will not turn positive while
+capital spending grows faster than operating cash.
+
+24x without
+the stake
+
+Exhibit 7. Amazon’s share price on the first session after each results release, last eight quarters (%)
+−4.1%
+
+Q4 2024 (7 Feb 25)
+
+Q2 2025 (1 Aug 25)
+
+AWS drives
+the reaction
+
+−0.1%
+
+Q1 2025 (2 May 25)
+−8.3%
+
++9.6%
+
+Q3 2025 (31 Oct 25)
+−5.6%
+
+Q4 2025 (6 Feb 26)
+
++0.8%
+
+Q1 2026 (30 Apr 26)
+
++15.3%
+
+Q2 2026 (31 Jul 26)
+−1.4%
+
+Q3 2026 (30 Oct 26)
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
+Source: Yahoo Finance daily closes; change from the close on the day of the release (after the close) to the next close. Andra Markets
+arithmetic.
+
+Exhibit C. Amazon at 14 December 2026, and the calendar
+
+Measure
+
+Value Date
+
+Event
+
+Share price
+
+$253.28 16 Dec 2026
+
+US retail sales, November
+
+Market value
+
+≈ $2.74tn early Feb 2027
+
+Q4 results and 2027 capex
+
+P/E, last four quarters
+
+20.5x 2027
+
+AWS growth above 40%?
+
+Value / operating income
+
+≈ 26x May 2027
+
+first Anthropic lock-up expiry
+
+Same, ex-Anthropic stake
+
+≈ 24x Jan 2030
+
+convertible notes mature
+
+Long-term debt, 30 Sep
+
+$173.1bn
+
+Sources: Yahoo Finance; Amazon results of 29 October 2026 and 10-Q (10,813m shares on 21 October); Amazon 8-K of 4 December
+2026. Results date expected, not confirmed; lock-up timing from the Anthropic prospectus as summarised in Andra Markets 2026-130 (up
+to 180 days). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMAZON IN 2026
+
+5 OF 6
+
+8.0 Our Reading
+prefer AMZN
+over META
+
+The best of the spenders
+
+Of the four companies spending most on AI, Amazon has the clearest line from spending to revenue: it
+rents what it builds, and AWS has $578 billion of contracts waiting. The shops add profit, and the
+Anthropic stake is a $237 billion asset that, once the lock-ups end, could be sold or borrowed against if
+the debt markets close. We prefer Amazon to Meta, as we preferred it to Alphabet in our report on the
+hyperscalers’ bill (Andra Markets 2026-178). We would watch two things in the February results:
+whether AWS growth reaches 40%, and the 2027 spending figure. A number far above $220 billion
+without faster cloud growth would make the free cash flow deficit permanent, and the multiple would
+follow.
+
+reading: aws pays for the build-out and the stake insures it. amazon is
+the best of the big spenders; watch aws at 40% and the 2027 capex
+number in february
+Methodology and Source Notes
+Method. This report is based on Amazon.com’s filings via SEC EDGAR: the third-quarter 2026 results (8-K exhibit 99.1 of 29
+October), the 10-Q for the quarter to 30 September, XBRL financial data and the 8-K of 4 December with the convertible-note
+announcements of 1 December. Quarterly figures for the fourth quarter of 2025 are derived from annual less nine-month totals. Share
+prices are Yahoo Finance daily closes to 14 December 2026 (ANT from 19 November). Secondary and not checked against a primary
+source: the number of Anthropic shares Amazon holds and its percentage (Forbes, StockTitan and CNBC via Andra Markets 2026130), the ‘meaningfully more’ 2027 spending remark from the earnings call (Andra Markets 2026-178), the late-trading fall after
+results (Andra Markets 2026-208), Adobe’s holiday figures (Andra Markets 2026-192) and the lock-up timing. Market value,
+multiples, implied fourth-quarter spending and stake values are Andra Markets arithmetic. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice. Disclosure: Anthropic, discussed here, developed
+Claude, which assisted in preparing this report. Data as of 15 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Amazon.com (8-K and 10-Q filings via SEC EDGAR); Anthropic; Yahoo Finance; Forbes; Adobe Analytics;
+Andra Markets 2026-130, 2026-178, 2026-192 and 2026-208.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMAZON IN 2026
+
+6 OF 6
+
+risk: capex
+without cash

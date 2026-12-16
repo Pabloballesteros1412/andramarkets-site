@@ -1,0 +1,654 @@
+Andra Markets · Global Markets Research
+Equities · Oracle
+
+Thematic Research
+Report No. 2026-169 · Friday, 11 December 2026
+
+Preview · Oracle Fiscal Q2 2027, 14 December
+
+Oracle’s $664 Billion Question:
+Monday’s Results, a Spent
+Funding Cap and a Stock 61%
+Off Its High
+Oracle reports its fiscal second quarter after the close on Monday. Analysts expect revenue
+up a third and capital spending of about $21.5 billion. The stock has halved this year, its
+default swaps hit a record this month, and the $20 billion it promised in October would be
+its last outside money was raised five days later. This report sets out what the quarter must
+show.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Oracle closed at $96.76 on 10 December, down 50.4% this year, 61.0% below
+
+consensus
+$21.3bn, $1.89
+
+its June high of $248.15 and 70.5% below the record of September 2025. Its fiscal second quarter,
+which ended on 30 November, is due on Monday 14 December. Management has guided to revenue
+growth of 30% to 34% and non-GAAP earnings of $1.85 to $1.93 a share; the consensus cited by CMC
+Markets is $21.3 billion and $1.89, with capital spending of $21.5 billion. Demand is not the question:
+contracted future revenue stood at $664 billion in August, more than seven times the company’s annual
+sales. The question is money. Free cash flow was negative $5.4 billion in the first quarter even after
+$11.4 billion of customer prepayments, the five-year CDS reached a record 384.87 basis points on 4
+December, and the $20 billion cap on new outside funding set at the investor day on 28 October was
+used in a single deal on 2 November. Monday is a test of whether Oracle can build what it has sold
+with the money it says it has.
+Oracle, 10 Dec
+
+Backlog (RPO), Aug
+
+Free cash flow, Q1
+
+5-year CDS, 4 Dec
+
+$96.76
+
+$664bn
+
+−$5.4bn
+
+384.87 bp
+
+−50.4% in 2026; −61.0%
+from June
+
++$209bn on a year
+
+capex $28.5bn
+
+record (Markit via Reuters)
+
+June high
+$248.15
+
+CDS record
+384.87 bp
+
+Exhibit 1. Oracle share price since January 2025 ($); lower panel: distance from the running record close (%)
+
+record $328.33,
+10 Sep 2025
+
+ORACLE, $ (R1) 97
+
++36% on 10 Sep 2025
+
+300
+
+200
+
+June high $248
+
+100
+97
+0
+
+Below the record close (%)
+
+−71% at the
+7 Dec low
+
+−50
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-10DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 10 December 2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ORACLE’S $664 BILLION QUESTION
+
+1 OF 5
+
+1.0 The Quarter
+cloud guide
++65% to +71%
+
+Guidance, consensus and the numbers that matter
+
+The guidance set on 10 September is specific. Total revenue is to grow 30% to 34%, which on last
+year’s $16.06 billion means $20.9 billion to $21.5 billion, and cloud revenue 65% to 71%, or about
+$13.2 billion to $13.6 billion (Andra Markets arithmetic). Non-GAAP earnings are guided to $1.85 to
+$1.93 a share, growth of 21% to 25% once last year’s one-off gain on the sale of Ampere is excluded;
+with that gain included, earnings fall. For the full year Oracle expects at least $90 billion of revenue
+and non-GAAP earnings of $8.10, which it reaffirmed at the investor day. A beat on these lines will not
+move the stock much: in June the company beat and the shares fell 8.5% the next day, because the
+conversation had already moved to capital spending.
+
+FY27: $90bn+
+EPS $8.10
+
+Exhibit A. Fiscal Q2 2027: guidance and consensus against the year before
+
+Measure
+
+Q2 FY26
+
+Guidance
+
+Consensus
+
+Q1 FY27
+
+Total revenue
+
+$16.06bn
+
++30% to +34%
+
+$21.3bn (+32.7%)
+
+$19.35bn (+30%)
+
+Cloud revenue (IaaS + SaaS)
+
+$7.98bn
+
++65% to +71%
+
+n/a
+
+$11.61bn (+62%)
+
+Non-GAAP EPS
+
+$2.26*
+
+$1.85 to $1.93
+
+$1.89
+
+$1.92
+
+Capital expenditure
+
+$12.03bn
+
+FY: $90bn to $95bn
+
+$21.5bn
+
+$28.50bn
+
+Free cash flow
+
+−$9.97bn
+
+positive in 2H FY28
+
+n/a
+
+−$5.40bn
+
+RPO (backlog)
+
+$523bn
+
+n/a
+
+n/a
+
+$664bn
+
+Sources: Oracle Q1 FY27 results (8-K, 10 September 2026) and Q2 FY26 results (10 December 2025); Oracle investor day release (28
+October 2026); consensus from CMC Markets’ week-ahead preview. *Includes the one-off gain on the sale of Oracle’s stake in Ampere.
+Andra Markets arithmetic.
+
+1.5 The Backlog
+RPO 455 → 664
+in a year
+
+$664 billion, and who signed it
+
+Remaining performance obligations, the contracted revenue Oracle has yet to recognise, rose from
+$455 billion in August 2025 to $664 billion in August 2026, after Oracle booked more than $30 billion
+of new AI cloud contracts in its first quarter. Growth has slowed: the backlog rose $85 billion in the
+quarter to May and $26 billion in the quarter to August. The concentration has not changed. Oracle
+holds a reported five-year, $300 billion contract with OpenAI that starts in 2027, and Bank of America
+analysts estimated that more than half of the $638 billion backlog of May came from that one
+customer, according to press reports. That is why the Wall Street Journal’s report on 4 December, that
+OpenAI ended November with annualised revenue of about $50 billion, some 20% short of its internal
+target, took 9.4% off Oracle’s shares that day (Andra Markets 2026-155).
+
+OpenAI: $300bn
+from 2027
+
+Exhibit 2. Remaining performance obligations at the end of each quarter ($bn)
+700
+
+more than half OpenAI (BofA est.)
+
+600
+500
+
+523
+
+664
+
+638
+553
+
+455
+
++$26bn in
+the last quarter
+
+400
+300
+200
+100
+0
+
+Aug 2025
+
+Nov 2025
+
+Feb 2026
+
+May 2026
+
+Aug 2026
+
+Source: Oracle quarterly results releases, fiscal Q1 2026 (August 2025) to fiscal Q1 2027 (August 2026).
+
+2.0 The Cash
+FY26 FCF
+−$23.7bn
+
+Building ahead of the revenue
+
+The cash-flow statement shows the cost of that backlog. Capital spending was $55.7 billion in the
+fiscal year to May and $28.5 billion in the first quarter alone, against $8.5 billion a year earlier.
+Operating cash flow rose 184% to $23.1 billion, but almost half of it, $11.4 billion, was customer
+prepayments for capital spending, which Oracle now reports separately. Free cash flow was negative
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ORACLE’S $664 BILLION QUESTION
+
+2 OF 5
+
+$5.4 billion for the quarter, after negative $23.7 billion for fiscal 2026. Oracle has guided to $90 billion
+to $95 billion of capital spending this fiscal year, and CFO Hilary Maxson said on the September call
+that net cash capital spending would be ‘not more than $70 billion’ once $20 billion to $25 billion of
+prepayments are counted. That leaves $62 billion to $67 billion of gross spending for the last three
+quarters, or roughly the $21.5 billion a quarter analysts expect.
+
+prepayments
+$11.4bn in Q1
+
+Exhibit 3. Revenue, capital expenditure and free cash flow by quarter ($bn)
+Revenue
+
+Capital expenditure
+
+Free cash flow
+
+20.0
+
+17.2
+
+16.1
+
+14.9
+
+19.2
+
+18.6
+
+19.4
+
+16.5
+
+12.0
+8.5
+
+10.0
+
+five quarters
+of negative FCF
+
+capex above
+revenue in Q1
+
+28.5
+
+30.0
+
+0.0
+
+−0.4
+
+−1.9
+−5.4
+
+−10.0
+
+−10.0
+
+Q1 FY26
+
+Q2 FY26
+
+−11.5
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Source: Oracle Q1 FY27 results, supplemental tables (free cash flow and revenue by offering). Fiscal quarters end in August, November,
+February and May.
+
+2.5 The Funding
+28 Oct: cap
+$10bn + $10bn
+
+A $20 billion cap, used in five days
+
+At the investor day on 28 October Oracle set out a path the market wanted: revenue of more than $225
+billion in fiscal 2030, free cash flow turning positive in the second half of fiscal 2028 and at least $30
+billion in fiscal 2029, and a commitment to limit additional capital raised in the markets through fiscal
+2030 to $20 billion, $10 billion of equity and $10 billion of gross debt, on top of the $20 billion at-themarket share sale completed in the first quarter. The shares rose 10.7% that day. On 2 November the
+company filed to sell $10 billion of stock and $10 billion of senior notes in six series due 2029 to 2046,
+and the shares fell 8.8% to $119.22; the stock sale was priced at $116 a share, according to reports. The
+raise fitted the cap, and it also exhausted it: on Oracle’s own commitment, everything else until 2030
+has to come from operations, prepayments, vendor financing, leases and refinancing.
+
+2 Nov: −8.8%
+shares at $116
+
+Exhibit B. Oracle’s balance sheet and credit, latest available
+
+Item
+
+Level Date
+
+Notes and borrowings
+
+Source
+
+$125.3bn 31 Aug 2026
+
+Q1 FY27 balance sheet
+
+Senior notes filed
+
+$10bn 2 Nov 2026
+
+Oracle filing
+
+Cash and securities
+
+$37.1bn 31 Aug 2026
+
+Q1 FY27 balance sheet
+
+Operating lease liabilities
+
+$30.6bn 31 Aug 2026
+
+Q1 FY27 balance sheet
+
+Interest expense, quarter
+
+$1.43bn (+55%) Q1 FY27
+
+Q1 FY27 income statement
+
+5-year CDS
+
+384.87 bp, record 4 Dec 2026
+
+Markit via Reuters
+
+2036 bond yield
+Ratings (S&P; Moody’s)
+
+8.91%, record 4 Dec 2026
+BBB−; Baa2, negative 2026
+
+Reuters
+press reports
+
+Sources: Oracle Q1 FY27 results (8-K, 10 September 2026); Stocktwits and The Motley Fool on the 2 November filing; Reuters via Andra
+Markets 2026-159; Newsquawk and press reports on ratings.
+
+3.0 The Credit
+
+BBB−: one notch
+above junk
+
+Priced like the bottom rung of investment grade
+
+The bond market has done its own reading. Oracle’s five-year credit default swap widened 21.27 basis
+points to a record 384.87 on 4 December, according to Markit data reported by Reuters, and the yield
+on its 2036 bonds reached a record 8.91% (Andra Markets 2026-159). That is the price of a company
+rated BBB− by S&P, one notch above junk, with a negative outlook at Moody’s, which rates it Baa2
+and has warned that leverage could approach five times earnings before interest, tax, depreciation and
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ORACLE’S $664 BILLION QUESTION
+
+3 OF 5
+
+2036 bond
+8.91%
+
+amortisation for a time. A downgrade by S&P would push Oracle’s bonds out of investment-grade
+indices. Oracle’s answer is its target of net debt below 3.5 times adjusted EBITDA in fiscal 2029, a
+definition that counts leases and vendor financing as debt. The gap between the target and the CDS is
+the market’s doubt about the timetable, not about the company’s survival.
+
+3.5 The Stock
+
+≈ $300bn
+market value
+
+The worst of the AI builders in 2026
+
+Oracle is the worst performer among the large AI infrastructure names this year. It has lost 50.4%,
+against 38.7% for CoreWeave, 32.7% for Nvidia, 13.1% for Alphabet and 8.7% for Microsoft, while
+Amazon is up 8.3% and the S&P 500 2.9%. The fall has come in steps tied to money rather than to
+results: 8.5% after the June quarter, when the company said it would raise about $40 billion this fiscal
+year; 8.8% on the November share and bond sale; and 9.4% on the OpenAI report on 4 December. The
+shares touched $92.27 during the session of 7 December, their lowest in more than three years. With
+about 3.1 billion shares after November’s sale, the equity is now worth roughly $300 billion, less than
+half the backlog and a little over twice its debt (Andra Markets arithmetic).
+
+Nvidia −32.7%
+CoreWeave
+−38.7%
+
+Exhibit C. How the shares reacted to the last six results (close-to-close change, next session)
+
+Results released
+
+Quarter
+
+Next session
+
+Change What drove it
+
+11 Jun 2025
+
+Q4 FY25
+
+12 Jun 2025
+
++13.3% cloud growth guidance
+
+9 Sep 2025
+
+Q1 FY26
+
+10 Sep 2025
+
++36.0% RPO of $455bn
+
+10 Dec 2025
+
+Q2 FY26
+
+11 Dec 2025
+
+−10.8% capex and cash flow
+
+10 Mar 2026
+
+Q3 FY26
+
+11 Mar 2026
+
++9.2% FY27 revenue raised to $90bn
+
+10 Jun 2026
+
+Q4 FY26
+
+11 Jun 2026
+
+−8.5% $40bn financing plan
+
+10 Sep 2026
+
+Q1 FY27
+
+11 Sep 2026
+
+−1.7% FCF −$5.4bn; $20bn share sale
+
+Sources: Yahoo Finance daily closes; Oracle results releases. ‘What drove it’ is the desk’s reading of contemporary coverage. Andra
+Markets arithmetic.
+
+Exhibit 4. Oracle against Microsoft, Amazon and Alphabet in 2026 (31 December 2025 = 100)
+ORACLE (R1) 50
+
+MICROSOFT (R1) 91
+
+AMAZON (R1) 108
+
+ALPHABET (R1) 87
+130
+120
+110
+108
+100
+91
+90
+87
+
+a lender’s
+stock now
+
+80
+70
+60
+
+100 = end of 2025
+Apr 2026
+
+50
+50
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2026-10DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January to 10 December 2026. Andra Markets arithmetic.
+
+4.0 What to Watch
+options: ±14%
+implied move
+
+Five numbers on Monday
+
+The options market expects a move of about 14% in either direction after the release, according to
+CMC Markets, with the largest concentration of puts at the $90 strike and calls at $105. We will read
+five numbers. First, capital spending against the $21.5 billion consensus and any change to the $90
+billion to $95 billion range. Second, customer prepayments and vendor financing, which decide
+whether the $70 billion net cash ceiling holds. Third, free cash flow, where a figure worse than the first
+quarter’s negative $5.4 billion would revive the funding question within weeks. Fourth, the backlog: a
+fall in RPO, or a cancelled or restructured contract, would matter more than any revenue beat. Fifth,
+any language that softens the $20 billion cap on new capital.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ORACLE’S $664 BILLION QUESTION
+
+4 OF 5
+
+puts at $90,
+calls at $105
+
+5.0 Our Reading
+
+the risk:
+OpenAI, S&P
+
+A credit story with an equity attached
+
+Oracle is no longer valued as a software company. At about $300 billion the market is pricing its
+backlog at a deep discount and its debt like the last rung of investment grade, and the shares have come
+to trade with the CDS rather than with earnings. That makes Monday a funding report more than an
+earnings report. A quarter in which capital spending stays near $21.5 billion, prepayments keep net
+cash spending on the $70 billion path and the backlog holds would show the plan of 28 October is
+intact, and from a stock 61% below its high the relief could be large. A higher capital budget, a weaker
+prepayment line or any hint of new money would confirm the bond market’s view and put the BBB−
+rating, and with it the index status of $135 billion of debt, in play. We would not call the direction of
+the move; we would call its cause: cash, not cloud growth.
+
+reading: Monday is a funding report, not an earnings report. demand is
+contracted; the question is cash. capex near $21.5bn, prepayments up
+and RPO intact, or the CDS keeps leading the stock
+Methodology and Source Notes
+Method. This report is a preview written before Oracle’s fiscal Q2 2027 results of 14 December 2026. It uses Oracle’s Q1 FY27
+results release and supplemental tables (8-K, 10 September 2026), the Q2, Q3 and Q4 FY26 releases, the investor day release of 28
+October 2026 and the date announcement for the Q2 report. Consensus and options positioning are from CMC Markets’ week-ahead
+preview; the OpenAI contract and the Bank of America estimate of its share of the backlog are from press reports, not company
+disclosure; the CFO’s capital spending remarks are as reported by Scanx and other outlets; the 2 November raise is from Stocktwits
+and The Motley Fool, and the $116 price from press reports; CDS and bond yields are Markit and Reuters data cited in Andra Markets
+2026-159; ratings are from press reports and Newsquawk. Share prices are Yahoo Finance closes to 10 December; the share count
+after November’s sale and the market value are estimates. Calculations marked Andra Markets arithmetic use rounded published
+figures. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. Oracle Corporation (8-K exhibits and releases); Yahoo Finance; CMC Markets; Reuters; The Wall Street Journal
+via secondary coverage; Bank of America as reported; Stocktwits; The Motley Fool; Newsquawk; Andra Markets 2026-155 and 2026159.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ORACLE’S $664 BILLION QUESTION
+
+5 OF 5
+
+watch: capex,
+prepayments, RPO

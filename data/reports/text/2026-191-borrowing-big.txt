@@ -1,0 +1,746 @@
+Andra Markets · Global Markets Research
+Rates · Germany
+
+Thematic Research
+Report No. 2026-191 · Friday, 11 December 2026
+
+Analysis · Fiscal Policy and the Bund
+
+Borrowing Big: Germany’s €210
+Billion Year and a Bund the
+ECB Now Drives
+The Bundestag has passed a 2027 budget that borrows €210 billion, the second-largest
+sum in the Federal Republic’s history, with defence near €140 billion. The bond market
+took the news calmly: the ten-year Bund yields about 3.2%, still more than a point and a
+half below Treasuries and well below France. This report reads the budget, the supply, the
+yield curve, the spreads, the growth it is buying and the DAX.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. On 27 November the Bundestag approved spending of €555.94 billion for 2027
+2s30s: 57 →
+143 → 67 bp
+
+and new borrowing of about €210.4 billion once the infrastructure and Bundeswehr funds are counted,
+second only to the pandemic year of 2021. The bond market had priced the turn a year earlier: on the
+Bundesbank’s curve the gap between the two-year and thirty-year yields widened from 57 to 143 basis
+points in 2025, the year the debt brake was loosened. In 2026 the driver changed. The two-year rose 92
+basis points as the ECB hiked into a war-driven inflation shock, the ten-year only 30, to 3.24% on 10
+December, and the curve flattened. Germany still borrows 169 basis points below the United States and
+about 125 below France. The risk is no longer the size of the borrowing but whether it buys growth:
+GDP rose 0.1% in the third quarter.
+2027 federal borrowing
+
+10-year Bund, 10 Dec
+
+US Treasury minus Bund
+
+€210.4bn
+
+3.24%
+
+169bp
+
+incl. special funds; 2021:
+€215.4bn
+
+Bundesbank curve; 2.94%
+at end-2025
+
+10 Dec; 120bp at end-2025
+
+core €123bn +
+funds €87bn
+
+Ifo 90.6, a
+7th rise
+
+France minus Germany, 9
+Dec
+
+125bp
+176bp at the 23 October
+peak
+
+Exhibit 1. Ten-year yields: Germany against the United States since January 2024 (%; spread, bp)
+US 10-YEAR, % (R1) 4.93
+
+BUND 10-YEAR, % (R1) 3.24
+
+Bund peak 3.69%,
+28 Sep
+
+5.00
+4.93
+
+spread 212bp
+at end-2024
+
+4.00
+
+March 2025: the brake is loosened
+
+3.24
+
+3.00
+
+2.00
+
+US minus Germany (bp)
+
+200
+100
+0
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+BUNDESBANK, FRED, DAILY, 02JAN2024-10DEC2026
+
+Andra Markets
+
+Sources: Deutsche Bundesbank, term structure of listed Federal securities (Svensson method), 10-year residual maturity, daily; US
+Treasury 10-year constant maturity (DGS10) via FRED; 2 January 2024 to 10 December 2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BORROWING BIG
+
+1 OF 6
+
+1.0 The Budget
+316 to 260,
+no abstentions
+
+defence ≈ €140bn
+with the fund
+
+€556 billion to spend, €210 billion to borrow
+
+The Bundestag passed the 2027 budget on 27 November by 316 votes to 260, with the CDU/CSU and
+SPD in favour and the AfD, Greens and Left against, according to the parliament’s record as reported
+by MLQ. Spending rises by €31.4 billion to €555.94 billion, and net borrowing in the core budget is
+€122.97 billion, €4.24 billion more than the government’s draft. Add €57.8 billion through the
+infrastructure and climate-neutrality fund and €29.6 billion through the Bundeswehr fund and the total
+is about €210.4 billion, second only to the €215.4 billion of 2021, Euronews reported. Interest costs
+rise by €11.6 billion to €41.9 billion, the price of a year of higher rates on a larger debt.
+Defence takes the largest step. The regular defence budget rises to about €109.7 billion from €82.7
+billion, the Bundeswehr fund adds €29.6 billion and Ukraine gets €11.6 billion more; the plan has the
+regular budget at €183.7 billion by 2030. ‘Germany is more capable of defending itself now than it has
+been at any time in recent decades’, Chancellor Friedrich Merz said, while conceding that the process
+‘certainly does not deserve a beauty prize’. The general government deficit is projected at 5.25% of
+GDP, about 4% after the EU’s defence exemption. Finance minister Lars Klingbeil already warns of
+sacrifices to close a 2028 gap of about €25 billion.
+
++€31.4bn on
+2026
+
+2028 gap
+≈ €25bn
+
+Exhibit A. The 2027 federal budget in numbers (€ billion unless stated)
+
+Item
+
+2027
+
+Total spending
+
+555.94
+
+Core budget net borrowing
+
+122.97
+
+2026 Note
+524.5 +€31.4bn
+n/a €4.24bn above the draft
+
+Infrastructure and climate fund
+
+57.8
+
+n/a borrowing via the €500bn fund
+
+Bundeswehr special fund
+
+29.6
+
+n/a the €100bn fund, used up in 2027
+
+Total new borrowing
+
+210.4
+
+n/a 2021: 215.4, the record
+
+Regular defence budget
+
+109.7
+
+82.7 183.7 planned for 2030
+
+Investment
+
+61.85
+
+58.35 core budget only
+
+Interest
+
+41.9
+
+30.3 +€11.6bn
+
+Deficit, % of GDP
+
+5.25
+
+n/a about 4 after the defence exemption
+
+Sources: Deutscher Bundestag (third reading, 27 November 2026) and Euronews as reported by MLQ (28 November 2026); The Local.
+2026 spending and interest derived from the reported increases; n/a where no comparable figure was reported.
+
+1.5 The Brake
+
+€500bn over
+12 years
+
+€34bn hole:
+sugar, spirits
+
+Loosened in 2025, spent slowly in 2026
+
+The budget is the second full year of the regime the outgoing Bundestag created in March 2025, when
+it amended the constitution so that defence spending above 1% of GDP no longer counts against the
+debt brake and created a €500 billion fund for infrastructure and climate neutrality, to be borrowed
+over twelve years, with €100 billion for the states. The Bundeswehr fund of 2022 comes on top and is
+expected to be exhausted next year, and the states may now run structural deficits of up to 0.35% of
+GDP. The constraint is no longer the law but the capacity to spend: Deutsche Bank Research has said
+the ramp-up in defence and public investment is proceeding more slowly than the government hoped,
+and critics argue that part of the infrastructure money is replacing spending that would have happened
+anyway.
+What the law does not exempt still has to balance, and that is where the politics bites. To close a hole
+of about €34 billion, the budget adds a tax on sugar-sweetened drinks and raises the duty on spirits,
+while cutting electricity tax to the EU minimum; lawmakers withdrew many of the planned cuts to
+social benefits, The Local reported. For 2028 the gap is about €25 billion, rising to about €30 billion if
+the electricity-tax cut is extended. ‘We will not be able to avoid asking people to make sacrifices’,
+Klingbeil said. The exemptions finance defence and investment; they do not finance pensions,
+subsidies or interest, which is why the next budget will be harder than this one, and why the coalition’s
+room shrinks as interest costs climb towards €42 billion.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BORROWING BIG
+
+2 OF 6
+
+defence above
+1% of GDP
+exempt
+
+€30bn if the
+power-tax cut
+stays
+
+Exhibit 2. Germany’s regular defence budget: 2026, 2027 and the 2030 plan (€ billion)
+200.0
+
++ €29.6bn special fund in 2027
+
+183.7
+
+150.0
+
+x2.2 in
+four years
+
+109.7
+
+100.0
+
+82.7
+
+50.0
+0.0
+
+2026
+
+2027
+
+2030 (plan)
+
+Source: 2027 federal budget and financial plan, as reported by Euronews via MLQ (28 November 2026). Excludes the Bundeswehr
+special fund (€29.6 billion in 2027) and support for Ukraine (€11.6 billion in 2027).
+
+2.0 The Supply
+€512bn planned
+for 2026
+
+Half a trillion a year, and rising
+
+The borrowing reaches the market through the Finance Agency. Its plan for 2026, published on 18
+December 2025, set gross issuance at about €512 billion: €318 billion of conventional bonds and notes
+at auction, €176 billion of Bubills in the money market and €16-19 billion of green bonds, with four
+syndications. The ten-year segment alone was planned at €82 billion in 15 auctions, and ‘due to
+demand for 20-year bonds’ the agency issued a 20-year Bund for the first time. Gross issuance includes
+refinancing, so it rises less than the deficit, but the net borrowing behind it is the second-largest on
+record. If it follows last year’s timetable, the 2027 plan will appear in the second half of December.
+
+a first 20-year
+Bund
+
+Exhibit B. The Federal government’s issuance plan for 2026 (€ billion)
+
+Segment
+
+Volume
+
+Auctions Note
+
+2-year Schatz
+
+92.0
+
+17 one new note a quarter
+
+5-year Bobl
+
+73.0
+
+14 new lines in January and July
+
+7-year Bund
+
+22.0
+
+6 new November 2033 bond
+
+10-year Bund
+
+82.0
+
+15 February and August 2036 lines
+
+15- and 20-year Bunds
+
+20.0
+
+10 first 20-year bond, by syndicate
+
+30-year Bunds
+
+29.0
+
+11 plus two 30-year syndicates
+
+Capital market, conventional
+
+318.0
+
+Bubills (money market)
+
+176.0
+
+€53bn matures within the year
+
+Green Federal securities
+
+16.0-19.0
+
+9 including a 15-year syndicate
+
+Total
+
+≈ 512.0
+
+amounts may change
+
+Source: Deutsche Finanzagentur, ‘Issuance outlook of the Federal government for the year 2026’, press release no. 10 of 18 December
+2025.
+
+2.5 The Bund
+
+2s30s: 143 →
+67bp
+
+The fiscal premium was paid in 2025
+
+The yield curve tells the story in two acts. In 2025, the year of the reform, the ten-year Bund rose from
+2.43% to 2.94% on the Bundesbank’s curve and the thirty-year from 2.59% to 3.54%, while the twoyear barely moved: the gap between two and thirty years widened from 57 to 143 basis points. That
+was the market charging for supply. In 2026 the short end took over. The two-year rose 92 basis points
+to 3.03% as the war pushed euro-area inflation up and the ECB hiked, the ten-year rose 30 to 3.24%
+and the thirty-year only 16, so the curve gave back most of its steepening (Exhibit 5). This year’s rise
+in Bund yields is mostly about the ECB, not about Berlin. The ten-year peaked at 3.69% on 28
+September and has fallen 45 basis points since.
+The calm at the long end is the more telling signal. This year the Finance Agency planned €29 billion
+of thirty-year taps plus two thirty-year syndicates and launched a first twenty-year Bund, yet the thirtyyear yield rose only 16 basis points, to 3.70%, against 92 for the two-year. Had investors balked at the
+supply, the curve would have steepened as it did in 2025; instead it flattened, and the ten-year ended
+the week below its September peak even after a budget that borrows more than the government’s draft.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BORROWING BIG
+
+3 OF 6
+
+2y +92bp,
+10y +30bp
+
+30y: +16bp
+in 2026
+
+Exhibit 3. Ten-year government bond yields: Germany, France and Italy since January 2024 (monthly average, %)
+France
+
+Oct: France
+147bp over Bunds
+
+5.0
+
+Italy
+
+Germany
+
+Italy above France until 2026
+
+4.9
+4.7
+
+4.5
+4.0
+3.5
+
+3.4
+
+3.0
+
+Germany: the floor rises
+
+2.5
+
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: OECD long-term interest rates via FRED (IRLTLT01DEM156N, IRLTLT01FRM156N, IRLTLT01ITM156N), monthly averages,
+January 2024 to October 2026.
+
+3.0 The Spreads
+
+low 113bp,
+14 April
+
+Bund 3.12%,
+OAT 4.45%
+
+Cheaper than Washington, safer than Paris
+
+Against Treasuries, the German borrowing spree narrowed the gap by almost a point. The US ten-year
+yielded 212 basis points more than the Bund at the end of 2024 and 120 at the end of 2025, and the
+spread reached a low of 113 on 14 April. It has since widened to 169 as the Fed hiked twice and the
+Treasury curve priced more (Andra Markets 2026-154, 2026-164). Against France the picture is the
+reverse: Germany borrows more and pays relatively less. The OAT-Bund spread hit 176 basis points on
+23 October, the widest since 2011, and was 125 on 9 December after S&P kept France at A+ with a
+negative outlook (Andra Markets 2026-142, 2026-160). Italy now borrows more cheaply than France,
+a hierarchy that has held since August.
+On Friday morning the benchmark ten-year Bund traded at 3.12% and the OAT at 4.45%, FXStreet
+reported, a gap of about 133 basis points. The reason Germany can borrow €210 billion without paying
+a French premium is the starting point: general government debt of about 63% of GDP against about
+113% in France at the end of 2024 on Eurostat data, and a constitutional limit that still binds outside
+defence and the funds. Investors are lending to Germany’s balance sheet, not to its budget. That
+cushion shrinks each year the deficit stays above 4%, and the market will watch the 2028 gap more
+closely than the 2027 total.
+
+212 → 120 →
+169bp
+
+a premium for
+the brake
+
+Exhibit 4. German GDP by quarter since 2024 (% change on the previous quarter, price, seasonally and calendar
+adjusted)
+
+a solid first half, then a stall
+
+0.5
+0.4
+
++0.3
+
+0.3
+0.2
+
++0.2
++0.1
+
++0.1
+
+0.0
+
+−0.2
+
++0.3
+
++0.2
+
+0.1
+
+−0.1
+
++1.2% y/y, best
+since at least
+2024
+
++0.4
+
++0.1
+0.0
+
+0.0
+
+Q2 25
+
+Q3 25
+
+−0.1
+
+Q1 24
+
+Q2 24
+
+Q3 24
+
+Q4 24
+
+Q1 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: Federal Statistical Office (Destatis), press release no. 409 of 25 November 2026 (detailed results for the third quarter).
+
+3.5 The Growth
+machinery
+−3.5% q/q
+
+Surveys up, investment down
+
+The money has not yet reached the national accounts. GDP rose 0.1% in the third quarter, revised
+down from 0.2%, after 0.4% and 0.3% in the first half; it was 1.2% higher than a year earlier.
+Government consumption rose 0.3%, but gross fixed capital formation fell 1.2%, with machinery and
+equipment down 3.5%, and exports fell 1.0%. ‘Economic growth slowed in the third quarter’, said
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BORROWING BIG
+
+4 OF 6
+
+PMI 55.0,
+highest since
+2022
+
+Destatis president Ruth Brand. About 45.7 million people were in work, 222,000 fewer than a year
+earlier. Private investment is falling while public investment is promised, which is the gap the funds
+are meant to close.
+
+jobs −222,000
+on the year
+
+The surveys say the turn is coming. The Ifo business climate rose for a seventh month to 90.6 in
+November, its highest since spring 2023, with current conditions at 89.4 and expectations at 91.9,
+though manufacturing and construction weakened. The HCOB flash manufacturing PMI rose to 55.0
+and the composite to 55.0, the highest since March 2022. Commerzbank’s Jörg Krämer sees ‘hope that
+the German GDP will continue to recover’, but expects growth to ‘remain moderate in 2027 due to the
+lack of reforms, Trump’s tariffs, and Chinese competition’. Inflation eased to 2.6% in November, 2.7%
+on the harmonised measure. A fiscal boost into an economy running at 55 on the PMI is what keeps the
+ECB hiking.
+
+Ifo: 7 rises
+in a row
+
+4.0 The DAX
+
+high 26,772
+on 12 Nov
+
+EUR/USD
+−8.1% in 2026
+
+Up in euros, down in dollars
+
+German shares have not taken the fiscal story at face value either. The DAX closed at 25,315.6 on
+Friday, down 1.1% on the day, 3.4% higher than at the end of 2025 and 5.4% below its record close of
+26,772 on 12 November. With the euro down from $1.1747 to $1.0791 this year, it has lost 5.0% in
+dollars (Andra Markets arithmetic; 2026-168). The defence trade that led in 2025 has split:
+Rheinmetall has lost almost half its value this year, with its worst day on reports in June that Berlin
+would drop plans for six warships (Andra Markets 2026-168). Investors are asking how much of the
+announced money reaches contractors, and when. The index’s 5.4% retreat from its record began two
+weeks before the budget vote, so it is a verdict on rates and earnings more than on Berlin.
+The currency shows which part of the story the market trades. The euro has fallen 8.1% against the
+dollar this year, from $1.1747 to $1.0791, while the gap between US and German ten-year yields
+widened from 120 to 169 basis points (Andra Markets arithmetic). A fiscal expansion that markets
+feared would usually weaken the currency through a risk premium; here the euro has followed the rate
+differential instead, as it did when the dollar reached a 52-week high (Andra Markets 2026-158).
+Investors are pricing German borrowing as a supply of safe assets, not as a credit risk, and that keeps
+the Bund the euro area’s benchmark even as its volume grows. A weaker euro also flatters German
+exporters, the one channel through which this year’s rate gap helps growth.
+
++3.4% in €,
+−5.0% in $
+
+the spread, not
+the deficit
+
+Exhibit 5. The Bund curve: 2-, 10- and 30-year yields since January 2024 (%; 30-year minus 2-year, bp)
+30-YEAR (R1) 3.70
+
+10-YEAR (R1) 3.24
+
+2-YEAR (R1) 3.03
+
+2026: the ECB lifts the short end
+
+4.00
+3.70
+
+steep in 2025,
+flat again now
+
+3.50
+3.24
+3.03
+3.00
+
+2.50
+2.00
+
+30-year minus 2-year (bp)
+100
+
+0
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+BUNDESBANK, DAILY, 02JAN2024-10DEC2026
+
+Andra Markets
+
+Source: Deutsche Bundesbank, term structure of listed Federal securities (Svensson method), residual maturities of 2, 10 and 30 years,
+daily, 2 January 2024 to 10 December 2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BORROWING BIG
+
+5 OF 6
+
+Exhibit C. What to watch
+
+Date
+
+Event
+
+What it tells us
+
+15 Dec (Tue)
+
+ZEW economic sentiment
+
+whether investors share the Ifo’s optimism
+
+16 Dec (Wed)
+
+HCOB flash PMIs, December
+
+whether the 55 readings hold
+
+17 Dec (Thu)
+
+ECB decision; Ifo, December
+
+a third hike; an eighth Ifo rise
+
+18 Dec (Fri)
+
+GfK consumer climate, January
+
+whether households feel the recovery
+
+2nd half Dec
+
+Finance Agency 2027 issuance plan
+
+the gross supply behind the €210bn
+
+1 Jan 2027
+
+2027 budget takes effect, after the Bundesrat
+
+the first €210bn year begins
+
+Late Jan 2027
+
+Destatis flash GDP, Q4 2026
+
+whether the stall ended
+
+2027
+
+2028 budget and financial plan
+
+how the €25bn gap is closed
+
+Sources: FXStreet and LiteFinance weekly calendars (11 December); ECB; Deutsche Finanzagentur (the 2026 plan appeared on 18
+December 2025); Destatis release pattern; Euronews via MLQ.
+
+5.0 Our Reading
+
+10y range
+3.0-3.6%
+
+A safe borrower with a growth problem
+
+Germany is borrowing on a scale it last saw in the pandemic, and the Bund market is treating it as the
+euro area’s safe asset all the same. The fiscal premium was charged in 2025, when the curve steepened
+by almost a point; this year the ECB has set the level and the curve has flattened. We expect the tenyear Bund to trade between 3.0% and 3.6% in the first half of 2027, anchored by the ECB’s last hikes,
+with the long end steepening again once the ECB stops and the 2027 supply arrives. The spread to
+France should stay above 100 basis points while Paris has no budget majority. The weak link is
+growth: unless investment turns, the borrowing buys defence and interest, not output.
+
+reading: Germany borrows big and still borrows cheap. the fiscal
+premium was paid in 2025; the test for 2027 is whether the money
+turns into investment and growth
+Methodology and Source Notes
+Method. This report uses Deutsche Bundesbank daily yields from its term structure of listed Federal securities (Svensson zero-coupon
+estimates at 2, 10 and 30 years), which differ by a few basis points from benchmark-bond quotes (3.15% on 10 December on Trading
+Economics; 3.12% on 11 December morning on FXStreet); the US 10-year constant-maturity yield (DGS10) and OECD monthly
+long-term rates via FRED; the Finance Agency’s 2026 issuance outlook (18 December 2025); Destatis press release no. 409 (25
+November) and preliminary November inflation; budget figures from the Bundestag record and Euronews as reported by MLQ, and
+The Local; the Ifo index via Commerzbank Economic Research (24 November); HCOB flash PMIs via investingLive and FXStreet
+(23 November); Deutsche Bank Research; Eurostat debt ratios for 2024 (rounded); the OAT-Bund spread of 9 December from CNBC
+via Andra Markets 2026-160. DAX and EUR/USD are Yahoo Finance closes; the DAX record is a closing high. The 2026
+Bundesbank figure for 11 December is excluded as a provisional estimate. Data as of 11 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Deutsche Bundesbank; FRED (US Treasury, OECD); Deutsche Finanzagentur; Destatis; Deutscher Bundestag;
+Euronews; MLQ; The Local; Commerzbank; Ifo; HCOB/S&P Global; investingLive; FXStreet; LiteFinance; Trading Economics;
+CNBC; Eurostat; Deutsche Bank Research; Yahoo Finance; Andra Markets 2026-142, 2026-154, 2026-158, 2026-160, 2026-164 and
+2026-168.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BORROWING BIG
+
+6 OF 6
+
+watch: 2028
+gap, capex

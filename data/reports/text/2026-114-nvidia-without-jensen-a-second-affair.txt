@@ -1,0 +1,743 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · Semiconductors
+
+Thematic Research
+
+Report No. 2026-114 · Thursday, 12 November 2026
+
+S pecial R eport · L eadership C risis
+
+Nvidia Without Jensen? A
+Second Affair, a Board Ready to
+Act and the Succession Question
+On 11 November The New York Times reported that Jensen Huang had a relationship with
+Kimberly Powell, an Nvidia vice-president who reports to him, days after he admitted an
+affair with a woman US intelligence suspects of spying for China. The Wall Street Journal
+then reported that Nvidia’s board was preparing to oust him and could meet as soon as
+Wednesday. The shares fell as much as 8.6% after hours. This report explains what was
+reported, how the board can act, the succession options, the precedents and what each
+outcome would mean for the world’s most important AI company, days before its results.
+Global Markets Research · Equity Research Desk
+
+~2.9%
+
+the decision
+is the board’s
+
+Prepared by Andra Markets
+
+Coverage summary. According to five people who worked at Nvidia and spoke to the New York
+Times, Huang, 63, had an extramarital relationship with Kimberly Powell, 48, vice-president of health
+care, who reports to him and joined the company in 2008; both are married to other people, and the
+two were reportedly filmed being affectionate at a San Jose hotel in March. Nvidia declined to
+comment, Powell did not respond and Huang declined to discuss it. Nvidia’s code of conduct requires
+employees to avoid conflicts of interest from personal relationships. Hours later the Wall Street Journal
+reported, citing people familiar, that the board was preparing to oust Huang and could meet as soon as
+Wednesday to decide his future. The shares, which had closed 2.9% higher at $173.73, fell between 3%
+and 8.6% after hours. Polymarket odds of Huang leaving by year-end jumped to about 31% even
+before the Journal’s report. This is now a governance crisis, not only a national-security story. As of
+writing, Nvidia had not announced any decision.
+N vidia , W ed close
+
+E xit odds (P olymarket )
+
+R esults
+
+CEO since
+
+$173.73
+
+~31%
+
+17 Nov
+
+1993
+
+−8.6% after hours (CNBC)
+
+before the WSJ report
+
+Q3 guide $108B
+
+co-founder; ~4% stake
+
+from personal
+to governance
+
+Exhibit 1. NVIDIA share price this week ($)
+
+−8.6% after hours on the WSJ report
+
+NVIDIA share price ($)
+$200.00
+
+$186.64
+
+$178.67
+
+$168.80
+
+$173.73
+$158.80
+
+$150.00
+
+a week of
+shocks
+
+$100.00
+
+$50.00
+
+$0.00
+
+Fri 6 Nov
+
+Mon 9 Nov
+
+Tue 10 Nov
+
+Wed 11 Nov
+
+Wed after hours (low end)
+
+Sources: The Wall Street Republic; Motley Fool; investingLive (Wed close $173.73); CNBC (−8.59% after hours, shown as the low end).
+After-hours prices are indicative.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA LEADERSHIP
+
+1 OF 7
+
+1.0 Executive Summary
+
+Eight points
+
+1. A second, different allegation. Unlike the Alice Huang affair, the Powell report concerns a direct
+subordinate, which engages Nvidia’s conflict-of-interest rules and the board’s duty to oversee the chief
+executive.
+
+2. board
+
+2. The board is reportedly ready to act. The Wall Street Journal reported preparations to oust Huang,
+with a meeting as soon as Wednesday. Nothing had been announced at the time of writing.
+
+~4%
+
+3. The board has the power. Huang owns about 4% of Nvidia and holds no super-voting shares;
+Nvidia is a Delaware company with a single share class, and he is one of 11 directors.
+
+4. pressure
+
+4. Pressure from Washington and investors. Senator Kevin Cramer called for his resignation, citing
+extortion risk; Larry Kudlow urged him to step down; President Trump has backed him; House chairs
+are preparing subpoenas.
+5. No public successor. Huang runs Nvidia with about 60 direct reports and the company has not
+named a successor. Commentators have floated options such as a leave of absence with executive Ian
+Buck stepping in.
+
+6. middle way
+
+8. Our reading. The business is the strongest in the industry, which is why the board faces a genuine
+trade-off: the cost of a chief executive under multiple investigations versus the cost of losing the
+founder who built it. Either way, key-person risk is now explicit in the share price.
+
+2.0 What Was Reported
+
+five sources
+
+3. power
+
+5. succession
+
+6. A middle way exists. Governance experts quoted by Fortune suggest ‘stay, with less’: Huang
+remains but with a second-in-command, clearer succession planning and stronger board oversight.
+7. Results on 17 November. Whatever the board decides will shape the earnings call and the requested
+congressional briefing the next day.
+
+8. reading
+
+1. second report
+
+The Times and the Journal
+
+The New York Times cited five people who worked at Nvidia. According to them, the relationship
+between Huang and Powell, vice-president of health care, who reports to him, was discussed inside the
+company; CNBC reported that the two were captured on camera being affectionate at a San Jose hotel
+in March, during a company conference. Crypto Briefing noted that Nvidia’s code of conduct requires
+employees to avoid conflicts of interest involving personal relationships and that the company declined
+to comment. The Wall Street Journal’s subsequent report, summarised by Techmeme, said the board
+was preparing to oust Huang, following its investigation into the Alice Huang affair, and planned to
+meet as soon as Wednesday. These are press reports based on unnamed sources; neither Nvidia nor the
+individuals have confirmed them.
+Exhibit A. Status of the main claims
+
+Claim
+
+Status
+
+Source
+
+Affair with Alice Huang
+
+admitted by Huang (8 Nov memo)
+
+Nvidia
+
+Alice Huang suspected of working for Chinese
+intelligence
+
+reported US intelligence assessment
+
+NYT, FT
+
+≥$7.5B of chips reached Chinese firms via a linked
+network
+
+reported, unverified
+
+The
+Information
+
+Relationship with Kimberly Powell, a direct report
+
+reported by five people; not
+confirmed
+
+NYT
+
+Board preparing to oust Huang
+
+reported by people familiar
+
+WSJ
+
+Board investigation led by Wachtell Lipton and Joon H.
+Kim
+
+confirmed
+
+Nvidia
+
+Huang continuing as CEO
+
+official position until a board
+decision
+
+Nvidia
+
+Andra Markets classification as of 12 November 2026; no finding of fact.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA LEADERSHIP
+
+2 OF 7
+
+7. timing
+
+3.0 How the Board Can Act
+
+~4%
+
+Power, process and people
+
+Nvidia is a Delaware corporation with a single class of shares. Unlike Meta’s Mark Zuckerberg or
+Alphabet’s founders, Huang has no super-voting stock; he owns about 4% of the company, according
+to Forbes. The board appoints and dismisses the chief executive, and Huang is one of its 11 members.
+Fortune notes that Nvidia has no board chair, and governance experts it quoted described a board with
+decades-long ties to Huang. Trending Topics, citing the New York Times, reported that Huang has
+treated the board mainly as a governance requirement. Those features cut both ways: the board has the
+legal power to remove him, but it has historically deferred to him, and it must now judge whether he
+was candid with it. One expert told Fortune that a failure to be candid with the board could still cost
+Huang his job.
+Exhibit 2. Control : Huang ’s stake vs a controlling position (%)
+
+no super-voting shares
+
+% of Nvidia
+60%
+
+50%
+
+50%
+40%
+30%
+20%
+10%
+
+4%
+
+0%
+
+Huang’s stake (Forbes)
+
+Votes needed to control the board
+
+Sources: Forbes via PopTV Culture (about 4%); Trending Topics (single share class, 11 directors).
+
+Exhibit B. Nvidia’s board of directors (as of the FY2026 annual report)
+
+Director
+
+Background (as listed)
+
+Jensen Huang
+
+Founder, President and CEO
+
+Tench Coxe
+
+former Managing Director, Sutter Hill Ventures
+
+John O. Dabiri
+
+Professor of Aeronautics, Caltech
+
+Dawn Hudson
+
+director
+
+Harvey C. Jones
+
+director
+
+Melissa B. Lora
+
+director
+
+Stephen C. Neal
+
+director
+
+A. Brooke Seawell
+
+director
+
+Aarti Shah
+
+director
+
+Mark A. Stevens
+
+director
+
+Source: NVIDIA Form ARS FY2026 (signatures and corporate information). Simplified; composition may have changed.
+
+4.0 The Options
+
+three paths
+
+Stay, step back or leave
+
+The board has three broad options. First, ‘stay, with less’: Governance expert Schloetzer told Fortune
+he did not expect a binary stay-or-go decision and that the board could appoint a clear second-incommand, communicate more openly about succession planning and reshuffle board seats to
+strengthen oversight. Second, a temporary step back: CNBC’s Jim Cramer proposed that Huang take
+leave while executive Ian Buck steps in, paired with strong earnings and a large buyback. Third,
+departure, which the Wall Street Journal reports the board is preparing. Senator Kevin Cramer told
+Politico that the potential for extortion was too great for someone overseeing such sensitive
+technology, and Larry Kudlow urged Huang to step down; President Trump has said he backs Huang.
+Fund manager Gary Black has questioned whether he can stay and expects many portfolio managers to
+reduce positions.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA LEADERSHIP
+
+3 OF 7
+
+Delaware,
+one class
+
+Exhibit C. The board’s options
+
+Option
+
+What it means
+
+Market read
+
+Stay, with less
+
+Huang remains; deputy named; succession plan;
+stronger oversight
+
+relief, with a lasting governance discount
+
+Leave of
+absence
+
+interim leader during the investigation
+
+uncertainty until findings; continuity risk
+
+Departure
+
+new or interim CEO; Huang possibly remains a
+shareholder
+
+sharp initial reaction; focus on succession
+and strategy
+
+Sources: Fortune (Schloetzer); Yahoo Finance and BeInCrypto (Cramer proposals); WSJ via Techmeme. Andra Markets framing; no
+prediction.
+
+Exhibit 3. Polymarket odds that Huang leaves by year -end (%)
+Polymarket: CEO resigns or is removed by year-end (%)
+~40%
+
+before the WSJ report
+
+~31%
+~30%
+
+~20%
+
+~10%
+
+~0%
+
+After the NYT report (before WSJ)
+Source: Crypto Briefing (about 31% after the NYT report, before the WSJ report).
+
+4.5 The Case For and Against Keeping Him
+
+How the board may weigh it
+
+The case for keeping Huang. He co-founded Nvidia in 1993, steered it through near-failure and built
+the CUDA software ecosystem that underpins its dominance; customers, partners and engineers are
+closely tied to him. The business is at a record, results are days away and the board says it has no
+evidence that secrets or national security were compromised. Removing a founder abruptly could
+unsettle employees and customers and hand rivals an opening. Supporters, including President Trump,
+argue the issues are personal.
+
+against
+
+for
+
+The case against. Two reported relationships, one with a suspected foreign intelligence asset whose
+network allegedly moved restricted chips to China, and one with a direct report, raise questions of
+judgement, disclosure and compliance with Nvidia’s own code of conduct. Commentators such as
+Transformer’s Shakeel Hashim argue he appears to have misled employees and investors. Lawmakers
+of both parties are pressing, a Justice Department probe of Megaspeed is under way and a class action
+has been filed. A chief executive under multiple investigations may impair relationships with
+Washington, which controls Nvidia’s export licences.
+
+4.7 Who Could Lead Nvidia
+
+The succession gap
+
+Nvidia has not named a successor, and its flat structure, with around 60 people reporting to the chief
+executive, means there is no obvious chief operating officer in waiting. Chief financial officer Colette
+Kress, who signs Nvidia’s filings with Huang, is the most visible senior executive to investors. Jim
+Cramer suggested Ian Buck, who leads Nvidia’s accelerated computing business, as an interim leader.
+Fortune quoted a governance expert questioning whether the current board is equipped to choose a
+successor. A credible succession plan, internal or external, would likely matter more to investors than
+the identity of any interim leader.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA LEADERSHIP
+
+4 OF 7
+
+no named
+successor
+
+5.0 Precedents
+
+How other boards handled their CEOs
+
+Corporate history offers some reference points, none identical. Intel’s Brian Krzanich resigned in 2018
+after the board found he had breached a policy on relationships with employees. McDonald’s
+dismissed Steve Easterbrook in 2019 over a consensual relationship with an employee. Founder exits
+are rarer and more disruptive: Uber’s Travis Kalanick resigned in 2017 under investor pressure after a
+culture investigation; Apple’s board removed Steve Jobs from operational control in 1985, a decision
+that preceded a decade of struggle before his return. Planned founder successions, such as Tim Cook
+succeeding Jobs at Apple in 2011, have tended to preserve value, which is why succession planning is
+the key variable for Nvidia. What distinguishes Nvidia is scale: no company of comparable value and
+importance has replaced its founder under these circumstances.
+
+Intel,
+McDonald’s,
+Uber, Apple
+
+Exhibit D. Selected precedents (context only)
+
+Company
+
+Year Situation
+
+Outcome
+
+Apple
+
+1985 founder sidelined by the board
+
+years of difficulty; Jobs returned
+1997
+
+Apple
+
+2011
+
+continuity
+
+Uber
+
+2017 founder resigned under investor pressure
+
+new CEO from outside
+
+Intel
+
+2018 CEO breached relationship policy
+
+resigned
+
+McDonald’s 2019 CEO relationship with employee
+
+dismissed
+
+Nvidia
+
+pending
+
+planned founder succession (Cook)
+
+2026 founder CEO; two reported affairs; national-security
+probe
+
+Sources: widely reported historical events. Different facts and policies; not predictive.
+
+6.0 The Business at Stake
+
+$108B guide
+
+Fundamentals vs leadership
+
+The crisis does not change Nvidia’s order book in the short term. Revenue rose 106% to $96.2 billion
+in the quarter to July and is guided at $108 billion for the quarter to October; CoreWeave, a major
+customer, raised its capex guidance this week. But Nvidia’s strategy, customer relationships and
+product cadence are closely identified with Huang, and Bernstein has highlighted key-person risk
+given his roughly 60 direct reports. The market has already priced part of this: Nvidia lost about $430
+billion of value on Monday and Tuesday and is on course for a sixth straight weekly decline, according
+to CNBC. Huang personally lost about $15 billion of paper wealth, according to Billionaires.Africa.
+Exhibit 4. NVIDIA quarterly revenue ($ billion )
+
+the business he built
+
+NVIDIA quarterly revenue ($ billion)
+$120B
+
+$108B
+$96B
+
+$100B
+
+$82B
+$80B
+
+$68B
+$57B
+
+$60B
+
+$44B
+
+$47B
+
+Q1 FY26
+
+Q2 FY26
+
+$40B
+$20B
+$0B
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Q3 FY27 guide
+
+Source: NVIDIA releases; Q3 FY27 guidance.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA LEADERSHIP
+
+5 OF 7
+
+~106%
+
+Exhibit 5. Market value lost , 9-10 November ($ billion )
+NVIDIA market value lost ($ billion)
+$500B
+
+$430B
+$400B
+$300B
+
+$192B
+
+$200B
+$100B
+$0B
+
+Mon 9 Nov
+
+Mon-Tue (Reuters)
+
+Sources: CNN via Quantisnow; Reuters via Khaama.
+
+6.5 The Earnings Call on 17 November
+
+five questions
+
+What investors will want to hear
+
+The results call will be the first time Nvidia addresses investors after the reports. Beyond the numbers,
+investors will want to know who leads the call and the company; the scope and expected timing of the
+board investigation; whether customers or partners have reacted; any changes to export-compliance
+controls for overseas cloud partners after the Megaspeed reports; and whether guidance for the fourth
+quarter reflects any effect on sovereign or international deals. A strong quarter would show the
+business is intact; it would not, on its own, resolve the governance question.
+
+7.0 What to Watch
+
+The next seven days
+
+Exhibit E. Calendar
+
+Date
+
+Event
+
+Why it matters
+
+Any time
+
+board announcement
+
+CEO decision
+
+11-12 Nov
+
+Huang’s reply to House chairs; possible subpoena
+
+political pressure
+
+17 Nov
+
+Q3 FY27 results and call
+
+who speaks for Nvidia; demand
+
+18 Nov
+
+requested closed-door briefing
+
+national-security angle
+
+Weeks ahead
+
+Wachtell Lipton findings
+
+scope of the investigation
+
+Ongoing
+
+DOJ probe of Megaspeed; class action
+
+legal exposure
+
+Andra Markets selection.
+
+Exhibit F. Andra Markets scenarios
+
+Scenario
+
+What happens
+
+Likely read
+
+Huang stays,
+constrained
+
+deputy named; oversight strengthened;
+strong results
+
+rebound, but governance discount persists
+
+Interim leadership
+
+Huang steps back pending findings
+
+volatility; focus on continuity and guidance
+
+Huang departs
+
+board announces succession
+
+sharp initial fall; recovery depends on
+successor and results
+
+Andra Markets scenarios; no probabilities assigned; no finding on any allegation. Not a recommendation on any security.
+
+8.0 Investor FAQ
+
+Short answers
+
+Has Huang been fired? Not as of writing. The Wall Street Journal reported that the board was
+preparing to oust him; Nvidia had not announced a decision.
+
+Q2
+
+Can the board remove a founder? Yes. Huang owns about 4% and has no special voting rights; the
+board appoints and dismisses the CEO.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA LEADERSHIP
+
+6 OF 7
+
+Q1
+
+~4%
+
+Does this change demand for Nvidia chips? Not directly or immediately. The risks are leadership
+continuity, regulation and investor confidence. These answers are educational, not recommendations.
+
+reading: the board, not the market, now decides Nvidia’s next chapter.
+the business is intact; the question is who leads it
+Methodology and Source Notes
+Method. This report summarises reporting by the New York Times, the Wall Street Journal (via Techmeme), CNBC, Yahoo Finance,
+Fortune, Crypto Briefing, BeInCrypto, TechCrunch, Trending Topics, Transformer and others, plus Nvidia filings and statements, as of
+12 November 2026. All allegations are unconfirmed unless stated; Andra Markets makes no finding of fact about any person. Not a
+recommendation on any security. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. New York Times (as reported); Wall Street Journal (via Techmeme); CNBC; Yahoo Finance; Fortune; Crypto
+Briefing; BeInCrypto; TechCrunch; Trending Topics; Transformer; PopTV Culture (Forbes); Billionaires.Africa; investingLive;
+NVIDIA Form ARS FY2026; Andra Markets 2026-105 and 2026-112.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA LEADERSHIP
+
+7 OF 7
+
+Q3
