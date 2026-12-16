@@ -8,7 +8,7 @@ Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
 LEGAL_UPDATED = "2026-12-09"
-PRIVACY_UPDATED = "2026-12-06"
+PRIVACY_UPDATED = "2026-12-16"
 
 LEGAL = [
     ("publisher", "Who publishes this site",
@@ -291,6 +291,16 @@ PRIVACY = [
      "answer and to limit excessive requests. It also keeps and serves the leagues: the public names, "
      "scores and tables, which your browser asks it for when you open the Leagues page or play a league "
      "session. It keeps and serves the forum's messages and the profiles of those who fill one in, photo included. It keeps the result of the division test with the account of whoever takes it, and the reports of the mock interviews of the Interview simulator with the account of whoever finishes them signed in. Nothing is sent to it unless you use the account page, the division test, the Interview simulator or Your interviews while signed in, the Leagues page or the league session of the Trading Simulator.</li>"
+     "<li><b>The Andra Markets MCP server</b> lets you connect an AI assistant of your own to what this site "
+     "publishes (<a href=\"../research/\">Research Library</a>, Connect your AI). It runs on Supabase, needs no "
+     "account and only reads what is already public here: it holds nothing about you and writes nothing. When "
+     "your assistant asks it something, the request comes from your assistant or from its maker's servers, not "
+     "from this site, and carries the name of the document or the words it is looking for; Andra Markets keeps "
+     "no record of what is asked. To limit excessive use, the server counts the calls made from each IP address: "
+     "it does not keep the address, only a code worked out from it from which the address cannot be read back, "
+     "with the number of calls, and deletes it after two days. Supabase processes the IP address to deliver the "
+     "answer, as for the accounts above. What your assistant does with the answers, and what it keeps of your "
+     "conversation, is governed by the privacy policy of whoever provides it.</li>"
      "<li><b>Your browser's speech recognition</b> writes down what you say when you choose to answer aloud in the "
      "<a href=\"../interview-simulator/\">Interview simulator</a>. It is part of your browser, not of this site: "
      "the page asks the browser to listen, and the browser asks you for the microphone. Most browsers send the "
@@ -344,7 +354,8 @@ PRIVACY = [
 
     ("basis", "Legal basis, retention and transfers",
      "<p>Server data is processed for the legitimate interest of delivering a secure website (Article "
-     "6(1)(f) GDPR), and kept by the providers above for the periods their own policies set. If you email "
+     "6(1)(f) GDPR), and kept by the providers above for the periods their own policies set. The count of calls "
+     "that limits the use of the MCP server rests on the same legitimate interest and is deleted after two days. If you email "
      "us, your message is used only to reply, on the same legitimate interest of answering you, and is "
      "deleted within 12 months of the last message, unless it is needed for a legal claim. If you open an "
      "account, your email address, and what you choose to keep in it, such as your mock interview reports, "
