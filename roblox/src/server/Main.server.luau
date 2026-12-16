@@ -293,6 +293,15 @@ local function ideas(player: Player, f: any, d: number)
 	return out
 end
 
+-- The unit price at each of the last 60 closes, for the track-record screen.
+local function track(f: FundState): { number }
+	local out = {}
+	for i = math.max(1, #f.hist - 59), #f.hist do
+		table.insert(out, f.hist[i].u)
+	end
+	return out
+end
+
 local function stateFor(player: Player, d: number, k: number, px: { [string]: number }, prev: { [string]: number })
 	local f = funds[player] :: any
 	local nav = Fund.nav(f, px)
@@ -319,7 +328,11 @@ local function stateFor(player: Player, d: number, k: number, px: { [string]: nu
 	end
 	local lps = {}
 	for _, lp in Config.LPS do
-		table.insert(lps, { id = lp.id, name = lp.name, ticket = lp.ticket, checks = Fund.lpChecks(f, lp, px), raised = f.raised[lp.id] == true, need = { days = lp.days, ret = lp.ret, dd = lp.dd } })
+		local st = Fund.lpStatus(f, lp, d, px, Config)
+		st.id, st.name, st.ticket = lp.id, lp.name, lp.ticket
+		st.checks = Fund.lpChecks(f, lp, px)
+		st.need = { days = lp.days, ret = lp.ret, dd = lp.dd }
+		table.insert(lps, st)
 	end
 	local mk = {}
 	for _, t in Config.TICKERS do
@@ -378,6 +391,9 @@ local function stateFor(player: Player, d: number, k: number, px: { [string]: nu
 			pos = pos,
 			hedges = hedges,
 			maxDD = f.maxDD,
+			dd = Fund.drawdown(f, unit),
+			fees = f.fees,
+			track = track(f),
 			days = f.days,
 			cheapBorrow = d <= f.cheapBorrowUntil,
 			payroll = Staff.payroll(Config, f.staff),
@@ -632,15 +648,17 @@ end
 handlers.lp_pitch = function(_player, f, a)
 	for _, lp in Config.LPS do
 		if lp.id == a.id then
-			if f.raised[lp.id] then
+			local st = Fund.lpStatus(f, lp, current.d, current.px, Config)
+			if st.status == "in" then
 				return false, "Already in"
+			elseif st.status == "out" then
+				return false, "Back in " .. st.back .. (if st.back == 1 then " day" else " days")
 			end
 			local c = Fund.lpChecks(f, lp, current.px)
 			if not (c.days and c.ret and c.dd) then
 				return false, "Not yet"
 			end
-			Fund.addCapital(f, lp.ticket, current.px)
-			f.raised[lp.id] = true
+			Fund.raise(f, lp, current.d, current.px)
 			return true, "Raised " .. Format.money(lp.ticket)
 		end
 	end

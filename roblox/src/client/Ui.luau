@@ -166,9 +166,10 @@ function Ui.bar(parent: Instance, left: string, right: string, frac: number, ord
 	return f
 end
 
+-- Remove what a panel shows; its layout, padding, stroke and scale stay.
 function Ui.clear(parent: Instance)
 	for _, c in parent:GetChildren() do
-		if not c:IsA("UIListLayout") and not c:IsA("UIPadding") then
+		if c:IsA("GuiObject") then
 			c:Destroy()
 		end
 	end

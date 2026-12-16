@@ -24,6 +24,9 @@ export type Hedge = {
 	expires: number,
 }
 export type Day = { d: number, u: number, r: number }
+-- An investor's money in the fund: its units, the unit price it came in at, its
+-- high-water mark for the performance fee, and the day it left (if it did).
+export type Stake = { units: number, inUnit: number, hwm: number, d: number, out: number? }
 export type FundState = {
 	v: number,
 	cash: number,
@@ -37,7 +40,8 @@ export type FundState = {
 	days: number,
 	lastDay: number,
 	hist: { Day },
-	raised: { [string]: boolean },
+	lps: { [string]: Stake },
+	fees: number,
 	cheapBorrowUntil: number,
 	bankRel: number,
 	pitchDay: number,
@@ -46,7 +50,6 @@ export type FundState = {
 
 function Fund.new(aum: number, day: number): FundState
 	return {
-		v = 1,
 		cash = aum,
 		units = aum,
 		pos = {},
@@ -58,11 +61,13 @@ function Fund.new(aum: number, day: number): FundState
 		days = 0,
 		lastDay = day - 1, -- the last day whose close was booked
 		hist = {},
-		raised = {},
+		lps = {},
+		fees = 0,
 		cheapBorrowUntil = -1,
 		bankRel = 2,
 		pitchDay = -1,
 		lastClose = nil,
+		v = 3,
 	}
 end
 
@@ -77,7 +82,18 @@ end
 -- Fill in what older saves lack. Version 2 adds the team, per-bank relationships,
 -- quotes, analysts' ideas and the leverage line.
 function Fund.migrate(f: any, cfg: any)
-	f.raised = f.raised or {}
+	-- version 3: investors hold units, pay fees and can redeem
+	if not f.lps then
+		f.lps = {}
+		for _, lp in cfg.LPS do
+			if f.raised and f.raised[lp.id] then
+				local u = f.dayStartUnit or 1
+				f.lps[lp.id] = { units = lp.ticket / u, inUnit = u, hwm = u, d = f.lastDay or 0 }
+			end
+		end
+	end
+	f.raised = nil
+	f.fees = f.fees or 0
 	f.hedges = f.hedges or {}
 	f.hist = f.hist or {}
 	if not f.staff then
@@ -98,7 +114,7 @@ function Fund.migrate(f: any, cfg: any)
 	f.hiring = f.hiring or { d = -1, interviewed = {}, hired = {} }
 	f.leverageUntil = f.leverageUntil or -1
 	f.cheapBorrowUntil = f.cheapBorrowUntil or -1
-	f.v = 2
+	f.v = 3
 	return f
 end
 
@@ -287,10 +303,105 @@ function Fund.endOfDay(f: FundState, d: number, px: { [string]: number }, prev: 
 		called = called,
 		payroll = payroll,
 	}
-	f.dayStartUnit = u
+	-- investors: fees, then anyone whose drawdown limit is broken takes their money out
+	local fees, redeemed, forced = Fund.investorFlows(f, d, px, u, cfg)
+	f.lastClose.fees = fees
+	f.lastClose.redeemed = redeemed
+	f.lastClose.forced = forced
+	nav = Fund.nav(f, px)
+	f.dayStartUnit = nav / f.units
 	f.dayStartNav = nav
 	f.days += 1
 	f.lastDay = d
+end
+
+-- The drawdown from the peak right now.
+function Fund.drawdown(f: FundState, u: number): number
+	return math.max(0, 1 - u / f.peakUnit)
+end
+
+-- The worst fall from a peak over the last n closes: what an investor checks.
+function Fund.recentDD(f: FundState, n: number): number
+	local first = math.max(1, #f.hist - n + 1)
+	local peak, worst = 0, 0
+	for i = first, #f.hist do
+		local u = f.hist[i].u
+		peak = math.max(peak, u)
+		worst = math.max(worst, 1 - u / peak)
+	end
+	return worst
+end
+
+-- Charge management and performance fees on each investor's units (the unit price
+-- the manager reports stays gross), then pay out any investor whose drawdown limit
+-- is broken, selling pro rata if the fund ends up over its gross limit.
+function Fund.investorFlows(f: FundState, d: number, px: { [string]: number }, u: number, cfg: any): (number, { string }, boolean)
+	local fees = 0
+	local redeemed = {}
+	local dd = Fund.drawdown(f, u)
+	for _, lp in cfg.LPS do
+		local s = f.lps[lp.id]
+		if s and not s.out and s.units > 0 then
+			local fee = cfg.MGMT_FEE_DAILY * s.units * u + cfg.PERF_FEE * math.max(0, u - s.hwm) * s.units
+			s.hwm = math.max(s.hwm, u)
+			local cut = fee / u
+			s.units -= cut
+			f.units -= cut
+			f.cash -= fee
+			fees += fee
+			if dd > lp.dd then
+				f.cash -= s.units * u
+				f.units -= s.units
+				s.units = 0
+				s.out = d
+				table.insert(redeemed, lp.name)
+			end
+		end
+	end
+	f.fees = (f.fees or 0) + fees
+	local forced = false
+	if #redeemed > 0 then
+		local nav = Fund.nav(f, px)
+		local gross = Fund.exposure(f, px)
+		local limit = Fund.maxGross(f, d, cfg) * nav
+		if gross > limit and gross > 0 then
+			forced = true
+			local keep = limit * 0.98 / gross -- a little room for the commission
+			for sym, p in f.pos do
+				local q = if p.qty > 0 then math.floor(p.qty * keep) else -math.floor(-p.qty * keep)
+				Fund.trade(f, sym, q - p.qty, px[sym], cfg.COMMISSION)
+			end
+		end
+	end
+	return fees, redeemed, forced
+end
+
+-- Put an investor's ticket in at today's unit price.
+function Fund.raise(f: FundState, lp: any, d: number, px: { [string]: number })
+	local u = Fund.unit(f, px)
+	Fund.addCapital(f, lp.ticket, px)
+	f.lps[lp.id] = { units = lp.ticket / u, inUnit = u, hwm = u, d = d }
+end
+
+-- Where an investor stands: "open" (can be pitched), "in", or "out" (redeemed,
+-- cooling off until `back`).
+function Fund.lpStatus(f: FundState, lp: any, d: number, px: { [string]: number }, cfg: any): any
+	local s = f.lps[lp.id]
+	local u = Fund.unit(f, px)
+	if s and not s.out then
+		local dd = Fund.drawdown(f, u)
+		return {
+			status = "in",
+			value = s.units * u,
+			ret = u / s.inUnit - 1,
+			dd = dd,
+			mood = if dd > lp.dd * 0.5 then "Watching" else "Calm",
+		}
+	end
+	if s and s.out and d < s.out + cfg.LP_COOL_DAYS then
+		return { status = "out", back = s.out + cfg.LP_COOL_DAYS - d }
+	end
+	return { status = "open" }
 end
 
 function Fund.tier(cfg: any, nav: number): (string, number?)
@@ -304,12 +415,13 @@ function Fund.tier(cfg: any, nav: number): (string, number?)
 	return name, nextAum
 end
 
--- Which of an investor's tests the fund passes.
+-- Which of an investor's tests the fund passes: enough closes on record, the
+-- return since launch, and the worst drawdown over that record (at least 10 days).
 function Fund.lpChecks(f: FundState, lp: any, px: { [string]: number }): { days: boolean, ret: boolean, dd: boolean }
 	return {
 		days = f.days >= lp.days,
 		ret = Fund.unit(f, px) - 1 >= lp.ret,
-		dd = f.maxDD <= lp.dd,
+		dd = Fund.recentDD(f, math.max(lp.days, 10)) <= lp.dd,
 	}
 end
 

@@ -200,6 +200,74 @@ local lpf = Fund.new(10_000_000, 0)
 local c = Fund.lpChecks(lpf, Config.LPS[2], { SPX = 6800 })
 check("pension fund says not yet", not c.days)
 
+-- investors: stakes, 2 and 20, redemptions, the cool-off, old saves
+do
+	local fo = Config.LPS[1]
+	local f = Fund.migrate(Fund.new(10_000_000, 0), Config)
+	f.staff = {}
+	local p0 = { NVDA = 100, SPX = 6800 }
+	Fund.raise(f, fo, 0, p0)
+	check("raise adds the ticket", near(Fund.nav(f, p0), 15_000_000))
+	check("raise keeps the unit", near(Fund.unit(f, p0), 1))
+	check("stake units", near(f.lps.fo.units, 5_000_000))
+	local st = Fund.lpStatus(f, fo, 0, p0, Config)
+	check("status in", st.status == "in" and near(st.value, 5_000_000) and st.mood == "Calm")
+	-- a flat day: management fee only, taken from the investor's units
+	Fund.endOfDay(f, 0, p0, p0, Config)
+	local mgmt = Config.MGMT_FEE_DAILY * 5_000_000
+	check("management fee", near(f.lastClose.fees, mgmt), f.lastClose.fees)
+	check("fees leave the unit alone", near(Fund.unit(f, p0), 1))
+	check("fees cut the investor's units", near(f.lps.fo.units, 5_000_000 - mgmt))
+	-- a 10 % day on a full long: 20 % of the gain over the high-water mark
+	Fund.order(f, "NVDA", "buy", 100, p0, Config, { commission = 0 })
+	local p1 = { NVDA = 110, SPX = 6800 }
+	local u0 = Fund.unit(f, p0)
+	local units0 = f.lps.fo.units
+	Fund.endOfDay(f, 1, p1, p0, Config)
+	local u1 = Fund.unit(f, p1)
+	local expect = Config.MGMT_FEE_DAILY * units0 * u1 + Config.PERF_FEE * (u1 - 1) * units0
+	check("performance fee over the mark", near(f.lastClose.fees, expect, 1e-6), f.lastClose.fees .. " vs " .. expect)
+	check("high-water mark moves up", near(f.lps.fo.hwm, u1))
+	check("fees add up", near(f.fees, mgmt + expect, 1e-6))
+	check("unit gross of fees", u1 > u0 * 1.09)
+	-- a fall past the family office's 10 % limit: it leaves, and the book is sold to pay it
+	f.leverageUntil = -1
+	local p2 = { NVDA = 95, SPX = 6800 }
+	local navBefore = Fund.nav(f, p2)
+	Fund.endOfDay(f, 2, p2, p1, Config)
+	check("redeemed on a broken limit", f.lastClose.redeemed[1] == fo.name, f.lastClose.redeemed[1])
+	check("stake closed", f.lps.fo.units == 0 and f.lps.fo.out == 2)
+	check("nav drops by the payout", Fund.nav(f, p2) < navBefore * 0.7)
+	local gross = Fund.exposure(f, p2)
+	check("within the gross limit after", gross <= Config.MAX_GROSS * Fund.nav(f, p2) * 1.0001)
+	check("unit survives a redemption", near(Fund.unit(f, p2), u1 * 95 / 110, 1e-3), Fund.unit(f, p2))
+	local out = Fund.lpStatus(f, fo, 3, p2, Config)
+	check("cooling off", out.status == "out" and out.back == Config.LP_COOL_DAYS - 1)
+	check("open again later", Fund.lpStatus(f, fo, 2 + Config.LP_COOL_DAYS, p2, Config).status == "open")
+	check("recent drawdown sees the fall", Fund.recentDD(f, 10) > 0.1)
+	-- a big investor leaves a levered fund: everything is cut pro rata to the limit
+	local g = Fund.migrate(Fund.new(10_000_000, 0), Config)
+	g.staff = {}
+	local q0 = { NVDA = 100, MSFT = 100, SPX = 6800 }
+	Fund.raise(g, Config.LPS[2], 0, q0)
+	Fund.order(g, "NVDA", "buy", 100, q0, Config, { commission = 0 })
+	Fund.order(g, "MSFT", "buy", 95, q0, Config, { commission = 0 })
+	local q1 = { NVDA = 94, MSFT = 94, SPX = 6800 }
+	Fund.endOfDay(g, 0, q1, q0, Config)
+	check("pension fund redeems", g.lastClose.redeemed[1] == Config.LPS[2].name)
+	check("forced selling", g.lastClose.forced == true)
+	local gg = Fund.exposure(g, q1)
+	check("back under the limit", gg <= Config.MAX_GROSS * Fund.nav(g, q1) * 1.0001, gg / Fund.nav(g, q1))
+	check("both names cut", g.pos.NVDA.qty < 600_000 and g.pos.MSFT.qty < 570_000)
+	check("nav still positive", Fund.nav(g, q1) > 0)
+	-- an old save with raised flags becomes stakes
+	local old = Fund.new(10_000_000, 0)
+	old.lps = nil
+	old.raised = { pf = true }
+	Fund.migrate(old, Config)
+	check("old raise migrates", old.lps.pf and near(old.lps.pf.units, Config.LPS[2].ticket) and old.raised == nil and old.v == 3)
+end
+
 -- ── pricing ──
 local sig = Pricing.sigma(Config, "SPX")
 check("index sigma", sig == Config.INDEX_VOL)

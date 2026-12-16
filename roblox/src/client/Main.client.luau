@@ -6,6 +6,7 @@ local Players = game:GetService("Players")
 local ProximityPromptService = game:GetService("ProximityPromptService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local TweenService = game:GetService("TweenService")
+local UserInputService = game:GetService("UserInputService")
 
 local Shared = ReplicatedStorage:WaitForChild("Shared")
 local Config = require(Shared:WaitForChild("Config"))
@@ -40,7 +41,7 @@ local scale = Ui.new("UIScale", { Parent = gui })
 local function rescale()
 	local cam = workspace.CurrentCamera
 	if cam then
-		scale.Scale = math.clamp(cam.ViewportSize.Y / 860, 0.6, 1.15)
+		scale.Scale = math.clamp(cam.ViewportSize.Y / 860, 0.45, 1.15) -- phones in landscape are ~390 tall
 	end
 end
 rescale()
@@ -91,10 +92,12 @@ local totalV = stat("SINCE LAUNCH", 3)
 local dayV = stat("DAY", 4)
 
 -- left: the rooms
+-- on a phone the thumbstick owns the bottom-left, so the rooms sit under the title
+local touch = UserInputService.TouchEnabled and not UserInputService.KeyboardEnabled
 local nav = Ui.new("Frame", {
 	BackgroundTransparency = 1,
-	AnchorPoint = Vector2.new(0, 1),
-	Position = UDim2.new(0, 24, 1, -28),
+	AnchorPoint = if touch then Vector2.new(0, 0) else Vector2.new(0, 1),
+	Position = if touch then UDim2.fromOffset(24, 116) else UDim2.new(0, 24, 1, -28),
 	Size = UDim2.fromOffset(170, 0),
 	AutomaticSize = Enum.AutomaticSize.Y,
 	Parent = gui,
@@ -126,7 +129,7 @@ end
 -- right: the open panel
 local panel = Ui.new("Frame", {
 	BackgroundColor3 = Theme.GROUND,
-	BackgroundTransparency = 0.02,
+	BackgroundTransparency = 0,
 	BorderSizePixel = 0,
 	AnchorPoint = Vector2.new(1, 0),
 	Position = UDim2.new(1, -24, 0, 84),
@@ -153,7 +156,32 @@ local body = Ui.new("ScrollingFrame", {
 	Parent = panel,
 })
 Ui.pad(body, 16, 6)
-Ui.list(body, 8)
+local bodyList = Ui.list(body, 8)
+
+-- the panel is as tall as what it shows, up to the screen
+local function maxPanel(): number
+	local cam = workspace.CurrentCamera
+	local h = if cam then cam.ViewportSize.Y / scale.Scale else 860
+	return math.min(720, h - 84 - 40)
+end
+local function fitPanel()
+	local ok, content = pcall(function()
+		return bodyList.AbsoluteContentSize.Y / scale.Scale
+	end)
+	if not ok or content <= 0 then
+		-- no layout engine (offline preview): add up the rows
+		content = 0
+		for _, c in body:GetChildren() do
+			if c:IsA("GuiObject") then
+				content += c.Size.Y.Offset + 8
+			end
+		end
+	end
+	panel.Size = UDim2.fromOffset(340, math.min(maxPanel(), 40 + content + 12))
+end
+pcall(function()
+	bodyList:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(fitPanel)
+end)
 
 -- bottom: a short message after an action
 local toast = Ui.text(gui, "", 15, Theme.FONT_BOLD, Theme.INK, {
@@ -448,22 +476,36 @@ panels.hiring = {
 panels.investors = {
 	title = "Investors",
 	render = function(s)
+		local outside = 0
+		for _, lp in s.lps do
+			if lp.status == "in" then
+				outside += lp.value
+			end
+		end
+		Ui.row(body, "Their money", Format.money(outside), 1)
+		Ui.row(body, "Fees earned", Format.money(s.fund.fees or 0), 2)
+		Ui.bar(body, "Drawdown", Format.share(s.fund.dd or 0, 1), math.clamp((s.fund.dd or 0) / 0.1, 0, 1), 3)
 		local o = 0
 		for _, lp in s.lps do
 			o += 10
-			local head = Ui.new("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, 0, 0, 28), LayoutOrder = o, Parent = body })
+			local head = Ui.new("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, 0, 0, 30), LayoutOrder = o, Parent = body })
 			Ui.text(head, lp.name, 16, Theme.FONT_BOLD, Theme.INK, { Size = UDim2.new(0.6, 0, 1, 0) })
-			Ui.text(head, Format.money(lp.ticket), 16, Theme.FONT_HEAVY, Theme.INK, { Position = UDim2.fromScale(0.6, 0), Size = UDim2.new(0.4, 0, 1, 0), TextXAlignment = Enum.TextXAlignment.Right })
-			local function mark(ok: boolean): string
-				return if ok then "✓" else "✗"
-			end
-			Ui.row(body, lp.need.days .. " days", mark(lp.checks.days), o + 1, nil, 18)
-			Ui.row(body, "Return " .. Format.pct(lp.need.ret, 0), mark(lp.checks.ret), o + 2, nil, 18)
-			Ui.row(body, "Drawdown < " .. Format.share(lp.need.dd), mark(lp.checks.dd), o + 3, nil, 18)
-			if lp.raised then
-				Ui.button(body, "In", "ghost", function() end, { LayoutOrder = o + 4, Size = UDim2.new(1, 0, 0, 30) })
+			Ui.text(head, Format.money(if lp.status == "in" then lp.value else lp.ticket), 16, Theme.FONT_HEAVY, Theme.INK, { Position = UDim2.fromScale(0.6, 0), Size = UDim2.new(0.4, 0, 1, 0), TextXAlignment = Enum.TextXAlignment.Right })
+			if lp.status == "in" then
+				local _, _, r = Ui.row(body, "Since in", "", o + 1, nil, 18)
+				Ui.move(r, lp.ret)
+				Ui.row(body, lp.mood, "Leaves past " .. Format.share(lp.need.dd), o + 2, nil, 18)
+			elseif lp.status == "out" then
+				Ui.row(body, "Redeemed", "Back in " .. lp.back .. "d", o + 1, nil, 18)
 			else
-				Ui.button(body, "Pitch", "primary", function()
+				local function mark(ok: boolean): string
+					return if ok then "✓" else "✗"
+				end
+				Ui.row(body, lp.need.days .. " days on record", mark(lp.checks.days), o + 1, nil, 18)
+				Ui.row(body, "Since launch " .. Format.pct(lp.need.ret, 0), mark(lp.checks.ret), o + 2, nil, 18)
+				Ui.row(body, "Drawdown under " .. Format.share(lp.need.dd), mark(lp.checks.dd), o + 3, nil, 18)
+				local ready = lp.checks.days and lp.checks.ret and lp.checks.dd
+				Ui.button(body, if ready then "Pitch" else "Not yet", if ready then "primary" else "ghost", function()
 					act("lp_pitch", { id = lp.id })
 				end, { LayoutOrder = o + 4, Size = UDim2.new(1, 0, 0, 30) })
 			end
@@ -512,6 +554,7 @@ for _, p in panels do
 	p.render = function(s)
 		Ui.clear(body)
 		inner(s)
+		fitPanel()
 	end
 end
 
@@ -521,10 +564,8 @@ local function open(id: string)
 	end
 	openPanel = id
 	panel.Visible = true
-	local cam = workspace.CurrentCamera
-	local h = if cam then cam.ViewportSize.Y / scale.Scale else 860
-	panel.Size = UDim2.fromOffset(340, math.min(720, h - 84 - 40))
 	render()
+	fitPanel()
 end
 
 ProximityPromptService.PromptTriggered:Connect(function(prompt: ProximityPrompt)
@@ -613,6 +654,88 @@ local function drawBook(s: any)
 	end
 end
 
+-- the investors' wall: your unit price over the last 60 closes and who is in
+local trackUi: any = nil
+local function setupTrack()
+	local rooms = workspace:WaitForChild("AndraFloor"):WaitForChild("Rooms")
+	local screen = rooms:WaitForChild("TrackScreen", 30)
+	if not screen then
+		return
+	end
+	local sg = Ui.new("SurfaceGui", {
+		Adornee = screen,
+		Face = Enum.NormalId.Front,
+		SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud,
+		PixelsPerStud = 40,
+		LightInfluence = 0,
+		Brightness = 1.4,
+		Parent = gui,
+	})
+	local bg = Ui.new("Frame", { BackgroundColor3 = Theme.GROUND, BorderSizePixel = 0, Size = UDim2.fromScale(1, 1), Parent = sg })
+	Ui.text(bg, "TRACK RECORD", 22, Theme.FONT_BOLD, Theme.DIM, { Position = UDim2.fromOffset(28, 16), Size = UDim2.fromOffset(300, 28) })
+	local since = Ui.text(bg, "", 64, Theme.FONT_HEAVY, Theme.INK, { Position = UDim2.fromOffset(28, 46), Size = UDim2.fromOffset(300, 70) })
+	Ui.text(bg, "since launch", 18, Theme.FONT_MEDIUM, Theme.DIM, { Position = UDim2.fromOffset(30, 116), Size = UDim2.fromOffset(300, 22) })
+	local stats = Ui.new("Frame", { BackgroundTransparency = 1, Position = UDim2.fromOffset(28, 156), Size = UDim2.fromOffset(290, 120), Parent = bg })
+	local chart = Ui.new("Frame", { BackgroundTransparency = 1, Position = UDim2.fromOffset(350, 30), Size = UDim2.new(1, -378, 1, -60), Parent = bg })
+	local bars = {}
+	for i = 1, 60 do
+		bars[i] = Ui.new("Frame", { BorderSizePixel = 0, BackgroundColor3 = Theme.INK, AnchorPoint = Vector2.new(0, 1), Visible = false, Parent = chart })
+	end
+	local base = Ui.new("Frame", { BorderSizePixel = 0, BackgroundColor3 = Theme.LINE, Size = UDim2.new(1, 0, 0, 2), Parent = chart })
+	trackUi = { since = since, stats = stats, bars = bars, base = base }
+end
+task.spawn(setupTrack)
+
+local function drawTrack(s: any)
+	local t = trackUi
+	if not t then
+		return
+	end
+	Ui.move(t.since, s.fund.total)
+	Ui.clear(t.stats)
+	local outside = 0
+	local inCount = 0
+	for _, lp in s.lps do
+		if lp.status == "in" then
+			outside += lp.value
+			inCount += 1
+		end
+	end
+	local function stat(l: string, v: string, o: number)
+		local f = Ui.new("Frame", { BackgroundTransparency = 1, Position = UDim2.fromOffset(0, (o - 1) * 28), Size = UDim2.new(1, 0, 0, 24), Parent = t.stats })
+		Ui.text(f, l, 18, Theme.FONT, Theme.DIM, { Size = UDim2.new(0.55, 0, 1, 0) })
+		Ui.text(f, v, 18, Theme.FONT_BOLD, Theme.INK, { Position = UDim2.fromScale(0.55, 0), Size = UDim2.new(0.45, 0, 1, 0), TextXAlignment = Enum.TextXAlignment.Right })
+	end
+	stat("Days", tostring(s.fund.days), 1)
+	stat("Worst drawdown", Format.share(s.fund.maxDD, 1), 2)
+	stat("Investors", inCount .. " of " .. #s.lps, 3)
+	stat("Their money", Format.money(outside), 4)
+	-- the unit price as bars over its range: a rise or a fall is coloured, flat is ink
+	local tr = s.fund.track or {}
+	local lo, hi = math.huge, -math.huge
+	for _, u in tr do
+		lo, hi = math.min(lo, u), math.max(hi, u)
+	end
+	local span = math.max(hi - lo, 1e-6)
+	local n = #tr
+	local w = 1 / math.max(n, 20) -- a short record keeps its bars a readable width
+	for i, b in t.bars do
+		local u = tr[i]
+		if u then
+			local h = 0.08 + 0.92 * (u - lo) / span
+			b.Visible = true
+			b.Position = UDim2.new((i - 1) * w, 1, 1, 0)
+			b.Size = UDim2.new(w, -2, h, 0)
+			local prev = tr[i - 1] or u
+			b.BackgroundColor3 = Theme.dirColor(if u > prev then 1 elseif u < prev then -1 else 0)
+		else
+			b.Visible = false
+		end
+	end
+	t.base.Position = UDim2.new(0, 0, 1, 0)
+	t.base.Visible = n > 0
+end
+
 -- ── where am I ─────────────────────────────────────────────────────────────
 
 local ROOM_NAMES: { [string]: string } = {}
@@ -680,12 +803,14 @@ StateEvent.OnClientEvent:Connect(function(s: any)
 		end
 	end
 	drawBook(s)
+	drawTrack(s)
 	render()
 end)
 
 -- the close: one card, then back to work
 local card = Ui.new("Frame", {
 	BackgroundColor3 = Theme.GROUND,
+	BackgroundTransparency = 0.03,
 	BorderSizePixel = 0,
 	AnchorPoint = Vector2.new(0.5, 0.5),
 	Position = UDim2.fromScale(0.5, 0.45),
@@ -694,9 +819,53 @@ local card = Ui.new("Frame", {
 	Visible = false,
 	Parent = gui,
 })
+local cardScale = Ui.new("UIScale", { Parent = card })
 Ui.stroke(card, Theme.INK)
 Ui.pad(card, 20, 18)
 Ui.list(card, 8)
+
+-- the first day: what the game is, in three lines
+local intro = Ui.new("Frame", {
+	BackgroundColor3 = Theme.GROUND,
+	BackgroundTransparency = 0.03,
+	BorderSizePixel = 0,
+	AnchorPoint = Vector2.new(0.5, 0.5),
+	Position = UDim2.fromScale(0.5, 0.48),
+	Size = UDim2.fromOffset(380, 0),
+	AutomaticSize = Enum.AutomaticSize.Y,
+	Visible = false,
+	Parent = gui,
+})
+Ui.stroke(intro, Theme.INK)
+Ui.pad(intro, 22, 20)
+Ui.list(intro, 10)
+local introShown = false
+local function showIntro(s: any)
+	introShown = true
+	Ui.label(intro, "Day one", 1)
+	Ui.text(intro, "Run your own fund", 30, Theme.FONT_HEAVY, Theme.INK, { LayoutOrder = 2, Size = UDim2.new(1, 0, 0, 36) })
+	Ui.text(intro, Format.money(s.fund.nav) .. " to start. Grow it.", 16, Theme.FONT_MEDIUM, Theme.DIM, { LayoutOrder = 3, Size = UDim2.new(1, 0, 0, 22) })
+	local steps = {
+		{ "Ideas", "Your analyst pitches, you pick." },
+		{ "Orders", "Buy or short at the desks." },
+		{ "Investors", "A good record raises money." },
+	}
+	for i, st in steps do
+		local f = Ui.new("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, 0, 0, 24), LayoutOrder = 3 + i, Parent = intro })
+		Ui.text(f, st[1], 15, Theme.FONT_BOLD, Theme.INK, { Size = UDim2.new(0.3, 0, 1, 0) })
+		Ui.text(f, st[2], 15, Theme.FONT, Theme.DIM, { Position = UDim2.fromScale(0.3, 0), Size = UDim2.new(0.7, 0, 1, 0) })
+	end
+	Ui.text(intro, "Play money. Not investment advice.", 12, Theme.FONT, Theme.DIM, { LayoutOrder = 8, Size = UDim2.new(1, 0, 0, 16) })
+	Ui.button(intro, "Start", "primary", function()
+		intro.Visible = false
+	end, { LayoutOrder = 9 })
+	intro.Visible = true
+end
+StateEvent.OnClientEvent:Connect(function(s: any)
+	if not introShown and s.fund.days == 0 and not s.fund.last then
+		showIntro(s)
+	end
+end)
 
 ToastEvent.OnClientEvent:Connect(function(msg: any)
 	if type(msg) ~= "table" or msg.kind ~= "close" or not msg.last then
@@ -723,10 +892,19 @@ ToastEvent.OnClientEvent:Connect(function(msg: any)
 	if last.called and #last.called > 0 then
 		Ui.row(card, "Note called", table.concat(last.called, ", "), 8)
 	end
+	if last.fees and last.fees > 0 then
+		Ui.row(card, "Fees earned", Format.money(last.fees), 9)
+	end
+	if last.redeemed and #last.redeemed > 0 then
+		Ui.row(card, "Redeemed", table.concat(last.redeemed, ", "), 10)
+		if last.forced then
+			Ui.row(card, "Sold to pay them", "All names, pro rata", 11)
+		end
+	end
 	Ui.button(card, "Next day", "primary", function()
 		card.Visible = false
-	end, { LayoutOrder = 9 })
+	end, { LayoutOrder = 12 })
 	card.Visible = true
-	card.BackgroundTransparency = 1
-	TweenService:Create(card, TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), { BackgroundTransparency = 0.04 }):Play()
+	cardScale.Scale = 0.96
+	TweenService:Create(cardScale, TweenInfo.new(0.2, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), { Scale = 1 }):Play()
 end)

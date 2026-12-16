@@ -279,6 +279,18 @@ local function spawnPoint(parent: Instance, id: string, pos: Vector3, look: Vect
 	s.CFrame = CFrame.lookAt(pos, Vector3.new(look.X, pos.Y, look.Z))
 end
 
+-- A ceiling light for a side room the floor's strips don't reach.
+local function roomLight(parent: Instance, x: number, z: number, w: number)
+	local strip = part(parent, "RoomLight", Vector3.new(w, 0.2, 0.8), CFrame.new(x, HEIGHT - 0.1, z), Theme.LIGHT, Enum.Material.Neon)
+	local l = Instance.new("SurfaceLight")
+	l.Face = Enum.NormalId.Bottom
+	l.Range = 30
+	l.Brightness = 1.4
+	l.Angle = 120
+	l.Color = Theme.LIGHT
+	l.Parent = strip
+end
+
 function Floor.build(): World
 	Lighting.Ambient = Color3.fromRGB(34, 36, 40)
 	Lighting.OutdoorAmbient = Color3.fromRGB(20, 20, 24)
@@ -586,6 +598,7 @@ function Floor.build(): World
 		end
 		text(bg, #Config.BANKS .. " banks · call to compare", 18, Theme.FONT_MEDIUM, Theme.DIM, UDim2.fromOffset(24, 24 + (#Config.PRODUCT_ORDER + 1) * 34), UDim2.fromOffset(420, 26))
 		Bots.chair(rooms, CFrame.new(66, 0, 43))
+		roomLight(rooms, 66, 38, 24)
 		local a = anchor(rooms, "BankPrompt", Vector3.new(64, 4, 37))
 		prompt(a, "Call a bank", "Phone", "bank")
 		sign(rooms, CFrame.new(65, 17, 26), "BANKS", "Call a bank")
@@ -597,22 +610,29 @@ function Floor.build(): World
 	do
 		glassWall(rooms, Vector3.new(-78, 0, 26), Vector3.new(-52, 0, 26))
 		glassWall(rooms, Vector3.new(-52, 0, 34), Vector3.new(-52, 0, 50))
-		for i, x in { -72, -62 } do
-			part(rooms, "Sofa", Vector3.new(7, 1.6, 3), CFrame.new(x, 0.8, 44), Color3.fromRGB(30, 30, 33))
-			part(rooms, "SofaBack", Vector3.new(7, 2.4, 0.8), CFrame.new(x, 2.0, 45.6), Color3.fromRGB(30, 30, 33))
-			local cf = CFrame.new(x, -0.1, 43.3) -- facing into the room
-			Bots.make(people, cf, {
+		-- four investors in armchairs, one per LP the fund can raise from, spaced so
+		-- their name tags don't overlap
+		for i, x in { -76, -70, -64, -58 } do
+			part(rooms, "Armchair", Vector3.new(4, 1.6, 3), CFrame.new(x, 0.8, 44), Color3.fromRGB(30, 30, 33))
+			part(rooms, "ArmchairBack", Vector3.new(4, 2.6, 0.8), CFrame.new(x, 2.1, 45.6), Color3.fromRGB(30, 30, 33))
+			local lp = Config.LPS[i]
+			Bots.make(people, CFrame.new(x, -0.1, 43.3), {
 				seated = true,
-				suit = Theme.SUITS[i + 1],
-				name = if i == 1 then "Pension fund" else "Family office",
-				role = "LP",
+				suit = Theme.SUITS[(i % #Theme.SUITS) + 1],
+				tie = Theme.TIES[(i % #Theme.TIES) + 1],
+				name = lp.name,
+				role = Format.money(lp.ticket),
 			})
 		end
-		part(rooms, "CoffeeTable", Vector3.new(8, 0.3, 3), CFrame.new(-67, 1.6, 38), Theme.DESK_TOP)
-		part(rooms, "CoffeeTableBase", Vector3.new(6, 1.4, 2), CFrame.new(-67, 0.7, 38), Theme.DESK)
+		part(rooms, "CoffeeTable", Vector3.new(20, 0.3, 3), CFrame.new(-67, 1.6, 39), Theme.DESK_TOP)
+		part(rooms, "CoffeeTableBase", Vector3.new(18, 1.4, 2), CFrame.new(-67, 0.7, 39), Theme.DESK)
+		-- your track record on the back wall; each player's own HUD draws on it
+		local track = part(rooms, "TrackScreen", Vector3.new(18, 7.5, 0.3), CFrame.new(-66, 13.5, HALF_Z - 0.4), Theme.MONITOR)
+		track.CanCollide = false
+		roomLight(rooms, -66, 38, 24)
 		local a = anchor(rooms, "LpPrompt", Vector3.new(-67, 4, 36))
 		prompt(a, "Pitch your fund", "Investors", "investors")
-		plant(rooms, Vector3.new(-76, 0, 29))
+		plant(rooms, Vector3.new(-77, 0, 29))
 		sign(rooms, CFrame.new(-65, 17, 26), "INVESTORS", "Raise capital")
 		zone(zones, "investors", -80, -52, 26, 52)
 		spawnPoint(spawns, "investors", Vector3.new(-66, 3, 31), Vector3.new(-66, 3, 44))

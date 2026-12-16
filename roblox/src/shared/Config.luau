@@ -50,13 +50,20 @@ Config.TIERS = {
 	{ aum = 1_000_000_000, name = "Platform" },
 }
 
--- Investors: each writes one ticket, once, when the record meets their bar.
+-- Investors: each writes one ticket when the record meets their bar, pays 2 and 20
+-- (2 % a year of 250 game days, 20 % of gains over its high-water mark), and takes
+-- its money out at the first close past its drawdown limit. It can be pitched again
+-- after LP_COOL_DAYS.
 Config.LPS = {
 	{ id = "fo", name = "Family office", ticket = 5_000_000, days = 3, ret = 0.0, dd = 0.1 },
 	{ id = "pf", name = "Pension fund", ticket = 50_000_000, days = 10, ret = 0.05, dd = 0.1 },
 	{ id = "en", name = "Endowment", ticket = 150_000_000, days = 20, ret = 0.12, dd = 0.08 },
 	{ id = "sw", name = "Sovereign fund", ticket = 800_000_000, days = 40, ret = 0.25, dd = 0.08 },
 }
+
+Config.MGMT_FEE_DAILY = 0.02 / 250
+Config.PERF_FEE = 0.2
+Config.LP_COOL_DAYS = 10
 
 -- Banks you can call. Each quotes four of the products below every day, at its
 -- own markup over fair value; the relationship with each bank is separate.

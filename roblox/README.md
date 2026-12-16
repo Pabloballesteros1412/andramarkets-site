@@ -25,6 +25,19 @@ cheaper borrow for shorts, and an autocallable note (you invest 10% of the fund;
 it pays a coupon when called, and loses below its barrier). Negotiating can
 cut the margin; failing costs relationship with that bank.
 
+## Investors
+
+Four investors sit in the lounge: a family office (A$5M), a pension fund
+(A$50M), an endowment (A$150M) and a sovereign fund (A$800M). Each invests once
+your record passes its bar (days on record, return since launch, worst drawdown
+over that record). Once in, it pays 2 and 20: 2% a year of management fee
+(250 game days a year) and 20% of gains over its own high-water mark, taken
+from its units, so the unit price you report stays gross. Your fees build up
+as "Fees earned". At the first close past its drawdown limit an investor
+redeems at that day's unit price; if paying it leaves the fund over its gross
+limit, every position is cut pro rata. It can be pitched again after 10 days.
+The lounge's back wall shows your own track record (each player sees theirs).
+
 ## Open it in Roblox Studio
 
 1. Install [Rojo](https://rojo.space) 7.4.
@@ -41,6 +54,32 @@ rojo build default.project.json -o AndraFloor.rbxlx
 4. Upload `andra-horse.png` (repo root) to Roblox as an image and paste its
    asset id into `Theme.LOGO` in `src/shared/Theme.luau`. Until then the logo
    slots stay empty: the horse is never redrawn.
+
+## Publish it
+
+1. Build `AndraFloor.rbxlx` as above and open it in Roblox Studio, signed in
+   with the account (or group) that will own the game.
+2. *File → Publish to Roblox As…* → *Create new experience*. Name: **Andra
+   Floor**. Description, for example: "Run your own hedge fund on a trading
+   floor. Hire a team, trade, call the banks, raise money from investors.
+   Play money only." Genre: Simulation. Devices: Computer, Phone, Tablet.
+3. *Game Settings → Security*: turn on *Enable Studio Access to API Services*
+   (to test saving in Studio). Published servers save funds and rankings
+   without it.
+4. On the Creator Hub (create.roblox.com → your experience):
+   - *Places → Configure → Icon*: upload `assets/icon.png` (the horse, 512×512).
+   - *Thumbnails*: upload `assets/thumb-1.jpg` … `thumb-6.jpg`.
+   - Upload `andra-horse.png` under *Development Items → Decals/Images*, copy its
+     asset id into `Theme.LOGO`, rebuild and publish again.
+   - *Questionnaire* (Experience Guidelines / maturity): fill it in. The game
+     has no violence, no real money, no user text; the trading is play money.
+   - *Audience / Access*: start as *Private*, test with a friend on a phone and
+     a computer, then set it *Public*.
+5. Every later change: rebuild, open, *File → Publish to Roblox* (same
+   experience). Running servers move to the new version when they restart.
+
+Before going public, have the game reviewed by andra-legal: it shows options,
+leverage and structured notes to a young audience, with play money.
 
 ## How it is built
 

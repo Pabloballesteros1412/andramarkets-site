@@ -176,6 +176,21 @@ log("new idea after the close", s.ideas[1] and not s.ideas[1].done)
 r = call("fire", { id = s.team[#s.team].id }); log("let go", r.ok, r.msg)
 r = call("goto", { room = "hiring" }); log("goto without a character fails softly", not r.ok, r.msg)
 r = call("lp_pitch", { id = "fo" }); log("family office after 3 days", true, r.msg)
+s = last()
+log("investor states", s.lps[1].status ~= nil and s.lps[1].checks ~= nil, s.lps[1].name .. " " .. s.lps[1].status)
+log("track record sent", #s.fund.track == 3 and s.fund.fees == 0, #s.fund.track .. " closes")
+-- loosen the family office's bar (the server shares this Config) to see a raise
+local keepRet, keepDd = Config.LPS[1].ret, Config.LPS[1].dd
+Config.LPS[1].ret, Config.LPS[1].dd = -1, 1
+local navBefore = s.fund.nav
+r = call("lp_pitch", { id = "fo" }); log("family office invests", r.ok, r.msg)
+s = last()
+log("ticket in the fund", s.fund.nav > navBefore + 4_900_000 and s.lps[1].status == "in", s.lps[1].status)
+r = call("lp_pitch", { id = "fo" }); log("not twice", not r.ok, r.msg)
+for _ = 1, Config.TICKS do NOW += Config.DAY_SECONDS / Config.TICKS; step() end
+s = last()
+log("fees after a close", s.fund.fees > 0, math.floor(s.fund.fees))
+Config.LPS[1].ret, Config.LPS[1].dd = keepRet, keepDd
 -- cheaper borrow: walk days until some bank quotes it, then take it
 local took = false
 for _ = 1, 8 do
