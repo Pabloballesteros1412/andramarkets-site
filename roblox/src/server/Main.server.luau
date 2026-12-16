@@ -3,6 +3,14 @@
 -- player's fund, answers their orders and saves everything.
 
 local DataStoreService = game:GetService("DataStoreService")
+-- no in-game chat (see the client: Roblox's chat window is turned off too)
+pcall(function()
+	local tcs = game:GetService("TextChatService")
+	tcs.ChatWindowConfiguration.Enabled = false
+	tcs.ChatInputBarConfiguration.Enabled = false
+	tcs.BubbleChatConfiguration.Enabled = false
+end)
+
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 

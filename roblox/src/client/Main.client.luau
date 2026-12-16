@@ -30,13 +30,34 @@ local pitchSize = 3
 
 -- ── the screen ─────────────────────────────────────────────────────────────
 
+-- Roblox's own player list and chat stay off: the rankings live on the floor,
+-- and a game for a young audience is simpler without a chat. Core UI can refuse
+-- the call while it loads, so try a few times.
+task.spawn(function()
+	local StarterGui = game:GetService("StarterGui")
+	for _ = 1, 20 do
+		local ok = pcall(function()
+			StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.PlayerList, false)
+			StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.Chat, false)
+		end)
+		if ok then
+			break
+		end
+		task.wait(0.5)
+	end
+end)
+
+-- the HUD keeps clear of Roblox's own buttons along the top
 local gui = Ui.new("ScreenGui", {
 	Name = "AndraHud",
-	IgnoreGuiInset = true,
+	IgnoreGuiInset = false,
 	ResetOnSpawn = false,
 	ZIndexBehavior = Enum.ZIndexBehavior.Sibling,
 	Parent = player:WaitForChild("PlayerGui"),
 })
+pcall(function()
+	gui.ScreenInsets = Enum.ScreenInsets.CoreUISafeInsets
+end)
 local scale = Ui.new("UIScale", { Parent = gui })
 local function rescale()
 	local cam = workspace.CurrentCamera
@@ -162,7 +183,7 @@ local bodyList = Ui.list(body, 8)
 local function maxPanel(): number
 	local cam = workspace.CurrentCamera
 	local h = if cam then cam.ViewportSize.Y / scale.Scale else 860
-	return math.min(720, h - 84 - 40)
+	return math.min(720, h - 84 - 40 - 60) -- less Roblox's top bar
 end
 local function fitPanel()
 	local ok, content = pcall(function()
