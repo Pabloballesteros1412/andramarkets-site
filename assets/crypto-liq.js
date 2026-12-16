@@ -242,6 +242,89 @@
   });
   listCascades(); setInterval(listCascades, 300000);
 
+  // ---- by coin, on OKX: the sums the recorder keeps (worker-cascades/src/totals.js), as a heat map; owner, 16 Dec 2026
+  var M = { el: root.querySelector(".lqm"), h: 24, d: null };
+  var big = function (v) { return v >= 1e9 ? "$" + (v / 1e9).toFixed(2) + "B" : v >= 1e6 ? "$" + (v / 1e6).toFixed(1) + "M" : v >= 1e3 ? "$" + Math.round(v / 1e3) + "K" : "$" + Math.round(v); };
+  var NAME = { 1: "Last hour", 4: "Last 4 hours", 12: "Last 12 hours", 24: "Last 24 hours" };
+  var esc = function (s) { return String(s).replace(/[^A-Za-z0-9 .]/g, ""); };
+  // a squarified treemap: [item, left, top, width, height] for every item, largest first
+  function tiles(items, W, H) {
+    var out = [];
+    (function lay(list, x, y, w, h) {
+      if (!list.length) return;
+      var short = Math.min(w, h), row = [], best = Infinity, s = 0, i = 0;
+      for (; i < list.length; i++) {
+        var s2 = s + list[i].a, mx = list[i].a, mn = list[i].a;
+        row.forEach(function (r) { mx = Math.max(mx, r.a); mn = Math.min(mn, r.a); });
+        var worst = Math.max(short * short * mx / (s2 * s2), s2 * s2 / (short * short * mn));
+        if (worst > best) break;
+        best = worst; row.push(list[i]); s = s2;
+      }
+      var th = s / short, o = 0;
+      row.forEach(function (r) { var l = r.a / th; out.push(w >= h ? [r, x, y + o, th, l] : [r, x + o, y, l, th]); o += l; });
+      if (w >= h) lay(list.slice(i), x + th, y, w - th, h); else lay(list.slice(i), x, y + th, w, h - th);
+    })(items, 0, 0, W, H);
+    return out;
+  }
+  function drawMap() {
+    if (!M.d) return;
+    var v = M.d.hours[M.h], map = M.el.querySelector(".lqm__map"), none = M.el.querySelector(".lqm__none");
+    var sum = v ? v.long + v.short : 0;
+    none.hidden = sum > 0; map.hidden = !(sum > 0);
+    if (!(sum > 0)) { none.textContent = "Nothing was closed on OKX in the " + NAME[M.h].toLowerCase() + "."; return; }
+    // at most 24 tiles: the smaller coins join the rest as "Others"
+    var list = v.coins.slice(0, 23).map(function (c) { return { c: esc(c[0]), l: c[1], s: c[2] }; }), rest = v.coins.slice(23).reduce(function (r, c) { return [r[0] + c[1], r[1] + c[2]]; }, (v.rest || [0, 0]).slice());
+    if (rest[0] + rest[1] > 0) list.push({ c: "Others", l: rest[0], s: rest[1] });
+    list.sort(function (a, b) { return b.l + b.s - a.l - a.s; });
+    var W = map.clientWidth, H = map.clientHeight;
+    list.forEach(function (i) { i.a = (i.l + i.s) / sum * W * H; });
+    var old = {}; [].forEach.call(map.children, function (li) { old[li.getAttribute("data-c")] = li; });
+    tiles(list, W, H).forEach(function (t) {
+      var i = t[0], w = Math.max(0, t[3] - 2), h = Math.max(0, t[4] - 2), tot = i.l + i.s, long = i.l >= i.s, share = (long ? i.l : i.s) / tot;
+      var dom = Math.min(1, (share - .5) * 2.4 + .25), rgb = long ? LONG : SHORT, li = old[i.c] || document.createElement("li");
+      delete old[i.c];
+      li.setAttribute("data-c", i.c);
+      li.style.cssText = "left:" + t[1].toFixed(1) + "px;top:" + t[2].toFixed(1) + "px;width:" + w.toFixed(1) + "px;height:" + h.toFixed(1) + "px;background:radial-gradient(ellipse 70% 70% at 50% 55%,rgba(" + rgb + "," + (.16 + .26 * dom).toFixed(2) + "),rgba(" + rgb + "," + (.02 + .05 * dom).toFixed(2) + ") 100%);box-shadow:inset 0 0 0 1px rgba(" + rgb + "," + (.3 + .4 * dom).toFixed(2) + ")";
+      var side = (long ? "Longs " : "Shorts ") + Math.round(share * 100) + "%", fs = Math.max(11, Math.min(44, Math.sqrt(w * h) / 6.5));
+      li.title = i.c + " · " + big(tot) + " · " + side; li.setAttribute("aria-label", i.c + ", " + big(tot) + " closed, " + side.toLowerCase());
+      li.innerHTML = !(w > 38 && h > 20) ? "" : '<b style="font-size:' + fs.toFixed(1) + 'px">' + i.c + "</b>" +
+        (w > 70 && h > 46 ? '<span style="font-size:' + Math.max(11, fs * .62).toFixed(1) + 'px">' + big(tot) + "</span>" : "") +
+        (w > 120 && h > 90 ? '<i style="font-size:' + Math.max(11, Math.min(14, fs * .36)).toFixed(1) + 'px">' + side + "</i>" : "");
+      if (!li.parentNode) map.appendChild(li);
+    });
+    for (var k in old) map.removeChild(old[k]);
+  }
+  function drawTotals() {
+    var d = M.d, day = d.hours[24], b = day && day.big;
+    M.el.querySelector(".lqm__tot dl").innerHTML = [1, 4, 12, 24].map(function (h) {
+      var v = d.hours[h] || { long: 0, short: 0 }, tot = v.long + v.short;
+      return '<div class="lqm__row"><div><dt>' + NAME[h] + "</dt><dd>" + big(tot) + "</dd></div>" +
+        (tot > 0 ? '<div class="lqm__bar"><span class="is-l" style="width:' + (v.long / tot * 100).toFixed(1) + '%"></span><span class="is-s"></span></div>' : "") +
+        '<div class="lqm__ls"><span>Longs ' + big(v.long) + "</span><span>Shorts " + big(v.short) + "</span></div></div>";
+    }).join("");
+    var p = M.el.querySelector(".lqm__big");
+    p.hidden = !b;
+    if (b) p.innerHTML = "Largest, last 24 hours: <b>" + big(b[0]) + "</b>, a " + (b[2] === "L" ? "long" : "short") + " on " + esc(b[1]) + (b[3] > 0 ? " at $" + (b[3] >= 100 ? fmt(b[3]) : (+b[3]).toPrecision(4)) : "");
+    // until a whole day has been counted, say since when
+    M.el.querySelector("[data-lqm=since]").textContent = d.since && d.at - d.since < 86400000 ? "Counted since " + when(d.since) + "." : "";
+  }
+  function loadMap() {
+    if (!API || !M.el || document.hidden) return;
+    fetch(API + "/totals").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+      if (!d || !d.hours || !d.since) return;
+      M.d = d; M.el.hidden = false; drawTotals(); drawMap();
+    }).catch(function () {});
+  }
+  if (M.el) {
+    M.el.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-h]"); if (!b) return;
+      M.el.querySelectorAll("[data-h]").forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+      M.h = +b.getAttribute("data-h"); drawMap();
+    });
+    addEventListener("resize", drawMap);
+    loadMap(); setInterval(loadMap, 60000);
+  }
+
   var at = new Date(S.since);
   document.querySelector("[data-lq=since]").textContent = "Watching since " + at.toTimeString().slice(0, 5);
   addEventListener("resize", size);

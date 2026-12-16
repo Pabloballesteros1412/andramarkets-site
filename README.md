@@ -514,9 +514,11 @@ dollars with OKX's public list of instruments.
 - **Address:** the site calls `https://andra-cascades.<your workers.dev subdomain>.workers.dev`, set as
   `CASCADES_API` in `tools/build_site.py`; a repository variable `CASCADES_API` overrides it.
 - **Check it:** `<address>/status` says whether it is connected and when it last heard from OKX;
-  `<address>/cascades` lists what it has recorded. The page shows nothing of it until the first
+  `<address>/cascades` lists what it has recorded; `<address>/totals` gives the dollars closed by coin,
+  longs and shorts, over the last 1, 4, 12 and 24 hours (the page's heat map, "By coin, on OKX"; kept in
+  five-minute buckets for a day, so it starts from nothing when first deployed). The page shows nothing of it until the first
   cascade is recorded, and says nothing if the Worker cannot be reached.
-- **Tests:** `cd worker-cascades && npm test` (detection and routes).
+- **Tests:** `cd worker-cascades && npm test` (detection, the sums by coin and routes).
 
 ## Accounts
 
