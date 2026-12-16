@@ -246,12 +246,19 @@ def liq_page(site):
           <p class="lv-read lq__read">Point at a bubble to read it.</p></div>
         <div class="lq__feed"><h2>As they happen</h2><ol aria-live="off"></ol></div>
       </div>
+      <section class="lqm" aria-labelledby="lq-map-h" hidden>
+        <div class="lqm__h"><h2 id="lq-map-h">By coin, on OKX</h2>
+          <div class="filters dd__ranges" role="group" aria-label="Hours on show">{"".join(f'<button type="button" class="chip" data-h="{h}" aria-pressed="{"true" if h == 24 else "false"}">{h}H</button>' for h in (1, 4, 12, 24))}</div></div>
+        <p class="lqm__k">Every coin as large as the sum closed on it, lit amber where longs were forced out and blue where shorts were. <span data-lqm="since"></span></p>
+        <div class="lqm__grid"><div><ul class="lqm__map" aria-label="The sums closed on OKX, coin by coin"></ul><p class="lqm__none" hidden></p></div>
+          <div class="lqm__tot"><dl></dl><p class="lqm__big" hidden></p></div></div>
+      </section>
       <section class="lq__past" aria-labelledby="lq-past-h" hidden>
         <h2 id="lq-past-h">Recorded cascades</h2>
         <p class="lq__past-k">Whenever more than $1M of one side is closed on OKX inside 30 seconds, Andra Markets records it with the two minutes before, to replay here. They come from OKX, not Binance: Binance does not let the recorder in. The last thirty are kept.</p>
         <ol></ol>
       </section>
-      <p class="report__src">Source: Binance futures, live; the recorded cascades are OKX's (perpetual swaps), kept by Andra Markets as they happened, with OKX's mark price for Bitcoin; OKX is smaller than Binance, and also reports at most one closure of each contract a second. Binance reports at most the largest closure of each contract every second, so the true sums are higher. Every coin's closures sit where Bitcoin's price stood at that moment; the price is Binance's mark price. Binance is not reachable from some countries.</p>
+      <p class="report__src">Source: Binance futures, live; the sums by coin and the recorded cascades are OKX's (perpetual swaps), kept by Andra Markets as they happened, with OKX's mark price for Bitcoin; OKX is smaller than Binance, and also reports at most one closure of each contract a second. Binance reports at most the largest closure of each contract every second, so the true sums are higher. Every coin's closures sit where Bitcoin's price stood at that moment; the price is Binance's mark price. Binance is not reachable from some countries.</p>
       <noscript><p class="lv-fail" style="display:block">This page follows Binance's liquidations live in your browser, and needs JavaScript.</p></noscript>
     </section>
     {more(site, LIQ, "../../")}
