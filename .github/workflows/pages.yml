@@ -366,7 +366,7 @@ jobs:
           PROFILE_API: ${{ vars.PROFILE_API }}
           # The cascades recorder's address (worker-cascades/, deployed by cascades-api.yml).
           CASCADES_API: ${{ vars.CASCADES_API }}
-          # The library's MCP server (worker-mcp/, deployed by mcp-api.yml), shown under Research Library.
+          # The Andra Markets MCP server's address, shown under Research Library; empty: the Supabase project's.
           MCP_URL: ${{ vars.MCP_URL }}
           # Accounts (README, Accounts): only to point the site at another Supabase project.
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}

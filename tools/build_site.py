@@ -4151,9 +4151,10 @@ UNI_GROUPS = [("equities", "Equities", "reports"), ("macro", "Macro", "reports")
               ("filings", "Company filings", "filings"), ("funds", "Fund holdings", "filings"),
               ("notes", "Daily notes", "notes")]
 FILINGS = ROOT / "data" / "filings"
-# Where readers connect their own AI to the library: the MCP server (worker-mcp/, deployed by mcp-api.yml), which
-# searches and reads every document of the galaxy. The repository variable MCP_URL overrides it at deploy time.
-MCP_URL = (os.environ.get("MCP_URL", "").strip() or "https://andra-mcp.pabloballesteros141.workers.dev/mcp")
+# Where readers connect their own AI: the Andra Markets MCP server, an edge function of the site's Supabase project
+# (not kept in this repository). It reads the close notes, the library's reports, the calendar, rates, companies and
+# more, read only. The repository variable MCP_URL overrides the address at deploy time.
+MCP_URL = (os.environ.get("MCP_URL", "").strip() or f"{SUPABASE_URL}/functions/v1/mcp")
 
 
 def universe_docs(library, notes):
