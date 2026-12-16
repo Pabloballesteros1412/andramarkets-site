@@ -1,6 +1,17 @@
 {
   "reports": [
     {
+      "slug": "2026-266-alphabet-in-2026",
+      "date": "2026-12-16",
+      "type": "research",
+      "title": "Alphabet in 2026: The Cloud Doubles, Search Slows and Shareholders Pay for the Build",
+      "summary": "Google Cloud revenue doubled and the backlog reached $568bn, but Search grew 12%, capex outran cash flow and GOOGL closed at a 2026 low, down 16.1% this year. The businesses, the bill, the courts and the valuation.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-263-carriers-vs-satellites",
       "date": "2026-12-15",
       "type": "research",
