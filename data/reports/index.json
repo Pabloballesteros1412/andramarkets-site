@@ -1,6 +1,18 @@
 {
   "reports": [
     {
+      "slug": "2026-273-em-sovereign-debt",
+      "date": "2026-12-16",
+      "type": "research",
+      "title": "Tight Spreads, Loose Ends: Emerging-Market Sovereign Debt in 2026",
+      "summary": "EMB is down 1.8% after coupons in 2026 as spreads that hit ~187bp in September widened in Q4. Record issuance and net upgrades, but Argentina at 947bp, Senegal reprofiling, Venezuela at $237.5bn.",
+      "tags": [
+        "credit",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-271-short-of-ore-long-of-metal",
       "date": "2026-12-16",
       "type": "research",
