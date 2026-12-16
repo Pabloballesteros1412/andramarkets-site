@@ -1,6 +1,18 @@
 {
   "reports": [
     {
+      "slug": "2026-267-bunds-in-2026",
+      "date": "2026-12-16",
+      "type": "research",
+      "title": "Bunds in 2026: The ECB Moved the Curve, Berlin’s Borrowing Has Yet To",
+      "summary": "The ECB lifted the two-year Bund 84bp in 2026; the ten-year rose 23bp to 3.17%. Swap spreads, the spreads of France, Italy and Spain, QT and the 2027 supply that tests the long end.",
+      "tags": [
+        "rates",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-266-alphabet-in-2026",
       "date": "2026-12-16",
       "type": "research",
