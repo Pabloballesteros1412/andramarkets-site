@@ -1,0 +1,83 @@
+name: Deploy library MCP server
+
+# Builds the text of every document of the Research Library (tools/build_mcp.py)
+# and deploys the Cloudflare Worker that serves it to readers' AIs over MCP
+# (worker-mcp/). Read only, no account, no secret of its own: it deploys with
+# the same Cloudflare token as the profile API. It runs again whenever a report,
+# a filing or a close note lands on main, so the server holds what the site holds.
+# Setup: README.md, "Connect your AI".
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "worker-mcp/**"
+      - "tools/build_mcp.py"
+      - "data/reports/**"
+      - "data/filings/**"
+      - "data/notes/**"
+      - ".github/workflows/mcp-api.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mcp-api
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Install the PDF reader
+        run: pip install pypdf==6.21.4
+      - name: Test the Worker
+        working-directory: worker-mcp
+        run: npm test
+      - name: Build the documents
+        run: python tools/build_mcp.py
+      - name: Check the secrets are set
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          missing=""
+          for v in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID; do
+            [ -n "${!v}" ] || missing="$missing $v"
+          done
+          if [ -n "$missing" ]; then
+            echo "::error::Add these repository secrets (Settings > Secrets and variables > Actions):$missing"
+            exit 1
+          fi
+      - name: Deploy
+        id: deploy
+        uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3.15.0
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: worker-mcp
+          wranglerVersion: "4.36.0"
+          command: deploy
+      - name: Say where it is
+        env:
+          URL: ${{ steps.deploy.outputs.deployment-url }}
+          CURRENT: ${{ vars.MCP_URL }}
+        run: |
+          {
+            echo "### Library MCP server deployed"
+            echo ""
+            echo "Address: \`${URL:-see the log of the Deploy step}/mcp\`"
+            echo ""
+            if [ -n "$CURRENT" ]; then echo "The site shows \`$CURRENT\`."; else echo "The site shows the address set in tools/build_site.py (MCP_URL); a repository variable MCP_URL overrides it."; fi
+          } >> "$GITHUB_STEP_SUMMARY"

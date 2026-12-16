@@ -4151,9 +4151,9 @@ UNI_GROUPS = [("equities", "Equities", "reports"), ("macro", "Macro", "reports")
               ("filings", "Company filings", "filings"), ("funds", "Fund holdings", "filings"),
               ("notes", "Daily notes", "notes")]
 FILINGS = ROOT / "data" / "filings"
-# Where readers connect their own AI to the library (MCP). The server is not built yet: the address is the one
-# of the approved mock and answers nothing until it is.
-MCP_ADDRESS = "mcp.andramarkets.com"
+# Where readers connect their own AI to the library: the MCP server (worker-mcp/, deployed by mcp-api.yml), which
+# searches and reads every document of the galaxy. The repository variable MCP_URL overrides it at deploy time.
+MCP_URL = (os.environ.get("MCP_URL", "").strip() or "https://andra-mcp.pabloballesteros141.workers.dev/mcp")
 
 
 def universe_docs(library, notes):
@@ -4210,7 +4210,7 @@ def library_page(docs):
   </section></div>
   <div class="uni__find" role="search"><label for="uni-q">Search the documents</label><input id="uni-q" type="search" placeholder="Search {len(docs)} documents" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-controls="uni-found" aria-expanded="false"><ol id="uni-found" role="listbox" aria-label="Documents found" hidden></ol></div>
   <p class="uni__hint">Drag to move · Scroll to zoom · Right-drag to turn</p>
-  <p class="uni__conn"><span class="uni__cta">Connect your AI</span><span class="uni__url">Coming soon</span></p>
+  <p class="uni__conn"><span class="uni__cta">Connect your AI</span><span class="uni__url" translate="no">{esc(MCP_URL)}</span><button type="button" class="uni__copy">Copy</button></p>
   <p class="uni__foot"><span class="uni__soon" data-uni-soon>Your mind <em>Coming soon</em></span><button type="button" data-uni-note hidden>New note</button><button type="button" data-uni-mind aria-pressed="false" hidden>Your mind</button><button type="button" data-uni-home hidden>See the whole galaxy</button></p>
   <aside class="uni__panel" aria-live="polite"><p class="k"></p><h2 translate="no"></h2><p class="m"></p>
     <p class="a"><a class="btn" href="#"></a><button type="button" class="link" data-close>Back</button></p>

@@ -495,6 +495,27 @@ GitHub Pages address. Optional: bind a KV namespace `STALE`
 good answer, marked with its date. To change a key, update the repository
 secret and run **Deploy profile API** again. Tests: `cd worker && npm test`.
 
+## Connect your AI
+
+Readers connect their own AI to the Research Library through an MCP server (Model Context Protocol),
+`worker-mcp/`, a Cloudflare Worker like the two above. It is read only and needs no account.
+
+- **What it serves:** every document the galaxy shows: the library's reports (text read from their PDF),
+  every filing the Filing Analyzer has read (its brief and findings; the filing itself stays at the SEC)
+  and every published close note. `tools/build_mcp.py` builds them from `data/` into `worker-mcp/assets/`
+  (not committed): `index.json` and one `doc/<id>.txt` each.
+- **Tools:** `search` (query, optional kind and limit), `fetch` (id, optional offset: a long document
+  comes in parts of 60,000 characters) and `list_recent` (optional kind, since, limit).
+- **Protocol:** Streamable HTTP without a session: `POST /mcp` with JSON-RPC, answered as JSON. `GET /mcp`
+  is 405. Any origin may call it. 120 requests a minute for each address.
+- **Deploy:** `.github/workflows/mcp-api.yml`, on every push to `main` that touches `worker-mcp/`,
+  `tools/build_mcp.py`, `data/reports/`, `data/filings/` or `data/notes/`, and by hand. It uses the
+  secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` the profile API already has.
+- **Address:** the page shows `https://andra-mcp.<your workers.dev subdomain>.workers.dev/mcp`, set as
+  `MCP_URL` in `tools/build_site.py`; a repository variable `MCP_URL` overrides it (for example once
+  `mcp.andramarkets.com` points at the Worker as a custom domain in Cloudflare).
+- **Test:** `cd worker-mcp && npm test`.
+
 ## Liquidation cascades
 
 Crypto, Liquidations (`crypto/liquidations/`) follows Binance's futures liquidations live in the

@@ -177,12 +177,13 @@ record. The daily note is one module among others, not the centrepiece.
   them as their own stars in the galaxy. It will be a paid feature, so nobody
   uses it yet and the page says "Your mind, coming soon": only accounts added by hand to `mind_members` (`docs/mind.sql`,
   not applied to the database yet). Notes are private to their reader. Before
-  it opens: the privacy page must say what is kept, and the MCP server (not
-  built) would read and write the same tables. Reports live in `data/reports/` (index.json plus one PDF each
-  in `pdf/`, added by `tools/import_report.py`). Planned, not built: readers
-  connect their own AI to the library through an MCP server and use these
-  documents as data (owner, 14 Dec 2026); the page carries the line "Connect your AI" with
-  the server's address, but the server does not exist yet.
+  it opens: the privacy page must say what is kept, and the MCP server
+  would read and write the same tables (today it reads the library only). Reports live in `data/reports/` (index.json plus one PDF each
+  in `pdf/`, added by `tools/import_report.py`). Readers
+  connect their own AI to the library through an MCP server (owner, 14 Dec 2026; open since 16 Dec 2026):
+  the page carries the line "Connect your AI" with the server's address, and an AI connected to it can
+  search the library, list the newest documents and read any of them in full (the reports' text, each
+  filing's brief and findings, each close note). Read only, no account, free. `worker-mcp/`; README, Connect your AI.
 - Markets Interview Prep (`interview-prep/`, 30 Oct 2026): for students
   preparing for IB, S&T and asset management interviews. A weekly "What you
   need to know this week" block (five to seven topics, figures only from the
