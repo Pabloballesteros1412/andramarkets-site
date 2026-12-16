@@ -1134,7 +1134,7 @@ html[lang="en"] .in-en{display:none}
 .uni__sky,.uni__names,.uni__ring,.uni__tip,.uni__foot,.uni__conn,.uni__panel{display:none}
 html.uni-on{overflow:hidden}
 .uni.is-live:not(.is-list){min-height:100svh}
-.uni.is-live:not(.is-list) .uni__sky{display:block;position:fixed;inset:0;width:100%;height:100%;cursor:grab;touch-action:none;z-index:0;background:radial-gradient(ellipse 60% 62% at 50% 57%,rgba(0,0,0,.5),rgba(0,0,0,.28) 55%,rgba(0,0,0,0))}
+.uni.is-live:not(.is-list) .uni__sky{display:block;position:fixed;inset:0;width:100%;height:100%;cursor:grab;touch-action:none;z-index:0;background:rgba(0,0,0,.42)}
 .uni.is-live:not(.is-list) .uni__sky:active{cursor:grabbing}
 .uni.is-live:not(.is-list) .uni__list,.uni.is-live:not(.is-list)~.site-footer{display:none}
 .uni.is-live:not(.is-list) .wrap{position:relative;z-index:1;pointer-events:none}
@@ -1150,11 +1150,15 @@ html.uni-on{overflow:hidden}
 .uni__cta{font-size:1.25rem;font-weight:700;letter-spacing:-.025em;color:var(--ink-head)}
 .uni__copy{font:inherit;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--rule-strong);padding:0 0 2px;cursor:pointer}
 .uni.is-live:not(.is-list) .uni__foot{display:block;position:fixed;right:28px;bottom:36px;margin:0;z-index:2;font-size:.8125rem;transition:opacity .4s}
-.uni.is-nav .uni__front{opacity:0;pointer-events:none}
-.uni__find{display:none}.uni.is-live:not(.is-list) .uni__find{display:block;position:fixed;left:50%;top:260px;width:min(24rem,calc(100% - 48px));transform:translateX(-50%);z-index:3;transition:top .7s cubic-bezier(.22,1,.36,1),left .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1),opacity .4s}
-.uni.is-live:not(.is-list) .uni__find.is-side{left:max(40px,calc(50% - 664px));transform:none}.uni__find.is-side input{text-align:left}.uni.is-find .uni__front{opacity:0;pointer-events:none}
+.uni.is-live:not(.is-list) .uni__front{position:fixed;left:max(40px,calc(50% - 664px));top:104px;min-height:0;z-index:2}.uni.is-live:not(.is-list) .uni__front .page__title{font-size:1.75rem;line-height:1.1;letter-spacing:-.035em;text-align:left;text-shadow:0 0 12px #000,0 0 4px #000}
+.uni__hint{display:none}.uni.is-live:not(.is-list) .uni__hint{display:block;position:fixed;left:max(40px,calc(50% - 664px));bottom:36px;margin:0;z-index:2;font-size:.8125rem;color:var(--ink-3);text-shadow:0 0 8px #000,0 0 3px #000;pointer-events:none;transition:opacity .4s}.uni.has-sel .uni__hint{opacity:0}
+@media (max-width:899px),(hover:none){.uni.is-live:not(.is-list) .uni__hint{display:none}}
+@media (max-width:899px){.uni.is-live:not(.is-list) .uni__front{left:24px;top:78px}.uni.is-live:not(.is-list) .uni__front .page__title{font-size:1.375rem}}
+.uni__find{display:none}.uni.is-live:not(.is-list) .uni__find{display:block;position:fixed;left:max(40px,calc(50% - 664px));top:146px;width:min(20rem,calc(100% - 48px));z-index:3;transition:opacity .4s}
+@media (max-width:899px){.uni.is-live:not(.is-list) .uni__find{left:24px;top:108px}}
+.uni__find::before{content:"";position:absolute;inset:-64px -72px -36px;background:radial-gradient(closest-side,rgba(0,0,0,.62),rgba(0,0,0,0));z-index:-1;pointer-events:none}
 .uni__find label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.uni__find input{display:block;width:100%;font:inherit;font-size:1rem;text-align:center;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--rule-strong);border-radius:0;padding:8px 0 9px;outline:0;text-shadow:0 0 8px #000;-webkit-appearance:none;appearance:none;transition:border-color .2s}
+.uni__find input{display:block;width:100%;font:inherit;font-size:1rem;text-align:left;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--rule-strong);border-radius:0;padding:8px 0 9px;outline:0;text-shadow:0 0 8px #000;-webkit-appearance:none;appearance:none;transition:border-color .2s}
 .uni__find input::placeholder{color:var(--ink-3)}.uni__find input:focus{border-bottom-color:var(--ink)}.uni__find input::-webkit-search-cancel-button{display:none}
 .uni__find ol{list-style:none;padding:6px 18px 10px;margin:0 -18px;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.78) 30%,rgba(0,0,0,.78) 80%,rgba(0,0,0,0))}.uni__find ol[hidden]{display:none}
 .uni__find li{display:grid;grid-template-columns:auto 1fr;gap:1px 12px;padding:9px 0;border-bottom:1px solid var(--rule);cursor:pointer;color:var(--ink-2)}

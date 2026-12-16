@@ -3,7 +3,7 @@
    A spiral galaxy made of points of light, and the documents the site holds are its brighter stars: the library's
    reports, the filings read by the Filing Analyzer and the close notes, all together and in no sections (owner,
    14 Dec 2026: the reports form the galaxy, the points coloured, not divided by sections). The whole turns slowly and
-   its disc rises and falls in a long, slow wave. Drag to turn; wheel, pinch or double press to come closer to the place under the pointer, as near as among the
+   its disc rises and falls in a long, slow wave. Drag to move over the disc, right-drag to turn; wheel, pinch or double press to come closer to the place under the pointer, as near as among the
    stars; right drag, shift drag, two fingers or the arrow keys to move through it; 0 to see the whole again; press a star to read what it is and
    open it; lines then tie it to its nearest documents.
    Drawn with WebGL and no library. Every point's place and colour is read from a photograph of a real galaxy (ESO's
@@ -201,7 +201,7 @@
     // ---- the page round the picture
     function $(s) { return root.querySelector(s); }
     var tip = $(".uni__tip"), ring = $(".uni__ring"), panel = $(".uni__panel"), namesEl = $(".uni__names");
-    var hot = null, sel = null, hover = "", pin = "", topic = "", mx = -99, my = -99, drag = null, moved = 0, W = 1, H = 1, fingers = {}, pinch = 0, pmid = [0, 0], keys = {}, keyN = 0, saved = null, nav = false, labs = [], labT = 0, fly = null, selF = 0.45, found = null, aim = null;
+    var hot = null, sel = null, hover = "", pin = "", topic = "", mx = -99, my = -99, drag = null, moved = 0, W = 1, H = 1, fingers = {}, pinch = 0, pang = 0, pmid = [0, 0], keys = {}, keyN = 0, saved = null, nav = false, labs = [], labT = 0, fly = null, selF = 0.45, found = null, aim = null;
     CL.forEach(function (c) {
       var e = document.createElement("button"); e.type = "button"; e.className = "uni__name"; e.setAttribute("aria-pressed", "false");
       var b = document.createElement("b"), s = document.createElement("small"); b.textContent = c.name; s.textContent = c.n + " " + c.unit; e.appendChild(b); e.appendChild(s);
@@ -219,14 +219,12 @@
       W = window.innerWidth; H = window.innerHeight; PR = Math.max(1, Math.min(PRMAX, Math.sqrt(9e6 / (W * H)))); var w = Math.round(W * PR), h = Math.round(H * PR);
       if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
       gl.viewport(0, 0, w, h); uScale = h / (2 * Math.tan(FOV / 2));
-      HOME.dist = W < 900 ? 13.5 : 11.8; HOME.cy = W < 900 ? 0.5 : 0.585; if (!sel) { if (!nav) go.dist = HOME.dist; go.cy = HOME.cy; }
+      HOME.dist = W < 900 ? 12.5 : 7.4; HOME.cy = W < 900 ? 0.5 : 0.53; if (typeof FAR === "number") FAR = HOME.dist * 1.25; if (!sel) { if (!nav) go.dist = HOME.dist; go.cy = HOME.cy; }
       if (typeof place === "function" && find !== undefined) place();
     }
     // the search: the documents that match stay lit, and choosing one flies there
     var find = $(".uni__find"), qEl = find && find.querySelector("input"), outEl = find && find.querySelector("ol"), hits = [], act = 0, titleEl = $(".page__title");
-    function place() { if (!find) return; var side = nav || sel || !!found || !titleEl; root.classList.toggle("is-find", !!found); find.classList.toggle("is-side", side && W >= 900);
-      find.style.top = (side ? (W < 900 ? 78 : 104) : Math.round(titleEl.getBoundingClientRect().bottom + (W < 900 ? 12 : 22))) + "px";
-      if (!sel) go.cx = found && W >= 900 ? 0.62 : HOME.cx; }
+    function place() { if (!find) return; root.classList.toggle("is-find", !!found); if (!sel) go.cx = found && W >= 900 ? 0.62 : HOME.cx; }
     function fold(x) { return x.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
     function showHits() {
       outEl.textContent = ""; outEl.hidden = !qEl.value.trim(); qEl.setAttribute("aria-expanded", outEl.hidden ? "false" : "true");
@@ -437,59 +435,83 @@
       fly = { from: { th: st.th, ph: st.ph, dist: st.dist, tx: st.tx, ty: st.ty, tz: st.tz, cx: st.cx, cy: st.cy }, u: 0, dur: Math.max(1.2, Math.min(2.8, 1 + tr * 0.3)),
         arc: Math.max(0, Math.min(HOME.dist * 0.75 - Math.max(st.dist, go.dist), way * 0.6)) };
     }
-    // moving through the galaxy: closer and further about the place under the pointer, sideways, and back home
-    var NEAR = 0.55, FAR = 16, TF = Math.tan(FOV / 2);
-    function hold() { var r = Math.sqrt(go.tx * go.tx + go.tz * go.tz), m = RG * 1.15; if (r > m) { go.tx *= m / r; go.tz *= m / r; } go.ty = Math.max(-0.7, Math.min(0.7, go.ty)); }
+    // moving through the galaxy as over a map: the place taken under the pointer stays under it, the wheel comes closer to the place under the pointer, and a throw glides on
+    var NEAR = 0.8, FAR = HOME.dist * 1.25, TF = Math.tan(FOV / 2), quick = false, tilted = false, vel = [0, 0], glide = false;
+    function hold() { var r = Math.sqrt(go.tx * go.tx + go.tz * go.tz), m = RG * 1.5; if (r > m) { go.tx *= m / r; go.tz *= m / r; } go.ty = 0; }
+    function ground(x, y, S) {   // where the line of sight through a place of the screen meets the plane of the disc
+      var sp = Math.sin(S.ph), e = [S.tx + sp * Math.sin(S.th) * S.dist, Math.cos(S.ph) * S.dist, S.tz + sp * Math.cos(S.th) * S.dist];
+      var f = norm([S.tx - e[0], -e[1], S.tz - e[2]]), r = norm([-f[2], 0, f[0]]), u = [r[1] * f[2] - r[2] * f[1], r[2] * f[0] - r[0] * f[2], r[0] * f[1] - r[1] * f[0]];
+      var dx = (x - S.cx * W) / (H / 2) * TF, dy = -(y - S.cy * H) / (H / 2) * TF, d = [f[0] + r[0] * dx + u[0] * dy, f[1] + r[1] * dx + u[1] * dy, f[2] + r[2] * dx + u[2] * dy];
+      if (Math.abs(d[1]) < 1e-4) return null; var t = -e[1] / d[1]; if (t <= 0 || t > S.dist * 5) return null;
+      return [e[0] + d[0] * t, e[2] + d[2] * t];
+    }
+    function tilt(d) { var u = Math.max(0, Math.min(1, Math.log(HOME.dist / d) / Math.log(HOME.dist / 1.2))); return HOME.ph + (1.2 - HOME.ph) * u * u * (3 - 2 * u); }   // closer, the view comes down among the stars
     function zoomAt(f, x, y) {
-      fly = null;
-      var nd = Math.max(NEAR, Math.min(FAR, go.dist * f)); f = nd / go.dist; if (sel) { go.dist = nd; return; }
-      if (f < 1) {   // towards the place under the pointer
-        var dx = (x - st.cx * W) / (H / 2) * TF * go.dist, dy = -(y - st.cy * H) / (H / 2) * TF * go.dist;
-        var P = [go.tx + rt[0] * dx + upv[0] * dy, go.ty + rt[1] * dx + upv[1] * dy, go.tz + rt[2] * dx + upv[2] * dy];
-        go.tx = P[0] + (go.tx - P[0]) * f; go.ty = P[1] + (go.ty - P[1]) * f; go.tz = P[2] + (go.tz - P[2]) * f;
-      } else if (go.dist < HOME.dist) {   // and away, back to the centre by the time the whole is in view
-        var k = Math.max(0, Math.min(1, (HOME.dist - nd) / (HOME.dist - go.dist))); go.tx *= k; go.ty *= k; go.tz *= k;
-      }
-      go.dist = nd; hold();
+      fly = null; quick = true; glide = false;
+      var nd = Math.max(NEAR, Math.min(FAR, go.dist * f)), od = go.dist; if (sel) { go.dist = nd; return; }
+      var a = nd < od ? ground(x, y, go) : null; go.dist = nd; if (!tilted) go.ph = tilt(nd);
+      if (a) { var b = ground(x, y, go); if (b) { go.tx += a[0] - b[0]; go.tz += a[1] - b[1]; } }
+      else if (nd > od) { var k = od < HOME.dist ? Math.max(0, Math.min(1, (HOME.dist - nd) / (HOME.dist - od))) : 0; go.tx *= k; go.tz *= k; }   // and away, back to the centre by the time the whole is in view
+      hold();
     }
-    function pan(dx, dy) {   // by pixels of the screen
-      if (sel) return; fly = null; var k = 2 * TF * go.dist / H;
-      go.tx -= (rt[0] * dx - upv[0] * dy) * k; go.ty -= (rt[1] * dx - upv[1] * dy) * k; go.tz -= (rt[2] * dx - upv[2] * dy) * k; hold();
+    function pan(dx, dy) {   // by pixels of the screen, along the disc
+      if (sel) return; fly = null; quick = true; var k = 2 * TF * go.dist / H, fk = k / Math.max(0.35, Math.cos(go.ph));
+      go.tx += -rt[0] * dx * k + rt[2] * dy * fk; go.tz += -rt[2] * dx * k - rt[0] * dy * fk; hold();
     }
-    function home() { if (sel) select(null); saved = null; go.th = HOME.th; go.ph = HOME.ph; go.dist = HOME.dist; go.tx = go.ty = go.tz = 0; flyTo(); }
+    function carry(a, x, y) { var b = a && ground(x, y, go); if (!b) return false; go.tx += a[0] - b[0]; go.tz += a[1] - b[1]; hold(); return true; }
+    function home() { if (sel) select(null); saved = null; tilted = false; glide = false; go.th = HOME.th; go.ph = HOME.ph; go.dist = HOME.dist; go.tx = go.ty = go.tz = 0; flyTo(); }
     canvas.addEventListener("contextmenu", function (e) { e.preventDefault(); });
-    canvas.addEventListener("dblclick", function (e) { if (!hot && !sel) zoomAt(0.42, e.clientX, e.clientY); });
+    canvas.addEventListener("dblclick", function (e) { if (!hot && !sel) { zoomAt(0.42, e.clientX, e.clientY); flyTo(); } });
     window.addEventListener("keydown", function (e) {
       if (listed || sel || e.metaKey || e.ctrlKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test((e.target || {}).tagName || "")) return;
       var k = e.key;
       if (k === "+" || k === "=") zoomAt(0.75, st.cx * W, st.cy * H); else if (k === "-" || k === "_") zoomAt(1 / 0.75, st.cx * W, st.cy * H);
-      else if (k === "0" || k === "Home") home(); else if (/^Arrow/.test(k)) { keys[k] = 1; e.preventDefault(); }
+      else if (k === "0" || k === "Home") home(); else if (/^Arrow/.test(k) || /^[wasd]$/i.test(k)) { keys[{ w: "ArrowUp", a: "ArrowLeft", s: "ArrowDown", d: "ArrowRight" }[k.toLowerCase()] || k] = 1; e.preventDefault(); }
     });
-    window.addEventListener("keyup", function (e) { delete keys[e.key]; }); window.addEventListener("blur", function () { keys = {}; });
+    window.addEventListener("keyup", function (e) { delete keys[e.key]; delete keys[{ w: "ArrowUp", a: "ArrowLeft", s: "ArrowDown", d: "ArrowRight" }[(e.key || "").toLowerCase()]]; }); window.addEventListener("blur", function () { keys = {}; });
     var homeB = $("[data-uni-home]"); if (homeB) homeB.addEventListener("click", home);
     for (i = 0; i < 9; i++) { var le = document.createElement("span"); le.className = "uni__lab"; le.setAttribute("translate", "no"); namesEl.appendChild(le); labs.push({ el: le, p: null }); }
     canvas.addEventListener("pointerdown", function (e) {
       if (!still && !e.button && !sel) { pulse.x = e.clientX / W * 2 - 1; pulse.y = 1 - e.clientY / H * 2; pulse.t = 0; }
       fingers[e.pointerId] = [e.clientX, e.clientY]; var ids = Object.keys(fingers);
-      if (ids.length === 2) { pinch = Math.hypot(fingers[ids[0]][0] - fingers[ids[1]][0], fingers[ids[0]][1] - fingers[ids[1]][1]) || 1; pmid = [(fingers[ids[0]][0] + fingers[ids[1]][0]) / 2, (fingers[ids[0]][1] + fingers[ids[1]][1]) / 2]; drag = null; moved = 99; return; }
-      drag = { x: e.clientX, y: e.clientY, th: go.th, ph: go.ph, touch: e.pointerType !== "mouse", pan: e.button === 2 || e.button === 1 || e.shiftKey, lx: e.clientX, ly: e.clientY }; moved = 0; fly = null; if (e.button === 1) e.preventDefault();
+      if (ids.length === 2) { var f0 = fingers[ids[0]], f1 = fingers[ids[1]]; pinch = Math.hypot(f0[0] - f1[0], f0[1] - f1[1]) || 1; pang = Math.atan2(f1[1] - f0[1], f1[0] - f0[0]); pmid = [(f0[0] + f1[0]) / 2, (f0[1] + f1[1]) / 2]; drag = null; moved = 99; glide = false; return; }
+      drag = { x: e.clientX, y: e.clientY, th: go.th, ph: go.ph, touch: e.pointerType !== "mouse", turn: e.button === 2 || e.button === 1 || e.shiftKey || e.ctrlKey || e.altKey, lx: e.clientX, ly: e.clientY, a: sel ? null : ground(e.clientX, e.clientY, go), t: performance.now() };
+      moved = 0; fly = null; glide = false; vel[0] = vel[1] = 0; if (e.button === 1) e.preventDefault();
       try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* gone */ }
     });
     window.addEventListener("pointermove", function (e) {
       if (e.pointerType === "mouse") { var off = e.target.closest && e.target.closest(".uni__find,.uni__panel,.site-header"); mx = off ? -99 : e.clientX; my = off ? -99 : e.clientY; }
       if (fingers[e.pointerId]) fingers[e.pointerId] = [e.clientX, e.clientY];
       var ids = Object.keys(fingers);
-      if (ids.length === 2) { var d = Math.hypot(fingers[ids[0]][0] - fingers[ids[1]][0], fingers[ids[0]][1] - fingers[ids[1]][1]) || 1, mxy = [(fingers[ids[0]][0] + fingers[ids[1]][0]) / 2, (fingers[ids[0]][1] + fingers[ids[1]][1]) / 2]; pan(mxy[0] - pmid[0], mxy[1] - pmid[1]); zoomAt(pinch / d, mxy[0], mxy[1]); pinch = d; pmid = mxy; return; }
-      if (drag) { moved = Math.max(moved, Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y)); if (drag.pan) { pan(e.clientX - drag.lx, e.clientY - drag.ly); drag.lx = e.clientX; drag.ly = e.clientY; } else if (moved > 5) { go.th = drag.th - (e.clientX - drag.x) * 0.005; go.ph = Math.max(0.3, Math.min(2.8, drag.ph - (e.clientY - drag.y) * 0.004)); } }
+      if (ids.length === 2) {   // two fingers: the place between them stays between them while they spread, close and turn
+        var f0 = fingers[ids[0]], f1 = fingers[ids[1]], d = Math.hypot(f0[0] - f1[0], f0[1] - f1[1]) || 1, an = Math.atan2(f1[1] - f0[1], f1[0] - f0[0]), mxy = [(f0[0] + f1[0]) / 2, (f0[1] + f1[1]) / 2];
+        if (sel) { zoomAt(pinch / d, mxy[0], mxy[1]); pinch = d; return; }
+        fly = null; quick = true; var a0 = ground(pmid[0], pmid[1], go), da = an - pang; while (da > Math.PI) da -= 2 * Math.PI; while (da < -Math.PI) da += 2 * Math.PI;
+        go.dist = Math.max(NEAR, Math.min(FAR, go.dist * pinch / d)); go.th += da; if (!tilted) go.ph = tilt(go.dist);
+        if (!carry(a0, mxy[0], mxy[1])) pan(mxy[0] - pmid[0], mxy[1] - pmid[1]);
+        pinch = d; pang = an; pmid = mxy; return;
+      }
+      if (drag) {
+        moved = Math.max(moved, Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y));
+        if (drag.turn) { if (moved > 5 && !sel) { quick = true; tilted = true; go.th = drag.th - (e.clientX - drag.x) * 0.005; go.ph = Math.max(0.12, Math.min(1.45, drag.ph - (e.clientY - drag.y) * 0.004)); } }
+        else if (sel) { if (moved > 5) { go.th = drag.th - (e.clientX - drag.x) * 0.005; go.ph = Math.max(0.3, Math.min(1.45, drag.ph - (e.clientY - drag.y) * 0.004)); } }
+        else if (moved > 5) {
+          var ox = go.tx, oz = go.tz, now = performance.now(), dt = (now - drag.t) / 1000; quick = true;
+          if (!carry(drag.a, e.clientX, e.clientY)) pan(e.clientX - drag.lx, e.clientY - drag.ly);
+          if (dt > 0.001) { var w = Math.min(1, dt / 0.06); vel[0] += ((go.tx - ox) / dt - vel[0]) * w; vel[1] += ((go.tz - oz) / dt - vel[1]) * w; drag.t = now; }
+        }
+        drag.lx = e.clientX; drag.ly = e.clientY;
+      }
     });
     function up(e) {
       delete fingers[e.pointerId];
-      if (drag && !drag.pan && moved <= 5 && e.type === "pointerup") { var p = drag.touch ? pick(e.clientX, e.clientY, 28) : hot; if (p) select(p); else if (sel) select(null); }
+      if (drag && !drag.turn && moved <= 5 && e.type === "pointerup") { var p = drag.touch ? pick(e.clientX, e.clientY, 28) : hot; if (p) select(p); else if (sel) select(null); }
+      else if (drag && !drag.turn && !sel && performance.now() - drag.t < 90) { var sp = Math.sqrt(vel[0] * vel[0] + vel[1] * vel[1]), cap = go.dist * 2.5; if (sp > cap) { vel[0] *= cap / sp; vel[1] *= cap / sp; } glide = sp > go.dist * 0.05; }
       drag = null;
     }
     window.addEventListener("pointerup", up); window.addEventListener("pointercancel", up);
     document.addEventListener("pointerleave", function () { mx = my = -99; });
-    canvas.addEventListener("wheel", function (e) { e.preventDefault(); zoomAt(Math.exp(Math.max(-120, Math.min(120, e.deltaY * (e.deltaMode ? 30 : 1))) * 0.0016), e.clientX, e.clientY); }, { passive: false });
+    canvas.addEventListener("wheel", function (e) { e.preventDefault(); zoomAt(Math.exp(Math.max(-120, Math.min(120, e.deltaY * (e.deltaMode ? 30 : e.ctrlKey ? 6 : 1))) * 0.0016), e.clientX, e.clientY); }, { passive: false });
 
     var copy = $(".uni__copy");
     if (copy) copy.addEventListener("click", function () {
@@ -538,10 +560,11 @@
         fly.u = Math.min(1, fly.u + dtm / fly.dur); var fu = fly.u, fe = fu * fu * fu * (fu * (fu * 6 - 15) + 10);
         for (k in st) st[k] = fly.from[k] + (go[k] - fly.from[k]) * fe;
         st.dist += fly.arc * Math.sin(Math.PI * fe); if (fu >= 1) fly = null;
-      } else for (k in st) st[k] += (go[k] - st[k]) * (still ? 1 : 1 - Math.exp(-dtm * (k === "dist" ? 2.4 : 3.6)));
+      } else for (k in st) st[k] += (go[k] - st[k]) * (still ? 1 : 1 - Math.exp(-dtm * (quick && !sel && k !== "cx" && k !== "cy" ? 14 : k === "dist" ? 2.4 : 3.6)));
+      if (glide && !drag && !sel && !fly) { go.tx += vel[0] * dtm; go.tz += vel[1] * dtm; hold(); var dk = Math.exp(-dtm * 3.2); vel[0] *= dk; vel[1] *= dk; if (vel[0] * vel[0] + vel[1] * vel[1] < go.dist * go.dist * 0.0004) glide = false; }
       keyN = 0; if (!sel) { var kx = (keys.ArrowRight ? 1 : 0) - (keys.ArrowLeft ? 1 : 0), ky = (keys.ArrowUp ? 1 : 0) - (keys.ArrowDown ? 1 : 0);
-        if (kx || ky) { keyN = 1; var sp2 = go.dist * 0.7 * dtm; go.tx += (rt[0] * kx + rt[2] * ky) * sp2; go.tz += (rt[2] * kx - rt[0] * ky) * sp2; hold(); } }
-      var nv = !sel && (go.dist < HOME.dist * 0.85 || go.tx * go.tx + go.tz * go.tz > 0.04 || Math.abs(go.ph - HOME.ph) > 0.25); if (nv !== nav) { nav = nv; root.classList.toggle("is-nav", nav); if (homeB) homeB.hidden = !nav; place(); }
+        if (kx || ky) { keyN = 1; quick = true; glide = false; var sp2 = go.dist * 0.7 * dtm; go.tx += (rt[0] * kx + rt[2] * ky) * sp2; go.tz += (rt[2] * kx - rt[0] * ky) * sp2; hold(); } }
+      var nv = !sel && (go.dist < HOME.dist * 0.85 || go.dist > HOME.dist * 1.2 || go.tx * go.tx + go.tz * go.tz > 0.04 || tilted); if (nv !== nav) { nav = nv; root.classList.toggle("is-nav", nav); if (homeB) homeB.hidden = !nav; place(); }
       swK += ((still || drag || sel ? 0 : Math.max(0, Math.min(1, (go.dist - 2.5) / 4))) - swK) * Math.min(1, dtm * 1.5); swA = 0.07 * swK * Math.sin(t * 0.11); swB = 0.035 * swK * Math.sin(t * 0.16 + 1);
       mr += ((hot || sel ? 0 : 1) - mr) * Math.min(1, dtm * 6); mt += mr * dtm;   // the wave and the drift hold still while a document is in hand
       camera(); drift(mt, dtm); 
