@@ -128,9 +128,9 @@ log("three candidates", #s.candidates == 3, s.candidates[1].id .. " " .. s.candi
 log("three banks quote 3-4 products", #s.banks == 3 and #s.banks[1].offers >= 3, s.banks[1].offers[1].name .. " " .. s.banks[1].offers[1].price)
 log("no fair value without a quant", s.banks[1].offers[1].fair == nil)
 
-local r = call("order", { sym = "NVDA", side = "buy", pct = 5 }); log("buy NVDA 5%", r.ok, r.msg)
-r = call("order", { sym = "TSLA", side = "short", pct = 3 }); log("short TSLA 3%", r.ok, r.msg)
-r = call("order", { sym = "NVDA", side = "buy", pct = 7 }); log("bad size refused", not r.ok, r.msg)
+local r = call("order", { sym = "NVDO", side = "buy", pct = 5 }); log("buy NVDO 5%", r.ok, r.msg)
+r = call("order", { sym = "TSLO", side = "short", pct = 3 }); log("short TSLO 3%", r.ok, r.msg)
+r = call("order", { sym = "NVDO", side = "buy", pct = 7 }); log("bad size refused", not r.ok, r.msg)
 r = call("pitch", { analyst = "ana_quant", accept = true, pct = 2 }); log("take the analyst's idea", r.ok, r.msg)
 r = call("pitch", { analyst = "ana_quant", accept = true, pct = 2 }); log("only once a day", not r.ok, r.msg)
 

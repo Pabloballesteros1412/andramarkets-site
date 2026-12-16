@@ -16,25 +16,25 @@ Config.BORROW_DAILY = 0.0003 -- fee on short notional per game day
 Config.BORROW_CHEAP_DAILY = 0.00003
 Config.SIZES = { 1, 2, 3, 5 } -- order sizes, % of NAV
 
-Config.INDEX = "SPX"
+Config.INDEX = "SNX"
 Config.INDEX_DRIFT = 0.0004
 Config.INDEX_VOL = 0.011
 Config.REVERSION = 0.01 -- pull towards the base price per game day (half-life ~70 days)
 
 -- beta to the index, drift and idiosyncratic volatility per game day
 Config.TICKERS = {
-	{ sym = "SPX", name = "S&P 500", price = 6800, beta = 1, drift = 0, vol = 0 },
-	{ sym = "NVDA", name = "Nvidia", price = 182, beta = 1.6, drift = 0.0006, vol = 0.024 },
-	{ sym = "MSFT", name = "Microsoft", price = 512, beta = 1.1, drift = 0.0003, vol = 0.012 },
-	{ sym = "AAPL", name = "Apple", price = 268, beta = 1.1, drift = 0.0002, vol = 0.013 },
-	{ sym = "TSLA", name = "Tesla", price = 431, beta = 1.8, drift = 0, vol = 0.032 },
-	{ sym = "ASML", name = "ASML", price = 1010, beta = 1.4, drift = 0.0002, vol = 0.02 },
-	{ sym = "JPM", name = "JPMorgan", price = 301, beta = 1.0, drift = 0.0002, vol = 0.011 },
-	{ sym = "XOM", name = "Exxon Mobil", price = 117, beta = 0.6, drift = 0.0001, vol = 0.014 },
-	{ sym = "BA", name = "Boeing", price = 214, beta = 1.2, drift = -0.0002, vol = 0.022 },
-	{ sym = "INTC", name = "Intel", price = 37, beta = 1.3, drift = -0.0003, vol = 0.027 },
-	{ sym = "MC", name = "LVMH", price = 612, beta = 0.9, drift = 0.0001, vol = 0.016 },
-	{ sym = "SAN", name = "Santander", price = 8.9, beta = 1.1, drift = 0.0002, vol = 0.017 },
+	{ sym = "SNX", name = "S&N 500", price = 6800, beta = 1, drift = 0, vol = 0 },
+	{ sym = "NVDO", name = "Novidia", price = 182, beta = 1.6, drift = 0.0006, vol = 0.024 },
+	{ sym = "MCSF", name = "Macrosoft", price = 512, beta = 1.1, drift = 0.0003, vol = 0.012 },
+	{ sym = "APPL", name = "Appel", price = 268, beta = 1.1, drift = 0.0002, vol = 0.013 },
+	{ sym = "TSLO", name = "Teslo", price = 431, beta = 1.8, drift = 0, vol = 0.032 },
+	{ sym = "AZML", name = "AZML", price = 1010, beta = 1.4, drift = 0.0002, vol = 0.02 },
+	{ sym = "JPMG", name = "JP Morgen", price = 301, beta = 1.0, drift = 0.0002, vol = 0.011 },
+	{ sym = "XON", name = "Exxen Mobil", price = 117, beta = 0.6, drift = 0.0001, vol = 0.014 },
+	{ sym = "BOE", name = "Boing", price = 214, beta = 1.2, drift = -0.0002, vol = 0.022 },
+	{ sym = "INTL", name = "Intol", price = 37, beta = 1.3, drift = -0.0003, vol = 0.027 },
+	{ sym = "LMV", name = "LMVH", price = 612, beta = 0.9, drift = 0.0001, vol = 0.016 },
+	{ sym = "SNTD", name = "Santandar", price = 8.9, beta = 1.1, drift = 0.0002, vol = 0.017 },
 }
 
 -- Catalysts: each day a few names carry a hidden extra move. Research finds them.
@@ -67,15 +67,15 @@ Config.LP_COOL_DAYS = 10
 
 -- Banks you can call. Each quotes four of the products below every day, at its
 -- own markup over fair value; the relationship with each bank is separate.
-Config.BANKS = { "Sterling & Vane", "Halden Brothers", "Meridian Bank" }
+Config.BANKS = { "Sterling & Vane", "Halden Brothers", "Ashcombe Bank" }
 Config.MARKUP_MIN = 1.15
 Config.MARKUP_MAX = 1.7
 Config.PRODUCTS = {
-	putspread = { name = "S&P 500 put spread", u = "SPX", cover = 0.5, upper = 0.98, lower = 0.9, days = 5 },
+	putspread = { name = "S&N 500 put spread", u = "SNX", cover = 0.5, upper = 0.98, lower = 0.9, days = 5 },
 	put = { name = "Put on your top long", strike = 0.95, days = 5 },
 	leverage = { name = "Leverage line", gross = 3.0, days = 10, cost = 0.002 },
 	borrow = { name = "Cheaper borrow", days = 20, cost = 25_000 },
-	note = { name = "Autocallable note", size = 0.1, barrier = 0.8, days = 10, pool = { "TSLA", "NVDA", "ASML", "INTC", "BA" } },
+	note = { name = "Autocallable note", size = 0.1, barrier = 0.8, days = 10, pool = { "TSLO", "NVDO", "AZML", "INTL", "BOE" } },
 }
 Config.PRODUCT_ORDER = { "putspread", "put", "leverage", "borrow", "note" }
 Config.MAX_PRODUCTS = 4 -- hedges and notes held at once

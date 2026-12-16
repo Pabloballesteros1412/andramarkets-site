@@ -25,7 +25,7 @@ local openPanel: string? = nil
 local room = "floor"
 
 -- order ticket selections survive re-renders
-local ticket = { sym = "NVDA", side = "buy", pct = 2 }
+local ticket = { sym = "NVDO", side = "buy", pct = 2 }
 local pitchSize = 3
 
 -- ── the screen ─────────────────────────────────────────────────────────────
@@ -855,7 +855,7 @@ local function showIntro(s: any)
 		Ui.text(f, st[1], 15, Theme.FONT_BOLD, Theme.INK, { Size = UDim2.new(0.3, 0, 1, 0) })
 		Ui.text(f, st[2], 15, Theme.FONT, Theme.DIM, { Position = UDim2.fromScale(0.3, 0), Size = UDim2.new(0.7, 0, 1, 0) })
 	end
-	Ui.text(intro, "Play money. Not investment advice.", 12, Theme.FONT, Theme.DIM, { LayoutOrder = 8, Size = UDim2.new(1, 0, 0, 16) })
+	Ui.text(intro, "Play money, simulated market. Not investment advice.", 12, Theme.FONT, Theme.DIM, { LayoutOrder = 8, Size = UDim2.new(1, 0, 0, 16) })
 	Ui.button(intro, "Start", "primary", function()
 		intro.Visible = false
 	end, { LayoutOrder = 9 })

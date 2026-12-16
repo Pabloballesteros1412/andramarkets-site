@@ -419,10 +419,11 @@ function Floor.build(): World
 			logo.Parent = bg
 		end
 		text(bg, "ANDRA MARKETS", 44, Theme.FONT_HEAVY, Theme.INK, UDim2.fromOffset(if Theme.LOGO ~= "" then 112 else 30, 20), UDim2.fromOffset(600, 60))
-		world.big.idxName = text(bg, "S&P 500", 30, Theme.FONT_BOLD, Theme.DIM, UDim2.fromOffset(30, 96), UDim2.fromOffset(400, 36))
+		world.big.idxName = text(bg, "S&N 500", 30, Theme.FONT_BOLD, Theme.DIM, UDim2.fromOffset(30, 96), UDim2.fromOffset(400, 36))
 		world.big.idxPrice = text(bg, "", 72, Theme.FONT_HEAVY, Theme.INK, UDim2.fromOffset(30, 130), UDim2.fromOffset(500, 80))
 		world.big.idxChg = text(bg, "", 40, Theme.FONT_BOLD, Theme.INK, UDim2.fromOffset(30, 210), UDim2.fromOffset(400, 48))
 		world.big.bars = makeBars(bg, 120, UDim2.fromOffset(30, 270), UDim2.fromOffset(math.floor(W * 0.55), 60 + 15 * 24 - 270 - 90))
+		text(bg, "Simulated market. Fictional names, not real prices.", 18, Theme.FONT_MEDIUM, Theme.DIM, UDim2.fromOffset(32, 72), UDim2.fromOffset(600, 22))
 		world.big.rows = {}
 		local x0 = math.floor(W * 0.62)
 		for i, sym in STOCKS do
@@ -524,7 +525,7 @@ function Floor.build(): World
 		text(bg, "MORNING MEETING", 34, Theme.FONT_HEAVY, Theme.INK, UDim2.fromOffset(30, 24), UDim2.fromOffset(700, 44))
 		world.meeting.day = text(bg, "Yesterday's close", 22, Theme.FONT_MEDIUM, Theme.DIM, UDim2.fromOffset(30, 70), UDim2.fromOffset(700, 30))
 		world.meeting.idx = text(bg, "", 64, Theme.FONT_HEAVY, Theme.INK, UDim2.fromOffset(30, 110), UDim2.fromOffset(500, 80))
-		text(bg, "S&P 500", 22, Theme.FONT_BOLD, Theme.DIM, UDim2.fromOffset(30, 190), UDim2.fromOffset(300, 30))
+		text(bg, "S&N 500", 22, Theme.FONT_BOLD, Theme.DIM, UDim2.fromOffset(30, 190), UDim2.fromOffset(300, 30))
 		text(bg, "BEST", 20, Theme.FONT_BOLD, Theme.DIM, UDim2.fromOffset(30, 240), UDim2.fromOffset(200, 26))
 		text(bg, "WORST", 20, Theme.FONT_BOLD, Theme.DIM, UDim2.fromOffset(360, 240), UDim2.fromOffset(200, 26))
 		world.meeting.best = text(bg, "", 34, Theme.FONT_BOLD, Theme.INK, UDim2.fromOffset(30, 268), UDim2.fromOffset(320, 40))

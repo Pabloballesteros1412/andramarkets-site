@@ -18,8 +18,8 @@ every close; letting someone go costs five days' pay.
 
 ## The banks
 
-Sterling & Vane, Halden Brothers and Meridian Bank each quote four of five
-products a day, at their own markup over a Black-Scholes fair value: an S&P 500
+Sterling & Vane, Halden Brothers and Ashcombe Bank each quote four of five
+products a day, at their own markup over a Black-Scholes fair value: an S&N 500
 put spread, a put on your largest long, a leverage line (gross limit 300%),
 cheaper borrow for shorts, and an autocallable note (you invest 10% of the fund;
 it pays a coupon when called, and loses below its barrier). Negotiating can

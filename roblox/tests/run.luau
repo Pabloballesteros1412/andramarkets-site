@@ -56,7 +56,7 @@ end
 local early = m2:closes(3)
 local m3 = Market.new(Config)
 local early3 = m3:closes(3)
-check("old close recomputed", near(early.NVDA, early3.NVDA))
+check("old close recomputed", near(early.NVDO, early3.NVDO))
 
 -- checkpoint: a server that starts from a saved close agrees with one that replays
 local full = Market.new(Config)
@@ -78,7 +78,7 @@ check("clock tick", k == Config.TICKS / 2, k)
 local sum, sum2, n = 0, 0, 2000
 local mv = Market.new(Config)
 for day = 1, n do
-	local r = mv:dayReturns(day, mv:logCloses(day - 1)).SPX
+	local r = mv:dayReturns(day, mv:logCloses(day - 1)).SNX
 	sum += r
 	sum2 += r * r
 end
@@ -113,7 +113,7 @@ local mp = Market.new(Config)
 for day = 0, 3000 do
 	local p = mp:pitch(day, 12345)
 	local rs = mp:dayReturns(day, mp:logCloses(day - 1))
-	local r = rs[p.sym] - Config.TICKERS[mp.index[p.sym]].beta * rs.SPX
+	local r = rs[p.sym] - Config.TICKERS[mp.index[p.sym]].beta * rs.SNX
 	if p.conviction >= 3 then
 		total += 1
 		if (r > 0) == (p.side == "long") then
@@ -124,35 +124,35 @@ end
 check("high-conviction ideas beat a coin", hits / total > 0.6, hits / total)
 
 -- Fund
-local px = { SPX = 6800, NVDA = 100, TSLA = 400 }
+local px = { SNX = 6800, NVDO = 100, TSLO = 400 }
 local f = Fund.new(10_000_000, 0)
 check("nav starts at aum", Fund.nav(f, px) == 10_000_000)
-local ok = Fund.order(f, "NVDA", "buy", 3, px, Config)
+local ok = Fund.order(f, "NVDO", "buy", 3, px, Config)
 check("buy ok", ok)
-check("bought 3000 shares", f.pos.NVDA.qty == 3000, f.pos.NVDA.qty)
+check("bought 3000 shares", f.pos.NVDO.qty == 3000, f.pos.NVDO.qty)
 check("nav after buy only loses commission", near(Fund.nav(f, px), 10_000_000 - 300_000 * Config.COMMISSION))
-ok = Fund.order(f, "TSLA", "short", 2, px, Config)
-check("short ok", ok and f.pos.TSLA.qty == -499, f.pos.TSLA and f.pos.TSLA.qty)
+ok = Fund.order(f, "TSLO", "short", 2, px, Config)
+check("short ok", ok and f.pos.TSLO.qty == -499, f.pos.TSLO and f.pos.TSLO.qty)
 local gross, net = Fund.exposure(f, px)
 check("gross", near(gross, 300_000 + 199_600))
 check("net", near(net, 300_000 - 199_600))
 -- add to the long at a new price: average cost
-Fund.trade(f, "NVDA", 1000, 120, 0)
-check("avg cost", near(f.pos.NVDA.avg, (3000 * 100 + 1000 * 120) / 4000))
+Fund.trade(f, "NVDO", 1000, 120, 0)
+check("avg cost", near(f.pos.NVDO.avg, (3000 * 100 + 1000 * 120) / 4000))
 -- reduce: average stays
-Fund.trade(f, "NVDA", -2000, 130, 0)
-check("reduce keeps avg", near(f.pos.NVDA.avg, (3000 * 100 + 1000 * 120) / 4000) and f.pos.NVDA.qty == 2000)
+Fund.trade(f, "NVDO", -2000, 130, 0)
+check("reduce keeps avg", near(f.pos.NVDO.avg, (3000 * 100 + 1000 * 120) / 4000) and f.pos.NVDO.qty == 2000)
 -- flip through zero: avg resets
-Fund.trade(f, "NVDA", -3000, 125, 0)
-check("flip resets avg", f.pos.NVDA.qty == -1000 and f.pos.NVDA.avg == 125)
-ok = Fund.closePosition(f, "NVDA", { NVDA = 125, SPX = 6800, TSLA = 400 }, Config)
-check("close removes", ok and f.pos.NVDA == nil)
+Fund.trade(f, "NVDO", -3000, 125, 0)
+check("flip resets avg", f.pos.NVDO.qty == -1000 and f.pos.NVDO.avg == 125)
+ok = Fund.closePosition(f, "NVDO", { NVDO = 125, SNX = 6800, TSLO = 400 }, Config)
+check("close removes", ok and f.pos.NVDO == nil)
 
 -- gross limit
 local g = Fund.new(1_000_000, 0)
 local placed = 0
 for _ = 1, 100 do
-	if Fund.order(g, "NVDA", "buy", 5, px, Config) then
+	if Fund.order(g, "NVDO", "buy", 5, px, Config) then
 		placed += 1
 	end
 end
@@ -162,7 +162,7 @@ check("gross limit stops orders", placed < 100, placed)
 
 -- capital raise keeps the unit price
 local h = Fund.new(10_000_000, 0)
-Fund.order(h, "NVDA", "buy", 5, px, Config)
+Fund.order(h, "NVDO", "buy", 5, px, Config)
 local u0 = Fund.unit(h, px)
 Fund.addCapital(h, 50_000_000, px)
 check("raise keeps unit", near(Fund.unit(h, px), u0))
@@ -170,34 +170,34 @@ check("raise adds nav", near(Fund.nav(h, px), u0 * 10_000_000 + 50_000_000, 1e-6
 
 -- end of day: return, drawdown, best and worst
 local e = Fund.new(10_000_000, 0)
-Fund.order(e, "NVDA", "buy", 5, px, Config)
-Fund.order(e, "TSLA", "short", 5, px, Config)
-local up = { SPX = 6800, NVDA = 110, TSLA = 380 }
+Fund.order(e, "NVDO", "buy", 5, px, Config)
+Fund.order(e, "TSLO", "short", 5, px, Config)
+local up = { SNX = 6800, NVDO = 110, TSLO = 380 }
 Fund.endOfDay(e, 0, up, px, Config)
 check("day return positive", e.lastClose.r > 0, e.lastClose.r)
-check("best is NVDA", e.lastClose.best == "NVDA")
+check("best is NVDO", e.lastClose.best == "NVDO")
 check("days counted", e.days == 1 and e.lastDay == 0)
-local down = { SPX = 6800, NVDA = 80, TSLA = 450 }
+local down = { SNX = 6800, NVDO = 80, TSLO = 450 }
 Fund.endOfDay(e, 1, down, up, Config)
 check("drawdown recorded", e.maxDD > 0.01, e.maxDD)
 check("worst after fall", e.lastClose.worst ~= nil)
 check("borrow fee charged", true)
 
 -- hedge: put spread pays between the strikes, capped below
-local hd = { kind = "putspread", u = "SPX", notional = 1_000_000, s0 = 100, k1 = 95, k2 = 85, expires = 5 }
+local hd = { kind = "putspread", u = "SNX", notional = 1_000_000, s0 = 100, k1 = 95, k2 = 85, expires = 5 }
 check("hedge zero above", Fund.hedgeValue(hd, 100) == 0)
 check("hedge pays in between", near(Fund.hedgeValue(hd, 90), 50_000))
 check("hedge capped", near(Fund.hedgeValue(hd, 50), 100_000))
 local hf = Fund.new(10_000_000, 0)
 Fund.addHedge(hf, hd, 11_000)
-Fund.endOfDay(hf, 5, { SPX = 90 }, { SPX = 100 }, Config)
+Fund.endOfDay(hf, 5, { SNX = 90 }, { SNX = 100 }, Config)
 check("hedge expires into cash", #hf.hedges == 0 and near(hf.cash, 10_000_000 - 11_000 + 50_000))
 
 -- tiers and investors
 check("tier garage", (Fund.tier(Config, 10_000_000)) == "Garage")
 check("tier boutique", (Fund.tier(Config, 48_000_000)) == "Boutique")
 local lpf = Fund.new(10_000_000, 0)
-local c = Fund.lpChecks(lpf, Config.LPS[2], { SPX = 6800 })
+local c = Fund.lpChecks(lpf, Config.LPS[2], { SNX = 6800 })
 check("pension fund says not yet", not c.days)
 
 -- investors: stakes, 2 and 20, redemptions, the cool-off, old saves
@@ -205,7 +205,7 @@ do
 	local fo = Config.LPS[1]
 	local f = Fund.migrate(Fund.new(10_000_000, 0), Config)
 	f.staff = {}
-	local p0 = { NVDA = 100, SPX = 6800 }
+	local p0 = { NVDO = 100, SNX = 6800 }
 	Fund.raise(f, fo, 0, p0)
 	check("raise adds the ticket", near(Fund.nav(f, p0), 15_000_000))
 	check("raise keeps the unit", near(Fund.unit(f, p0), 1))
@@ -219,8 +219,8 @@ do
 	check("fees leave the unit alone", near(Fund.unit(f, p0), 1))
 	check("fees cut the investor's units", near(f.lps.fo.units, 5_000_000 - mgmt))
 	-- a 10 % day on a full long: 20 % of the gain over the high-water mark
-	Fund.order(f, "NVDA", "buy", 100, p0, Config, { commission = 0 })
-	local p1 = { NVDA = 110, SPX = 6800 }
+	Fund.order(f, "NVDO", "buy", 100, p0, Config, { commission = 0 })
+	local p1 = { NVDO = 110, SNX = 6800 }
 	local u0 = Fund.unit(f, p0)
 	local units0 = f.lps.fo.units
 	Fund.endOfDay(f, 1, p1, p0, Config)
@@ -232,7 +232,7 @@ do
 	check("unit gross of fees", u1 > u0 * 1.09)
 	-- a fall past the family office's 10 % limit: it leaves, and the book is sold to pay it
 	f.leverageUntil = -1
-	local p2 = { NVDA = 95, SPX = 6800 }
+	local p2 = { NVDO = 95, SNX = 6800 }
 	local navBefore = Fund.nav(f, p2)
 	Fund.endOfDay(f, 2, p2, p1, Config)
 	check("redeemed on a broken limit", f.lastClose.redeemed[1] == fo.name, f.lastClose.redeemed[1])
@@ -248,17 +248,17 @@ do
 	-- a big investor leaves a levered fund: everything is cut pro rata to the limit
 	local g = Fund.migrate(Fund.new(10_000_000, 0), Config)
 	g.staff = {}
-	local q0 = { NVDA = 100, MSFT = 100, SPX = 6800 }
+	local q0 = { NVDO = 100, MCSF = 100, SNX = 6800 }
 	Fund.raise(g, Config.LPS[2], 0, q0)
-	Fund.order(g, "NVDA", "buy", 100, q0, Config, { commission = 0 })
-	Fund.order(g, "MSFT", "buy", 95, q0, Config, { commission = 0 })
-	local q1 = { NVDA = 94, MSFT = 94, SPX = 6800 }
+	Fund.order(g, "NVDO", "buy", 100, q0, Config, { commission = 0 })
+	Fund.order(g, "MCSF", "buy", 95, q0, Config, { commission = 0 })
+	local q1 = { NVDO = 94, MCSF = 94, SNX = 6800 }
 	Fund.endOfDay(g, 0, q1, q0, Config)
 	check("pension fund redeems", g.lastClose.redeemed[1] == Config.LPS[2].name)
 	check("forced selling", g.lastClose.forced == true)
 	local gg = Fund.exposure(g, q1)
 	check("back under the limit", gg <= Config.MAX_GROSS * Fund.nav(g, q1) * 1.0001, gg / Fund.nav(g, q1))
-	check("both names cut", g.pos.NVDA.qty < 600_000 and g.pos.MSFT.qty < 570_000)
+	check("both names cut", g.pos.NVDO.qty < 600_000 and g.pos.MCSF.qty < 570_000)
 	check("nav still positive", Fund.nav(g, q1) > 0)
 	-- an old save with raised flags becomes stakes
 	local old = Fund.new(10_000_000, 0)
@@ -269,7 +269,7 @@ do
 end
 
 -- ── pricing ──
-local sig = Pricing.sigma(Config, "SPX")
+local sig = Pricing.sigma(Config, "SNX")
 check("index sigma", sig == Config.INDEX_VOL)
 local atm = Pricing.put(100, 100, 0.02, 5)
 check("atm put ~ 0.4 * sigma * sqrt T", near(atm, 0.4 * 100 * 0.02 * math.sqrt(5), 0.02), atm)
@@ -280,7 +280,7 @@ local mkt = Market.new(Config)
 local pxs = mkt:prices(900, 10)
 for day = 900, 960 do
 	for b = 1, #Config.BANKS do
-		local offers = Pricing.offers(Config, day, b, pxs, "NVDA")
+		local offers = Pricing.offers(Config, day, b, pxs, "NVDO")
 		check("four offers", #offers == 4, #offers)
 		for _, o in offers do
 			if o.unit == "coupon" then
@@ -323,7 +323,7 @@ local function hitShare(skill)
 	for day = 0, 2000 do
 		local p = hm:pitch(day, 4321, 1, Staff.hitRate(Config, skill))
 		local rs = hm:dayReturns(day, hm:logCloses(day - 1))
-		local r = rs[p.sym] - Config.TICKERS[hm.index[p.sym]].beta * rs.SPX
+		local r = rs[p.sym] - Config.TICKERS[hm.index[p.sym]].beta * rs.SNX
 		n += 1
 		if (r > 0) == (p.side == "long") then
 			hits += 1
@@ -345,39 +345,39 @@ Fund.migrate(old, Config)
 check("old single relationship carried to every bank", old.bankRel[Config.BANKS[3]] == 4)
 -- payroll comes out at the close
 local cash0 = f2.cash
-Fund.endOfDay(f2, 0, { SPX = 6800 }, { SPX = 6800 }, Config)
+Fund.endOfDay(f2, 0, { SNX = 6800 }, { SNX = 6800 }, Config)
 check("payroll paid", near(f2.cash, cash0 - Staff.payroll(Config, f2.staff)), f2.cash)
 check("payroll reported", f2.lastClose.payroll > 0)
 -- the risk manager cuts a big loser
 local f3 = Fund.migrate(Fund.new(10_000_000, 0), Config)
 table.insert(f3.staff, { id = "yuki_risk", role = "risk", skill = 3, pay = 5400 })
-Fund.order(f3, "NVDA", "buy", 5, { NVDA = 100, SPX = 6800 }, Config)
-Fund.order(f3, "TSLA", "short", 5, { TSLA = 100, SPX = 6800 }, Config)
-Fund.endOfDay(f3, 0, { NVDA = 80, TSLA = 104, SPX = 6800 }, { NVDA = 100, TSLA = 100, SPX = 6800 }, Config)
-check("stop cut NVDA", f3.pos.NVDA == nil and table.find(f3.lastClose.stopped, "NVDA") ~= nil)
-check("small loss kept", f3.pos.TSLA ~= nil)
+Fund.order(f3, "NVDO", "buy", 5, { NVDO = 100, SNX = 6800 }, Config)
+Fund.order(f3, "TSLO", "short", 5, { TSLO = 100, SNX = 6800 }, Config)
+Fund.endOfDay(f3, 0, { NVDO = 80, TSLO = 104, SNX = 6800 }, { NVDO = 100, TSLO = 100, SNX = 6800 }, Config)
+check("stop cut NVDO", f3.pos.NVDO == nil and table.find(f3.lastClose.stopped, "NVDO") ~= nil)
+check("small loss kept", f3.pos.TSLO ~= nil)
 -- leverage line lifts the gross limit
 f3.leverageUntil = 5
 check("leverage gross", Fund.maxGross(f3, 3, Config) == 3 and Fund.maxGross(f3, 6, Config) == Config.MAX_GROSS)
 -- a plain put (k2 = 0)
-local put = { kind = "put", u = "NVDA", notional = 100_000, s0 = 100, k1 = 95, k2 = 0, expires = 3 }
+local put = { kind = "put", u = "NVDO", notional = 100_000, s0 = 100, k1 = 95, k2 = 0, expires = 3 }
 check("put pays below strike", near(Fund.hedgeValue(put, 80), 15_000))
 check("put zero above strike", Fund.hedgeValue(put, 99) == 0)
 -- notes: called with coupon, or repaid at a loss below the barrier
 local fn = Fund.migrate(Fund.new(10_000_000, 0), Config)
 fn.staff = {}
-Fund.addHedge(fn, { kind = "note", u = "TSLA", notional = 1_000_000, s0 = 100, barrier = 80, coupon = 0.005, start = 0, expires = 9 }, 1_000_000)
-Fund.endOfDay(fn, 0, { TSLA = 99, SPX = 6800 }, { TSLA = 100, SPX = 6800 }, Config)
+Fund.addHedge(fn, { kind = "note", u = "TSLO", notional = 1_000_000, s0 = 100, barrier = 80, coupon = 0.005, start = 0, expires = 9 }, 1_000_000)
+Fund.endOfDay(fn, 0, { TSLO = 99, SNX = 6800 }, { TSLO = 100, SNX = 6800 }, Config)
 check("note not called below start", #fn.hedges == 1)
 local before = fn.cash
-Fund.endOfDay(fn, 1, { TSLA = 101, SPX = 6800 }, { TSLA = 99, SPX = 6800 }, Config)
+Fund.endOfDay(fn, 1, { TSLO = 101, SNX = 6800 }, { TSLO = 99, SNX = 6800 }, Config)
 check("note called with two days of coupon", #fn.hedges == 0 and near(fn.cash - before, 1_000_000 * 1.01), fn.cash - before)
-check("note call reported", fn.lastClose.called[1] == "TSLA")
+check("note call reported", fn.lastClose.called[1] == "TSLO")
 local fl = Fund.migrate(Fund.new(10_000_000, 0), Config)
 fl.staff = {}
-Fund.addHedge(fl, { kind = "note", u = "TSLA", notional = 1_000_000, s0 = 100, barrier = 80, coupon = 0.005, start = 0, expires = 0 }, 1_000_000)
+Fund.addHedge(fl, { kind = "note", u = "TSLO", notional = 1_000_000, s0 = 100, barrier = 80, coupon = 0.005, start = 0, expires = 0 }, 1_000_000)
 local b2 = fl.cash
-Fund.endOfDay(fl, 0, { TSLA = 70, SPX = 6800 }, { TSLA = 100, SPX = 6800 }, Config)
+Fund.endOfDay(fl, 0, { TSLO = 70, SNX = 6800 }, { TSLO = 100, SNX = 6800 }, Config)
 check("note below barrier repays the fall", near(fl.cash - b2, 700_000))
 check("note value marks below barrier", near(Fund.hedgeValue({ kind = "note", notional = 1, s0 = 100, barrier = 80 }, 60), 0.6))
 
