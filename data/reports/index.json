@@ -1,6 +1,18 @@
 {
   "reports": [
     {
+      "slug": "2026-271-short-of-ore-long-of-metal",
+      "date": "2026-12-16",
+      "type": "research",
+      "title": "Short of Ore, Long of Metal: Copper Ends 2026 at a One-Year Low",
+      "summary": "LME copper $11,510 on 15 Dec, −7.9% in 2026, 22.5% off its August record. Mines −0.9%, Grasberg −43%, yet a 222kt surplus and 1.07Mt on exchange; COMEX premium gone, specs out.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-267-bunds-in-2026",
       "date": "2026-12-16",
       "type": "research",
