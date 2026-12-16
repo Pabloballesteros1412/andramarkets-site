@@ -1,0 +1,787 @@
+Andra Markets · Global Markets Research
+FX · Mexico
+
+Thematic Research
+Report No. 2026-249 · Tuesday, 15 December 2026
+
+Analysis · USD/MXN before Banxico, 17 December
+
+The Peso Without Its Carry:
+Banxico’s Cuts, a Hiking Fed
+and USD/MXN Near 20
+The peso was the best carry trade of 2025 and the strongest major currency of the summer.
+Since September it has lost 15% against the dollar, as Banxico cut to 6.25% while the Fed
+hiked to 4.25%. This report measures what is left of the carry, reads trade, remittances and
+positioning, and sets out our view of USD/MXN into 2027.
+Global Markets Research · FX Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The peso closed at 19.80 per dollar in New York on Monday 14 December,
+gap: 550bp
+→ 200bp
+
+9.0% weaker this year and 15% weaker than on 4 September, when it touched 16.86, its strongest since
+May 2024. The reason is the rate gap. Banco de México has cut its target from 10% to 6.25% since the
+start of 2025, the last time on 5 November on a 3-2 vote, while the Federal Reserve has raised its upper
+bound to 4.25%, so the peso now pays 2 percentage points over the dollar, against 5.5 two years ago.
+On our arithmetic a long-peso carry position is down 6.4% this year, interest included. Remittances are
+up 2.6% and the USMCA survives, but speculators have cut their net long by four-fifths since
+September. Our reading: Banxico holds on Thursday; without a hike or a Fed pause, USD/MXN trades
+19.5-20.5 into the first quarter.
+USD/MXN, 14 Dec close
+
+Banxico minus Fed
+
+Peso carry, 2026
+
+Speculators’ net long
+
+19.80
+
+200bp
+
+−6.4%
+
+21.1k
+
++9.9% in 2026; 16.86 on 4
+Sep
+
+6.25% vs 4.25%; 550bp in
+Jan 2025
+
+spot −9.0% plus 2.6 points
+of interest
+
+contracts, 8 Dec; 94.7k on
+8 Sep
+
+16.86 → 19.80
+
+carry −6.4%
+in 2026
+
+Exhibit 1. USD/MXN since January 2025, and Banxico’s target rate minus the Fed’s upper bound (pesos per dollar;
+percentage points below)
+
+a rising line
+is a weaker
+peso
+
+USD/MXN (R1) 19.80
+
+20.94, 9 Apr 2025: tariffs
+
+21.00
+20.00
+19.80
+19.00
+18.00
+17.00
+
+16.86, 4 Sep 2026
+
+16.00
+5.0
+
+Banxico target minus Fed upper bound (pp)
+
+the gap:
+5.5 → 2.0
+points
+
+2.5
+0.0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED H.10, BANXICO, YAHOO FINANCE, DAILY, 02JAN2025-14DEC2026
+
+Andra Markets
+
+Sources: Federal Reserve H.10 noon buying rates via FRED (DEXMXUS), daily, 2 January 2025 to 11 December 2026, with the 14
+December New York close (21:00 UTC) from Yahoo Finance hourly data (MXN=X); Banco de México monetary policy statements; FRED
+(DFEDTARU). Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE PESO WITHOUT ITS CARRY
+
+1 OF 6
+
+1.0 From Best Trade to Worst
+20.00 on
+10 Dec
+
+Fifteen per cent in fourteen weeks
+
+For most of the past two years the peso was the trade that paid. It ended 2025 at 18.01 per dollar,
+15.8% stronger than a year earlier on Federal Reserve noon rates, and kept rising until 4 September,
+when it reached 16.86. Then the Fed began to hike, and the peso turned. It closed at 20.00 on 10
+December, the day after the Fed’s second increase, its first close above 20 since April 2025 (Andra
+Markets 2026-173), and at 19.80 on Monday. Since the eve of the Fed’s first hike it has fallen further
+than any of the ten currencies in Exhibit 2, and further than the real, which pays almost 14%; the
+currencies that gained, the rupee and the won, belong to central banks that hiked (Andra Markets 2026173 and 2026-194).
+
+2025: peso
++15.8%
+
+Exhibit 2. Ten currencies against the US dollar since the eve of the Fed’s first hike (% change, 15 September to 11
+December 2026)
++3.9%
+
+Indian rupee
+
++2.8%
+
+Korean won
++0.5%
+
+Chinese yuan
+
+peso: last
+of ten
+
+−2.0%
+
+Thai baht
+
+−3.1%
+
+Canadian dollar
+
+−3.9%
+
+Japanese yen
+−6.5%
+
+Euro
+
+−6.9%
+
+South African rand
+−10.1%
+
+Brazilian real
+−13.6%
+
+Mexican peso
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
+Source: Federal Reserve H.10 noon buying rates via FRED. A negative figure is a currency that has lost value against the dollar. Andra
+Markets arithmetic.
+
+1.5 Two Central Banks
+3-2: Borja
+and Heath
+for a hold
+
+Cutting into a hiking cycle
+
+Banxico has cut eleven times since the start of 2025, from 10.00% to 6.25%. It paused in February, cut
+in March and May, held through the summer and then surprised the market on 5 November with a
+quarter-point cut by three votes to two, Deputy Governors Galia Borja and Jonathan Heath preferring a
+hold at 6.50%. The statement judged that ‘the disinflationary process has continued’, that slack in the
+economy would limit the pass-through from a weaker currency, and that holding the rate ‘for a
+prolonged period’ would now be appropriate; it also listed ‘a greater depreciation of the Mexican peso’
+among the upside risks to inflation. Six weeks later the Fed raised its range to 4.00-4.25%, leaving a
+gap of 200 basis points, the narrowest since Banxico adopted its overnight target in 2008 (bne
+IntelliNews via Andra Markets 2026-158). The two banks have moved in opposite directions for a
+year: the Fed cut three times in late 2025, to 3.50-3.75%, held for five meetings and has now hiked
+twice, while Banxico cut three more times in 2026 (Andra Markets 2026-154).
+
+‘a prolonged
+period’
+
+Exhibit 3. Banxico’s target for the overnight interbank rate and the Fed’s upper bound since January 2025 (%)
+Banxico target
+
+Fed funds, upper bound
+
+Fed: hikes on
+16 Sep, 9 Dec
+
+10.00%
+
+5 Nov: cut to 6.25%, 3-2
+
+8.00%
+
+6.25%
+
+6.00%
+
+4.25%
+
+4.00%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Banco de México monetary policy statements (effective dates), 2025-2026; FRED (DFEDTARU). The Fed’s hike of 9 December
+took effect on 10 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE PESO WITHOUT ITS CARRY
+
+2 OF 6
+
+Exhibit A. Banxico and the Fed, decision by decision, 2025-2026
+
+Fed upper
+bound
+
+Banxico decision
+
+Move
+
+Target
+
+Gap Note
+
+6 Feb 2025
+
+cut 50bp
+
+9.50%
+
+4.50% 500bp first of four half-point cuts
+
+27 Mar to 26 Jun
+2025
+
+three cuts of
+50bp
+
+8.00%
+
+4.50% 350bp
+
+7 Aug to 18 Dec 2025 four cuts of 25bp
+
+7.00%
+
+3.75% 325bp Fed cut three times in late 2025
+
+5 Feb 2026
+
+hold
+
+7.00%
+
+3.75% 325bp unanimous; ended a run of 12
+cuts
+
+26 Mar 2026
+
+cut 25bp
+
+6.75%
+
+3.75% 300bp 3-2 vote
+
+7 May 2026
+
+cut 25bp
+
+6.50%
+
+3.75% 275bp
+
+Jun, Aug, Sep 2026
+
+three holds
+
+6.50%
+
+4.00% 250bp Fed hiked on 16 Sep
+
+5 Nov 2026
+
+cut 25bp
+
+6.25%
+
+4.00% 225bp 3-2; Borja, Heath for a hold
+
+17 Dec 2026
+
+next decision
+
+6.25%
+
+4.25% 200bp Fed hiked on 9 Dec
+
+Sources: Banco de México monetary policy statements; Expansión and Bloomberg Línea for the votes of February and March 2026;
+FRED (DFEDTARU). The gap is Banxico’s target minus the Fed’s upper bound after each decision, or today for 17 December.
+
+2.0 What the Carry Earns
++11.8% since
+Jan 2025
+
+Interest no longer covers the spot
+
+The carry trade is simple: borrow dollars, hold pesos and collect the difference in interest. Using
+Banxico’s target and the effective federal funds rate, a position opened on 2 January 2025 had earned
+30.3% by 4 September, three-quarters of it from the currency. Since then it has lost 14.2%, so the trade
+is up only 11.8% over the two years and down 6.4% in 2026, against a 9.0% fall in the spot rate. The
+interest cushion is now about 2 points a year, or 0.17% a month; a 2% fall in the peso wipes out a year
+of interest, and the peso lost more than 4% in single weeks in late September and November. Franklin
+Templeton has said the carry return on the peso has been erased (Andra Markets 2026-173).
+Exhibit 4. A long-peso position funded in dollars: spot only and with the interest differential, since January 2025 (2
+January 2025 = 100)
+With carry
+
+Spot only
+
+−14.2% from
+the peak
+peak 130.3,
+4 Sep
+
+the carry paid most of 2025
+
+130
+120
+
+112
+
+110
+
+104
+
+100
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Federal Reserve H.10 via FRED (DEXMXUS) and Yahoo Finance for 14 December; Banco de México target rate; FRED
+(DFF). Andra Markets arithmetic: daily accrual of Banxico’s target minus the effective fed funds rate on an actual/360 basis; it ignores
+forward points, the TIIE-target basis and costs.
+
+2.5 Inflation and the Next Decision
+3.88%, a
+fourth rise
+
+A hold on Thursday
+
+The case for another cut has gone. Consumer prices rose 3.88% in the year to November, INEGI
+reported on 9 December, the fourth increase in a row, as fruit and vegetables jumped 7.8% on the
+month and summer electricity subsidies ended; core inflation eased to 3.65%. Economists in Banxico’s
+November survey expect inflation to end the year at 4.0%, at the top of the 2-4% range around the 3%
+target, and the policy rate to stay at 6.25% through 2027. Polymarket bettors put a hold on Thursday at
+about 97% last week (Andra Markets 2026-173). A hold is priced; what matters is whether the Board
+drops the cutting bias or, as Mr Heath has argued, warns that easing was premature. The bank’s own
+November forecasts already leaned the wrong way for the peso: it raised its projection for headline
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE PESO WITHOUT ITS CARRY
+
+3 OF 6
+
+survey: 6.25%
+at end-2027
+
+inflation in the fourth quarter to 3.7% from 3.5%, nudged core up to 3.7% and still sees inflation
+reaching 3% only at the end of 2027, with the balance of risks ‘biased upward’.
+
+3.0 Trade and the USMCA
+1 Jul: ‘not
+renewed’
+
+Not renewed, not ended
+
+Trade is the risk the market priced in 2025 and has since learned to live with. At the first joint review
+of the USMCA on 1 July, the United States ‘did not agree to renew’ the agreement in its current form,
+Ambassador Jamieson Greer said, so it is not renewed but ‘remains in force’ and will be reviewed
+every year from July 2027 until 2036 unless all three countries agree to extend it. Bilateral rounds with
+Mexico continued through the summer on steel, aluminium, autos, labour and agriculture. The peso
+hardly reacted: it strengthened by another 3% between July and early September. The sector tariffs on
+cars, steel and aluminium that Economy Secretary Marcelo Ebrard expects to stay remain a drag on
+investment, but the annual review now matters more for July than for this month.
+
+3.5 Remittances
+Oct: $6.07bn,
++6.3%
+
+next review
+1 Jul 2027
+
+A steady dollar inflow
+
+Remittances, one of Mexico’s largest sources of dollars, have recovered from their fall in 2025.
+Inflows were $6.07 billion in October, up 6.3% on a year earlier and the most since August 2024, and
+$53.3 billion in the first ten months, up 2.6%, Banxico reported on 1 December. The number of
+transfers is still falling, by 2.4% this year, so the gain comes from a larger average transfer, $412. In
+the twelve months to October the inflow was $63.8 billion. This is support for the currency, not a
+driver: it is steady, and at a weaker peso each dollar sent home buys more, which softens the hit to
+households from the depreciation.
+
+12 months:
+$63.8bn
+
+Exhibit 5. Remittance inflows to Mexico, 2021 to 2026 ($ billion; 2026 is the twelve months to October)
+
+60.0
+
+63.3
+
+64.7
+
+62.5
+
+63.8
+
+2023
+
+2024
+
+2025
+
+Nov 25–Oct 26
+
+58.5
+
+2025: −3.9%
+
+51.6
+
+40.0
+
+20.0
+
+0.0
+
+2021
+
+2022
+
+Source: Banco de México, Ingresos y Egresos por Remesas (annual totals; report of 1 December 2026 for 2025 and the twelve months to
+October 2026).
+
+Exhibit B. Mexico’s macro dashboard, December 2026
+
+Indicator (period)
+
+Latest
+
+Previous Source
+
+Headline inflation, y/y (Nov)
+
+3.88%
+
+3.75% INEGI, 9 Dec
+
+Core inflation, y/y (Nov)
+
+3.65%
+
+3.80% INEGI, 9 Dec
+
+Banxico target rate
+
+6.25%
+
+6.50% cut 5 Nov, 3-2
+
+Remittances, Jan–Oct, $bn
+
+53.3
+
+51.9 +2.6% y/y; Banxico
+
+Survey: inflation end-2026
+
+4.00%
+
+3.88% Banxico survey, Nov (Oct)
+
+Survey: GDP growth 2026
+
+1.9%
+
+1.5% median, Nov (Oct)
+
+Survey: USD/MXN end-2026
+
+18.93
+
+18.39 median, Nov (Oct)
+
+Survey: USD/MXN end-2027
+
+19.13
+
+18.64 median, Nov (Oct)
+
+Sources: INEGI, Índice Nacional de Precios al Consumidor, November 2026; Banco de México, monetary policy statement of 5
+November, remittances report of 1 December and Survey of Private Sector Economists, November 2026 (published 1 December). Survey
+figures are medians.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE PESO WITHOUT ITS CARRY
+
+4 OF 6
+
+4.0 Positioning
+94.7k →
+10.7k
+
+The longs left in four weeks
+
+Speculators were long the peso until the Fed moved. In Chicago peso futures the non-commercial net
+long was 94,732 contracts on 8 September, close to its 2026 high, and 10,701 on 6 October, a cut of
+89% in four weeks (Andra Markets 2026-158). It has drifted back to 21,134 contracts on 8 December.
+This is the difference from sterling or the yen: the peso’s fall was a position being closed, not a short
+being built, so there is little to squeeze if Banxico sounds hawkish, but also no forced selling left to
+come. A return of carry buyers needs a wider rate gap, not just a stable one.
+
+21.1k on
+8 Dec
+
+Exhibit 6. Speculators’ net position in Mexican peso futures since January 2024 (thousands of contracts, long pesos
+positive; weekly change below)
+
+a long cut,
+not a short
+built
+
+Net non-commercial (R1) 21
+
+139.7k, Apr 2024
+
+150
+100
+50
+21
+
+10.7k, 6 Oct 2026
+
+0
+
+Weekly change (thousands)
+0
+−50
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+CFTC COT, WEEKLY, 02JAN2024-08DEC2026
+
+Andra Markets
+
+Source: CFTC Commitments of Traders, legacy futures-only report, Mexican peso, Chicago Mercantile Exchange (non-commercial long
+minus short), weekly to 8 December 2026. One contract is 500,000 pesos. Lower panel: Andra Markets arithmetic.
+
+4.5 USD/MXN in 2027
+survey: 18.39
+→ 18.93
+
+Forecasts have chased the spot
+
+Forecasters have followed the market rather than led it. The median year-end forecast in Banxico’s
+survey rose to 18.93 in November from 18.39 in October, already a peso stronger than Monday’s close,
+and the median for the end of 2027 is 19.13. BBVA Research sees about 19.70 at the end of this year.
+ING’s Chris Turner sees room for 21 in the first quarter, and Société Générale said before the Fed that
+a break above 20 could not be ruled out (Andra Markets 2026-173). The survey assumes the gap stays
+at 2 points, which is our base case too; what it does not assume is more Fed hikes, and the Fed’s own
+dots show two more in 2027 (Andra Markets 2026-154).
+
+ING: toward
+21 in Q1
+
+Exhibit C. USD/MXN in the first quarter of 2027: desk scenarios from Monday’s close of 19.80
+
+Scenario
+
+Odds USD/MXN
+
+Rate gap
+
+Trigger
+
+Banxico holds, Fed on hold in January
+
+50% 19.5–20.2
+
+200bp
+
+a neutral Banxico statement
+
+Fed hikes again, Banxico still holds
+
+30% 20.3–21.0
+
+175bp
+
+strong US data; core PCE
+
+Banxico turns hawkish or the Fed pauses
+
+20% 18.8–19.4
+
+200bp+
+
+a hike bias; US slowdown
+
+Source: Andra Markets FX Strategy Desk. Ranges are judgements for the first quarter of 2027; the odds are the desk’s, not market pricing.
+The Fed’s next decision is on 27 January.
+
+5.0 Our Reading
+range:
+19.5–20.5
+
+A cheaper peso, not yet a buy
+
+The peso has not fallen because Mexico broke. Remittances are growing, the trade agreement holds
+and inflation is near 4%. It fell because Banxico kept cutting while the Fed began to hike, and the carry
+that had paid investors to hold it is now too thin to absorb a single bad week. We expect Banxico to
+hold at 6.25% on Thursday, probably with the same split, and USD/MXN to trade between 19.5 and
+20.5 into the first quarter. We would not buy the peso for carry until the gap widens again, through a
+Banxico that signals a hike or a Fed that stops. The risk to that view is the speed of the turn: with few
+longs left and remittances rising, a Fed pause would find the peso cheap and lightly owned.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE PESO WITHOUT ITS CARRY
+
+5 OF 6
+
+buy below
+19 only with
+a hike bias
+
+5.5 What Would Change Our View
+a hawkish
+split
+
+Three signals
+
+Three things would make us rethink. First, Banxico itself: if Thursday’s statement drops the ‘prolonged
+period’ language or a second member joins Mr Heath in warning about inflation, the market would
+start to price the next move as a hike, and the peso would recover part of its carry; we would then look
+for 19.0. Second, the Fed: a pause signalled in January, or a weak December payrolls report, would
+turn the gap in the peso’s favour without Banxico doing anything, and with speculators holding only a
+fifth of their September position, buyers would have room to return. Third, and on the other side,
+inflation above 4% in the December figures combined with a Banxico that still talks of cuts would tell
+us the bank tolerates a weaker currency, and 21 would come into view.
+Exhibit D. The calendar for the peso
+
+Date
+
+Event
+
+What to watch
+
+17 Dec
+
+Banxico decision
+
+hold at 6.25%; the vote; the bias
+
+Late Dec
+
+INEGI, inflation, first half of December
+
+whether 4% is crossed
+
+7 Jan 2027
+
+INEGI, December inflation
+
+the year-end print against 4.0% expected
+
+27 Jan 2027
+
+Fed decision
+
+a third hike would cut the gap to 175bp
+
+Feb 2027
+
+Remittances, December; Banxico decision
+
+2026 total; first meeting of 2027
+
+1 Jul 2027
+
+First annual USMCA review
+
+an extension, or another year
+
+Sources: Banco de México; INEGI; Federal Reserve; USTR; Andra Markets 2026-154 and 2026-173.
+
+reading: the carry is gone, not the peso. Banxico holds, USD/MXN
+19.5–20.5 into Q1; buy it again only when the rate gap widens
+Methodology and Source Notes
+Method. Exchange rates are Federal Reserve H.10 noon buying rates via FRED to 11 December, with the 14 December close taken
+from Yahoo Finance hourly data at 21:00 UTC, because Yahoo’s daily foreign-exchange bars are stamped a day late; noon rates put the
+2026 high at 16.86 on 4 September, against 16.88 on 9 September in Andra Markets 2026-173, which used Yahoo quotes. The carry
+index in Exhibit 4 is Andra Markets arithmetic, accruing Banxico’s target minus the effective fed funds rate daily; it ignores forward
+points and costs. Banxico’s rate path is from its statements, inflation from INEGI and remittances from Banxico. Annual remittance
+totals for 2021-2024 are Banxico figures as previously published. Positioning is the CFTC legacy report. The USMCA statement is
+USTR’s; Mr Ebrard’s view on sector tariffs, BBVA’s forecast, the narrowest-gap record and the Polymarket odds are as reported in the
+press and earlier library reports. Scenario odds and ranges are the desk’s judgement. Data as of 15 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Banco de México; INEGI; Federal Reserve H.10 and FRED; CFTC Commitments of Traders; Yahoo Finance;
+USTR; BBVA Research; bne IntelliNews; Andra Markets 2026-154, 2026-158, 2026-173 and 2026-194.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE PESO WITHOUT ITS CARRY
+
+6 OF 6
+
+Fed pause:
+the real turn

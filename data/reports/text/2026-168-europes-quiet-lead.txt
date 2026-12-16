@@ -1,0 +1,745 @@
+Andra Markets · Global Markets Research
+Equities · Europe
+
+Thematic Research
+Report No. 2026-168 · Friday, 11 December 2026
+
+Analysis · European Equities
+
+Europe’s Quiet Lead: Records
+in London, a Gap Over Wall
+Street and a Euro That Takes It
+Back
+The STOXX 600 is up 9.3% this year and 2.5% below its record; the S&P 500 is up 2.9%
+and 9.9% below its peak. The lead is two months old, built by energy, utilities and health
+care rather than banks or defence, and a dollar investor has seen almost none of it. This
+report reads where the gap came from and what could close it.
+Global Markets Research · European Equity Desk
+
+Prepared by Andra Markets
+
+Coverage summary. European equities have had a better 2026 than Wall Street, and they have had it
+FTSE record
+10,978.17
+
+quietly. The STOXX 600 closed at 647.81 on 10 December, 9.3% above the end of 2025, against 2.9%
+for the S&P 500 and 2.9% for the Nasdaq 100. The FTSE 100 closed at a record 10,978.17 on 9
+December after crossing 11,000 during the session of 4 December. Most of the gap opened in the last
+nine weeks: on 8 October the STOXX 600 was 7.9 points behind the S&P 500 on the year, and the AI
+sell-off that followed took the American index down 9.9% while Europe’s barely moved. The leaders
+are oil and gas, utilities, chemicals and health care; banks have given back half their gains and the
+defence trade of 2025 has turned negative. The euro has fallen 7.3% against the dollar, so in dollars the
+STOXX 600 is up only 1.3%. Europe has not won the year; it has lost less of the autumn, and in its
+own currency.
+STOXX 600, 2026
+
+S&P 500, 2026
+
+FTSE 100, record close
+
+Euro vs dollar, 2026
+
++9.3%
+
++2.9%
+
+10,978
+
+−7.3%
+
+2.5% below 13 Nov record
+
+9.9% below 6 Oct record
+
+9 Dec; 10,790.92 on 11
+Dec
+
+about $1.09 on 10 Dec
+
+S&P 500
++2.9%
+
+in dollars:
++1.3%
+
+Exhibit 1. STOXX 600 and S&P 500 in 2026 (31 December 2025 = 100); lower panel: STOXX 600 minus S&P 500
+(points)
+STOXX 600 (R1) 109.3
+
+S&P 500 (R1) 102.9
+115.0
+
+Iran war, March
+
+a lead built
+since October
+
+110.0
+109.3
+105.0
+
+102.9
+
+100.0
+
+S&P record, 6 Oct
+
+95.0
+
+STOXX 600 minus S&P 500, points
+
+5
+
+−7.9 pts on
+8 Oct
+
+0
+−5
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2026-10DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes in local currency, 2 January to 10 December 2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S QUIET LEAD
+
+1 OF 6
+
+1.0 The Gap
+
+Q3 profits
++25% (LSEG)
+
+Two months that changed the year
+
+For most of 2026 Europe did not lead. The STOXX 600 opened the year ahead, by as much as 6.4
+points at the end of February, and lost the lead after the Iran war began in March and oil prices hit an
+importer of energy harder than an exporter. By 8 October, two days after the S&P 500’s record close of
+7,818.93, the American index was 7.9 points ahead. Since then the S&P 500 has lost 9.9% and the
+Nasdaq 100 16.8%, while the STOXX 600 has gained 1.8%. Earnings did part of the work: companies
+in the index were on track for third-quarter profit growth of 25%, the strongest in four years, according
+to LSEG data cited by Reuters on 12 November, the day the index set an intraday record. The rest was
+composition. The index has little of the AI hardware that has driven Wall Street’s falls since October
+(Andra Markets 2026-135, 2026-155).
+The difference showed again in the week to 10 December. From the close of 3 December the S&P 500
+fell 4.85% and the Nasdaq 100 5.91%; the STOXX 600 fell 1.35% and the FTSE 100 0.45%. Reuters
+described the driver on 9 December as ‘strong earnings growth during the past quarter and a rotation to
+defensive sectors triggered by a harsh reckoning for the AI trade’, with the STOXX 600 on track to
+outperform the S&P 500 for 2026. Maximilian Kunkel, chief investment officer for global family and
+institutional wealth at UBS, told the agency that ‘we are seeing a significant acceleration in profit
+growth for European companies after next to no earnings growth over the last three years’.
+
+1.5 The Currency
+
+euro high
+$1.20, 28 Jan
+
++6.4 pts in
+February
+
+UBS: profit
+‘acceleration’
+
+A lead measured in euros
+
+The outperformance is real for a European saver and mostly absent for an American one. The euro
+stood at about $1.20 at the end of January and at about $1.09 on 10 December, a fall of 7.3% in the
+year, as the Federal Reserve raised rates twice and the European Central Bank prepared a third increase
+of its own (Andra Markets 2026-158, 2026-160). Translated at that rate, the STOXX 600 has returned
+1.3% in dollars this year, behind the S&P 500’s 2.9%. The DAX is down 3.1% in dollars and the CAC
+40 6.0%. Only the markets whose currencies fell less, or whose index rose more, are ahead: the FTSE
+100 by 6.1% in dollars, Spain’s IBEX by 3.1% and Switzerland’s SMI by 4.3%. The gap that makes
+headlines in Frankfurt is a rounding error in New York.
+
+DAX in $:
+−3.1%
+
+Exhibit 2. STOXX 600 in euros and in dollars against the S&P 500 (31 December 2025 = 100)
+
+the euro peaked
+in January
+
+STOXX 600 in euros
+
+STOXX 600 in dollars
+
+S&P 500
+
+the dollar line peaks in August
+
+115
+110
+
+109
+
+105
+103
+101
+
+100
+95
+90
+
+March: oil and the war
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes (STOXX 600, S&P 500, EUR/USD), 2 January to 10 December 2026. The dollar line converts the
+index at each day’s EUR/USD rate. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S QUIET LEAD
+
+2 OF 6
+
+in dollars,
+behind again
+
+Exhibit A. European and US benchmarks: distance from the high, and 2026 in local currency and in dollars (%)
+
+Index
+
+10 Dec
+
+From high
+
+2026, local
+
+Currency vs $
+
+2026, in $
+
+FTSE 100
+
+10,877.30
+
+−0.9 (9 Dec)
+
++9.5
+
+−3.1
+
++6.1
+
+SMI
+
+14,918.22
+
+−1.8 (16 Nov)
+
++12.4
+
+−7.2
+
++4.3
+
+IBEX 35
+
+19,242.70
+
+−4.8 (11 Aug)
+
++11.2
+
+−7.3
+
++3.1
+
+FTSE MIB
+
+49,788.00
+
+−7.3 (7 Aug)
+
++10.8
+
+−7.3
+
++2.7
+
+STOXX 600
+
+647.81
+
+−2.5 (13 Nov)
+
++9.3
+
+−7.3
+
++1.3
+
+Euro Stoxx 50
+
+6,120.96
+
+−6.6 (11 Aug)
+
++5.6
+
+−7.3
+
+−2.1
+
+DAX
+
+25,605.05
+
+−4.4 (12 Nov)
+
++4.6
+
+−7.3
+
+−3.1
+
+CAC 40
+
+8,260.81
+
+−5.3 (10 Aug)
+
++1.4
+
+−7.3
+
+−6.0
+
+S&P 500
+
+7,046.57
+
+−9.9 (6 Oct)
+
++2.9
+
+n/a
+
++2.9
+
+Nasdaq 100
+
+25,980.12
+
+−16.8 (6 Oct)
+
++2.9
+
+n/a
+
++2.9
+
+Sources: Yahoo Finance index closes and EUR/USD, GBP/USD and USD/CHF rates, 31 December 2025 to 10 December 2026; highs are
+the highest close in our two-year series, dated in brackets. Price returns, excluding dividends. Andra Markets arithmetic.
+
+2.0 The Sectors
+oil & gas
++36%
+
+Oil, power and medicine
+
+The sector table does not read like the story usually told about Europe. Measured by the iShares funds
+that track the STOXX 600 sectors, oil and gas rose 36% this year to 10 December, the product of a war
+premium in crude that lasted most of the year (Andra Markets 2026-146). Chemicals gained 23.5%,
+utilities 20.0% and insurance 13.8%; health care rose 12.5%, most of it since the Fed’s first hike on 15
+September, when the fund has gained 17.1%. At the bottom sit autos, down 22%, and personal and
+household goods, down 7%, the two sectors most exposed to American tariffs and Chinese
+competition. Banks, the leaders of 2024 and 2025, are up only 7.1%, and the aerospace and defence
+index tracked by the EUAD fund is down 3.8% in dollars.
+
+autos
+−22%
+
+Exhibit 3. STOXX 600 sectors: change in 2026 to 10 December (%)
++36.0%
+
+Oil and gas
+Chemicals
+Utilities
+Insurance
+Health care
+Technology
+Travel and leisure
+Telecoms
+Industrial goods
+Banks
+Basic resources
+Retail
+Media
+Construction
+Aerospace and defence ($)
+Personal and household
+Autos
+
++23.5%
++20.0%
++13.8%
++12.5%
++10.9%
++10.1%
++8.4%
+
+the 2025 winners
+now lag
+
++7.7%
+
+banks fell
+10.5% since Sep
+
++7.1%
++6.0%
++5.5%
++3.1%
+−0.5%
+−3.8%
+−7.0%
+−22.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes of the iShares STOXX Europe 600 sector UCITS ETFs (Xetra, euros); aerospace and defence is the
+Select STOXX Europe Aerospace & Defense ETF (EUAD, dollars). Fund prices approximate the sector indices. Andra Markets
+arithmetic.
+
+2.5 Defence
+Rheinmetall
+−48%
+
+From the trade of 2025 to a split in 2026
+
+Defence was Europe’s favourite theme of 2025 and is its most divided one now. Rheinmetall has lost
+47.9% this year. Its two worst days followed news about money rather than war: an 18.7% fall on 24
+June after reports that Germany would drop plans for six warships, which CNBC described as
+investors questioning how much announced spending reaches contractors, and a 16.1% fall on 5
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S QUIET LEAD
+
+3 OF 6
+
+24 Jun: −18.7%
+5 Nov: −16.1%
+
+November after the company cut its 2026 revenue and margin forecasts, citing delays in large contracts
+and ammunition deliveries. Talk of peace in Ukraine has weighed on the group throughout. The British
+and Italian names have held up: BAE Systems is up 25.6% and Leonardo 16.6%, and Melrose jumped
+22% on 9 December on an £8.79 billion take-private proposal from a consortium led by Advent and
+Bain Capital, which lifted the defence sector 2.7% that day, according to Reuters.
+Exhibit 4. Four European defence and aerospace groups in 2026 (31 December 2025 = 100)
+BAE Systems
+
+Leonardo
+
+Safran
+
+Rheinmetall
+
+140
+
+one market,
+two trades
+
+126
+
+120
+
+117
+107
+
+100
+
+80
+
+24 Jun: warships
+
+60
+
+52
+
+5 Nov: guidance cut
+
+40
+
+Apr 2026
+
+Oct 2026
+
+Jul 2026
+
+Source: Yahoo Finance daily closes in local currency, 2 January to 10 December 2026. Andra Markets arithmetic.
+
+3.0 London
+11,021.58
+intraday, 4 Dec
+
+A record built on pharma, staples and a weak pound
+
+The FTSE 100 is the cleanest example of the European pattern. It crossed 11,000 for the first time on 4
+December, reaching 11,021.58 during the session, and closed at records on 2, 3, 4, 7 and 9 December.
+Reuters attributed the 4 December gain to healthcare and consumer staples, which ‘helped shield the
+index from a global selloff in AI-linked shares’: AstraZeneca rose 1.5%, Diageo 1.8% and British
+American Tobacco 1.7%. The agency noted that the index has ‘few tech hardware stocks and a heavy
+weighting in banking and natural resources shares’, which left it on course for its best year against the
+Nasdaq in 20 years. A slide in sterling to a 20-month low against the dollar also helped, since many
+FTSE 100 companies earn most of their revenue abroad.
+
+best year vs
+Nasdaq in 20
+
+Exhibit 5. FTSE 100 and sterling against the dollar since January 2025
+FTSE 100 (L1) 10,877
+
+GBP/USD, US CENTS (R1) 130
+
+11,000
+10,500
+
+135
+
+10,000
+
+132
+
+9,500
+
+130
+
+130
+
+9,000
+
+£ at $1.31,
+−3.1% in 2026
+
+index up,
+pound down
+
+10,877
+138
+
+128
+
+8,500
+
+125
+
+8,000
+
+pound near a 20-month low
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+122
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-10DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 10 December 2026.
+
+UK GDP flat
+in October
+
+The domestic economy has had little to do with it. Data on 11 December showed no growth in October,
+and the Bank of England is expected to raise rates on 17 December with inflation forecast to rise to
+3.9% in November from 3.6%, according to CMC Markets’ preview. A record built by AstraZeneca,
+Shell, Unilever and the miners is a record of global companies listed in London, and it rises when the
+pound falls. On 11 December the index fell 0.79% to 10,790.92 as energy and banks sold off, still
+within 1.7% of its high.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S QUIET LEAD
+
+4 OF 6
+
+3.5 Valuations and Flows
+
+BofA: net 5%
+underweight
+
+Europe starts from a lower base. In August the STOXX 600 traded at 15 times forward earnings, the
+smallest discount to the S&P 500 in four years, according to Bloomberg; the S&P 500’s fall since
+October has narrowed that gap further by price alone. Investors have not followed. Bloomberg reported
+on 5 December that a net 5% of respondents to Bank of America’s latest fund manager survey were
+underweight European stocks, after managers cut the region when the Iran war began; a net 35% had
+been overweight in February and, in October, BofA’s European survey found the most negative
+intentions since September 2022. A Goldman Sachs note reported on 10 November argued that Europe
+had outperformed the US in all eight AI-led sell-offs since 2023 and called the region ‘a second-order
+AI beneficiary, not a failed version of the US’. A market that is cheaper, under-owned and less exposed
+to the trade that is unwinding has room to keep its lead.
+
+4.0 What Could Close the Gap
+11 Dec: banks
+lowest since June
+
+Cheaper, and still under-owned
+
+15x forward,
+August
+
+Banks, oil and next week’s central banks
+
+Friday showed the weak points. The STOXX 600 fell as much as 2.1% before closing 0.64% lower at
+643.67, and its two biggest props were the two sectors hit: energy fell 4.6% during the morning as
+Brent dropped to its lowest since August on a House vote on Iran and a new Israeli government (Andra
+Markets 2026-163), and the banks index fell 3.7% to its lowest since June on worries about how AI
+projects are financed, according to The Private Banker. European banks had already entered a
+correction in October as bond yields rose and French politics unsettled investors, according to
+Bloomberg; the French government survived the first of two no-confidence votes on 11 December. An
+oil price falling out of its war premium removes the sector that did most for the index this year, even as
+it eases the inflation that is pushing the ECB and the Bank of England to hike.
+Next week tests both sides of the trade. The ECB is expected to raise its deposit rate to 2.75% on 17
+December (Andra Markets 2026-160), the Bank of England to raise its own rate the same day and the
+Bank of Japan to move to 1.5% on 18 December (Andra Markets 2026-161). Higher European rates
+support the euro, which would add to dollar returns, but they also tighten conditions for the banks and
+builders that have already lagged. Oracle’s results on 14 December decide whether the AI sell-off that
+made Europe look safe goes on (Andra Markets 2026-169).
+
+Brent below
+$85
+
+ECB, BoE: 17 Dec
+BoJ: 18 Dec
+
+Exhibit B. The week ahead for European equities
+
+Date
+
+Event
+
+What it tells us
+
+Mon 14 Dec
+
+Oracle fiscal Q2 results (US, after close)
+
+whether the AI sell-off resumes
+
+Wed 16 Dec
+
+UK CPI, November; US retail sales
+
+BoE path; consumer demand
+
+Thu 17 Dec
+
+ECB decision and projections
+
+a third hike, to 2.75%, expected
+
+Thu 17 Dec
+
+Bank of England decision
+
+a hike expected
+
+Fri 18 Dec
+
+Bank of Japan decision
+
+1.5% expected; the yen
+
+Any day
+
+France: second no-confidence vote
+
+the spread and the banks
+
+Sources: Oracle (date announcement); CMC Markets week-ahead preview; Reuters; The Private Banker; Andra Markets 2026-160 and
+2026-161. Times and some dates are as reported, not confirmed by the issuers.
+
+5.0 Our Reading
+
+the risk:
+oil and banks
+
+A better year, in the wrong currency
+
+Europe’s outperformance is real but narrower than the headlines. It is a two-month lead, built by
+energy, utilities, chemicals and health care while American technology fell, and it belongs to investors
+who count in euros or pounds. For a dollar investor the STOXX 600 has trailed the S&P 500 this year,
+and only London, Zurich and Madrid are ahead. We think the lead can hold into the new year because
+Europe is cheaper, under-owned and has less of the AI trade, but its two engines are now its two risks:
+an oil price leaving its war premium and banks at their lowest since June. The euro is the swing factor.
+If the ECB hikes and the Fed’s 2027 path is questioned, a firmer euro would turn a local-currency lead
+into a dollar one; if not, Europe will keep winning a race that most of the world’s capital does not
+count.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S QUIET LEAD
+
+5 OF 6
+
+watch: €, banks,
+Oracle
+
+reading: Europe is ahead in euros, not in dollars. the lead is real, two
+months old and built on oil, power and medicine; watch the euro, the
+banks and oil
+Methodology and Source Notes
+Method. This report uses Yahoo Finance daily closes for European and US indices, currencies, single stocks and the iShares STOXX
+Europe 600 sector UCITS ETFs, which approximate the sector indices, to 10 December 2026, with 11 December European closes
+where stated. Dollar returns convert price returns at Yahoo Finance exchange rates and exclude dividends. Market commentary and
+figures are from Reuters (via Euronext, Yahoo Finance and WTBX: 12 November, 4, 9 and 10 December), Bloomberg (via Fortune, 9
+August, and Swissinfo, 5 December), CNBC (24 June), The Private Banker (11 December), CMC Markets (week-ahead preview) and
+a Goldman Sachs note as reported on 10 November. The BofA survey figures and the Goldman quote come from press reports, not the
+original documents. Calculations marked Andra Markets arithmetic use rounded published figures. Data as of 11 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Reuters; Bloomberg via Fortune and Swissinfo; CNBC; The Private Banker; CMC Markets;
+Goldman Sachs as reported; Oracle; Andra Markets 2026-135, 2026-146, 2026-155, 2026-158, 2026-160, 2026-161, 2026-163 and
+2026-169.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S QUIET LEAD
+
+6 OF 6

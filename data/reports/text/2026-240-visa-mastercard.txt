@@ -1,0 +1,837 @@
+Andra Markets · Global Markets Research
+US Equities · Payments
+
+Thematic Research
+Report No. 2026-240 · Tuesday, 15 December 2026
+
+Analysis · Visa fiscal 2026 and Mastercard third quarter, with the 10-K and 10-Q
+
+Visa and Mastercard in 2026:
+The Toll Roads Held
+A president who backed the swipe-fee bill, a viral warning that AI agents and stablecoins
+would route around the card, a merchant settlement in court: 2026 tested the card networks
+from every side. This report reads the accounts, the court calendar and the shares.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The card networks ended 2026 close to their highs. Visa closed at $428.69 on 14
+
+stablecoins
+$302bn →
+$281bn
+
+December, up 22.2% this year, and Mastercard at $656.65, up 15.0%, against 2.0% for the S&P 500.
+Both had fallen hard in the first quarter, when President Trump backed the Credit Card Competition
+Act on 13 January and a viral research note on 23 February argued that AI agents and stablecoins could
+bypass the card. Neither threat has shown up in the numbers. Visa’s net revenue rose 15% to $45.9
+billion in the year to September, its fastest in more than a decade outside the pandemic rebound, and
+Mastercard’s rose 15% in the first nine months. Stablecoin supply, meanwhile, fell 7% this year to
+$281 billion. The year’s real dividing line was cross-border travel, where Visa accelerated and
+Mastercard slowed. At 32 to 33 times earnings the shares price in that the swipe-fee settlement, a
+Democratic Congress and the incentives bill for 2027 all stay manageable.
+Visa, 2026 to 14 Dec
+
+Mastercard, to 14 Dec
+
+Visa net revenue, FY2026
+
+Stablecoins in circulation
+
++22.2%
+
++15.0%
+
+$45.9bn
+
+$281bn
+
+$428.69; 2.5% below the 9
+Dec high of $439.72
+
+$656.65; 3.1% below the 8
+Dec high of $677.43
+
++15%; adjusted EPS
+$13.27, +16%
+
+−7% in 2026; $302bn at
+end-2025 (DefiLlama)
+
+V +22.2%
+MA +15.0%
+S&P +2.0%
+
+P/E 32-33x
+
+Exhibit 1. Visa and Mastercard against the S&P 500 in 2026 (31 December 2025 = 100), with the pair’s average gap
+in points
+
+VISA (R1) 122.2
+
+MASTERCARD (R1) 115.0
+
+13 Jan: Trump
+backs the CCCA
+
+S&P 500 (R1) 102.0
+
+lows: V 27 Mar, MA 3 Jun
+
+122.2
+
+120.0
+
+115.0
+
+110.0
+102.0
+
+100.0
+90.0
+
+Average of V and MA minus S&P 500 (pts)
+
+gap now
++16.6 pts
+
+0
+−20
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, V, MA and the S&P 500, 31 December 2025 to 14 December 2026. Lower panel: average of Visa
+and Mastercard minus the index, points. Andra Markets arithmetic.
+
+1.0 The Year in the Volumes
+Visa revenue
+$45.9bn, +15%
+
+Visa fiscal 2026; Mastercard nine months
+
+Both networks grew faster in 2026 than in 2025, which is not what a year of political attacks would
+suggest. Visa’s net revenue for the year to 30 September rose 15% to $45.9 billion, against 11% a year
+earlier, and its adjusted earnings per share rose 16% to $13.27; the chief executive, Ryan McInerney,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VISA AND MASTERCARD IN 2026
+
+1 OF 6
+
+called it the strongest growth in more than 15 years outside the post-pandemic recovery and
+acquisitions. Payments volume rose 9% in constant dollars and processed transactions 9% to 281.3
+billion. Mastercard, whose year ends in December, grew net revenue 15% to $27.5 billion in the first
+nine months and adjusted earnings per share 22% to $14.94, on gross dollar volume up 7%. Neither
+company grew volume much faster than the year before; the acceleration came from pricing and
+services, which is precisely what merchants and Congress object to.
+
+Mastercard 9M
+$27.5bn, +15%
+
+Exhibit A. The two networks side by side: Visa fiscal 2026 and Mastercard January to September 2026
+
+Measure
+
+Visa FY26
+
+Change
+
+Mastercard 9M26
+
+Change
+
+Net revenue
+
+$45.9bn
+
++15%
+
+$27.5bn
+
++15%
+
+Payments volume (V) / gross dollar volume (MA)
+
+$15.3tn*
+
++9%
+
+$8.5tn
+
++7%
+
+n/a
+
++13%
+
+n/a
+
++12%
+
+Processed (V) / switched (MA) transactions
+
+281.3bn
+
++9%
+
+n/a
+
++9%
+
+Client incentives (V) / rebates and incentives (MA)
+
+$18.3bn
+
++16%
+
+n/a
+
++21%
+
+Adjusted diluted EPS
+
+$13.27
+
++16%
+
+$14.94
+
++22%
+
+GAAP diluted EPS
+
+$12.32
+
++21%
+
+$14.59
+
++22%
+
+Share buybacks
+
+$20.5bn
+
++12%
+
+$11.9bn
+
++46%
+
+Cross-border volume
+
+Sources: Visa 8-K exhibit 99.1 of 27 October 2026 and Form 10-K of 5 November 2026; Mastercard 8-K exhibit 99.1 and Form 10-Q of
+29 October 2026. Visa volume growth in constant dollars, Mastercard in local currency. *Visa nominal payments volume for the twelve
+months to 30 June 2026, on which its fiscal-year service revenue is charged. Buyback changes are Andra Markets arithmetic.
+
+VAS: MA +19%
+in Q3
+
+Services did more of the work than the swipe. Mastercard’s value-added services and solutions revenue
+rose 19% in the third quarter, against 11% for the payment network, helped by what the company calls
+‘pricing’ as well as demand. At Visa, data processing revenue rose 17% in the year to $23.4 billion and
+‘other’ revenue, which holds much of its consulting, fraud and issuing services, rose 40% to $5.7
+billion. The cost of keeping banks on side rose almost as fast: Visa’s client incentives grew 16% to
+$18.3 billion, and Mastercard’s rebates and incentives 21% in the nine months, from new and renewed
+deals. Both companies are buying into the next layer as well: Visa agreed in August to pay $2.4 billion
+for BioCatch, a fraud specialist, and Mastercard paid $1.4 billion for BVNK, a stablecoin infrastructure
+firm.
+
+Visa ‘other’
+revenue +40%
+
+Exhibit 2. Quarterly net revenue ($bn), Visa and Mastercard, quarters ending September 2024 to September 2026
+Visa
+12.0
+10.0
+8.0
+
+Visa $12.1bn
+MA $9.8bn
+
+Mastercard
+
+9.6
+
+9.5
+7.4
+
+7.5
+
+7.3
+
+Sep 24
+
+Dec 24
+
+Mar 25
+
+8.1
+
+11.6
+
+11.2
+
+10.9
+
+10.7
+
+10.2
+
+9.6
+
+12.1
+9.3
+
+8.6
+
+8.8
+
+8.4
+
+Sep 25
+
+Dec 25
+
+Mar 26
+
+9.8
+
+6.0
+4.0
+2.0
+0.0
+
+Jun 25
+
+Jun 26
+
+Sep 26
+
+Sources: Visa and Mastercard quarterly results releases (8-K exhibit 99.1) via SEC EDGAR. Visa’s fiscal quarters are shown by the
+calendar month in which they end; Visa’s fiscal year ends in September.
+
+1.5 Cross-Border: Where the Two Split
+Visa Q4
++14%
+
+The most profitable dollar
+
+Cross-border volume, spending on a card issued in one country and used in another, carries the highest
+fees either network charges, and it is where the year’s one real divergence appeared. Visa’s crossborder volume growth, in constant dollars, rose through the year from 12% to 14% in the quarter to
+September. Mastercard’s, in local currency, slowed every quarter, from 14% in the December quarter
+of 2025 to 11% in the September quarter of 2026, its weakest in the period we show. The measures are
+not identical and Mastercard was growing from a higher base, but the direction is clear. The gap
+matters for revenue less than the volumes suggest: Visa’s international transaction revenue rose only
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VISA AND MASTERCARD IN 2026
+
+2 OF 6
+
+Mastercard Q3
++11%
+
+8% in its fiscal year, against 13% growth in cross-border volume, so not all of the extra travel spending
+turned into revenue.
+Exhibit 3. Cross-border volume growth by quarter (% on a year earlier): Visa against Mastercard
+Visa
+
+Mastercard
+
++20%
+
+lines crossed
+in 2026
+
+Visa speeds up, MA slows
+
++18%
++16%
+
++14%
+
++14%
++12%
+
++11%
+
+Sep 24
+
+Dec 24
+
+Mar 25
+
+Jun 25
+
+Sep 25
+
+Dec 25
+
+Mar 26
+
+Jun 26
+
+Sep 26
+
+Sources: Visa and Mastercard quarterly results releases via SEC EDGAR. Visa: total cross-border volume, constant dollars, fiscal
+quarters shown by the calendar month in which they end. Mastercard: cross-border volume, local-currency basis. The definitions are
+close but not identical.
+
+2.0 Swipe Fees in Court and in Congress
+−10 bp for
+five years
+
+Twenty-one years of MDL 1720
+
+The merchants’ case that began in 2005 is close to a settlement on rules. On 9 June 2026 the court in
+Brooklyn granted preliminary approval to the revised agreement Visa and Mastercard struck with the
+injunctive relief class in November 2025. Its terms, in Visa’s words, cut the average effective US credit
+interchange rate by 10 basis points for five years, cap posted credit rates for five years, cap standard
+consumer credit at 125 basis points, give merchants more freedom to surcharge, and let them decline
+whole categories of card such as premium or commercial credit. Mastercard’s 10-Q said a finalapproval hearing was scheduled for November; we have found no ruling yet. The money side is mostly
+paid: Visa accrued $1.6 billion for the litigation in fiscal 2026, and Mastercard’s liability fell to $156
+million from $637 million. On 29 September the court upheld the damages settlement’s release of
+future claims, which runs to August 2028; three merchants have appealed.
+
+standard credit
+cap 125 bp
+
+Exhibit B. The swipe-fee calendar: where the main cases and rules stand
+
+Matter
+
+Where it stands
+
+What is at stake
+
+MDL 1720, rules
+(injunctive) class
+
+preliminary approval 9 Jun 2026; final
+hearing set for Nov
+
+−10 bp credit interchange for 5 years;
+surcharging
+
+MDL 1720, damages class
+release
+
+upheld 29 Sep 2026; appeal filed 1 Oct
+
+claims barred to Aug 2028
+
+New merchant class actions
+
+filed Apr and Sep 2026
+
+credit interchange since 2019
+
+US v. Visa (debit
+monopolisation)
+
+motion to dismiss denied Jun 2025
+
+Visa debit agreements
+
+Credit Card Competition Act
+
+reintroduced 13 Jan 2026
+
+routing choice on credit cards
+
+Regulation II (debit cap)
+
+Fed review; conflicting court rulings
+
+a lower debit interchange cap
+
+Block and Intuit v.
+Mastercard
+
+summary judgment briefing
+
+more than $5bn of claimed damages
+
+Sources: Visa Form 10-K of 5 November 2026 (Note 20 and Risk Factors); Mastercard Form 10-Q of 29 October 2026 (Note 14); Visa
+statement of 9 June 2026 for the settlement terms. Status as described by the companies at their filing dates.
+
+13 Jan:
+V −4.5%, MA
+−3.8%
+
+Congress is the bigger and less predictable risk. The Credit Card Competition Act, which would make
+large banks offer a second network on credit cards, was reintroduced on 13 January, and the President
+endorsed it the same morning; Visa fell 4.5% and Mastercard 3.8%, their worst day in months. The bill
+has not advanced, as Visa’s 10-K notes, but the Democratic sweep of Congress in November (Andra
+Markets 2026-209) puts swipe fees back on the agenda for the new session. Visa’s 10-K lists the other
+fronts: the Federal Reserve’s review of the Regulation II debit cap, on which courts have issued
+‘conflicting’ rulings; state laws, led by Illinois, that restrict how interchange is set; and the Justice
+Department’s 2024 suit accusing Visa of monopolising debit, which survived a motion to dismiss in
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VISA AND MASTERCARD IN 2026
+
+3 OF 6
+
+Democratic
+Congress in Jan
+
+June 2025. Each of these acts on price, not on volume, which is why the shares fell on the headlines
+and recovered on the results.
+
+3.0 Stablecoins: The Threat That Stalled
+23 Feb:
+V −4.5%, MA
+−5.8%
+
+Supply down, card volume up
+
+The scare of the year came on 23 February, when a widely shared scenario from Citrini Research
+imagined AI agents buying on their own and paying with stablecoins rather than cards. Visa fell 4.5%
+and Mastercard 5.8%. Both companies take the risk seriously in writing: Visa’s 10-K says the GENIUS
+Act of July 2025 and Europe’s crypto rules give stablecoins a regulatory certainty that ‘could disrupt
+existing payment networks, particularly in cross-border, B2B, and currency-unstable markets’. The
+market has not obliged. The supply of dollar stablecoins, which grew from $130 billion to $302 billion
+in 2024 and 2025, peaked at $312 billion on 17 May and has since fallen to $281 billion, about half of
+the fall coming in November, after the Binance breach of late October (Andra Markets 2026-72) and as
+Bitcoin fell below $50,000 (Andra Markets 2026-162).
+
+peak $312bn
+17 May
+
+Exhibit 4. Dollar stablecoins in circulation ($bn), January 2024 to 14 December 2026, with the four-week change
+
+2026: −$21bn
+after +$100bn
+in 2025
+
+STABLECOIN SUPPLY $BN (R1) 281
+
+GENIUS Act, Jul 2025
+
+300
+
+281
+
+250
+200
+150
+20
+
+Change over four weeks ($bn)
+
+0
+
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+DEFILLAMA, 01JAN2024-14DEC2026
+
+Andra Markets
+
+Source: DefiLlama, total circulating supply of US-dollar-pegged stablecoins, daily; plotted weekly (Mondays) and on 14 December.
+Lower panel: change over the previous 28 days, $ billion. Andra Markets arithmetic.
+
+Visa run-rate
+>$25bn
+
+The networks’ answer has been to carry stablecoins rather than fight them. Visa told investors on 27
+October that its stablecoin settlement was running at more than $25 billion a year, about ten times a
+year earlier; against $15.3 trillion of payments volume, that is less than 0.2%. Mastercard’s BVNK
+purchase, closed on 3 August, buys the plumbing to move and convert stablecoins for its clients. The
+listed stablecoin businesses tell the rest: Circle, the issuer of USDC, is down 45.3% this year and
+Coinbase 58.1%, while the two card networks rose. For now a stablecoin is more likely to end up on a
+Visa or Mastercard rail than to replace one. The risk has not gone away; it has moved to the slowergrowing corners the 10-K names, business payments and remittances, where cards are weakest to begin
+with.
+
+4.0 The Shares in 2026
+29 Apr:
+Visa +8.3%
+
+two years:
+V +35.6%
+MA +24.7%
+
+Down on headlines, up on results
+
+The share prices made two separate journeys. Until the spring they fell with every headline: Visa was
+down 15.7% at its low of $295.52 on 27 March, and Mastercard 17.4% at its low of $471.55 on 3 June.
+Then results took over. Visa rose 8.3% on 29 April after its fiscal second quarter showed revenue up
+17%, and both shares climbed steadily through the autumn, even through the 4.4% fall in the S&P 500
+on 5 November, when Visa lost 3.2% and Mastercard 2.5%. Visa has risen 45% from its low and
+Mastercard 39%. The latest results drew different reactions: Visa slipped 0.3% after guiding to ‘low
+double-digit’ revenue growth for fiscal 2027, with incentives rising because about a quarter of its
+volume comes up for renewal, while Mastercard rose 4.2% on 29 October.
+Over two years the order is the same. Since the end of 2024 Visa has risen 35.6% and Mastercard
+24.7%, against 18.8% for the S&P 500, so the card networks have now beaten the index in a year when
+it was led by AI and in one when it was not. The boards are signalling confidence in the same
+direction. Visa raised its quarterly dividend 16% to $0.780 on 27 October and authorised a further $20
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+0.2% of
+payments volume
+
+VISA AND MASTERCARD IN 2026
+
+4 OF 6
+
+V +45% from
+27 Mar low
+
+billion of buybacks in April, leaving $24.4 billion available at the end of September; Mastercard had
+$4.9 billion left under its programme on 26 October, before its usual December authorisation. On 18
+November Visa’s board granted its chief executive a performance option worth about $50 million that
+vests only if the share price clears set hurdles, a bet that the stock still has room to run.
+
+dividend
++16% to $0.78
+
+Exhibit 5. Payment and card shares in 2026, price change to 14 December (%)
+
++15.0%
+
+Mastercard
++2.0%
+
+S&P 500
+−2.0%
+
+XLF financials fund
+
+−6.8%
+
+PayPal
+−18.9%
+
+American Express
+−45.3%
+
+Circle
+Coinbase
+
+networks up,
+lenders and
+crypto down
+
++22.2%
+
+Visa
+
+−58.1%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance closes of 14 December 2026 against 31 December 2025. XLF is the financial sector fund. Andra Markets
+arithmetic.
+
+4.8 What to Watch
+results
+late January
+
+January decides the tone
+
+The next weeks bring the court, the Congress and the holiday numbers together. A final ruling on the
+rules settlement would fix the price cut for five years and remove a large uncertainty. The new
+Congress meets in January, and any early hearing on the Credit Card Competition Act would test
+whether the President’s support of a year ago still holds. Mastercard reports its fourth quarter and Visa
+its fiscal first quarter at the end of January; the numbers to watch are cross-border growth at
+Mastercard, where a fourth slowdown would make the divergence a trend, and incentive growth at
+Visa.
+Exhibit C. The calendar for the card networks
+
+Date
+
+Event
+
+Why it matters
+
+Pending
+
+Final approval, MDL 1720 rules settlement
+
+fixes the 10 bp cut and surcharge terms
+
+3 Jan 2027
+
+New Congress convenes
+
+Credit Card Competition Act
+
+27 Jan 2027
+
+Federal Reserve decision
+
+two more hikes pencilled in for 2027
+
+Late January
+
+Visa FQ1 and Mastercard Q4 results
+
+cross-border, incentives, 2027 guides
+
+By 31 Mar 2027
+
+Visa expects BioCatch to close
+
+$2.4bn fraud acquisition
+
+2027
+
+Second Circuit appeal on the damages release
+
+merchant claims to August 2028
+
+Sources: Visa 10-K and Mastercard 10-Q; Andra Markets 2026-154 for the Fed. Results dates are expected, not yet announced.
+
+5.0 Valuation and Our Reading
+V 32.3x
+MA 33.3x
+
+Quality at a full price
+
+Visa’s outperformance was partly a re-rating. At $428.69 it trades at 32.3 times its adjusted earnings
+for fiscal 2026, against 30.6 times fiscal 2025 at the end of last year; Mastercard, at 33.3 times its
+trailing adjusted earnings, is slightly cheaper than it was a year ago, when it stood at 33.6 times. On
+market value, about $800 billion for Visa on an as-converted basis and $572 billion for Mastercard, the
+pair is worth about $1.37 trillion. The two companies also return almost everything they earn: Visa
+bought back $20.5 billion of stock and paid $5.1 billion of dividends in its fiscal year, and Mastercard
+$11.9 billion in nine months (Andra Markets 2026-217).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VISA AND MASTERCARD IN 2026
+
+5 OF 6
+
+V re-rated,
+MA did not
+
+Exhibit D. Visa and Mastercard at 14 December 2026
+
+Measure
+
+Visa
+
+Mastercard
+
+Close, 14 Dec
+
+$428.69
+
+$656.65
+
+2026 to date
+
++22.2%
+
++15.0%
+
+2026 low (date)
+
+$295.52 (27 Mar)
+
+$471.55 (3 Jun)
+
+From 2026 high
+
+−2.5% (9 Dec)
+
+−3.1% (8 Dec)
+
+≈$800bn
+
+≈$572bn
+
+Trailing adjusted diluted EPS
+
+$13.27
+
+$19.70
+
+Price / trailing adjusted EPS
+
+32.3x
+
+33.3x
+
+Same, 31 Dec 2025
+
+30.6x
+
+33.6x
+
+low double digits (FY27)
+
+n/a until January
+
+Market value
+
+Guide for next year’s revenue
+
+Sources: Yahoo Finance closes; Visa and Mastercard results releases and filings via SEC EDGAR. Visa: fiscal years to September, 1,867
+million as-converted class A shares. Mastercard: four quarters to September 2026 (Q4 2025 $4.76 plus nine months $14.94), 871 million
+class A and B shares. Visa’s fiscal 2027 guide is from the call as reported by Zacks and others. Andra Markets arithmetic.
+
+watch: MA
+cross-border
+
+Our reading is that 2026 proved the networks’ resilience and that the price now reflects it. Volumes,
+services and pricing all held through a year in which the President, a viral scenario and a crypto boom
+were each supposed to undermine them, and stablecoins have so far become a product for the networks
+rather than a substitute. But the settlement will cost issuers and networks some revenue from 2027,
+incentives are rising at Visa, Mastercard’s cross-border growth is slowing, and a Democratic Congress
+makes routing legislation more likely than it was. We would hold both and prefer Visa, whose crossborder momentum and fiscal 2027 guide are better documented, and we would add to either only on a
+headline-driven fall of the kind seen in January and February, not at prices within 3% of the record.
+
+reading: the toll roads held. hold both, prefer visa; buy the next swipefee or stablecoin headline, not the record high
+Methodology and Source Notes
+Method. This report is based on Visa’s fiscal fourth-quarter results release (8-K exhibit 99.1, 27 October 2026) and Form 10-K for the
+year to 30 September 2026 (filed 5 November 2026), Mastercard’s third-quarter release and Form 10-Q (29 October 2026), and the
+companies’ earlier quarterly releases via SEC EDGAR. Visa and Mastercard measure cross-border growth on slightly different bases
+(constant dollars and local currency) and Visa’s fiscal year ends in September, so Exhibits 2 and 3 align quarters by the calendar
+month in which they end. Settlement terms are from Visa’s statement of 9 June 2026. Secondary sources, not checked against an
+official transcript: Visa’s fiscal 2027 guide and stablecoin settlement run-rate and Mastercard’s fourth-quarter outlook, from call
+coverage by Zacks, The Block and others; the 13 January and 23 February share moves’ causes, from Bloomberg, the Wall Street
+Journal and Briefing.com. Stablecoin supply is DefiLlama’s aggregate of dollar-pegged tokens, a third-party estimate. Market values
+use the latest share counts in the filings. Share prices are Yahoo Finance daily closes; price-to-earnings ratios use trailing adjusted
+diluted earnings per share. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. Visa Inc. (8-K, 10-K via SEC EDGAR; statement of 9 June 2026); Mastercard Incorporated (8-K, 10-Q);
+DefiLlama; Yahoo Finance; Zacks; The Block; Bloomberg; The Wall Street Journal; Briefing.com; Andra Markets 2026-72, 2026-154,
+2026-162, 2026-209 and 2026-217.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VISA AND MASTERCARD IN 2026
+
+6 OF 6
+
+risk: CCCA
+in a new Congress

@@ -1,0 +1,808 @@
+Andra Markets · Global Markets Research
+FX · Emerging Markets
+
+Thematic Research
+Report No. 2026-194 · Friday, 11 December 2026
+
+Analysis · The Dollar and the Emerging World
+
+Not One Trade: Emerging
+Markets Against the Strongest
+Dollar in 21 Months
+The dollar index closed on Thursday at its highest level since March 2025, and the usual
+story is that emerging markets suffer when the dollar rises. This year the story has split.
+The won and the yuan have gained on the dollar, while the lira, the zloty, the Chilean peso,
+the Mexican peso and the rupiah have lost between 9% and 16%. This report sorts the
+currencies, the stock markets and the bonds into who is holding up and who is exposed,
+and looks at which central banks are raising rates to defend their currencies.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The dollar index (DXY) closed at 105.67 on 10 December, its highest since 4
+AFE +5.6%
+EME +2.5%
+
+March 2025, and ended Friday at 105.49, up 7.3% in 2026. Most of that rise came against the rich
+world: the Federal Reserve’s index of the dollar against advanced economies is up 5.6% this year,
+against 2.5% for its emerging-market index. Inside the emerging world the gap is wider still. The
+Korean won is up 8.5% against the dollar this year and the Turkish lira down 16.1%. Emerging stocks
+(EEM) are up 4.7%, ahead of the S&P 500, but only because Korea is up 47%; Indonesia is down 44%.
+Dollar bonds have lost ground as spreads widened. Four emerging central banks have tightened since
+July to protect their currencies.
+Dollar index (DXY), 11
+Dec
+
+MSCI EM ETF (EEM),
+2026
+
+EM high-yield spread, 10
+Dec
+
+105.49
+
++4.7%
+
+422bp
+
++7.3% in 2026; 105.67 on
+10 Dec, high since Mar
+2025
+
+$57.30; −19.5% from the
+22 June high
+
+345bp at end-2025; 452bp
+on 25 Nov
+
+DXY 105.67,
+10 Dec
+
+won +8.5%
+lira −16.1%
+
+Turkish lira, 2026
+
+−16.1%
+51.19 per dollar; the year’s
+weakest
+
+Exhibit 1. The dollar index against emerging-market stocks since June 2025 (index; $; EEM change in 2026, %)
+
+DXY low 96.22,
+27 Jan
+
+DOLLAR INDEX DXY (L) 105
+
+EEM, $ (R) 57
+
+106
+
+EEM peak, 22 June
+
+105
+
+70
+
+104
+
+65
+
+102
+
+EEM peak
+$71.21, 22 Jun
+
+60
+57
+
+100
+
+55
+
+98
+
+50
+
+96
+
+45
+
+EEM change in 2026 (%)
+20
+0
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JUN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes for the ICE dollar index (DX-Y.NYB) and the iShares MSCI Emerging Markets ETF (EEM), 2 June
+2025 to 11 December 2026. Lower panel: EEM against its 31 December 2025 close, Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EMERGING MARKETS AGAINST THE DOLLAR
+
+1 OF 6
+
+1.0 Two Dollars
+EUR/USD
+1.1747 →
+1.0762
+
+Strong against Europe, mixed against the rest
+
+The dollar’s rise in 2026 is first a story about Europe. The euro, which makes up more than half of the
+DXY, has fallen 8.4% this year, from $1.1747 to $1.0762, as the Fed raised rates in September and
+again on 9 December, to 4.00-4.25% (Andra Markets 2026-154). The Fed’s own trade-weighted
+indices show the split. Its index of the dollar against advanced economies is up 5.6% to 4 December, a
+day after its high for the year; its index against emerging economies is up 2.5% and peaked on 25
+November. Against the emerging world as a whole, the dollar is strong but not dominant, because two
+of the largest weights in that index, the yuan and the won, have risen.
+
+Fed EME index
+high 25 Nov
+
+Exhibit 2. The Federal Reserve’s dollar indices against advanced and emerging economies (31 December 2025 = 100)
+Dollar against advanced economies
+
+Dollar against emerging economies
+
+106
+
+106
+
+gap: 3.1 pts
+
+104
+103
+
+102
+
+100
+
+98
+
+dollar weakest against EM in September
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Federal Reserve Board H.10, nominal advanced foreign economies dollar index (DTWEXAFEGS) and nominal emerging market
+economies dollar index (DTWEXEMEGS), via FRED, daily to 4 December 2026. A rise is a stronger dollar.
+
+rate shock →
+growth shock
+
+Since October the pressure has moved east and south. OCBC’s strategists wrote on 23 November that
+the rate shock ‘may have evolved into a growth shock’: the sell-off in AI shares lowered US yields,
+which would normally weaken the dollar, but the strength went into emerging-market currencies
+instead, above all the high-yielding ones that had been funded with cheap money (investingLive). The
+South African Reserve Bank said the same thing in plainer words on 19 November: ‘Global interest
+rates seem to be re-setting higher, with many currencies depreciating against a stronger dollar.’ The
+ten-year Treasury yield is 4.93%, below its 5.31% peak of 5 October but 75 basis points above where it
+began the year.
+
+1.5 The Scorecard
+chip exporters
+on top
+
+Asia’s exporters against everyone else
+
+Exhibit 3. Change in 2026 against the US dollar: twelve emerging currencies and the euro (%, 31 December 2025 to
+11 December 2026)
++8.5%
+
+Korean won
+
++7.2%
+
+Colombian peso
++4.9%
+
+Chinese yuan
+−2.8%
+
+Indian rupee
+
+−3.7%
+
+Hungarian forint
+
+−4.7%
+
+Brazilian real
+−8.4%
+
+Euro
+
+−8.7%
+
+Indonesian rupiah
+
+−9.3%
+
+Mexican peso
+−12.0%
+
+Chilean peso
+
+−13.2%
+
+Polish zloty
+Turkish lira
+
+zloty −6%
+against € too
+
+−5.1%
+
+South African rand
+
+−16.1%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Yahoo Finance; 31 December 2025 daily reference rates and late-trading quotes at 21:00 UTC on 11 December 2026. Change in
+the value of each currency in dollars (a fall means a weaker currency), Andra Markets arithmetic.
+
+won: 1,557
+in late May
+
+SARB: ‘a stronger
+dollar’
+
+The winners are the chip exporters. The won fell to about 1,557 per dollar in late May, its weakest
+since 2009, and has since risen to 1,325, helped by three rate rises from the Bank of Korea since July,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EMERGING MARKETS AGAINST THE DOLLAR
+
+2 OF 6
+
+the latest to 3.25% on 26 November, and by the dollars that chip exports bring home (Korea Times,
+JoongAng Daily). The yuan, at 6.67, is at its strongest month-end level since April 2022. Colombia’s
+peso, up 7.2%, is the only one of the four Latin American currencies here to gain. The losers share one
+of three problems: politics (Turkey, Poland, Brazil), a falling commodity (Chile) or a loss of investor
+trust (Indonesia). Mexico is the exception, a currency weakened by its own central bank’s cuts.
+
+yuan: strongest
+since April 2022
+
+Exhibit 4. Six emerging currencies against the dollar in 2026 (value in dollars, 31 December 2025 = 100)
+
+real +11.6%
+by early Oct
+
+WON 109
+
+REAL 95
+
+MEX PESO 91
+
+RUPIAH 91
+
+CHILE PESO 88
+
+RAND 95
+
+26 Oct: Lula wins
+
+110
+
+109
+
+105
+
+peso past
+1,000 on 16 Nov
+
+100
+95
+95
+95
+91
+91
+
+90
+
+88
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily reference rates, 31 December 2025 to 11 December 2026; the last point is the 21:00 UTC quote on 11
+December. A rise means a stronger currency. Andra Markets rebasing.
+
+2.0 Who Hikes
+BI: 6.00%,
+18 Nov
+
+Defending the currency, not fighting inflation
+
+Bank Indonesia was the clearest case. On 18 November it raised its rate by a quarter-point to 6.00%,
+which it called ‘a pre-emptive measure’ to strengthen the rupiah, and said it would step up intervention
+in offshore and onshore forward markets; only 10 of 27 economists polled by Reuters had expected it.
+The Bank of Korea has raised three times since July and India twice, by half a point to 6.00% on 4
+December (Andra Markets 2026-176). South Africa kept its rate at 7.25% on 19 November, but three
+of its seven members voted to raise it and the governor called the hold ‘a pause for now’. In Turkey the
+central bank stopped its one-week repo auctions on 26 November, which leaves banks to borrow at the
+39% overnight lending rate rather than the 36% policy rate: a de facto hike (Hürriyet Daily News).
+
+SARB: 4-3
+for a hold
+
+Exhibit A. Emerging central banks in the second half of 2026
+
+Central bank
+
+Policy rate Latest move
+
+Date
+
+Currency in 2026
+
+Federal Reserve (reference)
+
+4.00-4.25% +25bp, second hike of 2026
+
+9 Dec
+
+DXY +7.3%
+
+Bank of Korea
+
+3.25% +25bp, third hike since July
+
+26 Nov
+
++8.5%
+
+Reserve Bank of India
+
+6.00% +50bp, second hike
+
+4 Dec
+
+−2.8%
+
+Bank Indonesia
+
+6.00% +25bp, ‘pre-emptive’
+
+18 Nov
+
+−8.7%
+
+South African Reserve Bank
+
+7.25% hold, 4-3 (three for +25bp)
+
+19 Nov
+
+−5.1%
+
+36% repo auctions suspended
+
+26 Nov
+
+−16.1%
+
+Central Bank of Türkiye
+Banco Central do Brasil
+
+13.75% hold; −125bp in 2026
+
+9 Dec
+
+−4.7%
+
+Banco de México
+
+6.25% −25bp, 3-2 vote
+
+5 Nov
+
+−9.3%
+
+Sources: Federal Reserve; Bank of Korea via Korea Times (26 November); Andra Markets 2026-176; Bank Indonesia press release
+28/254/DKom (18 November); SARB MPC statement (19 November); CBRT decision 2026-45 (22 October) and Hürriyet Daily News (7
+December); B3 Bora Investir and Money Times (9 December); Banco de México statement (5 November). Currency columns: Yahoo
+Finance, Andra Markets arithmetic.
+
+Selic 15% →
+13.75%
+
+The two largest Latin American banks are going the other way, and their currencies show it. Brazil’s
+Copom held the Selic at 13.75% on 9 December, after cutting by 1.25 points this year, and gave no
+date for further cuts. Banco de México cut by a quarter-point to 6.25% on 5 November, by a vote of
+three to two, a cut that surprised the market, and said it could hold there ‘for a prolonged period’. Its
+own statement listed ‘a greater depreciation of the Mexican peso’ among the risks to inflation. The
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EMERGING MARKETS AGAINST THE DOLLAR
+
+3 OF 6
+
+Banxico: next
+17 Dec
+
+peso has since fallen to 19.81 per dollar, close to its weakest of the year, and the bank decides again on
+17 December.
+
+2.5 The Stock Markets
+
+Korea carries the index
+
+Exhibit 5. Emerging-market equity ETFs in 2026, in dollars, against the S&P 500 (%, 31 December 2025 to 11
+December 2026)
++46.5%
+
+Korea (EWY)
++4.7%
+
+MSCI EM (EEM)
+
++3.2%
+
+S&P 500
+
++1.3%
+
+Mexico (EWW)
+−4.8%
+
+Brazil (EWZ)
+
+−11.9%
+
+South Africa (EZA)
+
+−16.0%
+
+Turkey (TUR)
+Indonesia (EIDO)
+
+EWY −35%
+from June peak
+
+−44.3%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance closes for the iShares MSCI Korea (EWY), Mexico (EWW), Emerging Markets (EEM), Brazil (EWZ), South Africa
+(EZA), Turkey (TUR) and Indonesia (EIDO) ETFs and the S&P 500, 31 December 2025 and 11 December 2026. Price change, excluding
+dividends. Andra Markets arithmetic.
+
+JCI −11.6%
+on 16 Oct
+
+Ibovespa
+−13.9% in a day
+
+The equity picture is even more lopsided. Korea’s ETF is up 46.5% in dollars, although it has fallen
+35% from its 18 June peak as the AI trade cracked (Andra Markets 2026-155). At the other end is
+Indonesia. MSCI first flagged ownership and trading transparency in January; on 16 October, after it
+said it was considering moving Indonesia to ‘standalone’ status, the Jakarta index fell 11.6% to 5,185,
+its steepest one-day fall since 1998 (Yahoo Finance; Indonesia Business Post). Foreign investors had
+sold a record Rp 88.2 trillion of Indonesian shares by then (Jakarta Post). The index is down 40% this
+year in rupiah and the ETF 44% in dollars: the currency and the market are falling for the same reason.
+Brazil is the clearest political shock. Markets rallied when Flávio Bolsonaro led the first round on 4
+October; the Ibovespa closed above 200,000 for the first time the next day. When Lula won the run-off
+on 25 October, the index fell 13.9% on 26 October, to 176,608, and the real lost about 7.7% against the
+dollar, its value falling from $0.2016 to $0.1861 (Yahoo Finance; Al Jazeera, Rio Times). The Ibovespa
+ended Friday at 165,174, still 2.5% up on the year in reais, but the Brazil ETF is down 4.8% in dollars.
+The market priced a fiscal turn that the vote did not deliver.
+
+3.0 The Bonds
+
+HY 276bp,
+11 Sep low
+
+High grade
+
+500
+
+April 2025 tariff shock
+
+422
+
+400
+
+300
+
+200
+111
+
+100
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: ICE BofA Emerging Markets Corporate Plus indices, high-yield (BAMLEMHBHYCRPIOAS) and high-grade
+(BAMLEMIBHGCRPIOAS) option-adjusted spreads, via FRED, daily to 10 December 2026.
+
+EMB −6.4%
+EMLC −7.6%
+
+real −7.7%
+on 26 Oct
+
+Spreads wider, currencies weaker
+
+Exhibit 6. Emerging-market corporate bond spreads over Treasuries since January 2025 (option-adjusted, basis points)
+High yield
+
+Rp 88tn foreign
+outflows
+
+Bond investors have been hit from both sides. The main dollar-bond ETF, EMB, is down 6.4% in price
+this year and the local-currency ETF, EMLC, 7.6%, before coupons: the first suffers from higher
+Treasury yields and wider spreads, the second from weaker currencies. The spread on high-yield
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EMERGING MARKETS AGAINST THE DOLLAR
+
+4 OF 6
+
+HY 452bp,
+25 Nov
+
+emerging corporate bonds touched a low of 276 basis points on 11 September and then widened by
+176 basis points in eleven weeks, to 452 on 25 November; it was 422 on 10 December. High-grade
+spreads have barely moved, from 86 to 111 basis points. That is the pattern of a sell-off in risk, not a
+crisis: lenders still fund the strong borrowers and charge the weak ones more.
+
+4.0 Who Is Exposed
+
+copper −18%
+from 12 Oct
+
++176bp in
+11 weeks
+
+Three questions for each country
+
+We sort the exposed markets with three questions: does the central bank defend the currency, is there a
+domestic political shock, and does the country depend on a price that is falling? Turkey answers badly
+on the first, Brazil on the second and Chile on the third: copper has fallen 18% from its 12 October
+high to $5.49 a pound and the Chilean peso has lost 12% this year, passing 1,000 per dollar on 16
+November (Rio Times). Poland is a case of politics in a rich neighbour’s currency: the zloty has fallen
+6% against the euro as well as 13% against the dollar, which Commerzbank links to the stand-off
+between the government and the central bank over board appointments. Indonesia answers badly on all
+three, which is why it has been the worst market of the year.
+
+zloty: board
+stand-off
+
+Exhibit B. The exposure check, 11 December 2026
+
+Market
+
+Currency, 2026
+
+Stocks ($), 2026 Defends the currency?
+
+Main pressure
+
+Korea
+
++8.5%
+
++46.5% yes: three hikes
+
+AI trade reversal
+
+Mexico
+
+−9.3%
+
++1.3% no: cutting
+
+rate gap with the Fed
+
+Brazil
+
+−4.7%
+
+−4.8% holding 13.75%
+
+politics after the vote
+
+South Africa
+
+−5.1%
+
+−11.9% near a hike
+
+fuel inflation
+
+Chile
+
+−12.0%
+
+n/a n/a
+
+Turkey
+
+−16.1%
+
+−16.0% de facto hike
+
+reserves and inflation
+
+Indonesia
+
+−8.7%
+
+−44.3% yes: hike, intervention
+
+MSCI status, outflows
+
+copper −18% since Oct
+
+Sources: Yahoo Finance (currencies and the iShares country ETFs, in dollars); central bank statements as in Exhibit A; COMEX copper
+futures (HG=F). Chile has no ETF in this set. Andra Markets assessment.
+
+5.0 Our Reading
+
+prefer KRW,
+INR, IDR rates
+
+Own the defended, avoid the divided
+
+The strong dollar is not one trade against the emerging world, and treating it as one has cost money
+both ways this year. While the Fed is still raising rates, we expect the dollar to stay firm into the first
+quarter, and the pressure to fall on the currencies whose central banks are cutting or divided. We prefer
+currencies whose central banks are defending them: the won, the rupee, and Indonesian local bonds
+now that BI is paying 6% and intervening. We would avoid the Mexican peso’s carry until Banxico
+shows it will stop, and Turkey until one-week auctions resume. A Fed pause, which the dots do not yet
+show, is what would turn the whole group at once.
+Exhibit C. The calendar
+
+Date
+
+Event
+
+What it tells us
+
+15 Dec
+
+South Africa CPI for November
+
+whether the SARB hikes in January
+
+15-16 Dec
+
+Bank Indonesia decision
+
+a second hike, or intervention alone
+
+17 Dec
+
+Banco de México decision
+
+whether the cuts stop at 6.25%
+
+21 Jan 2027
+
+Central Bank of Türkiye decision
+
+whether one-week auctions resume
+
+26-27 Jan
+
+FOMC
+
+a third hike or a pause
+
+28 Jan
+
+SARB decision
+
+the first hike of the cycle
+
+Sources: SARB; Bank Indonesia board meeting schedule; Banco de México calendar (as published by BBVA Research); Hürriyet Daily
+News; Federal Reserve.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EMERGING MARKETS AGAINST THE DOLLAR
+
+5 OF 6
+
+avoid MXN
+carry
+
+reading: the dollar is strong, but emerging markets are not one trade.
+own the currencies whose central banks defend them; avoid the ones
+that cut or quarrel
+Methodology and Source Notes
+Method. Currency levels on 11 December are Yahoo Finance late-trading quotes at 21:00 UTC; Yahoo’s daily currency bars are
+reference rates that can differ from the New York close, and we use them for 31 December 2025 and for the charts. ETF levels are
+Yahoo Finance closes. Dollar indices against advanced and emerging economies are the Federal Reserve’s H.10 series via FRED,
+published to 4 December; corporate spreads are ICE BofA indices via FRED to 10 December. Central bank decisions are from the
+banks’ own statements (Bank Indonesia, SARB, Banco de México, CBRT for October), except: the Bank of Korea (Korea Times,
+JoongAng Daily), Brazil’s Copom (B3 Bora Investir, Money Times), Turkey’s suspension of repo auctions (Hürriyet Daily News), the
+Reuters poll on Bank Indonesia (Indonesian press) and the Banxico date (BBVA Research). OCBC is quoted as reported by
+investingLive, Commerzbank as reported by FXStreet, Indonesian outflows by the Jakarta Post, and the Brazilian election by Al
+Jazeera and the Rio Times; these were not read in the original. Data as of 11 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Federal Reserve Board (H.10) and FRED; ICE BofA; Bank Indonesia; South African Reserve
+Bank; Banco de México; Central Bank of the Republic of Türkiye; Hürriyet Daily News; Korea Times; JoongAng Daily; B3 Bora
+Investir; Money Times; OCBC via investingLive; Commerzbank via FXStreet; Jakarta Post; Al Jazeera; Rio Times; BBVA Research;
+Andra Markets 2026-154, 2026-155 and 2026-176.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EMERGING MARKETS AGAINST THE DOLLAR
+
+6 OF 6

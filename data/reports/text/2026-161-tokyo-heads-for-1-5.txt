@@ -1,0 +1,694 @@
+Andra Markets · Global Markets Research
+Rates · Bank of Japan
+
+Thematic Research
+Report No. 2026-161 · Friday, 11 December 2026
+
+Preview · BoJ Policy Meeting, 17-18 December
+
+Tokyo Heads for 1.5%: The
+Bank of Japan’s Third Hike of
+the Year, With the Yen at 161
+The Bank of Japan meets on 17 and 18 December with its policy rate at 1.25% and a hike
+to 1.5% all but announced: Governor Ueda has said twice in ten days that rates must keep
+rising, Kyodo reports the bank has told the government it plans to move, and swaps price
+about 86%. The complications are a yen at a four-month low near 161 per dollar, an
+economy that shrank 0.8% in the third quarter and a Nikkei down 20% from its June
+record. This report previews the decision and what it can and cannot do for the yen.
+Global Markets Research · Asia Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Bank of Japan’s last meeting of 2026 is a week away, and the question is no
+Ueda, 30 Nov
+and 9 Dec
+
+longer whether it hikes but what it says about the next one. A quarter-point move would take the policy
+rate to about 1.5%, the highest since 1995 and the third increase this year after June and September, the
+fastest pace in 37 years. Governor Kazuo Ueda said in Nagoya on 30 November that the bank must
+‘continue raising the policy rate’, and on 9 December that it ‘can’t let our guard down against upside
+price risks’; Kyodo reported on 6 December that the bank had told the government it plans to raise
+rates. The hike is not in doubt; its power to steady the yen is. The dollar touched 161.72 yen on Friday
+after the Fed raised rates on 9 December and US inflation held at 3.7%, and Finance Minister Satsuki
+Katayama warned of ‘decisive steps without hesitation’. A 1.5% rate leaves Japan’s real rate deeply
+negative and the gap with US yields above two points, which is why Tokyo’s real defence of the yen is
+still intervention.
+BoJ policy rate
+
+Swap-implied odds
+
+USD/JPY, 11 Dec
+
+Nikkei 225, 11 Dec
+
+1.25%
+
+≈ 86%
+
+161.20
+
+−3.76%
+
+1.50% expected on 18 Dec
+
+after Ueda’s 30 Nov speech
+
+161.72 intraday; 2026 high
+163.86
+
+57,564.61; −20.5% from
+June record
+
+3rd hike of
+2026
+
+161.72 =
+4-month high
+for the dollar
+
+Exhibit 1. USD/JPY since January 2025 (yen per dollar; 20-session change, %)
+USD/JPY (R1) 161
+160
+
+Tokyo intervened, Apr and Jul 2026
+
+back above
+the 160 line
+
+161
+
+160
+
+150
+
+yen weakest
+since July
+
+140
+5
+
+USD/JPY, 20-session change (%)
+
+0
+−5
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (London), 2 January 2025 to 11 December 2026 (11 December intraday). Intervention levels from
+Andra Markets 2026-141. Lower panel: Andra Markets arithmetic; a positive reading is a weaker yen.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOKYO HEADS FOR 1.5%
+
+1 OF 6
+
+1.0 The Signal
+‘continue
+raising’
+
+terminal rate
+1.75-2.0%?
+
+Ueda twice, and a leak to Kyodo
+
+The Bank of Japan prefers not to surprise markets, and it has spent the past fortnight making sure it
+will not. In Nagoya on 30 November Ueda said that decisions are taken meeting by meeting, the next
+one included, and then gave the reason to move: ‘Given that financial conditions are accommodative,
+we need to continue raising the policy rate and adjust the degree of monetary easing.’ He added that the
+2% target must be met ‘in a sustained and stable manner, not temporarily’. Overnight index swaps
+priced about 86% odds of a December hike after the speech, up from below 80% the week before,
+according to Bloomberg and Reuters. The language repeated his call of 18 November for continued
+increases, and the board’s own judgment in October that policy is in a phase of preventing an
+overshoot (Andra Markets 2026-82, 2026-141).
+Two things followed. On 6 December Kyodo reported that the bank had told the government it plans to
+raise its rate to about 1.5%, adding that ‘with stock prices showing unstable movements recently, the
+BOJ plans to make its final decision after closely examining market conditions’. On 9 December Ueda
+told parliament that raising rates would help the bank hit its target stably, that ‘we can’t let our guard
+down against upside price risks’ and that a weaker yen pushes up import costs; Reuters reported that
+recent stock swings will not stop a hike. Reuters’ sources describe a bank poised to go to 1.5% and
+then to proceed gradually, with many in the market seeing a terminal rate of 1.75% or 2.0%. A central
+bank that briefs the government a fortnight early has, in practice, decided.
+
+OIS: < 80%
+→ ≈ 86%
+Kyodo, 6 Dec:
+‘plans to raise’
+
+Exhibit A. The Bank of Japan’s exit from negative rates
+
+Decision
+
+Policy rate
+
+Change Note
+
+19 Mar 2024
+
+0 to 0.1%
+
+31 Jul 2024
+
+about 0.25%
+
++0.15 pt followed by the 5 Aug 2024 crash
+
+24 Jan 2025
+
+about 0.5%
+
++0.25 pt
+
+19 Dec 2025
+
+about 0.75%
+
++0.25 pt
+
+June 2026
+
+about 1.0%
+
++0.25 pt first hike of 2026
+
+24 Sep 2026
+
+about 1.25%
+
++0.25 pt highest since 1995
+
+30 Oct 2026
+
+about 1.25%
+
+18 Dec 2026
+
+about 1.5%?
+
+from −0.1% end of negative rates
+
+hold 8-1; Takata for 1.50%
++0.25 pt decision expected
+
+Sources: Bank of Japan statements; FRED (IRSTCI01JPM156N) for the timing of moves in the overnight call rate; Seoul Economic Daily
+and SBS citing Kyodo and the Nikkei (December 2026); Andra Markets 2026-141.
+
+Exhibit 2. Japan’s overnight call rate and 10-year JGB yield, monthly averages since January 2023 (%)
+10-year JGB yield
+
+10y above 3%
+in September
+
+Overnight call rate
+
+3.0%
+2.8%
+
+2.5%
+2.0%
+1.5%
+
+six hikes since
+March 2024
+
+1.5%
+
+1.2%
+
+1.0%
+0.5%
+0.0%
+
+zero until 2024
+
+2023
+
+2024
+
+2025
+
+December: 1.5%?
+
+2026
+
+Source: OECD via FRED (IRSTCI01JPM156N, IRLTLT01JPM156N), monthly averages to October 2026, the latest published. The 10year yield was 2.555% on 11 December (Nikkei data via Matrix News).
+
+1.5 The Data
+Tokyo core
+2.6 → 2.9%
+
+Prices up, output down
+
+The inflation data give the bank its case. Tokyo’s core consumer prices, which exclude fresh food, rose
+2.9% in November from a year earlier, up from 2.6% in October and the fastest in 16 months, though a
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOKYO HEADS FOR 1.5%
+
+2 OF 6
+
+touch below the 3.0% forecast; the headline rate rose to 2.8% from 2.7%. Energy prices jumped 9.5%,
+against 2.2% in October, as government subsidies were phased out, so the acceleration is partly
+administered. The measure that also excludes energy, the bank’s preferred read of underlying inflation,
+slowed to 2.5% from 2.6%. Nationally, October’s core rate was 2.2%, above target for a second month
+(Andra Markets 2026-141). Every measure is above 2%; none is running away. National November
+prices are published at 8:30 a.m. Tokyo time on 18 December, hours before the decision.
+
+energy +9.5%
+as subsidies end
+
+Exhibit 3. Japan’s consumer prices: national and Tokyo measures (% change on a year earlier)
+National, October
+
+Tokyo, October
+
+Tokyo, November
+
+3.5%
+3.0%
+2.5%
+
+2.7%
+2.3%
+
+2.9%
+
+2.8%
+
+fastest in 16 months
+
+2.6%
+
+2.6%
+
+2.2%
+
+all above
+the 2% target
+
+2.5%
+
+2.2%
+
+2.0%
+1.5%
+1.0%
+0.5%
+0.0%
+
+Headline
+
+Core (ex fresh food)
+
+Core-core (ex fresh food, energy)
+
+Sources: Statistics Bureau of Japan via Andra Markets 2026-141 (national, October); Tokyo CPI for October and November 2026 as
+reported by Reuters and Trading Economics (27 November). Core excludes fresh food; core-core also excludes energy.
+
+Q3 GDP
+−0.1% → −0.8%
+
+Growth argues the other way. The Cabinet Office revised third-quarter GDP on 8 December to an
+annualised contraction of 0.8%, from 0.1% in the first estimate, against a consensus of no change, with
+weaker exports and business investment. A central bank hiking into a contraction is unusual, and the
+bank will argue that the weakness is external and that wages carry the domestic economy: spring pay
+settlements have exceeded 5% for three years running, 5.01% in 2026. The last piece of evidence
+before the meeting is the Tankan survey on Monday 14 December. In September large manufacturers’
+sentiment rose to +24, the highest since early 2018, with firms expecting +21 for December, and the
+private Reuters Tankan for December slipped to +23 from +27. A reading near +21 would not change
+the decision.
+
+2.0 The Yen
+
+Katayama:
+‘without
+hesitation’
+
+gap: 1.74 →
+2.38 pts
+
+Why a hike will not be enough
+
+The yen is where the hike meets its limits. The dollar rose to 161.72 yen in Tokyo on 11 December, the
+yen’s weakest level in about four months, after the Federal Reserve’s second hike on 9 December and a
+US inflation rate held at 3.7% the next day (Andra Markets 2026-154). Katayama told reporters after
+the cabinet meeting: ‘If necessary, we will take decisive steps without hesitation at any time.’ She cited
+her call with US Treasury Secretary Scott Bessent on 3 December and said ‘the views of both sides are
+aligned right up to the summit level’; Atsushi Mimura, the vice minister for international affairs, added
+that ‘excessive movements will naturally be corrected’. The dollar slipped to about 161.39 on the
+warnings, then recovered to 161.61 by 2 p.m., according to SBS, citing the Nikkei.
+Tokyo has been here before this year. It intervened near 160.23 in April and 163.86 in July, spending
+¥27.13 trillion over six days (Andra Markets 2026-141), and in 2024 it sold dollars at 160 and again
+near 162. Each time the yen recovered for a few weeks and then drifted back, because the driver did
+not change: the interest-rate gap. Exhibit 4 shows it. The difference between ten-year US Treasury and
+Japanese government bond yields narrowed to 1.74 percentage points in August, the month after the
+July intervention, and the yen briefly strengthened; it has since widened to 2.38 points as the Fed
+turned to hikes. A 25 basis point move by Tokyo does not offset a Fed that has added 50 and plans 50
+more. Chair Warsh made the link himself on 9 December: ‘a synchronous tightening is to be expected’.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Tankan:
+Mon 14 Dec
+
+TOKYO HEADS FOR 1.5%
+
+3 OF 6
+
+Bessent call,
+3 Dec
+¥27.13 trn
+in six days
+
+Exhibit 4. The rate gap and the yen: US minus Japanese 10-year yields and USD/JPY, monthly averages (points; yen)
+US minus Japan 10-year yield (pts, left)
+
+USD/JPY (right)
+162
+
+3.2
+
+160
+
+3.0
+2.8
+
+155
+
+2.5
+2.2
+
+152
+2.4
+150
+
+2.0
+
+148
+
+1.8
+
+145
+
+Jan 2025
+
+the gap is
+widening again
+
+158
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: FRED (DGS10; IRLTLT01JPM156N) and Yahoo Finance, monthly averages, January 2025 to October 2026; Andra Markets
+arithmetic.
+
+Exhibit B. Japan’s yen-buying interventions since 2022
+
+Episode
+
+Dollar near
+
+Amount What followed
+
+Sep-Oct 2022
+
+146 and 152
+
+¥9.2 trn yen rallied as US yields peaked
+
+Apr-May 2024
+
+160.2
+
+Jul 2024
+Apr and Jul 2026
+Dec 2026
+
+about 162
+160.23 and 163.86
+161.72 (11 Dec high)
+
+¥9.8 trn back above 160 by late June
+¥5.5 trn BoJ hike, then the 5 Aug crash
+¥27.13 trn six days; dollar at 153.4 by 14 Sep
+none yet ‘decisive steps’, Katayama
+
+Sources: Ministry of Finance monthly intervention data (2022 and 2024); Andra Markets 2026-141 (2026); Yahoo Finance; SBS citing the
+Nikkei (11 December 2026). Levels are approximate trading levels around each episode.
+
+2.5 The Bond Market
+10y 2.555%,
+lowest since May
+
+UST holdings
+$1.07 trn
+
+Japanese bonds are sending a mixed message. The 10-year yield fell eight basis points to 2.555% on 11
+December, its lowest since mid-May, as the stock market fell and investors bought safety; it averaged
+3.05% in September and was 2.77% as recently as 7 December. The short end, by contrast, has priced
+the hike: three-month Treasury discount bills sold on Friday at a highest accepted yield of 1.397%,
+above the 1.25% policy rate. The curve is pricing a higher overnight rate and a weaker economy at the
+same time. At the long end, the 30-year yield set a record 4.235% on 5 October before easing, and the
+super-long market remains the place where a hawkish surprise or a soft auction would show first
+(Andra Markets 2026-80, 2026-141).
+The fiscal side keeps that pressure on. The government passed a record ¥122.3 trillion budget for fiscal
+2026 with ¥29.6 trillion of new bonds, and debt-servicing costs have reached a record ¥31.3 trillion
+(Andra Markets 2026-141). Each rate rise raises that bill, which is one reason the bank moves in
+quarter points. The effects travel: Japan is among the largest foreign holders of US Treasuries, about
+$1.07 trillion in August, down some $171 billion in six months, partly because Tokyo sells dollar assets
+to fund intervention. A December intervention would mean more selling of Treasuries at a time when
+the 10-year US yield is already near 4.9%.
+
+3.0 The Carry Trade
+Nikkei −12.4%
+on 5 Aug 2024
+
+A hike the curve is already looking past
+
+¥122.3 trn
+budget
+
+The memory of 5 August 2024
+
+The Kyodo line about ‘unstable’ stocks is the bank remembering 2024. Then a July hike, coming on
+top of intervention, sent the yen sharply higher, forced investors who had borrowed yen to buy higheryielding assets to close positions, and on 5 August the Nikkei fell 12.4%, its worst day since 1987
+(Andra Markets 2026-141). Today’s market is more fragile than the bank would like. The Nikkei 225
+closed at 57,564.61 on Friday, down 3.76% on the day as chip stocks followed Wall Street’s
+technology sell-off, and it is now 20.5% below its record close of 72,366.34 on 25 June, though still
+14% higher on the year. The difference from 2024 is the Fed: it is hiking, not cutting, so the rate gap
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+3m bill
+1.397%
+
+TOKYO HEADS FOR 1.5%
+
+4 OF 6
+
+−20.5% from
+25 Jun record
+
+that sustains the carry trade is widening rather than collapsing. That makes an abrupt unwind less
+likely, unless Tokyo intervenes on the day it hikes.
+The other markets that broke on 5 August 2024 are already under strain for reasons of their own.
+Bitcoin fell below $50,000 on 4 December for the first time since that day, and traded near $46,700 on
+Friday, as US rate expectations rose and leveraged positions were liquidated; the Nasdaq Composite
+lost 3.03% on 10 December. Risk appetite has been reduced before Tokyo moves, which cuts both
+ways: there is less leverage left to unwind, and less tolerance for a shock.
+
+bitcoin < $50k:
+first since
+5 Aug 2024
+
+Exhibit 5. Nikkei 225 in 2026 and its distance from the record (index; %)
+NIKKEI 225 (R1) 57,565
+
+record, 25 Jun: 72,366
+
+70,000
+65,000
+60,000
+57,565
+
+55,000
+
+a bear market
+by the usual rule
+
+50,000
+0
+
+Drawdown from record close (%)
+
+−10
+−20
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 05JAN2026-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 5 January to 11 December 2026; drawdown from the highest close to date, Andra Markets
+arithmetic.
+
+4.0 What to Watch
+
+One week, four events
+
+The decision itself should be the least informative part of the week. What matters is the guidance:
+whether the statement keeps describing financial conditions as accommodative, which signals more to
+come, and whether Ueda gives any sense of where the bank thinks the neutral rate lies. A vote with
+dissents in both directions would be the hawkish case, since Takata already wanted 1.5% in October.
+The market will also watch the Ministry of Finance on the day: intervention immediately after a hike
+would be the most forceful combination available to Tokyo.
+
+three
+scenarios
+
+We see three outcomes. In the base case, a hike to 1.5% with guidance of ‘gradual’ further increases,
+the yen gains little and USD/JPY stays near 160, with intervention possible. A hawkish hike, with two
+dissents for more or a clear signal for early 2027, could take the dollar back toward 155 and push the
+2-year JGB higher, at the cost of a further fall in bank and export stocks. A hold, the least likely
+outcome after the Kyodo report, would be the most dangerous: it would leave the yen to test this year’s
+high of 163.86 and make intervention close to certain.
+Exhibit C. The week ahead in Tokyo
+
+Date (Tokyo)
+
+Event
+
+What it tells us
+
+Mon 14 Dec, 8:50
+
+BoJ Tankan, December
+
+large manufacturers; September +24, forecast +21
+
+Thu 17 Dec
+
+Policy meeting, day one
+
+yen and Nikkei into the decision
+
+Fri 18 Dec, 8:30
+
+National CPI, November
+
+core above 2% for a third month?
+
+Fri 18 Dec, midday
+
+Decision and statement
+
+1.5%; the vote; ‘accommodative’
+
+Fri 18 Dec, 3:30 p.m.
+
+Ueda press conference
+
+pace of further hikes
+
+Any day
+
+Ministry of Finance
+
+intervention above 160
+
+Sources: Bank of Japan; investingLive (Tankan timing); Andra Markets. The time of the decision is not fixed in advance; the press
+conference usually starts at 3:30 p.m.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOKYO HEADS FOR 1.5%
+
+5 OF 6
+
+watch the
+guidance
+
+hold = yen
+through 163?
+
+5.0 Our Reading
+base case:
+1.5%, gradual
+
+The right move, and not enough of one
+
+We expect the Bank of Japan to raise its rate to 1.5% on 18 December, probably with at least one
+dissent, and to keep the language that financial conditions remain accommodative. On the data it is the
+right move: every measure of inflation is above target, pay settlements top 5% a year, the real policy
+rate is still about minus one point and a weak yen is importing inflation. It will not, on its own, change
+the yen’s direction. With the Fed hiking and the 10-year gap back near 2.4 points, the dollar can hold
+above 160 after the decision, and the defence of the currency will fall again to the Ministry of Finance,
+which has the motive, a fresh Bessent call and the reserves. The risk is the sequence: a hike, then
+intervention, then a sharp yen rally into a stock market already 20% off its high. That is the August
+2024 pattern, and the reason Ueda will say ‘gradual’ more than once.
+
+reading: 1.5% is coming and justified. the yen needs more than the BoJ
+can give; watch for intervention around the decision
+Methodology and Source Notes
+Method. This report is based on Governor Ueda’s remarks of 30 November (Nagoya) and 9 December (parliament) as reported by
+Reuters, Bloomberg and The Japan Times; Kyodo’s report of 6 December via Seoul Economic Daily; SBS (11 December) citing the
+Nikkei for the yen, Katayama and Mimura; the Cabinet Office’s revised GDP for the third quarter (8 December) via Stock Analysis
+and The Star; Tokyo CPI for November (27 November) via Reuters and Trading Economics; investingLive for the Tankan date and
+readings; Nikkei data via Matrix News for the 10-year yield and bill auction of 11 December; and the Federal Reserve’s press
+conference transcript of 9 December. Market series are Yahoo Finance daily closes (USD/JPY on London dates, Nikkei 225) and
+FRED (DGS10 and the OECD’s monthly Japanese call rate and 10-year yield, published to October 2026). The swap-implied
+probability is as reported, not our calculation. The 2022 and 2024 intervention amounts are rounded Ministry of Finance totals; the
+2026 figures and levels are from Andra Markets 2026-141. We could not verify a December 2026 level for the 30-year JGB yield.
+Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. Bank of Japan; Ministry of Finance; Cabinet Office; Statistics Bureau of Japan; Federal Reserve (press conference
+transcript, 9 December 2026); Reuters; Bloomberg; The Japan Times; Kyodo via Seoul Economic Daily; SBS; Nikkei via Matrix
+News; Trading Economics; Stock Analysis; The Star; investingLive; FRED; Yahoo Finance; Andra Markets 2026-80, 2026-82, 2026141 and 2026-154.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOKYO HEADS FOR 1.5%
+
+6 OF 6
+
+watch: 160,
+30y JGB, Nikkei

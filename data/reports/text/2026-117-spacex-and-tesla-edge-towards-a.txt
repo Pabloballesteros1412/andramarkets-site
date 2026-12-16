@@ -1,0 +1,696 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · Mergers
+
+Thematic Research
+
+Report No. 2026-117 · Friday, 13 November 2026
+
+T hematic R esearch · M&A
+
+SpaceX and Tesla Edge Towards
+a $3.5 Trillion Merger: What the
+Largest Deal Ever Would Mean
+Bloomberg reported on 12 November that SpaceX and Tesla are making progress in merger
+talks and could announce a deal as soon as December, or early 2027. Together the two
+Elon Musk companies are worth about $3.5 trillion, almost three times the SpaceX-xAI
+deal that set the previous record in February. Neither company has confirmed terms. This
+report explains what is known, the logic and the obstacles, what it would mean for Tesla
+and SpaceX shareholders, and the governance questions it raises.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. According to Bloomberg, citing people familiar with the matter, SpaceX and
+Tesla are progressing in negotiations, with boards and advisers working on terms including price and
+control and the structure of the combined company; an announcement could come as soon as
+December, with early 2027 also discussed. Both boards formed special committees in October, after
+Elon Musk called a combination a good idea and said there was a lot of merit in it. At the 12 November
+close, SpaceX was worth more than $1.9 trillion and Tesla about $1.5 trillion, about $3.47 trillion
+combined, 2.8 times the $1.25 trillion SpaceX-xAI merger in February that was the largest ever. Tesla
+rose as much as 1.9% to $398.35 on the report and SpaceX 0.6% to $140.63. Teslanorth reports that
+Tesla’s China operations, SpaceX’s US defence ties and shareholder and regulatory approvals are the
+main hurdles. Progress in talks is not a deal: Musk warned in October that treating a merger as certain
+would be overstating it.
+
+the biggest
+deal ever?
+
+C ombined value
+
+P ossible timing
+
+T esla on the news
+
+T esla AGM
+
+~$3.47T
+
+Dec 2026
+
++1.9%
+
+3 Dec
+
+SpaceX + Tesla, 12 Nov
+
+or early 2027
+
+intraday high $398.35
+
+no merger vote scheduled
+
+talks, not
+a deal
+
+Exhibit 1. Market value of the two companies vs the previous record deal ($ trillion )
+
+2.8x the previous record
+
+Market value ($ trillion)
+$4.00T
+
+$3.47T
+$3.00T
+
+$2.00T
+
+x2.8
+
+$1.95T
+$1.52T
+$1.25T
+
+$1.00T
+
+$0.00T
+
+SpaceX
+
+Tesla
+
+Combined
+
+SpaceX-xAI deal (Feb 2026)
+
+Sources: FourWeekMBA and Shiftdelete (12 Nov values: SpaceX >$1.9T, Tesla ~$1.5T); CNBC via FourWeekMBA (SpaceX-xAI $1.25T).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACEX-TESLA
+
+1 OF 7
+
+1.0 Executive Summary
+
+Seven points
+
+1. Talks are advancing. Bloomberg says boards and advisers are negotiating price, control and
+structure; a December announcement is possible.
+
+2. scale
+
+2. The scale is unprecedented. About $3.5 trillion combined, far above any previous merger,
+including SpaceX’s own $1.25 trillion combination with xAI in February.
+3. The strategic logic. A combination would unify Musk’s AI, robotics, electric-vehicle and aerospace
+businesses under one roof, according to Reuters.
+
+4. hurdles
+
+5. ratio
+
+6. Governance is the investor question. Both companies are controlled or heavily influenced by
+Musk; special committees and shareholder approval are the safeguards.
+7. Our reading. The market reaction was muted, which suggests investors see a deal as plausible but
+far from certain, and are waiting for terms.
+
+2.0 What Is Known
+
+the record
+
+3. logic
+
+4. Real obstacles. Tesla’s China business, SpaceX’s defence contracts, shareholder votes and
+regulators.
+5. The key number is the exchange ratio. Bloomberg identifies how many SpaceX shares Tesla
+investors would receive as a central variable; Electrek framed the structure as SpaceX absorbing Tesla.
+
+6. governance
+
+1. progress
+
+7. reading
+
+And what is not
+
+Musk first floated a merger in May 2026, weeks before SpaceX’s IPO. In October he called a possible
+merger a good idea and confirmed both boards had formed special committees; on SpaceX’s 20
+October earnings call he said there was a lot of merit in combining the companies, while
+acknowledging the committees had not agreed on terms. SpaceX reiterated in an October filing that no
+determination had been made. Tesla’s 10-Q says any transaction would need the special committee’s
+recommendation and any required shareholder approval, and that there is no assurance it will be
+completed. On 12 November Bloomberg reported progress, citing people familiar, and said a
+December announcement was possible.
+Exhibit A. Status of the main points
+
+Item
+
+Status
+
+Source
+
+Merger talks progressing; possible December
+announcement
+
+reported
+
+Bloomberg via Reuters
+
+Special committees at both companies
+
+confirmed (October)
+
+company statements;
+filings
+
+Terms: price, control, structure
+
+under negotiation
+
+Bloomberg
+
+Tesla shareholder vote
+
+required; not scheduled for 3 Dec
+AGM
+
+Tesla 10-Q; Blockonomi
+
+Company comment
+
+none
+
+Bloomberg
+
+Andra Markets classification as of 13 November 2026.
+
+2.5 Two Very Different Businesses
+
+The third-quarter numbers
+
+The two companies arrive at the table in very different shape. SpaceX reported third-quarter revenue of
+$14.58B, up 161% and well above the $12.72 billion LSEG consensus, net income of $4.4 billion
+against a $1.1 billion loss a year earlier, and adjusted EBITDA of $8.8 billion, up 306%. Its AI
+segment, built on xAI and the Colossus data centres, generated $7.6 billion, overtaking Starlink’s $5.25
+billion, with 13.6 million Starlink subscribers; the Space segment earned $1.77 billion and roughly
+broke even. Capital spending was $19.6 billion, $16.4 billion of it for AI. Tesla reported revenue of
+$28.05 billion, flat on the year, and net income of $787 million, down 43%, with an operating margin
+of 2.6%; automotive revenue fell 3% and energy revenue 16%, while services rose 33%. Tesla ended
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACEX-TESLA
+
+2 OF 7
+
++161% vs flat
+
+the quarter with $45.4 billion of cash and investments and free cash flow of $1.53 billion. SpaceX is
+the growth engine; Tesla brings scale, cash and manufacturing, which is why commentators frame a
+deal as SpaceX absorbing Tesla.
+Exhibit 1a . Q3 2026: Space X vs Tesla ($ billion )
+SpaceX Q3 2026 ($ billion)
+$30.00B
+
+growth vs scale
+
+Tesla Q3 2026 ($ billion)
+
+$28.05B
+
+$25.00B
+
+$19.60B
+
+$20.00B
+
+$15.00B
+
+$14.58B
+
+$10.00B
+
+$4.73B
+
+$4.40B
+
+$5.00B
+
+$0.79B
+$0.00B
+
+Revenue
+
+Net income
+
+Capex
+
+Sources: SpaceX Q3 2026 results via Reuters/US News and Teslanorth; Tesla Q3 2026 Update via Electrek, Just Auto and The EV Report.
+
+Exhibit 1b . Space X revenue by segment , Q3 2026 ($ billion )
+
+AI is now the biggest
+
+SpaceX Q3 2026 segment revenue ($ billion)
+$10.00B
+
+$8.00B
+
+$7.60B
+
+$6.00B
+
+$5.25B
+
+$4.00B
+
+$1.77B
+
+$2.00B
+
+$0.00B
+
+Super Intelligence (AI)
+
+Connectivity (Starlink)
+
+Space
+
+Sources: SpaceX results via Benzinga, orbitalpha and Cycledesk.
+
+Exhibit 1c . Tesla revenue by segment , Q3 2026 ($ billion )
+
+auto −3%, services +33%
+
+Tesla Q3 2026 revenue ($ billion)
+$25.00B
+
+$20.56B
+$20.00B
+
+$15.00B
+
+$10.00B
+
+$4.61B
+
+$5.00B
+
+$2.88B
+
+$0.00B
+
+Automotive
+
+Services and other
+
+Energy
+
+Source: Tesla Q3 2026 Update via Just Auto.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACEX-TESLA
+
+3 OF 7
+
+Customer B
+
+SpaceX’s AI business is highly concentrated. Its 10-Q shows that an unnamed ‘Customer B’, whose
+revenue sits entirely in the AI segment, accounted for 34.5% of consolidated third-quarter revenue,
+about $5 billion; Bloomberg reported on 29 October, citing a person familiar, that the customer is
+Anthropic, which prices its own IPO on 18 November (Andra Markets 2026-116). A combined
+SpaceX-Tesla would therefore depend in part on a single AI lab’s compute demand, a risk shareholders
+would need to weigh alongside Tesla’s China exposure.
+Exhibit 1d . Space X revenue concentration , Q3 2026 (%)
+
+one customer, a third of revenue
+
+Share of SpaceX Q3 revenue (%)
+80.0%
+
+65.5%
+60.0%
+
+40.0%
+
+34.5%
+
+20.0%
+
+0.0%
+
+Anthropic (‘Customer B’)
+
+Rest of SpaceX revenue
+
+Sources: SpaceX 10-Q via Cycledesk; Bloomberg (29 Oct) identifying Customer B as Anthropic.
+
+3.0 The Logic
+
+Why combine?
+
+The case for a merger rests on the overlap between the companies. Since absorbing xAI in February,
+SpaceX has become an AI company as well as a launch and satellite business, with large compute
+clusters; Tesla is developing AI for autonomous driving and humanoid robots and supplies energy
+storage. The two already trade with each other: Tesla recognised $626 million of revenue from
+SpaceX’s Megapack purchases in the first nine months of 2026 and bought about $2 billion of SpaceX
+shares in March, a stake of under 1%, according to its 10-Q. A merger would combine AI models,
+compute, robotics, vehicles, energy and space infrastructure, and could simplify Musk’s attention
+across his companies. Critics would argue it combines very different risk profiles and governance
+issues.
+Exhibit 2. Existing links between Tesla and Space X ($ billion )
+
+already intertwined
+
+$ billion
+$2.50B
+
+$2.00B
+
+$2.00B
+
+$1.50B
+
+$1.00B
+
+$0.63B
+$0.50B
+
+$0.00B
+
+Tesla stake in SpaceX (Mar 2026)
+
+SpaceX Megapack purchases (9M 2026 revenue to Tesla)
+
+Source: Tesla Form 10-Q, filed 22 October 2026, via FourWeekMBA.
+
+4.0 The Obstacles
+
+China +
+Pentagon
+
+China, defence and approvals
+
+Teslanorth highlights the main hurdles. Tesla has a large manufacturing and sales presence in China,
+while SpaceX is a major US defence and intelligence contractor; combining them could raise nationalsecurity reviews and questions from both governments. Shareholder approvals would be required, and
+Tesla’s annual meeting on 3 December has no merger vote scheduled. Regulators would review any
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACEX-TESLA
+
+4 OF 7
+
+one roof
+
+deal of this size. Valuation is a further obstacle: SpaceX shares fell about 50% from their post-IPO
+peak by late July and trade only slightly above the $135 IPO price, so agreeing a fair ratio between two
+volatile stocks is difficult.
+Exhibit 3. Space X share price since the IPO ($)
+SpaceX share price ($)
+$300
+
+$280
+
+$250
+$200
+$150
+
+$140
+
+$141
+
+Late July (approx.)
+
+12 Nov close
+
+$135
+
+$100
+$50
+$0
+
+IPO price (Jun)
+
+Peak (approx.)
+
+Sources: Wikipedia (IPO price, ~50% fall from peak by late July); MarketScreener (12 Nov close). Peak and July levels approximate.
+
+5.0 What It Means for Shareholders
+
+Tesla, SpaceX and index funds
+
+For Tesla holders, the key variable is the exchange ratio: how many SpaceX shares each Tesla share
+would receive, and whether the combined company would carry Tesla’s or SpaceX’s governance.
+Electrek framed the reported structure as SpaceX absorbing Tesla. For SpaceX holders, a merger would
+add a large, cash-generating but slower-growing automaker with China exposure. For index investors,
+both companies are large weights in US indices; a combined company of about $3.5 trillion would rank
+among the most valuable in the world and could change index weights. The reaction on 12 November
+was small: Tesla up as much as 1.9% and SpaceX 0.6%, suggesting investors are waiting for terms.
+
+the ratio
+
+Exhibit 4. Share -price reaction to the Bloomberg report (%)
+Share move on the report, 12 Nov (%)
++3.0%
+
++2.0%
+
+a muted reaction
+
++1.9%
+
++1.0%
+
++0.6%
+
++0.0%
+
+Tesla (intraday high)
+
+SpaceX
+
+Sources: MarketScreener (Tesla up to +1.9% to $398.35; SpaceX +0.6% to $140.63).
+
+5.3 The Musk Corporate Web
+
+How the companies are already linked
+
+A SpaceX-Tesla merger would be the latest step in a long series of transactions among Musk’s
+companies. Tesla bought SolarCity in 2016. SpaceX acquired xAI in February 2026 in a deal valued at
+$1.25 trillion, then the largest merger ever, and now runs it as SpaceX Super Intelligence. SpaceX and
+Tesla announced a joint venture, Terafab, to build a large semiconductor plant, according to
+Wikipedia’s company summary. Tesla bought about $2 billion of SpaceX shares in March and sells it
+Megapack batteries; Tesla plans to reach 400 MW of AI training compute by year-end. SpaceX’s share
+price also matters: after its Q3 results on 20 October it closed at $147.79, and about 1.3 billion lockedup shares became free to sell two days later; it closed at $140.63 on 12 November. Each link makes a
+full merger easier to justify and harder to value.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACEX-TESLA
+
+5 OF 7
+
+a web of
+deals
+
+Exhibit D. Selected transactions among Musk companies
+
+Year
+
+Transaction
+
+Note
+
+2016
+
+Tesla acquires SolarCity
+
+led to years of shareholder litigation
+
+Feb 2026
+
+SpaceX acquires xAI
+
+valued at $1.25T; largest merger ever
+
+Mar 2026
+
+Tesla buys ~$2B of SpaceX shares
+
+<1% stake
+
+2026
+
+SpaceX-Tesla Terafab joint venture
+
+semiconductor fabrication plant
+
+2026
+
+SpaceX buys Tesla Megapacks
+
+$626M of Tesla revenue in 9M
+
+Under negotiation
+
+SpaceX-Tesla merger
+
+possible December announcement
+
+Sources: Wikipedia (SpaceX); FourWeekMBA (Tesla 10-Q); CNBC via FourWeekMBA; widely reported history.
+
+5.5 Governance
+
+committees
+
+Who protects minority shareholders?
+
+Because Musk leads both companies and is a large shareholder in each, a merger is a related-party
+transaction. Both boards formed special committees of independent directors in October to negotiate
+on behalf of their shareholders, and Tesla’s filing says any deal would need its committee’s affirmative
+recommendation and any necessary shareholder approval. Investors will scrutinise whether the
+committees obtain independent valuations, whether Tesla’s minority holders vote separately, and how
+control of the combined company is allocated. Tesla’s history of contested pay packages and its 2016
+acquisition of SolarCity, another Musk-linked company that led to years of litigation, will shape how
+investors judge the process.
+
+6.0 Scenarios
+
+December or beyond
+
+Exhibit B. Andra Markets scenarios
+
+Scenario
+
+What happens
+
+Read
+
+Deal announced in December
+
+terms agreed; votes and reviews follow
+
+focus shifts to ratio and approvals
+
+Slips into 2027
+
+talks continue; volatility around reports
+
+event-driven trading
+
+Talks end
+
+committees cannot agree on terms
+
+removes a speculative premium
+
+Andra Markets scenarios; no probabilities assigned. Not a recommendation on any security.
+
+Exhibit C. What to watch
+
+Date
+
+Event
+
+3 Dec
+
+Tesla annual meeting
+
+December
+
+possible announcement
+
+Early 2027
+
+alternative timing
+
+Ongoing
+
+special committee statements; regulatory signals
+
+Andra Markets selection.
+
+7.0 Investor FAQ
+
+Short answers
+
+Has a merger been agreed? No. Bloomberg reports progress in talks; neither company has confirmed
+terms.
+
+Q2
+
+Q1
+
+Who would be the acquirer? Reports suggest a structure in which Tesla shareholders receive SpaceX
+shares, effectively SpaceX absorbing Tesla, but terms are not set.
+What needs to happen? Agreement between special committees, shareholder votes and regulatory
+reviews, including national-security considerations. These answers are educational, not
+recommendations.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACEX-TESLA
+
+6 OF 7
+
+Q3
+
+Exhibit G. Glossary
+
+Term
+
+Meaning
+
+Special committee
+
+independent directors who negotiate a related-party deal
+
+Exchange ratio
+
+shares of the acquirer given for each target share
+
+Related-party transaction
+
+a deal between companies with common controlling holders
+
+Customer concentration
+
+dependence of revenue on a few customers
+
+Adjusted EBITDA
+
+earnings before interest, tax, depreciation and amortisation, as adjusted by the company
+
+reading: the largest deal ever is being negotiated, not agreed. terms and
+approvals, not headlines, will decide it
+Methodology and Source Notes
+Method. This report summarises reporting by Bloomberg (via Reuters, Bloomberg Law and MarketScreener), FourWeekMBA,
+Teslanorth, Shiftdelete, Electrek (as cited) and Blockonomi, Tesla’s Form 10-Q and company statements, as of 13 November 2026. No
+terms have been announced. Not a recommendation on any security. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. Bloomberg (as reported); Reuters; Bloomberg Law; MarketScreener; FourWeekMBA; Teslanorth; Shiftdelete;
+Electrek (as cited); Blockonomi; Tesla Form 10-Q (22 Oct 2026); Wikipedia (SpaceX IPO); Andra Markets 2026-116.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACEX-TESLA
+
+7 OF 7

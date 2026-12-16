@@ -1,0 +1,575 @@
+Andra Markets · Global Markets Research
+Markets · Weekly Review & Outlook
+
+Thematic Research
+Report No. 2026-212 · Sunday, 6 December 2026
+
+Weekly Review · Week 49
+
+Flat on the Week, Broken on
+Friday: Nvidia’s Late Filing, a
+Jobs Miss and What We Expect
+From the Fed
+The S&P 500 ended the week of 30 November unchanged at 7,297, after four calm sessions
+and a Friday in which Nvidia fell 7.8% on a late quarterly filing, Oracle 9.4% and Korea
+5% on a report that OpenAI’s growth had stalled. November payrolls fell by 6,000. This
+report explains what the week showed, what bonds, the dollar, gold and bitcoin said, and
+what we expect in a week that brings the Fed, November inflation and Broadcom.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Four sessions of a quiet recovery ended in one bad day for the AI trade. Friday’s
+
+equal weight
+−0.08%
+
+S&P 500 fell 1.47% to 7,297.07, wiping out the week’s gain to the cent, while the Nasdaq lost 2.37%
+and the semiconductor index 6.40%. Nvidia told the SEC it would not file its quarterly report on time,
+citing material weaknesses in internal controls, and fell 7.8% to $138.81; Oracle lost 9.4% to its lowest
+close in more than three years after a Korean report that OpenAI’s revenue growth had stalled. The
+average stock did not join in: the equal-weighted S&P 500 lost 0.08%, and health care and staples rose.
+November payrolls fell by 6,000 against forecasts near 86,000, yet the Fed is still priced to hike on
+Wednesday. Bitcoin fell about 24% in the week and gold rose 4%. The sell-off was in a theme, not in
+the market; the Fed decides whether it stays that way.
+S&P 500, Fri
+
+Nvidia
+
+Payrolls, Nov
+
+Bitcoin, Sat low
+
+7,297.07
+
+$138.81
+
+−6k
+
+$40,864
+
+−1.47%; −0.01% week
+
+−7.81%; late 10-Q
+
+consensus ≈ +86k; jobless
+4.0%
+
+below $50,000 on Friday
+
+flat to
+the cent
+
+hike still
+priced 96%
+
+Exhibit 1. Friday 4 December: index, sector and stock moves (%)
+CoreWeave
+Oracle
+
+−12.23%
+
+a theme,
+not the
+market
+
+−9.44%
+
+AMD
+
+−8.01%
+
+Nvidia
+
+−7.81%
+
+Semiconductor index
+
+−6.40%
+−2.37%
+
+Nasdaq
+
+−1.47%
+
+S&P 500
+
+−0.77%
+
+Dow
+
+−0.08%
+
+S&P 500 equal weight
+
++1.00%
+
+Consumer staples (XLP)
+
++1.57%
+
+Health care (XLV)
+−14.00% −12.00% −10.00%
+
+−8.00%
+
+−6.00%
+
+−4.00%
+
+−2.00%
+
+0.00%
+
++2.00%
+
+Source: Yahoo Finance daily closes, 3 and 4 December 2026; sectors are the SPDR funds XLV and XLP. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FLAT ON THE WEEK
+
+1 OF 5
+
+1.0 What Happened on Friday
+the day
+
+yields −7bp
+
+A filing, a report and a jobs miss
+
+The selling started in Seoul. The Seoul Economic Daily reported that OpenAI’s revenue growth had
+stalled, and the KOSPI fell 5.01% with Samsung Electronics and SK hynix down more than 6% each;
+Taiwan’s TAIEX lost 2.57% and the Nikkei 2.70%. In New York the bigger blow came from Nvidia,
+which told the Securities and Exchange Commission it would not file its quarterly report on time,
+citing material weaknesses in internal controls linked to the board’s investigation of its dealings with
+Megaspeed and of an executive’s conduct, and saying it was re-evaluating certain shipments of
+controlled products in Taiwan. CNBC noted it was the company’s first late quarterly filing since
+September 2006. The stock closed down 7.81% at $138.81. The companies most exposed to OpenAI’s
+spending fell harder: Oracle lost 9.44% to $97.52, CoreWeave 12.23%, AMD 8.01% and Broadcom
+7.82%. The S&P 500 fell 1.47%, the Dow 0.77% and the Nasdaq 2.37%, but the AP noted that more
+stocks in the index rose than fell, and the equal-weighted S&P 500 lost only 0.08%. Health care gained
+1.6% and consumer staples 1.0%.
+The jobs report, published at 8:30 a.m., was the weakest of the year. Nonfarm payrolls fell by 6,000 in
+November against a CNBC consensus of about 86,000, and September and October were revised down
+by 78,000 together. Unemployment fell to 4.0% from 4.1%, but only because 178,000 people left the
+labour force; hourly earnings rose 3.0% on the year, the least since 2021. Bonds rallied, with two- and
+ten-year yields down 7 basis points, and small companies barely moved, so the jobs data was not what
+drove the chip stocks down. Friday was a verdict on the financing of the AI build-out, not on the
+economy.
+
+first late
+filing since
+2006
+
+labour force
+−178k
+
+Exhibit 2. The S&P 500 and the semiconductor index since 30 September (30 September 2026 = 100; VIX below)
+S&P 500 (R1) 95
+
+semis −26%
+from 30 Sep
+
+S&P 6.7%
+below its
+6 Oct record
+
+PHLX SEMICONDUCTOR (R1) 74
+100
+
+6 Oct: the S&P record
+
+95
+
+90
+80
+74
+
+20 Nov: correction
+
+70
+
+VIX
+20
+0
+Oct
+
+Nov
+
+Dec
+
+YAHOO FINANCE, DAILY, 30SEP2026-04DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^GSPC, ^SOX, ^VIX), 30 September to 4 December 2026; rebased by Andra Markets.
+
+2.0 The Week in Context
+Mon-Thu
+S&P +1.5%
+
+Four quiet days, one loud one
+
+Until Friday the week was a calm continuation of the Thanksgiving rebound, the best week since April
+2025 (Andra Markets 2026-148). The S&P 500 rose 1.49% from Monday to Thursday and closed at
+7,405.98 on Thursday. OPEC+ ended its meeting of 29 November without 2027 quotas, and on
+Tuesday the ISM manufacturing index came in at 55.4, above the 55.0 expected, while euro-area
+inflation fell to 3.7% from 4.0%. Jensen Huang spent Tuesday before two House committees behind
+closed doors, after which Representative Gregory Meeks said he had conceded that some Nvidia chips
+reached China (2026-152), and on Thursday testified in public to the Senate Banking Committee,
+where he said he did not believe Megaspeed had diverted chips. On Wednesday an NSA warning about
+AI-assisted code-breaking knocked 13% off bitcoin (2026-153), and Commerce Secretary Howard
+Lutnick’s hearing was moved to a closed session on 17 December. For the week the S&P 500 was
+unchanged, the Nasdaq rose 0.24% and the semiconductor index 1.91%, but Nvidia lost 7.8% and
+Microsoft 8.7%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FLAT ON THE WEEK
+
+2 OF 5
+
+Huang:
+House, then
+Senate
+
+Exhibit 3. Weekly change, 27 November to 4 December 2026 (%)
+Bitcoin
+Nvidia
+Brent crude
+Dow
+S&P 500
+Nasdaq
+S&P 500 equal weight
+Russell 2000
+Euro Stoxx 50
+Semiconductor index
+Gold
+Silver
+KOSPI
+
+−24.20%
+−7.76%
+−3.99%
+
+gold up,
+bitcoin down
+
+−0.03%
+−0.01%
++0.24%
++0.69%
++0.82%
++1.84%
++1.91%
++3.95%
++5.83%
++6.63%
+
+−25.00%
+
+−20.00%
+
+−15.00%
+
+−10.00%
+
+−5.00%
+
+0.00%
+
++5.00%
+
++10.00%
+
+Source: Yahoo Finance daily closes; futures for Brent, gold and silver; bitcoin from Yahoo’s UTC daily bars (27 November to 4
+December). Andra Markets arithmetic.
+
+3.0 What the Cross-Asset Moves Tell Us
+10y peak
+5.08%, 3 Dec
+
+Bonds believe the Fed; bitcoin does not
+
+The bond market spent the week preparing for a hike. The ten-year Treasury yield jumped 13 basis
+points on Tuesday to 5.06%, closed at 5.08% on Thursday and ended the week at 5.01%, up 7 basis
+points, while the two-year rose 10 to 4.79%, so the curve flattened again. High-yield spreads, by
+contrast, narrowed to 3.55 percentage points from 3.68, a sign that credit did not share Friday’s fear.
+The dollar index set a 52-week high of 105.04 on Thursday and the euro a 2026 low of 1.0813 on
+Friday, with the yen close to 161. Gold rose 4.0% to $3,783 and Brent fell 4.0% to $91.63. Bitcoin
+went the other way: after the NSA scare it fell below $50,000 on Friday for the first time since August
+2024, US spot funds lost about $1.8 billion in the week, and on Saturday it touched $40,864, its lowest
+since January 2024 (2026-162). Gold behaved as a hedge and bitcoin as a leveraged position.
+
+DXY 105.04:
+52-week high
+
+Exhibit 4. Treasury yields: change in the week and on Friday (basis points)
+10bp
+
++10bp
+
+Friday undid
+the week’s rise
+
++7bp
+
+0bp
+−10bp
+
+−7bp
+
+−7bp
+
+2-year, Friday
+
+10-year, Friday
+
+−13bp
+
+2-year, week
+
+10-year, week
+
+HY spread, week
+
+Source: Federal Reserve H.15 via FRED (DGS2, DGS10), 27 November, 3 and 4 December 2026; ICE BofA US High Yield optionadjusted spread (BAMLH0A0HYM2). Andra Markets arithmetic.
+
+4.0 The Week Ahead
+
+The Fed, inflation and Broadcom
+
+Exhibit 5. US consumer prices: the last annual rates and the consensus for November (% on a year earlier)
+September (last annual rate)
+4.0%
+
+3.7%
+
+November consensus
+
+core is
+the risk
+
+3.7%
+2.9%
+
+2.6%
+
+2.0%
+
+0.0%
+
+Headline CPI
+
+Core CPI
+
+Sources: BLS via FRED (CPIAUCSL, CPILFESL), September 2026; consensus for November from the Dow Jones estimate as reported by
+MarketWatch and Stocktwits (6 December). No annual rate was published for October 2026.
+
+hike odds
+95.6%
+
+The week turns on two days. On Wednesday the Federal Open Market Committee announces its
+decision at 2 p.m. with new projections and Chair Kevin Warsh’s press conference; the CME
+FedWatch tool put the chance of a quarter-point rise to 4.00-4.25% at 95.6% after Friday’s jobs report,
+so the dots for 2027 matter more than the move. On Thursday the November consumer price index is
+expected to fall 0.1% on the month on cheaper petrol, leaving the annual rate at 3.7%, with core up
+0.3% and 2.9% on the year, according to the Dow Jones estimate. Broadcom and Adobe report after
+Wednesday’s close: analysts expect Broadcom to earn $3.83 a share on $34.9 billion of revenue and
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FLAT ON THE WEEK
+
+3 OF 5
+
+CPI −0.1% m/m
+3.7% y/y
+
+Adobe $6.33 on $6.83 billion. Treasury sells $119 billion of three-, ten- and thirty-year debt, the Bank
+of Canada and the Reserve Bank of Australia decide, and Nvidia’s delayed report could arrive at any
+time.
+Exhibit A. Calendar, 7-11 December 2026
+
+Day
+
+Data and events
+
+Earnings and auctions
+
+Mon 7
+
+Fed blackout period continues
+
+$58bn three-year notes
+
+Tue 8
+
+RBA decision; FOMC meeting begins
+
+$39bn ten-year notes
+
+Wed 9
+
+FOMC decision, projections and press conference; Bank of
+Canada
+
+Broadcom, Adobe (after close)
+
+Thu
+10
+
+November CPI; jobless claims; SNB assessment
+
+$22bn thirty-year bonds
+
+Fri 11
+
+IEA Oil Market Report; any day: Nvidia’s delayed 10-Q
+
+Costco, Lululemon, GameStop in the
+week
+
+Sources: Federal Reserve; US Treasury auction schedule; BLS; central banks; Stocktwits and Gotrade week-ahead previews (6
+December); IEA. Andra Markets selection.
+
+5.0 What We Expect
+our view
+
+Base case and alternatives
+
+Our base case is a hike to 4.00-4.25% that the market has already paid for, with projections that keep
+one or two more increases in 2027, and a consumer price report close to forecasts. That combination
+should leave the index range-bound between roughly 7,150 and 7,450, with the AI leaders under
+pressure until Nvidia files its report and Broadcom shows that orders are holding. Friday’s jobs report
+gives the Fed a reason to sound less certain about 2027, and a softer tone is the main upside risk: it
+would lower yields and help the small and mid-sized companies that held up on Friday. The downside
+risk is the reverse, dots that add hikes while payrolls fall, which would put the ten-year back above
+5.1% and test the index’s November low. The financing questions around OpenAI, Oracle and
+CoreWeave will not be settled in a week, so we expect them to cap any rally in the largest stocks.
+Exhibit B. Andra Markets scenarios for the week
+
+Scenario
+
+What would drive it
+
+What it would look like
+
+Range with a hike
+(base case)
+
+25bp hike, one or two more in the 2027
+dots; CPI in line
+
+S&P 7,150-7,450; equal weight steadier
+than the AI leaders
+
+Relief rally
+
+a hike that hints at a pause after weak
+payrolls; soft core CPI
+
+ten-year below 4.9%; small caps and banks
+lead
+
+Hawkish squeeze
+
+dots that add hikes; core CPI at 0.4%
+
+ten-year above 5.1%; S&P tests 7,0007,100
+
+Andra Markets scenarios and levels are illustrative, not forecasts; no probabilities assigned. Not a recommendation on any security.
+
+Exhibit C. Signposts to watch
+
+Signal
+
+Constructive
+
+Concerning
+
+2027 median dot
+
+4.4% or lower
+
+4.6% or higher
+
+Core CPI, month
+
+0.2%
+
+0.4%
+
+Ten-year yield
+
+below 4.95%
+
+above 5.10%
+
+Nvidia’s 10-Q
+
+filed, no restatement
+
+further delay or restatement
+
+Broadcom’s AI guidance
+
+raised
+
+cut or vague
+
+Bitcoin
+
+holds above $40,864
+
+new low; funds keep selling
+
+Andra Markets selection.
+
+6.0 Our Reading
+
+Two markets under one index
+
+The week showed two markets under one index. The average stock, health care and staples are trading
+on an economy that is slowing without breaking; the AI leaders are trading on governance and on who
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FLAT ON THE WEEK
+
+4 OF 5
+
+the verdict
+
+pays for the data centres, and on Friday they were sold on both. The Fed is about to tighten into that
+split with payrolls falling, which helps the bond market more than the stock market. We would not
+chase the AI rebound until Nvidia files and the financing news improves, and we would treat the equalweighted index, not the headline, as the better guide to the economy. This is analysis, not investment
+advice.
+
+reading: a sell-off in a theme, not in the market. the Fed hikes into weak
+jobs on Wednesday; the dots and Nvidia’s filing decide whether Friday
+spreads
+Methodology and Source Notes
+Method. This review uses Yahoo Finance daily closes for indices, stocks, sector funds and front-month futures, and Yahoo’s UTC
+daily bars for bitcoin; Treasury yields and the high-yield spread from the Federal Reserve and ICE BofA via FRED; consumer prices
+from the BLS via FRED. Events and quotes come from the AP, CNBC, Axios, Roll Call, the Seoul Economic Daily as reported, ISM,
+Eurostat, the CME FedWatch tool and the Dow Jones consensus as reported by Stocktwits and MarketWatch, and Andra Markets
+2026-148, 2026-150, 2026-152 and 2026-153. Consensus figures are as published before the week and may change. Scenarios and
+levels are illustrative. Data as of 6 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note
+is analysis, not investment advice.
+Principal sources. AP; CNBC; Axios; Roll Call; Seoul Economic Daily; Institute for Supply Management; Eurostat; Bureau of Labor
+Statistics; Federal Reserve via FRED; CME FedWatch; Stocktwits; Gotrade; Yahoo Finance; Andra Markets 2026-148, 2026-150,
+2026-152, 2026-153.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FLAT ON THE WEEK
+
+5 OF 5

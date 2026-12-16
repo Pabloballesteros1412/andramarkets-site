@@ -1,0 +1,810 @@
+Andra Markets · Global Markets Research
+Commodities · Uranium
+
+Thematic Research
+Report No. 2026-252 · Tuesday, 15 December 2026
+
+Commodities · Uranium, closes of Monday 14 December
+
+Uranium at $90, Miners Down a
+Third: The Fuel Holds, the
+Equities Break
+Spot uranium is up about 10% in 2026 and the long-term contract price has set a nominal
+record of $98.50 a pound, yet Cameco is down 31%, the miners’ ETF 33% and the Sprott
+trust trades 19% below the value of the uranium it holds. This report sets out the prices, the
+demand from data centres and restarts, the supply from Kazatomprom and Cameco, and
+why the equities broke from the fuel.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The industry average spot price published by Cameco from UxC and TradeTech
+
+spot +10%
+miners −33%
+
+rose from $81.55 a pound at the end of 2025 to $89.78 at the end of November, and the Sprott Physical
+Uranium Trust’s holdings imply $89.80 on 14 December. The long-term price, which sets most
+contracts, rose from $86.50 to $98.50, a record in nominal terms. The equities went the other way:
+Cameco is down 30.5% for the year at $63.57, the Sprott Uranium Miners ETF 32.9% and the small
+reactor names 74% to 80%, most of it since a late-January peak. Sprott’s trust trades at a 19.1%
+discount to its net asset value, against about 1.5% at the end of 2025. Kazatomprom, which produces
+about a fifth of the world’s mined uranium, lost three executives in November in a corruption inquiry.
+The fuel is tighter than a year ago; the equities are pricing a liquidity squeeze, not a uranium glut.
+Uranium spot, end-Nov
+
+Long-term price, end-Nov
+
+Cameco (CCJ), 2026
+
+Sprott trust discount
+
+$89.78
+
+$98.50
+
+−30.5%
+
+−19.1%
+
++10.1% in 2026; $89.80
+implied 14 Dec
+
++$12.00 in 2026; nominal
+record
+
+$63.57; −52.6% from 28
+Jan high
+
+NAV $21.54, price $17.43,
+14 Dec
+
+Exhibit 1. Cameco, the Sprott Uranium Miners ETF, the Sprott Physical Uranium Trust and Kazatomprom in 2026
+(31 December 2025 = 100), with the miners’ ETF below its high
+KAZATOMPROM (R1) 101
+
+SPROTT TRUST (R1) 89
+
+CAMECO (R1) 69
+
+URNM (R1) 67
+160
+
+late-August liquidity turn
+
+140
+120
+101
+100
+89
+
+miners halve
+URNM, % below its 2026 high
+
+URNM −60%
+at the low,
+20 Nov
+
+80
+
+69
+67
+
+60
+0
+−20
+−40
+−60
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of CCJ, URNM, U-U.TO (US dollar units of the Sprott trust) and KAP.IL (Kazatomprom GDR,
+London), sampled on US trading days, 31 December 2025 to 14 December 2026; the last available close is carried forward on local
+holidays. Lower panel: URNM, % below its running 2026 high.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+URANIUM IN 2026
+
+1 OF 6
+
+long-term
+$98.50, record
+
+trust at
+−19.1% to NAV
+
+three peak
+28-29 Jan;
+KAP on 23 Apr
+
+1.0 The Prices: Spot Firm, Term at a Record
+spot $94.28
+end-Jan high
+
+What utilities pay
+
+Uranium has no exchange price that matters. Utilities and producers sign private contracts, and the
+market follows two indicators that UxC and TradeTech publish each month: a spot price for delivery
+within a year and a long-term price for deliveries that start two or more years out. Cameco’s average of
+the two services puts spot at $89.78 at the end of November, up 10.1% in 2026, after a spike to $94.28
+in January and a dip to $84.18 in May. The long-term price has risen every quarter, from $86.50 to
+$98.50, and Sprott and Kazatomprom both describe it as an all-time high. That is the number that
+matters for mine finance: most uranium is sold under multi-year contracts that use base-escalated
+prices or spot-linked formulas with floors and ceilings. Term above spot is the signature of a market
+where buyers are paying for future security, not chasing a squeeze, and it is the opposite of 2024-25,
+when spot fell from above $100 to $64.
+
+term +$12
+in 2026
+
+Exhibit 2. Uranium spot and long-term prices, month-end, January 2022 to November 2026 ($ per pound U3O8)
+Spot
+
+Long-term
+
+110
+
+Jan 2024: $100.25
+
+100
+
+term > spot
+since mid-2024
+
+98
+90
+
+90
+80
+70
+60
+
+Feb-Mar 2025 lows
+
+50
+40
+2023
+
+2024
+
+2025
+
+2026
+
+Sources: Cameco, industry average of month-end prices published by UxC and TradeTech. The December 2026 month-end is not yet
+published; the Sprott trust’s holdings imply $89.80 on 14 December.
+
+42.2m lb
+contracted,
+9 months
+
+Volumes say the contracting cycle has started but not yet run. UxC counted about 42 million pounds of
+long-term contracts in the first nine months of 2026, close to the 44 million of a year earlier and well
+below what reactors burn, while spot volumes rose 26% to 39.7 million pounds on third-party
+estimates that Kazatomprom cites. The gap is the opportunity producers keep pointing to: Sprott, citing
+industry data, puts United States utilities’ contract coverage at about 60% of needs in 2030 and 9% by
+2033, and Europe’s at 36% by 2034. Utilities have also accepted higher floors and ceilings; Sprott
+reports ceilings of $155-160 and floors near $70 in recent tenders, which we have not seen in a primary
+source. The thin CME futures market agrees with the physical one: the February 2027 UxC contract
+last traded at $90.50 on 7 December.
+
+2.0 Demand: Data Centres, Restarts and New Builds
+Palisades:
+805 MW, cold
+shutdown 30 Nov
+
+Pledges to contracts
+
+Demand is moving from pledges to steel. In the United States three closed reactors are coming back:
+Holtec’s 805-megawatt Palisades in Michigan loaded all 204 fuel assemblies and entered cold
+shutdown on 30 November, the step before criticality; Constellation’s 835-megawatt Crane plant, the
+former Three Mile Island 1, is aiming for 2027 with a $1 billion federal loan and Microsoft’s 20-year
+contract; and the Department of Energy has finalised up to $1.9 billion for NextEra to restart Duane
+Arnold in late 2028 or early 2029. Each restart needs a first core before it sells a megawatt-hour, which
+is why restarts show up in uranium demand years before they show up in power supply. The datacentre buyers are paying for life extensions and uprates rather than new reactors: Meta’s deals with
+Vistra, Oklo and TerraPower and Google’s contract for 890 megawatts of Constellation uprates are part
+of the roughly 13 gigawatts of hyperscaler nuclear agreements counted by June (Andra Markets 2026189). In September Washington and Seoul agreed a non-binding framework for up to $120 billion of
+Korean investment in eight US reactors, six of them Westinghouse AP1000s.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+URANIUM IN 2026
+
+UX Feb-27
+$90.50, 7 Dec
+
+2 OF 6
+
+~13 GW of
+hyperscaler
+nuclear deals
+
+Exhibit A. Where the new reactor demand is coming from: dated events in 2026
+
+Project or deal
+
+Size
+
+Status at 14 December
+
+Palisades restart (Holtec, Michigan)
+
+805 MW
+
+core loaded; cold shutdown 30 Nov; no restart date
+
+Crane, ex-TMI 1 (Constellation)
+
+835 MW
+
+2027 target; $1bn DOE loan; Microsoft 20-year PPA
+
+Duane Arnold (NextEra, Iowa)
+
+one unit
+
+DOE loan up to $1.9bn; restart late 2028-early 2029
+
+US-Korea framework (Sept)
+
+up to $120bn
+
+8 reactors, 6 AP1000; non-binding
+
+Meta with Vistra, Oklo, TerraPower
+
+up to 6.6 GW
+
+20-year contracts signed in January
+
+Google with Constellation (Oct)
+
+890 MW
+
+uprates at 11 reactors in PJM
+
+Italy’s nuclear law (Q3)
+
+8-16 GW by 2050
+
+ends a 39-year moratorium
+
+Sources: World Nuclear News (30 November); Constellation and US Department of Energy; Kazatomprom 3Q26 operations update
+(Duane Arnold, Italy, US-Korea); Cameco Q3 2026 release; Andra Markets 2026-189 for the Meta and Google contracts.
+
+81 reactors
+under
+construction
+
+Outside America the build-out is already under way. Sprott counts 81 reactors under construction and
+about 120 planned, and 39 countries have signed the pledge to triple nuclear capacity by 2050, which
+the World Nuclear Association translates into roughly 1,457 gigawatts against about 440 today. Reactor
+demand barely responds to price, because fuel is a small share of a plant’s running cost. Washington is
+adding a strategic buyer as well: the National Nuclear Security Administration is assessing purchases
+of about 4 million pounds a year of US-origin uranium from as early as 2030, against roughly 49
+million pounds that US reactors use each year.
+
+3.0 Supply: Kazatomprom and Cameco
+KAP GDR
+−9.9% on
+25 Nov
+
+Two producers, two kinds of risk
+
+Kazatomprom is producing more, not less. Output on a 100% basis rose 10% in the first nine months to
+20,508 tonnes of uranium, and its 2026 guidance of 27,500-29,000 tonnes, or 71.5-75.4 million
+pounds, is unchanged. The risks are governance and reagents. On 24 November the board removed its
+chief commercial and chief operating officers; on 25 November the National Security Committee
+opened a corruption investigation into the former operating chief, and the London-listed GDR fell
+9.9% that day to $49.80; a third executive resigned on 26 November. Its third-quarter accounts were
+published without the auditor’s review report while the auditor assesses the investigation. On the
+supply side, Cameco reports that Kazatomprom’s new sulphuric acid plant has slipped to between late
+2027 and early 2028, and Russia restricted acid exports to the end of 2026. Kazatomprom realised
+$79.45 a pound in the third quarter, about $9 below spot, because older contracts carry ceilings.
+
+acid plant
+slips to
+2027-28
+
+Exhibit 3. What producers realise against the market: third-quarter 2026 prices ($ per pound U3O8)
+
+100.00
+80.00
+
+79.45
+
+81.50
+
+KAP
+realised
+
+KAP Group
+realised
+
+88.56
+
+89.80
+
+Spot, Q3
+average
+
+Spot implied,
+14 Dec
+
+96.50
+
+Cameco sells
+below spot:
+old contracts
+
+65.78
+
+60.00
+40.00
+20.00
+0.00
+
+Cameco
+realised
+
+Long-term,
+30 Sep
+
+Sources: Cameco Q3 2026 MD&A (realised price US$65.78; long-term price at 30 September); Kazatomprom 3Q26 operations and
+trading update (realised prices; average of UxC and TradeTech month-end spot prices for the quarter); Sprott Physical Uranium Trust, 14
+December (market value of holdings divided by pounds held).
+
+guidance
+19.5-20.5m lb
+
+Cameco is the disciplined seller. It narrowed its 2026 production guidance to 19.5-20.5 million pounds
+after a planned, longer maintenance outage at the Key Lake mill, and it expects to deliver 29.5-30.5
+million pounds, buying the rest. Third-quarter adjusted EBITDA fell to C$267 million and adjusted net
+income to a C$2 million loss, as Westinghouse earned less than in 2025, when a Czech contract
+inflated its revenue. Its realised price of US$65.78 is $24 below spot, because Cameco locked in baseescalated contracts years ago; it has commitments of more than 28 million pounds a year for the next
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+URANIUM IN 2026
+
+3 OF 6
+
+five years and says it will add market-related volumes as prices rise. Cigar Lake stopped for two weeks
+in July when Orano’s McClean Lake mill ran short of acid, and Cameco raised its stake to 57.418% by
+buying part of TEPCO’s share. Westinghouse, 49% owned, has filed confidentially for a US listing.
+
+Cigar Lake
+57.4% owned
+
+Exhibit B. Kazatomprom and Cameco: 2026 guidance and nine-month results
+
+Kazatomprom
+
+Cameco
+
+71.5-75.4m lb (100%)
+
+19.5-20.5m lb (own share)
+
+53.3m lb, +10%
+
+n.a. (Key Lake outage in Q3)
+
+50.7-53.3m lb (Group)
+
+29.5-30.5m lb
+
+$79.45 (KAP); $81.50 (Group)
+
+US$65.78 (C$91.76)
+
+Costs
+
+AISC $39.00-40.50/lb
+
+unit cost C$67-70/lb
+
+Shares, 2026 to 14 Dec
+
++0.9% (GDR, $56.30)
+
+−30.5% (CCJ, $63.57)
+
+management, auditor, acid
+
+Key Lake, Westinghouse earnings
+
+2026 production guidance
+Nine-month production
+2026 sales guidance
+Q3 realised price
+
+Main risk
+
+Sources: Kazatomprom 3Q26 operations and trading update (3 November) and announcements of 24-27 November; Cameco Q3 2026
+news release and MD&A (30 October); Yahoo Finance closes. AISC is all-in sustaining cash cost, attributable basis.
+
+4.0 The Sprott Trust and the Equities
+81.7m lb
+held
+
+Why the wrappers broke
+
+The clearest sign that this is a market in the wrappers, not the metal, is the Sprott Physical Uranium
+Trust. It holds 81.7 million pounds worth $7.34 billion, and its net asset value per unit has risen 8.8%
+this year to $21.54. The units trade at $17.43, down 10.6%, so the discount has widened from about
+1.5% at the end of 2025 to 19.1%, near the extreme of its history. The trust raises money and buys
+uranium only when it trades at a premium, so a deep discount removes one of 2023-25’s steadiest spot
+buyers. The equities fell harder. Cameco, both miners’ ETFs and the trust peaked on 28-29 January,
+two days before the metals crash that followed Kevin Warsh’s nomination to the Fed (Andra Markets
+2026-215), and Sprott dates the second leg to late August, when high-volatility and small-cap stocks
+were sold across the market. The speculative reactor names fell furthest: NuScale is down 80.4%, Oklo
+74.3% and Centrus 70.5%.
+
+NAV +8.8%
+units −10.6%
+
+Exhibit 4. The uranium price, the Sprott trust and uranium and nuclear stocks in 2026, to 14 December (%)
+Uranium spot (month-end, to 30 Nov)
+Sprott trust NAV
+Kazatomprom (GDR, $)
+Sprott trust, unit price (U.U, $)
+Yellow Cake (London)
+NexGen Energy
+Paladin Energy (ASX)
+Denison Mines
+Cameco
+Global X Uranium (URA)
+Sprott Uranium Miners (URNM)
+Constellation Energy
+Uranium Energy
+Energy Fuels
+Centrus Energy
+Oklo
+NuScale Power
+
++10.1%
++8.8%
++0.9%
+−10.6%
+−12.3%
+−22.1%
+−24.5%
+−27.8%
+−30.5%
+−32.8%
+−32.9%
+−33.3%
+−54.0%
+−62.4%
+−70.5%
+−74.3%
+−80.4%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Sources: Yahoo Finance daily closes in local currency (US dollars unless marked); Cameco month-end spot price (31 December 2025 to
+30 November 2026); Sprott Asset Management, NAV per unit change in 2026 to 14 December. Price returns, dividends excluded.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+URANIUM IN 2026
+
+4 OF 6
+
+the fuel up,
+the wrappers
+down
+
+Exhibit 5. Uranium spot, Cameco and the Sprott Uranium Miners ETF, month-end, December 2023 to 14 December
+2026 (31 December 2023 = 100)
+Cameco
+
+URNM 23 pts
+below spot:
+widest gap
+in 3 years
+
+URNM
+
+Uranium spot
+
+Jan 2026: Cameco 286
+
+250
+200
+150
+
+148
+
+100
+
+99
+76
+
+Dec 2023
+
+Jun 2024
+
+Dec 2024
+
+Jun 2025
+
+Dec 2025
+
+Jun 2026
+
+14 Dec
+
+Sources: Cameco industry average month-end spot price (UxC, TradeTech); Yahoo Finance month-end closes of CCJ and URNM. The
+last point is 14 December 2026, with spot implied by the Sprott trust’s holdings.
+
+Jan 2026:
+Cameco 286
+vs spot 104
+
+Exhibit 5 puts the break in context. From the end of 2023 to January 2026 Cameco nearly tripled while
+spot uranium rose only 4%, so the shares had already priced a great deal of the term-price rise, the
+Westinghouse stake and the data-centre story. The fall since has taken the miners’ ETF well below the
+uranium price on this measure, the widest gap in three years: URNM stands at 76 against 99 for spot,
+and Cameco at 148, half its January level. Sprott’s own ratio of URA to the long-term price was near
+one standard deviation below its history in October, and URNM has lost another 13% since the end of
+that month while the long-term price rose. Flows have not left: Sprott reports about $340 million of
+inflows into uranium mining funds since June, $270 million of it into URNM, while money has come
+out of the broader nuclear funds. What has been sold is the expensive part of the story, the reactor
+developers and the high-beta juniors, rather than the producers’ earnings.
+
+now 148
+vs 99
+
+Exhibit D. Uranium and nuclear equities: closes, 2026 return and distance from the 2026 high
+
+Company (ticker)
+
+31 Dec 2025
+
+14 Dec 2026
+
+2026
+
+2026 high (date)
+
+From high
+
+Cameco (CCJ, $)
+
+91.49
+
+63.57
+
+−30.5%
+
+134.09 (28 Jan)
+
+−52.6%
+
+Kazatomprom (GDR, $)
+
+55.80
+
+56.30
+
++0.9%
+
+91.20 (23 Apr)
+
+−38.3%
+
+NexGen Energy (NXE, $)
+
+9.20
+
+7.17
+
+−22.1%
+
+13.92 (28 Jan)
+
+−48.5%
+
+Paladin Energy (PDN, A$)
+
+9.59
+
+7.24
+
+−24.5%
+
+14.54 (17 Apr)
+
+−50.2%
+
+Uranium Energy (UEC, $)
+
+11.68
+
+5.37
+
+−54.0%
+
+20.14 (28 Jan)
+
+−73.3%
+
+Sprott trust (U.U, $)
+
+19.50
+
+17.43
+
+−10.6%
+
+23.97 (29 Jan)
+
+−27.3%
+
+URNM ETF ($)
+
+54.89
+
+36.84
+
+−32.9%
+
+83.99 (28 Jan)
+
+−56.1%
+
+Centrus Energy (LEU, $)
+
+242.76
+
+71.54
+
+−70.5%
+
+337.76 (28 Jan)
+
+−78.8%
+
+Oklo (OKLO, $)
+
+71.76
+
+18.41
+
+−74.3%
+
+105.31 (9 Jan)
+
+−82.5%
+
+Sources: Yahoo Finance daily closes; highs are 2026 closing highs. Paladin is in Australian dollars on the ASX; the other prices are in US
+dollars.
+
+5.0 Our Reading
+trust at
+0.81x NAV
+
+Own the fuel, then the producer
+
+The uranium market of 2026 is tighter than the share prices say. Term prices are at a record, utilities’
+coverage falls away after 2030, and the next pounds must come from greenfield mines that need $90plus contracts to be financed. What broke was liquidity: the wrappers that let investors own uranium
+were sold with everything else that is volatile. The cheapest way to own the fuel is the Sprott trust at
+81 cents on the dollar, and among producers we prefer Cameco, whose low-cost Canadian mines and
+contract book will reprice upwards as old contracts roll off, to the developers and small-reactor names
+that still depend on capital markets. Kazatomprom is cheap for a reason until its auditor signs off. The
+risks are a longer bout of forced selling, a slip at Key Lake or Cigar Lake, and a spot price that drifts
+down if utilities delay tenders. We would buy the gap between the uranium price and the uranium
+stocks, starting with the trust.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+URANIUM IN 2026
+
+5 OF 6
+
+risk: forced
+selling lasts
+
+Exhibit C. What to watch into 2027
+
+When
+
+Event
+
+Why it matters
+
+31 Dec
+
+UxC and TradeTech December month-end
+prices
+
+does the long-term price hold $98.50?
+
+Pending
+
+Kazatomprom auditor’s review of 3Q26
+accounts
+
+governance overhang on 20% of supply
+
+Pending
+
+Palisades first criticality and grid sync
+
+the first US restart after decommissioning
+
+Early 2027
+
+Utility tenders with responses due by year-end
+
+volume behind the record term price
+
+2027
+
+Crane restart; Westinghouse listing
+
+reactor demand and a value for Cameco’s
+49%
+
+Q3 2027-Q1
+2028
+
+Kazatomprom’s TQZ acid plant
+
+reagent supply for Kazakh output
+
+Sources: Cameco Q3 2026 MD&A (tenders, acid plant timing, Westinghouse); Kazatomprom announcement of 27 November; World
+Nuclear News; Constellation. Dates marked pending have not been announced.
+
+reading: the fuel is tight, the wrappers are cheap. buy the sprott trust
+below nav, then cameco; avoid the small-reactor names until capital
+markets reopen
+Methodology and Source Notes
+Method. Uranium prices are Cameco’s industry averages of the month-end spot and long-term prices published by UxC and
+TradeTech, to 30 November 2026; the 14 December spot figure is implied by dividing the market value of the Sprott Physical
+Uranium Trust’s holdings by the pounds it holds, as published on Sprott’s website for that day. The trust’s discount at the end of 2025
+is our estimate from its 2026 NAV change (Sprott) and Yahoo closes. CME UxC futures prices are last trades in a thin market.
+Contract floors and ceilings, the reactor counts and utility coverage ratios are as reported by Sprott and were not checked against a
+primary source; the Palisades status is from World Nuclear News and the Crane status from Constellation and the Department of
+Energy. Company figures are from Cameco’s Q3 2026 release and MD&A (Canadian dollars unless marked US$) and Kazatomprom’s
+3Q26 update and November announcements. Share returns are price returns from Yahoo Finance closes of 31 December 2025 to 14
+December 2026. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Cameco; Kazatomprom; Sprott Asset Management; UxC and TradeTech (via Cameco and Kazatomprom); CME
+Group (via Yahoo Finance); World Nuclear News; US Department of Energy; Constellation Energy; Yahoo Finance; Andra Markets
+2026-189 and 2026-215.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+URANIUM IN 2026
+
+6 OF 6

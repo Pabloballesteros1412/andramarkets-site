@@ -1,0 +1,691 @@
+A ndra M arkets · G lobal M arkets R esearch
+Macro · Japan
+
+Thematic Research
+
+Report No. 2026-141 · Tuesday, 24 November 2026
+
+M acro R esearch · J apan
+
+Japan at the Limit: A Shrinking
+Economy, a Yen at 160 and a
+Central Bank That Must Hike
+Anyway
+Japan’s economy contracted in the third quarter, its inflation is above target for the second
+month, the yen hovers near the level where Tokyo has spent ¥27 trillion defending it, and
+long-dated bond yields have hit records under the largest budget in its history. The Bank of
+Japan is still expected to raise rates on 17-18 December. This report explains each
+pressure, how they interact, and why Japan, as the largest foreign holder of US Treasuries,
+matters for global markets.
+Global Markets Research · Macro Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Real GDP fell at an annualised 0.1% in July-September, the first contraction in a
+year, as households cut spending and energy imports rose. Yet core inflation reached 2.2% in October,
+above the 2% target for a second month, and most economists expect the Bank of Japan to lift its rate
+from 1.25% to 1.50% in December. Japan therefore faces a classic dilemma: tightening into weakness
+to protect a currency and contain inflation. The yen near 159-160 per dollar, a record ¥122.3 trillion
+budget, a 30-year yield that touched 4.235% in October and Japanese selling of US Treasuries link the
+problem directly to global bond markets. Japan is no longer the world’s source of cheap money; it is
+becoming a source of risk.
+
+four
+pressures
+
+Q3 GDP
+
+C ore CPI (O ct )
+
+B o J rate
+
+USD/JPY
+
+−0.1%
+
+2.2%
+
+1.25%
+
+~159
+
+annualised
+
+2nd month > 2%
+
+→ 1.50% expected
+
+intervention line ~160
+
+growth down,
+prices up
+
+Exhibit 1. Policy rates , core inflation and real rates (%)
+Policy rate (%)
+
+Core inflation (%)
+
+Real policy rate (pp)
+
+4.50
+
+3.88
+
+3.50
+
+1.50
+
+2.50
+
+2.20
+
+2.50
+
+3.10
+
+2.60
+
+1.25
+
+the real-rate
+gap
+
++0.80
+
++0.50
+
+-0.10
+
+-0.50
+
+-0.95
+
+-1.50
+
+Bank of Japan
+
+ECB
+
+Federal Reserve
+
+Sources: Bank of Japan (1.25%), Japan core CPI October 2.2%; ECB deposit rate 2.50%, euro-area core 2.6%; Fed midpoint 3.875%,
+core PCE 3.1%. Real rate = policy rate minus core inflation. Approximate.
+
+1.0 An Economy That Shrank
+
+−0.02% q/q
+
+Energy in, consumers out
+
+According to the Cabinet Office’s preliminary estimate, real GDP fell 0.02% from the previous quarter,
+or 0.1% annualised, against forecasts of growth around 0.2-0.3%; the second quarter was revised up to
+1.7% annualised. Private consumption, about half of GDP, fell 0.3% for a second quarter, and housing
+and public investment each fell 1.1%. Business investment was the bright spot, up 1.6%, driven by
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN AT THE LIMIT
+
+1 OF 6
+
+labour-saving technology, digitalisation and AI. Trade did the most damage: exports fell 0.2% while
+imports rose 2.5% as higher energy prices inflated the import bill, the cost of the Iran-war oil shock for
+an economy that imports almost all its energy. In nominal terms, GDP grew 1.6% annualised and the
+deflator rose 2.4% on the year, a reminder that Japan’s nominal economy is growing even as real
+activity stalls. Economy minister Minoru Kiuchi blamed temporary factors, including severe weather,
+and pointed to rising wages; the revised estimate is due on 8 December.
+Exhibit 1. Q3 2026 GDP components , change on previous quarter (%)
+Imports
+
++2.5%
+
+Business investment
+
++1.6%
+
+Exports
+
+-0.2%
+
+Private consumption
+
+-0.3%
+
+Public investment
+
+-1.1%
+
+Housing investment
+
+-1.1%
+-2%
+
+-1%
+
+0%
+
+energy imports, weak households
+1%
+
+2%
+
+3%
+
+Source: Cabinet Office first preliminary estimate (16 Nov 2026) via StockAnalysis and Kyodo.
+
+2.0 Inflation Above Target, Again
+
+Energy subsidies end, prices rise
+
+Japan’s inflation is moderate by global standards but high by its own. Headline CPI rose 2.3% in
+October from 2.1%, and core CPI excluding fresh food rose 2.2%, above the target for the second
+month and the highest this year, as energy subsidies for households expired in September and energy
+prices jumped 2.2% in a month. The ‘core-core’ measure excluding food and energy eased to 2.2%
+from 2.4%, and all three measures came in slightly below forecasts. The BoJ declared in October that
+its underlying inflation target had been met for the first time in 13 years and said policy has entered a
+phase focused on avoiding an overshoot. Capital Economics’ Marcel Thieliant warned inflation is
+about to surge and that the BoJ may have to tighten more aggressively than expected.
+Exhibit 2. Japan ’s inflation measures (%)
+September (%)
+
+just above 2%
+
+October (%)
+
+3.0%
+
++2.7%
+2.5%
+
++2.3%
++2.1%
+
++2.6%
+
++2.4%
++2.2%
+
++2.1%
+
++2.2%
+
+2.0%
+1.5%
+1.0%
+
+Headline
+
+Core
+
+Core-core
+
+Tokyo core
+
+Sources: Statistics Bureau via CNBC, investingLive and Gianluca Benigno (national, October); Trading Economics (Tokyo).
+
+2.5 Wages: Is the Virtuous Circle Real?
+
+5.01%
+
+Three years of 5% pay rises
+
+The Bank of Japan’s case for normalisation rests on wages. The annual spring negotiations, the shunto,
+delivered average pay rises of 5.10% in 2024, 5.25% in 2025 and 5.01% in 2026 according to Rengo’s
+final tally, the third consecutive year above 5%, with base pay, the part that raises everyone’s wage
+permanently, up about 3.5% and small and medium firms at 4.69%, the highest since comparable data
+began in 2013. Unlike in 2022-2025, when inflation outran pay for four years, real wages have been
+positive every month of 2026, rising 1.5% in August with nominal pay up 3.8%, according to the
+labour ministry’s survey; the June figure was revised to +2.2%, though largely because of bonuses. The
+minimum wage has risen to ¥1,177 an hour, up 26.6% in five years.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN AT THE LIMIT
+
+2 OF 6
+
+2 months
+above 2%
+
+This is the ‘virtuous circle’ of wages and prices the BoJ has sought for decades. The risk is that the
+2026 energy shock, with subsidies now expired, erodes those real gains, which would explain weak
+consumption despite higher pay, and is why next spring’s wage round will be decisive.
+Exhibit 3. Shunto pay settlements , Rengo final tally (%)
+
+3 years above 5%
+
+Shunto average pay rise, Rengo final (%)
+6.00%
+5.00%
+4.00%
+3.00%
+
+5.10%
+
+5.25%
+
+5.01%
+
+2024
+
+2025
+
+2026
+
+2.00%
+1.00%
+0.00%
+
+Sources: Rengo via The Japan Times, BigGo and Housing Japan.
+
+3.0 The Bank of Japan’s Dilemma
+
+1.25% →
+1.50%
+
+Hiking into a contraction
+
+The Bank of Japan has raised rates twice this year, in June and in September to 1.25%, the highest
+since 1995, and held in October by an 8-1 vote with board member Hajime Takata preferring 1.50%.
+Surveys show 83-86% of economists expect a hike to 1.50% at the 17-18 December meeting, and
+LSEG pricing put the probability near 76% after the GDP data; one research house sees 2.5% by mid2027. The case for hiking rests on inflation above target, a weak yen that imports inflation, and a real
+policy rate of about −1 point, deeply negative, which Governor Ueda describes as accommodative. The
+case against is the contraction itself: State Street’s Krishna Bhimavarapu said the GDP data are hardly
+a green light. The government’s willingness to accept a hike, signalled by the economy minister,
+suggests the BoJ will proceed, likely not unanimously.
+Exhibit 4. Bank of Japan policy rate (%)
+
+highest since 1995
+
+BoJ policy rate (%)
+2.00%
+
+1.50%
+
+1.50%
+
+1.25%
+1.00%
+
+1.00%
+0.50%
+
+0.50%
+
+0.00%
+
+Oct 2025
+
+After June 2026
+
+Sep 2026
+
+Dec 2026 (expected)
+
+Sources: Trading Economics; investingLive; AOL/Reuters (hikes in June and September 2026; December expected).
+
+4.0 The Yen: Defending the 160 Line
+
+¥27 trillion spent this year
+
+The yen is the immediate pressure point. At about 159 per dollar it trades just below the 160 level
+where Japan intervened this year, at 160.23 in April and 163.86 in July, spending a total of ¥27.13
+trillion over six days. The driver is the interest-rate gap: the Fed’s policy rate is about 2.6 points above
+the BoJ’s and ten-year Treasury yields about 2.2 points above Japanese ones, so investors are paid to
+borrow yen and hold dollars. Each BoJ hike narrows the gap a little, but the Fed is also hiking, which
+is why the yen has barely responded to rising Japanese rates. A weak yen raises the cost of imported
+energy and food, feeding the inflation the BoJ is trying to contain, and squeezes real incomes, which
+helps explain weak consumption. Japan is trying to defend its currency with intervention while its
+central bank lags the Fed, a combination that has historically worked only temporarily. Japanese
+officials have repeatedly warned against sharp one-sided moves, and the yen reached 160.19 on 13
+November, but Tokyo has not confirmed any intervention in November; markets read its silence as a
+sign that it prefers to let the BoJ act first. Intervention is also costly in another way: to buy yen, Japan
+sells dollar reserves, often by selling US Treasuries, which links Tokyo’s currency defence directly to
+US bond yields.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN AT THE LIMIT
+
+3 OF 6
+
+160 = the
+line
+
+Exhibit 5. US vs Japan : policy rates and 10-year yields (%)
+United States (%)
+6.00%
+5.00%
+4.00%
+
+the gap that drives the yen
+
+Japan (%)
+
+4.96%
+3.88%
+2.72%
+
+3.00%
+2.00%
+
+1.25%
+
+1.00%
+0.00%
+
+Policy rate
+
+10-year bond yield
+
+Sources: Federal Reserve; Bank of Japan; CNBC (US 10-year 4.96%, 23 Nov); Trading Economics (JGB 10-year 2.72%, 24 Nov).
+
+Exhibit A. Japan’s yen interventions and levels
+
+Reference
+
+USD/JPY
+
+Intervention, April 2026
+
+160.23
+
+Intervention, July 2026
+
+163.86
+
+Total spent in 2026
+
+¥27.13 trillion over six days
+
+High, 13 November
+
+160.19
+
+After Q3 GDP, 16 November
+
+159.76
+
+Monday 23 November high
+
+159.19
+
+Sources: TalkMarkets; CNBC; MQL5 market outlook.
+
+5.0 Bonds and the Budget
+
+¥122.3T
+budget
+
+A record budget meets a buyers’ strike
+
+The bond market has been the arena for Japan’s fiscal debate. Prime Minister Sanae Takaichi’s
+government passed a record ¥122.3 trillion budget for fiscal 2026, with ¥29.6 trillion of new bonds,
+after a ¥21.3 trillion stimulus package, and has pursued tax cuts including a suspension of the food
+consumption tax, while public debt exceeds twice the size of the economy. Investors have demanded
+higher yields: the 30-year yield jumped a quarter point in a single day in January, the largest move
+since 1999; the 40-year passed 4% for the first time and approached 4.4% in May; the ten-year reached
+its highest since 1996 in October; and the 30-year hit a record 4.235% intraday on 5 October. At the
+same time, the BoJ is reducing its bond holdings, removing the largest buyer.
+Ten-year yields have since eased to about 2.72%, helped by last week’s global flight to safety. Higher
+yields raise Japan’s debt-service costs and reduce the room for the stimulus the government wants,
+which is why the fiscal and monetary sides of policy are in tension.
+Exhibit 6. Japanese government bond yields (%)
+
+the long end broke records
+
+JGB yield (%)
+5.00%
+4.00%
+3.00%
+2.00%
+1.00%
+0.00%
+
+2.72%
+
+2.94%
+
+10-year (24 Nov)
+
+10-year (Oct high)
+
+4.24%
+
+4.40%
+
+30-year (record, 5 Oct)
+
+40-year (record, May)
+
+Sources: Trading Economics (24 Nov; 40-year record); Admiral Markets citing Jiji (10-year high 2.945%, 30-year record 4.235%).
+
+5.5 The Cost of Debt
+
+What each point of interest costs Tokyo
+
+Japan’s outstanding general government bonds are projected at about ¥1,145 trillion at the end of fiscal
+2026, and long-term central and local government debt at about ¥1,344 trillion, roughly 194% of GDP,
+according to the Ministry of Finance. For decades this mattered little because rates were near zero.
+That has changed: debt-servicing costs, principal plus interest, reached a record ¥31.3 trillion in the
+fiscal 2026 budget, and interest alone rose to about ¥13 trillion from ¥10.5 trillion.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN AT THE LIMIT
+
+4 OF 6
+
+¥1,145T
+
+For fiscal 2027 the ministry has raised the interest rate it assumes from 3.0% to 3.8%, which puts
+interest payments at about ¥16.5 trillion, more than 2% of GDP, and its projections show interest
+reaching ¥21.6 trillion by fiscal 2029. Once all debt is refinanced, each one-point rise in average rates
+adds about ¥11 trillion a year, roughly the size of Japan’s annual defence budget, although the increase
+arrives gradually as old bonds mature. This arithmetic explains why the Takaichi government’s fiscal
+expansion and the BoJ’s tightening are in tension: every hike that defends the yen also raises the
+government’s bill.
+Exhibit 7. Japan ’s central government interest payments (¥ trillion )
+Japan central government interest payments (¥ trillion)
+¥25.0T
+
+¥21.6T
+
+¥20.0T
+¥15.0T
+¥10.0T
+
+doubling in four years
+
+¥13.0T
+
+¥10.5T
+
+¥16.5T
+
+¥5.0T
+¥0.0T
+
+FY2025
+
+FY2026 (budget)
+
+FY2027 (at 3.8% assumption) FY2029 (MOF projection)
+
+Sources: East Asia Forum (FY2025 ¥10.5T; FY2027 ~¥16.5T at 3.8%); Nippon.com/MOF (FY2026 ¥13.0T); BigGo citing MOF
+projections (FY2029 ¥21.6T).
+
+6.0 Why It Matters Beyond Japan
+
+Treasuries, the carry trade and global yields
+
+Japan matters to global markets through three channels. First, Treasuries: Japanese investors are the
+largest foreign holders of US government debt, about $1.07 trillion in August, down roughly
+$171 billion in six months, partly because Tokyo sells dollar assets to fund intervention and partly
+because higher domestic yields make Japanese bonds more attractive at home; when the 30-year JGB
+rallied in January, 30-year Treasury yields jumped too. Second, the carry trade: years of near-zero
+Japanese rates encouraged investors to borrow yen to buy higher-yielding assets abroad, and its sudden
+unwinding in August 2024 caused a global sell-off; rising Japanese rates make another unwind
+possible, especially if the yen strengthens abruptly after intervention or a BoJ surprise. Third, equities:
+Japan’s chip and AI-linked stocks are among the most sensitive to the global tech cycle, as the Nikkei’s
+5.1% fall on 20 November and 3.9% rebound on 24 November showed (Andra Markets 2026-138). If
+Japan’s yields keep rising, global borrowing costs rise with them.
+Exhibit 8. Japan ’s holdings of US Treasuries ($ trillion )
+Japan’s holdings of US Treasuries ($ trillion)
+$1.50T
+$1.25T
+$1.00T
+$0.75T
+$0.50T
+$0.25T
+$0.00T
+
+$1.24T
+
+Feb 2026 (derived)
+
+−$171B in six months
+$1.07T
+
+Aug 2026
+
+Source: Admiral Markets citing US Treasury data via FRED ($1.07T in August; ~$171B fall in six months; February level derived).
+
+6.5 The August 2024 Precedent
+
+5 Aug 2024
+
+How a carry unwind happens
+
+The risk of a carry-trade unwind is not theoretical. In July 2024 the yen weakened to 161.95 per dollar,
+Japan intervened on 11 and 12 July, and on 31 July the BoJ raised rates to 0.25% and signalled more.
+Investors who had borrowed in yen to buy higher-yielding assets rushed to close positions: on 5 August
+2024 the Nikkei fell 12.4%, its worst day since 1987, global equities and volatility indices lurched, and
+the yen strengthened to about 139.58 per dollar by September, according to MUFG.
+Today’s set-up has similar ingredients, a yen near 160, a BoJ preparing to hike and large yen-funded
+positions, but also differences: positioning has been partly cleared by last week’s global liquidation
+(Andra Markets 2026-138), and the Fed is hiking rather than cutting, which keeps the rate gap wide.
+The trigger to watch is a sudden yen rally, from intervention, a hawkish BoJ surprise or a sharp fall in
+US yields.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN AT THE LIMIT
+
+5 OF 6
+
+−$171B
+
+Exhibit 9. The 2024 carry unwind : USD/JPY
+Yen per dollar during the 2024 carry unwind
+170.00
+
+−14% in two months
+
+161.95
+
+160.00
+150.00
+
+139.58
+
+140.00
+130.00
+120.00
+
+USD/JPY peak, Jul 2024
+
+USD/JPY low, Sep 2024
+
+Source: MUFG Research (peak 161.95 in July 2024; low 139.58 by September 2024).
+
+7.0 What to Watch
+
+December decides
+
+Exhibit B. Japan calendar and signals
+
+Date
+
+Event
+
+Signal
+
+8 Dec
+
+revised Q3 GDP
+
+whether the contraction deepens
+
+9 Dec
+
+Fed decision
+
+US-Japan rate gap
+
+17-18 Dec
+
+BoJ meeting
+
+hike to 1.50%; dissents; guidance
+
+Ongoing
+
+USD/JPY vs 160
+
+intervention risk
+
+Ongoing
+
+30- and 40-year JGB auctions
+
+demand for long debt
+
+Early 2027
+
+spring wage talks
+
+whether real wages turn positive
+
+Andra Markets selection.
+
+8.0 Our Reading
+
+Tightening into weakness, with no easy exit
+
+Japan illustrates the bind facing many economies after the 2026 energy shock: growth is weak,
+inflation is above target and the currency is fragile. The Bank of Japan is likely to hike in December
+because a negative real rate and a yen near 160 leave it little choice, but a hike will not close the gap
+with the Fed, so the yen’s fate depends as much on Washington as on Tokyo. Meanwhile, a government
+committed to fiscal expansion is borrowing in a bond market that has lost its largest buyer. The most
+likely path is gradual tightening, periodic intervention and continued pressure on long-dated yields; the
+risk is a disorderly episode, a sudden yen rally that unwinds carry trades or a failed long-bond auction,
+with consequences far beyond Japan. This is analysis, not investment advice.
+
+reading: a shrinking economy, inflation above target and a yen near 160
+leave the BoJ tightening into weakness; Japan has become a global source
+of rate risk
+Methodology and Source Notes
+Method. This report draws on Japan’s Cabinet Office (GDP), Statistics Bureau (CPI), Bank of Japan decisions, and reporting and
+analysis from CNBC, Reuters (via AOL and GuruTrade), Kyodo, investingLive, Gianluca Benigno, Trading Economics, Admiral
+Markets, Babypips, StockAnalysis, Pomegra, Seoul Economic Daily, MUFG Research, TradingKey, ECM Source, Model Diplomat,
+TalkMarkets and MQL5, as of 24 November 2026. Not investment advice. Handwritten notes and highlights are informal commentary
+by the desk. This note is analysis, not investment advice.
+Principal sources. Cabinet Office of Japan; Statistics Bureau; Bank of Japan; CNBC; Reuters; Kyodo; investingLive; Gianluca
+Benigno; Trading Economics; Admiral Markets; Babypips; StockAnalysis; Pomegra; Seoul Economic Daily; MUFG Research;
+TradingKey; ECM Source; Model Diplomat; TalkMarkets; MQL5; US Treasury/FRED; Andra Markets 2026-138.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN AT THE LIMIT
+
+6 OF 6
+
+the verdict

@@ -1,0 +1,951 @@
+A ndra M arkets · G lobal M arkets R esearch
+Macro · Federal Reserve
+
+Thematic Research
+
+Report No. 2026-109 · Monday, 9 November 2026
+
+T hematic R esearch · M onetary P olicy and AI
+
+The Fed Discovers the AI Boom:
+Why Data Centres Are Now an
+Inflation Problem
+On 9 November Chicago Fed president Austan Goolsbee said the AI data-centre build-out
+is starting to look like ‘old-fashioned demand overheating’, the clearest statement yet from
+a Fed official that the AI investment boom is part of the inflation problem. Richmond Fed
+president Tom Barkin pointed to broad cost pressures. Markets put an 80% chance on a
+December hike. This report explains the argument, the data behind it, the counterarguments and what it means for rates, AI stocks and the economy.
+Global Markets Research · Macro Desk
+
+~90%
+
+rates higher
+for AI
+
+Prepared by Andra Markets
+
+Coverage summary. Speaking at a Leadership Greater Chicago event, Goolsbee said the AI datacentre build-out looks, in his words, increasingly like demand overheating, citing the example of
+everyone trying to hire an electrician at the same time, and said central banks typically need to respond
+to overheating aggressively. He described the problem as a failure on the inflation side of the Fed’s
+mandate, with growth and the labour market stable. He added that the investment is at almost
+unprecedented levels, while stressing that he was not calling it a bubble. The data support his concern:
+private data-centre construction reached a record $96.5B annual rate in September, up 90% in a year
+and 33% in three months, while total construction fell; construction input costs rose 7.1% over the year
+to August. Oxford Economics estimates AI investment accounts for about a quarter of recent GDP
+growth. The Fed is no longer treating AI as a sector story: it is treating it as a source of demand that
+could keep inflation above target and rates higher for longer. Goolsbee and Barkin both vote on the
+FOMC in 2027.
+D ata - centre
+
+D ec hike odds
+
+Q4 CPI nowcast
+
+2- year yield
+
+construction
+
+~80%
+
+4.2%
+
+4.56%
+
+Kalshi
+
+annualised, Cleveland Fed
+
++5bp on the day
+
+$96.5B
+
+AI as a
+demand shock
+
+annual rate, Sep; +90% y/y
+
+Exhibit 1. US private data -centre construction spending ($ billion , annual rate )
+US private data-centre construction, $ billion, seasonally adjusted annual rate
+
+x4 since end-2023; +33% in three months
+
+$100B
+
+96
+
+$96.5B
+
+85
+
+$80B
+
+73
+
+$60B
+
+75
+
+the boom
+in one line
+
+51
+45
+
+$40B
+24
+
+26
+
+$20B
+
+$0B
+
+Jan 24
+
+Jan 25
+
+Sep 25
+
+Jun 26
+
+Sep 26
+
+Sources: US Census Bureau via the Motley Fool (series points), KPMG (August $85B) and Engimarket (July $75.2B). Preliminary; data
+are revised.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FED AND AI
+
+1 OF 10
+
+1.0 Executive Summary
+
+Eight points
+
+1. A shift in the Fed’s framing. Goolsbee has escalated his language over three months, from AI as an
+inflation issue in October to demand overheating now. Officials increasingly see the AI build-out as a
+demand shock that must be met with tighter policy.
+
+2. data
+
+2. The data back the concern. Data-centre construction has quadrupled since late 2023 to a record
+$96.5 billion annual rate, while total construction is down 1.7% and manufacturing construction down
+19.8%.
+
+~7.1%
+
+3. Costs are rising faster than prices. Construction input costs rose 7.1% in the year to August,
+against 3.5% for bid prices, and commercial electricity prices rose 5.6%.
+
+4. growth
+
+4. AI is driving growth. Oxford Economics estimates AI investment is about a quarter of recent GDP
+growth and about a third including the wealth effect of AI-driven stock gains. Goolsbee himself says
+consumer spending remains the main driver.
+
+~80%
+
+5. December looks likely, and maybe not the last. Markets price about 80% odds of a hike on 9
+December. TheStreet notes the AI argument raises doubts that it would be ‘one and done’.
+
+6. counter
+
+6. The counter-argument is productivity. Goolsbee acknowledged AI could eventually lower
+inflation by raising output per hour; anticipation of those gains, he argued, can raise inflation now
+through investment and equity wealth.
+7. A double squeeze for AI stocks. After voters restricted data centres last week, the Fed is now
+signalling that the build-out itself justifies higher rates, raising the discount rate on the same longduration earnings.
+
+8. reading
+
+8. Our reading. The Fed has moved from watching AI to responding to it. That makes Tuesday’s CPI
+and the scale of AI capex in 2027 directly relevant to monetary policy, and makes rates a third
+constraint on the AI trade alongside power and permits.
+
+2.0 What Goolsbee Said
+
+escalation
+
+And how his view has evolved
+
+Goolsbee’s remarks came at a Leadership Greater Chicago event on Monday. According to Bloomberg,
+he said policymakers need to tackle a potential overheating from the AI build-out and a broadening of
+inflation pressures, describing the cost and inflation side as a failure in the mandate. American Banker
+reported his electrician example: when many projects compete for the same scarce workers and
+equipment, prices rise. He said central banks typically need to respond to overheating ‘aggressively’,
+according to Bloomberg, and TFTC reported him saying there is ‘no question’ about the Fed’s response
+if overheating is confirmed. TFTC describes the remarks as the culmination of a three-month
+escalation, following an Axios interview in September and a Semafor interview in October in which he
+called AI an inflation problem. Stocktwits reported his caveat that he was not calling AI a bubble,
+though investment levels are almost unprecedented, and that consumer spending, not data-centre
+investment, has been the main driver of growth.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FED AND AI
+
+2 OF 10
+
+1. shift
+
+~$96B
+3. costs
+
+5. hikes
+
+7. AI stocks
+
+Exhibit A. Where Fed officials stand
+
+Official
+
+Role
+
+Recent position
+
+Kevin Warsh
+
+Chair
+
+stresses price stability; no signal on the rate path (Bloomberg)
+
+Austan Goolsbee
+
+Chicago Fed; FOMC voter
+in 2027
+
+AI build-out resembles demand overheating; respond to
+overheating aggressively
+
+Tom Barkin
+
+Richmond Fed; voter in
+2027
+
+inflation the main risk; resilient demand, broad cost increases;
+move with care
+
+Mary Daly
+
+San Francisco Fed
+
+expects the Fed will have to tighten further; real wages falling
+
+Beth Hammack
+
+Cleveland Fed
+
+backs further gradual increases
+
+FOMC, October
+
+committee
+
+held 3.75-4.00%; two votes for a hike
+
+September
+projections
+
+committee
+
+most officials saw at least one more hike in 2026
+
+Sources: Bloomberg; American Banker; TheStreet; Invezz; Bytes Europe; Andra Markets 2026-76 and 2026-106.
+
+3.0 The Evidence for Overheating
+
+~$96B
+
+Construction, costs and power
+
+The construction data are the most direct evidence. The Census Bureau put private data-centre
+construction at a seasonally adjusted annual rate of $96.5 billion in September, the highest since its
+series began in 1993, up from $24.2 billion in December 2023, $50.7 billion in September 2025 and
+$72.7 billion in June 2026, according to the Motley Fool’s compilation. KPMG notes that data centres
+were the main driver of structures investment in August, up 73% from a year earlier, while total
+construction spending fell for a thirteenth consecutive month and manufacturing construction fell
+almost 20%. KPMG also notes that revised GDP data showed data-centre construction had been
+undercounted since 2023 and stood 34% higher than earlier estimates in the second quarter. One sector
+is booming inside a flat construction market, which is exactly the pattern that produces bottlenecks in
+labour and equipment.
+Exhibit 2. Construction spending by category , August 2026 (% year on year )
+Construction spending, August 2026, % year on year
+
+one sector booming, the rest shrinking
+
++73.2%
++70.0%
+
++50.0%
+
++30.0%
+
++10.0%
+
+-1.7%
+
+-10.0%
+
+-19.8%
+
+-30.0%
+
+Data centres
+
+Total construction
+
+Manufacturing
+
+Sources: US Census Bureau via KPMG and BuilderMuse.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FED AND AI
+
+3 OF 10
+
+x4
+
+Exhibit 3. Construction input costs vs bid prices (% year on year )
+August 2026, % year on year
+8.0%
+
+costs outrunning prices
+
+7.1%
+6.0%
+
++7.1% vs
++3.5%
+
+4.0%
+
+3.5%
+
+2.0%
+
+0.0%
+
+Construction input costs
+
+Contractor bid prices
+
+Source: Associated General Contractors analysis of BLS producer price data, August 2026, via The Takeoff.
+
+~$41.7
+
+Labour and power are the other bottlenecks. Average hourly earnings for construction employees were
+$41.69 in September, according to BLS data cited by BuilderMuse, and NRG said on Monday that
+demand for turbines and engineering capacity exceeds its allocations under agreements with GE
+Vernova and Kiewit. The average commercial electricity price rose 5.6% to 14.04 cents per kilowatthour in January-August from a year earlier. As Andra Markets 2026-91 showed, PJM capacity prices
+have risen more than tenfold in three auctions. These are the channels through which a concentrated
+investment boom can raise prices for everyone else.
+
+electricians
+
+Exhibit 4. US average commercial electricity price (cents per k Wh , January -August )
+US average commercial electricity price, cents per kWh
+16.00¢
+
+13.29¢
+
++5.6%
+14.04¢
+
+12.00¢
+
+8.00¢
+
+4.00¢
+
+0.00¢
+
+Jan-Aug 2025
+
+Jan-Aug 2026
+
+Source: EIA data compiled by StartBusinessByState.
+
+4.0 AI and Growth
+
+~1/4 of
+growth
+
+How much of the economy is AI?
+
+The macro weight of AI spending has grown quickly. The four largest hyperscalers spent about $413
+billion on data centres and AI in 2025 and guide to $720 to $740 billion in 2026. Oxford Economics’
+Michael Pearce estimates AI investment accounted for nearly a quarter of recent US GDP growth, and
+about a third including consumer spending linked to AI-driven stock-market wealth. Not every dollar
+of computer, software and communications investment is AI-related, and much of the equipment is
+imported, which reduces the domestic demand impact. But the construction, power and labour
+components are domestic, and those are the ones showing price pressure.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FED AND AI
+
+4 OF 10
+
+~$413B
+
+Exhibit 5. Big four hyperscaler capital expenditure ($ billion )
+
+more than tripled in three years
+
+Big four hyperscaler capex, $ billion
+800
+
+$730.0B
+
+600
+
+$413.0B
+400
+
+200
+
+$200.0B
+
+0
+
+2023
+
+2025
+
+2026 guidance (mid)
+
+Sources: Motley Fool (2025 ~$413B; 2026 guidance $720-740B); 2023 approximate from company filings (Andra Markets 2026-73).
+
+Exhibit 6. AI’s estimated share of recent US GDP growth (%)
+Estimated share of recent US GDP growth (%)
+~40%
+
+Oxford Economics
+~33%
+
+~30%
+
+~25%
+~20%
+
+~10%
+
+~0%
+
+AI investment directly
+
+Including AI-linked wealth effect
+
+Source: Oxford Economics (Michael Pearce) via NRB. Estimates.
+
+5.0 Why the Fed Responds to Demand, Not Supply
+
+supply vs
+demand
+
+Central banks distinguish between supply shocks, such as an oil-price spike, which raise prices and
+depress output, and demand shocks, which raise both. The textbook prescription is to look through
+temporary supply shocks, because tightening would deepen the output loss, but to lean against demand
+shocks, because they push the economy beyond its capacity. That is why Goolsbee’s choice of words
+matters. For most of 2026, the Fed could describe inflation as an energy supply shock from the Iran
+war. By calling the AI build-out demand overheating, he is arguing that part of today’s inflation reflects
+spending that monetary policy can and should restrain. The distinction changes the policy prescription
+from patience to action. The 1990s offer a contrast: then, the Greenspan Fed held off as productivity
+rose. Today the Fed is acting before any productivity dividend is visible, with inflation already above
+target for more than five years.
+
+5.5 History: The Fed and Investment Booms
+
+~4.8%
+
+The theory
+
+1999-2000 as a cautionary tale
+
+The closest precedent is the late-1990s technology boom. Investment in computers, software and
+telecommunications surged, productivity growth rose and the Federal Reserve under Alan Greenspan
+initially held back, arguing that faster productivity would contain inflation. From mid-1999 to May
+2000 the Fed raised its policy rate from 4.75% to 6.5% as the economy overheated, and the ten-year
+Treasury yield rose above 6.5% in early 2000. The equity market peaked in March 2000 and the
+investment boom unwound over the following two years, with the S&P 500 roughly halving on
+monthly averages and telecom suppliers suffering most. The lesson is not that the Fed caused the bust,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FED AND AI
+
+5 OF 10
+
+1999-2000
+
+which reflected overinvestment, but that tightening into a concentrated investment boom raises the cost
+of capital precisely for the most leveraged builders. The difference today is that inflation is already
+well above target, so the Fed has less room to wait for a productivity dividend.
+Exhibit 7. US 10-year Treasury yield during the dot -com boom (%)
+US 10-year Treasury yield, 1995-2002 (%)
+8%
+
+1999-2000: Fed hikes into the tech boom
+
+7%
+
+6%
+
+5%
+
+4%
+
+3%
+1995
+
+1997
+
+1999
+
+2001
+
+1999
+
+2001
+
+Source: Federal Reserve via public dataset (monthly).
+
+Exhibit 8. S&P 500 during the dot -com boom and bust
+S&P 500, 1995-2002 (monthly average)
+1,600
+1,400
+1,200
+1,000
+800
+600
+400
+1995
+
+1997
+
+Source: S&P 500 monthly averages (Shiller data).
+
+5.7 What the Industry Says
+
+GW contracted
+
+Contracts and bottlenecks
+
+Monday’s earnings from power producers illustrate the scale of contracted demand behind Goolsbee’s
+worry. Constellation Energy said it has signed about 8,500 megawatts of long-term deals this year,
+including 20-year contracts with Amazon and Google that pay for new nuclear capacity, and raised its
+2026 guidance for the second time. NRG said its pipeline of data-centre projects exceeds the turbine
+allocations and engineering capacity it has secured with GE Vernova and Kiewit, and that it has
+secured turbines and construction capacity for 5.4 gigawatts of new build through the early 2030s.
+These are exactly the bottlenecks, equipment, skilled labour and power, through which demand from
+one sector raises costs for others (see Andra Markets 2026-110).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FED AND AI
+
+6 OF 10
+
+Exhibit 9. Contracted and planned power capacity cited by Constellation and NRG (GW)
+
+power is being contracted
+
+Gigawatts
+10.0 GW
+
+8.5 GW
+8.0 GW
+6.0 GW
+
+5.4 GW
+
+4.0 GW
+2.0 GW
+
+1.2 GW
+
+0.0 GW
+
+Constellation: long-term deals signed in 2026
+NRG: new build with turbines secured
+
+NRG: initial data-centre project
+
+Sources: TIKR and Constellation Q3 2026 release (about 8,500 MW signed in 2026); NRG Q3 2026 call via Investing.com and Benzinga
+(5.4 GW secured; 1.2 GW initial project).
+
+6.0 The Counter-Arguments
+
+Why the Fed could be wrong
+
+There are serious counter-arguments. First, productivity: Goolsbee himself acknowledged that a large
+AI-driven productivity gain could eventually mean long-run disinflation. Second, measurement: much
+AI equipment is imported and some investment substitutes for other capital spending, so its net
+demand effect may be smaller than headline construction figures suggest. Third, concentration: if the
+overheating is confined to data-centre construction and power, higher interest rates are a blunt tool that
+would slow the rest of the economy, already showing a flat construction market, more than the targeted
+sector. Fourth, self-correction: last week’s votes against data centres, tighter credit for neoclouds and
+the market sell-off may already be slowing the build-out without help from the Fed.
+
+7.0 What It Means for Markets
+
+third
+constraint
+
+Rates, AI stocks and the dollar
+
+Markets moved in the direction Goolsbee implied, even on a day of strong equity gains. The two-year
+Treasury yield rose 5 basis points to 4.56% and the ten-year 2 basis points to 4.88%, while Kalshi
+priced the December hike at about 80%. For AI stocks the message compounds last week’s: Andra
+Markets 2026-92 described power, permits and capital as constraints; the Fed is now adding the cost of
+money, and linking it explicitly to the build-out. Paradoxically, the more successful AI investment is in
+the near term, the higher rates may need to go. On Monday, though, investors focused on falling oil
+and strong earnings from power producers, and the S&P 500 had its best day since April.
+Exhibit 10. Market -implied probability of a December Fed hike (%)
+Market-implied probability of a December Fed hike (%)
+100%
+90%
+
+85%
+78%
+
+80%
+
+80%
+
+~80%
+
+70%
+
+70%
+
+67%
+
+63%
+
+60%
+50%
+40%
+14 Oct
+
+28 Oct
+
+5 Nov
+
+9 Nov
+
+Sources: CME FedWatch (to 6 Nov) as reported by Forbes, CNBC and Reuters; Kalshi via Dev_Dan (9 Nov, ~80%).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+productivity
+
+THE FED AND AI
+
+7 OF 10
+
+~4.6%
+
+Exhibit 11. Treasury yields at the close , 9 November (%)
+Treasury yields, 9 November close (%)
+6.00%
+5.00%
+
+5.26%
+
+4.88%
+
+4.56%
+
+4.00%
+3.00%
+2.00%
+1.00%
+0.00%
+
+2-year
+
+10-year
+
+30-year
+
+Source: US Treasury daily par yield curve via The Wall Street Republic.
+
+Exhibit 12. Cleveland Fed inflation nowcast , Q4 2026 annualised (%)
+
+well above 2%
+
+Cleveland Fed nowcast, Q4 2026 annualised (%)
+5.00%
+
+4.22%
+4.00%
+
+3.33%
+
+3.02%
+
+3.00%
+2.00%
+1.00%
+0.00%
+
+CPI
+
+Core CPI
+
+Core PCE
+
+Source: Federal Reserve Bank of Cleveland, 6 November 2026.
+
+7.5 Winners and Losers of a Hawkish Fed
+
+Sector channels
+
+If the Fed tightens further because of the AI build-out, the effects spread unevenly. Long-duration
+growth stocks, whose value depends on profits far in the future, are the most sensitive to higher
+discount rates. Debt-financed builders, neoclouds and data-centre developers, face higher borrowing
+costs on top of the credit stress described in Andra Markets 2026-81. Housing and other rate-sensitive
+sectors outside AI would be squeezed by a tool that does not discriminate. Banks and savers tend to
+benefit from higher short-term rates; insurers earn more on their float, as Berkshire Hathaway showed.
+Power producers with long-term contracts, such as Constellation and NRG, are partly insulated, since
+their revenues are contracted and their customers are the ones creating the demand. The Fed would be
+slowing AI by making everyone else pay more for money too, which is why some economists argue
+that targeted measures on power and permitting would be more efficient than rate hikes.
+Exhibit B. Sector sensitivity to an AI-driven hawkish Fed
+
+Group
+
+Channel
+
+Direction
+
+Long-duration AI and tech
+
+higher discount rates
+
+negative
+
+Neoclouds and developers
+
+borrowing costs, refinancing
+
+negative
+
+Housing, autos
+
+mortgage and loan rates
+
+negative
+
+Banks, insurers, savers
+
+higher short-term yields
+
+positive
+
+Contracted power producers
+
+demand contracted; rates partly passed through
+
+mixed to positive
+
+Importers, dollar
+
+stronger dollar on higher rates
+
+mixed
+
+Andra Markets assessment; illustrative, not a recommendation.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FED AND AI
+
+8 OF 10
+
+sectors
+
+8.0 Scenarios
+
+The path to 2027
+
+Exhibit C. Andra Markets scenarios
+
+Scenario
+
+What happens
+
+Rates
+
+AI trade
+
+Hike and hold
+
+December hike; CPI cools; build-out slows on its
+own
+
+2-year 4.44.6%
+
+valuations stabilise
+
+Serial
+tightening
+
+core inflation firm; AI capex keeps accelerating;
+more hikes in 2027
+
+2-year above
+4.75%
+
+pressure on long-duration
+AI names
+
+Pause
+
+CPI soft; oil falls; data-centre backlash slows
+spending
+
+2-year below
+4.4%
+
+relief for growth stocks
+
+Andra Markets scenarios; no probabilities assigned. Not a recommendation on any security.
+
+Exhibit D. What to watch
+
+Date
+
+Event
+
+Why it matters
+
+Tue 10
+Nov
+
+October CPI
+
+core and supercore
+
+Tue 10
+Nov
+
+CoreWeave results
+
+pace of AI capacity build
+
+Wed-Fri
+
+Fed speakers: Hammack, Barr, Goolsbee, Daly,
+Williams, Bowman
+
+December signals
+
+13 Nov
+
+PPI
+
+pipeline pressure
+
+18 Nov
+
+FOMC minutes
+
+how many officials share the AIoverheating view
+
+2 Dec
+
+October construction spending
+
+data-centre trend
+
+9 Dec
+
+FOMC decision and projections
+
+hike and 2027 path
+
+Sources: Dev_Dan; Kiplinger; Census Bureau calendar; Andra Markets.
+
+9.0 Investor FAQ
+
+Short answers
+
+Is the Fed against AI? No. Goolsbee was optimistic about AI’s long-run productivity. The concern is
+that the pace of investment is outrunning the economy’s capacity now.
+
+Q2
+
+Q1
+
+Does this mean more rate hikes? It raises the odds that a December hike is not the last. That depends
+on inflation data and on whether AI capex keeps accelerating in 2027.
+Who is affected? Long-duration growth stocks, debt-financed AI builders and rate-sensitive sectors
+such as housing. Savers benefit from higher cash yields. These answers are educational, not
+recommendations.
+Exhibit E. Glossary
+
+Term
+
+Meaning
+
+Demand shock
+
+a rise in spending that pushes the economy beyond capacity, lifting prices and output
+
+Supply shock
+
+a disruption, such as an oil spike, that raises prices and lowers output
+
+Overheating
+
+demand running ahead of the economy’s productive capacity
+
+SAAR
+
+seasonally adjusted annual rate: a monthly figure scaled to a full year
+
+FOMC
+
+the Fed’s rate-setting committee
+
+Nowcast
+
+a model estimate of current data before release
+
+reading: the Fed now treats the AI build-out as demand overheating.
+rates join power and permits as a constraint on the AI trade
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FED AND AI
+
+9 OF 10
+
+Q3
+
+Methodology and Source Notes
+Method. This report summarises remarks by Fed officials on 9 November 2026 as reported by Bloomberg, American Banker,
+TheStreet, Invezz, Stocktwits and TFTC, Census Bureau construction data compiled by the Motley Fool, KPMG, Engimarket and
+BuilderMuse, cost data from AGC, electricity prices from EIA data, estimates from Oxford Economics and market data from the US
+Treasury and Kalshi. Some data are preliminary. Not a recommendation on any security. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Bloomberg; American Banker; TheStreet; Invezz; Stocktwits; TFTC; US Census Bureau; Motley Fool; KPMG;
+Engimarket; BuilderMuse; AGC via The Takeoff; EIA via StartBusinessByState; Oxford Economics via NRB; Federal Reserve Bank
+of Cleveland; US Treasury; Kalshi; Andra Markets 2026-73, 2026-91, 2026-92 and 2026-106.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE FED AND AI
+
+10 OF 10

@@ -1,0 +1,868 @@
+Andra Markets · Global Markets Research
+Rates · Mortgages and Agency MBS
+
+Thematic Research
+Report No. 2026-250 · Tuesday, 15 December 2026
+
+Analysis · US Mortgages and Agency MBS
+
+Nobody Refinances: Mortgages
+and Agency MBS at 7%
+The 30-year mortgage rate is 7.23% and almost no borrower can save by refinancing.
+Prepayments are the slowest in years and net new supply the lowest since 2014, yet the
+spread over Treasuries is wider than its long-run norm. This report follows the rate from
+the borrower to the bond and asks who buys agency mortgage-backed securities while the
+Fed keeps running its holdings down.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Freddie Mac’s 30-year fixed rate was 7.23% on 10 December, against 5.98% in
+spread 230 bp
+vs 176 norm
+
+February and 6.22% a year ago. The rate has risen faster than the ten-year Treasury yield: the gap
+between them is 230 basis points, up from 181 in September and above the 176 average of 2000 to
+2019. Half of all outstanding mortgages, 49.1% on FHFA data, carry a rate below 4%, so owners do
+not move and do not refinance. Prepayment speeds have fallen to about 6% a year on most agency
+pools and net issuance of agency MBS was $105.5 billion in the first ten months, with Fannie Mae and
+Freddie Mac shrinking. Supply is not the problem; buyers are. The Fed’s mortgage holdings fell $169
+billion this year to $1.87 trillion, banks hold no more than in January and the hedging cost of a Fed that
+promises two more hikes sits in the spread. Mortgage bonds are cheap and stay cheap until rate
+volatility falls.
+30-year mortgage, 10 Dec
+
+7.23%
+Freddie Mac; a year ago
+6.22%
+
+Spread to 10-year
+Treasury
+
+Refinanceable agency
+
+Fed MBS holdings, 9 Dec
+
+loans
+
+230 bp
+
+0.2%
+
+$1.87trn
+
+2000-2019 average: 176
+bp
+
+October; 11.5% in
+February
+
+US 10Y YIELD (R1) 4.88
+
+5 Oct: 7.46%
+
+7.12
+
+7.00
+6.00
+
+27 Feb: 5.90%
+
+5.00
+4.88
+4.00
+
+Mortgage rate minus 10-year yield (bp)
+
+200
+
+224 bp on
+11 Dec
+
+100
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED, DAILY, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Sources: Optimal Blue Mortgage Market Indices (OBMMIC30YF) and U.S. Treasury 10-year constant maturity yield (DGS10) via FRED,
+daily, 2 January 2025 to 11 December 2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Fed −$169bn
+in 2026
+
+−$169bn in 2026; peak
+$2.74trn
+
+Exhibit 1. Daily 30-year conforming mortgage rate and the 10-year Treasury yield since January 2025 (%; spread,
+bp)
+30Y CONFORMING RATE (R1) 7.12
+
+a year ago
+6.22%
+
+NOBODY REFINANCES
+
+1 OF 6
+
+the 10-year
+fell; mortgages
+did not
+
+1.0 The Rate
+Feb 5.98%
+Oct 7.40%
+
+A point higher than a year ago
+
+The borrower’s year had two halves. Mortgage rates fell into February, when Freddie Mac’s survey
+touched 5.98% on 26 February and the daily Optimal Blue index 5.90% the next day, then rose with
+the Fed’s turn to hikes and the bond sell-off of the autumn, to 7.40% in the surveys of 8 and 15
+October (Andra Markets 2026-52). Since then they have not come back. The 10 December survey had
+the 30-year at 7.23% and the 15-year at 6.51%, both about a point above a year earlier, and Freddie
+Mac described rates as staying ‘in a narrow range’ for a fourth week. The Mortgage Bankers
+Association’s contract rate was higher still, 7.35% in the week to 4 December, and borrowers are
+reaching for adjustable loans: the ARM share of applications rose to 11.8%, the highest since
+September 2025. Purchase applications were 18% below a year earlier and refinancing applications
+58% below, even after an 8% weekly rise.
+
+MBA 7.35%,
+ARMs 11.8%
+
+Exhibit A. US mortgage rates, latest against a year earlier (%)
+
+Measure
+
+Date
+
+Latest
+
+Year earlier
+
+Change
+
+Freddie Mac 30-year fixed (weekly survey)
+
+10 Dec
+
+7.23
+
+6.22
+
++101 bp
+
+Freddie Mac 15-year fixed
+
+10 Dec
+
+6.51
+
+5.54
+
++97 bp
+
+Optimal Blue 30-year conforming (daily)
+
+11 Dec
+
+7.12
+
+6.18
+
++94 bp
+
+Optimal Blue 30-year jumbo
+
+11 Dec
+
+7.14
+
+6.36
+
++78 bp
+
+Optimal Blue 30-year FHA
+
+11 Dec
+
+6.93
+
+5.99
+
++94 bp
+
+MBA 30-year contract rate
+
+wk to 4 Dec
+
+7.35
+
+n/a
+
+n/a
+
+10-year Treasury (par yield)
+
+14 Dec
+
+4.86
+
+4.18 (31 Dec)
+
++68 bp
+
+Sources: Freddie Mac Primary Mortgage Market Survey (10 December 2026); Optimal Blue via FRED; Mortgage Bankers Association
+via Mortgage News Daily (11 December); U.S. Treasury daily par yield curve. Year-earlier Optimal Blue values are for 11 December
+2025. Andra Markets arithmetic.
+
+1.5 The Spread
+
+coupon spread
+85 bp end-2025
+
+Why mortgages did not follow Treasuries
+
+A mortgage rate is the ten-year yield plus a spread, and in the autumn the spread did the work. On our
+arithmetic the gap between Freddie Mac’s rate and the ten-year closed the week of 10 September at
+181 basis points, the narrowest of the year, and was 230 on 10 December, while the ten-year itself fell
+from 5.00% on 15 September to 4.93% (Andra Markets 2026-157). The spread has three parts: the
+guarantee fee of about 42 basis points, the lender’s costs and margin, and the extra yield that investors
+in mortgage-backed securities demand over Treasuries. The Boston Fed’s Paul Willen estimated in
+May that the investor part, the ‘coupon spread’, was 85 basis points at the end of 2025, against 46 in
+October 2021 and 190 in October 2022, and that it is driven mainly by the value of the borrower’s
+option to prepay: a 10 basis point rise in swaption volatility adds about 15 to the spread, and a flatter
+curve adds more. Both moved the wrong way this autumn, as the Fed hiked into a curve that has
+flattened to 14 basis points between two and ten years.
+
+181 bp (10 Sep)
+→ 230 bp
+
+Exhibit 2. Freddie Mac 30-year rate minus the 10-year Treasury yield, annual averages, 2018 to 2026 (basis points)
+
+164
+
+251
+
+239
+
+221
+
+200
+
+2023: the widest
+
+285
+
+300
+
+2000-19
+average: 176
+
+230
+202
+
+180
+151
+
+100
+
+0
+
+2018
+
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Freddie Mac PMMS (MORTGAGE30US) and DGS10 via FRED, weekly survey dates, Treasury yield on or before each date;
+2026 to 10 December. The 2000-2019 average is 176 basis points. Andra Markets arithmetic.
+
+Q3: spreads
++15 to 25 bp
+
+The bond market says the same. Annaly reported that agency MBS spreads widened by 15 to 25 basis
+points in the third quarter on the rate sell-off and higher volatility, and AGNC’s chief executive Peter
+Federico said spreads to benchmark rates were ‘approaching the upper end of their multi-year trading
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NOBODY REFINANCES
+
+2 OF 6
+
+range’; AGNC’s tangible book value fell 16.9% in the quarter, to $7.13 a share. Guggenheim called it
+the sector’s weakest quarter of 2026, with the current-coupon spread well above its year-to-date
+average. The current-coupon spread itself, the yield on new 30-year MBS over Treasuries, is a dealer
+series we cannot check against a primary source; on AGNC’s measure it was about 125 basis points at
+the end of September (Andra Markets 2026-52). What we can check is the primary spread in Exhibit 2:
+at 202 basis points the 2026 average is the lowest since 2021, but the autumn has taken it back to the
+level of 2025.
+
+2.0 Prepayments and the Lock-In
+65.2% in
+Q1 2022
+
+AGNC book
+−16.9% in Q3
+
+Half of all loans below 4%
+
+For a holder of mortgage bonds the rate that matters is the one borrowers already pay. According to the
+FHFA’s National Mortgage Database, 49.1% of the 51.4 million outstanding first-lien mortgages
+carried a rate below 4% in the second quarter, down from a peak of 65.2% in early 2022, and 19.2%
+were below 3%; the average rate on the stock was 4.4%, almost three points under today’s market. The
+share at 6% or above has tripled to 22.5% as new loans replace old ones, but slowly. In practice almost
+nobody can gain by refinancing. The Urban Institute, using Recursion data, counts 0.2% of agency
+mortgages as refinanceable in October, meaning their rate is at least half a point above the market,
+against 11.5% in February, when rates touched 6%; 79.6% of agency borrowers pay 6% or less.
+
+refinanceable:
+11.5% → 0.2%
+
+Exhibit 3. Outstanding US first-lien mortgages by note rate, quarterly, 2013 to the second quarter of 2026 (% of
+loans)
+Rate below 4%
+
+below half
+since Q1 2026
+
+Rate 6% or above
+
+the 2020-21 refinancing wave
+
+70%
+60%
+50%
+40%
+
+49%
+
+2013: 30% above 6%
+
+30%
+22%
+
+20%
+10%
+0%
+2013
+
+2014
+
+2015
+
+2016
+
+2017
+
+2018
+
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Federal Housing Finance Agency, National Mortgage Database, outstanding residential mortgage statistics, national, all
+mortgages, share of loans by count, Q1 2013 to Q2 2026 (released September 2026). Below 4% combines the below 3% and 3% to 4%
+buckets.
+
+Exhibit B. Agency prepayment speeds by note rate, October 2026 (annualised, % of loans)
+
+Note rate
+
+October 2026 Comment
+
+3.0% or less
+
+4.9 turnover only: moving, death, divorce
+
+3.0% to 3.5%
+
+6.0
+
+3.5% to 4.0%
+
+6.4
+
+4.0% to 5.0%
+
+6.1
+
+5.0% to 6.0%
+
+7.6 peaked above 25% in early 2026
+
+Above 6.0%
+
+15.3 peaked above 35% in early 2026
+
+Refinanceable share of agency loans
+
+0.2 11.5% in February
+
+Source: Urban Institute, Housing Finance at a Glance, November 2026 (Recursion Co. data to October 2026; rates by loan count). Peaks
+read from the chartbook’s charts. AGNC and Annaly third-quarter 2026 results.
+
+AGNC 13.0 →
+8.2
+Annaly 11.6 →
+9.6
+
+Prepayments show it. Agency pools prepaid at an annualised 6.0% for Fannie Mae, 6.2% for Freddie
+Mac, 6.3% for VA and 6.7% for FHA loans in October, on Recursion data, and even loans with rates
+above 6%, which raced to refinance in the spring, slowed to 15.3% (Exhibit B). Loans made since
+2022, the only vintage with many borrowers above today’s rate, slowed to 7.4%, below the 8.4% of
+loans made before 2009, which are small, old and paid down by sales rather than refinancing. A 6%
+prepayment speed means the average agency pool returns about half a percent of its principal a month,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NOBODY REFINANCES
+
+3 OF 6
+
+mostly from home sales and deaths, not from rate decisions. Portfolio holders report the same:
+AGNC’s pools paid at 8.2% in the third quarter against 13.0% in the second, Annaly’s at 9.6% against
+11.6%. Slow prepayments are good news for investors who own discount bonds, and they shrink the
+supply of cash that the market must reinvest.
+
+2.5 The Housing Market
+
+starts 17 Dec
+
+Few sales, few new loans
+
+Frozen owners mean few transactions and few new loans. Existing-home sales fell to an annual rate of
+3.49 million in November, the lowest since July 2010 and 14.7% below a year earlier (Andra Markets
+2026-157). Builders are selling by cutting prices: new-home sales rose to 701,000 in October with 8.0
+months of supply, but single-family permits fell to 777,000, their lowest since January 2023. Mortgage
+originations were about $490 billion in the third quarter, the Urban Institute estimates, 1% more than a
+year earlier. Gross issuance of agency MBS was $1.16 trillion in the first ten months, up 12.8%, but net
+of paydowns the market grew by only $105.5 billion, and the Fannie Mae and Freddie Mac securities
+outstanding shrank by $45.2 billion; only Ginnie Mae, which guarantees FHA and VA loans, is
+growing.
+
+3.49m: lowest
+since Jul 2010
+
+Exhibit 4. Net issuance of agency MBS by guarantor, 2019 to October 2026 ($ billion)
+Fannie Mae and Freddie Mac
+
+Ginnie Mae
+
+GSEs negative
+for the first
+time since 2012
+
+754
+
+800
+633
+
+600
+400
+200
+
+290
+198
+20
+
+6
+
+2020
+
+2021
+
+0
+
+184
+
+181
+
+175
+
+143
+
+96
+
+58
+
+48
+
+2023
+
+2024
+
+151
+
+3
+−45
+
+2019
+
+2022
+
+2025
+
+2026 YTD
+
+Source: Urban Institute, Housing Finance at a Glance, November 2026, from eMBS data; net issuance is new securities less principal
+paydowns and prepayments. 2026 is January to October.
+
+3.0 The Fed’s Runoff
+$2.74trn →
+$1.87trn
+
+About $15 billion a month, into bills
+
+The Fed is the largest seller, although it sells nothing. Its holdings of agency MBS peaked at $2.74
+trillion in April 2022 and were $1.870 trillion on 9 December, $169 billion lower than at the end of
+2025, a runoff of about $15 billion a month as borrowers pay down principal. Since December 2025 it
+has reinvested those payments in Treasury bills rather than mortgages, and the implementation note of
+9 December repeats the instruction. With reserve-management purchases its Treasury holdings rose
+from $4.23 trillion to $4.60 trillion this year, so the balance sheet is no longer shrinking, but its
+mortgage book is, and the market has to replace it. Slower prepayments slow the runoff too: the
+monthly step was $13.9 billion in November against $17.8 billion a year and a half ago.
+
+Treasuries
+$4.23 →
+$4.60trn
+
+Exhibit 5. Agency MBS held by the Federal Reserve and by US commercial banks since January 2020 ($ trillion)
+BANKS, MBS (R1) 2.71
+
+FED, MBS HELD (R1) 1.87
+
+banks: flat
+all year
+
+3.00
+2.75
+2.71
+2.50
+2.25
+2.00
+
+2020-22: QE, both buy
+
+1.87
+
+1.75
+
+runoff since mid-2022
+2020
+
+2021
+
+FRED, WEEKLY, 01JAN2020-02DEC2026
+
+2022
+
+2023
+
+2024
+
+2025
+
+1.50
+2026
+
+Andra Markets
+
+Sources: Federal Reserve H.4.1 (WSHOMCB, Wednesday levels, face value) and H.8 (TMBACBW027SBOG, all commercial banks,
+seasonally adjusted) via FRED, weekly, 1 January 2020 to 2 December 2026; the Fed held $1.870 trillion on 9 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NOBODY REFINANCES
+
+4 OF 6
+
+3.5 Who Buys
+Fed share
+24% → 13%
+
+Banks steady, foreigners steady, the rest at a price
+
+The Fed’s share of agency securities has nearly halved since 2021, to 13.2% in the third quarter on the
+Financial Accounts, and the two other big holders have not filled the gap. Commercial banks held
+$2.71 trillion of MBS on 2 December, the same as at the end of 2025 and $290 billion below their
+2022 peak; they added in the spring, when rates were low, and sold into the autumn sell-off. Foreign
+holdings were $1.40 trillion, about 12% of the market, unchanged in share for five years; Annaly says
+bank and overseas demand ‘modestly improved’ this year. Fannie Mae and Freddie Mac have been
+buying under the administration’s January directive to purchase $200 billion of mortgage bonds, and
+Fannie’s retained portfolio nearly doubled to $173.4 billion by July, but the GSE sector as a whole
+added only $15 billion of agency securities in the first three quarters. The rest is held by money
+managers, funds, insurers and REITs, now 42% of the market against 24% in 2021, and they buy on
+spread.
+
+others: 24% →
+42% of holdings
+
+Exhibit C. Who holds agency- and GSE-backed securities ($ billion and % of total)
+
+Holder
+
+Q4
+2021
+
+Q4
+2025
+
+Q3
+2026
+
+Share, Q3
+2026
+
+Change in share since
+2021
+
+Federal Reserve
+
+2,681
+
+1,771
+
+1,532
+
+13.2%
+
+−11.1 pts
+
+US-chartered depository
+institutions
+
+3,506
+
+2,836
+
+2,715
+
+23.4%
+
+−8.4 pts
+
+Rest of the world
+
+1,253
+
+1,411
+
+1,401
+
+12.1%
+
++0.7 pts
+
+Government-sponsored enterprises
+
+208
+
+299
+
+314
+
+2.7%
+
++0.8 pts
+
+Pension funds and life insurers
+
+791
+
+766
+
+785
+
+6.8%
+
+−0.4 pts
+
+All other holders
+
+2,604
+
+4,741
+
+4,864
+
+41.9%
+
++18.3 pts
+
+Total (MBS, CMOs and agency
+debt)
+
+11,043
+
+11,824
+
+11,611
+
+100%
+
+Source: Federal Reserve, Financial Accounts of the United States (Z.1), table L.211, via FRED, third quarter 2026; ‘all other holders’ is
+the residual (Andra Markets arithmetic). Z.1 values differ from the face values in H.4.1 and H.8.
+
+Put together, the arithmetic of 2027 is manageable but not easy. Net issuance is running at about $125
+billion a year and the Fed’s runoff at about $180 billion, so private buyers must absorb roughly
+$300 billion a year of agency mortgages net (Andra Markets arithmetic). That is a fraction of the 2021
+flood, but it lands on buyers who price volatility, at a time when the Fed projects two more hikes in
+2027 (Andra Markets 2026-154).
+
+4.0 The Market
+AGNC −14.5%,
+NLY −11.4%
+
+≈ $300bn a year
+for private
+buyers
+
+Index flat, leverage punished
+
+The unlevered mortgage index has earned its coupon and little else this year: the iShares MBS fund
+returned 0.5% including income to 14 December, against −1.4% for long Treasuries. Leveraged
+holders paid for the widening. AGNC returned −14.5% and Annaly −11.4% with dividends, most of it
+since mid-September, and the lender Rocket fell 18.9%, although it has recovered 19% since 15
+September. Homebuilders, in the ITB fund, lost 6.7% while the S&P 500 rose 2.0%.
+Exhibit 6. Total return in 2026 to 14 December: mortgage bonds, mortgage REITs, a lender and builders (%)
++2.0%
+
+S&P 500 (price)
+Vanguard MBS (VMBS)
+
++0.6%
+
+iShares MBS (MBB)
+
++0.5%
+−1.4%
+
+Long Treasuries (TLT)
+−6.7%
+
+Homebuilders (ITB)
+−11.4%
+
+Annaly (NLY)
+−14.5%
+
+AGNC Investment
+Rocket Companies
+
+leverage on
+a wider spread
+
+−18.9%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
+Source: Yahoo Finance adjusted closes (dividends reinvested), 31 December 2025 to 14 December 2026; the S&P 500 is the price index.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NOBODY REFINANCES
+
+5 OF 6
+
+5.0 Our Reading
+watch: MOVE,
+bank H.8, the Fed
+
+Cheap bonds, a frozen market
+
+The mortgage market has rarely been this safe for a bondholder or this stuck for a borrower.
+Prepayment risk has almost disappeared, net supply is the lowest since 2014 and credit is guaranteed,
+yet investors still ask 230 basis points over Treasuries at the primary level, 54 more than the pre-2020
+norm. At that norm, today’s ten-year would give a mortgage rate of about 6.62%. We think the spread
+is the price of rate volatility under a hiking Fed, not of supply, so it narrows only when the Fed’s path
+settles. We like agency MBS against Treasuries for 2027, in production coupons that trade near par,
+and expect the spread to narrow towards 200 basis points by mid-year if the January and March
+meetings remove the third hike. Housing activity will not recover on spread alone: with half the stock
+below 4%, sales need rates near 6%.
+
+reading: nobody refinances, so the bonds are safe and the supply is
+thin; the spread is a fee for Fed volatility, not for supply. it narrows
+when the hiking path settles
+Methodology and Source Notes
+Method. This report uses the Freddie Mac Primary Mortgage Market Survey (to 10 December), Optimal Blue daily rate indices and
+Treasury yields via FRED (to 11 December) and the Treasury par yield curve (14 December); the FHFA National Mortgage Database
+(Q2 2026); Federal Reserve H.4.1 and H.8 data via FRED, the 9 December implementation note and the Financial Accounts (Z.1, Q3
+2026, table L.211); the Urban Institute’s Housing Finance at a Glance for November 2026, which draws on eMBS and Recursion data;
+AGNC and Annaly third-quarter results; and Yahoo Finance closes. Secondary or interpretive: the MBA survey figures (via Mortgage
+News Daily), the Boston Fed decomposition (Willen, May 2026), Guggenheim’s fourth-quarter sector view, AGNC’s current-coupon
+spread of about 125 basis points (dealer measure, from Andra Markets 2026-52), Fannie Mae’s retained portfolio for July and the
+January 2026 purchase directive (press reports via 2026-52), and peak prepayment speeds read from charts. Prepayment and issuance
+data are by Recursion and eMBS through the Urban Institute and were not checked against agency disclosures. The $300 billion
+absorption figure and the 6.62% rate are Andra Markets arithmetic. Data as of 15 December 2026. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Freddie Mac; Optimal Blue, U.S. Treasury and Board of Governors via FRED; Federal Housing Finance Agency;
+Federal Reserve (H.4.1, H.8, Z.1, FOMC); Urban Institute; Mortgage Bankers Association; Federal Reserve Bank of Boston; AGNC
+Investment; Annaly Capital Management; Guggenheim Investments; National Association of Realtors; U.S. Census Bureau; Yahoo
+Finance; Andra Markets 2026-52, 2026-154 and 2026-157.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NOBODY REFINANCES
+
+6 OF 6
+
+6.62% at a
+normal spread

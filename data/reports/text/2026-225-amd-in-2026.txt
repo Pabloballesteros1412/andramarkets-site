@@ -1,0 +1,865 @@
+Andra Markets · Global Markets Research
+US Equities · Semiconductors
+
+Thematic Research
+Report No. 2026-225 · Tuesday, 15 December 2026
+
+Equity Research · AMD third quarter 2026 and fourth-quarter outlook
+
+AMD in 2026: Up 91% on the
+Year, 37% Below Its October
+Peak
+AMD’s data-centre revenue doubled, its first rack-scale AI systems shipped to OpenAI,
+Meta, Anthropic, Microsoft and Oracle, and it has guided to a 27% jump in revenue this
+quarter. Its shares have nearly doubled this year and still lost more than a third since
+October. This report covers the products, the customers, the cash, the price and the fourth
+quarter.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. AMD closed on 14 December at $408.50, up 90.7% in 2026 against 25.5% for
+from peak
+−37.1%
+
+the semiconductor index and a fall of 33.7% for Nvidia. It is also 37.1% below its record of $649.42 on
+6 October. Both numbers are true to the business. Third-quarter revenue rose 45% to a record $13.4
+billion, Data Center revenue rose 97% to $8.5 billion, and the first Helios racks built on MI450 GPUs
+are running at OpenAI, Meta, Anthropic, Microsoft and Oracle. AMD guided to about $17 billion for
+the fourth quarter, 66% more than a year earlier. But free cash flow fell to $554 million as inventories
+rose to $11.5 billion, and the shares trade with every doubt about who pays for AI data centres. They
+fell 17.3% in a day in November and rose 18.9% in a week when Nvidia lost its founder. AMD has
+become the market’s second way to own AI chips, which makes it the second to be sold when the trade
+is in doubt.
+Shares, 2026 to date
+
+From the 6 October
+
+Data Center revenue, Q3
+
+Revenue guidance, Q4
+
++90.7%
+
+record
+
+$8.5bn
+
+≈$17bn
+
++97% y/y; 64% of revenue
+
+±3%; +66% y/y, +27% q/q
+
+$214.16 to $408.50; Nvidia
+−33.7%
+
+−37.1%
+
+PHLX SEMIS (R1) 125
+
+NVIDIA (R1) 66
+
+S&P 500 (R1) 102
+300
+
+Q1 results: +18.6% in a day
+
+200
+191
+125
+102
+100
+66
+
+AMD minus chip index (pts)
+
+lead now
++65.2 pts
+
+100
+
+0
+Jan 2026
+
+Q4 guide
+≈$17bn
+
+$649.42; low of 2026
+$190.95 on 3 Mar
+
+Exhibit 1. AMD, Nvidia, the Philadelphia semiconductor index and the S&P 500 in 2026 (31 December 2025 = 100),
+with AMD’s lead over the chip index
+AMD (R1) 191
+
+2026 +90.7%
+SOX +25.5%
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 14 December 2026. Lower panel: AMD minus the semiconductor index, index
+points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMD IN 2026
+
+1 OF 6
+
+record $649.42
+6 October
+
+1.0 The Year in the Share Price
+low $190.95
+3 March
+
+Doubled, then a third given back
+
+AMD began 2026 at $214.16 and fell 17.3% on 4 February after guiding first-quarter revenue below
+what analysts wanted, to a low of $190.95 on 3 March. Then the AI orders became revenue. The shares
+rose 18.6% on 6 May after first-quarter revenue beat the guide, crossed a market value of $1 trillion on
+21 September and peaked at $649.42 on 6 October, the day the S&P 500 and Nvidia also set their 2026
+highs. The autumn undid a third of that. AMD fell 10.9% on 30 October on Intel’s outlook, 17.3% in
+the chip rout of 5 November and 13.3% on 20 November, when Reuters reported an SEC inquiry into
+Nvidia’s accounting. In between, it rose 18.9% in the week Jensen Huang resigned, as investors sold
+Nvidia and bought its rivals (Andra Markets 2026-210). It has lost 15.6% since its third-quarter results,
+including 8.0% on 4 December on a report that OpenAI’s revenue growth had stalled.
+
+>$1tn on
+21 September
+
+Exhibit 2. AMD’s four largest daily rises and falls of 2026 (%)
++18.6%
+
+6 May: Q1 results
+24 April
+
++13.9%
+
+9 November
+
++13.3%
+
+two results days
+in the top eight
+
++13.0%
+
+30 July
+−10.9%
+
+30 Oct: Intel’s outlook
+
+−13.2%
+
+20 Nov: Nvidia SEC report
+5 Nov: chip rout
+
+−17.3%
+
+4 Feb: Q4 2025 results
+
+−17.3%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes; causes from Andra Markets 2026-92, 2026-135, 2026-208 and company releases. Andra Markets
+arithmetic.
+
+2.0 The Third Quarter
+guide $13.0bn
+±$0.3bn
+
+A record, above the top of the range
+
+AMD reported on 3 November. Revenue of $13,377 million was 45% higher than a year earlier, 16%
+higher than in the second quarter and above the top of the $12.7 billion to $13.3 billion range it had
+guided. The non-GAAP gross margin held at 56%, operating income rose 75% to $3.92 billion, a 29%
+margin, and non-GAAP earnings per share rose 74% to $2.09; GAAP earnings were $1.46 a share.
+Lisa Su said demand for Instinct and EPYC products “continued to strengthen” and that growth should
+accelerate as AMD scales Helios and “Venice”, its sixth-generation EPYC server processor. Operating
+leverage is now visible: revenue grew 45%, operating expenses 29% and earnings 74%.
+Exhibit A. AMD, third quarter of 2026 ($ million unless stated)
+
+Measure
+
+Q3 2026
+
+Q2 2026
+
+Q3 2025
+
+Y/Y
+
+Q/Q
+
+Revenue
+
+13,377
+
+11,536
+
+9,246
+
++45%
+
++16%
+
+Data Center
+
+8,546
+
+6,718
+
+4,341
+
++97%
+
++27%
+
+Client
+
+2,949
+
+3,062
+
+2,750
+
++7%
+
+−4%
+
+Gaming
+
+773
+
+779
+
+1,298
+
+−40%
+
+−1%
+
+Embedded
+
+1,109
+
+977
+
+857
+
++29%
+
++14%
+
+Gross margin, non-GAAP
+
+56%
+
+56%
+
+54%
+
++2 pts
+
+flat
+
+Operating income, non-GAAP
+
+3,923
+
+3,094
+
+2,238
+
++75%
+
++27%
+
+EPS, non-GAAP ($)
+
+2.09
+
+1.66
+
+1.20
+
++74%
+
++26%
+
+Free cash flow
+
+554
+
+1,558
+
+1,530
+
+−64%
+
+−64%
+
+Source: AMD press release of 3 November 2026 (GlobeNewswire), including the selected corporate data. AMD now reports Client and
+Gaming as one segment; the two businesses are shown separately as disclosed.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMD IN 2026
+
+2 OF 6
+
+EPS $2.09
++74%
+
+Exhibit 3. AMD revenue by business and quarter, Q3 2025 to Q3 2026 ($bn)
+Data Center
+
+Client
+
+Gaming
+
+Data Center
+×2 in a year
+
+Embedded
+8.6
+
+8.0
+
+6.7
+
+6.0
+
+5.8
+
+5.4
+4.3
+
+4.0
+2.0
+0.0
+
+3.1
+
+2.8
+1.3
+
+0.8 0.9
+
+0.9
+
+Q3 2025
+
+3.1
+
+2.9
+
+Q4 2025
+
+3.0
+0.8 1.0
+
+0.7 0.9
+
+Q1 2026
+
+0.8
+
+Q2 2026
+
+gaming
+−40%
+
+1.1
+
+Q3 2026
+
+Sources: AMD releases for Q3 2025, Q4 2025 (as reported) and Q3 2026; Q1 2026 derived by Andra Markets from the nine-month figures
+in the Q3 2026 release.
+
+3.0 Data Centre Against the PC
+DC op. income
+$2.88bn
+
+Two-thirds of revenue, most of the profit
+
+Data Center is now 64% of revenue, against 47% a year earlier, and it earned $2,882 million of
+segment operating income in the quarter, a 34% margin, against $573 million from Client and Gaming.
+Its growth came from both halves: record sales of EPYC server processors and the launch of the
+MI450 GPUs. The PC business is steady rather than strong. Client revenue rose 7% to $2.9 billion on
+Ryzen mobile chips but fell 4% from the second quarter, and gaming fell 40% to $773 million as the
+current consoles age. Embedded, the old Xilinx business, rose 29%. For investors AMD is now a datacentre company with a PC business attached, and the share price behaves accordingly.
+
+Client & Gaming
+−8%
+
+Exhibit 4. Revenue growth by business, third quarter of 2026 against a year earlier (%)
++97%
+
+Data Center
++45%
+
+Group
+
+consoles
+ageing
+
++29%
+
+Embedded
++7%
+
+Client
+−40%
+
+Gaming
+−60%
+
+−40%
+
+−20%
+
+0%
+
++20%
+
++40%
+
++60%
+
++80%
+
++100%
+
+Source: AMD release of 3 November 2026. Andra Markets arithmetic from the segment table.
+
+4.0 MI450, Helios and the OpenAI Deal
+OpenAI 6 GW
+first 1 GW H2
+2026
+
+Gigawatts paid partly in shares
+
+The MI450 generation is the year’s story. Helios, AMD’s first rack-scale system, combines 72 MI450
+GPUs with Venice processors, and AMD said on 3 November that Anthropic, Meta, Microsoft, OpenAI
+and Oracle Cloud Infrastructure are running models on the first racks. The largest commitment is
+OpenAI’s, signed in October 2025: 6 gigawatts of AMD GPUs, starting with 1 gigawatt of MI450 in
+the second half of 2026. In return OpenAI received a warrant for up to 160 million AMD shares at one
+cent each, vesting in tranches as deployments grow and as AMD’s share price reaches set targets, the
+last of them $600, according to press reports. Meta signed a similar deal for up to 6 gigawatts in
+February, also with a 160 million-share warrant, and Anthropic plans up to 2 gigawatts from the first
+half of 2027 (Andra Markets 2026-38). The deals guarantee volume, and they also give two customers
+a claim on up to a fifth of the company.
+Exhibit B. AMD’s announced AI computing commitments
+
+Customer
+
+Announced
+
+Capacity First deployment
+
+Equity attached
+
+OpenAI
+
+Oct 2025
+
+Meta
+
+Feb 2026
+
+up to 6 GW H2 2026
+
+warrant, up to 160m shares
+
+Anthropic
+
+by Q2 2026
+
+up to 2 GW from H1 2027
+
+none disclosed
+
+Oracle (OCI)
+
+Oct 2025
+
+50,000 MI450 GPUs from Q3 2026
+
+none disclosed
+
+6 GW 1 GW of MI450 from H2 2026
+
+warrant, up to 160m shares
+
+Sources: AMD and OpenAI announcements of 6 October 2025; AMD release of 3 November 2026; Andra Markets 2026-38. Microsoft
+also runs Helios. Warrants vest only as deployments and share-price targets are met.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMD IN 2026
+
+3 OF 6
+
+160m warrant
+at $0.01
+
+5.0 The Cash Behind the Ramp
+inventory
+$7.9bn →
+$11.5bn
+
+Inventory first, profit later
+
+A rack business needs working capital, and the third quarter shows it. Free cash flow fell to
+$554 million from $1,558 million in the second quarter, even as net income reached a record, because
+inventories rose to $11,463 million from $7,920 million at the end of 2025 and receivables to $9,209
+million from $6,315 million. Total debt more than doubled in the quarter, to $7,079 million from
+$3,226 million, while cash and short-term investments rose to $15,776 million. AMD is building
+Helios racks ahead of shipment, and the money comes back when customers take delivery and pay. If
+fourth-quarter revenue arrives as guided, inventory should turn into cash; if deployments slip, it is the
+first number that will show it.
+
+debt
+$3.2bn →
+$7.1bn
+
+Exhibit 5. AMD total revenue by quarter, Q3 2025 to the Q4 2026 guide ($bn)
+
++27% q/q
+guided
+
+17.0
+
+15.0
+
+13.4
+10.3
+
+10.3
+
+Q4 2025
+
+Q1 2026
+
+9.2
+
+10.0
+
+11.5
+
+5.0
+
+0.0
+
+Q3 2025
+
+Q2 2026
+
+Q3 2026
+
+Q4 2026 guide
+
+Sources: AMD releases; Q4 2025 as reported; Q4 2026 is the midpoint of guidance of about $17bn ±3% (blue).
+
+6.0 What to Expect in the Fourth Quarter
+range
+$16.5-17.5bn
+
+A $17 billion test
+
+AMD guided fourth-quarter revenue to about $17 billion, plus or minus 3%, or $16.5 billion to $17.5
+billion, with a non-GAAP gross margin of about 55%, a point lower than in the third quarter;
+management had warned that early Helios production would weigh on margins. If Client, Gaming and
+Embedded hold at the third quarter’s $4.8 billion, Data Center would need about $12.2 billion, 42%
+more than in the third quarter, by our arithmetic. That is the first quarter in which MI450 must ship in
+volume for OpenAI’s first gigawatt. On our rough estimate, holding operating expenses near the third
+quarter’s growth, non-GAAP earnings would be close to $3 a share. The results, expected in early
+February, will show whether the gigawatts turned into revenue on time, and whether the inventory built
+in the autumn left as shipments.
+
+DC ≈$12bn
+implied
+
+Exhibit 6. AMD share price and the chip index since 31 August 2026 (31 August = 100)
+AMD (R1) 87
+
+PHLX SEMIS (R1) 77
+140
+
+6 Oct peak
+
+Huang week
++18.9%
+
+130
+120
+110
+100
+90
+
+87
+
+80
+
+5 Nov: −17.3%
+
+77
+
+70
+Sep
+
+Oct
+
+YAHOO FINANCE, DAILY, 31AUG2026-14DEC2026
+
+Nov
+
+Dec
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 August to 14 December 2026. Andra Markets arithmetic.
+
+7.0 Valuation
+≈$665bn
+market value
+
+Cheaper than in October, not cheap
+
+At $408.50 AMD is worth about $665 billion, down from about $1.05 trillion on 7 October. On the
+third quarter’s non-GAAP earnings of $2.09 multiplied by four it trades at 49 times; on our estimate for
+the fourth quarter, about 34 times. In October it was 58 times forward earnings, the most expensive in
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMD IN 2026
+
+4 OF 6
+
+our semiconductor series (2026-38). The multiple has fallen because the price has, not because the
+outlook has; Broadcom trades at about 20 times its run rate. Two warrants of up to 160 million shares
+each, against about 1.63 billion shares in issue, could add roughly 20% to the share count if they vest
+in full, though full vesting would require a share price above $600.
+Exhibit 7. AMD share price, daily, January 2025 to 14 December 2026, against the $600 target attached to the
+OpenAI warrant ($)
+AMD
+600
+
+49x Q3 run rate
+≈34x Q4
+
+above $600 on
+16 days only
+
+$600: last warrant tranche
+
+500
+400
+
+OpenAI deal: +23.7% on 6 Oct 2025
+
+408
+
+300
+200
+100
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes. The $600 level is the final share-price condition of the OpenAI warrant as reported in the press.
+
+Exhibit C. AMD and its peers at 14 December 2026
+
+2026
+
+From 2026
+high
+
+AMD
+
+$408.50 +90.7%
+
+−37.1%
+
+Broadcom
+
+$348.12
+
++0.6%
+
+−27.7%
+
+Nvidia
+
+$123.62 −33.7%
+
+−48.3%
+
+n/a quarterly report overdue
+
+Intel
+
+$51.86 +40.5%
+
+−63.2%
+
+n/a not used
+
+8,886.08 +25.5%
+
+−39.3%
+
+n/a
+
+Company
+
+Close
+
+PHLX Semiconductor
+index
+
+Run-rate
+Basis
+P/E
+≈49x / ≈34x Q3 actual / Q4 estimate, ×4
+≈20x FQ1 FY27 guidance, ×4 (2026224)
+
+Source: Yahoo Finance daily closes; run-rate multiples are Andra Markets estimates from company results and guidance and are not
+consensus forecasts.
+
+8.0 Risks and the Calendar
+Micron
+17 Dec
+
+Execution, funding, dilution
+
+The risks are the ones that moved the shares this autumn. Execution: Helios is AMD’s first rack-scale
+system and a delay would hit revenue, margin and cash at once. Funding: OpenAI and Anthropic build
+through partners that borrow, and the shares have fallen on every sign that the money is hesitating.
+Dilution: the warrants grow as the deals succeed. The next dates are Micron’s results on 17 December,
+a read on memory costs and AI demand, and AMD’s own fourth-quarter results in early February.
+Exhibit D. The calendar for AMD
+
+Date
+
+Event
+
+Why it matters
+
+17 Dec
+
+Micron fiscal Q1 results
+
+memory costs and AI demand
+
+Pending
+
+Nvidia’s late quarterly report
+
+sentiment across AI chips
+
+Early Jan 2027
+
+CES, Las Vegas
+
+PC and Ryzen AI launches
+
+Early Feb 2027
+
+AMD Q4 and full-year results (expected)
+
+$17bn guide; 2027 outlook
+
+H1 2027
+
+Anthropic deployment begins
+
+the third multi-gigawatt customer
+
+Sources: Micron; AMD releases; Andra Markets 2026-38, 2026-155 and 2026-213. AMD’s February date is expected, not yet announced.
+
+9.0 Our Reading
+accumulate
+in steps
+
+Own it for 2027, size it for the swings
+
+AMD is a better business than it was a year ago and a cheaper stock than it was in October. We would
+accumulate in steps rather than at once, because the shares now move 10% or more in a day on news
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMD IN 2026
+
+5 OF 6
+
+Q4 results
+early Feb
+
+about other companies, and add more if the fourth quarter shows Data Center near $12 billion and
+inventory falling. The case breaks if MI450 volumes slip into 2027 or if the customers behind the
+gigawatts cannot finance the buildings.
+
+reading: the business doubled, the multiple halved. accumulate in steps;
+the fourth quarter must show about $12bn of data-centre revenue and
+inventory turning into cash
+Methodology and Source Notes
+Method. This report is based on AMD’s press release of 3 November 2026 for the third quarter (as distributed by GlobeNewswire),
+including the segment, balance sheet and cash flow tables, and on AMD’s release of 3 February 2026 for the fourth quarter of 2025,
+whose segment figures are taken as reported in coverage of that release and not checked against the filing. First-quarter 2026 segment
+revenue is derived from the nine-month figures. The OpenAI and Meta agreements are from the October 2025 announcements and
+Andra Markets 2026-38; the $600 final warrant target is as reported in the press. The implied Data Center revenue, the fourth-quarter
+earnings estimate, run-rate multiples, market value (on the share count implied in 2026-38) and potential dilution are Andra Markets
+calculations, not forecasts by AMD. Causes of share moves are from earlier Andra Markets reports. Share prices are Yahoo Finance
+daily closes. Anthropic, a customer named by AMD, is the developer of the AI model used to assist in preparing this note. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice. Data as of 15 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Advanced Micro Devices (press releases of 3 November 2026 and 3 February 2026); AMD and OpenAI (6
+October 2025); Yahoo Finance; Andra Markets 2026-38, 2026-92, 2026-122, 2026-135, 2026-155, 2026-208, 2026-210, 2026-213 and
+2026-224.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMD IN 2026
+
+6 OF 6
+
+risk: MI450
+slips

@@ -1,0 +1,799 @@
+Andra Markets · Global Markets Research
+Equities · China Internet
+
+Thematic Research
+Report No. 2026-244 · Tuesday, 15 December 2026
+
+Analysis · Alibaba and Tencent at the end of 2026
+
+The AI Bill Comes Due: Alibaba
+and Tencent After a 40% Fall
+China’s two largest internet companies have lost about 40% this year, more than three
+times the fall in the Hang Seng. Both are spending on AI at a pace that has turned their
+cash flow negative: Tencent’s capital spending rose sixfold in the third quarter and Alibaba
+sold HK$80 billion of new shares. This report reads the results, the cloud businesses, the
+buybacks that shrank, Hong Kong’s weak year and what the shares now price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Alibaba closed at HK$85.20 on Monday 14 December and Tencent at
+
+capex ×6
+at Tencent
+
+HK$351.20, down 40.3% and 41.4% this year, against 12.9% for the Hang Seng, which is in a bear
+market. The businesses did not collapse: in the September quarter Alibaba’s revenue rose 10% with its
+cloud up 53%, and Tencent’s revenue rose 8% with advertising up 19%. What changed is the cash.
+Tencent’s capital spending reached RMB81.4 billion, six times a year earlier, its free cash flow was
+minus RMB69.1 billion and it moved to net debt; Alibaba burned RMB34.5 billion and raised HK$80
+billion in a share placing in August. The buyback has given way to the data centre: Tencent
+repurchased HK$32.4 billion of stock this year against HK$80 billion in 2025, and has bought none
+since 15 October. Our reading: Tencent at about 10 times earnings already pays for the spending;
+Alibaba is the better AI business but the shares need its cash burn to peak first.
+Alibaba (9988), 14 Dec
+
+Tencent (700), 14 Dec
+
+Capex, Jan–Sep 2026
+
+Tencent buyback, 2026
+
+HK$85.20
+
+HK$351.20
+
+RMB311bn
+
+HK$32.4bn
+
+−40.3% in 2026; placing at
+HK$112.70
+
+−41.4% in 2026; low
+334.40 on 4 Dec
+
+Tencent 166.2bn, Alibaba
+145.0bn
+
+HK$80.0bn in 2025; none
+since 15 Oct
+
+Exhibit 1. Alibaba, Tencent and the Hang Seng since January 2025 (31 December 2024 = 100; Hang Seng % below its
+running high below)
+ALIBABA (R1) 103
+
+TENCENT (R1) 84
+
+HANG SENG (R1) 111
+
+← Alibaba’s 2025 peak, 185.10 (3 Oct)
+200
+
+150
+111
+103
+100
+
+HK$80bn placing, 24 Aug
+
+bear market
+since 24 Nov
+
+84
+
+0
+
+Hang Seng, % below its running high
+
+−10
+
+−20
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, Hong Kong listings (9988.HK, 0700.HK, ^HSI), 2 January 2025 to 14 December 2026. Lower panel:
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE AI BILL COMES DUE
+
+1 OF 6
+
+HSI −12.9%,
+−20.2% from
+its Jan high
+
+no Tencent
+buyback since
+15 Oct
+
+2025: +72%
+and +43%;
+2026: −40%
+and −41%
+
+1.0 A Year Given Back
+Alibaba +2.8%
+since end-2024
+
+US ADRs:
+BABA −41.8%
+TCEHY −42.1%
+
+Hong Kong’s two heavyweights
+
+2025 was the year China’s internet stocks were re-rated as AI companies. Alibaba rose 72% and
+Tencent 43% as Alibaba’s Qwen models and its cloud made it the clearest Chinese AI play. 2026 has
+undone most of it. Alibaba peaked at HK$173.50 on 28 January and Tencent at HK$633.00 on 14
+January; both are now about half way down, and Alibaba is only 2.8% above where it ended 2024. The
+fall came in stages: Tencent lost ground in March when investors were unimpressed by its agentic AI
+plans, Alibaba fell 8.5% on 24 August when it priced its placing, and both lost again on their
+November results. Tencent fell 6.5% on 19 November, the day after its capital spending was published,
+to HK$348.40; it closed at its low of the year, HK$334.40, on 4 December.
+The losses are the same in New York, where Alibaba’s shares are down 41.8% and Tencent’s over-thecounter receipts 42.1%, so this is not a Hong Kong liquidity story. It is also not only a Chinese one.
+Oracle, the US company most associated with borrowing to build AI capacity, has lost 49.4% this year
+and Microsoft 11.5% (Andra Markets 2026-214). Investors have punished AI spending wherever the
+cash return looks furthest away, and in 2026 that included China’s two largest platforms.
+
+1.5 The September Quarter
+
+AI Labs loss
+RMB10.5bn
+
+highs: 28 Jan
+and 14 Jan
+
+Growth intact, cash gone
+
+Alibaba reported on 19 November. Revenue rose 10% to RMB271.5 billion and adjusted EBITA rose
+260% to RMB32.6 billion from a year ago, when its quick-delivery subsidies were at their peak. The
+cloud, now called AI Cloud and Compute Services, grew 53% to RMB61.0 billion, with revenue from
+outside customers up 64% and an EBITA margin of 14.5%. AI-related products grew at triple digits for
+a thirteenth quarter. The weak parts were the marketplace, where customer management revenue fell
+5% (1% higher like-for-like), and the cost of consumer AI: the AI Labs and Applications unit lost
+RMB10.5 billion, three times a year earlier. Free cash flow was an outflow of RMB34.5 billion and
+capital spending RMB50.5 billion, up 60%.
+
+June’s 45%
+was a 22quarter high
+
+Exhibit A. The September quarter side by side (RMB billion; change on a year earlier)
+
+Quarter to 30 September 2026
+
+Alibaba
+
+Change
+
+Tencent
+
+Change
+
+271.5
+
++10%
+
+207.3
+
++8%
+
+cloud 61.0
+
++53%
+
+advertising 43.0
+
++19%
+
+Operating profit (adjusted / non-IFRS)
+
+32.6
+
++260%
+
+68.1
+
+−6%
+
+Net income (non-GAAP / non-IFRS)
+
+19.9
+
++92%
+
+66.5
+
+−6%
+
+Capital expenditure
+
+50.5
+
++60%
+
+81.4
+
++527%
+
+Free cash flow
+
+−34.5
+
+−21.8 a year ago
+
+−69.1
+
+n/a
+
+−13.7 net
+
+107.1 at end-2025
+
+Revenue
+Fastest-growing line
+
+Cash less debt / cash and liquid investments
+
+487.9 cash
+
+Sources: Alibaba Group, September quarter 2026 results announcement (HKEX, 19 November 2026); Tencent Holdings, results for the
+three and nine months ended 30 September 2026 (HKEX, 18 November 2026) and annual results 2025. Alibaba’s figure is cash and other
+liquid investments, not net of debt; Tencent’s is net cash/(debt).
+
+R&D drove
+G&A +29%
+
+Tencent reported a day earlier. Revenue rose 8% to RMB207.3 billion, below the RMB210.8 billion
+analysts expected according to LSEG data cited in press reports, and slower than 11% in the second
+quarter. Domestic games rose 11% and advertising 19%, helped by AI-driven targeting, and cloud
+revenue rose 35%. The AI cost is visible line by line: research spending lifted administrative costs
+29%, non-IFRS operating profit fell 6% to RMB68.1 billion, and the company now shows a measure
+that excludes its new AI products, which rose 8% to RMB83.3 billion. The gap, RMB15.2 billion in
+one quarter, is roughly what WorkBuddy, Yuanbao and the Hy models cost to build and promote.
+
+2.0 The Spending
+capex/revenue:
+Tencent 39%
+Alibaba 19%
+
+Six times in a year
+
+The two companies spent RMB311 billion on capital projects in the first nine months of 2026, about
+$47 billion. Tencent spent RMB166.2 billion, more than twice its total for 2025, and 39% of its thirdquarter revenue; Alibaba spent RMB145.0 billion, 19% of revenue in the latest quarter, and has spent
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE AI BILL COMES DUE
+
+2 OF 6
+
+ex new AI
+products:
++8%
+
+RMB244 billion in the six quarters from April 2025, after it announced a three-year plan of at least
+RMB380 billion in February 2025. Tencent’s chief strategy officer James Mitchell told analysts that
+cash spending ‘has peaked and is likely to fluctuate around peak levels for the rest of this year and
+through 2027’, Yicai reported, with relief only in 2028, when president Martin Lau expects the new
+capacity to lift results and equipment prices to fall.
+
+‘peak levels’
+through 2027
+
+Exhibit 2. Capital expenditure by calendar quarter, third quarter of 2025 to third quarter of 2026 (RMB billion)
+Alibaba
+
+Tencent
+
+Tencent:
+13.0 → 81.4
+
+81.4
+
+80.0
+67.7
+
+60.0
+40.0
+
+52.8
+
+31.5
+
+29.0
+
+31.9
+
+19.6
+
+20.0
+0.0
+
+26.9
+
+50.5
+
+13.0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: Alibaba Group quarterly results (capital expenditures; December quarter 2025 derived from the fiscal-year total of RMB126.1
+billion); Tencent Holdings quarterly results (capital expenditures, accrual basis). Alibaba’s fiscal year ends in March; quarters are shown
+by calendar.
+
+net debt
+RMB13.7bn
+
+The money now comes partly from lenders. Tencent’s operating cash flow was only RMB2.6 billion in
+the quarter because it prepaid for chips and servers; without those prepayments, it says, free cash flow
+would have been a positive RMB16.9 billion. Borrowings rose to RMB380.1 billion from RMB298.9
+billion in three months, after note issues of US$2.45 billion and CNY15 billion in June and US$1.8
+billion and CNY26 billion in October, and net cash of RMB107.1 billion at the end of 2025 became net
+debt of RMB13.7 billion. Alibaba still holds RMB487.9 billion of cash and liquid investments, but it
+chose to raise equity: on 23 August it placed 710 million new shares at HK$112.70, 3.7% of the
+company, and said all the proceeds would go to its ‘full stack AI’.
+
+bonds:
+US$4.25bn
++ CNY41bn
+
+Exhibit 3. Free cash flow by calendar quarter, fourth quarter of 2025 to third quarter of 2026 (RMB billion)
+Alibaba
+
+Tencent
+56.7
+
+60.0
+
+20.0
+
+Tencent: +56.7
+to −69.1 in
+six months
+
+34.0
+
+40.0
+11.3
+
+0.0
+−20.0
+
+−13.8
+
+−17.3
+
+−40.0
+
+−34.5
+−44.7
+
+−60.0
+
+−69.1
+
+−80.0
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: Alibaba Group and Tencent Holdings quarterly results. Free cash flow as each company defines it: operating cash flow less
+capital expenditure payments (Tencent also deducts media content and lease payments). Tencent’s third quarter includes large compute
+prepayments in operating cash flow.
+
+2.5 The Cloud Is the Return
+34% → 53%
+in four
+quarters
+
+Alibaba’s case
+
+Alibaba can point to a return. Its cloud growth has accelerated in each of the past four quarters, from
+34% a year ago to 53%, recurring revenue from outside customers rose 67% and the margin is rising as
+it grows. Chief financial officer Toby Xu said the company would keep investing ‘with a focus on
+return on invested capital while targeting to achieve positive free cash flow’, without a date. It is also
+looking for value it can show: its chip unit T-Head has applied to list in Hong Kong, with Alibaba
+keeping control, and launched its Zhenwu V900 AI chip. A listing would put a price on one of the few
+Chinese alternatives to Nvidia at a time when, Tencent says, US supply limits will slow Chinese model
+training.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE AI BILL COMES DUE
+
+3 OF 6
+
+T-Head filed
+11 Sep
+
+Exhibit 4. Alibaba’s cloud revenue growth by quarter (% change on a year earlier)
+60%
+
++53%
++45%
+
+40%
+
++34%
+
++36%
+
++38%
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+20%
+
+0%
+
+Q2 2026
+
+Q3 2026
+
+Source: Alibaba Group quarterly results. Cloud Intelligence Group to the March quarter of 2026; AI Cloud and Compute Services, with
+restated prior-year figures, from the June quarter of 2026. Quarters by calendar.
+
+3.0 Buybacks in Retreat
+
+From shrinking to issuing
+
+2025: HK$80.0bn For three years buybacks were a large part of the case for both companies. That has changed. Tencent’s
+2026: HK$32.4bn daily filings with the exchange show it bought 68.3 million shares for HK$32.4 billion in 2026, most
+
+of it in the second quarter, against HK$80.0 billion in 2025, and the last purchase was on 15 October; it
+did not resume after its results. Its share count is down only 0.3% this year. Alibaba bought back $383
+million of stock in June and July and has disclosed none since, against $1.0 billion in its previous fiscal
+year, and with the placing and staff awards its share count has risen 4.3% this year, to 19.92 billion.
+Placees who paid HK$112.70 in August are 24% under water.
+
+Alibaba shares
++4.3% in 2026
+
+Exhibit B. Returning capital, 2025 against 2026
+
+Tencent 2025
+
+Tencent 2026
+
+Alibaba 2025
+
+Alibaba 2026
+
+153.4m
+
+68.3m
+
+n/a
+
+31.3m
+
+HK$80.0bn
+
+HK$32.4bn
+
+n/a
+
+US$0.38bn
+
+Shares repurchased
+Amount
+Last purchase
+
+15 Oct
+
+July
+US$0.13125
+
+Dividend paid in the year
+
+HK$4.50
+
+HK$5.30
+
+Shares issued, end-Nov (change in 2026)
+
+9,120m
+
+9,091m (−0.3%)
+
+New equity raised
+
+19,099m
+
+none
+
+19,916m (+4.3%)
+HK$80.0bn
+
+Sources: Tencent Holdings annual results 2025, quarterly results, HKEX next day disclosure returns (2 January to 15 October 2026,
+summed by Andra Markets) and monthly returns; Alibaba Group results announcements (repurchases on the NYSE in June and July
+2026), HKEX monthly returns and placing announcements of 24 and 26 August 2026. Share counts at 31 December 2025 and 30
+November 2026. Alibaba’s calendar-2025 repurchases span two fiscal years and are not shown.
+
+3.5 Hong Kong’s Weak Year
+
+banks +20%
+to +27%
+
+Banks up, platforms down
+
+The Hang Seng rose 27.8% in 2025 and has fallen 12.9% in 2026, to 22,332.37 on Monday. It peaked
+at 27,968.09 on 29 January and first closed more than 20% below that on 24 November (Andra
+Markets 2026-166); it is 20.2% below now. The market has split. The state banks are up 20% to 27%,
+while the platforms that dominate the index have fallen hardest: Meituan 30%, Xiaomi 36%, BYD
+38%, Baidu 51% and Kuaishou 66%. China’s domestic economy explains part of it, with retail sales up
+0.4% in November and new lending shrinking while exports boom (Andra Markets 2026-166). The
+rest is the AI trade turning: the stocks that rose most on it in 2025 have given back most in 2026.
+
+HSI: 27,968
+→ 22,332
+
+The technology end of the market has done worst. The CSOP Hang Seng TECH exchange-traded fund,
+a tracker of the 30-stock technology index, is down 34.0% this year and 38.4% from its January high.
+State support has not turned it: Beijing put about $19 billion into exchange-traded funds in the autumn
+and stepped into chip stocks in November (Andra Markets 2026-147 and 2026-166), and the index still
+made its low of the year on 25 November. Alibaba and Tencent are at the centre of it: they are the two
+largest technology names in Hong Kong, and the index cannot recover without them.
+
+tech ETF
+−34.0%
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE AI BILL COMES DUE
+
+4 OF 6
+
+Exhibit 5. Hang Seng heavyweights in 2026 (% change, 31 December 2025 to 14 December 2026)
+Bank of China
+China Construction Bank
+ICBC
+HSBC
+China Mobile
+Hang Seng Index
+Ping An
+Meituan
+Xiaomi
+BYD
+Alibaba
+Tencent
+Baidu
+Kuaishou
+
++26.9%
++26.2%
++20.0%
++0.8%
+−4.8%
+−12.9%
+−21.8%
+−30.3%
+−35.7%
+−37.5%
+−40.3%
+−41.4%
+
+Alibaba and
+Tencent near
+the bottom
+
+−51.0%
+−66.1%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes of the Hong Kong listings, price change only (dividends excluded). Baidu is its Hong Kong line
+(9888), Kuaishou 1024, Meituan 3690, Xiaomi 1810.
+
+4.0 What the Shares Price
+Tencent
+≈10× earnings
+
+Ten times, and a cash question
+
+At HK$351.20 Tencent trades at about 10 times its non-IFRS earnings of the past four quarters,
+RMB28.98 a share, and yields 1.5% on its dividend. That is the multiple of a business whose profits
+are expected to shrink, while its core profit excluding new AI products is growing 8%. Alibaba trades
+at about 24 times trailing non-GAAP earnings, but those earnings carry quick-commerce losses that are
+falling and an AI Labs loss that is rising; adjusted EBITA rose 260% in the September quarter. Neither
+valuation counts much for Tencent’s listed stakes, worth RMB505.4 billion at the end of September, or
+for Alibaba’s cash. The market is pricing the cash flow, not the earnings, and on that measure both are
+negative for now.
+
+Alibaba
+≈24×, on
+depressed
+profits
+
+Exhibit C. Alibaba and Tencent at Monday’s close
+
+14 December 2026
+
+Alibaba
+
+Tencent
+
+Price (Hong Kong)
+
+HK$85.20
+
+HK$351.20
+
+−40.3% / −50.9%
+
+−41.4% / −44.5%
+
+US$217bn
+
+US$408bn
+
+Price to trailing earnings (non-GAAP / non-IFRS)
+
+23.9×
+
+10.3×
+
+Dividend yield (last annual dividend)
+
+1.2%
+
+1.5%
+
+Capex as share of revenue, Q3 2026
+
+18.6%
+
+39.3%
+
++3.5% (20 Nov)
+
+−6.5% (19 Nov)
+
+Change in 2026 / from 2026 high
+Market value
+
+Results day move, November
+
+Sources: Yahoo Finance closes; company results. Earnings are the sum of the last four reported quarters (Alibaba non-GAAP diluted per
+ADS, RMB24.33; Tencent non-IFRS diluted per share, RMB28.98), converted at USD/CNY 6.678 and USD/HKD 7.830 on 14 December.
+Market values use shares in issue at 30 November. Andra Markets arithmetic.
+
+4.5 Our Reading
+Tencent: paid
+for the wait
+
+Different problems, one cure
+
+Both companies are doing what investors asked of them in 2025, building AI at scale, and being
+punished for the bill in 2026. They are not the same trade. Tencent earns its money from games and
+advertising that are still growing, trades at about ten times earnings and says its spending has peaked in
+cash terms; the risk is that ‘peak levels’ last through 2027 while buybacks stay paused. Alibaba has the
+faster-growing AI business and a visible return in the cloud, but it is still burning cash, it has issued
+shares rather than bought them, and its marketplace is barely growing. We prefer Tencent for the next
+six months; Alibaba becomes the better holding once a quarter shows free cash flow turning, or the THead listing shows what its chips are worth. The risk to both is a US-China rupture after the truce
+expires on 10 January.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE AI BILL COMES DUE
+
+5 OF 6
+
+Alibaba: watch
+free cash flow
+
+Exhibit D. The calendar for Alibaba and Tencent
+
+Date
+
+Event
+
+What to watch
+
+10 Jan 2027
+
+US-China trade truce expires
+
+an extension in writing (Andra Markets 2026-166)
+
+January
+
+Tencent trading window
+
+whether buybacks resume
+
+Q1 2027
+
+T-Head listing in Hong Kong
+
+size, valuation and Alibaba’s stake
+
+March 2027
+
+Tencent full-year results
+
+2027 capex, dividend and buyback plans
+
+Feb–Mar 2027
+
+Alibaba December-quarter results
+
+cloud growth; free cash flow
+
+Sources: company announcements; Andra Markets 2026-166. Results dates are estimates based on last year’s timetable (Tencent 18
+March 2026, Alibaba 19 March 2026); the T-Head timing is the desk’s expectation, as Alibaba has given none.
+
+reading: Tencent at ten times already pays for the spending; Alibaba
+needs a quarter of positive free cash flow. buybacks are the tell
+Methodology and Source Notes
+Method. Financial figures are from the companies’ results announcements filed with the Hong Kong Stock Exchange (Alibaba:
+September, June and March quarters of 2026 and the December quarter of 2025; Tencent: the first three quarters of 2026 and the 2025
+annual results). Tencent’s 2026 buybacks are the sum of its HKEX next day disclosure returns from 2 January to 15 October, which
+match its quarterly totals; that no purchases followed rests on the absence of further returns to 14 December. Share counts are from
+HKEX monthly returns. Prices are Yahoo Finance closes to 14 December. Capex is on each company’s reported basis, which differs
+(Tencent accrual; Alibaba purchases of property and equipment). The consensus revenue figure (LSEG via Reuters), the March sell-off
+reason and the remarks of Tencent’s James Mitchell and Martin Lau on the results call are from secondary reporting (Yicai, Reuters,
+Bloomberg). The Feb 2025 RMB380 billion plan is from Alibaba’s announcement of 24 February 2025. Valuation and the preference
+are the desk’s judgement. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. Hong Kong Exchanges and Clearing (HKEXnews filings of Alibaba Group Holding and Tencent Holdings);
+Alibaba Group and Tencent results announcements; Yahoo Finance; Yicai; Reuters; Bloomberg; Andra Markets 2026-166 and 2026214.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE AI BILL COMES DUE
+
+6 OF 6

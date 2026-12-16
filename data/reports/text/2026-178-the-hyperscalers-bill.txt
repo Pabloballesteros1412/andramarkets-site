@@ -1,0 +1,791 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+Equities · Microsoft, Alphabet, Amazon, Meta
+
+Report No. 2026-178 · Friday, 11 December 2026
+
+Analysis · Hyperscaler Capital Spending, 2026 and 2027
+
+The Hyperscalers’ Bill: $202
+Billion a Quarter, and Cash
+Flow Turns Negative
+Microsoft, Alphabet, Amazon and Meta spent $201.9 billion on property and equipment in
+the third quarter, more than twice as much as a year earlier and more than their operations
+brought in. Two of them say 2027 will cost more. They are paying for it with record bond
+sales, a convertible and new shares, and investors are sorting them by what the spending
+earns. This report adds up the bill.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The four largest US cloud and platform companies bought $201.9 billion of
+OCF $175.5bn
+FCF −$26.4bn
+
+property and equipment in the quarter to September, against $97.3 billion a year earlier, and generated
+$175.5 billion of operating cash flow. On our arithmetic that leaves them $26.4 billion short as a group,
+the first negative quarter in the seven we track, after a surplus of $61.7 billion a year ago. Guidance for
+2026 adds up to roughly $720 to $740 billion, close to double the $376 billion of 2025, and none of the
+four has signalled a cut: Alphabet will raise spending ‘significantly’ and Amazon will ‘spend
+meaningfully more’. The gap is being funded in the bond market. Microsoft sold $25 billion of bonds
+in October, its first US dollar deal since 2017; Meta sold $15 billion and €9 billion in November;
+Amazon added a $13 billion convertible this month. Shareholders now pay for revenue they can see,
+not for spending they are promised: Amazon is up 9.3% this year and Alphabet down 14.1%.
+Capex, four companies,
+Q3
+
+$201.9bn
+
+Free cash flow, Q3
+
+2026 guidance, total
+
+2036 coupon, Meta v Microsoft
+
+−$26.4bn
+
+$720-740bn
+
+6.55% v 5.55%
+
+Q3 2025: +$61.7bn
+
+2025 actual: $376bn
+
+100 bp for the same maturity
+
++108%
+on a year
+
+Microsoft:
+first since 2017
+
+Q3 2025: $97.3bn
+
+Exhibit 1. Microsoft, Alphabet, Amazon and Meta combined: operating cash flow and purchases of property and
+equipment by calendar quarter ($bn)
+OPERATING CASH FLOW (R1) 176
+
+capex above
+OCF for the
+first time
+
+CAPEX (R1) 202
+250
+
+cash covered the build-out in 2025
+
+202
+200
+176
+
+150
+100
+
+capex doubles in a year
+
+Q3 2025:
++$61.7bn
+
+50
+
+Free cash flow, OCF minus capex ($bn)
+
+50
+
+0
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+SEC EDGAR XBRL, QUARTERLY, Q1 2025-Q3 2026
+
+Andra Markets
+
+Sources: company 10-Q and 10-K filings via SEC EDGAR (XBRL), quarters derived from year-to-date figures; Microsoft’s fiscal quarters
+mapped to calendar quarters. Capex is cash purchases of property and equipment, excluding finance leases. Lower panel: Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HYPERSCALERS’ BILL
+
+1 OF 6
+
+1.0 The Spending
+Amazon $77.3bn
+in one quarter
+
+Twice last year, and more to come
+
+The third-quarter filings show each company spending at roughly twice last year’s rate. Amazon’s
+purchases of property and equipment were $77.3 billion, against $35.1 billion a year earlier; Alphabet’s
+$51.4 billion, against $24.0 billion; Microsoft’s $39.4 billion in its fiscal first quarter, against $19.4
+billion, or $45.2 billion once $7.4 billion of finance leases is included; and Meta’s $33.9 billion,
+against $18.8 billion. In nine months the four have spent $496.7 billion in cash, already a third more
+than in the whole of 2025. Microsoft said about three quarters of its spending went to short-lived
+assets, the servers and chips rather than the buildings, which are also the assets that depreciate fastest.
+None of them describes the spending as peaking; the only debate in the calls was how much faster it
+grows.
+
+Alphabet +114%
+Meta +80%
+
+Exhibit 2. Purchases of property and equipment by company, third quarter 2025 and 2026 ($bn)
+Q3 2025
+80.0
+
+Q3 2026
+77.3
+
+every one roughly doubled
+
+60.0
+
+51.4
+39.4
+
+40.0
+20.0
+0.0
+
+Amazon alone
+above all four
+in Q1 2025
+
+35.1
+
+33.9
+
+23.9
+
+19.4
+
+18.8
+
+Alphabet
+
+Microsoft
+
+Amazon
+
+Meta
+
+Sources: Alphabet, Amazon and Meta third-quarter 2026 results; Microsoft fiscal first-quarter 2027 results (quarter to 30 September); 8K exhibits 99.1 via SEC EDGAR. Excludes finance leases.
+
+‘approximately
+$170 billion’
+
+The guidance points higher. Alphabet held its 2026 range at $195 to $205 billion and said capital
+spending will ‘increase significantly in 2027’. Amazon put 2026 cash capex at about $220 billion and
+said it expects ‘to spend meaningfully more in 2027’. Microsoft, which reports on a June year, said
+second-quarter spending would be ‘over $50 billion’ and that for the calendar year ‘spend should be
+approximately $170 billion’, lower than it would have been because third-party capacity arrived late.
+Meta narrowed its range to $135 to $145 billion from $130 to $145 billion and promised to ‘continue
+investing aggressively’, without a 2027 figure. Added together, and allowing for different definitions,
+the four expect to spend about $720 to $740 billion in 2026, against cash purchases of $376 billion in
+2025. In our 2027 outlook we cited Goldman Sachs’s estimate of $1.2 trillion of AI capital spending
+next year (Andra Markets 2026-165); these four companies would be well over half of it.
+
+Meta: no 2027
+number yet
+
+Exhibit A. Spending, guidance and cash flow, company by company
+
+Company
+
+Q3 capex
+
+Year ago 2026 guidance
+
+2027 signal
+
+Microsoft
+
+Free cash flow
+
+$39.4bn
+
+$19.4bn ≈ $170bn (calendar)
+
+FCF positive in FY27
+
++$18.6bn
+
+Alphabet
+
+$51.4bn
+
+$24.0bn $195-205bn
+
+‘increase significantly’
+
+−$9.1bn
+
+Amazon
+
+$77.3bn
+
+$35.1bn ≈ $220bn (cash)
+
+‘meaningfully more’
+
+−$42.4bn TTM
+
+Meta
+
+$33.9bn
+
+$18.8bn $135-145bn
+
+‘invest aggressively’
+
+−$2.1bn
+
+Total
+
+$201.9bn
+
+$97.3bn ≈ $720-740bn
+
+higher
+
+−$26.4bn (OCF − capex)
+
+Sources: company results releases and earnings calls, 21 to 29 October 2026 (transcripts via The Motley Fool and Stock Analysis). Free
+cash flow as each company defines it: Microsoft and Meta for the quarter, Amazon trailing twelve months; Alphabet is operating cash flow
+minus capex (Andra Markets arithmetic). Guidance definitions differ: Microsoft and Meta include finance leases.
+
+1.5 The Revenue
+Google Cloud
++103%
+
+Cloud is paying, at different speeds
+
+The spending is not without returns. Google Cloud’s revenue more than doubled, up 103% to $30.7
+billion, and its operating income rose to $11.1 billion from $3.6 billion, with a backlog of $561 billion.
+Microsoft’s Azure grew 48%, the Microsoft Cloud brought in $63.9 billion, up 30%, and commercial
+remaining performance obligations rose 73% to $677 billion. Amazon Web Services grew 39% to
+$46.0 billion, with operating income of $17.8 billion against $11.4 billion, and Andy Jassy said the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HYPERSCALERS’ BILL
+
+2 OF 6
+
+backlog $561bn
+RPO $677bn
+
+business can grow more than 40% in 2027 and 2028. Meta has no cloud to rent; its case rests on
+advertising, where revenue rose 26% to $64.6 billion. The cloud businesses are booking demand faster
+than they can build, which is why the capacity arriving late at Microsoft lowered its spending rather
+than its ambitions.
+Exhibit B. The cloud businesses in the third quarter of 2026
+
+Business
+
+Revenue
+
+Growth
+
+Operating income
+
+Year ago
+
+Backlog
+
+Google Cloud
+
+$30.7bn
+
++103%
+
+$11.1bn
+
+$3.6bn
+
+$561bn
+
+Amazon Web Services
+
+$46.0bn
+
++39%
+
+$17.8bn
+
+$11.4bn
+
+n/a
+
+Microsoft Cloud (Azure +48%)
+
+$63.9bn
+
++30%
+
+n/a
+
+n/a
+
+$677bn RPO
+
+Meta (advertising-led)
+
+$64.6bn
+
++26%
+
+$13.0bn*
+
+n/a
+
+n/a
+
+Sources: company results, 21 to 29 October 2026. Microsoft Cloud is a revenue measure across segments; its backlog is commercial
+remaining performance obligations, up 73%. *Meta’s group operating income after a $9.89 billion legal charge.
+
+2.0 The Cash
+Amazon TTM
+−$42.4bn
+
+Capex passes operating cash flow
+
+Exhibit 1 shows the turn. Through 2025 the four together generated between $114 and $179 billion of
+operating cash a quarter and spent less than that, leaving surpluses of $40 to $62 billion. In 2026 the
+surplus shrank to $20.9 billion in the first quarter and $6.8 billion in the second, and in the third it
+became a deficit of $26.4 billion. Amazon’s free cash flow over twelve months was negative $42.4
+billion, Alphabet’s quarter negative about $9.1 billion on our arithmetic and Meta’s negative $2.1
+billion by its own definition. Only Microsoft remains clearly positive, at $18.6 billion, and the
+company said it expects to ‘remain free cash flow positive in FY ’27’. Cash piles remain large, $265.1
+billion at Alphabet and $82.5 billion at Meta, but the build-out is no longer paid for out of the year’s
+profits; it is paid for from the balance sheet and the capital markets.
+
+2.5 The Depreciation
+capex 4.2x
+depreciation
+
+Microsoft:
+still +$18.6bn
+
+The bill that arrives later
+
+The income statement has barely started to feel it. Depreciation and amortisation at the four rose to
+$48.2 billion in the third quarter from $35.5 billion a year earlier, an increase of 36%, while capital
+spending rose 108%. Alphabet’s depreciation rose 49% to $8.4 billion, Microsoft’s depreciation,
+amortisation and other 44% to $11.7 billion, Meta’s 44% to $7.2 billion and Amazon’s 25% to $20.9
+billion. Spending is now 4.2 times the depreciation charge, against 2.7 times a year ago. Because
+servers and chips are written off over about five or six years, most of this year’s $700 billion will reach
+earnings in 2027 and 2028, at a pace that depends on useful lives the companies themselves choose
+(Andra Markets 2026-51). Margins look good today partly because the costs are still on the balance
+sheet.
+
+Alphabet
++49%
+
+Exhibit 3. Depreciation and amortisation by company, third quarter 2025 and 2026 ($bn)
+Q3 2025
+
+Q3 2026
+
+25.0
+20.0
+
+a third more, not twice
+11.7
+8.4
+
+8.1
+
+7.2
+
+5.6
+
+5.0
+
+5.0
+0.0
+
++36% v
+capex +108%
+
+16.8
+
+15.0
+10.0
+
+20.9
+
+Microsoft
+
+Alphabet
+
+Amazon
+
+Meta
+
+Sources: company results and cash-flow statements, third quarter 2026, via SEC EDGAR. Microsoft: depreciation, amortisation and
+other; Alphabet: depreciation of property and equipment; Amazon and Meta: depreciation and amortisation.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HYPERSCALERS’ BILL
+
+3 OF 6
+
+3.0 The Funding
+$115bn
+of orders
+
+Bonds, a convertible and new shares
+
+The gap is being filled in the bond market, and the market is pricing the four very differently.
+Microsoft priced $25 billion of notes on 29 October, its first US dollar sale since a $17 billion deal in
+January 2017, with about $115 billion of orders according to Bloomberg; its ten-year note pays 5.55%,
+65 basis points over Treasuries, and its 40-year 6.35%. A week later Meta closed $15 billion of notes
+whose ten-year pays 6.55% and whose 2056 bond pays 7.50%, followed by €9 billion in five tranches.
+A full point more for the same ten-year maturity is the price of a company with negative free cash flow
+and no rental business, rated Aa3 by Moody’s and AA− with a negative outlook by S&P, against
+Microsoft’s Aaa and AAA. The spread between two of the strongest credits in America now measures
+confidence in AI returns, a cousin of the strain we found lower down the credit scale (Andra Markets
+2026-159).
+
+2036: Meta
+6.55%
+Microsoft 5.55%
+
+Exhibit C. The hyperscalers’ main financings in the second half of 2026
+
+Issuer
+
+Date
+
+Instrument
+
+Size Coupons
+
+Alphabet
+
+Q3
+
+senior notes (net proceeds)
+
+$28.7bn n/a
+
+Alphabet
+
+Q3
+
+Class A and C shares sold at market
+
+$12.4bn $27.6bn left in programme
+
+Amazon
+
+14 Sep
+
+sterling notes, 2029 to 2045
+
+£4.25bn 5.200% to 6.650%
+
+Microsoft
+
+29 Oct (closed 4 Nov)
+
+senior notes, ten tranches
+
+$25bn 2036: 5.55%; 2066: 6.35%
+
+Alphabet
+
+2 Nov (closed 5 Nov)
+
+euro notes
+
+€6bn n/a
+
+Meta
+
+closed 5 Nov
+
+senior notes, 2031 to 2056
+
+$15bn 2036: 6.55%; 2056: 7.50%
+
+Meta
+
+closed 12 Nov
+
+euro notes, 2031 to 2065
+
+€9bn 4.30% to 6.40%
+
+Alphabet
+
+closed 24 Nov
+
+Canadian dollar notes, 2029 to 2066
+
+C$6bn 4.10% to 6.00%
+
+Amazon
+
+1 Dec
+
+convertible notes due 2030
+
+$13bn 0.75%; 30% premium
+
+Sources: 8-K filings and exhibits via SEC EDGAR (Alphabet 10-Q for the third quarter; Amazon 8-Ks of 14 September and 1 December;
+Meta 8-Ks of November); Microsoft announcement of 29 October; Bloomberg via BGOV for orders. Amazon’s convertible has an option
+for $2bn more.
+
+Amazon:
+$115.1bn
+of debt in 9
+months
+
+The volumes are large even by the standards of this market. Amazon raised $115.1 billion of long-term
+debt in the first nine months of the year, Alphabet $85.2 billion and Meta $24.9 billion before its
+November deals, and the second half added Microsoft. The instruments are widening too. Alphabet
+sold $12.4 billion of its own shares through an at-the-market programme in the third quarter and has
+mandatory convertible preferred stock outstanding, and Amazon’s $13 billion convertible of 1
+December pays 0.75% with a conversion premium of about 30% over its $262.48 share price.
+Microsoft said it will ‘access additional sources of funding when we believe it is attractive’. When the
+richest companies in the world start selling equity-linked paper, the build-out has outgrown their cash
+flow, which is the question we asked of 2027 in October (Andra Markets 2026-50).
+
+4.0 What the Market Rewards
+Alphabet
+−12.6% in a day
+
+Visible revenue, not promised capacity
+
+Share prices have sorted the four. On the first session after results Alphabet fell 12.6%, despite the
+doubling of its cloud revenue, in results that carried an $8.2 billion loss on its SpaceX stake and the
+promise of much higher spending; Meta fell 7.0% on results with a legal charge and no 2027 figure;
+Amazon fell 1.4% and Microsoft 0.2%. Since then the paths have split further. Microsoft reached a
+2026 high of $555.80 on 4 November, the day its bonds settled, and has since lost 20.9% in the AI selloff of November (Andra Markets 2026-135); Alphabet is 33.2% below its May high. For the year to 11
+December Amazon is up 9.3% and Meta 4.1%, against 3.2% for the S&P 500, while Microsoft is down
+9.0% and Alphabet 14.1%. The two that are up are the two whose spending is easiest to tie to revenue
+this year: AWS growing 39%, and advertising up 26%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+‘when we believe
+it is attractive’
+
+THE HYPERSCALERS’ BILL
+
+4 OF 6
+
+Microsoft −20.9%
+from 4 Nov high
+
+Exhibit 4. The four in 2026: share prices against the S&P 500 (31 December 2025 = 100)
+AMZN (R1) 109
+
+META (R1) 104
+
+S&P 500 (R1) 103
+
+MSFT (R1) 91
+
+GOOGL (R1) 86
+
+results week:
+21-29 Oct
+
+140
+
+a spring slump, a summer rally
+
+120
+109
+104
+103
+
+100
+
+91
+86
+
+80
+
+Average of the four minus S&P 500 (points)
+
+the four lag
+the index
+
+0
+
+−10
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026. Lower panel: equal-weighted average of the four minus the
+S&P 500, Andra Markets arithmetic.
+
+Exhibit 5. First session after third-quarter results, and change since, to 11 December (%)
+
+only Amazon
+is higher
+
+−12.6%
+
+Alphabet, results day
+
+−7.0%
+
+Meta, results day
+
+−1.4%
+
+Amazon, results day
+
+−0.2%
+
+Microsoft, results day
+Alphabet, since
+
+−17.2%
+
+Microsoft, since
+
+−17.2%
+−1.5%
+
+Meta, since
+Amazon, since
+
+the market’s verdict
+
+−20.0%
+
+−15.0%
+
++3.5%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
+Source: Yahoo Finance closes. Results: Meta 21 October; Alphabet and Microsoft 28 October; Amazon 29 October, all after the close.
+‘Since’ runs from the close before results. Andra Markets arithmetic.
+
+4.5 What to Watch
+Alphabet Q4
+implied $63-73bn
+
+Fed: 4.00-4.25%
+next: 27 Jan
+
+A bigger fourth quarter, and the price of money
+
+The fourth quarter will be larger again. Alphabet has spent $131.9 billion in nine months, so its $195 to
+$205 billion range implies $63 to $73 billion in the last three months, against $51.4 billion in the third;
+Microsoft has guided to more than $50 billion including leases, against $45.2 billion. Meta has not yet
+given a figure for 2027, and its first one will be among the most closely read numbers of the season.
+Before those results, Oracle reports on 14 December with its own build-out, a $664 billion backlog and
+negative free cash flow under scrutiny (Andra Markets 2026-169), and Micron guides on 17 December
+on the memory prices that make every server dearer (Andra Markets 2026-170). Both are readthroughs to what the hyperscalers will pay in 2027.
+The other input is the cost of money. The Fed raised its range to 4.00-4.25% on 9 December and its
+median official sees two more increases next year (Andra Markets 2026-154), so every new bond the
+four sell is likely to cost more than the last; Meta already pays 7.50% for thirty years. Higher yields
+also raise the hurdle for the projects themselves: a data centre financed at 6.55% must earn more than
+one financed at the 5.55% Microsoft pays, so the bond market may be the first to ration the build-out.
+The third is the supply side. In November SemiAnalysis cut its estimate of 2028 AI accelerator
+spending by 28%, even as Nvidia raised its outlook (Andra Markets 2026-126). If the buyers keep
+raising budgets while the forecasters trim theirs, one of them is wrong, and the fourth-quarter results
+early in the new year should show which.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HYPERSCALERS’ BILL
+
+5 OF 6
+
+Oracle reports
+14 December
+
+SemiAnalysis:
+2028 −28%
+
+5.0 Our Reading
+favour AMZN,
+MSFT over
+GOOGL, META
+
+The bill is real; so is the revenue, for two of them
+
+The hyperscalers have crossed a line this autumn: as a group they now spend more on building than
+their businesses generate, and the two largest spenders say next year will cost more. We do not read
+that as a crisis. Alphabet and Meta alone hold about $348 billion of cash and securities, the four,
+borrow at investment-grade rates and they own cloud backlogs that run to hundreds of billions. But it
+changes what investors should pay for. Spending is now a cost to be justified quarter by quarter, and
+the market has already started to price it that way, rewarding Amazon’s visible AWS growth and
+punishing Alphabet’s step-up. We favour the companies whose spending converts into reported
+revenue soonest, Amazon and Microsoft, over Alphabet and Meta, and we would watch two numbers:
+fourth-quarter capex against guidance, and the spread on Meta’s 2036 bonds over Microsoft’s. If that
+gap widens past a point, the market is saying the build-out has gone further than the returns.
+
+reading: the build-out now outruns the cash. pay for revenue you can
+see: Amazon and Microsoft over Alphabet and Meta, and watch the
+Meta-Microsoft bond gap
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 results releases (8-K exhibits 99.1) of Alphabet (28 October), Microsoft (fiscal
+first quarter 2027, 28 October), Amazon (29 October) and Meta (21 October), their 10-Q filings and XBRL data via SEC EDGAR, the
+earnings-call transcripts published by The Motley Fool and Stock Analysis and Yahoo Finance call highlights, Amazon’s 8-K filings of
+14 September and 1 December, Meta’s and Alphabet’s note filings of November, Microsoft’s debt announcement of 29 October and
+Bloomberg reporting via BGOV. Share prices are Yahoo Finance daily closes. Quarterly cash flows are derived from year-to-date
+filings; Microsoft’s fiscal quarters are mapped to calendar quarters. Capex in the exhibits is cash purchases of property and equipment
+and excludes finance leases, so it differs from the companies’ own capex definitions; the guidance total mixes those definitions and is
+approximate. Calculations marked Andra Markets arithmetic use rounded figures. Data as of 11 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Alphabet, Microsoft, Amazon and Meta (8-K, 10-Q and 10-K filings via SEC EDGAR); The Motley Fool; Stock
+Analysis; Yahoo Finance; Bloomberg via BGOV; Microsoft News; Andra Markets 2026-50, 2026-51, 2026-126, 2026-135, 2026-154,
+2026-159, 2026-165, 2026-169 and 2026-170.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HYPERSCALERS’ BILL
+
+6 OF 6
+
+watch: Q4 capex,
+Meta spreads

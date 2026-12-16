@@ -1,0 +1,637 @@
+Andra Markets · Global Markets Research
+Markets · Weekly Review & Outlook
+
+Thematic Research
+Report No. 2026-205 · Sunday, 11 October 2026
+
+Weekly Review · Week 41
+
+A Record for Stocks and the
+Highest Yields Since 2002, and
+What We Expect From Inflation
+and the Banks
+The S&P 500 rose 1.2% for the week to 7,811.54 and set its first record close since August
+on Tuesday, even as the ten-year Treasury yield touched 5.36% on Wednesday, its highest
+since 2002, and a weak ten-year auction cleared at the highest yield since 2000. A
+Thursday scare over OpenAI’s revenue cost chips 4.3% for the week. This report explains
+the week, what bonds and commodities are saying, and what we expect from September
+inflation and the big banks’ third-quarter results.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The market broadened. The S&P 500 gained 1.15% to 7,811.54 and the equal10y 5.36%
+intraday Wed
+
+weighted index 1.6%, led by utilities, consumer staples and energy, while the semiconductor index lost
+4.3% and the Nasdaq rose only 0.6%. Tuesday brought a record close of 7,818.93, the first since midAugust. The bond market tested that optimism: on Wednesday the ten-year yield reached 5.36% and
+the thirty-year 5.73% intraday, the highest since 2002, the ten-year auction cleared at 5.300%, and the
+minutes showed most officials see another increase as likely by year end. Yields ended the week a little
+lower, the ten-year at 5.24%. Friday added a 10–13% fall in the three big carriers on SpaceX’s
+spectrum purchase and a weak consumer survey. For the week ahead our base case is a market that
+holds near its record if core inflation is tame on Wednesday and the banks confirm the earnings season.
+A record built on defensives and yields that will not fall is a record to respect, not to chase.
+S&P 500, Fri
+
+10-year Treasury
+
+10-year auction
+
+Brent crude
+
+7,811.54
+
+5.24%
+
+5.300%
+
+$104.72
+
++0.6%; +1.2% week;
+record 7,818.93 Tue
+
+−4bp week; 5.36%
+intraday Wed
+
+$39bn; highest yield since
+2000
+
++2.4% week; Isaias shut
+Gulf output
+
+record Tue:
+7,818.93
+
+chips −4.3%
+for the week
+
+Exhibit 1. Friday 9 October: index and stock moves (%)
+Palantir
+Oracle
+Amazon
+Microsoft
+Tesla
+Health care (XLV)
+Dow
+Nasdaq
+S&P 500
+Delta Air Lines
+Semiconductor index
+Nvidia
+PepsiCo
+Verizon
+AT&T
+T-Mobile US
+
++5.17%
++4.21%
++3.29%
++2.38%
++2.05%
++1.58%
++0.83%
++0.64%
++0.59%
++0.04%
+
+software up,
+carriers hit
+
+−0.41%
+−0.52%
+−1.85%
+−10.14%
+−10.82%
+−13.27%
+
+−15.00%
+
+−10.00%
+
+−5.00%
+
+0.00%
+
++5.00%
+
+Sources: Yahoo Finance daily closes; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A RECORD AND THE LONG END
+
+1 OF 5
+
+1.0 What Happened on Friday
+the day
+
+A steady close to a noisy week
+
+Stocks recovered Thursday’s loss. The S&P 500 gained 0.59% to 7,811.54, the Dow 0.83% and the
+Nasdaq 0.64%, and the VIX fell to 14.84. Software led the rebound from Thursday’s sell-off: Palantir
+rose 5.2%, Oracle 4.2%, Amazon 3.3% and Microsoft 2.4%. The day’s large losers were the telephone
+companies. After SpaceX agreed to buy 800 MHz spectrum from Grain for about $8 billion, a move
+investors read as a step toward a satellite carrier, T-Mobile US fell 13.3%, AT&T 10.8% and Verizon
+10.1%. Delta Air Lines opened the earnings season with adjusted earnings of $1.72 a share and cut its
+full-year range to $5.10–5.60 from $6.50–7.50 on about $6 billion of extra fuel costs; the shares ended
+flat, a sign the cut was expected. The University of Michigan’s preliminary sentiment index fell to 46.3
+against 47.8 expected, with one-year inflation expectations at 4.7%. Ten-year yields rose 2 basis points
+to 5.24%.
+Exhibit 2. The S&P 500 day by day, 5 to 9 October (% change)
+0.80%
+
++0.66%
+
+a record Tue,
+a wobble Thu
+
++0.59%
+
++0.58%
+
+0.60%
+0.40%
+0.20%
+0.00%
+−0.20%
+
+−0.22%
+
+−0.40%
+−0.47%
+
+−0.60%
+
+Mon 5
+
+Tue 6
+
+Wed 7
+
+Thu 8
+
+Fri 9
+
+Sources: Yahoo Finance daily closes; Andra Markets arithmetic.
+
+2.0 The Week in Context
+
+$50bn,
+not $70bn
+
+Deals, a record and an AI scare
+
+The week opened with deals: Schneider Electric agreed to buy PTC for $205 a share, about $22.6
+billion, and the stock jumped 33.5%, while C.H. Robinson’s bid for RXO lifted the target 22.5% and
+cost the buyer 10.8%. The Nasdaq closed at a record on Monday and the S&P 500 on Tuesday, when
+Constellation Energy rose 12.2% on a power agreement with Google. Wednesday turned on rates. The
+$39 billion ten-year auction cleared at 5.300%, the highest since late 2000, banks fell, and the minutes
+of the September meeting said most officials thought another increase would likely be appropriate by
+year end, with risks to inflation tilted higher (Andra Markets 2026-30). On Thursday the Financial
+Times reported OpenAI’s annualised revenue at about $50 billion rather than the $70 billion reported a
+week earlier (2026-41); Oracle fell 5.5%, CoreWeave 7.8% and the semiconductor index 3.4%, and
+Governor Christopher Waller said he anticipates additional hikes. PepsiCo cut its earnings growth
+outlook the same morning.
+
++1.2%
+
+Exhibit 3. Weekly change, 5 to 9 October (%)
+Utilities (XLU)
+Staples (XLP)
+Energy (XLE)
+Health care (XLV)
+Financials (XLF)
+S&P 500 equal weight
+S&P 500
+Nikkei 225
+Dow
+FTSE 100
+Nasdaq
+Technology (XLK)
+Russell 2000
+Euro Stoxx 50
+Regional banks (KRE)
+Semiconductor index
+
++3.97%
++3.60%
++3.60%
+
+defensives up,
+chips down
+
++2.79%
++2.32%
++1.57%
++1.15%
++1.06%
++0.93%
++0.86%
++0.64%
+−0.52%
+−0.91%
+−1.04%
+−2.50%
+−4.30%
+
+−4.00%
+
+−2.00%
+
+0.00%
+
++2.00%
+
++4.00%
+
+Sources: Yahoo Finance daily closes (local currency); Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A RECORD AND THE LONG END
+
+2 OF 5
+
+3.0 What the Cross-Asset Moves Tell Us
+money
+into bonds
+
+Highs tested, then a pause
+
+Treasuries ended slightly firmer after a volatile week. The ten-year yield closed at 5.31% on Monday
+and the thirty-year at 5.67% on Wednesday, the highest closes of the move, before both slipped to
+finish 4 and 3 basis points lower at 5.24% and 5.60%. The two-year fell 3 basis points to 4.80% while
+the three-month bill rose 6, so the market is still paying the Fed to wait. Investors added a record $19.8
+billion to US bond funds in the week to Wednesday, according to LSEG Lipper data, and withdrew
+$5.1 billion from stock funds: high yields are now drawing money in. Oil was the other story. Brent
+rose 2.4% to $104.72 as Hurricane Isaias, the first of the season, shut 62.9% of Gulf of Mexico output,
+about 1.28 million barrels a day, and natural gas gained 6.1%. Gold recovered 1.3% to $4,216.30 and
+copper 2.3%. The dollar index rose 0.3% to 102.21 and the euro eased to about $1.121. Bitcoin fell
+2.3% to about $82,500 and ether 6.8%, in step with the AI and chip sell-off.
+Exhibit 4. Treasury yields: change over the week (basis points)
+
+6bp
+
+62.9% of Gulf
+output shut
+
+bills up,
+bonds a touch
+lower
+
++6bp
+
+4bp
+2bp
+0bp
+−1bp
+
+−2bp
+−3bp
+
+−4bp
+
+3-month
+
+−3bp
+
+2-year
+
+−4bp
+
+−4bp
+
+5-year
+
+10-year
+
+30-year
+
+10-year real
+
+Sources: FRED (DGS3MO, DGS2, DGS5, DGS10, DGS30, DFII10), 2 to 9 October 2026; Andra Markets arithmetic.
+
+the storm
+lifted energy
+
+Exhibit 5. Cross-asset moves over the week (%)
++6.10%
+
+Natural gas
++2.42%
+
+Brent crude
+
++2.32%
+
+Copper
+
++1.30%
+
+Gold
+
++1.16%
+
+Silver
+
++0.81%
+
+WTI crude
+
++0.27%
+
+Dollar index
+−0.09%
+
+Yen against the dollar
+
+−0.33%
+
+Euro against the dollar
+−2.31%
+
+Bitcoin
+Ether
+
+−6.84%
+
+−8.00%
+
+−6.00%
+
+−4.00%
+
+−2.00%
+
+0.00%
+
++2.00%
+
++4.00%
+
++6.00%
+
++8.00%
+
+Sources: Yahoo Finance (front-month futures for oil, gas and metals, ICE dollar index, spot currencies, bitcoin and ether in dollars), 2 to
+9 October 2026; Andra Markets arithmetic.
+
+4.0 The Week Ahead
+
+Inflation and the banks
+
+Monday is Columbus Day: stocks trade but the bond market is closed. The third-quarter season starts
+in earnest on Tuesday, when JPMorgan Chase, Goldman Sachs, Citigroup and Wells Fargo report
+before the open (our preview: Andra Markets 2026-33), along with Johnson & Johnson and
+UnitedHealth; Bank of America and Morgan Stanley follow on Wednesday. Analysts expect S&P 500
+earnings to rise more than 30% from a year earlier, according to LSEG, and bank shares arrive after a
+7.5% fall in a month. Wednesday’s September consumer price index is the week’s main event:
+economists expect a 0.6% monthly rise in headline prices, driven by energy, and 0.2% in core prices,
+which would lift annual inflation to about 3.7% and core to 2.5%. Thursday brings producer prices,
+retail sales and TSMC’s results, and Fed Chair Kevin Warsh speaks at the IMF and World Bank
+meetings.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A RECORD AND THE LONG END
+
+3 OF 5
+
+Wed 8:30
+
+Exhibit 6. September CPI: previous reading against consensus (%)
+
+energy lifts
+the headline,
+core steady
+
+August
+
+September consensus
+
+4.0%
+
+3.7%
+3.4%
+
+3.0%
+2.4%
+
+2.5%
+
+2.0%
+
+1.0%
+0.4%
+
+0.0%
+
+0.6%
+0.3%
+
+CPI, month
+
+0.2%
+
+CPI, year
+
+Core CPI, month
+
+Core CPI, year
+
+Sources: US Bureau of Labor Statistics (previous readings); Reuters poll and Dow Jones as reported by CNBC and CMC Markets
+(consensus), as of 9 October 2026.
+
+Exhibit A. Calendar, 12–16 October
+
+Day
+
+Data and events
+
+Earnings
+
+Mon 12
+
+Columbus Day: bond market closed,
+stocks open
+
+—
+
+Tue 13
+
+German CPI (final)
+
+JPMorgan, Goldman Sachs, Citigroup, Wells Fargo, J&J,
+UnitedHealth
+
+Wed 14
+
+US CPI (Sep), 8:30 a.m.
+
+ASML, Bank of America, Morgan Stanley, BlackRock
+
+Thu 15
+
+PPI (Sep); retail sales (Sep); Warsh at IMF
+meetings
+
+TSMC, Charles Schwab, PNC, US Bancorp
+
+Fri 16
+
+euro-area CPI (final)
+
+Truist, Regions, Travelers
+
+27–28
+Oct
+
+next FOMC decision
+
+—
+
+Sources: US Bureau of Labor Statistics; Federal Reserve; CMC Markets; Reuters; company announcements.
+
+5.0 What We Expect
+our view
+
+Base case and alternatives
+
+Our base case is a market that holds near its record. A 0.6% headline reading is mostly oil and is
+already expected; what matters is core, and a 0.2% rise would keep the Fed on its path of one more
+increase by December rather than in October. The banks should report strong trading and investmentbanking revenue, and after a 7.5% fall in a month their shares have room to recover if net interest
+income holds up. The risk is a core surprise. With the ten-year near 5.25% and the thirty-year near
+5.6%, a 0.4% core reading would revive October hike bets and push long yields back to last week’s
+highs, and the expensive AI names that fell on Thursday would feel it first. Oil above $100 keeps
+headline inflation high whatever core does. We expect the rotation toward defensives, energy and value
+to continue, and chips to stay volatile until TSMC reports.
+Exhibit B. Andra Markets scenarios for the week
+
+Scenario
+
+What would drive it
+
+What it would look like
+
+Record holds (base
+case)
+
+core CPI 0.2%; solid bank results; TSMC
+guides firmly
+
+S&P 500 7,750–7,900; 10-year 5.15–5.30%;
+banks rebound
+
+Inflation scare
+
+core CPI 0.4% or more; strong retail sales;
+oil higher
+
+10-year above 5.36%; S&P back toward 7,650;
+chips weakest
+
+Relief rally
+
+core CPI 0.1%; benign PPI; Gulf output
+restored
+
+10-year below 5.15%; small companies and
+chips lead
+
+Andra Markets scenarios and levels are illustrative and not forecasts; no probabilities assigned. Not a recommendation on any security.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A RECORD AND THE LONG END
+
+4 OF 5
+
+Exhibit C. Signposts to watch
+
+Signal
+
+Constructive
+
+Concerning
+
+Core CPI, month
+
+0.2% or less
+
+0.4% or more
+
+10-year Treasury
+
+below 5.15%
+
+above Wednesday’s 5.36%
+
+30-year Treasury
+
+below 5.55%
+
+above 5.73%
+
+Bank net interest income
+
+in line or better
+
+guided lower
+
+Brent crude
+
+below $100
+
+above $108
+
+Semiconductor index
+
+TSMC lifts it back
+
+new low for the month
+
+Andra Markets selection.
+
+6.0 Our Reading
+
+A broader market under a high ceiling
+
+This was a healthier week than the one before. The record came with the equal-weighted index
+outperforming, money moving into utilities, staples and energy, and the AI leaders giving ground after
+a reminder that their customers’ revenue is not yet what the headlines said. But the bond market is the
+ceiling. Investors are pouring money into bonds at these yields, the Fed’s minutes lean toward another
+increase, consumers expect 4.7% inflation over the next year and oil is above $100. A tame core
+reading on Wednesday would let the record stand and the earnings season carry it; a hot one would test
+it within days. We would keep owning breadth and be patient with chips. This is analysis, not
+investment advice.
+
+reading: a broader record under a hard ceiling; core CPI at 0.2% keeps
+it, 0.4% breaks it, and the banks decide how far it runs
+Methodology and Source Notes
+Method. This review uses closing prices from Yahoo Finance (indices, stocks, sector funds, front-month futures, currencies and
+crypto) and Treasury yields from FRED, with weekly changes measured from Friday 2 October to Friday 9 October 2026. Economic
+data are as published by the US Census Bureau (trade), the Labor Department (jobless claims) and the University of Michigan; Fed
+views are from the minutes of the 15–16 September meeting. Company figures are from Delta Air Lines’ and PepsiCo’s releases.
+Market commentary, intraday yields, auction results, deal terms, fund flows and Gulf production data are as reported by the Associated
+Press, Reuters, Sharecast, the Financial Times, The Wall Street Journal and LSEG Lipper, and were not independently verified.
+Consensus forecasts are from the Reuters and Dow Jones polls and CMC Markets as of 9 October. Scenarios and levels are
+illustrative. Data as of 11 October 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. Yahoo Finance; FRED; Federal Reserve; US Bureau of Labor Statistics; US Census Bureau; University of
+Michigan; Delta Air Lines; PepsiCo; Associated Press; Reuters; Sharecast; Financial Times; LSEG Lipper; CMC Markets; Andra
+Markets 2026-30, 2026-33 and 2026-41.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A RECORD AND THE LONG END
+
+5 OF 5
+
+the verdict

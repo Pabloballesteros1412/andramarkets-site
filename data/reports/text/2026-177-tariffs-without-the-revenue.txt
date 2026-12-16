@@ -1,0 +1,688 @@
+Andra Markets · Global Markets Research
+Macro · United States
+
+Thematic Research
+Report No. 2026-177 · Friday, 11 December 2026
+
+Analysis · Tariffs and the Federal Budget
+
+Tariffs Without the Revenue:
+Customs Receipts Fall 37% as
+the Deficit Widens
+The Treasury’s November statement shows net customs receipts of $39.1 billion in the first
+two months of fiscal 2027, down 37% from a year earlier, and a deficit of $586.6 billion, up
+$129 billion. The Supreme Court’s February ruling cost the government its biggest tariffs
+and about $145 billion in refunds, and the duties that replaced them collect at little more
+than half the old rate. Washington is now building a third tariff wall. This report reads the
+budget, the regime in force, the proposals and what consumers are paying.
+Global Markets Research · Economics Desk
+
+FYTD customs
+−37%
+
+Prepared by Andra Markets
+
+Coverage summary. The tariff regime of 2026 raises less money than the one it replaced and costs
+more to run. Customs duties net of refunds brought in $39.1 billion in October and November, against
+$62.1 billion a year earlier, the Monthly Treasury Statement published on 10 December shows, while
+net interest rose 17.6% to $210.2 billion and defence spending 24%. The fiscal-year deficit to date is
+$586.6 billion and the twelve-month total $2.12 trillion. Gross collections have stabilised near $25.5
+billion a month, a quarter below their October 2025 peak, because the Section 301 and 232 duties that
+replaced the struck-down IEEPA tariffs cover less trade at lower rates; duties collected equal about 7%
+of imports, down from 12.7%. The next round is already drafted: on 25 November the Trade
+Representative proposed rates of up to 35% on fourteen economies. Tariffs remain a large policy and a
+shrinking source of revenue, and neither the budget nor consumer prices now depends on them as
+much as the debate suggests.
+Net customs, FY27 to date
+
+Deficit, FY27 to date
+
+Duties collected / imports
+
+Net interest, FY27 to
+
+$39.1bn
+
+$586.6bn
+
+7.0%
+
+date
+
+−37% vs $62.1bn a year
+earlier
+
++$129.0bn; Oct-Nov
+
+October; peak 12.7% in
+Oct 2025
+
+interest 5x
+customs
+
+collected rate
+12.7% → 7.0%
+
+$210.2bn
++17.6% on the year
+
+Exhibit 1. US customs duties per month, gross and net of refunds, January 2024 to November 2026 ($bn)
+GROSS CUSTOMS (R1) 26
+
+gross: $7bn a
+month in 2024
+
+NET OF REFUNDS (R1) 20
+
+Oct 2025: $33.1bn
+
+26
+20
+20
+
+0
+
+20 Feb: IEEPA struck down
+
+−20
+0
+
+Refunds paid ($bn)
+
+June: $49bn
+of refunds
+
+−20
+−40
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+US TREASURY MTS, MONTHLY, JAN2024-NOV2026
+
+Andra Markets
+
+Source: US Treasury, Monthly Treasury Statement, Table 4 (customs duties: gross receipts, refunds, net receipts), via the Fiscal Data API.
+Lower panel: refunds paid, shown as negative.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TARIFFS WITHOUT THE REVENUE
+
+1 OF 6
+
+1.0 The November Statement
+Oct −$404.1bn
+Nov −$182.6bn
+
+Two months into fiscal 2027
+
+The Treasury reported a November deficit of $182.6 billion on 10 December, against $173.3 billion a
+year earlier, after October’s $404.1 billion. Two months into the fiscal year the gap is $586.6 billion,
+$129.0 billion more than at the same point of 2026, on receipts that fell 1.9% to $726.0 billion while
+spending rose. Part of October’s jump is a calendar effect, since payments due on 1 November fell into
+October this year, but the shape of the change is not. Individual income taxes were flat at $366.0
+billion and payroll taxes rose 3.9%; corporate taxes fell $5.5 billion and customs duties fell $23.0
+billion, the largest drop of any revenue line. On the other side, defence outlays rose $40.2 billion and
+net interest $31.5 billion. The fiscal year that ended in September closed with a deficit of $1.99 trillion;
+the twelve months to November add up to $2.12 trillion, the Committee for a Responsible Federal
+Budget’s ‘$2.1 trillion’.
+
+receipts
+−1.9%
+
+calendar shift
+in October
+
+Exhibit 2. What changed the deficit: fiscal 2027 to date against the same months of fiscal 2026 ($bn)
++129.0
+
+Deficit
++40.2
+
+Defence outlays
+
++31.5
+
+Net interest
++10.0
+
+Payroll taxes
+
++2.1
+
+Individual income taxes
+
+customs: the
+biggest drop
+
+−5.5
+
+Corporate taxes
+Total receipts
+Customs duties
+
+−14.4
+−23.0
+
+−25.0
+
+0.0
+
++25.0
+
++50.0
+
++75.0
+
++100.0
+
++125.0
+
++150.0
+
+Source: US Treasury, Monthly Treasury Statement for November 2026 (Tables 4 and 9), October-November of each fiscal year. Positive
+receipts lines narrow the deficit; positive outlays lines widen it. Andra Markets arithmetic.
+
+1.5 Where the Customs Money Went
+
+CBP: $128.7bn
+accepted by 31 Jul
+
+Exhibit 1 tells the story of the year in two lines. Gross duties peaked at $33.1 billion in October 2025,
+five times the 2024 average, when the IEEPA ‘reciprocal’ and fentanyl tariffs were at full strength. On
+20 February the Supreme Court ruled 6-3 in Learning Resources v. Trump that the emergency statute
+does not authorise tariffs, and on 4 March the Court of International Trade ordered the duties refunded.
+Customs and Border Protection had accepted about $128.7 billion of refund claims for processing by
+31 July. The money went out in a wave: refunds of $22.0 billion in May, $49.2 billion in June and
+$33.4 billion in July turned net customs receipts negative for three months, and the fiscal year to
+September paid out $144.6 billion in all, leaving net receipts of $173.2 billion against $194.9 billion in
+fiscal 2025. Refunds have since fallen to about $6 billion a month, but gross collections have not
+recovered: $25.6 billion in November, against $31.7 billion a year earlier.
+
+2.0 The Regime in Force
+Section 122:
+24 Feb-24 Jul
+
+Refunds of $145 billion, and a lower run rate
+
+net −$25.6bn
+in June
+
+From emergency powers to trade law
+
+What collects the $25 billion is a set of tariffs built on older statutes. Within days of the ruling the
+president imposed a global duty under Section 122 of the Trade Act of 1974, which took effect at 10%
+on 24 February (he said he would raise it to the legal maximum of 15%) and lapsed by law after 150
+days, on 24 July. It was replaced the same day by Section 301 ‘forced labour’ duties on sixty
+economies at 10% or 12.5%, netted against existing tariffs for the European Union and Taiwan at 10%
+and Japan, Korea and Switzerland at 12.5%, with goods covered by Section 232 excluded and goods
+that qualify under the USMCA exempt. The Section 232 national-security tariffs carry the rest: steel,
+aluminium and copper, overhauled on 6 April; cars and parts, at 15% for Japan and the EU; and
+pharmaceuticals, from 31 July for named companies and 29 September for the others. China pays the
+most, 20% under Section 301, a level the truce that now runs to 10 January keeps in place (Andra
+Markets 2026-166).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SCOTUS 6-3,
+20 Feb
+
+TARIFFS WITHOUT THE REVENUE
+
+2 OF 6
+
+10% or 12.5%
+on 60 economies
+
+Exhibit A. The US tariff regime in 2026
+
+Date
+
+Action
+
+Rate
+
+Status
+
+20 Feb
+
+Supreme Court strikes IEEPA tariffs (6-3)
+
+24 Feb
+
+Section 122 global duty
+
+10%
+
+expired 24 Jul
+
+6 Apr
+
+Section 232 steel, aluminium, copper overhaul
+
+varies
+
+in force
+
+7 May
+
+CIT rules Section 122 unlawful (2-1)
+
+24 Jul
+
+Section 301 forced-labour duties, 60 economies
+
+10% /
+12.5%
+
+in force; CIT ruling
+pending
+
+31 Jul, 29
+Sep
+
+Section 232 pharmaceuticals
+
+varies
+
+in force
+
+Sep
+
+US-China truce extended
+
+China 20%
+
+to 10 Jan 2027
+
+25 Nov
+
+Section 301 excess-capacity proposal, 14
+economies
+
+up to 35%
+
+comments to 5 Jan
+
+refunds ordered 4 Mar
+
+stayed by CAFC
+
+Sources: Supreme Court, Learning Resources v. Trump; Court of International Trade; presidential proclamations; USTR; Federal
+Register; EY, White & Case, Holland & Knight, Gibson Dunn, Kelley Drye; Andra Markets 2026-144 and 2026-166.
+
+Exhibit 3. Customs duties collected as a share of goods imports, January 2024 to October 2026 (%)
+Duties / imports
+14%
+
+peak 12.7%, Oct 2025
+
+12%
+10%
+8%
+6%
+4%
+
+Section 122
+
+2%
+0%
+
+7%
+
+before ‘Liberation Day’
+
+2024: 2.5%
+Oct 2026: 7.0%
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: US Treasury, Monthly Treasury Statement (gross customs receipts); BEA/Census goods imports, balance of payments basis,
+seasonally adjusted (FRED BOPGIMP). Andra Markets arithmetic; duties are collected with a lag of about a month, so the ratio is
+approximate.
+
+2.5 The Courts
+argued
+30 Sep
+
+The regime that replaced IEEPA has its own lawsuit. The Court of International Trade heard argument
+in the consolidated Section 301 forced-labour cases on 30 September, brought by small importers and
+25 states, and MLex reported that the panel ‘appeared mostly skeptical’ of the Trade Representative.
+The plaintiffs argue that Section 301 was never meant to impose country-wide duties and that, if it
+were, it would be an unconstitutional delegation of Congress’s tariff power. No ruling had been
+published by 11 December. The precedent is mixed: the same court struck down the Section 122 duties
+on 7 May by two votes to one, but the Federal Circuit stayed the ruling and the duties ran until they
+expired. A ruling against the forced-labour tariffs would open a second round of refunds on duties that
+have been collected since July, which on our arithmetic is a large part of the $25 billion a month still
+coming in.
+
+3.0 The Next Wall
+
+Mexico, Norway:
+no finding yet
+
+The second legal test is pending
+
+Excess capacity, fourteen economies, 5 January
+
+On 25 November the Trade Representative, Jamieson Greer, found that the ‘structural excess capacity’
+policies of fourteen economies are unreasonable and burden US commerce, and proposed Section 301
+duties on each (Andra Markets 2026-144 read the notice that day). ‘Where successive statements at the
+G7, G20, WTO and other fora have not resulted in change, President Trump is proposing to take
+action,’ Greer said, to ‘level the playing field for American workers’. The proposed caps in Exhibit B
+run from 15% for the European Union, Japan, Korea, Switzerland and Taiwan, net of their existing
+duties, to 35% for Vietnam, which would fall to 20% with a deal; India’s 25% falls to 17% with one
+(Andra Markets 2026-176). China’s proposal keeps the 20% of the truce, with some goods at 10% and
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+25 states
+among plaintiffs
+
+TARIFFS WITHOUT THE REVENUE
+
+3 OF 6
+
+Greer:
+‘level the
+playing field’
+
+others exempt. Comments and hearing requests are due on 5 January and hearings start on 25 January.
+The design is the point: each rate comes with a lower one for a country that signs, which makes the
+notice a negotiating schedule as much as a tariff schedule.
+Exhibit B. The Section 301 excess-capacity proposal of 25 November 2026: proposed maximum rates
+
+With an
+Note
+agreement
+
+Economy
+
+Proposed rate
+
+Vietnam
+
+up to 35%
+
+20%
+
+India
+
+up to 25%
+
+17% net of the 12.5% forced-labour
+duty
+
+China
+
+up to 20%
+
+Annex A up to 10%; Annex B
+exempt
+
+Singapore
+
+up to 20%
+
+Bangladesh, Cambodia, Indonesia,
+Malaysia, Thailand
+
+up to 18%
+
+EU, Japan, Korea, Switzerland, Taiwan
+Mexico, Norway
+
+15%
+no
+determination
+
+10%
+
+net of MFN duties
+investigations continue
+
+Source: USTR press release and notices of 25 November 2026. Comments due 5 January 2027; hearings from 25 January 2027.
+
+3.5 The Deficit Without the Tariffs
+12-month:
+interest $1.08trn
+customs $150bn
+
+Interest, not customs, sets the arithmetic
+
+Seen over twelve months, the tariff debate is small beside the interest bill. Net customs receipts in the
+year to November were $150 billion, down from $173 billion in the year to September, while net
+interest reached $1.08 trillion, more than seven times as much. Exhibit 4 shows the two lines against
+the twelve-month deficit, which rose from $1.77 trillion in August to $2.12 trillion in November as
+refunds, the October calendar shift and higher defence spending arrived together. The interest line is
+the one the Federal Reserve is now pushing up: the funds rate rose to 4.00-4.25% on 9 December with
+two more increases pencilled in for 2027 (Andra Markets 2026-154), and the ten-year Treasury yield
+stood at 4.92% that day. Every quarter point on the average cost of the debt costs about half a year’s
+tariff revenue, on our rough arithmetic, which is why the customs line can fall by $23 billion and
+barely move the trend.
+
+deficit
+$2.12trn
+
+Exhibit 4. Twelve-month US federal deficit, net interest and net customs receipts, January 2024 to November 2026
+($bn)
+DEFICIT, 12M (R1) 2,122
+
+NET INTEREST, 12M (R1) 1,083
+
+NET CUSTOMS, 12M (R1) 150
+2,122
+
+2,000
+1,750
+1,500
+
+customs:
+a thin line
+
+1,250
+1,083
+
+1,000
+
+interest above $1trn
+
+750
+500
+250
+
+150
+
+0
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+US TREASURY MTS, ROLLING 12M, JAN2024-NOV2026
+
+Andra Markets
+
+Sources: US Treasury, Monthly Treasury Statement (monthly deficit, FRED MTSDS133FMS; net interest and customs duties, Table 9),
+rolling twelve-month sums. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TARIFFS WITHOUT THE REVENUE
+
+4 OF 6
+
+4.0 What Consumers Pay
+core goods
++0.7% y/y
+
+core services
++3.6%
+
+Import prices up 6%, goods prices up 0.7%
+
+If tariffs were driving US inflation, it would show in goods, and it does not. November’s consumer
+price index put headline inflation at 3.7% and core at 2.9%, but core goods prices were up only 0.7%
+on the year and fell 0.1% on the month; core services, at 3.6%, carry the inflation problem (Andra
+Markets 2026-140). Goods inflation peaked at about 1.5% in September 2025, as the collected tariff
+rate reached its high, and has eased as the rate fell. The surprise is upstream. Import prices excluding
+food and fuel, which the Bureau of Labor Statistics measures before duties, rose 6.0% in the year to
+September, up from 0.5% a year earlier, as Exhibit 5 shows. Some of that is the computers and chips of
+the AI build-out, which drove goods imports to a record in October ($369.6 billion on a balance-ofpayments basis) and the trade deficit to $120.3 billion; some may be foreign suppliers rebuilding prices
+they had cut while the IEEPA duties were in force. Either way, the gap between 6% at the border and
+0.7% on the shelf is being paid out of margins, and margins are where the next wall would land.
+
+import prices
+ex fuel +6.0%
+
+Exhibit 5. US import prices excluding food and fuel, and consumer prices of core goods, January 2024 to November
+2026 (% change on a year earlier)
+Import prices ex food and fuel
+
+a 5-point gap
+
+Core goods CPI
+6%
+
+6%
+5%
+
+goods CPI peaked with the collected rate
+
+4%
+3%
+2%
+1%
+
+1%
+
+0%
+−1%
+−2%
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: BLS import price index, all imports excluding food and fuels (FRED IREXFDFLS, to September 2026); BLS CPI commodities
+less food and energy commodities, seasonally adjusted (FRED CUSR0000SACL1E). No CPI was published for October 2025, so October
+2026 has no annual rate. Andra Markets arithmetic.
+
+statutory 11.2%
+collected 7.0%
+
+Part of the answer is that the tariff rate everyone quotes is not the one importers pay. Bloomberg’s
+tracker put the average statutory rate at 11.2% on 26 November, weighting today’s duties by 2024
+trade; the Yale Budget Lab estimated 17.5% in January, 12.2% the day after the ruling and 9.1% by 9
+March, and Fitch had 7.4% in July. What customs actually collected in October equalled 7.0% of
+imports. The gap is the exemptions, the USMCA carve-out and the shift of trade toward lower-tariff
+suppliers and toward the AI equipment that much of the regime leaves out. Consumers face the
+collected rate, not the headline one, which is why goods inflation followed Exhibit 3 down even as the
+proposals grew more ambitious.
+Exhibit C. The calendar
+
+Date
+
+Event
+
+What to watch
+
+14-15 Dec
+
+G20 summit, Miami
+
+Trump and Xi; extension of the China truce
+
+5 Jan 2027
+
+Comments due on the excess-capacity proposal
+
+who offers a deal
+
+9-10 Jan 2027
+
+China truce and 178 exclusions expire
+
+extension, or China back to higher rates
+
+13 Jan 2027
+
+December CPI
+
+core goods after the holidays
+
+Mid-January
+
+December Treasury statement
+
+customs after refunds; interest
+
+25 Jan 2027
+
+Section 301 hearings begin
+
+final rates follow
+
+Pending
+
+CIT ruling on the forced-labour duties
+
+a second round of refunds?
+
+Sources: USTR; BLS; US Treasury; White House; Court of International Trade docket; Andra Markets 2026-166.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TARIFFS WITHOUT THE REVENUE
+
+5 OF 6
+
+Yale: 17.5%
+→ 9.1% in
+March
+
+5.0 Our Reading
+
+the risk:
+a second refund
+
+A policy that has outgrown its revenue case
+
+The budget numbers settle one argument and open another. Tariffs are not going to close the deficit: at
+$150 billion over twelve months they raise a seventh of the interest bill, and the legal fragility of each
+instrument has cost $145 billion in refunds in a single year. That leaves tariffs as what the 25
+November notice says they are, a negotiating tool, and a negotiating tool is judged by the deals it
+produces, not by the revenue it raises. We expect most of the fourteen to settle at the lower rates before
+the hearings, India and Vietnam among them, and the China truce to be extended at the G20, which
+would hold gross customs near $25 billion a month. The tail risk sits in the Court of International
+Trade: a ruling against the forced-labour duties would cut that run rate and start a second refund wave
+in the middle of a hiking cycle. For inflation the lesson of 2026 is that the duty is not the price; the 6%
+rise in import prices is the number to watch, because it is the one that has not yet reached the shelf.
+
+reading: tariffs are now a negotiating tool, not a revenue source. watch
+the court and the deals, not the customs line; the interest bill is the
+deficit story
+Methodology and Source Notes
+Method. This report is based on the Monthly Treasury Statement for November 2026 (Tables 1, 4 and 9, via the Treasury’s Fiscal Data
+API), the USTR press release and notices of 25 November 2026, the Supreme Court’s opinion in Learning Resources v. Trump (20
+February 2026), presidential proclamations under Sections 122, 232 and 301, and the BLS consumer price index for November and
+import price index for September 2026. Market and macro series are from FRED (MTSDS133FMS, BOPGIMP, CUSR0000SACL1E,
+IREXFDFLS, CPIAUCSL, CPILFESL, DGS10). Refund figures from CBP are as reported by law firms and the press; the Section 122
+rate is the 10% of the proclamation, not the 15% the president announced. The status of the forced-labour case is from MLex and the
+court docket as of 11 December. The ratio of duties to imports divides gross customs receipts by balance-of-payments goods imports
+in the same month and ignores the collection lag; the twelve-month sums are Andra Markets arithmetic. The estimate that a quarter
+point of interest equals half a year’s customs revenue applies 0.25% to roughly $30 trillion of marketable debt held by the public.
+October’s deficit includes payments shifted from 1 November. Trade data for October are the Census Bureau and BEA release of 8
+December. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. US Treasury (Monthly Treasury Statement, Fiscal Data); Office of the US Trade Representative; Supreme Court of
+the United States; US Court of International Trade; Customs and Border Protection; Bureau of Labor Statistics; Census Bureau and
+BEA; FRED; Committee for a Responsible Federal Budget; MLex; EY; White & Case; Holland & Knight; Gibson Dunn; Kelley
+Drye; Wiley; Steptoe; Reuters; Bloomberg; Andra Markets 2026-140, 2026-144, 2026-154, 2026-166 and 2026-176.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TARIFFS WITHOUT THE REVENUE
+
+6 OF 6
+
+watch: CIT,
+5 Jan, G20

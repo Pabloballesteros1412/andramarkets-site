@@ -1,0 +1,795 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+Strategy · Outlook 2027
+
+Report No. 2026-165 · Friday, 11 December 2026
+
+Outlook · The Year Ahead
+
+The Year of the Cost: Our 2027
+Outlook for Rates, Stocks, Oil
+and the AI Build-Out
+2026 was the year the money got dear: two Fed hikes, a ten-year above 5%, an oil shock
+and an AI boom financed with debt. 2027 is the year that cost arrives. Wall Street expects
+the S&P 500 to rise about 17% and the OECD sees steady growth; we are more cautious.
+This report sets out our base case, two alternatives with probabilities, and the dates that
+will decide between them.
+Global Markets Research · Global Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The S&P 500 closed at 7,046.57 on 10 December, up 2.9% for the year and
+
+Street median
+≈ 8,500
+
+9.9% below its October record, while Korea’s KOSPI rose 27%, Brent 48% and bitcoin fell 46%. The
+consensus for 2027 is benign: the OECD sees US growth of 2.4%, the Fed’s median projects two more
+hikes to 4.6% and then cuts, the EIA sees Brent at $85 falling to $77, and strategists’ year-end targets
+for the S&P 500 run from 7,800 to 9,000. Our base case, with a 55% probability, is a tight landing: the
+Fed hikes twice more and stops, growth slows to about 1.5%, the ten-year holds near 4.8% and the
+S&P 500 ends 2027 near 7,600, below every major bank’s target. The risk is not inflation; it is the bill
+for an AI build-out that the bond market has stopped financing at any price. We put 25% on that bear
+case and 20% on a productivity boom.
+Our S&P 500, end-2027
+
+Fed funds peak
+
+US growth, 2027
+
+Brent, 2027 average
+
+7,600
+
+4.50-4.75%
+
+1.5%
+
+$78
+
+Street: 7,800 to 9,000
+
+two hikes, Jan and Mar
+
+OECD 2.4%; Fed 2.5%
+
+EIA $85; $83.5 on 11 Dec
+
+S&P −9.9%
+from record
+
+base 55%
+bear 25%
+bull 20%
+
+Exhibit 1. S&P 500 since January 2025 (index; distance from record close, %)
+S&P 500 (R1) 7,047
+
+record 7,818.93
+6 Oct
+
+7,047
+7,000
+
+6,000
+
+April 2025 tariff fall
+
+5,000
+0
+
+S&P 500, distance from record close (%)
+
+−19% in 2025,
+−10% now
+
+−10
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-10DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 10 December 2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE YEAR OF THE COST
+
+1 OF 6
+
+1.0 The Year Behind Us
+Fed: 3.75 →
+4.25 upper
+
+Dear money, dear oil, cheap crypto
+
+2026 turned on three shocks. The first was oil: the Iran war and the closure of the Strait of Hormuz
+took Brent from $61 at the end of 2025 to a closing high of $118 on 31 March, and it was still above
+$90 on 10 December before falling to about $83.50 the next day (Andra Markets 2026-146 and 2026163). The second was inflation, which pushed consumer prices up 3.7% on the year and brought the
+Fed back to hiking in September and December (Andra Markets 2026-140 and 2026-154). The third
+was the cost of the AI build-out, which moved from equity investors to lenders: the year ends with chip
+stocks 12% down in a week, a data-centre project paused for funding and junk bonds at one-year lows
+(Andra Markets 2026-155 and 2026-159). The result, in Exhibit 2, is a year in which bonds, gold and
+bitcoin all lost money, and stocks outside the US did better than those inside it.
+
+Brent peak
+$118, 31 Mar
+
+Exhibit 2. Price change in 2026 to 10 December, selected markets (%)
+Brent crude
+KOSPI
+Nikkei 225
+FTSE 100
+STOXX Europe 600
+US dollar index
+Russell 2000
+DAX
+MSCI EM (EEM)
+S&P 500
+Nasdaq 100
+High-yield bonds (HYG)
+Long Treasuries (TLT)
+Gold
+Bitcoin
+
++48.2%
++27.0%
++18.8%
+
+the US lagged
+Asia and Europe
+
++9.5%
++9.3%
++7.5%
++6.9%
++4.6%
++4.2%
++2.9%
++2.9%
+−5.8%
+−6.4%
+−13.7%
+
+safe havens failed
+
+−46.4%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 (30 December for Japan, Korea and Germany) to 10 December 2026; price
+returns in local currency, excluding dividends. Andra Markets arithmetic.
+
+1.5 The Consensus
+OECD 4 Dec:
+US 2.4%,
+world 3.3%
+
+Steady growth, two hikes, higher stocks
+
+The forecasters agree that 2027 will look like a slower 2026. The OECD’s Economic Outlook of 4
+December raised its forecast for US growth in 2027 by 0.3 points to 2.4% and for the world to 3.3%,
+with AI investment offsetting dear energy and tighter money. The Fed’s projections of 9 December are
+brighter still: growth of 2.5%, unemployment at 4.2% and core inflation of 2.7%, with the funds rate at
+4.6% by the end of the year (Andra Markets 2026-154). The 29 economists and fund managers in
+CNBC’s Fed Survey put the chance of a recession in the next twelve months at 26%; RSM puts it at
+15% for 2027. Only Moody’s Mark Zandi, among the forecasters we read, puts the odds of a downturn
+within two years at about even. Exhibit A sets the main numbers side by side.
+Exhibit A. What the forecasters expect for 2027
+
+Variable
+
+Forecaster
+
+2026
+
+2027 Note
+
+US real GDP growth
+
+OECD (4 Dec)
+
+2.5%
+
+2.4% +0.3 pt vs September
+
+US real GDP growth, Q4/Q4
+
+Fed SEP (9 Dec)
+
+2.9%
+
+2.5% median
+
+Core PCE inflation, Q4/Q4
+
+Fed SEP (9 Dec)
+
+3.3%
+
+2.7% 2% only in 2029
+
+Fed funds, year-end
+
+Fed SEP (9 Dec)
+
+4.1%
+
+4.6% two more hikes
+
+Brent, annual average
+
+EIA STEO (8 Dec)
+
+$96
+
+$85 Q4 2027: $77
+
+S&P 500 EPS growth
+
+FactSet consensus
+
+n/a
+
+about 16% revenue about 10%
+
+Big Tech capex
+
+Goldman Sachs
+
+S&P 500, year-end
+
+Street range
+
+$1.2trn five firms, +54%
+7,046.57*
+
+7,800-9,000 median about 8,500
+
+Sources: OECD Economic Outlook (4 December 2026) via Reuters and others; Federal Reserve SEP (9 December 2026); U.S. Energy
+Information Administration, Short-Term Energy Outlook (8 December 2026) via Oil & Gas Journal; FactSet Earnings Insight; Goldman
+Sachs via Trend & Ticker (Alphabet, Amazon, Meta, Microsoft and Oracle); bank targets as reported by CNBC, investingLive,
+Investing.com and Bloomberg tallies. *Close on 10 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE YEAR OF THE COST
+
+2 OF 6
+
+recession odds
+26% (CNBC)
+
+2.0 The Fed and Rates
+7 decisions
+in 2027
+
+10y range
+4.6-5.2%
+
+Two more, then a long hold
+
+The Fed meets eight times in 2027 but decides policy only seven times: the meeting of 26-27 October
+has been set aside for a review of strategy, and the December meeting has moved to 16-17 November.
+We expect quarter-point hikes in January and March, to 4.50-4.75%, which is the median dot, and then
+a hold for the rest of the year as payrolls stall and core inflation drifts towards 2.5%. We do not expect
+cuts in 2027 unless credit breaks. The curve stays flat while the Fed hikes and steepens later from the
+long end, as Treasury raises auction sizes and foreign official holders keep selling; we see the ten-year
+between 4.6% and 5.2% and ending the year near 4.8% (Andra Markets 2026-164). Abroad, the ECB
+and the Bank of Japan are expected to hike this month to 2.75% and 1.5% (Andra Markets 2026-160
+and 2026-161), which narrows rate gaps with the US and argues for a softer dollar in the second half.
+
+Oct: strategy
+only
+
+Exhibit 3. Median federal funds rate projections, end of year (%): December against September 2026
+September SEP
+
+December SEP
+
+6.0
+
+a hike in 2027, then cuts
+
+5.0
+
++0.5 pt
+for 2027
+
+4.6
+4.1
+
+4.1
+
+4.1
+
+4.1
+
+3.9
+
+4.0
+
+3.6
+
+3.6
+3.2
+
+3.4
+
+3.0
+2.0
+1.0
+0.0
+
+2026
+
+2027
+
+2028
+
+2029
+
+Longer run
+
+Source: Federal Reserve, Summary of Economic Projections, 17 September and 9 December 2026, Table 1 (medians). Andra Markets
+base case for end-2027: 4.625%, the midpoint of 4.50-4.75%.
+
+2.5 Growth and Jobs
+payrolls −6k
+in November
+
+Our growth forecast of 1.5% is a point below the Fed’s and almost a point below the OECD’s. The
+labour market is already flat: payrolls fell by 6,000 in November, the third decline of the year, and
+unemployment fell to 4.0% only because 178,000 people left the labour force (Andra Markets 2026156). Wages are rising about 3% while consumer prices rise 3.7%, so real pay is falling, and the
+housing market, where existing-home sales are at their lowest since 2010 with mortgages at 7.23%,
+will not contribute (Andra Markets 2026-157). What holds the economy up is investment in AI, and
+that is where our caution centres. A divided Congress, after Democrats won both chambers in
+November, makes a fiscal stimulus unlikely and a fight over spending more so.
+
+3.0 Stocks
+
+our 7,600:
++8% from close
+
+prefer Europe
+and Japan
+
+Slower than the Fed thinks
+
+Earnings up, multiples down
+
+The Street’s case for stocks rests on earnings. FactSet’s consensus has S&P 500 earnings rising about
+16% in 2027, and Goldman, whose 8,700 target matches Morgan Stanley’s, expects growth of about
+11% with a forward multiple near 18 times. Bank of America, at 7,800, is the lowest major target and
+only takes the index back to its October level. We accept that profits will grow, though by less than
+consensus, about 8%, as AI capital spending turns into depreciation and the dollar holds; we do not
+accept that the multiple holds near 18 times with a risk-free rate near 5%, an earnings yield of 5.6%
+against a ten-year of 4.9%. Our year-end target of 7,600 assumes earnings growth of about 8% and a
+slightly lower multiple, a gain of 8% from Thursday’s close, with a fall below 6,500 on the way if
+credit cracks in the first half.
+Outside the US the starting point is better, but not everywhere. Korea’s KOSPI rose 27% this year and
+the Nikkei 18.8%, partly on the same chip cycle, and both markets have felt the December sell-off
+most: the KOSPI fell 5.01% on 4 December and Taiwan’s TAIEX 5.07% on 7 December (Andra
+Markets 2026-155). Europe’s STOXX 600 rose 9.3% with far less exposure to AI, and the FTSE 100
+closed at a 52-week high as recently as 7 December, according to our close notes. We prefer Europe
+and Japan to Korea and Taiwan in 2027, because their gains rest less on the capital spending we expect
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+real wages
+falling
+
+THE YEAR OF THE COST
+
+3 OF 6
+
+EPS ≈ +16%
+consensus
+
+KOSPI −5.01%,
+4 Dec
+
+to disappoint, and a softer dollar from the second quarter would add to their returns for dollar-based
+investors.
+Exhibit 4. Year-end 2027 S&P 500 targets of major banks and our base case: implied change from the 10 December
+close of 7,046.57 (%)
+
++24.9%
+
+Barclays, 8,800
+
++23.5%
+
+Goldman Sachs, 8,700
+
++23.5%
+
+Morgan Stanley, 8,700
++17.8%
+
+Citi, 8,300
+
++16.4%
+
+JPMorgan, 8,200
++10.7%
+
+Bank of America, 7,800
++7.9%
+
+Andra Markets base case, 7,600
+0.0%
+
+all above
+our 7,600
+
++27.7%
+
+Deutsche Bank, 9,000
+
++5.0%
+
++10.0%
+
+ours: the lowest
++15.0%
+
++20.0%
+
++25.0%
+
++30.0%
+
+Sources: CNBC (Citi, 3 December), investingLive (Bank of America, JPMorgan), Investing.com and Bloomberg tallies (Goldman Sachs,
+Morgan Stanley, Deutsche Bank), Traders Union (Barclays); Yahoo Finance close; Andra Markets.
+
+3.5 The AI Bill
+2026: ≈ $730bn
+(four firms)
+JPMorgan:
+$1.27trn
+
+$1.2 trillion of capex, and who lends it
+
+The largest number in the 2027 outlook is not a forecast for growth or rates but for spending. Goldman
+Sachs expects Alphabet, Amazon, Meta, Microsoft and Oracle to spend about $1.2 trillion on capital
+projects in 2027, 54% more than this year, and JPMorgan’s estimate for the same group is $1.27
+trillion; the four largest guided to about $730 billion for 2026 (Andra Markets 2026-73). Only the
+largest of them can pay from cash flow. The rest of the build-out, from neoclouds to developers such as
+Nscale, depends on lenders who have already started to ask for more: CoreWeave’s shares are near
+their lows of the year, Oracle’s credit default swaps reached a record in November and the high-yield
+spread is up a full point since September (Andra Markets 2026-50, 2026-81 and 2026-159). We expect
+capex to rise in 2027, but by less than the consensus, and the gap to show up first in the suppliers:
+memory, networking and power equipment.
+
+4.0 Oil, the Dollar and Credit
+
+DXY 105.67,
+10 Dec
+
+A glut, a peak and a widening
+
+Oil is the one market where the consensus and we both see lower prices. The EIA expects global
+inventories to build by 3.4 million barrels a day in the first half of 2027 and Brent to average $85,
+falling to $77 in the fourth quarter; OPEC+ has deferred its 2027 quotas (Andra Markets 2026-150).
+We expect a $78 average, lower than the EIA because the war premium is leaving faster than it
+assumes, with the Strait of Hormuz the risk in both directions. The dollar index closed at 105.67 on 10
+December, its highest since March 2025 (Andra Markets 2026-158); we expect it to peak in the first
+quarter as the Fed stops and Europe and Japan keep tightening. In credit we expect the high-yield
+spread, 3.76 percentage points on 10 December, to reach 4.5 before it narrows, led by technology and
+leveraged borrowers.
+
+EIA: builds of
+3.4m b/d in H1
+
+Exhibit 5. Brent crude since March 2025, with the EIA’s 2027 forecasts ($ per barrel)
+BRENT, $ (R1) 90
+120
+
+Hormuz closed
+
+110
+
+war premium
+leaving
+
+100
+90
+90
+
+EIA 2027 avg $85
+
+80
+
+EIA Q4 2027 $77
+
+70
+60
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance front-month Brent futures (BZ=F), daily closes, 3 March 2025 to 10 December 2026; U.S. Energy Information
+Administration, Short-Term Energy Outlook, 8 December 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE YEAR OF THE COST
+
+4 OF 6
+
+5.0 Three Scenarios
+base 55%
+
+A tight landing, a bust or a boom
+
+Our base case is a tight landing: two more hikes, growth near 1.5%, no recession, a flat curve and a
+stock market that grinds rather than rallies. The bear case, at 25%, is an AI credit bust: a large borrower
+fails to refinance, spreads jump towards 6 percentage points, capital spending is cut, unemployment
+rises above 5% and the Fed cuts from the summer. In that case Treasuries are the hedge again, and the
+ten-year falls towards 4%. The bull case, at 20%, is the productivity boom Warsh describes: AI lifts
+output without wages or prices, profits beat the consensus and the Fed can stop after one hike. Exhibit
+B puts numbers on each.
+
+bear: credit,
+not inflation
+
+Exhibit B. Andra Markets scenarios for the end of 2027
+
+Base: tight landing
+
+Bear: AI credit bust
+
+Bull: productivity boom
+
+Probability
+
+55%
+
+25%
+
+20%
+
+US real GDP growth
+
+1.5%
+
+−0.5%
+
+2.7%
+
+Core PCE inflation
+
+2.6%
+
+2.2%
+
+2.4%
+
+Fed funds, upper bound
+
+4.75%
+
+3.75%
+
+4.50%
+
+10-year Treasury
+
+4.8%
+
+4.0%
+
+5.0%
+
+High-yield spread
+
+4.2 pp
+
+6.0 pp
+
+3.2 pp
+
+S&P 500
+
+7,600
+
+6,000
+
+8,600
+
+$78
+
+$65
+
+$85
+
+Brent, 2027 average
+
+Source: Andra Markets Global Strategy Desk, 11 December 2026. These are the desk’s scenarios, not forecasts by any of the institutions
+cited in this report.
+
+5.5 The Calendar
+
+What to watch, and when
+
+The first six weeks of the year carry most of the information. December payrolls on 8 January and
+December CPI on 13 January decide whether the Fed hikes on 27 January; the Bank of Japan meets on
+21-22 January and the ECB on 3-4 February. Fourth-quarter results from the banks and then the large
+technology companies will show whether capital spending plans hold, and Treasury’s February
+refunding will say whether auction sizes rise. By the March meeting, with new projections, we should
+know which scenario we are in.
+
+Jan decides
+the first hike
+
+Exhibit C. Key dates in 2027
+
+Date
+
+Event
+
+What it tells us
+
+8 Jan
+
+US payrolls, December
+
+whether November’s fall was the start
+
+13 Jan
+
+US CPI, December
+
+the case for a third hike
+
+21-22 Jan
+
+Bank of Japan
+
+pace after 1.5%; the yen
+
+26-27 Jan
+
+FOMC
+
+our first expected hike
+
+3-4 Feb
+
+ECB
+
+whether 2.75% is the peak
+
+16-17 Mar
+
+FOMC, with projections
+
+our second expected hike; new dots
+
+27-28 Apr, 8-9 Jun
+
+FOMC
+
+the hold begins
+
+16-17 Nov
+
+FOMC, last decision of 2027
+
+first cut, if credit breaks
+
+Sources: Federal Reserve (2027 schedule, 12 November 2026; 26-27 October is a strategy meeting); BLS; Bank of Japan; ECB; Andra
+Markets 2026-154.
+
+Nvidia: late
+February
+
+Three more dates sit outside the central banks. The new Congress, with Democratic majorities in both
+chambers after the November elections, sits from January, which makes the fiscal path a negotiation
+with the White House rather than a plan. Nvidia’s fourth-quarter results, usually published in late
+February, will be the first full report since its late filing and the finding of weak internal controls
+(Andra Markets 2026-136 and 2026-155), and the clearest verdict on whether AI spending plans
+survive the credit market. Treasury’s February refunding will say whether the larger auctions dealers
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE YEAR OF THE COST
+
+5 OF 6
+
+auction sizes:
+Feb refunding
+
+expect in the second half of fiscal 2027 arrive sooner (Andra Markets 2026-164). If all three go against
+the market, the bear case moves forward.
+
+6.0 Our Reading
+
+the tell:
+HY spread
+
+Paying for 2026
+
+The consensus for 2027 reads like a forecast for 2024: steady growth, falling inflation and double-digit
+earnings growth. We think it underrates how much tightening is already in the pipe. The Fed has raised
+rates by half a point and promises another half, the ten-year sits near 5%, real wages are falling and the
+largest source of growth, AI investment, now depends on lenders who are asking for more. That is a
+recipe for a slow, expensive year, not for a crash, and it argues for owning quality and cash flow over
+leverage, short and medium Treasuries over long ones until the Fed stops, and less of the dollar after
+the first quarter. The tell will again be credit: if the high-yield spread holds below 4 points through the
+first quarter, the bull case gains; if it breaks above 4.5, the bear case becomes the base.
+
+reading: 2027 is the year 2026’s dear money is paid for. slower growth,
+two more hikes, a market that grinds; credit spreads, not inflation,
+decide which scenario we get
+Methodology and Source Notes
+Method. This outlook is built on Andra Markets’ 2026 research and on the OECD Economic Outlook of 4 December 2026, the
+Federal Reserve’s Summary of Economic Projections of 17 September and 9 December 2026 and its revised 2027 meeting schedule
+(12 November), the EIA Short-Term Energy Outlook of 8 December 2026, FactSet Earnings Insight, the CNBC Fed Survey of 8
+December (via Stock Analysis), RSM’s 2027 outlook, Money.com’s survey of economists, the BLS, Bank of Japan and ECB
+calendars, and bank strategists’ targets as reported by CNBC, investingLive, Investing.com, Bloomberg tallies and Traders Union; we
+did not read the banks’ own notes, and sources disagree on UBS’s target, which we leave out. Capex estimates for 2027 are analysts’
+estimates, not company guidance. Market data are Yahoo Finance and FRED daily closes to 10 December; Brent on 11 December is
+intraday (Andra Markets 2026-163). The scenarios, probabilities and targets are the desk’s own judgements. Data as of 11 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. OECD; Federal Reserve Board; U.S. Energy Information Administration; FactSet; Bureau of Labor Statistics;
+Bank of Japan; European Central Bank; CNBC; Stock Analysis; RSM; Money.com; investingLive; Investing.com; Bloomberg;
+Traders Union; Trend & Ticker; Oil & Gas Journal; Yahoo Finance; FRED; Andra Markets 2026-50, 2026-73, 2026-81, 2026-140,
+2026-146, 2026-150, 2026-154 to 2026-161, 2026-163 and 2026-164.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE YEAR OF THE COST
+
+6 OF 6
+
+watch: Jan CPI,
+capex guides

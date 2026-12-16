@@ -1,0 +1,732 @@
+Andra Markets · Global Markets Research
+Equities · TSMC, Taiwan
+
+Thematic Research
+Report No. 2026-184 · Friday, 11 December 2026
+
+Analysis · Semiconductors Desk
+
+Growing 64%, Falling 22%:
+TSMC and the Market It
+Carries
+TSMC’s November sales were 63.5% higher than a year earlier and Taiwan’s exports rose
+for a 37th month, yet the company’s shares are 22% below their October high and the
+TAIEX has lost 26%, with ten daily moves of 4% or more since the start of November. This
+report reads the sales, the build-out, the currency and a market in which one company is
+more than 40% of the value.
+Global Markets Research · Semiconductors Desk · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. TSMC reported revenue of NT$561.9 billion for November on 10 December,
+
+Q4 guide
+$52.3-54.3bn
+
+down 4.3% from a record October and up 63.5% on a year earlier; with one month left, 2026 sales of
+NT$5,047.5 billion are already a third larger than the whole of 2025. The company has guided to
+fourth-quarter revenue of $52.3 to $54.3 billion, and October and November together put it on course
+for the middle of that range. The market has stopped paying for the numbers. TSMC closed at
+NT$2,010 on 11 December, down 4.7% on the day and 22.2% from its high of 7 October, and the
+TAIEX fell 5.31% to 36,814.39, 26.1% below its peak, after a 5.07% fall on 7 December tied to
+Taiwan’s review of export controls. Growth is not in question; what investors will pay for it, and in
+which currency, is.
+TSMC revenue, November
+
+NT$561.9bn
++63.5% on a year
+
+Revenue, January to
+November
+
+NT$5,047.5bn
+
+TAIEX, 11 December
+
+US dollar in Taiwan
+
+36,814
+
+dollars
+
+−5.31% on the day;
+−26.1% from high
+
++45.3%; all of 2025:
+NT$3,809bn
+
++63.5% y/y
+−4.3% m/m
+
+TAIEX −26.1%
+from 6 Oct
+
+33.04
+31.24 at end-2025: TWD
+−5.4%
+
+Exhibit 1. TSMC (Taipei) and the TAIEX in 2026 (31 December 2025 = 100), with the TAIEX’s daily change (%)
+TSMC 2330.TW (R1) 130
+
+TSMC −22.2%
+from 7 Oct
+
+TAIEX (R1) 127
+
+the island rode the AI trade
+
+180
+160
+140
+
+130
+127
+
+120
+
+then the swings arrived
+
+100
+80
+
+TAIEX, daily change (%)
+5
+
+ten 4% days
+since 1 Nov
+
+0
+−5
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026; the TAIEX close of 11 December (36,814.39) taken the
+same day. Lower panel: daily percentage change in the TAIEX, Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TSMC AND THE MARKET IT CARRIES
+
+1 OF 6
+
+1.0 The Sales
+Oct: NT$586.9bn
+the record
+
+A dip from a record is still a record pace
+
+TSMC’s monthly filing is the most closely watched number in Asian technology, and November’s was
+strong. Net revenue was NT$561,907 million, the company said in its report to the US Securities and
+Exchange Commission on 10 December, 4.3% below October but 63.5% above November 2025.
+October’s NT$586.89 billion remains the highest month in the company’s history; November is the
+second. For January to November revenue was NT$5,047.52 billion, up 45.3%, which is already
+32.5% more than TSMC sold in the whole of 2025 on our arithmetic. Every month of 2026 has beaten
+the same month of 2025, by 17.5% at the least in April, and the gap has widened, not narrowed,
+through the year: growth was 36.8% in January, 44.7% in July and 63.5% in November. C.C. Wei, the
+chairman, told analysts in October that he expects growth of about 44% in US dollars for the year.
+
++32.5% on all
+of 2025, with
+a month to go
+
+Exhibit 2. TSMC monthly net revenue, 2025 and 2026 (NT$ billion)
+2025
+600
+500
+
+587
+
+every month above last year
+293
+
+515
+
+415
+
+401
+
+400
+300
+
+2026
+
+318
+260
+
+417
+
+411
+350
+
+286
+
+468
+
+443
+323
+
+321
+
+336
+
+562
+
+two months
+above NT$560bn
+
+512
+
+331
+
+367
+
+344
+
+264
+
+200
+100
+0
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Source: TSMC monthly revenue reports, filed with the SEC on Form 6-K, January 2025 to 10 December 2026. December 2026 is due in
+early January.
+
+TWD weaker:
+flatters NT$
+
+Some of the strength is the currency. TSMC reports monthly in Taiwan dollars, and the US dollar has
+risen from 31.24 Taiwan dollars at the end of 2025 to 33.04, so the same dollar sales are worth more at
+home. Translated at the average exchange rates of each month, October and November come to about
+$18.2 billion and $17.1 billion, or roughly $35.3 billion in two months. The company guided to fourthquarter revenue of $52.3 to $54.3 billion, which leaves about $17.0 to $19.0 billion for December; a
+month like November reaches the bottom of the range and one like October its middle. The exchange
+rate assumed in the guidance was 31.8, so at today’s rate the quarter will look even larger in Taiwan
+dollars than the company expected in October.
+
+1.5 The Quarter
+net margin
+51.1%
+
+7nm and below:
+79%
+
+Margins above 65%, 2nm diluting them
+
+The third quarter set the pattern. Revenue was NT$1,494.24 billion, up 50.9% on a year and 17.6% on
+the quarter, or $46.72 billion in dollars, and net income rose 68.7% to NT$763.06 billion, according to
+the results TSMC filed on 15 October. The gross margin was 66.4%, down from 67.7% in the second
+quarter, which management put down mainly to the early costs of 2-nanometre production; the
+operating margin was 58.7% and the net margin 51.1%. Few manufacturers anywhere keep half of
+every dollar of sales as profit, and TSMC does it while building at a record pace.
+The mix explains both the margin and the dip. Two-nanometre wafers already made up 8% of wafer
+revenue in the quarter, 3nm 33% and 5nm 28%, so 79% came from 7nm and below. ‘Moving into
+fourth quarter 2026, we expect our business to be supported by continued strong demand for our
+leading-edge process technologies, including the steep ramp-up of our 2-nanometer technology,’ the
+chief financial officer, Wendell Huang, said. A new node always dilutes margins before it lifts them,
+and the guidance of 65% to 67% for the fourth quarter prices that in.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+≈ $35.3bn in
+two months
+
+TSMC AND THE MARKET IT CARRIES
+
+2 OF 6
+
++68.7%
+net income
+
+Q4: 65-67%
+gross margin
+
+Exhibit A. TSMC’s third quarter and fourth-quarter guidance
+
+Measure
+
+Q3 2026
+
+Q2 2026
+
+Q3 2025
+
+Q4 2026 guidance
+
+Revenue, NT$bn
+
+1,494.2
+
+1,270.4
+
+989.9
+
+n/a
+
+Revenue, US$bn
+
+46.72
+
+40.2*
+
+33.1*
+
+52.3-54.3
+
+Gross margin
+
+66.4%
+
+67.7%
+
+n/a
+
+65-67%
+
+Operating margin
+
+58.7%
+
+n/a
+
+n/a
+
+56.5-58.5%
+
+2nm share of wafer revenue
+
+8%
+
+n/a
+
+n/a
+
+‘steep ramp-up’
+
+Exchange rate assumed
+
+n/a
+
+n/a
+
+n/a
+
+NT$31.8 per US$
+
+Source: TSMC third-quarter 2026 results and management report, filed with the SEC on Form 6-K, 15 October 2026. *Implied by the
+reported growth rates of +16.2% on the quarter and +41.2% on the year (Andra Markets arithmetic). Q2 gross margin from call coverage
+(CRN Asia).
+
+2.0 The Build
+capex 2026:
+$60-64bn
+
+$60 billion a year, and more after that
+
+TSMC is spending like a company that expects the demand to last. It kept its 2026 capital budget at
+$60 to $64 billion, with about $13.8 billion spent in the third quarter, and said spending from 2026 to
+2028 will be ‘significantly higher’ than in the previous three years, according to call coverage by CRN
+Asia and S&P Global. On 10 November the board approved capital appropriations of about
+US$40.93bn for capacity and technology, a quarterly dividend of NT$9.0 a share and up to $500
+million for a new strategic investment company, the 6-K shows. The same board approved investments
+of up to $500 million each in Anthropic, at its initial public offering price, and in OpenAI Group,
+which ties the foundry to two of its customers’ customers (Andra Markets 2026-130). Annual capacity
+for the 2nm family is to more than double in 2027.
+
+board, 10 Nov:
+$40.9bn
+
+The expansion abroad has a price. TSMC said in October that its second fab in Arizona has finished
+Arizona fab 2:
+construction and is installing tools, with volume production now expected in the third quarter of 2027,
+volume in Q3 2027 ahead of the previous schedule; TrendForce reported in March that the site’s first four fabs were fully
+booked. Overseas fabs cost more to run, and management now puts their drag on gross margin at about
+2 points this year, widening to 3 to 4 points later in the five-year plan as more US capacity starts. Talks
+with Elon Musk over his ‘Terafab’ in Texas add another possible site; Wei said in October that such a
+plant ‘has got to be run by TSMC’, and no agreement has been announced. Each new fab outside
+Taiwan lowers the political risk and the margin together, which is the trade-off the share price has to
+weigh. One smaller item: on 12 November TSMC disclosed that employee personal data had been
+exposed through a cloud provider, with no evidence its own systems were breached.
+
+2.5 The Island’s Economy
+37th month
+of growth
+
+CBC: 2% for
+ten meetings
+
+Exports at records, a currency going the other way
+
+Taiwan’s trade figures carry the same message. Exports were US$92.73 billion in November, up 44.8%
+on a year, the 37th month of growth and the second-highest month on record after October’s $96.76
+billion, the Ministry of Finance reported on 9 December, according to Focus Taiwan and the Taipei
+Times. Electronic components rose 54.8% to a monthly record and information and communications
+products 47.4%, and shipments to the United States, Europe and Japan all set records. Imports rose
+59.9% to a record $76.84 billion, much of it the equipment for new fabs. November did fall short of
+the ministry’s own forecast of $94.2 to $96.7 billion, and it expects December exports to rise 40% to
+46%. Export orders, a lead indicator, hit a record $123.82 billion in October, up 78.3%, and the
+Ministry of Economic Affairs forecast $115.0 to $118.7 billion for November. The order book is still
+growing faster than shipments.
+The currency is moving against the trade surplus. The Taiwan dollar has lost 5.4% against the US
+dollar this year and touched 33.19 on 26 November, its weakest of 2026, as the Fed raised rates twice
+(Andra Markets 2026-154 and 2026-158) and foreign investors sold Taiwanese shares. The central
+bank has held its rate at 2% for ten meetings and decides again on 17 December; consumer prices have
+run above its 2% alert level for six months, and two board members voted for a rise in September,
+according to Commerzbank, while Fubon and SinoPac economists expect a small increase. Exhibit 3
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+overseas drag
+≈ 2%, then 3-4%
+
+TSMC AND THE MARKET IT CARRIES
+
+3 OF 6
+
+below the MoF’s
+$94.2-96.7bn
+
+ADR +8.9% v
+Taipei +29.7%
+
+shows the other side of the same flow. The premium that New York investors pay for TSMC’s ADR
+over its Taipei shares averaged 20.5% in January and 5.8% so far in December, which is why the ADR
+is up only 8.9% this year while the Taipei shares are up 29.7%. Foreign money has been leaving
+through both doors.
+Exhibit 3. Premium of TSMC’s New York ADR over its Taipei shares in 2026 (%, five-day average)
+ADR premium over Taipei shares
+30%
+
+20.5% in Jan
+5.8% in Dec
+
+New York cools on the ADR
+
+25%
+20%
+15%
+10%
+
+near its low
+of the year
+
+5%
+
+5%
+0%
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes of TSM and 2330.TW, converted at USD/TWD (TWD=X). One ADR equals five shares. Weekly
+observations of a five-day average; Taipei closes before New York opens, so daily premiums mix two sessions. Andra Markets arithmetic.
+
+3.0 The Sell-Off
+7 Dec: −2,077
+points
+
+One company, forty per cent of a market
+
+The selling has come in bursts. On 4 December the TAIEX fell 2.57% to 40,963.46 on fears of tighter
+US scrutiny of chip exports after the Nvidia case, and on Monday 7 December it lost 2,077.18 points,
+or 5.07%, to close at its low of 38,886.28, the fourth-steepest points fall on record, Focus Taiwan
+reported. TSMC fell 5.31% to NT$2,140 and alone accounted for about 960 points of the decline; the
+electronics sub-index fell 5.55%. Taiwan’s Ministry of Economic Affairs said it was ‘reviewing
+supporting measures to expand export controls on advanced chips’, Business Today reported, after
+Nvidia acknowledged that some of its chips had reached China (Andra Markets 2026-152 and 2026147). Then, on 11 December, after Wall Street’s fall, the index lost another 5.31% to 36,814.39, with
+TSMC down 4.74%, MediaTek 8.17% and Delta Electronics 8.61% (Andra Markets 2026-155).
+Because TSMC is more than 40% of the market’s value, Taiwan cannot diversify away from it.
+
+TSMC ≈ 960
+index points
+
+Exhibit 4. Every TAIEX session with a move of 4% or more since 1 November 2026 (%)
+
++4.9%
+
+9 Nov
+16 Nov
+
+−6.0%
+−4.4%
+
+19 Nov
+20 Nov
+
++8.99% on
+24 Nov
+
+−4.5%
+
+6 Nov
+
+−6.2%
++9.0%
+
+24 Nov
+
+7 down,
+3 up
+
+−4.8%
+
+25 Nov
+
++4.6%
+
+30 Nov
+7 Dec
+
+−5.1%
+
+11 Dec
+
+−5.3%
+
+−7.5%
+
+−5.0%
+
+volatility at twice the year’s pace
+−2.5%
+
+0.0%
+
++2.5%
+
++5.0%
+
++7.5%
+
++10.0%
+
+Source: Yahoo Finance daily closes; 11 December close taken the same day. Ten such sessions in 30 trading days, against ten in the first
+ten months of 2026. Andra Markets arithmetic.
+
+57% v 29%
+annualised
+
+Exhibit 4 counts the swings. In the 30 sessions since 1 November the TAIEX has moved by 4% or
+more ten times, seven down and three up, including a 6.23% fall on 20 November and an 8.99% rise
+on 24 November; in the first ten months of the year there were also ten. Measured as annualised
+volatility of daily changes, that is about 57% since November against 29% before it, on our arithmetic.
+For the year the index is still up about 27%, and Exhibit 5 shows how unevenly the gains are spread.
+MediaTek has more than doubled, TSMC is up 29.7% in Taipei, but Hon Hai, the largest server
+assembler, is down 10.6% and Delta Electronics, the power-supply maker that led the first half, is 62%
+below its May high. The market is paying for chips, not for the boxes built around them, the same split
+we found in memory (Andra Markets 2026-170).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TSMC AND THE MARKET IT CARRIES
+
+4 OF 6
+
+MediaTek
++143.7%
+
+Exhibit 5. Taiwan’s largest technology shares and benchmarks, change in 2026 to 11 December (%)
++143.7%
+
+MediaTek
+TSMC, Taipei
+
++29.7%
+
+Philadelphia chip index
+
++29.4%
+
+TAIEX
+
++27.1%
++8.9%
+
+TSMC ADR, New York
+
++3.2%
+
+S&P 500
+−0.8%
+
+Delta Electronics
+Hon Hai
+
+ADR lags its
+own shares
+
+chips over boxes
+
+−10.6%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
++100.0%
+
++125.0%
+
++150.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026, in local currency (TSM ADR and the indices in their own
+units). Andra Markets arithmetic.
+
+3.5 What to Watch
+Dec needs
+≈ $17-19bn
+
+A rate decision, an order book, a December
+
+The next weeks bring the tests in order. The central bank meets on 17 December, the same day Micron
+guides on memory (Andra Markets 2026-170); a rise of 12.5 basis points would be its first since 2024
+and would support the currency. The Ministry of Economic Affairs publishes November export orders
+later this month, against its forecast of $115.0 to $118.7 billion. TSMC reports December revenue in
+early January, and the month needs to come in around $18 billion for the quarter to land at the middle
+of guidance. The fourth-quarter results follow in mid-January, on a date the company has not yet
+announced, and with them the 2027 capital budget and the first full-year growth target. For a stock
+trading on export headlines, the January call is the next chance for the numbers to speak.
+
+Q4 results:
+date not set
+
+Exhibit B. Dates for TSMC and Taiwan
+
+Date
+
+Event
+
+What it tells us
+
+17 December
+
+Central bank policy meeting
+
+Rate at 2.00%; a rise of 12.5 bp is debated
+
+17 December
+
+Micron results
+
+Memory prices into 2027 (Andra Markets 2026-170)
+
+Late December
+
+November export orders (MOEA)
+
+Forecast $115.0-118.7bn; October $123.82bn
+
+Early January
+
+TSMC December revenue (6-K)
+
+≈ $17-19bn needed for the Q4 guide
+
+Mid-January
+
+TSMC Q4 2026 results
+
+2027 capex and growth; date not yet announced
+
+11 March 2027
+
+Ex-dividend, NT$9.0 a share
+
+Record 17 March, paid 8 April
+
+Sources: Central Bank of the Republic of China (Taiwan) 2026 meeting schedule; TSMC board resolutions, Form 6-K, 10 November
+2026; Ministry of Economic Affairs forecast via Focus Taiwan. December revenue range is Andra Markets arithmetic from the guidance.
+
+4.0 Our Reading
+fundamentals
+intact
+
+The business is fine; the price of the island is not
+
+Nothing in TSMC’s filings this autumn suggests the business is slowing: November was its secondbest month, the fourth quarter is on course for guidance, margins remain above 65% through a costly
+node change and the order book on the island is still at records. What has changed is the price investors
+put on owning it. The sell-off is about where the chips go and who may buy them, the export review,
+the Nvidia case and the AI trade’s week of doubt, and about a Taiwan dollar that foreigners are leaving.
+We would separate the two. TSMC at NT$2,010 is a growing company priced with a geopolitical
+discount, while the TAIEX is a leveraged bet on that one company and its suppliers. We would watch
+two signals of whether the discount is widening or closing: the ADR premium in New York, now near
+its lowest of the year, and the Taiwan dollar after the central bank’s decision on 17 December.
+
+reading: the growth is real and still accelerating. the discount is political
+and about money leaving. own TSMC on its numbers, not the TAIEX
+for its swings
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TSMC AND THE MARKET IT CARRIES
+
+5 OF 6
+
+watch: ADR
+premium, TWD
+
+Methodology and Source Notes
+Method. This report is based on TSMC’s monthly revenue reports from January 2025 to 10 December 2026, its third-quarter 2026
+results and management report of 15 October, its board resolutions of 10 November and its disclosure of 12 November, all filed with
+the SEC on Form 6-K and read via EDGAR. Comments from the third-quarter call (the 44% growth estimate, the Q2 gross margin,
+capex, 2nm capacity, Arizona and overseas dilution, the Terafab remarks) are from coverage by CRN Asia, S&P Global, Taiwan News,
+Tom’s Hardware, SCMP and TrendForce, not from a transcript we read in full. Trade, export orders and market moves are from Focus
+Taiwan, the Taipei Times, Trading Economics and Business Today; the central bank’s schedule is from its website and the rate views
+from Commerzbank via FXStreet and Focus Taiwan. Prices are Yahoo Finance daily closes; the TAIEX close of 11 December was
+taken the same day. Dollar conversions of monthly revenue use Yahoo’s monthly average USD/TWD and are approximate; Yahoo’s
+daily FX bars may be stamped a day off. The ADR premium compares closes in two time zones. Calculations marked Andra Markets
+arithmetic use rounded figures. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. TSMC (Form 6-K filings via SEC EDGAR); Taiwan Ministry of Finance and Ministry of Economic Affairs via
+Focus Taiwan, the Taipei Times and Trading Economics; Central Bank of the Republic of China (Taiwan); CRN Asia; S&P Global;
+TrendForce; Business Today; FXStreet; Yahoo Finance; Andra Markets 2026-130, 2026-147, 2026-152, 2026-154, 2026-155, 2026158 and 2026-170.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TSMC AND THE MARKET IT CARRIES
+
+6 OF 6

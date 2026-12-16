@@ -1,0 +1,856 @@
+Andra Markets · Global Markets Research
+Rates · US Treasuries
+
+Thematic Research
+Report No. 2026-220 · Tuesday, 15 December 2026
+
+Analysis · Treasury Supply and the Term Premium
+
+More Bills, Same Premium:
+Treasury Supply Into 2027
+The deficit is running 28% above last year, Treasury plans to borrow $800 billion in the
+first quarter of 2027 and bills are the largest share of the debt since early 2021. Yet the
+New York Fed’s term premium is lower than it was in January and the December long-bond
+auctions were among the cleanest of the year. This report follows the money from the deficit
+to the auction and asks when supply starts to be priced.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The federal deficit for the first two months of fiscal 2027 was $586.6 billion,
+bills: 74% of
+new debt
+
+28% more than a year earlier, according to the Monthly Treasury Statement: receipts fell 1.9% after the
+loss of most tariff revenue and outlays rose 9.6%, with net interest up 17.6%. Treasury has paid for it
+with bills. Since 30 September bills account for $491 billion of a $663 billion rise in marketable debt,
+and their share reached 23.4% in November, the highest since January 2021. Coupon sizes have not
+changed since 2024 and Treasury says they will hold ‘for the next several quarters’. The market is not
+charging for the supply it can see: the New York Fed’s ACM term premium was 0.56 percentage points
+on 11 December, below the 0.75 of the end of 2025, so the whole of this year’s 66 basis point rise in its
+fitted ten-year yield is the expected path of short rates. The premium is waiting for February, when
+Treasury may start to raise coupon sizes.
+Deficit, Oct-Nov 2026
+
+Bill share of marketable
+
+$587bn
+
+debt
+
+ACM 10y term premium,
+11 Dec
+
+23.4%
+
+0.56 pp
+
+30 Nov; highest since Jan
+2021
+
+0.75 at end-2025; peak
+0.98 on 7 Oct
+
++28% on a year earlier;
+MTS
+
+Oct-Nov
+$587bn vs
+$458bn
+
+ACM 0.75 →
+0.56
+
+Borrowing, Jan-Mar 2027
+
+$800bn
+Treasury estimate of 2 Nov
+
+Exhibit 1. US ten-year yield and its expected-path component, ACM model, since January 2024 (%; term premium, pp)
+US 10Y FITTED (R1) 4.91
+
+EXPECTED PATH 10Y (R1) 4.35
+
+Oct: 5.27% fitted
+
+premium negative in 2024
+
+the gap is
+the premium
+
+5.00
+4.91
+4.50
+
+4.35
+
+4.00
+3.50
+
+ACM ten-year term premium (pp)
+
+back near
+June’s low
+
+1.0
+0.5
+0.0
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+NY FED ACM, DAILY, 02JAN2024-11DEC2026
+
+Andra Markets
+
+Source: Federal Reserve Bank of New York, ACM term structure model, daily estimates, 2 January 2024 to 11 December 2026. The fitted
+yield is the model’s ten-year yield; the expected path is its risk-neutral yield.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MORE BILLS, SAME PREMIUM
+
+1 OF 6
+
+1.0 The Deficit
+FY26: $1.99trn
+FY25: $1.78trn
+
+Less tariff money, more interest and defence
+
+The government ran a deficit of $1.99 trillion in fiscal 2026, which ended in September, against $1.78
+trillion the year before, and the new fiscal year has started worse. In October and November the deficit
+was $586.6 billion, against $457.6 billion a year earlier. Three lines explain most of the gap. Customs
+duties brought in $39.1 billion, 37% less, after the Supreme Court struck down the emergency tariffs
+on 20 February. National defence spending rose 24% to $205.6 billion with the cost of the Iran war.
+And net interest rose 17.6% to $210.2 billion, more than defence. Interest is the line that does not
+reverse: the average rate on marketable debt was 3.625% in November, up every month since January’s
+3.348%, as notes issued at 1% and 2% in 2020 and 2021 roll into a market that pays near 4.7%.
+
+customs
+−37%
+
+Exhibit A. The first two months of fiscal 2027 against fiscal 2026 ($ billion)
+
+October-November
+
+FY2027
+
+FY2026
+
+Change
+
+Receipts
+
+726.0
+
+740.4
+
+−1.9%
+
+of which customs duties
+
+39.1
+
+62.1
+
+−37.0%
+
+1,312.7
+
+1,198.0
+
++9.6%
+
+of which national defence
+
+205.6
+
+165.4
+
++24.3%
+
+of which net interest
+
+210.2
+
+178.7
+
++17.6%
+
+Deficit
+
+586.6
+
+457.6
+
++28.2%
+
+3.625%
+
+3.382%
+
++24 bp
+
+Outlays
+
+Average rate on marketable debt, November
+
+Sources: Bureau of the Fiscal Service, Monthly Treasury Statement for November 2026 (Tables 1, 3 and 9); Treasury Average Interest
+Rates on U.S. Treasury Securities. Andra Markets arithmetic.
+
+Exhibit 2. Federal budget deficit by fiscal year, 2019 to 2026 ($ trillion)
+3.50
+
+3.13
+
+3.00
+
+2.77
+
+the pandemic years
+
+the highest
+outside the
+pandemic
+
+2.50
+2.00
+
+1.70
+
+1.78
+
+FY2024
+
+FY2025
+
+1.99
+
+1.38
+
+1.50
+1.00
+
+1.83
+
+0.98
+
+0.50
+0.00
+
+FY2019
+
+FY2020
+
+FY2021
+
+FY2022
+
+FY2023
+
+FY2026
+
+Source: U.S. Treasury, Monthly Treasury Statement, via FRED (FYFSD). Fiscal years end on 30 September.
+
+2.0 How It Is Financed
+
+TGA peak
+$1.025trn
+
+7-year goes
+quarterly
+
+Bills now, coupons later
+
+Treasury told the market on 2 November that it expects to borrow $618 billion from private investors
+in the October to December quarter and $800 billion in January to March, when it also plans to build
+its cash balance to $1 trillion. Two days later it held its note and bond sizes where they have been since
+2024, raising only $28 billion of new cash at the November refunding, and said it expected to keep
+them there ‘for the next several quarters’. The rest comes from bills. Marketable debt rose $663 billion
+between 30 September and 30 November and bills supplied $491 billion of it, three-quarters; on
+Monday Treasury sold $95 billion of three-month and $82 billion of six-month bills in a single
+afternoon. It is a deliberate choice: bills are cheaper while the curve is flat, money-market funds want
+them, and the Fed is buying them to keep reserves ample (Andra Markets 2026-164).
+There is a limit to how long this can last. The bill share is above the 15% to 20% range that the
+Treasury Borrowing Advisory Committee recommended in 2020, and every quarter of $600 to $800
+billion of borrowing done mostly in bills pushes it higher. Treasury has started to prepare the ground: it
+will turn the seven-year note into a quarterly new issue from March 2027, which makes room to
+lengthen, and it says it is ‘monitoring’ Fed bill purchases and private demand while it evaluates
+‘potential future changes’ to coupon sizes. Dealers read the November wording as increases from the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MORE BILLS, SAME PREMIUM
+
+2 OF 6
+
+$618bn Oct-Dec
+$800bn Jan-Mar
+
+next refunding
+3 Feb 2027
+
+second half of fiscal 2027 (Andra Markets 2026-164). The next refunding statement is due on
+3 February 2027; an increase then, or guidance towards one, is the event the long end has not yet had
+to price.
+Exhibit 3. Treasury bills as a share of marketable debt outstanding, month-end, since January 2019 (%)
+Bill share
+
+June 2020: 25.5%
+
+28%
+25%
+
+23%
+
+22%
+20%
+
+23.4% in Nov,
+highest since
+Jan 2021
+
+20%: top of TBAC’s 2020 range
+
+18%
+
+2023: the bill surge
+
+15%
+12%
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Bureau of the Fiscal Service, Monthly Statement of the Public Debt, Table I (marketable securities, total), January 2019 to
+November 2026. Andra Markets arithmetic.
+
+3.0 The Term Premium
+ACM −19 bp
+in 2026
+
+Two models, two answers
+
+The term premium is the extra yield investors want for a ten-year note over a string of short bills, and it
+cannot be observed, only estimated. The two estimates most used disagree about 2026. The New York
+Fed’s ACM model, which fits the curve alone, puts the premium at 0.56 percentage points on 11
+December, down from 0.75 at the end of 2025; it peaked at 0.98 on 7 October and was 0.45 on 29
+June. On that model the ten-year’s rise this year is all expected policy: the risk-neutral yield rose 85
+basis points to 4.35%. The Fed Board’s Kim-Wright model, which also uses survey forecasts of rates
+and is the FRED series cited in 2026-164, has the premium at 0.90 on 4 December, up 33 basis points
+on the year, with a high of 1.10 on 5 October. Both agree on the shape: up into October, sharply down
+since. That is the opposite of what a supply story predicts, since supply has risen through the autumn.
+
+Kim-Wright
++33 bp
+
+Exhibit 4. Ten-year term premium on two models since January 2025 (percentage points)
+Kim-Wright (Fed Board)
+
+ACM (New York Fed)
+
+a gap of
+35 bp
+
+both peak in early October
+
+1.0
+
+0.9
+
+0.8
+0.6
+
+0.6
+
+0.4
+0.2
+0.0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Federal Reserve Bank of New York (ACM, daily to 11 December 2026); Board of Governors, Kim-Wright model via FRED
+(THREEFYTP10, daily to 4 December 2026).
+
+Exhibit B. What moved the ten-year in 2026, two models (%)
+
+31 Dec 2025
+
+October peak
+
+Latest
+
+Change in 2026
+
+ACM fitted ten-year yield
+
+4.24
+
+5.27 (7 Oct)
+
+4.91 (11 Dec)
+
++66 bp
+
+ACM expected-path yield
+
+3.50
+
+4.29 (7 Oct)
+
+4.35 (11 Dec)
+
++85 bp
+
+ACM term premium
+
+0.75
+
+0.98 (7 Oct)
+
+0.56 (11 Dec)
+
+−19 bp
+
+Kim-Wright term premium
+
+0.57
+
+1.10 (5 Oct)
+
+0.90 (4 Dec)
+
++33 bp
+
+Par ten-year yield, Treasury
+
+4.18
+
+5.31 (5 Oct)
+
+4.86 (14 Dec)
+
++68 bp
+
+Sources: Federal Reserve Bank of New York (ACM); FRED (THREEFYTP10); U.S. Treasury daily par yield curve. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MORE BILLS, SAME PREMIUM
+
+3 OF 6
+
+4.0 The Auctions
+
+30y indirects
+63% → 69%
+
+Dealers carried less in 2026
+
+If supply were overwhelming demand, it would show first at the auctions, in tails and in the share left
+with primary dealers. It has not. Across the twelve ten-year auctions of 2026 dealers took 8.4% on
+average, against 11.0% in 2025, and at the thirty-year 9.6% against 13.2%; indirect bidders, the
+category that includes foreign central banks and fund managers bidding through dealers, took 68.8% of
+thirty-year bonds against 63.4%. The worst result of the autumn came in November, when the new tenyear cleared at 5.020% with 9.8% left to dealers and a bid-to-cover of 2.46. December was better: $58
+billion of three-year notes at 4.819% with a bid-to-cover of 2.74, the ten-year reopening at 4.977%
+with dealers left with 4.0% and the thirty-year at 5.300% with 8.1%. Demand is buying yield; at 5% on
+the long bond there is plenty of it.
+
+10y: dealers
+11.0% → 8.4%
+
+Exhibit 5. Share of ten- and thirty-year auctions left with primary dealers, January 2025 to December 2026 (% of
+competitive awards)
+30Y DEALER SHARE (R1) 8
+
+Dec: 4.0% at
+the ten-year
+
+10Y DEALER SHARE (R1) 4
+
+2.2% and 2.5% in Sep-Oct
+
+15
+10
+8
+
+5
+
+4
+
+Ten-year indirect bidders (%)
+50
+
+0
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+TREASURYDIRECT, JAN2025-DEC2026
+
+Andra Markets
+
+Source: U.S. Treasury auction results (TreasuryDirect), 48 ten- and thirty-year nominal auctions, new issues and reopenings. Lower
+panel: ten-year indirect bidders.
+
+Exhibit C. Long-end auctions since the October peak in yields
+
+Auction
+
+Size
+
+High yield
+
+Bid-to-cover
+
+Indirect
+
+Direct
+
+Dealers
+
+10-year reopening, 7 Oct
+
+$39bn
+
+5.300%
+
+2.77
+
+80.3%
+
+17.1%
+
+2.5%
+
+30-year reopening, 8 Oct
+
+$22bn
+
+5.618%
+
+2.54
+
+72.3%
+
+20.9%
+
+6.8%
+
+20-year reopening, 21 Oct
+
+$13bn
+
+5.469%
+
+2.73
+
+58.2%
+
+31.6%
+
+10.3%
+
+10-year new issue, 10 Nov
+
+$42bn
+
+5.020%
+
+2.46
+
+61.2%
+
+29.0%
+
+9.8%
+
+30-year new issue, 12 Nov
+
+$25bn
+
+5.441%
+
+2.36
+
+68.1%
+
+20.5%
+
+11.4%
+
+20-year new issue, 18 Nov
+
+$16bn
+
+5.459%
+
+2.63
+
+60.2%
+
+26.7%
+
+13.1%
+
+10-year reopening, 8 Dec
+
+$39bn
+
+4.977%
+
+2.64
+
+73.4%
+
+22.6%
+
+4.0%
+
+30-year reopening, 10 Dec
+
+$22bn
+
+5.300%
+
+2.57
+
+70.8%
+
+21.1%
+
+8.1%
+
+Source: U.S. Treasury auction results via TreasuryDirect. Shares are of competitive awards within the offering amount. Andra Markets
+arithmetic.
+
+4.5 Who Absorbs It
+Fed holdings
+$4.60trn
+
+Money funds, the Fed and price-sensitive buyers
+
+The buyers of the extra debt are not the ones who bought it a decade ago. Bills go to money-market
+funds and to the Fed, whose Treasury holdings have risen from $4.23 trillion at the end of 2025 to
+$4.60 trillion through its reserve-management bill purchases (Andra Markets 2026-164). Notes and
+bonds go increasingly to private, price-sensitive buyers. Foreign official holders, mostly central banks,
+cut their Treasuries by $203 billion between December and September, and Japan, still the largest
+holder, has sold for five straight months; the gains were booked in the United Kingdom and the
+Cayman Islands, where hedge funds and custodians trade. A buyer base that needs a price is one that
+will ask for a premium once coupon supply rises; it did so in 2023, and the October data on foreign
+holdings, due later this month, are the next read on how much of it there is.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MORE BILLS, SAME PREMIUM
+
+4 OF 6
+
+official
+holders −$203bn
+
+Exhibit 6. The Treasury par yield curve on three dates in 2026 (%)
+5 Oct 2026, yield high
+
+14 Dec 2026
+
+31 Dec 2025
+
+flat to 7 years,
+then up
+
+6.0%
+5.7%
+
+5.5%
+
+5.2%
+
+the front end rose most
+
+5.0%
+
+4.8%
+
+4.5%
+4.0%
+
+20-year above 30-year
+
+3.5%
+3m
+
+6m
+
+1y
+
+2y
+
+3y
+
+5y
+
+7y
+
+10y
+
+20y
+
+30y
+
+Source: U.S. Treasury, daily par yield curve rates, 31 December 2025, 5 October 2026 and 14 December 2026.
+
+2s10s 14 bp
+
+Exhibit 6 shows where supply would bite. Between three months and seven years the curve on Monday
+was almost flat, from 4.39% to 4.76%, because that is the stretch the Fed controls and where bills and
+short notes are absorbed easily. The ten-year was 4.86%, 14 basis points over the two-year, and the
+twenty-year 5.28%, still above the thirty-year’s 5.24%, a sign of how thinly the twenty-year trades. If
+Treasury moves issuance out of bills, the extra duration lands between ten and thirty years, the part of
+the curve where the term premium lives and where the dealer shares in Exhibit 5 would show the strain
+first.
+
+5.0 Our Reading
+watch:
+3 Feb 2027
+
+The premium waits for February
+
+The curve is pricing the Fed, not the Treasury. The two-year has risen 125 basis points this year to
+4.72%, the ten-year 68 to 4.86% and the thirty-year 40 to 5.24%, and the Fed’s new projections show
+the funds rate at 4.6% at the end of 2027, two more quarter-point hikes. As long as Treasury finances
+the deficit with bills, the duration the private market must absorb grows slowly, demand at 5% is deep
+and the premium falls when the Fed looks credible. That changes when coupon sizes rise. We expect
+Treasury to signal increases in February or May and to raise sizes in the second half of 2027; on our
+reading of the 2023 episode, when the ACM premium rose by about a point in under three months after
+the August refunding, an announcement could add 25 to 50 basis points to the ten-year premium. Bills
+buy time; they do not remove the bill. We would own the five-year over the thirty-year into the
+refunding.
+Exhibit D. The supply calendar into the 2027 refunding, as Treasury set it out on 4 November
+
+When
+
+What
+
+Size or estimate
+
+December 2026
+
+Shorter-dated bill sizes cut after the mid-December tax date
+
+December 2026
+
+Five-year TIPS reopening
+
+Nov 2026 to Jan 2027
+
+Buybacks of off-the-run debt, liquidity and cash management
+
+up to $95bn
+
+January 2027
+
+Bill sizes raised across the curve; ten-year TIPS new issue
+
+$21bn TIPS
+
+Late January 2027
+
+Cash balance peak
+
+Jan to Mar 2027
+
+Privately-held net marketable borrowing
+
+3 February 2027
+
+Next quarterly refunding statement
+
+March 2027
+
+Seven-year note becomes a quarterly new issue
+
+n/a
+$24bn
+
+$1.025trn ± $50bn
+$800bn
+coupon sizes
+$44bn a month now
+
+Sources: U.S. Treasury, Marketable Borrowing Estimates (2 November 2026) and Quarterly Refunding Statement (4 November 2026).
+
+reading: a $2 trillion deficit financed in bills has not yet reached the
+term premium; the long end prices the Fed. the premium is waiting for
+coupon increases, likeliest signalled from 3 February 2027
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MORE BILLS, SAME PREMIUM
+
+5 OF 6
+
++25 to 50 bp
+if sizes rise
+
+Methodology and Source Notes
+Method. This report is based on the Monthly Treasury Statement for November 2026 and fiscal-year deficits via FRED (FYFSD); the
+Monthly Statement of the Public Debt for January 2019 to November 2026, from which we compute the bill share of marketable debt;
+Treasury’s average interest rates; the Treasury borrowing estimate of 2 November and refunding statement of 4 November 2026;
+auction results from TreasuryDirect; the U.S. Treasury daily par yield curve to 14 December; the New York Fed’s ACM model (daily,
+to 11 December) and the Board’s Kim-Wright estimate via FRED (to 4 December); and the FOMC’s December Summary of
+Economic Projections. Term premia are model estimates, and the two models differ by about 35 basis points. Secondary or
+interpretive: the Treasury Borrowing Advisory Committee’s 15% to 20% range (its 2020 recommendation, not re-read for this report),
+the dealers’ reading of Treasury’s guidance (from 2026-164), the attribution of lower customs receipts to the tariff ruling, and the 2023
+analogy behind our 25 to 50 basis point estimate, which is Andra Markets judgement. Calculations marked Andra Markets arithmetic
+use published figures. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. U.S. Treasury (Monthly Treasury Statement, Monthly Statement of the Public Debt, Average Interest Rates, par
+yield curve, borrowing estimates, quarterly refunding statement); TreasuryDirect; Federal Reserve Bank of New York; Board of
+Governors via FRED; Federal Open Market Committee; Treasury Borrowing Advisory Committee; Andra Markets 2026-164.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MORE BILLS, SAME PREMIUM
+
+6 OF 6

@@ -1,0 +1,772 @@
+Andra Markets · Global Markets Research
+Commodities · Natural Gas
+
+Thematic Research
+Report No. 2026-172 · Friday, 11 December 2026
+
+Analysis · Gas Into Winter
+
+Cheaper Gas, Emptier Tanks:
+Europe Drains Its Storage as US
+LNG Caps the Price
+Europe’s benchmark gas price has fallen 29% since the end of October, to about €74 per
+megawatt-hour, while its storage sites have emptied faster than in any early winter on
+record and stand near 59% full. American LNG explains both. In the United States the
+same week brought the opposite move: Henry Hub futures jumped 9% to $4 on a cold
+forecast. This report reads the two markets, the weather and what the bill means for
+European inflation.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The front-month Dutch TTF contract closed at €103.94 per megawatt-hour on
+storage: 74.96%
+→ ~59%
+
+30 October, its highest since December 2022, and traded at €73.68 on the afternoon of 11 December,
+on course for a fourth weekly loss. Over the same six weeks EU storage fell from a peak of 74.96% to
+about 59%, and Germany’s dropped below half full on 3 December, five weeks earlier than in any
+winter since 2011. The price fell because the gas kept arriving: US terminals loaded a record of about
+12 million tonnes of LNG in November, more than three-quarters of it for Europe, and the political
+news from Washington and Jerusalem this week took more of the war premium out. In the United
+States January futures rose 8.9% to $3.974 on 10 December, the first touch of $4 since January, even
+though storage holds 169 billion cubic feet more than the five-year average. Europe is buying this
+winter’s calm with next summer’s refill, and the forward curve is already charging for it.
+TTF front month, 11 Dec
+
+EU storage, 10 Dec
+
+Germany storage, 7 Dec
+
+Henry Hub Jan, 11 Dec
+
+€73.68
+
+~59%
+
+46.6%
+
+$4.01
+
+−29% from €103.94 on 30
+Oct
+
+73.7% a year earlier (3
+Dec)
+
+lowest for the date since
+2011
+
++8.9% on 10 Dec; EIA
+winter view $2.87
+
+−29% from the
+30 Oct close
+
+Henry Hub
++8.9% in a day
+
+Exhibit 1. Dutch TTF front-month gas since January 2025 (€ per MWh; daily change, %)
+TTF FRONT MONTH, €/MWH (R1) 73.7
+
+30 Oct: €103.94
+
+war premium
+since 28 Feb
+
+100.0
+80.0
+
+a year ago: €26.60
+
+73.7
+
+4 weekly
+losses
+
+60.0
+40.0
+
+Daily change (%)
+25
+0
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 02JAN2025-11DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance (TTF=F) daily closes, 2 January 2025 to 11 December 2026 (11 December intraday, 16:51 UTC). Lower panel:
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHEAPER GAS, EMPTIER TANKS
+
+1 OF 6
+
+1.0 The Paradox
+x2.8 a
+year ago
+
+House vote,
+Eisenkot PM
+
+A falling price and an emptying store
+
+When we last wrote on European gas, TTF had just crossed €100 for the first time since 2022 and
+storage was the lowest for the season since records began (Andra Markets 2026-68). Six weeks later
+the second half of that sentence is worse and the first has reversed. The contract closed at €103.94 on
+30 October and has fallen in each of the four weeks since, to €78.14 on 10 December and €73.68 in
+Friday afternoon trading, its lowest since early October. It is still almost three times the €26.60 of a
+year ago, so this is a correction from a crisis level, not a return to normal. What has changed is the
+supply in the pipe, not the supply in the ground: storage has been drawn down at a record pace
+precisely while prices fell.
+Three forces did it. The first is LNG: European regasification ran at about 480 million cubic metres a
+day this week, according to Prestige Business Solutions, with US cargoes that might have gone to Asia
+heading to Europe instead. The second is Norway, whose pipeline nominations recovered to 337 mcm
+a day after maintenance and outages. The third is politics. On Thursday the US House narrowly passed
+a resolution to halt the war on Iran without congressional authorisation, and in Jerusalem Gadi
+Eisenkot unseated Benjamin Netanyahu as prime minister by 58 votes to 50; traders read both as
+lowering the risk of new strikes around Hormuz, as they did for oil (Andra Markets 2026-163). On
+Friday TTF fell 5.7% from Thursday’s close as Brent lost more than 6%.
+
+highest since
+Dec 2022
+
+intake ≈ 480
+mcm a day
+
+Exhibit A. EU and German gas storage through the autumn (% of working capacity)
+
+Gas day
+
+EU
+
+Germany Note
+
+24 Oct
+
+74.6
+
+61 (23 Oct) lowest for the date since 2009 (2026-68)
+
+27 Oct
+
+74.96
+
+31 Oct
+
+74.62
+
+n/a relaxed 80% target for 1 Nov missed
+
+3 Dec
+
+62.54
+
+49.22 Germany below half full, five weeks early
+
+5 Dec
+
+61.33
+
+47.95 net draw about 6.3 TWh a day
+
+7 Dec
+
+60.11
+
+46.63 record withdrawals for the date
+
+10 Dec
+
+< 59
+
+3 Dec 2025
+
+73.66
+
+61.75 the season’s peak, lowest German peak since 2011
+
+n/a about 20 points below the five-year norm
+65.61 a year earlier, for comparison
+
+Sources: Gas Infrastructure Europe AGSI+ as reported by bne IntelliNews via Yahoo (5 December), Global Energy Flow (6 December),
+Prestige Business Solutions (10 December), Tradingpedia (11 December) and EnergyRiskIQ; Andra Markets 2026-68.
+
+1.5 The Drawdown
+
+France 62.41%,
+also a record low
+82 days:
+about 22 Feb
+
+Record withdrawals, five weeks early
+
+The detail in Gas Infrastructure Europe’s data is stark. EU stores gave up a gross 157.9 terawatt-hours
+between the start of the heating season on 28 October and 3 December, 45% more than the 2021-2025
+average for the same days, according to bne IntelliNews. Germany, which holds 247.4 TWh of
+working capacity, more than a fifth of the EU’s 1,132 TWh, drew 33.0 TWh, 57% more than its fiveyear average, and France 34.6 TWh, 73% more. On 3 December alone EU gross withdrawals reached
+7.98 TWh, the highest for the date on record. France was 62.41% full, a record low for the date, and
+the Netherlands 53.11%. Cold, windless days in November did it: gas-fired power filled the gap left by
+wind, on top of heating demand.
+At the past week’s average net draw of 1.49 TWh a day, the 121.7 TWh left in German storage would
+last 82 days, until around 22 February, bne calculated; that is not a forecast, since draws slow when it
+warms, but it shows how little room a cold February would leave. Berlin has acted at the margin. The
+economy ministry ordered state-owned SEFE in September to buy and store an extra 8 TWh by 15
+December, about three percentage points of German capacity, and the cabinet approved on 11
+November a draft law for a 24 TWh strategic reserve, to be built from 2027. Brussels went the other
+way: on 2 December the Commission proposed letting the 90% filling target lapse at the end of 2027,
+after Germany and the Netherlands argued that it told sellers Europe had to buy. The obligation still
+applies to next year’s refill.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHEAPER GAS, EMPTIER TANKS
+
+2 OF 6
+
++45% vs the
+2021-25 average
+
+SEFE: +8 TWh
+by 15 Dec
+
+Exhibit 2. Gas storage on 3 December: EU and Germany, 2021, 2025 and 2026 (% full)
+2021
+
+2025
+
+2026
+
+Germany: first time below half
+
+80.0%
+
+73.7%
+66.1%
+
+65.6%
+
+63.7%
+
+62.5%
+
+60.0%
+
+Germany 16 pts
+below last year
+
+49.2%
+
+40.0%
+20.0%
+0.0%
+
+EU
+
+Germany
+
+Source: Gas Infrastructure Europe AGSI+, first estimates for gas day 3 December, as reported by bne IntelliNews (5 December 2026).
+2021 was the previous record low for the date in both cases.
+
+2.0 The LNG Wall
+
+UK: 19 cargoes
+(4 in Oct)
+
+Where the winter’s gas is coming from
+
+The United States is supplying the winter. US terminals loaded a record 12.06 million tonnes of LNG
+in November according to LSEG data reported by Reuters, or 12.3 million tonnes on S&P Global’s
+count, and Europe took about 77% by volume. By cargo count Europe and Turkey took 104 of 177
+deliveries, and the United Kingdom was the largest single destination with 19, up from four in October.
+Flows into the nine big US export plants set a record of 21.8 billion cubic feet a day on 14 November
+(BloombergNEF) and were still above 21 Bcf/d this week. Golden Pass, which shipped its first cargo
+in April, is the newest source, with a third train due in the first half of 2027. Exhibit 3 shows the
+monthly export run to September, the latest the EIA has published.
+
+12.06 Mt,
+~77% to Europe
+
+Exhibit 3. US LNG exports by quarter since 2024 (billion cubic feet a day, quarterly average)
+20.0
+
++44% since
+early 2024
+
+Plaquemines and Golden Pass ramp up
+
+15.0
+12.4
+
+11.3
+
+11.4
+
+Q2 24
+
+Q3 24
+
+14.2
+
+14.2
+
+14.6
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+17.4
+
+17.8
+
+17.2
+
+17.0
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+12.6
+
+10.0
+
+5.0
+
+0.0
+
+Q1 24
+
+Q4 24
+
+Source: U.S. Energy Information Administration, liquefied natural gas exports (N9133US2), monthly to September 2026; Andra Markets
+conversion to quarterly daily averages. November 2026 was a record month on LSEG and S&P Global data.
+
+Yamal: 18
+cargoes in Nov
+
+Two other sources are moving the other way. Qatar, which supplied 12% to 14% of Europe’s LNG
+before the war, has averaged about 1.4 cargoes a day from Ras Laffan since early November, around
+half its pre-war rate, according to Kpler data cited by Bloomberg; two of its 14 trains were destroyed in
+March. And the EU’s ban on Russian LNG under long-term contracts takes effect on 1 January. Ahead
+of it, EU ports took 18 cargoes from Yamal in November, 1.30 million tonnes, up from ten in October,
+and spent an estimated €10.3 billion on Yamal LNG in eleven months, according to Kpler data
+analysed by Urgewald. From January that tonnage, roughly a tenth of what the United States shipped
+in November, has to be replaced at the margin.
+
+2.5 The Spread
+$23.30 vs
+$4.01
+
+Europe still pays almost six times more
+
+Converted into dollars per million British thermal units, TTF was worth about $23.30 on Friday
+against $4.01 for January Henry Hub, a ratio of 5.8 times; on 30 October it was $34.07 against $2.90,
+almost 12 times (Andra Markets arithmetic). The gap is the reason the cargoes come: it pays for
+liquefaction, shipping and regasification many times over, as Exhibit 5 shows over a longer span. It has
+narrowed from both ends this autumn, and the Asian price is now the ceiling that matters: the JKM
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Ras Laffan ≈ half
+pre-war output
+
+CHEAPER GAS, EMPTIER TANKS
+
+3 OF 6
+
+JKM $23.90
+on 10 Dec
+
+benchmark fell to $23.90 on 10 December, leaving Europe at only a small premium, according to
+Prestige Business Solutions. If Europe drops much further it stops winning the marginal cargo.
+Exhibit 4. TTF and Henry Hub in dollars since January 2025 ($ per MMBtu; spread, $)
+TTF, $/MMBTU (R1) 23.30
+
+HENRY HUB FRONT MONTH (R1) 4.01
+
+Europe pays the war premium
+
+30.00
+23.30
+
+20.00
+10.00
+
+spread peaked
+$31 on 30 Oct
+
+4.01
+
+TTF minus Henry Hub ($/MMBtu)
+20
+
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-11DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (TTF=F, NG=F front month, EURUSD=X), 2 January 2025 to 11 December 2026. TTF converted at
+the day’s EUR/USD rate and 3.412 MMBtu per MWh. Lower panel: TTF minus Henry Hub, Andra Markets arithmetic.
+
+3.0 Henry Hub
+
+biggest net short
+since Covid
+output ≈ 113
+from 115 Bcf/d
+
+The American market moved the other way this week, and for reasons of its own. January futures
+settled 8.9% higher at $3.974 on Thursday and briefly traded above $4 for the first time since January,
+when Winter Storm Fern drove the Henry Hub spot price to a record $30.72 on 23 January. Storage
+gave no reason for it: the EIA reported 3,811 billion cubic feet on 4 December, 169 Bcf above the fiveyear average and above the five-year range, after a withdrawal of only 23 Bcf. Weather did. New
+forecasts for the Lower 48 turned colder for the second half of December, and money managers held
+their largest net short position since the pandemic on CFTC data, so the move was a squeeze, as
+Bloomberg reported.
+Supply helped. Output averaged about 113 Bcf/d over three sessions, down from about 115 Bcf/d the
+week before, as Appalachian producers left gas in the ground at weak local prices, according to
+BloombergNEF data. The forecasters had expected the opposite. In its November outlook the EIA cut
+its winter Henry Hub forecast by 16% to $2.87, assuming a warm start to the season, an El Niño winter
+and record output; futures now sit about 40% above that, while the spot market, at $3.09 on 8
+December, is lower. A full tank and a record net short make a fragile combination: one cold January
+would lift US prices, and with them the floor under Europe’s.
+
+3.5 The Bill
+energy HICP
+21.0% → 18.1%
+
+ECB decides
+17 Dec
+
+A short squeeze on a full tank
+
+EIA, Nov:
+$2.87 winter
+
+What the price means for inflation
+
+For the euro area, gas is the part of the inflation problem that is still in the pipeline. Energy prices were
+18.1% higher in November than a year earlier on Eurostat’s flash estimate, down from 21.0% in
+October, and that took headline inflation down to 3.7% (Andra Markets 2026-160). Most of the easing
+came from fuel. Gas reaches bills more slowly but faster than it used to: the ECB found this year that
+in more than half the euro area changes in wholesale gas prices now pass to consumer gas prices within
+one to three months, while the link to electricity has weakened as renewables grow. Taxes and charges
+cushion the rest: they made up 31% of household gas prices in 2025.
+The arithmetic is therefore two-sided. TTF is down 29% from its October high, which will show up in
+household tariffs early in 2027, but it is still 2.8 times its level of a year ago, so gas inflation will stay
+high in annual terms until the base catches up next spring. ING’s Warren Patterson expects TTF to
+average €48 in 2027, assuming Gulf LNG keeps recovering and new US capacity starts; the ECB’s
+September projections already had energy inflation turning negative during 2027 if prices fell as
+futures implied. For the ECB, which meets on 17 December, a cheaper winter is welcome but not
+decisive. The risk to its forecasts is a cold February, not the price on the screen today.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+3,811 Bcf,
++169 vs 5-yr avg
+
+CHEAPER GAS, EMPTIER TANKS
+
+4 OF 6
+
+1-3 months
+to the bill
+
+ING: €48
+average 2027
+
+Exhibit 5. Gas prices in Europe, Japan and the United States since 2019 (monthly averages, $ per MMBtu)
+Europe (TTF)
+
+Japan (LNG)
+
+70
+
+Henry Hub
+
+the 2022 crisis
+
+2022: $70
+2026: $29
+
+60
+50
+
+the 2026 war
+
+40
+30
+
+29
+
+20
+10
+3
+
+0
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Sources: IMF Primary Commodity Prices via FRED (PNGASEUUSDM, PNGASJPUSDM) to October 2026; Henry Hub spot
+(MHHNGSP), EIA via FRED, to November 2026.
+
+Exhibit B. Gas prices at four dates
+
+Benchmark
+
+31 Dec 2025
+
+30 Oct 2026
+
+10 Dec
+
+11 Dec*
+
+TTF front month (€/MWh)
+
+28.16
+
+103.94
+
+78.14
+
+73.68
+
+TTF ($/MMBtu)
+
+9.70
+
+34.07
+
+24.94
+
+23.30
+
+Henry Hub front month ($/MMBtu)
+
+3.69
+
+2.90
+
+3.97
+
+4.01
+
+Henry Hub spot ($/MMBtu)
+
+4.00
+
+2.42
+
+3.09 (8 Dec)
+
+n/a
+
+TTF as a multiple of Henry Hub
+
+2.6x
+
+11.8x
+
+6.3x
+
+5.8x
+
+NBP front month (p/therm)
+
+n/a
+
+n/a
+
+186.87
+
+191.34*
+
+JKM ($/MMBtu)
+
+n/a
+
+n/a
+
+23.90
+
+n/a
+
+Sources: Yahoo Finance (TTF=F, NG=F, EURUSD=X) closes; EIA Henry Hub spot (RNGWHHD); NBP and JKM from Prestige Business
+Solutions (10 December) and Tradingpedia (11 December, morning). *11 December prices are intraday. Andra Markets arithmetic.
+
+4.0 The Refill
+
+Summer 27 above
+Winter 27
+
+Summer above winter
+
+The forward curve shows where the bill goes. Gas for summer 2027 trades above gas for the following
+winter: in Britain the NBP Summer 27 contract was 144.32p a therm on 9 December against 135.60p
+for Winter 27, according to Prestige Business Solutions, and the same inversion holds on TTF. That
+removes the commercial reason to store gas, since a trader who buys in summer to sell in winter loses
+money before storage costs. It is the market’s way of saying that Europe will leave this winter with so
+little in the ground that refilling will be a scramble. Germany’s national filling targets expire at the end
+of March 2027, when the strategic reserve takes over, while the EU’s 90% target, which the
+Commission wants to scrap from 2028, still applies next year.
+Exhibit C. What to watch this winter
+
+Date
+
+Event
+
+What it tells us
+
+13-14 Dec
+
+Brief cold snap in north-west Europe
+
+forecast warmer from early next week
+
+15 Dec
+
+SEFE deadline for 8 TWh
+
+whether Germany’s top-up arrived
+
+17 Dec
+
+EIA storage report; ECB decision
+
+the US surplus; the ECB’s energy view
+
+Late Dec
+
+Lower 48 forecasts for January
+
+whether the US squeeze lasts
+
+1 Jan 2027
+
+EU ban on Russian LNG (long-term contracts)
+
+about 1.3 Mt a month to replace
+
+Jan-Feb
+
+EU storage below 40%
+
+the level at which a cold spell starts to bind
+
+H1 2027
+
+Golden Pass train 3; Qatar’s ramp-up
+
+the supply that decides the refill
+
+Sources: Bloomberg via ZeroHedge (weather, 11 December); SEFE; EIA; ECB; Kpler and Urgewald via Euronews/Yahoo; EIA Today in
+Energy (Golden Pass); Andra Markets.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHEAPER GAS, EMPTIER TANKS
+
+5 OF 6
+
+German targets
+end March 2027
+
+5.0 Our Reading
+
+the risk:
+a cold Feb
+
+A calm price on a thin cushion
+
+The fall in TTF is real and has good reasons: record American supply, a recovering Norway, Asia
+content to let cargoes go and a political week that cut the war premium. But it has been bought by
+drawing down storage faster than ever, and the market is pricing a mild winter it cannot yet see.
+Europe has replaced Qatar with the United States and is about to lose Yamal; its price is now set by the
+Asian bid and by Henry Hub, which has just shown how quickly it can move. We expect TTF to stay
+volatile in a wide €65 to €95 range into February, with the risk skewed up if a cold spell meets storage
+below 40%, and the bigger cost to arrive next summer, when Europe has to refill against an inverted
+curve. For inflation the next three months are helpful and the next twelve less so.
+
+reading: cheaper gas, emptier tanks. the price has fallen on borrowed
+time; the bill comes with the summer refill, and a cold February would
+bring it forward
+Methodology and Source Notes
+Method. This report uses Gas Infrastructure Europe AGSI+ storage data as reported by bne IntelliNews (via Yahoo), Global Energy
+Flow, Prestige Business Solutions and Tradingpedia; EIA weekly storage (10 December), monthly LNG exports, Henry Hub spot
+prices and the November Short-Term Energy Outlook (via Rigzone); LSEG data via Reuters and S&P Global on US LNG loadings;
+Kpler data via Bloomberg (Qatar) and via Urgewald and Euronews (Yamal); BloombergNEF and CFTC data via Bloomberg and
+ZeroHedge; the European Commission proposal of 2 December (via Oilprice.com); the ECB Economic Bulletin 6/2026; ING (via
+TMGM); Exchange prices are Yahoo Finance front-month closes; the 11 December TTF figure is an intraday quote at 16:51 UTC and
+the NBP figure for that day is a morning price. Storage figures from different outlets refer to slightly different gas days and estimates,
+which Exhibit A dates. Conversions use 3.412 MMBtu per MWh and the day’s EUR/USD rate. Data as of 11 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Gas Infrastructure Europe (AGSI+); U.S. Energy Information Administration; Yahoo Finance; FRED (IMF, EIA);
+bne IntelliNews; Global Energy Flow; Prestige Business Solutions; Tradingpedia; FinScans; Reuters (LSEG); S&P Global;
+Bloomberg; BloombergNEF; Kpler; Urgewald; Euronews; ZeroHedge; Rigzone; Oilprice.com; Heise; ECB; ING; Andra Markets
+2026-68, 2026-160 and 2026-163.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHEAPER GAS, EMPTIER TANKS
+
+6 OF 6
+
+watch: EU 40%,
+JKM, Qatar

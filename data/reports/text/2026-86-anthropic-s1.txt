@@ -1,0 +1,1634 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · IPOs
+
+Thematic Research
+
+Report No. 2026-86 · Tuesday, 3 November 2026
+
+L ong -F orm R esearch · IPO P rospectus
+
+Inside Anthropic’s S-1: The
+Numbers Behind the Largest AI
+IPO
+Anthropic, the developer of the Claude models, filed to list on Nasdaq as ANT on 26
+October and updated its prospectus on 2 November. The filings show revenue of $33.2
+billion in the first nine months of 2026, up more than tenfold, a first operating profit in the
+second quarter, nearly $900 billion of committed spending and a governance structure
+built around a Long-Term Benefit Trust. This report reads the prospectus for investors:
+growth, margins, losses, compute, customers, control, valuation and risks. It contains no
+recommendation.
+Global Markets Research · Equity Strategy Desk
+
+~$4.6B
+
+growth,
+compute,
+control
+
+Prepared by Andra Markets
+
+Coverage summary. Anthropic, PBC filed its Form S-1 on 26 October 2026 and an amendment on 2
+November. Revenue reached $33.2B in the nine months to 30 September, against $4.6 billion in all of
+2025 and $41 million in 2023. The second quarter alone brought in $11.6 billion, more than the
+company earned in its entire history to the end of 2025, and the third about $17 billion. Anthropic
+reported its first operating profit, $974 million, in the second quarter, then an operating loss of about
+$0.5 billion in the third after a $5 billion charge for short-term compute and $2 billion of non-cash
+donation-matching charges. The first-half net loss of $80.7 billion was almost entirely non-cash fairvalue changes on convertible notes and other instruments. Against that, the company disclosed $895.4
+billion of committed spending, mainly on compute, through 2045, $69.8 billion of it due in the next
+twelve months, and $131.7 billion of cash and investments. Goldman Sachs and Morgan Stanley lead a
+22-bank syndicate; the price range is blank, and press reports put the potential valuation at $1.5 trillion
+to more than $2 trillion.
+R evenue , 9M 2026
+
+Q2 operating income
+
+C ommitted spend
+
+N et revenue retention
+
+$33.2B
+
++$974M
+
+$895B
+
+~900%
+
+$4.6B in all of 2025
+
+first profitable quarter
+
+$70B in next 12 months
+
+30 Sep 2026
+
+x10 in
+nine months
+
+Exhibit 1. Anthropic revenue by period ($ billion )
+Anthropic revenue, $ billion
+40
+
+30
+
+$41M to $33B
+in under three years
+
+$33.2B
+
+the fastest
+ramp on record?
+
+20
+
+$16.3B
+
+10
+
+$4.6B
+0
+
+$0.04B
+
+$0.39B
+
+2023
+
+2024
+
+2025
+
+H1 2026
+
+9M 2026
+
+Sources: Anthropic Form S-1 (26 Oct 2026) and Amendment No. 1 (2 Nov 2026) via The VC Corner, Deepak Gupta and Yahoo Finance.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+1 OF 15
+
+1.0 Executive Summary
+
+~$1.2B
+2. margins
+
+Ten things the prospectus tells investors
+
+1. Growth without precedent at this scale. Revenue rose from $1.16 billion in the first half of 2025
+to $16.3 billion in the first half of 2026, about 1,300%, and to $33.2 billion over nine months.
+Customers paying $100,000 or more a year grew from about 950 to more than 11,900 in twelve
+months.
+2. Margins inflected. Cost of revenue was $2.4 billion against $16.3 billion of revenue in the first half,
+an implied gross margin of about 85%, from roughly 40% in 2025 and about −95% in 2024. Adjusted
+operating income was $1.6 billion, a 10% margin.
+
+~$81B
+
+3. The headline loss is mostly accounting. Of the $80.7 billion first-half net loss, $72.4 billion came
+from non-cash fair-value changes on convertible notes, derivatives and SAFEs. Operating cash flow
+was positive at about $3.9 billion.
+
+4. compute
+
+4. The compute bill is the central risk. Committed spending totals $895.4 billion, primarily compute
+and infrastructure, with $447.5 billion due by 2030. Named contracts with Google, Amazon,
+Microsoft, SpaceXAI, Broadcom, Nscale and Lambda add up to roughly $637 billion; SpaceX alone
+will receive about $3.1 billion a month once capacity is delivered.
+
+~80%
+
+5. Enterprise-led and token-based. About 80% of revenue is consumption of tokens, 20%
+subscriptions; 48% runs through the cloud marketplaces of Amazon, Google and Microsoft, which are
+also shareholders and sell rival models. The top five customers are about 25% of revenue; none
+exceeds 10%.
+
+6. control
+
+6. Control stays with the founders and the Trust. Seven co-founders hold 50.1% of the vote through
+a single Class F share, and the Long-Term Benefit Trust elects a majority of the board. Public Class A
+shareholders get one vote per share.
+
+~$965B
+
+7. The valuation question. The last private round valued Anthropic at $965 billion in May. A $1.5
+trillion to $2 trillion IPO valuation would be roughly 22 to 29 times annualised third-quarter revenue,
+on our calculation.
+
+8. timing
+
+8. Timing. The roadshow can start on 10 November; the earliest pricing date is 13 November and the
+earliest first trade 16 November, with Yahoo Finance pointing to 18 November on SpaceX’s timetable,
+before Thanksgiving on 26 November.
+9. Unusual risk factors. Besides customer concentration and regulation, the prospectus discusses
+scenarios in which AI could cause harm beyond what insurers could cover, a disclosure rarely seen in
+an IPO.
+
+10. reading
+
+~$2.4B
+3. losses
+
+~$895B
+5. customers
+
+~50%
+7. valuation
+
+9. risks
+
+10. Our reading. The filing documents one of the fastest revenue ramps in corporate history and a
+business that has begun to earn money on operations, financed by obligations that dwarf current
+revenue. The investment debate is less about growth than about whether revenue can keep pace with
+committed compute through 2030.
+
+2.0 The IPO
+
+Nasdaq: ANT
+
+1. growth
+
+What, where, when and who
+
+Anthropic confidentially submitted a draft registration statement on 1 June, days after raising $65
+billion in a Series H round at a $965 billion post-money valuation. It made the filing public on 26
+October and filed Amendment No. 1 on 2 November with nine-month figures. The company intends to
+list its Class A common stock on the Nasdaq Global Select Market under the symbol ANT; the number
+of shares and price range have not been set. Goldman Sachs and Morgan Stanley lead a syndicate of 22
+banks. Net proceeds could be used for general purposes including acquisitions or investments,
+although the company says it has no agreements for any material deal. Under SEC rules, the roadshow
+can begin on 10 November, the earliest pricing date is 13 November and the earliest first trade 16
+November. Before trading, all outstanding preferred stock, Series A through H, converts into Class A or
+Class N common stock.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+2 OF 15
+
+~$65B
+
+Exhibit A. IPO timeline
+
+Date
+
+Event
+
+28 May 2026
+
+Series H: $65B at $965B post-money
+
+1 Jun
+
+confidential draft S-1 submitted
+
+26 Oct
+
+public S-1 filed; Nasdaq, ticker ANT
+
+2 Nov
+
+Amendment No. 1 with nine-month results
+
+10 Nov (earliest)
+
+roadshow can begin
+
+13 Nov (earliest)
+
+pricing
+
+16-18 Nov (earliest / SpaceX pace)
+
+first trade
+
+26 Nov
+
+Thanksgiving; practical deadline
+
+Sources: Anthropic; Anthropic Form S-1 and S-1/A; Yahoo Finance (SEC timing analysis); Leverage Shares tracker.
+
+2.5 How Anthropic Makes Money
+
+The business model in plain words
+
+Anthropic trains large AI models, the Claude family, and charges for their use. Most revenue comes
+from businesses and developers who send text, code or images to Claude through an API and pay per
+token, the small chunks of text the model reads and writes. A coding agent, Claude Code, which plans,
+writes, tests and commits software alongside developers, has become one of the largest sources of
+token consumption. The rest comes from subscriptions for individuals and teams. Claude is sold
+directly and through the three largest cloud platforms. Costs are dominated by compute: chips, data
+centres and power, both to serve customers and to train new models. The economics depend on
+revenue per unit of compute rising faster than the cost of compute, which is why each new model
+generation that cuts cost per task matters to investors.
+
+enterprise
+first
+
+Unlike consumer-first AI companies, Anthropic built its revenue on enterprises. The prospectus
+describes customers using Claude in three ways: to make employees more productive, to speed up
+processes and to embed intelligence in their own products. Much adoption has been organic, with
+individuals using Claude at work before their companies sign contracts. Analysts estimate that about
+three quarters of first-half revenue came from accounts paying at least $100,000 a year.
+
+tokens in,
+tokens out
+
+~$100k
+
+Exhibit B. Anthropic in brief: a timeline
+
+Year
+
+Milestone
+
+2021
+
+founded as a public benefit corporation by former OpenAI researchers, including Dario and Daniela
+Amodei
+
+2023
+
+first Claude models; revenue $41M; investment agreements with Amazon and Google
+
+2024
+
+revenue $386M; Claude 3 family; gross margin still negative
+
+2025
+
+revenue $4.6B; Claude Code launched and scaled; $1.5B copyright settlement; ~40% implied gross
+margin
+
+May 2026
+
+Series H: $65B at $965B
+
+Jun 2026
+
+confidential IPO filing
+
+Q2 2026
+
+first operating profit ($974M)
+
+Oct-Nov
+2026
+
+public S-1, amendment, roadshow
+
+Sources: Anthropic S-1 and newsroom; press reports. Simplified.
+
+3.0 Growth
+
+~$41M
+
+The revenue curve
+
+Anthropic’s revenue was $41 million in 2023, $386 million in 2024 and $4.585 billion in 2025. In
+2026 it reached about $4.7 billion in the first quarter, derived from first-half revenue of $16.3 billion
+and second-quarter revenue of $11.56 billion, and about $17B in the third, according to the amended
+filing. Second-quarter revenue grew 1,368% from a year earlier while compute and infrastructure
+expenses grew 300%. Third-party analysts attribute much of the acceleration to enterprise and coding
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+3 OF 15
+
+Q2 > history
+
+workloads, with agents multiplying the tokens consumed per task; Claude Code was estimated at about
+$8 billion of annualised revenue in May. Annualising the third quarter implies a run rate near $68
+billion, although the prospectus leaves its own run-rate figure blank.
+Exhibit 2. Quarterly revenue ($ billion )
+Revenue, $ billion
+20
+
+Q2 alone > 2023-25 combined
+
+$17.0B
+
+15
+
+~$17B in Q3
+
+$11.6B
+10
+
+$4.7B
+
+5
+
+$1.2B
+0
+
+H1 2025 (6 months)
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: Anthropic S-1 (H1 2025, Q2 2026); Q1 2026 derived; Q3 2026 from the amended S-1 via ValueAdd VC (about $17.0B). H1 2025
+is a six-month figure.
+
+Exhibit 3. Growth : revenue vs compute and infrastructure costs (% year on year )
+Year-on-year growth (%)
+1500
+
+1,300%
+
+revenue outruns compute
+
+1250
+1000
+750
+500
+
+300%
+250
+0
+
+Revenue growth, H1
+
+Compute & infra cost growth, Q2
+
+Source: Anthropic S-1 via The VC Corner (H1 revenue growth ~1,300%; Q2 compute and infrastructure cost growth 300%).
+
+4.0 Margins and Profit
+
+~$16B
+
+From losses to an operating profit, briefly
+
+Anthropic no longer reports gross margin on its income statement, having switched to presenting
+expenses by nature (compute, personnel, sales and marketing), but a footnote still discloses cost of
+revenue: $2.38B against $16.3 billion in the first half, implying a gross margin of about 85%, up from
+roughly 40% in 2025 and −95% in 2024. Analysts caution that the figure is a functional margin for
+serving customers, not the full cost of compute including research and training, and that revenue
+booked gross through cloud marketplaces inflates the top line: net of the cloud providers’ cut, first-half
+revenue would be closer to $13.6 billion and a ‘loaded’ margin nearer 65%. Adjusted operating income
+was $1.6 billion in the first half, a 10% margin, and GAAP operating income turned positive at $974
+million in the second quarter, an 8.4% margin.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+4 OF 15
+
+85% implied
+
+Exhibit 4. Implied gross margin (%)
+Implied gross margin from the cost-of-revenue footnote (%)
+100%
+
+from −95% to ~85% +85%
+
+75%
+50%
+
+margin
+inflection
+
++40%
+
+25%
+0%
+-25%
+-50%
+-75%
+-100%
+
+-95%
+2024
+
+2025
+
+H1 2026
+
+Sources: Anthropic S-1 Note 8 (cost of revenue) via Mostly Metrics, BuildMVPFast and Deepak Gupta; Andra Markets presentation.
+
+~$0.5B
+
+The third quarter returned to an operating loss of roughly $0.5 billion, which the company attributes to
+a $5 billion charge for compute under short-term commitments and $2 billion of non-cash charges
+from its donation-matching programme. Over nine months the operating loss narrowed to $1.3 billion
+from $5.2 billion a year earlier. Full-year 2025 included an operating loss of $8.1 billion, with a $1.5
+billion copyright settlement. Operating profitability is real but not yet stable: it depends on how much
+compute the company buys ahead of demand.
+
+Q3 back to
+a loss
+
+Exhibit 5. GAAP operating income by quarter ($ billion )
+GAAP operating income, $ billion
+1.5
+
+$+0.97B
+
+1.0
+
+Q3: $5B compute charge
++ $2B donation match
+
+0.5
+0.0
+-0.5
+
+$-0.54B
+
+-1.0
+-1.5
+-2.0
+
+$-1.74B
+
+Q1 2026 (derived)
+
+Q2 2026
+
+Q3 2026
+
+Sources: Anthropic S-1 and S-1/A via The VC Corner and Yahoo Finance (Q2 $974M; Q3 about −$536M to −$567M); Q1 derived from
+the nine-month total of −$1.3B.
+
+5.0 The $80.7 Billion Loss
+
+$72B is
+non-cash
+
+Why the headline number misleads
+
+The first-half net loss of $80.7 billion is the largest in the prospectus and the least informative. Some
+$72.4B of it reflects changes in the fair value of convertible notes, derivative liabilities and SAFEs,
+instruments whose accounting value rises as the company’s valuation rises; these convert into equity at
+the IPO and the charges do not involve cash. The remaining $8.3 billion includes operating items and
+stock-based compensation. Operating cash flow over the same half was positive at about $3.9 billion.
+Investors should look at operating income and cash flow, not net income, until these instruments
+convert.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+5 OF 15
+
+~$81B
+
+Exhibit 6. Bridge of the first -half 2026 net loss ($ billion )
+
+Fair-value changes (non-cash)
+
+$-72.4B
+
+All other items
+
+$-8.3B
+
+~90% of the loss is accounting
+Net loss, H1 2026
+
+$-80.7B
+-90
+
+-80
+
+-70
+
+-60
+
+-50
+
+-40
+
+-30
+
+-20
+
+-10
+
+0
+
+Source: Anthropic S-1 (p. 23) via The VC Corner; ‘all other items’ derived.
+
+5.5 Revenue Quality and Cash
+
+gross vs net
+
+Gross, net and what reaches the bank
+
+Two adjustments help read the top line. First, because Anthropic books cloud-marketplace sales gross
+and pays the platform fee as a cost, analysts estimate first-half revenue at about $13.6B net of those
+fees, against $16.3 billion reported. Second, receivables are concentrated in the same channel: 58% sit
+with the marketplaces, which means the cloud partners collect and remit a large share of the cash. Cash
+generation is nonetheless positive: operating cash flow was about $3.9 billion in the first half, and cash
+and short-term investments reached $131.7 billion after the Series H and earlier rounds. Cash covers
+almost two years of near-term compute obligations, before any IPO proceeds.
+
+~$16B
+
+Exhibit 7. H1 2026 revenue : gross vs net of marketplace fees ($ billion )
+H1 2026 revenue, $ billion
+20
+
+~$2.7B to partners
+
+$16.3B
+15
+
+$13.6B
+
+10
+
+5
+
+0
+
+Reported (gross)
+
+Net of cloud marketplace fees (est.)
+
+Sources: Anthropic S-1; Les Barclays estimate of net revenue. Approximate.
+
+Exhibit 8. Cash , cash flow and near -term obligations ($ billion )
+$ billion
+150
+125
+
+cash covers ~2 years
+of near-term obligations
+
+$131.7B
+
+100
+
+the runway
+
+$69.8B
+
+75
+50
+25
+
+$3.9B
+0
+
+Operating cash flow, H1 2026
+
+Obligations due in next 12 months
+
+Cash and investments
+
+Sources: Anthropic S-1 and S-1/A via BuildMVPFast, The VC Corner and Yahoo Finance.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+6 OF 15
+
+6.0 Customers and Revenue Mix
+
+~80%
+
+Who pays and how
+
+Anthropic sells intelligence by the token. In the first half, consumption revenue, which the company
+calls pay-for-intelligence, was $13.1B or 80% of the total, and subscriptions to Claude Pro, Max, Team
+and Enterprise plans were $3.2 billion or 20%. About 48% of revenue, and 58% of receivables, came
+through the marketplaces of AWS, Google Cloud and Azure; Anthropic usually keeps a separate
+contract with the end customer and books the revenue gross. More than 14,000 enterprise customers
+use Claude, about 250 pay $10 million or more a year, and customers paying at least $100,000 grew
+from more than 950 to more than 11,900 in a year. Net revenue retention was about 900%, meaning
+existing customers spent roughly nine times more than a year earlier. The top five customers accounted
+for about 25% of nine-month revenue and none for more than 10%.
+Exhibit 9. H1 2026 revenue by type ($ billion )
+H1 2026 revenue, $ billion
+16
+
+$13.1B
+
+80 / 20
+
+12
+
+8
+
+$3.2B
+
+4
+
+0
+
+Consumption (tokens)
+
+Subscriptions
+
+Source: Anthropic S-1 MD&A via BuildMVPFast and Strategic Finance Careers.
+
+Exhibit 10. Share of H1 2026 revenue by channel (%)
+Share of H1 2026 revenue (%)
+60%
+
+48%
+
+50%
+
+partners are also
+52%rivals
+
+40%
+30%
+20%
+10%
+0%
+
+Via AWS, Google Cloud, Azure marketplaces
+
+Direct
+
+Source: Anthropic S-1 via Deepak Gupta.
+
+Exhibit 11. Customers paying $100,000 or more a year (trailing twelve months )
+Customers paying ≥$100k a year (TTM)
+14k
+12k
+
+x12.5
+
+x12.5 in a year
+
+11,900
+
+10k
+8k
+6k
+4k
+2k
+
+950
+
+0k
+
+30 Sep 2025
+
+30 Sep 2026
+
+Source: Anthropic S-1 (p. 195) via The VC Corner.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+7 OF 15
+
+80% tokens
+
+Exhibit 12. Customer concentration , nine months to 30 September 2026 (%)
+Share of 9M 2026 revenue (%)
+30%
+
+~25%
+
+25%
+
+none above 10%
+
+20%
+15%
+
+~10%
+
+10%
+5%
+0%
+
+Top five customers
+
+Largest single customer
+
+Source: Anthropic S-1 risk factors via Deepak Gupta and Tomasz Tunguz.
+
+7.0 People and Productivity
+
+~$1M
+
+A small company with a very large P&L
+
+Anthropic had about 5,300 employees at 30 September, up from about 940 at the end of 2024. Trailing
+revenue per employee exceeded $6.6M, up from $1.4 million a year earlier; Yahoo Finance notes that
+only Nvidia among the Magnificent Seven generates more. Multiplying the two figures implies
+trailing-twelve-month revenue of roughly $35 billion, consistent with the nine-month total. The
+company also launched Ode, an AI services company with private equity partners, to bring Claude to
+mid-sized businesses, and says Claude Opus 5.5 cut customer costs per task by about 40% compared
+with Opus 5.
+
+$6.6M per
+employee
+
+Exhibit 13. Employees
+Employees
+6k
+
+revenue/employee
+5,300
+$1.4M → $6.6M
+
+5k
+4k
+3k
+2k
+1k
+
+940
+
+0k
+
+End-2024
+
+Sep 2026
+
+Sources: Anthropic S-1 via Mostly Metrics.
+
+8.0 Compute: The $895 Billion Question
+
+$895B
+to 2045
+
+Obligations, partners and power
+
+The amended filing puts aggregate committed spending at $895.4B, primarily for compute and
+infrastructure: $69.8 billion is due in the next twelve months, $447.5 billion by the end of 2030 and the
+rest between 2031 and 2045. The original filing named contracts with Google, Amazon, Microsoft,
+SpaceXAI, Broadcom, Nscale and Lambda totalling about $637 billion, and analysts estimate that
+roughly two-thirds of commitments are non-cancellable. Anthropic will pay SpaceX about $3.1 billion
+a month for access to Nvidia-powered compute once all promised capacity is delivered, and it is
+leasing data centres to reduce reliance on Amazon and Google. Yahoo Finance highlights natural gas as
+a power bottleneck flagged in the filing. Against these obligations the company holds about $131.7
+billion of cash and short-term investments. The commitments are about 27 times 2025 revenue and 13
+times the annualised third quarter, which is why the IPO is in effect a financing for compute.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+8 OF 15
+
+~$70B
+
+Exhibit 14. Committed spending vs cash ($ billion )
+
+Total committed spend
+
+$895.4B
+
+Named compute contracts (sum)
+
+$637.0B
+
+Due by end-2030
+
+~7x cash
+
+$447.5B
+
+Due in next 12 months
+
+commitments ~7x cash
+
+$69.8B
+
+Cash and investments
+
+$131.7B
+0
+
+200
+
+400
+
+600
+
+800
+
+1000
+
+Sources: Anthropic S-1/A via Yahoo Finance (total, 2030 and 12-month figures); The VC Corner (sum of named contracts, cash and
+investments).
+
+partners =
+rivals
+
+The compute relationships create unusual interdependence. Amazon, Google and Microsoft hold equity
+in Anthropic, sell its models through their clouds, buy Claude for their own use and sell competing
+models; the filing notes that the distribution deals give them visibility into Anthropic’s pricing and
+commercial terms. Amazon and Alphabet are among the largest beneficiaries of the IPO. For the
+hyperscalers discussed in Andra Markets 2026-73, Anthropic is simultaneously a customer that fills
+their data centres, an investment marked on their balance sheets and a competitor.
+
+8.5 Who Benefits From the IPO
+
+Amazon,
+Alphabet
+
+Partners, suppliers and banks
+
+The listing would crystallise gains for Anthropic’s largest backers. Yahoo Finance identifies Amazon
+and Alphabet as likely winners; both are large shareholders and both recorded large gains on their
+stakes this year, as Andra Markets 2026-73 noted, with Amazon’s non-operating income of $68 billion
+in nine months mostly reflecting Anthropic. Funds managed by Fidelity and Blackstone also stand to
+gain, and some shareholders sold part of their holdings in an April tender offer. Suppliers benefit from
+the commitments: SpaceX’s roughly $3.1 billion a month for Nvidia-powered capacity annualises to
+about $37B, eight times Anthropic’s 2025 revenue. Underwriters led by Goldman Sachs and Morgan
+Stanley would earn fees on one of the largest offerings ever.
+
+~$68B
+
+Exhibit 15. One compute contract vs 2025 revenue ($ billion , annualised )
+Annualised, $ billion
+45
+40
+
+$37.2B
+
+35
+
+one compute contract
+= 8x 2025 revenue
+
+30
+25
+20
+15
+10
+
+$4.6B
+
+5
+0
+
+SpaceX (≈$3.1B/month)
+
+Anthropic 2025 revenue
+
+Sources: Anthropic S-1 via CNBC (SpaceX about $3.1B a month once capacity is delivered); Anthropic 2025 revenue. Andra Markets
+annualisation.
+
+~$895B
+
+To put the commitments in context: Anthropic’s committed spending of about $895 billion over two
+decades is comparable to a full year of capital expenditure by Amazon, Alphabet, Microsoft and Meta
+combined, which is guided at about $730 billion for 2026 and expected near $935 billion in 2027. Its
+revenue growth, meanwhile, is an order of magnitude faster than that of the cloud businesses supplying
+it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+9 OF 15
+
+context
+
+Exhibit 16. Anthropic ’s commitments vs hyperscaler capex ($ billion )
+$ billion
+1000
+800
+
+one AI $895.4B
+lab ≈ a year of
+big-four capex
+
+$934.5B
+$730.0B
+
+600
+400
+200
+0
+
+Anthropic: committed spend (to 2045) Big four hyperscalers: 2026 capex
+
+Big four: 2027 consensus capex
+
+Sources: Anthropic S-1/A; Andra Markets 2026-73 (FactSet, company guidance).
+
+Exhibit 17. Revenue growth in the latest reported period (% year on year )
+Revenue growth, year on year (%)
+1400
+
+a different order of magnitude
+
+1,300%
+
+1200
+1000
+800
+600
+400
+200
+
+96%
+
+103%
+
+Palantir (Q3 rev.)
+
+Google Cloud (Q3)
+
+48%
+
+39%
+
+Azure (Sep qtr)
+
+AWS (Q3)
+
+0
+
+Anthropic (H1 rev.)
+
+Sources: Anthropic S-1 (H1 2026); Palantir, Alphabet, Microsoft and Amazon Q3 2026 results.
+
+9.0 Governance
+
+~5%
+
+Who controls a public Anthropic
+
+The share structure keeps control with insiders and a mission-focused trust. Public investors buy Class
+A shares with one vote each. Seven co-founders hold 50.1% of the voting power through a single Class
+F share held by a founder LLC. The Long-Term Benefit Trust, an independent body Anthropic created
+to oversee its public-benefit mission, elects a majority of the board. The company has also issued Class
+N shares equal to 5% of fully diluted shares to the Anthropic Public Benefit Fund, a subsidiary, and the
+board may issue up to 2% more each time the share price rises 50% above the prior milestone, starting
+from the IPO price. As a public benefit corporation, Anthropic’s directors must balance shareholders’
+financial interests with its stated public benefit.
+Exhibit C. Share classes after the IPO, as described in the filing
+
+Class
+
+Holders
+
+Votes
+
+Notes
+
+Class
+A
+
+public investors; converted preferred
+
+one per share
+
+listed on Nasdaq as ANT
+
+Class
+F
+
+Founder LLC (seven co-founders)
+
+50.1% of total
+voting power
+
+single share
+
+Class
+N
+
+Anthropic Public Benefit Fund; some
+converted preferred
+
+as set out in the
+filing
+
+5% of fully diluted at IPO; +2% per
+50% price milestone
+
+Board
+
+majority elected by the Long-Term
+Benefit Trust
+
+n.a.
+
+public benefit corporation
+
+Sources: Anthropic S-1 via The VC Corner and MicroVentures. Simplified; see the prospectus for full terms.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+10 OF 15
+
+50.1%
+
+10.0 Valuation
+
+22-29x
+run rate
+
+What a $1.5-2 trillion price would imply
+
+The prospectus does not state a valuation. The Wall Street Journal has reported a range of $1.5 trillion
+to $2 trillion and NBC News more than $2 trillion, against $965 billion in the May Series H. On our
+arithmetic, annualising third-quarter revenue of about $17 billion gives roughly $68 billion; a $1.5
+trillion valuation would be about 22x that run rate and $2 trillion about 29x. Those multiples are below
+Palantir’s roughly 50 times guided 2026 revenue but far above large software companies, and they
+assume growth continues at a pace that would make Anthropic one of the largest companies in the
+world by revenue within a few years. History counsels caution: of more than 9,000 US IPOs from 1975
+to 2021, about 60% traded flat or lower three years after their first-day close, according to Jay Ritter’s
+data, and SpaceX, which rose 20% on its first day in June, fell 15% in its first week after joining the
+Nasdaq-100.
+
+~$1.5T
+
+Exhibit 18. Valuation : last private round vs reported IPO range ($ trillion )
+Valuation, $ trillion
+2.5
+
+~x2 in six months
+
+2.0
+
+$2.00T
+
+IPO, high (WSJ)
+
+IPO (NBC, ‘more than’)
+
+$1.50T
+
+1.5
+
+1.0
+
+$2.00T
+
+$0.96T
+
+0.5
+
+0.0
+
+Series H (May 2026)
+
+IPO, low (WSJ)
+
+Sources: Anthropic (Series H); Wall Street Journal and NBC News via MicroVentures, The VC Corner and Yahoo Finance. IPO figures are
+press reports, not company guidance.
+
+Exhibit 19. Valuation as a multiple of annualised Q3 2026 revenue (x )
+Valuation / annualised Q3 revenue (~$68B), x
+35
+
+Andra calculation
+
+30
+25
+
+29x
+
+22x
+
+20
+15
+
+14x
+
+10
+5
+0
+
+$965B (Series H)
+
+$1.5T
+
+$2.0T
+
+Source: Andra Markets calculation using Q3 2026 revenue of about $17.0B x 4. Illustrative only; not a valuation opinion.
+
+10.5 Precedents
+
+only Aramco
+was bigger
+
+Mega-IPOs and what followed
+
+Only one IPO has valued a company in the range reported for Anthropic: Saudi Aramco, listed in
+December 2019 at about $1.7 trillion. Facebook listed in 2012 at about $104 billion and fell roughly
+half within months before recovering; Alibaba’s 2014 listing at about $231 billion was then the largest
+IPO by proceeds. SpaceX, which listed in June this year at $150 a share, rose 20% on its first day and
+then fell 15% in its first week after joining the Nasdaq-100. Large IPOs tend to be priced for the story,
+and the first year often tests it. Anthropic would be the first frontier AI developer to report quarterly as
+a public company, which will make every quarter a referendum on the AI build-out.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+11 OF 15
+
+~$1.7T
+
+Exhibit 20. Valuation at listing , selected mega -IPOs ($ trillion )
+Valuation at IPO, $ trillion
+2.5
+
+Aramco is the only precedent
+
+$2.00T
+
+2.0
+
+$1.70T
+$1.50T
+
+1.5
+1.0
+0.5
+
+$0.10T
+
+$0.23T
+
+0.0
+
+Facebook 2012
+
+Alibaba 2014
+
+Saudi Aramco 2019 Anthropic 2026 (low) Anthropic 2026 (high)
+
+Sources: widely reported IPO valuations (Facebook, Alibaba, Saudi Aramco); Anthropic range from press reports (WSJ). Illustrative.
+
+Exhibit 21. Scale comparison ($ billion )
+$ billion
+40
+
+$33.2B
+30
+
+x4 Palantir’s full year
+in nine months
+
+20
+
+$8.5B
+
+10
+
+0
+
+Anthropic, 9M 2026 revenue
+
+Palantir, FY2026 guided revenue
+
+Sources: Anthropic S-1/A; Palantir Q3 2026 results (FY2026 guidance midpoint).
+
+11.0 Risks
+
+read twice
+
+What the prospectus warns about
+
+The risk factors run to dozens of pages. The most material for investors are: the compute obligations,
+owed whether or not demand materialises; dependence on three cloud partners that are also
+competitors and shareholders; competition from OpenAI, Google and open-weight models, with token
+prices falling; consumption-based revenue without long-term lock-in; customer concentration, with the
+top five at about 25%; regulatory risk, which Anthropic describes as increasingly restrictive; legal risk,
+including copyright, after a $1.5 billion settlement in 2025; and control, with public shareholders
+holding a minority of votes. The filing also discusses scenarios in which advanced AI causes serious
+harm, potentially beyond what insurance markets could cover, consistent with chief executive Dario
+Amodei’s public warnings about the pace of frontier development. Few prospectuses ask investors to
+weigh risks to the world as well as to the company.
+Exhibit D. Key risks and what to watch
+
+Risk
+
+Why it matters
+
+Signal to watch
+
+Compute commitments
+
+~$895B committed, ~2/3 non-cancellable (est.)
+
+revenue growth vs annual
+obligations
+
+Cloud partner
+dependence
+
+48% of revenue via AWS, GCP, Azure
+
+marketplace share; pricing terms
+
+Pricing pressure
+
+token prices falling industry-wide
+
+revenue per customer; cost per task
+
+Concentration
+
+top five ~25% of revenue
+
+quarterly disclosure
+
+Regulation
+
+‘increasingly restrictive’ AI rules
+
+US and EU legislation
+
+Governance
+
+founders 50.1% of votes; LTBT elects board
+majority
+
+board decisions vs shareholder
+interests
+
+Volatility after listing
+
+index inclusion, lock-up expiries
+
+first-week trading; lock-up dates
+
+Sources: Anthropic S-1 risk factors as summarised by Yahoo Finance, Deepak Gupta, Tomasz Tunguz and others; Andra Markets
+selection.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+12 OF 15
+
+~25%
+
+12.0 What It Means
+
+~$900B
+
+For markets and for the AI trade
+
+Anthropic’s listing would give public investors the first direct exposure to a frontier AI model
+developer at scale, and its quarterly reports would become a reference point for the whole AI trade. Its
+numbers support the demand side of the story told by the hyperscalers: rapid revenue growth,
+improving margins and strong enterprise adoption. They also make the financing side concrete: nearly
+$900 billion of commitments, largely to the same cloud companies whose own capex and cash flow
+were questioned this month. A strong listing would validate the build-out; a weak one would raise the
+cost of capital for everyone building it, from neoclouds to chipmakers. Index funds would likely be
+forced buyers after inclusion, as with SpaceX, which can distort early trading.
+
+the AI trade’s
+new benchmark
+
+Exhibit E. Scenarios for the listing and the first year
+
+Scenario
+
+What happens
+
+What it would signal
+
+Strong
+demand
+
+prices at or above the reported range; revenue keeps
+growing quickly
+
+investors willing to fund AI compute
+through equity
+
+Orderly
+listing
+
+prices within range; trading volatile around index
+inclusion
+
+valuation debate continues quarter by
+quarter
+
+Weak
+reception
+
+priced below range or delayed
+
+higher cost of capital across the AI chain
+
+Andra Markets scenarios; no probabilities are assigned. This is not a recommendation to buy, sell or subscribe to any security.
+
+Exhibit F. The S-1 in twenty numbers
+
+Metric
+
+Value
+
+Source / note
+
+Revenue 2023 / 2024 / 2025
+
+$41M / $386M / $4.585B
+
+S-1
+
+Revenue H1 2026
+
+$16.29B (+~1,300%)
+
+S-1
+
+Revenue 9M 2026
+
+$33.2B
+
+S-1/A
+
+Revenue Q2 / Q3 2026
+
+$11.56B / ~$17.0B
+
+S-1, S-1/A
+
+Implied gross margin H1 2026
+
+~85%
+
+cost-of-revenue footnote
+
+Adjusted operating income H1
+
+$1.6B (10%)
+
+non-GAAP
+
+GAAP operating income Q2 / Q3
+
++$974M / ~−$0.5B
+
+S-1, S-1/A
+
+Operating loss 9M 2026 vs 2025
+
+−$1.3B vs −$5.2B
+
+S-1/A
+
+Net loss H1 2026
+
+−$80.7B (−$72.4B non-cash FV)
+
+S-1
+
+Operating cash flow H1
+
+~+$3.9B
+
+S-1
+
+Cash and investments
+
+$131.7B
+
+S-1
+
+Committed spend
+
+$895.4B ($69.8B next 12m)
+
+S-1/A
+
+Named compute contracts
+
+~$637B
+
+sum of S-1 pp. 171-172
+
+Consumption / subscriptions
+
+80% / 20%
+
+H1 2026
+
+Via cloud marketplaces
+
+48% of revenue
+
+H1 2026
+
+Customers ≥$100k
+
+950 → 11,900
+
+Sep 2025 → Sep 2026
+
+Net revenue retention
+
+~900%
+
+30 Sep 2026
+
+Top five customers
+
+~25% of revenue
+
+9M 2026
+
+Employees
+
+~5,300
+
+30 Sep 2026
+
+Founder voting power
+
+50.1% (Class F)
+
+cover page
+
+Sources: Anthropic Form S-1 and S-1/A as reported by The VC Corner, Deepak Gupta, Yahoo Finance and others.
+
+13.0 Investor FAQ
+
+~$974M
+
+Short answers from the filing
+
+Is Anthropic profitable? Operationally, briefly: it earned $974 million of GAAP operating income in
+the second quarter, but returned to an operating loss in the third because of compute and donation
+charges. Net income is deeply negative because of non-cash fair-value charges that disappear when
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+13 OF 15
+
+Q1
+
+convertible instruments convert at the IPO.
+
+Q2
+
+How fast is it growing? Revenue grew about 1,300% in the first half and more than tenfold over nine
+months, to $33.2 billion. Growth at that rate cannot continue indefinitely; the question is how quickly
+it slows.
+
+~$895B
+
+What is the biggest risk? The size of compute commitments relative to revenue: $895 billion
+committed, $70 billion due in the next twelve months, against an annualised revenue run rate near $68
+billion.
+
+Q4
+
+Who controls the company? The co-founders hold 50.1% of the vote through a Class F share and the
+Long-Term Benefit Trust elects a majority of the board. Public shareholders will not control the
+company.
+When can it trade? No earlier than 16 November under SEC rules, more likely around 18 November
+if it follows SpaceX’s timetable, and before Thanksgiving on 26 November. The price range will
+appear in a further amendment.
+
+Q6
+
+Should retail investors buy at the IPO? This report does not make recommendations. It notes that
+IPO allocations favour institutions, that first-day prices can be volatile and that historically most IPOs
+traded flat or lower three years later.
+Exhibit G. Glossary
+
+Term
+
+Meaning
+
+S-1 / S-1/A
+
+the IPO registration statement and its amendments filed with the SEC
+
+Token
+
+a unit of text a model reads or writes; the basis of usage pricing
+
+Net revenue retention
+
+revenue from existing customers now vs a year ago; 900% = 9x
+
+Run rate
+
+a period’s revenue annualised, e.g. a quarter x 4
+
+Fair-value change
+
+non-cash accounting gain or loss on instruments such as convertible notes
+
+Committed spend
+
+contractual obligations to pay suppliers, here mainly for compute
+
+Public benefit
+corporation
+
+a company whose directors must weigh a stated public benefit alongside shareholder
+value
+
+Long-Term Benefit Trust
+
+an independent body that elects a majority of Anthropic’s board
+
+Lock-up
+
+period after an IPO when insiders cannot sell
+
+Roadshow
+
+marketing meetings with investors before pricing
+
+reading: an extraordinary revenue ramp and a first operating profit,
+financed by commitments 13x the run rate. the IPO is a compute
+financing
+Methodology and Source Notes
+Method. This report summarises Anthropic’s Form S-1 (26 October 2026) and Amendment No. 1 (2 November 2026) as reported by
+Yahoo Finance, CNBC and independent analysts, together with press reports on valuation and timing. Some figures are derived or
+approximate and are labelled. Valuation multiples are illustrative Andra Markets calculations. Disclosure: Andra Markets prepares its
+research with the assistance of AI tools, including Claude, which is developed by Anthropic, the subject of this report. This is not an
+offer, solicitation or recommendation regarding any security. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. Anthropic Form S-1 and S-1/A (SEC EDGAR); Anthropic newsroom; Yahoo Finance; CNBC; Wall Street Journal
+and NBC News (as cited); The VC Corner; Deepak Gupta; Mostly Metrics; BuildMVPFast; Strategic Finance Careers; Tomasz
+Tunguz; ValueAdd VC; Les Barclays; Luminix; MicroVentures; Leverage Shares; Jay Ritter (University of Florida) via Yahoo
+Finance.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+14 OF 15
+
+~1300%
+Q3
+
+~50%
+Q5
+
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC S-1
+
+15 OF 15

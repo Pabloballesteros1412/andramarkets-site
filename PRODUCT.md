@@ -159,14 +159,33 @@ record. The daily note is one module among others, not the centrepiece.
   latest on top with an archive by date, shown only when its figure check
   passed and its session's close note is published; and a table of the dollar
   index, majors and key EM pairs with their moves, linked to the FX dashboard.
-- Research Library (`research/`, owner-approved 30 Oct 2026): the reports
-  that are not the daily note, weekly market reviews and research, never the
-  close notes (which keep their archive at `reports/`). Searchable and
-  filtered by topic, newest first. Each report is published as its PDF, as it
-  is, free to open and download (owner, 31 Oct 2026): the list links straight
-  to the PDF, with its title, summary, date, page count and size; there is no
-  web version of the text. Reports live in `data/reports/` (index.json plus
-  one PDF each in `pdf/`, added by `tools/import_report.py`).
+- Research Library (`research/`; a universe since 14 Dec 2026, owner-approved):
+  every document the site holds, each a star in a galaxy of coloured points,
+  all together and in no sections (owner, 14 Dec 2026):
+  the weekly market reviews and research (owner-approved 30 Oct 2026), every
+  filing read by the Filing Analyzer and every close note (which keep their
+  archive at `reports/`). Pressing a point shows what it is and opens it: a
+  report as its PDF, as it is, free to open and download (owner, 31 Oct
+  2026; there is no web version of the text), a filing in the Filing
+  Analyzer, a note on its page. The same documents stay as a plain list for a
+  browser that cannot draw the galaxy (the button to it was removed, owner,
+  15 Dec 2026). A search field finds a document by its title, ticker, form or
+  topic, lights the matches in the galaxy and flies to the one chosen
+  (proposal, 15 Dec 2026).
+  Your mind (owner, 15 Dec 2026; built as a proposal, hidden): a reader with an
+  account saves documents and writes notes of their own, links them, and sees
+  them as their own stars in the galaxy. It will be a paid feature, so nobody
+  uses it yet and the page says "Your mind, coming soon": only accounts added by hand to `mind_members` (`docs/mind.sql`,
+  not applied to the database yet). Notes are private to their reader. Before
+  it opens: the privacy page must say what is kept, and the MCP server
+  would read and write the same tables (today it reads the library only). Reports live in `data/reports/` (index.json plus one PDF each
+  in `pdf/`, added by `tools/import_report.py`). Readers
+  connect their own AI to the library through an MCP server (owner, 14 Dec 2026; open since 16 Dec 2026):
+  the page carries the line "Connect your AI" with the server's address, and an AI connected to it can
+  read every document of the library: each report's full text, each filing's brief, findings and pages,
+  and each close note, besides the calendar, rates, companies, dashboards and more (owner, 16 Dec 2026:
+  "quiero q la mcp lea todo"). Read only, no account. It is the Andra Markets MCP server, an edge function
+  of the Supabase project (`supabase/functions/mcp/`). README, MCP server.
 - Markets Interview Prep (`interview-prep/`, 30 Oct 2026): for students
   preparing for IB, S&T and asset management interviews. A weekly "What you
   need to know this week" block (five to seven topics, figures only from the

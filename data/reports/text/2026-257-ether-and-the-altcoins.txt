@@ -1,0 +1,928 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+Crypto · Ether and the Altcoins
+
+Report No. 2026-257 · Tuesday, 15 December 2026
+
+Thematic Research · Digital Assets, closes of Monday 14 December
+
+Worse Than Bitcoin: Ether and
+the Altcoins in 2026
+Bitcoin has lost 48% this year; ether has lost 53%, Solana 55% and XRP 60%, and of the
+twelve large tokens we track only Hyperliquid is up. The spot ETFs that were meant to
+anchor the altcoins have given back $1.8 billion in ether, staking has grown to a record
+share of supply, and Ethereum’s fees have fallen to a third of last year’s. This report reads
+the prices, the flows, staking, the layer-2 networks and the fees, and measures how far each
+token has fallen from its peak.
+Global Markets Research · Digital Assets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Ether closed Monday at $1,383, 53.4% below the $2,967 of the end of 2025 and
+
+only Hyperliquid
+is up: +139%
+
+71.4% below its record close of $4,831 in August 2025. It has done worse than Bitcoin, down 47.8%,
+so the ether-bitcoin ratio fell 10.7% to 0.0303, after touching 0.0258 in June. The pattern holds across
+the market: Solana is down 55.2%, XRP 59.5%, Dogecoin 61.0% and Cardano 64.7%, while
+Hyperliquid, whose exchange earns real fees, is up 139%. The year had two halves. A summer rally
+took ether to $2,776 on 21 September on $2.7 billion of ETF buying in August and September; since
+October the funds have returned $3.4 billion and the price has halved. The network is busier and
+cheaper at once: 36.5% of all ether is now staked, against 29.6% a year ago, but Ethereum collected
+$170 million in fees this year against $523 million in 2025. Altcoins have behaved as leveraged
+Bitcoin, and the drawdowns are now 70% to 90%.
+Ether, 14 Dec
+
+Ether-bitcoin ratio
+
+Spot ether ETF flows,
+2026
+
+$1,383
+
+0.0303
+
+−53.4% in 2026; −71.4%
+from the Aug 2025 record
+
+0.0339 at end-2025; 2026
+low 0.0258, 6 Jun
+
+ETH −53.4%
+BTC −47.8%
+
+fees $523m
+→ $170m
+
+Ether staked
+
+36.5%
+
+−$1.8bn
+
+44.6m ETH; 29.6% at end2025
+
++$2.7bn Aug-Sep, −$3.4bn
+since
+
+Exhibit 1. Ether since January 2025 ($) and the ether-bitcoin ratio (bitcoin per ether)
+
+record close
+$4,831,
+22 Aug 2025
+
+ETHER, USD (R1) 1,383
+5,000
+
+$3,353 on 1 Jan 2025
+
+21 Sep: $2,776
+
+4,000
+
+3,000
+
+2,000
+
+ratio: 0.018 in
+Apr 2025, 0.026
+in Jun 2026
+
+1,383
+
+Ether-bitcoin ratio
+
+0.040
+
+0.020
+
+0.000
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 01JAN2025-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (UTC days), 1 January 2025 to 14 December 2026. Lower panel: ETH-BTC.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ETHER AND THE ALTCOINS
+
+1 OF 6
+
+1.0 Ether’s Year
+Jan high
+$3,355
+
+A summer rally inside a bear market
+
+Ether started 2026 near $3,000 and peaked on 14 January at $3,355, the same day Bitcoin made its
+high for the year. The first half was a steady decline to $1,565 on 25 June, as the Fed turned towards
+hikes and the ETFs sold. Then came the one rally of the year. Between late June and 21 September
+ether rose 77% to $2,776, faster than Bitcoin: the spot ETFs took in $1.85 billion in August and $0.83
+billion in September, and the ratio to Bitcoin climbed from 0.026 to 0.033. It ended with the Fed’s hike
+of 16 September and the October sell-off. Ether fell to $1,663 at the end of November and to $1,328 on
+5 December, after the encryption scare of 2 December (Andra Markets 2026-153) and Bitcoin’s break
+below $50,000 (2026-162). One detail of that week matters: ether fell less than Bitcoin, 19% against
+27% between 2 and 5 December, and the ratio rose. Investors sold the asset most exposed to the
+headlines, not the one with the weaker year.
+
+Jun → Sep
++77%
+
+Exhibit A. Ether’s road through 2026
+
+Date
+
+Ether ($)
+
+Bitcoin ($)
+
+ETH-BTC Event
+
+31 Dec 2025
+
+2,967
+
+87,509
+
+0.0339 end of 2025
+
+14 Jan 2026
+
+3,355
+
+96,929
+
+0.0346 high of the year for both
+
+6 Jun 2026
+
+1,569
+
+60,867
+
+0.0258 ratio’s 2026 low
+
+21 Sep 2026
+
+2,776
+
+86,603
+
+0.0321 top of the summer rally
+
+30 Nov 2026
+
+1,663
+
+59,536
+
+0.0279 after a $1.5bn ETF outflow month
+
+5 Dec 2026
+
+1,328
+
+43,018
+
+0.0309 encryption scare; Bitcoin below $50,000
+
+14 Dec 2026
+
+1,383
+
+45,697
+
+0.0303 −53.4% and −47.8% in 2026
+
+Source: Yahoo Finance daily closes (UTC days). Andra Markets 2026-153 and 2026-162.
+
+1.5 The Altcoins
+
+HYPE: fees
+$888m in 2026
+
+Leveraged Bitcoin, with one exception
+
+Eight of the twelve large tokens in Exhibit 2 have lost more than Bitcoin this year. Solana is down
+55.2% to $55.79, XRP 59.5% to $0.745, Sui 60.6% and Cardano 64.7%; BNB, the token of the
+Binance exchange, lost 49.6% in a year that included the breach of its hot wallets (Andra Markets
+2026-72). Tron fell only 2.1%, held up by its role as the network for dollar stablecoins in emerging
+markets (2026-256). The exception is Hyperliquid, a decentralised derivatives exchange whose token
+is up 139% to $60.84, with a peak of $97.18 in September. Its users paid $888 million in fees in 2026,
+more than five times what Ethereum collected, and the exchange uses them to buy back its own token.
+Investors this year paid for revenue and nothing else: the tokens of networks hoping to be the next
+platform, Solana, Sui, Avalanche and Cardano, fell hardest.
+
+10 of 12 down
+more than 40%
+
+Exhibit 2. Twelve large tokens in 2026 (% change, 31 December 2025 to 14 December 2026)
+
++139.2%
+
+Hyperliquid
+Tron
+−43.5%
+
+Chainlink
+Bitcoin
+
+−47.8%
+
+BNB
+
+−49.6%
+
+Ether
+
+−53.4%
+
+Avalanche
+
+−54.8%
+
+Solana
+
+−55.2%
+
+XRP
+
+Bitcoin beat
+eight of
+the twelve
+
+−2.1%
+
+−59.5%
+
+Sui
+
+−60.6%
+
+Dogecoin
+
+−61.0%
+
+Cardano
+
+−64.7%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
++150.0%
+
+Source: Yahoo Finance daily closes (UTC days); Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ETHER AND THE ALTCOINS
+
+2 OF 6
+
+2.0 The ETFs
+ten weeks of
+outflows to 4 Dec
+
+The buyer of the summer became the seller of the autumn
+
+The US spot ether funds had taken in a net $12.3 billion from their launch in July 2024 to the end of
+2025, according to SoSoValue. In 2026 they have returned about $1.8 billion: Farside’s daily data sum
+to −$1.82 billion to 14 December. The year’s flows mirror the price. The funds lost $1.47 billion in the
+first half, took in $3.05 billion between July and September and have lost $3.4 billion since, including
+$1.61 billion in October and $1.49 billion in November, ten straight weeks of outflows to 4 December,
+the longest run since they opened. BlackRock’s ETHA, the largest, did most of the selling. Its own
+filings show 152.9 million shares at the end of 2025 and 162.4 million at the end of September; on 14
+December it had 110.7 million and net assets of $3.6 billion, against $10.3 billion at the end of 2025.
+The flows into Solana’s funds were small and steadier: $840 million in the first nine months, $215
+million out since. XRP’s funds had about $0.86 billion of assets on 10 December, down by a third
+since early November.
+
+ETHA shares
+−28% this year
+
+Exhibit 3. Net flows into US spot ether ETFs by month in 2026 ($ billion)
+
+2.00
+
+for comparison, Solana funds: +$0.62bn in
+
+2026
+
++1.85
+
+Aug: +$1.85bn
+Oct: −$1.61bn
+
++0.83
+
+1.00
++0.37
+
++0.36
+
+0.00
+
+−0.05
+−0.34
+
+−0.37
+
+−0.54
+
+−0.30
+
+−0.53
+
+−1.00
+−1.61
+
+−2.00
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+−1.49
+
+Nov
+
+Dec*
+
+Source: Farside Investors daily flows by fund, as republished by CryptoDataAPI; December to 14 December. Andra Markets arithmetic.
+
+Exhibit B. The spot ETFs at a glance
+
+End-2025
+
+Latest
+
+2026
+
+12.33
+
+10.56 (4 Dec)
+
+−1.8
+
+n/a
+
+≈ 7.65 (4 Dec)
+
+iShares ETHA: shares outstanding (m)
+
+152.9
+
+110.7 (14 Dec)
+
+−27.6%
+
+iShares ETHA: net assets ($bn)
+
+10.30
+
+3.60 (14 Dec)
+
+−65.1%
+
+Grayscale ETHE: ether held (thousand)
+
+910
+
+729 (30 Sep)
+
+−19.9%
+
+Grayscale ETH mini: ether held (thousand)
+
+734
+
+930 (30 Sep)
+
++26.7%
+
+Ether funds: cumulative net inflow since launch ($bn)
+Ether funds: net assets ($bn)
+
+Solana funds: net flows, 2026 ($bn)
+XRP funds: net assets ($bn)
+
++0.62
+n/a
+
+≈ 0.86 (10 Dec)
+
+Sources: SoSoValue via PANews/KuCoin and Coin Turk (cumulative flows, net assets); Farside via CryptoDataAPI (2026 flows); iShares
+Ethereum Trust Form 10-K, 10-Q and fund page; Grayscale Forms 10-Q for 30 September 2026; TradingNEWS (XRP). Andra Markets
+arithmetic.
+
+3.0 Staking
+
+exit queue
+37k → 1.42m
+in two weeks
+
+More ether locked up, and a queue to leave
+
+Staking, in which holders lock ether to validate the network in exchange for a yield, is the one measure
+of Ethereum that rose all year. The amount staked climbed from 35.9 million ether, 29.6% of supply, at
+the end of 2025 to a record 44.7 million on 28 November and 44.6 million, 36.5%, on Monday,
+according to validatorqueue.com. The ETFs helped: BlackRock launched a staked ether fund, ETHB,
+in March, and Grayscale’s two funds had about 80% of their ether staked at the end of September.
+More ether staked means a lower yield for each staker, down from 2.73% to 2.47%, below a threemonth Treasury bill. December brought the first sign of strain. The queue of ether waiting to leave
+staking rose from 37,000 on 30 November to 1.42 million on 14 December, a wait of about 26 days,
+after the encryption scare; most of it is still waiting, so the amount staked has barely moved. If that
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ETHER AND THE ALTCOINS
+
+3 OF 6
+
+35.9m → 44.6m
+ETH staked
+
+ether is sold when it is released, early January will bring supply the market has not had to absorb this
+year.
+Exhibit 4. Ether staked since January 2024 (million ETH) and the queue to exit staking (million ETH)
+ETHER STAKED, M (R1) 44.6
+
+29.6% of supply at end-2025, 36.5% now
+
+45.0
+44.6
+40.0
+
+Dec: 1.42m
+ETH waiting
+to leave
+
+35.0
+30.0
+
+Exit queue (million ETH)
+2.0
+1.0
+0.0
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+VALIDATORQUEUE.COM, DAILY, 01JAN2024-14DEC2026
+
+Andra Markets
+
+Source: validatorqueue.com (data from pectrified.com), daily, 1 January 2024 to 14 December 2026.
+
+4.0 Layer 2
+L2 value
+$45.7bn →
+$31.8bn
+
+Busy networks, less value
+
+Ethereum’s plan is to move most activity to cheaper networks built on top of it, the layer 2s, and to
+keep the base layer for settlement and security. Activity on them has held up. Base, run by Coinbase,
+processed an average of 12.9 million operations a day in December, the same as a year earlier, and OP
+Mainnet and Unichain grew, though Arbitrum fell by a third. The value secured on layer 2s, measured
+by ETHBEAT, the successor to L2BEAT, fell from $45.7 billion to $31.8 billion, and about half of it is
+now stablecoins rather than ether. Usage has outlasted the speculation: what left the layer 2s was
+collateral, not users.
+
+Base: 12.9m
+operations a day
+
+Exhibit C. Layer-2 networks, December 2025 and December 2026
+
+Dec 2025
+
+Dec 2026
+
+Change
+
+Base: operations a day (million)
+
+12.9
+
+12.9
+
+0%
+
+Arbitrum: operations a day (million)
+
+2.9
+
+1.9
+
+−33%
+
+OP Mainnet: operations a day (million)
+
+1.7
+
+2.2
+
++26%
+
+Unichain: operations a day (million)
+
+0.7
+
+1.3
+
++79%
+
+Value secured on layer 2s ($bn), year-end and 14 Dec
+
+45.7
+
+31.8
+
+−30%
+
+of which stablecoins ($bn)
+
+20.7
+
+16.0
+
+−23%
+
+Fees paid on Base, year ($m)
+
+77
+
+46
+
+−40%
+
+Stablecoins on Arbitrum ($bn)
+
+8.4
+
+3.6
+
+−58%
+
+Sources: ETHBEAT (formerly L2BEAT) API, daily operations averaged over December (December 2026 to the 14th) and total value
+secured; DefiLlama (fees, stablecoins). Andra Markets arithmetic.
+
+4.5 Fees
+Ethereum fees
+2024: $2.47bn
+2026: $170m
+
+Cheap blocks, a thin income
+
+The weakness is in what the base layer earns. Fees paid on Ethereum itself were $2.47 billion in 2024,
+$523 million in 2025 and only $170 million this year to 14 December, according to DefiLlama,
+because cheap blocks and cheap data for the layer 2s were the point of the upgrades of 2024 and 2025.
+Solana and Tron both earned more than Ethereum this year, and Hyperliquid’s exchange alone
+collected $888 million. The layer 2s earn little themselves: Base’s users paid $46 million this year and
+Arbitrum’s $6 million. Lower fees mean less ether is burned, so supply now grows slowly instead of
+shrinking, and the value of DeFi deposits on Ethereum has halved, from $64.4 billion to $32.1 billion.
+A network can be busy and still earn little; for an asset priced on its future income, that is the core of
+ether’s problem.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ETHER AND THE ALTCOINS
+
+4 OF 6
+
+Hyperliquid
+$888m
+
+Exhibit 5. Fees paid by users of six networks, 2024, 2025 and 2026 to 14 December ($ million)
+2024
+2,500
+
+2025
+
+2026
+
+Ethereum:
+−67% this
+year
+
+2,471
+
+2,000
+1,500
+1,000
+500
+0
+
+713 645
+
+523
+
+578 583
+307
+
+214
+
+170
+
+Ethereum
+
+Solana
+
+Tron
+
+194 259 149
+
+BNB Chain
+
+89
+
+77
+
+46
+
+Base
+
+43
+
+18
+
+6
+
+Arbitrum
+
+Source: DefiLlama, chain fees (transaction fees paid by users). 2026 runs to 14 December.
+
+5.0 The Drawdowns
+70% to 90%
+below peak
+
+How far from the top
+
+Exhibit D sets each token against its highest close since the start of 2024, which for most is the peak of
+this cycle. Bitcoin is 63.4% below its record of October 2025 and ether 71.4% below its August 2025
+close. The tokens that peaked earliest have fallen furthest: Avalanche, Cardano and Dogecoin are
+90% or more below their highs of 2024, and Solana and XRP near 79%. These are the depths of past
+crypto winters; in 2022 ether fell about 80% from its high. The difference this time is that the buyers
+are institutions, through ETFs and treasury companies, and both have been hit: BlackRock’s ETHA has
+shrunk by a third since September, and the shares of the ether treasury companies SharpLink and
+BitMine are down 54.8% and 58.3% this year.
+Exhibit D. Prices and drawdowns, closes of 14 December 2026
+
+Token
+
+Price ($)
+
+2026
+
+High close since 2024 Date
+
+From high
+
+Bitcoin
+
+45,697
+
+−47.8%
+
+Ether
+
+1,383
+
+−53.4%
+
+4,831 22 Aug 2025
+
+−71.4%
+
+BNB
+
+434.73
+
+−49.6%
+
+1,310 7 Oct 2025
+
+−66.8%
+
+XRP
+
+0.745
+
+−59.5%
+
+3.556 21 Jul 2025
+
+−79.0%
+
+Solana
+
+55.79
+
+−55.2%
+
+261.87 18 Jan 2025
+
+−78.7%
+
+Hyperliquid
+
+60.84
+
++139.2%
+
+97.18 22 Sep 2026
+
+−37.4%
+
+Tron
+
+0.278
+
+−2.1%
+
+0.426 3 Dec 2024
+
+−34.7%
+
+Dogecoin
+
+0.0457
+
+−61.0%
+
+0.467 8 Dec 2024
+
+−90.2%
+
+Cardano
+
+0.118
+
+−64.7%
+
+1.231 6 Dec 2024
+
+−90.4%
+
+Avalanche
+
+5.56
+
+−54.8%
+
+60.69 18 Mar 2024
+
+−90.8%
+
+124,753 6 Oct 2025
+
+−63.4%
+
+Source: Yahoo Finance daily closes (UTC days) from 1 January 2024; earlier highs, such as those of 2021, are not counted. Andra
+Markets arithmetic.
+
+6.0 Our Reading
+watch: exit
+queue, ETF flows
+
+Wait for the queue to clear
+
+Ether has not broken from Bitcoin; it has amplified it. The two things that lifted it in the summer, ETF
+buying and a rising ratio to Bitcoin, have both reversed, and the fee income that would justify a higher
+value has moved to layer 2s and rival networks. Two things argue against chasing the decline. The ratio
+rose in the December crash, which suggests forced sellers have already left, and 36.5% of the supply is
+locked in staking. Against that sits the 1.4 million ether in the exit queue, about $2 billion at Monday’s
+price, which leaves through early January. We would wait for that queue to clear and for two weeks of
+ETF inflows before adding. Within the altcoins, we prefer tokens backed by fees, Hyperliquid and
+ether, to the platforms still looking for users; a further fall in Bitcoin would hit the long tail hardest
+again.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ETHER AND THE ALTCOINS
+
+5 OF 6
+
+prefer ETH
+over the tail
+
+Exhibit E. What to watch into 2027
+
+When
+
+What
+
+Why it matters
+
+Early Jan
+2027
+
+Staking exit queue of 1.42m ETH
+clears
+
+about $2bn of ether that can be sold
+
+Weekly
+
+US spot ETF flows (Farside,
+SoSoValue)
+
+two weeks of inflows would mark a turn
+
+18 Jan 2027
+
+GENIUS Act takes effect
+
+stablecoins are half the value on layer 2s (2026-256)
+
+27 Jan 2027
+
+FOMC meeting
+
+the dots imply two more hikes (2026-154)
+
+Late Feb
+2027
+
+ETF annual reports (Form 10-K)
+
+ether held and staked at year-end
+
+Any day
+
+Ether-bitcoin ratio
+
+above 0.033 would beat the summer high; below 0.026 a
+new low
+
+Sources: validatorqueue.com; Federal Reserve FOMC calendar; GENIUS Act; ETF filing calendars of 2026 (expected dates, not
+announced). Andra Markets 2026-154 and 2026-256.
+
+reading: the altcoins fell as leveraged Bitcoin, and only fee income held
+value. ether is cheap against its own history but not yet against its
+fees; wait for the exit queue and the ETFs
+Methodology and Source Notes
+Method. Prices are Yahoo Finance daily closes on UTC days to 14 December 2026, from 1 January 2024, so highs before 2024 are
+not counted. ETF flows are Farside Investors’ daily figures by fund, read from CryptoDataAPI’s monthly pages, and agree with
+SoSoValue’s cumulative totals as reported by PANews, KuCoin and Coin Turk (about −$1.8 billion for 2026); ETHA shares and net
+assets are from the iShares Ethereum Trust’s 10-K, 10-Q and fund page, and Grayscale’s ether holdings and staked amounts from its
+10-Q filings for 30 September. Staking is from validatorqueue.com, layer-2 operations and value secured from the ETHBEAT
+(formerly L2BEAT) API, and fees, DeFi deposits and stablecoins from DefiLlama. Secondary or interpretive: SoSoValue’s cumulative
+ETF figures and the ten-week streak (press reports), XRP fund assets (TradingNEWS, which does not name its source and conflicts
+with other tallies), the 2022 drawdown comparison, Hyperliquid’s use of fees for buybacks, and the reading that exit-queue ether will
+be sold, which is Andra Markets judgement. Calculations marked Andra Markets arithmetic use published figures. Data as of 15
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Farside Investors via CryptoDataAPI; SoSoValue via PANews, KuCoin, Coin Turk and The Block;
+iShares Ethereum Trust ETF and Grayscale Ethereum Staking ETFs (SEC filings); validatorqueue.com; ETHBEAT; DefiLlama;
+TradingNEWS; Andra Markets 2026-72, 2026-153, 2026-162 and 2026-256.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ETHER AND THE ALTCOINS
+
+6 OF 6

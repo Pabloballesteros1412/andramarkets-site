@@ -1,0 +1,796 @@
+Andra Markets · Global Markets Research
+FX · Emerging Markets
+
+Thematic Research
+Report No. 2026-173 · Friday, 11 December 2026
+
+Analysis · EM Central Banks in December
+
+Carry Without a Cushion: EM
+Currencies Meet a Hiking Fed
+Since the eve of the Fed’s first hike in September, an equal-weighted basket of the four big
+Latin American currencies has lost 10.6% against the dollar, and the Mexican peso closed
+above 20 for the first time since April 2025. Brazil and Turkey held this week, India hiked,
+and Mexico, Chile, Colombia, the Philippines and Indonesia decide in the next seven days.
+This report reads the decisions, the rate gaps that are left and what the carry trade has
+really earned.
+Global Markets Research · EM Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Federal Reserve’s second increase on 9 December, to 4.00-4.25%, has done
+only 3 of 16
+gained
+
+to emerging markets what its first did in September: it has narrowed the gaps that paid investors to
+hold their currencies. Of sixteen we follow, only three have gained on the dollar since 15 September,
+led by the Indian rupee after the RBI’s half-point hike. The losses are largest where rate gaps had
+shrunk most: the Mexican peso is down 13.7%, after Banxico cut to 6.25% in November and left a gap
+of just 200 basis points over the Fed, while the Colombian peso and the Brazilian real are down about
+11%. Brazil kept the Selic at 13.75% on Wednesday with inflation back above its ceiling, and Turkey
+held at 36% after selling reserves to defend the lira. On our arithmetic the peso carry trade has lost
+about 13% since September, and investors pulled $22.8 billion from EM portfolios in November, a
+fourth monthly outflow.
+LatAm FX basket since 15
+Sep
+
+Mexican peso, 10 Dec
+
+Brazil real policy rate
+
+EM portfolio flows, Nov
+
+close
+
+−10.6%
+
+20.00
+
+8.9%
+
+−$22.8bn
+
+equal-weight BRL, MXN,
+COP, CLP
+
+first close above 20 since
+Apr 2025
+
+Selic 13.75% less IPCA
+4.82%
+
+IIF; fourth monthly outflow
+in a row
+
+Banxico–Fed
+gap: 200bp
+
+Exhibit 1. A LatAm currency basket against the dollar (2 Jan 2025 = 100; daily change, %)
+
+peak 21 Aug:
+123.96
+
+LATAM FX BASKET, 2 JAN 2025 = 100 (R1) 108.7
+
+16 Sep: first Fed hike
+
+120.0
+
+26 Oct: Lula wins
+
+110.0
+108.7
+
+−12.3%
+from the peak
+
+100.0
+2
+
+Daily change (%)
+
+0
+−2
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+YAHOO FINANCE, NY CLOSE, 02JAN2025-11DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance hourly quotes (BRL=X, MXN=X, COP=X, CLP=X), taken at the New York close, 2 January 2025 to 11 December
+2026 (11 December at 20:40 UTC). Basket: average value of each currency in dollars. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CARRY WITHOUT A CUSHION
+
+1 OF 6
+
+1.0 The Squeeze
+4.00-4.25%,
+12 votes to 0
+
+zloty −9.2%,
+forint −7.1%
+
+A second Fed hike, and the gaps close again
+
+For most of 2025 and the first half of this year emerging-market currencies were a one-way trade: the
+four big Latin American currencies gained almost a quarter against the dollar between January 2025
+and their peak on 21 August, on high interest rates and a falling dollar. That ended when the Fed
+turned. It raised rates on 16 September, held in October and raised them again on Wednesday, by 12
+votes to none, to 4.00-4.25% (Andra Markets 2026-154). The dollar index closed at 105.67 on
+Thursday, its highest since March 2025 (2026-158). For a currency whose appeal is the rate it pays,
+every Fed hike is a cut in its relative yield, whether its own central bank moves or not.
+Exhibit 2 ranks sixteen currencies by their move since 15 September, the eve of the first hike. Only
+three have gained: the Indian rupee, after the Reserve Bank’s surprise half-point increase on 4
+December, and the Korean won and the Chinese yuan, which trade on export flows more than on rates,
+as we argued last week (2026-158). Central Europe has fallen almost as far as Latin America, with the
+zloty, forint and koruna down 7% to 9%. The three worst performers, the Mexican peso, the
+Colombian peso and the Brazilian real, are the three biggest carry currencies of the past two years.
+That is not a coincidence: they were the most owned, and the most owned fall hardest when the
+funding currency starts to pay more.
+
+DXY 105.67
+on 10 Dec
+INR, KRW, CNY:
+the exceptions
+
+Exhibit 2. Sixteen emerging-market currencies against the dollar since 15 September (% change in the currency’s
+value)
+Indian rupee
+Korean won
+Chinese yuan
+Philippine peso
+Thai baht
+Peruvian sol
+Indonesian rupiah
+Turkish lira
+Chilean peso
+South African rand
+Hungarian forint
+Czech koruna
+Polish zloty
+Brazilian real
+Colombian peso
+Mexican peso
+
++3.8%
++2.8%
++0.3%
+−1.9%
+−2.0%
+−3.0%
+−3.4%
+−5.0%
+−6.6%
+−6.9%
+−7.1%
+
+carry
+currencies
+last
+
+−7.4%
+−9.2%
+−10.5%
+−11.0%
+−13.7%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
+Source: Yahoo Finance hourly quotes at the New York close on 15 September and at 20:40 UTC on 11 December 2026. Positive values
+mean the currency has gained on the dollar. Andra Markets arithmetic.
+
+1.5 Brazil
+second hold
+after 5 cuts
+
+4.97 → 5.38
+in one session
+
+A hold, an election and an inflation miss
+
+The Copom kept the Selic at 13.75% on Wednesday, unanimously, a second hold after five quarterpoint cuts between March and September took it down from 15%. Its statement was hawkish. The
+committee raised its inflation forecast for 2027 from 4.7% to 5.1% and put its forecast for the second
+quarter of 2028, its policy horizon, at 3.6%, still above the 3% target. Two days later the data agreed:
+consumer prices rose 0.36% in November and 4.82% over twelve months, above the 4.5% ceiling of
+the tolerance band. Further cuts are off the table for now; the next meeting is on 26-27 January.
+The real’s problem is fiscal and political as much as monetary. President Lula won the runoff on 25
+October by 51.8% to 48.2% against Flávio Bolsonaro, a result investors had hoped would go the other
+way, and the real fell from 4.97 to the dollar at the close on Friday 23 October to 5.38 on Monday,
+7.7% in one session. It weakened to 5.95 on 20 November and stands at 5.75. With the Selic at 13.75%
+and inflation at 4.82%, Brazil now pays a real policy rate of about 8.9%, the highest in our sample.
+That is the cushion other carry currencies have lost, and it has not been enough to stop the real falling
+10.5% since September.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CARRY WITHOUT A CUSHION
+
+2 OF 6
+
+IPCA 4.82%,
+ceiling 4.5%
+
+weakest 5.95
+on 20 Nov
+
+2.0 Mexico
+
+gap: 200bp
+
+The narrowest gap on record
+
+Mexico shows what happens when the cushion goes. Banxico cut by a quarter point to 6.25% on 5
+November on a split vote, with deputy governors Galia Borja Gómez and Jonathan Heath for a hold,
+and signalled a pause for a prolonged period. A month later the Fed raised its own rate, and the gap
+between the two is now 200 basis points against the Fed’s upper bound, the narrowest on record, as bne
+IntelliNews noted. Inflation does not argue for another cut: it was 3.88% in November and core 3.65%.
+Markets agree; about 97% of bets on Polymarket expect a hold on 17 December. The problem is that a
+hold no longer restores the carry.
+
+3-2 vote:
+Borja, Heath
+
+Exhibit 3. Four Latin American currencies against the dollar since 1 September (value in dollars, 1 Sep 2026 = 100)
+MEXICAN PESO (R1) 85.4
+
+BRAZILIAN REAL (R1) 89.5
+
+COLOMBIAN PESO (R1) 90.5
+
+CHILEAN PESO (R1) 91.5
+102.5
+
+9 Dec: Fed hikes
+
+100.0
+97.5
+95.0
+
+peso: −14.6%
+since 1 Sep
+
+92.5
+
+91.5
+90.5
+90.0
+89.5
+
+26 Oct: Lula wins
+
+87.5
+
+5 Nov: Banxico cuts
+Sep
+
+Oct
+
+YAHOO FINANCE, NY CLOSE, 01SEP2026-11DEC2026
+
+Nov
+
+85.4
+
+85.0
+
+Dec
+
+Andra Markets
+
+Source: Yahoo Finance hourly quotes at the New York close, 1 September to 11 December 2026 (11 December at 20:40 UTC). Andra
+Markets arithmetic.
+
+16.88 on
+9 Sep
+
+The peso was at its strongest of the year in early September, at 16.88 to the dollar on 9 September. It
+closed at 20.00 on Thursday, the day after the Fed, its first close above 20 since April 2025, and was at
+19.84 on Friday afternoon. The fall has wiped out what the trade was for: Franklin Templeton has said
+that the carry return on the peso had been erased. Few expect a quick turn. ING’s Chris Turner sees
+room for the peso to weaken toward 21 in the first quarter, and Société Générale says a move beyond
+20 cannot be ruled out. A currency that pays two points over the dollar no longer earns enough to cover
+a month like November.
+
+2.5 The Andes
+
+Brent below
+$85 (2026-163)
+real rate
+≈ −0.3%
+
+corridor
+34.5-39%
+
+Colombia hikes, Chile waits
+
+Colombia is moving the other way. Its central bank surprised markets with a hike to 12.25% on 30
+September, on a 4-2-1 vote, and inflation has kept rising since: consumer prices were 6.62% higher in
+November than a year earlier, DANE reported on 7 December, the fastest since July 2024. The board
+meets on 18 December. Even a rate eight points above the Fed has not protected the peso, which is
+down 11.0% since mid-September and touched 3,540 to the dollar on Thursday. Oil is part of the
+reason: crude is Colombia’s largest export, and Brent fell below $85 this week, its lowest since August
+(Andra Markets 2026-163).
+Chile is the quiet one. The central bank held at 4.50% on 27 October, unanimously, and decides again
+on Monday, 15 December, when about 80% of Polymarket bets expect another hold. With November
+inflation at 4.8%, the real policy rate is slightly negative, and the gap over the Fed has shrunk to a
+quarter of a point. The peso has lost 6.6% since 15 September, less than its neighbours, but it is the
+clearest case of a currency that no longer pays anything for the risk of holding it.
+
+3.0 Turkey
+
+A hold paid for with reserves
+
+Turkey’s central bank held its one-week repo rate at 36% on Wednesday, as all 17 economists polled
+by Reuters had expected, with the overnight lending rate at 39% and the borrowing rate at 34.5%. The
+number hides a tightening. After cutting by a point in October, the bank suspended its one-week repo
+auctions on 26 November, pushing funding costs toward the top of the corridor, when a run on
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ING: room
+toward 21
+
+CARRY WITHOUT A CUSHION
+
+3 OF 6
+
+6.62%, highest
+since Jul 2024
+
+15 Dec: ~80%
+hold priced
+
+one of two gains
+in Exhibit B
+
+investment funds that began in mid-September turned into pressure on the lira. It has paid for stability
+with reserves: JPMorgan estimates it sold about $20 billion of foreign currency after 13 November, and
+gross reserves fell to $136.7 billion on 27 November, the lowest since May 2024. Inflation was 30.08%
+in November.
+
+reserves at
+$136.7bn
+
+The result is that the lira is one of the few carry trades still in profit. It has fallen 5.0% since 15
+September in a controlled slide, but a rate of 36% against a dollar rate of about 4% earns 7.6% over the
+same 87 days, which more than covers it. The catch is that it is a trade on the central bank’s willingness
+to keep selling dollars, and the fund crisis showed how quickly that can be tested. Turkey is the
+exception that proves the rule: carry still works where the cushion is wide enough.
+
+real rate
+≈ 5.9%
+
+Exhibit A. Emerging-market central banks in December
+
+Date
+
+Central bank
+
+Rate Decision or expectation
+
+4 Dec
+
+Reserve Bank of India
+
+6.00% +50bp; stance ‘calibrated tightening’
+
+9 Dec
+
+Federal Reserve
+
+9 Dec
+
+Banco Central do Brasil
+
+13.75% hold, unanimous; second hold after five cuts
+
+10 Dec
+
+Central Bank of Turkey
+
+36.00% hold, as all 17 economists polled expected
+
+15 Dec
+
+Banco Central de Chile
+
+4.50% hold about 80% priced (Polymarket)
+
+16 Dec
+
+Bank Indonesia
+
+6.00% hold (ING) or +25bp (Goldman Sachs)
+
+17 Dec
+
+Bangko Sentral ng Pilipinas
+
+5.50% +25bp expected (ING)
+
+17 Dec
+
+Banco de México
+
+6.25% hold about 97% priced (Polymarket)
+
+18 Dec
+
+Banco de la República
+
+12.25% inflation 6.62% and rising
+
+18-19 Dec
+
+Bank of Japan
+
+1.00% hike to 1.5% expected (2026-161)
+
+4.00-4.25% +25bp, 12-0; second hike since September
+
+Sources: the central banks; Reuters; ING; Goldman Sachs via Reuters; Polymarket (11 December); Andra Markets 2026-154 and 2026161.
+
+3.5 Asia
+
+rupee +3.8%
+since 15 Sep
+
+The hikers are winning
+
+Asia has the opposite pattern, and it supports the same lesson. The Reserve Bank of India raised its
+repo rate by 50 basis points to 6.00% on 4 December, with the standing deposit facility at 5.75% and
+the marginal standing facility at 6.25%, and changed its stance to ‘calibrated tightening’; it forecasts
+growth of 7.5% and inflation of 5.3% this fiscal year. The rupee has gained 3.8% on the dollar since
+September, the best in our sample. The Philippine central bank raised rates by half a point to 5.50% on
+22 October, its fourth increase this year, with inflation at 7.4% in November, and ING expects another
+quarter point on 17 December. The central banks that tightened kept their currencies; those that eased
+into the Fed did not.
+Indonesia is the open question. Bank Indonesia’s rate is 6.00% and it decides on 16 December; ING
+expects a hold and Goldman Sachs a quarter-point increase to 6.25%. The rupiah has lost 3.4% since
+mid-September, less than any Latin American currency but more than the region’s hikers. The Bank of
+Japan matters here too: a hike to 1.5% on 19 December, which we expect (2026-161), would make the
+yen a dearer funding currency for the same trades.
+
+4.0 The Arithmetic
+
+Turkey: 3,175bp,
+off the chart
+
+ING: hold
+Goldman: +25bp
+
+What the carry has really earned
+
+Exhibit 4 measures the cushion that remains: each central bank’s policy rate less the Fed’s new upper
+bound of 4.25%. Brazil and Colombia still pay eight to nine and a half points, and Turkey, left off the
+chart for scale, almost 32. Mexico, India and Indonesia pay about two, the Philippines a point and a
+quarter, and Chile almost nothing. Nominal gaps flatter some of them. Exhibit 5 subtracts the latest
+inflation rate, and the order changes: Brazil’s real rate of 8.9% is the highest, Turkey’s and Colombia’s
+are close to 6%, and Chile and the Philippines pay a negative real rate, below the United States’ 0.55%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Philippines:
+CPI 7.4%
+
+CARRY WITHOUT A CUSHION
+
+4 OF 6
+
+Chile: 25bp
+
+Exhibit 4. Policy rates less the Fed’s upper bound of 4.25% (basis points, 11 December)
+950
+
+1,000
+
+Mexico: the
+narrowest
+on record
+
+800
+
+800
+600
+400
+
+200
+
+200
+
+175
+
+175
+
+125
+25
+
+0
+
+Brazil
+
+Colombia
+
+Mexico
+
+India
+
+Indonesia
+
+Philippines
+
+Chile
+
+Sources: the central banks (policy rates as of 11 December 2026); Federal Reserve. Turkey’s gap of 3,175 basis points is omitted for
+scale. Andra Markets arithmetic.
+
+Brazil: the
+last real
+cushion
+
+Exhibit 5. Real policy rates: policy rate less the latest annual inflation rate (percentage points)
+8.93%
+
+Brazil
+5.92%
+
+Turkey
+
+5.63%
+
+Colombia
+2.37%
+
+Mexico
+0.55%
+
+United States
+−0.30%
+
+Chile
+Philippines
+
+−1.90%
+
+−2.00%
+
+0.00%
+
+2.00%
+
+4.00%
+
+6.00%
+
+8.00%
+
+10.00%
+
+Sources: the central banks; IBGE (Brazil, November), TurkStat (November), DANE (Colombia, November), INEGI (Mexico, November),
+INE (Chile, November), PSA (Philippines, November); US: Fed upper bound less 3.7% CPI (Andra Markets 2026-158). India and
+Indonesia omitted. Andra Markets arithmetic.
+
+87 days,
+simple accrual
+
+Exhibit B puts the spot moves and the rate gaps together. On a simple calculation, borrowing dollars at
+4% to hold each currency at its central bank’s rate since 15 September, only the lira and the rupee show
+a gain; the peso trade is down about 13%, and Brazil and Colombia lost four to six times what they
+paid. Money is leaving accordingly. The Institute of International Finance counted a net $22.8 billion
+of portfolio outflows from emerging markets in November, the fourth monthly outflow in a row,
+bringing equity outflows this year to $165.8 billion. Debt has still drawn $266.9 billion, much of it
+local-currency bonds bought when the carry was wider.
+Exhibit B. What the carry trade has earned since 15 September (%, 87 days)
+
+Currency
+
+Policy rate
+
+Accrual
+
+Spot move
+
+Total
+
+Indian rupee
+
+6.00%
+
++0.5
+
++3.8
+
++4.3
+
+Turkish lira
+
+36.00%
+
++7.6
+
+−5.0
+
++2.6
+
+Philippine peso
+
+5.50%
+
++0.4
+
+−1.9
+
+−1.5
+
+Indonesian rupiah
+
+6.00%
+
++0.5
+
+−3.4
+
+−2.9
+
+Chilean peso
+
+4.50%
+
++0.1
+
+−6.6
+
+−6.5
+
+Brazilian real
+
+13.75%
+
++2.3
+
+−10.5
+
+−8.2
+
+Colombian peso
+
+12.25%
+
++2.0
+
+−11.0
+
+−9.0
+
+Mexican peso
+
+6.25%
+
++0.5
+
+−13.7
+
+−13.2
+
+Sources: Yahoo Finance hourly quotes (New York close on 15 September; 20:40 UTC on 11 December); the central banks. Accrual:
+current policy rate less 4.0% dollar funding, simple interest over 87 days; it ignores rate changes during the period, forward points and
+costs. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CARRY WITHOUT A CUSHION
+
+5 OF 6
+
+IIF: −$22.8bn
+in November
+
+Exhibit C. Signals to watch
+
+Signal
+
+Now What it would mean
+
+Mexican peso
+
+19.84 a close above 21 would match ING’s Q1 risk case
+
+Banxico guidance, 17 Dec
+
+6.25% any hint of another cut reopens the slide
+
+Colombia, 18 Dec
+
+12.25% a second hike would test whether carry still pulls
+
+Turkey’s reserves
+
+$136.7bn a fall toward $120bn would put the lira’s calm at risk
+
+Brazil’s IPCA
+
+4.82% back under 4.5% would let the Copom cut in 2027
+
+IIF flows, December
+
+−$22.8bn (Nov) a fifth outflow in a row would confirm the retreat
+
+Dollar index
+
+105.67 (10 Dec) a turn lower would relieve every currency here
+
+Sources: Yahoo Finance; the central banks; ING; Institute of International Finance; Andra Markets 2026-158.
+
+5.0 Our Reading
+
+the cushion,
+not the level
+
+Carry works only with a cushion
+
+Emerging-market currencies are not falling because their economies have broken. They are falling
+because the Fed is hiking while several of their central banks spent the year cutting, and the carry that
+paid investors to hold them is now too thin to absorb a strong dollar. The pattern in December is clear:
+the hikers, India and the Philippines, have kept their currencies; the cutters, Mexico above all, have
+not; and the high-rate exceptions, Brazil and Colombia, show that a wide nominal gap is no defence
+when politics or oil turns against you. We expect Banxico and Chile to hold next week and to find that
+holding is not enough, and the peso to stay above 19.5 into the first quarter. The turn, when it comes,
+will need the Fed to stop, not the emerging-market central banks to start.
+
+reading: carry without a cushion. a hold no longer pays for the risk; the
+currencies that kept their rate gaps kept their value, and the rest wait
+on the Fed
+Methodology and Source Notes
+Method. Currency moves use Yahoo Finance hourly quotes taken at the New York close (21:00 UTC), because Yahoo’s daily foreignexchange bars are stamped a day late; the 11 December values are quotes at about 20:40 UTC. The LatAm basket is the simple
+average of the dollar value of the real, the Mexican, Colombian and Chilean pesos, rebased to 2 January 2025. Carry returns in Exhibit
+B are Andra Markets arithmetic: current policy rate less 4.0% dollar funding, simple interest over 87 days, plus the spot move; they
+ignore rate changes in the period, forward points and costs. Real rates use the latest annual inflation rate. Central bank decisions come
+from the banks and Reuters; Brazil from InfoMoney and Prensa Mercosur; Mexico from bne IntelliNews and Reuters; Colombia’s
+inflation from DANE; Turkey from Reuters, JPMorgan via Bloomberg and the central bank’s weekly reserves; India from the RBI and
+ING; flows from the Institute of International Finance via Reuters. Market pricing for Chile and Mexico is from Polymarket on 11
+December. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Yahoo Finance; Federal Reserve; Banco Central do Brasil; IBGE; Banco de México; INEGI; Banco de la
+República; DANE; Banco Central de Chile; Central Bank of the Republic of Turkey; TurkStat; Reserve Bank of India; Bangko Sentral
+ng Pilipinas; Bank Indonesia; Institute of International Finance; Reuters; Bloomberg; bne IntelliNews; InfoMoney; Prensa Mercosur;
+CNBC; Al Jazeera; Franklin Templeton; ING; Société Générale; Goldman Sachs; JPMorgan; Polymarket; Andra Markets 2026-154,
+2026-158, 2026-161 and 2026-163.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CARRY WITHOUT A CUSHION
+
+6 OF 6
+
+watch: peso 21,
+lira reserves

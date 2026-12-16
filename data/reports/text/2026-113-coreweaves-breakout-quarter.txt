@@ -1,0 +1,480 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · AI Infrastructure
+
+Thematic Research
+
+Report No. 2026-113 · Tuesday, 10 November 2026
+
+E arnings R eview · C ore W eave
+
+CoreWeave’s Breakout Quarter:
+Revenue Up 168%, Backlog
+$132.5 Billion, Debt $47 Billion
+CoreWeave, the largest specialised AI cloud, beat estimates and raised its 2026 guidance
+on 10 November: revenue rose 168% to $3.66 billion, its backlog reached $132.5 billion
+and adjusted operating margins turned double-digit a quarter early. Debt also rose to $47
+billion and interest costs keep climbing. Shares, down about 42% in a month, rose after
+hours. This review covers the results, the funding model and what they say about the AI
+build-out after a week of doubts.
+Global Markets Research · Equity Research Desk
+
+~$3.7B
+
+breakout,
+leveraged
+
+Prepared by Andra Markets
+
+Coverage summary. Third-quarter revenue rose 168% to $3.66 billion, above the $3.54-3.55 billion
+consensus and more than $1 billion above the second quarter. The adjusted loss per share was smaller
+than expected, though sources differ on the measure. Adjusted EBITDA was $2.26 billion, a 62%
+margin, and adjusted operating margins reached double digits a quarter ahead of plan, according to
+chief executive Michael Intrator, who called it a breakout quarter. The revenue backlog rose to $132.5
+billion from $104.2 billion. CoreWeave raised 2026 revenue guidance to $13.0-13.3 billion, above the
+$12.86 billion consensus, adjusted operating income guidance to $1.275-1.375 billion and the low end
+of capex guidance to $37-39 billion, and expects a $20-21 billion annualised revenue run rate at yearend. On the other side of the ledger, debt rose to $47 billion from $35 billion, the net loss was $709
+million and interest expense $846 million, heading to $1.05-1.15 billion in the fourth quarter. Demand
+is not the problem; financing is the model. Shares, which had fallen about 42% before the report, rose
+about 2% to 6% after hours.
+R evenue , Q3
+
+B acklog
+
+2026 revenue guide
+
+D ebt
+
+$3.66B
+
+$132.5B
+
+$13.0-13.3B
+
+$47B
+
++168%; beat
+
+from $104.2B
+
+raised
+
+from $35B
+
+demand intact,
+leverage up
+
+Exhibit 1. Core Weave quarterly revenue ($ billion )
+
++168% y/y; +$1.1B q/q
+
+CoreWeave revenue ($ billion)
+4
+
+$3.66B
+
+3
+
+$2.58B
+
+2
+
++$1.1B q/q
+
+$1.37B
+1
+
+0
+
+Q3 2025
+
+Q2 2026
+
+Q3 2026
+
+Sources: CoreWeave Q3 2026 release via TradingKey, Benzinga and Implicator; Q2 2026 from Andra Markets 2026-81.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COREWEAVE Q3
+
+1 OF 5
+
+1.0 Executive Summary
+
+~27%
+2. margins
+
+Seven points
+
+1. Demand accelerated. Revenue more than doubled and the backlog grew 27% in a quarter and
+138% in a year, driven by AI labs, hyperscalers, enterprises and AI-native companies; about 10% of the
+backlog is from financial services.
+2. Margins improved. Adjusted EBITDA margin was 62% and adjusted operating margin doubledigit, earlier than planned; operating-income guidance rose 26% at the midpoint.
+
+~$14B
+
+3. Spending keeps rising. Third-quarter capex was $14.5 billion, above guidance; nine-month capex
+$30.65 billion; full-year guide $37-39 billion. Active power is expected above 1.85 GW at year-end.
+
+4. debt
+
+4. So does debt. Debt rose by about $12 billion to $47 billion; cash was $4.12 billion; interest expense
+is set to exceed $1 billion in the fourth quarter.
+
+~$9.0B
+
+5. Customers help fund it. CoreWeave expects about $9 billion of customer prepayments and deposits
+in the next three months, alongside contract-backed financing and operating cash flow.
+
+6. stock
+
+6. Relief, not euphoria. After falling about 42% into the report, shares rose about 2% to 6% after
+hours.
+7. Our reading. The quarter answers last week’s demand fears for AI infrastructure but not the
+financing question. CoreWeave is a leveraged bet that contracted revenue can stay ahead of borrowing
+costs, just as the Fed signals higher rates (Andra Markets 2026-109 and 2026-111).
+
+2.0 The Results
+
+$132.5B
+
+Exhibit 2. Core Weave revenue backlog ($ billion )
+
++27% in a quarter
+
+Revenue backlog ($ billion)
+$132.50B
+
+125
+
+$104.20B
+100
+75
+
+$55.60B
+50
+25
+0
+
+Q3 2025
+
+Q2 2026
+
+Q3 2026
+
+Sources: CoreWeave via TradingKey (Q3 2025 $55.6B), Investment Alley (Q2 2026 $104.2B), company (Q3 2026).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+~62%
+3. capex
+
+~$12B
+5. funding
+
+~42%
+7. reading
+
+Revenue, backlog and guidance
+
+Revenue of $3.66 billion compares with $1.37 billion a year earlier, which CoreWeave attributes to
+customer demand, favourable pricing and execution. The backlog of $132.5 billion comprises $132.3
+billion of remaining performance obligations and $200 million of other committed future revenue, up
+from $55.6 billion a year earlier. Full-year guidance rose for revenue, adjusted operating income and
+the low end of capex, and the company raised its year-end annualised run-rate target to $20-21 billion.
+Operating expenses were $3.45 billion. Adjusted per-share losses were narrower than forecast;
+Benzinga reported −$0.95 against a −$1.16 estimate, while other sources cite −$1.27 against −$1.55,
+reflecting different definitions.
+
+150
+
+1. demand
+
+COREWEAVE Q3
+
+2 OF 5
+
+~$3.7B
+
+Exhibit 3. Core Weave 2026 guidance : prior vs new ($ billion )
+Prior guidance
+$12.40B
+
+raised across the board
+
+New guidance
+
+15
+
+$13.20B
+
+$13.00B
+
+$13.30B
+
+10
+
+5
+
+$0.96B
+
+$1.27B
+
+$1.18B
+
+$1.38B
+
+0
+
+Revenue (low)
+
+Revenue (high)
+
+Adj. operating income (low)Adj. operating income (high)
+
+Sources: Investment Alley; Implicator; Benzinga.
+
+3.0 The Balance Sheet
+
+~$35B
+
+Growth on borrowed money
+
+CoreWeave’s model is to sign long-term contracts with creditworthy customers, then borrow against
+those contracts to buy GPUs and build data centres. That makes growth capital-intensive: debt rose to
+$47B at the end of September from $35 billion three months earlier, while cash was $4.12 billion.
+Interest expense was $846 million in the quarter and is guided to $1.05-1.15 billion in the fourth, more
+than the quarter’s net loss of $709 million. Andra Markets 2026-81 showed CoreWeave’s unsecured
+bonds trading at yields near 16% in October. The roughly $9 billion of expected customer prepayments
+is important: it reduces reliance on bond markets that had become expensive. The spread between
+contract revenue and borrowing costs is the whole investment case.
+Exhibit 4. Debt , cash and expected prepayments ($ billion )
+
++$12B of debt in a quarter
+
+$ billion
+50
+40
+
+$47.00B
+
+$35.00B
+
+30
+20
+
+$9.00B
+
+10
+
+$4.12B
+
+0
+
+Debt, Q2
+
+Debt, Q3
+
+Cash, Q3
+
+Customer prepayments (next 3 month
+
+Sources: Seoul Economic Daily (debt $47B vs $35B); Benzinga (cash $4.12B; ~$9B prepayments and deposits).
+
+Exhibit 5. Interest , losses and EBITDA ($ billion )
+
+EBITDA 62% margin
+
+$ billion
+2
+
+$2.26B
+
+2
+2
+
+$1.10B
+1
+
+$0.85B
+
+$0.71B
+
+0
+0
+
+Q3 interest expense
+
+Q4 interest expense (guide mid)
+
+Q3 net loss
+
+Q3 adjusted EBITDA
+
+Source: Investment Alley summary of CoreWeave Q3 2026 results and guidance.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COREWEAVE Q3
+
+3 OF 5
+
+$47B
+
+Exhibit 6. Capital expenditure ($ billion )
+$ billion
+45
+
+$38.00B
+
+40
+35
+
+$30.65B
+
+30
+25
+20
+
+$14.50B
+
+15
+10
+5
+0
+
+Q3 2026 capex
+
+9M 2026 capex
+
+FY2026 capex guide (mid)
+
+Sources: Investing.com (Q3 $14.5B); TradingKey (9M $30.65B); company guidance ($37-39B).
+
+4.0 The Market Reaction
+
+relief
+
+From −42% to a relief bounce
+
+CoreWeave entered the report after a brutal month: down about 35% in the month to 22 October as
+credit tightened, then caught in the data-centre and chip sell-offs of 4-5 November. It had fallen
+roughly 42% into the results. Shares closed the regular session at $48.73, down 0.51%, and rose
+between about 2% and 6% after hours, reaching about $51.51 in one report. The muted size of the
+bounce relative to the beat shows that investors remain focused on leverage and rates rather than
+revenue.
+
+~35%
+
+Exhibit 7. Core Weave share -price moves (%)
+
+relief after the beat
+
+CoreWeave share-price change (%)
++10.0%
+
++5.7%
+
++0.0%
+
+-0.5%
+
+-10.0%
+-20.0%
+-30.0%
+
+-35.3%
+
+-40.0%
+
+-42.0%
+-50.0%
+
+One month to 22 Oct
+
+Into results (approx.)
+
+Regular session 10 Nov
+
+After hours (range)
+
+Sources: 24/7 Wall St. via Andra Markets 2026-81 (one month to 22 Oct); Rolling Out (~42% decline into results); Seoul Economic Daily
+(regular session); Investing.com (after hours up to +5.7%).
+
+5.0 What It Means for the AI Build-Out
+
+~27%
+
+Demand, Nvidia and the Fed
+
+CoreWeave’s results are a direct read on GPU demand: its capex is largely spent on Nvidia hardware,
+and its backlog reflects AI labs’ and hyperscalers’ need for compute. A 27% quarterly jump in backlog
+contradicts the idea that last week’s politics and market turmoil have dented orders. But the financing
+structure is exactly what the Fed’s new focus on AI overheating targets: higher rates raise the cost of
+the debt that funds the build-out. Nvidia, which has invested in AI clouds and shows large related
+guarantees and commitments, has an indirect stake in CoreWeave’s funding health, even as its own
+scandal dominates headlines.
+Exhibit A. Andra Markets scenarios
+
+Scenario
+
+What happens
+
+Read
+
+Self-funding
+improves
+
+prepayments and contract financing reduce bond
+reliance
+
+credit spreads narrow; equity re-rates
+
+Rate squeeze
+
+Fed hikes; refinancing costs rise faster than
+margins
+
+pressure on equity and bonds
+
+Demand plateau
+
+AI labs slow commitments
+
+backlog growth stalls; leverage becomes
+the story
+
+Andra Markets scenarios; no probabilities assigned. Not a recommendation on any security.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COREWEAVE Q3
+
+k
+4 OF 5
+
+read-across
+
+reading: a breakout quarter for demand, a bigger balance sheet for risk.
+CoreWeave proves orders are intact; financing remains the test
+Methodology and Source Notes
+Method. This review summarises CoreWeave’s Q3 2026 results, presentation and call as reported by Benzinga, Investing.com,
+TheStreet, Seeking Alpha, TradingKey, Implicator, Investment Alley, Rolling Out and Seoul Economic Daily on 10-11 November
+2026. Per-share figures differ by source and definition. Not a recommendation on any security. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. CoreWeave (release, presentation, call); Benzinga; Investing.com; TheStreet; Seeking Alpha; TradingKey;
+Implicator; Investment Alley; Rolling Out; Seoul Economic Daily; LSEG (as cited); Andra Markets 2026-81, 2026-109, 2026-111 and
+2026-112.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COREWEAVE Q3
+
+5 OF 5

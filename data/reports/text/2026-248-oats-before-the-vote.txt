@@ -1,0 +1,820 @@
+Andra Markets · Global Markets Research
+Rates · France
+
+Thematic Research
+Report No. 2026-248 · Tuesday, 15 December 2026
+
+Analysis · French government bonds before the budget vote
+
+OATs Before the Vote: The
+Spread Has Halved Its Excess,
+the 2027 Bill Has Not
+The gap between French and German ten-year yields has narrowed from 176 basis points
+in October to about 131, and the 49.3 route has kept Sébastien Lecornu’s government alive
+into the final week of the 2027 budget. This report reads the spread, the ratings, the record
+€340 billion of bonds France must sell next year and the presidential vote that follows in
+April.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The ten-year OAT closed at 4.41% on Monday 14 December, 55 basis points
+no cut, just
+negative outlooks
+
+below its level of 16 November, and the spread over the Bund narrowed to 131 basis points on
+benchmark closes, from 158 a month ago and 176 at the 23 October peak. Three things did the work:
+Fitch and S&P kept France at A+ and only moved their outlooks to negative, the National Rally chose
+not to censure the government on the budget, and the euro-area rally lifted every market. The relief is
+political, not fiscal. The 2027 budget still aims at a deficit of 5.0% of GDP after about 5.4% this year,
+debt is 119% of GDP, and the Agence France Trésor will sell a record €340 billion of medium- and
+long-term bonds next year, against €310 billion in 2026, as redemptions jump by €19.4 billion. Our
+reading: the spread can hold near 125-135bp into the new year, but not much tighter while supply and
+the April election lie ahead.
+OAT 10-year, 14 Dec
+
+OAT–Bund 10-year
+
+AFT programme, 2027
+
+Ratings
+
+4.41%
+
+131bp
+
+€340bn
+
+A+ / A+ / Aa3
+
+−55bp since 16 Nov; 5%+
+in October
+
+158bp on 16 Nov; 176bp
+peak, 23 Oct
+
+€310bn in 2026; net of
+buybacks
+
+S&P, Fitch, Moody’s; all
+negative
+
+Exhibit 1. French and German ten-year yields since January 2019, and the spread between them (monthly averages,
+%; basis points below)
+France 10Y (R1) 4.89
+
+Germany 10Y (R1) 3.42
+
+negative yields, 2019-21
+
+snap election, June 2024
+
+4.89
+
+4.00
+
+3.42
+
+2.00
+
+0.00
+
+the spread
+was 72bp
+in January
+
+France minus Germany, 10-year (bp)
+100
+
+0
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+OECD VIA FRED, MONTHLY, JAN2019-OCT2026
+
+Andra Markets
+
+Source: OECD long-term interest rates via FRED (IRLTLT01FRM156N, IRLTLT01DEM156N), monthly averages, January 2019 to
+October 2026. The French series is the Banque de France ten-year constant-maturity rate (TEC 10). Lower panel: Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OATS BEFORE THE VOTE
+
+1 OF 6
+
+176 → 131bp
+
+€340bn,
+a record
+
+Oct 2026: 147bp,
+widest monthly
+since Nov 2011
+
+1.0 A Month of Relief
+10y: 4.96%
+→ 4.41%
+
+From 158 to 131 basis points
+
+French bonds have had their best month of the year. On benchmark closes the ten-year OAT yielded
+4.96% on 16 November and 4.41% on Monday, while the Bund fell from 3.38% to 3.10%, so the
+spread narrowed by 27 basis points to 131. France rallied twice as much as Germany, and more than
+Italy or Spain (Exhibit 2). The move took the ten-year back below the 4.5% that CNBC reported on 9
+December (Andra Markets 2026-160) and well below the 5% it crossed in October, its highest since
+2002 (Andra Markets 2026-142). The short end followed the ECB rather than Paris: the two-year fell
+27 basis points, in line with the Bund, as markets settled on a final hike to 2.75% on Thursday (Andra
+Markets 2026-160).
+
+France fell
+most, by 55bp
+
+Exhibit 2. Change in ten-year yields and in the French curve, 16 November to 14 December 2026 (basis points)
+France 10-year (OAT)
+
+spread −27bp
+
+−55bp
+−40bp
+
+France 30-year
+
+−34bp
+
+Italy 10-year (BTP)
+
+−32bp
+
+Spain 10-year
+
+−28bp
+
+Germany 10-year (Bund)
+
+−27bp
+
+France 2-year
+−60bp
+
+−50bp
+
+−40bp
+
+−30bp
+
+−20bp
+
+−10bp
+
+0bp
+
+Source: Investing.com benchmark closing yields, 16 November and 14 December 2026. Andra Markets arithmetic. A negative figure is a
+fall in yield, which is a rise in the bond’s price.
+
+1.5 France Against Its Neighbours
+BTP 102bp,
+Bono 55bp
+
+Still wider than Italy
+
+The rally has not restored the old order. Italy’s ten-year spread over the Bund was 102 basis points on
+Monday and Spain’s 55, so France still pays 29 basis points more than Italy, an inversion that has held
+on OECD monthly data since August (Andra Markets 2026-160). The French spread narrowed by 27
+basis points in four weeks, Italy’s by 6, which says the move was about France rather than a general
+chase for yield. Measured on the Banque de France’s constant-maturity rate, which Boursorama put at
+4.455% on 11 December, and the Bundesbank’s ten-year yield of 3.20%, the gap was 126 basis points,
+close to the 125 CNBC reported on 9 December.
+
+Italy inside
+France since
+August
+
+Exhibit 3. Ten-year spreads over the Bund: France, Italy and Spain, daily since 16 November 2026 (basis points)
+France
+
+Italy
+
+Spain
+
+low: 126bp,
+7 Dec
+
+Fitch, S&P: no downgrade
+
+160
+140
+
+131
+
+120
+100
+
+RN won’t censure the budget
+
+102
+
+80
+60
+40
+16 Nov
+
+55
+
+23 Nov
+
+30 Nov
+
+7 Dec
+
+14 Dec
+
+Source: Investing.com benchmark closing yields for France, Germany, Italy and Spain, 16 November to 14 December 2026. Andra
+Markets arithmetic. Benchmark spreads differ by a few basis points from constant-maturity measures.
+
+2.0 The Budget and the Vote
+125 and 172
+votes; 289
+needed
+
+Seven times 49.3
+
+The 2027 budget is passing the way the 2026 budget did, without a majority. After talks between
+deputies and senators failed on 9 December, Prime Minister Sébastien Lecornu used Article 49.3 on the
+social security bill and, on Friday, on the revenue half of the state budget. The two left-wing censure
+motions voted on Friday drew 125 and 172 votes, far short of a majority, because the National Rally
+abstained after the government dropped the partial freeze of pensions. On Friday afternoon the RN’s
+Jean-Philippe Tanguy said the party would not censure the government on the state budget either,
+having won assurances on a tax allowance for retirees; the motions against the latest 49.3 were due on
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OATS BEFORE THE VOTE
+
+2 OF 6
+
+final vote
+18 Dec
+
+Monday. Final adoption is scheduled for 18 December. ‘The prospect of a financial crisis is, at this
+hour, ruled out,’ Mr Lecornu wrote on X.
+
+5.1% → 5.4%
+→ 5.0%
+
+What the budget does is modest. The deficit was 5.1% of GDP in 2025 and is likely to be about 5.4%
+this year, on the Senate finance committee’s reading of the plan, and the government aims at 5.0% in
+2027, the commitment Mr Lecornu repeated on Monday. Public debt reached 119.0% of GDP,
+€3,595.5 billion, at the end of June, up €135.4 billion in six months (INSEE). Interest is now the
+fastest-growing line: the state’s debt charge is budgeted at €71.9 billion next year, against €58.0 billion
+in the 2026 budget, more than either schools or defence.
+
+debt 119%
+of GDP
+
+Exhibit 4. France’s general government deficit, 2022 to 2027 (% of GDP)
+6.0%
+5.0%
+
+5.4%
+
+5.8%
+
+5.4%
+
+5.1%
+
+4.7%
+
+target, not
+an outturn
+
+5.0%
+
+4.0%
+3.0%
+2.0%
+1.0%
+0.0%
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026e
+
+2027 target
+
+Sources: INSEE (2022-2025 outturns); Senate finance committee, note on the ‘Engagements financiers de l’État’ mission, PLF 2027
+(2026 estimate and 2027 target). The 2026 figure is an estimate and 2027 a target, not outturns.
+
+2.5 The Ratings
+Moody’s:
+‘a budget
+that cuts’
+
+Three negative outlooks, no cut
+
+The agencies gave France time rather than a downgrade. Moody’s ended a periodic review on 23
+October with France at Aa3 and a negative outlook, saying the rating assumes a deficit-reducing
+budget for 2027 is adopted. Fitch kept A+ on 30 October but cut its outlook to negative, citing weaker
+growth, higher borrowing costs and ‘persistent political fragmentation’. S&P followed on 27
+November, keeping A+ and moving to a negative outlook (Andra Markets 2026-160). All three now
+point the same way, and the next reviews will fall in the run-up to the presidential vote, when a budget
+for 2028 will not yet exist.
+
+S&P A+,
+27 Nov
+
+Exhibit A. France’s sovereign ratings, December 2026
+
+Agency
+
+Rating
+
+Outlook
+
+Latest action
+
+What it said
+
+Moody’s
+
+Aa3
+
+negative
+
+23 Oct: affirmed
+
+assumes a 2027 budget that cuts the deficit
+
+Fitch
+
+A+
+
+negative
+
+30 Oct: outlook cut
+
+weaker growth, higher costs, fragmentation
+
+S&P Global
+
+A+
+
+negative
+
+27 Nov: outlook cut
+
+deficit 5.5% in 2026, 5.3% in 2027
+
+Sources: Moody’s via Dow Jones/Morningstar and Euronext (23 October); Fitch via Euronews (30-31 October); S&P via Xinhua and
+Andra Markets 2026-160 (27 November).
+
+TPI: there,
+but awkward
+
+Behind the agencies stands the ECB, and its backstop is less comfortable for France than it looks. The
+Transmission Protection Instrument, created in 2022, can buy the bonds of a country whose spread
+widens in a disorderly way, but only one that keeps to its fiscal commitments, and France’s record
+would make its use contentious (Andra Markets 2026-160). The Eurosystem is no longer a buyer in the
+meantime, as it lets its bond portfolios run down. The Senate’s rapporteur singled out one more risk:
+proposals to cancel or freeze the French debt held by the Banque de France, which he called a
+scarecrow for investors because they would signal no commitment to the fiscal path. Pablo Hernández
+de Cos takes over from Christine Lagarde on 7 February, so any test of the TPI would fall to a new
+president.
+
+3.0 Supply in 2027
+need:
+€339.7bn
+
+€340 billion, and the reason is redemptions
+
+The Agence France Trésor will sell €340 billion of medium- and long-term bonds next year, net of
+buybacks, the largest programme it has announced and €30 billion more than in 2026. The draft budget
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OATS BEFORE THE VOTE
+
+3 OF 6
+
+de Cos from
+7 Feb 2027
+
+puts the financing need at €339.7 billion. Two-thirds of the €28 billion increase is old debt coming due:
+redemptions rise from €169.8 billion to €189.2 billion, including €9.7 billion of inflation uplift on
+indexed bonds, as the issues sold during the pandemic and the energy shock mature. The state deficit to
+be financed rises to €156.4 billion from €137.2 billion. The marginal OAT will also cost more: new
+debt is issued well above the coupons of the bonds it replaces.
+
+10y assumed
+4.3% in 2027
+
+Demand has not been the problem so far. The AFT says auctions have drawn bids close to three times
+the amount sold, and the 2026 programme was 92.3% done by 19 October, in line with past years. The
+risk is at the margin: Société Générale, one of the primary dealers, told the Senate that €340 billion is
+‘historically high’ and raises the risk of execution, with Dutch pension reform cutting demand for 30year bonds and technology companies competing for the same money. The budget assumes a ten-year
+rate of 4.2% at the end of 2026 and 4.3% at the end of 2027; at 4.41% the market is already above the
+first, and the debt charge already includes €3.6 billion more next year from higher long-term rates
+alone.
+
+redemptions
++€19.4bn
+bid-to-cover
+near 3x
+
+Exhibit 5. The Agence France Trésor’s medium- and long-term issuance programme, net of buybacks, 2019 to 2027 (€
+billion)
+
++70% on 2019
+
+340
+
+300
+
+200
+
+260
+
+260
+
+260
+
+270
+
+2020
+
+2021
+
+2022
+
+2023
+
+285
+
+300
+
+310
+
+2025
+
+2026
+
+200
+
+100
+
+0
+
+2019
+
+2024
+
+2027
+
+Sources: Agence France Trésor annual financing programmes (2020 as revised in the amending budgets); 2027 from the draft budget
+(PLF 2027) as reported by the Senate finance committee. Andra Markets compilation.
+
+Exhibit B. The state’s financing need and resources, 2025 to 2027 (€ billion)
+
+Line
+
+2025 outturn
+
+2026 budget
+
+2026 revised
+
+2027 draft
+
+168.0
+
+169.9
+
+169.8
+
+189.2
+
+1.9
+
+2.4
+
+2.3
+
+9.7
+
+State budget deficit
+
+124.2
+
+134.6
+
+137.2
+
+156.4
+
+Other needs
+
+−1.7
+
+5.5
+
+4.7
+
+−5.9
+
+Financing need
+
+290.5
+
+310.0
+
+311.7
+
+339.7
+
+Bonds issued, net of buybacks
+
+300.0
+
+310.0
+
+310.0
+
+340.0
+
+Change in short-term bills (BTF)
+
+−5.2
+
+2.0
+
+9.6
+
+2.2
+
+Redemptions of medium- and long-term debt
+of which inflation uplift
+
+Source: Projet annuel de performances ‘Engagements financiers de l’État’, PLF 2027, as published by the French Senate finance
+committee. ‘Other needs’ combines other debt redemptions and other treasury needs. The 2026 programme was 92.3% complete on 19
+October.
+
+3.5 The Curve
+2s10s 102bp,
+10s30s 69bp
+
+Long bonds carry the premium
+
+The French curve is steep. The two-year yielded 3.39% on Monday, the ten-year 4.41% and the thirtyyear 5.10%, so investors are paid 102 basis points to go from two to ten years and another 69 to go to
+thirty. The German benchmarks were at 3.02%, 3.10% and 3.54%. The gap with Germany therefore
+grows with maturity, from 37 basis points at two years to 156 at thirty, which is the signature of a fiscal
+premium rather than a monetary one: both countries share the ECB, so the short end is anchored and
+the risk is priced in the long bonds. The rally narrowed the gap at every maturity, by 15 to 27 basis
+points, but by only 19 at thirty years against 27 at ten, the part of the curve where next year’s supply
+and the Dutch pension reform both bite.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OATS BEFORE THE VOTE
+
+4 OF 6
+
+2y: 37bp
+30y: 156bp
+
+Exhibit 6. French yields minus German yields by maturity, 16 November and 14 December 2026 (basis points)
+16 Nov
+
+14 Dec
+
+200
+
+30y: −19bp,
+10y: −27bp
+
+175
+158
+
+150
+
+156
+131
+
+113
+
+100
+50
+0
+
+87
+52
+
+37
+
+2-year
+
+5-year
+
+10-year
+
+30-year
+
+Source: Investing.com benchmark closing yields for France and Germany at two, five, ten and thirty years. Andra Markets arithmetic.
+These are levels of the spread, not changes.
+
+4.0 The Election
+18 Apr,
+2 May
+
+Four months after the budget
+
+The first round of the presidential election is set for 18 April 2027, with the run-off on 2 May, and
+Emmanuel Macron cannot stand again. Marine Le Pen led a franceinfo average of 44 polls at 32.2% at
+the start of December, and David Lisnard, the mayor of Cannes who promises €80 billion of spending
+cuts in his first year, has risen far enough that a Toluna-Harris Interactive poll published on 6
+December had him reaching the run-off (Andra Markets 2026-160 on his rise). Bond investors care
+less about the winner than about a majority: Moody’s warned in April that the elections risk stalling
+budget repair, and a legislative election is likely to follow the presidential one.
+
+Le Pen 32%
+average
+
+Exhibit C. The calendar for French bonds
+
+Date
+
+Event
+
+What to watch
+
+17 Dec
+
+ECB decision
+
+hike to 2.75% expected; any end-of-cycle signal
+
+18 Dec
+
+Final adoption of the 2027 budgets
+
+a last censure motion; RN’s vote
+
+7 Jan 2027
+
+First AFT long-term auction of 2027
+
+size and bid-to-cover on €340bn
+
+Early 2027
+
+New syndicated OAT lines
+
+demand at 20-30 years
+
+18 Apr / 2 May 2027
+
+Presidential election
+
+polls for Le Pen and Lisnard; a majority
+
+Spring 2027
+
+Rating reviews; 2026 deficit outturn
+
+5.4% or worse; outlooks
+
+Sources: European Central Bank; Assemblée nationale and LCP; Agence France Trésor auction calendar (long-term auctions on the first
+Thursday of the month); franceinfo; Andra Markets 2026-160.
+
+5.0 Our Reading
+range:
+125-135bp
+
+Relief, priced; supply, not
+
+The narrowing since October was earned: the agencies chose outlooks over cuts, the National Rally
+chose not to bring down the government, and the budget will pass. But the arithmetic behind the spread
+has not improved. The deficit target for 2027 is barely below this year’s, the debt charge rises by
+almost a quarter and the AFT must place €340 billion in a year that ends with a new president. We
+expect the ten-year spread to hold between 125 and 135 basis points into January, supported by an
+ECB at the end of its cycle, and we would fade a move below 120 before the election. The pressure
+point is the long end: if thirty-year OATs cannot absorb January’s supply without a concession, the
+spread widens again whatever happens in parliament.
+
+5.5 What Would Change Our View
+a weak
+January
+auction
+
+Three signals
+
+Three things would make us rethink. First, the auctions: a long-term auction in January covered less
+than twice, or a thirty-year syndication priced with a large concession, would tell us the €340 billion is
+not being absorbed, and we would expect the spread back above 150 basis points. Second, a rating cut
+before the election rather than after it; with all three outlooks negative, one agency moving early would
+push some investors with rating limits out of the market. Third, and on the other side, polls that point
+to a stable majority after the legislative vote would justify a spread below 120, whatever the deficit in
+2027, because what the market prices is the capacity to pass a budget, not this year’s number.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+watch the
+30-year
+
+OATS BEFORE THE VOTE
+
+5 OF 6
+
+below 120bp:
+a majority
+
+Exhibit D. The ten-year OAT–Bund spread into the election: desk scenarios
+
+Scenario
+
+Odds
+
+Spread,
+bp
+
+OAT 10year
+
+Signal
+
+Budget passes, supply absorbed, polls
+split
+
+55% 120–140
+
+4.3–4.6%
+
+January auctions cover 2.5x+
+
+Supply strain or an early rating cut
+
+30% 145–175
+
+4.6–5.0%
+
+30-year concession; outlook to
+cut
+
+A clear majority comes into view
+
+15% 100–120
+
+4.1–4.3%
+
+polls for the legislative vote
+
+Source: Andra Markets Rates Research Desk. Ranges are judgements for the period to the first round on 18 April 2027, assuming the ECB
+stops at 2.75%; the odds are the desk’s, not market pricing.
+
+reading: the budget passes and the spread has priced it. €340bn of
+supply and an April election keep OAT–Bund near 125-135bp; the long
+end is where the next test comes
+Methodology and Source Notes
+Method. Long-run yields are OECD monthly long-term rates via FRED, to October 2026; the French series is the Banque de France
+TEC 10 and the German one the Bundesbank’s. Daily yields from 16 November to 14 December are Investing.com benchmark closes,
+a secondary source, as the Banque de France’s daily series could not be downloaded; on this basis the spread was 131bp on 9
+December, against 125bp from CNBC in Andra Markets 2026-160, and the TEC 10 for 11 December is from Boursorama.
+Bundesbank yields are Svensson-method estimates. The 23 October peak of 176bp is Newsquawk data via Andra Markets 2026-142.
+Fiscal and financing figures are from the PLF 2027 debt annex as published by the Senate finance committee and INSEE; the issuance
+history is from AFT announcements. Ratings actions, parliamentary votes, polls and quotes are from the press as cited, and the
+outcome of the censure motions due on 14 December was not available to us at the time of writing. The range for the spread is the
+desk’s judgement. Calculations marked Andra Markets arithmetic use rounded published figures. Data as of 15 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Agence France Trésor; French Senate finance committee; INSEE; Banque de France; Deutsche Bundesbank;
+OECD and FRED; Investing.com; Boursorama; Moody’s; Fitch Ratings; S&P Global Ratings; Assemblée nationale; LCP; Toute
+l’Europe; AP; Euronews; franceinfo; Andra Markets 2026-142 and 2026-160.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OATS BEFORE THE VOTE
+
+6 OF 6

@@ -1,0 +1,453 @@
+A ndra M arkets · G lobal M arkets R esearch
+Commodities · Oil
+
+Thematic Research
+
+Report No. 2026-150 · Saturday, 28 November 2026
+
+P review · OPEC+ M inisterial M eeting
+
+OPEC+ Decides 2027: A
+Capacity Audit, an Iraqi Revolt
+and a Glut on the Horizon
+OPEC+ ministers meet online on Sunday 29 November to set output for 2027, with no
+agreed framework beyond 31 December and the first independent audit of members’
+capacity on the table. Three sources told Reuters the group has agreed in principle to keep
+targets unchanged in the first quarter, but Iraq rejects its assessment, Kazakhstan objects,
+and Washington has reportedly encouraged Iraq and Venezuela to consider leaving OPEC.
+This preview sets out what is being decided, the numbers behind each dispute and what
+each outcome would mean for an oil market that the IEA expects to be in surplus.
+Global Markets Research · Commodities Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The 42nd OPEC and non-OPEC Ministerial Meeting, the 69th Joint Ministerial
+
+no framework
+after 31 Dec
+
+rollover is
+the base case
+
+Monitoring Committee and the seven-country core group meet in four consecutive online sessions on
+Sunday. The group-wide production level runs only until 31 December 2026, and new 2027 baselines
+are meant to rest on an independent review of each member’s maximum sustainable capacity by the
+consultancy DeGolyer & MacNaughton. Three sources told Reuters that ministers have agreed in
+principle to keep output targets unchanged for the first quarter of 2027 while the capacity dispute is
+resolved. Iraq objects to an assessment of about 4.9 million barrels a day and wants a much higher
+baseline; Kazakhstan is also objecting. Brent rose about 3% this week, its first weekly gain after three
+weeks of declines, to roughly $95. The likeliest outcome is a delay, and a delay is itself a decision
+about 2027. OPEC+ is negotiating quotas while the IEA forecasts a 3.8 mb/d surplus next year.
+C ountries
+
+Q1 2027 targets
+
+I raq : audit vs quota
+
+IEA 2027 surplus
+
+21
+
+Unchanged
+
+4.9 / 4.431
+
+3.8 mb/d
+
+after the UAE exit
+
+expected (Reuters)
+
+mb/d
+
+Andra arithmetic
+
+Sunday:
+4 sessions
+
+Exhibit 1. Brent and WTI spot prices since November 2021, with Brent ’s 30-day change ($ per barrel ; %)
+140.00
+
+EUROPE BRENT SPOT (R1) 91.80
+
+120.00
+
+WTI CUSHING SPOT (L1) 82.24
+
+Iran war 2026 →
+
+Ukraine 2022
+
+100.00
+
+140.00
+120.00
+100.00
+91.80
+
+82.24
+80.00
+
+80.00
+
+60.00
+
+60.00
+
+40.00
+
+40.00
+
+Pct Chg(BRENT SPOT,30D) -27.02
+
+80.00
+60.00
+40.00
+20.00
+0.00
+-20.00
+-27.02
+
+-40.00
+2022
+
+2023
+
+2024
+
+2025
+
+EIA spot, daily, 05NOV2021-24NOV2026
+
+2026
+Andra Markets
+
+Source: U.S. EIA daily spot prices via the datasets/oil-prices repository, 5 November 2021 to 24 November 2026; 30-day change is Andra
+Markets arithmetic. Spot prices differ from the front-month futures quoted in the text.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OPEC+ DECIDES 2027
+
+1 OF 4
+
+two shocks
+in five years
+
+1.0 What Is Being Decided
+
+audit approved
+30 Nov 2025
+
+Baselines, not just barrels
+
+Sunday’s meeting is about the rulebook more than the monthly number. OPEC+ approved the capacity
+mechanism on 30 November 2025, hiring DeGolyer & MacNaughton to audit the maximum
+sustainable capacity of 19 of its then 22 members; members under sanctions, such as Russia, Iran and
+Venezuela, were to be assessed separately or on their average output from August to October 2026. The
+results, originally due by the end of September, slipped because of the war with Iran and are now
+expected at Sunday’s session. For the first time, quotas would be anchored to independently verified
+capacity rather than self-reported figures that members have long used to inflate their claims. Members
+must accept their own figures before they become baselines, which is why the process has stalled: a
+country that accepts a low capacity number accepts a lower quota for years. Russian Deputy Prime
+Minister Alexander Novak said this week the assessment would be completed by year-end. A rollover
+for the first quarter buys time for exactly this fight.
+
+1.5 The Iraqi Dispute
+
+$8.8bn of
+October revenue
+
+D&M audited
+19 of 22
+
+4.9 million barrels a day, or more
+
+Iraq is the central problem. The audit put its sustainable capacity at about 4.9 million barrels a day,
+close to the IEA’s estimate of 4.87 million, against a current quota of 4.431 million. Baghdad rejects
+the figure; reports differ on what it wants, with Oilprice citing a baseline of 6 million barrels a day and
+Forbes a claim of 5.2 million. Its compliance record complicates the case: Iraq reported October output
+of 4.888 million barrels a day, while OPEC’s secondary sources put it at 4.491 million, slightly above
+the quota. Iraq will formally ask for a higher ceiling, citing October exports near 3.6 million barrels a
+day and $8.8 billion of oil revenue. In June Baghdad threatened to leave OPEC if the capacity result
+was unsatisfactory before withdrawing the threat. Any concession to Iraq would be read as bearish for
+prices, and any refusal risks a member openly producing above its quota.
+
+June: threatened
+to leave OPEC
+
+Exhibit 2. Iraq ’s numbers : quota , output and capacity (million barrels a day )
+
+Baghdad wants more than the audit allows
+5.5
+
+4.888
+
+4.431
+
+Current quota
+
+4.870
+
+4.900
+
+4.491
+
+5.0
+
+4.5
+
+OPEC secondary sources (Oct) Iraq’s own figure (Oct)
+
+IEA capacity
+
+Audit capacity
+
+4.0
+
+Sources: Forbes, Oilprice via House of Saud, Pomegra and Discovery Alert (quota 4.431; October output 4.491 by OPEC secondary
+sources and 4.888 self-reported; IEA capacity 4.87; audit about 4.9). Axis starts at 4.0 to show differences.
+
+2.0 The Wider Fractures
+
+UAE out
+since 1 May
+
+The UAE has gone, Washington is pushing, Russia cannot pump its quota
+
+Iraq is not the only fault line. The United Arab Emirates left both OPEC and OPEC+ on 1 May 2026,
+taking its spare capacity and its long campaign for a higher quota with it; the group now has 21
+countries. Reuters reports that the US encouraged Venezuela and Iraq earlier this year to consider
+leaving OPEC and blocked Venezuela from paying its membership dues, a push that Saudi Crown
+Prince Mohammed bin Salman intervened to defuse. Kazakhstan, a chronic over-producer, is
+contesting its assessment, and Russia may follow. Russia’s problem runs the other way: the IEA
+estimates its sustainable capacity at about 9.3 million barrels a day, below its quota of 9.949 million, so
+a capacity-based system would formalise a lower allowance (Andra Markets 2026-146). Iran’s baseline
+is set by its August-October average. A cartel that loses members and cannot agree on capacity has less
+control over price than its quota sheet suggests.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OPEC+ DECIDES 2027
+
+2 OF 4
+
+MBS stepped in
+
+Exhibit 3. Russia ’s quota against the IEA’s estimate of its sustainable capacity (million barrels a day )
+
+a quota it cannot fill
+
+9.949
+
+11
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+0
+
+9.300
+
+Quota
+
+IEA sustainable capacity
+
+Sources: OPEC+ quota and IEA capacity estimate as reported in IEA and Reuters coverage (Andra Markets 2026-146).
+
+2.5 The Market They Are Managing
+
+A surplus that the war keeps postponing
+
+The decision is being taken into a market that, on paper, needs restraint. The IEA estimates that supply
+exceeded demand by about 1.7 million barrels a day in the fourth quarter as Gulf exports recovered,
+and its November report implies a surplus of about 3.8 million barrels a day in 2027, as supply
+rebounds by 6.6 million barrels a day and demand grows by 2 million (Andra Markets arithmetic,
+2026-146). Prices have nonetheless been held up by the war: Brent rose about 3% this week after a
+Houthi strike claim on Saudi Arabia’s Ras Tanura refinery and Iranian claims of mine strikes in
+Hormuz. Front-month Brent closed October at $117.64 and fell to $89.37 on 23 November before
+rebounding. One layer of about 2 million barrels a day of cuts remains in place until the end of 2026.
+Analysts at Pomegra describe the meeting’s tension as members wanting higher quotas while the
+market faces a projected 2027 surplus of 2 to 3.8 million barrels a day.
+
+Q4 surplus:
+1.7 mb/d
+
+Exhibit 4. IEA world oil balance : supply minus demand (million barrels a day )
+
+2027: a 3.8 mb/d glut on IEA numbers
+
++5
++3.8
+
++4
++3
++2
+
++1.4
+
++1
++0
+-1
+
+-0.7
+
+2025
+
+2026
+
+-2
+
+2027
+
+Source: IEA Oil Market Report, November 2026; balances are Andra Markets arithmetic from reported supply and demand (Andra
+Markets 2026-146).
+
+3.0 Scenarios
+
+base case:
+rollover
+
+Rollover, concession or lapse
+
+The outcomes fall into three groups. The first, and the one Reuters’ sources expect, is a rollover: firstquarter targets unchanged, the 2 million barrels a day of cuts extended in some form, and the capacity
+baselines deferred to a later meeting. That would be read as mildly supportive for prices in the short
+term, because it keeps supply restrained, but it leaves 2027 undefined. The second is a concession to
+Iraq, or a capacity-based framework that raises several members’ allowances; markets would treat that
+as bearish, confirming that more barrels are coming into a surplus. The third, and least likely, is a
+breakdown in which ministers fail to agree and the framework lapses on 31 December, leaving
+members free to produce at will; Discovery Alert and House of Saud both describe a lapse as the most
+bearish outcome. The meeting can delay the surplus; it cannot cancel it.
+
+3.5 Market Implications
+
+Oil, inflation and the Fed
+
+The stakes extend beyond oil. A rollover that steadies Brent near $90-95 keeps US gasoline close to
+$3.58 a gallon and lets headline inflation keep falling from October’s 3.8%, which matters for a Fed
+expected to raise rates on 9 December (Andra Markets 2026-144). On the rule of thumb of 2.4-2.5
+cents a gallon per dollar a barrel, every $10 move in crude is worth about 25 cents at the pump (Andra
+Markets arithmetic). Energy has been the best S&P 500 sector in 2026, up 40.67% on a total-return
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OPEC+ DECIDES 2027
+
+3 OF 4
+
+each $10 ≈
+25¢ a gallon
+
+basis, and its earnings are expected to fall in 2027 as prices normalise (Andra Markets 2026-148).
+Importers such as India and Europe gain most from a looser OPEC; Gulf producers whose volumes are
+limited by Hormuz gain least.
+
+4.0 Our Reading
+
+The real decision is about 2027, and it may be postponed
+
+Sunday’s meeting is likely to produce a calm headline, unchanged targets for the first quarter, on top of
+an unresolved structure. The group has lost the UAE, faces pressure from Washington on two
+members, and is trying to convert a contested capacity audit into quotas that some members cannot
+meet and others say are too low. Meanwhile the IEA expects the market to swing from deficit this year
+to a surplus of almost 4 million barrels a day next year. A rollover protects prices this winter at the cost
+of postponing the fight; any loosening confirms the surplus. The war around Hormuz remains the main
+reason prices have not already fallen further. We will update this analysis after the decision. This is
+analysis, not investment advice.
+Exhibit A. The meeting at a glance
+
+Item
+
+Detail
+
+Date
+
+Sunday 29 November 2026, online
+
+Sessions
+
+42nd OPEC and non-OPEC Ministerial Meeting, 69th JMMC, seven-country group (four sessions)
+
+Members
+
+21 after the UAE exit on 1 May 2026
+
+Expires
+
+Group-wide production level on 31 December 2026
+
+New element
+
+Independent capacity audit (DeGolyer & MacNaughton)
+
+Expected
+
+Q1 2027 targets unchanged (three sources, Reuters)
+
+Disputes
+
+Iraq and Kazakhstan contest their assessments; Russia may follow
+
+Sources: OPEC; Reuters via Admiral Markets, World Today Journal, Particle and House of Saud.
+
+Exhibit B. Scenarios
+
+Scenario
+
+What happens
+
+Likely market reading
+
+Rollover
+
+Q1 2027 unchanged; baselines deferred
+
+mildly supportive now; 2027 undefined
+
+Concession
+
+higher allowances for Iraq and others
+
+bearish: more barrels into a surplus
+
+Lapse
+
+no agreement before 31 December
+
+most bearish: free production
+
+Sources: Reuters, Discovery Alert, House of Saud, Pomegra; scenario readings are Andra Markets analysis.
+
+reading: unchanged targets are the base case, but the audit, iraq and a
+3.8 mb/d glut on IEA numbers make 2027 the real decision, and sunday
+may only postpone it
+Methodology and Source Notes
+Method. This preview is based on reporting by Reuters as relayed by Admiral Markets, World Today Journal, Particle, Oilprice,
+House of Saud and Discovery Alert, on Forbes and Pomegra analysis, on the IEA Oil Market Report of November 2026, and on EIA
+daily spot prices for Exhibit 1. Reports differ on the capacity Iraq is seeking (6 million or 5.2 million barrels a day) and both are cited.
+The meeting had not taken place at the time of writing. Calculations marked Andra Markets arithmetic use rounded published figures.
+Data as of 28 November 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. OPEC; IEA; U.S. EIA; Reuters via Admiral Markets, World Today Journal, Particle and Oilprice; House of Saud;
+Discovery Alert; Forbes; Pomegra; CNBC via TechFlow; Andra Markets 2026-144, 2026-146 and 2026-148.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OPEC+ DECIDES 2027
+
+4 OF 4
+
+the verdict

@@ -1,0 +1,811 @@
+Andra Markets · Global Markets Research
+Strategy · US Equities
+
+Thematic Research
+Report No. 2026-201 · Friday, 11 December 2026
+
+Strategy · Year-End Positioning
+
+Waiting for Santa: The Odds for
+the Last Three Weeks of 2026
+The S&P 500 has made one of its worst starts to a December since 1950, and the second
+half of the month is historically the better one. This report reads 76 years of December
+seasonality, what has happened after starts like this one, the year’s losers that tax selling
+may still hit, flows, sentiment and volatility, and the dates that decide how 2026 closes.
+Global Markets Research · Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The S&P 500 closed at 7,066.17 on 11 December, 3.8% below its November
+
+11-31 Dec avg
++1.09%, 72% up
+
+close and 9.6% below its record of 6 October, after a Fed hike and a 3.7% inflation print in the same
+week. Only 1980 and 2018 started December worse since 1950. History offers some comfort: on
+average since 1950 the index gained 1.09% from 11 December to the year-end and rose in 72% of
+years, and the Santa Claus window of the last five sessions and first two of January added 1.25%. The
+comfort has faded: since 2006 the late-December average is 0.48%, and the window fell in five of the
+last ten years. In all eight earlier years that started December down 3% or more, the month still ended
+lower. With the median stock up 6.1% and the equal-weighted index 10.6%, the losses sit in a few
+large names, Nvidia, Oracle and the software group among them. A bounce is likely; a December gain
+is not.
+S&P 500, 1-11 December
+
+−3.8%
+7,066.17; −9.6% from 6
+Oct high
+
+11-31 Dec, average since
+1950
+
+Median S&P 500 stock,
+2026
+
++1.09%
+
++6.1%
+
+up in 72% of years; 0.48%
+since 2006
+
+index +3.2%; 190 of 500
+down
+
+Average, 2016-2025
+
+23.25
+3-month VIX 24.22; 2026
+high 35.89
+
+1950-2025
+ends +1.5%
+
+2026
+1.5%
+
+1.0%
+
+0.7%
+
+0.0%
+−1.0%
+
+2026: −4.1%
+on day 8
+
+−2.0%
+
+10 Dec: CPI 3.7%, S&P −2.9%
+
+−3.0%
+−3.8%
+
+−4.0%
+1
+
+3
+
+5
+
+7
+
+9
+
+11
+
+13
+
+15
+
+17
+
+19
+
+21
+
+Source: Yahoo Finance daily closes (^GSPC), 1950-2026. Average of the cumulative change from the last November close to each
+December trading day. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+8 of 8 weak starts
+ended December
+lower
+
+VIX, 11 December
+
+Exhibit 1. The S&P 500 through December: average path since 1950, the last ten years and 2026 (% from the
+November close, by trading day)
+Average, 1950-2025
+
+1-11 Dec −3.8%:
+3rd worst
+since 1950
+
+WAITING FOR SANTA
+
+1 OF 6
+
+1.0 The Seasonal Case
+Dec avg +1.41%
+72% of years
+
+Strong, but weaker than it was
+
+December is the best-known seasonal in the market, and on the long record it deserves the name. Since
+1950 the S&P 500 has risen in December in 55 of 76 years, by an average of 1.41%. Most of the gain
+comes late. The first eleven days have added an average of 0.32%; the rest of the month, from 11
+December, has added 1.09% and been positive in 72% of years. The Santa Claus window, the last five
+sessions of the year and the first two of January, has averaged +1.25% with gains in 76% of years.
+Small companies show the same pattern more strongly: the Russell 2000 has added 1.79% after 11
+December on average since 1988. The usual explanations are holiday-thinned trading, year-end
+bonuses and pension contributions, and the end of tax-loss selling, which lets the year’s losers recover.
+
+1-11 Dec: +0.32%
+11-31 Dec:
++1.09%
+
+Exhibit 2. Average change in three December windows (%)
+S&P 500, 1950-2025
+
+S&P 500, 1988-2025
+
+Russell 2000, 1988-2025
+
+2.00%
+1.50%
+1.09%
+
+1.00%
+0.50%
+
+small caps
+bounce harder
+
+1.79%
+
+0.32%
+
+0.00%
+
+0.33%
+
+1.26%
+
+1.25%
+0.94%
+
+0.81%
+
+0.44%
+
+1-11 December
+
+11-31 December
+
+Santa window
+
+Source: Yahoo Finance daily closes (^GSPC from 1950, ^RUT from 1988) to 31 December 2025 and 5 January 2026. Santa window:
+close before the last five sessions of December to the second session of January. Andra Markets arithmetic.
+
+since 2006:
++0.48%, 65% up
+
+The edge has shrunk as more investors have learned to trade it. Since 2006 the late-December gain has
+averaged only 0.48%, with gains in 65% of years, and the last ten years split evenly: five rises, five
+falls. The falls were not small. The index lost 4.9% after 11 December 2018, when a Fed hike met a
+falling market, 2.4% in 2022 for the same reason, and 3.3% in 2024, when the Fed’s December
+projections sent it down 2.9% in a day. The modern Santa rally is real but conditional: it has failed in
+years when the Fed was tightening into weakness, and that describes this December.
+
+2024: −3.3%
+2025: −0.8%
+
+Exhibit 3. S&P 500 from 11 December to the year-end, 2011-2025 (%)
++3.7%
+
+4.0%
+
++3.2%
+
++2.8% +2.5%
+
+2.0%
+
++1.2%
+
++1.6%
+
+0.0%
+
+5 of the last
+10 fell
+
++1.1%
+
++0.5%
+
++0.2%
+−0.1%
+
+−0.8%
+
+−0.9%
+
+−2.0%
+
+−2.4%
+−3.3%
+
+−4.0%
+−4.9%
+
+−6.0%
+2011
+
+2012
+
+2013
+
+2014
+
+2015
+
+2016
+
+2017
+
+2018
+
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+Source: Yahoo Finance daily closes (^GSPC): last close on or before 11 December to the last close of the year. Andra Markets arithmetic.
+
+1.5 After a Bad Start
+1980: −9.4%,
+2018: −4.5%
+
+Bounces, but not recoveries
+
+2026 belongs to a small group. Since 1950 the S&P 500 has lost 3% or more in the first eleven days of
+December eight times, and December ended lower in every one of them, although the second half rose
+in five. The three that kept falling, 2002, 2018 and 2022, were all years of falling earnings expectations
+or a tightening Fed. A wider test points the same way. In the 19 years in which the index stood 8% or
+more below its high for the year on 11 December, as it does now, the rest of the month added only
+0.34% on average, against 1.09% in all years, and rose in 11. Recovering this month’s loss would take
+a rise of 3.9%, to the November close of 7,344.73; the index has done that after 11 December in only
+six years since 1950. Even the failures bounced: in 2018 the index fell 10.8% from 11 December to
+Christmas Eve, then rose 5.0% on 26 December, its best day since 2009, and 6.6% by the year-end.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WAITING FOR SANTA
+
+2 OF 6
+
+≥ 8% off the high:
+11 of 19 rose
+
+Exhibit A. Every December since 1950 that started down 3% or more
+
+Year
+
+1-11 December
+
+11-31 December
+
+December What was happening
+
+1969
+
+−3.5%
+
++1.7%
+
+−1.9% Fed at its tightest; recession began
+
+1974
+
+−3.3%
+
++1.3%
+
+−2.0% bear market low in October
+
+1975
+
+−3.8%
+
++2.7%
+
+−1.2% New York City’s fiscal crisis
+
+1980
+
+−9.4%
+
++6.6%
+
+−3.4% prime rate at 21.5%
+
+2002
+
+−3.3%
+
+−2.8%
+
+−6.0% third year of a bear market
+
+2015
+
+−3.3%
+
++1.6%
+
+−1.8% the Fed’s first hike in nine years
+
+2018
+
+−4.5%
+
+−4.9%
+
+−9.2% a Fed hike into a falling market
+
+2022
+
+−3.6%
+
+−2.4%
+
+−5.9% a hike to 4.5% and recession fears
+
+2026
+
+−3.8%
+
+?
+
+? a second hike and 3.7% inflation
+
+Source: Yahoo Finance daily closes (^GSPC). Last close on or before 11 December; months measured from the last November close.
+Context is the desk’s summary. Andra Markets arithmetic.
+
+2.0 The Losers and the Tax Calendar
+66 stocks
+down ≥ 20%
+
+Who may still be sold
+
+The index hides a year that has been better for most stocks than for the average investor. The median
+member of the S&P 500 is up 6.1% in 2026 and the equal-weighted index ETF 10.6%, against 3.4%
+for the cap-weighted one, because the losses are concentrated in large companies. Nvidia is down
+31.6%, Netflix 34.0%, Tesla 22.4% and Alphabet 14.1%, and the software group has halved: Intuit,
+ServiceNow and Oracle are each down about 50% or more (Andra Markets 2026-185). 190 of 500
+members are lower on the year, 66 by 20% or more, and 203 stand at least 20% below their 2026
+highs. These are the natural candidates for tax-loss selling, which US investors must complete by the
+last session, 31 December, to book the loss for 2026; the wash-sale rule then keeps them out of the
+same stock for 30 days.
+
+RSP +10.6%
+SPY +3.4%
+
+Exhibit 4. Twelve large S&P 500 losers in 2026 to 11 December (%)
+Intuit
+Boston Scientific
+
+software
+halved
+
+−58.1%
+−53.9%
+
+ServiceNow
+
+−50.7%
+
+Oracle
+
+−50.1%
+−46.4%
+
+Nike
+
+−40.6%
+
+Adobe
+
+−37.9%
+
+Salesforce
+
+−34.0%
+
+Netflix
+
+−31.6%
+
+Nvidia
+
+−22.4%
+
+Tesla
+
+−14.1%
+
+Alphabet
+
+−9.0%
+
+Microsoft
+−60.0%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
+Source: Yahoo Finance closes, 31 December 2025 to 11 December 2026, price only; 11 December from Yahoo’s quote record where the
+daily bar was empty. Andra Markets arithmetic.
+
+2025 losers:
++0.4% vs −1.4%
+
+The effect is weaker than its reputation. We took the 25 worst performers among today’s S&P 500
+members as of 11 December 2025, down 37.7% on average for that year. From there to the year-end
+they rose 0.4% while the average member fell 1.4%, and in January they gained 2.7% against 3.2%.
+That is one year and today’s membership, so survivors only, but it fits a market in which much of the
+selling now happens earlier, through tax-loss harvesting run by software through the year. We would
+not expect the losers to collapse in the last two weeks, nor to lead January by much.
+
+2.5 Flows, Sentiment and Volatility
+AAII: 41.5%
+bulls,
+35.8% bears
+
+Nervous, not capitulating
+
+The signals that usually mark a year-end low are missing. Fund flows held up through the AI sell-off of
+November: domestic equity funds and ETFs took in an estimated $31.5 billion in the week to 11
+November, ICI reported, while semiconductor funds were sold. The American Association of
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WAITING FOR SANTA
+
+3 OF 6
+
+Individual Investors found 41.5% of members bullish and 35.8% bearish in the week to 9 December, a
+spread of 5.7 points, near neutral. The VIX closed at 23.25 on Friday, above 77% of its readings since
+1990 but well below its 2026 high of 35.89 on 20 November, and the three-month VIX at 24.22 is still
+above the one-month, which means options traders are paying for risk later, not now. Fear that is
+orderly rarely produces the washout that powers a sharp year-end rally.
+
+VIX 23.25,
+77th percentile
+
+Exhibit 5. S&P 500 and the VIX in 2026
+S&P 500 (R1) 7066
+
+VIX peak
+35.89, 20 Nov
+
+VIX (R2) 23
+
+7800
+
+35
+
+7600
+30
+
+7400
+7200
+
+7066
+25
+23
+
+7000
+6800
+
+20
+
+6600
+6400
+
+15
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 02JAN2026-11DEC2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^GSPC, ^VIX), 2 January to 11 December 2026.
+
+3.0 Where the Year Was Made
+
+Energy and health, not the index giants
+
+Exhibit 6. Median change by sector, S&P 500 members, 2026 to 11 December (%)
+
+energy +18.7%
+health +18.0%
+
+Communication Services
+
+−7.6%
+−4.8%
+
+Financials
+
+−2.2%
+
+Consumer Discretionary
+
++2.4%
+
+Utilities
+
++4.7%
+
+Real Estate
+
++9.1%
+
+Materials
+
++10.5%
+
+Industrials
+
++11.1%
+
+Consumer Staples
+
++17.1%
+
+Information Technology
+
++18.0%
+
+Health Care
+
++18.7%
+
+Energy
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
+Source: Yahoo Finance closes for the 500 current members (sectors as listed by Wikipedia’s S&P 500 page), 31 December 2025 to 11
+December 2026. Andra Markets arithmetic.
+
+The sector picture explains why so many portfolios feel better than the index looks. The median energy
+stock is up 18.7%, health care 18.0% (Andra Markets 2026-182) and technology 17.1%, carried by
+memory and networking rather than the largest names. The losers are communication services,
+financials and consumer discretionary, where the platforms, the brokers and the retailers sit. Year-end
+rebalancing works against the winners: pension funds and balanced funds that are overweight energy
+and health care after a strong year will trim them, and the money tends to go back into the laggards in
+January.
+
+3.5 Into January
+small caps beat
+in 16 of 38
+Januaries
+
+A down December is not a bad sign
+
+A losing December has not spoiled the following month. In the 21 years since 1950 in which
+December fell, January added an average of 1.89%, against 0.76% after a rising December, although it
+rose in only 11 of them: the average is lifted by a few large rebounds, such as 12.3% in January 1975
+and 7.9% in January 2019. After the eight weak starts in Exhibit A, January split four and four. The
+January effect in small companies, once the best-documented calendar anomaly, has disappeared: since
+1989 the Russell 2000 has beaten the S&P 500 in January in only 16 of 38 years, by an average of 0.06
+points. The case for adding risk in January rests on prices, not on the calendar, and prices will be lower
+if this December ends as most like it have.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WAITING FOR SANTA
+
+4 OF 6
+
+Comm. services
+−7.6% median
+
+Exhibit 7. S&P 500 in January by how December went, 1951-2026 (average change, %)
+
+2.00%
+
+after a down
+December:
++1.89%
+(21 years)
+
+1.89%
+
+1.50%
+1.08%
+
+1.00%
+
+0.76%
+
+0.50%
+0.00%
+
+After a down December
+
+All Januaries
+
+After an up December
+
+Source: Yahoo Finance daily closes (^GSPC): last close of December to the last close of January, Januaries of 1951 to 2026. Andra
+Markets arithmetic.
+
+4.0 The Last Three Weeks
+18 Dec: quad
+witching
+
+Thirteen sessions
+
+Thirteen sessions remain. The Fed and November’s inflation report are behind the market, so the data
+that matter now are retail sales on 16 December, the first read on the holiday season (Andra Markets
+2026-192), and the November personal income and spending report with the PCE price index on 23
+December. Friday 18 December is the year’s last quarterly expiry, when stock and index options and
+index futures expire together, and the close on which index funds trade the quarterly S&P rebalance
+that takes effect on 21 December. Expiry weeks are when hedges come off, and with the VIX at 23
+there are more of them than usual. Markets close at 1 p.m. on 24 December and stay shut on Christmas
+Day and New Year’s Day.
+
+Santa window
+23 Dec-5 Jan
+
+Exhibit B. The calendar to the first week of 2027
+
+Date
+
+Event
+
+Why it matters
+
+16 Dec
+
+November retail sales (Census)
+
+the holiday season’s first hard number
+
+17 Dec
+
+November housing starts
+
+housing at a near-5% ten-year
+
+18 Dec
+
+Quarterly expiry; S&P rebalance trades
+
+hedges roll off; heavy closing volume
+
+23 Dec
+
+Q3 GDP (third); November PCE (BEA)
+
+the Fed’s inflation gauge
+
+23 Dec
+
+Close before the Santa window
+
+the window runs to 5 January
+
+24 / 25 Dec
+
+Early close 1 p.m. / market closed
+
+thin trading
+
+31 Dec / 1 Jan
+
+Last session of 2026 / closed
+
+last day to book tax losses
+
+26-27 Jan
+
+FOMC decision
+
+a third hike is in the projections
+
+Sources: US Census Bureau 2026 economic indicator calendar; BEA release schedule; NYSE holidays and trading hours; Federal
+Reserve. Quarterly expiry is the third Friday of the month.
+
+5.0 Our Reading
+the risk: a
+weak PCE print
+and thin markets
+
+Trade the bounce, not the season
+
+The calendar is on the market’s side for the next three weeks and the backdrop is not. A Fed that has
+just hiked for the second time and expects two more, inflation at 3.7% and a market 9.6% below its
+high are the conditions in which recent Santa rallies have failed. We expect a bounce from oversold
+levels after the expiry, helped by the end of tax selling, but not a recovery of December’s loss: history
+says the month ends lower after a start like this. We would use strength in the large losers to cut
+positions before 31 December rather than add to them, keep the equal-weight tilt that has worked all
+year, and wait for January’s flows and earnings before adding risk.
+
+reading: the season favours a bounce, the Fed caps it. expect a better
+second half of December but a losing month; sell strength in the losers,
+stay equal-weight
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WAITING FOR SANTA
+
+5 OF 6
+
+prefer equal
+weight into 2027
+
+Methodology and Source Notes
+Method. This report is based on Yahoo Finance daily closes for the S&P 500 (^GSPC, from 1950), the Russell 2000 (^RUT, from
+1988), the VIX, three-month and nine-day VIX, and the SPY and RSP ETFs, price only, to the close of 11 December 2026; and on
+Yahoo closes for the 500 current S&P 500 members, with sectors as listed on Wikipedia’s constituents page (three members without a
+2025 close are excluded). Where an 11 December daily bar was empty, the close is taken from Yahoo’s quote record. Seasonal
+windows: last close on or before 11 December; month from the last November close; the Santa window from the close before the last
+five sessions of December to the second session of January. The 2025 loser test uses today’s membership and so includes only
+survivors. Calendar dates are from the Census Bureau, BEA and NYSE; the ICI flow figure and the AAII survey are as reported by
+CEO Economy and Seeking Alpha and were not checked against the original releases. Historical context in Exhibit A is the desk’s
+summary. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice. Data
+as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. Yahoo Finance; Wikipedia (S&P 500 constituents); US Census Bureau; Bureau of Economic Analysis; NYSE;
+Federal Reserve; Investment Company Institute; American Association of Individual Investors; CEO Economy; Seeking Alpha; Andra
+Markets 2026-154, 2026-182, 2026-185 and 2026-192.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WAITING FOR SANTA
+
+6 OF 6

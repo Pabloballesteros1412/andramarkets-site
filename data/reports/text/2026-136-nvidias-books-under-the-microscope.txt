@@ -1,0 +1,781 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · Semiconductors
+
+Thematic Research
+
+Report No. 2026-136 · Sunday, 22 November 2026
+
+T hematic R esearch · A ccounting & G overnance
+
+Nvidia’s Books Under the
+Microscope: What the SEC
+Accounting Probe Is, What It Is
+Not, and the Six Areas Investors
+Are Examining
+Reuters reported on 20 November that SEC enforcement staff are examining potential
+accounting issues at Nvidia, sending the shares down 14% and extending a seven-week
+slide that has erased about $2.6 trillion. Neither the SEC nor Nvidia has said what is under
+review. This report separates reporting from fact, examines in detail the six areas of
+Nvidia’s accounts and disclosures that have drawn scrutiny, explains how SEC cases
+unfold with precedents, and sets out what to watch.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Two people briefed on the matter told Reuters that SEC enforcement staff are
+scrutinising potential accounting issues at Nvidia; the New York Times confirmed the inquiry and
+called it early-stage, and the Wall Street Journal, which first reported a civil probe on 17 November,
+said it covers whether disclosures misled investors. No source has said which accounts are involved,
+and investigations are not evidence of wrongdoing. Six areas visible in Nvidia’s own filings explain
+why investors are worried: a 2025 change that removed Singapore, then almost half of revenue booked
+by subsidiary, from its geographic disclosures; receivables that have doubled this year; $58 billion of
+equity stakes bought in nine months; $118 billion of guarantees, more than a quarter’s revenue; China
+sales under licences now made public; and disclosures about Jensen Huang and Megaspeed. Each
+involves judgement rather than obvious misstatement, but together they explain the size of the
+discount.
+
+four numbers
+behind the
+worry
+
+NVDA, 20 N ov
+
+S ingapore (2025)
+
+G uarantees
+
+S takes bought , 9M
+
+$125.53
+
+$104B
+
+$118B
+
+$58.1B
+
+−14%; 7th weekly loss
+
+booked, ~half of sales
+
+> Q3 revenue
+
+vs $4.95B a year ago
+
+early stage:
+no charges,
+no restated
+numbers
+
+Exhibit 1. NVIDIA market value ($ trillion )
+NVIDIA market value ($ trillion)
+$7.00T
+$6.00T
+$5.00T
+$4.00T
+$3.00T
+$2.00T
+$1.00T
+$0.00T
+
+−$1.15T in 9 days
+
+$5.60T
+$4.19T
+
+$3.04T
+
+6 Oct (record, approx.)
+
+11 Nov (before Huang exit)
+
+−$2.6T in 7
+weeks; −$1.15T
+since Huang
+left
+
+20 Nov close
+
+Sources: The Next Web citing CNBC and Business Insider/Bloomberg; Andra Markets arithmetic at $125.53.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA’S BOOKS
+
+1 OF 7
+
+1.0 What Is Known and What Is Not
+
+disclosure ≠
+accounting:
+different
+stakes
+
+Reporting, not findings
+
+The sequence is short. On 17 November the Wall Street Journal reported that the SEC had opened a
+civil investigation including whether Nvidia’s disclosures misled investors, without being able to
+identify its focus; on the same day Nvidia’s board created a National Security and Export Control
+Oversight Committee. On 20 November Reuters reported that enforcement staff are scrutinising
+potential accounting issues, noting that it could not determine when the inquiry opened or which issues
+are involved, and that investigations are not evidence of wrongdoing and many close without action;
+the New York Times confirmed the inquiry, said it is at an early stage and may not lead to civil charges.
+The SEC declined to comment and Nvidia did not respond. Reuters also noted that SEC enforcement
+director David Woodcock said last month that the agency is examining AI companies’ disclosures to
+ensure investors get the full picture on risks, and the agency recently created a financial reporting and
+accounting unit, according to the Coin Republic. The distinction between a disclosure case, about what
+investors were told, and an accounting case, about how numbers were recognised and presented,
+matters for the potential consequences. Nothing reported establishes that any figure Nvidia published is
+wrong; the company has not announced any change to its statements, and its third-quarter 10-Q, which
+will include legal-proceedings and risk disclosures, has not yet been filed.
+Exhibit A. Timeline of the reporting
+
+Date
+
+Development
+
+Source
+
+Oct 2025
+
+Nvidia switches geographic reporting to customer headquarters
+
+Nvidia 10-Q
+
+Late 2024
+onward
+
+Commerce investigates Megaspeed
+
+WSJ; Commerce/DOJ
+
+17 Nov 2026
+
+FT: Singapore subsidiary booked $104B in 2025, +72%
+
+Financial Times
+
+17 Nov
+
+SEC civil probe incl. disclosures; board forms export-control
+committee
+
+WSJ; Nvidia
+
+19 Nov
+
+California AG subpoena; House releases China licence data
+
+California DOJ; House
+FAC
+
+20 Nov
+
+SEC focus on potential accounting issues; shares −14%
+
+Reuters; NYT
+
+20 Nov
+
+WIRED: ‘lack of candor’ moved board; NYT on workplace
+culture
+
+WIRED; NYT
+
+Sources as listed, via The Next Web, BigGo, Investing.com, TechCrunch and others.
+
+2.0 Area 1: Singapore and Geographic
+Reporting
+
+billed ≠
+shipped ≠
+booked
+
+Billing, shipping and booking are not the
+same thing
+
+Until mid-2025 Nvidia reported revenue by the customer’s billing location, and Singapore was its
+second-largest line: $2.7 billion in the October 2023 quarter, $7.7 billion a year later and $10.2 billion,
+or 22% of revenue, in the quarter to July 2025. From the quarter ended 26 October 2025 Nvidia
+switched to the customer’s headquarters, saying this ‘provides a better representation of the geographic
+profile’ of revenue, and recast prior periods; Singapore disappeared as a line. On 17 November the
+Financial Times reported that Nvidia’s Singapore subsidiary booked $104 billion of external revenue in
+2025, up 72% and almost half of global sales. Three different numbers are being conflated in public
+debate, and they measure different things: revenue billed to Singapore addresses, about 18-22% of the
+total; physical shipments to Singapore, which Nvidia has said were less than 2% of revenue, because
+most Singapore-billed products were delivered elsewhere, often to US customers’ data centres; and
+revenue booked by Nvidia’s own Singapore subsidiary, a function of its internal corporate structure.
+None by itself indicates a problem. The questions a regulator might ask are about timing and rationale,
+the change took effect in the quarter Nvidia reported on Megaspeed, and whether investors understood
+how much revenue flowed through Singapore-based intermediaries. Enforcement actions around
+Megaspeed have since widened: Indonesian police raided its Jakarta office at the FBI’s request, and
+Malaysian authorities have examined whether chips imported by its affiliate Speedmatrix were reexported.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA’S BOOKS
+
+2 OF 7
+
+Singapore:
+22% of sales,
+then gone
+from the table
+
+Exhibit 2. Revenue billed to Singapore before the change ($ billion )
+
+then the line disappeared
+
+Revenue billed to Singapore, by quarter ($ billion)
+$12.0B
+
+$10.2B
+$10.0B
+
+$7.7B
+
+$8.0B
+$6.0B
+$4.0B
+
+$2.7B
+
+$2.0B
+$0.0B
+
+Q3 FY24 (Oct 2023)
+
+Q3 FY25 (Oct 2024)
+
+Q2 FY26 (Jul 2025)
+
+Source: NVIDIA Form 10-Q filings (billing-location basis); Q2 FY26 per press reports citing filings ($10.2B, 22%).
+
+Exhibit 3. Three measures of Singapore ’s weight (% of revenue )
+
+billing ≠ shipping ≠ booking
+
+Share of Nvidia revenue (%)
+60%
+
+48%
+
+50%
+40%
+30%
+
+19%
+
+20%
+
+22%
+
+10%
+
+2%
+0%
+
+Billed, 9M FY25
+
+Billed, Q2 FY26
+
+Shipped to Singapore
+
+Booked by SG unit, 2025
+
+Sources: NVIDIA 10-Q (9M FY25: $17.4B of $91.2B); press reports (Q2 FY26 22%; shipments <2% per Nvidia); Financial Times
+($104B, ‘almost half’, shown at 48% as an approximation).
+
+3.0 Area 2: Receivables and Payment Terms
+
+51 → 64 days
+to get paid
+
+Growth, or longer credit?
+
+Accounts receivable rose from $38.5 billion in January to $81.0 billion at the end of October, which on
+our arithmetic is about 64 days of quarterly revenue against about 51 in January. Nvidia attributed an
+earlier jump to extended payment terms for major customers, and in October Huang reportedly told
+neocloud chief executives to get their own customers to pay upfront, a sign that cash collection was a
+management concern (Andra Markets 2026-125). Rising receivables are normal when revenue grows
+quickly and shipments cluster at quarter-end; they become an accounting question if revenue is
+recognised before customers have an unconditional obligation to pay, if collectability is doubtful, or if
+terms are not disclosed clearly. Inventories also nearly doubled to $39.7 billion to support the Vera
+Rubin ramp, and Nvidia has $279 billion of supply commitments, according to Sentisense’s reading of
+its filings.
+Exhibit 4. Selected balance -sheet items ($ billion )
+25 Jan 2026 ($ billion)
+$90.0B
+
+25 Oct 2026 ($ billion)
+
+receivables ×2.1
+
+$81.0B
+
+$75.0B
+
+$65.5B
+
+$60.0B
+$45.0B
+
+$39.7B
+
+$38.5B
+
+$30.0B
+
+$32.4B
+$21.4B
+
+$22.3B
+
+$15.0B
+
+$7.5B
+
+$0.0B
+
+Accounts receivable
+
+Inventories
+
+Non-marketable equity stakes
+
+Long-term debt
+
+Source: NVIDIA condensed balance sheets (25 January and 25 October 2026).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA’S BOOKS
+
+3 OF 7
+
+Exhibit 5. Receivables in days of quarterly revenue (Andra Markets estimate )
+
++13 days
+
+Receivables in days of quarterly revenue (Andra est.)
+80 days
+
+64 days
+60 days
+
+51 days
+
+40 days
+20 days
+0 days
+
+January 2026 (Q4 FY26)
+
+October 2026 (Q3 FY27)
+
+Source: Andra Markets arithmetic: receivables ÷ quarterly revenue × 91.
+
+4.0 Area 3: Equity Stakes and Circular Financing
+
+$25.5B of
+GAAP profit
+from stakes
+
+Investing in customers
+
+Nvidia spent $58.1 billion buying equity in other companies in the nine months to 25 October, almost
+twelve times the $4.95 billion of a year earlier and close to the $61.2 billion it spent on its own
+buybacks; its CFO commentary describes the investments as focused on frontier labs, infrastructure
+financiers and other private companies. Its 10-Q for the July quarter listed $99 billion of equity
+investments and $25 billion of commitments; named positions reported in the press include $30 billion
+committed to OpenAI, up to $10 billion in Anthropic, a stake in SpaceX worth more than $20 billion
+and holdings in CoreWeave, Intel, Nokia, Synopsys, Nebius and SB Energy, and the board approved on
+10 November a plan including up to $500 million each for Anthropic shares, OpenAI preferred stock
+and a new strategic holding company. Gains on these investments added $25.5 billion to GAAP other
+income over nine months, which Nvidia excludes from non-GAAP earnings. The ‘circular financing’
+concern, highlighted by Reuters as a focus of investor worry and by the Fed’s October minutes as a
+stability risk (Andra Markets 2026-129), is that a supplier funding its customers can inflate both
+demand and reported results. The accounting questions are narrower: how private stakes are valued,
+whether gains are appropriately presented, and whether revenue from companies Nvidia also funds is
+properly disclosed. Analyst Kisner told Fortune that Nvidia is ‘double exposed’ if AI spending slows.
+Bloomberg separately reported that the Huang family foundation committed $350 million to renting
+compute from CoreWeave, in which Nvidia is a major shareholder.
+
+stakes ×12
+in one year
+
+Exhibit 6. Equity stakes vs buybacks , nine months ($ billion )
+Nine months to Oct 2025 ($ billion)
+
+Nine months to Oct 2026 ($ billion)
+
+$70.0B
+
+$61.2B
+
+$58.1B
+
+$60.0B
+$50.0B
+$40.0B
+
+stakes ×12
+
+$36.3B
+
+$30.0B
+$20.0B
+$10.0B
+
+$5.0B
+
+$0.0B
+
+Equity stakes bought
+
+Share buybacks
+
+Sources: Fortune and The Next Web, citing NVIDIA’s Q3 FY27 CFO commentary and cash-flow statement.
+
+5.0 Area 4: $118 Billion of Guarantees
+
+$105B on one
+campus, one
+tenant
+
+Off-balance-sheet support for customers
+
+Interim CEO Colette Kress put Nvidia’s guarantees at $118 billion at quarter-end, more than the
+$115.8 billion of revenue it reported for the quarter. Of this, $105 billion is capped credit support for
+land, power and shell at SB Energy’s PORTS Technology Campus in Pike County, Ohio, about 4.25
+gigawatts across nine buildings that will exclusively host Nvidia infrastructure under 20-year leases to
+OpenAI; the guarantees switch on building by building as each is ready for service, the first in fiscal
+2029, and terminate if OpenAI obtains a satisfactory credit rating or the leases end. Nvidia holds an
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA’S BOOKS
+
+4 OF 7
+
+exposure
+starts FY2029
+
+option to support about 3.8 gigawatts more and estimates each generation of infrastructure at the site
+could generate $150 billion to $200 billion of its revenue. The remaining $13 billion relates to power
+and systems credit support, including a new $9.5 billion line, and guarantees for neocloud
+infrastructure; Kress said commitments to neoclouds totalled $32 billion in the quarter and that Nvidia
+would be far more selective in future. Under US accounting rules, guarantors generally recognise a
+liability for the fair value of a guarantee when it is issued and contingent losses when they become
+probable; the questions are therefore how such obligations are valued and disclosed, not whether they
+exist. Nvidia had already cut the reported backstop for the Ohio campus from about $250 billion to
+$105 billion in August, according to one analysis.
+Exhibit 7. Guarantees vs quarterly revenue ($ billion )
+
+guarantees > a quarter’s sales
+
+$ billion
+$120.0B
+
+$118.0B
+
+$115.8B
+
+Total guarantees
+
+Q3 FY27 revenue
+
+$105.0B
+
+$100.0B
+$80.0B
+$60.0B
+$40.0B
+
+$13.0B
+
+$20.0B
+$0.0B
+
+PORTS-Pike (OpenAI campus)
+
+Other guarantees
+
+Sources: Kress on the Q3 FY27 call via Yahoo Finance, Fortune and Benzinga; NVIDIA 10-Q (PORTS-Pike cap); NVIDIA release
+(revenue).
+
+6.0 Area 5: China Licences and Export Compliance
+
+What Congress published
+
+On 19 November the House Foreign Affairs Committee’s chair, Brian Mast, used his legislative
+authority to publish licence data showing that Nvidia and AMD sought to sell 3.4 million AI chips to
+China between December 2025 and May 2026 and that the Commerce Department approved more than
+879,000, including sales to firms the Pentagon lists as Chinese military companies: 150,000 for
+Tencent, 75,000 for Alibaba, 43,000 for Baidu and 4,000 for BYD. It is unclear how many shipped.
+Mast called two applicant firms, Maginfra and New Matrix, ‘fake companies’; Nvidia said approvals
+came with strict conditions and limited volumes and that it has stopped shipping H200s to China, and
+Bernstein’s Stacy Rasgon estimated Commerce approved about one request in four. For accounting and
+disclosure purposes, the relevant questions are whether revenue from these sales was recognised
+consistently with licence conditions and whether investors were given an accurate picture of China
+exposure, especially after Nvidia guided to no China data-centre revenue (Andra Markets 2026-124
+and 2026-132).
+Exhibit 8. AI chip licences for China , Dec 2025-May 2026 (thousand chips )
+
+3,600k
+
+AI chips for China, Nvidia and AMD licence data (thousand)
+3,400k
+
+≈ 1 in 4 approved
+
+3,000k
+2,400k
+1,800k
+1,200k
+
+879k
+
+600k
+
+150k
+
+75k
+
+43k
+
+of which Tencent
+
+Alibaba
+
+Baidu
+
+0k
+
+Requested
+
+Approved
+
+Source: House Foreign Affairs Committee data as reported by Reuters and The Next Web. Nvidia H200 and AMD MI325X.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA’S BOOKS
+
+5 OF 7
+
+879k of 3.4M
+approved:
+~1 in 4
+
+7.0 Area 6: Disclosures About Huang and Megaspeed
+
+higher stakes
+= lower
+materiality bar
+
+Candour and risk factors
+
+The disclosure strand of the SEC inquiry, as described by the Journal, overlaps with the claims in the
+securities class action filed on behalf of investors who bought shares between 9 October 2025 and 8
+November 2026 and with the California attorney general’s subpoena, which asks whether Nvidia
+misled investors (Andra Markets 2026-132). According to the Journal, Nvidia had denied earlier this
+year that Huang had an unusual relationship with Alice Huang. WIRED reported that his ‘lack of
+candor’ and ‘lying’, more than the affairs themselves, alarmed the board. Whether a company must
+disclose personal matters involving its chief executive depends on whether they are material to
+investors; when the matter involves a customer suspected of diverting chips and a suspected foreign
+intelligence asset, the materiality threshold is likely to be lower.
+
+8.0 How SEC Cases Unfold, and Precedents
+
+From inquiry to outcome
+
+SEC enforcement typically begins with informal requests for documents and may become a formal
+investigation with subpoena power; if staff conclude violations occurred, they send a Wells notice
+before recommending charges, and outcomes range from closure without action to settlements with
+penalties and undertakings, officer bars and, rarely, restatements. The process often takes many months
+or years. Nvidia itself has been here before: in 2022 it paid $5.5 million to settle SEC charges that it
+inadequately disclosed the effect of cryptocurrency mining on its gaming revenue, without admitting or
+denying the findings, a disclosure case with no restatement. More severe precedents involve vendor
+financing and revenue recognition: Lucent agreed in 2004 to pay $25 million to settle SEC charges
+related to improper revenue recognition during the telecom boom. Super Micro Computer offers a
+recent example of how an accounting cloud can hit a stock: after a short-seller report and its auditor’s
+resignation in 2024, its shares fell sharply, its annual report was delayed and it appointed a new auditor
+before an independent review reported no evidence of misconduct. These cases differ in facts and are
+not predictive.
+Exhibit B. Selected precedents
+
+Company
+
+Year Issue
+
+Outcome
+
+NVIDIA
+
+2022 crypto-mining impact on gaming revenue not
+disclosed
+
+$5.5M SEC settlement; no restatement
+
+Lucent
+
+2004 improper revenue recognition in telecom
+boom
+
+$25M SEC penalty
+
+Super
+Micro
+
+2024 short report; auditor resignation
+
+filing delays; new auditor; review found no
+misconduct
+
+Seagate
+
+2023 export-control violations (Huawei)
+
+$300M BIS penalty
+
+Sources: widely reported SEC and BIS actions. Facts differ; context only.
+
+9.0 Market, Valuation and What to Watch
+
+13x earnings
+vs $244 avg
+target
+
+Pricing the unknown
+
+Nvidia fell 14% to $125.53 on 20 November and 23% for the week, its worst week since 2008, and has
+lost about 46% in seven weeks; at about $3 trillion it is now the world’s fourth most valuable company.
+On our estimate of fiscal 2027 non-GAAP EPS of $9.61, the shares trade at about 13 times earnings,
+and the Motley Fool puts the forward multiple near 8 times; the average analyst target among 63
+analysts was still about $244 on Friday, a gap that suggests targets have not caught up with the risk
+premium. Signposts: the third-quarter 10-Q, due in the coming weeks, including the legal-proceedings
+note, any change in the auditor’s report or internal-control assessment and updated guarantee and
+investment disclosures; statements from the board’s export-control committee and its response to
+Treasury Secretary Bessent around 25 November; Huang’s and general counsel Tim Teter’s House
+interviews on 1-2 December; and any SEC or company confirmation of the inquiry’s scope.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA’S BOOKS
+
+6 OF 7
+
+been here:
+$5.5M SEC deal
+in 2022
+
+Exhibit 9. Share price vs average analyst target ($)
+
+targets lag the news
+
+NVIDIA ($)
+$280
+$240
+
+$244
+
+$200
+$160
+$120
+$80
+
+$126
+
+$40
+$0
+
+Share price, 20 Nov
+
+Average analyst target (63 analysts)
+
+Sources: Yahoo Finance (close); MarketScreener (63 analysts, average target $244.18, as of 20 Nov).
+
+Exhibit C. Scenarios for the inquiry
+
+Scenario
+
+What it would involve
+
+Likely market read
+
+Narrow
+
+presentation or disclosure clarifications; inquiry closed or
+settled modestly
+
+discount narrows; focus returns to
+growth
+
+Disclosure
+case
+
+settlement over risk disclosures (Singapore, China, Huang)
+
+penalty absorbable; governance
+discount lingers
+
+Accounting
+case
+
+changes to revenue recognition, valuation or guarantee
+accounting; possible restatement
+
+severe; credibility of earnings
+questioned
+
+Andra Markets scenarios; no probabilities assigned; no finding on any allegation. Not a recommendation on any security.
+
+10.0 Our Reading
+
+An overhang priced as a risk premium
+
+The report of an SEC accounting inquiry changed the nature of Nvidia’s discount. Investors can price a
+leadership crisis while trusting the numbers; an accounting question, however preliminary, makes them
+less willing to pay for reported earnings. The six areas we examine involve judgement: how
+geographic revenue is presented, when revenue is recognised as payment terms lengthen, how private
+stakes and guarantees are valued and disclosed, and how China and Huang-related risks were
+described. None, on public information, amounts to evidence of misstatement, and the inquiry may end
+without action. But the scale of Nvidia’s financing of its own ecosystem, $58 billion of stakes in nine
+months and $118 billion of guarantees, makes these questions legitimate, and the answers will arrive
+slowly. Until the 10-Q and the board provide clarity, the shares are likely to trade on headlines rather
+than on earnings. This is analysis, not a recommendation on any security.
+
+reading: six areas of judgement, not evidence of fraud. but Nvidia’s
+financing of its own ecosystem makes the questions legitimate and the
+answers slow
+Methodology and Source Notes
+Method. This report draws on NVIDIA’s 10-Q filings and Q3 FY27 release and CFO commentary, and on reporting by Reuters, the
+Wall Street Journal, the New York Times, the Financial Times, WIRED, Bloomberg, Fortune, CNBC and Politico as compiled by The
+Next Web, TechCrunch, Bloomberg Law, InvestmentNews, BigGo, AsiaOne, The Online Citizen, Cryptonews, Roic.ai, Benzinga,
+Global Data Center Hub, Sentisense, Economiyaki, the Motley Fool, 24/7 Wall St., MarketScreener and the Coin Republic, as of 22
+November 2026. Investigations are not evidence of wrongdoing; Nvidia has not commented and no misstatement has been established.
+Not a recommendation on any security. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. NVIDIA filings; Reuters; Wall Street Journal; New York Times; Financial Times; WIRED; Bloomberg; Fortune;
+CNBC; Politico; The Next Web; TechCrunch; Bloomberg Law; InvestmentNews; BigGo; AsiaOne; The Online Citizen; Cryptonews;
+Roic.ai; Benzinga; Global Data Center Hub; Sentisense; Economiyaki; Motley Fool; 24/7 Wall St.; MarketScreener; Coin Republic;
+House Foreign Affairs Committee; Andra Markets 2026-124, 2026-125, 2026-129 and 2026-132.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA’S BOOKS
+
+7 OF 7
+
+judgement,
+not fraud —
+on public
+evidence

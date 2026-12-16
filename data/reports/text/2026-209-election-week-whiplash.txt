@@ -1,0 +1,618 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+Markets · Weekly Review & Outlook
+
+Report No. 2026-209 · Sunday, 8 November 2026
+
+Weekly Review · Week 45
+
+Election-Week Whiplash: A
+Rally, a $2 Trillion Rout and a
+Jobs Blowout, and What We
+Expect in a Week of CPI
+The S&P 500 lost 2.7% in a week that gave the Dow its best day since April 2025 and the
+S&P 500 its worst, and the chip index 12.2%. Friday’s 165,000 jobs steadied stocks but
+lifted the odds of a December Fed hike. This report explains the week, what oil, bonds and
+gold say, and what we expect from October CPI, a rare-earth deadline and Nvidia’s
+governance questions.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Friday ended the most violent week of the autumn on a steadier note: payrolls
+
+best day,
+worst day
+
+rose 165,000 against about 65,000 expected, unemployment fell to 4.1%, and the S&P 500 rose 0.31%
+to 7,376.86 as chip stocks recovered 4.2% while the Dow slipped 0.46%. The week still cost the S&P
+500 2.7%, the Nasdaq 3.4% and the semiconductor index 12.2%. On Wednesday the Democratic
+sweep of Congress gave the Dow its best day since April 2025; on Thursday the S&P 500 fell 4.36%,
+its worst since the same month, as the AI trade broke on data-centre restrictions voted in 38 of 39 local
+ballots, weak phone-chip demand and higher rates abroad. Oil was the other story: front-month Brent
+fell 16.4% to $98.32 on hopes of US-Iran talks. For the week ahead, our base case is a nervous market
+that waits for Tuesday’s CPI. The labour market has handed the Fed its December hike; the question
+for stocks is whether the AI trade can stop falling without help from rates.
+S&P 500, Fri
+
+Semiconductors (SOX)
+
+Payrolls, Oct
+
+Brent, front month
+
+7,376.86
+
+−12.2%
+
++165k
+
+$98.32
+
++0.3%; −2.7% week
+
+week; −12.3% on
+Thursday
+
+~65k expected;
+unemployment 4.1%
+
+−16.4% week; $117.64 on
+30 Oct
+
++165k vs
+~65k
+
+Brent −16%
+
+Exhibit 1. Friday 6 November: index and stock moves (%)
++11.04%
+
+AMD
+
++10.55%
+
+Vistra
++6.33%
+
+TSMC
+
+Friday:
+a partial
+rebound
+
++5.52%
+
+Qualcomm
+
++5.12%
+
+Micron
+
++4.21%
+
+Semiconductor index
++2.78%
+
+Nvidia
+Nasdaq
+
++1.09%
+
+Russell 2000
+
++0.89%
++0.31%
+
+S&P 500
+Berkshire Hathaway
+
+−0.25%
+
+Dow
+
+−0.46%
+
+−2.00%
+
+0.00%
+
++2.00%
+
++4.00%
+
++6.00%
+
++8.00%
+
++10.00%
+
++12.00%
+
+Source: Yahoo Finance daily closes, 5 and 6 November 2026 (TSMC is the New York ADR). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELECTION-WEEK WHIPLASH
+
+1 OF 5
+
+1.0 What Happened on Friday
+the day
+
+Good news for the economy
+
+The October jobs report was much stronger than anyone forecast. Nonfarm payrolls rose 165,000,
+more than twice the consensus of about 65,000 and above the highest published forecast, and August
+and September were revised up by a combined 84,000. Unemployment fell to 4.1% and average hourly
+earnings rose 0.4% on the month, 3.1% on the year (Andra Markets 2026-95). The two-year Treasury
+yield rose 5 basis points to 4.51%, the dollar index had its biggest daily gain in seven weeks, 0.7% to
+102.30, and fed funds futures lifted the odds of a December hike to about 77% to 80% from about twothirds. Stocks took it in their stride after Thursday’s rout: the S&P 500 rose 0.31%, the Nasdaq 1.09%
+and the semiconductor index 4.21%, led by AMD, up 11.0%, TSMC, up 6.3%, and Qualcomm, up
+5.5%, while Vistra recovered 10.6% of its post-election losses. The Dow, which had rallied hardest on
+Wednesday, slipped 0.46%. The VIX eased to 25.64 from 28.18. After the close on Saturday Berkshire
+Hathaway reported a record $9.6 billion of buybacks in the third quarter (2026-103), and on Sunday
+Nvidia’s board said it had opened an independent investigation after reports about its chief executive,
+Jensen Huang; Huang admitted an affair in a memo to staff and remains in his post (2026-105).
+Exhibit 2. The S&P 500 day by day, 2-6 November (% change on the previous close)
+
+Thursday: worst
+day since
+April 2025
+
++1.58%
+
+2.00%
++0.36%
+
++0.31%
+
+0.00%
+−0.51%
+
+−2.00%
+−4.00%
+−4.36%
+
+Mon 2
+
+Tue 3 (vote)
+
+Wed 4
+
+Thu 5
+
+Fri 6
+
+Source: Yahoo Finance daily closes (^GSPC), 30 October to 6 November 2026. Andra Markets arithmetic.
+
+2.0 The Week in Context
+
+Dow +3.0%
+Wed
+
+From euphoria to fear in a day
+
+For the week the S&P 500 lost 2.68%, the Nasdaq 3.37%, the Russell 2000 2.05% and the Dow 0.94%;
+the semiconductor index fell 12.15%. Monday set the tone for oil, which fell on reports of Qatarmediated talks between Washington and Tehran, while chips extended Friday’s losses. Tuesday was
+election day. By Wednesday Democrats had won both chambers of Congress, an outcome prediction
+markets had priced at about 75% on election morning (2026-85), and the Dow rose 3.03% to
+53,356.12, its best day since April 2025. Beneath the surface the market split: restrictions on data
+centres won 38 of 39 local ballots and Texas elected a governor who wants a moratorium, so Vistra fell
+13.8% and GE Vernova 9.3%, while Microsoft rose 6.7% and Amazon 6.1% on the value of the
+capacity they already own (2026-91). On Thursday the floor gave way. Qualcomm’s weak handset
+outlook hit memory and phone-chip stocks, Beth Hammack backed further gradual hikes and the Bank
+of England raised its rate to 4.00%; the S&P 500 fell 4.36%, its worst day since April 2025, the Nasdaq
+5.52% into a correction and the semiconductor index 12.25%, its worst since March 2020 (2026-92).
+SanDisk lost 22.3%, Micron 17.5%, AMD 17.3% and Nvidia 9.3%. Breadth held better than the index:
+Berkshire Hathaway closed at a record and the equal-weighted S&P 500 lost only 1.0% on the week.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELECTION-WEEK WHIPLASH
+
+2 OF 5
+
+−2.7%
+
+SOX −12.3%
+Thu
+
+Exhibit 3. Weekly change, 30 October-6 November (%)
++7.88%
+
+Amazon
++0.24%
+
+Europe (STOXX 600)
+Dow
+
+−0.94%
+
+Equal-weight S&P 500
+
+−1.04%
+−2.05%
+
+Russell 2000
+
+−2.68%
+
+S&P 500
+
+−3.37%
+
+Nasdaq
+−8.80%
+
+Nvidia
+
+−9.25%
+
+Nikkei 225
+
+−11.42%
+
+Exxon Mobil
+Kospi
+
+−11.71%
+
+Semiconductor index
+
+−12.15%
+
+Micron
+
+owners up,
+builders and
+chips down
+
++5.24%
+
+Berkshire Hathaway
+
+−22.01%
+
+−25.00%
+
+−20.00%
+
+−15.00%
+
+−10.00%
+
+−5.00%
+
+0.00%
+
++5.00%
+
++10.00%
+
+Source: Yahoo Finance daily closes, 30 October and 6 November 2026; equal weight is the Invesco S&P 500 Equal Weight ETF (RSP),
+Europe the STOXX Europe 600. Andra Markets arithmetic.
+
+3.0 What the Cross-Asset Moves Tell Us
+oil premium
+leaking out
+
+gold +4.5%
+
+Oil gives, rates take
+
+The biggest move of the week was in oil. Front-month Brent fell from $117.64 to $98.32, 16.4% on the
+continuous contract; part of that is the switch from the expired December to the January contract,
+which fell about 13%. It dropped on Monday on reports of US-Iran talks, by 8.7% to $94.62 on
+Wednesday as investors weighed an earlier end to the war after the election, and steadied near $98 on
+Thursday and Friday. WTI fell 12.8% to $90.83 and the energy sector 12.0%, taking Exxon Mobil
+down 11.4% from its record. Cheaper oil pulled inflation expectations down: the ten-year breakeven
+rate fell 11 basis points to 2.23%, so the ten-year yield fell 8 basis points to 4.86% even as real yields
+edged up to 2.63%. The two-year fell 5 basis points to 4.51%, all of it before Friday’s payrolls. Gold
+rose 4.5% to $4,074.90 and silver 5.5%, recovering from their October lows as a haven during
+Thursday’s sell-off, while copper lost 3.7%. Bitcoin slipped 1.9% to about $75,700. Asia took the chip
+sell-off hardest, with the Nikkei down 9.3% and the Kospi 11.7%, while Europe rose 0.2%. The
+message is a market trading less inflation from oil but more tightening from the Fed, with the AI buildout caught between the two.
+Exhibit 4. Weekly change in Treasury yields and the breakeven rate, 30 October-6 November (basis points)
+5bp
+
+breakevens
+led the fall
+
++3bp
+
+0bp
+−5bp
+
+−5bp
+
+−5bp
+−7bp
+
+−10bp
+
+−8bp
+−11bp
+
+2-year
+
+5-year
+
+10-year
+
+30-year
+
+10-year real
+
+10-year breakeven
+
+Source: Federal Reserve H.15 via FRED (DGS2, DGS10, DGS30, T10YIE, DFII10); Yahoo Finance (^FVX for the five-year). Andra
+Markets arithmetic.
+
+4.0 The Week Ahead
+
+rare earths:
+10 Nov
+
+CPI, a deadline and a roadshow
+
+Tuesday is the week’s pivot. October CPI is expected to show headline inflation easing to about 3.6%
+from 3.7%, with prices up 0.3% to 0.4% on the month after September’s 0.6% and core up 0.3% for a
+third month; a hot core print would cement a December hike after Friday’s jobs. PPI follows on Friday.
+The same Tuesday the legal suspension of China’s October 2025 rare-earth controls and 178 US
+Section 301 tariff exclusions expire unless new notices appear, even though the truce has been
+extended politically to 10 January (2026-104). CoreWeave reports on Tuesday evening, Nebius on
+Thursday morning and Cisco, Applied Materials and Cerebras after the close on Thursday. Anthropic’s
+roadshow can begin on Tuesday, with the earliest pricing date on Friday (2026-86). Nvidia faces a
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELECTION-WEEK WHIPLASH
+
+3 OF 5
+
+CPI Tuesday
+
+requested reply to Congress on Wednesday and reports its results on 17 November. The bond market is
+closed on Wednesday for Veterans Day; stocks trade normally.
+Exhibit 5. Tuesday’s CPI: September against the October consensus (%)
+
+core is what
+the Fed watches
+
+September
+
+October consensus
+
+3.7
+
+4.0
+
+3.6
+
+3.0
+2.0
+1.0
+
+0.6
+
+0.0
+
+Headline CPI, y/y
+
+0.3
+
+0.3
+
+Headline CPI, m/m
+
+0.3
+
+Core CPI, m/m
+
+Sources: BLS (September CPI, released 14 October 2026); consensus from published previews of 8-9 November (Gotrade, FXEmpire).
+Previews differ on the monthly headline (0.3% to 0.4%).
+
+Exhibit A. Calendar, 9-13 November
+
+Day
+
+Data and events
+
+Earnings
+
+Mon
+9
+
+-
+
+-
+
+Tue
+10
+
+October CPI; China rare-earth suspension and US tariff exclusions
+expire; Anthropic roadshow may start
+
+CoreWeave (after the close)
+
+Wed
+11
+
+Veterans Day: bond market closed; Nvidia reply to Congress
+requested
+
+-
+
+Thu
+12
+
+jobless claims
+
+Nebius (am); Cisco, Applied
+Materials, Cerebras (pm)
+
+Fri 13
+
+October PPI; earliest Anthropic pricing date
+
+-
+
+17
+Nov
+
+-
+
+Nvidia third quarter
+
+Sources: BLS release schedule; company announcements and previews (Gotrade, StockTitan); Andra Markets 2026-86, 2026-104 and
+2026-105.
+
+Exhibit B. Signposts to watch
+
+Signal
+
+Constructive
+
+Concerning
+
+Core CPI, m/m
+
+0.2% or less
+
+0.4% or more
+
+Semiconductor index
+
+holds above Thursday’s 9,011
+
+new lows after CPI
+
+Two-year Treasury
+
+below 4.5%
+
+above 4.6%
+
+VIX
+
+back below 20
+
+above 30
+
+Brent
+
+stable near $95-100
+
+back above $110 on Gulf news
+
+Nvidia
+
+board review stays contained
+
+management or export-control headlines
+
+Andra Markets selection.
+
+5.0 What We Expect
+our view
+
+Base case and alternatives
+
+Our base case is a nervous, range-bound week until Tuesday’s CPI, with the semiconductor index
+trying to build a base after its worst week since 2020. The jobs report removed the main argument
+against a December hike, so CPI decides how much more tightening the market prices into 2027 rather
+than whether December happens. Cheaper oil is the helpful offset: lower gasoline prices should cool
+headline inflation from November, and breakevens have already fallen. The risks are concentrated. A
+hot core reading would push the two-year back above 4.6% and hit long-duration technology again; the
+rare-earth deadline could unsettle chip supply chains if Beijing publishes nothing; and Nvidia now
+carries a governance question into its results, nine days away. On the other side, Thursday’s sell-off
+was fast and positioning driven, breadth held up and Treasuries rallied, the pattern of a flush rather
+than a collapse. We would expect the companies that own capacity and generate cash, such as
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELECTION-WEEK WHIPLASH
+
+4 OF 5
+
+Microsoft, Amazon and Berkshire, to keep outperforming the builders and chipmakers until the market
+sees where rates settle.
+Exhibit C. Andra Markets scenarios for the week
+
+Scenario
+
+What would drive it
+
+What it would look like
+
+Nervous range (base
+case)
+
+CPI near consensus; rare-earth notice or
+quiet extension
+
+S&P 500 roughly 7,250-7,550; chips
+stabilise but lag
+
+Relief rally
+
+core CPI 0.2%; oil lower; CoreWeave
+reassures on demand
+
+S&P 500 back towards 7,650; SOX recovers
+part of the week
+
+Renewed sell-off
+
+core CPI 0.4%+; rare-earth controls revive;
+Nvidia headlines
+
+S&P 500 below 7,250; Nasdaq deeper into
+correction
+
+Andra Markets scenarios and levels are illustrative and not forecasts; no probabilities assigned. Not a recommendation on any security.
+
+6.0 Our Reading
+
+A flush, not yet a bottom
+
+The election did not decide the week; what voters did to data centres did. By restricting the build-out
+locally, the midterms added permits and power to the list of constraints on the AI trade, alongside
+capital and rates, and the market repriced the companies that depend on new capacity rather than those
+that already own it. Friday’s jobs report confirmed that the economy is not the problem, which is good
+for earnings and bad for multiples. We read the week as a flush in an overcrowded trade, but not yet a
+bottom, because rates are still rising for the wrong reason for tech: strong growth. CPI on Tuesday and
+Nvidia on 17 November are the next tests. This is analysis, not investment advice.
+
+reading: a flush in a crowded AI trade, not yet a bottom; jobs gave the
+Fed its hike, CPI on tuesday decides how much more
+Methodology and Source Notes
+Method. This review uses daily closing prices from Yahoo Finance for indices, stocks, futures and bitcoin, and Treasury yields,
+breakevens and real yields from the Federal Reserve’s H.15 release via FRED, to 6 November 2026. Front-month Brent switched from
+the December to the January contract on 2 November; the January contract’s change is estimated from its 2 November settlement and
+that day’s reported 7.6% fall. Jobs, election, data-centre ballot, Berkshire and Nvidia facts are as reported in Andra Markets 2026-85,
+2026-91, 2026-92, 2026-95, 2026-103, 2026-104 and 2026-105; the reasons for the oil moves are from press reports. The CPI
+consensus and earnings calendar come from published previews of 8 and 9 November and may differ between providers. Scenarios
+and levels are illustrative. Handwritten notes and highlights are informal commentary by the desk. Data as of 8 November 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Federal Reserve (H.15 via FRED); BLS; Bank of England; Berkshire Hathaway; Nvidia; Gotrade;
+FXEmpire; StockTitan; HDFC Sky and Equentis (oil, 2 November); TT News (oil, 4 November); Andra Markets 2026-85, 2026-86,
+2026-91, 2026-92, 2026-95 and 2026-103 to 2026-105.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELECTION-WEEK WHIPLASH
+
+5 OF 5
+
+the verdict

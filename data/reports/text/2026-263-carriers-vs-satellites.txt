@@ -1,0 +1,860 @@
+Andra Markets · Global Markets Research
+Equities · Telecoms and Satellites
+
+Thematic Research
+Report No. 2026-263 · Tuesday, 15 December 2026
+
+Analysis · Third-quarter releases, Forms 10-Q, the FCC’s Amazon Leo order and the Grain spectrum deal
+
+A Fourth Network Overhead:
+AT&T, Verizon and T-Mobile
+Against the Satellites
+SpaceX now holds rights to three blocks of spectrum, has 13.6 million Starlink subscribers
+and says it wants the carriers’ customers. AT&T, Verizon and T-Mobile answered with
+record spectrum spending and a joint venture of their own, and their shares split: Verizon
+is up 19%, T-Mobile down 22%. This report reads the deals, the filings and the prices, and
+asks how much of the threat the market has already charged.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. 2026 is the year satellites became a stock-market risk for the American carriers.
+Starlink
+13.6m subs
++89% y/y
+
+SpaceX listed in June, reached 13.6 million Starlink subscribers in September, 89% more than a year
+earlier, and on 8 October agreed to buy Grain Management’s nationwide 800 MHz licences, adding
+low-band spectrum to the 2 GHz and AWS-3 blocks it is buying from EchoStar. The next day T-Mobile
+fell 13.3%, AT&T 10.8% and Verizon 10.1%. Yet the carriers’ third quarters were good: Verizon added
+406,000 postpaid phones and raised its guidance for the third time, AT&T added 379,000, and TMobile’s core EBITDA rose 11%. The satellites are taking value from the carriers’ multiples, not yet
+from their customers. The shares now trade at about nine to ten times earnings, with free cash flow
+yields near 11% to 12%. The risk is real but slow; the price already charges for some of it.
+T-Mobile (TMUS), 9
+October
+
+Starlink consumer
+
+Verizon (VZ), 2026
+
+subscribers
+
+−13.3%
+
+13.6m
+
++19.2%
+
+the day after SpaceX
+agreed to buy the 800 MHz
+licences
+
+30 Sep 2026; 7.2m a year
+earlier
+
+$48.54 on 14 Dec; AT&T
+−9.2%, T-Mobile −22.3%
+
+AST SpaceMobile (ASTS),
+2026
+
+T (R1) 91
+
+TMUS (R1) 78
+
+$23.43 on 14 Dec; $133.09
+on 28 May
+
+S&P 500 (R1) 102
+140
+
+29 Jun: Starlink Mobile push reported
+
+119
+120
+102
+
+100
+
+91
+
+80
+78
+
+9 Oct: the 800 MHz day
+
+20
+
+Carriers minus S&P 500 (pts)
+
+gap now
+−6.2 pts
+
+0
+−20
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 14 December 2026, prices only. Lower panel: equal-weighted average of T, VZ
+and TMUS, rebased, minus the S&P 500. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VZ +19.2%
+TMUS −22.3%
+in 2026
+
+−67.7%
+
+Exhibit 1. AT&T, Verizon and T-Mobile against the S&P 500 in 2026 (31 December 2025 = 100), with the three
+carriers’ average gap in points
+VZ (R1) 119
+
+9 Oct:
+TMUS −13.3%
+T −10.8%, VZ
+−10.1%
+
+TELECOMS AGAINST THE SATELLITES
+
+1 OF 6
+
+30 March:
+carriers +22 pts
+ahead of S&P
+
+1.0 A Split Year
+VZ 406k phones,
+guidance raised
+a third time
+
+29 Jun, 29 Jul,
+5 Aug, 9 Oct,
+23 Oct
+
+Good quarters, nervous prices
+
+Read only the third-quarter releases and the carriers had a good year. Verizon added 406,000 postpaid
+phones, its best third quarter in five years, grew free cash flow 12.1% to $7.8 billion and raised its
+2026 guidance for the third quarter running, to adjusted earnings of $5.04 to $5.06 a share. AT&T
+added 379,000 postpaid phones and 442,000 fibre customers, grew revenue 5.3% to $32.3 billion and
+lifted its earnings outlook to about $2.40 a share. T-Mobile grew service revenue 6% and core adjusted
+EBITDA 11%, to $9.6 billion, although it added 274,000 postpaid accounts against 396,000 a year
+earlier. None of the three reports a customer lost to a satellite. Starlink sells broadband dishes and,
+through partners, text and data from space to phones; SpaceX does not report its Starlink Mobile
+service as a separate line.
+The shares tell a different story. Until April the carriers were the defensive trade, 22 points ahead of the
+S&P 500 at the end of March. Then came five days on which SpaceX’s plans hit all three together: a
+Financial Times report on 29 June that SpaceX wants Starlink to become a mainstream mobile service;
+a Semafor report on 29 July that it was looking for city spectrum; SpaceX’s first earnings call on 4
+August, when its president said it expected to win “quite a few” of the carriers’ customers; the 800
+MHz agreement of 8 October; and a Bloomberg report on 22 October that SpaceX was negotiating
+access to some 80,000 cell sites, after which AT&T fell 8.0% and T-Mobile 7.7%. Since 8 October,
+though, Verizon has risen 4.7% while the S&P 500 fell 10.1%: the panel in Exhibit 1 has closed from
+−25.9 points on 9 October to −6.2.
+Exhibit 2. Carriers and satellite companies: share price change in 2026 (%)
++164.9%
+
+Iridium (IRDM)
++81.5%
+
+Viasat (VSAT)
++42.0%
+
+Globalstar (GSAT)
+
++21.7%
+
+US telecoms ETF (IYZ)
+
++19.2%
+
+Verizon (VZ)
+
++9.7%
+
+Amazon (AMZN)
+
++2.0%
+
+S&P 500
+SpaceX (SPCX), since IPO
+
+−8.7%
+
+AT&T (T)
+
+−9.2%
+−13.8%
+
+EchoStar (ECHO)
+
+the builders
+lost
+
+−22.3%
+
+T-Mobile (TMUS)
+AST SpaceMobile (ASTS)
+
+−67.7%
+
+−100.0%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
++150.0%
+
+Source: Yahoo Finance closes, 31 December 2025 to 14 December 2026, prices only. SpaceX from its first close, 12 June 2026 ($160.95).
+Globalstar has agreed to be bought by Amazon and Iridium by Rocket Lab. IYZ: iShares U.S. Telecommunications ETF.
+
+Exhibit A. The three carriers in the third quarter of 2026
+
+Carrier
+
+Phone / account net
+adds
+
+Service revenue
+
+Adj. EBITDA
+
+Free cash
+flow
+
+Shares,
+2026
+
+AT&T (T)
+
+379k postpaid
+phones
+
++6.1% (Adv. $12.5bn, +5.4%
+Connectivity)
+
+$5.0bn
+
+−9.2%
+
+Verizon (VZ)
+
+406k postpaid
+phones
+
++2.9% (mobility & $13.8bn, +8.0%
+broadband)
+
+$7.8bn,
++12.1%
+
++19.2%
+
+T-Mobile
+(TMUS)
+
+274k postpaid
+accounts
+
+$5.1bn adj.,
++5%
+
+−22.3%
+
++6%
+
+$9.6bn core,
++11%
+
+Sources: AT&T (21 October), Verizon (26 October) and T-Mobile (28 October) third-quarter 2026 earnings releases, on SEC EDGAR;
+Yahoo Finance closes. T-Mobile reports postpaid accounts rather than phones. Measures are as each company defines them and are not
+strictly comparable.
+
+2.0 What Starlink Has Become
+13.6m subs,
+ARPU $69
+
+A carrier’s numbers, without the towers
+
+Starlink is no longer a rural curiosity. SpaceX’s third-quarter release counts 13.6 million consumer
+subscribers, 1.6 million more than in June and 6.4 million more than a year earlier, plus “hundreds of
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TELECOMS AGAINST THE SATELLITES
+
+2 OF 6
+
+TMUS core
+EBITDA +11%
+
+since 8 Oct:
+VZ +4.7%
+S&P −10.1%
+the sellers of
+spectrum and
+satellites won
+
+thousands” of business ones. Connectivity revenue rose 69% to $5.2 billion and the segment’s adjusted
+EBITDA 82% to $3.5 billion, more than a third of T-Mobile’s core EBITDA from a network with no
+towers. Growth has come with lower prices: consumer revenue per user fell from $83 a month to $69
+as SpaceX moved into cheaper plans and poorer markets. Enterprise and government revenue, which
+SpaceX says includes its Starlink Mobile service, nearly doubled to $2.1 billion. That is a broadband
+and roaming business today; the phone plan is a plan.
+
+Connectivity
+EBITDA $3.5bn
+a quarter
+
+Exhibit 3. SpaceX Connectivity revenue by quarter: consumer against enterprise and government (US$ m)
+Consumer
+
+subs 7.2m
+→ 12.0m
+→ 13.6m
+
+Enterprise and government
+
+3,500
+
+3,121
+
+3,000
+2,485
+
+2,500
+2,000
+
+2,127
+
+1,986
+
+1,806
+
+1,500
+
+1,111
+
+1,000
+500
+0
+
+Q3 2025
+
+Q2 2026
+
+Q3 2026
+
+Sources: SpaceX third-quarter 2026 earnings release (Form 8-K of 20 October 2026) and Form 10-Q for the quarter to 30 September
+2026. Enterprise and government revenue includes Starlink Mobile service offerings.
+
+2.5 The Spectrum Race
+spectrum is
+the barrier
+to entry
+
+Every band changed hands
+
+A satellite can reach a phone only on frequencies licensed for it, and 2026 was the year those licences
+moved. EchoStar, the fourth carrier that never was, sold almost everything: its 3.45 GHz and 600 MHz
+licences to AT&T for $22.65 billion, closed on 28 July, and its 2 GHz and AWS-3 licences to SpaceX
+for about $19.6 billion, $11.1 billion of it in SpaceX shares, approved by the FCC on 12 May and held
+in a trust until a closing expected in November 2027. T-Mobile sold its 800 MHz licences to Grain
+Management in August for $3.6 billion, and on 8 October Grain agreed to sell them on to SpaceX,
+which says the deal should close in the first half of 2027. Low-band spectrum carries far and through
+walls, which is why Elon Musk called it the last piece of the puzzle. T-Mobile is entitled to half of
+Grain’s profit above an agreed return, so the carrier hurt most on 9 October may be paid by the deal
+that hurt it.
+Exhibit B. The spectrum and satellite deals of 2025-26
+
+Buyer
+
+Seller / asset
+
+Price Agreed
+
+AT&T
+
+EchoStar: 3.45 GHz and 600
+MHz
+
+$22.65bn Aug 2025
+
+closed 28 Jul 2026
+
+SpaceX
+
+EchoStar: AWS-4, H-block,
+AWS-3
+
+≈ $19.6bn Sep, Nov
+2025
+
+FCC 12 May; close ≈ Nov
+2027
+
+Grain
+Management
+
+T-Mobile: 800 MHz
+
+SpaceX
+
+Grain: 800 MHz
+
+not disclosed 8 Oct 2026
+
+FCC review; H1 2027
+
+Verizon
+
+FCC Auction 113 (AWS-3), 82
+licences
+
+$3.2bn paid Jun 2026
+
+granted Aug 2026
+
+Amazon
+
+Globalstar (company)
+
+≈ $10.9bn 13 Apr 2026
+
+pending; 2027
+
+Rocket Lab
+
+Iridium (company)
+
+$27 cash + 28 Jun 2026
+stock
+
+approved by holders 24
+Sep
+
+$3.6bn May 2025
+
+Status
+
+closed 10 Aug 2026
+
+Sources: AT&T, Verizon and T-Mobile Forms 10-Q for the third quarter of 2026; SpaceX Form 10-Q and third-quarter release; EchoStar
+Forms 8-K and 10-Q; Globalstar and Iridium Forms 8-K and proxy filings. SpaceX price: $11.1bn of shares at $42.40 plus up to $8.5bn
+of EchoStar debt, before interest payments. Amazon’s price includes Globalstar’s debt.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TELECOMS AGAINST THE SATELLITES
+
+3 OF 6
+
+TMUS keeps 50%
+of Grain’s upside
+
+Exhibit 4. Who is paying for spectrum: purchases closed, approved or agreed in 2026 (US$ bn)
+23.7
+
+25.0
+
+T-Mobile:
+a seller,
+$3.6bn
+
+19.6
+
+20.0
+15.0
+
+10.9
+
+10.0
+4.2
+
+5.0
+0.0
+
+AT&T: EchoStar, UScellular
+
+SpaceX: EchoStar
+
+Amazon: Globalstar
+
+Verizon: AWS-3, UScellular
+
+Sources: AT&T and Verizon Forms 10-Q (cash paid in the first nine months of 2026); SpaceX Form 10-Q (total consideration for the
+EchoStar licences, approved by the FCC in May 2026, to be paid at closing); Globalstar Form 8-K of 14 April 2026 (equity and debt). TMobile was a net seller: $3.6bn for its 800 MHz licences.
+
+Exhibit 5. 9 October 2026, the day after the 800 MHz agreement: one-day share price change (%)
+
++3.3%
+
+Amazon (AMZN)
+EchoStar (ECHO)
+
++1.6%
+
+SpaceX (SPCX)
+
++1.2%
++0.6%
+
+S&P 500
+−1.5%
+
+XLC
+
+−2.6%
+
+Comcast (CMCSA)
+−5.7%
+
+Charter (CHTR)
+Verizon (VZ)
+
+−10.1%
+
+AST SpaceMobile (ASTS)
+
+−10.5%
+−10.8%
+
+AT&T (T)
+T-Mobile (TMUS)
+
+a fourth
+carrier priced
+in one day
+
++6.8%
+
+Viasat (VSAT)
+
+−13.3%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
+Source: Yahoo Finance closes, 8 and 9 October 2026, prices only. CHTR: Charter Communications; CMCSA: Comcast; XLC:
+Communication Services Select Sector SPDR.
+
+3.0 The Other Satellites
+ASTS $133.09
+→ $23.43
+
+AST, Amazon Leo and the carriers’ own venture
+
+AST SpaceMobile is the carriers’ own answer, a satellite network built to work with AT&T’s and
+Verizon’s spectrum and phones, and it has had the worst year in the group, down 67.7%. Its thirdquarter revenue was $42.3 million and it keeps a 2026 target of $150 to $200 million, with about $3.2
+billion of cash. The plan is large and late: BlueBirds 14 to 16 have been at Cape Canaveral since
+September waiting for a SpaceX launch, 17 to 19 go on Blue Origin in early 2027, and the company
+wants about 45 in orbit by mid-2027 and more than 100 by 2028. BlueBird 7 was lost when New
+Glenn left it in too low an orbit in April. AST depends on its competitor’s rockets to reach the market
+its competitor is entering.
+
+~45 BlueBirds
+by mid-2027,
+>100 by 2028
+
+Exhibit 6. AST SpaceMobile share price in 2026 (US$, daily close)
+ASTS
+140
+
+−82% from
+the May high
+
+28 May: $133.09
+
+120
+100
+80
+60
+40
+20
+0
+Jan 2026
+
+12 Jun: SpaceX lists, −15.5%
+16 Jul: $1bn convertible, −17.0%
+Apr 2026
+
+23
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 14 December 2026; AST SpaceMobile Forms 8-K of 15 July (convertible
+notes) and 9 November 2026 (third-quarter results).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TELECOMS AGAINST THE SATELLITES
+
+4 OF 6
+
+FCC: 1,616 sats
+by 30 Jul 2026;
+waived
+
+Amazon is the third entrant, and the slowest. Its licence required 1,616 Amazon Leo satellites in orbit
+by 30 July 2026; it had launched 180 when it asked for relief in January and expected about 700 by the
+deadline. On 5 June the FCC waived the milestone on conditions: satellites launched after it lose their
+priority until the end of March 2028 or until half the constellation is up. Amazon is also buying
+Globalstar, Apple’s satellite partner, for about $10.9 billion, and will sell Leo to businesses through
+AT&T. The carriers’ most telling move is their own: on 14 September AT&T, Verizon and T-Mobile
+formed a joint venture to pool spectrum for any satellite operator that contracts with it, so that no
+single one becomes indispensable. All three Forms 10-Q describe it as immaterial to their accounts for
+now.
+
+carriers’ JV
+signed
+14 Sep
+
+Exhibit 7. Amazon Leo against its FCC licence: satellites launched, projected and required
+
+≈ 21% of the
+constellation by
+the deadline
+
+3,232
+
+3,000
+
+2,000
+
+1,616
+
+1,000
+
+700
+180
+
+0
+
+Launched, Jan 2026
+
+Projected, 30 Jul 2026
+
+Required, 30 Jul 2026
+
+Required, 30 Jul 2029
+
+Source: FCC Space Bureau, Order DA 26-553 of 5 June 2026 (Kuiper Systems LLC), citing Amazon Leo’s application of 30 January
+2026. The licence, as modified, authorises 3,232 Gen1 satellites.
+
+4.0 What the Shares Assume
+AT&T 9.4x
+VZ 9.6x
+
+Ten times earnings, 11% cash
+
+At $22.55 AT&T trades at 9.4 times the roughly $2.40 a share it expects to earn in 2026, and its guided
+free cash flow of $18 billion or more is about 11.9% of its market value of $152 billion. Verizon, at
+$48.54, trades at 9.6 times the midpoint of its guidance and yields 5.8%. T-Mobile, which does not
+guide earnings a share, expects $18.7 to $18.8 billion of adjusted free cash flow, about 11.2% of a
+market value of $167 billion. These are the prices of businesses expected to shrink slowly, not of
+businesses growing 5% to 11% a year at the operating line. The gap is the satellite discount: what
+investors charge for the chance that a phone plan from space takes the rural and the price-sensitive
+customer first.
+
+dividend
+4.9% to 5.8%
+at T and VZ
+
+Exhibit C. What the carriers’ shares assume, 14 December 2026
+
+Market
+2026 guidance
+value
+
+Carrier
+
+Price
+
+AT&T (T)
+
+$22.55
+
+$152bn adj. EPS ≈ $2.40; FCF
+$18bn+
+
+Verizon (VZ)
+
+$48.54
+
+$201bn adj. EPS $5.04-5.06
+
+T-Mobile
+(TMUS)
+
+$157.69
+
+$167bn adj. FCF $18.7-18.8bn
+
+Multiple / yield
+
+Dividend
+yield
+
+9.4x; FCF
+11.9%
+
+4.9%
+
+9.6x
+
+5.8%
+
+FCF 11.2%
+
+2.6%
+
+Sources: third-quarter 2026 earnings releases and Forms 10-Q (guidance, latest share counts and quarterly dividends of $0.2775,
+$0.7075 and $1.02); Yahoo Finance closes of 14 December 2026. Market values use the share counts on the 10-Q covers (AT&T, TMobile) or at 30 September (Verizon). Andra Markets arithmetic.
+
+AT&T net debt
+$149.8bn
+
+The carriers’ answer so far is to spend and to keep paying. AT&T borrowed $14.5 billion in July to pay
+for the EchoStar licences, which lifted its net debt to $149.8 billion, yet it still plans capital investment
+of $23 to $24 billion this year and $22 to $23 billion a year in 2027 and 2028, and $45 billion or more
+of dividends and buybacks over 2026-28. Verizon expects to spend $16.0 to $16.5 billion and paid $3.2
+billion at the AWS-3 auction. T-Mobile, the seller of 800 MHz, had $4.6 billion left of its 2026
+programme of buybacks and dividends on 23 October. A satellite network costs its owner billions; it
+costs the carriers mostly pricing power, and that is what the multiples in Exhibit C are pricing.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TELECOMS AGAINST THE SATELLITES
+
+5 OF 6
+
+capex: T $2324bn
+VZ $16.0-16.5bn
+
+Exhibit D. What to watch, December 2026 to mid-2027
+
+Date
+
+Event
+
+Why it matters
+
+Dec-Jan
+
+First Blue Origin and SpaceX launches of BlueBirds
+14-19
+
+AST needs satellites in orbit to sell
+
+Late Jan
+
+Q4 results: T, VZ, TMUS; 2027 guidance
+
+do phone net adds hold up?
+
+Early
+2027
+
+SpaceX Q4 results
+
+Starlink subscribers and Starlink Mobile
+revenue
+
+H1 2027
+
+FCC review of Grain’s 800 MHz sale to SpaceX
+
+low band for a SpaceX phone service
+
+2027
+
+Amazon’s purchase of Globalstar
+
+Leo gains spectrum and Apple’s traffic
+
+Nov 2027
+
+Closing of SpaceX’s EchoStar spectrum
+
+the 2 GHz and AWS-3 licences leave the trust
+
+Sources: company filings and releases cited above. Dates other than those stated in filings are indicative.
+
+5.0 Our Reading
+prefer VZ,
+then T
+
+A slow threat at a fast discount
+
+Satellites will change the carriers’ business, but more slowly than the share prices of 9 October imply.
+SpaceX holds rights to spectrum it will not own until 2027, its phone service is folded into a revenue
+line it does not break out, and a satellite still carries far less traffic per square mile than a tower. We
+prefer Verizon, then AT&T, for their yields and their fibre, and we would not chase AST SpaceMobile
+until its satellites are launched. T-Mobile is the cheapest on free cash flow but the most exposed to a
+low-price entrant, and it is losing account growth already.
+Two things would make us more cautious. The first is a SpaceX phone plan with a price, sold directly
+or through a cable company, which would turn a revenue line into a competitor. The second is a quarter
+in which postpaid phone additions fall at all three carriers at once, which none of the 2026 quarters
+showed. Until then the satellites are a reason the carriers are cheap, not yet a reason they are shrinking.
+What would make us more constructive is the carriers’ joint venture signing a second satellite operator
+beside SpaceX, which would make spectrum, not satellites, the scarce asset again.
+
+reading: the satellites took the carriers’ multiples in 2026, not their
+customers. prefer Verizon, then AT&T; wait for AST’s launches; watch
+for a SpaceX phone plan with a price
+Methodology and Source Notes
+Method. Company figures are from the third-quarter 2026 earnings releases and Forms 10-Q of AT&T, Verizon, T-Mobile, SpaceX
+and AST SpaceMobile, EchoStar’s Forms 8-K and 10-Q, and Globalstar’s and Iridium’s Forms 8-K, all on SEC EDGAR, and the FCC
+Space Bureau’s order DA 26-553 of 5 June 2026 on Amazon Leo. Share prices are Yahoo Finance daily closes to 14 December 2026,
+prices only; SpaceX from its first close on 12 June. Multiples, yields and market values are Andra Markets arithmetic on published
+guidance and share counts. Not checked against a primary source: the news reports behind the share moves of 29 June (Financial
+Times), 29 July (Semafor) and 22 October (Bloomberg) and the quotation from SpaceX’s 4 August call (press accounts); Elon Musk’s
+comment on the 800 MHz deal (as reported); the size of the 800 MHz block, which neither filing states; SpaceX’s listing date as
+context from Andra Markets 2026-29 and 2026-197. Data as of 15 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. AT&T; Verizon Communications; T-Mobile US; Space Exploration Technologies; AST SpaceMobile; EchoStar;
+Globalstar; Iridium Communications (all SEC EDGAR); Federal Communications Commission, DA 26-553; Yahoo Finance;
+Financial Times, Semafor and Bloomberg (as reported); Andra Markets 2026-29 and 2026-197.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TELECOMS AGAINST THE SATELLITES
+
+6 OF 6
+
+the risk: a
+cheap SpaceX
+phone plan
+what would
+change our view

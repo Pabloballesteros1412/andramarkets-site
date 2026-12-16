@@ -1,0 +1,774 @@
+Andra Markets · Global Markets Research
+Equities · Software
+
+Thematic Research
+Report No. 2026-185 · Friday, 11 December 2026
+
+Analysis · Software and the AI Disruption Trade
+
+Seats Versus Agents: Software’s
+Lost Year Is a Split, Not a Crash
+The software index is down only 8.1% this year, but the average hides two industries.
+Companies that charge by the seat, from Salesforce and Adobe to ServiceNow and Intuit,
+have lost 40% as investors bet that AI agents will do the work of their users; companies
+that sell data, security and compute to those agents are up 20%. This report reads the split,
+the results season and the lenders behind it.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The iShares software ETF (IGV) closed at 97.09 on 11 December, 8.1% lower
+seats −39.5%
+usage +20.2%
+
+in 2026, after the worst first quarter since 2008, a 36% rally from the April low and a fall of 13.8%
+since its October high. The index average hides the damage. An equal-weighted basket of eight
+application companies that mostly price by the user is down 39.5%, while five data, security and AIplatform companies are up 20.2%. The autumn results did not close the gap: ServiceNow fell 26.9%
+the day after its report, Salesforce stopped publishing its Agentforce revenue and Adobe guided to
+about 3% growth. The market has stopped asking whether AI hurts software and started asking which
+kind. Adobe now trades at 7.4 times its own 2027 earnings guidance; cheap is not the same as safe
+when the customer may be an agent.
+IGV software ETF, 2026
+
+Application basket, 2026
+
+Data, security, AI basket
+
+ServiceNow, 29 October
+
+−8.1%
+
+−39.5%
+
++20.2%
+
+−26.9%
+
+−13.8% from 9 October
+high
+
+8 names, equal-weighted
+
+5 names, equal-weighted
+
+the day after Q3 results
+
+Q1: −24.3%
+10 Apr: −29.4%
+
+Adobe 7.4x
+FY27 EPS guide
+
+Exhibit 1. The IGV software ETF against the S&P 500 in 2026 (31 December 2025 = 100), with IGV’s fall from its
+running high (%)
+IGV (R1) 92
+
+S&P 500 (R1) 103
+
+the Claude crash, then the bounce
+
+Q1: worst
+since 2008
+
+120
+110
+103
+
+100
+
+92
+
+90
+
+a second leg down
+
+−29.7% at
+the April low
+
+80
+70
+0
+
+IGV, drawdown from running high (%)
+
+−10
+−20
+−30
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026. Lower panel: IGV’s percentage distance from its highest
+close to date, Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SEATS VERSUS AGENTS
+
+1 OF 6
+
+1.0 The Premise, Corrected
++36.1% from
+10 Apr to 29 May
+
+Not a crash in software; a sorting of it
+
+The story of 2026 is usually told as a software crash, and the first quarter fits it. IGV, the most widely
+held software fund, fell 24.3% between January and March, its worst quarter since the end of 2008,
+Zacks noted at the time, and by 10 April it was 29.4% down on the year. Bloomberg reported on 9
+April that an index of software-as-a-service companies had lost almost 40% in 2026, with growth
+hopes ‘dashed on the rocks’. Then the fund rose 36.1% in seven weeks and reached a high of 112.67 on
+9 October, 6.6% above where it began the year. Since then it has given back 13.8%, and at 97.09 it is
+down 8.1% for the year, against a gain of 3.2% in the S&P 500. That is a bad year, not a collapse, and
+Exhibit 2 shows why the average misleads: the fund holds both the losers and the winners of the same
+idea.
+
+S&P 500
++3.2%
+
+Exhibit 2. Software and AI-platform shares, change in 2026 to 11 December (%)
+CrowdStrike
+Datadog
+Snowflake
+Palantir
+IGV (ETF)
+Microsoft
+SAP
+Autodesk
+Workday
+Atlassian
+Salesforce
+MongoDB
+Adobe
+Oracle
+ServiceNow
+Intuit
+HubSpot
+
+Intuit and
+HubSpot −58%
+
++21.6%
++20.8%
++1.2%
+−8.1%
+−9.0%
+−19.1%
+−22.5%
+−23.6%
+−24.6%
+
+‘let’s clear
+it up’
+
+−75.0%
+
+−50.0%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
++100.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026; ServiceNow adjusted for its share split; SAP is the New
+York ADR. Andra Markets arithmetic.
+
+Plug-ins, a Tuesday, and the seat
+
+The sell-off had a date. On Friday 30 January Anthropic released plug-ins for its Claude Cowork agent
+aimed at legal, sales, marketing and data work, and on Tuesday 3 February the market priced them in:
+Thomson Reuters fell 15.8%, its largest one-day fall on record according to CNN, LegalZoom 19.7%
+and IGV 4.6%. The argument that spread through the desks was simple. If one agent can do the work
+of several users, a company that charges per user sells fewer seats, and Goldman Sachs grouped seatbased software as the most exposed while systems of record, which hold the data an agent needs, were
+less so. The fear was about the pricing model, not the software. Each later step in the AI race renewed
+it: IGV fell 4.3% on 24 March, Anthropic listed in November at a valuation near $1.8 trillion (Andra
+Markets 2026-130) and its newest models arrived with a price cut (Andra Markets 2026-108).
+The companies pushed back from the start. ‘The speculation that AI will eat software companies, let’s
+clear it up,’ ServiceNow’s chief executive, Bill McDermott, said in March, according to 24/7 Wall St,
+and Anthropic itself announced on 24 February that Cowork would connect to Salesforce, DocuSign
+and LegalZoom, so the agents would sit on top of the applications rather than replace them. Both can
+be true. An agent still needs a system of record, but it may need fewer licences to reach it, and that is a
+slower and harder problem to measure than a crash in demand. The results season showed exactly that
+ambiguity.
+
+2.0 Two Baskets
+10 Apr: −45%
+and −32%
+
+sellers to agents v rivals
+
+−37.9%
+−39.9%
+−40.6%
+−50.1%
+−50.7%
+−58.1%
+−58.3%
+
+1.5 The Trigger
+Thomson Reuters
+−15.8%, 3 Feb
+
+CrowdStrike
++97.5%
+
++97.5%
+
+The first leg hit everyone; the rebound chose
+
+To see the split we built two equal-weighted baskets. The first holds eight application companies that
+sell mainly by the user or the subscription: Salesforce, Adobe, ServiceNow, Workday, Intuit, HubSpot,
+Atlassian and Autodesk. The second holds five that sell data, monitoring, security or AI platforms,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SEATS VERSUS AGENTS
+
+2 OF 6
+
+IGV −4.6%
+that day
+
+Feb 24: Cowork
+links to Salesforce
+
+mostly priced by use: Snowflake, Datadog, MongoDB, CrowdStrike and Palantir. In the first leg there
+was no distinction. By 10 April the applications were down 44.6% and the platforms 32.1%. The
+rebound then chose: by 9 October the platforms were 65.6% up on the year and the applications still
+19.5% down. Since that day both have fallen about a quarter in the AI sell-off of November (Andra
+Markets 2026-135), which leaves the applications 39.5% down and the platforms 20.2% up. The
+market sold the idea of software first and then bought back only the part that agents consume.
+
+both −25% or
+more since 9 Oct
+
+Exhibit 3. Application companies against data, security and AI platforms, equal-weighted baskets (31 December 2025
+= 100)
+Data, security and AI platforms
+180
+160
+
+Application companies
+
+a gap of
+60 points
+
+together down, apart up
+
+140
+120
+
+120
+100
+80
+
+60
+
+60
+40
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes. Applications: CRM, ADBE, NOW, WDAY, INTU, HUBS, TEAM, ADSK. Platforms: SNOW, DDOG,
+MDB, CRWD, PLTR. Our classification; several companies price in more than one way. Andra Markets arithmetic.
+
+Exhibit A. How the main names charge, and what 2026 has done to them
+
+Company
+
+Main pricing
+
+2026 to date 2026 high
+
+From high
+
+Salesforce
+
+per user, plus agent credits
+
+−37.9% 7 Jan
+
+−38.2%
+
+Adobe
+
+per user, plus generative credits
+
+−40.6% 8 Jan
+
+−38.7%
+
+ServiceNow
+
+per user and per workflow
+
+−50.7% 23 Oct
+
+−52.5%
+
+Intuit
+
+per filing and subscription
+
+−58.1% 8 Jan
+
+−57.5%
+
+Workday
+
+per employee
+
+−23.6% 7 Jan
+
+−22.3%
+
+Snowflake
+
+by consumption
+
++20.8% 9 Oct
+
+−28.2%
+
+Datadog
+
+by usage
+
++21.6% 9 Oct
+
+−43.6%
+
+CrowdStrike
+
+per endpoint and module
+
++97.5% 6 Oct
+
+−17.0%
+
+Palantir
+
+platform contracts
+
++1.2% 9 Oct
+
+−14.0%
+
+Sources: Yahoo Finance daily closes to 11 December 2026; pricing descriptions are Andra Markets’ summary of each company’s main
+model and simplify mixed arrangements.
+
+2.5 The Results Season
+cRPO guide
+18.5% v 19%
+
+Snowflake
+product +45%
+
+Beats, softer guides and a missing number
+
+The autumn reports gave both camps evidence. ServiceNow’s third-quarter revenue rose 20.5% to
+$4.106 billion, but it guided fourth-quarter current remaining performance obligations to grow 18.5%,
+below a Bloomberg estimate of 19%, and the shares fell 26.9% the next day. Intuit fell 12.8% on 20
+November after guiding to slower growth, The Motley Fool and Trefis reported. Salesforce beat on 2
+December, with revenue up 13% to $11.6 billion, but guided the fourth quarter to growth of 8% to 10%
+and left out the annual recurring revenue of Agentforce, its agent product, which earlier releases had
+shown, reporting instead 7.2 billion ‘agentic work units’. A company that wanted to prove agents add
+revenue chose not to show the revenue. Adobe, on 9 December, beat with revenue up 11% to $6.87
+billion but guided fiscal 2027 to $27.9 to $28.1 billion, growth of about 3% once an extra week is
+excluded, according to Stock Analysis.
+The platforms did better on the numbers but not in the market. Snowflake’s product revenue grew 45%
+in the quarter to October, its fourth straight acceleration, and it raised its full-year guide to 39%
+growth; it rose after hours, The Motley Fool reported, and closed 5.1% lower on 3 December.
+CrowdStrike reported record net new annual recurring revenue of $419.2 million on 23 November and
+agreed to buy Zscaler for about $43.9 billion in shares, and fell 8.9% that day. Workday, a seat
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SEATS VERSUS AGENTS
+
+3 OF 6
+
+Agentforce ARR:
+not reported
+
+company that did not fall, grew subscription revenue 12.8% and guided 10% for the next quarter, and
+its shares rose 0.7%. Exhibit 4 shows eight of nine companies lower after reporting. In a market selling
+the AI trade, even acceleration was sold, which is why we read the season as a test of pricing models
+rather than of demand.
+
+Workday sub.
++12.8%
+
+Exhibit 4. First full session after results in the autumn reporting season (%)
+ServiceNow
+
+−26.9%
+−12.8%
+
+Intuit
+
+−8.9%
+
+CrowdStrike
+Snowflake
+
+−5.1%
+
+Salesforce
+
+−4.9%
+
+Snowflake
+raised, fell
+
+Palantir
+
+−2.1%
+
+Adobe
+
+−2.0%
+−0.2%
+
+Microsoft
+
+eight of nine lower
+
+Workday
+−30.0%
+
+−25.0%
+
++0.7%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
+Source: Yahoo Finance closes. Results: ServiceNow and Microsoft 28 October, Palantir 3 November, Intuit 19 November, Workday 24
+November, Salesforce and Snowflake 2 December and Adobe 9 December, all after the close; CrowdStrike 23 November, same session.
+Andra Markets arithmetic.
+
+Exhibit B. The autumn results, and how the shares took them
+
+Company
+
+Reported
+
+Revenue
+
+Growth Guidance
+
+Next session
+
+ServiceNow
+
+28 Oct
+
+$4.11bn
+
++20.5% Q4 cRPO +18.5%
+
+Palantir
+
+3 Nov
+
+$2.31bn
+
++96% year raised to +91%
+
+−2.1%
+
+CrowdStrike
+
+23 Nov
+
+$1.58bn
+
++28% net new ARR +45% (year)
+
+−8.9%*
+
+Workday
+
+24 Nov
+
+$2.71bn
+
++11.2% Q4 subscription +10%
+
++0.7%
+
+Salesforce
+
+2 Dec
+
+$11.6bn
+
++13% Q4 +8% to +10%
+
+−4.9%
+
+Snowflake
+
+2 Dec
+
+$1.74bn
+
++43% Q4 product +40% to +41%
+
+−5.1%
+
+Adobe
+
+9 Dec
+
+$6.87bn
+
++11% FY27 ≈ +3% (ex. extra week)
+
+−2.0%
+
+−26.9%
+
+Sources: company results as reported by StockStory, Andra Markets 2026-87, Quiver Quant, Workday, Constellation Research, IT Brief
+and Stock Analysis; share moves from Yahoo Finance closes. *Same session as the results and the Zscaler deal.
+
+3.0 The Price
+Salesforce
+9.5x
+
+The falls have made the losers cheap by any historical measure. At $207.89, Adobe trades at about 7.4
+times the $28.00 to $28.20 of adjusted earnings per share it has guided for fiscal 2027, and Salesforce
+at $164.55 is about 9.5 times its guide of $17.31 to $17.33 for the year to January, on our arithmetic.
+Lipper data showed the sector’s average forward multiple falling from 32.6 times in October 2025 to
+22.7 times by February, and Goldman Sachs called software the cheapest it had been in more than a
+decade, both before the latest leg down. These are no longer growth multiples; they are the multiples of
+companies the market expects to shrink. If seat counts hold, Adobe and Salesforce are priced like
+tobacco; if they fall, the earnings guidance is the thing that is wrong, and the guidance itself, at 3% for
+Adobe and 8% to 10% for Salesforce, is already slowing.
+
+3.5 Who Is Winning
+Palantir rev.
++96% in Q3
+
+Single-digit multiples on the companies’ own numbers
+
+Those the agents consume
+
+The companies that have held up sell something an agent uses more of, not less. Palantir’s third-quarter
+revenue rose 96% to $2.31 billion and it raised its growth guidance to 91% (Andra Markets 2026-87),
+and its shares are still up 1.2% on the year after falling 14% from their October high. CrowdStrike, up
+97.5%, sells protection for every new machine and agent on a network; Snowflake and Datadog charge
+by the volume of data and queries that agents generate. Microsoft sits on both sides: its Azure cloud
+grew 48% last quarter (Andra Markets 2026-178), but it also sells Copilot and Office by the seat, and
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Lipper: 32.6x
+to 22.7x
+
+SEATS VERSUS AGENTS
+
+4 OF 6
+
+Azure +48%;
+
+its shares are 9.0% down for the year and 20.9% below their 4 November high. Oracle, which bet its
+balance sheet on AI data centres, is down 50.1% and reports on 14 December (Andra Markets 2026169). Winning in this market means being consumed by AI, and even that has been punished since
+October.
+
+4.0 The Lenders
+CRS: ≈ $500bn
+SaaS exposure
+
+MSFT −9.0%
+
+$500 billion of software loans
+
+The disruption trade did not stay in the stock market. Private credit funds lent heavily to software
+companies, whose recurring revenue made them look like ideal borrowers, and the Congressional
+Research Service puts that exposure at about $500 billion at the end of 2025 (Andra Markets 2026180). When the coding and agent tools arrived, investors in non-traded credit funds asked for their
+money back: Blue Owl’s technology fund was asked to redeem 41% of its shares against a 5% cap.
+Exhibit 5 shows the listed side. The VanEck BDC ETF fell 9.7% in the first quarter, as IGV fell 24.3%,
+and is 16.7% down for the year, without IGV’s rebound. A software company that loses seats can still
+pay its equity holders less; it must still pay its lenders in full, and for leveraged borrowers the Fed’s
+two increases add to the bill (Andra Markets 2026-154).
+
+Blue Owl tech
+fund: 41% asked
+
+Exhibit 5. Software equity and the listed lenders: IGV, the BDC ETF (BIZD) and the S&P 500 in 2026 (31
+December 2025 = 100)
+IGV (R1) 92
+
+BIZD (R1) 83
+
+S&P 500 (R1) 103
+120
+
+the lenders fell with the borrowers
+
+BIZD −16.7%,
+no rebound
+
+110
+103
+
+100
+92
+
+90
+
+83
+
+80
+70
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-11DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026; BIZD on price, excluding distributions. Andra Markets
+arithmetic.
+
+4.5 What to Watch
+Oracle: 14 Dec
+Micron: 17 Dec
+
+Seat counts, agent revenue, and Oracle
+
+Three numbers will decide whether the split widens. The first is seats: when the application companies
+report in the new year, the count of paid users and net revenue retention matter more than revenue,
+which price rises can flatter. The second is agent revenue. Salesforce has stopped reporting
+Agentforce’s, and the market will treat its return or its absence as a signal; Adobe’s and ServiceNow’s
+credits and workflow pricing face the same test. The third is the cost of the trade’s other side, where
+Oracle’s results on 14 December and Micron’s on 17 December will show whether the AI build-out
+that lifts the platforms is still accelerating (Andra Markets 2026-170). If agents grow and seats do not
+shrink, the losers are mispriced; if seats shrink, they are not.
+Exhibit C. Dates for the software trade
+
+Date
+
+Event
+
+What it tells us
+
+14 December
+
+Oracle results
+
+AI build-out financing (Andra Markets 2026-169)
+
+17 December
+
+Micron results
+
+Memory costs for 2027 (Andra Markets 2026-170)
+
+27 January
+
+Fed decision
+
+Rates for leveraged software borrowers
+
+Late January to March
+
+Fourth-quarter software results
+
+Seat counts, retention, agent revenue
+
+Sources: Andra Markets 2026-169, 2026-170 and 2026-178; company reporting dates for the new year are not yet confirmed.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SEATS VERSUS AGENTS
+
+5 OF 6
+
+watch: seats,
+net retention
+
+5.0 Our Reading
+usage over
+seats
+
+Own the meters, not the turnstiles
+
+We read 2026 as the year the market stopped pricing software as one industry. The fear that set it off
+was about a pricing model, and the evidence so far supports the fear more than the panic: application
+companies are still growing, but more slowly each quarter, and the one that promised to prove agents
+pay, Salesforce, has stopped showing the figure. The usage-priced platforms are the better business in
+an agent economy, but they are no longer cheap insurance, having fallen 27% since October with the
+rest of the AI trade. We would favour companies paid by consumption over those paid by the seat, size
+positions for an AI market that has become more volatile, and treat single-digit multiples on Adobe and
+Salesforce as a fair price for shrinking businesses rather than a bargain, until the seat counts say
+otherwise. The lenders are the other place to watch.
+
+reading: not a software crash, a sorting. the meters (data, security,
+compute) beat the seats. single-digit multiples are a fair price, not a
+bargain, until seat counts hold
+Methodology and Source Notes
+Method. This report draws on company results as reported by the companies and the financial press: ServiceNow (28 October) via
+StockStory and AI Weekly, Salesforce (2 December) via its release summarised by Constellation Research and Let’s Data Science,
+Adobe (9 December) via Stock Analysis and Constellation Research, Workday (24 November) via its release and Zacks, Snowflake (2
+December) via IT Brief and The Motley Fool, CrowdStrike (23 November) via Pulse 2 and Quiver Quant, Intuit via The Motley Fool
+and Trefis, and Palantir from Andra Markets 2026-87. We did not read every primary filing in full. The January to March sell-off is
+from Bloomberg, CNN, Zacks, 24/7 Wall St and Goldman Sachs as reported by Yahoo Finance; multiples from Lipper (Refinitiv) are
+of February 2026. Private-credit figures are from the Congressional Research Service as used in Andra Markets 2026-180. Prices are
+Yahoo Finance daily closes; ServiceNow is adjusted for its share split. The baskets are equal-weighted and our classification of pricing
+models simplifies mixed arrangements. Earnings multiples divide the 11 December price by the midpoint of each company’s own
+adjusted EPS guidance. Calculations marked Andra Markets arithmetic use rounded figures. Data as of 11 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Company releases of Salesforce, Adobe, ServiceNow, Workday, Snowflake, CrowdStrike and Intuit as reported by
+Stock Analysis, Constellation Research, StockStory, Zacks, IT Brief, The Motley Fool, Pulse 2 and Trefis; Bloomberg; CNN; 24/7
+Wall St; Lipper; Congressional Research Service; Yahoo Finance; Andra Markets 2026-87, 2026-108, 2026-130, 2026-135, 2026-154,
+2026-169, 2026-170, 2026-178 and 2026-180.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SEATS VERSUS AGENTS
+
+6 OF 6
+
+cheap ≠ safe:
+Adobe 7.4x

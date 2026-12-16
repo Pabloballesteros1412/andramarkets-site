@@ -1,0 +1,915 @@
+Andra Markets · Global Markets Research
+Credit · Alternative Asset Managers
+
+Thematic Research
+Report No. 2026-262 · Tuesday, 15 December 2026
+
+Analysis · Third-quarter releases, tender filings and the BCRED letter of 4 December
+
+Fees Up, Shares Down: The
+Alternative Asset Managers in
+2026
+Blackstone, KKR, Apollo, Ares, Blue Owl and Brookfield raised more than $210 billion in
+the third quarter and grew their fee earnings by 6% to 27%, yet five of the six shares have
+lost between a fifth and more than two-fifths of their value this year. This report reads the
+fundraising, the queues at the semi-liquid funds sold to wealthy individuals, the insurance
+balance sheets behind Apollo and KKR, and what the share prices now assume.
+Global Markets Research · Credit Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The alternative managers have had two different years. As businesses they kept
+FRE +6% to
++27%
+in Q3
+
+growing: third-quarter fee-related earnings rose 27% at KKR, 23% at Apollo and 6% at Blackstone,
+assets under management rose 10% to 18%, and the six firms took in about $211 billion of new money
+in the quarter. As shares they have been sold all year. Blue Owl is down 42.3% since the end of 2025,
+KKR 31.6%, Blackstone 28.1%, Apollo 26.4% and Ares 22.9%, against a 2.0% gain for the S&P 500;
+only Brookfield, at −5.5%, has held up. The gap is private credit sold to wealthy individuals. Investors
+asked Blue Owl’s technology lending fund for 39% of its shares in the third quarter and got 12.8% of
+what they asked for; Blackstone’s BCRED will pay about 55% of $3.7 billion of fourth-quarter
+requests. The market is valuing the managers on their weakest channel, not their largest. Institutional
+money and insurance still fund the growth; the wealth channel decides the multiple.
+Blue Owl (OWL), 2026
+
+Q3 inflows, six firms
+
+Fee-related earnings, Q3
+
+−42.3%
+
+$211bn
+
++6% to +27% $3.7bn
+
+$8.62 on 14 Dec; S&P 500
++2.0%
+
+Blackstone $63bn, Apollo
+$53bn, Ares $31bn
+
+year on year; Blackstone
+lowest, KKR highest
+
+OWL −42.3%
+S&P +2.0%
+
+OTIC: 39% asked,
+12.8% of it paid
+
+BCRED Q4 requests
+
+about 9% of shares;
+$2.0bn (55%) to be paid
+
+Exhibit 1. Brookfield, Blackstone and Blue Owl against the S&P 500 in 2026 (31 December 2025 = 100), with the
+six managers’ average gap in points
+BAM (R1) 95
+
+BX (R1) 72
+
+OWL (R1) 58
+
+12 March:
+lows for BX,
+KKR, APO, ARES
+
+S&P 500 (R1) 102
+102
+100
+95
+
+80
+72
+
+60
+58
+
+the March redemption scare
+
+10 Dec: all six −4% to −6%
+
+Six managers minus S&P 500 (pts)
+
+gap now
+−28.2 pts
+
+40
+0
+−20
+−40
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 14 December 2026, prices only. Lower panel: equal-weighted average of BX,
+KKR, APO, ARES, OWL and BAM, rebased, minus the S&P 500. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ALTERNATIVE MANAGERS IN 2026
+
+1 OF 6
+
+1.0 Two Different Years
+AUM: BX $1.37tn
+APO $1.07tn
+KKR $804bn
+
+low 12 March;
+BX +8.5%,
+ARES +29.2%
+since
+
+The businesses grew, the shares did not
+
+Read only the third-quarter releases and 2026 looks like a good year. Blackstone’s assets under
+management reached $1,368 billion, 10% more than a year earlier, with $63.3 billion of inflows in the
+quarter and $271.6 billion over twelve months. Apollo’s passed $1.07 trillion, up 18%, on a record
+$114 billion of loans and other assets originated in the quarter. KKR reported record fee-related
+earnings of $1.32 billion, 27% more than a year earlier, and Brookfield $864 million, 15% more, with
+$123 billion raised in the first nine months. Fee-related earnings are the part of a manager’s profit that
+comes from management fees rather than from selling investments, and they are what the market
+usually pays for. On that measure every one of the six grew, from 6% at Blackstone to 27% at KKR.
+The exceptions are in what the managers earn when they sell: Blackstone’s distributable earnings fell
+13% a share, to $1.32, because realisations slowed.
+The shares tell a different story. Five of the six peaked in January, four touched their lows on 12
+March, at the height of the withdrawals from private credit funds, and Blue Owl fell further, to $8.23
+on 10 April. Since then Ares has recovered 29.2% and Blackstone 8.5%, while Blue Owl is where it
+was in March. The second leg came with the Fed. Since its first hike on 16 September Apollo and Blue
+Owl have each lost about 15% and Blackstone and KKR 10%, against 7.5% for the S&P 500, and on
+10 December, the day after the second hike, all six fell between 4.4% and 5.8%. On Monday they fell
+again, by 2.2% to 3.9%. Brookfield, whose money is mostly in infrastructure and raised from
+institutions, is the only one within ten points of the S&P 500; its fee-bearing capital grew 13% to $682
+billion.
+
+Q3 FRE: KKR
++27%
+APO +23%, BX
++6%
+
+BAM −5.5%
+the exception
+
+Exhibit 2. Share price change in 2026 to 14 December: the managers, listed private credit, high yield and the S&P
+500 (%)
+
+Blue Owl (OWL)
+
+managers fell
+more than the
+funds they run
+
+−42.3%
+−31.6%
+
+KKR
+
+−28.1%
+
+Blackstone (BX)
+
+−26.4%
+
+Apollo (APO)
+
+−22.9%
+
+Ares (ARES)
+
+−15.9%
+
+BDC fund (BIZD)
+
+−12.4%
+
+Brookfield Corp (BN)
+High yield (HYG)
+
+−5.6%
+
+Brookfield AM (BAM)
+
+−5.5%
++2.0%
+
+S&P 500
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
+Source: Yahoo Finance closes, 31 December 2025 and 14 December 2026, prices only (no dividends). BIZD is the VanEck BDC Income
+ETF; HYG the iShares iBoxx $ High Yield Corporate Bond ETF; BN is Brookfield Corporation, BAM’s largest shareholder. Andra
+Markets arithmetic.
+
+Exhibit A. The six managers at the third quarter of 2026
+
+Manager
+
+AUM, 30 Sep
+
+AUM y/y
+
+Q3 inflows
+
+Q3 FRE
+
+FRE y/y
+
+Shares, 2026
+
+Blackstone (BX)
+
+$1,368bn
+
++10%
+
+$63.3bn
+
+$1,572m
+
++6%
+
+−28.1%
+
+Apollo (APO)
+
+$1,074bn
+
++18%
+
+$53.5bn
+
+$802m
+
++23%
+
+−26.4%
+
+$804bn
+
++11%
+
+$25.2bn
+
+$1,316m
+
++27%
+
+−31.6%
+
+$682bn fee-bearing
+
++13%
+
+$25bn
+
+$864m
+
++15%
+
+−5.5%
+
+Ares (ARES)
+
+$691bn
+
++16%
+
+$31.0bn
+
+$524m
+
++11%
+
+−22.9%
+
+Blue Owl (OWL)
+
+$330bn
+
++12%
+
+$12.6bn
+
+$427m
+
++14%
+
+−42.3%
+
+KKR
+Brookfield AM (BAM)
+
+Sources: third-quarter 2026 earnings releases and presentations filed with the SEC (Blackstone 22 October, Ares 29 October, Blue Owl 29
+October, Apollo 3 November, Brookfield 6 November, KKR 9 November) and Ares’s Form 10-Q; inflows are each firm’s own definition
+(KKR: new capital raised; Ares: gross capital raised; Brookfield: fundraising). Share prices: Yahoo Finance, 14 December. Brookfield
+reports over $1 trillion of total AUM.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ALTERNATIVE MANAGERS IN 2026
+
+2 OF 6
+
+2.0 The Fundraising
+KKR new capital
+$25.2bn vs
+$42.6bn a year
+ago
+
+Institutions and insurers, not individuals
+
+The money is still coming, but from different places. Blackstone’s credit and insurance arm took $35.8
+billion of the firm’s $63.3 billion in the quarter, including $16.5 billion from insurance companies’
+separate accounts; Apollo’s $53.5 billion included $19 billion of annuities and funding agreements
+written by its own insurer, Athene. Blue Owl reported a record quarter for institutional money, $8.3
+billion, while its private wealth fundraising was $1.9 billion, a sixth of the $11.4 billion it raised from
+individuals over twelve months. KKR is the clearest case of a slowdown: new capital raised fell to
+$25.2 billion from $42.6 billion a year earlier, and in credit to $14.4 billion from $26.9 billion.
+Fundraising has moved from the wealth channel to the institutional and insurance channels, which pay
+lower fees but do not ask for their money back every quarter.
+
+OWL wealth:
+$1.9bn in Q3,
+$11.4bn in a year
+
+Exhibit 3. New money in the third quarter of 2026, by manager (US$ bn)
+70.0
+
+≈ $211bn
+in one quarter
+
+63.3
+
+60.0
+
+53.5
+
+50.0
+40.0
+31.0
+
+30.0
+
+25.2
+
+25.0
+
+20.0
+
+12.6
+
+10.0
+0.0
+
+Blackstone
+
+Ares
+
+Apollo
+
+KKR
+
+Blue Owl
+
+Brookfield
+
+Sources: company third-quarter 2026 releases. Blackstone and Apollo: inflows; Ares: gross capital raised; KKR: new capital raised;
+Brookfield: fundraising; Blue Owl: new capital commitments raised. Definitions differ and the bars are not strictly comparable.
+
+2.5 The Queue
+5% of shares
+a quarter:
+the usual cap
+
+Semi-liquid, and gated
+
+The stress sits in the semi-liquid funds: non-traded lending funds and property trusts sold through
+private banks and brokers, which offer to buy back up to about 5% of their shares each quarter. In 2026
+every large one was asked for more. The tender filings show how much more. Blue Owl Credit Income
+Corp (OCIC), a $44.5 billion fund, was asked for 21.9% of its shares in the first quarter, 18.8% in the
+second and 16.8% in the third, when it bought back 29.8% of what was tendered, about $0.9 billion of
+$3.1 billion. Its technology lending fund (OTIC) was asked for 40.4%, 38.1% and 39%, and paid
+12.8% in the third quarter. Apollo Debt Solutions bought a third of the shares tendered, HPS Corporate
+Lending 44% and Ares Strategic Income 38%. The queues are shortening at the large diversified funds
+and not at all at the specialist ones. Blackstone’s BCRED is the best placed: requests for the fourth
+quarter fell for a second time, to about $3.7 billion, and it will pay $2.0 billion, about 55%, funded by
+$3.2 billion of loan repayments and $650 million of new money.
+Exhibit 4. How much of what was asked for was paid: shares bought back as a share of shares tendered, third quarter
+of 2026 (%)
+12.8%
+
+Blue Owl Technology Income (OTIC)
+
+29.8%
+
+Blue Owl Credit Income (OCIC)
+
+33.9%
+
+Apollo Debt Solutions (ADS)
+
+38.2%
+
+Ares Strategic Income (ASIF)
+
+43.7%
+
+HPS Corporate Lending (HLEND)
+
+55.0%
+
+Blackstone BCRED, Q4 estimate
+0.0%
+
+10.0%
+
+20.0%
+
+30.0%
+
+40.0%
+
+50.0%
+
+60.0%
+
+Sources: Schedule TO-I/A final amendments filed with the SEC (Blue Owl Credit Income and Blue Owl Technology Income, 26 October;
+Apollo Debt Solutions, 5 November; Ares Strategic Income, 17 November; HPS Corporate Lending, 2 November); BCRED letter to
+shareholders of 4 December 2026 for its fourth-quarter estimate. ADS and HLEND ratios are Andra Markets arithmetic from shares
+accepted and tendered.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ALTERNATIVE MANAGERS IN 2026
+
+3 OF 6
+
+OCIC: 21.9%
+→ 18.8%
+→ 16.8%
+
+OTIC: $137m
+paid of
+≈ $1.07bn asked
+
+Exhibit B. The tender rounds of 2026 at the largest non-traded credit funds
+
+Fund
+
+Round Asked (share of fund)
+
+Blue Owl Credit Income (OCIC)
+
+Q1-Q3
+
+Accepted
+
+Paid
+
+21.9%, 18.8%, 16.8% 29.8% of tenders (Q3) ≈ $0.93bn (Q3)
+
+Blue Owl Technology Income (OTIC) Q1-Q3
+
+40.4%, 38.1%, 39% 12.8% of tenders (Q3)
+
+≈ $137m (Q3)
+
+Apollo Debt Solutions (ADS)
+
+Q3
+
+86.7m shares, ≈ 14.8%
+
+5% of shares
+
+$698m
+
+HPS Corporate Lending (HLEND)
+
+Q3
+
+56.4m shares, ≈ 11.4%
+
+5% of shares
+
+≈ $0.60bn
+
+Ares Strategic Income (ASIF)
+
+Q3
+
+$1.35bn
+
+38.2% of tenders
+
+≈ $0.52bn
+
+Blackstone BCRED
+
+Q4
+
+≈ $3.7bn, about 9%
+
+≈ 55% of requests
+
+$2.0bn
+
+Sources: Schedule TO-I/A filings and the BCRED letter, as Exhibit 4. Dollar amounts for OCIC, OTIC, HLEND and ASIF, and the ADS
+and HLEND shares of the fund, are Andra Markets arithmetic from share counts and the net asset values stated in the filings; BCRED’s
+fourth-quarter figures are estimates and final amounts are due in February.
+
+Exhibit 5. Requests to sell at Blue Owl’s two largest non-traded funds, by tender round of 2026 (% of shares
+outstanding)
+Blue Owl Credit Income (OCIC)
+40.4%
+
+40.0%
+
+OTIC: no
+improvement
+in three rounds
+
+Blue Owl Technology Income (OTIC)
+39.0%
+
+38.1%
+
+30.0%
+21.9%
+18.8%
+
+20.0%
+
+16.8%
+
+10.0%
+0.0%
+
+Q1 2026 (31 Mar)
+
+Q2 2026 (30 Jun)
+
+Q3 2026 (30 Sep)
+
+Sources: Blue Owl Credit Income Corp and Blue Owl Technology Income Corp, Schedule TO-I/A final amendments of 27 April, 24 July
+and 26 October 2026. OTIC’s first-round figure is adjusted for a $533 million tender paid in January. Each fund offers to buy back about
+5% of its shares a quarter.
+
+3.0 Private Credit’s Growth and Its Stress
+APO origination
+$114bn, a record
+
+Private credit is still growing at the top and slowing underneath. Apollo originated a record
+$114 billion in the quarter and $356 billion over twelve months, mostly investment-grade lending to
+large companies and infrastructure, and Ares deployed $34.8 billion. The direct lending to mid-sized
+companies that the wealth funds hold is another matter. Blue Owl originated $5.2 billion of direct loans
+in the quarter but its net deployment was −$0.3 billion, as repayments and redemptions outran new
+lending, and Blackstone’s private credit funds returned 1.8% in the quarter and 3.9% over twelve
+months, net. Defaults are rising mostly through amendments: Fitch’s private credit default rate was
+6.2% in October after a record 6.3% in September, and almost half of the events were deferrals or
+interest paid in kind (Andra Markets 2026-180 and 2026-223). The new money goes into the safest
+loans; the redemptions come out of the riskiest.
+
+3.5 The Insurance Balance Sheets
+Athene spread
+1.57% → 1.46%
+
+GA: $223bn,
+$170bn credit
+
+Record origination, slower books
+
+Spread is flat, fees are not
+
+The other half of the model is insurance. Apollo owns Athene and KKR owns Global Atlantic;
+Blackstone, Ares and Brookfield manage assets for insurers. Annuity buyers supply long-term money
+that the managers invest in private credit, and the spread between what the assets earn and what the
+policies cost is the profit. That spread is being squeezed. Athene’s average net invested assets grew
+13.4% to $318 billion, but its net investment spread, excluding one-off items, fell to 1.46% from
+1.57% a year earlier, because its cost of funds rose 17 basis points to 3.97% while its net investment
+earned rate rose only 6. Apollo’s spread-related earnings fell 3.1% to $844 million as fee earnings rose
+23%. At KKR, insurance operating earnings fell to $230 million from $305 million, or to $257 million
+from $264 million without the actuarial reviews of both years. Higher rates help a floating-rate lender
+and hurt an annuity writer that has to pay up for new money; only about 21% of Athene’s assets float.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Fitch private
+credit defaults
+6.2% (Oct)
+
+THE ALTERNATIVE MANAGERS IN 2026
+
+4 OF 6
+
+cost of funds
+3.97%, +17bp
+
+Exhibit 6. Fees and insurance at Apollo and KKR: third quarter of 2025 against third quarter of 2026 (US$ m)
+Q3 2025
+
+Q3 2026
+
+1,400
+
+fees +23% and
++27%; insurance
+−3% and −24%
+
+1,316
+
+1,200
+
+1,033
+
+1,000
+
+871
+
+802
+
+800
+
+844
+
+652
+
+600
+400
+
+305
+
+230
+
+200
+0
+
+Apollo fee-related
+
+Apollo spread-related
+
+KKR fee-related
+
+KKR insurance
+
+Sources: Apollo third-quarter 2026 earnings presentation (fee-related and spread-related earnings, as reported); KKR third-quarter 2026
+earnings release (fee-related and insurance operating earnings, as reported, including the actuarial reviews of both years).
+
+The insurance books are also where private credit risk would show first if the cycle turned. Apollo says
+98% of Athene’s fixed-income portfolio is investment grade and its credit losses have averaged 11
+basis points a year over five years, against 12 for the industry; Global Atlantic’s $223 billion includes
+$170 billion of credit. Those numbers describe a benign cycle, and the market is pricing the next one.
+What the insurers buy is what keeps Blackstone’s credit inflows growing, so the question for 2027 is
+whether annuity sales hold up as the Fed raises the rates that banks and Treasury funds can offer
+savers.
+
+4.0 What the Shares Assume
+P/FRE: BX 21x
+KKR 18x, BAM
+24x
+
+Cheaper than in 2025, and for a reason
+
+On trailing twelve-month fee-related earnings a share, Blackstone trades at about 21 times, KKR at 18
+and Brookfield at 24; Blackstone is at 19 times its distributable earnings. On annualised third-quarter
+numbers Apollo is at about 13 times adjusted net income, Ares at 25 times after-tax realised income
+and Blue Owl at 8 times fee-related earnings, with a dividend yield of 10.7% if the $0.23 quarterly
+payout holds. Those are Andra Markets arithmetic and not the companies’ multiples. The spread
+between Blue Owl and Brookfield is the market’s view of the wealth channel. Insiders are betting on a
+recovery: Apollo’s new performance stock units, announced on 9 December with $1.38 billion of 2026
+expense, pay out only if the shares average $220 within five years, more than double Monday’s
+$106.49, and KKR made its buyback top itself up by $500 million whenever it runs low. Managers that
+buy their own stock at these prices are saying the fees are worth more than the market thinks.
+Exhibit D. The managers’ multiples on 14 December 2026 (Andra Markets arithmetic)
+
+Per
+Basis
+share
+
+Price Multiple
+
+Dividend
+yield
+
+Manager
+
+Earnings measure
+
+Blackstone (BX)
+
+fee-related earnings
+
+$5.20 last 12
+months
+
+$110.78
+
+21.3x
+
+4.0%
+
+KKR
+
+fee-related earnings
+
+$4.96 last 12
+months
+
+$87.19
+
+17.6x
+
+0.9%
+
+Brookfield AM
+(BAM)
+
+fee-related earnings
+
+$2.05 last 12
+months
+
+$49.52
+
+24.2x
+
+4.1%
+
+Apollo (APO)
+
+adjusted net income
+
+$8.28 Q3 × 4
+
+$106.49
+
+12.9x
+
+2.1%
+
+Ares (ARES)
+
+after-tax realised
+income
+
+$5.04 Q3 × 4
+
+$124.64
+
+24.7x
+
+4.3%
+
+Blue Owl (OWL)
+
+fee-related earnings
+
+$1.08 Q3 × 4
+
+$8.62
+
+8.0x
+
+10.7%
+
+Sources: per-share earnings and quarterly dividends from the companies’ third-quarter 2026 releases; Yahoo Finance closes of 14
+December 2026. Dividend yields annualise the latest quarterly dividend; Blackstone’s dividend varies with its distributable earnings.
+Measures differ between firms and the multiples are not strictly comparable.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+98% of Athene’s
+bonds investment
+grade
+
+THE ALTERNATIVE MANAGERS IN 2026
+
+5 OF 6
+
+APO hurdle
+$220: +107%
+
+Exhibit C. What to watch, December 2026 to February 2027
+
+Date
+
+Event
+
+Why it matters
+
+Late Dec
+
+Final Q4 tender results at OCIC, OTIC, ADS, ASIF,
+HLEND
+
+are the queues still shortening?
+
+31 Dec
+
+BCRED repurchases at year-end NAV
+
+the $2.0bn is finalised in February
+
+Mid-Jan
+
+Fitch private credit default rate, December
+
+6.2% in October; PIK and deferrals
+
+27-28 Jan
+
+FOMC
+
+a third hike widens Athene’s cost of funds
+again
+
+Late JanFeb
+
+Q4 results: BX, APO, KKR, ARES, OWL, BAM
+
+wealth inflows and redemptions by fund
+
+Feb-Mar
+
+Q1 2027 tender offers
+
+the first round of the new year
+
+Sources: Federal Reserve 2027 meeting calendar; BCRED letter of 4 December 2026; usual reporting and tender timetables. Dates other
+than the FOMC are indicative.
+
+5.0 Our Reading
+prefer BAM,
+KKR
+
+Own the fees, not the queue
+
+The alternative managers enter 2027 with growing fees and shrinking multiples, which is the right way
+round for a long-term buyer. We prefer the managers whose growth comes from institutions and
+infrastructure, Brookfield and KKR, over those most tied to non-traded private credit, and we would
+wait for the first-quarter tender round before buying Blue Owl, however cheap it looks. The risk to that
+view is that the strain moves from the wealth funds to the insurance balance sheets: a narrower annuity
+spread is a warning, not yet a loss.
+Two things would make us more constructive on the wealth-fund names. The first is a tender round in
+which a large fund pays everything it is asked for, which BCRED is now close to and OCIC and OTIC
+are far from. The second is fee earnings that keep growing through it, which they have so far: Blue
+Owl’s rose 14% in the quarter even as its shares fell. A manager trading at eight times its fees with a
+10.7% yield is pricing a shrinking business; the filings do not yet show one. What would make us more
+cautious on all six is a fall in institutional and insurance inflows in the fourth-quarter results, because
+that is where the growth of 2026 came from.
+
+reading: the businesses grew in 2026 and the shares fell because of one
+channel. own the fees raised from institutions and insurers; wait for
+the Q1 tenders before buying the wealth-fund names
+Methodology and Source Notes
+Method. Company figures are from the third-quarter 2026 earnings releases and presentations of Blackstone, KKR, Apollo, Ares,
+Blue Owl and Brookfield Asset Management, Ares’s Form 10-Q, and Apollo’s and KKR’s Forms 8-K of 9 December, all on SEC
+EDGAR. Tender results are from the funds’ final Schedule TO-I/A amendments and the BCRED shareholder letter of 4 December
+2026 (Schedule TO-I/A, exhibit (a)(1)(vii)). Share prices are Yahoo Finance daily closes to 14 December 2026, prices only. Multiples,
+dollar values of tenders and percentages derived from share counts are Andra Markets arithmetic on rounded published figures; inflow
+definitions differ between firms. Not checked against a primary source: Fitch’s private credit default rates and their composition (press
+summaries, via Andra Markets 2026-180 and 2026-223); the Fed’s target range after 9 December (Andra Markets 2026-154). Data as
+of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. Blackstone; KKR; Apollo Global Management; Ares Management; Blue Owl Capital; Brookfield Asset
+Management; Blackstone Private Credit Fund; Blue Owl Credit Income Corp; Blue Owl Technology Income Corp; Apollo Debt
+Solutions BDC; Ares Strategic Income Fund; HPS Corporate Lending Fund (all SEC EDGAR); Yahoo Finance; Fitch Ratings; Andra
+Markets 2026-154, 2026-180 and 2026-223.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ALTERNATIVE MANAGERS IN 2026
+
+6 OF 6
+
+the risk: a
+second queue in
+the insurers
+what would
+change our view

@@ -60,7 +60,7 @@ tools, an economic calendar, a daily close note, a research library, interview p
 - `assets/earth.js`, `assets/earth-geo.js`, `assets/earth-day.jpg`, `assets/earth-night.jpg`, `assets/earth-relief.jpg`: the Earth on the World markets page. A WebGL sphere textured with NASA's Blue Marble and Black Marble imagery (public domain; greyscale, 2048 by 1024) and a relief map, lit where it is day; the 50 markets' countries (Natural Earth outlines, public domain) are painted over it, coloured for their last session. A click on a country adds it to the comparison. Its data (`world_globe` in `tools/build_site.py`) comes from `tools/world_data.py`, which keeps each index's last move (`d1`) and a year of weekly returns (`wk`) beside the radar's figures. With no WebGL the section stays hidden.
 - `assets/globe.js`: the globe on the Companies index: every company as a point on a turning sphere, joined to the companies it moves with; a click opens the company's page. Its ties are measured at build time (`globe_data` in `tools/build_site.py`) from the Lab's closes, weekly over 104 weeks.
 - `assets/banks-map.js`: the map at the top of Central banks. It reads the page's table of every central bank the BIS follows (38) and draws each as a knot of light on the rim, tied to its region's knot in the middle, with its economy, policy rate and last move beside it; a bank that moved lately is brighter. Pointing at one shows its rises and cuts since 2015; a press goes to its row. `tools/centralbanks_data.py` reads the BIS series for every area.
-- `assets/library-map.js`: the map at the top of the Research Library. It reads the page's own list of reports and draws each as a star tied by fine strands to the topics it is about, round six topic stars. Pointing at a report shows its title and date; a press opens its PDF; a press on a topic filters the list. On a narrow screen two fingers enlarge it. The list below stays the way to search.
+- `assets/universe.js`: the Research Library (`research/`): a spiral galaxy made of coloured points of light whose brighter stars are the documents the site holds (the library's reports, the filings read by the Filing Analyzer and the close notes), in no sections; the points' places and colours are read from ESO's photograph of NGC 1232 (`assets/galaxy-ngc1232.webp`), which is never drawn. WebGL, no library. It reads `the data block in the page (`#uni-data`)`, which the build writes (`universe_docs` in `tools/build_site.py`); the page keeps a plain list of every document for readers without the picture. It also holds Your mind (hidden: a paid feature to come): a member saves documents and writes linked notes, kept in their account by the tables of `docs/mind.sql` (`mind_members`, `mind_items`, `mind_links`, row-level security; **not applied yet**); the page asks `mind_access()` and shows nothing of it unless the answer is yes.
 - `data/division_quiz.json`, `tools/page_division_test.py`, `assets/division-test.js`, `assets/division-test.css`: the Division test (`division-test/`), for signed-in readers; the result is saved in the account's Supabase Auth user data (`division_test`) and read back by `assets/account.js`.
 - `tools/page_cv_builder.py`, `assets/cv-builder.js`, `assets/cv-builder.css`: the CV builder (`cv-builder/`), built from the sample CVs in `data/path_to_wall_street.json` (cv.templates); what the reader writes stays in localStorage (`andra-cv`) and the PDF is the browser's print.
 - `assets/tools-map.js`: the Tools map (`tools-map/`), which replaced the six section pages (their addresses redirect to it). It lays the page's nested list of sections and tools out over a canvas: six section knots in a ring joined by ropes of fine strands, each section's tools hanging off it, light travelling along all of them. Sections can be dragged with a mouse or pen and their places are kept in the browser (`andra-tool-map`); on a narrow screen two fingers enlarge the map and one moves it; without the script the list stays a list. No page uses it now: the Markets, Research and Careers maps, which it also drew from their own lists, became fronts on 10 Dec 2026. An address that names a filter (`firms/#boutiques`) arrives with that filter chosen (`assets/site.js`).
@@ -495,6 +495,15 @@ GitHub Pages address. Optional: bind a KV namespace `STALE`
 good answer, marked with its date. To change a key, update the repository
 secret and run **Deploy profile API** again. Tests: `cd worker && npm test`.
 
+## Connect your AI
+
+Readers connect their own AI to Andra Markets through its MCP server (Model Context Protocol), an edge
+function of the site's Supabase project at `<SUPABASE_URL>/functions/v1/mcp`, kept in this
+repository (`supabase/functions/mcp/`; below, MCP server). It is read only and needs no account. The
+Research Library shows the address under "Connect your AI" with a Copy button (`MCP_URL` in
+`tools/build_site.py`; a repository variable `MCP_URL` overrides it). It reads every document of the
+galaxy: the reports' full text, the filings' brief, findings and pages, and the close notes.
+
 ## Liquidation cascades
 
 Crypto, Liquidations (`crypto/liquidations/`) follows Binance's futures liquidations live in the
@@ -514,9 +523,11 @@ dollars with OKX's public list of instruments.
 - **Address:** the site calls `https://andra-cascades.<your workers.dev subdomain>.workers.dev`, set as
   `CASCADES_API` in `tools/build_site.py`; a repository variable `CASCADES_API` overrides it.
 - **Check it:** `<address>/status` says whether it is connected and when it last heard from OKX;
-  `<address>/cascades` lists what it has recorded. The page shows nothing of it until the first
+  `<address>/cascades` lists what it has recorded; `<address>/totals` gives the dollars closed by coin,
+  longs and shorts, over the last 1, 4, 12 and 24 hours (the page's heat map, "By coin, on OKX"; kept in
+  five-minute buckets for a day, so it starts from nothing when first deployed). The page shows nothing of it until the first
   cascade is recorded, and says nothing if the Worker cannot be reached.
-- **Tests:** `cd worker-cascades && npm test` (detection and routes).
+- **Tests:** `cd worker-cascades && npm test` (detection, the sums by coin and routes).
 
 ## Accounts
 
@@ -656,6 +667,63 @@ account deletes its messages and reactions.
    default): without it anyone could open an account with somebody else's
    address. The page asks for 8 characters or more; set the same minimum
    there (**Minimum password length**), where the default is 6.
+
+## MCP server
+
+`supabase/functions/mcp/`: a Model Context Protocol server, so a reader can add Andra Markets to an
+assistant (Claude, ChatGPT, Cursor and others) and ask about what the site publishes. Read-only, no
+sign-in, Streamable HTTP, stateless. Its address once deployed:
+
+    https://dykflnzntjqfrkiickfl.supabase.co/functions/v1/mcp
+
+- **What it reads.** It keeps no data. Each answer is read, and kept in memory for ten minutes, from
+  two places that are already public: the repository's `data/` on `main` (close notes, the research
+  index and each report's text in `data/reports/text/`, the filings the Filing Analyzer has read in
+  `data/filings/`, Interview Prep, Break into Wall Street, the technical topics, the recruiting calendar) and
+  the live site (the header's search index, the calendar's rows, the JSON that Fed & Rates, Central
+  banks, Recession watch, the dashboards, the company pages, World markets and FX carry in their pages, and each Hedge Fund Data screen's `data.js`). So
+  it follows the site with no deploy of its own, **and it breaks if those change shape**: a change to
+  the calendar's row markup (`cw__row`, `cw__time`, `cw__title`, `cw__sub`, `cw__fig`), to the ids
+  `fr-data`, `cb-data`, `rw-data`, `co-data`, `dd-data`, `wm-data`, `fx-data`, `btc-data`, `dv-data`, `sd-data`, `nw-data`, to `window.ANDRA_SEARCH` or to a `data.js` needs the matching
+  change in `server.js`.
+- **Yahoo Finance's figures are handed on too** (owner, 13 Dec 2026), as the pages carry them, end
+  of day and with their dates: the company pages (`co-data`), the nine dashboards (`dd-data`), World
+  markets (`wm-data`), the FX table (`fx-data`) and the calendar's earnings estimates, results and
+  first-session moves. Crypto is handed on as well (`get_crypto`): the coin pages (`btc-data`), the
+  market and moves of `crypto/prices/`, derivatives (`dv-data`), stablecoins (`sd-data`) and the
+  network (`nw-data`), from CoinGecko, Coin Metrics and Deribit. Yahoo's terms do not grant redistribution; this was put to the owner, who asked for the
+  figures all the same. Not here: live quotes, news and analysts (the profile API's Finnhub and FMP keys and free quota are
+  for the site's own pages) and TradingView's widgets, which give the site no data to pass on. A
+  close note is handed out only when the site lists it, so a draft in `data/notes/` never is.
+- **It reads every document of the Research Library** (owner, 16 Dec 2026: "quiero q la mcp lea todo").
+  An assistant cannot open a PDF, so `tools/report_text.py` writes each report's text to
+  `data/reports/text/<slug>.txt` (pdftotext, else pypdf) whenever a report is published
+  (`tools/publish_inbox.py`, `tools/import_report.py`), and `get_research_report` hands it out 40,000
+  characters at a time. `list_filings` and `get_filing` read the Filing Analyzer's work: the brief, every
+  finding with its phrase, section and page and, with `pages`, the filing's own text. Only reports and
+  filings their index lists are read: a slug or ticker is never used as a path by itself.
+- **Its twenty-two tools**: `search_site`, `list_close_notes`, `get_close_note`, `list_research`,
+  `get_research_report`, `list_filings`, `get_filing`,
+  `get_calendar`, `get_company`, `get_dashboard`, `get_world_markets`, `get_fx`, `get_crypto`, `get_fed_rates`,
+  `get_central_banks`, `get_recession_watch`,
+  `get_weekly_markets_brief`, `search_interview_questions`, `get_technical_topic`,
+  `get_careers_guide`, `get_recruiting_calendar` and `get_hedge_fund_data` (twelve data sets). An
+  answer is capped at 60,000 characters; a longer one asks the assistant to narrow its question.
+- **Files.** `server.js` is the whole server, plain JavaScript on web APIs, so it also runs in Node;
+  `index.ts` hands Deno's requests to it. Tests: `node --test supabase/functions/mcp/test/*.test.js`
+  (a pretend site and repository, no network).
+- **Deploying.** Like the other Edge Functions, by hand, with JWT verification off (the server is
+  public): `supabase functions deploy mcp --no-verify-jwt`.
+- **Use limit** (owner, 16 Dec 2026: "ponle un límite de uso a la mcp, pero que sea mas menos alto").
+  Each POST is counted in the database (`docs/mcp.sql`: table `mcp_hits`, function `mcp_hit`, called by
+  `limit.js` with the service key every Edge Function is given): 300 calls a minute and 10,000 a day for
+  one address, and 60,000 a day for everyone together. Over a limit the server answers 429 for that
+  minute or day. The limits are high because an assistant's own servers call for all its users from a
+  few addresses. The address is never stored, only a salted hash, and rows older than two days are
+  deleted. If the count cannot be made the call goes on. To change the limits, change the defaults in
+  `docs/mcp.sql` and run it again; nothing needs deploying.
+- **Connecting.** In Claude: Settings, Connectors, Add custom connector, paste the address. In
+  Claude Code: `claude mcp add --transport http andra <address>`. No key and no account.
 
 ## FRED API key
 

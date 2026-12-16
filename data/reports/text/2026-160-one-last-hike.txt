@@ -1,0 +1,609 @@
+Andra Markets · Global Markets Research
+Rates · Euro Area
+
+Thematic Research
+Report No. 2026-160 · Friday, 11 December 2026
+
+Preview · ECB Governing Council, 17 December
+
+One Last Hike? The ECB Goes
+to 2.75% as Inflation Turns and
+France Calms
+The European Central Bank meets on Thursday 17 December for the last time this year
+and, almost certainly, raises its deposit rate a third time, to 2.75%. All 73 economists
+polled by Reuters expect it. The harder questions are what comes after: inflation fell to
+3.7% in November, France’s spread has narrowed by a third and the euro is near its 2026
+low. It is one of Christine Lagarde’s last meetings before Pablo Hernández de Cos takes
+over.
+Global Markets Research · European Economics Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The question for 17 December is not whether the ECB hikes but how it frames
+38 see
+March too
+
+the next step. A Reuters poll published on 9 December found all 73 economists expect a 25 basis point
+rise in the deposit rate from 2.50% to 2.75%; 38 see one more in the first quarter, 34 think December
+ends the cycle. The case for stopping has grown: Eurostat’s flash estimate put November inflation at
+3.7%, down from 4.0%, with core at 2.4% and prices down 0.6% on the month. The case for going on
+sits in the projections, which in September already had inflation above target until 2028. Bond markets
+have eased: the French spread over Bunds was 125 basis points on 9 December, from 176 at the
+October peak (Andra Markets 2026-142). We expect a hike with no promise attached, and a press
+conference that leaves March open for the next president.
+ECB deposit rate
+
+Euro HICP, Nov flash
+
+OAT-Bund spread
+
+EUR/USD, 10 Dec
+
+2.50%
+
+3.7%
+
+125 bp
+
+1.0892
+
+2.75% expected 17 Dec
+
+4.0% in Oct; core 2.4%
+
+9 Dec; 176 bp on 23 Oct
+
+2026 low 1.0813 on 4 Dec
+
+73 of 73
+say hike
+
+inflation
+4.0% → 3.7%
+
+Exhibit 1. Euro-area inflation and the ECB deposit rate since January 2024 (%)
+
+real rate
+still negative
+
+HICP, Y/Y (L1) 3.7
+
+DEPOSIT RATE (L1) 2.5
+
+2024-25: eight cuts
+
+March 2026: Iran war
+
+5.0
+4.5
+
+hikes in June
+and September
+
+4.0
+3.7
+
+3.5
+3.0
+
+2.5
+2.5
+
+2.0
+1.5
+1.0
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+Eurostat, ECB via FRED, monthly, JAN2024-NOV2026
+
+Andra Markets
+
+Sources: Eurostat HICP all items via FRED (CP0000EZ19M086NEST), annual rate computed by Andra Markets to October 2026,
+November 2026 flash estimate from Eurostat (1 December); ECB deposit facility rate via FRED (ECBDFR), month end.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ONE LAST HIKE?
+
+1 OF 5
+
+1.0 The Decision
+
+Moulin:
+‘probably
+necessary’
+
+Priced, polled and pre-announced
+
+Few ECB decisions have been so openly signalled. The Governing Council raised its deposit rate from
+2.0% to 2.25% in June, its first increase since 2023, and to 2.50% in September, then held on 29
+October while Lagarde said the Council had debated a move (Andra Markets 2026-76). Since then the
+governors have prepared the ground: Bank of France governor Emmanuel Moulin told Bloomberg on 6
+December that a December hike was ‘probably necessary’, and Bundesbank president Joachim Nagel
+said in November that one was ‘very likely’ to be needed. The Reuters poll of 9 December was
+unanimous: 73 of 73 economists expect a quarter-point rise, which would take the main refinancing
+rate to 2.90% and the marginal lending rate to 3.15%. A hike would be the third of the year. The only
+live question for Thursday is the guidance.
+On that, economists are split almost evenly. In the same poll, 38 of the 73 expect a further increase in
+the first quarter of 2027, most likely in March, to 3.00%; 34 expect December to end the cycle. A hike
+that ends a cycle and a hike that continues one look identical on the day; they differ in the projections,
+in the words ‘meeting by meeting’ and in whether Lagarde describes risks to inflation as balanced or
+still on the upside.
+
+third hike
+of 2026
+
+34 of 73:
+the last one
+
+Exhibit 2. What economists expect: Reuters poll of 73, 9 December 2026 (number of economists)
+
+split on
+2027
+
+80
+
+38 vs 34: a coin toss
+
+73
+
+60
+38
+
+40
+
+34
+
+20
+
+0
+
+Hike to 2.75% on 17 Dec
+
+Another hike in Q1 2027
+
+December is the last
+
+Source: Reuters poll published 9 December 2026 (via AOL and WHBL). One respondent fell in neither of the two groups for 2027.
+
+1.5 Inflation Has Turned
+energy
+21.0 → 18.1
+
+Energy is still doing the work
+
+The case for stopping arrived on 1 December. Eurostat’s flash estimate put annual inflation at 3.7% in
+November, down from 4.0% in October, the first fall since June. Energy inflation eased to 18.1% from
+21.0% as fuel prices fell, services to 3.1% from 3.3% and core inflation, which excludes energy, food,
+alcohol and tobacco, to 2.4% from 2.6%; prices fell 0.6% on the month. The spread across countries
+remains wide, from 6.1% in Lithuania and 5.6% in Italy to much lower rates elsewhere. Most of the
+gap between headline and core is energy, and energy is the part a central bank can least influence. The
+ECB’s own argument in October was that it saw no second-round effects beyond its projections; a
+falling core rate supports it.
+
+core 2.4%
+
+Exhibit 3. Euro-area inflation by component, October and November 2026 (% year on year)
+October
+
+November (flash)
+
+21.0%
+
+20.0%
+
+every
+component
+lower
+
+18.1%
+
+energy still far above the rest
+
+15.0%
+10.0%
+5.0%
+0.0%
+
+3.3%
+
+Energy
+
+3.1%
+
+Services
+
+4.0%
+
+2.6%
+
+2.4%
+
+Core
+
+3.7%
+
+Headline
+
+Source: Eurostat flash estimate, 1 December 2026 (November); Eurostat final data for October as cited in Andra Markets 2026-142.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ONE LAST HIKE?
+
+2 OF 5
+
+Exhibit A. The September staff projections the ECB will update on Thursday
+
+Measure
+
+2026
+
+2027
+
+2028
+
+Reuters poll, 2027
+
+Headline inflation (HICP)
+
+3.0%
+
+2.5%
+
+2.1%
+
+2.9%
+
+Core inflation
+
+2.5%
+
+2.6%
+
+2.3%
+
+Real GDP growth
+
+0.9%
+
+1.4%
+
+1.5%
+
+Deposit rate (latest)
+
+2.50%
+
+2.75% to 3.00%
+
+Sources: ECB staff macroeconomic projections, September 2026; Reuters poll, 9 December 2026 (median for 2027 inflation). The
+December projections, prepared by Eurosystem staff, extend to 2029 for the first time (Admiral Markets).
+
+2.0 The Projections Are the Decision
+
+2027:
+2.5% → ?
+
+What 2027 and 2028 must show
+
+In September, staff projected inflation at 3.0% this year, 2.5% in 2027 and 2.1% in 2028, with core at
+2.5%, 2.6% and 2.3%; 2027 and 2028 were revised up from June because of energy. Economists now
+expect more: the Reuters median for 2027 is 2.9%, its third upward revision in as many monthly polls.
+If staff move 2027 close to 3% and keep 2028 above 2%, the Council has a reason to hike again in
+March; if 2028 lands at or below target, December reads as the last step. The new projections run to
+2029 for the first time, which gives the ECB a cleaner way to show that the energy shock fades, and
+gives the hawks a horizon on which to argue that it does not. Growth projections matter too: staff
+expected 0.9% in 2026 and 1.4% in 2027, and Eurostat has since confirmed third-quarter growth of
+0.4% on the quarter and 1.3% on the year.
+That growth is uneven. France contracted 0.1% in the third quarter while Spain grew 0.6% (Andra
+Markets 2026-142), and Eurostat’s estimate of 7 December showed euro-area employment flat on the
+quarter, at 176.6 million, after years of steady gains. An economy adding no jobs is a weak base for a
+long tightening cycle, and it is the doves’ best argument on Thursday.
+
+3.0 France Is Calmer, for Now
+176 → 125 bp
+
+poll 2.9%
+
+jobs flat
+in Q3
+
+Spreads have come in by a third
+
+The bond market that worried Frankfurt in October has relaxed. The gap between French and German
+ten-year yields narrowed to 125 basis points on 9 December, its tightest since late September, and the
+ten-year OAT yield fell below 4.5% for the first time since then, CNBC reported; at the 23 October
+peak the spread was 176 basis points, the widest since 2011 (Andra Markets 2026-142). Two things
+helped. On 27 November S&P kept France at A+ but moved its outlook to negative, sparing it a
+downgrade and leaving all three large agencies on a negative outlook rather than a cut. And in early
+December French bonds rallied as David Lisnard, the pro-business mayor of Cannes who promises €80
+billion of spending cuts in his first year, rose in presidential polls (Euronews, 3 December). Neither
+changes the arithmetic: S&P sees a deficit of 5.5% of GDP this year and 5.3% in 2027, and the
+Treasury plans record borrowing of about €340 billion next year.
+
+S&P: A+,
+negative
+
+Exhibit 4. Ten-year government bond spreads over Germany: France, Italy and Spain (monthly average, bp)
+France
+175
+
+Italy
+
+Spain
+
+Italy above France, as usual
+
+France the new periphery
+
+150
+
+147
+
+125
+
+126
+
+100
+75
+
+66
+
+50
+25
+0
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: OECD long-term interest rates via FRED (IRLTLT01FRM156N, IRLTLT01ITM156N, IRLTLT01ESM156N,
+IRLTLT01DEM156N), monthly averages, January 2024 to October 2026. Andra Markets arithmetic. Latest daily readings: France 125 bp
+(9 December, CNBC), Italy about 103 bp (11 December, ANSA).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ONE LAST HIKE?
+
+3 OF 5
+
+France above
+Italy since
+August
+
+TPI: the
+backstop
+
+For the ECB, calmer French spreads remove an awkward question from Thursday’s press conference:
+whether a hike is compatible with a widening sovereign spread in the second-largest economy. Italy’s
+spread opened at 103 basis points on 11 December with its ten-year yield at 4.15% (ANSA), inside
+France’s, an inversion of the old hierarchy that has held since August on OECD monthly data. The
+Transmission Protection Instrument remains the ECB’s answer to disorderly spreads, but France’s
+fiscal record would make its use contentious, which is why ratings and the 2027 budget matter more to
+the Council than the level of the spread itself.
+
+3.5 Spain: Cooler Prices, and the Next President
+IPC
+4.9% → 4.1%
+
+What December means at home
+
+Spain’s inflation, the highest of the large economies in October, fell further than the euro average in
+November. The INE’s flash estimate of 27 November put annual CPI at 4.1%, from 4.9%, on cheaper
+fuel, with core inflation down five tenths to 2.6% and the harmonised rate also at 4.1%. For households
+with variable-rate mortgages the December hike is already in the price: twelve-month Euribor was
+running near 3.30% in November, a point higher than in January (Andra Markets 2026-142). The
+bigger Spanish story is in Frankfurt. On 26 November euro-area leaders chose Pablo Hernández de
+Cos, governor of the Bank of Spain until 2024 and now general manager of the Bank for International
+Settlements, to succeed Lagarde when she leaves on 7 February 2027 (CNBC, France 24). He is the
+first Spaniard to be chosen for the post, and if the Council does hike again in March, it will do so under
+him.
+
+de Cos:
+from 7 Feb
+
+Exhibit B. The euro area and Spain going into the meeting
+
+Indicator
+
+Euro area
+
+Spain Source
+
+Inflation, November flash
+
+3.7%
+
+4.1% Eurostat; INE
+
+Inflation, October
+
+4.0%
+
+4.9% Eurostat; INE
+
+Core inflation, November flash
+
+2.4%
+
+2.6% Eurostat; INE (CPI)
+
+Real GDP, Q3, q/q
+
++0.4%
+
++0.6% Eurostat; INE
+
+Real GDP, Q3, y/y
+
++1.3%
+
++2.7% Eurostat; INE
+
+Ten-year spread over Bunds, Oct average
+
+66 bp OECD via FRED
+
+Sources as listed; Spain GDP via Andra Markets 2026-142. The Spanish core rate is the INE’s CPI measure excluding unprocessed food
+and energy.
+
+4.0 The Euro
+−9.4% from
+the Jan high
+
+A hike the market already owns
+
+A third hike will not rescue the euro on its own. EUR/USD closed at 1.0892 on 10 December, after a
+2026 low of 1.0813 on 4 December, and is 9.4% below its January high of 1.2018 (Yahoo Finance).
+The euro’s fall since September tracks the Federal Reserve as much as the ECB: the Fed raised its
+range to 4.00-4.25% on 9 December and its median official pencils in two more increases in 2027
+(Andra Markets 2026-154). After Thursday the gap between the Fed’s upper bound and the ECB
+deposit rate narrows from 175 to 150 basis points, which is not enough to turn the currency when the
+market expects the Fed to keep going. A weak euro also makes imported energy dearer, which is one
+more reason the ECB will not sound finished.
+
+gap to Fed:
+175 → 150 bp
+
+Exhibit 5. EUR/USD since January 2025
+EUR/USD (L1) 1.09
+1.20
+1.15
+1.10
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+1.0813:
+2026 low
+
+1.09
+
+high: 1.2018, 28 January 2026
+since the Fed’s first hike: −5.6%
+
+1.05
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 10 December 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ONE LAST HIKE?
+
+4 OF 5
+
+Exhibit C. What to watch on 17 December
+
+Item
+
+Last
+
+Expected or watched
+
+Why it matters
+
+Deposit rate
+
+2.50%
+
+2.75%
+
+unanimous in the Reuters poll
+
+Guidance
+
+meeting by meeting
+
+same, or a bias to tighten
+
+March is the next live date
+
+2028 inflation (staff)
+
+2.1% (Sep)
+
+at or above 2%?
+
+above target argues for March
+
+2029 inflation (staff)
+
+new
+
+near 2%
+
+first look at the horizon
+
+2026 growth (staff)
+
+0.9% (Sep)
+
+close to unchanged
+
+flat jobs, uneven countries
+
+Press conference
+
+Lagarde
+
+one of her last
+
+de Cos from 7 February
+
+Sources: ECB; Reuters poll, 9 December 2026; Admiral Markets preview; Andra Markets judgement in the third column.
+
+5.0 Our Reading
+no promise
+for March
+
+Hike, then listen
+
+We expect the ECB to raise its deposit rate to 2.75% and to avoid committing to anything beyond it.
+With inflation past its peak, core at 2.4%, employment flat and France calmer, the Council has every
+reason to keep its options open; with headline inflation still near twice the target and a weak euro, it
+has no reason to declare victory. The decisive number is the 2028 inflation projection: at or below 2%
+it lets the next president pause, above it makes March likely. For markets, the hike itself is priced; a
+projection that pushes inflation above target into 2028 would lift short-dated yields and give the euro
+modest support, while a clear signal that December is the last step would help French and Italian bonds
+most. For Spain, inflation falling faster than the euro average and a Spanish president arriving in
+February make 2027 the year the ECB’s choices are read most closely at home.
+
+reading: 2.75% on Thursday, no promise for March. the 2028
+projection decides whether this is the last hike
+Methodology and Source Notes
+Method. This is a preview written on 11 December 2026, before the decision of 17 December. Rates are from the ECB via FRED
+(ECBDFR, ECBMRRFR). Euro-area inflation is Eurostat’s HICP via FRED, with annual rates computed by Andra Markets and
+matching Eurostat’s published 3.8% (September) and 4.0% (October); November is Eurostat’s flash estimate of 1 December, which
+may be revised on 17 December. GDP and employment are Eurostat’s estimate of 7 December. Spreads in Exhibit 4 are OECD
+monthly averages via FRED, available to October 2026; daily levels come from CNBC (France, 9 December) and ANSA (Italy, 11
+December). EUR/USD is Yahoo Finance. Expectations come from the Reuters poll of 9 December (via AOL and WHBL), comments
+by Emmanuel Moulin (Bloomberg, 6 December) and Joachim Nagel (November, via investingLive), and Admiral Markets’ preview.
+S&P’s action is from Xinhua and other reports of 27-28 November; the succession from CNBC and France 24, 26 November; Spain’s
+CPI from the INE. Older figures are from Andra Markets 2026-76, 2026-142 and 2026-154. Data as of 11 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. ECB; Eurostat; INE; OECD and FRED; Yahoo Finance; Reuters; Bloomberg; CNBC; ANSA; Euronews; France
+24; Xinhua; S&P Global Ratings; Admiral Markets; investingLive; Andra Markets 2026-76, 2026-142 and 2026-154.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ONE LAST HIKE?
+
+5 OF 5
+
+watch 2028

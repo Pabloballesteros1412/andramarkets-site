@@ -1,0 +1,781 @@
+Andra Markets · Global Markets Research
+US Equities · Meta Platforms
+
+Thematic Research
+Report No. 2026-228 · Tuesday, 15 December 2026
+
+Company Research · Q3 results, the capex range, the financing and the share
+
+Meta in 2026: Advertising Pays,
+Superintelligence Borrows
+Meta’s advertising grew 26% in the third quarter and its price per ad rose faster than in
+any of the previous five quarters, yet the shares are back where they started the year. The
+reason is the bill: capital spending now exceeds operating cash flow, and since October
+Meta has arranged about $63 billion of bonds, forward share sales and convertible
+preferred stock. This report reads the quarter, the spending, the financing and the
+valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Meta’s core business has rarely looked better and its cash flow has rarely looked
+FCF −$2.1bn
+from +$10.6bn
+
+worse. Revenue rose 26% to $64.6 billion in the third quarter, with ad prices up 14% and impressions
+10%, and the company guides to $73 to $76 billion for the fourth. But it spent $33.9 billion on property
+and equipment against $32.8 billion of operating cash, and free cash flow by its own definition was
+−$2.1 billion, against +$10.6 billion a year earlier. Since then Meta has sold $15 billion and €9 billion
+of notes, agreed to sell $25 billion of shares forward and issued $12.5 billion of mandatory convertible
+preferred stock. The shares closed on 14 December at $659.14, 0.1% below the end of 2025 and 15.2%
+below their September record. Investors are paying for the advertising and discounting the
+superintelligence, and until 2027 spending has a number they will keep doing so.
+Meta, 2026 to 14 Dec
+
+Q3 advertising revenue
+
+Q3 free cash flow
+
+2026 capex range
+
+−0.1%
+
++26%
+
+−$2.1bn
+
+$135-145bn
+
+$659.14; S&P 500 +2.0%;
+−15.2% from 24 Sep high
+
+$63.1bn; impressions
++10%, price per ad +14%
+
+OCF $32.8bn; capex incl.
+leases $34.9bn
+
+narrowed from $130145bn; no 2027 figure
+
+ads +26%
+price per ad +14%
+
+≈ $63bn raised
+Oct-Nov
+
+Exhibit 1. Meta and the S&P 500 in 2026 (31 December 2025 = 100), with Meta’s daily change below (%)
+META (R1) 100
+
+record $777.59
+24 September
+
+S&P 500 (R1) 102
+
+three results days in 2026, three falls
+110
+102
+100
+100
+
+90
+
+results day
+22 Oct −7.0%
+
+80
+
+Meta, daily change (%)
+
+10
+
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 14 December 2026. Results were released after the close on 28 January, 29
+April, 29 July and 21 October. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+META IN 2026
+
+1 OF 6
+
+1.0 The Third Quarter: Strong Sales, a Charge
+revenue
+$64.6bn, +26%
+
+Advertising at full speed
+
+Meta reported on 21 October. Revenue was $64,601 million, 26% more than a year earlier and above
+both its own $61 to $64 billion range and the consensus of about $63.4 billion. Advertising brought in
+$63,061 million, also up 26%, because Meta showed 10% more ads and charged 14% more for each
+one; 3.64 billion people used one of its apps each day in September, 3% more than a year earlier. Over
+nine months revenue is up 29%, or 27% at constant currency. The weak line was profit. Operating
+income fell to $12,988 million from $20,535 million, a margin of 20% against 40%, because general
+and administrative costs include a $9.89 billion charge for the August settlement with US state
+attorneys general over teen mental health. Excluding it, operating income would have been $22.9
+billion and earnings per share $7.40 rather than $3.83.
+
+consensus
+≈ $63.4bn
+
+Exhibit 2. Meta revenue by quarter, 2025 and 2026 ($ billion)
+
+59.9
+
+60.0
+47.5
+
+60.8
+
+56.3
+
+Q4 guide
+$73-76bn
+
+64.6
+
+51.2
+
+42.3
+
+40.0
+
+20.0
+
+0.0
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Meta quarterly results and XBRL data via SEC EDGAR; the fourth quarter of 2025 is the full year less nine months. Andra
+Markets arithmetic.
+
+Exhibit A. Meta’s third quarter of 2026 against a year earlier
+
+Item
+
+Q3 2026
+
+Q3 2025
+
+Revenue
+
+$64,601m
+
+$51,242m
+
++26% above the $61-64bn guide
+
+Advertising
+
+$63,061m
+
+$50,082m
+
++26% impressions +10%, price +14%
+
+Reality Labs revenue
+
+$443m
+
+$470m
+
+−6% operating loss $4,129m
+
+Costs and expenses
+
+$51,613m
+
+$30,707m
+
++68% incl. $9.89bn legal charge
+
+Operating income
+
+$12,988m
+
+$20,535m
+
+−37% $22.9bn ex-charge
+
+$3.83
+
+$1.05
+
+$33,942m
+
+$18,829m
+
++80% $34.91bn incl. leases
+
+66,775
+
+≈ 78,500
+
+−15% after the May reduction
+
+Diluted EPS
+Purchases of property and equipment
+Headcount
+
+Change Comment
+
++265% 2025 had a one-off tax charge
+
+Source: Meta third-quarter 2026 results, 8-K exhibit 99.1 of 21 October 2026, via SEC EDGAR. Q3 2025 headcount derived from the
+reported 15% fall is approximate. Earnings change is Andra Markets arithmetic on reported EPS.
+
+1.5 Price, Not Volume
+growth 33%,
+28%, 26%
+
+Growth is slowing, ads are dearer
+
+Revenue growth has slowed in each quarter of 2026, from 33% in the first to 28% and then 26%, and
+the mix behind it has changed. A year ago Meta grew by showing more ads: impressions rose 18% in
+the fourth quarter of 2025 while the price per ad rose 6%. In the third quarter of 2026 impressions rose
+only 10% and the price 14%, the fastest in the six quarters shown below. Higher prices mean
+advertisers are paying more for each ad because, on Meta’s account, AI ranking makes them work
+better. That is the strongest evidence the AI spending earns a return, and it is earned in the core
+business, not in Muse. Daily users grew only 3%, so most of the growth now has to come from what
+each user is worth.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+META IN 2026
+
+2 OF 6
+
+price per ad
++14%
+
+Exhibit 3. Meta ad impressions and average price per ad: change on a year earlier, by quarter (%)
+Ad impressions
+
+Average price per ad
+
+20%
+14%
+
+15%
+
+14%
+12%
+
+10%
+
+9%
+
+10%
+
+14%
+
+12%
+
+11%
+
+price takes
+over from volume
+
+19%
+
+18%
+
+10%
+6%
+
+5%
+0%
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Meta quarterly results releases, second quarter 2025 to third quarter 2026, via SEC EDGAR.
+
+2.0 The Bill: Capex Passes Cash Flow
+capex/revenue
+53% in Q3
+
+See weekly 2026-207
+
+The quarter’s real news was in the cash flow statement. Meta bought $33.9 billion of property and
+equipment, 80% more than a year earlier and 53% of revenue, while operating cash flow rose only 9%
+to $32.8 billion. Free cash flow as Meta defines it, after $964 million of finance-lease principal, was
+negative $2.12 billion, against positive $10.6 billion a year earlier. As we wrote in our weekly of 25
+October (Andra Markets 2026-207), the shares lost 9.4% that week as Meta raised the bottom of its
+2026 range to $135 to $145 billion, including finance leases. Nine months of spending on that
+definition come to $85.8 billion, so the range implies $49 to $59 billion in the fourth quarter alone, up
+to 70% more than in the third. Meta gave no figure for 2027, only that it will ‘continue investing
+aggressively’, and depreciation, which follows the spending with a lag, rose 44% to $7.2 billion in the
+quarter.
+
+Q4 implied
+$49-59bn
+
+Exhibit 4. Operating cash flow and purchases of property and equipment by quarter ($ billion)
+Operating cash flow
+40.0
+
+36.2
+32.2
+
+30.0
+
+30.0
+
+the lines
+cross in Q3
+
+Purchases of property and equipment
+
+31.9
+
+32.8
+
+33.9
+
+30.1
+
+25.6
+
+24.0
+
+21.4
+
+20.0
+
+16.5
+
+18.8
+
+19.0
+
+12.9
+
+10.0
+
+0.0
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Meta quarterly results and XBRL cash flow data via SEC EDGAR; quarters derived from cumulative figures. Excludes financelease principal. Andra Markets arithmetic.
+
+expenses
+$175-179bn
+
+The operating budget is rising too. Meta now expects 2026 expenses of $175 to $179 billion, including
+the legal charge, which leaves $48 to $52 billion for the fourth quarter after $127.1 billion in nine
+months. Excluding the charge it still expects operating income above 2025’s $83.3 billion, a low bar:
+on our arithmetic about $18.8 billion in the fourth quarter would clear it, against $24.7 billion a year
+earlier. Reality Labs, the headset and glasses division, is the one part being cut: it lost $12.8 billion in
+nine months and the guidance of $18 to $19 billion for the year falls to about $15 billion in 2027, as
+money moves to AI. Headcount is down 15% after the May reduction of about 8,000 jobs, which also
+cost $1.18 billion of severance in the second quarter.
+
+3.0 Superintelligence and the Ads Machine
+Muse Wonder:
+‘first frontier
+model’
+
+Muse, MSL and the core
+
+Mark Zuckerberg framed the quarter around ‘personal superintelligence’, including the launch of Muse
+and Muse Wonder, which he called Meta’s ‘first frontier model’. The release separates two kinds of
+spending. AI in the core business, ranking and recommendations, is ‘already delivering substantial
+incremental advertising revenue’; the investments of Meta Superintelligence Labs (MSL) ‘will take
+longer to generate returns’. That is a frank description of the problem the market is pricing. The
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+META IN 2026
+
+3 OF 6
+
+RL losses
+$18-19bn
+
+advertising engine earns its capital now; the superintelligence budget asks for patience, and Meta does
+not split capital spending between the two. The competition is visible: on 14 December the shares fell
+4.1%, a day on which CNBC linked the move to Google’s redesign of its Gemini agent for consumers,
+a direct challenge to Muse, and Meta’s apps suffered outages that it said were not a cyber attack.
+
+returns ‘take
+longer’
+
+Exhibit 5. Meta operating margin by quarter (% of revenue), reported
+42%
+
+43%
+
+40%
+
+41%
+
+40%
+
+35% before
+the charge
+
+41%
+31%
+
+30%
+20%
+
+20%
+10%
+0%
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Meta quarterly results via SEC EDGAR; Andra Markets arithmetic. Q2 2026 includes $2.40bn of legal charges and $1.18bn of
+severance; Q3 2026 a $9.89bn legal charge (35.4% without it).
+
+4.0 Paying for It: $63 Billion in Ten Days
+forward sale
+40m at $625
+
+Bonds, shares, preferred
+
+Five days after its results Meta turned to the capital markets, and it has not left. On 26 October it
+agreed to sell 40 million Class A shares at $625, a $25.0 billion offering done through forward sale
+agreements that Meta may settle at its discretion up to 19 November 2027, and sold 250 million
+depositary shares at $50 in 6.50% mandatory convertible preferred stock, $12.5 billion that converts
+into stock by August 2029 at between $625 and $734.21 a share. In November it priced $15 billion of
+notes from 5.85% for five years to 7.50% for thirty, and €9 billion from 4.30% to 6.40%, rated Aa3 by
+Moody’s and AA− with a negative outlook by S&P. Together that is about $62.6 billion, before
+options, on top of $24.9 billion of debt raised in the first nine months. Meta paid 6.55% for ten years;
+Microsoft, a week earlier, paid 5.55% (Andra Markets 2026-178).
+Exhibit B. Meta’s financing since the third-quarter results
+
+Priced
+
+Instrument
+
+26 Oct
+
+Class A shares, forward sale
+
+$25.0bn 40m shares at $625
+
+on settlement, by Nov
+2027
+
+26 Oct
+
+Mandatory convertible
+preferred
+
+$12.5bn 6.50%; converts by Aug 2029
+
+closed 29 Oct
+
+3 Nov
+
+US dollar notes, 5 tranches
+
+$15.0bn 5.85% (2031) to 7.50%
+(2056)
+
+closed 5 Nov
+
+4 Nov
+
+Euro notes, 6 tranches
+
+€9.0bn 4.30% (2031) to 6.40%
+(2065)
+
+closed 12 Nov
+
+planned At-the-market programme
+
+Size Terms
+
+Cash to Meta
+
+n/a deferred until Class C trades
+
+not before 2027
+
+Sources: Meta 8-K of 29 October 2026; pricing term sheets (FWP) of 26 October, 3 November and 4 November; 8-K of 23 November, all
+via SEC EDGAR. Euro notes are about $10.1bn at the 4 November EUR/USD close of 1.1207 (Yahoo Finance).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+META IN 2026
+
+4 OF 6
+
+2056 notes
+7.50%
+
+Exhibit 6. Meta share price since 1 September against the $625 offer price and the $734.21 threshold of the
+convertible preferred ($)
+
++5.5% above
+the offer
+
+META (R1) 659
+
+lines: 734.21 and 625
+
+750
+
+700
+659
+
+650
+
+low $560.84
+20 November
+
+600
+
+Sep
+
+Oct
+
+Nov
+
+YAHOO FINANCE, DAILY, 01SEP2026-14DEC2026
+
+Dec
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 1 September to 14 December 2026; offer and threshold prices from Meta’s pricing term sheet of 26
+October 2026.
+
+trial
+19 April 2027
+
+The equity plan has a legal knot in it. With the results Meta approved a new listed, non-voting Class C
+share, to be paid as a dividend of one Class C share for each existing share, from January 2027, partly
+so that it can raise capital without diluting Mark Zuckerberg’s vote. Shareholders sued in Delaware,
+and on 23 November Meta said it will not issue any Class C shares until the Court of Chancery case is
+decided; the trial begins on 19 April 2027. Mr Zuckerberg waived the deadline in his Founder
+Alignment Agreement until 30 June 2027 at the latest, and the planned at-the-market share programme
+waits until Class C trades. The January date in our earlier reports (Andra Markets 2026-67 and 202673) has therefore slipped. The preferred, listed as METAM, closed at $52.54 on 14 December, 5.1%
+above its $50 issue price.
+
+5.0 The Share and the Valuation
+P/E 22.5x
+trailing
+
+METAM $52.54
++5.1% on $50
+
+Flat on the year, cheaper on earnings
+
+Meta has made no progress this year: −0.1% to 14 December, against +2.0% for the S&P 500, +9.7%
+for Amazon, −11.5% for Microsoft and −14.8% for Alphabet. It fell on each of its three results days of
+2026, by 8.5%, 7.9% and 7.0%, after rising 10.4% on the fourth quarter of 2025. At $659.14 the
+company is worth about $1.70 trillion on its diluted share count, or 22.5 times reported earnings over
+the last four quarters and about 20 times once the third-quarter charge is excluded, on our arithmetic.
+That is not a demanding price for a business whose advertising grows 26%. The discount is for the
+cash, not the earnings: free cash flow is likely to be negative again in the fourth quarter if the capex
+range holds, and the share count will rise as the forward sale and the preferred convert.
+
+Amazon +9.7%
+Microsoft −11.5%
+
+Exhibit 7. Meta’s share price on the first session after each results release, last eight quarters (%)
+
+three falls
+in 2026
+
++1.6%
+
+Q4 2024 (30 Jan 25)
+
++4.2%
+
+Q1 2025 (1 May 25)
+
++11.3%
+
+Q2 2025 (31 Jul 25)
+Q3 2025 (30 Oct 25)
+
+−11.3%
++10.4%
+
+Q4 2025 (29 Jan 26)
+Q1 2026 (30 Apr 26)
+Q2 2026 (30 Jul 26)
+Q3 2026 (22 Oct 26)
+
+−8.5%
+−7.9%
+−7.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Yahoo Finance daily closes; change from the close on the day of the release (after the close) to the next close. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+META IN 2026
+
+5 OF 6
+
+Exhibit C. Meta at 14 December 2026, and the calendar
+
+Measure
+
+Value Date
+
+Event
+
+Share price
+
+$659.14 late Jan 2027
+
+Q4 results and first 2027 capex figure
+
+Market value (diluted)
+
+≈ $1.70tn 15 Feb 2027
+
+first preferred dividend, ≈ $0.96 per share
+
+P/E, last four quarters
+
+22.5x 19 Apr 2027
+
+Class C trial, Delaware Chancery
+
+P/E, ex Q3 charge
+
+≈ 20x 30 Jun 2027
+
+latest end of the Class C waiver
+
+Cash and securities, 30 Sep
+
+$82.45bn 19 Nov 2027
+
+forward sale settles at the latest
+
+Total debt, 30 Sep
+
+$83.7bn Aug 2029
+
+preferred converts into shares
+
+Sources: Yahoo Finance; Meta results of 21 October 2026 (diluted shares 2,573m); preliminary prospectus supplement of 26 October
+(debt); pricing term sheet of 26 October; 8-K of 23 November. Results date expected, not confirmed. Andra Markets arithmetic.
+
+6.0 Our Reading
+watch: 2027
+capex, Q4 FCF
+
+Own the ads, wait for the number
+
+Meta is two companies in one share. The advertising business is growing a quarter a year at prices it
+sets, and at about 20 times earnings it is cheap. The superintelligence project is being funded with
+borrowed and promised money and has no revenue line of its own. Unlike Amazon, Microsoft and
+Alphabet, Meta has no cloud to rent out the capacity it builds, so every dollar must come back through
+ads or new products. We would hold rather than add before the fourth-quarter results in late January,
+when Meta should give its first 2027 spending figure. A number near this year’s, with free cash flow
+back above zero, would re-rate the shares; a higher one financed by more equity would keep them
+where they are. The Class C trial in April is the other date that matters.
+
+reading: the ads earn the capital, superintelligence borrows it. hold
+before the 2027 capex number in late january; the shares re-rate only
+if cash flow turns positive again
+Methodology and Source Notes
+Method. This report is based on Meta Platforms’ filings via SEC EDGAR: the third-quarter 2026 results (8-K exhibit 99.1 of 21
+October) and the second-quarter results of 29 July, XBRL financial data, the 8-Ks of 29 October, 23 November and 8 December, the
+preliminary prospectus supplements and pricing term sheets of 26 October and the note term sheets of 3 and 4 November. Quarterly
+figures for the fourth quarter of 2025 are derived from annual less nine-month totals. Share prices are Yahoo Finance daily closes to 14
+December 2026. Secondary and not checked against a primary source: the revenue consensus (LSEG via Reuters, as cited in Andra
+Markets 2026-206), the reasons for the fall on 14 December (CNBC, TipRanks and MarketBeat, including a Wells Fargo target cut)
+and the Microsoft coupon comparison taken from Andra Markets 2026-178. Market value, multiples, implied fourth-quarter spending
+and the euro conversion are Andra Markets arithmetic. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by
+the desk. This note is analysis, not investment advice.
+Principal sources. Meta Platforms (8-K, 10-Q, FWP and 424B5 filings via SEC EDGAR); Yahoo Finance; CNBC; TipRanks;
+MarketBeat; Reuters; Andra Markets 2026-67, 2026-73, 2026-178, 2026-206 and 2026-207.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+META IN 2026
+
+6 OF 6
+
+risk: spend
+without a cloud

@@ -1,0 +1,709 @@
+Andra Markets · Global Markets Research
+FX · US Dollar
+
+Thematic Research
+Report No. 2026-158 · Friday, 11 December 2026
+
+Analysis · Currencies After the Fed
+
+The Dollar at a 52-Week High,
+and the Two Currencies That
+Refuse to Follow
+The ICE dollar index jumped 0.97% on Thursday to 105.67, its biggest gain of the year
+and its highest close since March 2025, as November’s inflation report confirmed the Fed’s
+new path and stocks fell 2.9%. The euro is at a 21-month low, the yen is back past 161 and
+Tokyo is warning of ‘decisive action’, and the Mexican peso has lost almost 15% since
+September. Only the Korean won and the Chinese yuan have gained on the dollar this year.
+This report reads the move, the rate gaps behind it and the meetings that could test it next
+week.
+Global Markets Research · FX Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The dollar index closed at 105.67 on 10 December, up from 104.65 the day
+7 weeks up
+in a row
+
+before and above its previous 52-week high of 105.04 on 3 December. It is 7.5% higher than at the end
+of 2025 and 9.8% above its low of 96.22 on 27 January, and it has risen for seven straight weeks. The
+trigger was the Fed’s second hike in three months, with dots that point to two more in 2027, followed
+by a consumer price index that left annual inflation at 3.7% and a 2.91% fall in the S&P 500.
+Bloomberg described the result as a mix of ‘haven demand and higher US interest rates’. The move is
+broad but not universal: the dollar is up 8.3% against the euro and 9.7% against the peso this year,
+while it is down 8.8% against the won and 4.6% against the yuan. The dollar is winning on rates, and
+losing only where trade flows are bigger than rate gaps.
+Dollar index, 10 Dec
+
+Euro, 4 Dec (FRED)
+
+Yen, 10 Dec high
+
+Mexican peso, 9 Dec
+
+105.67
+
+$1.0841
+
+161.72
+
+19.77
+
++0.97% on the day; +7.5%
+YTD
+
+−7.6% YTD; 21-month low
+on 10 Dec
+
+weakest since end-July
+
+almost −15% since 4 Sep
+
+highest close
+since Mar 2025
+
+won, yuan:
+the exceptions
+
+Exhibit 1. ICE US dollar index since January 2025 (index; daily change, %)
+US DOLLAR INDEX (R1) 105.67
+110.00
+
+old high 105.04, 3 Dec
+
++9.8% from the
+January low
+
+105.67
+
+105.00
+100.00
+
+27 Jan 2026 low: 96.22
+
+95.00
+
+Daily change (%)
+0.0
+
+biggest day
+of 2026
+
+−2.0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-10DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance (DX-Y.NYB), daily closes, 2 January 2025 to 10 December 2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR AT A 52-WEEK HIGH
+
+1 OF 6
+
+1.0 The Move
+BBDXY +0.9%,
+highest since
+April 2025
+
+One day, every currency
+
+The rally came on 10 December. November’s consumer prices fell 0.1% on the month and rose 3.7%
+on the year, close to forecasts, and the market read them as confirming the Fed’s new dots rather than
+challenging them. Then equities fell, and the dollar picked up the haven bid as well. The Bloomberg
+Dollar Spot Index rose 0.9%, ‘its biggest one-day jump since May 2025’, and ‘most peers tracked by
+Bloomberg’ fell against it. The euro dropped to its weakest since March 2025 and an index of
+emerging-market currencies headed for its worst day since May, with the Polish zloty, Hungarian forint
+and Brazilian real down at least 1% each. ‘Growth supremacy, interest rates, yield differentials are
+going to be moving in favor of the dollar,’ JPMorgan’s Luis Oganes told Bloomberg Television. ‘This
+all spells strength for the dollar.’
+Thursday was the sharpest step in a longer climb. The index has risen in each of the past seven weeks,
+from 101.81 on 23 October, and by 6.0% since 15 September, the day before the Fed’s first hike of this
+cycle. The Federal Reserve’s broader trade-weighted index, which covers 26 currencies and runs to 4
+December, has risen 4.8% over the same stretch, to 124.59, its high for the year. At its press conference
+Fed Chair Kevin Warsh cited that move himself: ‘the dollar has appreciated by nearly 5 percent on a
+trade-weighted basis, putting downward pressure on inflation largely through lower import prices.’ He
+called the demand for dollar assets ‘an unmistakable vote of confidence’ and declined to go further:
+‘it’s not the Fed’s role to make pronouncements on the dollar’, he said, ‘that’s the province of the
+Treasury Secretary’.
+
+zloty, forint,
+real −1% each
++6.0% since
+15 Sep
+
+Exhibit A. The dollar against major currencies (units per dollar unless stated)
+
+Currency
+
+31 Dec 2025
+
+15 Sep 2026
+
+4 Dec 2026
+
+Dollar YTD
+
+Since 15 Sep
+
+Euro ($ per €)
+
+1.1736
+
+1.1542
+
+1.0841
+
++8.3%
+
++6.5%
+
+Pound ($ per £)
+
+1.3447
+
+1.3479
+
+1.3006
+
++3.4%
+
++3.6%
+
+Japanese yen
+
+156.80
+
+155.11
+
+160.55
+
++2.4%
+
++3.5%
+
+Swiss franc
+
+0.7936
+
+0.8190
+
+0.8510
+
++7.2%
+
++3.9%
+
+Mexican peso
+
+18.006
+
+17.139
+
+19.744
+
++9.7%
+
++15.2%
+
+Chinese yuan
+
+6.9931
+
+6.7112
+
+6.6701
+
+−4.6%
+
+−0.6%
+
+Korean won
+
+1,444.6
+
+1,361.8
+
+1,317.5
+
+−8.8%
+
+−3.3%
+
+Broad dollar index
+
+119.75
+
+118.88
+
+124.59
+
++4.0%
+
++4.8%
+
+Source: Federal Reserve H.10 noon buying rates and nominal broad dollar index via FRED (DEXUSEU, DEXUSUK, DEXJPUS,
+DEXSZUS, DEXMXUS, DEXCHUS, DEXKOUS, DTWEXBGS), latest 4 December 2026. ‘Dollar’ columns show the change in the
+dollar’s value against each currency; Andra Markets arithmetic.
+
+1.5 The Drivers
+Fed +50 bp
+in 2026
+
+Rate gaps first, fear second
+
+The first driver is the rate gap, and it has widened in the dollar’s favour in a year when most central
+banks are hiking. The Fed has raised its target range twice since September, to 4.00-4.25%, and its
+median official sees 4.6% at the end of 2027 (Andra Markets 2026-154). The European Central Bank
+has lifted its deposit rate to 2.50% and is expected to add a quarter point on 17 December (Andra
+Markets 2026-142); the Bank of Japan’s rate is 1.25%, with a move to 1.50% expected at its meeting
+on 17-18 December (Andra Markets 2026-141). Both are tightening, but from lower levels and with
+less conviction about the next step, and markets price the Fed to keep going for longer. ‘Further US
+hikes promise to widen the gap in interest rates between the world’s top economy and other nations,’
+Bloomberg noted, ‘giving global investors an incentive to shift cash to the US.’
+The second driver is fear. On 10 December the Nasdaq 100 fell 3.25% and the S&P 500 2.91%, after
+the pause of a large AI data-centre project, and ‘a selloff in US equities and other risky assets
+accelerated gains in the world’s reserve currency’, in Bloomberg’s words. It is unusual for the dollar to
+benefit from a US-led sell-off, but this one combines US growth worries with higher US rates, and
+investors who sell US stocks can hold US bills yielding around 4% rather than sell dollars. When the
+Fed is the most hawkish central bank in the room, a risk-off day is a dollar day too. Bank of America’s
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR AT A 52-WEEK HIGH
+
+2 OF 6
+
+ECB 2.50%,
+BoJ 1.25%
+
+S&P −2.91%,
+Nasdaq 100
+−3.25%
+
+Alex Cohen called the inflation data ‘another dollar-supportive sign’; Macro Hive’s Viresh Kanabar
+said the strength ‘makes sense’ because the Fed ‘wants inflation to go back down in a timely manner’.
+Exhibit 2. Change in the dollar’s value against 11 currencies, 31 December 2025 to 4 December 2026 (%)
+
+the carry trade unwinds
+
+Mexican peso
+
++9.7%
++8.3%
+
+Euro
+
++7.2%
+
+Swiss franc
+Brazilian real
+
++3.6%
+
+Canadian dollar
+
++3.5%
+
+Indian rupee
+
++3.5%
++3.4%
+
+Pound
+
++2.4%
+
+Yen
+
+Asia’s two
+exceptions
+
++1.1%
+
+Australian dollar
+−4.6%
+
+Chinese yuan
+−8.8%
+
+Korean won
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Federal Reserve H.10 noon buying rates via FRED, latest 4 December 2026; a positive figure means the dollar has gained. Andra
+Markets arithmetic.
+
+2.0 The Euro
+high $1.198,
+27 Jan
+
+From $1.20 to $1.08 in ten months
+
+The euro has taken the largest share of the dollar’s gain among the major currencies. It peaked at
+$1.198 on 27 January, the day the dollar index made its low, and has fallen 9.5% since, to $1.0841 on 4
+December. Three things drove it. The ECB is hiking into an energy shock, with headline inflation at
+4.0% and growth slowing, which markets read as a central bank that will stop early. France’s
+borrowing costs have risen to a spread over Germany last seen in 2011, which brings back a risk
+premium on the single currency (Andra Markets 2026-142). And the gap between US and German tenyear yields has stayed wide: German ten-year yields averaged 3.42% in October against 4.92% for
+Treasuries now. A third ECB hike next week is priced; a hawkish surprise would have to come from
+the guidance, and the dollar has gained 6.5% on it since 15 September (Andra Markets 2026-48
+reviewed the pair in October).
+
+France: the
+new periphery
+
+Exhibit 3. Five currencies against the dollar since the Fed’s first hike (value in dollars, 15 September 2026 = 100)
+Korean won
+
+Pound
+
+Yen
+
+Euro
+
+Mexican peso
+103
+
+102
+100
+98
+
+peso −13%,
+won +3%
+
+97
+
+95
+
+94
+
+92
+90
+
+peso: Banxico cut in November
+
+88
+Oct
+
+Nov
+
+87
+
+Dec
+
+Source: Federal Reserve H.10 noon buying rates via FRED, 15 September to 4 December 2026; a falling line means the currency has lost
+value against the dollar. Andra Markets arithmetic.
+
+2.5 The Yen
+
+Back above the line Tokyo defended in July
+
+The yen fell 0.4% on 10 December to 161.72 per dollar, according to Bloomberg, ‘the weakest since
+the end of July, when local and US authorities staged a historic joint intervention to prop it up’. Japan
+has intervened twice this year, at 160.23 in April and 163.86 in July, spending a total of ¥27.13 trillion
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR AT A 52-WEEK HIGH
+
+3 OF 6
+
+¥27.13 trn
+spent in 2026
+
+over six days (Andra Markets 2026-141), and the rate is now inside that range again. Tokyo has moved
+up its language. ‘Japan will take decisive action without hesitation whenever necessary,’ Finance
+Minister Satsuki Katayama told a press conference on Friday, adding that Tokyo and Washington,
+‘including at the summit level’, share the same view on currency moves, Jiji Press reported. Vice
+Finance Minister Atsushi Mimura said the dollar’s jump, after an in-line US inflation report, ‘seemed
+to be an overreaction’, and that ‘excessive movements will be corrected naturally’.
+
+‘overreaction’
+
+Exhibit 4. Yen per dollar since January 2025, with the 160 level
+USD/JPY (R1) 160.55
+165.00
+
+29 Jul 2026: 163.86
+
+160
+
+joint US-Japan
+intervention
+
+160.55
+
+160.00
+
+155.00
+
+150.00
+
+145.00
+
+29 Apr 2026: 160.23
+
+140.00
+Apr 2025
+
+Jul 2025
+
+FRED H.10, DAILY, 02JAN2025-04DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Federal Reserve H.10 noon buying rates via FRED (DEXJPUS), daily, 2 January 2025 to 4 December 2026; intervention levels
+from Andra Markets 2026-141. Bloomberg puts the 10 December high at 161.72.
+
+The yen’s problem is the same rate gap that is lifting the dollar everywhere else, only larger. The Fed’s
+upper bound is now three points above the Bank of Japan’s rate, and a BoJ hike to 1.50% next week
+would narrow that by a quarter point at the same time as the Fed’s dots add half a point in 2027.
+Bloomberg noted that the yen ‘has resumed its losses’ even though the BoJ is ‘broadly expected to
+raise rates when it meets next week’. That is the pattern of 2026: each BoJ hike has been met by a Fed
+hike, and the yen has weakened by 2.4% this year despite two BoJ moves. The difference now is
+positioning. BBH strategists argued on 11 December that the intervention threat is ‘tempered by
+positioning’: with fewer short-yen bets left to squeeze, a strike would have less force than in July.
+
+3.0 The Peso
+6.25% vs 4.25%:
+200 bp, record
+low
+
+won +19%
+from June low
+
+A carry trade with no cushion
+
+The peso has fallen furthest among the major currencies since the Fed began to hike, because it was the
+most popular destination for carry trades. The Bank of Mexico cut its rate by a quarter point to 6.25%
+in November, which, after the Fed’s hike, leaves it 200 basis points above the top of the Fed’s range,
+‘the smallest gap since Banxico adopted an overnight rate target in 2008’, IntelliNews reported on 10
+December. ‘This implies fewer incentives for carry trades with investments in pesos,’ Gabriela Siller of
+Banco Base wrote. The peso has lost almost 15% of its dollar value since 4 September, and speculators
+cut their net long positions in Chicago peso futures by almost 90% in the four weeks to 6 October. ‘A
+clean break above 20.00 cannot be ruled out,’ Societe Generale strategists wrote before the Fed
+decision, and ING called the peso ‘very vulnerable’. Banxico, which meets on 17 December, is
+expected to hold.
+
+3.5 The Exceptions
+
+SocGen: a break
+above 20
+
+Chips, exporters and a managed yuan
+
+Two currencies have gained on the dollar this year, and both are in Asia. The Korean won reached
+1,314.60 per dollar on 4 December, its strongest since September 2024, and has appreciated ‘about
+19% from a nearly two-decade low set in June’, Bloomberg reported. The cause is trade, not rates:
+Korea’s chipmakers are converting their dollar earnings into won, exports nearly doubled in November
+and foreign investors bought a net 5.6 trillion won of Korean shares in the first week of December.
+‘Even with a 50-to-55% conversion ratio and portfolio outflows amounting to US$15 to US$20 billion
+per month, the balance is still skewed towards net selling of dollars,’ Citigroup strategists wrote.
+Bloomberg added that the won has risen this year while ‘all of its Asian peers have weakened over the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BoJ decision:
+18 Dec
+
+THE DOLLAR AT A 52-WEEK HIGH
+
+4 OF 6
+
+Korean exports
+nearly doubled
+
+period, apart from the Chinese yuan’, which has gained 4.6% against the dollar under the close
+management of the People’s Bank of China.
+Exhibit 5. Federal Reserve dollar indices against advanced and emerging-market currencies in 2026 (31 December
+2025 = 100)
+
+strongest against
+rich-world FX
+
+Advanced foreign economies
+106
+
+Broad
+
+Emerging markets
+106
+
+dollar weakest in late January
+
+104
+
+104
+
+103
+
+102
+
+100
+
+98
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Federal Reserve nominal dollar indices via FRED (DTWEXBGS, DTWEXAFEGS, DTWEXEMEGS), daily, 31 December 2025 to
+4 December 2026. Andra Markets arithmetic.
+
+4.0 What Comes Next
+
+next US CPI:
+13 Jan
+
+Four central banks in two days
+
+The next test comes quickly. On 17 December the ECB is expected to raise its deposit rate to 2.75%
+and Banxico to hold at 6.25%, and the Bank of Japan announces its decision on 18 December, with a
+hike to 1.50% widely expected. None of these would change the ordering of rates, and the guidance
+matters more than the moves: a BoJ that signals further hikes, or an ECB that does not signal a pause,
+would slow the dollar; a BoJ that hikes and sounds reluctant could push the yen through the July level
+and force Tokyo’s hand. In the United States, December payrolls and the December consumer price
+index on 13 January come before the Fed meets on 27 January. A softer run of data would weaken the
+case for a third hike, and with it the most important support for the dollar.
+
+17-18 Dec:
+ECB, Banxico,
+BoJ
+
+Exhibit B. Policy rates and the next decisions
+
+Central bank
+
+Policy rate
+
+Federal Reserve
+
+4.00-4.25%
+
+Change in 2026 Next decision
+
+Expected
+
++50 bp 27 Jan 2027
+
+dots: two hikes in 2027
+
+2.50% (deposit)
+
++50 bp 17 Dec
+
+hike to 2.75%
+
+Bank of Japan
+
+1.25%
+
++50 bp 18 Dec
+
+hike to 1.50%
+
+Bank of Mexico
+
+6.25%
+
+cut in Nov 17 Dec
+
+European Central Bank
+
+hold
+
+Sources: Federal Reserve (9 December 2026); Andra Markets 2026-141, 2026-142 and 2026-154; IntelliNews (10 December 2026) and
+Citi survey of 7 December for Banxico; Bloomberg (10 December 2026) for the BoJ.
+
+5.0 Our Reading
+
+the risk: a
+yen shock
+
+Strong for a reason, and stretched
+
+The dollar is strong for good reasons. The Fed is the most hawkish of the large central banks, its dots
+promise more, and on the days when that tightening frightens equity investors the money stays in
+dollars. The rally has also been concentrated where those reasons apply most: against the euro, where
+the ECB is hiking into an energy shock, the peso, where the carry cushion has gone, and the yen, where
+the gap is widest. Where trade flows dominate, as in Korea and China, the dollar has fallen, which tells
+us this is a rate story and not a general flight from the rest of the world. We read the index as fairly
+valued against today’s rate path but stretched after seven straight weekly gains, with the yen the most
+likely point of failure: an intervention at 161-164 would knock the whole index back in a day. The
+dollar’s next leg higher needs January’s US data to justify a third hike; it does not need anything from
+abroad.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR AT A 52-WEEK HIGH
+
+5 OF 6
+
+watch: BoJ,
+US CPI, 160
+
+reading: the dollar is high because the Fed is the hawk in the room. it
+stays there until US data soften; the yen at 161 is where it is most
+likely to break
+Methodology and Source Notes
+Method. This report is based on the Federal Reserve’s H.10 noon buying rates and nominal dollar indices (via FRED, latest 4
+December 2026), Yahoo Finance daily closes for the ICE US dollar index (to 10 December), the Federal Reserve’s statement and press
+conference transcript of 9 December, and reporting by Bloomberg (via swissinfo.ch, 10 December; via Free Malaysia Today, 4
+December), Jiji Press (via nippon.com, 11 December) and IntelliNews (10 December). German ten-year yields are the OECD monthly
+average via FRED (IRLTLT01DEM156N), latest October 2026. FRED had not published exchange rates after 4 December at the time
+of writing, so pair levels and changes in Exhibits A, 2, 3, 4 and 5 stop there; levels for 9 to 11 December are as reported by the sources
+named. Intervention amounts and levels and the ECB and BoJ rate paths are from earlier Andra Markets reports (2026-141 and 2026142). The 0.97% daily change is on Yahoo’s ICE closes; Bloomberg’s own index rose 0.9%. Calculations marked Andra Markets
+arithmetic use rounded published figures. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary
+by the desk. This note is analysis, not investment advice.
+Principal sources. Federal Reserve Board (H.10, dollar indices, press conference transcript); FRED; Yahoo Finance; Bloomberg via
+swissinfo.ch and Free Malaysia Today; Jiji Press via nippon.com; IntelliNews; Andra Markets 2026-48, 2026-141, 2026-142 and
+2026-154.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR AT A 52-WEEK HIGH
+
+6 OF 6

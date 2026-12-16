@@ -1,0 +1,536 @@
+A ndra M arkets · G lobal M arkets R esearch
+Credit · AI Infrastructure
+
+Thematic Research
+
+Report No. 2026-81 · Saturday, 31 October 2026
+
+T hematic R esearch · N eoclouds
+
+The Neocloud Squeeze: When
+Lenders Stop Funding the AI
+Build-Out
+The specialised cloud companies that rent Nvidia GPUs to AI labs have lost a third of their
+market value in a month and, by several accounts, access to the bond market. CoreWeave’s
+unsecured bonds yield more than 15%, its credit default swaps trade above 1,100 basis
+points and Elon Musk has warned of ‘guppy-level death and consolidation’ among more
+than 200 neoclouds. This report explains the business model, the numbers, who is exposed
+and what it means for the wider AI trade.
+Global Markets Research · Credit and Equity Strategy Desk
+
+~$104B
+
+from 2.9% to
+16% in a
+month
+
+Prepared by Andra Markets
+
+Coverage summary. Neoclouds such as CoreWeave, Nebius and IREN act as landlords for AI chips:
+they borrow to buy GPUs and build data centres, then rent the capacity to AI labs and hyperscalers on
+multi-year contracts. Demand has not been the problem; CoreWeave’s revenue backlog reached $104
+billion in June and its quarterly revenue more than doubled. Funding has. In October CoreWeave’s
+unsecured bonds fell to distressed levels, with yields of ~15.6% and five-year credit default swaps
+around 1,148 basis points; CoreWeave, Nebius and Nscale were reported to be effectively shut out of
+new bond issuance, and new data-centre loans now require returns above 10%. Over the month to 22
+October CoreWeave fell 35%, Nebius 29% and IREN 46%. The AI build-out has a funding layer that
+is far more fragile than the hyperscalers, and it is the first to crack as rates rise.
+C ore W eave bond yield
+
+C ore W eave CDS
+
+C ore W eave debt
+
+AI- related bonds , 2026
+
+~15.6%
+
+1,148bp
+
+$35.6B
+
+$419B
+
+unsecured, 26 Oct
+
+26 Oct
+
+vs $5.5B cash
+
+record
+
+demand fine,
+funding not
+
+Exhibit 1. Share price change over one month to 22 October 2026 (%)
+IREN
+
+-45.9%
+
+CoreWeave
+
+-35.3%
+
+Nebius
+
+-29.5%
+-50%
+
+one month-40%
+to 22 Oct
+
+-30%
+
+-20%
+
+-10%
+
+0%
+
+Source: 24/7 Wall St., 22 October 2026.
+
+1.0 Executive Summary
+
+Key takeaways
+
+The business model is leverage on contracts. Neoclouds borrow against GPUs and customer
+contracts to build capacity that hyperscalers and AI labs prefer not to own. If demand falters, the
+customers can shift work elsewhere; the neocloud keeps the data centre, the ageing chips and the loans.
+
+credit closed
+
+~$35
+
+a third gone
+in a month
+landlords
+of chips
+
+The credit window has narrowed sharply. Nebius’s chief executive said asset-backed financing and
+debt markets had temporarily dried up. Musk said lenders have almost entirely stopped lending to
+companies without substantial revenue outside AI data centres.
+The funding need is enormous. CoreWeave plans $35 to 39 billion of capex this year against revenue
+of $12.4 to 13.2 billion; Nebius plans $20 to 25 billion with $8.55 billion of debt. Spending three times
+revenue requires open capital markets.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NEOCLOUD SQUEEZE
+
+1 OF 5
+
+capex ~3x
+revenue
+
+NVIDIA on
+the hook
+
+NVIDIA is part of the safety net. It has invested more than $7 billion directly in AI clouds and its
+filing shows up to $164.5 billion of guarantees and commitments tied to data centres running its chips,
+although Jensen Huang says CoreWeave does not need a safety net.
+
+~$3.5B
+
+This is stress, not default. Nebius secured a $3.5 billion Citi facility on 17 October and CoreWeave
+sold $4.2 billion of convertibles at 2.875% in September. The strongest names can still borrow, at a
+price.
+
+consolidation
+
+not a default
+
+Our reading. The neocloud squeeze is the credit market’s version of this week’s equity message: AI
+demand is real, but the market will no longer fund it at any price. Expect consolidation, more equity
+issuance and more support from suppliers and customers. For the wider AI trade, the risk is a
+slowdown in capacity additions outside the hyperscalers, which would hit GPU demand at the margin.
+
+2.0 The Model
+
+$40M per MW
+
+~$7.0B
+
+How a neocloud makes and spends money
+
+A neocloud signs a multi-year contract, often with an investment-grade customer such as Microsoft,
+Meta or a frontier lab, then finances the GPUs and buildings needed to serve it. CoreWeave said in
+September that selected short-term contracts were priced at about $40 million of annualised revenue
+per megawatt of power, a sign of scarcity pricing, and its second-quarter contracts carried contribution
+margins five to ten points above earlier ones before a 25% price increase in July. The risk sits in the
+timing: the debt is front-loaded, while the revenue arrives over years and depends on contracts being
+renewed at similar prices. Lenders are underwriting not just today’s demand but tomorrow’s rental
+rates, and GPUs lose value quickly as new generations arrive.
+
+~$40M
+
+Exhibit 2. Debt and cash , 30 June 2026 ($ billion )
+Debt
+
+Cash
+
+40
+
+$35.6B
+
+6.5x vs ~1x
+
+30
+
+the gap
+
+20
+10
+
+$8.6B
+
+$5.5B
+
+$8.0B
+
+0
+
+CoreWeave
+
+Nebius
+
+Sources: CoreWeave and Nebius filings via 24/7 Wall St. and Yahoo Finance.
+
+Exhibit 3. 2026 capital expenditure vs revenue ($ billion , midpoints )
+$ billion
+40
+
+$37.0B
+
+capex ~3x revenue
+
+30
+
+$22.5B
+20
+
+$12.8B
+10
+0
+
+CoreWeave 2026 capex (mid)
+
+CoreWeave 2026 revenue (mid)
+
+Nebius 2026 capex (mid)
+
+Sources: CoreWeave Q2 2026 guidance (capex $35-39B, revenue $12.4-13.2B); Nebius plans ($20-25B) via 24/7 Wall St.
+
+3.0 CoreWeave
+
+$104B
+backlog
+
+Backlog, debt and the bond market
+
+CoreWeave is the largest and most visible case. Second-quarter revenue rose 112% to $2.58 billion and
+the backlog reached about $104 billion, with more than $25 billion of new commitments signed in
+early third quarter, including a $21 billion contract with Meta through 2032. But it lost $626 million in
+the quarter and interest expense reached about $640M, 2.4 times a year earlier and about a quarter of
+revenue. Total debt was about $35.6 billion against $5.5 billion of cash. In October its 2031 notes
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NEOCLOUD SQUEEZE
+
+2 OF 5
+
+~112%
+
+yielded 15.78% and its CDS briefly topped 1,140 basis points; the shares fell 15% on 14 October and
+12% on 16 October. At roughly $59 billion of market value, investors pay about 56 cents per dollar of
+contracted backlog.
+Exhibit 4. Core Weave : revenue vs interest expense ($ billion )
+CoreWeave quarterly revenue, $ billion
+3.0
+
+CoreWeave quarterly interest expense, $ billion
+
+interest = 25%
+of revenue
+
+2.5
+2.0
+1.5
+
+$2.58B
+
+$1.21B
+
+1.0
+
+interest ≈
+1/4 of sales
+
+$0.64B
+
+0.5
+
+$0.27B
+
+0.0
+
+Q2 2025
+
+Q2 2026
+
+Sources: CoreWeave Q2 2026 results via KuCoin and Crypto Briefing; Q2 2025 interest derived from the reported 2.4x increase.
+
+Exhibit 5. Core Weave : from cheap convertible to distressed yields (%)
+CoreWeave: convertible coupon (22 Sep) vs unsecured bond yields (Oct)
+20%
+15%
+
+15.8%
+
+from 2.9% coupon
+to ~16% yield
+
+15.6%
+
+~15.6%
+
+10%
+5%2.9%
+0%
+22 Sep
+
+15 Oct
+
+26 Oct
+
+Sources: CoreWeave (convertible coupon, 22 Sep); BigGo Finance (2031 notes, 15 Oct); RoboForex (bond yield, 26 Oct).
+
+Exhibit 6. Core Weave : backlog , market value and debt ($ billion )
+
+~56 cents per $ of backlog
+
+CoreWeave, $ billion
+120
+
+$104.0B
+
+100
+80
+
+$59.0B
+
+60
+40
+
+$35.6B
+
+$25.0B
+
+20
+0
+
+Backlog (30 Jun)
+
+New commitments (early Q3) Market value (approx.)
+
+Total debt
+
+Sources: CoreWeave Q2 2026 results; Webull (market value ~$59B); 24/7 Wall St. (debt).
+
+4.0 The Wider Credit Market
+
+~$419B
+
+Hedging, spreads and a record year of issuance
+
+The squeeze is part of a broader repricing of AI credit. AI-related bond issuance has reached a record
+of about $419 billion this year, led by the hyperscalers; insurance against default for NVIDIA and Meta
+has hit record highs; and weekly hedging volume on AI-related credit rose from under $2 billion in
+July to more than $9 billion in September. At least 18 current data-centre deals reportedly require
+annual returns above 10%. Treasury Secretary Scott Bessent said the government is monitoring the
+situation without cause for concern. The cost of capital for the AI build-out is rising fastest where
+balance sheets are thinnest.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NEOCLOUD SQUEEZE
+
+3 OF 5
+
+$419B record
+
+Exhibit 7. Weekly hedging volume on AI-related credit ($ billion )
+Weekly hedging volume on AI-related credit, $ billion
+10
+
+$9.0B
+
+x4.5 in two months
+
+8
+6
+4
+
+$2.0B
+
+2
+0
+
+July
+
+September
+
+Source: Hugging News, citing market data (October 2026). July shown at the reported ‘under $2 billion’.
+
+5.0 Who Is Exposed
+
+NVIDIA:
+$164.5B
+
+Suppliers, customers and lenders
+
+The exposure runs in several directions. NVIDIA has invested more than $7 billion directly in AI cloud
+providers and its latest quarterly filing shows up to $164.5B of guarantees and commitments tied to the
+data centres running its chips; a neocloud failure would hit its revenue and its guarantees. Alphabet
+backs part of the lease payments at TeraWulf and Cipher Digital sites. Customers such as Microsoft
+and Meta have shifted capacity risk onto neoclouds and could re-absorb it. Lenders, from banks such
+as Citi to private credit funds, hold GPU-backed loans whose collateral loses value as new chips arrive.
+Gartner forecasts that 80% of neoclouds will cease independent operations by 2030.
+Exhibit 8. NVIDIA’s exposure to AI clouds ($ billion )
+NVIDIA exposure to data centres running its chips, $ billion
+200
+150
+
+$164.5B
+
+the supplier is
+also the backstop
+
+100
+50
+
+$7.0B
+0
+
+Direct investment in AI clouds
+
+Guarantees and commitments
+
+Source: Fortune, citing NVIDIA’s latest quarterly filing (October 2026).
+
+6.0 Scenarios and Calendar
+
+Into the November reports
+
+Exhibit A. Andra Markets scenarios for neoclouds to mid-2027
+
+Scenario
+
+Prob. What happens
+
+Signal
+
+Managed
+squeeze
+
+50%
+
+strong names refinance at high cost; weaker ones
+merge or sell
+
+yields ease from 15%; equity
+raises
+
+Consolidation
+wave
+
+35%
+
+several smaller neoclouds fail or are absorbed;
+capacity sold to hyperscalers
+
+distressed asset sales; NVIDIA
+support
+
+Credit event
+
+15%
+
+a large neocloud misses payments or breaches
+covenants
+
+CDS spike; GPU prices fall; AI
+capex questioned
+
+Andra Markets scenarios; probabilities are judgemental. Not a recommendation on any security.
+
+Exhibit B. What to watch
+
+Date
+
+Event
+
+Why it matters
+
+November
+
+Q3 reports: CoreWeave, Nebius, IREN
+
+liquidity, capex and financing plans
+
+17 Nov
+
+NVIDIA results
+
+guarantees and AI cloud demand
+
+Ongoing
+
+CoreWeave bond yields and CDS
+
+the credit thermometer
+
+Ongoing
+
+GPU rental prices
+
+collateral values
+
+9 Dec
+
+Fed decision
+
+cost of floating-rate debt
+
+Andra Markets selection.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NEOCLOUD SQUEEZE
+
+4 OF 5
+
+~$7.0B
+
+reading: AI demand is real, but credit for it is no longer cheap. the
+neoclouds are where the build-out meets the cost of capital
+Methodology and Source Notes
+Method. This report uses company filings and results for CoreWeave and Nebius, credit-market data and commentary reported by the
+financial press, and statements by Elon Musk, Arkady Volozh and Scott Bessent, as available on 31 October 2026. Some data points
+are approximate or from single sources and are labelled. Scenario probabilities are judgemental. Not a recommendation on any
+security. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. CoreWeave and Nebius filings; Fortune; Yahoo Finance; Stocktwits; 24/7 Wall St.; BigGo Finance; RoboForex;
+Hugging News; Kingy AI; KuCoin; Crypto Briefing; Webull; Trefis; Spheron; Gartner via 24/7 Wall St.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NEOCLOUD SQUEEZE
+
+5 OF 5

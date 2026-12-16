@@ -1,0 +1,751 @@
+Andra Markets · Global Markets Research
+Equities · Semiconductors
+
+Thematic Research
+Report No. 2026-170 · Friday, 11 December 2026
+
+Analysis · The Memory Cycle
+
+The Memory Paradox: Chip
+Prices Still Rising, Memory
+Stocks Down by Half
+Samsung raised its DRAM prices by about 20% for the fourth quarter, Korea’s chip exports
+set a record in November and Micron has guided to its best quarter ever. Yet SK hynix is
+60% below its June high, Samsung 52% and Micron 42%. Micron reports on 17 December.
+This report asks what the market is pricing, and whether it is right.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Memory is the one corner of the AI trade where the numbers have not turned.
+
+SK hynix −60%
+from 22 Jun
+
+Samsung raised DRAM contract prices by about 20% for the fourth quarter, its fourth increase of the
+year, according to ETNews on 8 December; South Korea’s chip exports reached a record $62.98 billion
+in November; and Micron has guided to revenue of $61.5 billion and a gross margin of 86% for the
+quarter it reports on 17 December. The shares tell a different story. SK hynix closed at 1,165,000 won
+on 11 December, 60% below its June record, Samsung Electronics is 52% lower and Micron, at
+$709.77 on 10 December, is 42% below its record close. The market is no longer arguing about this
+year’s profits but about the date of the peak, and Bernstein put that date within six to twelve months
+when it downgraded Micron on 7 December. Prices are rising more slowly, not falling, and the stocks
+already trade as if they were.
+Micron, 10 Dec
+
+SK hynix, 11 Dec
+
+Samsung DRAM prices,
+Q4
+
+$709.77
+
+−60.1%
+
+−41.5% from 25 Jun record
+
+from 22 Jun; −8.12% on
+the day
+
+≈ +20%
+q/q, per ETNews; Q1 ≈
++100%
+
+$61.5bn
+results 17 Dec; GM ≈
+86.25%
+
+record close
+$1,213.56
+25 Jun
+
+MICRON, USD (R1) 710
+
++325% in 2026 to June
+
+1,000
+710
+
+500
+
+half gone
+0
+
+Drawdown from record close (%)
+
+−20
+−40
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-10DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 10 December 2026. Lower panel: distance from the highest close to date, Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Bernstein:
+peak in 6-12
+months
+
+Micron FQ1 guidance
+
+Exhibit 1. Micron share price since January 2025 ($; drawdown from the record close, %)
+
+−50% at the
+25 Nov low
+
+chips 51.8%
+of Korea’s exports
+
+THE MEMORY PARADOX
+
+1 OF 6
+
+1.0 The Paradox
+Q4 FY26:
+$54.2bn, 87%
+GM
+
+SOX −40%
+from 22 Jun
+
+Record profits, halved prices
+
+Micron reported fiscal fourth-quarter revenue of $54.23 billion on 30 September, almost five times the
+$11.32 billion of a year earlier, with a non-GAAP gross margin of 87.0% and net income of $37.7
+billion (Andra Markets 2026-28). It guided to $61.5 billion for the quarter ending in November and
+non-GAAP earnings of $38.15 a share, and said it expects ‘sequential revenue growth each quarter’ of
+fiscal 2027. The shares closed at $1,065 that day. They closed at $709.77 on 10 December, which
+values the company at about $816 billion on its 1.15 billion shares and puts it on 4.7 times its own
+guidance for a single quarter, annualised. No profitable chip company trades that cheaply unless
+investors believe the profits are about to fall, and that is the bet: that this is a peak, and that in memory
+the shares fall before the earnings do.
+The precedent is 2018. Micron’s shares fell by more than half between May and December of that year
+while it was still reporting record quarters, because DRAM contract prices had stopped rising and
+investors sold the turn rather than waiting for it. This year the fall began in late June: Micron closed at
+a record $1,213.56 on 25 June, the day after its fiscal third-quarter report, and fell 6.7% the next day;
+Korea’s KOSPI had already lost 8.29% on 8 June on fears of a Fed hike and the end of the chip
+earnings cycle, according to the Korea Exchange. The Philadelphia semiconductor index is now 40%
+below its 22 June high and the S&P 500 10% below its October record. Memory fell first and has
+fallen furthest, as it did in 2018, and well before the AI financing worries of the past three weeks
+(Andra Markets 2026-155).
+
+4.7x annualised
+guided EPS
+
+2018: shares
+halved, profits
+still rising
+
+Exhibit 2. Micron’s quarterly revenue, fiscal 2025 to the first quarter of fiscal 2027 ($ billion)
+61.5
+
+60.0
+
+40.0
+
+guidance, 17 Dec
+the old business: $8-11bn a quarter
+
+54.2
+
+GM 45.7% →
+87.0% in a year
+
+41.5
+
+23.9
+
+20.0
+
+0.0
+
+8.7
+
+8.1
+
+9.3
+
+11.3
+
+FQ1-25
+
+FQ2-25
+
+FQ3-25
+
+FQ4-25
+
+13.6
+
+FQ1-26
+
+FQ2-26
+
+FQ3-26
+
+FQ4-26
+
+FQ1-27e
+
+Sources: Micron Technology earnings releases (Form 8-K, Exhibit 99.1) of 18 March and 30 September 2026 and earlier quarters; FQ127 is the midpoint of guidance ($61.5 billion ± $1.5 billion). Fiscal quarters end in late November, February, May and August.
+
+1.5 The Prices
+Samsung 2026:
++100, +30,
++20, +20%
+
+NAND −8.0%,
+1st fall in
+23 months
+
+Still rising, more slowly
+
+The prices themselves have not turned. Samsung, the largest DRAM supplier, raised fourth-quarter
+contract prices by about 20% from the third quarter, its fourth increase of the year, with increases of
+15% to more than 20% on major products and the steepest on high-bandwidth memory and server
+DRAM, ETNews reported on 8 December, citing industry sources; Samsung declined to disclose
+prices but said it expects AI-driven demand ‘to continue for some time’. That follows increases of
+about 100% in the first quarter, 30% in the second and 20% in the third, so the rate of increase has
+slowed from doubling to a fifth while the level keeps setting records. Korean brokers expect
+Samsung’s fourth-quarter operating profit at ₩120 trillion to ₩130 trillion, above the record of about
+₩107 trillion it reported for the third.
+Below the top of the range, the softening has started. Prices of older general-purpose chips, including
+DDR4, have begun to decline as smartphone and PC makers cut orders after a year of sharply higher
+costs, ETNews noted, and the contract price of 128-gigabit MLC NAND fell 8.0% in November to
+$28.20, its first decline in 23 months, according to industry data reported by VLSI.kr. TrendForce
+forecast in September that conventional DRAM contract prices would rise 10% to 15% in the fourth
+quarter and, according to secondary accounts of its late-November outlook, expects them to level off in
+the second half of 2027 and fall from the first quarter of 2028. Server DRAM, the AI product, is
+expected to keep rising through 2027. That is the shape Bernstein is selling: not a collapse, but a peak
+with a date on it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE MEMORY PARADOX
+
+2 OF 6
+
+Q4 operating
+profit est.
+₩120-130trn
+
+TrendForce:
+flat 2H27,
+lower 1Q28
+
+Exhibit 3. Samsung’s DRAM price increases by quarter, 2026 (% change from the previous quarter)
+100%
+
++100%
+
+the second derivative turned in spring
+
+80%
+
+slower, but
+not falling
+
+60%
+40%
+
++30%
+
+20%
+0%
+
+Q1 2026
+
+Q2 2026
+
++20%
+
++20%
+
+Q3 2026
+
+Q4 2026
+
+Sources: ETNews (8 December 2026) and TrendForce News (8 December 2026), citing industry sources; Samsung discloses DRAM
+average selling price changes but not contract prices. The fourth-quarter figure is the reported blended increase.
+
+2.0 Micron Into the Print
+target
+$1,300 → $760
+
+A downgrade, then a buyback
+
+The week before the results was a tug of war. On 7 December Bernstein analyst Mark Li cut Micron to
+market perform from outperform and its price target to $760 from $1,300, writing that recent updates
+‘increase our conviction’ that DRAM and NAND prices will peak within six to twelve months and
+‘normalize’ in 2028, CNBC reported; the stock fell 6.73% that day. Two days later the restrictions that
+came with Micron’s CHIPS Act funding, which had barred buybacks for two years, expired, and a
+$35.16 billion repurchase authorisation took effect. The shares rose 11.11% to $739.08. No purchases
+can be made until the company leaves its blackout period after the results, and the pace of buying will
+be one of the numbers that matter on 17 December. Melius Research has estimated Micron could
+repurchase about 15% of its market value over a year, which would need more than the current
+authorisation.
+
+7 Dec: −6.73%
+9 Dec: +11.11%
+
+Exhibit A. Micron quarter by quarter, fiscal 2026 and guidance for the first quarter of fiscal 2027
+
+Quarter
+
+Revenue ($bn)
+
+Gross margin*
+
+EPS* ($)
+
+Share price at report
+
+FQ1-26 (to Nov 2025)
+
+13.64
+
+56.8%
+
+4.78
+
+n/a
+
+FQ2-26 (to Feb 2026)
+
+23.86
+
+74.9%
+
+12.20
+
+n/a
+
+FQ3-26 (to May 2026)
+
+41.46
+
+84.9%
+
+25.11
+
+$1,048.51 (24 Jun)
+
+FQ4-26 (to Aug 2026)
+
+54.23
+
+87.0%
+
+33.42
+
+$1,065.11 (30 Sep)
+
+61.5 ± 1.5
+
+≈ 86.25%
+
+38.15 ± 1.00
+
+$709.77 (10 Dec)
+
+FQ1-27 guidance
+
+Sources: Micron Technology earnings releases of 18 March and 30 September 2026 (Form 8-K) and fiscal Q4 2026 prepared remarks;
+Yahoo Finance closes on the report dates. *Non-GAAP. Consensus for FQ1-27 is about $61.8 billion and $38.3 a share in one survey and
+$63.8 billion and $39.4 in another, per HeyGoTrade and Longbridge previews.
+
+14 of 16 SCAs:
+$100bn at
+minimum price
+
+Micron’s own guidance leaves little room for a miss on margins. Chief financial officer Mark Murphy
+said in September that the company expects fiscal Q1 to be ‘the floor for gross margins in fiscal 2027’,
+because higher incentive pay absorbed into inventory in the fourth quarter flows through cost of sales
+now, with ‘a more moderate rate of price increases’ afterwards. The defence against a turn in prices is
+contractual. Micron has signed 16 strategic customer agreements, most running from 2026 to the end
+of 2030 and some into 2031, structured as take-or-pay with floor and ceiling prices; 14 of them carry
+about $100 billion of revenue at minimum prices, and the company says margins at the floor would
+still be ‘well above’ its peak quarterly margins of any past cycle. If that holds, the 2018 comparison
+breaks: a price peak would cut Micron’s margins from extraordinary to very high, not to losses.
+
+2.5 Korea
+SK hynix Q3:
+80% operating
+margin
+
+Half the market, and half the exports
+
+The Korean producers report the same boom. SK hynix posted third-quarter revenue of ₩104.6
+trillion, its first above ₩100 trillion, and operating profit of ₩83.3 trillion, a margin of 80%, on 27
+October; net profit was a much smaller ₩39.8 trillion after ₩22.9 trillion of valuation losses on
+investment assets. It ended the quarter with net cash of ₩98.7 trillion and said it expects demand to
+exceed supply ‘through 2030’. Samsung reported operating profit of about ₩107 trillion two days
+later, the first quarter above ₩100 trillion for any technology company, with ₩106.5 trillion of it from
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Q1 = the margin
+floor for FY27
+
+THE MEMORY PARADOX
+
+3 OF 6
+
+₩22.9trn
+valuation
+losses
+
+the Device Solutions division that houses memory. Almost all of Samsung’s profit is now memory
+profit, which is why the two stocks have moved together.
+Exhibit 4. SK hynix and Samsung Electronics share prices since January 2025 (2 January 2025 = 100)
+SK HYNIX (R1) 680
+
+SAMSUNG ELECTRONICS (R1) 329
+
+11 Dec:
+hynix −8.12%
+Samsung −5.89%
+
+1,600
+
+17 times in eighteen months
+
+1,400
+1,200
+1,000
+
+both peaked
+in June
+
+800
+680
+
+600
+400
+
+329
+
+200
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 02JAN2025-11DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (Korea Exchange), 2 January 2025 to 11 December 2026; rebased by Andra Markets.
+
+59.69% →
+47.67%
+of KOSPI
+
+That concentration is the KOSPI’s problem. Samsung and SK hynix made up 59.69% of the index’s
+market value at the peak on 25 June and 47.67% on 25 November, The Korea Herald reported, and
+foreign investors have sold close to ₩200 trillion of the two stocks this year. Chips were 51.8% of
+South Korea’s exports in November, the first month above half, as total exports doubled to a record
+$121.64 billion, the trade ministry said on 1 December. On 11 December the KOSPI fell 5.36% to
+5,064.32 as SK hynix lost 8.12% and Samsung 5.89%, after the US sell-off of 10 December (Andra
+Markets 2026-155). The index is 44% below its June high and still 20% up on the year. A country
+whose exports are half memory has a stock market that trades memory’s next price, not its last one.
+
+3.0 Supply
+H1 FY27 capex
+≈ $25bn
+
+The shortage that capex cannot fix before 2028
+
+The bear case needs supply, and supply is slow. Micron spent $27.37 billion on capital equipment in
+fiscal 2026 and plans about $11.5 billion in the first quarter and $25 billion in the first half of fiscal
+2027, most of the increase on cleanroom construction for ‘late calendar 2028 and beyond’. Its first new
+Idaho fab, ID1, is to start wafer output in mid-2027. It expects industry DRAM bit shipments to grow
+in the low 20s percent in both 2027 and 2028 and said in September that ‘we do not have line of sight
+to when supply and demand will return to balance’. In Korea, Samsung’s equipment orders for its
+Pyeongtaek P5 fab run to June 2027 and some SK hynix tools for Yongin are due to be installed by
+September 2027, TrendForce News reported. New capacity arrives in size in 2028, which is also the
+year Bernstein expects prices to normalise.
+
+3.5 Demand
+HBM 2027:
+‘vast majority’
+contracted
+
+ID1 wafers:
+mid-2027
+
+The real question
+
+If supply cannot end the shortage before 2028, only demand can end it sooner, and that is where the
+doubt now sits. Micron says it has completed agreements for ‘the vast majority’ of its 2027 HBM
+supply at significantly higher prices, and Samsung and SK hynix describe next year’s HBM as sold
+out. But those contracts are with the same handful of companies whose spending plans the market is
+questioning: SemiAnalysis cut its forecast for AI accelerator spending in 2028 by 28% in November
+(Andra Markets 2026-126), and this month Nscale paused a data-centre campus to look for financing
+(Andra Markets 2026-155). Memory demand is a derivative of AI capital spending, and capital
+spending is now a function of credit, which the Fed is tightening (Andra Markets 2026-154). An
+industry official quoted by ETNews described concerns about a bubble ‘turning into fear’ about the
+industry, which is as good a summary of the share prices as any.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+KOSPI −5.36%
+to 5,064.32
+
+THE MEMORY PARADOX
+
+4 OF 6
+
+SemiAnalysis:
+2028 AI spend
+−28%
+
+Exhibit 5. SK hynix, Samsung, Micron and the Philadelphia semiconductor index in 2026 (2 January 2026 = 100)
+Micron
+400
+350
+
+SK hynix
+
+Samsung Electronics
+
+PHLX Semiconductor
+
+Micron still
++125% since
+2 January
+
+22-25 June: the top
+
+300
+250
+225
+
+200
+172
+
+150
+
+137
+119
+
+100
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 2 January to 11 December 2026 (Korea) and 10 December (US); Andra Markets arithmetic.
+
+Exhibit B. The three memory makers in their latest reported quarter
+
+Micron (FQ4-26)
+
+SK hynix (Q3-26)
+
+Samsung (Q3-26)
+
+Revenue
+
+$54.23bn
+
+₩104.6trn
+
+₩195.3trn
+
+Operating profit
+
+$43.75bn
+
+₩83.3trn
+
+≈ ₩107trn
+
+Operating margin
+
+80.7%
+
+80%
+
+≈ 55%
+
+all
+
+all
+
+≈ 99% (DS division)
+
+Share price, latest
+
+$709.77
+
+₩1,165,000
+
+₩175,900
+
+From 2026 high
+
+−41.5%
+
+−60.1%
+
+−51.5%
+
+Memory share of profit
+
+Sources: Micron 8-K (30 September 2026; GAAP); SK hynix earnings release (27 October 2026); Samsung Electronics third-quarter
+results (29 October 2026) via TechPowerUp and Investing.com; Yahoo Finance closes (10 December for Micron, 11 December for
+Korea). Samsung’s operating margin is Andra Markets arithmetic on reported totals.
+
+4.0 What to Watch
+
+results after
+the close, 17 Dec
+
+Five numbers on 17 December
+
+Micron reports after the close on Thursday 17 December, with a call at 4:30 p.m. New York time. The
+revenue line is not the test; in September the company beat the midpoint of its own guidance by more
+than $4 billion. What matters is the guidance for the February quarter and what it implies about the rate
+of price increases, the gross margin path above the ‘floor’, any change to fiscal 2027 capital spending,
+and the size and pace of the first buyback in two years. A fifth number is less visible: how much of the
+next two years is now under strategic agreements with price floors. If Micron can show that most of its
+2027 revenue is contracted at prices that protect margins, the peak debate becomes a debate about how
+high the floor is.
+Exhibit C. The memory calendar
+
+Date
+
+Event
+
+What it tells us
+
+17 Dec
+
+Micron FQ1-27 results and FQ2 guidance
+
+price momentum, buyback pace, capex
+
+Late Dec
+
+TrendForce first-quarter contract outlook
+
+whether increases narrow to single digits
+
+1 Jan
+
+Korea December exports
+
+chip exports after three months above $50bn
+
+Early Jan
+
+Samsung fourth-quarter preliminary results
+
+brokers expect ₩120-130trn
+
+27 Jan
+
+FOMC decision
+
+a third hike and the cost of AI financing
+
+Late Jan
+
+SK hynix fourth-quarter results
+
+HBM4 volumes and 2027 contracts
+
+Sources: Micron (date confirmed on 19 November 2026); ETNews (Samsung estimates); Federal Reserve calendar; dates marked early or
+late are Andra Markets expectations based on past reporting, not announced dates.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE MEMORY PARADOX
+
+5 OF 6
+
+watch: FQ2 guide,
+buyback, capex
+
+5.0 Our Reading
+
+the risk: AI
+capex, not
+memory supply
+
+Priced for a peak that has not come
+
+The memory stocks have done in six months what they usually do in a downturn, without the
+downturn. Prices are still rising, profits are at records and new capacity does not arrive in size until
+2028; against that, Micron trades at less than five times annualised guided earnings and SK hynix has
+lost 60% of its value. We think the market has priced the peak in prices correctly and the peak in
+profits too early: margins protected by contract floors and a shortage that runs through 2027 should
+keep earnings high for longer than the 2018 pattern implies. The risk is not supply but demand,
+because the buyers of HBM are the AI builders whose financing is now in question. A guidance figure
+for February above $65 billion would argue that the selling has gone too far; a guide that implies flat
+prices would argue that Bernstein’s timetable is, if anything, late.
+
+reading: prices have slowed but not turned. the stocks already price a
+peak; Micron’s February guide on 17 Dec decides whether it is a 2018
+or a pause
+Methodology and Source Notes
+Method. This report is based on Micron Technology’s earnings releases (Form 8-K) of 18 March and 30 September 2026 and its fiscal
+Q4 2026 prepared remarks; the SK hynix third-quarter release of 27 October 2026; Samsung Electronics’ third-quarter results as
+reported by TechPowerUp and Investing.com; the trade ministry’s November export data as reported by CNBC and the Seoul
+Economic Daily; and reporting by ETNews and TrendForce News (Samsung prices, 8 December), CNBC and Benzinga (Bernstein, 7
+December), The Motley Fool, Coinpaper and Briefs (buyback), The Korea Herald (KOSPI weights), The Korea Times and the Korea
+Exchange (8 June), SBS and Yahoo Finance (11 December), Zacks and The Register (strategic customer agreements), HeyGoTrade
+and Longbridge (consensus) and VLSI.kr (NAND contract price). TrendForce’s fourth-quarter forecast is from its 30 September
+release; its late-November base case is reported by secondary sources and could not be checked against the original. Samsung does not
+disclose contract prices; the quarterly increases are as reported by ETNews. Share prices are Yahoo Finance daily closes; Korean
+closes are for 11 December and US closes for 10 December, before Micron’s intraday rise on 11 December. Micron’s FQ1-25 and
+FQ3-25 revenue are from the company’s fiscal 2025 releases. Data as of 11 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Micron Technology (SEC Form 8-K, prepared remarks, Form 10-Q); SK hynix; Samsung Electronics; Ministry of
+Trade, Industry and Resources; Korea Exchange; ETNews; TrendForce; CNBC; Benzinga; The Korea Herald; The Korea Times;
+Seoul Economic Daily; SBS; The Motley Fool; Zacks; The Register; Coinpaper; HeyGoTrade; Longbridge; VLSI.kr; Yahoo Finance;
+Andra Markets 2026-28, 2026-126, 2026-154 and 2026-155.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE MEMORY PARADOX
+
+6 OF 6
+
+watch: FQ2
+guide, Samsung
+Q4

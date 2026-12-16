@@ -1,0 +1,682 @@
+A ndra M arkets · G lobal M arkets R esearch
+Technology · Nvidia
+
+Thematic Research
+
+Report No. 2026-152 · Wednesday, 2 December 2026
+
+E vent R esearch · C ongress , E xport C ontrols and the DOJ
+
+Under Oath, Huang Concedes
+Nvidia Chips Reached China
+After nearly 12 hours of closed-door questioning by two House committees, Jensen Huang
+now agrees that some Nvidia chips were diverted to China, lawmakers say, reversing years
+of denials. The same night Bloomberg reported that the Justice Department had
+subpoenaed Nvidia as a witness in its chip-smuggling probes, and the stock fell about 2.5%
+on Wednesday while the Dow rose. This report sets out what he said, how the H200
+approvals and the $25 million ballroom donation fit together, and what the subpoenas
+mean.
+Global Markets Research · Technology Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Jensen Huang spent about 12 hours on Tuesday 1 December answering
+
+no transcript
+released yet
+
+Thursday:
+public hearing
+
+questions under oath from the House Foreign Affairs Committee and the Select Committee on China.
+Afterwards Representative Gregory Meeks, the senior Democrat on Foreign Affairs, said Huang
+“admitted under oath that he now agrees that some NVIDIA chips had been diverted to China, which
+was not the case when he made prior statements denying diversion”. The committee’s Republican
+readout describes a smaller step: Huang said he had seen reports that smuggling occurred,
+did not deny it, and called it a “complex problem”, while declining to say whether he stood by his
+earlier denials. Late on Tuesday, Bloomberg reported that the Justice Department had sent Nvidia
+subpoenas as a witness, not a target, in criminal probes of chip smuggling linked to Megaspeed and
+Supermicro. On Wednesday Nvidia traded as low as $149.22 and was down about 2.5% at $152.70 late
+in the session, while the Dow gained about 0.8%. For the first time, the company’s chief executive has
+conceded on the record that export controls on its products were breached. The question has moved
+from whether chips reached China to who knew and when.
+C losed - door session
+
+H200 s approved
+
+B allroom donation
+
+N vidia , W ed
+
+≈ 12 h
+
+580,000
+
+$25m
+
+−2.5%
+
+two House committees
+
+of 2.8m requested
+
+before H200 clearance
+
+late session; Dow +0.8%
+
+‘some chips
+were diverted’
+
+Exhibit 1. Nvidia closing prices since the reinstatement rally ($ per share )
+
+reinstatement
+$165.05
+
+$155.38
+
+testimony, then subpoenas
+$180
+$149.30
+
+$150.49
+
+$152.55
+
+$156.67
+
+$152.70
+
+$125.53
+
+Fri 20
+
+Mon 23
+
+Tue 24
+
+Wed 25
+
+Fri 27
+
+Mon 30
+
+Tue 1
+
+Wed 2*
+
+$160
+$140
+$120
+$100
+$80
+$60
+$40
+$20
+$0
+
+Sources: closes via CNBC, Reuters and The Glass Desk; 1 December close $156.67 (24/7 Wall St., TradingKey); Monday 30 November
+implied from Tuesday’s +2.70% (Andra Markets arithmetic). *Wednesday 2 December is the 2:37 p.m. ET price ($152.70, 24/7 Wall St.),
+not a confirmed close.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HUANG CONCEDES CHIPS REACHED CHINA
+
+1 OF 6
+
+the
+reinstatement
+rally is gone
+
+1.0 What Huang Said
+
+May 2025: ‘not
+in
+your backpack’
+
+27 days
+to prepare
+
+The significance of Tuesday lies in what Huang had said before. In May 2025 he dismissed the idea
+that Nvidia’s largest systems could be smuggled, saying a Grace Blackwell system “is nearly two tons,
+and so you’re not going to be putting that in your pocket or your backpack anytime soon”, and he
+testified that year that there was “no evidence of any AI chip diversion”. His prepared statement for
+Tuesday held the line: Nvidia “has not sold restricted chips to any customer it believed was diverting
+or would divert chips to China” and had “complied with all applicable export control and national
+security laws”. What changed happened in the room. On Meeks’s account, Huang now agrees that
+some Nvidia chips were diverted. On the Republican account, he acknowledged reports of smuggling
+without denying them. The Associated Press’s reading of Meeks’s remarks is narrower still, that some
+chips, not necessarily Nvidia’s, reached China. Committee chair John Moolenaar said Huang had
+“dropped his longstanding argument that chip smuggling is ‘fake news’”. No transcript has been
+released, so the exact words remain contested, and Thursday’s public hearing is the first chance to hear
+them directly.
+The rest of the session went badly by most accounts. Foreign Affairs chair Brian Mast accused Huang
+of “willful blindness” and said he often answered “I do not recall” or “I don’t know” despite 27 days to
+prepare. According to the committee, Huang could not say how many chips Nvidia sold to Megaspeed,
+whether Megaspeed had subsidiaries, what due diligence was done on it or on Alice Huang, why sales
+stopped, or how much revenue the relationship produced. He did not recall whether he held an active
+security clearance or its level, and said he was unaware of public FBI warnings about Chinese
+espionage. He acknowledged leaving his smartphone and laptop alone with Alice Huang, a former
+Megaspeed executive with whom he has admitted an affair, at least once in China, and repeatedly
+named general counsel Tim Teter as responsible for export compliance and for the Megaspeed
+relationship. Moolenaar said Huang’s “national security credibility has taken a serious hit”. Huang
+denied sharing confidential information and said he did not believe Alice Huang was a spy; Beijing has
+denied that she is one.
+
+1.5 The H200 Thread
+
+21% of the
+request approved
+
+A reversal, in two versions
+
+Exhibit 2. Nvidia H200 chips for China : requested versus approved (thousands )
+
+≈ 21% of the request
+
+3,000k
+2,500k
+2,000k
+1,500k
+
+580k
+
+1,000k
+500k
+
+Applied for
+
+Approved by Commerce
+
+0k
+
+Source: Commerce Department documents dated May 2026, released by the House Foreign Affairs Committee and reported by The
+Washington Post, 20 November 2026. Approvals are not shipments. Share approved is Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+‘I do not recall’
+
+Approvals, a revenue share and a donation
+
+The hearing also opened up how Nvidia regained access to China. Trump approved H200 sales to
+China in December 2025, and Nvidia began receiving licences in February 2026; its quarterly filing for
+the period to April said it had not yet generated revenue under the programme. Documents released by
+the House Foreign Affairs Committee on 19 November show that Commerce approved the sale of
+almost 580,000 H200 chips to Chinese companies, out of more than 2.8 million Nvidia applied to
+export; the documents date to May and do not reflect actual shipments, and Nvidia says it has now
+stopped shipping the chips. On our arithmetic the approvals covered about 21% of the request. Huang
+told lawmakers that Trump first pressed for a 50% cut of licensed H200 sales to China before settling
+on 25%, according to Meeks. He also confirmed that the administration solicited a $25 million
+donation to the White House ballroom, which Nvidia made; within a couple of months, Meeks said, the
+administration allowed H200 sales. Huang said he was “honored to contribute” and that his text
+messages with Trump had been deleted, pledging to keep future communications. Republican chair
+Mast said he agreed with the donation. Each fact is legal on its own; together they are the substance of
+the inquiry Democrats will lead from January.
+
+2,800k
+
+Republicans: a
+‘smaller step’
+
+HUANG CONCEDES CHIPS REACHED CHINA
+
+2 OF 6
+
+50% asked,
+25% agreed
+
+Exhibit 3. Government share of licensed H200 sales to China (%)
+
+negotiated down by half
+
+50%
+
+60%
+50%
+40%
+30%
+
+25%
+
+20%
+10%
+Trump's first ask
+
+0%
+
+Agreed
+
+Source: Huang’s account to House lawmakers, as relayed by Rep. Gregory Meeks (The Washington Sun, 1 December 2026).
+
+2.0 The Subpoenas
+
+Blanche:
+AG
+‘we’re
+not indicting you’
+
+A witness, not a target, for now
+
+The Justice Department added a criminal dimension the same evening. Bloomberg reported that the
+DOJ had subpoenaed Nvidia for help with its chip-smuggling investigations, and Attorney General
+Todd Blanche told Fox News that Nvidia is a witness, not a target: “We’re not indicting you,” he said,
+describing the company as a “good corporate citizen” that “has been cooperative”. The subpoenas
+relate to Megaspeed, the Singapore cloud provider that Commerce began investigating in 2024 and
+placed on its Entity List with six affiliates on 23 November, after which the DOJ took the lead on the
+criminal case. A separate DOJ case has charged three people affiliated with Supermicro with
+conspiring to divert advanced US chips to China. Nvidia said it cooperates “with all government
+requests for information”. Witness status matters for valuation because it limits the immediate risk of
+charges against the company, but it does not close the question: Huang told lawmakers that no one at
+Nvidia had been questioned by federal investigators, and his testimony that Teter owned compliance
+points investigators towards the company’s internal controls. A witness that cannot say how many
+chips it sold to the main suspect is in an uncomfortable position.
+
+2.5 Megaspeed in Numbers
+
+blocked by Nvidia
+in June 2025
+
+Small against revenue, large against controls
+
+The scale of the Megaspeed relationship explains the attention. Reuters reported that Megaspeed
+recorded $13.3 billion in contracts in 2024 and 2025 for Nvidia hardware subject to US export controls
+on China, including transactions involving an Alibaba subsidiary; Megaspeed denies smuggling.
+Nvidia placed Megaspeed on its own block list in June 2025, according to The Company Chronicle,
+while US officials say Commerce Secretary Howard Lutnick resisted blacklisting it despite intelligence
+warnings. Against Nvidia’s accounts the sum is small: data-centre revenue was $107.6 billion in the
+third quarter of fiscal 2027 alone. Against the purpose of export controls it is large, and it sits beside
+the Bloomberg report last week that a GB300 rack had been pledged as loan collateral in Shanghai
+(Andra Markets 2026-149). Huang told Bloomberg in October that Nvidia had studied all Megaspeed
+deployments and “counted every one”; on Tuesday he could not give lawmakers a number. Chris
+McGuire of the Council on Foreign Relations said: “Both statements can’t be true.”
+Exhibit 4. Megaspeed ’s restricted -hardware contracts against Nvidia ’s quarterly data -centre revenue and
+Tencent ’s 2027 budget ($ billion )
+
+$107.6bn
+
+Nvidia data centre, one quarter
+
+Tencent 2027 Nvidia budget
+$0bn
+
+small in revenue, large in risk
+
+$13.3bn
+
+Megaspeed contracts, 2024-25
+$4.2bn
+
+$20bn
+
+$40bn
+
+$60bn
+
+$80bn
+
+$100bn
+
+$120bn
+
+Sources: Reuters via Al Jazeera and TechCrunch (Megaspeed, 2024-25 contracts); Nvidia Q3 FY2027 results via TradingKey (data-centre
+revenue); Reuters via TrendForce (Tencent planned at least RMB 30bn, ≈ $4.2bn). Periods differ; shown for scale only.
+
+3.0 The Market Reaction
+
+AI networking:
+−7% to −9%
+
+3 charged in the
+Supermicro case
+
+A rotation away from AI, not a sell-off
+
+Investors treated the day as an Nvidia problem rather than a market one. Nvidia fell about 2% before
+the open, traded between $149.22 and $153.27, and was down 2.5% at $152.70 at 2:37 p.m. ET,
+against a Tuesday close of $156.67, when it had risen 2.7% during the testimony; we did not have a
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HUANG CONCEDES CHIPS REACHED CHINA
+
+3 OF 6
+
+$13.3bn over
+two years
+
+confirmed close at the time of writing. The early selling spread through the AI supply chain: at 9:36
+a.m. ET Astera Labs was down 8.68%, Credo 6.59%, Intel 3.07% and Marvell 2.81%, while AMD and
+Broadcom fell about 1%. The broad market rose. At 12:49 p.m. ET the Dow was up 0.80% at 51,343,
+the S&P 500 up 0.20% and the Nasdaq down 0.27%, with health care leading after upgrades to Amgen
+and guidance from Eli Lilly. Nvidia was the largest drag on the S&P 500’s year-to-date gain, according
+to the Bloomberg wrap. The rates backdrop was unhelpful: the ten-year Treasury yield stayed above
+5% for a second session, ADP reported 76,000 private jobs in November, and futures priced a quarterpoint Fed rise next week as near-certain. Money left the AI trade and went to health care and
+industrials, not to cash.
+
+10-year above
+5%
+for a second day
+
+Exhibit 5. AI-linked stocks shortly after Wednesday ’s open (% change at 9:36 a .m . ET)
+Astera Labs
+
+-8.68%
+-6.59%
+
+Credo
+
+-3.31%
+
+Nvidia
+
+-3.07%
+
+Intel
+Marvell
+
+-2.81%
+
+Lam Research
+
+-2.75%
+-2.56%
+
+Applied Materials
+AMD
+Broadcom
+
+AI networking fell hardest ↑
+
+-10%
+
+-8%
+
+-1.18%
+-0.86%
+
+-6%
+
+-4%
+
+-2%
+
++0%
+
+Source: HDFC Sky market wrap, 2 December 2026, opening-session figures. Later in the day Nvidia was down about 2.5%.
+
+Exhibit 6. Wall Street versus Nvidia at midday (% change at about 12:49 p .m . ET)
+
+a rotation, not a sell-off
++0.80%
+
++1%
++0.20%
+
++0%
+-0.27%
+
+-1%
+-2%
+-2.70%
+
+Dow
+
+S&P 500
+
+Nasdaq
+
+Nvidia
+
+-3%
+
+Sources: Associated Press via The Library Estate (indexes); Nvidia approximately −2.7% at the same time. Intraday figures, not closes.
+
+3.5 China Is Moving On Anyway
+
+Tencent, Alibaba and ByteDance shift 2027 budgets
+
+The commercial stakes in China were shrinking before Tuesday. Reuters reported on Wednesday that
+Tencent, Alibaba and ByteDance are moving part of their 2027 Nvidia budgets to domestic chips after
+the latest US curbs: Tencent had planned at least RMB 30 billion, about $4.2 billion, on Nvidia
+hardware in 2027 and is considering moving up to half to local suppliers, led by Huawei; Alibaba is
+expanding its in-house T-Head unit and aims to use domestic chips for all AI training by 2027;
+ByteDance’s own chips could cover nearly half its 2027 needs. Tencent fell 1.87% and Alibaba 0.86%
+in Hong Kong. For Nvidia’s reported numbers the effect is limited, because its guidance already
+assumes no data-centre compute revenue from China. The larger cost is strategic: the remote-access
+rule in force since 19 November and Nvidia’s halt of server shipments to four Southeast Asian
+countries close the indirect channel as well (Andra Markets 2026-147), and Huang himself argued on
+Tuesday that cutting China off risks repeating “the same mistake we made with 5G”.
+
+4.0 Valuation and Governance
+
+−37% from
+the October high
+
+Cheap on earnings, expensive on trust
+
+On the numbers, Nvidia has rarely looked cheaper. The stock is about 37% below its 6 October high of
+$243.37, down about 25% in November and 17.6% this year, and trades at roughly 9.8 times expected
+12-month earnings according to LSEG data, after third-quarter revenue of $115.8 billion, up 103%, and
+fourth-quarter guidance of $130 billion. Its market value is about $3.8 trillion. The discount reflects
+governance rather than demand. The board has formed a National Security and Export Control
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HUANG CONCEDES CHIPS REACHED CHINA
+
+4 OF 6
+
+guidance assumes
+zero China
+
+Committee of independent directors and is hiring a chief compliance officer; Nvidia has also required
+location verification from smaller overseas cloud providers. But the chief executive at the centre of the
+inquiry was reinstated after Vice President JD Vance called the board, according to Representative Ro
+Khanna, and President Trump, whose accounts hold between $11 million and $55 million of Nvidia
+shares according to Reuters, called Huang’s opening statement “a very truthful statement”. A low
+multiple is the market’s estimate of these risks, not proof that they are small.
+
+new compliance
+chief
+
+Exhibit 7. How far Nvidia has fallen (% change )
+-37.30%
+
+From the 6 Oct high
+
+-25.00%
+
+November
+
+-17.60%
+
+Year to date
+
+≈ 9.8× forward
+earnings (LSEG)
+-50%
+-40%
+-30%
+
+-20%
+
+-10%
+
++0%
+
+Sources: TradingKey (6 October intraday high $243.37; 9.8× forward earnings, LSEG); 24/7 Wall St. (one-month and year-to-date
+changes at 2:37 p.m. ET on 2 December). Distance from the high is Andra Markets arithmetic from $152.70.
+
+5.0 What Comes Next
+
+Four hearings in two weeks
+
+The calendar is dense. General counsel Tim Teter sat for his own closed-door interview on Wednesday,
+and Huang met Representative Jim Himes for 45 minutes. On Thursday 3 December Huang testifies in
+public to the Senate Banking Committee, where Chairman Tim Scott has asked Commerce for every
+“is informed” letter issued since January 2025. Jeffrey Kessler, who runs the Bureau of Industry and
+Security, has been asked to testify on 10 December, and Lutnick, after Scott threatened a subpoena, has
+agreed to a transcribed interview on 17 December. Secretary of State Marco Rubio called on
+Wednesday for a full investigation “so that it never happens again”. From January, when Democrats
+control the House, Meeks plans hearings with Lutnick, Rubio and others; “This is only the beginning,”
+he said. Huang has agreed to return, make employees available and preserve records.
+
+6.0 Our Reading
+
+Dec 3, 10, 17;
+January
+
+An admission that narrows the defence
+
+Tuesday did not show that Nvidia broke the law, and the DOJ has said the company is a witness. It did
+remove Nvidia’s strongest public argument, that diversion of its chips was a myth, and replaced it with
+a weaker one: that the company did not know. That defence now has to survive a chief executive who
+could not recall the basic facts of the relationship with Megaspeed, a $13.3 billion contract trail, a rack
+in a Shanghai loan file and a set of H200 approvals that followed a $25 million donation. Markets have
+priced much of this already, at under ten times earnings and with China excluded from guidance, which
+is why the stock fell 2.5% rather than 10%. Thursday’s public testimony will decide whether the
+admission becomes a turning point for compliance or the start of a larger case. This is analysis, not
+investment advice.
+Exhibit A. Claims and evidence after the House interview
+
+Question
+
+What was said
+
+Source
+
+Status
+
+Were Nvidia chips diverted
+to China?
+
+Huang ‘now agrees’ some were
+
+Rep. Meeks
+
+no transcript
+
+Same question
+
+Saw reports, did not deny;
+‘complex problem’
+
+Committee readout
+
+no transcript
+
+Did Megaspeed divert
+chips?
+
+Not ‘to the best of my knowledge’
+
+Huang’s prepared
+remarks
+
+under DOJ probe
+
+Is Nvidia a target?
+
+No, a witness
+
+AG Todd Blanche
+
+subpoenas issued
+
+Ballroom donation
+
+$25m, solicited by the
+administration
+
+Huang via Meeks
+and Mast
+
+confirmed
+
+H200 revenue share
+
+50% asked, 25% agreed
+
+Huang via Meeks
+
+not independently
+confirmed
+
+Sources: CNBC, Bloomberg, AP, Al Jazeera, TechCrunch, The Washington Sun, The Washington Post.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HUANG CONCEDES CHIPS REACHED CHINA
+
+5 OF 6
+
+the verdict
+
+Exhibit B. Calendar
+
+Date
+
+Event
+
+Why it matters
+
+2 Dec
+
+Teter closed-door interview
+
+compliance ownership
+
+3 Dec
+
+Huang testifies to Senate Banking (public)
+
+first public account under oath
+
+10 Dec
+
+Kessler (BIS) asked to testify
+
+how licences were granted
+
+17 Dec
+
+Lutnick transcribed interview
+
+Megaspeed blacklisting delay
+
+January 2027
+
+Democrat-led House hearings
+
+Lutnick, Rubio and others
+
+Sources: AP; The Company Chronicle; The Washington Sun.
+
+reading: huang moved from ‘no diversion’ to ‘some chips reached china’.
+the doj calls nvidia a witness. the stock fell 2.5%, not 10%: the market
+has priced the china loss, not yet the governance case
+Methodology and Source Notes
+Method. This report draws on accounts of the closed-door House interview of 1 December 2026 by lawmakers of both parties as
+reported by CNBC, Bloomberg, the Associated Press, Al Jazeera, TechCrunch, NPR, The Washington Post, The Washington Sun and
+The Company Chronicle; no transcript had been released at the time of writing, and the parties’ accounts differ. DOJ subpoena details
+come from Bloomberg as relayed by The Washington Sun and Fox News. Market data are intraday where marked; Wednesday’s
+Nvidia price is the 2:37 p.m. ET quote, not a confirmed close. Calculations marked Andra Markets arithmetic use rounded published
+figures. Data as of 22:00 CET, 2 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. CNBC; Bloomberg; Associated Press via News4JAX; Al Jazeera; TechCrunch; NPR; The Washington Post; The
+Washington Sun; The Company Chronicle; Reuters via TrendForce; The Motley Fool; 24/7 Wall St.; TradingKey; HDFC Sky; The
+Library Estate; BNN Bloomberg; Nvidia 10-Q and 8-K filings; Andra Markets 2026-136, 2026-138, 2026-147 and 2026-149.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HUANG CONCEDES CHIPS REACHED CHINA
+
+6 OF 6

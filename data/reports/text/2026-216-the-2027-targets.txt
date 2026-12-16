@@ -1,0 +1,858 @@
+Andra Markets · Global Markets Research
+US Equities · Outlook
+
+Thematic Research
+Report No. 2026-216 · Tuesday, 15 December 2026
+
+Strategy · Wall Street’s 2027 S&P 500 targets, closes of 14 December
+
+Twelve Targets, No Bear: What
+Wall Street’s 2027 Outlooks
+Assume
+Twelve major strategists have published year-end targets for the S&P 500 in 2027. They
+range from 7,800 to 9,000, average 8,496 and all sit above Monday’s close of 6,984.58.
+They agree on earnings, about $423 a share, and differ on the multiple. This report sets out
+the targets, the consensus behind them, the valuation they start from and what they assume
+about the Fed and AI.
+Global Markets Research · Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The S&P 500 closed at 6,984.58 on 14 December, up 2.0% this year and 10.7%
+
+EPS spread
+8.5%; targets
+15.4%
+
+below its 6 October record. Against that, the twelve year-end targets for 2027 we track average 8,496, a
+gain of 21.6%; the most cautious, Bank of America’s 7,800, still implies 11.7% and the highest,
+Deutsche Bank’s 9,000, 28.9%. The strategists barely disagree about earnings: their 2027 forecasts run
+from $400 to $434 a share, an average of $423, in line with FactSet’s bottom-up consensus of 16.3%
+growth after 34.4% this year. What separates them is the multiple. The targets put the index at 18.6 to
+21.2 times 2027 earnings, while FactSet’s forward P/E has fallen to 16.6, from 22.2 in January. The
+outlooks are a bet that the de-rating of the autumn reverses while the Fed keeps raising rates; earnings
+alone do not get the index to 8,500.
+Average 2027 target, 12
+
+Range of targets
+
+Consensus 2027 EPS
+
+Forward 12-month P/E
+
+firms
+
+7,800-9,000
+
+growth
+
+16.6
+
+8,496
++21.6% from 6,984.58 on
+14 Dec; median 8,600
+
+BofA lowest, Deutsche
+Bank highest
+
++16.3%
+FactSet, 11 Dec; +34.4%
+for 2026
+
+avg 8,496
+= +21.6%
+
+fwd P/E 16.6
+(22.2 in Jan)
+
+FactSet, 10 Dec; 10-year
+average 19.1
+
+Exhibit 1. The S&P 500 in 2026, against the lowest 2027 target, with the 10-year Treasury yield
+S&P 500 (R1) 6,985
+
+record 7,818.93
+6 Oct
+
+8,000
+
+lowest 2027 target 7,800
+
+7,500
+6,985
+7,000
+
+the lowest target is the October record
+now 6,984.58, −10.7% from the top
+
+6,500
+
+10-year Treasury yield (%)
+4.0
+
+10-yr 5.31%
+peak, Oct
+
+2.0
+0.0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of ^GSPC and ^TNX, 31 December 2025 to 14 December 2026. Lowest target: Bank of America, 24
+November, as compiled by TKer and reported by FinanceFeeds (secondary). Lower panel: 10-year yield, %.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 TARGETS
+
+1 OF 6
+
+1.0 The Targets: Twelve Gains
+lowest: BofA
+7,800 = +11.7%
+
+From 7,800 to 9,000
+
+The outlook season ran from UBS on 10 November to Citi on 2 December, and it coincided with the
+steepest part of the autumn fall: the S&P 500 lost 4.36% on 5 November and 3.70% on 20 November
+while the notes were being written. None of the twelve firms in Exhibit A expects a fall in 2027.
+The lowest target, Bank of America’s 7,800, is roughly where the index stood at the end of September;
+Savita Subramanian’s team gives a bull case of 8,500 and a bear case of 6,600, and its advice is ‘don’t
+risk it with single stocks, just buy the index’. At the top, Deutsche Bank, UBS and Fundstrat sit at
+8,900 to 9,000. The middle of the distribution is crowded: Morgan Stanley, Barclays and Goldman
+Sachs all chose 8,700, and JPMorgan and Wells Fargo 8,200. The average is 8,496 and the median
+8,600, close to a Reuters poll of 14 strategists that averaged about 8,493.
+
+highest: DB
+9,000 = +28.9%
+
+Exhibit A. Wall Street’s 2027 year-end targets for the S&P 500
+
+Firm
+
+Date of note
+
+2027 target
+
+2027 EPS
+
+Target ÷ EPS
+
+From 14 Dec
+
+Bank of America
+
+24 Nov
+
+7,800
+
+$420
+
+18.6x
+
++11.7%
+
+RBC Capital Markets
+
+23 Nov
+
+8,050
+
+$429
+
+18.8x
+
++15.3%
+
+Wells Fargo
+
+16 Nov
+
+8,200
+
+$425
+
+19.3x
+
++17.4%
+
+JPMorgan
+
+24 Nov
+
+8,200
+
+$430
+
+19.1x
+
++17.4%
+
+Citi
+
+2 Dec
+
+8,300
+
+$415
+
+20.0x
+
++18.8%
+
+Societe Generale
+
+20 Nov
+
+8,500
+
+$400
+
+21.3x
+
++21.7%
+
+Morgan Stanley
+
+16 Nov
+
+8,700
+
+$420
+
+20.7x
+
++24.6%
+
+Barclays
+
+16 Nov
+
+8,700
+
+$434
+
+20.0x
+
++24.6%
+
+Goldman Sachs
+
+17 Nov
+
+8,700
+
+$415
+
+21.0x
+
++24.6%
+
+UBS Investment Bank
+
+10 Nov
+
+8,900
+
+$430
+
+20.7x
+
++27.4%
+
+Fundstrat
+
+29 Nov
+
+8,900
+
+$427
+
+20.8x
+
++27.4%
+
+Deutsche Bank
+
+23 Nov
+
+9,000
+
+$430
+
+20.9x
+
++28.9%
+
+8,496
+
+$423
+
+20.1x
+
++21.6%
+
+Average
+
+Sources: TKer compilation via FinanceFeeds, 8 December 2026; CEO Economy and Investing.com reports of the notes (all secondary).
+Target ÷ EPS and the change from 14 December are Andra Markets arithmetic. UBS Global Wealth Management, a separate arm, has
+8,200.
+
+FactSet bottomup: 9,045
+
+Two cautions before reading too much into the level. First, the same desks were optimistic a year ago:
+their targets for the end of 2026 ranged from about 7,100 to 8,000, and the index is below all of them
+with two weeks left, even though earnings beat every forecast. Second, analysts who follow individual
+companies are more bullish still. FactSet’s bottom-up target, the sum of the 12-month price targets on
+every member, is 9,045.40, 28.4% above the 10 December close. A year ago the same measure was
+8,016.78, an overestimate of 13.8%, and over twenty years it has overshot by 5.4% on average. The
+strategists’ numbers are a compass, as RBC’s Lori Calvasina put it, not a GPS.
+Exhibit 2. Gain implied by each firm’s 2027 year-end S&P 500 target from the close of 14 December 2026 (%)
++11.7
+
+Bank of America
+
+every bar a
+gain: no bear
+in the panel
+
+average +21.6%
+
++15.3
+
+RBC
+Wells Fargo
+
++17.4
+
+JPMorgan
+
++17.4
++18.8
+
+Citi
+
++21.7
+
+Societe Generale
+Morgan Stanley
+
++24.6
+
+Barclays
+
++24.6
+
+Goldman Sachs
+
++24.6
+
+UBS
+
++27.4
+
+Fundstrat
+
++27.4
++28.9
+
+Deutsche Bank
+0.0
+
++5.0
+
++10.0
+
++15.0
+
++20.0
+
++25.0
+
++30.0
+
+Sources: firms’ targets as compiled by TKer (Sam Ro) and reported by FinanceFeeds, 8 December 2026 (secondary; not checked against
+the firms’ own notes); Yahoo Finance close of 14 December, 6,984.58. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 TARGETS
+
+2 OF 6
+
+2026 targets:
+7,100-8,000;
+index 6,984.58
+
+1.5 Where They Agree: Earnings
+FactSet CY27
++16.3%
+
+$400 to $434
+
+The twelve EPS forecasts span just 8.5% from lowest to highest, against 15.4% for the targets. That
+consensus is anchored in the companies’ analysts. FactSet’s Earnings Insight of 11 December puts S&P
+500 earnings growth at 34.4% for 2026, the highest since 2021, on revenue growth of 13.7% and a
+record net margin of 15.5%, and at 16.3% for 2027 on revenue growth of 10.0%. The estimates are still
+rising, which is unusual for December. The bottom-up estimate for the fourth quarter has risen 1.5%
+since 30 September, to $94.89, when over five years it has typically fallen 2.3% during a quarter, and
+in the fiscal-year guidance companies have issued, positive revisions outnumber negative 184 to 87.
+FactSet’s 2027 growth figure was 13.6% in early August and has been raised in most weeks since.
+Dividing the 10 December close by the forward P/E gives forward earnings of about $424, almost
+exactly the strategists’ average: on profits, Wall Street is one voice.
+
+Q4 EPS est.
++1.5% in qtr
+(normal −2.3%)
+
+Exhibit 3. Consensus S&P 500 earnings growth for 2027 by quarter and for the year (%, year on year)
+
++20.5%
+
++21.3%
+
++19.8%
+
+20.0%
+
+Q2 dip: the
+base, not a
+slowdown?
+
++16.3%
+
+15.0%
+10.0%
++4.0%
+
+5.0%
+0.0%
+
+Q1 2027
+
+Q2 2027
+
+Q3 2027
+
+Q4 2027
+
+CY 2027
+
+Sources: FactSet Earnings Insight, 11 December 2026 (bottom-up estimates; blended growth rates). The quarterly profile reflects how
+2026’s gains fell by quarter.
+
+2.0 Where They Differ: The Multiple
+low four:
+$426 at 18.9x
+
+18.6x to 21.2x
+
+If earnings are agreed, the targets are a statement about valuation. Dividing each target by the same
+firm’s 2027 EPS gives the multiple it expects investors to pay at the end of next year (Exhibit 4).
+The four lowest targets average EPS of $426 and a multiple of 18.9; the eight highest average $421 and
+20.7. The bears, in other words, are slightly more optimistic about profits and much less about what
+they are worth. Societe Generale is the clearest case: the lowest EPS in the panel, $400, and the highest
+multiple, 21.3. Morgan Stanley’s Mike Wilson, who raised his target from 8,000 to 8,700, frames it
+differently, as 19 times forward earnings of $458 at the end of 2027, which builds in 2028 growth.
+Either way, every firm assumes a multiple above today’s.
+Exhibit 4. Each firm’s 2027 target divided by its own 2027 EPS forecast (times)
+
+today: 16.6
+on fwd EPS
+
+Target ÷ 2027 EPS
+20.0
+
+18.6
+
+18.8
+
+19.3
+
+19.1
+
+BofA
+
+RBC
+
+Wells
+
+JPM
+
+20.0
+
+21.2
+
+20.7
+
+20.0
+
+SocGen
+
+MS
+
+Barclays
+
+21.0
+
+20.7
+
+20.8
+
+20.9
+
+GS
+
+UBS
+
+Fundstrat
+
+DB
+
+15.0
+10.0
+5.0
+0.0
+
+Citi
+
+Sources: targets and EPS as in Exhibit A (secondary). Andra Markets arithmetic. For comparison, FactSet’s forward 12-month P/E was
+16.6 on 10 December and its 10-year average 19.1.
+
+2.5 The Starting Point: A De-Rated Market
+price −7.9%
+fwd EPS +5.1%
+since 30 Sep
+
+22.2 to 16.6
+
+The case for the targets is that the market is cheaper than it has been for years. FactSet’s forward 12month P/E for the S&P 500 was 22.2 in January, 19.0 at the end of September and
+16.6 on 10 December, below its five-year average of 19.7 and its ten-year average of 19.1; Deutsche
+Bank notes that multiples are the lowest since April 2025. The fall is almost entirely a fall in prices
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 TARGETS
+
+3 OF 6
+
+top eight:
+$421 at 20.7x
+
+with earnings rising underneath: since 30 September the index price is down 7.9% and forward EPS up
+5.1%. Technology shows it most sharply, its price down 20.8% since the end of September while its
+earnings estimates rose 3.9%. Sectors with the least AI exposure now carry the highest multiples,
+consumer discretionary at 23.7 and staples at 23.1, while energy trades at 12.0 and financials at 14.1.
+On the strategists’ arithmetic, a return to the ten-year average on $423 of earnings is 8,080; the average
+target needs a multiple of 20, a full year above the market’s ten-year norm.
+
+IT: price −20.8%
+EPS +3.9%
+
+Exhibit 5. Forward 12-month P/E of the S&P 500 in 2026, weekly, with its five- and ten-year averages
+
+5-yr avg 19.7
+10-yr avg 19.1
+
+Forward 12-month P/E
+22
+
+20
+
+18
+
+price falls, earnings rise
+
+16
+Apr 2026
+
+Jul 2026
+
+17
+
+Oct 2026
+
+Sources: FactSet Earnings Insight, weekly editions of 9 January to 11 December 2026 (ratio as of the prior close); averages as stated in
+the 11 December edition. Weeks without an edition are omitted.
+
+3.0 The Fed in the Targets
+Fed 4.00-4.25%
+2027 dot 4.6%
+
+Hikes, not cuts
+
+Unlike a year ago, the outlooks are written for a tightening Fed. The Federal Reserve raised its range to
+4.00-4.25% on 9 December and its median projection has two more quarter-point increases in 2027, to
+4.6% (Andra Markets 2026-154); November’s CPI was 3.7%. Most notes went to press before that
+meeting and broadly assume the same path. Societe Generale expects the last hike in March;
+JPMorgan’s Dubravko Lakos-Bujas names several hikes as the main risk to an otherwise intact ‘AI
+supercycle’. The bond market offers the targets some support. FactSet’s P/E implies an earnings yield
+of 6.0%, 1.1 points above the 10-year Treasury yield of 4.93% on 10 December; in the second week of
+October the gap was zero, as Exhibit 6 shows. Stocks have rebuilt a premium over bonds by falling,
+not because yields came down far.
+
+SocGen: last
+hike March
+
+Exhibit 6. S&P 500 forward earnings yield and the 10-year Treasury yield in 2026, weekly (%), with the gap between
+them
+
+Forward earnings yield
+
+10-year Treasury yield
+
+6.0%
+
+6.0%
+
+5.0%
+
+4.9%
+
+gap 0.0 in
+Oct; 1.1 now
+
+4.0%
+Gap (pts)
+
+1.0
+0.5
+0.0
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: FactSet Earnings Insight (earnings yield = 100 ÷ forward 12-month P/E); Yahoo Finance ^TNX close of the day before each
+edition. Lower panel: earnings yield minus 10-year yield, points. Andra Markets arithmetic.
+
+3.5 The AI in the Targets
+Mag 7 +54.8%
+other 493
++27.7%
+
+Seven companies, 2027’s swing factor
+
+The second assumption is that AI spending keeps paying. In FactSet’s numbers the seven largest
+technology companies grew earnings by 54.8% this year and the other 493 by 27.7%, so a large part of
+2027’s consensus still rests on the same names whose shares led the autumn fall. The strategists split
+on this more than on anything else. Barclays’ Venu Krishna, who cut his target to 8,700, writes that
+‘2027 hinges on earnings, and earnings hinge on chips’. JPMorgan calls the AI supercycle intact. Bank
+of America is the doubter, citing ‘fading earnings and margin visibility’ and questions over the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 TARGETS
+
+4 OF 6
+
+‘earnings hinge
+on chips’
+
+durability of the AI investment cycle, and warns that a wave of AI listings could add supply of shares
+just as buybacks slow. Morgan Stanley puts industrials first among sectors, a way to own the capex
+rather than the spenders. UBS’s wealth arm, at 8,200, cut US stocks to neutral on 18 November.
+
+4.0 What Comes Next
+watch: Q4
+guidance in
+January
+
+Rates, results, revisions
+
+The targets will be tested first by the things they agree on. The fourth-quarter reporting season starts
+with the banks in mid-January and is where 2027 guidance arrives; FactSet expects growth of 29.4%
+for the quarter. A cut to 2027 estimates of even 5% would take the average EPS to about $402, the
+bottom of the panel. The Fed’s January meeting decides the other half: a third hike with inflation at
+3.7% would argue against the higher multiples, a pause in front of easing inflation for them.
+Exhibit 7 is the number to follow through January. FactSet’s consensus for 2027 earnings growth fell
+from 17.5% in mid-July to 13.6% in early August, as second-quarter results lifted the 2026 base, then
+24.5% and now 34.4%, faster than the 2027 forecasts, and has climbed back to 16.3% since. Since
+mid-September it has fallen in only two weekly editions, by 0.2 points each time, while 2026 growth
+rose from 31.6% to 34.4%. A turn down in these weekly figures would be the first sign that the targets’
+agreed half is wrong.
+
+13.6% (7 Aug)
+→ 16.3%
+
+Exhibit 7. Consensus S&P 500 earnings growth for calendar 2027, weekly since June 2026 (%)
+CY 2027 EPS growth, FactSet consensus
+
+the agreed
+half: still
+rising
+
+18.0%
+17.0%
+16.3%
+
+16.0%
+15.0%
+14.0%
+
+August: the 2026 base jumps
+
+13.0%
+12.0%
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+Sources: FactSet Earnings Insight, weekly editions of 12 June to 11 December 2026; editions that did not state the 2027 figure are
+omitted.
+
+Exhibit B. The calendar for the 2027 targets
+
+Date
+
+Event
+
+Why it matters
+
+18 Dec
+
+Quarterly index rebalance; options and futures expiry
+
+heavy, mechanical session
+
+13 Jan 2027
+
+US CPI for December
+
+inflation against a 4.6% dot
+
+mid-Jan
+
+Bank results open the Q4 season
+
+first 2027 guidance
+
+26-27 Jan
+
+FOMC decision
+
+a third hike, or a pause
+
+late Jan-Feb
+
+Microsoft, Meta, Alphabet, Amazon, Apple; Nvidia late Feb
+
+AI capex and the Mag 7’s 2027
+
+Sources: Federal Reserve; BLS and Census release calendars; FactSet. Company dates are expected, not yet confirmed.
+
+5.0 Our Reading
+our range:
+7,600-8,300
+
+Agree on profits, doubt the multiple
+
+We think the strategists are right about direction and generous about valuation. Earnings growth in the
+mid-teens is a reasonable base: estimates are rising, margins are at a record and the forward P/E has
+fallen far enough to absorb disappointment. But a multiple of 20 at the end of a year in which the Fed
+raises rates twice is not our central case. At 18 to 19.5 times $423, the multiples of the most cautious
+firms, the index would end 2027 between about 7,600 and 8,250, a gain of 9% to 18%, and that is
+where we would place it. The risk to the upside is a pause by the Fed in the first quarter; to the
+downside, 2027 guidance in January that cuts the $423 itself. A year ago every target was too high; this
+year the index starts lower, cheaper and with the same optimism.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 TARGETS
+
+5 OF 6
+
+risk: EPS
+cuts in Jan
+
+Exhibit C. Where the S&P 500 ends 2027 for a given EPS and multiple
+
+2027 EPS
+
+at 16.6x (today)
+
+at 18.0x
+
+at 19.1x (10-yr avg)
+
+at 20.1x (targets)
+
+$400 (−5% vs consensus)
+
+6,640
+
+7,200
+
+7,640
+
+8,040
+
+$423 (strategists’ average)
+
+7,022
+
+7,614
+
+8,079
+
+8,502
+
+$445 (+5%)
+
+7,387
+
+8,010
+
+8,500
+
+8,944
+
+Sources: Andra Markets arithmetic on the strategists’ average EPS (Exhibit A) and FactSet multiples. Index level = EPS × multiple;
+rounded. Compare with 6,984.58 on 14 December.
+
+reading: they agree on $423 and argue about the multiple. direction
+right, 8,500 generous; we would place 2027 at 7,600-8,250
+Methodology and Source Notes
+Method. Strategists’ targets, EPS forecasts and dates come from TKer’s compilation as reported by FinanceFeeds on 8 December
+2026, with quotes and bull and bear cases from CEO Economy (29 November) and Investing.com via Yahoo Finance (20 November),
+and the Reuters poll as reported; these are secondary sources and have not been checked against the firms’ own notes, which are not
+public. Earnings growth, revisions, margins, guidance counts, forward and sector P/E ratios and the bottom-up target are from FactSet
+Earnings Insight (11 December 2026 and earlier weekly editions), a primary source for those figures. Index levels and the 10-year
+yield are Yahoo Finance closes of ^GSPC and ^TNX to 14 December 2026. Implied gains, target ÷ EPS, earnings yields and our range
+are Andra Markets arithmetic; forward EPS of about $424 is the 10 December close divided by FactSet’s rounded P/E. Fed figures are
+from Andra Markets 2026-154. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. FactSet Earnings Insight; TKer via FinanceFeeds; CEO Economy; Investing.com; Reuters (as reported); Yahoo
+Finance; Federal Reserve; US Bureau of Labor Statistics; Andra Markets 2026-154 and 2026-202.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 TARGETS
+
+6 OF 6

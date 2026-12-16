@@ -1,0 +1,960 @@
+Andra Markets · Global Markets Research
+US Equities · Quantum Computing
+
+Thematic Research
+Report No. 2026-259 · Tuesday, 15 December 2026
+
+Analysis · third-quarter 10-Qs, closes of Monday 14 December
+
+Quantum Stocks in 2026: More
+Shares, More Cash, Less Value
+The four pure-play quantum stocks lost between 37% and 67% this year while the Nasdaq
+100 rose 3%. This report reads their third-quarter filings: revenue that is still tiny outside
+IonQ, share counts that have more than doubled since 2023, cash piles that now cover
+years of losses, what IBM, Google and Microsoft showed on the technology, the
+government money, and valuation against revenue.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. IonQ, Rigetti, D-Wave and Quantum Computing Inc. ended 14 December down
+
+QCi below
+its cash
+
+36.7%, 54.9%, 67.0% and 48.5% for the year, and 65% to 82% below their October 2025 peaks. The
+businesses did not shrink; the price of the promise did. Outside IonQ, whose $173.8 million third
+quarter was swollen by the SkyWater foundry it bought in July, the three others together booked
+$15.4 million of revenue in the quarter. Their share counts are 2.3 to 2.9 times what they were at the
+end of 2023, and the money raised now sits on their balance sheets: Quantum Computing Inc. trades
+below its $1.3 billion of cash. Washington became a shareholder in September, taking stock in Rigetti,
+D-Wave and Quantinuum for $100 million CHIPS awards each, and DARPA moved IonQ and IBM,
+not Rigetti or D-Wave, to the final stage of its benchmarking programme. Rigetti and D-Wave still
+trade above 200 times trailing revenue. We prefer IonQ, the one with revenue, to the rest, and would
+buy none of them for the technology news alone.
+D-Wave Quantum, 2026
+
+IonQ revenue, Q3 2026
+
+Shares vs end-2023
+
+Cash and investments
+
+−67.0%
+
+$173.8m
+
+2.3-2.9x
+
+$6.0bn
+
+$8.62 on 14 Dec; $26.15 at
+end-2025
+
++336%; $83.5m of it
+SkyWater foundry
+
+IonQ, Rigetti, D-Wave, QCi
+
+the four, 30 Sep; IonQ pro
+forma $3.7bn
+
+Exhibit 1. IonQ, Rigetti, D-Wave and Quantum Computing Inc. against the Nasdaq 100 in 2026 (31 December 2025 =
+100), with the average of the four minus the index
+QCI (R1) 51
+
+RIGETTI (R1) 45
+
+D-WAVE (R1) 33
+
+IONQ (R1) 63
+
+NASDAQ 100 (R1) 103
+
+IonQ high $72.07, 29 May
+
+150
+125
+103
+100
+
+75
+
+63
+51
+50
+45
+33
+
+20 Nov: the year's lows
+
+25
+
+Average of the four minus Nasdaq 100 (pts)
+
+gap now
+−54.6 pts
+
+0
+−25
+−50
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of IONQ, RGTI, QBTS, QUBT and the Nasdaq 100, 31 December 2025 to 14 December 2026. Lower
+panel: simple average of the four rebased prices minus the Nasdaq 100, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUANTUM STOCKS IN 2026
+
+1 OF 6
+
+pure plays
+−37% to −67%
+
+RGTI, QBTS
+>200x sales
+
+late-May
+rebound, then
+halved
+
+1.0 The Quarter: One Company With Revenue
+IonQ guide
+$505-515m
+
+Third quarter 2026
+
+IonQ reported third-quarter revenue of $173.8 million, up 336%, and raised its 2026 guidance to $505515 million. Half of the quarter was not quantum computing: $83.5 million came from SkyWater, the
+Minnesota chip foundry IonQ bought on 31 July for $1.94 billion, half of it in cash. The IonQ Platform
+segment grew 127% to $90.3 million on deliveries of its Tempo systems, sensing and space products.
+The company still lost $433 million from operations; a $896 million gain on the falling value of its
+own warrants turned that into a GAAP profit of $564 million. The other three are a different scale.
+Rigetti booked $1.4 million, down 28%, and expects about $20 million for the year only if India’s CDAC accepts a system in the fourth quarter. D-Wave booked $4.5 million, up 21%, and Quantum
+Computing Inc. $9.5 million, nearly all from photonics and packaging businesses it bought in the first
+half. Quarterly revenue at all three is lumpy because one system sale can double a year: D-Wave’s
+2025 was made by a $15.0 million first quarter.
+
+Rigetti Q3
+$1.4m, −28%
+
+Exhibit 2. Quarterly revenue of Rigetti, D-Wave and Quantum Computing Inc., first quarter 2025 to third quarter
+2026 ($ million)
+Rigetti
+
+D-Wave
+
+Quantum Computing Inc.
+
+QCi: bought
+its revenue
+
+15.0
+
+15.0
+12.5
+
+9.5
+
+10.0
+7.5
+5.0
+2.5
+0.0
+
+3.1
+1.9
+
+1.8
+
+1.5
+
+Q1 25
+
+1.9
+0.4
+
+0.1
+
+0.0
+
+Q2 25
+
+2.9
+
+2.8
+
+5.5
+
+5.1
+
+4.4
+
+3.7
+
+3.7
+
+4.5
+3.1
+1.4
+
+0.2
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: company 10-Q and 10-K filings via SEC EDGAR (XBRL); fourth-quarter 2025 derived as full year less nine months. IonQ, not
+shown, reported $7.6m, $20.7m, $39.9m, $61.9m, $64.7m, $80.1m and $173.8m over the same quarters.
+
+Exhibit A. Third quarter 2026 at the five listed quantum companies ($ million)
+
+Company
+IonQ
+
+Q3
+revenue
+
+y/y
+
+Q3 operating
+loss
+
+9M operating
+cash flow
+
+Cash and
+investments, 30 Sep
+
+Backlog
+
+173.8 +336%
+
+−433.1
+
+−570.3
+
+1,662 (3,652 pro
+forma)
+
+RPO
+1,200
+n.d.
+
+Rigetti
+
+1.4
+
+−28%
+
+−33.2
+
+−49.1
+
+497.1
+
+D-Wave
+
+4.5
+
++21%
+
+−53.5
+
+−109.0
+
+503.4 RPO 38.3
+
+Quantum
+Computing Inc.
+
+9.5
+
+n.m.
+
+−28.6
+
+−35.0
+
+1,297.8
+
+39.1
+
+Quantinuum
+
+9.1 +233%
+
+−132.8
+
+n.d.
+
+1,936.1
+
+n.d.
+
+Sources: third-quarter 2026 10-Q filings and earnings releases (8-K exhibits) via SEC EDGAR. IonQ pro forma adds the $1.99bn net
+proceeds of the 16 October offering. QCi cash excludes accrued interest. n.d. = not disclosed; n.m. = not meaningful (QCi Q3 2025
+revenue $0.4m).
+
+2.0 The Share Count: Paid For in Stock
+IonQ: 2.26x
+the shares of
+end-2023
+
+Dilution as the business model
+
+The rally of 2024-25 was used to sell stock, and the selling is the main thing these companies have
+done well. Rigetti and D-Wave sold $347 million and $537 million through at-the-market programmes
+in the first nine months of 2025; IonQ raised money in July and October 2025 and again this October,
+when it sold 20.5 million shares and 29.5 million pre-funded warrants at $40.00, raising $1.99 billion,
+with 100 million Series C warrants struck at $69.46 attached. In 2026 the currency changed from cash
+to acquisitions. IonQ paid $879 million of the SkyWater price in stock and all of the $1.3 billion for
+Elisity, a zero-trust security company, after which 34.6 million shares were registered for resale. DWave issued 10.4 million shares for Quantum Circuits in January and on 8 December agreed to buy
+Davidson Technologies, a defence contractor with more than $100 million of revenue, terms
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUANTUM STOCKS IN 2026
+
+2 OF 6
+
+warrants at
+$69.46, $99.88
+and $155
+
+undisclosed. None of IonQ’s 179 million warrants is in the money at $28.40, so the dilution still to
+come is the dilution these companies choose, not the one they owe.
+Exhibit 3. Shares outstanding at the end of 2023, 2024 and 2025 and at the latest filing date (million)
+End-2023
+
+End-2024
+
+500
+
+End-2025
+
+400
+
+363
+
+331
+
+207
+
+QCi ×2.9
+since 2023
+
+380
+
+359
+
+343
+
+284
+
+300
+200
+
+Latest
+
+467
+
+267
+224
+
+222
+161
+
+147
+
+227
+
+129
+78
+
+100
+0
+
+IonQ
+
+Rigetti
+
+D-Wave
+
+Quantum Computing Inc.
+
+Sources: 10-K and 10-Q balance sheets and cover pages via SEC EDGAR. Latest: IonQ 28 October plus the 34.6 million Elisity shares
+registered for resale on 13 November; Rigetti 6 November; D-Wave 13 November including 3.2 million exchangeable shares; QCi 6
+November. Excludes pre-funded warrants.
+
+Exhibit B. The year’s share issuance, by deal
+
+Date
+
+Company
+
+Deal
+
+Shares (m)
+
+Price or value
+
+20 Jan
+
+D-Wave
+
+Quantum Circuits, cash and stock
+
+10.4
+
+$538.5m in all
+
+4 Jun
+
+Quantinuum
+
+IPO on Nasdaq (QNT)
+
+28.0
+
+$60.00; $1.68bn
+
+31 Jul
+
+IonQ
+
+SkyWater, cash and stock
+
+n.d.
+
+$879m of stock
+
+8 Sep
+
+Rigetti
+
+CHIPS award, shares to Commerce
+
+7.74
+
+$12.92
+
+8 Sep
+
+D-Wave
+
+CHIPS award, shares to Commerce
+
+7.10
+
+$14.09
+
+8 Sep
+
+Quantinuum
+
+CHIPS award, shares to Commerce
+
+2.37
+
+about $42
+
+16 Oct
+
+IonQ
+
+Underwritten offering, J.P. Morgan
+
+20.5 + 29.5 PFW
+
+$40.00; $1.99bn net
+
+3 Nov
+
+IonQ
+
+Elisity, all stock
+
+34.6 (resale)
+
+$1.3bn incl. earnout
+
+Sources: D-Wave, Rigetti and IonQ 10-Qs for the third quarter (business combinations, equity notes, subsequent events); Quantinuum 8-K
+of 8 September and IPO terms as reported; IonQ 8-K of 13 November. PFW = pre-funded warrants. CHIPS shares were issued for the full
+$100m award, paid only as milestones are met.
+
+3.0 Cash on Hand: The Money Is Already Raised
+QCi cash
+108% of
+market value
+
+Runway, not rescue
+
+The consequence of all that selling is that none of these companies needs the market soon. At the end
+of September the four held $6.0 billion of cash and investments on the IonQ pro forma basis, against
+operating cash outflows of $763 million in nine months, most of it IonQ’s. Rigetti burned $49 million
+and holds $497 million with no debt; D-Wave burned $109 million and holds $503 million, down from
+$884 million at the end of 2025 after paying $256 million in cash for Quantum Circuits. Quantum
+Computing Inc. is the oddity: its $1.30 billion of cash and investments is worth more than its $1.20
+billion market value, so the market assigns a negative value to the business. A runway of many years is
+the strongest thing on these balance sheets, and it changes what an investor is buying: not a company
+that may run out of money, but a pile of cash run by managers who have shown they will spend it on
+acquisitions and pay for more with stock.
+
+burn: IonQ
+$570m in
+9 months
+
+Exhibit 4. Market value on 14 December against cash and investments at 30 September 2026 ($ billion)
+Market value
+15.0
+
+13.5
+
+Cash and investments
+13.3
+
+EV ≈ −$0.1bn
+at QCi
+
+10.0
+
+5.0
+
+3.6
+
+3.4
+
+3.3
+
+1.9
+0.5
+
+0.0
+
+Quantinuum
+
+IonQ
+
+Rigetti
+
+0.5
+
+1.2
+
+1.3
+
+D-Wave
+
+Quantum
+Computing Inc
+Sources: Yahoo Finance closes of 14 December times shares at the latest filing date (Quantinuum Class A and B); cash, cash equivalents
+and investments from the third-quarter 10-Qs; IonQ pro forma for the October offering. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUANTUM STOCKS IN 2026
+
+3 OF 6
+
+4.0 What IBM, Google and Microsoft Showed
+IBM: ‘the year
+of advantage’
+
+Progress, still pre-fault-tolerant
+
+The technology moved this year, and most of the movement came from the giants. IBM said on 11
+November that 2026 delivered verifiable quantum advantage, meaning computations beyond classical
+methods whose results can be checked, on its 120-qubit Nighthawk processor, which now runs circuits
+of more than 7,500 operations; it plans to link two 520-qubit Nighthawk r3 chips in 2027 and to deliver
+Starling, a fault-tolerant machine of about 100 million operations, in 2029. Google published two
+error-correction results on its 105-qubit Willow chip: a reinforcement-learning controller that holds a
+distance-7 logical qubit at 7.7 errors in 10,000 cycles while the hardware drifts, and magic-state
+cultivation in Science in October, cutting the error of a key ingredient of fault-tolerant computing
+about 40-fold. Microsoft unveiled Majorana 2 on 2 June, claiming topological qubits that last 20
+seconds on average and a scalable machine by 2029; physicists remain sceptical, as they were of
+Majorana 1. None of this is a useful, fault-tolerant computer, and the timetable that matters, 2029 at the
+earliest, is three years away.
+
+Starling,
+fault-tolerant,
+2029
+
+Exhibit C. The year in quantum hardware: what was shown, by whom
+
+Who
+
+Date
+
+Result
+
+What it does not show
+
+IBM
+
+11 Nov
+
+advantage claims on Nighthawk r2 (120 qubits, 7,500+ ops)
+
+fault tolerance; due 2029
+
+Google
+
+Jul
+
+RL-tuned distance-7 surface code, 7.7e-4 errors per cycle
+
+a useful algorithm at scale
+
+Google
+
+Oct
+
+magic-state cultivation, ~40x lower error (Science)
+
+a logical gate set at scale
+
+Microsoft
+
+2 Jun
+
+Majorana 2; 20-second mean qubit lifetime claimed
+
+independent confirmation
+
+IonQ
+
+Q3
+
+DARPA QBI Stage C, the only trapped-ion firm
+
+a fault-tolerant system
+
+Rigetti
+
+Q3
+
+99.5% median two-qubit fidelity at 108 qubits
+
+error correction at scale
+
+D-Wave
+
+Q3
+
+gate-model simulator beta; annealer deliveries
+
+a gate-model machine
+
+Sources: IBM Quantum, ‘The year of advantage’ (11 November 2026); Google Quantum AI papers as reported by The Quantum Insider
+and others (Nature, July; Science, October); Microsoft announcement of 2 June as reported; IonQ, Rigetti and D-Wave Q3 2026 releases.
+The big-tech results are company claims, not independently replicated.
+
+5.0 Government Money: Washington Takes Equity
+$100m each,
+paid on
+milestones
+
+Grants for shares
+
+The biggest change in the industry’s funding is that the US government now owns part of it. On 4
+September the Commerce Department signed CHIPS Act agreements worth up to $100 million each
+with Rigetti, D-Wave and Quantinuum, and took shares for the full amount up front: 7.74 million
+Rigetti shares at $12.92, 7.10 million D-Wave shares at $14.09 and 2.37 million of Quantinuum’s. The
+money arrives in tranches; Rigetti had $43.9 million available on signing, D-Wave had drawn nothing
+by 30 September, and Commerce can claw payments back and holds march-in rights over the
+intellectual property. At $9.98 and $8.62 the government is already under water on both. DARPA’s
+Quantum Benchmarking Initiative is the other test: in October it moved IBM, IonQ, Atom Computing
+and Diraq to Stage C, joining Microsoft and PsiQuantum, with up to $300 million available to IonQ
+through 2029. Rigetti, D-Wave and Quantum Computing Inc. are not in the final stage. Smaller
+contracts continue: IonQ’s $28 million DARPA clock order, Rigetti’s £8.5 million UK testbed and
+QCi’s $31 million THAAD-related order on 7 December.
+The stakes are small but visible. The 7.74 million Rigetti shares are 2.3% of the company, the 7.10
+million D-Wave shares 1.9% and the 2.37 million Quantinuum shares 0.9%. At the closes of 14
+December they are worth $77 million, $61 million and $120 million against $100 million pledged to
+each company, so on paper Commerce is down on two of its three quantum positions. The bigger effect
+is on the share register: a federal holder makes these names easier to own for funds that follow
+Washington’s lead, and harder for the companies to walk away from the milestones written into the
+awards. None of the three awards pays out on revenue: they pay on technical milestones, which is why
+Washington’s money, like the market’s, is a bet on the roadmap rather than on what these companies
+sell today. IonQ, the one company with real revenue, is not among the three.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUANTUM STOCKS IN 2026
+
+4 OF 6
+
+DARPA final
+stage: IBM,
+IonQ, not RGTI
+
+Exhibit 5. Quantum stocks, Quantinuum since its IPO, the giants and the Nasdaq 100: change in 2026 to 14 December
+(%)
++10.4%
+
+Defiance Quantum ETF (QTUM)
++2.8%
+
+Nasdaq 100
+−8.6%
+
+IBM
+
+−11.5%
+
+Microsoft
+Alphabet (GOOGL)
+
+−14.8%
+
+Quantinuum (from $60 IPO price)
+
+−15.4%
+−36.7%
+
+IonQ
+−48.5%
+
+Quantum Computing Inc.
+
+−54.9%
+
+Rigetti Computing
+D-Wave Quantum
+
+the ETF up,
+the pure plays
+down
+
+−67.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Sources: Yahoo Finance closes, 31 December 2025 to 14 December 2026; Quantinuum against its $60 IPO price of 3 June. Price returns,
+dividends excluded. QTUM holds large technology and chip companies as well as the pure plays.
+
+6.0 Valuation Against Revenue
+IonQ 19x
+2026 guide
+
+Paying for the 2030s
+
+On enterprise value, market value less cash, the spread is enormous. IonQ trades at about 19 times the
+midpoint of its 2026 guidance and 25 times trailing revenue, a multiple that would be rich for a
+software company but is the cheapest in the group, and nearly half of its latest quarter came from a
+foundry. Rigetti and D-Wave trade at 228 and 210 times trailing revenue; Quantinuum, the Honeywellbacked company that listed at $60 in June and closed at $50.79, at about 390 times its annualised ninemonth revenue. QCi is priced below its cash. These are not multiples of earnings, which none of them
+has, but of option value on a fault-tolerant machine that IBM and Microsoft place in 2029. At those
+prices the risk is not bankruptcy but a decade of dilution, as each company keeps buying revenue and
+technology with stock.
+Exhibit D. Valuation at the close of 14 December 2026
+
+Company
+
+Close
+($)
+
+Market value
+($bn)
+
+EV
+($bn)
+
+Trailing revenue
+($m)
+
+IonQ
+
+28.40
+
+13.26
+
+9.61
+
+380.4
+
+25x (19x 2026
+guide)
+
+Quantinuum
+
+50.79
+
+13.50
+
+11.57
+
+29.7 (9M annualised)
+
+≈ 390x
+
+Rigetti
+
+9.98
+
+3.42
+
+2.92
+
+12.8
+
+228x
+
+D-Wave
+
+8.62
+
+3.28
+
+2.77
+
+13.2
+
+210x
+
+Quantum Computing
+Inc.
+
+5.28
+
+1.20
+
+−0.10
+
+18.9
+
+n.m.
+
+EV / revenue
+
+Sources: Yahoo Finance closes; share counts and cash from third-quarter 10-Qs (IonQ pro forma, including Elisity resale shares); trailing
+revenue is the four quarters to 30 September 2026 from SEC filings. Debt is small and ignored. Andra Markets arithmetic.
+
+7.0 Our Reading
+risk: a real
+advantage
+result
+
+Own the revenue, not the roadmap
+
+The quantum stocks have done what speculative stocks do after a peak: given back most of the rise
+while their companies, flush with cash, kept issuing shares. The technology is real and improving, but
+the decisive work is being done at IBM, Google and Microsoft, which can fund it from other
+businesses, and at DARPA, which has picked IonQ and IBM for its last stage. Of the four pure plays,
+IonQ is the only one whose revenue can bear a valuation, though nearly half of its latest quarter was
+foundry work and it will keep acquiring. Rigetti and D-Wave are priced for success that no filing yet
+supports, and QCi is a cash shell with a photonics business attached. The upside risk is a convincing,
+useful advantage result that sends the group back to 2025 levels in days, as it has done before. We
+would hold IonQ, avoid Rigetti and D-Wave above 100 times revenue, and treat QCi as cash at a
+discount.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUANTUM STOCKS IN 2026
+
+5 OF 6
+
+QNT ≈ 390x
+annualised
+
+Exhibit E. What to watch into 2027
+
+When
+
+Event
+
+Why it matters
+
+Q4 2026
+
+Rigetti C-DAC acceptance
+
+decides whether it reaches ~$20m of 2026 revenue
+
+Q1 2027
+
+D-Wave closes Davidson
+
+first sizeable revenue, and the price paid
+
+Feb-Mar 2027
+
+Full-year results and 2027 guidance
+
+IonQ’s first year with SkyWater and Elisity
+
+2027
+
+CHIPS milestone tranches
+
+Commerce decides whether to pay the rest
+
+2027
+
+IBM links two Nighthawk r3 chips
+
+1,040 qubits on the road to Starling
+
+Early 2027
+
+Microsoft and Atom Computing’s Magne
+
+50 logical qubits promised for Denmark
+
+Sources: Rigetti and D-Wave releases (10 November, 8 December); IBM Quantum (11 November); Microsoft and Atom Computing as
+reported; Rigetti and D-Wave 10-Qs (CHIPS terms).
+
+reading: the cash is real, the revenue is small and the dilution is a
+habit. hold ionq, avoid rigetti and d-wave at 200x sales, treat qci as
+cash at a discount
+Methodology and Source Notes
+Method. Company figures are from third-quarter 2026 10-Q filings, earnings releases and 8-Ks retrieved from SEC EDGAR,
+including XBRL company facts for quarterly revenue and share counts; fourth-quarter 2025 revenue is the full year less nine months.
+Share counts are from 10-Q cover pages; for IonQ we add the 34.6 million shares registered for resale on 13 November, which we take
+to be the Elisity consideration (our inference). Market values use Yahoo Finance closes of 14 December 2026. Cash includes cash
+equivalents and short- and long-term investments. Enterprise value ignores small debts and IonQ’s fourth-quarter spending. The IBM,
+Google and Microsoft results, DARPA’s Stage C list, Quantinuum’s IPO terms and the Commerce Department’s wider programme
+come from company statements and press coverage (IBM’s own blog for IBM) and were not checked against a primary filing, except
+where a 10-Q or 8-K is cited. Quantinuum’s CHIPS share price is approximate. Returns are price returns. Data as of 15 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. IonQ, Rigetti Computing, D-Wave Quantum, Quantum Computing Inc. and Quantinuum filings via SEC EDGAR;
+IBM Quantum; Google Quantum AI (via The Quantum Insider and journal coverage); Microsoft; DARPA (via company releases and
+press); Yahoo Finance; Andra Markets 2026-125 and 2026-153.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUANTUM STOCKS IN 2026
+
+6 OF 6

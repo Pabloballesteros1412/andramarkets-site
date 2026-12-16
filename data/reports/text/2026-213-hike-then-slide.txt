@@ -1,0 +1,598 @@
+Andra Markets · Global Markets Research
+Markets · Weekly Review & Outlook
+
+Thematic Research
+Report No. 2026-213 · Saturday, 12 December 2026
+
+Weekly Review · Week 50
+
+Hike, Then Slide: The S&P 500
+Loses 3.2% in the Fed’s Week
+and What We Expect as Three
+Central Banks Follow
+The Federal Reserve raised rates on Wednesday and the market took it calmly; on
+Thursday the S&P 500 fell 2.9% on in-line inflation and a data centre paused for funding,
+and the week ended 3.2% lower at 7,066. This report explains what the week showed, what
+bonds, the dollar, oil, gold and bitcoin said, and what we expect in a week that brings
+Oracle, Micron and the ECB, the Bank of England and the Bank of Japan.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Last week the sell-off was in a theme; this week it reached the average stock.
+equal weight
+−3.66%
+
+The S&P 500 fell 3.16% to 7,066.17, 9.6% below its October record, and the equal-weighted index lost
+3.66% and the Russell 2000 4.57%. The Fed raised its range to 4.00-4.25% by 12 votes to none and
+lifted the 2027 median dot to 4.6%; stocks shrugged on Wednesday and lost 2.91% on Thursday, when
+consumer prices held at 3.7% on the year and Nscale paused a data-centre campus for Anthropic while
+it looks for money. Nvidia lost 8.1% and Tesla 15%. Bonds read the hike as a brake: the ten-year yield
+fell about 14 basis points to 4.88%, while high-yield spreads widened. Brent fell 8.2% on Friday to
+$82.74 on hopes of an end to the Iran war. The Fed tightened into a market that was already doing the
+tightening for it.
+S&P 500, Fri
+
+Fed funds
+
+CPI, Nov
+
+Brent, Fri
+
+7,066.17
+
+4.00-4.25%
+
+3.7%
+
+$82.74
+
+−3.16% week; +0.28% Fri
+
+12-0; 2027 dot 4.6%
+
+−0.1% m/m; core 2.9% y/y
+
+−8.2%; lowest since early
+Aug
+
+9.6% below
+the record
+
+10y −14bp
+after a hike
+
+Exhibit 1. Friday 11 December: index, sector, stock and commodity moves (%)
+Brent crude
+CoreWeave
+
+−8.20%
+
+chips up,
+the average
+stock down
+
+−7.24%
+
+KOSPI
+
+−5.36%
+
+Taiwan TAIEX
+
+−5.31%
+
+ExxonMobil
+
+−5.26%
+−4.81%
+
+Energy (XLE)
+
+−2.50%
+
+Utilities (XLU)
+
+−0.17%
+
+S&P 500 equal weight
+
++0.28%
+
+S&P 500
+
++1.09%
+
+Nasdaq
+
++4.24%
+
+Semiconductor index
+
++5.85%
+
+Meta
+
++6.62%
+
+Micron
+
++8.72%
+
+Broadcom
+−10.00%
+
+−7.50%
+
+−5.00%
+
+−2.50%
+
+0.00%
+
++2.50%
+
++5.00%
+
++7.50%
+
++10.00%
+
+Source: Yahoo Finance daily closes, 10 and 11 December 2026; sectors are the SPDR funds XLU and XLE; Brent settlement as in Andra
+Markets 2026-187. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIKE, THEN SLIDE
+
+1 OF 5
+
+1.0 What Happened on Friday
+the day
+
+10 down days
+for KRE
+
+A narrow bounce
+
+Asia opened by catching up with Thursday’s fall on Wall Street: the KOSPI lost 5.36%, Taiwan’s
+TAIEX 5.31% and the Nikkei 3.76%, the second 5% day for Korea in six sessions. Oil fell hardest.
+Brent settled 8.2% lower at $82.74, its lowest since early August, after the House of Representatives
+narrowly backed a resolution on Thursday to stop the US-Israeli war on Iran unless Congress
+authorises it and Israel’s parliament approved a minority government under Gadi Eisenkot (2026-163).
+In New York the chip stocks rebounded: the semiconductor index rose 4.24%, Broadcom 8.72%,
+Micron 6.62% and Meta 5.85%, while Nvidia gained only 1.56% and CoreWeave lost another 7.24%.
+The Nasdaq rose 1.09% and the S&P 500 0.28% to 7,066.17, but the Dow fell 0.31%, the equalweighted index 0.17% and the Russell 2000 0.26%. Energy fell with crude, ExxonMobil 5.26% and
+Chevron 5.53%, utilities lost 2.50% and the regional bank index fell for a tenth straight session. The
+VIX eased to 23.25 from 26.23.
+
+VIX 26.2
+to 23.3
+
+The bounce was the mirror of the week: the stocks that had fallen most on AI financing rose, and the
+rest of the market kept falling on rates, oil and credit. In Paris the French government survived the first
+of its no-confidence votes. Friday’s gain was in the index, not in the average stock.
+Exhibit 2. The S&P 500 and the semiconductor index since 30 September (30 September 2026 = 100; VIX below)
+S&P 500 (R1) 92
+
+semis −27%
+from 30 Sep
+
+S&P 9.6%
+below its
+6 Oct record
+
+PHLX SEMICONDUCTOR (R1) 73
+100
+
+6 Oct: the S&P record
+
+92
+
+90
+
+10 Dec: CPI day, −2.9%
+
+80
+73
+
+70
+
+VIX
+20
+0
+Oct
+
+Nov
+
+Dec
+
+YAHOO FINANCE, DAILY, 30SEP2026-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^GSPC, ^SOX, ^VIX), 30 September to 11 December 2026; rebased by Andra Markets.
+
+2.0 The Week in Context
+
+The hike was not the problem
+
+Exhibit 3. Weekly change, 4 to 11 December 2026 (%)
+Tesla
+Taiwan TAIEX
+Brent crude
+Nvidia
+Energy (XLE)
+Regional banks (KRE)
+Russell 2000
+S&P 500 equal weight
+S&P 500
+Nasdaq
+Semiconductor index
+Euro Stoxx 50
+Gold
+Bitcoin
+Broadcom
+
+−14.97%
+−10.13%
+−9.70%
+−8.13%
+−6.50%
+−6.34%
+−4.57%
+−3.66%
+−3.16%
+−2.48%
+−2.08%
+−2.03%
+−1.05%
+
+broad, not
+just AI
+
++3.47%
++10.60%
+
+−15.00%
+
+−10.00%
+
+−5.00%
+
+0.00%
+
++5.00%
+
++10.00%
+
+Source: Yahoo Finance daily closes; futures for gold; Brent settlement as in Andra Markets 2026-187; bitcoin from Yahoo’s UTC daily
+bars (4 to 11 December). Andra Markets arithmetic.
+
+Fed 12-0
+dots 4.6%
+
+The week fell in two steps. On Monday the S&P 500 lost 1.02% as Tesla dropped 10.4% after a filing
+ended its merger talks with SpaceX, Nvidia fell 5.7% and Bernstein downgraded Micron; a three-year
+auction tailed. Tuesday brought a small rebound, an RBA hold at 4.85% and a strong ten-year auction.
+On Wednesday the Fed raised its range to 4.00-4.25% by 12 votes to none, Chair Kevin Warsh called it
+removing ‘a second dose of accommodation’ and the median dot for 2027 rose to 4.6% from 4.1%
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIKE, THEN SLIDE
+
+2 OF 5
+
+(2026-154); the index closed flat after a 1.4% intraday fall. The Bank of Canada also hiked, to 2.75%,
+and Nvidia filed its 10-Q with controls found not effective and inquiries by the SEC, the Justice
+Department and Commerce. Thursday did the damage. November consumer prices fell 0.1% on the
+month and rose 3.7% on the year, as expected, and core rose only 0.2%, yet the S&P 500 lost 2.91%,
+with about 95% of its members lower, after Nscale confirmed a ‘managed ramp-down’ of its West
+Virginia campus for Anthropic while it arranges financing (2026-155) and Nvidia fell 5.46%. The S&P
+500 ended the week 3.16% lower, its third-worst start to a December since 1950 (2026-201), and the
+equal-weighted index lost 3.66%.
+
+3.0 What the Cross-Asset Moves Tell Us
+HY spread
+3.76
+
+core CPI
+0.2%, not 0.3%
+
+Bonds read the hike as a brake
+
+Bonds rallied through a rate rise. The ten-year Treasury yield fell about 14 basis points in the week to
+4.88% and the five- and thirty-year yields fell 11 to 13, while the two-year was 4.78% on Thursday,
+little changed, so the curve flattened from the long end: the market reads further hikes as a drag on
+growth. Credit disagreed with equities’ Friday bounce: the high-yield spread widened 21 basis points
+to 3.76 percentage points by Thursday, when the two largest high-yield bond funds closed at 52-week
+lows (2026-159). The dollar index jumped 0.97% on Thursday to 105.67, its highest since March 2025
+(2026-158), and ended at 105.51; the dollar touched 161.72 yen and Japan’s finance minister warned of
+‘decisive steps’. Brent lost about 9.7% in the week and WTI 7.2% to $77.20, gold slipped 1.05% to
+$3,744 and silver 5.2%. Bitcoin rose 3.5% to about $46,900, after the weekend low of $40,864 and a
+rebound to $50,420 on Wednesday. Falling yields, wider spreads and a stronger dollar are the signature
+of a slowdown, not of inflation.
+Exhibit 4. Treasury yields and the high-yield spread: change in the week (basis points)
+
+DXY 105.67:
+high since
+Mar 2025
+
+long end
+falls most
+
++21bp
+
+20bp
+10bp
+0bp
+
+−1bp
+
+−10bp
+
+2-year, to Thu
+
+−13bp
+
+−14bp
+
+5-year
+
+10-year
+
+−11bp
+
+30-year
+
+HY spread, to Thu
+
+Sources: Cboe yield indices via Yahoo Finance (5-, 10- and 30-year), 4 and 11 December 2026; two-year yield (DGS2) and ICE BofA US
+High Yield option-adjusted spread (BAMLH0A0HYM2) via FRED, 4 to 10 December. Andra Markets arithmetic.
+
+4.0 The Week Ahead
+
+Three central banks and two AI tests
+
+Exhibit 5. Policy rates before next week’s decisions and the expected outcome (%)
+Current rate
+
+4.00%
+
+4.00%
+2.50%
+
+all three
+expected to
+hike
+
+Expected after the meeting
+4.25%
+
+2.75%
+
+2.00%
+
+1.25%
+
+1.50%
+
+0.00%
+
+ECB deposit rate, Thu
+Bank of England, Thu
+Bank of Japan, Fri
+Sources: ECB, Bank of England, Bank of Japan; expectations from the Reuters poll of 9 December (ECB, 73 of 73 economists), market
+pricing as reported (BoE close to 90%, BoJ about 86%); Andra Markets 2026-160, 2026-161, 2026-167.
+
+Oracle:
+capex and
+funding
+
+The AI trade gets two tests. Oracle reports its fiscal second quarter after Monday’s close: the consensus
+cited by CMC Markets is $21.3 billion of revenue and $1.89 a share, with capital spending near $21.5
+billion, and the question is how it pays for what it has sold, with its credit default swaps at a record on
+4 December (2026-169). Micron follows on Thursday, against its own guidance of $61.5 billion of
+revenue and an 86% gross margin. Three central banks are expected to hike. A Reuters poll found all
+73 economists expect the ECB to lift its deposit rate to 2.75% on Thursday; the Bank of England is
+priced close to 90% for 4.25% the same day, with economists split; and the Bank of Japan is expected
+to go to 1.5% on Friday, its highest since 1995. In the United States, November producer prices come
+on Tuesday and retail sales, the first official read on the holiday season, on Wednesday, with flash
+PMIs. Friday is a quarterly options expiry, and the S&P 500 rebalance takes effect on 21 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIKE, THEN SLIDE
+
+3 OF 5
+
+quad
+witching
+
+Exhibit A. Calendar, 14-18 December 2026
+
+Day
+
+Data and events
+
+Earnings
+
+Mon 14
+
+BoJ Tankan survey
+
+Oracle (after close)
+
+Tue 15
+
+US PPI (Nov); Empire State survey
+
+Wed 16
+
+US retail sales and industrial production (Nov); flash PMIs;
+NAHB
+
+Thu 17
+
+ECB, Bank of England, Banxico; housing starts; Philly Fed;
+jobless claims; Lutnick’s closed Senate hearing
+
+Fri 18
+
+Bank of Japan decision; quarterly options expiry; Michigan
+sentiment (final); leading index
+
+In the
+week
+
+PCE inflation follows on 23 December; next FOMC 26-27
+January
+
+Micron (after close)
+
+Lennar, Nike, General Mills, Cintas,
+Darden, Jabil, CarMax, BlackBerry
+
+Sources: central banks; Census Bureau; BLS; company announcements as reported; Andra Markets 2026-160, 2026-161, 2026-167,
+2026-169, 2026-170. Andra Markets selection.
+
+5.0 What We Expect
+our view
+
+Base case and alternatives
+
+Our base case is three hikes as priced and no relief from them. Each bank is tightening into a slowing
+economy, so the decisions should matter less than what they say about the next step, and the Bank of
+Japan matters most because the yen is near 162. For stocks the week turns on Oracle: a quarter that
+shows the spending is funded would let the AI leaders extend Friday’s bounce, and one that raises the
+bill or the borrowing would put the 20 November low of 6,910 back in play. We expect the S&P 500 to
+trade roughly between 6,950 and 7,250. We would watch credit and the yen more than the index: the
+high-yield spread above 4 points or a disorderly yen would tell us the slide is spreading from
+valuations to funding.
+Exhibit B. Andra Markets scenarios for the week
+
+Scenario
+
+What would drive it
+
+What it would look like
+
+Range under three hikes
+(base case)
+
+ECB, BoE and BoJ hike as priced; Oracle in line
+
+S&P 6,950-7,250; spreads steady;
+ten-year 4.8-5.0%
+
+Relief rally
+
+Oracle shows funded capex; retail sales firm; BoJ
+hikes without a yen scare
+
+S&P back above 7,250; equal
+weight and banks lead
+
+Funding scare
+
+Oracle raises spending or borrowing; yen breaks
+above 162; credit widens
+
+S&P tests the 6,910 low; HY
+spread above 4.0
+
+Andra Markets scenarios and levels are illustrative, not forecasts; no probabilities assigned. Not a recommendation on any security.
+
+Exhibit C. Signposts to watch
+
+Signal
+
+Constructive
+
+Concerning
+
+Oracle’s capex and funding
+
+funded, guidance held
+
+higher spending, new borrowing
+
+High-yield spread
+
+back below 3.6
+
+above 4.0
+
+Dollar-yen after the BoJ
+
+below 158
+
+above 162, or intervention
+
+Ten-year yield
+
+4.8-5.0%
+
+below 4.7% on growth fear
+
+Regional banks (KRE)
+
+streak ends
+
+an eleventh straight fall
+
+Micron’s guidance
+
+above $61.8bn consensus
+
+below its own $61.5bn
+
+Andra Markets selection.
+
+6.0 Our Reading
+
+From a theme to the market
+
+A week ago the selling was confined to the AI leaders and the average stock held up. This week it
+spread: the equal-weighted index, small companies, banks and utilities all fell more than the S&P 500,
+on an inflation report that was no worse than expected. The Fed’s hike itself was absorbed; what the
+market could not absorb was the prospect of two more in 2027 alongside a data-centre builder that
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIKE, THEN SLIDE
+
+4 OF 5
+
+the verdict
+
+cannot find money. Bonds, credit and the dollar all read it as a slowdown. We would not treat Friday’s
+chip rebound as a turn while credit is widening, and we would let Oracle and the Bank of Japan set the
+tone for the last full week before the holidays. This is analysis, not investment advice.
+
+reading: the Fed hiked into a market already tightening for it. the slide
+spread from AI to the average stock; Oracle, credit and the yen decide
+whether it reaches funding
+Methodology and Source Notes
+Method. This review uses Yahoo Finance daily closes for indices, stocks, sector funds, Cboe yield indices and front-month futures,
+and Yahoo’s UTC daily bars for bitcoin; the two-year yield and the high-yield spread from the Federal Reserve and ICE BofA via
+FRED; the Brent settlement as in Andra Markets 2026-187. Events and quotes come from the Federal Reserve, the BLS, CNBC, the
+AP, Reuters as reported, CMC Markets and Andra Markets 2026-154 to 2026-171, 2026-187 and 2026-201. Consensus figures are as
+published before the week and may change. Scenarios and levels are illustrative. Data as of 12 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Federal Reserve; Bureau of Labor Statistics; FRED; ICE BofA; Yahoo Finance; CNBC; AP; Reuters; CMC
+Markets; ECB; Bank of England; Bank of Japan; Andra Markets 2026-154, 2026-155, 2026-158 to 2026-163, 2026-167, 2026-169,
+2026-170, 2026-171, 2026-187, 2026-201.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HIKE, THEN SLIDE
+
+5 OF 5

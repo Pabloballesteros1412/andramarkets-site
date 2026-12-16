@@ -1464,7 +1464,7 @@ NAV_GROUPS = (
         ("Companies", "companies/", f"Earnings and figures for {CO_TOTAL} companies."))),
     ("research", "Research", "What happened and why, on the record.", (
         ("Daily note", "reports/", "One note every US trading day, after the close."),
-        ("Research Library", "research/", "Weekly reviews and longer research, as PDFs."),
+        ("Research Library", "research/", "Every report, filing and close note, as the stars of a galaxy."),
         ("Chart of the day", "chart-of-the-day/", "One chart from each session's close note."),
         ("Central banks", "central-banks/", "The Fed, ECB, BoE and BoJ: rates, last moves, next meetings."),
         ("Recession watch", "recession-watch/", "The curve, the Sahm rule, claims, credit and conditions."),
@@ -4091,11 +4091,9 @@ def archive(notes):
 #
 # The reports that are not the daily note, published as their PDFs: weekly
 # market reviews and research, from data/reports (index.json plus one PDF each
-# in data/reports/pdf; see data/reports/README.md). Each entry links straight
-# to its PDF, which the browser opens as it is. The latest weekly review leads
-# the page; earlier reviews sit in a lattice of issues and research in a ruled
-# list. The weekly blocks stay hidden until the first review is published.
-# site.js filters both by topic and by the search field.
+# in data/reports/pdf; see data/reports/README.md). The page shows them, with
+# the filings of the Filing Analyzer and the close notes, as a universe of
+# points (see universe_docs and library_page below).
 
 LIB = ROOT / "data" / "reports"
 LIB_PDF = LIB / "pdf"
@@ -4140,136 +4138,101 @@ def lib_chips(attr, options, counts=None):
         for i, (v, label) in enumerate(options))
 
 
-def lib_week(day):
-    """ "Week 44 · 26–30 Oct 2026": the ISO week of a weekly review and its Monday to Friday."""
-    mon = day - dt.timedelta(days=day.weekday())
-    fri = mon + dt.timedelta(days=4)
-    if mon.month == fri.month:
-        span = f"{mon.day}–{fri.day} {fri:%b %Y}"
-    else:
-        span = f"{mon.day} {mon:%b} – {fri.day} {fri:%b %Y}"
-    return day.isocalendar()[1], span
-
-
-def lib_attrs(r):
-    q = " ".join([r["title"], r["summary"], LIB_TYPE_NAME[r["type"]]] + [LIB_TAG_NAME[t] for t in r["tags"]]).lower()
-    return f'data-lib-item data-tags="{" ".join(r["tags"])}" data-q="{esc(q)}"'
-
-
 def lib_href(r):
     return f'pdf/{r["slug"]}.pdf'
 
 
-def lib_link(r):
-    """The attributes of a link that opens a report's PDF in a new tab."""
-    return f'href="{lib_href(r)}" target="_blank" rel="noopener" type="application/pdf"'
+# The universe (owner, 14 Dec 2026): the page is a spiral galaxy of points whose brighter stars are every document the
+# site holds as a point of light: the library's reports, every filing the Filing Analyzer has read and every
+# close note. assets/universe.js draws it from the data block in the page (#uni-data; no data file is published); the same documents sit
+# in the page as a plain list, for readers without the picture and for search engines.
+UNI_GROUPS = [("equities", "Equities", "reports"), ("macro", "Macro", "reports"), ("rates", "Rates", "reports"),
+              ("credit", "Credit", "reports"), ("fx", "FX", "reports"), ("commodities", "Commodities", "reports"),
+              ("filings", "Company filings", "filings"), ("funds", "Fund holdings", "filings"),
+              ("notes", "Daily notes", "notes")]
+FILINGS = ROOT / "data" / "filings"
+# Where readers connect their own AI: the Andra Markets MCP server, an edge function of the site's Supabase project
+# (supabase/functions/mcp/). It reads every document of the library, the calendar, rates, companies and more,
+# read only. The repository variable MCP_URL overrides the address at deploy time.
+MCP_URL = (os.environ.get("MCP_URL", "").strip() or f"{SUPABASE_URL}/functions/v1/mcp")
 
 
-def lib_file(r):
-    """ "PDF · 5 pages · 0.5 MB" """
-    pages = r.get("pages")
-    mb = r["size"] / 1e6
-    size = f"{mb:.1f} MB" if mb >= 0.1 else f"{max(1, round(r['size'] / 1e3))} KB"
-    return " · ".join(["PDF"] + ([f"{pages} page{'' if pages == 1 else 's'}"] if pages else []) + [size])
+def universe_docs(library, notes):
+    """Every document of the universe, newest first. k: w weekly review, r research, f company filing,
+    h fund holdings, n close note. g: the regions it belongs to. u: its address from the site root."""
+    docs = []
+    for r in library:
+        pages = r.get("pages")
+        docs.append({"t": r["title"], "s": r["summary"], "d": r["date"], "g": r["tags"] or ["macro"],
+                     "k": "w" if r["type"] == "weekly" else "r", "u": f"research/{lib_href(r)}",
+                     "m": f"{pages} page{'' if pages == 1 else 's'} · PDF" if pages else "PDF"})
+    index = FILINGS / "index.json"
+    for e in (json.loads(index.read_text(encoding="utf-8")).get("entities", []) if index.exists() else []):
+        for f in e.get("filings", []):
+            src = FILINGS / f["file"]
+            if not src.exists():
+                continue
+            d = json.loads(src.read_text(encoding="utf-8"))
+            fund = e.get("kind") == "fund"
+            n = len(d.get("findings") or [])
+            period = day_med(dt.date.fromisoformat(f["period"])) if f.get("period") else ""
+            docs.append({"t": f'{e["name"]}: {f["form"]}' + (f", period to {period}" if period else ""),
+                         "s": (d.get("brief") or [""])[0], "d": f["filed"], "g": ["funds" if fund else "filings"],
+                         "k": "h" if fund else "f", "f": f["form"], "x": e["ticker"],
+                         "u": f'analyzer/?t={e["ticker"]}',
+                         "m": " · ".join(([f"{n} finding{'' if n == 1 else 's'}"] if n else [])
+                                         + ([f'{d["pages_total"]} pages read'] if d.get("pages_total") else []))})
+    for rec in notes:
+        docs.append({"t": rec["note"]["headline"], "s": rec["note"].get("standfirst", ""), "d": rec["date"],
+                     "g": ["notes"], "k": "n", "u": f'reports/{rec["date"]}/', "m": f"{read_minutes(rec)} min read"})
+    return sorted(docs, key=lambda x: x["d"], reverse=True)
 
 
-def library_page(library):
-    weekly = [r for r in library if r["type"] == "weekly"]
-    research = [r for r in library if r["type"] == "research"]
-    lead = weekly[0] if weekly else None
-    tags = lambda r: " · ".join(LIB_TAG_NAME[t] for t in r["tags"])
+def library_page(docs):
+    count = {k: sum(k in x["g"] for x in docs) for k, *_ in UNI_GROUPS}
+    kind = lambda x: {"w": "Weekly market review", "r": "Research", "n": "Close note"}.get(x["k"], x.get("f", ""))
 
-    lead_html = ""
-    if lead:
-        wk, span = lib_week(lead["day"])
-        lead_html = f"""<section class="grid lib-lead" aria-labelledby="lib-lead-t">
-      <div class="lib-lead__main">
-        <p class="lib-lead__kicker"><span>Latest weekly market review</span><span>Week {wk} · {span}</span></p>
-        <h2 class="lib-lead__title" id="lib-lead-t" translate="no"><a {lib_link(lead)}>{esc(lead["title"])}</a></h2>
-        <p class="lede" translate="no">{esc(lead["summary"])}</p>
-        <p class="note__meta"><time datetime="{lead["date"]}">{day_long(lead["day"])}</time><span>{lib_file(lead)}</span>{f"<span>{tags(lead)}</span>" if lead["tags"] else ""}</p>
-        <div class="lib-lead__acts">
-          <a class="btn" {lib_link(lead)}>Open the PDF {icon("arrow-up-right")}</a>
-        </div>
-      </div>
-    </section>"""
+    def row(x):
+        file = ' target="_blank" rel="noopener" type="application/pdf"' if x["u"].endswith(".pdf") else ""
+        return (f'<li><time datetime="{x["d"]}">{day_med(dt.date.fromisoformat(x["d"]))}</time>'
+                f'<a href="../{x["u"]}"{file} translate="no">{esc(x["t"])}</a><span>{kind(x)}</span></li>')
 
-    def issue(r):
-        wk, span = lib_week(r["day"])
-        return (f'<li class="lib-issue" {lib_attrs(r)}><a {lib_link(r)}>'
-                f'<span class="lib-issue__n">Week {wk}</span><span class="lib-issue__d">{span}</span>'
-                f'<span class="lib-issue__t" translate="no">{esc(r["title"])}</span><span class="lib-issue__s" translate="no">{esc(r["summary"])}</span>'
-                f'<span class="lib-issue__f"><span>{tags(r)}</span><span>{lib_file(r)}</span></span>'
-                f'{icon("arrow-up-right")}</a></li>')
-
-    def study(r):
-        topic = LIB_TAG_NAME[r["tags"][0]] if r["tags"] else "Research"
-        return (f'<li {lib_attrs(r)}><a {lib_link(r)}><span class="lib-res__topic">{topic}</span>'
-                f'<span class="lib-res__body"><span class="lib-res__t" translate="no">{esc(r["title"])}</span>'
-                f'<span class="lib-res__s" translate="no">{esc(r["summary"])}</span>'
-                f'<span class="lib-res__m"><time datetime="{r["date"]}">{day_med(r["day"])}</time> · {lib_file(r)}</span></span>'
-                f'{icon("arrow-up-right")}</a></li>')
-
-    earlier = weekly[1:]
-    if earlier:
-        weekly_html = f'<ol class="lib-issues">{"".join(issue(r) for r in earlier)}</ol>'
-    else:
-        weekly_html = '<p class="lib__none">Earlier reviews are listed here as each new one is published.</p>'
-    weekly_sec = f"""<section class="lib-sec" aria-labelledby="lib-weekly">
-      <div class="lib-sec__head"><h2 id="lib-weekly">Weekly market reviews</h2><p>Every Friday after the close: what moved across asset classes, and the week ahead.</p></div>
-      {weekly_html}
-    </section>""" if weekly else ""
-    research_html = (f'<ol class="lib-res">{"".join(study(r) for r in research)}</ol>' if research
-                     else '<p class="lib__none">The first research report is on its way.</p>')
-    tag_n = {k: sum(k in r["tags"] for r in library) for k, _ in LIB_TAGS}
-    nw, nr = len(weekly), len(research)
-    counts = ([f'{nw} weekly review{"" if nw == 1 else "s"}'] if nw else []) + [f'{nr} research report{"" if nr == 1 else "s"}']
-    tools = ""
-    if library:
-        tools = f"""<div class="lib-tools">
-      <form class="pf-field lib__search" role="search" action="">
-        {icon("magnifying-glass")}
-        <input type="search" id="lib-q" name="q" aria-label="Search reports" placeholder="Search reports" autocomplete="off" spellcheck="false">
-      </form>
-      <div class="filters" role="group" aria-label="Filter by topic">{lib_chips("lib-tag", [("all", "All topics")] + LIB_TAGS, dict(tag_n, all=len(library)))}</div>
-    </div>
-    <p class="filters__status lib__status" role="status" aria-live="polite"></p>"""
-    # The reports as a map of light (owner-approved, 14 Nov 2026): assets/library-map.js reads the
-    # list below and draws it; the list stays for search and for readers without the picture.
-    lib_map = ("""<div class="lib-map" hidden>
-      <canvas role="img" aria-label="The reports as stars, each tied to the topics it is about. Every report is in the list below."></canvas>
-      <div class="lib-map__names" aria-hidden="true"></div>
-      <a class="lib-map__card" target="_blank" rel="noopener" type="application/pdf" tabindex="-1" aria-hidden="true"><b></b><span></span><em>Open the PDF</em></a>
-      <a class="lib-map__down" href="#lib-list">All reports, to search and filter</a>
-    </div>""" if len(library) >= 3 else "")
-    body = f"""<main id="main" class="page lib{" has-map" if lib_map else ""}">
-  <div class="wrap">
-    <header class="page__head">
-      <h1 class="page__title">Research Library</h1>
-      <p class="lede">{"Every point of light is a report. Press one to open its PDF." if lib_map else "Weekly market reviews and research from Andra Markets: longer than the daily note, written to be kept. Each report opens as its PDF."}</p>
-    </header>
-    {lib_map}
-    <p class="lib-count" id="lib-list">{"".join(f"<span>{c}</span>" for c in counts) if library else ""}<span>Looking for the daily note? <a href="../reports/">All close notes</a></span></p>
-    {lead_html}
-    {tools}
-    {weekly_sec}
-    <section class="lib-sec" aria-labelledby="lib-research">
-      <div class="lib-sec__head"><h2 id="lib-research">Research</h2><p>Deeper work on a theme, an asset class or a company, published when it is ready.</p></div>
-      {research_html}
-    </section>
-    <p class="lib__empty" hidden>No report matches. <button type="button" class="link" data-lib-reset>Clear the search {icon("arrow-right")}</button></p>
+    listing = "".join(
+        f'<section aria-labelledby="uni-{k}"><h2 id="uni-{k}">{name} <span>{count[k]} {unit}</span></h2>'
+        f'<ol>{"".join(row(x) for x in docs if k in x["g"])}</ol></section>'
+        for k, name, unit in UNI_GROUPS if count[k])
+    body = f"""<main id="main" class="page chp uni" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}" data-groups='{json.dumps([[k, name, unit] for k, name, unit in UNI_GROUPS])}'>
+  <canvas class="uni__sky" role="img" aria-label="The Research Library: a spiral galaxy of points of light in which every document is a star. Every document is also in the list."></canvas>
+  <div class="uni__names"></div>
+  <div class="uni__ring" aria-hidden="true"></div>
+  <div class="uni__tip" aria-hidden="true"><div><b translate="no"></b><em></em></div></div>
+  <div class="wrap"><section class="mf uni__front">
+    <h1 class="page__title">Research Library</h1>
+  </section></div>
+  <div class="uni__find" role="search"><label for="uni-q">Search the documents</label><input id="uni-q" type="search" placeholder="Search {len(docs)} documents" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-controls="uni-found" aria-expanded="false"><ol id="uni-found" role="listbox" aria-label="Documents found" hidden></ol></div>
+  <p class="uni__hint">Drag to move · Scroll to zoom · Right-drag to turn</p>
+  <p class="uni__conn"><span class="uni__cta">Connect your AI</span><span class="uni__url" translate="no">{esc(MCP_URL)}</span><button type="button" class="uni__copy">Copy</button></p>
+  <p class="uni__foot"><span class="uni__soon" data-uni-soon>Your mind <em>Coming soon</em></span><button type="button" data-uni-note hidden>New note</button><button type="button" data-uni-mind aria-pressed="false" hidden>Your mind</button><button type="button" data-uni-home hidden>See the whole galaxy</button></p>
+  <aside class="uni__panel" aria-live="polite"><p class="k"></p><h2 translate="no"></h2><p class="m"></p>
+    <p class="a"><a class="btn" href="#"></a><button type="button" class="link" data-close>Back</button></p>
+    <div class="uni__mine" hidden></div></aside>
+  <script type="application/json" id="uni-data">{json.dumps([{k: v for k, v in d.items() if k != "s"} for d in docs], ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")}</script>
+  <div class="wrap uni__list" id="uni-list">
+    <p class="lede">Weekly market reviews and research as PDFs, every filing read by the <a href="../analyzer/">Filing Analyzer</a> and every <a href="../reports/">close note</a>.</p>
+    <p class="uni__back" hidden><button type="button" class="link" data-uni-list>Back to the universe</button></p>
+    {listing}
   </div>
 </main>"""
     return shell(
         title="Research Library: Andra Markets",
-        desc="Weekly market reviews and research from Andra Markets, as PDFs: longer than the daily note, written to be kept.",
+        desc="Every report, filing and close note from Andra Markets as a star in a galaxy of points: "
+             "weekly market reviews and research as PDFs, the filings read by the Filing Analyzer and the daily notes.",
         body=body,
         home="../",
         base="../",
         path="research/",
-        scripts=("library-map.js",) if len(library) >= 3 else (),
+        scripts=("universe.js",),
     )
-
 
 
 def share_row(what):
@@ -4452,6 +4415,13 @@ DATA_SOURCES = [
      "Simulators", "At most once a day, at deploy"),
     # The Crypto globe's pictures are CC BY 4.0, which asks for credit: given here since the Crypto
     # front no longer carries a source line (owner, 28 Nov 2026); Where it trades still credits them.
+    ("ESO", "https://www.eso.org/public/images/eso9845d/",
+     "The shape and colours of the galaxy of points in the Research Library: the spiral galaxy NGC 1232, photographed with the "
+     "Very Large Telescope; a photograph and not data. Credit: ESO. Used under "
+     '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; Andra Markets cropped it on the core, took out the '
+     "background and placed and coloured every point from it; the photograph itself is not shown.",
+     "Research Library",
+     "A photograph"),
     ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
      "The Earth's surface, clouds and city lights on the Crypto globe, Mars on the Tools front, Jupiter on the "
      'Markets front, the Moon on the Research front and Neptune on the Careers front, from NASA imagery, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
@@ -8355,7 +8325,8 @@ def main():
     research_dir = OUT / "research"
     shutil.rmtree(research_dir, ignore_errors=True)
     (research_dir / "pdf").mkdir(parents=True)
-    (research_dir / "index.html").write_text(library_page(library))
+    universe = universe_docs(library, notes)
+    (research_dir / "index.html").write_text(library_page(universe))
     for r in library:
         shutil.copyfile(r["pdf"], research_dir / "pdf" / f"{r['slug']}.pdf")
     for slug, make in (("interview-prep", lambda: interview_page(notes)), ("sources", sources_page),
@@ -8499,7 +8470,7 @@ def csp_policy(page_html):
     # Liquidations Binance's futures streams (tools/page_crypto.py, pulse_page and liq_page).
     feeds = ("" if "assets/crypto-pulse.js" not in page_html else " https://mempool.space") + ("" if "assets/crypto-liq.js" not in page_html else f" wss://fstream.binance.com {CASCADES_API}")
     # The account page (assets/account.js) calls Supabase, where the accounts are kept.
-    accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js")) else ""
+    accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js", "universe.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
     # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
     # Profile photos (owner, 9 Dec 2026): the forum and the account page show them from the project's public bucket "avatars", and

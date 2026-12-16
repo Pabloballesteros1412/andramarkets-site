@@ -1,0 +1,727 @@
+Andra Markets · Global Markets Research
+Equities · Autos
+
+Thematic Research
+Report No. 2026-181 · Friday, 11 December 2026
+
+Analysis · Global Autos, December 2026
+
+Stalled: A Lost Year for the
+World’s Carmakers
+European car stocks have lost a fifth of their value in a year when the region’s market rose
+8.6%. Volkswagen, BMW and Mercedes are each down close to 40%, Stellantis has lost
+two thirds and Tesla fell 10% in a day when its merger talks with SpaceX ended. Chinese
+brands are winning share in Europe faster than Brussels can raise barriers, US tariffs are
+costing Japan’s carmakers trillions of yen and American buyers face 7.5% loans. This
+report reads the year, maker by maker, and what would have to change for 2027 to be
+better.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The STOXX Europe 600 Automobiles & Parts sector, tracked here through the
+STOXX 600
++8.6%
+
+iShares fund EXV5, ended 10 December down 22.0% for the year and closed on 11 December 20.6%
+lower, against an 8.6% gain for the STOXX Europe 600. The German premium makers have lost 38%
+to 39% each, as BMW and Mercedes cut their margin guidance twice and Volkswagen wrote down
+Porsche. Stellantis is the worst large carmaker in the world this year, down 68% in Milan after $26
+billion of write-downs, a scrapped dividend and, this month, a negative outlook from Moody’s. In the
+United States, GM is up 3.5% on buybacks while Ford is down 11%; Tesla is down 22.4% after the end
+of the SpaceX talks. Chinese makers more than doubled their EU registrations. The industry’s problem
+is not demand, which is steady, but who captures it, and at what margin.
+Europe autos (EXV5),
+2026
+
+−20.6%
+−22.0% to 10 Dec; STOXX
+600 +8.6%
+
+Stellantis (Milan), 2026
+
+BYD EU registrations
+
+US light-vehicle sales
+
+−68.4%
+
++150.8%
+
+15.7m
+
+€2.99 on 10 Dec; low
+€2.97
+
+Jan-Oct; share 2.5% from
+1.1%
+
+November SAAR; 16.8m in
+June
+
+−20.6% on 11
+Dec
+−22.0% on 10
+Dec
+
+BYD +151%
+in the EU
+
+Exhibit 1. STOXX Europe 600 Automobiles & Parts (iShares EXV5) since January 2025, and relative to the
+STOXX Europe 600 (€; %)
+EXV5 GY EQUITY (R1) 37.62
+
+peak 55.50, 26 Feb 2025
+
+2026 high 48.33, 2 Jan
+
+2026 low:
+36.32, 24 Nov
+
+55.00
+50.00
+45.00
+40.00
+37.62
+
+Relative to STOXX Europe 600 (%)
+
+0
+
+a 39-point
+lag since 2025
+
+−20
+−40
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO, daily, 03JAN2025-11DEC2026
+
+Oct 2026
+Andra Markets
+
+Source: Yahoo Finance daily closes on Xetra (EXV5) and the STOXX Europe 600 index, 3 January 2025 to 11 December 2026. Lower
+panel: EXV5 against the STOXX Europe 600, both rebased to 3 January 2025; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STALLED
+
+1 OF 6
+
+1.0 The Scoreboard
+VW −37.8%
+BMW −38.4%
+MBG −38.9%
+
+BYD −41%
+in Hong Kong
+
+Losers on three continents
+
+The sector fell in two stages: a slide from January to the March low, when tariff news and the first
+profit warnings arrived together, and a second leg from September that took it to its 2026 low of 36.32
+on 24 November. Against the wider European market, which hit records in November, autos have
+lagged by 39 percentage points since the start of 2025. Within the sector the damage is concentrated in
+the volume and premium makers that depend on China and on the United States: Volkswagen’s
+preference shares are down 37.8%, BMW 38.4% and Mercedes-Benz 38.9%, and Renault 24.9%. The
+only European winners are the luxury brands that sell scarcity: Ferrari is up 10.7% in New York and
+Porsche AG, after a year of write-downs and a 2025 collapse, is roughly flat.
+Elsewhere the picture is mixed rather than better. General Motors is the one large mass-market maker
+in positive territory, up 3.5%, carried by a new $20 billion buyback that has already cut its share count
+to 849 million from 904 million a year earlier. Ford is down 11.1% and Tesla 22.4%. In Asia, Honda
+has gained 17.2% and Toyota is flat, while Nissan has lost 39.3%. The Chinese electric-vehicle makers
+that are taking share abroad are falling at home, where a price war continues: BYD is down 41.0% in
+Hong Kong and its US-listed rivals NIO, XPeng and Li Auto between 32% and 56%. Selling more cars
+has not been enough to make money from them for almost anyone this year.
+
+Ferrari +10.7%
+(NYSE)
+GM: 849m shares
+from 904m
+
+Exhibit 2. Carmakers’ share prices in 2026 (% change, local currency, 31 December 2025 to 11 December 2026)
+Honda
+Ferrari
+General Motors
+Toyota
+Porsche AG
+Hyundai
+Ford
+Kia
+Tesla
+Renault
+Volkswagen
+BMW
+Mercedes-Benz
+Nissan
+BYD
+XPeng
+Stellantis
+
+Stellantis:
+worst of all
+
++17.2%
++10.7%
++3.5%
++0.3%
+−1.6%
+−8.4%
+−11.1%
+−20.0%
+−22.4%
+−24.9%
+−37.8%
+−38.4%
+−38.9%
+−39.3%
+−41.0%
+−56.1%
+−68.4%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
++20.0%
+
+Source: Yahoo Finance closes; primary listings except Ferrari, Stellantis (Milan, to 10 December) and the US listings of Chinese makers.
+Volkswagen is the preference share. Andra Markets arithmetic.
+
+1.5 Europe’s Margin Problem
+BMW: −0.5% to
++0.5% auto
+margin
+
+0.0%
+
+Three German warnings
+
+The German makers have spent the year cutting forecasts. BMW lowered its 2026 automotive margin
+target for the second time on 3 November, to a range of −0.5% to +0.5%, and announced 8,000 job
+cuts. Mercedes-Benz now expects a car margin of 2% to 3%, after deliveries in China fell 29% in the
+first nine months. Volkswagen reported an operating loss of about €5.9 billion for the third quarter,
+driven by a €6.4 billion write-down on Porsche, and expects a group margin of at most 1% this year,
+after starting 2026 at 4.0% to 5.5%; its core VW brand earned 1.3%, its Škoda brand 8.3%. These are
+margins that leave nothing for the investment the electric transition still needs, and they come in a year
+when EU registrations have risen 5.4%. The problem is price and mix, not volume: China has stopped
+buying German premium cars and tariffs tax what is sold in America.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STALLED
+
+2 OF 6
+
+Mercedes China
+−29% in 9
+months
+
+Exhibit A. Third-quarter results and 2026 guidance at the large carmakers
+
+Company
+
+Q3 2026
+
+2026 guidance
+
+Latest change
+
+General
+Motors
+
+revenue $50.0bn; EBIT-adj. $4.1bn
+(8.2%)
+
+EBIT-adj. $14.5-15.5bn
+
+narrowed 20 Oct; $20bn
+buyback
+
+Ford
+
+revenue $49.5bn; adj. EBIT $2.7bn
+
+adj. EBIT $10.5-11bn
+
+Model e lost $1.06bn in Q3
+
+Tesla
+
+revenue $28.05bn; op. income
+$718m
+
+none
+
+op. income −56% y/y
+
+Volkswagen
+
+op. loss ≈ €5.9bn
+
+margin up to 1%
+
+cut in September
+
+BMW
+
+n/a
+
+auto margin −0.5% to
++0.5%
+
+second cut, 3 Nov
+
+MercedesBenz
+
+n/a
+
+car margin 2-3%
+
+cut; China −29%
+
+Stellantis
+
+revenue €37.6bn (+1%)
+
+AOI margin low single
+digit
+
+reaffirmed 28 Oct
+
+Toyota
+
+H1 to September
+
+op. profit ¥3.9trn
+
+raised from ¥3.4trn, 5 Nov
+
+Sources: company releases (GM 20 October, Tesla 21 October, Ford 28 October, Stellantis 28 October, BMW 3 November, Toyota 5
+November); Volkswagen and Mercedes-Benz third-quarter statements and reporting.
+
+2.0 Stellantis
+6 Feb: −25.2%
+in one day
+
+From write-down to cash-flow doubt
+
+Stellantis lost a quarter of its value on 6 February, when it booked about $26 billion of impairments on
+its 2025 accounts, the core of a €22.3 billion annual net loss, and eliminated its dividend; the Milan
+shares fell 25.2% that day. The first half then looked like a recovery, with a €670 million net profit and
+an adjusted margin of 2.1%, and the third quarter brought revenue up 1% to €37.6 billion and an
+unchanged outlook. Investors have not believed it. Industrial free cash flow was still negative at €921
+million in the first half, a broker’s report questioning Chief Executive Antonio Filosa’s goal of positive
+cash flow in 2027 sent the shares down 6.3% on 3 December, and on 7 December Moody’s moved its
+Baa3 rating to a negative outlook. The Milan shares closed at €2.97 on 8 December, their lowest since
+the company was formed in 2021, and talk of a capital increase has followed. Moody’s cited the risk of
+continued cash burn; the company warned in July of about €1 billion of raw-material costs in the
+second half, and ODDO BHF and UBS have both downgraded the shares this month, UBS to sell. A
+group with 15.6% of the EU market that owns Jeep and Ram is now valued at less than €9 billion.
+
+2.5 The Chinese Arrival
+
+BEV share
+23.4% (16.4%)
+
+China cap:
+191,780 units
+
+Share gains, and a hybrid quota
+
+The share Europe’s makers are losing is going east. In the first ten months of 2026, EU new-car
+registrations rose 5.4% and battery-electric cars took 23.4% of the market, from 16.4%, with hybrids at
+36%. BYD’s registrations rose 150.8%, taking its share to 2.5% from 1.1%, Chery’s rose 238% and
+Leapmotor’s, sold through Stellantis, 375%; SAIC, owner of MG, gained 20.8% and Tesla recovered
+69.7% from a weak 2025. Volkswagen Group held 26.1% of the market, down from 27.6%, and Ford’s
+registrations fell 17.3%. Chinese brands are winning with hybrids as much as with electric cars, which
+escape the EU’s anti-subsidy duties on Chinese battery-electric vehicles; Chinese hybrid exports to the
+EU reached 674,917 units in ten months. Stellantis shows the bind: the European group with most to
+lose from Chinese competition is also importing it, and with Leapmotor it holds 16.5% of the EU
+market. Petrol cars, meanwhile, are down to 20.8% of registrations, diesel to 6.9% and plug-in hybrids
+are at 10.2%.
+Brussels has answered with a safeguard. From 1 December 2026 to 18 June 2027 hybrid imports above
+a quota pay extra duty, with 191,780 units allowed from China, 170,889 from Japan and 126,320 from
+Türkiye, following an investigation opened on 30 October. The quota is roughly a third of the pace
+China shipped this year, so it will bite, but it lasts six months and covers only hybrids. China’s
+carmakers exported 891,000 passenger cars in November, up 42.8% on a year earlier, and BYD sold
+500,170 vehicles in the month. The competition is now structural: Chinese makers have the scale, the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Moody’s: Baa3,
+outlook negative
+
+STALLED
+
+3 OF 6
+
+Chery +238%
+Leapmotor +375%
+
+Nov exports
++42.8% (CAAM)
+
+cost base and the product, and European protection is buying time, not share. Japan’s quota, at 170,889
+units, is almost as large as China’s, a reminder that Toyota is the other great hybrid seller in Europe.
+Exhibit 3. EU new-car registrations by maker, January to October 2026 (% change on a year earlier)
+Leapmotor
+Chery
+BYD
+Tesla
+SAIC Motor
+Geely Group
+BMW Group
+Stellantis
+Mercedes-Benz
+Toyota
+Volkswagen Group
+Hyundai Group
+Renault Group
+Ford
+
++374.8%
++238.3%
++150.8%
+
+Chinese brands
+at the top
+
++69.7%
++20.8%
++11.4%
++4.6%
++3.9%
++3.0%
+0.0%
+−0.3%
+−2.4%
+−3.9%
+−17.3%
+
+0.0%
+
++100.0%
+
++200.0%
+
++300.0%
+
++400.0%
+
+Source: ACEA, new car registrations, January-October 2026 (release of 24 November 2026). European Union only; groups as reported
+by ACEA.
+
+3.0 Tariffs and Tesla
+
+Section 301:
+15% proposal
+7 Dec: −10.4%
+410.65 →
+368.12
+
+The US market, from two sides
+
+For foreign makers selling into the United States, the Section 232 tariff on cars is 25%, reduced to 15%
+for the EU, Japan and South Korea under their deals and to 10% for the UK (Andra Markets 2026144). Toyota puts the cost to it this fiscal year at about ¥1.1 trillion, yet raised its operating profit
+forecast to ¥3.9 trillion in November, because a weak yen and pricing have offset it. The new risk is the
+Section 301 proposals of 25 November, which set 15% rates for the EU, Japan, Korea, Switzerland and
+Taiwan; whether they would stack on top of the car tariffs is not yet clear. Tariffs have become a fixed
+cost that the industry prices around rather than a shock, which is why the stocks that suffered most this
+year are those with margin problems at home, not the biggest exporters.
+Tesla’s year turned on something other than cars. Its shares had recovered on hopes of a combination
+with SpaceX; on 7 December an 8-K said the two companies had ended talks after failing to agree on
+value and dissolved Tesla’s special committee, and the stock closed 10.4% lower at $368.12, one of its
+largest one-day falls in market value. It closed at $349.17 on 11 December. The car business does not
+provide a floor: third-quarter deliveries fell 2.1% to 486,532, revenue was flat at $28.05 billion and
+operating income fell 56% to $718 million (Andra Markets 2026-117). Automotive gross margin,
+excluding regulatory credits that brought in only $113 million, was about 18.1%, and non-GAAP
+earnings were $0.48 a share. Elon Musk was re-elected at the annual meeting on 3 December; the
+valuation still rests on autonomy and robots rather than on the cars, and even after December’s fall the
+shares are 17% above their July low of $298.32.
+
+3.5 The American Buyer
+SAAR: 16.8m Jun
+15.7m Nov
+
+Q3 deliveries
+−2.1%
+
+Steady sales, dearer credit
+
+US demand has softened since the summer rather than broken. Light-vehicle sales ran at a seasonally
+adjusted annual rate of 15.7 million in November, against 16.8 million in June, when buyers were still
+pulling purchases ahead of price rises, and 0.6% below November 2025. Credit is the drag: the average
+rate on a 60-month new-car loan at commercial banks was 7.54% in August, up from 7.14% in May,
+and the Fed has raised rates twice since then (Andra Markets 2026-154). Prices are barely rising, with
+new-vehicle prices up 0.8% on the year in November’s CPI and used-car prices down 4.9%.
+Affordability, not tariffs, is now what limits volumes. Ford is cutting capacity at home and abroad,
+ending vehicle production in Cologne in June 2028 at a cost of up to $2.2 billion. Detroit’s two
+answers differ. GM expects $11.5 to 12.5 billion of adjusted automotive free cash flow this year and is
+handing it back to shareholders; Ford’s Model e unit lost $1.06 billion in the third quarter, while its
+commercial arm, Ford Pro, earned a 9.4% margin, so the company’s profits rest on vans and trucks
+sold to businesses. On almost identical third-quarter revenue of about $50 billion, GM earned $3.3
+billion and Ford $2.0 billion.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Toyota: ≈ ¥1.1trn
+tariff cost
+
+STALLED
+
+4 OF 6
+
+used cars
+−4.9% y/y
+
+Exhibit 4. US light-vehicle sales and the 60-month new-car loan rate since January 2024 (million units, SAAR; %)
+Light-vehicle sales, SAAR (left)
+
+60-month new-car loan rate, % (right)
+
+loan rate up
+again since May
+
+8.40
+
+June peak: 16.8m
+
+17.5
+
+8.20
+17.0
+
+8.00
+
+16.5
+
+7.80
+
+16.0
+
+7.60
+7.5
+15.7
+7.40
+
+15.5
+
+7.20
+
+15.0
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: FRED, U.S. Bureau of Economic Analysis light-weight vehicle sales (ALTSALES) to November 2026, and Federal Reserve G.19
+commercial bank rate on 60-month new-car loans (RIFLPBCIANM60NM), quarterly to August 2026, held flat between readings.
+
+4.0 Japan and Korea
+¥161.4 per $
+Toyota plan: ¥157
+
+The yen helps; robots did not last
+
+The yen has done Japan’s carmakers a favour. The dollar bought ¥161.4 on 11 December, against the
+¥157 (and ¥182 per euro) that Toyota assumed in its November forecast, and every yen of weakness
+adds to exporters’ profits. Honda is the best performer of the large makers this year; Nissan, still
+restructuring, is down 39.3%. Korea’s year was stranger. Hyundai Motor’s shares rose to a closing high
+of 750,000 won on 1 June in a rally tied to its robotics business, two and a half times their level at the
+start of the year, then fell back to 271,500 won, 64% below that peak and 8.4% down for the year. Kia,
+without the robotics story, is down 20.0%; both are exposed to the same US tariffs as Japan’s makers,
+and Hyundai’s second-quarter operating profit fell 20.8%.
+
+Hyundai: 750,000
+won on 1 June
+
+Exhibit 5. Toyota, Honda and Nissan in 2026 (30 December 2025 = 100) and the dollar-yen rate
+HONDA (L1) 117
+
+TOYOTA (L1) 100
+
+NISSAN (L1) 61
+
+USD/JPY (R1) 161
+164.0
+
+120
+110
+
+160.0
+
+100
+
+100
+
+158.0
+
+90
+80
+
+156.0
+
+70
+
+154.0
+
+60
+
+61
+
+Jan 2026
+
+YAHOO, daily, 30DEC2025-11DEC2026
+
+Honda +17%
+Nissan −39%
+
+117
+162.0
+161
+
+152.0
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes in Tokyo and USD/JPY, 30 December 2025 to 11 December 2026; Andra Markets arithmetic.
+
+5.0 What to Watch
+
+January sets the tone
+
+The early weeks of 2027 bring a dense run of tests. Tesla’s fourth-quarter deliveries come first, then
+US December sales and the Fed’s January meeting, which will set the cost of the next car loan.
+February brings full-year results and 2027 guidance from Detroit and Europe; Stellantis’s cash-flow
+guidance is the single most important number in the sector, and a capital increase would reset its story.
+In Brussels the question is what replaces the hybrid quota when it expires in June. For Japan and Korea
+the yen and the Section 301 decision matter more than demand: at ¥161 to the dollar, Toyota’s forecast
+has room to rise again when it reports in February, unless the new tariffs are added on top of the old
+ones. For Tesla, the question is whether the SpaceX talks, which reports say could resume if valuations
+change, come back before the car business improves. And BYD’s monthly sales and China’s export
+data will show from January whether the EU quota slows the shipments at all.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STALLED
+
+5 OF 6
+
+safeguard ends
+18 June 2027
+
+Exhibit B. Calendar for autos, December 2026 to June 2027
+
+Date
+
+Event
+
+Why it matters
+
+Early January
+
+Tesla Q4 deliveries; US December sales
+
+the first read on 2027 demand
+
+13 January
+
+US CPI, December
+
+car prices and the Fed’s next step
+
+27 January
+
+FOMC decision
+
+a third hike would lift loan rates
+again
+
+Late Jan to
+Feb
+
+Q4 results: Tesla, GM, Ford, Stellantis, VW, BMW,
+Mercedes
+
+2027 margin and cash guidance
+
+During 2027
+
+Section 301 decision on 15% tariffs
+
+whether rates stack on car tariffs
+
+18 June 2027
+
+EU hybrid safeguard quota expires
+
+definitive measures or none
+
+Sources: company calendars and usual reporting timetables; Federal Reserve; BLS; USTR; European Commission. Dates for company
+results are indicative.
+
+6.0 Our Reading
+
+the risk: price
+war in Europe
+
+Cheap, and cheap for a reason
+
+The car industry’s lost year has a simple shape. Demand held up on both sides of the Atlantic, but the
+profit pool moved to Chinese makers in Europe, to US governments through tariffs and to lenders
+through higher rates, and the incumbents with the weakest cost positions paid the most. European autos
+are cheap after a 21% fall, but cheapness has not been the problem: margins of 0% to 3% at BMW,
+Mercedes and Volkswagen leave no room for a price war that Chinese makers can afford and they
+cannot. We would stay with the companies that control their pricing, Ferrari and Toyota, and with
+GM’s buyback, and avoid the European volume makers until Stellantis shows positive cash flow and
+Brussels decides what follows the hybrid quota. A rebound in 2027 needs lower rates, which the Fed is
+not offering, or a margin recovery, which no one is guiding to.
+
+reading: demand is not the problem; margins are. chinese makers,
+tariffs and 7.5% loans took the profit, and european volume makers are
+cheap for a reason
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 releases and guidance of General Motors, Ford, Tesla, Stellantis, Volkswagen,
+BMW, Mercedes-Benz and Toyota, Tesla’s and Ford’s 8-K filings of 7 and 1 December 2026, ACEA’s new car registrations for
+January-October 2026, the European Commission’s hybrid safeguard, CRS Insight IN12545 on Section 232 auto tariffs, CAAM
+export data and reporting by 24/7 Wall St, Il Sole 24 Ore, Idéal Investisseur, AP and other outlets. Market data are Yahoo Finance daily
+closes; EXV5 is used as a proxy for the STOXX Europe 600 Automobiles & Parts index. Stellantis’s Milan figures run to 10
+December. US sales, loan rates and prices are from FRED (BEA, Federal Reserve G.19, BLS). Calculations marked Andra Markets
+arithmetic use rounded published figures. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary
+by the desk. This note is analysis, not investment advice.
+Principal sources. General Motors; Ford Motor (SEC EDGAR); Tesla (SEC EDGAR); Stellantis; Volkswagen; BMW; MercedesBenz; Toyota; Hyundai; ACEA; European Commission; Congressional Research Service; CAAM; Moody’s; FRED; Yahoo Finance;
+24/7 Wall St; Il Sole 24 Ore; Idéal Investisseur; Andra Markets 2026-117, 2026-144, 2026-154 and 2026-168.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STALLED
+
+6 OF 6
+
+watch: Stellantis
+cash, EU quota

@@ -1,0 +1,815 @@
+Andra Markets · Global Markets Research
+Macro · United States
+
+Thematic Research
+Report No. 2026-219 · Tuesday, 15 December 2026
+
+Macro · US Inflation
+
+Anatomy of 3.7%: What Is
+Driving US Inflation, and the
+Path Into 2027
+November’s consumer prices fell 0.1% on the month and rose 3.7% on the year. Behind the
+headline are three different stories: an energy shock that is now unwinding, goods prices
+that tariffs have barely moved, and services and shelter that are still too hot for a Fed that
+has just raised rates again. This report takes the index apart, checks it against the PCE
+measure the Fed targets and against expectations, and works out the arithmetic for 2027.
+Global Markets Research · Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. US consumer prices rose 3.7% in the year to November, down from 4.1% in
+
+core goods
++0.7% y/y
+
+October, as gasoline fell 8.6% in the month. Energy is still up 14% on the year because of the war with
+Iran, and it explains most of the gap between headline and core inflation of 2.9%. Core goods rose only
+0.7%: tariffs have added less than feared. The pressure is in services, up 3.6%, and shelter, up 3.7%,
+although we estimate about 0.3 point of the jump in those rates since September is a quirk of last year’s
+shutdown that fades in April. Core PCE, the Fed’s gauge, is 3.3%. Base effects should pull headline
+inflation to about 2.8% by March as last spring’s energy spike drops out, but core is running at a 3.6%
+annualised pace over three months. Headline relief is coming; core relief is not yet in sight.
+CPI, November, y/y
+
+Core CPI, y/y
+
+Core PCE, October, y/y
+
+5-year breakeven, 14 Dec
+
+3.7%
+
+2.9%
+
+3.3%
+
+2.07%
+
+−0.1% m/m; 4.1% in
+October
+
++0.2% m/m; 3-month
+annualised 3.6%
+
+PCE 3.8%; Fed sees 2.7%
+in 2027
+
+2.62% May average; 5y5y
+2.09%
+
+CPI 3.7%
+core 2.9%
+
+core 3-mo
+annualised
+3.6%
+
+Exhibit 1. Consumer prices, January 2021 to November 2026: headline and core CPI (% y/y) and energy CPI (lower
+panel, % y/y)
+
+headline 3.7%
+core 2.9%
+
+CPI 3.7%
+
+Core CPI 2.9%
+8.0%
+6.0%
+4.0%
+3.7%
+2.9%
+
+2%
+
+2.0%
+
+Energy CPI, % y/y
+25%
+
+war premium
+in energy
+
+0%
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+US CPI · monthly · to Nov 2026
+
+Andra Markets
+
+Source: BLS Consumer Price Index via FRED (CPIAUCSL, CPILFESL, CPIENGSL), seasonally adjusted. No CPI was collected for
+October 2025 during the federal shutdown, so October 2025 and October 2026 have no year-on-year figure. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANATOMY OF 3.7%
+
+1 OF 6
+
+1.0 The November Report
+gasoline
+−8.6% m/m
+
+Energy down, core firm
+
+The index published on 10 December fell 0.1% in November, its first fall since June, because gasoline
+dropped 8.6% and energy as a whole 4.6%. That took the annual rate to 3.7% from 4.1% in October, in
+line with forecasts (Andra Markets 2026-213). Everything else rose. Food was up 0.5% and food at
+home 0.65%, its second-largest rise this year after April, as higher transport costs worked through.
+Core prices rose 0.2% (0.24% unrounded), a little softer than the 0.3% a month of August to October.
+The mix is the story: core goods fell 0.1%, led by used cars, down 1.6%, while core services rose 0.3%
+and shelter 0.4%, lifted by hotel prices as rents and owners’ equivalent rent rose a more modest 0.20.3%. Over three months core inflation is running at an annualised 3.6%, over six months 2.8%.
+Exhibit 2. November CPI by component, change on the month (%, seasonally adjusted)
+
+energy did
+all the work
+
+−8.58%
+
+Gasoline
+
+food at home
++0.65% m/m
+
+−4.56%
+
+Energy
+
+−1.57%
+
+Used cars
+
+−0.11%
+
+Core goods
+
++0.22%
+
+New vehicles
+
++0.65%
+
+Household furnishings
+Core CPI
+
++0.24%
+
+Core services
+
++0.34%
+
+Shelter
+
++0.41%
+
+Food
+
++0.52%
++0.65%
+
+Food at home
+−0.08%
+
+Apparel
+
+−0.00%
+
+Airline fares
+−8.00%
+
+−6.00%
+
+−4.00%
+
+−2.00%
+
+0.00%
+
++2.00%
+
+Source: BLS Consumer Price Index via FRED (series for each component, seasonally adjusted). Andra Markets arithmetic.
+
+Exhibit A. November CPI scorecard
+
+Component
+
+m/m
+
+y/y
+
+y/y, September Read
+
+All items
+
+−0.1%
+
++3.7%
+
++3.7% energy relief
+
+Energy
+
+−4.6%
+
++14.1%
+
++20.4% base effect in March
+
+gasoline
+
+−8.6%
+
++22.2%
+
+— pump price down 9% more in December
+
+Food
+
++0.5%
+
++3.4%
+
+— fuel and fertiliser costs
+
+Core
+
++0.2%
+
++2.9%
+
++2.6% firm
+
+core goods
+
+−0.1%
+
++0.7%
+
++0.7% tariffs fading
+
+core services
+
++0.3%
+
++3.6%
+
++3.2% sticky
+
+shelter
+
++0.4%
+
++3.7%
+
++3.2% hotels; shutdown base
+
+services less shelter rent
+
++0.2%
+
++3.5%
+
++3.2% airfares +29.7% y/y
+
+Source: BLS via FRED, seasonally adjusted; ‘services less shelter rent’ is BLS’s services less rent of shelter. Rounded to one decimal;
+Andra Markets arithmetic. The read is the desk’s.
+
+1.5 Goods: The Tariff Effect That Faded
+furnishings
+4.8% in April
+→ 1.5%
+
+0.7% a year
+
+The surprise of 2026 is how little tariffs have done to the price of goods. Core goods prices are up
+0.7% on the year, down from 1.2% in March. Where tariffs did bite it was early and brief: household
+furnishings rose 4.8% in the year to April and only 1.5% now, and apparel, at 3.8%, is the one category
+still rising quickly. Used cars are 4.9% cheaper than a year ago and new vehicles only 0.8% dearer. Our
+reading is that importers and retailers absorbed much of the cost in their margins, that a strong dollar
+helped, and that weak demand from consumers whose real pay is falling (Andra Markets 2026-218)
+has made it hard to pass on more. Goods are not the problem for the Fed; if anything they are a source
+of disinflation that is close to exhausted, because prices cannot keep falling at this pace.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANATOMY OF 3.7%
+
+2 OF 6
+
+used cars
+−4.9% y/y
+
+Exhibit 3. Core goods and core services prices, January 2019 to November 2026 (% y/y)
+Core goods
+
+Core services
+
+services
+3.6%
+
+12.0%
+10.0%
+8.0%
+6.0%
+4.0%
+
+3.6%
+
+2.0%
+0.7%
+
+0.0%
+−2.0%
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: BLS via FRED (CUSR0000SACL1E, CUSR0000SASLE), seasonally adjusted; October 2025 and October 2026 missing.
+
+2.0 Services and Shelter
+shelter
+3.2% → 3.7%
+Sep → Nov
+
+Where inflation lives
+
+Services excluding energy rose 3.6% on the year in November, against 3.2% in September, and shelter,
+a third of the index, 3.7% against 3.2%. Part of that jump is arithmetic. No prices were collected in
+October 2025, and the index rose only 0.19% across October and November of last year as rents and
+owners’ equivalent rent were carried forward; the April 2026 core reading of 0.38%, the largest of the
+year, looks like the catch-up. We estimate the low base adds about 0.3 point to core and shelter
+inflation from November to March, and that it drops out with the April 2027 figure. Strip it out and
+shelter is running near 3.4%, rent near 2.7%, still above the pace consistent with 2% inflation. Outside
+housing, services less rent of shelter rose 3.5%, held up by airfares, up 29.7% on the cost of jet fuel;
+medical care services, at 2.5%, are a rare source of restraint.
+
+~0.3 pt is
+shutdown base:
+our estimate
+
+Exhibit 4. Shelter, rent and owners’ equivalent rent, and services less rent of shelter, January 2019 to November
+2026 (% y/y)
+Shelter
+
+Rent
+
+Owners’ equivalent rent
+
+Services less rent of shelter
+
+9.0%
+
+rent 3.0%,
+OER 3.5%
+
+8.0%
+7.0%
+6.0%
+5.0%
+4.0%
+
+3.7%
+3.0%
+
+3.0%
+2.0%
+1.0%
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: BLS via FRED (CUSR0000SAH1, CUSR0000SEHA, CUSR0000SEHC, CUSR0000SASL2RS), seasonally adjusted; October 2025
+and October 2026 missing.
+
+2.5 The Fed’s Measure
+core PCE 3.3%
+core CPI 2.9%
+
+PCE runs hotter
+
+The Fed targets the PCE price index, not the CPI, and this year the two have told different stories. Core
+PCE inflation was 3.3% in October and headline PCE 3.8%, the figures Chair Warsh cited on 9
+December, when he added that 52% of the 199 items in the index were rising faster than 3% (Andra
+Markets 2026-154). Core PCE has run above core CPI every month since December 2025, the reverse
+of the usual order. Our reading is that the weights explain most of it: PCE gives shelter about half the
+weight it has in the CPI and gives more to health care, financial services and airfares, the last two
+inflated this year by stock prices and jet fuel. The committee projects core PCE at 3.3% for 2026 and
+2.7% for 2027, raised from 2.5%, a forecast that assumes the services pressure eases. November’s
+PCE, due on 23 December, will show whether the CPI’s softer core carries over. The gap between
+headline PCE at 3.8% and core at 3.3% is smaller than in the CPI because energy has a lower weight in
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANATOMY OF 3.7%
+
+3 OF 6
+
+Warsh: 52% of
+199 items > 3%
+
+PCE, so the coming energy base effects will lower PCE inflation less than CPI inflation: the measure
+the Fed targets will feel less of the relief.
+Exhibit 5. Core CPI, core PCE and headline PCE, January 2021 to November 2026 (% y/y)
+Core CPI
+
+Core PCE
+
+PCE
+
+7.0%
+6.0%
+5.0%
+4.0%
+
+3.8%
+
+3.0%
+
+3.3%
+2.9%
+
+2.0%
+
+PCE above
+CPI since
+Dec 2025
+
+Fed target 2%
+
+1.0%
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: BLS and BEA via FRED (CPILFESL, PCEPILFE, PCEPI), seasonally adjusted; PCE to October 2026. Andra Markets
+arithmetic.
+
+3.0 Expectations
+Michigan 1-yr
+3.4% Feb
+→ 4.7% Oct
+
+Households worry, markets don’t
+
+Households and markets disagree. The University of Michigan’s measure of expected inflation over the
+next year rose from 3.4% in February, before the war, to 4.7% in October, the latest in our data, as
+gasoline climbed. Markets have gone the other way. The five-year breakeven inflation rate, the
+inflation priced into Treasury inflation-protected securities, averaged 2.62% in May and was 2.07% on
+14 December, after falling 27 basis points between 15 September and the hike (Andra Markets 2026154); the five-year rate five years ahead, at 2.09%, has barely moved all year. Long-run expectations
+are anchored, which is what lets the Fed treat the energy shock as temporary. The risk is the household
+measure: if expectations of 4-5% feed into wage demands, the services pressure would harden. So far
+wages, up 3.0%, show no sign of it.
+
+5y breakeven
+−27bp to 9 Dec
+
+Exhibit 6. Inflation expectations, January 2021 to December 2026: Michigan one-year expectations, five-year
+breakeven and five-year, five-year-forward breakeven (%)
+Michigan, 1-year ahead
+
+5-year breakeven
+
+5y5y forward
+
+6.0%
+5.0%
+
+4.7%
+
+4.0%
+
+markets:
+~2.1%
+
+3.0%
+2.1%
+
+2.0%
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: University of Michigan via FRED (MICH, to October 2026); FRED (T5YIE, T5YIFR), monthly averages of daily rates, December
+to the 14th. Andra Markets arithmetic.
+
+3.5 The Path Into 2027
+Mar 2026:
++0.9% m/m
+drops out
+
+Base effects, then core
+
+The arithmetic of 2027 starts with the war. Headline prices rose 0.9% in March 2026 and 0.6% in April
+as energy jumped, and those months leave the annual comparison next spring. Pump prices are also
+falling again: the national average was $3.46 a gallon on 7 December, 9% below November’s average,
+which points to another fall in energy in December’s CPI. If headline prices fall 0.1% in December and
+then rise 0.25% a month, inflation drops to about 3.3% in December and 2.8% by March, and as low as
+2.1% in May, when last May’s energy peak drops out, before drifting back toward 3%. Core is
+different: it has no base effect from the war, only the shutdown quirk, and at November’s pace of
+0.24% a month it stays near 2.9-3.1% through the first half. That is why the Fed raised its 2027 core
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANATOMY OF 3.7%
+
+4 OF 6
+
+core 0.24%/mo
+= 2.9% a year
+
+forecast and pencilled in more hikes. For the committee to stop, it needs core to run nearer 0.2% a
+month, a pace core has managed in only five months of 2026.
+Exhibit 7. US regular retail gasoline, weekly average price, July 2025 to 7 December 2026 (dollars a gallon)
+
+$4.50 peak
+11 May
+
+Regular gasoline, $/gallon
+4.50
+
+the Iran war
+4.00
+
+$3.46 on
+7 Dec
+
+3.50
+
+3.46
+
+3.00
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: US Energy Information Administration via FRED (GASREGW), weekly, all formulations, regular grade.
+
+Exhibit B. Inflation arithmetic under three monthly paths (% y/y)
+
+Path (December, then monthly)
+
+Dec 2026
+
+Mar 2027
+
+Jun 2027
+
+Dec 2027
+
+Headline: −0.1%, then +0.20%
+
+3.3
+
+2.6
+
+2.5
+
+2.4
+
+Headline: −0.1%, then +0.25% (base)
+
+3.3
+
+2.8
+
+2.8
+
+3.0
+
+Headline: 0.0%, then +0.33%
+
+3.4
+
+3.1
+
+3.4
+
+4.0
+
+Core: +0.20% a month
+
+2.9
+
+2.8
+
+2.8
+
+2.4
+
+Core: +0.24% a month (November’s pace)
+
+2.9
+
+3.0
+
+3.1
+
+2.9
+
+Core: +0.30% a month
+
+3.0
+
+3.2
+
+3.5
+
+3.7
+
+Source: BLS CPI indices via FRED (CPIAUCSL, CPILFESL) to November 2026; monthly paths are the desk’s assumptions, not forecasts.
+December 2027 equals twelve months at the monthly rate. Andra Markets arithmetic.
+
+Exhibit 8. Headline CPI inflation, actual to November 2026 and under the three paths of Exhibit B to December
+2027 (% y/y)
+Actual
+
++0.33% a month
+
++0.25% a month (base)
+
++0.20% a month
+4.0%
+
+4.0%
+3.7%
+
+3.5%
+3.0%
+
+3.0%
+
+2.5%
+
+2.4%
+
+2.0%
+
+2%
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Jan 2027
+
+Apr 2027
+
+Jul 2027
+
+Oct 2027
+
+Source: BLS via FRED (CPIAUCSL) to November 2026; paths are the desk’s assumptions, not forecasts. October 2026 has no year-onyear figure. Andra Markets arithmetic.
+
+watch core
+services, not
+the headline
+
+Two things could break the base case. An energy rebound, if the war premium that has left oil since
+October returns, would hold headline above 3% through the spring. And the end of the shutdown quirk
+in April cuts both ways: it lowers measured core by about 0.3 point, which could look like progress the
+Fed has not yet earned. We expect the committee to look through the headline fall and focus on core
+services, which means the December CPI on 13 January matters more for a third hike on 27 January
+than December’s payrolls.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANATOMY OF 3.7%
+
+5 OF 6
+
+base path:
+2.1% in May
+
+Exhibit C. The inflation calendar into the January FOMC
+
+Date
+
+Release
+
+What to watch
+
+15 December
+
+Producer prices, November
+
+pipeline for goods; airfares and portfolio fees for PCE
+
+18 December
+
+Michigan sentiment, December (final)
+
+one-year expectations below 4.5%
+
+23 December
+
+PCE, November
+
+core PCE at or below 3.3%
+
+13 January
+
+CPI, December
+
+energy fall; core services and shelter
+
+26-27 January
+
+FOMC meeting
+
+a third hike, or a pause
+
+Source: BLS, BEA and Federal Reserve schedules as reported in Andra Markets 2026-213; BLS 2027 schedule (CPI). Thresholds are the
+desk’s.
+
+reading: the headline will fall toward 2.8% by march on energy base
+effects; core will not, and the fed is watching core services. relief for
+consumers, not yet for rates
+Methodology and Source Notes
+Method. This report is based on the BLS Consumer Price Index (seasonally adjusted indices for the headline, core and component
+series), the BEA PCE price index, the University of Michigan survey of consumers and FRED’s breakeven inflation series, all taken
+from FRED as published by 15 December 2026, and on the Energy Information Administration’s weekly retail gasoline price
+(GASREGW). Year-on-year rates, annualised rates, monthly averages of daily breakevens and the paths in Exhibits B and 8 are Andra
+Markets arithmetic; the monthly paths are assumptions, not forecasts. No CPI was collected for October 2025; October 2025 and
+October 2026 year-on-year figures are left blank (the October 2026 rate of 4.1% is as published by BLS and reported in the library).
+The size of the shutdown base effect (about 0.3 point) and its unwinding in April 2027 are our estimate from the index levels; the
+explanation of the gap between PCE and CPI by their weights, the role of margins and the dollar in goods prices, and the drivers of
+services inflation are the desk’s reading and secondary. The Michigan measure is to October, the latest in FRED; later releases were
+not checked. Fed projections and Warsh’s remarks are from Andra Markets 2026-154. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice. Data as of 15 December 2026. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. US Bureau of Labor Statistics; Bureau of Economic Analysis; University of Michigan; US Energy Information
+Administration; Federal Reserve Bank of St. Louis (FRED); Federal Reserve; Andra Markets 2026-154, 2026-213 and 2026-218.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANATOMY OF 3.7%
+
+6 OF 6

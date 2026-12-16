@@ -1,0 +1,657 @@
+A ndra M arkets · G lobal M arkets R esearch
+Macro · Federal Reserve
+
+Thematic Research
+
+Report No. 2026-123 · Monday, 16 November 2026
+
+T hematic R esearch · M onetary P olicy
+
+Warsh’s ‘Super Intelligence’
+Speech: An Optimist Chair
+Leading a Committee Leaning
+Towards Hikes
+In his first visit to a regional Fed bank as chair, Kevin Warsh opened the Fed’s productivity
+and jobs conference in San Francisco by casting AI, which he calls ‘super intelligence’, as
+possibly the most transformational force of his adult lifetime and presenting three staff
+scenarios for its economic effect, including one in which AI disappoints and stocks fall. He
+said nothing about inflation or December, even as core CPI has risen 0.3% for three
+months, two officials dissented for a hike in October and colleagues such as Williams and
+Barr argue the AI build-out is raising prices now. This report reads the speech closely, sets
+it against the committee and the data, and assesses what it means for rates and markets.
+Global Markets Research · Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Warsh framed AI through endogenous growth theory: ideas are the ultimate
+resource, they are nonrival, and, citing Paul Romer, doubling ideas and other key inputs can more than
+double output. Research productivity has fallen even as research effort rose more than twentyfold since
+the 1930s, he noted, citing Bloom, Jones, Van Reenen and Webb, which helps explain the secularstagnation debate; AI, unlike electricity or the combustion engine, could supercharge idea generation
+itself and sustain growth substantially above the long-run average. He then set out three illustrative
+Board staff scenarios: broadly shared productivity gains with full employment; strong growth with
+labour-market disruption and higher unemployment; and an AI disappointment in which expected
+returns turn down, equity valuations fall and the economy slows before recovering without the
+productivity gains. He did not mention inflation, rates or the December meeting. Treasuries rallied
+modestly: the two-year yield fell about 5 basis points to 4.82% and the ten-year 3 basis points to
+5.12%, after a week in which two-year yields rose roughly 37 to 42 basis points. The chair is preparing
+the Fed for a productivity regime; his committee is fighting the inflation in front of it, and markets
+fully price a December hike.
+
+what he
+didn’t say
+
+2- year yield
+
+10- year yield
+
+C ore CPI
+
+O ctober vote
+
+4.82%
+
+5.12%
+
++0.3% x3
+
+10-2
+
+−5bp on Monday
+
+after 5.17% high Friday
+
+Aug, Sep, Oct
+
+Cook, Hammack for a hike
+
+long run vs
+right now
+
+Exhibit 1. Treasury yields before and after the speech (%)
+Friday 13 Nov close (derived, %)
+
+Monday 16 Nov, after the speech (%)
+
+5.60%
+
+5.48%
+
+5.40%
+
+5.15%
+
+5.20%
+5.00%
+4.80%
+
+4.87%
+
+5.12%
+
+5.47%
+
+front end rallied most
+
+4.82%
+
+a modest
+rally
+
+4.60%
+
+2-year
+
+10-year
+
+30-year
+
+Sources: CNBC (Monday 5.119%, 4.821%, 5.468% and changes of −3.2bp, >−5bp, ~−1bp); Friday levels derived from those changes.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WARSH AND SI
+
+1 OF 7
+
+1.0 What Warsh Said
+
+Romer and
+Bloom
+
+Ideas, growth and three scenarios
+
+The speech, published by the Federal Reserve Board, is an argument from growth theory rather than a
+policy statement. Warsh began with the observation that the marginal cost of satisfying curiosity is
+falling fast, perhaps towards zero, because instant access to expert-level knowledge now fits in a
+pocket. He placed that inside the endogenous growth tradition: because an idea is costly to discover but
+free to use, and one person’s use does not diminish another’s, its value grows with the number of users,
+which is why Romer showed that doubling ideas and other key inputs can more than double output.
+The problem of recent decades, he argued, is that breakthrough ideas have become harder to find:
+research effort has risen more than twenty times since the 1930s while research productivity has fallen
+even more, and slower population growth reduces the number of people producing ideas. Productivity
+growth has been reasonably strong in recent quarters, he said, but has not yet broken out definitively
+and structurally. What could set AI apart from earlier general-purpose technologies is that it automates
+part of the creation of ideas itself, changing the method and the speed of innovation; if idea generation
+broadens, growth could be sustained well above its long-run average. He paired that with caveats:
+humans must remain the deciders, AI empowers bad actors, critical infrastructure is vulnerable, and the
+Fed’s role is neither advocacy nor opposition but preparation.
+Exhibit A. The three Board staff scenarios Warsh presented
+
+Scenario
+
+Growth
+
+Labour market
+
+Implication
+
+Broadly shared
+gains
+
+persistently above long-run
+average
+
+close to full employment
+
+productivity lifts living
+standards without overheating
+
+Disruptive
+expansion
+
+above average
+
+unemployment above full
+employment as jobs are displaced
+
+strong output with social and
+policy strain
+
+AI disappoints
+
+slowdown after investment
+and stock gains reverse
+
+more notable rise in
+unemployment
+
+recovery later, without
+productivity gains
+
+Source: Warsh, opening remarks, 16 November 2026 (Federal Reserve Board). Warsh stressed these are illustrative, model-based
+scenarios, not forecasts.
+
+The third scenario deserves attention because it is unusual for a Fed chair to describe it publicly: after
+significant capital investment and stock-market gains, expected returns turn down and equity
+valuations fall, leading to a slowdown and higher unemployment. CNBC’s headline read the speech as
+a warning that AI might disappoint. That scenario maps directly onto the risks Andra Markets has
+documented this autumn: the AI sell-off of 5 November (2026-92), neocloud credit stress (2026-81),
+and the leadership crisis at Nvidia (2026-115 and 2026-124). In naming it, Warsh signalled that the
+Fed’s staff is modelling the financial-stability side of the AI cycle, a theme Governor Barr expanded on
+in Milan the same day, warning about circular financing in which large technology companies invest in
+smaller AI firms that then spend the money on their investors’ products.
+
+2.0 What He Did Not Say
+
+silence by
+design
+
+Inflation, rates and December
+
+The AP noted that Warsh did not mention inflation, even though many colleagues blame the datacentre build-out for accelerating price increases. That silence is consistent with his communication
+regime. At the 28 October press conference, after a 10-2 vote to hold rates at 3.75% to 4%, he called
+2% a hard target, described the hold as an observational pause to judge September’s hike, said
+guidance would be offered only in a crisis, and announced that from 2027 one of the eight FOMC
+meetings will be devoted to strategy without a rate vote; he has also convened five task forces, of
+which this is the first to present. But the data have moved since October. Core CPI rose 0.3% in
+August, September and October, and producer prices were up 6.5% on the year, the highest in almost
+four years, even though October PPI rose a softer-than-expected 0.3% on the month. Governor Waller
+said a half-point December move should be considered; New York Fed president John Williams said on
+12 November that inflation is far too high and further tightening will likely be needed; and Governor
+Barr said on 12 November that the main effect of AI deployment so far has been to raise prices as firms
+pour money into data centres. Warsh’s optimism is about the supply side in the long run; his
+colleagues’ concern is demand in the short run.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WARSH AND SI
+
+2 OF 7
+
+the third
+scenario
+
+Exhibit 2. US core CPI, monthly change in 2026 (%)
+
+three months at 0.3%
+
+Core CPI, month on month, 2026 (%)
+0.5
+
+0.4
+
+0.4
+0.3
+
+0.3
+0.2
+
+0.2
+
+0.2
+
+0.2
+
+0.3
+
+0.3
+
+0.3
+
+Aug
+
+Sep
+
+Oct
+
+0.2
+
+0.1
+
+0.0
+
+0.0
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Source: BLS via StockTitan (Andra Markets 2026-111).
+
+Exhibit B. Where the committee stands
+
+Official
+
+Recent position
+
+Source
+
+Kevin Warsh (Chair)
+
+AI could supercharge growth; no guidance; 2% is a
+hard target
+
+Fed speech; 28 Oct press
+conference
+
+John Williams (New York)
+
+inflation far too high; further tightening likely
+needed
+
+Reuters via AOL; Newsquawk
+
+Christopher Waller
+(Governor)
+
+a 50bp December hike should be considered
+
+Seoul Economic Daily; CNT
+Trading
+
+Lisa Cook (Governor)
+
+dissented for a 25bp hike in October
+
+FOMC statement
+
+Beth Hammack
+(Cleveland)
+
+dissented for a 25bp hike in October
+
+FOMC statement
+
+Michael Barr (Governor)
+
+AI so far mainly raising prices; labour share at
+record low
+
+Reuters; PYMNTS; Fed speech
+
+Austan Goolsbee
+(Chicago)
+
+AI build-out resembles demand overheating
+
+Andra Markets 2026-109
+
+Lorie Logan (Dallas)
+
+at least two more quarter-point hikes
+
+CNT Trading
+
+Andra Markets compilation.
+
+3.0 The Evidence on Productivity
+
+Good, but not yet a breakout
+
+The productivity data broadly support Warsh’s cautious framing that growth has been reasonably
+strong without breaking out. Nonfarm business productivity rose 2.2% over the year to the second
+quarter of 2026 and at a 1.4% annual rate in the quarter itself, with output up 2.5% and hours almost
+flat, according to the BLS revised release. Vice Chair Jefferson noted in February that productivity
+grew at an average of 2.2% from 2020 to the third quarter of 2025, faster than the 1.5% of the previous
+cycle. Research cited by Barr in February estimated AI could add 0.3 to 0.9 of a percentage point a
+year to total factor productivity over the next decade; the upper end would match the late-1990s
+information-technology boom. The distribution of gains is a separate question: Barr noted that labour’s
+share of national income fell to a record 52.8% in the second quarter, against 60% to 65% for most of
+the post-war period, a sign that capital owners are capturing much of the return so far. That matters for
+the Fed because a productivity boom that raises profits and asset prices but not wages can support
+demand through wealth effects without restraining unit labour costs as much as the optimistic scenario
+assumes.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WARSH AND SI
+
+3 OF 7
+
+2.2% vs 1.5%
+
+Exhibit 3. US labour productivity growth (%)
+US nonfarm business labour productivity growth (%)
+3.0%
+2.5%
+
+good, not yet a breakout
+
+2.2%
+
+2.2%
+
+2.0%
+1.5%
+
+1.5%
+
+1.4%
+
+1.0%
+0.5%
+0.0%
+
+Previous cycle average
+
+2020 to Q3 2025 average
+
+Q2 2026, annual rate
+
+Q2 2026 vs Q2 2025
+
+Sources: BLS revised Q2 2026 release via Dataporium; Vice Chair Jefferson, 6 February 2026 (Federal Reserve Board).
+
+Exhibit 4. Estimated AI contribution to annual TFP growth (percentage points )
+
+the high end ≈ the 1990s IT boom
+
+AI contribution to annual TFP growth over the next decade (percentage points)
++1.2pp
++1.0pp
+
++0.9pp
+
++0.8pp
++0.6pp
++0.4pp
+
++0.3pp
+
++0.2pp
++0.0pp
+
+Low estimate
+
+High estimate
+
+Source: study cited by Governor Barr, 17 February 2026 (Federal Reserve Board).
+
+Exhibit 5. Labour share of US national income (%)
+Labour share of US national income (%)
+70.0%
+
+capital is taking the gains
+
+62.5%
+60.0%
+
+52.8%
+50.0%
+
+40.0%
+
+Post-war typical (approx. midpoint)
+
+Q2 2026 (record low)
+
+Sources: Barr via PYMNTS and Rallies (record low 52.8% in Q2 2026; 60-65% for most of the post-war period, shown at the 62.5%
+midpoint).
+
+3.5 The Greenspan Parallel
+
+1996-2000
+
+When a chair bets on productivity
+
+The closest precedent for Warsh’s stance is Alan Greenspan’s in the second half of the 1990s. Then, as
+now, investment in a new general-purpose technology surged and official productivity statistics lagged
+what executives were reporting. Greenspan argued, against much of the staff and several colleagues,
+that faster productivity growth would allow the economy to grow and unemployment to fall without
+the inflation that traditional models predicted, and the Fed held rates broadly steady for long stretches
+of 1996 to 1998. Productivity did accelerate, and the bet is widely judged to have been right for several
+years. But it ended with the Fed raising rates from 4.75% in mid-1999 to 6.5% in May 2000 as demand
+overheated and asset prices soared, followed by the collapse of the technology bubble and a recession
+in 2001. The parallels are instructive in both directions: a chair who believes in a productivity regime
+can avoid choking off a boom unnecessarily, but the investment phase of a technology cycle can raise
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WARSH AND SI
+
+4 OF 7
+
+demand and prices before the supply-side benefits arrive. The difference today is the starting point:
+inflation in 1996 was close to 2%; in 2026 headline CPI is near 4% and the Fed has already had to
+hike.
+Exhibit 6a . US 10-year Treasury yield , 1995-2002 (%)
+US 10-year Treasury yield during the late-1990s productivity boom (%)
+8%
+
+the Fed waited, then hiked to 6.5%
+
+7%
+6%
+5%
+4%
+3%
+1995
+
+1997
+
+1999
+
+2001
+
+Source: Federal Reserve data via public dataset (monthly averages).
+
+3.7 The Financial-Stability Angle
+
+Barr in Milan and the Fed’s stability report
+
+On the same day, Governor Barr addressed the ACM conference on AI in finance in Milan, building on
+the Fed’s Financial Stability Report published on Friday. According to CASRAI’s summary, he
+separated the financing of the AI build-out from the risks of using AI inside markets, and highlighted
+circular financing, in which large technology companies invest in smaller AI firms that then spend the
+proceeds on their investors’ products; synchronised behaviour if many trading systems rely on similar
+models; cyber vulnerabilities; and uncertainty about the authority of AI agents acting for customers. He
+also stressed potential gains in productivity, financial access and market efficiency. Read together with
+Warsh’s third scenario, this shows the Fed now treats the AI cycle as a potential source of financial
+instability as well as of inflation and growth, which is relevant for leveraged AI builders such as
+CoreWeave, whose debt reached $47 billion in the third quarter (Andra Markets 2026-113).
+
+4.0 The Market Reaction
+
+−5bp after
++40bp
+
+A pause after a violent week
+
+Markets treated the speech as neither hawkish nor dovish. The two-year yield fell more than 5 basis
+points to 4.821% and the ten-year 3.2 basis points to 5.119%, with the 30-year near 5.47%, according
+to CNBC, as equities fell and investors sought duration. That followed one of the most violent weeks
+for short-dated Treasuries in years: the two-year yield rose roughly 37 to 42 basis points after the hot
+CPI and Waller’s comments, the worst week for the note since 2024 by one measure. CME FedWatch
+still shows a quarter-point December hike largely priced, and Saxo notes the market is debating
+whether the Fed will hike twice or more. In equities, the speech coincided with a sharp sell-off in AIlinked stocks driven by Nvidia’s leadership turmoil and a new export rule (Andra Markets 2026-124);
+Warsh’s third scenario was not the trigger, but it gave investors an official description of the risk they
+were pricing.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WARSH AND SI
+
+5 OF 7
+
+circular
+financing
+
+Exhibit 6. Two -year Treasury yield moves (basis points )
+
+Monday was a pause, not a reversal
+
+Change in the 2-year Treasury yield (basis points)
++50bp
+
++42bp
++37bp
+
++40bp
++30bp
++20bp
++10bp
++0bp
+
+-5bp
+Monday
+
+-10bp
+
+Last week (high estimate)
+
+Last week (low estimate)
+
+Sources: Seoul Economic Daily (up to +37bp last week); Admiral Markets citing the Economic Report (+42bp); CNBC (Monday, more
+than −5bp).
+
+5.0 Our Reading
+
+What the speech means for December and 2027
+
+We draw three conclusions. First, December is about data, not the chair’s vision: with core inflation at
+0.3% a month for three months, PPI at 6.5% and two dissents for a hike already in October, a quarterpoint increase on 9 December looks like the committee’s base case, and the debate is whether the
+November CPI and jobs reports make it 50. Warsh’s silence leaves that debate to colleagues such as
+Williams and Waller, whose remarks have moved markets more than his. Second, Warsh’s framework
+matters for 2027. If productivity growth breaks out as he hopes, the Fed can stop sooner and tolerate
+faster growth; if the AI build-out mainly raises prices, as Barr and Goolsbee argue, rates may need to
+stay high longer. His public description of a downside scenario also suggests he would respond quickly
+to an AI-led correction that hit employment. Third, the communication regime has a cost: with less
+guidance, each data release and each committee speech carries more weight, which helps explain the
+size of last week’s moves in two-year yields. Wednesday’s minutes of the October meeting will show
+how many participants already saw further hikes as appropriate and how they discussed AI. This is
+analysis, not investment advice.
+Exhibit C. The Warsh Fed so far
+
+Date
+
+Event
+
+28 Aug
+
+Jackson Hole keynote: less guidance, firm 2% goal, AI questions
+
+16 Sep
+
+hike to 3.75-4.00%, first increase since 2023
+
+16 Oct
+
+IMF/World Bank meetings: meetings not pre-judged
+
+28 Oct
+
+hold, 10-2; Cook and Hammack for a hike; 2027 strategy meeting announced
+
+16 Nov
+
+AI and productivity speech; staff scenarios
+
+18 Nov
+
+October minutes
+
+9 Dec
+
+FOMC decision
+
+Early 2027
+
+balance-sheet recommendations; first strategy-only meeting
+
+Sources: Admiral Markets; CNBC; Newsquawk; Traders Agency; Federal Reserve.
+
+reading: Warsh is preparing the Fed for an AI productivity regime; his
+committee is responding to the inflation in front of it. December follows
+the data, not the vision
+Methodology and Source Notes
+Method. This report is based on Chair Warsh’s opening remarks of 16 November 2026 as published by the Federal Reserve Board,
+speeches by Governor Barr and Vice Chair Jefferson, BLS productivity data, and reporting by CNBC, the AP, Newsquawk, Saxo,
+Seoul Economic Daily, Admiral Markets, 456X, Traders Agency, PYMNTS, Rallies, CASRAI and AOL, as of 16 November 2026.
+Not a recommendation on any security. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WARSH AND SI
+
+6 OF 7
+
+two Feds,
+one vote
+
+Principal sources. Federal Reserve Board (Warsh, 16 Nov 2026; Barr, 17 Feb, 29 Sep and 12 Nov 2026; Jefferson, 6 Feb 2026); BLS;
+CNBC; AP; Newsquawk; Saxo; Seoul Economic Daily; Admiral Markets; 456X; Traders Agency; PYMNTS; Rallies; CASRAI; AOL
+(Reuters); Andra Markets 2026-81, 2026-92, 2026-109, 2026-111, 2026-115 and 2026-124.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WARSH AND SI
+
+7 OF 7

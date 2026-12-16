@@ -1,0 +1,595 @@
+Andra Markets · Global Markets Research
+Markets · Weekly Review & Outlook
+
+Thematic Research
+Report No. 2026-206 · Sunday, 18 October 2026
+
+Weekly Review · Week 42
+
+Chips Break: The
+Semiconductor Index Loses
+11.4% in a Week, and What We
+Expect From Meta
+The semiconductor index fell 11.4% in the week, its worst since March 2025, after a hotter
+September CPI revived talk of another Fed hike and doubts about the cost of the AI buildout returned; the S&P 500 lost 2.0% while the Dow rose. This report explains the slide, the
+cross-asset moves and what we expect in a week of Meta, Tesla and Netflix results.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Friday finished a week in which the AI chain broke away from the market. The
+8 straight
+losses
+
+S&P 500 fell 1.1% to 7,659.44, 2.0% below its 6 October record, the Nasdaq 2.1% and the
+semiconductor index 3.8%, its eighth loss in a row; CoreWeave lost 11.9%. For the week chips fell
+11.4% while the Dow rose 0.7%. The trigger was Wednesday’s CPI, 3.7% on a year against 3.6%
+expected, which briefly put the odds of an October hike near even. Yet Treasury yields fell, the tenyear by 15 basis points, and TSMC reported a record quarter. This was a repricing of the cost of AI, not
+of its demand. Our base case for the week is a choppy, earnings-led market with an oversold bounce
+that Meta’s spending guidance must confirm. The market now asks who pays for the build-out, not
+whether it is needed.
+S&P 500, Fri
+
+Semiconductor index
+
+US CPI, September
+
+Brent, Fri
+
+7,659.44
+
+−11.4%
+
+3.7%
+
+$109.86
+
+−1.1%; −2.0% week;
+−2.0% from record
+
+week; 8 straight losses;
++57% in 2026
+
++0.6% m/m; 3.6%
+expected; core 2.6%
+
++3.7%; +4.9% week;
+highest since 19 May
+
+chips −11.4%,
+Dow +0.7%
+
+CPI 3.7% vs
+3.6% expected
+
+Exhibit 1. Friday 16 October: index, stock and commodity moves (%)
+CoreWeave
+
+−11.91%
+
+Friday
+
+−5.95%
+
+AMD
+
+−4.52%
+
+Broadcom
+
+−3.83%
+
+Semiconductor index
+
+−2.15%
+
+Nasdaq
+
+−1.66%
+
+Russell 2000
+
+−1.09%
+
+S&P 500
+
+−0.34%
+
+Dow
+
++3.72%
+
+Brent
+−12.50%
+
+−10.00%
+
+−7.50%
+
+−5.00%
+
+−2.50%
+
+0.00%
+
++2.50%
+
++5.00%
+
+Sources: Yahoo Finance closes, 15 and 16 October 2026 (Brent: ICE front-month settlement). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIPS BREAK
+
+1 OF 5
+
+1.0 What Happened on Friday
+the day
+
+Oil up, AI down
+
+The day had two drivers, and both pointed at the same stocks. Oil rose for a second straight week:
+Brent settled 3.7% higher at $109.86, its highest close since 19 May, and US crude closed above $100
+at $101.41, on security risks in the Gulf after a week of attacks on Saudi targets and a fall in US crude
+inventories. Higher oil feeds the inflation that the Fed is fighting, and the companies most exposed to
+higher rates were again the ones that need the most capital. CoreWeave fell 11.9% to $61.39, SanDisk
+6.9%, AMD 6.0%, Oracle 4.6% and Broadcom 4.5%; Meta lost 3.7%. The semiconductor index fell
+3.8% and the Nasdaq 2.1% to 26,140, and the S&P 500 lost 1.1% to 7,659.44. Energy and defence rose
+against the tape: the energy sector fund gained 2.5%, Northrop Grumman 4.1% and Lockheed Martin
+3.7%. The VIX closed at 19.99, up from 14.84 a week earlier and its highest close since 29 July. On the
+same day the Treasury confirmed a fiscal 2026 deficit of $1,992 billion, and after the close President
+Trump waived the new Russia sanctions two days before they took effect, so Monday is the first
+session to price it.
+
+VIX 19.99,
+highest since
+29 July
+
+Exhibit 2. The semiconductor index against the S&P 500 in 2026 (31 December 2025 = 100; gap, points)
+SEMICONDUCTOR INDEX (R1) 157
+
+chip peak
+22 June
+
+S&P 500 (R1) 112
+
+22 Jun: chip record
+
+200
+
+−23.9% from
+the record
+
+157
+
+150
+
+112
+
+100
+100
+
+Chips minus S&P 500 (pts)
+
+50
+0
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+YAHOO FINANCE, DAILY, 31DEC2025-16OCT2026
+
+Oct
+Andra Markets
+
+Sources: Yahoo Finance daily closes for the PHLX Semiconductor index (^SOX) and the S&P 500 (^GSPC), 31 December 2025 to 16
+October 2026. Lower panel: semiconductor index minus S&P 500, rebased points. Andra Markets arithmetic.
+
+2.0 The Week in Context
+
+odds of an
+October hike:
+~22% → ~45%
+
+The worst week for chips since March 2025
+
+The week began quietly, with the bond market shut for Columbus Day and Brent up 1.8% on Monday
+after attacks in Saudi Arabia. On Tuesday the banks opened the reporting season: JPMorgan earned
+$15.3 billion but its $5.57 a share missed the $5.93 expected, while Goldman Sachs earned $5.29
+billion on strong equity trading. Wednesday decided the week. September CPI rose 0.6% on the month
+and 3.7% on the year against 3.6% expected, with core at 2.6%, and futures-based estimates of the
+chance of a hike on 28 October jumped from about 22% to as much as 45% before easing, according to
+press reports; the S&P 500 fell 1.1%, the chip index 4.3% and CoreWeave 15.5%. On Thursday the
+selling moved to Asia, where the Nikkei fell 4.9% with Advantest down almost 15% and Korea’s
+Kospi 7.6%, even as TSMC reported record revenue of $46.7 billion, up 41%, and guided the fourth
+quarter to $52.3-54.3 billion; its shares fell about 2% in Taipei. New York steadied on health care and
+banks before Friday’s fall. Demand was never the question this week; the price of money was. For the
+week the S&P 500 lost 1.95%, the Nasdaq 4.5% and the Russell 2000 3.1%, while the Dow gained
+0.7%. The semiconductor index fell 11.4%, its worst week since March 2025, and is now 15.7% below
+its close of 6 October and 23.9% below its 22 June record, though still up 57% in 2026. Micron fell
+14.6%, Intel 14.2%, AMD 13.1% and Nvidia 6.6%, while health care rose 3.5%, energy 4.9% and
+Lockheed Martin 8.3%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIPS BREAK
+
+2 OF 5
+
+−11.4%
+
+Asia’s chip
+markets hit
+hardest
+
+Exhibit 3. Weekly change, 9-16 October (%)
+
+Kospi
+
+−14.5%
+−11.4%
+
+Semiconductor index
+
+−5.4%
+
+Nikkei 225
+
+−4.5%
+
+Nasdaq
+
+−3.0%
+
+Russell 2000
+
+−1.9%
+
+S&P 500
+Bitcoin
+
+−1.3%
+
+Gold
+
+−0.8%
++0.7%
+
+Dow
+
++2.1%
+
+DAX
+
++3.1%
+
+FTSE 100
+
++4.9%
+
+Brent
+
++10.4%
+
+WTI
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Sources: Yahoo Finance closes, 9 and 16 October 2026 (Kospi from 8 October, as Seoul was closed on 9 October; Brent and WTI frontmonth settlements). Andra Markets arithmetic.
+
+3.0 What the Cross-Asset Moves Tell Us
+curve
+flatter
+
+A hot print, lower yields
+
+The most telling signal came from bonds. A hotter inflation print would normally lift yields, yet the
+ten-year Treasury yield fell 15 basis points over the week to 5.09% and the thirty-year 17 to 5.43%,
+while the two-year eased only 6 to 4.74%. The gap between the two and ten-year yields narrowed from
+44 to 35 basis points: investors priced a Fed that tightens into slower growth, which is bad for longduration equities and good for long bonds. Credit noticed. The high-yield spread widened 20 basis
+points to 3.31%, its widest of 2026, as the market looked at the companies that borrow to build data
+centres (Andra Markets 2026-50 and 2026-53). The dollar index slipped 0.4% to 101.84 and the yen
+held near 158, close to where Tokyo and Washington intervened in July (2026-42). In commodities, oil
+rose with risk in the Gulf while metals fell: gold lost 0.8% to $4,181, silver 6.1% and copper 1.7%.
+Bitcoin slipped 1.3% to about $81,500. This was not a liquidation: Treasuries worked as a hedge,
+Europe rose and the money rotated into energy, health care and defence.
+
+HY spread
++20bp
+
+Exhibit 4. Treasury yields and the high-yield spread: change over the week (basis points)
++20bp
+
+20bp
+10bp
+0bp
+−10bp
+
+−6bp
+
+−9bp
+−15bp
+
+−20bp
+
+2-year
+
+10-year
+
+−17bp
+
+30-year
+
+2s10s curve
+
+High-yield spread
+
+Sources: FRED (DGS2, DGS10, DGS30, ICE BofA US High Yield option-adjusted spread BAMLH0A0HYM2), 9 to 16 October 2026.
+Andra Markets arithmetic.
+
+4.0 The Week Ahead
+
+Meta’s capex sets the tone
+
+Monday is the first session to price the Russia waiver signed after Friday’s close, which suspends the
+new sanctions and secondary tariffs and completes a diesel deal announced on 9 October; the licence
+for Lukoil’s foreign assets expires on Thursday and the Bank of Russia meets on Friday. Earnings are
+the main event. Netflix reports on Tuesday with revenue expected near $12.9 billion, together with
+SpaceX, GE Aerospace, 3M and United Airlines. On Wednesday after the close Meta and Tesla report:
+Meta guided revenue of $61-64 billion and the consensus is about $63.4 billion, but its 2026 capital
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIPS BREAK
+
+3 OF 5
+
+Wed: Meta
+and Tesla
+
+spending range of $130-145 billion matters more than its sales; for Tesla, LSEG data point to earnings
+down 14.5% on a year on revenue about 1% lower. Lockheed Martin, Procter & Gamble and Western
+Digital follow on Thursday. The data are light: housing starts on Tuesday, UK inflation on Wednesday
+(3.4% expected from 3.1%), and flash PMIs and final Michigan sentiment on Friday. The Fed is in its
+quiet period before the 27-28 October meeting.
+Exhibit 5. The week’s largest reporters: expected third-quarter revenue growth (% on a year earlier)
+
+Meta guided
+$61-64bn
+
++23.8%
+
+20.0%
++12.1%
+
+10.0%
+
+0.0%
+−1.0%
+
+Meta
+
+Tesla
+
+Netflix
+
+Sources: consensus revenue of $63.4bn for Meta (LSEG via Reuters) and $12.9bn for Netflix (Visible Alpha and Koyfin) against thirdquarter 2025 revenue of $51.24bn and $11.51bn; Tesla, LSEG data as cited in previews (revenue about −1%). Andra Markets arithmetic.
+
+Exhibit A. Calendar, 19-23 October
+
+Day
+
+Data / events
+
+Earnings
+
+Mon 19
+
+first session after the Russia waiver; NAHB
+housing index
+
+—
+
+Tue 20
+
+housing starts
+
+Netflix, SpaceX (after close); GE Aerospace, 3M,
+United Airlines
+
+Wed 21
+
+UK CPI, September (3.4% expected)
+
+Meta, Tesla (after close)
+
+Thu 22
+
+Lukoil licence expires; jobless claims
+
+Lockheed Martin, Procter & Gamble, Western Digital
+
+Fri 23
+
+flash PMIs; Michigan sentiment (final); Bank
+of Russia
+
+—
+
+27-28
+Oct
+
+FOMC meeting
+
+Alphabet, Microsoft in the same week
+
+Sources: Stocktwits, S&P Global and company previews of the week; US Treasury and White House statements.
+
+5.0 What We Expect
+our view
+
+Base case and alternatives
+
+Our base case is a choppy week in which chips attempt a bounce and the index waits for Meta. Eight
+straight losses and an 11% weekly fall leave the semiconductor index oversold, the VIX is only near 20
+and Treasuries are rallying, all conditions that favour a rebound early in the week. But the drivers of
+the fall have not gone away. Oil is near $110 and rising on Gulf risk, the October meeting is a live
+debate after CPI, and the companies that fell most, the neoclouds and the memory makers, depend on
+cheap capital. Meta is the hinge: a capital spending range kept or raised with revenue at the top of
+guidance would reassure the chip suppliers, while a higher range without a matching cash flow story
+would revive the financing doubts that drove this week. Tesla’s call matters for sentiment, Netflix for
+the consumer. We would watch whether the ten-year holds below 5.20% and Brent below $112.
+Exhibit B. Andra Markets scenarios for the week
+
+Scenario
+
+What would drive it
+
+What it would look like
+
+Choppy, earnings-led
+(base case)
+
+oversold bounce; mixed reaction to Meta and
+Tesla; oil steady
+
+S&P 500 7,550-7,800; chips recover part
+of the week
+
+Relief rally
+
+Meta reassures on spending and cash; yields
+keep falling; Brent eases
+
+S&P 500 back toward the 7,819 record;
+chips +5% or more
+
+Further de-rating
+
+Meta raises capex without cash; Gulf
+escalation lifts Brent above $115
+
+S&P 500 7,450-7,550; chip index
+toward 30% below its record
+
+Andra Markets scenarios and levels are illustrative and not forecasts; no probabilities assigned. Not a recommendation on any security.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIPS BREAK
+
+4 OF 5
+
+Exhibit C. Signposts to watch
+
+Signal
+
+Constructive
+
+Concerning
+
+Semiconductor index
+
+holds Friday’s low of 11,137
+
+new lows on volume
+
+Meta capex, 2026
+
+range kept, cash flow positive
+
+range raised, cash outflow
+
+10-year Treasury
+
+below 5.20%
+
+back above 5.25%
+
+Brent
+
+back below $105
+
+above $112 on Gulf attacks
+
+High-yield spread
+
+back near 3.1%
+
+above 3.5%
+
+VIX
+
+back below 17
+
+above 22
+
+Andra Markets selection.
+
+6.0 Our Reading
+
+The cost of AI, not its demand
+
+The week separated two questions that the market had treated as one. On demand the evidence was
+strong: TSMC posted record revenue and raised its guidance, and ASML said customers keep lifting
+their forecasts. On cost the evidence turned: inflation is above 3.5% with oil above $100, the Fed may
+have to hike again, and the companies that finance the build-out with debt, from the neoclouds to the
+memory makers, fell the most. That is why chips lost 11% in a week in which Treasuries rallied and
+the Dow rose. Rotations like this can reverse quickly when rates ease, but the AI trade now needs proof
+of cash, not just proof of demand, and Meta is the first large test. This is analysis, not investment
+advice.
+
+reading: a repricing of the cost of AI, not its demand. a bounce is likely
+after eight straight losses; Meta’s spending and cash flow on
+Wednesday decide whether it holds
+Methodology and Source Notes
+Method. This review uses Yahoo Finance daily closes for indices, stocks, sector funds, bitcoin and the Kospi and Nikkei; ICE Brent
+and NYMEX WTI front-month settlements and COMEX gold, silver and copper futures via Yahoo Finance; FRED for Treasury yields
+(DGS2, DGS10, DGS30) and the ICE BofA US high-yield spread. CPI figures are the BLS release of 14 October as reported by
+Reuters, CNBC and earlier Andra Markets reports; the October hike odds are futures-based estimates reported by the press and vary
+by source. Bank results are from JPMorgan’s release and AP; TSMC and ASML figures from their releases as reported by the press;
+the Nikkei and Advantest moves from Trading Economics and Bastille Post. Consensus figures are pre-release previews (LSEG via
+Reuters, Visible Alpha, Koyfin). Scenarios and levels are illustrative. Data as of 16 October 2026. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice. Data as of 18 October 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; FRED (US Treasury, ICE BofA); BLS; Reuters; AP; CNBC; Trading Economics; Bastille Post;
+JPMorgan Chase; TSMC; ASML; LSEG; Visible Alpha; Koyfin; Stocktwits; S&P Global; Andra Markets 2026-42, 2026-50 and 202653.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIPS BREAK
+
+5 OF 5
+
+the verdict

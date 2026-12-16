@@ -1,0 +1,839 @@
+Andra Markets · Global Markets Research
+US Equities · Technology hardware
+
+Thematic Research
+Report No. 2026-226 · Tuesday, 15 December 2026
+
+Analysis · Q4 FY2026 results of 2 November and the 10-K of 3 November
+
+Apple in 2026: The Phone That
+Carried the Market
+Apple built no data centres to speak of this year and still beat the market by twenty points.
+This report reads the fiscal 2026 accounts: an iPhone cycle at its strongest in years, a
+China rebound, tariff refunds, a court case over the App Store, a margin squeezed by
+memory and a share that now costs 37 times what it earned.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Apple has been the large technology stock that did not need the AI trade. Its
+iPhone FY26
++21%
+
+shares closed at $332.67 on 14 December, up 22.4% this year against 2.0% for the S&P 500, while
+Microsoft is down 11.5% and Nvidia 33.7%. The accounts explain why. Revenue rose 15% to $478.8
+billion in the year to September, the iPhone 21% to $254.1 billion and Greater China 28%, and diluted
+earnings per share rose 20% to $8.98. Apple spent only $9.0 billion on property and equipment, against
+$115.9 billion at Microsoft in its last fiscal year, and returned $102.1 billion to shareholders. The
+market has paid for profits it can count today rather than capacity it is promised. The risk is that the
+multiple, at 37 times trailing earnings, now assumes the December guide of 45% to 46% gross margin
+is a dip, not a turn.
+Apple, 2026 to 14 Dec
+
+Revenue, fiscal 2026
+
+Diluted EPS, fiscal 2026
+
+Price to trailing earnings
+
++22.4%
+
+$478.8bn
+
+$8.98
+
+37.0x
+
+$332.67; 7.2% below the
+27 Nov record of $358.54
+
++15%; iPhone $254.1bn,
++21%
+
++20%; Q4 $2.10 incl.
+$0.05 of tariff refunds
+
+36.4x at the end of 2025;
+market value $4.83tn
+
+AAPL +22.4%
+S&P 500 +2.0%
+
+capex $9.0bn
+v MSFT $115.9bn
+
+Exhibit 1. Apple against the S&P 500 in 2026 (31 December 2025 = 100), with the gap in points
+APPLE (R1) 122.4
+
+record close
+27 Nov, $358.54
+
+S&P 500 (R1) 102.0
+
+low: 30 Mar, $246.63
+
+130.0
+122.4
+
+120.0
+110.0
+
+102.0
+
+100.0
+
+Ternus CEO from 1 Sep
+Apple minus S&P 500 (pts)
+
+gap now
++20.3 pts
+
+90.0
+20
+
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, AAPL and the S&P 500, 31 December 2025 to 14 December 2026. Lower panel: Apple minus the
+index, points. Andra Markets arithmetic.
+
+1.0 The Year in the Accounts
+revenue
+$478.8bn, +15%
+
+Fiscal 2026, to 26 September
+
+Fiscal 2026 was Apple’s fastest-growing year since fiscal 2021. Net sales rose 15% to $478,834
+million, after 6% in fiscal 2025, operating income reached $158.1 billion and net income $132.2
+billion, up 18%. Diluted earnings per share rose 20% to $8.98, two points faster than profit, because
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+APPLE IN 2026
+
+1 OF 6
+
+the share count fell again, to 14.53 billion from 14.77 billion. The year was front-loaded: the December
+quarter, with the first full months of the iPhone 17, brought in a record $143.8 billion, up 16%, and
+growth held at 17% and 16% before slowing to 12% in the fourth quarter. The engine was the phone,
+not the services business that investors usually credit: the iPhone added $44.5 billion of revenue, three
+times what Services added.
+
+net income
+$132.2bn, +18%
+
+Exhibit 2. Fiscal 2026 net sales by category: change on fiscal 2025 (%)
+iPad
+
+−0.3%
+
+Wearables, Home and Accessories
+
+−0.3%
+
+iPhone +$44.5bn
+Services
++$14.1bn
+
++12.5%
+
+Mac
+
++13.0%
+
+Services
+
++15.1%
+
+Total
+
++21.2%
+
+iPhone
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
+Source: Apple Form 10-K for the fiscal year ended 26 September 2026, filed 3 November 2026 (net sales by category). Andra Markets
+arithmetic.
+
+Q4 FY26
+$114.5bn, +12%
+
+The fourth quarter, reported on 2 November, was the first under John Ternus, who succeeded Tim
+Cook as chief executive on 1 September. Revenue rose 12% to $114.5 billion, a September-quarter
+record, with the iPhone up 17% to $57.6 billion and the Mac up 24% to $10.8 billion, while the iPad
+fell 10% and wearables 8%. Services grew 10% to $31.6 billion, slower than the 13% of the full year.
+Gross margin was 47.9%, and Apple said about one point of it came from refunds of tariffs struck
+down by the Supreme Court in February; diluted earnings per share of $2.10 included $0.05 from the
+same source. Without the refunds, the quarter’s margin was about 47%, slightly below the 47.2% of a
+year earlier.
+
+Q4 EPS $2.10
++14%
+
+Exhibit 3. Apple quarterly net sales ($bn), September 2024 to September 2026 quarters
+
+every quarter
+above a year ago
+
+Net sales
+143.8
+
+150.0
+124.3
+
+125.0
+100.0
+
+94.9
+
+95.4
+
+94.0
+
+Mar 25
+
+Jun 25
+
+102.5
+
+111.2
+
+109.4
+
+114.5
+
+Mar 26
+
+Jun 26
+
+Sep 26
+
+75.0
+50.0
+25.0
+0.0
+
+Sep 24
+
+Dec 24
+
+Sep 25
+
+Dec 25
+
+Sources: Apple Forms 10-Q and 10-K via SEC EDGAR (XBRL); quarters named by the month in which they end.
+
+2.0 The iPhone Cycle and China
+Greater China
+FY +28%
+
+Where the growth came from
+
+Two things lifted the phone. The first was a product cycle: the iPhone 17 family sold through a record
+holiday quarter, and the iPhone 18 Pro, Pro Max and the new iPhone Duo arrived in September for the
+fourth quarter. The second was China. After falling 4% in fiscal 2025, Greater China sales rose 28% to
+$82.4 billion, the fastest of any region, and grew 21% in the fourth quarter to $17.5 billion. Europe
+rose 15% in the year and the Americas 11%. Japan was the one market that shrank in the fourth quarter,
+by 1%. More than a quarter of Apple’s growth this year came from a market that a year ago looked lost
+to local rivals, which also makes it the market most exposed if trade relations sour again.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+APPLE IN 2026
+
+2 OF 6
+
+Q4 China
++21%
+
+Exhibit A. Net sales by region, fourth quarter and full fiscal year ($ million)
+
+Region
+
+Q4 FY26
+
+Q4 FY25
+
+Change
+
+FY26
+
+FY25
+
+Change
+
+Americas
+
+48,680
+
+44,192
+
++10.2%
+
+198,083
+
+178,353
+
++11.1%
+
+Europe
+
+32,008
+
+28,703
+
++11.5%
+
+127,604
+
+111,032
+
++14.9%
+
+Greater China
+
+17,539
+
+14,493
+
++21.0%
+
+82,378
+
+64,377
+
++28.0%
+
+Japan
+
+6,540
+
+6,636
+
+−1.4%
+
+30,908
+
+28,703
+
++7.7%
+
+Rest of Asia Pacific
+
+9,710
+
+8,442
+
++15.0%
+
+39,861
+
+33,696
+
++18.3%
+
+114,477
+
+102,466
+
++11.7%
+
+478,834
+
+416,161
+
++15.1%
+
+Total
+
+Sources: Apple 8-K exhibit 99.1 of 2 November 2026 (quarter) and Form 10-K of 3 November 2026 (year). Europe includes India, the
+Middle East and Africa. Andra Markets arithmetic.
+
+Dec quarter
+guide +7% to 10%
+
+The guide for the December quarter was strong on sales and soft on margin. On the call, the chief
+financial officer, Kevan Parekh, said revenue would grow 7% to 10%, which would make it the largest
+quarter in Apple’s history, about $154 to $158 billion against $143.8 billion, with Services up 8% to
+9%. But he guided gross margin to 45% to 46%, down from 48.2% a year earlier, citing higher
+memory costs and the expense of the new Siri, and the chief operating officer said supply of Macs and
+iPads was constrained ‘primarily’ by memory. The 10-K says the same in plainer language: Apple
+expects component shortages and rising costs ‘to intensify for memory and storage’. Inventories stood
+at $14.5 billion at the year-end, against $5.7 billion a year earlier, a sign that Apple has been buying
+ahead.
+
+GM guide
+45% to 46%
+
+Exhibit 4. Apple gross margin by quarter (% of net sales), with the December 2026 guide
+
+50.1% peak,
+then down
+
+Gross margin, %
+50.0
+49.0
+48.0
+47.0
+
+guide midpoint 45.5%
+
+46.0
+
+45.5
+
+Sep 24
+
+Dec 24
+
+Mar 25
+
+Jun 25
+
+Sep 25
+
+Dec 25
+
+Mar 26
+
+Jun 26
+
+Sep 26 Dec 26 (guide)
+
+Sources: Apple Forms 10-Q and 10-K via SEC EDGAR (gross margin divided by net sales); guide from the fourth-quarter call of 2
+November 2026 as reported by 9to5Mac and Six Colors. Andra Markets arithmetic.
+
+3.0 Services, the App Store and the Courts
+Services
+$123.3bn, +13%
+
+Three cases, one business
+
+Services remain the profit engine even when they are not the growth engine. They brought in $123.3
+billion in fiscal 2026, up 13%, at a gross margin of 76.2% against 39.3% for products, so a quarter of
+sales produced two-fifths of gross profit. Apple credits advertising and cloud services for the growth.
+Three legal fronts threaten parts of it. In the United States the Epic case has reached the Supreme
+Court, which on 30 June agreed to review the standard for the civil contempt finding that stopped
+Apple from charging commission on purchases made through links out of apps; the Ninth Circuit had
+allowed some commission in December 2025. In Europe the Commission is still challenging how
+Apple complies with the Digital Markets Act. And the payments Google makes to be the default search
+engine, which Apple books in Services, depend on appeals by both Google and the Justice Department
+against the search remedies. None of the three has a date that falls before the March quarter is reported.
+
+3.5 Tariffs, Memory and the Supply Chain
+products GM
+36.8% → 39.3%
+
+A refund that will not repeat
+
+The products gross margin rose to 39.3% from 36.8%, which Apple attributes to mix and tariff refunds,
+‘partially offset by higher costs, including memory’. Both of the helpful forces are now fading. The
+refunds are one-off by nature, and the 10-K warns that Apple ‘may not be able to successfully claim
+and collect’ all of them. The tariffs that remain, under Section 301, and the possibility of new duties
+from the Section 232 investigation into semiconductors and the products that contain them, are the
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+APPLE IN 2026
+
+3 OF 6
+
+services GM
+76.2%
+
+costs Apple cannot plan around. Memory is the cost that is already arriving: the same shortage that
+lifted memory makers’ prices this year (Andra Markets 2026-170) is the main reason for the 45% to
+46% guide. Apple’s margin story for 2027 is a race between price increases on new devices and the
+price of the chips inside them.
+
+refund ≈ 1 pt
+of Q4 margin
+
+Exhibit B. The legal and trade calendar that matters for Apple
+
+Matter
+
+Where it stands
+
+What is at stake
+
+Epic v. Apple (contempt)
+
+Supreme Court granted review 30 Jun 2026
+
+commission on link-out purchases
+
+EU Digital Markets Act
+
+Commission challenges compliance
+
+App Store terms and fees in the EU
+
+US v. Google (search)
+
+remedies under appeal by DOJ and Google
+
+search licensing revenue in Services
+
+IEEPA tariffs
+
+struck down 20 Feb 2026; refunds applied for
+
+about 1 pt of Q4 gross margin
+
+Section 232 semiconductors
+
+investigation; no added tariff so far
+
+duties on devices containing chips
+
+Section 301 actions
+
+in force; may be extended
+
+cost of imported products
+
+Source: Apple Form 10-K of 3 November 2026 (Legal Proceedings and Risk Factors). Status as described by Apple at the filing date.
+
+4.0 AI Without the Capex
+R&D $45.8bn
++32%
+
+Siri on borrowed infrastructure
+
+Apple’s answer to the AI build-out has been to spend on engineers rather than on data centres.
+Research and development rose 32% to $45.8 billion, the fastest increase of any large cost line, as the
+company prepared what it calls an ‘all-new Siri AI’, while purchases of property and equipment fell to
+$9.0 billion from $12.7 billion. The four hyperscalers spent $201.9 billion on equipment in a single
+quarter (Andra Markets 2026-178). That choice is the core of the share’s year: when the market began
+in October to ask who pays for AI capacity and when it earns a return, Apple was the large technology
+company with nothing to defend. It also leaves Apple dependent on others for models and computing
+power, and the guide shows the first cost of that new Siri in the margin.
+
+capex $9.0bn
+−29%
+
+Exhibit 5. Apple and Microsoft over two years (31 December 2024 = 100)
+APPLE (R1) 133
+
+two years:
+AAPL +32.8%
+MSFT +1.6%
+
+MICROSOFT (R1) 102
+
+the builder and the buyer split
+
+140
+133
+
+130
+120
+110
+
+102
+
+100
+90
+80
+70
+
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 31DEC2024-14DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2024 to 14 December 2026. Andra Markets arithmetic.
+
+4.5 Buybacks and the Balance Sheet
+FCF $136.1bn
+
+Still shrinking the share count
+
+Free cash flow was $136.1 billion, operating cash flow of $145.1 billion less capital spending, and
+Apple handed three-quarters of it back: $86.4 billion of buybacks, which retired 297 million shares,
+and $15.7 billion of dividends, now $0.27 a share each quarter. The share count has fallen 1.6% in a
+year. The buyback is smaller than in fiscal 2024, when Apple bought back $94.9 billion, and at 37
+times earnings each dollar retires fewer shares than it did. The balance sheet still has room: cash and
+marketable securities of $136.9 billion against term debt of $78.1 billion, and Apple returned to the
+bond market on 5 November with $7.5 billion of notes in seven tranches, the longest a ten-year at
+5.35%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+APPLE IN 2026
+
+4 OF 6
+
+returned
+$102.1bn
+
+Exhibit C. Cash flow and capital return, fiscal 2024 to 2026 ($ billion)
+
+Fiscal year
+
+Operating cash
+
+Capex
+
+Free cash flow
+
+Buybacks
+
+Dividends
+
+Returned / FCF
+
+2024
+
+118.3
+
+9.4
+
+108.8
+
+94.9
+
+15.2
+
+101%
+
+2025
+
+111.5
+
+12.7
+
+98.8
+
+90.7
+
+15.4
+
+107%
+
+2026
+
+145.1
+
+9.0
+
+136.1
+
+86.4
+
+15.7
+
+75%
+
+Source: Apple Forms 10-K via SEC EDGAR (XBRL), cash flow statements. Capex is payments for acquisition of property, plant and
+equipment. Andra Markets arithmetic.
+
+4.8 What to Watch
+Q1 FY27 report
+late January
+
+The holiday quarter and the Court
+
+The next test is the holiday quarter, which Apple usually reports at the end of January. It will show
+whether the iPhone 18 cycle can match the record December quarter of 2025 and how much of the
+margin the memory shortage takes. China’s Lunar New Year on 6 February is the first read on whether
+the rebound in Greater China lasts into 2027, and the Supreme Court’s ruling on the Epic contempt
+standard is due before its term ends in the summer.
+Exhibit E. The calendar for Apple shares
+
+Date
+
+Event
+
+Why it matters
+
+27 Jan 2027
+
+Federal Reserve decision
+
+two more hikes pencilled in for 2027
+
+Late January
+
+Apple Q1 FY27 results (holiday quarter)
+
+guide +7% to 10%; GM 45% to 46%
+
+6 Feb 2027
+
+Lunar New Year
+
+Greater China demand after +28%
+
+By mid-2027
+
+Supreme Court ruling, Epic contempt
+
+App Store link-out commissions
+
+Open
+
+Section 232 semiconductor measures
+
+duties on chip-containing devices
+
+Sources: Apple 10-K of 3 November 2026; Andra Markets 2026-154 for the Fed; Apple’s results date is expected, not yet announced.
+
+5.0 Valuation and Our Reading
+P/E 37.0x
+v 22.4x MSFT
+
+Paying for certainty
+
+Apple’s rise this year has been earned rather than re-rated. At $332.67 the shares trade at 37.0 times
+trailing earnings, against 36.4 times at the end of 2025: the price rose 22% and earnings per share 20%.
+Microsoft has gone the other way, from about 34 times to 22 times. The market value of about $4.83
+trillion makes Apple the largest weight in the S&P 500, 8.18% on 10 December, ahead of Microsoft’s
+5.38% (Andra Markets 2026-202). Since the record of 27 November the shares have fallen 7.2%, 3.1%
+of it on 10 December, when the S&P 500 lost 2.9% on inflation data and a data-centre funding scare
+(Andra Markets 2026-213).
+Exhibit D. Apple and Microsoft at 14 December 2026
+
+Measure
+
+Apple
+
+Microsoft
+
+Close, 14 Dec
+
+$332.67
+
+$428.19
+
+2026 to date
+
++22.4%
+
+−11.5%
+
+−7.2% (27 Nov)
+
+−23.0% (4 Nov)
+
+$4.83tn
+
+$3.18tn
+
+Trailing diluted EPS
+
+$8.98
+
+$19.15
+
+Price / trailing EPS
+
+37.0x
+
+22.4x
+
+Same, 31 Dec 2025
+
+36.4x
+
+34.4x
+
+Capex, last fiscal year
+
+$9.0bn
+
+$115.9bn
+
+From 2026 high
+Market value
+
+Sources: Yahoo Finance closes; SEC EDGAR (XBRL) for earnings per share, shares outstanding and capex (Apple fiscal 2026 to
+September; Microsoft four quarters to September 2026 and fiscal 2026 to June). Microsoft’s GAAP earnings include gains and losses on
+OpenAI. Andra Markets arithmetic.
+
+watch: Q1 GM,
+China, the Court
+
+Our reading is that Apple deserves its premium but not a bigger one. The iPhone cycle is real, China
+has returned and the company has avoided the spending that sank the hyperscalers’ shares. But at 37
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+APPLE IN 2026
+
+5 OF 6
+
+price +22%
+EPS +20%
+
+times trailing earnings the stock prices a margin that the company itself has guided two to three points
+lower, and earnings growth will slow as the tariff refunds and the easy China comparison drop out. We
+would hold Apple, not add to it at this price, and would look for a better entry if the December-quarter
+margin lands at the bottom of the guide. The three numbers to watch in the January report are gross
+margin against 45% to 46%, Greater China growth, and any change in the Services guide once the
+Supreme Court has heard the Epic case.
+
+reading: profits counted, not capacity promised. hold apple; a 37x
+multiple already assumes the 45-46% margin guide is a dip, so wait for a
+better entry
+Methodology and Source Notes
+Method. This report is based on Apple’s fourth-quarter results release (8-K exhibit 99.1, 2 November 2026), its Form 10-K for the
+fiscal year ended 26 September 2026 (filed 3 November 2026), its 8-K of 9 November on the note issue, and quarterly data from
+Forms 10-Q and 10-K via SEC EDGAR (XBRL). The December-quarter guidance and the comments of the chief financial officer and
+chief operating officer are from the earnings call as reported by 9to5Mac and Six Colors and are not checked against an official
+transcript. The gross margin excluding tariff refunds is an approximation from Apple’s ‘approximately 1 percentage point’. Microsoft
+figures are from its filings via SEC EDGAR; hyperscaler capex and index weights are from Andra Markets 2026-178 and 2026-202.
+Share prices are Yahoo Finance daily closes; price-to-earnings ratios use trailing diluted earnings per share. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice. Data as of 15 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Apple Inc. (8-K, 10-K, 10-Q via SEC EDGAR); Microsoft Corporation (10-Q, 10-K); 9to5Mac; Six Colors; Yahoo
+Finance; Andra Markets 2026-170, 2026-178, 2026-202 and 2026-213.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+APPLE IN 2026
+
+6 OF 6
+
+risk: memory
+and tariffs

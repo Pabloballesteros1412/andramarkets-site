@@ -1,0 +1,848 @@
+Andra Markets · Global Markets Research
+Equities · Gulf
+
+Thematic Research
+Report No. 2026-255 · Tuesday, 15 December 2026
+
+Analysis · Saudi Arabia and the Gulf markets in 2026, closes of Monday 14 December
+
+The Gulf in 2026: War-Priced
+Oil, a Saudi Market Below
+10,000 and a Deficit That Will
+Not Close
+Brent is up 39% this year, yet the Tadawul is down for a second year and closed below
+10,000 on Monday, while Dubai is up 15%. The war cut Saudi Arabia’s barrels by more
+than it raised their price. This report reads the four main Gulf markets, oil and OPEC+,
+the Saudi budget and its borrowing, Aramco and the PIF, the empty IPO calendar and the
+dollar pegs.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Saudi Arabia’s Tadawul All Share Index closed at 9,992.91 on Monday 14
+
+7.9 mb/d vs 9.3
+to September
+
+December, 4.7% lower this year after a 12.8% fall in 2025, while Dubai’s index rose 15.4%, Abu
+Dhabi 2.5% and Qatar fell 2.3%. Brent ended Monday at $84.78, up 39.3% this year but 28% below its
+October close. High prices did not mean high revenue: Saudi output averaged 7.9 million barrels a day
+to September against 9.3 a year earlier, oil receipts fell 23% in the third quarter, and the Ministry of
+Finance now expects a 2026 deficit of SAR 245 billion, 4.9% of GDP, and SAR 191 billion in 2027,
+with debt rising to 35.9% of GDP. Aramco is up 11% and keeps paying $21.9 billion a quarter; the PIF
+is cutting back, and only three Saudi companies listed in the first nine months. The pegs hold, so Gulf
+rates follow the Fed up. Our reading: Saudi equities price the deficit, not the oil price; the UAE is
+where the recovery trade is.
+Tadawul All Share, 14
+Dec
+
+9,992.91
+−4.7% in 2026; −12.8% in
+2025
+
+Brent, 14 Dec
+
+Saudi deficit, 2026 est.
+
+Dubai DFM index
+
+$84.78
+
+SAR 245bn
+
++15.4%
+
++39.3% in 2026; $117.64
+on 30 Oct
+
+4.9% of GDP; 2027 budget
+SAR 191bn
+
+6,981.06; Abu Dhabi
++2.5%, Qatar −2.3%
+
+1.0 Four Markets, Four Years
+TASI high
+11,589, 15 Apr
+
+Dubai
++15.4%
+
+Riyadh down, Dubai up
+
+The Tadawul began the year at 10,490.69 after its worst year since 2015 and rose 7.2% in the first
+quarter, reaching its highest close of the year, 11,589, on 15 April as oil soared, according to Argaam. It
+then fell for two quarters, ending September at 10,441, and in late October closed at 9,695.86, its
+lowest in 66 months. A 2% gain in November took it back above 10,000; on Monday it fell 1.16% to
+9,992.91, back below 10,000. The other Gulf markets have had a different year. Dubai’s index rose
+17% in November alone, its biggest monthly gain in almost 11 years, as Emaar reported higher profits
+and Dubai Islamic Bank agreed to buy Emirates Islamic; it is up 15.4% this year. Abu Dhabi is up
+2.5%, and Qatar, which lost most of its LNG exports from March, is down 2.3% after a 12%
+November rally. Kamco Invest counts Oman as the region’s best market this year, up 22.2% to the end
+of November, and Bahrain as the worst, down 12.9%; Gulf energy shares rose 5% in November even
+as crude fell by about a quarter.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+below 10,000,
+14 Dec
+
+THE GULF IN 2026
+
+1 OF 6
+
+low: 9,695.86
+in late Oct
+
+Exhibit 1. Brent crude since January 2025 ($ a barrel), and Saudi Aramco’s share price against its 2025 close (% ,
+lower panel)
+
+$118.35,
+31 Mar
+
+BRENT, $/BBL (R1) 84.78
+
+Sep-Oct: $114-124 a month
+
+war, 28 Feb
+
+120.00
+100.00
+
+$60.85 at end-2025
+
+84.78
+
+80.00
+
+$84.78
+
+60.00
+
+Saudi Aramco vs 31 Dec 2025 (%)
+
+Aramco +11%,
+TASI −4.7%
+
+10
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, Brent front-month futures (BZ=F) and Saudi Aramco (2222.SR), 2 January 2025 to 14 December
+2026; futures dates aligned to the exchange’s time zone. Lower panel: Andra Markets arithmetic, % change from the 31 December 2025
+close of SAR 23.83.
+
+Exhibit A. The Gulf’s main equity indices
+
+Index
+
+End-2025
+
+14 Dec 2026
+
+2026
+
+2025
+
+P/E, end-2025
+
+Saudi Tadawul All Share (TASI)
+
+10,490.69
+
+9,992.91
+
+−4.7%
+
+−12.8%
+
+17.9×
+
+Dubai DFM General
+
+6,047.09
+
+6,981.06
+
++15.4%
+
++17%
+
+9.9×
+
+Abu Dhabi FTSE ADX General
+
+9,992.72
+
+10,241.96
+
++2.5%
+
++6%
+
+20.9×
+
+Qatar QE Index
+
+10,762.51
+
+10,513.65
+
+−2.3%
+
++2%
+
+12.2×
+
+MSCI Saudi Arabia (KSA ETF, $)
+
+36.41
+
+34.68
+
+−4.7%
+
+n/a
+
+n/a
+
+MSCI UAE (UAE ETF, $)
+
+19.12
+
+23.24
+
++21.6%
+
+n/a
+
+n/a
+
+MSCI Qatar (QAT ETF, $)
+
+18.82
+
+18.44
+
+−2.0%
+
+n/a
+
+n/a
+
+Sources: Argaam (end-2025 closes, 2025 changes and trailing P/E; Saudi P/E excludes Aramco); 14 December closes from Yahoo
+Finance index quotes, confirmed for the TASI by press reports; iShares ETF closes from Yahoo Finance. Index returns are price returns in
+local currency; with the pegs, local and dollar returns are close. Andra Markets arithmetic.
+
+Exhibit 2. MSCI Saudi Arabia, UAE and Qatar against emerging markets in 2026 (iShares ETFs in dollars, 31
+December 2025 = 100)
+Saudi Arabia
+
+UAE
+
+Qatar
+
+UAE at its
+high on 14 Dec
+
+Emerging markets
+
+130
+122
+
+120
+110
+
+103
+
+all three fell
+to 23 Oct
+
+100
+
+98
+95
+
+90
+
+March: war, Qatar's LNG stops
+
+80
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes of the iShares MSCI Saudi Arabia (KSA), UAE (UAE), Qatar (QAT) and Emerging Markets (EEM)
+ETFs, 31 December 2025 to 14 December 2026. Price returns. ETFs stand in for the indices, which Yahoo Finance does not publish with
+history.
+
+2.0 Oil and OPEC+
+Oct avg $123.9,
+Nov $95.7
+
+A high price on fewer barrels
+
+Brent rose from $60.85 at the end of 2025 to $118.35 on 31 March, a month after the war with Iran
+began, and the spot price that refiners pay averaged $123.93 in October, the highest monthly average
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE GULF IN 2026
+
+2 OF 6
+
+of the year. It has since fallen as the war premium faded, to $84.78 on Monday (Andra Markets 2026146, 2026-163). The US Energy Information Administration, in its outlook of 8 December, estimated
+that 3.2 million barrels a day of Middle East output was still shut in during November, against a peak
+of 10.9 million in May, but that world stocks are already building by more than 1.2 million barrels a
+day. It expects Brent to average $85 in 2027 and $77 in the fourth quarter, as Gulf production returns to
+pre-war levels by mid-year.
+
+EIA: $85
+in 2027
+
+Exhibit 3. Brent by month in 2026 and the EIA’s forecasts for 2027 (spot price, $ a barrel)
+140
+120
+
+pre-war: about $70
+
+124
+
+117
+
+103
+
+100
+80
+
+67
+
+MoF: futures avg
+$88.74, Jan-Sep
+
+114
+
+107
+85
+
+84
+
+Jun
+
+Jul
+
+96
+
+91
+
+85
+
+71
+
+77
+
+60
+40
+20
+0
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+2027e
+
+4Q27e
+
+Sources: Brent spot price (DCOILBRENTEU, EIA via FRED), monthly averages of daily prices, January to November 2026, Andra
+Markets arithmetic; EIA Short-Term Energy Outlook, 8 December 2026 (2027 annual average and fourth-quarter 2027 forecasts). Saudi
+realised: Ministry of Finance average Brent futures price, January to September 2026.
+
+UAE left OPEC,
+1 May
+
+quotas put off
+to June
+
+For Saudi Arabia the price was the smaller part of the story. The kingdom produced an average of
+7.9 million barrels a day in the first nine months, against 9.3 million a year earlier, the Ministry of
+Finance says, because Hormuz was closed or contested and exports had to go west through a pipeline
+to the Red Sea. OPEC’s report of 14 December shows the recovery: Saudi output rose by 308,000
+barrels a day in November to 9.50 million on secondary sources, and supply to the market reached 9.53
+million, against 7.99 million in September. The cartel around it is weaker. The United Arab Emirates
+left OPEC and OPEC+ on 1 May, and on 29 November the group put off its 2027 quotas until June,
+keeping first-quarter targets unchanged while members dispute a capacity audit (Andra Markets 2026150, 2026-163). A Saudi Arabia that wants its barrels back meets a market the EIA expects to be in
+surplus, which caps the price it can get for them.
+
+3.0 The Saudi Budget
+Q3 oil revenue
+−23% y/y
+
+Nov: 9.50 mb/d
+(+308k b/d)
+
+A war deficit, financed by borrowing
+
+The budget shows the volume problem. The 2026 budget approved a year ago planned a deficit of SAR
+165 billion; the Ministry of Finance’s statement of 24 November estimates SAR 245 billion, 4.9% of
+GDP, with revenue of SAR 1,191 billion and spending of SAR 1,436 billion, and a real economy that
+shrinks 2.1% as oil output falls. The quarterly figures are harsher. Oil revenue fell about 23% from a
+year earlier to SAR 116.5 billion in the third quarter, the deficit was SAR 84.3 billion, and the ninemonth gap reached SAR 244.3 billion, as reported by Arab News and Saudi Gazette. That is already
+the ministry’s estimate for the whole year, although the fourth quarter is usually the heaviest for
+spending; the Arab Gulf States Institute thinks the year could end nearer SAR 300 billion. The 2027
+budget plans SAR 1,202 billion of revenue, SAR 1,392 billion of spending and a SAR 191 billion
+deficit, 3.6% of GDP, on GDP growth of 10.9% as the oil comes back.
+
+9M deficit
+≈ full-year
+estimate
+
+SAR 298bn raised The gap is being borrowed. By the end of September the government had raised about
+SAR 298 billion, 79% at home and 21% abroad, and public debt had reached SAR 1,774 billion,
+to September
+
+already above the year-end estimate because some 2027–2030 maturities were bought back early.
+Abroad it raised $11.5 billion in January and $3.25 billion of sukuk in September against orders of
+$16.5 billion. The ministry sees debt at 39.0% of GDP by 2029, with deficits of SAR 177 billion and
+192 billion in 2028 and 2029. The cost is starting to show: financing expenses rise 30.3% this year to
+SAR 71 billion and are budgeted at SAR 93 billion in 2027, more than the government plans to spend
+on subsidies and grants combined. The ministry puts this year’s financing need at SAR 297 billion, the
+SAR 245 billion deficit plus SAR 52 billion of principal, and at the end of September 64% of the debt
+was owed at home and 36% abroad.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE GULF IN 2026
+
+3 OF 6
+
+interest bill
++31% in 2026
+
+Exhibit B. Saudi government finances, 2025 to 2027 (SAR billion unless stated)
+
+Item
+
+2025 actual
+
+2026 budget
+
+2026 estimate
+
+2027 budget
+
+Total revenue
+
+1,112
+
+1,147
+
+1,191
+
+1,202
+
+of which taxes
+
+389
+
+412
+
+397
+
+414
+
+other revenue, incl. oil
+
+723
+
+735
+
+794
+
+787
+
+Total expenditure
+
+1,388
+
+1,313
+
+1,436
+
+1,392
+
+capital spending
+
+169
+
+162
+
+182
+
+178
+
+financing expenses
+
+54
+
+64
+
+71
+
+93
+
+military
+
+249
+
+240
+
+254
+
+263
+
+Deficit (% of GDP)
+
+−277 (−5.8%)
+
+−165 (−3.3%)
+
+−245 (−4.9%)
+
+−191 (−3.6%)
+
+Public debt (% of GDP)
+
+1,519 (31.8%)
+
+1,622 (32.7%)
+
+1,733 (34.5%)
+
+1,923 (35.9%)
+
++4.6%
+
+n/a
+
+−2.1%
+
++10.9%
+
+Real GDP growth
+
+Source: Ministry of Finance, Budget Statement FY 2027 (24 November 2026), fiscal performance, sectoral expenditure and medium-term
+tables. The 2026 debt estimate may change with financing executed in December, the ministry notes.
+
+Exhibit 4. The Saudi budget deficit, 2025 to 2029 (SAR billion)
+Budget deficit
+
+debt 31.8% →
+39.0% of GDP
+
+0
+−50
+−100
+−150
+−200
+−250
+−300
+
+−177
+
+−191
+
+‘similar levels over the medium term’
+
+−245
+−277
+
+2025
+
+−192
+
+2026e
+
+2027b
+
+2028p
+
+2029p
+
+Source: Ministry of Finance, Budget Statement FY 2027, medium-term fiscal projections. 2025 is actual, 2026 the updated estimate, 2027
+the budget and 2028–2029 projections. Debt as a share of GDP: 31.8%, 34.5%, 35.9%, 36.8% and 39.0%.
+
+4.0 Aramco, the PIF and Vision 2030
+Q3 net $36.3bn;
+adjusted $31.2bn
+
+The state’s two wallets
+
+Aramco is the reason Saudi stocks did not fall further. Its shares are up 11.0% this year, to SAR 26.44,
+while the rest of the market fell. Third-quarter net income was $36.3 billion, 34.5% more than a year
+earlier, though adjusted income, which strips out one-off items, was $31.2 billion; the realised crude
+price was $95.2 a barrel. The board declared a base dividend of $21.9 billion for the quarter, up 3.5%.
+Over nine months Aramco paid $65.7 billion in dividends from $59.1 billion of free cash flow, with
+gearing down to 5.5%; the state, its main owner, depends on that payout, so the dividend is a fiscal
+decision as much as a corporate one.
+
+9M FCF $59.1bn
+< dividends
+$65.7bn
+
+Exhibit 5. Large Saudi and Gulf companies in 2026 (% price change, 31 December 2025 to 14 December 2026)
++11.0%
+
+Saudi Aramco
++6.0%
+
+Emaar Properties (Dubai)
++1.8%
+
+QNB (Qatar)
+Almarai
+−3.8%
+
+STC
+Saudi National Bank
+
+−4.7%
+
+SABIC
+
+−4.9%
+
+ACWA Power
+
+−6.0%
+
+Industries Qatar
+
+−6.1%
+−6.5%
+
+Maaden
+Al Rajhi Bank
+
+banks and
+chemicals
+lead the fall
+
+−2.0%
+
+−7.7%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Yahoo Finance daily closes in local currency (Saudi Exchange, Dubai Financial Market, Qatar Stock Exchange). Price returns,
+excluding dividends. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE GULF IN 2026
+
+4 OF 6
+
+PIF 2026–2030:
+approved 15 Apr
+
+The other wallet is tighter. The Public Investment Fund, with more than $900 billion of assets,
+approved its 2026–2030 strategy on 15 April, describing a shift from rapid growth to ‘sustained value
+creation’ in three portfolios; press reports describe deeper cuts to giga-project budgets and a smaller
+role for NEOM, which the fund has not set out in figures. The budget points the same way:
+government capital spending falls to SAR 178 billion in 2027 from SAR 182 billion, while military
+spending rises to SAR 263 billion. The equity market has stopped supplying capital as well. Fortune
+counted three listings on the main market and Nomu by the end of September, raising $144 million,
+against 13 main-market IPOs worth $3.7 billion in 2025, and the Capital Market Authority is
+consulting on mandatory underwriting to restore confidence in pricing.
+
+5.0 The Dollar Pegs
+SAMA repo
+4.50% → 4.75%
+
+3 Saudi IPOs,
+$144m by Sep
+
+Importing the Fed
+
+The riyal has been fixed at 3.75 to the dollar since 1986, the dirham at 3.6725 since 1997 and the
+Qatari riyal at 3.64 since 2001, and none has wavered this year. The price of the pegs is paid in interest
+rates. The Saudi Central Bank raised its repo rate to 4.50% on 16 September and to 4.75% on 9
+December, each time within a day of the Federal Reserve, so an economy that is shrinking 2.1% this
+year is tightening alongside an American one that is fighting 3.7% inflation (Andra Markets 2026-154).
+Saudi inflation is expected to average 1.9%, so real policy rates are near 3%. We see no threat to the
+pegs: the state holds SAR 399 billion of deposits at the central bank, borrows easily and owns most of
+a company that pays it about $80 billion a year. The cost is domestic: dearer credit for the banks, which
+are the largest part of the Tadawul and among its worst performers.
+
+SAR 3.75
+since 1986
+
+Exhibit C. What to watch in the Gulf
+
+Date
+
+Event
+
+What to watch
+
+Early January
+
+NDMC annual borrowing plan for 2027
+
+size, external share, the 2026 debt outcome
+
+12 Jan 2027
+
+EIA Short-Term Energy Outlook
+
+Middle East shut-ins; 2027 Brent path
+
+Mid-January
+
+OPEC Monthly Oil Market Report
+
+Saudi output back toward 10 mb/d?
+
+27 Jan 2027
+
+Federal Reserve decision
+
+SAMA and the Gulf central banks follow
+
+Early February
+
+Saudi Q4 2026 budget performance
+
+full-year deficit vs SAR 245bn
+
+March 2027
+
+Aramco full-year results
+
+dividend for 2027; capex
+
+June 2027
+
+OPEC+ decision on 2027 quotas
+
+capacity audit; Iraq; baselines
+
+Sources: Ministry of Finance (borrowing plan to be published by the National Debt Management Center); EIA release schedule; Federal
+Reserve calendar (Andra Markets 2026-154); OPEC+ statement of 29 November (Andra Markets 2026-163). Dates marked early or mid
+are the usual timing, not announced dates.
+
+6.0 Our Reading
+TASI: deficit,
+rates, no IPOs
+
+Underweight Riyadh, overweight the UAE
+
+The Gulf’s 2026 shows that an oil shock is not good for every oil exporter. Saudi Arabia lost more in
+volume than it gained in price, runs a deficit near 5% of GDP that its own budget says will persist, and
+is tightening policy in step with the Fed while the PIF cuts back. Its market prices that: outside
+Aramco, the large banks and petrochemical groups are all lower, and the trailing multiple of about 18
+times at the end of 2025 was not cheap for a shrinking economy. Dubai is the opposite case, a market
+of banks and property at 10 times earnings that rallied on deal-making and the fading war premium.
+We would stay underweight Saudi equities outside Aramco into the 2027 borrowing plan and prefer the
+UAE. The risk to that view is a durable peace: Saudi output back near 10 million barrels a day, with
+Brent above the EIA’s $85, would close much of the deficit and give the Tadawul its first good year
+since 2023.
+
+6.5 What Would Change Our View
+10 mb/d and
+$85+ = buy
+Riyadh
+
+Three things to watch
+
+Three developments would make us buy the Tadawul. The first is volume: OPEC’s secondary sources
+putting Saudi output back above 10 million barrels a day while Brent holds near the EIA’s $85, which
+would lift oil revenue faster than the budget assumes. The second is the borrowing plan: a 2027
+calendar smaller than this year’s SAR 297 billion, or a larger share raised abroad, would ease the
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE GULF IN 2026
+
+5 OF 6
+
+risk: a real
+peace in the Gulf
+
+pressure on Saudi banks’ deposits and on the domestic yield curve. The third is the Fed: the pegs mean
+that the two further hikes its officials pencil in for 2027 would be imported in full, and a pause would
+help Riyadh more than any Gulf market, because its banks are its largest sector. On the other side, a
+new attack on Gulf export routes would help Aramco and hurt nearly everything else, as it did this
+year, and a UAE market at its high already prices much of the good news.
+
+reading: the war cut Saudi barrels more than it raised their price. the
+Tadawul prices a lasting deficit; we prefer the UAE and would hold
+Aramco, not the rest of Riyadh
+Methodology and Source Notes
+Method. Prices are Yahoo Finance daily closes to 14 December 2026; Brent futures dates are aligned to the exchange’s time zone,
+which corrects the one-day shift in Yahoo’s stamps during US summer time. Yahoo Finance does not publish history for the Gulf
+indices, so their year-end levels and 2025 changes are from Argaam, their 14 December closes from Yahoo Finance quotes (the TASI
+confirmed by press reports) and their paths from the iShares MSCI ETFs. Monthly Brent is the EIA spot series via FRED. Fiscal
+figures are from the Ministry of Finance’s Budget Statement FY 2027; quarterly budget figures, the IMF growth forecasts and
+international bond sizes are as reported by Arab News, Saudi Gazette and Reuters via Zawya, not from the original releases; the AGSI
+estimate is its own. Aramco figures are from its third-quarter 2026 results release; OPEC production figures are as reported by Arab
+News from the December Monthly Oil Market Report. The SAMA rate of 16 September is from the central bank; that of 9 December
+is as reported by Saudi Gazette. PIF statements are from its 15 April release; descriptions of giga-project cuts are press reports.
+Calculations marked Andra Markets arithmetic use rounded published figures. Data as of 15 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Ministry of Finance, Kingdom of Saudi Arabia; Saudi Central Bank; OPEC; US Energy Information
+Administration; FRED; Saudi Aramco; Public Investment Fund; Argaam; Arab News; Saudi Gazette; Khaleej Times and Kamco
+Invest; Fortune; Arab Gulf States Institute; Yahoo Finance; Andra Markets 2026-66, 2026-146, 2026-150, 2026-154 and 2026-163.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE GULF IN 2026
+
+6 OF 6

@@ -1,0 +1,846 @@
+Andra Markets · Global Markets Research
+Rates · Inflation-Linked
+
+Thematic Research
+Report No. 2026-221 · Tuesday, 15 December 2026
+
+Analysis · TIPS and Breakeven Inflation
+
+Priced for Two Percent: What
+TIPS Say About Inflation the
+Fed Has Not Beaten Yet
+Consumer prices are rising 3.7% a year, yet the inflation-protected market prices barely
+more than 2% for the next five years and the next ten. Real yields near 2.7% are the highest
+in the history of most investors’ TIPS holdings, and the funds that own them have lost
+money in a year of hot inflation. This report reads the breakevens, the Fed’s projections,
+the auctions and the oil price, and asks which side is wrong.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Five-year breakeven inflation, the gap between the nominal and inflationFed: PCE 2.4%
+in 2027
+
+protected Treasury yields, closed at 2.07% on Monday, the lowest of 2026 and 65 basis points below
+its peak of 2.72% on 4 May. The ten-year breakeven was 2.08% and the five-year rate five years
+forward 2.09%, so the market prices almost exactly 2% at every horizon, while November CPI ran at
+3.7% and the Fed’s own projections, published on 9 December, see PCE inflation at 2.4% next year
+and core at 2.7%. Real yields carry the difference: the five-year TIPS yield has risen from 1.11% in
+February to 2.63%, and the ten-year TIPS auction in November cleared at 2.903%. Less than half the
+fall in breakevens since October is the oil price; the rest is faith in a Fed that has hiked twice. At 2.07%
+the market charges almost nothing for the risk that it is wrong.
+5-year breakeven, 14 Dec
+
+10-year TIPS real yield
+
+5y5y forward inflation
+
+2.07%
+
+2.78%
+
+2.09%
+
+lowest of 2026; 2.72% on 4
+May
+
+par curve, 14 Dec; 1.93%
+at end-2025
+
+range in 2026: 2.05% to
+2.36%
+
+2.72% on 4 May
+→ 2.07%
+5y real
+1.11 → 2.63
+
+TIP ETF total return,
+2026
+
+−0.2%
+to 14 Dec; long-TIPS LTPZ
+−4.7%
+
+Exhibit 1. US breakeven inflation at five and ten years and the five-year, five-year forward rate since January 2024
+(%; ten-year TIPS yield, %)
+US 5Y BREAKEVEN (R1) 2.07
+
+2024 low: 1.86%
+
+US 10Y BREAKEVEN (R1) 2.08
+
+the oil shock
+peak, 4 May
+
+5Y5Y FORWARD (R1) 2.09
+
+2.72% on 4 May
+2.60
+2.40
+2.20
+2.09
+2.08
+2.07
+
+2.00
+
+real yields
+do the work
+
+3.0
+
+Ten-year TIPS real yield (%)
+
+2.0
+1.0
+0.0
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+FRED, DAILY, 02JAN2024-14DEC2026
+
+Andra Markets
+
+Source: FRED (T5YIE, T10YIE, T5YIFR to 14 December 2026; DFII10 to 11 December 2026), daily, from 2 January 2024.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PRICED FOR TWO PERCENT
+
+1 OF 6
+
+1.0 The Year in Breakevens
+Brent $118
+end-March
+
+Up with oil, down with the Fed
+
+Breakevens had two halves this year. In the first, the Iran war drove Brent from $61 at the end of 2025
+to about $118 at the end of March (Andra Markets 2026-165) and five-year breakeven inflation rose
+from 2.26% to 2.72% on 4 May, while the Fed held rates. In the second the Fed took over. It hiked on
+16 September and again on 9 December, to a range of 4.00% to 4.25%, and the five-year breakeven fell
+to 2.36% by 5 October and to 2.07% on Monday. The ten-year followed the same path from a lower
+start, 2.25% to 2.50% to 2.08%, below the 2.11% of 10 December that Andra Markets 2026-164
+recorded as the year’s low. The five-year, five-year forward rate, which strips out the next five years
+and is the measure the Fed watches for de-anchoring, barely moved: it ranged between 2.05% and
+2.36% all year and is 2.09%. The market believed the oil shock was temporary when it happened and
+believes the Fed now.
+
+first hike
+16 Sep
+
+Exhibit A. The inflation curve: nominal yield, real yield and breakeven by maturity (%)
+
+Nominal, 14
+Dec
+
+Real, 14
+Dec
+
+Breakeven, 14
+Dec
+
+Breakeven, 4
+May
+
+Breakeven, 31 Dec
+2025
+
+Change in
+2026
+
+5-year
+
+4.70
+
+2.63
+
+2.07
+
+2.72
+
+2.26
+
+−19 bp
+
+7-year
+
+4.76
+
+2.69
+
+2.07
+
+2.61
+
+2.25
+
+−18 bp
+
+10-year
+
+4.86
+
+2.78
+
+2.08
+
+2.50
+
+2.25
+
+−17 bp
+
+20-year
+
+5.28
+
+3.01
+
+2.27
+
+2.56
+
+2.40
+
+−13 bp
+
+30-year
+
+5.24
+
+3.15
+
+2.09
+
+2.31
+
+2.22
+
+−13 bp
+
+Maturity
+
+Sources: U.S. Treasury daily par yield curve and daily par real yield curve rates. Breakeven = nominal minus real par yield (Andra
+Markets arithmetic); FRED’s T5YIE and T10YIE use constant-maturity yields and give the same values to the basis point on 14 December.
+
+1.5 Real Yields
+
+Nov auction
+2.903%
+
+The highest of the cycle
+
+The other side of the same arithmetic is the real yield, and it has done all the moving. The five-year
+TIPS yield was 1.11% on 27 February and 2.63% on Monday; the ten-year rose from 1.72% to 2.78%
+and the thirty-year from 2.43% to 3.15%, after peaks of 2.95% and 3.37% on 5 October. The auctions
+show it most clearly, because each sets a coupon investors will hold for years. Treasury sold ten-year
+TIPS at 1.940% in January and reopened them at 2.903% on 19 November, with a bid-to-cover of 2.43
+and 68.6% to indirect bidders; the thirty-year reopening in August cleared at 2.973% with 84.4% to
+indirects and 2.1% left to dealers, the strongest TIPS result of the year. Buyers who want real yield are
+getting the highest TIPS auction yields in the two years of results we examined, and they are turning up
+for them.
+
+5y real
++152 bp from
+Feb low
+
+Exhibit 2. High real yield at each TIPS auction in 2026 (%; r = reopening)
+
+3.50
+
+the Fed: real yields high
+
+the war: real yields low
+
+2.97
+
+3.00
+
+2.00
+
+2.90
+2.65
+
+2.47
+
+2.50
+
+2.44
+
+2.37
+
+2.17
+1.94
+
+10y: 1.94 →
+2.90
+
+1.96
+
+1.90
+1.37
+
+1.50
+1.00
+0.50
+0.00
+
+Jan
+10y
+
+Feb
+30y
+
+Mar
+10y r
+
+Apr
+5y
+
+May
+10y r
+
+Jun
+5y r
+
+Jul
+10y
+
+Aug
+30y r
+
+Sep
+10y r
+
+Oct
+5y
+
+Nov
+10y r
+
+Source: U.S. Treasury auction results (TreasuryDirect), January to November 2026. Black: ten-year; blue: five-year; grey: thirty-year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PRICED FOR TWO PERCENT
+
+2 OF 6
+
+2.0 Market Against the Fed
+CPI runs ≈ 0.3
+above PCE
+
+A gap of about 35 basis points
+
+TIPS pay CPI, so the right comparison for a breakeven is the Fed’s projection plus the gap between
+CPI and the PCE index the Fed targets, which has averaged 0.32 percentage points a year since 2010
+(Andra Markets arithmetic from FRED). The December projections put PCE inflation at 2.4% in 2027,
+2.2% in 2028 and 2.0% in 2029 and the longer run; the median core forecast for 2027 rose to 2.7%
+from 2.5% in September. Translated into CPI and averaged over the next five years, the Fed’s own path
+is about 2.4%, some 35 basis points above the five-year breakeven. The Cleveland Fed’s model, which
+uses surveys and swaps, puts expected inflation over ten years at 2.70% and over one year at 3.31%,
+and households in the Michigan survey expected 4.7% in October. Only the TIPS market expects the
+Fed to beat its own forecast.
+
+Cleveland
+10y: 2.70%
+
+Exhibit 3. What inflation, according to whom (%)
+
+4.70
+
+Michigan, households, 1 year
+3.70
+
+CPI inflation, November
+3.31
+
+Cleveland Fed model, 1 year
+Cleveland Fed model, 10 years
+
+2.70
+
+Fed: core PCE, 2027
+
+2.70
+
+Fed: PCE 2027 + CPI wedge
+
+2.72
+2.40
+
+Fed: PCE, 2027
+5y5y forward breakeven
+
+2.09
+
+10-year breakeven
+
+2.08
+
+5-year breakeven
+
+2.07
+
+Fed: PCE, longer run
+
+2.00
+
+0.00
+
+the market
+is the floor
+
+1.00
+
+2.00
+
+3.00
+
+4.00
+
+5.00
+
+Sources: FRED (T5YIE, T10YIE, T5YIFR on 14 December; EXPINF1YR and EXPINF10YR, December; MICH, October; CPIAUCSL,
+November as reported in Andra Markets 2026-213); Federal Reserve, Summary of Economic Projections, 9 December 2026 (medians).
+Black: market; blue: the Fed; grey: models and surveys; amber: actual.
+
+Exhibit B. The Fed’s inflation path in CPI terms against the five-year breakeven (%)
+
+2027
+
+2028
+
+2029
+
+2030
+
+2031
+
+Average
+
+Fed median, PCE inflation (longer run from 2030)
+
+2.4
+
+2.2
+
+2.0
+
+2.0
+
+2.0
+
+2.12
+
+Plus the CPI-PCE wedge since 2010
+
+0.32
+
+0.32
+
+0.32
+
+0.32
+
+0.32
+
+0.32
+
+Fed path in CPI terms
+
+2.72
+
+2.52
+
+2.32
+
+2.32
+
+2.32
+
+2.44
+
+Five-year breakeven, 14 Dec
+
+2.07
+
+Gap
+
+−37 bp
+
+Sources: Federal Reserve, Summary of Economic Projections, 9 December 2026; FRED (CPIAUCSL, PCEPI, T5YIE). The wedge is the
+average gap between CPI and PCE inflation, year on year, 2010 to 2026. Andra Markets arithmetic; TIPS index with a three-month lag,
+which we ignore.
+
+2.5 The Real Curve
+5s30s real
+115 → 52 bp
+
+The Fed lifted the front most
+
+The rise in real yields was steepest where the Fed’s hand is heaviest. Between the end of 2025 and
+Monday the five-year real yield rose 116 basis points, the ten-year 85 and the thirty-year 53, so the gap
+between five- and thirty-year TIPS narrowed from 115 basis points to 52. A real yield of 2.6% for five
+years is unusual: it is what the market demands while the policy rate sits above most estimates of
+neutral, and it should fall when the Fed is done. Supply is not the cause. TIPS outstanding rose only
+from $2.13 trillion to $2.19 trillion between December and November, and their share of marketable
+debt fell from 7.1% to 6.7% because Treasury has kept TIPS auction sizes flat while it issued $1.06
+trillion of extra bills (Andra Markets 2026-220). The asset is scarcer than a year ago and cheaper,
+which is what happens when the buyers, not the sellers, change their minds.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PRICED FOR TWO PERCENT
+
+3 OF 6
+
+TIPS: 6.7% of
+marketable debt
+
+Exhibit 6. The TIPS real yield curve on four dates (%)
+5 Oct 2026, the high
+
+14 Dec 2026
+
+31 Dec 2025
+
+27 Feb 2026, the low
+
+3.5%
+
+flatter and
+higher
+
+3.4%
+3.1%
+
+3.0%
+
+2.6%
+2.4%
+
+2.5%
+
++116 bp at five years
+
+2.0%
+1.5%
+1.0%
+5y
+
+7y
+
+10y
+
+20y
+
+30y
+
+Source: U.S. Treasury, daily par real yield curve rates, 31 December 2025, 27 February, 5 October and 14 December 2026.
+
+3.0 The Oil Link
+corr. 0.62
+weekly, 2026
+
+Half the autumn fall
+
+Short breakevens trade on oil because petrol is the most volatile part of CPI over the life of a five-year
+note. In 2026 weekly changes in the five-year breakeven and in the Brent price had a correlation of
+0.62, up from 0.28 in 2025, and each 10% move in oil came with about 5.5 basis points on the
+breakeven (Andra Markets arithmetic). Since 23 October, when Brent traded near $113 and the fiveyear breakeven was 2.48%, oil has fallen by a quarter to about $85 on Monday (Andra Markets 2026215), which on that relationship accounts for about 16 basis points. The breakeven fell 41. Oil explains
+less than half the move; the Fed explains the rest, in the form of two hikes, a projected funds rate of
+4.6% at the end of 2027 and a chair who points to falling inflation compensation as proof of credibility
+(Andra Markets 2026-154).
+
+≈ 5.5 bp per
+10% on oil
+
+Exhibit 4. Brent crude and the five-year breakeven since January 2025 ($ per barrel; %)
+BRENT $ (L1) 85
+120
+
+US 5Y BREAKEVEN (R1) 2
+
+oil and inflation pricing move together
+
+Brent −25%
+since 23 Oct
+
+2.70
+
+110
+
+2.60
+
+100
+
+2.50
+
+90
+
+2.40
+85
+
+80
+
+2.30
+
+70
+
+2.20
+
+60
+
+2
+
+2.10
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO, FRED, DAILY, 02JAN2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance front-month Brent futures (BZ=F), daily closes; FRED (T5YIE); days on which both were available, 2 January
+2025 to 14 December 2026.
+
+4.0 The Funds
+TIP −0.2%
+LTPZ −4.7%
+
+A hot-inflation year with no reward
+
+For the investor who bought inflation protection in a year of 3.7% inflation, the result is a
+disappointment. The iShares TIPS fund returned −0.2% in 2026 to 14 December including
+distributions, the Schwab fund −0.1%, and PIMCO’s fifteen-year-and-longer fund −4.7%, while the
+short-maturity iShares fund made 1.9% (Andra Markets arithmetic from adjusted closes). Inflation
+accrual added about 3.5% to the principal of every TIPS; the rise in real yields took it back, more so
+the longer the bond. Investors have noticed: TIP saw net outflows of $274 million, 1.9% of its assets,
+in the month to 24 November, according to data compiled by Trefis. Those outflows are the other
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PRICED FOR TWO PERCENT
+
+4 OF 6
+
+STIP +1.9%
+
+reason breakevens are low. A breakeven is a price set by marginal buyers, and when the buyers of TIPS
+leave, real yields rise faster than nominal ones even if no one’s view of inflation has changed.
+Exhibit 5. Total return of three TIPS funds in 2026 (31 December 2025 = 100)
+STIP, 0-5 years
+
+TIP, all maturities
+
+LTPZ, 15 years and longer
+
+the longer,
+the worse
+
+104
+102
+
+102
+
+100
+
+100
+
+98
+96
+
+95
+
+94
+
+5 Oct: the low for TIP and LTPZ
+
+92
+90
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance adjusted closes (distributions reinvested) for TIP, STIP and LTPZ, 31 December 2025 to 14 December 2026.
+Andra Markets arithmetic.
+
+5.0 Our Reading
+fair value
+≈ 2.35%
+
+Cheap insurance
+
+The breakeven market has done what a credible central bank wants: it has looked through an oil shock
+and taken the Fed’s hikes at face value. But at 2.07% it prices inflation below the Fed’s own forecast,
+with CPI at 3.7%, core PCE at 3.3% and a tariff wall and a war that have not ended. We think the fiveyear breakeven is about 30 basis points too low: our fair value, the Fed path in CPI terms less a small
+liquidity discount, is near 2.35%. The risks run one way. A rebound in oil, a hot January price reset or a
+Fed that pauses would each lift short breakevens faster than the real yield falls. We prefer five-year
+TIPS to five-year nominal notes, with a real yield of 2.63% as the carry while we wait. The December
+five-year TIPS reopening, $24 billion, is the next test of demand.
+Exhibit C. TIPS supply: the auctions of 2026 and what comes next
+
+Auction
+
+Size
+
+High real yield
+
+Bid-to-cover
+
+Indirect
+
+Dealers
+
+10-year new issue, 22 Jan
+
+$21bn
+
+1.940%
+
+2.38
+
+67.4%
+
+12.2%
+
+30-year new issue, 19 Feb
+
+$9bn
+
+2.473%
+
+2.75
+
+78.3%
+
+2.5%
+
+5-year new issue, 23 Apr
+
+$26bn
+
+1.367%
+
+2.57
+
+64.6%
+
+8.5%
+
+10-year new issue, 23 Jul
+
+$21bn
+
+2.438%
+
+2.30
+
+65.2%
+
+9.9%
+
+30-year reopening, 20 Aug
+
+$8bn
+
+2.973%
+
+2.82
+
+84.4%
+
+2.1%
+
+5-year new issue, 22 Oct
+
+$26bn
+
+2.367%
+
+2.41
+
+62.0%
+
+5.5%
+
+10-year reopening, 19 Nov
+
+$19bn
+
+2.903%
+
+2.43
+
+68.6%
+
+6.0%
+
+5-year reopening, December
+
+$24bn
+
+10-year new issue, January 2027
+
+$21bn
+
+Sources: U.S. Treasury auction results (TreasuryDirect); sizes of the December and January auctions from the Quarterly Refunding
+Statement of 4 November 2026. Shares are of competitive awards.
+
+reading: breakevens near 2.07% price the Fed winning faster than the
+Fed expects. real yields of 2.6% to 3.2% pay to wait; five-year TIPS over
+nominals into 2027
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PRICED FOR TWO PERCENT
+
+5 OF 6
+
+watch: Dec
+CPI, 5y TIPS
+
+Methodology and Source Notes
+Method. This report is based on daily FRED series for breakeven inflation (T5YIE, T10YIE, T5YIFR, to 14 December) and TIPS
+yields (DFII5, DFII10, DFII30, to 11 December); the U.S. Treasury daily par nominal and real yield curves for 14 December; Treasury
+auction results from TreasuryDirect and the Quarterly Refunding Statement of 4 November 2026; the Federal Reserve’s Summary of
+Economic Projections of 9 December 2026; the Cleveland Fed’s expected-inflation model and the University of Michigan survey via
+FRED; CPI and PCE price indexes via FRED; Yahoo Finance closes for Brent futures and adjusted closes for the TIP, SCHP, STIP and
+LTPZ funds. Secondary: the TIP fund flow figure is from Trefis and was not checked against issuer data; we found no primary source
+for aggregate TIPS fund flows in 2026. Yahoo stamps futures bars one day early before 1 November 2026; we moved those bars to the
+next session. Brent near $85 on 14 December follows Andra Markets 2026-215 and the end-March high 2026-165. The oil sensitivity,
+the CPI-PCE wedge and our fair value are Andra Markets estimates. Inflation accrual is approximate. Data as of 15 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. U.S. Treasury (par nominal and real yield curves, quarterly refunding statement); TreasuryDirect; Federal Reserve
+(Summary of Economic Projections); FRED (Board of Governors, Federal Reserve Bank of Cleveland, University of Michigan, BLS,
+BEA); Yahoo Finance; Trefis; Andra Markets 2026-154, 2026-164, 2026-165, 2026-213, 2026-215 and 2026-220.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PRICED FOR TWO PERCENT
+
+6 OF 6

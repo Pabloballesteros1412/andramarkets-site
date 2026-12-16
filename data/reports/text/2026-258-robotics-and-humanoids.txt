@@ -1,0 +1,795 @@
+Andra Markets · Global Markets Research
+Global Equities · Robotics and Automation
+
+Thematic Research
+Report No. 2026-258 · Tuesday, 15 December 2026
+
+Analysis · IFR World Robotics 2026, company filings, closes of Monday 14 December
+
+Robots in 2026: Arms That
+Earn, Humanoids Priced on
+Hope
+Factories installed a record 603,000 robots in 2025, three in five in China, yet the listed
+humanoid names fell hardest in 2026. This report covers the listed robotics stocks, Tesla’s
+Optimus, the private humanoid makers and their money, China’s lead, the suppliers of
+actuators, sensors and chips, and valuations.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The International Federation of Robotics counted 603,307 industrial robots
+
+Unitree
+≈ 170x sales
+
+installed in 2025, up 11% and the first year above 600,000; China took 354,226 of them, 59%, and
+Chinese brands supplied 55% of its market. That is a real, profitable business, and its leaders are priced
+like one: Fanuc trades at about 22 times this year’s forecast earnings and is down 9.1% in 2026.
+Humanoids are priced differently. Tesla began Optimus production in Fremont in the third quarter
+without disclosing a unit; Unitree, which shipped about 5,500 humanoids in 2025, is worth
+about $44 billion after its August listing, some 170 times last year’s sales; Agility listed in November
+at $2.6 billion on nine months of sales of $361,000. The humanoid stocks that listed earlier, UBTech
+and Horizon Robotics, are down 47% and 60%. The IFR itself says most humanoids are still
+prototypes. We prefer the suppliers and the industrial robot makers to the humanoid names.
+Robots installed, 2025
+
+China’s share
+
+Unitree since IPO
+
+Fanuc forward P/E
+
+603,307
+
+59%
+
++382%
+
+22.5x
+
++11%; IFR forecasts
+655,000 in 2026
+
+354,226 units, +20%; local
+brands 55%
+
+CNY726.30 vs 150.80; ≈
+$44bn value
+
+¥5,528; FY to March 2027
+forecast
+
+Exhibit 1. Tesla, Fanuc, UBTech and the Robo Global robotics ETF in 2026 (31 December 2025 = 100), with the
+ETF minus the S&P 500
+UBTECH (R1) 53
+
+TESLA (R1) 81
+
+FANUC (R1) 91
+
+ROBO ETF (R1) 95
+
+26 May: Fanuc 138
+
+140
+120
+100
+95
+91
+81
+80
+60
+
+53
+
+UBTech: peak 21 Jan, then halved
+
+40
+20
+
+ROBO minus S&P 500 (pts)
+
+ROBO now
+−6.9 pts vs
+S&P 500
+
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of TSLA, 6954.T, 9880.HK, ROBO and the S&P 500 in local currency, sampled on US trading days,
+31 December 2025 (Fanuc: 30 December) to 14 December 2026; last close carried forward on local holidays. Lower panel: ROBO minus
+the S&P 500, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROBOTICS AND HUMANOIDS
+
+1 OF 6
+
+603,307 robots
+China 59%
+
+UBTech −47%
+Horizon −60%
+
+Fanuc +38%
+at the May
+peak
+
+1.0 Installations: A Record, and Most of It in China
+5.08m robots
+at work
+
+IFR World Robotics 2026
+
+After four years at about 550,000 a year, robot demand broke out in 2025. The IFR’s World Robotics
+2026, published on 24 September, counts 603,307 installations, up 11% and 9% above the 2022 record,
+and an operational stock of 5,079,078 robots, up 9%. The market was worth $18.6 billion. Asia
+installed 457,315 units, 76% of the world’s; Europe fell 14% to 73,054 as carmakers cut back, and the
+Americas rose 14% to a record 57,044, of which the United States installed 38,428. The customer base
+has changed: the electronics industry bought 142,235 robots and the car industry 138,429, both
+records, and metal and machinery 108,571, up 22%. The federation expects 655,000 installations in
+2026 and 806,000 in 2029, about 7% a year, and an installed base above six million by 2028. On
+humanoids it is blunt: most remain prototypes or pilots, and industrial robots are economically superior
+for production work.
+
+Europe −14%
+Americas +14%
+
+Exhibit 2. Annual installations of industrial robots by region, 2015-2025 (thousand units)
+Asia
+
+Europe
+
+Asia 457k,
+76% of all
+
+Americas
+
+500
+
+four flat years, then a break-out
+
+457
+
+400
+300
+200
+100
+0
+
+73
+57
+
+2015
+
+2016
+
+2017
+
+2018
+
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+Source: International Federation of Robotics, World Robotics 2026, Executive Summary, Figure 2.2. Regions do not sum to the world
+total, which includes unspecified installations.
+
+China +20%,
+local brands
+55%
+
+China is the story inside the story. It installed 354,226 robots in 2025, up 20%, almost three in every
+five in the world and nearly ten times the United States. The IFR ties this to a national robotics strategy
+launched ten years ago and renewed in the 15th Five-Year Plan for 2026-30, which steers AI research
+towards physical applications. Chinese suppliers grew their installations at home by 15% and held 55%
+of the market; foreign brands grew faster, by 27%, because carmakers and electronics plants still buy
+Japanese and European arms for the hardest jobs. Demand is uneven: installations in food and drink
+fell 37% and in textiles 92% after years of rapid growth. China’s lead is in volume and supply chains,
+not yet in the most precise machines, which is why Fanuc and Yaskawa still sell there and why China’s
+own reducer and actuator makers are the stocks that have rerated most.
+Exhibit A. Industrial robot installations, 2025, and the IFR’s outlook
+
+Market
+
+Units installed, 2025
+
+Change Note
+
+World
+
+603,307
+
++11% record; 655,000 forecast for 2026
+
+China
+
+354,226
+
++20% 59% of world; Chinese brands 55%
+
+Asia
+
+457,315
+
++14% 76% of world
+
+Europe
+
+73,054
+
+−14% weak car industry
+
+Americas
+
+57,044
+
++14% record
+
+United States
+
+38,428
+
++12% 67% of the Americas
+
+Operational stock, world
+
+5,079,078
+
++9% above 6 million by 2028
+
+Sources: International Federation of Robotics, World Robotics 2026 Executive Summary and press release of 24 September 2026 (China).
+
+2.0 Tesla’s Optimus: In Production, Not in the Numbers
+Fremont:
+‘early ramp’
+
+What the filings say
+
+Tesla’s third-quarter update says Optimus production began in Fremont on high-volume lines, that the
+bots coming off them are the first production-quality units it has made, and that the process is suitable
+for a commercial product. Its capacity table lists the Fremont line in ‘early ramp’ and a Texas plant
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROBOTICS AND HUMANOIDS
+
+2 OF 6
+
+textiles −92%,
+food −37%
+
+under construction, with no capacity figure for either; in January Tesla said the first line would
+eventually be able to make a million robots a year. It has not disclosed units, prices or external
+customers. The cost is visible: research and development rose 69% in the third quarter, which Tesla
+attributes to its AI programmes including Optimus, and it expects capital spending above $20 billion
+this year. One of the operational milestones in Elon Musk’s pay award is one million bots delivered.
+Tesla shares are down 19.4% in 2026 and trade at about 211 times trailing adjusted earnings (Andra
+Markets 2026-230), a multiple that only autonomy and robots can justify.
+
+milestone:
+1m bots for
+Musk’s award
+
+Exhibit B. Optimus in Tesla’s own disclosures
+
+Source
+
+What it says
+
+Q4 2025 update (28 Jan)
+
+Gen 3 to be unveiled in Q1; first line to start before end-2026; eventual 1m a year
+
+Q1 2026 update (22 Apr)
+
+Optimus lines in California and Texas both ‘construction’
+
+Q3 2026 update (21 Oct)
+
+production began in Fremont; California ‘early ramp’, Texas ‘construction’
+
+Q3 2026 10-Q
+
+R&D +69% y/y on AI programmes incl. Optimus; capex > $20bn in 2026
+
+CEO award (10-Q note)
+
+operational milestone 3: one million bots delivered
+
+Not disclosed
+
+units built, unit cost, price, external customers, revenue
+
+Sources: Tesla quarterly updates (8-K exhibits of 28 January, 22 April and 21 October 2026) and Form 10-Q for the quarter ended 30
+September 2026, via SEC EDGAR.
+
+3.0 The Private Humanoid Makers and Their Money
+
+Valuations before
+revenue
+
+Agility: 61%
+of the trust
+redeemed
+
+The humanoid makers raised money at prices that assume a mass market. Figure AI’s last priced round,
+in September 2025, valued it at $39 billion; Skild AI, which builds a general robot brain rather than a
+body, raised $1.4 billion in January at more than $14 billion; Apptronik extended its Series A past $935
+million in February. Two went public this year, and they show the range. Unitree listed on Shanghai’s
+STAR Market on 19 August at CNY150.80, raising about CNY6.1 billion, closed its first day at
+CNY845 and ended Monday at CNY726.30, about $44 billion. It is profitable: 2025 revenue was about
+CNY1.7 billion, half of it humanoids. Agility Robotics merged with Churchill Capital Corp XI on 4
+November at a $2.5 billion pre-money value; holders redeemed $261.8 million of the $426 million
+trust, and the shares trade at $10.77. Its filing shows nine-month sales of $361,000 and a net loss of
+$459 million. The market gives the profitable Chinese maker a premium, and the American one almost
+nothing over the cash it raised.
+
+Unitree first
+day: +460%
+
+Exhibit 3. What the humanoid makers are worth: latest market value or private round ($ billion)
+50.0
+
+44.0
+
+listed in
+black, private
+in grey
+
+39.0
+
+40.0
+30.0
+20.0
+
+14.0
+
+10.0
+0.0
+
+5.0
+
+Unitree
+(listed Aug)
+
+Figure AI
+(Sep 2025)
+
+Skild AI
+(Jan 2026)
+
+Apptronik
+(Feb 2026)
+
+2.6
+
+Agility
+(listed Nov)
+
+Sources: Unitree and Agility, Yahoo Finance closes of 14 December times shares (Unitree 404.5m post-IPO, Agility 242.1m per its 8-K of
+6 November), CNY at 6.678 per dollar; Figure AI, Series C announcement of September 2025 (post-money); Skild AI, release of 14
+January 2026 (‘over $14 billion’); Apptronik as reported. Private values are not market prices.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROBOTICS AND HUMANOIDS
+
+3 OF 6
+
+Exhibit C. The humanoid makers: money raised, value and what they sell
+
+Company
+
+Status
+
+Latest money
+
+Value Evidence of sales
+
+Unitree (China)
+
+STAR Market,
+19 Aug
+
+IPO, CNY6.1bn
+
+≈ $44bn ~5,500 humanoids in 2025;
+CNY1.7bn revenue
+
+UBTech (China)
+
+HKEX since
+2023
+
+share placements
+
+−47.3% in Walker S2 in mass production
+2026 since Nov 2025
+
+Figure AI (US)
+
+private
+
+Series C, >$1bn, Sep
+2025
+
+$39bn not disclosed
+
+Skild AI (US)
+
+private
+
+$1.4bn, Jan 2026
+
+>$14bn robot software; not disclosed
+
+Apptronik (US)
+
+private
+
+Series A >$935m,
+Feb 2026
+
+Agility Robotics
+(US)
+
+Nasdaq AGLT, 4
+Nov
+
+SPAC trust and PIPE
+
+Tesla Optimus
+(US)
+
+inside Tesla
+
+Tesla capex
+
+≈ $5bn not disclosed
+(reported)
+$2.6bn 9M 2026 sales $0.36m
+n.a. production began Q3; no units
+
+Sources: Shanghai Stock Exchange and press coverage of Unitree’s prospectus; Agility Robotics 8-K (6 November) and S-1/A (16
+November) via SEC EDGAR; Figure AI and Skild AI announcements; Apptronik and UBTech as reported; Tesla Q3 2026 update. Revenue
+and shipment figures for Unitree are from its prospectus as reported, not checked against the original.
+
+4.0 The Suppliers: Actuators, Sensors and Chips
+Leader Drive
++49.8%
+
+Selling the shovels
+
+A humanoid is mostly actuators: each joint needs a motor, a precision reducer and a screw or gear. The
+reducer makers have been the year’s winners. Leader Harmonious Drive, China’s largest maker of
+strain-wave gears, is up 49.8% and Japan’s Harmonic Drive Systems 23.9%, both well off July peaks.
+The automotive suppliers that investors bought as Optimus plays have not held: Zhejiang Sanhua, a
+maker of valves and actuator parts, is down 38.6% and Ningbo Tuopu 35.7%; neither link to Tesla is
+disclosed by Tesla. Sensing is weaker still: the lidar makers Hesai and RoboSense are down 39% and
+63%. Keyence, the factory-sensor company, is up 31.4%. In chips, Nvidia’s Edge Computing line,
+which includes robotics and cars, earned $8.2 billion in its latest quarter, up 42% (Andra Markets
+2026-125), too small to move a share that is down 33.7% for reasons of its own. Horizon Robotics,
+China’s driving-chip maker, is down 59.9%. Teradyne’s robot arm unit, Universal Robots and MiR,
+broke even in the third quarter on revenue of $95.8 million, up 28%.
+
+Nvidia Edge
+$8.2bn, +42%
+
+Exhibit 4. Robot makers, suppliers, humanoid names and ETFs: change in 2026 to 14 December (%, local currency)
+
+Leader Harmonious Drive (688017, CNY)
+Keyence (JPY)
+Harmonic Drive Systems (JPY)
+ABB (CHF)
+Teradyne
+S&P 500
+KraneShares humanoid ETF (KOID)
+Rockwell Automation
+Robo Global ETF (ROBO)
+Fanuc (JPY)
+Tesla
+Yaskawa Electric (JPY)
+Intuitive Surgical
+Nvidia
+Zhejiang Sanhua (CNY)
+Hesai (ADR)
+UBTech Robotics (HKD)
+Symbotic
+Horizon Robotics (HKD)
+
++49.8%
++31.4%
++23.9%
++16.1%
++13.7%
++2.0%
++0.9%
+−1.6%
+−4.9%
+−9.1%
+−19.4%
+−22.3%
+−27.5%
+−33.7%
+−38.6%
+−39.1%
+−47.3%
+−48.4%
+−59.9%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Sources: Yahoo Finance closes, 31 December 2025 (Tokyo: 30 December) to 14 December 2026, in each stock’s trading currency. Price
+returns, dividends excluded.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROBOTICS AND HUMANOIDS
+
+4 OF 6
+
+reducers up,
+humanoids
+down
+
+5.0 Valuations: Two Markets in One Sector
+Fanuc 22.5x,
+Unitree ≈ 1,000x
+
+Earnings versus hope
+
+The sector now holds two kinds of company. The industrial robot makers have earnings and modest
+multiples. Fanuc raised its forecast for the year to March 2027 to ¥228.3 billion of net income,
+22.5 times at Monday’s price, after robot sales rose 12.6% in the first half; Teradyne trades at 25 times
+trailing earnings, though most of those come from chip testing; Rockwell at 30 times and Intuitive
+Surgical, the surgical-robot leader, at 48 times. Their shares have done roughly what the market has,
+after a sharp fall from late-spring highs. The humanoid names are valued on sales or on nothing:
+Unitree at about 170 times 2025 revenue and about 1,000 times reported profit, Agility at thousands of
+times its sales, Tesla at 211 times earnings that come from cars. The IFR’s forecast of 7% annual
+growth fits the first group; only a mass market for humanoids that no statistic yet records fits the
+second.
+Exhibit D. Valuation at the close of 14 December 2026
+
+Company
+
+Close
+
+Market value
+
+Fanuc
+
+¥5,528
+
+$31.7bn
+
+22.5x P/E on FY3/27 company forecast
+
+Teradyne
+
+$220.03
+
+$34.4bn
+
+25.0x P/E, four quarters to Sept
+
+Rockwell Automation
+
+$382.80
+
+$42.0bn
+
+29.8x P/E, year to Sept 2026
+
+Intuitive Surgical
+
+$410.35
+
+$142.2bn
+
+48.1x P/E, four quarters to Sept
+
+Tesla
+
+$362.57
+
+≈ $1.4tn
+
+≈ 211x adjusted P/E (2026-230)
+
+CNY726.30
+
+≈ $44.0bn
+
+≈ 173x price/sales, 2025 revenue
+
+$10.77
+
+$2.6bn
+
+n.m. 9M 2026 sales $0.36m
+
+Unitree
+Agility Robotics
+
+Multiple Basis
+
+Sources: Yahoo Finance closes; Fanuc first-half results (forecast EPS ¥246.01, 924.9m shares net of treasury); Teradyne, Rockwell,
+Intuitive and Agility filings via SEC EDGAR (XBRL); Unitree 2025 revenue from its prospectus as reported; JPY at 161.41 and CNY at
+6.678 per dollar. Andra Markets arithmetic.
+
+Exhibit 5. Reducer, actuator and sensor suppliers in 2026 (31 December 2025 = 100)
+Leader Drive
+
+Harmonic Drive
+
+Sanhua
+
+Tuopu
+
+Hesai
+
+250
+
+July peaks:
+Leader Drive
+×2.5
+
+200
+
+150
+
+150
+
+124
+
+100
+61
+
+50
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes of 688017.SS, 6324.T, 002050.SZ, 601689.SS and HSAI in local currency, sampled on US trading
+days; last close carried forward on local holidays (Tokyo base: 30 December).
+
+6.0 Our Reading
+risk: Optimus
+units disclosed
+
+Buy the gears, not the faces
+
+Robotics in 2026 is a record year for the machines that already pay for themselves and a year of hope
+for the ones that do not yet. Installations are rising again, China is buying three in five of them, and the
+established makers earn money at reasonable prices. The humanoid business is real but tiny: the largest
+maker by units shipped about 5,500 in 2025, Tesla discloses none, and the IFR still calls most
+humanoids prototypes. The listed humanoid names have mostly halved, yet the newest one trades at
+170 times sales. The best risk-reward is in the parts every robot needs, reducers and precision motion,
+and in the industrial makers whose orders are recovering. The upside risk is a Tesla disclosure of real
+Optimus volumes or a large external order. We prefer Fanuc and the reducer makers to Unitree and
+Agility, and would not pay for Optimus through Tesla at 211 times earnings.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROBOTICS AND HUMANOIDS
+
+5 OF 6
+
+Fanuc robots
++12.6% in H1
+
+Exhibit E. What to watch into 2027
+
+When
+
+Event
+
+Why it matters
+
+Late Jan 2027
+
+Tesla Q4 update
+
+first Optimus units or capacity figures?
+
+Jan 2027
+
+Fanuc and Yaskawa results
+
+whether robot orders hold into 2027
+
+From Q4 2026
+
+SoftBank’s $5.4bn purchase of ABB Robotics
+
+a new owner for ABB’s robot arms
+
+H1 2027
+
+Unitree lock-ups and first annual report
+
+supply of shares; 2026 humanoid sales
+
+May 2027
+
+Agility’s 180-day lock-up ends
+
+pre-merger holders can sell
+
+Sep 2027
+
+IFR World Robotics 2027
+
+did installations reach 655,000?
+
+Sources: Tesla, Fanuc and Yaskawa reporting calendars; Andra Markets 2026-243 (ABB robotics); Agility Robotics merger terms (180day lock-up); IFR.
+
+reading: the robots that pay are cheap, the robots that might are not.
+own fanuc and the reducer makers; avoid unitree and agility at these
+prices; optimus is not yet in tesla’s numbers
+Methodology and Source Notes
+Method. Installation figures are from the International Federation of Robotics, World Robotics 2026 Executive Summary and its
+China press release of 24 September 2026; regional figures for 2015-24 are read from its Figure 2.2 in thousands. Tesla’s Optimus
+statements are from its quarterly updates and 10-Q filed with the SEC. Agility’s figures are from its 8-K and S-1/A; US company
+earnings are four-quarter sums of XBRL data from SEC EDGAR; Fanuc’s from its first-half results release. Unitree’s IPO terms,
+shares, 2025 revenue, profit and shipments are from its prospectus and listing as reported by the Shanghai Stock Exchange’s news
+service and the press, and were not checked against the original filing; Unitree’s share count is derived from the 40.45 million shares
+that were 10% of its post-IPO capital. Private valuations of Figure AI, Skild AI and Apptronik are from company announcements or
+press reports and are not market prices; Apptronik’s is reported, not announced. Supplier links to Tesla are market attributions, not
+company disclosures. Returns are price returns in local currency from Yahoo Finance closes. Data as of 15 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. International Federation of Robotics; Tesla, Teradyne, Rockwell Automation, Intuitive Surgical and Agility
+Robotics filings via SEC EDGAR; Fanuc; Shanghai Stock Exchange; Figure AI; Skild AI; Yahoo Finance; Andra Markets 2026-125,
+2026-230 and 2026-243.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROBOTICS AND HUMANOIDS
+
+6 OF 6

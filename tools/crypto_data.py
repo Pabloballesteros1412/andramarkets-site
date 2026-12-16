@@ -455,7 +455,7 @@ def fear_name(v):
 def feargreed(old):
     """CoinMarketCap's Fear and Greed Index, one reading a day (owner, 15 Dec 2026). Its API needs a key, the
     secret CMC_API_KEY; without it this returns None and the page keeps what it had. Each run adds its days to
-    the ones already kept, so the history grows past the 500 days one call returns."""
+    the ones already kept."""
     key = os.environ.get("CMC_API_KEY", "").strip()
     if not key:
         return None
@@ -472,10 +472,26 @@ def feargreed(old):
         return dt.datetime.fromisoformat(t.replace("Z", "+00:00")).astimezone(dt.timezone.utc).date().isoformat()
 
     days = dict((old or {}).get("days") or {})
-    for r in call("historical?limit=500") or []:
-        v = r.get("value")
-        if isinstance(v, (int, float)) and 0 <= v <= 100 and r.get("timestamp"):
-            days[day_of(r["timestamp"])] = round(v)
+    # The newest 500 days at every run. Until the whole history has been fetched once (the index begins in 2023),
+    # further back too, 500 at a time, to the page that comes back short; "whole" then says so in the file.
+    whole = bool((old or {}).get("whole"))
+    for page in range(1 if whole else 8):
+        try:
+            rows = call(f"historical?start={page * 500 + 1}&limit=500") or []
+        except Exception as e:  # noqa: BLE001  the first page is the one the page cannot do without
+            if page == 0:
+                raise
+            print(f"crypto: fear and greed, older days: {type(e).__name__}: {e}")
+            break
+        got = {}
+        for r in rows:
+            v = r.get("value")
+            if isinstance(v, (int, float)) and 0 <= v <= 100 and r.get("timestamp"):
+                got[day_of(r["timestamp"])] = round(v)
+        days.update(got)
+        if len(rows) < 500:
+            whole = True
+            break
     try:  # today's reading, which the daily list may not hold yet
         now = call("latest") or {}
         v = now.get("value")
@@ -485,7 +501,7 @@ def feargreed(old):
         print(f"crypto: fear and greed, latest: {type(e).__name__}: {e}")
     if len(days) < 30:
         raise ValueError("short history of the index")
-    return {"days": dict(sorted(days.items())), "source": "CoinMarketCap", "fetched": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+    return {"days": dict(sorted(days.items())), "whole": whole, "source": "CoinMarketCap", "fetched": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
 
 
 def fetch():

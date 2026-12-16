@@ -1,0 +1,856 @@
+Andra Markets · Global Markets Research
+Equities · Germany
+
+Thematic Research
+Report No. 2026-247 · Tuesday, 15 December 2026
+
+Strategy · Germany in 2026, closes of Monday 14 December
+
+Spending Has Started, Growth
+Has Not: Germany’s Markets in
+2026
+Germany loosened its debt brake to rearm and rebuild, and in 2026 the money began to
+flow: defence spending rises by two-thirds next year and borrowing is the second-largest
+on record. Yet the DAX is up only 3.5%, factory output is falling and the ECB, not Berlin,
+has set the price of the Bund. This report reads the index, the fiscal package, industry and
+exports, the bond market and the ECB.
+Global Markets Research · Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The DAX closed at 25,358.32 on Monday 14 December, 3.5% above the end of
+
+defence
+€82.7bn →
+€139.4bn
+
+2025, 5.3% below its record of 12 November and about 5% lower in dollars as the euro fell 8.2%. It
+has lagged the Stoxx Europe 600, up 8.3%, and the mid-cap MDAX, the home of domestic Germany,
+is down 1.3%. Inside the index the year split: the carmakers lost 36% to 41% and Rheinmetall 48.7%,
+while Bayer, Deutsche Börse and RWE gained 30% to 51%. The fiscal turn is real but slow: the 2027
+budget borrows €210.4 billion and lifts defence to €139.4 billion, yet ifo finds most of the
+infrastructure money replaced spending rather than adding to it. Industry is still shrinking, output fell
+2.8% in October and GDP grew 0.1% in the third quarter; weapons production is the exception, up
+32% this year. The two-year Bund rose 87 basis points as the ECB hiked twice; a third hike is expected
+on Thursday. Our reading: own the German companies paid by the state and the rate cycle, not the
+exporters waiting for a recovery.
+DAX, 14 Dec close
+
++3.5%
+25,358.32; record
+26,771.88 on 12 Nov
+
+Industrial output,
+October
+
+−2.8%
+m/m; −2.4% y/y; autos
+−12.3%
+
+Defence budget 2027
+
+10-year Bund, 14 Dec
+
+€139.4bn
+
+3.18%
+
+incl. special fund; 2026:
+€82.7bn core
+
+2.94% at end-2025; 2-year
+2.98%
+
+DAX +3.5%,
+$ ≈ −5%
+
+2-year Bund
++87bp
+
+Exhibit 1. The DAX since January 2025, and the 10-year Bund yield (index; % below)
+
+26,771.88
+12 Nov
+
+DAX (R1) 25,358
+28,000
+
+record, 12 Nov
+
+debt brake loosened, March 2025
+
+26,000
+
+25,358
+
+low 22,300.75,
+27 Mar
+
+24,000
+22,000
+
+war with Iran
+
+20,000
+
+10-year Bund yield (%)
+2.0
+
+0.0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, BUNDESBANK, DAILY, 02JAN2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of the DAX (^GDAXI), 2 January 2025 to 14 December 2026; Deutsche Bundesbank, term structure
+of listed Federal securities (Svensson method), 10-year residual maturity, daily. Lower panel: yield in per cent.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GERMANY IN 2026
+
+1 OF 6
+
+1.0 The DAX
+−11.8% to
+27 Mar
+
+Up in euros, behind Europe
+
+The DAX began 2026 near 24,500 after a 23% gain in 2025, the year Berlin loosened the debt brake.
+The war with Iran, which began on the weekend of 28 February, took it down 11.8% to 22,300.75 on
+27 March, its low of the year, as energy prices surged and the ECB turned hawkish. It recovered to a
+record 26,771.88 on 12 November and has since lost 5.3%, a retreat that began two weeks before the
+Bundestag passed the 2027 budget (Andra Markets 2026-191). For the year the gain is 3.5%, behind
+the Euro Stoxx 50 at 4.8% and the Stoxx Europe 600 at 8.3% (Andra Markets 2026-215). Germany,
+the country with the biggest fiscal stimulus in Europe, has the weaker stock market, and in dollars the
+DAX is about 5% lower.
+
+Stoxx 600
++8.3%
+
+Exhibit 2. The DAX in euros and in dollars, the MDAX and the Stoxx Europe 600 in 2026 (30 December 2025 = 100)
+Stoxx Europe 600
+
+DAX
+
+MDAX
+
+DAX in dollars
+
+110
+108
+
+105
+
+104
+
+100
+
+MDAX −1.3%:
+domestic
+Germany lags
+
+99
+95
+
+95
+
+the war: March low
+
+90
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes of ^GDAXI, ^MDAXI and ^STOXX, 30 December 2025 to 14 December 2026; DAX in dollars
+converted at Federal Reserve H.10 euro rates (DEXUSEU via FRED), with the 14 December rate from Yahoo Finance (EURUSD=X).
+Rebased by Andra Markets.
+
+autos
+−36% to −41%
+
+The index hides two different years. The carmakers have lost more than a third: Mercedes-Benz is
+down 37.8%, BMW 36.7%, Volkswagen’s preferred shares 35.8% and Porsche SE 40.7%, as China
+stopped buying German premium cars and US tariffs taxed what is sold in America (Andra Markets
+2026-181). Rheinmetall, the stock of the rearmament, has lost 48.7% after cutting its guidance twice
+(Andra Markets 2026-195), and SAP, the largest company in the index, 11.7% in the sell-off of
+software shares. The gains came from businesses with domestic or regulated income and rising rates:
+Deutsche Börse is up 39.3%, RWE 29.9%, Allianz 16.1%, and Bayer 51.1%, the best in our sample.
+
+SAP −11.7%,
+the largest
+weight
+
+Exhibit 3. Selected DAX shares in 2026 (% change, 30 December 2025 to 14 December 2026)
+
+Bayer
+Symrise
+Deutsche Börse
+RWE
+Henkel
+Merck KGaA
+DHL Group
+Daimler Truck
+Allianz
+Siemens
+Siemens Energy
+DAX
+Airbus
+Deutsche Telekom
+Deutsche Bank
+SAP
+Heidelberg Materials
+Volkswagen (pref.)
+BMW
+Mercedes-Benz
+Porsche SE
+Rheinmetall
+
++51.1%
++44.9%
++39.3%
++29.9%
++26.5%
++23.6%
++22.2%
++21.7%
++16.1%
++8.7%
++3.7%
++3.5%
++1.3%
+
+rates and
+regulated income
+up; exporters
+down
+
+−1.7%
+−10.9%
+−11.7%
+−18.4%
+−35.8%
+−36.7%
+−37.8%
+−40.7%
+−48.7%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes (Xetra), euros; Andra Markets arithmetic. Volkswagen is the preferred share (VOW3); Porsche SE is
+the holding company (PAH3).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GERMANY IN 2026
+
+2 OF 6
+
+2.0 The Fiscal Package
+borrowing
+€210.4bn,
+2021: €215.4bn
+
+Money voted, money slow to spend
+
+In March 2025 the outgoing Bundestag exempted defence spending above 1% of GDP from the debt
+brake and created a €500 billion fund for infrastructure and climate neutrality over twelve years. The
+2027 budget, passed on 27 November, is the first that shows the full scale: spending of €555.94 billion
+and borrowing of about €210.4 billion once the special funds are counted, second only to 2021. The
+regular defence budget rises to €109.7 billion from €82.7 billion and the Bundeswehr fund adds €29.6
+billion (Andra Markets 2026-191). The infrastructure money moves more slowly and less additionally.
+ifo found that the government borrowed €21.6 billion through the fund in the first half of 2026 while
+federal investment rose only €10.1 billion above its earlier level, a ‘misallocation rate’ of 53%. The
+defence money is reaching orders; the infrastructure money is partly paying old bills.
+
+ifo: 53%
+‘misallocated’
+
+Exhibit A. The fiscal turn in numbers (€ billion unless stated)
+
+Item
+
+2026
+
+2027 Note
+
+Federal spending
+
+524.5
+
+555.94 +€31.4bn
+
+Total new borrowing, incl. funds
+
+n/a
+
+210.4 2021 record: 215.4
+
+Regular defence budget
+
+82.7
+
+109.7 183.7 planned for 2030
+
+Defence incl. Bundeswehr fund
+
+n/a
+
+139.4 fund adds 29.6, used up in 2027
+
+Infrastructure fund borrowing
+
+21.6 (H1)
+
+Federal interest costs
+
+30.3
+
+General government deficit
+
+n/a
+
+57.8 €500bn over twelve years
+41.9 +€11.6bn
+5.25% of GDP about 4% after the EU defence exemption
+
+Sources: Deutscher Bundestag (27 November 2026) and Euronews as reported in Andra Markets 2026-191 and 2026-195; ifo monitoring
+report via Clean Energy Wire (10 November 2026) for the first-half 2026 fund borrowing. n/a where no comparable figure was reported.
+
+paid for
+deliveries,
+not budgets
+
+The share prices draw the same line. The companies delivering what the Bundeswehr is buying now
+have risen: Hensoldt, which makes radars and sensors, is up 26.3%, and TKMS, the naval yard spun
+off from thyssenkrupp in October 2025, 27.5%. Those whose growth depends on contracts still to be
+signed or delivered have fallen: Rheinmetall is 58.3% below its January high and Renk, which makes
+gearboxes for tanks, has lost 31.8% this year. The infrastructure trade has given back its spring:
+Hochtief is 35.8% below its May high and Heidelberg Materials is down 18.4%. Investors are paying
+for delivered orders, not for announced budgets.
+Exhibit B. German defence and infrastructure shares in 2026
+
+Company
+
+Business
+
+14 Dec (€)
+
+2026
+
+From 2026 high
+
+Hensoldt
+
+radars, sensors
+
+92.74
+
++26.3%
+
+−3.5% (14 Aug)
+
+TKMS
+
+submarines, frigates
+
+84.30
+
++27.5%
+
+−18.9% (14 Aug)
+
+Airbus
+
+aircraft, defence and space
+
+200.60
+
++1.3%
+
+−8.9% (13 Jan)
+
+Renk
+
+military gearboxes
+
+36.59
+
+−31.8%
+
+−44.7% (12 Jan)
+
+Rheinmetall
+
+vehicles, ammunition
+
+801.40
+
+−48.7%
+
+−58.3% (19 Jan)
+
+Hochtief
+
+construction
+
+352.20
+
++4.5%
+
+−35.8% (8 May)
+
+Heidelberg Materials
+
+cement
+
+182.00
+
+−18.4%
+
+−23.8% (27 Jan)
+
+Siemens Energy
+
+grid and power equipment
+
+124.82
+
++3.7%
+
+−33.5% (24 Apr)
+
+Source: Yahoo Finance daily closes (Xetra), 30 December 2025 to 14 December 2026; Andra Markets arithmetic. Highs are 2026 closing
+highs.
+
+2.5 Industry and Exports
+Oct: output
+−2.8%, orders
+−3.1%
+
+Guns up, cars down
+
+The factories have not felt the stimulus. Industrial production fell 2.8% in October, the largest monthly
+drop in more than two years, and was 2.4% lower than a year earlier, Destatis reported on 8 December;
+car output fell 12.3% after a 16.6% rise in September. New orders fell 3.1%, with domestic orders
+down 10.5%. Output excluding construction was 15% below its 2019 average in October on Eurostat’s
+index and 1.4% lower in the first ten months of 2026 than a year earlier. The exception is armaments:
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GERMANY IN 2026
+
+3 OF 6
+
+Hochtief
+−35.8% from
+May high
+
+production of weapons and ammunition was 32% higher in January to October than a year earlier and
+more than double its 2019 level, and October’s orders for fabricated metal products, the class that
+includes them, rose 30.6%. The defence boom is real, but it is too small to lift an industry whose
+largest branch, cars, is shrinking.
+
+weapons
++32% this year
+
+Exhibit 4. German production: industry, motor vehicles, and weapons and ammunition, monthly since January 2019
+(2021 = 100)
+Weapons and ammunition
+
+Motor vehicles
+
+Industry excl. construction
+
+2026 vs 2019:
+weapons ×2.6,
+cars −21%
+
+300
+250
+
+Ukraine, 2022: the turn
+
+200
+
+196
+
+150
+100
+
+94
+89
+
+50
+
+cars: pandemic low, April 2020
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Eurostat, production in industry (sts_inpr_m), Germany, seasonally and calendar adjusted, NACE B-D (industry excluding
+construction), C29 (motor vehicles) and C25.4 (weapons and ammunition), to October 2026.
+
+China −13.8%
+Jan–Oct
+
+Exports tell the same story with a twist. Goods exports fell 2.1% in October to €138.2 billion, but were
+4.3% higher in the first ten months than a year earlier, led by sales to the rest of the European Union.
+Exports to the United States rose 3.6% despite tariffs; exports to China fell 13.8%, while imports from
+China rose 11.0%, so the bilateral deficit is widening. Germany is selling more to Europe and less to
+China, which is the reverse of the model that made its industry rich.
+Exhibit 5. German goods exports by destination, January to October 2026 (% change on a year earlier)
++8.9%
+
+Non-euro EU
++6.2%
+
+EU
+
++5.3%
+
+UK
+
++5.0%
+
+Euro area
+
++4.3%
+
+Total
+
++3.6%
+
+United States
+
++2.0%
+
+Non-EU countries
+China
+
+−13.8%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Federal Statistical Office (Destatis), foreign trade, press release of 9 December 2026, provisional. ‘EU’ and ‘Non-EU countries’
+are the totals for each group.
+
+3.0 The Economy
+
+jobs −227,000
+on the year
+
+Surveys up, hard data flat
+
+GDP rose 0.1% in the third quarter, after 0.4% and 0.3% in the first half, and was 1.2% higher than a
+year earlier; investment in machinery fell 3.5% (Andra Markets 2026-191). The labour market is
+weakening slowly: 2.936 million people were registered unemployed in November, 51,000 more than a
+year earlier, and employment in October was 227,000 lower, the Federal Employment Agency said.
+The surveys are better than the data. The Ifo business climate rose for a seventh month to 90.6 in
+November and the HCOB manufacturing PMI reached 55.0, the highest since 2022, while inflation
+eased to 2.6%. Business expects the money to arrive in 2027; the hard data say it has not arrived yet.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GERMANY IN 2026
+
+4 OF 6
+
+Ifo 90.6,
+PMI 55.0
+
+Exhibit C. The latest German data
+
+Indicator (period)
+
+Latest
+
+Previous Note
+
+GDP, q/q (Q3)
+
++0.1%
+
++0.3% +1.2% y/y
+
+Industrial production, m/m (Oct)
+
+−2.8%
+
++1.2% −2.4% y/y; autos −12.3%
+
+Manufacturing orders, m/m (Oct)
+
+−3.1%
+
++4.9% domestic −10.5%, foreign +2.1%
+
+Goods exports, m/m (Oct)
+
+−2.1%
+
+n/a €138.2bn; +4.9% y/y
+
+Registered unemployed (Nov)
+
+2.936m
+
+2.955m +51,000 y/y; rate 6.2%
+
+CPI inflation, y/y (Nov)
+
+2.6%
+
+n/a HICP 2.7%
+
+Ifo business climate (Nov)
+
+90.6
+
+n/a seventh rise in a row
+
+HCOB manufacturing PMI (Nov)
+
+55.0
+
+n/a highest since 2022
+
+Sources: Destatis (GDP, 25 November; orders, 7 December; production, 8 December; trade, 9 December 2026); Federal Employment
+Agency (27 November 2026); inflation, Ifo and PMI as reported in Andra Markets 2026-191. Previous values are Destatis revisions where
+shown.
+
+3.5 Bunds and the ECB
+2y +87bp,
+10y +24bp,
+30y +14bp
+
+The fiscal premium was paid in 2025
+
+The bond market charged for the borrowing in 2025, when the gap between two- and thirty-year Bund
+yields widened from 57 to 143 basis points. In 2026 the European Central Bank took over. It raised its
+deposit rate to 2.25% from 17 June and 2.50% from 16 September as the war pushed euro-area
+inflation to 4.0%, and all 73 economists polled by Reuters expect a third hike, to 2.75%, on Thursday
+(Andra Markets 2026-160). On the Bundesbank’s curve the two-year yield has risen 87 basis points
+this year to 2.98%, the ten-year 24 to 3.18% and the thirty-year 14 to 3.68%, so the curve has flattened
+to 70 points. The supply has been absorbed: the ten-year peaked at 3.69% on 28 September and is 51
+basis points lower, even after a budget that borrows more than the draft.
+
+ECB 2.75%
+expected Thu
+
+Exhibit 6. Bund yields at two, ten and thirty years, and the ECB deposit rate, since January 2025 (%; 30-year minus
+2-year in basis points below)
+30-year (R1) 3.68
+
+10-year (R1) 3.18
+
+2-year (R1) 2.98
+
+ECB deposit (R1) 2.50
+
+10y 3.69%, 28 Sep
+
+4.00
+3.68
+
+curve: 143bp
+→ 70bp
+
+3.18
+2.98
+3.00
+2.50
+
+2.00
+
+hikes: June, September
+30-year minus 2-year (bp)
+
+100
+
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+BUNDESBANK, ECB, DAILY, 02JAN2025-14DEC2026
+
+Andra Markets
+
+Sources: Deutsche Bundesbank, term structure of listed Federal securities (Svensson method), daily, 2 January 2025 to 14 December
+2026; ECB deposit facility rate (ECB Data Portal, FM.D.U2.EUR.4F.KR.DFR.LEV). Lower panel: Andra Markets arithmetic.
+
+4.0 Our Reading
+own: utilities,
+exchanges,
+insurers
+
+Own the state’s suppliers and the rate cycle
+
+Germany’s year was a fiscal promise that markets priced early and the economy has not yet delivered.
+The defence money is real and visible in factory output, but the defence shares have already split by
+execution, and Rheinmetall shows that a budget is not a margin. The infrastructure fund is slower and
+less additional than the headline. Meanwhile the ECB is still hiking and the euro is weak. We would
+own the businesses that the state and the rate cycle pay directly, utilities, exchanges and insurers, and
+select defence suppliers with deliveries rather than promises, and stay underweight the carmakers until
+Chinese demand stops falling. Bunds look fair at 3.2%: the supply has been absorbed, and the next
+move depends on how long the ECB keeps hiking.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GERMANY IN 2026
+
+5 OF 6
+
+avoid: autos
+until China
+stabilises
+
+4.5 What Would Change Our View
+
+Three signals
+
+First, orders excluding large items: they rose 0.7% in the three months to October, and a run of gains
+would mean the private economy is following the state. Second, the infrastructure fund’s monthly
+outflows, which the finance ministry publishes; a faster pace would favour builders and materials over
+defence. Third, an ECB that signals the end of hiking on Thursday, which would help the rate-sensitive
+MDAX more than the DAX.
+Exhibit D. What to watch
+
+Date
+
+Event
+
+Why it matters
+
+16 Dec
+
+HCOB flash PMIs, December
+
+does the survey recovery hold
+
+17 Dec
+
+ECB decision and projections
+
+2.75% expected; is it the last
+
+18 Dec
+
+Destatis revised October trade
+
+exports to China and the US
+
+Second half Dec
+
+Finance Agency issuance plan 2027
+
+supply after €210bn of borrowing
+
+11 Jan 2027
+
+Industrial production, November
+
+after October’s −2.8%
+
+Mid-Jan 2027
+
+First estimate of 2026 GDP
+
+the size of the year’s growth
+
+Sources: European Central Bank; Destatis release calendar as reported; Deutsche Finanzagentur; Andra Markets 2026-160 and 2026191. Dates marked second half or mid are estimates.
+
+reading: the fiscal turn is real but slow, and the ECB sets the Bund.
+Own what the state and the rate cycle pay for, not the exporters
+waiting for China
+Methodology and Source Notes
+Method. Index and share prices are Yahoo Finance closes to 14 December; the DAX in dollars uses Federal Reserve H.10 euro rates
+via FRED, so the euro’s 8.2% fall and the DAX’s roughly 5% loss in dollars differ slightly from Andra Markets 2026-191, which used
+11 December. Bund yields are the Deutsche Bundesbank’s Svensson-method term structure, consistent with 2026-191 and 2026-233;
+the ECB deposit rate is from the ECB Data Portal. Production indices are Eurostat’s seasonally adjusted series, which exclude
+construction and so differ from the Destatis headline; the weapons and ammunition index is volatile month to month, and our
+comparison uses ten-month averages. Production, orders, trade and GDP are Destatis releases; unemployment is from the Federal
+Employment Agency. The 2027 budget figures, the Ifo, PMI and inflation readings, the Reuters poll and the ifo fund study are
+secondary reporting, taken from earlier Andra Markets reports or Clean Energy Wire, and were not checked against the original
+documents. Calculations marked Andra Markets arithmetic use rounded published figures. Data as of 15 December 2026. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Federal Statistical Office (Destatis); Federal Employment Agency; Deutsche Bundesbank; European Central Bank;
+Eurostat; Federal Reserve H.10 and FRED; Yahoo Finance; Clean Energy Wire (ifo); Andra Markets 2026-160, 2026-181, 2026-191,
+2026-195 and 2026-215.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GERMANY IN 2026
+
+6 OF 6
+
+orders ex large
+items turning up

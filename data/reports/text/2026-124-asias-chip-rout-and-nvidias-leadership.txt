@@ -1,0 +1,723 @@
+A ndra M arkets · G lobal M arkets R esearch
+Global Equities · Market Alert
+
+Thematic Research
+
+Report No. 2026-124 · Monday, 16 November 2026
+
+T hematic R esearch · M arkets
+
+Asia’s Chip Rout and Nvidia’s
+Leadership Tug-of-War: Taiex
+−6% on the Eve of Results
+Asian chip markets slumped on Monday as Taiwan’s Taiex lost 6.03%, its second-largest
+points fall on record, and Korea’s Kospi 3.59%, with $3.1 billion of foreign selling across
+the two. China’s October data missed on every count and Japan’s economy contracted. In
+Washington, the Commerce Department closed the overseas cloud loophole for AI chips,
+the Treasury Secretary demanded an outside CEO at Nvidia and answers within ten days,
+and Silicon Valley allies launched a campaign to bring Jensen Huang back. Nvidia, down
+about a third from its October high, reports on Tuesday. This report connects the three
+threads.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Taiwan’s Taiex fell 2,635 points to 41,040.08, its second-largest points drop on
+record and its steepest percentage fall since 17 July, after a 1.35% gain on Friday; the electronics subindex lost 6.72%, TSMC 5.74%, and foreign investors sold a net NT$70.2 billion (about $2.1 billion).
+Korea’s Kospi closed 3.59% lower at 5,100.50 as SK Hynix fell 7.9% and Samsung Electronics 4.5%,
+with foreign selling of 1.37 trillion won ($1 billion). Japan’s Nikkei fell 2.42% to 59,662.02 after thirdquarter GDP contracted at a 0.1% annualised rate against forecasts of growth, and China’s October
+retail sales, industrial output and investment all missed. In New York, the Nasdaq fell about 2.5% and
+the S&P 500 about 2%, with Nvidia down roughly 4% to about $155 and the semiconductor index
+down 4%. Three forces drove the selling: Friday’s 3.4% fall in US chips, a new US rule requiring
+licences for AI chip exports to Malaysia, Singapore, Indonesia, Thailand and Brazil, and a public fight
+over who should run Nvidia. Asian markets are trading Nvidia’s governance crisis and Washington’s
+export policy as if they were a demand shock, a reading that Tuesday’s results will test.
+
+contagion
+
+T aiex
+
+F oreign selling
+
+N asdaq ( late session )
+
+N vidia results
+
+−6.03%
+
+~$3.1B
+
+≈ −2.5%
+
+Tue 17 Nov
+
+41,040.08; −2,635 pts
+
+Taiwan $2.1B, Korea $1.0B
+
+Nvidia ≈ −4%
+
+cons. $108.8B
+
+three shocks,
+one day
+
+Exhibit 1. Taiwan ’s Taiex : from the October high to Monday ’s close
+Taiex: October high (derived), then closes on 6, 9, 13 and 16 November
+52,000
+
+49,970
+
+−17.9% from the high
+
+48,000
+43,675
+
+44,000
+41,662
+
+40,000
+
+36,000
+Oct high
+
+41,040
+
+39,702
+
+6 Nov
+
+9 Nov
+
+13 Nov
+
+16 Nov
+
+Sources: The Online Citizen (October high derived from the reported −20.55% on 6 Nov); BigGo Finance; Edge Consultancy; Ad Hoc
+News (13 and 16 Nov closes).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASIA CHIP ROUT
+
+1 OF 7
+
+−17.9%
+
+1.0 The Asian Sell-Off
+
+supplier
+leverage
+
+Why Taiwan and Korea took the hit
+
+Monday’s fall erased the entire policy-supported rebound described in Andra Markets 2026-107. On 6
+November the Taiex closed at 39,701.64 after its largest intraday points drop on record; Taiwan’s
+National Stabilization Fund was activated and the index rose 4.94% on 9 November and to 43,675.12
+by Friday. Monday’s close at 41,040.08 leaves it about 3% above the 6 November low but roughly
+18% below its October peak on our arithmetic. Moore Securities’ Adam Lin attributed the scale of the
+fall to worries about tighter US export controls on China and to foreign institutions cutting spot
+holdings while holding short futures positions ahead of Wednesday’s futures settlement, a mechanical
+factor that can amplify moves. The geography of the losses is telling: TSMC, which manufactures the
+vast majority of Nvidia’s AI accelerators, fell 5.74%, and SK Hynix, the leading supplier of highbandwidth memory for those accelerators, fell 7.9%, while Hong Kong, with less exposure to AI
+hardware, rose 0.49%. MSCI’s emerging-market index fell as much as 2.8% and its Asian technology
+sub-index more than 6%. GGMA’s analysts argue Asia is trading Nvidia’s governance crisis as if it
+were a demand problem; Bloomberg-linked commentary also compared the selling to June’s run-up to
+SpaceX’s IPO, when investors raised cash and cut leverage ahead of a mega-listing, a pattern that may
+be repeating before Anthropic’s debut on Thursday.
+Exhibit 2. Asian markets and chip stocks on 16 November (%)
+-7.90%
+memory and foundry led the fall
+
+SK Hynix
+Electronics index (Taiwan)
+
+-6.72%
+
+Taiex
+
+-6.03%
+
+TSMC (Taipei)
+
+-5.74%
+
+Samsung Electronics
+
+-4.50%
+
+Kospi
+
+-3.59%
+
+Nikkei 225
+
+-2.42%
+
+Hang Seng
+
++0.49%
+-9%
+
+-8%
+
+-7%
+
+-6%
+
+-5%
+
+-4%
+
+-3%
+
+-2%
+
+-1%
+
+0%
+
+1%
+
+Sources: Ad Hoc News (Taiex, electronics index, TSMC); AP via KSAT (Kospi, SK Hynix, Samsung); NEXUS (Nikkei, Hang Seng).
+MENAFN reported SK Hynix −4.3% on a different timing; AP figure shown.
+
+Exhibit 3. Net foreign selling of equities , 16 November ($ billion )
+Net foreign selling of equities, 16 Nov ($ billion)
+$2.5B
+
+NT$70.2B and 1.37T won
+
+$2.1B
+$2.0B
+$1.5B
+
+$1.0B
+
+$1.0B
+$0.5B
+$0.0B
+
+Taiwan
+
+South Korea
+
+Source: Bloomberg via KuCoin and Briefs (Taiwan NT$70.2B; Korea 1.37 trillion won).
+
+2.0 Macro Backdrop: China and Japan Disappoint Weaker growth outside the US
+Regional data compounded the pressure. China’s retail sales rose only 0.4% in October against
+forecasts of 0.8%, down from 1.1% in September, despite the week-long National Day holiday;
+industrial output grew 4.8% against 5.3% expected; and fixed-asset investment fell 8.1% in the first ten
+months, a contraction CNBC describes as unprecedented outside the Covid period, with private
+investment down 11.4% and new commercial building sales down 14.3%. Exports, by contrast, rose
+28.7% in yuan terms, a sign that China’s growth depends increasingly on foreign demand, including
+for AI-related technology goods, at a time when US-China trade arrangements are renewed only to
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASIA CHIP ROUT
+
+2 OF 7
+
+China miss
+
+January (Andra Markets 2026-104). In Japan, preliminary third-quarter GDP was flat on the quarter
+and fell at a 0.1% annualised rate, ending three quarters of growth and missing a 0.3% forecast;
+previews pointed to weaker private consumption as energy subsidies ended and a drag from net exports
+as energy import costs rose. The contrast with the US, where the Fed is debating further hikes (Andra
+Markets 2026-123), helps explain why the dollar stands near its strongest since April 2025.
+Exhibit 4. China ’s October activity data : consensus vs actual (%)
+Consensus (%)
+
+a clean miss on all three
+
+Actual (%)
+
++8.0%
+
++5.3%
+
++6.0%
+
++4.8%
+
++4.0%
++2.0%
+
++0.8%
+
++0.4%
+
++0.0%
+-2.0%
+-4.0%
+-6.0%
+
+-7.0%
+
+-8.0%
+-10.0%
+
+Retail sales y/y
+
+Industrial output y/y
+
+-8.1%
+
+Fixed investment YTD
+
+Sources: National Bureau of Statistics via CNBC and Quartz.
+
+3.0 Washington Closes the Cloud Loophole
+
+five countries
+
+What the new export rule does
+
+On Monday the Commerce Department’s Bureau of Industry and Security issued an interim final rule
+with two main parts. First, it requires licences to export, re-export or transfer advanced AI chips and
+servers to data centres anywhere in the world if they may provide significant computing power to
+companies in China or other restricted countries, closing what officials call the remote-access loophole,
+through which Chinese firms rented capacity abroad without importing chips. Second, it requires
+licences for advanced chips shipped to or within Indonesia, Malaysia, Singapore, Thailand and Brazil,
+which BIS deems at higher-than-normal risk of diversion, with applications reviewed case by case;
+shipments to companies headquartered in the US, or whose ultimate parents are, are exempt subject to
+reporting. Data centres, foundries and exporters must perform robust due diligence on customers,
+commercial recommendation systems are exempt, and the rule rescinds the Biden administration’s
+January 2025 AI Diffusion Rule. The Next Web reports that Treasury and the National Security
+Council wrote the rule, and Yahoo News that trade officials had favoured adding Megaspeed to the
+Entity List for months. The timing links it directly to the Megaspeed allegations (Andra Markets 2026112) and to President Trump’s trip to Asia this week to meet Xi Jinping. For Nvidia the commercial
+question is how much of its South-East Asian business runs through non-US operators: Singapore has
+historically accounted for a large share of Nvidia’s revenue by billing location, although the company
+has said that most of those shipments went to other destinations.
+Exhibit A. The interim final rule at a glance
+
+Element
+
+What it requires
+
+Who is affected
+
+Remote access
+
+licence for chips/servers to data centres that may serve China
+or other restricted countries
+
+overseas cloud operators
+
+Five-country licence
+
+licence for advanced chips to or within Indonesia, Malaysia,
+Singapore, Thailand, Brazil
+
+exporters, local data
+centres
+
+US-headquartered
+exemption
+
+exempt with reporting requirements
+
+US hyperscalers abroad
+
+Due diligence
+
+know-your-customer checks incl. indirect ownership
+
+data centres, foundries,
+packagers
+
+Carve-out
+
+commercial recommendation systems exempt
+
+e-commerce, social
+media
+
+Rescission
+
+Biden-era AI Diffusion Rule withdrawn
+
+global licensing regime
+
+Sources: TechCrunch; DatacenterDynamics; The Next Web; Quartz; Tribune (ANI); Yahoo News.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASIA CHIP ROUT
+
+3 OF 7
+
+4.0 Nvidia: A Board Caught Between Washington The weekend that reopened the
+CEO question
+and Silicon Valley
+The board’s 12 November decision, which made CFO Colette Kress interim chief executive and
+Harvey Jones the first chair (Andra Markets 2026-115), was reopened within 72 hours. On Fox News’s
+Sunday Morning Futures, Treasury Secretary Scott Bessent said the board should go outside the
+company for its next chief executive because Nvidia needs a dramatic shakeup, asked whether the
+company had pressed seemingly illicit sales to lift revenue and earnings, said that if Nvidia were a
+bank its regulator would already have removed executives, and demanded answers from the board and
+its outside counsel within ten days, which runs to about 25 November. Hours later the Financial Times
+reported that Huang had discussed a return with confidants and that one ally was assembling a war
+room of Silicon Valley executives to lobby the board and seek White House support. Shareholders
+Brad Gerstner of Altimeter and Gavin Baker of Atreides had already published an open letter on Friday
+urging the board to keep all options on the table, including his return; a public ‘Bring Jensen Back’
+letter backed by Elon Musk, Tim Sweeney and Travis Kalanick passed 150,000 to 175,000 signatures.
+Musk argued that critical deals built on Huang’s personal relationships could be lost, and President
+Trump, who has called Huang a fine person, backed calls for his reinstatement, according to the
+Telegraph, while also saying the FBI is investigating the Alice Huang relationship. The board says no
+formal process has begun, and the FT reported on Friday that directors had approached Arm chief
+executive Rene Haas. Huang owns about 4% of the shares and cannot overrule the board.
+Exhibit B. Who wants what at Nvidia
+
+Actor
+
+Position
+
+Source
+
+Treasury Sec. Bessent
+
+outside CEO; ‘dramatic shakeup’; answers within
+10 days
+
+Fox News; Bloomberg
+
+President Trump
+
+backs reinstatement; FBI investigating
+
+Telegraph via AOL;
+Yahoo
+
+Jensen Huang
+
+discussing a return; supports allies’ push
+
+Financial Times
+
+Gerstner (Altimeter), Baker
+(Atreides)
+
+keep Huang’s return on the table
+
+open letter, 13 Nov
+
+Musk, Sweeney, Kalanick and
+others
+
+‘Bring Jensen Back’ while investigation runs
+
+standwithjensen.com
+
+Nvidia board
+
+no formal process; approached Rene Haas
+(reported)
+
+FT; company
+
+Senate Republicans
+
+want Lutnick to testify on chip exports
+
+Zerohedge summary
+
+Andra Markets classification as of 16 November; reports unconfirmed unless stated.
+
+precedents
+
+Founder returns have precedents, but none fit neatly. OpenAI’s board removed Sam Altman in
+November 2023 and reinstated him within days after employees and investors revolted; Starbucks,
+Dell, Twitter and Disney brought back founders or long-serving chiefs to rescue performance. The
+Nvidia case differs in two ways that matter. First, the business is not struggling: revenue is expected to
+have nearly doubled from a year earlier. Second, the opposition comes not only from directors but from
+the Treasury Secretary, at a moment when Nvidia needs export licences from the same administration,
+and from criminal and congressional inquiries into Megaspeed and the Alice Huang relationship. A
+return would therefore test the board’s independence against both shareholder pressure and government
+pressure, with Nvidia’s access to markets abroad potentially at stake.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASIA CHIP ROUT
+
+4 OF 7
+
+Bessent vs
+the war room
+
+Exhibit C. Leadership returns in context
+
+Company
+
+Year
+
+What happened
+
+Relevance
+
+Apple
+
+1997
+
+Jobs returned 12 years after being pushed out
+
+company in crisis
+
+Starbucks
+
+2008
+
+Schultz returned as CEO
+
+performance turnaround
+
+Twitter
+
+2015
+
+Dorsey returned as CEO
+
+founder control
+
+Disney
+
+2022
+
+Iger returned
+
+board replaced successor
+
+OpenAI
+
+2023
+
+Altman ousted and reinstated within days
+
+employee and investor pressure
+
+Nvidia
+
+2026
+
+founder resigned; comeback campaign
+
+government opposition; probes ongoing
+
+Sources: widely reported historical events. Context only; not predictive.
+
+5.0 US Markets: Chips Lead the Decline
+
+Monday’s session
+
+US indices fell from the open and extended losses after midday. Late in the session the Nasdaq was
+down about 2.5% at 24,496, the S&P 500 about 2% at 7,413 and the Dow about 1.4% at 51,619,
+according to JournalArta’s tally; Nvidia traded near $155, down about 4.4%, having briefly steadied on
+the FT report before falling to session lows. Intel fell 5.2%, Micron 5.3%, Broadcom 4.4% and the
+semiconductor index 4%, while neoclouds CoreWeave and Nebius fell 5.2% and 6.4%, according to a
+Reuters summary. Amazon, Meta and Tesla also declined, and Yahoo Finance’s live coverage attributed
+part of the chip weakness to the new export rule. The 10-year Treasury yield held near 5.14% and Fed
+Chair Warsh’s speech on AI and productivity offered no guidance on rates (Andra Markets 2026-123).
+The S&P 500 is now about 5.5% below its 6 October record of 7,844.67.
+Exhibit 5. US chip and AI infrastructure stocks on Monday (%)
+-6.40%
+intraday,
+16 Nov
+
+Nebius
+Micron
+
+-5.30%
+
+Intel
+
+-5.20%
+
+CoreWeave
+
+-5.20%
+
+Broadcom
+
+-4.40%
+
+Nvidia (close, approx.)
+
+-4.40%
+
+Semiconductor index
+
+-4.00%
+-8%
+
+-6%
+
+-4%
+
+-2%
+
+0%
+
+Sources: Reuters via Rallies (Intel, Micron, Broadcom, CoreWeave, Nebius, semiconductor index); Motley Fool and JournalArta (Nvidia,
+approximate). Intraday.
+
+6.0 Tuesday’s Results: What the Numbers Need to
+Show
+
+$108.8B
+
+The first report without
+Huang
+
+Nvidia guided fiscal third-quarter revenue to $108 billion, plus or minus 2%, with gross margins of
+74% plus or minus 0.5 points and no data-centre compute revenue from China. Consensus is slightly
+above the guide at about $108.8 billion to $109.4 billion, up roughly 91% from $57 billion a year
+earlier, with adjusted EPS of $2.47 to $2.49 and an Earnings Whispers whisper number of $2.60;
+Visible Alpha puts data-centre revenue at about $101.8 billion, up 14% on the quarter. Management
+said in August that Vera Rubin would be about 20% of data-centre revenue in the quarter and that gross
+margins would bottom at 71% to 72% in the January quarter as memory costs rose faster than planned,
+so the fourth-quarter margin guide will be read closely. Options priced a move of roughly 8% to 10.6%
+around the report, or about $12 to $16 a share from Monday’s level. On our arithmetic, annualising
+consensus third-quarter EPS gives about $9.90, which puts Nvidia near 16 times run-rate earnings at
+$155, a multiple that already prices substantial governance and policy risk for a company growing
+revenue at about 90%. The report is due at about 4:20 p.m. ET with a call at 5 p.m.; Morningstar
+expects a beat and higher guidance.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASIA CHIP ROUT
+
+5 OF 7
+
+−2.5%
+
+Exhibit 6. NVIDIA quarterly revenue , with Q3 FY27 consensus ($ billion )
+NVIDIA quarterly revenue; Q3 FY27 = consensus
+$120B
+$109B
+$96B
+
+$100B
+$82B
+
+$80B
+$68B
+
+$60B$57B
+
+$40B
+Q3 FY26
+
+Q4
+
+Q1 FY27
+
+Q2
+
+Q3 cons.
+
+Sources: NVIDIA releases; MarketPulse (OANDA) via usdongsan (consensus ~$108.8B).
+
+Exhibit 7. NVIDIA gross margin (%)
+
+memory costs bite
+
+NVIDIA gross margin (%)
+80.0%
+
+75.0%
+
+75.0%
+
+74.0%
+
+73.6%
+
+71.5%
+70.0%
+
+65.0%
+
+Q3 FY26
+
+Q2 FY27
+
+Q3 FY27 guide
+
+Q4 FY27 (indicated)
+
+Sources: NVIDIA releases and guidance; Earnings Whispers via Blofin (Q4 bottom of 71-72%, shown at the midpoint).
+
+Exhibit 8. Illustrative Nvidia share price after an ±8% move ($)
+Illustrative NVIDIA share price after an options-implied move ($)
+$180
+
+$168
+$160
+
+$156
+$143
+
+$140
+
+$120
+
+After a −8% move
+
+Monday level (approx.)
+
+After a +8% move
+
+Source: Andra Markets illustration using the ~±8% options-implied move (BigGo Finance) from about $155.5. Not a forecast.
+
+7.0 Our Reading
+
+What to watch in the next ten days
+
+Three clocks now run in parallel. The first is Tuesday’s report, which will show whether demand,
+margins and guidance are intact under interim leadership; given the 16-times run-rate multiple, a clean
+beat with credible guidance could produce a sharp relief rally across Nvidia’s supply chain in Asia. The
+second is the ten-day window Bessent set for the board and its counsel, ending around 25 November,
+which will shape whether the board can seriously consider Huang’s return and how much exportcompliance risk is disclosed. The third is the US-China summit this week and the implementation of
+the new licensing rule, which will determine how much South-East Asian demand needs licences.
+Asian supplier markets, which fell hardest on Monday, are the most leveraged to all three. Our
+scenarios: if results are strong and the board signals an orderly process, Taiwan and Korea are likely to
+recover part of Monday’s losses; if governance escalates or guidance disappoints, the 6 November
+lows near 39,700 on the Taiex are the next reference point. These are scenarios, not forecasts, and this
+is not investment advice.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASIA CHIP ROUT
+
+6 OF 7
+
+three clocks
+
+reading: Asia sold the supply chain on three shocks at once:
+Washington’s export rule, a contested Nvidia leadership and weak
+regional data. Tuesday’s numbers can answer only one of them
+Methodology and Source Notes
+Method. This report uses market data and reporting from Ad Hoc News, AP (via KSAT), GGMA/Bloomberg, Briefs, KuCoin,
+CoinCentral, NEXUS, CNBC, Quartz, JournalArta, the Motley Fool, Rallies (Reuters), Yahoo Finance, Fox News (via Bloomberg,
+investingLive and others), the Financial Times (via the Irish Times, Fox Business and Yahoo), TechCrunch, DatacenterDynamics, The
+Next Web, Seeking Alpha (Visible Alpha), BigGo Finance and Blofin, as of the afternoon of 16 November 2026. Intraday figures may
+differ from closes. Reports on Nvidia’s leadership are unconfirmed unless stated. Not a recommendation on any security. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Ad Hoc News; AP; GGMA/Bloomberg; Briefs; KuCoin; CoinCentral; NEXUS; CNBC; Quartz; JournalArta;
+Motley Fool; Reuters via Rallies; Yahoo Finance; Fox News; Financial Times (as reported); TechCrunch; DatacenterDynamics; The
+Next Web; Tribune (ANI); Seeking Alpha; BigGo Finance; Blofin; NVIDIA 8-K (12 Nov 2026); Andra Markets 2026-104, 2026-107,
+2026-112, 2026-115 and 2026-123.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASIA CHIP ROUT
+
+7 OF 7

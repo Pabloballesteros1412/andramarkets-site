@@ -1,0 +1,729 @@
+A ndra M arkets · G lobal M arkets R esearch
+Macro · United States
+
+Thematic Research
+
+Report No. 2026-140 · Tuesday, 24 November 2026
+
+M acro R esearch · I nflation
+
+Why US Inflation Will Not Come
+Down: Three Shocks, Sticky
+Services and a Fed Barely Above
+Neutral
+US inflation has risen from about 2.5% early this year to 3.6% on the Fed’s preferred
+measure, and core prices have risen 0.3% a month for three months. Fed research
+attributes the overshoot to three overlapping shocks, tariffs, energy and AI-driven demand
+for hardware and power, layered on sticky services. This report explains each driver with
+Fed and BLS data, what Wednesday’s October PCE report is likely to show, why policy is
+only mildly restrictive, how today compares with 2022 and the 1970s, and what would
+bring inflation down.
+Global Markets Research · Macro Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Headline PCE inflation reached 3.6% in September and core 3.1%, and
+economists expect October’s data on Wednesday to show 3.8% and about 3.2%, with core rising
+another 0.3% on the month. San Francisco Fed president Mary Daly attributes the rise to three
+overlapping shocks: tariffs from April 2025, energy from March 2026 and AI investment; Minneapolis
+Fed research estimates tariffs and AI hardware each add 0.2-0.4 points to core inflation, and that core
+would still be about a point above target without tariffs. With the Fed’s policy rate at 3.75-4.00%, the
+real rate is under 1 point, far less restrictive than in past fights against inflation. Inflation is now broad,
+partly structural and only gently opposed by policy; falling oil and easing expectations are the main
+reasons for hope.
+
+the gap
+to 2%
+
+PCE (S ep )
+
+C ore PCE (S ep )
+
+F ed funds
+
+F ed target hit
+
+3.6%
+
+3.1%
+
+3.75-4.00%
+
+2028
+
+Oct est. 3.8%
+
+Oct est. 3.2%
+
+real rate <1pp
+
+staff forecast
+
+not one shock
+but three
+
+Exhibit 1. PCE inflation , year on year (%)
+PCE, year on year (%)
+
+Core PCE, year on year (%)
+
+4.5%
+4.0%
+3.5%
+3.0%
+
+3.83%
+
+3.6%
+
+3.4%
+3.0%
+
+target: 2%
+
+3.1%
+
+3.24%
+
+still rising
+
+2.5%
+2.0%
+
+Aug 2026
+
+Sep 2026
+
+Oct 2026 (GS est.)
+
+Sources: BEA via Trading Economics (Aug, Sep); Goldman Sachs estimates for October via ZeroHedge (3.83%, 3.24%).
+
+1.0 Where Inflation Stands
+
+3 months
+at 0.3%
+
+The numbers before Wednesday
+
+The Fed’s preferred gauge, the personal consumption expenditures price index, rose 0.5% in
+September, lifting the annual rate to 3.6% from 3.4%; core PCE, which excludes food and energy, rose
+0.3% for a second month and 3.1% on the year, up from 3.0%. October’s consumer price index added a
+third month of 0.3% core increases, though, because of disruption from the 2025 government
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHY US INFLATION WILL NOT COME DOWN
+
+1 OF 7
+
+base effect
+
+shutdown, the BLS published no annual rate. For the October PCE report due at 8:30 a.m. New York
+time on 25 November, consensus is 0.3% month on month for both headline and core; Goldman Sachs
+estimates core at 0.29% and 3.24% on the year, Deutsche Bank 0.29%, and the Cleveland Fed’s
+nowcast 0.27%. Fed Governor Bowman has suggested core could reach 3.3%. Two technical points
+matter. First, a 0.3% monthly pace compounds to about 3.7% a year, almost double the target. Second,
+last October core prices rose only about 0.18%, so even a 0.27% reading pushes the annual rate higher
+as that month drops out of the comparison. A third, less discussed feature is that core CPI has run
+below core PCE for 11 consecutive months, the longest inversion since the early 1980s according to
+KPMG, because inflation has migrated from shelter, which weighs more in CPI, towards healthcare
+and other services, which weigh more in PCE.
+Exhibit 2. Core PCE, month on month : the month that drops out vs the month that comes in (%)
+
+the base effect pushes the annual rate up
+
+Core PCE, month on month (%)
+0.40%
+
+0.29%
+
+0.30%
+0.20%
+
+0.27%
+
+0.18%
+
+0.10%
+0.00%
+
+Oct 2025 (drops out)
+
+Oct 2026 (GS est.)
+
+Oct 2026 (Cleveland Fed)
+
+Sources: StockTitan citing BEA (October 2025 ~0.18%); Goldman Sachs (0.29%); Cleveland Fed nowcast (0.27%, 23 Nov).
+
+2.0 Shock One: Tariffs
+
+Slow pass-through that has now arrived
+
+Tariffs introduced from April 2025 have reached consumer prices with a lag. New York Fed
+economists estimated that by February 2026 tariffs had added 2.9 percentage points to goods inflation,
+and that without them goods prices would have fallen slightly; about a quarter of each point of tariff
+increase shows up in consumer prices within a year. Minneapolis Fed research published in August put
+the contribution to core inflation at 0.2-0.4 points as of July and noted that pass-through, initially
+delayed, had arrived. In October, CNBC’s breakdown of the CPI highlighted toys, furniture and
+appliances as categories where businesses were passing tariff costs on. KPMG notes that core goods
+excluding energy rose 0.3% in September, the largest monthly increase since January 2025. Cheap
+Chinese imports once held goods inflation down; tariffs have reversed that.
+
+3.0 Shock Two: Energy
+
+energy lit
+the match
+
++2.9pp to
+goods
+
+The Iran war and its long tail
+
+The second shock began with the strikes on Iran in March 2026, which closed much of the Strait of
+Hormuz and pushed Brent above $109 and briefly near $120. Energy prices were up 16% in the year to
+June, according to Daly’s presentation; gasoline jumped 9.1% in September alone before rising 1% in
+October. Oil has since fallen about 20% in November, to around $90, as flows through Hormuz
+recover. But economists stress that energy’s effect does not disappear when oil falls: diesel and jet-fuel
+costs feed slowly into transport and airfares, and, as Claudia Sahm put it, price increases already set in
+motion are still in the system, showing up in other goods and services. Electricity is a separate story:
+prices are up nearly 6% on the year, partly because data centres are straining local grids.
+
+4.0 Shock Three: AI
+
+The deflationary force that turned
+
+The newest shock is the AI build-out. For decades technology was a source of falling prices; in 2026 it
+became a source of inflation. Technology equipment prices rose 11.4% in the year to June, according to
+Daly’s slides, and import prices for computers and electronics jumped 7.4% in the first half, to their
+highest since 2016. The mechanism is competition for scarce components: data-centre demand for
+memory chips and graphics processors has raised prices for the same parts used in phones, laptops and
+appliances, while data centres raise electricity demand. Minneapolis Fed researchers concluded that
+AI-driven hardware demand adds about 0.4 points to core PCE, at least as much as tariffs, and
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHY US INFLATION WILL NOT COME DOWN
+
+2 OF 7
+
+AI ≈
+tariffs
+
+JPMorgan’s Abiel Reinhart estimates that each 10% rise in AI-related hardware costs adds about 0.1
+point to consumer inflation. The Fed’s October minutes noted that many officials see the AI build-out
+as a material source of inflation risk (Andra Markets 2026-129). This also explains why memory
+makers have squeezed even Nvidia’s margins (Andra Markets 2026-125).
+Exhibit 3. Where AI and energy show up in prices (%)
+
+AI made tech inflationary
+
+Price change (%)
+25.0%
+
+21.0%
+
+20.0%
+15.0%
+
+11.4%
+
+10.0%
+
+7.4%
+
+6.0%
+
+5.0%
+0.0%
+
+Tech equipment (y/y, Jun)
+
+Computer imports (H1)
+
+Electricity (y/y)
+
+Euro-area energy (y/y)
+
+Sources: Daly (SF Fed) slides via Sovereign Magazine (tech equipment, June); Motley Fool citing import price data (H1); CNN/CNBC
+(electricity); Eurostat (euro-area energy, October) for context.
+
+Exhibit 4. An illustrative split of the core PCE overshoot (percentage points above 2%)
+Contribution to core PCE above the 2% target (pp, Andra est.)
+0.6pp
+0.5pp
+0.4pp
+0.3pp
+
+three shocks, one overshoot
+
+0.4pp
+
+0.4pp
+
+AI hardware demand
+
+Everything else (services, energy pass-through
+
+0.3pp
+
+0.2pp
+0.1pp
+0.0pp
+
+Tariffs
+
+Source: Andra Markets arithmetic using Minneapolis Fed estimates (tariffs 0.2-0.4pp, midpoint shown; AI hardware ~0.4pp, July 2026)
+and September core PCE of 3.1%; the residual is ‘everything else’. Illustrative, not an official decomposition.
+
+5.0 The Sticky Core: Services
+
+services =
+stickiness
+
+Why it does not fade on its own
+
+Beneath the three shocks lies a more persistent problem. Services, from healthcare to car repairs, are
+labour-intensive and less exposed to global competition, so their prices adjust slowly in both
+directions. KPMG’s summary is that energy lit the match; sticky services, shelter and goods prices kept
+the fire burning, and that the Fed cannot return PCE inflation to 2% unless services inflation cools or
+goods prices fall sharply. The Minneapolis Fed’s finding that core inflation would still be about a point
+above target without tariffs points the same way: some of the overshoot predates this year’s shocks.
+Shelter remains a large component: housing costs rose 0.3% in October and accounted for more than
+30% of the CPI increase, according to the BLS as reported by CNBC, though shelter weighs about half
+as much in PCE as in CPI. Wage growth is not the culprit this time. Average hourly earnings are up
+about 3%, hourly compensation rose 2.9% annualised in the third quarter and unit labour costs fell
+0.7% as productivity jumped 3.6%; real wages are falling, since prices are rising faster than pay. That
+is one reason households feel worse than the growth figures suggest, and it limits the risk of a 1970sstyle wage-price spiral.
+Exhibit 5. Pay vs prices (%)
+
+real wages negative
+
+Year on year unless stated (%)
+4.0%
+3.0%
+
+3.6%
+
+3.0%
+
+2.9%
+
+Hourly earnings
+
+Hourly comp. (Q3)
+
+3.1%
+
+2.0%
+1.0%
+0.0%
+
+PCE (Sep)
+
+Core PCE (Sep)
+
+Sources: Fed minutes (average hourly earnings ~3%); BLS Productivity and Costs Q3 2026 (hourly compensation, annualised); BEA
+(PCE, September).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHY US INFLATION WILL NOT COME DOWN
+
+3 OF 7
+
+6.0 Expectations: The Line the Fed Watches
+
+Easing, but above target
+
+The good news in November came from households. The University of Michigan’s final survey
+showed year-ahead inflation expectations falling to 3.7% from 4.7% in October and five-to-ten-year
+expectations easing to 3.3% from 3.5%; the New York Fed’s survey had one-year expectations at 3.9%,
+three-year at 3.3% and five-year at 3.0%. All remain above the 2% target, and the Fed’s minutes
+warned that after five years of above-target inflation, expectations could become unanchored. Longrun expectations above 3% are the clearest sign that the public no longer takes 2% for granted. Marketbased breakevens are lower, with the ten-year breakeven around 2.15% after last week’s rally, which
+reflects bond investors’ greater worry about growth.
+Exhibit 6. Inflation expectations (%)
+
+5.0%
+4.0%
+
+October (%)
+4.7%
+3.7%
+
+all above 2%
+
+November / latest (%)
+
+3.9%
+3.5%
+
+3.9%
+
+3.3%
+
+3.3%
+
+3.3%
+
+3.0%
+
+3.0%
+
+3.0%
+
+2.0%
+1.0%
+0.0%
+
+UMich 1-year
+
+UMich 5-10 year
+
+NY Fed 1-year
+
+NY Fed 3-year
+
+NY Fed 5-year
+
+Sources: University of Michigan final November 2026 via investingLive and Rio Times; New York Fed SCE (October) via NerdWallet.
+
+7.0 Policy: Barely Restrictive
+
+real rate
++0.8pp
+
+The real rate and the history
+
+With the federal funds rate at 3.75-4.00% after September’s hike and core PCE at 3.1%, the real policy
+rate is roughly +0.8 points. That is restrictive compared with early 2022, when the Fed held rates near
+zero as core PCE reached 5.6% and the real rate was about −5.5 points, but far from the stance of the
+early 1980s, when Paul Volcker pushed rates near 20% to break double-digit inflation. The Fed’s staff
+expects inflation to return to about 2% only in 2028, almost all officials expect further hikes, and a
+couple raised the possibility of 50 basis points in December (Andra Markets 2026-129). Markets price
+a December hike with near certainty. The Treasury Secretary has warned of overtightening, and the
+new Fed chair has emphasised AI-driven productivity as a disinflationary force (Andra Markets 2026123). The policy debate is therefore not whether to tighten, but how far, with productivity, falling oil
+and slowing hiring as the arguments for stopping soon.
+Exhibit 7. Then and now : policy rate vs core inflation
+Fed funds (midpoint, %)
+7.0
+6.0
+5.0
+4.0
+3.0
+2.0
+1.0
++0.0
+-1.0
+-2.0
+-3.0
+-4.0
+-5.0
+-6.0
+
+Core PCE (%)
+
+Real policy rate (pp)
+
+5.6
+3.9
+
+3.1
++0.8
+
+barely restrictive
+
+0.12
+
+Feb 2022
+
+-5.5
+
+Now (Nov 2026)
+
+Sources: Federal Reserve (rates); BEA (core PCE peak 5.6% in Feb 2022; 3.1% Sep 2026). Real rate = funds midpoint minus core PCE.
+Approximate.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHY US INFLATION WILL NOT COME DOWN
+
+4 OF 7
+
+1-yr: 4.7%
+
+→ 3.7%
+
+8.0 Wednesday’s PCE: Three Scenarios
+
+What each would mean
+
+Exhibit A. October PCE scenarios
+
+Core PCE m/m
+
+Annual
+core
+
+Likely reading
+
+Fed and markets
+
+≤ 0.2%
+
+≤ 3.1%
+
+inflation cooling
+
+December hike may be the last; yields and dollar
+ease
+
+0.3%
+(consensus)
+
+~3.2%
+
+persistent, not
+accelerating
+
+25bp hike in December; guidance for more
+
+≥ 0.4%
+
+≥ 3.3%
+
+re-acceleration
+
+50bp debate revives; stocks and bonds fall together
+
+Andra Markets scenarios based on consensus and the Fed minutes. No probabilities assigned.
+
+8.5 Lessons From the 1970s and 2022
+
+stop-go
+
+What history says about energy-led inflation
+
+The comparison most often made is with the 1970s, when two oil shocks, the 1973 embargo and the
+1979 Iranian revolution, pushed US consumer inflation to 12.3% in December 1974 and 14.8% in
+March 1980. The lesson economists draw from that decade is about policy rather than oil: under Arthur
+Burns the Fed eased whenever unemployment rose, so expectations drifted up and each shock built on
+the last, until Paul Volcker raised the federal funds rate to around 20% in 1981 at the cost of a deep
+recession. The episode of 2021-22 was different again: CPI inflation peaked at 9.1% in June 2022 and
+core PCE at 5.6% in February 2022 while the Fed kept rates near zero, judging the surge transitory,
+before raising rates by 5.25 points between March 2022 and July 2023. Today’s inflation is far lower
+than either episode, but it shares their most dangerous feature, a series of supply shocks arriving before
+the previous one has faded, and long-run expectations above 3% are a reminder of how the 1970s
+unanchoring began. The difference is that today’s Fed is tightening while inflation is still near 3%, not
+after it reaches 9%.
+Exhibit 8. Peak CPI inflation : the 1970s , 2022 and today (%)
+
+16.0%
+
+a smaller fire
+
+Peak CPI inflation in each episode (%)
+14.8%
+
+12.0%
+
+12.3%
+9.1%
+
+8.0%
+
+3.6%
+
+4.0%
+0.0%
+
+1974 (Dec)
+
+1980 (Mar)
+
+2022 (Jun)
+
+2026 (latest)
+
+Sources: BLS (December 1974 12.3%; March 1980 14.8%; June 2022 9.1%); BEA (PCE 3.6%, September 2026, latest available annual
+measure). Different measures for 2026 because no annual CPI was published for October.
+
+Exhibit B. Three inflation episodes compared
+
+1970s
+
+2021-22
+
+2026
+
+oil embargo (1973), Iran (1979)
+
+reopening, supply chains, energy
+
+tariffs, Iran war, AI demand
+
+Peak inflation CPI 14.8% (1980)
+
+CPI 9.1%; core PCE 5.6%
+
+PCE 3.6%; core 3.1%
+
+Fed response
+
+stop-go; Volcker at ~20% in 1981
+
+late; +5.25pp in 16 months
+
+early; real rate ~+0.8pp
+
+Expectations
+
+unanchored
+
+briefly drifted
+
+long-run ~3.0-3.3%
+
+Wages
+
+wage-price spiral
+
+catch-up
+
+lagging prices
+
+Main shock
+
+Sources: BLS; BEA; Federal Reserve; University of Michigan; Andra Markets summary.
+
+8.6 When Does Inflation Reach 2%?
+
+A simple simulation
+
+A simple calculation shows how demanding the target is. If core prices rose 0.17% a month for the
+next twelve months, core PCE would be about 2.1% a year from now; at 0.20% a month it would be
+about 2.4%, at 0.25% about 3.0% and at 0.30%, the pace of the last three months, about 3.7%. In other
+words, monthly core readings must almost halve from today’s pace for inflation to approach 2% by late
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHY US INFLATION WILL NOT COME DOWN
+
+5 OF 7
+
+the arithmetic
+of 2%
+
+2027, consistent with the Fed staff’s view that the target is reached only in 2028. For investors, each
+tenth of a point in the monthly core figure is therefore worth watching: it is the difference between a
+Fed that can pause in early 2027 and one that keeps hiking.
+Exhibit 9. Core PCE a year from now under different monthly paces (%, Andra Markets estimate )
+Core PCE a year from now if this monthly pace holds (%, Andra est.)
+4.0%
+
+only ~0.17% gets you to 2%
+
+3.0%
+2.0%
+
+2.1%
+
+3.7%
+3.0%
+
+2.4%
+
+1.0%
+0.0%
+
+0.17% a month
+
+0.20% a month
+
+0.25% a month
+
+0.30% a month
+
+Source: Andra Markets arithmetic: (1 + monthly rate)^12 − 1. Illustrative; assumes a constant monthly pace.
+
+9.0 What Would Bring Inflation Down
+
+The path to 2%
+
+Three forces could bring inflation down over 2027. First, energy: Brent at around $90, down from an
+October average near $124, will lower headline inflation and, with a lag, transport and airfares.
+Second, AI supply: if memory and chip capacity catch up with demand, technology prices could
+resume their historical decline, and productivity gains, 3.6% annualised in the third quarter, lower unit
+labour costs. Third, demand: tighter financial conditions, a cooler labour market and slower AI capex
+would ease pressure on services. Against these, tariffs are a level shift that keeps adding to measured
+inflation until it is fully passed through, and long-run expectations above 3% could make firms more
+willing to raise prices. The base case is slow disinflation, with core inflation still near 3% a year from
+now.
+
+9.5 What It Means for Households and Investors
+
+who pays
+
+three
+doors out
+
+Real incomes, bonds and equities
+
+For households, the most direct effect is on real incomes: with prices rising about 3.6% and pay about
+3%, the typical worker’s purchasing power is falling, which helps explain why consumer sentiment, at
+51.5 in November, remains close to record lows despite solid GDP growth. Higher interest rates add to
+the squeeze for borrowers, and the New York Fed has flagged elevated delinquencies on car loans and
+credit cards. For bond investors, persistent core inflation keeps the Fed hiking and short-term yields
+high; whether long yields rise or fall depends on whether markets fear inflation or growth more, a
+regime question that last week’s sell-off answered, temporarily, in favour of growth fears (Andra
+Markets 2026-138). For equity investors, inflation driven by AI demand is a double-edged sword: it
+reflects the pricing power of chip and memory makers, which supports their profits, but it also raises
+the cost of capital for the whole market and for the companies building data centres. A soft PCE print
+would ease all three pressures at once; a hot one would intensify them.
+
+10.0 Our Reading
+
+A broad inflation with a narrow policy response
+
+US inflation is not one problem but several: tariffs that raised the price level, an energy shock whose
+effects outlast the oil price, an AI boom that turned technology from a deflationary force into an
+inflationary one, and sticky services beneath them all. Each alone might fade; together they have lifted
+core inflation for three straight months while the Fed has kept policy only mildly restrictive.
+Wednesday’s PCE data will most likely confirm persistence rather than acceleration, which would keep
+a December hike on track without forcing a larger one. The decisive variables for 2027 are less the Fed
+than oil, memory-chip supply and whether expectations, now easing, keep falling. This is analysis, not
+investment advice.
+
+reading: three shocks on top of sticky services, met by a barely
+restrictive Fed. slow disinflation is the base case; expectations decide the
+risk
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHY US INFLATION WILL NOT COME DOWN
+
+6 OF 7
+
+the verdict
+
+Methodology and Source Notes
+Method. This report draws on BEA and BLS data (PCE, CPI, Productivity and Costs), Federal Reserve research and communications
+(SF Fed, Minneapolis Fed, New York Fed Liberty Street Economics, FOMC minutes), surveys from the University of Michigan and
+New York Fed, and analysis from Goldman Sachs, Deutsche Bank, KPMG, JPMorgan, Capital Economics and New Century Advisors
+as reported by CNBC, CNN, Fortune, the Motley Fool, ZeroHedge, StockTitan, Trading Economics, Sovereign Magazine and others,
+as of 24 November 2026. Not investment advice. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. BEA; BLS; Federal Reserve (FOMC minutes; SF, Minneapolis, New York and Cleveland Feds); University of
+Michigan; Goldman Sachs; Deutsche Bank; KPMG; JPMorgan; Capital Economics; CNBC; CNN; Fortune; Motley Fool; ZeroHedge;
+StockTitan; Trading Economics; Sovereign Magazine; Andra Markets 2026-123, 2026-125 and 2026-129.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHY US INFLATION WILL NOT COME DOWN
+
+7 OF 7

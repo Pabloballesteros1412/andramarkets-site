@@ -1,0 +1,738 @@
+Andra Markets · Global Markets Research
+Equities · Oil and Gas
+
+Thematic Research
+Report No. 2026-187 · Friday, 11 December 2026
+
+Analysis · The Energy Desk
+
+After the War Premium: What
+the Oil Majors Keep When
+Brent Falls Below $85
+ExxonMobil, Chevron, Shell, BP and TotalEnergies had their richest quarter in years in the
+third, on oil near $100 and historic refining margins; four of the five at least doubled their
+profit. Brent settled at $82.74 on Friday. The shares never priced the whole war premium,
+so they have less to give back. This report reads returns, buybacks, the 2027 budgets,
+refining and Britain’s windfall taxes.
+Global Markets Research · Energy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Brent settled at $82.74 on 11 December, down 8.2% on the day and 29.7%
+
+majors
+−14% to −19%
+
+below its close of 30 October, after a House vote on Iran and a new Israeli government cut the war
+premium (Andra Markets 2026-163). The five Western majors fell 4.6% to 5.5% on Friday, and all five
+set their 2026 highs in the second half of October, most of them on 30 October. Yet they have fallen
+only 14% to 19% from those highs, about half as far as the oil price, and they are still up 25% to 37%
+for the year in their home markets, against 3.2% for the S&P 500. The shares never bought the whole
+premium: at the worst point, in April, our basket of the five was 64 points behind Brent. The 2027
+plans assume less: Chevron cut its shale budget by 15%, Exxon kept its $20 billion buyback, and BP
+has not bought back a share since February. Less oil money, the same payouts, and refining as the
+swing factor.
+Brent, 11 Dec
+
+Majors since 30 Oct
+
+settlement
+
+−14% to −19% $20bn
+
+38%
+
+US-listed shares; Brent −29.7%
+
+EPL on profits; 35%
+OGRL from 2030
+
+$82.74
+
+Exxon 2027 buybacks
+
+capex $28-30bn; output ≈
+5m boe/d
+
+−8.2% on the day;
++36.0% in 2026
+
+both peak
+30 Oct
+
+FIVE MAJORS (R1) 126
+180
+160
+
+the war begins
+
+140
+136
+126
+120
+100
+
+Majors minus Brent (pts)
+
+April: 64 pts
+behind
+
+0
+−25
+−50
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2026-11DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (BZ=F front-month settlement; XOM, CVX and the New York listings of SHEL, BP and TTE), 2
+January to 11 December 2026. Lower panel: basket minus Brent, rebased points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+XOM 2027
+buyback $20bn
+
+UK windfall levy now
+
+Exhibit 1. Brent and an equal-weighted basket of the five majors in 2026 (31 December 2025 = 100; gap, points)
+BRENT (R1) 136
+
+Brent −29.7%
+since 30 Oct
+
+OIL MAJORS AFTER THE WAR PREMIUM
+
+1 OF 6
+
+1.0 The Year
+Paris +36.9%
+New York +25.1%
+
+A good year, but less than the oil price
+
+Measured in their own currencies, the majors have had their best year since 2022. TotalEnergies is up
+36.9% in Paris, Shell 31.1% and BP 25.1% in London, Chevron 30.2% and ExxonMobil 26.8% in New
+York. In dollars the Europeans look weaker, because the dollar has risen with the Fed (Andra Markets
+2026-158): TotalEnergies’ New York shares are up 25.1% and BP’s 20.3%. All of them trail Brent,
+which is still 36.0% above its 2025 close of $60.85 even after Friday. Investors treated the war as a
+windfall to be paid out, not a new price level, and the gap in Exhibit 1 never closed until the oil price
+came back to the shares. Brent was about $72 before the war began at the end of February, peaked at a
+close of $118.35 on 31 March and closed at $117.64 again on 30 October, the day Exxon and Chevron
+reported. That was the majors’ high, and Friday’s price is the market saying the second peak will not
+return.
+
+XLE +31.6%
+
+Exhibit 2. Change in 2026 to 11 December, the five majors, the sector and Brent (%)
+S&P 500
+
++3.2%
+
+the gap is
+the dollar
+
++20.3%
+
+BP (ADR)
+BP (London)
+
++25.1%
+
+TotalEnergies (ADR)
+
++25.1%
++26.0%
+
+Shell (ADR)
+
++26.8%
+
+ExxonMobil
+
++30.2%
+
+Chevron
+Shell (London)
+
++31.1%
+
+Energy sector (XLE)
+
++31.6%
++36.0%
+
+Brent
+
++36.9%
+
+TotalEnergies (Paris)
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
++25.0%
+
++30.0%
+
++35.0%
+
++40.0%
+
+Source: Yahoo Finance closes, price only, 31 December 2025 to 11 December 2026; TotalEnergies’ Paris close of 11 December from
+Yahoo’s quote, as the daily bar was not yet published. Brent is the front-month futures settlement.
+
+XOM −18.5%
+TTE −14.2%
+
+The six weeks since 30 October show the same arithmetic in reverse. Front-month Brent has lost
+29.7%, from $117.64 to $82.74, with its worst days on 2 and 4 November and on Friday. The majors’
+New York shares have lost between 14.2% (TotalEnergies) and 18.5% (ExxonMobil), roughly half as
+much, and the order is telling: ExxonMobil and BP fell furthest, and the two Europeans with the largest
+gas and trading businesses, TotalEnergies and Shell, least. The market is selling barrels, not the
+integrated model, and it is selling them in proportion to how much of each company’s profit comes
+from the price of crude.
+
+Brent
+−29.7%
+
+Exhibit 3. The five majors and Brent since 30 October (30 October 2026 = 100)
+BRENT 70
+
+XOM 81
+
+CVX 84
+
+SHEL 85
+
+BP 83
+
+TTE 86
+100
+
+shares fell
+half as far
+
+95
+90
+86
+85
+85
+84
+83
+81
+
+80
+75
+
+70
+70
+
+2 Nov
+
+9 Nov
+
+YAHOO FINANCE, DAILY, 30OCT2026-11DEC2026
+
+16 Nov
+
+23 Nov
+
+30 Nov
+
+7 Dec
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, New York listings, and BZ=F front-month settlement, 30 October to 11 December 2026. Andra
+Markets arithmetic.
+
+1.5 The Third Quarter
+TTE ERM
+$8.4 → $33.2
+
+The best since 2022, mostly from refining
+
+The third quarter showed where the money came from. Brent averaged $97 by Chevron’s count, $28
+more than a year earlier, but upstream profit was not the star: Exxon’s upstream earnings fell from the
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL MAJORS AFTER THE WAR PREMIUM
+
+2 OF 6
+
+second quarter as prices eased and Guyana entitlements dropped, while its refining arm more than
+doubled to $9.1 billion of adjusted earnings. Chevron’s downstream earned $4.9 billion against $1.1
+billion a year earlier. BP’s refining indicator margin was $46.70 a barrel, from $15.80, and
+TotalEnergies’ European margin marker $33.20 from $8.40. The war disrupted Gulf refineries and
+export routes, and the refiners outside the Gulf were paid for the barrels it took off the market.
+TotalEnergies called the margins historic; Shell said higher refining margins drove its quarter.
+
+BP RIM
+$15.8 → $46.7
+
+Exhibit 4. Refining margin indicators, third quarter 2025 and 2026 ($ a barrel)
+Q3 2025
+
+Q3 2026
+
+×3 and ×4
+
+46.7
+
+50.0
+40.0
+
+33.2
+
+30.0
+20.0
+
+15.8
+8.4
+
+10.0
+0.0
+
+TotalEnergies European margin marker
+
+BP refining indicator margin
+
+Sources: BP third-quarter 2026 results (refining indicator margin, RIM); TotalEnergies third-quarter 2026 results (European Refining
+Margin Marker, ERM). Company definitions differ and the two are not comparable with each other.
+
+Exhibit A. The five majors’ third quarter of 2026
+
+Company
+
+Q3 adj. earnings
+
+A year earlier
+
+Q3 buybacks Balance sheet
+
+ExxonMobil
+
+$17.5bn
+
+n/a in release
+
+$5.1bn $20bn planned for 2027
+
+Chevron
+
+$10.4bn
+
+$3.6bn
+
+$2.5bn dividend $1.78 a quarter
+
+Shell
+
+$10.8bn
+
+$5.4bn
+
+BP
+
+$8.5bn
+
+$2.2bn
+
+none since Feb net debt $13.9bn
+
+TotalEnergies
+
+$9.1bn
+
+$4.0bn
+
+$2.5bn in Q4 gearing 9.1%
+
+$3.2bn; $5.0bn next gearing 16.6%
+
+Source: company third-quarter 2026 results (SEC Form 8-K and 6-K filings, 29-30 October 2026). Adjusted earnings for Exxon, Chevron
+and Shell; underlying replacement cost profit for BP; adjusted net income for TotalEnergies. Exxon’s release compares with the second
+quarter only.
+
+2.0 Payouts at Lower Prices
+XOM Q3: $9.4bn
+returned
+
+Who keeps buying back
+
+The payouts are where the companies differ most. ExxonMobil returned $9.4 billion in the third
+quarter, $5.1 billion of it in buybacks, and has already promised $20 billion of repurchases for 2027,
+which it repeated on 1 December with the caveat of ‘reasonable market conditions’. Shell raised its
+quarterly programme to $5.0 billion from $4.2 billion, to be completed by its fourth-quarter results.
+TotalEnergies authorised $2.5 billion for the fourth quarter and the same for the first quarter of 2027,
+and its 2026 interim dividends are 5.9% above 2025’s. Chevron bought back $2.5 billion. BP is the
+exception: it suspended buybacks in February to repair its balance sheet and used the war to do so,
+cutting net debt from $22.2 billion at the end of 2025 to $13.9 billion, below its target range for the end
+of 2027. At $83 oil the buybacks are paid partly from the balance sheet, and the companies with the
+least debt can afford to keep them.
+
+Shell: $5.0bn,
+from $4.2bn
+
+Exhibit 5. Adjusted earnings in the first nine months, 2025 and 2026 ($ billion)
+Nine months 2025
+
+Nine months 2026
+
+BP ×2.9
+
+41.0
+
+40.0
+30.0
+
+27.6
+
+20.0
+
+20.5
+15.3
+
+17.4
+
+11.8
+
+10.5
+
+10.0
+0.0
+
+25.1
+
+22.5
+
+5.9
+
+ExxonMobil
+
+Shell
+
+Chevron
+
+TotalEnergies
+
+BP
+
+Source: company third-quarter 2026 results. Exxon, Chevron and Shell: adjusted earnings; BP: underlying replacement cost profit;
+TotalEnergies: adjusted net income.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL MAJORS AFTER THE WAR PREMIUM
+
+3 OF 6
+
+2.5 The 2027 Budgets
+CVX shale
+≈ $5.0bn, −15%
+
+Spending held, shale trimmed
+
+December’s budgets show companies planning for an ordinary oil price, not the war’s. Chevron set
+2027 capital spending at $18.5-19.5 billion on 2 December, below the middle of its long-term range of
+$18-21 billion, and cut spending on US shale by 15% to about $5.0 billion while moving money to
+Argentina, Guyana, West Africa and the eastern Mediterranean. ExxonMobil set cash capital spending
+at $28-30 billion the day before, on a new GAAP measure not directly comparable with 2026’s $27-29
+billion, and guided to about 5 million oil-equivalent barrels a day, with the note that the plan assumes
+the Strait of Hormuz is fully open all year. TotalEnergies plans $14-17 billion of net investment a year
+from 2027, Euronews reported from its September strategy day. Nobody raised spending to chase $100
+oil, which is why their cash flow can survive $80.
+
+XOM 2027:
+5m boe/d if
+Hormuz open
+
+Exhibit B. 2027 plans and the next dates
+
+Company
+
+2027 capital spending
+
+Payout signal
+
+Next
+
+ExxonMobil
+
+$28-30bn (new measure)
+
+$20bn buybacks in 2027
+
+Q4 results, late January
+
+Chevron
+
+$18.5-19.5bn; affiliates $2.42.8bn
+
+dividend $1.78 a quarter
+
+Q4 results, late January
+
+Shell
+
+2026: $23-25bn incl. ARC
+
+$5.0bn buyback to Q4 results
+
+Capital markets update, 4
+Feb
+
+BP
+
+to be set on 15 Dec
+
+buybacks suspended since
+Feb
+
+Strategy update, 15 Dec
+
+$2.5bn buyback in Q1 2027
+
+Q4 results, February
+
+TotalEnergies $14-17bn a year from 2027
+
+Sources: ExxonMobil 2027 guidance (1 December 2026, as reported by Mugglehead) and Q3 release; Chevron release (2 December
+2026); Shell Q3 2026 results and, for the 4 February date, Zacks; BP Q3 2026 results; TotalEnergies Q3 2026 results and Euronews (28
+September 2026). Q4 timings marked late January or February are Andra Markets expectations from past practice.
+
+2.8 Gas
+TTE LNG
+$0.85bn →
+$1.9bn
+
+The second windfall came from gas, and it matters most to the Europeans. TotalEnergies’ integrated
+LNG business earned $1.9 billion in the third quarter, more than double a year earlier, as European gas
+averaged $21.50 per million British thermal units and Asian LNG $22.80, against $11.30 and $11.70 a
+year before; its refining and chemicals arm earned $3.6 billion, five times as much. Shell cited higher
+realised LNG prices and Integrated Gas volumes. Gas is falling too, but more slowly: Europe’s
+benchmark was down 29% from its October high to about €74 a megawatt hour by this week as record
+US cargoes arrived, while storage drained at a record pace (Andra Markets 2026-172). A cold winter
+would keep the European majors’ gas profits high even with crude below $85, which is one reason they
+have fallen less since October.
+
+3.0 Refining
+USGC diesel
+$47.34 →
+$32.34
+
+Britain’s levy, old and new
+
+The UK’s new 35% levy is less new than it sounds. The Oil and Gas Revenue Levy, which the October
+Budget confirmed for the Finance Bill 2026-27 after draft legislation in July, is a permanent 35%
+charge on revenue above $90 a barrel and 90 pence a therm, with thresholds indexed to inflation, and it
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TTF $21.5
+JKM $22.8
+(Q3, $/MBtu)
+
+The margin that is already falling
+
+Refining carried the third quarter and it is the part of the business turning fastest. The US Gulf Coast
+diesel crack, which set records above $100 a barrel in the late summer, was $47.34 on 18 November
+and $32.34 on 1 December, and the 3-2-1 crack fell from $31.56 to $23.25 over the same days, RBN
+Energy reported. The IEA said margins weakened almost everywhere in October. Not everyone expects
+a collapse: Goldman Sachs expects diesel and jet margins to stay high into 2027 as China limits
+exports, S&P Global reported. The fourth quarter will still look strong: front-month Brent has averaged
+about $100 since 1 October, against $91.50 in the third quarter, because October was near the peak.
+The earnings slowdown arrives with the first quarter of 2027, not with the January results, which may
+be why the shares are moving ahead of it.
+
+3.5 The Windfall Taxes
+EPL 38% →
+headline 78%
+
+The quieter windfall
+
+OIL MAJORS AFTER THE WAR PREMIUM
+
+4 OF 6
+
+Q4 Brent avg
+≈ $100 so far
+
+starts only when the Energy Profits Levy ends: on 31 March 2030, or earlier if the price floor in that
+levy is triggered. Until then North Sea producers pay the existing 38% levy on profits, on top of 30%
+corporation tax and the 10% supplementary charge, a headline rate of 78%. With Brent at $83, the new
+levy would collect nothing, and the government’s own costing scores it at nil. The windfall tax that
+matters is the one already in place, and its exit depends on prices falling, not rising.
+
+OGRL: 35%
+above $90
+
+Exhibit 6. Brent since January 2025 against the two UK levy thresholds ($ a barrel)
+BRENT, $/BBL (R1) 83
+120
+
+below $90:
+no new levy
+
+110
+100
+OGRL threshold $90
+
+below $78.65
+for six months:
+EPL ends
+
+90
+83
+
+ESIM oil threshold $78.65
+
+80
+70
+60
+
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 02JAN2025-11DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance (BZ=F front-month settlement), 2 January 2025 to 11 December 2026; HMRC Oil Taxation Manual OT21815
+(ESIM threshold for reference periods ending in 2026-27); GOV.UK policy paper on the Oil and Gas Revenue Levy (threshold $90).
+
+Exhibit C. The UK upstream tax stack, December 2026
+
+Charge
+
+Rate Base
+
+In force
+
+Ring fence corporation tax
+
+30% profits
+
+permanent
+
+Supplementary charge
+
+10% profits
+
+permanent
+
+Energy Profits Levy
+
+38% profits
+
+to 31 Mar 2030, or earlier
+
+Price floor (ESIM)
+
+n/a six-month average oil $78.65 and gas 61p
+
+EPL ends if both are at or below
+
+Oil and Gas Revenue Levy
+
+35% revenue above $90 a barrel, 90p a therm
+
+from the end of the EPL
+
+Sources: GOV.UK, Oil and Gas Revenue Levy policy paper (draft legislation of 13 July 2026, Finance Bill 2026-27); HMRC Oil Taxation
+Manual OT21815. The ESIM requires both the oil and gas reference prices to be at or below their thresholds over a six-month reference
+period.
+
+4.0 What to Watch
+
+BP on Tuesday, then the first quarter
+
+BP presents its strategy and outlook update on Tuesday 15 December, the first under Meg O’Neill, and
+the question is whether a balance sheet repaired by the war allows buybacks to restart. Shell’s capital
+markets update on 4 February and the fourth-quarter results that begin in late January will show how
+much of the $20 billion and $5 billion programmes survives the first quarter’s prices. The physical
+market still pays for the war, with spot Brent about $10 above futures this month (Andra Markets
+2026-163), and OPEC+ has no quotas for 2027 (2026-150). Oil and gas prices that hold below the
+levy’s floor, $78.65 and 61 pence, for six months would end Britain’s windfall tax early, the first good
+tax news for the North Sea since 2022.
+
+5.0 Our Reading
+the risk:
+refining
+and Q1
+
+Paid for $80, not for $100
+
+The majors are less exposed to the end of the war premium than the oil price suggests, because they
+never priced it. They budgeted for ordinary prices, kept their spending flat and paid the windfall out,
+and the 2027 plans assume Brent near where it is now. What they did depend on is refining, and
+refining margins are falling faster than crude. We prefer the companies whose payouts are covered by
+upstream cash at $80, Exxon and Chevron, and would wait for BP’s update before treating its repaired
+balance sheet as a buyback. The European shares have done better in their own currencies than in
+dollars, and a dollar that stops rising would help them most. The test is the first quarter: oil near $80
+and margins at half their peak.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+watch: Brent
+vs $78.65
+
+OIL MAJORS AFTER THE WAR PREMIUM
+
+5 OF 6
+
+watch:
+15 Dec, 4 Feb
+
+reading: the majors priced $80, not $100. payouts hold, refining fades,
+and the windfall tax that bites is the old one
+Methodology and Source Notes
+Method. This report is based on the companies’ third-quarter 2026 results as filed with the SEC (ExxonMobil and Chevron Form 8-K,
+30 October; Shell, BP and TotalEnergies Form 6-K, 29 October to 2 November), read for the figures cited; Chevron’s 2027 capital
+budget release of 2 December 2026; ExxonMobil’s 2027 guidance of 1 December as reported by Mugglehead; Yahoo Finance daily
+closes for the five companies in New York and in their home markets, XLE, the S&P 500 and front-month Brent (BZ=F), price only,
+to 11 December 2026 (TotalEnergies’ Paris close of 11 December taken from Yahoo’s quote because the daily bar was not yet
+published); the GOV.UK policy paper on the Oil and Gas Revenue Levy and HMRC’s Oil Taxation Manual (OT21815); RBN Energy
+and S&P Global for refining cracks; Euronews for TotalEnergies’ strategy day; Bloomberg and AJ Bell for BP’s February buyback
+suspension; Zacks for the date of Shell’s capital markets update. The basket in Exhibit 1 is an equal-weighted average of the five New
+York listings, rebased; it is Andra Markets arithmetic, as are all changes and averages. Data as of 11 December 2026. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. ExxonMobil; Chevron; Shell; BP; TotalEnergies (SEC EDGAR filings); GOV.UK; HMRC; Yahoo Finance;
+Mugglehead; RBN Energy; S&P Global; Euronews; Bloomberg; AJ Bell; Zacks; Andra Markets 2026-150, 2026-158, 2026-163 and
+2026-172.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL MAJORS AFTER THE WAR PREMIUM
+
+6 OF 6

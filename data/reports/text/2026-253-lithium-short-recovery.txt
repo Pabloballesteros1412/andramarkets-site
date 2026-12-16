@@ -1,0 +1,823 @@
+Andra Markets · Global Markets Research
+Commodities · Lithium
+
+Thematic Research
+Report No. 2026-253 · Tuesday, 15 December 2026
+
+Commodities · Lithium, closes of Monday 14 December
+
+Lithium’s Short Recovery:
+Prices Halve, the Stocks Lose
+45%, 2027 Turns to Surplus
+After three years of glut, lithium nearly doubled by late January on Chinese mine closures
+and a rush of battery exports, carried producers to their best quarters since 2023, and has
+since fallen back below 90,000 yuan a tonne. This report follows the price, the Chinese
+supply cuts and CATL’s idle mine, the split between storage and electric-car demand,
+Albemarle and SQM, and the forecasts that put 2027 in surplus.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Battery-grade lithium carbonate in China peaked at about 180,000 yuan a tonne
+
+storage +73%
+cars +5%
+
+on 26 January and was 86,900 yuan on the morning of 15 December, a fall of 52%, according to
+Trading Economics; the thin CME hydroxide contract for December last traded at $12.62 a kilogram.
+The rally was real while it lasted: Albemarle realised $20.02 a kilogram in the third quarter, almost
+double a year earlier. Demand came from storage, not cars: storage battery shipments rose 73-82% in
+the first nine months while world electric-car sales rose 5% to November and China’s fell 12%. Supply
+came back faster than the cuts held: CATL’s Jianxiawo mine is still shut, but Australian restarts and a
+175,000-tonne upward revision to Chinese stocks undid the scarcity. Albemarle is down 44.7% in 2026
+and CATL 43.4%. Most forecasters now see a small surplus in 2027, which caps prices without recreating the glut.
+China carbonate, 15 Dec
+
+Albemarle realised, Q3
+
+Albemarle (ALB), 2026
+
+2027 balance (Cochilco)
+
+¥86,900
+
+$20.02
+
+−44.7%
+
++42kt
+
+−52% from ¥180,000 on 26
+Jan (TE)
+
+per kg LCE; +94.7% on a
+year
+
+$78.18; −63.7% from 16
+Apr high
+
+surplus after a 79kt deficit
+in 2026
+
+Exhibit 1. Albemarle, SQM, PLS Group and CATL in 2026 (31 December 2025 = 100), with the Global X Lithium
+ETF below its high
+SQM (R1) 69
+
+PLS (R1) 58
+
+CATL (R1) 57
+
+ALBEMARLE (R1) 55
+
+spring: storage boom priced in
+
+back below the start
+
+160
+140
+120
+100
+80
+
+69
+60
+58
+57
+55
+
+0
+
+LIT, % below its 2026 high
+
+−20
+
+LIT −41%
+from 11 May
+
+−40
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of ALB, SQM (ADR), PLS.AX and 300750.SZ, sampled on US trading days, 31 December 2025 to 14
+December 2026, in local currency; the last available close is carried forward on local holidays. Lower panel: LIT, % below its running
+2026 high.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+LITHIUM IN 2026
+
+1 OF 6
+
+carbonate
+−52% from
+26 Jan
+
+ALB −44.7%
+in 2026
+
+peaks:
+ALB, SQM 16
+Apr;
+CATL 6 May;
+PLS 1 Jun
+
+1.0 The Price: Up in January, Down Since
+¥180,000
+26 Jan
+
+Carbonate in China
+
+Lithium entered 2026 after a three-year glut that had taken Chinese carbonate below 100,000 yuan a
+tonne and Albemarle’s average price to about $10 a kilogram in 2025. Three things lifted it in January.
+Beijing cut export tax rebates on batteries from April, so cell makers bought lithium early; Jiangxi
+moved to cancel 27 mining permits after CATL’s Jianxiawo mine had stopped in August 2025; and
+Zimbabwe suspended exports of lithium concentrate. Carbonate futures nearly doubled from their level
+of mid-December 2025, to about 180,000 yuan on 26 January, then fell to 145,000 by 5 February with
+the rest of the metals (Andra Markets 2026-215). The second quarter was the best of the year for
+producers, but by 21 September the most active Guangzhou contract was 132,500 yuan, and in
+November prices broke below 90,000 for the first time in more than a year. The price is now about
+10% below a year ago, according to Trading Economics, so 2026’s whole recovery has been given
+back. Converted at 6.68 yuan to the dollar, 86,900 yuan is about $13 a kilogram including China’s 13%
+value-added tax, in line with the CME hydroxide futures that trade near $12.60-12.80 for delivery in
+December and March.
+
+¥132,500
+21 Sep (Platts)
+
+Exhibit A. The lithium price in 2026: dated markers
+
+Date
+
+Market
+
+Level Source
+
+26 Jan
+
+China carbonate futures, high
+
+5 Feb
+
+China carbonate futures
+
+Q2
+
+SQM realised price
+
+about $21.80/kg Reuters, SMM
+
+Q3
+
+Albemarle realised price
+
+$20.02/kg LCE Albemarle, 4 Nov
+
+21 Sep
+
+Guangzhou most active contract
+
+¥132,500/t S&P Global
+
+17 Nov
+
+CME hydroxide, Dec-26, last trade
+
+$12.62/kg CME via Yahoo
+
+17-20 Nov
+
+China carbonate
+
+below ¥90,000-¥91,000/t Trading Economics
+
+15 Dec
+
+China carbonate
+
+¥86,900/t Trading Economics
+
+about ¥180,000/t Trading Economics
+¥145,000/t Trading Economics
+
+Sources: as listed. Chinese prices are secondary reports and were not checked against exchange data; the SQM figure is from press
+coverage of its 17 November results. CME lithium hydroxide CIF China, Japan and Korea (Fastmarkets) futures trade rarely.
+
+2.0 Supply: Chinese Cuts and the CATL Mine
+Jianxiawo:
+62.5kt → 32kt
+(Benchmark)
+
+Australia 28%
+China 23%
+Zimbabwe 8%
+
+The supply story of 2026 is a cut that lasted and several restarts that overwhelmed it. CATL’s
+Jianxiawo lepidolite mine in Yichun, China’s largest, stopped on 10 August 2025 when its mining
+licence expired. It won a safety production permit on 29 June 2026 and briefly restarted, but local
+regulators withdrew the acceptance of its environmental assessment in August, and from early
+September it was back on care and maintenance, with the assessment restarted later that month.
+Benchmark halved its 2026 estimate for the mine to 32,000 tonnes of carbonate equivalent from
+62,500. Elsewhere, supply returned with the price: PLS Group restarted its Ngungaju plant and
+produced a record 267,600 tonnes of concentrate in the September quarter, Mineral Resources restarted
+Bald Hill and Core Lithium Finniss, and Rio Tinto committed $1.4 billion to its Argentine projects.
+The decisive blow was statistical: a change of method at SMM in November added 175,000 tonnes to
+estimated Chinese stocks, double the earlier figure, and removed the case for scarcity.
+The map of supply explains why Chinese cuts alone could not hold the price. Cochilco puts Australia’s
+share of 2026 supply at 28%, Argentina and Chile together at 26%, China at 23% and Zimbabwe at
+8%. A Chinese closure removes at most a few per cent of world supply, and every rise in the price
+brings Australian spodumene and South American brine back within weeks, as PLS and Mineral
+Resources showed. Zimbabwe matters more than its share suggests, because its concentrate feeds
+Chinese converters directly and its government wants refining at home.
+
+3.0 Demand: Storage Took Over From Cars
+780 GWh, SNE
+
+What closed, what came back
+
+EVs slowed, batteries did not
+
+The demand that lifted lithium in 2026 came from grids and data centres rather than cars. SNE
+Research counts 779.9 gigawatt-hours of lithium-ion storage batteries shipped in the first nine months,
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+LITHIUM IN 2026
+
+2 OF 6
+
++175kt
+of stocks
+found
+
+up 73%, with a record 286.8 in the third quarter, and InfoLink puts storage cell shipments up 82%.
+Albemarle says global lithium demand rose 48% in the first eight months. Electric cars did much less.
+Benchmark’s Rho Motion counts 19.9 million sales to November, up only 5%, as Europe grew 32%
+and China fell 12% and North America 18% after subsidies were cut. November itself was better, with
+2.26 million sales, up 11%, but the EU’s cap of 350,000 Chinese hybrids a year from 2027 weighs on
+Chinese battery orders. Chile’s Cochilco expects demand of 2.08 million tonnes of carbonate
+equivalent in 2026, up 25%, of which storage is 32%, rising to 2.25 million in 2027, a slower 8%.
+
+China EVs
+−12% YTD
+
+Exhibit 2. Lithium demand indicators in 2026, change on a year earlier (%)
++82%
+
+Storage cells, Jan-Sep (InfoLink)
+
++48%
+
+Lithium demand, Jan-Aug (Albemarle)
++32%
+
+EV sales, Europe, Jan-Nov
++5%
+
+EV sales, world, Jan-Nov
+−12%
+
+EV sales, China, Jan-Nov
+EV sales, North America, Jan-Nov
+
+grids, not
+cars
+
++73%
+
+Storage batteries, Jan-Sep (SNE)
+
+−18%
+
+−20%
+
+0%
+
++20%
+
++40%
+
++60%
+
++80%
+
+Sources: Albemarle Q3 2026 release (lithium demand, January-August); SNE Research and InfoLink Consulting as reported by the trade
+press (storage shipments, January-September); Benchmark Mineral Intelligence (Rho Motion) EV sales, January-November, as reported
+on 9-10 December.
+
+4.0 Albemarle and SQM
+ALB capex
+$300-350m,
+from ~$500m
+
+A good year in the accounts, not the shares
+
+Both large Western producers had their best year since 2023 in the accounts. Albemarle’s Energy
+Storage segment earned adjusted EBITDA of $552 million in the first quarter, $724 million in the
+second and $560 million in the third, against $124 million a year earlier; its realised price rose to
+$20.02 a kilogram in the third quarter, up 94.7%, although volumes fell 18.8% to 56,000 tonnes. Yearto-date free cash flow is $1.2 billion, net debt is about 0.3 times EBITDA and capital spending has
+been cut to $300-350 million. The company warns that fourth-quarter sales and EBITDA will fall on
+lower prices and costlier spodumene bought earlier. SQM reported third-quarter net income of $544
+million, up 205%, on lithium revenue of $1.52 billion and volumes up 8%, but its realised price fell
+about 10% from the second quarter and it expects the fourth quarter to be lower again. The shares have
+traded the price, not the profits: Albemarle is 63.7% below its 16 April high and SQM 50.2%.
+
+SQM Q4:
+prices lower
+
+Exhibit 3. Albemarle Energy Storage: net sales and adjusted EBITDA by quarter, Q3 2025 to Q3 2026 ($ million)
+Net sales
+
+Adjusted EBITDA
+
+1,400
+
+1,119
+
+1,000
+800
+
+Q2 peak:
+$724m EBITDA
+
+1,277
+
+1,200
+891
+759
+
+709
+
+724
+560
+
+551
+
+600
+400
+200
+0
+
+124
+
+Q3 2025
+
+167
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: Albemarle quarterly earnings releases (11 February, 6 May, 5 August and 4 November 2026). Adjusted EBITDA is a non-GAAP
+measure. Albemarle expects fourth-quarter sales and EBITDA to fall on lower market prices.
+
+CATL −43.4%,
+Ganfeng −46.3%
+
+The Chinese names fell as far as the Western ones. CATL, which owns Jianxiawo but buys most of its
+lithium, is down 43.4% in Shenzhen and 40.9% in Hong Kong, so the mine closure helped its rivals’
+selling prices more than its own margins. Ganfeng and Tianqi, the two big integrated Chinese
+producers, are down 46.3% and 41.1% and more than 60% from their May highs. The weakest stocks
+are the developers that needed a high price to finance new projects: Lithium Americas is down 74.5%,
+Sigma Lithium 71.4% and Liontown 66.3%. The diversified miners held up best: Rio Tinto, now the
+owner of Arcadium, is down 5.5%. The electric-car makers fell with their home markets rather than
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+LITHIUM IN 2026
+
+3 OF 6
+
+with lithium: BYD is down 37.5% in Hong Kong as China’s sales shrank, and Tesla 19.4%, so cheaper
+batteries have not yet helped the buyers of lithium more than weaker demand has hurt them.
+Exhibit B. Albemarle and SQM in 2026
+
+Albemarle
+
+SQM
+
+$296.8m (Q3 2025: −$160.7m)
+
+$544.2m, +205%
+
+$1,118.8m (Energy Storage)
+
+$1.52bn, +151%
+
+Q3 volume
+
+56kt LCE, −18.8%
+
+78.9kt, +8%
+
+Q3 realised price
+
+$20.02/kg, +94.7%
+
+about $19.60/kg, −10% q/q
+
+sales and EBITDA down q/q
+
+realised price lower
+
+2026 capex $300-350m
+
+Chile ~300kt capacity in 2027
+
+−44.7% ($78.18)
+
+−31.0% ($47.46)
+
+Q3 2026 net income
+Q3 lithium sales
+
+Q4 guidance
+Capacity or capex
+Shares, 2026 to 14 Dec
+
+Sources: Albemarle Q3 2026 release (4 November); SQM Q3 2026 results (17 November) as reported by Reuters via Kitco and by SMM,
+not checked against SQM’s filing; Yahoo Finance closes.
+
+Exhibit 4. Price return of lithium, battery and EV stocks in 2026, to 14 December (%)
+Rio Tinto (US ADR)
+Global X Lithium (LIT)
+Tesla
+Mineral Resources (ASX)
+SQM (ADR)
+BYD (Hong Kong)
+Tianqi Lithium (Shenzhen)
+PLS Group (ASX)
+CATL (Shenzhen)
+IGO (ASX)
+Albemarle
+Ganfeng Lithium (Shenzhen)
+Liontown (ASX)
+Sigma Lithium
+Lithium Americas
+
+−5.5%
+−16.7%
+−19.4%
+−25.7%
+−31.0%
+−37.5%
+−41.1%
+−41.7%
+−43.4%
+−43.8%
+−44.7%
+−46.3%
+
+developers
+worst
+
+−66.3%
+−71.4%
+−74.5%
+
+−80.0%
+
+−70.0%
+
+−60.0%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
+Sources: Yahoo Finance daily closes in local currency; Asian shares to their 14 December close. Price returns, dividends excluded.
+
+Exhibit E. Lithium equities: closes, 2026 return and distance from the 2026 high
+
+Company (listing)
+
+31 Dec 2025
+
+14 Dec 2026
+
+2026
+
+2026 high (date)
+
+From high
+
+Albemarle (NYSE, $)
+
+141.44
+
+78.18
+
+−44.7%
+
+215.62 (16 Apr)
+
+−63.7%
+
+SQM (NYSE ADR, $)
+
+68.80
+
+47.46
+
+−31.0%
+
+95.31 (16 Apr)
+
+−50.2%
+
+PLS Group (ASX, A$)
+
+4.22
+
+2.46
+
+−41.7%
+
+6.74 (1 Jun)
+
+−63.5%
+
+Mineral Resources (ASX, A$)
+
+54.38
+
+40.42
+
+−25.7%
+
+74.33 (1 Jun)
+
+−45.6%
+
+CATL (Shenzhen, ¥)
+
+367.26
+
+207.84
+
+−43.4%
+
+460.00 (6 May)
+
+−54.8%
+
+Ganfeng Lithium (Shenzhen, ¥)
+
+62.89
+
+33.80
+
+−46.3%
+
+91.45 (6 May)
+
+−63.0%
+
+Tianqi Lithium (Shenzhen, ¥)
+
+55.38
+
+32.64
+
+−41.1%
+
+81.71 (6 May)
+
+−60.1%
+
+Global X Lithium ETF (LIT, $)
+
+64.86
+
+54.04
+
+−16.7%
+
+91.62 (11 May)
+
+−41.0%
+
+Sources: Yahoo Finance daily closes; highs are 2026 closing highs. Asian shares are shown to their 14 December close.
+
+5.0 The 2027 Balance
+2027 supply
++14%,
+demand +8%
+
+A small surplus, with a Zimbabwe caveat
+
+The forecasts published since October agree on direction and disagree on size. Cochilco, Chile’s
+copper and lithium agency, expects supply to rise 14% in 2027 to 2.29 million tonnes against demand
+of 2.25 million, turning a 79,000-tonne deficit in 2026 into a 42,000-tonne surplus. S&P Global’s
+CERA sees a larger surplus of 163,000 tonnes, Citi about 47,000, and Mysteel still a small deficit until
+2028. These are small numbers against a market of more than two million tonnes, which is why we do
+not expect a return to the 2023-25 glut. The swing factor is Zimbabwe: S&P Global estimates that a
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+LITHIUM IN 2026
+
+4 OF 6
+
+strict ban on concentrate exports in 2027 could remove about 185,000 tonnes and turn the surplus into
+a deficit, and a lasting closure of Jianxiawo would tighten China further. Cochilco’s own price forecast
+is about $18,500 a tonne for 2027, well above today’s Chinese price.
+
+Zimbabwe:
+~185kt at risk
+
+Exhibit 5. Cochilco’s lithium supply and demand, 2025 to 2027 (million tonnes of lithium carbonate equivalent)
+Demand
+
+Supply
+
+2.50
+2.00
+
+1.66
+
+deficit 2026,
+surplus 2027
+
+2.29
+
+2.25
+
+2.08
+
+2.00
+
+1.69
+
+1.50
+1.00
+0.50
+0.00
+
+2025 (implied)
+
+2026
+
+2027
+
+Sources: Cochilco forecasts of 18 November 2026 as reported by IIR News Intelligence; 2025 values are Andra Markets arithmetic from
+Cochilco’s stated growth rates (demand +25%, supply +18% in 2026).
+
+Exhibit C. Forecasts of the 2027 lithium balance (tonnes of lithium carbonate equivalent)
+
+Forecaster (date)
+
+2026
+
+Cochilco (18 Nov)
+
+−79,000
+
+S&P Global CERA (Oct)
+
+n.a.
+
+2027 Note
++42,000 supply 2.29mt, demand 2.25mt
++163,000 Zimbabwe ban could flip to deficit
+
+Citi
+
+−59,000
+
++47,000 as reported by the press
+
+Mysteel
+
+−102,000
+
+−84,000 surplus of 181,000 in 2028
+
+Sources: Cochilco via IIR News Intelligence; S&P Global, Citi and Mysteel as reported by S&P Global and the trade press. All are
+secondary and were not checked against the forecasters’ reports. A minus sign is a deficit.
+
+ALB EBITDA:
+$0.9-1.0bn at
+$10
+$2.4-2.6bn at
+$20
+
+Albemarle’s own scenarios show what the price means for producers. At about $20 a kilogram, the
+first-quarter average, it expects 2026 adjusted EBITDA of $2.4-2.6 billion; at about $10, the 2025
+average, only $0.9-1.0 billion, with Energy Storage contributing $0.7-0.8 billion. Today’s Chinese
+price of about $13 including tax sits much nearer the low case than the high one, which is why the
+shares trade on the spot price and not on this year’s profits. Only about a third of Albemarle’s volumes
+are under long-term contracts, so 2027 earnings will follow the market with a lag of a quarter or two.
+
+6.0 Our Reading
+below
+Cochilco’s
+$18,500
+
+A floor, not a recovery
+
+Lithium’s 2026 recovery was real in the accounts and short in the price. At about 87,000 yuan, Chinese
+carbonate is back where it started, yet the industry is in better shape than a year ago: storage demand is
+growing by more than 70%, producers have cut capital spending and the forecast 2027 surplus is small.
+We think the price is nearer a floor than a top, because higher-cost restarted mines are unlikely to run
+for long at $12 a kilogram. We prefer Albemarle, with its Chilean brine, low debt and cost cuts, to the
+developers, and we would wait for the Jianxiawo decision and Zimbabwe’s 2027 rules before buying
+Chinese producers. The risks are more Australian and African restarts, a weaker EV market in China
+and a further revision to Chinese stocks. Lithium no longer looks like a glut, but it does not yet look
+like a shortage either.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+LITHIUM IN 2026
+
+5 OF 6
+
+risk: more
+restarts
+
+Exhibit D. What to watch into 2027
+
+When
+
+Event
+
+Why it matters
+
+Pending
+
+Jianxiawo environmental approval
+
+32-62kt LCE a year of Chinese supply
+
+1 Jan 2027
+
+EU cap on Chinese hybrids (350,000 a year)
+
+Chinese battery orders
+
+2027
+
+Zimbabwe’s concentrate export rules
+
+up to ~185kt of supply
+
+Feb 2027
+
+Albemarle Q4 results and 2027 outlook
+
+price scenarios and capex
+
+Monthly
+
+Storage battery shipments (SNE, InfoLink)
+
+the demand that carried 2026
+
+Sources: Trading Economics (EU cap); S&P Global (Zimbabwe); Benchmark and S&P Global (Jianxiawo); Albemarle. Albemarle’s Q4
+date has not been announced; it reported Q4 2025 on 11 February 2026.
+
+reading: the recovery is spent but the glut is not back. prefer albemarle
+to the developers; wait for jianxiawo and zimbabwe before buying china
+Methodology and Source Notes
+Method. Chinese lithium carbonate prices are from Trading Economics (spot battery-grade carbonate and futures commentary) and
+S&P Global Platts as reported; we could not check them against Guangzhou Futures Exchange data, and they are secondary. CME
+lithium hydroxide futures are last trades in a thin market, via Yahoo Finance. Albemarle figures are from its quarterly releases; SQM’s
+Q3 2026 figures, PLS Group’s production, the Jianxiawo timeline, storage-battery shipments, EV sales and all 2027 balance forecasts
+are from press and trade reports and are not verified against primary filings. Dollar conversions of yuan prices use 6.68 yuan per dollar
+and are Andra Markets arithmetic. Share returns are price returns from Yahoo Finance closes of 31 December 2025 to 14 December
+2026 in local currency. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. Albemarle; SQM (via Reuters/Kitco and SMM); Cochilco (via IIR); Trading Economics; S&P Global; Benchmark
+Mineral Intelligence and Rho Motion; SNE Research; InfoLink Consulting; CME Group and Yahoo Finance; Andra Markets 2026215.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+LITHIUM IN 2026
+
+6 OF 6

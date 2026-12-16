@@ -1,0 +1,861 @@
+Andra Markets · Global Markets Research
+US Equities · AI Infrastructure · Credit
+
+Thematic Research
+Report No. 2026-239 · Tuesday, 15 December 2026
+
+Analysis · the Q3 10-Q, the 7 December offering and the 14 December term loan
+
+CoreWeave in 2026: A $132
+Billion Backlog and a Share
+Below Its IPO Price
+CoreWeave has more contracted revenue than ever and a share price lower than the day it
+listed. This report reads the backlog and who stands behind it, the $47.5 billion of debt and
+the year’s financing, the December equity sale with warrants, and why the same company
+borrows at 7.4% secured and 18% unsecured.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. CoreWeave’s contracted revenue reached $132.3 billion at the end of
+debt $47.5bn
+×2.2 in 2026
+
+September, 2.6 times a year earlier, and third-quarter revenue rose 168% to $3.66 billion. The cost of
+that growth rose faster: debt principal more than doubled this year to $47.5 billion, net interest reached
+$846 million in the quarter and two customers supplied 54% of revenue. In December it sold $3.0
+billion of shares and pre-funded warrants at $60 with a warrant at $95 attached, and borrowed $4.3
+billion secured on one customer’s contract at an implied 7.4%. The shares closed on 14 December at
+$39.55, below the $40 IPO price and 44.8% lower this year, while its 9.75% bonds trade near 74 cents.
+The market prices the contracts as safe and the company as risky. We prefer the secured debt to the
+bonds and the equity until 2027’s $11.0 billion of maturities is funded.
+CoreWeave, 2026 to date
+
+Remaining performance
+
+Debt principal, 30 Sep
+
+Top two customers, Q3
+
+−44.8%
+
+obligations
+
+$47.5bn
+
+54%
+
+$21.6bn at end-2025;
+$11.0bn due 2027
+
+of revenue: 30% and 24%
+
+$39.55 on 14 Dec; IPO
+price $40
+
+$132.3bn
+30 Sep; $50.0bn a year
+earlier
+
+Exhibit 1. CoreWeave against Nvidia and the Nasdaq 100 in 2026 (31 December 2025 = 100), with the gap to the
+Nasdaq 100 in points
+COREWEAVE (R1) 55
+
+NVIDIA (R1) 66
+
+NASDAQ 100 (R1) 103
+
+11 Nov: +24.7%
+
+175
+150
+125
+103
+100
+
+75
+
+gap now
+−47.5 pts
+
+66
+55
+
+50
+
+CoreWeave minus Nasdaq 100 (pts)
+50
+0
+−50
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, CRWV, NVDA and the Nasdaq 100, 31 December 2025 to 14 December 2026. Lower panel:
+CoreWeave minus the Nasdaq 100, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COREWEAVE IN 2026
+
+1 OF 6
+
+CRWV −44.8%
+in 2026
+
+secured 7.4%
+unsecured ≈ 18%
+
+6 May high
+$137.98
+
+1.0 Revenue Up 168%, Losses Up Too
+revenue
+$3.66bn, +168%
+
+Third quarter 2026, to 30 September
+
+CoreWeave’s third quarter, reported on 10 November, was the one its bulls had waited for. Revenue
+rose 168% to $3,661 million, more than $1 billion above the second quarter, adjusted EBITDA reached
+$2.26 billion, a 62% margin, and adjusted operating income $379 million, a 10% margin that
+management had promised only for the fourth quarter (Andra Markets 2026-113). It raised its 2026
+revenue guide to $13.0 to $13.3 billion and expects to leave the year at an annualised run rate of $20 to
+$21 billion. Below the operating line the picture reverses. Depreciation tripled to $1.89 billion, net
+interest expense rose to $846 million from $310 million, four times the GAAP operating income of
+$207 million, and the net loss widened to $709 million. Each quarter of growth adds more interest than
+it adds operating profit, and the guide for fourth-quarter interest is $1.05 to $1.15 billion.
+
+interest $846m
+> op. income
+
+Exhibit 2. CoreWeave revenue and net interest expense by quarter ($bn), with the fourth-quarter 2026 guide
+Revenue
+
+Net interest expense
+
+interest ×2.7
+in a year
+
+4.84
+
+5.00
+4.00
+
+3.66
+
+3.00
+
+2.58
+2.08
+
+2.00
+1.00
+0.00
+
+1.57
+
+1.37
+
+1.21
+
+0.98
+0.26
+
+0.27
+
+0.31
+
+0.39
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+0.54
+
+0.64
+
+Q1 26
+
+Q2 26
+
+0.85
+
+Q3 26
+
+1.10
+
+Q4 26 guide
+
+Sources: CoreWeave Forms 10-Q and 10-K via SEC EDGAR (XBRL); Q4 2025 derived as the year less nine months; Q4 2026 guide is the
+midpoint of the full-year revenue guide less nine months ($4.69-4.99bn) and of the $1.05-1.15bn interest guide. Andra Markets arithmetic.
+
+Exhibit A. The third quarter against a year earlier ($ million)
+
+Item
+
+Q3 2026
+
+Q3 2025
+
+Change
+
+3,661
+
+1,365
+
++168%
+
+2,256 (62%)
+
+838 (61%)
+
++169%
+
+1,889
+
+630
+
++200%
+
+Operating income
+
+207
+
+52
+
++298%
+
+Interest expense, net
+
+846
+
+310
+
++173%
+
+Net loss
+
+−709
+
+−110
+
+6.4 times
+
+Cash from operations
+
+1,975
+
+1,689
+
++17%
+
+Purchases of property and equipment
+
+9,441
+
+3,279
+
++188%
+
+Revenue
+Adjusted EBITDA (margin)
+Depreciation and amortisation
+
+Source: CoreWeave Q3 2026 results release (8-K exhibit 99.1, 10 November 2026) and Form 10-Q for the quarter ended 30 September
+2026. Andra Markets arithmetic.
+
+2.0 The Backlog and Who Is in It
+RPO $132.3bn
+×2.6 in a year
+
+$132 billion, two customers at the top
+
+The order book is the reason CoreWeave can borrow at all. Remaining performance obligations,
+contracted revenue not yet recognised, reached $132.3 billion at the end of September, from $50.0
+billion a year earlier and $60.7 billion at the end of 2025, and the wider backlog $132.5 billion. The
+10-Q says 36% of it, about $48 billion, should turn into revenue by September 2028, 38% in the two
+years after and the rest by the end of 2033. Meta added an order of up to about $21.0 billion in March
+and Jane Street about $6.0 billion in April, on top of OpenAI’s order of up to about $6.5 billion signed
+in September 2025. The backlog is larger than the debt, but it is owed by very few names, and some of
+it is softer than it looks: $1.9 billion of deferred revenue was moved to customer liabilities in the
+quarter because contracts ‘became cancellable’.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COREWEAVE IN 2026
+
+2 OF 6
+
+36% within
+24 months
+
+Exhibit 3. Remaining performance obligations and debt principal at each quarter-end ($bn), March 2025 to September
+2026
+Remaining performance obligations
+
+132.3
+103.7
+
+98.8
+
+100.0
+60.7
+
+50.0
+
+50.0
+
+47.5
+
+30.1
+14.7
+
+0.0
+
+backlog / debt
+2.8x
+
+Debt principal
+
+150.0
+
+Mar 25
+
+14.2
+
+11.2
+
+8.8
+
+Jun 25
+
+Sep 25
+
+21.6
+
+25.1
+
+Dec 25
+
+Mar 26
+
+35.6
+
+Jun 26
+
+Sep 26
+
+Sources: CoreWeave Forms 10-Q and 10-K via SEC EDGAR (XBRL: remaining performance obligations; debt principal before
+unamortised discounts). Andra Markets arithmetic.
+
+top two:
+30% + 24%
+
+Concentration has fallen, but not far. In the third quarter two customers, which the 10-Q calls only A
+and B, brought in 30% and 24% of revenue; a year earlier one customer brought in 67%. Over nine
+months the pair account for 59%. The same two are owed 51% of receivables, and two others another
+26%. The filing names Microsoft and OpenAI as significant customers and Meta as one it expects to
+become significant. These are creditworthy counterparties, but OpenAI depends on raising money, and
+its stalled growth, reported on 4 December, cost CoreWeave 12.2% that day (Andra Markets 2026212). CoreWeave’s credit is, in large part, its customers’ credit.
+
+a year ago:
+one at 67%
+
+Exhibit B. Customer concentration, as disclosed
+
+Measure
+
+Q3 2026
+
+9M 2026
+
+Q3 2025
+
+Customer A, share of revenue
+
+24%
+
+33%
+
+67%
+
+Customer B, share of revenue
+
+30%
+
+26%
+
+< 10%
+
+Customers A and B, share of receivables
+
+51%
+
+Customers C and D, share of receivables
+
+26%
+
+Source: CoreWeave Form 10-Q for the quarter ended 30 September 2026 (Note 2, revenue; risk factors). Customer letters may refer to
+different customers in different periods; receivables at 30 September 2026.
+
+3.0 Debt: $47.5 Billion in Every Form
+debt $21.6bn
+→ $47.5bn
+
+Secured, unsecured, convertible
+
+CoreWeave more than doubled its debt in nine months, to $47.5 billion of principal at the end of
+September from $21.6 billion, and it has borrowed in every form the market offers. Delayed-draw term
+loans, secured on GPUs and the contracts that pay for them, make up $17.6 billion; high-yield bonds
+$10.0 billion, with coupons of up to 9.75%; convertible notes $10.8 billion, at 1.75% to 2.875%;
+equipment financing from the chip and server makers $7.7 billion. Only $5.4 billion is non-recourse to
+the parent. The effective rates run from 2% on the convertibles to 15% on the oldest term loan, and the
+company puts its weighted average cost at 7.9%. The schedule is the pressure point: $2.4 billion falls
+due in what is left of 2026 and $11.0 billion in 2027, against $4.1 billion of unrestricted cash at the end
+of September.
+Exhibit C. CoreWeave’s debt at 30 September 2026 ($ million of principal)
+
+Instrument
+
+Principal
+
+Effective rate Maturities
+
+Delayed-draw term loans, recourse (1.0 to 5.5)
+
+13,056
+
+9% to 15% 2028 to 2031
+
+DDTL 4.0, non-recourse, investment grade
+
+4,583
+
+7% 2032
+
+Senior notes, USD and EUR
+
+10,022
+
+9% to 10% 2030 to 2032
+
+Convertible senior notes
+
+10,788
+
+2% to 3% 2031 to 2033
+
+OEM and software financing
+
+7,661
+
+9% to 10% 2026 to 2030
+
+Revolver and Magnetar loan
+
+1,395
+
+7% to 12% 2029
+
+Total
+
+47,505
+
+7.9% average $11.0bn due in 2027
+
+Source: CoreWeave Form 10-Q for the quarter ended 30 September 2026 (Note 10, debt; future principal payments); weighted average
+cost of debt from the 8-K of 14 December 2026. Andra Markets arithmetic for the groupings.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COREWEAVE IN 2026
+
+3 OF 6
+
+2027: $11.0bn
+due
+
+Exhibit 4. Scheduled principal repayments by year, as of 30 September 2026 ($bn)
+
+2027 is the
+wall
+
+19.6
+
+20.0
+
+15.0
+11.0
+
+10.0
+5.5
+
+4.7
+
+4.2
+
+2029
+
+2030
+
+5.0
+2.4
+
+0.0
+
+Rest of 2026
+
+2027
+
+2028
+
+Thereafter
+
+Source: CoreWeave Form 10-Q for the quarter ended 30 September 2026 (Note 10, future principal payments). Excludes leases and
+facilities signed after 30 September.
+
+4.0 Financing in 2026
+equity $3.0bn
+at $60 + warrant
+
+Ten deals and a warrant
+
+The company has raised money almost every month this year. In the last week it did two things that
+describe its position. On 7 December it sold $3.0 billion of equity: 7 million shares and 43 million prefunded warrants at $60.00, each with a five-year warrant to buy another share at $95.00. The company
+called the price a 25% premium to the close of 4 December, but buyers paid $60 for a share plus a
+warrant, and the shares have since fallen 17.5% to $39.55; net proceeds were $2.96 billion. On 14
+December it closed a $4.3 billion delayed-draw term loan backed by one investment-grade customer’s
+contract, rated A− by Fitch and Baa1 by Moody’s, at SOFR plus 3.00%, an implied yield of 7.4%.
+Secured on a good contract, CoreWeave borrows like an A-rated company; unsecured, its bonds trade
+like a distressed one.
+
+DDTL 4.5
+SOFR + 300
+
+Exhibit D. CoreWeave’s main financings in 2026
+
+Date
+
+Instrument
+
+Amount Price
+
+Jan
+
+Private placement to Nvidia
+
+$2.0bn $87.20 a share
+
+Mar
+
+DDTL 4.0, investment grade, non-recourse
+
+$8.5bn SOFR + 2.25%
+
+Apr
+
+Convertible notes 2032 / private placement
+
+$4.0bn / $1.0bn 1.75% / $109.00 a share
+
+Apr
+
+Senior notes 2031
+
+May / Aug
+
+DDTL 5.0 and DDTL 5.5
+
+$3.1bn / $2.6bn SOFR + 4.50% / 5.50%
+
+Jun
+
+Senior notes 2032, USD and EUR
+
+$1.25bn / €2.0bn 9.625% / 8.50%
+
+Sep
+
+Convertible notes 2033
+
+$4.2bn 2.875%
+
+7 Dec
+
+Shares and pre-funded warrants, with warrants
+
+$3.0bn $60.00; warrants at $95.00
+
+14 Dec
+
+DDTL 4.5, investment grade, non-recourse
+
+$4.3bn SOFR + 3.00%; 7.4% yield
+
+$2.75bn 9.75%
+
+Sources: CoreWeave Form 10-Q for the quarter ended 30 September 2026 (Notes 10 and 12); 8-Ks of 9 and 14 December 2026. Amounts
+are facility sizes or principal; DDTL facilities are drawn over time.
+
+5.0 The Share Price and the Credit View
+$39.55
+IPO was $40
+
+Below the IPO price
+
+CoreWeave closed on 14 December at $39.55, below the $40 at which it listed in March 2025, 78.5%
+below its June 2025 record of $183.58 and 44.8% lower this year. Its 2026 high was $137.98 on 6 May.
+The third-quarter results lifted it 24.7% on 11 November; seven sessions later it had fallen 35.0% to
+$39.51, and it lost 12.2% on 4 December, 6.4% on 10 December and 7.2% on 11 December as the AI
+trade broke (Andra Markets 2026-155 and 2026-213). The bond market reached its verdict earlier. The
+9.75% notes due 2031 fell to 74.23 cents on 25 November, a yield of 17.91%, and five-year default
+swaps traded at about 1,300 basis points, a price that implies roughly a two-in-three chance of default
+within five years (Andra Markets 2026-145 and 2026-159). The equity is valued at about $24 billion;
+the debt is twice that.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COREWEAVE IN 2026
+
+4 OF 6
+
+CDS ≈ 1,300 bp
+
+Exhibit 5. CoreWeave share price since the IPO ($), with the IPO price and the December offering price
+COREWEAVE, $ (R1) 40
+
+20 Jun 2025: $183.58
+
+unit at $60
+warrant $95
+
+180
+160
+140
+120
+100
+80
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+7 Dec offering: $60
+
+60
+
+IPO: $40
+
+40
+40
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 28MAR2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 28 March 2025 to 14 December 2026; IPO price from the company; offering terms from the 8-K of 9
+December 2026 (the $60.00 bought one share and one $95.00 warrant).
+
+Exhibit E. CoreWeave equity and credit at 14 December 2026
+
+Measure
+
+Value
+
+Note
+
+Close, 14 Dec
+
+$39.55
+
+−44.8% in 2026; IPO $40.00
+
+Market value
+
+≈ $24.0bn
+
+≈ 606m shares incl. pre-funded warrants
+
+Enterprise value
+
+≈ $64bn
+
+debt $47.5bn, less cash and offering
+
+EV / exit-2026 run rate
+
+≈ 3.1x
+
+guide $20-21bn annualised
+
+Debt / annualised adj. EBITDA
+
+≈ 5.3x
+
+Q3 adj. EBITDA $2.26bn × 4
+
+Adj. EBITDA / net interest, Q3
+
+2.7x
+
+$2,256m / $846m
+
+9.75% notes 2031, 25 Nov
+
+74.23c, 17.91%
+
+Tradeweb via Reuters
+
+DDTL 4.5, 14 Dec
+
+7.4% implied
+
+A− / Baa1, non-recourse
+
+Sources: Yahoo Finance; CoreWeave Form 10-Q (shares at 30 October 2026, debt, cash) and 8-Ks of 9 and 14 December 2026; Andra
+Markets 2026-145 and 2026-159 for bond and swap levels. Andra Markets arithmetic.
+
+Nebius −37.0%
+since 10 Nov
+
+CoreWeave is not alone. Nebius, the nearest listed rival, is flat for the year but has lost 37.0% since
+CoreWeave’s results on 10 November, against 18.8% for CoreWeave; Oracle, the other heavily
+indebted landlord of AI computing, is down 49.4% in 2026 (Andra Markets 2026-214), and Nvidia,
+whose chips fill all three, 33.7%. The high-yield bond ETF has lost 5.6% in price, so the strain sits in
+the AI borrowers rather than in credit as a whole (Andra Markets 2026-223).
+Exhibit 6. Change in 2026 to 14 December, CoreWeave, AI infrastructure peers and indices (%)
+Oracle
+CoreWeave
+
+the borrowers,
+not the market
+
+−49.4%
+−44.8%
+−33.7%
+
+Nvidia
+
+−5.6%
+
+High-yield bonds (HYG, price)
+
++0.8%
+
+Nebius
+S&P 500
+
++2.0%
+
+Nasdaq 100
+
++2.8%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 14 December 2026; HYG is the price change of the iShares iBoxx high-yield
+corporate bond ETF, excluding coupons. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COREWEAVE IN 2026
+
+5 OF 6
+
+5.5 What to Watch
+prepayments
+≈ $9bn
+
+The next six months decide whether CoreWeave grows into its balance sheet. Management said in
+November that it expects about $9 billion of customer prepayments and deposits in the three months
+after the results; with the $3.0 billion of equity and the new term loan, that gives it room against the
+$2.4 billion due this year and the $11.0 billion due in 2027, though most of the prepayments will go on
+capital spending. The test is the fourth quarter: revenue implied at $4.7 to $5.0 billion, interest above
+$1 billion and active power above 1.85 gigawatts. Investors will also watch whether the unsecured
+bonds recover now that the company has shown it can still raise equity, and the end of the 60-day lockup on the December offering in early February.
+
+6.0 Our Reading
+prefer secured
+DDTLs
+
+The 2027 wall
+
+Own the secured debt, not the rest
+
+CoreWeave is two credits in one company. Its contract-backed term loans are secured on GPUs and the
+contracts that pay for them, and the best of them, DDTL 4.0 and 4.5, are rated investment grade; the
+parent’s unsecured bonds rank behind the $25.9 billion of assets held by the vehicles that secure those
+loans, and are priced for a default. We prefer the secured debt, where the customer’s promise does the
+work, and would not add to the unsecured bonds or the shares until the company shows how it will
+meet 2027’s maturities without another discounted equity deal. The business case is intact: demand is
+contracted, margins are rising and the backlog is nearly three times the debt. The risk is that the
+customers who make up that backlog are few, and that one of them, OpenAI, is itself raising money in
+a market that has turned against AI.
+
+reading: the contracts are investment grade, the company is not. prefer
+the secured term loans; wait on the bonds and the shares until 2027’s
+maturities are funded
+Methodology and Source Notes
+Method. This report is based on CoreWeave’s third-quarter 2026 results release (8-K exhibit 99.1, 10 November 2026), its Form 10-Q
+for the quarter ended 30 September 2026 (revenue, customer concentration, remaining performance obligations, debt, maturities,
+private placements), the 8-K of 9 December 2026 on the equity offering and the 8-K of 14 December 2026 on the DDTL 4.5 facility,
+all via SEC EDGAR, and Forms 10-Q and 10-K (XBRL) for quarterly revenue, interest and debt. The expected $9 billion of customer
+prepayments is management’s statement in the release. Bond prices and yields (Tradeweb via Reuters) and credit default swap levels
+(Reuters, Deutsche Bank) are secondary, taken from Andra Markets 2026-145 and 2026-159, and are not checked against a primary
+feed; the default probability is Reuters’ reading of the swap level. Market value uses the 30 October share count plus the 50 million
+shares and pre-funded warrants sold in December and ignores convertibles and warrants; enterprise value nets September cash and the
+December proceeds against September debt and ignores leases, so both are approximate. Share prices are Yahoo Finance daily closes.
+Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. CoreWeave, Inc. (8-K, 10-Q, 10-K via SEC EDGAR); Yahoo Finance; Andra Markets 2026-113, 2026-145, 2026155, 2026-159, 2026-212, 2026-213 and 2026-223.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COREWEAVE IN 2026
+
+6 OF 6
+
+equity: wait
+for 2027 funding

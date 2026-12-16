@@ -1,0 +1,845 @@
+Andra Markets · Global Markets Research
+US Equities · Media and Streaming
+
+Thematic Research
+Report No. 2026-231 · Tuesday, 15 December 2026
+
+Company Analysis · Q3 letter and 10-Q, World Cup reports of 11 and 12 December
+
+Netflix in 2026: A Better
+Business, a Cheaper Share
+Netflix lost Warner Bros. to Paramount, collected $2.8 billion for its trouble, raised prices,
+widened its margin by six points and bought back a record amount of stock. Its shares are
+down more than a third. This report explains the gap between the business and the share:
+slower growth, an advertising plan that lags its targets, worries about viewing and a costly
+bet on live sport.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Netflix has had a good year as a company and a bad one as a stock. Revenue
+2026: −36.6%
+Nasdaq +0.3%
+
+rose 11.8% in the third quarter to $12.9 billion and operating margin reached 34.6%, against 28.2% a
+year earlier; the company expects $51.1 billion of revenue and a 31.5% margin for 2026. Yet the shares
+closed on 14 December at $59.41, 36.6% lower this year and 44.9% below their April high, while the
+Nasdaq is flat. Three things explain most of it: growth is slowing from 17% to 12%, advertising will
+bring in about $2.7 billion rather than the $3 billion planned, and investors worry that viewing is not
+growing. On our estimate the stock trades at about 20 times 2026 earnings excluding the Warner Bros.
+break fee, a modest multiple for a company still growing at double digits. The price now assumes
+Netflix is a mature utility; the results still look like a growth company’s.
+Netflix, 2026
+
+Q3 operating margin
+
+2026 ad revenue
+
+2026 P/E, ex-break fee
+
+−36.6%
+
+34.6%
+
+~$2.7bn
+
+19.6x
+
+$59.41 on 14 Dec; −44.9%
+from 16 Apr high
+
+28.2% a year earlier; 2026
+guide 31.5%
+
+vs ~$3bn planned; over
+$1.5bn in 2025
+
+Andra estimate: EPS ≈
+$3.03
+
+Q3 margin
+34.6%
+
+≈ 20x ex-fee
+earnings
+
+Exhibit 1. Netflix against the Nasdaq Composite in 2026 (31 December 2025 = 100), with the gap in points
+NETFLIX (R1) 63.4
+
+high 16 Apr
+$107.79
+
+NASDAQ COMPOSITE (R1) 100.3
+120.0
+100.3
+100.0
+
+80.0
+
+WBD walk-away: +13.8%
+
+three results, three falls
+
+63.4
+
+60.0
+
+Netflix minus Nasdaq (pts)
+
+0
+
+gap now
+−36.9 pts
+
+−25
+−50
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (split-adjusted after the ten-for-one split of November 2025), 31 December 2025 to 14 December
+2026. Lower panel: Netflix minus Nasdaq, points. Andra Markets arithmetic.
+
+1.0 A Year in Three Acts
+27 Feb
++13.8%
+
+The bid, the fee, the derating
+
+Netflix began 2026 as the agreed buyer of Warner Bros.’ studios and streaming business. When
+Paramount Skydance’s all-cash offer for the whole company was declared superior and Netflix
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NETFLIX IN 2026
+
+1 OF 6
+
+declined to match, investors celebrated: the shares rose 13.8% on 27 February, their best day of the
+year, and peaked at $107.79 on 16 April. Then came the results. Each of the three quarterly reports
+since has been followed by a fall, 9.7% after the first quarter, 7.3% after the second and 5.3% after the
+third, although the third-quarter report met its revenue forecast and beat its margin forecast. The stock
+touched a low of $56.73 on 20 November. Last week Piper Sandler cut its rating to neutral, and on
+Monday, as reports of a World Cup rights deal spread and Jefferies lowered its target, the shares fell
+4.0%. The market has stopped paying for Netflix’s execution and started charging for its ambitions.
+
+after results:
+−9.7%, −7.3%,
+−5.3%
+
+Exhibit 2. Media and technology stocks in 2026: change from 31 December 2025 to 14 December 2026 (%)
+Netflix
+
+the worst of
+the group
+
+−36.6%
+−14.8%
+
+Alphabet
+
+−6.8%
+
+Comcast
+
++0.3%
+
+Nasdaq Composite
+
++2.0%
+
+S&P 500
+
++6.7%
+
+Spotify
+
++16.2%
+
+Disney
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes. Andra Markets arithmetic. Warner Bros. Discovery stopped trading after its sale to Paramount
+Skydance closed on 6 October.
+
+2.0 The Results: Margin Up, Growth Down
+Q3 revenue
+$12.87bn,
++11.8%
+
+On target, every quarter
+
+The third quarter was what Netflix said it would be. Revenue was $12,874 million, 11.8% more than a
+year earlier and 11% at constant currency, driven by more members, higher prices and advertising;
+churn improved in every region and was better than forecast in the United States. Operating income
+rose 37% to $4,459 million and diluted earnings per share 49% to $0.87. The company guides to
+fourth-quarter revenue of $13.4 billion and a 26.0% margin, which includes about 120 basis points of
+costs from headcount reductions, and to $51.1 billion and 31.5% for the year, against $45.2 billion and
+29.5% in 2025. The problem is the trend line. Revenue growth has fallen from 17.6% in the fourth
+quarter of 2025 to 11.8%, and Netflix’s own forecast for the fourth quarter is 11.5%. Margins are doing
+the work that growth used to do, and margins cannot rise six points every year.
+
+Q4 guide: 26.0%
+incl. layoffs
+
+Exhibit 3. Netflix operating margin by quarter, including the company’s fourth-quarter forecast (%)
+
+32.3
+
+30.0
+
+Q4 is always
+the low quarter
+
+34.6
+
+33.4
+
+28.2
+
+26.0
+
+24.5
+
+20.0
+
+10.0
+
+0.0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Q4 2026 (F)
+
+Source: Netflix shareholder letter of 20 October 2026. Q4 2026 is the company’s forecast and includes about 120 bp of restructuring
+costs.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NETFLIX IN 2026
+
+2 OF 6
+
+Exhibit A. Netflix by quarter
+
+$ million
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Q4 2026 F
+
+Revenue
+
+11,510
+
+12,051
+
+12,250
+
+12,560
+
+12,874
+
+13,442
+
+Growth on a year earlier
+
++17.2%
+
++17.6%
+
++16.2%
+
++13.4%
+
++11.8%
+
++11.5%
+
+Operating income
+
+3,248
+
+2,957
+
+3,957
+
+4,193
+
+4,459
+
+3,500
+
+Operating margin
+
+28.2%
+
+24.5%
+
+32.3%
+
+33.4%
+
+34.6%
+
+26.0%
+
+Net income
+
+2,547
+
+2,419
+
+5,283*
+
+3,401
+
+3,664
+
+2,787
+
+Diluted EPS ($)
+
+0.59
+
+0.56
+
+1.23*
+
+0.80
+
+0.87
+
+0.67
+
+Free cash flow
+
+2,660
+
+1,872
+
+5,094
+
+1,525
+
+2,884
+
+Diluted shares (m)
+
+4,340
+
+4,317
+
+4,298
+
+4,261
+
+4,195
+
+Source: Netflix shareholder letter of 20 October 2026 and 10-Q of 21 October 2026. *Includes the $2.8 billion Warner Bros. Discovery
+termination fee, booked in other income. Per-share data reflect the ten-for-one split of November 2025.
+
+2.5 Where the Growth Comes From
+India revenue
+≈ +18% cc
+
+Asia and Latin America lead
+
+The slowdown is broad but not uniform. In the third quarter, at constant exchange rates, revenue in the
+United States and Canada grew 11%, in Europe, the Middle East and Africa 9%, in Latin America 12%
+and in Asia-Pacific 15%. India was the standout: view hours rose 24%, the quarter brought the largest
+paid net additions Netflix has had there, and revenue grew about 18% at constant currency. NonEnglish titles now account for more than a third of all viewing, against under 10% a decade ago.
+Netflix no longer reports members, but its letter of January said it passed 325 million paid
+memberships in the fourth quarter of 2025 and now serves ‘an audience approaching one billion
+people’.
+Exhibit 4. Third-quarter 2026 revenue growth by region, at constant exchange rates (%)
+
++12%
+
+Latin America
+Group
+
++11%
+
+US and Canada
+
++11%
++9%
+
+Europe, Middle East, Africa
+0%
+
+Europe slowest
+at 9%
+
++15%
+
+Asia-Pacific
+
++2%
+
++4%
+
++6%
+
++8%
+
++10%
+
++12%
+
++14%
+
++16%
+
+Source: Netflix shareholder letter of 20 October 2026, regional breakdown (F/X-neutral growth on a year earlier).
+
+3.0 Advertising and Prices
+
+Two levers, pulled unevenly
+
+Exhibit B. Netflix US monthly prices
+
+Plan
+
+Before Jan 2025
+
+Jan 2025
+
+Late Mar 2026
+
+Change since Jan 2025
+
+Standard with ads
+
+$6.99
+
+$7.99
+
+$8.99
+
++12.5%
+
+Standard
+
+$15.49
+
+$17.99
+
+$19.99
+
++11.1%
+
+Premium
+
+$22.99
+
+$24.99
+
+$26.99
+
++8.0%
+
+Sources: Reuters, CNBC and CBS News reports of the March 2026 increase; January 2025 prices as reported at the time. Netflix does not
+publish plan prices in its filings.
+
+ads 2026
+~$2.7bn, not
+$3bn
+
+Advertising is the lever that has disappointed. In January Netflix said ad revenue had grown more than
+2.5 times in 2025, to over $1.5 billion, and would roughly double in 2026. In October it cut that to
+about $2.7 billion, blaming a ‘slightly slower than expected rollout of some ad product capabilities’,
+while subscription revenue beat its plan. Ad revenue in the first nine months was $864 million higher
+than a year earlier. The response is more reach: the ad tier comes to 15 new countries in 2027, starting
+in March with nine in Europe, the Middle East and Africa, plus Colombia, Peru and New Zealand, and
+the Netflix Ads Suite now sells programmatically through new partners such as MercadoLibre and
+Adform. Pricing, the other lever, keeps working. Netflix raised US prices on every plan in late March,
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NETFLIX IN 2026
+
+3 OF 6
+
+US prices
++$1 to +$2
+
+the second rise in about fourteen months, and says member response is ‘consistent with prior
+adjustments’. Price rises are why revenue beats; advertising is why the plan was cut.
+
+4.0 Live Sport and the World Cup
+World Cup
+2030 + 2034
+
+Events, then rights
+
+Live events have become Netflix’s answer to the worry about viewing. This year it streamed the World
+Baseball Classic in Japan, an NFL game from Melbourne and the league’s first Thanksgiving Eve
+game, and its fourth-quarter slate adds the Tyson Fury–Anthony Joshua fight and a Christmas Day
+doubleheader on 25 December; the company calls the quarter its ‘biggest quarterly live slate to date’.
+The next step would be much larger. On 11 and 12 December the Associated Press and others reported
+that Netflix had won the US English- and Spanish-language rights to the 2030 and 2034 men’s World
+Cups, at a price reported between $3.5 billion and $4 billion. Neither Netflix nor FIFA has confirmed
+it. For a company with $12 billion of free cash flow and a content budget of about $20 billion a year,
+the sum is affordable; the question investors are asking is what it says about a model that used to avoid
+paying for rights it cannot own, and Jefferies cited the cost when it cut its target on Monday.
+
+5.0 The Paramount–Warner Bros. Contest
+$2.8bn fee
+in Q1
+
+reported
+$3.5-4bn
+
+Losing well
+
+Netflix agreed on 4 December 2025 to buy Warner Bros. Discovery’s studios and streaming business
+for $27.75 a share, leaving the cable networks behind. Paramount Skydance answered with a hostile,
+all-cash bid for the whole company and kept raising it until Warner’s board declared it superior at $31
+a share in February 2026 (Andra Markets 2026-22). Netflix declined to match, and the agreement was
+terminated. Under its terms Warner paid Netflix a $2.8 billion termination fee, booked in the first
+quarter, which is why first-quarter net income was $5.3 billion. Paramount closed its $110 billion
+purchase on 6 October after every government whose approval was needed had given it. Netflix
+walked away with cash, no new debt and no cable networks, while Paramount took on around $52
+billion of new borrowing. The market rewarded the restraint on the day and has forgotten it since.
+
+closed 6 Oct
+$110bn
+
+Exhibit C. How the Warner Bros. contest unfolded
+
+Date
+
+Event
+
+For Netflix
+
+4 Dec 2025
+
+Netflix agrees to buy WBD studios and streaming
+
+$27.75 a share, later all cash
+
+Dec 2025-Feb 2026
+
+Paramount’s hostile all-cash bid for all of WBD
+
+a bidding war it chose not to win
+
+Feb 2026
+
+WBD board declares $31 offer superior
+
+Netflix declines to match
+
+27 Feb 2026
+
+Netflix shares rise
+
++13.8%, best day of 2026
+
+Q1 2026
+
+Termination fee received
+
+$2.8bn in other income
+
+6 Oct 2026
+
+Paramount closes the $110bn purchase
+
+a larger, indebted rival
+
+Sources: Netflix 10-Q of 21 October 2026 (agreement date, termination fee); Andra Markets 2026-22; Axios, 6 October 2026; Yahoo
+Finance closes.
+
+6.0 Buybacks, the Share and the Valuation
+Q3 buyback
+$4.8bn, a record
+
+A record, into the fall
+
+Netflix has used the fall to shrink itself. It repurchased 63.9 million shares for $4.8 billion in the third
+quarter, its largest quarter ever, and 130.3 million for $10.8 billion over nine months; $22.3 billion of
+authorisation remains. Diluted shares have fallen 3.3% in a year. Free cash flow should be about $12.0
+billion in 2026, slightly less than planned because of a real estate purchase. Gross debt is $15.1 billion
+and cash $8.2 billion. Measured against two years, the damage is specific to Netflix: since the end of
+2024 its shares are down 33.4%, while Disney is up 18.7% and Spotify 38.5%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NETFLIX IN 2026
+
+4 OF 6
+
+2026 FCF
+≈ $12.0bn
+
+peak 150.2
+on 30 Jun 2025
+
+Exhibit 5. Netflix, Disney, Spotify and Comcast over two years (31 December 2024 = 100)
+NETFLIX (R1) 67
+
+DISNEY (R1) 119
+
+SPOTIFY (R1) 138
+
+COMCAST (R1) 74
+
+NFLX 66.6
+DIS 118.7
+
+160
+140
+138
+120
+119
+100
+80
+
+74
+67
+
+Netflix gives back its 2025 gains
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+60
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2024-14DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2024 to 14 December 2026; Netflix split-adjusted.
+
+Exhibit 6. Netflix diluted shares by quarter (millions)
+
+−145m shares
+in a year
+
+4,500
+4,400
+
+4,340
+
+4,317
+
+4,300
+
+4,298
+
+4,261
+4,195
+
+4,200
+4,100
+4,000
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Source: Netflix shareholder letter of 20 October 2026 (weighted-average diluted shares, split-adjusted).
+
+Exhibit D. Netflix’s valuation at the close of 14 December 2026
+
+Measure
+
+Value
+
+Market value (4,106.3m shares, 30 Sep)
+
+Multiple at $59.41
+
+$243.9bn
+
+Net debt, 30 Sep
+
+$6.9bn
+
+EV $250.8bn
+
+2026 revenue, company guide
+
+$51.1bn
+
+4.9x (EV)
+
+2026 operating income, implied
+
+$16.1bn
+
+15.6x (EV)
+
+$3.57
+
+16.6x
+
+≈ $3.03
+
+19.6x
+
+≈ $12.0bn
+
+4.9% yield
+
+$107.79 (16 Apr) / $56.73 (20 Nov)
+
+−44.9% / +4.7%
+
+2026 EPS, reported basis*
+2026 EPS, excluding break fee*
+2026 free cash flow, guide
+2026 high / low close
+
+Sources: Netflix letter and 10-Q; Yahoo Finance closes. *Nine-month diluted EPS of $2.90 plus the company’s $0.67 fourth-quarter
+forecast; the fee adjustment assumes the nine-month effective tax rate of 17.3%. Andra Markets arithmetic and estimates.
+
+7.0 What to Watch, and Our Reading
+21 Jan:
+Q4 and 2027
+guide
+
+Cheap for a reason, too cheap
+
+The fourth-quarter letter, expected on 21 January, will carry the 2027 forecast, and with it the answers
+the market wants: how fast revenue grows without another price rise, how much advertising adds once
+the new markets launch in March, and whether a World Cup contract changes the margin path. We
+think the derating has gone too far. A business growing revenue at 11-12%, with a margin above 30%,
+$12 billion of free cash flow and a shrinking share count is not usually priced at under 20 times
+earnings. The risks are real: viewing that stalls, an ad business that keeps missing, and a turn to
+expensive sports rights. But the market has already priced much of that, and Netflix kept its balance
+sheet when its rival spent $110 billion.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NETFLIX IN 2026
+
+5 OF 6
+
+positive;
+risk: rights costs
+
+Exhibit E. The calendar for Netflix
+
+Date
+
+Event
+
+Why it matters
+
+25 Dec 2026
+
+NFL Christmas Day doubleheader
+
+the year’s biggest live audience test
+
+Any time
+
+Confirmation of the World Cup rights
+
+the price and the margin path
+
+21 Jan 2027
+
+Fourth-quarter results and 2027 forecast
+
+growth, margin and ad revenue
+
+Mar 2027
+
+Ad tier launches in 12 new countries
+
+reach for the advertising plan
+
+2030 and 2034
+
+Men’s World Cups, if the reports are right
+
+Netflix’s largest sports rights yet
+
+Sources: Netflix shareholder letter of 20 October 2026; press reports of 11 to 14 December 2026. The 21 January date is as reported, not
+yet confirmed by Netflix.
+
+reading: the business beat its plan, the share lost a third. margins up,
+growth slowing, ads behind, sports a new cost. under 20x earnings:
+positive, the derating has gone too far
+Methodology and Source Notes
+Method. This report is based on Netflix’s SEC filings: the shareholder letter of 20 October 2026 (8-K), the 10-Q of 21 October 2026
+and the shareholder letter of 20 January 2026. Share prices are Yahoo Finance daily closes to 14 December 2026, split-adjusted. The
+World Cup rights reports (Associated Press and others, 11 and 12 December), the analyst actions of Piper Sandler and Jefferies, US
+plan prices (Reuters, CNBC, CBS News), the Paramount closing details (Axios) and the $52 billion of Paramount borrowing (Andra
+Markets 2026-22) are secondary sources and not checked against primary documents. The 2026 earnings excluding the termination fee
+and all multiples are Andra Markets estimates and arithmetic. The content budget of about $20 billion is our approximation from
+additions to content assets of $14.9 billion in the first nine months. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice. Data as of 15 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Netflix, Inc. (SEC EDGAR: 8-Ks of 20 January and 20 October 2026, 10-Q); Associated Press; Reuters; CNBC;
+CBS News; Axios; Yahoo Finance; Andra Markets 2026-22.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NETFLIX IN 2026
+
+6 OF 6

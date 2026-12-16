@@ -7,12 +7,16 @@
    403, 6 Dec 2026); the page's live chart is still Binance's, in the reader's own browser. OKX counts
    in contracts, so the size of each contract comes from its public list of instruments. Each cascade
    it sees (src/detect.js) is stored with the closures and the price around it, the last KEEP of them.
+   Every closure is also summed by coin in five-minute buckets (src/totals.js), a day of them, for the
+   page's heat map.
 
    Routes (GET, JSON, for the site's origins):
      /cascades        the recorded cascades, newest first (summaries)
      /cascades/<id>   one cascade in full, to replay
+     /totals          the dollars closed by coin, longs and shorts, over the last 1, 4, 12 and 24 hours
      /status          whether the listener is connected, and when it last heard from OKX */
 import { Recorder } from "./detect.js";
+import { Totals } from "./totals.js";
 
 const STREAM = "https://ws.okx.com/ws/v5/public";
 const INSTRUMENTS = "https://www.okx.com/api/v5/public/instruments?instType=SWAP";
@@ -55,6 +59,21 @@ export class Listener {
   constructor(ctx, env) {
     this.ctx = ctx; this.env = env; this.ws = null; this.heard = 0; this.opened = 0; this.error = "";
     this.rec = new Recorder((summary, full) => this.ctx.waitUntil(this.save(summary, full)), OKX);
+    this.tot = new Totals();
+    // the day's sums come back from storage before anything else is answered
+    ctx.blockConcurrencyWhile(async () => {
+      const kept = await ctx.storage.list({ prefix: "b:" });
+      this.tot.load([...kept].map(([k, v]) => [k.slice(2), v]), await ctx.storage.get("since"));
+    });
+  }
+
+  async keep() {
+    const first = !(await this.ctx.storage.get("since")) && this.tot.since;
+    const { put, drop } = this.tot.flush(Date.now());
+    const rows = {}; for (const k in put) rows["b:" + k] = put[k];
+    if (first) rows.since = this.tot.since;
+    if (Object.keys(rows).length) await this.ctx.storage.put(rows);
+    if (drop.length) await this.ctx.storage.delete(drop.map((k) => "b:" + k));
   }
 
   async save(summary, full) {
@@ -97,7 +116,7 @@ export class Listener {
       if (ch !== "liquidation-orders") return;
       for (const o of d.data) for (const x of o.details || []) {
         const c = closure(o.instId, x, this.spec || specs);
-        if (c && now - c.ts < STALE) this.rec.liquidation(now, c.side, c.v, coin(o.instId), c.at);
+        if (c && now - c.ts < STALE) { this.rec.liquidation(now, c.side, c.v, coin(o.instId), c.at); this.tot.add(now, c.side, c.v, coin(o.instId), c.at); }
       }
     });
     const gone = (why) => { clearInterval(ping); if (this.ws === ws) { this.ws = null; this.error = why; } };
@@ -108,6 +127,7 @@ export class Listener {
   async alarm() {
     try { await this.connect(); } catch (e) { this.error = String(e && e.message || e); }
     this.rec.tick(Date.now());
+    try { await this.keep(); } catch (e) { this.error = String(e && e.message || e); }
     await this.ctx.storage.setAlarm(Date.now() + 30000);
   }
 
@@ -116,6 +136,7 @@ export class Listener {
     if (!(await this.ctx.storage.getAlarm())) await this.ctx.storage.setAlarm(Date.now() + 1000);
     if (url.pathname === "/keepalive") { try { await this.connect(); } catch (e) { this.error = String(e && e.message || e); } return json({ ok: true }, 200); }
     if (url.pathname === "/status") return json({ connected: !!this.ws, heard: this.heard || null, since: this.opened || null, error: this.error || null, active: this.rec.active ? { side: this.rec.active.side, start: this.rec.active.start } : null }, 200);
+    if (url.pathname === "/totals") return json(this.tot.view(Date.now()), 200);
     if (url.pathname === "/cascades") return json({ cascades: (await this.ctx.storage.get("index")) || [] }, 200);
     const m = url.pathname.match(/^\/cascades\/(\d{10,15})$/);
     if (m) { const c = await this.ctx.storage.get("c:" + m[1]); return c ? json(c, 200) : json({ error: { code: "not_found" } }, 404); }
@@ -134,7 +155,7 @@ export default {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: { ...head, "Access-Control-Allow-Methods": "GET", "Access-Control-Max-Age": "86400" } });
     if (request.method !== "GET") return json({ error: { code: "bad_request" } }, 405, head);
     const path = new URL(request.url).pathname.replace(/^\/api/, "");
-    if (!/^\/(cascades(\/\d{10,15})?|status)$/.test(path)) return json({ error: { code: "not_found" } }, 404, head);
+    if (!/^\/(cascades(\/\d{10,15})?|status|totals)$/.test(path)) return json({ error: { code: "not_found" } }, 404, head);
     const r = await listener(env).fetch("https://listener" + path);
     const body = await r.text();
     const cache = r.status !== 200 ? "no-store" : /\/\d+$/.test(path) ? "public, max-age=86400, immutable" : "public, max-age=30";

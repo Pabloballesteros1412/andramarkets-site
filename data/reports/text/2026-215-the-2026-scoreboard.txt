@@ -1,0 +1,788 @@
+Andra Markets · Global Markets Research
+Cross-Asset · Year in Review
+
+Thematic Research
+Report No. 2026-215 · Tuesday, 15 December 2026
+
+Strategy · 2026 in review, closes of Monday 14 December
+
+The 2026 Scoreboard: Oil Up
+39%, Bitcoin Down 48%, the
+S&P 500 Up 2%
+With eleven trading days left, 2026 has been a year of violent moves that mostly cancelled
+out for stocks and did not cancel out for anything else. A war with Iran, two Fed hikes, a
+record and a correction in the AI trade left the S&P 500 up 2%, while oil, the dollar and
+Asian chip markets won and gold, silver and crypto lost heavily. This report keeps the score
+by asset, region and sector and dates the five days that turned the year.
+Global Markets Research · Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. From 31 December 2025 to the close of 14 December 2026 the S&P 500 has
+
+Brent
++39.3%
+
+risen 2.0%, to 6,984.58, after falling 9.1% into March, rallying 23% to a record on 6 October and
+losing 10.7% since. The winners were the assets tied to the war and the Fed: Brent is up 39.3%, US
+energy stocks 30.4% and the dollar index 7.8%, to 105.92, its highest since March 2025. Asia’s chip
+markets led equities, with Taiwan up 27.8% and Korea 21.8%, while Hong Kong fell 12.9%.
+Treasuries lost: the 2-year yield rose 125 basis points to 4.72% and the 10-year 68 to 4.86%. The losers
+were the assets that had led 2025: gold is down 15.0%, silver 40.5%, Bitcoin 47.8% and Ether 53.4%.
+It was a year to own what the war and higher rates made scarce, and to avoid what cheap money had
+made expensive.
+S&P 500, 2026 to 14 Dec
+
+Brent crude
+
+2-year Treasury yield
+
+Bitcoin
+
++2.0%
+
++39.3%
+
++125bp
+
+−47.8%
+
+equal weight +9.4%;
+−10.7% from 6 Oct record
+
+$84.78; peak $118.35 on
+31 March
+
+4.72%; 10-year 4.86%,
++68bp
+
+$45,697; gold −15.0%
+
+S&P 500
++2.0% YTD
+
+Bitcoin
+−47.8%
+
+Exhibit 1. The S&P 500, Brent crude, gold and Bitcoin in 2026 (31 December 2025 = 100), with the 10-year Treasury
+yield
+
+BRENT (R1) 139
+
+S&P 500 (R1) 102
+
+GOLD (R1) 85
+
+Brent 194
+31 Mar
+
+BITCOIN (R1) 52
+
+the war: oil nearly doubles
+
+200
+
+150
+
+139
+
+102
+100
+85
+
+crypto halves
+
+52
+50
+
+US 10-year Treasury yield (%)
+4.0
+
+10y 5.31%
+5 Oct
+
+2.0
+0.0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, US TREASURY, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of ^GSPC, BZ=F (front month), GC=F (front month) and BTC-USD, sampled on US trading days,
+31 December 2025 to 14 December 2026; US Treasury par yield curve rates. Lower panel: 10-year yield, %.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+2026 IN REVIEW
+
+1 OF 6
+
+1.0 The Scoreboard
+range of
+93 points
+
+Every asset class on one line
+
+Exhibit 2 ranks the year’s returns, in price terms and local currency, from Brent’s 39.3% to Ether’s
+minus 53.4%, a spread of 93 points between the best and the worst of fifteen mainstream assets. The
+headline index sits almost exactly in the middle. That is the first lesson of 2026: a flat S&P 500 hid
+very wide gaps between asset classes, with energy winning and everything that depends on cheap
+money losing, much as in 2022. The second lesson is about the path. The S&P 500 fell more than 9%
+twice, and the VIX, which closed 2025 at 14.95, ends the year at 24.61 after a peak of 35.89 on 20
+November. Investors who held a balanced portfolio of US stocks and Treasuries made almost nothing
+in price terms, and earned mainly their dividends and coupons.
+
+VIX 14.95
+→ 24.61
+
+Exhibit 2. Price return of fifteen assets in 2026, 31 December 2025 to 14 December 2026 (%)
++39.3%
+
+Brent crude
+
++30.4%
+
+US energy stocks (XLE)
+
++27.8%
+
+Taiwan Taiex
+
++21.8%
+
+Korea Kospi
+
++16.6%
+
+Japan Nikkei 225
+
++9.4%
+
+S&P 500 Equal Weight
+
+2025’s winners
+at the bottom
+
+Stoxx Europe 600
+
++8.3%
+
+Dollar index
+
++7.8%
++2.0%
+
+S&P 500
+−4.3%
+
+10-year Treasury note (IEF)
+−12.9%
+
+Hang Seng
+
+−15.0%
+
+Gold
+−40.5%
+
+Silver
+Bitcoin
+Ether
+
+−47.8%
+−53.4%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Sources: Yahoo Finance daily closes; price returns in local currency, dividends and coupons excluded. Brent, gold and silver are frontmonth futures; IEF is the iShares 7-10 year Treasury ETF; dollar index DX-Y.NYB.
+
+2.0 Stocks: Asia’s Chips Lead, Wall Street Lags
+Kospi peak
+9,114 on
+22 Jun
+
+By region
+
+The best equity markets of 2026 were the ones that make the chips.
+Taiwan’s Taiex is up 27.8% and Korea’s Kospi 21.8%, although both are far below their summer highs:
+the Kospi more than doubled to 9,114.55 by 22 June and has since lost 44% in the AI sell-off and
+November’s chip rout. Japan’s Nikkei is up 16.6% with the help of a yen at 161. Europe and Canada,
+heavy in banks, energy and materials, gained 8% to 9%, and the FTSE 100 made a record on 9
+December. The United States was the laggard among developed markets: the S&P 500 fell 9.1% from
+its January high to 6,343.72 on 30 March, rose 23.3% to its record on 6 October and has lost 10.7%
+since. China and Hong Kong were the only large markets to fall, 8.5% and 12.9%, as exports boomed
+and domestic demand stalled (Andra Markets 2026-166).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+2026 IN REVIEW
+
+2 OF 6
+
+S&P 500:
+−9.1%, +23.3%,
+−10.7%
+
+Exhibit 3. Stock market returns by region in 2026, to 14 December (%, local currency unless marked $)
+
+Taiwan Taiex
+Korea Kospi
+Japan Nikkei 225
+Canada S&P/TSX
+UK FTSE 100
+Stoxx Europe 600
+Mexico IPC
+US Russell 2000
+Germany DAX
+MSCI Emerging (EEM, $)
+MSCI World (ACWI, $)
+US S&P 500
+France CAC 40
+US Nasdaq Composite
+India Nifty 50
+China Shanghai Comp.
+Hong Kong Hang Seng
+
++27.8%
++21.8%
++16.6%
++8.5%
++8.3%
++8.3%
++6.3%
++5.6%
++3.5%
++3.2%
++2.5%
++2.0%
+
+China and
+Hong Kong
+lag
+
++0.8%
++0.3%
+−0.8%
+−8.5%
+−12.9%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: Yahoo Finance daily closes of the indices named; MSCI exposures through the iShares EEM and ACWI ETFs in US dollars.
+Price returns. Asian and German year-end values are the last trading day of 2025, 30 December.
+
+2.5 US Sectors: Oil and the Defensives
+energy +30.4%
+health +15.2%
+staples +14.6%
+
+The SPDR scoreboard
+
+Inside the United States the year belonged to the sectors that do well when oil and rates rise.
+Energy is up 30.4%, and health care and consumer staples, the classic defensives, 15.2% and 14.6%.
+Technology gained 6.4% in the SPDR fund, which holds Nvidia, Apple and Microsoft but not
+Alphabet, Amazon or Meta, and the semiconductor index is up 25.5% despite November.
+Communication services lost 7.5%, consumer discretionary 3.3% and financials 2.0%, the banks hurt
+by a flat curve after the Fed’s hikes (Andra Markets 2026-186). The breadth underneath was better than
+the index: the equal-weighted S&P 500 is up 9.4%, seven points ahead of the market-cap index,
+because the largest companies turned from the index’s engine into its brake (Andra Markets 2026-202).
+
+equal weight
++9.4% vs +2.0%
+
+Exhibit 4. Price return of the eleven US sector SPDR funds in 2026, to 14 December (%)
++30.4%
+
+Energy
+Health care
+
++15.2%
+
+Consumer staples
+
++14.6%
+
+Materials
+
++8.3%
+
+Real estate
+
++7.9%
++6.4%
+
+Technology
+
++4.5%
+
+Industrials
+Utilities
+
+−1.3%
+
+Financials
+
+−2.0%
+−3.3%
+
+Consumer discretionary
+Communication services
+
+rates and oil
+pick the winners
+
+−7.5%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: Yahoo Finance daily closes of XLE, XLV, XLP, XLB, XLRE, XLK, XLI, XLU, XLF, XLY and XLC; price returns, dividends
+excluded.
+
+3.0 Bonds: The Short End Took the Hit
+2s10s: 71bp
+→ 14bp
+
+Treasuries and credit
+
+Treasuries lost again. The 2-year yield rose 125 basis points to 4.72%, the 10-year 68 to 4.86% and the
+30-year 40 to 5.24%, so the curve flattened from 71 to 14 basis points between 2 and 10 years. All
+three yields made their lows on 27 February, the last trading day before the war, and the 10-year
+peaked at 5.31% on 5 October, its highest since 2002. Real yields did all the work: the 10-year
+inflation-protected yield rose from 1.93% to 2.79% while the breakeven inflation rate fell from 2.25%
+to 2.08%, which means investors priced a tighter Fed, not more inflation. In price terms the 7-10 year
+Treasury ETF is down 4.3% and the long-bond ETF 5.5%; their coupons recover most of that. Credit
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+2026 IN REVIEW
+
+3 OF 6
+
+real 10y
+1.93% → 2.79%
+
+spreads widened only modestly: high yield from 2.81 to 3.80 points and investment grade from 0.79 to
+0.99.
+Exhibit 5. US 2-year and 10-year Treasury yields in 2026 (%)
+10-year
+
+2-year
+
+5.5%
+5.0%
+
+4.9%
+4.7%
+
+4.5%
+4.0%
+
+27 Feb lows:
+3.38% / 3.97%
+
+16 Sep: first hike
+
+3.5%
+Jan 2026
+
+Apr 2026
+
+Oct 2026
+
+Jul 2026
+
+Sources: US Department of the Treasury, daily par yield curve rates, 31 December 2025 to 14 December 2026.
+
+3.5 The Dollar, Commodities and Crypto
+euro 1.0785
+yen 161.41
+
+Where the extremes were
+
+The dollar index rose 7.8% to 105.92, its highest close since March 2025, as the Fed hiked while most
+others waited. The euro fell 8.2% to $1.0785 and sterling 4.1%, and the yen weakened past 161 per
+dollar before the Bank of Japan’s meeting on 17-18 December. The yuan was the exception, up 4.8% at
+6.68. In commodities the war split the complex: Brent rose 39.3% and WTI 35.0%, while the metals
+that had soared in 2025 collapsed. Gold is down 15.0% at $3,689.60 and 30.6% below its 29 January
+close of $5,318.40; silver is down 40.5% and 63% from its January high, platinum 37.8% and copper
+7.0%. Crypto had its worst year since 2022: Bitcoin is down 47.8% at $45,697 after touching $40,864
+on 4 December, Ether 53.4% and Solana 55.2% (Andra Markets 2026-162).
+
+silver −63%
+from January
+
+Exhibit 6. Currencies against the US dollar and commodities in 2026, to 14 December (%)
++39.3%
+
+Brent crude
+
++35.0%
+
+WTI crude
++4.8%
+
+Chinese yuan
+−3.1%
+
+Japanese yen
+
+−4.1%
+
+British pound
+
+−7.0%
+
+Copper
+
+−8.2%
+
+Euro
+−15.0%
+
+Gold
+Platinum
+Silver
+
+only the yuan
+beat the dollar
+
++6.9%
+
+Natural gas
+
+−37.8%
+−40.5%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Sources: Yahoo Finance daily closes; currencies are the change in the dollar value of each currency (a fall means a weaker currency);
+commodities are front-month futures in US dollars.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+2026 IN REVIEW
+
+4 OF 6
+
+Exhibit A. The scoreboard: levels and returns, 31 December 2025 to 14 December 2026
+
+Asset
+
+31 Dec 2025
+
+14 Dec 2026
+
+2026
+
+2026 high (date)
+
+6,845.50
+
+6,984.58
+
++2.0%
+
+7,818.93 (6 Oct)
+
+592.78
+
+642.16
+
++8.3%
+
+664.14 (13 Nov)
+
+50,339.48
+
+58,683.56
+
++16.6%
+
+72,366.34 (25 Jun)
+
+2-year Treasury yield
+
+3.47%
+
+4.72%
+
++125bp
+
+4.92% (28 Sep)
+
+10-year Treasury yield
+
+4.18%
+
+4.86%
+
++68bp
+
+5.31% (5 Oct)
+
+Dollar index
+
+98.28
+
+105.92
+
++7.8%
+
+105.92 (14 Dec)
+
+Euro ($)
+
+1.1747
+
+1.0785
+
+−8.2%
+
+1.20 (28 Jan)
+
+Brent ($/bbl)
+
+60.85
+
+84.78
+
++39.3%
+
+118.35 (31 Mar)
+
+Gold ($/oz)
+
+4,341.10
+
+3,689.60
+
+−15.0%
+
+5,318.40 (29 Jan)
+
+Copper ($/lb)
+
+5.63
+
+5.24
+
+−7.0%
+
+6.80 (9 Sep)
+
+Bitcoin ($)
+
+87,509
+
+45,697
+
+−47.8%
+
+96,929 (14 Jan)
+
+S&P 500
+Stoxx Europe 600
+Nikkei 225
+
+Sources: Yahoo Finance daily closes (indices, front-month futures, FX, BTC-USD); US Department of the Treasury par yields. Highs are
+closing highs in 2026.
+
+4.0 The Five Days That Turned the Year
+30 Jan, 28 Feb,
+16 Sep, 6 Oct,
+12 Nov
+
+With dates
+
+Five days explain most of the scoreboard. On 30 January, after President Trump named Kevin Warsh
+to lead the Fed, gold fell 10.8% and silver 31.3% in a session, ending the metals’ boom; the dollar had
+made its low three days earlier. On the weekend of 28 February the war with Iran began: yields made
+their lows on the Friday before, Brent rose 63% to its peak on 31 March and the S&P 500 bottomed the
+day before. On 16 September the Fed raised rates for the first time since 2023, to 3.75-4.00%. On 6
+October the S&P 500 set its record of 7,818.93, a day after the 10-year yield peaked at 5.31%; the AI
+trade then started to crack. And on 12 November Jensen Huang resigned from Nvidia, opening the
+seven-session fall that took the index into correction on 20 November. The Fed’s second hike, to 4.004.25% on 9 December, closed the year as it had run: rates up, stocks down.
+
+9 Dec: the
+second hike
+
+Exhibit B. The turning points of 2026 and what moved
+
+Date
+
+Event
+
+Move
+
+30 Jan
+
+Warsh named to chair the Fed
+
+gold −10.8%, silver −31.3% on the day
+
+28 Feb
+
+War with Iran begins (weekend)
+
+Brent $72.48 → $118.35 by 31 Mar; S&P 500 low 30 Mar
+
+16 Sep
+
+Fed’s first hike, to 3.75-4.00%
+
+2-year yield to 4.92% by 28 Sep
+
+6 Oct
+
+S&P 500 record, 7,818.93
+
+10-year 5.31% on 5 Oct; AI leaders roll over
+
+12 Nov
+
+Huang resigns from Nvidia
+
+S&P 500 −9.3% in seven sessions to 6,910.39 on 20 Nov; VIX 35.89
+
+9 Dec
+
+Fed’s second hike, to 4.00-4.25%
+
+S&P 500 −2.91% on 10 Dec with CPI at 3.7%
+
+Sources: Yahoo Finance closes; US Treasury; Federal Reserve; Andra Markets 2026-115, 2026-135, 2026-146 and 2026-154. The 30
+January nomination is as reported by the press at the time.
+
+5.0 Our Reading
+2027: rates
+still rising
+
+What carries into 2027
+
+2026 rewarded scarcity and punished duration. Oil, the dollar and the companies that make chips won
+because the war and the Fed made energy, safety and capacity expensive; gold, crypto and long-dated
+bonds lost because cheap money left. Two of the year’s three drivers are still in place: the Fed’s
+projections show two more hikes in 2027 and the Gulf has not settled, although Brent has already
+given back most of its war premium. The third, the AI trade, has broken from a single bet into winners
+and losers. We start 2027 preferring the equal-weighted index to the market-cap one, short-dated
+Treasuries to long, and the dollar to gold, and we would treat a durable ceasefire or a Fed pause as the
+events most likely to reverse the scoreboard. A flat year for the S&P 500 was anything but a quiet one.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+2026 IN REVIEW
+
+5 OF 6
+
+risk: a
+ceasefire
+
+Exhibit C. What is left of 2026
+
+Date
+
+Event
+
+Why it matters
+
+17-18 Dec
+
+Bank of Japan decision
+
+a hike to 1.5% with the yen past 161
+
+18 Dec
+
+Index rebalance; options and futures expiry
+
+heavy volume into the holidays
+
+31 Dec
+
+Last trading day of the year
+
+the final score
+
+13 Jan 2027
+
+US CPI for December
+
+the case for a third hike
+
+26-27 Jan
+
+FOMC decision
+
+a third hike, or a pause
+
+Sources: Bank of Japan; S&P Dow Jones Indices; NYSE holiday calendar; US Bureau of Labor Statistics; Federal Reserve.
+
+reading: 2026 paid for scarcity and punished duration. into 2027
+prefer equal weight, short treasuries and the dollar; a ceasefire or a fed
+pause would flip it
+Methodology and Source Notes
+Method. Returns are price returns from 31 December 2025 to the close of Monday 14 December 2026, in local currency for indices
+and in US dollars for ETFs, commodities and crypto, from Yahoo Finance daily closes; where a market was shut on 31 December the
+last 2025 close is used. Brent, WTI, gold, silver, platinum, copper and natural gas are front-month futures, so returns include contract
+rolls. Treasury yields are the US Treasury’s daily par yield curve; real yields, breakevens and credit spreads (ICE BofA optionadjusted) are from FRED, the last two to 11 December. Bitcoin, Ether and Solana are Yahoo’s 24-hour prices sampled at the day’s end
+in UTC. Dividends and coupons are excluded, which understates bond and high-dividend returns. The cause of the 30 January metals
+fall is as reported by the press; the other turning points follow earlier Andra Markets reports. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice. Data as of 15 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; US Department of the Treasury; Federal Reserve; Federal Reserve Bank of St. Louis (FRED); ICE
+BofA indices; State Street and iShares fund data; Andra Markets 2026-115, 2026-135, 2026-146, 2026-154, 2026-162, 2026-166,
+2026-186 and 2026-202.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+2026 IN REVIEW
+
+6 OF 6

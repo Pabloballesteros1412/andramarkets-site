@@ -1,0 +1,837 @@
+Andra Markets · Global Markets Research
+European Equities · Semiconductor Equipment
+
+Thematic Research
+Report No. 2026-237 · Tuesday, 15 December 2026
+
+Equity Research · ASML in 2026: orders, China, High-NA and the 2027 outlook
+
+ASML in 2026: Sold Out for
+2027, 29% Below Its June High
+ASML raised its 2026 sales forecast three times, to €44 billion to €45 billion, and now says
+it cannot build enough machines for 2027 and 2028. Its shares have still lost almost a third
+since June, as AI spending doubts and a US bill on China sales weighed. This report covers
+the orders, the results, China, High-NA, the 2027 outlook and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. ASML closed in Amsterdam on 14 December at €1,214.60, up 31.8% in 2026,
+from June high
+−29.4%
+
+and its US shares at $1,271.57, up 18.9% as the euro fell. Both are well below the highs of 30 June:
+29.4% in euros and 36.1% in dollars. The business went the other way. Third-quarter sales rose 55% to
+a record €11.7 billion with a 57.5% gross margin, the fourth-quarter guide of €14.2 billion to €15.2
+billion implies another record, and the full-year forecast has risen from €34 billion to €39 billion in
+January to €44 billion to €45 billion. ASML now expects its planned supply for 2027 and 2028 to fall
+short of demand, and some customers want to order for 2029 and 2030. The shares trade on the AI
+cycle and on Washington, not on the order book. The risk in ASML is no longer demand; it is that one
+bill in Congress can take a fifth of its sales out of reach.
+Shares, Amsterdam, 2026
+
+From the 30 June high
+
+Net sales, Q3 2026
+
+2026 sales guidance
+
++31.8%
+
+−29.4%
+
+€11.7bn
+
+€44-45bn
+
+€921.40 to €1,214.60; ADR
++18.9%
+
+€1,721.40; ADR −36.1%
+from $1,989.44
+
++55% y/y; gross margin
+57.5%
+
+from €34-39bn in January;
++36%
+
+Exhibit 1. ASML (US shares), Applied Materials, Lam Research and the Philadelphia semiconductor index in 2026
+(31 December 2025 = 100), with ASML’s gap to the chip index
+ASML ADR (R1) 119
+
+PHLX SEMIS (R1) 125
+
+APPLIED MAT. (R1) 116
+
+LAM (R1) 102
+
+15 Jul: guide to €43-45bn
+
+250
+200
+150
+125
+119
+116
+102
+100
+
+25
+
+ASML minus chip index (pts)
+
+gap now
+−6.6 pts
+
+0
+−25
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes in dollars, 31 December 2025 to 14 December 2026. Lower panel: ASML minus the semiconductor
+index, index points. Andra Markets arithmetic.
+
+1.0 The Year in the Share Price
+low close
+€986.30, 2 Jan
+
+Up 87%, then down 29%
+
+ASML’s Amsterdam shares ended 2025 at €921.40 and rose 87% to a closing high of €1,721.40 on 30
+June, as customers raised their plans for AI chips and memory. The second half took back most of the
+first. They fell 8.5% on 27 July after reports that a Chinese company was making its own DUV
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASML IN 2026
+
+1 OF 6
+
+2026 +31.8%
+in euros
+
+FY guide
+€44-45bn
+
+all four peaked
+around 22-30
+June
+
+machines, 6.1% on 14 September on doubts about AI spending, 6.1% on 30 October after Intel’s
+outlook and 6.6% in the chip rout of 5 November. The worst day was 20 November, a fall of 9.3%
+when Reuters reported an SEC inquiry into Nvidia’s accounting; the best was 23 November, a rise of
+8.9% when Nvidia reinstated Jensen Huang. Since the third-quarter results on 14 October the shares
+have lost 20.5%, although the results beat guidance and the order book grew. The US shares have done
+worse, because the euro has fallen 8% against the dollar since the start of the year.
+
+≈€465bn
+market value
+
+Exhibit 2. ASML’s four largest daily rises and falls of 2026 in Amsterdam (%)
+23 Nov: Huang reinstated
+
++8.9%
+
+8 April
+
++8.9%
++7.0%
+
+2 January
+
++6.8%
+
+30 June: record close
+−6.5%
+
+5 Nov: chip rout
+
+−7.3%
+
+7 July: chip sell-off
+
+−8.5%
+
+27 Jul: China DUV report
+20 Nov: Nvidia SEC report
+
+no results day
+in the top eight
+
+−9.3%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Yahoo Finance daily closes (Euronext Amsterdam); causes from Andra Markets 2026-39, 2026-75, 2026-92, 2026-135 and 2026138. Andra Markets arithmetic.
+
+2.0 The Third Quarter
+guide €11-12bn
+actual €11.7bn
+
+A record, and a margin step-up
+
+ASML reported on 14 October. Net sales were €11,662 million, 55% more than a year earlier and 25%
+more than in the second quarter, towards the top of its €11 billion to €12 billion guide. It sold 121
+lithography systems, 113 of them new. Installed Base Management, the service and upgrade business,
+brought in €3.3 billion, above guidance, and lifted the gross margin to 57.5% from 54.0%. Operating
+income rose to €5.2 billion, a 44.4% margin, and net income to €5.0 billion, which included a gain of
+about €0.5 billion on its stake in Mistral AI, according to the call. Free cash flow was €11.4 billion as
+customers paid in advance. Nine months of 2026 have already earned more than all of 2025: €10.6
+billion against €9.6 billion.
+Exhibit A. ASML, third quarter of 2026 (€ million unless stated)
+
+Measure
+
+Q3 2026
+
+Q2 2026
+
+Q3 2025
+
+Y/Y
+
+Q/Q
+
+Total net sales
+
+11,662
+
+9,326
+
+7,516
+
++55%
+
++25%
+
+of which Installed Base Management
+
+3,289
+
+2,762
+
+1,962
+
++68%
+
++19%
+
+121
+
+91
+
+72
+
++49
+
++30
+
+Gross margin
+
+57.5%
+
+54.0%
+
+51.6%
+
++5.9 pts
+
++3.5 pts
+
+Operating margin
+
+44.4%
+
+37.1%
+
+32.8%
+
++11.6 pts
+
++7.3 pts
+
+Net income
+
+4,960
+
+2,918
+
+2,125
+
++133%
+
++70%
+
+EPS, basic (€)
+
+12.95
+
+7.59
+
+5.49
+
++136%
+
++71%
+
+Free cash flow
+
+11,351
+
+1,317
+
+244
+
++11,107
+
++10,034
+
+Cash and short-term investments
+
+12,735
+
+7,582
+
+5,128
+
++7,607
+
++5,153
+
+Lithography systems sold (units)
+
+Source: ASML press release and presentation of 14 October 2026 (Form 6-K, Exhibits 99.1 and 99.2). Units include new and used
+systems.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASML IN 2026
+
+2 OF 6
+
+EPS €12.95
++136%
+
+Exhibit 3. ASML total net sales by quarter, Q3 2025 to the Q4 2026 guide (€bn)
+
+11.7
+
+12.5
+9.7
+
+10.0
+7.5
+
+Q4 guide
++51% y/y
+
+14.7
+
+15.0
+
+8.8
+
+9.3
+
+Q1 2026
+
+Q2 2026
+
+7.5
+
+5.0
+2.5
+0.0
+
+Q3 2025
+
+Q4 2025
+
+Q3 2026
+
+Q4 2026 guide
+
+Source: ASML quarterly results. Q4 2026 is the midpoint of guidance of €14.2-15.2bn (blue). Gross margins: 51.6%, 52.2%, 53.0%,
+54.0%, 57.5% and about 57% guided.
+
+3.0 Orders and the Backlog
+backlog
+€38.8bn
+
+€38.8bn to start, more since
+
+ASML stopped publishing quarterly bookings this year, so the order book has to be read from what it
+last disclosed and from its balance sheet. At the end of 2025 the backlog was €38.8 billion, after record
+bookings of €13.2 billion in the fourth quarter, €7.4 billion of them for EUV. That alone exceeds the
+roughly €32 billion of system sales implied by the 2026 guide, once the expected €12.2 billion from
+service and upgrades is taken out. Since then management has said in every release that orders stayed
+strong, and in October that order book momentum “continues to increase quarter on quarter”. The
+balance sheet agrees: non-current liabilities, which include customer prepayments, rose to €12.0 billion
+from €6.2 billion in the third quarter. Some customers have asked to place orders for 2029 and 2030,
+which ASML has not yet accepted, according to the call.
+
+prepayments
++€5.8bn in Q3
+
+Exhibit 4. ASML’s 2026 sales guidance, midpoint, at each results date (€bn)
+50.0
+40.0
+
+32.7
+
+36.5
+
+38.0
+
+28 Jan
+
+15 Apr
+
+44.0
+
+44.5
+
+15 Jul
+
+14 Oct
+
++€8bn in
+nine months
+
+30.0
+20.0
+10.0
+0.0
+
+2025 actual
+
+Source: ASML releases of 28 January, 15 April, 15 July and 14 October 2026. Ranges: €34-39bn, €36-40bn, €43-45bn, €44-45bn. 2025
+actual: €32.7bn (grey).
+
+4.0 EUV, DUV and the Customers
+EUV +45%
+memory +75%
+
+Memory drives the year
+
+The growth in 2026 comes from EUV and from memory. ASML expects EUV sales to rise by more
+than 45%, memory system sales by about 75% and logic by about 10%, according to the October call.
+In the third quarter EUV system sales were about €4.1 billion and DUV about €4.3 billion, against €3.8
+billion and €2.8 billion in the second. ASML said in July that it plans to add 30% to its 2026 capacity
+of around 65 low-NA EUV and 130 immersion DUV machines in 2027, and in October that even this
+will not fully meet demand. The bottleneck for 2027 is ASML’s own factory and its suppliers, not
+orders.
+
+~65 low-NA
+EUV in 2026
+
+Exhibit 5. ASML net sales by type, Q2 and Q3 2026 (€bn)
+Q2 2026
+4.0
+
+3.8
+
+Q3 2026
+4.3
+
+4.1
+
+3.0
+
+DUV +54% q/q:
+China and
+memory
+
+3.3
+
+2.8
+
+2.8
+
+2.0
+1.0
+0.0
+
+EUV systems
+
+DUV and other systems
+
+Installed Base Management
+
+Sources: ASML results; EUV and DUV split from the investor calls (2026-39, press). Q3 EUV includes one High-NA system.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASML IN 2026
+
+3 OF 6
+
+5.0 China and the Export Rules
+China
+≈20% of 2026
+
+A fifth of sales, a bill away
+
+China was 36% of ASML’s sales in 2024 and 33% in 2025, and ASML expects about 20% in 2026. It
+cannot sell EUV machines there and needs Dutch licences for its most advanced DUV tools, but China
+took 23% of system sales in the third quarter, up from 14%, according to press reports of the results.
+The risk is the MATCH Act, now written into both chambers’ drafts of the US defence bill. It would
+restrict sales of immersion DUV machines to China and require a licence to service machines already
+installed there. ASML said on 9 December it is “concerned about the potential unintended
+consequences”, and Bernstein put the worst case at about 16% of current revenue. On 10 December the
+House rejected the rule to debate the bill, 197 to 224, over an unrelated surveillance provision. The bill
+is delayed, not dropped; if passed, Washington would have 150 days to impose the controls.
+
+House rule
+failed 197-224
+
+Exhibit 6. China’s share of ASML’s sales (%)
+40%
+
+36%
+
+Q3 rebound:
+memory makers
+
+33%
+
+30%
+23%
+
+20%
+
+20%
+
+14%
+
+10%
+0%
+
+2024
+
+2025
+
+2026 (ASML est.)
+
+Q2 2026 systems
+
+Q3 2026 systems
+
+Sources: ASML as reported by Andra Markets 2026-39 (2024, 2025, 2026 estimate, share of total net sales); press reports of the Q2 and
+Q3 2026 results (share of system sales, blue).
+
+6.0 High-NA
+Intel: >1m
+wafers
+
+In production, paid for later
+
+High-NA EUV, ASML’s newest and most expensive machine, moved from development to production
+use in 2026. ASML recognised revenue on two High-NA systems in the fourth quarter of 2025 and one
+in the third quarter of 2026. Intel, the first adopter, has exposed more than a million wafers on them
+and announced a collaboration with ASML on High-NA manufacturing in October; Samsung plans
+volume production in 2028 and TSMC in 2030, according to the October call, and ASML and TSMC
+are working on larger 12-inch photomasks for the machines. High-NA is a story for 2028 and beyond;
+for 2027 the money is in low-NA EUV.
+
+7.0 The 2027 Outlook
+CMD
+10 June 2027
+
+Capacity, prices, Capital Markets Day
+
+ASML has not given a sales figure for 2027 and will set out longer-term views at a Capital Markets
+Day on 10 June 2027. What it has said points up: unit capacity up about 30%, demand above that, and
+price increases on its most critical products that take partial effect in 2027 and full effect in 2028. If the
+fourth quarter arrives at the €14.7 billion midpoint, the exit rate alone is €59 billion a year, by our
+arithmetic. The risks are China, a slowdown in AI spending by the chipmakers’ customers and the cost
+of the ramp.
+Exhibit B. ASML’s guidance through 2026
+
+Release
+
+TSMC: 2030
+
+FY 2026 sales
+
+FY gross margin
+
+Next quarter sales
+
+Next quarter margin
+
+28 Jan 2026 (Q4 2025)
+
+€34-39bn
+
+51-53%
+
+€8.2-8.9bn
+
+51-53%
+
+15 Apr 2026 (Q1)
+
+€36-40bn
+
+51-53%
+
+€8.4-9.0bn
+
+51-52%
+
+15 Jul 2026 (Q2)
+
+€43-45bn
+
+54-56%
+
+€11.0-12.0bn
+
+55-57%
+
+14 Oct 2026 (Q3)
+
+€44-45bn
+
+≈56%
+
+€14.2-15.2bn
+
+≈57%
+
+Source: ASML quarterly results releases (Form 6-K). Each quarter’s result came in within or above the range given.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASML IN 2026
+
+4 OF 6
+
+Q4 guide
+€14.2-15.2bn
+
+8.0 Valuation and the Calendar
+≈€42 EPS
+2026 est.
+
+29 times this year’s earnings
+
+At €1,214.60 ASML is worth about €465 billion. Earnings were €27.69 a share in the first nine months;
+on the fourth-quarter guide, with costs as guided and a 17% tax rate, we estimate about €14.7 more, or
+roughly €42 for the year, which puts the shares on 29 times 2026 earnings, against 33 times forward
+earnings in October (2026-39). ASML has bought back €6.3 billion of shares in 2026 under its €12
+billion programme to 2028. The American equipment makers have fallen further from their June highs,
+by 55% to 60%.
+
+buyback
+€6.3bn of €12bn
+
+Exhibit 7. ASML share price in Amsterdam, daily, January 2025 to 14 December 2026 (€)
+ASML, Amsterdam
+€1,721.40: record close, 30 June 2026
+
+back to
+April levels
+
+1,600
+1,400
+
+Q4 2025 bookings €13.2bn
+1,215
+
+1,200
+1,000 €921.40: end of 2025
+800
+600
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, Euronext Amsterdam. Andra Markets arithmetic.
+
+Exhibit C. ASML and its peers at 14 December 2026
+
+Company
+
+Close
+
+2026
+
+From 2026 high Note
+
+ASML (Amsterdam)
+
+€1,214.60
+
++31.8%
+
+−29.4% ≈29x 2026 EPS, our estimate
+
+ASML (Nasdaq ADR)
+
+$1,271.57
+
++18.9%
+
+−36.1% in dollars
+
+Applied Materials
+
+$297.27
+
++15.7%
+
+−58.9% deposition, etch
+
+Lam Research
+
+$174.49
+
++1.9%
+
+−59.7% etch; at its 2026 low
+
+KLA
+
+$135.30
+
++11.4%
+
+−55.2% inspection
+
+TSMC (ADR)
+
+$323.20
+
++6.4%
+
+−33.5% ASML’s largest customer
+
+PHLX Semiconductor index
+
+8,886.08
+
++25.5%
+
+−39.3%
+
+Source: Yahoo Finance daily closes (split-adjusted); highs are 2026 closing highs. The multiple is an Andra Markets estimate, not a
+consensus forecast.
+
+Exhibit D. The calendar for ASML
+
+Date
+
+Event
+
+Why it matters
+
+17 Dec
+
+Micron fiscal Q1 results
+
+memory spending, the year’s growth engine
+
+Pending
+
+US defence bill with the MATCH Act
+
+DUV sales and service in China
+
+Mid-Jan 2027
+
+TSMC Q4 results and 2027 capex
+
+the largest EUV buyer’s budget
+
+Late Jan 2027
+
+ASML Q4 results (expected)
+
+€14.2-15.2bn guide; first 2027 view
+
+10 Jun 2027
+
+ASML Capital Markets Day
+
+longer-term targets
+
+Sources: ASML releases; Micron; Reuters via The Edge (9 December 2026); EUobserver (11 December 2026). Dates marked expected
+are not yet announced.
+
+9.0 Our Reading
+accumulate
+
+Accumulate on weakness
+
+ASML’s order book has rarely been stronger and its shares have rarely been this far from the business.
+We would accumulate on weakness, with the position sized for the chance that the MATCH Act passes,
+and add if the January results confirm growth in 2027. The case breaks if AI spending slows enough
+for customers to defer the 2027 and 2028 slots they are now fighting for.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASML IN 2026
+
+5 OF 6
+
+risk: MATCH
+passes
+
+reading: sold out for 2027, priced for doubt. accumulate on weakness;
+the risk to size is Washington, not demand
+Methodology and Source Notes
+Method. This report is based on ASML’s results releases and presentations for the fourth quarter of 2025 and the first three quarters of
+2026, filed with the SEC on Form 6-K. Backlog and bookings are the last figures ASML published (end of 2025). The EUV and DUV
+split, the Mistral AI gain, the growth rates by segment, the High-NA customer timetable and the request for 2029-2030 orders are from
+the October investor call as summarised by the press and Andra Markets 2026-39, not from a transcript we have checked. China’s
+shares are as reported in the press and by 2026-39; quarterly shares are of system sales. The MATCH Act, Bernstein’s estimate and the
+House vote are from Reuters via The Edge and EUobserver. Implied system sales, the exit rate, the 2026 earnings estimate, the
+multiple and market value (on about 383 million shares) are Andra Markets calculations. Share prices are Yahoo Finance daily closes.
+Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. ASML Holding (results of 28 January, 15 April, 15 July and 14 October 2026, Form 6-K via SEC EDGAR); Intel
+(release of 29 October 2026); Yahoo Finance; Reuters via The Edge Malaysia; EUobserver; South China Morning Post; cnyes.com;
+Andra Markets 2026-39, 2026-75, 2026-92, 2026-135, 2026-138 and 2026-236.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASML IN 2026
+
+6 OF 6

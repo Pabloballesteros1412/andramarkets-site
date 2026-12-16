@@ -1,0 +1,887 @@
+A ndra M arkets · G lobal M arkets R esearch
+Markets · United States
+
+Thematic Research
+
+Report No. 2026-145 · Wednesday, 25 November 2026
+
+M arket S ession · E quities , C redit and R ates
+
+Down 3%, Then Flat: The
+‘Jensen Put’ Fails and Credit
+Does Not Bounce
+Wall Street opened the last full session before Thanksgiving with the S&P 500 down 3.2%
+and the Nasdaq down 4.6%, erasing all of Monday’s record rally, and closed it almost
+unchanged, with the Dow higher. Nvidia has now returned about 40% of its one-day gain,
+the cost of insuring Oracle’s debt hit a record and CoreWeave’s bonds yield above 17%.
+This report reconstructs the session hour by hour, updates the closing figures left open in
+our Monday note, and asks which part of the day carried the information: the equity
+recovery or the credit market that did not join it.
+Global Markets Research · Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The S&P 500 fell as much as 3.2% within twenty minutes of the open, to 6,970,
+
+Nasdaq low:
+18% off record
+
+a round trip
+
+and finished about 0.25% lower near 7,183; the Nasdaq Composite fell as much as 4.6% and closed
+down about 0.6%; the Dow erased a loss of more than 1,100 points to end roughly 0.45% higher, above
+50,200 (closing prints preliminary). The morning combined a third day of selling in chips after Asia’s
+reversal, core PCE inflation at a three-year high, new tariff proposals on 14 economies and record
+credit-default-swap spreads on Oracle and CoreWeave. The afternoon recovery came on thin preholiday volume, with ten-year Treasury yields falling about seven basis points despite the hot inflation
+print, as money left technology for bonds and for the rest of the equity market. Nvidia still closed
+almost 4% lower, about 9.5% below Monday’s close. The index recovered; the stocks and the debt that
+caused the fall did not.
+S&P 500 intraday low
+
+N vidia , two days
+
+O racle 5- year CDS
+
+10- year T reasury
+
+−3.2%
+
+−9.5%
+
+356 bp
+
+≈ 4.82%
+
+closed about −0.25%
+
+≈ $380bn of $950bn
+
+record; +17 bp
+
+−7 bp on a hot PCE
+
+−3.2% at 9:48,
+−0.25% at 4:00
+
+Exhibit 1. Wednesday ’s session : reported intraday readings of the three main indexes (% change from
+Tuesday ’s close , Eastern Time )
+S&P 500
+
+Nasdaq Composite
+
+Dow Jones
+
+Dow turns positive
+
++1%
+
++0%
+
++0.45%
+
+zero line
+
+−0.25%
+−0.6%
+
+-1%
+
+V-shaped,
+but not for
+the Nasdaq
+
+-2%
+
+-3%
+
+the whole fall erased in four hours
+
+-4%
+
+9:48: Nasdaq −4.4%, VIX 33.7
+-5%
+9:30
+
+10:30
+
+11:30
+
+12:30
+
+13:30
+
+14:30
+
+16:00 ET
+
+Sources: snapshots reported by CNBC, AP, Yahoo Finance, The Motley Fool, MLQ and Sell The News at the times shown; lines join
+reported readings and are not tick data. Session lows per CNBC: S&P 500 −3.2%, Nasdaq −4.6%, Dow −2.2%. Closing changes
+preliminary (Yahoo Finance, CNBC).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ‘JENSEN PUT’ FAILS ITS FIRST TEST
+
+1 OF 7
+
+1.0 The Session, Hour by Hour
+
+futures −3%
+before the data
+
+From a 1,100-point loss to a gain
+
+The selling began in Asia and was in the futures before any US data. At 5:44 a.m. Eastern, Nasdaq-100
+futures were down 2.55% and S&P 500 futures 1.54%; by 7:16 a.m. Nasdaq futures were off 3.03%. At
+8:19 a.m. the administration’s tariff proposal reached the wires, and at 8:30 a.m. the Bureau of
+Economic Analysis reported core PCE at 3.3% and third-quarter growth revised to 4.3% (Andra
+Markets 2026-144). The cash open did the rest: at 9:48 a.m. CNBC had the Nasdaq down 4.4%, the
+S&P 500 down 3.1% and the Dow down 1,039 points, with the VIX at 33.70 from a 26.36 close; CNN
+reported a print as high as 35. The S&P 500 traded as low as 6,970.11 and the Nasdaq 22,632.40, and
+the Nasdaq-100 briefly sat 20% below its record close, the conventional definition of a bear market.
+Then it turned. By 12:32 p.m. the S&P’s loss was 1.45%; by 1:02 p.m. the Dow was positive; at 2:21
+p.m. the S&P was down 0.14% and the Dow up 0.63%. The Dow’s range from low to close was about
+1,300 points, or 2.7% (Andra Markets arithmetic from a low of 48,913.74). US markets are closed on
+Thursday and shut at 1 p.m. on Friday.
+
+1.5 Three Days in Context
+
+138 update:
+final closes
+
+Monday’s final numbers, and what is left of them
+
+Our Monday note was written at mid-session (Andra Markets 2026-138), so the record should be
+completed. On Monday 23 November the S&P 500 closed up 4.73% at 7,237.17 and the Nasdaq up
+6.51% at 24,090, their best day since 9 April 2025; Nvidia closed up 31.48% at $165.05, adding
+roughly $950 billion of market value, the largest one-day gain for any company. On Tuesday the S&P
+500 slipped 0.50% to 7,201.09 and the Nasdaq 1.48% to 23,733.54, while the Dow rose 0.85% to
+50,018.70 and 346 of the S&P’s 500 members advanced. Wednesday took the S&P to about 7,183. On
+our arithmetic the index is still up about 3.9% on the week, from an implied Friday close near 6,910,
+having lost 8.6% the week before; across the eight sessions it is down about 5%. For November it is
+down roughly 7%, and Fox Business notes that both the S&P 500 and the Nasdaq are on course for
+their worst November since 2008. Measured from the record closes of 6 October, 7,819 and 27,600, the
+S&P finished about 8.1% lower and the Nasdaq about 14.5% lower.
+Exhibit 2. Daily change in the S&P 500 and the Nasdaq Composite this week (%)
+S&P 500 (%)
++7%
++6%
++5%
++4%
++3%
++2%
++1%
++0%
+-1%
+-2%
+
+Nasdaq Composite (%)
++6.51%
+
+one day up, two days of giving back
+
++4.73%
+
+-0.25%
+
+-0.50%
+-1.48%
+Tue 24 Nov
+
+Mon 23 Nov
+
+-0.60%
+
+Wed 25 Nov
+
+Sources: closing data via CNBC, Zacks, Anadolu; Wednesday preliminary (S&P 500 about −0.25%, Nasdaq about −0.6%).
+
+Exhibit 3. Distance from the 6 October record close (%)
+At Wednesday’s low (%)
+
+At Wednesday’s close (%)
+
+0%
+-5%
+
+-8.1%
+
+-10%
+
+-10.9%
+-15%
+
+bear market = −20%
+
+-20%
+
+VIX: 26.4 →
+33.7 → 27.8
+
+-14.5%
+-18.0%
+
+-25%
+
+S&P 500
+
+Nasdaq Composite
+
+Sources: record closes of 7,819 (S&P 500) and 27,600 (Nasdaq Composite) per The Company Chronicle; session lows of 6,970.11 and
+22,632.40 per Yahoo Finance via MLQ; closes approximate. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ‘JENSEN PUT’ FAILS ITS FIRST TEST
+
+2 OF 7
+
+week: +3.9%
+after −8.6%
+
+2.0 Nvidia: The ‘Jensen Put’
+
+≈ $380bn
+given back
+
+Forty per cent of the rally returned in two sessions
+
+Nvidia fell as much as 8.6% in the first minutes and closed almost 4% lower, near $149, after losing
+5.86% to $155.38 on Tuesday. Monday’s close of $165.05 implies a Friday close of about $125.53, so
+the reinstatement of Jensen Huang added about $39.50 a share; the two sessions since have removed
+about $15.75, or 40% of it (Andra Markets arithmetic). Using the roughly 24 billion shares implied by
+Monday’s $950 billion gain, that is about $380 billion returned, leaving a market value near $3.6
+trillion. Nomura’s Charlie McElligott gave the day its phrase: the ‘Jensen put’, the idea that Huang’s
+return supports the stock and the wider trade, does not fix tightening financial conditions. ‘What did
+Monday change? Not much,’ he wrote, citing higher rates, wider credit spreads and volatility; one
+investor quoted in his note said that Huang now ‘has to be 100% clean’, because a second failure
+would leave ‘an even higher cliff’. The legal calendar is unchanged (Andra Markets 2026-132 and
+2026-136): Huang testifies to Congress next week, Nvidia has still not filed its quarterly report with
+the SEC, and on Tuesday night President Trump told the New York Post a pardon was ‘always an
+option’, while adding he did not think one would be necessary.
+
+‘what did
+Monday change?’
+
+Exhibit 4. Nvidia : from the reinstatement to Wednesday ’s close ($ per share )
+
+40% of Monday’s gain is gone
+
+Nvidia share price ($)
+$200
+
+$165.05
+$150
+
+$155.38
+
+$142.00
+
+$149.30
+
+Wed 25 low
+
+Wed 25 close
+
+$125.53
+
+$100
+$50
+$0
+
+Fri 20 (implied)
+
+Mon 23
+
+Tue 24
+
+Sources: closes of $165.05 (23 Nov) and $155.38 (24 Nov) via CNBC and Benzinga; Friday implied from Monday’s +31.48%; Wednesday
+low from the reported −8.6% (Fox Business) and close from ‘down almost 4%’ (Yahoo Finance), both approximate.
+
+2.5 Chips and Asia
+
+SOX: −40%
+since June
+
+Tuesday’s record rally, reversed in a day
+
+The trigger came from Asia, where Tuesday’s relief rally was returned almost in full. South Korea’s
+Kospi fell 6.16% to 4,697.51, a day after rising 6.32% to 5,006.03, and triggered a sell-side circuit
+breaker at 9:09 a.m. Seoul time. Taiwan’s Taiex fell as much as 8% before closing down 4.80% at
+38,195.43, after Tuesday’s 9% gain. Japan’s Nikkei lost 2.78% to 57,011.62, and the Shanghai
+Composite fell 1.5% to its lowest in more than a year. Single stocks were far worse: SoftBank Group
+fell 14.8%, Advantest 12.9% and Tokyo Electron 12.5%, and the Korean memory makers Samsung
+Electronics and SK Hynix fell between 7% and 11% depending on the source. In the US, the
+Philadelphia Semiconductor Index had dropped 7.88% on Tuesday, when Micron fell 11%, AMD
+almost 9% and Analog Devices 17.4% after results, and was down a further 6-7% at Wednesday’s
+worst. NBC reports the index is more than 40% below its June peak and memory stocks about 60%
+below. For chip stocks this is no longer a correction measured from October; it is a five-month bear
+market.
+Exhibit 5. Asia on Wednesday : indexes and the largest AI-linked decliners (% change )
+Kospi (South Korea)
+
+Tuesday’s rally, returned
+
+-6.2%
+
+Taiex (Taiwan)
+
+-4.8%
+
+Nikkei 225 (Japan)
+
+-2.8%
+
+single stocks: far worse ↓
+
+Shanghai Composite
+SoftBank Group
+
+-1.5%
+
+-14.8%
+
+Advantest
+
+-12.9%
+
+Tokyo Electron
+
+-12.5%
+-16%
+
+-12%
+
+-8%
+
+-4%
+
+0%
+
+Sources: AP, Al Jazeera, CNBC, Central News Agency via MLQ. Index closes; single-stock moves as reported at the Tokyo close.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ‘JENSEN PUT’ FAILS ITS FIRST TEST
+
+3 OF 7
+
+Kospi: +6.3%
+then −6.2%
+
+3.0 Credit Did Not Bounce
+
+Oracle 356bp:
+a record
+
+Record spreads on the companies that borrow to build
+
+The most important numbers of the day were not in the equity market. Reuters reported that Oracle’s
+five-year credit default swap widened 17 basis points to a record 356, that SoftBank’s rose about 24 to
+501, the widest since October 2022, and that CoreWeave’s reached 1,314, from 1,167 a month earlier, a
+level that implies a 68% probability of default within five years; S&P Global Market Intelligence data
+showed record spreads for Alphabet and SpaceX too. In cash terms, insuring $10 million of debt for a
+year costs about $356,000 for Oracle, $501,000 for SoftBank and $1.31 million for CoreWeave.
+CoreWeave’s 9.75% notes due 2031 fell 3.75 points to 76.3 cents on the dollar, a yield above 17%,
+with no default, covenant breach or missed payment reported; the company carried about $35.6 billion
+of debt at mid-year against capital spending guidance of $35-39 billion for 2026. Oracle’s shares
+touched a 52-week low of $99.34. SoftBank’s are down nearly 40% in November and 69% from their
+June peak. Equity investors are debating the return on AI investment; lenders are repricing the
+financing that pays for it, and unlike the indexes, none of these spreads was reported to have recovered
+in the afternoon. This is the channel the Fed flagged in its warning on opaque AI debt (Andra Markets
+2026-135).
+
+CoreWeave: 68%
+implied default
+
+Exhibit 6. Five -year credit default swap spreads on AI-linked borrowers (basis points )
+October reference (bp)
+
+$1.31m a year per $10m insured
+
+25 November (bp)
+
+1,750
+1,500
+1,250
+1,000
+
+Oracle: a record
+
+widest since Oct 2022
+
+750
+500
+250
+
+356
+
+288
+
+1,167
+
+1,314
+
+501
+
+432
+
+0
+
+Oracle
+
+SoftBank Group
+
+CoreWeave
+
+Sources: Reuters (Markit; S&P Global Market Intelligence) via FourWeekMBA, Disruption Banking and BigGo Finance, 25 Nov 2026.
+Reference levels: Oracle’s previous record 288 bp; SoftBank 432 bp on 20 Oct (Bloomberg via The Edge); CoreWeave 1,167 bp a month
+earlier.
+
+3.5 Anthropic: Below $83, Then Above
+
+An outlier inside the AI sell-off
+
+Anthropic, which priced its record initial public offering at $83 on 18 November and traded as high as
+$115 on its debut, closed below the offer price for the first time on Tuesday, at $81.91, down 6.5%,
+with its market value briefly under $1 trillion. On Wednesday it fell as low as $73.85, 11% below the
+offer and 36% below the debut high (Andra Markets arithmetic), before reversing: at 2:21 p.m. it was
+up 4.6% at $85.67, and CNN described it as an outlier among AI stocks; we do not have a confirmed
+closing print. NBC called it an early beneficiary of the afternoon’s renewed optimism. The swing says
+more about a week-old listing with a thin float than about fundamentals, but the level matters, because
+the companies that took part in the $26 billion private placement alongside the offering, among them
+Micron, AMD and Broadcom, were among Tuesday’s heaviest fallers (Andra Markets 2026-127, 2026128 and 2026-130). Disclosure: this report was prepared with the assistance of Claude, an AI model
+developed by Anthropic. That is a conflict of interest in any discussion of Anthropic’s shares, and
+readers should weigh this section accordingly.
+Exhibit 7. Anthropic : from the offer price to Wednesday afternoon ($ per share )
+
+$73.85 → $85.67 in one session
+
+Anthropic share price ($)
+$140
+$120
+$100
+$80
+$60
+$40
+$20
+$0
+
+$111.50
+
+$115.00
+
+$83.00
+
+IPO price
+
+First trade
+
+Debut high
+
+$81.91
+
+$73.85
+
+Tue 24 close
+
+Wed 25 low
+
+$85.67
+
+Wed 2:21 p.m.
+
+Sources: IPO price and debut range via AP, Anadolu and Coffee Grounds; Tuesday close via CNBC; Wednesday low and 2:21 p.m. quote
+via Yahoo Finance and MLQ. No closing price confirmed at the time of writing.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ‘JENSEN PUT’ FAILS ITS FIRST TEST
+
+4 OF 7
+
+$73.85 low,
+$83 offer
+
+4.0 Earnings: Good News Was Not Enough
+
+HP: +10%
+
+Dell, HP, Workday, Ambarella and Deere
+
+Tuesday night’s results showed how the market is treating AI exposure. Dell reported third-quarter
+adjusted earnings of $9.45 a share on revenue of $54.94 billion, against $6.59 and $49.32 billion
+expected, raised its fiscal 2027 revenue forecast to $202 billion from $192 billion and authorised a $25
+billion buyback; the shares fell 5.4%. A beat of that size, 43% on earnings and 11% on revenue on our
+arithmetic, followed by a fall, is a statement about positioning and about the financing of its customers,
+not about Dell’s quarter. HP, a maker of PCs and printers with little AI-server exposure, rose about
+10% after fourth-quarter revenue of $16 billion topped estimates and its profit forecast suggested a
+better handle on memory costs. Workday fell about 9-10% as a softer subscription outlook outweighed
+a beat. Ambarella dropped about a third after weak sales guidance tied to the memory squeeze and
+downgrades from Bank of America and Morgan Stanley. Deere swung from a 5% pre-market loss to a
+3% midday gain on a cautious farm outlook. The stocks that rose were the ones furthest from the datacentre build-out.
+
+Dell: beat,
+raise, −5.4%
+
+Exhibit 8. Selected US movers on Wednesday (% change )
+
+Dell raised guidance and fell anyway
+
+HP Inc.
+
++10.0%
+
+Nvidia (close, approx.)
+
+-3.9%
+
+Oracle (2:21 p.m.)
+
+-3.7%
+
+Dell Technologies
+
+-5.4%
+
+Micron (2:21 p.m.)
+
+-5.4%
+
+Workday
+Ambarella (pre-market)
+
+-9.3%
+-33.1%
+-35%
+
+-30%
+
+-25%
+
+-20%
+
+-15%
+
+-10%
+
+-5%
+
++0%
+
++5%
+
++10%
+
++15%
+
+Sources: Fox Business (HP, Dell, Workday); MLQ/Yahoo Finance quotes at 2:21 p.m. ET (Oracle, Micron); Yahoo Finance (Nvidia close,
+approximate); CNBC via Swingfolio (Ambarella, pre-market). Readings are from different times of day, as labelled.
+
+4.5 The Rotation
+
+A market of stocks, not a stock market
+
+Beneath the index, money moved rather than left. By early afternoon most S&P sectors were higher;
+CNN reported buying in materials, real estate and energy, the Russell 2000 was up about 0.8% an hour
+before the close while the Nasdaq was down 0.9%, and the Dow, with little semiconductor weight,
+closed up for a second day. Tuesday had the same shape: nine of eleven sectors rose, health care by 3%
+and consumer staples by 1.7%, after strong retail earnings, while the S&P fell because of its largest
+members. Deutsche Bank’s Jim Reid described it as a return to ‘the rotation trade rather than the
+indiscriminate sell-off’ of late last week. That distinction is the constructive reading of the day: last
+week gold, copper and bitcoin fell with equities in a liquidation (Andra Markets 2026-138), whereas
+on Wednesday the selling was confined to one theme. The limit of the argument is arithmetic: the index
+cannot rise for long while its heaviest sector falls.
+
+5.0 Bonds, the Dollar, Gold, Oil and Bitcoin
+
+growth fear >
+inflation fear
+
+Yields fell on a hot inflation report
+
+Our Monday note ended with a question: whether bonds would keep hedging stocks depended on
+whether the market feared growth or inflation more. Wednesday gave an answer. On a morning when
+core inflation beat forecasts, GDP was revised up almost a point and futures priced a December hike at
+about 98% and a January one at 63%, the ten-year Treasury yield fell about seven basis points to
+roughly 4.82%, from 4.904%, the two-year fell more than eight to 4.588% and the thirty-year about
+five to 5.235%. Investors bought duration because they were selling technology, not because the data
+were benign. Freddie Mac’s 30-year mortgage rate eased to 7.21% from 7.28%. Elsewhere the moves
+were small: the dollar index was little changed near 103.9, gold slipped about 0.5% to $3,575, West
+Texas crude rose about 2% to $83.77 and bitcoin held near $59,800.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ‘JENSEN PUT’ FAILS ITS FIRST TEST
+
+5 OF 7
+
+Russell +0.8%,
+Nasdaq −0.6%
+
+5.5 Why It Turned
+
+Thin volume, a holiday and no new information
+
+Nothing happened at 10:30 a.m. to justify a three-point recovery. No data were released, no official
+spoke, and the Beige Book at 2 p.m. said only that eight of twelve districts grew and that costs are
+outrunning prices. The recovery is better explained by mechanics: light volume before a holiday, an
+index 10.9% below its record at the low, back inside correction territory, a VIX above 33 that invites
+sellers of volatility, and month-end rebalancing after a 7% fall. SWBC’s Chris Brigati wrote that the
+market is ‘not out of the woods’ and that none of the questions about the return on AI capital spending
+has been resolved by Huang’s return. We would add a narrower observation. The three things that fell
+hardest in the morning, chip shares, AI-linked credit and Nvidia itself, are the three that recovered
+least.
+
+6.0 What to Watch
+
+no catalyst
+for the turn
+
+A half session, then a heavy fortnight
+
+Friday’s shortened session will be thin and should be read with caution. The following week brings the
+House hearings on Nvidia on 1-2 December, with Huang due to testify, and any filing of the delayed
+quarterly report; the November jobs report on 4 December; and then the Fed on 9 December, where the
+debate is a quarter point or a half. Credit is the indicator to follow in the meantime: Oracle at 356 basis
+points and CoreWeave above 1,300 are the levels to beat.
+
+7.0 Our Reading
+
+1-2 Dec:
+the hearings
+
+The bounce is in the index; the stress is in the financing
+
+Wednesday looked like a non-event at the close and was not one. The market fell back into correction
+territory, found buyers there, and recovered on no news and little volume; that tells us there is demand
+at a 10% correction and that the rest of the market, from health care to small caps, is not being sold.
+But the reinstatement rally has lost 40% of its value in two days, Asia returned Tuesday’s gains in a
+single session, Dell could not rise on a large beat and a raised forecast, and the cost of insuring the debt
+of the companies that borrow to build data centres reached records and stayed there. With core inflation
+at 3.3%, growth at 4.3% and a rate rise two weeks away, financial conditions are tightening into the
+part of the market that most needs cheap money. On our arithmetic Nvidia is still about 19% above its
+pre-reinstatement level and the S&P 500 about 8% below its record, so both the optimists and the
+pessimists retain room to be wrong. This is analysis, not investment advice.
+Exhibit A. Closing table (Wednesday preliminary)
+
+Index
+
+Mon 23 Nov
+
+Tue 24 Nov
+
+Wed 25 Nov
+
+Wed low
+
+S&P 500
+
+7,237.17 (+4.73%)
+
+7,201.09 (−0.50%)
+
+≈ 7,183 (≈ −0.25%)
+
+6,970.11 (−3.2%)
+
+Nasdaq Composite
+
+24,090 (+6.51%)
+
+23,733.54 (−1.48%)
+
+≈ 23,590 (≈ −0.6%)
+
+22,632.40 (−4.6%)
+
+Dow Jones
+
+49,595 (implied)
+
+50,018.70 (+0.85%)
+
+≈ 50,240 (≈ +0.45%)
+
+48,913.74 (−2.2%)
+
+Nvidia
+
+$165.05 (+31.48%)
+
+$155.38 (−5.86%)
+
+≈ $149 (≈ −3.9%)
+
+≈ $142 (−8.6%)
+
+Anthropic
+
+n/a
+
+$81.91 (−6.5%)
+
+$85.67 at 2:21 p.m.
+
+$73.85
+
+Sources: CNBC, Yahoo Finance, AP, Zacks, Benzinga, MLQ, Business Upturn. Wednesday closing levels are preliminary and sources
+differ by a few points; Dow Monday close implied from Tuesday’s change.
+
+Exhibit B. Calendar
+
+Date
+
+Event
+
+Why it matters
+
+Thu 26 Nov
+
+US markets closed
+
+Thanksgiving
+
+Fri 27 Nov
+
+Half session (close 1 p.m. ET)
+
+thin volume; month-end flows
+
+1-2 Dec
+
+House hearings on Nvidia
+
+Huang’s testimony
+
+4 Dec
+
+November jobs report
+
+last labour data before the Fed
+
+8-9 Dec
+
+FOMC
+
+25 or 50 basis points
+
+10 Jan 2027
+
+US-China truce expires
+
+tariff escalation clause
+
+Sources: exchange, congressional, BLS and Federal Reserve schedules.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ‘JENSEN PUT’ FAILS ITS FIRST TEST
+
+6 OF 7
+
+the verdict
+
+Exhibit C. Cross-asset snapshot
+
+Asset
+
+Level
+
+Move
+
+Note
+
+10-year Treasury yield
+
+≈ 4.82-4.85%
+
+−5 to −7 bp
+
+from 4.904% on Tuesday
+
+2-year Treasury yield
+
+4.588%
+
+−8 bp
+
+despite ~98% hike odds
+
+30-year Treasury yield
+
+5.235%
+
+−5 bp
+
+VIX
+
+27.8 (3:08 p.m.)
+
+high 33.7
+
+Tuesday close 26.36
+
+Russell 2000
+
+2,705.65 (3:08 p.m.)
+
++0.8%
+
+small caps led
+
+Gold
+
+$3,575
+
+−0.5%
+
+WTI crude
+
+$83.77
+
++2.1%
+
+Bitcoin
+
+≈ $59,800
+
++0.3%
+
+Dollar index
+
+103.91 (9:44 a.m.)
+
++0.1%
+
+Sources: CNBC; Yahoo Finance quotes at the times shown; MLQ.
+
+reading: the S&P fell 3.2% and closed flat, but Nvidia is down 9.5% in
+two days, Dell fell on a beat and Oracle’s CDS is at a record. the index
+bounced; the financing did not
+Methodology and Source Notes
+Method. This report reconstructs the US session of 25 November 2026 from time-stamped market reports by CNBC, the Associated
+Press, Reuters, Yahoo Finance, Fox Business, CNN, NBC News, ABC News, The Motley Fool and MLQ, with Asian closes from AP,
+Al Jazeera and Central News Agency and credit data from Reuters citing Markit and S&P Global Market Intelligence. The intraday
+chart joins reported readings and is not tick data. Wednesday’s closing levels are preliminary: sources published within minutes of the
+close differ by a few points, and Nvidia’s and Anthropic’s closing prices are approximate or unconfirmed as stated. Calculations
+marked Andra Markets arithmetic use rounded published figures. Conflict of interest: this report was prepared with the assistance of
+Claude, an AI model developed by Anthropic, a company whose shares are discussed here. Data as of the evening of 25 November
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. CNBC; Associated Press; Reuters; Yahoo Finance; Fox Business; CNN; NBC News; ABC News; Bloomberg (via
+Yahoo Finance); The Motley Fool; Zacks; Benzinga; Anadolu; Al Jazeera; Central News Agency; MLQ; FourWeekMBA; Disruption
+Banking; FinancialMarkets.com; BigGo Finance; Swingfolio; Freddie Mac; Federal Reserve (Beige Book); Andra Markets 2026-127,
+2026-128, 2026-130, 2026-132, 2026-135, 2026-136, 2026-138 and 2026-144.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ‘JENSEN PUT’ FAILS ITS FIRST TEST
+
+7 OF 7

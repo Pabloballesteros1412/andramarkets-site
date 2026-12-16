@@ -1,0 +1,830 @@
+Andra Markets · Global Markets Research
+FX · Japan
+
+Thematic Research
+Report No. 2026-232 · Tuesday, 15 December 2026
+
+Analysis · The yen before the Bank of Japan, 18 December
+
+162 and Counting: Tokyo’s Line
+in the Sand, and Why It Is
+Harder to Hold Now
+The dollar touched 162 yen on Monday, the highest since Tokyo’s joint intervention in July.
+Japan has spent ¥27 trillion defending the yen this year, a hike to 1.5% is all but priced,
+and the bets that made past interventions bite have gone. This report sets the history beside
+the levels, the rate gaps, positioning and the carry trade.
+Global Markets Research · FX Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The dollar closed at 161.80 yen on Monday 14 December after touching 161.99,
+¥27.13 trn,
+six days
+
+its highest since 29 July, when it reached 163.86 and the Ministry of Finance sold dollars for three days
+alongside the US Treasury. Japan has intervened on six days this year and spent ¥27.13 trillion, more
+than in 2022 and 2024 combined. The Tankan published on Monday was strong, with large
+manufacturers at +27, and a Bank of Japan hike to 1.5% on Friday is close to fully priced, so the
+meeting is unlikely to rescue the yen on its own. Three things make a defence harder than in July:
+speculators are no longer short the yen, the two-year rate gap has widened since then, and Japan’s most
+liquid reserves are now worth about one July-sized operation and a half. Our reading: the next line is
+163–164, intervention there would buy weeks rather than a turn, and the turn needs the US side to
+move.
+USD/JPY, 14 Dec close
+
+Intervention in 2026
+
+US–Japan 2-year gap
+
+CFTC net yen futures
+
+161.80
+
+¥27.13trn
+
+2.94pt
+
+40.6k long
+
+high 161.99; July line
+163.86
+
+six days, Apr–May and
+Jul–Aug (MoF)
+
+11 Dec; 2.73pt at the July
+intervention
+
+8 Dec; 139.7k long on 24
+Nov
+
+Exhibit 1. USD/JPY since January 2025 with this year’s intervention levels (yen per dollar; US two-year yield
+minus Japan two-year yield in points below)
+USD/JPY (R1) 161.80
+170.00
+163.86, 29 Jul
+160.23, 29 Apr
+
+161.80
+
+160.00
+
+intervention, Apr–May
+low 140.8, April 2025
+
+150.00
+
+and Jul–Aug
+
+140.00
+
+US 2-year minus Japan 2-year yield (points)
+
+gap wider
+than in July
+
+2.0
+0.0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+FRED H.10, MOF, YAHOO FINANCE, DAILY, 02JAN2025-14DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Federal Reserve H.10 noon buying rates via FRED (DEXJPUS), daily, 2 January 2025 to 11 December 2026; 14 December New
+York close from Yahoo Finance (JPY=X). Ministry of Finance intervention dates. Lower panel: FRED DGS2 minus Ministry of Finance
+constant-maturity 2-year JGB yield, Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+162 AND COUNTING
+
+1 OF 6
+
+14 Dec high
+161.99
+
+Tankan +27
+(+24 in Sep)
+
+Jul 2026:
+163.86, then
+¥15.4 trn
+
+1.0 Back at the Line
+4½-month high
+
+Katayama:
+‘decisive steps’
+
+A strong Tankan, a weaker yen
+
+The yen has lost ground for three straight weeks. The dollar rose from 157.8 at the start of November
+to 161.80 on Monday, when it touched 161.99, the highest since the joint intervention of 30 July.
+Nothing on Monday was bad news for Japan. The Bank of Japan’s Tankan showed large
+manufacturers’ sentiment rising to +27 from +24, above the +21 they had forecast in September, and
+large non-manufacturers at +36, a strong set that MUFG said left a hike on Friday almost fully priced.
+The yen did not move on it. Companies in the survey assume 155.36 yen per dollar for the fiscal year,
+six yen stronger than the market, which is one more reason Tokyo calls the move excessive.
+The warnings have kept pace. Finance Minister Satsuki Katayama has said Japan will take decisive
+steps without hesitation when needed and discussed the yen with US Treasury Secretary Scott Bessent
+on 3 December (Andra Markets 2026-161). Atsushi Mimura, the vice minister for international affairs,
+said on 11 December that markets were overreacting to well-telegraphed news. Words, so far, without
+action: Tokyo has confirmed no operation since 3 August. Market commentary puts the zone where
+action becomes likely at 162 to 164.
+
+1.5 What Tokyo Has Spent
+
+first since
+1998, in 2022
+
+firms assume
+155.36 for
+FY2026
+
+Mimura: markets
+overreacting
+
+Eleven days in four years
+
+The Ministry of Finance publishes every operation. Since September 2022 it has sold dollars on
+thirteen days in six episodes, for ¥51.6 trillion, about $330 billion at the rates of the day. The
+operations have grown: ¥9.19 trillion over three days in 2022, ¥15.32 trillion over four in 2024 and
+¥27.13 trillion over six this year, the largest single day being ¥7.98 trillion on 30 July. The pattern is a
+big first day followed by smaller follow-ups, used to punish traders who buy the dip in the dollar. Both
+episodes this year came after a fast run to a new high, which is why the market reads 163.86 as the
+current line.
+
+2022: ¥9.19 trn
+2024: ¥15.32 trn
+2026: ¥27.13 trn
+
+Exhibit 2. Japan’s dollar sales by day, September 2022 to August 2026 (¥ trillion)
+
+8.0
+
+biggest day:
+¥7.98 trn,
+30 Jul 2026
+
+6.3
+
+5.9
+
+5.6
+
+6.0
+
+2026: ¥27.13 trn 8.0
+
+2024: ¥15.32 trn
+
+2022: ¥9.19 trn
+
+5.5
+4.7
+3.9
+
+4.0
+
+3.2
+
+2.8
+
+2.4
+
+1.9
+
+2.0
+0.8
+
+0.7
+
+0.0
+
+22 Sep
+2022
+
+21 Oct
+2022
+
+24 Oct
+2022
+
+29 Apr
+2024
+
+1 May
+2024
+
+11 Jul
+2024
+
+12 Jul
+2024
+
+30 Apr
+2026
+
+4 May
+2026
+
+6 May
+2026
+
+30 Jul
+2026
+
+31 Jul
+2026
+
+3 Aug
+2026
+
+Source: Ministry of Finance, Foreign Exchange Intervention Operations (amounts in units of ¥100 million, converted). All thirteen
+operations sold US dollars for yen. Colours mark the year: grey 2022, blue 2024, amber 2026.
+
+Exhibit A. Six episodes: where Tokyo stepped in and what followed (USD/JPY, noon New York)
+
+Episode (first day)
+
+Eve
+
+Spent
+
+Day 1
+
++20 sessions
+
++60 sessions What turned it
+
+22 Sep 2022
+
+144.14
+
+¥2.84trn
+
+−1.4%
+
++1.5%
+
+−9.1% second round, then US CPI
+
+21 Oct 2022
+
+149.82
+
+¥6.35trn
+
+−2.3%
+
+−5.3%
+
+−13.2% US inflation peaked
+
+29 Apr 2024
+
+157.62
+
+¥9.79trn
+
+−0.6%
+
+−0.5%
+
+−2.3% little; rate gap intact
+
+11 Jul 2024
+
+161.73
+
+¥5.53trn
+
+−1.9%
+
+−9.1%
+
+−8.1% BoJ hike, carry unwind
+
+30 Apr 2026
+
+160.23
+
+¥11.73trn
+
+−2.2%
+
+−0.6%
+
++2.1% nothing: new high in July
+
+30 Jul 2026
+
+163.86
+
+¥15.40trn
+
+−2.7%
+
+−2.8%
+
+−3.8% joint with the US
+
+Sources: Ministry of Finance (dates and amounts, all days of each episode); Federal Reserve H.10 noon rates via FRED (DEXJPUS).
+Changes are measured from the eve’s noon rate; sessions are US business days. ‘What turned it’ is the desk’s reading.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+162 AND COUNTING
+
+2 OF 6
+
+2.0 Why Intervention Buys Time
+2022/24: gap
+4.1–4.7 pts
+
+real rate
+still negative
+
+The rate gap decides
+
+The table has a clear lesson. Intervention moves the dollar two to three yen on the day and rarely more
+than 3% for a month; the lasting turns came when something else changed, US inflation in late 2022
+and a Bank of Japan hike with a US slowdown in the summer of 2024. The April 2026 operation, with
+nothing behind it, was undone within three months. What is different now is the size of the gap. In
+2022 and 2024 the US two-year yield was 4.1 to 4.7 points above Japan’s; it was 2.45 in April and 2.94
+on Friday. The yen is weaker on a narrower gap, which says the pressure is also about Japan itself: a
+policy rate of 1.25% against core inflation near 3% in Tokyo, a shrinking economy and a record budget
+(Andra Markets 2026-141).
+The gap has also moved the wrong way since July. The Federal Reserve raised its range to 4.00–4.25%
+on 9 December and the US two-year yield rose from 4.22% on 29 July to 4.74% on Friday, while
+Japan’s rose from 1.49% to 1.80%. Each Bank of Japan hike has been matched or beaten by the Fed,
+which is why the dollar has gained 3.2% against the yen this year despite two hikes in Tokyo.
+
+now: 2.94
+
+Fed 4.00–4.25%
+after 9 Dec
+
+Exhibit 3. The US–Japan two-year yield gap on the eve of each intervention, and now (percentage points)
+4.08
+
+Sep 2022
+
+half the gap
+of 2024
+
+Oct 2022
+
+4.64
+
+Apr 2024
+
+4.66
+4.28
+
+Jul 2024
+2.45
+
+Apr 2026
+
+2.73
+
+Jul 2026
+
+2.94
+
+11 Dec 2026
+0.00
+
+1.00
+
+2.00
+
+3.00
+
+4.00
+
+5.00
+
+Sources: FRED (DGS2, US Treasury 2-year constant maturity); Ministry of Finance (2-year JGB constant-maturity yield); Ministry of
+Finance intervention dates. The April 2026 eve uses 28 April, as Japan’s market was closed on 29 April. Andra Markets arithmetic.
+
+Nikkei −18.9%
+from its record
+
+A weak yen is also no longer lifting Japanese shares the way it did in 2024. The Nikkei 225 rose 1.9%
+on Monday after the Tankan, to 58,683.56, but it is 18.9% below its record of 72,366.34 set on 25 June
+(Andra Markets 2026-161), and higher import costs now weigh on the domestic economy more than
+exporters gain abroad. For the Ministry, the cost of a weak yen is rising, and so is the political case for
+acting.
+
+2.5 Positioning
+July: 163k
+contracts short
+
+No shorts left to squeeze
+
+Intervention works best against a crowded trade. Before the July operation, speculators in Chicago yen
+futures were net short 163,412 contracts, about ¥2 trillion, and the dollar fell nearly seven yen in three
+sessions as they covered. Before the July 2024 operation they were short 184,223, the most in our data,
+and the unwinding that followed became a global sell-off. The position now points the other way.
+Speculators were net long the yen by 139,718 contracts on 24 November, and the rise to 162 has come
+largely from those longs giving up: by 8 December the net long was 40,557. BBH strategists argued on
+11 December that the intervention threat is ‘tempered by positioning’ (Andra Markets 2026-158).
+Exhibit B. Speculators’ net yen futures around each recent intervention (contracts; long yen positive)
+
+Episode
+
+Week before
+
+Net position Weeks after
+
+Net position
+
+Covered
+
+July 2024
+
+9 Jul 2024
+
+−182,033 6 Aug 2024
+
+−11,354
+
+170,679
+
+April–May 2026
+
+28 Apr 2026
+
+−102,059 5 May 2026
+
+−61,738
+
+40,321
+
+July–August 2026
+
+28 Jul 2026
+
+−163,412 4 Aug 2026
+
+−45,473
+
+117,939
+
+Now
+
+24 Nov 2026
+
++139,718 8 Dec 2026
+
++40,557
+
+longs cut 99,161
+
+Source: CFTC Commitments of Traders, legacy futures-only, Japanese yen (CME), non-commercial long minus short, positions as of
+Tuesdays. Andra Markets arithmetic. With speculators already long the yen, there is no short position for an intervention to force out.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+162 AND COUNTING
+
+3 OF 6
+
+8 Dec:
+40.6k long
+
+July: 118k
+covered
+
+In July the operation forced 117,939 contracts of short positions out within a week, which is what
+turned ¥15.4 trillion into a seven-yen fall. This time the selling would meet buyers who are already
+long, and the effect would rest on the money alone.
+Exhibit 4. Speculators’ net position in yen futures since January 2024 (thousands of contracts, long yen positive;
+weekly change below)
+Net non-commercial (R1) 41
+
+longs cut by
+99k in two
+weeks
+
+200
+41
+
+0
+
+short 184k, Jul 2024
+
+−200
+
+short 163k, Jul 2026
+
+Weekly change (thousands)
+
+100
+
+0
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+CFTC COT, WEEKLY, 02JAN2024-08DEC2026
+
+Andra Markets
+
+Source: CFTC Commitments of Traders, legacy futures-only report, Japanese yen, Chicago Mercantile Exchange (non-commercial long
+minus short), weekly to 8 December 2026. One contract is ¥12.5 million. Lower panel: Andra Markets arithmetic.
+
+3.0 The Carry Trade
+carry ≈ 2.6 pts
+a year
+
+Paid to wait, until Tokyo moves
+
+The rate gap pays anyone who borrows yen to hold dollars. At three-month Treasury bill yields of
+4.26% against a one-year JGB at 1.69%, the carry is about 2.6 points a year, or 0.7 basis points a day.
+Since the start of 2026, a long dollar position against the yen has returned 5.7% with the carry, against
+3.2% from the exchange rate alone. The interventions are what make the trade uncomfortable: the April
+operation erased 2.3 points of return in a day, and the July one 4.1 points in four sessions, more than a
+year and a half of carry.
+
++5.7% in 2026
+
+Exhibit 5. A long dollar position against the yen in 2026, with and without carry (31 December 2025 = 100)
+With carry
+
+Exchange rate only
+
+108.0
+106.0
+
+high 106.1, 29 Jul
+
+April operation: −2.3 pts
+
+105.7
+
+July: −4.1 pts
+in four days
+
+104.0
+103.2
+
+102.0
+100.0
+98.0
+96.0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: FRED (DEXJPUS noon rates; DTB3, three-month Treasury bill), Ministry of Finance (constant-maturity 1-year JGB yield as the
+yen funding rate), to 11 December, with 14 December from Yahoo Finance. Andra Markets arithmetic: daily carry on an actual/360 basis,
+before costs.
+
+deposits
+$151.6 bn
+
+Japan can afford more operations, but not unlimited ones. Its reserves were $1.17 trillion at the end of
+November, $201 billion less than at the end of 2025, according to the Ministry. Most are securities,
+largely US Treasuries; the deposits it can sell first were $151.6 billion, enough for one and a half
+operations the size of July’s, about $97 billion. Beyond that, Tokyo would have to sell Treasuries as US
+yields rise, which is why coordination with Washington matters and why the Bessent call of 3
+December was read as a signal.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+162 AND COUNTING
+
+4 OF 6
+
+reserves
+−$201 bn
+in 2026
+
+3.5 The Bank of Japan on Friday
+Ueda speaks
+after
+
+A priced hike, an unpriced message
+
+The Bank of Japan meets on 17 and 18 December and announces around midday on Friday (Andra
+Markets 2026-161). A hike to 1.5%, its third this year and the highest rate since 1995, is close to fully
+priced after the Tankan. The yen’s reaction will depend on the guidance. ‘Gradual’ language with no
+sense of where rates stop would leave the gap with the Fed where it is, and a priced hike with soft
+words is the outcome most likely to send the dollar through 163.86.
+
+decision Fri
+18 Dec, midday
+
+Exhibit C. The December Tankan: what changed for the Bank of Japan
+
+Large enterprises
+
+Sep 2026
+
+Dec 2026
+
+Change
+
+Forecast (Mar 2027)
+
+Manufacturers, business conditions
+
++24
+
++27
+
++3
+
++23
+
+Non-manufacturers, business conditions
+
++35
+
++36
+
++1
+
++31
+
+Manufacturers, output prices (rise minus fall)
+
++40
+
++40
+
+0
+
++39
+
+All enterprises, all industries
+
++21
+
++22
+
++1
+
++16
+
+154.23
+
+155.36
+
++1.13
+
+n/a
+
+Assumed USD/JPY, FY2026 (all enterprises)
+
+Source: Bank of Japan, Tankan Summary, December 2026 (211th survey), released 8:50 a.m. Tokyo time on 14 December; responses 10
+November to 11 December. Diffusion indices in percentage points.
+
+Exhibit D. Friday’s outcomes and the yen (desk scenarios, USD/JPY)
+
+Scenario
+
+Odds Message
+
+Yen
+
+Intervention risk
+
+Hike to 1.5%, ‘gradual’
+
+55% rate path unclear
+
+161–164
+
+high above 163
+
+Hike to 1.5%, hawkish
+
+35% more in 2027, neutral named
+
+toward 158
+
+low
+
+Hold at 1.25%
+
+10% wait for wages
+
+test of 163.86
+
+very high
+
+Source: Andra Markets FX Strategy Desk, consistent with the scenarios in Andra Markets 2026-161 (hawkish case toward 155 over
+weeks; a hold tests 163.86). Odds are the desk’s judgement, not market pricing.
+
+4.0 Our Reading
+line: 163–164
+
+A line, not a floor
+
+Tokyo has shown where it acts: 160.23 in April, 163.86 in July, each time after a fast move. We think
+the line is now 163–164, and that the Ministry would rather wait for the Bank of Japan on Friday and
+the thin markets of the holidays, when an operation goes further. An operation would buy weeks rather
+than a turn: the shorts that amplified July are gone, the two-year gap is wider, and the most liquid
+reserves would cover one large round. The turn needs the US side to move, through softer US data or a
+Fed that signals its last hike. Until then the carry pays holders of dollars about 2.6 points a year to sit
+through the warnings. The risk to this view is a joint operation with a public US statement, which
+would weigh more than yen alone.
+Exhibit E. The calendar for the yen
+
+Date
+
+Event
+
+What to watch
+
+16–17 Dec
+
+Ministry of Finance remarks
+
+any step beyond ‘decisive steps’
+
+17 Dec
+
+Bank of England, European Central Bank
+
+hikes expected to 4.25% and 2.75%
+
+18 Dec, midday
+
+Bank of Japan decision; Ueda
+
+1.5%; how far rates go in 2027
+
+Late Dec
+
+Holiday liquidity
+
+past operations came in fast markets
+
+End-December
+
+Ministry of Finance monthly intervention total
+
+confirms any December action
+
+Sources: Bank of Japan; Ministry of Finance (monthly intervention totals are released at the end of each month); Andra Markets 2026161 and 2026-167.
+
+reading: 163–164 is the line; an operation there buys weeks, not a
+turn. watch the BoJ’s guidance on Friday and any harder words from
+Tokyo
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+162 AND COUNTING
+
+5 OF 6
+
+turn needs
+the US side
+
+Methodology and Source Notes
+Method. Intervention dates and amounts are the Ministry of Finance’s published operations (in units of ¥100 million) and its
+international reserves data for November 2026. Exchange rates are Federal Reserve H.10 noon buying rates via FRED to 11
+December, with the 14 December New York close and intraday high from Yahoo Finance hourly data, so the last point is on a different
+basis. Japanese yields are the Ministry of Finance’s constant-maturity JGB yields, which differ by a few basis points from the
+benchmark-bond yields used in Andra Markets 2026-161; US yields are FRED DGS2, DGS10 and DTB3. Positioning is the CFTC
+legacy futures-only report (non-commercial, net). The Tankan figures are from the Bank of Japan’s December summary. Officials’
+remarks, BBH’s view, MUFG’s comment on pricing and the 162–164 zone are from secondary reporting (Reuters, ForexLive,
+FXStreet, Bloomberg). The carry calculation is illustrative, before costs, using the one-year JGB yield as the yen funding rate.
+Scenario odds and ‘what turned it’ are the desk’s judgement. Data as of 15 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Ministry of Finance (Foreign Exchange Intervention Operations; International Reserves; JGB interest rates); Bank
+of Japan (Tankan, December 2026); Federal Reserve H.10 and FRED; CFTC Commitments of Traders; Yahoo Finance; Reuters;
+Bloomberg; ForexLive; FXStreet; MUFG; BBH; Andra Markets 2026-141, 2026-158, 2026-161 and 2026-167.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+162 AND COUNTING
+
+6 OF 6

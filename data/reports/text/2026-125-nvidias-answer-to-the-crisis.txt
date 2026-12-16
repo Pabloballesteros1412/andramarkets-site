@@ -1,0 +1,1582 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · Semiconductors
+
+Thematic Research
+
+Report No. 2026-125 · Tuesday, 17 November 2026
+
+E arnings R eview · NVIDIA Q3 FY2027
+
+Nvidia’s Answer to the Crisis:
+$115.8 Billion, a $130 Billion
+Guide and the Numbers Behind
+the First Report Without Huang
+Five days after its founder resigned, Nvidia reported fiscal third-quarter revenue of $115.8
+billion, up 103% from a year earlier, $7.8 billion above the midpoint of its own guidance
+and about $6.7 billion above consensus, and guided the January quarter to $130 billion, a
+quarter that includes an extra week. Data Center revenue reached $107.6 billion, margins
+held at 74.9% and the board added $150 billion to its buyback programme. The shares rose
+about 2% after hours from a 16-month low. This review analyses the quarter line by line,
+the guidance and what lies inside it, the cash flow and balance sheet, the leadership and
+export-control overhang, the valuation and what the report means for the AI build-out,
+rates and markets into 2027.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Nvidia’s numbers were emphatic. Revenue of $115.8B rose 20% on the quarter
+and 103% on the year, beating the $108 billion guidance midpoint by 7.3%, its widest margin in at
+least five quarters, and the LSEG consensus of about $109.1 billion by 6.2%. Data Center revenue was
+$107.6 billion, up 110%, against a Visible Alpha consensus of $101.8 billion; Edge Computing, which
+includes gaming PCs, robotics and cars, rose 42% to $8.2 billion. Non-GAAP gross margin was 74.9%
+and non-GAAP EPS $2.68, 8.5% above the $2.47 consensus. Operating cash flow was $48.3 billion
+and free cash flow $43.8 billion; Nvidia returned $28.1 billion through buybacks and dividends and
+raised its repurchase authorisation by $150 billion to $227.3 billion remaining. For the January quarter
+it guided revenue of $130 billion plus or minus 3%, above a $124.7 billion consensus, with gross
+margins of 71% to 72%, as flagged in August. Two caveats temper the guide: the quarter has 14 weeks,
+and on a 13-week basis our arithmetic puts it nearer $121 billion, below consensus; and receivables
+doubled to $81 billion this year. Interim CEO Colette Kress said the company’s momentum is real and
+that Vera Rubin, now shipping, is off to an explosive start. The shares, which closed at $155.46, rose
+about 2% to $158.67 in early after-hours trading. The report answers the demand question; it cannot
+answer the leadership and export-control questions, which now set the stock’s multiple.
+
+the first
+post-Huang
+print
+
+R evenue
+
+D ata C enter
+
+Q4 guide
+
+N on -GAAP EPS
+
+$115.8B
+
+$107.6B
+
+$130B ± 3%
+
+$2.68
+
++103% y/y; +7.3% vs guide
+
++110%; vs $101.8B cons.
+
+14-week quarter
+
+vs $2.47 consensus
+
+demand
+answered,
+questions remain
+
+Exhibit 1. NVIDIA quarterly revenue and Q4 guidance ($ billion )
+
++103% y/y; Q4 guide $130B
+
+NVIDIA quarterly revenue ($ billion)
+140
+120
+100
+80
+60
+40
+20
+0
+
+$57.0B
+
+$68.1B
+
+Q3 FY26
+
+Q4 FY26
+
+$81.6B
+
+Q1 FY27
+
+$96.2B
+
+Q2 FY27
+
+$115.8B
+
+Q3 FY27
+
+$130.0B
+
+Q4 FY27 guide
+
+Source: NVIDIA releases, 17 November 2026 and prior quarters.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+1 OF 15
+
+the curve
+
+1.0 Executive Summary
+
+Twelve points
+
+1. A record quarter in every sense. Revenue rose by $19.6 billion in three months, the largest
+sequential increase in Nvidia’s history and larger than its entire quarterly revenue as recently as 2023.
+2. The beat was wider than usual. Over the previous four reports Nvidia beat the midpoint of its
+guidance by 4.6% to 5.7%; this time by 7.3%, and it exceeded the top of its own range by 5.2%. 3.
+Data Center carried it. Data Center was 93% of revenue and beat consensus by about $5.8 billion,
+with Vera Rubin NVL72 racks now running at CoreWeave, Google Cloud, Microsoft Azure, Oracle
+and Nebius.
+
+4-6
+
+4. Guidance looks strong, but read the calendar. The $130 billion January-quarter guide beats
+consensus by 4.3%, but includes an extra week; on a 13-week basis it implies about $121 billion, or
+roughly 4% sequential growth, a sharp slowdown from 20%. 5. Margins are dipping as expected.
+Gross margin is guided to 71% to 72% from 74.9%, the memory-cost squeeze Kress flagged in August.
+6. Earnings are compounding. Non-GAAP EPS rose 111% to $2.68; on our arithmetic the guide
+implies about $2.84 for the fourth quarter and about $9.61 for the fiscal year, above the $9.32
+consensus.
+7. Cash lags profit. Operating cash flow of $48.3 billion was 74% of net income as receivables rose
+$18.1 billion and inventories $8.1 billion in the quarter. 8. The balance sheet is stretching.
+Receivables have more than doubled since January to $81 billion, holdings of private companies have
+nearly tripled to $65.5 billion, and long-term debt has risen to $32.4 billion. 9. Capital returns are
+huge. $28.1 billion returned in the quarter, $73.5 billion in nine months, and $227.3 billion of
+authorisation remaining.
+
+10-12
+
+10. Governance is still unresolved. Huang said on Tuesday he would be honoured to return if the
+board wished; Reuters reported the board is not weighing it. A new board committee now oversees
+export controls, and Huang is to give transcribed interviews to House committees on 1 December. 11.
+Policy risk is live. US agencies confirmed an investigation into Megaspeed, and China condemned the
+new rule on overseas compute and threatened countermeasures. 12. Our reading. At about 16.5 times
+our fiscal 2027 EPS estimate and roughly 10 times fiscal 2028 consensus, Nvidia trades at a deep
+discount to its growth; the market is pricing governance, policy and cycle risk, not this quarter.
+
+2.0 The Quarter Against Expectations
+
++$7.8B vs
+guide
+
+1-3
+
+Guide, consensus and actual
+
+In August Nvidia guided third-quarter revenue of $108 billion, plus or minus 2%, a range of $105.8
+billion to $110.2 billion, with non-GAAP gross margin of 74% plus or minus 0.5 points and no Data
+Center compute revenue from China. Consensus drifted slightly above the midpoint, to $108.7 billion
+to $109.4 billion depending on the provider, with adjusted EPS of $2.47 to $2.48 and Data Center
+revenue of about $101.8 billion; UBS’s Timothy Arcuri had looked for $111 billion to $112 billion.
+The actual figure, $115.8 billion, cleared every published number. The beat came with a slightly higher
+gross margin than guided, 74.9% against 74%, so gross profit of $86.7 billion was about $6.8 billion
+above what the guide implied. Operating expenses on a non-GAAP basis were $8.8 billion, up 52% on
+the year but only 7% on the quarter, giving non-GAAP operating income of $77.9 billion, up 116%,
+and an operating margin of about 67%. Since the first quarter of fiscal 2027, Nvidia’s non-GAAP
+figures include stock-based compensation, which makes them more conservative than in earlier years
+and closer to GAAP: GAAP EPS was $2.70, slightly above the non-GAAP $2.68, because GAAP
+includes $1.8 billion of gains on equity investments.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+2 OF 15
+
+7-9
+
+Exhibit 2. Q3 FY27: guidance , consensus and actual ($ billion )
+Company guide (midpoint)
+$120.0B
+
+$109.1B
+
+$108.0B
+
+a beat on every line
+
+Consensus
+
+Actual
+
+$115.8B
+
+$107.6B
+
+$101.8B
+
+$100.0B
+$80.0B
+$60.0B
+$40.0B
+$20.0B
+
+Total revenue
+
+Data Center revenue
+
+Sources: NVIDIA (guide, actual); LSEG via CNBC (revenue consensus $109.1B); Visible Alpha via TradingKey and Seeking Alpha (Data
+Center consensus $101.8B). Guide not given for Data Center (blank).
+
+Exhibit 3. Size of the beat against Nvidia ’s own guidance midpoint (%)
+
+the biggest beat in a year
+
+Revenue vs midpoint of own guidance (%)
++9.0%
++8.0%
+
++7.3%
+
++7.0%
+
++5.7%
+
++6.0%
+
++4.6%
+
++5.0%
++4.0%
++3.0%
++2.0%
++1.0%
++0.0%
+
+Prior four quarters (low)
+
+Prior four quarters (high)
+
+Q3 FY27
+
+Sources: Blofin and CoinDCX (prior four quarters 4.6-5.7%); Andra Markets calculation for Q3 FY27 ($115.8B vs $108.0B).
+
+Exhibit A. Q3 FY27 scorecard
+
+Metric
+
+Q3 FY27
+
+Guide / consensus
+
+Q2 FY27
+
+Q3 FY26
+
+y/y
+
+Revenue
+
+$115.8B
+
+$108.0B guide; ~$109.1B cons.
+
+$96.2B
+
+$57.0B
+
++103%
+
+Data Center
+
+$107.6B
+
+~$101.8B cons.
+
+$89.0B
+
+~$51.2B
+
++110%
+
+Edge Computing
+
+$8.2B
+
+n.a.
+
+$7.2B
+
+~$5.8B
+
++42%
+
+Non-GAAP gross margin
+
+74.9%
+
+74.0% ± 0.5
+
+75.0%
+
+73.5%
+
++1.4 pts
+
+Non-GAAP operating expenses
+
+$8.8B
+
+n.a.
+
+$8.2B
+
+$5.8B
+
++52%
+
+Non-GAAP operating income
+
+$77.9B
+
+n.a.
+
+$64.0B
+
+$36.1B
+
++116%
+
+Non-GAAP EPS
+
+$2.68
+
+$2.47 cons.
+
+$2.22
+
+$1.27
+
++111%
+
+GAAP EPS
+
+$2.70
+
+n.a.
+
+$2.46
+
+$1.30
+
++108%
+
+Free cash flow
+
+$43.8B
+
+n.a.
+
+$21.3B
+
+$22.1B
+
++98%
+
+Source: NVIDIA Q3 FY27 release (17 November 2026). Q3 FY26 Data Center and Edge derived from reported growth rates.
+
+3.0 Inside the Growth
+
+Data Center, Rubin and the record sequential increase
+
+The most striking figure in the report is the size of the sequential step: revenue rose by $19.6 billion in
+one quarter, after $14.6 billion in the second quarter, $13.5 billion in the first and $11.1 billion in the
+fourth quarter of fiscal 2026. Percentage growth has been relatively steady at 18% to 20% a quarter,
+which means the dollars added each quarter keep getting larger. Almost all of it came from Data
+Center, which rose 21% sequentially to $107.6 billion. The release attributes the momentum to the
+production ramp of Vera Rubin NVL72, which it calls the fastest product ramp in Nvidia’s history,
+with racks running at CoreWeave, Google Cloud, Microsoft Azure, Oracle Cloud Infrastructure and
+Nebius and coming online at SpaceX’s AI unit. In August, Kress had said Rubin would be about 20%
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+3 OF 15
+
+$19.6B in
+a quarter
+
+of Data Center revenue in the quarter, roughly $20 billion on the guided numbers, and that the
+sequential growth would be driven mainly by AI clouds, industrial and enterprise customers, while
+hyperscale growth would reaccelerate in the fourth quarter. The split between the hyperscale and ACIE
+sub-segments is published in Kress’s written commentary and was not available to us at the time of
+writing; in the second quarter, hyperscale was $48.7 billion and ACIE $40.3 billion, with ACIE
+growing faster. The release also lists a sweep of the MLPerf training and endpoint benchmarks, new
+partnerships with Meta on its Muse models and expanded access to Grace Blackwell and Vera Rubin
+capacity for Anthropic through cloud providers. The pending acquisition of Hugging Face, the opensource AI model platform, signals that Nvidia intends to extend its software reach as competitors
+challenge CUDA (Andra Markets 2026-122).
+Exhibit 4. Sequential revenue increase by quarter ($ billion )
+
+a record $19.6B added in one quarter
+
+Sequential revenue increase ($ billion)
+
+$19.6B
+
+20
+16
+12
+
+$14.6B
+
+$13.5B
+
+$14.2B
+
+$11.1B
+
+8
+4
+0
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Q3 FY27
+
+Q4 FY27 guide
+
+Source: Andra Markets calculation from NVIDIA releases; Q4 FY27 uses the $130B guidance midpoint.
+
+Exhibit 5. Revenue by market platform ($ billion )
+Data Center ($ billion)
+
+93% Data Center
+
+Edge Computing ($ billion)
+
+120
+
+$107.6B
+
+100
+
+$89.0B
+
+80
+60
+
+$51.2B
+
+40
+20
+
+$5.8B
+
+$8.2B
+
+$7.2B
+
+0
+
+Q3 FY26
+
+Q2 FY27
+
+Q3 FY27
+
+Source: NVIDIA releases; Q3 FY26 values derived from reported year-on-year growth.
+
+operating
+leverage
+
+Operating leverage remains extraordinary. Revenue grew 103% on the year while non-GAAP
+operating expenses grew 52%, so operating income grew 116% and non-GAAP net income 109%.
+Research and development spending was $7.5 billion in the quarter, up 58% on the year, reflecting a
+roadmap that now spans GPUs, the Vera CPU, networking, data-processing units, optics with Cisco
+and quantum-computing software. Edge Computing, at $8.2 billion, is now a business comparable in
+size to Nvidia’s total revenue in a strong quarter of 2023, driven by RTX Spark laptops, DLSS 5 in
+games, the DGX Spark desktop and automotive and robotics platforms with Mercedes-Benz, Volvo
+and others.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+4 OF 15
+
+Exhibit 6. Growth by line , Q3 FY27 vs Q3 FY26 (%)
+
+operating leverage
+
+Growth, Q3 FY27 vs Q3 FY26 (%)
++115%
+
++120%
+
++103%
+
++109%
+
++100%
++80%
++60%
+
++52%
+
++40%
++20%
++0%
+
+Revenue
+
+Operating income
+
+Non-GAAP net income
+
+Operating expenses
+
+Source: NVIDIA Q3 FY27 release (non-GAAP).
+
+3.5 Edge Computing and the Second Engine
+
+PCs, robots, cars and local AI
+
+Edge Computing is small next to Data Center but growing fast, and it matters for Nvidia’s long-run
+diversification. Revenue of $8.2 billion rose 14% on the quarter and 42% on the year. The release
+points to four drivers. First, the PC: RTX Spark laptops, which Nvidia presents as a reinvention of the
+Windows PC around local AI, are now shipping from ASUS, Dell, HP, Lenovo, Microsoft Surface and
+MSI, and a new 64GB DGX Spark desktop brings near-frontier models to developers at a lower price.
+Second, gaming, where DLSS 5 brings AI-generated lighting and materials to titles such as NBA 2K27
+and Hogwarts Legacy. Third, cars: expanded partnerships with Mercedes-Benz and Volvo for
+automated driving, new Alpamayo tools and the Halos SAFE framework, and European robotaxi pilots
+with Bolt and Lucid, Volkswagen Commercial Vehicles and Einride. Fourth, robotics and telecoms,
+with Isaac humanoid frameworks, Cosmos world models and AI-RAN with Nokia, including TMobile’s first AI-RAN call on a commercial network. None of these lines is yet large enough to move
+the stock, but together they give Nvidia growth outside data centres at a time when investors worry
+about the durability of hyperscaler spending, and they extend the CUDA ecosystem to millions of
+devices that rivals in the data centre do not reach.
+
+4.0 The Guidance
+
+What $130 billion really means
+
+The headline guidance of $130 billion, plus or minus 3%, is above the $124.7 billion consensus and in
+line with the $130 billion that some analysts, including UBS’s Arcuri, had said the market wanted. But
+the release notes that the January quarter includes an additional week, making it a 14-week quarter, as
+happens periodically in Nvidia’s 52-53 week fiscal calendar. Revenue does not accrue evenly by week,
+but as a rough guide, scaling $130 billion to 13 weeks gives about $120.7 billion, roughly 4% above
+the third quarter and about 3% below the prior consensus on a like-for-like basis. The wider range, plus
+or minus 3% rather than 2%, also signals more uncertainty, plausibly reflecting supply timing for
+Rubin, memory costs and the new export licensing requirements for Malaysia, Singapore, Indonesia,
+Thailand and Brazil. Gross margin is guided to 71% to 72%, which Kress had prepared investors for in
+August when she blamed extreme pricing conditions in memory and said margins would settle at 72%
+to 73% in fiscal 2028 as price increases take effect. Non-GAAP operating expenses are guided to about
+$10.7 billion. On our arithmetic, $130 billion of revenue at a 71.5% margin, $10.7 billion of operating
+expenses, modest other income and a 17% tax rate imply non-GAAP EPS of about $2.84, above the
+$2.75 consensus. The guide is strong in dollars and soft in underlying growth: investors will want to
+know on the call whether the slowdown reflects supply, customer timing or policy.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+$8.2B, +42%
+
+NVIDIA Q3 FY27
+
+5 OF 15
+
+14 weeks
+
+Exhibit 7. Q4 FY27 guidance in context ($ billion )
+
+the extra week matters
+
+Revenue ($ billion)
+140
+120
+
+$130.0B
+
+$124.7B
+
+$120.7B
+
+$115.8B
+
+100
+80
+60
+40
+20
+0
+
+Q3 FY27 (13 weeks)
+
+Q4 guide (14 weeks)Q4 guide, 13-week basis (Andra est.)
+Q4 consensus (before)
+
+Sources: NVIDIA (guide; 14-week quarter); Capital.com (consensus $124.7B); Andra Markets estimate of a 13-week equivalent ($130B ×
+13/14), illustrative only since revenue does not accrue evenly by week.
+
+Exhibit 8. Non -GAAP gross margin (%)
+
+memory costs bite in Q4
+
+Non-GAAP gross margin (%)
+78.0%
+76.0%
+74.0%
+
+75.0%
+
+74.9%
+
+73.5%
+72.5%
+71.5%
+
+72.0%
+70.0%
+68.0%
+
+Q3 FY26
+
+Q2 FY27
+
+Q3 FY27
+
+Q4 FY27 guide (mid) FY28 indicated (mid)
+
+Sources: NVIDIA releases and guidance; FY28 range of 72-73% from the August call as reported by Zacks and Invezz (midpoint shown).
+
+Exhibit 9. Non -GAAP EPS ($)
+
++111% y/y
+
+Non-GAAP EPS ($)
+$3.00
+
+$2.47
+
+$2.50
+
+$2.84
+
+$2.68
+
+$2.22
+
+$2.00
+$1.50
+
+$1.27
+
+$1.00
+$0.50
+$0.00
+
+Q3 FY26
+
+Q2 FY27
+
+Q3 FY27 consensus
+
+Q3 FY27 actual
+
+Q4 FY27 (Andra est.)
+
+Sources: NVIDIA; LSEG consensus; Andra Markets estimate for Q4 FY27 based on guidance (not company guidance).
+
+4.5 The Margin Arithmetic
+
+−3.4 pts
+
+How much memory costs
+
+The guided fall in gross margin from 74.9% to 71% to 72% looks small in percentage points but is
+large in dollars. On $130 billion of revenue, each percentage point of margin is worth about $1.3
+billion of gross profit; moving from the third quarter’s 74.9% to the 71.5% midpoint costs about $4.4
+billion in the January quarter alone. Kress attributed the pressure in August to extreme memory
+pricing: high-bandwidth memory and other DRAM have become the most expensive components after
+the GPU die itself, and memory makers such as SK Hynix, Samsung and Micron have gained pricing
+power as AI demand absorbs capacity. Nvidia’s response is to raise its own prices from the start of
+fiscal 2028, which Kress said would lift margins back to 72% to 73%. That a supplier with Nvidia’s
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+6 OF 15
+
+market power is absorbing a margin squeeze, even temporarily, is a reminder that the profits of the AI
+build-out are being shared further down the supply chain than a year ago, and that memory is one of
+the binding constraints on how fast data centres can be built.
+Exhibit 8a . Gross -profit sensitivity on $130B of revenue ($ billion )
+
+each point ≈ $1.3B
+
+Gross profit on $130B of revenue ($ billion)
+100
+
+$97.4B
+95
+
+$93.6B
+$92.3B
+
+90
+
+85
+
+Q3 FY27 at 74.9%
+
+Q4 at 72.0%
+
+Q4 at 71.0%
+
+Source: Andra Markets calculation; illustrative.
+
+5.0 The Fiscal 2028 Question
+
+$720B?
+
+Can growth of about 70% survive?
+
+The number that moved the shares in August was not the quarter but Kress’s preliminary expectation
+that fiscal 2028 revenue would grow about 70%, against the 44% analysts had modelled, described as
+supply-constrained with customer forecasts pointing to roughly a doubling of demand. Applying 70%
+to fiscal 2027 revenue of about $424 billion, the first three quarters plus the fourth-quarter guide, gives
+about $720 billion for fiscal 2028, above the roughly $692 billion consensus before the report. The
+release does not repeat the 70% figure; whether Kress reaffirmed it on the call is the single most
+important open question for the stock, and we will update this report once the call commentary is
+available. Several factors argue that the number is achievable: Nvidia has committed $92 billion of
+supply and capacity for the rest of this fiscal year and $87 billion and $88 billion for the next two,
+according to its filings; TSMC’s October revenue rose 59.7% on the year; and analysts expect
+hyperscaler capital spending to exceed $1 trillion in 2027. Others argue for caution: Evercore ISI noted
+that the four largest cloud companies raised their 2026 capex plans by only 1% this earnings season,
+the smallest increase in at least 12 quarters; Morgan Stanley cut its 2027-28 Data Center estimates by
+about 10% after Huang’s resignation; and the new licensing requirements for South-East Asia could
+delay some shipments. Dan Ives has argued that China and the loophole scrutiny could put 10% to
+15% of revenue in question.
+Exhibit 10. NVIDIA annual revenue : actual , guided and implied ($ billion )
+
+from $216B to $700B+ in two years
+
+NVIDIA annual revenue ($ billion)
+800
+
+$720.3B
+
+700
+
+$692.0B
+
+600
+500
+
+$423.7B
+
+400
+300
+
+$215.9B
+
+200
+100
+0
+
+FY2026 (actual)
+
+FY2027 (9M + Q4 guide)FY2028 at +70% (if reaffirmed)
+FY2028 consensus (before)
+
+Sources: NVIDIA (FY26 quarters; 9M FY27 $293.7B; Q4 guide); Andra Markets calculation at +70% if the August outlook stands;
+Capital.com (FY28 consensus ~$692B before the report).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+7 OF 15
+
+Exhibit 11. Supply and capacity commitments ($ billion )
+
+locked-in supply
+
+Supply and capacity commitments ($ billion)
+100
+
+$92.0B
+
+$87.0B
+
+$88.0B
+
+FY28
+
+FY29
+
+80
+60
+40
+20
+0
+
+Rest of FY27
+Source: NVIDIA filing via CNBC (16 November 2026).
+
+5.5 Scale and Customers
+
+Who is buying
+
+It is worth pausing on the scale. Nvidia’s revenue was $27 billion in fiscal 2023, the year ChatGPT
+launched; on the current guide it will be about $424 billion in fiscal 2027, roughly sixteen times larger
+in four years, and the fourth quarter alone is guided to more than the company earned in all of fiscal
+2025. The customer base is both concentrated and global. In the second quarter one direct customer
+accounted for 16% of revenue, and in the first half three direct customers accounted for 16%, 15% and
+13%, according to Nvidia’s 10-Q; customers headquartered outside the United States were 38% of
+second-quarter revenue, up from 30% a year earlier, reflecting sovereign AI deals in Europe, the Gulf
+and Asia. In August Kress said ACIE customers, AI clouds, industrial and enterprise, would make up
+roughly half of Data Center revenue, and that supported AI labs would be about a quarter of next year’s
+business. The growing share of neoclouds, AI labs and non-US buyers diversifies demand away from
+the four hyperscalers, but it also brings Nvidia closer to customers with weaker balance sheets and to
+the jurisdictions now covered by the new licensing rule, which helps explain why investors scrutinise
+receivables and South-East Asian billings so closely.
+Exhibit 11a . NVIDIA annual revenue ($ billion )
+
+≈16x in four years
+
+NVIDIA annual revenue ($ billion)
+450
+
+$423.7B
+
+400
+350
+300
+250
+
+$215.9B
+
+200
+
+$130.5B
+
+150
+100
+50
+
+$60.9B
+$27.0B
+
+0
+
+FY2023
+
+FY2024
+
+FY2025
+
+FY2026
+
+FY2027E
+
+Sources: NVIDIA annual reports (FY23-FY26); FY27E = 9M actual plus Q4 guidance midpoint.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+8 OF 15
+
+x16
+
+Exhibit 11b . Customer concentration and geography (%)
+
+concentrated and global
+
+Share of total revenue (%)
+50%
+
+44%
+38%
+
+40%
+30%
+20%
+
+16%
+
+10%
+0%
+
+Largest direct customer, Q2 FY27
+
+Top three, H1 FY27 (sum) Revenue from non-US-HQ customers, Q2 FY2
+
+Source: NVIDIA Form 10-Q for Q2 FY27 (one direct customer 16% of Q2 revenue; three direct customers 16%, 15% and 13% of H1
+revenue; 38% of Q2 revenue from customers headquartered outside the US).
+
+6.0 Cash Flow and the Balance Sheet
+
+Where the AI boom shows up in the accounts
+
+Nvidia generated $48.3 billion of operating cash flow and $43.8 billion of free cash flow in the quarter,
+roughly double a year earlier, but cash conversion has weakened. Operating cash flow was 74% of net
+income because working capital absorbed about $20 billion: receivables rose by $18.1 billion in the
+quarter and inventories by $8.1 billion, partly offset by higher payables. Over nine months, receivables
+have risen from $38.5 billion to $81.0 billion, which on our arithmetic lifts days sales outstanding to
+roughly 64 days of quarterly revenue from about 51 days in January. Rising receivables are normal
+when revenue grows this fast and shipments cluster at quarter-end, but they also reflect longer payment
+terms for some customers, a trend worth watching as neoclouds, whose credit has been stressed (Andra
+Markets 2026-81 and 2026-113), become a larger share of sales. Inventories nearly doubled to $39.7
+billion to support the Rubin ramp. Two other lines tell the story of Nvidia’s role as a financier of the AI
+economy: non-marketable equity securities, mostly stakes in private AI companies, rose from $22.3
+billion to $65.5 billion, and marketable equity holdings from $12.9 billion to $44.2 billion; equityinvestment gains contributed $25.5 billion of GAAP other income over nine months, which Nvidia
+excludes from non-GAAP results. Long-term debt rose to $32.4 billion after $24.9 billion of issuance
+this year. Separately, Nvidia has agreed guarantees capped at $105 billion for an Ohio data-centre
+campus linked to leases to OpenAI, according to Capital.com. Nvidia is increasingly funding the
+demand it sells into, which magnifies both the upside and the risk if the cycle turns.
+
+extended
+terms
+
+The receivables trend is not new, and Nvidia has explained it. In the second quarter free cash flow fell
+by more than half to about $21 billion as receivables jumped by roughly half, which Kress attributed to
+extended payment terms with major customers, according to contemporary coverage; on the same call
+she addressed the financing of customers directly, saying that some will call it circular financing but
+that Nvidia sees it differently. In the third quarter free cash flow more than doubled to $43.8 billion, so
+the strain eased, but receivables still rose by $18.1 billion in the quarter and by $42.6 billion over nine
+months. The pattern is consistent with a supplier using its balance sheet, through longer terms,
+guarantees and equity stakes, to keep customers buying at a time when their own access to capital is
+tighter. That is a rational strategy while demand exceeds supply, but it ties Nvidia’s results more
+closely to its customers’ financial health.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+9 OF 15
+
+receivables
+×2
+
+Exhibit 12a . Free cash flow by quarter ($ billion )
+
+Q2 dip, Q3 rebound
+
+Free cash flow ($ billion)
+50
+
+$43.8B
+
+40
+30
+
+$22.1B
+
+$21.3B
+
+Q3 FY26
+
+Q2 FY27
+
+20
+10
+0
+
+Q3 FY27
+
+Source: NVIDIA Q3 FY27 release (reconciliation table).
+
+Exhibit 12. Q3 FY27 profit , cash flow and capital returns ($ billion )
+
+cash lags profit
+
+Q3 FY27 ($ billion)
+70
+
+$65.3B
+
+60
+
+$48.3B
+
+50
+
+$43.8B
+
+40
+30
+
+$22.1B
+
+20
+10
+
+$6.0B
+
+0
+
+Net income
+
+Operating cash flow
+
+Free cash flow
+
+Share buybacks
+
+Dividends
+
+Source: NVIDIA Q3 FY27 cash-flow statement and release.
+
+Exhibit 13. Selected balance -sheet items ($ billion )
+25 Jan 2026
+90
+
+the balance sheet is stretching
+
+25 Oct 2026
+$81.0B
+
+75
+
+$65.5B
+
+60
+45
+
+$39.7B
+
+$38.5B
+
+$32.4B
+30
+
+$21.4B
+
+$22.3B
+
+15
+
+$7.5B
+
+0
+
+Accounts receivable
+
+Inventories
+
+Non-marketable securities
+
+Long-term debt
+
+Source: NVIDIA condensed balance sheets (25 January and 25 October 2026).
+
+$227B left
+
+Capital returns have scaled with the business. Nvidia bought back $22.1 billion of stock and paid $6.0
+billion of dividends in the quarter, $61.2 billion and $12.3 billion respectively over nine months, after
+raising its quarterly dividend to $0.25 a share this year from a token amount. In September the board
+added $150 billion to the repurchase authorisation, leaving $227.3 billion available. At about $158 a
+share, that authorisation alone equals roughly 6% of Nvidia’s market value, and the timing matters:
+with the shares down about 35% from their October record, buybacks are being executed at the lowest
+prices in more than a year. The diluted share count fell to 24.19 billion from 24.48 billion a year earlier.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+10 OF 15
+
+7.0 Leadership, Governance and Export
+Controls
+
+The overhang the numbers cannot
+fix
+
+The report came at the end of a dramatic day for Nvidia’s governance. On Tuesday morning the board
+created a National Security and Export Control Oversight Committee chaired by Suzanne Nora
+Johnson, a former Goldman Sachs vice chair, with directors Stephen Neal and John Dabiri, to which
+the national-security and trade-compliance teams now report. Hours later Huang published his first
+statement since resigning, saying he had made serious mistakes in his personal life, had not lived up to
+the standards expected at Nvidia, and would be honoured to return as chief executive if the board
+decided it was in the interest of shareholders, employees, the company and America; Reuters, citing
+three people, and the Washington Post reported that the board is not considering his return. Huang has
+agreed to transcribed interviews with several House committees on 1 December. Treasury Secretary
+Bessent has demanded answers from the board within about ten days and argued for an outside chief
+executive (Andra Markets 2026-124), while the board’s investigation, led by Wachtell Lipton,
+continues. On export controls, US agencies confirmed on Monday that they have opened an
+investigation into Megaspeed, the Singapore-based partner suspected of helping ship advanced chips to
+China; China condemned the new US rule on remote access to compute and threatened
+countermeasures. The Motley Fool noted that in fiscal 2025 Singapore accounted for about 22% of
+Nvidia’s revenue by invoicing location, with over 99% of controlled Data Center compute revenue
+billed there going to US customers, a distinction investors will want to see confirmed under the new
+rules. Kress also convened a company-wide meeting for Wednesday morning.
+Exhibit B. Governance and policy timeline
+
+Date
+
+Event
+
+8 Nov
+
+Huang admits affair; board investigation opens
+
+10 Nov
+
+$7.5B chip-diversion allegation reported; class action filed
+
+12 Nov
+
+Huang resigns; Kress interim CEO; Harvey Jones first chair
+
+15-16
+Nov
+
+Bessent demands outside CEO and answers in ~10 days; comeback campaign; Commerce rule on
+overseas compute
+
+16 Nov
+
+US agencies confirm Megaspeed investigation; China threatens countermeasures
+
+17 Nov
+
+board export-control committee; Huang ‘honoured’ to return; Q3 results
+
+18 Nov
+
+company meeting; Anthropic IPO pricing; FOMC minutes
+
+~25 Nov
+
+end of Bessent’s ten-day window
+
+1 Dec
+
+Huang transcribed interviews with House committees
+
+Sources: NVIDIA; Reuters; Washington Post; Al Jazeera; Tom’s Hardware; TechCrunch; CNBC; Andra Markets 2026-105 to 2026-124.
+
+8.0 The Share Price and Valuation
+
+~16x
+
+Cheaper than the market, for a reason
+
+Nvidia entered the report after its longest losing streak since 2012, six weeks, closing at $155.46 on
+Tuesday, down 0.44%, after a 4.12% fall on Monday to its lowest close since July 2025; it had fallen
+about 35% from its 6 October record. In early after-hours trading it rose about 2% to $158.67, a modest
+reaction to a large beat, consistent with a market more focused on governance and the fiscal 2028
+outlook than on the quarter. At $158.67, Nvidia trades at about 16.5 times our fiscal 2027 non-GAAP
+EPS estimate of $9.61, about 14 times the annualised fourth-quarter estimate and about 10 times fiscal
+2028 consensus of $15.74, multiples below those of the S&P 500 for a company growing earnings at
+over 100%. The market value is about $3.8 trillion. The discount reflects three risks investors cannot
+yet quantify: leadership and the possibility of a prolonged contest over Huang’s role; export-control
+and legal exposure; and the durability of AI capex as rates rise above 5% and power and permitting
+constraints bind (Andra Markets 2026-109 and 2026-119). Options had priced a move of about 7% to
+8.5% around the report.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+11 OF 15
+
+Huang ‘honoured’
+to return
+
+Exhibit 14. NVIDIA share price into the report ($)
+NVIDIA close ($); 6 Oct record derived
+$239
+
+$240
+
+−35% into the print
+
+$220
+$200
+$187
+
+$180
+$166
+$156
+$155
+
+$160
+
+AH $158.7
+
+$140
+6 Oct
+
+6 Nov
+
+12 Nov
+
+17 Nov
+
+Sources: CoinDCX (6 Oct record derived from $166.19 being 30.5% below it); Andra Markets reports; TradingKey (16 Nov $156.14);
+Yahoo Finance (17 Nov close $155.46; after hours $158.67 at 4:22 p.m. ET).
+
+Exhibit 15. Price /earnings multiples at $158.67 (x )
+
+cheaper than the S&P 500
+
+Price/earnings at $158.67 (x)
+20.0x
+
+16.5x
+14.0x
+
+15.0x
+
+10.1x
+
+10.0x
+
+5.0x
+
+0.0x
+
+FY27E EPS (Andra est. $9.61)
+
+Q4 run-rate ($2.84 × 4)
+
+FY28 consensus ($15.74)
+
+Sources: Andra Markets estimates ($9.61 FY27 EPS; $2.84 Q4 EPS); BigGo Finance (FY28 consensus $15.74). Illustrative.
+
+8.5 Bubble or Bargain?
+
+not Cisco
+in 2000
+
+The Cisco comparison and the multiple
+
+Comparisons with Cisco in 2000 are common whenever AI stocks fall, and they are instructive mainly
+for their differences. At its March 2000 peak Cisco traded at well over 100 times trailing earnings,
+according to widely cited estimates, with the market valuing its future far above its current profits;
+when the telecom build-out slowed, revenue growth collapsed and the shares fell more than 80% over
+the following two years. Nvidia today trades at roughly 16 times this fiscal year’s earnings and about
+10 times next year’s consensus, generates more than $40 billion of free cash flow a quarter and returns
+most of it to shareholders. The risk it shares with Cisco is cyclical rather than valuation-driven: if
+customers cut spending, revenue can fall faster than any multiple implies, as suppliers to infrastructure
+booms have repeatedly found (Andra Markets 2026-92). Applying simple multiples to fiscal 2028
+consensus EPS of $15.74 illustrates the range: 10 times gives about $157, close to today’s price; 15
+times about $236; 20 times about $315. The current price therefore embeds either a low multiple or a
+meaningful cut to next year’s earnings, a reasonable description of what governance, export and cycle
+risks could do, but a demanding assumption if the fiscal 2028 outlook holds.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+12 OF 15
+
+Exhibit 15a . Implied share price at multiples of FY28 consensus EPS ($)
+
+today’s price ≈ 10x next year
+
+Implied NVIDIA share price at multiples of FY28 consensus EPS of $15.74 ($)
+
+$394
+
+$400
+
+$315
+$300
+
+$236
+$200
+
+$157
+
+$100
+
+$0
+
+10x
+
+15x
+
+20x
+
+25x
+
+Source: Andra Markets calculation using BigGo Finance’s FY28 consensus of $15.74. Illustrative, not a price target.
+
+9.0 What It Means Beyond Nvidia
+
+AI capex, chips, Anthropic, Asia and the Fed
+
+For the AI build-out, the quarter is the strongest evidence yet that spending continued through the
+autumn turmoil: Nvidia’s Data Center revenue grew by $18.6 billion in three months, implying its
+customers, hyperscalers, AI labs, neoclouds and sovereign buyers, accelerated purchases even as their
+shares fell. For Asian suppliers, which fell 4% to 6% on Monday on governance and export fears
+(Andra Markets 2026-124), the results and the supply-chain expansion announced with Amkor,
+IBIDEN, Samsung Electro-Mechanics, SPIL, King Yuan and Unimicron are supportive; TSMC and SK
+Hynix are the most direct beneficiaries. For memory makers, the margin guide confirms that memory
+pricing power is strong enough to squeeze even Nvidia. For AMD and custom-chip makers, Nvidia’s
+scale, Rubin’s ramp and the Hugging Face deal show the incumbent is not standing still (Andra
+Markets 2026-122). For Anthropic, which prices its IPO on Wednesday, the report is supportive of AI
+risk appetite, and Nvidia disclosed expanded access to its capacity for Anthropic through cloud
+providers (disclosure: this report was prepared with the assistance of Claude, developed by Anthropic).
+For the Fed, the numbers reinforce the view that AI investment is a powerful source of demand, part of
+the case several officials make for further hikes (Andra Markets 2026-123).
+
+Tuesday’s
+market
+
+read-across
+
+The report followed a weak session: the Dow fell about 850 points, or 1.64%, the S&P 500 1.03% and
+the Nasdaq 0.74%, with chip stocks sold ahead of the results, October industrial production down 0.4%
+and Home Depot lower after announcing a chief-executive change. Futures will open on Wednesday
+with Nvidia’s results, the FOMC minutes, Anthropic’s pricing and Target’s and Lowe’s results all in
+play.
+
+9.5 Nvidia Against Its Customers and Rivals
+
+The scale of the toll road
+
+Setting Nvidia’s quarter beside other AI-infrastructure companies shows its position in the value chain.
+Nvidia’s Data Center revenue of $107.6 billion compares with $8.5 billion for AMD’s data-centre
+segment in its latest quarter, $3.66 billion of revenue at CoreWeave, one of its largest cloud customers,
+and $7.6 billion at SpaceX’s AI segment, which Nvidia counts among its largest buyers (Andra
+Markets 2026-91, 2026-113 and 2026-117). In August Nvidia moved SpaceX-related revenue from the
+ACIE category into hyperscale, reflecting what analyst Gene Munster called SpaceX’s emergence as a
+hyperscaler with 8 gigawatts coming online next year. Nvidia also announced plans with AWS to
+deploy an additional 2 million GPUs in 2027 and 2028, and said supported AI labs would represent
+roughly a quarter of next year’s business. The comparison underlines why Nvidia’s numbers are read
+as a proxy for the whole AI economy: most of the capital its customers raise, through equity, bonds and
+IPOs such as Anthropic’s this week, ends up flowing through its income statement.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+13 OF 15
+
+$107.6B vs
+$8.5B
+
+Exhibit 16. Latest quarterly revenue across the AI infrastructure chain ($ billion )
+
+Nvidia is the toll road
+
+Latest quarterly revenue ($ billion)
+120
+
+$107.6B
+
+100
+80
+60
+40
+20
+
+$8.5B
+
+$7.6B
+
+$3.7B
+
+0
+
+NVIDIA Data Center (Q3 FY27)
+AMD Data Center (Q3 2026)
+CoreWeave revenue (Q3 2026)
+SpaceX AI segment (Q3 2026)
+Sources: NVIDIA; AMD (Andra Markets 2026-91); CoreWeave (2026-113); SpaceX (2026-117).
+
+10.0 Risks
+
+What could still go wrong
+
+Exhibit C. Risk register
+
+Risk
+
+What to watch
+
+Severity
+
+Leadership
+
+board decision on Huang; permanent CEO search; key-staff retention
+
+high
+
+Export controls
+
+licences for SE Asia; Megaspeed probe; Chinese countermeasures
+
+high
+
+Customer finance
+
+receivables, neocloud credit, guarantees ($105B Ohio cap)
+
+medium-high
+
+Supply
+
+Rubin, HBM and packaging capacity; memory costs
+
+medium
+
+Capex cycle
+
+hyperscaler 2027 budgets; 5% yields; power and permits
+
+medium
+
+Competition
+
+AMD Helios, TPUs, Trainium, AI-written kernels
+
+medium
+
+Legal
+
+class action; congressional inquiries
+
+medium
+
+Andra Markets assessment; illustrative.
+
+11.0 Scenarios and What to Watch
+
+The next three months
+
+Exhibit D. Andra Markets scenarios
+
+Scenario
+
+What happens
+
+Read
+
+Execution wins
+
+FY28 ~70% reaffirmed; orderly CEO process;
+licences granted
+
+multiple re-rates towards the market;
+Asian chips recover
+
+Numbers good,
+overhang persists
+
+strong results but leadership contest and probes
+drag on
+
+stock tracks earnings with a
+governance discount
+
+Policy shock
+
+SE Asia licences delayed; Chinese
+countermeasures; legal escalation
+
+estimates cut; discount widens
+
+Andra Markets scenarios; no probabilities assigned. Not a recommendation on any security.
+
+Exhibit E. What to watch
+
+Date
+
+Event
+
+Why it matters
+
+18 Nov
+
+company meeting; FOMC minutes; Anthropic pricing
+
+tone, rates, AI risk appetite
+
+19 Nov
+
+Anthropic first trade; Walmart
+
+AI IPO; consumer
+
+~25 Nov
+
+Bessent’s ten-day deadline
+
+governance
+
+1 Dec
+
+Huang House interviews
+
+policy
+
+9 Dec
+
+Fed decision
+
+discount rates
+
+Late Feb 2027
+
+Q4 FY27 results
+
+FY28 outlook
+
+Andra Markets selection.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+14 OF 15
+
+12.0 Our Reading
+
+Demand settled, governance pending
+
+Nvidia’s first report without Jensen Huang removed one of the three doubts that have hung over the
+stock this month: AI demand did not weaken. Revenue beat by the widest margin in a year, Rubin is
+ramping, margins held and cash generation remains enormous. The guidance is strong in dollars, but
+adjusting for the extra week suggests underlying growth slows sharply in the January quarter, and the
+wider range hints at supply or policy uncertainty. The balance sheet shows the cost of growth: more
+receivables, more inventory, more investments in customers and more debt. And the two other doubts,
+who leads Nvidia and how much of its business depends on exports that Washington now scrutinises,
+cannot be answered by any quarterly report. At around 16 times this year’s earnings, the market has
+already priced a great deal of that risk. The fiscal 2028 outlook, the board’s choices before 1 December
+and the licensing regime for South-East Asia will decide whether that discount narrows. We will update
+this report with the call commentary. This is analysis, not investment advice.
+
+reading: the numbers answered the demand question emphatically;
+leadership, export controls and the stretching balance sheet now set the
+multiple
+Methodology and Source Notes
+Method. This review is based on NVIDIA’s Q3 FY2027 release and financial statements (17 November 2026), prior NVIDIA releases
+and filings, and reporting and consensus data from LSEG (via CNBC), Visible Alpha, Capital.com, UBS (via TipRanks), Evercore ISI
+and Morgan Stanley (via Invezz and CNBC), BigGo Finance, CoinDCX, Blofin, TradingKey, Yahoo Finance, Reuters, the Washington
+Post, Al Jazeera, Tom’s Hardware, TechCrunch and the Motley Fool, as of the evening of 17 November 2026. The earnings-call
+commentary and the hyperscale/ACIE split were not available at the time of writing. Estimates marked ‘Andra est.’ are our own.
+Disclosure: Andra Markets prepares its research with the assistance of Claude, developed by Anthropic. Not a recommendation on any
+security. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. NVIDIA (Q3 FY27 release, statements, 8-K; Q2 FY27 CFO commentary and call); LSEG; Visible Alpha;
+Capital.com; UBS; Evercore ISI; Morgan Stanley; BigGo Finance; CoinDCX; Blofin; TradingKey; Yahoo Finance; Reuters;
+Washington Post; Al Jazeera; Tom’s Hardware; TechCrunch; Motley Fool; Andra Markets 2026-81, 2026-109, 2026-113, 2026-115,
+2026-119, 2026-122, 2026-123 and 2026-124.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA Q3 FY27
+
+15 OF 15
+
+the verdict

@@ -1,0 +1,883 @@
+Andra Markets · Global Markets Research
+US Equities · Capital returns
+
+Thematic Research
+Report No. 2026-217 · Tuesday, 15 December 2026
+
+Strategy · S&P 500 buybacks and dividends, closes of 14 December
+
+A Record Without the Giants:
+Buybacks and Dividends in 2026
+American companies bought back more of their own stock in the first nine months of 2026
+than in any year before, even though Alphabet and Meta, two of the biggest buyers of the
+past decade, did not buy a single share. Nvidia, Apple and the banks filled the gap. This
+report reads the totals, the company filings behind them, the yields against a 4.86%
+Treasury, the 1% tax and what the new authorisations say about 2027.
+Global Markets Research · Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. S&P 500 companies completed $825.4 billion of buybacks in the first three
+
+Alphabet + Meta:
+$0 vs $66.4bn
+
+quarters of 2026, according to Birinyi Associates, a record for the period and 15% more than a year
+earlier; announced programmes reached $1.59 trillion by 30 November. The record was made without
+the two largest buyers of 2025. Alphabet and Meta repurchased nothing in the nine months, their 10-Q
+filings show, after $66.4 billion a year earlier, and spent the cash on data centres. Nvidia raised its
+buybacks to $61.2 billion and its dividend 25-fold, Apple bought $86.4 billion in its fiscal year and
+Bank of America and Goldman Sachs bought more than in 2025. Dividends grew about 6%. For
+investors the arithmetic has changed: the index yields 1.09% in dividends against 4.86% on the 10year. Buybacks are now a bank, chip and Apple story, and the 2027 authorisations say it will stay one.
+S&P 500 buybacks, JanSep 2026
+
+Alphabet and Meta
+
+Largest buyer
+
+S&P 500 dividend yield
+
+buybacks
+
+$825bn
+
+$0
+
+$86.4bn
+
+1.09%
+
+record for the period,
++15% (Birinyi, secondary)
+
+Jan-Sep 2026; $66.4bn a
+year earlier (10-Qs)
+
+Apple, fiscal year to 26 Sep
+2026
+
+SPY, trailing 12 months;
+10-year 4.86%
+
+9M: $825.4bn
++15% (Birinyi)
+
+div. yield 1.09%
+10-yr 4.86%
+
+Exhibit 1. S&P 500 dividend yield and the 10-year Treasury yield in 2026, with the gap between them
+10-YEAR TREASURY YIELD (R1) 4.86%
+
+S&P 500 DIVIDEND YIELD, SPY (R1) 1.09%
+6.00%
+
+div. yield
+1.40% at the
+30 Mar low
+
+5.00%
+4.86%
+4.00%
+
+bonds pay four times what dividends do
+
+3.00%
+2.00%
+1.09%
+1.00%
+
+0.00%
+4.0
+
+Treasury minus dividend yield (pts)
+
+gap 3.77 pts
+14 Dec
+
+2.0
+0.0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes and distributions of SPY (trailing 12-month distributions ÷ price) and ^TNX, 31 December 2025 to
+14 December 2026. Lower panel: 10-year yield minus dividend yield, points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BUYBACKS IN 2026
+
+1 OF 6
+
+1.0 Record or Not
+S&P DJI 9M
+2025: $777bn
+
+banks: $61.8bn
+vs $63.4bn
+
+Depends who counts
+
+Yes, on every count we have, though the official one is not out yet. Birinyi Associates puts completed
+S&P 500 buybacks at $825.4 billion for January to September, 15% above the same period of 2025 and
+the highest on its records; technology companies alone bought $255.2 billion, against $185.6 billion.
+Announcements, which run ahead of completions, reached a record $1.59 trillion by 30 November,
+22% more than a year earlier. S&P Dow Jones Indices, whose quarterly count is the market’s reference,
+reported $293.5 billion, $234.6 billion and $249.0 billion for the first three quarters of 2025, $777
+billion in all, and expected a record of about $1 trillion for that year; its third-quarter 2026 figures
+normally appear in the second half of December. On either measure 2026 will pass $1 trillion for the
+second year running. The one sign of strain came in the third quarter, when, by Birinyi’s count, capital
+spending exceeded buybacks and dividends combined for the first time since 2021.
+The company filings show who did the buying. We read the cash-flow statements in the latest 10-Q
+and 10-K filings of the largest buyers (Exhibit 2 and Exhibit A). Apple remains the biggest, with $86.4
+billion in the fiscal year to 26 September, slightly less than the $90.7 billion of the year before. Nvidia
+bought $61.2 billion in the nine months to 25 October, $24.9 billion more than a year earlier, the
+largest increase of any company. The five big US banks with comparable filings, Bank of America,
+JPMorgan, Goldman Sachs, Wells Fargo and Morgan Stanley, bought $61.8 billion against $63.4
+billion: not a step-up in aggregate, but a reshuffle, with Bank of America and Goldman buying more
+and JPMorgan, which reduced its repurchases in the third quarter (Andra Markets 2026-186), and
+Wells Fargo less. Payment networks, Visa and Mastercard, both raised their spending.
+
+announced:
+$1.59tn, +22%
+
+Nvidia +$24.9bn
+
+Exhibit 2. Share buybacks by the largest buyers, latest fiscal year to date against the same period a year earlier ($
+billion)
+Same period of 2025
+100
+
+91
+
+Alphabet and
+Meta: zero
+
+2026
+
+86
+
+80
+61
+
+60
+40
+
+36
+
+40
+26
+
+20
+0
+
+15
+0
+
+Apple* Nvidia* Alphabet
+
+19
+
+23
+16
+
+18 20
+9 12
+
+8
+
+12
+
+12
+
+10
+
+Meta
+
+BofA
+
+JPM
+
+Visa*
+
+GS
+
+MA
+
+8
+2
+
+0
+
+WFC
+
+Avgo*
+
+9
+
+8
+
+CVX
+
+Sources: company 10-Q and 10-K filings (cash-flow statements, payments for repurchase of common stock) via SEC EDGAR XBRL data.
+January to September unless marked. *Apple and Visa: fiscal years to September; Nvidia: nine months to 25 October; Broadcom (Avgo):
+nine months to 2 August. BofA = Bank of America, JPM = JPMorgan, GS = Goldman Sachs, MA = Mastercard, WFC = Wells Fargo,
+CVX = Chevron.
+
+1.5 The Giants Who Stopped
+Alphabet FCF
+−$4.9bn, 9M
+
+Data centres first
+
+The most important change of the year is a subtraction. Alphabet bought back $40.2 billion of stock in
+the first nine months of 2025 and Meta $26.2 billion; in the same months of 2026 both bought nothing;
+press reports call Alphabet’s first-quarter zero its first in a decade. The reason is in the same filings.
+Alphabet’s capital spending reached $132.0 billion in nine months, more than its operating cash flow
+of $127.1 billion; Meta spent $83.1 billion of $96.9 billion; Amazon, which does not buy back stock,
+spent $175.7 billion against $113.8 billion of operating cash (Exhibit 4). The companies that once
+made up the core of the buyback trade now borrow to build. Microsoft kept buying, $13.6 billion in
+calendar 2026 to September, about the same as a year earlier, and Apple, which spends little on data
+centres, kept returning almost all its cash. Both Alphabet and Meta still pay their dividends.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BUYBACKS IN 2026
+
+2 OF 6
+
+Amazon capex
+$175.7bn vs
+OCF $113.8bn
+
+Exhibit 3. Change in share buybacks, latest fiscal year to date against the same period a year earlier ($ billion)
+−40.2
+
+Alphabet
+Meta
+JPMorgan
+Apple
+Wells Fargo
+Microsoft
+Chevron
+Eli Lilly
+Morgan Stanley
+Johnson & Johnson
+Visa
+Goldman Sachs
+Mastercard
+Bank of America
+Broadcom
+Nvidia
+
+two names cut
+$66bn; Nvidia
+added $25bn
+
+−26.2
+−7.1
+−4.3
+−3.0
+−1.4
+−1.0
++1.7
++1.7
++2.0
++2.2
++2.6
++3.7
++4.2
++5.9
++24.9
+
+−40.0
+
+−30.0
+
+−20.0
+
+−10.0
+
+0.0
+
++10.0
+
++20.0
+
++30.0
+
+Sources: company 10-Q and 10-K filings via SEC EDGAR XBRL data; periods as in Exhibit 2; Microsoft January to September 2026,
+from its quarterly filings; Morgan Stanley, value of stock repurchased. Andra Markets arithmetic.
+
+Exhibit 4. Operating cash flow, capital spending and buybacks of five large technology companies, January to
+September 2026 ($ billion)
+Operating cash flow
+
+Capital spending
+
+Apple: the
+exception
+
+Buybacks
+
+200
+
+176
+160
+
+150
+
+145
+127
+
+132
+114
+
+106
+
+97
+
+100
+
+86
+
+83
+
+50
+14
+
+0
+
+0
+
+0
+
+Alphabet
+
+9
+
+0
+
+Meta
+
+Amazon
+
+Apple*
+
+Microsoft
+
+Sources: company 10-Q and 10-K filings via SEC EDGAR XBRL data. Capital spending: purchases of property and equipment (Amazon:
+including finance leases as reported). *Apple: fiscal year to 26 September 2026. Microsoft: sum of its three quarterly filings covering
+January to September.
+
+2.0 Dividends: Slower, and Nvidia
+SPY payouts
++5.7% (3 qtrs)
+
++6% a share
+
+Dividends grew, but at the pace of a utility. The S&P 500 paid a record $78.92 a share in 2025, S&P
+Dow Jones Indices reported in January, and its analysts expected mid-single-digit growth this year. The
+SPDR S&P 500 ETF’s quarterly distributions, which pass on the index’s dividends, bear that out:
+$5.59 a share in the first three quarters, against $5.29 a year earlier, up 5.7% (Exhibit 5). The largest
+single change was Nvidia’s, which raised its quarterly dividend to $0.25 a share from a token amount
+and paid $12.3 billion in nine months, against $0.7 billion. JPMorgan paid $13.0 billion in nine
+months, against $12.2 billion, and Chevron $10.5 billion. Because prices rose faster than payouts for
+most of the decade, the yield is close to record lows: 1.09% on SPY’s trailing distributions, against
+1.07% at the start of the year and 1.40% at the March low.
+Exhibit 5. Quarterly distributions of the SPDR S&P 500 ETF, 2025 and 2026 ($ a share)
+2025
+
+Dec 2025:
+$1.99
+
+2.00
+
+2026
+1.80
+
+1.70
+
+1.90
+
+1.76
+
+1.89
+
+1.83
+
+1.50
+1.00
+0.50
+0.00
+
+March
+
+June
+
+September
+
+Sources: Yahoo Finance distribution history of SPY (ex-dates 21 March, 20 June, 19 September 2025; 20 March, 18 June, 18 September
+2026). The December 2026 payment is due after this report’s date.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BUYBACKS IN 2026
+
+3 OF 6
+
+Nvidia: $0.01
+→ $0.25 a qtr
+
+S&P Dow Jones Indices’ analysts expected gross dividends above $700 billion in 2026, a record;
+against about $1.1 trillion of buybacks, companies spend $1.5 to $1.6 on their own shares for every
+dollar of dividends.
+
+2.5 Buyback Yields Against Bond Yields
+BofA: 11.6%
+of its value
+
+$1.5-1.6 per
+$1 of dividends
+
+4.86% is the bar
+
+A buyback is a return to shareholders only if the stock is worth what the company pays, and in 2026 it
+competes with a 10-year Treasury at 4.86%. Exhibit 6 adds each company’s buybacks and dividends
+over its last four reported quarters and divides by its market value on 14 December.
+The banks return the most: Bank of America 11.6% of its market value, Goldman Sachs 9.5% and
+Wells Fargo 9.1%. Chevron, at 6.5%, and JPMorgan, at 5.4%, also clear the Treasury. The technology
+leaders do not: Nvidia returns 2.6%, Apple 2.1%, Microsoft 1.5% and Alphabet and Meta well under
+1%. For the index as a whole, cash returns no longer beat bonds. Annualised, Birinyi’s $825 billion is
+about $1.1 trillion a year, perhaps 2% of the index’s value, and with dividends of 1.09% that is near
+three points, against 4.86% on the 10-year and an earnings yield of about 6.0% (Andra Markets 2026216). Investors in the index are paid for growth, not for income.
+
+Alphabet 0.5%
+Meta 0.3%
+
+Exhibit 6. Shareholder yield: buybacks plus dividends over the last four reported quarters as a share of market
+value on 14 December 2026 (%)
+S&P 500 dividend yield (SPY)
+Meta
+Alphabet
+Eli Lilly
+Microsoft
+Apple
+Nvidia
+Mastercard
+Johnson & Johnson
+JPMorgan
+Chevron
+Wells Fargo
+Goldman Sachs
+Bank of America
+10-year Treasury yield
+
+1.1
+
+above the
+Treasury: 6
+of 13
+
+0.3
+0.5
+0.9
+
+0.0
+
+1.5
+2.1
+2.6
+3.2
+3.3
+5.4
+6.5
+9.1
+9.5
+11.6
+4.9
+
+2.0
+
+4.0
+
+6.0
+
+8.0
+
+10.0
+
+12.0
+
+Sources: company filings via SEC EDGAR XBRL data (cash-flow statements; latest reported share counts); Yahoo Finance closes of 14
+December 2026; SPY trailing distributions; ^TNX. Alphabet’s dividends include an estimate for the fourth quarter of 2025. Andra Markets
+arithmetic.
+
+Exhibit A. Buybacks and dividends of selected S&P 500 companies
+
+Company
+
+Period
+
+Buybacks
+
+Year earlier
+
+Dividends
+
+Shareholder yield*
+
+Apple
+
+FY to 26 Sep
+
+$86.4bn
+
+$90.7bn
+
+$15.7bn
+
+2.1%
+
+Nvidia
+
+9M to 25 Oct
+
+$61.2bn
+
+$36.3bn
+
+$12.3bn
+
+2.6%
+
+Visa
+
+FY to 30 Sep
+
+$20.5bn
+
+$18.3bn
+
+$5.1bn
+
+n/a
+
+Bank of America
+
+Jan-Sep
+
+$19.3bn
+
+$15.1bn
+
+$7.6bn
+
+11.6%
+
+JPMorgan
+
+Jan-Sep
+
+$16.2bn
+
+$23.3bn
+
+$13.0bn
+
+5.4%
+
+Microsoft
+
+Jan-Sep
+
+$13.6bn
+
+$15.0bn
+
+n/a
+
+1.5%
+
+Goldman Sachs
+
+Jan-Sep
+
+$12.0bn
+
+$9.4bn
+
+$4.8bn
+
+9.5%
+
+Mastercard
+
+Jan-Sep
+
+$11.9bn
+
+$8.2bn
+
+$2.3bn
+
+3.2%
+
+Wells Fargo
+
+Jan-Sep
+
+$9.5bn
+
+$12.5bn
+
+$4.3bn
+
+9.1%
+
+Chevron
+
+Jan-Sep
+
+$8.1bn
+
+$9.1bn
+
+$10.5bn
+
+6.5%
+
+Alphabet
+
+Jan-Sep
+
+$0
+
+$40.2bn
+
+$8.2bn
+
+0.5%
+
+Meta
+
+Jan-Sep
+
+$0
+
+$26.2bn
+
+$4.1bn
+
+0.3%
+
+Sources: company 10-Q and 10-K filings via SEC EDGAR XBRL data; Yahoo Finance. *Last four reported quarters of buybacks and
+dividends ÷ market value on 14 December 2026; Visa omitted for want of a single share count across its classes. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BUYBACKS IN 2026
+
+4 OF 6
+
+3.0 The 1% Tax
+1% since 2023
+(IRA 2022)
+
+And the 4% proposal
+
+Since January 2023 companies have paid a 1% federal excise tax on the net value of shares they
+repurchase, the value bought back less new shares issued, under the Inflation Reduction Act of 2022. It
+has made no visible difference. S&P Dow Jones Indices estimated that it cut S&P 500 operating
+earnings by 0.36% in the third quarter of 2025, and buybacks have set records in both years since.
+On $1.1 trillion a year the tax is at most about $11 billion, less after netting against the shares
+companies issue to staff. In June Senate Democrats introduced the Stock Buyback Accountability Act,
+which would raise the rate to 4%; with Democrats in the minority it is a signal for the 2027 debate
+rather than a near-term change, and outside estimates put its revenue at $240 billion to $265 billion
+over ten years. At 4% the tax would start to matter at the margin, above all for companies such as
+Apple and the banks that return nearly all their earnings, and it would tilt payouts back towards
+dividends.
+
+3.5 What the 2027 Authorisations Say
+Nvidia: $227.3bn
+left to use
+
+Chips, banks, energy
+
+Authorisations are a ceiling, not a promise, but the large ones announced since September point the
+same way as this year’s spending (Exhibit B). Nvidia added $150 billion in September and has $227.3
+billion left; Eli Lilly approved $30 billion on 7 December; Broadcom $20 billion to the end of 2027
+and Dell $25 billion; Exxon has promised $20 billion of repurchases for 2027 and General Motors is
+working through $20 billion. The banks will set theirs with their January results now that the capital
+rule is known. Missing from the list are the four largest AI spenders, whose 2027 capital budgets are
+larger than 2026’s. Bank of America’s strategists expect net buybacks to add only about 0.5 points to
+S&P 500 earnings growth in 2027, half the usual contribution, and warn that a wave of AI share
+listings could add supply just as buybacks slow.
+Exhibit B. Large buyback authorisations and plans announced for 2027
+
+Company
+
+Announced
+
+Amount Note
+
+Nvidia
+
+September
+
++$150bn $227.3bn remaining (Andra Markets 2026-125)
+
+Eli Lilly
+
+7 Dec
+
+$30bn on top of about $6bn left (2026-182)
+
+Dell
+
+24 Nov
+
+$25bn with raised fiscal 2027 forecast (2026-145)
+
+Broadcom
+
+9 Dec
+
+$20bn runs to end-2027 (2026-155)
+
+ExxonMobil
+
+Dec plan
+
+$20bn 2027 repurchases, ‘reasonable market conditions’ (2026-187)
+
+General Motors
+
+2026
+
+$20bn share count 849m from 904m (2026-181)
+
+Sources: company releases and SEC Form 8-K filings as cited in the Andra Markets reports named. Authorisations are maximums with no
+fixed timetable.
+
+4.0 What Comes Next
+watch: Alphabet
+and Meta Q4
+
+The official count, then January
+
+Three dates will settle the year. S&P Dow Jones Indices’ third-quarter count, due in the second half of
+December, will say whether its measure agrees with Birinyi’s record. The banks report on 14 and 15
+January and will set their 2027 buyback plans. Alphabet’s and Meta’s fourth-quarter results at the end
+of January are the swing factor: a trimmed 2027 capital budget could bring them back, and between
+them they bought $72 billion in 2025.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+4% bill:
+June 2026
+
+BUYBACKS IN 2026
+
+5 OF 6
+
+BofA: buybacks
+add 0.5 pt to
+2027 EPS
+
+Exhibit C. The calendar for buybacks and dividends
+
+Date
+
+Event
+
+Why it matters
+
+18 Dec
+
+Quarterly index rebalance; SPY ex-dividend date expected
+
+the fourth-quarter payout
+
+late Dec
+
+S&P DJI third-quarter buyback report
+
+the official 2026 count
+
+14-15 Jan 2027 JPMorgan, Wells Fargo, Morgan Stanley, Bank of America Q4
+
+2027 bank buyback plans
+
+26-27 Jan
+
+FOMC decision
+
+the yield buybacks compete with
+
+late Jan-Feb
+
+Apple, Microsoft, Alphabet, Meta Q4; Nvidia late Feb
+
+capex against cash returns
+
+Sources: Federal Reserve; company calendars as reported in Andra Markets 2026-186. S&P DJI and SPY dates follow past practice and
+are expected, not confirmed.
+
+5.0 Our Reading
+favour: banks'
+shareholder
+yield
+
+A narrower bid
+
+The record is real but narrower than it looks. For a decade the largest technology companies were
+among the biggest buyers; in 2026 two of them stopped and the money came from Nvidia, Apple, the
+banks and the payment networks. We expect total buybacks to fall in 2027 unless the AI spenders cut
+their budgets, because Nvidia’s pace depends on its own cash flow, the banks’ on a capital rule that has
+now been settled, and a 4% tax is a live possibility after the next election. For investors the useful
+number is the shareholder yield against the Treasury: only the banks, Chevron and a few others clear
+4.86%, and the index as a whole returns about three points. In 2026 buybacks stopped being the
+market’s safety net and became one sector’s.
+
+reading: a record built without alphabet and meta. 2027 buybacks likely
+lower; banks' 9-12% shareholder yields are the ones that beat bonds
+Methodology and Source Notes
+Method. Company buybacks, dividends, capital spending and operating cash flow are from 10-Q and 10-K cash-flow statements as
+tagged in SEC EDGAR’s XBRL company data, read on 15 December 2026 (primary); periods follow each company’s fiscal calendar
+as labelled, and Microsoft’s January to September figures sum its quarterly filings. Market values use the latest share counts on those
+filings and Yahoo Finance closes of 14 December. The S&P 500 totals are secondary: completed buybacks ($825.4 billion),
+technology buybacks and the third-quarter capex comparison are Birinyi Associates figures, and announced buybacks ($1.59 trillion)
+are as reported by Bloomberg and others; S&P DJI’s 2025 quarterly figures, its earnings-impact estimate for the excise tax and the
+$78.92 dividend are as published by S&P DJI and quoted in press coverage, as we could not retrieve its releases directly. Bank of
+America’s EPS estimate and the revenue estimates for a 4% tax are secondary. The dividend yield is SPY’s trailing distributions over
+its price. Library facts are from the Andra Markets reports cited. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice. Data as of 15 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. SEC EDGAR (company 10-Q and 10-K filings); Birinyi Associates and Bloomberg (as reported); S&P Dow Jones
+Indices (as quoted); Yahoo Finance; Federal Reserve; EY Tax News; Penn Wharton Budget Model; Andra Markets 2026-125, 2026145, 2026-155, 2026-181, 2026-182, 2026-186, 2026-187 and 2026-216.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BUYBACKS IN 2026
+
+6 OF 6
+
+risk: 4% tax,
+AI listings

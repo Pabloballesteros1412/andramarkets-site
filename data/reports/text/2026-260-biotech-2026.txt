@@ -1,0 +1,833 @@
+Andra Markets · Global Markets Research
+US Equities · Biotechnology
+
+Thematic Research
+Report No. 2026-260 · Tuesday, 15 December 2026
+
+Analysis · The biotech year to 14 December
+
+Biotech in 2026: Bought,
+Approved and Unmoved by
+Rates
+The XBI biotech fund is up 27.9% this year against 2.0% for the S&P 500, through two Fed
+hikes and a 5% ten-year yield. Drugmakers paid about $170 billion for biotechs, the FDA
+approved 59 new drugs without a commissioner, and obesity split Lilly from Novo. The
+index, the deals, the agency, policy, IPOs and rates.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Biotech is the best-performing corner of US health care in 2026. The equal-
+
+M&A ≈ $170bn,
+55 buyouts
+
+weighted XBI closed on 14 December at 155.89, up 27.9%, and the larger-company IBB at 217.43, up
+28.8%, against 15.2% for the XLV health-care fund and 2.0% for the S&P 500. Drugmakers facing
+patent expiries bought biotechs at the fastest pace of the decade, led by Sanofi’s $41.0 billion offer for
+Insmed; the FDA approved 59 novel drugs while it lost its commissioner; and price and tariff rules
+became known costs. The rally did not need lower rates: the ten-year yield rose to 4.86% from 4.16%.
+But the gains are narrow: the fund is 8.1% below its August high and only about a third of its members
+have risen since. The deal floor, not the rate cycle, now sets the sector’s price.
+XBI biotech fund, 2026
+
++27.9%
+155.89 on 14 Dec; IBB
++28.8%
+
+FDA novel approvals,
+2026
+
+Largest deal: Sanofi–
+Insmed
+
+59
+
+$41.0bn
+
+to 11 Dec; 46 in all of 2025
+
+$175 a share in cash, 24
+Nov
+
+US 10-year yield, 14 Dec
+
+XLV HEALTH CARE (R1) 115.2
+
+4.16% at end-2025; two
+Fed hikes
+
+S&P 500 (R1) 102.0
+140.0
+130.0
+127.8
+120.0
+
+115.2
+
+110.0
+102.0
+
+100.0
+
+gap now
++25.8 pts
+
+30 Mar low: 118.78
+
+90.0
+30
+
+XBI minus S&P 500 (pts)
+
+20
+10
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, XBI (State Street SPDR S&P Biotech ETF), XLV (State Street Health Care Select Sector SPDR ETF)
+and the S&P 500, 31 December 2025 to 14 December 2026; price returns. Lower panel: XBI minus S&P 500, index points. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIOTECH IN 2026
+
+59 approvals
+to 11 Dec
+
+4.86%
+
+Exhibit 1. The XBI biotech fund against the XLV health-care fund and the S&P 500 in 2026 (31 December 2025 =
+100), with the gap between the XBI and the S&P 500 in points
+XBI (R1) 127.8
+
+XBI +27.9%
+S&P +2.0%
+
+1 OF 6
+
+19 Aug high
+169.55
+
+1.0 The Year in the Index
+30 Mar:
+−2.6% YTD
+
+Flat to March, then a different market
+
+For the first quarter biotech went nowhere. The XBI fell to 118.78 on 30 March, 2.6% below where it
+began the year, on the same day the S&P 500 made its low for 2026. It then rose 7.5% on 31 March, its
+best day of the year, as the market rebounded and two acquisitions were announced, and spent the
+second quarter turning into a takeover market: GSK’s $10.6 billion bid for Nuvalent came on 9 June,
+AbbVie’s $10.9 billion for Apogee on 22 June, and the fund rose 15.8% in June alone. On 19 August
+Moderna and Merck reported that their personalised melanoma vaccine had succeeded in a Phase 3
+trial; Moderna rose 177.0% in a day and the XBI reached its high of 169.55. Since then the fund has
+lost 8.1% as the ten-year yield climbed above 5% and the November sell-off in AI shares spread
+(Andra Markets 2026-135). It still leads the S&P 500 by 25.8 points, close to the widest gap of the
+year.
+Exhibit 2. Biotech and drug shares in 2026, change to 14 December (%)
+Biogen
+Amgen
+Regeneron
+argenx
+Gilead
+IBB fund
+XBI fund
+Eli Lilly
+Vertex
+XLV health care
+S&P 500
+Insmed
+Novo Nordisk ADR
+Alnylam
+
+Insmed: bid
+at $175
+Alnylam
+−57.7%
+
+June
++15.8%
+
+Moderna +670%
+off the scale
+
++70.6%
++45.1%
++34.0%
++33.8%
++30.0%
++28.8%
++27.9%
++26.9%
++16.8%
++15.2%
++2.0%
+−2.1%
+−22.3%
+−57.7%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance closes of 31 December 2025 and 14 December 2026; Novo Nordisk is the US-listed ADR (B shares in Copenhagen
+−14.3%). Moderna, up 670.3%, is left off the scale. Andra Markets arithmetic.
+
+The leaders are a mix of takeover targets, pipeline readouts and old names rediscovered. Biogen is up
+70.6% and Amgen 45.1%, the latter as investors priced its MariTide obesity programme, now in six
+Phase 3 trials. Moderna, worth less than $12 billion in January, is up 670.3% on its cancer vaccine. The
+losers show what the market will not forgive: Alnylam fell about 28% after its second-quarter results
+and about 25% after its third as sales of its heart drug Amvuttra grew more slowly than promised, and
+is down 57.7%.
+Exhibit A. The XBI’s largest daily moves of 2026, and what else happened that day
+
+Date
+
+XBI
+
+S&P 500 Same day
+
+31 Mar
+
++7.5%
+
++2.9% rebound from the year’s low; Lilly–Centessa, Biogen–Apellis
+
+24 Nov
+
++6.6%
+
+−0.5% Sanofi agrees to buy Insmed; Insmed +14.1%
+
+19 Aug
+
++5.9%
+
++0.2% Moderna–Merck melanoma vaccine; Moderna +177.0%
+
+5 Nov
+
+−6.7%
+
+−4.4% AI-led market sell-off
+
+2 Jun
+
+−4.4%
+
++0.1% no single cause found
+
+23 Sep
+
+−4.1%
+
+−0.8% ten-year yield +15 bp to 5.11%
+
+Sources: Yahoo Finance daily closes (XBI, S&P 500, INSM, MRNA, ^TNX); deal dates from company releases and the Biobucks and
+BioXconomy trackers; Andra Markets 2026-135. Andra Markets arithmetic.
+
+2.0 Big Pharma Goes Shopping
+≈ $170bn,
+most since 2010s
+
+A patent cliff paid for in cash
+
+The reason biotech rose without help from rates is that large drugmakers bought it. BioPharma Dive
+counts 55 buyouts of drug developers with at least $50 million paid up front this year, the most of the
+decade, for close to $170 billion, the most since the last decade; nine were worth $5 billion or more
+and five $10 billion or more, both decade highs. Eli Lilly alone bought more than a dozen companies.
+The buyers share a problem: medicines such as Keytruda, Eliquis and Dupixent lose patent protection
+between 2028 and 2031, and the replacements have to be bought. The largest deal shows the logic.
+Sanofi will pay $175 a share in cash for Insmed, a 46% premium to its unaffected close of 18
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIOTECH IN 2026
+
+2 OF 6
+
+9 deals
+≥ $5bn
+
+November, for Brinsupri, a once-daily pill for bronchiectasis with more than $1 billion of sales in its
+first year. Insmed trades at $170.47, 2.7% below the offer, which is the market’s estimate of the risk
+that the deal does not close in the first half of 2027.
+Exhibit B. The largest acquisitions of drug developers in 2026
+
+Announced
+
+Buyer
+
+Target
+
+Value
+
+Per share Area
+
+24 Nov
+
+Sanofi
+
+Insmed
+
+$41.0bn
+
+$175.00 respiratory
+
+22 Jun
+
+AbbVie
+
+Apogee
+
+$10.9bn
+
+$135.11 immunology
+
+9 Jun
+
+GSK
+
+Nuvalent
+
+$10.6bn
+
+$124.00 lung cancer
+
+6 Jul
+
+Vertex
+
+Crinetics
+
+≈ $10.0bn
+
+23 Feb
+
+Gilead
+
+Arcellx
+
+$7.8bn
+
+31 Mar
+
+Eli Lilly
+
+Centessa
+
+$7.8bn
+
+19 Apr
+
+Eli Lilly
+
+Kelonia (private)
+
+25 Mar
+
+Merck & Co.
+
+31 Mar
+
+Biogen
+
+$85.00 endocrinology
+$115 + CVR myeloma
+$38.00 sleep disorders
+
+up to $7.0bn
+
+$3.25bn upfront myeloma
+
+Terns
+
+$6.7bn
+
+$53.00 leukaemia
+
+Apellis
+
+$5.6bn
+
+$41.00 complement
+
+Sources: Sanofi release (Insmed 8-K exhibit 99.1, 24 November 2026); other deals from the Biobucks M&A tracker (7 December) and
+BioXconomy (11 December), not checked against each filing. Values are equity or headline values and are not strictly comparable.
+
+3.0 The FDA: Record Output, Empty Offices
+Makary out
+12 May
+
+59 approvals, no commissioner
+
+The agency that decides the value of every biotech had its most chaotic year in memory and still
+produced more. Commissioner Marty Makary resigned on 12 May after thirteen months, and Kyle
+Diamantas, the deputy for food, has been acting commissioner since. Vinay Prasad left the biologics
+centre, CBER, at the end of April while under investigation over his conduct at work. The White
+House’s nominee, Heidi Overton, was questioned by the Senate health committee on 24 September and
+her nomination was withdrawn in November, hours before a committee vote. By BioSpace’s count at
+least ten people have run the drug centre, CDER, or CBER since the start of 2025; Michael Davis and
+Karim Mikhail now hold those posts permanently. The agency lost about 3,500 staff to cuts in early
+2025 and is still hiring back.
+
+≥ 10 heads of
+CDER and CBER
+since 2025
+
+Exhibit 3. Novel drugs approved by the FDA’s drug centre (CDER), by year
+60
+
+a shaken agency, a strong count
+
+55
+
+50
+
+2018 was also
+59, the record
+
+59
+50
+
+46
+
+37
+
+40
+
+20
+
+0
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026 to 11 Dec
+
+Source: FDA, ‘Novel Drug Approvals’ for 2021 to 2026; 2026 to 11 December (Kindosys, the 59th). In 2026: 10 in the first quarter, 13 in
+the second, 22 in the third, 14 in the fourth to date.
+
+Q3: 22
+approvals
+
+Exhibit 3 shows the paradox. CDER approved 59 novel drugs by 11 December, against 46 in all of
+2025, and 22 of them in the third quarter alone, among them Lilly’s Foundayo pill for obesity in April
+and Revolution Medicines’ daraxonrasib for pancreatic cancer in August. Jefferies notes that the
+agency has generally acted by its deadlines. The cost of the turmoil is less visible and falls on single
+companies: a missed rare-disease deadline for Savara, a second rejection for Capricor’s cell therapy,
+reversals that hit uniQure and Biohaven. For an index, the FDA has been a tailwind; for a single-asset
+company it is still the largest risk, and RBC’s Brian Abrahams argues that the turnover makes long
+programmes harder to underwrite. Rebuilding is slow: at the end of September CDER had ten more
+employees than a year earlier and CBER 36 fewer, and an FDA employee told STAT that morale was
+‘literally at an all-time low’; the agency says it is strong.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIOTECH IN 2026
+
+3 OF 6
+
+4.0 Prices and Tariffs Become Known Costs
+100% headline,
+0% with MFN
+
+The policy fear that weighed on the sector in 2025 has been turned into contracts. Proclamation 11020
+of 2 April puts a 100% Section 232 duty on imported patented medicines, then lowers it to 15% for
+imports from the European Union, Japan, Korea and Switzerland, 20% for companies with approved
+plans to build in the United States and zero until 20 January 2029 for those that signed most-favourednation pricing agreements; by September 26 drugmakers covering about 90% of the branded market
+had signed (Andra Markets 2026-182). Prices are the other half: the agreements match the lowest price
+paid in other rich countries on some sales, and the Centers for Medicare and Medicaid Services
+finalised on 30 September a mandatory model, GLOBE, that ties some Medicare Part B drug payments
+to prices abroad from 1 January 2027. Large companies can absorb this; the cost falls on the price of
+each new medicine, which is why a buyer now pays for volume rather than for list price.
+
+5.0 The Obesity Race
+volume +53%
+price −15%
+
+Deals with Washington
+
+GLOBE from
+1 Jan 2027
+
+Lilly priced for winning, Novo for losing
+
+Obesity is where the sector’s money is made, and it has one winner. Eli Lilly’s third-quarter revenue
+rose 39% to $24.4 billion, on 53% more volume at 15% lower realised prices; Mounjaro sold $10.7
+billion and Zepbound $5.4 billion, and the company raised its 2026 revenue guide to $91 to $92
+billion. Its Foundayo pill, approved for weight loss in April and for diabetes on 11 December, sold only
+$184 million in the quarter, and a head-to-head trial of its next drug, retatrutide, beat Novo’s Ozempic
+in diabetes. Lilly is up 26.9% this year and worth about $1.28 trillion. Novo Nordisk expects 2026
+sales between 2% lower and 2% higher at constant exchange rates, will cut the US list price of Wegovy
+and Ozempic to $675 a month on 1 January and plans to launch CagriSema in early 2027. Its ADR has
+fallen 22.3% this year and 54.9% since January 2025.
+
+Lilly ≈ $1.28tn
+
+Exhibit 4. Eli Lilly and Novo Nordisk (US-listed ADR) since January 2025 (2 January 2025 = 100)
+ELI LILLY (R1) 175
+
+NOVO NORDISK ADR (R1) 45
+
+two years,
+two directions
+
+180
+175
+
+Wegovy pill did not turn Novo
+
+160
+140
+120
+100
+80
+60
+45
+
+40
+
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 02JAN2025-14DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 14 December 2026; rebased by Andra Markets. Both series in dollars.
+
+Exhibit C. The two obesity leaders, third quarter of 2026
+
+Item
+
+Eli Lilly
+
+Novo Nordisk
+
+Revenue / sales
+
+$24.4bn, +39%
+
+DKK 79.2bn, +4% at constant rates
+
+Volume and price
+
+volume +53%, price −15%
+
+obesity sales +22% at constant rates
+
+Lead products
+
+Mounjaro $10.7bn; Zepbound $5.4bn
+
+Wegovy pill DKK 5.4bn
+
+2026 guidance
+
+revenue $91-92bn; EPS $35-36
+
+sales and profit −2% to +2% at CER
+
+Shares, 2026 to 14 Dec
+
++26.9%, $1,363.35
+
+ADR −22.3%; B shares −14.3%
+
+Price / earnings
+
+38x guided EPS; 34x ex-IPR&D
+
+≈ 12x trailing adjusted
+
+Sources: Eli Lilly Q3 2026 release (8-K exhibit 99.1, 29 October 2026); Novo Nordisk interim report (Form 6-K, 4 November 2026) as
+read in Andra Markets 2026-182; Yahoo Finance. Multiples are Andra Markets arithmetic.
+
+The gap in valuation is as wide as the gap in growth. Lilly trades at 38 times the midpoint of its guided
+2026 earnings, or 34 times with the quarter’s research charges added back; Novo at about 12 times its
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIOTECH IN 2026
+
+4 OF 6
+
+trailing adjusted earnings. One is priced for the market it is winning, the other for the one it is losing,
+and the pill race, Foundayo against the Wegovy pill, will decide whether either price is wrong.
+
+5.5 The IPO Window Reopens
+30 IPOs,
+$8.2bn
+
+Thirty listings, most since 2021
+
+Buyouts recycled cash to investors, and some of it came back as new listings. BioPharma Dive counts
+30 biotech IPOs priced by 11 December, raising $8.2 billion, the most in a year since 2021 and more
+money than in any of the four years before; 2025 had been a record low. The after-market has rewarded
+buyers so far: Biopharmawatch found 21 of the 30 above their offer price on 4 December, and
+Veradermics, the year’s best, is up more than sevenfold; the largest, Parabilis, raised $770.5 million.
+The contrast with the wider market is sharp. US IPO proceeds hit a record on SpaceX and Anthropic,
+yet the overall deal count fell about a third (Andra Markets 2026-197). Biotech was one of the few
+places where small companies could still list, because a buyer stands behind the public investor.
+
+5.8 Rates: The Dog That Did Not Bite
+10Y peak
+5.31% (5 Oct)
+
+21 of 30 above
+offer (4 Dec)
+
+Two hikes, a 5% ten-year, a 28% rally
+
+Biotech is a long-duration asset, so higher rates should hurt it most. 2026 tested that and the textbook
+lost. The Federal Reserve raised its target range on 16 September and 9 December, to 4.00-4.25%
+(Andra Markets 2026-154); the ten-year Treasury yield closed at a high of 5.31% on 5 October and
+ended Monday at 4.86%, 70 basis points above where it began the year. Rates still matter at the margin
+(Exhibit 6): the Nasdaq Biotechnology index lost 3.8% between its August peak and 22 October as
+yields rose about half a point, Bloomberg reported. What changed is that a takeover price now
+underpins the targets, and a buyer paying cash for a drug that sells today cares less about the discount
+rate than an investor valuing a trial. Over two years the point is plain in Exhibit 5: the yield is 28 basis
+points higher than on 2 January 2025 and the XBI 70.3% higher.
+
+corr. −0.19
+in 2026
+
+Exhibit 5. The XBI biotech fund ($, left) and the US ten-year Treasury yield (%, right) since January 2025
+XBI, $ (L) 156
+
+160
+
+US 10Y YIELD, % (R) 5
+
+Apr 2025 low: 69.80
+
+yields up,
+XBI up
+
+5.20%
+
+156
+
+5.00%
+140
+
+5
+
+4.80%
+
+120
+
+4.60%
+
+100
+
+4.40%
+4.20%
+
+80
+4.00%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of XBI and of the CBOE ten-year yield index (^TNX, in %), 2 January 2025 to 14 December 2026.
+Federal Reserve hikes of 16 September and 9 December 2026 from Andra Markets 2026-154.
+
+Exhibit 6. Correlation of the XBI’s weekly return with the weekly change in the ten-year yield, and the XBI’s beta
+to the S&P 500, by year
+Correlation with yield change
+1.50
+
+Beta to S&P 500
+
+1.28
+1.08
+0.90
+
+1.00
+0.50
+
+0.22
+
+0.00
+−0.50
+
+−0.19
+
+−0.33
+
+2024
+
+2025
+
+2026
+
+Source: Yahoo Finance weekly (last trading day of each week) closes of XBI, ^TNX and the S&P 500, 2024 to 14 December 2026. A
+negative correlation means the fund tends to fall when yields rise. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIOTECH IN 2026
+
+5 OF 6
+
+rates bite less
+than in 2024
+
+6.0 Our Reading
+deal floor
+> rate cycle
+
+Insmed spread
+2.7%
+
+Own the floor, not the hope
+
+Biotech’s year was built on a simple trade: large drugmakers with a patent cliff and full balance sheets
+bought late-stage medicines, and the index rose with every bid. That support is real and should last into
+2027, since the medicines that lose protection by 2031 are still to be replaced. But the rally has
+narrowed since August, the policy costs are now in prices, and an agency without a confirmed head
+remains the largest single risk to a one-drug company. We prefer the larger, cash-generating biotechs
+and the late-stage targets with approved or near-approved drugs to the early-stage names that need
+open capital markets and a cooperative FDA, and we would own Lilly’s growth over Novo’s cheapness
+until Novo’s volumes turn. The main risk to the trade is a pause in buying: if the Insmed deal marks the
+top of the cycle, the floor under the index falls with it.
+The prices say how much of this is assumed. Insmed trades 2.7% below Sanofi’s offer, so the market
+doubts neither the deal nor its timing, and the XBI’s 25.8-point lead over the S&P 500 is close to its
+widest of the year. The sector that hid investors from the AI sell-off is now priced as a takeover pool,
+and a takeover pool needs buyers who keep paying premiums near 50%, as Sanofi did. January’s
+healthcare conference, where many deals are traditionally announced, is the first test, and the
+nomination of a permanent FDA commissioner the second.
+Exhibit D. The calendar for biotech into 2027
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+GLOBE model starts; Novo list-price cuts
+
+foreign prices enter Medicare Part B
+
+27 Jan 2027
+
+Federal Reserve decision
+
+two more hikes pencilled in for 2027
+
+Early Feb 2027
+
+Lilly and Novo full-year results
+
+2027 guides; oral GLP-1 race
+
+H1 2027
+
+Sanofi–Insmed closing; Moderna launch hoped
+
+the deal spread; RBC’s launch window
+
+Open
+
+FDA commissioner nomination
+
+Overton withdrawn; acting head since May
+
+Sources: Insmed 8-K (closing timing); Novo Nordisk Form 6-K; GLOBE final rule (Reed Smith); BioSpace; RBC via the AP; Andra
+Markets 2026-154 and 2026-182. Results and conference dates are expected, not confirmed.
+
+reading: a year built on buyers, not on rates. own the floor: big biotechs
+and late-stage targets; lilly over novo. the risk is a pause in deals, or an
+fda that stops keeping its dates
+Methodology and Source Notes
+Method. Prices are Yahoo Finance daily closes to Monday 14 December 2026; returns are price returns against the close of 31
+December 2025. FDA approval counts are from the FDA’s ‘Novel Drug Approvals’ pages for 2021 to 2026, read on 15 December; the
+2018 count of 59 is from the FDA’s 2018 report. Eli Lilly’s figures are from its third-quarter release (8-K exhibit 99.1, 29 October
+2026); the Sanofi–Insmed terms from the release filed by Insmed on 24 November 2026. Secondary sources, not checked against
+primary documents: the other deal values and dates (Biobucks and BioXconomy trackers); M&A totals and IPO counts (BioPharma
+Dive, 11 December; Biopharmawatch, 4 December); FDA leadership and staffing (BioSpace, 30 November; Axios and STAT); the
+GLOBE rule (Reed Smith, Health Affairs); the Moderna trial, RBC and Alnylam share moves after results (AP, Fierce Pharma,
+Zacks); Amgen’s MariTide programme (Trefis, Zacks); the Nasdaq Biotechnology index move (Bloomberg, 22 October). Novo
+Nordisk figures, the MFN signatory count and TrumpRx date are as reported in Andra Markets 2026-182. Lilly’s value uses 940.7
+million shares from its 10-Q cover; its multiples use the midpoint of 2026 non-GAAP EPS guidance, with $4.57 of acquired IPR&D
+added back for the lower figure. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. FDA; Eli Lilly and Insmed (SEC EDGAR); Novo Nordisk (Form 6-K); Federal Register; Yahoo Finance;
+BioPharma Dive; BioSpace; Biobucks; BioXconomy; Biopharmawatch; Bloomberg; AP; Fierce Pharma; Andra Markets 2026-135,
+2026-154, 2026-182 and 2026-197.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIOTECH IN 2026
+
+6 OF 6
+
+risks: FDA,
+fewer deals

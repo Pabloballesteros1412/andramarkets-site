@@ -1,0 +1,657 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · IPOs
+
+Thematic Research
+
+Report No. 2026-130 · Thursday, 19 November 2026
+
+IPO R eview · A nthropic D ay O ne
+
+Anthropic’s Day One: Up 34%
+at the Open, 17% at the Close,
+and a Market That Sold
+Everything Else
+Anthropic opened on Nasdaq at $111.50, 34% above its $83 IPO price, touched $115.10
+and a valuation near $2 trillion, then closed at $97.17, up 17.1%, worth about $1.76
+trillion fully diluted and the seventh most valuable US company. About 840 million shares
+changed hands, more than at SpaceX’s debut. Around it, the market slumped: the S&P 500
+fell 2% for a sixth straight loss, the Dow dropped 1,101 points, Nvidia fell 3.3% and retail
+investors sold AI stocks to buy ANT. This review covers the final terms, the trading day,
+valuation, ownership, the market reaction and what the debut tells us about the AI trade.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The final prospectus confirmed a larger deal than the original filing: 980 million
+Class A shares at $83, 956.35 million from Anthropic and 23.65 million from selling holders, raising
+$81.34 billion; the banks may buy up to 147 million more within 30 days. With the $26 billion
+placement to Google, Nvidia, AMD, Broadcom, Micron, Microsoft and TSMC, the total is $107.3
+billion, and Anthropic expects about $104.8 billion of net proceeds from both. The first trade came out
+of Nasdaq’s IPO cross at about 11:48 a.m. at $111.50, roughly a $12 billion print; about 139 million
+shares, some $15 billion, traded in the first minute. The stock reached $115.10, then fell 13% in half an
+hour to about $97, hit a low of $92.72 at 1:18 p.m. and closed at $97.17, up 17.1% on the offer but
+12.9% below its first trade. Volume was about 840 million shares, more than the 522 million on
+SpaceX’s first day. At the close Anthropic was worth about $1.76 trillion fully diluted, or about $1.29
+trillion on outstanding shares, making it the seventh most valuable US company. The rest of the market
+did not share the enthusiasm: the S&P 500 fell 2.0% to 7,175.83, its sixth straight loss and longest
+losing streak since 2024, the Dow lost 1,101 points and the Nasdaq 2.3%, while Nvidia fell 3.3%,
+AMD about 7% and neoclouds 6% to 9%. Investors bought the leading AI lab and sold much of the
+rest of the AI trade to pay for it. Disclosure: this report was prepared with the assistance of Claude,
+developed by Anthropic.
+
+day one
+
+C lose
+
+F irst trade
+
+V alue at close
+
+S&P 500
+
+$97.17
+
+$111.50
+
+$1.76T
+
+−2.0%
+
++17.1% vs $83
+
++34.3%; high $115.10
+
+fully diluted; 7th in US
+
+sixth straight loss
+
+a strong debut
+in a weak tape
+
+Exhibit 1. Anthropic ’s first trading day ($ per share )
+ANT, 19 November ($ per share)
+$120.00
+$100.00
+$80.00
+$60.00
+$40.00
+$20.00
+$0.00
+
+$111.50
+
+$115.10
+$92.72
+
+$83.00
+
+$97.17
+
+the arc
+IPO price
+
+First trade (11:48)
+
+Session high
+
+Session low
+
+Close
+
+Sources: Nasdaq via StockTitan and Wolf Financial (open, high $115.10, low $92.72, close); Anthropic final prospectus (IPO price).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC DAY ONE
+
+1 OF 7
+
+1.0 The Final Terms
+
+980M shares
+
+Bigger than filed
+
+Anthropic increased the offering at pricing. The 17 November filing offered 825 million shares; the
+final prospectus sold 980 million, of which 956,351,354 are new shares and 23,648,646 come from
+selling stockholders, for gross proceeds of $81.34 billion. Anthropic receives $78.84 billion before
+costs from its own shares, and expects about $104.8 billion of net proceeds once the $26 billion
+strategic placement closes. The underwriters’ option rose to 147 million shares from 123.75 million; if
+exercised in full at $83 it would add about $12.2 billion. On the ownership side, Amazon will hold
+about 14.6% and Google about 13.4% of all stock through non-voting shares, according to the final
+prospectus as summarised by StockTitan; CNBC cited 14.7% and 13.7%. Forbes reports Amazon will
+hold 1.92 billion non-voting shares and Alphabet 1.79 billion. These figures correct the base-case
+numbers in Andra Markets 2026-128, which were calculated on the pre-upsize share count: the IPO
+raised $81.3 billion, not about $68.5 billion, and with the placement $107.3 billion, about a quarter
+more than SpaceX’s roughly $86 billion including its over-allotment.
+Exhibit A. Final terms
+
+Item
+
+Final prospectus (19 Nov)
+
+17 Nov filing
+
+Shares sold
+
+980,000,000
+
+825,000,000
+
+Of which new / secondary
+
+956.35M / 23.65M
+
+801.35M / 23.6M
+
+Price
+
+$83
+
+$70-78
+
+Gross proceeds
+
+$81.34B
+
+up to ~$64.4B
+
+Underwriters’ option
+
+147M shares
+
+123.75M shares
+
+Strategic placement
+
+$26B (Class N)
+
+$26B
+
+Net proceeds incl. placement (expected)
+
+~$104.8B
+
+n.a.
+
+Amazon / Google stake
+
+~14.6% / ~13.4% of all stock
+
+n.a.
+
+Sources: Anthropic final prospectus as summarised by StockTitan; CNBC; Forbes.
+
+2.0 How the Day Unfolded
+
+From auction to close
+
+Before the open, Bloomberg reported grey-market indications 22% to 26% above the offer, and
+perpetual futures on Hyperliquid traded near $105, about 27% above it. The Nasdaq opened up as
+much as 1.9% and the S&P 500 up as much as 1.3% on expectations of a successful listing. Nasdaq’s
+IPO cross matched buyers and sellers at $111.50 shortly before noon, a premium larger than the grey
+market had suggested; about $15 billion of stock traded in the first minute, and the price briefly
+reached $115.10, about 38.6% above the offer, valuing Anthropic near $2 trillion fully diluted. The
+retreat was fast: Yahoo Finance noted the stock was about $97 within 30 minutes, 13% below the first
+trade. For most of the afternoon it traded in the mid-$90s, touching $92.72 at 1:18 p.m., and it closed at
+$97.17. Volume of about 840 million shares means roughly 86% of the IPO shares changed hands on
+the first day, consistent with heavy flipping by allocated investors and active trading by retail buyers
+who did not receive allocations. Kiplinger had flagged that some non-founder insiders could sell up to
+10% of their holdings from the first day; how much of the volume came from them will only be clear
+in later filings.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC DAY ONE
+
+2 OF 7
+
+13% in 30
+minutes
+
+Exhibit 2. Anthropic vs Space X: day -one gains (%)
+Anthropic (%)
+
+SpaceX, June (%)
+
++40.0%
+
+hotter open, softer close
+
++34.3%
++30.0%
+
++20.0%
+
++17.1%
+
++19.3%
+
++11.1%
++10.0%
+
++0.0%
+
+Gain at first trade
+
+Gain at first-day close
+
+Sources: Nasdaq via StockTitan and BeInCrypto (Anthropic); Wikipedia and BeInCrypto (SpaceX: first trade $150, +11.1%; close $161,
++19.3%).
+
+Exhibit 3. First -day trading volume (million shares )
+First-day volume (million shares)
+1000M
+
+86% of the IPO shares traded
+
+840M
+800M
+600M
+
+522M
+
+400M
+200M
+0M
+
+Anthropic
+
+SpaceX
+
+Sources: Nasdaq via Wolf Financial (~840M; StockTitan ~832M); CNBC (SpaceX 522M).
+
+3.0 Valuation After Day One
+
+$1.29T to
+$1.76T
+
+$1.76 trillion, seventh in the US
+
+Different share counts produce different headlines. CNN and CNBC report a fully diluted value of
+about $1.76 trillion at $97.17, including restricted stock, options and convertible instruments; on the
+roughly 13.24 billion shares outstanding after the upsized offering, the market value is about $1.29
+trillion, close to the $1.27 trillion Forbes and Yahoo cite. Either way, Anthropic closed as the seventh
+most valuable US company, behind Apple, Microsoft, Nvidia, Alphabet, Amazon and SpaceX.
+Measured against its October run-rate revenue of about $81 billion, the outstanding-share value is
+about 16 times revenue and the fully diluted value about 22 times; at the session high, the fully diluted
+multiple briefly reached about 25 times. The first-day move added roughly $260 billion of fully diluted
+value relative to the IPO price, while the fade from the open removed about the same amount. For
+context, Nvidia ended the day at about $146, around eight times its annualised revenue, with a 67%
+operating margin (Andra Markets 2026-125).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC DAY ONE
+
+3 OF 7
+
+Exhibit 4. Anthropic valuation at different points ($ trillion )
+
+$260B lost from the open
+
+Anthropic valuation ($ trillion)
+$2.50T
+
+$2.00T
+
+$2.00T
+$1.50T
+
+$1.76T
+$1.50T
+$1.29T
+
+$1.00T
+$0.50T
+$0.00T
+
+At $83 (fully diluted)
+
+At the open (approx.)
+
+At the close, fully dilutedAt the close, outstanding shares
+
+Sources: CNN and CNBC (fully diluted at close ~$1.76T); Investing.com (~$2T at the open); Andra Markets arithmetic on ~13.24B
+outstanding shares ($1.29T); CNN ($1.5T at $83).
+
+The listing crystallises large paper gains for strategic shareholders. At the closing price, Amazon’s 1.92
+billion shares are worth about $187 billion and Alphabet’s 1.79 billion about $174 billion on our
+arithmetic, against investments that public reports put at roughly $18.6 billion for Amazon and in the
+low tens of billions for Google. Those gains matter for the two companies’ own results, because they
+hold the stakes at market value, and for their ability to keep funding AI infrastructure. Venture
+investors such as Sound Ventures also see multi-billion-dollar gains, according to CNBC.
+Exhibit 5. Value of Amazon ’s and Alphabet ’s stakes at the close ($ billion )
+Value of stake at the $97.17 close ($ billion)
+$200B
+
+$187B
+
+paper gains on ~$18B and ~$15B+
+$174B
+
+$160B
+$120B
+$80B
+$40B
+$0B
+
+Amazon (1.92B shares)
+
+Alphabet (1.79B shares)
+
+Sources: Forbes (share counts); Andra Markets arithmetic at $97.17; Motley Fool (Amazon invested ~$18.6B).
+
+4.0 The Market Around It
+
+−2% and a
+broken 200-day
+
+A debut that did not lift the tape
+
+Hopes that the listing would revive the AI trade faded within the hour. Reuters reported that all three
+main indexes fell at least 2% by the close: the S&P 500 lost 147.80 points to 7,175.83, its sixth straight
+loss and the longest losing streak since 2024, leaving it about 8% below its October record and, by one
+measure, below its 200-day moving average for the first time in months; the Dow fell 1,101 points,
+slipping below 50,000; the Nasdaq dropped 2.3%; and the VIX rose 18% to about 29. More than 90%
+of S&P 500 stocks fell. Within technology, the moves pointed to rotation: Yahoo Finance reported that
+retail investors sold single stocks to fund Anthropic purchases, with AMD leading the selling, down
+about 7% in the afternoon; Nvidia erased a 4.7% morning gain to close 3.3% lower at about $146, its
+sixth straight decline; the semiconductor index fell 2.4%, Micron and Broadcom 2.1%, CoreWeave
+6.1% and Nebius 9.4%. Palo Alto Networks rose 6.4% on raised 2027 guidance, while Walmart fell 1%
+despite beating estimates and raising its outlook. Breadth was poor: the Nasdaq recorded 529 new 52week lows against 34 highs.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC DAY ONE
+
+4 OF 7
+
+the big
+winners
+
+Exhibit 6. Market moves on 19 November (%)
+
+AI was sold to fund ANT
+
+Palo Alto Networks
+
++6.4%
+
+Walmart
+
+-1.0%
+
+S&P 500
+
+-2.0%
+
+Micron, Broadcom
+
+-2.1%
+
+Dow
+
+-2.2%
+
+Nasdaq
+
+-2.3%
+
+Semiconductor index
+
+-2.4%
+
+Nvidia
+
+-3.3%
+
+CoreWeave
+
+-6.1%
+
+AMD (afternoon)
+
+-7.0%
+
+Nebius
+
+-9.4%
+-10%
+
+-8%
+
+-6%
+
+-4%
+
+-2%
+
+0%
+
+2%
+
+4%
+
+6%
+
+Sources: Reuters (indexes, Nvidia, semiconductor index, Micron, Broadcom, CoreWeave, Nebius, Palo Alto, Walmart); Yahoo Finance
+(AMD, afternoon).
+
+Exhibit 7. The S&P 500’s six -day losing streak (%)
+S&P 500 daily change (%)
+0.00%
+
+-0.36%
+
+-0.50%
+
+-0.23%
+
+-0.40%
+
+-1.00%
+
+-1.03%
+
+-1.50%
+-2.00%
+
+-1.90%
+
+six straight losses
+
+-2.00%
+
+-2.50%
+
+Thu 12
+
+Fri 13
+
+Mon 16
+
+Tue 17
+
+Wed 18
+
+Thu 19
+
+Sources: TV News Check (12 Nov, −27 points); Reuters and AP via La Nación, Heraldcorp and BNN Bloomberg (13-19 Nov).
+
+Exhibit 8. New 52-week highs and lows , 19 November
+19 November
+600
+
+529
+
+500
+400
+300
+200
+100
+
+1
+
+18
+
+34
+
+S&P 500 new highs
+
+S&P 500 new lows
+
+Nasdaq new highs
+
+0
+
+Nasdaq new lows
+
+Source: Reuters.
+
+Several forces explain why a successful debut coincided with a broad sell-off. First, funding: an IPO
+and placement of about $107 billion absorbs cash, and the evidence of retail selling of AMD and other
+AI stocks to buy ANT is the clearest example of rotation. Second, rates: the Fed’s October minutes,
+published the day before, showed almost all officials expecting more hikes and a couple open to 50
+basis points in December (Andra Markets 2026-129). Third, AI fatigue: Nvidia’s strong results and
+raised outlook on Tuesday failed to stop its decline, and SemiAnalysis’s cut to AI capex forecasts and
+Bank of America’s survey showing the biggest cut in tech exposure since 2006 framed a market that is
+reallocating within AI rather than adding to it (2026-126). Fourth, valuation: at around 16 to 22 times
+revenue, Anthropic’s price may itself have reminded investors how much optimism remains embedded
+in AI valuations.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC DAY ONE
+
+5 OF 7
+
+why the
+tape fell
+
+5.0 What It Means
+
+implications
+
+For Anthropic, the AI trade and the IPO market
+
+For Anthropic, the outcome is close to what issuers aim for: a meaningful first-day gain that rewards
+IPO buyers without suggesting the company left far too much money on the table, and a closing value
+well above the last private round. The size of the fade from the open shows how much demand was
+momentum-driven. Options on ANT may start trading as soon as Monday, according to Reuters, and
+Nasdaq-100 inclusion is expected on 21 December, two sources of additional activity. For the AI trade,
+the day confirmed the split we have described all month: capital is available for the perceived leaders,
+Anthropic at a premium and Nvidia on results, but investors are reducing exposure to second-tier
+infrastructure, leveraged neoclouds and software businesses threatened by AI. For the IPO market, two
+record listings in six months, SpaceX and Anthropic, show that public markets can absorb mega-deals;
+OpenAI’s Sam Altman said this week it plans to go public at some point, and the reception for
+Anthropic will shape that timetable. For markets broadly, the fact that the S&P 500 fell 2% on the day
+of a successful AI listing suggests that rates and AI fatigue, not a lack of supply of AI stock, are driving
+the correction.
+
+6.0 What to Watch
+
+The next weeks
+
+Exhibit B. Upcoming markers
+
+When
+
+Event
+
+Why it matters
+
+Fri 20 Nov
+
+second trading session
+
+whether $83-97 holds
+
+From Mon 23 Nov (expected)
+
+options on ANT
+
+hedging and speculation
+
+30 days
+
+underwriters’ option (147M shares)
+
+stabilisation; supply
+
+4 and ~10 Dec
+
+November jobs and CPI
+
+Fed decision on 9 Dec
+
+21 Dec (expected)
+
+Nasdaq-100 fast entry
+
+passive demand
+
+Early 2027
+
+first results as a public company
+
+revenue growth and margins
+
+Up to 180 / 365 days
+
+lock-up expiries
+
+supply
+
+Sources: Reuters; TechTimes; Anthropic final prospectus; Andra Markets.
+
+7.0 Our Reading
+
+A clear success, an unconvinced market
+
+Anthropic’s first day was a clear success on its own terms: the largest IPO in history, priced above the
+range, upsized, and closing 17% higher on volume larger than SpaceX’s debut, with a fully diluted
+value of about $1.76 trillion. But the shape of the day matters as much as the outcome. A 34% opening
+premium that halved by the close, and a market that fell 2% around it, suggest that enthusiasm for the
+leading AI lab coexists with growing caution about AI valuations, financing and rates. The listing funds
+Anthropic with permanent equity at a moment when the rest of the AI build-out increasingly relies on
+debt and supplier finance, which the Fed’s minutes have just flagged as a stability risk. The next tests
+are whether the shares hold above the offer once flipping and insider sales are absorbed, and whether
+Anthropic’s first public results show the revenue growth that justifies a valuation of 16 to 22 times
+revenue. This is analysis, not a recommendation to buy, sell or hold any security.
+
+reading: a record IPO and a 17% day-one gain, in a market that sold
+the rest of the AI trade to pay for it
+Methodology and Source Notes
+Method. This review is based on Anthropic’s final prospectus (as summarised by StockTitan), Nasdaq trading data reported by
+StockTitan, Wolf Financial and MLQ, and reporting by CNBC, CNN, Reuters (via Investing.com, Finwire and others), Yahoo Finance,
+Forbes, Fortune, Investing.com, BeInCrypto, Kiplinger, BNN Bloomberg, AP and Wikipedia, as of the evening of 19 November 2026.
+Valuations vary with the share count used; we show both. Disclosure: Andra Markets prepares its research with the assistance of
+Claude, developed by Anthropic, the subject of this report; readers should weigh this potential conflict of interest. Not a
+recommendation to buy, sell or hold any security. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC DAY ONE
+
+6 OF 7
+
+the verdict
+
+Principal sources. Anthropic final prospectus; Nasdaq (via StockTitan, Wolf Financial, MLQ); CNBC; CNN; Reuters; Yahoo
+Finance; Forbes; Fortune; Investing.com; BeInCrypto; Kiplinger; BNN Bloomberg; AP; TV News Check; Heraldcorp; La Nación;
+Wikipedia; Andra Markets 2026-125, 2026-126, 2026-127, 2026-128 and 2026-129.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC DAY ONE
+
+7 OF 7

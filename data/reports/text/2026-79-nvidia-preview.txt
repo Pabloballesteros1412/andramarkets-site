@@ -1,0 +1,592 @@
+A ndra M arkets · G lobal M arkets R esearch
+US Equities · Semiconductors
+
+Thematic Research
+
+Report No. 2026-79 · Saturday, 31 October 2026
+
+E arnings P review · NVIDIA
+
+NVIDIA Into 17 November: The
+$108 Billion Quarter
+NVIDIA reports its fiscal third quarter after the close on Tuesday 17 November. It has
+guided to $108 billion of revenue, more than twice the level of a year earlier, at a time
+when investors are questioning who pays for AI and chip stocks have just had their worst
+day since June. This preview sets out what the company guided, what consensus expects,
+the lines that matter and how the backdrop has changed since August.
+Global Markets Research · Equity Strategy Desk
+
+~$96B
+
+consensus ≈
+the guide
+
+Prepared by Andra Markets
+
+Coverage summary. In August NVIDIA reported second-quarter revenue of $96.2 billion, up 106%,
+with data centre revenue of $89.0 billion, and guided the third quarter to $108B, plus or minus 2%,
+with gross margin of 74%, assuming no data centre compute revenue from China. Consensus compiled
+by MarketBeat is $108.8 billion of revenue and EPS of $2.47, against $57.0 billion and $1.30 a year
+earlier. Since then the backdrop has darkened: the hyperscalers that buy most of NVIDIA’s systems
+reported negative free cash flow, Intel’s guidance triggered a 7% fall in the semiconductor index and
+NVIDIA’s market value slipped below $5 trillion, ceding first place to Apple. The quarter matters less
+for whether demand is strong, which the cloud results confirm, than for whether NVIDIA can show the
+customer base broadening beyond the largest clouds.
+Q3 revenue guide
+
+C onsensus
+
+G ross margin guide
+
+R eport date
+
+$108B
+
+$108.8B
+
+74%
+
+17 Nov
+
+±2%; no China DC compute
+
+EPS $2.47 (MarketBeat)
+
+±50bp
+
+after the close
+
++90% y/y
+guided
+
+Exhibit 1. NVIDIA quarterly revenue ($ billion )
+NVIDIA revenue, $ billion
+120
+100
+
+$108.0B
+
+x2.3 in six quarters
+
+$96.2B
+$81.6B
+
+80
+60
+
+$68.1B
+$57.0B
+$44.1B
+
+$46.7B
+
+40
+20
+0
+
+Q1 FY26
+
+Q2 FY26
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Q3 FY27 guide
+
+x2.3 in
+18 months
+
+Sources: NVIDIA 8-K releases (fiscal 2026 and 2027); Q3 FY27 is company guidance. Fiscal Q3 FY27 runs from late July to late October
+2026.
+
+1.0 Executive Summary
+
+What to watch on 17 November
+
+~$96B
+
+A beat is the baseline. NVIDIA has beaten its own revenue guidance every quarter of this cycle; in
+August it reported $96.2 billion against a $92.2 billion consensus. With consensus above the guide, an
+in-line print would be read as a slowdown.
+
+Q4 guide =
+the event
+
+The fourth-quarter guide is the real event. The market will compare it with hyperscaler capex plans
+that point to roughly $935 billion of spending in 2027, and with the step-up implied by Alphabet’s
+fourth quarter.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA PREVIEW
+
+1 OF 5
+
+beat priced
+in
+
+~$935B
+
+Vera Rubin is ramping. Production shipments began in August and management expected Rubin to
+be about 20% of data centre revenue in the third quarter. The transition is the main swing factor for
+gross margin.
+
+who buys
+
+Breadth of buyers. Hyperscalers were $48.7 billion of data centre revenue in the second quarter and
+AI clouds, industrial and enterprise customers $40.3 billion. Growth in the second group would answer
+the concentration question raised this week.
+China is excluded. The outlook assumes no data centre compute revenue from China. Any licence for
+sales there would be pure upside to guidance; the US-China truce deadlines on 9 and 10 November
+could affect that.
+
+priced for
+continuity
+
+~$49B
+no China
+
+Our reading. The operating numbers are likely to be strong. The share reaction will depend on the
+fourth-quarter guide, gross margin through the Rubin ramp and evidence of demand outside the largest
+clouds, in a market that has started to price the cost of AI as well as its growth.
+
+2.0 The Trajectory
+
+62% → 106%
+
+Rubin ~20%
+
+Six quarters of acceleration
+
+NVIDIA’s revenue has accelerated for four consecutive quarters, from growth of about 62% to 106%
+in the second quarter of fiscal 2027. Data centre revenue reached $89.0 billion, about 92% of the total
+and up 117% from a year earlier. Fiscal 2026 revenue was $215.9 billion; the first two quarters of fiscal
+2027 already add up to $177.8 billion. Management said in August that multiple frontier labs are now
+scaling in parallel, rather than one lab driving the build-out as a year ago, and that compute has become
+revenue for customers. Gross margin recovered from 60.5% in the first quarter of fiscal 2026, hit by a
+$4.5 billion China charge, to 75% and is guided at 74% for the third quarter.
+
+~62%
+
+Exhibit 2. NVIDIA Data Center revenue ($ billion )
+Data Center revenue, $ billion
+100
+
+$89.0B
+
+92% of sales
+
+80
+
+$75.2B
+$62.3B
+
+60
+
+$51.2B
+$39.1B
+
+$41.1B
+
+Q1 FY26
+
+Q2 FY26
+
+40
+
+92% of sales
+
+20
+0
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Sources: NVIDIA 8-K releases.
+
+Exhibit 3. NVIDIA GAAP gross margin by quarter (%)
+NVIDIA GAAP gross margin (Q3 FY27 = guidance)
+80%
+75%
+
+72.4%
+
+73.4%
+
+75.0%
+
+75.0%
+
+74.0%
+
+74% guide
+
+70%
+65%
+60.5%
+
+60%
+55%
+Q1 FY26
+
+H20 charge, then back to ~75%
+Q3 FY26
+
+Q4 FY26
+
+Q2 FY27
+
+Q3 FY27E
+
+Sources: NVIDIA 8-K releases; Q1 FY27 not shown; Q3 FY27 is guidance (74% ±50bp).
+
+3.0 Guidance and Consensus
+
+~$106B
+
+How high the bar is
+
+The guidance range runs from $105.8 billion to $110.2 billion. MarketBeat’s consensus of $108.8
+billion sits slightly above the midpoint and implies growth of about 91% from a year earlier; EPS
+consensus is $2.47 against $2.22 in the second quarter. Since the first quarter of fiscal 2027, NVIDIA’s
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA PREVIEW
+
+2 OF 5
+
+$105.8-110.2B
+
+non-GAAP figures no longer exclude stock-based compensation, so non-GAAP EPS is not directly
+comparable with older periods. The company has used part of its cash to return $20 billion and $26
+billion to shareholders in the last two quarters and had $99 billion left on its repurchase authorisation.
+Exhibit 4. Q3 FY27: guidance vs consensus
+Company guidance / prior
+
+Consensus (MarketBeat)
+
+consensus ≈ guide:
+a beat is assumed
+
+250
+200
+150
+
+247
+
+222
+
+108.8
+
+108
+
+100
+50
+0
+
+Revenue ($B)
+
+EPS (cents)
+
+Sources: NVIDIA guidance (revenue) and Q2 FY27 non-GAAP EPS ($2.22, shown in cents); MarketBeat consensus (revenue $108.8B,
+EPS $2.47).
+
+Exhibit 5. Capital returned to shareholders ($ billion )
+Returned to shareholders, $ billion
+30
+25
+
+$20.0B
+
+20
+15
+
+$26.0B
+
+$99B left on the
+authorisation
+
+10
+5
+0
+
+Q1 FY27
+
+Q2 FY27
+
+Sources: NVIDIA 8-K releases (Q1 and Q2 FY27).
+
+4.0 Who Buys
+
+~$49B
+
+The concentration question
+
+From the first quarter of fiscal 2027, NVIDIA splits data centre revenue into Hyperscale, covering
+public clouds and the largest consumer internet companies, and ACIE, covering AI clouds, industrial
+and enterprise customers. In the second quarter Hyperscale was $48.7 billion and ACIE $40.3 billion;
+edge computing added $7.2 billion. The hyperscalers’ own numbers this week show why the split
+matters: Amazon, Alphabet, Microsoft and Meta guide to about $730 billion of capex in 2026, and
+FactSet consensus for 2027 is about $935 billion, but two of the four now spend more than their
+operating cash flow. If ACIE grows faster than Hyperscale, the concentration risk falls; if it stalls,
+NVIDIA’s fortunes stay tied to four balance sheets.
+Exhibit 6. NVIDIA revenue by market , Q2 FY27 ($ billion )
+Q2 FY27 revenue, $ billion
+60
+50
+
+$48.7B
+$40.3B
+
+40
+
+new buyers
+growing
+
+new buyers ~45%
+of data centre
+
+30
+20
+
+$7.2B
+
+10
+0
+
+Hyperscale
+
+AI clouds, industrial, enterprise
+
+Edge computing
+
+Source: NVIDIA Q2 FY27 results via Webull, citing CNBC.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA PREVIEW
+
+3 OF 5
+
+hyperscale
+~55%
+
+Exhibit 7. Big four hyperscaler capital expenditure ($ billion )
+Big four hyperscaler capex, $ billion
+$934.5B
+
+1000
+800
+
+NVIDIA’s demand line
+
+$730.0B
+
+600
+400
+
+$410.0B
+$238.0B
+
+200
+0
+
+2024
+
+2025
+
+2026 (guidance)
+
+2027 (consensus)
+
+Sources: Andra Markets 2026-73 (Forbes, ValueAdd VC, FactSet via IO Fund).
+
+5.0 The Backdrop
+
+SOX −7%,
+NVDA −4%
+
+What changed since August
+
+The setup has changed in three ways since the August report. First, the hyperscalers’ cash flows:
+Alphabet and Amazon reported negative free cash flow and are funding capex with debt and equity,
+which raises the question of how long spending can outrun cash. Second, rates: the Fed is likely to hike
+again in December, the ten-year Treasury yield touched 5.31% in early October and PCE inflation rose
+to 3.6%. Third, the rest of the chip market: Intel’s guidance showed AI absorbing supply, capital and
+memory pricing at the expense of PCs, and the semiconductor index fell 7.2% on 30 October. NVIDIA
+fell 4.2%, less than most peers, but its market value slipped below $5 trillion.
+Exhibit 8. Price change on 30 October 2026 (%)
+Intel
+
+-28.6%
+
+AMD
+
+-10.9%
+
+Semis index (SOX)
+
+-7.2%
+
+Broadcom
+
+-5.5%
+
+NVIDIA
+
+-4.2%
+
+NVIDIA held up best of the chips
+
+Apple
+
+-30%
+
+-25%
+
+-20%
+
+-1.2%
+-15%
+
+-10%
+
+-5%
+
+0%
+
+Sources: Seoul Economic Daily; Fool.com; StockTitan. Approximate closing changes.
+
+6.0 Scenarios
+
+How the report could land
+
+Exhibit A. Andra Markets scenarios for the 17 November report
+
+Scenario
+
+Prob. What NVIDIA reports
+
+Likely read
+
+Beat and raise
+
+50%
+
+revenue above $110B; Q4 guide well above
+consensus; margin ≥74%
+
+AI cycle intact; relief for chips
+
+Beat, cautious
+guide
+
+35%
+
+revenue near $109-110B; Q4 guide in line; margin
+dips on Rubin
+
+‘good but priced’; muted
+reaction
+
+Disappointment
+
+15%
+
+revenue near low end; guide below consensus or
+margin below 73%
+
+reinforces AI-payoff doubts
+across tech
+
+Andra Markets scenarios; probabilities are judgemental. Not a recommendation on any security.
+
+Exhibit B. Lines to watch
+
+Line
+
+Last quarter
+
+Why it matters
+
+Revenue vs $108B guide
+
+$96.2B vs $91B guided
+
+size of the beat
+
+Q4 revenue guide
+
+n.a.
+
+2027 demand signal
+
+Gross margin
+
+75.0%
+
+Rubin ramp, pricing power
+
+Hyperscale vs ACIE
+
+$48.7B vs $40.3B
+
+breadth of buyers
+
+China
+
+none in guidance
+
+upside if licences resume
+
+Buybacks
+
+$26B returned
+
+capital allocation at current prices
+
+Sources: NVIDIA Q2 FY27 release and CFO commentary.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+h
+NVIDIA PREVIEW
+
+4 OF 5
+
+~5.3%
+
+reading: the numbers will likely be strong; the Q4 guide, margins through
+Rubin and breadth of buyers decide the reaction
+Methodology and Source Notes
+Method. This preview uses NVIDIA’s 8-K releases and CFO commentary for fiscal 2026 and the first half of fiscal 2027, consensus
+from MarketBeat, and hyperscaler data from Andra Markets 2026-73, as available on 31 October 2026. The report date of 17
+November follows company and calendar confirmations; some trackers show 18 November. Scenario probabilities are judgemental.
+Not a recommendation on any security. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. NVIDIA 8-K releases (Feb, May and Aug 2026) and CFO commentary; MarketBeat; Webull; Yahoo Finance; Wall
+Street Horizon; Seoul Economic Daily; Fool.com; StockTitan; Andra Markets 2026-73 and 2026-75.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA PREVIEW
+
+5 OF 5

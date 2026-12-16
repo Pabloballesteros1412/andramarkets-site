@@ -1,0 +1,726 @@
+Andra Markets · Global Markets Research
+Macro · US Consumer
+
+Thematic Research
+Report No. 2026-192 · Friday, 11 December 2026
+
+Analysis · The US Consumer, Holiday Season 2026
+
+Record Clicks, Thin Cushions:
+The US Consumer Into the
+Holidays
+American shoppers spent a record $15.6 billion online on Cyber Monday and more people
+went to the shops over Thanksgiving weekend than ever before. Underneath, the arithmetic
+is tighter: retail sales rose 0.2% in October, real spending was flat, prices are 3.7% higher
+than a year ago, the saving rate is 4.1% and more household debt is late than at any time
+since 2016. This report reads the holiday weekend, the monthly data, the mood, the credit
+and the retailers, ahead of November’s retail sales on 16 December.
+Global Markets Research · Economics Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The holiday season has started strongly in dollars. Adobe counted $15.6 billion
+
+real retail
+sales −0.1%
+
+of US online spending on Cyber Monday, 9.5% more than a year ago and $500 million above its own
+forecast, and $48.6 billion over the five days of Cyber Week; the National Retail Federation counted
+219.7 million shoppers over the Thanksgiving weekend, a record. Sentiment has lifted from a record
+low: the University of Michigan index rose to 55.7 in early December from 44.8 in May. The money
+behind the spending is less comfortable. Retail sales rose 0.2% in October and fell 0.1% after inflation,
+real consumer spending was flat, wages are rising more slowly than prices and the saving rate has
+fallen to 4.1% from 4.9% a year earlier. Retail shares have lost 8.1% since early November.
+Households are still spending, but they are doing it with discounts, phones and instalment plans.
+Cyber Monday, US online
+
+Retail sales, October
+
+Michigan sentiment, Dec
+
+Personal saving rate
+
+$15.6bn
+
++0.2%
+
+55.7
+
+4.1%
+
++9.5% on 2025; Adobe, a
+record
+
+m/m; +6.8% y/y; control
++0.6%
+
+preliminary; 51.5 Nov, 44.8
+May
+
+October; 4.9% a year
+earlier
+
+a record;
+$14.25bn in
+2025
+
+XRT 86.15,
+−8.1% from high
+
+Exhibit 1. US retail sales, nominal and after inflation, January 2023 to October 2026 (% change on a year earlier;
+monthly change below)
+RETAIL SALES Y/Y (R1) 6.8%
+
+REAL RETAIL SALES Y/Y (R1) 2.4%
+
+nominal: +6.8% in October
+
++6.8% nominal,
++2.4% real
+
+6.8%
+
+5.0%
+2.4%
+
+0.0%
+
+−5.0%
+
+the gap is
+inflation
+
+Retail sales, m/m (%)
+2.5
+0.0
+2023
+
+2024
+
+2025
+
+2026
+
+FRED, monthly, JAN2023-OCT2026
+
+Andra Markets
+
+Sources: US Census Bureau advance and monthly retail trade (RSAFS) and real retail sales (RRSFS, deflated by CPI), via FRED.
+October 2025 real sales were not published because of the federal shutdown; that month is interpolated, which affects the October 2026
+real figure. Lower panel: monthly change in nominal sales.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RECORD CLICKS, THIN CUSHIONS
+
+1 OF 6
+
+1.0 The Weekend in Numbers
+
+BF +11.1%
+vs 9.2% forecast
+
+Records, in dollars
+
+Every tracker of the Thanksgiving weekend reported a record. Adobe, which measures checkouts at
+large US online retailers, counted $7.1 billion on Thanksgiving Day, $13.1 billion on Black Friday,
+11.1% more than a year ago against its forecast of 9.2%, $12.8 billion over the weekend and $15.6
+billion on Cyber Monday, the biggest online shopping day on record. Cyber Week as a whole brought
+in $48.6 billion, up 9.9%. Salesforce, which follows a different set of merchants, put Black Friday
+online sales at $82.7 billion worldwide (+4.9%) and $19.1 billion in the United States (+5.9%). The
+trackers disagree on the size of the gain, not on its direction. Adobe still expects $275.1 billion online
+over November and December, 6.7% more than last year.
+Exhibit 2. US online spending on the big shopping days, 2025 and 2026 (US$ billions)
+2025
+
+Salesforce US:
+$19.1bn, +5.9%
+
+2026
+48.6
+
+50.0
+
+Cyber Week
++9.9%
+
+44.2
+
+40.0
+30.0
+20.0
+11.8
+
+13.1
+
+14.2
+
+15.6
+
+10.0
+0.0
+
+Black Friday
+
+Cyber Monday
+
+Cyber Week (5 days)
+
+Source: Adobe Analytics, holiday shopping releases of 28 November and 1-2 December 2026. 2025 values are Adobe’s published figures
+for last year, consistent with the growth rates it reports.
+
+BNPL $1.1bn
+on Cyber Monday
+
+How people bought matters as much as how much. Discounts were deep, averaging 28% on
+Thanksgiving and 30% on Black Friday in Adobe’s data, and 59% of Cyber Monday sales were made
+on a phone. Buy-now-pay-later spending reached a record $1.1 billion on Cyber Monday, after $800
+million on Black Friday, and traffic arriving from AI assistants doubled. In the shops, the NRF counted
+219.7 million people over the five days from Thanksgiving, up from 202.9 million, 154.3 million of
+them in physical stores; average spending per shopper rose 2.6% to $346.73, less than the rate of
+inflation. Mastercard SpendingPulse put Black Friday retail sales, excluding cars and fuel, up 5.8%,
+with online sales up 13.4% and in-store sales up 3.8%. Volumes are up because prices were cut;
+spending per head barely kept pace with prices.
+Exhibit A. The Thanksgiving weekend scorecard, 2026
+
+Tracker
+
+Measure
+
+2026
+
+Change on 2025
+
+Adobe
+
+Black Friday, US online
+
+$13.1bn
+
++11.1%
+
+Adobe
+
+Cyber Monday, US online
+
+$15.6bn
+
++9.5%
+
+Adobe
+
+Cyber Week, US online
+
+$48.6bn
+
++9.9%
+
+Salesforce
+
+Black Friday, US online
+
+$19.1bn
+
++5.9%
+
+Mastercard SpendingPulse
+
+Black Friday, all channels ex autos, gas
+
+n/a
+
++5.8%
+
+NRF
+
+Shoppers, Thanksgiving to Cyber Monday
+
+219.7m
+
++8.3%
+
+NRF
+
+Average spend per shopper
+
+$346.73
+
++2.6%
+
+Sources: Adobe Analytics; Salesforce; Mastercard SpendingPulse; National Retail Federation and Prosper Insights. The trackers cover
+different merchants and channels and are not comparable with each other; NRF growth rates are Andra Markets arithmetic from the
+published levels.
+
+2.0 The Monthly Data
+September
++0.8%
+
+Nominal strength, real stall
+
+The official figures are steadier than the headlines. Retail sales rose 0.2% in October to $748.2 billion,
+after 0.8% in September, and were 6.8% higher than a year earlier. Car dealers dragged, with sales
+down 1.6%; excluding cars and petrol, the control group that feeds into GDP rose 0.6%, a solid month.
+After inflation, retail sales fell 0.1% in October and were about 2.4% higher than a year earlier, so
+most of 2026’s faster growth in shop tills reflects higher prices rather than more goods. Consumer
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RECORD CLICKS, THIN CUSHIONS
+
+2 OF 6
+
+NRF: $346.73
+per shopper
+
+prices themselves slipped 0.1% in November, the first fall since June, which cut the annual rate to
+3.7%; core prices rose 0.2% on the month and 2.9% on the year. November’s retail sales, due on 16
+December, will show whether the weekend’s records reached the official data.
+
+2.5 Incomes and Saving
+
+real income
++1.6% y/y
+
+control group
++0.6%
+
+Spending ahead of income
+
+Spending has outrun income for most of the year, and the gap has been paid for out of saving. Real
+disposable income rose 0.5% in October, helped by a $201.8 billion jump in nominal personal income,
+but real consumer spending was flat, so the saving rate climbed back to 4.1% from 3.6% in September.
+Over twelve months, though, real spending is up 2.5% and real disposable income only 1.6%, and the
+saving rate is 0.8 points lower than a year ago. Pay is the weak link. Average hourly earnings rose 3.0%
+in the year to November, the slowest since 2021, while payrolls fell by 6,000 (Andra Markets 2026156). With prices up 3.7%, the typical worker’s pay is falling in real terms, and the November personal
+income report, on 23 December, will show whether October’s rebound in saving lasted.
+Exhibit 3. Real disposable income, real spending and consumer prices, January 2023 to October 2026 (% change on a
+year earlier; saving rate below, %)
+CPI Y/Y (R1) 4.0%
+
+REAL PCE Y/Y (R1) 2.5%
+
+AHE +3.0%
+vs CPI +3.7%
+
+REAL DISP. INCOME Y/Y (R1) 1.6%
+
+spending ahead
+of income
+
+6.0%
+4.0%
+4.0%
+2.5%
+2.0%
+1.6%
+
+income growth fell below spending
+
+0.0%
+
+Personal saving rate (%)
+5.0
+
+4.1% in October
+
+0.0
+2023
+
+FRED, monthly, JAN2023-OCT2026
+
+2024
+
+2025
+
+2026
+
+Andra Markets
+
+Sources: Bureau of Economic Analysis (DSPIC96, PCEC96, PSAVERT) and Bureau of Labor Statistics (CPIAUCSL), via FRED. October
+2025 CPI was not published because of the shutdown and is interpolated. Lower panel: personal saving rate.
+
+3.0 The Mood
+44.8 in May:
+lowest since 1952
+
+Up from a record low
+
+Consumers feel better than they did, from a very low base. The University of Michigan’s preliminary
+December index rose to 55.7 from 51.5 in November, beating forecasts near 53 and reaching its highest
+level since February, before the war with Iran pushed energy prices up; in May it touched 44.8, the
+lowest in the survey’s history. The improvement came mostly from expectations, at 58.8, while the
+current conditions index was 50.8. Expected inflation for the year ahead fell to 3.5% from 4.3%, which
+matters for the Fed. Even after the rebound the index is more than 40 points below its 2019 average of
+96, and the final December reading is due on 18 December. The Fed’s Beige Book of late November
+described spending as steady, with households price-sensitive and selective about what they buy.
+
+1-yr inflation
+exp. 3.5% (4.3%)
+
+Exhibit 4. University of Michigan consumer sentiment index, January 2019 to December 2026 (1966 Q1 = 100)
+Sentiment
+
+2019 average: 96
+
+100
+
+December is
+preliminary
+
+80
+
+60
+
+56
+
+44.8, May 2026
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Sources: University of Michigan Surveys of Consumers via FRED (UMCSENT) to October 2026; November final (51.5) and December
+preliminary (55.7) from the University of Michigan’s releases as reported by the press.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RECORD CLICKS, THIN CUSHIONS
+
+3 OF 6
+
+3.5 The Credit
+
+4.96% late:
+highest since
+2016
+
+peak 3.23%,
+Q2 2024
+
+Late payments, record balances
+
+Household debt reached $19.1 trillion in the third quarter, up $334 billion, according to the New York
+Fed, and 4.96% of it was in some stage of delinquency, the highest share since the first quarter of 2016.
+Credit card balances rose $22 billion to a record $1.285 trillion. The card data are less alarming than
+the totals: the share of card balances moving into serious delinquency was 6.87%, below 7.05% a year
+earlier, and early card delinquencies eased slightly from the second quarter, while flows into
+delinquency rose for car loans and mortgages. At commercial banks, the delinquency rate on card loans
+was 2.83%, down from a peak of 3.23% in 2024. The stress is concentrated rather than general: the
+New York Fed’s researchers find the gap in card delinquency between the poorest and richest zip codes
+at 5.93 points, near its 2024 peak.
+
+cards $1.285trn,
++$22bn in Q3
+
+Exhibit 5. Delinquency rate on credit card loans at US commercial banks, 2019 to Q3 2026 (% of loans, seasonally
+adjusted)
+Card delinquency
+
+3.0%
+2.8%
+
+2.83% in Q3
+
+2.5%
+
+2.0%
+
+1.5%
+2019
+
+stimulus years
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Federal Reserve Board, charge-off and delinquency rates on loans at commercial banks (DRCCLACBS), via FRED.
+
+card APR
+21.19%
+
+Credit is expensive and getting more so. The average rate on credit card accounts that pay interest was
+21.19% in August, and the Fed’s second hike of the autumn, to 4.00-4.25% on 9 December, will lift
+variable card rates again in January (Andra Markets 2026-154). That makes the record use of buy-nowpay-later plans easier to understand: instalment plans spread the cost without a quoted interest rate, but
+they also hide how much shoppers are borrowing, since most do not appear in credit bureau data. A
+holiday paid for in instalments shows up in the January and February bills, not in December’s sales
+figures.
+
+4.0 The Retailers
+TGT: $0.50 of
+tariff refunds
+
+Value wins, discretionary lags
+
+The companies tell the same story as the data: shoppers are trading down and buying online. Walmart’s
+US comparable sales rose 2.9% in its third quarter, e-commerce grew 23% and advertising 25%, and it
+raised its full-year profit guidance to $2.84-2.89 a share. Target’s comparable sales rose 5.6%, with
+traffic up 5%, though $0.50 of its $2.65 of earnings per share came from refunds of tariffs struck down
+by the courts (Andra Markets 2026-177). Costco’s US comparable sales, excluding petrol, rose 8.3% in
+the twelve weeks to 22 November and 8.7% in November alone. Dollar General beat forecasts with
+same-store sales up 3.1%, yet its shares fell in early trading. Value and scale are winning; the middle is
+not.
+Exhibit 6. Consumer shares in 2026, change in price to 11 December (%)
+Target
+Best Buy
+Costco
+Dollar Tree
+Consumer Staples (XLP)
+Walmart
+Amazon
+Dollar General
+S&P 500
+Retail (XRT)
+Consumer Discr. (XLY)
+
+4.00-4.25%
+since 10 Dec
+
+COST US comps
++8.3%
+
++68.1%
++45.7%
++21.6%
++20.2%
++14.9%
++11.5%
++9.3%
++4.1%
++3.2%
++1.0%
+
+staples beat
+discretionary
+
+−3.5%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 11 December 2026; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RECORD CLICKS, THIN CUSHIONS
+
+4 OF 6
+
+XLP +14.9%
+XLY −3.5%
+
+Investors have priced the split. The consumer staples sector fund (XLP) has gained 14.9% this year and
+the consumer discretionary fund (XLY) has lost 3.5%, a gap of more than 18 points, while the equalweighted retail fund (XRT) is up just 1.0% after falling 8.1% from its 4 November high; on 10
+December, the day after the Fed’s hike, it fell 2.2%. Target’s 68% gain is a recovery from a very weak
+2025 as much as a verdict on the holidays. The market is paying for defensiveness and value, not for a
+spending boom.
+Exhibit B. The big retailers: latest quarter and share prices to 11 December 2026
+
+Comparable
+Highlight
+sales
+
+Share price,
+2026
+
+Company
+
+Latest quarter
+
+Walmart (WMT)
+
+Q3 to Oct, 19 Nov
+
++2.9% US e-commerce +23%; guidance
+raised
+
++11.5%
+
+Target (TGT)
+
+Q3 to Oct, 18 Nov
+
++5.6% traffic +5%; EPS incl. tariff
+refunds
+
++68.1%
+
+Costco (COST)
+
+FQ1 to 22 Nov, 2
+Dec
+
++8.3% US* net sales $74.4bn, +12.7%
+
++21.6%
+
+Dollar General (DG)
+
+Q3 to Oct, 3 Dec
+
++3.1% EPS $1.49 vs ≈ $1.42
+expected
+
++4.1%
+
+Amazon (AMZN)
+
+Q3 to Sep
+
+SPDR S&P Retail
+(XRT)
+
+n/a see Andra Markets 2026-178
+
++9.3%
+
+8.1% below 4 Nov high
+
++1.0%
+
+Sources: company earnings releases; Yahoo Finance closes of 31 December 2025 and 11 December 2026, prices only, Andra Markets
+arithmetic. *Costco excludes petrol and currency effects.
+
+5.0 What to Watch
+
+Three releases before Christmas
+
+Three releases before Christmas will test the weekend’s numbers. November retail sales on 16
+December should be strong in dollars, but with prices falling slightly in November, a weak figure
+would be hard to explain away. The final Michigan reading on 18 December will show whether the
+improvement in inflation expectations held. The November income and spending report on 23
+December gives the first read on saving through the holiday month. In January the NRF publishes its
+full-season tally against a forecast of 4.2% growth to about $1.01 trillion, and in February the New
+York Fed reports fourth-quarter household debt, which will capture holiday borrowing.
+
+16, 18 and
+23 December
+
+Exhibit C. Calendar for the US consumer, December 2026 to February 2027
+
+Date
+
+Event
+
+Why it matters
+
+Wed 16 Dec
+
+Retail sales, November (8:30 ET)
+
+the weekend in official data
+
+Fri 18 Dec
+
+Michigan sentiment, December final (10:00 ET)
+
+55.7 preliminary; inflation expectations
+
+Wed 23 Dec
+
+Personal income and outlays, November (8:30 ET)
+
+real spending, saving rate
+
+Mid-January (usual)
+
+Retail sales, December; NRF holiday results
+
+4.2% NRF forecast
+
+27 January
+
+FOMC decision
+
+card rates and a third hike
+
+February (usual)
+
+NY Fed household debt, Q4; Walmart Q4 results
+
+holiday borrowing; guidance for 2027
+
+Sources: US Census Bureau, BEA and University of Michigan release schedules; Federal Reserve; NRF. Dates marked usual are Andra
+Markets expectations, not announced dates.
+
+6.0 Our Reading
+
+risk: January
+bills
+
+Spending, on thinner cushions
+
+The American consumer is not breaking, but is spending with less room for error. The holiday records
+are real and largely nominal: discounts drew shoppers, prices are 3.7% higher than a year ago and
+spending per head barely kept up. Real incomes are growing at about 1.6% a year, real pay is falling,
+saving is low and the Fed is raising the cost of revolving credit. That mix supports a decent December
+and a softer first quarter, as instalment bills arrive and the labour market cools. We expect November
+retail sales to be firm, the season to land near the NRF’s forecast, and the gap between value retailers
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RECORD CLICKS, THIN CUSHIONS
+
+5 OF 6
+
+prefer value
+over the middle
+
+and discretionary chains to persist into 2027; a renewed rise in card delinquencies would be the sign
+that the cushion has run out.
+
+reading: a record holiday in dollars, not in volumes. households are
+spending out of thinner saving and dearer credit; value retailers keep
+winning
+Methodology and Source Notes
+Method. This report uses the US Census Bureau’s retail sales data, the Bureau of Economic Analysis’s personal income and outlays,
+the Bureau of Labor Statistics’ consumer price index and the Federal Reserve Board’s delinquency and credit card interest rate series,
+all downloaded from FRED; the New York Fed’s Household Debt and Credit Report for the third quarter of 2026 and its Liberty Street
+Economics analysis as reported in the press; holiday figures published by Adobe Analytics, Salesforce, Mastercard SpendingPulse and
+the National Retail Federation, read from their announcements and press coverage; University of Michigan sentiment for November
+and December as reported by the press; and company earnings releases. Market data are Yahoo Finance daily closes, prices only.
+October 2025 CPI and real retail sales were never published because of the federal shutdown, so year-on-year changes for October
+2026 that depend on them use an interpolated base. Holiday trackers measure different merchants and are not comparable with official
+statistics. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. US Census Bureau; Bureau of Economic Analysis; Bureau of Labor Statistics; Federal Reserve Board; Federal
+Reserve Bank of New York; University of Michigan; Adobe Analytics; Salesforce; Mastercard SpendingPulse; National Retail
+Federation; Walmart; Target; Costco; Dollar General; FRED; Yahoo Finance; Andra Markets 2026-154, 2026-156, 2026-177 and
+2026-178.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RECORD CLICKS, THIN CUSHIONS
+
+6 OF 6

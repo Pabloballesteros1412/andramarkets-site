@@ -1,0 +1,1072 @@
+A ndra M arkets · G lobal M arkets R esearch
+Markets · Daily Review
+
+Thematic Research
+
+Report No. 2026-138 · Monday, 23 November 2026
+
+M arket R eview · T he R ebound
+
+The $1 Trillion Day: Huang’s
+Return Sparks the Biggest
+Rebound Since April 2025
+After seven straight losses and a correction, US stocks staged their strongest rebound in 19
+months on Monday. A mechanical bounce was already under way before Nvidia’s board
+reinstated Jensen Huang, which sent its shares up about a third, added a record $1 trillion
+of market value and lifted chips 15%. This review covers how the day unfolded, what drove
+it, every market and the links between them, from Treasuries and the dollar to gold, copper,
+oil, credit and bitcoin, what strategists say and why the bounce may not mark the bottom.
+Figures are intraday as of early afternoon in New York.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. By early afternoon in New York the S&P 500 was up about 4.8%, the Nasdaq
+Composite about 6.8% and the Dow about 3%, on track for the S&P 500’s best day since April 2025;
+the Philadelphia semiconductor index rose as much as 15.3%. The rebound came in two stages: futures
+were already 2-3% higher before the opening as traders covered positions after last week’s 8.6% fall,
+and then, before the bell, Nvidia’s board unanimously reinstated Huang, saying input from senior
+levels of the US government left it confident his return poses no national security risk. Nvidia rose as
+much as 35%, adding about $1 trillion of market value, more than twice the previous one-day record.
+Treasury yields rose as the flight to safety reversed and the VIX fell from about 36 to below 27. Across
+markets the pattern of last week’s liquidation ran in reverse: gold, copper and bitcoin rose with stocks
+while Treasuries and the yen were sold. Strategists from Capital Economics to Nomura called the move
+‘mechanical’ and warned it does not mark a bottom. The rebound answers the leadership question at
+Nvidia; it does not answer the questions about rates, AI financing or the SEC.
+
+the day in
+four numbers
+
+S&P 500 ( midday )
+
+N asdaq
+
+N vidia
+
+VIX
+
++4.8%
+
++6.8%
+
++33%
+
+~26.8
+
+best day since Apr 2025
+
+Nasdaq-100 ~+7%
+
+~$1T added; record
+
+from 35.9 Friday
+
+a two-stage
+rebound
+
+Exhibit 1. Market moves on 23 November (%)
+Philadelphia semiconductor index
+
++15.0%
+
+Nasdaq Composite
+
++6.8%
+
+S&P 500
+
++4.8%
+
+Dow Jones
+
++3.0%
+
+DAX (close)
+
++2.3%
+
+Taiex (close, pre-news)
+
++2.2%
+
+STOXX 600 (close)
+
++1.9%
+
+Hang Seng (close)
+Kospi (close, pre-news)
+
+chips led,
+Asia missed it
+
+-0.1%
+-3.3%
+-5%
+
+-1%
+
+3%
+
+7%
+
+11%
+
+15%
+
+Sources: Yahoo Finance and Motley Fool (US indices, ~midday ET); NBC/PANews (SOX, up to 15.3%); MLQ/Yahoo (European closes);
+AP and Al Jazeera (Asian closes, before the Nvidia announcement).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE $1 TRILLION DAY
+
+1 OF 9
+
+1.0 How the Day Unfolded
+
+stage 1:
+oversold
+
+From a mechanical bounce to a $1 trillion day
+
+The rebound began before any news. After seven straight losses, the longest streak since February
+2020, and the worst week for the Dow and Nasdaq since March 2020, US index futures were up 2-3%
+in Asian and European hours: at about 7:54 a.m. ET S&P 500 futures were up 2.25% and Nasdaq-100
+futures 2.92%, according to Markets Insider, and chipmakers were 5-7% higher before the opening, led
+by AMD, Broadcom and Micron, with neoclouds CoreWeave, Nebius and IREN up around 10%. Jonas
+Goltermann of Capital Economics called that early move largely ‘mechanical’, a reversal of an
+overdone sell-off, and even a ‘dead cat bounce’. Also before the opening, CrowdStrike agreed to buy
+Zscaler for about $43.9 billion in stock, the largest cybersecurity deal on record, at 1.135 CrowdStrike
+shares per Zscaler share, a 34% premium. Then, around 9 a.m. ET, Nvidia’s board announced that it
+had unanimously reinstated Jensen Huang as president, chief executive and director, effective
+immediately. Nasdaq-100 futures jumped about 7%, briefly triggering a volatility halt, and Nvidia,
+already up 8-9%, rose 26-29% before the opening. In regular trading the S&P 500 rose as much as
+5.6% and the Nasdaq-100 as much as 7.9%, according to NBC, before settling around +4.8% and
++6.6% to +7% by midday.
+
+stage 2:
+Huang back
+
+2.0 Why Nvidia’s Board Reversed Itself Government input, the President and the investors
+Six days earlier, board chair Harvey Jones had said directors did not intend to bring Huang back
+(Andra Markets 2026-126). Monday’s statement explained the reversal in three ways. First, the board
+said it was satisfied with Huang’s candour and ability to lead after a series of meetings, a pointed
+answer to reports that a lack of candour had prompted his exit (Andra Markets 2026-136). Second, it
+said it had received input from senior levels of the US government and, based on it, was confident his
+return poses no national security risk; it did not say who. President Trump filled the gap: he said on
+Truth Social that the government has no reason to believe Huang’s return poses any risk, that Attorney
+General Todd Blanche had confirmed the government possesses no evidence of unlawful conduct by
+Huang, and told CNBC he had spoken to the board and convinced it. Third, Jones said Huang is the
+right person to lead Nvidia in the interest of stockholders, employees, partners and customers; a
+petition backed by Elon Musk and other executives had passed 200,000 signatures. Colette Kress
+returns to the CFO role. Huang said he takes the responsibility with the greatest humility and renewed
+commitment.
+Exhibit 1. Share of last week ’s loss recovered by midday (%)
+Share of last week’s loss recovered by midday (%, Andra est.)
+80%
+60%
+
+half the week undone in a morning
+
+61%
+51%
+
+40%
+
+34%
+
+20%
+0%
+
+S&P 500
+
+Nasdaq Composite
+
+Dow Jones
+
+Source: Andra Markets arithmetic from weekly closes (13 Nov: S&P 7,561.67, Nasdaq 25,136.27, Dow 52,347.55) and Friday closes, with
+midday gains of 4.8%, 6.8% and 3.0%. Approximate.
+
+Exhibit 3. NVIDIA market value ($ trillion )
+
+from No. 4 to No. 2
+
+NVIDIA market value ($ trillion)
+$7.00T
+$6.00T
+$5.00T
+$4.00T
+$3.00T
+$2.00T
+$1.00T
+$0.00T
+
+$5.77T
+$4.07T
+
+$3.03T
+
+October record
+
+Fri 20 Nov close
+
+Mon 23 Nov, 10:39 ET
+
+Sources: Crypto Briefing (~$5.77T October peak); FourWeekMBA ($3.03T Friday; $4.07T at 10:39 a.m. ET).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE $1 TRILLION DAY
+
+2 OF 9
+
+6 days from
+‘no’ to ‘yes’
+
+Exhibit A. From resignation to reinstatement
+
+Date
+
+Event
+
+8 Nov
+
+Huang admits affair; board opens investigation
+
+12 Nov
+
+Huang resigns; Kress interim CEO
+
+15-16 Nov
+
+Bessent urges outside CEO; comeback campaign; Trump backs return
+
+17 Nov
+
+Huang ‘honoured’ to return; board ‘no intention’; Q3 beat; WSJ: SEC probe
+
+19-20 Nov
+
+California subpoena; SEC accounting focus; shares −14%
+
+22 Nov
+
+Bessent: ‘he’s on the outside now’; Trump urges reinstatement
+
+23 Nov
+
+board unanimously reinstates Huang; shares +33%
+
+Sources: Nvidia; Axios; CBS; NPR; The Hill; Andra Markets 2026-115 to 2026-136.
+
+Exhibit 2. Largest one -day market -value gains on record ($ billion )
+Largest one-day market-value gains ($ billion)
+$1,200B
+
+2.3x the old record
+
+$1,046B
+
+$1,000B
+$800B
+$600B
+
+$450B
+
+$445B
+
+$444B
+
+Nvidia, 9 Apr 2025
+
+Nvidia, 27 Aug 2026
+
+$400B
+$200B
+$0B
+
+Nvidia, 23 Nov (to 10:38 ET) Microsoft, 30 Jul 2026
+
+Sources: FourWeekMBA (Nvidia ~$1,046B by 10:38 a.m. ET; other estimates $888B-$1.1T intraday); Ramp Capital via TradingView
+(prior records). Final figure depends on the close.
+
+the open
+questions
+
+The reinstatement does not close the files that drove the sell-off. The board said its independent
+investigation into the foreign-intelligence effort targeting Huang will proceed to conclusion, that
+Nvidia will cooperate with government inquiries and that it is searching for a new chief compliance
+officer. The SEC inquiry reportedly examining Nvidia’s accounting, the Justice Department’s
+Megaspeed case, the California attorney general’s subpoena, the securities class action and
+congressional scrutiny all remain open (Andra Markets 2026-132 and 2026-136). Criticism was
+bipartisan: Republican Senator John Cornyn asked ‘No national security risk?’ on X, and lawmakers
+from both parties questioned the decision, NBC reported. Treasury Secretary Bessent, who had urged
+an outside CEO, said on Sunday that Huang was ‘on the outside now’ and called the focus on the affair
+‘kind of a canard’, separating it from export compliance. For investors, the decision replaces leadership
+uncertainty with governance and political risk: a board that reversed itself in six days after presidential
+intervention will face questions about its independence.
+
+3.0 Inside the Rally
+
+Anthropic
+lags
+
+Chips, neoclouds, memory and a mega-deal
+
+The pattern of gains mirrored last week’s losses: the most leveraged AI exposures bounced hardest.
+Nvidia was up about a third, its best day since at least 2016 and possibly since 2000 depending on the
+close, and briefly passed both Microsoft and Alphabet to become the world’s second most valuable
+company at about $4.07 trillion. The semiconductor index rose about 15%, its biggest gain since
+March 2025, with memory makers Micron and Sandisk up 14-20%. CoreWeave rose about 20-23%
+and Oracle about 12%. AMD rose 8-9%, partly recovering from a 13% fall on Friday after a shortseller report (Andra Markets 2026-133). Taiwan Semiconductor’s US shares rose about 7%, helped by
+October revenue up about 60%. Zscaler rose 13-20% on CrowdStrike’s bid, while CrowdStrike fell 78%. Boeing rose after President Trump said he expects China to buy 250 more aircraft. The notable
+laggard was Anthropic, down about 1.7% to below $88 by late morning after whipsawing around its
+$83 IPO price, a sign that investors are distinguishing between AI infrastructure, which sold off on
+financing fears and rebounded, and the newly listed lab, where supply from the IPO is still being
+absorbed (disclosure: this report was prepared with the assistance of Claude, developed by Anthropic).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE $1 TRILLION DAY
+
+3 OF 9
+
+beta first
+
+Exhibit 4. Selected US stock moves , Monday (%, intraday )
+Nvidia
+
++33.0%
+
+CoreWeave
+
++20.0%
+
+Micron
+
++14.0%
+
+Zscaler (CrowdStrike bid)
+
++13.0%
+
+Oracle
+
++12.0%
+
+AMD
+
++8.5%
+
+Anthropic
+
+-1.7%
+
+CrowdStrike
+
+-7.5%
+-10%
+
+-5%
+
+0%
+
+5%
+
+10%
+
+15%
+
+20%
+
+25%
+
+leverage to AI bounced hardest
+
+30%
+
+35%
+
+Sources: CNBC, Fox Business, Reuters via Kitco, Yahoo Finance, 24/7 Wall St. Ranges reported; midpoints shown, approximate.
+
+4.0 All Markets: The Map
+
+who did
+what
+
+One shock, many channels
+
+The table below sets out each market’s role, its move last week and on Monday, and the main driver.
+Three groups emerge. The first, AI-linked risk assets, includes chips, the Nasdaq, Korean and Japanese
+equities, copper (a data-centre input) and bitcoin, which has traded like a high-beta technology stock
+all autumn (Andra Markets 2026-120). The second, havens, includes Treasuries, the dollar and the yen,
+which were bought as the selling spread. The third is gold, which in theory belongs with the havens but
+in practice traded with the risk assets, and oil, which followed its own supply story. Understanding
+which group an asset joined last week is the best guide to how it will trade if the sell-off resumes.
+Exhibit B. Cross-asset map
+
+Market
+
+Last week
+
+Monday
+
+Main driver
+
+US equities
+
+S&P −8.6%; Nasdaq
+−10%
+
+S&P ~+4.8%; Nasdaq
+~+6.8%
+
+AI/Nvidia confidence; rates
+
+Chips (SOX)
+
+−17% (worst since 2001)
+
+~+15%
+
+Nvidia leadership; capex
+
+Treasuries
+
+10-yr −23bp; 2-yr −25bp
+
+2-yr +11bp; 10-yr +5bp
+
+haven flows; Fed path
+
+Dollar (DXY)
+
+19-month high ~104
+
+~104
+
+rate differentials; cash demand
+
+High-yield
+credit
+
+spread to 344bp
+
+—
+
+AI financing worries
+
+Gold
+
+−9.5%
+
++2.2%
+
+margin-call selling
+
+Copper
+
+−9%; bear market
+
++5% in 30 min
+
+AI demand proxy; fund
+positioning
+
+Bitcoin
+
+low $55,830
+
+~+3% to $63k
+
+high-beta risk; ETF outflows
+
+Oil (Brent)
+
+−3.4%; −20% in Nov
+
+−2%
+
+supply surplus; Hormuz flows
+
+Sources: see exhibits and methodology. Monday figures intraday.
+
+4.1 Stocks and Bonds
+
+The correlation that flipped
+
+For most of 2026 bonds did not hedge stocks. The 60-day correlation between daily S&P 500 returns
+and Treasury prices peaked at +0.72 on 5 June and was still +0.49 on 6 October, the day of the S&P
+500’s record, according to Garth Friesen’s analysis in Forbes. That positive correlation reflects an
+inflation regime: when the dominant fear is hotter inflation and higher rates, stocks and bonds fall
+together, as they did after the hot October CPI (Andra Markets 2026-111). By 20 November the 60-day
+correlation had turned to −0.19 and the 20-day to −0.46: bonds were hedging again, because the
+dominant fear had shifted to growth and the AI cycle. The composition of the bond rally confirms it:
+from 13 to 20 November the ten-year nominal yield fell 23 basis points, of which about 14 came from
+real yields and 9 from inflation breakevens, according to Alhambra Partners, a sign investors were
+pricing weaker growth more than lower inflation.
+Long Treasuries returned about 5.8% between 6 October and the end of last week. Monday reversed
+part of this: as stocks jumped, two-year yields rose about 11 basis points, restoring a negative stockbond link in the other direction. When bonds and stocks move in opposite directions, diversified
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE $1 TRILLION DAY
+
+4 OF 9
+
++0.72 → −0.46
+
+portfolios work; when they move together, they do not, which is why the sign of this correlation
+matters to every multi-asset investor.
+Exhibit 5. Correlation between S&P 500 returns and Treasury prices
+
+bonds became a hedge again
+
+Correlation of S&P 500 returns with Treasury prices
++1.00
+
++0.72
+
++0.75
+
++0.49
+
++0.50
++0.25
++0.00
+-0.25
+
+-0.19
+
+-0.50
+
+-0.46
+
+-0.75
+
+5 Jun 2026 (60-day)
+
+6 Oct 2026 (60-day)
+
+20 Nov (60-day)
+
+20 Nov (20-day)
+
+Source: Garth Friesen (Forbes and Substack), 60-day and 20-day rolling correlations of daily returns.
+
+Exhibit 6. What moved the 10-year yield , 13-20 November (basis points )
+
+growth fear > inflation fear
+
+Change, 13 to 20 Nov (basis points)
+0bp
+-5bp
+-10bp
+
+-9bp
+
+-15bp
+
+-14bp
+
+-20bp
+-25bp
+
+-23bp
+10-year nominal
+
+10-year real (TIPS)
+
+10-year breakeven
+
+Source: Alhambra Partners Monthly Macro Monitor (10-year nominal 5.15%→4.92%; TIPS 2.91%→2.77%; breakeven 2.24%→2.15%).
+
+e Fes dvsgap
+thnd
+bo
+the Fed
+
+The tension is between the bond market and the Fed. Bonds priced a slowdown last week, yet interestrate futures still price a December hike with near certainty, and the Fed’s minutes showed almost all
+officials expecting more increases (Andra Markets 2026-129). Treasury Secretary Bessent warned on
+Sunday that the Fed risks overtightening. FX desks framed the week as a single gap: if bonds are right,
+yields and the dollar fall; if the Fed is right, the dollar resumes its rise. Wednesday’s PCE inflation data
+are the arbiter: a soft core reading would validate the bond market, a hot one would restore the
+inflation regime in which stocks and bonds fall together.
+
+4.2 Gold
+
+The hedge that sold
+
+Gold’s behaviour was the clearest evidence of liquidation. From 4 to 20 November the gold fund GLD
+fell 13.3% against 10.0% for the S&P 500 fund SPY, while the high-yield bond fund lost only 1.5%
+and long Treasuries 0.4%, according to Altus. Gold fell on six of the nine big down days for stocks this
+autumn, is about 33% below its January high of $5,318, and its three-month decline is the fastest since
+2013, Bespoke noted.
+The textbook link failed too: gold usually rises when yields fall, but last week it fell 8.9% as the tenyear yield dropped. Analysts point to three causes: investors selling their most liquid profitable asset to
+meet margin calls elsewhere, a strong dollar, and expectations of further Fed hikes, which raise the
+opportunity cost of an asset that pays no interest. On Monday, as liquidation eased, gold rose about
+2.2% to around $3,660, with silver up 3%: gold has been trading as a liquidity asset correlated with
+equities, not as a hedge against them.
+Exhibit 7. Returns from 4 to 20 November (%)
+Gold fund (GLD)
+
+-13.3%
+
+S&P 500 (SPY)
+
+-10.0%
+
+High-yield bond fund
+
+-1.5%
+
+Long Treasuries (TLT)
+
+-0.4%
+-15%
+
+-12%
+
+-9%
+
+-6%
+
+-3%
+
+0%
+
+Source: Altus (GLD, SPY, high-yield fund, TLT).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE $1 TRILLION DAY
+
+5 OF 9
+
+−13.3% vs
+−10.0%
+
+Exhibit 8. Treasury yield changes , Monday (basis points )
+
+the haven trade unwinds
+
+Treasury yield change, Monday (bp)
++15.0bp
+
++10.9bp
++10.0bp
+
++4.8bp
+
++5.0bp
+
++2.3bp
+
++0.0bp
+
+2-year
+
+10-year
+
+30-year
+
+Source: CNBC (2-year 4.722%, 10-year 4.96%, 30-year 5.325%), intraday.
+
+4.3 The Dollar and the Yen
+
+19-month
+high
+
+Cash is king, with a ceiling
+
+The dollar index rose towards 104, its highest since April 2025, driven by two forces: demand for cash
+during the sell-off and expectations that the Fed will raise rates faster than other central banks.
+EUR/USD touched a 2026 low of about 1.0953 and sterling its weakest in a year, even though euroarea inflation reached 4.0% in October and the ECB is expected to raise its deposit rate to 2.75% on 17
+December.
+The yen behaved as a partial haven, rising 0.7% on Friday as Treasury yields fell, but at around 159 per
+dollar it sits just below the 160 area where Japan has intervened this year, spending ¥27.13 trillion over
+six days including at 160.23 in April and 163.86 in July. On Monday the yen weakened again as risk
+appetite returned. The dollar’s strength tightens financial conditions worldwide and weighs on
+commodities priced in dollars, part of the pressure on gold and copper; the intervention line in yen caps
+how far that strength can go against Japan’s currency.
+
+160 is
+the line
+
+Exhibit C. USD/JPY and Japan’s intervention levels
+
+Reference
+
+USD/JPY
+
+Intervention, April 2026
+
+160.23
+
+Intervention, July 2026
+
+163.86
+
+High, 13 November
+
+160.19
+
+Friday 20 November (yen haven bid)
+
+~158.55
+
+High, Monday 23 November
+
+159.19
+
+Sources: TalkMarkets; DailyForex; MQL5 market outlook. Japan spent ¥27.13 trillion on six days of intervention in 2026.
+
+4.4 Credit
+
+The AI-financing barometer
+
+Credit markets were calmer than equities but moved in the wrong direction. US junk-bond yields rose
+to a 19-month high of 8.51% on 20 November and spreads widened to 344 basis points, an 18-month
+high, according to Saxo; on FRED data the ICE BofA high-yield spread widened 18 basis points in
+three sessions to 3.52% on 19 November. The Fed’s own minutes described a particularly sharp
+widening in spreads on high-yield bonds issued to finance data centres earlier in the autumn (Andra
+Markets 2026-129).
+Credit is the channel that links the AI build-out to the real economy: neoclouds and data-centre
+developers depend on it, and wider spreads raise their cost of capital, which is one reason
+SemiAnalysis cut its AI capex forecasts (Andra Markets 2026-126). Strategists watching for a durable
+bottom cite high-yield spreads narrowing back towards about 335 basis points as one condition.
+
+4.5 Commodities
+
+paper vs
+physical
+
+Copper follows AI, oil follows Hormuz
+
+Copper and oil show how commodities can fall together for different reasons. Copper, a key input for
+data centres and power grids, was treated as an AI trade: COMEX copper settled 20.4% below its
+record on 20 November, entering a bear market, and LME copper fell 5.5% on 18 November to about
+$12,500 a tonne, its biggest one-day drop since April 2025, as Goldman Sachs estimated funds’ net
+bullish positions fell from about 21% of open contracts to 9%. Yet physical demand tells a different
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE $1 TRILLION DAY
+
+6 OF 9
+
+344bp
+
+story: Chinese import premiums hit records and Shanghai’s deliverable stocks fell to levels last seen in
+2023, a sign that paper selling, not end demand, drove the fall. On Monday copper jumped more than
+5% in about 30 minutes when Nvidia reinstated its chief executive.
+Oil, by contrast, followed supply: Brent is down about 20% in November to around $90, its lowest
+since August, as Hormuz flows recover and the IEA forecasts a fourth-quarter surplus of about 1.7
+million barrels a day, even as tanker attacks continue; OPEC+ meets on 29 November. Falling oil is the
+one market moving in the Fed’s favour, lowering energy inflation in the months ahead.
+
+oil: its own
+story, −20%
+
+Exhibit 9. How far each asset has fallen from its peak (%)
+Drawdown from peak (%): copper vs record, Brent vs Oct avg, bitcoin vs 2025 peak, gold vs Jan high
+0%
+-10%
+-20%
+-30%
+
+-17%
+
+-20%
+
+-27%
+
+-33%
+
+-40%
+-50%
+-60%
+
+COMEX copper
+
+d ff
+
+LME copper
+
+d
+
+d
+
+-56%
+Bitcoin
+
+Brent
+
+Gold
+
+t
+
+Sources: Discovery Alert (COMEX −20.4%; LME record $14,875 vs $12,379.50); Streamline/EIA (October Brent average ~$124) and
+Trading Economics (~$90.6, 23 Nov); Investrade (bitcoin $55,830 low) vs ~$126,000 October 2025 peak; Garth Friesen (gold vs $5,318
+January high). Approximate.
+
+4.6 Bitcoin, Volatility and Correlation
+
+bitcoin =
+tech beta
+
+When everything moves together
+
+Bitcoin fell to $55,830 on Friday, its lowest since September 2024, after seven straight weekly losses
+and steady outflows from US spot ETFs, then rose about 3% to roughly $63,000 on Monday, tracking
+the Nasdaq.
+Volatility measures tell the same story of a market moving as one block. The VIX closed Friday near
+36, its highest since April 2025, before falling to about 27 on Monday; a Nasdaq-100 volatility gauge
+reached its highest since April 2020. Most telling is implied correlation, the market’s expectation of
+how closely stocks will move together: the Cboe one-month implied correlation index rose from 8.33
+on 6 October to 36.05 on 20 November, and Altus estimates that about 64% of the rise in S&P 500
+implied variance came from correlation rather than single-stock volatility. High correlation means
+diversification within equities stops working; it is typical of liquidations and usually falls once forced
+selling ends.
+Exhibit 11. Cboe 1-month implied correlation index (COR1M)
+
+x4 in six weeks
+
+Cboe 1-month implied correlation (COR1M)
+50.0
+40.0
+30.0
+20.0
+10.0
+0.0
+
+41.7
+
+36.0
+
+8.3
+
+6 Oct (S&P record)
+
+27 Mar (2026 high)
+
+20 Nov
+
+Source: Garth Friesen (Forbes and Substack).
+
+Exhibit 12. The VIX: Friday vs Monday morning
+CBOE volatility index
+40.0
+
+35.9
+
+fear down 25%
+26.8
+
+30.0
+20.0
+10.0
+0.0
+
+VIX, Fri close
+
+VIX, Mon morning
+
+Sources: Investrade/Bespoke (Friday close ~35.9-37); JournalArta (26.76 after the open).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE $1 TRILLION DAY
+
+7 OF 9
+
+x4
+
+4.7 Regions
+
+Asia closed before the news; Europe caught it
+
+Asia traded before the Nvidia announcement and remained under pressure. Korea’s Kospi fell as much
+as 5.8% before closing down 3.3% at 4,708.54, with Samsung Electronics down 3.1% and SK Hynix
+2.5%, while Taiwan’s Taiex rose 2.2% and TSMC 1.5%; Hong Kong slipped 0.1%, Shanghai rose
+0.2%, India’s Nifty fell about 1.1%, Australia’s ASX 200 posted its eighth straight loss, and Tokyo was
+closed for a holiday after the Nikkei fell 5.1% on Friday. TalkMarkets reported that officials in China,
+Taiwan and South Korea announced steps to support their markets. Europe caught the news: the
+STOXX 600 closed up 1.87% at 637.32, ending five straight declines, with Germany’s DAX up about
+2.3%, France’s CAC 40 1.55% and the FTSE 100 1.35%; chip-equipment makers ASML, ASM
+International and BE Semiconductor led. Asian chip markets, especially Korea and Japan, are therefore
+likely to play catch-up on Tuesday.
+
+5.0 What Comes Next
+
+timing
+matters
+
+Signals that decide the regime
+
+Exhibit E. Signals to watch
+
+Signal
+
+Benign reading
+
+Stress reading
+
+PCE core (Wed)
+
+≤0.3%: bonds keep hedging
+
+hot: inflation regime returns
+
+Stock-bond correlation
+
+stays negative
+
+turns positive again
+
+Implied correlation
+
+falls below 25
+
+rises above 40
+
+HY spread
+
+narrows towards 335bp
+
+widens beyond 350bp
+
+USD/JPY
+
+below 160
+
+above 160: intervention risk
+
+OPEC+ (29 Nov)
+
+no cut
+
+cut lifts oil, yields
+
+Andra Markets selection.
+
+6.0 What Strategists Say
+
+‘guarantees
+us nothing’
+
+A tactical bounce, not yet a bottom
+
+Most strategists treated the rebound with caution. Nomura’s Charlie McElligott said a one-day up
+shock does not absolve the market of its underlying concerns and that this ‘Mechanical Bounce’
+guarantees us nothing, citing stubborn inflation, rising borrowing costs and cooling expectations for AI
+spending. Capital Economics’ Goltermann said a 10% drawdown from a record so quickly is very
+unusual and that another substantial sell-off is quite likely. Goldman Sachs’ Ben Snider listed three
+conditions for a durable bottom, confidence in AI monetisation, a dovish Fed signal and a major
+decline in investor positioning, and said none is yet in place; Goldman’s desk warned trend-following
+funds could still sell up to about $80.6 billion of stocks, while noting that across 22 S&P 500
+corrections since 1980 the index rose an average 4% over the following three months, higher in 17 of
+them. Morgan Stanley’s Mike Wilson called the correction an attractive buying opportunity. Ed
+Yardeni cut his year-end S&P 500 target to 7,500 from 7,900 but sees a bear market as unlikely.
+Deutsche Bank argued that a rotation out of tech had become a broader retreat from risk, citing the
+Democratic midterm victory, Nvidia’s troubles, the wave of AI equity supply from IPOs and a cluster
+of tech outages.
+
+7.0 Our Reading
+
+A real catalyst, unresolved risks
+
+Monday combined an oversold market primed for a bounce with a genuine catalyst. Huang’s return
+removes the most immediate source of uncertainty at the world’s most important AI company, and the
+reaction, a record $1 trillion added in hours, shows how much of last week’s fall was a leadership and
+confidence discount rather than a change in Nvidia’s business, which had just reported $115.8 billion
+of quarterly revenue. On our arithmetic, at around $166 Nvidia trades near 17 times our fiscal 2027
+earnings estimate and still about 30% below its October record. The S&P 500 has recovered about half
+of last week’s loss and, at around 7,240, is back above the 10% correction threshold of about 7,060.
+But the three drivers of the sell-off remain: rates, with a December hike priced and two-year yields
+rising again; AI financing, with SemiAnalysis’s capex cut and the Fed’s warning on opaque AI debt;
+and Nvidia’s legal exposure, now joined by questions about board independence. Across markets, last
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE $1 TRILLION DAY
+
+8 OF 9
+
+the verdict
+
+week was a liquidation, gold, copper and bitcoin sold with stocks while only Treasuries, the dollar and
+the yen were bought, and Monday was its reversal; whether bonds keep hedging stocks now depends
+on whether the market fears growth or inflation more. The tests come quickly: Dell’s results on
+Tuesday, the PCE inflation data on Wednesday and a holiday-thinned end to the week. This is analysis,
+not investment advice.
+Exhibit G. What to watch this week
+
+When
+
+Event
+
+Why
+
+Tue 24 Nov
+
+Dell, HP, Workday results (after close); Asia open
+
+AI server demand; catch-up in Korea and Japan
+
+Wed 25 Nov
+
+PCE inflation, Q3 GDP, Beige Book
+
+Fed: 25 or 50bp in December
+
+Thu 26 Nov
+
+US markets closed
+
+—
+
+Fri 27 Nov
+
+early close
+
+thin liquidity
+
+30 Nov
+
+Strategy leaves MSCI indexes
+
+crypto flows
+
+1 Dec
+
+House interviews on Nvidia
+
+whether Huang still testifies
+
+Andra Markets selection.
+
+reading: an oversold market met a real catalyst. the leadership question
+at Nvidia is answered; rates, AI financing and the probes are not
+Methodology and Source Notes
+Method. This review uses intraday data and reporting from Yahoo Finance, CNN, CNBC, NBC, Axios, CBS, Reuters, AP, Al Jazeera,
+and other outlets listed below, as of early afternoon New York time on 23 November 2026; closing figures will differ. Disclosure:
+Andra Markets prepares its research with the assistance of Claude, developed by Anthropic, whose shares are discussed. Not
+investment advice. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. Yahoo Finance; CNN; CNBC; NBC; Axios; CBS; NPR; The Hill; Fox Business; Reuters; AP; Al Jazeera; Quartz;
+Motley Fool; 24/7 Wall St.; Benzinga; FourWeekMBA; TradingView; Crypto Briefing; PANews; MLQ; Business Recorder;
+TalkMarkets; JournalArta; Investrade; Bespoke; FinancialJuice; Andra Markets 2026-115 to 2026-136.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE $1 TRILLION DAY
+
+9 OF 9

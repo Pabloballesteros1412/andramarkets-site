@@ -1,0 +1,698 @@
+Andra Markets · Global Markets Research
+Emerging Markets · Brazil
+
+Thematic Research
+Report No. 2026-199 · Friday, 11 December 2026
+
+Analysis · Runoff of 25 October, Copom of 9 December, fiscal amendment of 11 December
+
+Lula Again: How Brazil’s
+Markets Are Pricing a Fourth
+Term
+Luiz Inácio Lula da Silva won a fourth term by 4.4 million votes and Brazilian assets had
+their worst day in a generation. Seven weeks later the Ibovespa is a fifth lower, the real
+12% weaker and the central bank has stopped cutting. This report covers the result, the
+Selic, the fiscal arithmetic, the currency and the two companies that move the index,
+Petrobras and Vale.
+Global Markets Research · Emerging Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Markets had bet on the other candidate. When Lula beat Senator Flávio
+
+real −12.2%
+since 23 Oct
+
+Bolsonaro in the runoff of 25 October, with 51.79% of valid votes, the Ibovespa fell 13.88% the next
+day and the central bank’s reference dollar rate rose 9.2%, to 5.50 reais. Neither has recovered. On 11
+December the index stood 19.5% below its pre-election close, Petrobras 32.2% lower and the real
+12.2% weaker. The Banco Central do Brasil, which had cut the Selic five times to 13.75%, held in
+November and again on 9 December, with inflation at 4.82% and above the top of its target band. The
+question is fiscal: gross debt has reached 83.7% of GDP and the deficit including interest 9.4%.
+Congress passed a spending amendment on Friday. Brazil is pricing a government that must prove its
+restraint, and a central bank that will not cut until it does.
+Ibovespa since 23 October
+
+Dollar-real (PTAX)
+
+Selic target
+
+Gross public debt
+
+−19.5%
+
+5.7407
+
+13.75%
+
+83.7%
+
+165,174 on 11 Dec; +2.5%
+in 2026
+
+11 Dec; 5.0377 before the
+vote, 5.97 peak
+
+held on 4 Nov and 9 Dec;
+15% until March
+
+of GDP, October; 78.6% at
+end-2025
+
+Exhibit 1. Brazil in 2026: the Ibovespa and the dollar against the real (31 December 2025 = 100), with the change in
+the Selic target
+IBOVESPA (R1) 102.5
+
+US DOLLAR IN REAIS (R1) 104.3
+130.0
+
+a rally into the vote
+
+120.0
+110.0
+
+25 Oct: Lula wins
+
+104.3
+102.5
+
+100.0
+90.0
+0.00
+
+Selic target, change since 31 December 2025 (pts)
+
+five cuts,
+then a pause
+
+−0.50
+−1.00
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE/BCB, 31DEC2025-11DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (^BVSP); Banco Central do Brasil, PTAX selling rate (SGS 1) and Selic target (SGS 432), 31
+December 2025 to 11 December 2026. A higher dollar line means a weaker real. Lower panel: change in the Selic target since 31
+December 2025, percentage points.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRAZIL AFTER THE VOTE
+
+1 OF 6
+
+26 Oct: IBOV
+−13.88%
+
+debt 83.7%
+of GDP
+
+IBOV peak
+209,067, 9 Oct
+
+1.0 The Result and the Shock
+Lula 51.79%
+Flávio 48.21%
+
+A comeback the market did not price
+
+Lula won the runoff with 64,256,232 votes against 59,826,041 for Flávio Bolsonaro, a margin of 4.4
+million, according to the electoral court’s final count. It was a comeback: Bolsonaro had led the first
+round by more than two million votes, and investors had spent October buying Brazilian assets on the
+expectation that he would win. The Ibovespa reached its 2026 high of 209,067 on 9 October, and the
+dollar traded near 5.02 reais. Bolsonaro at first refused to accept the result, then dropped his call to
+annul it in favour of narrower lawsuits against Lula’s ticket. The new term starts on 5 January, the first
+under the inauguration date set by a 2021 constitutional amendment. The market’s problem is not the
+legitimacy of the result but what a fourth Lula government will spend.
+
+Inauguration
+5 Jan 2027
+
+Exhibit A. The runoff of 25 October 2026
+
+Candidate
+
+Votes
+
+Share of valid votes
+
+Luiz Inácio Lula da Silva (PT)
+
+64,256,232
+
+51.79%
+
+Flávio Bolsonaro (PL)
+
+59,826,041
+
+48.21%
+
+Margin
+
+4,430,191
+
+3.58 pts
+
+Source: Tribunal Superior Eleitoral final count of 25 October 2026, as reported by The Rio Times and Poliwave; margin is Andra Markets
+arithmetic.
+
+PTAX 5.04
+→ 5.50
+
+The unwinding on Monday 26 October was violent. The Ibovespa closed 13.88% lower at 176,608
+after trading was halted for half an hour, and the central bank’s PTAX dollar rate rose from 5.0377 to
+5.5007 reais, the real’s worst day since the 1999 devaluation according to market reports. Banks and
+domestic stocks fell hardest: Itaú Unibanco lost 13.7%. Petrobras fell 8.2% on the day and kept falling,
+while Vale, which sells iron ore in dollars, rose 4.0% as the currency fell. The selling did not stop
+there. The dollar peaked at 5.97 reais on 23 November, and the index is now 19.5% below its preelection close, though still 2.5% up on the year.
+
+Itaú −13.7%
+Petrobras −8.2%
+
+Exhibit 2. Brazilian assets since the election: change from 23 October to 11 December 2026 (%)
+Petrobras (PN)
+
+the state’s oil
+company fell most
+
+−32.2%
+−29.0%
+
+iShares MSCI Brazil (US$)
+Itaú Unibanco
+
+−19.7%
+
+Ibovespa
+
+−19.5%
+−12.2%
+
+Real against the dollar
+
+−7.3%
+
+S&P 500
+
+−6.3%
+
+Vale
+−35.0%
+
+−30.0%
+
+−25.0%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
+Sources: Yahoo Finance daily closes; Banco Central do Brasil PTAX for the real (change in the real’s value in dollars). Andra Markets
+arithmetic.
+
+2.0 The Selic: Cuts Interrupted
+15% → 13.75%
+Mar-Sep
+
+Focus: 5.2%
+2026, 4.8% 2027
+
+Five cuts, then two holds
+
+The central bank had kept the Selic at 15% from June 2025 until March, then cut it five times, to
+13.75% in September. On 4 November it stopped, splitting the market: 39 of 75 economists in a
+Broadcast survey had expected a cut. The minutes blamed the war in the Middle East, dearer oil,
+tighter policy abroad and inflation above the top of its tolerance band, and noted that expectations for
+2026 and 2027 had risen to 5.2% and 4.8%. On 9 December the committee held again, unanimously,
+citing the dollar, oil and public spending. Twelve-month inflation was 4.82% in November against a
+3% target with a 4.5% ceiling. A real policy rate near 9 points is punishing for borrowers, yet the
+central bank says it cannot cut while the currency falls.
+The committee’s own forecast leaves little room. In November it put inflation at 3.5% in the second
+quarter of 2028, its relevant horizon, using the market’s path for the Selic, and it was reported to have
+raised that to 3.6% in December. Activity is slowing more sharply, in the minutes’ words, especially in
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRAZIL AFTER THE VOTE
+
+2 OF 6
+
+IPCA 4.82%
+ceiling 4.5%
+
+cyclical sectors, and the labour market is cooling at the margin. In another country that would be the
+case for a cut. In Brazil it is not enough while the currency, not demand, is driving prices.
+Exhibit 3. The Selic target and consumer price inflation (IPCA, 12 months), January 2023 to November 2026 (%)
+
+real rate
+≈ 8.9 pts
+
+Selic target
+
+IPCA, 12 months
+
+14.00
+
+13.75
+
+12.00
+
+the gap that savers earn
+
+10.00
+8.00
+6.00
+
+4.82
+
+ceiling 4.5%
+
+4.00
+
+target 3%
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Banco Central do Brasil, SGS series 432 (Selic target, month-end) and 13522 (IPCA, 12-month change). The target is 3% with a
+tolerance band of 1.5 points.
+
+2.5 The Real: From Darling to Discount
+PTAX 6.19
+→ 4.90 → 5.74
+
+Carry of 9.5 points
+
+Until the spring the real was a favourite of carry traders. The dollar fell from 6.19 reais at the end of
+2024 to 4.8973 on 11 May, a 26% gain for the real, and the central bank held its first reverse swap
+auction since 2016 to slow the climb. The election reversed the trade. The dollar is back at 5.74, and on
+25 November the central bank rolled over 75,000 currency swap contracts, worth $3.75 billion, to keep
+dollar hedges available. The carry is still large: the Selic pays 13.75% against an upper Federal
+Reserve rate of 4.25% after Wednesday’s hike, a gap of 9.5 points. That cushion is why the real has not
+fallen further, and also why it would fall fast if investors began to doubt that the central bank can hold
+the rate there.
+Exhibit 4. The dollar in reais, daily, January 2025 to 11 December 2026 (PTAX selling rate)
+
+peak 5.9708
+23 Nov
+
+US$ in reais (PTAX)
+6.20
+
+the vote
+
+6.00
+
+low 4.8973
+11 May
+
+Selic 13.75%
+Fed 4.25%
+
+5.80
+
+5.74
+
+5.60
+5.40
+5.20
+5.00
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Banco Central do Brasil, SGS series 1. A higher line means a weaker real.
+
+3.0 The Fiscal Arithmetic
+debt 71.4%
+→ 83.7%
+
+Interest is the deficit
+
+The numbers explain the fear. Gross general government debt has risen from 71.4% of GDP in January
+2023, when Lula’s third term began, to 83.7% in October, according to the central bank. The primary
+deficit, before interest, is small, at 0.40% of GDP over the past twelve months. The problem is the
+interest: at a Selic of 13.75%, the public sector paid about 9.0% of GDP to its creditors, which takes
+the nominal deficit to 9.43%, higher than at the end of 2023, 2024 or 2025. High rates and high debt
+feed each other. Every point off the Selic is worth more to the budget than any spending cut on the
+table, which is why the market wants proof of restraint before the central bank can give the
+government that relief.
+The pace has quickened. Gross debt rose by 2.4 points of GDP in 2024 and by 2.4 points in 2025; in
+the first ten months of 2026 it rose by 5.1 points, more than in the two previous years together, as the
+Selic stayed at 15% until March. The fiscal framework adopted in 2023 limited spending growth but
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRAZIL AFTER THE VOTE
+
+3 OF 6
+
+interest bill
+9.0% of GDP
++5.1 pts in
+ten months
+
+not the interest bill, and the interest bill is now more than twenty times the primary deficit. That is the
+arithmetic the new amendment has to change.
+Exhibit 5. Gross general government debt and the nominal deficit, monthly, January 2023 to October 2026 (% of
+GDP)
+Gross debt (left)
+
+debt at a high
+of the term;
+deficit peaked
+in June, 9.99%
+
+Nominal deficit (right)
+
+84.0
+
+83.7
+10.0
+9.4
+9.0
+
+82.0
+80.0
+
+8.0
+
+78.0
+
+7.0
+
+76.0
+
+6.0
+
+74.0
+72.0
+
+5.0
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Banco Central do Brasil, SGS series 13762 (gross general government debt) and 5727 (public sector nominal borrowing
+requirement, 12 months, right axis).
+
+Exhibit 6. The deficit split: primary deficit and net interest, twelve months to December and to October 2026 (% of
+GDP)
+
+primary 0.4%,
+interest 9.0%
+
+Primary deficit
+
+Net interest
+
+10.00
+
+9.03
+8.07
+
+8.00
+
+7.91
+
+6.56
+
+6.00
+4.00
+2.28
+
+2.00
+0.40
+
+0.00
+
+Dec 2023
+
+Dec 2024
+
+0.43
+
+0.40
+
+Dec 2025
+
+Oct 2026
+
+Source: Banco Central do Brasil, SGS 5793 (primary) and 5727 (nominal); interest is the difference. Andra Markets arithmetic.
+
+3.5 The Response: A Spending Amendment
+356 to 116
+on 10 Dec
+
+Passed on Friday
+
+The government’s answer is a constitutional amendment to slow spending, approved by the Senate and
+then by the Chamber of Deputies in two rounds on 10 and 11 December, the first by 356 votes to 116.
+It lowers the maximum real growth of spending from 2.5% to 1.8% a year for all branches of
+government, adds triggers for years in which debt rises relative to GDP, cuts administrative running
+costs by 30% from 2026 levels, sparing health and education, and trims parliamentary amendments and
+the electoral fund. The government estimated savings of R$78 billion before the Senate’s changes,
+which will reduce it; a separate revenue bill adds about R$22 billion. The real had strengthened to 5.57
+at the start of December as Lula backed the plan, then weakened again as the details were negotiated
+away.
+Exhibit B. The fiscal package of December 2026
+
+Measure
+
+What it does
+
+Status, 11 Dec
+
+Spending cap
+(amendment)
+
+real growth limit 2.5% → 1.8% a year, all branches; tighter
+when debt rises
+
+approved by both houses
+
+Running costs,
+amendments
+
+−30% administrative spending against 2026; smaller
+amendments and electoral fund
+
+approved; health,
+education spared
+
+Revenue bill
+
+about R$22bn: digital levy, bank CSLL, minimum rural tax
+
+Senate amended; back to
+Chamber
+
+Sources: Agência Câmara and Agência Brasil (votes of 10 and 11 December 2026); revenue measures and estimates as reported by
+Reuters and Particle. The government’s estimates precede congressional changes.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRAZIL AFTER THE VOTE
+
+4 OF 6
+
+cap 2.5%
+→ 1.8% real
+
+4.0 Petrobras and Vale
+PETR4 +29.1%
+in 2026
+
+The state and the dollar
+
+The two largest companies in the index have moved in opposite directions, for opposite reasons.
+Petrobras doubled from January to its October high on the oil price and the hope of a change of
+government; it has lost 32.2% since the election and is still 29.1% up on the year. Investors fear what
+they saw in earlier Lula governments: fuel sold below import parity to hold down inflation, more
+investment and smaller dividends. JPMorgan cut the stock to neutral on 30 November. Vale is the
+mirror image. It has nothing to do with Brasília and everything to do with China’s steel mills, and it is
+down 19.4% this year, but it fell only 6.3% since the vote because a weaker real raises its localcurrency earnings. Itaú, the largest bank, sits in between: it lost 19.7% since the vote, as a fiscal scare
+raises funding costs and bad loans.
+
+VALE3 −19.4%
+in 2026
+
+Exhibit 7. Petrobras, Vale and Itaú in 2026 (31 December 2025 = 100)
+PETROBRAS PN (R1) 129
+
+VALE (R1) 81
+
+Petrobras
+high 16 Oct
+
+ITAU UNIBANCO PN (R1) 99
+
+oil and hope
+
+180
+160
+140
+129
+
+120
+
+Vale
+low 24 Nov
+
+100
+99
+81
+80
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-11DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes on B3 (PETR4, VALE3, ITUB4), 31 December 2025 to 11 December 2026.
+
+4.5 What to Watch
+
+Minutes, an inauguration, a Copom
+
+Exhibit C. The calendar for Brazilian assets
+
+Date
+
+Event
+
+Why it matters
+
+15 Dec
+
+Minutes of the 9 December Copom
+
+how long the pause lasts
+
+December
+
+Chamber vote on the revenue bill
+
+the other R$22bn
+
+5 Jan 2027
+
+Lula’s fourth inauguration; new cabinet
+
+the finance team
+
+January
+
+IPCA for December; 2026 inflation
+
+above the 4.5% ceiling?
+
+26-27 Jan 2027
+
+First Copom of 2027
+
+a cut needs a stable real
+
+27 Jan 2027
+
+FOMC decision
+
+US rates and the carry trade
+
+Sources: Banco Central do Brasil (minutes are published on the Tuesday after each meeting; 2027 calendar, Comunicado 45.452, as
+reported); Constitutional Amendment 111 of 2021; Federal Reserve; Agência Câmara.
+
+5.0 Our Reading
+prefer Vale
+and the real
+
+Carry, once the cap is tested
+
+The election did not change Brazil’s fundamentals; it removed the hope that they would be changed for
+it. What remains is a 13.75% policy rate, inflation near 5%, a primary budget close to balance and an
+interest bill of 9% of GDP. That is a carry trade, not a crisis, provided the new spending cap holds in
+the first budget of the new term. We prefer Vale, whose earnings rise as the real falls, and would add to
+the real itself above 5.80 per dollar, where a Selic near 14% pays for the risk. We would avoid
+Petrobras until the government sets out its fuel-price and dividend policy, and the banks until the
+central bank can cut. The risk to this view is a cabinet in January that treats the amendment as a ceiling
+to spend up to rather than a limit.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRAZIL AFTER THE VOTE
+
+5 OF 6
+
+watch: 26-27 Jan
+Copom
+
+reading: a carry trade, not a crisis, if the spending cap holds. prefer
+vale and the real above 5.80; avoid petrobras and the banks until fuel
+policy is clear and the selic can fall
+Methodology and Source Notes
+Method. This report is based on Banco Central do Brasil data from its SGS time-series system (PTAX selling rate, Selic target, IPCA
+twelve-month change, gross general government debt and the public sector borrowing requirement), the minutes of the Copom
+meeting of 3 and 4 November 2026, Agência Brasil on the 9 December decision and Agência Câmara on the votes of 10 and 11
+December. The election count is the Tribunal Superior Eleitoral’s as reported by The Rio Times and Poliwave. The trading halt, the
+comparison with 1999, the Broadcast survey, the 3.6% projection, JPMorgan’s downgrade and the revenue measures are as reported
+by Reuters, Al Jazeera and other press and are not independently checked. Share prices are Yahoo Finance daily closes; the real is
+measured with the PTAX rate. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice. Data as of 11 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Banco Central do Brasil (SGS; Copom minutes); Tribunal Superior Eleitoral; Agência Brasil; Agência Câmara;
+Reuters; Al Jazeera; The Rio Times; Yahoo Finance; Andra Markets 2026-154, 2026-158 and 2026-173.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRAZIL AFTER THE VOTE
+
+6 OF 6

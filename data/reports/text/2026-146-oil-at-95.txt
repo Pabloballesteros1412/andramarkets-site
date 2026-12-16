@@ -1,0 +1,1023 @@
+A ndra M arkets · G lobal M arkets R esearch
+Commodities · Global
+
+Thematic Research
+
+Report No. 2026-146 · Thursday, 26 November 2026
+
+T hematic R esearch · O il and C ross -A sset
+
+Oil at $95: A Glut on Paper, a
+War at Sea, and What It Means
+for Every Market
+Brent fell 24% in November to a three-month low of $89, its steepest monthly slide since
+March 2020, because the agencies now count a surplus; then a Houthi strike claim on
+Saudi Arabia’s largest refinery and Iranian mine claims in Hormuz lifted it 5.9% in two
+days. Three days before OPEC+ sets its 2027 framework, the market is pricing next year’s
+barrels while the physical system is still at war. This report sets out where oil stands, why
+the price fell while Hormuz flows also fell, and every channel through which it now moves
+inflation, central banks, bonds, equities, currencies, households and Spain.
+Global Markets Research · Commodities Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. ICE Brent settled at $94.61 on Wednesday 25 November, up 3.5% on the day,
+
+worst month
+since Mar 2020
+
+one week:
++5%
+
+after Yemen’s Houthis claimed a strike on Ras Tanura, Saudi Arabia’s largest refinery and a major
+export terminal, and on Red Sea ports at Jeddah and Jizan; Riyadh said it shot down four drones and
+reported no injuries, and no damage to export volumes has been disclosed. West Texas Intermediate
+settled at $83.68. Brent was near $94.7-95.3 in Asian trade on Thursday, with no US settlement for
+Thanksgiving. The bounce interrupts a collapse: Brent closed October at $117.64 and settled at $89.37
+on 23 November, a fall of 24%, as the International Energy Agency reported that supply exceeded
+demand in October for the first time since the war with Iran began in late February. The price is now
+set by expected surplus, while the risk is set by an unresolved war. OPEC+ meets on Sunday 29
+November with no authorised output framework beyond 31 December. Oil is falling into a surplus that
+still has to survive the Strait of Hormuz.
+B rent , 25 N ov settle
+
+N ovember to the low
+
+IEA Q4 balance
+
+US gasoline (AAA)
+
+$94.61
+
+−24%
+
++1.7 mb/d
+
+$3.58
+
++3.5% on the day
+
+$117.64 → $89.37
+
+first surplus since Feb
+
+−70¢ in a month
+
+$117.64 →
+→
+$89.37
+1
+4.6
+$9
+
+Exhibit 1. Brent spot price : monthly averages in 2026 ($ per barrel )
+Brent spot, monthly average ($/bbl, EIA)
+$140
+$120
+$100
+$80
+
+$117
+
+pre-war: ~$71
+$67
+
+$71
+
+Jan
+
+Feb
+
+$103
+
+April: $117, war peak
+
+October: $124
+$114
+
+$107
+$85
+
+$84
+
+$124
+
+$91
+
+two spikes,
+one war
+
+$60
+$40
+$20
+$0
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Source: US EIA Europe Brent Spot Price FOB, monthly averages January-September as compiled by CrudeOilPrice.org; October from
+the EIA November Short-Term Energy Outlook ($124, rounded). Dated Brent traded above front-month futures for much of the year; the
+spot peak was $138.21 on 7 April. November not yet published by the EIA.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL AT $95: EVERY MARKET IMPLICATION
+
+1 OF 8
+
+1.0 Where Oil Stands
+
+physical premium:
+gone
+
+Three prices, one barrel
+
+This year’s headlines have quoted three different prices, and the gap between them is part of the story.
+The front-month ICE Brent future, the headline number, briefly passed $126 on 30 April. The physical
+North Sea benchmark that refiners actually pay, Dated Brent, peaked at $138.21 on 7 April according
+to EIA spot data, the highest since July 2008, because cargoes available now were worth far more than
+barrels promised for later; that premium exceeded $25 a barrel in early April. Brent spot averaged
+$117.29 in April, fell to about $84 in July after a June memorandum reopened shipping, then rose to
+$114 in September after drones damaged Saudi Arabia’s East-West pipeline, and to $124 in October,
+the highest since July 2022. The decline in November has above all been the disappearance of that
+scarcity premium. The gap between Brent and WTI averaged $21.86 in October, the widest since
+November 2012, and $3.27 between 2 and 17 November (Bayes Group from EIA data). The market
+stopped paying extra for oil delivered now, which is what a market expecting more oil tomorrow does.
+
+Brent-W TI:
+$21.86
+→
+$3.27
+
+Exhibit 2. Brent futures in November : the slide and the bounce ($ per barrel )
+ICE Brent front-month settlement ($/bbl)
+$120
+
+$117.64
+
+$100
+
+−24% to the low, then +5.9% in two days
+
+$95.84
+
+$92.44
+
+$92.57
+
+$89.37
+
+$94.61
+
+13 Nov
+
+16 Nov
+
+20 Nov
+
+23 Nov
+
+25 Nov
+
+$80
+$60
+$40
+$20
+$0
+
+30 Oct
+
+Sources: settlements reported by House of Saud, Admiral Markets, Reuters via FinanceFeeds and The Private Banker. 30 October is the
+last October settlement.
+
+1.5 Why It Fell: The Surplus Arrives
+
+2027:
++3.8 mb/d
+
+The IEA, OPEC+ barrels and the reserve releases
+
+The reason is a change in the arithmetic of supply and demand. In its November Oil Market Report the
+IEA said world supply rose 2.3 million barrels a day in October to 105.4 mb/d, as Gulf exports
+recovered much faster than demand, and that observed inventories rose by 52 million barrels, or 1.7
+mb/d. Gulf crude flows reached 15 mb/d, 82% of pre-war levels, and the agency raised its fourthquarter supply estimate by 3.3 mb/d. It now expects a 1.7 mb/d surplus in the fourth quarter and a
+larger one in 2027: after falling 4.8 mb/d this year to 101.6 mb/d, supply rebounds by 6.6 mb/d to
+108.1 mb/d, against demand that falls 2.7 mb/d this year to 102.3 mb/d and grows 2 mb/d in 2027. On
+our arithmetic from those figures, 2026 ends in a deficit of about 0.7 mb/d and 2027 shows a surplus of
+about 3.8 mb/d. Demand is the less noticed half: the IEA and EIA both estimate that world
+consumption shrank by 2.0-2.7 mb/d this year under high prices,. Emergency barrels added to the
+cushion, with 40 million barrels from the US Strategic Petroleum Reserve scheduled for NovemberDecember delivery. When forecasters flip from deficit to surplus, the futures curve reprices
+immediately; physical tightness follows later.
+Exhibit 3. IEA world oil balance : supply minus demand (million barrels a day )
+
+2027: a 3.8 mb/d glut
+
+Supply minus demand (mb/d)
++5
++4
++3
++2
++1
++0
+
++3.8
++1.4
+
+2026: the only deficit
+
+-1
+
+-0.7
+
+-2
+
+2025
+
+2026
+
+2027
+
+Source: IEA Oil Market Report, November 2026 (13 Nov): supply 106.4, 101.6 and 108.1 mb/d; demand 105.0, 102.3 and 104.3 mb/d in
+2025, 2026 and 2027 (2025 derived from the reported 2026 changes). Balances are Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL AT $95: EVERY MARKET IMPLICATION
+
+2 OF 8
+
++52mb of
+stocks in Oct
+
+2.0 The War Has Not Ended
+
+claims, not
+confirmed
+
+Ras Tanura, the Red Sea and mines in Hormuz
+
+The risks behind this week’s bounce are not new, but they are more numerous. On Wednesday the
+Houthis claimed a strike on Ras Tanura, a 550,000 b/d refinery inside Aramco’s main export complex,
+and on the financial district in Riyadh, in retaliation for a coalition attack on Yemen’s Hodeidah port;
+Saudi Arabia said its air defences destroyed four drones. In Hormuz, Iran’s Revolutionary Guards
+Navy said two tankers hit mines and caught fire on Wednesday and three more earlier in the week,
+after transiting without coordinating with Iranian forces; the Joint Maritime Information Center said
+earlier mine claims had not been confirmed, and US Central Command has called previous ones false.
+Tehran links normal shipping to lifting the US naval blockade of Iranian ports. The flows are
+measurable: Kpler data show oil clearing Hormuz, including ship-to-ship transfers in the Gulf of
+Oman, at 8.64 mb/d in the week to 15 November and 9.5 mb/d in the ten days to 19 November, against
+12.2 mb/d in October, with tanker crossings at about 9 a day against 50 before the war. War-risk cover
+costs 7-9% of hull value per transit against about 0.25% before the war; at 8% that is roughly $8
+million per voyage, or about $4 a barrel (Marketcalls from Lloyd’s List and Marsh data).
+
+$4 a barrel
+in insurance
+
+Exhibit 4. Oil flows through the Strait of Hormuz , including Gulf of Oman transfers (million barrels a
+day )
+Oil through Hormuz incl. Gulf of Oman transfers (mb/d, Kpler)
+14
+12
+10
+8
+6
+4
+2
+0
+
+12.20
+
+flows −22-29%; prices fell too
+
+8.64
+
+October average
+
+7 days to 15 Nov
+
+9.50
+
+10 days to 19 Nov
+
+Source: Kpler via Reuters (Ron Bousso) and Marketcalls. Measurement windows differ; the IEA’s October crude-flow figure of 15 mb/d
+uses a different definition.
+
+2.5 The Paradox: Less Oil Through Hormuz,
+Lower Prices
+
+What the market is actually
+pricing
+
+The striking fact of November is that Hormuz flows fell by roughly a quarter while Brent also fell by a
+quarter. Three things reconcile them. First, the IEA’s surplus is measured on total supply, not on
+Hormuz alone: Middle East exports via pipelines, overland routes and transfers exceeded 24 mb/d in
+the week to 18 October, above the pre-war 23.3 mb/d, according to Kpler, and Aramco has restored full
+November term supplies to European refiners through Yanbu and the SUMED pipeline, bypassing the
+strait. Second, demand destruction does not reverse quickly. Third, the front-month contract now prices
+January and February barrels, and the forecasting consensus for 2027 sits in the mid-$80s. The
+consequence is an asymmetric market. The surplus is a forecast; the war is a fact, so prices can fall
+slowly on data and jump quickly on incidents, which is what happened on Wednesday.
+
+3.0 OPEC+ on Sunday
+
+no framework
+after 31 Dec
+
+A framework for 2027, a capacity audit and three disputes
+
+OPEC+ ministers meet online on Sunday 29 November to set 2027 production baselines, with no
+authorised group framework beyond 31 December. The seven core members completed the rollback of
+a 1.65 mb/d cut in September and held targets steady for October to December; a further layer of about
+2 mb/d of cuts covers most members until the end of 2026. The baselines are meant to rest on the first
+independent audit of members’ capacity, and it is contested. Iraq reports October output of 4.888 mb/d
+against OPEC secondary sources’ 4.491 mb/d and a December target of 4.431 mb/d, and disputes its
+assessment; Kazakhstan objects; and the IEA estimates Russia’s sustainable capacity at 9.3 mb/d,
+below its 9.949 mb/d quota. Iran’s baseline will be its August-October average. The United Arab
+Emirates, which left OPEC on 1 May, is outside the decision. Analysts at Discovery Alert describe the
+meeting as asymmetric: holding the 2 mb/d of cuts into 2027 may buy only a short rally, while any
+loosening would confirm the surplus thesis. A disagreement that lets the framework lapse would be the
+most bearish outcome.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+price: 2027
+risk: now
+
+OIL AT $95: EVERY MARKET IMPLICATION
+
+3 OF 8
+
+UAE left
+OPEC in May
+
+4.0 Implication 1: US Inflation and the Fed The energy shock has peaked in the headline
+
+−0.5pt on
+headline CPI
+
+For the US, the first channel is the pump. AAA put the national average for regular gasoline at $3.58
+on 25 November, 70 cents below a month earlier and 53 cents above a year ago; the 56-cent fall over
+the first 24 days of November is the largest on record, according to CNN’s review of AAA data. The
+rule of thumb that $1 a barrel moves pump prices by 2.4-2.5 cents implies that the $23 fall in Brent
+from 30 October to 25 November is worth about 55-58 cents a gallon, which is roughly what drivers
+have seen (Andra Markets arithmetic). With gasoline at about 3% of the CPI basket, a 16% monthly
+fall would subtract about half a point from headline monthly inflation (Andra Markets estimate). That
+arrives just after October’s PCE report put headline inflation at 3.8% and core at 3.3% (Andra Markets
+2026-144). The distinction matters for the Fed: cheaper oil lowers the headline from December
+onwards but does nothing directly for a core rate driven by demand and wages. BlackRock’s
+Investment Institute writes that the energy shock’s impact on US inflation has peaked but that core is
+likely to stay closer to 3% than 2%. Oil makes a December hike no less likely; it makes a second and
+third one less necessary if the fall lasts.
+
+2.4-2.5¢ a gallon
+per $1 a barrel
+
+Exhibit 5. US retail fuel prices , national average ($ per gallon )
+A year ago
+
+A month ago
+
+25 Nov 2026
+
+$7.00
+
+diesel still +$1.98 on the year
+$6.34
+
+$6.00
+$5.00
+
+$4.28
+
+$4.00
+
+$3.58
+
+$3.05
+
+$3.00
+
+$5.76
+
+$3.78
+
+$2.00
+$1.00
+$0.00
+
+Regular gasoline
+
+Diesel
+
+Source: AAA via WIBW, 25 November 2026. Diesel’s record was $6.52-6.53 on 22 September 2026; regular gasoline set monthly records
+in August, September and October.
+
+4.5 Implication 2: Diesel, the Shock That Has Refining margins and the price of
+moving goods
+Not Ended
+Crude and diesel are telling different stories. Diesel still costs $5.76 a gallon in the US, $1.98 more
+than a year ago, and the EIA raised its 2027 diesel forecast to $5.03 from $4.49 because it expects
+refined fuels to stay tight through the end of 2027. The cause is that the Gulf’s exports of refined
+products and LPG remain at roughly half of pre-war levels, on top of lost Russian refining capacity.
+The New York Harbor diesel crack, the margin between diesel and WTI, averaged $105.84 a barrel in
+October and $82.38 on 17 November, against $24.94 on average from 2006 to 2025. The benchmark
+US 3-2-1 refining margin has fallen from a record $72 in September to about $41, still exceptionally
+high. In Europe, low-sulphur gasoil traded at a $52.95 premium to Brent on Wednesday. Diesel is the
+fuel of trucks, ships, farms and construction, so it reaches goods prices with a lag; that is one reason
+the Beige Book reported transport costs among the pressures firms cannot fully pass on.
+Exhibit 6. The diesel premium : New York Harbor diesel crack spread against WTI ($ per barrel )
+New York Harbor diesel crack vs WTI ($/bbl)
+$120
+
+normal
+$100
+
+still 3.3× normal
+$105.84
+
+$82.38
+
+$74.46
+
+$80
+$60
+$40
+
+$24.94
+
+$20
+$0
+
+2006-25 average
+
+2026 year to date
+
+October 2026
+
+17 Nov 2026
+
+Source: Global Oil Shock calculations from EIA spot price data (ULSD New York Harbor × 42 minus WTI Cushing), releases of 5 and 18
+November 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL AT $95: EVERY MARKET IMPLICATION
+
+4 OF 8
+
+3.3× the
+long-run norm
+
+5.0 Implication 3: Europe and the ECB Energy is 9% of the basket and 47% of the inflation
+
+flash HICP:
+1 December
+
+Europe is more exposed than the US because it imports its oil and its diesel. Euro-area inflation rose to
+4.0% in October, the highest since September 2023, with energy prices up about 21% on the year while
+inflation excluding energy was 2.3% and core 2.6%. Meridian Macro calculates from Eurostat weights
+that energy, 9% of the basket, supplied 47% of October’s inflation. That makes Europe the main
+beneficiary of cheaper crude: on the same arithmetic, every ten-point fall in energy inflation takes
+almost a point off the headline (Andra Markets estimate). KBC has already cut its euro-area inflation
+forecasts by a tenth to 3.0% for 2026 and 2.2% for 2027 after the drop. The ECB, which paused in
+November after raising rates earlier in the year, is still expected to move again in December, and the
+flash November HICP on 1 December is the last print before it decides. Natural gas is the European
+exception: TTF retreated to about €87 per megawatt-hour this week, but storage is below 69% full
+against an 86% five-year norm going into winter, so a cold spell could reverse the relief that oil is
+providing.
+
+gas storage
+69% vs 86%
+
+Exhibit 7. Euro -area inflation with and without energy (% year on year )
+HICP, all items (%)
+
+HICP excluding energy (%)
+
+5.0%
+
+the gap3.8%
+is energy 4.0%
+
+4.0%
+
+3.2%
+
+3.0%
+2.0%
+
+2.1%
+
+2.4%
+
+2.4%
+
+3.2%
+
+2.9%
+
+2.8%
+2.2%
+
+2.2%
+
+2.1%
+
+2.3%
+
+2.3%
+
+1.0%
+0.0%
+
+Oct 25
+
+May 26
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct 26
+
+Source: Eurostat, HICP October 2026 final release (18 November 2026). The next flash estimate is due on 1 December 2026.
+
+5.5 Implication 4: Bonds
+
+Lower oil, lower breakeven inflation, lower yields
+
+In bond markets, the fall in oil has reinforced a rally that began for other reasons. Ten-year Treasury
+yields fell about seven basis points on Wednesday to roughly 4.82% despite the hot core PCE print,
+because investors leaving technology shares bought bonds (Andra Markets 2026-145); CaixaBank
+Research notes that sovereign yields eased on both sides of the Atlantic, highlighting the tension
+between near-term tightening and expectations that inflation will ultimately moderate. Oil is the main
+input to that second expectation, because it drives market-implied inflation compensation more than
+any other single price. The asymmetry above applies here too: a lasting Hormuz incident would lift
+breakevens and yields together, which is the scenario in which bonds stop hedging equities. Freddie
+Mac’s 30-year mortgage rate eased to 7.21% from 7.28% this week.
+
+6.0 Implication 5: Equities
+
+energy: 13.2×
+vs S&P 18.7×
+
+Energy’s lead narrows; refiners face mean reversion
+
+For equities, oil has been the year’s great divider. S&P 500 energy stocks were up 42% in 2026 as of
+early November against 12% for the index, according to The Motley Fool, trading at 13.2 times
+forward earnings against 18.7 for the market. Refiners did best: Marathon Petroleum, Valero and
+Phillips 66 were up 83-113% for the year in early November, and Chevron’s downstream earnings
+more than quadrupled to $4.9 billion in the third quarter, when management saw oil trade between $68
+and $132. The November fall has started to unwind that lead. Exxon, Chevron and ConocoPhillips fell
+9.6%, 7.3% and 5.9% over the past month to 23 November (24/7 Wall St.), and analysts compiled by
+FactSet expect energy-sector earnings to fall 7.8% in 2027 against 16.3% growth for the S&P 500. In
+the AI sell-off energy behaved as a hedge, not a casualty: Exxon was flat and Chevron higher on
+Wednesday morning while the S&P 500 fell 3% (Finexus). Energy’s cheap multiple is a forecast of
+lower earnings, not a bargain by itself. For the losers of expensive fuel the logic reverses: airlines,
+delivery and chemicals gain from every dollar off jet fuel and diesel, which is why India’s IndiGo rose
+2% on Wednesday as crude fell.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+10-year:
+≈ 4.82%
+
+OIL AT $95: EVERY MARKET IMPLICATION
+
+5 OF 8
+
+Chevron Q3:
+$68 to $132
+
+6.5 Implication 6: Currencies and Emerging
+Markets
+
+Importers gain, exporters
+lose
+
+Oil moves currencies through the trade balance. India, which imports most of its crude, is the clearest
+winner: the rupee traded at about 92.30 per dollar on Wednesday, an eight-month high, helped by
+cheaper crude and foreign inflows, and Indian fuel retailers and airlines rose. Europe gains on the same
+logic, though the euro, at about 1.095, is driven more by the Fed-ECB gap. Exporters lose the windfall:
+Gulf producers whose volumes are constrained by Hormuz receive lower prices without being able to
+sell more, and Russia, whose capacity the IEA puts below its quota, is in the same bind. For the US the
+effect is mixed, because it is now a net exporter producing a record volume; the EIA expects US crude
+output of 14.3 mb/d in 2027, so lower prices trim shale income as much as they help consumers.
+
+7.0 Implication 7: Households and Growth
+
+A tax that is being refunded
+
+Americans have paid about $165 billion more for gasoline and diesel since the war began in late
+February, close to $1,300 per household, according to estimates from Brown University. Every month
+that pump prices stay 70 cents lower returns a slice of that tax: with US gasoline consumption near 9
+million barrels a day, 70 cents a gallon is worth roughly $8 billion a month to drivers (Andra Markets
+estimate). That supports spending on other goods into the holidays, at a moment when real consumer
+spending was flat in October and the saving rate had fallen. AAA still expects 72.9 million people to
+travel by car for Thanksgiving, down from 73.1 million, which it attributes partly to this year’s record
+pump prices. For growth, the fall in oil is the cleanest positive of the month; for inflation, it is a
+disinflation that the central banks will welcome but not trust until it survives the winter.
+
+7.5 Implication 8: Spain
+
+Repsol:
+−2.25%
+
+rupee:
+8-month high
+
+$165bn ≈
+$1,300/household
+
+Repsol, refining margins and the pump
+
+For Spain, oil reaches the market through Repsol and through the pump. Repsol is above all a refiner,
+and its shares have followed diesel margins rather than crude: the spread between European diesel and
+Brent narrowed from about $650 to $520 a tonne in the week to 18 November, roughly 20%, and the
+stock fell more than 3% that day, dragging the Ibex 35 towards 19,500. It closed at €27.34 on
+Wednesday, down 2.25%, against a 52-week high of €31.64, while the Ibex fell 2.0% in the European
+leg of the AI sell-off (BS Markets data). The Ibex had regained 20,000 on 13 November with Repsol as
+its main support, which shows how much the index has leaned on energy. At the pump the relief is
+visible but uneven: on 26 November gasoline 95 ranged from about €1.18 to €1.70 a litre and diesel up
+to about €1.98 in Madrid stations, according to Infobae. For Spanish consumers, cheaper diesel matters
+more than cheaper crude, and diesel is the component still falling slowest.
+Exhibit 8. Where forecasters see Brent : front -month price against 2027 forecasts ($ per barrel )
+Front-month futures, 25 Nov
+
+$94.6
+
+Goldman Sachs (2027 avg)
+
+$88.0
+
+Morgan Stanley (2027)
+
+$86.3
+
+EIA STEO (2027 avg)
+
+$86.0
+
+Jefferies (2027)
+
+$82.5
+
+EIA STEO (Q4 2027)
+
+$77.0
+
+Goldman Sachs (end-2027)
+
+$78.0
+$0
+
+$20
+
+$40
+
+$60
+
+$80
+
+all below today
+$100
+
+$120
+
+$140
+
+Sources: EIA Short-Term Energy Outlook, 10 November 2026; Goldman Sachs and Morgan Stanley as reported by Admiral Markets and
+Discovery Alert; Jefferies via Investing.com; front-month settlement of 25 November.
+
+8.0 Scenarios
+
+Three paths into 2027
+
+The base case of most forecasters is a grinding decline. The EIA’s November outlook, finalised before
+this month’s slide, expected Brent near $100 for November and December, then $86 for 2027 and $77
+by the fourth quarter as global inventories build by 3.5 mb/d in the first half; Goldman Sachs sees $88
+for 2027 and $78 by its end. In that path headline inflation falls through 2027 and the case for repeated
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL AT $95: EVERY MARKET IMPLICATION
+
+6 OF 8
+
+forecasts:
+$77-88
+
+rate rises weakens. The upside scenario is a real loss of Saudi export capacity or a renewed closure of
+Hormuz: this year has already shown Brent can add $46 a barrel in a month, the largest monthly rise on
+record, and the IEA warns that attacks on shipping are the main risk to its outlook. The downside
+scenario is an OPEC+ failure on Sunday that releases barrels into a market already in surplus, which
+would test the low $80s quickly. The distribution is skewed: the central path is down, the tail is up.
+
+9.0 Our Reading
+
+The market has priced the peace before the war has ended
+
+November’s fall in oil is real and is grounded in data: the IEA counts a surplus, inventories are
+rebuilding, the physical premium has gone and the futures curve is pricing 2027 rather than this week.
+Its effects are already visible in the steepest November fall in US pump prices on record, in falling
+breakeven inflation and yields, in an eight-month high for the rupee, and in an energy sector giving
+back its lead. But the price is now resting on forecasts while the risks rest on facts: Hormuz flows fell
+by a quarter this month, Iran conditions passage on lifting a US blockade, the Houthis are striking
+Saudi infrastructure, Europe’s gas storage is low and diesel remains three times its normal margin. On
+Sunday OPEC+ must agree baselines its members dispute, with nothing authorised after 31 December.
+Cheap oil is therefore the best news for inflation this month and the least certain. This is analysis, not
+investment advice.
+Exhibit A. Every channel at a glance
+
+Market
+
+Direction of oil’s effect
+
+Key figure
+
+Caveat
+
+US headline inflation
+
+Lower
+
+gasoline −70¢ in a
+month
+
+core 3.3% is unaffected
+
+Fed
+
+Fewer hikes after
+December
+
+~98% odds for 9 Dec
+
+demand still strong
+
+Euro-area inflation
+
+Lower, more than US
+
+energy 47% of 4.0%
+
+gas storage 69%
+
+Treasuries
+
+Lower yields
+
+10-year ≈ 4.82%
+
+Hormuz tail lifts
+breakevens
+
+Energy equities
+
+Weaker
+
+2027 EPS −7.8%
+
+hedge in risk-off days
+
+Refiners (incl. Repsol)
+
+Weaker as cracks
+normalise
+
+diesel crack $82 vs $25
+
+diesel stays tight in 2027
+
+Airlines, transport
+
+Stronger
+
+jet and diesel costs
+
+diesel falling slowest
+
+Importer currencies (INR,
+EUR)
+
+Stronger
+
+rupee 8-month high
+
+dollar and rate gaps
+
+Exporters (Gulf, Russia)
+
+Weaker revenue
+
+volumes capped
+
+OPEC+ quota fight
+
+US households
+
+Positive
+
+≈ $8bn a month
+
+after $165bn paid
+
+Sources as in the text; figures marked ≈ are Andra Markets estimates.
+
+Exhibit B. Key data
+
+Indicator
+
+Level
+
+Date
+
+Source
+
+Brent front-month settle
+
+$94.61
+
+25 Nov
+
+ICE via Reuters
+
+WTI settle
+
+$83.68
+
+25 Nov
+
+NYMEX via Reuters
+
+Brent spot peak 2026
+
+$138.21
+
+7 Apr
+
+EIA
+
+IEA Q4 2026 surplus
+
+1.7 mb/d
+
+13 Nov OMR
+
+IEA
+
+World supply, October
+
+105.4 mb/d
+
+13 Nov OMR
+
+IEA
+
+Hormuz oil flows
+
+9.5 mb/d
+
+10 days to 19 Nov
+
+Kpler
+
+War-risk cover
+
+7-9% of hull
+
+9 Nov
+
+Lloyd’s List
+
+US gasoline / diesel
+
+$3.58 / $5.76
+
+25 Nov
+
+AAA
+
+Euro-area HICP
+
+4.0%
+
+October
+
+Eurostat
+
+EIA 2027 Brent
+
+$86
+
+10 Nov STEO
+
+EIA
+
+Data as of 26 November 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL AT $95: EVERY MARKET IMPLICATION
+
+7 OF 8
+
+the verdict
+
+Exhibit C. Calendar
+
+Date
+
+Event
+
+Why it matters
+
+29 Nov
+
+OPEC+ ministerial meeting
+
+2027 baselines; framework expires 31 Dec
+
+1 Dec
+
+Euro-area flash HICP
+
+first print with November’s oil fall
+
+4 Dec
+
+US jobs report
+
+demand side for the Fed
+
+9 Dec
+
+FOMC decision
+
+hike size and 2027 path
+
+~10 Dec
+
+EIA STEO; IEA OMR
+
+updated balances after the slide
+
+17 Dec
+
+ECB decision
+
+energy versus core
+
+10 Jan 2027
+
+US-China truce expires
+
+tariffs and demand
+
+Sources: OPEC, Eurostat, BLS, Federal Reserve, EIA, IEA, ECB, USTR.
+
+reading: brent −24% in a month on a surplus that exists in the
+forecasts; hormuz flows −25% in the same month. cheap oil is the best
+inflation news of november, and the least secure
+Methodology and Source Notes
+Method. This report uses the IEA Oil Market Report of November 2026, the EIA Short-Term Energy Outlook of 10 November 2026
+and EIA spot price data, Eurostat HICP data, AAA fuel prices, and Kpler tanker-tracking data as reported by Reuters and Marketcalls,
+with market prices from Reuters, CNBC, Yahoo Finance and BS Markets. Iranian and Houthi claims about attacks are reported as
+claims; damage at Ras Tanura and the mine strikes had not been independently confirmed at the time of writing. Brent futures and
+Dated Brent spot are distinct prices and are labelled throughout. Calculations marked Andra Markets arithmetic or estimate use
+rounded published figures and are not official estimates. Data as of 26 November 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. IEA; US EIA; Eurostat; AAA; Kpler; Reuters; CNBC; CNN; AGBI; Oilprice.com; House of Saud; Admiral
+Markets; Discovery Alert; Forbes; Lloyd’s List and Marsh via Marketcalls; Bayes Group; Global Oil Shock; Vortexa; Meridian Macro;
+KBC; CaixaBank Research; BlackRock Investment Institute; The Motley Fool; 24/7 Wall St.; FactSet; Benzinga España; BS Markets;
+Infobae; Brown University; Andra Markets 2026-144 and 2026-145.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL AT $95: EVERY MARKET IMPLICATION
+
+8 OF 8

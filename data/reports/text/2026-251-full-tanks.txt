@@ -1,0 +1,885 @@
+Andra Markets · Global Markets Research
+Commodities · Natural Gas
+
+Thematic Research
+Report No. 2026-251 · Tuesday, 15 December 2026
+
+Analysis · US Natural Gas and LNG
+
+Full Tanks, Busy Terminals: US
+Gas and LNG Into 2027
+American gas had a record year on every count that measures volume: output, exports,
+power burn. The price did not follow. Henry Hub spot averaged $3.39 in 2026, below
+2025, because production grew faster than demand and storage ends the autumn above its
+five-year average. This report reads the year, the new LNG plants, the data-centre load and
+the winter, and asks what the futures curve already assumes.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The January Henry Hub contract settled at $3.939 per million British thermal
+storage +169
+vs 5-yr avg
+
+units on 14 December, 6.9% above the end of 2025 but in the middle of a year that ran from a record
+$30.72 spot price in Winter Storm Fern to $2.42 on 30 October. Supply set the level. Marketed output
+averaged about 128 billion cubic feet a day in the fourth quarter on EIA estimates, 6 more than a year
+earlier, enough to feed record LNG exports of 17.4 Bcf/d in the first half and a record 50.2 Bcf/d of gas
+burned for power in August while storage still reached 3,811 Bcf, 169 above the five-year average. The
+curve prices a cold January and an easy spring: February trades at $3.37 and March at $2.47. The EIA
+expects $2.91 for 2027 as output grows another 6 Bcf/d, against 1.5 of new LNG demand. A full tank
+caps this winter; the LNG plants due in 2027 lift the price only from late next year.
+Henry Hub, Jan future, 14
+Dec
+
+$3.94
++6.9% in 2026; spot avg
+$3.39
+
+US storage, 4 Dec
+
+LNG exports, first half
+
+3,811 Bcf
+
+17.4 Bcf/d
+
++169 vs 5-year average;
+EIA
+
++23% on a year; EIA
+
+Fern: $30.72
+spot, 23 Jan
+
+Mar 27: $2.47
+
+TTF over Henry Hub, 14
+Dec
+
+5.6x
+$22.25 against $3.94
+
+Exhibit 1. Henry Hub front-month futures since January 2025 ($ per MMBtu) and US storage against the five-year
+average (Bcf)
+
+a squeeze, not
+a shortage
+
+HENRY HUB FRONT MONTH (R1) 3.94
+
+28 Jan: $7.46, Winter Storm Fern
+
+7.00
+6.00
+5.00
+
+24 Apr: $2.52
+
+3.94
+4.00
+
+3.00
+200
+
+Storage minus five-year average (Bcf)
+
+surplus since
+spring
+
+0
+−200
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, EIA, 02JAN2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (NG=F, front-month NYMEX settlement), daily, 2 January 2025 to 14 December 2026; EIA Weekly Natural Gas
+Storage Report, Lower 48, to 4 December. Lower panel: storage minus the average of the same week in the previous five years,
+interpolated by Andra Markets (EIA’s own figure for 4 December is +169).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FULL TANKS, BUSY TERMINALS
+
+1 OF 6
+
+1.0 Henry Hub in 2026
+spot $4.00 →
+$30.72 in 3 days
+
+One week of panic, eleven months of plenty
+
+The year’s average hides two markets. In the last week of January Winter Storm Fern froze wells and
+lifted heating demand across the East, and the Henry Hub spot price went from $4.00 on 20 January to
+a record $30.72 on 23 January; the expiring February contract settled at $7.46 on 28 January. Storage
+gave up 359 billion cubic feet in the week to 30 January, equal to the record weekly withdrawal of
+January 2018. January’s spot price averaged $7.72. From February to early December it averaged
+$3.01, and futures closed at $2.52 in April and spot $2.42 on 30 October, as production kept rising and
+a cool spring and mild autumn left the market long. December brought the first scare since Fern:
+January futures jumped 8.9% to $3.974 on 10 December on a colder forecast and a large speculative
+short position (Andra Markets 2026-172), and held near $3.94 on Monday.
+
+Jan avg $7.72;
+Feb-Dec $3.01
+
+Exhibit A. Henry Hub in 2026: the dates that set the year ($ per MMBtu)
+
+Date
+
+Price Measure
+
+What happened
+
+31 Dec 2025
+
+3.69 front month
+
+the starting point; spot $4.00
+
+23 Jan
+
+30.72 spot
+
+Winter Storm Fern, a record
+
+28 Jan
+
+7.46 front month
+
+February contract expires
+
+24 Apr
+
+2.52 front month
+
+the year’s low for futures
+
+30 Oct
+
+2.42 spot
+
+the year’s low for spot
+
+10 Dec
+
+3.97 front month
+
++8.9% in a day on cold forecasts
+
+14 Dec
+
+3.94 front month
+
+January contract; +6.9% in 2026
+
+2026 to 8 Dec
+
+3.39 spot average
+
+2025: $3.52
+
+Sources: EIA Henry Hub spot price (RNGWHHD), daily, to 8 December 2026; Yahoo Finance NYMEX front-month settlements (NG=F).
+Andra Markets arithmetic.
+
+1.5 Storage
+
+−23 Bcf in
+week to 4 Dec
+
+Above average for most of the year
+
+Fern’s draw did not leave the market short. Working gas bottomed at 1,818 Bcf on 20 March, almost
+exactly the five-year average, and refilled through the summer despite record power burn, to a peak of
+3,882 Bcf on 13 November. The EIA’s report of 10 December put stocks at 3,811 Bcf on 4 December
+after a withdrawal of only 23 Bcf, 1.1% more than a year earlier and 4.6% above the 2021-2025
+average, above the top of the five-year range. The East and Midwest, the regions that heat with gas,
+were 6.1% and 4.0% above their averages. The surplus has grown in the autumn, from about 56 Bcf at
+the end of October to 169, because November was mild. The next report is on 17 December.
+
+peak 3,882
+on 13 Nov
+
+Exhibit 2. Lower 48 working gas in storage in 2026 against 2025 and the five-year average (billion cubic feet)
+2026
+
+2025
+
+Five-year average
+
+4,000
+
+3,811
+
+3,500
+3,000
+2,500
+
+Fern: −359 Bcf in a week
+
+2,000
+1,500
+
+20 Mar low: 1,818
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: EIA Weekly Natural Gas Storage Report (NW2_EPG0_SWO_R48_BCF), weekly to 4 December 2026. 2025 and the 2021-2025
+average are interpolated to 2026 report dates by Andra Markets; EIA publishes 3,771 and 3,642 for 4 December.
+
+2.0 Supply
+Aug: 115.8
+a record
+
+Oil wells and the Haynesville
+
+The reason a year of record demand produced an average price is on the supply side. Dry gas
+production averaged 112.2 Bcf/d from January to September, 4.7 more than a year earlier, and set a
+monthly record of 115.8 Bcf/d in August, on EIA data; January’s dip to 108.8 was Fern freezing wells.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FULL TANKS, BUSY TERMINALS
+
+2 OF 6
+
+3,811 vs
+3,642 avg
+
+Two basins did the work. In the Permian gas comes out of oil wells, and Brent at an average of about
+$96 a barrel this year, on the EIA’s estimate, kept the rigs drilling whatever the gas price: the EIA has
+Permian output rising from 27.6 Bcf/d in 2025 to 30.0 this year and 33.2 in 2027. The Haynesville,
+closest to the Gulf Coast terminals, rises from 15.0 to 17.0 and 18.2. Appalachia, the largest basin,
+barely moves (36.6 to 37.4 Bcf/d), held back by pipeline capacity, and its producers held gas back
+when local prices were weak this autumn (Andra Markets 2026-172). Associated gas makes US supply
+partly indifferent to the US price, which is why a strong demand year still ended with a surplus in
+storage.
+
+Permian
+27.6 → 33.2
+
+Exhibit 3. US dry natural gas production and LNG exports, monthly, January 2022 to September 2026 (billion cubic
+feet a day)
+
++4.7 Bcf/d
+in 2026
+
+DRY GAS PRODUCTION (R1) 115.4
+115.4
+115.0
+
+110.0
+105.0
+100.0
+
+Jan 2026: Fern freeze-offs
+
+95.0
+
+LNG exports (Bcf/d)
+10
+
+0
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+EIA, MONTHLY, JAN2022-SEP2026
+
+Andra Markets
+
+Source: EIA, U.S. dry natural gas production (N9070US2) and liquefied natural gas exports (N9133US2), monthly, to September 2026.
+Andra Markets conversion to daily averages.
+
+2.5 LNG
+1H26: 17.4
++23%
+
+The new demand that never sleeps
+
+Exports are the one source of demand that does not depend on the weather. US LNG exports averaged
+17.4 Bcf/d in the first half of 2026, 23% more than a year earlier and the fastest growth since exports
+began, the EIA reported in September, with Plaquemines LNG running at full capacity and Corpus
+Christi Stage 3 exporting from six of its seven trains. March set the monthly record at 18.5 Bcf/d, the
+month the war with Iran disrupted the Strait of Hormuz and cut about a fifth of the world’s LNG
+supply, most of it Qatari. The extra cargoes went east: exports to Asia more than doubled in the first
+half while Europe’s were flat. In November the flow turned back to Europe, which took about three
+quarters of a record 12 million tonnes loaded (LSEG via Reuters), and feedgas to the terminals touched
+21.8 Bcf/d on 14 November (Andra Markets 2026-172).
+
+Asia +108%,
+Europe +1%
+
+Exhibit 4. US LNG exports, annual average, 2016 to 2027 (billion cubic feet a day)
+
++27% by 2027
+on 2025
+
+19.2
+
+20.0
+17.7
+
+17.5
+15.1
+
+15.0
+12.5
+9.7
+
+10.0
+7.5
+
+11.9
+
+11.9
+
+2023
+
+2024
+
+10.6
+
+6.5
+5.0
+
+5.0
+1.9
+
+2.5
+
+3.0
+
+0.5
+
+0.0
+
+2016
+
+2017
+
+2018
+
+2019
+
+2020
+
+2021
+
+2022
+
+2025
+
+2026E
+
+2027F
+
+Sources: EIA, liquefied natural gas exports (N9133US2), monthly, to September 2026; 2026 estimate and 2027 forecast from the EIA
+Short-Term Energy Outlook of 8 December 2026 (grey). Andra Markets conversion to daily averages.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FULL TANKS, BUSY TERMINALS
+
+3 OF 6
+
+Exhibit B. US LNG capacity: what started in 2026 and what is due in 2027
+
+Terminal
+
+Operator
+
+Status, December 2026
+
+Next step
+
+Plaquemines LNG
+
+Venture Global
+
+at full capacity
+
+its CP2 project: first LNG
+~July 2027
+
+Corpus Christi Stage 3 Cheniere
+
+six of seven trains exporting
+(Sep)
+
+seventh train
+
+Golden Pass Train 1
+
+QatarEnergy,
+ExxonMobil
+
+first cargo 22 April
+
+Train 2 in the first half of 2027
+
+Rio Grande LNG
+Train 1
+
+NextDecade
+
+under construction
+
+first LNG in Q2 2027
+
+Port Arthur LNG
+Train 1
+
+Sempra
+
+under construction
+
+first LNG near end-2027
+
+Sources: EIA Today in Energy (1 September 2026) and Short-Term Energy Outlook (8 December 2026); S&P Global Commodity Insights
+(Golden Pass, May and June 2026); company statements as reported by the EIA.
+
+3.0 Data Centres and Power
+Aug: 50.2 Bcf/d
+a record
+
+Real load, smaller than the headlines
+
+The power sector is the largest user of American gas and it set records this summer. Deliveries to
+power plants averaged 50.2 Bcf/d in August and 49.5 in July, the two highest months on EIA data, and
+45.9 Bcf/d from June to September, two more than in 2025. The EIA puts most of the 5% rise in power
+burn this year down to a hot summer rather than to computing, and expects no growth in 2027 as solar
+rises to 10% of generation from 8%. The data-centre load is easier to see in electricity than in gas:
+commercial-sector power sales, where data centres are counted, rise 3.9% in 2026 on the EIA’s
+estimates, against 1.9% for households and 1.0% for industry. RBC Capital Markets expects data
+centres to need about 6.1 Bcf/d more gas by 2030 than in 2024, and counts about 101 gigawatts of
+announced on-site gas generation, of which only about 7 are being built. The midterm backlash against
+data centres (Andra Markets 2026-91) has made that pipeline slower, not smaller: Constellation has
+lost 33% this year and Vistra 21%.
+Exhibit 5. Natural gas delivered to US power plants, June to September average, 2019 to 2026 (billion cubic feet a
+day)
+50.0
+41.4
+
+40.0
+
+37.7
+
+38.3
+
+37.5
+
+2019
+
+2020
+
+2021
+
+43.6
+
+44.9
+
+43.9
+
+2024
+
+2025
+
+45.9
+
+commercial
+power +3.9%
+
+a record
+summer
+
+30.0
+
+20.0
+
+10.0
+
+0.0
+
+2022
+
+2023
+
+2026
+
+Source: EIA, natural gas deliveries to electric power consumers (N3045US2), monthly, to September 2026. Andra Markets conversion to
+daily averages.
+
+3.5 The Winter Outlook
+HDDs −4% vs
+10-yr average
+
+Priced for one cold month
+
+The EIA’s December outlook, finalised on 3 December, expects Henry Hub to average 33% less this
+winter than last, $3.05 in the fourth quarter and $3.00 in the first quarter of 2027, with 3,106 heating
+degree days from November to March, 4% fewer than the ten-year average. It has marketed output
+rising to 129 Bcf/d in the first quarter and inventories ending March at 2,025 Bcf, 117 more than this
+year. The futures curve agrees on the spring and disagrees on January: the January contract at $3.94
+carries a 57 cent premium to February and $1.47 to March, which pays for a cold snap that has not yet
+arrived. Calendar 2027 averages $3.04 on Monday’s settlements, close to the EIA’s $2.91, and January
+2028 trades at $4.54, where the new LNG trains will be running.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FULL TANKS, BUSY TERMINALS
+
+4 OF 6
+
+end-March
+2,025 Bcf
+
+Exhibit 6. NYMEX Henry Hub futures curve, settlements of 14 December 2026 ($ per MMBtu)
+
+the January
+premium
+
+5.00
+4.54
+
+4.00
+
+3.99
+
+3.94
+3.37
+
+3.33
+
+3.00
+2.47
+
+2.43
+
+2.48
+
+Mar
+
+Apr
+
+May
+
+2.89
+
+2.98
+
+2.97
+
+3.05
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+2.65
+
+2.00
+
+1.00
+
+0.00
+
+Jan 27
+
+Feb
+
+Jun
+
+Nov
+
+Dec
+
+Jan 28
+
+Source: Yahoo Finance, NYMEX natural gas futures (NGF27.NYM to NGF28.NYM), settlements of 14 December 2026. Calendar-2027
+average $3.04 (Andra Markets arithmetic).
+
+Exhibit C. The EIA’s US gas balance, December 2026 outlook (billion cubic feet a day unless stated)
+
+2025
+
+2026
+
+2027
+
+Change 2026-27
+
+Marketed production
+
+119.0
+
+124.6
+
+130.6
+
++6.0
+
+of which Permian
+
+27.6
+
+30.0
+
+33.2
+
++3.2
+
+Consumption, electric power
+
+35.8
+
+37.5
+
+37.5
+
+0.0
+
+Consumption, total
+
+93.0
+
+93.8
+
+96.2
+
++2.4
+
+LNG gross exports
+
+15.1
+
+17.7
+
+19.2
+
++1.5
+
+End-March storage (Bcf)
+
+1,836
+
+1,908
+
+2,025
+
++117
+
+Henry Hub spot ($/MMBtu)
+
+3.53
+
+3.42
+
+2.91
+
+−0.51
+
+Source: EIA Short-Term Energy Outlook, 8 December 2026, Tables 2 and 5a; 2026 includes estimates for December. End-March storage
+is the first-quarter end-of-period level.
+
+4.0 Europe
+TTF €70.39,
+−32% from Oct
+
+The other end of the pipe
+
+Europe pays for American calm. The Dutch TTF contract closed at €70.39 per megawatt-hour on
+Monday, 32% below its 30 October high of €103.94 but 2.6 times its level of a year ago, and EU
+storage was about 59% full on 10 December, near 20 points below normal, with Germany below half
+(Andra Markets 2026-172). In dollars TTF is $22.25 per MMBtu, 5.6 times Henry Hub, a margin that
+pays for liquefaction and shipping several times over and keeps every American train running flat out.
+The EU ban on Russian LNG under long-term contracts takes effect on 1 January, removing about 1.3
+million tonnes a month that US cargoes must replace. Europe’s refill next summer is the floor under
+US export demand, whatever the weather in Texas.
+Exhibit D. Gas in Europe and the United States at three dates
+
+31 Dec 2025
+
+30 Oct 2026
+
+14 Dec 2026
+
+TTF front month (€/MWh)
+
+28.16
+
+103.94
+
+70.39
+
+TTF ($/MMBtu)
+
+9.70
+
+34.07
+
+22.25
+
+Henry Hub front month ($/MMBtu)
+
+3.69
+
+2.90
+
+3.94
+
+TTF as a multiple of Henry Hub
+
+2.6x
+
+11.8x
+
+5.6x
+
+1.1747
+
+1.1183
+
+1.0785
+
+EUR/USD
+
+Sources: Yahoo Finance closes (TTF=F, NG=F, EURUSD=X). TTF converted at the day’s EUR/USD and 3.412 MMBtu per MWh. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FULL TANKS, BUSY TERMINALS
+
+5 OF 6
+
+Russian LNG
+ban 1 Jan
+
+Exhibit 7. Gas equities in 2026 to 14 December: exporters, pipelines, producers and power (total return, %)
++63.1%
+
+Cheniere Energy
++19.2%
+
+Williams
+
++17.1%
+
+Kinder Morgan
++2.0%
+
+S&P 500 (price)
+−8.2%
+
+EQT
+
+−10.3%
+
+US Natural Gas Fund
+−20.6%
+
+Vistra
+
+−24.2%
+
+Expand Energy
+Constellation Energy
+
+exporters won,
+producers lost
+
++55.2%
+
+Venture Global
+
+−32.9%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance adjusted closes (dividends reinvested), 31 December 2025 to 14 December 2026; UNG is the US Natural Gas
+Fund; the S&P 500 is the price index. Andra Markets arithmetic.
+
+5.0 Our Reading
+range $2.75
+to $4.50
+
+A cap this winter, a floor in 2028
+
+The US gas market enters the winter with more gas in the ground than normal, output near a record and
+demand that grows only where new plants open. That caps the price unless the weather turns. We
+expect January to settle below today’s $3.94 unless a Fern-like cold arrives, and Henry Hub to trade
+between $2.75 and $4.50 into March, with the risk to the upside concentrated in late January. 2027
+belongs to supply first: six more Bcf/d of production against one and a half of new LNG keeps the
+spring and summer near $2.50 to $3.00. The balance turns late in the year, when Golden Pass, Rio
+Grande, CP2 and Port Arthur are due to take gas, and the curve’s $4.54 for January 2028 is the more
+credible part of it. Exporters, paid to turn $4 gas into cargoes for buyers who pay $22, remain a better
+way to own the theme than producers, who sell at $4.
+
+reading: full tanks cap this winter; the January premium pays for cold
+that has not come. the price turns when the 2027 LNG trains do, late
+next year, not before
+Methodology and Source Notes
+Method. This report uses EIA data: Henry Hub spot prices (to 8 December), the Weekly Natural Gas Storage Report of 10 December,
+monthly LNG exports, production and power-sector deliveries (to September), Today in Energy of 1 September and the Short-Term
+Energy Outlook of 8 December 2026; NYMEX and ICE futures settlements and equity closes from Yahoo Finance to 14 December;
+and the EUR/USD rate of 14 December. TTF is converted at 3.412 MMBtu per MWh. Five-year averages in Exhibits 1 and 2 are
+Andra Markets interpolations and differ from EIA’s published figures by a few Bcf. Secondary or interpretive: Golden Pass timing
+(S&P Global), the record November loadings and destination shares (LSEG via Reuters), terminal feedgas (BloombergNEF), the
+speculative short position and EU storage figures (via Andra Markets 2026-172), RBC Capital Markets’ data-centre estimates (May
+2026), and the Russian LNG volume to be replaced (Kpler via 2026-172). Our price range and the view on the 2027 curve are Andra
+Markets judgement. Data as of 15 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note
+is analysis, not investment advice.
+Principal sources. U.S. Energy Information Administration; CME Group NYMEX and ICE Endex via Yahoo Finance; S&P Global
+Commodity Insights; LSEG via Reuters; BloombergNEF; RBC Capital Markets; Gas Infrastructure Europe via Andra Markets 2026172; Andra Markets 2026-91 and 2026-172.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FULL TANKS, BUSY TERMINALS
+
+6 OF 6
+
+watch: 17 Dec
+storage, Jan
+weather

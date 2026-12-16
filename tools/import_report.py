@@ -76,6 +76,8 @@ def main():
     index["reports"].sort(key=order, reverse=True)
     index_file.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"copied the PDF to data/reports/pdf/{slug}.pdf and added it to data/reports/index.json")
+    import report_text
+    report_text.main()   # the text the MCP server reads
 
 
 if __name__ == "__main__":

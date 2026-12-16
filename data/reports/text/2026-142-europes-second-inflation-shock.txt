@@ -1,0 +1,791 @@
+A ndra M arkets · G lobal M arkets R esearch
+Macro · Europe
+
+Thematic Research
+
+Report No. 2026-142 · Tuesday, 24 November 2026
+
+M acro R esearch · E uro A rea & S pain
+
+Europe’s Second Inflation
+Shock: 4% Prices, a Third ECB
+Hike and France as the New
+Periphery, With What It Means
+for Spain
+Euro-area inflation has more than doubled this year to 4.0%, the highest since 2023,
+driven by energy prices up 21% after the Iran war. The ECB has raised rates twice and is
+expected to hike again on 17 December, even as growth slows, while France’s borrowing
+costs have reached their widest gap over Germany since 2011. Spain, with inflation at
+4.9% but growth at 2.7%, sits between the two stories. This report examines each element
+with official data and what it means for households, bonds and the euro.
+Global Markets Research · Macro Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Euro-area inflation rose to 4.0% in October from 1.7% in January, with energy
+prices up 21% while core inflation, at 2.6%, rose more gently. The ECB has lifted its deposit rate from
+2.0% to 2.5% this year and markets price a third hike to 2.75% on 17 December with about 90%
+probability; Bundesbank president Joachim Nagel says there is a strong case. Lagarde frames the shock
+as energy-driven, which leaves room to stop after December. The bigger risk is fiscal: France’s tenyear spread over Germany reached 176 basis points on 23 October, the widest since 2011, with debt at
+119% of GDP and a deficit above 5%. Spain’s inflation is higher than the euro average, at 4.9%, but its
+economy grows faster and its borrowing costs have risen far less than France’s. Europe faces
+stagflation-lite: high energy-driven inflation, slowing growth and a country-specific bond problem in
+Paris.
+
+the euro
+area in four
+numbers
+
+E uro HICP (O ct )
+
+ECB deposit
+
+OAT-B und
+
+S pain IPC (O ct )
+
+4.0%
+
+2.50%
+
+176bp peak
+
+4.9%
+
+core 2.6%
+
+→ 2.75% on 17 Dec
+
+widest since 2011
+
+GDP +2.7% y/y
+
+an energy
+shock, again
+
+Exhibit 1. Euro -area inflation in 2026 (%)
+Headline HICP (%)
+
+double the target
+
+Core HICP (%)
+
+5.0%
+
+3.0%
+2.0%
+
+4.0%
+
+3.8%
+
+4.0%
+
+1.7%
+
+2.2%
+
+2.5%
+
+2.6%
+
+from 1.7%
+to 4.0%
+
+1.0%
+0.0%
+
+Jan 2026
+
+Sep 2026
+
+Oct 2026
+
+Sources: Eurostat via StockAnalysis, Trading Economics and Admiral Markets (October final core 2.6%; January 1.7% and core 2.2% via
+Euronews).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S SECOND INFLATION SHOCK
+
+1 OF 7
+
+1.0 The Shock: Energy Again
+
+energy
++21%
+
+Four years after 2022
+
+Europe began 2026 with inflation below target: 1.7% in January, the lowest since 2024. The strikes on
+Iran in March and the disruption of Hormuz traffic changed that: Brent rose above $109 and briefly
+near $120, and euro-area energy prices were 21.0% higher in October than a year earlier. Headline
+inflation rose to 3.8% in September and 4.0% in October, the highest since September 2023, and the
+ECB expects it to stay above 4% for some months before falling quickly from early spring. Producer
+prices, a leading indicator for consumer goods, rose 2.5% in a single month in September and 11.1%
+on the year. Core inflation has moved less: 2.6% in October, with services at 3.3% and non-energy
+goods at 1.2%, which is why Lagarde said she sees no second-round effects beyond what the ECB
+already projects. The comparison with 2022 is instructive: then, euro-area inflation peaked above 10%
+after Russia’s invasion of Ukraine, and the ECB was slow to react; this time the shock is smaller, the
+ECB moved earlier, and Lagarde has argued Europe is better positioned thanks to stronger policy
+responses.
+Exhibit 1. Euro -area inflation by component , October 2026 (%)
+
+an energy shock first
+
+Euro-area inflation by component, October (%)
+24.0%
+
+21.0%
+
+20.0%
+16.0%
+12.0%
+8.0%
+
+3.3%
+
+4.0%
+
+2.6%
+
+4.0%
+1.2%
+
+0.0%
+
+Energy
+
+Services
+
+Core
+
+Non-energy goods
+
+Headline
+
+Sources: Eurostat final October data via Trading Economics and StockAnalysis.
+
+2.0 The ECB: A Third Hike in December
+
+Real rates still negative
+
+The ECB raised its deposit rate in June and September, from 2.0% to 2.50%, and held at its 29 October
+meeting, when Lagarde said the Council had debated whether a hike was appropriate. A Reuters poll of
+71 economists expects a 25 basis point hike to 2.75% on 17 December, money markets price it at about
+90%, and €STR forwards imply a deposit rate near 3.25% by late 2027. Even after a December hike,
+the real policy rate measured against headline inflation would be about −1.25 points, and close to zero
+against core, which means policy is still only mildly restrictive. Wellington Management’s Fabio
+Balboni described the December move as almost on autopilot. The constraint is growth: in March the
+ECB cut its 2026 growth forecast to 0.9%, and slowing services activity combined with sticky services
+prices is, in one analyst’s words, a stagflationary mix. New staff projections on 17 December will show
+whether the ECB sees inflation falling fast enough to stop. Reports this year that Lagarde could leave
+before her term ends in October 2027 add a leadership question.
+Exhibit 2. ECB deposit rate path (%)
+
+third hike of the year
+
+ECB deposit rate (%)
+4.00%
+
+3.25%
+3.00%
+2.00%
+
+2.00%
+
+2.50%
+
+2.25%
+
+2.75%
+
+1.00%
+0.00%
+
+Early 2026
+
+After June
+
+After September
+
+17 Dec (expected)
+
+Late 2027 (market)
+
+Sources: Admiral Markets (2.50% after June and September hikes; 2.75% expected; €STR forwards ~3.25% by late 2027); Trading
+Economics (2.0% early 2026).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S SECOND INFLATION SHOCK
+
+2 OF 7
+
+2.50% →
+2.75%
+
+Exhibit 3. Euro -area consumer inflation expectations (%)
+Euro-area consumer inflation expectations, Sep 2026 (%)
+4.0%
+
+3.1%
+
+above 2% at every horizon
+
+2.9%
+
+3.0%
+
+2.5%
+
+2.0%
+1.0%
+0.0%
+
+1-year
+
+3-year
+
+5-year
+
+Source: ECB Consumer Expectations Survey via Trading Economics (September 2026).
+
+2.5 Growth: A Euro Area in Two Speeds
+
++0.4% q/q
+
+Spain up, France down
+
+Growth has held up better than inflation might suggest. Eurostat confirmed that euro-area GDP grew
+0.4% in the third quarter and 1.3% on the year, the strongest annual rate in over a year, but the average
+hides a sharp divergence. Spain grew 0.6% on the quarter and 2.7% on the year, the best among large
+members. Germany grew 0.2%, better than the stagnation the Bundesbank had expected, although
+exports slowed, investment fell and low Rhine water levels and energy costs weighed.
+Italy stagnated and France contracted 0.1%, with annual growth of only 0.7%. France combines the
+weakest growth with the widest bond spread, which is what makes its fiscal arithmetic so difficult:
+when nominal growth is low, interest costs can exceed it, and debt rises without a primary surplus.
+For the ECB, a growing but uneven economy argues for one more hike rather than a long series.
+Exhibit 4. GDP growth by country , Q3 2026 (%)
+Q3 2026, q/q (%)
+
+Spain leads, France shrin
+
+Q3 2026, y/y (%)
++2.7%
+
++2.5%
+
++1.3%
+
++1.5%
++0.5%
+
++0.4%
+
++1.2%
++0.8%
+
++0.6%
++0.2%
+
++0.7%
+
++0.0%
+-0.1%
+
+-0.5%
+
+Euro area
+
+Spain
+
+Germany
+
+Italy
+
+France
+
+Source: Eurostat (13 Nov 2026) via MLQ and Trading Economics; Destatis.
+
+3.0 France: The New Periphery
+
+56bp →
+176bp
+
+A spread at its widest since 2011
+
+The most important European market story of 2026 is France. The spread between ten-year French
+bonds (OATs) and German Bunds rose from about 56 basis points in January to 176 basis points at the
+open on 23 October, the widest since November 2011, according to Newsquawk data cited by Admiral
+Markets, and the ten-year OAT yield rose above 5%, its highest since 2002. Since the Hormuz crisis
+began, French ten-year yields have risen about 150 basis points against 115 for the US, 132 for Italy
+and 83 for Germany, according to Allianz.
+The causes are domestic: public debt has risen from about 98% of GDP in 2019 to 119%, the deficit is
+forecast at 5.4% of GDP in 2026, the 2027 budget targets 5.0% and Fitch estimates a cumulative
+adjustment of about 3.5% of GDP is needed to stabilise debt; political paralysis ahead of the 2027
+presidential election, with a possible run-off between the RN and LFI, deters long-term investors.
+France now trades wider than Italy, a reversal of the usual hierarchy, but contagion has been limited:
+year to date, spreads widened 93 basis points for France, 60 for Italy and only 26 for Spain, according
+to JPMorgan. S&P reviews France’s rating on 27 November.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S SECOND INFLATION SHOCK
+
+3 OF 7
+
+Exhibit 5. Change in 10-year spreads over Bunds in 2026 (basis points )
+
++100bp
+
+Change in 10-year spread over Bunds, 2026 to 28 Oct (bp)
++93bp
+
+France is the new periphery
+
++80bp
+
++60bp
+
++60bp
++40bp
+
++26bp
+
++20bp
++0bp
+
+France (OAT)
+
+Italy (BTP)
+
+Spain (Bono)
+
+Source: J.P. Morgan Asset Management (28 Oct 2026).
+
+Exhibit A. France’s fiscal arithmetic
+
+Measure
+
+Value
+
+Source
+
+Public debt
+
+119% of GDP (98% in 2019)
+
+ING; Allianz
+
+2026 deficit
+
+5.4% of GDP
+
+government revision cited by Fitch
+
+2027 budget target
+
+5.0% of GDP
+
+draft budget
+
+Adjustment to stabilise debt
+
+~3.5% of GDP, cumulative
+
+Fitch
+
+Primary surplus needed
+
+~1% of GDP
+
+Goldman Sachs
+
+10-year OAT yield
+
+above 5% (highest since 2002)
+
+Trading Economics
+
+Sources as listed.
+
+Several factors distinguish 2026 from 2011. French banks hold less of their own government’s debt,
+the ECB has a backstop, its Transmission Protection Instrument, for countries facing disorderly
+spreads, and France’s debt remains lower than Italy’s or Greece’s. EFG International argues the spread
+already prices a negative political outlook while solvency risks are limited. But Aberdeen’s danger
+zone, a spread of 200-250 basis points moving disorderly, is not far away, and Allianz sees 175-200
+basis points in an adverse scenario. For the euro area, a French bond crisis would be the first test of the
+TPI, with consequences for the euro and for every other indebted member.
+
+3.5 2011-12 vs 2026
+
+Why this is not yet a euro crisis
+
+The comparison with the euro crisis helps calibrate the risk. At the height of that crisis, Spain’s tenyear spread over Germany reached about 640 basis points in July 2012 and Italy’s about 575 in
+November 2011, while France’s peaked near 190; the crisis eased only after Mario Draghi pledged on
+26 July 2012 to do ‘whatever it takes’ to preserve the euro. Today the roles have reversed: France is the
+stressed credit at around 150-176 basis points, Italy is around 115 and Spain near 65. The ECB also has
+more tools, including the Transmission Protection Instrument created in 2022 for countries whose
+spreads widen in a disorderly way despite sound policies. The open question is whether France
+qualifies, given its fiscal record, which is why markets watch the budget and ratings so closely.
+Exhibit B. Euro crisis peaks vs 2026
+
+Country
+
+Crisis peak spread vs Bund
+
+2026 level (approx.)
+
+Spain
+
+~640bp (Jul 2012)
+
+~65bp (early Oct)
+
+Italy
+
+~575bp (Nov 2011)
+
+~115bp (early Oct)
+
+France
+
+~190bp (Nov 2011)
+
+~150-176bp (Oct)
+
+ECB backstop
+
+OMT announced after ‘whatever it takes’ (2012)
+
+TPI (since 2022)
+
+Sources: historical spreads widely reported; 2026 levels from Aberdeen, Admiral Markets and ZeroHedge. Approximate.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+not 2011,
+yet
+
+EUROPE’S SECOND INFLATION SHOCK
+
+4 OF 7
+
+640bp vs
+~65bp
+
+4.0 Spain: Hotter Prices, Stronger Growth
+
+IPC 4.9%
+
+What the euro-area story means at home
+
+Spain sits between the two European stories. Its inflation is higher than the euro-area average: the INE
+confirmed annual CPI at 4.9% in October, unchanged from September and the highest since February
+2023, with core inflation at 3.1% and energy up 20.9%; the harmonised index also stood at 4.9%.
+CaixaBank Research expects inflation to stay above 4% in November and December and sees upside
+risks to its 2026-27 forecasts, noting that measures excluding energy remain tight. But Spain’s
+economy is far stronger than France’s: real GDP grew 0.6% in the third quarter and 2.7% on the year,
+nominal GDP 5.9%, with domestic demand and exports, up 3.6% on the year, both contributing; the
+OECD projects 2.6% growth for 2026. Spain’s bond spread has widened only about 26 basis points this
+year and, at around 65 basis points in early October, sits well below France’s, a reversal of the 2012
+hierarchy. For households, the implications are mixed: savings lose value quickly with inflation near
+5%, variable-rate mortgages linked to Euribor reflect the ECB’s hikes and expectations of more, while
+employment and nominal incomes benefit from stronger growth.
+Exhibit 6. Spain vs the euro area , October 2026 (%)
+Spain, October (%)
+
+Spain runs hotter
+
+Euro area, October (%)
+
+24.0%
+
+20.9%
+
+21.0%
+
+20.0%
+16.0%
+12.0%
+8.0%
+
+4.9%
+
+4.0%
+
+4.0%
+
+3.1%
+
+2.6%
+
+0.0%
+
+Headline
+
+Core
+
+Energy
+
+Sources: INE (Spain CPI, core and energy via CaixaBank Research); Eurostat (euro area).
+
+Exhibit C. Spain’s key indicators
+
+Indicator
+
+Latest
+
+Source
+
+CPI (Oct)
+
+4.9% (highest since Feb 2023)
+
+INE
+
+Core CPI (Oct)
+
+3.1%
+
+INE
+
+HICP (Oct)
+
+4.9%
+
+INE
+
+Energy prices (Oct)
+
++20.9% y/y
+
+CaixaBank Research
+
+Real GDP (Q3)
+
++0.6% q/q; +2.7% y/y
+
+INE
+
+Nominal GDP (Q3)
+
++5.9% y/y
+
+INE
+
+Exports (Q3)
+
++3.6% y/y
+
+INE
+
+10-yr spread vs Bund
+
+~65bp (early Oct); +26bp in 2026
+
+Aberdeen; JPMorgan
+
+Sources as listed.
+
+4.5 Your Mortgage and Your Savings
+
++€87/month
+
+What the ECB means for Spanish households
+
+Most variable-rate mortgages in Spain are linked to the 12-month Euribor, which reflects where
+markets expect ECB rates to be. Its monthly average has risen by about a point this year, from 2.245%
+in January to 3.239% in October, with November running near 3.30%, the highest of the year, against
+2.217% a year earlier. On our arithmetic, a €150,000 mortgage over 25 years at Euribor plus 0.75
+points costs about €709 a month at last November’s Euribor and about €796 at this month’s, roughly
+€87 more a month, or about €1046 a year, at an annual review; if further ECB hikes pushed Euribor to
+3.75%, the payment would rise to about €834. Savers face the mirror image: with inflation at 4.9%,
+money held in accounts paying little or nothing loses close to 5% of its purchasing power a year, about
+€490 on every €10,000. Fixed-rate borrowers are protected for now, and banks have increased the
+appeal of fixed and mixed products as Euribor has risen.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S SECOND INFLATION SHOCK
+
+5 OF 7
+
+Exhibit 7. 12-month Euribor , monthly average (%)
+
++1 point in 2026
+
+12-month Euribor, monthly average (%)
+4.00%
+
+3.25%
+
+3.24%
+
+3.30%
+
+Sep 2026
+
+Oct 2026
+
+Nov 2026 (prov.)
+
+3.00%
+
+2.25%
+
+2.22%
+
+Jan 2026
+
+Feb 2026
+
+2.00%
+1.00%
+0.00%
+
+Sources: Banco de España via Rankia, Gibobs and euribor.com.es (Jan 2.245%, Feb 2.221%, Sep 3.247%, Oct 3.239%; Nov provisional
+~3.30%).
+
+Exhibit 8. Monthly payment on a €150,000, 25-year mortgage at Euribor + 0.75 points (€, Andra Markets
+estimate )
+Monthly payment, €150,000, 25 years, Euribor + 0.75 (€)
+€900
+€800
+€700
+€600
+€500
+€400
+€300
+€200
+€100
+€0
+
+€834
+
+Nov 2026: 3.30%
+
+If Euribor 3.75%
+
+€709
+
+Nov 2025: 2.22%
+
++€87 a month
+
+€796
+
+Source: Andra Markets arithmetic (standard annuity formula, 300 monthly payments). Illustrative; actual terms vary.
+
+5.0 The Euro and Global Spillovers
+
+Weak currency, imported inflation
+
+The euro has weakened against the dollar, touching a 2026 low near 1.0953 last week as the dollar
+rallied on Fed hike expectations and safe-haven demand, even though the ECB is also tightening
+(Andra Markets 2026-138). A weaker euro raises the cost of imports priced in dollars, including
+energy, adding to inflation. The ECB and the Fed are moving in the same direction, but the Fed’s
+higher starting rate keeps the interest-rate gap in the dollar’s favour. Lower oil prices, Brent around
+$90 after a 20% fall in November, are Europe’s best hope: because the euro-area shock is so energyheavy, a sustained fall in oil would bring headline inflation down faster than in the US, where tariffs
+and AI demand play a larger role (Andra Markets 2026-140).
+
+6.0 What to Watch
+
+1.0953
+
+December decides the year
+
+Exhibit D. Calendar
+
+Date
+
+Event
+
+Why it matters
+
+27 Nov
+
+S&P rating review of France
+
+spread direction
+
+1 Dec
+
+euro-area November flash HICP
+
+last data before the ECB
+
+9 Dec
+
+Fed decision
+
+EUR/USD
+
+17 Dec
+
+ECB decision and new projections
+
+third hike; guidance for 2027
+
+Late Dec
+
+Spain November CPI (final)
+
+whether >4% persists
+
+2027
+
+French presidential election
+
+fiscal path
+
+Andra Markets selection.
+
+7.0 Our Reading
+
+An energy shock with a fiscal fault line
+
+Europe’s 2026 inflation is mostly an imported energy shock layered on modest core pressure, which
+gives the ECB room to hike once more in December and then pause if oil keeps falling. The danger lies
+elsewhere: France’s fiscal and political problems have turned the euro area’s second-largest economy
+into its weakest bond credit, and its spread is close to levels that would test the ECB’s backstop. Spain
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S SECOND INFLATION SHOCK
+
+6 OF 7
+
+the verdict
+
+illustrates the other side of the euro area: higher inflation than average, but stronger growth, healthier
+public finances relative to its past and a spread that has barely moved. For Spanish households and
+savers, the near-term reality is inflation near 5% and rising rates; for investors, the key variables are
+oil, the French budget and the ECB’s guidance on 17 December. This is analysis, not investment
+advice.
+
+reading: an imported energy shock, a third ECB hike and a French fiscal
+fault line; Spain runs hotter but stronger
+Methodology and Source Notes
+Method. This report draws on Eurostat, ECB, INE and Bundesbank data and statements, and analysis from CaixaBank Research, J.P.
+Morgan Asset Management, Allianz Research, Aberdeen, EFG International, Fitch and ING (as cited), Wellington Management and
+Reuters polls, as reported by Yahoo Finance, StockAnalysis, Trading Economics, Admiral Markets, Euronews, Rankia, ZeroHedge
+and TradingNews, as of 24 November 2026. Not investment advice. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. Eurostat; ECB; INE; Bundesbank; CaixaBank Research; J.P. Morgan AM; Allianz Research; Aberdeen; EFG
+International; Fitch; ING; Wellington; Reuters; Yahoo Finance; StockAnalysis; Trading Economics; Admiral Markets; Euronews;
+Rankia; ZeroHedge; TradingNews; Andra Markets 2026-138 and 2026-140.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S SECOND INFLATION SHOCK
+
+7 OF 7

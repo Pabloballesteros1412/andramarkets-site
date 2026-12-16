@@ -1,0 +1,803 @@
+Andra Markets · Global Markets Research
+US Equities · Software and cloud
+
+Thematic Research
+Report No. 2026-227 · Tuesday, 15 December 2026
+
+Analysis · Q1 FY2027 results of 28 October and the 10-Q
+
+Microsoft in 2026: Azure Grows
+48%, the Shares Fall 23%
+Microsoft reported its best quarter in years in October, reached a record on 4 November
+and has since lost almost a quarter of its value. This report reads the fiscal first quarter of
+2027: Azure, a $677 billion backlog, a capital bill that doubled, the OpenAI ledger, Copilot
+pricing and a share whose multiple has fallen by a third.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Microsoft’s results have rarely been better and its shares have rarely fallen
+Azure
++48%
+
+faster. In the quarter to September revenue rose 19% to $92.3 billion, Azure 48% to $33.2 billion and
+the commercial backlog 73% to $677 billion, and the company still produced $18.6 billion of free cash
+flow while doubling its capital spending to $39.4 billion. The shares rose to a record $555.80 on 4
+November, then fell 23.0% to $428.19 on 14 December, in the AI sell-off and after a report that
+OpenAI’s growth had stalled; they are down 11.5% this year against 2.0% for the S&P 500. The
+market is no longer pricing Microsoft on what it earns but on whom it depends. At 22 times trailing
+earnings, against 34 at the start of the year, the multiple now prices more risk than the accounts show.
+Microsoft, from 4 Nov
+
+Azure revenue, Q1 FY27
+
+high
+
++48%
+
+−23.0%
+$428.19 on 14 Dec;
+−11.5% in 2026
+
+Commercial backlog
+(RPO)
+
+22.4x
+34.4x at the end of 2025;
+23.7x ex-OpenAI
+
++73%; about 30% due
+within 12 months
+
+Exhibit 1. Microsoft against the S&P 500 and the Nasdaq 100 in 2026 (31 December 2025 = 100), with the gap to the
+S&P 500 in points
+MICROSOFT (R1) 88.5
+
+S&P 500 (R1) 102.0
+
+NASDAQ 100 (R1) 102.8
+
+29 Jan: −10.0%
+
+120.0
+110.0
+102.8
+102.0
+
+100.0
+
+90.0
+88.5
+80.0
+
+30 Jul: +15.5%
+
+gap now
+−13.5 pts
+
+Microsoft minus S&P 500 (pts)
+
+0
+−20
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-14DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, MSFT, the S&P 500 and the Nasdaq 100, 31 December 2025 to 14 December 2026. Lower panel:
+Microsoft minus the S&P 500, points. Andra Markets arithmetic.
+
+1.0 The Quarter That Did Not Count
+revenue
+$92.3bn, +19%
+
+Fiscal Q1 2027, to 30 September
+
+By any of the usual measures the quarter reported on 28 October was excellent. Revenue rose 19% to
+$92,279 million, operating income 21% to $45.9 billion and the operating margin to 49.8%. Net
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FCF still
++$18.6bn
+
+Price to trailing earnings
+
+$677bn
+
+$33.2bn; guide 49% to
+50% for Q2
+
+MSFT −23.0%
+from 4 Nov high
+
+MICROSOFT IN 2026
+
+1 OF 6
+
+record close
+4 Nov, $555.80
+
+income rose 32% to $36.6 billion and diluted earnings per share to $4.92, flattered by the comparison:
+a year earlier Microsoft booked $4.1 billion of losses on its OpenAI investment, this time $272 million
+of gains. Excluding OpenAI, as Microsoft now does in its own non-GAAP figures, earnings per share
+rose 18% to $4.89. The Microsoft Cloud brought in $63.9 billion, up 30%, though its gross margin
+slipped to 66% as Azure, the lower-margin part, grew fastest. The shares barely moved: they rose about
+4% after hours and closed 0.2% lower the next day.
+
+op. income
+$45.9bn, +21%
+
+Exhibit 2. Revenue by product line, fiscal Q1 2027: change on a year earlier (%)
+Windows OEM and devices
+
+Azure +$10.8bn
+Windows −$1.0bn
+
+−22.0%
+
+Productivity and server licensing
+
+−3.1%
+
+XBOX
+
+−2.3%
++4.3%
+
+Frontier and support
+
++9.1%
+
+Industry solutions
+
++10.3%
+
+Search and advertising
+
++17.2%
+
+Microsoft 365 cloud
+
++18.8%
+
+Total
+
++48.2%
+
+Azure
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Microsoft Form 10-Q for the quarter ended 30 September 2026 (revenue by product and service). Andra Markets arithmetic.
+
+Agents and Infra
+83% of revenue
+
+Microsoft reorganised itself in September into two segments, and the new split makes the company
+easier to read. Agents and Infra, which holds Azure, Microsoft 365, GitHub and the AI products, grew
+25% to $76.8 billion and earned $40.6 billion of operating income. Devices and Consumer, which
+holds Windows, Xbox, search and the consumer subscriptions, shrank 3% to $15.5 billion, with
+Windows licences sold to PC makers down 22% as memory prices squeezed the PC market (Andra
+Markets 2026-75). Azure, at $33.2 billion, disclosed in dollars for the first time, is now Microsoft’s
+largest single business, about 36% of revenue. Headcount fell 2% in the year.
+
+Windows OEM
+−22%
+
+Exhibit A. The two new segments, fiscal Q1 2027 against Q1 2026 ($ million)
+
+Segment
+
+Revenue
+
+Year ago
+
+Change
+
+Op. income
+
+Year ago
+
+Margin
+
+Agents and Infra
+
+76,795
+
+61,672
+
++24.5%
+
+40,558
+
+32,718
+
+52.8%
+
+Devices and Consumer
+
+15,484
+
+16,001
+
+−3.2%
+
+5,357
+
+5,243
+
+34.6%
+
+Total
+
+92,279
+
+77,673
+
++18.8%
+
+45,915
+
+37,961
+
+49.8%
+
+Source: Microsoft Form 10-Q for the quarter ended 30 September 2026 (segment results; prior periods recast to the segments announced
+in September 2026). Andra Markets arithmetic.
+
+2.0 Azure and the Backlog
+RPO $677bn
++73%
+
+Demand still exceeds supply
+
+Azure accelerated from 43% the quarter before to 48%, ahead of the roughly 45% Microsoft had
+guided, and the chief financial officer, Amy Hood, guided the December quarter to 49% to 50% at
+constant currency and total revenue to $96.0 to $97.1 billion, saying demand still exceeds supply. The
+order book supports her. Commercial remaining performance obligations, contracted revenue not yet
+recognised, rose 73% to $677 billion, with a weighted average duration of about 2.3 years and about
+30% due within twelve months, roughly $200 billion. The twelve-month portion alone is about threefifths of last fiscal year’s revenue, though Microsoft does not say how much of it is OpenAI’s, and
+commercial bookings fell 12% against last year’s large OpenAI commitments.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MICROSOFT IN 2026
+
+2 OF 6
+
+Q2 guide: Azure
+49% to 50%
+
+Exhibit 3. Quarterly revenue and purchases of property and equipment ($bn), September 2024 to September 2026
+quarters
+
+Revenue
+100
+80
+
+92
+
+90
+
+83
+
+81
+
+78
+
+76
+
+70
+
+70
+
+66
+
+capex 43% of
+revenue, from 23%
+
+Purchases of property and equipment
+
+60
+40
+20
+0
+
+15
+
+16
+
+17
+
+17
+
+19
+
+Sep 24
+
+Dec 24
+
+Mar 25
+
+Jun 25
+
+Sep 25
+
+30
+
+31
+
+Dec 25
+
+Mar 26
+
+36
+
+Jun 26
+
+39
+
+Sep 26
+
+Sources: Microsoft Forms 10-Q and 10-K via SEC EDGAR; quarters named by calendar month-end (fiscal Q1 2027 is September 2026).
+Capex is cash additions to property and equipment, excluding finance leases.
+
+3.0 Capex and Capacity
+capex $39.4bn
++103%
+
+A bill that doubled in a year
+
+Microsoft’s cash purchases of property and equipment rose 103% to $39.4 billion in the quarter, 43%
+of revenue against 25% a year earlier and 23% two years ago, and about $45.2 billion once finance
+leases are added. That was below the $50 billion it had guided, because deliveries of third-party
+capacity slipped into 2027; management said about three-quarters of the spending went on short-lived
+assets, the servers and chips, and that calendar 2026 spending should be ‘approximately $170 billion’,
+with the December quarter ‘over $50 billion’ (Andra Markets 2026-178). Property and equipment on
+the balance sheet reached $346.8 billion, up $33.8 billion in three months, and depreciation and
+amortisation rose 44% to $11.7 billion. The depreciation bill grows slower than the spending today and
+faster tomorrow.
+
+CY26 ≈ $170bn
+incl. leases
+
+Exhibit B. Three fiscal years of the build-out ($ billion, years to June)
+
+Fiscal year
+
+Revenue
+
+Operating income
+
+Net income
+
+Capex
+
+Capex / revenue
+
+2024
+
+245.1
+
+109.4
+
+88.1
+
+44.5
+
+18.1%
+
+2025
+
+281.7
+
+128.5
+
+101.8
+
+64.6
+
+22.9%
+
+2026
+
+331.8
+
+155.2
+
+133.7
+
+115.9
+
+34.9%
+
+Q1 2027
+
+92.3
+
+45.9
+
+36.6
+
+39.4
+
+42.7%
+
+Source: Microsoft Forms 10-K and 10-Q via SEC EDGAR (XBRL). Capex is cash additions to property and equipment, excluding finance
+leases. Andra Markets arithmetic.
+
+FCF $18.6bn
+in Q1
+
+What sets Microsoft apart from the other hyperscalers is that it still pays for the build-out from its own
+cash. Operating cash flow of $58.0 billion left $18.6 billion of free cash flow in the quarter, when
+Alphabet’s was negative and Amazon’s negative over twelve months, and management expects to stay
+free cash flow positive in fiscal 2027. It paid $6.8 billion of dividends, now $0.98 a share a quarter,
+and bought back only $4.4 billion of stock, against $5.7 billion a year earlier. It also returned to the
+bond market for the first time since 2017, with $25 billion of notes priced on 29 October; the ten-year
+pays 5.55%, a full point less than Meta’s (Andra Markets 2026-178).
+
+4.0 The OpenAI Ledger
+OpenAI revenue
+$10.0bn, ≈11%
+
+Customer, investee, risk
+
+The 10-Q puts numbers on a relationship the market has started to fear. Microsoft owns about 24% of
+OpenAI on an as-converted basis and accounts for it under the equity method, which is why its losses
+and gains run through Microsoft’s other income. Because OpenAI is now a related party, Microsoft
+must also disclose what it sells to it: $10.0 billion of revenue in the quarter, including revenue-sharing
+payments, about 11% of the total, and receivables from OpenAI of $7.2 billion, up from $6.0 billion in
+June. It has committed $13.0 billion to the investment, of which $12.0 billion is funded. A customer
+that supplies a tenth of revenue, owes $7.2 billion and is a quarter owned is a concentration, however
+good the contracts are. When a Korean report on 4 December said OpenAI’s revenue growth had
+stalled, Microsoft lost 3.7% that day and 8.7% in the week (Andra Markets 2026-212).
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+$25bn of bonds
+10y at 5.55%
+
+MICROSOFT IN 2026
+
+3 OF 6
+
+stake ≈ 24%
+equity method
+
+Exhibit C. Microsoft and OpenAI in the accounts
+
+Item
+
+Q1 FY27 Comparison
+
+Ownership, as-converted
+
+≈ 24% equity method
+
+Revenue from OpenAI arrangements
+
+$10.0bn ≈ 11% of total revenue
+
+Receivables from OpenAI
+
+$7.2bn $6.0bn at 30 June 2026
+
+Funding committed / funded
+
+$13.0bn / $12.0bn $1.0bn still to fund
+
+Net gain (loss) on OpenAI investments
+
++$272m −$4.1bn in Q1 FY26
+
+Effect on net income / diluted EPS
+
++$207m / +$0.03 −$3.1bn / −$0.41 a year earlier
+
+Source: Microsoft Form 10-Q for the quarter ended 30 September 2026 (Notes on investments, related parties and other income; MD&A).
+Andra Markets arithmetic for the revenue share.
+
+4.5 Copilot: Price, Not Seats
+M365 commercial
+cloud +17%
+
+The monetisation question
+
+Copilot is paying through the price list rather than the head count. Microsoft 365 commercial cloud
+revenue rose 17% while paid seats grew only 5%, and the 10-Q credits ‘higher revenue per user’, the
+upsell to Microsoft 365 Copilot and the E5 and E7 suites, and usage-based GitHub Copilot. Paid
+Copilot seats passed 30 million in June and the $99-a-month E7 bundle is selling in millions of seats,
+according to the call (Andra Markets 2026-73). That is the model the software industry is being sorted
+by this year: companies that charge per seat have lost 39.5% while those that charge for use have
+gained (Andra Markets 2026-185). Microsoft sits in both camps, which is one reason its shares fell less
+than the seat sellers and more than the platforms.
+
+5.0 The Share After the AI Sell-Off
+4 Nov +6.7%
+record
+
+seats +5%
+
+From record to correction in six weeks
+
+Microsoft’s fall began on the day of its record. On 4 November, after the Democratic sweep of
+Congress and local votes against new data centres, investors bought the companies that already own
+capacity, and Microsoft rose 6.7% to $555.80 (Andra Markets 2026-209). The next day the AI trade
+broke and it lost 3.6%; it fell 2.8% on 20 November, when the S&P 500 entered a correction, 3.7% on
+the OpenAI report of 4 December and 4.0% on 9 December. From the record to 14 December it is
+down 23.0%, against 8.7% for the Nasdaq 100 and 4.8% for Apple and Amazon; only Nvidia, down
+38.2%, has done worse among the stocks in Exhibit 4.
+
+Nasdaq 100
+−8.7% since
+
+Exhibit 4. Change from 4 November to 14 December 2026, largest US technology stocks and indices (%)
+Nvidia
+
+second-worst
+of the giants
+
+−38.2%
+−23.0%
+
+Microsoft
+S&P 500
+
+−9.2%
+
+Nasdaq 100
+
+−8.7%
+−7.7%
+
+Alphabet
+Apple
+
+−4.8%
+
+Amazon
+
+−4.8%
++4.6%
+
+Meta
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
+Source: Yahoo Finance daily closes, 4 November and 14 December 2026. Andra Markets arithmetic.
+
+P/E 22.4x
+from 34.4x
+
+The fall has cut the multiple by a third. At $428.19 it trades at 22.4 times trailing diluted earnings of
+$19.15, or 23.7 times the $18.04 that excludes OpenAI, against 34.4 times at the end of 2025 and about
+31 times on the adjusted measure at the record. Apple, whose earnings grew more slowly, trades at 37
+times (Andra Markets 2026-226). The market value of $3.18 trillion is about $950 billion below the
+peak. Investors are pricing Microsoft as if the backlog were a credit exposure to OpenAI, when most of
+it is not.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MICROSOFT IN 2026
+
+4 OF 6
+
+adj. 23.7x
+
+Exhibit D. Microsoft valuation at 14 December 2026
+
+Measure or date
+
+Value or event
+
+Note
+
+Close, 14 Dec
+
+$428.19
+
+−11.5% in 2026; −23.0% from 4 Nov
+
+Market value
+
+$3.18tn
+
+7.43bn shares outstanding
+
+Trailing EPS, GAAP / ex-OpenAI
+
+$19.15 / $18.04
+
+four quarters to Sep 2026
+
+Price / trailing EPS
+
+22.4x / 23.7x
+
+34.4x (GAAP) on 31 Dec 2025
+
+Dividend yield
+
+0.9%
+
+$0.98 a quarter
+
+Free cash flow, Q1 FY27
+
+$18.6bn
+
+operating cash $58.0bn less capex $39.4bn
+
+Sources: Yahoo Finance closes; Microsoft 8-K exhibits 99.1 (January, April, July and October 2026) and Form 10-Q via SEC EDGAR;
+Andra Markets arithmetic.
+
+Exhibit 5. Microsoft and Apple over two years (31 December 2024 = 100)
+MICROSOFT (R1) 102
+
+two years:
+MSFT +1.6%
+AAPL +32.8%
+
+APPLE (R1) 133
+
+two years of AI spending, flat
+
+140
+133
+
+130
+120
+110
+
+102
+
+100
+90
+80
+70
+
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 31DEC2024-14DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2024 to 14 December 2026. Andra Markets arithmetic.
+
+5.5 What to Watch
+Q2 capex
+> $50bn
+
+January decides
+
+The December quarter is the test of the case. Microsoft has guided revenue of $96.0 to $97.1 billion,
+Azure growth of 49% to 50% at constant currency and capital spending of more than $50 billion
+including leases. The numbers that matter most are free cash flow after that spending, any change in
+the share of the backlog tied to OpenAI, and the first guide for capital spending in fiscal 2028, which
+the market will compare with Alphabet’s and Amazon’s promises to spend more in 2027.
+Exhibit E. The calendar for Microsoft shares
+
+Date
+
+Event
+
+Why it matters
+
+17 Dec 2026
+
+Micron results
+
+memory prices: PCs and servers
+
+27 Jan 2027
+
+Federal Reserve decision
+
+two more hikes pencilled in for 2027
+
+Late January
+
+Microsoft Q2 FY27 results
+
+Azure 49-50%; capex > $50bn; FCF
+
+Late January
+
+Alphabet, Amazon, Meta results
+
+first 2027 capex guides
+
+Open
+
+OpenAI funding and revenue
+
+a tenth of Microsoft’s revenue
+
+Sources: Microsoft 28 October call as reported; Andra Markets 2026-154 and 2026-178. Results dates are expected, not yet announced.
+
+6.0 Our Reading
+add MSFT on
+weakness
+
+The best accounts at the worst price
+
+We think the market has thrown Microsoft out with the AI trade. It is the only hyperscaler still paying
+for its spending from cash, its backlog grew 73% in a year, its margin rose in a quarter of record
+spending and its multiple has fallen by a third. We would add to Microsoft on weakness, with one
+condition: the January results must show Azure growth of 49% or more and free cash flow still positive
+after a December quarter of more than $50 billion of spending. The risk is OpenAI. A customer that
+brings a tenth of revenue and depends on raising money could shrink its orders if its own growth stalls,
+and Microsoft does not tell investors how much of the $677 billion would go with it.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MICROSOFT IN 2026
+
+5 OF 6
+
+risk: OpenAI
+funding
+
+reading: the accounts are the best of the hyperscalers, the share prices
+the openai risk. add on weakness if january shows azure ≥49% and free
+cash flow still positive
+Methodology and Source Notes
+Method. This report is based on Microsoft’s fiscal first-quarter 2027 results release (8-K exhibit 99.1, 28 October 2026), its Form 10Q for the quarter ended 30 September 2026, its earlier 2026 results releases for the non-GAAP earnings per share, and Forms 10-K
+and 10-Q via SEC EDGAR (XBRL). The December-quarter guidance (revenue, Azure growth, capex over $50 billion and about $170
+billion for calendar 2026), the share of short-lived assets, capex including finance leases, commercial bookings, the Copilot seat count
+and the E7 comments are from the 28 October call as reported in the press and in Andra Markets 2026-73 and 2026-178, and are not
+checked against an official transcript; the after-hours move is approximate. The bond terms are from Andra Markets 2026-178. Share
+prices are Yahoo Finance daily closes; price-to-earnings ratios use trailing diluted earnings per share. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice. Data as of 15 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Microsoft Corporation (8-K, 10-Q, 10-K via SEC EDGAR); Apple Inc. (10-K); SiliconANGLE; Zacks; Yahoo
+Finance; Andra Markets 2026-73, 2026-75, 2026-178, 2026-185, 2026-209, 2026-212 and 2026-226.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MICROSOFT IN 2026
+
+6 OF 6

@@ -180,6 +180,8 @@ def git(*args):
 
 
 def push_main(message):
+    import report_text
+    report_text.main()   # the text the MCP server reads, for every report without it
     git("add", "-A", "data/reports")
     if not git("status", "--porcelain", "data/reports"):
         return False

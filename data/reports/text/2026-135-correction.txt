@@ -1,0 +1,601 @@
+A ndra M arkets · G lobal M arkets R esearch
+Markets · Weekly Review & Outlook
+
+Thematic Research
+
+Report No. 2026-135 · Sunday, 22 November 2026
+
+W eekly R eview · W eek 47
+
+Correction: The AI Sell-Off
+Takes the S&P 500 Down 8.6%
+in a Week, and What We Expect
+in a Short Holiday Week
+The S&P 500 fell 3.7% on Friday to 6,910, its seventh straight loss and a close in
+correction territory, capping its worst week since April 2025, as Nvidia dropped 14% on a
+reported SEC accounting probe and chip stocks had their worst week since 2001. This
+report explains what drove the sell-off, what the cross-asset moves reveal, and what we
+expect in a Thanksgiving-shortened week dominated by PCE inflation, Dell’s results and
+Nvidia’s governance deadlines.
+Global Markets Research · Global Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Friday turned a slide into a correction: the S&P 500 lost 3.7% to 6,910.39, about
+
+liquidation
+
+12% below its 6 October record, the Dow 1.9% and the Nasdaq 5.3%, erasing its gains for the year.
+The semiconductor index fell 10.7% on the day and 17.1% for the week, its worst since 2001, after
+Reuters reported that SEC enforcement staff are examining Nvidia’s accounting; Nvidia fell 14% to
+$125.53, down about 47% from its record. Anthropic lost 8.5% to $88.91 in its first full session. The
+pattern across assets, gold, silver, copper and bitcoin falling with stocks while Treasuries rallied, points
+to forced selling and de-leveraging rather than a simple rotation. For the week ahead, our base case is a
+volatile, holiday-thinned market in which an oversold rebound is possible but fragile, with
+Wednesday’s PCE inflation data and Tuesday’s Dell results as the main tests. The market now doubts
+the financing of the AI build-out more than its demand.
+
+correction
+
+S&P 500, F ri
+
+N asdaq
+
+N vidia
+
+VIX
+
+6,910.39
+
+−5.28%
+
+$125.53
+
+35.89
+
+−3.7%; −8.6% week
+
+negative for 2026
+
+−14%; −47% from record
+
+highest close since March
+
+Exhibit 1. Friday 20 November : index and stock moves (%)
+Dow
+
+-1.93%
+
+Russell 2000
+
+-2.76%
+
+S&P 500
+
+-3.70%
+
+Nasdaq
+
+-5.28%
+
+Anthropic
+
+Friday
+
+-8.50%
+
+Semiconductor index
+
+-10.73%
+
+AMD
+
+-13.25%
+
+Micron
+
+-13.89%
+
+Nvidia
+
+-14.01%
+-16%
+
+-14%
+
+-12%
+
+-10%
+
+-8%
+
+-6%
+
+-4%
+
+-2%
+
+0%
+
+Sources: Reuters via Yahoo Finance; Capp Notes; The Closing Print; StockInvest.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CORRECTION
+
+1 OF 5
+
+1.0 What Happened on Friday
+
+the day
+
+From AI hangover to correction
+
+The selling began in Asia, where Korea’s Kospi fell almost 4% with SK Hynix down 6%, spread to
+Europe, where chip stocks such as ASML led the region lower, and accelerated in New York. Nvidia
+was already down more than 6% when Reuters reported, citing two people briefed on the matter, that
+SEC enforcement staff are scrutinising potential accounting issues at the company; Reuters could not
+say which issues or when the inquiry began, the New York Times said it is at an early stage and may
+not lead to charges, and neither Nvidia nor the SEC commented. The stock closed down 14.01% at
+$125.53, its worst day since January 2025 and seventh straight loss, falling to fourth place among the
+most valuable US companies. The rest of the chip complex followed: AMD fell 13.3%, Micron 13.9%,
+Sandisk 16.1%, Broadcom double digits, and Western Digital and Seagate about 12%. Anthropic,
+which had closed its debut 17% above its offer, fell 8.5% to $88.91 after touching $83.05 and an
+initiation at Neutral by Seaport Research. By the close the S&P 500 was down 3.7% at 6,910.39, its
+seventh straight loss and longest losing streak since February 2020, the Dow down 949.73 points at
+48,147.33 and the Nasdaq down 5.28% at 22,617.73; only consumer staples rose, and decliners
+outnumbered advancers 376 to 123 in the S&P 500.
+Exhibit 2. The S&P 500’s seven -day slide , final week (close )
+
+seven straight losses
+
+S&P 500 close
+8,000
+
+7,562
+7,417
+
+7,500
+
+7,341
+
+7,324
+7,176
+6,910
+
+7,000
+
+6,500
+
+Fri 13
+
+Mon 16
+
+Tue 17
+
+Wed 18
+
+Thu 19
+
+Fri 20
+
+Sources: Benson Kong investing preview (daily closes); Reuters (Friday).
+
+2.0 The Week in Context
+
+The worst week since April 2025
+
+For the week the S&P 500 lost 8.6%, the Nasdaq 10.0%, the Dow 8.0% and the Russell 2000 7.5%.
+The catalysts were layered: on Monday, a single-source report that Google cut about a million
+Broadcom-designed TPUs from its 2027 plans and a bearish TrendForce note on 2027 NAND hit
+chips; on Tuesday Nvidia’s strong results and raised outlook did not stop the slide (Andra Markets
+2026-125); on Wednesday the Fed’s minutes showed almost all officials expecting more hikes (2026129); on Thursday Anthropic’s record IPO drew cash out of other AI stocks and a short seller targeted
+AMD (2026-130 and 2026-133); and on Friday the SEC report hit Nvidia. Economic data also
+softened: jobless claims rose to 203,000 and the Philadelphia Fed manufacturing index fell to 6.3, its
+lowest since May. Tech-sector valuations entered Friday at their lowest forward price-earnings ratio
+since March 2020, according to FactSet, a sign of how far the de-rating has gone.
+Exhibit 3. Weekly change , 16-20 November (%)
+Dow
+Russell 2000
+
+-8.02%
+
+nothing was a hedge except bonds
+
+S&P 500
+
+-7.48%
+-8.61%
+
+Nasdaq
+
+-10.02%
+
+Gold
+
+-9.50%
+
+Bitcoin
+
+-9.60%
+
+Semiconductor index
+
+-17.10%
+-19%
+
+-16%
+
+-13%
+
+-10%
+
+-7%
+
+-4%
+
+-1%
+
+Sources: AP via StockInvest and The Closing Print (indices); SSBCrack/Reuters (semiconductor index); Alphaseeker and David Lin
+Report (gold, bitcoin).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CORRECTION
+
+2 OF 5
+
+−8.6%
+
+3.0 What the Cross-Asset Moves Tell Us
+
+no hedge but
+bonds
+
+Selling to raise cash
+
+The most important signal on Friday came from outside equities. Treasuries rallied hard: the two-year
+yield fell about 13 basis points to 4.65%, roughly three times its average daily move this year, the fiveyear 16 basis points and the ten-year 10 to 13 basis points to about 4.92-4.95%, its biggest one-day fall
+in about a month; for the week, two-year yields fell 25 basis points and ten-year yields 23. But
+traditional havens failed: gold fell about 4.6% on the day to around $3,515, a 14-month low, and
+roughly 9.5% for the week; silver fell more than 7%, copper entered a bear market and bitcoin broke
+below $60,000 for the first time since July, with more than $500 million of leveraged positions
+liquidated in four hours. When assets that usually diversify each other fall together while only
+government bonds rise, investors are typically selling what they can to raise cash or meet margin calls,
+which is what several desks described as liquidation rather than rotation. The VIX closed at 35.89, its
+highest close since March. Liquidation phases can end abruptly once forced selling is exhausted, but
+they can also feed on themselves while volatility rises.
+Exhibit 4. Treasury yield moves on Friday (basis points )
+Treasury yield change on Friday (bp)
+0.0bp
+-5.0bp
+
+-6.8bp
+
+-10.0bp
+-15.0bp
+
+-10.4bp
+-13.2bp
+-16.0bp
+
+-20.0bp
+
+2-year
+
+5-year
+
+10-year
+
+30-year
+
+Sources: SSBCrack/Reuters (2-, 10-, 30-year); Yahoo Finance (5-year). Other sources cite 12-13bp for the 10-year.
+
+Exhibit 5. How far it has fallen (%)
+Drawdown (%)
+-5.0%
+-15.0%
+
+-11.9%
+-20.0%
+
+-25.0%
+-35.0%
+-45.0%
+
+-47.5%
+
+-55.0%
+
+S&P 500 vs 6 Oct record
+
+Nvidia vs 6 Oct record
+
+Bear-market threshold (−20%)
+
+Sources: Andra Markets arithmetic from the 6 Oct S&P 500 record (7,844.67) and Nvidia’s record close ($239.24, USA Herald).
+
+4.0 The Week Ahead
+
+A short week with a heavy Wednesday
+
+US markets trade normally Monday to Wednesday, close on Thursday for Thanksgiving and close
+early, at 1 p.m., on Friday. Monday brings flash November PMIs and Hewlett Packard Enterprise’s
+results. Tuesday is the busiest earnings day: Best Buy, Dollar Tree, Burlington and Dick’s will show
+the health of the consumer before Black Friday, and after the close Dell, HP, Workday and Autodesk
+report; Dell, expected to post earnings of about $6.61 a share against $2.59 a year earlier and to guide
+revenue growth of about 60%, is the week’s key read on AI-server demand. Wednesday concentrates
+the macro risk: the October PCE price index, expected at 0.3% month on month for both headline and
+core, with core rising to 3.2% on the year; the second estimate of third-quarter GDP, expected at 3.5%;
+durable goods, jobless claims and the Fed’s Beige Book. Beyond the calendar, Treasury Secretary
+Bessent’s ten-day deadline for Nvidia’s board falls around 25 November, MSCI removes Strategy from
+its indexes at the close on 30 November, and Jensen Huang’s congressional interview is on 1
+December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CORRECTION
+
+3 OF 5
+
+3.5 days
+
+Exhibit 6. Wednesday ’s key data : previous vs consensus (%)
+Previous (%)
+
+Wednesday decides the tone
+
+Consensus (%)
+
+4.0
+
+3.6
+
+3.8
+
+3.1
+
+3.4
+
+3.2
+
+3.5
+
+3.0
+
+2.0
+
+1.0
+
+0.5
+
+0.3
+
+0.3
+
+0.3
+
+0.0
+
+Headline PCE m/m
+
+Core PCE m/m
+
+Headline PCE y/y
+
+Core PCE y/y
+
+Q3 GDP (2nd est.)
+
+Sources: CMC Markets; Trading Economics; Benson Kong preview.
+
+Exhibit A. Calendar, 23-27 November
+
+Day
+
+Data / events
+
+Earnings
+
+Mon
+23
+
+flash PMIs; $69B 2-year auction
+
+HPE, Zoom (after close)
+
+Tue 24
+
+consumer confidence
+
+Best Buy, Dollar Tree, ADI, Medtronic (am); Dell, HP,
+Workday, Autodesk (pm)
+
+Wed
+25
+
+PCE, Q3 GDP (2nd), durable goods, claims,
+Beige Book
+
+Deere (am)
+
+Thu 26
+
+US markets closed (Thanksgiving)
+
+—
+
+Fri 27
+
+early close 1 p.m.; Black Friday
+
+—
+
+~25
+Nov
+
+Bessent deadline for Nvidia board
+
+—
+
+30 Nov
+
+Strategy leaves MSCI indexes
+
+—
+
+1 Dec
+
+Huang House interview
+
+—
+
+Sources: Nacionale; Schwab; Investrade; CMC Markets; Andra Markets 2026-120 and 2026-132.
+
+5.0 What We Expect
+
+our view
+
+Base case and alternatives
+
+Our base case is a volatile week in which the market attempts a rebound but struggles to sustain it.
+Several conditions favour a bounce: seven straight losses and a VIX near 36 leave the market deeply
+oversold; the fall in Treasury yields eases one of the pressures of recent weeks; tech valuations are the
+lowest since 2020; Thanksgiving week has often been calm and positive historically; and month-end
+rebalancing by pension funds, which must buy equities after a sharp fall to restore target weights, could
+add demand into the 30 November close. Against that, the drivers of the sell-off are not resolved: the
+Nvidia investigations are widening rather than narrowing, the AI capex debate has shifted to financing
+(Andra Markets 2026-126), the Fed is expected to hike in December, and liquidation phases rarely end
+on schedule. Thin holiday trading can also exaggerate moves in both directions. Wednesday’s PCE data
+are the pivot: a core reading at or below 0.3% would support the view that a December hike could be
+the last, while a hotter print would revive talk of 50 basis points and pressure growth stocks again.
+Dell’s results on Tuesday will show whether AI-server orders remain strong, which matters more for
+sentiment now than any single Nvidia headline.
+Exhibit B. Andra Markets scenarios for the week
+
+Scenario
+
+What would drive it
+
+What it would look like
+
+Relief rally (base
+case)
+
+oversold conditions; soft PCE; solid Dell;
+month-end rebalancing
+
+S&P recovers part of the week’s loss; chips
+bounce sharply; VIX eases
+
+Choppy range
+
+mixed data; no new Nvidia news; thin trading
+
+large intraday swings around 6,800-7,100
+
+Further
+liquidation
+
+hot PCE; Dell or HPE disappoint; new Nvidia
+or AI-credit headlines
+
+S&P tests 6,600-6,700; bear-market talk in
+Nasdaq-100
+
+Andra Markets scenarios and levels are illustrative and not forecasts; no probabilities assigned. Not a recommendation on any security.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CORRECTION
+
+4 OF 5
+
+Exhibit C. Signposts to watch
+
+Signal
+
+Constructive
+
+Concerning
+
+VIX
+
+back below 30
+
+above 40
+
+Semiconductor index
+
+holds Friday’s low
+
+new lows on volume
+
+Treasury 2-year
+
+stable or lower after PCE
+
+sharp rise on hot PCE
+
+Bitcoin, gold
+
+stabilise
+
+further liquidation
+
+Nvidia
+
+clarity from the board by ~25 Nov
+
+new investigation headlines
+
+Breadth
+
+more advancers than decliners
+
+staples-only leadership
+
+Andra Markets selection.
+
+6.0 Our Reading
+
+A financing scare, not yet a demand collapse
+
+This correction began with Nvidia’s governance crisis and has become a broader reassessment of how
+the AI build-out is financed: independent forecasters have cut capex projections, the Fed has flagged
+opaque AI debt, investors have rotated into the few perceived winners and away from leveraged
+suppliers, and now the largest AI company faces scrutiny of its accounting. Demand data, Nvidia’s
+results, CoreWeave’s backlog and record chip sales, remain strong, which is why we see this as a
+financing and confidence shock rather than a collapse in end demand. Such shocks can produce sharp
+rebounds, and the week ahead has the ingredients for one, but the signposts above, especially PCE
+inflation and the semiconductor index, will tell whether a rebound can last. This is analysis, not
+investment advice.
+
+reading: a liquidation-driven correction in a short holiday week. a
+rebound is likely to be attempted; PCE on Wednesday and Dell on
+Tuesday decide whether it holds
+Methodology and Source Notes
+Method. This review uses closing data and reporting from Reuters (via Yahoo Finance), AP (via StockInvest), CNN, CNBC, Forbes,
+the New York Times and Financial Times as reported, Capp Notes, The Closing Print, SSBCrack, Yahoo Finance, Quantisnow, CNT
+Trading, Alphaseeker, David Lin Report, Open Outcry, Schwab, CMC Markets, Trading Economics, Nacionale, Investrade and earlier
+Andra Markets reports, as of 22 November 2026. Scenarios and levels are illustrative. Disclosure: Andra Markets prepares its research
+with the assistance of Claude, developed by Anthropic, whose shares are discussed. Not investment advice. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Reuters; AP; CNN; CNBC; Forbes; New York Times and FT (as reported); Capp Notes; The Closing Print;
+SSBCrack; Yahoo Finance; Quantisnow; CNT Trading; Alphaseeker; David Lin Report; Open Outcry; Schwab; CMC Markets;
+Trading Economics; Nacionale; Investrade; Andra Markets 2026-120, 2026-125, 2026-126, 2026-129, 2026-130, 2026-132 and 2026133.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CORRECTION
+
+5 OF 5
+
+the verdict

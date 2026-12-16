@@ -1,0 +1,453 @@
+A ndra M arkets · G lobal M arkets R esearch
+Technology · Export Controls
+
+Thematic Research
+
+Report No. 2026-149 · Saturday, 28 November 2026
+
+T hematic R esearch · N vidia and C hina
+
+Too Big to Smuggle: Nvidia’s
+Most Restricted Racks Turn Up
+in Shanghai, Pledged as Loan
+Collateral
+Chinese loan filings reviewed by Bloomberg show a GB300 NVL72 rack, 72 of Nvidia’s
+most advanced chips, installed at a Shanghai data centre linked to Alice Huang and
+pledged to secure a ¥96 million bank loan. A second firm listed a GB200 server for a ¥90
+million loan, and the same bank lent ¥200 million against restricted Nvidia chips to a third.
+This report sets out what the filings show and do not show, why they matter for US export
+controls, and what they mean for Nvidia days before Jensen Huang testifies to Congress.
+Global Markets Research · Technology Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Bloomberg reported on Friday 27 November that two Chinese companies
+
+proof
+no
+Megaspeed
+sent it
+
+three loans,
+one bank twice
+
+installed Nvidia Blackwell hardware at the Yangtze River Delta Project, a Shanghai data centre linked
+to Alice Huang, the founder of Singapore-based Megaspeed. Shanghai Shuoyao pledged a GB300
+NVL72 rack, identified by its serial number in documents filed with regulators in November, as
+collateral for a ¥96 million loan, about $14 million, from Shanghai Innovation Bank; Shanghai Kezhan
+described a GB200 server at the same site in paperwork for a ¥90 million loan in late 2025. Blackwell
+chips require a US licence to reach China. Bloomberg says it has no evidence that Megaspeed itself
+sent the hardware; Megaspeed denies wrongdoing, and neither Megaspeed nor Nvidia answered
+questions about how the rack entered China. The filings are the first public documentation that
+restricted Blackwell-class hardware has reached China. Nvidia rose only 0.8% on Friday, lagging a
+broad chip rally. The question is no longer whether controlled chips reach China, but who knew.
+C hips in one rack
+
+C ollateral loan
+
+L oans found
+
+H uang testifies
+
+72
+
+¥96m
+
+3
+
+3 Dec
+
+GB300 NVL72
+
+≈ $14 million
+
+¥386m in total
+
+Senate Banking
+
+first public
+evidence
+
+Exhibit 1. Loans secured on restricted Nvidia hardware in Shanghai , as reported by Bloomberg (¥ million )
+
+GB300 rack
+
+GB200 server
+
+chips (model not given)
+¥200m
+
+¥200m
+¥160m
+
+¥96m
+
+¥120m
+¥90m
+
+¥80m
+¥40m
+Shanghai Shuoyao
+
+Shanghai Kezhan
+
+Shanghai Longjie
+
+¥0m
+
+Source: Bloomberg via Quartz, The Next Web, Yahoo Finance and Free Malaysia Today, 27-28 November 2026. Shuoyao and Longjie
+loans from Shanghai Innovation Bank; Kezhan’s loan from a leasing company Bloomberg could not reach. Total of ¥386m is Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOO BIG TO SMUGGLE
+
+1 OF 4
+
+¥386m against
+restricted
+hardware
+
+1.0 What the Filings Show
+
+built by
+Gigabyte
+
+The evidence is documentary rather than physical. Shanghai Shuoyao gave Shanghai Innovation Bank
+the serial number of a GB300 NVL72 rack, one of Nvidia’s most powerful products, containing 72
+Blackwell Ultra chips, in documents submitted to Chinese regulators in November. Forensic tracing of
+the serial number links the rack to Gigabyte, the Taiwanese company that assembles Nvidia chips into
+servers and racks; Gigabyte declined to say who it first sold the hardware to, citing company policy.
+Shanghai Kezhan, whose parent company is based in Tokyo, listed a GB200 server in paperwork for a
+¥90 million loan in late 2025. Shanghai Innovation Bank also lent ¥200 million to a company called
+Shanghai Longjie, again with restricted Nvidia chips as collateral. On our arithmetic the three loans
+total about ¥386 million. Bloomberg could not reach the leasing company that lent to Kezhan or the
+bank. A bank accepted American hardware that cannot legally be in China as security for a loan, which
+says something about how openly the trade operates.
+
+1.5 Who Is Who
+
+7Road:
+16.7% of Kezhan
+
+rule since
+19 Nov
+
+State-linked banks and restricted collateral
+
+One of the most significant details is about Chinese finance rather than American enforcement. The
+filings suggest that some Chinese lenders, including state-linked institutions, were aware that restricted
+Nvidia hardware was in the country and were willing to accept it as collateral, Yahoo Finance reports
+from the Bloomberg story. Collateral requires a valuation and usually an inspection, so a lender that
+takes a GB300 rack as security has, in effect, documented and priced it. For Washington this offers a
+paper trail that smuggling cases rarely have. For Beijing, it suggests the market for restricted compute
+is mature enough to be financed by banks, at the same moment its State Council is promising support
+to domestic chipmakers whose shares rose a record 17.6% on Friday (Andra Markets 2026-147).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Nvidia approval
+in four days
+
+The ‘too big to smuggle’ argument
+
+Nvidia’s defence against smuggling claims has rested partly on physics. Jensen Huang has argued that
+Blackwell racks would not fit in a pocket or a backpack, the point being that a system weighing well
+over a tonne and requiring liquid cooling and large power connections cannot move unnoticed. The
+Shanghai filings do not show how the rack travelled, but they show that it arrived, was installed and
+was registered with a regulator. That shifts the debate from whether smuggling at this scale is possible
+to where in the chain it happened: at the original sale, at an intermediary, or after delivery. It also
+strengthens the case behind the Commerce Department’s remote-access rule, in force since
+19 November, which requires licences for advanced chips sent to Malaysia, Singapore, Thailand,
+Indonesia and Brazil and for data centres serving Chinese companies (Andra Markets 2026-147). If
+racks can reach China physically, controls on where chips are sold matter as much as controls on where
+they are used. Nvidia has paused server shipments to the four Southeast Asian countries, according to
+the Financial Times, though it has not confirmed the halt.
+
+2.5 Chinese Lenders Knew
+
+¥200m to a
+third borrower
+
+Shuoyao, Kezhan and Megaspeed
+
+The connections run through the site and its tenants rather than through a single company. Shuoyao is
+active at the Yangtze River Delta Project and overlaps significantly with Megaspeed, according to
+Bloomberg; this month it confirmed it is one of Megaspeed’s service providers and described the
+relationship as “limited to ordinary commercial cooperation”. Alice Huang founded Megaspeed in
+2023, and the company won a coveted stamp of approval from Nvidia within four days of its creation
+and went on to become the chipmaker’s largest customer in Southeast Asia. Megaspeed’s original
+parent, the Chinese gaming company 7Road, obtained 16.7% of Shanghai Kezhan through a subsidiary
+it bought from Alice Huang in 2019. The US Commerce Department added Megaspeed units to its
+Entity List this week for diversion risk, along with an Alibaba subsidiary (Andra Markets 2026-147).
+US intelligence officials suspect Alice Huang is an agent of Beijing’s spy agencies, according to
+reporting cited by Quartz; China’s Foreign Ministry has called the allegation unsubstantiated. Jensen
+Huang resigned as chief executive on 12 November after reports of two extramarital affairs, one with
+Alice Huang, and was reinstated on 23 November (Andra Markets 2026-138).
+
+2.0 Why It Matters for Export Controls
+
+‘pocket or
+backpack’
+
+A serial number, a bank and a data centre
+
+TOO BIG TO SMUGGLE
+
+2 OF 4
+
+collateral =
+a valuation
+
+Exhibit 2. Nvidia this week ($ per share )
+
+Friday: +0.8%, weak most of the day
+$165.05
+
+$155.38
+
+$149.30
+
+$150.49
+
+Tue 24
+
+Wed 25
+
+Fri 27
+
+$125.53
+
+Fri 20 Nov
+
+Mon 23
+
+$180
+$160
+$140
+$120
+$100
+$80
+$60
+$40
+$20
+$0
+
+Sources: closes via CNBC, Reuters and The Glass Desk; Friday 20 November implied from Monday’s +31.48% gain. Nvidia rose 0.8% on
+Friday after falling nearly 3% early in the session.
+
+3.0 The Market Reaction
+
+SMH +4.17%,
+Nvidia +0.8%
+
+A lagging stock in a rallying sector
+
+Investors did not sell Nvidia on the report, but they did not buy it either. On a day when the
+semiconductor ETF SMH rose 4.17%, SanDisk 15.96% and Micron 7.60%, Nvidia fell nearly 3%
+early and closed +0.80% at $150.49, a session The Weekend Spread said was held back by the
+Bloomberg report on China GB300 hardware. The stock ended the week up 19.88% thanks to
+Monday’s reinstatement rally but remains 37.10% below its October record (Andra Markets 2026148). The relative weakness reflects a specific risk: unlike the broader chip trade, Nvidia faces federal
+and state investigations into its China exposure, including inquiries by the FBI, the SEC, the California
+attorney general and the Justice and Commerce departments, as listed by The Weekend Spread, and an
+evidence trail that keeps lengthening. Each new document lowers the value investors place on
+Monday’s reinstatement.
+
+3.5 The Political Thread
+
+Trump’s Nvidia trades and the testimony
+
+The story has acquired a political dimension that markets cannot easily price. BBC Verify found that
+President Trump’s investment portfolios bought or sold Nvidia shares at least 44 times between
+January and September 2026, with purchases disclosed at $5.2 million to $17 million and sales at $4.4
+million to $12 million, in a year when Trump says he “made the deal” to bring Huang back. Senator
+Ruben Gallego has called for an investigation. Huang appears before House committees behind closed
+doors on 1 December and testifies publicly to the Senate Banking Committee on 3 December, where
+the Shanghai filings, Megaspeed and the Southeast Asian channel are likely to be raised. A disclosure
+obligation also looms: Nvidia had not filed its quarterly report with the SEC as of last week (Andra
+Markets 2026-136).
+
+≥ 44 trades
+in 2026
+
+Exhibit 3. President Trump ’s disclosed Nvidia trades , January to September 2026 ($ million , disclosed
+ranges )
+
+Low end of disclosed range ($m)
+
+High end ($m)
+$17.0m
+
+at least 44 trades, Jan-Sep
+$12.0m
+
+$20m
+$15m
+$10m
+
+$5.2m
+
+$4.4m
+
+Purchases
+
+$5m
+
+Sales
+
+$0m
+
+Source: BBC Verify review of financial disclosures, as reported by FinanceFeeds, 27 November 2026. Disclosures give ranges, not exact
+amounts.
+
+4.0 What We Do Not Know
+
+Four open questions
+
+The report leaves important gaps, and the analysis should not run ahead of them. We do not know who
+first bought the rack from Gigabyte, or whether it was exported legally to a third country and moved
+later. We do not know whether Nvidia was aware of the end user; it has not answered. We do not know
+whether Megaspeed had any role: Bloomberg explicitly says it has no evidence that Megaspeed sent
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOO BIG TO SMUGGLE
+
+3 OF 4
+
+the gaps
+
+hardware to the site, and Shuoyao describes its ties as ordinary commercial cooperation. And we do not
+know how much Blackwell hardware is in China in total; a few loan filings are evidence of presence,
+not of scale. Investors should treat the story as raising the probability of penalties, licence restrictions
+and reputational costs, not as proof of corporate wrongdoing.
+
+5.0 Our Reading
+
+Evidence moves the burden
+
+For three years the argument over AI chips in China has been fought with estimates and allegations.
+Friday’s filings add something different: a serial number, a bank, a loan amount and a regulator’s file.
+They do not show who broke what rule, and Bloomberg is careful to say it has no evidence against
+Megaspeed. But they move the burden of explanation onto the supply chain and onto Nvidia, days
+before its reinstated chief executive testifies to Congress, in a week when Washington tightened
+controls and Nvidia paused shipments to Southeast Asia. For the market, the risk is less a single fine
+than a steady discount on Nvidia relative to the rest of the chip sector while the investigations run. This
+is analysis, not investment advice.
+Exhibit A. The hardware and the loans
+
+Borrower
+
+Hardware cited
+
+Loan
+
+Lender
+
+When filed
+
+Shanghai
+Shuoyao
+
+GB300 NVL72 rack (72
+Blackwell Ultra)
+
+¥96m (≈
+$14m)
+
+Shanghai Innovation
+Bank
+
+November
+2026
+
+Shanghai
+Kezhan
+
+GB200 server
+
+¥90m (≈
+$13.4m)
+
+Leasing company (not
+named)
+
+Late 2025
+
+Shanghai
+Longjie
+
+Restricted Nvidia chips
+
+¥200m
+
+Shanghai Innovation
+Bank
+
+Not stated
+
+Source: Bloomberg as relayed by Quartz, The Next Web, Venture Atlas and Free Malaysia Today.
+
+Exhibit B. Calendar
+
+Date
+
+Event
+
+Why it matters
+
+1 Dec
+
+Huang before House committees (closed)
+
+Megaspeed and China exposure
+
+3 Dec
+
+Huang testifies to Senate Banking
+
+first public testimony since reinstatement
+
+Mid-Jan 2027
+
+Comments due on the BIS remote-access rule
+
+scope of licences
+
+≈ 17 Feb 2027
+
+90-day licence window for cloud providers
+
+Southeast Asian shipments
+
+Sources: congressional schedules; BIS. Dates marked ≈ are Andra Markets arithmetic.
+
+reading: a serial number in a shanghai loan file does what years of
+estimates could not: it documents a restricted rack in china. it proves
+presence, not guilt, and it lands days before huang testifies
+Methodology and Source Notes
+Method. This report is based on Bloomberg’s report of 27 November 2026 on Chinese loan filings, as relayed by Quartz, The Next
+Web, Yahoo Finance, The Spokesman-Review, Free Malaysia Today, Venture Atlas and Ground News, with market data from Reuters
+and CNBC and BBC Verify’s review of presidential disclosures via FinanceFeeds. Andra Markets has not seen the filings. The
+companies named have either denied wrongdoing or not responded. Calculations marked Andra Markets arithmetic use rounded
+published figures. Data as of 28 November 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Bloomberg via Quartz, The Next Web, Yahoo Finance, The Spokesman-Review, Free Malaysia Today, Venture
+Atlas, Ground News and N Globe; Reuters; CNBC; The Weekend Spread; The Glass Desk; BBC Verify via FinanceFeeds; Andra
+Markets 2026-136, 2026-138, 2026-147 and 2026-148.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOO BIG TO SMUGGLE
+
+4 OF 4
+
+the verdict
