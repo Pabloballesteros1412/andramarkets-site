@@ -842,6 +842,41 @@
       "status": "published",
       "v": 2
     },
+    "17178872175": {
+      "created_at": "2026-12-18T00:13:32Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 50185731818,
+      "status": "rejected",
+      "v": 2
+    },
+    "17179051121": {
+      "created_at": "2026-12-18T00:08:28Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 50182583555,
+      "status": "rejected",
+      "v": 2
+    },
+    "17180392329": {
+      "created_at": "2026-12-18T00:35:20Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 50192923410,
+      "status": "rejected",
+      "v": 2
+    },
+    "17181742348": {
+      "created_at": "2026-12-18T00:57:56Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 50196411985,
+      "status": "rejected",
+      "v": 2
+    },
+    "17183945362": {
+      "created_at": "2026-12-18T01:15:42Z",
+      "date": "2026-12-17",
+      "run_id": 50198736654,
+      "status": "published",
+      "v": 2
+    },
     "9427841672": {
       "created_at": "2026-08-20T23:06:56Z",
       "date": "2026-08-20",
