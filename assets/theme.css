@@ -26,6 +26,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;ba
 .space__near{left:-56px;right:-56px;top:calc(-1*var(--t-near));height:calc(100% + var(--t-near));background:url("space-stars-near.webp") 0 0/var(--t-near) var(--t-near) repeat}
 @media (max-width:760px){.space{--t-far:720px;--t-near:980px}}
 html.has-space body::before{display:none}
+html:not(.has-space) .space{display:none}
 h1,h2{font-weight:700}h3,h4{font-weight:600}
 .page__title,.report__title,.section-title{font-weight:700!important;letter-spacing:-.038em!important}
 .page__body h2,.page h2{font-weight:600;letter-spacing:-.02em}

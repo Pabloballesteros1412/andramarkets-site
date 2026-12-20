@@ -9,6 +9,7 @@
 if (!document.getElementById("hf-landing")) return;
 const S = JSON.parse(document.getElementById("hf-landing").textContent), root = document.querySelector(".ls"), cv = document.getElementById("cv"), row = document.getElementById("row"), still = matchMedia("(prefers-reduced-motion: reduce)").matches, TAU = Math.PI * 2;
 const COL = ["236,240,244", "250,221,176", "250,194,137", "250,167,155", "250,154,191", "220,175,252", "174,190,252", "152,222,252"];
+const RGB = COL.map(c => `rgb(${c})`);   // the same colours as fill styles, their light set by globalAlpha
 // the agents: where each starts (x across, y up, z away) and the sections it feeds
 const SRC = [{n: "AIS", p: [4.4, 2.7, 0.6], to: [0]}, {n: "Orbit", p: [2.2, 3.8, 2.2], to: [1, 0, 7]}, {n: "Flight", p: [0.3, 3.0, 2.8], to: [2]},
   {n: "Crowd", p: [-5.0, 3.1, 1.6], to: [3, 4]}, {n: "Filings", p: [-1.9, 3.9, 2.4], to: [6, 5, 4]}, {n: "Grid", p: [-3.5, 2.3, 0.2], to: [7]}];
@@ -34,14 +35,21 @@ function size() { d = Math.min(2, devicePixelRatio || 1); W = cv.clientWidth; H 
 }
 
 function camera(T) { const Tg = [0, 1.25, .6], D = 12.2, c = Math.cos(pit), C = [Tg[0] + Math.sin(yaw) * c * D, Tg[1] + Math.sin(pit) * D, Tg[2] - Math.cos(yaw) * c * D], n = v => { const l = Math.hypot(...v); return v.map(x => x / l); }, fw = n([Tg[0] - C[0], Tg[1] - C[1], Tg[2] - C[2]]), rt = n([fw[2], 0, -fw[0]]), up = [rt[1] * fw[2] - rt[2] * fw[1], rt[2] * fw[0] - rt[0] * fw[2], rt[0] * fw[1] - rt[1] * fw[0]].map(x => -x), f = Math.min(H * 1.12, W * .74) * (G.narrow ? 1.22 : 1), cx = W / 2, cy = H * (G.narrow ? .66 : .4);
-  return p => { const v = [p[0] - C[0], p[1] - C[1], p[2] - C[2]], z = v[0] * fw[0] + v[1] * fw[1] + v[2] * fw[2]; return [cx + (v[0] * rt[0] + v[2] * rt[2]) / z * f, cy - (v[0] * up[0] + v[1] * up[1] + v[2] * up[2]) / z * f, z, f / z]; }; }
+  const P = p => { const v = [p[0] - C[0], p[1] - C[1], p[2] - C[2]], z = v[0] * fw[0] + v[1] * fw[1] + v[2] * fw[2]; return [cx + (v[0] * rt[0] + v[2] * rt[2]) / z * f, cy - (v[0] * up[0] + v[1] * up[1] + v[2] * up[2]) / z * f, z, f / z]; };
+  P.k = {C, fw, rt, up, f, cx, cy}; return P; }
 function frame(t) { requestAnimationFrame(frame); if (!G) return; const T = still ? 3 : (t - t0) / 1000, g = cv.getContext("2d"); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, W, H); for (let k = 0; k < 8; k++) { const w = hot < 0 ? 1 : hot === k ? 2 : .12; lit[k] += (w - lit[k]) * .12; }
   yaw += (ty + (still ? 0 : Math.sin(T * .13) * .1) - yaw) * .05; pit += (tp - pit) * .05; const P = camera(T); g.globalCompositeOperation = "lighter";
   // the ground: meridians and parallels, the land as points, the outlines over them
   g.lineWidth = .6; g.strokeStyle = "rgba(236,240,244,.075)"; g.beginPath(); for (let k = 0; k <= 12; k++) { const a = P(G3(k / 12, 0)), b = P(G3(k / 12, 1)); g.moveTo(a[0], a[1]); g.lineTo(b[0], b[1]); } for (const la of [-40, -20, 0, 20, 40, 60, 80]) { const v = (la + 56) / 136, a = P(G3(0, v)), b = P(G3(1, v)); g.moveTo(a[0], a[1]); g.lineTo(b[0], b[1]); } g.stroke();
-  for (let k = 0; k < LAND.length; k += 2) { const a = P(G3(LAND[k], LAND[k + 1])), sz = Math.max(.7, Math.min(2.2, a[3] / 62)); g.fillStyle = `rgba(214,222,232,${Math.min(.5, .1 + a[3] / 420)})`; g.fillRect(a[0] - sz / 2, a[1] - sz / 2, sz, sz); }
+  // the land's 4,000 points: P(G3(u, v)) worked out in place, the same sums, and their light as globalAlpha on one
+  // colour rather than a new colour string for each point in every frame
+  { const {C, fw, rt, up, f, cx, cy} = P.k, v1 = 0 - C[1]; g.fillStyle = "rgb(214,222,232)";
+    for (let k = 0; k < LAND.length; k += 2) { const v0 = (LAND[k] - .5) * GW - C[0], v2 = (LAND[k + 1] - .5) * GD + .6 - C[2], z = v0 * fw[0] + v1 * fw[1] + v2 * fw[2], s = f / z, sz = Math.max(.7, Math.min(2.2, s / 62));
+      g.globalAlpha = Math.min(.5, .1 + s / 420); g.fillRect(cx + (v0 * rt[0] + v2 * rt[2]) / z * f - sz / 2, cy - (v0 * up[0] + v1 * up[1] + v2 * up[2]) / z * f - sz / 2, sz, sz); }
+    g.globalAlpha = 1; }
   g.lineWidth = .7; for (const c of COAST) { const m = P(G3(c[0], c[1])); g.strokeStyle = `rgba(236,240,244,${Math.min(.34, .05 + m[3] / 520)})`; g.beginPath(); g.moveTo(m[0], m[1]); for (let k = 2; k < c.length; k += 2) { const q = P(G3(c[k], c[k + 1])); Math.abs(c[k] - c[k - 2]) > .3 ? g.moveTo(q[0], q[1]) : g.lineTo(q[0], q[1]); } g.stroke(); }
-  for (const p of DUST) { if (p[0] < 0 || p[0] > 1 || p[1] < 0 || p[1] > 1) continue; const a = P(G3(p[0], p[1])); g.fillStyle = `rgba(${COL[p[2]]},${Math.min(1, (.25 + p[3] * .6) * lit[p[2]] * (.7 + .3 * Math.sin(T * 1.4 + p[4])))})`; const s = (p[3] > .93 ? 2 : 1.1) * Math.min(1.6, a[3] / 60); g.fillRect(a[0], a[1], s, s); }
+  for (const p of DUST) { if (p[0] < 0 || p[0] > 1 || p[1] < 0 || p[1] > 1) continue; const a = P(G3(p[0], p[1])); g.fillStyle = RGB[p[2]]; g.globalAlpha = Math.min(1, (.25 + p[3] * .6) * lit[p[2]] * (.7 + .3 * Math.sin(T * 1.4 + p[4]))); const s = (p[3] > .93 ? 2 : 1.1) * Math.min(1.6, a[3] / 60); g.fillRect(a[0], a[1], s, s); }
+  g.globalAlpha = 1;
   const HP = HOT.map(p => G3(p[0], p[1])), AP = SRC.map((o, i) => still ? o.p : [o.p[0] + Math.sin(T * .17 * (1 + i * .13) + i * 2) * .8, o.p[1] + Math.sin(T * .5 + i * 1.7) * .08, o.p[2] + Math.cos(T * .13 * (1 + i * .17) + i) * .8]), EM = AP.map(p => [p[0], p[1] - .3, p[2]]);
   // the agents travel; the strands, in space: out of each agent, down through the air, onto its place on the ground
   for (const f of STR) { const e = EM[f.si], q = HP[f.ti], drop = e[1] - q[1], p0 = P(e), p3 = P([q[0] + f.c * .22, q[1], q[2] + f.e * .22]), p1 = P([e[0] + f.a * .7, e[1] - drop * .45, e[2] + f.b * .7]), p2 = P([q[0] + (e[0] - q[0]) * .2 + f.b * .5, q[1] + drop * .5 + f.a * .3, q[2] + (e[2] - q[2]) * .2 + f.e * .5]);

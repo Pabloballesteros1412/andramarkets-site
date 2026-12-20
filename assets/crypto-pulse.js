@@ -233,13 +233,17 @@
       x.fillStyle = "rgba(" + INK + ",.5)"; x.font = "11px Inter, sans-serif"; x.textAlign = "center"; x.fillText(fmt(S.height + 1), bx, by + B / 2 + 16);
     }
     var sec = Math.max(0, Math.floor((Date.now() - S.last) / 1000));
-    $("[data-pu=clock]").textContent = Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
+    var clk = $("[data-pu=clock]"), ct = Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
+    if (clk.textContent !== ct) clk.textContent = ct;   // once a second, not in every frame
   }
 
+  // drawn only while some of it is on screen: out of sight it waits, and goes on where it is when it comes back
+  var onScreen = true;
+  if (window.IntersectionObserver) new IntersectionObserver(function (e) { onScreen = e[e.length - 1].isIntersecting; }).observe(root);
   var raf = 0;
   function frame(now) {
     raf = 0;
-    if (!S.paused) draw(now);
+    if (!S.paused && onScreen) draw(now);
     if (RM) setTimeout(function () { raf = requestAnimationFrame(frame); }, 1000); else raf = requestAnimationFrame(frame);
   }
   function loop() {
