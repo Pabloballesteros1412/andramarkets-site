@@ -66,6 +66,7 @@ import page_firms  # noqa: E402
 import page_application_tracker  # noqa: E402
 import page_division_test  # noqa: E402
 import page_cv_builder  # noqa: E402
+import page_watchlist  # noqa: E402
 import page_hedgefund  # noqa: E402
 import i18n  # noqa: E402
 
@@ -4711,7 +4712,7 @@ def account_page():
     # each group goes straight to its map, as in the site header, not back to its screen on the homepage (owner, 7 Dec 2026)
     menu = "".join(f'<a href="../{GROUP_MAPS[key][0] if key in GROUP_MAPS else "#" + key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
-        ("Your interviews", "account/interviews/"), ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
+        ("Your watchlist", "watchlist/"), ("Your interviews", "account/interviews/"), ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
         ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
         ("Division test", "division-test/"), ("CV builder", "cv-builder/"), ("Forum", "forum/")))
     year = dt.datetime.now(dt.timezone.utc).year
@@ -6615,7 +6616,7 @@ def company_page(t, data, cal):
       <p class="co-quote"><span class="co-px"{ids("px")}>{price_txt(m["price"], cur)}</span><span class="co-chg"{ids("chg")}>{chg} <span data-i18n-run>on the day</span></span><span class="note__meta" data-i18n-run{ids("qmeta")}><span translate="no">{esc(t)}, {esc(rec.get("exchange") or "")}</span>. Close {day_med(d)}.</span></p>
       <p class="lede">{lede}</p>
       <div class="co-acts">
-        <button class="btn" type="button" data-soon="The portfolio monitor is coming soon: you will be able to follow {esc(name)} and your other holdings here.">Add to portfolio monitor</button>
+        <button class="btn" type="button" aria-pressed="false" data-wl="{esc(t)}" data-wl-name="{esc(name)}" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">Add to watchlist</button>
         <button class="btn btn--ghost" type="button" data-soon="Alerts are coming soon: you will get an email before and after {esc(name)}'s results.">Alert me on results</button>
         <p class="co-acts__status" role="status" aria-live="polite"></p>
       </div>
@@ -6707,7 +6708,7 @@ def company_page(t, data, cal):
     return shell(
         title=esc(co_title(name, t)),
         desc=esc(f"{co_short(name)} ({t}) stock: valuation, peers, revenue to profit and the share price against the market. {html.unescape(lede)}"),
-        body=body, home=base, base=base, path=f"companies/{co_slug(t)}/", scripts=("company.js", "profile.js") if live else ("company.js",),
+        body=body, home=base, base=base, path=f"companies/{co_slug(t)}/", scripts=("company.js", "profile.js", "league-api.js", "watchlist-btn.js") if live else ("company.js", "league-api.js", "watchlist-btn.js"),
         daily=True,  # its title and description are made of the company's name and figures: kept in English
     )
 
@@ -8005,7 +8006,6 @@ def live_page(companies):
         </div>
         <p class="lede" id="pf-lede"></p>
         <div class="co-acts">
-          <button class="btn" type="button" data-soon="The portfolio monitor is coming soon: you will be able to follow this company and your other holdings here.">Add to portfolio monitor</button>
           <button class="btn btn--ghost" type="button" data-soon="Alerts are coming soon: you will get an email before and after this company's results.">Alert me on results</button>
           <p class="co-acts__status" role="status" aria-live="polite"></p>
         </div>
@@ -8357,6 +8357,8 @@ def main():
         rec = dash_data.get(key)
         # A record cached before the pages existed has no history yet: pending until refetched.
         (folder / "index.html").write_text(dashboard_page(key, cat, name, desc, source, rec if rec and rec.get("detail") else None))
+    (OUT / "watchlist").mkdir(exist_ok=True)
+    (OUT / "watchlist" / "index.html").write_text(page_watchlist.page(sys.modules[__name__], risk, dash_data))
     if companies:
         (OUT / "companies").mkdir(exist_ok=True)
         (OUT / "companies" / "index.html").write_text(companies_index(companies))
@@ -8402,7 +8404,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "forum", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "forum", "watchlist", "tools-map", "research-map", "markets", "live-markets",
              "hedge-fund-data", "404.html") + i18n.OTHER
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.

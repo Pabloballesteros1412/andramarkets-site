@@ -74,6 +74,8 @@ tools/i18n_js/node_modules/
 /assets/i18n/
 /hedge-fund-data/
 /forum/
+/watchlist/
+/assets/watchlist-data.js
 
 # Filing text written for manual reading (scripts/filings/run.py --manual).
 /data/filings-manual/_text/

@@ -338,6 +338,14 @@ For now an account is the sign-in alone: what a reader keeps in the tools
 account, so they follow the reader across devices, is the next step and not
 built yet. Accounts are kept by Supabase Auth (README, Accounts).
 
+**Your watchlist** (owner, 20 Dec 2026; mock approved the same day: `docs/proposals/watchlist.html`)
+is the first thing kept only in the account: a reader adds the companies the site covers and the
+dashboards' indicators (indices, sectors, currencies, commodities, volatility, credit spreads,
+inflation), up to 50, from `watchlist/` or the "Add to watchlist" button of a company page. The page
+shows them at the last close, with no live prices: the companies as one line against the S&P 500,
+and a row each with its last 30 sessions and its moves over the day, a month and the year to date.
+It replaces the "portfolio monitor" the company pages promised. Nothing in it is advice.
+
 ### Leagues (owner, 2 Dec 2026)
 
 The first thing an account is for. The Trading Simulator's session of the day

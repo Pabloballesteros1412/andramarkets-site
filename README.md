@@ -547,6 +547,22 @@ Every page's head reads it before the first paint to say "Account" instead of
 need (below); the other tools still keep their data in the browser
 (PRODUCT.md, Accounts).
 
+### Your watchlist
+
+`watchlist/` (`tools/page_watchlist.py`, `assets/watchlist.js`, `assets/watchlist.css`) and the
+"Add to watchlist" button of every company page (`assets/watchlist-btn.js`) keep a reader's
+companies and indicators in the table `watchlist` of **`docs/watchlist.sql`**: row-level security
+on, a reader reads, adds and deletes only their own rows, at most 50 (a trigger refuses the 51st),
+gone with the account. **Run `docs/watchlist.sql` once in the SQL Editor**; until then the page
+says it is not open yet and the button cannot add.
+
+The build writes `assets/watchlist-data.js` (not versioned): every company of the risk tool with
+its latest close, and the dashboards' series from `.cache/dashboards/tiles.json` (an indicator's id
+is `<dashboard>:<symbol or name>`, so renaming a series on a dashboard changes its id and readers
+lose that row). The page rebuilds each company's prices in the browser from
+`assets/lab-risk-<market>.js` and that close, so nothing is fetched beyond the site and Supabase.
+The companies of `/companies/live/` (any US ticker) are not covered.
+
 ### Leagues
 
 `leagues/` (`leagues_page()` in `tools/build_site.py`, `assets/leagues.js`,
