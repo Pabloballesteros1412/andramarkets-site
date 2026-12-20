@@ -9526,7 +9526,7 @@ html.uni-on{overflow:hidden}
       <h2 class="wl-h">Companies</h2>
       <div class="co-tab__wrap">
         <table class="co-tab wl-tab">
-          <thead><tr><th scope="col">Company</th><th scope="col">Sector</th><th scope="col" class="num">Close</th><th scope="col" class="num">Day</th><th scope="col" class="num">1M</th><th scope="col" class="num">YTD</th><th scope="col" class="num"><span class="visually-hidden">Remove</span></th></tr></thead>
+          <thead><tr><th scope="col">Company</th><th scope="col">Sector</th><th scope="col" class="num wl-c2">30 days</th><th scope="col" class="num">Close</th><th scope="col" class="num">Day</th><th scope="col" class="num">1M</th><th scope="col" class="num">YTD</th><th scope="col" class="num"><span class="visually-hidden">Remove</span></th></tr></thead>
           <tbody data-body="co"></tbody>
         </table>
       </div>
@@ -9536,7 +9536,7 @@ html.uni-on{overflow:hidden}
       <h2 class="wl-h">Indicators</h2>
       <div class="co-tab__wrap">
         <table class="co-tab wl-tab">
-          <thead><tr><th scope="col">Indicator</th><th scope="col">Source</th><th scope="col" class="num">Level</th><th scope="col" class="num">Day</th><th scope="col" class="num">1M</th><th scope="col" class="num">YTD</th><th scope="col" class="num"><span class="visually-hidden">Remove</span></th></tr></thead>
+          <thead><tr><th scope="col">Indicator</th><th scope="col">Source</th><th scope="col" class="num wl-c2">30 days</th><th scope="col" class="num">Level</th><th scope="col" class="num">Day</th><th scope="col" class="num">1M</th><th scope="col" class="num">YTD</th><th scope="col" class="num"><span class="visually-hidden">Remove</span></th></tr></thead>
           <tbody data-body="ind"></tbody>
         </table>
       </div>
@@ -9552,7 +9552,7 @@ html.uni-on{overflow:hidden}
 .wl .co-tab th{border-bottom-color:var(--rule)}
 .wl-sky{position:relative;margin:clamp(12px,2.4vw,32px) 0 clamp(40px,5vw,64px)}
 .wl-sky .lens-h{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.wl-cv{display:block;width:100%;height:clamp(320px,40vw,500px);cursor:crosshair;outline:0}
+.wl-cv{display:block;width:100%;height:clamp(400px,52vw,660px);cursor:crosshair;outline:0}
 .wl-cv:focus-visible{outline:1px solid var(--rule-strong);outline-offset:6px}
 .wl-range{justify-content:center;margin-top:6px}
 .wl-add{margin-top:0}
@@ -9571,7 +9571,12 @@ html.uni-on{overflow:hidden}
 .wl-rm:hover{color:var(--ink)}
 .wl-tab .wl-on{display:block;font-size:.75rem;color:var(--ink-3)}
 .wl-src{margin-top:28px;max-width:80ch}
-@media (max-width:640px){.wl-tab .wl-c3,.wl-tab .wl-c4,.wl-tab .wl-c1{display:none}.wl-rm{opacity:1}}
+.wl-sp svg{display:block;width:96px;height:28px;margin-left:auto;overflow:visible}
+.wl-sp__g{fill:none;stroke:rgba(150,190,255,.28);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round;filter:blur(2px)}
+.wl-sp__l{fill:none;stroke:rgba(236,242,255,.85);stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round}
+.wl-sp__h{fill:rgba(170,205,255,.22)}
+.wl-sp__p{fill:#fff}
+@media (max-width:640px){.wl-tab .wl-c2,.wl-tab .wl-c3,.wl-tab .wl-c4,.wl-tab .wl-c1{display:none}.wl-rm{opacity:1}}
 /* the mock's own switch, not part of the design */
 .mock{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:4px;padding:6px;background:#111;border:1px solid #333;font:12px/1 Inter,sans-serif;z-index:60}
 .mock a{padding:7px 10px;color:#999;text-decoration:none}
@@ -9625,12 +9630,19 @@ html.uni-on{overflow:hidden}
     if (/^0(\.0+)?(%|bp| pt)$/.test(t)) return t;
     return '<span class="mv mv--' + (v > 0 ? "up" : "down") + '">' + (v > 0 ? "+" : MINUS) + t + "</span>";
   }
+  // the last 30 sessions as a small line of light, its last close a point
+  function spark(c) {
+    var p = c.p.slice(222), lo = Math.min.apply(null, p), hi = Math.max.apply(null, p), h = hi - lo || 1;
+    var pts = p.map(function (v, i) { return [(2 + i / 30 * 88).toFixed(1), (24 - (v - lo) / h * 20).toFixed(1)]; });
+    var d = pts.map(function (q, i) { return (i ? "L" : "M") + q[0] + " " + q[1]; }).join(" "), e = pts[30];
+    return '<svg viewBox="0 0 96 28" aria-hidden="true"><path class="wl-sp__g" d="' + d + '"/><path class="wl-sp__l" d="' + d + '"/><circle class="wl-sp__h" cx="' + e[0] + '" cy="' + e[1] + '" r="5"/><circle class="wl-sp__p" cx="' + e[0] + '" cy="' + e[1] + '" r="1.8"/></svg>';
+  }
   function row(c) {
     var x = '<td class="num wl-x"><button type="button" class="wl-rm" data-rm="' + c.id + '" aria-label="Remove ' + c.n + '">Remove</button></td>';
     var day = c.u === "pt" ? mv(c.d, "pt") + '<span class="wl-on">on Oct</span>' : mv(c.d, c.u);
     var level = lvl(c) + (c.mo ? '<span class="wl-on">' + c.mo + "</span>" : "");
     var first = c.k === "co" ? '<td class="co-tab__name"><a href="#">' + c.n + "</a><span>" + c.t + "</span></td>" : '<td class="co-tab__name"><a href="#">' + c.n + "</a></td>";
-    return "<tr>" + first + '<td class="co-tab__sec wl-c1">' + (c.sec || c.src) + '</td><td class="num">' + level + '</td><td class="num">' + day +
+    return "<tr>" + first + '<td class="co-tab__sec wl-c1">' + (c.sec || c.src) + '</td><td class="num wl-c2 wl-sp">' + spark(c) + '</td><td class="num">' + level + '</td><td class="num">' + day +
       '</td><td class="num wl-c3">' + mv(c.m, c.u) + '</td><td class="num wl-c4">' + mv(c.y, c.u === "pt" ? "pt" : c.u) + "</td>" + x + "</tr>";
   }
   function draw() {
@@ -9755,13 +9767,13 @@ html.uni-on{overflow:hidden}
     // your line: light added in layers, a wide soft glow, a near glow, a bright core that grows brighter towards the head
     ctx.save(); ctx.globalCompositeOperation = "lighter"; reveal(); ctx.lineJoin = ctx.lineCap = "round";
     var gh = ctx.createLinearGradient(PA[0][0], 0, hx, 0);
-    [[16, 12, "rgba(110,160,255,", .16], [6, 4, "rgba(150,190,255,", .38], [2.4, 1.2, "rgba(210,226,255,", .7]].forEach(function (L) {
+    [[26, 18, "rgba(110,160,255,", .22], [9, 6, "rgba(150,190,255,", .5], [3.2, 1.6, "rgba(210,226,255,", .85]].forEach(function (L) {
       ctx.filter = "blur(" + L[1] + "px)"; ctx.lineWidth = L[0];
       var g = ctx.createLinearGradient(PA[0][0], 0, hx, 0); g.addColorStop(0, L[2] + L[3] * .25 + ")"); g.addColorStop(.7, L[2] + L[3] * .7 + ")"); g.addColorStop(1, L[2] + L[3] + ")");
       ctx.strokeStyle = g; path(PA, PA.length - 1); ctx.stroke();
     });
     ctx.filter = "none"; gh.addColorStop(0, "rgba(255,255,255,.45)"); gh.addColorStop(1, "#fff");
-    ctx.lineWidth = 1.25; ctx.strokeStyle = gh; path(PA, PA.length - 1); ctx.stroke();
+    ctx.lineWidth = 1.6; ctx.strokeStyle = gh; path(PA, PA.length - 1); ctx.stroke();
     ctx.restore(); ctx.restore();
 
     // the dust, twinkling slowly
@@ -9770,12 +9782,32 @@ html.uni-on{overflow:hidden}
       var i = Math.floor(d[0]), fr = d[0] - i, j = Math.min(PA.length - 1, i + 1), x = PA[i][0] + (PA[j][0] - PA[i][0]) * fr, y = PA[i][1] + (PA[j][1] - PA[i][1]) * fr;
       var near = Math.max(0, 1 - (f - d[0]) / (PA.length * .5)), tw = still ? .7 : .55 + .45 * Math.sin(t / 900 + d[3]);
       ctx.fillStyle = "rgba(215,230,255," + ((.12 + .5 * near) * tw * d[2]).toFixed(3) + ")";
-      ctx.beginPath(); ctx.arc(x + d[1] * 3, y + d[1] * (8 + 22 * d[2]), d[4] * (.5 + near * .6), 0, 6.283); ctx.fill();
+      var dr = still ? 0 : Math.sin(t / 1700 + d[3] * 2) * (2 + 4 * d[2]);
+      ctx.beginPath(); ctx.arc(x + d[1] * 3 + dr * .6, y + d[1] * (8 + 22 * d[2]) + dr, d[4] * (.5 + near * .6), 0, 6.283); ctx.fill();
     });
     ctx.restore();
 
+    // a pulse of light that runs along the line to the head, every seven seconds
+    if (!still && grow === 1) {
+      var cyc = ((t - t0 - 1700) / 1000) % 7, q = cyc / 5.2;
+      if (q >= 0 && q <= 1) {
+        ctx.save(); ctx.globalCompositeOperation = "lighter";
+        var ease = q < .5 ? 2 * q * q : 1 - Math.pow(-2 * q + 2, 2) / 2, pos = ease * (PA.length - 1), fade = Math.min(1, q * 8, (1 - q) * 6);
+        for (var k = 0; k < 26; k++) {
+          var at2 = pos - k * (PA.length / 160); if (at2 < 0) break;
+          var i0 = Math.floor(at2), i1 = Math.min(PA.length - 1, i0 + 1), fr2 = at2 - i0;
+          var px2 = PA[i0][0] + (PA[i1][0] - PA[i0][0]) * fr2, py2 = PA[i0][1] + (PA[i1][1] - PA[i0][1]) * fr2;
+          var a2 = fade * Math.pow(1 - k / 26, 2), rad = k ? 10 * (1 - k / 30) : 22;
+          var pg = ctx.createRadialGradient(px2, py2, 0, px2, py2, rad);
+          pg.addColorStop(0, "rgba(255,255,255," + (k ? .22 * a2 : .85 * a2).toFixed(3) + ")"); pg.addColorStop(.3, "rgba(190,215,255," + (.18 * a2).toFixed(3) + ")"); pg.addColorStop(1, "rgba(150,190,255,0)");
+          ctx.fillStyle = pg; ctx.beginPath(); ctx.arc(px2, py2, rad, 0, 6.283); ctx.fill();
+        }
+        ctx.restore();
+      }
+    }
+
     // the head: a point of light with the horizon's halo and a four-ray glint, breathing a little
-    var br = still ? 1 : .9 + .1 * Math.sin(t / 445);
+    var br = still ? 1.1 : 1 + .12 * Math.sin(t / 445);
     ctx.save(); ctx.globalCompositeOperation = "lighter";
     var h = ctx.createRadialGradient(hx, hy, 0, hx, hy, 46 * br); h.addColorStop(0, "rgba(255,255,255,.9)"); h.addColorStop(.08, "rgba(225,236,255,.55)"); h.addColorStop(.35, "rgba(150,190,255,.14)"); h.addColorStop(1, "rgba(150,190,255,0)");
     ctx.fillStyle = h; ctx.beginPath(); ctx.arc(hx, hy, 46 * br, 0, 6.283); ctx.fill();
