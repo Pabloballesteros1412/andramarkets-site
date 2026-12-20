@@ -1,333 +1,249 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex">
+
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Proposal: your watchlist</title>
-<!-- Design proposal, 20 Dec 2026. Mock only: not linked from any real page; nothing is saved; every figure is a sample.
-     The owner asked for a personal watchlist of stocks and indicators for each reader
-     ("quiero que se puedan añadir acciones e indicadores a una lista de seguimiento personalizada para cada usuario").
-     To approve: (1) the page "Your watchlist." (watchlist/): a centred headline, filter words, the line to add,
-     a ruled table with a 30-session line in ink, the last figure in ink and its moves in red or green with their sign;
-     (2) "Add to watchlist", a quiet phrase with a 1px underline, under the head of each company page and each
-     indicator's page; (3) the empty list and the signed-out reader. Kept in the account (Supabase), up to 50 rows. -->
-<style>
-@font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#74797c;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up:#1fd27a;--down:#ff4b52}
-*{box-sizing:border-box}
-html{background:#000}
-body{margin:0;min-height:100vh;color:var(--ink);font-family:var(--font);font-size:1rem;line-height:1.45;-webkit-font-smoothing:antialiased;
-  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),#000 url("../../assets/space.webp") center/cover fixed}
-button,input{font:inherit;color:inherit}
-button{background:none;border:0;cursor:pointer;padding:0}
-p,h1,h2,ul{margin:0}ul{list-style:none;padding:0}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
-[hidden]{display:none!important}
-.top{display:flex;align-items:center;gap:32px;height:64px;padding:0 clamp(16px,4vw,56px)}
-.brand{display:flex;align-items:center;gap:10px;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase}
-.brand img{height:24px}
-.top nav{flex:1;display:flex;gap:clamp(16px,2.6vw,38px);justify-content:flex-end;font-size:.875rem;color:var(--ink-2)}
-.top nav a:last-child{color:var(--ink)}
-@media (max-width:960px){.top nav a:not(:last-child){display:none}}
-
-.up{color:var(--up)}.down{color:var(--down)}
-.n{font-variant-numeric:tabular-nums}
-
-/* ---------- the page ---------- */
-.wl{width:min(100% - 2*clamp(16px,4vw,56px),68rem);margin:0 auto;padding:clamp(48px,9vh,96px) 0 120px}
-.wl h1{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:700;letter-spacing:-.038em;line-height:1;color:var(--ink-head);text-align:center}
-.lede{margin:16px auto 0;max-width:52ch;text-align:center;color:var(--ink-2);font-size:clamp(1rem,1.25vw,1.125rem);line-height:1.55}
-.meta{margin-top:10px;text-align:center;font-size:.8125rem;color:var(--ink-3)}
-
-.bar{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-top:clamp(36px,6vh,64px);flex-wrap:wrap}
-.parts{display:flex;gap:clamp(18px,2.6vw,32px)}
-.parts button{padding:6px 0;font-size:.875rem;color:var(--ink-3);border-bottom:1px solid transparent;transition:color .3s}
-.parts button:hover{color:var(--ink)}
-.parts button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
-.parts b{font-weight:400;margin-left:6px;font-variant-numeric:tabular-nums}
-
-/* the line to add: a field on a line; its results open under it, as ruled rows, with no frame */
-.add{position:relative;width:min(100%,24rem)}
-.add input{display:block;width:100%;padding:6px 0 10px;border:0;border-bottom:1px solid var(--rule-strong);background:none;font-size:1.0625rem;font-weight:300;outline:0;transition:border-color .3s}
-.add input:hover{border-bottom-color:var(--ink-2)}
-.add input:focus{border-bottom-color:var(--ink)}
-.add input::placeholder{color:var(--ink-3);opacity:1}
-.res{position:absolute;left:0;right:0;top:100%;z-index:3;margin-top:4px;background:#000;padding-bottom:6px}
-.res li{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:.9375rem;cursor:pointer}
-.res li:hover,.res li[aria-selected="true"]{color:var(--ink)}
-.res li span{flex:1;color:var(--ink-2)}
-.res li:hover span,.res li[aria-selected="true"] span{color:var(--ink)}
-.res li small{font-size:.8125rem;color:var(--ink-3)}
-.res li em{font-style:normal;font-size:.8125rem;color:var(--ink-3)}
-.res .grp{cursor:default;border:0;padding:14px 0 2px;font-size:.75rem;color:var(--ink-3)}
-.res .none{cursor:default;color:var(--ink-3)}
-
-/* the table */
-.tab{width:100%;border-collapse:collapse;margin-top:22px}
-.tab th{font-weight:400;font-size:.8125rem;color:var(--ink-3);text-align:right;padding:0 0 10px;border-bottom:1px solid var(--rule-strong);white-space:nowrap}
-.tab th:first-child{text-align:left}
-.tab th button{color:inherit;transition:color .3s}
-.tab th button:hover,.tab th button[aria-sort]{color:var(--ink)}
-.tab th button[aria-sort="descending"]::after{content:" ↓"}
-.tab th button[aria-sort="ascending"]::after{content:" ↑"}
-.tab td{padding:16px 0;border-bottom:1px solid var(--rule);text-align:right;font-variant-numeric:tabular-nums;font-size:1rem;white-space:nowrap;vertical-align:middle}
-.tab td:first-child{text-align:left;white-space:normal}
-.tab td:last-child,.tab th:last-child{width:1%}
-.tab td+td,.tab th+th{padding-left:clamp(14px,2.2vw,32px)}
-.nm{display:flex;flex-direction:column;gap:2px}
-.nm a{font-weight:600;font-size:1.0625rem;letter-spacing:-.01em}
-.nm a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
-.nm small{font-size:.8125rem;color:var(--ink-3)}
-.sp svg{display:block;width:120px;height:30px;margin-left:auto}
-.sp path{fill:none;stroke:var(--ink-2);stroke-width:1.25;vector-effect:non-scaling-stroke}
-.sp circle{fill:var(--ink)}
-.on{display:block;font-size:.75rem;color:var(--ink-3)}
-.rm{font-size:.8125rem;color:var(--ink-3);opacity:0;transition:opacity .2s,color .3s}
-tr:hover .rm,.rm:focus-visible{opacity:1}
-.rm:hover{color:var(--ink)}
-.src{margin-top:18px;font-size:.8125rem;color:var(--ink-3);line-height:1.6}
-.note{margin-top:14px;font-size:.8125rem;color:var(--ink-3);min-height:1.2em}
-
-/* the empty list */
-.empty{text-align:center;padding:clamp(48px,9vh,96px) 0 0}
-.empty p{color:var(--ink-2);max-width:44ch;margin:0 auto;line-height:1.55}
-.seed{display:flex;flex-wrap:wrap;justify-content:center;gap:10px clamp(18px,2.4vw,30px);margin-top:26px}
-.seed button{font-size:.9375rem;color:var(--ink-2);border-bottom:1px solid var(--rule-strong);padding-bottom:3px;transition:color .3s,border-color .3s}
-.seed button:hover{color:var(--ink);border-color:var(--ink)}
-
-/* signed out */
-.out{text-align:center;padding-top:clamp(48px,9vh,96px)}
-.out p{color:var(--ink-2);max-width:44ch;margin:0 auto;line-height:1.55}
-.go{display:inline-flex;align-items:center;gap:14px;margin-top:30px;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase}
-.go svg{width:48px;height:10px;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
-.go:hover svg{transform:translateX(8px)}
-.quiet{display:block;margin-top:18px;color:var(--ink-2);font-weight:300}
-.quiet:hover{color:var(--ink)}
-
-/* ---------- a company page's head, with the phrase to add ---------- */
-.co{width:min(100% - 2*clamp(16px,4vw,56px),68rem);margin:0 auto;padding:clamp(48px,9vh,96px) 0 120px}
-.co .kick{font-size:.8125rem;color:var(--ink-3)}
-.co h1{margin-top:8px;font-size:clamp(2.5rem,6vw,4.5rem);font-weight:700;letter-spacing:-.038em;line-height:1;color:var(--ink-head)}
-.co .px{margin-top:16px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
-.co .px b{font-size:clamp(1.75rem,3vw,2.5rem);font-weight:300;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.co .px span{font-size:1.0625rem;font-variant-numeric:tabular-nums}
-.co .px small{font-size:.8125rem;color:var(--ink-3)}
-.watch{display:inline-flex;align-items:baseline;gap:14px;margin-top:20px;font-size:.9375rem}
-.watch button{color:var(--ink-2);border-bottom:1px solid var(--rule-strong);padding-bottom:3px;transition:color .3s,border-color .3s}
-.watch button:hover{color:var(--ink);border-color:var(--ink)}
-.watch [data-state="on"]{color:var(--ink);border-color:var(--ink)}
-.watch a{font-size:.8125rem;color:var(--ink-3)}
-.watch a:hover{color:var(--ink)}
-.tabs{display:flex;gap:clamp(18px,2.6vw,32px);margin-top:40px;border-bottom:1px solid var(--rule);font-size:.875rem;color:var(--ink-3)}
-.tabs span{padding-bottom:10px}
-.tabs span:first-child{color:var(--ink);border-bottom:1px solid var(--ink);margin-bottom:-1px}
-.ghost{margin-top:28px;height:220px;border-bottom:1px solid var(--rule);position:relative}
-.ghost svg{position:absolute;inset:0;width:100%;height:100%}
-.ghost path{fill:none;stroke:var(--ink);stroke-width:1.25;vector-effect:non-scaling-stroke}
-
-/* the mock's own switch, not part of the design */
-.mock{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:4px;padding:6px;background:#111;border:1px solid #333;font-size:.75rem;z-index:9}
-.mock button{padding:6px 10px;color:#999}
-.mock button[aria-pressed="true"]{color:#fff;background:#262626}
-
-@media (max-width:760px){
-  .bar{flex-direction:column;align-items:stretch}
-  .add{width:100%}
-  .tab .c-sp,.tab .c-1m,.tab .c-ytd{display:none}
-  .rm{opacity:1}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
+<meta name="robots" content="noindex">
+<!-- Design proposal, 20 Dec 2026, second pass. Mock only: not linked from any page; nothing is saved; every figure is a sample. Built on the live site's own head, header, footer and stylesheets (andramarkets.com), so it looks as the page would. -->
+<meta name="description" content="High yield and investment grade spreads over Treasuries. Interactive chart with time ranges and the latest figures, from ICE BofA, FRED. By Andra Markets.">
+<meta name="theme-color" content="#000000">
+<script>(function(){var t='dark';document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#000000'})();try{if(localStorage.getItem('andra-session'))document.documentElement.classList.add('signed')}catch(e){}try{var c=JSON.parse(localStorage.getItem('andra-consent'));if(c&&c.tv&&Date.now()-c.at<31536e6)document.documentElement.classList.add('ck-tv')}catch(e){}</script>
+<script>(function(){try{var a=+sessionStorage.getItem('andra-arrive');sessionStorage.removeItem('andra-arrive');if(a&&Date.now()-a<8000&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('arrive')}catch(e){}})();addEventListener('pagereveal',function(e){var v=e.viewTransition;if(!v)return;v.ready.catch(function(){});v.types.add('enter');var n=null;try{n=JSON.parse(sessionStorage.getItem('andra-move'));sessionStorage.removeItem('andra-move')}catch(x){}if(!n||!(Date.now()-n.at<8000))return;if(n.back)v.types.add('back');var h=n.menu&&document.querySelector('main .page__title');if(h&&h.offsetHeight&&h.offsetHeight<parseFloat(getComputedStyle(h).fontSize)*1.5)v.types.add('menu')});</script>
+<style>@media (prefers-reduced-motion: no-preference){@view-transition{navigation:auto;types:section}}</style>
+<link rel="expect" href="#main" blocking="render">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://andramarkets.com/dashboards/credit-spreads/">
+<meta property="og:url" content="https://andramarkets.com/dashboards/credit-spreads/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Andra Markets">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Credit spreads: Andra Markets dashboard">
+<meta property="og:description" content="High yield and investment grade spreads over Treasuries. Interactive chart with time ranges and the latest figures, from ICE BofA, FRED. By Andra Markets.">
+<meta property="og:image" content="../../assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Andra Markets engraved horse beside the line Markets, on the record.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=27db64540e"><link rel="stylesheet" href="../../assets/theme.css?v=90b0707ef8">
+<link rel="alternate" type="application/rss+xml" title="Andra Markets" href="https://andramarkets.com/feed.xml">
+<link rel="alternate" hreflang="en" href="https://andramarkets.com/dashboards/credit-spreads/">
+<link rel="alternate" hreflang="es" href="https://andramarkets.com/es/dashboards/credit-spreads/">
+<link rel="alternate" hreflang="pt" href="https://andramarkets.com/pt/dashboards/credit-spreads/">
+<link rel="alternate" hreflang="fr" href="https://andramarkets.com/fr/dashboards/credit-spreads/">
+<link rel="alternate" hreflang="de" href="https://andramarkets.com/de/dashboards/credit-spreads/">
+<link rel="alternate" hreflang="x-default" href="https://andramarkets.com/dashboards/credit-spreads/">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"a[href$=\".pdf\"], a[download], a[target]"}}]},"eagerness":"moderate"}]}</script>
 </head>
-<body>
-<header class="top">
-  <a class="brand" href="#"><img src="../../andra-horse.png" alt=""><span>Andra Markets</span></a>
-  <nav><a>Markets</a><a>Research</a><a>Hedge Fund Data</a><a>Tools</a><a>Crypto</a><a>Careers</a><a>Forum</a><a>Contact</a><a>Account</a></nav>
+<body data-base="../../" data-ga="G-WCE2TNGWQR" class="has-scene">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-warning-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/></symbol><symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol><symbol id="i-arrow-up-right" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol><symbol id="i-list" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol><symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol><symbol id="i-magnifying-glass" viewBox="0 0 256 256"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol><symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-link" viewBox="0 0 256 256"><path d="M240,88.23a54.43,54.43,0,0,1-16,37L189.25,160a54.27,54.27,0,0,1-38.63,16h-.05A54.63,54.63,0,0,1,96,119.84a8,8,0,0,1,16,.45A38.62,38.62,0,0,0,150.58,160h0a38.39,38.39,0,0,0,27.31-11.31l34.75-34.75a38.63,38.63,0,0,0-54.63-54.63l-11,11A8,8,0,0,1,135.7,59l11-11A54.65,54.65,0,0,1,224,48,54.86,54.86,0,0,1,240,88.23ZM109,185.66l-11,11A38.41,38.41,0,0,1,70.6,208h0a38.63,38.63,0,0,1-27.29-65.94L78,107.31A38.63,38.63,0,0,1,144,135.71a8,8,0,0,0,16,.45A54.86,54.86,0,0,0,144,96a54.65,54.65,0,0,0-77.27,0L32,130.75A54.62,54.62,0,0,0,70.56,224h0a54.28,54.28,0,0,0,38.64-16l11-11A8,8,0,0,0,109,185.66Z"/></symbol><symbol id="i-pause" viewBox="0 0 256 256"><path d="M72,40h32a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H72a8,8,0,0,1-8-8V48A8,8,0,0,1,72,40Zm80,0h32a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H152a8,8,0,0,1-8-8V48A8,8,0,0,1,152,40Z"/></symbol><symbol id="i-play" viewBox="0 0 256 256"><path d="M72,39.9V216.1a8,8,0,0,0,12.2,6.8l141-88.1a8,8,0,0,0,0-13.6l-141-88.1A8,8,0,0,0,72,39.9Z"/></symbol><symbol id="i-caret-down" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-envelope-simple" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol><symbol id="i-linkedin-logo" viewBox="0 0 256 256"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></symbol><symbol id="i-tiktok-logo" viewBox="0 0 256 256"><path d="M224,72a48.05,48.05,0,0,1-48-48,8,8,0,0,0-8-8H128a8,8,0,0,0-8,8V156a20,20,0,1,1-28.57-18.08A8,8,0,0,0,96,130.69V88a8,8,0,0,0-9.4-7.88C50.91,86.48,24,119.1,24,156a76,76,0,0,0,152,0V116.29A103.25,103.25,0,0,0,224,128a8,8,0,0,0,8-8V80A8,8,0,0,0,224,72Zm-8,39.64a87.19,87.19,0,0,1-43.33-16.15A8,8,0,0,0,160,102v54a60,60,0,0,1-120,0c0-25.9,16.64-49.13,40-57.6v27.67A36,36,0,1,0,136,156V32h24.5A64.14,64.14,0,0,0,216,87.5Z"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand__mark"><img class="brand__mark--light" src="../../assets/andra-mark-light.png" alt="" width="140" height="160" loading="lazy"><img class="brand__mark--dark" src="../../assets/andra-mark-dark.png" alt="" width="140" height="160"></span>
+      <a class="brand__name" href="https://andramarkets.com/" aria-label="Andra Markets, home">Andra Markets</a>
+    </div>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <div class="nav__group"><a class="nav__btn" href="https://andramarkets.com/markets/">Markets</a></div>
+      <div class="nav__group"><a class="nav__btn" href="https://andramarkets.com/research-map/">Research</a></div>
+      <div class="nav__group"><a class="nav__btn" href="https://andramarkets.com/hedge-fund-data/">Hedge Fund Data</a></div>
+      <div class="nav__group"><a class="nav__btn" href="https://andramarkets.com/tools-map/">Tools</a></div>
+      <div class="nav__group"><a class="nav__btn" href="https://andramarkets.com/crypto/">Crypto</a></div>
+      <div class="nav__group"><a class="nav__btn" href="https://andramarkets.com/careers/">Careers</a></div>
+      <div class="nav__group"><a class="nav__btn" href="https://andramarkets.com/forum/">Forum</a></div>
+      <nav class="langs nav__langs" aria-label="Language" translate="no"><a href="./" hreflang="en" lang="en" aria-current="true">English</a><a href="https://andramarkets.com/es/dashboards/credit-spreads/" hreflang="es" lang="es">Español</a><a href="https://andramarkets.com/pt/dashboards/credit-spreads/" hreflang="pt" lang="pt">Português</a><a href="https://andramarkets.com/fr/dashboards/credit-spreads/" hreflang="fr" lang="fr">Français</a><a href="https://andramarkets.com/de/dashboards/credit-spreads/" hreflang="de" lang="de">Deutsch</a></nav>
+    </nav>
+    <button class="search-btn" type="button" aria-haspopup="dialog" aria-label="Search Andra Markets" hidden>
+      <svg class="icon" aria-hidden="true"><use href="#i-magnifying-glass"/></svg><span>Search</span>
+    </button>
+    
+    <div class="lang" translate="no"><button class="lang__btn" type="button" aria-expanded="false" aria-controls="lang-list" aria-label="Language"><span data-lang-code>EN</span><svg class="lang__caret" viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></button><ul class="lang__list" id="lang-list"><li><a href="./" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="https://andramarkets.com/es/dashboards/credit-spreads/" hreflang="es" lang="es">Español</a></li><li><a href="https://andramarkets.com/pt/dashboards/credit-spreads/" hreflang="pt" lang="pt">Português</a></li><li><a href="https://andramarkets.com/fr/dashboards/credit-spreads/" hreflang="fr" lang="fr">Français</a></li><li><a href="https://andramarkets.com/de/dashboards/credit-spreads/" hreflang="de" lang="de">Deutsch</a></li></ul></div>
+    <a class="btn btn--sm btn--ghost contact-btn" href="https://andramarkets.com/contact/">Contact us</a>
+    <a class="btn btn--sm btn--ghost contact-btn" href="https://andramarkets.com/account/"><span class="acct-out">Sign in</span><span class="acct-in">Account</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg class="icon" aria-hidden="true"><use href="#i-list"/></svg><span>Menu</span>
+    </button>
+  </div>
 </header>
 
-<!-- 1. The list -->
-<main class="wl" data-screen="list">
-  <h1>Your watchlist.</h1>
-  <p class="lede">The companies and indicators you follow, at the last close.</p>
-  <p class="meta">Closes of Fri 18 Dec 2026 · sample figures</p>
+<main id="main" class="page wl">
+  <div class="wrap">
+    <header class="page__head">
+      <h1 class="page__title">Your watchlist</h1>
+      <p class="lede">The companies and indicators you follow, at the last close.</p>
+    </header>
 
-  <div class="bar">
-    <div class="parts" role="group" aria-label="Show">
-      <button aria-pressed="true" data-f="all">All<b data-c="all"></b></button>
-      <button aria-pressed="false" data-f="co">Companies<b data-c="co"></b></button>
-      <button aria-pressed="false" data-f="ind">Indicators<b data-c="ind"></b></button>
+    <!-- The body of light: your companies as one line of light, against the S&P 500 dashed -->
+    <section class="wl-sky" aria-labelledby="wl-sky-h">
+      <div class="lens-h"><h2 class="visually-hidden" id="wl-sky-h">Your companies as one line</h2><p class="lens-read wl-read" aria-live="polite"></p><p class="lens-read wl-read2"></p></div>
+      <canvas class="wl-cv" role="img" aria-label="Your six companies, held in equal parts, over six months, against the S&amp;P 500."></canvas>
+      <div class="wl-range filters" role="group" aria-label="Period"><button type="button" class="chip" aria-pressed="false" data-n="22">1M</button><button type="button" class="chip" aria-pressed="false" data-n="66">3M</button><button type="button" class="chip" aria-pressed="true" data-n="126">6M</button><button type="button" class="chip" aria-pressed="false" data-n="252">1Y</button></div>
+    </section>
+
+    <form class="pf-field co-index__search wl-add" role="search" onsubmit="return false">
+      <svg class="icon" aria-hidden="true"><use href="#i-magnifying-glass"/></svg>
+      <input type="search" aria-label="Add a company or an indicator" placeholder="Add a company or an indicator" autocomplete="off" spellcheck="false">
+      <kbd>Enter</kbd>
+    </form>
+    <ul class="pf-list wl-res" role="listbox" hidden></ul>
+    <p class="pf-status wl-note" role="status" aria-live="polite"></p>
+
+    <div class="filters" role="group" aria-label="Show">
+      <button type="button" class="chip" data-f="all" aria-pressed="true">All <span class="chip__n" data-c="all"></span></button>
+      <button type="button" class="chip" data-f="co" aria-pressed="false">Companies <span class="chip__n" data-c="co"></span></button>
+      <button type="button" class="chip" data-f="ind" aria-pressed="false">Indicators <span class="chip__n" data-c="ind"></span></button>
     </div>
-    <div class="add">
-      <input type="text" placeholder="Add a company or an indicator" aria-label="Add a company or an indicator" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="res">
-      <ul class="res" id="res" role="listbox" hidden></ul>
-    </div>
-  </div>
 
-  <table class="tab">
-    <thead><tr>
-      <th scope="col"><button data-sort="name">Name</button></th>
-      <th scope="col" class="c-sp">30 sessions</th>
-      <th scope="col"><button data-sort="last">Last</button></th>
-      <th scope="col"><button data-sort="d">Day</button></th>
-      <th scope="col" class="c-1m"><button data-sort="m">1M</button></th>
-      <th scope="col" class="c-ytd"><button data-sort="y">YTD</button></th>
-      <th scope="col"><span hidden>Remove</span></th>
-    </tr></thead>
-    <tbody></tbody>
-  </table>
-  <p class="note" aria-live="polite"></p>
-  <p class="src">Companies: daily closes (Yahoo Finance), the price of the day on US listings while the market is open. Indices, currencies and commodities: Yahoo Finance. Yields, spreads and macro: FRED. A monthly figure shows its month and the change on the month before. Up to 50 rows, kept in your account.</p>
-</main>
+    <section class="wl-part" data-part="co">
+      <h2 class="wl-h">Companies</h2>
+      <div class="co-tab__wrap">
+        <table class="co-tab wl-tab">
+          <thead><tr><th scope="col">Company</th><th scope="col">Sector</th><th scope="col" class="num">Close</th><th scope="col" class="num">Day</th><th scope="col" class="num">1M</th><th scope="col" class="num">YTD</th><th scope="col" class="num"><span class="visually-hidden">Remove</span></th></tr></thead>
+          <tbody data-body="co"></tbody>
+        </table>
+      </div>
+    </section>
 
-<!-- 2. Empty -->
-<main class="wl" data-screen="empty" hidden>
-  <h1>Your watchlist.</h1>
-  <div class="empty">
-    <p>Nothing here yet. Add a company or an indicator on the line below, or press "Add to watchlist" on any company's page. A few to start with:</p>
-    <div class="add" style="margin:30px auto 0"><input type="text" placeholder="Add a company or an indicator" aria-label="Add a company or an indicator"></div>
-    <div class="seed"><button>S&amp;P 500</button><button>US 10-year yield</button><button>VIX</button><button>Nvidia</button><button>Gold</button><button>EUR/USD</button></div>
+    <section class="wl-part" data-part="ind">
+      <h2 class="wl-h">Indicators</h2>
+      <div class="co-tab__wrap">
+        <table class="co-tab wl-tab">
+          <thead><tr><th scope="col">Indicator</th><th scope="col">Source</th><th scope="col" class="num">Level</th><th scope="col" class="num">Day</th><th scope="col" class="num">1M</th><th scope="col" class="num">YTD</th><th scope="col" class="num"><span class="visually-hidden">Remove</span></th></tr></thead>
+          <tbody data-body="ind"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <p class="report__src wl-src">Sample figures for this mock. The page would show the closes of Fri 18 Dec 2026: companies from Yahoo Finance (the price of the day on US listings while the market is open), indices, currencies and commodities from Yahoo Finance, yields, spreads and macro from FRED. A monthly figure shows its month, and its change is on the month before. Up to 50 rows, kept in your account.</p>
   </div>
 </main>
 
-<!-- 3. Signed out -->
-<main class="wl" data-screen="out" hidden>
-  <h1>Your watchlist.</h1>
-  <div class="out">
-    <p>Sign in to keep a list of the companies and indicators you follow. It stays in your account, on every device.</p>
-    <a class="go" href="#">Sign in<svg viewBox="0 0 48 10" aria-hidden="true"><path d="M0 5h46M42 1l4 4-4 4" fill="none" stroke="currentColor"/></svg></a>
-    <a class="quiet" href="#">Create an account</a>
-  </div>
-</main>
-
-<!-- 4. A company page's head -->
-<main class="co" data-screen="company" hidden>
-  <p class="kick">NVDA · Nasdaq · Semiconductors</p>
-  <h1>Nvidia</h1>
-  <div class="px"><b>$171.42</b><span class="up">+2.31%</span><small>on the day · close, 18 Dec</small></div>
-  <div class="watch"><button data-state="off">Add to watchlist</button><a href="#" hidden>Open your watchlist</a></div>
-  <div class="tabs"><span>Overview</span><span>Results</span><span>Valuation</span><span>Peers</span><span>News</span></div>
-  <div class="ghost"><svg viewBox="0 0 600 200" preserveAspectRatio="none"><path d="M0 150 L40 140 L80 152 L120 120 L160 128 L200 100 L240 110 L280 84 L320 96 L360 70 L400 78 L440 58 L480 66 L520 44 L560 52 L600 34"/></svg></div>
-  <p class="src">The same phrase sits under the head of every indicator's page (dashboards, Fed &amp; Rates, World markets), and beside each figure of the homepage tape on hover.</p>
-</main>
-
-<div class="mock" role="group" aria-label="Mock screens">
-  <button aria-pressed="true" data-go="list">The list</button>
-  <button aria-pressed="false" data-go="empty">Empty</button>
-  <button aria-pressed="false" data-go="out">Signed out</button>
-  <button aria-pressed="false" data-go="company">On a company page</button>
-</div>
+<style>
+.wl-sky{position:relative;margin:clamp(8px,2vw,24px) 0 clamp(36px,5vw,56px)}
+.wl-sky .lens-h{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.wl-cv{display:block;width:100%;height:clamp(300px,38vw,460px)}
+.wl-range{justify-content:center;margin-top:4px}
+.wl-add{margin-top:0}
+.wl-res{max-width:640px;margin-top:-8px}
+.wl-res li{display:flex;gap:14px;align-items:baseline;cursor:pointer}
+.wl-res li b{font-weight:600;min-width:5.5rem;font-variant-numeric:tabular-nums}
+.wl-res li span{flex:1}
+.wl-res li em{font-style:normal;color:var(--ink-3);font-size:.8125rem}
+.wl-res li.grp{cursor:default;font-size:.75rem;color:var(--ink-3);padding-top:12px}
+.wl-res li[aria-selected="true"]{background:var(--ground-2)}
+.wl-h{font-size:1.375rem;font-weight:600;letter-spacing:-.02em;color:var(--ink-head);margin:clamp(36px,5vw,56px) 0 14px}
+.wl-tab td.wl-x{width:1%;padding-left:24px}
+.wl-tab .wl-rm{font:inherit;font-size:.8125rem;color:var(--ink-3);background:none;border:0;cursor:pointer;opacity:0;transition:opacity .2s,color .3s}
+.wl-tab tr:hover .wl-rm,.wl-rm:focus-visible{opacity:1}
+.wl-rm:hover{color:var(--ink)}
+.wl-tab .wl-on{display:block;font-size:.75rem;color:var(--ink-3)}
+.wl-src{margin-top:28px;max-width:80ch}
+@media (max-width:640px){.wl-tab .wl-c3,.wl-tab .wl-c4,.wl-tab .wl-c1{display:none}.wl-rm{opacity:1}}
+/* the mock's own switch, not part of the design */
+.mock{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:4px;padding:6px;background:#111;border:1px solid #333;font:12px/1 Inter,sans-serif;z-index:60}
+.mock a{padding:7px 10px;color:#999;text-decoration:none}
+.mock a[aria-current]{color:#fff;background:#262626}
+</style>
+<nav class="mock" aria-label="Mock screens"><a href="watchlist.html" aria-current="page">The list</a><a href="watchlist-company.html">On Nvidia's page</a></nav>
 
 <script>
 (function () {
-  // Sample catalog. k: co (company) or ind (indicator). u: how a move is written: pct, bp (yields and spreads), pt (monthly rates).
+  "use strict";
+  var MINUS = "\u2212";
+  // Sample catalog. k: co or ind. u: how a move is written (pct, bp for yields and spreads, pt for monthly rates).
   var CAT = [
-    {id:"^GSPC",n:"S&P 500",s:"Index · US",k:"ind",u:"pct",l:5912.4,y:7.9,seed:3},
-    {id:"^NDX",n:"Nasdaq 100",s:"Index · US",k:"ind",u:"pct",l:21086,y:11.6,seed:5},
-    {id:"^STOXX50E",n:"Euro Stoxx 50",s:"Index · Europe",k:"ind",u:"pct",l:5032.7,y:4.1,seed:8},
-    {id:"^VIX",n:"VIX",s:"Volatility · Cboe",k:"ind",u:"pct",l:16.8,y:-12.4,seed:11},
-    {id:"DGS10",n:"US 10-year yield",s:"Rate · FRED",k:"ind",u:"bp",l:4.18,y:-39,lv:"%",seed:13},
-    {id:"DGS2",n:"US 2-year yield",s:"Rate · FRED",k:"ind",u:"bp",l:3.62,y:-62,lv:"%",seed:17},
-    {id:"HY",n:"US high yield spread",s:"Credit · ICE BofA via FRED",k:"ind",u:"bp",l:3.04,y:-18,lv:"%",seed:19},
-    {id:"CPI",n:"US CPI, year on year",s:"Inflation · BLS via FRED",k:"ind",u:"pt",l:2.9,y:-0.4,lv:"%",mo:"Nov",seed:23,fd:-0.1},
-    {id:"EURUSD",n:"EUR/USD",s:"Currency",k:"ind",u:"pct",l:1.0874,y:5.0,seed:29,dp:4},
-    {id:"GC",n:"Gold",s:"Commodity · front month",k:"ind",u:"pct",l:2655.3,y:21.7,seed:31},
-    {id:"CL",n:"WTI crude",s:"Commodity · front month",k:"ind",u:"pct",l:69.2,y:-3.4,seed:37},
-    {id:"NVDA",n:"Nvidia",s:"NVDA · Nasdaq",k:"co",u:"pct",l:171.42,y:27.5,seed:41,cur:"$"},
-    {id:"AAPL",n:"Apple",s:"AAPL · Nasdaq",k:"co",u:"pct",l:248.13,y:9.2,seed:43,cur:"$"},
-    {id:"JPM",n:"JPMorgan Chase",s:"JPM · NYSE",k:"co",u:"pct",l:241.9,y:14.8,seed:47,cur:"$"},
-    {id:"ASML.AS",n:"ASML",s:"ASML · Euronext Amsterdam",k:"co",u:"pct",l:688.4,y:-4.6,seed:53,cur:"€"},
-    {id:"MSFT",n:"Microsoft",s:"MSFT · Nasdaq",k:"co",u:"pct",l:436.6,y:6.1,seed:59,cur:"$"},
-    {id:"7203.T",n:"Toyota Motor",s:"7203 · Tokyo",k:"co",u:"pct",l:2841,y:-8.3,seed:61,cur:"¥"},
-    {id:"XOM",n:"Exxon Mobil",s:"XOM · NYSE",k:"co",u:"pct",l:107.3,y:-1.9,seed:67,cur:"$"}
+    {id:"NVDA",n:"Nvidia",t:"NVDA",sec:"Technology",k:"co",u:"pct",l:141.22,y:27.5,seed:41,cur:"$"},
+    {id:"AAPL",n:"Apple",t:"AAPL",sec:"Technology",k:"co",u:"pct",l:354.05,y:9.2,seed:43,cur:"$"},
+    {id:"JPM",n:"JPMorgan Chase",t:"JPM",sec:"Financials",k:"co",u:"pct",l:241.9,y:14.8,seed:47,cur:"$"},
+    {id:"ASML.AS",n:"ASML",t:"ASML",sec:"Technology",k:"co",u:"pct",l:688.4,y:-4.6,seed:53,cur:"\u20ac"},
+    {id:"XOM",n:"Exxon Mobil",t:"XOM",sec:"Energy",k:"co",u:"pct",l:107.3,y:-1.9,seed:67,cur:"$"},
+    {id:"7203.T",n:"Toyota Motor",t:"7203",sec:"Consumer discretionary",k:"co",u:"pct",l:2841,y:-8.3,seed:61,cur:"\u00a5"},
+    {id:"MSFT",n:"Microsoft",t:"MSFT",sec:"Technology",k:"co",u:"pct",l:476.88,y:6.1,seed:59,cur:"$"},
+    {id:"GOOGL",n:"Alphabet",t:"GOOGL",sec:"Communication",k:"co",u:"pct",l:284.55,y:12.4,seed:71,cur:"$"},
+    {id:"^GSPC",n:"S&P 500",src:"Yahoo Finance",k:"ind",u:"pct",l:5912.4,y:7.9,seed:3},
+    {id:"^VIX",n:"VIX",src:"Cboe via Yahoo Finance",k:"ind",u:"pct",l:17.39,y:-12.4,seed:11},
+    {id:"DGS10",n:"US 10-year yield",src:"FRED",k:"ind",u:"bp",l:4.18,y:-39,lv:"%",seed:13},
+    {id:"HY",n:"US high yield spread",src:"ICE BofA, FRED",k:"ind",u:"bp",l:3.71,y:-18,lv:"%",seed:19},
+    {id:"CPI",n:"US CPI, year on year",src:"BLS, FRED",k:"ind",u:"pt",l:3.7,y:0.6,lv:"%",mo:"Nov",fd:0.1,seed:23},
+    {id:"EURUSD",n:"EUR/USD",src:"Yahoo Finance",k:"ind",u:"pct",l:1.0874,y:5.0,seed:29,dp:4},
+    {id:"GC",n:"Gold",src:"Front month, Yahoo Finance",k:"ind",u:"pct",l:2655.3,y:21.7,seed:31},
+    {id:"^STOXX50E",n:"Euro Stoxx 50",src:"Yahoo Finance",k:"ind",u:"pct",l:5032.7,y:4.1,seed:8}
   ];
-  var START = ["^GSPC","NVDA","DGS10","^VIX","ASML.AS","CPI","GC","JPM"];
-  var by = {}; CAT.forEach(function (c) { by[c.id] = c; series(c); });
-  var list = START.slice(), filt = "all", sort = null, dir = -1;
+  var by = {}; CAT.forEach(function (c) { by[c.id] = c; walk(c); });
+  var list = ["NVDA","AAPL","JPM","ASML.AS","XOM","7203.T","^GSPC","DGS10","HY","^VIX","CPI","GC"], filt = "all";
 
-  // A seeded walk of 31 points ending at the last figure; the day and 1M moves are read from it, so line and figures agree.
-  function series(c) {
-    var x = c.seed, r = function () { x = (x * 9301 + 49297) % 233280; return x / 233280 - .5; };
-    var p = [1], i; for (i = 1; i < 31; i++) p.push(p[i - 1] * (1 + r() * (c.u === "pct" ? .03 : .02)));
-    var k = c.l / p[30]; c.p = p.map(function (v) { return v * k; });
-    if (c.u === "pct") { c.d = (c.p[30] / c.p[29] - 1) * 100; c.m = (c.p[30] / c.p[0] - 1) * 100; }
-    else if (c.u === "bp") { c.d = (c.p[30] - c.p[29]) * 100; c.m = (c.p[30] - c.p[0]) * 100; }
+  // A seeded daily walk of 253 closes ending at the last figure; the day and 1M moves are read from it.
+  function walk(c) {
+    var x = c.seed * 7919, r = function () { x = (x * 9301 + 49297) % 233280; return x / 233280 - .5; };
+    var p = [1], i, vol = c.u === "pct" ? .022 : .012, drift = c.k === "co" ? .0006 : 0;
+    for (i = 1; i < 253; i++) p.push(p[i - 1] * (1 + drift + r() * vol));
+    var k = c.l / p[252]; c.p = p.map(function (v) { return v * k; });
+    if (c.u === "pct") { c.d = (c.p[252] / c.p[251] - 1) * 100; c.m = (c.p[252] / c.p[230] - 1) * 100; }
+    else if (c.u === "bp") { c.d = (c.p[252] - c.p[251]) * 100; c.m = (c.p[252] - c.p[230]) * 100; }
     else { c.d = c.fd; c.m = null; }
   }
   function lvl(c) {
-    var dp = c.dp != null ? c.dp : (c.lv ? 2 : c.l >= 1000 ? 1 : 2);
-    if (c.u === "pt") dp = 1;
+    var dp = c.dp != null ? c.dp : c.u === "pt" ? 1 : c.l >= 1000 ? 1 : 2;
     return (c.cur || "") + c.l.toLocaleString("en-US", {minimumFractionDigits: dp, maximumFractionDigits: dp}) + (c.lv || "");
   }
   function mv(v, u) {
-    if (v == null) return '<span class="n" style="color:var(--ink-3)">–</span>';
-    var t = u === "pct" ? Math.abs(v).toFixed(2) + "%" : u === "bp" ? Math.round(Math.abs(v)) + " bp" : Math.abs(v).toFixed(1) + " pt";
-    var zero = u === "bp" ? Math.round(v) === 0 : Math.abs(v) < (u === "pct" ? .005 : .05);
-    if (zero) return '<span class="n">' + t.replace(/^[\d.]+/, "0") + "</span>";
-    return '<span class="n ' + (v > 0 ? "up" : "down") + '">' + (v > 0 ? "+" : "\u2212") + t + "</span>";
+    if (v == null) return '<span class="wl-on">\u2013</span>';
+    var a = Math.abs(v), t = u === "pct" ? a.toFixed(2) + "%" : u === "bp" ? Math.round(a) + "bp" : a.toFixed(1) + " pt";
+    if (/^0(\.0+)?(%|bp| pt)$/.test(t)) return t;
+    return '<span class="mv mv--' + (v > 0 ? "up" : "down") + '">' + (v > 0 ? "+" : MINUS) + t + "</span>";
   }
-  function spark(c) {
-    var p = c.p, lo = Math.min.apply(null, p), hi = Math.max.apply(null, p), h = hi - lo || 1;
-    var d = p.map(function (v, i) { return (i ? "L" : "M") + (i * 4).toFixed(1) + " " + (27 - (v - lo) / h * 24).toFixed(1); }).join(" ");
-    return '<svg viewBox="0 0 120 30" aria-hidden="true"><path d="' + d + '"/><circle cx="120" cy="' + (27 - (p[30] - lo) / h * 24).toFixed(1) + '" r="1.8"/></svg>';
+  function row(c) {
+    var x = '<td class="num wl-x"><button type="button" class="wl-rm" data-rm="' + c.id + '" aria-label="Remove ' + c.n + '">Remove</button></td>';
+    var day = c.u === "pt" ? mv(c.d, "pt") + '<span class="wl-on">on Oct</span>' : mv(c.d, c.u);
+    var level = lvl(c) + (c.mo ? '<span class="wl-on">' + c.mo + "</span>" : "");
+    var first = c.k === "co" ? '<td class="co-tab__name"><a href="#">' + c.n + "</a><span>" + c.t + "</span></td>" : '<td class="co-tab__name"><a href="#">' + c.n + "</a></td>";
+    return "<tr>" + first + '<td class="co-tab__sec wl-c1">' + (c.sec || c.src) + '</td><td class="num">' + level + '</td><td class="num">' + day +
+      '</td><td class="num wl-c3">' + mv(c.m, c.u) + '</td><td class="num wl-c4">' + mv(c.y, c.u === "pt" ? "pt" : c.u) + "</td>" + x + "</tr>";
   }
-  var tb = document.querySelector(".tab tbody"), note = document.querySelector(".note");
   function draw() {
-    var rows = list.map(function (id) { return by[id]; }).filter(function (c) { return filt === "all" || c.k === filt; });
-    if (sort) rows.sort(function (a, b) {
-      if (sort === "name") return dir * a.n.localeCompare(b.n) * -1;
-      var key = {last: "l", d: "d", m: "m", y: "y"}[sort], va = a[key], vb = b[key];
-      if (va == null) return 1; if (vb == null) return -1; return dir * (va - vb);
+    ["co", "ind"].forEach(function (k) {
+      var rows = list.map(function (id) { return by[id]; }).filter(function (c) { return c.k === k; });
+      document.querySelector('[data-body="' + k + '"]').innerHTML = rows.map(row).join("");
+      document.querySelector('[data-part="' + k + '"]').hidden = !rows.length || (filt !== "all" && filt !== k);
     });
-    tb.innerHTML = rows.map(function (c) {
-      var mo = c.mo ? '<span class="on">' + c.mo + "</span>" : "";
-      var day = c.u === "pt" ? mv(c.d, "pt") + '<span class="on">on Oct</span>' : mv(c.d, c.u);
-      return '<tr><td><div class="nm"><a href="#">' + c.n + "</a><small>" + c.s + "</small></div></td>" +
-        '<td class="sp c-sp">' + spark(c) + "</td><td>" + lvl(c) + mo + "</td><td>" + day + '</td><td class="c-1m">' + mv(c.m, c.u) +
-        '</td><td class="c-ytd">' + mv(c.y, c.u === "pt" ? "pt" : c.u) + '</td><td><button class="rm" data-rm="' + c.id + '" aria-label="Remove ' + c.n + '">Remove</button></td></tr>';
-    }).join("");
     ["all", "co", "ind"].forEach(function (k) {
       document.querySelector('[data-c="' + k + '"]').textContent = list.filter(function (id) { return k === "all" || by[id].k === k; }).length;
     });
+    sky();
   }
-  document.querySelector(".parts").addEventListener("click", function (e) {
+  document.querySelector('.wl .filters[aria-label="Show"]').addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b) return; filt = b.getAttribute("data-f");
     [].forEach.call(this.children, function (x) { x.setAttribute("aria-pressed", x === b); }); draw();
   });
-  document.querySelector(".tab thead").addEventListener("click", function (e) {
-    var b = e.target.closest("[data-sort]"); if (!b) return; var k = b.getAttribute("data-sort");
-    if (sort === k) { if (dir === -1) dir = 1; else { sort = null; dir = -1; } } else { sort = k; dir = -1; }
-    [].forEach.call(this.querySelectorAll("[data-sort]"), function (x) { x.removeAttribute("aria-sort"); });
-    if (sort) b.setAttribute("aria-sort", dir === -1 ? "descending" : "ascending"); draw();
-  });
-  tb.addEventListener("click", function (e) {
+  var note = document.querySelector(".wl-note");
+  document.querySelector(".wl").addEventListener("click", function (e) {
     var b = e.target.closest("[data-rm]"); if (!b) return; var id = b.getAttribute("data-rm");
-    list = list.filter(function (x) { return x !== id; }); draw(); note.textContent = by[id].n + " removed.";
+    list = list.filter(function (x) { return x !== id; }); note.textContent = by[id].n + " removed."; draw();
   });
 
-  // The line to add
-  var inp = document.querySelector(".add input"), res = document.getElementById("res"), sel = -1, hits = [];
+  // Adding: the companies index's field and list
+  var inp = document.querySelector(".wl-add input"), res = document.querySelector(".wl-res"), hits = [], sel = 0;
   function open() {
-    var q = inp.value.trim().toLowerCase();
-    if (!q) { res.hidden = true; inp.setAttribute("aria-expanded", "false"); return; }
-    hits = CAT.filter(function (c) { return (c.n + " " + c.s + " " + c.id).toLowerCase().indexOf(q) > -1; }).slice(0, 8);
-    sel = hits.length ? 0 : -1;
-    var html = "", last = "";
+    var q = inp.value.trim().toLowerCase(); if (!q) { res.hidden = true; return; }
+    hits = CAT.filter(function (c) { return (c.n + " " + (c.t || "") + " " + c.id).toLowerCase().indexOf(q) > -1; }).slice(0, 8); sel = 0;
+    var h = "", last = "";
     hits.forEach(function (c, i) {
-      var g = c.k === "co" ? "Companies" : "Indicators";
-      if (g !== last) { html += '<li class="grp" role="presentation">' + g + "</li>"; last = g; }
-      var has = list.indexOf(c.id) > -1;
-      html += '<li role="option" data-i="' + i + '" aria-selected="' + (i === sel) + '"><span>' + c.n + "</span><small>" + c.s + "</small>" + (has ? "<em>In your list</em>" : "") + "</li>";
+      var g = c.k === "co" ? "Companies" : "Indicators"; if (g !== last) { h += '<li class="grp" role="presentation">' + g + "</li>"; last = g; }
+      h += '<li role="option" data-i="' + i + '" aria-selected="' + (i === sel) + '"><b>' + (c.t || "") + "</b><span>" + c.n + "</span>" + (list.indexOf(c.id) > -1 ? "<em>In your watchlist</em>" : "") + "</li>";
     });
-    res.innerHTML = html || '<li class="none">No company or indicator by that name.</li>';
-    res.hidden = false; inp.setAttribute("aria-expanded", "true");
+    res.innerHTML = h || '<li class="grp">No company or indicator by that name.</li>'; res.hidden = false;
   }
   function pick(i) {
     var c = hits[i]; if (!c) return;
-    if (list.indexOf(c.id) > -1) note.textContent = c.n + " is already in your list.";
-    else if (list.length >= 50) note.textContent = "Your list holds 50 rows. Remove one to add another.";
-    else { list.unshift(c.id); note.textContent = c.n + " added."; }
+    if (list.indexOf(c.id) > -1) note.textContent = c.n + " is already in your watchlist.";
+    else { list.push(c.id); note.textContent = c.n + " added."; }
     inp.value = ""; open(); draw();
   }
   inp.addEventListener("input", open);
@@ -335,25 +251,106 @@ tr:hover .rm,.rm:focus-visible{opacity:1}
     if (res.hidden) return;
     if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(0, Math.min(hits.length - 1, sel + (e.key === "ArrowDown" ? 1 : -1))); [].forEach.call(res.querySelectorAll("[data-i]"), function (li) { li.setAttribute("aria-selected", +li.getAttribute("data-i") === sel); }); }
     if (e.key === "Enter") { e.preventDefault(); pick(sel); }
-    if (e.key === "Escape") { inp.value = ""; open(); }
   });
   res.addEventListener("click", function (e) { var li = e.target.closest("[data-i]"); if (li) pick(+li.getAttribute("data-i")); });
 
-  // The phrase on a company page
-  var w = document.querySelector(".watch button"), wl = document.querySelector(".watch a");
-  w.addEventListener("click", function () {
-    var on = w.getAttribute("data-state") === "off";
-    w.setAttribute("data-state", on ? "on" : "off"); w.textContent = on ? "In your watchlist · Remove" : "Add to watchlist"; wl.hidden = !on;
+  // The line of light: the companies held in equal parts, rebased to 100, with the S&P 500 dashed and dim
+  var cv = document.querySelector(".wl-cv"), ctx = cv.getContext("2d"), N = 126, still = matchMedia("(prefers-reduced-motion: reduce)").matches, grow = 1, t0 = 0;
+  document.querySelector(".wl-range").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return; N = +b.getAttribute("data-n");
+    [].forEach.call(this.children, function (x) { x.setAttribute("aria-pressed", x === b); }); grow = 0; t0 = 0; anim();
   });
-
-  // The mock's switch
-  document.querySelector(".mock").addEventListener("click", function (e) {
-    var b = e.target.closest("button"); if (!b) return; var go = b.getAttribute("data-go");
-    [].forEach.call(this.children, function (x) { x.setAttribute("aria-pressed", x === b); });
-    [].forEach.call(document.querySelectorAll("[data-screen]"), function (s) { s.hidden = s.getAttribute("data-screen") !== go; });
-  });
-  draw();
+  function series() {
+    var cos = list.map(function (id) { return by[id]; }).filter(function (c) { return c.k === "co"; });
+    var a = [], s = [], i, j, from = 252 - N;
+    for (i = from; i <= 252; i++) {
+      var v = 0; for (j = 0; j < cos.length; j++) v += cos[j].p[i] / cos[j].p[from];
+      a.push(cos.length ? v / cos.length * 100 : 100); s.push(by["^GSPC"].p[i] / by["^GSPC"].p[from] * 100);
+    }
+    return {a: a, s: s, n: cos.length};
+  }
+  function fmt(v) { var t = Math.abs(v).toFixed(1) + "%"; return t === "0.0%" ? t : (v > 0 ? "+" : MINUS) + t; }
+  function sky() {
+    var r = Math.min(devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight;
+    cv.width = w * r; cv.height = h * r; ctx.setTransform(r, 0, 0, r, 0, 0); ctx.clearRect(0, 0, w, h);
+    var d = series(); if (!d.n) return;
+    var all = d.a.concat(d.s), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), pad = (hi - lo) * .12 || 1;
+    lo -= pad; hi += pad;
+    var X = function (i) { return 12 + i / (d.a.length - 1) * (w - 190); }, Y = function (v) { return 18 + (1 - (v - lo) / (hi - lo)) * (h - 46); };
+    var m = Math.max(2, Math.round((d.a.length - 1) * grow));
+    // the hundred, a hairline
+    ctx.strokeStyle = "rgba(242,243,243,.10)"; ctx.lineWidth = 1; ctx.setLineDash([3, 5]); ctx.beginPath(); ctx.moveTo(X(0), Y(100)); ctx.lineTo(w - 178, Y(100)); ctx.stroke();
+    // the S&P 500, dashed ink-3
+    ctx.strokeStyle = "rgba(116,121,124,.9)"; ctx.setLineDash([4, 4]); ctx.beginPath();
+    for (var i = 0; i < m; i++) ctx[i ? "lineTo" : "moveTo"](X(i), Y(d.s[i])); ctx.stroke(); ctx.setLineDash([]);
+    // your line: a blue-white glow under a thin white core
+    ctx.lineJoin = "round"; ctx.lineCap = "round";
+    [[10, "rgba(150,190,255,.10)"], [5, "rgba(170,205,255,.22)"], [2.2, "rgba(220,232,255,.6)"], [1.1, "#fff"]].forEach(function (L) {
+      ctx.strokeStyle = L[1]; ctx.lineWidth = L[0]; ctx.beginPath();
+      for (var i = 0; i < m; i++) ctx[i ? "lineTo" : "moveTo"](X(i), Y(d.a[i])); ctx.stroke();
+    });
+    // dust off the line
+    var x = 7, rnd = function () { x = (x * 9301 + 49297) % 233280; return x / 233280; };
+    for (i = 0; i < m; i += 1) { if (rnd() > .45) continue; ctx.fillStyle = "rgba(220,232,255," + (.15 + rnd() * .35) + ")"; ctx.fillRect(X(i) + (rnd() - .5) * 10, Y(d.a[i]) + (rnd() - .5) * 18, 1, 1); }
+    // its head, a point of light with the horizon's halo
+    var hx = X(m - 1), hy = Y(d.a[m - 1]), g = ctx.createRadialGradient(hx, hy, 0, hx, hy, 30);
+    g.addColorStop(0, "rgba(255,255,255,.95)"); g.addColorStop(.18, "rgba(200,220,255,.5)"); g.addColorStop(1, "rgba(150,190,255,0)");
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(hx, hy, 30, 0, 7); ctx.fill();
+    if (grow === 1) {
+      var ya = d.a[d.a.length - 1] - 100, ys = d.s[d.s.length - 1] - 100;
+      ctx.font = "300 12px Inter, sans-serif"; ctx.textBaseline = "middle";
+      var la = Y(d.a[d.a.length - 1]), ls = Y(d.s[d.s.length - 1]); if (Math.abs(la - ls) < 16) { if (la < ls) ls = la + 16; else la = ls + 16; }
+      ctx.fillStyle = "#f2f3f3"; ctx.fillText("Your companies " + fmt(ya), w - 160, la);
+      ctx.fillStyle = "#74797c"; ctx.fillText("S&P 500 " + fmt(ys), w - 160, ls);
+      document.querySelector(".wl-read").innerHTML = "Your " + d.n + " companies held in equal parts, " + {22: "one month", 66: "three months", 126: "six months", 252: "a year"}[N] + ' <span class="mv mv--' + (ya >= 0 ? "up" : "down") + '">' + fmt(ya) + '</span>, the S&amp;P 500 <span class="mv mv--' + (ys >= 0 ? "up" : "down") + '">' + fmt(ys) + "</span>";
+      document.querySelector(".wl-read2").textContent = "Closes to 18 Dec 2026";
+    }
+  }
+  function anim(t) {
+    if (still) { grow = 1; sky(); return; }
+    if (!t0 && t) t0 = t; grow = t ? Math.min(1, (t - t0) / 1400) : 0; grow = 1 - Math.pow(1 - grow, 3); sky();
+    if (grow < 1) requestAnimationFrame(anim);
+  }
+  addEventListener("resize", sky);
+  draw(); grow = 0; requestAnimationFrame(anim);
 })();
 </script>
+
+
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="foot__brand">
+      <a class="brand" href="https://andramarkets.com/" aria-label="Andra Markets, home">
+        <span class="brand__mark"><img class="brand__mark--light" src="../../assets/andra-mark-light.png" alt="" width="140" height="160" loading="lazy"><img class="brand__mark--dark" src="../../assets/andra-mark-dark.png" alt="" width="140" height="160" loading="lazy"></span>
+        <span class="brand__name">Andra Markets</span>
+      </a>
+      <p>Research on US and global markets.</p>
+      <a class="btn btn--sm btn--ghost foot__contact" href="https://andramarkets.com/forum/">Forum</a>
+      <a class="btn btn--sm btn--ghost foot__contact" href="https://andramarkets.com/contact/">Contact us</a>
+      <a class="btn btn--sm btn--ghost foot__contact" href="https://andramarkets.com/account/"><span class="acct-out">Sign in</span><span class="acct-in">Account</span></a>
+    </div>
+    <nav class="foot__nav foot__nav--groups" aria-label="Footer">
+      <div class="foot__group"><p class="foot__gt">Markets</p><a href="https://andramarkets.com/markets/">All markets</a></div>
+      <div class="foot__group"><p class="foot__gt">Research</p><a href="https://andramarkets.com/research-map/">All research</a></div>
+      <div class="foot__group"><p class="foot__gt">Hedge Fund Data</p><a href="https://andramarkets.com/hedge-fund-data/">All eight screens</a></div>
+      <div class="foot__group"><p class="foot__gt">Tools</p><a href="https://andramarkets.com/tools-map/">All tools</a></div>
+      <div class="foot__group"><p class="foot__gt">Crypto</p><a href="https://andramarkets.com/crypto/">All crypto</a></div>
+      <div class="foot__group"><p class="foot__gt">Careers</p><a href="https://andramarkets.com/careers/">All of Careers</a></div>
+      <div class="foot__group"><p class="foot__gt">Andra Markets</p><a href="https://andramarkets.com/methodology/">Methodology</a><a href="https://andramarkets.com/sources/">Data sources</a><a href="https://andramarkets.com/legal/">Legal notice</a><a href="https://andramarkets.com/privacy/">Privacy and cookies</a><a href="https://andramarkets.com/privacy/#storage" data-ck-open>Cookie settings</a></div>
+    </nav>
+    <ul class="foot__social" aria-label="Andra Markets on social media">
+      <li><a href="https://www.linkedin.com/company/andramarkets/" rel="me"><svg class="icon" aria-hidden="true"><use href="#i-linkedin-logo"/></svg>LinkedIn</a></li>
+      <li><a href="https://www.tiktok.com/@andramarkets" rel="me"><svg class="icon" aria-hidden="true"><use href="#i-tiktok-logo"/></svg>TikTok</a></li>
+    </ul>
+    <div class="foot__legal">
+      <span>&copy; 2026 Andra Markets</span>
+      <span><a href="https://andramarkets.com/legal/">For information only. Not investment advice.</a></span>
+      <nav class="langs foot__langs" aria-label="Language" translate="no"><a href="./" hreflang="en" lang="en" aria-current="true">English</a><a href="https://andramarkets.com/es/dashboards/credit-spreads/" hreflang="es" lang="es">Español</a><a href="https://andramarkets.com/pt/dashboards/credit-spreads/" hreflang="pt" lang="pt">Português</a><a href="https://andramarkets.com/fr/dashboards/credit-spreads/" hreflang="fr" lang="fr">Français</a><a href="https://andramarkets.com/de/dashboards/credit-spreads/" hreflang="de" lang="de">Deutsch</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/consent.js?v=60f69811af" defer></script><script src="../../assets/lang.js?v=0ca09490f0" defer></script><script src="../../assets/site.js?v=552a16fa52" defer></script><script src="../../assets/space.js?v=955bf487d0" defer></script><script src="../../assets/dashboard.js?v=f11422fddc" defer></script>
+
 </body>
 </html>
