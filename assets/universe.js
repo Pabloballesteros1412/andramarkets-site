@@ -15,6 +15,11 @@
    keeps its plain list of every document. */
 (function () {
   "use strict";
+  // as the galaxy's worker (universe.js started as a Worker by the page): build its points and send them back
+  if (typeof document === "undefined") {
+    self.onmessage = function (e) { var m = e.data, o = points(kit(m.px, m.S, m.seed), m.GB, m.GN, m.RG); self.postMessage(o, [o.gA.buffer, o.gB.buffer, o.gC.buffer]); };
+    return;
+  }
   var root = document.querySelector(".uni"); if (!root) return;
   var canvas = root.querySelector("canvas"), script = document.currentScript;
   var site = script ? script.src.replace(/assets\/[^/]*$/, "") : "../";   // the one English copy of the files
@@ -28,24 +33,21 @@
 
   // the documents, and the photograph whose light says where every point goes and what colour it is
   var photo = new Image(), data = new Promise(function (ok) { ok(JSON.parse(document.getElementById("uni-data").textContent)); });
-  photo.onload = function () { data.then(function (D) { start(D, photo); }).catch(function (e) { if (window.console) console.error(e); /* the list stays */ }); };
+  // decoded off the main thread first (decode()), so reading its light below does not stop the page to decode it
+  photo.onload = function () {
+    var decoded = photo.decode ? photo.decode().then(null, function () {}) : Promise.resolve();
+    decoded.then(function () { return data; }).then(function (D) { start(D, photo); }).catch(function (e) { if (window.console) console.error(e); /* the list stays */ });
+  };
   photo.src = site + "assets/galaxy-ngc1232.webp";
 
-  function start(D, photo) {
-    var N = D.length; if (N < 3) return;
-    var seed = 4242;
-    function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+  // ---- the galaxy's generator: a seeded random sequence and the photograph's light. Shared by the page and its
+  // worker (this same file, above), which draws the galaxy's 650,000 points off the main thread, the same ones.
+  function kit(px, S, seed) {
+    // the same sequence as seed * 16807 % 2147483647 (the product is an exact integer below 2^53, so floor of
+    // the quotient is exact), without the slow floating-point remainder: it runs some ten million times
+    function rnd() { var x = seed * 16807; seed = x - Math.floor(x / 2147483647) * 2147483647; return seed / 2147483647; }
     function gauss() { var u = 0; for (var i = 0; i < 6; i++) u += rnd(); return (u - 3) / 0.71; }
-    function norm(v) { var l = Math.sqrt(v[0] * v[0] + v[1] * v[1] + v[2] * v[2]) || 1; return [v[0] / l, v[1] / l, v[2] / l]; }
-    function dist2(a, b) { var x = a[0] - b[0], y = a[1] - b[1], z = a[2] - b[2]; return x * x + y * y + z * z; }
     function mixc(a, b, t) { return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t]; }
-
-    // ---- where every point goes: on the light of a real galaxy (ESO's photograph of NGC 1232), read here and never drawn.
-    // A place is drawn at random, likelier where the photograph is brighter, and takes the colour it has there
-    var C = {}, CL = [];
-    GROUPS.forEach(function (g) { C[g[0]] = { k: g[0], name: g[1], unit: g[2] }; });
-    var S = 512, cv = document.createElement("canvas"); cv.width = cv.height = S;
-    var cx2 = cv.getContext("2d"); cx2.drawImage(photo, 0, 0, S, S); var px = cx2.getImageData(0, 0, S, S).data;
     var lumA = new Float32Array(S * S), ringS = new Float32Array(72), ringN = new Float32Array(72), radA = new Float32Array(S * S);
     (function () { for (var y = 0; y < S; y++) for (var x = 0; x < S; x++) { var o = (y * S + x) * 4, rr = Math.sqrt((x - S / 2) * (x - S / 2) + (y - S / 2) * (y - S / 2)) / (S / 2), l = (px[o] * 0.3 + px[o + 1] * 0.5 + px[o + 2] * 0.2) / 255;
       lumA[y * S + x] = l; radA[y * S + x] = rr; if (rr < 1) { ringS[Math.floor(rr * 71)] += l; ringN[Math.floor(rr * 71)]++; } } })();
@@ -64,6 +66,41 @@
         return { x: ((lo % S) + 0.5 + gauss() * 0.75) / S * 2 - 1, z: (Math.floor(lo / S) + 0.5 + gauss() * 0.75) / S * 2 - 1, col: c };   // spread past its own cell, so no grid shows close in
       };
     }
+    return { rnd: rnd, gauss: gauss, mixc: mixc, sampler: sampler, seed: function () { return seed; }, reseed: function (v) { seed = v; } };
+  }
+  // the galaxy's points: thicker at the core, a few of them larger
+  function points(G, GB, GN, RG) {
+    var rnd = G.rnd, gauss = G.gauss, mixc = G.mixc, sampler = G.sampler, gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
+    var at = sampler(4.2, 0, 0.98);
+    var GH = 0;
+    for (var n = 0; n < GN; n++) {
+      var n3 = n * 3, n4 = n * 4, col;   // written in place, in the same order of draws as before
+      if (n >= GN - GH) { var hx = gauss() * 1.7, hy = gauss() * 1.1, hz = gauss() * 1.7; gA[n4] = Math.sqrt(hx * hx + hz * hz); gA[n4 + 1] = Math.atan2(hz, hx); gA[n4 + 2] = hy; gA[n4 + 3] = 0; gB[n3] = 0.012 + rnd() * 0.012; gB[n3 + 1] = 0.25 + rnd() * 0.4; gB[n3 + 2] = rnd(); col = mixc([1, 0.94, 1], [0.8, 0.88, 1], rnd()); gC[n3] = col[0]; gC[n3 + 1] = col[1]; gC[n3 + 2] = col[2]; continue; }
+      var fine = n >= GB, q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = !fine && rnd() < 0.012, near = Math.min(1, rn / 0.2);
+      var bul = rnd() < (fine ? 0.045 : 0.065), by = 0;
+      if (bul) {   // the bulge: a ball of old gold stars about the core, flatter than it is wide
+        var bs = rnd() < 0.28 ? 0.6 : 0.3; x = gauss() * bs; z = gauss() * bs; by = gauss() * bs * 0.72; r = Math.sqrt(x * x + z * z); rn = r / RG; near = Math.min(1, rn / 0.2);
+        var br = Math.min(1, Math.sqrt(r * r + by * by * 2.8) / 0.95); q = { col: mixc(mixc([0.9, 0.66, 1], [1, 0.3, 0.72], br), [1, 0.95, 1], rnd() * 0.18) };
+      }
+      gA[n4] = r; gA[n4 + 1] = Math.atan2(z, x); gA[n4 + 2] = bul ? by : gauss() * (0.03 + 0.012 * rn + 0.16 * Math.exp(-rn * 8)); gA[n4 + 3] = 0;
+      gB[n3] = big ? 0.017 + rnd() * 0.01 : fine ? 0.002 + rnd() * 0.0022 : 0.0075 + rnd() * 0.0045; gB[n3 + 1] = (big ? 0.8 : fine ? 0.2 + rnd() * 0.3 : 0.115 + rnd() * 0.15) * (0.8 + 0.2 * near); gB[n3 + 2] = rnd();
+      col = q.col; gC[n3] = col[0]; gC[n3 + 1] = col[1]; gC[n3 + 2] = col[2];
+    }
+    return { gA: gA, gB: gB, gC: gC, seed: G.seed() };
+  }
+
+  function start(D, photo) {
+    var N = D.length; if (N < 3) return;
+    function norm(v) { var l = Math.sqrt(v[0] * v[0] + v[1] * v[1] + v[2] * v[2]) || 1; return [v[0] / l, v[1] / l, v[2] / l]; }
+    function dist2(a, b) { var x = a[0] - b[0], y = a[1] - b[1], z = a[2] - b[2]; return x * x + y * y + z * z; }
+
+    // ---- where every point goes: on the light of a real galaxy (ESO's photograph of NGC 1232), read here and never drawn.
+    // A place is drawn at random, likelier where the photograph is brighter, and takes the colour it has there
+    var C = {}, CL = [];
+    GROUPS.forEach(function (g) { C[g[0]] = { k: g[0], name: g[1], unit: g[2] }; });
+    var S = 512, cv = document.createElement("canvas"); cv.width = cv.height = S;
+    var cx2 = cv.getContext("2d"); cx2.drawImage(photo, 0, 0, S, S); var px = cx2.getImageData(0, 0, S, S).data;
+    var G = kit(px, S, 4242), rnd = G.rnd, gauss = G.gauss, mixc = G.mixc, sampler = G.sampler;
     var RG = 3.2, cx = Math.cos(0.05), sx = Math.sin(0.05), cz = Math.cos(-0.12), sz = Math.sin(-0.12);
     var LEAN = [cz, -sz, 0, cx * sz, cx * cz, -sx, sx * sz, sx * cz, cx], ID = new Float32Array([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
     var LEANM = new Float32Array([LEAN[0], LEAN[3], LEAN[6], LEAN[1], LEAN[4], LEAN[7], LEAN[2], LEAN[5], LEAN[8]]);
@@ -161,23 +198,19 @@
     }
     var quad = buffer(new Float32Array([-0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5]));
 
-    // the galaxy's points: thicker at the core, a few of them larger
-    var WHITE = [0.97, 0.98, 1], GB = window.innerWidth < 900 ? 120000 : 230000, GN = GB + (window.innerWidth < 900 ? 130000 : 420000), gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
-    (function () {
-      var at = sampler(4.2, 0, 0.98);
-      var GH = 0;
-      for (var n = 0; n < GN; n++) {
-        if (n >= GN - GH) { var hx = gauss() * 1.7, hy = gauss() * 1.1, hz = gauss() * 1.7; gA.set([Math.sqrt(hx * hx + hz * hz), Math.atan2(hz, hx), hy, 0], n * 4); gB.set([0.012 + rnd() * 0.012, 0.25 + rnd() * 0.4, rnd()], n * 3); gC.set(mixc([1, 0.94, 1], [0.8, 0.88, 1], rnd()), n * 3); continue; }
-        var fine = n >= GB, q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = !fine && rnd() < 0.012, near = Math.min(1, rn / 0.2);
-        var bul = rnd() < (fine ? 0.045 : 0.065), by = 0;
-        if (bul) {   // the bulge: a ball of old gold stars about the core, flatter than it is wide
-          var bs = rnd() < 0.28 ? 0.6 : 0.3; x = gauss() * bs; z = gauss() * bs; by = gauss() * bs * 0.72; r = Math.sqrt(x * x + z * z); rn = r / RG; near = Math.min(1, rn / 0.2);
-          var br = Math.min(1, Math.sqrt(r * r + by * by * 2.8) / 0.95); q = { col: mixc(mixc([0.9, 0.66, 1], [1, 0.3, 0.72], br), [1, 0.95, 1], rnd() * 0.18) };
-        }
-        gA.set([r, Math.atan2(z, x), bul ? by : gauss() * (0.03 + 0.012 * rn + 0.16 * Math.exp(-rn * 8)), 0], n * 4);
-        gB.set([big ? 0.017 + rnd() * 0.01 : fine ? 0.002 + rnd() * 0.0022 : 0.0075 + rnd() * 0.0045, (big ? 0.8 : fine ? 0.2 + rnd() * 0.3 : 0.115 + rnd() * 0.15) * (0.8 + 0.2 * near), rnd()], n * 3); gC.set(q.col, n * 3);
-      }
-    })();
+    var WHITE = [0.97, 0.98, 1], GB = window.innerWidth < 900 ? 120000 : 230000, GN = GB + (window.innerWidth < 900 ? 130000 : 420000), gA, gB, gC;
+    // the points are drawn by a worker (this file again) so the page keeps answering while they are made; where
+    // there is no worker, here. Either way the same points, and the sequence goes on from where they left it.
+    var wk = null, made = false;
+    function take(o) { if (made) return; made = true; if (wk) wk.terminate(); gA = o.gA; gB = o.gB; gC = o.gC; G.reseed(o.seed); rest(); }
+    function here() { take(points(G, GB, GN, RG)); }
+    try { if (window.Worker && script && script.src) wk = new Worker(script.src); } catch (e) { wk = null; }
+    if (wk) {
+      wk.onmessage = function (e) { take(e.data); };
+      wk.onerror = function (e) { if (e && e.preventDefault) e.preventDefault(); here(); };
+      wk.postMessage({ px: px, S: S, seed: G.seed(), GB: GB, GN: GN, RG: RG });
+    } else here();
+    function rest() {
     var gAB = buffer(gA), gBB = buffer(gB), gCB = buffer(gC);
     var i, stars = cloud(R, true);
     R.forEach(function (p) { p.w = p.pos.slice(); p.f = [0.22 + rnd() * 0.3, 0.2 + rnd() * 0.3, 0.22 + rnd() * 0.3]; });
@@ -636,4 +669,5 @@
     setDim();
     requestAnimationFrame(frame);
   }
-})();
+  }
+  })();

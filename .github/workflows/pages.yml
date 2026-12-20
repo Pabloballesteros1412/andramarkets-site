@@ -440,6 +440,9 @@ jobs:
           E=tools/minify/node_modules/.bin/esbuild
           $E _site/assets/*.js --minify --target=es2017 --outdir=_site/assets --allow-overwrite --log-level=warning
           $E _site/assets/*.css --minify --target=chrome87,edge88,firefox78,safari14 --outdir=_site/assets --allow-overwrite --log-level=warning
+          # Hedge Fund Data's own scripts and styles (assets/hf/, not its vendor/ folder, which ships minified)
+          $E _site/assets/hf/*.js --minify --target=es2017 --outdir=_site/assets/hf --allow-overwrite --log-level=warning
+          $E _site/assets/hf/*.css --minify --target=chrome87,edge88,firefox78,safari14 --outdir=_site/assets/hf --allow-overwrite --log-level=warning
       # Every folder of pages the build wrote (GENERATED in tools/build_site.py) must be
       # staged: contact/ was built but left out of the list above on 8 Nov 2026, so the live
       # site linked to a 404 until this check and the copy were added.

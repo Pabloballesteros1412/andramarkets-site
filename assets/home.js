@@ -360,8 +360,8 @@
     var pg = g.createProgram(); g.attachShader(pg, sh2(g.VERTEX_SHADER, vs)); g.attachShader(pg, sh2(g.FRAGMENT_SHADER, fs)); g.linkProgram(pg); if (!g.getProgramParameter(pg, g.LINK_STATUS)) return; g.useProgram(pg);
     var bf = g.createBuffer(); g.bindBuffer(g.ARRAY_BUFFER, bf); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), g.STATIC_DRAW); var la = g.getAttribLocation(pg, "a"); g.enableVertexAttribArray(la); g.vertexAttribPointer(la, 2, g.FLOAT, false, 0, 0);
     SAT.u = { rot: g.getUniformLocation(pg, "uRot"), px: g.getUniformLocation(pg, "uPx"), tilt: g.getUniformLocation(pg, "uTilt"), aa: g.getUniformLocation(pg, "uAA") }; g.uniform1i(g.getUniformLocation(pg, "T"), 0); g.uniform1i(g.getUniformLocation(pg, "Tr"), 1);
-    function tex(src, unit, fmt, wrap) { var im = new Image(); im.onload = function () { g.activeTexture(g.TEXTURE0 + unit); var tx = g.createTexture(); g.bindTexture(g.TEXTURE_2D, tx); g.texImage2D(g.TEXTURE_2D, 0, fmt, fmt, g.UNSIGNED_BYTE, im); g.generateMipmap(g.TEXTURE_2D);
-      g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, g.LINEAR_MIPMAP_LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MAG_FILTER, g.LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_S, wrap); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE); SAT.ok++; }; im.src = src; }
+    function tex(src, unit, fmt, wrap) { var im = new Image(); var up = function () { g.activeTexture(g.TEXTURE0 + unit); var tx = g.createTexture(); g.bindTexture(g.TEXTURE_2D, tx); g.texImage2D(g.TEXTURE_2D, 0, fmt, fmt, g.UNSIGNED_BYTE, im); g.generateMipmap(g.TEXTURE_2D);
+      g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, g.LINEAR_MIPMAP_LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MAG_FILTER, g.LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_S, wrap); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE); SAT.ok++; }; im.src = src; if (im.decode) im.decode().then(up, function () { if (im.complete && im.naturalWidth) up(); }); else im.onload = up; }
     tex(DATA.saturn, 0, g.RGB, g.REPEAT); tex(DATA.ring, 1, g.RGBA, g.CLAMP_TO_EDGE);
   }
   function drawSaturn(t, X0, Y0, S) {
@@ -472,7 +472,8 @@
   }
   document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a || reduce) return; var sec = document.getElementById(a.getAttribute("href").slice(1)); if (!sec || !sec.hasAttribute("data-shape")) return;
     var b = +sec.getAttribute("data-shape"), cur = Math.round(prog); if (jump) cur = jump.b; if (b !== cur) jump = { a: cur, b: b, t0: performance.now(), fixed: true }; });
-  var img = new Image(); img.onload = function () { build(img); }; img.src = DATA.horse;
+  // the horse is decoded off the main thread where the browser can before its pixels are read
+  var img = new Image(), horseIn = function () { build(img); }; img.src = DATA.horse; if (img.decode) img.decode().then(horseIn, function () { if (img.complete && img.naturalWidth) horseIn(); }); else img.onload = horseIn;
 })();
 
 /* leaving for another page: the scene carries the eye in, then the page changes; the next page knows it comes from here */
