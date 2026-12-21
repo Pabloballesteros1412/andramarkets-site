@@ -1,0 +1,873 @@
+Andra Markets · Global Markets Research
+Credit · Emerging Markets
+
+Thematic Research
+
+Report No. 2026-273 · Wednesday, 16 December 2026
+
+Analysis · Sovereign Spreads, Local Debt, Issuance and Restructurings
+
+Tight Spreads, Loose Ends:
+Emerging-Market Sovereign
+Debt in 2026
+Emerging-market governments borrowed more than ever this year, earned upgrades and
+avoided a wave of defaults, yet their dollar bonds have lost money. This report follows the
+year in returns and spreads, the local-currency market against a strong dollar, the record
+issuance, the high-yield and frontier names, Argentina’s round trip, the restructurings still
+open and the rating changes.
+Global Markets Research · Credit Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. EMB, the largest fund of emerging-market dollar bonds, is down 6.5% in price
+254 → 289
+→ 187bp
+
+this year to 15 December and 1.8% after coupons, against 0.6% for seven-to-ten-year Treasuries. The
+local-currency fund EMLC is down 2.0% after coupons as the dollar index rose 8.2%. For nine months
+spreads did the work: the J.P. Morgan EMBI Global Diversified spread went from 254bp at the end of
+2025 to 289bp in March and about 187bp at the end of September, while the ten-year Treasury yield
+climbed toward its 5.31% peak of 5 October. Since October the trade has run the other way: Treasuries
+rallied and EM bonds did not, and the spread on EMB’s portfolio was 245bp on 14 December. Issuance
+ran at a record pace, upgrades outnumbered downgrades and no major new default came, but the tail is
+busy: Senegal is reprofiling, Venezuela has put its debt at $237.5 billion and Argentina’s country risk is
+947bp, up from 571bp. Our reading: the asset class is sound and the carry is real, but at these spreads
+the weakest credits pay too little; we prefer BB sovereigns and local debt where real rates are high.
+EMB total return, 2026
+
+EMB portfolio spread
+
+Argentina country risk
+
+Flows into EM bond funds
+
+−1.8%
+
+245bp
+
+947bp
+
++$36.3bn
+
+price −6.5%; IEF −0.6%;
+to 15 Dec
+
+option-adjusted, 14 Dec;
+yield 7.38%, duration 6.3
+years
+
+15 Dec; 571bp at end2025, peak 1,094bp on 24
+Nov
+
+January to September (J.P.
+Morgan); local +$20.0bn
+
+coupons saved
+the year
+
+Q4: Treasuries
+rally, EM lags
+
+Exhibit 1. Total return on emerging-market dollar bonds (EMB) and seven-to-ten-year Treasuries (IEF) in 2026 (31
+December 2025 = 100), with the ten-year Treasury yield
+
+EMB 98.2,
+IEF 99.4:
+EM behind
+
+EMB TOTAL RETURN (R1) 98.2
+
+IEF TOTAL RETURN (R1) 99.4
+
+Q2: EM rallies, Treasuries flat
+
+104.0
+102.0
+100.0
+99.4
+98.2
+98.0
+96.0
+
+5 Oct: 10y at 5.31%
+
+94.0
+
+US ten-year Treasury yield (%)
+4.00
+
+10y: 4.16% →
+5.31% → 4.84%
+
+2.00
+0.00
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-15DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes and distributions, 31 December 2025 to 15 December 2026; total return with distributions reinvested
+on the ex-date. Lower panel: CBOE ten-year Treasury yield index (^TNX), %. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EM SOVEREIGN DEBT IN 2026
+
+1 OF 6
+
+1.0 The Year in Returns
+EMBI GD:
+−1.26, +4.63,
+−3.86
+
+Coupons against prices
+
+The index tells the story by quarter. J.P. Morgan’s EMBI Global Diversified, the benchmark for dollar
+sovereign debt, lost 1.26% in the first quarter as Treasury yields and spreads rose together, gained
+4.63% in the second and lost 3.86% in the third, when almost all of the loss came from Treasuries
+(State Street Global Advisors); it was down 0.67% for the year at the end of September and, by UBS’s
+count, gained 1.35% in October. The funds investors can buy show the rest. EMB has lost 6.5% in
+price and 1.8% after coupons this year; Vanguard’s VWOB 1.9% and the equal-weighted PCY 3.0%.
+Only the VanEck fund of high-yield EM corporates (HYEM) is above zero, at 0.5%. Coupons are
+doing the work: EMB’s portfolio yields 7.38% to maturity with a duration of 6.3 years, and its 30-day
+SEC yield is 6.75%. Treasuries were no refuge: the ten-year yield rose from 4.16% at the end of 2025
+to 5.31% on 5 October, weeks after the Fed’s first hike (Andra Markets 2026-154), and closed at
+4.84% on Tuesday.
+
+only HYEM
+above zero
+
+Exhibit 2. Total return in 2026: emerging-market and US bond funds (%, 31 December 2025 to 15 December 2026)
++0.50%
+
+EM high-yield corporates (HYEM)
+−0.35%
+
+US high yield (HYG)
+EM high yield (EMHY)
+
+−0.55%
+
+Treasuries 7-10y (IEF)
+
+−0.57%
+
+US inv. grade (LQD)
+
+−1.37%
+
+Treasuries 20y+ (TLT)
+
+−1.43%
+−1.81%
+
+EM dollar sovereigns (EMB)
+
+−1.91%
+
+EM sovereigns (VWOB)
+
+−2.02%
+
+EM local currency (EMLC)
+EM sovereigns, equal wt (PCY)
+
+EM debt behind
+Treasuries
+
+−1.01%
+
+EM local, ex-China (LEMB)
+
+−2.96%
+
+−3.00%
+
+−2.50%
+
+−2.00%
+
+−1.50%
+
+−1.00%
+
+−0.50%
+
+0.00%
+
++0.50%
+
++1.00%
+
+Source: Yahoo Finance closes and distributions; total return with distributions reinvested. LEMB paid no distribution in the period.
+HYEM: VanEck EM high-yield corporates; EMHY: iShares J.P. Morgan EM high yield; PCY: Invesco EM sovereign. Andra Markets
+arithmetic.
+
+Exhibit 3. Option-adjusted spreads in 2026: EM high-yield and investment-grade corporates and US high yield (basis
+points)
+EM high-yield corporates
+
+US high yield
+
+EM investment-grade corporates
+
+500
+434
+
+400
+
+EM HY: 345 →
+276 → 434bp
+
+385
+
+300
+
+11 Sep: 276bp, the low
+
+200
+
+115
+
+100
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: ICE BofA indices via FRED (BAMLEMHBHYCRPIOAS, BAMLEMIBHGCRPIOAS, BAMLH0A0HYM2), daily, 31 December
+2025 to 14 December 2026. Corporate indices are shown because no daily sovereign spread is published free of charge.
+
+1.5 Spreads: Tight, Then Less So
+Q3: spreads
+flat, Treasuries
+−3.73 pts
+
+187bp in September, wider since
+
+For most of the year investors bought the yield and accepted a thinner spread. After widening to 289bp
+in the first-quarter sell-off, the EMBI Global Diversified spread tightened to about 187bp by the end of
+September (State Street; Fort Washington puts it at 186bp); in the third quarter the spread component
+of the return was −0.14 points and the Treasury component −3.73. The fourth quarter reversed it. Since
+30 September IEF has returned 4.3% as the ten-year yield fell from 5.29%, while EMB returned 0.5%:
+with a duration of 6.3 years, that gap implies spreads about 50-60bp wider, on our arithmetic. The
+spread on EMB’s own portfolio, which tracks a narrower J.P. Morgan index, was 245bp on 14
+December. The daily corporate indices show the timing: ICE BofA’s EM high-yield corporate spread
+went from 276bp on 11 September to 452bp on 25 November and was 434bp on 14 December. The
+pressure came with the dollar, at a 21-month high, and with foreign selling: the IIF counted $22.8
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EM SOVEREIGN DEBT IN 2026
+
+2 OF 6
+
+Q4: EMB +0.5%,
+IEF +4.3%
+
+billion of outflows from emerging markets in November, $5 billion of it from bonds (Andra Markets
+2026-194).
+Exhibit A. Emerging-market debt quarter by quarter in 2026: index and fund returns, yields and fund flows
+
+Q1
+
+Q2
+
+Q3
+
+Q4 to 15 Dec
+
+EMBI Global Diversified, return %
+
+−1.26
+
++4.63
+
+−3.86
+
++1.35 (Oct)
+
+GBI-EM Global Diversified, return %
+
+−2.25
+
++3.85
+
+−0.94
+
+n/a
+
+CEMBI Broad Diversified, return %
+
+−0.21
+
++2.42
+
+−1.83
+
+n/a
+
+EMB fund, total return %
+
+−1.61
+
++4.05
+
+−4.58
+
++0.53
+
+EMLC fund, total return %
+
+−1.85
+
++3.48
+
+−1.30
+
+−2.26
+
+IEF fund, total return %
+
+−0.13
+
++0.08
+
+−4.58
+
++4.26
+
+EMBI GD yield at quarter-end, %
+
+7.31
+
+6.92
+
+7.23
+
+7.38*
+
+US ten-year yield at quarter-end, %
+
+4.30
+
+4.44
+
+5.29
+
+4.86†
+
+Flows, hard-currency funds, $bn
+
++5.9
+
++9.0
+
++1.4
+
+n/a
+
+Flows, local-currency funds, $bn
+
++11.4
+
++4.5
+
++4.1
+
+n/a
+
+Sources: State Street Global Advisors quarterly EM debt commentaries (J.P. Morgan index returns, yields and fund flows); UBS (October
+return); Yahoo Finance (fund total returns, Andra Markets arithmetic); FRED DGS10. *EMB portfolio yield to maturity, 14 December
+(iShares). †14 December.
+
+2.0 Local Currency
+DXY +8.2%,
+106.33
+
+Carry against a strong dollar
+
+Local-currency debt pays more and carries the currency risk. The GBI-EM Global Diversified lost
+2.25% in the first quarter, gained 3.85% in the second and lost 0.94% in the third, which left it up
+0.56% at the end of September with a yield of 6.54%. The fourth quarter has been harder: the dollar
+index rose to 106.33 on Tuesday, up 8.2% this year and its highest close since early 2025, and EMLC
+has lost 2.3% since September, 7.6% in price and 2.0% after coupons for the year. The split inside the
+index is wide. Four emerging central banks have raised rates since July to defend their currencies,
+Indonesia among them (Andra Markets 2026-194), and J.P. Morgan Asset Management puts forwardlooking real policy rates at 9.4% in Brazil, 6.7% in Colombia, 3.8% in South Africa and 3.0% in
+Mexico, against 1.8% in the United States. Investors kept buying anyway: local-currency funds took in
+$20.0 billion in the first nine months, more than the $16.3 billion that went to hard-currency funds.
+
+real rates:
+Brazil 9.4%,
+US 1.8%
+
+Exhibit 4. Net flows into emerging-market bond funds by quarter and currency, January to September 2026 ($
+billion)
+
++5.9
+
+Q1, hard currency
+
++9.0
+
+Q2, hard currency
++4.5
+
+Q2, local currency
+
++4.1
+
+Q3, local currency
+Q3, hard currency
+0.0
+
+local led
+all year
+
++11.4
+
+Q1, local currency
+
++1.4
+
++2.0
+
++4.0
+
++6.0
+
++8.0
+
++10.0
+
++12.0
+
+Source: J.P. Morgan fund-flow data as reported in State Street Global Advisors’ quarterly EM debt commentaries. Fourth-quarter fund
+data are not yet published; the IIF’s November estimate of portfolio flows, −$5 billion for EM bonds, is a different measure.
+
+2.5 Supply
+Jan: $69.9bn,
+a monthly
+record
+
+A record year of borrowing
+
+Governments borrowed while spreads were tight. January was the busiest month on record for
+emerging-market sovereign issuance, at $69.9 billion, and emerging borrowers, sovereign and
+corporate, sold $450 billion of international bonds in the first half, up 15% and a record for any first
+half (Bloomberg); Mexico, Saudi Arabia, Korea, Poland, Turkey and Brazil each sold more than $10
+billion. By the end of September issuance in the EMBI Global Diversified universe was $226 billion,
+the most ever at that point of a year (Fort Washington). The frontier came back too: Kenya sold $2.25
+billion in February and Angola $2.5 billion while buying back its 2028 notes; Turkey sold €1.25 billion
+in November and Kazakhstan €700 million on 30 November. Argentina is the exception: it has not sold
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EM SOVEREIGN DEBT IN 2026
+
+3 OF 6
+
+Argentina: no
+new dollar debt
+since August
+
+new local-law dollar debt since August, when some notes yielded 17%. Heavy early borrowing leaves
+less to raise in January, when markets usually reopen with a rush.
+
+3.0 High Yield and the Frontier
+
+The best nine months, the worst quarter
+
+Exhibit 5. EMB by credit rating, 14 December 2026 (% of the fund)
+40.0
+30.0
+20.0
+
+investment
+grade 51.8%
+
+34.2
+25.4
+20.0
+
+17.6
+
+10.0
+2.5
+
+0.0
+
+A
+
+BBB
+
+BB
+
+B
+
+CCC and below
+
+Source: iShares, EMB fund page, credit-quality breakdown as of 14 December 2026 (0.15% not rated and 0.12% cash not shown).
+Investment grade in grey, high yield in black.
+
+B-rated
+reserves
+doubled
+
+The lower-rated half of the market led for most of the year. By 11 September EM sovereign and
+corporate high yield had returned about 5%, the best of any fixed-income sector, while EM investmentgrade sovereigns lagged (J.P. Morgan Asset Management). The reasons were real: reserve coverage
+among B-rated sovereigns has doubled since 2022, fiscal deficits are narrower, and there were no
+sovereign defaults in 2024 or 2025. The fourth quarter took some of it back: EMHY has lost 0.8% and
+HYEM 1.6% since September, against a gain of 0.5% for EMB. High yield is now a large part of the
+benchmark. On iShares’ count EMB is 47.9% high yield, with BB at 25.4%, B at 20.0% and CCC or
+lower at 2.6%; Saudi Arabia, Mexico, Turkey, Indonesia and Brazil are its largest countries.
+
+3.5 Argentina
+
+EMB: 48%
+high yield
+
+From 402bp to 1,094bp
+
+Exhibit 6. Argentina country risk (J.P. Morgan EMBI spread, basis points), 29 December 2025 to 15 December 2026,
+with the change since the end of 2025
+ARGENTINA RIESGO PAIS, BP (R1) 947
+1200
+
+24 Nov: 1,094bp
+
+1000
+
+947
+
+800
+600
+400
+
+10 Jul: 402bp
+
+500
+
+Change since 29 Dec 2025 (bp)
+
++376bp
+this year
+
+0
+Jan 2026
+
+Apr 2026
+
+RAVA BURSATIL, DAILY, 29DEC2025-15DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Rava Bursátil, daily closing values of the riesgo país, 29 December 2025 to 15 December 2026. Lower panel: level minus 571bp,
+the close of 29 December 2025, basis points. Andra Markets arithmetic.
+
+three
+upgrades,
+then a sell-off
+
+No large sovereign moved more. Argentina’s country risk, J.P. Morgan’s spread on its dollar bonds,
+ended 2025 at 571bp and fell to 402bp on 10 July after all three agencies upgraded it: Fitch and S&P to
+B− in May and June, Moody’s to B3 from Caa1 in July. It then more than doubled, to 1,094bp on 24
+November, as investors priced the 2027 presidential election and the dollar payments due in January;
+one report put the rate implied between the 2027 and 2028 bonds at 44.3%, from 12.5%. It closed at
+947bp on Tuesday (Rava). The upgrades have not bought market access: the government has not sold
+new dollar debt since August and relies on official lenders, including an Inter-American Development
+Bank programme of about $6 billion announced in early December. At 947bp it pays nearly four times
+the spread on EMB’s portfolio, which says the market doubts the next payments more than the last
+upgrades.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EM SOVEREIGN DEBT IN 2026
+
+4 OF 6
+
+2027-28 implied
+rate: 44.3%
+
+4.0 Defaults and Restructurings
+Ethiopia:
+98.46% agree
+
+Old cases closing, one new one
+
+The restructuring list is about old defaults closing and one new case opening. Holders of 98.46% of
+Ethiopia’s $1 billion eurobond have accepted its exchange, which binds the rest; settlement is expected
+on 18 December. Venezuela published an economic framework on 24 November that puts public debt
+at $237.5 billion, 242% of GDP, with $110.1 billion of eurobond claims including $45.9 billion of pastdue interest; the bonds rose about four cents. Lebanon’s defaulted eurobonds were near 30 cents at the
+end of September, from 25 in June, on hopes of a restructuring. Senegal is the new case. It reached a
+staff-level agreement with the IMF on 1 September for a 36-month programme of about $2.2 billion
+that reprofiles about $1.1 billion of eurobonds due from 2026 to 2028 and leaves its regional franc debt
+out; its bonds trade below 50 cents and the IMF board has yet to meet. Ukraine has an $8.1 billion IMF
+programme from February, with a funding gap the Fund puts at $54 billion to 2029.
+
+Venezuela:
+$237.5bn
+
+Exhibit B. Sovereign restructurings and stressed credits, December 2026
+
+Sovereign
+
+Where it stands
+
+Latest
+
+Next
+
+Ethiopia
+
+$1bn eurobond exchange
+
+98.46% consent
+
+settlement, 18 Dec
+
+Venezuela
+
+framework published 24 Nov
+
+debt $237.5bn; eurobonds $110.1bn
+
+creditor talks
+
+Senegal
+
+IMF staff-level deal, 1 Sep
+
+≈$1.1bn eurobonds to reprofile
+
+IMF board
+
+Lebanon
+
+in default since 2020
+
+eurobonds ≈30 cents (Sep)
+
+restructuring plan
+
+Ukraine
+
+IMF programme, $8.1bn (Feb)
+
+$54bn gap to 2029 (IMF)
+
+programme reviews
+
+Argentina
+
+paying; no new dollar debt since Aug
+
+947bp, 15 Dec
+
+payments due 9 Jan
+
+Sources: IMF press release 26/282 (Senegal); Reuters via GV Wire (Venezuela); press reports (Ethiopia, Lebanon, Ukraine, Argentina);
+Rava Bursátil.
+
+4.5 Ratings
+7 up, 2 down
+(Fitch, H1)
+
+More up than down
+
+Rating momentum is still positive. Fitch counted seven emerging-market sovereign upgrades in the
+first half against two downgrades, Bahrain and Mozambique. Argentina went to B− at Fitch and S&P
+and to B3 at Moody’s; South Africa to BB at Fitch; Ghana to B3 from Caa1 at Moody’s on 9 October.
+Mexico was the large downgrade, to Baa3 from Baa2 at Moody’s on 21 May, and S&P has it on
+negative outlook, as it does Romania at BBB− and Senegal at CCC+. J.P. Morgan Asset Management
+expects upgrades for India, Morocco, Turkey, Uzbekistan and Zambia.
+Exhibit C. Selected sovereign rating actions in 2026
+
+Sovereign
+
+Agency
+
+Action
+
+When
+
+Argentina
+
+Fitch; S&P; Moody’s
+
+upgrades to B−, B− and B3 (from Caa1)
+
+May; Jun; Jul
+
+South Africa
+
+Fitch
+
+upgrade to BB from BB−
+
+first half
+
+Ghana
+
+Moody’s
+
+upgrade to B3 from Caa1
+
+9 Oct
+
+Mexico
+
+Moody’s; S&P
+
+downgrade to Baa3 from Baa2; outlook negative
+
+21 May
+
+Bahrain; Mozambique
+
+Fitch
+
+downgrades
+
+first half
+
+Senegal; Romania
+
+S&P
+
+CCC+ and BBB−, outlooks negative
+
+2026
+
+Sources: rating agency announcements as reported in the press; Fitch’s mid-year sovereign count as reported; J.P. Morgan Asset
+Management, Emerging market debt in five charts, Q4 2026.
+
+5.0 Our Reading
+BB and
+high real
+rates
+
+Sound credit, thin pay
+
+Emerging-market sovereign debt has had a better year than its returns suggest. Governments borrowed
+at record pace, ratings rose, defaults stayed rare and the losses came mostly from Treasuries and the
+dollar. The problem is price, not credit. Spreads that tightened to about 187bp in September left little
+room for a quarter in which the dollar rose and foreigners sold, and they are wider since. With EMB
+yielding 7.4% and Treasuries 4.8%, the carry is real. We would own BB sovereigns, where upgrades
+are most likely, and local debt in Brazil and Colombia, where real rates are high, and we would avoid
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EM SOVEREIGN DEBT IN 2026
+
+5 OF 6
+
+CCC: too
+little pay
+
+the single-B and CCC names whose spreads still price a calm year. The record issuance cuts both
+ways: many governments raised money early at tight spreads, but next year’s supply will meet a
+market that foreign investors were leaving in November.
+Exhibit D. The calendar for emerging-market sovereign debt
+
+Date
+
+Event
+
+What to watch
+
+18 Dec
+
+Ethiopia eurobond exchange settles
+
+the first completed exchange of the year
+
+Late Dec to Jan
+
+IMF board on Senegal (date not set)
+
+programme approval; eurobond terms
+
+9 Jan 2027
+
+Argentina dollar bond payments
+
+reserves; any official financing
+
+January
+
+New-year issuance window
+
+whether investment-grade sovereigns front-load again
+
+26-27 Jan
+
+FOMC
+
+a third hike would test spreads and currencies
+
+Early 2027
+
+Venezuela creditor talks
+
+terms for $110bn of eurobond claims
+
+Sources: press reports; IMF; Federal Reserve; Andra Markets 2026-154. Dates for the IMF board and Venezuelan talks are not
+announced.
+
+5.5 What Would Change Our View
+a third
+Fed hike
+
+Three signals
+
+Three things would make us more cautious: a third Fed hike in January with the dollar index above
+106, which would hurt local debt most; an IMF board that delays Senegal’s programme; and any sign
+that Argentina cannot meet its 9 January payments without new official money, which would widen the
+whole high-yield tail. Two would make us bolder: a weaker dollar, which would make local debt our
+first choice, and a return of the EMBI spread toward 200bp with Treasuries stable, which would mean
+the fourth-quarter selling was positioning rather than credit.
+
+reading: the credit is sound and the carry is real, but spreads pay too
+little for the weakest names. own BB sovereigns and high-real-rate local
+debt; avoid the single-B and CCC tail
+Methodology and Source Notes
+Method. Fund returns are total returns from Yahoo Finance daily closes and distributions, reinvested on the ex-date, from 31
+December 2025 to 15 December 2026; EMB’s spread, yield, duration and rating mix are from the iShares fund page as of 14
+December. Corporate spreads and the ten-year yield are from FRED. Argentina’s country risk is Rava Bursátil’s daily close. The
+spread widening since September is our estimate from fund returns and duration, not a published figure. Not verified against a primary
+source: J.P. Morgan index returns, spreads, yields and fund flows, which come from State Street Global Advisors, Fort Washington
+and UBS commentaries (the end-June spread they give conflicts and is left out); issuance totals (Bloomberg, Fort Washington, press
+reports); the IIF’s November flows (Andra Markets 2026-194 and press); rating actions and the Fitch count (press reports); Ethiopia,
+Venezuela, Lebanon, Ukraine and Argentine market-access details (press reports, including Reuters and the FT). Senegal’s programme
+is from the IMF’s own release. Data as of 16 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; iShares; FRED (ICE BofA indices, DGS10); Rava Bursátil; IMF; J.P. Morgan Asset Management;
+State Street Global Advisors; Fort Washington; UBS; Bloomberg; Reuters; Andra Markets 2026-154 and 2026-194.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EM SOVEREIGN DEBT IN 2026
+
+6 OF 6

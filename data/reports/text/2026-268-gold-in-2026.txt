@@ -1,0 +1,888 @@
+Andra Markets · Global Markets Research
+Commodities · Precious Metals
+
+Thematic Research
+
+Report No. 2026-268 · Wednesday, 16 December 2026
+
+Analysis · Gold at the end of 2026
+
+Gold’s Lost Year: A Record in
+January, a Third Off by
+November, and What 2027
+Needs
+Gold closed at a record $5,318.40 on 29 January and lost 10.8% the next day. By 20
+November it was 34% lower, and on Tuesday it settled at $3,738.10, down 13.9% on the
+year. Central banks kept buying; the real yield and the dollar did the selling. This report
+reads the price path, the buyers, the miners, silver and platinum, and what would bring
+gold back in 2027.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. COMEX gold settled at $3,738.10 an ounce on Tuesday 15 December, 13.9%
+real yield
+1.89% → 2.78%
+
+lower this year and 29.7% below its record close of $5,318.40 on 29 January, after a 64.4% rise in
+2025. The fall has a clear cause. The ten-year inflation-protected Treasury yield has risen from 1.89%
+on the day of the record to 2.78%, and the Fed’s broad dollar index is up 6.6%, as a Federal Reserve
+under Kevin Warsh moved from cuts to hikes. The strategic buyer did not leave: central banks bought
+675 tonnes in the first nine months, 6% more than a year earlier, and the People’s Bank of China added
+gold for a 25th month in November. Gold ETFs took in $40 billion to November even after a $1.6
+billion outflow that month. Our reading: gold has found a floor in the official sector, not a catalyst. It
+needs real yields to turn, and we do not expect that before the second half of 2027.
+COMEX gold, 15 Dec
+
+Central-bank buying
+
+Gold ETF flows
+
+US 10-year real yield
+
+$3,738.10
+
+675 t
+
++$40bn
+
+2.78%
+
+−13.9% in 2026; record
+close $5,318.40
+
+Jan–Sep 2026, +6% y/y;
+Q3 321 t (WGC)
+
+Jan–Nov 2026; November
+−$1.6bn (WGC)
+
+14 Dec; 1.89% on 29 Jan
+(FRED)
+
+−33.9% at the
+20 Nov low
+
+CBs: 675 t
+in 9 months
+
+Exhibit 1. COMEX gold since January 2025 ($ per ounce; lower panel: % below the running record close)
+
+29 Jan:
+$5,318.40
+
+COMEX GOLD, $/OZ (R1) 3,738
+
+30 Jan: −10.8% in a day
+
+2025: +64%
+
+5,000
+4,000
+
+3,738
+
+3,000
+0
+
+Below the record close (%)
+
+20 Nov:
+$3,515.40,
+−33.9%
+
+−20
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-15DEC2026
+
+Oct 2026
+Andra Markets
+
+Source: Yahoo Finance, COMEX gold front-month futures (GC=F), daily settlements, 2 January 2025 to 15 December 2026. Lower
+panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD IN 2026
+
+1 OF 6
+
+1.0 The Price Path
+LBMA record
+$5,501.70
+(28 Jan, AM)
+2026 average
+$4,427, still
++28% on 2025
+
+Three months up, eight months down
+
+Gold entered 2026 at $4,341.10 after a 64.4% rise in 2025, and the first four weeks added another
+22.5%. It closed at $5,318.40 on 29 January, having traded as high as $5,586.20. The next day
+President Trump named Kevin Warsh to chair the Fed, and gold fell 10.8%, its largest one-day fall in
+the series, while silver lost 31.3% (Andra Markets 2026-215). The war with Iran brought buyers back:
+gold closed at $5,311.60 on 2 March, within 0.2% of the record. That was the last high.
+The rest of the year was a staircase down. Gold lost 16% in the second quarter, held between about
+$4,000 and $4,700 through the summer, then closed below $4,000 for good on 30 October as the tenyear Treasury yield touched 5.31% and the Fed’s first hike sank in (Andra Markets 2026-80). It closed
+at $3,515.40 on 20 November, its lowest close since August 2025 and 33.9% below the record, when
+the AI sell-off forced investors to raise cash. A six-day recovery to $3,801.80 ended with the Fed’s
+second hike on 9 December. The year’s average is still high: $4,427 on the futures, 28% above 2025’s,
+which is the number miners and central banks are paid on.
+
+30 Jan:
+Warsh named
+
+Fed hikes:
+16 Sep, 9 Dec
+
+Exhibit A. Gold’s 2026 in six closes (COMEX front month, $ per ounce)
+
+Date
+
+Close
+
+Change What moved it
+
+29 Jan
+
+5,318.40
+
++22.5% YTD record close; LBMA $5,501.70 on 28 Jan
+
+30 Jan
+
+4,745.10
+
+−10.8% on day Warsh named to chair the Fed
+
+2 Mar
+
+5,311.60
+
+−0.1% from record Iran war; post-strike high
+
+30 Oct
+
+3,898.90
+
+−26.7% from record 10-year at 5.31%; Fed hiking
+
+20 Nov
+
+3,515.40
+
+−33.9% from record AI sell-off, de-grossing
+
+15 Dec
+
+3,738.10
+
+−13.9% YTD after the 9 Dec hike
+
+Sources: Yahoo Finance (GC=F) daily settlements; LBMA, Precious Metals Market Report Q1 2026 (LBMA Gold Price record); Andra
+Markets 2026-80, 2026-163 and 2026-215. Andra Markets arithmetic.
+
+2.0 Real Yields and the Dollar
+weekly corr.
+−0.42 in 2026,
+−0.06 in 2025
+
+Priced like a long bond
+
+Gold pays nothing, so what it costs to hold is the real yield an investor gives up. In 2025 that link had
+broken: central banks and ETFs bought regardless, and weekly changes in gold and in the ten-year real
+yield were almost unrelated, a correlation of −0.06. In 2026 it came back. The correlation is −0.42, and
+the level explains the year: the real yield rose from 1.89% on 29 January to 2.95% on 5 October and
+again on 3 December, and stands at 2.78%. The Fed’s broad trade-weighted dollar index is up 6.6%
+since the record and the ICE dollar index is near 106, its highest since March 2025 (Andra Markets
+2026-158). Gold is being priced as a long-duration, dollar asset, as we argued in October.
+
+broad dollar
++6.6% since
+29 Jan
+
+Exhibit 2. COMEX gold and the US 10-year real yield since June 2025 ($ per ounce; basis points)
+COMEX GOLD, $/OZ (L1) 3,738
+
+5,000
+
+US 10Y REAL YIELD, BP (R1) 278
+300
+
+real yields down, gold up
+
+the gap
+closed when
+yields rose
+
+280
+278
+260
+
+4,500
+
+240
+220
+
+4,000
+
+200
+3,738
+3,500
+
+180
+
+real yields up a point since January
+Jul 2025
+
+Oct 2025
+
+YAHOO FINANCE, FRED, DAILY, 02JUN2025-14DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance (GC=F), daily settlements; FRED, market yield on 10-year Treasury inflation-indexed securities (DFII10), 2
+June 2025 to 15 December 2026 (gold) and 14 December (real yield).
+
+in yuan:
+−17.5%
+
+The dollar’s part shows when gold is priced in other currencies. Measured in euros or Swiss francs,
+gold is down less than 6% this year; in yen, rupees and sterling about 10–12%. It has fallen most in
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD IN 2026
+
+2 OF 6
+
+yuan, by 17.5%, because the yuan is one of the few currencies to have gained on the dollar (Andra
+Markets 2026-158). That helps explain why mainland Chinese gold funds were sellers in November
+while the central bank in Beijing kept buying.
+Exhibit 3. Gold’s change in 2026 measured in eight currencies (%, 31 December 2025 to 15 December 2026)
+Swiss franc
+
+−5.7%
+
+Euro
+
+−5.8%
+−9.7%
+
+Sterling
+
+−10.6%
+
+Australian dollar
+
+−10.9%
+
+Japanese yen
+
+−11.6%
+
+Indian rupee
+−13.9%
+
+US dollar
+Chinese yuan
+
+−17.5%
+
+−20.0%
+
+−17.5%
+
+−15.0%
+
+−12.5%
+
+−10.0%
+
+−7.5%
+
+−5.0%
+
+−2.5%
+
+0.0%
+
+Sources: Yahoo Finance, COMEX gold settlements (GC=F) and daily exchange rates; onshore USD/CNY close of 6.701 on 15 December
+from AsianBondsOnline (ADB). Andra Markets arithmetic.
+
+2.5 Central Banks
+Q3: 321 t,
++42% y/y
+
+The floor under the price
+
+The official sector bought through the fall. The World Gold Council puts central-bank demand at
+321 tonnes in the third quarter, 42% more than a year earlier and the most since late 2024, and 675
+tonnes in the first nine months, 6% more than in the same period of 2025. Only 120 tonnes of the third
+quarter were reported to the IMF; the Council estimates the rest. China’s central bank reported 63
+tonnes in the quarter and Poland’s 40, together 86% of reported buying, with Kazakhstan and
+Uzbekistan at 14 each; Russia, a seller of 19 tonnes, was the exception. The People’s Bank of China
+added 640,000 ounces in November, its 25th straight month, taking its holdings to 78.94 million
+ounces, worth $288.4 billion at end-November. They buy on weakness, not on momentum, which is
+why the official bid has cushioned the fall without stopping it.
+Exhibit 4. Reported central-bank gold purchases and sales in the third quarter of 2026 (tonnes)
+
++40 t
+
+Poland
++14 t
+
+Kazakhstan
+
++14 t
+
+Uzbekistan
++5 t
+
+Czech Republic
+Russia
+
+China + Poland:
+86% of the
+reported total
+
++63 t
+
+China
+
+PBOC: 25th
+month,
+78.94m oz
+
+−19 t
+
+−20 t
+
+0t
+
++20 t
+
++40 t
+
++60 t
+
+Source: World Gold Council, Gold Demand Trends Q3 2026, Central banks (3 November 2026), from IMF IFS and other reported data.
+The Council estimates total Q3 official demand at 321.2 tonnes, of which about 120 tonnes was reported.
+
+3.0 ETF Flows
+holdings
+4,254 t,
+AUM $502bn
+
+Asia bought, America sold
+
+Exchange-traded funds were the swing buyer. They took in 211 tonnes in the third quarter after 45
+tonnes of outflows in the second, the Council reports, and holdings reached a record 4,256 tonnes at
+the end of September. November broke a four-month run of inflows: global funds lost $1.6 billion,
+holdings fell 21 tonnes to 4,254 and assets dropped 7% to $502 billion. North American funds added
+$1.2 billion to 17 November, then shed $2.4 billion as the technology sell-off prompted ‘broad-based
+de-grossing’. India bought; mainland China sold. For the year to November inflows are still $40
+billion, 225 tonnes, with Asia and Europe providing nearly all of it.
+The rest of the demand picture shows what high prices did. Total demand in the third quarter was 1,369
+tonnes, 1% less than a year earlier, but its value rose 22% to $188 billion at an average price of $4,262.
+Jewellery fell 17% to 313 tonnes, the weakest third quarter in the Council’s series since 2000, and bars
+and coins fell 19% to 268 tonnes. Supply rose: mine output reached a third-quarter record of 1,071
+tonnes, while recycling fell 8% to 314 tonnes, a sign that owners did not rush to sell old gold even near
+$4,300. Over-the-counter demand, mostly large private buyers, rose to 143 tonnes from 101. Central
+banks and funds carried the quarter; households, priced out of jewellery and coins, did not.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD IN 2026
+
+3 OF 6
+
+N. America:
++$1.2bn to 17
+Nov,
+−$2.4bn after
+
+Exhibit B. Gold ETF flows by region, November and January–November 2026
+
+Region
+
+November
+
+North America
+
+−$1.1bn
+
+Europe
+
+−$709m
+
+Asia
+
+−$6m
+
+Other
+
++$255m
+
+Global
+
+−$1.6bn
+
+Jan–Nov Note
+n/a +$1.2bn to 17 Nov, −$2.4bn after
++$18bn ended a four-month inflow run
++$19bn India +$1bn; mainland China −$984m
+n/a fifth month of inflows
++$40bn holdings 4,254 t (−21 t); AUM $502bn
+
+Source: World Gold Council, Gold ETF Flows: November 2026 (8 December 2026). The Council does not give North American or otherregion year-to-date flows in the summary; we leave them blank rather than derive them.
+
+3.5 Miners Against Bullion
+GDX +153%
+in 2025
+
+Leverage that worked both ways
+
+Gold miners are a leveraged bet on the price, and 2025 showed it: the VanEck gold miners fund (GDX)
+rose 152.9% against 63.7% for the SPDR Gold Shares (GLD). In 2026 the leverage ran the other way
+only partly. GDX peaked a month after gold, at $115.84 on 27 February, and is 34.0% below that high,
+a steeper fall than bullion’s, but on the year it is down 10.8% against GLD’s 14.4%. The reason is
+margins. Newmont realised $4,317 an ounce in the third quarter, against all-in sustaining costs of
+$1,454, generated $1.9 billion of free cash flow and returned $1.9 billion to shareholders, its release
+shows. At $3,738 the margin is still above $2,200 an ounce, which is why Newmont is up 3.2% this
+year while the juniors (GDXJ) are down 18.8%.
+Exhibit 5. Gold, the gold miners and Newmont in 2026 (31 December 2025 = 100)
+Gold (GLD)
+140
+
+Miners (GDX)
+
+Juniors (GDXJ)
+
+miners peak 27 Feb
+
+Newmont
+
+Newmont: margins hold
+
+120
+103
+
+100
+
+89
+86
+81
+
+80
+
+60
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes of SPDR Gold Shares (GLD), VanEck Gold Miners (GDX), VanEck Junior Gold Miners (GDXJ) and
+Newmont (NEM), 31 December 2025 to 15 December 2026, price only.
+
+Exhibit C. Bullion and the miners, 2025 and 2026 (US dollars; price change only)
+
+Security
+
+15 Dec
+
+2025
+
+2026
+
+2026 high (date)
+
+From high
+
+SPDR Gold Shares (GLD)
+
+339.13
+
++63.7%
+
+−14.4%
+
+495.90 (29 Jan)
+
+−31.6%
+
+VanEck Gold Miners (GDX)
+
+76.47
+
++152.9%
+
+−10.8%
+
+115.84 (27 Feb)
+
+−34.0%
+
+VanEck Junior Gold Miners (GDXJ)
+
+92.37
+
++166.2%
+
+−18.8%
+
+156.19 (27 Feb)
+
+−40.9%
+
+Newmont (NEM)
+
+103.05
+
++168.3%
+
++3.2%
+
+135.14 (25 Aug)
+
+−23.7%
+
+Agnico Eagle (AEM)
+
+166.97
+
++116.8%
+
+−1.5%
+
+252.19 (2 Mar)
+
+−33.8%
+
+Barrick Mining (B)
+
+33.87
+
++181.0%
+
+−22.2%
+
+52.98 (28 Jan)
+
+−36.1%
+
+Sources: Yahoo Finance daily closes to 15 December 2026; Newmont, third-quarter 2026 results (SEC Form 8-K, 22 October 2026) for
+realised price, AISC and cash returns. Andra Markets arithmetic.
+
+4.0 Silver and Platinum
+gold/silver
+44 → 87
+
+The January bubble, deflated
+
+Silver and platinum fell much further than gold, because they rose much further on speculative buying.
+Silver closed at $115.08 on 26 January, with the LBMA Silver Price at a record $118.45 on 29 January;
+it lost 31.3% on 30 January and settled at $42.94 on Tuesday, 62.7% below the record and 38.8% lower
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD IN 2026
+
+4 OF 6
+
+NEM: AISC
+$1,454/oz
+
+on the year. Platinum is 54.2% below its January close and palladium 59.1%. The gold-to-silver ratio,
+which fell to 44 at the peak, is back at 87, near its highest of the year. The supply forecasts are better
+than the prices: the World Platinum Investment Council expects a deficit of 279,000 ounces in 2027
+after a surplus this year (Andra Markets 2026-174). But the buyers of January are still the sellers of
+December, and a strong dollar raises the cost of every ounce for the industrial users who remain.
+
+WPIC: 2027
+deficit
+279k oz
+
+Exhibit 6. Ounces of silver bought by one ounce of gold since January 2025 (ratio of COMEX front-month
+settlements)
+
+silver cheap
+against gold
+again
+
+Gold/silver ratio
+
+100
+87
+
+80
+
+60
+
+26 Jan: 44
+40
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance (GC=F, SI=F), daily settlements, 2 January 2025 to 15 December 2026. Andra Markets arithmetic.
+
+Exhibit D. The precious metals, 15 December 2026 (COMEX and NYMEX front month, $ per ounce)
+
+Metal
+
+15 Dec
+
+31 Dec 2025
+
+2026
+
+2026 high close
+
+From high
+
+Gold
+
+3,738.10
+
+4,341.10
+
+−13.9%
+
+5,318.40 (29 Jan)
+
+−29.7%
+
+Silver
+
+42.94
+
+70.13
+
+−38.8%
+
+115.08 (26 Jan)
+
+−62.7%
+
+Platinum
+
+1,305.60
+
+2,034.50
+
+−35.8%
+
+2,852.40 (26 Jan)
+
+−54.2%
+
+Palladium
+
+886.60
+
+1,629.20
+
+−45.6%
+
+2,169.90 (26 Jan)
+
+−59.1%
+
+Source: Yahoo Finance front-month futures (GC=F, SI=F, PL=F, PA=F), daily settlements; LBMA (silver price record). Andra Markets
+arithmetic.
+
+5.0 The Outlook for 2027
+banks: $4,650
+to $5,200
+
+The banks are higher than we are
+
+The banks expect a recovery. Goldman Sachs cut its end-2027 target to $4,650 in November, from
+$4,800; UBS and Société Générale see $5,000 by the end of 2027 and CIBC $5,200, investingLive
+reported. All of them need the Fed to stop. Its median projection still has two more hikes in 2027
+(Andra Markets 2026-154), and the next meeting is on 27 January. We are more cautious. As long as
+the real yield sits near 2.8% and the dollar near its high, the official bid sets a floor around $3,500,
+where gold turned in November, but not a path back to $5,000. We expect gold to trade between
+$3,400 and $4,100 in the first half and to recover only when the Fed signals a pause, which we put in
+the second half. The arithmetic of the year is a guide: from 29 January to 14 December gold lost about
+3.4% for every 10 basis points the real yield rose. Run backwards, a return to a real yield of 2.3%
+would be worth roughly 16%, or about $4,350, close to the middle of our pause scenario and still
+below every bank target.
+Exhibit E. Gold in 2027: the banks’ targets and the desk’s scenarios ($ per ounce)
+
+Source or scenario
+
+Target or range
+
+Odds What it needs
+
+Goldman Sachs, end-2027
+
+4,650
+
+cut from 4,800 in November
+
+UBS; Société Générale, end-2027
+
+5,000
+
+lower real rates, softer dollar
+
+CIBC, 2027
+
+5,200
+
+rebound after a weak Q4 2026
+
+Desk: Fed hikes twice, real yield 3%
+
+3,200–3,600
+
+35% a third and fourth hike
+
+Desk: Fed pauses by mid-year
+
+4,000–4,500
+
+50% real yield back to 2.3%
+
+Desk: US slowdown, cuts
+
+4,800–5,300
+
+15% real yield below 2%, weaker dollar
+
+Sources: investingLive (24 and 25 November 2026) for bank forecasts; Andra Markets Commodities Desk for scenarios. Odds are the
+desk’s judgement, not market pricing.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD IN 2026
+
+5 OF 6
+
+Fed: 27 Jan,
+two hikes in
+the dots
+
+6.0 Our Reading
+watch: DFII10,
+PBOC reserves,
+ETF flows
+
+A floor, not a catalyst
+
+Gold’s 2026 has been a lesson in what drives it. The buyers who made 2025, central banks diversifying
+away from the dollar and investors chasing a rising price, were still there in January; only the first
+stayed. When the Fed under Warsh turned to hikes, the real yield rose by about a point and the dollar
+by about 7%, and the price followed them down. The official sector has kept buying through the fall
+and gives gold a floor, roughly where it turned in November. We would not buy gold for a recovery
+until the real yield turns; miners with low costs are the better way to hold the metal meanwhile,
+because their margins survive at today’s price. The risk to this view is a fast Fed pause: a weak January
+payroll report or a fall in core inflation would bring the 2027 bank targets back into reach quickly.
+Exhibit F. The calendar for gold
+
+Date
+
+Event
+
+What to watch
+
+Early Jan 2027
+
+WGC ETF flows for December; PBOC reserves
+
+a 26th month of Chinese buying
+
+10 Jan
+
+US-China trade truce expires
+
+extension in writing
+
+13 Jan
+
+US consumer prices for December
+
+core inflation and real yields
+
+27 Jan
+
+FOMC decision
+
+a third hike, or a pause
+
+Early Feb
+
+WGC Gold Demand Trends, full year 2026
+
+central-bank total for the year
+
+Sources: Federal Reserve and BLS calendars as in Andra Markets 2026-154; Andra Markets 2026-166 (truce). Dates marked early follow
+the publishers’ usual timetable and were not announced at the time of writing.
+
+reading: a floor near $3,500 from the central banks, but no catalyst.
+wait for the real yield to turn before buying
+Methodology and Source Notes
+Method. Gold, silver, platinum and palladium are Yahoo Finance front-month futures settlements (GC=F, SI=F, PL=F, PA=F), with
+dates taken in New York time; continuous series include contract rolls. ETF and share prices are Yahoo Finance closes. Real yields
+(DFII10), the broad dollar (DTWEXBGS) and breakevens are FRED series to 14 December; the correlation in section 2.0 uses
+changes over five trading days. Central-bank and ETF figures are from the World Gold Council’s Gold Demand Trends Q3 2026 and
+Gold ETF Flows: November 2026; LBMA records are from the LBMA’s Q1 2026 market report, as we could not access LBMA price
+data directly. Newmont’s figures are from its third-quarter release on SEC EDGAR. The PBOC’s November holdings (78.94 million
+ounces, $288.4 billion) are from SAFE reserve data as reported by Kitco and Yicai; bank forecasts are as reported by investingLive;
+and the WPIC forecast is from Andra Markets 2026-174. These are secondary. Scenario odds and ranges are the desk’s judgement.
+Data as of 16 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. Yahoo Finance; FRED (DFII10, DTWEXBGS); World Gold Council; LBMA; Newmont (SEC EDGAR); Kitco;
+Yicai; investingLive; Andra Markets 2026-80, 2026-154, 2026-158, 2026-163, 2026-174 and 2026-215.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD IN 2026
+
+6 OF 6
+
+risk: a quick
+Fed pause

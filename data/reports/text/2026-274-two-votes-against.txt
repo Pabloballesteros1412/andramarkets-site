@@ -1,0 +1,889 @@
+Andra Markets · Global Markets Research
+Rates · Bank of Japan
+
+Thematic Research
+Report No. 2026-274 · Monday, 21 December 2026
+
+Decision · BoJ Policy Meeting, 17-18 December
+
+1.5%, and Two Votes Against:
+The Bank of Japan Hikes, the
+Yen Shrugs
+The Bank of Japan raised its policy rate to 1.5% on Friday, the highest since 1995, by
+seven votes to two, and said it will keep raising. Governor Ueda gave no timetable, the
+dollar ended the day above 161.7 yen and ten-year JGB yields rose 12 basis points in two
+days. This report reads the statement, the press conference, the bond and currency markets,
+what is priced for 2027 and the banks.
+Global Markets Research · Asia Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The decision was the one we expected (Andra Markets 2026-161): the overnight
+
+low 160.77
+during Ueda
+
+call rate goes to about 1.5% from Monday, the third hike of 2026 after June and September. The vote
+was not. Toichiro Asada and Ayano Sato dissented in favour of holding, to study the lagged effect of
+past hikes, where October’s only dissent, Hajime Takata’s, had been for a hike. The statement kept
+every hawkish line: underlying inflation is ‘generally consistent’ with 2%, financial conditions are
+‘accommodative’ and the bank ‘will continue to raise the policy interest rate’. The market heard the
+dissents and the missing timetable. The dollar fell to 160.77 yen around the start of Mr Ueda’s press
+conference and closed in New York at 161.78, above where it started. The curve steepened: the 10-year
+yield rose to 2.73% and the 2-year only to 1.87%. Our reading: a rate of 1.5% does not change the
+yen’s direction; the next hike is priced by the spring, and intervention, not the bank, still guards 163–
+164.
+BoJ policy rate
+
+USD/JPY, 18 Dec NY
+
+10-year JGB, 18 Dec
+
+National core CPI, Nov
+
+1.50%
+
+close
+
+2.733%
+
++2.6%
+
++12bp since 16 Dec;
+3.111% on 7 Oct
+
+2.2% in Oct; core-core
+2.2%
+
+161.78
+
+from 1.25%; 7-2; effective
+21 Dec
+
+low 160.77 in Tokyo;
++3.2% in 2026
+
+Exhibit 1. JGB yields at two, ten and thirty years and the Bank of Japan’s policy rate since January 2025 (%; 30year minus 2-year in basis points below)
+30-year (R1) 3.95
+
+10-year (R1) 2.73
+
+2-year (R1) 1.87
+
+Policy rate (R1) 1.50
+3.95
+4.00
+
+3.00
+
+2.73
+
+2.00
+1.87
+1.50
+1.00
+
+1.5% from Monday
+
+curve:
+208bp from
+2y to 30y
+
+0.00
+
+30-year minus 2-year (bp)
+
+200
+100
+0
+
+Apr 2025
+
+Jul 2025
+
+MOF JAPAN, BOJ, DAILY, 06JAN2025-18DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Ministry of Finance, Japan, constant-maturity JGB yields (jgbcme), daily, 6 January 2025 to 18 December 2026; Bank of Japan
+statements for the policy rate, plotted from each decision date. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+1.5%, AND TWO VOTES AGAINST
+
+1 OF 6
+
+7-2: both
+dissents for
+a hold
+
+10y +12bp
+in two days
+
+10y peak
+3.111%,
+7 Oct
+
+1.0 The Decision
+Oct: 8-1,
+Takata for 1.5%
+
+A hike the doves voted against
+
+The board met on Thursday afternoon and Friday morning and published its decision at 11:53 a.m.
+Tokyo time. The guideline moves to around 1.5%, effective 21 December, and the rate paid on reserves
+rises to 1.5% and the basic loan rate to 1.75%. It is the sixth increase since the bank left negative rates
+in March 2024 and the highest policy rate since 1995. What changed since October is the shape of the
+dissent. Then the board held by eight votes to one, with Mr Takata proposing 1.5%. This time Mr
+Takata was in the majority and two members voted against the hike: Mr Asada, who also dissented in
+June, wanted to ‘examine a little more the cumulative effects of past rate hikes’, and Ms Sato said
+‘both upside and downside uncertainties’ had increased. The doves now have two votes, which makes a
+quick follow-up harder to deliver.
+
+loan rate
+1.75%
+
+Exhibit A. How the board voted in October and December 2026
+
+Member
+
+30 October
+
+18 December
+
+Governor Ueda; Deputy Governors Himino and Uchida
+
+hold at 1.25%
+
+1.5%
+
+Hajime Takata
+
+1.5% (defeated)
+
+1.5%
+
+Naoki Tamura, Junko Koeda, Kazuyuki Masu
+
+hold at 1.25%
+
+1.5%
+
+Toichiro Asada, Ayano Sato
+
+hold at 1.25%
+
+hold at 1.25% (dissent)
+
+Source: Bank of Japan, ‘Statement on Monetary Policy’, 30 October 2026, and ‘Change in the Guideline for Money Market Operations’,
+18 December 2026 (voting notes). The reasons are paraphrased from the bank’s notes.
+
+1.5 The Statement and Mr Ueda
+
+risk: inflation
+above 2%
+
+Read alone, the statement is hawkish. It says underlying inflation is ‘at a level that is generally
+consistent with the price stability target’, names a risk that it ‘will deviate upward’ as firms shift
+toward raising wages and prices, calls financial conditions ‘accommodative’ even after the move, and
+says the bank ‘will continue to raise the policy interest rate’. It names three risks, the Middle East,
+artificial intelligence and exchange rates, and says core consumer inflation is likely to rise ‘clearly
+above 2 percent’ before easing in the second half of the projection period. The press conference took
+the edge off. Mr Ueda would not be drawn on January, saying the bank will decide ‘without having any
+preset idea in mind on the pace’. He said the bank was ‘muddling through’ in judging how hikes affect
+financial conditions, that surveys suggest the impact ‘is beginning to show’ and that the neutral-rate
+estimates would be revised only ‘once we have more data’. On the yen he went further than in
+October: currency moves ‘could affect underlying inflation through inflation expectations, which we
+must be mindful of’.
+
+2.0 The Data Behind It
+core 2.2% →
+2.6%
+
+Hawkish text, no calendar
+
+‘no preset idea’
+on the pace
+
+Core above 2%, core-core steady
+
+National consumer prices for November, published at 8:30 a.m. on the day of the decision, did what
+the bank needed. Core inflation, which excludes fresh food, rose to 2.6% from 2.2% in October, as
+expected and the fastest in a year; the headline rate rose to 2.5% from 2.3%. Most of the jump is
+energy, as government utility subsidies ended, and the measure that also excludes energy held at 2.2%.
+Tokyo’s November figures had already shown the same pattern, with core at 2.9% (Andra Markets
+2026-161). Every measure is above 2%; none is accelerating underneath, which is the case for hiking
+gradually rather than quickly. The economy is the other side: GDP shrank at an annualised 0.8% in the
+third quarter, while the Tankan on 14 December was strong, with large manufacturers at +27 (Andra
+Markets 2026-232).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+‘continue to
+raise’
+
+1.5%, AND TWO VOTES AGAINST
+
+2 OF 6
+
+subsidies
+ended
+
+Exhibit 2. Japan’s national consumer prices, October and November 2026 (% change on a year earlier)
+October
+
+November
+
+3.0%
+2.5%
+
+2.5%
+
+2.3%
+
+energy, not
+the core-core
+
+fastest in a year 2.6%
+2.2%
+
+2.2%
+
+2.2%
+
+2.0%
+1.5%
+1.0%
+0.5%
+0.0%
+
+Headline
+
+Core (ex fresh food)
+
+Core-core (ex fresh food, energy)
+
+Sources: Statistics Bureau of Japan, national CPI for November 2026 (18 December), as reported by investingLive and Business Today;
+October figures from the same reports and Andra Markets 2026-161. Core excludes fresh food; core-core also excludes energy.
+
+2.5 The Bond Market
+10y 2.614% →
+2.733%
+
+2y +5bp,
+30y +9bp
+
+The long end moved first
+
+Bonds sold off before the decision rather than after it. On the Ministry of Finance’s constant-maturity
+curve the 10-year yield rose from 2.614% on Wednesday to 2.701% on Thursday and 2.733% on
+Friday, and the 30-year from 3.867% to 3.953%, while the 2-year rose only from 1.822% to 1.870%.
+Thursday’s 20-year auction sold ¥531.7 billion at an average 3.506% with bids of 3.73 times the
+amount; market reports still blamed long-end demand, firm inflation and higher global yields, as
+Treasuries also sold off. The rise reverses part of the autumn rally: the 10-year had fallen from 3.111%
+on 7 October to 2.586% on 11 December, when the Nikkei slid and investors bought safety (Andra
+Markets 2026-161, which quotes the benchmark issue at 2.555%). Over 2026 the long end has risen
+less than the short end, 67 basis points at ten years against 70 at two, so the 30-year now sits 208 points
+above the 2-year, 11 points flatter than at the start of the year.
+
+20y auction
+3.506%, 3.73x
+
+Exhibit B. JGB yields around the decision (%, Ministry of Finance constant maturity)
+
+Tenor
+
+30 Dec 2025
+
+11 Dec
+
+16 Dec
+
+18 Dec
+
+Week
+
+2026 high
+
+1-year
+
+0.906
+
+1.681
+
+1.733
+
+1.762
+
++8bp
+
+1.762 (18 Dec)
+
+2-year
+
+1.167
+
+1.796
+
+1.822
+
+1.870
+
++7bp
+
+1.981 (28 Sep)
+
+10-year
+
+2.066
+
+2.586
+
+2.614
+
+2.733
+
++15bp
+
+3.111 (7 Oct)
+
+30-year
+
+3.354
+
+3.895
+
+3.867
+
+3.953
+
++6bp
+
+4.168 (6 Oct)
+
+US 2-year minus JGB 2-year
+
+2.28pt
+
+2.94pt
+
+2.89pt
+
+2.94pt
+
+0.00pt
+
+2.94pt
+
+Sources: Ministry of Finance, Japan (jgbcme, jgbcme_all); FRED DGS2 for the US 2-year. ‘Week’ is 11 to 18 December. Constantmaturity yields differ slightly from benchmark issues quoted in the press. Andra Markets arithmetic.
+
+3.0 The Yen
+16 Dec high
+162.26
+
+no operation
+since 3 Aug
+
+Bought the rumour, sold the press conference
+
+The yen did what it has done after every hike this year: little. The dollar touched 162.26 during New
+York trading on Wednesday, its highest since the July intervention, and dropped by about a yen in an
+hour around midday London time on Thursday, a move we could not tie to any news or official
+comment. It dipped below 161 after the announcement and reached 160.77 in the afternoon, around the
+start of Mr Ueda’s press conference, then rose through the European and US sessions to close at
+161.78, about a quarter of a yen above Thursday’s New York close. The rate gap that drives the pair did
+not move: the US 2-year yield ended the week 2.94 points above Japan’s, exactly where it was on 11
+December and wider than the 2.73 points of the July intervention (Andra Markets 2026-232).
+Tokyo has kept to words. Finance Minister Satsuki Katayama said on 11 December that Japan and the
+US agree a weak yen is undesirable and that Japan would take ‘decisive measures without hesitation’;
+the Ministry has confirmed no operation since 3 August, and its December total, published at the end
+of the month, will show whether Thursday’s drop was more than a market move. The case for acting is
+unchanged from last week: speculators are no longer short the yen, so an operation would rest on the
+money alone, and a hike that failed to lift the yen leaves only the Ministry. We keep the line at 163–
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+1.5%, AND TWO VOTES AGAINST
+
+3 OF 6
+
+160.77 →
+161.78
+
+line: 163–164
+
+164, where July’s ¥15.4 trillion was spent, and expect a first operation to buy weeks rather than a turn
+(Andra Markets 2026-232).
+Exhibit 3. USD/JPY by the hour, 16 to 18 December 2026 (yen per dollar; Tokyo time)
+USD/JPY hourly (R1) 161.78
+162.50
+
+162.26, a 4½-month high
+
+a yen in an
+hour, 17 Dec
+
+162.25
+162.00
+
+decision
+
+161.78
+161.75
+
+161.50
+161.25
+
+Ueda:
+‘no preset idea’
+
+London midday, 17 Dec
+
+161.00
+160.75
+
+160.77, Ueda speaks
+16 Dec 09:00
+
+17 Dec 09:00
+
+160.50
+
+18 Dec 09:00
+
+YAHOO FINANCE, HOURLY, 16DEC2026-18DEC2026 (NY CLOSE)
+
+Andra Markets
+
+Source: Yahoo Finance hourly data (JPY=X), closes of hourly bars from 9:00 a.m. Tokyo time on 16 December to 7:00 a.m. on 19
+December (the New York close of 18 December). Decision released 11:53 a.m.; press conference from 3:30 p.m. Tokyo time.
+
+4.0 What Is Priced for 2027
+1y JGB
+26bp over
+the new rate
+
+One more by spring, then slower
+
+We could not obtain the yen overnight index swap curve from a public source, so we read the reported
+swap pricing beside the government bond curve. Before the meeting, swaps fully priced another
+quarter point by June at the latest, with some chance of 2% by October; on 3 December Daiwa put the
+odds of 1.75% at about 60% by March and 85% by April. The JGB curve says the same. The 1-year
+yield of 1.762% is 26 basis points above the new policy rate, roughly one more hike within twelve
+months. The 1-year rate one year ahead, implied by the 1- and 2-year yields, is 1.98%: the market sees
+the cycle ending near 2%, and it has pulled that end-point down from 2.22% on 30 September even as
+the bank kept hiking. Economists agree on the direction and differ on the date: a Reuters poll sees
+1.75% by the end of March, MUFG March and then 2% in June, and Oxford Economics April and a
+1.75% peak.
+
+1y in 1y:
+2.22% → 1.98%
+
+Exhibit 4. What the JGB curve prices: the policy rate, the 1-year yield and the 1-year rate one year ahead, 2026
+(%)
+1-year rate one year ahead
+
+1-year JGB
+
+Policy rate
+
+2.50%
+2.25%
+2.00%
+
+2.22%, 30 Sep
+
+hikes: Jun, Sep, Dec
+
+1.98%
+
+1.75%
+
+1.76%
+
+1.50%
+
+1.50%
+
+1.25%
+1.00%
+0.75%
+0.50%
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Ministry of Finance, Japan, constant-maturity yields; Bank of Japan decisions (16 June, 24 September, 18 December). The
+forward is (2 × 2-year − 1-year), an approximation that ignores term premia. Andra Markets arithmetic; a proxy for swap pricing, not a
+swap curve.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+1.5%, AND TWO VOTES AGAINST
+
+4 OF 6
+
+end-point
+lower than in
+September
+
+Exhibit C. The path for 2027: what markets and forecasters expect
+
+Source (date)
+
+Next hike
+
+Where it ends
+
+Note
+
+Overnight swaps (18 Dec, predecision)
+
+fully priced by June
+
+some chance of 2% by
+Oct
+
+as reported
+
+Daiwa on swaps (3 Dec)
+
+~60% by Mar; ~85% by
+Apr
+
+n/a
+
+for 1.75%
+
+JGB curve (18 Dec)
+
+~one hike in 12 months
+
+near 2.0%
+
+desk proxy, Exhibit 4
+
+Reuters poll (Dec)
+
+1.75% by end-March
+
+2% before 2028
+
+economists
+
+MUFG (18 Dec)
+
+1.75% in March
+
+2.00% in June
+
+bank forecast
+
+Oxford Economics (18 Dec)
+
+April
+
+1.75%
+
+2% by July if shocks
+worsen
+
+Andra Markets
+
+April, with the Outlook
+Report
+
+1.75–2.0%
+
+desk view
+
+Sources: The Edge (18 December) and investingLive (Daiwa, 3 December) for swap pricing; Babypips citing Reuters; MUFG Research,
+‘BoJ Monetary Policy Navigator’, 18 December; Al Jazeera citing Oxford Economics; Ministry of Finance; Andra Markets.
+
+4.5 The Banks
+banks +22.2%
+in 2026
+
+They follow the 10-year, not the policy rate
+
+Bank shares rose on the day, the Topix-17 banks fund by 1.3% and Mizuho by 1.9%, but they finished
+the week lower and stand 19.9% below their high of 30 September, when the 10-year yield was near its
+peak. The pattern of the year is plain in Exhibit 5: in 2026 the banks fund and the 10-year yield have
+moved together with a correlation of 0.88 in levels, and the banks peaked within a week of the yield. A
+higher policy rate lifts what banks earn on deposits placed at the central bank and on floating-rate
+loans, but the market pays for a steeper curve and higher long yields, which also cut the value of bond
+holdings until they roll over. This week gave banks the steeper curve, which is why we prefer them to
+exporters, as in Andra Markets 2026-245.
+Exhibit 5. Japanese bank shares and the 10-year JGB yield in 2026 (Topix-17 banks fund, 30 December 2025 = 100,
+left; %, right)
+
+both peaked
+in late Sep
+to early Oct
+
+Banks fund (left)
+
+10-year JGB yield (right)
+
+152.6, 30 Sep
+
+150
+
+3.00%
+
+140
+
+2.80%
+
+130
+120
+
+122.2
+
+110
+100
+
+2.60%
+122
+2.40%
+2.20%
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes of the NEXT FUNDS Topix-17 Banks ETF (1631.T), price only; Ministry of Finance 10-year
+constant-maturity yield, to 18 December 2026. Correlation of daily levels in 2026: 0.88. Andra Markets arithmetic.
+
+Exhibit D. Japanese bank shares on Friday and in 2026 (yen; % change)
+
+Share
+
+18 Dec
+
+Day
+
+Week
+
+2026
+
+From 2026 high
+
+Topix-17 Banks ETF (1631)
+
+34,540
+
++1.3%
+
+−0.4%
+
++22.2%
+
+−19.9% (30 Sep)
+
+Mitsubishi UFJ (8306)
+
+2,997.5
+
++0.2%
+
+−2.0%
+
++20.2%
+
+−21.1% (27 Jul)
+
+Sumitomo Mitsui FG (8316)
+
+2,899.0
+
++0.7%
+
+−0.7%
+
++15.0%
+
+−19.6% (27 Jul)
+
+7,353
+
++1.9%
+
++0.1%
+
++29.0%
+
+−17.0% (6 Oct)
+
+Resona (8308)
+
+1,915.5
+
++1.0%
+
++0.5%
+
++28.3%
+
+−26.6% (6 Oct)
+
+Japan Post Bank (7182)
+
+2,766.5
+
++0.3%
+
+−0.8%
+
++25.2%
+
+−21.0% (30 Sep)
+
+60,482.35
+
++1.2%
+
++5.1%
+
++20.1%
+
+−16.4% (25 Jun)
+
+Mizuho FG (8411)
+
+Nikkei 225
+
+Source: Yahoo Finance daily closes to 18 December 2026; 2026 changes from 30 December 2025. Andra Markets arithmetic. ‘Week’ is 11
+to 18 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+1.5%, AND TWO VOTES AGAINST
+
+5 OF 6
+
+corr. 0.88
+with the 10y
+
+5.0 Our Reading
+next hike:
+April
+
+Right move, slower cycle, same yen
+
+The bank did the right thing for the right reasons and said so plainly; the dissents and the press
+conference are what will set the pace. With two members now arguing to wait and a governor who will
+not commit, we expect the next hike in April, with the Outlook Report and the first spring wage results,
+rather than in January or March, and a cycle that ends between 1.75% and 2%, close to what the bond
+curve prices. That is not enough to turn the yen while the Federal Reserve holds its 2-year yield nearly
+three points higher. We expect USD/JPY to hold between 158 and 164 into the spring, with
+intervention likely if it trades through 163 quickly. In bonds we prefer the 2-year to the 30-year: the
+front end is anchored by a slow bank, while the long end carries the fiscal and auction risk. Banks
+remain our preferred Japanese equities, as long as the curve stays this steep.
+
+5.5 What Would Change Our View
+
+a Fed pause
+
+Three signals
+
+Three things would move us. First, the Summary of Opinions on 28 December: if several members
+argue for a follow-up soon, a March hike becomes the base case and the 2-year JGB has room to rise
+toward 2%. Second, a turn in the Federal Reserve: the yen’s weakness is a rate-gap story, and a signal
+that the Fed has finished hiking would do more for the yen than any move in Tokyo (Andra Markets
+2026-154). Third, a disorderly long end: a 30-year yield back above its October high of 4.17% on a
+failed auction would put the fiscal question ahead of the bank and hurt the yen and the banks together.
+Exhibit E. The calendar for Japanese rates and the yen
+
+Date
+
+Event
+
+What to watch
+
+25 Dec
+
+Tokyo CPI, December
+
+core vs 2.9% in November
+
+28 Dec, 8:50
+
+Summary of Opinions, December MPM
+
+how many want a quick follow-up
+
+End-December
+
+Ministry of Finance intervention total
+
+whether Tokyo acted on 17 Dec
+
+21–22 Jan 2027
+
+Policy meeting and Outlook Report
+
+hold expected; new forecasts
+
+27 Jan 2027
+
+Minutes of the December meeting
+
+the dissenters’ arguments
+
+Sources: Bank of Japan (release schedule of 18 December; Statement on Monetary Policy, 30 October); Ministry of Finance; Statistics
+Bureau of Japan; FXNX for the January meeting dates. Tokyo CPI date per the usual release calendar.
+
+reading: 1.5% was right, but two dissents and no calendar mean a
+slower cycle; next hike in April. the yen still depends on the Fed and the
+Ministry, not on Tokyo’s rate
+Methodology and Source Notes
+Method. The decision, vote and statement are from the Bank of Japan’s release of 18 December 2026 and its statement of 30 October;
+Mr Ueda’s remarks are from Reuters’ summary of the press conference as republished by WTVB and Babypips, as the bank’s own
+transcript was not yet available. JGB yields are Ministry of Finance constant-maturity yields, which differ by a few basis points from
+the benchmark issues quoted in the press. The 20-year auction is from the Ministry’s results page. USD/JPY history is Federal Reserve
+H.10 noon rates via FRED, with the New York close and intraday levels from Yahoo Finance hourly data; the low of 160.77 matches
+the Tokyo market range reported by FXNX. Equity data are Yahoo Finance closes. National CPI for November is as reported by
+investingLive and Business Today; we did not read the Statistics Bureau tables directly. We could not obtain the yen OIS curve: swap
+pricing is as reported by The Edge and investingLive, and the JGB-implied path in Exhibit 4 is our approximation. Forecasts are as
+published by MUFG, Oxford Economics and Reuters. The cause of the 17 December move in the yen is not known to us. Calculations
+marked Andra Markets arithmetic use rounded published figures. Data as of 21 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Bank of Japan; Ministry of Finance, Japan; Statistics Bureau of Japan; Federal Reserve H.10 and FRED; Yahoo
+Finance; Reuters via WTVB and Babypips; investingLive; Business Today; The Edge; MUFG Research; Al Jazeera; FXNX; Andra
+Markets 2026-161, 2026-232 and 2026-245.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+yen: Ministry
+not the bank
+
+1.5%, AND TWO VOTES AGAINST
+
+6 OF 6
+
+Summary of
+Opinions, 28 Dec

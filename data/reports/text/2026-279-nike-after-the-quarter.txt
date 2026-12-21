@@ -1,0 +1,899 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+US Equities · Nike
+
+Report No. 2026-279 · Monday, 21 December 2026
+
+Company Research · Second-quarter fiscal 2027 results of 17 December, China, tariffs and the turnaround
+
+Nike After the Quarter: Smaller
+on Purpose, Cheaper Than
+Since 2013
+Nike’s sales fell 11% in the quarter to November, the steepest drop since the spring of 2025
+under chief executive Elliott Hill, and the shares fell 6.6% to their lowest close since 2013.
+Management says the shrinking is deliberate. This report reads the regions and channels,
+the margin and tariffs, inventory, China, the 2031 plan, the guidance and the shares
+against Adidas, On and Deckers.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Nike reported on 17 December, after the close. Revenue fell 11% to $11.02
+
+EPS $0.37
+vs $0.39 est.
+
+billion, a little short of the $11.10 billion consensus compiled by S&P Global Market Intelligence, and
+earnings per share were $0.37 against $0.39, after a tax charge in China. Every region shrank; Greater
+China fell 32% in local currency and Converse 28%. The gross margin edged up to 40.8% on lower
+tariffs, and Nike kept its guidance of a high-single-digit fall in revenue and $1.15-1.35 of adjusted
+earnings. The shares fell 6.6% to $31.75 on Friday, down 50.2% this year against −3.8% for Adidas,
+−38.7% for On and +6.7% for the S&P 500. At 25 times this year’s earnings and paying out more in
+dividends than it earns, Nike is priced for a turnaround that management itself dates to fiscal 2029.
+Nike, 2026 to 18 Dec
+
+Revenue, Q2 FY27
+
+Greater China, currency-
+
+FY27 adjusted EPS guide
+
+−50.2%
+
+−11%
+
+neutral
+
+$1.15-1.35
+
+$31.75; −6.6% on 18 Dec;
+S&P 500 +6.7%
+
+$11.02bn; consensus
+$11.10bn
+
+−32%
+$1.01bn; wholesale −42%
+
+ADS (R1) 96
+
+ONON (R1) 61
+
+DECK (R1) 73
+
+S&P 500 (R1) 107
+120
+107
+
+100
+
+96
+
+80
+73
+
+1 Apr: Q3
+−15.5%
+
+61
+60
+
+Nike halved
+
+50
+
+Nike, daily change (%)
+0
+
+−10
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-18DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes to 18 December 2026 (Adidas on Xetra in euros, the others in dollars; price only). Nike reported after
+the close on 31 March, 30 June, 1 October and 17 December. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+lowest close
+since Aug 2013
+
+reaffirmed; P/E 25.4x at
+midpoint
+
+Exhibit 1. Nike, Adidas, On, Deckers and the S&P 500 in 2026 (31 December 2025 = 100), with Nike’s daily change
+below (%)
+NKE (R1) 50
+
+revenue −11%
+China −32%
+
+NIKE AFTER THE QUARTER
+
+1 OF 6
+
+Adidas −4%
+Nike −50%
+
+1.0 The Quarter: Every Region Down
+op. income
+−18%, 7.4%
+
+Three months to 30 November
+
+Nike’s second quarter of fiscal 2027 was its weakest in a year and a half under Elliott Hill, who
+became chief executive in October 2024. Revenue fell 11% to $11.02 billion, reported and in constant
+currency, after −5% in the first quarter. NIKE Brand sales to retailers fell 12% to $6.59 billion and
+NIKE Direct 9% to $4.22 billion, with digital down 13% and Nike’s own stores 4%. Cost cuts
+cushioned the profit line: selling and administrative expense fell 9%, demand creation 10% and
+overhead 9%, so operating income fell 18% to $820 million, a margin of 7.4% against 8.1%. The tax
+rate jumped to 31.5% as Nike wrote down deferred tax assets in China, which cost $0.02-0.03 a share
+according to the call, and net income fell 31% to $543 million, or $0.37 a share. Without the tax item
+the quarter would have roughly met the consensus; the revenue miss was about 0.7%.
+
+tax rate
+31.5% from
+20.7%
+
+Exhibit A. Nike’s second quarter of fiscal 2027 (three months to 30 November 2026)
+
+Line
+
+Q2 FY27
+
+Q2 FY26
+
+Change
+
+Consensus
+
+Revenues
+
+$11,023m
+
+$12,427m
+
+−11%
+
+$11.10bn
+
+40.8%
+
+40.6%
+
++20bp
+
+Demand creation expense
+
+$1,150m
+
+$1,273m
+
+−10%
+
+Operating overhead expense
+
+$2,529m
+
+$2,766m
+
+−9%
+
+Operating income
+
+$820m
+
+$1,006m
+
+−18%
+
+Effective tax rate
+
+31.5%
+
+20.7%
+
++1,080bp
+
+Net income
+
+$543m
+
+$792m
+
+−31%
+
+Diluted EPS
+
+$0.37
+
+$0.53
+
+−30%
+
+$7,473m
+
+$7,726m
+
+−3%
+
+Gross margin
+
+Inventories, 30 Nov
+
+$0.39
+
+Source: Nike results release of 17 December 2026 (8-K exhibit 99.1, via SEC EDGAR). Consensus from S&P Global Market Intelligence
+as reported by Stock Analysis, not checked against a primary source; the EPS consensus is for adjusted earnings, which Nike did not
+report for the quarter.
+
+2.0 Regions and Channels
+N. America
+−8%, was +9%
+
+China −32%, North America −8%
+
+Exhibit 2 shows how broad the decline was. North America, 47% of revenue, fell 8%, a sharp turn
+from the 9% growth of the same quarter last year, when Nike was refilling retailers’ shelves; wholesale
+there fell 10%. EMEA fell 11% in local currency, Asia Pacific and Latin America 3%, and
+Greater China 32%, with sales to Chinese retailers down 42%. By line, the split is the one Hill wants to
+show: Performance Sports, which includes running, training, football and basketball, was flat at $3.70
+billion, while Sportswear fell 16% to $5.44 billion and Jordan 13% to $1.67 billion. Management
+described the fall as the cost of cutting supply of old franchises and cleaning up the marketplace, and
+said it would continue for the rest of fiscal 2027 and into 2028.
+
+Sportswear −16%
+Performance flat
+
+Exhibit 2. Nike’s revenue change in the second quarter of fiscal 2027 by region, channel and line, currency-neutral
+(%)
+
+−11%
+
+EMEA
+Greater China
+
+nothing
+grew
+
+−8%
+
+North America
+−32%
+
+−3%
+
+Asia Pacific & Latin America
+−28%
+
+Converse
+
+−12%
+
+Wholesale (Nike Brand)
+
+−13%
+
+Digital
+
+−4%
+
+Nike-owned stores
+−16%
+
+Sportswear
+
+−13%
+
+Jordan
+
+−1%
+
+Performance Sports
+−35%
+
+−30%
+
+−25%
+
+−20%
+
+−15%
+
+−10%
+
+−5%
+
+0%
+
+Source: Nike results release of 17 December 2026 (8-K exhibit 99.1). Digital and Nike-owned stores are parts of NIKE Direct;
+Sportswear, Performance Sports and Jordan are reported changes. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NIKE AFTER THE QUARTER
+
+2 OF 6
+
+3.0 Gross Margin and Tariffs
+GM 40.8%
++20bp
+
+Refunds behind, new duties ahead
+
+Tariffs have driven Nike’s margin for two years. The duties imposed in 2025 cut the gross margin by
+300 basis points in the second quarter of fiscal 2026, to 40.6%. When the Supreme Court struck down
+the IEEPA tariffs on 20 February, Nike booked an expected recovery of $986 million in its fourth
+quarter, which lifted that quarter’s margin to 49.2% and its earnings by $0.52 a share. This quarter the
+margin rose 20 basis points to 40.8%, as lower tariffs in North America, supply-chain savings and
+currency more than offset bigger discounts. The relief may be short. On the call, as reported in the
+transcript published by The Motley Fool, management said newer tariffs would add pressure in North
+America and port congestion would cost several hundred million dollars of sales, both included in the
+guidance. The margin is still almost 3 points below the 43.6% of two years ago (Exhibit 3), and the
+discounts that clear the marketplace keep it there.
+
+Q4 FY26: $986m
+IEEPA recovery
+
+Exhibit 3. Nike’s gross margin by quarter, against the same quarter a year earlier (%)
+Year earlier
+46.0
+
+Q4 ex-refund
+40.2%
+
+This quarter
+
+45.4
+43.6
+
+44.0
+42.2
+
+42.2
+
+41.5
+
+42.0
+
+40.6
+
+40.2
+
+40.3
+
+42.8
+40.6
+
+40.2
+
+40.8
+
+40.0
+38.0
+36.0
+
+Q1 FY26
+
+Q2 FY26
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Source: Nike quarterly results releases, September 2025 to December 2026 (8-K exhibit 99.1, via SEC EDGAR). Q4 FY26 excludes the
+approximately 900bp benefit of the expected IEEPA tariff recovery (reported 49.2%). Andra Markets arithmetic.
+
+4.0 Inventory and China
+inventory
+$7.47bn, −3%
+
+Clean shelves, empty orders
+
+Inventory is no longer the problem it was in 2024. At 30 November Nike held $7.47 billion, 3% less
+than a year earlier and below the $7.85 billion of August, so the falling sales are not leaving stock
+behind. The trouble is that Nike is selling less to retailers so that they hold less of it too, and nowhere
+more than in China. Greater China has shrunk in local currency in every one of the last six quarters,
+and the decline has deepened from 10% to 32% (Exhibit 4); its operating profit fell 29% to $135
+million. Hill said progress in China ‘is going to be earned over time’, and Nike plans five flagship
+digital stores there in January. China is now 9% of Nike’s revenue, down from 11.5% a year ago. Our
+luxury report found the same pattern among Western brands in China (Andra Markets 2026-198):
+cutting supply protects prices but shrinks the business first.
+
+China six
+quarters down
+
+Exhibit 4. Nike’s revenue change by quarter, total and Greater China, currency-neutral (%)
+Nike, Inc.
+0
+−10
+
+Greater China
+
+the decline
+is speeding up
+
+0
+−1
+
+−3
+−10
+
+−4
+
+−16
+
+−20
+
+−5
+
+−10
+
+−11
+−17
+−26
+
+−30
+
+−32
+
+Q1 FY26
+
+Q2 FY26
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Source: Nike quarterly results releases, September 2025 to December 2026 (8-K exhibit 99.1, via SEC EDGAR).
+
+5.0 The Turnaround and the Guidance
+FY31: 12-14%
+margin, $3-3.50
+
+Win Now, Pace, Full Stride Ahead
+
+Hill’s plan has had three names. ‘Win Now’ cleared old stock and returned Nike to sport and to
+wholesale partners; ‘Pace’, announced on 1 October, is a reorganisation meant to save $2.5 billion a
+year by fiscal 2031 for about $1.3 billion of charges; ‘Full Stride Ahead’, set out at the investor day of
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NIKE AFTER THE QUARTER
+
+3 OF 6
+
+17 November, focuses on five sports and 23 countries. Its 2031 framework, from a fiscal 2027 base, is
+about $5 billion of extra revenue, an operating margin of 12-14% and adjusted earnings of $3.00-3.50 a
+share, with revenue declines easing in 2028 and market-level growth from 2029. For this year Nike
+reaffirmed a high-single-digit fall in revenue, an adjusted operating margin of about 6% and adjusted
+earnings of $1.15-1.35, against a consensus of about $1.27-1.29. First-half revenue fell 8% and
+reported earnings were $0.84, so the guidance implies a second half down roughly 6-10% and earnings
+of only $0.31-0.51, with a margin near 4%. The shares fell 6.3% on the investor day.
+
+H2 implied
+$0.31-0.51
+
+Exhibit B. Nike’s guidance for fiscal 2027 and its 2031 framework
+
+Measure
+
+FY26 actual
+
+FY27 guidance
+
+FY31 framework
+
+Revenue
+
+$46.4bn, flat
+
+down high single digits
+
+≈ +$5bn on FY27
+
+8.3% EBIT; 6.2% ex refund
+
+≈ 6% adjusted
+
+12-14%
+
+$2.10; $1.58 ex refund
+
+$1.15-1.35
+
+$3.00-3.50
+
+benefits begin
+
+≈ $2.5bn
+
+Operating margin
+Diluted EPS (FY27-31 adjusted)
+Pace savings, annual run-rate
+Pace charges, pre-tax
+
+$0.3bn
+
+≈ $0.3bn
+
+≈ $1.3bn in total
+
+Dividends
+
+$2.4bn
+
+≈ $2.4bn
+
+≈ $12bn FY27-FY31
+
+Sources: Nike results releases of 30 June, 1 October and 17 December 2026 and investor-day release of 17 November 2026 (8-K, via SEC
+EDGAR). FY26 EBIT is income before tax less net interest income; the refund is the $986m expected IEEPA recovery ($0.52 a share)
+booked in the fourth quarter. Andra Markets arithmetic.
+
+6.0 The Shares Against Adidas, On and Deckers
+Adidas +7%
+On +18%, cc
+
+Growth is not rewarded either
+
+Nike’s competitors are growing, and Adidas is the clearest beneficiary. In its third quarter Adidas grew
+7% in constant currency to €7.25 billion, with an operating margin of 13.9%, and raised its 2026 profit
+forecast to about €2.5 billion; its shares are down only 3.8% this year. On grew 17.8% in constant
+currency in the quarter to September with a gross margin of 72.6%, and Deckers, owner of Hoka and
+UGG, 2.8%, with Hoka up 6.8%. Yet On has lost 38.7% this year and Deckers 27.0%. The market has
+de-rated the whole sector, winners included, as tariffs, a weaker consumer and discounting squeezed
+the category (Exhibit C). Nike’s fall is the largest of the four, and the stock has lost money on the first
+session after five of its last eight announcements (Exhibit 5).
+
+On −38.7%
+despite growth
+
+Exhibit 5. Nike’s share price on the first session after each results release and the investor day (%)
+
++15.2%
+
+Q4 FY25 (27 Jun 25)
++6.4%
+
+Q1 FY26 (1 Oct 25)
+−10.5%
+
+Q2 FY26 (19 Dec 25)
+Q3 FY26 (1 Apr 26)
+
+−15.5%
++4.9%
+
+Q4 FY26 (1 Jul 26)
+−3.6%
+
+Q1 FY27 (2 Oct 26)
+Investor day (17 Nov 26)
+
+−6.3%
+
+Q2 FY27 (18 Dec 26)
+
+−6.6%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
+Source: Yahoo Finance daily closes; change from the close on the day of the release (after the close) to the next close; the investor day of
+17 November was held in the morning, so its change is that day’s. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NIKE AFTER THE QUARTER
+
+4 OF 6
+
+five falls
+in eight
+
+Exhibit C. Nike and its rivals: latest quarter and share price
+
+Company
+
+Quarter
+
+Sales growth, cc
+
+Margin
+
+Shares, 2026
+
+Nike
+
+Q2 FY27, to 30 Nov
+
+−11%
+
+op. 7.4%
+
+−50.2%
+
+Adidas
+
+Q3 2026, to 30 Sep
+
++7%
+
+op. 13.9%
+
+−3.8%
+
+On Holding
+
+Q3 2026, to 30 Sep
+
++17.8%
+
+gross 72.6%
+
+−38.7%
+
+Deckers (Hoka, UGG)
+
+Q2 FY27, to 30 Sep
+
++2.8%
+
+op. 26.3%
+
+−27.0%
+
+Puma
+
+−16.0%
+
+Lululemon
+
+−56.4%
+
+S&P 500
+
++6.7%
+
+Sources: Nike (8-K of 17 December 2026), On Holding (6-K of 10 November 2026) and Deckers (8-K of 22 October 2026) via SEC
+EDGAR; Adidas third-quarter results of 29 October 2026 as reported by FashionUnited, not checked against a primary source; Yahoo
+Finance closes to 18 December 2026 (Adidas and Puma in euros). On and Deckers margins include tariff refunds. Andra Markets
+arithmetic.
+
+7.0 The Valuation and the Dividend
+yield 5.2%
+payout ≈ 130%
+
+25 times a trough
+
+At $31.75 Nike is worth about $47 billion, the lowest close since August 2013, and 52% below the
+2026 high of $66.30 on 13 January. On the midpoint of this year’s guidance it trades at 25.4 times
+earnings, which looks expensive for a shrinking company, and at 9-11 times the $3.00-3.50 it targets
+for 2031, which looks cheap if the plan works. The dividend sits between the two: $0.41 a quarter, a
+yield of 5.2%, and about $2.4 billion a year against adjusted earnings of about $1.9 billion at the
+guidance midpoint. Nike is funding the gap from its balance sheet: cash and short-term investments fell
+$1.3 billion in a year to $7.1 billion while it repaid debt, and gross leverage is 1.9 times. The dividend
+is safe for now but is not covered, and it has promised $12 billion of dividends to 2031.
+Exhibit D. Nike at 18 December 2026, and the calendar
+
+Measure
+
+Value Date
+
+Event
+
+Share price
+
+$31.75 Jan 2027
+
+five flagship digital stores in China
+
+Market value
+
+≈ $47bn 8 Jan 2027
+
+call archive closes
+
+P/E on FY27 guidance midpoint
+
+25.4x late Mar 2027
+
+Q3 FY27 results
+
+Dividend yield
+
+5.2% 31 May 2027
+
+fiscal 2027 ends
+
+Cash and short-term investments
+
+$7.1bn FY2028
+
+declines to moderate
+
+Gross leverage
+
+1.9x FY2029
+
+market-level growth targeted
+
+Sources: Yahoo Finance; Nike results release of 17 December 2026 and investor-day release of 17 November 2026 (8-K). Market value
+uses 1,487m diluted shares. The March results date is the desk’s expectation. Andra Markets arithmetic.
+
+price implies
+plan half-works
+
+Exhibit E asks what the 2031 plan is worth today. We take earnings in fiscal 2031, put a multiple on
+them, discount at 10% a year for four and a half years and add the dividends to be received on the way.
+If Nike reaches the bottom of its target and trades at 15 times, the shares are worth about $36; at the
+top and 20 times, about $52. If the plan stalls at $2.00 of earnings, about $26. Today’s $31.75 sits
+between failure and the low end: the market gives the plan roughly even odds. The dividend matters
+more than it looks: at $6.50 a share it is a fifth of today’s price, which is why a cut would hurt the
+shares more than a weak quarter.
+Exhibit E. What the 2031 framework is worth today, three cases (per share)
+
+Case
+
+FY31 EPS
+
+Multiple
+
+FY31 price
+
+Value today
+
+Dividends
+
+Total
+
+vs $31.75
+
+Plan stalls
+
+$2.00
+
+15x
+
+$30
+
+$19.5
+
+$6.5
+
+$26.1
+
+−17.9%
+
+Bottom of target
+
+$3.00
+
+15x
+
+$45
+
+$29.3
+
+$6.5
+
+$35.8
+
++12.8%
+
+Top of target
+
+$3.50
+
+20x
+
+$70
+
+$45.6
+
+$6.5
+
+$52.1
+
++64.1%
+
+Source: Nike investor-day release of 17 November 2026 (8-K) for the $3.00-3.50 target; the $2.00 case and the multiples are illustrations
+by the desk. Values are discounted at 10% a year over 4.5 years; dividends assume $1.64 a year, paid evenly. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NIKE AFTER THE QUARTER
+
+5 OF 6
+
+9-11x 2031
+target EPS
+
+8.0 Our Reading
+
+Wait for the second half
+
+avoid until
+NA grows
+
+Nike is doing what a brand in trouble should do: cutting supply, protecting prices, cutting costs and
+putting performance products first. The evidence that it works is thin. Performance Sports is flat, not
+growing; North America has turned from growth to decline; China is falling faster; and the guidance
+implies a weaker second half than the first. At 25 times this year’s earnings, the shares price a recovery
+that management does not promise until fiscal 2029, while On, Adidas and Hoka take share today. We
+would not buy yet. The signals to wait for are a return to growth in North American wholesale, a
+smaller fall in Greater China and a gross margin that holds above 41% once the tariff relief has passed.
+
+risk to us:
+too cautious
+
+The risk to this view is that we are too cautious at the bottom. Inventory is clean, costs are falling, the
+yield is 5.2% and the whole sector has been de-rated, so a single better quarter could move the shares a
+long way, as the 15.2% jump of June 2025 showed. The March quarter is the next test: if Greater China
+wholesale stops falling faster and North America is flat, the market would start to price the 2031 plan
+rather than the 2027 trough.
+
+reading: nike is shrinking on purpose and the market is not waiting.
+performance is flat, china is worse, the dividend is not covered; wait for
+north america to grow
+Methodology and Source Notes
+Method. This report is based on Nike’s filings via SEC EDGAR: the second-quarter fiscal 2027 results release (8-K of 17 December
+2026), the first-quarter release of 1 October, the investor-day release of 17 November and the quarterly releases of fiscal 2026. Rival
+figures come from On Holding’s 6-K of 10 November and Deckers’ 8-K of 22 October 2026. Share prices are Yahoo Finance daily
+closes to 18 December 2026; the 2013 comparison uses Yahoo’s split-adjusted history. Secondary and not checked against a primary
+source: the consensus figures (S&P Global Market Intelligence via Stock Analysis; Benzinga), call remarks on the China tax charge,
+tariffs, port congestion, supply cuts and China stores (The Motley Fool transcript), Adidas’s results (FashionUnited and other press
+accounts), the description of the Win Now programme, which is the desk’s reading of company history, and the expected March
+results date. Implied second-half figures, shares of revenue, multiples, market value, yield and payout are Andra Markets arithmetic.
+Data as of 21 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. Nike (8-K filings via SEC EDGAR); On Holding (6-K); Deckers Brands (8-K); Yahoo Finance; Stock Analysis;
+Benzinga; The Motley Fool; FashionUnited; Andra Markets 2026-198.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NIKE AFTER THE QUARTER
+
+6 OF 6
+
+watch China
+wholesale

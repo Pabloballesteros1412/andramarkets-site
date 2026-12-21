@@ -1,0 +1,958 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+Rates · United Kingdom
+
+Report No. 2026-275 · Monday, 21 December 2026
+
+Decision · Bank of England, 17 December
+
+Five to Four for Waiting: The
+Bank of England Holds at 4%
+and Points to February
+The Bank of England kept Bank Rate at 4% on Thursday by five votes to four, against a
+market that had priced a hike at about 80%. Lower energy prices cut its inflation peak to
+about 4% from 5%, and Andrew Bailey sided with waiting. This report reads the vote, the
+minutes, November’s inflation, gilts, sterling and what SONIA swaps now price for 2027.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. We expected a 6-3 hike with Mr Bailey the swing vote (Andra Markets 2026-
+
+peak CPI
+~5% → ~4%
+
+167); he swung the other way. Mr Bailey, Sarah Breeden, Swati Dhingra, Dave Ramsden and Alan
+Taylor voted to hold 4%; Megan Greene, Clare Lombardelli, Catherine Mann and Huw Pill wanted
+4.25%. The reason is energy: Brent is 23% and gas 18% below the prices behind the November
+forecast, so inflation now peaks at about 4% in mid-2027, not 5%, and November CPI held at 3.6%
+against 3.7% expected. The door to February is open: the Bank says a further increase ‘as soon as
+February is possible’. Swaps moved the next hike back by a meeting, to about 60% for February and
+fully priced by March, but still see Bank Rate near 4.65% at the end of 2027. Sterling touched 1.2722
+dollars, its lowest since April 2025. Our reading: a delay, not a change of course; we expect 4.25% in
+February and a peak of 4.5%.
+Bank Rate
+
+CPI inflation, Nov
+
+2-year gilt, 17 Dec
+
+GBP/USD, 18 Dec NY
+
+4.00%
+
++3.6%
+
+4.48%
+
+close
+
+held 5-4; four for 4.25%
+
+3.7% expected; services
++3.7%
+
+4.79% on 17 Nov; 3.63%
+end-2025
+
+10-year (R1) 5.04
+
+2-year (R1) 4.48
+
+low 1.2722 on 17 Dec;
+−5.0% in 2026
+
+Bank Rate (R1) 4.00
+6.00
+5.65
+5.04
+5.00
+4.48
+4.00
+4.00
+
+gilts below
+Treasuries
+at 2 years
+
+hike to 4%, 5 Nov; hold, 17 Dec
+
+3.00
+50
+
+2-year gilt minus 2-year Treasury (bp)
+
+0
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+BANK OF ENGLAND, FRED, DAILY, 02JAN2025-17DEC2026
+
+Andra Markets
+
+Sources: Bank of England nominal zero-coupon spot curve (GLC daily data) and Bank Rate (IUDBEDR), 2 January 2025 to 17 December
+2026, the latest published; FRED DGS2. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Feb ~60%,
+Mar fully
+
+1.2771
+
+Exhibit 1. Gilt yields at two, ten and thirty years and Bank Rate since January 2025 (%; 2-year gilt minus 2-year
+Treasury in basis points below)
+30-year (R1) 5.65
+
+5-4: Bailey
+for a hold
+
+FIVE TO FOUR FOR WAITING
+
+1 OF 6
+
+30y 6.05%,
+8 Oct
+
+1.0 The Vote
+Nov: 8-1
+Dec: 5-4
+
+The Governor chose to wait
+
+The committee split exactly where we said it would, except at the top. Of the nine votes we leaned on
+in Andra Markets 2026-167, seven went as expected: Ms Greene, Ms Lombardelli, Ms Mann and Mr
+Pill voted for 4.25%, and Mr Ramsden, Mr Taylor and Ms Dhingra to hold. The two we got wrong
+decided it. Ms Breeden, who had called December ‘in play’, judged that the news since November had
+been ‘favourable’ and that slack remains, and Mr Bailey wrote that the evidence ‘does not add up to a
+strong enough case for a back-to-back rate increase’, adding that his reading of the news was ‘if
+anything’ a little to the downside. Mr Taylor called his November vote ‘a one-for-now insurance move’
+and ‘not the start of a tightening cycle’. On the other side Mr Pill called the hold ‘a missed
+opportunity’ and Ms Mann said she had wanted half a point in November.
+
+7 of 9 called
+correctly
+
+Exhibit A. The Monetary Policy Committee in November and December, and our lean before the vote
+
+Member
+
+Role
+
+5 Nov
+
+17 Dec
+
+Our lean (11 Dec)
+
+Andrew Bailey
+
+Governor
+
+4.00%
+
+hold 4.00%
+
+swing, hike
+
+Sarah Breeden
+
+Deputy Governor
+
+4.00%
+
+hold 4.00%
+
+hike
+
+Dave Ramsden
+
+Deputy Governor
+
+4.00%
+
+hold 4.00%
+
+hold
+
+Swati Dhingra, Alan Taylor
+
+External
+
+4.00%
+
+hold 4.00%
+
+hold
+
+Clare Lombardelli
+
+Deputy Governor
+
+4.00%
+
+4.25%
+
+hike
+
+Huw Pill
+
+Chief Economist
+
+4.00%
+
+4.25%
+
+hike
+
+Megan Greene, Catherine Mann
+
+External
+
+4.00%; Mann 4.25%
+
+4.25%
+
+hike
+
+Sources: Bank of England, Monetary Policy Summary and minutes of 5 November and 17 December 2026; Andra Markets 2026-167,
+Exhibit B.
+
+1.5 The Minutes and the Guidance
+Brent −23%,
+gas −18%
+
+pay deals
+3.2–3.6%
+
+Energy did the work
+
+The minutes explain the swing with one number. Spot Brent and UK wholesale gas were 23% and 18%
+below the averages on which the November Report was built, and the 2027 futures 13% and 16%
+lower (Exhibit 2), so a mechanical update now has inflation at about 3¾% in the first quarter of 2027
+and a quarterly peak of about 4% in mid-2027, against about 5% in November. The Bank still expects
+energy’s knock-on effects to add about 0.7 points by the second quarter, but it found ‘limited evidence’
+of second-round effects ten months into the shock. The Agents’ preliminary pay survey points to
+settlements of 3.2% to 3.6% in 2027, against 3.6% in 2026. Against that, services inflation looks stuck
+above target-consistent rates and activity has been stronger than expected, partly in AI-related sectors.
+The guidance keeps the door open: the evidence ‘does not justify a back-to-back increase at this
+meeting, although a further increase as soon as February is possible’. Mr Ramsden, a hold voter, wrote
+that at least one more increase is ‘probable’.
+Exhibit B. What changed between the November Report and the December minutes
+
+Item
+
+November Report
+
+December minutes
+
+CPI inflation, 2027 Q1
+
+about 4½%
+
+about 3¾%
+
+Quarterly CPI peak
+
+about 5%, mid-2027
+
+about 4%, mid-2027
+
+Brent and UK gas, spot
+
+15-day averages
+
+−23% and −18%
+
+Indirect energy effects by 2027 Q2
+
+slightly higher
+
+about +0.7pt
+
+Pay settlements
+
+3.6% in 2026
+
+3.2–3.6% for 2027 (preliminary)
+
+Market survey: peak Bank Rate
+
+4.25%
+
+4.5%
+
+Sterling effective rate
+
+n/a
+
+−2% since the Report
+
+GDP, 2026 Q3
+
++0.7% expected
+
++0.7%; October flat
+
+Unemployment rate
+
+n/a
+
+4.7%, three months to October
+
+Source: Bank of England, minutes of the meeting ending 16 December 2026 (paragraphs 2, 5, 8, 14, 16 and 18). November figures are
+those quoted in the minutes; 2027 Q1 from Andra Markets 2026-167.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FIVE TO FOUR FOR WAITING
+
+2 OF 6
+
+‘as soon as
+February is
+possible’
+
+Exhibit 2. Brent crude in 2026, and the level behind the November forecast ($ per barrel, front-month futures)
+Brent, front month
+
+November basis, about $110 (implied)
+
+120
+
+$84.78 on
+14 Dec; $90.02
+by Friday
+
+100
+90
+
+80
+
+−23% by 14 Dec
+
+60
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily settlements (BZ=F), 2 January to 18 December 2026; the November basis of about $110 is implied by the
+minutes’ statement that spot Brent was 23% below it, taking the close of 14 December ($84.78) as the reference, which is our assumption.
+Andra Markets arithmetic.
+
+2.0 November Inflation
+
+fuel +27.8%
+(33.2% in Oct)
+
+Steady, and lower than feared
+
+Wednesday’s figures were the last before the vote and they removed the case for urgency. Consumer
+prices rose 3.6% on the year in November, unchanged from October and below the 3.7% expected;
+prices fell 0.3% on the month as petrol dropped 8.7 pence a litre. The Bank said the outcome was 0.3
+points below its November forecast, about half of it lower energy, and that energy alone accounts for
+nearly a point of the 1.6-point overshoot. Core inflation held at 2.8% and services at 3.7%, both
+unchanged, while goods slowed to 3.4% and food rose to 1.5% from 0.9%. Nothing in the underlying
+measures is rising, but nothing is falling either: services were 3.4% in August. The Governor wrote an
+open letter to the Chancellor, as inflation is more than a point above target.
+
+0.3pt below
+the Bank’s
+forecast
+
+Exhibit 3. UK consumer price inflation by measure, October and November 2026 (% change on a year earlier)
+October
+
+food the only
+riser
+
+4.0%
+
+3.6% 3.6%
+
+November
+3.7% 3.6%
+
+3.7% 3.7%
+
+3.5% 3.4%
+
+2.8% 2.8%
+
+3.0%
+2.0%
+
+1.5%
+0.9%
+
+1.0%
+0.0%
+
+CPI
+
+CPIH
+
+Core
+
+Services
+
+Goods
+
+Food
+
+Source: Office for National Statistics, Consumer price inflation, UK: November 2026 (16 December), series D7G7, L55O, DKO8, D7NN
+and D7G8 (food and non-alcoholic beverages); goods from the bulletin. Core excludes energy, food, alcohol and tobacco.
+
+Q3 GDP +0.7%;
+Oct flat
+
+Activity gave the hawks their argument. GDP grew 0.7% in the third quarter, as the Bank had forecast,
+and unemployment fell to 4.7% in the three months to October, 0.6 points below a year earlier.
+Business services led output, partly in AI-related sectors. But October GDP was flat, the flash
+composite PMI for December fell sharply, and consumers are subdued: the minutes note that quoted
+mortgage rates have risen 1.2 to 1.3 points since February, and the housing market is the clearest weak
+spot. Whether the strength is supply or demand is the question the February Report has to answer; Ms
+Greene thinks the output gap is smaller than the Bank assumes, Ms Breeden that slack remains.
+November retail sales, up 0.3% on Friday against a forecast fall, did not settle it.
+
+2.5 Gilts
+2y 4.44% →
+4.48%
+gilt–UST 2y:
++16bp → −33bp
+
+A hold on a day of global selling
+
+A surprise hold would normally pull short gilt yields down, and Reuters reported the 2-year down as
+much as 5 basis points after noon. It did not last. On the Bank’s own curve the 2-year closed Thursday
+at 4.48%, 5 points above Wednesday, the 10-year at 5.04% and the 30-year at 5.65%, because
+Treasuries sold off far more: the US 2-year rose 10 basis points on the day. Measured against
+Treasuries, gilts did rally: the 2-year gilt yielded 33 basis points less than the 2-year Treasury at the
+close, against 27 less on Wednesday and 16 more at the end of 2025. The longer end is calmer than in
+the autumn: the 10-year is 44 basis points below its October high and the 30-year 40 below its 6.05%.
+On Friday stronger retail sales, up 0.3% in November against a forecast fall, left the 10-year near 5%,
+Trading Economics reported; the Bank’s 18 December curve is not yet published.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+mortgages
++1.2–1.3pt
+since Feb
+
+FIVE TO FOUR FOR WAITING
+
+3 OF 6
+
+UST 2y
++10bp
+
+Exhibit C. Gilt yields around the decision (%, Bank of England nominal zero-coupon spot curve)
+
+Tenor
+
+31 Dec 2025
+
+11 Dec
+
+16 Dec
+
+17 Dec
+
+Day
+
+2026 high
+
+2-year
+
+3.63
+
+4.56
+
+4.44
+
+4.48
+
++5bp
+
+4.79 (17 Nov)
+
+10-year
+
+4.57
+
+5.02
+
+4.97
+
+5.04
+
++7bp
+
+5.48 (8 Oct)
+
+30-year
+
+5.31
+
+5.53
+
+5.59
+
+5.65
+
++6bp
+
+6.05 (8 Oct)
+
+10-year par yield
+
+4.47
+
+4.99
+
+4.93
+
+5.00
+
++7bp
+
+5.43 (8 Oct)
+
++16bp
+
+−18bp
+
+−27bp
+
+−33bp
+
+−6bp
+
+n/a
+
+2-year gilt minus 2-year Treasury
+
+Sources: Bank of England yield curves (GLC nominal daily data) and statistical database (IUDMNPY, 10-year par yield, as used in Andra
+Markets 2026-167 and 2026-233); FRED DGS2. Spot (zero-coupon) yields sit a few basis points above par yields at ten years. Andra
+Markets arithmetic.
+
+3.0 What SONIA Prices for 2027
+Feb: ~100%
+→ ~55–60%
+
+1 Dec: peak
+near 5%
+
+Later, not lower
+
+The Bank of England’s own fit of the SONIA swap curve shows what the hold changed. On
+Wednesday the forward rate for mid-January implied a December hike at about 75%, and the rate for
+mid-February a full quarter point by the February meeting. On Thursday the January forward fell to
+4.03%, consistent with no move, and the February forward to 4.14%, a hike of about 55% to 60%, in
+line with Reuters’ ‘roughly 60%’; by mid-March a full hike is priced again. Further out the curve rose.
+Swaps price Bank Rate near 4.65% at the end of 2027, seven points more than on Wednesday, about
+two and a half more hikes in all, as Thursday’s global sell-off outweighed the Bank’s caution. The
+bigger change came before the meeting: on 1 December the same curve priced a peak near 5%, and
+soft data took 40 points off it by the eve of the vote. The swaps sit above the median of the Bank’s own
+market survey, which has a peak of 4.5%.
+
+end-2027:
+4.58% → 4.65%
+
+Exhibit 4. Bank Rate implied by SONIA swaps over the next two years, on 1, 16 and 17 December 2026 (%; onemonth instantaneous forwards)
+1 December
+
+16 December (eve of the vote)
+
+the hold:
+later, not
+lower
+
+17 December (after)
+
+5.00%
+4.84%
+
+4.80%
+4.60%
+
+4.52%
+4.41%
+
+4.40%
+4.20%
+
+ed
+February hike now ~60%; Bank Rate 4% dash
+
+4.00%
+Jan 2027
+
+Apr 2027
+
+Jul 2027
+
+Oct 2027
+
+Jan 2028
+
+Apr 2028
+
+Jul 2028
+
+Oct 2028
+
+Source: Bank of England UK OIS curve data (instantaneous forward curve, short end), 1 to 17 December 2026; we add 1.3 basis points,
+the gap between SONIA and Bank Rate, to read the forwards as Bank Rate. Each curve is read at the 15th of each month. Forwards
+include term premia; they are not a forecast.
+
+Exhibit D. Bank Rate implied by SONIA forwards at points in 2027 (%)
+
+Curve date
+
+Mid-Feb
+
+Mid-Jun
+
+Mid-Sep
+
+Mid-Dec
+
+Peak (month)
+
+1 December
+
+4.33
+
+4.72
+
+4.88
+
+4.96
+
+4.98 (Feb 2028)
+
+11 December (our preview)
+
+4.29
+
+4.58
+
+4.68
+
+4.70
+
+4.70 (Dec 2027)
+
+16 December (eve of the vote)
+
+4.26
+
+4.49
+
+4.56
+
+4.58
+
+4.58 (Dec 2027)
+
+17 December (after the hold)
+
+4.14
+
+4.45
+
+4.58
+
+4.65
+
+4.66 (Feb 2028)
+
+Source: Bank of England UK OIS daily data, instantaneous forwards interpolated to the 15th of each month, plus 1.3 basis points. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FIVE TO FOUR FOR WAITING
+
+4 OF 6
+
+3.5 Sterling
+1.2785 →
+1.2722 at noon
+
+Down against the dollar, not the euro
+
+The pound took the decision as a surprise and then recovered. It fell from 1.2785 dollars before noon
+on Thursday to 1.2722 within the hour, its lowest since April 2025, and closed in New York on Friday
+at 1.2771, 0.6% below Monday’s 1.2848 and 5.0% lower this year. Against the euro the move reversed
+faster: EUR/GBP jumped to 0.8413 at noon, but the European Central Bank raised its deposit rate to
+2.75% that afternoon, as expected, and by Friday’s close the cross was back at 0.8352, a touch lower
+than on Monday 14 December. The hold cost the pound less than we feared because February is still in
+play and the ECB was not more hawkish than priced. The Bank noted that the sterling effective rate
+had already fallen about 2% since November, mostly against the dollar, which is where the rate gap has
+turned most against the pound.
+
+EUR/GBP
+0.8413 →
+0.8352
+
+Exhibit 5. GBP/USD by the hour, 16 to 18 December 2026 (dollars per pound; London time)
+GBP/USD, hourly
+1.2850
+
+CPI 7:00,
+16 Dec
+
+Bank holds, noon
+
+1.2825
+1.2800
+1.2775
+
+low since
+April 2025
+
+1.2771
+
+1.2750
+
+UK CPI 3.6%
+
+1.2725
+1.2700
+
+16 Dec 00:00
+
+17 Dec 00:00
+
+18 Dec 00:00
+
+Source: Yahoo Finance hourly data (GBPUSD=X), closes of hourly bars from midnight on 16 December to 10:00 p.m. on 18 December
+(the New York close). The Bank announced at noon on 17 December; the ECB at 1:15 p.m.
+
+4.0 Our Calls, Graded
+
+Right on the committee, wrong on Bailey
+
+Our hold scenario in Andra Markets 2026-233 got the pound half right. Cable fell to the top of the
+range we set, 1.26 to 1.27, and stopped there. EUR/GBP never reached 0.845, although the ECB hiked
+as we assumed: it peaked at 0.8413 and gave it all back. And the 5-year gilt did not fall 15 points: the
+Bank’s 5-year par yield rose 6 points on Thursday, against 9 for the 5-year Treasury, so it fell relative
+to the US, not outright. The lesson is that on this committee the Governor now leans to the doves, and
+that a global rates move can swamp a domestic surprise on the day.
+
+gilts: −15bp
+expected, +6bp
+actual
+
+Exhibit E. Our ‘hold’ scenario of 15 December against the outcome
+
+Market
+
+Our hold scenario
+
+Outcome to 18 Dec
+
+Verdict
+
+GBP/USD
+
+1.26–1.27
+
+low 1.2722; close 1.2771
+
+right direction, smaller
+
+EUR/GBP
+
+0.845–0.850
+
+high 0.8413; close 0.8352
+
+wrong: smaller, and reversed
+
+5-year gilt
+
+−15bp
+
++6bp (17 Dec, par yield)
+
+wrong outright; right vs UST
+
+Vote
+
+hold at 5-4 (25% odds)
+
+hold at 5-4
+
+right, but our base case was a hike
+
+Sources: Andra Markets 2026-233, Exhibit B; Yahoo Finance hourly data; Bank of England (IUDSNPY); FRED DGS5.
+
+5.0 Our Reading
+Feb: 4.25%,
+then 4.5%
+
+A delay, not a pivot
+
+The Bank did not change its mind about the direction; it changed its mind about the timing, because
+energy fell. Four votes for a hike, a Governor who still ‘could see the argument’ for more and a deputy
+who calls another rise ‘probable’ add up to a committee that will move in February unless January’s
+pay and price data are soft, and the 26% rise in the energy cap on 1 January will keep inflation near 4%
+into the spring. We expect 4.25% on 4 February and a peak of 4.5% by mid-2027, below the 4.65%
+swaps price for the end of 2027. That makes the 2-year gilt attractive near 4.5% and leaves the long
+end exposed to the US. For sterling the message is unchanged from Andra Markets 2026-233: the
+pound is weak against the dollar because the Fed out-hikes the Bank, and a February hike would steady
+it against the euro more than against the dollar.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FIVE TO FOUR FOR WAITING
+
+5 OF 6
+
+prefer 2y
+over 10y
+
+5.5 What Would Change Our View
+
+pay deals
+below 3.2%
+
+Three signals
+
+Three things would move us. First, energy: the minutes say the falls in oil and gas may not last, with
+the conflict unresolved and European gas stocks below average, and a rebound in Brent would make
+February close to certain and lift the peak toward the 4.65% swaps price. Second, pay: if the Agents’
+final survey and January’s earnings data show 2027 settlements below the 3.2% bottom of the
+preliminary range, the five who held would have their evidence, February would slip and 4% could
+prove the peak, as Mr Taylor argues. Third, the Federal Reserve: the gap between 2-year gilts and
+Treasuries, now 33 basis points the wrong way for the pound, will not close until the Fed stops hiking,
+so cable is a dollar trade whichever way the Bank votes (Andra Markets 2026-154).
+Exhibit 6. UK CPI inflation, core and services since January 2025 (% change on a year earlier)
+
+services 3.4%
+in Aug, 3.7%
+since
+
+Services
+
+CPI
+
+Core
+
+5.0%
+4.0%
+
+3.7%
+
+3.0%
+2.0%
+
+2.8%
+2% target
+
+Jan 25
+
+Apr 25
+
+Jul 25
+
+Oct 25
+
+Jan 26
+
+Apr 26
+
+Jul 26
+
+Oct 26
+
+Source: Office for National Statistics, series D7G7 (CPI), DKO8 (core: excluding energy, food, alcohol and tobacco) and D7NN
+(services), January 2025 to November 2026.
+
+Exhibit F. The calendar for UK rates and sterling
+
+Date
+
+Event
+
+What to watch
+
+1 Jan 2027
+
+Ofgem price cap rises about 26%
+
+£2,166 a year; CPI from January
+
+January 2027
+
+Labour market and CPI for December
+
+pay below 3.5%? services
+
+January 2027
+
+Agents’ final pay survey; DMP
+
+settlements vs 3.2–3.6%
+
+4 Feb 2027
+
+Bank of England decision and Monetary Policy Report
+
+4.25%? new forecast
+
+Sources: Bank of England (minutes of 17 December; next decision 4 February 2027); Ofgem via the Bank’s minutes; ONS release
+calendar (dates in January to be confirmed).
+
+reading: a delay, not a pivot. energy bought the Bank time; we expect
+4.25% in February and a 4.5% peak, below what swaps price
+Methodology and Source Notes
+Method. The decision, votes, guidance and members’ statements are from the Bank of England’s Monetary Policy Summary and
+minutes of 17 December 2026; the November Report figures are those quoted in the minutes. Inflation is from the ONS bulletin of 16
+December. Gilt yields are the Bank’s nominal zero-coupon spot curve, which ends on 17 December; the 10-year par yield
+(IUDMNPY) is shown for comparison with Andra Markets 2026-167 and 2026-233. The Friday gilt level and retail sales are from
+Trading Economics and Newsquawk. Market pricing is read from the Bank’s UK OIS curve (instantaneous forwards at one-month
+steps) plus 1.3 basis points for the SONIA–Bank Rate gap; the forwards contain term premia. Pre-decision odds of about 80% and the
+post-decision February odds of about 60% are Reuters’ figures; Trading Economics reported about 75%. Exchange rates are Yahoo
+Finance hourly data, with the New York close taken at 10:00 p.m. London time; the Federal Reserve’s noon rate for 18 December was
+1.2787. The ECB decision is from its press release. Calculations marked Andra Markets arithmetic use rounded published figures.
+Data as of 21 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. Bank of England (Monetary Policy Summary and minutes, yield-curve and OIS data, statistical database); Office
+for National Statistics; European Central Bank; Federal Reserve H.10 and FRED; Yahoo Finance; Reuters via Khaleej Times; Trading
+Economics; Newsquawk; Andra Markets 2026-154, 2026-167 and 2026-233.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FIVE TO FOUR FOR WAITING
+
+6 OF 6
+
+Brent back
+up = Feb
+certain

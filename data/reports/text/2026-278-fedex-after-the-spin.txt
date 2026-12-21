@@ -1,0 +1,880 @@
+Andra Markets · Global Markets Research
+US Equities · FedEx
+
+Thematic Research
+Report No. 2026-278 · Monday, 21 December 2026
+
+Company Research · Third-quarter results of 28 October, the calendar change and a preview of the peak quarter
+
+FedEx After the Spin: A Beat, a
+Peak Still to Report and Parcels
+That Pay More
+FedEx did not report in December this year: it moved its year-end to 31 December, so the
+peak quarter now reports in early 2027. Since June it has spun off Freight, cut debt, bought
+back $2 billion of stock and beaten forecasts by 15%. This report reads the October
+quarter, the cost programmes, Freight, the peak-quarter guidance, the shares against UPS
+and what parcels say about the economy.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The fiscal second quarter FedEx used to report in mid-December no longer
+
+Q4 implied
+$6.03-6.63
+
+exists: from 1 June the company runs on the calendar year. Its latest results, on 28 October for the three
+months to 30 September, showed revenue up 11.9% to $22.9 billion and adjusted earnings per share up
+27.6% to $3.74, against a consensus of $3.24. Guidance of $18.00-18.60 for 2026 leaves $6.03-6.63
+for the peak quarter, against $5.88 a year ago. At $301.16 the shares are up 29.4% this year, spinadjusted, against 10.8% for UPS, but 11.3% below the August high. Revenue rises on price, not
+parcels: FedEx and UPS together moved 0.8% fewer US packages a day in the third quarter.
+FedEx, 2026 to 18 Dec
+
+Adjusted EPS, Q3 2026
+
+2026 adjusted EPS guide
+
++29.4%
+
+$3.74
+
+$18.00-18.60
+
+$301.16, spin-adjusted;
+UPS +10.8%, S&P 500
++6.7%
+
++27.6%; consensus $3.24
+(Zacks)
+
+from $16.90-18.10 in June;
+P/E 16.5x
+
+FedEx + UPS US parcels,
+Q3
+
+−0.8%
+
+UPS (R1) 111
+
+IYT (R1) 105
+
+S&P 500 (R1) 107
+
+FedEx +29%, UPS +11%
+
+140
+130
+129
+120
+111
+110
+107
+105
+
+4 May: Amazon
+FDX −9.1%
+
+100
+
+FedEx, daily change (%)
+
+5
+0
+−5
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-18DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes to 18 December 2026. FedEx prices before 1 June are adjusted by Yahoo for the FedEx Freight spinoff (one Freight share for every two FedEx shares), treated as a 1.241-for-1 split; IYT is the iShares transportation ETF. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US parcels
+−0.8% a day
+
+a day, year on year; yields
++6% to +7%
+
+Exhibit 1. FedEx, UPS, the transport ETF and the S&P 500 in 2026 (31 December 2025 = 100), with FedEx’s daily
+change below (%)
+FDX (R1) 129
+
+adj. EPS $3.74
+vs $3.24 est.
+
+FEDEX AFTER THE SPIN
+
+1 OF 6
+
+high 13 Aug
+$339.35
+
+1.0 Why There Was No December Report
+year-end now
+31 December
+
+A seven-month transition year
+
+For years FedEx has opened the holiday week with results for the quarter to 30 November. Not this
+year. The board approved a change of fiscal year-end from 31 May to 31 December, effective 1 June
+2026, the same day FedEx Freight became a separate company. The seven months from June to
+December form a transition period, to be reported in a transition report on Form 10-K, and fiscal 2027
+will be the calendar year. FedEx has recast its history to match: calendar quarters for 2024 and 2025,
+with Freight shown as a discontinued operation and two new segments, Express U.S. Domestic and
+Express International. The quarter that would have been fiscal second-quarter 2027 therefore does not
+exist. The comparable event is the report on the quarter to 31 December, which FedEx had not dated by
+21 December; on its past habit of reporting about four weeks after a quarter ends, and given the
+transition report, we expect it in late January or February. This report is therefore a review of the
+October quarter and a preview of the peak.
+
+2.0 The October Quarter: Price, Fuel and a Beat
+revenue
++11.9%
+
+transition
+Jun-Dec 2026
+
+Three months to 30 September
+
+On 28 October, after the close, FedEx reported revenue of $22.86 billion, 11.9% more than a year
+earlier and above the $22.34 billion consensus, adjusted operating income of $1.20 billion, a margin of
+5.3% against 5.1%, and adjusted earnings per share of $3.74, up 27.6%. Reported earnings were $1.21
+a share, after a $1.24 billion loss on the retained Freight stake, a $627 million gain on buying back debt
+and $130 million of restructuring costs. The growth came from price: in the US the average revenue
+per package rose 7.3% to $15.32 while daily volume rose 2.0% to 14.37 million, and priority yields
+rose 7%. Internationally, priority package yields rose 16% and freight pounds 15%. Costs ran almost as
+fast: fuel rose 64% and purchased transportation 19%, and the US segment’s margin slipped to 6.4%
+from 6.6% even as its revenue grew 10%. The shares rose 1.1% the next day.
+
+US yield
++7%, ADV +2%
+
+Exhibit A. FedEx’s third quarter of calendar 2026 (three months to 30 September), continuing operations
+
+Line
+
+Q3 2026
+
+Q3 2025
+
+Change
+
+Consensus
+
+Revenue
+
+$22,855m
+
+$20,432m
+
++11.9%
+
+$22.34bn
+
+Express U.S. Domestic revenue
+
+$14,710m
+
+$13,392m
+
++9.8%
+
+Express International revenue
+
+$7,465m
+
+$6,363m
+
++17.3%
+
+Adjusted operating margin
+
+5.3%
+
+5.1%
+
++20bp
+
+US domestic packages a day
+
+14.37m
+
+14.09m
+
++2.0%
+
+US composite yield, per package
+
+$15.32
+
+$14.28
+
++7.3%
+
+Diluted EPS, reported
+
+$1.21
+
+$2.73
+
+−55.7%
+
+Diluted EPS, adjusted
+
+$3.74
+
+$2.93
+
++27.6%
+
+$3.24
+
+Source: FedEx results release of 28 October 2026 (8-K exhibit 99.1, via SEC EDGAR); consensus from Zacks as reported, not checked
+against a primary source. Adjusted figures exclude the loss on the Freight stake, the gain on debt extinguishment and restructuring costs.
+Andra Markets arithmetic.
+
+Exhibit 2. FedEx adjusted diluted EPS by calendar quarter, continuing operations ($), with the fourth quarter of
+2026 implied by guidance
+7.00
+
+6.33
+5.88
+
+6.00
+5.00
+
+4.98
+
+4.59
+
+3.74
+
+4.00
+3.00
+
+2.91
+
+2.81
+
+2.56
+
+3.20
+
+3.25
+
+2.93
+
+2.13
+
+2.00
+1.00
+0.00
+
+Q1 24
+
+Q2 24
+
+Q3 24
+
+Q4 24
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Q4 26e
+
+Source: FedEx recast supplemental information (8-K exhibits of 21 July and 28 October 2026) and results of 28 October 2026. Q4 2026 is
+the midpoint of the $6.03-6.63 implied by the $18.00-18.60 calendar-2026 guidance less nine months of $11.97. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEDEX AFTER THE SPIN
+
+2 OF 6
+
+Q4 is the
+big quarter
+
+3.0 Network 2.0, DRIVE and the 2029 Targets
+$1bn in 2026
+$2bn by 2027
+
+Savings that fuel and wages absorb
+
+FedEx’s cost story has had two chapters. DRIVE, the programme launched in 2022, took cost out of
+the separate Express and Ground companies and ran to fiscal 2025. Network 2.0 merges their pick-up
+and delivery networks into one, and with the associated One FedEx changes it is meant to deliver
+$1.0 billion of structural savings by the end of 2026, according to the October 10-Q. On the call, as
+reported by Zacks, management said nearly 65% of eligible volume now flows through about 630
+optimised facilities, more than 260 stations have closed and savings should reach $2 billion
+cumulatively by the end of 2027. The savings are real, but so far they have been spent: in the nine
+months to September FedEx’s adjusted operating margin was 5.7%, against 5.2% a year earlier, while
+fuel cost $1.2 billion more. The targets set at the investor day of 12 February are for 2029: revenue of
+about $98 billion, operating income of about $8 billion, an operating margin of about 8%, a 10%
+margin in the US and 8% abroad, and adjusted free cash flow of about $6 billion. This year’s revenue,
+near $92 billion, is already 94% of the 2029 figure; almost all the remaining work is margin.
+
+2029: ~8%
+margin, $6bn FCF
+
+Exhibit B. FedEx’s 2029 targets against calendar 2025 and the 2026 guidance
+
+Measure
+
+Calendar 2025
+
+2026 guidance / run-rate
+
+2029 target
+
+Revenue
+
+$82.5bn
+
+≈ $92.4bn (~+12%)
+
+≈ $98bn
+
+Operating margin, adjusted
+
+6.1%
+
+5.7% (nine months)
+
+≈ 8%
+
+Express U.S. Domestic margin, adjusted
+
+8.4%
+
+7.4% GAAP (nine months)
+
+10%
+
+Express International margin, adjusted
+
+2.9%
+
+2.1% GAAP (nine months)
+
+8%
+
+≈ $3.5bn
+
+$3.9bn
+
+≈ 4% of revenue
+
+Capital spending
+Adjusted free cash flow
+
+≈ $6bn
+
+Sources: FedEx recast calendar-2025 results (8-K of 21 July 2026), results and 10-Q of 28 October 2026, and investor-day release of 12
+February 2026 (company newsroom). 2026 revenue applies the ~12% growth guidance to the recast 2025 base. Calendar-2025 capital
+spending is the 10-Q’s $3.9bn less $0.4bn. Andra Markets arithmetic.
+
+4.0 FedEx Freight: Spun Off, and Down
+FDXF −19.1%
+since 1 June
+
+A 19.9% stake marked to market
+
+On 1 June FedEx shareholders received one FedEx Freight share for every two FedEx shares, and
+FedEx kept 19.9% of the new company. Freight paid FedEx a $4.1 billion dividend, funded by $3.7
+billion of notes and a term loan, and FedEx used it with cash on hand to tender for $4.9 billion of its
+own debt in July; it has since called its €1.25 billion of 2027 notes for redemption on 6 January. The
+market has been harder on the spun-off business than on the parent. Freight, which sells less-thantruckload service to industrial shippers in a weak freight market, closed at $149.53 on its first regular
+day and at $121.02 on Friday, down 19.1%; FedEx is down 11.0% over the same period and UPS up
+0.8% (Exhibit 3). FedEx carried its stake at $3.25 billion on 30 September, when Freight closed at
+$109.38; at Friday’s price it is worth about $3.6 billion, a mark-to-market gain that FedEx excludes
+from adjusted earnings.
+Exhibit 3. FedEx, FedEx Freight and UPS since the spin-off (1 June 2026 = 100)
+FedEx
+
+FedEx Freight
+
+Freight peak
+9 Jun $188.46
+
+UPS
+
+120
+110
+
+low 21 Oct
+$107.95
+
+100
+
+101
+
+90
+
+89
+
+80
+
+81
+
+70
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+Source: Yahoo Finance daily closes, 1 June to 18 December 2026; FDXF traded on a when-issued basis before 1 June. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+stake ≈ $3.6bn
+at Friday’s price
+
+FEDEX AFTER THE SPIN
+
+3 OF 6
+
+5.0 The Peak Quarter: What the Guidance Asks
+Q4 revenue
+≈ $25.8bn
+
+$6.03-6.63 a share
+
+FedEx earned $11.97 a share on an adjusted basis in the first nine months of the calendar year, so the
+$18.00-18.60 guidance requires $6.03-6.63 in the fourth quarter, 3% to 13% more than the $5.88 of the
+fourth quarter of 2025. Revenue growth of about 12% for the year implies about $25.8 billion in the
+quarter, 11% more than a year earlier; UPS has guided to $25.7 billion for its own fourth quarter. The
+bar is lower than the third quarter’s 27.6% growth because the comparison is tougher: last year’s peak
+quarter carried an adjusted margin of 8.3%. Three items will decide it. First, the general rate increase
+of 5.9% does not start until 4 January, so the quarter rests on surcharges and mix. Second, fuel: FedEx
+passes it on with a lag, which helps revenue more than margin. Third, the Freight stake, now worth
+about $0.35 billion more than on 30 September, will lift reported but not adjusted earnings. We expect
+the midpoint to be met; the risk is volume, not price.
+
+6.0 What Parcels Say About the US Economy
+UPS US ADV
+−3.3%
+
+Fewer boxes, dearer boxes
+
+Parcel volumes are often read as a gauge of the goods economy. In 2026 they mainly measure a
+transfer of share. UPS has been shrinking its Amazon business by design, and its US daily volume fell
+3.3% in the third quarter to 15.6 million, while FedEx gained 2.0%. Added together,
+the two carriers moved 0.8% fewer US parcels a day than a year earlier, after +0.1% in the second
+quarter and −3.1% in the first (Exhibit 4). Revenue per piece rose 6.1% at UPS and 7.3% at FedEx.
+Demand for delivered goods has not collapsed: the Census Bureau’s November estimate put online and
+other nonstore sales 11.7% above a year earlier, against 6.2% for all retail, but total retail sales were
+flat on October. Our reading is that the goods economy is growing slowly in volume and quickly in
+price, with fuel and tariffs in the price, and that more of the growth is carried by Amazon’s own
+network, which on 4 May opened its logistics services to all businesses and cost FedEx 9.1% and UPS
+10.5% in a day. Parcels confirm a flat-volume economy, in line with November payrolls that fell 6,000
+(Andra Markets 2026-156).
+Exhibit 4. US domestic average daily package volume, change on a year earlier by calendar quarter: FedEx, UPS and
+the two combined (%)
+FedEx
+
+5.0
+
+UPS
+
+Combined
+
+nonstore sales
++11.7% y/y
+
+share moves,
+total flat
+
+5.8
+
+5.7
+
+4.5
+
+3.8
+
++3% to +13%
+adj. EPS
+
+4.2
+
+3.5
+
+2.0
+0.1
+
+0.0
+−5.0
+
+−0.5
+
+−0.8
+−2.3
+
+−3.5
+
+−4.7
+
+−3.1
+
+−4.0
+
+−7.3
+
+−3.3
+
+−3.3
+
+Q2 26
+
+Q3 26
+
+−8.0
+
+−10.0
+−10.8
+−12.3
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Sources: FedEx recast operating statistics (8-K of 21 July 2026) and results of 28 October 2026; UPS quarterly results releases, April
+2025 to October 2026 (8-K, via SEC EDGAR). FedEx counts a five-day week; UPS uses operating days. Combined is the sum of the two
+daily averages. Andra Markets arithmetic.
+
+7.0 The Share Price, Against UPS
+FDX 16.5x
+UPS 15.1x
+
+Up 29%, at 16.5 times
+
+FedEx has been one of the better large industrial stocks of the year: +29.4% on Yahoo’s spin-adjusted
+series, against 10.8% for UPS, 6.7% for the S&P 500 and 5.2% for the transport ETF. Most of the gain
+came before the spin. Since the August high of $339.35 the shares have lost 11.3%, including 4.1% on
+24 September and 4.7% on 7 December, both days on which UPS and Freight also fell. At $301.16,
+and about 239 million diluted shares, FedEx is worth roughly $72 billion and trades at 16.5 times the
+midpoint of its 2026 guidance; UPS, at $109.90, trades at 15.1 times its guided $7.28. The market has
+rewarded FedEx for volume share and buybacks, $2 billion between June and September with $4.3
+billion still authorised, and has not yet paid for the 2029 margin. Results days have been quiet: in six
+releases since June 2025 the shares have not moved more than 3.3% on the first session (Exhibit 5).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEDEX AFTER THE SPIN
+
+4 OF 6
+
+−11.3% from
+August high
+
+Exhibit 5. FedEx’s share price on the first session after each results release since June 2025 (%)
+FQ4 FY25 (25 Jun 25)
+
+−3.3%
+
++0.6%
+
+FQ2 FY26 (19 Dec 25)
+
++0.8%
+
+FQ3 FY26 (20 Mar 26)
+−0.1%
+
+FQ4 FY26 (24 Jun 26)
+
++1.1%
+
+Q3 2026 (29 Oct 26)
+−4.0%
+
+Amazon day
+was bigger
+
++2.3%
+
+FQ1 FY26 (19 Sep 25)
+
+−3.0%
+
+−2.0%
+
+−1.0%
+
+0.0%
+
++1.0%
+
++2.0%
+
++3.0%
+
+Source: Yahoo Finance daily closes (spin-adjusted); change from the close on the day of the release, published after the close, to the next
+close. Andra Markets arithmetic.
+
+Exhibit C. FedEx and UPS side by side, latest quarter and guidance
+
+Measure
+
+FedEx Q3 2026
+
+UPS Q3 2026
+
++11.9%
+
++6.7%
+
+Adjusted operating margin
+
+5.3%
+
+9.0%
+
+US daily package volume
+
+14.37m, +2.0%
+
+15.62m, −3.3%
+
+US revenue per package
+
++7.3%
+
++6.1%
+
+Adjusted EPS, quarter
+
+$3.74, +27.6%
+
+$1.69, −2.9%
+
+2026 adjusted EPS guidance
+
+$18.00-18.60
+
+≈ $7.28
+
+≈ $25.8bn
+
+≈ $25.7bn
+
++29.4%
+
++10.8%
+
+16.5x
+
+15.1x
+
+Revenue growth
+
+Q4 2026 revenue, guided or implied
+Share price, 2026 to 18 Dec
+P/E on 2026 guidance
+
+Sources: FedEx and UPS results releases of 28 and 27 October 2026 (8-K, via SEC EDGAR); Yahoo Finance. UPS’s 2025 quarter
+included a $0.30 gain from a sale-leaseback. FedEx’s fourth-quarter revenue is Andra Markets arithmetic from its ~12% guidance.
+
+Exhibit D. FedEx at 18 December 2026, and the calendar
+
+Measure
+
+Value Date
+
+Event
+
+Share price
+
+$301.16 31 Dec 2026
+
+end of the transition period
+
+Market value
+
+≈ $72bn 4 Jan 2027
+
+rates up 5.9% on average
+
+P/E, 2026 guidance midpoint
+
+16.5x 6 Jan 2027
+
+€1.25bn 2027 notes redeemed
+
+Freight stake at market
+
+≈ late Jan-Feb
+$3.6bn 2027
+
+Q4 results, transition report
+
+Buyback authorisation left, 30 Sep
+
+$4.3bn 2027
+
+$2bn cumulative Network 2.0
+savings
+
+Cash, 30 Sep (incl. $2.7bn tariff refunds
+owed)
+
+$8.0bn 30 Nov 2026
+
+Jamere Jackson became CFO
+
+Sources: Yahoo Finance; FedEx results and 10-Q of 28 October 2026, 8-Ks of 26 October and 4 December 2026. The results date is the
+desk’s expectation, not announced. Market value uses 239m diluted shares. Andra Markets arithmetic.
+
+8.0 Our Reading
+hold; buy
+below $280
+
+Paid for price, waiting on margin
+
+FedEx has done most of what it promised in 2026: it separated Freight, sold Supply Chain for $1.4
+billion, cut debt, bought back stock, raised its 2026 guidance and took parcel share from UPS. What it
+has not done is lift the US margin, which fell in the third quarter as fuel, wages and contractors
+absorbed a 7% rise in yield. At 16.5 times this year’s earnings the shares are not expensive, but the
+2029 target of an 8% margin is still a promise. We would hold, add below $280, about 15 times
+guidance, and judge the February results on two numbers: the US segment margin in the peak quarter
+and the first guidance for calendar 2027. For the economy, the message of the parcels is steady: flat
+volume, higher prices.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEDEX AFTER THE SPIN
+
+5 OF 6
+
+watch US
+margin
+
+range
+$270-$335
+
+Exhibit E puts numbers on the peak quarter. If FedEx lands at the bottom of its range and the market
+values it like UPS, at 15 times, the shares would be worth about $270; at the midpoint and today’s
+multiple, about where they are; at the top of the range and 18 times, near the August high. The
+asymmetry is small, which is why we hold rather than buy at $301.
+Exhibit E. Three outcomes for the peak quarter, and the share prices they imply
+
+Case
+
+Q4 2026 adj. EPS
+
+2026 adj. EPS
+
+Multiple
+
+Implied price
+
+vs $301.16
+
+Bottom of guidance
+
+$6.03
+
+$18.00
+
+15.0x
+
+$270
+
+−10.3%
+
+Midpoint
+
+$6.33
+
+$18.30
+
+16.5x
+
+$302
+
++0.2%
+
+Top of guidance
+
+$6.63
+
+$18.60
+
+18.0x
+
+$335
+
++11.2%
+
+Source: FedEx guidance of 28 October 2026 and adjusted EPS of $11.97 for January-September; multiples are illustrations by the desk,
+not forecasts. Andra Markets arithmetic.
+
+reading: no december report this year, but the october quarter beat
+and the peak is guided at $6.03-6.63. prices up 7%, parcels flat; the
+margin is the test
+Methodology and Source Notes
+Method. This report is based on FedEx Corporation’s filings via SEC EDGAR: the results release and Form 10-Q of 28 October 2026,
+the recast supplemental information of 21 July and 28 October 2026, the fiscal fourth-quarter 2026 release of 23 June, and 8-Ks of 26
+October, 9 November and 4 December 2026; UPS results releases (8-K) from April 2025 to October 2026; and the Census Bureau’s
+advance retail sales for November 2026 (16 December). Share prices are Yahoo Finance daily closes to 18 December 2026; FedEx’s
+series before 1 June is spin-adjusted by Yahoo. Secondary and not checked against a primary source: the consensus figures (Zacks),
+the Network 2.0 facility, volume-share and $2 billion savings figures from the earnings call (Zacks), the 2029 targets (FedEx
+newsroom release of 12 February 2026, not filed on EDGAR), the cause of the 4 May fall (Bloomberg as reported), the description of
+DRIVE, which is the desk’s reading of company history, and the expected results date. Implied fourth-quarter figures, combined
+volumes, multiples, market value and the stake value are Andra Markets arithmetic. Data as of 21 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. FedEx (8-K and 10-Q filings via SEC EDGAR; newsroom); UPS (8-K); US Census Bureau; Yahoo Finance;
+Zacks; Bloomberg; Andra Markets 2026-156.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FEDEX AFTER THE SPIN
+
+6 OF 6

@@ -1,0 +1,747 @@
+Andra Markets · Global Markets Research
+Commodities · Copper
+
+Thematic Research
+
+Report No. 2026-271 · Wednesday, 16 December 2026
+
+Commodities · Copper, closes of Tuesday 15 December
+
+Short of Ore, Long of Metal:
+Copper Ends 2026 at a OneYear Low
+Mines produced less copper this year and Grasberg lost 43% of its output, yet the metal
+ends 2026 at a one-year low with more of it on exchange than at any time since 2003. This
+report covers LME and COMEX prices, the US tariff, mine disruptions, China, the grid
+and data centres, inventories and the miners.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. LME cash copper settled at $11,510.50 a tonne on 15 December, 7.9% lower on
+mines −0.9%
+metal +222kt
+
+the year and 22.5% below its record of $14,850 on 17 August; COMEX closed at $5.24 a pound,
+22.9% below its September record. The year was short of ore: world mine output fell 0.9% in the first
+nine months, the ICSG reports, as Grasberg produced 43% less and Chile 8% less. It was not short of
+metal: usage rose 1%, the refined market ran a 222,000-tonne surplus and exchange stocks reached
+1.07 million tonnes, the most since 2003. The US tariff premium has gone, and speculators have cut
+their COMEX net long by 87% since September. Copper is pricing a strong dollar and a stock
+overhang; the ore shortage is a 2027-28 story.
+LME cash, 15 Dec
+
+COMEX copper, 15 Dec
+
+Refined balance, Jan-Sep
+
+Freeport (FCX), 2026
+
+$11,511
+
+$5.24/lb
+
++222kt
+
+−5.9%
+
+−7.9% in 2026; −22.5%
+from $14,850 (17 Aug)
+
+≈ $11,560/t; −6.9% in
+2026
+
+surplus; mine output
+−0.9% (ICSG)
+
+$47.79; −40.2% from 25
+Aug high
+
+LME cash
+−22.5% from
+17 Aug
+
+COMEX ≈ LME:
+no tariff bet
+
+Exhibit 1. LME and COMEX copper since January 2025 ($ per tonne), with the COMEX premium over LME threemonth metal below
+
+LME CASH (R1) 11,510
+
+COMEX, $/T (R1) 11,560
+
+cathode exempted, 30 Jul 2025
+
+record $14,850, 17 Aug
+
+14,000
+
+12,000
+
+11,560
+11,510
+
+10,000
+
+3,000
+
+COMEX minus LME 3-month ($/t)
+
+Jul 2025:
+premium
+$2,866
+
+2,000
+
+Dec: −$20,
+the tariff
+bet is off
+
+1,000
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+LME VIA WESTMETALL; YAHOO FINANCE, DAILY, 02JAN2025-15DEC2026
+
+Andra Markets
+
+Sources: LME official cash settlement and three-month prices as published by Westmetall; Yahoo Finance (HG=F) front-month COMEX
+closes converted at 2,204.62 pounds a tonne; days on which both markets traded, 2 January 2025 to 15 December 2026. Lower panel:
+COMEX minus LME three-month, Andra Markets arithmetic; the two prices are struck at different times of day, so single days are noisy.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COPPER IN 2026
+
+1 OF 6
+
+1.0 The Price: Record in August, Low in December
+2026 average
+$13,449,
++35% on 2025
+
+LME and COMEX
+
+Copper’s year had a long climb and a short fall. The LME cash price started at $12,504 a tonne, dipped
+to $11,826 on 19 March, its low until November, and rose through the summer on grid and data-centre
+demand and the mine outages, to an official record of $14,850 on 17 August, when nearby metal traded
+$535 above three-month metal, a sign of real tightness. COMEX copper set its record close of $6.80 a
+pound on 9 September. The fall came with the AI trade: the cash price lost 15.7% in November, from
+$14,449 to $12,177, and after a brief recovery it fell 4.1% on 14 and 15 December to $11,510.50, its
+lowest since 4 December 2025. Three-month metal touched $11,490.50 on Tuesday, Reuters reported.
+Even so, the 2026 average to date, $13,449, is 35% above 2025’s, which is why the miners’ accounts
+look far better than their shares.
+
+Nov: −15.7%
+
+Exhibit A. Copper’s 2026 in eight prices (LME cash settlement unless stated, $ per tonne)
+
+Date
+
+Price
+
+Change What moved it
+
+31 Dec 2025
+
+12,504
+
+year-end
+
+19 Mar
+
+11,826
+
+−5.4% YTD low before November; LME stocks rising
+
+17 Aug
+
+14,850
+
++18.8% YTD official record; cash $535 over 3-month
+
+9 Sep, COMEX
+
+6.80/lb (14,999)
+
+30 Oct
+
+14,449
+
+30 Nov
+
+12,177
+
+10 Dec
+
+12,270
+
+15 Dec
+
+11,510.50
+
++20.8% YTD COMEX record close
+October average $14,532 (ICSG)
+−15.7% in Nov AI sell-off, Fed hike priced
+second Fed hike the day before
+−7.9% YTD dollar near 106; China output +4.6%
+
+Sources: LME official prices via Westmetall; ICSG press release of 23 November (October average, record date); Yahoo Finance
+(HG=F). Andra Markets arithmetic. Report 2026-174 quoted closing three-month prices from Reuters, which differ from official
+settlements.
+
+2.0 The Tariff and the COMEX Premium
+15% from
+1 Jan 2027?
+no decision
+
+A bet that has been unwound
+
+The US tariff split the copper market in two in July 2025, when the president announced a 50% duty
+and COMEX rose to $2,866 a tonne above London on 25 July, then collapsed when the 30 July
+proclamation exempted refined cathode and taxed only semi-finished products. What remained was an
+option: the Commerce Department recommended a duty on refined copper of 15% from 1 January
+2027 and 30% from 2028, and the market priced the chance of it. The premium averaged about $290370 a tonne from May to August, while traders shipped metal to the United States, and Societe
+Generale’s model put the odds of the 15% duty at 14.6% in mid-August, CNBC reported. Since
+November the premium has averaged below zero, and on 15 December COMEX was $20 under LME
+three-month metal. With two weeks to go no decision has been published, and the price says the
+market does not expect one. If no duty comes, some of the metal held in US warehouses can flow back
+to Asia in 2027.
+
+3.0 Supply: The Mines That Did Not Deliver
+Grasberg
+9M: 549m lb
+(966m in 2025)
+
+Grasberg, Kamoa-Kakula, Chile
+
+The world is mining less copper than a year ago. The ICSG estimates mine output fell 0.9% in the first
+nine months, with concentrate down 1.9%. The largest single loss was Grasberg in Indonesia, shut by a
+mud rush in September 2025: Freeport’s filings show it produced 549 million pounds of copper in the
+first nine months against 966 million a year earlier, down 43%, and Indonesian concentrate output fell
+21%. Mill throughput reached 67% of capacity in the third quarter; Freeport expects 80% in mid-2027,
+close to full capacity by the end of 2027 and the restart of Production Block 1S by mid-2027. Chile, a
+fifth of world supply, produced 8% less, with El Teniente, Escondida and Spence lower. In the Congo,
+Kamoa-Kakula’s concentrate fell 23% after its 2025 flooding, and Ivanhoe cut its 2026 guidance to
+290,000-330,000 tonnes in April; its shares are down 60.7%. Mine capacity utilisation fell to 77.0%
+from 80.6%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+May-Aug avg
+≈ +$300/t
+
+COPPER IN 2026
+
+2 OF 6
+
+80% of capacity
+mid-2027
+
+Exhibit 2. Grasberg minerals district: copper production by quarter, Q1 2025 to Q3 2026 (million pounds, 100%
+basis)
+400
+
+300
+
+Q4 2025:
+49m lb
+
+359
+311
+
+296
+
+249
+205
+
+200
+95
+
+100
+49
+
+0
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Freeport-McMoRan quarterly results releases (Form 8-K, Exhibit 99.1) of 22 January, 23 April, 23 July and 27 October 2026;
+Q1 and Q2 2025 derived from the six-month and nine-month figures. Freeport owns 48.76% of PT Freeport Indonesia.
+
+Exhibit B. Where the ore went missing: mine output, January to September 2026 against a year earlier
+
+Country
+
+Change What happened
+
+World
+
+−0.9% concentrate −1.9%, SX-EW +2.7%
+
+Indonesia (concentrate)
+
+−21% Grasberg mud rush, September 2025
+
+D.R. Congo (concentrate)
+
+−23% Kamoa-Kakula after its 2025 seismic event
+
+Chile
+
+−8% El Teniente, Escondida, Spence lower
+
+Australia
+
+−10% Mount Isa closed in July 2025
+
+Peru
+
+≈ 0% Antamina +36%, most other mines lower
+
+Mongolia (concentrate)
+
++20% Oyu Tolgoi underground ramp-up
+
+Source: ICSG press release of 23 November 2026 (preliminary data to September). D.R. Congo mine output overall was unchanged, as
+SX-EW rose about 5%.
+
+4.0 Demand: China, the Grid and Data Centres
+China +2%,
+rest of world
+−0.4%
+
+Growth, but slow
+
+Demand grew, but slowly. The ICSG estimates world refined usage rose 1% in the first nine months:
+China, 59% of the world, used 2% more, and the rest of the world 0.4% less, with the EU, Japan and
+North America subdued. The Chinese grid is the steadiest buyer: grid companies invested more than
+600 billion yuan in the first three quarters, two thirds of the year’s plan, the National Energy
+Administration said on 30 October, and the 15th Five-Year Plan points to more than 5 trillion yuan by
+2030. Data centres are the newest: Morgan Stanley estimated 740,000 tonnes of copper use in 2026
+and Kpler a central 500,000 tonnes of copper built into data centres, about 2-3% of world usage.
+China’s imports picked up late: customs data show 503,000 tonnes of unwrought copper and products
+in November, up 17% on a year, the most since December 2024, as Shanghai premiums rose, though
+January to November imports were still 3.5% lower. November industrial output rose 4.6%, below the
+5% expected, and on 15 December Shanghai’s most-traded contract fell 2.7% to 89,200 yuan.
+Exhibit C. The copper balance: ICSG forecasts and the first nine months of 2026
+
+2025
+
+2026 (f)
+
+2027 (f)
+
+Jan-Sep 2026
+
+World mine production
+
++1.0%
+
++1.3%
+
++3.1%
+
+−0.9%
+
+World refined production
+
++4.3%
+
++0.4%
+
++3.4%
+
++1.4%
+
+World refined usage
+
++2.7%
+
++1.5%
+
++2.5%
+
++1.0%
+
+China apparent usage
+
++2.5%
+
+Refined balance (kt)
+
++419
+
+Mine capacity utilisation
+
+80.5%
+
++104
+
++2.0%
++368
+
++222
+77.0%
+
+Sources: ICSG Copper Market Forecast 2026/2027 (14 October 2026) and ICSG press release of 23 November 2026 (preliminary data to
+September). A plus sign on the balance is a surplus. The 2026 forecast was made before the third-quarter data.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COPPER IN 2026
+
+3 OF 6
+
+grid capex
+> ¥600bn
+Jan-Sep
+
+5.0 Inventories and Positioning
+exchange stocks
+1,068,086 t
+(end Oct)
+
+A million tonnes on exchange, few buyers
+
+The surplus is visible in the warehouses. Copper held at the LME, COMEX and Shanghai totalled
+1,068,086 tonnes at the end of October, the ICSG reports, the highest since May 2003, up 43% in ten
+months: COMEX gained 276,251 tonnes and the LME 148,450, while Shanghai lost 100,730. LME
+stocks alone were 338,250 tonnes on 15 December, against 147,425 at the end of 2025, with deliveries
+into US locations. The United States imported a record 1.7 million tonnes of refined copper in 2025,
+the USGS estimates, and its net import reliance rose to 57%; October 2026 imports of 271,786 tonnes
+were another record (Andra Markets 2026-174). Speculators have left. In the CFTC’s weekly report,
+non-commercial traders held a net long of 92,476 COMEX contracts on 8 September; by 1 December
+it was 8,199, the smallest of the year, and 11,751 on 8 December. With the dollar index at 105.92 on 14
+December and two Fed hikes since September, the investors who bought copper as an AI theme have
+sold it the same way.
+
+net long
+92.5k → 11.8k
+contracts
+
+Exhibit 4. LME copper stocks since January 2025 (thousand tonnes)
+LME COPPER STOCKS, KT (R1) 338
+
+402.6kt, 15 Apr
+
+x2.3 in
+2026
+
+400
+350
+
+338
+
+147.4kt at the end of 2025
+
+300
+250
+200
+150
+100
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+LME VIA WESTMETALL, DAILY, 02JAN2025-15DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: LME daily warehouse stocks as published by Westmetall, 2 January 2025 to 15 December 2026.
+
+Exhibit 5. Non-commercial net position in COMEX copper futures, weekly, 2026 (thousand contracts)
+NET LONG, NON-COMMERCIAL ('000) (R1) 12
+
+92.5k, 8 Sep
+
+−87% since
+8 Sep
+
+80
+
+60
+
+40
+
+20
+
+8.2k, 1 Dec
+Jan 2026
+
+Apr 2026
+
+CFTC COT, WEEKLY, 30DEC2025-08DEC2026
+
+Jul 2026
+
+12
+
+Oct 2026
+
+Andra Markets
+
+Source: CFTC Commitments of Traders, legacy futures-only report, Copper #1 (COMEX), 30 December 2025 to 8 December 2026
+(Tuesday positions). Andra Markets arithmetic: non-commercial longs minus shorts. Each contract is 25,000 pounds.
+
+6.0 The Miners
+FCX realised
+$5.33 → $6.54
+
+Record profits, falling shares
+
+The producers have had their best year in the accounts and a poor one in the market. Freeport’s realised
+copper price rose every quarter, from $5.33 a pound in the fourth quarter of 2025 to
+$6.54 in the third quarter, and third-quarter net income was $1.2 billion against $674 million a year
+earlier, although its sales volumes fell 23% because of Grasberg. On 4 November it approved a $4.5
+billion expansion of Bagdad in Arizona to more than 400 million pounds a year. Southern Copper
+reported record third-quarter net income of $1.80 billion, up 62.7%, and a cash cost net of by-products
+of nine cents a pound, though its output fell 2.9% in nine months. The shares have followed the price,
+not the profits: Freeport is down 5.9% in 2026 and 40.2% from its 25 August high, Southern Copper
+3.5% and 38.9%, and the copper miners ETF 18.5%. The diversified groups did best, BHP up 17.3%
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COPPER IN 2026
+
+4 OF 6
+
+SCCO cash cost
+$0.09/lb
+
+and Glencore 11.7%, and the producers with disrupted mines worst: Ivanhoe is down 60.7% and
+Jiangxi Copper 54.8%.
+Exhibit 6. Price return of copper and copper miners in 2026, to 15 December (%)
+BHP (US ADR)
+Glencore (London)
+Teck (US)
+Southern Copper
+Freeport-McMoRan
+Rio Tinto (US ADR)
+COMEX copper
+LME copper, cash
+Hudbay
+Antofagasta (London)
+Lundin Mining (Toronto)
+Copper miners ETF (COPX)
+KGHM (Warsaw)
+First Quantum (Toronto)
+Zijin Mining (Hong Kong)
+Jiangxi Copper (Hong Kong)
+Ivanhoe Mines (Toronto)
+
++17.3%
++11.7%
++5.8%
+−3.5%
+−5.9%
+−6.3%
+−6.9%
+−7.9%
+−11.7%
+−14.6%
+−15.7%
+−18.5%
+−19.6%
+−29.0%
+−31.0%
+
+disrupted
+mines worst
+
+−54.8%
+−60.7%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Sources: Yahoo Finance daily closes in local currency, 31 December 2025 to 15 December 2026 (Warsaw from 30 December 2025); LME
+cash from Westmetall. Price returns, dividends excluded.
+
+Exhibit D. Freeport-McMoRan and Southern Copper: third quarter 2026
+
+Freeport-McMoRan
+
+Southern Copper
+
+832m lb (−8.8%)
+
+232,396 t (−1.1% q/q)
+
+$6.54/lb (Q3 2025: $4.68)
+
+n.a.
+
+$2.07/lb
+
+$0.09/lb
+
+Net income, Q3
+
+$1,174m (+74%)
+
+$1,801.8m (+62.7%)
+
+Growth project
+
+Bagdad, $4.5bn
+
+Tía María, half complete
+
+$47.79 (−5.9% in 2026)
+
+$133.00 (−3.5% in 2026)
+
+−40.2%
+
+−38.9%
+
+Copper production, Q3
+Realised copper price, Q3
+Unit net cash cost, Q3
+
+Share price, 15 Dec
+From 2026 high (25 Aug)
+
+Sources: Freeport-McMoRan Q3 2026 release (27 October) and Bagdad release (4 November), Form 8-K; Southern Copper Q3 2026
+release (20 October), Form 8-K; Yahoo Finance closes.
+
+7.0 Our Reading
+2027 surplus
+368kt (ICSG)
+
+A stock overhang now, a shortage later
+
+Copper’s problem in December is not the mines; it is the metal already mined. More than a million
+tonnes sit on exchange, COMEX alone has gained some 276,000 tonnes this year waiting for a tariff
+that is unlikely to come, and the ICSG expects a larger surplus of 368,000 tonnes in 2027 as Grasberg,
+Kamoa-Kakula and new smelters return. Against that, a strong dollar and a hiking Fed leave investors
+no reason to hold metal. We expect copper to trade between $10,800 and $12,500 into the first quarter,
+lower than our range of a week ago, with downside if US stocks start to flow out. The ore shortage is
+real and returns in 2028, when mine growth meets data-centre and grid demand. We prefer the low-cost
+producers, Southern Copper and Freeport, to the developers: at $5.24 a pound copper still pays
+Freeport about two and a half times its unit cash cost and Southern Copper almost its whole price,
+while projects that need $6 copper will struggle for capital in 2027. What would change our view is
+LME and COMEX stocks falling for several weeks and the CFTC net long rebuilding from its low.
+The risks are a surprise duty on 1 January and a Chinese stimulus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COPPER IN 2026
+
+5 OF 6
+
+risk: a
+surprise duty
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+By 1 Jan 2027
+
+US decision on a 15% duty on refined copper
+
+the COMEX premium, US stocks
+
+Weekly, Fridays
+
+CFTC positioning; LME and COMEX stocks
+
+whether investors return
+
+Late Jan 2027
+
+Freeport Q4 results and 2027 guidance
+
+Grasberg ramp-up
+
+27 Jan 2027
+
+FOMC decision
+
+a third hike; the dollar
+
+Mid-2027
+
+Grasberg Production Block 1S restart
+
+concentrate supply
+
+Sources: Commerce Department recommendation as reported by CNBC; CFTC; Freeport (Q4 2025 results were released on 22 January
+2026; the 2027 date is not announced); Federal Reserve calendar.
+
+reading: short of ore, long of metal. the tariff bet is unwound and a
+million tonnes overhang the price; buy the low-cost miners on weakness,
+not the metal, until stocks fall
+Methodology and Source Notes
+Method. LME prices are official cash settlement and three-month prices as republished by Westmetall; we could not access the LME’s
+own data, but Westmetall’s October average matches the ICSG’s to the cent. COMEX prices are Yahoo Finance front-month closes
+(HG=F); Yahoo stamps futures bars a day early in US summer time, which we corrected. The COMEX premium compares prices
+struck at different times and is approximate. Balances, mine output and exchange stocks are from the ICSG; US trade data from the
+USGS; positioning from the CFTC; company figures from Freeport and Southern Copper filings on SEC EDGAR. The refined-copper
+duty is a recommendation, not an enacted measure; its status, SocGen’s probability, Chinese imports, industrial output and Shanghai
+prices, NEA grid investment, data-centre estimates (Morgan Stanley, Kpler), Ivanhoe’s guidance and the 15 December intraday low
+are from press and trade reports and are secondary. Share returns are price returns in local currency from Yahoo Finance. Data as of 16
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. London Metal Exchange via Westmetall; CME Group via Yahoo Finance; International Copper Study Group;
+USGS Mineral Commodity Summaries 2026; CFTC; Freeport-McMoRan and Southern Copper (SEC EDGAR); National Energy
+Administration and China customs as reported by Reuters, Bloomberg and SMM; CNBC; The National; Spreadex; Morgan Stanley
+via SMM; Kpler; Mining Weekly; Andra Markets 2026-154, 2026-174 and 2026-215.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COPPER IN 2026
+
+6 OF 6

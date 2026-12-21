@@ -1,0 +1,852 @@
+Andra Markets · Global Markets Research
+Credit · US Consumer
+
+Thematic Research
+
+Report No. 2026-272 · Wednesday, 16 December 2026
+
+Analysis · Household Debt, Card Lenders and the Rate Cap
+
+Paying on Time, Priced for a
+Cap: US Consumer Credit in
+2026
+Americans owe $19.1 trillion, and the share of it that is late is the highest since 2016. Yet
+the card lenders’ own books have improved this year, and their shares have still lost
+between a fifth and a third of their value. This report separates the two stories: the stress in
+car loans and student debt, the steady cards, the instalment lenders, the price of credit after
+two Fed hikes, and the 10% cap that a new Congress may take up in January.
+Global Markets Research · Credit Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Household debt reached $19.1 trillion in the third quarter, the New York Fed
+autos 5.66%:
+a series high
+
+reported on 10 November, and 4.96% of it was in some stage of delinquency, the highest share since
+the first quarter of 2016. The stress sits in two places. A record 5.66% of car-loan balances is 90 days
+or more past due, and 10.9% of student debt, after collections restarted in 2025 and stalled again in
+January. Credit cards, the largest unsecured market, are steadier: card balances rose $52 billion in a
+year to $1.285 trillion, but the flow of card debt into serious delinquency fell, and Capital One’s
+domestic card charge-off rate was 4.64% in November against 5.02% a year earlier. The card lenders’
+shares have gone the other way. Capital One is down 32.4% this year, Synchrony 28.9% and American
+Express 21.7%, against 0.7% for the S&P 500, because the President has twice backed a 10% cap on
+card interest and Democrats take Congress in January. Our reading: the consumer is stretched at the
+bottom, not breaking; the card lenders are priced for a cap that is possible but not likely to pass as
+proposed.
+Household debt, Q3 2026
+
+Car loans 90+ days late
+
+Capital One card charge-
+
+Capital One shares, 2026
+
+$19.1tn
+
+5.66%
+
+offs
+
+−32.4%
+
+4.96% delinquent; highest
+share since Q1 2016
+
+of balances; highest since
+the series began in 2003
+
+4.64%
+domestic card, November;
+5.02% a year earlier
+
+highest since
+Q1 2016
+
+credit better,
+shares worse
+
+$163.96 on 15 Dec;
+Synchrony −28.9%, AmEx
+−21.7%
+
+Exhibit 1. The average of Capital One, Synchrony and American Express against the S&P 500 in 2026 (31 December
+2025 = 100), with the gap in points
+
+12 Jan: COF
+−6.4%,
+SYF −8.4% after
+the cap post
+
+COF, SYF, AXP AVERAGE (R1) 72.4
+
+S&P 500 (R1) 100.7
+
+100.7
+100.0
+
+80.0
+
+9 Jan: Trump backs a 10% cap
+
+72.4
+
+21 Nov: ‘I would do it’
+
+Average of the three lenders minus S&P 500 (pts)
+
+0
+−20
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-15DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, COF, SYF, AXP and the S&P 500, 31 December 2025 to 15 December 2026. Upper line: simple
+average of the three lenders’ rebased prices; lower panel: that average minus the index, points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US CONSUMER CREDIT IN 2026
+
+1 OF 6
+
+gap −28 pts,
+near its widest
+
+1.0 The Balance Sheet
++$334bn in
+the quarter
+
+$19.1 trillion, 5% of it late
+
+Household debt grew by $334 billion, or 1.8%, in the third quarter to $19.1 trillion, according to the
+New York Fed’s Household Debt and Credit report, and by $520 billion over the year. Most of it is
+housing: mortgages rose $257 billion, about half of it a re-reporting of balances missed in the second
+quarter, and home-equity lines rose $23 billion, the largest increase since 2005, as owners with cheap
+first mortgages borrowed against them rather than refinance. Non-housing debt grew $55 billion: car
+loans by $21 billion to $1.73 trillion, cards by $22 billion to $1.285 trillion and student loans by $5
+billion to $1.66 trillion. The headline that matters is the share that is late: 4.96% of all household debt
+was delinquent at the end of September, up from 4.48% a year earlier and the most since early 2016.
+The Fed’s own G.19 count of revolving credit, published on 7 December, shows the borrowing
+slowing: it fell at a 2.6% annual rate in October to $1.361 trillion, still 3.4% above a year earlier.
+
+HELOC +$23bn:
+most since 2005
+
+Exhibit 2. Non-housing household debt by type, third quarter of 2025 and 2026 ($ billion)
+Q3 2025
+2,000
+1,655
+
+Q3 2026
+1,734
+
+1,653
+
+1,500
+
+1,233
+
+1,656
+
+cars +$79bn,
+cards +$52bn
+
+1,285
+
+1,000
+422
+
+500
+0
+
+Car loans
+
+Credit cards
+
+Student loans
+
+550
+
+481
+
+Home equity lines
+
+575
+
+Other
+
+Source: Federal Reserve Bank of New York, Quarterly Report on Household Debt and Credit, 2026 Q3 (Consumer Credit Panel/Equifax),
+data for page 3. ‘Other’ includes retail cards and consumer finance loans.
+
+1.5 Where It Hurts
+autos: flow
+3.02%, most
+since 2010
+
+Cars and student loans, not cards
+
+The delinquency is concentrated. In car loans, 5.66% of balances were 90 days or more past due in
+September, the highest since the New York Fed’s series began in 2003, and 3.02% of balances moved
+into serious delinquency over the past year, the fastest flow since early 2010. The cars were bought at
+high prices with high rates: the Fed’s average rate on a 60-month new-car loan from a bank was 7.54%
+in August, against 4.82% in 2021. Cards tell a different story. The share of card balances moving into
+serious delinquency fell to 6.87% from 7.05% a year earlier, and at commercial banks the card chargeoff rate was 3.64% in the third quarter, down from 4.17%. Mortgages are the slow riser: their flow into
+serious delinquency, at 1.60%, is the highest since 2015, but from a low base. The pressure falls by
+income: the New York Fed’s researchers put the gap in card delinquency between the poorest and
+richest zip codes near its 2024 peak (Andra Markets 2026-192).
+
+cards: 6.87%
+from 7.05%
+
+Exhibit 3. Share of balances moving into serious delinquency (90+ days) over four quarters, by type of loan, 2019 to
+Q3 2026 (%)
+Credit cards
+
+Car loans
+
+cars climb,
+cards ease
+
+Mortgages
+
+pandemic aid pushed every line down
+
+8.0%
+
+6.9%
+
+6.0%
+4.0%
+3.0%
+
+2.0%
+0.0%
+
+1.6%
+
+Q1 2019
+
+Q1 2020
+
+Q1 2021
+
+Q1 2022
+
+Q1 2023
+
+Q1 2024
+
+Q1 2025
+
+Q1 2026
+
+Source: Federal Reserve Bank of New York, Quarterly Report on Household Debt and Credit, 2026 Q3, data for page 14 (four-quarter
+moving sums as published). Student loans are left out: their reported flow swung from under 1% to 16.2% as defaulted loans returned to
+credit reports in 2025.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US CONSUMER CREDIT IN 2026
+
+2 OF 6
+
+Exhibit A. Household debt by type, third quarter of 2026, against a year earlier
+
+Type
+
+Balance
+
+Change y/y
+
+90+ days late, % of balance
+
+Flow into 90+, %
+
+Mortgages
+
+$13.37tn
+
++$302bn
+
+0.83 → 1.13
+
+1.28 → 1.60
+
+Home equity lines
+
+$0.48tn
+
++$59bn
+
+0.75 → 0.85
+
+1.27 → 1.17
+
+Car loans
+
+$1.73tn
+
++$79bn
+
+5.02 → 5.66
+
+2.99 → 3.02
+
+Credit cards
+
+$1.29tn
+
++$52bn
+
+12.41 → 12.90
+
+7.05 → 6.87
+
+Student loans
+
+$1.66tn
+
++$3bn
+
+9.36 → 10.92
+
+14.26 → 7.72
+
+Other
+
+$0.58tn
+
++$25bn
+
+9.55 → 9.63
+
+5.35 → 5.13
+
+All household debt
+
+$19.10tn
+
++$520bn
+
+2.98 → 3.26
+
+3.03 → 2.64
+
+Source: Federal Reserve Bank of New York, Household Debt and Credit, 2026 Q3 (pages 3, 12 and 14). Arrows run from Q3 2025 to Q3
+2026. Flows are the share of current balances that became 90+ days late in the year (four-quarter sums). Changes are Andra Markets
+arithmetic.
+
+2.0 Student Loans
+10.9% late,
+most since
+end-2019
+
+Student debt is the most visible casualty of the end of the pandemic pause. When defaulted loans
+returned to credit reports in 2025, the share of balances flowing into serious delinquency jumped from
+under 1% to a peak of 16.2% at the end of the year; it has since fallen to 7.7%, but the stock of
+seriously late debt rose to 10.9% in the third quarter from 10.6%. Collections have been stop-start. The
+Education Department resumed them in May 2025, taking tax refunds through the Treasury Offset
+Program, and was due to start garnishing wages in January; on 16 January it delayed all involuntary
+collections to put its repayment reforms in place, and the new Repayment Assistance Plan opened in
+July (CNBC; press reports). About 5 million borrowers were in default in April 2025 on the
+department’s own count, and advocates put the figure near 9 million now. Student loans are 8.7% of
+household debt and most are owed to the government, so the losses fall on the Treasury rather than the
+banks; for card lenders the damage is indirect, through lower credit scores that push borrowers toward
+costlier credit.
+
+2.5 The Price of Credit
+prime 6.75%
+→ 7.25%
+
+margin 18.6
+points: widest
+since 2008
+
+Better books, worse shares
+
+The lenders’ own numbers show cards getting better, not worse. Capital One earned $3.5 billion, or
+$5.61 a share, in the third quarter, on revenue up 6% to $16.3 billion, and released $225 million of
+reserves; its domestic card charge-off rate fell to 3.98% from 4.63% a year earlier. In November, the
+latest month it reports, the rate was 4.64% against 5.02% a year before, with 3.94% of card loans 30
+days late against 4.01%, although the bank warns that the conversion of Discover’s card platform is
+adding charge-offs. Synchrony’s third-quarter charge-off rate fell to 4.79% from 5.16% and its
+earnings to $892 million; its November rate of 5.7%, against 5.6%, came in a month with two more
+charge-off cycle dates than a year earlier. American Express, which lends to the most affluent, reported
+revenue up 9% to a record $20.1 billion, raised its guidance and wrote off 1.7% of US consumer card
+loans in November. None of this explains a fall of 22% to 32% in the shares.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+16 Jan:
+garnishment
+delayed
+
+Two hikes, passed straight through
+
+Card rates are tied to the prime rate, which follows the Fed. The Federal Reserve raised its target range
+on 16 September and again on 9 December, to 4.00-4.25% (Andra Markets 2026-154), and the banks’
+prime rate went from 6.75% to 7.25% the next day each time, so most variable card rates will be half a
+point higher in January than in the summer. They were already high. The Fed’s G.19 put the average
+rate on card accounts that pay interest at 22.36% in August, and 21.19% across all accounts. The gap
+between that rate and the Fed’s upper bound was 18.6 points, the widest since the Fed began to set a
+target range in December 2008: lenders have raised their margins as well as passing on the Fed. On
+G.19 revolving balances of $1.36 trillion the two hikes add at most about $6.8 billion a year in interest,
+an upper bound since many cardholders pay in full.
+
+3.0 The Card Lenders
+COF: 4.64%
+vs 5.02%
+
+Collections that came and went
+
+US CONSUMER CREDIT IN 2026
+
+3 OF 6
+
+SYF Nov: 30
+cycle dates
+vs 28
+
+Exhibit 4. Average interest rate on credit card accounts assessed interest and the Fed funds upper bound since 2019
+(%; the gap below, points)
+CARD APR, ASSESSED INTEREST (R1) 22.36%
+
+FED UPPER BOUND (R1) 4.25%
+22.36%
+
+20.00%
+
+the Fed at zero, cards near 16%
+
+10.00%
+4.25%
+
+0.00%
+
+Card rate minus Fed upper bound (pts)
+
+the gap only
+widens
+
+10
+0
+2020
+
+2021
+
+2022
+
+FEDERAL RESERVE G.19 AND FRED, QUARTERLY, FEB2019-DEC2026
+
+2023
+
+2024
+
+2025
+
+2026
+
+Andra Markets
+
+Sources: Federal Reserve G.19, commercial bank interest rate on credit card plans, accounts assessed interest (TERMCBCCINTNS),
+quarterly to August 2026, via FRED; Fed funds target upper bound (DFEDTARU) in the same month, and 15 December 2026. Lower
+panel: Andra Markets arithmetic.
+
+Exhibit 5. Card lenders’ credit in November 2025 and November 2026: net charge-off rate and loans 30+ days past
+due (%)
+November 2025
+6.00
+
+5.60
+5.02
+
+three lower,
+one flat
+
+November 2026
+5.02
+
+4.64
+4.01
+
+4.00
+
+5.70
+
+4.88
+
+4.50
+
+4.50
+
+3.94
+
+2.00
+
+0.00
+
+COF card,
+charge-offs
+
+COF auto,
+30+ days
+
+COF card,
+30+ days
+
+SYF,
+charge-offs
+
+SYF,
+30+ days
+
+Sources: Capital One monthly charge-off and delinquency metrics (8-K exhibit 99.1 of 15 December 2025 and 15 December 2026);
+Synchrony monthly charge-off and delinquency statistics (8-K exhibit 99.1 of 8 December 2026), via SEC EDGAR. Capital One: domestic
+card and auto loans; Synchrony: all loan receivables, reported net charge-off rate.
+
+Exhibit B. What borrowers pay: benchmark and consumer rates, end-2025 and latest (%)
+
+Rate
+
+End-2025
+
+Latest Date of latest
+
+Moves with
+
+Fed funds, upper bound
+
+3.75
+
+4.25 15 Dec 2026
+
+FOMC: hikes on 16 Sep and 9 Dec
+
+Prime rate
+
+6.75
+
+7.25 15 Dec 2026
+
+Fed, the next day
+
+Card APR, accounts assessed interest
+
+22.30*
+
+22.36 Aug 2026
+
+prime plus a margin
+
+New-car loan, 60 months, banks
+
+7.24*
+
+7.54 Aug 2026
+
+term rates, credit
+
+Sources: FRED (DFEDTARU, PRIME, TERMCBCCINTNS, RIFLPBCIANM60NM) and Federal Reserve G.19 of 7 December 2026.
+*November 2025, the G.19 quarterly reading nearest the year-end.
+
+Exhibit C. The card and instalment lenders: latest quarter, latest month and shares
+
+Company
+
+Latest quarter
+
+Earnings
+
+ChargeLatest month
+offs
+
+Shares,
+2026
+
+Capital One (COF)
+
+Q3: revenue
+$16.3bn, +6%
+
+$5.61 a share (adj.
+$6.69)
+
+3.98%* Nov: 4.64%*, 30+
+3.94%
+
+−32.4%
+
+Synchrony (SYF)
+
+Q3: purchases
+$49.7bn, +8%
+
+$2.68 a share, $2.86
+in 2025
+
+4.79% Nov: 5.7%, 30+
+4.5%
+
+−28.9%
+
+American Express
+(AXP)
+
+Q3: revenue
+$20.1bn, +9%
+
+$5.42 (adj. $4.68),
++13% adj.
+
+1.8% Nov: 1.7%†, 30+
+1.2%
+
+−21.7%
+
+Affirm (AFRM)
+
+FQ1: GMV $14.4bn,
++34%
+
+net income $164m
+
+n/a 30+ 2.9% (Sep
+qtr)‡
+
+−13.6%
+
+Sources: Capital One, Synchrony, American Express and Affirm results releases and monthly credit 8-Ks (October to December 2026) via
+SEC EDGAR; Yahoo Finance closes of 31 December 2025 and 15 December 2026. *Domestic card. †US consumer card, principal only.
+‡Monthly instalment loans excluding Peloton. Affirm’s fiscal first quarter ended 30 September.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US CONSUMER CREDIT IN 2026
+
+4 OF 6
+
+3.5 Buy Now, Pay Later
+GMV +34%;
+Card +117%
+
+Growing at a third a year
+
+Instalment lending is the part of consumer credit still growing fast. Affirm’s gross merchandise volume
+rose 34% to $14.4 billion in the quarter to September, its twelfth quarter above 30%, revenue rose 35%
+to $1.26 billion and it earned $164 million. Its Affirm Card grew volume 117% to 23% of the total,
+active consumers rose 19% to 28.7 million, and it guides to $17.9-18.2 billion of volume in the holiday
+quarter. Credit has held: 2.9% of monthly instalment loans were 30 days late, nine basis points more
+than a year earlier. Shoppers used the plans for a record $1.1 billion of Cyber Monday spending
+(Adobe, in Andra Markets 2026-192). The cost is in the funding: Affirm’s funding rate rose 27 basis
+points in the quarter with the Fed’s hike. Its shares are down 13.6% this year, Klarna’s 49.2%. A rate
+cap on cards would likely push more borrowers to these plans, as the critics of a cap argue.
+
+Klarna
+−49.2%
+
+Exhibit 6. Card lenders, instalment lenders and card networks: share price change in 2026 (%, to 15 December)
++18.9%
+
+Visa
++12.1%
+
+Mastercard
++0.7%
+
+S&P 500
+−3.6%
+
+Financials (XLF)
+−13.6%
+
+Affirm
+−21.7%
+
+American Express
+
+−22.8%
+
+Ally Financial
+−28.9%
+
+Synchrony
+
+−32.4%
+
+Capital One
+Klarna
+
+networks up,
+lenders down
+
++8.7%
+
+Bread Financial
+
+−49.2%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Source: Yahoo Finance closes, 31 December 2025 and 15 December 2026; price change excluding dividends. XLF is the financial sector
+fund. Andra Markets arithmetic.
+
+4.0 The Cap
+Warren: Banking
+chair in Jan
+
+A one-year 10% limit, and a new Congress
+
+The shares are pricing politics. On 9 January the President wrote that card companies charging 20% to
+30% were ‘ripping off’ the public and called for a one-year 10% cap; on 12 January Synchrony fell
+8.4%, Capital One 6.4% and American Express 4.3%. On 21 November he told Fox News ‘I would do
+it’ when asked whether he would work with Democrats on such a cap. Senator Elizabeth Warren, who
+becomes chair of the Senate Banking Committee in January, says she has a bill ready; bills from
+Senators Sanders and Hawley and from Representatives Ocasio-Cortez and Luna sit in committee
+(Time; American Bazaar). The arithmetic is large on both sides. A study from Vanderbilt’s Policy
+Accelerator puts the saving to borrowers at about $100 billion a year; the Electronic Payments
+Coalition, an industry group, says 82-88% of accounts could be closed or restricted. A cap needs 60
+votes in the Senate or the end of the filibuster, which is why we think a binding 10% limit is unlikely
+in 2027; disclosure rules or a softer cap are more likely. The shares fell another 2.5-3.6% on Tuesday.
+Exhibit D. The calendar for consumer credit
+
+Date
+
+Event
+
+What to watch
+
+Early Jan 2027
+
+New Congress sworn in
+
+a Warren cap bill; Banking Committee hearings
+
+8 Jan
+
+Fed G.19, November consumer credit
+
+revolving credit after the holidays
+
+Mid-Jan
+
+Card lenders’ monthly credit 8-Ks (December)
+
+seasonal rise in charge-offs
+
+Late Jan
+
+Fourth-quarter results: COF, SYF, AXP
+
+2027 charge-off guidance; reserves
+
+26-27 Jan
+
+FOMC
+
+a third hike would lift prime to 7.50%
+
+Early Feb
+
+New York Fed, Q4 household debt; Affirm FQ2
+
+holiday borrowing; auto delinquency
+
+Sources: Federal Reserve release calendars; company reporting patterns; Andra Markets 2026-154. Dates for company results and the
+G.19 are expected, not announced.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US CONSUMER CREDIT IN 2026
+
+5 OF 6
+
+$100bn a year
+(Vanderbilt)
+
+5.0 Our Reading
+cars and
+students:
+the stress
+
+Stretched at the bottom, priced for the worst
+
+American households are not in a credit crisis. They pay the widest margin over the Fed’s rate since at
+least 2008, the weakest borrowers are falling behind on car loans and student debt, and late payments
+overall are back to their 2016 level. But the card books of the large lenders have improved this year,
+and their reserves are near 10% of loans at Synchrony and about 5% at Capital One. The 2026 sell-off
+in card lenders is a political discount, not a credit call. We expect charge-offs to rise seasonally into the
+first quarter and car-loan delinquency to keep climbing while the Fed hikes. For investors in their
+bonds and asset-backed debt, the credit is sound; for shareholders, January’s Congress decides. A
+binding 10% cap would cut card revenue by about a quarter on the Vanderbilt estimate; anything softer
+would leave the shares cheap.
+
+5.5 What Would Change Our View
+a bill with
+Republican
+votes
+
+Three signals
+
+Three things would worry us more: a cap bill with Republican co-sponsors in the Senate; the card flow
+into serious delinquency turning up in the New York Fed’s February report; and a third Fed hike in
+January, which would lift prime to 7.50%. A Fed pause and a cap that ends as a disclosure rule would
+leave the lenders near their lows with better credit than a year ago.
+
+reading: the borrower is stretched, not broken; cards are fine, cars and
+student loans are not. card lenders are priced for a 10% cap we think
+will not pass as written
+Methodology and Source Notes
+Method. Household debt, delinquency and flow figures are from the New York Fed’s Quarterly Report on Household Debt and Credit
+for 2026 Q3 and its data file; the ‘highest since’ comparisons are Andra Markets checks against that file. Revolving credit and card and
+car-loan rates are the Fed’s G.19 of 7 December via FRED; the bank card charge-off rate is the Fed’s charge-off and delinquency
+series. Company figures are from results releases, supplements and monthly credit 8-Ks on SEC EDGAR; Capital One’s and
+Synchrony’s November rates are their own monthly measures, not quarterly figures. Share prices are Yahoo Finance closes to 15
+December. The $6.8 billion cost of the Fed’s hikes is our arithmetic on G.19 revolving balances. Not verified against a primary source:
+the President’s 9 January post and 21 November interview, Senator Warren’s plans and the bills (Time, American Bazaar); the
+Education Department’s collection delay, default counts and the Repayment Assistance Plan (CNBC and press reports); the Vanderbilt
+and Electronic Payments Coalition estimates; Adobe’s buy-now-pay-later figure (Andra Markets 2026-192). Data as of 16 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Federal Reserve Bank of New York; Federal Reserve Board (G.19, charge-off and delinquency rates) and FRED;
+Capital One, Synchrony, American Express and Affirm filings via SEC EDGAR; Yahoo Finance; Time; American Bazaar; CNBC;
+Andra Markets 2026-154, 2026-192 and 2026-240.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US CONSUMER CREDIT IN 2026
+
+6 OF 6
+
+a cap: the
+risk, not
+the base case

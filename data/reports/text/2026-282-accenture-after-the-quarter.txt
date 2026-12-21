@@ -1,0 +1,898 @@
+Andra Markets · Global Markets Research
+US Equities · IT Services
+
+Thematic Research
+Report No. 2026-282 · Monday, 21 December 2026
+
+Analysis · Q1 FY2027 results of 17 December and the 10-Q
+
+Accenture After the Quarter:
+Growth Held, the AI Number
+Gone
+Accenture grew revenue 5% in local currency in the quarter to November, lifted its margin
+and kept its full-year guide, and its shares fell 3.1% on a day the S&P 500 rose 3.2%. This
+report reads the quarter, the AI figure the company no longer publishes, a workforce that is
+still growing, the guide and the shares against Infosys, TCS, Cognizant, Capgemini and
+EPAM, and asks whether AI is eating the services model.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Accenture reported revenue of $19.44 billion for its fiscal first quarter, to 30
+
+AI bookings:
+not reported
+
+November, up 4% in dollars and 5% in local currency and in the upper half of its $18.95 to $19.60
+billion guide. New bookings rose 4% in local currency to $21.5 billion, but managed services bookings
+fell 4% in dollars. The operating margin rose to 17.2% from an adjusted 17.0%, and earnings per share
+rose 15% to $4.06, or 3% on an adjusted basis. The 3% to 6% full-year guide stands; the EPS range
+fell to $14.11 to $14.53 on currency alone. What is missing is the AI figure: advanced AI bookings,
+$2.2 billion a year ago, have not been reported for four quarters. The workforce grew 4% to 815,000,
+so AI has not yet shrunk the model. The market is pricing a slow-growth business, not a dying one. At
+15.5 times guided earnings, with a 3.1% dividend yield, Accenture is fairly priced.
+Accenture, 2026 to date
+
+Revenue, Q1 FY27, local
+
+Workforce, 30 Nov 2026
+
+Price / FY27 guided EPS
+
+−17.2%
+
+currency
+
+815,000
+
+15.5x
+
++31,000 on a year;
+utilisation 93%
+
+GAAP $14.11-14.53; yield
+3.1%
+
++5%
+
+$222.15 on 18 Dec; S&P
+500 +6.7%
+
+$19.44bn; +4% in US
+dollars
+
+Exhibit 1. Accenture, an equal-weighted IT services basket and the S&P 500 in 2026 (31 December 2025 = 100); gap
+to the S&P 500 in points
+ACCENTURE (R1) 82.8
+
+IT SERVICES PEERS (R1) 76.7
+
+S&P 500 (R1) 106.7
+106.7
+
+100.0
+82.8
+80.0
+76.7
+
+60.0
+
+30 Jun low: $124.44
+
+gap now
+−23.9 pts
+
+Accenture minus S&P 500 (pts)
+
+40.0
+0
+
+−50
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-18DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 18 December 2026. Peer basket: Infosys (ADR), TCS (NSE), Cognizant,
+Capgemini (Paris) and EPAM, equal weights, local currency, last close carried on non-US holidays. Lower panel: Accenture minus the
+S&P 500, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ACCENTURE AFTER THE QUARTER
+
+1 OF 6
+
+ACN −17.2%
+in 2026
+
+815,000
+people, +4%
+
+18 Jun: −18.0%
+on Q3 guide cut
+
+1.0 A Quarter in the Guided Range
+revenue
+$19.44bn, +5%
+LC
+
+Fiscal Q1 2027, to 30 November
+
+The quarter reported before the open on 17 December was a steady one. Revenue rose 5% in local
+currency to $19.44 billion, in the upper half of the $18.95 to $19.60 billion range given on 1 October,
+with currency taking about a point off growth in dollars. Growth was broad but uneven: Health &
+Public Service rose 10% and Communications, Media & Technology 8%, while Financial Services
+grew 2% and Products, the largest group at 30% of revenue, 1%. EMEA grew 6%, the Americas 5%
+and Asia Pacific 2%. Consulting and managed services rose 5% and 4%. The gross margin was flat at
+33.1%, and the operating margin rose to 17.2% from an adjusted 17.0% because sales and marketing
+fell to 9.4% of revenue from 10.0% on lower payroll costs. The quality of the earnings beat was lower
+than the headline: of the 12 cents by which adjusted EPS rose, 16 came from a smaller share count, and
+higher interest expense took 23 cents away.
+
+margin 17.2%
+vs 17.0% adj.
+
+Exhibit 2. Accenture revenue growth by quarter in local currency (%), with the midpoint of the guide for the
+quarter to February 2027
+
+8.0%
+
++8.0%
+
+guide: 2% to 6%
+FX −3%
+
+in dollars the Q2 guide is −1% to +2.5%
+
++8.5%
++7.0%
+
++7.0%
+
+6.0%
++4.5%
+
++5.0%
+
++5.0%
++4.0%
+
+4.0%
+
++4.0%
++3.0%
+
+2.0%
+0.0%
+
+Q1 FY25
+
+Q2 FY25
+
+Q3 FY25
+
+Q4 FY25
+
+Q1 FY26
+
+Q2 FY26
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 guide
+
+Sources: Accenture quarterly results releases (8-K exhibits) via SEC EDGAR, December 2024 to 17 December 2026. Q2 FY27 is the
+midpoint of the 2% to 6% guide. Quarters named by fiscal year, ending August.
+
+Exhibit A. The first quarter against a year earlier ($ million)
+
+Item
+
+Q1 FY27
+
+Q1 FY26
+
+Change
+
+Revenues
+
+19,436
+
+18,742
+
++3.7%
+
+Consulting
+
+9,819
+
+9,415
+
++4.3%
+
+Managed services
+
+9,618
+
+9,328
+
++3.1%
+
+New bookings
+
+21,450
+
+≈ 20,900
+
++2%
+
+Operating income (Q1 FY26 adjusted)
+
+3,338
+
+3,181
+
++4.9%
+
+Interest expense
+
+134
+
+65
+
++105%
+
+Diluted EPS ($; Q1 FY26 adjusted)
+
+4.06
+
+3.94
+
++3.0%
+
+Free cash flow
+
+783
+
+1,508
+
+−48.1%
+
+Source: Accenture Q1 FY27 results release (8-K exhibit, 17 December 2026) and Form 10-Q for the quarter ended 30 November 2026.
+Adjusted Q1 FY26 figures exclude $308 million of business optimisation costs. Andra Markets arithmetic on dollar figures.
+
+2.0 Bookings and the Missing AI Number
+AI bookings
+$1.2bn →
+$2.2bn
+
+Consulting up, managed services down
+
+For five quarters Accenture told investors how much generative AI work it was selling. Bookings of
+what it called generative AI rose from $1.2 billion in the quarter to November 2024 to $1.8 billion in
+the quarter to August 2025, $5.9 billion for that fiscal year, and $2.2 billion of ‘advanced AI’ bookings
+in the quarter to November 2025. Since then the releases have carried no AI figure, and neither the 10K for fiscal 2026 nor the new 10-Q gives one. Salesforce took the same step with Agentforce revenue
+this month (Andra Markets 2026-238). The bookings that are published show the shape of the change.
+Consulting bookings rose 9% in dollars to $10.8 billion; managed services bookings, the multi-year
+outsourcing contracts that AI is most likely to shrink, fell 4% to $10.7 billion. The book-to-bill is still
+1.1, so the pipeline is not emptying, but the long contracts are no longer growing. Remaining
+performance obligations rose to about $38 billion from $37 billion in August.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ACCENTURE AFTER THE QUARTER
+
+2 OF 6
+
+then: no
+figure
+
+Exhibit 3. Accenture generative and advanced AI new bookings as disclosed, by fiscal quarter ($ billion)
+2.5
+
+Q2 FY26 to Q1 FY27: not reported
+
+four quarters
+without a figure
+
+2.2
+
+2.0
+
+1.8
+1.5
+
+1.4
+
+1.5
+1.2
+
+1.0
+
+0.5
+
+0.0
+
+Q1 FY25 (Nov 24)
+
+Q2 FY25 (Feb 25)
+
+Q3 FY25 (May 25)
+
+Q4 FY25 (Aug 25)
+
+Q1 FY26 (Nov 25)
+
+Sources: Accenture quarterly results releases (8-K exhibits) via SEC EDGAR. AI bookings were labelled ‘generative AI’ to Q4 FY25 and
+‘advanced AI’ in Q1 FY26; no figure has been given since. Quarters named by fiscal year, ending August.
+
+Exhibit B. Bookings by type of work, Q1 FY27 against Q1 FY26
+
+Bookings
+
+Q1 FY27
+
+Q1 FY26
+
+Change, US$
+
+Change, local currency
+
+Consulting
+
+$10.8bn
+
+$9.9bn
+
++9%
+
++10%
+
+Managed services
+
+$10.7bn
+
+$11.1bn
+
+−4%
+
+−2%
+
+Total
+
+$21.5bn
+
+$20.9bn
+
++2%
+
++4%
+
+32
+
+33
+
+−1
+
+not reported
+
+$2.2bn
+
+Clients with bookings above $100m
+Advanced AI bookings
+
+Source: Accenture Form 10-Q for the quarter ended 30 November 2026 (MD&A, new bookings) and results releases of 18 December
+2025 and 17 December 2026.
+
+3.0 A Workforce That Is Still Growing
++31,000 people
+in a year
+
+No sign yet of the shrinking firm
+
+If AI were replacing the work Accenture sells, the first place to see it would be the headcount. It is not
+there yet. The workforce was about 815,000 on 30 November, against 814,000 in August and 784,000
+a year earlier, after a six-month business optimisation programme in 2025 that cost $923 million, $628
+million of it severance. Utilisation held at 93% and voluntary attrition fell to 12% from 13%.
+Annualised revenue per person was about $95,400, against $95,600 a year earlier: the firm grew by
+adding people, not by getting more from each one. That runs against the US labour market, where
+information employment fell by 109,000 in the year to November (Andra Markets 2026-218), but the
+majority of Accenture’s people work in India, the Philippines and the US. The productivity that AI
+promises has not reached the income statement, either as fewer people or as more revenue per person.
+
+revenue per
+head flat
+
+Exhibit 4. Accenture workforce at the end of each quarter (thousands)
+840k
+820k
+800k
+
+799k
+
+801k
+
+814k
+
+815k
+
+Q4 FY26
+
+Q1 FY27
+
+trough after
+2025 cuts
+
+799k
+791k
+779k
+
+780k
+
+784k
+
+786k
+
+Q1 FY26
+
+Q2 FY26
+
+760k
+740k
+720k
+700k
+
+Q1 FY25
+
+Q2 FY25
+
+Q3 FY25
+
+Q4 FY25
+
+Q3 FY26
+
+Sources: Accenture results releases and Forms 10-K and 10-Q via SEC EDGAR (approximate figures as published). Quarters named by
+fiscal year, ending August.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ACCENTURE AFTER THE QUARTER
+
+3 OF 6
+
+Exhibit C. People and cash, Q1 FY27 against Q1 FY26
+
+Measure
+
+Q1 FY27
+
+Q1 FY26 Note
+
+Workforce
+
+≈ 815,000
+
+≈ 784,000 +4.0%
+
+Utilisation
+
+93%
+
+93% unchanged
+
+Voluntary attrition, annualised
+
+12%
+
+13%
+
+Annualised revenue per person
+
+≈ $95,400
+
+Share-based compensation
+
+$601m
+
+Days services outstanding
+
+54
+
+Acquisitions, net of cash
+
+$4.54bn
+
+≈ $95,600 flat
+$469m +28%
+51 clients pay slower
+$0.37bn largest in years
+
+Source: Accenture Form 10-Q for the quarter ended 30 November 2026 and results releases of 18 December 2025 and 17 December
+2026. Revenue per person is quarterly revenue times four over period-end workforce (Andra Markets arithmetic).
+
+cash $12.8bn
+→ $7.4bn
+
+The cash flow was the weakest part of the quarter. Operating cash flow fell to $1.02 billion from $1.66
+billion and free cash flow to $0.78 billion, as days services outstanding rose to 54 from 51. Accenture
+spent $4.54 billion on acquisitions, which it calls individually immaterial, adding $3.8 billion of
+goodwill, and cash fell to $7.4 billion from $12.8 billion in August. With $11.0 billion of debt after a
+$5 billion bond in July, the company now has net debt of about $3.6 billion. The full-year free cash
+flow guide of $11.0 to $11.8 billion is unchanged.
+
+4.0 Is AI Eating the Services Model?
+Infosys guide
+1% to 2%
+
+The peers answer differently
+
+Across the industry the answer this year has been ‘slowly’. Infosys grew 1.5% in constant currency in
+its quarter to September and revised its fiscal 2027 guide to 1% to 2%, although AI revenue rose 29%
+on the quarter to 10.5% of the total and large deals reached $5.2 billion. EPAM grew 2.5% organically
+and guides 2.5% to 2.7% for the year; Cognizant grew 4.8%, guides 4.0% to 4.4% and says over half
+of its code is now written with AI help; TCS reported AI revenue above $3 billion and deal wins of
+$9.6 billion (Andra Markets 2026-176). The firms that sell labour by the hour are growing least, and
+the ones selling transformation most. Accenture, with half its revenue in consulting and a 5% growth
+rate, is at the top of that range, and its shares have fallen less than all its peers but Capgemini.
+
+AI: 10.5% of
+Infosys revenue
+
+Exhibit 5. Change in 2026 to 18 December, Accenture, IT services peers and indices (%, local currency)
+Infosys (ADR)
+
+best of the
+US-listed group
+
+−32.6%
+−28.1%
+
+Cognizant
+
+−25.0%
+
+EPAM
+
+−20.8%
+
+TCS
+
+−17.2%
+
+Accenture
+
+−10.1%
+
+Capgemini
+
++6.7%
+
+S&P 500
+
++16.9%
+
+Technology (XLK)
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 18 December 2026. Infosys is the US ADR; TCS in rupees on the NSE;
+Capgemini in euros. Andra Markets arithmetic.
+
+Exhibit D. The latest quarter at Accenture and its peers
+
+Company (quarter)
+
+Revenue
+
+Growth, constant currency Full-year guide
+
+Workforce
+
+Accenture (to Nov 2026)
+
+$19.44bn
+
++5% FY27: +3% to +6%
+
+815,000
+
+Cognizant (to Sep 2026)
+
+$5.66bn
+
++4.8% 2026: +4.0% to +4.4%
+
+359,900
+
+Infosys (to Sep 2026)
+
+$5.15bn
+
++1.5% FY27: +1% to +2%
+
+n/a
+
+EPAM (to Sep 2026)
+
+$1.43bn
+
++2.5% organic 2026: +2.5% to +2.7% organic
+
+n/a
+
+Sources: Accenture 8-K and 10-Q (17 December 2026); Cognizant 8-K exhibit 99.1 (29 October 2026); Infosys Form 6-K exhibit 99.2 (23
+October 2026); EPAM 8-K exhibit 99.1 (5 November 2026), all via SEC EDGAR. TCS and Capgemini do not file with the SEC and are not
+shown.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ACCENTURE AFTER THE QUARTER
+
+4 OF 6
+
+5.0 The Share Price in 2026
+14 Jan high
+$288.54
+
+Down 57%, up 79%
+
+Accenture’s year has been two years. From a high of $288.54 on 14 January the shares fell 56.9% to
+$124.44 on 30 June. The first leg came on 3 February, when they lost 9.6% as the whole sector sold off
+on fears about AI coding tools (Andra Markets 2026-176); the worst day was 18 June, a fall of 18.0%
+after the third-quarter results cut the full-year guide to 3% to 4%. The recovery began with the fourthquarter results on 1 October, which lifted the shares 15.8%, and took them to $260.94 on 2 November.
+Since then they have given back 14.9%. On results day they fell 3.1% while the S&P 500 rose 3.2%
+and the technology ETF 5.7%, then rose 3.8% on 18 December to close at $222.15. Over two years the
+stock is down 36.9%, against a 24.1% rise in the S&P 500.
+
++78.5% from
+June low
+
+Exhibit 6. Accenture share price over two years ($), with the three results days that moved it most
+ACCENTURE, $ (R1) 222
+
+1 Oct: +15.8%
+after Q4
+
+400
+
+17 Dec: −3.1%
+
+350
+300
+
+31 Dec 2025: $268.30
+
+250
+222
+
+200
+150
+
+18 Jun: −18.0%
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2024-18DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2024 to 18 December 2026; results dates from Accenture 8-K filings via SEC EDGAR.
+
+Exhibit E. Accenture valuation at 18 December 2026
+
+Measure
+
+Value
+
+Note
+
+Close, 18 Dec
+
+$222.15
+
+−17.2% in 2026; −36.9% in two years
+
+Market value / enterprise value
+
+$131.1bn / ≈ $134.7bn
+
+590m shares; net debt ≈ $3.6bn
+
+Price / FY27 GAAP EPS guide
+
+15.5x
+
+$14.11-14.53; 15.2x excluding FX
+
+Price / trailing GAAP EPS
+
+15.8x
+
+$14.08, four quarters to Nov 2026
+
+Free cash flow yield, FY27 guide
+
+8.7%
+
+$11.0-11.8bn
+
+Dividend yield
+
+3.1%
+
+$1.71 a quarter, +5%
+
+Peers: Cognizant / EPAM
+
+10.4x / 11.6x
+
+2026 adjusted EPS guides
+
+Sources: Yahoo Finance closes; Accenture 8-K exhibits (1 October and 17 December 2026) and Form 10-Q via SEC EDGAR; Cognizant
+and EPAM 8-K exhibits 99.1. Share count of about 590 million at 30 November. Andra Markets arithmetic.
+
+guide: EPS
+$14.11-14.53
+
+The guide explains the discount to the market and the premium to the peers. Accenture expects 3% to
+6% growth in local currency this year, an operating margin of 15.9% to 16.1% and at least $9.5 billion
+returned to shareholders, about 7% of its market value. Currency now takes about 2% off growth in
+dollars, which is why the EPS range fell by 28 cents. The second-quarter guide of $17.85 to $18.50
+billion is growth of 2% to 6% in local currency but of only −1% to +2.5% in dollars.
+
+5.5 What to Watch
+Q2 guide
++2% to +6% LC
+
+January and March
+
+Three things will settle the argument. The first is the Indian results in mid-January, which will show
+whether Infosys and TCS are still losing work to automation or selling the move to it. The second is
+Accenture’s own second quarter, to February, guided at 2% to 6% growth, and whether managed
+services bookings turn back up. The third is whether the AI figure returns; a company confident that AI
+adds to its revenue has every reason to publish it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ACCENTURE AFTER THE QUARTER
+
+5 OF 6
+
+Exhibit F. The calendar for Accenture shares
+
+Date
+
+Event
+
+Why it matters
+
+Mid-Jan 2027
+
+TCS, Infosys, Wipro results
+
+AI revenue against lost work
+
+27 Jan 2027
+
+Federal Reserve decision
+
+two more hikes pencilled in for 2027
+
+Early Feb 2027
+
+Cognizant Q4 results
+
+2027 guide; code written by AI
+
+12 Feb 2027
+
+Accenture dividend, $1.71
+
+payable to holders of 13 Jan
+
+March 2027
+
+Accenture Q2 FY27 results
+
+managed services bookings; AI figure
+
+Sources: Accenture 8-K exhibit (17 December 2026); Andra Markets 2026-154, 2026-238 and 2026-264. Results dates other than the
+dividend are expected, not announced.
+
+6.0 Our Reading
+hold
+
+≈ $186 at 13x;
+≈ $258 at 18x
+
+what would
+change it
+
+Not eaten, not lifted
+
+Accenture’s first quarter does not show a services model being cannibalised. Revenue grew 5% in local
+currency, the margin rose, pricing was ‘relatively stable’ in the company’s words and the workforce
+grew. Nor does it show a model being lifted: growth is below the 7% Accenture delivered in fiscal
+2025, it is helped by $4.5 billion of acquisitions in a quarter, managed services bookings are falling
+and the AI figure that was meant to prove the opposite has gone. We would hold Accenture, the best
+placed of the large services firms, and add only if managed services bookings grow again and the
+company puts a number on its AI revenue.
+The arithmetic frames the range. At the midpoint of the guide Accenture earns about $14.32 a share. At
+13 times, closer to Cognizant and EPAM, the shares would be worth about $186, 16% below Friday’s
+close; at 18 times, where they traded in November, about $258. The 3.1% dividend and the buyback
+pay investors to wait, and the March results will tell them which multiple the business deserves.
+Two outcomes would change the view. If managed services bookings recover and AI revenue reappears
+in the release with growth, Accenture would be selling the transition rather than losing work to it, and a
+multiple near 18 times would be justified again. If instead the Indian firms keep guiding to 1% or 2%
+and Accenture’s organic growth falls toward theirs once the quarter’s acquisitions are in both years, the
+market will pay for it as an outsourcer, not a consultant, and the 30 June low would stop looking like
+an accident.
+
+reading: growth held, margins up, the ai number gone. hold; the services
+model is not being eaten yet, but it is not being lifted either
+Methodology and Source Notes
+Method. This report is based on Accenture’s first-quarter fiscal 2027 results release (8-K exhibit, 17 December 2026) and Form 10-Q
+for the quarter ended 30 November 2026 (bookings by type of work, workforce, utilisation, attrition, acquisitions, debt), its results
+releases from September 2024 to October 2026 for quarterly growth, bookings, AI bookings and workforce, its Form 10-K for fiscal
+2026, and its 8-K of 7 December 2026. Workforce figures are the approximate numbers the company publishes. Peer figures are from
+the Cognizant, EPAM and Infosys filings on SEC EDGAR; TCS figures are as reported in Andra Markets 2026-176 and were not
+checked against TCS’s own release; Capgemini appears only through its share price. We attribute the 3 February sell-off to AI coding
+tools as Andra Markets 2026-176 did and do not otherwise explain daily moves. Price-to-earnings ratios use company guidance and
+differ in basis: GAAP for Accenture, adjusted for Cognizant and non-GAAP for EPAM. Share returns are Yahoo Finance closes in
+local currency, without dividends. Data as of 21 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. Accenture plc (8-K, 10-Q, 10-K via SEC EDGAR); Cognizant, EPAM and Infosys (8-K and 6-K via SEC
+EDGAR); Yahoo Finance; Andra Markets 2026-154, 2026-176, 2026-218, 2026-238 and 2026-264.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ACCENTURE AFTER THE QUARTER
+
+6 OF 6
+
+risk: managed
+services shrink

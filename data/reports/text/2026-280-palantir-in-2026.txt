@@ -1,0 +1,983 @@
+Andra Markets · Global Markets Research
+US Equities · Software
+
+Thematic Research
+Report No. 2026-280 · Monday, 21 December 2026
+
+Analysis · The year to 18 December, the third-quarter results of 2 November and the 10-Q
+
+Palantir in 2026: Two Bear
+Markets in a Record Year
+Palantir will grow revenue by about 90% this year, more than any large software company,
+and its shares still fell 41% by June and 31% again in the autumn. This report reads the
+price path, the US commercial and government businesses, the Rule of 40, stock pay, the
+contracts, the valuation against software peers and the weight Palantir now carries in the
+indices.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Palantir closed on Friday at $204.26, up 14.9% this year against 6.7% for the
+
+low 25 Jun
+$107.27
+
+S&P 500 and a 1.2% fall for the IGV software fund, and 2.3% below its October record. The path was
+violent: down 41.0% from the January high to $107.27 on 25 June, as AI models were read as a threat
+to software, then up 94.9% to $209.05 on 9 October, down 31.4% to 20 November and up 42.3% since.
+The business did not wobble. Revenue rose 96% in the third quarter to $2.31 billion, US commercial
+revenue overtook US government revenue, the Rule of 40 score reached 158% and the full-year guide
+rose at every report, from 61% growth in February to 91%. Stock pay is falling as a share of revenue
+and the share count is almost flat. At about $492 billion the company is worth 58 times this year’s
+guided revenue, roughly where it started the year: the shares have followed the guide, not run ahead of
+it.
+PLTR, 2026 to 18 Dec
+
+Revenue, Q3 2026
+
+Rule of 40, Q3
+
+Value / 2026 revenue
+
++14.9%
+
++96%
+
+158%
+
+guide
+
+$204.26; −41.0% at the 25
+Jun low, record $209.05 on
+9 Oct
+
+$2.313bn; US commercial
++148% to $984m
+
+96% growth + 62%
+adjusted operating margin
+
+PLTR +14.9%
+IGV −1.2%
+
+FY guide
+61% → 91%
+
+57.7x
+≈$492bn; 59.1x on the
+February guide at end2025
+
+Exhibit 1. Palantir, the IGV software fund and the S&P 500 in 2026 (31 December 2025 = 100), with Palantir’s
+distance from its running high
+
+PALANTIR (R1) 114.9
+
+SOFTWARE ETF IGV (R1) 98.8
+
+record 9 Oct, $209.05
+
+7 Jan-25 Jun
+−41.0%
+
+S&P 500 (R1) 106.7
+120.0
+
+114.9
+106.7
+
+100.0
+98.8
+
+9 Oct-20 Nov
+−31.4%
+
+80.0
+
+low 25 Jun, $107.27
+
+60.0
+0
+
+Palantir below its 2026 high (%)
+
+−20
+
+−40
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-18DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, PLTR, IGV and the S&P 500, 31 December 2025 to 18 December 2026. Lower panel: Palantir’s
+close against its highest close of 2026 to that date, %. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR IN 2026
+
+1 OF 6
+
+1.0 The Share Price: Down 41%, Up 95%, Down 31%
+
+Software’s fear,
+Palantir’s numbers
+
+4 Feb
+−11.6%
+
+Palantir’s year had four legs, and only one was set by its own results. From a high of $181.68 on 7
+January the shares fell 41.0% to $107.27 on 25 June. The first blow came on 4 February, the day after a
+strong fourth quarter, when Anthropic’s tools for legal and office work set off a sale of software and
+Palantir lost 11.6%; the second on 9 April, when Anthropic’s Mythos model revived the fear (Andra
+Markets 2026-261); the third in June, when France said its domestic intelligence agency would replace
+Palantir’s software and a UK committee urged ministers to leave the NHS contract. June was the
+stock’s worst month in five years, according to press counts. The second-quarter report turned it: on 4
+August the shares rose 29.5%, their best day of the year, and reached a record $209.05 on 9 October.
+The third leg was the market’s, not Palantir’s: the shares fell 9.7% on 5 November as AI stocks were
+sold after the midterms, and touched $143.49 on 20 November. The fourth is the rally of the past four
+weeks, 16.1% in the last four sessions as chip and AI stocks rebounded with the market.
+
+4 Aug
++29.5%
+
+Exhibit 2. Palantir’s biggest daily moves of 2026 and what drove them (%)
++29.4%
+
+4 Aug: Q2 results, guide to 82%
++11.1%
+
+23 Nov: market rebound
++6.8%
+
+3 Feb: Q4 2025 results
+
++6.5%
+
+17 Dec: AI and chip rally
+5 May: Q1 results
+
+−6.9%
+
+22 Jun: France, NHS, valuation
+
+−7.0%
+−7.3%
+
+9 Apr: Anthropic Mythos fears
+
+−9.7%
+
+5 Nov: post-midterm AI sale
+4 Feb: AI tools hit software
+
+results days:
+three up,
+one down
+
+−11.6%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Source: Yahoo Finance daily closes, change on the previous close. Causes as reported at the time (company releases, Reuters, Fortune,
+24/7 Wall St., TIKR and other press coverage); the S&P 500 moved −4.4% on 5 November and +4.7% on 23 November. Andra Markets
+arithmetic.
+
+Exhibit A. The four legs of Palantir’s year
+
+Leg
+
+From
+
+To
+
+Change What moved it
+
+First fall
+
+$181.68, 7 Jan
+
+$107.27, 25 Jun
+
+−41.0% AI models read as a threat to software
+
+Recovery
+
+$107.27, 25 Jun
+
+$209.05, 9 Oct
+
++94.9% Q2 beat; guide to 82% growth
+
+Second fall
+
+$209.05, 9 Oct
+
+$143.49, 20 Nov
+
+−31.4% AI sell-off; Q3 met a full price
+
+Rebound
+
+$143.49, 20 Nov
+
+$204.26, 18 Dec
+
++42.3% market and chip rally
+
+2026 to date
+
+$177.75, 31 Dec 2025
+
+$204.26, 18 Dec
+
++14.9% S&P 500 +6.7%; IGV −1.2%
+
+Source: Yahoo Finance daily closes. Causes as reported at the time; Andra Markets arithmetic.
+
+2.0 US Commercial Overtakes US Government
+
+Both accelerated
+
+The business story of the year is that both of Palantir’s American engines sped up at once. US
+US comm.
+$397m → $984m commercial revenue, the measure of how many companies put its AIP software to work, grew 148% in
+the third quarter to $984 million and passed US government revenue for the first time; a year earlier it
+was $397 million. US government revenue grew 96% to $953 million, its fastest growth in the period
+we track, from 52% a year earlier. Together the United States was 84% of revenue. International
+commercial revenue grew only 21%, to $184 million, and Europe remains the weak flank. The Form
+10-Q adds the margins: the government segment contributed 70% of its revenue after direct costs and
+the commercial segment 77%, against 66% for both a year earlier. Existing customers did most of the
+work: of the $513 million rise in government revenue, $484 million came from customers Palantir
+already had at the end of 2025. Revenue per customer tells the same story: the top twenty customers
+paid an average of $146 million over the past twelve months, 76% more than a year earlier.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR IN 2026
+
+2 OF 6
+
+US gov.
+$486m → $953m
+
+Exhibit 3. US commercial and US government revenue by quarter ($ million), with year-on-year growth
+US commercial (+121%, +137%, +133%, +149%, +148%)
+
+US government (+52%, +66%, +84%, +90%, +96%)
+984
+
+1,000
+800
+600
+400
+
+764
+
+687
+486
+
+507
+
+570
+
+953
+
+809
+
+the crossover:
+Q3 2026
+
+595
+
+397
+
+200
+0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: Palantir quarterly results releases (8-K exhibit 99.1) and Form 10-Q for the quarter to 30 September 2026, via SEC EDGAR.
+Growth rates as reported.
+
+Army EA
+$10bn ceiling
+
+Government work is concentrated in Washington and is increasingly bought in bulk. The Army’s
+enterprise agreement of 2025, with a ceiling of $10 billion over up to ten years, folded 75 contract
+vehicles into one; analysis of federal spending records puts the Army’s fiscal 2026 obligations to
+Palantir at $1.64 billion of $2.63 billion in all. In August the Pentagon pledged up to $243.9 million for
+Palantir software through March 2027 and asked its departments for options to spend more to the end
+of 2028, much of it without competition, Defense One reported; this month the FAA said it would buy
+Foundry licences directly. Abroad the year went the other way. Sovereignty, the word Palantir sells on,
+has become an argument against it in Europe: France’s prime minister said on 16 June that the DGSI
+would move to a French supplier, and a UK parliamentary committee urged ministers to use a February
+2027 break clause in the £330 million NHS data contract. Ceilings are not revenue; they show where
+the budget sits.
+
+France: DGSI
+to replace it
+
+Exhibit B. The government contracts and disputes that shaped 2026
+
+Customer
+
+What
+
+Size
+
+Status
+
+US Army
+
+enterprise agreement, 75 vehicles
+in one
+
+ceiling $10bn, 10
+years
+
+awarded 2025; FY26 obligations
+$1.64bn
+
+US Navy
+
+ShipOS, shipbuilding software
+
+up to $448m
+
+authorised December 2025
+
+Department of
+Defense
+
+software use to 31 Mar 2027
+
+up to $243.9m
+
+memo of August 2026
+
+FAA
+
+Foundry licences, direct purchase
+
+not disclosed
+
+notice of December 2026
+
+France, DGSI
+
+domestic intelligence data tools
+
+renewed Dec 2025
+
+to be replaced; 16 Jun 2026
+
+UK, NHS England
+
+Federated Data Platform
+
+£330m
+
+committee urges Feb 2027 exit
+
+Sources: Defense One (13 August 2026), FourWeekMBA analysis of USAspending.gov, TIKR and press reports of the French and UK
+decisions; Palantir 10-Q. Contract values are ceilings or reported amounts, not checked against award documents.
+
+3.0 Rule of 40, Margins and Stock Pay
+Rule of 40
+114 → 158
+
+158% and rising
+
+The Rule of 40 adds revenue growth to the adjusted operating margin, and software companies that
+clear 40 are counted healthy. Palantir’s score rose from 114% a year ago to 158% in the third quarter,
+because growth rose from 63% to 96% while the adjusted margin rose from 51% to 62%. The less
+flattering version holds up too: the GAAP operating margin, which counts stock pay, rose from 33% to
+47%, and GAAP net income was $1.13 billion, a 49% margin. Adjusted free cash flow was $1.22
+billion, flat on the second quarter while revenue grew 20%, the point sceptics seized on in November
+(Andra Markets 2026-87). Cash and Treasuries were $10.4 billion at the end of September, with no
+debt. Palantir is the capital-light end of the AI trade: it spent $30 million on property and equipment in
+nine months, against tens of billions at the cloud companies whose computing it rents, and converted
+56% of revenue into operating cash. Net income has wiped out most of the accumulated deficit, which
+fell from $3.56 billion at the end of 2025 to $0.50 billion in September; at this pace it will be gone by
+the end of the fourth quarter, the first time since its listing that Palantir’s balance sheet shows retained
+earnings.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR IN 2026
+
+3 OF 6
+
+GAAP margin
+33% → 47%
+
+Exhibit 4. The two halves of the Rule of 40: revenue growth and adjusted operating margin by quarter (%)
+Revenue growth, year on year
+100
+
+96
+
+93
+
+85
+
+80
+
+70
+
+63
+
+60
+
+growth did
+most of
+the lifting
+
+Adjusted operating margin
+
+57
+
+60
+
+62
+
+62
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+51
+
+40
+20
+0
+
+Q3 2025
+
+Sources: Palantir quarterly results releases via SEC EDGAR. Rule of 40 is the sum of the two bars: 114, 127, 145, 155 and 158.
+
+SBC 15.9% →
+13.4% of sales
+
+Stock-based pay is the gap between the two margins, and it is the one number in Palantir’s accounts
+that grew more slowly than revenue. The company expensed $786 million of stock pay in the first nine
+months, plus $68 million of related payroll taxes; that is 13.4% of revenue, against 15.9% a year earlier
+and 15.3% for 2025. In absolute terms it is rising, to $319 million in the third quarter from $172
+million, as the share price lifted the value of grants. Dilution has slowed to a crawl: diluted weighted
+shares were 2,574 million in the third quarter against 2,571 million a year earlier, and Class A and B
+shares outstanding rose 0.8% this year to 2,408 million. Palantir has not used its cash for buybacks of
+any size; it bought back $1.5 million of stock in nine months.
+
+diluted shares
++0.1% in a year
+
+Exhibit C. Profitability and stock pay by quarter
+
+Quarter
+
+Revenue
+($m)
+
+GAAP op.
+margin
+
+Adj. op.
+margin
+
+Stock pay
+($m)
+
+% of
+revenue
+
+Adj. FCF
+margin
+
+Q3 2025
+
+1,181
+
+33%
+
+51%
+
+172
+
+14.6%
+
+46%
+
+Q4 2025
+
+1,407
+
+41%
+
+57%
+
+196
+
+14.0%
+
+56%
+
+Q1 2026
+
+1,633
+
+46%
+
+60%
+
+202
+
+12.3%
+
+57%
+
+Q2 2026
+
+1,935
+
+47%
+
+62%
+
+265
+
+13.7%
+
+63%
+
+Q3 2026
+
+2,313
+
+47%
+
+62%
+
+319
+
+13.8%
+
+53%
+
+Sources: Palantir quarterly results releases (8-K exhibit 99.1) via SEC EDGAR. Stock pay excludes related employer payroll taxes. Andra
+Markets arithmetic for the share of revenue.
+
+4.0 The Third Quarter and the Guide
+Q4 guide
++88%
+
+Raised at every report
+
+Andra Markets 2026-87 read the third quarter on the night: revenue of $2.313 billion against a guide of
+$2.16 billion, a 2026 guide raised to $8.530-8.534 billion, or 91% growth, and total contract value up
+only 6%. Seven weeks on, the record shows a company that has raised its revenue guide at every report
+this year, by $1.34 billion or 30 points of growth since February, and beaten each new guide. The
+fourth-quarter guide of $2.649-2.653 billion implies growth of 88% and an annual run rate of $10.6
+billion, and the adjusted operating income guide a margin near 62%. The 10-Q gives a sober
+counterweight: remaining performance obligations, the non-cancellable contracts, were $4.9 billion, of
+which 44% falls due within twelve months, because most contracts can be ended for convenience.
+Palantir’s visibility rests on renewals and consumption, not on backlog.
+
+RPO $4.9bn
+44% in 12
+months
+
+Exhibit 5. Palantir’s 2026 revenue guide at each report ($ billion, midpoint), with implied growth
+
+8.00
+
+7.19
+
+7.66
+
+8.15
+
++$1.34bn
+since Feb
+
+8.53
+
+6.00
+4.47
+
+4.00
+2.00
+0.00
+
+2025 actual
+
+Feb: +61%
+
+May: +71%
+
+Aug: +82%
+
+Nov: +91%
+
+Sources: Palantir results releases of 2 February, 4 May, 3 August and 2 November 2026 via SEC EDGAR; midpoints of each range. 2025
+revenue was $4.475 billion.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR IN 2026
+
+4 OF 6
+
+5.0 Valuation Against Software Peers
+53x sales
+for 96% growth
+
+Dear, but not the dearest per point
+
+At $492 billion Palantir is worth more than Oracle, Palo Alto Networks or Salesforce, and on its latest
+quarter annualised it trades at 53.2 times sales, the highest multiple of any large software company. It
+is also growing three to eight times as fast as most of them. Dividing the sales multiple by growth, the
+rough price per point of growth used in Andra Markets 2026-261, Palantir costs 0.55 times sales per
+point, less than CrowdStrike at 1.47 and Palo Alto at 0.74, though more than Microsoft at 0.48 and far
+more than the seat-based names, Salesforce and ServiceNow, at 0.20 to 0.24. On profits the picture is
+harsher: about 120 times our estimate of 2026 adjusted earnings of $1.70 a share, 143 times trailing
+GAAP earnings and close to 100 times guided free cash flow. The market pays for growth that is
+proven and for the duration it assumes, not for this year’s profits.
+
+CRWD 41x
+for 28%
+
+Exhibit 6. Price / sales on the latest quarter’s revenue annualised, 18 December 2026 (times)
+
+growth in
+brackets
+
+53.2x
+
+Palantir (+96%)
+41.5x
+
+CrowdStrike (+28%)
+29.0x
+
+Palo Alto (+39%)
+15.1x
+
+Snowflake (+43%)
+9.1x
+
+Microsoft (+19%)
+ServiceNow (+21%)
+
+5.0x
+
+Oracle (+38%)
+
+4.3x
+4.2x
+
+Intuit (+12%)
+
+2.7x
+
+Salesforce (+13%)
+0.0x
+
+10.0x
+
+20.0x
+
+30.0x
+
+40.0x
+
+50.0x
+
+60.0x
+
+Sources: Yahoo Finance closes of 18 December 2026; latest quarterly revenue and shares on the latest 10-Q or 10-K cover, from SEC
+EDGAR (XBRL). Palo Alto’s growth includes CyberArk. Andra Markets arithmetic.
+
+Exhibit D. Palantir and large software peers at the closes of 18 December 2026
+
+Company
+
+2026 price
+change
+
+Revenue
+Price / sales
+growth
+
+Per point of
+Market value
+growth
+
+Palantir
+
++14.9%
+
++96%
+
+53.2x
+
+0.55
+
+$492bn
+
+CrowdStrike
+
++117.7%
+
++28%
+
+41.5x
+
+1.47
+
+$263bn
+
+Palo Alto Networks
+
++164.6%
+
++39%
+
+29.0x
+
+0.74
+
+$400bn
+
+Snowflake
+
++34.4%
+
++43%
+
+15.1x
+
+0.35
+
+$105bn
+
+Microsoft
+
+−6.5%
+
++19%
+
+9.1x
+
+0.48
+
+$3,358bn
+
+ServiceNow
+
+−48.1%
+
++21%
+
+5.0x
+
+0.24
+
+$83bn
+
+Oracle
+
+−38.2%
+
++38%
+
+4.3x
+
+0.11
+
+$378bn
+
+Salesforce
+
+−40.5%
+
++13%
+
+2.7x
+
+0.20
+
+$125bn
+
+Sources: Yahoo Finance; company 10-Q and 10-K filings via SEC EDGAR (XBRL), latest quarter reported by 18 December. Growth is the
+latest quarter on a year earlier. Andra Markets arithmetic.
+
+S&P 500
+0.75%, 21st
+
+The valuation also makes Palantir an index stock in its own right. In the S&P 500 fund SPY it weighed
+0.75% on 18 December, the 21st-largest company, ahead of Costco and Procter & Gamble, and in the
+technology fund XLK 3.0%, eighth and larger than Intel or Oracle. Every dollar that enters a broad
+index fund now buys three-quarters of a cent of Palantir, and the stock has become one of the handful
+whose swings show in the index: on 5 November it fell twice as far as the S&P 500, and on 23
+November rose more than twice as far. That cuts both ways for holders. Passive money gives the shares
+a steady bid, and the same AI trade that lifts the stock now drags it in every sale of AI names, whatever
+Palantir itself reports.
+
+6.0 What to Watch and Our Reading
+2027 guide:
+early Feb
+
+February decides 2027
+
+The next test is the fourth-quarter report in early February, which will carry the first 2027 guide; the
+date is not yet confirmed. Palantir began 2026 guiding to 61% growth and delivered about 90%; a 2027
+guide near 50% would sit at the run rate the fourth quarter already implies. The arithmetic of the
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR IN 2026
+
+5 OF 6
+
+XLK 3.0%
+8th
+
+multiple is simple: at today’s price, Palantir would trade at CrowdStrike’s 41.5 times sales on revenue
+of $11.9 billion, 39% above this year’s guide, and at Palo Alto’s 29 times on $17.0 billion. We would
+hold, not chase: the business has earned a premium that no software peer matches, and the multiple on
+this year’s revenue has not risen since January, but at 58 times revenue a stock that fell 41% and 31%
+within one year on news about other companies will do so again. We would add on the next AI sell-off,
+not after a 42% rebound. The risks run both ways: a 2027 guide above 60% would make today’s price
+look modest, while slower US commercial bookings, up only 11% in the third quarter, would test a
+multiple with no cushion beneath it.
+Exhibit E. Palantir at the close of 18 December 2026
+
+Measure
+
+Palantir
+
+Close, 18 Dec / 2026 change
+2026 high / low
+
+$204.26 / +14.9%
+$209.05 (9 Oct) / $107.27 (25 Jun)
+
+Market value (Class A and B shares)
+
+≈$492bn
+
+2026 revenue guide / growth
+
+$8.530-8.534bn / +91%
+
+Q4 revenue guide / growth
+
+$2.649-2.653bn / +88%
+
+Value / 2026 revenue; / Q4 run rate
+
+57.7x / 46.4x
+
+Value / 2026 adjusted FCF guide
+
+≈98x
+
+Weight in SPY / XLK
+
+0.75% / 3.0%
+
+Adjusted EPS 2026 (estimate) / P/E
+
+≈$1.70 / ≈120x
+
+Sources: Yahoo Finance; Palantir results release of 2 November 2026 and Form 10-Q (2,408 million Class A and B shares at 26 October
+2026); SPY and XLK holdings files of 18 December 2026. Enterprise value nets $10.4 billion of cash and Treasuries.
+
+Exhibit F. The calendar for Palantir shares
+
+Date
+
+Event
+
+Why it matters
+
+Early February 2027
+
+Q4 2026 results and first 2027 guide
+
+growth guide against the 88% Q4 run rate
+
+February 2027
+
+NHS England break clause
+
+the largest European contract at risk
+
+31 March 2027
+
+end of the Pentagon’s $243.9m software pledge
+
+what replaces it from 1 April
+
+Sources: Palantir (results date not yet announced); press reports of the NHS committee and the Defense One account of the Pentagon
+memo.
+
+reading: a record year in the business, two bear markets in the stock.
+hold palantir; add on the next ai sell-off, not after a 42% rebound
+Methodology and Source Notes
+Method. This report is based on Palantir’s quarterly results releases (8-K exhibit 99.1) from 3 November 2025 to 2 November 2026
+and its Form 10-Q for the quarter to 30 September 2026 (filed 3 November 2026), via SEC EDGAR. Peer revenue, growth and share
+counts are from each company’s latest 10-Q or 10-K in SEC EDGAR (XBRL); index weights are from the SPY and XLK holdings
+files of State Street for 18 December 2026. Share prices are Yahoo Finance daily closes to Friday 18 December 2026; returns are price
+returns from the close of 31 December 2025. Secondary sources, not checked against primary documents: the causes of daily moves
+(Reuters, Fortune, 24/7 Wall St., TIKR, Trefis); the Army enterprise agreement, Navy ShipOS, Pentagon memo and FAA notice
+(Defense One, Govly and press reports); fiscal 2026 obligations (FourWeekMBA analysis of USAspending.gov); the French and UK
+decisions (TIKR and press reports). Adjusted 2026 earnings per share of about $1.70 is an Andra Markets estimate from nine months
+reported and the fourth-quarter guide at a 23% tax rate. Market value uses Class A and B shares on the 10-Q cover. Data as of 21
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Palantir Technologies (8-K, 10-Q via SEC EDGAR); CrowdStrike, Palo Alto Networks, Snowflake, Microsoft,
+ServiceNow, Oracle, Intuit and Salesforce (10-Q, 10-K via SEC EDGAR); State Street SPDR holdings; Yahoo Finance; Defense One;
+Reuters; Fortune; TIKR; Andra Markets 2026-87, 2026-238 and 2026-261.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PALANTIR IN 2026
+
+6 OF 6
+
+41x needs
+$11.9bn

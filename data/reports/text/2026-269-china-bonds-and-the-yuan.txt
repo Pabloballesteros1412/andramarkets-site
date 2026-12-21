@@ -1,0 +1,809 @@
+Andra Markets · Global Markets Research
+Macro · China
+
+Thematic Research
+
+Report No. 2026-269 · Wednesday, 16 December 2026
+
+Analysis · China’s economy, bonds and the yuan in 2026
+
+China’s Two-Speed Year:
+Record-Low Yields, Prices
+Above Zero and a Yuan Held
+Back
+Growth is near target and the GDP deflator has turned positive, yet the ten-year yield is at
+a record 1.50%: the rise in prices came from factories and exports, while households,
+builders and borrowers stalled. We read growth, prices, the PBOC, bonds, the budget,
+property, the yuan and trade.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The economy grew 4.6% in the first nine months, inside the 4.5–5% target.
+deflator
+turns positive
+
+November’s data kept the pattern of the year: industrial output up 4.6%, retail sales up only 0.5% and
+property investment down 22.1% in eleven months. Producer prices rose 5.3% but consumer prices
+only 0.6%; on our arithmetic the GDP deflator was about +1.4% in the second quarter and +1.3% in
+the third. The bond market does not believe it will last: the ten-year yield closed at 1.501% on 15
+December, 35 basis points lower this year. The yuan is 4.4% stronger against a dollar up 7.7%. Our
+reading: the reflation is imported and narrow; without help for households in March, yields stay low
+and the yuan rises slowly.
+Real GDP, Jan–Sep
+
+China 10-year yield, 15
+Dec
+
++4.6%
+Q3 +4.5% y/y; target 4.5–
+5% (NBS)
+
+1.501%
+1.847% at end-2025
+(ChinaBond)
+
+USD/CNY, 15 Dec
+
+Producer prices, Nov
+
+6.701
+
++5.3%
+
+6.996 at end-2025; yuan
++4.4% (ADB)
+
+CPI +0.6%; core CPI
++0.8% (NBS)
+
+Exhibit 1. China’s government bond yields since January 2025 (%; lower panel: US 10-year Treasury yield less
+China’s, basis points)
+CGB 30Y, % (R1) 1.94
+
+CGB 10Y, % (R1) 1.50
+
+CGB 2Y, % (R1) 1.08
+2.50
+2.00
+1.94
+1.50
+1.50
+
+record lows into December
+
+1.08
+
+1.00
+
+US 10-year less China 10-year (bp)
+
+gap to
+Treasuries
+334 bp
+
+200
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+CHINABOND, FRED, DAILY, 02JAN2025-15DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: ChinaBond government bond yield curve (yield to maturity), 2-, 10- and 30-year, daily, 2 January 2025 to 15 December 2026;
+FRED (DGS10) and, for 15 December, Yahoo Finance (^TNX). Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA IN 2026
+
+1 OF 6
+
+retail +0.5%,
+property
+investment
+−22.1%
+10y 1.501%,
+−35 bp in 2026
+
+10y: 1.902%
+on 7 Jan,
+1.501% now
+
+1.0 Growth
+Q1 5.0%,
+Q2 4.3%,
+Q3 4.5%
+
+On target, by the factories
+
+Gross domestic product rose 4.6% in the first three quarters, the National Bureau of Statistics reported
+on 21 October: 5.0% in the first quarter, 4.3% in the second and 4.5% in the third, inside the 4.5–5%
+target set in March, the lowest on record. The growth came from industry and technology. Information
+technology services grew 10.4% in nine months and leasing and business services 12.3%, while
+construction shrank 4.1% and real estate 0.2%. November’s figures, released on Tuesday, held the
+shape: industrial output rose 4.6%, with high-tech manufacturing up 18.3% and 3D printers 75.3%,
+while retail sales of consumer goods rose 0.5% and the surveyed unemployment rate stayed at 5.1%.
+Fixed-asset investment fell 8.9% in eleven months.
+
+high-tech
+output +18.3%
+in November
+
+Exhibit 2. China’s real GDP growth by quarter, 2023 to 2026 (% change on a year earlier)
+6.5
+
+6.0
+
+5.0
+
+4.7
+
+5.3
+
+5.4
+
+5.3
+4.7
+
+4.6
+
+Q2 24
+
+Q3 24
+
+5.4
+
+5.2
+
+4.8
+
+4.5
+
+5.0
+4.3
+
+4.5
+
+Q2 26
+
+Q3 26
+
+Q4 data due
+mid-January
+
+4.0
+
+2.0
+
+0.0
+
+Q1 23
+
+Q2 23
+
+Q3 23
+
+Q4 23
+
+Q1 24
+
+Q4 24
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Source: National Bureau of Statistics of China, Preliminary Accounting Results of GDP for the Third Quarter of 2026, Table 2 (21
+October 2026). Shaded bars are 2026.
+
+services retail
++4.9%, goods
++0.8%
+
+The consumer is the weak engine. Retail sales of goods and services rose 2.5% in the first eleven
+months, services by 4.9% and goods by only 0.8%; in November urban sales of consumer goods rose
+0.3%. Exhibit 3 ranks the parts of the economy. Everything to do with technology is growing;
+everything to do with building is shrinking, and private investment, down 12.1%, is falling faster than
+the state’s. The second-hand housing market is the exception at home: transactions rose 11.7% by floor
+area, as buyers prefer finished homes to new ones they must wait for.
+Exhibit 3. China’s economy by component, January to November 2026 (% change on a year earlier)
+Investment in information services
+Second-hand home sales (floor area)
+Investment in intellectual property
+Industrial output
+Retail sales of services
+High-tech investment
+Retail sales of consumer goods
+Manufacturing investment
+Infrastructure investment
+Fixed-asset investment
+Private investment
+New home sales (value)
+Property investment
+
++19.9%
++11.7%
++9.4%
++5.2%
++4.9%
++3.6%
++1.0%
+
+technology
+up, building
+down
+
+−3.7%
+−6.0%
+−8.9%
+−12.1%
+−14.7%
+−22.1%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Source: National Bureau of Statistics of China, ‘National Economy was Generally Stable with Evident Trend of Innovation-Driven and
+High-Quality Development in November’ (15 December 2026). Industrial output is real; other rates are nominal. Second-hand home sales
+are Ministry of Housing data published by the bureau.
+
+1.5 Deflation and the Deflator
+PPI: positive
+since March
+
+Prices turn, from the top down
+
+For three years China’s problem was falling prices. Producer prices fell for 41 months until March
+2026, and the GDP deflator, the broadest price measure, fell through 2023, 2024 and 2025. In 2026 the
+war in the Gulf, dearer energy and a global shortage of AI hardware reversed the factory side (Andra
+Markets 2026-166). Producer prices rose 5.3% in November after 5.7% in October, and 2.9% in the
+first eleven months; producers’ purchase prices rose 8.4%. Consumer prices did not follow. The CPI
+rose 0.6% in November and 0.9% in eleven months, against a goal of about 2%; food, tobacco, liquor
+and dining out fell 2.1%, fresh vegetables 23.6%, and core inflation was 0.8%. The gap of 4.7 points is
+a squeeze, not a boom: firms pay more for inputs than they can charge households.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA IN 2026
+
+2 OF 6
+
+purchase prices
++8.4%
+
+Exhibit 4. China’s consumer and producer prices, July 2025 to November 2026 (% change on a year earlier)
+Producer prices
+6.0%
+4.0%
+
+Consumer prices
+
+PPI 5.7% in October
+
+5.3%
+
+2.0%
+0.6%
+
+0.0%
+
+PPI turns positive, March
+
+−2.0%
+−4.0%
+
+Jul 25
+
+Sep 25
+
+Nov 25
+
+Jan 26
+
+Mar 26
+
+May 26
+
+Jul 26
+
+Sep 26
+
+Nov 26
+
+Source: National Bureau of Statistics of China, monthly CPI and PPI releases (latest 10 December 2026), as compiled in Andra Markets
+2026-166.
+
+nominal GDP
++5.5% vs real
++4.6%
+
+The deflator tells the same story with more weight. Dividing the bureau’s current-price GDP by its real
+growth rate, prices across the economy fell about 1.0% in 2025, were roughly flat in the first quarter of
+2026 and rose about 1.4% and 1.3% in the second and third. Nominal GDP grew 5.5% in the first nine
+months, faster than real growth for the first time since early 2023. That matters for debt: nominal
+growth is what pays interest. But the rise rests on industrial prices, and producer prices fell 0.3% on the
+month in November as oil eased.
+Exhibit A. China’s implied GDP deflator (Andra Markets arithmetic on NBS current-price GDP)
+
+Period
+
+Nominal GDP (¥ trn)
+
+Year earlier
+
+Nominal
+
+Real
+
+Deflator
+
+2025
+
+140.19
+
+134.91
+
++3.9%
+
++5.0%
+
+−1.0%
+
+Q1 2026
+
+33.42
+
+31.88
+
++4.8%
+
++5.0%
+
+−0.2%
+
+Q2 2026
+
+36.15
+
+34.18
+
++5.8%
+
++4.3%
+
++1.4%
+
+Q3 2026
+
+37.54
+
+35.45
+
++5.9%
+
++4.5%
+
++1.3%
+
+Jan–Sep 2026
+
+107.11
+
+101.50
+
++5.5%
+
++4.6%
+
++0.9%
+
+Source: National Bureau of Statistics of China, preliminary GDP releases (January, April, July and October 2026; year-earlier values
+from the releases of 2025). Earlier values are first estimates and may since have been revised; the deflator is the ratio of nominal to real
+growth.
+
+2.0 The PBOC
+LPR 3.0% / 3.5%
+since May 2025
+
+Easy in words, steady in rates
+
+The People’s Bank of China has called its policy ‘moderately loose’ all year without cutting rates. The
+one-year loan prime rate was fixed at 3.0% and the five-year at 3.5% on 20 November, unchanged
+since May 2025, as is the seven-day reverse repo rate of 1.40%; the last cut in reserve requirements
+took effect on 15 May 2025. What changed was the plumbing. The PBOC began overnight reverse
+repos at a fixed 1.25% in June and has run them daily since 2 November, making the overnight rate the
+working anchor, and its notices show ¥181.5 billion lent that way on 15 December. Its September
+committee promised to ‘pay attention to changes in long-term yields’.
+Exhibit B. The PBOC’s settings and China’s credit, December 2026
+
+Measure
+
+Level Last change or latest
+
+Seven-day reverse repo rate
+
+1.40% cut 10 bp, May 2025
+
+Overnight reverse repo rate
+
+1.25% daily operations since 2 Nov 2026
+
+One-year / five-year LPR
+Reserve requirement ratio
+FX deposit reserve ratio
+New yuan loans
+M2 / total social financing stock
+
+3.0% / 3.5% unchanged at the 20 Nov fixing
+cut 0.5 pt effective 15 May 2025
+6% raised from 4%, November 2026
+¥220bn November; −¥100bn in October
++7.1% / +7.0% November, year on year
+
+Sources: People’s Bank of China (LPR announcement of 20 November 2026, open market operations notices, RRR notice of 7 May 2025,
+financial statistics for November via Bastille Post and Sina Finance); newsquawk (November loans); Andra Markets 2026-166 (FX
+reserve ratio). The overnight rate’s start dates are as reported by Reuters via The Standard.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA IN 2026
+
+3 OF 6
+
+overnight
+repo 1.25%,
+daily from
+2 Nov
+
+2.5 Government Bonds
+2y 1.078%
+30y 1.938%
+
+Record lows, against the world
+
+China’s bond market has gone the opposite way from the world’s. The ten-year government yield rose
+to 1.902% on 7 January, then fell steadily: it closed at 1.501% on 15 December on the ChinaBond
+curve, the lowest in ChinaBond’s daily record, which begins in 2006, below the February 2025 low of
+1.596%, and 34.6 basis points lower this year. The two-year yields 1.078% and the thirty-year 1.938%.
+Over the same year the US ten-year rose 66 basis points to 4.84% as the Fed raised rates in September
+and December, and the gap between them has widened to 334 basis points. The buyers are banks with
+deposits and few borrowers: new yuan loans in eleven months were ¥11.64 trillion while M2 grew
+7.1%, and a bank that cannot lend buys government bonds. A positive deflator has not changed that,
+because investors read it as an energy shock that will pass.
+
+3.0 Fiscal Policy and Local Debt
+deficit ≈ 4%,
+¥5.89 trn
+
+US 10y 4.84%:
+the widest gap
+of the year
+
+Same budget, harder tests
+
+Fiscal policy in 2026 repeated 2025. The budget approved in March set the deficit at about 4% of GDP,
+¥5.89 trillion, with ¥1.3 trillion of ultra-long special treasury bonds, ¥4.4 trillion of local special bonds,
+part of them to swap hidden debt, and ¥300 billion to recapitalise state banks, less than 2025’s ¥500
+billion. The Central Economic Work Conference on 9–10 December promised a ‘more proactive’
+policy for 2027 but left the numbers to March (Andra Markets 2026-166). Local debt is the test.
+Zhuhai Huafa, a city-owned group with about $61 billion of debt, missed a trust payment in
+November; issuers have since cancelled 108 bond sales worth ¥63.9 billion, and Fitch puts financingvehicle debt above ¥60 trillion.
+
+Huafa: about
+$61bn of debt
+
+Exhibit C. China’s 2026 budget and what it funds
+
+Item
+Headline deficit
+
+2026
+≈ 4% of GDP, ¥5.89trn
+
+2025 Use
+≈ 4% central and local budgets
+
+Ultra-long special treasury bonds
+
+¥1.3trn
+
+¥1.3trn strategic projects; ¥250bn trade-ins
+
+Local government special bonds
+
+¥4.4trn
+
+¥4.4trn projects, hidden-debt swaps, arrears
+
+Bank recapitalisation bonds
+
+¥300bn
+
+¥500bn large state-owned banks
+
+GDP growth target
+
+4.5–5%
+
+about 5% lowest on record
+
+Sources: 2026 Government Work Report as reported by China Daily, People’s Daily and the Hunan provincial government; MNI and
+BOFIT (deficit and bank bonds); Andra Markets 2026-166 (growth target, Huafa, Fitch). The budget documents were not checked in the
+original.
+
+3.5 The Property Slump
+49 of 70
+cities down
+in October
+
+Smaller falls, no floor
+
+Property is in its fifth year of decline. Investment in real estate development fell 22.1% in the first
+eleven months, and sales of new buildings 14.7% by value and 14.6% by floor area. Prices are falling
+more slowly but still falling: in October, the latest month published, new-home prices fell from
+September in 49 of 70 cities and were lower than a year earlier in 63, the bureau’s table shows.
+Shanghai, up 2.7% on the year, is the clearest exception; Beijing is down 2.6%. The five-year loan
+prime rate, which sets mortgage costs, has not moved since May 2025. For households, whose savings
+sit mostly in homes, falling prices are the main reason to save rather than spend.
+
+4.0 The Yuan
+low: 6.648
+on 3 Nov
+
+Strong, and held back
+
+The yuan is one of the few currencies to have gained on the dollar this year. The onshore rate closed at
+6.701 per dollar on 15 December, against 6.996 at the end of 2025, a 4.4% gain for the yuan while the
+ICE dollar index rose 7.7%. Its strongest close came near 6.65 in early November; the PBOC then
+raised the reserve requirement on foreign-currency deposits to 6% from 4%, and has set its daily fixing
+weaker than models expected, at 6.7088 on 11 December, FXStreet reported. The central bank is
+slowing the rise, not reversing it. Exporters converting a record surplus push one way; a 334-point
+yield gap and the PBOC push the other. The yuan has eased to near 6.70 this week as the dollar firmed
+after the Fed’s rise of 9 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Shanghai
++2.7% y/y
+
+CHINA IN 2026
+
+4 OF 6
+
+fixing 6.7088
+on 11 Dec
+
+Exhibit 5. USD/CNY since January 2025 (yuan per dollar; lower panel: ICE dollar index, % change since 31
+December 2025)
+
+7.35 in
+April 2025
+
+USD/CNY (R1) 6.70
+7.40
+
+dollar up, yuan up too
+
+7.20
+7.00
+6.80
+6.70
+
+6.60
+
+Dollar index, % change since 31 Dec 2025
+
+10
+
+0
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 02JAN2025-15DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily data (CNY=X, DX-Y.NYB), 2 January 2025 to 15 December 2026; the CNY=X daily bar was stale from 11
+December, so 11–15 December use Yahoo’s 08:00 GMT hourly prints, near the onshore close. A falling line is a stronger yuan. Lower
+panel: Andra Markets arithmetic.
+
+4.5 Exports and Tariffs
+surplus
+$1.16 trn,
++7.8%
+
+The engine that works
+
+Trade is the part of the economy that is booming. Exports rose 30.2% in dollar terms in November and
+imports 41.8%, customs data reported by Reuters and the AP show, and the surplus for eleven months
+reached a record $1.16 trillion. In yuan, which strips out the currency’s rise, the bureau puts November
+exports up 23.4% and eleven-month exports up 18.1%. Shipments to the United States rose 40.2%
+from a low, tariff-hit base. Tariffs remain the risk. Washington’s Section 301 regime levies 20% on
+Chinese goods within a truce that expires on 10 January and threatens 40% if talks fail (Andra Markets
+2026-166). President Trump said on 10 December that the truce will be extended; as of Wednesday
+morning we had not seen a written extension from the Miami G20 of 14–15 December.
+
+truce to
+10 Jan; 20%
+Section 301
+
+Exhibit D. China’s trade in 2026
+
+Measure
+
+November
+
+Jan–Nov Source
+
+Exports, $, y/y
+
++30.2%
+
+n/a customs via Reuters, AP
+
+Imports, $, y/y
+
++41.8%
+
+n/a customs via Reuters, AP
+
+Trade surplus, $
+
+$117.5bn
+
+Exports, ¥, y/y
+
++23.4%
+
++18.1% NBS, 15 Dec
+
+Imports, ¥, y/y
+
++34.3%
+
++24.6% NBS, 15 Dec
+
+Exports to the US, $, y/y
+
++40.2%
+
+$1.16trn (+7.8%) customs via SCMP
+
+n/a customs via AP
+
+Sources: General Administration of Customs (8 December 2026) as reported by Reuters, AP and the South China Morning Post; National
+Bureau of Statistics of China (15 December 2026), which publishes customs data in yuan. We could not access the customs
+administration’s own tables.
+
+5.0 Our Reading
+10y: 1.40–1.70%
+in H1 2027
+
+Imported reflation, domestic caution
+
+China ends 2026 with better headline numbers than it started: growth on target, factory prices rising
+and a deflator above zero. The bond market is right to be unimpressed. The reflation came from energy,
+chips and exports, the three things Beijing controls least, while household spending, property and
+private investment kept shrinking. We expect the ten-year yield to stay between 1.40% and 1.70% in
+the first half of 2027 and the PBOC to cut rates or reserve requirements once before March. We see
+USD/CNY between 6.55 and 6.80, a slower appreciation than the 6.25–6.30 some banks forecast for
+late 2027, because the central bank will not let the currency hurt the only engine that works. The risks
+are a Huafa bond default, a breakdown of the truce in January and a March budget that finally targets
+households, which would lift yields quickly.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA IN 2026
+
+5 OF 6
+
+USD/CNY:
+6.55–6.80
+
+Exhibit E. The calendar for China
+
+Date
+
+Event
+
+What to watch
+
+Around 21 Dec
+
+Loan prime rates
+
+a first cut since May 2025
+
+Early Jan 2027
+
+PBOC reserves; December prices
+
+gold buying; PPI after oil
+
+10 Jan
+
+US-China truce expires
+
+an extension in writing
+
+Mid-Jan
+
+Q4 GDP and December activity
+
+full-year growth against 4.5–5%
+
+March
+
+National People’s Congress
+
+deficit, target, household support
+
+Sources: PBOC and NBS release patterns; Andra Markets 2026-74 and 2026-166. Dates marked around, early or mid follow past
+practice and were not announced at the time of writing.
+
+reading: the reflation is imported and narrow. bonds stay near record
+lows and the yuan rises slowly until March puts money in households’
+hands
+Methodology and Source Notes
+Method. Growth, prices, investment, retail sales, unemployment and yuan-denominated trade are from the National Bureau of
+Statistics of China’s releases of 21 October, 16 November, 10 December and 15 December 2026, read in the original English. The
+GDP deflator is Andra Markets arithmetic on the bureau’s current-price GDP and real growth, using first estimates for 2025. Bond
+yields are the ChinaBond government curve, with the 15 December close cross-checked against AsianBondsOnline (ADB); US yields
+are FRED and Yahoo Finance. Policy rates, open market operations and the RRR are from the People’s Bank of China’s English site.
+The November credit figures, the start dates of the overnight repo, the 2026 budget figures, dollar-denominated customs data, the yuan
+fixing and forecasts, Huafa and Fitch’s estimate are secondary reporting. Exchange rates are Yahoo Finance and ADB. The ranges in
+section 5.0 are the desk’s judgement. Data as of 16 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. National Bureau of Statistics of China; People’s Bank of China; ChinaBond; AsianBondsOnline (ADB); FRED;
+Yahoo Finance; General Administration of Customs via Reuters, AP and SCMP; China Daily; People’s Daily; MNI; BOFIT; The
+Standard; Bastille Post; Sina Finance; newsquawk; FXStreet; Andra Markets 2026-74, 2026-158 and 2026-166.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA IN 2026
+
+6 OF 6

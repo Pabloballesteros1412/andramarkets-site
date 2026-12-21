@@ -1,0 +1,881 @@
+Andra Markets · Global Markets Research
+US Equities · Pharmaceuticals
+
+Thematic Research
+Report No. 2026-281 · Monday, 21 December 2026
+
+Analysis · Third-quarter results of 29 October, the 10-Q, the 7 December 8-K and the approvals since
+
+Eli Lilly in 2026: Selling More
+for Less, and Seven Times Novo
+Lilly will sell about $91.5 billion of medicines this year, 40% more than in 2025, even as its
+prices fall by double digits. This report reads Mounjaro and Zepbound, the launch of the
+Foundayo pill, the price deals with Washington, the factories, the guidance, the gap to
+Novo Nordisk and what investors pay for all of it.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Eli Lilly closed on Friday at $1,315.00, up 22.4% this year against 15.0% for
+
+volume +53%
+price −15%
+
+the XLV health-care fund and 6.7% for the S&P 500, but 8.9% below its 13 November record after
+eight falls in nine sessions as money rotated back to AI stocks. Revenue rose 39% in the third quarter
+to $24.4 billion: volume rose 53% and prices fell 15%. Mounjaro sold $10.7 billion and Zepbound $5.4
+billion, and the 2026 revenue guide has risen from $80-83 billion in February to $91-92 billion. The
+Foundayo pill, approved for obesity on 1 April and for diabetes on 11 December, sold only $184
+million in the third quarter. Lilly is now worth about $1.24 trillion, 7.2 times Novo Nordisk, which
+won US approval for its CagriSema shot on Thursday. At 37 times this year’s guided earnings, or 30
+times before the cost of its acquisitions, the shares price a lead that Lilly has so far widened every
+quarter.
+LLY, 2026 to 18 Dec
+
+Revenue, Q3 2026
+
+2026 revenue guide
+
+Value, Lilly / Novo
+
++22.4%
+
++39%
+
+$91-92bn
+
+7.2x
+
+$1,315.00; record
+$1,443.50 on 13 Nov; low
+$851.21 on 29 Apr
+
+$24.4bn; Mounjaro
+$10.7bn, Zepbound $5.4bn
+
+$80-83bn in February;
+non-GAAP EPS $35.0036.00
+
+≈$1.24tn against ≈$173bn;
+about 4.5x at end-2025
+
+LLY +22.4%
+XLV +15.0%
+
+guide
+$81.5bn →
+$91.5bn
+
+Exhibit 1. Eli Lilly, the Novo Nordisk ADR, XLV and the S&P 500 in 2026 (31 December 2025 = 100), with the gap
+between Lilly and Novo in points
+ELI LILLY (R1) 122.4
+
+NOVO NORDISK ADR (R1) 75.7
+
+XLV (R1) 115.0
+
+31 Dec-29 Apr
+LLY −20.8%
+
+S&P 500 (R1) 106.7
+
+record 13 Nov, $1,443.50
+
+122.4
+120.0
+115.0
+106.7
+
+since 29 Apr
+LLY +54.5%
+
+100.0
+
+80.0
+
+75.7
+
+Lilly low 29 Apr, $851.21
+
+50
+
+Lilly minus Novo ADR (pts)
+
+25
+0
+−25
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-18DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, LLY, NVO (US-listed ADR), XLV and the S&P 500, 31 December 2025 to 18 December 2026; price
+returns in dollars. Lower panel: Lilly minus the Novo ADR, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELI LILLY IN 2026
+
+1 OF 6
+
+1.0 Mounjaro and Zepbound: Volume Beats Price
+tirzepatide
+$10.1bn →
+$16.1bn
+
+$16.1bn in one quarter
+
+Tirzepatide, the molecule sold as Mounjaro for diabetes and Zepbound for obesity, is now the bestselling medicine in the world. The two brands sold $16.1 billion in the third quarter, up from $10.1
+billion a year earlier, and $43.8 billion in nine months. Mounjaro grew 65% to $10.7 billion, and more
+than half of it is now sold outside the United States, where revenue rose 93% to $5.7 billion even as
+China’s national reimbursement list cut the price. Zepbound grew 49% to $5.4 billion, all of it in the
+United States, Canada and Japan. Together with the new Foundayo pill the obesity and diabetes
+franchise was 66% of Lilly’s revenue in the first nine months, the 10-Q says. The newer drugs are no
+longer a footnote: Jaypirca, Ebglyss, Kisunla, Omvoh and Inluriyo sold $810 million together, twice as
+much as a year earlier.
+
+ex-US Mounjaro
++93%
+
+Exhibit 2. Mounjaro and Zepbound revenue by quarter ($ million)
+Mounjaro
+
+5,000
+
+10,723
+
+9,943
+
+10,000
+7,500
+
+Mounjaro
+x1.6 in
+a year
+
+Zepbound
+
+8,662
+7,409
+
+6,515
+3,588
+
+4,261
+
+5,352
+
+4,928
+
+4,160
+
+2,500
+0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: Eli Lilly quarterly results releases (8-K exhibit 99.1) and Form 10-Q for the quarter to 30 September 2026, via SEC EDGAR.
+
+Exhibit A. Lilly’s third quarter by product and market ($ million)
+
+Line
+
+Q3 2026
+
+Q3 2025
+
+Change
+
+Mounjaro, worldwide
+
+10,723
+
+6,515
+
++65%
+
+of which United States
+
+4,998
+
+3,550
+
++41%
+
+of which outside the United States
+
+5,725
+
+2,965
+
++93%
+
+Zepbound
+
+5,352
+
+3,588
+
++49%
+
+Foundayo (orforglipron)
+
+184
+
+n/a
+
+n/a
+
+Jaypirca, Ebglyss, Kisunla, Omvoh, Inluriyo
+
+810
+
+405
+
++100%
+
+24,397
+
+17,601
+
++39%
+
+15,100 / 9,300
+
+11,300 / 6,300
+
++34% / +47%
+
+Total revenue
+United States / outside
+
+Sources: Eli Lilly third-quarter 2026 results release (8-K exhibit 99.1, 29 October 2026) and Form 10-Q. US and international totals are
+rounded as released; the 2025 international figure is the remainder. Andra Markets arithmetic.
+
+2.0 Foundayo: Approved Fast, Selling Slowly
+approved
+1 Apr, 50 days
+
+The oral GLP-1
+
+Orforglipron was supposed to be the year’s big launch. The FDA approved it as Foundayo for weight
+management on 1 April, after a 50-day review under its national priority voucher scheme, and Lilly
+sold it through LillyDirect from $149 a month for the starting dose. The pill needs no food or water
+restrictions, and Lilly makes it in chemical plants rather than the scarce injection lines. Sales have been
+modest: $98 million in the second quarter and $184 million in the third, against DKK 5.4 billion, about
+$830 million, for Novo Nordisk’s Wegovy pill, which launched three months earlier and kept the lead
+in prescriptions. Weak early prescription data weighed on the shares into their low of the year on 29
+April, the day before first-quarter results lifted them 9.8%. The labels have since widened: Foundayo
+was launched in China as Muyoda on 4 December, approved for type 2 diabetes in the United States on
+11 December and in the European Union on 16 December, according to reports. The diabetes label
+matters more than the obesity one: it puts Foundayo into a market where insurers already pay. In
+October David Ricks, the chief executive, listed ‘the global launches of Foundayo’ among the drivers
+of growth; so far the pill is a second engine still being started.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELI LILLY IN 2026
+
+2 OF 6
+
+Q3 $184m vs
+Wegovy pill
+≈$830m
+
+Exhibit B. Foundayo’s year
+
+Date
+
+Event
+
+Source
+
+1 Apr 2026
+
+FDA approval for obesity; $149 starting dose
+
+FDA, press reports
+
+Q2 2026
+
+US launch; $98m of sales
+
+Lilly 10-Q, Q2 release
+
+Q3 2026
+
+$184m of sales; type 2 diabetes filed in the US
+
+Lilly Q3 release, 10-Q
+
+4 Dec 2026
+
+China launch as Muyoda
+
+Reuters via Andra Markets 2026-182
+
+11 Dec 2026
+
+FDA approval for type 2 diabetes
+
+press reports
+
+16 Dec 2026
+
+European approval, obesity and diabetes
+
+press reports
+
+Sources: Eli Lilly results releases and Form 10-Q via SEC EDGAR; NPR, BioPharma Dive and other press reports for the approval dates.
+Novo’s Wegovy pill figure from Andra Markets 2026-182, converted at the third-quarter average of 6.50 kroner per dollar.
+
+3.0 The Price of the Deal With Washington
+Medicare
+$245 a month
+
+Lower prices, more patients
+
+Lilly’s price cuts are the result of a bargain. Under its agreement with the administration of 6
+November 2025, Medicare pays $245 a month for Zepbound and Mounjaro, beneficiaries pay no more
+than $50, cash buyers pay $299 to $449 for Zepbound through LillyDirect and Foundayo starts at
+$149, also sold through the government’s TrumpRx site since February. In return Lilly gets three years
+of relief from the 100% pharmaceutical tariff of Proclamation 11020, which spares companies with
+such deals until 20 January 2029 (Andra Markets 2026-182), and Medicare began covering obesity
+drugs on 1 July. The accounts show both halves of the bargain: worldwide prices fell 15% in the third
+quarter and US prices 7%, while volume rose 53%. Outside the United States prices fell 29% as
+Mounjaro entered China’s reimbursement list. Lilly has chosen to trade price for patients, and so far
+the patients have arrived faster than the price has fallen.
+
+tariff: 0%
+to Jan 2029
+
+Exhibit 3. What drove Lilly’s revenue growth: volume and realised price, worldwide, by quarter (% year on year)
+Volume
+
+price: −10
+to −15
+
+Price
++65
+
++62
+
+60
+
++60
+
++53
+
++46
+
+40
+20
+0
+−20
+
+−10
+
+Q3 2025
+
+−5
+
+Q4 2025
+
+−13
+
+Q1 2026
+
+−13
+
+Q2 2026
+
+−15
+
+Q3 2026
+
+Sources: Eli Lilly quarterly results releases via SEC EDGAR. Foreign exchange, the third component, is omitted, so the bars do not sum to
+revenue growth (54%, 43%, 56%, 48% and 39%).
+
+4.0 Capacity: Paying for the Next Decade
+capex 9M
+$5.3bn →
+$8.4bn
+
+Capex up 59%
+
+Lilly has spent the past two years building factories in place of rationing supply, and the bill is visible.
+Purchases of property and equipment were $8.4 billion in the first nine months, up from $5.3 billion. In
+the second quarter Lilly committed a further $4.5 billion to its Indiana sites; in the third it broke
+ground in Houston and in Richmond, Virginia, part of ten new US sites announced since 2020. Cash
+pays for most of it: operations generated $27.4 billion in nine months, double a year earlier.
+Acquisitions took the rest and more. Lilly booked $7.5 billion of acquired research charges in nine
+months, for Centessa, Orna, Kelonia, Ajax, AtaiBeckley, Curevo and others, and borrowed $9.0 billion
+in May; debt was $49.5 billion at the end of September against $4.9 billion of cash. On 7 December the
+board still raised the dividend 15% to $1.99 a quarter and authorised a new $30 billion buyback, to
+start once $6 billion left on the old one is spent. The factories are already paying back part of the price
+cuts: production costs fell as new lines filled, and the gross margin rose to 83.9% in the third quarter
+from 82.9% a year earlier, and to 85.8% in the second, even as realised prices fell by double digits.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELI LILLY IN 2026
+
+3 OF 6
+
+10 US sites
+since 2020
+
+Exhibit C. Cash, capital and shareholders, first nine months ($ billion)
+
+Item
+
+9M 2026
+
+9M 2025 Note
+
+Cash from operations
+
+27.4
+
+13.6 doubled
+
+Purchases of property and equipment
+
+8.4
+
+5.3 +59%
+
+Acquired IPR&D charges
+
+7.5
+
+2.4 $8.12 a share in 2026
+
+Share repurchases
+
+4.3
+
+n/a $6.6bn left at 30 Sep
+
+Debt at period end
+
+49.5
+
+42.5 end-2025 for the comparison
+
+Cash at period end
+
+4.9
+
+7.3 end-2025 for the comparison
+
+Sources: Eli Lilly Form 10-Q for the quarter to 30 September 2026 and Form 8-K of 7 December 2026, via SEC EDGAR. IPR&D per
+share is the sum of $0.52, $3.03 and $4.57 in the first three quarters.
+
+5.0 The Third Quarter and the 2026 Guide
+Q4 implied
+≈$24.3bn, +26%
+
+Raised four times
+
+The third quarter of 29 October beat Lilly’s own plan by enough to lift the revenue guide by $5.5
+billion at the midpoint, to $91-92 billion; it had started the year at $80-83 billion and been raised in
+April and August as well. Some of the quarter was one-off: about $900 million of benefits, chiefly
+$410 million of final Jardiance milestones and favourable revisions to rebate estimates. The guide
+implies fourth-quarter revenue of about $24.3 billion, 26% above a year earlier, a slowdown that the
+end of those benefits and lower prices explain. The performance margin, Lilly’s operating margin
+before acquired research, is now guided at 52.0-52.5%, against 46.0-47.5% in February. Earnings per
+share look flat only because of deals: non-GAAP guidance of $35.00-36.00 absorbs $8.12 a share of
+acquired research charges, without which it would be about $43.60.
+
+perf. margin
+46-47.5% → 5252.5%
+
+Exhibit 4. Lilly’s 2026 revenue guide at each report ($ billion, midpoint), against 2025 revenue
+100.0
+80.0
+
++$10bn
+in nine
+months
+
+91.5
+
+81.5
+
+83.5
+
+86.0
+
+Feb guide
+
+Apr guide
+
+Aug guide
+
+65.2
+
+60.0
+40.0
+20.0
+0.0
+
+2025 actual
+
+Oct guide
+
+Sources: Eli Lilly results releases of 4 February, 30 April, 5 August and 29 October 2026 via SEC EDGAR; midpoints of each range.
+Andra Markets arithmetic.
+
+Exhibit 5. Lilly’s revenue by quarter ($ billion), with the fourth quarter implied by the October guide
+25.0
+20.0
+
+23.0
+17.6
+
+19.3
+
+19.8
+
+Q4 2025
+
+Q1 2026
+
+Q4: about
+flat on Q3
+
+24.4
+
+24.3
+
+Q3 2026
+
+Q4 2026 implied
+
+15.0
+10.0
+5.0
+0.0
+
+Q3 2025
+
+Q2 2026
+
+Sources: Eli Lilly quarterly results releases via SEC EDGAR. Q4 2026 is the $91-92 billion guide midpoint less $67.17 billion reported
+for nine months; Andra Markets arithmetic, not company guidance for the quarter.
+
+6.0 Lilly Against Novo, and the Price
+Glemway
+approved 17 Dec
+
+Seven times the value
+
+The gap to Novo Nordisk widened again this year. At Friday’s closes Lilly was worth about $1.24
+trillion and Novo about $173 billion: Lilly is worth 7.2 times as much, against roughly 4.5 times at the
+end of 2025 on the same share counts; Lilly’s quarterly revenue is now twice Novo’s. Novo’s thirdquarter sales rose 4% at constant rates, it expects 2026 sales between 2% lower and 2% higher, and it
+cuts US list prices of Wegovy and Ozempic to $675 a month on 1 January (Andra Markets 2026-182).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELI LILLY IN 2026
+
+4 OF 6
+
+NVO −4.3%
+on 18 Dec
+
+The news since then is Novo’s: on 17 December the FDA approved Glemway, the CagriSema
+combination that produced 22.7% weight loss in its main trial, for launch in early January. Investors
+sold the news: the Novo ADR fell 4.3% the next day. Lilly’s answer, retatrutide, is due to be filed in the
+first quarter of 2027, and Lilly faces generic challenges to its tirzepatide patents filed in July, which it
+is fighting in court.
+Exhibit 6. Large drugmakers in 2026, price change to 18 December (%)
++45.3%
+
+Amgen
++29.2%
+
+Merck
+
++24.8%
+
+AbbVie
+Johnson & Johnson
+
++22.8%
+
+Eli Lilly
+
++22.4%
++15.0%
+
+XLV health-care fund
++6.7%
+
+S&P 500
+
++3.6%
+
+Pfizer
+−5.7%
+
+AstraZeneca (US listing)
+−16.1%
+
+Novo Nordisk B (DKK)
+Novo Nordisk ADR
+
+Lilly beats
+the sector,
+not the
+leaders
+
+−24.4%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance closes of 18 December 2026 against 31 December 2025 (Novo B shares against 30 December 2025, in kroner).
+AstraZeneca and the Novo ADR are US listings in dollars. Andra Markets arithmetic.
+
+37x guide
+30x before deals
+
+At $1,315 Lilly trades at 37.0 times the midpoint of its 2026 non-GAAP guide, 32.8 times if the third
+quarter’s research charges are added back and 30.1 times before all of this year’s. That compares with
+about 19 times for the health-care sector and about 12 times trailing earnings for Novo (Andra Markets
+2026-182). The premium buys growth no other large drugmaker offers: revenue up about 40% this year
+after 45% in 2025. It also makes Lilly an index heavyweight. It weighed 1.67% of the S&P 500 fund
+SPY on 18 December, the 11th-largest company and larger than JPMorgan, and 16.3% of XLV, so the
+health-care trade of 2026 has largely been a Lilly trade. The rotation of the past fortnight shows the
+other side: as investors returned to AI stocks, Lilly fell 7.9% from 7 December while the S&P 500 rose.
+We would own Lilly over Novo and over the sector: the volume is real, the margin is rising and the
+pipeline is deep. But at 37 times, the next leg needs the 2027 guide in February to show growth above
+20% after the price cuts; we would buy on weakness rather than at the record.
+
+1.67% of
+the S&P 500
+
+Exhibit D. Eli Lilly and Novo Nordisk at the closes of 18 December 2026
+
+Measure
+
+Eli Lilly
+
+Novo Nordisk
+
+$1,315.00, +22.4%
+
+DKK 272.95, −16.1%
+
+≈$1,237bn
+
+≈$173bn
+
+$24.4bn / +39%
+
+DKK 79.2bn / +4% CER
+
+2026 guidance
+
+revenue $91-92bn
+
+sales −2% to +2% CER
+
+Price / earnings
+
+37.0x 2026 guide
+
+≈12x trailing (11 Dec)
+
+retatrutide: filing Q1 2027
+
+Glemway: US launch Jan 2027
+
+1.67%, 11th
+
+not a member
+
+Share price, 2026 change
+Market value
+Third-quarter revenue / growth
+
+Next obesity launch
+Weight in S&P 500 (SPY)
+
+Sources: Yahoo Finance; Eli Lilly 8-K and 10-Q (940.7 million shares on the 10-Q cover, as in Andra Markets 2026-260); Novo Nordisk
+6-K of 14 and 17 December 2026 (4,402.9 million shares outside treasury); Novo results and P/E from Andra Markets 2026-182; SPY
+holdings of 18 December 2026. Kroner at 6.966 per dollar.
+
+7.0 What to Watch
+Q4 results:
+early Feb
+
+January for Novo, February for Lilly
+
+The next six weeks set the terms for 2027. Novo cuts its US list prices on 1 January and launches
+Glemway in the same month, so January’s prescription data will show whether the first new injectable
+in three years can take patients from Zepbound. Lilly reports its fourth quarter in early February, the
+date not yet confirmed, with its first 2027 guide, and plans to file retatrutide, which more than doubled
+the weight loss of Ozempic’s top dose in diabetes, in the first quarter. The arithmetic of the price is in
+Exhibit F. Underlying 2026 earnings, before acquired research, are about $43.62 a share at the guide
+midpoint; growth of 20% would give $52.34 in 2027, and at 25 times, a discount to today’s 30, the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELI LILLY IN 2026
+
+5 OF 6
+
++20% on $43.62
+= $52.34
+
+shares would be worth about $1,309, roughly where they trade. The stock already discounts 20%
+growth next year at a lower multiple; the upside needs either faster growth or a market willing to keep
+paying 30 times. A further risk is that the generic challenges to tirzepatide’s patents, now in court, set a
+date for copies earlier than the market assumes.
+Exhibit E. The calendar for Lilly shares
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Novo cuts Wegovy and Ozempic list prices to $675
+
+price pressure on Zepbound
+
+Early Jan 2027
+
+US launch of Novo’s Glemway (CagriSema)
+
+first new rival injectable
+
+Early Feb 2027
+
+Lilly Q4 2026 results and 2027 guide
+
+growth after the price cuts
+
+Q1 2027
+
+retatrutide filing with the FDA
+
+the next obesity drug
+
+Ongoing
+
+tirzepatide patent suits against generic filers
+
+the length of exclusivity
+
+20 Jan 2029
+
+end of the tariff exemption for MFN signers
+
+the price of the deal
+
+Sources: Novo Nordisk 6-K of 17 December 2026; Eli Lilly results releases and 10-Q; Andra Markets 2026-182 for the list prices and
+tariff terms. Lilly’s results date is expected, not announced.
+
+Exhibit F. What 2027 earnings growth and the multiple imply for the share price ($)
+
+2027 growth on $43.62
+
+2027 EPS
+
+At 25x
+
+At 30x
+
+At 35x
+
++15%
+
+50.16
+
+1,254
+
+1,505
+
+1,756
+
++20%
+
+52.34
+
+1,309
+
+1,570
+
+1,832
+
++25%
+
+54.53
+
+1,363
+
+1,636
+
+1,908
+
+Source: Andra Markets arithmetic, not a forecast or company guidance. $43.62 is the midpoint of Lilly’s 2026 non-GAAP EPS guide
+($35.50) plus $8.12 of acquired research charges booked in the first three quarters; 2027 assumes no such charges. Close of 18
+December: $1,315.00.
+
+reading: lilly sells more for less and the patients keep coming. own lilly
+over novo; buy the next dip, not the record, and let the february guide
+confirm 2027
+Methodology and Source Notes
+Method. This report is based on Eli Lilly’s quarterly results releases (8-K exhibit 99.1) from 30 October 2025 to 29 October 2026, its
+Form 10-Q for the quarter to 30 September 2026 and its Form 8-K of 7 December 2026, and Novo Nordisk’s Form 6-K
+announcements of 14 and 17 December 2026, all via SEC EDGAR; index weights are from the State Street SPY and XLV holdings
+files of 18 December 2026. Share prices are Yahoo Finance daily closes to Friday 18 December 2026. Secondary sources, not checked
+against primary documents: the Foundayo approval dates of 1 April, 11 December and 16 December and its launch price (NPR,
+BioPharma Dive and other press reports); the terms of the November 2025 agreement with the US government (Lilly release as
+reported by AJMC and others); the reason for the April low (press reports of prescription data); Novo’s third-quarter figures, list-price
+cut and P/E, the tariff terms and Medicare start date, all as reported in Andra Markets 2026-182. Market values use 940.7 million Lilly
+shares on the 10-Q cover, which include shares held in an employee benefit trust; on the 894 million shares in Lilly’s guidance the
+value would be about $1.18 trillion. Ratios to Novo at the end of 2025 use today’s share counts and are approximate. Price-to-earnings
+ratios use the midpoint of Lilly’s 2026 non-GAAP guidance. Data as of 21 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Eli Lilly and Company (8-K, 10-Q via SEC EDGAR); Novo Nordisk (6-K via SEC EDGAR); State Street SPDR
+holdings; Yahoo Finance; NPR; BioPharma Dive; AJMC; Andra Markets 2026-25, 2026-182 and 2026-260.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELI LILLY IN 2026
+
+6 OF 6

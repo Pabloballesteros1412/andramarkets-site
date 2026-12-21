@@ -1,0 +1,852 @@
+Andra Markets · Global Markets Research
+Equities · India
+
+Thematic Research
+
+Report No. 2026-264 · Wednesday, 16 December 2026
+
+Analysis · Indian equities and the rupee in 2026, closes of Tuesday 15 December
+
+Foreign Money Out, Household
+Money In: Indian Equities and
+the Rupee in 2026
+Foreign investors took more than ₹2.9 lakh crore out of Indian shares in the first ten
+months of 2026, and the Nifty 50 ended the period almost exactly where it began the year.
+Monthly savings plans put in more than they took out. This report follows the two flows,
+sets India’s price against the rest of the emerging world, and reads the RBI’s two hikes, the
+rupee, the earnings recovery and a record year for listings.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Nifty 50 closed at 25,900.60 on Tuesday 15 December, 0.9% below the end
+FPI Jan-Oct
+−₹2.95 lakh cr
+
+premium to EM
+139%
+
+of 2025 and 1.6% under the record close of 26,328.55 it set on the second trading day of the year; the
+Sensex, at 84,459.91, is also down 0.9%. In between it fell 15.6% as foreign investors sold a net ₹2.95
+lakh crore of shares from January to October, a record. Indian households bought what foreigners sold:
+systematic investment plans brought ₹3.48 lakh crore into mutual funds in eleven months, and foreign
+ownership fell to a 21-year low of 14.7%. November turned the flow, with a record ₹1.56 lakh crore of
+foreign buying, and the rupee recovered to 91.98 per dollar from a record low of 96.78, helped by two
+RBI hikes to 6.00% and $126 billion of non-resident deposits. Nifty 50 profits rose 24.8% in the
+September quarter, but the index now costs 18.8 times forward earnings, 139% more than emerging
+markets as a whole. Our reading: the domestic bid has made India a market foreigners can leave
+without breaking it, and too expensive for them to chase back.
+Nifty 50, 15 Dec close
+
+25,900.60
+−0.9% in 2026; −3.2% in
+dollars
+
+FPI equity flows, 2026
+
+SIP inflows, Jan-Nov
+
+to 14 Dec (NSDL); −₹2.95
+lakh cr to Oct
+
+₹31,965 cr in Nov (AMFI)
+
+−₹1.19 lakh cr
+
+₹3.48 lakh cr
+
+Nifty −0.9%
+in 2026
+
+SIPs
++₹3.48 lakh cr
+
+Rupee per dollar
+
+91.98
+−2.3% in 2026; record
+low 96.78, 8 Oct
+
+Exhibit 1. The Nifty 50 in rupees and in dollars, and emerging-market equities, in 2026 (31 December 2025 = 100;
+lower panel: the rupee against the dollar since the end of 2025, %)
+NIFTY 50, INR (R1) 99
+
+NIFTY 50, USD (R1) 97
+
+EM EQUITIES, USD (R1) 100
+
+EM led by Korea, then gave it back
+
+140
+
+8 Oct low:
+Nifty 22,232,
+rupee 96.78
+
+120
+100
+99
+100
+97
+
+80
+
+March: a record month of FPI selling
+
+the October low
+
+Rupee vs 31 Dec 2025 (%)
+
+rupee −7.2%
+at worst
+
+0
+
+−5
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-15DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^NSEI; EEM, the iShares MSCI Emerging Markets ETF, in dollars), 31 December 2025 to 15
+December 2026; the 15 December Indian close is Yahoo’s previous-close field. Rupee: Yahoo hourly quotes at the New York close, as in
+Andra Markets 2026-176. Lower panel positive = stronger rupee. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDIA IN 2026
+
+1 OF 6
+
+1.0 A Flat Year With a Deep Middle
+record close
+26,328.55,
+2 Jan
+
+Bank Nifty
++7.6%
+
+Down 15.6%, then back
+
+The Nifty’s year has a flat start and finish and a deep middle. The index set its record close of
+26,328.55 on 2 January and fell through the spring, when the Iran war lifted oil and US yields and
+foreign investors sold a record ₹1.18 lakh crore of shares in March alone. It never quite recovered
+before a second leg in September and early October, as the Fed began to hike and the RBI followed on
+7 October; the low, 22,231.80, came the next day, 15.6% below the record. Since then the index has
+risen 16.5%, and on Tuesday it stood 0.9% below the level at which it began the year. A flat year in
+rupees is a loss in dollars: the rupee is 2.3% weaker, so a dollar investor in the Nifty is down 3.2%,
+against a small gain for emerging-market equities as a whole.
+Underneath, the year split by sector. Banks led: the Bank Nifty is up 7.6%, ICICI Bank 24.2% and
+State Bank of India 14.0%, helped by credit growth near 20% and by rate rises that lift what they earn
+on loans faster than what they pay on deposits. The losers were the companies most exposed to the
+wider world. The Nifty IT index is down 10.6%, with Infosys 27.9% and TCS 18.0% lower, as
+investors priced the risk that coding agents replace the work Indian services firms sell; Reliance
+Industries is down 19.1% and ITC 25.8%, the latter after a new excise duty on cigarettes at the turn of
+the year. The index’s flat year is a rise in domestic lenders offset by a fall in exporters and two
+heavyweights. HDFC Bank, the largest stock, is down 11.8%.
+
+since 8 Oct:
+Nifty +16.5%
+
+IT −10.6%;
+Infosys −27.9%
+
+Exhibit 2. Change in 2026 to 15 December: Indian indices and stocks, the rupee and other markets (%)
+
++24.2%
+
+ICICI Bank
++18.9%
+
+Korea (KOSPI)
+
++14.0%
+
+State Bank of India
++7.6%
+
+Nifty Bank
+
++4.4%
+
+Nifty Midcap Select
+
++0.7%
+
+S&P 500
+
++0.1%
+
+EM equities (EEM, $)
+−0.9%
+
+Sensex
+
+−0.9%
+
+Nifty 50
+
+−2.3%
+
+Rupee vs dollar
+
+−3.2%
+
+Nifty 50 in dollars
+
+exporters and
+heavyweights
+
+−10.6%
+
+Nifty IT
+
+−11.8%
+
+HDFC Bank
+
+−13.7%
+
+Hong Kong (Hang Seng)
+−19.1%
+
+Reliance Industries
+Infosys
+
+Korea and
+Taiwan: the AI
+markets
+
++24.6%
+
+Taiwan (TAIEX)
+
+−27.9%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Source: Yahoo Finance closes, 31 December 2025 to 15 December 2026, prices in local currency except EEM and the Nifty in dollars; the
+rupee is the change in its value against the dollar at New York closes (positive = stronger). The Nifty Midcap Select index is
+^NSEMDCP50. Andra Markets arithmetic.
+
+2.0 Two Flows
+2025: −₹1.66
+lakh cr
+
+Foreigners sold, savers bought
+
+The selling was the largest on record. NSDL’s daily figures show foreign portfolio investors took a net
+₹2.95 lakh crore out of Indian equities from January to October, more than the ₹1.66 lakh crore of the
+whole of 2025, which was itself a record. They sold in seven of those ten months, and most in March
+(₹1.18 lakh crore) and April (₹60,847 crore). The reasons were global: US ten-year yields above 5%, a
+dollar at a 21-month high (Andra Markets 2026-194) and an AI rally that India, with few listed chip or
+hardware companies, could not offer. Then the flow turned. In November foreigners bought a record
+₹1.56 lakh crore, more than twice the previous monthly high, as the AI trade broke and Korea fell
+(Andra Markets 2026-176), and they added ₹19,237 crore in December to the 14th. For the year to date
+the outflow is ₹1.19 lakh crore, smaller than 2025’s but only because of one month.
+The balance of payments tells the same story in dollars. The RBI’s figures show a net portfolio outflow
+of $10.6 billion from April to October, at a time when the current account was already $44.5 billion in
+deficit, and it was money from Indians abroad, not foreign equity investors, that filled the gap (section
+3.0). Because foreigners sold into steady domestic buying, their share of the market fell to 14.7% by
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDIA IN 2026
+
+2 OF 6
+
+Nov: +₹1.56
+lakh cr, a record
+
+September, the lowest in 21 years, so each further crore of foreign selling now moves the index less
+than it once did.
+Exhibit 3. Foreign portfolio investors’ net purchases of Indian equities and household SIP contributions to mutual
+funds, by month of 2026 (₹ thousand crore)
+FPI net purchases of equities
+
+SIPs: ₹29.8k cr
+to ₹32.5k cr,
+every month
+
+SIP contributions
+156
+
+150
+
+the AI trade breaks
+
+100
+50
+
+31
+
+23
+
+32
+
+30
+
+31
+
+32
+
+31
+
+20
+
+32
+
+32
+
+30 32
+
+32
+
+32
+
+Oct
+
+Nov
+
+0
+−50
+
+−33
+
+−36
+
+−36
+
+−49
+
+−61
+
+−35
+
+−100
+−118
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Sources: NSDL daily FPI equity figures summed by month (stock exchange and primary market), as compiled by FinBizNet; AMFI and
+Crisil Intelligence, AMFI Monthly Notes, for SIP contributions (including domestic fund-of-funds). December is excluded: FPIs bought
+₹19,237 crore to 14 December and AMFI’s December data are due in January.
+
+FPI share
+14.7%, a
+21-year low
+
+Nov equity
+funds: +₹6,929
+cr,
+−79%
+
+What kept the market from following foreign money down was Indian money. Contributions to
+systematic investment plans, the monthly debits that most Indian savers use to buy funds, never fell
+below ₹29,845 crore a month and peaked at a record ₹32,490 crore in September; from January to
+November they came to ₹3.48 lakh crore, more than the foreign selling. Net inflows into equity funds
+were ₹3.13 lakh crore over the same months. The result is a change of owner. NSE’s ownership tracker
+puts foreign investors at 14.7% of the listed market at the end of September, a 21-year low, and
+domestic institutions at 19.6%, a record 4.9 points more, with mutual funds alone at 11.8%. India’s
+stock market is now owned more by Indian savers than by foreign funds, and that is why a record
+outflow cost the index only 15.6% at its worst.
+The domestic bid is not unlimited, and November showed its edge. As foreigners poured in, Indian
+investors took profits: net inflows into equity funds fell 79% to ₹6,929 crore, the lowest of the year,
+because redemptions rose to ₹49,156 crore while SIP contributions slipped 0.6% to ₹31,965 crore.
+About 49.6 lakh new SIPs were opened and 50.9 lakh stopped or matured, and NSE says domestic
+institutions as a group were net sellers. The two flows are partly one trade: when foreigners buy, Indian
+funds and their clients sell to them. That is healthy for prices, but it means the next foreign exit will
+meet savers who have just been paid to take some money off the table.
+Exhibit A. Who bought and who sold Indian equities
+
+Flow or holding
+FPI net equity flows (NSDL)
+FPI flows, November
+
+2025
+−₹1.66 lakh cr
+−₹3,765 cr
+
+2026 Note
+−₹1.19 lakh cr 2026 to 14 Dec; −₹2.95 lakh cr to Oct
++₹1.56 lakh cr monthly record
+
+SIP contributions, Jan-Nov
+
+₹3.04 lakh cr
+
+₹3.48 lakh cr
+
++8.6% y/y in Nov
+
+Equity fund net inflows, Jan-Nov
+
+₹3.22 lakh cr
+
+₹3.13 lakh cr
+
+Nov: ₹6,929 cr, −79% m/m
+
+FPI share of NSE market value
+
+14.7% Sep 2026, a 21-year low
+
+Domestic institutions’ share
+
+19.6% mutual funds 11.8%, a record
+
+Sources: NSDL daily FPI data as compiled by FinBizNet; AMFI monthly reports and Monthly Notes (2025 SIP total summed from AMFI’s
+monthly figures; equity fund flows are open-ended equity schemes, AMFI sub-total II); NSE Market Pulse, November 2026 (ownership as
+at 30 September 2026). Andra Markets arithmetic.
+
+3.0 The Rupee and the RBI
+repo 5.25%
+→ 6.00%
+
+Two hikes and a deposit drive
+
+The rupee had its worst stretch in years and then its best month in eight. On our New York-close series
+it weakened from 89.83 per dollar at the end of 2025 to a record 96.78 on 8 October, the day after the
+RBI’s first hike since 2023, and has since recovered 5.2% to 91.98. The RBI raised the repo rate by a
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDIA IN 2026
+
+3 OF 6
+
+DIIs 19.6%,
++4.9 pts on
+foreigners
+
+redemptions
+
+₹49,156 cr
+
+quarter point in October and by half a point on 4 December, to 6.00%, because inflation broke its 6%
+ceiling (Andra Markets 2026-176). The figures since have backed it: consumer prices rose 6.17% in
+November, from 6.09% in October, with food at 9.04% and onions up 118%, according to the statistics
+ministry. A real policy rate slightly below zero still leaves room for one more step; the committee
+meets again on 3 to 5 February.
+
+CPI Nov
+6.17%
+
+Exhibit 4. Rupees per US dollar since January 2025 (INR; a higher line is a weaker rupee)
+USD/INR (R1) 92.0
+
+8 Oct: 96.78, a record
+
+−4.7% in 2025
+
++5.2% since
+the record low
+
+97.5
+95.0
+92.5
+92.0
+90.0
+87.5
+
+7 Oct and 4 Dec: hikes to 6.00%
+
+85.0
+
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+YAHOO FINANCE, NEW YORK CLOSE, 01JAN2025-15DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance hourly quotes at the New York close, 1 January 2025 to 15 December 2026 (Yahoo’s daily currency bars are
+stamped a day late). RBI repo-rate dates from RBI policy statements.
+
+NRI deposits
++$126.3bn,
+Apr-Oct
+
+The hikes were not the only support. The RBI’s monthly balance of payments shows the current
+account deficit at $44.5 billion from April to October, slightly wider than a year earlier, with portfolio
+investors taking out $10.6 billion and companies repaying $46.4 billion of foreign loans. What filled
+the gap was $126.3 billion of non-resident Indian deposits, gathered through the FCNR(B) deposit
+mobilisation earlier in the year. That money let the central bank rebuild its reserves, which stood at
+$698.6 billion on 4 December, $11.3 billion more than a year earlier. The rupee was defended with
+borrowed dollars as well as higher rates, and those deposits will one day be repaid; for now they leave
+the RBI with more firepower than at any time this year.
+
+reserves
+$698.6bn,
+4 Dec
+
+Exhibit B. The macro behind the rupee
+
+Indicator
+
+Latest Period
+
+Repo rate
+
+6.00% 4 Dec 2026, +50 bp
+
+CPI inflation
+
+6.17% November
+
+Real GDP growth
+
+7.9% Jul-Sep 2026
+
+7.8% Apr-Jun
+
+Current account
+
+−$44.5bn Apr-Oct 2026
+
+−$42.7bn a year earlier
+
+NRI deposits, net
+
++$126.3bn Apr-Oct 2026
+
++$8.4bn a year earlier
+
+FX reserves
+
+$698.6bn 4 Dec 2026
+
++$11.3bn on a year
+
+USD/INR
+
+Earlier
+5.25% to Sep
+6.09% Oct; 2.75% Jan
+
+91.98 15 Dec, NY close
+
+96.78 on 8 Oct
+
+Sources: RBI (policy rates; press release of 10 December 2026 on the October balance of payments; Weekly Statistical Supplement of 11
+December); MoSPI (CPI, 12 December; GDP, 30 November, via Andra Markets 2026-176); Yahoo Finance for the rupee.
+
+4.0 Earnings and the Price
+PAT +24.8%,
+sales +21.9%
+
+Profits came back; so did the premium
+
+The earnings recovery is real. NSE’s review of the September quarter shows Nifty 50 companies
+growing net profit by 24.8% from a year earlier, after 11.8% in the June quarter and 4.2% a year ago,
+on sales up 21.9%, the fastest in sixteen quarters. Energy, financials and materials provided over 70%
+of the increase, helped by refining margins and metal prices, but this was not only commodities:
+excluding energy and financials, profits rose 25.5%, and carmakers drove a 64.4% gain in consumer
+discretionary. The weak spots are consumer staples, down 3.2%, and health care, down 12.4%.
+Margins did not do the work; volumes and prices did, and the EBITDA margin of the non-financial
+Nifty companies was 51 basis points lower than a year earlier, which matters if inflation keeps rising.
+Financials, the largest weight in the index, grew profits 16.1% and IT services 9.3%, which is why the
+banks led the index and IT lagged it.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDIA IN 2026
+
+4 OF 6
+
+Q1: +11.8%
+Q2 FY26: +4.2%
+
+Exhibit 5. Nifty 50 net profit growth by sector, July to September 2026 (% change from a year earlier)
+Industrials
+
++66.0%
+
+Consumer discretionary
+
++64.4%
++40.5%
+
+Energy
++27.6%
+
+Utilities
+Communication services
+
++25.9%
+
+Nifty 50
+
++24.8%
++16.1%
+
+Financials
++9.3%
+
+Information technology
+−3.2%
+
+Consumer staples
+Health care
+
+ex energy and
+financials:
++25.5%
+
++52.0%
+
+Materials
+
+−12.4%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: NSE Market Pulse, November 2026, Table 38 (CMIE Prowess, LSEG Workspace, NSE EPR), companies in the Nifty 50 at the end
+of each quarter.
+
+18.8x vs
+15-year avg
+17.2x
+
+The market has already paid for it. NSE puts the Nifty at 18.8 times its next twelve months’ earnings in
+November, up from 17.2 at the end of September and above its fifteen-year average of 17.2, and at 2.8
+times book value against an average of 2.6. Against other emerging markets the gap is the widest NSE
+has measured: MSCI India traded at a 139% premium to MSCI Emerging Markets on a forward priceearnings basis on 18 November, against 108% in August, 92% in mid-October and a fifteen-year
+average of about 59%. Part of that is the other side’s doing. Korea and Taiwan’s memory and chip
+makers expect profits that make their markets look cheap. India is not expensive against its own
+history so much as against an emerging world priced for an AI boom, but a foreign fund choosing
+between them sees the gap first.
+Exhibit 6. India’s valuation premium to emerging markets: MSCI India’s 12-month forward P/E relative to MSCI
+Emerging Markets (%)
+160%
+139%
+
+140%
+120%
+
+premium:
+92% mid-Oct
+→ 139%
+
++80 pts over
+the average
+
+108%
+92%
+
+100%
+80%
+60%
+
+59%
+
+40%
+20%
+0%
+
+15-year average
+
+August 2026 high
+
+14 October 2026
+
+18 November 2026
+
+Source: NSE Market Pulse, November 2026 (LSEG Workspace, NSE EPR). The August figure is the near two-year high cited by NSE; one
+standard deviation above the 15-year mean is about 79%.
+
+5.0 The Listings Boom
+Jio ₹30,188 cr,
+the largest ever
+
+Record money raised, mostly at home
+
+The same domestic money has carried a record year for new listings. Eighteen companies raised
+₹45,793 crore on NSE’s main board in October, the most in any month, led by Jio Platforms, whose
+₹30,188 crore offering replaced Hyundai Motor India as the country’s largest. In the fiscal year to
+October, 88 companies raised about ₹1.15 lakh crore, some 13 listings a month against 9 a year earlier,
+and 64% of the money was new capital rather than sales by existing owners. For the calendar year,
+PRIME Database counts about ₹1.78 lakh crore from 124 companies, against ₹1.76 lakh crore in 2025,
+with the National Stock Exchange’s own ₹22,563 crore listing second and SBI Funds Management’s
+₹9,795 crore third. Record supply in a year of record foreign selling shows how deep the local bid has
+become.
+
+6.0 Our Reading
+prefer banks
+over IT
+
+Resilient, not cheap
+
+2026 settled an old question about India: the market no longer depends on foreign money. A record
+outflow, a record-weak rupee and two rate hikes left the Nifty within 1% of where it started, because
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Oct: ₹45,793 cr,
+a monthly record
+
+INDIA IN 2026
+
+5 OF 6
+
+watch: SIP
+stoppages
+
+Indian households kept buying through every month of it. That resilience is the case for owning India,
+and the 139% premium is the case for not chasing it. We prefer the banks, which gain from higher rates
+and 20% credit growth, to IT services, whose earnings risk is structural and whose rally since July has
+been about relief. We expect the rupee to hold between 91 and 94 while the RBI stays ready to hike
+again and NRI deposits sit in its reserves, and one more quarter-point rise in February if inflation stays
+above 6%.
+Three things would change that view. A sustained fall in SIP contributions, or a second month in which
+more plans stop than start, would remove the floor that held the market this year; November was the
+first warning. A rebound in AI hardware would pull foreign money back to Korea and Taiwan. And the
+US Section 301 notice, with duties of up to 25% on Indian goods and hearings from 25 January, would
+hit exactly the exporters that have already led the market down. None of these is likely to break the
+domestic bid, but each would make the premium harder to defend.
+Exhibit C. What to watch, December 2026 to February 2027
+
+Date
+
+Event
+
+Why it matters
+
+18 Dec
+
+Minutes of the December MPC
+
+how many members want more
+
+Early Jan
+
+NSDL December FPI flows
+
+does November’s buying last?
+
+12 Jan
+
+December CPI
+
+a third print above 6%
+
+Late Dec
+
+RBI Financial Stability Report
+
+bank asset quality after the hikes
+
+Mid-Jan
+
+TCS, Infosys, HDFC Bank results
+
+AI revenue and credit costs
+
+25 Jan
+
+USTR Section 301 hearings begin
+
+the tariff on Indian goods
+
+1 Feb
+
+Union Budget for 2027-28
+
+the fiscal path and capital-gains tax
+
+3-5 Feb
+
+RBI policy meeting
+
+a third hike, or a pause at 6%
+
+Sources: RBI; MoSPI release calendar; AMFI; USTR notice of 25 November 2026 (via Andra Markets 2026-176); company calendars.
+Dates other than the RBI and the Budget are indicative.
+
+reading: foreigners sold a record, households bought more, and the nifty
+barely moved. own india for its domestic bid, banks over IT; at 139%
+over EM, don’t chase the premium
+Methodology and Source Notes
+Method. Index and share prices are Yahoo Finance daily closes; 15 December Indian closes are Yahoo’s previous-close field read on
+16 December, and returns are price returns from 31 December 2025. The rupee uses Yahoo hourly quotes at the New York close,
+because Yahoo’s daily currency bars are stamped a day late; the 14 and 15 December values are the last quotes before 21:00 UTC. FPI
+flows are NSDL’s daily equity figures summed by month as compiled by FinBizNet, because NSDL’s own site did not respond; Andra
+Markets 2026-176 reported November’s inflow as ₹1.54 lakh crore from early press counts, and the 2025 total of ₹1.66 lakh crore
+matches NSDL’s published year. SIP and fund-flow figures are from AMFI’s monthly reports and Monthly Notes. Valuation,
+ownership, earnings and IPO figures to October are from NSE Market Pulse, November 2026; policy, reserves and balance-ofpayments figures from the RBI; CPI from MoSPI. Not checked against a primary source: calendar-year IPO totals and the non-Jio
+issue sizes (PRIME Database via Univest) and the US tariff proposal (via Andra Markets 2026-176). Calculations marked Andra
+Markets arithmetic use rounded published figures. Data as of 16 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Reserve Bank of India; Ministry of Statistics and Programme Implementation; NSDL (via FinBizNet); AMFI and
+Crisil Intelligence; National Stock Exchange of India, Market Pulse; PRIME Database (via Univest); Yahoo Finance; Andra Markets
+2026-173, 2026-176 and 2026-194.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDIA IN 2026
+
+6 OF 6
+
+what would
+change our view

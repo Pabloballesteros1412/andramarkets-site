@@ -1,0 +1,935 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+Rates · Euro Area
+
+Report No. 2026-276 · Monday, 21 December 2026
+
+Analysis · ECB Governing Council, 17 December
+
+A Third Hike, No Promise: The
+ECB Goes to 2.75% and Sees
+Inflation at 3.1% Next Year
+The European Central Bank raised its deposit rate to 2.75% on Thursday, as every
+economist expected, and its staff lifted their inflation forecast for 2027 from 2.5% to 3.1%.
+Christine Lagarde refused to promise a fourth hike or to rule one out. This report reads the
+decision, the projections, the press conference, the Bund and the spreads, the euro and
+what money markets now price for 2027.
+Global Markets Research · European Economics Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Governing Council raised its three key rates by 25 basis points on 17
+
+‘a cloud of
+uncertainty’
+
+December, taking the deposit rate to 2.75% from 23 December, its third increase of 2026. Eurosystem
+staff now see headline inflation at 3.1% in both 2026 and 2027, 2.3% in 2028 and 2.0% only in 2029,
+with core inflation rising to 2.8% next year. Lagarde spoke of ‘a cloud of uncertainty’ and said the
+Council would not pre-commit, yet the projections leave room for one more move. Markets took the
+hint: the two-year Bund rose 10 basis points to 3.03% between Wednesday and Friday, the ten-year 8
+to 3.25%, and the €STR forward curve now peaks at about 3.0% in the autumn of 2027. Spreads
+narrowed, France to 135 basis points. The euro, at $1.0704 on the ECB’s fixing, is at its lowest since
+March 2025. The hike was priced; the forecasts were not. We expect one more increase, to 3.00%, in
+March, under a new president.
+ECB deposit rate
+
+Staff HICP forecast, 2027
+
+2-year Bund, 18 Dec
+
+EUR/USD, ECB fixing
+
+2.75%
+
+3.1%
+
+3.03%
+
+1.0704
+
++25bp, effective 23 Dec;
+MRO 2.90%
+
+September: 2.5%; core
+2.8%
+
++10bp from 16 Dec;
++92bp in 2026
+
+18 Dec; lowest since 5 Mar
+2025
+
+Exhibit 1. The two-year and ten-year Bund, the ECB deposit rate and €STR since January 2025 (%), with the twoyear yield minus the deposit rate below (bp)
+BUND 10Y (R1) 3.25
+
+BUND 2Y (R1) 3.03
+
+€STR (R1) 2.45
+
+ECB DEPOSIT (R1) 2.50
+
+2025: cuts priced; 2026: hikes priced
+
+3.50
+3.25
+3.03
+3.00
+2.50
+2.50
+2.45
+
+2.00
+
+2y − DFR:
+−101 → +101
+→ +53bp
+
+100
+
+2-year Bund minus deposit rate (bp)
+
+0
+−100
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+BUNDESBANK, ECB, DAILY, 02JAN2025-18DEC2026
+
+Andra Markets
+
+Sources: Deutsche Bundesbank, term structure of listed Federal securities (Svensson method), daily, 2 January 2025 to 18 December
+2026; ECB Data Portal (deposit facility rate, €STR). The deposit rate rises to 2.75% on 23 December. Lower panel: Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A THIRD HIKE, NO PROMISE
+
+1 OF 6
+
+3rd hike
+of 2026
+
+2y +10bp
+10y +8bp
+
+2y prices
+one more hike
+
+1.0 The Decision
+DFR 2.75%
+MRO 2.90%
+MLF 3.15%
+
+Priced, and still not the end
+
+The decision was the one all 73 economists in the Reuters poll of 9 December expected (Andra
+Markets 2026-160). The Governing Council raised the deposit facility rate to 2.75%, the main
+refinancing rate to 2.90% and the marginal lending rate to 3.15%, with effect from 23 December: a
+third quarter-point increase after June and September, and the highest deposit rate since March 2025.
+The reasoning was about energy. ‘The energy shock that started in March has proved more persistent’,
+the statement said, and the hike ‘will help to contain the pass-through from higher energy prices to
+broader inflation’. The words that matter for 2027 were the ones that did not change: decisions will be
+taken meeting by meeting and the Council is ‘not pre-committing to a particular rate path’.
+Quantitative tightening continues at its ‘measured and predictable pace’, and the Transmission
+Protection Instrument remains on the shelf.
+
+‘not precommitting’
+
+Exhibit A. The ECB’s key rates and the market on the day
+
+Item
+
+Before
+
+After
+
+Deposit facility rate
+
+2.50%
+
+2.75%
+
++25bp from 23 December
+
+Main refinancing rate
+
+2.65%
+
+2.90%
+
++25bp spread to DFR 15bp
+
+Marginal lending rate
+
+2.90%
+
+3.15%
+
++25bp
+
+€STR fixing, 16 and 18 Dec
+
+2.443%
+
+2.447%
+
++0.4bp moves on 23 Dec
+
+Fed funds upper bound minus DFR
+
+175bp
+
+150bp
+
+−25bp Fed at 4.25%
+
+2
+
+3
+
+Hikes in 2026
+
+Change Note
+
+June, September, December
+
+Sources: ECB press release, 17 December 2026; ECB Data Portal (€STR); Federal Reserve via Andra Markets 2026-154. Andra Markets
+arithmetic.
+
+1.5 The Projections
+2027: 2.5 → 3.1
++0.6pp
+
+3.1% in 2027, target in 2029
+
+The projections, which run to 2029 for the first time, did the work the statement avoided. Headline
+inflation is now seen at 3.1% in 2027, up from 2.5% in September, and 2.3% in 2028, up from 2.1%; it
+reaches 2.0% only in 2029. Inflation is expected to peak at 3.9% in the first quarter of 2027 and to fall
+to 2.4% by the fourth. The core rate, excluding energy and food, rises from 2.4% this year to 2.8%
+next, before easing to 2.4% and 2.3%, which is the second-round story the hawks were waiting for.
+Staff put the indirect effects of the energy shock at 0.3 points of inflation in 2027 and the second-round
+effects at 0.1 point a year. The assumptions explain most of the revision: oil at $104.2 a barrel in the
+fourth quarter, about 20% above September’s, gas prices for 2027 up 57% and a euro assumed at
+$1.10, 5.1% weaker. Growth was raised to 1.1% for 2026 and held at 1.4% for each later year.
+Exhibit 2. Eurosystem and ECB staff projections for headline and core inflation, September and December 2026 (%
+a year)
+September
+
+December
+
+3.5
+3.0
+
+3.0
+
+3.1
+
+3.1
+2.8
+2.5
+
+2.5
+
+2.5
+2.3
+
+2.6
+2.4
+
+2.3
+
+2.4
+
+2.1
+
+2.0
+1.5
+1.0
+0.5
+0.0
+
+Headline 2026
+
+Headline 2027
+
+Headline 2028
+
+Core 2026
+
+Core 2027
+
+Core 2028
+
+Sources: ECB staff macroeconomic projections, September 2026; Eurosystem staff macroeconomic projections, December 2026 (Table 1).
+Core excludes energy and food.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A THIRD HIKE, NO PROMISE
+
+2 OF 6
+
+peak 3.9%
+Q1 2027
+
+core 2027:
+2.6 → 2.8
+
+Exhibit B. The December projections in full, with revisions from September
+
+Measure
+
+2026
+
+2027
+
+2028
+
+2029
+
+Rev. 2027
+
+Rev. 2028
+
+HICP inflation
+
+3.1%
+
+3.1%
+
+2.3%
+
+2.0%
+
++0.6
+
++0.2
+
+HICP excl. energy and food
+
+2.4%
+
+2.8%
+
+2.4%
+
+2.3%
+
++0.2
+
++0.1
+
+Real GDP growth
+
+1.1%
+
+1.4%
+
+1.4%
+
+1.4%
+
+0.0
+
+−0.1
+
+Unemployment rate
+
+6.4%
+
+6.4%
+
+6.3%
+
+6.0%
+
++0.3
+
++0.4
+
+Brent oil, $ a barrel (assumed)
+
+96.0
+
+83.0
+
+73.8
+
+71.2
+
++6.4%
+
++0.4%
+
+USD per EUR (assumed)
+
+1.15
+
+1.10
+
+1.10
+
+1.10
+
+−5.1%
+
+−5.1%
+
+Three-month Euribor (market)
+
+2.4%
+
+3.2%
+
+3.1%
+
+3.1%
+
++0.2
+
++0.2
+
+Source: Eurosystem staff macroeconomic projections for the euro area, December 2026, Tables 1, 2 and A; cut-off for technical
+assumptions 27 November 2026. Revisions in percentage points, or per cent for levels.
+
+2.0 The Press Conference
+r*: 2.5,
+2.75 ‘or a
+little north’
+
+Lagarde’s second-to-last
+
+Lagarde’s answers leaned dovish where the projections leaned hawkish. There was ‘a very strong sense
+of how much uncertainty we are facing’, she said; ‘we are really under a cloud of uncertainty’, and that
+argued for staying ‘data-dependent’ with a ‘measured approach’. Asked whether policy was now
+restrictive, she placed the neutral rate at ‘2.5 or 2.75 or a little north of that’ and called the stance ‘more
+of a borderline issue than a categorically restrictive’ one. She gave the market a reason to wait: oil and
+gas prices had fallen by ‘a matter of 15%’ since the 27 November cut-off, so the projections already
+looked stale. She also listed why core inflation was revised up: the energy shock, the weaker euro and
+‘policy-determined factors’ such as higher French social contributions, German health reforms and the
+ETS2 carbon market in 2028. The first quarter of 2027, with its wage settlements, ‘is going to help us
+cross-check’. Her next meeting, on 4 February, is her last; it was Isabel Schnabel’s last on Thursday.
+
+energy −15%
+since 27 Nov
+
+Exhibit C. What Lagarde said, and how we read it
+
+Topic
+
+Lagarde, 17 December
+
+Our reading
+
+Next step
+
+‘not pre-committing to a particular rate path’
+
+March open, not promised
+
+Uncertainty
+
+‘a cloud of uncertainty’
+
+a reason to pause, not to stop
+
+Neutral rate
+
+‘2.5 or 2.75 or a little north of that’
+
+2.75% is at neutral, not above
+
+Energy since cut-off
+
+down ‘a matter of 15%’
+
+the 2027 forecast is already high
+
+The euro
+
+‘it has an impact on inflation’
+
+a weaker euro keeps core up
+
+Wages
+
+first quarter will ‘cross-check’
+
+the March decision rests on pay deals
+
+Source: ECB, monetary policy statement and press conference transcript, 17 December 2026. Readings are the desk’s judgement.
+
+3.0 The Bund and the Spreads
+2s30s
+76 → 72bp
+
+1y 3.01%
+DFR 2.75%
+
+Front end up, periphery in
+
+The bond market read the projections rather than the press conference. On the Bundesbank’s curve the
+two-year Bund yielded 2.93% on Wednesday, the day before the meeting, and 3.03% on Friday, a rise
+of 10 basis points; the five-year rose 9, the ten-year 8 to 3.25% and the thirty-year 6 to 3.75%. That is a
+bear flattening, the shape of a market that expects more tightening, and it took the two-to-thirty-year
+spread back to 72 basis points. Reuters reported the Schatz up 9 basis points on Thursday alone. For
+the year the two-year is now 92 basis points higher and the ten-year 31, which reverses the five-month
+low of 3.081% that the ten-year touched on 16 December, according to Reuters (Andra Markets 2026267). Two days undid most of the December rally at the front end.
+The level says the same thing as the move. A one-year Bund at 3.01% and a two-year at 3.03% sit 26
+and 28 basis points above the new deposit rate, before the hike even takes effect on 23 December.
+Short German debt usually yields a little less than the expected policy rate, because it is the collateral
+every bank wants, so the gap is a fair measure of one more quarter-point increase priced within a year
+and little beyond it. In September, when the two-year stood 101 basis points over a 2.50% deposit rate,
+the market was pricing three or four.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A THIRD HIKE, NO PROMISE
+
+3 OF 6
+
+10y +31bp
+in 2026
+
+Exhibit 3. Change in Bund yields by maturity around the decision, 16 to 18 December 2026 (basis points)
+
+a bear
+flattener
+
+15
++10
+
+10
+
++9
+
++8
++6
+
++4
+
+5
+0
+
+1-year
+
+2-year
+
+5-year
+
+10-year
+
+30-year
+
+Source: Deutsche Bundesbank, term structure of listed Federal securities (Svensson method), residual maturities of 1 to 30 years. Andra
+Markets arithmetic.
+
+France
+150 → 135bp
+
+Higher German yields did not widen the spreads. On benchmark closes the French ten-year paid
+135 basis points over the Bund on Friday, against 137 on Wednesday and 150 on 23 November; Italy
+narrowed to 102 from 105 and Spain to 55 from 57. France’s 2027 budgets were adopted on the
+evening of 18 December, after the last four censure motions failed, so the year’s final political test
+passed (Andra Markets 2026-248). A hike that tightens spreads is the best outcome the ECB could
+have asked for: it can lean against inflation without testing the Transmission Protection Instrument,
+which France’s fiscal record would make contentious. The periphery is trading the end of the cycle, not
+its continuation.
+Exhibit 4. Ten-year spreads over Germany: France, Italy and Spain, daily, 23 November to 18 December 2026 (basis
+points)
+France
+
+Italy
+
+Spain
+
+140
+
+Italy 102
+Spain 55
+
+ECB week:
+all narrower
+
+135
+
+120
+100
+
+102
+
+France rallies most, 150 to 135
+
+80
+60
+
+55
+
+23 Nov
+
+30 Nov
+
+7 Dec
+
+14 Dec
+
+Source: Investing.com benchmark ten-year closes, a secondary source. Andra Markets arithmetic.
+
+3.5 The Euro
+−10.6% from
+28 Jan high
+
+A hike that did not help
+
+The euro ignored the hike. The ECB’s reference rate was $1.0704 on Wednesday, $1.0711 on Thursday
+and $1.0704 again on Friday, the lowest fixing since 5 March 2025 and 10.6% below the 2026 high of
+$1.1974 on 28 January. It has lost 1.4% since 10 December, when the preview of this meeting was
+written (Andra Markets 2026-160). The reason is across the Atlantic: the Federal Reserve raised its
+range to 4.00-4.25% on 9 December and pencils in two more increases for 2027 (Andra Markets 2026154), so even after Thursday the gap between the two policy rates is 150 basis points. Staff assume
+$1.10 for the projections; every cent below that adds to imported inflation, and Lagarde conceded that
+the depreciation ‘is one of the factors that has added to our inflation projections’. A weaker euro is now
+an argument for the March hike, not a consequence of it.
+
+Fed gap
+175 → 150bp
+
+Exhibit 5. EUR/USD, ECB reference rate, daily since January 2025
+USD per EUR
+1.20
+
+1.0704:
+lowest since
+March 2025
+
+2026 high 1.1974, 28 January
+
+1.15
+1.10
+
+staff assumption: $1.10
+
+1.05
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+1.07
+
+Jul 2026
+
+Oct 2026
+
+Source: ECB Data Portal, euro foreign exchange reference rates (US dollar), 2 January 2025 to 18 December 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A THIRD HIKE, NO PROMISE
+
+4 OF 6
+
+4.0 What €STR Prices for 2027
+peak ≈ 3.0%
+autumn 2027
+
+One more, then a plateau
+
+Money markets price one more hike and no more. The ECB’s own chart of the €STR forward curve,
+shown by chief economist Philip Lane in Dublin on 21 December with data to 18 December, rises from
+2.77% for March to about 3.00% in September 2027 and eases to about 2.84% by the end of 2028.
+Because €STR fixes about 6 basis points below the deposit rate, that is a deposit rate of roughly 3.00%
+to 3.05% at the peak: one more quarter-point step. Reuters put the extra tightening priced for 2027 at
+about 28 basis points after the decision, from 24 before, and the odds of a March move at around 80%.
+Before the October meeting the same curve peaked near 3.27%. The market has taken a hike out of
+2027 since October, and Thursday put none of it back. The Council’s own estimates of the neutral rate
+run from 1.75% to 2.75%, so a 3% deposit rate would be restrictive on any of them.
+
+≈ 28bp more
+in 2027
+
+Exhibit 6. The €STR forward curve before the September and October meetings and on 18 December 2026 (%)
+Pre-September
+
+Pre-October
+
+October:
+3.27% peak
+
+18 December
+
+3.40
+3.30
+3.22
+
+3.20
+
+3.10
+
+3.10
+3.00
+2.90
+
+2.84
+
+2.80
+
+one hike, then a slow drift lower
+
+2.70
+2.60
+
+Mar 27
+
+Jun 27
+
+Sep 27
+
+Dec 27
+
+Mar 28
+
+Jun 28
+
+Sep 28
+
+Dec 28
+
+Source: ECB, Philip R. Lane, ‘The December 2026 monetary policy decision’, 21 December 2026, slide 19 (LSEG, Bloomberg, ECB
+calculations). Values read from the chart by Andra Markets, to within about 0.02 points.
+
+4.5 Wages: The Cross-Check
+tracker
+2.3% → 2.7%
+
+2.7% in 2027, on a third of workers
+
+The data Lagarde said would decide March arrived the next morning. The ECB’s wage tracker,
+updated on 18 December with agreements signed to the end of November, shows negotiated wages
+rising 2.7% in 2027, up from 2.3% in 2026 on the headline measure, as the base effect of one-off
+payments made in 2024 fades; with one-offs left unsmoothed growth is 2.7% in both years, and
+excluding them 2.8% next year after 2.6%. That is not a wage-price spiral: it is close to what a 2%
+target and modest productivity gains allow. But it covers only 30.6% of employees for 2027, many
+agreements are due around the turn of the year, and staff project compensation per employee, which
+includes pay drift, at 3.4% this year and 3.7% in 2027. Belgian and French minimum wages are
+indexed to prices, which Lagarde cited as second-round effects written into law. Month by month the
+tracker peaks at 3.0% in March 2027, the month of the next projections, after being revised up for the
+first and third quarters.
+
+coverage
+30.6%
+
+Exhibit 7. The headline ECB wage tracker by period, 2026 and 2027 (% a year; forward-looking from January 2027)
+
+peak 3.0%
+March 2027
+
+3.5
+3.0
+
+2.8
+
+2.8
+
+2.5
+
+2.5
+2.0
+
+2.8
+
+1.8
+
+2.7
+
+2.8
+
+3.0
+
+2.8
+
+2.7
+
+2.5
+
+1.9
+
+1.5
+1.0
+0.5
+0.0
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Oct
+
+Nov
+
+Dec
+
+Jan 27
+
+Feb
+
+Mar
+
+Q2 27
+
+Q3 27
+
+Q4 27
+
+Source: ECB, ‘ECB wage tracker at 2.7% in 2027’, press release, 18 December 2026, Table 1. Periods as published; one-off payments
+smoothed over 12 months.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A THIRD HIKE, NO PROMISE
+
+5 OF 6
+
+Exhibit D. The calendar into the March meeting
+
+Date
+
+Event
+
+What to watch
+
+23 Dec
+
+Deposit rate moves to 2.75%
+
+€STR near 2.69%
+
+Early Jan
+
+December inflation flash (Eurostat)
+
+the start of the 3.9% peak
+
+Jan to Mar
+
+Wage settlements
+
+the ‘cross-check’ Lagarde asked for
+
+4 Feb 2027
+
+ECB meeting, Lagarde’s last
+
+a hold, and the language on March
+
+7 Feb 2027
+
+Hernández de Cos takes over
+
+first Spanish president
+
+18 Mar 2027
+
+ECB meeting, new projections
+
+the hike to 3.00% we expect
+
+Sources: ECB Governing Council meeting calendar for 2027; ECB press conference, 17 December 2026; Andra Markets 2026-160. The
+€STR level is Andra Markets arithmetic on the current spread to the deposit rate.
+
+5.0 Our Reading
+base case:
+3.00% in March
+
+One more, in March
+
+The ECB hiked and refused to say it was done, and its staff gave it every reason to go again: inflation
+of 3.9% in the first quarter, core rising to 2.8% and a target reached only in 2029. We expect a hold on
+4 February, Lagarde’s last meeting, and a final hike to 3.00% on 18 March, when new projections and
+the first wage deals are in hand. That is roughly what the €STR curve prices, so the front end has little
+to add: we see the two-year Bund between 2.9% and 3.2% into March. The risk to that view is energy.
+If oil and gas hold the 15% fall Lagarde described, the March projections will come down and the case
+for a fourth hike goes with them; a wage round above 3% would do the opposite. Spreads should stay
+near current levels while the cycle ends in an orderly way, and the euro needs the Fed to stop before it
+can recover. The end of the hiking cycle is close; it is not this meeting.
+Exhibit E. Three paths for the deposit rate into mid-2027, and what would trigger each
+
+Path
+
+Deposit rate, June 2027 Trigger
+
+Our odds
+
+One more hike, in March
+
+3.00% core near 2.8%, pay deals near 3%
+
+55%
+
+Hold at 2.75%
+
+2.75% energy stays 15% lower, growth slows
+
+30%
+
+Two more hikes
+
+3.25% gas shock this winter, euro below $1.05
+
+15%
+
+Source: Andra Markets judgement, set against the €STR forward curve of 18 December (Exhibit 6).
+
+reading: a hawkish forecast behind a cautious voice. one more hike, to
+3.00% in march under hernández de cos, then a long hold; the front
+end is priced, the euro waits on the fed
+Methodology and Source Notes
+Method. The decision, the monetary policy statement, the press conference transcript and the Eurosystem staff projections are from
+the ECB’s website (17 December 2026); the €STR forward curves are read from a chart in Philip Lane’s presentation of 21 December
+and are approximate. Bund yields are the Deutsche Bundesbank’s daily Svensson curve to 18 December; the deposit rate, €STR and
+the euro reference rate are from the ECB Data Portal. Daily benchmark yields for France, Italy, Spain and Germany are Investing.com
+closes, a secondary source; they differ by a few basis points from the Bundesbank curve. Secondary and not checked against a primary
+source: the Reuters reports on market pricing (about 28 basis points of tightening for 2027, odds of a March hike, the Schatz move on
+17 December), the Reuters poll of 9 December, the adoption of France’s budget on 18 December and the Fed figures, cited from Andra
+Markets 2026-154, 2026-160 and 2026-248. The March forecast and yield range are the desk’s judgement. Calculations marked Andra
+Markets arithmetic use rounded published figures. Data as of 21 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. European Central Bank (press release, monetary policy statement and transcript, staff projections, Data Portal,
+Lane presentation, meeting calendar); Deutsche Bundesbank; Investing.com; Reuters; Andra Markets 2026-142, 2026-154, 2026-160,
+2026-248 and 2026-267.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A THIRD HIKE, NO PROMISE
+
+6 OF 6
+
+risk: energy
+keeps falling

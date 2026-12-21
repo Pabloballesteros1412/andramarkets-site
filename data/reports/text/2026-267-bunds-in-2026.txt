@@ -1,0 +1,833 @@
+Andra Markets · Global Markets Research
+Rates · Germany and the Euro Area
+
+Thematic Research
+
+Report No. 2026-267 · Wednesday, 16 December 2026
+
+Analysis · Bund yields, the curve, swap spreads, sovereign spreads, the ECB and 2027 supply
+
+Bunds in 2026: The ECB Moved
+the Curve, Berlin’s Borrowing
+Has Yet To
+Germany will borrow more next year than in any year but one, yet in 2026 the ECB, not the
+budget, set the price of its debt. On the eve of the ECB’s last meeting of the year and the
+2027 issuance plan, this report reads the curve, swap spreads, the spreads of France, Italy
+and Spain, quantitative tightening and next year’s supply.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The ten-year Bund yielded 3.17% on Tuesday on the Bundesbank’s curve, 23
+
+2s30s
+143 → 72bp
+
+basis points more than at the end of 2025, while the two-year rose 84 to 2.95% as the European Central
+Bank raised its deposit rate twice, to 2.50%, and is expected to go to 2.75% on Thursday. The two-tothirty-year curve has flattened from 143 to 72 basis points. Ten-year Bunds yield about 9 basis points
+less than swaps: the market still treats them as scarce collateral. France pays 131 basis points over
+Germany, Italy 102 and Spain 57, all wider than a year ago and narrower than in October. Next year
+brings €210 billion of German borrowing, a record €340 billion of French bonds and another year of
+the Eurosystem shrinking its holdings. The supply test is ahead of the Bund, not behind it.
+10-year Bund, 15 Dec
+
+ECB deposit rate
+
+France minus Germany,
+10y
+
+3.17%
+
+2.50%
+
++23bp in 2026; 2-year
++84bp to 2.95%
+
+two hikes in 2026; 2.75%
+expected 17 Dec
+
+131bp
+15 Dec; 176bp peak 23 Oct
+
+German borrowing, 2027
+
+€210.4bn
+
+BUND 10Y (R1) 3.17
+
+BUND 2Y (R1) 2.95
+
+ECB
+2025: Berlin steepens the curve; 2026: the
+
+ECB DEPOSIT (R1) 2.50
+
+flattens it
+
+4.00
+3.67
+
+3.50
+
+3.17
+3.00
+2.95
+2.50
+2.50
+
+2s30s: 56 → 155
+→ 72bp
+
+2.00
+150
+
+30-year minus 2-year (bp)
+
+100
+50
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+BUNDESBANK, ECB, DAILY, 02JAN2025-15DEC2026
+
+Oct 2026
+Andra Markets
+
+Sources: Deutsche Bundesbank, term structure of listed Federal securities (Svensson method), daily, 2 January 2025 to 15 December
+2026; ECB deposit facility rate (ECB Data Portal). Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BUNDS IN 2026
+
+OAT 131
+BTP 102
+Bonos 57
+
+incl. special funds; 2027
+plan on 17 Dec
+
+Exhibit 1. Bund yields at two, ten and thirty years and the ECB deposit rate since January 2025 (%), with the 30year minus 2-year spread below (bp)
+BUND 30Y (R1) 3.67
+
+2y +84bp
+10y +23bp
+30y +13bp
+
+1 OF 6
+
+10y peak 3.69%
+28 Sep
+
+1.0 The Curve: Two Acts
+2025: 30y
++95bp
+
+Berlin in 2025, Frankfurt in 2026
+
+The Bund market has had two different years. In 2025, when the outgoing Bundestag exempted
+defence above 1% of GDP from the debt brake and created a €500 billion infrastructure fund, the
+thirty-year yield rose 95 basis points to 3.54% and the two-year only 9, so the gap between them
+widened from 56 to 143. That was the price of supply. In 2026 the driver moved to Frankfurt. The war
+in Iran pushed euro-area inflation to 4.0% in October, the ECB raised its deposit rate in June and
+September, its first increases since 2023, and the short end followed: the two-year is up 84 basis points
+this year and the thirty-year 13 (Andra Markets 2026-191). The ten-year touched 2.73% on 2 March,
+peaked at 3.69% on 28 September and has fallen 52 basis points since. The curve has given back half
+of 2025’s steepening even as the budget grew.
+
+2026: 2y
++84bp
+
+Exhibit 2. Change in Bund yields by maturity in 2026, 30 December 2025 to 15 December 2026 (basis points)
+100
+
+the front end
+did the moving
+
++95
++84
+
+80
+
++70
+
+60
+
++48
++34
+
+40
+
++23
+
+20
+0
+
++12
+
+1y
+
+2y
+
+3y
+
+5y
+
+7y
+
+10y
+
++8
+
+15y
+
+20y
+
++13
+
+30y
+
+Source: Deutsche Bundesbank, term structure of listed Federal securities (Svensson method), residual maturities of 1 to 30 years. Andra
+Markets arithmetic.
+
+1.5 The ECB: A Third Hike, and the Last?
+73 of 73
+expect 2.75%
+
+Thursday, 17 December
+
+The ECB meets tomorrow, and the decision is not in doubt: all 73 economists in the Reuters poll of 9
+December expect a quarter-point rise to 2.75%, which would lift the main refinancing rate to 2.90%
+(Andra Markets 2026-160). The euro short-term rate fixed at 2.443% on Tuesday, consistent with a
+deposit rate of 2.50%. The two-year Bund at 2.95% prices Thursday’s hike and roughly one more,
+which matches the split in the poll: 38 economists see another hike in the first quarter of 2027, 34 see
+the end of the cycle. Inflation has turned, to 3.7% in November’s flash estimate from 4.0%, with core
+at 2.4%. The projections, which run to 2029 for the first time, will decide whether the front end has
+more to do; Christine Lagarde leaves on 7 February and Pablo Hernández de Cos takes the chair for
+any March move.
+Exhibit A. ECB policy rates and the Bund, 2025 and 2026
+
+Effective
+
+Decision
+
+Deposit rate
+
+2-year Bund
+
+10-year Bund
+
+11 Jun 2025
+
+cut 25bp, the last of eight
+
+2.00%
+
+1.84%
+
+2.61%
+
+30 Dec 2025
+
+year end
+
+2.00%
+
+2.11%
+
+2.94%
+
+17 Jun 2026
+
+hike 25bp, first since 2023
+
+2.25%
+
+2.55%
+
+3.02%
+
+16 Sep 2026
+
+hike 25bp
+
+2.50%
+
+3.26%
+
+3.61%
+
+15 Dec 2026
+
+latest
+
+2.50%
+
+2.95%
+
+3.17%
+
+17 Dec 2026
+
+hike to 2.75% expected
+
+Sources: ECB Data Portal (deposit facility rate, effective dates); Deutsche Bundesbank, Svensson curve, yields on the business day before
+each effective date; Reuters poll of 9 December 2026 via Andra Markets 2026-160.
+
+2.0 Swap Spreads: Still a Safe Asset
+10y swap
+spread +9bp
+
+Bunds below swaps at ten years
+
+The cleanest test of whether investors fear German supply is the swap spread, the euro swap rate minus
+the Bund yield of the same maturity. A Bund that yields less than a swap is being paid for its scarcity as
+collateral; one that yields more is being priced as just another bond. In late 2024 the ten-year spread
+turned negative for the first time, and the fiscal reform of 2025 pushed it further down. On benchmark
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BUNDS IN 2026
+
+2 OF 6
+
+€STR
+2.443%
+
+closes of 15 December the ten-year swap rate was 3.198% and the Bund 3.109%, a spread of
++9 basis points, against +5 a month earlier. At two years the spread is +21 and at thirty years −40. The
+curve of swap spreads tells the same story as the yield curve: the long end carries the supply, which is
+where Germany has added a 20-year bond and two 30-year syndications this year.
+Exhibit 3. Euro swap spreads: swap rate minus Bund yield at two, ten and thirty years, 16 November and 15 December
+2026 (basis points)
+16 Nov
+
+15 Dec
+
+30y: Bunds
+40bp above swaps
+
+positive: Bunds
+yield below swaps
+
+27
+21
+
+20
+
+9
+
+5
+
+0
+
+−20
+
+−40
+
+−40
+
+−44
+
+2-year
+
+10-year
+
+30-year
+
+Source: Investing.com benchmark closes for EUR interest rate swaps and German government bonds, 16 November and 15 December
+2026, a secondary source. Andra Markets arithmetic.
+
+2.5 The Spreads: France, Italy, Spain
+France over
+Italy since Aug
+
+France the new periphery
+
+Against Germany, every large borrower pays more than a year ago, and the order has changed. On the
+ECB’s monthly data France paid 75 basis points over Bunds in December 2025 and Italy 74; by
+October the gaps were 147 and 126, with France above Italy since August, and in November France
+reached 152. The daily peak was 176 on 23 October, when the 2027 budget looked unpassable (Andra
+Markets 2026-142). Since then France has rallied most: from 158 on 16 November to 131 on 15
+December, as the agencies kept their ratings and the budget moved through parliament with final
+adoption due on 18 December (Andra Markets 2026-248). Italy’s ten-year spread narrowed to 102
+from 108 and Spain’s to 57 from 59. Spain has been the calmest large market all year, 46 basis points
+over Bunds in December 2025 and 57 now.
+
+Spain: 57bp,
+the calm one
+
+Exhibit B. Ten-year yields and spreads over Bunds, benchmark closes
+
+Market
+
+16 Nov
+
+15 Dec
+
+Change
+
+Spread 16 Nov
+
+Spread 15 Dec
+
+Germany
+
+3.384%
+
+3.109%
+
+−28bp
+
+France
+
+4.959%
+
+4.416%
+
+−54bp
+
+158bp
+
+131bp
+
+Italy
+
+4.468%
+
+4.129%
+
+−34bp
+
+108bp
+
+102bp
+
+Spain
+
+3.971%
+
+3.674%
+
+−30bp
+
+59bp
+
+57bp
+
+Euro 10-year swap
+
+3.438%
+
+3.198%
+
+−24bp
+
++5bp
+
++9bp
+
+Source: Investing.com benchmark closes, a secondary source; Germany on 14 December agrees with the figures in Andra Markets 2026248. Benchmark yields differ by a few basis points from the Bundesbank’s fitted curve. Andra Markets arithmetic.
+
+BTP 4.13%
+OAT 4.42%
+
+The ranking now follows growth and politics more than debt. Italy, with the larger debt, borrows for
+ten years at 4.13% and France at 4.42%, an inversion of the old hierarchy that the market has held
+since the summer. France’s economy shrank 0.1% in the third quarter while Spain’s grew 0.6%, and
+S&P kept France at A+ on 27 November but moved its outlook to negative, so all three large agencies
+have France on a negative outlook rather than a cut (Andra Markets 2026-160). Spain grew 2.7% on
+the year and has had the smallest move of the four markets in either direction. For the ECB, a French
+spread that narrows on its own is the best outcome: the Transmission Protection Instrument can buy the
+bonds of a country whose spread widens in a disorderly way, but only one that keeps to the EU’s fiscal
+rules, which would make its use for France contentious.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BUNDS IN 2026
+
+3 OF 6
+
+Spain Q3
++0.6% q/q
+
+Exhibit 4. Ten-year government bond spreads over Germany: France, Italy and Spain since January 2024 (monthly
+average, bp)
+France
+
+Italy
+
+Spain
+
+160
+
+Italy above France, as usual
+
+140
+
+152
+
+France 152,
+Italy 120
+in November
+
+120
+
+120
+100
+80
+60
+
+59
+
+Spain barely moves
+
+40
+Jan 2024
+
+Jul 2024
+
+Jan 2025
+
+Jul 2025
+
+Jan 2026
+
+Jul 2026
+
+Source: ECB Data Portal, long-term interest rates for convergence purposes (IRS dataset), monthly averages, January 2024 to November
+2026. Andra Markets arithmetic. Latest daily readings (Investing.com, 15 December): France 131bp, Italy 102bp, Spain 57bp.
+
+Exhibit 5. Ten-year spreads over Bunds and the ten-year swap spread, daily, 16 November to 15 December 2026 (basis
+points)
+France
+
+Italy
+
+Spain
+
+10-year swap spread
+
+France −27bp
+in a month
+
+150
+131
+
+125
+
+102
+
+100
+
+France rallies most
+
+75
+
+56
+
+50
+25
+
+9
+
+0
+16 Nov
+
+23 Nov
+
+30 Nov
+
+7 Dec
+
+14 Dec
+
+Source: Investing.com benchmark closes, a secondary source. Swap spread is the euro ten-year swap rate minus the ten-year Bund yield.
+Andra Markets arithmetic.
+
+3.0 Quantitative Tightening
+€4.96tn →
+€3.23tn
+
+The Eurosystem steps back
+
+Behind the auctions is a buyer that has left. The Eurosystem stopped reinvesting maturing bonds from
+its asset purchase programme in July 2023 and from the pandemic programme at the end of 2024, so
+its holdings now shrink every week without a sale. Securities held for monetary policy purposes
+peaked at €4.96 trillion in June 2022 and stood at €3.23 trillion in the week to 11 December, down
+€519 billion this year alone. That is roughly what a large euro-area sovereign issues in a year, now
+absorbed by private investors instead of the central bank. The ECB has kept quantitative tightening in
+the background while it raised rates, and nothing suggests Thursday changes that. For 2027 the runoff
+is one more source of supply for banks, pension funds and hedge funds to take, and its backstop for
+disorderly spreads, the Transmission Protection Instrument, is untested.
+
+−€519bn
+in 2026
+
+Exhibit 6. Eurosystem securities held for monetary policy purposes, weekly, since January 2022 (€ trillion)
+Securities held
+
+−35% from
+the peak
+
+5.0
+
+4.5
+
+4.0
+
+3.5
+
+peak €4.96tn, June 2022
+3.2
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: ECB Data Portal, Eurosystem weekly financial statement (ILM dataset, asset item 7.1), 7 January 2022 to 11 December 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BUNDS IN 2026
+
+4 OF 6
+
+4.0 Supply for 2027
+2026 plan
+≈ €512bn
+
+Records in Berlin and Paris
+
+Germany publishes its 2027 issuance plan tomorrow, the same day as the ECB decision. The budget
+passed on 27 November borrows about €210.4 billion including the infrastructure and Bundeswehr
+funds, second only to 2021’s €215.4 billion (Andra Markets 2026-191). This year’s plan was about
+€512 billion of gross issuance, €318 billion of it in bonds and notes, and the Finance Agency’s Tammo
+Diemer told Börsen-Zeitung in September that new issuance will rise ‘significantly to record levels’ in
+2027 as maturities also climb; borrowing in 2026 came to €525.5 billion against €309 billion of
+maturities. France’s Agence France Trésor plans a record €340 billion of medium- and long-term
+bonds. Gross supply is not the risk on its own; the risk is the share that lands beyond ten years, where
+the swap spread is already negative and where the Eurosystem used to buy.
+
+plan out
+17 Dec
+
+Exhibit C. What the 2027 supply looks like before the plans
+
+Item
+
+2027
+
+German new borrowing, incl. funds
+
+2026 Source
+
+€210.4bn
+
+n/a 2027 budget, 27 Nov
+
+German gross issuance plan
+
+17 Dec
+
+≈ €512bn Finance Agency
+
+of which bonds and notes at auction
+
+17 Dec
+
+€318bn Finance Agency
+
+German Q4 capital-market auctions
+
+€59bn Finance Agency, 24 Sep
+
+French medium- and long-term bonds
+
+€340bn
+
+Eurosystem portfolio runoff
+
+continuing
+
+€310bn AFT, PLF 2027
+−€519bn ECB weekly statement
+
+Sources: Deutsche Finanzagentur press releases of 18 December 2025 and 24 September 2026; Börsen-Zeitung, 24 September 2026; ECB
+Data Portal; Andra Markets 2026-191 and 2026-248. The 2026 runoff is to 11 December.
+
+10s30s:
+11bp → 70bp
+
+The part of the curve that carries the supply is the step from ten to thirty years. In 2025 the
+Bundesbank curve put the thirty-year Bund 11 basis points above the ten-year in mid-January and 60
+above it by the end of December, as the debt brake reform priced in. In 2026 it peaked at
+70 basis points on 10 February, before the ECB turned the market’s attention to the front end, and fell
+to 32 on 24 September as hike expectations lifted the ten-year faster. It has since rebuilt to 50. A record
+2027 programme weighted to long bonds would push it back towards this year’s high; a plan that leans
+on bills and short notes would leave it where it is.
+Exhibit 7. The long end of the Bund curve: thirty-year minus ten-year yield, daily, January 2025 to 15 December
+2026 (basis points)
+
+30-year minus 10-year Bund
+70
+
+60
+
+50
+
+50
+
+40
+
+30
+
+20
+
+32bp, 24 September
+
+11bp, January 2025
+10
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Deutsche Bundesbank, term structure of listed Federal securities (Svensson method), residual maturities of 10 and 30 years.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BUNDS IN 2026
+
+5 OF 6
+
+50bp on
+15 Dec
+
+peak 70bp,
+10 Feb 2026
+
+Exhibit D. The calendar for euro-area government bonds
+
+Date
+
+Event
+
+What to watch
+
+17 Dec (Thu)
+
+ECB decision; projections to 2029
+
+a hike to 2.75% and the guidance for March
+
+17 Dec (Thu)
+
+Finance Agency 2027 issuance plan
+
+gross total and the share beyond ten years
+
+18 Dec (Fri)
+
+Final vote on France’s 2027 budget
+
+a last censure motion
+
+1 Jan 2027
+
+German 2027 budget takes effect
+
+the €210bn borrowing year begins
+
+7 Feb 2027
+
+Hernández de Cos succeeds Lagarde
+
+the first ECB president from Spain
+
+March 2027
+
+ECB meeting
+
+38 of 73 economists see one more hike
+
+18 Apr 2027
+
+French presidential election, first round
+
+the OAT–Bund spread
+
+Sources: ECB; Deutsche Finanzagentur; Andra Markets 2026-160, 2026-191 and 2026-248.
+
+5.0 Our Reading
+watch: 30y
+auctions, 17 Dec
+
+The front end is priced, the long end is not
+
+The Bund has spent 2026 following the ECB, and the ECB is close to done: a hike tomorrow and
+perhaps one more in March leave little for the two-year to add from 2.95%. The long end is where
+2027 will be decided. Germany and France will sell record amounts, the Eurosystem will keep
+shrinking and the thirty-year Bund already yields 40 basis points more than a swap. We expect the
+curve to steepen again in 2027 as the supply arrives and the hikes stop, with the ten-year Bund trading
+in a range of roughly 3.0% to 3.5% and the two-year anchored by the deposit rate. The French spread
+should hold near 125 to 135 basis points into the April election. A ten-year swap spread that turns
+negative again would be the signal that investors have begun to price Bunds as supply rather than
+safety.
+
+reading: the ecb has done the work at the front end; 2027 tests the
+long end. expect a steeper curve, a ten-year near 3.0-3.5% and watch
+the swap spread for the first sign of indigestion
+Methodology and Source Notes
+Method. Bund yields are the Deutsche Bundesbank’s daily term structure of listed Federal securities, estimated with the Svensson
+method, to 15 December 2026; policy rates, €STR, the monthly long-term interest rates for France, Italy, Spain and Germany and the
+Eurosystem’s weekly holdings are from the ECB Data Portal. Daily benchmark yields and euro swap rates for 16 November to 15
+December are Investing.com closes, a secondary source, because no official daily series of euro swap rates is freely available; they
+differ by a few basis points from the Bundesbank curve. Secondary and not checked against a primary source: the Reuters poll, the
+November inflation flash as cited in Andra Markets 2026-160, the 2027 budget figures as reported in Andra Markets 2026-191, the
+French programme from Andra Markets 2026-248, the Börsen-Zeitung interview and the history of the swap spread in 2024 and 2025
+(IFR and ING). The yield range and spread range are the desk’s judgement. Calculations marked Andra Markets arithmetic use
+rounded published figures. Data as of 16 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. Deutsche Bundesbank; European Central Bank (ECB Data Portal); Deutsche Finanzagentur; Investing.com;
+Börsen-Zeitung; Reuters; IFR; ING; Andra Markets 2026-142, 2026-160, 2026-191 and 2026-248.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BUNDS IN 2026
+
+6 OF 6
+
+risk: swap
+spread < 0 at 10y

@@ -1,0 +1,984 @@
+Andra Markets · Global Markets Research
+Equities · Semiconductors
+
+Thematic Research
+Report No. 2026-277 · Monday, 21 December 2026
+
+Equity Research · Micron fiscal Q1 2027, reported 17 December
+
+Micron After the Quarter: A
+$63.6 Billion Record, a Slower
+Guide and a 6% Fall
+Micron beat its own guidance and the market’s on every line, sold out its 2027 highbandwidth memory and bought back $19 billion of stock in seven trading days. The shares
+fell 6.2% the next day. This report reads the quarter, the guide, HBM, DRAM and NAND
+pricing, capital spending and the contracts, and the reaction against SK hynix and
+Samsung.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Micron reported revenue of $63.61 billion for its fiscal first quarter, to 3
+
+FQ2 guide
+$68.0bn, +7%
+
+December, up 366% from a year earlier and 17% from the fourth quarter, against guidance of $61.5
+billion and an LSEG consensus of $62.12 billion. The non-GAAP gross margin held at 87.0% and
+earnings reached $39.93 a share, above the $39.15 top of its range. DRAM prices rose about 10% in
+the quarter and NAND prices in the low 20s percent. For the quarter to February Micron guided to
+$68.0 billion and $43.50 a share, barely above consensus and growth of 7%, with margins flat. The
+shares, up 7.2% on the day of the report, fell 6.22% to $806.37 on 18 December while SK hynix was
+flat and Samsung slipped 0.5%. The quarter settled the argument about margins; it did not settle the
+one about the peak. At 4.6 times annualised guided earnings the shares price a downturn the contracts
+make shallow.
+Revenue, FQ1 FY27
+
+Non-GAAP EPS, FQ1
+
+Revenue guide, FQ2
+
+Shares, 18 December
+
+$63.61bn
+
+$39.93
+
+$68.0bn
+
+−6.22%
+
+guide $61.5bn; LSEG
+$62.12bn
+
+guide $38.15 ± 1.00; LSEG
+$38.34
+
+± $1.5bn; LSEG $67.64bn;
+GM ≈ 87%
+
+$806.37; +182.5% in 2026
+
+revenue +366%
+GM 87.0%
+
+18 Dec
+−6.22%
+
+Exhibit 1. Micron’s share price since the September results ($), with daily volume below (million shares)
+
+$1,065 on
+30 Sep results
+
+MICRON (R1) 806
+
+17 Dec +7.24%, 18 Dec −6.22%
+
+1100
+1000
+900
+806
+800
+
+700
+
+Bernstein cut, 7 Dec; buyback from 9 Dec
+
+18 Dec: 70m
+shares traded
+
+600
+75
+
+Volume, million shares
+
+50
+25
+0
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+YAHOO FINANCE, DAILY, 01SEP2026-18DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes and volumes, 1 September to 18 December 2026. Results were released after the close on 30
+September and 17 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MICRON AFTER THE QUARTER
+
+1 OF 6
+
+1.0 The Quarter: A Beat on Every Line
+beat top of
+guide by $0.6bn
+
+Revenue +17% q/q, EPS +20%
+
+Micron’s results, released after the close on 17 December, cleared every bar the company had set in
+September
+(Andra
+Markets
+2026-170).
+Revenue
+of
+$63,613
+million
+was
+$2.1 billion above the midpoint of its guidance and $0.6 billion above the top of the range. The nonGAAP gross margin was 87.0% against guidance of 86.25%, operating expenses were $2.16 billion
+against $2.06 billion, and non-GAAP earnings of $39.93 a share were 20% higher than in the fourth
+quarter. GAAP net income was $47.2 billion, or $41.19 a share, helped by a $1.5 billion gain on equity
+investments that the company now excludes from its adjusted figures. Operating cash flow was $48.25
+billion and adjusted free cash flow $36.52 billion, after $11.73 billion of net capital spending. In one
+quarter Micron generated more free cash than in the whole of any year before 2026.
+
+net income
+$47.2bn
+
+Exhibit A. Results against guidance and consensus, fiscal Q1 2027, and the guide for Q2
+
+Measure
+
+Guidance
+
+Consensus
+
+Reported
+
+FQ2 guide
+
+FQ2 consensus
+
+Revenue
+
+$61.5bn ± 1.5
+
+$62.12bn
+
+$63.61bn
+
+$68.0bn ± 1.5
+
+$67.64bn
+
+Gross margin*
+
+≈ 86.25%
+
+n/a
+
+87.0%
+
+≈ 87%
+
+86.65%
+
+Operating expenses*
+
+≈ $2.06bn
+
+n/a
+
+$2.16bn
+
+≈ $2.39bn
+
+n/a
+
+$38.15 ± 1.00
+
+$38.34
+
+$39.93
+
+$43.50 ± 1.00
+
+$42.25
+
++13%
+
++15%
+
++17%
+
++7%
+
++6%
+
+EPS*
+Revenue growth, q/q
+
+Sources: Micron Form 8-K, 30 September and 17 December 2026 (Exhibit 99.1); consensus from LSEG as reported by Reuters, except the
+FQ2 gross margin (an analyst estimate cited by Reuters) and FQ2 EPS (Yahoo Finance, unnamed survey). *Non-GAAP. Growth rates are
+Andra Markets arithmetic on midpoints.
+
+Exhibit 2. Micron’s quarterly revenue, fiscal 2025 to the second-quarter guide for fiscal 2027 ($ billion)
+
+63.6
+
+growth slows: +31%, +17%, +7%
+
+60.0
+
+GM 38% →
+87% in two
+years
+
+68.0
+
+54.2
+41.5
+
+40.0
+
+the old business: $8-11bn a quarter
+
+20.0
+
+0.0
+
+23.9
+
+8.7
+
+8.1
+
+9.3
+
+11.3
+
+13.6
+
+FQ1-25
+
+FQ2
+
+FQ3
+
+FQ4
+
+FQ1-26
+
+FQ2
+
+FQ3
+
+FQ4
+
+FQ1-27
+
+FQ2 guide
+
+Sources: Micron quarterly reports (Forms 10-Q, 10-K and 8-K; SEC EDGAR XBRL), fiscal Q1 2025 to Q1 2027; FQ2-27 is the midpoint
+of guidance. GAAP gross margins in the notes.
+
+1.5 DRAM, NAND and the Business Units
+DRAM ASP
+≈ +10% q/q
+
+Prices still rising
+
+Prices, not volumes, still drive the business. DRAM revenue rose 17% to $46.50 billion, 73% of the
+total, on an average selling price up about 10% and bit shipments up by a mid-single-digit percentage;
+against a year earlier DRAM prices are up about 250%. NAND revenue rose 18% to $16.60 billion as
+prices rose in the low 20s percent and bit shipments fell slightly; NAND prices are up about 420% in a
+year, according to the 10-Q. That NAND outpaced DRAM in the quarter is the opposite of the
+softening that ETNews and VLSI.kr reported in November for older NAND contracts (Andra Markets
+2026-170). By business unit, the Cloud Memory unit, which sells HBM and hyperscaler memory, grew
+28% on higher bit shipments and the Core Data Center unit 16%. Mobile and Client grew only 3%:
+Micron is diverting supply away from phones and PCs to the data centre, where margins are higher and
+contracts longer.
+The mix explains the margin. The two data-centre units together brought in $41.8 billion, 66% of
+revenue, and the Core Data Center unit now earns a 90% gross margin. A year ago the company sold
+$13.6 billion of memory in a quarter; the increase since then, $50 billion, came almost entirely from
+price, because industry bit supply grew by only a high-20s percentage in 2026. That is the arithmetic
+behind the margin plateau: with prices up about 250% for DRAM and 420% for NAND in a year, each
+further rise adds less to the margin than the last, while costs now climb with the new fabs.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MICRON AFTER THE QUARTER
+
+2 OF 6
+
+NAND ASP
+low-20s %
+
+data centre
+66% of sales
+
+Exhibit B. Revenue and margins by business unit and by technology, fiscal Q1 2027
+
+Unit
+
+Revenue
+
+q/q
+
+y/y
+
+Gross margin
+
+Operating margin
+
+Cloud Memory (incl. HBM)
+
+$20.91bn
+
++28%
+
++296%
+
+83%
+
+78%
+
+Core Data Center
+
+$20.89bn
+
++16%
+
++778%
+
+90%
+
+86%
+
+Mobile and Client
+
+$13.49bn
+
++3%
+
++217%
+
+90%
+
+89%
+
+Automotive and Embedded
+
+$8.32bn
+
++22%
+
++384%
+
+85%
+
+83%
+
+DRAM (by technology)
+
+$46.50bn
+
++17%
+
++330%
+
+NAND (by technology)
+
+$16.60bn
+
++18%
+
++505%
+
+Sources: Micron Form 8-K and Form 10-Q for the quarter ended 3 December 2026 (filed 18 December). Growth rates as reported by the
+company.
+
+Exhibit 3. Micron’s GAAP gross margin by quarter, fiscal 2025 to the second-quarter guide for fiscal 2027 (% of
+revenue)
+100.0
+
+86.8
+
+86.7
+
+87.0
+
+FQ3
+
+FQ4
+
+FQ1-27
+
+FQ2 guide
+
+74.4
+
+80.0
+
+a plateau
+at 87%
+
+56.0
+
+60.0
+40.0
+
+84.6
+
+38.4
+
+36.8
+
+37.7
+
+FQ1-25
+
+FQ2
+
+FQ3
+
+44.7
+
+20.0
+0.0
+
+FQ4
+
+FQ1-26
+
+FQ2
+
+Sources: Micron quarterly reports (SEC EDGAR XBRL: revenue and gross profit), Andra Markets arithmetic; FQ2-27 is the company’s
+guide of ‘approximately 87%’.
+
+2.0 HBM: Sold Out for 2027
+HBM TAM
+≈ $200bn
+in 2027
+
+A $200 billion market
+
+High-bandwidth memory, the stacked DRAM that sits beside AI accelerators, is where Micron
+removed the most doubt. Chief executive Sanjay Mehrotra said on the call that Micron is ‘sold out of
+HBM for calendar 2027, with pricing and volumes finalized’, and that customers are asking for more.
+He expects the industry’s HBM market to roughly triple in 2027 to ‘approaching $200 billion’, with
+HBM4 overtaking HBM3E in Micron’s bit shipments early in the year. Prices reset on 1 January at
+levels ‘significantly higher than 2026’. Micron does not disclose HBM revenue; it sits inside the Cloud
+Memory unit, which grew 28% in the quarter. The supply arithmetic is the bull case in one line: an
+HBM bit takes about three times the wafer of a standard DRAM bit for HBM3E, close to four for
+HBM4E and more than five for HBM5, so every step up the HBM roadmap removes conventional
+DRAM from the market. Micron is also building a custom HBM4E with Nvidia and announced a first
+custom HBM5 programme.
+
+HBM4 passes
+HBM3E early
+2027
+
+Exhibit 4. Wafer capacity needed per bit of HBM relative to standard DRAM, by generation (times)
+6x
+4x
+
+4x
+2x
+0x
+
+the shortage
+is built in
+
+5x
+
+3x
+
+1x
+
+Standard DRAM
+
+HBM3E
+
+HBM4E
+
+HBM5
+
+Source: Micron fiscal Q1 2027 earnings call, 17 December 2026 (Sanjay Mehrotra), via the Motley Fool transcript, a secondary source.
+HBM5 is ‘over 5:1’; shown at 5.
+
+2.5 The Guide: Bigger, Slower, Flat Margins
+GM ≈ 87%
+‘similar levels’
+
++7% after +17%
+
+The guidance is a record and a deceleration at once. Revenue of $68.0 billion would be 7% above the
+first quarter, after 17%, 31% and 74% in the three quarters before it, and the gross margin is guided flat
+at about 87%. Chief financial officer Mark Murphy said price increases would be ‘largely offset’ by
+costs, including incentive pay, materials and start-up costs for new fabs, and that margins for the rest of
+the fiscal year should be at similar levels. Non-GAAP earnings of $43.50 a share assume about 1.13
+billion shares, 20 million fewer than in the first quarter, which is the buyback at work. The demand
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MICRON AFTER THE QUARTER
+
+3 OF 6
+
++7% after
++17%
+
+commentary was more cautious than in September: Micron now expects smartphone units to fall by a
+high-teens percentage in 2026 and PC units by a low double-digit percentage in both 2026 and 2027,
+and it put the risks from export licensing, data-centre financing and Chinese consumers at a single-digit
+share of industry bit demand. Revenue growth is now earned by contracts and price, not by volume.
+Exhibit C. Micron’s view of the industry, December 2026
+
+Measure
+
+2026
+
+2027
+
+2028
+
+Industry DRAM bit growth
+
+high 20s %
+
+low 20s %
+
+low 20s %
+
+Industry NAND bit growth
+
+low 20s %
+
+low to mid 20s %
+
+low to mid 20s %
+
+n/a
+
+≈ 3x, near $200bn
+
+n/a
+
+−low double digits
+
+−low double digits
+
+growth from H2 2027
+
+−high teens
+
+−mid single digits
+
+growth from H2 2027
+
+HBM market
+PC units
+Smartphone units
+
+Source: Micron fiscal Q1 2027 earnings call, 17 December 2026, via the Motley Fool transcript (secondary). Calendar years.
+
+3.0 Supply, Capital Spending and the Contracts
+H1 FY27
+capex ≈ $24bn
+
+$172bn under contract
+
+Micron trimmed its near-term spending and lengthened its order book. The 10-Q puts capital
+expenditure, net of government incentives, at about $24 billion for the first half of fiscal 2027, below
+the $25 billion it indicated in September, and ‘higher in the second half’, with construction close to
+half of the total. Its first Idaho fab, ID1, has taken in its first tools and is due to produce wafers in mid2027; the second Idaho cleanroom follows in late 2028 and the first New York fab in 2030. On the day
+of the results it announced a $25 billion HBM packaging plant in Marcy, New York, producing from
+2031. The order book grew faster than the fabs: the company ended the quarter with 29 strategic
+customer agreements, from 19, and remaining performance obligations of $172 billion at minimum
+prices, about a quarter of it due within twelve months. Customer deposits doubled to $26.69 billion.
+Murphy said more than 80% of fiscal 2027 volume and about half of fiscal 2028 is under contract. That
+is the answer to the 2018 comparison: a price peak would now hit the uncontracted share of output, not
+all of it.
+
+RPO $172bn
+¼ in 12 months
+
+Exhibit D. Cash, contracts and capital returns
+
+Item
+
+FQ1 FY27
+
+FQ4 FY26 Note
+
+Operating cash flow
+
+$48.25bn
+
+$43.97bn FQ1 FY26: $8.41bn
+
+Net capital expenditure
+
+$11.73bn
+
+$10.77bn H1 FY27 ≈ $24bn
+
+Adjusted free cash flow
+
+$36.52bn
+
+$33.20bn
+
+Cash and investments
+
+$119.15bn
+
+$73.48bn debt $4.74bn
+
+Customer contract liabilities
+
+$26.69bn
+
+$12.91bn deposits repaid 2028-33
+
+$172bn
+
+n/a at minimum prices
+
+Remaining performance obligations
+Shares repurchased, 9-17 Dec
+
+25m
+
+Buyback authority remaining
+
+$52.04bn
+
+$19.12bn, ≈ $765 a share
+$35.16bn +$36.0bn on 17 Dec
+
+Sources: Micron Form 8-K (17 December 2026) and Form 10-Q (filed 18 December 2026); FQ4 cash from the 30 September 2026
+release. The number of agreements and the contracted shares of volume are from the earnings call (secondary).
+
+4.0 The Reaction: Micron Down, Korea Flat
+intraday low
+$764.38, −11%
+
+Sell the news
+
+The shares had run into the print. Micron rose 7.87% on 16 December and 7.24% on 17 December, the
+second day lifted by the Marcy announcement and by a chip rally in which Nvidia gained 11.75% and
+the Philadelphia semiconductor index 8.65%, on reports that Anthropic was raising about $17 billion of
+debt to buy Nvidia chips. On 18 December Micron opened lower, fell as far as $764.38, 11.1% below
+the previous close, and ended 6.22% down at $806.37 on 70 million shares, its heaviest volume since
+early November, while the S&P 500 rose 1.46% and the chip index 0.14%. Korea, which traded the
+results first, barely moved: SK hynix closed up 0.08% at ₩1,225,000 and Samsung Electronics down
+0.50% at ₩178,100, after gains of 4.08% and 2.87% the day before. Over the week Micron still rose
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MICRON AFTER THE QUARTER
+
+4 OF 6
+
+SOX +15%
+in two days
+
+6.6%, SK hynix 5.2% and Samsung 1.3%. Investors sold the deceleration, not the results. Raymond
+James kept its outperform rating but cut its target to $990 from $1,500.
+Exhibit 5. Share price moves on 18 December 2026, the session after Micron’s results (%)
+Micron
+
+only Micron
+was sold
+
+−6.22%
+−0.50%
+
+Samsung Electronics
+
+−0.06%
+
+KOSPI
+SK hynix
+
++0.08%
+
+PHLX Semiconductor
+
++0.14%
++1.46%
+
+S&P 500
+
++2.50%
+
+Nvidia
+
+−6.00%
+−4.00%
+−2.00%
+0.00%
++2.00%
+Source: Yahoo Finance daily closes (Nasdaq, NYSE indices, Korea Exchange), 17 and 18 December 2026. Korean shares traded the
+results in their 18 December session. Andra Markets arithmetic.
+
+Micron
++182.5%
+in 2026
+
+Seen over the year, the three memory makers still tell the story of Andra Markets 2026-170 and 2026246: a boom to June, a halving and a partial recovery. Micron is up 182.5% in 2026 and 33.6% below
+its record close of $1,213.56 on 25 June; it has fallen 24.3% since its September report. SK hynix is up
+88.2% for the year and 58.0% below its June high, Samsung up 48.5% and 50.9% lower, and the
+Philadelphia semiconductor index up 43.9%. On 1.11 billion shares after the December buyback it is
+worth about $895 billion, or 4.6 times the second-quarter guide annualised, with net cash of about $95
+billion after the repurchases.
+Exhibit 6. Micron, SK hynix, Samsung Electronics and the Philadelphia semiconductor index in 2026 (31 December
+2025 = 100)
+Micron
+400
+
+SK hynix
+
+Samsung Electronics
+
+PHLX Semiconductor
+
+the top: 22-25 June
+
+300
+
+282
+
+200
+
+188
+148
+144
+
+100
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+hynix −58%
+from June
+Micron 283
+hynix 188
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 18 December 2026; Korean prices on US trading dates use the latest Korea
+Exchange close. Rebased by Andra Markets.
+
+4.5 Korea: The Same Cycle at a Lower Price
+hynix Q3
+80% margin
+
+Margins alike, multiples not
+
+The Korean producers report the same boom and trade it with more fear. SK hynix earned an operating
+margin of 80% in its third quarter, on revenue of ₩104.6 trillion, and Samsung about ₩107 trillion of
+operating profit, almost all of it from memory (Andra Markets 2026-170); Micron’s GAAP operating
+margin was 82.9% this quarter. Since Micron’s September report SK hynix has lost 31.0% and
+Samsung 33.7%, against 24.3% for Micron, and both remain hostage to foreign selling and to their
+weight in a Kospi that is 43.5% below its June record (Andra Markets 2026-246). Korea’s muted
+reaction says the market had already priced the good news and is waiting for Samsung’s own numbers
+in January.
+Exhibit E. The three memory makers: latest quarter and share prices to 18 December
+
+Latest quarter
+
+Micron FQ1 FY27
+
+SK hynix Q3
+
+Samsung Q3
+
+$63.61bn
+
+₩104.6trn
+
+₩195.3trn
+
+Operating margin
+
+82.9%
+
+80%
+
+≈ 55%
+
+Share price, 18 Dec
+
+$806.37
+
+₩1,225,000
+
+₩178,100
+
+Change on 18 Dec
+
+−6.22%
+
++0.08%
+
+−0.50%
+
+Change since 30 Sep
+
+−24.3%
+
+−31.0%
+
+−33.7%
+
+Change in 2026
+
++182.5%
+
++88.2%
+
++48.5%
+
+From 2026 high
+
+−33.6%
+
+−58.0%
+
+−50.9%
+
+Revenue
+
+Sources: Micron Form 8-K, 17 December 2026 (GAAP); SK hynix and Samsung third-quarter results as reported in Andra Markets 2026170; Yahoo Finance closes (Nasdaq, Korea Exchange). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MICRON AFTER THE QUARTER
+
+5 OF 6
+
+since 30 Sep:
+MU −24%
+hynix −31%
+
+Exhibit F. What to watch next
+
+Date
+
+Event
+
+What it tells us
+
+1 Jan 2027
+
+HBM contract prices reset
+
+the size of the 2027 increase
+
+Early Jan
+
+Samsung Q4 preliminary results
+
+Korean brokers expect ₩120-130trn
+
+Late Jan
+
+SK hynix Q4 results
+
+HBM4 share and 2027 capex
+
+Mid-2027
+
+First wafers from Micron’s ID1
+
+the first new US DRAM supply
+
+Late Mar 2027
+
+Micron FQ2 results
+
+the $68.0bn guide and buyback pace
+
+Sources: Micron 10-Q and earnings call, 17 December 2026; Andra Markets 2026-170 (Samsung estimates, Korean brokers). Dates for
+Korean results are customary, not yet confirmed.
+
+5.0 Our Reading
+4.6x
+annualised
+guide
+
+A shallower peak, not no peak
+
+Micron gave good answers to four of the five numbers we said would matter (Andra Markets 2026170): the margin held at its ‘floor’, capital spending came in lower, the buyback is large and fast, and
+most of 2027 is under contract at minimum prices. The fifth, the guide for the February quarter,
+showed price increases slowing, as the company had said they would, and no memory maker can say
+how long its AI customers can keep paying. That is why the shares fell on a beat. We think the market
+is right that growth is peaking and wrong about what follows: with $172 billion of contracted revenue,
+net cash near $95 billion and a buyback retiring 2% of the shares in a week, a 2028 price decline would
+cut earnings, not erase them. At $806 the shares discount much of that. We would add on weakness
+below $750 and treat a margin guide below 85% in March as the signal to step back.
+Exhibit G. Micron’s share price at multiples of its annualised second-quarter guide ($43.50 a share × 4 = $174)
+
+Multiple of annualised guide
+
+Share price
+
+Market value Reference
+
+3.0x
+
+$522
+
+≈ $579bn below the 20 November low close of $594.51
+
+4.0x
+
+$696
+
+≈ $773bn between the 8 and 9 December closes
+
+4.6x
+
+$806
+
+≈ $895bn 18 December close
+
+7.0x
+
+$1,218
+
+≈ $1.35trn the 25 June record, $1,213.56
+
+Sources: Micron FQ2 FY27 guidance (Form 8-K, 17 December 2026); Yahoo Finance closes. Market value uses 1.11 billion shares.
+Andra Markets arithmetic; not a price target.
+
+reading: the quarter was flawless and the stock fell anyway. growth is
+peaking, margins are not collapsing; at 4.6x annualised guided earnings
+micron prices a downturn its contracts should soften
+Methodology and Source Notes
+Method. Financial results, guidance, segment and technology data, capital spending, contract liabilities, remaining performance
+obligations and the December repurchases are from Micron’s Form 8-K of 17 December 2026 and Form 10-Q filed on 18 December
+(SEC EDGAR), and earlier quarters from its SEC filings. Share prices and volumes are Yahoo Finance closes to 18 December.
+Secondary and not checked against a primary source: consensus estimates (LSEG via Reuters; Yahoo Finance), the earnings-call
+remarks on HBM, wafer trade ratios, industry bit growth, contracted volumes, the number of strategic agreements and PC and
+smartphone demand (Motley Fool transcript), the reasons for the 17 December chip rally, the intraday reaction in Korea, the Raymond
+James target and the Samsung profit estimates cited from Andra Markets 2026-170. Market value uses 1.11 billion shares (1.135
+billion on 3 December less 25 million repurchased); net cash after repurchases subtracts $19.12 billion. Data as of 21 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Micron Technology (Forms 8-K, 10-Q and 10-K; earnings release and call, 17 December 2026); SEC EDGAR;
+Yahoo Finance; LSEG via Reuters; The Motley Fool; Admiral Markets; TechPowerUp; Andra Markets 2026-28, 2026-170, 2026-224
+and 2026-246.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MICRON AFTER THE QUARTER
+
+6 OF 6
+
+watch: H2
+FY27 margins

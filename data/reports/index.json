@@ -1,6 +1,121 @@
 {
   "reports": [
     {
+      "slug": "2026-283-lennar-misses-its-guide",
+      "date": "2026-12-21",
+      "type": "research",
+      "title": "Lennar Misses Its Own Guide: The Homebuilders at a 7% Mortgage Rate",
+      "summary": "Lennar's orders fell 20% and its margin to 12.2%, missing every September guide. Mortgages are at 7.15%, starts are falling and the NAHB index is at 24. The shares are down 37.7% this year, at 0.7x book.",
+      "tags": [
+        "equities",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-282-accenture-after-the-quarter",
+      "date": "2026-12-21",
+      "type": "research",
+      "title": "Accenture After the Quarter: Growth Held, the AI Number Gone",
+      "summary": "Accenture grew 5% in local currency, lifted its margin to 17.2% and kept its guide, but has stopped reporting AI bookings and its headcount is still rising. The shares are down 17.2% this year, at 15.5x guided earnings.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-281-eli-lilly-in-2026",
+      "date": "2026-12-21",
+      "type": "research",
+      "title": "Eli Lilly in 2026: Selling More for Less, and Seven Times Novo",
+      "summary": "LLY is up 22.4% in 2026 and worth about 7.2x Novo. In Q3 revenue rose 39%: volume +53%, price -15%. The guide went from $80-83bn to $91-92bn, but Foundayo sold only $184m. The shares trade at 37x guided EPS.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-280-palantir-in-2026",
+      "date": "2026-12-21",
+      "type": "research",
+      "title": "Palantir in 2026: Two Bear Markets in a Record Year",
+      "summary": "PLTR is up 14.9% in 2026 after falling 41% to June and 31% in the autumn. Q3 revenue rose 96%, the Rule of 40 score is 158% and stock pay is 13.4% of sales. It trades at 58x guided revenue and is 0.75% of the S&P 500.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-279-nike-after-the-quarter",
+      "date": "2026-12-21",
+      "type": "research",
+      "title": "Nike After the Quarter: Smaller on Purpose, Cheaper Than Since 2013",
+      "summary": "Revenue -11% to $11.02bn, China -32% cc, EPS $0.37 vs $0.39; guidance kept at $1.15-1.35. Shares -6.6% to $31.75, -50.2% in 2026 vs Adidas -3.8%, On -38.7%. 25x earnings; dividend not covered.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-278-fedex-after-the-spin",
+      "date": "2026-12-21",
+      "type": "research",
+      "title": "FedEx After the Spin: A Beat, a Peak Still to Report and Parcels That Pay More",
+      "summary": "No December report: FedEx moved to a calendar year. Q3 adj. EPS $3.74 beat $3.24; the $18.00-18.60 2026 guide implies $6.03-6.63 for the peak. Shares +29.4% vs UPS +10.8%; US parcels -0.8% a day.",
+      "tags": [
+        "equities",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-277-micron-after-the-quarter",
+      "date": "2026-12-21",
+      "type": "research",
+      "title": "Micron After the Quarter: A $63.6 Billion Record, a Slower Guide and a 6% Fall",
+      "summary": "Micron beat on every line: revenue $63.6bn, gross margin 87%, EPS $39.93. HBM is sold out for 2027. Its $68bn guide means growth slows to 7%, and the shares fell 6.2% on 18 Dec while SK hynix and Samsung held.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-276-a-third-hike-no-promise",
+      "date": "2026-12-21",
+      "type": "research",
+      "title": "A Third Hike, No Promise: The ECB Goes to 2.75% and Sees Inflation at 3.1% Next Year",
+      "summary": "The ECB raised the deposit rate to 2.75% on 17 Dec, its third hike of 2026, and now sees inflation at 3.1% in 2027. Lagarde promised nothing; Schatz yields jumped and the euro fell to $1.07.",
+      "tags": [
+        "rates",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-275-five-to-four-for-waiting",
+      "date": "2026-12-21",
+      "type": "research",
+      "title": "Five to Four for Waiting: The Bank of England Holds at 4% and Points to February",
+      "summary": "The Bank of England held at 4% by 5-4 as lower energy prices cut its inflation peak to about 4%. CPI held at 3.6%; swaps moved the next hike to March, near 4.65% by end-2027; sterling hit 1.2722.",
+      "tags": [
+        "rates",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-274-two-votes-against",
+      "date": "2026-12-21",
+      "type": "research",
+      "title": "1.5%, and Two Votes Against: The Bank of Japan Hikes, the Yen Shrugs",
+      "summary": "The Bank of Japan raised rates to 1.5% by 7-2, with two dissents for a hold. Ueda gave no timetable; JGB yields rose, the yen closed at 161.78 and banks followed the 10-year. Next hike priced by spring.",
+      "tags": [
+        "rates",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-273-em-sovereign-debt",
       "date": "2026-12-16",
       "type": "research",
