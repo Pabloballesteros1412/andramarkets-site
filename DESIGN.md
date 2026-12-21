@@ -5,6 +5,7 @@ colors:
   ground: "#000000"
   ground-2: "#0c0d0e"
   ink: "#f2f3f3"
+  ink-head: "#bfc3c6"
   ink-2: "#a3a8aa"
   ink-3: "#74797c"
   rule: "rgba(242, 243, 243, 0.10)"
@@ -34,49 +35,49 @@ typography:
   display:
     fontFamily: "Inter, Helvetica Neue, Arial, sans-serif"
     fontSize: "clamp(2.5rem, 5.8vw, 5.5rem)"
-    fontWeight: 300
+    fontWeight: 700
     lineHeight: 1.02
     letterSpacing: "-0.035em"
   page-title:
     fontFamily: "Inter, Helvetica Neue, Arial, sans-serif"
     fontSize: "clamp(2.5rem, 6vw, 4.5rem)"
-    fontWeight: 300
+    fontWeight: 700
     lineHeight: 1
     letterSpacing: "-0.038em"
   section-title:
     fontFamily: "Inter, Helvetica Neue, Arial, sans-serif"
     fontSize: "clamp(2rem, 4.2vw, 3.5rem)"
-    fontWeight: 300
+    fontWeight: 700
     lineHeight: 1.02
     letterSpacing: "-0.038em"
   page-section-title:
     fontFamily: "Inter, Helvetica Neue, Arial, sans-serif"
     fontSize: "1.375rem"
-    fontWeight: 400
+    fontWeight: 600
     lineHeight: 1.55
     letterSpacing: "-0.02em"
   list-title:
     fontFamily: "Inter, Helvetica Neue, Arial, sans-serif"
     fontSize: "1.1875rem"
-    fontWeight: 400
+    fontWeight: 600
     lineHeight: 1.55
     letterSpacing: "-0.012em"
   lede:
     fontFamily: "Inter, Helvetica Neue, Arial, sans-serif"
     fontSize: "clamp(1rem, 1.25vw, 1.125rem)"
-    fontWeight: 300
+    fontWeight: 400
     lineHeight: 1.55
     letterSpacing: "normal"
   body:
     fontFamily: "Inter, Helvetica Neue, Arial, sans-serif"
     fontSize: "1.0625rem"
-    fontWeight: 350
+    fontWeight: 400
     lineHeight: 1.55
     letterSpacing: "0.003em"
   body-mobile:
     fontFamily: "Inter, Helvetica Neue, Arial, sans-serif"
     fontSize: "1rem"
-    fontWeight: 350
+    fontWeight: 400
     lineHeight: 1.55
     letterSpacing: "0.003em"
   brand:
@@ -96,13 +97,13 @@ typography:
   small:
     fontFamily: "Inter, Helvetica Neue, Arial, sans-serif"
     fontSize: "0.875rem"
-    fontWeight: 350
+    fontWeight: 400
     lineHeight: 1.55
     letterSpacing: "normal"
   meta:
     fontFamily: "Inter, Helvetica Neue, Arial, sans-serif"
     fontSize: "0.8125rem"
-    fontWeight: 350
+    fontWeight: 400
     lineHeight: 1.55
     letterSpacing: "normal"
   figure:
@@ -163,23 +164,23 @@ components:
 
 # Design System: Andra Markets
 
-Source of truth: `assets/site.css` with `assets/theme.css` loaded after it (every inner page), `assets/home.css` and `assets/home.js` (the homepage), `assets/site.js` and `tools/build_site.py`. The owner approved this look on 11 Nov 2026. Where a value is set in both stylesheets, `theme.css` wins and is the one recorded here. The front matter holds the tokens.
+Source of truth: `assets/site.css` with `assets/theme.css` loaded after it (every inner page), `assets/home.css` and `assets/home.js` (the homepage), `assets/site.js` and `tools/build_site.py`. The owner approved this look on 11 Nov 2026. Where a value is set in both stylesheets, `theme.css` wins and is the one recorded here. The front matter holds the tokens. Checked page by page against the published site on 21 Dec 2026: header, footer, homepage, weights and the picture at the head of each page.
 
 ## Overview
 
 **Creative North Star: "Light on the Record"**
 
-A black page, white light and one typeface, bold in headlines. The homepage is a horizon of light with the engraved horse forming out of its dust; every other page is type on black space: a faint grey cloud and fine stars, in three depths that slide a little against each other. The big pages open on a body of light of their own under a centred grey headline: each group's front on a planet with its sign (Jupiter and the price line for Markets, Mars and the frontier for Tools, the Moon and the bell curve for Research, Neptune at dawn for Careers, the whole Earth for Crypto), and the data pages on a living picture of their data (the globe of companies, the Earth at night on Fed & Rates, the Earth on World markets, the dashboards' wall). The figures come below it, on the black. Under the page's title the sky is held back by a veil of black (none at the top, 58% from 520px down; owner, 9 Dec 2026) so that stars do not cross what is read; the map pages have none. Nothing is boxed: actions are words with a long arrow, filters are words, fields are a line, lists and tiles are separated by hairlines.
+A black page, white light and one typeface, bold in headlines. The homepage is a horizon of light with the engraved horse forming out of its dust; every other page is type on black space: a faint grey cloud and fine stars, in three depths that slide a little against each other. The big pages open on a body of light of their own under a centred grey headline: each group's front on a planet with its sign (Jupiter and the price line for Markets, Mars and the frontier for Tools, the Moon and the bell curve for Research, Neptune at dawn for Careers, the whole Earth for Crypto), and the data pages on a living picture of their data (the globe of companies, the Earth at night on Fed & Rates, the Earth on World markets and FX, the dashboards' wall; see The picture at the head of a data page). The figures come below it, on the black. Under the page's title the sky is held back by a veil of black (none at the top, 58% from 520px down; owner, 9 Dec 2026) so that stars do not cross what is read; the map pages have none. Nothing is boxed: actions are words with a long arrow, filters are words, fields are a line, lists and tiles are separated by hairlines.
 
 Colour is withheld on purpose. The site is ink on black; vivid red and green carry one meaning only, a rise or a fall, in charts and on every figure that shows a move (see The Rise and Fall Rule). Seriousness comes from restraint, dated and sourced numbers, and bracketed placeholders wherever a real number does not yet exist.
 
 **Key Characteristics:**
 - One theme: dark. There is no light theme and no theme switch.
 - One family: Inter, variable, bold headlines over regular text, every stack ending in `sans-serif`.
-- No boxes: words, lines to write on and 1px hairlines. No shadows, square corners. (Exceptions, each in its section: the trading terminal's panels, the Forum's bubbles, the cookie notice's pane of glass, and the solid primary button inside the tools; see Actions.)
-- The horse is the brand's only image: the mark in the header and footer, and the engraving on the homepage. Beside it the site draws light: the horizon, the planets and signs of the fronts, the globes and the Earth of the data pages, each owner-approved (see their sections). Each group of the menu also has a picture drawn in fine lines (a globe, a mesh, a chart, buildings).
+- No boxes: words, lines to write on and 1px hairlines. No shadows, square corners. (Exceptions, each in its section: the trading terminal's panels, the Hedge Fund Data screens, the Forum's bubbles, the cookie notice's pane of glass, and the solid primary button inside the tools; see Actions.)
+- The horse is the brand's only image: the mark in the header and footer, and the engraving on the homepage. Beside it the site draws light: the horizon, the planets and signs of the fronts, the globes and the Earth of the data pages, each owner-approved (see their sections). Each group of the menu also has a picture of its own on the homepage, in its own light (see Homepage).
 - Red and green only for rises and falls (charts, and figures with a sign); errors are ink only.
-- Motion belongs to the homepage and to moving between pages; on inner pages only the space behind the type moves, a little, with the pointer and the scroll. Reduced motion is respected everywhere.
+- Motion belongs to the light, never to the type: the homepage's scene, the planets and globes, the pictures at the head of the data pages, and moving between pages. On a page with no picture only the space behind the type moves, a little, with the pointer and the scroll. Reduced motion is respected everywhere.
 
 ## Colors
 
@@ -191,7 +192,8 @@ Ink on black, one slightly raised tone, and a red and green pair for rises and f
 |---|---|---|
 | `--ground` | `#000000` | The page. |
 | `--ground-2` | `#0c0d0e` | A raised tone, used sparingly (the practice progress track). |
-| `--ink` | `#f2f3f3` | Headings, body copy, the chosen filter, focus rings, chart lines and dots. The only emphasis the UI has. |
+| `--ink-head` | `#bfc3c6` | Every headline (see Headline grey, below). |
+| `--ink` | `#f2f3f3` | Body copy, titles in lists and tiles, the chosen filter, focus rings, chart lines and dots. The only emphasis the UI has. |
 | `--ink-2` | `#a3a8aa` | Secondary text: ledes, descriptions, menu names at rest, meta. |
 | `--ink-3` | `#74797c` | Tertiary text: placeholders (`.ph`), source lines, legal line, filters at rest, tags, the dashed comparison line in charts. |
 | `--rule` | `rgba(242, 243, 243, 0.10)` | Hairlines: section and list dividers, the line above a tile. |
@@ -217,6 +219,8 @@ On black, `#1fd27a` and `#ff4b52` pass WCAG AA as text, so the figure and chart 
 
 **Headline grey** (owner's choice, 27 Nov 2026): every headline (homepage phrase, group titles and statement, page and note titles, section headings) is set in `--ink-head` `#bfc3c6`, a light grey that sits in the black ground; running text stays in `--ink-2` and figures in ink.
 
+**Colours that belong to one place.** Besides red and green, colour appears only as light in a picture, never on text, a link or a control: the planets' own colours on the fronts; the homepage pictures (violet, gold, Saturn's sand, white, amber, blue); Crypto's amber (`--amber` `#ffb048`) on its lines, columns and globe; the Research Library's galaxy (lilac, pink, violet, blue); a blue rim of air on the Earths. The phone menu's short lines are the one trace of it in the interface. The palettes of the terminal, Your fund, Leagues, the Forum and the Filing Analyzer are in their sections and stay there.
+
 ### Named Rules
 **The Rise and Fall Rule** (owner's change, 22 Oct 2026; it replaces the charts-only rule). Red and green mean a rise or a fall, and nothing else. (One exception, owner, 1 Dec 2026: on the trading terminal the Buy and Sell controls are green and red and chart indicators have a palette of their own; see The terminal. Another, owner, 5 Dec 2026: the candles of Crypto's "Live" charts take Your fund's heat-map green `#16a354` and red `#d6303a`; see Crypto: live, from TradingView.) They colour chart marks and keys, and every figure on the site that shows a rise or a fall: price moves and percentage changes, the tape, the close-note panel, chart value labels, dashboard "Latest" panels and readouts, calendar changes (m/m, q/q, monthly changes) and earnings first-session moves. The figure always keeps its + or − sign, so colour is never the only cue; a figure that rounds to zero has no sign and stays in ink. Labels, prose, headings, units and words beside the figure ("on the day", "since 3 Oct", "q/q") stay in ink. Levels stay in ink even when signed: yields, rates, inflation rates, spreads, correlations, scores, EPS. Never in buttons, links, tags, status messages, errors, success messages or decoration. As text the figure uses `--up-text` / `--down-text` (`.mv--up`, `.mv--down`; SVG labels take the same classes), except on a dashboard heat cell, where it is white on the cell's own red or green (see Dashboard tile); `build_site.py` reads the class from the printed sign (`mv()`, `move_class()`), and the rolling figures colour a signed word when their element carries `data-moves`.
 
@@ -233,7 +237,7 @@ The site has no monospaced face. Read-out lines, small labels and the words draw
 
 ### Hierarchy
 - **Homepage phrase and closing line** (700, `clamp(2.5rem, 5.8vw, 5.5rem)`, 1.02, -0.035em), centred. **Homepage group title** (700, `clamp(2.5rem, 5.2vw, 4.75rem)`). **Homepage statement** (700, `clamp(1.75rem, 3.1vw, 2.875rem)`, 1.1).
-- **Page title** (700, `clamp(2.5rem, 6vw, 4.5rem)`, 1, -0.038em): inner page h1. A close note's headline uses the section title scale (700, `clamp(2rem, 4.2vw, 3.5rem)`, 1.02).
+- **Page title** (700, `clamp(2.5rem, 6vw, 4.5rem)`, 1, -0.038em): inner page h1, 72px at 1440 and 40px on a phone, centred above 960px and at the left below. A close note's headline uses the section title scale (700, `clamp(2rem, 4.2vw, 3.5rem)`, 1.02).
 - **Section heading on an inner page** (600, 1.375rem, -0.02em).
 - **Titles in lists and tiles** (600): note list, tool and report titles, dashboard tile, calendar event, accordion questions. Sizes as recorded in each page's section.
 - **Lede** (400, `clamp(1rem, 1.25vw, 1.125rem)`, 1.55): ink-2, max 52ch.
@@ -241,11 +245,13 @@ The site has no monospaced face. Read-out lines, small labels and the words draw
 - **Brand** (400, 0.8125rem, uppercase, 0.3em): the "Andra Markets" wordmark next to the mark.
 - **Actions** (400, 0.8125rem, uppercase, 0.14em): every button, followed by its arrow.
 - **Menu and filters** (400, 0.8125rem to 0.875rem): menu group names, filters, range switches, labels of fields.
-- **Small** (0.875rem) and **meta** (0.8125rem), 350: help text, statuses, note meta, chart keys, source lines, tags, legal line.
+- **Small** (0.875rem) and **meta** (0.8125rem), 400: help text, statuses, chart keys, source lines, tags, legal line. The line under a page's head (`.note__meta`), the names in a "Latest" panel and some table heads are 350.
 - **Figures** (400, tabular): levels and changes in panels and tables.
 - **Bold** inside text is 600.
 
-Uppercase with letter-spacing is used for the brand and for actions, nowhere else. No italics.
+Uppercase with letter-spacing is used for the brand, for actions, and for the small labels that belong to a picture or a tool (0.6875rem to 0.8125rem, 0.08em to 0.14em, ink-2: "Next" on Calendar, the regions on Central banks, the names on the dashboards' wall, the link down to the list, "Division" in the Interview simulator, "Agent 01" on Hedge Fund Data). Never for a heading, a section label over a heading, or prose. No italics.
+
+**Pages whose title is not the page title above** (each approved in its section; a new page does not borrow them): a company (at the left, with its price); the Hedge Fund Data front (36px, at the left, over the map) and its eight screens (no title and no site header, a bar of their own); the Research Library (28px, at the left, over the galaxy); the terminal and the simpler simulators (13px in the bar, 32px at the left); the Forum (18px, in its own bar); Leagues (136px, 800, at the left); Filing Analyzer (54px, 800); Interview simulator (80px, 800); Division test (88px, 800); CV builder (60px); Account (63px, over the horizon).
 
 ### Named Rules
 **The Tabular Numbers Rule.** `font-variant-numeric: tabular-nums` is applied only to elements that hold numbers: tape levels and changes and chip counts. Never on prose or punctuation-bearing text: the calendar's times and figures stay proportional, because tabular colons and points open wide gaps in this face ("10 : 00").
@@ -268,11 +274,14 @@ Uppercase with letter-spacing is used for the brand and for actions, nowhere els
 
 **Breakpoints (max-width) and what each collapses:**
 - **1100px:** dashboard grid 3 to 2 columns; the calendar drops its Type column.
-- **1100px:** the search button turns into its 44px icon (it was 1799px with twelve nav links; the four menu groups leave room for its label above 1100px, owner-approved 31 Oct 2026).
-- **960px:** the menu becomes the sheet (it was 1300px with twelve links; four groups fit the bar down to 961px, owner-approved 31 Oct 2026; the sheet shows one group at a time in the panel's cards since 2 Nov 2026); the menu button appears; header gap tightens 24px to 8px. The same width also takes the note, About, signup columns and the footer brand to full width; footer nav and social split 6/6; Lab tools go full width.
-- **860px:** the homepage puts each group's picture above its text, hides its header links behind "Menu" and its section marks.
+- **1280px:** the language code (EN) leaves the bar; the footer's row and the phone menu offer the change.
+- **1199px:** the bar's gaps close and Search keeps only its glass (from 1300px in French).
+- **1099px:** Contact us leaves the bar and stays in the footer.
+- **960px:** the menu becomes the sheet (see Header and nav) and the menu button appears, with Contact us and Sign in back in the bar while they fit; page titles go to the left. The same width also takes the note, About, signup columns and the footer brand to full width; the footer's columns become two; Lab tools go full width.
+- **899px:** the picture at the head of a data page stops filling the screen and becomes a plain block under the title.
+- **860px:** the homepage puts each group's picture above its text, hides its header links behind "Menu" and its section marks and language code.
 - **640px:** section padding 72px; body 1rem; section heads stack; tape columns become `40vw` each; dashboard tiles go to one column (18px 16px padding, reading figure 1.25rem); calendar becomes stacked rows and its filter labels sit above their chips (see Components); note archive stacks date over title; signup input and button stack; hero buttons stretch; footer links grow to 44px.
-- **520px:** every header button hidden (the Subscribe, paused, and Contact us, which sits at the foot instead: see Contact us); menu button shows its icon only.
+- **520px:** Contact us and Sign in leave the bar (they are at the foot); what is left is the mark, the wordmark, the Search glass and the menu's icon.
 
 Tap targets are at least 44px (actions, filters, links, the menu button, footer links on phones).
 
@@ -287,7 +296,7 @@ Light is the one exception to flatness, and it is drawn, not cast: the homepage'
 
 ## Shapes
 
-Square corners everywhere (`border-radius: 0` resets UA rounding on inputs). The only curves are data marks (2.5px chart dots), the icons, the horizon and the pictures of the groups.
+Square corners everywhere (`border-radius: 0` resets UA rounding on inputs). The only curves are data marks (2.5px chart dots), the icons, the horizon, the planets, globes and pictures, the Forum's bubbles and the cookie notice.
 
 Borders are 1px hairlines in `--rule` or `--rule-strong`, and they are lines, not frames: a rule above a tile or a card, a rule under each row of a list, a rule under a field. The one framed thing is the search palette, because it floats over the page; the sample CV in Break into Wall Street keeps a faint outline because it is a picture of a document.
 
@@ -299,13 +308,21 @@ Icons are Phosphor-style 256-unit SVG paths in an inline sprite (`warning-circle
 Since 3 Dec 2026 (owner: "quita las frases explicativas debajo de los nombres, deja solo lo pulsable") a group's screen on the homepage is its name and its links, with no sentence between them. Since 7 Dec 2026 (owner: "que para entrar en cada grupo se pueda acceder pulsando el nombre") the name itself opens the group's map, as the line under it does; it looks as before and brightens to ink on hover. The same day the homepage bar's group words (and the phone menu's) stopped scrolling to the group's screen: each opens the group's map, as the site header does; the dots at the side still move between the screens.
 `page()` in `tools/build_site.py`, `assets/home.css`, `assets/home.js`. The page does not load `site.css` or `site.js`. A fixed WebGL canvas fills the screen, over the space of the inner pages (see Elevation), and full-screen sections scroll over it.
 
-1. **Top.** "Markets, on the record." centred above a curved horizon: a thin line of white light with a soft flare at its centre. Nothing else.
+1. **Top.** "Markets, on the record." centred above a curved horizon: a thin line of white light with a soft flare at its centre. At the foot of the screen, the link Live Markets with its arrow and the live tape (see Live Markets).
 2. **Statement.** "What moved, and why. Every trading day, after the New York close.", lit word by word as it scrolls, on the left. Particles lift off the horizon, swarm (dim until they have nearly settled) and form the horse on the right; once formed it is shown as the engraving itself (`assets/horse-particles.webp`, from `andra-horse.png`), not as particles. On phones the horse is above the statement.
-3. **One screen per group of the menu.** Title, one line and the group's six sections as plain links on the left; its picture on the right, in fine lines of particles: Markets a globe with a ring (lines only, no dots on it); Tools a curved mesh; Research the S&P 500 at the close of every published note, with a column under each close; Careers a row of buildings rising. On phones the picture is above the text.
-4. **Forum** (owner-approved mock, 7 Dec 2026: `docs/proposals/home-forum.html`, third pass; "móntala en la portada"). "Forum" (a link to the room, like the groups' names) and one link, Open the forum, on the left; on the right a room where messages keep coming in, in the forum's own bubbles (`assets/home-forum.js`, classes `hf-`). Someone types (three dots), the dots fade and the message takes their place, rising 18px out of a slight blur (0.7s, `cubic-bezier(.22,1,.36,1)`); reactions follow a second later; everything above glides up instead of jumping (FLIP, 0.7s). The oldest fade out at the top. A move is signed and in `--up-text` or `--down-text`; names are never coloured. The messages are written for this screen, not read from the forum; it runs only while the screen is near, and with reduced motion they stand still. Behind it, the close's horizon (its figure is the close's, `data-shape` 7). Two pictures were turned down first: figures drawn in lines ("0 profesionales") and a speech bubble built of a nebula ("parece barato"). On phones the room is above the words.
-5. **Closing.** The horizon again, "On the record, every trading day." and Contact us, with the copyright, the legal line and Privacy and cookies at the foot.
+3. **One screen per group of the menu**, in the menu's order: Markets, Research, Hedge Fund Data, Tools, Crypto, Careers. On the left the name and one link, nothing else, both to the group's front: "All markets, on one map", "All research, on one map", "Eight kinds of alternative data, on one map of the world", "All tools, on one map", "All of Crypto, around the Earth", "Everything for a career in markets, on one map". On the right its picture (`figs()` in `assets/home.js`; drawn or a photograph, not made of particles), in a light of its own:
+   - **Markets:** a globe of knots joined by fine arcs, violet, turning.
+   - **Research:** a burst of branches from one core, gold.
+   - **Hedge Fund Data:** Saturn with its rings, from photographs (`saturn.jpg`, `saturn-ring.png`, credited in Data sources).
+   - **Tools:** a candle chart with its average and its volume, white. A drawing: it carries no figure and no red or green.
+   - **Crypto:** Bitcoin's sign in a golden nebula (see Moving between pages).
+   - **Careers:** a row of towers with lit windows over a line of light, blue.
 
-- **Header:** the mark and name on the left; Markets, Tools, Research, Careers and Contact on the right, which scroll to their screens. At 860px and below, "Menu" opens a full-screen black list of the same. A column of short marks at the right edge shows the current screen (wide screens).
+   On phones the picture is above the text.
+4. **Forum** (owner-approved mock, 7 Dec 2026: `docs/proposals/home-forum.html`, third pass; "móntala en la portada"). "Forum" (a link to the room, like the groups' names) and one link, Open the forum, on the left; on the right a room where messages keep coming in, in the forum's own bubbles (`assets/home-forum.js`, classes `hf-`). Someone types (three dots), the dots fade and the message takes their place, rising 18px out of a slight blur (0.7s, `cubic-bezier(.22,1,.36,1)`); reactions follow a second later; everything above glides up instead of jumping (FLIP, 0.7s). The oldest fade out at the top. A move is signed and in `--up-text` or `--down-text`; names are never coloured. The messages are written for this screen, not read from the forum; it runs only while the screen is near, and with reduced motion they stand still. Behind it, the close's horizon (its figure is the close's, `data-shape` 7). Two pictures were turned down first: figures drawn in lines ("0 profesionales") and a speech bubble built of a nebula ("parece barato"). On phones the room is above the words.
+5. **Closing.** The horizon again, "On the record, every trading day." with Forum and Contact us; at the foot the copyright, the legal line, Privacy and cookies, Cookie settings and the five languages.
+
+- **Header:** the mark and name on the left; then Markets, Research, Hedge Fund Data, Tools, Crypto, Careers, Forum, Contact, Sign in (Account once signed in) and the language code. The group words open each group's front, never a screen of this page. No Search here. At 860px and below, "Menu" opens a full-screen black list of the same with the languages at its foot. A column of short marks at the right edge shows the current screen and moves between them (wide screens).
 - **Particles:** up to 800,000 on wide screens and 400,000 on small ones; the count drops by itself when frames run long, and the rest brighten to compensate (then, if still needed, the canvas gets smaller). The canvas never holds more than 3.2 million pixels. None are drawn while the horizon alone or the finished horse is the picture, only the dust in the air. Scrolling takes them from one picture to the next; a jump between screens that are not neighbours (from the header) takes them straight from one picture to the other. Particles in transit are dimmed, and on phones every particle is less than half as bright, so the cloud never covers the text.
 - **Opening the site.** The page starts dark. A point of light comes up at the centre, the horizon spreads from it to both sides (about 2.6s), the phrase rises out of a blur at 1.35s and the header fades in at 2.3s. Once per visit; after that a short version (about 1.1s). If the scene never starts the phrase and header are shown after four seconds, and at once without WebGL.
 - **Fallbacks:** reduced motion draws still frames, with no opening and no leaving move. Without WebGL the text stands on black.
@@ -323,11 +340,9 @@ Words, not slabs. Every `.btn` (primary, ghost and small alike) is its label in 
 ### Header and nav
 - **Structure:** fixed, 64px. Left to right: the mark and the wordmark (the link home), the menu groups (Markets, Research, Hedge Fund Data, Tools, Crypto, Careers, then the word Forum), Search, the language switch (EN), Contact us and Sign in (Account once signed in; see Account), the last two in the uppercase tracked style, and the menu button at 960px and below. In the bar Contact us is plain words with no line beside it, and search carries no shortcut hint (owner, 11 Nov 2026). The mark is a plain element; it was the theme switch until 11 Nov 2026.
 - **Over the page:** clear at the top; once the page scrolls a black fade sits behind the bar.
-- **Menu groups** (owner-approved, 31 Oct 2026; they replace the twelve flat links; six sections in every group, owner-approved 1 Nov 2026): Markets (Dashboards, Fed & Rates, Calendar, World, FX, Companies), Tools (Options, Bonds, Risk & portfolio, Valuation & growth, Market replays, Strategy games: the fourteen Lab tools and Simulators in six themes, each a page of its own, `lab/options/`, `lab/bonds/`, `lab/risk-and-portfolio/`, `lab/valuation-and-growth/`, `simulators/market-replays/` and `simulators/strategy-games/` (owner, 4 Nov 2026: until then each opened its group halfway down the Lab or Simulators page, `lab/#options` to `simulators/#games`, unlike the sections of the other groups; see Tools theme pages)), Research (Daily note, Research Library, Chart of the day, Central banks, Recession watch, Market history), Careers (Interview prep, Interview simulator, Break into Wall Street, Recruiting calendar, Firms, Application tracker), from `NAV_GROUPS` in `tools/build_site.py`. Each group is a button (0.9375rem/550, ink-2, ink on hover) with a caret-down icon at 0.75em; open, it reads in ink with a 1px ink underline at 0.5em and the caret turns over (200ms). A click opens its panel and closes any other; a second click, a click outside, Escape (focus back on the button) or a link closes it, except a plain click on a section where the browser moves between pages with a view transition: there the panel stays open until the next page shows, as the section's name flies into its title (see Page transitions). Without JavaScript a panel opens on hover and focus.
-- **Menu panel (above 960px):** fixed under the header to the foot of the screen, on black. The group's picture, a still line drawing of the homepage's scene for that group (`nav_art()` in `tools/build_site.py`; the Research one is drawn from the published notes' closes), sits alone in the middle with the six sections around it, each with its small chart, name, line and arrow. No title or line of text in the middle. Switching groups, the closing group's links are hidden at once so they never pile up while its panel fades.
-- **Menu sheet (960px and below):** the group names in a row, the open one underlined, and its six sections in a list under them. No picture and no title.
-- **Open group button:** ink and underlined; no outline or box round it.
-- **Search:** a magnifying glass and "Search", with no border and no shortcut hint; the glass alone at 1100px and below.
+- **Group words:** seven plain links, each to its front: Markets (`markets/`), Research (`research-map/`), Hedge Fund Data (`hedge-fund-data/`), Tools (`tools-map/`), Crypto (`crypto/`), Careers (`careers/`) and Forum (`forum/`). 0.8125rem/400, 0.02em, ink-2, ink on hover, 44px tall. No caret and no panel: a group's sections are all on its front (owner, 15 and 19 Nov 2026). The groups and their sections come from `NAV_GROUPS` and their addresses from `GROUP_MAPS` in `tools/build_site.py`, where the panel's code remains for a group with no front; none is built today.
+- **Menu sheet (960px and below):** full screen on the site's space. The seven names one under another (2.25rem/300, -0.02em, ink, rows of 84px or 11.5% of the height if less, a `--rule` hairline under each), each with a 34px line at its right in its group's light: Markets violet `#ac90ff`, Hedge Fund Data sand `#ffbe6e`, Tools blue `#3c8cff`, Crypto amber `#ffb048`, the rest ink. The five languages close it at the foot.
+- **Search:** a magnifying glass and "Search" (0.875rem/550), with no border and no shortcut hint; the glass alone at 1199px and below.
 - **Contact us:** uppercase words, without the action's line and arrow; see Contact us.
 
 ### Filters and range switches
@@ -344,16 +359,16 @@ Text, search, number and email inputs, selects and text areas are a single line 
 Dashboard tiles, question cards and the chart of the day's figure carry one `--rule` hairline above and nothing around; they do not change tone on hover. Tags are plain small text in ink-3 with no border.
 
 ### Footer
-`--rule` top border, 64px above and 40px below. On the left the mark and wordmark, a one-line description, Contact us and the social links. On the right five columns of links, each under its name in ink: Markets (Dashboards, Fed & Rates, Calendar, World markets, FX, Companies), Tools (Lab, Simulators), Research (Daily note, Research Library, Chart of the day, Central banks, Recession watch, Market history), Careers (Interview prep, Interview simulator, Break into Wall Street, Recruiting calendar, Firms, Application tracker) and Andra Markets (Methodology, Data sources, Legal notice, Privacy and cookies). Links 0.875rem in ink-3, ink on hover. Then the copyright and the legal line. At 960px and below the columns become two and the brand block sits above them. The homepage has no site footer; its closing screen carries the legal line.
+`--rule` top border, 64px above and 40px below. On the left the mark and wordmark, "Research on US and global markets.", then Forum, Contact us and Sign in as uppercase words, and LinkedIn and TikTok below. On the right one column per group, its name in ink (0.8125rem) over one link to its front: Markets (All markets), Research (All research), Hedge Fund Data (All eight screens), Tools (All tools), Crypto (All crypto), Careers (All of Careers); and Andra Markets with its five (Methodology, Data sources, Legal notice, Privacy and cookies, Cookie settings). Four columns to a row. Links 0.875rem in ink-3, ink on hover. Then the copyright, the legal line and, at its right, the five languages. At 960px and below the columns become two and the brand block sits above them. The homepage has no site footer; its closing screen carries the legal line.
 
 ### Moving between pages
-- **Crypto's picture (owner, 28 Nov 2026: "we need a symbol"; a coin drawn in lines was turned down, then "only the sign, the B, with a golden nebula", "more real", "the walls built with the nebula"):** Bitcoin's sign with its walls made of golden gas, in a nebula with dust lanes and stars. It is a generated picture, not a photograph (`tools/make_crypto_sign.py` writes `assets/crypto-sign.webp`, 1000px, its light as its transparency), added over the sky by `figs()` in `assets/home.js` at shape 5, where it breathes slowly in size and brightness; it does not move otherwise. The shapes are now seven: the horse, Markets, Tools, Research, Careers, Crypto, the close.
+- **Crypto's picture (owner, 28 Nov 2026: "we need a symbol"; a coin drawn in lines was turned down, then "only the sign, the B, with a golden nebula", "more real", "the walls built with the nebula"):** Bitcoin's sign with its walls made of golden gas, in a nebula with dust lanes and stars. It is a generated picture, not a photograph (`tools/make_crypto_sign.py` writes `assets/crypto-sign.webp`, 1000px, its light as its transparency), added over the sky by `figs()` in `assets/home.js` at shape 5, where it breathes slowly in size and brightness; it does not move otherwise. The shapes are eight, in the order of the page: 0 the horse, 1 Markets, 2 Research, 3 Hedge Fund Data, 4 Tools, 5 Crypto, 6 Careers, 7 the close (the Forum's screen uses 7 too).
 - **Leaving the homepage:** a click on a link to another page fades the text and scales the scene up into the dark (about 0.6s), then the page changes (`assets/home.js`). It leaves `andra-arrive` in `sessionStorage`.
 - **Arriving in a section:** the page's head reads that note before the first paint (`ARRIVE_BOOT` in `tools/build_site.py`, ignored after 8s) and marks `html.arrive`: the page rises out of the dark and the header and footer fade in.
 - **Back to the homepage:** the page left fades to black (300ms; `HOME_VT` in `tools/build_site.py`, type `home`, the motion in `home.css`; owner-approved, 7 Dec 2026, before it was simply cut) and the homepage opens again with the short opening.
 - **To and from the account page** (owner-approved, 7 Dec 2026): it moves as the homepage does. Coming from a section page, that page fades to black and the account page rises out of the dark (`ACCOUNT_BOOT`); coming from the homepage, the scene goes into the dark as always and the account page rises the same way. Leaving it, the horizon scales up into the dark (`assets/account.js`, the homepage's way out) and the next page rises. Its bar's group words open each group's map, as the site header does, never the group's screen on the homepage.
 - **From a heatmap to a company:** `companies/go/` takes part in the move between sections with its words held back for 1.5s, so the heatmap fades, the header stays and the company's page rises as one move.
-- **From one section to another:** a view transition across pages (`VIEW_TRANSITION`, type `section`; Chrome, Edge and Safari, others change page as before). The header keeps its place, the page going fades and the next one rises into place; from the open menu, the section's name flies into the new page's title. `assets/site.js` leaves `andra-move` in `sessionStorage` for it.
+- **From one section to another:** a view transition across pages (`VIEW_TRANSITION`, type `section`; Chrome, Edge and Safari, others change page as before). The header keeps its place, the page going fades and the next one rises into place. `assets/site.js` leaves `andra-move` in `sessionStorage` for it.
 - **Fallbacks:** reduced motion, a link opened in a new tab or window, and a PDF all go straight to the page.
 
 ### Account (`account/`, owner-approved mock, 2 Dec 2026)
@@ -415,8 +430,23 @@ The one place the site shows somebody else's interface: TradingView's free widge
 - **Homepage tape:** the same tape along the foot of the first screen, under the horizon: 58px (52px at 640px and below), a 10% hairline above, no ground, at 82% opacity (full on hover), fading out at its left behind "LIVE MARKETS" and the long arrow (the homepage's link style). It fades in once loaded, after the opening, and leaves with the first screen. All of it links to `live-markets/` except TradingView's mark at the right end, which keeps its own link.
 - **Policy:** only these two pages' Content Security Policy admits TradingView (`TV_MARK` in `build_site.py`); the privacy policy and the data sources page name it.
 
+### The picture at the head of a data page (owner, Nov 2026)
+Many data pages open on their own figures drawn as light, before the list or the tables. What they share: the picture fills the first screen from edge to edge behind the centred title (about a screen tall, never over 1100px) with no box; the head's rule goes, and the lede and the source line step back where the picture needs the room; it is drawn from the figures the page already holds and invents none; pointing at a thing names it with its figure and date, a press opens it; the list or tables stay below and are the page when there is no script; an uppercase link at the foot goes down to them ("All dashboards", "Latest readings", "Every episode"). At 899px and below it is a plain block under the title. Reduced motion holds it still. White light, with red and green only for a rise or a fall.
+
+| Page | Picture | Script |
+|---|---|---|
+| Dashboards | The nine tiles as a curved wall of screens, each marked by four corners of light; it leans with the pointer and the screen pointed at comes forward. Not on phones, where the tiles are the page. | `dash-wall.js` |
+| Fed & Rates | The United States at night from orbit: the Board, the twelve Reserve Banks, arcs of light between them, the year's voters brighter. | `fed-night.js` |
+| Central banks | Every bank as a knot on the rim of a map of light, tied to its region, with its rate and last move beside it. | `banks-map.js` |
+| Recession watch | The five indicators as a seismograph, one line each, the recessions as bands across all five, today's reading at the right. | `recession-seis.js` |
+| Daily close notes | The S&P 500 across every note as a ribbon, a point of light per note; the latest note's headline over it. | `notes-ribbon.js` |
+| Market history | How far the S&P 500 stood under its record each day since 1928, the falls as valleys under water. | `history-water.js` |
+| World markets, FX | The Earth (see Lenses). | `earth.js` |
+| Companies | The globe of companies by sector, a point each. | see its section |
+| Calendar | No picture: the next event in large type with its countdown (see Calendar by day). | `calendar-days.js` |
+
 ### Dashboards page (`dashboards/`, 31 Oct 2026)
-The dashboards section that was on the homepage, as an inner page: the page head ("Dashboards", the lede "Interactive views across rates, equities, macro and cross-asset. Open any one for its full history." and, under it, "Figures to the close of [Friday 30 Oct 2026]. Each tile names its own source and date." at 0.875rem ink-2, the newest session among the daily tiles, left out while no tile has figures), then the filter chips, the status line and the tile lattice: three columns, two at 1100px and below, one at 640px and below. The head's rule sits `clamp(32px, 5vw, 56px)` above the chips. Each dashboard page's crumbs ("Dashboards / [Category]") link back here.
+On wide screens it opens on the wall (see The picture at the head of a data page). Below it, the dashboards section that was on the homepage, as an inner page: the page head ("Dashboards", the lede "Interactive views across rates, equities, macro and cross-asset. Open any one for its full history." and, under it, "Figures to the close of [Friday 30 Oct 2026]. Each tile names its own source and date." at 0.875rem ink-2, the newest session among the daily tiles, left out while no tile has figures), then the filter chips, the status line and the tile lattice: three columns, two at 1100px and below, one at 640px and below. The head's rule sits `clamp(32px, 5vw, 56px)` above the chips. Each dashboard page's crumbs ("Dashboards / [Category]") link back here.
 
 ### Dashboard tile
 A cell in the hairline lattice; no card chrome. Owner-approved from mock A, 1 Nov 2026 ("tiles that read"): every tile can be read without a pointer, on a phone too.
@@ -541,10 +571,10 @@ Fifty markets on eight measures (twenty-five until 13 Nov 2026), from `tools/wor
 
 ### Crypto: the front (`crypto/`; owner-approved sketches and build, 28 Nov 2026: "the globe in the middle", the sections either side, "remove the extra text", "remove the numbers", "Where it trades in the same tone as the rest")
 `tools/page_crypto.py` (`landing`), `assets/crypto-globe.js` in layers mode, `.ch` in `assets/theme.css`.
-- **Desktop (900px and wider):** the title centred, the whole Earth in the middle (`.cg.ch__globe`, never cut), and the sections by name alone either side of it: five on the left, set right, four on the right (Where it trades, Prices, Compare, Bitcoin, Pulse; Liquidations, Derivatives, Network, Stablecoins & DeFi; Compare added on 5 Dec 2026, Pulse and Liquidations on 6 Dec 2026). Names at 1.5rem/400 in `--ink-head` at 0.82 opacity, 1 on hover and focus; no amber, no figure, no description, no rule.
+- **Desktop (900px and wider):** the title centred, the whole Earth in the middle (`.cg.ch__globe`, never cut), and the sections by name alone either side of it: five on the left, set right, five on the right (Where it trades, Prices, Compare, Bitcoin, Pulse; Liquidations, Derivatives, Network, Stablecoins & DeFi, Fear & Greed; Compare added on 5 Dec 2026, Pulse and Liquidations on 6 Dec 2026, Fear & Greed on 15 Dec 2026). Names at 1.5rem/400 in `--ink-head` at 0.82 opacity, 1 on hover and focus; no amber, no figure, no description, no rule.
 - **Layers:** the Earth turns alone; the pointer or the focus on Where it trades puts on its columns, on Network its Lightning lights (`data-layer` on the link); any other section takes the layer off.
 - **Foot:** the sources and the Earth's credit in one `report__src` line under the piece. The lede is kept for screen readers only.
-- **Phones:** the title, the globe, then the nine names in one centred column (1.375rem); no layers, as there is no hover.
+- **Phones:** the title, the globe, then the ten names in one centred column (1.375rem); no layers, as there is no hover.
 
 ### Crypto: where the coins trade (`crypto/exchanges/`, moved from `crypto/` on 28 Nov 2026 when the front took that address; owner-approved sketch and build, 27 Nov 2026)
 The fifth group (amber, `--amber #ffb048`, `--amber-2 #ffd99a`). **No text in gold (owner, 5 Dec 2026: "no quiero un solo texto con color dorado").** Amber stays only as light: the globe's columns and town lights, the lines of light of the race, the pulse, the hashrate and the portfolio, their dots. Every name, figure and label drawn beside them is ink (white or grey), and a rise or a fall keeps its red or green. After the Bitcoin sun with its planets, an eclipse and two flat maps were turned down, the owner asked for "sober, like the maps, and realistic". From `.cache/crypto/crypto.json` (`tools/crypto_data.py`, CoinGecko); `tools/page_crypto.py`, `assets/crypto-globe.js`.
@@ -586,7 +616,7 @@ After two visual pieces were turned down, the owner asked for clean data pages l
 - **Latest:** whole market, Bitcoin's, Ethereum's and the stablecoins' shares, how many rose and fell in 24 hours (stablecoins left out), the largest rise and fall.
 
 ### Crypto: Bitcoin vs markets (`crypto/markets/`; owner-approved sketches and build, 27 Nov 2026: first the clean data page, then "can we make it cooler?", option C: the race and the portfolio's control)
-> **Merged into Bitcoin (owner, 28 Nov 2026: "merge Bitcoin and Bitcoin vs markets").** One page, `crypto/bitcoin/`: the race under its head, Bitcoin's own panels (price, below the record, the four cycles, every great fall), then "Beside the markets" (`#markets`) with the panels below, and four of these figures added to Latest. `markets_parts()` in `tools/page_crypto.py` hands the pieces to `bitcoin_page()`; both scripts load. `crypto/markets/` stays as a page that sends the reader on to `crypto/bitcoin/#markets`. The group is now six sections, three either side of the Earth on its front.
+> **Merged into Bitcoin (owner, 28 Nov 2026: "merge Bitcoin and Bitcoin vs markets").** One page, `crypto/bitcoin/`: the race under its head, Bitcoin's own panels (price, below the record, the four cycles, every great fall), then "Beside the markets" (`#markets`) with the panels below, and four of these figures added to Latest. `markets_parts()` in `tools/page_crypto.py` hands the pieces to `bitcoin_page()`; both scripts load. `crypto/markets/` stays as a page that sends the reader on to `crypto/bitcoin/#markets`. The group's sections today are listed in Crypto: the front.
 
 The Fed & Rates grid, from `.cache/crypto/btc.json` and `.cache/crypto/markets.json` (`tools/crypto_data.py`: Yahoo Finance daily closes since September 2014 of the S&P 500, the Nasdaq Composite, gold futures, the dollar index and long Treasuries, the TLT fund with its income), aligned on the S&P 500's trading days; `tools/page_crypto.py` (`markets_page`) computes every table, `assets/crypto-markets.js` draws.
 - **The race (under the head, full bleed, 460 to 620px):** Bitcoin and the five markets, each at 100 on the same day, on a plain scale. Bitcoin is the group's amber (2.4px with a three-pass glow and a 24px head); the others ink and greys (1 to 1.2px, fainter glow). The lines draw themselves from the start to today in seven seconds, once the block is on screen; the month counts at the left in the headline weight (2 to 3.25rem/700), each line's name and level ride at its head, set apart where two would touch. Chips 1Y, 3Y, 5Y (default), 10Y and the first year choose the start; Replay runs it again. Once run, pointing at it or the arrow keys read out any day (the date gains its day, a hairline marks it, the read-out line lists every level). Under reduced motion it is drawn at once. Amber marks Bitcoin, not a rise.
@@ -668,7 +698,7 @@ The sixth group: alternative data, one working screen a section. **The group is 
 - **Homepage cards (Lab tools live):** the wide card opens the options payoff diagram, the other the bond calculator (its Illustrative chart is a 10-year 4% bond's price against yield with the duration line), and the full-width row reads "Also in the Lab": a sentence naming the eight other tools, then links to risk and correlation, the Black-Scholes pricer and all tools.
 
 ### Tools theme pages (`lab/options/`, `lab/bonds/`, `lab/risk-and-portfolio/`, `lab/valuation-and-growth/`, `simulators/market-replays/`, `simulators/strategy-games/`)
-The six sections of the Tools menu, each a page of its own since 4 Nov 2026 (owner: the menu took you into the Lab page, not to the section, unlike the other groups), from `TOOL_THEMES` in `tools/build_site.py`. The Lab index layout with nothing new: the page head (title, the theme's name, so the menu's name flies into it as for every section; a lede of one sentence on what its tools do, then "Every tool runs in your browser: nothing you enter is sent or stored." or, for the simulators, "Every simulator runs in your browser; your results stay on your device."), then its tools as the index's ruled list (`.learn-list.lab-index`, max 44rem, `--rule-strong` top rule), each row exactly as on the Lab or Simulators index. No crumbs, as on the other section pages; the tools' crumbs lead back here. The Lab and Simulators indexes stay, with every tool in its themes, and are still in the footer.
+The six themes of Tools, each a page of its own since 4 Nov 2026 (reached from the Lab and Simulators and by search; the menu opens `tools-map/`) (owner: the menu took you into the Lab page, not to the section, unlike the other groups), from `TOOL_THEMES` in `tools/build_site.py`. The Lab index layout with nothing new: the page head (title, the theme's name, a lede of one sentence on what its tools do, then "Every tool runs in your browser: nothing you enter is sent or stored." or, for the simulators, "Every simulator runs in your browser; your results stay on your device."), then its tools as the index's ruled list (`.learn-list.lab-index`, max 44rem, `--rule-strong` top rule), each row exactly as on the Lab or Simulators index. No crumbs, as on the other section pages; the tools' crumbs lead back here. The Lab and Simulators indexes stay, with every tool in its themes, and are still in the footer.
 
 ### Simulators (`simulators/`; owner-approved, 30 Oct 2026, leaner layout approved the same day)
 Market games, separate from the Lab: the Trading Simulator, Trade the History, the Panic Test, Guess the Fed, the Portfolio Builder and Your fund. They run in the browser (`assets/terminal.js` for the Trading Simulator and the Panic Test, which are one paper trading terminal since 1 Dec 2026: see The terminal; `assets/fed-game.js`, `assets/portfolio-game.js`); their data is `assets/simdata-*.js` (see README, Simulators data). Results stay in localStorage.
@@ -753,7 +783,7 @@ The Trading Simulator, Trade the History and the Panic Test are one paper tradin
 A company's page (`companies/<slug>/`), Fed & Rates and FX keep their head and put each part in a tab: a row of words under the head (1rem, 600, `--ink-3` at rest, `--ink` chosen, no underline on the chosen one), a hairline above and a stronger one under the row, sticky under the header on a 86% black ground. A company's tabs: Overview (against its peers, key figures), Valuation, Income, Balance and cash, Price and risk, News and analysts (US companies only), Ahead, Memo. Fed & Rates: Policy rate, Next meetings, Treasury curve, Inflation and jobs, Real yields, How it works; its range chips show only on the tabs with charts over time, the Latest panel stays at the right of every tab, and no rule sits under its head or above its panels. FX: Latest analysis, Currencies, Charts, Every analysis. The address ends in the tab (`#valuation`) and a link to an id inside a tab opens it; arrows move along the row. Scripts: `assets/company.js` (its own tabs, redrawing its charts), `assets/page-tabs.js` (Fed & Rates and FX; a change of tab sends a resize for the charts to redraw). On the FX page the link "Read the analysis" has no long line beside it.
 
 ### Tools: Mars and the frontier (`tools-map/`; owner-approved mock, 10 Dec 2026; it replaces the two atoms of 25 Nov 2026)
-The page the Tools menu opens (owner, 9 and 10 Dec 2026: "el planeta que sea marte, en la esquina izquierda, un poco mas pequeño", "iguala los dos lados", "pon la frontera esa de correlacion, pero con mucha aura", "en el movil no la pongas"). The site's sky, no page lede and no boxes; the only colour is the planet and a trace of blue in the frontier's light.
+The page the word Tools opens (owner, 9 and 10 Dec 2026: "el planeta que sea marte, en la esquina izquierda, un poco mas pequeño", "iguala los dos lados", "pon la frontera esa de correlacion, pero con mucha aura", "en el movil no la pongas"). The site's sky, no page lede and no boxes; the only colour is the planet and a trace of blue in the frontier's light.
 - **Mars:** rising from the bottom left corner, a little under a third of a wide screen (radius 74% of the height, centre 6% in and 20% below the foot; on a tall screen 88% of the width), lit from the right so the Lab's names sit on its night side, with a thin warm rim and air at the edge, turning very slowly (0.004 rad/s; still under reduced motion). A canvas over the sky, as tall as the first screen, fading out over its last 14%; it appears over 1.2s once its map is in. `assets/front-planet.js` (shared with the Markets front; what differs is in the canvas's `data-planet`) draws it with one WebGL shader from `assets/mars.jpg` (Solar System Scope, CC BY 4.0, credited in Data sources); with no WebGL there is no planet and the page is its lists.
 - **The two sides:** the title "Tools" centred; the Lab at the left (right-aligned) and Simulators at the right, level, each 21% of a 1328px measure: the name (2rem/700, -0.035em, ink-head, a link to `lab/` or `simulators/`), a count in 0.875rem ink-3, then its tools as plain links (1.0625rem/400, ink-2, ink on hover) in one list per theme, 14px between themes, no theme labels. Leagues follow the simulators: Today's session, Divisions, Private leagues. Each theme's list carries the name the old section addresses arrive at (`tools-map/#options`): its links read in ink. Below 900px one centred column, the Lab first.
 - **The efficient frontier (900px and wider only):** between the two sides, the Lab's own curve in light on a 2D canvas (58% of the width, at most 800px, 4:3): a white line with a soft blue-white glow, its efficient half brighter, fading to the right; a bright point at the least risky portfolio beside the planet's edge; a cloud of 2,600 portfolios inside it, denser near the line; a faint aura at the turn. Decoration: it is hidden from screen readers, carries no figures and does not move. A stronger version, with a star at the turn, was turned down (owner, 10 Dec 2026).
@@ -887,7 +917,7 @@ A mock interview answered aloud or typed, against the clock, with a report kept 
 Every mock interview with its report (`assets/your-interviews.js`; kept out of search engines), first in the account screen's list. Stats in three (interviews, best with its division, weakest topic); Score per interview with a division filter when there is more than one; the change on the last interview and since the first, signed and in green or red; a chart of the score per interview in ink (a score is not a rise or a fall): a smooth line held between its points, a soft wash under it, the best as a dashed rule, the average of the last five dotted, dates and divisions under it, a tooltip on hover or tap and a second tap opening the report (min-width 600px, scrolling sideways on phones). Your topics: ink bars of the share nailed, best first, the weakest two marked To review. Share your progress, Every interview (six, then Show all), Delete all; one report opens in place (`#r=`), with Share this result and Delete this report. Signed out it shows the reports kept in this browser; signed in, reports still in the browser can be added to the account.
 
 ### Contact us (`contact/`, owner-approved mock, 8 Nov 2026)
-- **Button:** "Contact us", a small ghost button (40px, 0.875rem, square, `--rule-strong` border, ink label; fills with ink on hover), linking to `contact/`. Above 520px it sits at the right end of the header on every page: after the search on inner pages (16px to the legal line on the homepage at 960px and below, 24px above). At 520px and below the header hides it with its other buttons and it sits at the foot instead (owner: "en el movil ponlo abajo"): on inner pages in the footer, under the brand line, where it shows at every width; on the homepage, which has no footer, centred under the four groups at the foot of the screen (24px from the bottom, or the safe area), where the horse and the names keep sitting as one block between the phrase and it, so the screen still does not scroll (checked at 360x740, 375x667 and 390x844). While a group is open its sections show over that room, so the button gives way (hidden) until it closes. On the homepage both forms follow the header and the index: clear while the particles form the text, in at 450ms once it settles, gone at once when the hero leaves; without WebGL the foot button rises in with the hero copy (`--i:3`).
+- **Button:** "Contact us", plain uppercase words with no border (see Header and nav), linking to `contact/`. Above 520px it sits at the right end of the header on every page: after the search on inner pages (16px to the legal line on the homepage at 960px and below, 24px above). At 520px and below the header hides it with its other buttons and it sits at the foot instead (owner: "en el movil ponlo abajo"): on inner pages in the footer, under the brand line, where it shows at every width; on the homepage, which has no footer, centred under the four groups at the foot of the screen (24px from the bottom, or the safe area), where the horse and the names keep sitting as one block between the phrase and it, so the screen still does not scroll (checked at 360x740, 375x667 and 390x844). While a group is open its sections show over that room, so the button gives way (hidden) until it closes. On the homepage both forms follow the header and the index: clear while the particles form the text, in at 450ms once it settles, gone at once when the hero leaves; without WebGL the foot button rises in with the hero copy (`--i:3`).
 - **Page:** an inner page. Title "Contact us", lede "Questions, corrections or ideas for Andra Markets: write to us, or follow the research on LinkedIn and TikTok." The body is a ruled list under a `--rule-strong` top rule, one row per way in, `--rule` between them, at least 92px tall: the icon (1.5rem; `envelope-simple`, then each channel's logo from `SOCIALS`), the name (1.375rem/540, -0.02em; 1.1875rem at 640px and below) and the address under it (0.9375rem ink-2; 0.875rem on phones): andramarkets@gmail.com (`CONTACT_EMAIL`), linkedin.com/company/andramarkets, @andramarkets. The email row opens the visitor's mail app (`mailto:`) and ends with a "Copy address" small ghost button ("Copy" at 640px and below); it swaps to a tick and "Copied" for 2.4s as the share button does, and says "Email address copied." to screen readers. Without the clipboard it shows "Select the address and copy it: ..." under it; without JavaScript the button is hidden. Each channel row ends with the arrow up and to the right (1.25rem) and carries `rel="me"`. On hover the name underlines (1px `--rule-strong`) and the arrow moves `translate(2px, -2px)`. Under the list, in ink-3 at 0.875rem: "Andra Markets does not give personal investment advice: see the legal notice."
 
 ### Data sources, legal notice, privacy (`/sources/`, `/legal/`, `/privacy/`)
@@ -924,7 +954,7 @@ The whole site in English, Spanish, Portuguese, French and German. English stays
 - **Type:** Inter covers every accent of the five languages; nothing else changes.
 
 ### Search
-- **Button:** in the header after the nav, hidden without JS. Above 1200px a 40px outline button (`--rule` border, magnifying glass, "Search"; the shortcut is no longer written beside it, though it still works); at 1200px and below a 44px icon button like the menu button.
+- **Button:** in the header after the nav, hidden without JS; see Header and nav.
 - **Palette:** ⌘K or Ctrl K (or "/") opens it from any page. A scrim (`--scrim`) over the page and a 560px panel at 12vh: ground fill, `--rule-strong` border, square, no shadow. A 56px input row, then results grouped as Companies, Dashboards, Close notes, Reports (weekly reviews and research) and Pages (group labels 0.8125rem ink-3), each row a title (0.9375rem/500) and meta (type or date, 0.8125rem ink-3). A `--ground-2` band glides to the active row (220ms); arrows move it, Enter opens, Esc or a click outside closes and returns focus. Opens with a fade and `translateY(-8px) scale(0.985)` to rest over 240ms.
 - **Index:** `assets/search-index.js`, written by `tools/build_site.py` from the dashboards, the published notes and the main pages, loaded the first time search opens (a .js file because the deploy refuses JSON). Matches the title first, then keywords (descriptions, sources, dates); letters-in-order matching only from four characters.
 
@@ -1004,17 +1034,17 @@ Every unknown value is a bracketed placeholder (`[date]`, `[live]`, `[source]`, 
 - **Do** publish only as "Andra Markets".
 
 ### Don't:
-- **Don't** round any corner; everything is square (0px).
-- **Don't** add shadows, cards or boxes. The search palette is the one framed panel.
+- **Don't** round any corner; everything is square (0px). The Forum's bubbles and the cookie notice are the exceptions.
+- **Don't** add shadows, cards or boxes. The search palette is the one framed panel; the exceptions are listed in Key Characteristics.
 - **Don't** add a light theme or a second theme.
-- **Don't** use gradients except for light: the homepage's horizon and flare, the space behind inner pages and the fade behind the fixed header.
+- **Don't** use gradients except for light: the homepage's scene, the planets, globes and pictures at the head of a page, the space behind inner pages and the fade behind the fixed header.
 - **Don't** use red or green for anything but a rise or a fall: not for errors, success, tags, links, labels or prose, and never on a figure without its sign.
 - **Don't** put an eyebrow, kicker or category label above a heading.
 - **Don't** use em dashes or en dashes in copy; use commas, colons or full stops.
 - **Don't** put a personal name anywhere on the site. The one exception is the privacy policy, which names the owner as the data controller (GDPR art. 13; owner, 2 Nov 2026).
 - **Don't** crop, redraw, recolour (in the file), replace or regenerate `andra-horse.png`. The approved derivatives are the favicon set, the transparent marks and the homepage particle map (Brand assets); any other derivative needs owner approval first.
-- **Don't** add a second illustration style. The pictures of the four groups are line drawings made of the same light as the rest; anything new needs owner approval.
+- **Don't** add a second illustration style. Pictures are made of light on black: the homepage's six, the fronts' planets and signs, and the data drawn at the head of its page. Anything new needs owner approval.
 - **Don't** use a serif face or a fallback stack that ends in `serif`, and don't add a second family.
-- **Don't** set text heavier than 500, or in uppercase except the brand and actions.
+- **Don't** set running text heavier than 400: 600 is for section and list headings and bold words, 700 for titles, 800 only for the four titles listed in Hierarchy. Uppercase is for the brand, actions and the small labels of a picture or a tool.
 - **Don't** invent numbers, prices, counts or dates; use a bracketed placeholder.
-- **Don't** introduce an accent colour in the UI; ink is the only emphasis.
+- **Don't** introduce an accent colour in the UI; ink is the only emphasis. A group's colour lives in its picture (see Colours that belong to one place).
