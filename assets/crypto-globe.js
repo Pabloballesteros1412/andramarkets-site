@@ -64,12 +64,13 @@
   var ap = gl.getAttribLocation(pr, "p"); gl.enableVertexAttribArray(ap); gl.vertexAttribPointer(ap, 2, gl.FLOAT, false, 0, 0);
   var waiting = 0, ready = false;
   function texture(file, unit, name, grey) { waiting++; var tx = gl.createTexture(), im = new Image();
-    im.onload = function () { gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, tx); var f = grey ? gl.LUMINANCE : gl.RGB; gl.texImage2D(gl.TEXTURE_2D, 0, f, f, gl.UNSIGNED_BYTE, im);
+    var up = function () { gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, tx); var f = grey ? gl.LUMINANCE : gl.RGB; gl.texImage2D(gl.TEXTURE_2D, 0, f, f, gl.UNSIGNED_BYTE, im);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE); gl.uniform1i(U[name], unit);
       if (--waiting === 0) { ready = true; box.classList.add("is-ready"); wake(); } };
     im.onerror = function () { box.hidden = true; };   // without its surface there is no Earth to show: the tables stay
-    im.src = BASE + file; }
+    im.src = BASE + file;   // decoded off the main thread where the browser can, then put on the GPU
+    if (im.decode) im.decode().then(up, function () { if (im.complete && im.naturalWidth) up(); }); else im.onload = up; }
   texture("earth-day.jpg", 0, "day"); texture("earth-night.jpg", 1, "night"); texture("earth-clouds.jpg", 2, "cloud", true);
 
   // ---- the places the globe goes to: the largest first, one stop for places close together --------------------------

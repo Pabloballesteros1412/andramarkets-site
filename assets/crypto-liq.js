@@ -155,23 +155,29 @@
     var pace = (span >= 2 && all) ? m1 / (all / span) : 0;
     put(vis, sumL, sumS, pace, big);
   }
+  // the readouts are written in every frame: only what changed touches the page, so it is not laid out again for nothing
+  function text(sel, v) { var e = $(sel); v = String(v); if (e.textContent !== v) e.textContent = v; }
   function put(vis, sumL, sumS, pace, big) {
     var watched = !S.rp && Date.now() - S.since < WIN;
-    $("[data-lq=k]").textContent = watched ? "so far" : "last 5 min";
-    $("[data-lq=k2]").textContent = watched ? "so far" : "last 5 min";
-    $("[data-lq=long]").textContent = vis ? usd(sumL) : "—";
-    $("[data-lq=short]").textContent = vis ? usd(sumS) : "—";
-    $("[data-lq=big]").textContent = big ? usd(big.v) + " " + big.c + " " + (big.side === "L" ? "long" : "short") : "—";
-    $("[data-lq=pace]").textContent = pace ? pace.toFixed(1) + "× the usual" : "—";
+    text("[data-lq=k]", watched ? "so far" : "last 5 min");
+    text("[data-lq=k2]", watched ? "so far" : "last 5 min");
+    text("[data-lq=long]", vis ? usd(sumL) : "—");
+    text("[data-lq=short]", vis ? usd(sumS) : "—");
+    text("[data-lq=big]", big ? usd(big.v) + " " + big.c + " " + (big.side === "L" ? "long" : "short") : "—");
+    text("[data-lq=pace]", pace ? pace.toFixed(1) + "× the usual" : "—");
     var px = $("[data-lq=px]");
     if (vis && vis.length) {
       var a = vis[0].p, b = vis[vis.length - 1].p, ch = (b / a - 1) * 100, cls = ch >= .005 ? "mv--up" : ch <= -.005 ? "mv--down" : "";
-      px.innerHTML = "$" + fmt(b) + ' <span class="lq__ch ' + cls + '">' + (cls === "mv--up" ? "+" : cls ? "−" : "") + Math.abs(ch).toFixed(2) + "%</span>";
-    } else px.textContent = "—";
+      var h = "$" + fmt(b) + ' <span class="lq__ch ' + cls + '">' + (cls === "mv--up" ? "+" : cls ? "−" : "") + Math.abs(ch).toFixed(2) + "%</span>";
+      if (px.getAttribute("data-was") !== h) { px.innerHTML = h; px.setAttribute("data-was", h); }
+    } else if (px.getAttribute("data-was") !== "—") { px.textContent = "—"; px.setAttribute("data-was", "—"); }
   }
 
+  // drawn only while some of it is on screen: out of sight it waits, and goes on where it is when it comes back
+  var onScreen = true;
+  if (window.IntersectionObserver) new IntersectionObserver(function (e) { onScreen = e[e.length - 1].isIntersecting; }).observe(root);
   function frame(pnow) {
-    draw(pnow);
+    if (onScreen) draw(pnow);
     if (RM) setTimeout(function () { requestAnimationFrame(frame); }, 1000); else requestAnimationFrame(frame);
   }
   c.addEventListener("pointermove", function (ev) {

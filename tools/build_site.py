@@ -1141,6 +1141,12 @@ THEME_BOOT = (
     "if(c&&c.tv&&Date.now()-c.at<31536e6)document.documentElement.classList.add('ck-tv')}catch(e){}"
 )
 
+# The space in three depths (assets/space.js) under the same conditions as that script: motion allowed.
+SPACE_BOOT = ("try{if(window.requestAnimationFrame&&!matchMedia('(prefers-reduced-motion: reduce)').matches)"
+              "document.documentElement.classList.add('has-space')}catch(e){}")
+SPACE_HTML = ('<div class="space" aria-hidden="true"><i class="space__cloud"></i>'
+              '<i class="space__far"></i><i class="space__near"></i></div>\n')
+
 # Moving between pages. Leaving the homepage, its scene scales up and goes dark
 # (assets/home.js, assets/home.css) and it leaves a note in sessionStorage; the section
 # page's head picks it up before the first paint and marks html.arrive, so the page rises
@@ -1777,6 +1783,12 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
     beacon = (f'\n<script defer src="{BEACON_SRC}" '
               f'data-cf-beacon=\'{{"token": "{ANALYTICS_TOKEN}", "spa": false}}\'></script>'
               if ANALYTICS_TOKEN and index else "")
+    # The space behind the page in three depths (assets/space.js): its layers are in the markup and
+    # the head marks them on before anything is drawn, so the still picture under them (space.webp,
+    # 2400 by 2292) is never fetched or decoded where the layers show. Same conditions as space.js.
+    spaced = not bare or "space.js" in scripts
+    space_boot = SPACE_BOOT if spaced else ""
+    space_html = SPACE_HTML if spaced else ""
     page = f"""<!doctype html>
 <html lang="en" data-theme="dark">
 <head>
@@ -1785,7 +1797,7 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <meta name="theme-color" content="#000000">
-<script>{THEME_BOOT}</script>
+<script>{THEME_BOOT}{space_boot}</script>
 {scene_head}<link rel="icon" href="{base}assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="{base}assets/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="{base}assets/apple-touch-icon.png">
@@ -1804,7 +1816,7 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
 {SPECULATION}
 </head>
 <body data-base="{base}"{' data-daily' if daily else ""}{f' data-ga="{GA_ID}"' if GA_ID else ""}{' class="has-scene"' if scene else ""}>
-{scene_html}{"" if bare else sprite()}
+{space_html}{scene_html}{"" if bare else sprite()}
 <a class="skip" href="#main">Skip to content</a>
 
 {"" if bare else site_header(home, base, nav)}
@@ -8423,7 +8435,7 @@ def known_inline(body):
     """Whether an inline script is one the build itself writes. The policy hashes
     only these, so text injected into a page from fetched data can never become
     an allowed script, even as a whole <script> element."""
-    allowed = {THEME_BOOT, ARRIVE_BOOT + MOVE_BOOT, ACCOUNT_BOOT, HOME_BOOT, PROFILE_REDIRECT_JS,
+    allowed = {THEME_BOOT, THEME_BOOT + SPACE_BOOT, ARRIVE_BOOT + MOVE_BOOT, ACCOUNT_BOOT, HOME_BOOT, PROFILE_REDIRECT_JS,
                SPECULATION.split(">", 1)[1].rsplit("</script>", 1)[0]}
     # moved_redirect(): a relative address made of the site's own folder names.
     return body in allowed or bool(re.fullmatch(r'location\.replace\("(\.\./)*[a-z0-9/-]*(#[a-z0-9-]+)?"\);', body))

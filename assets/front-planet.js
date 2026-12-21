@@ -48,14 +48,15 @@
   function frame(t) { raf = 0; if (!ready || !seen) return; if (t - last > 60) { last = t; draw(t); } if (!still) raf = requestAnimationFrame(frame); }
   function go() { if (!raf) raf = requestAnimationFrame(frame); }
   var img = new Image();
-  img.onload = function () {
+  var up = function () {
     gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, img);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
     ready = true; size(); last = 0; draw(performance.now()); cv.classList.add("is-on"); go();
   };
-  img.src = P.tex;
+  img.src = P.tex;   // decoded off the main thread where the browser can, then put on the GPU
+  if (img.decode) img.decode().then(up, function () { if (img.complete && img.naturalWidth) up(); }); else img.onload = up;
   addEventListener("resize", function () { if (ready) { size(); draw(performance.now()); } });
   if (window.IntersectionObserver) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; if (seen) go(); }).observe(cv);
 })();

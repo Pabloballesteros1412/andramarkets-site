@@ -807,6 +807,97 @@
       "status": "rejected",
       "v": 2
     },
+    "16996987395": {
+      "created_at": "2026-12-16T12:20:40Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 49794852712,
+      "status": "rejected",
+      "v": 2
+    },
+    "17006017584": {
+      "created_at": "2026-12-16T13:46:10Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 49810133580,
+      "status": "rejected",
+      "v": 2
+    },
+    "17006718390": {
+      "created_at": "2026-12-16T13:51:07Z",
+      "date": "2026-12-15",
+      "run_id": 49811455925,
+      "status": "published",
+      "v": 2
+    },
+    "17063962055": {
+      "created_at": "2026-12-17T00:12:42Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 49938770803,
+      "status": "rejected",
+      "v": 2
+    },
+    "17067200310": {
+      "created_at": "2026-12-17T00:43:56Z",
+      "date": "2026-12-16",
+      "run_id": 49943329891,
+      "status": "published",
+      "v": 2
+    },
+    "17178872175": {
+      "created_at": "2026-12-18T00:13:32Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 50185731818,
+      "status": "rejected",
+      "v": 2
+    },
+    "17179051121": {
+      "created_at": "2026-12-18T00:08:28Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 50182583555,
+      "status": "rejected",
+      "v": 2
+    },
+    "17180392329": {
+      "created_at": "2026-12-18T00:35:20Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 50192923410,
+      "status": "rejected",
+      "v": 2
+    },
+    "17181742348": {
+      "created_at": "2026-12-18T00:57:56Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 50196411985,
+      "status": "rejected",
+      "v": 2
+    },
+    "17183945362": {
+      "created_at": "2026-12-18T01:15:42Z",
+      "date": "2026-12-17",
+      "run_id": 50198736654,
+      "status": "published",
+      "v": 2
+    },
+    "17278782267": {
+      "created_at": "2026-12-19T00:08:19Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 50412985620,
+      "status": "rejected",
+      "v": 2
+    },
+    "17281219669": {
+      "created_at": "2026-12-19T00:50:50Z",
+      "reason": "the artifact has no pdf and no facts file",
+      "run_id": 50420792954,
+      "status": "rejected",
+      "v": 2
+    },
+    "17391490582": {
+      "created_at": "2026-12-20T22:22:28Z",
+      "date": "2026-12-18",
+      "run_id": 50687495470,
+      "status": "published",
+      "v": 2
+    },
     "9427841672": {
       "created_at": "2026-08-20T23:06:56Z",
       "date": "2026-08-20",

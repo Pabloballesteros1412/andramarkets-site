@@ -5,11 +5,16 @@
 (function () {
   if (!window.matchMedia || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   if (!document.body || !window.requestAnimationFrame) return;
-  var box = document.createElement("div");
-  box.className = "space";
-  box.setAttribute("aria-hidden", "true");
-  box.innerHTML = '<i class="space__cloud"></i><i class="space__far"></i><i class="space__near"></i>';
-  document.body.insertBefore(box, document.body.firstChild);
+  // the build writes the layers into the page and the head marks them on (SPACE_HTML, SPACE_BOOT in
+  // tools/build_site.py), so the still picture under them is never fetched; made here if missing
+  var box = document.querySelector("body > .space");
+  if (!box) {
+    box = document.createElement("div");
+    box.className = "space";
+    box.setAttribute("aria-hidden", "true");
+    box.innerHTML = '<i class="space__cloud"></i><i class="space__far"></i><i class="space__near"></i>';
+    document.body.insertBefore(box, document.body.firstChild);
+  }
   document.documentElement.classList.add("has-space");
   var cloud = box.children[0], far = box.children[1], near = box.children[2];
   var px = 0, py = 0, tx = 0, ty = 0, queued = false;
