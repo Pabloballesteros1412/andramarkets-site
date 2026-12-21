@@ -2369,7 +2369,7 @@ def risk_data():
             prev = c
         return ",".join(out).rstrip(",")
 
-    companies, files, curs, extra = [], {}, {}, []
+    companies, files, curs, extra, every = [], {}, {}, [], {}
     for market, label in RISK_MARKETS:
         series = {}
         for c in universe.get(market) or []:
@@ -2388,6 +2388,7 @@ def risk_data():
                 if sym in usable:
                     series[sym] = encode(sym)
                     extra.append(sym)
+        every.update(series)
         if series:
             name = f"lab-risk-{market}.js"
             payload = json.dumps({"start": axis[0], "series": series}, separators=(",", ":"))
@@ -2408,7 +2409,8 @@ def risk_data():
     return {"companies": companies, "files": files, "asof": last,
             "_cur": {s: c for s, c in curs.items() if c == "USD" or c in fx}, "_extra": extra,
             # each company's latest close, from which the forum's chart maker rebuilds its prices from the returns
-            "_last": {c["s"]: closes[c["s"]]["closes"][-1][1] for c in companies}}
+            "_last": {c["s"]: closes[c["s"]]["closes"][-1][1] for c in companies},
+            "_axis": axis, "_series": every}  # the same returns, for the watchlist's small files
 
 
 # The portfolio the analyser opens with: (symbol, weight in %). Those not in the data are left out.
@@ -6616,7 +6618,7 @@ def company_page(t, data, cal):
       <p class="co-quote"><span class="co-px"{ids("px")}>{price_txt(m["price"], cur)}</span><span class="co-chg"{ids("chg")}>{chg} <span data-i18n-run>on the day</span></span><span class="note__meta" data-i18n-run{ids("qmeta")}><span translate="no">{esc(t)}, {esc(rec.get("exchange") or "")}</span>. Close {day_med(d)}.</span></p>
       <p class="lede">{lede}</p>
       <div class="co-acts">
-        <button class="btn" type="button" aria-pressed="false" data-wl="{esc(t)}" data-wl-name="{esc(name)}" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">Add to watchlist</button>
+        {page_watchlist.button(sys.modules[__name__], t, name)}
         <button class="btn btn--ghost" type="button" data-soon="Alerts are coming soon: you will get an email before and after {esc(name)}'s results.">Alert me on results</button>
         <p class="co-acts__status" role="status" aria-live="polite"></p>
       </div>
@@ -8351,14 +8353,14 @@ def main():
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "index.html").write_text(calendar_week(cal, monday, now, weeks))
     dash_data = load_dash_data()
+    (OUT / "watchlist").mkdir(exist_ok=True)
+    (OUT / "watchlist" / "index.html").write_text(page_watchlist.page(sys.modules[__name__], risk, dash_data))
     for key, cat, name, desc, source in DASHBOARDS:
         folder = OUT / "dashboards" / DASH_PAGES[key][0]
         folder.mkdir(parents=True, exist_ok=True)
         rec = dash_data.get(key)
         # A record cached before the pages existed has no history yet: pending until refetched.
         (folder / "index.html").write_text(dashboard_page(key, cat, name, desc, source, rec if rec and rec.get("detail") else None))
-    (OUT / "watchlist").mkdir(exist_ok=True)
-    (OUT / "watchlist" / "index.html").write_text(page_watchlist.page(sys.modules[__name__], risk, dash_data))
     if companies:
         (OUT / "companies").mkdir(exist_ok=True)
         (OUT / "companies" / "index.html").write_text(companies_index(companies))

@@ -304,11 +304,13 @@
     return e;
   }
   function flush() {
+    // what the page wrote since the last call is still unread: take it in now, or takeAll() below would drop it
+    observers.forEach(function (o) { onMut(o.takeRecords()); });
     pending = false;
     busy = true;
     try {
       deepQ.forEach(function (n) { if (n.isConnected && !underNo(n)) { var b = blockOf(n); if (b && b !== n && b.nodeType === 1) visit(b, false); visit(n, true); } });
-      queue.forEach(function (n) { if (n.isConnected && n.nodeType === 1 && !underNo(n)) visit(n, false); });
+      queue.forEach(function (n) { if (n && n.isConnected && n.nodeType === 1 && !underNo(n)) visit(n, false); });
     } finally {
       deepQ.clear(); queue.clear();
       takeAll();

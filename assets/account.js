@@ -380,8 +380,13 @@
   // Your data: everything the account keeps, as one file made here
   function exported(b) {
     say("data", "");
-    fresh().then(function (s) { return rpc("profile_export", {}, s); }).then(function (a) {
+    // the watchlist is a table of the reader's own rows (docs/watchlist.sql), asked for beside the rest
+    fresh().then(function (s) {
+      return Promise.all([rpc("profile_export", {}, s), ask("/rest/v1/watchlist?select=kind,ref,created_at&order=created_at", undefined, s.access_token, "GET")]);
+    }).then(function (both) {
+      var a = both[0], w = both[1];
       b.disabled = false;
+      if (a.ok && a.j && Array.isArray(w.j)) a.j.watchlist = w.j;
       if (!a.ok || !a.j || !a.j.account) return say("data", fail(a, "We could not gather it. Try again."));
       var u = URL.createObjectURL(new Blob([JSON.stringify(a.j, null, 2)], { type: "application/json" })), l = document.createElement("a");
       l.href = u; l.download = "andra-markets-your-data.json"; document.body.appendChild(l); l.click(); l.remove();

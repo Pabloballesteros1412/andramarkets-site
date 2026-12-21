@@ -556,11 +556,15 @@ on, a reader reads, adds and deletes only their own rows, at most 50 (a trigger 
 gone with the account. **Run `docs/watchlist.sql` once in the SQL Editor**; until then the page
 says it is not open yet and the button cannot add.
 
-The build writes `assets/watchlist-data.js` (not versioned): every company of the risk tool with
-its latest close, and the dashboards' series from `.cache/dashboards/tiles.json` (an indicator's id
+The build writes `assets/watchlist-data.js` (not versioned): the names of every company of the risk
+tool and the S&P 500, and the dashboards' series from `.cache/dashboards/tiles.json` (an indicator's id
 is `<dashboard>:<symbol or name>`, so renaming a series on a dashboard changes its id and readers
-lose that row). The page rebuilds each company's prices in the browser from
-`assets/lab-risk-<market>.js` and that close, so nothing is fetched beyond the site and Supabase.
+lose that row). The companies' prices go in 128 small files, `assets/wl-p-<n>.js`
+(not versioned), and the page loads only those of the companies on the list. Shares quoted in
+hundredths (London, Johannesburg, Tel Aviv) are shown in the whole currency. Nothing is fetched
+beyond the site and Supabase. "Download your data" in Settings includes the list. The text the page
+writes is in the `watchlist.js` chunk of `data/i18n/runtime.json`; `tools/i18n_extract.py` keeps it,
+as its harvest is not signed in.
 The companies of `/companies/live/` (any US ticker) are not covered.
 
 ### Leagues

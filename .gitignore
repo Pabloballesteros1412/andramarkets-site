@@ -76,6 +76,7 @@ tools/i18n_js/node_modules/
 /forum/
 /watchlist/
 /assets/watchlist-data.js
+/assets/wl-p-*.js
 
 # Filing text written for manual reading (scripts/filings/run.py --manual).
 /data/filings-manual/_text/

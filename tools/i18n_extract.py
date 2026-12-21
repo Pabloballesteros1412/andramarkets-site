@@ -34,7 +34,7 @@ import i18n  # noqa: E402
 ROOT = i18n.ROOT
 JS = ROOT / "tools" / "i18n_js"
 H = ""  # where a value goes into a script's string
-SKIP_JS = ("search-index.js", "i18n.js")
+SKIP_JS = ("search-index.js", "i18n.js", "watchlist-data.js")
 
 
 def code_like(s):
@@ -70,7 +70,7 @@ def js_keys(strings, where):
 
 def ast_chunks():
     files = sorted(p for p in list((ROOT / "assets").glob("*.js")) + list((ROOT / "assets" / "hf").glob("*.js"))
-                   if p.name not in SKIP_JS)
+                   if p.name not in SKIP_JS and not p.name.startswith("wl-p-"))
     raw = subprocess.run(["node", str(JS / "ast.js"), *map(str, files)], capture_output=True, text=True, check=True).stdout
     out = {}
     for name, strings in json.loads(raw).items():
@@ -172,6 +172,9 @@ def main():
     if "--no-harvest" not in sys.argv:
         for c, keys in harvest().items():
             chunks.setdefault(c, set()).update(keys)
+    # the watchlist's text is met only by a reader who is signed in, which the harvest is not
+    for c in ("watchlist.js", "watchlist-btn.js"):
+        chunks.setdefault(c, set()).update(i18n.runtime_keys().get(c, ()))
     runtime = {c: sorted(k for k in keys if i18n.wanted(i18n.TAGTOK.sub("", k))) for c, keys in sorted(chunks.items())}
     runtime = {c: ks for c, ks in runtime.items() if ks}
     i18n.CATALOGUE.mkdir(parents=True, exist_ok=True)

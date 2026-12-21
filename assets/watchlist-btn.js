@@ -10,6 +10,7 @@
   var st = b.parentNode.querySelector(".co-acts__status"), row = null, busy = false;
   var q = "watchlist?kind=eq.co&ref=eq." + encodeURIComponent(sym);
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  var who = '<span translate="no">' + esc(name) + "</span>";
   function show(on) {
     b.setAttribute("aria-pressed", on ? "true" : "false");
     b.textContent = on ? "In your watchlist" : "Add to watchlist";
@@ -37,10 +38,10 @@
       if (!a.ok) { show(!on); return fail(a.error); }
       row = on ? a.data && a.data[0] && a.data[0].id : null;
       if (on) {
-        say(esc(name) + ' is in your watchlist. <a href="../../watchlist/">Open it</a> \u00b7 <a href="#" data-wl-undo>Remove</a>');
+        say(who + ' is in your watchlist. <a href="../../watchlist/">Open it</a> \u00b7 <a href="#" data-wl-undo>Remove</a>');
         var u = st && st.querySelector("[data-wl-undo]");
         if (u) u.addEventListener("click", function (e) { e.preventDefault(); b.click(); });
-      } else say(esc(name) + " is no longer in your watchlist.");
+      } else say(who + " is no longer in your watchlist.");
     });
   });
 })();

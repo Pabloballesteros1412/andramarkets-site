@@ -4,8 +4,8 @@
    kind "co" with a company's symbol, kind "ind" with an indicator's id. What they can be is in assets/watchlist-data.js
    (window.ANDRA_WL), written by the build: the companies with their latest close, and the dashboards' series.
 
-   A company's prices are rebuilt from its daily returns (assets/lab-risk-<market>.js, log returns in basis points on a
-   shared weekday axis) and that close. The line of light holds the reader's companies in equal parts from the first
+   A company's prices are rebuilt from its daily returns (log returns in basis points on a shared weekday axis, split
+   over the small files assets/wl-p-<n>.js, so only the reader's own are downloaded) and that close. The line of light holds the reader's companies in equal parts from the first
    day of the period, each in its own currency, against the S&P 500 dotted; the tables give each row its last 30
    sessions, its close or level, and its moves over the day, a month and the year to date, in green or red with the
    sign (DESIGN.md, The Rise and Fall Rule). */
@@ -20,7 +20,7 @@
   function show(k) { ["out", "wait", "in"].forEach(function (x) { view(x).hidden = x !== k; }); }
 
   if (!L.ready || !L.signed()) { show("out"); return; }
-  var dataSrc = root.getAttribute("data-wl-data"), files = JSON.parse(root.getAttribute("data-wl-files") || "{}");
+  var dataSrc = root.getAttribute("data-wl-data"), ASSETS = root.getAttribute("data-base") + "assets/";
   if (!dataSrc) { view("wait").textContent = "Your watchlist opens once the latest closes are in. Try again later."; return; }
 
   // Scripts of the site's own (the page's policy allows nothing else), loaded once each.
@@ -52,24 +52,13 @@
     var p = cum.map(function (v) { return last * Math.exp((v - c) / 1e4); });
     return { p: p, t: t, first: Math.max(0, first) };
   }
-  // the returns files all start on the same Monday: once one is in, the axis is theirs
-  var fixed = false;
-  function fixAxis() {
-    var set = (window.ANDRA_RISK || {}).us;
-    if (!fixed && set && set.start) { AX = axis(set.start, W.asof); fixed = true; }
-    return fixed;
-  }
   function series(sym) {
-    var c = CO[sym]; if (!c || !fixAxis()) return null;
-    if (c.ser) return c.ser;
-    var set = (window.ANDRA_RISK || {})[c.m]; if (!set || !(sym in set.series)) return null;
-    return (c.ser = prices(set.series[sym], c.l));
+    var c = CO[sym], part = (window.ANDRA_WLP || {})[sym];
+    if (!c || part === undefined) return null;
+    return c.ser || (c.ser = prices(part, c.l));
   }
-  function bench() {
-    if (bench.s) return bench.s;
-    var set = (window.ANDRA_RISK || {}).us; if (!set || !fixAxis() || !(W.bench in set.series)) return null;
-    return (bench.s = prices(set.series[W.bench], 1));
-  }
+  var BENCH = null; // the S&P 500, rebased: only its moves are drawn
+  function need(ref) { return load(ASSETS + "wl-p-" + CO[ref].f + ".js?v=" + W.v); }
   // the index of the last day on or before an ISO date, among those that pass ok(i)
   function before(dates, iso, ok) { for (var i = dates.length - 1; i >= 0; i--) if (dates[i] <= iso && (!ok || ok(i))) return i; return -1; }
   function monthBack(iso) {
@@ -94,7 +83,7 @@
     var c = IND[it.id]; if (!c) return null;
     if (!c.ok) { c.ok = []; c.v.forEach(function (v, i) { if (v != null) c.ok.push(i); }); }
     var ok = c.ok; if (ok.length < 2) return null;
-    var a = ok[ok.length - 1], b = ok[ok.length - 2], last = c.v[a], dates = c.d;
+    var a = ok[ok.length - 1], b = ok[ok.length - 2], last = c.v[a], dates = W.days[c.dk];
     var has = function (i) { return c.v[i] != null; };
     var move = function (from) { return from < 0 ? null : c.u === "pct" ? (last / c.v[from] - 1) * 100 : c.u === "bp" ? (last - c.v[from]) * 100 : last - c.v[from]; };
     return { lvl: last, d: move(b), m: c.u === "pt" ? null : move(before(dates, monthBack(dates[a]), has)), y: move(before(dates, yearEnd(dates[a]), has)),
@@ -116,7 +105,7 @@
     return f ? f.format(v) : c.u + " " + num(v, dp);
   }
   function mv(v, u) {
-    if (v == null || !isFinite(v)) return '<span class="wl-on">\u2013</span>';
+    if (v == null || !isFinite(v)) return '<span class="wl-on" data-i18n-run>\u2013</span>';
     var a = Math.abs(v), t = u === "pct" ? a.toFixed(2) + "%" : u === "bp" ? Math.round(a) + "bp" : a.toFixed(1) + " pt";
     if (/^0(\.0+)?(%|bp| pt)$/.test(t)) return t;
     return '<span class="mv mv--' + (v > 0 ? "up" : "down") + '">' + (v > 0 ? "+" : MINUS) + t + "</span>";
@@ -130,27 +119,30 @@
     return '<svg viewBox="0 0 96 28" aria-hidden="true"><path class="wl-sp__g" d="' + d + '"/><path class="wl-sp__l" d="' + d + '"/><circle class="wl-sp__h" cx="' + e[0] + '" cy="' + e[1] + '" r="5"/><circle class="wl-sp__p" cx="' + e[0] + '" cy="' + e[1] + '" r="1.8"/></svg>';
   }
   function tick(s) { return s.split(".")[0]; }
+  // a company's name is never translated (assets/i18n.js); an indicator's is
+  function nm(it) { return it.k === "co" ? '<span translate="no">' + esc(it.n) + "</span>" : "<span data-i18n-run>" + esc(it.n) + "</span>"; }
   function item(r) {
-    if (r.kind === "co") { var c = CO[r.ref]; return c && { k: "co", id: r.ref, n: c.n, c: c }; }
-    var i = IND[r.ref]; return i && { k: "ind", id: r.ref, n: i.n, c: i };
+    var c = (r.kind === "co" ? CO : IND)[r.ref];
+    // a row the site no longer covers keeps its place, by its symbol, so the reader can remove it
+    return { k: r.kind, id: r.ref, n: c ? c.n : r.ref.replace(/^\w+:/, ""), c: c || { gone: true } };
   }
   function rowHtml(it) {
     var f = figures(it), c = it.c;
-    var x = '<td class="num wl-x"><button type="button" class="wl-rm" data-rm="' + esc(it.id) + '" aria-label="Remove ' + esc(it.n) + '">Remove</button></td>';
-    var first = '<td class="co-tab__name"><a href="../' + esc(c.h) + '">' + esc(it.n) + "</a>" + (it.k === "co" ? "<span>" + esc(tick(it.id)) + "</span>" : "") + "</td>";
-    var second = '<td class="co-tab__sec wl-c1">' + esc(it.k === "co" ? c.k || "" : c.src) + "</td>";
-    if (!f) return "<tr>" + first + second + '<td class="num wl-c2"></td><td class="num"><span class="wl-on">No close yet</span></td><td class="num"></td><td class="num wl-c3"></td><td class="num wl-c4"></td>' + x + "</tr>";
+    var x = '<td class="num wl-x"><button type="button" class="wl-rm" data-rm="' + esc(it.k + "|" + it.id) + '"><span data-i18n-run>Remove</span> <span class="visually-hidden">' + nm(it) + '</span></button></td>';
+    var first = '<td class="co-tab__name">' + (c.h ? '<a href="../' + esc(c.h) + '">' + nm(it) + "</a>" : "<b class=\"wl-nm\">" + nm(it) + "</b>") + (it.k === "co" && !c.gone ? '<span class="wl-tk" translate="no">' + esc(tick(it.id)) + "</span>" : "") + "</td>";
+    var second = '<td class="co-tab__sec wl-c1">' + esc((it.k === "co" ? c.k : c.src) || "") + "</td>";
+    if (!f) return "<tr>" + first + second + '<td class="num wl-c2"></td><td class="num"><span class="wl-on" data-i18n-run>' + (c.gone ? "No longer covered" : "No close yet") + '</span></td><td class="num"></td><td class="num wl-c3"></td><td class="num wl-c4"></td>' + x + "</tr>";
     var u = it.k === "co" ? "pct" : c.u, lvl, day;
     if (it.k === "co") lvl = close(c, f.lvl);
-    else lvl = num(f.lvl, c.dp) + (c.lv || "") + (c.mo ? '<span class="wl-on">' + mon(f.on) + "</span>" : "");
-    day = c.mo ? mv(f.d, "pt") + '<span class="wl-on">on ' + mon(f.prev) + "</span>" : mv(f.d, u);
+    else lvl = num(f.lvl, c.dp) + (c.lv || "") + (c.mo ? '<span class="wl-on" data-i18n-run>' + mon(f.on) + "</span>" : "");
+    day = c.mo ? mv(f.d, "pt") + '<span class="wl-on" data-i18n-run>on ' + mon(f.prev) + "</span>" : mv(f.d, u);
     return "<tr>" + first + second + '<td class="num wl-c2 wl-sp">' + spark(f.sp) + '</td><td class="num">' + lvl + '</td><td class="num">' + day +
       '</td><td class="num wl-c3">' + mv(f.m, u) + '</td><td class="num wl-c4">' + mv(f.y, u) + "</td>" + x + "</tr>";
   }
-  function items() { return rows.map(item).filter(Boolean); }
+  function items() { return rows.map(item); }
 
   function draw() {
-    var its = items(), cos = its.filter(function (x) { return x.k === "co"; });
+    var its = items(), cos = its.filter(function (x) { return x.k === "co" && series(x.id); });
     ["co", "ind"].forEach(function (k) {
       var rs = its.filter(function (x) { return x.k === k; });
       root.querySelector('[data-body="' + k + '"]').innerHTML = rs.map(rowHtml).join("");
@@ -174,34 +166,33 @@
       : /full/.test(e || "") ? "Your watchlist is full: it holds up to " + MAX + ". Remove one to add another."
       : e === "offline" ? "You seem to be offline. Try again in a moment." : "That did not work. Try again in a moment.";
   }
-  function need(kind, ref) {
-    if (kind !== "co") return Promise.resolve();
-    var m = CO[ref] && CO[ref].m, want = [files.us];
-    if (m && files[m]) want.push(files[m]);
-    return Promise.all(want.filter(Boolean).map(load));
-  }
+  function has(kind, ref) { return rows.some(function (r) { return r.kind === kind && r.ref === ref; }); }
   function add(kind, ref) {
     var it = item({ kind: kind, ref: ref });
-    if (!it) return;
-    if (rows.some(function (r) { return r.kind === kind && r.ref === ref; })) { note.textContent = it.n + " is already in your watchlist."; return; }
+    if (has(kind, ref)) { note.innerHTML = nm(it) + " is already in your watchlist."; return; }
     if (rows.length >= MAX) return fail("full");
-    note.textContent = "Adding " + it.n + "…";
-    Promise.all([L.rest("POST", "watchlist", { kind: kind, ref: ref }), need(kind, ref).catch(function () { return null; })]).then(function (a) {
-      var res = a[0];
-      if (!res.ok) return fail(res.error);
-      rows.push(res.data && res.data[0] ? res.data[0] : { kind: kind, ref: ref });
-      note.textContent = it.n + " added.";
-      draw();
+    // in the list at once; taken out again if the account refuses it
+    var r = { kind: kind, ref: ref }; rows.push(r);
+    note.innerHTML = "Adding " + nm(it) + "…";
+    r.saved = L.rest("POST", "watchlist", { kind: kind, ref: ref }).then(function (a) {
+      var there = !a.ok && /duplicate|unique/i.test(a.error || ""); // added in another tab
+      if (a.ok || there) { if (a.data && a.data[0]) r.id = a.data[0].id; note.innerHTML = nm(it) + " added."; return; }
+      rows = rows.filter(function (x) { return x !== r; }); draw(); fail(a.error);
     });
+    (kind === "co" ? need(ref) : Promise.resolve()).then(draw, draw);
   }
-  function remove(id) {
-    var r = rows.filter(function (x) { return x.ref === id; })[0]; if (!r) return;
+  function remove(key) {
+    var cutAt = key.indexOf("|"), kind = key.slice(0, cutAt), ref = key.slice(cutAt + 1);
+    var r = rows.filter(function (x) { return x.kind === kind && x.ref === ref; })[0]; if (!r) return;
     var it = item(r), at = rows.indexOf(r);
     rows.splice(at, 1); draw();
-    var q = r.id ? "watchlist?id=eq." + encodeURIComponent(r.id) : "watchlist?kind=eq." + r.kind + "&ref=eq." + encodeURIComponent(r.ref);
-    L.rest("DELETE", q).then(function (a) {
-      if (!a.ok) { rows.splice(at, 0, r); draw(); return fail(a.error); }
-      note.textContent = (it ? it.n : r.ref) + " removed.";
+    var left = root.querySelectorAll(".wl-rm"); (left[Math.min(at, left.length - 1)] || inp).focus({ preventScroll: true });
+    Promise.resolve(r.saved).then(function () {
+      return L.rest("DELETE", "watchlist?kind=eq." + kind + "&ref=eq." + encodeURIComponent(ref));
+    }).then(function (a) {
+      if (!a.ok) { if (!has(kind, ref)) rows.splice(at, 0, r); draw(); return fail(a.error); }
+      note.innerHTML = nm(it) + ' removed. <button type="button" class="wl-undo">Undo</button>';
+      note.querySelector(".wl-undo").addEventListener("click", function () { add(kind, ref); inp.focus({ preventScroll: true }); });
     });
   }
   root.addEventListener("click", function (e) {
@@ -217,7 +208,7 @@
   $(".wl-add").addEventListener("submit", function (e) { e.preventDefault(); if (!res.hidden) pick(sel); });
   function score(c, q) {
     var s = (c.t || "").toLowerCase(), n = c.n.toLowerCase();
-    if (s === q || c.id.toLowerCase() === q) return 0;
+    if (s === q || c.id.toLowerCase() === q || c.k === "ind" && n === q) return 0;
     if (s.indexOf(q) === 0) return 1;
     if (n.indexOf(q) === 0) return 2;
     if ((" " + n).indexOf(" " + q) > -1) return 3;
@@ -231,13 +222,15 @@
     var by = function (a, b) { return a[0] - b[0] || a[1].n.localeCompare(b[1].n); };
     co.sort(by); ind.sort(by);
     var nInd = Math.min(ind.length, co.length ? 3 : 8);
-    hits = co.slice(0, 8 - nInd).concat(ind.slice(0, nInd)).map(function (x) { return x[1]; }); sel = 0;
+    // the indicators first when one answers the words better: "gold" is the metal before a company named after it
+    co = co.slice(0, 8 - nInd); ind = ind.slice(0, nInd);
+    hits = (ind.length && co.length && ind[0][0] < co[0][0] ? ind.concat(co) : co.concat(ind)).map(function (x) { return x[1]; }); sel = 0;
     var h = "", last = "";
     hits.forEach(function (c, i) {
       var g = c.k === "co" ? "Companies" : "Indicators";
       if (g !== last) { h += '<li class="grp" role="presentation">' + g + "</li>"; last = g; }
       var inList = rows.some(function (r) { return r.kind === c.k && r.ref === c.id; });
-      h += '<li role="option" id="wl-o' + i + '" data-i="' + i + '" aria-selected="' + (i === sel) + '"><b>' + esc(c.t || "") + "</b><span>" + esc(c.n) + "</span>" + (inList ? "<em>In your watchlist</em>" : c.k === "ind" ? "<em>" + esc(c.g) + "</em>" : "") + "</li>";
+      h += '<li role="option" id="wl-o' + i + '" data-i="' + i + '" aria-selected="' + (i === sel) + '"><b>' + esc(c.t || "") + "</b>" + nm(c) + (inList ? "<em data-i18n-run>In your watchlist</em>" : c.k === "ind" ? "<em data-i18n-run>" + esc(c.g) + "</em>" : "") + "</li>";
     });
     res.innerHTML = h || '<li class="grp" role="presentation">No company or indicator by that name.</li>';
     res.hidden = false; inp.setAttribute("aria-expanded", "true");
@@ -274,7 +267,7 @@
   });
   function line() {
     var cos = items().filter(function (x) { return x.k === "co"; }).map(function (x) { return { n: x.n, s: series(x.id) }; }).filter(function (x) { return x.s; });
-    var b = bench(), end = before(AX, W.asof), from = Math.max(0, end - N), a = [], s = [], i, j;
+    var b = BENCH, end = b ? before(AX, W.asof, function (i) { return b.t[i]; }) : -1, from = Math.max(0, end - N), a = [], s = [], i, j;
     if (!cos.length || !b || end < 1) return { n: 0 };
     for (i = from; i <= end; i++) {
       var v = 0; for (j = 0; j < cos.length; j++) v += cos[j].s.p[i] / cos[j].s.p[from];
@@ -283,16 +276,18 @@
     return { a: a, s: s, n: cos.length, one: cos.length === 1 ? cos[0].n : "", from: from, end: end };
   }
   function fmt(v) { var t = Math.abs(v).toFixed(1) + "%"; return t === "0.0%" ? t : (v > 0 ? "+" : MINUS) + t; }
-  function mvs(v) { var t = fmt(v); return /^[+\u2212]/.test(t) ? '<span class="mv mv--' + (v > 0 ? "up" : "down") + '">' + t + "</span>" : t; }
+  // the canvas's own ink for a figure: green or red with its sign, plain when it rounds to nothing
+  function hue(v, a) { var t = fmt(v); return t === "0.0%" ? "#f2f3f3" : v > 0 ? "rgba(31,210,122," + a + ")" : "rgba(255,75,82," + a + ")"; }
+  function mvs(v) { var t = fmt(v); return /^[+\u2212]/.test(t) ? '<span class="mv mv--' + (v > 0 ? "up" : "down") + '" data-i18n-run>' + t + "</span>" : '<span class="mv" data-i18n-run>' + t + "</span>"; }
   // a smooth path through the points (Catmull-Rom as cubic Béziers)
-  function path(P) {
-    ctx.beginPath(); ctx.moveTo(P[0][0], P[0][1]);
+  function path(c, P) {
+    c.beginPath(); c.moveTo(P[0][0], P[0][1]);
     for (var i = 0; i < P.length - 1; i++) {
       var p0 = P[Math.max(0, i - 1)], p1 = P[i], p2 = P[i + 1], p3 = P[Math.min(P.length - 1, i + 2)];
-      ctx.bezierCurveTo(p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6, p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6, p2[0], p2[1]);
+      c.bezierCurveTo(p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6, p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6, p2[0], p2[1]);
     }
   }
-  var D = { n: 0 }, PA, PS, X, padR = 150, padL = 4, top = 26, bot = 34;
+  var D = { n: 0 }, PA, PS, X, padR = 150, padL = 40, top = 26, bot = 34;
   function layout() {
     PA = null;
     if (!W || $(".wl-sky").hidden) return;
@@ -303,8 +298,41 @@
     lo -= pad; hi += pad;
     X = function (i) { return padL + i / (D.a.length - 1) * (CW - padL - padR); };
     var Y = function (v) { return top + (1 - (v - lo) / (hi - lo)) * (H - top - bot); };
+    hover = -1;
     PA = D.a.map(function (v, i) { return [X(i), Y(v)]; }); PS = D.s.map(function (v, i) { return [X(i), Y(v)]; });
     cv.setAttribute("aria-label", (D.one || "Your " + D.n + " companies, held in equal parts,") + " " + fmt(D.a[D.a.length - 1]) + " from " + day(D.from) + " to " + day(D.end) + ", against the S&P 500, " + fmt(D.s[D.s.length - 1]) + ".");
+    read2.textContent = "Closes to " + day(D.end);
+    paint();
+  }
+  // What does not move is drawn once, on a canvas of its own: the veil, the S&P 500 and the line with its glow. The
+  // glow is the shadow of a line drawn off the canvas: Safari has no blur filter for a canvas, and every browser has this.
+  var ART = document.createElement("canvas");
+  function paint() {
+    ART.width = cv.width; ART.height = cv.height;
+    var c = ART.getContext("2d"), x0 = PA[0][0], x1 = PA[PA.length - 1][0], ys = PA.map(function (q) { return q[1]; });
+    c.setTransform(R, 0, 0, R, 0, 0); c.lineJoin = c.lineCap = "round";
+    // the faint ground under the line, fading down, in from the left and out at the head, so it has no edge
+    path(c, PA); c.lineTo(x1, H - bot); c.lineTo(x0, H - bot); c.closePath();
+    var gv = c.createLinearGradient(0, Math.min.apply(null, ys), 0, Math.max.apply(null, ys) + 70);
+    gv.addColorStop(0, "rgba(150,190,255,.09)"); gv.addColorStop(.55, "rgba(150,190,255,.03)"); gv.addColorStop(1, "rgba(150,190,255,0)");
+    c.fillStyle = gv; c.fill();
+    c.globalCompositeOperation = "destination-out";
+    var gx = c.createLinearGradient(x0, 0, x1, 0); gx.addColorStop(0, "#000"); gx.addColorStop(.35, "rgba(0,0,0,0)"); gx.addColorStop(.85, "rgba(0,0,0,0)"); gx.addColorStop(1, "#000");
+    c.fillStyle = gx; c.fillRect(0, 0, CW, H);
+    c.globalCompositeOperation = "source-over";
+    // the S&P 500: a quiet dotted line, no glow
+    c.lineWidth = 1.1; c.setLineDash([1.5, 4]); c.strokeStyle = "rgba(163,168,170,.62)"; path(c, PS); c.stroke(); c.setLineDash([]);
+    // the line: light added in layers, a wide soft glow, a near glow and a bright core, brighter towards the head
+    c.globalCompositeOperation = "lighter";
+    var away = CW * 2;
+    [[26, 18, "rgb(110,160,255)", .22], [9, 6, "rgb(150,190,255)", .5], [3.2, 1.6, "rgb(210,226,255)", .85]].forEach(function (g) {
+      var a = c.createLinearGradient(x0, 0, x1, 0);
+      a.addColorStop(0, "rgba(0,0,0," + g[3] * .25 + ")"); a.addColorStop(.7, "rgba(0,0,0," + g[3] * .7 + ")"); a.addColorStop(1, "rgba(0,0,0," + g[3] + ")");
+      c.save(); c.translate(-away, 0); c.shadowColor = g[2]; c.shadowBlur = g[1] * 2 * R; c.shadowOffsetX = away * R;
+      c.lineWidth = g[0]; c.strokeStyle = a; path(c, PA); c.stroke(); c.restore();
+    });
+    var core = c.createLinearGradient(x0, 0, x1, 0); core.addColorStop(0, "rgba(255,255,255,.45)"); core.addColorStop(1, "#fff");
+    c.lineWidth = 1.6; c.strokeStyle = core; path(c, PA); c.stroke();
   }
   // dust that hangs off the line, more of it near the head; fixed per period so it does not jump
   var DUST = {};
@@ -317,6 +345,8 @@
     }
     return DUST[key].filter(function (d) { return d[0] <= f; });
   }
+  var said = "";
+  function say(h) { if (h !== said) read.innerHTML = said = h; }
   function frame(t) {
     raf = 0; if (!PA) return;
     if (!t0) t0 = t;
@@ -324,33 +354,8 @@
     var e = 1 - Math.pow(1 - grow, 3), f = e * (PA.length - 1);
     ctx.setTransform(R, 0, 0, R, 0, 0); ctx.clearRect(0, 0, CW, H);
     var f0 = Math.floor(f), f1 = Math.min(PA.length - 1, Math.ceil(f)), hx = X(f), hy = PA[f0][1] + (PA[f1][1] - PA[f0][1]) * (f - f0);
-    var reveal = function () { ctx.save(); ctx.beginPath(); ctx.rect(0, 0, hx + .5, H); ctx.clip(); };
-
-    // the faint ground under the line, fading down and to the left
-    reveal();
-    path(PA); ctx.lineTo(PA[PA.length - 1][0], H - bot); ctx.lineTo(PA[0][0], H - bot); ctx.closePath();
-    var ys = PA.map(function (q) { return q[1]; }), yMin = Math.min.apply(null, ys), yMax = Math.max.apply(null, ys);
-    var gv = ctx.createLinearGradient(0, yMin, 0, yMax + 70); gv.addColorStop(0, "rgba(150,190,255,.09)"); gv.addColorStop(.55, "rgba(150,190,255,.03)"); gv.addColorStop(1, "rgba(150,190,255,0)");
-    ctx.fillStyle = gv; ctx.fill();
-    // fade the veil in from the left and out at the head, so it has no edge
-    ctx.globalCompositeOperation = "destination-out";
-    var gx = ctx.createLinearGradient(PA[0][0], 0, hx, 0); gx.addColorStop(0, "rgba(0,0,0,1)"); gx.addColorStop(.35, "rgba(0,0,0,0)"); gx.addColorStop(.9, "rgba(0,0,0,0)"); gx.addColorStop(1, "rgba(0,0,0,.85)");
-    ctx.fillStyle = gx; ctx.fillRect(0, 0, CW, H); ctx.restore();
-
-    // the S&P 500: a quiet dotted line, no glow
-    reveal(); ctx.lineWidth = 1.1; ctx.setLineDash([1.5, 4]); ctx.lineCap = "round"; ctx.strokeStyle = "rgba(163,168,170,.62)"; path(PS); ctx.stroke(); ctx.setLineDash([]); ctx.restore();
-
-    // the line: light added in layers, a wide soft glow, a near glow, a bright core brighter towards the head
-    ctx.save(); ctx.globalCompositeOperation = "lighter"; reveal(); ctx.lineJoin = ctx.lineCap = "round";
-    [[26, 18, "rgba(110,160,255,", .22], [9, 6, "rgba(150,190,255,", .5], [3.2, 1.6, "rgba(210,226,255,", .85]].forEach(function (Ly) {
-      ctx.filter = "blur(" + Ly[1] + "px)"; ctx.lineWidth = Ly[0];
-      var g = ctx.createLinearGradient(PA[0][0], 0, hx, 0); g.addColorStop(0, Ly[2] + Ly[3] * .25 + ")"); g.addColorStop(.7, Ly[2] + Ly[3] * .7 + ")"); g.addColorStop(1, Ly[2] + Ly[3] + ")");
-      ctx.strokeStyle = g; path(PA); ctx.stroke();
-    });
-    ctx.filter = "none";
-    var gh = ctx.createLinearGradient(PA[0][0], 0, hx, 0); gh.addColorStop(0, "rgba(255,255,255,.45)"); gh.addColorStop(1, "#fff");
-    ctx.lineWidth = 1.6; ctx.strokeStyle = gh; path(PA); ctx.stroke();
-    ctx.restore(); ctx.restore();
+    // the lines, drawn once (paint) and shown up to the head
+    ctx.save(); if (grow < 1) { ctx.beginPath(); ctx.rect(0, 0, hx + .5, H); ctx.clip(); } ctx.drawImage(ART, 0, 0, CW, H); ctx.restore();
 
     // the dust, twinkling slowly
     ctx.save(); ctx.globalCompositeOperation = "lighter";
@@ -387,10 +392,11 @@
     ctx.save(); ctx.globalCompositeOperation = "lighter";
     var h = ctx.createRadialGradient(hx, hy, 0, hx, hy, 46 * br); h.addColorStop(0, "rgba(255,255,255,.9)"); h.addColorStop(.08, "rgba(225,236,255,.55)"); h.addColorStop(.35, "rgba(150,190,255,.14)"); h.addColorStop(1, "rgba(150,190,255,0)");
     ctx.fillStyle = h; ctx.beginPath(); ctx.arc(hx, hy, 46 * br, 0, 6.283); ctx.fill();
-    [[1, 0, 70], [0, 1, 34]].forEach(function (a) {
-      var Ln = a[2] * br, g = ctx.createLinearGradient(hx - a[0] * Ln, hy - a[1] * Ln, hx + a[0] * Ln, hy + a[1] * Ln);
-      g.addColorStop(0, "rgba(200,220,255,0)"); g.addColorStop(.5, "rgba(240,246,255,.75)"); g.addColorStop(1, "rgba(200,220,255,0)");
-      ctx.strokeStyle = g; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(hx - a[0] * Ln, hy - a[1] * Ln); ctx.lineTo(hx + a[0] * Ln, hy + a[1] * Ln); ctx.stroke();
+    // four rays, the one towards the figure short so it never crosses it
+    [[-1, 0, 70], [1, 0, 16], [0, -1, 34], [0, 1, 34]].forEach(function (a) {
+      var Ln = a[2] * br, g = ctx.createLinearGradient(hx, hy, hx + a[0] * Ln, hy + a[1] * Ln);
+      g.addColorStop(0, "rgba(240,246,255,.75)"); g.addColorStop(1, "rgba(200,220,255,0)");
+      ctx.strokeStyle = g; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(hx, hy); ctx.lineTo(hx + a[0] * Ln, hy + a[1] * Ln); ctx.stroke();
     });
     ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(hx, hy, 2.1, 0, 6.283); ctx.fill();
     ctx.restore();
@@ -399,12 +405,13 @@
     if (grow === 1) {
       // the names at the ends, the figure in red or green with its sign
       var la = PA[PA.length - 1][1], ls = PS[PS.length - 1][1]; if (Math.abs(la - ls) < 34) { if (la <= ls) ls = la + 34; else la = ls + 34; }
+      la = Math.max(24, Math.min(H - bot - 16, la)); ls = Math.max(24, Math.min(H - bot - 16, ls));
       var lx = CW - padR + 22;
       ctx.textBaseline = "alphabetic"; ctx.textAlign = "left";
       ctx.font = "300 12px Inter, sans-serif"; ctx.fillStyle = "#a3a8aa"; ctx.fillText(CW < 640 ? "Yours" : D.n === 1 ? "Your company" : "Your companies", lx, la - 9);
-      ctx.font = "300 20px Inter, sans-serif"; ctx.fillStyle = ya >= 0 ? "#1fd27a" : "#ff4b52"; ctx.fillText(fmt(ya), lx, la + 13);
+      ctx.font = "300 20px Inter, sans-serif"; ctx.fillStyle = hue(ya, 1); ctx.fillText(fmt(ya), lx, la + 13);
       ctx.font = "300 12px Inter, sans-serif"; ctx.fillStyle = "#74797c"; ctx.fillText("S&P 500", lx, ls - 7);
-      ctx.font = "300 14px Inter, sans-serif"; ctx.fillStyle = yb >= 0 ? "rgba(31,210,122,.85)" : "rgba(255,75,82,.85)"; ctx.fillText(fmt(yb), lx, ls + 11);
+      ctx.font = "300 14px Inter, sans-serif"; ctx.fillStyle = hue(yb, .85); ctx.fillText(fmt(yb), lx, ls + 11);
       // the first and last dates
       ctx.font = "300 12px Inter, sans-serif"; ctx.fillStyle = "#74797c"; ctx.fillText(day(D.from), PA[0][0], H - 10);
       ctx.textAlign = "right"; ctx.fillText(day(D.end), PA[PA.length - 1][0], H - 10); ctx.textAlign = "left";
@@ -417,11 +424,10 @@
         var hg = ctx.createRadialGradient(px, PA[hover][1], 0, px, PA[hover][1], 14); hg.addColorStop(0, "rgba(220,232,255,.6)"); hg.addColorStop(1, "rgba(150,190,255,0)");
         ctx.fillStyle = hg; ctx.beginPath(); ctx.arc(px, PA[hover][1], 14, 0, 6.283); ctx.fill();
         ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(px, PA[hover][1], 3, 0, 6.283); ctx.fill();
-        read.innerHTML = day(D.from + hover, true) + " \u00b7 " + (D.one ? esc(D.one) : "your companies") + " " + mvs(D.a[hover]) + " \u00b7 the S&amp;P 500 " + mvs(D.s[hover]);
+        say(day(D.from + hover, true) + " \u00b7 " + (D.one ? nm({ k: "co", n: D.one }) : "your companies") + " " + mvs(D.a[hover]) + " \u00b7 the S&amp;P 500 " + mvs(D.s[hover]));
       } else {
-        read.innerHTML = (D.one ? esc(D.one) : "Your " + D.n + " companies, held in equal parts,") + " " + mvs(ya) + " over " + { 22: "a month", 66: "three months", 126: "six months", 252: "a year" }[N] + " \u00b7 the S&amp;P 500 " + mvs(yb);
+        say((D.one ? nm({ k: "co", n: D.one }) : "Your " + D.n + " companies, held in equal parts,") + " " + mvs(ya) + " over " + { 22: "a month", 66: "three months", 126: "six months", 252: "a year" }[N] + " \u00b7 the S&amp;P 500 " + mvs(yb));
       }
-      read2.textContent = "Closes to " + day(D.end);
     }
     if (!still && seen) raf = requestAnimationFrame(frame);
   }
@@ -445,23 +451,20 @@
   }).observe(cv);
   var rz = 0;
   addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(function () { layout(); if (still) frame(performance.now()); }, 120); });
-  function sky() { var had = !!PA; layout(); if (still) frame(performance.now()); else if (!had) start(); }
+  function sky() { var had = !!PA; layout(); if (still || had && !seen) frame(performance.now()); else if (!had) start(); }
 
   // ---- opening ----------------------------------------------------------------------------------------------------
-  Promise.all([L.rest("GET", "watchlist?select=id,kind,ref&order=created_at.asc&limit=" + MAX), load(dataSrc)]).then(function (a) {
+  Promise.all([L.rest("GET", "watchlist?select=id,kind,ref&order=created_at.asc&limit=" + MAX), load(ASSETS + dataSrc)]).then(function (a) {
     var got = a[0];
     if (!got.ok && got.error === "signin") { show("out"); return; }
     if (!got.ok) { view("wait").textContent = /relation|does not exist|schema cache/.test(got.error || "") ? "Your watchlist is not open yet. Try again later." : "Your watchlist could not be opened. Try again in a moment."; return; }
-    W = window.ANDRA_WL || { companies: [], ind: [] };
+    W = window.ANDRA_WL;
+    AX = axis(W.start, W.asof);
+    BENCH = prices(W.bench, 1);
     W.companies.forEach(function (c) { CO[c.s] = c; ALL.push({ k: "co", id: c.s, n: c.n, t: tick(c.s) }); });
     W.ind.forEach(function (c) { IND[c.id] = c; ALL.push({ k: "ind", id: c.id, n: c.n, g: c.g }); });
     rows = got.data || [];
-    var markets = {};
-    rows.forEach(function (r) { if (r.kind === "co" && CO[r.ref]) markets[CO[r.ref].m] = 1; });
-    var want = Object.keys(markets).length ? [files.us].concat(Object.keys(markets).map(function (m) { return files[m]; })) : [];
-    return Promise.all(want.filter(Boolean).map(function (s) { return load(s).catch(function () { return null; }); })).then(function () {
-      var gone = rows.filter(function (r) { return !item(r); }).length;
-      if (gone) note.textContent = gone === 1 ? "One of your rows is no longer in the site's data and is not shown." : gone + " of your rows are no longer in the site's data and are not shown.";
+    return Promise.all(rows.filter(function (r) { return r.kind === "co" && CO[r.ref]; }).map(function (r) { return need(r.ref).catch(function () { return null; }); })).then(function () {
       show("in");
       draw();
     });

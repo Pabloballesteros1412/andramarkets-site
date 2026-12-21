@@ -8,7 +8,7 @@ Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
 LEGAL_UPDATED = "2026-12-09"
-PRIVACY_UPDATED = "2026-12-16"
+PRIVACY_UPDATED = "2026-12-21"
 
 LEGAL = [
     ("publisher", "Who publishes this site",
@@ -199,8 +199,8 @@ PRIVACY = [
      "your card links to your League record, and whether it shows the division your division test recommended or your best mock "
      "interview score. The last two are off until you turn them on. We keep those choices with your profile. In Settings, Your "
      "data you can download, as one file made for you at that moment, what your account holds: its email address and dates, your "
-     "profile, your league sessions and trades, your forum messages and reactions, the reports you sent and your mock interview "
-     "reports.</p>"
+     "profile, your league sessions and trades, your forum messages and reactions, the reports you sent, your mock interview "
+     "reports and your watchlist.</p>"
      "<p>If you take the <a href=\"../division-test/\">division test</a>, we keep its result with your "
      "account: the division it recommends, the share each division scored, your answers and the date. Only "
      "you see it, on the test's page and the account page; taking the test again replaces it.</p>"
@@ -210,8 +210,11 @@ PRIVACY = [
      "as you typed it or as your browser wrote it down. Never the sound of your voice. Only you see your "
      "reports, in <a href=\"../account/interviews/\">Your interviews</a>, where you can delete one or all "
      "of them; we keep the last 300.</p>"
+     "<p>If you use <a href=\"../watchlist/\">Your watchlist</a>, we keep with your account the companies and "
+     "indicators you add and the date you added each. Only you see them, and you can remove any of them "
+     "there.</p>"
      "<p>You can delete your account at any time on the account page (Delete my account). The account, "
-     "its email address, your profile and its photo, any division test result, your mock interview reports, your forum messages and "
+     "its email address, your profile and its photo, any division test result, your mock interview reports, your watchlist, your forum messages and "
      "reactions and, if you played in the leagues, your public name and your scores are then removed at once.</p>"),
 
     ("collect", "What we collect",
@@ -290,7 +293,7 @@ PRIVACY = [
      "in. It writes the emails that confirm an address and reset a password, which Brevo delivers (below). When you sign in, your browser connects to it and it processes your IP address to "
      "answer and to limit excessive requests. It also keeps and serves the leagues: the public names, "
      "scores and tables, which your browser asks it for when you open the Leagues page or play a league "
-     "session. It keeps and serves the forum's messages and the profiles of those who fill one in, photo included. It keeps the result of the division test with the account of whoever takes it, and the reports of the mock interviews of the Interview simulator with the account of whoever finishes them signed in. Nothing is sent to it unless you use the account page, the division test, the Interview simulator or Your interviews while signed in, the Leagues page or the league session of the Trading Simulator.</li>"
+     "session. It keeps and serves the forum's messages and the profiles of those who fill one in, photo included. It keeps the result of the division test with the account of whoever takes it, and the reports of the mock interviews of the Interview simulator with the account of whoever finishes them signed in, and the watchlist of whoever keeps one. Nothing is sent to it unless you use the account page, Your watchlist or a company page while signed in, the division test, the Interview simulator or Your interviews while signed in, the Leagues page or the league session of the Trading Simulator.</li>"
      "<li><b>The Andra Markets MCP server</b> lets you connect an AI assistant of your own to what this site "
      "publishes (<a href=\"../research/\">Research Library</a>, Connect your AI). It runs on Supabase, needs no "
      "account and only reads what is already public here: it holds nothing about you and writes nothing. When "
