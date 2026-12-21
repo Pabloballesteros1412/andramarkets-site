@@ -3658,7 +3658,7 @@ def forum_page(sim=None, risk=None, notes=()):
 
 
 def sim_fed_page(sim):
-    slug, name, desc = SIMULATORS[2]
+    slug, name, desc = SIMULATORS[3]
     fed = sim["fed"]
     from sim_content import EPISODES
     eps = [{"from": a, "to": b, "title": t} for a, b, t, _, _ in EPISODES]
@@ -3847,7 +3847,7 @@ def quiz_page(slug, data):
 
 
 def sim_portfolio_page(sim):
-    slug, name, desc = SIMULATORS[3]
+    slug, name, desc = SIMULATORS[4]
     pf = sim["portfolio"]
     from sim_content import EPISODES
     eps = [{"from": a, "to": b, "title": t, "links": [[l, u] for l, u in links]} for a, b, t, _, links in EPISODES]
