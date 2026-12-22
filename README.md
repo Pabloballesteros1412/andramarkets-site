@@ -727,23 +727,33 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
 
 ## Portfolio monitor
 
-`portfolio-monitor/` shows a reader their own Interactive Brokers account, read only. It is a closed preview:
+`portfolio-monitor/` shows a reader their own broker accounts, read only and added up. It is a closed preview:
 nothing links to it, search engines are told to leave it, and only the accounts in `monitor_testers` get an
 answer (`docs/monitor.sql` says how to add one).
 
-- **The broker.** The Edge Function `monitor` (`supabase/functions/monitor/`) uses Interactive Brokers' Flex Web
-  Service: the reader defines a report there (Activity Flex Query: Account Information, Cash Report, Open
-  Positions) and gives a token and the Query ID. The service returns reports; it takes no orders.
-- **What is kept.** The token, encrypted in Supabase Vault, and the last report's holdings without the account's
-  number or name (`monitor_links`). Disconnect, or deleting the account, removes both. The browser keeps nothing.
-- **When it updates.** On opening the page, if the last report is over six hours old, or with Update. Interactive
-  Brokers' tokens expire; the page then asks for a new one.
+- **Interactive Brokers.** The Edge Function `monitor` (`supabase/functions/monitor/`) asks its Flex Web Service
+  directly: the reader defines a report there (Activity Flex Query: Account Information, Cash Report, Open
+  Positions) and gives a token and the Query ID. The service returns reports; it takes no orders. It is free.
+- **Every other broker** comes through SnapTrade, always as a read-only connection. It needs two secrets in
+  Supabase (**Edge Functions → Secrets**), from a Commercial API key made at `dashboard.snaptrade.com`:
+  `SNAPTRADE_CLIENT_ID` and `SNAPTRADE_CONSUMER_KEY`. Without them the page offers Interactive Brokers alone. The
+  list of brokers is SnapTrade's own, read once an hour. Its free plan is for testing: one reader and five
+  connections. Some American brokers (Schwab, Fidelity, Chase and others) must also approve Andra Markets first.
+- **What is kept.** The keys, encrypted in Supabase Vault, and the last holdings without account numbers or names
+  (`monitor_links`, `monitor_hub`). SnapTrade gets a random name for the reader, never their address. Disconnect
+  deletes the connection here and there; deleting the account leaves that random name in `monitor_gone` until the
+  function has deleted it at SnapTrade, which it does the next time anyone opens the page.
+- **Adding up.** The total is in Interactive Brokers' base currency, or else the one most of the money is in, at the
+  European Central Bank's daily rates. What has no price or no rate is left out and named at the foot.
+- **When it updates.** On opening the page, if the last reading is over six hours old, or with Update. A broker
+  that wants the reader to sign in again says so and keeps its last holdings meanwhile.
 - **The figures.** The chart and the risk carry today's holdings back with the site's own daily returns
-  (`assets/lab-risk-*.js`), not the account's real history.
+  (`assets/lab-risk-*.js`), not the accounts' real history.
 - **Deploying the function:** `supabase functions deploy monitor --no-verify-jwt`.
-- **Tests:** `node --test supabase/functions/monitor/test/flex.test.js`.
-- **Before it opens to readers:** the privacy policy must describe it, the account's data export must include it,
-  and Interactive Brokers' terms for showing its reports to other people must be checked.
+- **Tests:** `node --test supabase/functions/monitor/test/*.test.js`.
+- **Before it opens to readers:** the privacy policy must describe it and name SnapTrade, the account's data export
+  must include it, SnapTrade needs a paid plan and a data processing agreement, and its terms (which forbid
+  storing market data) and Interactive Brokers' must be checked.
 
 ## FRED API key
 

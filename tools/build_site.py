@@ -4716,7 +4716,7 @@ def analyzer_summary_page():
 
 
 def monitor_page(risk, cal, docs):
-    """portfolio-monitor/: the reader's own Interactive Brokers account, read only (owner-approved mock,
+    """portfolio-monitor/: the reader's own broker accounts, read only (owner-approved mock,
     22 Dec 2026: docs/proposals/portfolio-monitor.html). assets/monitor.js asks the Edge Function "monitor"
     (supabase/functions/monitor, docs/monitor.sql) for the holdings; the function answers only the accounts in
     monitor_testers. Nothing links here while it is a closed preview, and search engines are told to leave it."""
@@ -4738,7 +4738,7 @@ def monitor_page(risk, cal, docs):
 <div class="pm" data-pm data-base="../" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
   <section class="gate" id="gate" aria-live="polite"><h1>Portfolio monitor</h1><p>Loading your portfolio.</p></section>
   <div class="app" id="app" hidden>
-    <div class="bar"><h1>Portfolio monitor</h1><span id="st" class="m" role="status"></span><button type="button" class="pbtn" id="re" hidden>Connect again</button><span class="g"></span><button type="button" class="lnk" id="up">Update</button><button type="button" class="lnk" id="hide">Hide amounts</button><button type="button" class="lnk" id="cn">Connection</button></div>
+    <div class="bar"><h1>Portfolio monitor</h1><span id="st" class="m" role="status"></span><button type="button" class="pbtn" id="re" hidden>Connect again</button><span class="g"></span><button type="button" class="lnk" id="up">Update</button><button type="button" class="lnk" id="hide">Hide amounts</button><button type="button" class="lnk" id="cn">Connections</button></div>
     <dl class="kpi" id="kpi"></dl>
     <div class="l">
       <section aria-label="Chart"><div class="ph"><span id="ct" style="display:flex;gap:14px;align-items:center"></span><span class="lgd" id="key"></span><span class="g"></span><div class="seg" id="rg" role="group" aria-label="Range"></div></div><div class="pos" id="pos" hidden></div><div id="plot"></div></section>
