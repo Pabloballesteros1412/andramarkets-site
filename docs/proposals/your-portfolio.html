@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Proposal: Your portfolio</title>
+<!-- Design proposal, 22 Dec 2026. Mock only: not linked from any real page and connected to nothing.
+     The owner: "solo ver la cartera, prepara el boceto". A signed-in reader connects their broker, read only,
+     and sees what they own beside what Andra Markets already publishes about it: report dates, filings, notes.
+     It never says what to buy or sell. No new colour exception: ink, hairlines, red and green on signed moves.
+     The companies are real; every amount, move, date and document is made up. -->
+<style>
+@font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#7f8588;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52}
+*{box-sizing:border-box}
+html{background:#000}
+body{margin:0;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),#000 url("../../assets/space.webp") center top/cover fixed}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;padding:0;text-align:inherit}
+h1,h2,h3,p,ul,ol,dl,dd,table{margin:0;padding:0}
+ul,ol{list-style:none}
+.num,td{font-variant-numeric:tabular-nums}
+.up{color:var(--up-text)}.dn{color:var(--down-text)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+[hidden]{display:none!important}
+
+/* The proposal's own bar, in Spanish for the owner: not part of the page */
+.prop{background:#0c0d0e;border-bottom:1px solid var(--rule-strong);font-size:.875rem;color:var(--ink-2)}
+.prop>div{max-width:1240px;margin:0 auto;padding:12px 40px;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}
+.prop b{color:var(--ink);font-weight:600}
+.prop button{padding:6px 0;border-bottom:1px solid transparent}
+.prop button:hover{color:var(--ink)}
+.prop button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.prop p{flex-basis:100%;max-width:90ch}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px 96px}
+.top{display:flex;justify-content:space-between;align-items:center;height:64px}
+.brand{display:flex;align-items:center;gap:14px;font-size:.8125rem;letter-spacing:.3em;text-transform:uppercase}
+.brand img{height:34px;width:auto;display:block}
+.top>span{font-size:.875rem;color:var(--ink-2)}
+h1{font-weight:700;letter-spacing:-.038em;line-height:1;color:var(--ink-head);font-size:clamp(2.5rem,6vw,4.5rem);text-wrap:balance}
+h1:focus{outline:0}
+h2{font-size:1.375rem;font-weight:600;letter-spacing:-.02em;color:var(--ink-head)}
+.lede{color:var(--ink-2);font-size:1.125rem;max-width:52ch;margin-top:22px}
+.small{font-size:.875rem;color:var(--ink-3)}
+.go{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase}
+.go::after{content:"";width:7px;height:7px;margin-left:-19px;border:solid currentColor;border-width:1px 1px 0 0;transform:rotate(45deg)}
+.go::before{content:"";order:1;width:34px;height:1px;background:currentColor;transition:width .3s}
+.go::after{order:2}
+.go:hover::before{width:48px}
+.go[disabled]{opacity:.4;cursor:default}
+.lnk{color:var(--ink-2);text-decoration:underline 1px var(--rule-strong);text-underline-offset:.28em;font-size:.875rem;min-height:32px}
+.lnk:hover{color:var(--ink);text-decoration-color:var(--ink)}
+
+/* 1. Connect */
+.conn{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(48px,8vw,120px);padding-top:clamp(48px,9vh,104px);align-items:start}
+.can{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:52px}
+.can h2,.keep h2{font-size:1rem;letter-spacing:-.01em;padding-bottom:10px;border-bottom:1px solid var(--rule-strong)}
+.can li,.keep li{padding:10px 0;border-bottom:1px solid var(--rule);font-size:.9375rem;color:var(--ink-2)}
+.find{width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--rule-strong);background:none;font-size:1.0625rem;border-radius:0;outline:0}
+.find::placeholder{color:var(--ink-3)}
+.find:focus{border-color:var(--ink)}
+.brokers button{display:flex;justify-content:space-between;align-items:baseline;gap:16px;width:100%;padding:17px 0;border-bottom:1px solid var(--rule)}
+.brokers b{font-weight:600;font-size:1.1875rem;letter-spacing:-.012em}
+.brokers i{width:26px;height:1px;background:var(--ink-3);align-self:center;transition:width .3s,background .3s}
+.brokers button:hover i{width:44px;background:var(--ink)}
+.none{padding:17px 0;color:var(--ink-2)}
+
+/* 2. Permission */
+.perm{max-width:40rem;padding-top:clamp(48px,9vh,104px)}
+.steps{margin-top:36px;border-top:1px solid var(--rule-strong)}
+.steps li{padding:15px 0;border-bottom:1px solid var(--rule);color:var(--ink-2)}
+.ok{display:flex;gap:14px;align-items:flex-start;margin:28px 0 22px;cursor:pointer}
+.ok input{appearance:none;flex:none;width:20px;height:20px;border:1px solid var(--ink-2);margin:3px 0 0;display:grid;place-items:center;cursor:pointer}
+.ok input:checked::after{content:"";width:10px;height:10px;background:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:12px 36px;align-items:center}
+
+/* 3. The portfolio */
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 32px;padding-top:44px}
+.hd h1{font-size:clamp(2.25rem,4.6vw,3.5rem)}
+.hd .small{margin-top:12px}
+.alert{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 28px;margin-top:26px;padding:10px 0;border-block:1px solid var(--rule-strong)}
+.figs{display:flex;flex-wrap:wrap;gap:22px clamp(36px,6vw,88px);margin-top:34px;align-items:flex-end}
+.figs dt{font-size:.875rem;color:var(--ink-3)}
+.figs dd{font-size:1.5rem;font-weight:300;letter-spacing:-.02em;line-height:1.25;font-variant-numeric:tabular-nums}
+.figs div:first-child dd{font-size:clamp(2.5rem,5vw,3.75rem);line-height:1.08;letter-spacing:-.04em}
+.tabs{display:flex;gap:30px;overflow-x:auto;border-bottom:1px solid var(--rule-strong);margin-top:36px;scrollbar-width:none}
+.tabs button{padding:12px 0 12px;font-weight:600;color:var(--ink-3);white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button:hover{color:var(--ink)}
+.tabs button:focus-visible{outline-offset:-3px}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
+.pane{padding-top:36px}
+.sh{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;align-items:baseline}
+.chips{display:flex;gap:20px}
+.chips button{font-size:.875rem;color:var(--ink-3);padding:5px 0;border-bottom:1px solid transparent}
+.chips button:hover,.chips button[aria-pressed=true]{color:var(--ink)}
+.chips button[aria-pressed=true]{border-color:var(--ink)}
+
+/* the weeks ahead: each week a beam as tall as the share of the portfolio that reports in it */
+.weeks{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));height:270px;margin-top:20px;border-bottom:1px solid rgba(242,243,243,.55)}
+.wk{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.wk:focus-visible{outline-offset:-2px}
+.wk .tk{font-size:.8125rem;line-height:1.35;color:var(--ink-2);text-align:center;margin-bottom:8px}
+.wk .tk b{display:block;font-weight:500;font-size:1.0625rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.beam{width:min(64%,56px);background:linear-gradient(to top,rgba(242,243,243,.85),rgba(242,243,243,.1));opacity:.5;transition:opacity .25s}
+.wk:hover .beam{opacity:.8}.wk[aria-pressed=true] .beam{opacity:1}
+.wk[aria-pressed=true]::after{content:"";position:absolute;inset:auto 0 -2px;height:3px;background:var(--ink)}
+.wl{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));font-size:.8125rem;color:var(--ink-3);text-align:center;padding-top:10px}
+.wl .on{color:var(--ink)}
+.wkread{margin-top:22px;min-height:172px}
+.wkread h3{font-size:1rem;font-weight:600;margin-bottom:8px}
+.wkread li{display:grid;grid-template-columns:7.5rem minmax(0,1fr) auto;gap:16px;padding:10px 0;border-top:1px solid var(--rule);font-size:.9375rem}
+.wkread li span:first-child,.wkread li span:last-child{color:var(--ink-2)}
+.val{margin-top:56px;padding-top:30px;border-top:1px solid var(--rule)}
+.plot{height:260px;margin-top:14px;touch-action:pan-y}
+.plot svg{display:block;width:100%;height:100%;overflow:visible}
+.read{display:flex;flex-wrap:wrap;gap:4px 26px;font-size:.875rem;color:var(--ink-2);margin-top:12px}
+.read i{display:inline-block;width:20px;border-top:2px solid var(--ink);vertical-align:middle;margin-right:8px}
+.read i.d{border-top:1.5px dashed var(--ink-2)}
+
+table{width:100%;border-collapse:collapse;font-size:.9375rem;margin-top:16px}
+th{font-weight:400;font-size:.8125rem;color:var(--ink-3);text-align:right;padding:0 0 10px 20px;border-bottom:1px solid var(--rule-strong)}
+td{text-align:right;padding:13px 0 13px 20px;border-bottom:1px solid var(--rule);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:0;white-space:normal}
+td b{font-weight:600}td small{display:block;font-size:.8125rem;color:var(--ink-3)}
+tbody tr:hover td{border-bottom-color:var(--rule-strong)}
+.exp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px}
+.exp li{padding:11px 0;display:grid;grid-template-columns:1fr auto;gap:7px 12px;font-size:.9375rem}
+.exp li span:last-of-type{font-variant-numeric:tabular-nums}
+.exp i{grid-column:1/-1;height:2px;background:var(--rule)}
+.exp i b{display:block;height:100%;background:var(--ink-2)}
+.exp ul{margin-top:12px}
+.sum{font-size:clamp(1.375rem,2.4vw,1.875rem);line-height:1.3;letter-spacing:-.022em;font-weight:400;max-width:34ch;margin-bottom:44px;text-wrap:pretty}
+.docs li{display:grid;grid-template-columns:8rem minmax(0,1fr) auto;gap:20px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--rule)}
+.docs b{font-weight:600;font-size:1.0625rem;letter-spacing:-.01em}
+.docs span{font-size:.875rem;color:var(--ink-3)}
+.docs p{color:var(--ink-2);font-size:.9375rem}
+.foot{margin-top:56px;padding-top:16px;border-top:1px solid var(--rule);max-width:none}
+
+/* 5. The connection */
+.keep{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:44px}
+.end{margin-top:44px}
+
+@media (max-width:900px){.conn,.exp,.keep{grid-template-columns:minmax(0,1fr);gap:44px}}
+@media (max-width:640px){
+.wrap{padding:0 18px 72px}.prop>div{padding:10px 18px}
+.brand{letter-spacing:.2em;font-size:.75rem}.hd{padding-top:28px}
+.can{gap:22px;margin-top:40px}
+.tabs{gap:24px}
+.weeks{height:230px}.wk .tk{font-size:.6875rem}.wk .tk b{font-size:.8125rem}.beam{width:72%}
+.wl{font-size:.6875rem}.wl span{line-height:1.25}
+.wkread li{grid-template-columns:5.2rem minmax(0,1fr) auto;gap:10px}
+.c-v,.c-n{display:none}th,td{padding-left:12px}
+.docs li{grid-template-columns:1fr;gap:3px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="prop" lang="es"><div><b>Boceto, datos inventados</b>
+<button data-go="connect">1. Conectar</button><button data-go="perm">2. Permiso</button><button data-go="port">3. La cartera</button><button data-go="lost">4. Conexión caída</button><button data-go="manage">5. La conexión</button></div></div>
+
+<div class="wrap">
+<header class="top"><span class="brand" style="color:var(--ink)"><img src="../../assets/andra-mark-dark.png" alt="">Andra Markets</span><span>Your account</span></header>
+<main>
+
+<section data-s="connect" hidden>
+  <div class="conn">
+    <div>
+      <h1 tabindex="-1">Your portfolio, beside the research.</h1>
+      <p class="lede">Connect your broker and see when your companies report, what they filed and how your money is spread.</p>
+      <div class="can">
+        <div><h2>Andra can see</h2><ul><li>What you hold</li><li>What it is worth</li><li>What you paid</li></ul></div>
+        <div><h2>Andra can never</h2><ul><li>Place an order</li><li>Move your money</li><li>See your broker password</li></ul></div>
+      </div>
+    </div>
+    <div>
+      <h2 id="bh">Choose your broker</h2>
+      <input class="find" id="find" type="search" placeholder="Find a broker" aria-labelledby="bh" autocomplete="off">
+      <ul class="brokers" id="brokers"></ul>
+      <p class="none" id="none" hidden>That broker cannot be connected yet.</p>
+    </div>
+  </div>
+</section>
+
+<section data-s="perm" hidden>
+  <div class="perm">
+    <h1 tabindex="-1">Connect <span data-b></span>.</h1>
+    <ol class="steps">
+      <li>You sign in with <span data-b></span> through SnapTrade, the service that makes the connection.</li>
+      <li>You allow it to read your account. It cannot trade.</li>
+      <li>You come back here and your portfolio is ready.</li>
+    </ol>
+    <label class="ok"><input type="checkbox" id="agree"><span>I agree that Andra Markets reads and keeps my holdings, their value and what I paid, only to show them to me. I can disconnect and delete them at any time.</span></label>
+    <div class="acts"><button class="go" id="cont" disabled>Continue to sign in</button><button class="lnk" data-go="connect">Choose another broker</button></div>
+  </div>
+</section>
+
+<section data-s="port" hidden>
+  <div class="hd">
+    <div><h1 tabindex="-1">Your portfolio</h1><p class="small"><span data-b></span>, read only. <span id="asof">Prices at the last close, 21 December.</span></p></div>
+    <div class="acts"><button class="lnk" id="hide" aria-pressed="false">Hide amounts</button><button class="lnk" data-go="manage">Connection</button></div>
+  </div>
+  <div class="alert" id="alert" hidden><p><span data-b></span> asks you to sign in again. These are your holdings as of 14 December.</p><button class="go" data-go="perm">Reconnect</button></div>
+  <dl class="figs" id="figs"></dl>
+  <div class="tabs" role="tablist" aria-label="Your portfolio" id="tabs">
+    <button role="tab" id="t0" aria-controls="p0">Overview</button><button role="tab" id="t1" aria-controls="p1">Holdings</button><button role="tab" id="t2" aria-controls="p2">Exposure</button><button role="tab" id="t3" aria-controls="p3">Reading</button>
+  </div>
+
+  <div class="pane" role="tabpanel" id="p0" aria-labelledby="t0">
+    <div class="sh"><h2>When your companies report</h2><p class="small">Share of your portfolio reporting each week</p></div>
+    <div class="weeks" id="weeks"></div><div class="wl" id="wl" aria-hidden="true"></div>
+    <div class="wkread" id="wkread" aria-live="polite"></div>
+    <div class="val">
+      <div class="sh"><h2>Return since you connected</h2><div class="chips" id="rng"><button aria-pressed="false" data-n="22">1 month</button><button aria-pressed="true" data-n="64">Since 22 September</button></div></div>
+      <div class="plot" id="plot"></div><p class="read" id="read"></p>
+    </div>
+  </div>
+
+  <div class="pane" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+    <h2>What you hold</h2>
+    <table><thead><tr><th scope="col">Holding</th><th scope="col">Weight</th><th scope="col" class="c-v">Value</th><th scope="col">Last close</th><th scope="col">Since bought</th><th scope="col" class="c-n">Next report</th></tr></thead><tbody id="rows"></tbody></table>
+  </div>
+
+  <div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+    <p class="sum" id="sum"></p><div class="exp" id="exp"></div>
+    <p class="small" style="margin-top:22px">A fund counts as one holding; the companies inside it are not split out.</p>
+  </div>
+
+  <div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+    <h2>Published about what you hold</h2><ul class="docs" id="docs"></ul>
+  </div>
+  <p class="small foot">For information only. Not investment advice. Holdings from your broker through SnapTrade; report dates from the Andra Markets calendar.</p>
+</section>
+
+<section data-s="manage" hidden>
+  <div class="perm" style="max-width:56rem">
+    <h1 tabindex="-1">Your connection</h1>
+    <p class="lede"><span data-b></span>, connected on 22 September 2026. Last read today at 08:10.</p>
+    <div class="keep">
+      <div><h2>What is kept</h2><ul><li>Your holdings and their value, once a day</li><li>What you paid for each one</li><li>The key that lets us read, encrypted</li></ul></div>
+      <div><h2>What is not</h2><ul><li>Your broker password</li><li>Your account number</li><li>Your bank details</li></ul></div>
+    </div>
+    <div class="end" id="end"></div>
+  </div>
+</section>
+</main>
+</div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let broker="Interactive Brokers",hidden=false,lost=false,week=5,range=64;
+// name, ticker, value in euros, last close %, since bought %, sector, currency, country, [week, date, day state]
+const H=[
+["iShares Core MSCI World","IWDA",14820,-.31,18.4,"Funds","US dollar","World",null],
+["Microsoft","MSFT",6240,-.82,24.1,"Technology","US dollar","United States",[5,"27 January","Expected"]],
+["ASML","ASML",5310,1.24,-6.3,"Technology","Euro","Netherlands",[5,"27 January","Confirmed"]],
+["Nvidia","NVDA",4980,-1.95,41.7,"Technology","US dollar","United States",[9,"24 February","Expected"]],
+["Inditex","ITX",4120,.46,12.8,"Consumer","Euro","Spain",[11,"10 March","Confirmed"]],
+["Banco Santander","SAN",3350,.91,33.5,"Financials","Euro","Spain",[6,"3 February","Confirmed"]],
+["JPMorgan Chase","JPM",2870,.18,15.2,"Financials","US dollar","United States",[3,"13 January","Confirmed"]],
+["Novo Nordisk","NOVO B",2040,-1.12,-21.6,"Health care","Danish krone","Denmark",[6,"3 February","Confirmed"]],
+["LVMH","MC",1760,.64,-3.9,"Consumer","Euro","France",[5,"28 January","Expected"]],
+["Cash","",2722,0,null,"Cash","Euro","Cash",null]];
+const W=["21 Dec","28 Dec","4 Jan","11 Jan","18 Jan","25 Jan","1 Feb","8 Feb","15 Feb","22 Feb","1 Mar","8 Mar"];
+const total=H.reduce((a,h)=>a+h[2],0),w=h=>h[2]/total*100;
+const eur=v=>hidden?"€ ••••":"€"+v.toLocaleString("en-GB",{maximumFractionDigits:0});
+const pc=(v,d=1)=>{const r=+v.toFixed(d);return r===0?`<span>${(0).toFixed(d)}%</span>`:`<span class="${r>0?"up":"dn"}">${r>0?"+":"−"}${Math.abs(r).toFixed(d)}%</span>`};
+
+// the two lines: a seeded walk, eased so each ends on its own figure
+function walk(seed,end,vol){let s=seed,v=0;const r=()=>(s=(s*16807)%2147483647)/2147483647-.5,a=[0];for(let i=1;i<65;i++)a.push(v+=r()*vol);return a.map((x,i)=>x+(end-v)*i/64)}
+const P=walk(4177,5.8,1.5),M=walk(9241,4.1,1.1);
+const D0=new Date(Date.UTC(2026,8,22)),days=[];for(let d=new Date(D0);days.length<65;d.setUTCDate(d.getUTCDate()+1))if(d.getUTCDay()%6)days.push(d.toLocaleDateString("en-GB",{day:"numeric",month:"long",timeZone:"UTC"}));
+
+function show(s){
+  lost=s==="lost";const v=lost?"port":s;
+  $$("[data-s]").forEach(e=>e.hidden=e.dataset.s!==v);
+  $$(".prop [data-go]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.go===s));
+  $$("[data-b]").forEach(e=>e.textContent=broker);
+  if(v==="port"){$("#alert").hidden=!lost;$("#asof").textContent=lost?"Not updated since 14 December.":"Prices at the last close, 21 December.";draw()}
+  if(s==="perm"){$("#agree").checked=false;$("#cont").disabled=true;$("#cont").textContent="Continue to sign in"}
+  if(s==="manage")ask(false);
+  history.replaceState(null,"","#"+s);scrollTo(0,0);
+}
+function go(s){show(s);$(`[data-s="${s==="lost"?"port":s}"] h1`).focus({preventScroll:true})}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(b.dataset.go)});
+
+const B=["Alpaca","DEGIRO","Interactive Brokers","Robinhood","Trading 212"];
+function list(){const q=$("#find").value.trim().toLowerCase(),f=B.filter(b=>b.toLowerCase().includes(q));
+  $("#brokers").innerHTML=f.map(b=>`<li><button data-pick="${b}"><b>${b}</b><i></i></button></li>`).join("");$("#none").hidden=!!f.length}
+$("#find").oninput=list;list();
+$("#brokers").onclick=e=>{const b=e.target.closest("[data-pick]");if(b){broker=b.dataset.pick;go("perm")}};
+$("#agree").onchange=e=>$("#cont").disabled=!e.target.checked;
+$("#cont").onclick=()=>{const c=$("#cont");c.disabled=true;c.textContent="Reading your holdings";setTimeout(()=>{if(!$('[data-s="perm"]').hidden)go("port")},1100)};
+
+function ask(sure){$("#end").innerHTML=sure?`<p style="margin-bottom:10px">Disconnect ${broker} and delete everything kept? This cannot be undone.</p><div class="acts"><button class="go" data-go="connect">Disconnect and delete</button><button class="lnk" id="no">Keep it connected</button></div>`:`<div class="acts"><button class="go" data-go="port">Back to your portfolio</button><button class="lnk" id="yes">Disconnect and delete my data</button></div>`;
+  const y=$("#yes"),n=$("#no");if(y)y.onclick=()=>{ask(true);$("#no").focus()};if(n)n.onclick=()=>{ask(false);$("#yes").focus()}}
+
+$("#hide").onclick=()=>{hidden=!hidden;$("#hide").setAttribute("aria-pressed",hidden);$("#hide").textContent=hidden?"Show amounts":"Hide amounts";draw()};
+const T=$$("#tabs button");
+function tab(i,f){T.forEach((t,j)=>{t.setAttribute("aria-selected",i===j);t.tabIndex=i===j?0:-1;$("#p"+j).hidden=i!==j});if(f)T[i].focus();if(!i)chart()}
+T.forEach((t,i)=>{t.onclick=()=>tab(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();tab((i+d+4)%4,1)}}});
+
+function draw(){
+  const day=H.reduce((a,h)=>a+w(h)*h[3]/100,0);
+  $("#figs").innerHTML=`<div><dt>Value</dt><dd>${eur(total)}</dd></div><div><dt>Last close</dt><dd>${pc(day,2)}</dd></div><div><dt>Since you connected</dt><dd>${pc(P[64])}</dd></div><div><dt>MSCI World, same time</dt><dd>${pc(M[64])}</dd></div>`;
+  $("#rows").innerHTML=H.map(h=>`<tr><td><b>${h[0]}</b>${h[1]?`<small>${h[1]}</small>`:""}</td><td>${w(h).toFixed(1)}%</td><td class="c-v">${eur(h[2])}</td><td>${h[1]?pc(h[3],2):""}</td><td>${h[4]==null?"":pc(h[4])}</td><td class="c-n">${h[8]?`${h[8][1]}<small>${h[8][2]}</small>`:""}</td></tr>`).join("");
+  weeks();expo();chart();
+}
+function weeks(){
+  const by=W.map((_,i)=>H.filter(h=>h[8]&&h[8][0]===i)),sh=by.map(a=>a.reduce((s,h)=>s+w(h),0)),mx=Math.max(...sh);
+  $("#weeks").innerHTML=by.map((a,i)=>`<button class="wk" data-w="${i}" aria-pressed="${i===week}" aria-label="Week of ${W[i]}: ${a.length?a.map(h=>h[0]).join(", ")+", "+sh[i].toFixed(0)+"% of your portfolio":"no reports"}">${a.length?`<span class="tk"><b>${sh[i].toFixed(0)}%</b>${a.map(h=>h[1].split(" ")[0]).join("<br>")}</span><span class="beam" style="height:${sh[i]/mx*62}%"></span>`:""}</button>`).join("");
+  $("#wl").innerHTML=W.map((x,i)=>`<span class="${i===week?"on":""}">${x.replace(" ",innerWidth<641?"<br>":" ")}</span>`).join("");
+  const a=by[week];
+  $("#wkread").innerHTML=`<h3>Week of ${W[week]}</h3>`+(a.length?`<ul>${a.map(h=>`<li><span>${h[8][1]}</span><span>${h[0]}${h[8][2]==="Expected"?", date expected":""}</span><span class="num">${w(h).toFixed(1)}%</span></li>`).join("")}</ul>`:`<p class="small">None of your companies report this week.</p>`);
+}
+$("#weeks").onclick=e=>{const b=e.target.closest("[data-w]");if(b){week=+b.dataset.w;weeks();$(`[data-w="${week}"]`).focus({preventScroll:true})}};
+function expo(){
+  const g=k=>{const o={};H.forEach(h=>o[h[k]]=(o[h[k]]||0)+w(h));return Object.entries(o).sort((a,b)=>b[1]-a[1])};
+  $("#exp").innerHTML=[["By sector",5],["By currency",6],["By country",7]].map(([t,k])=>`<div><h2>${t}</h2><ul>${g(k).map(([n,v])=>`<li><span>${n}</span><span>${v.toFixed(1)}%</span><i><b style="width:${v}%"></b></i></li>`).join("")}</ul></div>`).join("");
+  const top=H.filter(h=>h[1]).slice(0,3).reduce((s,h)=>s+w(h),0),c=g(6);
+  $("#sum").textContent=`Your three largest holdings are ${top.toFixed(0)}% of the portfolio. ${c[0][1].toFixed(0)}% is priced in ${c[0][0]==="Euro"?"euros":"US dollars"}.`;
+}
+function chart(at){
+  const el=$("#plot"),X=el.clientWidth,Y=el.clientHeight;if(!X)return;
+  const f=65-range-1,re=a=>a.slice(f).map(v=>((1+v/100)/(1+a[f]/100)-1)*100),p=re(P),m=re(M),n=p.length-1;
+  const all=[...p,...m,0],lo=Math.min(...all)-.4,hi=Math.max(...all)+.4,R=X-46,x=i=>i/n*R,y=v=>Y-22-(v-lo)/(hi-lo)*(Y-32);
+  const line=a=>a.map((v,i)=>(i?"L":"M")+x(i).toFixed(1)+" "+y(v).toFixed(1)).join("");
+  const st=hi-lo>6?2:1;let g="";for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st)g+=`<line x1="0" x2="${R}" y1="${y(v)}" y2="${y(v)}" stroke="rgba(242,243,243,${v?.08:.3})"/><text x="${X}" y="${y(v)+4}" text-anchor="end" fill="#a3a8aa" font-size="12">${v>0?"+":v<0?"−":""}${Math.abs(v)}%</text>`;
+  const i=at==null?n:Math.max(0,Math.min(n,Math.round(at/R*n)));
+  el.innerHTML=`<svg role="img" aria-label="Your portfolio ${p[n].toFixed(1)}%, MSCI World ${m[n].toFixed(1)}%">${g}<path d="${line(p)}L${R} ${Y-22}L0 ${Y-22}Z" fill="rgba(242,243,243,.06)"/><path d="${line(m)}" fill="none" stroke="#a3a8aa" stroke-width="1.5" stroke-dasharray="4 4"/><path d="${line(p)}" fill="none" stroke="#f2f3f3" stroke-width="2.2"/>${at==null?"":`<line x1="${x(i)}" x2="${x(i)}" y1="6" y2="${Y-22}" stroke="rgba(242,243,243,.3)"/>`}<circle cx="${x(i)}" cy="${y(p[i])}" r="4" fill="#f2f3f3"/><text x="0" y="${Y-3}" fill="#7f8588" font-size="12">${days[f]}</text><text x="${R}" y="${Y-3}" text-anchor="end" fill="#7f8588" font-size="12">${days[64]}</text></svg>`;
+  $("#read").innerHTML=`<span>${days[f+i]}</span><span><i></i>Your portfolio ${pc(p[i])}</span><span><i class="d"></i>MSCI World ${pc(m[i])}</span>`;
+}
+$("#plot").onpointermove=e=>chart(e.clientX-$("#plot").getBoundingClientRect().left);
+$("#plot").onpointerleave=()=>chart();
+$("#rng").onclick=e=>{const b=e.target.closest("button");if(b){range=+b.dataset.n;$$("#rng button").forEach(x=>x.setAttribute("aria-pressed",x===b));chart()}};
+$("#docs").innerHTML=[["21 December","Close note","Nvidia falls with the chipmakers","Names Nvidia and Microsoft"],["17 December","Filing Analyzer","Inditex, nine-month results","You hold Inditex"],["11 December","Weekly review","European banks before the ECB","Names Banco Santander"],["30 October","Filing Analyzer","Microsoft, quarterly report","You hold Microsoft"],["15 October","Filing Analyzer","ASML, third-quarter results","You hold ASML"]].map(d=>`<li><span>${d[0]}</span><div><b>${d[2]}</b><p>${d[3]}</p></div><span>${d[1]}</span></li>`).join("");
+addEventListener("resize",()=>{if(!$('[data-s="port"]').hidden){weeks();chart()}});
+tab(0);show(["connect","perm","port","lost","manage"].includes(location.hash.slice(1))?location.hash.slice(1):"port");
+</script>
+</body>
+</html>
