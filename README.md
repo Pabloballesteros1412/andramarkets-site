@@ -736,6 +736,8 @@ answer (`docs/monitor.sql` says how to add one). No paid service is used.
   Positions) and gives a token and the Query ID. The service returns reports; it takes no orders. (2) A broker's own
   download (DEGIRO's positions; every movement from Revolut, Scalable Capital, Trade Republic, Trading 212 and XTB),
   read in the browser by `assets/monitor-files.js` and checked by the reader before it is kept. (3) By hand.
+- **To try it without a broker,** "Simulated broker" keeps a made-up list of shares (`MADE` in `assets/monitor.js`)
+  bought at the real closes of past days. The page says it is not a real account.
 - **Not connected by key:** Trading 212's API terms (6.3) forbid applications for other people without its written
   consent; eToro and Coinbase want the application registered or approved; Kraken's and Binance's terms are unread.
 - **The files' formats** come from exports published by open source importers, not from Spanish accounts. Check each

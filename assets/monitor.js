@@ -372,7 +372,8 @@
   function foot() {
     var out = H.filter(function (h) { return !h.a && h.v; }), held = H.reduce(function (s, h) { return s + Math.abs(h.v); }, 0), t = [];
     if (snap) t.push("Holdings, prices and what you paid come from Interactive Brokers at the close of " + date(snap.asof, true) + ".");
-    if (books.length) t.push((snap ? "The other brokers' holdings are as you last gave them, at" : "Holdings are as you last gave them, at") + " Andra Markets' last close" + (P.asof ? ", " + date(P.asof, true) : "") + ".");
+    if (bookOf(SIM)) t.push("The simulated broker is not a real account: its holdings are invented, and its prices are Andra Markets' closes" + (P.asof ? ", the last of " + date(P.asof, true) : "") + ".");
+    if (books.some(function (k) { return k.n !== SIM; })) t.push((snap ? "The other brokers' holdings are as you last gave them, at" : "Holdings are as you last gave them, at") + " Andra Markets' last close" + (P.asof ? ", " + date(P.asof, true) : "") + ".");
     if (S.still.length) t.push("There is no daily price here for " + few(S.still) + ", kept at the last price you gave.");
     if (S.moved) t.push("A fund that follows the MSCI World or the S&P 500 has its price estimated from its index since the day of your file or purchase.");
     if (S.left.length) t.push("Not in the total, for want of a price or an exchange rate: " + few(S.left) + ".");
@@ -479,7 +480,7 @@
     };
   }
   // Every broker with a way in of its own, and how its download is found there. "all" is every movement, not positions.
-  var HAND = ["eToro", "ING", "MyInvestor", "Renta 4"], OTHER = "By hand", now = "", kept = null;
+  var HAND = ["eToro", "ING", "MyInvestor", "Renta 4"], OTHER = "By hand", SIM = "Simulated broker", now = "", kept = null;
   var FILES = {
     "DEGIRO": ["", "Open <b>Portfolio</b> on DEGIRO's website.", "Choose <b>Export</b>, then <b>CSV</b>."],
     "Revolut": ["all", "In the app open <b>Invest</b>, then <b>More</b> and <b>Documents</b>.", "Choose <b>Account statement</b>, the <b>Excel</b> format and every date since you opened it."],
@@ -499,12 +500,48 @@
         if (a.length) any = true;
         return a.length ? '<li class="hd">' + t + "</li>" + a.map(function (b) { return '<li><button type="button" data-b="' + esc(b) + '">' + esc(b) + (sources().indexOf(b) >= 0 ? "<span>Added</span>" : "") + "</button></li>"; }).join("") : "";
       };
-      var h = part("Updates itself", [IB]) + part("From a file you download there", Object.keys(FILES)) + part("By hand", HAND);
+      var h = part("To try it, without an account", [SIM]) + part("Updates itself", [IB]) + part("From a file you download there", Object.keys(FILES)) + part("By hand", HAND);
       $("#bk").innerHTML = h + '<li><button type="button" data-b="' + OTHER + '">' + (any ? "Another broker" : "Add it by hand") + "</button></li>";
     };
     $("#fd").oninput = fill; fill();
   }
-  function open(b) { now = b; if (b === IB) connect(); else if (FILES[b]) file(); else hand(); }
+  function open(b) { now = b; if (b === IB) connect(); else if (b === SIM) pretend(); else if (FILES[b]) file(); else hand(); }
+
+  /* A made-up account, to try the monitor with: symbol, euros put in and days ago. What was paid is the real close
+     of that day, taken back from the last one with the site's own returns. */
+  var MADE = [["MSFT", 6000, 760], ["NVDA", 3000, 640], ["ITX.MC", 4500, 700], ["SAN.MC", 3000, 520], ["ASML.AS", 5000, 410], ["JPM", 3500, 590], ["LLY", 3000, 300],
+              ["TTE.PA", 2500, 460], ["KO", 2500, 820], ["MC.PA", 3000, 240], ["SHEL.L", 2500, 350], ["NOVO-B.CO", 2000, 180]];
+  function made() {
+    var pos = [];
+    MADE.forEach(function (m) {
+      var c = by[m[0]], a = c && c.p && data[c.m] ? series(c.m, c.s) : null, rate = c && P.rates[c.u], d = new Date(at(P.asof) - m[2] * 864e5), sum = 0, i;
+      if (!a || !rate || !P.rates.EUR) return;
+      if (d.getUTCDay() % 6 === 0) d = new Date(+d - (d.getUTCDay() ? 1 : 2) * 864e5);
+      d = d.toISOString().slice(0, 10); i = axisIndex(d);
+      if (i < 0 || firstOf(a) > i) return;
+      while (++i <= lastOf(a)) sum += step(a, i);
+      var paid = c.p / Math.exp(sum / 1e4);
+      pos.push({ i: c.i || "", s: c.s, n: c.d || c.n, y: c.s, a: "", u: c.u, q: Math.max(1, Math.round(m[1] / P.rates.EUR * rate / paid)), p: null, on: null, c: +paid.toFixed(4), d: d });
+    });
+    return pos.length ? { base: "EUR", asof: null, cash: [["EUR", 2240]], pos: pos } : null;
+  }
+  function pretend() {
+    show('<h2 id="dt">' + SIM + '</h2><p>A made-up account, to try the monitor without a broker. Its holdings are invented. Its prices are the real closes, so it moves with the market every day.</p><div class="ac"><button type="button" class="pbtn" id="go">Connect</button><button type="button" class="lnk" data-c>Another broker</button></div><p class="err" id="er" role="alert"></p>');
+    $("#go").onclick = function () {
+      var go = this, er = $("#er"), keys = { us: 1, fx: 1 };
+      if (busy) return;
+      busy = true; go.disabled = true;
+      MADE.forEach(function (m) { if (by[m[0]]) keys[by[m[0]].m] = 1; });
+      Promise.all(Object.keys(keys).filter(function (k) { return P.files[k]; }).map(load)).then(function () {
+        var b = made();
+        return b ? A.fn("monitor", { action: "save", broker: SIM, kind: "file", book: b }) : { error: "prices" };
+      }).catch(function () { return { error: "prices" }; }).then(function (j) {
+        busy = false;
+        if (!j.error) { take(j); dg.close(); return; }
+        go.disabled = false; er.textContent = j.error === "signin" ? "Your session has ended. Sign in again." : j.error === "prices" ? "The prices could not be read. Try again in a minute." : "It was not connected. Try again in a minute.";
+      });
+    };
+  }
 
   function file() {
     var f = FILES[now];
@@ -630,6 +667,7 @@
   function manage() {
     if (!sources().length) { choose(); return; }
     var list = (link ? [[IB, link.problem ? WHY[link.problem] || WHY.busy : link.read ? "Updates itself. Read " + dated(link.read) : "Updates itself", "New token"]] : []).concat(books.map(function (k) {
+      if (k.n === SIM) return [k.n, "Made up, at real prices. Moves with every close", "Start again"];
       return [k.n, k.kind === "file" ? "From your file" + (k.book.asof ? " of " + date(k.book.asof, true) : "") : "By hand. Changed on " + dated(k.on), k.kind === "file" ? "New file" : "Edit"];
     }));
     show('<h2 id="dt">Your brokers</h2><p>Read only. Nothing here can buy, sell or move money.</p><ul class="cx">' + list.map(function (x) {
