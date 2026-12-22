@@ -1,343 +1,296 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark" class="signed acct-ready has-space">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Proposal: Your portfolio</title>
-<!-- Design proposal, 22 Dec 2026. Mock only: not linked from any real page and connected to nothing.
-     The owner: "solo ver la cartera, prepara el boceto". A signed-in reader connects their broker, read only,
-     and sees what they own beside what Andra Markets already publishes about it: report dates, filings, notes.
-     It never says what to buy or sell. No new colour exception: ink, hairlines, red and green on signed moves.
-     The companies are real; every amount, move, date and document is made up. -->
+<!-- Design proposal, second pass, 22 Dec 2026. Mock only: not linked from any page, connected to nothing.
+     The owner on the first (a dashboard in tabs): "diseño asqueroso, mira la web". So it is made of the site's
+     own pieces: the account page's horizon to connect, and the reader's portfolio as a system of worlds.
+     The light in the middle is the portfolio. Each holding is a world, as large as its weight; the closer its
+     orbit, the sooner it reports; the world is its sector's. Press one and the eye flies to it.
+     The companies are real; every amount, move, date and document is made up.
+     Open it through a local server (the planets' pictures do not load from file://). -->
+<link rel="stylesheet" href="../../assets/home.css">
+<link rel="stylesheet" href="../../assets/account.css">
 <style>
-@font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{--font:"Inter","Helvetica Neue",Arial,sans-serif;--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#7f8588;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26);--up-text:#1fd27a;--down-text:#ff4b52}
-*{box-sizing:border-box}
-html{background:#000}
-body{margin:0;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),#000 url("../../assets/space.webp") center top/cover fixed}
-button,input{font:inherit;color:inherit}
-button{background:none;border:0;cursor:pointer;padding:0;text-align:inherit}
-h1,h2,h3,p,ul,ol,dl,dd,table{margin:0;padding:0}
-ul,ol{list-style:none}
-.num,td{font-variant-numeric:tabular-nums}
-.up{color:var(--up-text)}.dn{color:var(--down-text)}
-:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 [hidden]{display:none!important}
-
-/* The proposal's own bar, in Spanish for the owner: not part of the page */
-.prop{background:#0c0d0e;border-bottom:1px solid var(--rule-strong);font-size:.875rem;color:var(--ink-2)}
-.prop>div{max-width:1240px;margin:0 auto;padding:12px 40px;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}
-.prop b{color:var(--ink);font-weight:600}
-.prop button{padding:6px 0;border-bottom:1px solid transparent}
-.prop button:hover{color:var(--ink)}
-.prop button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
-.prop p{flex-basis:100%;max-width:90ch}
-
-.wrap{max-width:1240px;margin:0 auto;padding:0 40px 96px}
-.top{display:flex;justify-content:space-between;align-items:center;height:64px}
-.brand{display:flex;align-items:center;gap:14px;font-size:.8125rem;letter-spacing:.3em;text-transform:uppercase}
-.brand img{height:34px;width:auto;display:block}
-.top>span{font-size:.875rem;color:var(--ink-2)}
-h1{font-weight:700;letter-spacing:-.038em;line-height:1;color:var(--ink-head);font-size:clamp(2.5rem,6vw,4.5rem);text-wrap:balance}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:1px solid var(--ink);outline-offset:6px}
 h1:focus{outline:0}
-h2{font-size:1.375rem;font-weight:600;letter-spacing:-.02em;color:var(--ink-head)}
-.lede{color:var(--ink-2);font-size:1.125rem;max-width:52ch;margin-top:22px}
-.small{font-size:.875rem;color:var(--ink-3)}
-.go{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase}
-.go::after{content:"";width:7px;height:7px;margin-left:-19px;border:solid currentColor;border-width:1px 1px 0 0;transform:rotate(45deg)}
-.go::before{content:"";order:1;width:34px;height:1px;background:currentColor;transition:width .3s}
-.go::after{order:2}
-.go:hover::before{width:48px}
-.go[disabled]{opacity:.4;cursor:default}
-.lnk{color:var(--ink-2);text-decoration:underline 1px var(--rule-strong);text-underline-offset:.28em;font-size:.875rem;min-height:32px}
-.lnk:hover{color:var(--ink);text-decoration-color:var(--ink)}
+.up{color:#1fd27a}.dn{color:#ff4b52}
+.num{font-variant-numeric:tabular-nums}
+#scene{transition:opacity .9s ease}
+body.in #scene{opacity:0}
+/* the sky held back behind what is read, as on the inner pages */
+.space{transition:opacity .9s}body.in .space{opacity:.6}
+#orb,#gl{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.quiet{color:var(--ink-2);font-weight:300;transition:color .3s}.quiet:hover{color:var(--ink)}
 
-/* 1. Connect */
-.conn{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(48px,8vw,120px);padding-top:clamp(48px,9vh,104px);align-items:start}
-.can{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:52px}
-.can h2,.keep h2{font-size:1rem;letter-spacing:-.01em;padding-bottom:10px;border-bottom:1px solid var(--rule-strong)}
-.can li,.keep li{padding:10px 0;border-bottom:1px solid var(--rule);font-size:.9375rem;color:var(--ink-2)}
-.find{width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--rule-strong);background:none;font-size:1.0625rem;border-radius:0;outline:0}
-.find::placeholder{color:var(--ink-3)}
-.find:focus{border-color:var(--ink)}
-.brokers button{display:flex;justify-content:space-between;align-items:baseline;gap:16px;width:100%;padding:17px 0;border-bottom:1px solid var(--rule)}
-.brokers b{font-weight:600;font-size:1.1875rem;letter-spacing:-.012em}
-.brokers i{width:26px;height:1px;background:var(--ink-3);align-self:center;transition:width .3s,background .3s}
-.brokers button:hover i{width:44px;background:var(--ink)}
-.none{padding:17px 0;color:var(--ink-2)}
+/* connect: the account page, with a broker for an address */
+.bk{list-style:none;margin:30px auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px clamp(24px,3vw,44px);max-width:46rem;min-height:32px}
+.bk button{font-size:1.0625rem;font-weight:300;color:var(--ink-2);transition:color .3s}
+.bk button:hover{color:var(--ink)}
+.cn .acct-copy{max-width:31em}
 
-/* 2. Permission */
-.perm{max-width:40rem;padding-top:clamp(48px,9vh,104px)}
-.steps{margin-top:36px;border-top:1px solid var(--rule-strong)}
-.steps li{padding:15px 0;border-bottom:1px solid var(--rule);color:var(--ink-2)}
-.ok{display:flex;gap:14px;align-items:flex-start;margin:28px 0 22px;cursor:pointer}
-.ok input{appearance:none;flex:none;width:20px;height:20px;border:1px solid var(--ink-2);margin:3px 0 0;display:grid;place-items:center;cursor:pointer}
-.ok input:checked::after{content:"";width:10px;height:10px;background:var(--ink)}
-.acts{display:flex;flex-wrap:wrap;gap:12px 36px;align-items:center}
+/* the system */
+.sys{position:relative;height:100svh;min-height:600px;overflow:hidden}
+.sys__h{position:absolute;inset:clamp(92px,13vh,128px) 0 auto;text-align:center;transition:opacity .5s;pointer-events:none}
+.sys__h h1{font-size:clamp(2.5rem,5vw,4.5rem)}
+.sys__h p{margin:14px 0 0;font-size:clamp(1rem,1.3vw,1.1875rem);font-weight:300;color:var(--ink-2)}
+.sys__h p b{font-weight:300;color:var(--ink)}
+.sys__h button{pointer-events:auto}
+.sys__f{position:absolute;inset:auto 0 0;padding:0 var(--gut) 66px;display:flex;justify-content:space-between;gap:10px 40px;flex-wrap:wrap;font-size:.8125rem;font-weight:300;color:var(--ink-3);transition:opacity .5s}
+.sys__f span:last-child{display:flex;gap:28px}
+.pl{position:absolute;left:0;top:0;text-align:center;white-space:nowrap;font-size:.875rem;font-weight:300;line-height:1.35;color:var(--ink-2);transition:opacity .45s,color .3s;will-change:transform}
+.pl::before{content:"";position:absolute;left:50%;bottom:100%;width:var(--d);height:var(--d);transform:translate(-50%,var(--up));border-radius:50%}
+.pl b{display:block;font-weight:500;color:var(--ink)}
+.pl:hover,.pl:hover b{color:#fff}
+.far .pl{opacity:0;pointer-events:none}
+.far .sys__h,.far .sys__f{opacity:0;pointer-events:none}.far .sys__h button{pointer-events:none}
 
-/* 3. The portfolio */
-.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 32px;padding-top:44px}
-.hd h1{font-size:clamp(2.25rem,4.6vw,3.5rem)}
-.hd .small{margin-top:12px}
-.alert{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 28px;margin-top:26px;padding:10px 0;border-block:1px solid var(--rule-strong)}
-.figs{display:flex;flex-wrap:wrap;gap:22px clamp(36px,6vw,88px);margin-top:34px;align-items:flex-end}
-.figs dt{font-size:.875rem;color:var(--ink-3)}
-.figs dd{font-size:1.5rem;font-weight:300;letter-spacing:-.02em;line-height:1.25;font-variant-numeric:tabular-nums}
-.figs div:first-child dd{font-size:clamp(2.5rem,5vw,3.75rem);line-height:1.08;letter-spacing:-.04em}
-.tabs{display:flex;gap:30px;overflow-x:auto;border-bottom:1px solid var(--rule-strong);margin-top:36px;scrollbar-width:none}
-.tabs button{padding:12px 0 12px;font-weight:600;color:var(--ink-3);white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
-.tabs button:hover{color:var(--ink)}
-.tabs button:focus-visible{outline-offset:-3px}
-.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
-.pane{padding-top:36px}
-.sh{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;align-items:baseline}
-.chips{display:flex;gap:20px}
-.chips button{font-size:.875rem;color:var(--ink-3);padding:5px 0;border-bottom:1px solid transparent}
-.chips button:hover,.chips button[aria-pressed=true]{color:var(--ink)}
-.chips button[aria-pressed=true]{border-color:var(--ink)}
+/* one world, close */
+.one{position:absolute;left:var(--gut);top:50%;width:min(44vw,560px);transform:translateY(-50%);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.far .one{opacity:1;visibility:visible;transition:opacity .9s .75s,visibility 0s .75s}
+.one h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
+.one .copy{margin-top:18px}
+.one dl{display:grid;grid-template-columns:repeat(2,max-content);gap:24px clamp(40px,5vw,80px);margin:38px 0 0}
+.one dt{font-size:.875rem;font-weight:300;color:var(--ink-3)}
+.one dd{margin:2px 0 0;font-size:clamp(1.5rem,2.3vw,2.125rem);font-weight:300;letter-spacing:-.025em;line-height:1.2;font-variant-numeric:tabular-nums}
+.one .rd{margin:34px 0 0;font-size:1.0625rem;font-weight:300;color:var(--ink-2)}
+.one .rd a{color:var(--ink);text-decoration:underline 1px rgba(242,243,243,.3);text-underline-offset:.3em}
+.one .rd a:hover{text-decoration-color:var(--ink)}
+.one__n{display:flex;gap:34px;align-items:center;margin-top:36px}
+.one__n .go{margin:0}.one__n .quiet{font-size:1.0625rem}
 
-/* the weeks ahead: each week a beam as tall as the share of the portfolio that reports in it */
-.weeks{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));height:270px;margin-top:20px;border-bottom:1px solid rgba(242,243,243,.55)}
-.wk{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
-.wk:focus-visible{outline-offset:-2px}
-.wk .tk{font-size:.8125rem;line-height:1.35;color:var(--ink-2);text-align:center;margin-bottom:8px}
-.wk .tk b{display:block;font-weight:500;font-size:1.0625rem;color:var(--ink);font-variant-numeric:tabular-nums}
-.beam{width:min(64%,56px);background:linear-gradient(to top,rgba(242,243,243,.85),rgba(242,243,243,.1));opacity:.5;transition:opacity .25s}
-.wk:hover .beam{opacity:.8}.wk[aria-pressed=true] .beam{opacity:1}
-.wk[aria-pressed=true]::after{content:"";position:absolute;inset:auto 0 -2px;height:3px;background:var(--ink)}
-.wl{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));font-size:.8125rem;color:var(--ink-3);text-align:center;padding-top:10px}
-.wl .on{color:var(--ink)}
-.wkread{margin-top:22px;min-height:172px}
-.wkread h3{font-size:1rem;font-weight:600;margin-bottom:8px}
-.wkread li{display:grid;grid-template-columns:7.5rem minmax(0,1fr) auto;gap:16px;padding:10px 0;border-top:1px solid var(--rule);font-size:.9375rem}
-.wkread li span:first-child,.wkread li span:last-child{color:var(--ink-2)}
-.val{margin-top:56px;padding-top:30px;border-top:1px solid var(--rule)}
-.plot{height:260px;margin-top:14px;touch-action:pan-y}
-.plot svg{display:block;width:100%;height:100%;overflow:visible}
-.read{display:flex;flex-wrap:wrap;gap:4px 26px;font-size:.875rem;color:var(--ink-2);margin-top:12px}
-.read i{display:inline-block;width:20px;border-top:2px solid var(--ink);vertical-align:middle;margin-right:8px}
-.read i.d{border-top:1.5px dashed var(--ink-2)}
+/* the line */
+.ln{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:110px 0 80px;overflow:hidden}
+.ln h2{font-variant-numeric:tabular-nums}
+.ln p{margin:16px auto 0;font-size:clamp(1rem,1.3vw,1.1875rem);font-weight:300;color:var(--ink-2)}
+.ln canvas{display:block;width:100%;height:min(54vh,520px);margin-top:24px;touch-action:pan-y}
 
-table{width:100%;border-collapse:collapse;font-size:.9375rem;margin-top:16px}
-th{font-weight:400;font-size:.8125rem;color:var(--ink-3);text-align:right;padding:0 0 10px 20px;border-bottom:1px solid var(--rule-strong)}
-td{text-align:right;padding:13px 0 13px 20px;border-bottom:1px solid var(--rule);white-space:nowrap}
-th:first-child,td:first-child{text-align:left;padding-left:0;white-space:normal}
-td b{font-weight:600}td small{display:block;font-size:.8125rem;color:var(--ink-3)}
-tbody tr:hover td{border-bottom-color:var(--rule-strong)}
-.exp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px}
-.exp li{padding:11px 0;display:grid;grid-template-columns:1fr auto;gap:7px 12px;font-size:.9375rem}
-.exp li span:last-of-type{font-variant-numeric:tabular-nums}
-.exp i{grid-column:1/-1;height:2px;background:var(--rule)}
-.exp i b{display:block;height:100%;background:var(--ink-2)}
-.exp ul{margin-top:12px}
-.sum{font-size:clamp(1.375rem,2.4vw,1.875rem);line-height:1.3;letter-spacing:-.022em;font-weight:400;max-width:34ch;margin-bottom:44px;text-wrap:pretty}
-.docs li{display:grid;grid-template-columns:8rem minmax(0,1fr) auto;gap:20px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--rule)}
-.docs b{font-weight:600;font-size:1.0625rem;letter-spacing:-.01em}
-.docs span{font-size:.875rem;color:var(--ink-3)}
-.docs p{color:var(--ink-2);font-size:.9375rem}
-.foot{margin-top:56px;padding-top:16px;border-top:1px solid var(--rule);max-width:none}
+/* the spread */
+.sp{position:relative;min-height:100svh;padding:120px var(--gut) 130px;display:flex;flex-direction:column;justify-content:center;max-width:1240px;margin:0 auto}
+.sp h2{text-align:center}
+.ch{display:flex;flex-wrap:wrap;justify-content:center;gap:6px clamp(20px,3vw,40px);margin:26px 0 54px}
+.ch button{padding:6px 0;border-bottom:1px solid transparent;font-weight:300;color:var(--ink-2);transition:color .3s}
+.ch button:hover{color:var(--ink)}.ch button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.beam{display:flex;gap:5px;height:90px;align-items:center}
+.beam i{display:block;height:2px;background:#fff;box-shadow:0 0 8px rgba(190,205,255,.9),0 0 26px 3px rgba(170,190,255,.5);opacity:.38;transition:flex-grow .8s cubic-bezier(.2,.8,.2,1),opacity .35s;flex-basis:0;min-width:3px}
+.beam i.on{opacity:1}
+.rows{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(40px,7vw,110px)}
+.rows li{display:flex;align-items:baseline;gap:18px;padding:11px 0;font-weight:300;color:var(--ink-2);transition:color .25s}
+.rows b{flex:1;font-size:1.1875rem;font-weight:500;color:var(--ink-head);letter-spacing:-.012em;transition:color .25s}
+.rows li.on b,.rows li.on{color:#fff}
+.legal{margin:64px 0 0;text-align:center;font-size:.8125rem;font-weight:300;color:var(--ink-3)}
 
-/* 5. The connection */
-.keep{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:44px}
-.end{margin-top:44px}
+/* the proposal's own switch, in Spanish for the owner: not part of the page */
+.prop{align-items:center;position:fixed;z-index:40;left:0;right:0;bottom:0;display:flex;gap:22px;justify-content:center;padding:9px 16px;background:#000;border-top:1px solid rgba(242,243,243,.12);font-size:.75rem;color:var(--ink-3);white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+.prop button{color:var(--ink-2);padding:3px 0}.prop button[aria-pressed=true]{color:#fff;text-decoration:underline;text-underline-offset:.4em}
+.foot{bottom:36px}
 
-@media (max-width:900px){.conn,.exp,.keep{grid-template-columns:minmax(0,1fr);gap:44px}}
-@media (max-width:640px){
-.wrap{padding:0 18px 72px}.prop>div{padding:10px 18px}
-.brand{letter-spacing:.2em;font-size:.75rem}.hd{padding-top:28px}
-.can{gap:22px;margin-top:40px}
-.tabs{gap:24px}
-.weeks{height:230px}.wk .tk{font-size:.6875rem}.wk .tk b{font-size:.8125rem}.beam{width:72%}
-.wl{font-size:.6875rem}.wl span{line-height:1.25}
-.wkread li{grid-template-columns:5.2rem minmax(0,1fr) auto;gap:10px}
-.c-v,.c-n{display:none}th,td{padding-left:12px}
-.docs li{grid-template-columns:1fr;gap:3px}
+@media (max-width:860px){
+.sys{min-height:560px}.sys__h{top:84px}
+.pl{font-size:.75rem}
+.sys__f{padding-bottom:56px;font-size:.75rem}
+.one{left:var(--gut);right:var(--gut);width:auto;top:84px;transform:none}
+.one dl{margin-top:24px;gap:16px 40px}.one .copy{margin-top:10px}.one .rd{margin-top:20px;font-size:1rem}.one__n{margin-top:22px}
+.rows{grid-template-columns:1fr}.ln canvas{height:46vh}
+.prop{justify-content:flex-start}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="prop" lang="es"><div><b>Boceto, datos inventados</b>
-<button data-go="connect">1. Conectar</button><button data-go="perm">2. Permiso</button><button data-go="port">3. La cartera</button><button data-go="lost">4. Conexión caída</button><button data-go="manage">5. La conexión</button></div></div>
+<div class="space" aria-hidden="true"><i class="space__cloud"></i><i class="space__far"></i><i class="space__near"></i></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+<header class="bar"><a class="brand" href="#" aria-label="Andra Markets, home"><img src="../../assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
+<nav class="nav" aria-label="Sections"><a>Markets</a><a>Research</a><a>Hedge Fund Data</a><a>Tools</a><a>Crypto</a><a>Careers</a><a>Forum</a><a>Contact</a><a style="color:var(--ink)">Account</a></nav><span class="menu-btn">Menu</span></header>
 
-<div class="wrap">
-<header class="top"><span class="brand" style="color:var(--ink)"><img src="../../assets/andra-mark-dark.png" alt="">Andra Markets</span><span>Your account</span></header>
-<main>
+<main id="main">
+<section class="sec sec--hero cn" id="connect" hidden><div class="sec__in acct">
+  <div data-v="connect"><h1 tabindex="-1">Connect your broker.</h1>
+    <div class="acct-form"><input class="acct-field" id="find" type="search" placeholder="Which one?" aria-label="Find your broker" autocomplete="off"></div>
+    <ul class="bk" id="bk"></ul>
+    <p class="acct-note">Read only. Andra can never trade or move your money.</p></div>
+  <div data-v="perm" hidden><h1 tabindex="-1"><span data-b></span>.</h1>
+    <p class="acct-copy">Andra will read what you hold, what it is worth and what you paid. Only you will see it, and you can delete it at any time.</p>
+    <button class="go" id="allow"><span>Allow and sign in</span><svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor"/></svg></button>
+    <p class="acct-note">You sign in with your broker through SnapTrade. We never see your password.</p>
+    <p class="acct-row"><button class="acct-quiet" data-go="connect">Choose another</button></p></div>
+  <div data-v="manage" hidden><h1 tabindex="-1">Your connection.</h1>
+    <p class="acct-copy"><span data-b></span>, read once a day since 22 September. No password and no account number is kept.</p>
+    <button class="go" data-go="port"><span>Back to your portfolio</span><svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor"/></svg></button>
+    <p class="acct-row"><button class="acct-quiet" data-go="bye">Disconnect and delete</button></p></div>
+  <div data-v="bye" hidden><h1 tabindex="-1">Disconnect?</h1>
+    <p class="acct-copy">Everything read from <span data-b></span> is deleted for good. Your account stays.</p>
+    <button class="go" data-go="connect"><span>Disconnect and delete</span><svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor"/></svg></button>
+    <p class="acct-row"><button class="acct-quiet" data-go="manage">Keep it</button></p></div>
+</div></section>
 
-<section data-s="connect" hidden>
-  <div class="conn">
-    <div>
-      <h1 tabindex="-1">Your portfolio, beside the research.</h1>
-      <p class="lede">Connect your broker and see when your companies report, what they filed and how your money is spread.</p>
-      <div class="can">
-        <div><h2>Andra can see</h2><ul><li>What you hold</li><li>What it is worth</li><li>What you paid</li></ul></div>
-        <div><h2>Andra can never</h2><ul><li>Place an order</li><li>Move your money</li><li>See your broker password</li></ul></div>
-      </div>
-    </div>
-    <div>
-      <h2 id="bh">Choose your broker</h2>
-      <input class="find" id="find" type="search" placeholder="Find a broker" aria-labelledby="bh" autocomplete="off">
-      <ul class="brokers" id="brokers"></ul>
-      <p class="none" id="none" hidden>That broker cannot be connected yet.</p>
-    </div>
-  </div>
+<div id="port" hidden>
+<section class="sys" id="sys" aria-label="Your portfolio">
+  <canvas id="orb" aria-hidden="true"></canvas><canvas id="gl" aria-hidden="true"></canvas>
+  <div class="sys__h"><h1 tabindex="-1">Your portfolio</h1><p id="sub" class="num"></p></div>
+  <div id="pls"></div>
+  <div class="sys__f"><span>The closer to the light, the sooner it reports. The larger, the more you hold.</span><span><button class="quiet" id="hide">Hide amounts</button><button class="quiet" data-go="manage">Connection</button></span></div>
+  <div class="one" id="one" aria-live="polite"></div>
 </section>
-
-<section data-s="perm" hidden>
-  <div class="perm">
-    <h1 tabindex="-1">Connect <span data-b></span>.</h1>
-    <ol class="steps">
-      <li>You sign in with <span data-b></span> through SnapTrade, the service that makes the connection.</li>
-      <li>You allow it to read your account. It cannot trade.</li>
-      <li>You come back here and your portfolio is ready.</li>
-    </ol>
-    <label class="ok"><input type="checkbox" id="agree"><span>I agree that Andra Markets reads and keeps my holdings, their value and what I paid, only to show them to me. I can disconnect and delete them at any time.</span></label>
-    <div class="acts"><button class="go" id="cont" disabled>Continue to sign in</button><button class="lnk" data-go="connect">Choose another broker</button></div>
-  </div>
-</section>
-
-<section data-s="port" hidden>
-  <div class="hd">
-    <div><h1 tabindex="-1">Your portfolio</h1><p class="small"><span data-b></span>, read only. <span id="asof">Prices at the last close, 21 December.</span></p></div>
-    <div class="acts"><button class="lnk" id="hide" aria-pressed="false">Hide amounts</button><button class="lnk" data-go="manage">Connection</button></div>
-  </div>
-  <div class="alert" id="alert" hidden><p><span data-b></span> asks you to sign in again. These are your holdings as of 14 December.</p><button class="go" data-go="perm">Reconnect</button></div>
-  <dl class="figs" id="figs"></dl>
-  <div class="tabs" role="tablist" aria-label="Your portfolio" id="tabs">
-    <button role="tab" id="t0" aria-controls="p0">Overview</button><button role="tab" id="t1" aria-controls="p1">Holdings</button><button role="tab" id="t2" aria-controls="p2">Exposure</button><button role="tab" id="t3" aria-controls="p3">Reading</button>
-  </div>
-
-  <div class="pane" role="tabpanel" id="p0" aria-labelledby="t0">
-    <div class="sh"><h2>When your companies report</h2><p class="small">Share of your portfolio reporting each week</p></div>
-    <div class="weeks" id="weeks"></div><div class="wl" id="wl" aria-hidden="true"></div>
-    <div class="wkread" id="wkread" aria-live="polite"></div>
-    <div class="val">
-      <div class="sh"><h2>Return since you connected</h2><div class="chips" id="rng"><button aria-pressed="false" data-n="22">1 month</button><button aria-pressed="true" data-n="64">Since 22 September</button></div></div>
-      <div class="plot" id="plot"></div><p class="read" id="read"></p>
-    </div>
-  </div>
-
-  <div class="pane" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
-    <h2>What you hold</h2>
-    <table><thead><tr><th scope="col">Holding</th><th scope="col">Weight</th><th scope="col" class="c-v">Value</th><th scope="col">Last close</th><th scope="col">Since bought</th><th scope="col" class="c-n">Next report</th></tr></thead><tbody id="rows"></tbody></table>
-  </div>
-
-  <div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
-    <p class="sum" id="sum"></p><div class="exp" id="exp"></div>
-    <p class="small" style="margin-top:22px">A fund counts as one holding; the companies inside it are not split out.</p>
-  </div>
-
-  <div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
-    <h2>Published about what you hold</h2><ul class="docs" id="docs"></ul>
-  </div>
-  <p class="small foot">For information only. Not investment advice. Holdings from your broker through SnapTrade; report dates from the Andra Markets calendar.</p>
-</section>
-
-<section data-s="manage" hidden>
-  <div class="perm" style="max-width:56rem">
-    <h1 tabindex="-1">Your connection</h1>
-    <p class="lede"><span data-b></span>, connected on 22 September 2026. Last read today at 08:10.</p>
-    <div class="keep">
-      <div><h2>What is kept</h2><ul><li>Your holdings and their value, once a day</li><li>What you paid for each one</li><li>The key that lets us read, encrypted</li></ul></div>
-      <div><h2>What is not</h2><ul><li>Your broker password</li><li>Your account number</li><li>Your bank details</li></ul></div>
-    </div>
-    <div class="end" id="end"></div>
-  </div>
-</section>
-</main>
+<section class="ln" aria-label="Return"><div><h2 id="lh"></h2><p id="lp" class="num"></p></div><canvas id="line" role="img" aria-label="Your portfolio against the MSCI World since 22 September"></canvas></section>
+<section class="sp"><h2>What it is made of</h2>
+  <div class="ch" id="ch"><button aria-pressed="true" data-k="0">Company</button><button aria-pressed="false" data-k="5">Sector</button><button aria-pressed="false" data-k="6">Currency</button><button aria-pressed="false" data-k="7">Country</button></div>
+  <div class="beam" id="beam" aria-hidden="true"></div><ul class="rows num" id="rows"></ul>
+  <p class="legal">For information only. Not investment advice.</p></section>
 </div>
+</main>
+<div class="prop" lang="es"><span>Boceto, datos inventados</span><button data-go="connect">Conectar</button><button data-go="perm">Permiso</button><button data-go="port">Cartera</button><button data-go="lost">Conexión caída</button><button data-go="manage">Conexión</button></div>
 
+<script src="../../assets/space.js"></script><script src="../../assets/horizon.js"></script>
 <script>
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-let broker="Interactive Brokers",hidden=false,lost=false,week=5,range=64;
-// name, ticker, value in euros, last close %, since bought %, sector, currency, country, [week, date, day state]
-const H=[
-["iShares Core MSCI World","IWDA",14820,-.31,18.4,"Funds","US dollar","World",null],
-["Microsoft","MSFT",6240,-.82,24.1,"Technology","US dollar","United States",[5,"27 January","Expected"]],
-["ASML","ASML",5310,1.24,-6.3,"Technology","Euro","Netherlands",[5,"27 January","Confirmed"]],
-["Nvidia","NVDA",4980,-1.95,41.7,"Technology","US dollar","United States",[9,"24 February","Expected"]],
-["Inditex","ITX",4120,.46,12.8,"Consumer","Euro","Spain",[11,"10 March","Confirmed"]],
-["Banco Santander","SAN",3350,.91,33.5,"Financials","Euro","Spain",[6,"3 February","Confirmed"]],
-["JPMorgan Chase","JPM",2870,.18,15.2,"Financials","US dollar","United States",[3,"13 January","Confirmed"]],
-["Novo Nordisk","NOVO B",2040,-1.12,-21.6,"Health care","Danish krone","Denmark",[6,"3 February","Confirmed"]],
-["LVMH","MC",1760,.64,-3.9,"Consumer","Euro","France",[5,"28 January","Expected"]],
-["Cash","",2722,0,null,"Cash","Euro","Cash",null]];
-const W=["21 Dec","28 Dec","4 Jan","11 Jan","18 Jan","25 Jan","1 Feb","8 Feb","15 Feb","22 Feb","1 Mar","8 Mar"];
-const total=H.reduce((a,h)=>a+h[2],0),w=h=>h[2]/total*100;
-const eur=v=>hidden?"€ ••••":"€"+v.toLocaleString("en-GB",{maximumFractionDigits:0});
-const pc=(v,d=1)=>{const r=+v.toFixed(d);return r===0?`<span>${(0).toFixed(d)}%</span>`:`<span class="${r>0?"up":"dn"}">${r>0?"+":"−"}${Math.abs(r).toFixed(d)}%</span>`};
+(function(){
+"use strict";
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var still=matchMedia("(prefers-reduced-motion: reduce)").matches,TAU=Math.PI*2;
+var broker="Interactive Brokers",hidden=false,lost=false,cur=-1;
+/* name, short name, value in euros, last close %, since bought %, sector, currency, country, reports, orbit (0 to 1), angle, world, what was published */
+var H=[
+["iShares Core MSCI World","MSCI World",14820,-.31,18.4,"Funds","US dollar","World","",1,142,"earth",["World markets, fifty side by side"]],
+["Microsoft","Microsoft",6240,-.82,24.1,"Technology","US dollar","United States","27 January, date expected",.45,57,"neptune",["The quarterly report, read","Close note, 21 December"]],
+["ASML","ASML",5310,1.24,-6.3,"Technology","Euro","Netherlands","27 January",.45,170,"neptune",["Third-quarter results, read"]],
+["Nvidia","Nvidia",4980,-1.95,41.7,"Technology","US dollar","United States","24 February, date expected",.76,207,"neptune",["The quarterly report, read","Close note, 21 December"]],
+["Inditex","Inditex",4120,.46,12.8,"Consumer","Euro","Spain","10 March",.9,18,"mars",["Nine-month results, read"]],
+["Banco Santander","Santander",3350,.91,33.5,"Financials","Euro","Spain","3 February",.6,311,"saturn",["European banks before the ECB"]],
+["JPMorgan Chase","JPMorgan",2870,.18,15.2,"Financials","US dollar","United States","13 January",.27,336,"saturn",["The quarterly report, read"]],
+["Novo Nordisk","Novo Nordisk",2040,-1.12,-21.6,"Health care","Danish krone","Denmark","3 February",.62,97,"moon",["Third-quarter results, read"]],
+["LVMH","LVMH",1760,.64,-3.9,"Consumer","Euro","France","28 January, date expected",.47,243,"mars",["Third-quarter sales, read"]]];
+var CASH=["Cash","Cash",2722,0,null,"Cash","Euro","Cash"],ALL=H.concat([CASH]);
+var total=ALL.reduce(function(a,h){return a+h[2]},0),W=function(h){return h[2]/total*100};
+var eur=function(v){return hidden?"€ ••••":"€"+v.toLocaleString("en-GB",{maximumFractionDigits:0})};
+function pc(v,d){var r=+v.toFixed(d==null?1:d),t=Math.abs(r).toFixed(d==null?1:d)+"%";return r?'<span class="'+(r>0?"up":"dn")+'">'+(r>0?"+":"−")+t+"</span>":t}
+var ARR='<svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor"/></svg>';
 
-// the two lines: a seeded walk, eased so each ends on its own figure
-function walk(seed,end,vol){let s=seed,v=0;const r=()=>(s=(s*16807)%2147483647)/2147483647-.5,a=[0];for(let i=1;i<65;i++)a.push(v+=r()*vol);return a.map((x,i)=>x+(end-v)*i/64)}
-const P=walk(4177,5.8,1.5),M=walk(9241,4.1,1.1);
-const D0=new Date(Date.UTC(2026,8,22)),days=[];for(let d=new Date(D0);days.length<65;d.setUTCDate(d.getUTCDate()+1))if(d.getUTCDay()%6)days.push(d.toLocaleDateString("en-GB",{day:"numeric",month:"long",timeZone:"UTC"}));
-
-function show(s){
-  lost=s==="lost";const v=lost?"port":s;
-  $$("[data-s]").forEach(e=>e.hidden=e.dataset.s!==v);
-  $$(".prop [data-go]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.go===s));
-  $$("[data-b]").forEach(e=>e.textContent=broker);
-  if(v==="port"){$("#alert").hidden=!lost;$("#asof").textContent=lost?"Not updated since 14 December.":"Prices at the last close, 21 December.";draw()}
-  if(s==="perm"){$("#agree").checked=false;$("#cont").disabled=true;$("#cont").textContent="Continue to sign in"}
-  if(s==="manage")ask(false);
-  history.replaceState(null,"","#"+s);scrollTo(0,0);
+/* ---- the worlds (WebGL): spheres lit by the light in the middle ---- */
+var cv=$("#gl"),gl=cv.getContext("webgl2",{alpha:true,premultipliedAlpha:true,antialias:false}),U={},TEX={};
+var SRC={earth:"../../assets/earth-day.jpg",neptune:"../../assets/neptune.jpg",mars:"../../assets/mars.jpg",saturn:"../../assets/saturn.jpg",moon:"../../assets/moon.jpg",ring:"../../assets/saturn-ring.png"};
+var AIR={earth:[.36,.6,1],neptune:[.38,.55,1],mars:[1,.6,.4],saturn:[1,.86,.62],moon:[.8,.84,.9]},TINT={earth:[1.25,1.5,1.95],neptune:[1,1,1],mars:[1,1,1],saturn:[.74,.72,.68],moon:[1,1,1]};
+if(gl){
+ var VS="#version 300 es\nin vec2 q;uniform vec2 uRes,uP;uniform float uR,uE;out vec2 p;void main(){p=q*uE;vec2 s=(uP+vec2(p.x,-p.y)*uR)/uRes*2.-1.;gl_Position=vec4(s.x,-s.y,0.,1.);}";
+ var FS="#version 300 es\nprecision highp float;in vec2 p;out vec4 o;uniform sampler2D uT,uK;uniform vec3 uL,uA,uC;uniform float uS,uTilt,uR,uRing,uLod,uF;const float PI=3.14159265;"+
+ "vec3 rot(vec3 v){float c=cos(uTilt),s=sin(uTilt);return vec3(c*v.x+s*v.y,-s*v.x+c*v.y,v.z);}"+
+ "void main(){float r=length(p),px=1.5/uR;vec4 c=vec4(0.);float z=-9.;"+
+ "if(r<1.){z=sqrt(1.-r*r);vec3 n=vec3(p,z);vec3 m=rot(n);vec2 uv=vec2(atan(m.x,m.z)/(2.*PI)+uS,acos(clamp(m.y,-1.,1.))/PI);"+
+ "vec3 t=textureLod(uT,uv,uLod).rgb;t=pow(t,vec3(1.25))*uC;float d=dot(n,uL);float l=smoothstep(-.12,1.,d)*1.35+.035;float e=pow(1.-z,2.6);"+
+ "vec3 k=t*l+uA*e*smoothstep(-.35,.7,d)*.75;"+
+ "if(uRing>.5){vec3 N=normalize(vec3(sin(uTilt)*-1.,cos(uTilt),.34));float k2=-dot(n,N)/dot(uL,N);vec3 h=n+uL*k2;float w=length(h);if(k2>0.&&w>1.24&&w<2.27)k*=1.-.6*texture(uK,vec2((w-1.24)/1.03,.5)).a;}"+
+ "c=vec4(k,1.);}"+
+ "float gd=dot(vec3(p/max(r,.001),0.),uL),gg=exp(-max(r-1.,0.)*9.)*smoothstep(1.5,1.3,r)*.42*smoothstep(-.5,.9,gd);c=mix(vec4(uA*gg,gg*.2),c,1.-smoothstep(1.-px*1.6,1.,r));"+
+ "if(uRing>.5){vec3 N=normalize(vec3(-sin(uTilt),cos(uTilt),.34));float zz=-(N.x*p.x+N.y*p.y)/N.z;float w=length(vec3(p,zz));if(w>1.24&&w<2.27&&(r>=1.||zz>z)){vec4 k=textureLod(uK,vec2((w-1.24)/1.03,.5),uLod+1.2);float sh=1.;vec3 P=vec3(p,zz);float b=dot(P,uL);if(b<0.&&length(P-uL*b)<1.)sh=.08;float a=k.a*.9;vec3 q=k.rgb*vec3(1.,.92,.8)*sh*.95*a;c=vec4(q,a)+c*(1.-a);}}"+
+ "o=c*uF;}";
+ var sh=function(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(x));return x},pr=gl.createProgram();
+ gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+ var qa=gl.getAttribLocation(pr,"q");gl.enableVertexAttribArray(qa);gl.vertexAttribPointer(qa,2,gl.FLOAT,false,0,0);
+ "uRes uP uR uE uT uK uL uA uC uS uTilt uRing uLod uF".split(" ").forEach(function(n){U[n]=gl.getUniformLocation(pr,n)});
+ gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.uniform1i(U.uT,0);gl.uniform1i(U.uK,1);
+ Object.keys(SRC).forEach(function(k){var im=new Image();im.onload=function(){try{var t=gl.createTexture();gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);
+  gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);if(k==="ring"){gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE)}
+  TEX[k]=t;if(still)frame(0)}catch(e){}};im.src=SRC[k]});
 }
-function go(s){show(s);$(`[data-s="${s==="lost"?"port":s}"] h1`).focus({preventScroll:true})}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(b.dataset.go)});
 
-const B=["Alpaca","DEGIRO","Interactive Brokers","Robinhood","Trading 212"];
-function list(){const q=$("#find").value.trim().toLowerCase(),f=B.filter(b=>b.toLowerCase().includes(q));
-  $("#brokers").innerHTML=f.map(b=>`<li><button data-pick="${b}"><b>${b}</b><i></i></button></li>`).join("");$("#none").hidden=!!f.length}
-$("#find").oninput=list;list();
-$("#brokers").onclick=e=>{const b=e.target.closest("[data-pick]");if(b){broker=b.dataset.pick;go("perm")}};
-$("#agree").onchange=e=>$("#cont").disabled=!e.target.checked;
-$("#cont").onclick=()=>{const c=$("#cont");c.disabled=true;c.textContent="Reading your holdings";setTimeout(()=>{if(!$('[data-s="perm"]').hidden)go("port")},1100)};
+/* ---- the system ---- */
+var sys=$("#sys"),ob=$("#orb"),g=ob.getContext("2d"),w=0,h=0,dpr=1,G={},zoom=0,zt=0,z0=0,ztime=0,born=0,raf=0,P=[];
+var seed=7,rnd=function(){return(seed=seed*16807%2147483647)/2147483647},DUST=[];for(var i=0;i<900;i++)DUST.push([rnd()*TAU,(rnd()+rnd()+rnd())/3-.5,rnd()]);
+function size(){w=sys.clientWidth;h=sys.clientHeight;if(!w)return;dpr=Math.min(2,devicePixelRatio||1);[ob,cv].forEach(function(c){c.width=w*dpr;c.height=h*dpr});
+ var port=w<700,top=port?215:Math.max(210,h*.29),bot=h-(port?125:120);
+ if(port){G.rx=w*.44;G.ry=Math.min((bot-top)/2,w*.72)}else{G.ry=(bot-top)/2;G.rx=Math.min(w*.43,G.ry/.33);G.ry=Math.min(G.ry,G.rx*.42)}
+ G.cx=w/2;G.cy=(top+bot)/2;G.k=(port?w*1.15:G.rx)*.0178}
+var ease=function(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2},out=function(t){return 1-Math.pow(1-t,3)};
+function view(){                       // the eye: from the whole system to one world, both ends exact
+ if(cur<0&&zoom===0)return{s:1,x:0,y:0};
+ var p=P[last],port=w<861,R=port?Math.min(w*.62,h*.34):Math.min(h*.46,w*.33),tx=port?w*.72:w*.76,ty=port?h*(H[last][11]==="saturn"?.84:1):h*.54;if(H[last][11]==="saturn")R*=.66;
+ var s=Math.pow(R/p.r,zoom),x=p.x+(tx-p.x)*zoom,y=p.y+(ty-p.y)*zoom;return{s:s,x:x-p.x*s,y:y-p.y*s}}
+var last=0;
+function frame(t){raf=0;if($("#port").hidden)return;
+ var now=t/1000;if(!born)born=now;var b=still?1:Math.min(1,(now-born)/2.4),open=out(b);
+ if(zoom!==zt){var q=still?1:Math.min(1,(now-ztime)/1.7);zoom=z0+(zt-z0)*ease(q);if(q>=1)zoom=zt}
+ P=H.map(function(m,i){var a=(m[10]+(still?0:Math.sin(now*.07+i*1.7)*4)+(1-open)*-120)*Math.PI/180,d=m[9]*open,c=Math.cos(a),s=Math.sin(a);
+  return{i:i,x:G.cx+c*d*G.rx,y:G.cy+s*d*G.ry,z:s*d,c:c,s:s,r:G.k*Math.sqrt(W(m))*(1+.22*s)*(.15+.85*open)}});
+ var V=view(),X=function(x){return x*V.s+V.x},Y=function(y){return y*V.s+V.y},dim=lost?.45:1;
+ g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,w,h);g.globalCompositeOperation="lighter";
+ var sx=X(G.cx),sy=Y(G.cy),fade=Math.max(0,1-zoom*1.15),S=Math.min(V.s,6);
+ if(fade>0){
+  H.forEach(function(m,i){if(H.some(function(n,j){return j<i&&Math.abs(n[9]-m[9])<.03}))return;    // one orbit for those that share it
+   var gr=g.createLinearGradient(0,sy-G.ry*m[9]*V.s,0,sy+G.ry*m[9]*V.s);gr.addColorStop(0,"rgba(200,212,255,.05)");gr.addColorStop(1,"rgba(225,232,255,"+(m[8]?.3:.16)+")");
+   g.strokeStyle=gr;g.globalAlpha=fade*open;g.lineWidth=1;g.beginPath();g.ellipse(sx,sy,G.rx*m[9]*open*V.s,G.ry*m[9]*open*V.s,0,0,TAU);g.stroke()});
+  g.fillStyle="#dfe6ff";DUST.forEach(function(d){var a=d[0]+(still?0:now*.012),r=(.145+d[1]*.075)*open,y=Math.sin(a);g.globalAlpha=fade*(.1+.55*d[2]*d[2])*(.6+.4*y);g.fillRect(X(G.cx+Math.cos(a)*r*G.rx),Y(G.cy+y*r*G.ry),1.2,1.2)})}
+ // the light in the middle
+ g.globalAlpha=dim*(1-zoom*.35)*Math.min(1,b*3);var L=G.rx*.5*Math.min(V.s,2.4)*(1+(1-open)*1.2);
+ [[1,.2],[.42,.36],[.12,.95]].forEach(function(a){var r=L*a[0],q=g.createRadialGradient(sx,sy,0,sx,sy,r);q.addColorStop(0,"rgba(235,240,255,"+a[1]+")");q.addColorStop(.35,"rgba(185,200,255,"+a[1]*.32+")");q.addColorStop(1,"rgba(140,160,255,0)");g.fillStyle=q;g.fillRect(sx-r,sy-r,2*r,2*r)});
+ var fl=function(len,wd,al,v){g.save();g.translate(sx,sy);if(v)g.rotate(Math.PI/2);g.scale(len,wd);var q=g.createRadialGradient(0,0,0,0,0,1);q.addColorStop(0,"rgba(255,255,255,"+al+")");q.addColorStop(.3,"rgba(200,214,255,"+al*.28+")");q.addColorStop(1,"rgba(160,180,255,0)");g.fillStyle=q;g.fillRect(-1,-1,2,2);g.restore()};
+ fl(L*1.7,1.6,.9);fl(L*.9,1.4,.55,1);
+ g.fillStyle="#fff";g.shadowColor="#cfd9ff";g.shadowBlur=26;for(var n=0;n<2;n++){g.beginPath();g.arc(sx,sy,Math.max(3.4,G.rx*.0085)*S,0,TAU);g.fill()}g.shadowBlur=0;g.globalAlpha=1;
+ // the worlds, the far ones first
+ if(gl){gl.viewport(0,0,cv.width,cv.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.uniform2f(U.uRes,w,h);
+  P.slice().sort(function(a,b){return a.z-b.z}).forEach(function(p){var m=H[p.i],k=m[11],T=TEX[k];if(!T||(k==="saturn"&&!TEX.ring))return;var r=p.r*V.s,x=X(p.x),y=Y(p.y),ring=k==="saturn",E=ring?2.35:1.5;
+   var f=p.i===last?1:Math.max(0,1-zoom*1.6);if(!f||x+r*E<0||x-r*E>w||y+r*E<0||y-r*E>h)return;
+   var lx=-p.c,ly=p.s*.42,lz=.85-p.s*.15;if(zoom&&p.i===last){lx=lx*(1-zoom)-.86*zoom;ly=ly*(1-zoom)+.34*zoom;lz=lz*(1-zoom)+.36*zoom}var l=Math.hypot(lx,ly,lz);
+   gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,T);if(ring){gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,TEX.ring)}
+   gl.uniform2f(U.uP,x,y);gl.uniform1f(U.uR,r);gl.uniform1f(U.uE,E);gl.uniform3f(U.uL,lx/l,ly/l,lz/l);gl.uniform3fv(U.uA,AIR[k]);gl.uniform3fv(U.uC,TINT[k]);
+   gl.uniform1f(U.uS,p.i*.23+(still?0:now*.006));gl.uniform1f(U.uTilt,ring?.42:.3);gl.uniform1f(U.uRing,ring?1:0);gl.uniform1f(U.uLod,Math.max(0,Math.log2(2048/(Math.PI*r*dpr))-.3));gl.uniform1f(U.uF,f*(lost?.55:1));
+   gl.drawArrays(gl.TRIANGLE_STRIP,0,4)})}
+ PL.forEach(function(e,i){var p=P[i];e.style.transform="translate("+p.x.toFixed(1)+"px,"+(p.y+p.r+(H[i][11]==="saturn"?10:7)).toFixed(1)+"px) translateX(-50%)";e.style.setProperty("--d",Math.max(44,p.r*2)+"px");e.style.setProperty("--up",(-7+Math.max(0,22-p.r))+"px");if(cur<0)e.style.opacity=b<.75?0:""});
+ if(!still||zoom!==zt)ask()}
+function ask(){if(!raf)raf=requestAnimationFrame(frame)}
+$("#pls").innerHTML=H.map(function(m,i){return'<button class="pl num" data-i="'+i+'" aria-label="'+m[0]+", "+W(m).toFixed(1)+'% of your portfolio"><b>'+m[1]+"</b>"+pc(m[3],2)+"</button>"}).join("");
+var PL=$$(".pl");
+function fly(i){z0=zoom;ztime=performance.now()/1000;
+ if(i<0){zt=0;sys.classList.remove("far");cur=-1;ask();return}
+ if(cur>=0){z0=zoom=.0}                                                  // from one world to the next: out of the dark
+ cur=last=i;zt=1;one(i);sys.classList.add("far");ask()}
+function one(i){var m=H[i];$("#one").innerHTML='<h2 tabindex="-1">'+m[0]+'</h2><p class="copy">'+(m[8]?"Reports on "+m[8]+".":"A fund. It has no report of its own.")+'</p><dl><div><dt>Of your portfolio</dt><dd>'+W(m).toFixed(1)+'%</dd></div><div><dt>Value</dt><dd>'+eur(m[2])+'</dd></div><div><dt>Last close</dt><dd>'+pc(m[3],2)+'</dd></div><div><dt>Since you bought</dt><dd>'+pc(m[4])+'</dd></div></dl><p class="rd">'+m[12].map(function(d){return'<a href="#">'+d+"</a>"}).join("<br>")+'</p><div class="one__n"><button class="go" id="back"><span>All of it</span>'+ARR+'</button><button class="quiet" id="next">'+H[(i+1)%H.length][1]+"</button></div>";
+ $("#back").onclick=function(){fly(-1);PL[i].focus({preventScroll:true})};$("#next").onclick=function(){fly((i+1)%H.length);$("#one h2").focus({preventScroll:true})};$$("#one .rd a").forEach(function(a){a.onclick=function(e){e.preventDefault()}})}
+$("#pls").onclick=function(e){var b=e.target.closest(".pl");if(b){fly(+b.dataset.i);$("#one h2").focus({preventScroll:true})}};
+addEventListener("keydown",function(e){if(e.key==="Escape"&&cur>=0){var i=cur;fly(-1);PL[i].focus({preventScroll:true})}});
 
-function ask(sure){$("#end").innerHTML=sure?`<p style="margin-bottom:10px">Disconnect ${broker} and delete everything kept? This cannot be undone.</p><div class="acts"><button class="go" data-go="connect">Disconnect and delete</button><button class="lnk" id="no">Keep it connected</button></div>`:`<div class="acts"><button class="go" data-go="port">Back to your portfolio</button><button class="lnk" id="yes">Disconnect and delete my data</button></div>`;
-  const y=$("#yes"),n=$("#no");if(y)y.onclick=()=>{ask(true);$("#no").focus()};if(n)n.onclick=()=>{ask(false);$("#yes").focus()}}
+/* ---- the line of light ---- */
+function walk(s,end,vol){var v=0,a=[0],r=function(){return(s=s*16807%2147483647)/2147483647-.5};for(var i=1;i<=256;i++)a.push(v+=(r()+r())*vol);return a.map(function(x,i){return x+(end-v)*i/256})}
+var A=walk(4177,5.8,.52),B=walk(9241,4.1,.36),lc=$("#line");
+var DAY=function(i){return new Date(Date.UTC(2026,8,22)+Math.round(i/256*90)*864e5).toLocaleDateString("en-GB",{day:"numeric",month:"long",timeZone:"UTC"})};
+function line(at){var c=lc,r=Math.min(2,devicePixelRatio||1),w=c.clientWidth,h=c.clientHeight;if(!w)return;c.width=w*r;c.height=h*r;var g=c.getContext("2d");g.scale(r,r);g.globalCompositeOperation="lighter";
+ var n=256,all=A.concat(B),lo=Math.min.apply(0,all),hi=Math.max.apply(0,all),x1=w*(w<700?.88:.84),X=function(i){return x1*i/n},Y=function(v){return h*(.84-.64*(v-lo)/(hi-lo))},e=at==null?n:at;
+ var gx=X(e),gy=Y(A[e]),q=g.createRadialGradient(gx,gy,0,gx,gy,Math.max(30,Math.min(h*.42,gy-2,w-gx-2)));q.addColorStop(0,"rgba(170,190,255,.4)");q.addColorStop(.4,"rgba(140,160,255,.1)");q.addColorStop(1,"rgba(120,140,255,0)");g.fillStyle=q;g.fillRect(0,0,w,h);
+ var s=99,rn=function(){return(s=s*16807%2147483647)/2147483647};for(var j=0;j<2600;j++){var k=Math.floor(rn()*n),dp=-Math.log(1-rn())*.09,z=rn(),f=Math.pow(k/n,1.2);g.fillStyle="rgba(225,232,255,"+(.06+.5*z*Math.exp(-dp*9))*f+")";g.beginPath();g.arc(X(k)+rn()*4,Y(A[k])+dp*h,.5+z*Math.exp(-dp*9)*.8,0,7);g.fill()}
+ var path=function(a,st){st.forEach(function(s){g.beginPath();for(var i=0;i<=n;i++)g[i?"lineTo":"moveTo"](X(i),Y(a[i]));var gr=g.createLinearGradient(0,0,x1,0);gr.addColorStop(0,"rgba(200,212,255,0)");gr.addColorStop(.4,"rgba(235,240,255,"+s[2]*.7+")");gr.addColorStop(1,"rgba(255,255,255,"+s[2]+")");g.strokeStyle=gr;g.lineWidth=s[0];g.lineJoin="round";g.shadowColor="rgba(170,190,255,.9)";g.shadowBlur=s[1];g.stroke()})};
+ path(B,[[1.2,0,.42]]);path(A,[[13,40,.1],[5,18,.32],[1.9,8,1]]);
+ g.shadowBlur=30;g.shadowColor="#cfd9ff";g.fillStyle="#fff";for(j=0;j<3;j++){g.beginPath();g.arc(X(e),Y(A[e]),3.4,0,7);g.fill()}g.shadowBlur=0;
+ if(w>=700){g.font='300 13px Inter,sans-serif';g.fillStyle="#f2f3f3";g.fillText("Your portfolio",x1+22,Y(A[n])+4);g.fillStyle="#a3a8aa";g.fillText("MSCI World",x1+22,Math.max(Y(B[n])+4,Y(A[n])+24))}
+ $("#lh").innerHTML=pc(A[e]);$("#lp").innerHTML=(at==null?"Since you connected, 22 September.":"From 22 September to "+DAY(e)+".")+" The MSCI World, "+pc(B[e])+"."}
+lc.onpointermove=function(e){var w=lc.clientWidth*(lc.clientWidth<700?.88:.84);line(Math.max(0,Math.min(256,Math.round((e.clientX-lc.getBoundingClientRect().left)/w*256))))};lc.onpointerleave=function(){line()};
 
-$("#hide").onclick=()=>{hidden=!hidden;$("#hide").setAttribute("aria-pressed",hidden);$("#hide").textContent=hidden?"Show amounts":"Hide amounts";draw()};
-const T=$$("#tabs button");
-function tab(i,f){T.forEach((t,j)=>{t.setAttribute("aria-selected",i===j);t.tabIndex=i===j?0:-1;$("#p"+j).hidden=i!==j});if(f)T[i].focus();if(!i)chart()}
-T.forEach((t,i)=>{t.onclick=()=>tab(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();tab((i+d+4)%4,1)}}});
+/* ---- the spread ---- */
+var K=0;function spread(){var o={};ALL.forEach(function(m){(o[m[K]]=o[m[K]]||[0,0])[0]+=W(m);o[m[K]][1]+=m[2]});var a=Object.keys(o).map(function(k){return[k,o[k][0],o[k][1]]}).sort(function(x,y){return y[1]-x[1]});
+ $("#beam").innerHTML=a.map(function(x){return'<i style="flex-grow:'+x[1]+'"></i>'}).join("");$("#rows").innerHTML=a.map(function(x){return"<li><b>"+x[0]+"</b><span>"+eur(x[2])+"</span><span>"+x[1].toFixed(1)+"%</span></li>"}).join("");
+ var s=$$("#beam i"),l=$$("#rows li"),on=function(j){s.forEach(function(e,i){e.classList.toggle("on",i===j)});l.forEach(function(e,i){e.classList.toggle("on",i===j)})};[s,l].forEach(function(L){L.forEach(function(e,i){e.onpointerenter=function(){on(i)}})});on(0)}
+$("#ch").onclick=function(e){var b=e.target.closest("button");if(b){K=+b.dataset.k;$$("#ch button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});spread()}};
 
-function draw(){
-  const day=H.reduce((a,h)=>a+w(h)*h[3]/100,0);
-  $("#figs").innerHTML=`<div><dt>Value</dt><dd>${eur(total)}</dd></div><div><dt>Last close</dt><dd>${pc(day,2)}</dd></div><div><dt>Since you connected</dt><dd>${pc(P[64])}</dd></div><div><dt>MSCI World, same time</dt><dd>${pc(M[64])}</dd></div>`;
-  $("#rows").innerHTML=H.map(h=>`<tr><td><b>${h[0]}</b>${h[1]?`<small>${h[1]}</small>`:""}</td><td>${w(h).toFixed(1)}%</td><td class="c-v">${eur(h[2])}</td><td>${h[1]?pc(h[3],2):""}</td><td>${h[4]==null?"":pc(h[4])}</td><td class="c-n">${h[8]?`${h[8][1]}<small>${h[8][2]}</small>`:""}</td></tr>`).join("");
-  weeks();expo();chart();
-}
-function weeks(){
-  const by=W.map((_,i)=>H.filter(h=>h[8]&&h[8][0]===i)),sh=by.map(a=>a.reduce((s,h)=>s+w(h),0)),mx=Math.max(...sh);
-  $("#weeks").innerHTML=by.map((a,i)=>`<button class="wk" data-w="${i}" aria-pressed="${i===week}" aria-label="Week of ${W[i]}: ${a.length?a.map(h=>h[0]).join(", ")+", "+sh[i].toFixed(0)+"% of your portfolio":"no reports"}">${a.length?`<span class="tk"><b>${sh[i].toFixed(0)}%</b>${a.map(h=>h[1].split(" ")[0]).join("<br>")}</span><span class="beam" style="height:${sh[i]/mx*62}%"></span>`:""}</button>`).join("");
-  $("#wl").innerHTML=W.map((x,i)=>`<span class="${i===week?"on":""}">${x.replace(" ",innerWidth<641?"<br>":" ")}</span>`).join("");
-  const a=by[week];
-  $("#wkread").innerHTML=`<h3>Week of ${W[week]}</h3>`+(a.length?`<ul>${a.map(h=>`<li><span>${h[8][1]}</span><span>${h[0]}${h[8][2]==="Expected"?", date expected":""}</span><span class="num">${w(h).toFixed(1)}%</span></li>`).join("")}</ul>`:`<p class="small">None of your companies report this week.</p>`);
-}
-$("#weeks").onclick=e=>{const b=e.target.closest("[data-w]");if(b){week=+b.dataset.w;weeks();$(`[data-w="${week}"]`).focus({preventScroll:true})}};
-function expo(){
-  const g=k=>{const o={};H.forEach(h=>o[h[k]]=(o[h[k]]||0)+w(h));return Object.entries(o).sort((a,b)=>b[1]-a[1])};
-  $("#exp").innerHTML=[["By sector",5],["By currency",6],["By country",7]].map(([t,k])=>`<div><h2>${t}</h2><ul>${g(k).map(([n,v])=>`<li><span>${n}</span><span>${v.toFixed(1)}%</span><i><b style="width:${v}%"></b></i></li>`).join("")}</ul></div>`).join("");
-  const top=H.filter(h=>h[1]).slice(0,3).reduce((s,h)=>s+w(h),0),c=g(6);
-  $("#sum").textContent=`Your three largest holdings are ${top.toFixed(0)}% of the portfolio. ${c[0][1].toFixed(0)}% is priced in ${c[0][0]==="Euro"?"euros":"US dollars"}.`;
-}
-function chart(at){
-  const el=$("#plot"),X=el.clientWidth,Y=el.clientHeight;if(!X)return;
-  const f=65-range-1,re=a=>a.slice(f).map(v=>((1+v/100)/(1+a[f]/100)-1)*100),p=re(P),m=re(M),n=p.length-1;
-  const all=[...p,...m,0],lo=Math.min(...all)-.4,hi=Math.max(...all)+.4,R=X-46,x=i=>i/n*R,y=v=>Y-22-(v-lo)/(hi-lo)*(Y-32);
-  const line=a=>a.map((v,i)=>(i?"L":"M")+x(i).toFixed(1)+" "+y(v).toFixed(1)).join("");
-  const st=hi-lo>6?2:1;let g="";for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st)g+=`<line x1="0" x2="${R}" y1="${y(v)}" y2="${y(v)}" stroke="rgba(242,243,243,${v?.08:.3})"/><text x="${X}" y="${y(v)+4}" text-anchor="end" fill="#a3a8aa" font-size="12">${v>0?"+":v<0?"−":""}${Math.abs(v)}%</text>`;
-  const i=at==null?n:Math.max(0,Math.min(n,Math.round(at/R*n)));
-  el.innerHTML=`<svg role="img" aria-label="Your portfolio ${p[n].toFixed(1)}%, MSCI World ${m[n].toFixed(1)}%">${g}<path d="${line(p)}L${R} ${Y-22}L0 ${Y-22}Z" fill="rgba(242,243,243,.06)"/><path d="${line(m)}" fill="none" stroke="#a3a8aa" stroke-width="1.5" stroke-dasharray="4 4"/><path d="${line(p)}" fill="none" stroke="#f2f3f3" stroke-width="2.2"/>${at==null?"":`<line x1="${x(i)}" x2="${x(i)}" y1="6" y2="${Y-22}" stroke="rgba(242,243,243,.3)"/>`}<circle cx="${x(i)}" cy="${y(p[i])}" r="4" fill="#f2f3f3"/><text x="0" y="${Y-3}" fill="#7f8588" font-size="12">${days[f]}</text><text x="${R}" y="${Y-3}" text-anchor="end" fill="#7f8588" font-size="12">${days[64]}</text></svg>`;
-  $("#read").innerHTML=`<span>${days[f+i]}</span><span><i></i>Your portfolio ${pc(p[i])}</span><span><i class="d"></i>MSCI World ${pc(m[i])}</span>`;
-}
-$("#plot").onpointermove=e=>chart(e.clientX-$("#plot").getBoundingClientRect().left);
-$("#plot").onpointerleave=()=>chart();
-$("#rng").onclick=e=>{const b=e.target.closest("button");if(b){range=+b.dataset.n;$$("#rng button").forEach(x=>x.setAttribute("aria-pressed",x===b));chart()}};
-$("#docs").innerHTML=[["21 December","Close note","Nvidia falls with the chipmakers","Names Nvidia and Microsoft"],["17 December","Filing Analyzer","Inditex, nine-month results","You hold Inditex"],["11 December","Weekly review","European banks before the ECB","Names Banco Santander"],["30 October","Filing Analyzer","Microsoft, quarterly report","You hold Microsoft"],["15 October","Filing Analyzer","ASML, third-quarter results","You hold ASML"]].map(d=>`<li><span>${d[0]}</span><div><b>${d[2]}</b><p>${d[3]}</p></div><span>${d[1]}</span></li>`).join("");
-addEventListener("resize",()=>{if(!$('[data-s="port"]').hidden){weeks();chart()}});
-tab(0);show(["connect","perm","port","lost","manage"].includes(location.hash.slice(1))?location.hash.slice(1):"port");
+/* ---- moving between the screens ---- */
+function sub(){var d=ALL.reduce(function(a,m){return a+W(m)*m[3]/100},0);$("#sub").innerHTML=lost?broker+' asks you to sign in again. These are your holdings on 14 December.<br><button class="go" data-go="perm" style="margin-top:18px"><span>Reconnect</span>'+ARR+"</button>":"<b>"+eur(total)+"</b>, "+pc(d,2)+" at the last close"}
+function go(s,focus){lost=s==="lost";var port=s==="port"||lost;document.body.classList.toggle("in",port);$("#port").hidden=!port;$("#connect").hidden=port;
+ $$("[data-v]").forEach(function(e){e.hidden=e.dataset.v!==s});$$("[data-b]").forEach(function(e){e.textContent=broker});
+ $$(".prop [data-go]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.go===s)});scrollTo(0,0);
+ if(port){cur=-1;zoom=zt=0;born=0;sys.classList.remove("far");sub();size();ask();line();spread()}
+ history.replaceState(null,"","#"+s);var h=port?$("#sys h1"):$('[data-v="'+s+'"] h1');if(focus&&h)h.focus({preventScroll:true})}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-go]");if(b)go(b.dataset.go,true)});
+var BK=["Alpaca","DEGIRO","Interactive Brokers","Robinhood","Trading 212"];
+function find(){var q=$("#find").value.trim().toLowerCase(),f=BK.filter(function(b){return b.toLowerCase().indexOf(q)>=0});$("#bk").innerHTML=f.length?f.map(function(b){return'<li><button data-pick="'+b+'">'+b+"</button></li>"}).join(""):'<li style="color:var(--ink-3);font-weight:300">Not one we can connect yet.</li>'}
+$("#find").oninput=find;find();$("#bk").onclick=function(e){var b=e.target.closest("[data-pick]");if(b){broker=b.dataset.pick;go("perm",true)}};
+$("#allow").onclick=function(){go("port",true)};
+$("#hide").onclick=function(){hidden=!hidden;this.textContent=hidden?"Show amounts":"Hide amounts";sub();spread()};
+addEventListener("resize",function(){if(!$("#port").hidden){size();line();ask()}});
+var s0=location.hash.slice(1);go(["connect","perm","port","lost","manage","bye"].indexOf(s0)>=0?s0:"connect");
+if(document.fonts)document.fonts.ready.then(function(){if(!$("#port").hidden)line()});
+})();
 </script>
 </body>
 </html>
