@@ -1,21 +1,24 @@
-/* Andra Markets Portfolio monitor (portfolio-monitor/): the reader's own broker account, read only.
-   Owner-approved mock, 22 Dec 2026 (docs/proposals/portfolio-monitor.html).
+/* Andra Markets Portfolio monitor (portfolio-monitor/): the reader's own brokers as one portfolio, read only.
+   Owner-approved mocks, 22 Dec 2026 (docs/proposals/portfolio-monitor.html and portfolio-brokers.html).
 
-   What is held comes from the Edge Function "monitor" (supabase/functions/monitor), which asks Interactive
-   Brokers for a report; nothing of it is kept in this browser. The past comes from the site's own daily returns
-   (assets/lab-risk-<market>.js, the ones behind Your fund): today's holdings carried back at the weights they
-   have now. A holding the site has no returns for is in the total and the table, never in the chart or the risk,
-   and the foot of the page says so. */
+   Three ways in: Interactive Brokers, which the Edge Function "monitor" (supabase/functions/monitor) asks for a
+   report; a broker's own download, read in this browser (assets/monitor-files.js); and by hand. The function keeps
+   what is held; nothing of it is kept in this browser. Interactive Brokers sends its own values. The other
+   holdings are worth the site's last close, or, where it has none, the last price in the file or the price paid.
+   The past comes from the site's own daily returns (assets/lab-risk-<market>.js, the ones behind Your fund):
+   today's holdings carried back at the weights they have now. A holding the site has no returns for is in the
+   total and the table, never in the chart or the risk, and the foot of the page says so. */
 (function () {
   "use strict";
-  var root = document.querySelector("[data-pm]"), A = window.AndraLeague;
-  if (!root || !A) return;
+  var root = document.querySelector("[data-pm]"), A = window.AndraLeague, R = window.AndraFiles;
+  if (!root || !A || !R) return;
   var P = JSON.parse(document.getElementById("pm-data").textContent), BASE = root.getAttribute("data-base") || "../";
   var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
   var YEAR = 252, STALE = 10, MINUS = "−", MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
-  var by = {}, data = {}, parsed = {}, S = null, link = null, H = [], T = [], M = [], F = {};
+  var by = {}, data = {}, parsed = {}, S = null, link = null, snap = null, books = [], H = [], T = [], M = [], F = {};
   var E = 0, first = 0, total = 0, cov = 0, hid = false, sel = -1, rng = YEAR, cur = null, sort = ["v", -1], split = "k", busy = false;
   P.companies.forEach(function (c) { by[c.s] = c; });
+  var which = R.matcher(P.companies), IB = "Interactive Brokers";
 
   /* Words and figures --------------------------------------------------------- */
 
@@ -78,8 +81,15 @@
                WSE: ".WA", ISED: ".IR", TSEJ: ".T", SEHK: ".HK", KSE: ".KS", TWSE: ".TW", NSE: ".NS" };
   // Funds that follow an index the site draws, by ISIN: their past is the index's, in dollars.
   var FUNDS = { IE00B4L5Y983: "w", IE00BJ0KDQ92: "w", US4642863926: "w", IE00B5BMR087: "s", IE00B3XXRP09: "s", IE00BFMXXD54: "s", US78462F1030: "s", US4642872000: "s", US9229083632: "s" };
+  // The same by symbol, for the brokers whose files carry no ISIN, and by name, to add one by hand.
+  var TICKERS = { IWDA: "w", SWDA: "w", EUNL: "w", XDWD: "w", URTH: "w", CSPX: "s", SXR8: "s", VUSA: "s", VUAA: "s", SPY: "s", IVV: "s", VOO: "s" };
+  var TRACKERS = [["iShares Core MSCI World", "IWDA", "IE00B4L5Y983"], ["Xtrackers MSCI World", "XDWD", "IE00BJ0KDQ92"], ["iShares Core S&P 500", "CSPX", "IE00B5BMR087"], ["Vanguard S&P 500, distributing", "VUSA", "IE00B3XXRP09"],
+                  ["Vanguard S&P 500, accumulating", "VUAA", "IE00BFMXXD54"], ["SPDR S&P 500", "SPY", "US78462F1030"], ["iShares Core S&P 500, US", "IVV", "US4642872000"], ["Vanguard S&P 500, US", "VOO", "US9229083632"]];
+  function index(p) { return FUNDS[p.i] || (!p.i && p.y != null && !p.a && TICKERS[p.s.replace(/\..*$/, "")]) || ""; }
+  function follows(x) { return x === "w" ? P.world : P.bench; }
   var KINDS = { STK: "Other shares", OPT: "Options", FOP: "Options", WAR: "Warrants", FUT: "Futures", CFD: "CFDs", BOND: "Bonds", BILL: "Bonds", FUND: "Funds", CMDTY: "Metals", CRYPTO: "Crypto" };
   function match(p) {
+    if (p.y != null) return by[p.y] || null;
     if (p.a && p.a !== "STK") return null;
     var end = ENDS[p.x];
     if (end == null) return null;
@@ -91,19 +101,60 @@
   function title(s) { 
     if (s !== s.toUpperCase()) return s;
     return s.toLowerCase().replace(/(^|[\s(\/&-])([a-z])/g, function (m, a, b) { return a + b.toUpperCase(); })
-      .replace(/\b(Msci|Etf|Ucits|Us|Usa|Usd|Eur|Gbp|Uk|Eu|Esg|Spdr|Ftse|Adr|Reit|S&p|Ii|Iii)\b/g, function (w) { return w.toUpperCase(); }).replace(/\bIshares\b/g, "iShares");
+      .replace(/\b(Msci|Etf|Ucits|Us|Usa|Usd|Eur|Gbp|Uk|Eu|Esg|Spdr|Ftse|Adr|Etc|Fi|Reit|S&p|Ii|Iii)\b/g, function (w) { return w.toUpperCase(); }).replace(/\bIshares\b/g, "iShares");
   }
 
+  /* The brokers added up, in one currency: Interactive Brokers' own, else that of the first account. What has no
+     price or no rate cannot be added up, and is named instead. */
+  function short(s) { return s.replace(/\.[A-Z]+$/, ""); }
+  function major(u) { return u === "GBX" || u === "GBp" ? "GBP" : u; }
+  function to(v, u) {
+    var a = P.rates[major(u)], b = P.rates[S.base];
+    if (v == null) return null;
+    if (major(u) === S.base) return u === S.base ? v : v / 100;
+    return a && b ? v / (major(u) === u ? 1 : 100) / a * b : null;
+  }
+  // A tracker's price moves on with its index from the day it was known. The index is in dollars, the price in u.
+  function onward(x, day, u) {
+    var a = data.us && follows(x) ? series("us", follows(x)) : null, i, sum = 0;
+    if (!a || !day || (major(u) !== "USD" && !P.files.fx)) return null;
+    for (i = Math.max(0, axisIndex(day) + 1); i <= lastOf(a); i++) sum += step(a, i) + (major(u) === "USD" ? 0 : step(series("fx", major(u)), i));
+    return Math.exp(sum / 1e4);
+  }
+  function gather() {
+    if (!snap && !books.length) { S = null; return; }
+    S = { base: snap ? snap.base : books[0].book.base, asof: snap && (!P.asof || snap.asof < P.asof) ? snap.asof : P.asof || new Date().toISOString().slice(0, 10), cash: snap ? snap.cash : 0, pos: [], left: [], still: [], moved: false };
+    if (snap) snap.pos.forEach(function (p) { S.pos.push(Object.assign({}, p, { b: IB })); });
+    books.forEach(function (k) {
+      k.book.cash.forEach(function (c) { var v = to(c[1], c[0]); if (v == null) S.left.push(c[0] + " cash at " + k.n); else S.cash += v; });
+      k.book.pos.forEach(function (p) {
+        var c = by[p.y], own = c && c.p, x = own ? "" : index(p), f = x ? onward(x, p.on || p.d, p.u) : null, px = own ? c.p : p.p == null ? p.c : p.p, u = own ? c.u : p.u, name = c ? c.d || c.n : title(p.n || p.s || p.i);
+        if (f) { px *= f; S.moved = true; }
+        var v = px == null ? null : to(p.q * px, u), paid = p.c == null ? null : to(p.q * p.c, p.u);
+        if (v == null) { S.left.push(name + " at " + k.n); return; }
+        if (!own && !f) S.still.push(name);
+        S.pos.push({ s: c ? short(c.s) : p.s || p.i, n: p.n || p.s, y: p.y || "", i: p.i, a: p.a || "STK", u: own ? u : p.u, x: "", q: p.q, p: px, v: v, c: paid, d: p.d, b: k.n });
+      });
+    });
+  }
   function prepare() {
     F = {};
-    var fund = function (p) { return FUNDS[p.i] ? { key: "us", sym: FUNDS[p.i] === "w" ? P.world : P.bench, u: "USD" } : null; };
-    H = S.pos.map(function (p) {
-      var c = match(p), f = c ? { key: c.m, sym: c.s, u: c.u } : fund(p), isFund = !!FUNDS[p.i] || p.a === "FUND";
-      return { p: p, co: c, src: f && f.sym && P.files[f.key] ? f : null, n: c ? c.d || c.n : p.a === "STK" || p.a === "FUND" ? title(p.n || p.s) : p.n || p.s, t: p.s, u: p.u, px: p.p, q: p.q, v: p.v, c: p.c,
+    // The same holding at two brokers is one line.
+    var same = {}, rows = [];
+    S.pos.forEach(function (p) {
+      var c = match(p), k = c ? c.s : p.i || [p.a, p.s || p.n, p.x, p.u].join("|"), t = same[k];
+      if (!t) { rows.push(same[k] = Object.assign({}, p, { at: [p.b] })); return; }
+      if (t.at.indexOf(p.b) < 0) t.at.push(p.b);
+      t.q += p.q; t.v += p.v; t.c = t.c == null || p.c == null ? null : t.c + p.c; t.d = t.d && p.d ? t.d < p.d ? t.d : p.d : null;
+      if (t.p == null || t.u !== p.u) { t.p = p.p; t.u = p.u; }
+    });
+    H = rows.map(function (p) {
+      var c = match(p), x = index(p), f = c ? { key: c.m, sym: c.s, u: c.u } : x ? { key: "us", sym: follows(x), u: "USD" } : null, isFund = !!x || p.a === "FUND";
+      return { p: p, at: p.at, co: c, src: f && f.sym && P.files[f.key] ? f : null, n: c ? c.d || c.n : p.a === "STK" || p.a === "FUND" ? title(p.n || p.s) : p.n || p.s, t: p.s, u: p.u, px: p.p, q: p.q, v: p.v, c: p.c,
                d: p.d, k: c ? c.k || "Other" : isFund ? "Funds" : KINDS[p.a] || "Other", l: c ? c.c : isFund ? "Funds" : "Not known",
                gain: p.c == null || !p.c ? null : p.v - p.c, r: c && P.reports[c.s] || null };
     });
-    var keys = { us: 1, fx: 1 };
+    var keys = {};
     H.forEach(function (h) { if (h.src) keys[h.src.key] = 1; });
     return Promise.all(Object.keys(keys).filter(function (k) { return P.files[k]; }).map(load));
   }
@@ -220,7 +271,7 @@
     if (h) {
       var cell = function (k, v) { return "<span>" + k + "<b>" + v + "</b></span>"; };
       $("#pos").innerHTML = (h.px == null ? "" : cell("Price", esc(unit(h.u)) + num(h.px, 2))) + cell("Quantity", (h.q < 0 ? MINUS : "") + (hid ? "••••" : num(h.q, h.q % 1 ? 4 : 0))) + (h.d ? cell("First bought", date(h.d, true)) : "") +
-        (h.c == null ? "" : cell("Paid", money(h.c))) + cell("Worth", money(h.v)) + (h.gain == null ? "" : cell("Gain", gained(h.gain))) + (h.co ? '<a class="lnk" href="' + BASE + "companies/" + esc(slug(h.co.s)) + '/">Company page</a>' : "") + '<button type="button" class="lnk" data-all>Whole portfolio</button>';
+        (h.c == null ? "" : cell("Paid", money(h.c))) + cell("Worth", money(h.v)) + (sources().length > 1 ? cell("At", esc(h.at.join(", "))) : "") + (h.gain == null ? "" : cell("Gain", gained(h.gain))) + (h.co ? '<a class="lnk" href="' + BASE + "companies/" + esc(slug(h.co.s)) + '/">Company page</a>' : "") + '<button type="button" class="lnk" data-all>Whole portfolio</button>';
     }
     $$("#tb tr").forEach(function (r) { r.classList.toggle("on", r.hasAttribute("data-i") && +r.getAttribute("data-i") === i); });
     chart();
@@ -320,13 +371,22 @@
   function draw() { figures(); table(); pick(sel); }
   function foot() {
     var out = H.filter(function (h) { return !h.a && h.v; }), held = H.reduce(function (s, h) { return s + Math.abs(h.v); }, 0), t = [];
-    t.push("Holdings, prices and what you paid come from Interactive Brokers at the close of " + date(S.asof, true) + ". Amounts are in " + S.base + ", and what you paid is at today's exchange rate, so gains leave out currency moves.");
+    if (snap) t.push("Holdings, prices and what you paid come from Interactive Brokers at the close of " + date(snap.asof, true) + ".");
+    if (books.length) t.push((snap ? "The other brokers' holdings are as you last gave them, at" : "Holdings are as you last gave them, at") + " Andra Markets' last close" + (P.asof ? ", " + date(P.asof, true) : "") + ".");
+    if (S.still.length) t.push("There is no daily price here for " + few(S.still) + ", kept at the last price you gave.");
+    if (S.moved) t.push("A fund that follows the MSCI World or the S&P 500 has its price estimated from its index since the day of your file or purchase.");
+    if (S.left.length) t.push("Not in the total, for want of a price or an exchange rate: " + few(S.left) + ".");
+    t.push("Amounts are in " + S.base + ", and what you paid is at today's exchange rate, so gains leave out currency moves.");
+    if (H.some(function (h) { return h.gain == null && h.v; }) && H.some(function (h) { return h.gain != null; })) t.push("The gain since bought counts only the holdings with what you paid.");
     if (F.on) t.push("Return, volatility, beta and risk are today's holdings carried back over the last 12 months, from Andra Markets' own prices to " + date(axisDay(E).toISOString().slice(0, 10), true) + "; the last three use five-day moves. They leave out dividends and what you bought or sold on the way.");
-    if (out.length && held) t.push("They cover " + num(Math.min(99, Math.floor(cov / held * 100)), 0) + "% of what you hold: there is no price history here for " + out.slice(0, 6).map(function (h) { return h.n; }).join(", ") + (out.length > 6 ? " and " + (out.length - 6) + " more" : "") + ".");
+    if (out.length && held) t.push("They cover " + num(Math.min(99, Math.floor(cov / held * 100)), 0) + "% of what you hold: there is no price history here for " + few(out.map(function (h) { return h.n; })) + ".");
     if (H.some(function (h) { return h.src && !h.co && h.a; })) t.push("A fund that follows the MSCI World or the S&P 500 is shown with its index's past.");
     t.push("For information only. Not investment advice.");
     $("#note").textContent = t.join(" ");
   }
+  function few(a) { return a.slice(0, 6).join(", ") + (a.length > 6 ? " and " + (a.length - 6) + " more" : ""); }
+  function sources() { return (link ? [IB] : []).concat(books.map(function (k) { return k.n; })); }
+  function names() { var a = sources(); return a.length > 3 ? a.length + " brokers" : a.join(", ").replace(/, ([^,]*)$/, " and $1"); }
   var WHY = {
     expired: "Your Interactive Brokers token has expired. Make a new one and connect again.", token: "Interactive Brokers does not accept that token or that Query ID. Check both.",
     ip: "The token is limited to one IP address. Make one with that field left blank.", query: "Interactive Brokers does not find that query. Check its Query ID.",
@@ -337,8 +397,8 @@
   function bar(text) {
     var asks = link && /^(expired|token|ip|query|account|bases|report)$/.test(link.problem || "");
     var when = link && link.read ? new Date(link.read) : null, p = function (n) { return (n < 10 ? "0" : "") + n; };
-    $("#st").textContent = text || (link && link.problem ? WHY[link.problem] || WHY.busy : when ? "Interactive Brokers, read only. Updated " + when.getDate() + " " + MONTHS[when.getMonth()] + " at " + p(when.getHours()) + ":" + p(when.getMinutes()) + "." : "");
-    $("#re").hidden = !asks || busy; $("#up").hidden = asks || busy;
+    $("#st").textContent = text || (link && link.problem ? WHY[link.problem] || WHY.busy : books.length ? names() + "." + (P.asof ? " Prices at the close of " + date(P.asof) + "." : "") : when ? "Interactive Brokers, read only. Updated " + when.getDate() + " " + MONTHS[when.getMonth()] + " at " + p(when.getHours()) + ":" + p(when.getMinutes()) + "." : "");
+    $("#re").hidden = !asks || busy; $("#up").hidden = !link || asks || busy;
   }
   function gate(head, text, act, href) {
     $("#gate").hidden = false; $("#app").hidden = true; $("#note").hidden = true;
@@ -347,21 +407,24 @@
   // One answer of the function: what is kept, or why there is nothing.
   function take(j) {
     if (j.error) return j.error;
-    link = j.link; S = j.snap;
-    if (!link) { H = []; gate("Portfolio monitor", "Your Interactive Brokers account beside Andra Markets' data: how it has done, where its risk is and what reports next. It reads your holdings and can do nothing else.", "Connect Interactive Brokers"); return ""; }
-    if (!S) {
+    link = j.link; snap = j.snap; books = j.books || [];
+    if (!link && !books.length) { S = null; H = []; gate("Portfolio monitor", "Your brokers beside Andra Markets' data: how your portfolio has done, where its risk is and what reports next. It reads your holdings and can do nothing else.", "Add a broker"); return ""; }
+    if (!snap && !books.length) {
+      S = null;
       gate("Portfolio monitor", esc((WHY[link.problem] || WHY.busy) + (j.missing ? " Missing: " + j.missing.join("; ") + "." : "")), "Try again");
       $("[data-go]").setAttribute("data-again", "");
-      $("#gate").insertAdjacentHTML("beforeend", ' &nbsp; <button type="button" class="lnk" data-manage>Connection</button>');
+      $("#gate").insertAdjacentHTML("beforeend", ' &nbsp; <button type="button" class="lnk" data-manage>Your brokers</button>');
       return "";
     }
-    if (sel >= S.pos.length) sel = -1;
+    sel = -1;
     var paint = function () {
       compute();
       $("#gate").hidden = true; $("#app").hidden = false; $("#note").hidden = false;
       bar(); allocation(); side(); draw(); foot();
     };
-    prepare().then(paint, paint);
+    var need = ["us", "fx"].filter(function (k) { return P.files[k]; }).map(load), go = function () { gather(); prepare().then(paint, paint); };
+    S = S || { base: "EUR" };   // until gather() says
+    Promise.all(need).then(go, go);
     return "";
   }
   function refuse(e) {
@@ -384,22 +447,23 @@
       var e = take(j);
       if (e) { refuse(e); return; }
       // IBKR writes the day's report overnight: ask again once the last one is some hours old.
-      if (link && S && !link.problem && Date.now() - Date.parse(link.read) > 6 * 36e5) refresh();
-      else if (link && S && /^(busy|none)$/.test(link.problem || "") && Date.now() - Date.parse(link.tried) > 36e5) refresh();
+      if (link && snap && !link.problem && Date.now() - Date.parse(link.read) > 6 * 36e5) refresh();
+      else if (link && snap && /^(busy|none)$/.test(link.problem || "") && Date.now() - Date.parse(link.tried) > 36e5) refresh();
     });
   }
 
-  /* The broker ----------------------------------------------------------------------------- */
+  /* The brokers ---------------------------------------------------------------------------- */
 
   var dg = $("#dg"), CLOSE = '<button type="button" class="x" data-x>Close</button>';
   function show(h) { $("#db").innerHTML = CLOSE + h; if (!dg.open) dg.showModal(); var t = $("#dt"); t.tabIndex = -1; t.focus(); }
   function connect() {
+    now = IB;
     show('<h2 id="dt">Interactive Brokers</h2><p>Interactive Brokers sends Andra Markets a report you define, once you give it a token. The token fetches that report and nothing else.</p>' +
       '<table class="pt"><tbody><tr><td>Holdings, cash and what you paid</td><td>Read</td></tr><tr><td>Orders and transfers</td><td>No access</td></tr><tr><td>Your broker password</td><td>Never asked</td></tr></tbody></table>' +
       '<details><summary>How to get the two numbers</summary><ol class="steps"><li>In Client Portal open <b>Performance &amp; Reports</b>, then <b>Flex Queries</b>.</li><li>Create an <b>Activity Flex Query</b>. Format <b>XML</b>, period <b>Last Business Day</b>, date format <b>yyyyMMdd</b>.</li><li>Add three sections with every field: <b>Account Information</b>, <b>Cash Report</b> and <b>Open Positions</b>. In Open Positions choose <b>Summary</b> and <b>Lot</b>.</li><li>Save it and copy its <b>Query ID</b>.</li><li>On the same page open <b>Flex Web Service Configuration</b>, switch it on and generate a <b>token</b> with the longest life offered. Leave the IP address blank.</li></ol></details>' +
       '<form id="cf"><label class="fl">Token<input id="tk" type="password" autocomplete="off" spellcheck="false" required></label><label class="fl">Query ID<input id="qi" inputmode="numeric" autocomplete="off" required></label>' +
       '<label class="agree"><input type="checkbox" id="ok"><span>Andra Markets may keep these holdings, and the token encrypted, to show them to me. I can delete both at any time.</span></label>' +
-      '<div class="ac" style="margin:0"><button class="pbtn" id="go" disabled>Connect</button></div><p class="err" id="er" role="alert"></p></form>');
+      '<div class="ac" style="margin:0"><button class="pbtn" id="go" disabled>Connect</button><button type="button" class="lnk" data-c>Another broker</button></div><p class="err" id="er" role="alert"></p></form>');
     $("#ok").onchange = function () { $("#go").disabled = !this.checked; };
     $("#cf").onsubmit = function (e) {
       e.preventDefault();
@@ -408,25 +472,178 @@
       busy = true; go.disabled = true; er.textContent = "Interactive Brokers is writing the report. It can take half a minute.";
       A.fn("monitor", { action: "connect", token: t, query: q }).then(function (j) {
         busy = false;
-        if (!j.error) { dg.close(); $("#db").textContent = ""; take(j); return; }
+        if (!j.error) { take(j); manage(); return; }
         if (!er.isConnected) return;
         go.disabled = false; er.textContent = j.error === "signin" ? "Your session has ended. Sign in again." : WHY[j.error] || "It did not work. Try again in a minute.";
       });
     };
   }
-  function manage() {
-    var on = new Date(link.connected);
-    show('<h2 id="dt">Connection</h2><table class="pt"><tbody><tr><td>Broker</td><td>Interactive Brokers</td></tr><tr><td>Access</td><td>Read only</td></tr><tr><td>Connected</td><td>' + on.getDate() + " " + MONTHS[on.getMonth()] + " " + on.getFullYear() + "</td></tr><tr><td>Updated</td><td>When you open this page, from each day's close</td></tr></tbody></table>" +
-      '<div class="ac"><button type="button" class="pbtn" data-c>New token</button><button type="button" class="lnk" id="di">Disconnect and delete</button></div>');
-    $("#di").onclick = function () {
-      show('<h2 id="dt">Disconnect Interactive Brokers?</h2><p>The token and every holding read with it are deleted for good. Your Andra Markets account stays.</p><div class="ac"><button type="button" class="pbtn" id="dy">Disconnect and delete</button><button type="button" class="lnk" data-x>Keep it</button></div><p class="err" id="er" role="alert"></p>');
-      $("#dy").onclick = function () {
-        var b = this; b.disabled = true;
-        A.fn("monitor", { action: "disconnect" }).then(function (j) {
-          if (j.error) { b.disabled = false; $("#er").textContent = "It was not deleted. Try again."; return; }
-          sel = -1; dg.close(); take(j);
-        });
+  // Every broker with a way in of its own, and how its download is found there. "all" is every movement, not positions.
+  var HAND = ["eToro", "ING", "MyInvestor", "Renta 4"], OTHER = "By hand", now = "", kept = null;
+  var FILES = {
+    "DEGIRO": ["", "Open <b>Portfolio</b> on DEGIRO's website.", "Choose <b>Export</b>, then <b>CSV</b>."],
+    "Revolut": ["all", "In the app open <b>Invest</b>, then <b>More</b> and <b>Documents</b>.", "Choose <b>Account statement</b>, the <b>Excel</b> format and every date since you opened it."],
+    "Scalable Capital": ["all", "Open <b>Transactions</b> on Scalable Capital's website.", "Choose <b>Export CSV</b> with every date since you opened the account."],
+    "Trade Republic": ["all", "In the app open your <b>Profile</b>, then <b>Account Statements</b>.", "Choose <b>Transaction Export</b> with every date since you opened the account."],
+    "Trading 212": ["all", "Open <b>Menu</b>, then <b>History</b>.", "Choose the <b>export</b> icon and every date since you opened the account."],
+    "XTB": ["all", "Open <b>Account History</b> on XTB's website.", "Choose <b>Cash Operations</b>, every date since you opened the account, and <b>Export</b>."]
+  };
+  function bookOf(n) { return books.filter(function (k) { return k.n === n; })[0] || null; }
+  function dated(iso) { var d = new Date(iso); return d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear(); }
+  function choose() {
+    show('<h2 id="dt">Add a broker</h2><p>Add as many as you have. They are shown as one portfolio.</p><input type="search" id="fd" placeholder="Find your broker" aria-label="Find your broker" autocomplete="off"><ul class="bk" id="bk"></ul>');
+    var fill = function () {
+      var q = $("#fd").value.trim().toLowerCase(), any = false;
+      var part = function (t, a) {
+        a = a.filter(function (b) { return b.toLowerCase().indexOf(q) >= 0; });
+        if (a.length) any = true;
+        return a.length ? '<li class="hd">' + t + "</li>" + a.map(function (b) { return '<li><button type="button" data-b="' + esc(b) + '">' + esc(b) + (sources().indexOf(b) >= 0 ? "<span>Added</span>" : "") + "</button></li>"; }).join("") : "";
       };
+      var h = part("Updates itself", [IB]) + part("From a file you download there", Object.keys(FILES)) + part("By hand", HAND);
+      $("#bk").innerHTML = h + '<li><button type="button" data-b="' + OTHER + '">' + (any ? "Another broker" : "Add it by hand") + "</button></li>";
+    };
+    $("#fd").oninput = fill; fill();
+  }
+  function open(b) { now = b; if (b === IB) connect(); else if (FILES[b]) file(); else hand(); }
+
+  function file() {
+    var f = FILES[now];
+    show('<h2 id="dt">' + esc(now) + "</h2><p>" + (f[0] ? "Its file lists every purchase and sale. Your holdings are worked out from them." : "Its file lists what you hold.") + '</p><ol class="steps">' + f.slice(1).map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol>" +
+      '<input type="file" id="fi" class="vh" tabindex="-1" aria-hidden="true" accept=".csv,.txt,.xlsx,.xls"' + (f[0] ? " multiple" : "") + '><button type="button" class="fz" id="fz">Choose the file<span>or drop it here</span></button><p class="err" id="er" role="alert"></p>' +
+      '<p class="sm">' + (f[0] ? "If it comes in several files, choose them all at once. They are" : "The file is") + ' read in your browser and stay' + (f[0] ? "" : "s") + ' there. Only the holdings are kept, once you have checked them.</p><div class="ac"><button type="button" class="lnk" data-c>Another broker</button><button type="button" class="lnk" data-hand>Add by hand</button></div>');
+    var z = $("#fz"), i = $("#fi");
+    z.onclick = function () { i.click(); };
+    i.onchange = function () { pour(i.files); i.value = ""; };
+    z.ondragover = function (e) { e.preventDefault(); z.classList.add("o"); };
+    z.ondragleave = function () { z.classList.remove("o"); };
+    z.ondrop = function (e) { e.preventDefault(); z.classList.remove("o"); pour(e.dataTransfer.files); };
+  }
+  function pour(list) {
+    var er = $("#er"), b = now, all = [].slice.call(list || []);
+    if (!all.length) return;
+    if (all.length > 20 || all.some(function (f) { return f.size > 2e7; })) { er.textContent = "That is too large for a broker's export. Choose the file it names above."; return; }
+    er.textContent = "Reading it.";
+    Promise.all(all.map(function (f) { return f.arrayBuffer().then(function (x) { var d = new Date(f.lastModified); return { name: f.name, day: new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10), bytes: new Uint8Array(x) }; }); }))
+      .then(function (x) { return R.read(x, b); }).catch(function () { return { error: "unknown" }; }).then(function (r) {
+        if (!er.isConnected) return;
+        if (r.book) { review(r.book); return; }
+        er.textContent = r.error === "other" ? "This looks like " + r.other + "'s file. Go back and choose " + r.other + "." : r.error === "pdf" ? "That is a PDF. Choose the CSV or Excel format." : r.error === "xls" ? "That is an old Excel format. Save it as .xlsx or CSV and choose it again."
+          : r.error === "empty" ? "That file has no holdings in it." : "That is not the file described above. Check the steps, or add your holdings by hand.";
+      });
+  }
+
+  /* The table of holdings, the same after a file and by hand: what is kept is what is written in it. */
+  function sym(u) { return esc((SIGN[u] || u) + ""); }
+  function plainNum(v, d) { return v == null ? "" : String(+v.toFixed(d)); }
+  function remark(p) {
+    var c = by[p.y], t = [];
+    if (p.o === 2) t.push("The file sells more than it buys. Write what you hold, or leave it blank to leave it out.");
+    else if (p.o) t.push("The file has a movement that could not be read. Check the quantity.");
+    if (!(c && c.p) && !(index(p) && (p.on || p.d))) t.push(p.p != null ? "No daily price here. It stays at the price in the file." : "No daily price here. It stays at what you paid.");
+    return t.join(" ");
+  }
+  function rows() {
+    $("#rv").innerHTML = kept.pos.map(function (p, i) {
+      var c = by[p.y], n = c ? c.d || c.n : title(p.n || p.s || p.i), m = remark(p);
+      return "<tr><td>" + esc(n) + "<small>" + esc([c ? short(c.s) : p.s || p.i, m].filter(Boolean).join(". ")) + "</small>" + (kept.hand ? '<button type="button" class="lnk rm" data-rm="' + i + '">Remove</button>' : "") + '</td><td><input data-q="' + i + '" inputmode="decimal" autocomplete="off" aria-label="Quantity of ' + esc(n) + '" value="' + plainNum(p.q, 8) + '"></td><td><input data-p="' + i + '" inputmode="decimal" autocomplete="off" aria-label="Paid for each share of ' + esc(n) + ", in " + esc(p.u) + '" placeholder="' + sym(p.u) + '" value="' + plainNum(p.c, 4) + '"></td></tr>';
+    }).join("") + kept.cash.map(function (c, i) { return "<tr><td>Cash<small>" + esc(c[0]) + '</small></td><td></td><td><input data-cash="' + i + '" inputmode="decimal" autocomplete="off" aria-label="Cash in ' + esc(c[0]) + '" placeholder="' + sym(c[0]) + '" value="' + plainNum(c[1], 2) + '"></td></tr>'; }).join("");
+  }
+  // What is written, into the book; or the field that is wrong.
+  function written() {
+    var bad = null, get = function (sel, neg) { var e = $(sel), v = R.typed(e.value); if (!bad && (v !== v || (v < 0 && !neg))) bad = e; return v; };
+    kept.pos.forEach(function (p, i) { p.q = get('[data-q="' + i + '"]', true); p.c = get('[data-p="' + i + '"]'); });
+    kept.cash.forEach(function (c, i) { c[1] = get('[data-cash="' + i + '"]', true); });
+    return bad;
+  }
+  function keep() {
+    var er = $("#er"), go = $("#go"), bad = written(), hand = kept.hand;
+    if (bad) { er.textContent = "Write the figure without thousands separators, such as 1234.5."; bad.focus(); return; }
+    var pos = kept.pos.filter(function (p) { return p.q; }), cash = kept.cash.filter(function (c) { return c[1]; });
+    if (hand && pos.some(function (p) { return p.c == null && p.p == null && !(by[p.y] && by[p.y].p); })) { er.textContent = "A holding with no daily price here needs what you paid."; return; }
+    if (!pos.length && !cash.length) { er.textContent = "There is nothing to keep yet."; return; }
+    if (busy) return;
+    busy = true; go.disabled = true; er.textContent = "";
+    A.fn("monitor", { action: "save", broker: now, kind: hand ? "hand" : "file", book: { base: kept.base, asof: kept.asof, cash: cash, pos: pos } }).then(function (j) {
+      busy = false;
+      if (!j.error) { take(j); manage(); return; }
+      if (!er.isConnected) return;
+      go.disabled = false; er.textContent = j.error === "signin" ? "Your session has ended. Sign in again." : j.error === "many" ? "Twenty brokers is the most." : "It was not kept. Try again in a minute.";
+    });
+  }
+  function review(b) {
+    var had = bookOf(now), blank = b.pos.some(function (p) { return p.c == null; });
+    kept = b; kept.hand = false;
+    if (!b.cash.length) b.cash = [[b.base, null]];
+    b.pos.forEach(function (p) {
+      var c = which(p, now);
+      p.y = c ? c.s : "";
+      // What was written last time for the same holding, if its quantity has not changed.
+      var old = had && p.c == null && had.book.pos.filter(function (o) { return (o.i || o.s) === (p.i || p.s) && o.u === p.u && Math.abs(o.q - p.q) < 1e-6; })[0];
+      if (old) { p.c = old.c; p.d = p.d || old.d; }
+    });
+    b.pos.sort(function (x, y) { return (y.o || 0) - (x.o || 0) || Math.abs(y.q * y.p) - Math.abs(x.q * x.p); });
+    show('<h2 id="dt">Is this right?</h2><p>' + (!FILES[now][0] ? "DEGIRO's file leaves out what you paid. Add it to see your gains, or leave it blank." : "Worked out from every movement in " + esc(now) + "'s file. Correct whatever is not right" + (blank ? ", and add what you paid where it is blank." : ".")) + '</p><table class="rv"><thead><tr><th>Holding</th><th>Quantity</th><th>Paid a share</th></tr></thead><tbody id="rv" translate="no"></tbody></table><p class="err" id="er" role="alert"></p><div class="ac"><button type="button" class="pbtn" id="go">Add to the portfolio</button><button type="button" class="lnk" data-file>Another file</button></div>');
+    rows(); $("#go").onclick = keep;
+  }
+  function hand() {
+    var had = bookOf(now), pickd = null;
+    kept = had ? JSON.parse(JSON.stringify(had.book)) : { base: S && S.base || "EUR", asof: null, cash: [], pos: [] };
+    kept.hand = true; kept.asof = null;
+    if (!kept.cash.length) kept.cash = [[kept.base, null]];
+    show('<h2 id="dt">' + (now === OTHER ? "Add by hand" : esc(now)) + '</h2><p>Prices follow the market by themselves. Purchases and sales are yours to keep up to date.</p><form class="hf" id="hf"><label class="w">Company, fund or ISIN<input id="hn" autocomplete="off" spellcheck="false" placeholder="Search" role="combobox" aria-expanded="false" aria-controls="sg" aria-autocomplete="list"><span class="sg" id="sg" hidden></span></label>' +
+      '<label>Quantity<input id="hq" inputmode="decimal" autocomplete="off"></label><label><span id="hu">Paid a share</span><input id="hp" inputmode="decimal" autocomplete="off"></label><label>Bought on<input id="hd2" type="date" min="1970-01-01" max="' + new Date().toISOString().slice(0, 10) + '"></label><div class="w"><button class="lnk" id="ha">Add it to the list</button></div></form>' +
+      '<table class="rv"><tbody id="rv" translate="no"></tbody></table><p class="err" id="er" role="alert"></p><div class="ac"><button type="button" class="pbtn" id="go">Save</button><button type="button" class="lnk" data-c>Another broker</button></div>');
+    rows();
+    var n = $("#hn"), g = $("#sg"), er = $("#er"), found = [];
+    var set = function (x) { pickd = x; $("#hu").textContent = "Paid a share" + (x ? " (" + (SIGN[x.u] || x.u) + ")" : ""); };
+    var shut = function () { g.hidden = true; n.setAttribute("aria-expanded", "false"); };
+    var free = function (t) { var isin = R.ISIN.test(t.toUpperCase()) ? t.toUpperCase() : ""; return { n: isin || t, s: "", i: isin, y: "", u: kept.base, t: "Not in the list" }; };
+    n.oninput = function () {
+      var t = n.value.trim(), q = t.toLowerCase(), rank = function (x) { var s = x.t.toLowerCase(), m = x.n.toLowerCase(); return s === q || (x.i && x.i.toLowerCase() === q) ? 0 : m.indexOf(q) === 0 ? 1 : s.indexOf(q) === 0 ? 2 : m.indexOf(q) > 0 ? 3 : 9; };
+      set(null);
+      if (!q) { found = []; shut(); return; }
+      found = TRACKERS.map(function (f) { return { n: f[0], t: f[1], s: f[1], i: f[2], y: "", u: f[2].slice(0, 2) === "US" ? "USD" : "EUR" }; }).concat(P.companies.map(function (c) { return { n: c.d || c.n, t: short(c.s), s: c.s, i: c.i || "", y: c.s, u: c.u }; }))
+        .map(function (x) { return [rank(x), x]; }).filter(function (x) { return x[0] < 9; }).sort(function (a, b) { return a[0] - b[0] || a[1].n.length - b[1].n.length; }).slice(0, 5).map(function (x) { return x[1]; }).concat(q.length > 1 ? [free(t)] : []);
+      g.innerHTML = found.map(function (x, i) { return '<button type="button" data-n="' + i + '">' + esc(x.n) + "<span>" + esc(x.t) + "</span></button>"; }).join("");
+      g.hidden = !found.length; n.setAttribute("aria-expanded", String(!g.hidden));
+    };
+    var take1 = function (x) { set(x); n.value = x.n; shut(); $("#hq").focus(); };
+    n.onkeydown = function (e) { if (e.key === "ArrowDown" && !g.hidden) { e.preventDefault(); g.firstChild.focus(); } else if (e.key === "Enter" && !g.hidden) { e.preventDefault(); take1(found[0]); } else if (e.key === "Escape" && !g.hidden) { e.preventDefault(); shut(); } };
+    g.onkeydown = function (e) { var o = e.key === "ArrowDown" ? "nextElementSibling" : e.key === "ArrowUp" ? "previousElementSibling" : ""; if (o) { e.preventDefault(); (document.activeElement[o] || n).focus(); } };
+    g.onclick = function (e) { var b = e.target.closest("[data-n]"); if (b) { e.preventDefault(); take1(found[+b.getAttribute("data-n")]); } };
+    $("#hf").onsubmit = function (e) {
+      e.preventDefault();
+      var x = pickd, q = R.typed($("#hq").value), c = R.typed($("#hp").value), d = $("#hd2").value || null;
+      er.textContent = "";
+      if (!x) { er.textContent = "Search for the holding and choose it."; n.focus(); return; }
+      if (!q) { er.textContent = "Write how many you hold, without thousands separators."; $("#hq").focus(); return; }
+      if (c !== c || c < 0) { er.textContent = "Write the figure without thousands separators, such as 1234.5."; $("#hp").focus(); return; }
+      if (c == null && !(by[x.y] && by[x.y].p)) { er.textContent = "There is no daily price here for it. Write what you paid."; $("#hp").focus(); return; }
+      if (written()) { er.textContent = "One of the figures below is not right. Correct it first."; return; }
+      kept.pos.unshift({ i: x.i, s: x.s, n: x.n, y: x.y, a: "", u: x.u, q: q, p: null, on: null, c: c, d: d });
+      rows(); $("#hf").reset(); set(null); n.focus();
+    };
+    $("#rv").onclick = function (e) { var b = e.target.closest("[data-rm]"); if (b) { written(); kept.pos.splice(+b.getAttribute("data-rm"), 1); rows(); n.focus(); } };
+    $("#go").onclick = function () { if (n.value.trim() || $("#hq").value.trim()) { er.textContent = "Add the holding above to the list first, or clear it."; n.focus(); return; } keep(); };
+  }
+
+  function manage() {
+    if (!sources().length) { choose(); return; }
+    var list = (link ? [[IB, link.problem ? WHY[link.problem] || WHY.busy : link.read ? "Updates itself. Read " + dated(link.read) : "Updates itself", "New token"]] : []).concat(books.map(function (k) {
+      return [k.n, k.kind === "file" ? "From your file" + (k.book.asof ? " of " + date(k.book.asof, true) : "") : "By hand. Changed on " + dated(k.on), k.kind === "file" ? "New file" : "Edit"];
+    }));
+    show('<h2 id="dt">Your brokers</h2><p>Read only. Nothing here can buy, sell or move money.</p><ul class="cx">' + list.map(function (x) {
+      return "<li><div><b>" + esc(x[0]) + "</b><span>" + esc(x[1]) + '</span></div><p><button type="button" class="lnk" data-ed="' + esc(x[0]) + '">' + x[2] + '</button><button type="button" class="lnk" data-del="' + esc(x[0]) + '">Delete</button></p></li>';
+    }).join("") + '</ul><div class="ac"><button type="button" class="pbtn" data-c>Add a broker</button></div>');
+  }
+  function drop(b) {
+    show('<h2 id="dt">Delete ' + esc(b) + "?</h2><p>" + (b === IB ? "The token and every holding read with it are" : "Every holding read from it is") + ' deleted for good.' + (sources().length > 1 ? " The rest of the portfolio stays." : " Your Andra Markets account stays.") + '</p><div class="ac"><button type="button" class="pbtn" id="dy">Delete</button><button type="button" class="lnk" data-manage>Keep it</button></div><p class="err" id="er" role="alert"></p>');
+    $("#dy").onclick = function () {
+      var t = this; t.disabled = true;
+      A.fn("monitor", b === IB ? { action: "disconnect" } : { action: "delete", broker: b }).then(function (j) {
+        if (j.error) { t.disabled = false; $("#er").textContent = "It was not deleted. Try again."; return; }
+        take(j); if (sources().length) manage(); else dg.close();
+      });
     };
   }
 
@@ -457,9 +674,15 @@
     if (b.hasAttribute("data-manage")) manage();
     else if (b.getAttribute("data-again") === "state") start();
     else if (b.hasAttribute("data-again")) refresh();
-    else connect();
+    else choose();
   };
-  dg.onclick = function (e) { var t = e.target; if (t.closest("[data-x]")) dg.close(); else if (t.closest("[data-c]")) connect(); };
+  dg.onclick = function (e) {
+    var t = e.target, b;
+    if (t.closest("[data-x]")) dg.close(); else if (t.closest("[data-c]")) choose(); else if (t.closest("[data-manage]")) manage(); else if (t.closest("[data-file]")) file(); else if (t.closest("[data-hand]")) hand();
+    else if (b = t.closest("[data-b]")) open(b.getAttribute("data-b"));
+    else if (b = t.closest("[data-del]")) drop(b.getAttribute("data-del"));
+    else if (b = t.closest("[data-ed]")) { now = b.getAttribute("data-ed"); var k = bookOf(now); if (k && k.kind === "hand") hand(); else open(now); }
+  };
   window.addEventListener("resize", function () { if (S && !$("#app").hidden) chart(); });
 
   if (!A.signed()) refuse("signin"); else start();

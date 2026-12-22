@@ -2419,7 +2419,8 @@ def risk_data():
     return {"companies": companies, "files": files, "asof": last,
             "_cur": {s: c for s, c in curs.items() if c == "USD" or c in fx}, "_extra": extra,
             # each company's latest close, from which the forum's chart maker rebuilds its prices from the returns
-            "_last": {c["s"]: closes[c["s"]]["closes"][-1][1] for c in companies}}
+            "_last": {c["s"]: closes[c["s"]]["closes"][-1][1] for c in companies},
+            "_rates": {cur: closes[fx_symbol(cur)]["closes"][-1][1] for cur in fx}}   # units of each currency per dollar
 
 
 # The portfolio the analyser opens with: (symbol, weight in %). Those not in the data are left out.
@@ -4716,29 +4717,36 @@ def analyzer_summary_page():
 
 
 def monitor_page(risk, cal, docs):
-    """portfolio-monitor/: the reader's own Interactive Brokers account, read only (owner-approved mock,
-    22 Dec 2026: docs/proposals/portfolio-monitor.html). assets/monitor.js asks the Edge Function "monitor"
-    (supabase/functions/monitor, docs/monitor.sql) for the holdings; the function answers only the accounts in
-    monitor_testers. Nothing links here while it is a closed preview, and search engines are told to leave it."""
+    """portfolio-monitor/: the reader's own brokers, read only (owner-approved mocks, 22 Dec 2026:
+    docs/proposals/portfolio-monitor.html and portfolio-brokers.html). assets/monitor.js asks the Edge Function
+    "monitor" (supabase/functions/monitor, docs/monitor.sql) for the holdings, and assets/monitor-files.js reads a
+    broker's file in the browser; the function answers only the accounts in monitor_testers. Nothing links here while it is a closed preview, and search engines are told to leave it."""
     from lab_data import WORLD
     data = pf_data(risk) or {"companies": [], "files": {}}
+    last, isins = (risk or {}).get("_last") or {}, json.loads((ROOT / "data" / "isin.json").read_text(encoding="utf-8"))
     companies = []
     for c in data["companies"]:
         logo = None if co_slug(c["s"]) == "live" else co_logo(c["s"])
-        companies.append(dict(c, d=CO_NAMES.get(c["s"]) or co_short(c["n"]), **({"g": logo.suffix[1:]} if logo else {})))
+        # The last close; London's are in pence.
+        px = last.get(c["s"])
+        if px and c["u"] == "GBP" and c["s"].endswith(".L"):
+            px /= 100
+        companies.append(dict(c, d=CO_NAMES.get(c["s"]) or co_short(c["n"]), **({"g": logo.suffix[1:]} if logo else {}),
+                              **({"p": round(px, 4)} if px else {}), **({"i": isins[c["s"]]} if c["s"] in isins else {})))
     today = cal_today().isoformat()
     reports = {}
     for e in sorted((cal.get("events") or {}).values(), key=lambda e: e["date"]):
         if e.get("kind") == "earnings" and e.get("ticker") and e["date"] >= today:
             reports.setdefault(e["ticker"], [e["date"], int(e.get("status") == "estimated")])
     cfg = {"companies": companies, "files": data["files"], "bench": PF_BENCH, "world": WORLD if risk and WORLD in risk["_extra"] else "",
+           "asof": data.get("asof") or "", "rates": dict((risk or {}).get("_rates") or {}, USD=1),
            "reports": reports, "docs": [{"t": d["t"], "s": d["s"], "d": d["d"], "u": d["u"], **({"x": d["x"]} if d.get("x") else {})} for d in docs[:250]]}
     payload = json.dumps(cfg, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
     return shell("Portfolio monitor", "Your own portfolio beside Andra Markets' data. For information only, not investment advice.", f"""<main id="main" class="pm-page">
 <div class="pm" data-pm data-base="../" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
   <section class="gate" id="gate" aria-live="polite"><h1>Portfolio monitor</h1><p>Loading your portfolio.</p></section>
   <div class="app" id="app" hidden>
-    <div class="bar"><h1>Portfolio monitor</h1><span id="st" class="m" role="status"></span><button type="button" class="pbtn" id="re" hidden>Connect again</button><span class="g"></span><button type="button" class="lnk" id="up">Update</button><button type="button" class="lnk" id="hide">Hide amounts</button><button type="button" class="lnk" id="cn">Connection</button></div>
+    <div class="bar"><h1>Portfolio monitor</h1><span id="st" class="m" role="status"></span><button type="button" class="pbtn" id="re" hidden>Connect again</button><span class="g"></span><button type="button" class="lnk" id="up">Update</button><button type="button" class="lnk" id="hide">Hide amounts</button><button type="button" class="lnk" id="cn">Brokers</button></div>
     <dl class="kpi" id="kpi"></dl>
     <div class="l">
       <section aria-label="Chart"><div class="ph"><span id="ct" style="display:flex;gap:14px;align-items:center"></span><span class="lgd" id="key"></span><span class="g"></span><div class="seg" id="rg" role="group" aria-label="Range"></div></div><div class="pos" id="pos" hidden></div><div id="plot"></div></section>
@@ -4756,7 +4764,7 @@ def monitor_page(risk, cal, docs):
 </div>
 <script type="application/json" id="pm-data">{payload}</script>
 </main>""",
-                 home="../", base="../", path="portfolio-monitor/", scripts=("league-api.js", "monitor.js"),
+                 home="../", base="../", path="portfolio-monitor/", scripts=("league-api.js", "monitor-files.js", "monitor.js"),
                  footer=False, scene=False, index=False,
                  head=f'\n<link rel="stylesheet" href="../assets/monitor.css?v={ver("monitor.css")}">')
 

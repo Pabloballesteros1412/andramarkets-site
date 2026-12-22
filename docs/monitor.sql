@@ -1,7 +1,7 @@
--- Andra Markets Portfolio monitor (portfolio-monitor/): the reader's own broker account, read only.
+-- Andra Markets Portfolio monitor (portfolio-monitor/): the reader's own brokers, read only.
 -- Kept here so the database can be rebuilt. Safe to run again.
 --
--- The page talks only to the Edge Function "monitor" (supabase/functions/monitor). Both tables have row
+-- The page talks only to the Edge Function "monitor" (supabase/functions/monitor). The tables have row
 -- level security and no policy, and the three functions below answer only the service role, so no reader's
 -- browser can reach a key or another reader's holdings. The key itself (Interactive Brokers' Flex token,
 -- which can fetch reports and nothing else) is kept encrypted in Supabase Vault, never in a table here, and
@@ -73,3 +73,17 @@ revoke all on function public.monitor_keep(uuid, text, text), public.monitor_key
 grant execute on function public.monitor_keep(uuid, text, text), public.monitor_key(uuid) to service_role;
 grant select, insert, update, delete on public.monitor_links to service_role;
 grant select on public.monitor_testers to service_role;
+
+-- The other brokers: what the reader read from a broker's file, or wrote by hand. The file is never sent here.
+create table if not exists public.monitor_books (
+  user_id uuid not null references auth.users(id) on delete cascade,
+  broker text not null check (char_length(broker) between 1 and 40),
+  kind text not null check (kind in ('file', 'hand')),
+  added_at timestamptz not null default now(),
+  changed_at timestamptz not null default now(),
+  book jsonb not null check (octet_length(book::text) <= 400000),
+  primary key (user_id, broker)
+);
+alter table public.monitor_books enable row level security;
+revoke all on public.monitor_books from anon, authenticated;
+grant select, insert, update, delete on public.monitor_books to service_role;

@@ -1,17 +1,21 @@
 // Andra Markets Portfolio monitor: the Edge Function "monitor" of the project's Supabase.
 //
 // It reads a reader's Interactive Brokers account through the Flex Web Service, which returns reports the
-// reader defined at IBKR and takes no orders. docs/monitor.sql holds the tables and the key's vault.
+// reader defined at IBKR and takes no orders, and keeps what the reader took from another broker's file or
+// wrote by hand (the file itself is read in the browser and never sent). docs/monitor.sql holds the tables.
 //
-//   {action: "state"}                      what is kept: the connection and the last report
+//   {action: "state"}                      what is kept: the connection, the last report and the other brokers
 //   {action: "connect", token, query}      try a key and a query, and keep them if IBKR takes them
 //   {action: "refresh"}                    ask IBKR for a new report
 //   {action: "disconnect"}                 delete the connection, its key and its report
+//   {action: "save", broker, kind, book}   keep another broker's holdings, in place of what it had
+//   {action: "delete", broker}             delete them
 //
 // Deployed with JWT verification off: the function checks the reader's token itself.
 // The key travels to IBKR in the address, as IBKR requires: never log an address or a fetch error here.
 import { createClient } from "jsr:@supabase/supabase-js@2";
 import { answer, read } from "./flex.js";
+import { brokerName, clean } from "./book.js";
 
 const FLEX = "https://ndcdyn.interactivebrokers.com/AccountManagement/FlexWebService/";
 const CORS = {
@@ -49,6 +53,7 @@ Deno.serve(async (req: Request) => {
   if (req.method !== "POST") return json({ error: "method" }, 405);
   const auth = req.headers.get("Authorization") || "";
   if (!auth.startsWith("Bearer ")) return json({ error: "signin" }, 401);
+  if (+(req.headers.get("content-length") || 0) > 400000) return json({ error: "size" }, 413);
   let b: Record<string, unknown> = {};
   try { b = (await req.json()) || {}; } catch (_) { /* no body */ }
 
@@ -62,8 +67,9 @@ Deno.serve(async (req: Request) => {
 
   const state = async (extra = {}) => {
     const { data: l, error } = await db.from("monitor_links").select("connected_at, read_at, tried_at, problem, snapshot").eq("user_id", uid).maybeSingle();
-    if (error) return json({ error: "server" }, 500);
-    return json({ link: l ? { connected: l.connected_at, read: l.read_at, tried: l.tried_at, problem: l.problem } : null, snap: l?.snapshot || null, ...extra });
+    const { data: books, error: e2 } = await db.from("monitor_books").select("broker, kind, changed_at, book").eq("user_id", uid).order("added_at");
+    if (error || e2) return json({ error: "server" }, 500);
+    return json({ books: books.map((k) => ({ n: k.broker, kind: k.kind, on: k.changed_at, book: k.book })), link: l ? { connected: l.connected_at, read: l.read_at, tried: l.tried_at, problem: l.problem } : null, snap: l?.snapshot || null, ...extra });
   };
   const settle = async (token: string, ref: string) => {
     const r = await report(token, ref) as { snap?: unknown; problem?: string; missing?: string[] };
@@ -75,6 +81,19 @@ Deno.serve(async (req: Request) => {
   if (b.action === "state") return state();
   if (b.action === "disconnect") {
     const { error } = await db.from("monitor_links").delete().eq("user_id", uid);
+    return error ? json({ error: "server" }, 500) : state();
+  }
+  if (b.action === "save") {
+    const broker = brokerName(b.broker), book = clean(b.book), kind = b.kind === "file" ? "file" : "hand";
+    if (!broker || !book) return json({ error: "book" }, 400);
+    const { data: had, error: e1 } = await db.from("monitor_books").select("broker").eq("user_id", uid);
+    if (e1) return json({ error: "server" }, 500);
+    if (had.length >= 20 && !had.some((k) => k.broker === broker)) return json({ error: "many" }, 400);
+    const { error } = await db.from("monitor_books").upsert({ user_id: uid, broker, kind, book, changed_at: new Date().toISOString() });
+    return error ? json({ error: "server" }, 500) : state();
+  }
+  if (b.action === "delete") {
+    const { error } = await db.from("monitor_books").delete().eq("user_id", uid).eq("broker", brokerName(b.broker));
     return error ? json({ error: "server" }, 500) : state();
   }
   if (b.action === "connect") {
