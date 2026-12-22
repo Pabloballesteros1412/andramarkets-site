@@ -7,8 +7,8 @@ cookie, a vendor or the newsletter changes, change the privacy policy too.
 Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
-LEGAL_UPDATED = "2026-12-09"
-PRIVACY_UPDATED = "2026-12-16"
+LEGAL_UPDATED = "2026-12-22"
+PRIVACY_UPDATED = "2026-12-22"
 
 LEGAL = [
     ("publisher", "Who publishes this site",
@@ -139,10 +139,8 @@ LEGAL = [
      "without notice when a rule is clearly broken. To ask about a decision, or to report something unlawful, write to the address in Who publishes this site.</p>"),
     ("links", "Links to other websites",
      "<p>The site links to third-party websites, such as data publishers and the Andra Markets pages on "
-     "LinkedIn and TikTok. The only third-party content it embeds is TradingView's market widgets, on the "
-     "Live Markets page, in the tape on the home page, on the pages of Crypto and, when you open it, in the Connections panel of "
-     "the Hedge Fund Data screens, and the satellite imagery of NASA and Esri under the maps of those "
-     "screens. Andra Markets is not responsible for "
+     "LinkedIn and TikTok. The only third-party content it embeds is the satellite imagery of NASA and Esri under the maps of the "
+     "Hedge Fund Data screens. Andra Markets is not responsible for "
      "the content or practices of other websites, which are governed by their own terms.</p>"),
 
     ("liability", "Limitation of liability",
@@ -264,19 +262,7 @@ PRIVACY = [
      "Spanish Law 34/2002 (LSSI) exempts from consent. You can clear it in your browser settings at any "
      "time; the site keeps working, and only your progress, results, interview reports kept on this device, saved layouts, paper fund, tracker "
      "entries, your CV and your answer to the cookie notice are reset.</p>"
-     "<p><b>What needs your consent.</b> Content that may keep cookies which are not necessary is not "
-     "exempt, so the site asks first. On your first visit a notice at the foot of the screen offers "
-     "Accept, Decline and Choose, with the same weight, and nothing below is loaded until you allow "
-     "it:</p>"
-     "<ul class=\"ruled\">"
-     "<li><b>Live quotes</b>: TradingView's widgets, which may keep TradingView's own cookies or storage "
-     "inside their frames (see Hosting and service providers, below). Until you allow them no page "
-     "connects to TradingView, and the places where its quotes and charts would be stay empty.</li>"
-     "</ul>"
-     "<p>Declining costs you nothing else: every other page and tool works the same. You can change your "
-     "answer at any time under <a href=\"#storage\" data-ck-open>Cookie settings</a>, at the foot of every "
-     "page, as easily as you gave it. Turning something off takes it out of the page you are on at "
-     "once.</p>"),
+     "<p><b>What needs your consent.</b> Nothing: no page loads content that keeps cookies which are not necessary.</p>"),
 
     ("hosting", "Hosting and service providers",
      "<ul class=\"ruled\">"
@@ -315,18 +301,10 @@ PRIVACY = [
      "behind the company pages. When you look up a company, the ticker or the words you type in the search "
      "box are passed to Finnhub and Financial Modeling Prep to fetch its figures; no personal data is sent "
      "to them. Cloudflare processes your IP address to deliver the response and to limit excessive "
-     "requests; Andra Markets keeps no log of it.</li>"
-     "<li><b>TradingView</b> (TradingView, Inc., United States) supplies the live quotes, charts, "
-     "heatmaps, company figures, screener, quotes table, world economy map and headlines on the <a href=\"../live-markets/\">Live Markets</a> page, the tape of quotes on the "
-     "home page, and the map of coins and the live charts on the pages of <a href=\"../crypto/\">Crypto</a>. They are TradingView's own widgets, loaded from TradingView into frames on those "
-     "pages, and only once you have allowed Live quotes in the cookie notice: your browser then connects to TradingView when you open one of them, and it receives your IP "
-     "address, your browser and device type and the address of the page, and may keep its own cookies or "
-     "storage inside its frames, under <a href=\"https://www.tradingview.com/privacy-policy/\" "
-     "rel=\"noopener nofollow\">TradingView's privacy policy</a>. Andra Markets sends TradingView nothing "
-     "about you and cannot read what its frames keep. The screens of Hedge Fund Data load one TradingView "
-     "chart, in a frame, only when you open their Connections panel and have allowed Live quotes, and it is removed when you close the "
-     "panel; for a company, that panel also asks the data service above for the week's headlines by "
-     "ticker. No other page loads anything from TradingView.</li>"
+     "requests; Andra Markets keeps no log of it. The same service gives the live prices, candles and headlines of "
+     "<a href=\"../live-markets/\">Live Markets</a>, the tape on the home page, the live charts of <a href=\"../crypto/\">Crypto</a> and the "
+     "chart in Connections: it asks Yahoo Finance for them itself, by symbol, so your browser never connects to Yahoo and Yahoo "
+     "receives nothing about you.</li>"
      "<li><b>mempool.space and Binance</b> supply the live data of two pages of Crypto. On "
      "<a href=\"../crypto/pulse/\">Pulse</a> your browser asks mempool.space's public API (The Mempool Open "
      "Source Project) for Bitcoin's queue of transactions and its latest blocks every few seconds while the page is "
@@ -400,7 +378,7 @@ PRIVACY_ANALYTICS = {
         "totals, such as how many times a page was viewed, which site visitors came from and from which "
         "countries, never who you are.</p>"),
     "hosting": (
-        "requests; Andra Markets keeps no log of it.</li>",
+        "receives nothing about you.</li>",
         "<li><b>Cloudflare Web Analytics</b> (Cloudflare, Inc., United States) counts the site's visits. When "
         "a page opens, a small script from Cloudflare sends it the page's address, the address of the page "
         "you came from, your browser and device type and how long the page took to load. Cloudflare uses "
@@ -429,17 +407,26 @@ PRIVACY_GA = {
         "<p>Andra Markets sets no cookies. A few features",
         "<p>Andra Markets sets cookies only if you allow Measurement in the cookie notice (see What needs "
         "your consent, below). Besides those, a few features"), (
-        "would be stay empty.</li>",
-        "would be stay empty.</li>"
+        "<p><b>What needs your consent.</b> Nothing: no page loads content that keeps cookies which are not necessary.</p>",
+        "<p><b>What needs your consent.</b> Content that may keep cookies which are not necessary is not "
+        "exempt, so the site asks first. On your first visit a notice at the foot of the screen offers "
+        "Accept, Decline and Choose, with the same weight, and nothing below is loaded until you allow "
+        "it:</p>"
+        "<ul class=\"ruled\">"
         "<li><b>Measurement</b>: Google Analytics. If you allow it, a script from Google sets the cookies "
         "<b>_ga</b> and <b>_ga_</b> followed by the site's identifier, which hold a random number that tells "
         "one browser from another and last up to two years, and reports to Google the pages you open, the "
         "page you came from, your browser and device type and your approximate location. It shows us how "
         "many readers come back, how they arrive and which pages they read. We send Google nothing from "
         "your account, and its signals for advertising and for personalised advertising are switched off. "
-        "If you turn Measurement off, these cookies are deleted.</li>")],
+        "If you turn Measurement off, these cookies are deleted.</li>"
+        "</ul>"
+        "<p>Declining costs you nothing else: every other page and tool works the same. You can change your "
+        "answer at any time under <a href=\"#storage\" data-ck-open>Cookie settings</a>, at the foot of every "
+        "page, as easily as you gave it. Turning something off takes it out of the page you are on at "
+        "once.</p>")],
     "hosting": [(
-        "<li><b>TradingView</b> (TradingView, Inc., United States) supplies",
+        "<li><b>mempool.space and Binance</b> supply",
         "<li><b>Google Analytics</b> (Google Ireland Limited, Ireland; Google LLC, United States) measures "
         "the site's visits, only if you allow Measurement in the cookie notice. Your browser then connects "
         "to Google, which receives your IP address to deliver the script and to place the visit roughly on "
@@ -447,5 +434,5 @@ PRIVACY_GA = {
         "kept for at most 14 months, under <a href=\"https://policies.google.com/privacy\" "
         "rel=\"noopener nofollow\">Google's privacy policy</a>. Without your consent no page connects to "
         "Google Analytics.</li>"
-        "<li><b>TradingView</b> (TradingView, Inc., United States) supplies")],
+        "<li><b>mempool.space and Binance</b> supply")],
 }

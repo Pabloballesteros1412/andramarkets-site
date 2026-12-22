@@ -1,7 +1,7 @@
 /* Connections (owner-approved mock, 28 Nov 2026; DESIGN.md, Connections): for the subject in front of the reader,
    what the rest of Andra Markets shows about it. On Live Markets it is a section under the chart that follows the
    chart's symbol; on the screens of Hedge Fund Data it is a panel opened from the bar (or the key C) beside the
-   screen, with TradingView's chart of the subject. The figures come from hedge-fund-data/cx.js, written at build
+   screen, with the site's own chart of the subject (assets/live-chart.js). The figures come from hedge-fund-data/cx.js, written at build
    by tools/connections.py; a company's headlines come from the site's profile API. Measured figures only, each
    with its date and its section: nothing here is a conclusion or a forecast. */
 (function () {
@@ -36,7 +36,7 @@ function research(t) { const r = t.res;
 function markets(t) { const m = t.mk; if (!m || !m.rows.length) return "";
   const sgn = (x, bp) => Math.abs(x) < .005 ? (bp ? "0bp" : "0%") : mv(x, sign(x) + Math.abs(x).toFixed(bp ? 0 : 2) + (bp ? "bp" : "%"));
   return `<h3 class="cx-h" id="cx-mk">In Markets<small>at the close, ${day(m.d)}</small><a href="${base}live-markets/">Live Markets &#8594;</a></h3><table class="cx-t k"><thead><tr><th scope="col">Market</th><th scope="col" class="num">Last</th><th scope="col" class="num last">On the day</th></tr></thead><tbody>${m.rows.map(x => `<tr><th scope="row">${esc(x.l)}</th><td class="num"><b>${x.v.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: x.v < 10 ? 3 : 2})}${x.bp ? "%" : ""}</b></td><td class="num last">${sgn(x.c, x.bp)}</td></tr>`).join("")}</tbody></table>${m.said ? `<p class="cx-said"><b>Close note, ${day(m.d)}.</b> ${esc(m.said)} <a href="${base}reports/${esc(m.d)}/">Read the note &#8594;</a></p>` : ""}`; }
-function news(t) { return `<h3 class="cx-h" id="cx-nw">News${t.news ? `<small>the past week</small><a href="${base}companies/go/?x=${esc(t.tv.split(":")[0])}&amp;s=${esc(t.news)}">Companies, ${esc(t.news)} &#8594;</a>` : `<small>none for this subject</small>`}</h3>${t.news ? `<ul class="cx-news" data-news="${esc(t.news)}"><li class="cx-mut">Loading the week's headlines.</li></ul>` : `<p class="cx-note">The site's news feed covers US-listed companies only. Each company in the table above has its headlines on its own page.</p>`}`; }
+function news(t) { return `<h3 class="cx-h" id="cx-nw">News${t.news ? `<small>the past week</small><a href="${base}companies/go/?x=${esc(t.x)}&amp;s=${esc(t.news)}">Companies, ${esc(t.news)} &#8594;</a>` : `<small>none for this subject</small>`}</h3>${t.news ? `<ul class="cx-news" data-news="${esc(t.news)}"><li class="cx-mut">Loading the week's headlines.</li></ul>` : `<p class="cx-note">The site's news feed covers US-listed companies only. Each company in the table above has its headlines on its own page.</p>`}`; }
 function nav(t) { const all = t.groups.flatMap(g => g.rows); return `<nav class="cx-nav" aria-label="In this panel"><a href="#cx-alt">Alternative data <b>${all.length}</b></a>${t.co.length ? `<a href="#cx-co">${esc(t.cn.replace(/^(The|Its) /, "").replace(/^./, c => c.toUpperCase()))} <b>${t.co.length}</b></a>` : ""}<a href="#cx-res">Research <b>${t.res.lib.length + t.res.nn}</b></a>${t.mk && t.mk.rows.length ? `<a href="#cx-mk">Markets <b>${t.mk.rows.length}</b></a>` : ""}<a href="#cx-nw">News</a><span>Each figure carries its own date. Nothing here is a forecast.</span></nav>`; }
 function chooser(id) { const kinds = []; Object.entries(CX.subjects).forEach(([k, s]) => { let g = kinds.find(x => x[0] === s.kind); if (!g) kinds.push(g = [s.kind, []]); g[1].push([k, s.title]); });
   return `<label class="cx-pick"><span>Subject</span><select aria-label="Subject">${kinds.map(([n, l]) => `<optgroup label="${esc(n)}">${l.map(([k, tt]) => `<option value="${k}"${k === id ? " selected" : ""}>${esc(tt)}</option>`).join("")}</optgroup>`).join("")}</select></label>`; }
@@ -55,13 +55,13 @@ function wire(el, id) {
 function subjectHere() { const k = document.documentElement.dataset.cx; return (k && CX.from[k]) || CX.from["page:" + page] || Object.keys(CX.subjects)[0]; }
 function show(id) { const t = CX.subjects[id]; if (!t) return; cur = id;
   if (inline) { inline.hidden = false; inline.innerHTML = `<div class="cx__head"><h2>${esc(t.title)}: what the rest of Andra Markets shows</h2><p>${dayY(CX.asof)}. Each section leads to its own page.</p></div>${nav(t)}<div id="cx-alt"></div>${monitor(t)}${companies(t)}<div class="cx-two"><div>${research(t)}</div><div>${markets(t)}</div></div>${news(t)}${FOOT}`; wire(inline, id); return; }
-  panel.querySelector(".cx-dr__in").innerHTML = `<h2>${esc(t.title)}</h2><p class="cx-sub">What the rest of Andra Markets shows, ${dayY(CX.asof)}</p>${chooser(id)}<div class="cx-chart"><p>${esc(t.tvn || t.title)}: TradingView's chart loads here</p></div><p class="cx-by"><a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank">${esc(t.tvn || t.title)}, chart by TradingView</a></p>${nav(t)}<div id="cx-alt"></div>${monitor(t)}${companies(t)}${research(t)}${markets(t)}${news(t)}${FOOT}`;
-  const box = panel.querySelector(".cx-chart");
-  // TradingView's chart only for a reader who allowed it in the cookie notice (assets/consent.js)
-  if (!(window.AndraConsent && AndraConsent.has("tv"))) { box.innerHTML = `<p>The chart is TradingView's, which may set its own cookies. <a href="${base}privacy/#storage" data-ck-allow="tv">Show it</a></p>`; wire(panel, id); panel.scrollTop = 0; return; }
-  const f = document.createElement("iframe"); f.title = "TradingView chart of " + (t.tvn || t.title); f.loading = "lazy"; f.referrerPolicy = "no-referrer";
-  f.src = "https://s.tradingview.com/widgetembed/?symbol=" + encodeURIComponent(t.tv) + "&interval=D&theme=dark&style=2&hide_top_toolbar=1&hide_legend=0&saveimage=0&locale=en"; f.onload = () => { const p = box.querySelector("p"); if (p) p.hidden = true; }; box.appendChild(f);
+  panel.querySelector(".cx-dr__in").innerHTML = `<h2>${esc(t.title)}</h2><p class="cx-sub">What the rest of Andra Markets shows, ${dayY(CX.asof)}</p>${chooser(id)}<div class="cx-chart"></div><p class="cx-by"><span>${esc(t.yn || t.title)}</span>. <span>Prices: Yahoo Finance.</span></p>${nav(t)}<div id="cx-alt"></div>${monitor(t)}${companies(t)}${research(t)}${markets(t)}${news(t)}${FOOT}`;
+  if (window.AndraLive && !AndraLive.api) AndraLive.api = CX.api;
+  stopChart(); chart = window.AndraChart ? AndraChart(panel.querySelector(".cx-chart"), {s: t.y, name: t.yn || t.title, range: "1Y", type: "Line", plain: true}) : null;
   wire(panel, id); panel.scrollTop = 0; }
+
+let chart = null;
+function stopChart() { if (chart) { chart.stop(); chart = null; } }
 
 function load(then) { if (CX) return then(); if (asked) return asked.push(then); asked = [then];
   const s = document.createElement("script"); s.src = base + "hedge-fund-data/cx.js?d=" + new Date().toISOString().slice(0, 10);
@@ -69,17 +69,17 @@ function load(then) { if (CX) return then(); if (asked) return asked.push(then);
 function fail() { if (inline) inline.hidden = true; if (panel) panel.querySelector(".cx-dr__in").innerHTML = `<h2>Connections</h2><p class="cx-sub">The figures did not load. Try again in a moment.</p>`; asked = null; }
 
 if (inline) {
-  // Live Markets: follow the chart's symbol (assets/markets.js announces each change).
-  const at = sym => load(() => { const id = CX.from["tv:" + sym]; if (id) show(id); else { inline.hidden = true; cur = null; } });
+  // Live Markets: follow the chart's symbol (assets/live-markets.js announces each change).
+  const at = sym => load(() => { const id = CX.from["y:" + sym]; if (id) show(id); else { inline.hidden = true; cur = null; } });
   document.addEventListener("andra:symbol", e => at(e.detail));
-  const main = document.querySelector("[data-tv-main]"); if (main && main.getAttribute("data-tv-symbol")) at(main.getAttribute("data-tv-symbol"));
+  const main = document.querySelector(".lv"); if (main && main.getAttribute("data-symbol")) at(main.getAttribute("data-symbol"));
 } else {
   // In a shadow root: the screens style every table and heading of their page, and none of that belongs here.
-  const host = document.createElement("div"), sh = host.attachShadow({mode: "open"}), sheet = document.querySelector('link[href*="connections.css"]');
-  sh.innerHTML = `<link rel="stylesheet" href="${esc(sheet ? sheet.href : base + "assets/connections.css")}"><div class="cx-root"><aside class="cx-dr" id="cx-dr" role="dialog" aria-label="Connections" hidden tabindex="-1"><div class="cx-dr__top"><span>Connections, from ${esc(NAMES[page] || "this screen")}</span><button class="cx-act" type="button" data-close>Close</button></div><div class="cx-dr__in"><p class="cx-sub">Loading.</p></div></aside></div>`;
+  const host = document.createElement("div"), sh = host.attachShadow({mode: "open"}), sheet = document.querySelector('link[href*="connections.css"]'), live = document.querySelector('link[href*="assets/live.css"]');
+  sh.innerHTML = `<link rel="stylesheet" href="${esc(sheet ? sheet.href : base + "assets/connections.css")}"><link rel="stylesheet" href="${esc(live ? live.href : base + "assets/live.css")}"><div class="cx-root"><aside class="cx-dr" id="cx-dr" role="dialog" aria-label="Connections" hidden tabindex="-1"><div class="cx-dr__top"><span>Connections, from ${esc(NAMES[page] || "this screen")}</span><button class="cx-act" type="button" data-close>Close</button></div><div class="cx-dr__in"><p class="cx-sub">Loading.</p></div></aside></div>`;
   document.body.appendChild(host); panel = sh.querySelector(".cx-dr");
   opener = document.createElement("button"); opener.type = "button"; opener.className = "cx-open"; opener.textContent = "Connections"; opener.title = "What the rest of Andra Markets shows about this (C)"; opener.setAttribute("aria-controls", "cx-dr"); opener.setAttribute("aria-expanded", "false"); bar.appendChild(opener);
-  const close = () => { panel.hidden = true; opener.setAttribute("aria-expanded", "false"); document.documentElement.classList.remove("cx-on"); panel.querySelectorAll("iframe").forEach(f => f.remove()); opener.focus(); };
+  const close = () => { panel.hidden = true; opener.setAttribute("aria-expanded", "false"); document.documentElement.classList.remove("cx-on"); stopChart(); opener.focus(); };
   const open = () => { panel.hidden = false; opener.setAttribute("aria-expanded", "true"); document.documentElement.classList.add("cx-on"); panel.focus(); load(() => show(subjectHere())); };
   opener.onclick = () => panel.hidden ? open() : close();
   panel.querySelector("[data-close]").onclick = close;

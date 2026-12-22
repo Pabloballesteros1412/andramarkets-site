@@ -8,48 +8,53 @@ table of seats below it). Then the table of the hundred largest coins by market 
 .cache/crypto/crypto.json (tools/crypto_data.py, CoinGecko). Without the script or WebGL, the page is the two tables.
 """
 import datetime as dt
+import html
 import json
 import re
 
-from page_live_markets import slot as tv_slot
+import live_page_data
 
 MINUS = "−"
 SEATS_SHOWN = 12  # countries in the table of seats under the globe; the globe draws them all
 LEDE = "Where the coins trade, and what they are worth."
 
 
-# ---- TradingView, live (owner-approved sketch, 5 Dec 2026: docs/proposals/crypto-live.html) ------------------------
-# Prices carries TradingView's map of the coins, and Bitcoin and each coin a "Live" chart in candles (the tape of
-# coins under the header was taken out at the owner's request, 6 Dec 2026). Nothing of TradingView's loads until the
-# reader allows it in the cookie notice (assets/markets.js); until then every place of it is put away
-# (html:not(.ck-tv) .cs-tv in assets/markets.css). The build admits TradingView in a page's policy only where
-# assets/markets.js is (TV_MARK).
-
-def tv_symbol(c):
-    """TradingView's own index of a coin against the dollar (CRYPTO:ETHUSD), which it keeps for the large coins."""
-    return f"CRYPTO:{re.sub(r'[^A-Z0-9]', '', c['symbol'].upper())}USD"
-
+# ---- Live (owner, 5 Dec 2026; drawn by the site itself since 22 Dec 2026) ------------------------------------------
+# Prices opens on a map of the coins, and Bitcoin and each coin on a "Live" chart in candles. The prices come through the
+# site's API from Yahoo Finance, only for the coins tools/live_data.py matched there by price; the rest keep CoinGecko's
+# figures on the map and have no Live chart. (No tape of coins under the header: owner, 6 Dec 2026.)
 
 def cshell(site, body, base, scripts=(), head="", **kw):
-    """site.shell for a page of the group, with TradingView's script and sheet where the page holds one of its widgets."""
-    if 'data-tv="' in body:
-        scripts = ("markets-config.js", "markets.js") + tuple(scripts)
-        head += f'\n<link rel="stylesheet" href="{base}assets/markets.css?v={site.ver("markets.css")}">'
+    """site.shell for a page of the group, with the scripts and sheet of the live prices where the page holds them."""
+    if "data-live-api=" in body:
+        scripts = ("live-core.js", *(("live-chart.js",) if "data-live-chart=" in body else ()), *(("live-map.js",) if 'id="coin-map"' in body else ())) + tuple(scripts)
+        head += f'\n<link rel="stylesheet" href="{base}assets/live.css?v={site.ver("live.css")}">'
     return site.shell(body=body, base=base, scripts=scripts, head=head, **kw)
 
 
-def tv_live(c, slot_id, cls="fr__panel"):
-    """Bitcoin's and a coin's "Live": TradingView's chart in candles, with the page's own range chips."""
-    if c.get("stable"):
+def live_chart(site, c, slot_id, cls="fr__panel"):
+    """Bitcoin's and a coin's "Live": the site's own candles, with the page's range chips."""
+    symbol = (live_page_data.load(site)[1].get("coins") or {}).get(c["id"])
+    if c.get("stable") or not symbol:
         return ""
-    ranges = "".join(f'<button type="button" class="chip" data-r="{r}" aria-pressed="{"true" if r == "1D" else "false"}">{t}</button>'
-                     for r, t in (("1D", "1D"), ("1M", "1M"), ("3M", "3M"), ("12M", "1Y"), ("60M", "5Y"), ("ALL", "All")))
+    ranges = "".join(f'<button type="button" class="chip" data-r="{r}" aria-pressed="{"true" if r == "1D" else "false"}">{r}</button>'
+                     for r in ("1D", "1M", "3M", "1Y", "5Y", "All"))
     head = (f'<div class="fr__ph"><h2 id="{slot_id}-h">Live</h2></div>' if cls else f'<h2 id="{slot_id}-h">Live</h2>')
-    return (f'<section class="{cls + " " if cls else ""}cs-tv cs-live" aria-labelledby="{slot_id}-h">{head}'
+    return (f'<section class="{cls + " " if cls else ""}cs-live" aria-labelledby="{slot_id}-h" data-live-api="{html.escape(site.PROFILE_API)}">{head}'
             f'<div class="cs-live__in"><div class="dd__ctl cs-live__r"><div class="dd__cgroup"><span class="cl__glabel" id="{slot_id}-r">Range</span>'
-            f'<div class="filters dd__ranges" role="group" aria-labelledby="{slot_id}-r" data-tv-ranges="{slot_id}">{ranges}</div></div></div>'
-            + tv_slot("candles", "Candles, live, from TradingView", f' id="{slot_id}" data-tv-symbol="{tv_symbol(c)}" data-tv-range="1D"')
-            + "</div></section>")
+            f'<div class="filters dd__ranges" role="group" aria-labelledby="{slot_id}-r" data-live-ranges="{slot_id}">{ranges}</div></div></div>'
+            f'<div id="{slot_id}" data-live-chart="{html.escape(symbol)}" data-name="{html.escape(c["name"])}"></div>'
+            f'<p class="co-src">Yahoo Finance, every minute while the page is open. Times in UTC.</p></div></section>')
+
+
+def coin_map(site):
+    """Prices' "Live": every coin of the table as a tile, coloured by its last 24 hours (assets/live-map.js)."""
+    coins = live_page_data.coins(site, "../../")
+    q = live_page_data.load(site)[1].get("q") or {}
+    sheets, logos = live_page_data.logos(site, ["coin:" + c[0] for c in coins])
+    data = {"coins": coins, "sheets": sheets, "logos": logos, "q": {c[7]: q[c[7]] for c in coins if c[7]}}
+    return (f'<div id="coin-map" data-live-api="{html.escape(site.PROFILE_API)}" role="group" aria-label="The coins by market value"></div>'
+            f'<div class="lh-key" id="coin-map-key" aria-hidden="true"></div><script type="application/json" id="coin-map-data">{live_page_data.dumps(data)}</script>')
 
 
 def load(site):
@@ -410,8 +415,8 @@ def prices_page(site, d, when):
       <p class="note__meta"><span>CoinGecko</span><span>Updated {when}</span><span>Refreshed at every deploy</span></p>
     </header>
     <div class="dd__main fr__main">
-      <section class="fr__panel cs-tv cs-map" aria-labelledby="mk-live-h"><div class="fr__ph"><h2 id="mk-live-h">Live</h2></div><p class="fr__intro">Every coin TradingView follows, each as large as its market value, in green or red by its change over 24 hours.</p>
-        {tv_slot("cryptomap", "The coins by market value, live, from TradingView")}</section>
+      <section class="fr__panel cs-map" aria-labelledby="mk-live-h"><div class="fr__ph"><h2 id="mk-live-h">Live</h2></div><p class="fr__intro">The hundred largest coins, larger with their market value, in green or red by their change over 24 hours. Their sizes are on a compressed scale, so the smaller ones can be seen.</p>
+        {coin_map(site)}<p class="fr__src">Market values: CoinGecko, {when}. Prices: Yahoo Finance, every minute, for the coins it follows; CoinGecko for the rest.</p></section>
       <section class="fr__panel" aria-labelledby="mk-market-h"><div class="fr__ph"><h2 id="mk-market-h">The market</h2></div><p class="fr__intro">The whole crypto market, {big(total)}, and who holds what share of it.</p>
         <div class="mk-bars">{bars}</div><p class="fr__src">CoinGecko, {when}: the market value of every coin it lists. Stablecoins are coins held to a currency (or to gold).</p></section>
       <section class="fr__panel mk-moves" aria-labelledby="mk-moves-h"><div class="fr__ph"><h2 id="mk-moves-h">Moves</h2></div><p class="fr__intro">The thirty largest coins over a day, a week, a month and a year. The deeper the tint, the larger the move against the others in its column.</p>
@@ -482,7 +487,7 @@ def bitcoin_page(site, d, h, mk=None):
       <p class="note__meta"><span>Coin Metrics, CoinGecko, mempool.space{", Yahoo Finance" if mk else ""}</span><span>Updated {when}</span><span>Refreshed at every deploy</span></p>
 {mk["race"] if mk else ""}    </header>
     <div class="dd__main fr__main btc">
-      {tv_live(btc, "btc-live")}
+      {live_chart(site, btc, "btc-live")}
       <div class="fr__range dd__ctl" hidden><div class="dd__cgroup"><span class="cl__glabel" id="btc-range-l">Range</span>
         <div class="filters dd__ranges" role="group" aria-labelledby="btc-range-l">{"".join(f'<button type="button" class="chip" data-range="{r}" aria-pressed="{"true" if r == "Max" else "false"}">{r}</button>' for r in ("1M", "3M", "1Y", "4Y", "Max"))}</div></div>
         <div class="dd__cgroup"><span class="cl__glabel" id="btc-scale-l">Scale</span><div class="filters dd__ranges" role="group" aria-labelledby="btc-scale-l"><button type="button" class="chip" data-scale="lin" aria-pressed="true">Dollars</button><button type="button" class="chip" data-scale="log" aria-pressed="false">Log</button></div></div></div>
@@ -774,7 +779,7 @@ def coin_pages(site, d, btc_hist, when, today):
     </header>
     <aside class="report__side dd__side" aria-labelledby="side-title"><h2 class="report__side-title" id="side-title">Key figures</h2><ul class="kpi">{side}</ul><p class="report__src">CoinGecko, {when}.</p></aside>
     <div class="page__body co__body dd__main btc">
-      {tv_live(c, "co-live", "")}
+      {live_chart(site, c, "co-live", "")}
       <section aria-labelledby="cp-h"><h2 id="cp-h">Price</h2><p>{nm} in US dollars, every day since {since}{"" if full else ", as far back as CoinGecko gives without a key"}.</p>
         <div class="fr__range dd__ctl" hidden><div class="dd__cgroup"><span class="cl__glabel" id="cr-l">Range</span><div class="filters dd__ranges" role="group" aria-labelledby="cr-l">{"".join(f'<button type="button" class="chip" data-range="{r}" aria-pressed="{"true" if r == "Max" else "false"}">{r}</button>' for r in ("1M", "3M", "1Y", "4Y", "Max"))}</div></div>
         <div class="dd__cgroup"><span class="cl__glabel" id="cs-l">Scale</span><div class="filters dd__ranges" role="group" aria-labelledby="cs-l"><button type="button" class="chip" data-scale="lin" aria-pressed="true">Dollars</button><button type="button" class="chip" data-scale="log" aria-pressed="false">Log</button></div></div></div>

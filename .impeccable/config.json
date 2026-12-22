@@ -106,7 +106,7 @@
           "docs/proposals/crypto-live.html"
         ],
         "createdAt": "2026-12-05T21:32:35.655Z",
-        "reason": "Mock of TradingView's ticker tape widget, which scrolls on its own; the same tape is already on Live Markets (DESIGN.md, Homepage tape)"
+        "reason": "Mock of a ticker tape, which scrolls on its own; the same tape is already on Live Markets (DESIGN.md, Homepage tape)"
       },
       {
         "rule": "dark-glow",

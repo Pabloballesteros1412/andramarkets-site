@@ -119,7 +119,7 @@ def page_json_chunks():
 
 def page_chunks(html):
     names = [m.group(1).replace("/", "_") for m in i18n.SCRIPT_SRC.finditer(html)]
-    return [n for n in dict.fromkeys(names) if n not in i18n.GLOBAL_SCRIPTS and n != "markets-config.js"]
+    return [n for n in dict.fromkeys(names) if n not in i18n.GLOBAL_SCRIPTS]
 
 
 def harvest(lang="es"):

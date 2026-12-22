@@ -31,10 +31,10 @@ Break into Wall Street, a careers guide. Videos stay on
 TikTok and LinkedIn: the site links to them and embeds nothing (owner, 30 Oct
 2026: the Watch section was removed so the site sets no third-party cookies). Since 2 Dec
 2026 a cookie notice asks before anything that may keep another company's cookies is loaded
-(TradingView's widgets, and Google Analytics once it is set up; README, Cookie notice). The one
-exception is Live Markets (`live-markets/`, owner, 25 Nov 2026): TradingView's free widgets
-(tape, chart, market overview, heatmaps), live, and the same tape on the homepage linking to
-it; the privacy policy names TradingView. Success: visitors explore
+(Google Analytics; README, Cookie notice). Live Markets
+(`live-markets/`), the tape on the homepage and Crypto's live charts are the site's own,
+drawn from Yahoo Finance's prices, refreshed every minute (owner, 22 Dec 2026; TradingView's
+widgets before). Success: visitors explore
 a dashboard or tool, come back for the calendar and note, and subscribe by email.
 
 ## Positioning

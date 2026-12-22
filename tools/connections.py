@@ -202,7 +202,7 @@ class Words:
                 "said": " ".join(re.split(r"(?<=[.!?])\s+", said)[:2]) if isinstance(said, str) else ""}
 
 
-# The companies named beside a subject: (ticker, name, TradingView exchange).
+# The companies named beside a subject: (ticker, name, exchange).
 OIL_CO = [("XOM", "ExxonMobil", "NYSE"), ("CVX", "Chevron", "NYSE"), ("COP", "ConocoPhillips", "NYSE"),
           ("OXY", "Occidental", "NYSE"), ("SHEL", "Shell", "NYSE"), ("BP", "BP", "NYSE")]
 CHIP_CO = [("NVDA", "Nvidia", "NASDAQ"), ("AMD", "AMD", "NASDAQ"), ("TSM", "TSMC", "NYSE"),
@@ -221,63 +221,63 @@ POWER_CO = [("CEG", "Constellation", "NASDAQ"), ("VST", "Vistra", "NYSE"), ("NEE
 
 
 def subjects(D):
-    """The map: for each subject its TradingView symbol, its groups of measures (in the reader's order), the
+    """The map: for each subject its symbol for the chart, its groups of measures (in the reader's order), the
     companies beside it, what to look for in Research (rx) and which closes and section of the note to quote."""
     g = lambda n, to, *makers: {"n": n, "to": to, "rows": rows(*makers)}
     sh, cot, fire, wk, pm, grid, short = (lambda *a: (lambda: D.ship(*a))), (lambda *a: (lambda: D.cot(*a))), \
         (lambda *a: (lambda: D.fire(*a))), (lambda *a: (lambda: D.wiki(*a))), (lambda *a: (lambda: D.markets(*a))), \
         (lambda *a: (lambda: D.grid(*a))), (lambda *a: (lambda: D.short(*a)))
     S = {
-        "oil": dict(title="Crude oil", kind="Commodities", tv="TVC:UKOIL", tvn="Brent crude", co=OIL_CO, cn="The oil companies",
+        "oil": dict(title="Crude oil", kind="Commodities", y="BZ=F", yn="Brent crude", co=OIL_CO, cn="The oil companies",
                     rx=r"\boil\b|crude|brent|opec|hormuz", mk=(["wti", "gold", "ust10y", "spx"], "commodities"), groups=[
             g("On the water", "ships", sh("Strait of Hormuz"), sh("Bab el-Mandeb Strait", "Bab el-Mandeb"), sh("Suez Canal")),
             g("How funds are placed", "positioning", cot("WTI crude oil"), cot("Natural gas")),
             g("What the markets price", "predictions", pm(r"WTI Crude|Hormuz traffic|Iranian blockade")),
             g("From orbit", "orbit", fire("permian"), fire("iraq"), fire("gulf_states")),
             g("What people are reading", "attention", wk("OIL"), wk("HORMUZ"), wk("OPEC"))]),
-        "natgas": dict(title="Natural gas", kind="Commodities", tv="CAPITALCOM:NATURALGAS", co=POWER_CO,
+        "natgas": dict(title="Natural gas", kind="Commodities", y="NG=F", co=POWER_CO,
                        cn="The power companies", rx=r"natural gas|\bLNG\b|\bgas prices?\b", mk=(["wti", "ust10y", "spx"], "commodities"), groups=[
             g("The power it feeds", "power", grid("US48", "Lower 48 grid"), grid("ERCO", "Texas grid"), grid("PJM", "Mid-Atlantic grid")),
             g("How funds are placed", "positioning", cot("Natural gas"), cot("WTI crude oil")),
             g("From orbit", "orbit", fire("permian"), fire("bakken"), fire("w_siberia")),
             g("What people are reading", "attention", wk("NATGAS"), wk("NORDSTREAM"))]),
-        "gold": dict(title="Gold", kind="Commodities", tv="OANDA:XAUUSD", co=MINE_CO, cn="The miners", rx=r"\bgold\b|bullion",
+        "gold": dict(title="Gold", kind="Commodities", y="GC=F", co=MINE_CO, cn="The miners", rx=r"\bgold\b|bullion",
                      mk=(["gold", "ust10y", "eurusd", "vix"], "commodities"), groups=[
             g("How funds are placed", "positioning", cot("Gold"), cot("Silver"), cot("US dollar index")),
             g("What people are reading", "attention", wk("GOLD"), wk("INFL"), wk("DEDOLLAR"), wk("USDEBT")),
             g("What the markets price", "predictions", pm(r"Fed decision in Dec|^CPI in|Recession this year", 3))]),
-        "copper": dict(title="Copper", kind="Commodities", tv="CAPITALCOM:COPPER", co=MINE_CO, cn="The miners",
+        "copper": dict(title="Copper", kind="Commodities", y="HG=F", co=MINE_CO, cn="The miners",
                        rx=r"copper|industrial metals", mk=(["spx", "ust10y", "eurusd"], "commodities"), groups=[
             g("How funds are placed", "positioning", cot("Copper"), cot("Gold")),
             g("What people are reading", "attention", wk("COPPER"), wk("T_EV"), wk("TARIFF"))]),
-        "spx": dict(title="S&P 500", kind="Indices and rates", tv="FOREXCOM:SPXUSD", co=TECH_CO, cn="Its largest companies",
+        "spx": dict(title="S&P 500", kind="Indices and rates", y="^GSPC", co=TECH_CO, cn="Its largest companies",
                     rx=r"S&P 500|\bequities\b|Wall Street", mk=(["spx", "ndx", "rut", "vix", "ust10y"], "equities"), groups=[
             g("How funds are placed", "positioning", cot("E-mini S&P 500"), cot("VIX"), short("SPY", "SPY, the S&P 500 fund")),
             g("What the markets price", "predictions", pm(r"S&P close price|S&P 500 Index be above|Recession this year|US real GDP growth in Q4|Fed decision in Dec")),
             g("What people are reading", "attention", wk("SPX"), wk("CRASH"), wk("REC"), wk("BUBBLE")),
             g("The economy, by the day", "power", lambda: D.flyers(), grid("US48", "Lower 48 grid"))]),
-        "ndx": dict(title="Nasdaq 100", kind="Indices and rates", tv="FOREXCOM:NSXUSD", co=TECH_CO, cn="Its largest companies",
+        "ndx": dict(title="Nasdaq 100", kind="Indices and rates", y="^NDX", co=TECH_CO, cn="Its largest companies",
                     rx=r"nasdaq|\btech\b|\bAI\b", mk=(["ndx", "spx", "vix", "ust10y"], "equities"), groups=[
             g("How funds are placed", "positioning", cot("E-mini Nasdaq-100"), short("QQQ", "QQQ, the Nasdaq 100 fund"), short("NVDA", "Nvidia")),
             g("What the markets price", "predictions", pm(r"best AI model|achieve AGI|NVIDIA CEO|take control of any AI")),
             g("What people are reading", "attention", wk("NDX"), wk("T_AIBUB"), wk("T_AI"), wk("DOTCOM")),
             g("The power behind the data centres", "power", grid("PJM", "Mid-Atlantic grid, with northern Virginia"), grid("ERCO", "Texas grid"))]),
-        "rates": dict(title="US rates and the Fed", kind="Indices and rates", tv="NASDAQ:TLT", tvn="TLT, the long Treasury fund (a price: it rises when yields fall)", co=BANK_CO, cn="The banks",
+        "rates": dict(title="US rates and the Fed", kind="Indices and rates", y="TLT", yn="TLT, the long Treasury fund (a price: it rises when yields fall)", co=BANK_CO, cn="The banks",
                       rx=r"\bFed\b|Treasur|yields?\b|FOMC|rate cut", mk=(["ust10y", "spx", "eurusd", "gold"], "rates"), groups=[
             g("What the markets price", "predictions", pm(r"Fed decision in|Fed funds rate after|Fed rate cuts|^CPI in|Core CPI in|Unemployment in", 6)),
             g("How funds are placed", "positioning", cot("10-year Treasury note"), cot("2-year Treasury note"), cot("Fed funds"), short("TLT", "TLT, the long Treasury fund")),
             g("What people are reading", "attention", wk("FED"), wk("FOMC"), wk("INFL"), wk("UST"), wk("CURVE"))]),
-        "eurusd": dict(title="EUR/USD", kind="Indices and rates", tv="FX_IDC:EURUSD", co=BANK_CO, cn="The banks",
+        "eurusd": dict(title="EUR/USD", kind="Indices and rates", y="EURUSD=X", co=BANK_CO, cn="The banks",
                        rx=r"\beuro\b|EUR/USD|\bdollar\b|\bECB\b", mk=(["eurusd", "ust10y", "sx5e", "gold"], "fx"), groups=[
             g("How funds are placed", "positioning", cot("Euro"), cot("US dollar index"), cot("Japanese yen"), cot("Swiss franc")),
             g("What the markets price", "predictions", pm(r"Fed decision in Dec|Fed decision in Jan", 3)),
             g("What people are reading", "attention", wk("EUR"), wk("USD"), wk("ECB"), wk("DXY"), wk("DEDOLLAR"))]),
-        "bitcoin": dict(title="Bitcoin", kind="Indices and rates", tv="BITSTAMP:BTCUSD", co=COIN_CO, cn="The listed ways in",
+        "bitcoin": dict(title="Bitcoin", kind="Indices and rates", y="BTC-USD", co=COIN_CO, cn="The listed ways in",
                         rx=r"bitcoin|crypto|digital assets", mk=(["spx", "ndx", "gold", "vix"], "digital"), groups=[
             g("What the markets price", "predictions", pm(r"What price will Bitcoin hit in|Bitcoin above|Clarity Act")),
             g("How funds are placed", "positioning", cot("Bitcoin"), cot("Ether"), short("IBIT", "IBIT, the Bitcoin fund"), short("MSTR", "Strategy")),
             g("What people are reading", "attention", wk("BTC"), wk("CRYPTO"), wk("STABLE"), wk("ETH"))]),
-        "hormuz": dict(title="Strait of Hormuz", kind="Straits and canals", tv="TVC:UKOIL", tvn="Brent crude, the price that moves with it",
+        "hormuz": dict(title="Strait of Hormuz", kind="Straits and canals", y="BZ=F", yn="Brent crude, the price that moves with it",
                        co=OIL_CO, cn="The oil companies", rx=r"hormuz|iran|blockade|\boil\b", mk=(["wti", "gold", "spx"], "commodities"), groups=[
             g("On the water", "ships", sh("Strait of Hormuz")),
             g("What the markets price", "predictions", pm(r"Hormuz traffic|Iranian blockade|Iran ceasefire|Iran Effective Ceasefire|WTI Crude")),
@@ -285,30 +285,30 @@ def subjects(D):
             g("What people are reading", "attention", wk("HORMUZ"), wk("IRAN"), wk("OIL")),
             g("The other ways round", "ships", sh("Bab el-Mandeb Strait", "Bab el-Mandeb"), sh("Suez Canal"), sh("Cape of Good Hope")),
             g("From orbit", "orbit", fire("gulf_states"), fire("iraq"))]),
-        "redsea": dict(title="Red Sea and Suez", kind="Straits and canals", tv="TVC:UKOIL", tvn="Brent crude, which sails this way",
+        "redsea": dict(title="Red Sea and Suez", kind="Straits and canals", y="BZ=F", yn="Brent crude, which sails this way",
                        co=SHIP_CO, cn="The carriers", rx=r"red sea|suez|houthi|shipping|freight", mk=(["wti", "sx5e", "spx"], "commodities"), groups=[
             g("On the water", "ships", sh("Bab el-Mandeb Strait", "Bab el-Mandeb"), sh("Suez Canal"), sh("Cape of Good Hope")),
             g("What people are reading", "attention", wk("REDSEA"), wk("SUEZ"), wk("BABEL")),
             g("How funds are placed", "positioning", cot("WTI crude oil"))]),
-        "panama": dict(title="Panama Canal", kind="Straits and canals", tv="AMEX:SOYB", tvn="SOYB, a soybean fund: US grain sails this way", co=SHIP_CO, cn="The carriers",
+        "panama": dict(title="Panama Canal", kind="Straits and canals", y="SOYB", yn="SOYB, a soybean fund: US grain sails this way", co=SHIP_CO, cn="The carriers",
                        rx=r"panama|shipping|freight|tariff", mk=(["spx", "wti", "eurusd"], "equities"), groups=[
             g("On the water", "ships", sh("Panama Canal"), sh("Magellan Strait"), sh("Yucatan Channel")),
             g("What people are reading", "attention", wk("PANAMA"), wk("TARIFF"), wk("TRADEWAR")),
             g("How funds are placed", "positioning", cot("Corn"), cot("Soybeans"))]),
-        "taiwan": dict(title="Taiwan Strait", kind="Straits and canals", tv="NYSE:TSM", tvn="TSMC", co=CHIP_CO, cn="The chip makers",
+        "taiwan": dict(title="Taiwan Strait", kind="Straits and canals", y="TSM", yn="TSMC", co=CHIP_CO, cn="The chip makers",
                        rx=r"taiwan|TSMC|\bchips?\b|semiconductor", mk=(["ndx", "nky", "spx", "vix"], "equities"), news="TSM", groups=[
             g("On the water", "ships", sh("Taiwan Strait"), sh("Luzon Strait"), sh("Korea Strait")),
             g("What the markets price", "predictions", pm(r"Taipei Mayor Election Winner|Taiwanese Local Elections", 2)),
             g("What people are reading", "attention", wk("TWSTRAIT"), wk("TAIWAN"), wk("CHIPS"), wk("TSM")),
             g("How funds are placed", "positioning", cot("E-mini Nasdaq-100"), short("TSM", "TSMC"))]),
-        "malacca": dict(title="Strait of Malacca", kind="Straits and canals", tv="TVC:UKOIL", tvn="Brent crude, which sails this way",
+        "malacca": dict(title="Strait of Malacca", kind="Straits and canals", y="BZ=F", yn="Brent crude, which sails this way",
                         co=SHIP_CO, cn="The carriers", rx=r"malacca|singapore|south china sea|shipping", mk=(["wti", "nky", "spx"], "commodities"), groups=[
             g("On the water", "ships", sh("Malacca Strait"), sh("Sunda Strait"), sh("Lombok Strait")),
             g("What people are reading", "attention", wk("MALACCA"), wk("SCS"))]),
     }
 
     def company(tk, name, x, peers, cn, themes, extra, rx, sec="equities"):
-        S[tk.lower()] = dict(title=name, kind="Companies", tv=f"{x}:{tk}", co=peers, cn=cn, rx=rx, news=tk,
+        S[tk.lower()] = dict(title=name, kind="Companies", y=tk.replace(".", "-"), x=x, co=peers, cn=cn, rx=rx, news=tk,
                              mk=(["ndx", "spx", "vix", "ust10y"] if sec == "equities" else ["wti", "spx", "ust10y"], sec), groups=[
             g("What people are reading", "attention", wk(tk), *[wk(t) for t in themes]),
             g("How funds are placed", "positioning", short(tk, name), *extra[0]),
@@ -333,12 +333,12 @@ def subjects(D):
     return S
 
 
-# What a page or a screen holds, to the subject it opens: a TradingView symbol (tv:), a chokepoint (cp:), a
+# What a page or a screen holds, to the subject it opens: a symbol of the charts, as Yahoo Finance writes it (y:), a chokepoint (cp:), a
 # futures contract (cot:), a followed Wikipedia subject (wk:). Tickers (tk:) and the screens' own subjects follow.
 FROM = {
-    "tv:TVC:UKOIL": "oil", "tv:TVC:USOIL": "oil", "tv:OANDA:XAUUSD": "gold", "tv:FOREXCOM:SPXUSD": "spx",
-    "tv:FOREXCOM:NSXUSD": "ndx", "tv:FX_IDC:EURUSD": "eurusd", "tv:BITSTAMP:BTCUSD": "bitcoin", "tv:CAPITALCOM:NATURALGAS": "natgas",
-    "tv:CAPITALCOM:COPPER": "copper",
+    "y:BZ=F": "oil", "y:CL=F": "oil", "y:GC=F": "gold", "y:^GSPC": "spx",
+    "y:^NDX": "ndx", "y:EURUSD=X": "eurusd", "y:BTC-USD": "bitcoin", "y:NG=F": "natgas",
+    "y:HG=F": "copper",
     "cp:Strait of Hormuz": "hormuz", "cp:Bab el-Mandeb Strait": "redsea", "cp:Suez Canal": "redsea",
     "cp:Cape of Good Hope": "redsea", "cp:Panama Canal": "panama", "cp:Taiwan Strait": "taiwan",
     "cp:Luzon Strait": "taiwan", "cp:Malacca Strait": "malacca", "cp:Sunda Strait": "malacca", "cp:Lombok Strait": "malacca",
@@ -369,7 +369,7 @@ def build(site):
             continue
         co = rows(*[(lambda c=c: D.company(*c)) for c in s["co"]])
         keys, sec = s["mk"]
-        subs[key] = {"title": s["title"], "kind": s["kind"], "tv": s["tv"], "tvn": s.get("tvn"), "groups": groups, "co": co,
+        subs[key] = {"title": s["title"], "kind": s["kind"], "y": s["y"], "yn": s.get("yn"), "x": s.get("x"), "groups": groups, "co": co,
                      "cn": s["cn"], "res": W.research(s["rx"]), "mk": W.markets(keys, sec), "news": s.get("news")}
         dates += [r["d"] for x in groups for r in x["rows"]]
     if not subs:
@@ -377,7 +377,7 @@ def build(site):
     frm = {k: v for k, v in FROM.items() if v in subs}
     for key, s in subs.items():
         if s["kind"] == "Companies":
-            frm["tk:" + key.upper()] = frm["wk:" + key.upper()] = frm["tv:" + s["tv"]] = key
+            frm["tk:" + key.upper()] = frm["wk:" + key.upper()] = frm["y:" + s["y"]] = key
     return {"asof": max(dates), "api": site.PROFILE_API, "subjects": subs, "from": frm}
 
 
