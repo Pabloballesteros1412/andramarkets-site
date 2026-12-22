@@ -7223,6 +7223,8 @@
 "We send a link to the new address. It replaces the old one once you open it.": "account/index.html",
 "We sent a link to <0/>. <1/>": "account/index.html",
 "We sent a link to {0}. Open it to confirm the new address.": "js:account.js",
+"We use cookies to measure visits, only if you accept.": "js:consent.js",
+"We use cookies to measure visits, only if you accept. <0>Privacy and cookies</0>": "js:consent.js",
 "We use cookies to measure visits.": "js:consent.js",
 "We use cookies to measure visits. TradingView sets its own for the live quotes. <0>Privacy and cookies</0>": "script:_common",
 "Weak auctions can push yields up across the curve because they suggest investors need a higher yield to absorb the supply of debt.": "break-into-wall-street/technicals/rates-and-the-fed/index.html",
