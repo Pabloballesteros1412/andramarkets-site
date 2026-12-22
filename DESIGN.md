@@ -946,14 +946,13 @@ the same day. The PDF summary still uses the four tones.
 
 ### Portfolio monitor (`portfolio-monitor/`; owner-approved mock, 22 Dec 2026: `docs/proposals/portfolio-monitor.html`, third pass; a closed preview)
 
-The reader's own broker accounts, read only (`assets/monitor.js`, `assets/monitor.css`, every rule under `.pm`). The owner turned down a page of tabs and then a system of planets: "quiero algo profesional". One dense screen on solid black, with two exceptions approved **for this page**: the terminal's panels with their own ground (`#07080a`, 1px gaps, `#1c1f22` lines) and Your fund's blue (`#4da3ff`) for the MSCI World on the chart.
+The reader's own Interactive Brokers account, read only (`assets/monitor.js`, `assets/monitor.css`, every rule under `.pm`). The owner turned down a page of tabs and then a system of planets: "quiero algo profesional". One dense screen on solid black, with two exceptions approved **for this page**: the terminal's panels with their own ground (`#07080a`, 1px gaps, `#1c1f22` lines) and Your fund's blue (`#4da3ff`) for the MSCI World on the chart.
 
-- **Head:** the name (1.125rem/600), one line on the connection, then Update, Hide amounts and Connections as text links. Seven figures in a row at 22px/400: Value, Last close, Gain since bought, Last 12 months, Volatility, Beta, Deepest fall.
+- **Head:** the name (1.125rem/600), one line on the connection, then Update, Hide amounts and Connection as text links. Seven figures in a row at 22px/400: Value, Last close, Gain since bought, Last 12 months, Volatility, Beta, Deepest fall.
 - **Left:** the chart (portfolio in ink, the index in blue, the distance from its high in red below, 1M to 3Y), then Holdings, a table sorted by any column. Choosing a holding puts it on the chart, with a ring on the day it was first bought and a dashed line at what was paid.
 - **Right (392px):** Allocation by sector, country or currency; Where the risk is, weight in grey over risk in ink; Next reports; Published on your holdings.
 - **Logos** are the company pages' own, cut from their ground and shown in white.
-- **Connecting** is a dialog, as in the mock: the list of brokers with a search field, then what is read and what is not, one box to tick and the button. Interactive Brokers asks for a token and a Query ID, with the steps; every other broker signs the reader in through SnapTrade. Each row says where the broker password is typed. **Connections** lists what is connected, with Disconnect on each.
-- **Several brokers are one portfolio:** the same holding at two of them is one row, and choosing it says where it is held.
+- **The connection** is a dialog: what is read, the steps at Interactive Brokers, a token and a Query ID. The mock's list of brokers waits until there is a second one.
 - What the site has no prices for stays in the total and the table and is left out of the chart and the risk; the foot of the page names it. Nothing on the page suggests buying or selling.
 
 ### Asset versions
