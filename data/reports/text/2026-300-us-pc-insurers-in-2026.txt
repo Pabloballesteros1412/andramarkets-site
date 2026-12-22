@@ -1,0 +1,828 @@
+Andra Markets · Global Markets Research
+Equities · US Insurance
+
+Thematic Research
+Report No. 2026-300 · Tuesday, 22 December 2026
+
+Sector Review · Progressive, Allstate, Chubb, Travelers and the rest after a light catastrophe year
+
+US P&C Insurers in 2026: Peak
+Margins, Cheaper Cars
+America’s home, car and business insurers are having one of their most profitable years:
+catastrophe losses were moderate, old reserves keep releasing and a 5% Treasury pays
+more on the float. But car insurance prices are falling for the first time in five years, and
+the shares have lost their lead over the S&P 500 since November. This report reads
+margins, auto pricing, catastrophes, reserves, the float, buybacks and price to book.
+Global Markets Research · Financials Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The KBW Nasdaq Insurance Index closed at 609.33 on Monday, 6.6% higher
+
+auto CPI
+−5.3% to Aug
+
+this year, behind the S&P 500’s 7.4% after leading it by 10.2 points on 20 November. The year’s
+results are excellent: the industry’s combined ratio was 92.9 in the first nine months on AM Best’s
+preliminary count, with catastrophes at 5.3 points against nearly 8, and Travelers, Chubb, Allstate and
+Progressive all ran at 84 to 89 in the third quarter. What is turning is price. The consumer price index
+for motor vehicle insurance fell 5.3% from December to August, its first sustained fall since 2021, as
+Progressive and Allstate cut rates to win customers, while repair costs rose 6.5% in a year. These are
+peak margins, and the market has started to price them as such. We prefer Chubb and Travelers, whose
+commercial books and float hold up best, to Progressive at 3.6 times book.
+KBW Insurance Index,
+2026
+
+Industry combined ratio,
+9M
+
+Motor insurance CPI,
+Dec-Aug
+
++6.6%
+
+92.9
+
+−5.3%
+
+609.33; −7.7% from 27
+Nov high; S&P +7.4%
+
+AM Best, preliminary; cats
+5.3 pts
+
++1.5% since Aug; repairs
++6.5% y/y
+
+Progressive price to book
+
+3.6x
+
+S&P 500 (R1) 107
+
+FINANCIALS XLF (R1) 100
+
+110
+
+107
+107
+
+100
+100
+
+90
+10
+
+Insurers minus S&P 500 (pts)
+
+0
+
+1 Jun: behind
+by 17.6 pts
+
+−10
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-21DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^KIX, ^GSPC, XLF), 31 December 2025 to 21 December 2026, price only. Lower panel: insurance
+index minus S&P 500, rebased points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+repairs +6.5%
+a year
+
+$224.52 vs $62.75; AIG
+1.0x
+
+Exhibit 1. KBW Nasdaq Insurance Index, the S&P 500 and the financials fund (XLF) in 2026 (31 December 2025 =
+100); insurers minus S&P 500 in points below
+KBW NASDAQ INSURANCE (R1) 107
+
+KIX +6.6%;
+S&P +7.4%
+
+US P&C INSURERS IN 2026
+
+1 OF 6
+
+20 Nov: ahead
+by 10.2 pts
+
+1.0 The Shares
+TRV +30.7%;
+ALL +23.8%
+
+A lead built by autumn, lost since
+
+Insurers are a defensive trade, and 2026 used them as one. The index fell with the market into March,
+missed the spring rebound, when it trailed by 17.6 points on 1 June, then pulled ahead as technology
+fell in the autumn, to a 10.2-point lead on 20 November. It peaked at 660.12 on 27 November and has
+lost 7.7% since, while the S&P 500 gained 0.7%; Fitch’s turn to a ‘deteriorating’ outlook for US
+property and casualty on 9 December did the most damage (Andra Markets 2026-200). The spread
+between names is wide. Travelers is up 30.7% and Allstate 23.8%, the two big personal-lines writers
+whose catastrophe years improved most; Chubb is up 13.9%, Berkshire Hathaway 14.9%. Progressive,
+the most profitable car insurer, is down 1.4%, and AIG, Hartford and Markel are down 9% to 15%. The
+market paid for recovery, not for the highest margins, and the financials fund XLF, held back by the
+banks (Andra Markets 2026-186), is flat.
+
+AIG −12.0%;
+Markel −14.5%
+
+Exhibit 2. Change in share price in 2026 to 21 December, US property and casualty insurers and benchmarks (%)
+Travelers
+Allstate
+Berkshire Hathaway
+Chubb
+Cincinnati Financial
+S&P 500
+KBW Insurance
+Arch Capital
+W. R. Berkley
+Financials (XLF)
+Progressive
+Hartford
+AIG
+Markel
+
++30.7%
+
+recovery stocks
+led
+
++23.8%
++14.9%
++13.9%
++8.5%
++7.4%
++6.6%
++5.1%
++3.7%
++0.3%
+−1.4%
+−8.9%
+−12.0%
+−14.5%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 21 December 2026, price only. KBW Insurance is the KBW Nasdaq
+Insurance Index (^KIX). Andra Markets arithmetic.
+
+2.0 Combined Ratios
+industry 9M:
+92.9, gain
+$46.5bn
+
+Profitable everywhere, less so at the margin
+
+The combined ratio, claims and expenses as a share of premiums, is the measure of an insurer’s
+underwriting; below 100 is a profit. AM Best’s preliminary count puts the US industry at 92.9 for the
+first nine months, with an underwriting gain of $46.5 billion, 32% more than a year earlier, and the
+same 92.9 was the industry’s full-year ratio in 2025, a decade low. The large companies are better still.
+In the third quarter Chubb ran at 84.1, Allstate’s property-liability business at 86.6, Travelers at 86.8,
+Progressive at 88.7 and AIG’s general insurance at 91.3. Three of the five were worse than a year
+earlier, because the third quarter of 2025 had almost no catastrophes, and the underlying ratios, which
+strip out catastrophes and old reserves, have stopped improving: Travelers’ rose 0.2 points to 84.1 and
+Allstate’s 1.8 points to 80.5. Progressive’s November, published last Wednesday, ran at 90.8 against
+87.1. The level is excellent; the direction has turned.
+
+PGR Nov: 90.8
+vs 87.1
+
+Exhibit 3. Combined ratios, third quarter 2026 against third quarter 2025 (%; below 100 is an underwriting profit)
+Q3 2026
+
+Q3 2025
+
+2025’s Q3 had
+almost no cats
+
+100.0
+90.0
+84.1
+
+86.8
+
+86.6
+81.8
+
+80.0
+
+87.3
+
+88.7
+
+89.5
+
+91.3
+86.8
+
+80.1
+
+70.0
+60.0
+
+Chubb
+
+Allstate
+
+Travelers
+
+Progressive
+
+AIG
+
+Sources: third-quarter 2026 earnings releases (Form 8-K, Exhibit 99.1) via SEC EDGAR: Progressive (14 October), Travelers (16
+October), Chubb (20 October, P&C), AIG (3 November, General Insurance) and Allstate (4 November, Property-Liability). Progressive’s
+2025 quarter includes $950 million of Florida policyholder credits.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US P&C INSURERS IN 2026
+
+2 OF 6
+
+Exhibit A. The third quarter at five large insurers
+
+Company
+
+Combined
+
+Underlying
+
+Chubb (P&C)
+
+84.1%
+
+82.6%
+
+Allstate (P-L)
+
+86.6%
+
+80.5%
+
+Travelers
+
+86.8%
+
+84.1%
+
+Progressive
+
+88.7%
+
+n/a
+
+AIG (General Ins.)
+
+91.3%
+
+88.4%
+
+Catastrophes Prior-year reserves
+
+Investment income
+
+$705m ($285m) +$511m ($361m)
+
+$1.89bn, +6.3%
+
+$1,650m ($558m) auto 9.1 pts favourable
+$538m ($402m) +$234m ($22m)
+
+$1.18bn, +24.0%
+$1.10bn, +6.3%
+
+1.4 pts +$143m (Sep)
+
+YTD Nov +12.5%
+
+$283m, 4.4 pts 1.5 pts (3.1)
+
+GI $1.0bn, +9%
+
+Sources: as Exhibit 3. Underlying: Chubb current accident year ex-catastrophes; Allstate and Travelers underlying; AIG accident year excatastrophes. Prior-year quarter in brackets. Chubb’s figure is adjusted net investment income. Progressive figures from its September and
+November monthly releases.
+
+3.0 Car Insurance Turns Down
++62.7% from
+Jan 2021 to Dec
+2025
+
+The first price cuts since 2021
+
+After the pandemic, car insurers spent three years catching up with the cost of repairs and medical
+bills. The motor vehicle insurance component of the consumer price index rose 62.7% from January
+2021 to its peak in December 2025. It then fell 5.3% to August, the first sustained fall since 2021, as
+profitable insurers cut rates to win customers. Progressive’s average written premium per personal auto
+policy fell 2% in the third quarter after countrywide rate decreases ‘in response to increased
+competition’, and it spent $1.6 billion on advertising, 18% more than a year earlier; its policies in force
+are up 6%. Allstate took net rate cuts in the first two quarters and its auto premiums grew 0.2%.
+Travelers is shrinking: its domestic auto premiums fell 8%. Meanwhile costs keep rising: the repair and
+maintenance index is up 6.5% from a year ago and Progressive’s personal auto claim severity rose 4%,
+with injury claims up most. Falling prices into rising costs is how the cycle turns. Allstate’s underlying
+auto ratio rose 3.8 points to 89.8 in the third quarter.
+Exhibit 4. Consumer prices for motor vehicle insurance and for motor vehicle maintenance and repair (January 2021
+= 100, seasonally adjusted, monthly)
+Motor vehicle insurance
+
+Maintenance and repair
+
+160
+
+PGR average
+premium −2%
+
+Dec 2025 peak:
+162.7
+
+156
+153
+
+150
+140
+
+Aug to Nov:
++1.5%
+
+130
+120
+110
+100
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Bureau of Labor Statistics, CPI-U series CUSR0000SETE and CUSR0000SETD, January 2021 to November 2026. October 2025
+was not collected during the government shutdown and is omitted. Andra Markets arithmetic.
+
+ALL Q3: +$175m
+of auto rate
+
+The cutting may already be ending. The index has risen 1.5% since August, and Allstate implemented
+$175 million of auto rate increases in the third quarter, 0.4% of premiums across 39 states, after
+decreases of $2 million and $4 million in the first two quarters. Triple-I and Milliman expect US
+personal auto premiums to fall 0.6% this year and the line to run at 95.5, still a profit. A floor on price
+is not yet a recovery in margin: costs are compounding at 4% to 6%.
+Exhibit B. The evidence on personal auto pricing
+
+Measure
+
+Latest Period
+
+Source
+
+CPI, motor vehicle insurance
+
+−3.8% Nov 2026 vs Dec 2025 peak
+
+BLS
+
+CPI, maintenance and repair
+
++6.5% Nov 2026, year on year
+
+BLS
+
+−2% Q3 2026, year on year
+
+10-Q
+
+Progressive average premium, personal auto
+Allstate auto rate implemented
+
++0.4% Q3 2026; Q1-Q2 cuts
+
+Q3 supplement
+
+US personal auto premiums (forecast)
+
+−0.6% 2026
+
+Triple-I, Milliman
+
+Sources: as listed; company figures via SEC EDGAR. Triple-I and Milliman (October) as reported by Insurance Business.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US P&C INSURERS IN 2026
+
+3 OF 6
+
+Triple-I: auto
+premium −0.6%
+
+4.0 Catastrophes and Reserves
+industry cats
+5.3 pts vs ≈8
+
+PGR: $1.8bn
+released to Nov
+
+2026 was moderate for catastrophes rather than quiet. Gallagher Re put global insured losses at $92
+billion in the first nine months, the lowest since 2019, but at least $43 billion of it came from American
+hail and tornadoes, which primary insurers keep (Andra Markets 2026-200). Catastrophes cost the US
+industry 5.3 points of combined ratio in nine months, against nearly 8 in 2025, when the Los Angeles
+wildfires struck. The third quarter was heavier than 2025’s: Allstate lost $1.65 billion to catastrophes
+against $558 million and Chubb $705 million against $285 million. The fourth quarter has been light.
+Allstate’s net catastrophe losses for October and November were $109 million, and in November a
+$163 million subrogation recovery on the 2025 Eaton fire more than covered the month’s $40 million
+of storms. Hurricane Isaias, the season’s only US landfall, cost the industry $1 billion to $4.5 billion on
+modellers’ estimates.
+Old reserves are the quieter source of profit. Progressive released $1.81 billion of prior-year reserves in
+the eleven months to November, Travelers $1.23 billion in nine months against $715 million a year
+earlier, and Chubb $511 million in the third quarter; Allstate’s auto ratio was helped by 9.1 points of
+releases, and Allstate says its underlying auto ratio benefited a further 1.6 points from claims of the
+first half. Releases are earnings that do not repeat, and they come from personal lines and short-tail
+property. Commercial casualty is going the other way: Everest strengthened reserves by $268 million
+in the third quarter, AIG’s favourable development halved to 1.5 points, and Triple-I and Milliman
+expect general liability and commercial auto to run above 100. The reserve cushion is thinnest where
+Fitch’s worry is greatest.
+
+5.0 The Float at 5%
+ALL NII
++24.0%
+
+casualty:
+the weak spot
+
+TRV: −$8.0bn
+unrealized, pre-tax
+
+Buybacks near the highs
+
+With more capital than growth needs, the insurers are buying their shares. Chubb repurchased $3.30
+billion in nine months at an average of $332.33, Travelers $1.51 billion in the third quarter alone at
+$376.00 and has $2.42 billion of authorisation left, and Allstate had used $2.7 billion of a $4.0 billion
+programme begun in February. Share counts are falling 5% to 7% a year at Travelers and Allstate.
+Progressive returns capital mostly through its annual variable dividend, $13.60 a share paid in January,
+and on Friday agreed to buy Fetch, a pet insurer, for about $1.2 billion in cash. Allstate disclosed on 15
+December a cyberattack it believes was driven by artificial intelligence, which took systems offline; it
+expects no material financial impact, and the shares are 2.7% above their 11 December close. The
+commercial writers return less. AIG bought back $527 million in the third quarter, about 7 million
+shares, and raised €1.1 billion of euro notes; Hartford $475 million, and it raised its dividend 12%.
+Buybacks at two to three times book return less per dollar than they did, which is one reason Chubb
+and Travelers keep part of their capital for growth abroad and in specialty lines, where Travelers’
+surety premiums rose 21% in the quarter. Progressive, growing policies at 6% a year, needs its capital
+for the business and buys only a few hundred thousand shares a month.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ALL: Eaton
+recovery $163m
+
+Income up, book value down
+
+An insurer invests the premiums it holds before claims are paid, and the ten-year Treasury yield, 4.18%
+at the end of 2025, is 5.02% now after touching 5.31% on 5 October, with the Fed’s funds rate at 4.004.25% (Andra Markets 2026-154). Investment income is the line still rising everywhere. Allstate’s rose
+24.0% in the third quarter, helped by private-equity income, Progressive’s 12.5% to November on a
+$101.7 billion portfolio, AIG’s general insurance 9%, Chubb’s and Travelers’ 6% to records; AM Best
+has the industry up 25.8% in nine months. Chubb’s Evan Greenberg called it ‘an excellent fixedincome investment environment’. The same rise marks existing bonds down. Travelers carries $8.05
+billion of pre-tax unrealized losses, so its book value per share fell 6% this year while its adjusted book
+value rose 9%; Chubb lost $4.48 billion after tax on the portfolio in the third quarter alone. Income
+compounds; the marks reverse as bonds mature, which is why we value these companies on book value
+excluding the marks as well as on reported book.
+
+6.0 Capital Returned
+CB 9M: $3.3bn
+at $332
+
+A moderate year, and old money released
+
+US P&C INSURERS IN 2026
+
+4 OF 6
+
+PGR: Fetch
+$1.2bn, 18 Dec
+
+Exhibit C. Capital returned in 2026
+
+Company
+
+Repurchases Period
+
+Note
+
+Chubb
+
+$3.30bn nine months
+
+average $332.33; dividends $1.17bn
+
+Allstate
+
+≈ $2.7bn Feb to Sep
+
+$1.3bn left of $4.0bn; shares −5.1% y/y
+
+Travelers
+
+$1.51bn Q3
+
+4.0m shares at $376.00; $2.42bn left
+
+Progressive
+
+$1.6bn nine months
+
+7.7m shares; Nov 0.4m at $228.34
+
+AIG
+
+$527m Q3
+
+≈ 7m shares
+
+Hartford
+
+$475m Q3
+
+dividend raised 12% to $0.67
+
+Sources: third-quarter earnings releases and Progressive’s Form 10-Q and November release via SEC EDGAR; Allstate’s figure is the
+authorisation less the amount remaining on 30 September; Progressive’s nine-month figure is as its 10-Q describes the change in equity.
+
+7.0 Valuation Against Book
+PGR 3.6x
+for 33% ROE
+
+Paying for returns that may not last
+
+Insurers are valued on book value, and the multiple follows the return on equity. Progressive trades at
+3.6 times its November book of $62.75 for a trailing return of 33.4%; Travelers at 2.7 times reported
+book and 2.2 times adjusted book for a 24.1% core return; Allstate at 2.1 times for 41.3%; Chubb and
+Hartford at about 1.85 times for 15% to 18%; AIG at book for 11%. On price to book per point of
+return Allstate looks cheapest and Chubb dearest, but Allstate’s 41% is a light-catastrophe, reserverelease number. The multiples assume 2026’s returns are normal; if combined ratios drift to the 94 to
+97 that Triple-I and Fitch expect, Progressive has most to lose and AIG least. The adjustment for bond
+marks matters too. Excluding unrealized losses, Hartford’s book is $82.47 a share, which puts it at 1.5
+times, and Chubb’s tangible book excluding the marks rose 15.4% in a year, the growth Greenberg
+says the company is run for. On that measure the commercial writers are cheaper than they look and
+the personal-lines leaders, whose books carry fewer marks, are not.
+
+AIG at book
+for 11%
+
+Exhibit 5. Price to book value per share at the close of 21 December 2026 (times)
+3.58x
+
+Progressive
+
+Travelers, adjusted book
+
+2.20x
+
+Allstate
+
+2.14x
+
+Chubb
+
+1.86x
+
+Hartford
+
+1.84x
+1.00x
+
+AIG
+0.00x
+
+book excluding
+marks: TRV 2.2x
+
+2.68x
+
+Travelers
+
+0.50x
+
+1.00x
+
+1.50x
+
+2.00x
+
+2.50x
+
+3.00x
+
+3.50x
+
+4.00x
+
+Sources: Yahoo Finance closes; book value per share from third-quarter releases (30 September 2026) and, for Progressive, its November
+release (30 November). Travelers adjusted book excludes net unrealized investment losses.
+
+Exhibit D. Valuation at the close of 21 December 2026
+
+Company
+
+Price
+
+Book/share
+
+P/B Return on equity
+
+2026 price
+
+Progressive
+
+$224.52
+
+$62.75
+
+3.58x 33.4% net, trailing 12m
+
+−1.4%
+
+Travelers
+
+$379.08
+
+$141.48
+
+2.68x 24.1% core, trailing 12m
+
++30.7%
+
+Allstate
+
+$257.79
+
+$120.23
+
+2.14x 41.3% net, trailing 12m
+
++23.8%
+
+Chubb
+
+$355.37
+
+$191.43
+
+1.86x 14.9% core, Q3 annualized
+
++13.9%
+
+Hartford
+
+$125.59
+
+$68.31
+
+1.84x 17.9% core, trailing 12m
+
+−8.9%
+
+AIG
+
+$75.28
+
+$74.96
+
+1.00x 11.1% core, Q3
+
+−12.0%
+
+Sources: Yahoo Finance closes; company releases via SEC EDGAR. Return measures as each company reports them and not strictly
+comparable; Hartford’s book is per diluted share. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US P&C INSURERS IN 2026
+
+5 OF 6
+
+7.5 What to Watch
+
+Renewals, December CPI, fourth-quarter reserves
+
+Exhibit E. The calendar for US property and casualty insurers
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Reinsurance renewals
+
+a third year of cheaper cover lowers costs
+
+mid-Jan
+
+December CPI
+
+whether car insurance prices keep rising
+
+mid- to late Jan
+
+Q4 results begin
+
+year-end reserve reviews, 2027 buybacks
+
+27 Jan
+
+Progressive December results; FOMC
+
+auto margins; two more hikes pencilled in
+
+Q1 2027
+
+Fetch closing; Allstate cyber update
+
+regulatory approval; incident costs
+
+Sources: Progressive (27 January 2027 release date); Federal Reserve; Andra Markets 2026-154 and 2026-200. Other results dates
+follow each company’s usual schedule and are not yet announced.
+
+8.0 Our Reading
+prefer CB,
+TRV
+
+what would
+change it
+
+Own the float, rent the cycle
+
+2026 will be remembered as a peak: moderate catastrophes, years of rate increases still earning
+through, releases from old reserves and a 5% Treasury on the float. Each of the first three is fading. Car
+insurance prices have fallen for most of the year while repair and injury costs rise, and catastrophe
+losses will not stay at 5 points. We prefer the companies whose earnings lean on commercial lines,
+diversification and the float, Chubb and Travelers, and would be most careful with Progressive, the
+best operator in the business but priced at 3.6 times book for margins that its own November showed
+slipping. Allstate is cheap on returns and has begun to raise auto rates again, which makes it the better
+personal-lines holding; AIG at book is a value case that needs casualty to behave.
+Two things would change this reading. If the motor insurance index keeps rising, as it has since
+August, the price war is over early and Progressive’s multiple is defensible; the December CPI in midJanuary is the first test. And if the ten-year falls back towards 4.5%, the unrealized losses reverse and
+reported book values jump, flattering every multiple. Neither changes the direction of underwriting
+margins, which is down from here, and the shares have already started to say so. A third risk cuts the
+other way: one large hurricane or a severe spring of hail in 2027 would end the price war at once,
+because the companies cutting car rates are the same ones that write homes in Florida and Texas, and
+reinsurance cover bought more cheaply on 1 January would soften but not absorb the blow.
+
+reading: record margins, falling car prices. prefer chubb and travelers,
+where the float and the commercial book carry 2027; be careful paying
+3.6x book for progressive
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 earnings releases and supplements of Progressive, Allstate, Chubb, Travelers,
+AIG and Hartford (Form 8-K, Exhibit 99, via SEC EDGAR), Progressive’s Form 10-Q for the third quarter and monthly releases for
+September, October and November, Allstate’s November catastrophe release (17 December) and cybersecurity 8-K (15 December),
+Progressive’s Fetch announcement (18 December) and Chubb’s investor presentation notice (7 December), all read for the figures
+cited. Consumer prices are the BLS CPI-U flat files; share prices are Yahoo Finance closes to 21 December, price only; the ten-year
+yield is the Treasury par curve. Secondary, not checked against the original: AM Best’s preliminary nine-month industry figures
+(Insurance Business, 16 December), the 2025 industry ratio (Insurance Business), the Triple-I and Milliman forecasts (Insurance
+Business, October), and the Gallagher Re, Fitch and Isaias figures carried from Andra Markets 2026-200. Price to book uses reported
+book per share at the latest quarter-end; returns on equity are company-defined and not strictly comparable. Data as of 22 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Progressive, Allstate, Chubb, Travelers, AIG, Hartford (SEC EDGAR); Bureau of Labor Statistics; U.S. Treasury;
+FRED; AM Best; Triple-I; Milliman; Insurance Business; Yahoo Finance; Andra Markets 2026-154, 2026-186 and 2026-200.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US P&C INSURERS IN 2026
+
+6 OF 6
+
+risk: a cat
+year in 2027

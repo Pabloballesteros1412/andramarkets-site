@@ -1,0 +1,953 @@
+Andra Markets · Global Markets Research
+US Equities · Pharmaceuticals
+
+Thematic Research
+Report No. 2026-299 · Tuesday, 22 December 2026
+
+Sector Review · Patent expiries to 2030, the deals, Washington’s terms, the guides and the multiples
+
+Big Pharma and the Patent
+Cliff: Paid for Growth,
+Discounted for the Cliff
+Drugmakers had a better year than the market: Merck is up 29%, AbbVie 26% and
+Johnson & Johnson 23% against 7% for the S&P 500. Pfizer and Bristol Myers Squibb,
+which lose the most to generics by 2028, barely moved. This report measures the sales at
+risk, the deals bought to replace them, the price of Washington’s tariff relief, the latest
+guides and what the shares already discount.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The patent cliff has sorted big pharma. Merck depends on Keytruda for 49% of
+
+PFE 9.3x,
+ABBV 20.6x
+
+its sales and Bristol Myers on Eliquis and Opdivo for 51%, all due to lose US exclusivity in 2028;
+Pfizer has a third of its revenue in drugs that go between 2026 and 2028 and told investors on 15
+December that 2027 revenue will fall to $58–61 billion, about $5 billion of it lost to generics. The
+shares were priced accordingly: Pfizer is up 4.9% this year and trades at 9.3 times 2027 earnings,
+Bristol Myers at 8.6 times, while AbbVie, whose Humira cliff is behind it, is up 25.8% at 20.6 times.
+They have paid for relief twice, in deals and in most-favoured-nation prices that exempt them from the
+100% tariff. The market pays for visible replacement growth and discounts the rest. We prefer Merck
+and AstraZeneca, where the gap is funded, to Pfizer’s yield.
+Merck, 2026 to 21 Dec
+
+Pfizer 2027 revenue guide
+
++29.3%
+
+$58–61bn
+
+$136.08; Keytruda 49% of
+2025 sales
+
+vs $62–64bn in 2026; ≈
+$5bn LOE hit
+
+BMS sales losing US
+exclusivity in 2028
+
+AstraZeneca for Rhythm
+
+BMS 51% at risk;
+Merck 49%
+
+relief bought
+twice
+
+$10.1bn
+
+51%
+
+$128 a share in cash plus a
+$14 CVR
+
+Eliquis $14.4bn, Opdivo
+$10.0bn (2025)
+
+Exhibit 1. Merck, AbbVie, Johnson & Johnson, Pfizer, Bristol Myers Squibb and the S&P 500 in 2026 (31 December
+2025 = 100); the XLV health-care fund relative to the S&P 500 below (%)
+S&P 500 107
+
+MERCK 129
+
+ABBVIE 126
+
+J&J 123
+
+PFIZER 105
+
+BMS 103
+
+the cliff names
+flat on the year
+
+140
+129
+126
+123
+
+120
+
+107
+105
+103
+
+100
+
+XLV relative to the S&P 500 (%)
+
+10
+
+health care ahead
+by 7.1% now
+
+0
+−10
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-21DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 21 December 2026; price returns. Lower panel: XLV total over S&P 500 total,
+minus one. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIG PHARMA AND THE PATENT CLIFF
+
+1 OF 6
+
+1.0 A Good Year, Split by the Calendar
+XLV +15.0%,
+S&P +7.4%
+
+Who loses what, and when
+
+Health care was one of the better places to be in 2026. The XLV fund is up 15.0% to Monday’s close
+against 7.4% for the S&P 500, helped by the tariff settlement and a buyout wave in biotech that Andra
+Markets has covered in 2026-182 and 2026-260. Within big pharma the returns line up with the patent
+calendar. Amgen is up 43.6%, Merck 29.3%, Gilead 26.8%, AbbVie 25.8% and Johnson & Johnson
+22.9%; Pfizer is up 4.9% and Bristol Myers 3.4%, and AstraZeneca’s New York line is down 5.4%
+(0.8% in London, where sterling’s fall does not count). Novo Nordisk, down 25.0%, is the year’s loser
+(2026-25). December has been harder: since the 11 December close Pfizer has lost 6.1%, Bristol Myers
+6.9% and AstraZeneca 5.9%, while the S&P 500 gained 4.0%.
+
+PFE, BMY
++4.9%, +3.4%
+
+Exhibit 2. Change in share price in 2026 to 21 December: large drugmakers, the XLV and the S&P 500 (%)
+Amgen
+Merck
+Gilead
+AbbVie
+Johnson & Johnson
+Eli Lilly
+XLV health care
+Sanofi
+S&P 500
+Novartis
+Pfizer
+Bristol Myers Squibb
+GSK
+AstraZeneca
+Novo Nordisk
+
++43.6%
+
+cliff names at
+the bottom
+
++29.3%
++26.8%
++25.8%
++22.9%
++22.3%
++15.0%
++7.9%
++7.4%
++6.5%
++4.9%
++3.4%
+−2.6%
+−5.4%
+−25.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 21 December 2026, price only; US listings (ADRs for Novartis, Sanofi, GSK
+and Novo Nordisk). Andra Markets arithmetic.
+
+2.0 The Cliff: What Goes by 2028
+Bridion:
+−67% in a year
+
+Half of two companies
+
+The companies’ own patent tables put the cliff in 2028. Merck expects biosimilar Keytruda in the
+United States from December 2028, when the compound patent expires, and in Europe in 2031;
+Keytruda sold $31.6 billion in 2025, 48.7% of Merck’s revenue. Eliquis, shared by Bristol Myers and
+Pfizer, faces generics on 1 April 2028 under the settlements, and Opdivo loses its US patent the same
+year: together 50.8% of Bristol Myers’ revenue. Pfizer’s exposure comes sooner and in smaller pieces,
+with Vyndaqel’s basic patent in 2026 (2028 if an extension is granted) and Ibrance and Xtandi in 2027.
+The eight lines in Exhibit 3 sold about $82 billion last year. How fast the sales go is already visible:
+Merck’s Bridion, which lost US exclusivity this year, sold $144 million in the third quarter, 67% less
+than a year earlier, and Johnson & Johnson’s Stelara fell from $10.4 billion in 2024 to $6.1 billion in
+2025. A small-molecule cliff takes two-thirds of sales within a year; biologics such as Keytruda and
+Opdivo usually erode more slowly.
+
+$82bn of 2025
+sales at risk
+
+Exhibit 3. 2025 sales of the largest medicines losing US exclusivity in 2026–2028 ($ billion)
+
+14.4
+
+Eliquis (BMS, 2028)
+10.0
+
+Opdivo (BMS, 2028)
+8.0
+
+Eliquis (Pfizer, 2028)
+6.4
+
+Vyndaqel (Pfizer, 2026–28)
+5.2
+
+Gardasil (Merck, 2028)
+
+4.1
+
+Ibrance (Pfizer, 2027)
+Xtandi (Pfizer, 2027)
+0.0
+
+Keytruda alone
+= $31.6bn
+
+31.6
+
+Keytruda (Merck, 2028)
+
+2.2
+
+5.0
+
+10.0
+
+15.0
+
+20.0
+
+25.0
+
+30.0
+
+35.0
+
+Sources: Merck, Bristol Myers Squibb and Pfizer, Forms 10-K for 2025 (product sales and patent tables). Pfizer’s Eliquis figure is its
+alliance revenue and product sales; Xtandi is Pfizer’s share.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIG PHARMA AND THE PATENT CLIFF
+
+2 OF 6
+
+Exhibit A. Revenue at risk: share of each company’s 2025 revenue in medicines losing US exclusivity by 2028
+
+Company
+
+2025 revenue Medicines
+
+Sales at risk
+
+Share
+
+Bristol Myers Squibb
+
+$48.2bn Eliquis, Opdivo
+
+$24.5bn
+
+50.8%
+
+Merck
+
+$65.0bn Keytruda (Gardasil adds 8.0%)
+
+$31.6bn
+
+48.7%
+
+Pfizer
+
+$62.6bn Eliquis, Vyndaqel, Ibrance, Xtandi
+
+$20.7bn
+
+33.0%
+
+$6.1bn
+
+lost 2025
+
+Q3: $0.7bn
+
+−31% y/y
+
+Johnson & Johnson
+
+— Stelara, already generic
+
+AbbVie
+
+— Humira, already biosimilar
+
+Sources: Forms 10-K for 2025 of each company; AbbVie third-quarter 2026 release (8-K, 30 October). Shares are Andra Markets
+arithmetic. Biosimilar timing can move with litigation; Merck notes Keytruda patents running to 2029.
+
+3.0 Merck: Keytruda’s Second Form
+Qlex 9.7% of
+Keytruda sales
+
+Moving patients under the skin
+
+Merck’s answer to the cliff has two parts. The first is Keytruda Qlex, the injection under the skin
+approved last year, which carries patents to 2043 in the United States: it sold $830 million in the third
+quarter, 9.7% of Keytruda’s total, against $128 million in the first. If oncologists move enough patients
+before 2028, biosimilars of the intravenous form will find a smaller market. The second is buying:
+Cidara and Terns cost Merck one-time charges of $9.0 billion and $5.7 billion this year, which is why
+its 2026 non-GAAP EPS guide is only $2.77–2.82 against $8.98 in 2025. Without those and a $0.12
+licence charge it would be about $8.85. Third-quarter sales rose 5% to $18.1 billion, with Winrevair up
+93% to $694 million and Gardasil up 14%. At $136 the stock is 13.0% below its August high.
+
+2026 EPS incl.
+$6.05 of charges
+
+Exhibit 4. Merck: Keytruda sales by quarter, intravenous and Keytruda Qlex under the skin ($ million)
+Keytruda (intravenous)
+8,000
+
+Qlex 5 → 830
+
+Keytruda Qlex
+8,337
+
+8,142
+
+7,956
+
+7,906
+
+7,904
+
+7,771
+
+7,205
+
+6,000
+4,000
+2,000
+0
+
+0
+
+0
+
+5
+
+35
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+128
+
+Q1 26
+
+830
+
+463
+
+Q2 26
+
+Q3 26
+
+Source: Merck & Co., third-quarter 2026 earnings release (Form 8-K, 29 October 2026), product sales table.
+
+4.0 Filling the Gap: The Deals
+AZ: $10.1bn
++ $1.1bn CVR
+
+Bolt-ons, not mergers
+
+No large drugmaker bought another this year; they bought biotechs with late-stage drugs. Andra
+Markets 2026-260 counted about $170 billion of biotech takeovers. Since then the pace has held.
+AstraZeneca agreed on 15 December to pay $128 a share in cash for Rhythm Pharmaceuticals, a 48%
+premium to the price before the first press report, plus a $14 right tied to an approval, about $11.2
+billion in all, funded with new debt; it expects to close in the first half of 2027. Bristol Myers agreed
+on 10 December to buy Halia Therapeutics for $1.8 billion and fell 2.2% that day. Johnson & Johnson
+signed for Ollin Biosciences on 16 November ($2.2 billion upfront) after Firefly Bio and Sail
+Biomedicines; the three cut its 2027 EPS by about $1.43.The deals are small next to the gaps: the
+biggest, Rhythm, adds a few billion of peak sales against tens of billions at risk.
+
+J&J: $1.43
+of dilution
+
+Exhibit 5. The largest drug deals of 2026 by upfront value ($ billion); the six companies in this report in blue
+Sanofi–Insmed
+AbbVie–Apogee
+GSK–Nuvalent
+AstraZeneca–Rhythm
+Gilead–Arcellx
+Lilly–Centessa
+Merck–Terns
+J&J–Ollin
+Bristol Myers–Halia
+
+Sanofi paid more
+than the next
+three
+
+41.0
+10.9
+10.6
+10.1
+7.8
+7.8
+6.7
+2.2
+1.8
+
+0.0
+10.0
+20.0
+30.0
+40.0
+Sources: AstraZeneca 6-K of 15 December 2026; Andra Markets 2026-260 (other deals); BioPharma Dive (Halia); trade press (Ollin).
+Excludes contingent payments.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIG PHARMA AND THE PATENT CLIFF
+
+3 OF 6
+
+Exhibit B. Deals by the large drugmakers in 2026
+
+Buyer
+
+Target
+
+Value When
+
+AbbVie
+
+Apogee Therapeutics
+
+AstraZeneca
+
+Rhythm Pharmaceuticals
+
+Merck
+
+Cidara Therapeutics
+
+Merck
+
+Terns Pharmaceuticals
+
+Johnson & Johnson
+
+Ollin Biosciences
+
+$2.2bn + milestones 16 Nov
+
+eye disease
+
+Bristol Myers Squibb
+
+Halia Therapeutics
+
+$1.8bn + milestones 10 Dec
+
+blood cancer (MDS)
+
+Pfizer
+
+Sciwind (ecnoglutide, China)
+
+$10.9bn closed Q3
+$10.1bn + CVR 15 Dec
+$9.0bn charge closed 2026
+$6.7bn Mar; closed
+
+up to $495m 24 Feb
+
+Area
+immunology
+rare obesity
+influenza prevention
+leukaemia (CML)
+
+obesity, licence
+
+Sources: AstraZeneca 6-K of 15 December 2026; Merck 8-K of 29 October 2026 (charges); AbbVie 8-K of 30 October 2026; Andra
+Markets 2026-260 (Apogee, Terns values); BioPharma Dive (Halia, 10 December); trade press (Ollin, Sciwind).
+
+5.0 Washington’s Price for Tariff Relief
+26 signatories,
+89% of brands
+
+MFN for a zero rate
+
+The tariff terms are set out in 2026-182: a 100% duty on imported patented medicines under Section
+232, cut to zero until 20 January 2029 for companies that sign most-favoured-nation pricing
+agreements. Every company in this report has signed: Pfizer first, on 30 September 2025, then
+AstraZeneca, Merck and Bristol Myers in the December 2025 round, and Johnson & Johnson and
+AbbVie in January. On 31 August nine more companies joined, taking the total to
+26, covering 89% of the branded market, according to the White House. The cost shows up as price:
+Medicaid at the lowest rich-country price, cash sales through TrumpRx.gov and new launches at MFN
+prices. Medicare’s negotiated prices add to it: Eliquis’s took effect on 1 January and Ibrance’s and
+Xtandi’s follow in January 2027. The deals came with investment pledges, $100 billion over a decade
+from AbbVie alone and $19.6 billion from the nine August signatories, and the White House says
+patients saved more than $700 million through TrumpRx by August. The cost is hard to isolate in the
+accounts: Pfizer names ‘global pricing dynamics’ next to expiring patents among its 2027 headwinds,
+and AstraZeneca cites pricing pressure alongside the loss of Farxiga’s and Brilinta’s exclusivity. The
+tariff risk has become a margin cost the companies can plan for.
+Exhibit C. US pricing and tariff status of the large drugmakers
+
+Company
+
+MFN agreement
+
+Tariff rate
+
+Medicare negotiated price
+
+Pfizer
+
+30 Sep 2025
+
+0% to Jan 2029
+
+Eliquis 2026; Ibrance, Xtandi 2027
+
+AstraZeneca
+
+Oct 2025
+
+0% to Jan 2029
+
+Farxiga 2026
+
+Merck, Bristol Myers
+
+19 Dec 2025
+
+0% to Jan 2029
+
+Januvia, Eliquis 2026
+
+Johnson & Johnson
+
+8 Jan 2026
+
+0% to Jan 2029
+
+Stelara, Xarelto 2026
+
+AbbVie
+
+12 Jan 2026
+
+0% to Jan 2029
+
+Imbruvica 2026
+
+Sources: Proclamation 11020 and Andra Markets 2026-182 (tariff terms); White House fact sheet of 31 August 2026 (26 companies,
+89%); Pfizer 10-K for 2025 (Medicare); agreement dates from company releases as reported by AJMC, Fierce Pharma and Bloomberg.
+
+6.0 Results and Guidance
+PFE −4.9%
+on the 2027 guide
+
+2027 is the test
+
+The third quarter was good almost everywhere, which is why the guides for 2027 matter more. Pfizer
+gave its own on 15 December: revenue of $58–61 billion, against $62–64 billion this year, and
+adjusted EPS of $2.70–2.90, with about $5 billion lost to expiring patents and no buybacks; launched
+and acquired products should grow about 20%, and chief executive Albert Bourla expects a return to
+growth toward the end of the decade. The shares fell 4.9%. Johnson & Johnson, on 8 December,
+guided 2027 sales up 5–6% and promised double-digit growth in 2029 and 7–9% a year to 2032; the
+stock did not move. Bristol Myers raised its 2026 revenue range to $49.75–50.25 billion as Eliquis rose
+25% and its growth portfolio reached 59% of sales. AbbVie raised its EPS guide to $13.95–13.99 as
+Skyrizi and Rinvoq grew 23–24%, and AstraZeneca’s core EPS rose 14% in nine months; its shares
+rose 7.0% on results day. The companies with growth already in their numbers were paid for it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIG PHARMA AND THE PATENT CLIFF
+
+4 OF 6
+
+J&J: 2029
+double digits
+
+Exhibit D. Third-quarter 2026 results and guidance
+
+Company
+
+Q3
+revenue
+
+Change 2026 guide
+
+2027 guide
+
+Johnson & Johnson
+
+$25.4bn
+
++5.9% sales $101.2bn; EPS $11.10
+
+sales +5–6%; EPS $10.90–
+11.10
+
+Merck
+
+$18.1bn
+
+AbbVie
+
+$17.4bn
+
+Pfizer
+
+$16.6bn
+
+flat $62–64bn; EPS $2.95–3.05
+(op.)
+
+$58–61bn; EPS $2.70–2.90
+
+AstraZeneca
+
+$16.2bn
+
++7% rev. + mid-high single digit
+
+February
+
+Bristol Myers
+Squibb
+
+$13.1bn
+
++7% $49.75–50.25bn; EPS $6.35–
+6.55
+
+February
+
++5% $66.8–67.3bn; EPS $2.77–2.82
+
+January
+
++10.3% EPS $13.95–13.99
+
+January
+
+Sources: third-quarter releases (8-Ks of 13, 29 and 30 October and 4 November 2026; AstraZeneca 6-K of 30 October); Pfizer 8-K of 15
+December; J&J 8-K of 8 December. EPS are adjusted, non-GAAP or core and include deal charges. ‘January’ and ‘February’ are
+expected reporting months.
+
+Exhibit 6. Share-price reaction on the day of each company’s results, guidance or deal news, autumn 2026 (%)
++7.0%
+
+AstraZeneca Q3 (30 Oct)
++3.8%
+
+Merck Q3 (29 Oct)
++2.6%
+
+Pfizer Q3 (4 Nov)
++1.4%
+
+Bristol Myers Q3 (29 Oct)
+
++1.4%
+
+AbbVie Q3 (30 Oct)
+0.0%
+
+J&J review (8 Dec)
+−2.2%
+
+Bristol Myers, Halia (10 Dec)
+Pfizer 2027 guide (15 Dec)
+J&J Q3, talc (13 Oct)
+
+growth rewarded,
+guides punished
+
+−4.9%
+−5.7%
+
+−6.0%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
++6.0%
+
++8.0%
+
+Source: Yahoo Finance closes, change on the day (AstraZeneca on NYSE; +7.0% also in London). Dates from the companies’ filings.
+
+7.0 Valuation
+PFE yield
+6.6%
+
+The cliff is in the price
+
+The multiples rank the companies by how far away their cliff is. Johnson & Johnson trades at
+23.1 times its 2027 EPS guide and AbbVie at 20.6 times this year’s, with Lilly higher still (2026-281).
+AstraZeneca is at 16.3 times annualized core earnings and Merck at 15.4 times 2026 EPS before deal
+charges. Pfizer at 9.3 times 2027 EPS and Bristol Myers at 8.6 times 2026 are priced as if earnings will
+shrink, and they pay dividend yields of 6.6% and 4.5%. The sector sits near 19–20 times forward
+earnings (2026-182). Earnings growth ranks them the same way: Johnson & Johnson guides 7.8%
+growth in 2027 EPS at the midpoint, while Pfizer’s guide implies a fall of about 7%, from $3.00 to
+$2.80. Size follows: at $612 billion, Johnson & Johnson is worth more than Merck, Pfizer and Bristol
+Myers together ($598 billion). A low multiple here is not a discount; it is the cliff, priced, and it rerates only when replacement sales show in the results.
+Exhibit E. Valuation at the close of 21 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value P/E (basis)
+
+Yield
+
+Johnson & Johnson
+
+$254.43
+
++22.9%
+
+$612bn 23.1x (2027 guide)
+
+2.1%
+
+AbbVie
+
+$287.33
+
++25.8%
+
+$508bn 20.6x (2026 guide)
+
+2.4%
+
+Merck
+
+$136.08
+
++29.3%
+
+$335bn 15.4x (2026 ex charges)
+
+2.5%
+
+AstraZeneca
+
+$173.85
+
+−5.4%
+
+$270bn 16.3x (9M core, annualized)
+
+1.2%
+
+Pfizer
+
+$26.11
+
++4.9%
+
+$149bn 9.3x (2027 guide)
+
+6.6%
+
+Bristol Myers Squibb
+
+$55.75
+
++3.4%
+
+$114bn 8.6x (2026 guide)
+
+4.5%
+
+Sources: Yahoo Finance closes and dividends paid in the past 12 months; share counts from 10-Q cover pages (AstraZeneca: 1,551m
+shares, 6-K of 1 December). EPS at guidance midpoints. Andra Markets arithmetic, not consensus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIG PHARMA AND THE PATENT CLIFF
+
+5 OF 6
+
+J&J 23.1x,
+BMY 8.6x
+
+7.5 What to Watch
+
+Guides first, generics later
+
+Exhibit F. The calendar for the patent cliff
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Medicare prices: Ibrance, Xtandi
+
+Pfizer’s first 2027 price cuts
+
+Jan–Feb 2027
+
+Q4 results; Merck, AbbVie, BMS, AZ guides
+
+how much of 2028 shows in 2027
+
+H1 2027
+
+Rhythm deal closes
+
+AstraZeneca’s debt and core EPS
+
+1 Apr 2028
+
+US generic Eliquis
+
+BMS’s and Pfizer’s largest drug
+
+Dec 2028
+
+US biosimilar Keytruda possible
+
+49% of Merck’s 2025 sales
+
+20 Jan 2029
+
+MFN tariff exemption ends
+
+zero rate lapses unless renewed
+
+Sources: Pfizer, Merck and BMS 10-Ks for 2025; AstraZeneca 6-K of 15 December 2026; Proclamation 11020. Results months follow
+each company’s usual schedule and are not confirmed.
+
+8.0 Our Reading
+prefer MRK,
+AZN
+
+two risks
+
+Pay for the bridge, not the yield
+
+The cliff is no longer a surprise; it is in the guides and the prices. What separates the companies is
+whether replacement growth is already visible. We prefer Merck, where Keytruda Qlex is taking share
+before 2028, and AstraZeneca, whose growth comes from many medicines, which has fallen 17.0%
+from its February high and which is paying for Rhythm with debt, not shares. AbbVie is the proof that
+a cliff can be crossed, but at 20.6 times it is priced for it. Pfizer and Bristol Myers are cheap for a
+reason: their 2027 numbers will show the losses before the new drugs, and Pfizer expects growth only
+toward the end of the decade.
+
+PFE, BMY:
+value traps?
+
+Two things could change this. A bigger deal by Pfizer or Bristol Myers, paid partly in shares, would lift
+growth but dilute holders already paid to wait. And Washington: the MFN terms expire in 2029, and
+any extension of Medicare negotiation to more biologics would hit the companies now trading at
+growth multiples hardest. Fourth-quarter results in January are where the 2027 guides for Merck,
+AbbVie and Bristol Myers will set the next leg.
+Evidence, not price, would change our mind on the cheap pair. For Pfizer it is the launched and
+acquired products, which grew 32% in the third quarter and must grow about 20% next year to offset
+$5 billion of expiries; for Bristol Myers it is a growth portfolio that already makes 59% of sales and
+must reach most of it before April 2028. Either would show first in the February guides.
+
+reading: the patent cliff is priced. pay for visible replacement growth,
+merck and astrazeneca; treat pfizer and bristol myers as yield, not value
+Methodology and Source Notes
+Method. This report is based on the 2025 Forms 10-K of Merck, Pfizer, Bristol Myers Squibb and Johnson & Johnson (product sales
+and patent tables), third-quarter 2026 releases (8-K and 6-K exhibits via SEC EDGAR), Pfizer’s 2027 guidance (8-K, 15 December),
+Johnson & Johnson’s Enterprise Business Review (8-K, 8 December) and AstraZeneca’s Rhythm announcement (6-K, 15 December).
+Prices are Yahoo Finance closes. Multiples use guidance midpoints and are Andra Markets arithmetic; Merck’s excludes its disclosed
+deal charges and AstraZeneca’s annualizes nine-month core EPS. Secondary: the Halia, Ollin and Sciwind terms (trade press), the
+MFN agreement dates and AbbVie’s $100 billion pledge (AJMC, Fierce Pharma, Bloomberg), the Medicare selections other than
+Pfizer’s, the Apogee and Terns values (2026-260) and the sector multiple (2026-182). Data as of 22 December 2026. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Merck, Pfizer, Bristol Myers Squibb, AbbVie, Johnson & Johnson, AstraZeneca (SEC EDGAR); The White
+House; Federal Register; BioPharma Dive; AJMC; Fierce Pharma; Yahoo Finance; Andra Markets 2026-25, 2026-182, 2026-260,
+2026-281 and 2026-291.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BIG PHARMA AND THE PATENT CLIFF
+
+6 OF 6
+
+what would
+make us buy

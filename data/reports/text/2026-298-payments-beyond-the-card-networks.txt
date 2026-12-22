@@ -1,0 +1,1064 @@
+Andra Markets · Global Markets Research
+US Equities · Payments and Fintech
+
+Thematic Research
+Report No. 2026-298 · Tuesday, 22 December 2026
+
+Thematic Research · Third-quarter results of seven payments and fintech companies
+
+Beyond the Card Networks:
+Payments and Fintech in 2026
+Visa and Mastercard are up 23% and 15% this year. The companies that sit around them,
+the wallets, the processors, the lenders and the trading apps, are down by an average of a
+fifth, though most of them grew faster. This report reads volumes and take rates, branded
+checkout, buy-now-pay-later and consumer credit, crypto and stablecoin revenue, and what
+the prices now assume.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Our seven fintechs, PayPal, Block, Adyen, Fiserv, Affirm, Robinhood and SoFi,
+
+PayPal take
+rate 1.76%
+
+are down 21.6% on average this year to Monday’s close, while Visa and Mastercard average +19.4%
+(Andra Markets 2026-240). The losses have little to do with growth. PayPal processed $487 billion in
+the third quarter, up 6%, but its take rate fell to 1.76% and branded checkout grew only about 1%.
+Adyen grew volume 30% and fell 13% in a day when it cut its margin guide. Affirm’s volume rose
+34% and SoFi’s revenue 44%, yet two Fed hikes have raised their funding costs and SoFi has halved.
+Crypto revenue has fallen with Bitcoin, down 48.6%: Coinbase’s transaction revenue fell 44% and
+Robinhood’s crypto revenue 55%. The market is paying for toll roads and selling anything that
+depends on rates, credit or crypto prices. Our preference is the cash: PayPal at 10 times earnings and
+Block at 18, over the lenders and the trading apps.
+Seven fintechs, 2026
+
+PayPal TPV, Q3 2026
+
+average
+
+$487bn
+
+−21.6%
+Visa +23.4%, Mastercard
++15.4%; S&P 500 +7.4%
+
++6%; take rate 1.76% vs
+1.84%
+
+Affirm GMV, quarter to
+Sep
+
+Coinbase transaction
+
++34%
+
+−44%
+
+$14.4bn; 30+ day
+delinquency 2.9%
+
+$590m in Q3; Bitcoin
+−48.6% in 2026
+
+XYZ (R1) 113.0
+
+AFRM (R1) 91.1
+
+HOOD (R1) 66.4
+
+SOFI (R1) 49.9
+
+V/MA (R1) 119.4
+140.0
+119.4
+120.0
+113.0
+
+100.0
+94.9
+91.1
+80.0
+66.4
+
+60.0
+
+49.9
+
+gap now
+−41 pts
+
+Seven fintechs minus V/MA (pts)
+
+0
+−20
+−40
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-21DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 21 December 2026. V/MA is the average of Visa and Mastercard. Lower
+panel: equal-weight average of PayPal, Block, Adyen (in euros), Fiserv, Affirm, Robinhood and SoFi minus V/MA, index points. Andra
+Markets arithmetic; price only.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Bitcoin −48.6%
+
+revenue
+
+Exhibit 1. PayPal, Block, Affirm, Robinhood and SoFi against Visa and Mastercard in 2026 (31 December 2025 =
+100), with the gap between our seven fintechs and the two networks in points
+PYPL (R1) 94.9
+
+fintechs −21.6%,
+V/MA +19.4%
+
+PAYMENTS AND FINTECH IN 2026
+
+1 OF 6
+
+SoFi halved;
+Robinhood
+−34%
+
+1.0 Growth Without a Rating
+Block adj.
+EPS +109%
+
+Third quarter 2026
+
+Exhibit A sets the third quarter side by side. Four of the seven grew faster than Visa’s 15%: SoFi’s
+adjusted revenue rose 44%, Affirm’s 35%, Adyen’s 23% and Block’s gross profit 22%, with adjusted
+EPS up 109% after a year of cost cuts; Block now guides to $4.15 a share for 2026 and adjusted
+operating income up 30% in 2027. The two laggards are the incumbents. PayPal’s revenue grew 2%
+and Fiserv’s organic revenue was flat; Fiserv wrote off $6.45 billion of goodwill, raised its savings
+target to $1 billion and kept its 2026 guide of $7.20-7.40 a share. Robinhood is the exception the other
+way, with revenue up 12% but adjusted EPS down 3%, as crypto trading shrank. Growth was there;
+what the market priced was who earns it from rates, credit and crypto, and how that changes when the
+Fed raises rates, as it has twice this year, most recently on 9 December (2026-154).
+
+Fiserv:
+$6.45bn
+write-down
+
+Exhibit A. The fintech scoreboard: third quarter of 2026 against a year earlier
+
+Company
+
+Volume
+
+Growth
+
+Revenue / GP
+
+Growth
+
+EPS (adj.)
+
+Share, 2026
+
+PayPal
+
+TPV $487bn
+
++6%
+
+rev. $8.58bn
+
++2%
+
+$1.45, +8%
+
+−5.1%
+
+Block
+
+Square GPV $76bn
+
++14%
+
+GP $3.24bn
+
++22%
+
+$1.13, +109%
+
++13.0%
+
+Adyen
+
+€451bn
+
++30%
+
+rev. €738m
+
++23%
+
+adj. rev. $4.85bn
+
+0% org.
+
+$1.75
+
+−27.5%
+
+Fiserv
+
+−38.9%
+
+Affirm (to Sep)
+
+GMV $14.4bn
+
++34%
+
+rev. $1.26bn
+
++35%
+
+NI $164m
+
+−8.9%
+
+Robinhood
+
+assets $396bn
+
++19%
+
+rev. $1.42bn
+
++12%
+
+$0.60, −3%
+
+−33.6%
+
+17.1m members
+
++35%
+
+adj. rev. $1.37bn
+
++44%
+
+$0.18, +64%
+
+−50.1%
+
+SoFi
+
+Sources: third-quarter 2026 releases via SEC EDGAR: PayPal (27 October), Block (3 November), Fiserv (3 November), Affirm fiscal first
+quarter (5 November), Robinhood (27 October), SoFi (27 October); Yahoo Finance closes to 21 December (Adyen in euros, Amsterdam).
+Secondary: Adyen’s third-quarter figures as reported by Investing.com (28 October).
+
+2.0 PayPal and Branded Checkout
+branded
+checkout ≈ +1%
+
+Volume up, take rate down
+
+PayPal is the clearest case of volume without pricing. Total payment volume rose 6% to $487 billion,
+but more of it is unbranded processing through Braintree and peer-to-peer transfers on Venmo, which
+earn less than the PayPal button. Revenue per dollar processed has fallen in five of the last six quarters,
+from 1.87% to 1.76%, and transaction margin per dollar from 0.89% to 0.81%. Branded checkout, the
+profitable core, grew about 1% at constant currency, the company said, in a 1% to 2% range for a
+fourth quarter, and it expects the same in the fourth. Enrique Lores, chief executive since March, has
+raised the 2026 non-GAAP EPS guide to about $5.60, 5% above 2025, and named a new finance chief
+and two business heads in November. The shares trade at about 10 times that guide and PayPal bought
+back $6.0 billion of stock in the last twelve months, 13% of today’s market value.
+
+$6.0bn of
+buybacks in
+12 months
+
+Exhibit 2. PayPal net revenue as a share of total payment volume by quarter (%)
+2.00%
+
+1.87%
+
+1.87%
+
+1.84%
+
+1.83%
+
+1.80%
+
+1.78%
+
+1.76%
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+−11 bp in
+eighteen
+months
+
+1.50%
+1.00%
+0.50%
+0.00%
+
+Source: Andra Markets arithmetic on PayPal quarterly results releases (8-K exhibits 99.1) via SEC EDGAR, first quarter 2025 to third
+quarter 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAYMENTS AND FINTECH IN 2026
+
+2 OF 6
+
+Exhibit B. PayPal by quarter since the start of 2025
+
+Quarter
+
+TPV
+
+Q1 2025
+
+Growth
+
+Net revenue
+
+TM$
+
+TM$ / TPV
+
+Non-GAAP EPS
+
+$417bn
+
+$7,791m
+
+$3,716m
+
+0.89%
+
+$1.33
+
+Q2 2025
+
+$444bn
+
+$8,288m
+
+$3,844m
+
+0.87%
+
+$1.40
+
+Q3 2025
+
+$458bn
+
+$8,417m
+
+$3,871m
+
+0.85%
+
+$1.34
+
+Q4 2025
+
+$475bn
+
++9%
+
+$8,676m
+
+$4,034m
+
+0.85%
+
+$1.23
+
+Q1 2026
+
+$464bn
+
++11%
+
+$8,353m
+
+$3,810m
+
+0.82%
+
+$1.34
+
+Q2 2026
+
+$486bn
+
++10%
+
+$8,682m
+
+$3,900m
+
+0.80%
+
+$1.38
+
+Q3 2026
+
+$487bn
+
++6%
+
+$8,584m
+
+$3,950m
+
+0.81%
+
+$1.45
+
+Q4 2026 guide
+
+≈ $1.43
+
+Sources: PayPal results releases of 3 February, 5 May, 28 July and 27 October 2026 via SEC EDGAR; 2025 quarters are the prior-year
+columns; 2025 EPS for Q1 and Q2 is derived from the reported growth rates. TM$ is transaction margin dollars. Branded checkout
+growth is from PayPal’s third-quarter investor newsletter (company material, not in the 8-K).
+
+3.0 Block, Adyen and Fiserv
+Square GPV
++14%, best
+since 2023
+
+The merchant side splits
+
+The three merchant businesses went three ways. Block is the year’s winner in the group, up 13.0%:
+Square’s volume growth accelerated to 14%, the fastest since early 2023, Cash App reached 60 million
+monthly transacting actives and its gross profit grew 27%, and the shares rose 15.3% the day after the
+results. It also paid for its past, with a $764 million net payment under a deferred prosecution
+agreement with the Justice Department signed on 14 December, already accrued, and $2 billion of new
+bonds at 6.625% and 7%. Adyen grew volume 30% to €451 billion, but on 28 October it cut its 2026
+EBITDA margin guide to about 50% and dropped its 55% target for 2028 to invest in its Talon.One
+and Orb acquisitions; the shares fell 13.3% that day and are 38.9% lower this year. Fiserv is the
+turnaround: organic revenue was flat, Clover is still growing, and at 6.7 times its 2026 guide the price
+assumes it never recovers.
+
+Adyen −13.3%
+on 28 Oct
+
+Exhibit C. The merchant side in the third quarter of 2026
+
+Business
+
+Volume Growth
+
+Profit line
+
+Outlook
+
+Block: Square
+
+GPV +14%; US +10%, intl
+$76.4bn +26%
+
+GP $1.16bn, +14%
+
+GPV growth to accelerate in
+2027
+
+60m actives commerce vol. +14%
+
+GP $2.07bn, +27%
+
+Block GP +15% or more in
+2027
+
+net revenue €738m,
++23%
+
+2026 EBITDA margin ≈
+50%
+
+adj. op. margin 31.2%
+(37.0%)
+
+$500m buyback in Q4
+
+Block: Cash
+App
+Adyen
+Fiserv
+
+€451bn +30%
+organic revenue 0%
+
+Sources: Block third-quarter shareholder letter and Fiserv third-quarter release (8-K exhibits 99.1) via SEC EDGAR. Secondary: Adyen’s
+figures as reported by Investing.com from its 28 October business update; its take rate was about 0.16% of volume.
+
+4.0 Buy Now, Pay Later and Consumer Credit
+Affirm funding
+6.0%, +27 bp
+in the quarter
+
+Credit holds, funding costs more
+
+Instalment lending is still the fastest-growing part of consumer credit (Andra Markets 2026-272).
+Affirm’s volume rose 34% to $14.4 billion in the quarter to September, its Affirm Card grew 117% to
+23% of volume, and 2.9% of its monthly instalment loans were 30 days late, nine basis points more
+than a year earlier. It guides to more than $65 billion of volume in its fiscal 2027. Block’s consumer
+lending, Cash App Borrow and Afterpay, originated $19.0 billion, up 40%, and SoFi a record $16.9
+billion of loans. The cost is funding: Affirm’s average funding cost rose 27 basis points in the quarter
+to 6.0%, and its guide assumes rates keep rising in 2027. Credit has held; the price of money has not,
+which is why the lenders have fallen with the Fed’s two hikes even as their loans perform. PayPal
+lends too, but sells many of its buy-now-pay-later receivables to outside investors, which is why its
+adjusted free cash flow excludes the timing of those loans. Klarna, listed in New York in 2025, is down
+47.3% this year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAYMENTS AND FINTECH IN 2026
+
+3 OF 6
+
+Block lending
+$19.0bn, +40%
+
+Exhibit D. Buy-now-pay-later and consumer lenders in the third quarter of 2026
+
+Lender
+
+Originations /
+Growth Credit
+GMV
+
+Affirm (to Sep)
+
+$14.4bn GMV
+
+Block: Borrow and
+Afterpay
+
+$19.0bn
+
+SoFi
+
+$16.9bn loans
+
+Funding and outlook
+
++34% 30+ days late 2.9%, +9 bp
+
+funding cost 6.0%; FY27
+GMV >$65bn
+
++40% Borrow moved to sixweek loans
+
+2027 adj. op. income +30%
+
+record ‘in line with expectations’
+
+2027 EPS guide $0.90
+
+Klarna
+
+share −47.3% in 2026
+
+Sources: Affirm fiscal first-quarter 2027 shareholder letter, Block third-quarter shareholder letter and SoFi third-quarter release (8-K
+exhibits 99.1) via SEC EDGAR; Yahoo Finance for Klarna. Affirm’s delinquency is monthly instalment loans excluding Peloton.
+
+5.0 Stablecoins and Crypto Revenue
+Coinbase
+$1.05bn →
+$590m
+
+Down with Bitcoin
+
+Bitcoin closed on Monday at $44,984, 48.6% lower this year, and crypto revenue fell with it.
+Coinbase’s transaction revenue fell from $1.05 billion a year earlier to $590 million, and its stablecoin
+revenue, mostly its share of the interest on USDC reserves, from $355 million to $328 million as
+USDC supply shrank (2026-256). Robinhood’s crypto revenue fell 55% to $120 million, replaced by
+event contracts on its prediction markets, up more than sixfold to $173 million. Block’s bitcoin gross
+profit halved after it cut fees on Cash App. PayPal’s own stablecoin, PYUSD, has shrunk by almost a
+third this year to $2.5 billion. For these companies stablecoins are so far a source of interest income,
+not a new payment rail; the rules of the GENIUS Act take effect on 18 January and the larger flows, as
+2026-240 showed, are being settled through Visa.
+
+Robinhood:
+prediction
+markets ×6
+
+Exhibit 3. Coinbase revenue by quarter: transaction revenue and subscription and services revenue ($ million)
+Transaction revenue
+
+transactions
+−44% in a
+year
+
+Subscription and services
+
+1250
+1046
+
+983
+
+1000
+717
+
+750
+
+695
+
+756
+599
+
+584
+
+555
+
+590
+
+570
+
+500
+250
+0
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: Coinbase third-quarter 2026 shareholder presentation (8-K exhibit, 29 October 2026) via SEC EDGAR. Subscription and
+services includes stablecoin revenue ($328m in Q3 2026).
+
+Exhibit E. Crypto and stablecoin exposure in the third quarter of 2026
+
+Company
+
+Crypto line
+
+Q3 2026
+
+Change
+
+Share, 2026
+
+Coinbase
+
+transaction revenue
+
+$590m
+
+−44%
+
+−57.2%
+
+Coinbase
+
+stablecoin revenue
+
+$328m
+
+−8%
+
+Robinhood
+
+cryptocurrencies revenue
+
+$120m
+
+−55%
+
+−33.6%
+
+Block
+
+bitcoin gross profit
+
+$52m
+
+−50%
+
++13.0%
+
+Circle (USDC issuer)
+
+USDC in circulation, 14 Dec
+
+$69.7bn
+
+−8.3% in 2026
+
+−41.8%
+
+PayPal
+
+PYUSD in circulation, 14 Dec
+
+$2.5bn
+
+−29.7% in 2026
+
+−5.1%
+
+Sources: Coinbase, Robinhood and Block third-quarter releases via SEC EDGAR (Block bitcoin gross profit is Andra Markets arithmetic:
+bitcoin revenue less bitcoin costs); stablecoin supply from DefiLlama via Andra Markets 2026-256; Yahoo Finance closes to 21
+December.
+
+6.0 Robinhood and SoFi
+SoFi: 2027
+EPS $0.90
+
+Record quarters, falling shares
+
+The two consumer apps had record quarters and lost a third and a half of their value. Robinhood’s
+revenue reached $1.42 billion, its platform assets $396 billion, up 19%, and net deposits $71 billion
+over twelve months; it now holds the assets of the new Trump Accounts for children and its Gold
+subscribers rose 34% to 5.2 million. But nearly a third of its revenue is interest, which falls with
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAYMENTS AND FINTECH IN 2026
+
+4 OF 6
+
+securities lending, and crypto trading has halved. SoFi added a record 1.2 million members to 17.1
+million, raised its 2026 guide to $0.61 a share and set 2027 at $0.90; its shares rose 13.4% on the day
+and have since fallen to $13.06, 50.1% down this year, as markets priced the December hike that its
+plan, built for cuts, did not expect. At 14.5 times its own 2027 guide, SoFi is priced as a lender, not a
+platform.
+
+7.0 Valuation and Our Reading
+PYPL 9.9x,
+FISV 6.7x
+
+HOOD net
+deposits $71bn
+in 12 months
+
+Buy the cash, not the cycle
+
+Exhibit F puts the group on its own guides. PayPal at 9.9 times 2026 earnings and Fiserv at 6.7 times
+are priced for decline, Block at 17.7 times for steady growth, and Robinhood at about 31 times its
+annualised third quarter for a recovery in trading. Visa and Mastercard, at 32 to 33 times, carry the
+premium. We would own PayPal, where a buyback of 13% of the company a year does the work even
+if branded checkout grows only 1% to 2%, and Block, whose 2027 guide of 30% growth in adjusted
+operating income is not in an 18 times multiple. We would wait on the lenders until the Fed stops; their
+credit is fine, their funding is not. Robinhood and Coinbase need Bitcoin to turn, and we would not pay
+31 times for that. The risks to our view are a deeper consumer slowdown in 2027 and the swipe-fee
+bill, which would hit the networks first.
+
+prefer PYPL,
+XYZ; avoid
+HOOD at 31x
+
+Exhibit 4. Change in 2026 to 21 December: card networks, payments and fintech shares (%)
+Visa
+Mastercard
+Global Payments
+Block
+S&P 500
+PayPal
+Toast
+Affirm
+Fiserv
+Robinhood
+Adyen
+Circle
+Klarna
+SoFi
+Coinbase
+
++23.4%
+
+networks
+up, crypto
+and lenders
+down
+
++15.4%
++13.5%
++13.0%
++7.4%
+−5.1%
+−5.8%
+−8.9%
+−27.5%
+−33.6%
+−38.9%
+−41.8%
+−47.3%
+−50.1%
+−57.2%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 21 December 2026 (Adyen in euros). Andra Markets arithmetic; price only.
+
+Exhibit F. Valuations at the close of 21 December 2026
+
+Company
+
+Price
+
+Market value
+
+PayPal
+
+$55.42
+
+≈ $46bn
+
+9.9x 2026 non-GAAP EPS guide ≈ $5.60
+
+Block
+
+$73.52
+
+≈ $44bn
+
+17.7x 2026 adj. EPS guide $4.15
+
+Fiserv
+
+$48.72
+
+≈ $26bn
+
+6.7x 2026 adj. EPS guide $7.20-7.40
+
+Affirm
+
+$67.78
+
+≈ $23bn
+
+Robinhood
+
+$75.05
+
+≈ $68bn
+
+≈ 31x Q3 adj. EPS $0.60, annualised
+
+SoFi
+
+$13.06
+
+≈ $17bn
+
+21.4x / 14.5x 2026 guide $0.61 / 2027 $0.90
+
+Visa / Mastercard
+
+$432.70 / $658.99
+
+Multiple Basis
+
+≈ 13.5x FY27 adj. op. income ≈ $1.7bn implied
+
+32-33x Andra Markets 2026-240
+
+Sources: Yahoo Finance closes; share counts from 10-Q covers (PayPal 830.7m, Fiserv 532.0m, Affirm 339.0m, Robinhood 900.5m, SoFi
+1,297.8m) and Block’s third-quarter basic weighted shares (602.5m); guides from company releases. Affirm’s figure is Andra Markets
+arithmetic on its FY27 guide (GMV >$65.25bn, revenue ≈ 8.49% of GMV, adjusted operating margin >30.75%).
+
+7.5 What Would Change Our View
+watch: the
+Fed, branded
+checkout,
+Bitcoin
+
+Three signals for 2027
+
+Three readings would move us. The first is the Fed: the December projections put two more hikes in
+2027 (2026-154), and every one adds to the funding bill of Affirm and SoFi; a pause would make the
+lenders the cheapest growth in the group. The second is PayPal’s branded checkout, stuck at 1% to 2%:
+growth of 3% or more would show that the button is still winning at the checkout, and the shares
+would deserve more than ten times earnings. The third is Bitcoin, which sets the revenue of Coinbase
+and much of Robinhood’s; we would not buy either on growth alone until crypto volumes stop falling.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAYMENTS AND FINTECH IN 2026
+
+5 OF 6
+
+Exhibit G. The signals we watch, where they stand and what they would mean
+
+Signal
+
+Now
+
+Bullish if
+
+Who it moves
+
+Fed funds target
+
+4.00-4.25%; two hikes priced
+for 2027
+
+a pause in early 2027
+
+Affirm, SoFi, Klarna
+
+PayPal branded
+checkout
+
+≈ +1% (Q3), 1-2% guided for
+Q4
+
+3% or more
+
+PayPal
+
+Bitcoin and crypto
+volumes
+
+$44,984, −48.6% in 2026
+
+volumes rise for a quarter
+
+Coinbase, Robinhood
+
+Adyen margin
+
+≈ 50% EBITDA margin for
+2026
+
+a 2027 guide back above
+50%
+
+Adyen
+
+Stablecoin supply
+
+$281bn on 14 Dec, −7%
+
+growth after GENIUS takes
+effect
+
+Circle, Coinbase,
+PayPal
+
+Swipe-fee bill (CCCA)
+
+backed by the President in
+January
+
+it stays in committee
+
+card networks,
+PayPal
+
+Sources: Andra Markets 2026-154 and 2026-256; company releases and press reports cited above; Yahoo Finance (Bitcoin, 21
+December).
+
+Exhibit H. The calendar for payments and fintech
+
+Date
+
+Event
+
+Why it matters
+
+18 Jan 2027
+
+GENIUS Act rules take effect
+
+stablecoin issuers and rewards
+
+Late Jan 2027
+
+First FOMC meeting of 2027
+
+a third hike would hit lenders’ funding
+
+Late Jan-early Feb
+
+Fourth-quarter results
+
+PayPal branded checkout; Block’s 2027 guide
+
+Mid-Jan 2027
+
+Card lenders’ December credit 8-Ks
+
+holiday credit, seasonal charge-offs
+
+1 Feb 2027
+
+Claire Bramley joins PayPal as CFO
+
+the new team’s first plan
+
+Early Feb 2027
+
+Affirm fiscal Q2 results
+
+holiday GMV, guided $17.9-18.2bn
+
+Sources: Andra Markets 2026-154 and 2026-256; PayPal 8-K of 20 November 2026; Affirm fiscal first-quarter 2027 letter. Results dates
+follow each company’s usual timing and are not all announced.
+
+reading: the fintechs grew and still fell, because rates, credit and crypto
+set their prices. own the cash: paypal and block; wait on the lenders
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 results releases and shareholder letters of PayPal, Block, Fiserv, Affirm (fiscal
+first quarter 2027), Robinhood, SoFi and Coinbase (8-K exhibits), PayPal’s earlier 2026 releases and its 8-K of 20 November, Block’s
+8-Ks of 27 November, 4 and 17 December, Fiserv’s and the others’ 10-Q covers, all via SEC EDGAR. Andra Markets 2026-154,
+2026-240, 2026-256 and 2026-272 provide the Fed, card-network, stablecoin and consumer-credit background. Secondary: Adyen’s
+third-quarter volume, revenue and margin guidance (Investing.com report of its 28 October update), PayPal’s branded checkout
+growth (its investor newsletter) and the date Enrique Lores took over (press reports). Take rates and multiples are Andra Markets
+arithmetic. Share returns are Yahoo Finance closes, price only; the seven-company average is equal-weighted. Data as of 22 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. PayPal, Block, Fiserv, Affirm, Robinhood, SoFi, Coinbase (8-K, 10-Q via SEC EDGAR); Adyen via
+Investing.com; Yahoo Finance; Andra Markets 2026-154, 2026-240, 2026-256 and 2026-272.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAYMENTS AND FINTECH IN 2026
+
+6 OF 6

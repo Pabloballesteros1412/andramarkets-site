@@ -1,6 +1,123 @@
 {
   "reports": [
     {
+      "slug": "2026-303-upgraded-and-still-hiking",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Upgraded and Still Hiking: The Rand, a 3% Target and the JSE After the Miners' Year",
+      "summary": "Rand -6.8% to 17.76 as fuel lifts CPI to 5.4% against a new 3% target; SARB at 7.25% after two hikes. S&P BB+ and a 10-year spread over Treasuries narrowest since 2007. JSE -11.8% in dollars; miners lag.",
+      "tags": [
+        "fx",
+        "rates",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-302-argentina-in-2026",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Argentina in 2026: Stable Peso, Nervous Bonds",
+      "summary": "Peso -10.4% but 24% inside its band, reserves a record $51.6bn, inflation 1.5% in Nov, IMF review done; yet the spread hit 1,094 on 2027 election fears and is now 785. We prefer the Globales and YPF.",
+      "tags": [
+        "fx",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-301-sixteen-per-cent-by-design",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Sixteen Per Cent by Design: The Lira's Managed Slide, a 36% Policy Rate and Turkey's Markets in 2026",
+      "summary": "Lira -16.3% in 2026 to 51.32, yet up 8.6% in real terms; CBRT held at 36% on 10 Dec but funds at 39% after a fund collapse drained reserves. Lira carry +17.4%; BIST 100 -17.5% in dollars. Hold carry, avoid banks.",
+      "tags": [
+        "fx",
+        "rates",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-300-us-pc-insurers-in-2026",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "US P&C Insurers in 2026: Peak Margins, Cheaper Cars",
+      "summary": "US P&C insurers lag the S&P since November (KIX +6.6% vs +7.4%) after a peak-margin year: 9M industry combined ratio 92.9, but car insurance prices are falling as repair costs rise. We prefer Chubb and Travelers.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-299-big-pharma-patent-cliff",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Big Pharma and the Patent Cliff: Paid for Growth, Discounted for the Cliff",
+      "summary": "Big pharma split by patent calendar: Merck +29%, AbbVie +26%; Pfizer +4.9%, BMS +3.4%. Keytruda is 49% of Merck sales and Eliquis/Opdivo 51% of BMS, all losing US exclusivity in 2028; Pfizer trades at 9.3x 2027 EPS.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-298-payments-beyond-the-card-networks",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Beyond the Card Networks: Payments and Fintech in 2026",
+      "summary": "Seven fintechs fell 21.6% on average in 2026 as Visa and Mastercard rose 19.4%. Most grew faster, but rates, credit costs and a 48.6% Bitcoin fall set their prices. We prefer PayPal and Block.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-297-crypto-stocks-in-2026",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Crypto Stocks in 2026: The Exchanges Fell With Bitcoin, the Landlords Did Not",
+      "summary": "Bitcoin -48.6% in 2026; Coinbase -57%, Strategy -62% and worth 0.68x its 855,000 BTC, Circle -42%. Robinhood's crypto fell to 8.5% of revenue; miners with AI leases rose (Riot +38.5%) while IREN fell 64%.",
+      "tags": [
+        "equities",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-296-chip-equipment-in-2026",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Chip Equipment in 2026: Record Orders, Half the June Price, and a Bill on the President's Desk",
+      "summary": "Wafer fab equipment is forecast to rise 34% this year and 32% next, yet Applied, Lam, KLA and Tokyo Electron are up only 20% against the chip index's 43%. On 21 Dec the House passed curbs on China tool sales.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-295-airbus-in-2026",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Airbus in 2026: A Record December to Find, an Engine Queue to Clear",
+      "summary": "Airbus delivered 709 jets in eleven months and needs 161 in December to reach its target of about 870, a record month. Pratt engines and the Spirit sites set the pace; the shares are up 4.5% against Boeing's -25.8%.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-294-uber-and-the-robotaxi-race",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Uber and the Robotaxi Race: Record Earnings, Falling Shares",
+      "summary": "Uber grew bookings 20% and profit 38% in Q3 and still fell 26.1% in 2026, its lowest since early 2024, as the robotaxi race left investors unsure whether autonomy is a threat or a new supply source.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-293-us-reits-in-2026",
       "date": "2026-12-22",
       "type": "research",
