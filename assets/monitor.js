@@ -271,7 +271,7 @@
     if (h) {
       var cell = function (k, v) { return "<span>" + k + "<b>" + v + "</b></span>"; };
       $("#pos").innerHTML = (h.px == null ? "" : cell("Price", esc(unit(h.u)) + num(h.px, 2))) + cell("Quantity", (h.q < 0 ? MINUS : "") + (hid ? "••••" : num(h.q, h.q % 1 ? 4 : 0))) + (h.d ? cell("First bought", date(h.d, true)) : "") +
-        (h.c == null ? "" : cell("Paid", money(h.c))) + cell("Worth", money(h.v)) + (sources().length > 1 ? cell("At", esc(h.at.join(", "))) : "") + (h.gain == null ? "" : cell("Gain", gained(h.gain))) + (h.co ? '<a class="lnk" href="' + BASE + "companies/" + esc(slug(h.co.s)) + '/">Company page</a>' : "") + '<button type="button" class="lnk" data-all>Whole portfolio</button>';
+        (h.c == null ? "" : cell("Paid", money(h.c))) + cell("Worth", money(h.v)) + (sources().length > 1 ? cell("At", esc(h.at.join(", "))) : "") + (h.gain == null ? "" : cell("Gain", gained(h.gain))) + (page(h.co) ? '<a class="lnk" href="' + page(h.co) + '">Company page</a>' : "") + '<button type="button" class="lnk" data-all>Whole portfolio</button>';
     }
     $$("#tb tr").forEach(function (r) { r.classList.toggle("on", r.hasAttribute("data-i") && +r.getAttribute("data-i") === i); });
     chart();
@@ -281,6 +281,9 @@
 
   var cut = {};
   function slug(s) { var f = s.toLowerCase().replace(/[.&]/g, "-"); return f === "go" || f === "live" ? f + "-us" : f; }
+  // A company's page on the site: its own, or for a US one without it, the live profile. Elsewhere there is none.
+  function page(c) { return !c || (c.x && c.m !== "us") ? "" : BASE + "companies/" + (c.x ? "live/?t=" + encodeURIComponent(c.s) : esc(slug(c.s)) + "/"); }
+  function named(h, text) { return page(h.co) ? '<a href="' + page(h.co) + '">' + text + "</a>" : text; }
   function logo(h) {
     var c = h.co;
     if (!c || !c.g || cut[c.s] === "") return '<span class="logo"></span>';
@@ -332,7 +335,7 @@
     });
     $("#tb").innerHTML = o.map(function (i) {
       var h = H[i];
-      return '<tr data-i="' + i + '"' + (i === sel ? ' class="on"' : "") + '><td><button type="button" class="nm">' + logo(h) + "<span>" + esc(h.n) + " <em>" + esc(h.t) + "</em></span></button></td><td>" + bar(h.w) + '</td><td class="c-p">' + (h.px == null ? "" : esc(unit(h.u)) + num(h.px, 2)) + "</td><td>" + pc(h.day, 2) + '</td><td class="c-s">' + spark(h) + '</td><td class="c-v">' + money(h.v) + '</td><td class="c-g">' + gained(h.gain) + "</td><td>" + pc(h.s) + '</td><td class="c-n">' + (h.r ? date(h.r[0]) + (h.r[1] ? ' <span class="m">exp.</span>' : "") : "") + "</td></tr>";
+      return '<tr data-i="' + i + '"' + (i === sel ? ' class="on"' : "") + '><td><span class="nm">' + named(h, logo(h) + "<span>" + esc(h.n) + " <em>" + esc(h.t) + "</em></span>") + '</span></td><td><button type="button" aria-label="' + esc(h.n) + ' on the chart">' + bar(h.w) + '</button></td><td class="c-p">' + (h.px == null ? "" : esc(unit(h.u)) + num(h.px, 2)) + "</td><td>" + pc(h.day, 2) + '</td><td class="c-s">' + spark(h) + '</td><td class="c-v">' + money(h.v) + '</td><td class="c-g">' + gained(h.gain) + "</td><td>" + pc(h.s) + '</td><td class="c-n">' + (h.r ? date(h.r[0]) + (h.r[1] ? ' <span class="m">exp.</span>' : "") : "") + "</td></tr>";
     }).join("") + '<tr><td><span class="nm"><span class="logo"></span><span>Cash <em>' + esc(S.base) + "</em></span></span></td><td>" + bar(cash) + '</td><td class="c-p"></td><td></td><td class="c-s"></td><td class="c-v">' + money(S.cash) + '</td><td class="c-g"></td><td></td><td class="c-n"></td></tr>';
   }
 
@@ -352,10 +355,10 @@
   function side() {
     var a = H.filter(function (h) { return h.rk != null; }).sort(function (x, y) { return y.rk - x.rk; }).slice(0, 6), mx = Math.max.apply(0, a.map(function (h) { return Math.max(Math.abs(h.rk), Math.abs(h.w)); }).concat(0.01));
     $("#rb").innerHTML = F.on ? a.map(function (h) {
-      return '<li><span title="' + esc(h.n) + '">' + esc(h.n.replace(/^iShares (Core )?/, "")) + '</span><span><i class="w"><b style="width:' + Math.abs(h.w) / mx * 100 + '%"></b></i><i><b style="width:' + Math.max(0, h.rk) / mx * 100 + '%"></b></i></span><span class="r"><em>' + share(h.w, 0) + "</em> &nbsp;" + share(+h.rk.toFixed(0), 0) + "</span></li>";
+      return '<li><span title="' + esc(h.n) + '">' + named(h, esc(h.n.replace(/^iShares (Core )?/, ""))) + '</span><span><i class="w"><b style="width:' + Math.abs(h.w) / mx * 100 + '%"></b></i><i><b style="width:' + Math.max(0, h.rk) / mx * 100 + '%"></b></i></span><span class="r"><em>' + share(h.w, 0) + "</em> &nbsp;" + share(+h.rk.toFixed(0), 0) + "</span></li>";
     }).join("") : '<li class="m" style="display:block">No figure yet.</li>';
     var ev = H.filter(function (h) { return h.r; }).sort(function (x, y) { return x.r[0] < y.r[0] ? -1 : 1; }).slice(0, 6);
-    $("#ev").innerHTML = ev.map(function (h) { return "<li><span>" + date(h.r[0]) + "</span><p>" + esc(h.n) + (h.r[1] ? ' <span class="m">expected</span>' : "") + "</p><span>" + share(h.w, 1) + "</span></li>"; }).join("") || '<li class="m" style="display:block">None in the calendar, which looks five weeks ahead.</li>';
+    $("#ev").innerHTML = ev.map(function (h) { return "<li><span>" + date(h.r[0]) + "</span><p>" + named(h, esc(h.n)) + (h.r[1] ? ' <span class="m">expected</span>' : "") + "</p><span>" + share(h.w, 1) + "</span></li>"; }).join("") || '<li class="m" style="display:block">None in the calendar, which looks five weeks ahead.</li>';
     var names = H.filter(function (h) { return h.co; }).map(function (h) { return { h: h, re: h.n.length > 2 ? new RegExp("(^|[^A-Za-z0-9])" + h.n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "($|[^A-Za-z0-9])") : null }; });
     var docs = [];
     P.docs.some(function (d) {
@@ -400,6 +403,7 @@
     var when = link && link.read ? new Date(link.read) : null, p = function (n) { return (n < 10 ? "0" : "") + n; };
     $("#st").textContent = text || (link && link.problem ? WHY[link.problem] || WHY.busy : books.length ? names() + "." + (P.asof ? " Prices at the close of " + date(P.asof) + "." : "") : when ? "Interactive Brokers, read only. Updated " + when.getDate() + " " + MONTHS[when.getMonth()] + " at " + p(when.getHours()) + ":" + p(when.getMinutes()) + "." : "");
     $("#re").hidden = !asks || busy; $("#up").hidden = !link || asks || busy;
+    $("#cn").textContent = demo() ? "Add a broker" : "Brokers";
   }
   function gate(head, text, act, href) {
     $("#gate").hidden = false; $("#app").hidden = true; $("#note").hidden = true;
@@ -408,9 +412,8 @@
   // One answer of the function: what is kept, or why there is nothing.
   function take(j) {
     if (j.error) return j.error;
-    link = j.link; snap = j.snap; books = j.books || [];
-    if (!link && !books.length) { S = null; H = []; gate("Portfolio monitor", "Your brokers beside Andra Markets' data: how your portfolio has done, where its risk is and what reports next. It reads your holdings and can do nothing else.", "Add a broker"); return ""; }
-    if (!snap && !books.length) {
+    link = j.link; snap = j.snap; books = (j.books || []).filter(function (k) { return k.n !== SIM; });
+    if (link && !snap && !books.length) {
       S = null;
       gate("Portfolio monitor", esc((WHY[link.problem] || WHY.busy) + (j.missing ? " Missing: " + j.missing.join("; ") + "." : "")), "Try again");
       $("[data-go]").setAttribute("data-again", "");
@@ -425,6 +428,7 @@
     };
     var need = ["us", "fx"].filter(function (k) { return P.files[k]; }).map(load), go = function () { gather(); prepare().then(paint, paint); };
     S = S || { base: "EUR" };   // until gather() says
+    if (!link && !books.length) { pretend(go); return ""; }
     Promise.all(need).then(go, go);
     return "";
   }
@@ -489,10 +493,11 @@
     "Trading 212": ["all", "Open <b>Menu</b>, then <b>History</b>.", "Choose the <b>export</b> icon and every date since you opened the account."],
     "XTB": ["all", "Open <b>Account History</b> on XTB's website.", "Choose <b>Cash Operations</b>, every date since you opened the account, and <b>Export</b>."]
   };
+  function demo() { return !link && !!bookOf(SIM); }
   function bookOf(n) { return books.filter(function (k) { return k.n === n; })[0] || null; }
   function dated(iso) { var d = new Date(iso); return d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear(); }
   function choose() {
-    show('<h2 id="dt">Add a broker</h2><p>Add as many as you have. They are shown as one portfolio.</p><input type="search" id="fd" placeholder="Find your broker" aria-label="Find your broker" autocomplete="off"><ul class="bk" id="bk"></ul>');
+    show('<h2 id="dt">Add a broker</h2><p>Add as many as you have. They are shown as one portfolio.' + (demo() ? " They take the place of the simulated one." : "") + '</p><input type="search" id="fd" placeholder="Find your broker" aria-label="Find your broker" autocomplete="off"><ul class="bk" id="bk"></ul>');
     var fill = function () {
       var q = $("#fd").value.trim().toLowerCase(), any = false;
       var part = function (t, a) {
@@ -500,12 +505,12 @@
         if (a.length) any = true;
         return a.length ? '<li class="hd">' + t + "</li>" + a.map(function (b) { return '<li><button type="button" data-b="' + esc(b) + '">' + esc(b) + (sources().indexOf(b) >= 0 ? "<span>Added</span>" : "") + "</button></li>"; }).join("") : "";
       };
-      var h = part("To try it, without an account", [SIM]) + part("Updates itself", [IB]) + part("From a file you download there", Object.keys(FILES)) + part("By hand", HAND);
+      var h = part("Updates itself", [IB]) + part("From a file you download there", Object.keys(FILES)) + part("By hand", HAND);
       $("#bk").innerHTML = h + '<li><button type="button" data-b="' + OTHER + '">' + (any ? "Another broker" : "Add it by hand") + "</button></li>";
     };
     $("#fd").oninput = fill; fill();
   }
-  function open(b) { now = b; if (b === IB) connect(); else if (b === SIM) pretend(); else if (FILES[b]) file(); else hand(); }
+  function open(b) { now = b; if (b === IB) connect(); else if (FILES[b]) file(); else hand(); }
 
   /* A made-up account, to try the monitor with: symbol, euros put in and days ago. What was paid is the real close
      of that day, taken back from the last one with the site's own returns. */
@@ -525,22 +530,17 @@
     });
     return pos.length ? { base: "EUR", asof: null, cash: [["EUR", 2240]], pos: pos } : null;
   }
-  function pretend() {
-    show('<h2 id="dt">' + SIM + '</h2><p>A made-up account, to try the monitor without a broker. Its holdings are invented. Its prices are the real closes, so it moves with the market every day.</p><div class="ac"><button type="button" class="pbtn" id="go">Connect</button><button type="button" class="lnk" data-c>Another broker</button></div><p class="err" id="er" role="alert"></p>');
-    $("#go").onclick = function () {
-      var go = this, er = $("#er"), keys = { us: 1, fx: 1 };
-      if (busy) return;
-      busy = true; go.disabled = true;
-      MADE.forEach(function (m) { if (by[m[0]]) keys[by[m[0]].m] = 1; });
-      Promise.all(Object.keys(keys).filter(function (k) { return P.files[k]; }).map(load)).then(function () {
-        var b = made();
-        return b ? A.fn("monitor", { action: "save", broker: SIM, kind: "file", book: b }) : { error: "prices" };
-      }).catch(function () { return { error: "prices" }; }).then(function (j) {
-        busy = false;
-        if (!j.error) { take(j); dg.close(); return; }
-        go.disabled = false; er.textContent = j.error === "signin" ? "Your session has ended. Sign in again." : j.error === "prices" ? "The prices could not be read. Try again in a minute." : "It was not connected. Try again in a minute.";
-      });
-    };
+  // With no broker yet the page opens on that account. It is made here on every visit and never kept.
+  function pretend(go) {
+    var keys = { us: 1, fx: 1 };
+    MADE.forEach(function (m) { if (by[m[0]]) keys[by[m[0]].m] = 1; });
+    Promise.all(Object.keys(keys).filter(function (k) { return P.files[k]; }).map(load)).then(function () {
+      var b = made();
+      if (!b) throw 0;
+      if (link || books.length) return;   // a broker was added meanwhile
+      books = [{ n: SIM, kind: "file", on: new Date().toISOString(), book: b }];
+      go();
+    }).catch(function () { if (!link && !books.length) gate("Portfolio monitor", "The prices could not be read. Try again in a minute, or add a broker.", "Add a broker"); });
   }
 
   function file() {
@@ -665,9 +665,8 @@
   }
 
   function manage() {
-    if (!sources().length) { choose(); return; }
+    if (!sources().length || demo()) { choose(); return; }
     var list = (link ? [[IB, link.problem ? WHY[link.problem] || WHY.busy : link.read ? "Updates itself. Read " + dated(link.read) : "Updates itself", "New token"]] : []).concat(books.map(function (k) {
-      if (k.n === SIM) return [k.n, "Made up, at real prices. Moves with every close", "Start again"];
       return [k.n, k.kind === "file" ? "From your file" + (k.book.asof ? " of " + date(k.book.asof, true) : "") : "By hand. Changed on " + dated(k.on), k.kind === "file" ? "New file" : "Edit"];
     }));
     show('<h2 id="dt">Your brokers</h2><p>Read only. Nothing here can buy, sell or move money.</p><ul class="cx">' + list.map(function (x) {
@@ -700,7 +699,7 @@
     sort = [k, sort[0] === k ? -sort[1] : k === "n" || k === "r" ? 1 : -1];
     table(); $('#hd [data-k="' + k + '"]').focus();
   };
-  $("#tb").onclick = function (e) { var r = e.target.closest("tr[data-i]"); if (r) { var i = +r.getAttribute("data-i"); pick(i === sel ? -1 : i); } };
+  $("#tb").onclick = function (e) { if (e.target.closest("a")) return; var r = e.target.closest("tr[data-i]"); if (r) { var i = +r.getAttribute("data-i"); pick(i === sel ? -1 : i); } };
   $("#pos").onclick = function (e) { if (e.target.closest("[data-all]")) pick(-1); };
   $("#plot").onpointermove = function (e) { cur = e.clientX - this.getBoundingClientRect().left; chart(); };
   $("#plot").onpointerleave = function () { cur = null; chart(); };

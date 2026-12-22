@@ -4712,7 +4712,7 @@ def analyzer_summary_page():
                  nav=False, footer=False, scene=False, index=False, bare=("analyzer-summary.css",))
 
 
-def monitor_page(risk, cal, docs):
+def monitor_page(risk, cal, docs, paged=()):
     """portfolio-monitor/: the reader's own brokers, read only (owner-approved mocks, 22 Dec 2026:
     docs/proposals/portfolio-monitor.html and portfolio-brokers.html). assets/monitor.js asks the Edge Function
     "monitor" (supabase/functions/monitor, docs/monitor.sql) for the holdings, and assets/monitor-files.js reads a
@@ -4728,7 +4728,8 @@ def monitor_page(risk, cal, docs):
         if px and c["u"] == "GBP" and c["s"].endswith(".L"):
             px /= 100
         companies.append(dict(c, d=CO_NAMES.get(c["s"]) or co_short(c["n"]), **({"g": logo.suffix[1:]} if logo else {}),
-                              **({"p": round(px, 4)} if px else {}), **({"i": isins[c["s"]]} if c["s"] in isins else {})))
+                              **({"p": round(px, 4)} if px else {}), **({"i": isins[c["s"]]} if c["s"] in isins else {}),
+                              **({"x": 1} if paged and (c["s"] not in paged or co_slug(c["s"]) == "live") else {})))  # no page of its own
     today = cal_today().isoformat()
     reports = {}
     for e in sorted((cal.get("events") or {}).values(), key=lambda e: e["date"]):
@@ -4746,7 +4747,7 @@ def monitor_page(risk, cal, docs):
     <dl class="kpi" id="kpi"></dl>
     <div class="l">
       <section aria-label="Chart"><div class="ph"><span id="ct" style="display:flex;gap:14px;align-items:center"></span><span class="lgd" id="key"></span><span class="g"></span><div class="seg" id="rg" role="group" aria-label="Range"></div></div><div class="pos" id="pos" hidden></div><div id="plot"></div></section>
-      <section class="hold" aria-label="Holdings"><div class="ph"><h2>Holdings</h2><span class="m">Choose one to see it on the chart</span></div><table><thead><tr id="hd"></tr></thead><tbody id="tb" translate="no"></tbody></table></section>
+      <section class="hold" aria-label="Holdings"><div class="ph"><h2>Holdings</h2><span class="m">Choose a name for its company page, or the rest of the row for the chart</span></div><table><thead><tr id="hd"></tr></thead><tbody id="tb" translate="no"></tbody></table></section>
     </div>
     <div class="rt">
       <section><div class="ph"><h2>Allocation</h2><span class="g"></span><div class="seg" id="al" role="group" aria-label="Allocation by"></div></div><ul class="bars" id="ab"></ul></section>
@@ -8400,7 +8401,7 @@ def main():
     (OUT / "analyzer" / "index.html").write_text(analyzer_page())
     (OUT / "analyzer" / "summary" / "index.html").write_text(analyzer_summary_page())
     (OUT / "portfolio-monitor").mkdir(exist_ok=True)
-    (OUT / "portfolio-monitor" / "index.html").write_text(monitor_page(risk, cal, universe))
+    (OUT / "portfolio-monitor" / "index.html").write_text(monitor_page(risk, cal, universe, set(companies["order"]) if companies else ()))
     for i, rec in enumerate(notes):
         newer = notes[i - 1] if i > 0 else None
         older = notes[i + 1] if i + 1 < len(notes) else None

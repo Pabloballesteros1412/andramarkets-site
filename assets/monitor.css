@@ -9,7 +9,7 @@
 .pm button,.pm input{font:inherit;color:inherit}.pm button{background:none;border:0;padding:0;cursor:pointer;text-align:inherit;border-radius:0}
 .pm h1,.pm h2,.pm p,.pm ul,.pm ol,.pm dl,.pm dd,.pm table{margin:0;padding:0}.pm ul{list-style:none}.pm a{color:inherit}
 .pm :focus-visible{outline:1px solid var(--ink);outline-offset:2px}
-.pm .gate{padding:clamp(56px,12vh,128px) 24px 80px;max-width:640px}
+.pm .gate{width:100%;max-width:var(--max);margin:0 auto;padding:clamp(56px,12vh,128px) var(--gutter) 80px}.pm .gate>h1,.pm .gate>p{max-width:592px}
 .pm .gate h1{font-size:clamp(2rem,4vw,2.75rem);font-weight:700;letter-spacing:-.03em;line-height:1.08}
 .pm .gate p{margin-top:14px;font-size:16px;line-height:1.55;color:var(--ink-2)}
 .pm .gate .pbtn{margin-top:26px;display:inline-flex;align-items:center;text-decoration:none}
@@ -79,6 +79,7 @@
 .pm tr.on td{background:#15181b!important}
 .pm tr.on td:first-child{box-shadow:inset 2px 0 var(--ink)}
 .pm .nm{display:flex;align-items:center;gap:14px;font-weight:500}
+.pm .nm a{display:flex;align-items:center;gap:inherit;min-height:32px;text-decoration:none}.pm .nm a:hover span:last-child,.pm .risk a:hover,.pm .ev a:hover{text-decoration:underline;text-underline-offset:.25em}.pm .risk a{text-decoration:none}
 .pm .nm span{overflow:hidden;text-overflow:ellipsis}
 .pm .nm em{font-style:normal;font-weight:400;color:var(--ink-3)}
 .pm .nm .logo{flex:none}
