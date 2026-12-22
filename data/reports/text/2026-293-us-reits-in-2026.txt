@@ -1,0 +1,989 @@
+Andra Markets · Global Markets Research
+US Equities · Real Estate
+
+Thematic Research
+Report No. 2026-293 · Tuesday, 22 December 2026
+
+Sector Review · The third-quarter results, the deals of 2026 and the ten-year at 5%
+
+US REITs in 2026: Ahead of the
+Market, and Behind the Buyers
+Real estate funds have beaten the S&P 500 this year even though the ten-year Treasury
+yield rose 84 basis points. The gains came from four sub-sectors and from private buyers,
+who paid premiums for six listed REITs, while offices and apartments lagged. This report
+reads the sub-sectors, earnings, cap rates against bond yields, the refinancing wall, the
+deals and what the shares say about asset values.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Real Estate Select Sector fund (XLRE) is up 8.9% in 2026 to Monday’s
+
+10-year
+4.18% → 5.02%
+
+close and Vanguard’s broader VNQ 7.9%, against 7.4% for the S&P 500, while the ten-year yield rose
+to 5.02% from 4.18%. The year was not smooth: the fund fell back to its starting level when the yield
+hit 5.31% on 5 October and recovered as it eased. Health-care landlords (+27.0%), data centres
+(+24.6%) and self-storage (+20.9%) carried it; residential REITs fell 3.1% and industrial and offices
+barely moved. Earnings split the same way, from Welltower’s 24.6% rise in normalized FFO per share
+to a 2.8% fall at MAA. Private capital set the floor: seven deals of more than $1 billion took listed
+REITs out or together, and cash buyers paid premiums of 12% to 34%. Public prices sit below what
+private buyers will pay. We prefer the landlords whose rents grow faster than their debt costs, and
+expect more take-privates in 2027.
+XLRE real estate fund,
+2026
+
++8.9%
+$43.94; +12.6% with
+dividends; VNQ +7.9%
+
+10-year Treasury, 21 Dec
+
+Best and worst sub-sector
+
+5.02%
+
++27.0%
+
+4.18% at end-2025; 5.31%
+on 5 Oct
+
+health care; residential
+−3.1%
+
+XLRE +8.9%;
+S&P +7.4%
+
+deals at 12-34%
+premiums
+
+REIT deals above $1bn,
+2026
+
+7
+largest: AvalonBay-Equity
+Residential, $69bn EV
+
+Exhibit 1. The XLRE real estate fund against the S&P 500 in 2026 (31 December 2025 = 100), with the 10-year
+Treasury yield (%, right); gap to the S&P 500 in points below
+REAL ESTATE XLRE (L) 108.9
+
+S&P 500 (L) 107.4
+
+5 Oct: yield
+5.31%,
+XLRE back to
+100.8
+
+US 10Y YIELD (R) 5.0
+
+115.0
+
+5.25%
+
+110.0
+
+5.0
+5.00%
+108.9
+107.4
+
+105.0
+
+4.75%
+4.50%
+
+100.0
+
+4.25%
+95.0
+
+daily correlation
+with yield −0.35
+
+4.00%
+10
+
+XLRE minus S&P 500 (pts)
+
+0
+−10
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE; FRED, DAILY, 31DEC2025-21DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 21 December 2026, price only (VNQ, not shown, ends at 107.9); FRED
+DGS10 to 18 December and the Treasury par curve (5.02%) for 21 December. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REITS IN 2026
+
+1 OF 6
+
+1.0 A Rate-Sensitive Sector in a Rising-Rate Year
+XLRE high
+28 Jul: +14.0%
+
+Up despite the ten-year
+
+Real estate should have had a bad year. The ten-year Treasury yield rose from 4.18% to 5.02% and
+touched 5.31% on 5 October, its highest close since 2002, and the Fed raised rates twice from
+September (Andra Markets 2026-154 and 2026-164). Property is priced off bond yields, and the link
+held day to day: XLRE’s daily changes have a correlation of −0.35 with changes in the yield this year.
+Yet the fund is up 8.9%, 12.6% with dividends, against 7.4% for the S&P 500. It peaked on 28 July,
+14.0% up, fell back to 100.8 when the yield peaked in October, and has recovered as the yield eased
+and money left technology. Seen over five years the sector is still in a hole: VNQ, at $95.44, is 14%
+below its level of January 2022, when the ten-year yielded 1.6%. The 2026 gain is a recovery in
+earnings, not a re-rating, and it was concentrated in a few kinds of building.
+
++12.6% with
+dividends
+
+Exhibit 2. Change in share price in 2026 to 21 December by REIT sub-sector, equal-weighted baskets (%)
++27.0%
+
+Health care
++20.9%
+
+Self-storage
++12.5%
+
+Retail
++8.9%
+
+Real estate (XLRE)
+
++7.4%
+
+S&P 500
++4.0%
+
+Towers
+Offices
+
++2.0%
+
+Industrial
+
++1.5%
+
+Residential
+
+four winners,
+four laggards
+
++24.6%
+
+Data centres
+
+−3.1%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
++25.0%
+
++30.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 21 December 2026, price only. Baskets: health care WELL, VTR, DOC; data
+centres EQIX, DLR; self-storage PSA, EXR, CUBE; retail SPG, KIM, FRT, O; towers AMT, CCI, SBAC; offices BXP, VNO, KRC, SLG;
+industrial PLD, REXR, EGP; residential VMRK (formerly EQR), MAA, ESS, UDR, CPT, INVH. Andra Markets arithmetic.
+
+2.0 The Sub-Sectors
+WELL +37.7%;
+EQIX +37.7%
+
+Demand you cannot build fast enough
+
+The winners share one feature: demand that new supply cannot meet quickly. Welltower, the largest
+senior-housing landlord, is up 37.7%; occupancy in its operating portfolio rose 3.2 points in a year and
+same-store NOI 21%, as the baby boomers reach their eighties. Equinix is up 37.7% and Digital Realty
+11.4%, although Digital is 15.4% below its April high as the cost of funding the build rose (Andra
+Markets 2026-193). Self-storage rallied on consolidation rather than on business, which Public Storage
+described as improving from cycle lows: its core FFO per share rose only 0.7%. Towers gained 4.0%;
+American Tower raised its revenue outlook because its data-centre unit beat its plan. The laggards are
+where supply is high or demand is shrinking: Sunbelt apartments, where MAA’s blended lease growth
+was 0.4% and its core FFO fell; industrial, where Prologis is flat despite 5.9% same-store NOI growth;
+and offices, where New York owners Vornado and SL Green rose and BXP and Kilroy fell. Outside our
+baskets the pattern holds: Iron Mountain, which leases data-centre space as well as archives, is up
+35.2% and Host Hotels 34.5%, while Alexandria, the life-science landlord with too many empty
+laboratories, is down 19.5%.
+Exhibit A. The sub-sectors in numbers
+
+Sub-sector
+
+2026 price Bellwether
+
+Q3 2026 operating signal
+
+Health care
+
++27.0% Welltower +37.7%
+
+SHO same-store NOI +21.0%; occupancy +320 bp
+
+Data centres
+
++24.6% Equinix +37.7%
+
+Digital Realty record bookings $627m (share)
+
+Self-storage
+
++20.9% Public Storage +23.5%
+
+same-store revenue guide 0% to +0.5%
+
+Towers
+
++4.0% American Tower +13.4%
+
+AFFO per share +3.2%
+
+Offices
+
++2.0% BXP −6.7%
+
+portfolio occupancy +100 bp in the quarter
+
+Industrial
+
++1.5% Prologis +0.9%
+
+cash same-store NOI +5.9%; occupancy 95.1%
+
+Residential
+
+−3.1% MAA −14.8%
+
+blended lease rate +0.4%; core FFO −2.8%
+
+Sources: Yahoo Finance closes; third-quarter results releases and supplements (8-K exhibits via SEC EDGAR) of Welltower (26 Oct),
+Digital Realty (29 Oct), Public Storage (26 Oct), American Tower (27 Oct), BXP (27 Oct), Prologis (15 Oct) and MAA (28 Oct 2026).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REITS IN 2026
+
+2 OF 6
+
+MAA −14.8%:
+Sunbelt supply
+
+3.0 Funds From Operations
+EQIX
+AFFO/share
++18.4%
+
+Growth where the rents are
+
+Funds from operations, the REIT measure of recurring cash earnings, grew in the third quarter at
+almost every large landlord, and most raised their full-year guides. The range is wide. Welltower’s
+normalized FFO per share rose 24.6% and Equinix’s AFFO per share 18.4%, which it now expects to
+rise 14% to 15% for the year. Digital Realty’s core FFO grew 11.1%, BXP’s FFO 8.6% and Prologis’s
+core FFO 7.4%. The large net-lease and retail landlords grew at 4% to 5%: Simon’s real estate FFO
+rose 4.7% and Realty Income’s AFFO 3.7%. At the bottom, Public Storage grew 0.7% and MAA’s core
+FFO fell 2.8%. The market has paid for growth, not for yield: the four fastest growers in Exhibit 3 rose
+20.0% on average this year, the four slowest 6.4%, and office earnings growth bought BXP nothing.
+
+most raised
+their 2026 guides
+
+Exhibit 3. FFO or AFFO per share, third quarter 2026 against a year earlier (%)
+
++18.4%
+
+Equinix
++11.1%
+
+Digital Realty
++8.6%
+
+BXP
+
++7.4%
+
+Prologis
++4.7%
+
+Simon Property
+Realty Income
+
++3.7%
+
+American Tower
+
++3.2%
++0.7%
+
+Public Storage
+MAA
+
+health care and
+data lead
+
++24.6%
+
+Welltower
+
+−2.8%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
++25.0%
+
+Sources: third-quarter results releases via SEC EDGAR. Measures as each company reports them: Welltower normalized FFO; Equinix
+diluted AFFO; Digital Realty core FFO excluding promote; BXP FFO; Prologis core FFO; Simon real estate FFO; Realty Income
+AFFO; American Tower AFFO; Public Storage core FFO; MAA core FFO.
+
+Exhibit F. Full-year 2026 guidance before and after the third-quarter results (per share, midpoints)
+
+REIT (measure)
+
+Before
+
+After
+
+Change
+
+Equinix (AFFO)
+
+$42.99
+
+$43.91
+
++2.1%
+
+Welltower (normalized FFO)
+
+$6.40
+
+$6.50
+
++1.6%
+
+Simon Property (real estate FFO)
+
+$13.25
+
+$13.35
+
++0.8%
+
+BXP (FFO)
+
+$7.02
+
+$7.07
+
++0.7%
+
+Public Storage (core FFO)
+
+$16.90
+
+$17.00
+
++0.6%
+
+Realty Income (AFFO)
+
+$4.445
+
+$4.455
+
++0.2%
+
+MAA (core FFO)
+
+$8.53
+
+$8.49
+
+−0.5%
+
+Sources: third-quarter results releases via SEC EDGAR, October and November 2026; previous ranges as shown in each release (BXP
+gives the $0.05 change in its midpoint). MAA cited ‘higher interest rates’ and a later recovery in new-lease pricing. Andra Markets
+arithmetic.
+
+4.0 Cap Rates Against Bond Yields
+PLD buys at
+4.2%; 10y 5.02%
+
+Buying below the Treasury
+
+A capitalization rate, a property’s net operating income divided by its price, is the yield a buyer
+accepts; it is normally set at a spread over the ten-year Treasury. That spread has closed for the best
+assets. In the third quarter Prologis bought warehouses at a weighted stabilized cap rate of 4.2%, 82
+basis points below the Treasury, and sold at 5.1%, betting on rent growth: rents on its leases signed in
+the quarter were 38% above the expiring ones on a net effective basis. Realty Income, whose rents rise
+slowly, invested $2.2 billion at an initial cash yield of 6.8%, about 180 basis points over the Treasury.
+Investment-grade borrowing sits in between: BXP sold ten-year notes at an effective 6.16%, and the
+ICE BBB corporate index yields 6.19%. Prices have adjusted only a little. Green Street’s commercial
+property index was 2.7% higher in November than a year earlier, and its co-head of research said cap
+rates are ‘20 to 30 basis points higher than they were this past summer’. A buyer at 4% to 5% needs
+rent growth to beat a 5% Treasury, which is why the money has gone where rents are rising.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REITS IN 2026
+
+3 OF 6
+
+cap rates +20-30
+bp
+since summer
+
+Exhibit 4. Yields on property and on debt, latest available (%)
+6.80%
+
+Realty Income, Q3 investments
+ICE BBB corporate index
+
+6.19%
+
+BXP 10-year notes (effective)
+
+6.16%
+
+the 10-year
+sits in the middle
+
+5.10%
+
+Prologis, Q3 sales
+
+5.02%
+
+US 10-year Treasury
+
+4.85%
+
+Public Storage new notes
+4.20%
+
+Prologis, Q3 acquisitions
+0.00%
+
+1.00%
+
+2.00%
+
+3.00%
+
+4.00%
+
+5.00%
+
+6.00%
+
+7.00%
+
+Sources: Prologis and Realty Income third-quarter 2026 supplements; BXP and Public Storage third-quarter releases (new senior notes);
+FRED BAMLC0A4CBBBEY (18 December); Treasury par curve (21 December). Cap rates are those the companies report on their own
+deals.
+
+The longer view shows how much of the rate shock is already in the price. VNQ fell 35.8% from the
+VNQ −35.8%
+23
+20
+t
+first week of 2022 to its low of $71.25 in the week of 23 October 2023, a few days after the ten-year
+2022 to Oc
+yield closed at 4.98%. The yield is back at that level, yet the fund is 34% higher than at the 2023 low,
+because three years of rent and FFO growth have raised the income the buildings earn. The market no
+longer sells REITs on every rise in yields; it sells the ones whose income does not grow.
+Exhibit 5. Vanguard Real Estate fund (VNQ, $, left) against the 10-year Treasury yield (%, right), weekly since
+January 2022
+VNQ (L) 95.4
+
+same yield,
++34% higher
+
+US 10Y YIELD (R) 5.0
+
+110.0
+
+Oct 2023 low:
+$71.25
+
+5.0
+5.00%
+
+100.0
+
+4.00%
+95.4
+
+90.0
+3.00%
+80.0
+2.00%
+70.0
+2023
+
+YAHOO FINANCE; FRED, WEEKLY, JAN2022-DEC2026
+
+2024
+
+2025
+
+2026
+
+Andra Markets
+
+Sources: Yahoo Finance weekly closes for VNQ (price only), January 2022 to 21 December 2026; FRED DGS10, value on the first day of
+each week, and the Treasury par curve for 21 December 2026.
+
+5.0 The Refinancing Wall
+$875bn due
+2026;
+$652bn in 2027
+
+Cheap debt rolls into dear debt
+
+The cost of debt is the slow part of the story. The Mortgage Bankers Association estimated in February
+that $875 billion of commercial and multifamily mortgages fall due in 2026 and $652 billion in 2027,
+with offices, hotels and industrial most exposed; much of it was written at rates of 3% to 4% before
+2022 and is being refinanced near 6% to 7% (the mortgage market faces the same arithmetic, Andra
+Markets 2026-250). Listed REITs are better placed than private owners, because they borrow
+unsecured, at fixed rates and over long terms, and investment-grade landlords have kept the bond
+market open: BXP issued $700 million of 6.05% notes due 2036, Digital Realty €1 billion at 5.125%
+and Public Storage $900 million at an effective 4.85%. But every refinancing at those coupons raises
+interest cost, which is why FFO growth lags rent growth at the most indebted landlords. The wall is a
+drag on earnings, not a solvency problem, for the listed REITs at least.
+Exhibit B. The refinancing wall and the price of new REIT debt
+
+Item
+
+Figure Source
+
+CRE mortgages maturing in 2026
+
+$875bn MBA, February 2026 (secondary)
+
+CRE mortgages maturing in 2027
+
+$652bn same
+
+BXP senior notes due 2036
+
+6.05% (6.16% eff.) BXP Q3 release
+
+Public Storage senior notes
+
+4.85% eff. Public Storage Q3 release
+
+Sources: as listed. The MBA figures (Commercial Real Estate Survey of Loan Maturity Volumes) are as reported by secondary sources and
+were not checked against MBA’s release, which could not be reached.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REITS IN 2026
+
+4 OF 6
+
+BXP: 6.05%
+coupon to 2036
+
+6.0 Mergers and Take-Privates
+$69bn EV:
+Vivmark
+
+Private money pays up
+
+The clearest verdict on public valuations came from buyers. In 2026 seven deals of more than $1
+billion took listed US REITs private or into a rival. The largest was a merger of equals: AvalonBay and
+Equity Residential combined in an all-stock deal announced on 21 May, valuing the group at about
+$69 billion including debt; it closed on 17 August and trades as Vivmark Residential. Public Storage
+bought National Storage Affiliates in shares for about $10.5 billion including debt, which explains
+much of storage’s rally. Five went to private capital or a rival for cash or shares: Brookfield bought
+Peakstone and, with CPP Investments, LXP Industrial, Affinius Veris Residential, Blue Owl Sila Realty
+and Ares Whitestone, at premiums of 12% to 34% to the undisturbed price. Private buyers keep paying
+more than the market for the same buildings, which is what a discount to net asset value means.
+
+Brookfield
+twice
+
+Exhibit C. US REIT mergers and take-privates announced in 2026
+
+Target (sector)
+
+Buyer
+
+Announced
+
+Value
+
+Premium
+
+Equity Residential + AvalonBay
+
+merger of equals
+
+21 May
+
+$69bn EV
+
+stock
+
+National Storage (storage)
+
+Public Storage
+
+16 Mar
+
+≈ $10.5bn
+
+stock, $41.68
+
+LXP Industrial (industrial)
+
+Brookfield, CPP
+
+20 Jul
+
+$5.2bn
+
+12.3% (30d)
+
+Veris Residential (apartments)
+
+Affinius consortium
+
+23 Feb
+
+$3.4bn
+
+23.2%
+
+Sila Realty (health care)
+
+Blue Owl
+
+20 Apr
+
+$2.4bn
+
+19.0%
+
+Whitestone (retail)
+
+Ares
+
+9 Apr
+
+$1.7bn
+
+12.2%
+
+Peakstone (industrial)
+
+Brookfield
+
+2 Feb
+
+$1.2bn
+
+34%
+
+Sources: merger announcements (8-K exhibits 99.1) via SEC EDGAR; values as announced, including debt. Premiums are to the last
+close before the announcement or the unaffected price as each release defines it (LXP: to the 30-day average). Global Net Lease’s $535m
+all-stock purchase of Modiv Industrial is not shown. All closed by 2 November 2026.
+
+7.0 Valuation Against Net Asset Value
+BXP 8.9x FFO;
+WELL 39.3x
+
+Cheap where growth is slow
+
+The market prices REITs on growth, so their earnings multiples range more widely than ever.
+Welltower trades at 39.3 times its guided 2026 FFO, Equinix at 24.0 times and Prologis at 20.5; Realty
+Income at 13.1, MAA at 13.9 and BXP at 8.9, an FFO yield of 11.2%. As a group the dividend yield,
+3.3% on XLRE’s last twelve months, is 1.8 points below the Treasury. Against net asset value, the
+price of the buildings in the private market, the take-privates are the best evidence we have: buyers
+paid 12% to 34% over the share price for industrial, apartment, retail and health-care portfolios, so the
+slower-growing REITs trade at a discount to what their assets would fetch. That discount is the
+opportunity and the risk: it closes through bids or through rising rents, and it widens if cap rates keep
+rising with the ten-year.
+Exhibit D. Valuation at the close of 21 December 2026
+
+REIT
+
+Price
+
+2026 FFO guide
+
+P/FFO
+
+FFO yield
+
+Dividend yield
+
+$255.56
+
+$6.47-6.53
+
+39.3x
+
+2.5%
+
+1.3%
+
+Equinix (AFFO)
+
+$1,055.02
+
+$43.71-44.11
+
+24.0x
+
+4.2%
+
+2.0%
+
+Digital Realty
+
+$172.42
+
+$8.30-8.35
+
+20.7x
+
+4.8%
+
+2.8%
+
+Prologis
+
+$128.76
+
+$6.25-6.29
+
+20.5x
+
+4.9%
+
+3.3%
+
+Public Storage
+
+$320.59
+
+$16.90-17.10
+
+18.9x
+
+5.3%
+
+3.7%
+
+American Tower (AFFO)
+
+$199.07
+
+$11.04-11.16
+
+17.9x
+
+5.6%
+
+3.6%
+
+Simon Property
+
+$219.53
+
+$13.30-13.40
+
+16.4x
+
+6.1%
+
+4.2%
+
+MAA
+
+$118.34
+
+$8.43-8.55
+
+13.9x
+
+7.2%
+
+5.2%
+
+Realty Income (AFFO)
+
+$58.23
+
+$4.45-4.46
+
+13.1x
+
+7.7%
+
+5.6%
+
+BXP
+
+$62.99
+
+$7.06-7.08
+
+8.9x
+
+11.2%
+
+4.4%
+
+Welltower
+
+Sources: Yahoo Finance closes and dividends; full-year 2026 guidance from third-quarter releases via SEC EDGAR (midpoints used;
+measures as in Exhibit 3). Dividend yields annualize the latest regular payment (Realty Income monthly). 10-year Treasury 5.02%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REITS IN 2026
+
+5 OF 6
+
+XLRE yield 3.3%
+vs 10y 5.02%
+
+7.5 What to Watch
+
+Rates, deals and the February guides
+
+Exhibit E. The calendar for REITs
+
+Date
+
+Event
+
+Why it matters
+
+mid-Jan 2027
+
+December CPI
+
+whether inflation lets the Fed pause
+
+27 Jan 2027
+
+Federal Reserve decision
+
+two more hikes pencilled in for 2027
+
+Feb 2027
+
+Q4 results and 2027 guides
+
+first read on FFO growth at 5% rates
+
+Feb 2027
+
+Treasury quarterly refunding
+
+coupon sizes and the term premium
+
+Through 2027
+
+maturities of ≈ $652bn
+
+refinancing at 6% to 7%
+
+Sources: Andra Markets 2026-154 and 2026-220 (Fed and refunding); MBA via secondary sources. REIT results dates follow each
+company’s usual schedule and are not yet announced.
+
+8.0 Our Reading
+own EQIX, WELL,
+PLD; watch BXP
+
+two ways
+to be wrong
+
+Own rent growth, rent the discount
+
+REITs have done better than a 5% Treasury yield implied because their earnings grew and private
+buyers underwrote the floor. We would own the landlords whose rents grow faster than their cost of
+debt, data centres, senior housing and the best warehouses, and accept their high multiples, because
+their FFO is compounding at 7% to 25%. Among the cheap names, offices at 9 times FFO and Sunbelt
+apartments at 14 are candidates for bids rather than for re-rating, and we expect more take-privates in
+2027, with Brookfield, Blue Owl and Ares all active buyers this year. The risk is the ten-year: a move
+above October’s 5.31% would raise cap rates again and hit the long-lease, slow-growth landlords
+hardest.
+There are two ways this reading could be wrong. If the ten-year falls back towards 4.5%, where it was
+as recently as April, the laggards would gain most: a 50 basis point fall in the yield matters more to an
+apartment REIT at 14 times FFO, with slow growth and a 5% dividend, than to a data-centre owner at
+21 to 24 times whose value rests on rents a decade out. And if the growth leaders stumble, if
+hyperscaler spending slows or senior-housing occupancy stalls, their multiples have far to fall:
+Welltower at 39 times FFO prices in years of 20% growth. We would hold the leaders in proportion,
+not in excess, and keep the cheap landlords whose balance sheets let them wait for a bid. The February
+guides will tell us which of the two worlds 2027 looks like.
+
+reading: reits beat the market by growing, not by yielding. own rent
+growth; let private buyers close the discount on the rest
+Methodology and Source Notes
+Method. This report is based on third-quarter 2026 results releases and supplements (8-K exhibits via SEC EDGAR) of Welltower,
+Equinix, Digital Realty, BXP, Prologis, Simon Property, Realty Income, American Tower, Public Storage and MAA, and on the merger
+announcements of Equity Residential and AvalonBay, Public Storage and National Storage Affiliates, LXP Industrial, Veris
+Residential, Sila Realty, Whitestone and Peakstone, with their closing 8-Ks. Vivmark Residential (VMRK) carries Equity Residential’s
+price history. Sub-sector returns are equal-weighted baskets of our choosing, price only. The ten-year yield is FRED and the Treasury
+par curve; the BBB yield is FRED. Secondary: the MBA maturity estimates, taken from press summaries, and Green Street’s
+November index and quote, from its website. We have no independent NAV estimates; the discount is inferred from deal premiums.
+P/FFO uses company guidance, not consensus. Data as of 22 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Welltower, Equinix, Digital Realty, BXP, Prologis, Simon Property, Realty Income, American Tower, Public
+Storage, MAA, Equity Residential (Vivmark), AvalonBay, National Storage Affiliates, LXP, Veris, Sila, Whitestone, Peakstone (SEC
+EDGAR); FRED (DGS10, BAMLC0A4CBBBEY); U.S. Treasury; Green Street; Mortgage Bankers Association; Yahoo Finance;
+Andra Markets 2026-154, 2026-164, 2026-193, 2026-220 and 2026-250.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REITS IN 2026
+
+6 OF 6
+
+risk: 10-year
+above 5.31%
+
+a 4.5% yield
+lifts the laggards

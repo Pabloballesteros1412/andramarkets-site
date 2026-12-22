@@ -1,6 +1,121 @@
 {
   "reports": [
     {
+      "slug": "2026-293-us-reits-in-2026",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "US REITs in 2026: Ahead of the Market, and Behind the Buyers",
+      "summary": "REITs beat the S&P 500 in 2026 (XLRE +8.9% vs +7.4%) despite a 5.02% 10-year, led by health care, data centres and storage. Seven deals at 12-34% premiums show public prices sit below private value.",
+      "tags": [
+        "equities",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-292-deficits-on-paper",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Deficits on Paper, Sellers in the Market: Silver, Platinum and Palladium After the January Bubble",
+      "summary": "Silver -40%, platinum -35%, palladium -45% in 2026 after records on 26 Jan; gold/silver ratio 87. Supply deficits persist on paper, but ETF selling and short speculators outweigh them. We prefer platinum.",
+      "tags": [
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-291-the-smi-in-2026",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "The SMI in 2026: Drugmakers Carried Zurich, the Dollar Took Most of It Back",
+      "summary": "SMI +11.7% to 14,815, led by Roche (+23%) and Novartis (+16%); UBS flat as its capital law slips to March. Franc flat vs euro but -9.3% vs dollar, so SMI is +2.2% in USD; SNB at 0%.",
+      "tags": [
+        "equities",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-290-propped-in-shanghai",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Propped in Shanghai, Bought in Hong Kong: China's Equities End 2026 in a Bear Market",
+      "summary": "Hang Seng -13.3% and CSI 300 -13.9% in 2026 while the S&P gained 7.4%. Beijing's national team sold its ETFs and bought them back; mainland savers bought HK$178bn of Hong Kong stocks; HK IPOs raised HK$410bn.",
+      "tags": [
+        "equities",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-289-carnival-and-the-cruise-lines",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Carnival Beats Its Guide and Pays Its Fuel Bill: The Cruise Lines Into 2027",
+      "summary": "Carnival made $0.24 in Q4 against a $0.20 guide on record yields, despite fuel up 63%. It cut debt by $3.6bn, raised its dividend by a third and guides $2.50 for 2027. At 12x it is the cruise line we prefer.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-288-consumer-staples-in-2026",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Consumer Staples in 2026: The Brands Sell More, the Pantry Sells Less",
+      "summary": "Staples are up 12.3% in 2026 but split: Coca-Cola +32.7% and P&G +20.8% sell more, General Mills -35.3% sells less. GLP-1s and costs weigh; XLP yields 2.82% against a 5.02% 10-year.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-287-disney-in-2026",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Disney in 2026: A New Chief, a Record Year and the Parks Still Paying for Everything",
+      "summary": "Disney is up 14.9% in 2026 after a record year: adjusted EPS $7.02, parks profit $11.2bn, streaming margin 11.5% and $9bn of buybacks. At 17x 2027 it sits between Netflix and Comcast. We hold.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-286-nvidia-in-2026",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Nvidia in 2026: Record Sales, Half the Price, and What Is New Since the Crisis",
+      "summary": "Nvidia is down 24% in 2026 while data-centre sales rose 110% to $107.6bn. The filings add control weaknesses, SEC, DOJ and state probes, and a $1 salary for Huang. At 13x earnings the discount is about governance.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-285-anthropic-since-its-ipo",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Anthropic Since Its IPO: Up 79%, Worth $2 Trillion, and the Unlocks Have Begun",
+      "summary": "Anthropic closed at $148.50, up 79% on its $83 offer and the best of 2026's big tech listings. Revenue hit $17.0bn in Q3 but it lost money; lock-up releases run through 2027 and it is borrowing to buy Nvidia chips.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-284-the-ibex-35-in-2026",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "The IBEX 35 in 2026: Carried by Power and Oil While the Banks Stood Still",
+      "summary": "IBEX 35 +10.6% to 19,138.5, 5.3% off its August record; Iberdrola and Repsol drove it while banks gave back a 24% rally. Bono-Bund spread 55bp, under half of France's.",
+      "tags": [
+        "equities",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-283-lennar-misses-its-guide",
       "date": "2026-12-21",
       "type": "research",

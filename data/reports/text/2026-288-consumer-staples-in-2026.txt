@@ -1,0 +1,891 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+US Equities · Consumer Staples
+
+Report No. 2026-288 · Tuesday, 22 December 2026
+
+Sector Review · General Mills results of 17 December and the autumn quarters
+
+Consumer Staples in 2026: The
+Brands Sell More, the Pantry
+Sells Less
+The staples fund has beaten the S&P 500 this year, but almost all of the lead came from a
+handful of global brands that grew by volume, and a month of rotation has taken two-thirds
+of it away. The packaged-food makers are having their worst year in a generation. This
+report reads volume against price, GLP-1 drugs and the shopping basket, input costs and
+tariffs, and what a 2.8% yield is worth against a 5% Treasury.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Consumer Staples Select Sector fund (XLP) is up 12.3% in 2026 to
+
+GIS −35.3%:
+worst in the group
+
+Monday’s close, 15.7% with distributions, against 7.4% for the S&P 500. Its lead peaked at 15.5 points
+on 20 November and is now 5.0, after a 5.8% fall since 27 November as money moved back into
+technology. Inside the sector two businesses are diverging. Coca-Cola (+32.7%), Procter & Gamble
+(+20.8%) and Mondelez (+16.5%) grew volumes in the autumn quarters; General Mills, which
+reported on 17 December, sold 3% less and is down 35.3%, with Campbell’s and Conagra close
+behind. GLP-1 drugs, a bill of higher input costs and a shopper who will not pay more explain much of
+the gap. Volume, not price, now sets the multiple. With the ten-year at 5.02%, we would own the
+volume growers and avoid the high-yield food makers until volumes stop falling.
+XLP staples fund, 2026
+
+Lead over the S&P 500
+
+General Mills, Q2 FY27
+
+XLP yield less 10-year
+
++12.3%
+
+5.0 pts
+
+volume
+
+−2.2 pts
+
+$87.26 on 21 Dec; S&P
+500 +7.4%
+
+15.5 on 20 Nov; XLP
+−5.8% since 27 Nov
+
+−3 pts
+organic sales −2%; shares
+−35.3%
+
+S&P 500 EQUAL WEIGHT (R1) 112.1
+
+lead 15.5 pts
+on 20 Nov
+
+S&P 500 (R1) 107.4
+120.0
+115.0
+
+112.3
+112.1
+
+110.0
+
+107.4
+
+105.0
+100.0
+95.0
+
+now 5.0 pts
+
+XLP minus S&P 500 (pts)
+10
+0
+−10
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-21DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 21 December 2026 (XLP, ^GSPC, RSP); price only. XLP went ex-distribution
+($0.891) on 21 December. Lower panel: XLP minus the S&P 500, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+10-year
+5.02%
+
+2.82% against 5.02%;
+−2.67 in Oct
+
+Exhibit 1. The XLP consumer staples fund against the S&P 500 and the equal-weighted S&P 500 in 2026 (31
+December 2025 = 100); gap to the S&P 500 in points
+STAPLES XLP (R1) 112.3
+
+XLP +12.3%;
+S&P +7.4%
+
+CONSUMER STAPLES IN 2026
+
+1 OF 6
+
+1.0 A Defensive Year, Then a Rotation
+XLP high
+$92.68, 27 Nov
+
+The lead came and went
+
+For eleven months consumer staples did what investors buy them for. When the S&P 500 fell to its low
+of the year on 30 March, 7.3% down, the fund was 5.4% up, and as the Federal Reserve began to raise
+rates in September and the AI trade wobbled, money moved into the defensives: XLP reached a record
+$92.68 on 27 November, a week after its lead over the index peaked at 15.5 points (Andra Markets
+2026-215 put staples third among the sector funds). Since then it has fallen 5.8% while the S&P 500
+rose 0.7%, and the move was broad: Mondelez fell 7.5%, Kraft Heinz 11.1%, General Mills 16.1% and
+Campbell’s 18.2%, while only Procter & Gamble held flat. About one point of the fall is Monday’s
+$0.891 distribution. The rest is the market rotating back towards growth after the S&P 500’s 3.2% gain
+on 17 December, the same rotation that took Eli Lilly off its record (Andra Markets 2026-281).
+
+−5.8% since;
+S&P +0.7%
+
+Exhibit 2. Change in share price in 2026 to 21 December, US and European staples and indices (%)
++32.7%
+
+Coca-Cola
+Procter & Gamble
+Colgate-Palmolive
+Mondelez
+Keurig Dr Pepper
+Staples fund (XLP)
+Nestlé (CHF)
+S&P 500
+Unilever (GBp)
+Kraft Heinz
+PepsiCo
+Hershey
+Conagra
+Campbell’s
+General Mills
+
+brands up,
+pantry down
+
++20.8%
++19.6%
++16.5%
++16.5%
++12.3%
++7.8%
++7.4%
++3.2%
+−2.9%
+−4.7%
+−7.7%
+−25.9%
+−29.1%
+−35.3%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 (30 December for Nestlé) to 21 December 2026, in local currency (Nestlé in
+Swiss francs, Unilever in pence in London). Price only; with dividends, XLP +15.7% and the S&P 500 (SPY) +8.5%. Andra Markets
+arithmetic.
+
+2.0 Volume Against Price
+KO concentrate
++7%, price +1%
+
+Who sold more, who charged more
+
+In 2023 and 2024 the sector grew by raising prices; in 2026 the winners grew by selling more. CocaCola’s third quarter shows the change most clearly: unit case volume rose 5% and concentrate sales
+7%, while price and mix added only 1%, and the company raised its 2026 guide to at least 5% organic
+growth and 11% comparable EPS growth. Procter & Gamble’s organic sales rose 4% in the quarter to
+September with volume up 2.4% and pricing 0.4%; Unilever grew 5.2%, 2.9 points from volume.
+Mondelez added 1.8 points of volume and mix as cheaper cocoa let it stop raising prices. At the other
+end, PepsiCo’s 3.1% organic growth was almost all price, with volume up only 0.5% and North
+American snacks pricing down 1%, and General Mills reported volume down 3 points and organic
+sales down 2%, its North American retail business 4% lower.
+
+GIS volume
+−3 pts
+
+Exhibit 3. Latest quarter: organic growth split into volume and price (percentage points)
+Volume
+8.0
+
+Price (and mix where noted)
+
+volume leads
+the winners
+
+7.0
+
+6.0
+4.0
+2.0
+
+2.9
+
+2.3
+
+2.8
+1.1
+
+1.0
+
+3.0
+
+2.4
+
+1.8
+0.4
+
+0.3
+
+1.0
+
+0.5
+
+0.0
+−2.0
+−3.0
+
+−4.0
+Coca-Cola
+
+Unilever
+
+Nestlé
+
+P&G
+
+Mondelez
+
+PepsiCo
+
+General Mills
+
+Sources: company releases via SEC EDGAR (Coca-Cola Q3, 27 Oct; P&G Q1 FY27, 22 Oct; PepsiCo Q3, 8 Oct; Mondelez Q3, 29 Oct;
+General Mills Q2 FY27, 17 Dec; Unilever Q3 6-K, 28 Oct) and Nestlé’s nine-month release of 22 October. Coca-Cola volume is
+concentrate sales; P&G price excludes 1.1 points of mix; Mondelez volume includes mix; General Mills price includes mix.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSUMER STAPLES IN 2026
+
+2 OF 6
+
+Exhibit A. The autumn quarters and the full-year guides
+
+Company (quarter)
+
+Organic
+growth
+
+Coca-Cola (Q3 2026)
+
++7%
+
++7% (cases
++5%)
+
+Procter & Gamble (Q1
+FY27)
+
++4.0%
+
++2.4%
+
++1.5% organic +1-3%; core EPS $6.897.11
+
+Unilever (Q3 2026)
+
++5.2%
+
++2.9%
+
++2.3% volume ≥ 3% (raised)
+
+Nestlé (Q3 2026)
+
++4.0%
+
++2.8%
+
++1.1% organic 3-4%
+
+Mondelez (Q3 2026)
+
++2.1%
+
++1.8%
+
++0.3% organic ≥ 2%; EPS flat to +5%
+
+PepsiCo (Q3 2026)
+
++3.1%
+
++0.5%
+
++3% core EPS +2.5-3.5% (cut)
+
+−2%
+
+−3 pts
+
++1 pt EPS $3.00-3.20, lower end
+
+General Mills (Q2 FY27)
+
+Price /
+Full-year guide
+mix
+
+Volume
+
++1% organic ≥ 5%; EPS ≥ +11%
+(raised)
+
+Sources: as Exhibit 3. P&G price / mix is 0.4% price and 1.1% mix. PepsiCo’s previous core EPS guide was the low end of +5% to +7%;
+Coca-Cola’s was +9% to +10%. Nestlé figures from its release as reprinted; nestle.com could not be reached.
+
+3.0 General Mills and the Pantry
+adj. EPS $1.06,
+−4% cc
+
+Results of 17 December
+
+General Mills’ second quarter, to 29 November, was in line with its own plan and still bad. Net sales
+fell 4% to $4.7 billion, adjusted operating profit fell 15% to $726 million and the adjusted gross
+margin 1.5 points to 33.3%, ‘driven by higher input costs’; reported EPS doubled to $1.57 only
+because of a $391 million tax benefit. The company reaffirmed its fiscal 2027 guide of $3.00 to $3.20
+of adjusted EPS but said results will land ‘toward the lower end’, and it expects input costs ‘to remain
+elevated over the next two quarters’. It bought back no shares in the half, against $500 million a year
+earlier. The stock rose 1.7% on the day and fell 2.8% on the next to $29.93, its lowest close in the year,
+before ending Monday at $30.07, down 16.1% since 27 November. At about 10 times the low end of
+the guide and a dividend yield of 8.1%, the market is pricing a dividend cut or a shrinking business, not
+a cheap one. The warning is next door: Conagra halved its quarterly dividend to 17.5 cents in July and
+Campbell’s cut its to 25 cents from 39 in October, and both are down more than a quarter this year.
+
+4.0 GLP-1 Drugs and the Shopping Basket
+grocery −5.3%
+in six months
+
+Fewer snacks, more yogurt
+
+The drugs are no longer a forecast. Eli Lilly sold 53% more medicine by volume in its third quarter at
+prices 15% lower, Medicare began covering obesity drugs on 1 July and a month of the Foundayo pill
+starts at $149 (Andra Markets 2026-281); Novo Nordisk cuts the US list price of Wegovy to $675 on 1
+January. The best evidence on food is a Cornell and Numerator study of household purchases,
+published in the Journal of Marketing Research a year ago: households cut grocery spending by 5.3%
+within six months of a member starting a GLP-1, savory snacks by about 10% and fast food by about
+8%, while yogurt, fresh fruit and nutrition bars rose. That pattern fits the results: snack and cereal
+makers lost volume, while Coca-Cola Zero Sugar grew 16%. National data show a flat basket rather
+than a collapse: real spending on food for home consumption was 0.8% higher in October than a year
+earlier, about the pace of population growth. The drugs shift the mix inside a basket that is not
+growing, which is worst for brands built on calories.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+yield 8.1%;
+≈ 10x earnings
+
+CONSUMER STAPLES IN 2026
+
+3 OF 6
+
+Lilly volume
++53% in Q3
+
+Exhibit B. What we know about GLP-1 drugs and food demand
+
+Measure
+
+Figure Source
+
+Grocery spending, six months after a start
+
+−5.3% Cornell / Numerator, JMR, Dec 2025
+
+higher-income households
+
+more than −8% same
+
+savory snacks / fast food
+
+≈ −10% / ≈ −8% same
+
+US households with a GLP-1 user, mid-2024
+
+> 16% same (11% late 2023)
+
+Lilly volume / price, Q3 2026
+
++53% / −15% Lilly 10-Q; Andra Markets 2026-281
+
+Real food-at-home spending, Oct 2026
+
++0.8% y/y BEA via FRED
+
+Coca-Cola Zero Sugar volume, Q3 2026
+
++16% Coca-Cola release
+
+Sources: Cornell University news release of 19 December 2025 on Hristakeva et al., Journal of Marketing Research; BEA real personal
+consumption expenditures on food and beverages for off-premises consumption (FRED DFXARX1M020SBEA, chained 2017 dollars);
+company releases via SEC EDGAR.
+
+5.0 Input Costs and Tariffs
+P&G commodities
+≈ $1.4bn after
+tax
+
+Cocoa down, oil and oils up
+
+The cost bill split the sector by ingredient. Crude oil is up 42.7% this year after the Iran war, which
+lifts packaging, resin and freight; soybean oil is up 21.8% and sugar 17.0%. Procter & Gamble now
+expects a commodity headwind of about $1.4 billion after tax in fiscal 2027, part of $0.79 a share of
+headwinds that hold core EPS growth to about 1.5%, and Unilever raised prices 2.3% in the third
+quarter ‘in response to higher commodity costs’. Cocoa and coffee went the other way: cocoa is 51%
+below its level at the end of 2024 and coffee 17.9% lower this year, which is why Mondelez’s adjusted
+gross margin rose 3.8 points to 34.2% and Nestlé’s pricing has been ‘moderating through 2026’. Tariffs
+helped this year rather than hurt: after the Supreme Court struck down the emergency tariffs on 20
+February, PepsiCo booked refunds worth 4 points of third-quarter core operating profit growth and
+P&G 50 basis points of gross margin. The refunds will not recur in 2027, and the Section 301 duties
+proposed on 25 November are not yet in anyone’s guide (Andra Markets 2026-177).
+
+cocoa −51%
+since end-2024
+
+Exhibit 4. Change in front-month futures prices in 2026 to 21 December, staples inputs (%)
+
++21.8%
+
+Soybean oil
+
++17.0%
+
+Sugar No. 11
++10.0%
+
+Wheat (Chicago)
++1.9%
+
+Corn
+−5.9%
+
+Cocoa (New York)
+Coffee (arabica)
+
+energy and
+oils drive costs
+
++42.7%
+
+WTI crude oil
+
+−17.9%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
+Source: Yahoo Finance front-month futures settlements (CL, ZL, SB, ZW, ZC, CC, KC), 31 December 2025 and 21 December 2026; rolls
+between contracts are not adjusted. Andra Markets arithmetic.
+
+Exhibit C. Costs, tariffs and pricing in the companies’ own words
+
+Company
+
+What it said
+
+Effect
+
+Procter & Gamble
+
+commodity headwind ≈ $1.4bn after tax
+
+core gross margin −150 bp in Q1
+
+General Mills
+
+input costs ‘elevated over the next two quarters’
+
+EPS toward the low end
+
+PepsiCo
+
+cost cuts to ‘mitigate rising input cost inflation’
+
+core EPS guide cut, 8 Oct
+
+Unilever
+
+price ‘step up … to offset higher commodity costs’
+
+Q3 price +2.3%
+
+Mondelez
+
+outlook excludes any USMCA tariff change
+
+adj. gross margin +3.8 pts
+
+PepsiCo, P&G
+
+IEEPA tariff refunds after 20 Feb ruling
+
+one-off lift to 2026 profit
+
+Sources: company results releases via SEC EDGAR, October to December 2026; Supreme Court ruling and Section 301 proposals as
+reported in Andra Markets 2026-144 and 2026-177.
+
+PPI +0.8%;
+CPI food +3.1%
+
+The squeeze shows in the price data. Food manufacturers’ producer prices were only 0.8% higher in
+November than a year earlier, while food at home in the consumer price index rose 3.1%, so the
+makers are absorbing costs that the grocers are passing on. With headline inflation at 3.7% (Andra
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSUMER STAPLES IN 2026
+
+4 OF 6
+
+Markets 2026-154), shoppers are trading down to own labels and to Costco and Walmart (Andra
+Markets 2026-234 and 2026-235), which leaves branded food little room to price.
+
+6.0 Valuation Against the Ten-Year
+gap −2.67 in Oct:
+widest since 2007
+
+A bond proxy that yields less than bonds
+
+Staples used to be owned as bonds with growth. In 2026 the bond pays more. The ten-year Treasury
+yield closed at 5.02% on Monday, 84 basis points higher this year, and XLP’s trailing distribution yield
+is 2.82%, so the fund pays 2.2 points less than the Treasury; in October the gap was 2.67 points, the
+widest since 2007 (Exhibit 5). Investors are paying for growth, and they pay very different prices for it.
+Coca-Cola trades at 27.9 times the 2026 earnings it guides and Procter & Gamble at 24.7 times, with
+yields of 2.3% and 2.5%. PepsiCo, at 16.3 times and 4.3%, is priced as a company that needs repair,
+and its shares rose 3.6% on 14 December on press reports, not confirmed by the company, that the
+board was weighing a change of chief executive. General Mills at 10 times and 8.1% is priced for
+decline. Where yields beat the Treasury, the market doubts the dividend.
+
+KO 27.9x
+GIS 10.0x
+
+Exhibit 5. XLP trailing twelve-month distribution yield against the 10-year Treasury yield since 2001 (%, monthly;
+gap in points)
+XLP YIELD (R1) 2.82
+
+below the
+Treasury since
+2023
+
+US 10Y YIELD (R1) 5.02
+5.02
+5.00
+
+4.00
+3.00
+2.82
+2.00
+1.00
+2.0
+
+XLP yield minus 10-year (pts)
+
+0.0
+−2.0
+−4.0
+2001
+
+2005
+
+2009
+
+2013
+
+2017
+
+2021
+
+2025
+
+YAHOO FINANCE; FRED, MONTHLY, JAN2001-DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (XLP monthly closes and distributions; December 2026 uses the 21 December close and includes the $0.891
+distribution); FRED GS10 monthly average, with 5.02% for December from the Treasury par curve of 21 December. Andra Markets
+arithmetic.
+
+Exhibit D. Valuation and yields at the close of 21 December 2026
+
+Company
+
+Price
+
+Guided EPS
+
+P/E
+
+Dividend yield
+
+Less 10-year
+
+Coca-Cola
+
+$92.78
+
+≥ $3.33 (2026)
+
+≤ 27.9x
+
+2.3%
+
+−2.7 pts
+
+Procter & Gamble
+
+$173.06
+
+$7.00 (FY27 mid)
+
+24.7x
+
+2.5%
+
+−2.5 pts
+
+Mondelez
+
+$62.71
+
+≈ $3.03 (2026 mid)
+
+20.7x
+
+3.3%
+
+−1.7 pts
+
+PepsiCo
+
+$136.83
+
+≈ $8.38 (2026 mid)
+
+16.3x
+
+4.3%
+
+−0.7 pts
+
+General Mills
+
+$30.07
+
+$3.00 (FY27 low)
+
+10.0x
+
+8.1%
+
++3.1 pts
+
+Unilever (London)
+
+5,015p
+
+3.2%
+
+CHF 84.87
+
+3.7%
+
+$87.26
+
+2.8%
+
+Nestlé (Zurich)
+Staples fund (XLP)
+
+−2.2 pts
+
+Sources: Yahoo Finance closes and dividends; guidance from company releases via SEC EDGAR (KO: 2025 comparable EPS $3.00 plus
+at least 11%; MDLZ: 2025 adjusted EPS $2.92, flat to +5%, plus $0.04 of currency; PEP: 2025 core EPS $8.14 plus 2.5-3.5%). Yields use
+the current annual dividend; Unilever and Nestlé use the last twelve months and are not compared with US Treasuries. 10-year: Treasury
+par curve, 5.02%.
+
+≈ 17 years
+to close the gap
+
+On income alone the Treasury wins: $100 in the ten-year pays $5.02 a year, $100 in XLP $2.82. The
+fund’s case rests on dividend growth, and its largest payers raised by 3% to 4% this year (Exhibit F).
+At 3.5% a year the fund’s payout would take about 17 years to reach today’s Treasury coupon, so the
+shares must also deliver earnings growth, which only the volume growers offer.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSUMER STAPLES IN 2026
+
+5 OF 6
+
+6.5 What to Watch
+
+The February results
+
+Exhibit E. The calendar for the staples
+
+Date
+
+Event
+
+Why it matters
+
+23 Dec 2026
+
+PCE inflation, November
+
+the Fed’s gauge; two hikes pencilled in
+
+Jan 2027
+
+Novo’s Wegovy list price $675
+
+cheaper drugs, more users
+
+Feb 2027
+
+Coca-Cola, PepsiCo, Mondelez FY results
+
+first 2027 guides; refunds drop out
+
+11 Feb 2027
+
+Unilever FY 2026 results
+
+the McCormick food deal’s timing
+
+Sources: Andra Markets 2026-154 and 2026-213 (PCE date); Unilever Q3 trading statement (11 February date); Andra Markets 2026182 (Novo price). Other dates follow each company’s usual schedule and are not yet announced.
+
+7.0 Our Reading
+own KO, PG;
+avoid GIS, CAG
+
+Pay for volume, not for yield
+
+The sector’s outperformance this year was a defensive trade on top of a real split in the businesses. The
+trade has faded; the split has not. We would own the companies that grow by volume and price little,
+Coca-Cola and Procter & Gamble, even at 25 to 28 times earnings, because their earnings are rising
+faster than their costs, and hold Mondelez while cocoa stays low. We would avoid the high-yield food
+makers, General Mills, Conagra and Campbell’s, until volumes stop falling: two of the three have
+already cut their dividends, and an 8% yield is not cheap if the third follows. PepsiCo is the case to
+watch, because a new chief executive or a bottling sale could re-rate it. The risk is a fast fall in
+Treasury yields, which would help the high yielders most.
+Exhibit F. The dividend record in 2026: quarterly payment, latest against a year earlier
+
+Company
+
+Year earlier
+
+Latest
+
+Change
+
+PepsiCo
+
+$1.4225
+
+$1.48
+
++4.0%
+
+Coca-Cola
+
+$0.51
+
+$0.53
+
++3.9%
+
+General Mills
+
+$0.61
+
+$0.61
+
+0.0%
+
+Campbell’s
+
+$0.39
+
+$0.25
+
+−35.9%
+
+Conagra
+
+$0.35
+
+$0.175
+
+−50.0%
+
+Sources: Yahoo Finance dividend history (ex-dates to 21 December 2026); PepsiCo’s matches its releases; Mondelez rose 4.0% and P&G
+3.0%. Andra Markets arithmetic.
+
+reading: the brands that sell more are worth their price; the pantry is
+cheap for a reason. own volume, avoid yield until volumes turn
+Methodology and Source Notes
+Method. This report is based on the results releases of Coca-Cola (27 October), Procter & Gamble (22 October), PepsiCo (8 October),
+Mondelez (29 October) and General Mills (17 December 2026), filed as 8-K exhibits on SEC EDGAR, with the fourth-quarter 2025
+releases of Coca-Cola, PepsiCo and Mondelez for 2025 base earnings, and Unilever’s third-quarter trading statement (6-K, 28
+October). Nestlé’s nine-month figures are from its release of 22 October as reprinted by a news service, because nestle.com could not
+be reached; they are secondary. Macro data are from FRED (CPI, PPI, BEA real spending, the ten-year yield) and the Treasury par
+curve. The GLP-1 study figures are from Cornell’s release and were not checked against the journal article. PepsiCo’s 14 December
+move is explained by press reports only. Tariff facts follow Andra Markets 2026-144 and 2026-177. Prices, returns, dividends and
+futures are Yahoo Finance data; P/E ratios use company guidance, not consensus, and are Andra Markets arithmetic. Data as of 22
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Coca-Cola, Procter & Gamble, PepsiCo, Mondelez International, General Mills (8-K via SEC EDGAR); Unilever
+(6-K via SEC EDGAR); Nestlé; Cornell University; FRED (CPIAUCSL, CUSR0000SAF11, PCU311311, DFXARX1M020SBEA,
+GS10); U.S. Treasury; Yahoo Finance; Andra Markets 2026-26, 2026-154, 2026-177, 2026-182, 2026-215, 2026-234, 2026-235 and
+2026-281.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSUMER STAPLES IN 2026
+
+6 OF 6
+
+risk: yields
+fall fast
