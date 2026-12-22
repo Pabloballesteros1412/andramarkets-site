@@ -944,6 +944,17 @@ the same day. The PDF summary still uses the four tones.
 
 **The saucer (owner-approved, 9 Dec 2026).** The setup dialog asks "Who reads it": Drones (the default) or Saucer, kept in the reader's profile as `k`. The saucer is one craft of brushed metal seen from above (`assets/analyzer-saucer.js`), with a ring of chasing lights and a dark glass dome. It takes the lead drone's place and the team is not drawn: it fires a laser from its rim to each line being underlined, four at a time, and to the finding it is on. Lasers and underlines keep the film's strong green and strong red.
 
+### Portfolio monitor (`portfolio-monitor/`; owner-approved mock, 22 Dec 2026: `docs/proposals/portfolio-monitor.html`, third pass; a closed preview)
+
+The reader's own Interactive Brokers account, read only (`assets/monitor.js`, `assets/monitor.css`, every rule under `.pm`). The owner turned down a page of tabs and then a system of planets: "quiero algo profesional". One dense screen on solid black, with two exceptions approved **for this page**: the terminal's panels with their own ground (`#07080a`, 1px gaps, `#1c1f22` lines) and Your fund's blue (`#4da3ff`) for the MSCI World on the chart.
+
+- **Head:** the name (1.125rem/600), one line on the connection, then Update, Hide amounts and Connection as text links. Seven figures in a row at 22px/400: Value, Last close, Gain since bought, Last 12 months, Volatility, Beta, Deepest fall.
+- **Left:** the chart (portfolio in ink, the index in blue, the distance from its high in red below, 1M to 3Y), then Holdings, a table sorted by any column. Choosing a holding puts it on the chart, with a ring on the day it was first bought and a dashed line at what was paid.
+- **Right (392px):** Allocation by sector, country or currency; Where the risk is, weight in grey over risk in ink; Next reports; Published on your holdings.
+- **Logos** are the company pages' own, cut from their ground and shown in white.
+- **The connection** is a dialog: what is read, the steps at Interactive Brokers, a token and a Query ID. The mock's list of brokers waits until there is a second one.
+- What the site has no prices for stays in the total and the table and is left out of the chart and the risk; the foot of the page names it. Nothing on the page suggests buying or selling.
+
 ### Asset versions
 Every page links its stylesheets (`site.css` and `theme.css`, or `home.css` on the homepage), its scripts and the particle map with `?v=` and a short hash of the file (`ver()` in `build_site.py`), so a browser fetches them again whenever they change instead of showing a new page with an old stylesheet.
 

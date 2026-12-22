@@ -4715,6 +4715,52 @@ def analyzer_summary_page():
                  nav=False, footer=False, scene=False, index=False, bare=("analyzer-summary.css",))
 
 
+def monitor_page(risk, cal, docs):
+    """portfolio-monitor/: the reader's own Interactive Brokers account, read only (owner-approved mock,
+    22 Dec 2026: docs/proposals/portfolio-monitor.html). assets/monitor.js asks the Edge Function "monitor"
+    (supabase/functions/monitor, docs/monitor.sql) for the holdings; the function answers only the accounts in
+    monitor_testers. Nothing links here while it is a closed preview, and search engines are told to leave it."""
+    from lab_data import WORLD
+    data = pf_data(risk) or {"companies": [], "files": {}}
+    companies = []
+    for c in data["companies"]:
+        logo = None if co_slug(c["s"]) == "live" else co_logo(c["s"])
+        companies.append(dict(c, d=CO_NAMES.get(c["s"]) or co_short(c["n"]), **({"g": logo.suffix[1:]} if logo else {})))
+    today = cal_today().isoformat()
+    reports = {}
+    for e in sorted((cal.get("events") or {}).values(), key=lambda e: e["date"]):
+        if e.get("kind") == "earnings" and e.get("ticker") and e["date"] >= today:
+            reports.setdefault(e["ticker"], [e["date"], int(e.get("status") == "estimated")])
+    cfg = {"companies": companies, "files": data["files"], "bench": PF_BENCH, "world": WORLD if risk and WORLD in risk["_extra"] else "",
+           "reports": reports, "docs": [{"t": d["t"], "s": d["s"], "d": d["d"], "u": d["u"], **({"x": d["x"]} if d.get("x") else {})} for d in docs[:250]]}
+    payload = json.dumps(cfg, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
+    return shell("Portfolio monitor", "Your own portfolio beside Andra Markets' data. For information only, not investment advice.", f"""<main id="main" class="pm-page">
+<div class="pm" data-pm data-base="../" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
+  <section class="gate" id="gate" aria-live="polite"><h1>Portfolio monitor</h1><p>Loading your portfolio.</p></section>
+  <div class="app" id="app" hidden>
+    <div class="bar"><h1>Portfolio monitor</h1><span id="st" class="m" role="status"></span><button type="button" class="pbtn" id="re" hidden>Connect again</button><span class="g"></span><button type="button" class="lnk" id="up">Update</button><button type="button" class="lnk" id="hide">Hide amounts</button><button type="button" class="lnk" id="cn">Connection</button></div>
+    <dl class="kpi" id="kpi"></dl>
+    <div class="l">
+      <section aria-label="Chart"><div class="ph"><span id="ct" style="display:flex;gap:14px;align-items:center"></span><span class="lgd" id="key"></span><span class="g"></span><div class="seg" id="rg" role="group" aria-label="Range"></div></div><div class="pos" id="pos" hidden></div><div id="plot"></div></section>
+      <section class="hold" aria-label="Holdings"><div class="ph"><h2>Holdings</h2><span class="m">Choose one to see it on the chart</span></div><table><thead><tr id="hd"></tr></thead><tbody id="tb" translate="no"></tbody></table></section>
+    </div>
+    <div class="rt">
+      <section><div class="ph"><h2>Allocation</h2><span class="g"></span><div class="seg" id="al" role="group" aria-label="Allocation by"></div></div><ul class="bars" id="ab"></ul></section>
+      <section class="risk"><div class="ph"><h2>Where the risk is</h2><span class="g"></span><span class="m"><span class="sq w"></span>Weight</span><span class="m"><span class="sq"></span>Risk</span></div><ul class="bars" id="rb"></ul></section>
+      <section><div class="ph"><h2>Next reports</h2><span class="g"></span><span class="m">Weight</span></div><ul class="ev" id="ev"></ul></section>
+      <section><div class="ph"><h2>Published on your holdings</h2></div><ul class="ev" id="nw"></ul></section>
+    </div>
+  </div>
+  <p class="note" id="note" hidden></p>
+  <dialog id="dg" aria-labelledby="dt"><div class="dg" id="db"></div></dialog>
+</div>
+<script type="application/json" id="pm-data">{payload}</script>
+</main>""",
+                 home="../", base="../", path="portfolio-monitor/", scripts=("league-api.js", "monitor.js"),
+                 footer=False, scene=False, index=False,
+                 head=f'\n<link rel="stylesheet" href="../assets/monitor.css?v={ver("monitor.css")}">')
+
+
 def account_page():
     """Sign in and the reader's account (account/, owner-approved mock, 2 Dec 2026): one screen
     in the homepage's language, a headline over the horizon of light (assets/horizon.js) and,
@@ -8349,6 +8395,8 @@ def main():
     (OUT / "analyzer" / "summary").mkdir(parents=True, exist_ok=True)
     (OUT / "analyzer" / "index.html").write_text(analyzer_page())
     (OUT / "analyzer" / "summary" / "index.html").write_text(analyzer_summary_page())
+    (OUT / "portfolio-monitor").mkdir(exist_ok=True)
+    (OUT / "portfolio-monitor" / "index.html").write_text(monitor_page(risk, cal, universe))
     for i, rec in enumerate(notes):
         newer = notes[i - 1] if i > 0 else None
         older = notes[i + 1] if i + 1 < len(notes) else None
@@ -8414,7 +8462,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "forum", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets",
              "hedge-fund-data", "404.html") + i18n.OTHER
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.

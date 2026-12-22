@@ -725,6 +725,26 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
 - **Connecting.** In Claude: Settings, Connectors, Add custom connector, paste the address. In
   Claude Code: `claude mcp add --transport http andra <address>`. No key and no account.
 
+## Portfolio monitor
+
+`portfolio-monitor/` shows a reader their own Interactive Brokers account, read only. It is a closed preview:
+nothing links to it, search engines are told to leave it, and only the accounts in `monitor_testers` get an
+answer (`docs/monitor.sql` says how to add one).
+
+- **The broker.** The Edge Function `monitor` (`supabase/functions/monitor/`) uses Interactive Brokers' Flex Web
+  Service: the reader defines a report there (Activity Flex Query: Account Information, Cash Report, Open
+  Positions) and gives a token and the Query ID. The service returns reports; it takes no orders.
+- **What is kept.** The token, encrypted in Supabase Vault, and the last report's holdings without the account's
+  number or name (`monitor_links`). Disconnect, or deleting the account, removes both. The browser keeps nothing.
+- **When it updates.** On opening the page, if the last report is over six hours old, or with Update. Interactive
+  Brokers' tokens expire; the page then asks for a new one.
+- **The figures.** The chart and the risk carry today's holdings back with the site's own daily returns
+  (`assets/lab-risk-*.js`), not the account's real history.
+- **Deploying the function:** `supabase functions deploy monitor --no-verify-jwt`.
+- **Tests:** `node --test supabase/functions/monitor/test/flex.test.js`.
+- **Before it opens to readers:** the privacy policy must describe it, the account's data export must include it,
+  and Interactive Brokers' terms for showing its reports to other people must be checked.
+
 ## FRED API key
 
 The dashboards, the calendar, Central banks and Recession watch read FRED through its official API
