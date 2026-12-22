@@ -53,6 +53,7 @@ from legal_content import LEGAL, LEGAL_UPDATED, PRIVACY, PRIVACY_ANALYTICS, PRIV
 from world_data import AXES as WORLD_AXES, MARKETS as WORLD_MARKETS  # noqa: E402
 import page_chart_of_the_day  # noqa: E402
 import page_central_banks  # noqa: E402
+import live_page_data  # noqa: E402
 import page_live_markets  # noqa: E402
 import page_recession_watch  # noqa: E402
 import page_market_history  # noqa: E402
@@ -140,11 +141,10 @@ BEACON_SRC = "https://static.cloudflareinsights.com/beacon.min.js"
 BEACON_REPORT = "https://cloudflareinsights.com"  # where the beacon sends the count (CSP connect-src)
 
 # The cookie notice (owner-approved mock, 2 Dec 2026): assets/consent.js asks on every page
-# before anything that may keep another company's cookies is loaded (TradingView's widgets,
-# Google Analytics). GA_ID is the site's Google Analytics property (owner, 2 Dec 2026; "G-..."
+# before anything that may keep another company's cookies is loaded (Google Analytics). GA_ID is the site's Google Analytics property (owner, 2 Dec 2026; "G-..."
 # from Google Analytics: Admin, Data streams); the id is public. The repository variable
-# GA_ID points the site at another property. With no id at all the notice and the privacy
-# policy speak of TradingView alone (privacy_sections()).
+# GA_ID points the site at another property. With no id at all there is nothing to ask:
+# no notice is shown and the privacy policy says so (privacy_sections()).
 GA_ID = os.environ.get("GA_ID", "").strip() or "G-WCE2TNGWQR"
 if GA_ID and not re.fullmatch(r"G-[A-Z0-9]{4,16}", GA_ID):
     sys.exit("GA_ID is not a Google Analytics measurement id (G- and capital letters and digits)")
@@ -1136,9 +1136,6 @@ THEME_BOOT = (
     "var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#000000'})();"
     # a signed-in reader (assets/account.js keeps the session): the header says Account, not Sign in
     "try{if(localStorage.getItem('andra-session'))document.documentElement.classList.add('signed')}catch(e){}"
-    # a reader who allowed TradingView's widgets in the cookie notice (assets/consent.js)
-    "try{var c=JSON.parse(localStorage.getItem('andra-consent'));"
-    "if(c&&c.tv&&Date.now()-c.at<31536e6)document.documentElement.classList.add('ck-tv')}catch(e){}"
 )
 
 # The space in three depths (assets/space.js) under the same conditions as that script: motion allowed.
@@ -1269,7 +1266,7 @@ def page(notes, cal):
 <main id="main">
 <section class="sec sec--hero" id="top" data-shape="0"><div class="sec__in"><h1 translate="no">Markets, on the record.</h1></div>
 <div class="home-tape"><a class="home-tape__go" href="live-markets/">Live Markets{HOME_ARROW}</a>
-<div class="tv tv--tape" data-tv="tape" data-tv-defer><div class="tv__frame" role="group" aria-label="Live quotes, from TradingView"></div></div>
+{live_page_data.tape_html(sys.modules[__name__], "home", defer=True)}
 <a class="home-tape__hit" href="live-markets/" tabindex="-1" aria-hidden="true"></a></div></section>
 <section class="sec statement" id="record" data-shape="0"><p class="state" data-i18n-words>{words}</p></section>
 {groups}<section class="sec sec--l sec--forum" id="forum" data-shape="7"><div class="sec__in"><h2><a class="sec__name" href="forum/">Forum</a></h2>
@@ -1281,11 +1278,11 @@ def page(notes, cal):
 <script type="application/json" id="home-data">{json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")}</script>""",
         home="",
         base="",
-        scripts=("space.js", "home.js", "home-forum.js", "markets-config.js", "markets.js"),
+        scripts=("space.js", "home.js", "home-forum.js", "live-core.js"),
         nav=False,
         footer=False,
         scene=False,
-        bare=("home.css", "markets.css"),
+        bare=("home.css", "live.css"),
         ld={"@context": "https://schema.org", "@graph": [
             ld_org(), dict({"@type": "WebSite", "name": "Andra Markets"}, **({"url": abs_url()} if SITE_URL else {}))]},
         # The opening (assets/home.css, assets/home.js): marked before the first paint so the phrase
@@ -1461,7 +1458,7 @@ CO_FOLLOWED = {"us": "the 1,500 companies of the S&amp;P 1500",
 # In the order of the menu (owner, 28 Nov 2026): Markets, Research, Hedge Fund Data, Tools, Crypto, Careers.
 NAV_GROUPS = (
     ("markets", "Markets", "Prices, rates and what is coming, with each figure's source and date.", (
-        ("Live Markets", "live-markets/", "Live quotes, charts and heatmaps, by TradingView."),
+        ("Live Markets", "live-markets/", "Live prices, a chart for any symbol and a heatmap."),
         ("Dashboards", "dashboards/", "Nine views across rates, equities, macro and cross-asset."),
         ("Fed &amp; Rates", "fed-rates/", "Policy rate, FOMC odds and countdown, the Treasury curve."),
         ("Calendar", "calendar/", "Releases, central banks and earnings, five weeks ahead."),
@@ -3668,7 +3665,7 @@ def forum_page(sim=None, risk=None, notes=()):
 
 
 def sim_fed_page(sim):
-    slug, name, desc = SIMULATORS[2]
+    slug, name, desc = SIMULATORS[3]
     fed = sim["fed"]
     from sim_content import EPISODES
     eps = [{"from": a, "to": b, "title": t} for a, b, t, _, _ in EPISODES]
@@ -3857,7 +3854,7 @@ def quiz_page(slug, data):
 
 
 def sim_portfolio_page(sim):
-    slug, name, desc = SIMULATORS[3]
+    slug, name, desc = SIMULATORS[4]
     pf = sim["portfolio"]
     from sim_content import EPISODES
     eps = [{"from": a, "to": b, "title": t, "links": [[l, u] for l, u in links]} for a, b, t, _, links in EPISODES]
@@ -4359,12 +4356,11 @@ def interview_page(notes):
 
 # (provider, url, what it supplies, where it is used, how often it is read)
 DATA_SOURCES = [
-    ("TradingView", "https://www.tradingview.com/",
-     "Live quotes, charts, heatmaps, movers, a screener, a quotes table, company figures and profiles, a world economy map (GDP, unemployment, government debt, interest rates, inflation) and headlines, drawn by TradingView's own widgets from TradingView's feeds. Not stored or "
-     "changed by Andra Markets; some markets are delayed, and index quotes marked with a broker's name are that "
-     "broker's indicative price.",
-     "Live Markets, the tape on the home page",
-     "Live, in your browser"),
+    ("Yahoo Finance, live", "https://finance.yahoo.com/",
+     "Live prices, candles, the day's movers, the symbol search and headlines, asked for by Andra Markets' own data service and drawn "
+     "by the site. Some markets are delayed, and a price can be late or wrong.",
+     "Live Markets, the tape on the home page, the live charts of Crypto and the chart in Connections",
+     "Every minute while the page is open"),
     ("Solar System Scope", "https://www.solarsystemscope.com/textures/",
      "The map of Saturn's cloud tops and the brightness of its rings, wrapped on the planet on the home page: a picture, not data. Made by Solar "
      "System Scope from NASA imagery, with gaps filled in by its authors, and used under the Creative Commons "
@@ -7915,10 +7911,10 @@ SEARCH_TERMS = {
 
 # Words a page is found by beyond its title.
 SEARCH_PAGE_TERMS = {
-    "live-markets/": "live markets real time quotes prices chart TradingView ticker tape heatmap screener movers gainers "
-                     "losers most active fundamentals company profile news headlines crypto ETF cross rates quotes table indicators "
+    "live-markets/": "live markets real time quotes prices chart ticker tape heatmap screener movers gainers "
+                     "losers most active news headlines crypto ETF cross rates quotes table indicators "
                      "moving average RSI MACD Bollinger compare world economy map GDP unemployment inflation debt IBEX 35 Euro Stoxx 50 "
-                     "S&P 500 Nasdaq 100 EUR/USD Brent gold Bund bitcoin indices currencies commodities bonds",
+                     "S&P 500 Nasdaq 100 EUR/USD Brent gold bitcoin indices currencies commodities bonds",
     "contact/": f"contact email {CONTACT_EMAIL} write to us LinkedIn TikTok social media follow",
     "forum/": "forum chat group talk community discuss readers members messages",
     "fed-rates/": "Fed FOMC policy rate fed funds futures meeting probabilities yield curve Treasury 2s10s 3m10y "
@@ -8475,14 +8471,6 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.
 DATA_SCRIPTS = ("application/json", "application/ld+json")
-# The pages that mount TradingView's widgets carry assets/markets.js; only their policy admits
-# TradingView's loader (script-src) and the frames it opens (frame-src). The frames fetch their
-# own data: nothing else of TradingView's runs in the page.
-TV_MARK = "assets/markets.js"
-# The classic widgets' loaders by path; the web-component widgets load their modules from
-# widgets.tradingview-widget.com, so that host is allowed whole.
-TV_SCRIPTS = "https://s3.tradingview.com/external-embedding/ https://widgets.tradingview-widget.com"
-TV_FRAMES = "https://www.tradingview-widget.com https://s.tradingview.com https://widgets.tradingview-widget.com"
 CSP_META = re.compile(r'<meta http-equiv="Content-Security-Policy" content="[^"]*">\n?')
 REFERRER_META = re.compile(r'<meta name="referrer" content="[^"]*">\n?')
 
@@ -8529,11 +8517,6 @@ def csp_policy(page_html):
     counted = f'src="{BEACON_SRC}"' in page_html
     # Google Analytics, which assets/consent.js loads once the reader allows it (GA_ID).
     measured = bool(GA_ID) and "assets/consent.js" in page_html
-    # TradingView's widgets, only on a page that mounts them (Live Markets and the homepage's tape).
-    live = TV_MARK in page_html
-    # Connections' panel on the screens of Hedge Fund Data frames TradingView's chart of its subject; it loads
-    # no script of TradingView's, so only frame-src opens.
-    framed = live or "assets/connections.js" in page_html
     # Crypto's live pages ask their source themselves from the reader's browser: Pulse mempool.space's API,
     # Liquidations Binance's futures streams (tools/page_crypto.py, pulse_page and liq_page).
     feeds = ("" if "assets/crypto-pulse.js" not in page_html else " https://mempool.space") + ("" if "assets/crypto-liq.js" not in page_html else f" wss://fstream.binance.com {CASCADES_API}")
@@ -8550,14 +8533,13 @@ def csp_policy(page_html):
         "default-src 'self'",
         # Third-party scripts by exact path, not their whole host.
         " ".join(["script-src 'self'"] + ([BEACON_SRC] if counted else []) + ([GA_SCRIPT] if measured else [])
-                 + ([TV_SCRIPTS] if live else []) + inline_hashes(page_html)),
+                 + inline_hashes(page_html)),
         "style-src 'self' 'unsafe-inline'",
         "img-src 'self' data: blob:" + (f" {GA_REPORT}" if measured else "") + photos + "".join(f" {h}" for h in maps),
         "font-src 'self'",
         "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "") + (f" {GA_REPORT}" if measured else "") + accounts + feeds
         + "".join(f" {h}" for h in maps),
         *(["worker-src blob:", "child-src blob:"] if maps else []),
-        *([f"frame-src {TV_FRAMES}"] if framed else []),
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self'",

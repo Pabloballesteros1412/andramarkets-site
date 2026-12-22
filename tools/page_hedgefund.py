@@ -320,5 +320,5 @@ def pages(site):
         out[path] = site.shell(title=f"{name}: Andra Markets", desc=desc, body=(HERE / "hf" / f"{slug}.html").read_text(encoding="utf-8"),
                                home="../../", base="../../", path=path, nav=False, footer=False, scene=False, head=head,
                                bare=(*styles, f"hf/{slug}.css", *(["connections.css"] if cx else [])),
-                               scripts=(*scripts, f"hf/{slug}.js", *(["connections.js"] if cx else [])))
+                               scripts=(*scripts, f"hf/{slug}.js", *(["live-core.js", "live-chart.js", "connections.js"] if cx else [])))
     return out

@@ -1,13 +1,11 @@
 // The cookie notice (owner-approved mock, 2 Dec 2026): a line at the foot of the screen with
 // Accept, Decline and Choose, and the screen "Cookies." that Choose and "Cookie settings" open.
 // Nothing that may keep cookies of another company is loaded until its line is on:
-//   tv     TradingView's widgets (assets/markets.js, assets/connections.js)
 //   stats  Google Analytics, only when the build names a property (<body data-ga>)
 // The answer is kept in local storage (andra-consent) and asked again after a year.
-//   AndraConsent.has("tv")    whether a line is on
+//   AndraConsent.has("stats") whether a line is on
 //   AndraConsent.open()       open the screen
-// "andra-consent" is fired on document each time the answer changes. THEME_BOOT in
-// tools/build_site.py reads the same note before the first paint (html.ck-tv).
+// "andra-consent" is fired on document each time the answer changes. With no line to ask about there is no notice.
 (function () {
   "use strict";
   var KEY = "andra-consent", YEAR = 365 * 864e5;
@@ -16,7 +14,7 @@
   var GA = body.getAttribute("data-ga") || "";
   var ARROW = '<svg viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1"/></svg>';
   // [key, name, what it is]: the lines a reader can turn on and off.
-  var LINES = [["tv", "Live quotes", "TradingView's quotes and charts, which may set TradingView's own cookies."]];
+  var LINES = [];
   if (GA) LINES.push(["stats", "Measurement", "Google Analytics: which pages are read and how readers arrive."]);
 
   function read() {
@@ -58,7 +56,6 @@
       });
     }
     if (off) { location.reload(); return; }
-    root.classList.toggle("ck-tv", has("tv"));
     analytics();
     document.dispatchEvent(new CustomEvent("andra-consent"));
   }
@@ -114,14 +111,13 @@
   function closeBar() { if (bar) { bar.remove(); bar = null; } }
 
   function ask() {
-    if (bar) return;
+    if (bar || !LINES.length) return;
     bar = document.createElement("div");
     // on the homepage the notice waits for the opening
     bar.className = "ck" + (document.querySelector(".rail") ? " ck--late" : "");
     bar.setAttribute("role", "region");
     bar.setAttribute("aria-label", "Cookies");
-    bar.innerHTML = "<p>" + (GA ? "We use cookies to measure visits. " : "Andra Markets sets no cookies of its own. ") +
-      "TradingView sets its own for the live quotes. <a href=\"" + base + "privacy/#storage\">Privacy and cookies</a></p>" +
+    bar.innerHTML = "<p>We use cookies to measure visits, only if you accept. <a href=\"" + base + "privacy/#storage\">Privacy and cookies</a></p>" +
       "<div><button type=\"button\" class=\"ck__go\" data-ck=\"yes\">Accept" + ARROW + "</button>" +
       "<button type=\"button\" class=\"ck__go\" data-ck=\"no\">Decline" + ARROW + "</button>" +
       "<button type=\"button\" class=\"ck__quiet\" data-ck=\"choose\">Choose</button></div>";
@@ -193,21 +189,15 @@
     sheet.querySelector("h2").focus();
   }
 
-  // "Cookie settings" anywhere on the page, and the phrase that stands where the quotes would be.
+  // "Cookie settings" anywhere on the page.
   document.addEventListener("click", function (e) {
-    var t = e.target.closest ? e.target.closest("[data-ck-open],[data-ck-allow]") : null;
+    var t = e.target.closest ? e.target.closest("[data-ck-open]") : null;
     if (!t) return;
     e.preventDefault();
-    if (t.hasAttribute("data-ck-open")) return open();
-    var next = {};
-    LINES.forEach(function (l) { next[l[0]] = has(l[0]) ? 1 : 0; });
-    next[t.getAttribute("data-ck-allow")] = 1;
-    closeBar();
-    save(next);
+    open();
   });
 
   window.AndraConsent = { has: has, open: open };
-  root.classList.toggle("ck-tv", has("tv"));
   analytics();
   if (!choice) ask();
 })();

@@ -16,8 +16,8 @@
    dashboards, the company pages' figures, World markets, the FX table and the calendar's earnings
    estimates and results, each as the page carries it (end of day, with its date), and the crypto
    pages' figures (CoinGecko, Coin Metrics, Deribit). Still not here:
-   live quotes, news and analysts (the profile API's Finnhub and FMP keys are for the site's own pages
-   and their free quota), and TradingView's widgets, which give the site no data to pass on.
+   live quotes (worker/src/markets.js), news and analysts (the profile API's Finnhub and FMP keys are for the site's own pages
+   and their free quota).
 
    Plain JavaScript on web APIs only (fetch, Request, Response), so the same file runs in Deno (the
    Edge Function, index.ts) and in Node (test/server.test.js). */

@@ -10,7 +10,7 @@ tools, an economic calendar, a daily close note, a research library, interview p
 - `assets/fonts/inter-latin.woff2`: Inter (SIL OFL 1.1, `OFL-Inter.txt`).
 - `docs/gallop-frames/`: five engraved gallop poses supplied by the owner for a homepage idea that was not used.
 - `tools/build_site.py`: generates every page from one shell. Edit markup here, except for the section pages added on 1 Nov 2026, which each live in their own module, `tools/page_<name>.py` (`pages(site)` returns their HTML; `site` is build_site itself, for its shell and helpers). It also writes `assets/search-index.js` (the header search index, not committed).
-- `tools/page_live_markets.py`, `assets/markets.js`, `assets/markets.css`, `assets/markets-config.js`: Live Markets (`live-markets/`) and the homepage's tape, drawn by TradingView's free widgets. To add or remove a ticker, edit `assets/markets-config.js` only. Indicators, the extra charts, the mini charts, the quotes table and the economy map are all set there too. A company clicked in a heatmap goes through `companies/go/` (`assets/company-go.js`) to its page in Companies. `markets.js` mounts a widget when it nears the screen and again when the theme changes (`AndraMarkets.mount`, `unmount`, `refresh`). A page that carries `assets/markets.js` gets TradingView in its Content Security Policy (`TV_MARK` in `build_site.py`); no other page does.
+- `tools/page_live_markets.py`, `assets/live-markets.js`, `assets/live-core.js`, `assets/live-chart.js`, `assets/live-map.js`, `assets/live.css`: Live Markets (`live-markets/`), the homepage's tape, Crypto's live charts and map and the chart in Connections, drawn by the site itself (owner, 22 Dec 2026, in place of TradingView's widgets). The symbols of the tape, the minis, the watchlist and the quotes table, with the other names the search finds them by, are in `data/live_markets.json`: to add or remove one, edit that file only. Prices have two sources of the same figures, both Yahoo Finance, whose terms do not grant redistribution (put to the owner, who chose it): `tools/live_data.py` takes every symbol at each deploy (`.cache/live/live.json`; `tools/live_page_data.py` writes from it `live-markets/data.js`, `candles.js` and `map.js`), and the Worker (`worker/src/markets.js`: `/spark`, `/candles`, `/find`, `/movers`, `/headlines`, cached a minute or more at the edge) gives the open page fresh ones once a minute. To change the source, change those two files. If the Worker does not answer, the pages keep the deploy's prices and say so. Logos are sheets in `assets/logos/`, indexed in `data/logo_sheets.json`: run `node tools/logos_js/sheets.js` when companies join. A company clicked in the heatmap opens its page in Companies.
 - `tools/check_site.py`: run after the build, at every deploy. It fails the deploy if a close note page came out without a section its note has, or the homepage index lacks a section of the menu, so the live site keeps its last good version.
 - `tools/minify/`: esbuild, pinned with its integrity hashes, which the deploy uses to minify the published copy of `assets/*.js` and `assets/*.css` (about a quarter less to download). The files in `assets/` stay as written: edit those, never the published copy.
 - `tools/import_notes.py`, `tools/nyse.py`: import the daily close notes (below).
@@ -692,8 +692,8 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
   first-session moves. Crypto is handed on as well (`get_crypto`): the coin pages (`btc-data`), the
   market and moves of `crypto/prices/`, derivatives (`dv-data`), stablecoins (`sd-data`) and the
   network (`nw-data`), from CoinGecko, Coin Metrics and Deribit. Yahoo's terms do not grant redistribution; this was put to the owner, who asked for the
-  figures all the same. Not here: live quotes, news and analysts (the profile API's Finnhub and FMP keys and free quota are
-  for the site's own pages) and TradingView's widgets, which give the site no data to pass on. A
+  figures all the same. Not here: live quotes, news and analysts (the profile API, its Finnhub and FMP keys and free quota are
+  for the site's own pages). A
   close note is handed out only when the site lists it, so a draft in `data/notes/` never is.
 - **It reads every document of the Research Library** (owner, 16 Dec 2026: "quiero q la mcp lea todo").
   An assistant cannot open a PDF, so `tools/report_text.py` writes each report's text to
@@ -927,13 +927,13 @@ in all five.
 visit, before anything that may keep another company's cookies is loaded: a line at the
 foot of the screen with Accept, Decline and Choose, and the screen "Cookies." behind
 Choose and behind "Cookie settings" in every footer. The answer is kept in local storage
-(`andra-consent`) for twelve months. Until the reader allows "Live quotes",
-`assets/markets.js` and `assets/connections.js` load nothing from TradingView.
+(`andra-consent`) for twelve months. Its one line today is "Measurement": without a `GA_ID`
+there is nothing to ask and the notice does not appear.
 
 Google Analytics measures the site for readers who allow it (owner, 2 Dec 2026). Its
 measurement id (`G-...`, from Google Analytics: **Admin, Data streams**; it is public) is
 `GA_ID` in `tools/build_site.py`; the repository variable `GA_ID` points the site at another
-property. With an id the notice gains the line "Measurement", the script is loaded only for readers who allow it,
+property. With an id the notice has the line "Measurement", the script is loaded only for readers who allow it,
 the Content Security Policy admits Google, and the privacy policy describes it
 (`PRIVACY_GA` in `tools/legal_content.py`). Advertising and campaign pixels are not built:
 when one is added, give it a line in `LINES` in `consent.js`, load it only on that

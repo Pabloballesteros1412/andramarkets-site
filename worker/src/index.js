@@ -1,4 +1,5 @@
-/* Andra Markets profile API: the proxy behind /profile/.
+/* Andra Markets profile API: the proxy behind /profile/, and
+   the site's live prices.
 
    A Cloudflare Worker between the static site and two data vendors, so their
    keys stay here (Worker secrets FINNHUB_API_KEY and FMP_API_KEY) and never
@@ -19,13 +20,19 @@
                           years: the free plan's limit) with the company's
                           Finnhub metrics
 
+     /spark /candles /find /movers /headlines
+                          the live prices of the whole site, from Yahoo
+                          Finance: markets.js
+
    Errors are JSON { error: { code, message, retryAfter? } } with code
    bad_request, not_found, busy (rate limit: retry later), plan (not in the
    vendor plan), upstream (vendor down) or config (a secret is missing). */
 
+import { marketRoutes, marketArg, MARKET_TTL } from "./markets.js";
+
 const FINNHUB = "https://finnhub.io/api/v1";
 const FMP = "https://financialmodelingprep.com/stable";
-const TTL = { search: 86400, quote: 60, news: 900, analysts: 86400, peers: 86400, fundamentals: 86400 };
+const TTL = { search: 86400, quote: 60, news: 900, analysts: 86400, peers: 86400, fundamentals: 86400, ...MARKET_TTL };
 const TICKER = /^[A-Z][A-Z0-9.-]{0,9}$/;
 const MAX_PEERS = 5;
 // FMP's free plan answers 402 to any statement asked with a limit above 5, so
@@ -76,7 +83,7 @@ export default {
 
     let arg;
     try {
-      arg = route === "/search" ? cleanQuery(url.searchParams.get("q")) : cleanTicker(url.searchParams.get("t"));
+      arg = route === "/find" || route === "/search" ? cleanQuery(url.searchParams.get("q")) : MARKET_TTL[route.slice(1)] ? marketArg(route, url.searchParams) : cleanTicker(url.searchParams.get("t"));
     } catch (e) {
       return json({ error: { code: "bad_request", message: e.message } }, 400, cors);
     }
@@ -111,7 +118,7 @@ export default {
         headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": `public, max-age=${Math.min(TTL[name], 300)}, s-maxage=${TTL[name]}` },
       });
       if (cache) ctx.waitUntil(cache.put(cacheReq, res.clone()));
-      if (env.STALE) ctx.waitUntil(env.STALE.put(key, body));
+      if (env.STALE && !MARKET_TTL[name]) ctx.waitUntil(env.STALE.put(key, body));
       return withHeaders(res, { ...cors, "X-Cache": "MISS" });
     } catch (e) {
       const err = e instanceof ApiError ? e : new ApiError(502, "upstream", "The data source did not answer.");
@@ -128,7 +135,7 @@ export default {
       // An unknown ticker stays unknown: cache the 404 (an hour for the price,
       // a day for the rest), so asking again costs no vendor call.
       if (cache && err.code === "not_found") {
-        const ttl = name === "quote" ? 3600 : 86400;
+        const ttl = name === "quote" || MARKET_TTL[name] ? 3600 : 86400;
         const neg = json({ error: { code: err.code, message: err.message } }, 404, { "Cache-Control": `public, max-age=300, s-maxage=${ttl}` });
         ctx.waitUntil(cache.put(cacheReq, neg.clone()));
         return withHeaders(neg, { ...cors, "X-Cache": "MISS" });
@@ -138,7 +145,23 @@ export default {
   },
 };
 
+class ApiError extends Error {
+  constructor(status, code, message, retryAfter) {
+    super(message);
+    this.status = status;
+    this.code = code;
+    this.retryAfter = retryAfter;
+  }
+}
+
+const markets = marketRoutes(ApiError);
+
 const ROUTES = {
+  "/spark": markets.spark,
+  "/candles": markets.candles,
+  "/find": markets.find,
+  "/movers": markets.movers,
+  "/headlines": markets.headlines,
   "/search": search,
   "/quote": quote,
   "/news": news,
@@ -383,15 +406,6 @@ async function vendor(url, headers, parse = JSON.parse) {
 }
 
 /* ---- Helpers ---- */
-
-class ApiError extends Error {
-  constructor(status, code, message, retryAfter) {
-    super(message);
-    this.status = status;
-    this.code = code;
-    this.retryAfter = retryAfter;
-  }
-}
 
 function corsHeaders(origin, env) {
   const allowed = String(env.ALLOWED_ORIGINS || "").split(",").map((s) => s.trim()).filter(Boolean);
