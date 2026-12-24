@@ -1,0 +1,814 @@
+Andra Markets · Global Markets Research
+Equities · Israel
+
+Thematic Research
+Report No. 2026-311 · Thursday, 24 December 2026
+
+Analysis · Tel Aviv shares, the shekel, the Bank of Israel and the bonds, closes of Wednesday 23 December
+
+Israel in 2026: The Index Held,
+the Shekel Turned
+A war with Iran, a Lebanon front, an election and the first minority government in Israel’s
+history, and the TA-35 is still up 17% in shekels. The shekel did the work in the first half
+and undid it in the second, the Bank of Israel cut four times and then stopped, and the
+bonds now yield less than Treasuries. This report reads the indices, the currency, rates, the
+budget, tech and the banks.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The TA-35 closed at 4,228.27 on Wednesday 23 December, 16.8% above the
+
+2.80 → 3.34
+since June
+
+end of 2025 and 6.6% below its 25 May record, after a 51% gain in 2025; the broader TA-125 is up
+13.0%. In dollars the gains are 11.3% and 7.7%, because the shekel, at 2.80 per dollar in early June, its
+strongest of the year, has since lost 16% and ended at 3.34, 4.7% weaker on the year. The Bank of
+Israel cut its rate four times, to 3.25%, and has held since September with inflation at 1.4%. Defence
+and pharmaceuticals carried the market, Elbit up 46% and Teva 30% in dollars, while the software
+names lost a third to a half. The market priced the war as something Israel could afford, and the fiscal
+numbers agree: a 3.3% deficit and ratings that held. We prefer shekel bonds and the large banks to the
+index, and would hedge the dollar value of any equity holding.
+TA-35, 2026
+
+Shekels per dollar, 23
+Dec
+
++16.8%
+
+3.34
+
+4,228.27; +11.3% in
+dollars
+
+2 Mar: +4.6%
+after the
+strikes on Iran
+
+shekel −4.7% in 2026;
+2.80 on 1 Jun
+
+Bank of Israel rate
+
+Inflation, November
+
+3.25%
+
+1.4%
+
+four cuts in 2026; next 4
+Jan
+
+target 1-3%; 1.1% in
+October
+
+TA-35 +16.8%;
++11.3% in $
+
+BoI 3.25%,
+CPI 1.4%
+
+Exhibit 1. The TA-35 in shekels and in dollars since January 2025 (31 December 2024 = 100), and the shekel’s change
+against the dollar since the end of 2024 below (%)
+TA-35 IN SHEKELS (R1) 177
+
+TA-35 IN DOLLARS (R1) 195
+250
+225
+200
+195
+177
+175
+
+150
+125
+100
+
+shekel +31%
+at the June
+peak; +10% now
+
+30
+
+Shekel against the dollar since end-2024 (%)
+
+20
+10
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 01JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes for the TA-35 (TA35.TA) and USD/ILS, 1 January 2025 to 23 December 2026. Yahoo stamps
+currency quotes one day early before November 2026; we move each to the next weekday. Andra Markets rebasing.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ISRAEL IN 2026
+
+1 OF 6
+
+1.0 The Indices
+record 4,526.45
+on 25 May
+
+A record in May, a war discount that never came
+
+Tel Aviv began 2026 after a 51% gain for the TA-35 in 2025, and kept going. January added 9.3% to
+the TA-125. When the United States and Israel struck Iran on 28 February, the market rose 4.6% in the
+first session, as it had in June 2025: investors read a strike on Iran as the removal of a threat, not the
+start of one. It fell back in March as Hormuz closed and Brent reached $118, then rallied 7.4% in April
+and set a record of 4,526.45 on the TA-35 on 25 May, the day the Bank of Israel cut its rate for the
+second time this year. June was the worst month, −9.5% on the TA-125, as Israel struck Beirut and Iran
+broke off talks with Washington; the index lost 4.3% on 1 June alone. The second half was a slow
+grind through an election campaign, and the low came on 25 November, 3,702 on the TA-125, as Wall
+Street sold off. December has recovered 5.7% with a new government in office and oil lower than in
+the autumn.
+
+28 Oct:
+−2.5% after
+the vote
+
+Exhibit A. Israel’s markets at the close of 23 December 2026
+
+Measure
+
+31 Dec
+2025
+
+23 Dec
+Change Note
+2026
+
+TA-35
+
+3,618.87
+
+4,228.27
+
++16.8% +11.3% in dollars; record 4,526.45 on 25
+May
+
+TA-125
+
+3,654.94
+
+4,130.54
+
++13.0% +7.7% in dollars; low 3,702 on 25 Nov
+
+Shekels per dollar
+
+3.18
+
+3.34
+
+−4.7% shekel value; 2.80 on 1 Jun
+
+Shekels per euro
+
+3.74
+
+3.57
+
++4.7% shekel value
+
+Bank of Israel rate
+
+4.25%
+
+3.25%
+
+−100bp held since 1 Sep cut
+
+10-year government yield
+
+4.02%
+
+4.23%
+
++21bp monthly averages, Dec 2025 and Nov 2026
+
+iShares MSCI Israel (EIS),
+$
+
+110.03
+
+113.21
+
++2.9% tech-heavy
+
+Sources: Yahoo Finance (indices, currencies, EIS); Bank of Israel; OECD via FRED (IRLTLT01ILM156N, IRSTCI01ILM156N). Currency
+changes are in the value of the shekel; end-2025 rates adjusted for Yahoo’s one-day stamp. Andra Markets arithmetic.
+
+2.0 The Shekel
+1 Jun: 2.80;
+17 Dec: 3.39
+
+Strongest in June, weakest in December
+
+The shekel was the story of the first half. It began the year at 3.18 per dollar, after a 15% gain in 2025,
+and rose to 2.80 on 1 June, helped by a weak dollar early in the year and by a war that, for currency
+traders, lowered Israel’s risk rather than raising it; the Bank of Israel counted an 8.3% gain against the
+dollar between its spring decisions. Then it turned. The dollar index has risen 8.2% this year as the
+Federal Reserve raised its rate twice, to 4.00-4.25%, and the ten-year Treasury yield passed 5%; Israeli
+institutions, which hold large foreign equity portfolios, buy dollars to restore their hedges when Wall
+Street falls, as it did in November. From the Bank of Israel’s October decision to 20 November the
+shekel lost 7.6% against the dollar and 6.3% in trade-weighted terms, the bank said. It was weakest at
+3.39 on 17 December and ended Wednesday at 3.34, 4.7% weaker on the year. Against the euro it is
+still 4.7% stronger, a sign that the move is about the dollar more than about Israel.
+
+−7.6% vs $
+in 2 months
+
+Exhibit 2. Shekels per dollar and per euro since January 2025 (a rising line is a weaker shekel)
+Shekels per dollar
+
+dollar: 3.68
+→ 3.18 → 3.34
+
+Shekels per euro
+
+4.25
+4.00
+3.75
+3.57
+
+3.50
+
+3.34
+
+3.25
+3.00
+2.75
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily reference rates for USD/ILS and EUR/ILS, 2 January 2025 to 23 December 2026, with quotes before
+November 2026 moved to the next weekday to correct Yahoo’s one-day-early stamp; quotes more than 1.2% away from the median of the
+three days either side are treated as bad ticks and replaced by the previous quote.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ISRAEL IN 2026
+
+2 OF 6
+
+3.0 The Bank of Israel
+4.25% →
+3.25%
+
+Four cuts, then a pause for the currency
+
+Governor Amir Yaron cut the rate by a quarter-point in January, May, July and on 1 September, by four
+votes to one the last time, taking it from 4.25% to 3.25%, the lowest since 2022. Inflation allowed it.
+The consumer price index rose 2.6% in 2025, and annual inflation fell to 1.1% in October and 1.4% in
+November, inside the 1% to 3% target, with tradable goods 1.5% cheaper than a year ago thanks to the
+strong shekel of the spring. The economy did not need the help: the bank’s October forecast has growth
+of 5.6% this year and 7.5% in 2027, or 3.4% and 5.1% excluding Israeli companies’ production abroad,
+and broad unemployment is 3.3%. The bank held in October and on 23 November, after ‘three
+consecutive rate cuts’, citing the weaker shekel and geopolitical uncertainty, and next decides on 4
+January. With the shekel weaker, prices rising again in December’s data are the risk, and a fifth cut
+needs both to calm.
+
+next:
+4 Jan 2027
+
+Exhibit B. The Bank of Israel’s decisions in 2026
+
+Decision
+
+Rate
+
+Move Note
+
+January
+
+4.00%
+
+−25bp after the November 2025 cut
+
+25 May
+
+3.75%
+
+−25bp unanimous; shekel +8.3% since the last decision
+
+Early July
+
+3.50%
+
+−25bp
+
+1 September
+
+3.25%
+
+−25bp 4-1, one vote to hold
+
+October
+
+3.25%
+
+hold days before the 27 October election
+
+23 November
+
+3.25%
+
+hold shekel −7.6% against the dollar since October
+
+4 January 2027
+
+next
+
+Sources: Bank of Israel press releases (25 May, 1 September, 23 November); Times of Israel (25 May and October decisions); OECD via
+FRED (monthly averages, used to place the January and July cuts, whose exact dates were not checked at source).
+
+Exhibit 3. Bank of Israel rate and ten-year government yields in Israel and the United States (%, monthly averages)
+
+Israel below
+Treasuries
+since 2025
+
+US 10-year
+
+Israel 10-year
+
+Bank of Israel rate
+
+5.0
+
+5.0
+
+4.5
+4.2
+
+4.0
+3.5
+3.2
+
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: OECD Main Economic Indicators via FRED (IRSTCI01ILM156N, Israel’s policy-linked short rate; IRLTLT01ILM156N, Israel’s
+ten-year yield), January 2024 to November 2026; Federal Reserve H.15 via FRED (DGS10), monthly averages of daily data.
+
+4.0 The Budget, the Bonds and the Ratings
+deficit 3.3%
+of GDP
+
+A war Israel could pay for
+
+The fiscal numbers are better than the war suggested. The twelve-month deficit was 3.3% of GDP in
+November, the Finance Ministry said on 9 December, with revenue up 10% in eleven months against
+spending up 4.6%; the deficit for January to November was NIS 51.3 billion against NIS 74.9 billion a
+year earlier. Part of the gap is accounting: the state owes Israel’s three largest defence companies about
+NIS 20 billion, according to Rafael’s chairman, and the cash deficit records them only when paid. The
+Bank of Israel expects 4.4% this year and 4.6% in 2027. Bonds have barely noticed: the ten-year
+shekel yield averaged 4.23% in November, about three-quarters of a point below Treasuries, and the
+bank says the risk premium in credit default swaps is close to its level before October 2023, though
+yields rose this autumn against the global trend. The ratings held: S&P A, stable, affirmed in May;
+Moody’s Baa1, stable; Fitch A with a negative outlook, which it has tied to the months after the
+election. Israel is set to enter 2027 without an approved budget, and the new government has to write
+one.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ISRAEL IN 2026
+
+3 OF 6
+
+Fitch A,
+negative
+
+Q3: +8%
+annualised
+
+Underneath the budget, the economy grew fast and unevenly. Output rose at an annualised 8% in the
+third quarter and business output at 11.5%, but net of production by Israeli companies abroad, which
+the national accounts now count, growth was 4% and domestic output is about 4% below its long-run
+trend, the Bank of Israel estimates. The labour market is tight, with broad unemployment at 3.3%, job
+vacancies at 4.3% and nominal wages up 3.9%, yet employment and participation are still below their
+levels before October 2023, as reservists and evacuees have not all returned. Housing has cooled:
+home prices are 1.5% lower than a year ago, although rents for new tenants rise 5.5%. This is an
+economy that can absorb a weaker shekel without much inflation, which is the bank’s argument for
+patience.
+
+5.0 The Security Situation and the Market
+Eisenkot PM,
+10 Dec, 58-50
+
+home prices
+−1.5% y/y
+
+How Tel Aviv priced a war
+
+The year tested the idea that war is bad for Israeli assets, and mostly disproved it. The strikes on Iran
+lifted the market; Hormuz, oil at $118 and a Lebanon front that reopened in June cut it back; none of it
+produced a lasting discount, because investors judged that Israel’s military position had improved and
+its public finances could carry the cost. Politics mattered as much. The election of 27 October left no
+bloc with a majority and the TA-125 fell 2.5% the next day; on 10 December the Knesset approved, by
+58 votes to 50, a minority government under Gadi Eisenkot, a former chief of staff, ending Benjamin
+Netanyahu’s tenure. The same day the US House narrowly backed a resolution to stop the war on Iran
+unless Congress authorises it (Andra Markets 2026-163). The market rose 5.7% in December, helped
+by Brent falling below $85 in mid-month, but the war has not formally ended, and attacks on shipping
+near Hormuz continued into December. A government that depends on abstentions is the new risk.
+
+war-risk
+as upside
+
+Exhibit 4. The TA-125 month by month in 2026 (% change; December to the 23rd)
+
+10.0%
+
++9.3%
+
+June: Lebanon,
+Iran talks end
+
++7.4%
++5.7%
+
+5.0%
+
++2.7%
+
++2.0%
+
++1.5%
+
+0.0%
+
++0.5%
+−0.4%
+
+−1.4%
+
+−0.7%
+−3.4%
+
+−5.0%
+
+−10.0%
+
+−9.5%
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec*
+
+Source: Yahoo Finance closes for the TA-125 (^TA125.TA), last trading day of each month, 31 December 2025 to 23 December 2026.
+Andra Markets arithmetic.
+
+6.0 Tech and the Big Deals
+exits ≈ $33bn
+in 2026
+
+Defence up, software down
+
+Israel’s listed tech split in two. Elbit Systems, the defence contractor, is up 46.2% in New York this
+year after more than doubling in 2025, and Teva 29.9%. The chip-equipment makers rose with the AI
+trade and fell with it: Tower Semiconductor reached $316.85 on 22 June and is now $138.20, Nova and
+Camtek are 52% and 61% off their highs. Software was hit hardest, on fears that AI agents will replace
+per-seat products: monday.com is down 55.1%, Wix 45.7% and NICE 21.5%. Check Point is flat.
+Private markets kept buying. The two largest deals in Israeli history, Google’s $32 billion purchase of
+Wiz and Palo Alto Networks’ $25 billion purchase of CyberArk, were announced in 2025 and cleared
+this year. The Israel Innovation Authority counts about $33 billion of exits announced in 2026, the
+second-highest in a decade, led by Amazon’s reported $7.5 billion purchase of Decart, and a projected
+$17.4 billion of private funding, up 11%. The money that leaves through acquisitions returns as dollars
+to be sold, one reason the shekel was so strong in the spring. The split explains why the iShares MSCI
+Israel fund, heavy in New York-listed tech, is up only 2.9% in dollars while the TA-35, heavy in banks,
+defence and Teva, is up 11.3%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ISRAEL IN 2026
+
+4 OF 6
+
+Wix −46%,
+monday −55%
+
+Exhibit C. The largest Israeli tech exits behind the 2026 numbers
+
+Company
+
+Buyer
+
+Value Status
+
+Wiz
+
+Alphabet (Google)
+
+$32bn announced 2025, approved 2026
+
+CyberArk
+
+Palo Alto Networks
+
+$25bn announced 2025, approved 2026
+
+Armis
+
+ServiceNow
+
+$7.75bn announced 2025, approved 2026
+
+Decart
+
+Amazon (reported)
+
+$7.5bn announced 2026, not closed
+
+Zenity
+
+not disclosed
+
+≈ $0.9bn announced 2026, not closed
+
+Sources: Israel Innovation Authority via Dealroom (7-10 December 2026); company announcements of 2025. The Armis buyer and value
+are from ServiceNow’s 2025 announcement, not re-read for this report.
+
+Exhibit 5. Israeli shares in 2026, in dollars (%, 31 December 2025 to 23 December 2026)
+Elbit Systems
+Teva
+Tower Semiconductor
+TA-35, in dollars
+S&P 500
+MSCI Israel (EIS)
+Bank Leumi
+Check Point
+Bank Hapoalim
+Global-e
+Nova
+Discount Bank
+First International
+ICL
+NICE
+Camtek
+Wix
+monday.com
+
++46.2%
++29.9%
++17.7%
++11.3%
++7.8%
++2.9%
++1.0%
+
+banks: −19%
+to +1% in $
+
+−0.3%
+−2.9%
+−3.6%
+−11.7%
+−14.2%
+−19.0%
+−20.0%
+−21.5%
+−23.0%
+−45.7%
+−55.1%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Sources: Yahoo Finance closes for the New York listings (ESLT, TEVA, TSEM, CHKP, GLBE, NVMI, ICL, NICE, CAMT, WIX, MNDY,
+EIS) and the S&P 500; TA-35 and the banks converted from shekels at Yahoo’s USD/ILS. Price change, excluding dividends. Andra
+Markets arithmetic.
+
+7.0 The Banks
+Leumi ROE
+16.9%
+
+High returns, a special tax, flat shares
+
+Israel’s banks are among the most profitable anywhere, and the market has stopped paying more for it.
+Leumi made NIS 2.99 billion in the third quarter, a return on equity of 16.9% and 18.5% before the
+special tax on bank profits imposed this year, with loans up 18.3% on the year and a cost-to-income
+ratio of 26%; it pays out half its profit. Hapoalim earned NIS 2.36 billion, 14% on equity, and Mizrahi
+Tefahot NIS 1.37 billion, 15%. The shares, which rose 62% to 64% for Leumi and Hapoalim in 2025,
+are up 6.0% and 1.9% in shekels this year and roughly flat in dollars, and Discount and First
+International are down. Falling rates compress margins, the tax takes the rest, and the banks trade as
+income stocks, which is what we want from them in 2027.
+Exhibit D. The large banks in the third quarter of 2026, and their shares this year
+
+Bank
+
+Net profit, Q3
+
+Return on equity
+
+Year earlier
+
+Share, 2026 (NIS)
+
+Leumi
+
+NIS 2,986m
+
+16.9%
+
+16.3%
+
++6.0%
+
+Hapoalim
+
+NIS 2,360m
+
+14.0%
+
+17.6%
+
++1.9%
+
+Mizrahi Tefahot
+
+NIS 1,370m
+
+15.0%
+
+−4.9%
+
+Discount
+
+−9.9%
+
+First International
+
+−15.0%
+
+Sources: Bank Leumi third-quarter release (17 November 2026); Hapoalim via Calcalist; Mizrahi Tefahot third-quarter report page;
+Yahoo Finance (shares, Tel Aviv, price only). Discount and First International results not read.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ISRAEL IN 2026
+
+5 OF 6
+
+loans +18%
+y/y
+
+8.0 Our Reading
+bonds and
+banks
+
+Own the shekel assets, hedge the dollar
+
+Israel’s 2026 showed that its markets price security risk as a fiscal question, and the fiscal answer has
+been good. We prefer shekel government bonds, which pay about 4.2% for ten years with inflation at
+1.4% and a central bank that will cut again once the shekel settles, and the large banks, Leumi above
+all, for returns above 15% and a 50% payout. The index is fully priced at 7% below its record with
+defence and pharmaceuticals at the top; we would not chase Elbit after two years of gains. For dollar
+investors the shekel is the larger risk: it has lost 16% since June and the gap with US rates argues for
+more, so we would hedge the currency on any equity holding.
+Exhibit E. The calendar for Israeli assets
+
+Date
+
+Event
+
+Why it matters
+
+4 Jan 2027
+
+Bank of Israel decision
+
+a fifth cut, or a longer pause
+
+mid-January
+
+December CPI
+
+whether the weaker shekel feeds prices
+
+27 Jan
+
+FOMC
+
+the dollar and the rate gap
+
+Q1 2027
+
+2027 budget in the Knesset
+
+a minority government’s first test
+
+hedge
+USD/ILS
+
+Sources: Bank of Israel (4 January); Central Bureau of Statistics; Federal Reserve; Finance Ministry via the Jerusalem Post. The budget
+timetable had not been published in what we read.
+
+what would
+change it
+
+Two things would change this reading. A collapse of the Eisenkot government before a budget passes
+would put Fitch’s negative outlook into play and push yields above Treasuries for the first time in
+years. And a formal end to the war with Iran, with Hormuz open, would bring back the spring’s inflows
+and the strong shekel, which would make the dollar hedge a cost. We think the second is more likely
+than the first, but neither is close.
+We would watch four numbers into the spring. The shekel, where 3.50 per dollar would say the autumn
+outflow has become a trend and 3.10 that the spring is back; the gap between the ten-year shekel yield
+and Treasuries, three-quarters of a point in Israel’s favour, which would close quickly if the
+government fell; monthly inflation, where two prints above 0.4% would end the talk of a fifth cut; and
+the TA-125’s November low of 3,702. In December only the index has moved clearly the right way,
+which is why we prefer the bonds and the banks to adding to shares.
+
+reading: the market priced the war as affordable, and it was. prefer
+shekel bonds and leumi to the index; hedge the dollar, the shekel is the
+risk now
+Methodology and Source Notes
+Method. Index, currency and share prices are Yahoo Finance closes to Wednesday 23 December 2026, price only; Yahoo stamps
+currency quotes one day early before November 2026, and we move each to the next weekday. Yields and rates are OECD monthly
+series and Federal Reserve data via FRED. The Bank of Israel’s decision of 23 November and Bank Leumi’s third-quarter release were
+read at source. Secondary, not checked against the original: the dates of the January and July rate cuts (placed from monthly averages),
+the 25 May decision (Times of Israel, Focus Economics), the October decision and Yaron’s remarks (Times of Israel), November CPI
+(Times of Israel, Funder), the Finance Ministry’s deficit and the defence arrears (Jerusalem Post), the Bank of Israel’s deficit forecast,
+ratings actions (Globes, ynet, Jerusalem Post, S&P research update via gov.il), the election and the Knesset vote (Times of Israel,
+ynet), the war timeline (Al Jazeera, JTA; Andra Markets 2026-66, 2026-146 and 2026-163), Hapoalim and Mizrahi results (Calcalist,
+company page) and the Israel Innovation Authority figures (Dealroom). Data as of 24 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Bank of Israel; FRED (OECD, Federal Reserve); Finance Ministry; Central Bureau of Statistics;
+Bank Leumi; Bank Hapoalim; Mizrahi Tefahot; Israel Innovation Authority; S&P Global; Moody’s; Fitch; Times of Israel; Jerusalem
+Post; Globes; ynet; Calcalist; Dealroom; Andra Markets 2026-66, 2026-146, 2026-163 and 2026-255.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ISRAEL IN 2026
+
+6 OF 6
+
+levels to
+watch

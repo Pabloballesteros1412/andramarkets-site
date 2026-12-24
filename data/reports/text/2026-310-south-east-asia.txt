@@ -1,0 +1,865 @@
+Andra Markets · Global Markets Research
+Equities · South-East Asia
+
+Thematic Research
+Report No. 2026-310 · Thursday, 24 December 2026
+
+Analysis · Indonesia, Vietnam, Thailand, Malaysia and the Philippines, closes of Wednesday 23 December
+
+Cheap for a Reason: South-East
+Asia’s Markets in 2026
+Jakarta lost 40% in a year when the S&P 500 rose and Korea boomed, Vietnam won its
+upgrade and foreigners sold into it, and only Thailand ended higher in dollars. A strong
+dollar, a hawkish Fed, a war-driven oil price, US tariffs and doubts about Indonesia’s
+institutions hit the region at once. This report reads the five markets, their currencies and
+central banks, the flows, trade and price.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Jakarta Composite closed at 5,189.21 on Wednesday 23 December, 40.0%
+
+only the SET
+is higher
+
+below the end of 2025 and 43% below its 20 January record, and the iShares Indonesia fund is down
+45.6% in dollars, the worst major market in the world. Vietnam’s VN-Index is down 10.0% after its
+promotion to emerging status, the Malaysian KLCI 8.5% and the Philippine PSEi 6.4%; only
+Thailand’s SET is up, by 15.4%. Every currency but the dong lost ground to the dollar, the rupiah 9.2%
+to a record low, and Bank Indonesia and the Philippine central bank have each raised rates by 1.5
+points this year. Foreign investors took more than $14 billion out of the region’s shares outside
+Singapore. The region is cheap, at 12.6 times forward earnings, but each market has its own reason. We
+prefer Indonesian local bonds to its shares, Thailand and Malaysia to the Philippines, and would wait
+for the tariff hearings before buying Vietnam.
+Jakarta Composite, 2026
+
+Rupiah per dollar, 23 Dec
+
+−40.0%
+
+18,401
+
+5,189.21; record 9,134.70
+on 20 Jan
+
+rupiah −9.2% in 2026; BI
+rate 6.25%
+
+Foreign selling, SE Asia
+ex-Singapore
+
+MSCI ASEAN, forward
+P/E
+
+> $14bn
+
+12.6x
+
+2026 to 17 Dec
+(Bloomberg)
+
+five-year average near 14x
+
+JCI −40.0%;
+EIDO −45.6%
+
+> $14bn out
+
+Exhibit 1. The Jakarta Composite Index since January 2025, and the rupiah’s change against the dollar since the end
+of 2024 below (%)
+
+16 Oct:
+−11.6% in
+a day
+
+JAKARTA COMPOSITE (R1) 5,189
+9,000
+8,000
+7,000
+6,000
+5,189
+
+5,000
+0
+
+Rupiah against the dollar since end-2024 (%)
+
+rupiah −12%
+since end-2024
+
+−5
+−10
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes for the IDX Composite (^JKSE) and USD/IDR, 2 January 2025 to 23 December 2026. Yahoo’s
+rupiah quotes contain bad ticks in November and December: quotes more than 1.5% below the highest of the three days either side are
+replaced by the previous quote; Bank Indonesia gives Rp18,415 for 15 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOUTH-EAST ASIA IN 2026
+
+1 OF 6
+
+1.0 Indonesia: The Market
+28 Jan: −7.3%
+16 Oct: −11.6%
+
+From a record to a 40% loss
+
+Indonesia began 2026 at a record. The Jakarta Composite closed at 9,134.70 on 20 January, after a 22%
+gain in 2025. Then MSCI raised questions about the ownership and trading transparency of Indonesian
+shares, and the index fell 7.3% on 28 January. It slid as the war with Iran lifted oil and the dollar, lost
+4.2% on 5 June and fell 11.6% on 16 October, its worst day since 1998, after MSCI opened a
+consultation on 15 October on moving Indonesia from emerging to ‘standalone’ status (Andra Markets
+2026-194). The low was 4,904.29 on 3 November. Foreign investors have sold a net Rp106 trillion of
+Indonesian shares this year across all boards, according to the exchange’s weekly data to 18 December,
+against Rp17.3 trillion in all of 2025; counting the regular market only, the figure is about Rp133
+trillion. MSCI denied on 24 November that it had softened its position. Feedback is open until 30 April
+2027 and the decision is due by 30 June, and until then Indonesian weights in MSCI indices stay
+frozen.
+
+foreign sales
+Rp106tn
+
+Exhibit A. South-East Asia’s five markets in 2026, local indices, currencies and dollar funds
+
+Market
+
+Index
+
+31 Dec 2025
+
+23 Dec 2026
+
+Index, local
+
+Currency vs $
+
+Dollar fund
+
+Indonesia
+
+Jakarta Composite
+
+8,646.94
+
+5,189.21
+
+−40.0%
+
+−9.2%
+
+EIDO −45.6%
+
+Vietnam
+
+VN-Index
+
+1,784.49
+
+1,605.59
+
+−10.0%
+
++0.5%
+
+VNM −19.3%
+
+Thailand
+
+SET
+
+1,259.67
+
+1,453.43
+
++15.4%
+
+−7.6%
+
+THD +9.0%
+
+Malaysia
+
+FTSE Bursa KLCI
+
+1,680.11
+
+1,536.77
+
+−8.5%
+
+−3.0%
+
+EWM −10.2%
+
+Philippines
+
+PSEi
+
+6,052.92
+
+5,662.67
+
+−6.4%
+
+−8.2%
+
+EPHE −13.0%
+
+Sources: Yahoo Finance (Jakarta, KLCI, currencies, iShares and VanEck funds; PSEi and SET 23 December closes from Yahoo’s quote
+data); HoSE via VnExpress, Vietnam News and Nhan Dan (VN-Index); Stock Exchange of Thailand via Kaohoon (SET end-2025);
+Philstocks via Inquirer (PSEi end-2025). Currency columns are the value of the currency against the dollar. Fund changes are price only.
+
+2.0 Indonesia: The Rupiah and the Central Bank
+
+150 basis points to hold a
+currency
+
+BI: 4.75% →
+6.25%
+
+The rupiah has lost 9.2% against the dollar this year, from 16,709 to 18,401, and set a record low of
+about 18,430 on 18 December. Bank Indonesia held its rate at 4.75% until April, then raised it by half a
+point in May, by another half-point by the summer, by a quarter on 18 November and by a quarter
+again on 16 December, to 6.25%. Its governor called the rupiah ‘too cheap compared to its
+fundamentals’. The problem is less inflation, 3.01% in November, than credibility. Perry Warjiyo
+resigned as governor in July after eight years, and Destry Damayanti, his senior deputy, succeeded
+him; in June parliament amended the financial-sector law to give the bank a broader responsibility for
+growth and a new mechanism for removing board members. Reserves are not the issue: $147.9 billion
+at the end of November, 5.2 months of imports. In the quarter to 14 December the bank counts $5.09
+billion of net inflows but $1.31 billion out of shares: foreigners buy its debt and sell its stock market.
+
+2.5 Danantara and the Deficit
+2025 deficit
+2.92% of GDP
+
+A 3% cap and a second budget
+
+The worry behind the rupiah is fiscal and institutional. The 2025 deficit came in at 2.92% of GDP, just
+inside the 3% cap set after the 1998 crisis, and in July the finance minister, Purbaya Yudhi Sadewa,
+told parliament that 2026 would reach about 2.85% against a budget of 2.68%, as energy subsidies rose
+with oil. Beside the budget sits Danantara, the sovereign fund that has taken control of the state
+companies and their dividends, Rp143 trillion in 2025. State companies are expected to pay it up to
+Rp160 trillion a year in 2026 and 2027, income that no longer reaches the budget, and Moody’s has
+called its management of large projects outside open tenders a form of policy de-institutionalisation. Its
+Patriot bonds, sold to business groups at 2%, against 5.8% to 6.1% on government bonds, and the legal
+protections given to their buyers by Law 4/2026, are the kind of quasi-fiscal arrangement that rating
+agencies dislike. Moody’s moved Indonesia’s Baa2 to a negative outlook in February and Fitch its
+BBB in March, both citing policy predictability; S&P affirmed BBB, stable, in July and was kinder to
+Danantara.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Perry out,
+July
+
+SOUTH-EAST ASIA IN 2026
+
+2 OF 6
+
+Moody’s, Fitch:
+negative
+
+Exhibit B. Indonesia’s fiscal and institutional checklist
+
+Item
+
+Latest
+
+Date
+
+Note
+
+Budget deficit, 2025
+
+2.92% of GDP
+
+Jan 2026
+
+legal cap 3%
+
+Budget deficit, 2026
+
+≈ 2.85% (outlook)
+
+Jul 2026
+
+budget 2.68%; cap kept (Dec)
+
+Moody’s
+
+Baa2, negative
+
+5 Feb 2026
+
+policy predictability, Danantara
+
+Fitch
+
+BBB, negative
+
+4 Mar 2026
+
+policy consistency and credibility
+
+S&P
+
+BBB, stable
+
+13 Jul 2026
+
+affirmed
+
+Bank Indonesia governor
+
+Destry Damayanti
+
+Jul 2026
+
+after Perry Warjiyo resigned
+
+MSCI market status
+
+consultation
+
+15 Oct 2026
+
+decision by 30 Jun 2027
+
+Sources: Ministry of Finance via the Jakarta Post and NST (deficits); Bank Indonesia investor-relations releases (ratings); Katadata (cap,
+11 December); Jakarta Post and UGM (Bank Indonesia leadership and Law 4/2026); MSCI press release of 15 October 2026.
+
+3.0 Vietnam: Upgraded, and Sold
+VND 135-140tn
+sold, ≈ $5bn
+
+FTSE emerging from 21 September
+
+Vietnam got what it had wanted for a decade. FTSE Russell’s promotion of Vietnam from frontier to
+secondary emerging status took effect on 21 September, and the VN-Index, which set a record of about
+1,928 in May, was expected to draw passive money. It did not: on the first day the index fell to
+1,799.76 with foreigners net sellers, and it closed on Wednesday at 1,605.59, 10.0% lower on the year
+and 17% off the record. Foreign investors have sold a net VND135 trillion to 140 trillion of
+Vietnamese shares this year, about $5 billion, by local press counts. The economy is not the problem:
+growth was 9.95% in the third quarter, the fastest in the region, with inflation at 3.14%, and the
+managed dong is 0.5% stronger against the dollar. The problem is the tariff: on 25 November the US
+Trade Representative proposed Section 301 duties of up to 35% on Vietnam, the highest of fourteen
+economies, falling to 20% with an agreement.
+
+Q3 GDP
++9.95%
+
+Exhibit 2. The VN30 index fund (E1VFVN30) in dong since January 2025, and its distance from the high below (%)
+VN30 ETF, DONG (R1) 30,780
+
+21 Sep:
+FTSE upgrade
+
+35,000
+30,780
+
+30,000
+25,000
+20,000
+0
+
+Below the running high (%)
+
+−10
+
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE E1VFVN30.VN, DAILY
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes for the DCVFMVN30 ETF on the Ho Chi Minh exchange (E1VFVN30.VN), 2 January 2025 to 23
+December 2026, used as a proxy for the VN30 index of large caps; Yahoo carries no history for the VN-Index. Andra Markets arithmetic.
+
+4.0 Thailand, Malaysia and the Philippines
+SET +21%
+by end-Feb
+
+One winner, one drift, one shock
+
+Thailand is the year’s surprise. The February election gave the country a government that markets
+expected to last foreigners bought a net THB58.9 billion of shares in two months, and the SET ended
+February 21.3% higher. It has given back some since but ended Wednesday at 1,453.43, up 15.4%, and
+the Thai fund is up 9.0% in dollars, the only one of the five above water. The economy is weak: growth
+of 2.9% in the third quarter, inflation of 3.13% in November, above the central bank’s 1% to 3% target,
+and a policy rate cut to 1.00% in February and held since. Malaysia has drifted. The KLCI fell for
+twelve sessions in a row to 16 December on foreign selling and touched 1,509.67 on 21 December; it is
+down 8.5% for the year, the ringgit 3.0%. Bank Negara has held at 2.75% for eight meetings, and the
+US chip licence rule of 19 November froze part of Johor’s data-centre boom (Andra Markets 2026147).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOUTH-EAST ASIA IN 2026
+
+3 OF 6
+
+KLCI: 12
+losing days
+
+CPI 7.4%,
+GDP 2.1%
+
+dong: the
+exception
+
+The Philippines took the oil shock worst. As an importer of fuel and rice with a current-account deficit,
+it saw inflation climb from 1.5% in November 2025 to 7.8% in October and 7.4% in November, while
+growth slowed to 2.1% in the third quarter, the weakest in the region. Bangko Sentral, which was
+cutting a year ago, has raised its rate five times since April, including half a point in October, to 5.75%
+on 17 December. The peso passed 64 per dollar, a record low, and is 8.2% weaker this year. The PSEi
+is down 6.4%, and 13.0% in dollars, and it is the cheapest market in the region on most counts, which
+is not yet a reason to buy it while real rates are negative.
+Exhibit 3. South-East Asian currencies against the dollar in 2026 (index, 31 December 2025 = 100; a fall is a weaker
+currency)
+Rupiah
+
+Peso
+
+Baht
+
+Ringgit
+
+BSP: five
+hikes
+
+Dong
+
+102
+100
+
+100
+98
+
+97
+
+95
+92
+
+92
+92
+91
+
+90
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily reference rates for USD/IDR, USD/PHP, USD/THB, USD/MYR and USD/VND, 31 December 2025 to 23
+December 2026, inverted and rebased. The rupiah is cleaned of bad ticks as in Exhibit 1. Andra Markets arithmetic.
+
+5.0 Central Banks Against the Dollar
+Fed 4.00-4.25%,
+9 Dec
+
+Two hikers, two holders, one cutter
+
+The region’s central banks have split by what threatens them. The Federal Reserve raised its range
+twice this year, to 4.00-4.25% on 9 December, with two more increases in its median for 2027, and the
+ten-year Treasury yield reached 5.02% on 22 December; the dollar index is up 8.2% this year. Bank
+Indonesia and Bangko Sentral have hiked by 1.5 points each to defend currencies, the first with
+inflation well inside target and a real rate above three points, the second with a real rate that is still
+negative. Bank Negara and the State Bank of Vietnam have not moved, and the Bank of Thailand cut
+once, in February.
+Exhibit C. Policy rates, latest decisions and inflation
+
+Central bank
+
+Rate
+
+Change in 2026 Latest decision
+
+CPI, latest
+
+Bank Indonesia
+
+6.25%
+
++150bp 16 Dec: +25bp
+
+3.01% (Nov)
+
+Bangko Sentral ng Pilipinas
+
+5.75%
+
++150bp since Apr 17 Dec: +25bp
+
+7.4% (Nov)
+
+State Bank of Vietnam
+
+4.50%
+
+0 refinancing rate held
+
+3.14% (Nov)
+
+Bank Negara Malaysia
+
+2.75%
+
+0 5 Nov: hold, eighth
+
+1.9% (Nov)
+
+Bank of Thailand
+
+1.00%
+
+Federal Reserve (reference)
+
+−25bp 28 Oct: hold, 6-0
+
+4.00-4.25%
+
+3.13% (Nov)
+
++50bp 9 Dec: +25bp
+
+Sources: Bank Indonesia release 28/271/DKom (16 December); Philstar (BSP, 17 December); DBS and The Investor (SBV); BNM
+monetary policy statement (5 November); Bank of Thailand MPC decision 5/2026 (28 October); BPS, PSA, GSO, DOSM and Thai
+Ministry of Commerce via the press (CPI); Andra Markets 2026-154 (Fed).
+
+Exhibit 4. Policy rate and latest annual inflation, by country (%)
+Policy rate
+
+CPI inflation, November
+
+8.00
+
+7.40
+6.25
+
+5.75
+
+6.00
+
+4.50
+
+4.00
+
+3.14
+
+3.01
+
+1.90
+
+2.00
+0.00
+
+3.13
+
+2.75
+1.00
+
+Indonesia
+
+Philippines
+
+Vietnam
+
+Malaysia
+
+Thailand
+
+Sources: as Exhibit C. November consumer price inflation; Vietnam’s policy rate is the State Bank’s refinancing rate.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOUTH-EAST ASIA IN 2026
+
+4 OF 6
+
+real rates:
+PH < 0
+
+6.0 Tariffs and Trade Diversion
+China → ASEAN
++44.6% in Nov
+
+The pipe for China’s exports
+
+Trade is the region’s strength and its exposure. The Supreme Court struck down the ‘reciprocal’ tariffs
+in February, and since 24 July the region has paid Section 301 ‘forced labour’ duties of 10% or 12.5%
+(Andra Markets 2026-177). The next wall is drafted: the excess-capacity proposal of 25 November
+would put up to 35% on Vietnam, 20% on Singapore and 18% on Indonesia, Malaysia and Thailand,
+the Philippines spared. Washington’s complaint is diversion. China’s exports to South-East Asia rose
+44.6% on the year in November and its trade with the bloc 24.8% in the first eleven months, to 8.52
+trillion yuan, more than the region’s own growth can absorb; part of it is assembled and shipped on to
+the United States. Vietnam is the clearest case, which is why its rate is highest. The same logic
+produced the chip rule of 19 November, which made Malaysia, Singapore, Thailand and Indonesia
+licence destinations for AI servers. Comments are due on 5 January and hearings start on 25 January: a
+deal for Vietnam would cut its rate to 20%.
+
+Vietnam:
+up to 35%
+
+Exhibit D. The US excess-capacity proposal of 25 November for South-East Asia
+
+Economy
+
+Proposed maximum
+
+With an agreement Duty in force since 24 Jul
+
+Vietnam
+
+35%
+
+20% Section 301, 10% or 12.5%
+
+Singapore
+
+20%
+
+10% Section 301, 10% or 12.5%
+
+Indonesia, Malaysia, Thailand
+
+18%
+
+Section 301, 10% or 12.5%
+
+not named
+
+Section 301, 10% or 12.5%
+
+Philippines
+
+Source: USTR press release and notices of 25 November 2026, as read in Andra Markets 2026-177. Comments are due on 5 January 2027
+and hearings start on 25 January. Rates in force by country are as published by USTR on 24 July.
+
+7.0 Flows and Valuation
+MSCI ASEAN
+−20% from Sep
+
+Cheap, and sold anyway
+
+Foreign money has left the whole region, not one market. Bloomberg counts more than $14 billion of
+net foreign selling of South-East Asian shares outside Singapore this year to 17 December, and the
+MSCI ASEAN index has fallen more than 20% from its September peak, a bear market. Investors who
+wanted emerging Asia bought Korea and Taiwan’s chip makers: the Korea fund is up 31.0% in dollars
+and the broad emerging-market fund 4.1%, against −0.7% for the ASEAN fund. The result is a cheap
+region: MSCI ASEAN trades at 12.6 times forward earnings against a five-year average near 14, and
+FactSet’s analysts put Indonesia, Malaysia and the Philippines at or near ten-year lows on valuation.
+Cheapness has not been enough while the dollar rises and US yields sit at 5%.
+Exhibit 5. Country funds in 2026, in dollars, against benchmarks (%, 31 December 2025 to 23 December 2026)
++31.0%
+
+Korea (EWY)
+Thailand (THD)
+
++9.0%
+
+S&P 500
+
++7.8%
+−0.7%
+
+ASEAN (ASEA)
+
+−2.0%
+
+Singapore (EWS)
+−10.2%
+
+Malaysia (EWM)
+
+−13.0%
+
+Philippines (EPHE)
+
+−19.3%
+
+Vietnam (VNM)
+Indonesia (EIDO)
+
+Thailand
+alone up
+
++4.1%
+
+MSCI EM (EEM)
+
+−45.6%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance closes for the iShares MSCI Korea (EWY), Thailand (THD), Emerging Markets (EEM), Singapore (EWS),
+Malaysia (EWM), Philippines (EPHE) and Indonesia (EIDO) funds, the iShares MSCI ASEAN fund (ASEA), the VanEck Vietnam fund
+(VNM) and the S&P 500. Price change, excluding dividends. Andra Markets arithmetic.
+
+8.0 Our Reading
+IDR bonds
+over JCI
+
+Buy the carry before the shares
+
+The region’s problems are specific, and so are the answers. In Indonesia we prefer local government
+bonds to shares: Bank Indonesia pays 6.25% with inflation at 3%, foreigners are buying its debt while
+selling its stocks, and a stable rupiah needs only the Fed to pause. The shares need MSCI, and MSCI
+will not decide before June. In Vietnam the economy deserves a premium that the tariff proposal
+removes; we would wait for the January hearings, since a deal at 20% would turn the year’s foreign
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOUTH-EAST ASIA IN 2026
+
+Korea +31%,
+ASEAN −1%
+
+5 OF 6
+
+selling round. Thailand and Malaysia are the defensive holdings, with low inflation, stable policy and
+smaller tariff exposure. The Philippines is the cheapest market and the last we would buy: inflation at
+7.4%, growth at 2.1% and a central bank still catching up is a combination that cheapness does not
+cure.
+
+TH, MY over
+PH
+
+Exhibit E. The calendar for South-East Asian assets
+
+Date
+
+Event
+
+Why it matters
+
+5 Jan 2027
+
+USTR comments due on excess-capacity duties
+
+Vietnam’s 35% or 20%
+
+10 Jan
+
+US-China truce expires
+
+China’s 20% and diversion
+
+21 Jan
+
+Bank Negara decision
+
+a first hike expected in 2027
+
+25 Jan
+
+USTR hearings start
+
+deals for Vietnam, Indonesia
+
+27 Jan
+
+FOMC
+
+the dollar and the region’s hikers
+
+30 Jun
+
+MSCI decision on Indonesia
+
+standalone or emerging
+
+Sources: USTR notices of 25 November; Andra Markets 2026-166 and 2026-177 (truce, tariffs); Bank Negara Malaysia (2027 schedule);
+Federal Reserve; MSCI. Bank Indonesia, Bangko Sentral and the Bank of Thailand had not confirmed January dates in what we read.
+
+what would
+change it
+
+Two things would change our reading. A Fed that stops at 4.25%, with US yields back below 4.5%,
+would lift every market here at once, and the cheapest, Indonesia and the Philippines, the most. And a
+breach of Indonesia’s 3% cap or a decision by MSCI for standalone status would push the rupiah
+through 19,000 and make local bonds a loss too. Neither is our base case, but the first is the more
+likely, and it would favour owning the region’s carry before its shares.
+We would watch four numbers into the spring: the rupiah, where 19,000 would mean Bank Indonesia’s
+hikes have failed and 17,500 that they have worked; Philippine inflation, which has to fall below 5%
+before Bangko Sentral can stop; the rate USTR settles for Vietnam after 25 January; and foreign flows
+into the Jakarta and Ho Chi Minh exchanges, which turned briefly positive in Vietnam on 22
+December. Two of the four are set in Washington, not in the region, which is the lesson of the year. The
+region’s own fundamentals, growth of 5% to 10% outside Thailand and the Philippines and reserves
+that cover months of imports, are not what investors are pricing.
+
+reading: cheap for a reason in each market. own indonesian bonds, not
+its shares; thailand and malaysia over the philippines; wait for the
+january tariff hearings on vietnam
+Methodology and Source Notes
+Method. Index, currency and fund prices are Yahoo Finance closes to Wednesday 23 December 2026, price only; the rupiah chart
+series is cleaned of bad ticks in Yahoo’s November and December quotes, and the SET and PSEi closes of 23 December come from
+Yahoo’s quote data, which carries no history for them or for the VN-Index. Bank Indonesia’s release of 16 December, the Bank of
+Thailand’s decision of 28 October, Bank Negara’s statement of 5 November, MSCI’s release of 15 October and Bank Indonesia’s
+rating notices were read at source. Secondary, not checked against the original: the BSP decision, Philippine, Thai, Vietnamese and
+Malaysian inflation and GDP (Philstar, GMA, Xinhua, VietnamPlus, The Star and the Nation), the VN-Index levels and Vietnamese
+foreign flows (VnExpress, Vietnam News, Nhan Dan, Dan Tri), Indonesian foreign flows (Bisnis Indonesia from IDX data), SET and
+PSEi history (Kaohoon, Inquirer, Manila Bulletin), the Indonesian deficit, Danantara and the Bank Indonesia leadership (Jakarta Post,
+NST, Katadata), Chinese trade data (CGTN and SCMP from customs), regional flows and valuation (Bloomberg via The Edge;
+FactSet), and the KLCI losing streak (The Star). Data as of 24 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Bank Indonesia; Bank of Thailand; Bank Negara Malaysia; Bangko Sentral ng Pilipinas; State
+Bank of Vietnam; MSCI; FTSE Russell; USTR; FRED; BPS; PSA; GSO; DOSM; China General Administration of Customs;
+Bloomberg; FactSet; Jakarta Post; The Edge; The Star; Philstar; VnExpress; Kaohoon; Andra Markets 2026-147, 2026-154, 2026-177
+and 2026-194.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOUTH-EAST ASIA IN 2026
+
+6 OF 6
+
+levels to
+watch

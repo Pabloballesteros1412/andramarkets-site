@@ -1,0 +1,842 @@
+Andra Markets · Global Markets Research
+US Equities · Aerospace and Defence
+
+Thematic Research
+Report No. 2026-314 · Thursday, 24 December 2026
+
+Equity Research · Lockheed Martin, RTX, Northrop Grumman, General Dynamics, L3Harris, Palantir and Anduril
+
+US Defence Primes in 2026:
+Record Order Books, a Budget
+That Never Passed
+The five US primes ended the third quarter with more than a trillion dollars of backlog
+between them, and the war with Iran emptied the missile stockpiles they are now paid to
+refill. Yet an equal-weighted basket is up only 10% this year, after a 26% rally, a 27% fall
+and a late recovery. This report reads the prices, the results and guidance, the budget,
+Golden Dome, munitions, the F-35 and B-21, and the valuation against Europe.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Lockheed Martin closed on Wednesday 23 December at $620.56, up 28.3% this
+
+backlog
+for years
+
+year and the best of the five primes. RTX is up 14.2%, General Dynamics 12.6%, Northrop Grumman
+1.5% and L3Harris is down 6.5%; an equal-weighted basket of the five is up 10.0%, against 7.8% for
+the S&P 500. The path mattered more than the result: the basket rose 25.5% by 2 March, when the
+United States struck Iran, then fell 26.5% to 7 October as a truce, a White House order against
+buybacks and a budget that stalled took the premium away. Third-quarter results turned it: Lockheed’s
+backlog rose to a record $292 billion and General Dynamics booked $98.8 billion of orders in one
+quarter. The budget is still not passed: the Pentagon runs on a continuing resolution to 19 March and a
+Democratic House arrives in January. Order books are full for years; we prefer the munitions makers,
+Lockheed and RTX, to the platform names.
+Lockheed Martin, 2026 to
+23 Dec
+
++28.3%
+$620.56; high $676.70 on
+2 Mar; best of the five
+primes
+
+Five primes, equal weight
+
+Lockheed backlog, 27 Sep
+
+FY27 defence budget
+
++10.0%
+
+$292bn
+
+CR to 19 Mar
+
+S&P 500 +7.8%; +25.5%
+at the 2 Mar peak, −7.8%
+at the 7 Oct low
+
+$193.6bn at end-2025;
+PAC-3 multiyear $52.5bn
+of it
+
+FY26 levels plus $27bn;
+NDAA failed in the House
+
+LMT +28.3%;
+primes +10.0%
+
+CR to
+19 Mar
+
+Exhibit 1. Lockheed Martin, RTX and Northrop Grumman against the S&P 500 in 2026 (31 Dec 2025 = 100)
+LMT (R1) 128.3
+
+RTX (R1) 114.2
+
+NOC (R1) 101.5
+
+strikes on Iran, 2 Mar
+
+S&P 500 (R1) 107.8
+
+midterms, 4 Nov
+
+LMT +28.3%
+
+140.0
+128.3
+
+120.0
+
+114.2
+107.8
+101.5
+100.0
+
+interim deal, 17 Jun
+
+80.0
+
+Five primes, equal weight, minus S&P 500 (pts)
+
+20
+
+primes −21.7
+vs S&P, 7 Oct
+
+0
+−20
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes to 23 December 2026, price only. Lower panel: equal-weighted basket of Lockheed Martin, RTX,
+Northrop Grumman, General Dynamics and L3Harris minus the S&P 500, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US DEFENCE PRIMES IN 2026
+
+1 OF 6
+
+1.0 A Rally, a Rout and a Recovery
+7 Jan: LMT
+−4.8%
+on the buyback
+order
+
+Three markets in one year
+
+The year began with a warning. On 7 January an executive order told the Pentagon to restrict buybacks
+and dividends at contractors it judged to be underperforming, and Lockheed fell 4.8% and Northrop
+5.5% that day. Then came the war: after the US strikes on Iran over the weekend of 28 February,
+Northrop rose 6.0% on 2 March, Lockheed, Northrop and L3Harris set their highs for the year that day,
+and the equal-weighted basket stood 25.5% above where it started. It did not last. The interim
+agreement with Iran of 17 June took 4.0% off Lockheed the next day, oil-driven inflation pushed the
+ten-year Treasury yield above 5%, and by 7 October the basket was 7.8% down on the year and 21.7
+points behind the S&P 500. Results turned it in late October, with Lockheed up 7.0% and L3Harris
+6.8% on their results days. The midterms of 3 November, which gave the Democrats the House, cost
+Lockheed 6.9% and L3Harris 6.5% on 4 November while the S&P 500 rose 1.6%, but the basket is
+still up 19.3% since 7 October. The trade has become a vote on Washington, not on demand.
+
+4 Nov:
+LMT −6.9%
+
+Exhibit 2. Change in 2026 of US and European defence stocks, in local currency (%, to 23 December)
+Saab
+Lockheed Martin
+BAE Systems
+Booz Allen Hamilton
+Leonardo
+Thales
+Palantir
+RTX
+General Dynamics
+S&P 500
+ITA (US A&D ETF)
+Northrop Grumman
+L3Harris
+Huntington Ingalls
+Leidos
+AeroVironment
+Rheinmetall
+Kratos
+
++41.0%
++28.3%
++26.0%
++26.0%
++24.7%
++23.2%
++16.9%
++14.2%
++12.6%
++7.8%
++5.2%
++1.5%
+−6.5%
+−6.7%
+−22.7%
+−43.2%
+−47.2%
+−55.3%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Rheinmetall
+−47.2%
+
++40.0%
+
+Source: Yahoo Finance closes, 31 December 2025 to 23 December 2026, price only, in each stock’s listing currency (Saab in kronor, BAE
+Systems in pence, Rheinmetall, Thales and Leonardo in euros). ITA is the iShares US Aerospace and Defense ETF.
+
+2.0 The Third Quarter: Orders Like Never Before
+LMT backlog
++51% in 9
+months
+
+no LMT buybacks
+in 9M 2026
+
+Over $1 trillion of backlog
+
+Since Andra Markets 2026-55 read Lockheed on 13 October, the third quarter has rewritten every order
+book. Lockheed’s backlog rose 27% in a single quarter to $292.0 billion, against $193.6 billion at the
+end of 2025, because the $52.5 billion multiyear contract for PAC-3 MSE interceptors landed in
+Missiles and Fire Control, whose backlog tripled to $142.5 billion. General Dynamics took $98.8
+billion of orders, mostly Virginia- and Columbia-class submarines, for a book-to-bill of 6.8 and a
+backlog of $220.3 billion, double a year earlier. Northrop booked $16.4 billion for a book-to-bill of
+1.5, RTX’s backlog reached $340 billion, $164 billion of it defence, after multiyear Tomahawk and
+AMRAAM awards, and L3Harris booked 11.8 times sales in its missile solutions segment on rocket
+motors for THAAD and PAC-3. Margins followed volume: Lockheed’s Missiles and Fire Control grew
+sales 24%, and Raytheon’s operating profit rose 32% on sales up 14%. Lockheed, RTX, Northrop and
+L3Harris all raised their 2026 guidance. Lockheed expects about 23% of its backlog to become
+revenue in the next twelve months, so the order book is a promise for 2028 and 2029 as much as for
+next year.
+Cash has lagged the orders. Lockheed generated $3.0 billion of free cash flow in the quarter, less than
+the $3.3 billion of a year earlier, and guides to $7.8-8.0 billion for the year; RTX made $2.1 billion and
+guides to $9.0-9.2 billion, Northrop’s adjusted guide is $3.1-3.5 billion and L3Harris kept its $3
+billion. General Dynamics turned $4.8 billion of free cash in nine months and has net debt of only $2.6
+billion. Part of RTX’s quarter was not operating at all: $0.25 of its adjusted $2.26 a share was a refund
+of tariffs. Earnings rose faster than cash, and with buybacks frozen at Lockheed, the order books have
+to be turned into profit, not returned to shareholders. L3Harris says it will keep investing in production
+capacity, and Northrop’s chief executive already points to growth in its 2027 outlook: both are
+promises the fourth-quarter results in January will have to put numbers on.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US DEFENCE PRIMES IN 2026
+
+2 OF 6
+
+GD book-to-bill
+6.8
+
+Exhibit 3. Backlog of Lockheed Martin, General Dynamics and Northrop Grumman ($ billion)
+Earlier (end-2025; GD Q3 2025)
+300.0
+
+200.0
+
+Q3 2026
+
+GD doubled
+on submarines
+
+292.0
+220.3
+
+193.6
+109.9
+
+95.7
+
+100.0
+
+0.0
+
+Lockheed Martin
+
+General Dynamics
+
+109.6
+
+Northrop Grumman
+
+Sources: company releases filed on Form 8-K (Exhibit 99.1) for the third quarter of 2026: Lockheed Martin (27 September 2026 against
+31 December 2025), Northrop Grumman (30 September 2026 against 31 December 2025), General Dynamics (end of the third quarter of
+2026 against the third quarter of 2025). RTX ($340bn) and L3Harris ($53.2bn) did not give a comparable earlier figure in their releases.
+
+Exhibit A. Third-quarter 2026 results and full-year guidance of the five primes
+
+Company
+
+Q3
+Growth
+sales
+
+Q3 EPS
+
+Backlog 2026 guidance (raised)
+
+Lockheed Martin (22
+Oct)
+
+$20.7bn
+
++11%
+
+$7.97 $292.0bn sales $80-82bn; EPS $30.35-30.75; FCF
+$7.8-8.0bn
+
+RTX (20 Oct)
+
+$25.0bn
+
++11%
+
+$2.26
+adj.
+
+Northrop Grumman (20
+Oct)
+
+$11.1bn
+
++7%
+
+$7.89 $109.6bn sales $43.75-44.25bn; EPS $29.35-29.75*
+
+General Dynamics (30
+Oct)
+
+$14.6bn
+
++12.9%
+
+L3Harris (29 Oct)
+
+$6.1bn
+
++7%
+
+$340bn adj. sales $97.0-97.5bn; adj. EPS $7.657.75
+
+$4.49 $220.3bn orders $98.8bn; book-to-bill 6.8
+$3.28
+
+$53.2bn revenue $23.5-23.7bn; EPS $12.25-12.35
+
+Sources: Forms 8-K, Exhibit 99.1, of each company (SEC EDGAR). EPS is GAAP diluted except RTX (adjusted; GAAP $1.89, including
+$0.25 of tariff refunds in the adjusted figure) and Northrop’s guidance (*mark-to-market adjusted). Results days in brackets.
+
+3.0 The Budget That Never Passed
+House rule
+lost 197-224
+
+LMT −5.2%
+15-16 Dec
+
+A CR, a failed NDAA and a new House
+
+The money has been promised more often than it has been voted. The administration asked for $1.5
+trillion for defence in fiscal 2027, including $350 billion to come through a second reconciliation bill.
+Neither has happened. The House failed to pass the rule for a $1.15 trillion defence authorisation on 10
+December, by 197 votes to 224, the speaker’s third failure, and Congress instead passed a continuing
+resolution, signed on 12 December, that funds the Pentagon at fiscal 2026 levels to 19 March, with $27
+billion of additions: $22 billion for shipbuilding, including $8.1 billion for Columbia and $8.4 billion
+for a second Virginia-class boat this year, and up to $1.2 billion for LRASM and $967 million for
+JASSM-ER. The Senate’s appropriations bill points to where the money will go when it comes: $42.3
+billion more for munitions, including $10.9 billion for Patriot and $10.5 billion for THAAD, but 57 F35s against 85 requested and cuts to the F-47 and collaborative combat aircraft. From 3 January the
+House is Democratic, which makes a second reconciliation bill unlikely and a war supplemental for
+Iran harder. Munitions have bipartisan support; new platforms do not.
+The market has learned to trade the headlines. The House vote of 10 December barely moved the
+primes on a day the S&P 500 fell 2.9%, but on 15 and 16 December, with no sign of the reconciliation
+money and the market falling, Lockheed lost 5.2%, Northrop 5.2% and General Dynamics 3.8%, and
+Morgan Stanley cut its target for Lockheed to $696 from $835. Since 16 December Lockheed has
+recovered 7.3% and the five primes have all risen, as the continuing resolution’s shipbuilding and
+missile money and the Senate’s munitions plan reminded investors that the base budget is not
+shrinking: it is simply not growing as fast as the administration promised. In December as a whole the
+ITA defence ETF is up 5.8% and the S&P 500 0.5%, and Huntington Ingalls, General Dynamics’
+partner on the submarines, rose 3.8% on 18 December alone. What is at stake is the extra, not the core.
+Even a full-year continuing resolution would keep the Pentagon at fiscal 2026 levels plus the $27
+billion of additions, and munitions would still be the first call on any new money from either party.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US DEFENCE PRIMES IN 2026
+
+3 OF 6
+
+$350bn
+not addressed
+
++7.3% since
+
+Exhibit B. Where the fiscal 2027 defence money stands, 24 December 2026
+
+Item
+
+Status
+
+What it means for the primes
+
+Request: $1.5tn incl. $350bn
+reconciliation
+
+not enacted; reconciliation not
+addressed
+
+the upside case is off the table for
+now
+
+Continuing resolution
+
+signed 12 Dec; to 19 Mar 2027
+
+no new starts outside the listed
+anomalies
+
+CR additions, $27bn
+
+Columbia $8.1bn; Virginia $8.4bn +
+$4.8bn AP
+
+General Dynamics, Huntington
+Ingalls
+
+Munitions in the CR
+
+LRASM to $1.17bn; JASSM-ER
+$967m; THAAD
+
+Lockheed Missiles and Fire
+Control
+
+Senate appropriations bill
+
+munitions +$42.3bn; 57 F-35s (85
+asked)
+
+RTX and Lockheed missiles up; F35 down
+
+NDAA, $1.15tn
+
+House rule failed 197-224 on 10 Dec
+
+policy, multiyear authority delayed
+
+Iran war supplemental
+
+unlikely before a new Congress
+
+replenishment comes through base
+budgets
+
+Sources: Forecast International (17 December 2026) on the continuing resolution and the Senate bill; Akin Gump on the House vote of 10
+December; Andra Markets 2026-55. Not checked against the enrolled bill text.
+
+4.0 Munitions, Golden Dome, the F-35 and the B-21
+Patriot stock
+≈ ⅓ left
+
+Growth, and its limits
+
+Munitions are the cleanest part of the story. CSIS estimates that the Iran war used about two-thirds of
+the US stock of Patriot interceptors and more than a third of THAAD’s, and the Army has signed
+multiyear contracts to roughly triple PAC-3 production by 2030 and quadruple THAAD’s (Andra
+Markets 2026-55). That money is already in the backlogs, and it flows to Lockheed, to RTX for the
+radars, Tomahawks and AMRAAMs, and to L3Harris’s rocket motors. Golden Dome is larger but
+further away: an official cost of $185 billion, $3.2 billion of space-based interceptor prototypes
+awarded to twelve firms in April, from SpaceX and Anduril to Lockheed, Raytheon and Northrop, and
+a Congressional Budget Office estimate of up to $542 billion over twenty years for the interceptor
+layer alone. The aircraft are the weak spot. Lockheed delivered 94 F-35s in the first nine months
+against 143 a year earlier, still has 274 on order, and has spent more on lots 20 and later than the
+government has authorised while it negotiates. Northrop’s B-21 is the opposite case: no new loss
+provision this year after $477 million in the first nine months of 2025, and $4.5 billion of
+reconciliation money to raise production capacity by a quarter. Buy the consumables, be careful with
+the platforms.
+Exhibit C. The demand signals of 2026, and who they reach
+
+Programme
+PAC-3 MSE multiyear
+THAAD
+Tomahawk and AMRAAM
+multiyears
+Submarines (Columbia,
+Virginia)
+
+Size Main beneficiaries
+
+Stage
+
+$58.6bn Lockheed Martin; L3Harris
+motors
+
+awarded; $52.5bn in LMT
+backlog
+
+$35bn Lockheed Martin; L3Harris
+motors ($6.3bn)
+
+awarded; quadruple output
+
+undefinitised RTX
+
+awarded in Q3
+
+$93.8bn GD orders General Dynamics, HII
+in Q3
+
+awarded; CR adds $21bn
+
+Golden Dome
+
+$185bn official SpaceX, Anduril, LMT, RTX,
+NOC
+
+$3.2bn interceptor
+prototypes
+
+B-21
+
++25% capacity Northrop Grumman
+
+$4.5bn reconciliation
+funds
+
+F-35
+
+274 jets in backlog Lockheed Martin
+
+lots 20+ unsigned; Senate
+57 jets
+
+Sources: Lockheed Martin and L3Harris third-quarter releases and Lockheed’s 10-Q; RTX and General Dynamics releases; Andra
+Markets 2026-55 (CSIS via Military Times); US Space Force and Congressional Budget Office as reported by Breaking Defense; US Air
+Force (af.mil) on the B-21.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US DEFENCE PRIMES IN 2026
+
+4 OF 6
+
+F-35s: 94 in
+9M vs 143
+
+5.0 The New Players
+Anduril $61bn
+in May
+
+Palantir and Anduril are priced for something else
+
+The challengers are valued as software. Palantir is up 16.9% this year and 0.6% below its record close
+of $209.05; on the share count of Andra Markets 2026-280 it is worth about $500 billion, roughly 59
+times this year’s guided revenue of $8.53 billion and three-quarters of the $667 billion of the five
+primes combined. Its US government revenue grew 96% to $953 million in the third quarter. Anduril
+raised $5 billion at a $61 billion valuation in May, double the $30.5 billion of June 2025, on reported
+2025 revenue of about $2.25 billion, and it won a share of the Golden Dome interceptor work. The
+smaller listed names show how unforgiving the market has been: Kratos is down 55.3% and
+AeroVironment 43.2%, the latter after the Space Force cancelled a $1.7 billion contract. The primes are
+the value side of the defence trade, and the order books make them the safer one.
+
+6.0 Valuation: Cheaper Than Europe
+LMT 20x 2026
+guidance
+
+And paying more cash
+
+The US primes are the cheaper half of the world’s defence market. On the last four quarters’ earnings
+Northrop trades at 18.3 times, Lockheed at 22.0 times, General Dynamics at 22.3, L3Harris at 25.5 and
+RTX at 34.0 on GAAP earnings, or 27.2 times its adjusted guidance. In Europe, chaining the multiples
+of Andra Markets 2026-195 to Wednesday’s prices, Saab trades at about 55 times, Thales 39, BAE
+Systems 31, Rheinmetall 29 and Leonardo 28, even after Rheinmetall’s fall. On their 2026 guidance
+the primes’ free cash flow yields are 5.5% for Lockheed, 5.8% for L3Harris, 4.0% for Northrop and
+3.2% for RTX, against a ten-year Treasury yield of 5.03%. The discount has two reasons: European
+budgets are still rising fast toward NATO’s new target, while the US budget is stuck, and the US
+groups carry fixed-price risk on aircraft and the buyback order. Lockheed bought back no stock in the
+first nine months after $2.3 billion a year earlier, though it raised its dividend for the 24th year in a
+row.
+Exhibit 4. Trailing price-to-earnings ratios of US and European defence groups, 23 December 2026 (times)
+60.0
+50.0
+39.0
+
+40.0
+
+20.0
+
+18.3
+
+22.0
+
+22.3
+
+LMT
+
+GD
+
+25.5
+
+31.3
+
+27.8
+
+29.0
+
+Leonardo
+
+Rheinm.
+
+34.0
+
+10.0
+0.0
+
+NOC
+
+LHX
+
+BAE
+
+RTX
+
+Thales
+
+Saab
+
+Sources: US groups, Andra Markets arithmetic on the last four quarters’ diluted EPS from SEC filings (XBRL) and Yahoo Finance closes
+of 23 December; RTX on GAAP EPS. European groups, the trailing multiples of Andra Markets 2026-195 (11 December) adjusted for
+price changes to 23 December. Blue: US; black: Europe.
+
+Exhibit D. The five primes at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+From 2026 high
+
+Market value
+
+Trailing P/E
+
+FCF yield*
+
+Lockheed Martin
+
+$620.56
+
++28.3%
+
+−8.3% (2 Mar)
+
+≈ $144bn
+
+22.0x
+
+5.5%
+
+RTX
+
+$209.39
+
++14.2%
+
+−7.1% (18 Aug)
+
+≈ $286bn
+
+34.0x
+
+3.2%
+
+Northrop Grumman
+
+$578.61
+
++1.5%
+
+−24.7% (2 Mar)
+
+≈ $82bn
+
+18.3x
+
+4.0%
+
+General Dynamics
+
+$379.17
+
++12.6%
+
+−4.2% (10 Aug)
+
+≈ $104bn
+
+22.3x
+
+n/a
+
+L3Harris
+
+$274.41
+
+−6.5%
+
+−27.5% (2 Mar)
+
+≈ $51bn
+
+25.5x
+
+5.8%
+
+Sources: Yahoo Finance closes; diluted share counts and EPS from the companies’ third-quarter filings (SEC EDGAR); *free cash flow
+guidance for 2026 at the midpoint divided by market value; General Dynamics gives no free cash flow guidance in its release. Andra
+Markets arithmetic.
+
+7.0 Our Reading and What to Watch
+prefer LMT,
+RTX
+
+Overweight munitions
+
+We prefer the munitions makers among the primes: Lockheed, whose missile business now holds half
+its backlog and which trades at 20 times its 2026 guidance, and RTX, whose Raytheon unit grows with
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US DEFENCE PRIMES IN 2026
+
+Saab ≈ 55x
+
+blue: US
+black: Europe
+
+54.5
+
+30.0
+
+PLTR ≈ 59x
+2026 sales
+
+5 OF 6
+
+every interceptor order and whose commercial engines give it a second engine of growth, though at a
+higher multiple. We are neutral on General Dynamics, whose submarine orders are secure but slow to
+convert, and cautious on Northrop and L3Harris, which are cheaper but more exposed to programmes a
+Democratic House may trim and to the stalled reconciliation money. The risks are political: a longer
+continuing resolution after 19 March, a durable settlement with Iran that slows replenishment, or a
+buyback order enforced against named companies. The fourth-quarter results in late January, with 2027
+guidance, are the next test, and the fiscal 2028 request, now likely in March or April, will show
+whether the $1.5 trillion ambition survives a divided Congress.
+
+US over Europe
+on price
+
+Against Europe, we would own the US primes rather than the European leaders for the first time since
+the rearmament trade began. Saab, Thales and BAE Systems trade at 31-55 times earnings after gains
+of 23-41% this year, and Rheinmetall’s halving shows how fast those multiples can go when execution
+slips (Andra Markets 2026-195). The US groups trade at 18-25 times, apart from RTX, have order
+books worth two to four years of sales, and have already absorbed a year of bad political news. What
+would change our mind is a durable peace that frees European budgets to keep rising while Washington
+cuts, or a decision under the buyback order that names Lockheed or RTX.
+Exhibit E. The calendar for US defence stocks
+
+Date
+
+Event
+
+Why it matters
+
+3 Jan
+
+New Congress; Democratic House
+
+reconciliation and a war supplemental
+harder
+
+Late Jan
+
+Q4 results and 2027 guidance (RTX, NOC, LMT, GD,
+LHX)
+
+first guidance on the new backlog
+
+19 Mar
+
+Continuing resolution expires
+
+full-year CR or an FY27 appropriation
+
+Mar to
+Apr
+
+Fiscal 2028 budget request
+
+whether the $1.5tn path survives
+
+2027
+
+F-35 lots 20+ contract; B-21 at Ellsworth
+
+Aeronautics margins; Northrop cash
+
+Sources: company calendars (dates for January to be confirmed); Forecast International; US Air Force; Andra Markets 2026-55.
+
+reading: full order books, an empty budget. the munitions are funded
+either way; the platforms wait for congress. prefer lockheed and rtx,
+neutral gd, cautious noc and lhx
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance daily closes to 23 December 2026, price only; the equal-weighted basket averages the five
+primes’ rebased prices. Results, backlogs, guidance and share counts are from the companies’ Forms 8-K (Exhibit 99.1) and
+Lockheed’s 10-Q on SEC EDGAR; trailing EPS sums the last four quarters’ diluted EPS from the SEC’s XBRL data. Multiples,
+market values and free cash flow yields are Andra Markets arithmetic. European multiples are those of Andra Markets 2026-195,
+scaled by price changes since 11 December, not recalculated from filings. Secondary sources, not checked against official texts: the
+budget, the continuing resolution and the Senate bill (Forecast International, Akin Gump), Golden Dome costs and awards (Breaking
+Defense, CBO as reported), Anduril’s funding and revenue (press reports), the AeroVironment cancellation and the Morgan Stanley
+target (The Motley Fool), the CSIS stockpile estimate (via Military Times) and the executive order of 7 January and the Iran war
+chronology (Andra Markets 2026-55 and press). Lockheed’s new dividend amount was not checked. Backlog cover in years is backlog
+divided by 2026 guided or annualised revenue. Data as of 24 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. SEC EDGAR (Lockheed Martin, RTX, Northrop Grumman, General Dynamics, L3Harris); Yahoo Finance; US
+Air Force; Forecast International; Akin Gump; Breaking Defense; Andra Markets 2026-55, 2026-195, 2026-242, 2026-280 and 2026295.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US DEFENCE PRIMES IN 2026
+
+6 OF 6
+
+watch: Q4 results,
+19 Mar CR

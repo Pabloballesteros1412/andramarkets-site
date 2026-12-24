@@ -1,0 +1,967 @@
+Andra Markets · Global Markets Research
+US Equities · Semiconductors
+
+Thematic Research
+Report No. 2026-317 · Thursday, 24 December 2026
+
+Equity Research · Qualcomm fiscal 2026 and Arm fiscal Q2 2027, both reported 4 November
+
+Qualcomm and Arm in 2026:
+One Loses Apple, the Other
+Starts Making Chips
+Qualcomm is losing Apple’s modem business and its shares are down 4% in a year when
+chip stocks rose 39%. Arm, whose designs Qualcomm builds on, now makes its own chips
+and trades at 94 times earnings. This report reads the results, the guides, the data-centre
+bets, SoftBank’s stake and the prices.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Qualcomm closed fiscal 2026 with revenue of $43.1 billion, down 3%, and nonhandsets
+−26% in Q4
+
+GAAP earnings per share of $10.54, down 12%. Handsets, 65% of chip revenue, fell 26% in the fourth
+quarter as Apple moved to its own modems and memory shortages cut phone builds, while automotive
+rose 89%. The December quarter is guided 12% lower; data-centre revenue is promised at $5 billion
+next year. Arm grew revenue 27% in its September quarter, licences 50% and royalties only 8%, and
+ships its first chip by March. Qualcomm closed on 23 December at $164.19, down 4.0% in 2026, and
+Arm at $187.60, up 71.6% but 57% below its June peak. Qualcomm is priced for the loss of Apple,
+Arm for the data centre. At 16 times earnings Qualcomm needs part of its plan to work; at 94 times
+Arm needs all of it.
+Qualcomm, 2026 to date
+
+Qualcomm handsets, Q4
+FY26
+
+−4.0%
+
+−26%
+
+$164.19 on 23 Dec; SOX
++38.8%
+
+$5.14bn; automotive +89%
+
+Arm, 2026 to date
+
+Arm revenue, Q2 FY27
+
++71.6%
+
++27%
+
+$187.60; −57.3% from 18
+Jun peak
+
+$1.44bn; royalties +8%
+
+Exhibit 1. Qualcomm against the Philadelphia semiconductor index and the S&P 500 in 2026 (31 December 2025 =
+100), with Qualcomm’s gap to the chip index in points
+QUALCOMM (R1) 96.0
+
+SEMICONDUCTOR INDEX (R1) 138.8
+
+S&P 500 (R1) 107.8
+
+7 Apr low: $124.07
+
+200.0
+175.0
+150.0
+
+138.8
+
+125.0
+107.8
+100.0
+96.0
+
+gap now
+−42.8 pts
+
+75.0
+0
+
+Qualcomm minus SOX (pts)
+
+−50
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, QCOM, ^SOX and the S&P 500, 31 December 2025 to 23 December 2026. Lower panel: Qualcomm
+minus the semiconductor index, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUALCOMM AND ARM IN 2026
+
+1 OF 6
+
+QCOM −4.0%
+SOX +38.8%
+
+ARM 94x
+trailing EPS
+
+29 May high
+$251.02
+
+1.0 Qualcomm: The Handset Business Shrinks
+handsets
+$24.1bn, −13%
+
+Fiscal 2026, to 27 September
+
+Qualcomm reported its fiscal fourth quarter after the close on 4 November. Revenue fell 8% to $10.32
+billion, at the high end of the guide, and non-GAAP earnings per share 28% to $2.17, but the mix told
+the story. Handset chips earned $5.14 billion, 26% less than a year earlier, the third quarterly fall in a
+row; for the year they fell 13% to $24.07 billion. Two things did it. Apple, for years a buyer of
+Qualcomm modems, now puts its own modem in some iPhones, and the 10-K says Qualcomm expects
+Apple to ‘primarily use its own internally developed modem products’ from here, with ‘a significant
+negative impact’ on chip revenue. And memory shortages raised the cost of phones: each release this
+year cited memory, and three named ‘memory supply constraints’ that cut handset orders. Apple still
+matters to Qualcomm, but as a licensee: the two renewed their patent licence in the quarter, and Apple
+and Samsung each still provided at least 10% of revenue.
+
+Apple ≥ 10%
+of revenue
+
+Exhibit 2. Qualcomm chip (QCT) revenue by market, by fiscal quarter ($ billion)
+Handsets
+8.0
+
+Automotive
+
+IoT (incl. PCs)
+
+automotive
+first $2bn
+quarter
+
+7.8
+
+7.6
+7.0
+
+6.9
+6.3
+
+6.0
+
+6.0
+
+5.1
+
+5.1
+
+4.0
+
+2.0
+
+0.0
+
+1.8
+
+1.7
+
+1.6
+
+1.6
+
+1.7
+
+1.0
+
+1.0
+
+1.0
+
+1.1
+
+1.1
+
+Q1 FY25
+
+Q2 FY25
+
+Q3 FY25
+
+Q4 FY25
+
+Q1 FY26
+
+1.3
+
+1.7
+
+1.8
+
+2.0 1.9
+
+Q3 FY26
+
+Q4 FY26
+
+1.6
+
+Q2 FY26
+
+Sources: Qualcomm results releases (8-K exhibits 99.1) of 5 November 2025 and 4 February, 29 April, 29 July and 4 November 2026;
+QCT revenue streams as disclosed. Fiscal years end in late September. PCs are reported within IoT.
+
+Exhibit A. Qualcomm’s fourth quarter and fiscal year against a year earlier ($ million)
+
+Item
+
+Q4 FY26
+
+Q4 FY25
+
+Change
+
+FY26
+
+Change
+
+Revenue (GAAP)
+
+10,322
+
+11,270
+
+−8%
+
+43,120
+
+−3%
+
+QCT handsets
+
+5,137
+
+6,961
+
+−26%
+
+24,072
+
+−13%
+
+QCT automotive
+
+1,990
+
+1,053
+
++89%
+
+6,004
+
++52%
+
+QCT IoT
+
+1,888
+
+1,807
+
++4%
+
+7,132
+
++8%
+
+QTL licensing
+
+1,304
+
+1,409
+
+−7%
+
+5,556
+
+−0.5%
+
+QCT EBT margin
+
+24%
+
+29%
+
+−5 pts
+
+27%
+
+−3 pts
+
+Non-GAAP diluted EPS ($)
+
+2.17
+
+3.00
+
+−28%
+
+10.54
+
+−12%
+
+Source: Qualcomm Q4 and fiscal 2026 results release (8-K exhibit 99.1, 4 November 2026). FY26 GAAP EPS of $12.70 includes a $5.7bn
+tax benefit; Q4 GAAP revenue is after a $120m payment to a customer under a legal settlement.
+
+2.0 The Guide and the Data-Centre Bet
+Q1 FY27
+−12%
+
+From $476 million to $5 billion
+
+The outlook for the December quarter is weaker still: revenue of $10.4 to $11.2 billion, 12% below a
+year earlier at the midpoint, and non-GAAP earnings per share of $2.15 to $2.35 against $3.50.
+Qualcomm says rising wafer, packaging and memory costs will squeeze chip margins until price rises
+take full effect in the second half of fiscal 2027. Its answer is everything that is not a phone. Revenue
+outside handsets is to grow more than 60% next year, and data-centre revenue is to reach $5 billion,
+from a standing start: the businesses Qualcomm reported outside its two segments, data centre among
+them, earned $476 million in fiscal 2026 and lost $607 million before tax. To get there it bought
+Alphawave for $2.3 billion and Modular for 17.8 million shares, and in September gave Amazon a
+warrant for up to 25 million shares at $161.26 that vests as Amazon buys Qualcomm server chips, up
+to $60 billion of purchases. Qualcomm is paying its biggest new customer in equity to become one.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUALCOMM AND ARM IN 2026
+
+2 OF 6
+
+DC target
+$5bn in FY27
+
+Exhibit B. Qualcomm’s first-quarter fiscal 2027 guide against a year earlier
+
+Measure
+
+Q1 FY26 actual
+
+Q1 FY27 guide
+
+Change at midpoint
+
+Revenue
+
+$12.25bn
+
+$10.4-11.2bn
+
+−11.9%
+
+QCT (now including data centre)
+
+$10.61bn
+
+$9.0-9.6bn
+
+−12.4%
+
+QTL licensing
+
+$1.59bn
+
+$1.3-1.5bn
+
+−12.1%
+
+Non-GAAP diluted EPS
+
+$3.50
+
+$2.15-2.35
+
+−35.7%
+
+GAAP diluted EPS
+
+$2.78
+
+$1.03-1.23
+
+−59.4%
+
+Sources: Qualcomm results releases (8-K exhibits 99.1) of 4 February and 4 November 2026. Andra Markets arithmetic.
+
+Exhibit C. What Qualcomm has spent and promised to get into data centres
+
+Step
+
+Date
+
+Terms
+
+Alphawave IP Group
+
+closed 18 Dec 2025
+
+$2.3bn; high-speed connectivity
+
+Modular
+
+closed 28 Jul 2026
+
+17.8m shares; AI software
+
+Amazon warrant
+
+3 Sep 2026
+
+25m shares at $161.26; 3.75m vested
+
+Senior notes
+
+12 Nov 2026
+
+$4.0bn, 5.00% to 5.80%, 2028-2036
+
+Data-centre revenue
+
+FY27 target
+
+$5bn; FY26 other businesses $476m
+
+Sources: Qualcomm Form 10-K for fiscal 2026 (acquisitions, segments) and Forms 8-K of 24 June, 31 July, 8 September and 13
+November 2026 via SEC EDGAR; 4 November 2026 release (target).
+
+3.0 Arm: Royalties, Licences and Its Own Chip
+licences +50%
+royalties +8%
+
+Fiscal Q2 2027, to 30 September
+
+Arm earns money twice from each chip built on its designs: a licence fee when a customer starts a
+design and a royalty when the chip ships. In the September quarter revenue rose 27% to a record
+$1,443 million, but the two halves diverged. Licence and other revenue rose 50% to $773 million on
+several large contracts, while royalties rose only 8% to $670 million: data-centre royalties doubled, but
+memory prices hurt smartphones, as they hurt Qualcomm. Non-GAAP earnings per share rose 33% to
+$0.52 and the non-GAAP operating margin reached 44.2%. The bigger change is that Arm now sells
+chips. In March it launched the AGI CPU, a 136-core server processor co-developed with Meta and
+with OpenAI, Cloudflare and SAP among its announced customers; first commercial deliveries are due
+by March and Arm says it is more confident of up to $2 billion of AGI CPU revenue over fiscal 2027
+and 2028. Arm now competes with the companies that pay it royalties, as Qualcomm’s 10-K points
+out.
+
+AGI CPU: up
+to $2bn FY27-28
+
+Exhibit 3. Arm revenue by type, by fiscal quarter ($ million)
+
+Royalty
+
+Q3 FY27
+guide $1.54bn
+
+Licence and other
+819
+773
+
+800
+
+737
+
+700
+
+715
+671
+
+607
+
+634
+
+600
+500
+
+670
+
+620
+585
+
+574
+515
+
+505
+
+Q2 FY26
+
+Q3 FY26
+
+468
+
+400
+300
+200
+100
+0
+
+Q4 FY25
+
+Q1 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Sources: Arm Holdings shareholder letters (6-K exhibits 99.2) of 7 May, 30 July and 5 November 2025 and 4 February, 6 May, 29 July
+and 4 November 2026. Fiscal years end on 31 March. Q3 FY27 guide: $1.54bn ± $50m in total.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUALCOMM AND ARM IN 2026
+
+3 OF 6
+
+Exhibit D. Arm’s second quarter of fiscal 2027 against a year earlier ($ million)
+
+Item
+
+Q2 FY27
+
+Q2 FY26
+
+Change
+
+Total revenue
+
+1,443
+
+1,135
+
++27%
+
+Royalty revenue
+
+670
+
+620
+
++8%
+
+Licence and other revenue
+
+773
+
+515
+
++50%
+
+Annualized contract value
+
+1,790
+
+1,600
+
++12%
+
+Non-GAAP operating margin
+
+44.2%
+
+41.1%
+
++3.1 pts
+
+Non-GAAP diluted EPS ($)
+
+0.52
+
+0.39
+
++33%
+
+GAAP diluted EPS ($)
+
+0.12
+
+0.22
+
+−45%
+
+Source: Arm Holdings shareholder letter for Q2 FY27 (6-K exhibit 99.2, 4 November 2026). The gap between GAAP and non-GAAP
+earnings is mostly share-based pay.
+
+4.0 Partners in Court, Rivals in Servers
+13 Oct jury:
+2 of 3 claims
+for Qualcomm
+
+Nuvia, Oryon and the AGI CPU
+
+The two companies have been in court since Arm sued Qualcomm in 2022 over the Nuvia designs
+behind Qualcomm’s Oryon processor cores, now in its PC, phone and car chips. A jury found for
+Qualcomm in December 2024 and Arm appealed. In Qualcomm’s own case, a jury found on
+13 October that Arm had breached their architecture licence by withholding deliverables and had
+interfered with a Qualcomm customer relationship, though not that it broke the technology licence; the
+judge has yet to rule on remedies. The commercial fight is larger. Arm says Arm-based processors will
+be more than 60% of new servers at the largest cloud companies by the end of 2026, and that Arm
+chips are about 20% of PC shipments. Qualcomm wants its own Arm-based server CPUs and
+accelerators in those same data centres, where Arm is now a chip vendor too. Every Arm-based server
+CPU Qualcomm sells will pay Arm a royalty and compete with Arm’s own.
+Exhibit 4. Change in 2026 to 23 December, Qualcomm, Arm and other chip stocks (%)
++170.1%
+
+Micron
++127.7%
+
+AMD
++93.7%
+
+Marvell
++71.6%
+
+Arm
+
++69.3%
+
+Texas Instruments
+
++57.2%
+
+Intel
++38.8%
+
+Semiconductor index
+
++26.0%
+
+Apple
+
++24.3%
+
+NXP
+
++15.5%
+
+Broadcom
+
++7.8%
+
+S&P 500
+−4.0%
+
+Qualcomm
+Nvidia
+
+Qualcomm and
+Nvidia down
+in a chip year
+
++145.5%
+
+MediaTek
+
+−24.5%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
++150.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026 (split-adjusted; MediaTek in Taipei, in New Taiwan
+dollars). Andra Markets arithmetic.
+
+5.0 The Share Prices and SoftBank’s Stake
+ARM: $104.55
+→ $439.46
+→ $187.60
+
+One cheap, one dear
+
+Arm’s year has been a round trip with a profit. From a low of $104.55 on 3 February it rose 16.4% the
+day after the AGI CPU launch and quadrupled to $439.46 on 18 June, then lost 65% by 14 December
+as investors cut the price of everything tied to AI spending: 13.1% on 5 November, after results, and
+14.1% on 20 November (Andra Markets 2026-243). It has since recovered 23.5%, including 23.1% on
+16 and 17 December, when the chip index had its best two days since 2002 (2026-296). Only about
+13% of the shares trade: SoftBank owns about 87%, worth about $173 billion at Wednesday’s close
+and partly pledged against a $25 billion margin loan, and Arm’s chief executive, Rene Haas, became
+SoftBank’s vice chairman on 1 December under a retention package to 2033 that shareholders vote on
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUALCOMM AND ARM IN 2026
+
+4 OF 6
+
+SoftBank ≈ 87%
+≈ $173bn
+
+on 14 January. Qualcomm has done the opposite of Arm: down 4.0% in a year when the chip index
+rose 38.8%, it is 34.6% below its 29 May high of $251.02.
+Exhibit 5. Arm share price in 2026 ($)
+ARM, $ (R1) 188
+450
+
+4 Nov: results, then −13.1%
+
+from peak
+−57.3%
+
+400
+350
+
+24 Mar: AGI CPU
+
+300
+250
+200
+
+188
+
+150
+100
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Dashed line: 31 December 2025 close, $109.31. Events
+from Arm’s 6-Ks of 24 March and 4 November 2026 and Andra Markets 2026-243, 2026-286 and 2026-296.
+
+Exhibit E. Valuation at 23 December 2026
+
+Measure
+
+Qualcomm
+
+Arm
+
+$164.19
+
+$187.60
+
+−4.0% / −34.6%
+
++71.6% / −57.3%
+
+≈ $176bn
+
+≈ $200bn
+
+Price / trailing non-GAAP EPS
+
+15.6x ($10.54)
+
+93.8x ($2.00)
+
+Price / latest quarterly guide × 4
+
+18.2x ($2.25)
+
+83.8x ($0.56)
+
+Price / trailing revenue
+
+4.1x
+
+36.7x
+
+Dividend yield
+
+2.2%
+
+none
+
+$8.65bn
+
+$1.10bn
+
+Close, 23 Dec
+Change in 2026 / from 2026 high
+Market value
+
+Free cash flow, last fiscal year / TTM
+
+Sources: Yahoo Finance closes; Qualcomm 8-K exhibit 99.1 (4 November 2026) and Form 10-K cover (1,070m shares on 2 November);
+Arm 6-K exhibit 99.2 (4 November 2026; 1,069m weighted basic shares) and earlier letters for trailing figures. Andra Markets arithmetic.
+
+QCOM buybacks
+$7.8bn in FY26
+
+Qualcomm still pays its owners. It returned $11.7 billion in fiscal 2026, $7.8 billion in buybacks and
+$3.9 billion in dividends, more than its $8.65 billion of free cash flow, and has $19.6 billion of
+buyback authority left. In November its board gave Cristiano Amon and the finance chief, Akash
+Palkhiwala, awards that pay only if the shares reach $250 to $500 within five years.
+
+5.5 What to Watch
+
+February decides both
+
+Exhibit F. The calendar for Qualcomm and Arm shares
+
+Date
+
+Event
+
+Why it matters
+
+14 Jan 2027
+
+Arm general meeting
+
+Haas retention package
+
+27 Jan 2027
+
+Federal Reserve decision
+
+two more hikes pencilled in for 2027
+
+Early Feb 2027
+
+Qualcomm Q1 FY27 results
+
+guide −12%; data-centre ramp
+
+Early Feb 2027
+
+Arm Q3 FY27 results
+
+guide $1.54bn, EPS $0.56 ± 0.04
+
+By Mar 2027
+
+First AGI CPU deliveries
+
+Arm’s first chip revenue
+
+Open
+
+Delaware bench ruling
+
+remedies in Qualcomm v. Arm
+
+Sources: Arm 6-Ks of 4 November and 23 December 2026; Qualcomm 10-K (litigation) and 8-K of 4 November 2026; Andra Markets
+2026-154. Results dates are expected from the usual timetable, not yet announced.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUALCOMM AND ARM IN 2026
+
+5 OF 6
+
+6.0 Our Reading
+QCOM: add
+below $150
+
+Qualcomm over Arm, with conditions
+
+Qualcomm is the cheaper bet on the same future. At 15.6 times trailing earnings and with a 2.2%
+dividend, its price already assumes the Apple modem business goes and handsets stay weak through
+2027. What is not priced is the data centre: half of the $5 billion target would make up two-thirds of
+this year’s $3.7 billion fall in handset revenue. We would add Qualcomm on weakness, below $150,
+and only if February shows the data-centre ramp in revenue rather than in warrants. Arm is a better
+business, with 98% gross margins and more than 10 billion Arm-based chips shipped a quarter, but at
+94 times earnings and 37 times sales it is priced for an AGI CPU that has not yet shipped and royalties
+that grew 8%.
+
+ARM: hold,
+not buy
+
+Exhibit 6. Qualcomm chip revenue from handsets and from automotive and IoT, by fiscal year ($ billion)
+Handsets
+30.0
+
+gap: $16.5bn
+→ $10.9bn
+
+25.0
+
+FY27 goal:
+non-handset
+> +60%
+
+Automotive and IoT
+27.8
+
+24.9
+
+24.1
+
+20.0
+15.0
+
+13.1
+10.6
+
+10.0
+
+8.3
+
+5.0
+0.0
+
+FY2024
+
+FY2025
+
+FY2026
+
+Sources: Qualcomm results releases (8-K exhibits 99.1) of 5 November 2025 and 4 November 2026; QCT revenue streams. The fiscal
+2027 goal of more than 60% growth in non-handset revenue, data centre included, is from the 4 November 2026 release.
+
+risk: memory
+costs persist
+
+The risks are shared. Both depend on phones, whose builds memory costs have cut, and on the AI
+spending that moved both shares by double digits in single days this autumn. Qualcomm adds the risk
+that hyperscalers buy its server chips only with equity sweeteners, and Arm the risk that its licensees
+treat it as a competitor. We would hold Arm, not buy it, until royalties grow faster than licences again.
+
+reading: qualcomm is priced for losing apple, arm for winning the data
+centre. add qualcomm below $150 if february shows data-centre
+revenue; hold arm at 94x
+Methodology and Source Notes
+Method. This report is based on Qualcomm’s results releases (8-K exhibits 99.1) of 5 November 2025 and 4 February, 29 April, 29
+July and 4 November 2026, its Form 10-K for fiscal 2026 (Apple, customers, segments, acquisitions, buyback authority and the Arm
+litigation) and its 8-Ks of 24 June, 31 July, 8 September, 13 November and 24 November 2026; and on Arm’s shareholder letters (6-K
+exhibits 99.2) from May 2025 to November 2026, its 6-Ks of 24 March (AGI CPU), 23 November and 23 December 2026 and its UK
+annual report (SoftBank’s 87% at 31 March 2026). SoftBank’s Arm holding of about 922.8 million shares is derived from the $267.3
+billion value at $289.66 reported in Andra Markets 2026-243; the $25 billion margin loan and the causes of autumn moves are from
+2026-243, 2026-286 and 2026-296. Arm’s statements on server share, PC share and AGI CPU demand are the company’s own. Share
+prices are Yahoo Finance closes to 23 December 2026. Trailing Arm earnings are the four quarters to September 2026; Qualcomm’s
+valuation uses fiscal 2026. We do not attribute the moves of 12 May, 29 May or 21 September. Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Qualcomm Inc. (8-K, 10-K via SEC EDGAR); Arm Holdings plc (6-K, annual report via SEC EDGAR); Yahoo
+Finance; Andra Markets 2026-154, 2026-225, 2026-226, 2026-243, 2026-286 and 2026-296.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+QUALCOMM AND ARM IN 2026
+
+6 OF 6

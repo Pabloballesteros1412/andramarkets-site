@@ -1,0 +1,970 @@
+Andra Markets · Global Markets Research
+Global Equities · Analog and Automotive Semiconductors
+
+Thematic Research
+Report No. 2026-316 · Thursday, 24 December 2026
+
+Sector Analysis · Texas Instruments, Analog Devices, NXP, Infineon, STMicroelectronics, Microchip and onsemi
+
+Analog and Auto Chips in 2026:
+The Upcycle Arrived, the Guides
+Went Flat
+The makers of analog, power and automotive chips had the recovery they waited two years
+for: revenue rose 11% to 42% in their latest quarters, inventories fell and capital spending
+halved. Their shares doubled into June, gave back a third and end the year exactly level
+with the AI chip stocks. This report reads the cycle, autos against industry, inventory,
+China, the results and guides, cash flow, the deals and the price.
+Global Markets Research · Semiconductors Desk · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of the seven is up 39.6% in 2026 to Wednesday’s
+doubled by
+22 June
+
+close, the same as a basket of Nvidia, Broadcom and AMD and close to the 38.8% of the Philadelphia
+semiconductor index. The road was different: the analog basket had doubled by 22 June, 46 points
+ahead of the AI names, and has lost a third since. The business went the other way. In the latest
+quarters Microchip’s sales rose 42.2%, Analog Devices’ 42.2% and Texas Instruments’ 27.7%;
+Infineon guides to about €20 billion for fiscal 2027, up more than a fifth. The growth comes from
+factories and data centres more than cars: carmakers’ chips grew 9% to 21% where industrial grew
+14% to 55%. The guides for the next quarter are flat, and Analog Devices fell 17.4% on its results day.
+We prefer NXP and Analog Devices to Texas Instruments at 28 times.
+Analog seven, 2026
+
+Fastest growth, latest
+
+TI capex, trailing 12
+
++39.6%
+
+quarter
+
+months
+
+ADI on results day, 24
+Nov
+
++42.2%
+
+$2.6bn
+
+−17.4%
+
+Microchip and ADI;
+onsemi slowest, +11.1%
+
+from $4.8bn a year earlier;
+FCF $8.4bn
+
+Q1 guide $4.4bn, +0.6%
+on the quarter
+
+equal-weighted; −32.4%
+from 22 Jun peak
+
+analog +39.6%
+AI three +39.6%
+
+flat guides,
+ADI −17.4%
+
+Exhibit 1. The analog seven against the AI three and the chip index in 2026 (31 December 2025 = 100); the gap
+between the two baskets below (points)
+ANALOG SEVEN 139.6
+
+AI THREE 139.6
+
+PHLX SEMIS 138.8
+
+same place,
+different road
+
+S&P 500 107.8
+200.0
+175.0
+150.0
+
+139.6
+138.8
+
+125.0
+107.8
+
+100.0
+
+Analog seven minus AI three (pts)
+
++45.6 pts on
+22 Jun; 0.1 now
+
+25
+0
+−25
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Analog seven: equal-weighted Texas Instruments, Analog
+Devices, NXP, Microchip, onsemi (dollars), Infineon (Xetra) and STMicroelectronics (Paris) in euros, carried forward on US trading
+days. AI three: Nvidia, Broadcom, AMD. Price returns; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANALOG AND AUTO CHIPS IN 2026
+
+1 OF 6
+
+1.0 A Year in Two Halves
+STM +86.8%,
+TXN +69.3%
+
+Up 107% to June, down a third since
+
+The seven moved as one group, and early. They rallied from January on the first signs that customers
+had worked through two years of excess stock, and the basket peaked on 22 June at 206.6, more than
+double its starting level, when Texas Instruments closed at its record of $332.28. AI chips peaked later,
+on 6 October. Both fell hard in November: on 5 November, when the chip index lost more than 10%
+(Andra Markets 2026-92), Microchip fell 13.9%, onsemi 11.6% and Analog Devices 11.1%. The
+ranking for the year runs by how far each company had fallen in the downturn. STMicroelectronics is
+up 86.8% in Paris after a weak 2025, Texas Instruments 69.3%, Analog Devices 33.7%, Infineon
+30.5%, onsemi 28.0% and NXP 24.3%; Microchip is up only 4.9% after a 10.0% fall on its results in
+November. Daily moves in the two baskets had a correlation of 0.72 this year: analog trades as part of
+the chip complex, not as a defensive corner of it.
+
+MCHP +4.9%:
+last of seven
+
+Exhibit 2. Change in share price in 2026 to 23 December: analog and auto chipmakers, AI chips and indices (%, local
+currency)
+AMD
+STMicroelectronics (€)
+Texas Instruments
+PHLX semiconductor index
+Analog Devices
+Infineon (€)
+onsemi
+NXP
+Renesas (¥)
+Broadcom
+S&P 500
+Microchip
+Nvidia
+
++127.7%
++86.8%
++69.3%
++38.8%
++33.7%
++30.5%
++28.0%
++24.3%
++17.1%
++15.5%
++7.8%
++4.9%
+
+Nvidia the only
+fall on the list
+
+−24.5%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
++100.0%
+
++125.0%
+
++150.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026 (Renesas and Infineon from 30 December, their last
+session of 2025). Infineon on Xetra and STMicroelectronics in Paris in euros; Renesas in Tokyo in yen. Andra Markets arithmetic.
+
+2.0 The Upcycle in the Results
+TI analog
++32%
+
+Every one of the seven grew
+
+The latest quarter was the strongest for most of these companies since 2022. Texas Instruments’
+revenue rose 27.7% to $6.06 billion, with analog up 32% and embedded processing 21%, and
+operating profit 73%. Analog Devices closed its fiscal year to October with revenue of $15.2 billion,
+up 38%, and a fourth quarter 42.2% higher at an adjusted operating margin of 52.3%. Microchip’s
+September-quarter sales rose 42.2% to $1.62 billion with a book-to-bill ‘well above one’, after two
+years of falling revenue. NXP grew 19.3%, Infineon 19.3% in euros in its September quarter and
+STMicroelectronics 17.9%, guiding to 24.7% in the fourth. onsemi is the laggard at 11.1%, with its
+analog and sensing groups up only 2%. Margins rose faster than sales, because factories that ran halfempty in 2024 and 2025 are full again: STMicroelectronics’ gross margin rose 4.1 points to 37.3%,
+Infineon’s adjusted margin 4.4 points to 45.1%.
+
+ADI FY26
+$15.2bn, +38%
+
+Exhibit 3. Revenue growth in each company’s latest reported quarter, year on year (%)
+50.0%
++42.2%
+
+industrial and
+data centre led
+
++42.2%
+
+40.0%
++27.7%
+
+30.0%
+
++19.3%
+
+20.0%
+
++19.3%
+
++17.9%
++11.1%
+
+10.0%
+0.0%
+
+Microchip
+
+Analog Devices
+
+Texas Instr.
+
+NXP
+
+Infineon (€)
+
+STMicro
+
+onsemi
+
+Sources: Microchip (quarter to 30 September), Analog Devices (to 31 October), Texas Instruments, NXP (to 27 September), onsemi (to 2
+October) results 8-Ks; STMicroelectronics 6-K of 29 October (to 26 September); Infineon release of 10 November (to 30 September,
+euros). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANALOG AND AUTO CHIPS IN 2026
+
+2 OF 6
+
+Exhibit A. Latest quarter and the guide for the next
+
+Company (quarter)
+
+Revenue
+
+Y/Y
+
+Margin* Next-quarter guide
+
+Q/Q mid
+
+Texas Instruments (Sep)
+
+$6.06bn
+
++27.7%
+
+Analog Devices (Oct)
+
+$4.37bn
+
++42.2%
+
+52.3% adj. op. $4.4bn ± 0.15; EPS $3.82
+
++0.6%
+
+NXP (Sep)
+
+$3.79bn
+
++19.3%
+
+37.1% adj. op. $3.75–3.95bn; EPS $4.36
+
++1.7%
+
+STMicro (Sep)
+
+$3.76bn
+
++17.9%
+
+11.4% adj. op. $4.15bn; GM 39.0%
+
++10.5%
+
+Infineon (Sep)
+
+€4.71bn
+
++19.3%
+
+onsemi (Sep)
+
+$1.72bn
+
++11.1%
+
+23.2% adj. op. $1.72–1.82bn; EPS $0.95–1.07
+
++2.5%
+
+Microchip (Sep)
+
+$1.62bn
+
++42.2%
+
+39.5% adj. op. −3% to +1%; EPS $0.87–0.95
+
+−1.0%
+
+47.5% op. $5.80–6.30bn; EPS $2.45–2.79
+
+23.8% seg. €4.6bn; FY27 ≈ €20bn
+
+−0.1%
+
+−2.3%
+
+Sources: results 8-Ks of Texas Instruments (21 October), NXP (27 October), onsemi (2 November), Microchip (5 November) and Analog
+Devices (24 November); STMicroelectronics 6-K (29 October); Infineon release (10 November). *Operating margin; adjusted or nonGAAP where marked. EPS guides non-GAAP except Texas Instruments.
+
+3.0 Factories and Servers, Then Cars
+IFX autos
+FY26 +4%
+
+Autos grew, industry grew faster
+
+At Analog Devices industrial sales rose 55% in the fourth quarter and communications 81%, against
+21% for automotive; NXP, which sells more than half its chips to carmakers, grew 13% in autos and
+39% in industrial and IoT. Infineon’s automotive revenue rose only 4% in its fiscal year, while its
+power and sensor division, which supplies AI servers, rose 48% in the September quarter; it expects
+close to €4 billion from data-centre power supplies in fiscal 2027. onsemi’s AI data-centre revenue rose
+175% from a year earlier and it raised its 2030 target to more than $3 billion. Europe’s carmakers lost a
+fifth of their value this year (Andra Markets 2026-181). Autos are the part of the cycle still to come,
+which is why NXP and Infineon guide higher for 2027 on ‘software-defined vehicles’ rather than on
+volumes.
+Exhibit B. Sales by end market in the latest quarter: share of revenue and change on a year earlier
+
+Company
+
+Automotive
+
+Industrial
+
+Data centre, comms
+
+Other
+
+Analog Devices (Oct)
+
+24%, +21%
+
+50%, +55%
+
+16%, +81%
+
+consumer 10%, +7%
+
+NXP (Sep)
+
+55%, +13%
+
+21%, +39%
+
+13%, +54%
+
+mobile 11%, −4%
+
+Infineon (Sep)
+
+44%, +9%
+
+11%, +14%
+
+38%, +48%*
+
+secure 7%, −14%
+
+Sources: Analog Devices and NXP results 8-Ks; Infineon release of 10 November (old segments: ATV, GIP, *PSS, power and sensor
+systems including data-centre power, and CSS); Texas Instruments and onsemi report by product group, not end market. Shares and
+changes are Andra Markets arithmetic from reported figures.
+
+4.0 Inventory: The Glut Is Gone
+
+Days down at five of seven
+
+Exhibit C. Days of inventory at the latest quarter end and a year earlier
+
+Company
+
+Latest
+
+Year earlier
+
+Change Note
+
+Texas Instruments
+
+196
+
+218
+
+−22 $4.67bn; built ahead in 2024–25
+
+Microchip
+
+184
+
+198
+
+−14 lead times lengthening
+
+onsemi
+
+187
+
+188
+
+−1 flat
+
+NXP
+
+148
+
+161
+
+−13 channel 11 weeks, from 9
+
+Analog Devices
+
+142
+
+133
+
++9 building for growth
+
+Infineon
+
+138
+
+154
+
+−16 €4.15bn
+
+STMicroelectronics
+
+126
+
+135
+
+−9 distribution below target
+
+Sources: company results releases and 10-Qs. NXP and STMicroelectronics as reported; others are Andra Markets arithmetic: inventory
+divided by the quarter’s cost of sales, times 91 (Infineon uses reported gross margin).
+
+TI 218 →
+196 days
+
+Texas Instruments held 196 days of inventory at the end of September, against 218 a year earlier,
+Microchip 184 against 198 and Infineon about 138 against 154; STMicroelectronics reports 126 days
+against 135, and its distributors hold less than its target. NXP’s own inventory fell to 148 days, though
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANALOG AND AUTO CHIPS IN 2026
+
+3 OF 6
+
+onsemi AI data
+centre +175%
+
+it has let its channel rise to 11 weeks from 9. Analog Devices is the exception, with days up to about
+142 from 133 as it builds stock for growth. Microchip said on 5 November that
+lead times are lengthening and that it is seeking more wafer allocation; STMicroelectronics says
+demand ‘remains well above supply’. Shortage talk is the late part of a cycle.
+
+5.0 China: Bigger Sales, Older Nodes
+TI China
++37%
+
+Two trade cases, both pending
+
+China is the threat everyone names and the market that is growing fastest. Texas Instruments sold
+$1.39 billion there in the third quarter, 23% of revenue and 37% more than a year earlier; Analog
+Devices sold $4.02 billion in its fiscal year, 26.5% of the total and up 41%; NXP $644 million, up
+29%. The competition is at mature nodes, where Chinese makers of interface, power and gate-driver
+chips are supported by the state. Beijing opened an anti-dumping case on 13 September 2025 into US
+interface and gate-driver chips made at 40 nanometres and above, naming Texas Instruments, Analog
+Devices, onsemi and Broadcom; it was due to end by 13 September 2026 with a possible six-month
+extension, and we have found no final ruling. Washington’s side is a Section 301 action: from 23
+December 2025 a 0% duty on Chinese chips, on top of the existing 50%, rising on 23 June 2027 at a
+rate still to be set. Analog Devices warns in its 10-K that state support pushes Chinese customers ‘to
+purchase products from domestic suppliers’. The risk is to price more than to volume, and it will show
+first in the mature-node lines that the Chinese copy.
+
+6.0 Capex Down, Cash Up
+TI FCF
+$8.4bn TTM
+
+lead times
+lengthening
+
+MOFCOM: 40nm
+and above
+
+Texas Instruments’ payoff
+
+The cash story is Texas Instruments’. It spent about $5 billion a year on new 300-millimetre fabs in
+2023 to 2025, and the spending is now falling just as revenue rises: capital expenditure was $463
+million in the third quarter, against $1.20 billion a year earlier, and $2.58 billion over twelve months,
+against $4.82 billion. Free cash flow reached $8.4 billion, including $1.1 billion of CHIPS Act grants,
+or 40.6% of revenue. TI raised its dividend 7% to $1.52 a quarter in September, its 23rd consecutive
+increase, and sold $2 billion of bonds in November. The others never built as heavily: Analog Devices
+spent 4.8% of revenue on plant in its fiscal year and turned 36% into free cash, and NXP, Microchip
+and onsemi spend 1% to 2.5% and convert about a quarter. The exception runs the other way: Infineon
+plans €3.0–3.5 billion of investment in fiscal 2027 and expects free cash flow of only €1.8 billion on
+€20 billion of sales. Low capex is the margin of this upcycle.
+
+dividend +7%
+to $1.52
+
+Exhibit 4. Texas Instruments: capital expenditure and cash from operations minus capex, by quarter ($ million)
+Capital expenditure
+
+capex 1,197 →
+463;
+FCF 993 →
+2,956
+
+Operating cash flow less capex
+2,956
+
+3,000
+2,189
+
+2,000
+1,248
+
+1,316
+
+1,064
+
+1,192
+
+1,123
+806
+
+1,000
+
+507
+
+416
+
+Q2 24
+
+Q3 24
+
+1,305
+
+1,197
+
+1,329
+993
+
+925
+
+676
+
+555
+
+844
+514
+
+463
+
+Q2 26
+
+Q3 26
+
+0
+−231
+
+Q1 24
+
+−274
+
+Q4 24
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Source: Texas Instruments Forms 10-Q and 10-K (XBRL via SEC EDGAR), quarterly values from year-to-date cash flow statements. Cash
+flow less capex excludes CHIPS Act grants, which TI adds to its own free cash flow. Andra Markets arithmetic.
+
+7.0 Deals at the Edges
+ON–Synaptics
+$5.7bn cash
+
+Buying AI exposure, selling memory
+
+No large merger was agreed this year; the deals buy a way into AI. onsemi recut its purchase of
+Synaptics on 1 October to $123 a share in cash, about $5.7 billion, from about $7 billion in stock, after
+a competing approach, and Synaptics holders approved it on 17 November; it bought Ferric, a maker of
+integrated voltage regulators for AI processors, for $600 million plus up to $175 million, closing on 7
+December. Analog Devices agreed to pay $1.35 billion in cash for Alif Semiconductor, a maker of lowpower AI microcontrollers. Microchip bought Hailo, an edge-AI processor maker, and Vorago, and
+STMicroelectronics closed PICadvanced in silicon photonics on 21 December after buying NXP’s
+MEMS sensor business. Infineon is selling its NOR flash and F-RAM memory lines to Winbond for up
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANALOG AND AUTO CHIPS IN 2026
+
+4 OF 6
+
+to €1 billion. The pattern is the same everywhere: buy the data-centre content that makes the multiple,
+and leave the commodity lines to Asia.
+
+8.0 Valuation Against the AI Chips
+NXP 15.5x;
+TI 28.0x
+
+15 to 31 times
+
+On each company’s guide for its next quarter, multiplied by four, NXP trades at 15.5 times earnings,
+onsemi at 17.2 times, Microchip at 18.4 times, Analog Devices at 23.7 times and Texas Instruments at
+28.0 times; Infineon is on 28.5 times its fiscal 2026 earnings and STMicroelectronics on about 31
+times its third quarter annualized, where profits are only starting to recover. Nvidia, on the same kind
+of measure, was at about 13 times (Andra Markets 2026-286), and the equipment makers at 18 to 31
+times (2026-296). The analog multiples are not low for a business growing 10% to 40%; they are high
+for one whose guides have gone flat. Texas Instruments is the clearest case: up 69.3%, only 11.6%
+below its June high, with a free-cash-flow yield of 3.1% and a dividend yield of 2.1%. The market has
+already paid for the recovery in TI; it has paid less for NXP, where the car cycle is still ahead.
+
+down a third
+like the AI three
+
+Exhibit 5. Distance from each share’s 2026 closing high, at the close of 23 December (%)
+Texas Instruments
+Broadcom
+Analog Devices
+NXP
+AMD
+PHLX semiconductor index
+Microchip
+STMicroelectronics (€)
+Nvidia
+Infineon (€)
+onsemi
+Renesas (¥)
+
+power and SiC
+hit hardest
+
+−11.6%
+−17.0%
+−18.6%
+−18.9%
+−24.9%
+−32.8%
+−35.0%
+−39.6%
+−41.1%
+−44.1%
+−48.2%
+−51.1%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
+Source: Yahoo Finance daily closes, 2 January to 23 December 2026, local currency. Andra Markets arithmetic.
+
+Exhibit D. The seven at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+Market value
+
+EPS used
+
+P/E
+
+FCF yield
+
+Texas Instruments
+
+$293.70
+
++69.3%
+
+$270bn
+
+$10.48
+
+28.0x
+
+3.1%
+
+Analog Devices
+
+$362.62
+
++33.7%
+
+$176bn
+
+$15.28
+
+23.7x
+
+3.1%
+
+NXP
+
+$269.74
+
++24.3%
+
+$68bn
+
+$17.44
+
+15.5x
+
+5.1%
+
+Infineon
+
+€49.22
+
++30.5%
+
+€65bn
+
+€1.73 (FY26)
+
+28.5x
+
+1.5%
+
+STMicroelectronics (NYSE)
+
+$45.28
+
++74.6%
+
+≈ $42bn
+
+$1.48 (Q3 × 4)
+
+30.6x
+
+n/a
+
+Microchip
+
+$66.85
+
++4.9%
+
+$37bn
+
+$3.64
+
+18.4x
+
+3.9%
+
+onsemi
+
+$69.32
+
++28.0%
+
+$27bn
+
+$4.04
+
+17.2x
+
+6.0%
+
+Sources: Yahoo Finance closes; next-quarter non-GAAP EPS guide midpoints times four (Texas Instruments GAAP); diluted shares from
+the latest releases (STMicroelectronics derived from net income and EPS). FCF yields use trailing free cash flow from the releases and
+XBRL data. Andra Markets arithmetic, not consensus.
+
+9.0 Our Reading
+prefer NXP,
+ADI
+
+Own the cycle still to come
+
+The upcycle is real and it is in the numbers: sales up by a fifth to two-fifths, inventories down, margins
+up and capital spending low. What the shares now need is acceleration, and the guides do not give it.
+We prefer NXP, the cheapest of the seven at 15.5 times with a car business that has only begun to
+recover, and Analog Devices, which fell 17.4% on a flat guide after a year of 38% growth and now
+trades at 23.7 times with the highest margins in the group. Texas Instruments is a fine business priced
+as one: at 28 times, after a 69% rise, its cash flow is in the price. onsemi and Infineon, the power and
+silicon-carbide names, are the high-beta way to own the AI power story and the most exposed to a
+pause.
+Microchip is the hardest call. It has the steepest recovery of the seven, with sales up 42.2% and an
+adjusted operating margin back to 39.5%, yet its shares are up only 4.9% this year and 35.0% below
+their May high. At 18.4 times the guide it is not expensive, but it still holds 184 days of inventory, the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANALOG AND AUTO CHIPS IN 2026
+
+5 OF 6
+
+TI: fair,
+not cheap
+MCHP: the
+recovery trade
+
+most after onsemi’s and Texas Instruments’, and guides its December quarter between a 3% fall and a
+1% rise. We would wait for the March-quarter guide before buying the laggard.
+
+risks: double
+orders, Beijing
+
+Two things could turn the group down again. Lengthening lead times invite double ordering, and the
+last analog cycle ended with two years of excess stock after exactly that. And a final Chinese antidumping ruling would put duties on the interface and gate-driver chips that Texas Instruments and
+Analog Devices sell into their fastest-growing market. The January guides will tell us whether flat is a
+pause or a peak.
+The last round of results shows how high the bar is. Against the chip index on the same session,
+Microchip lagged by 14.2 points (−10.0% on a day the index rose 4.2%) and Analog Devices by 9.5
+points; Texas Instruments beat it by 4.9 points, falling only 1.8% on a day the index lost 6.7%, and
+STMicroelectronics by 3.3. Evidence, not price, would change our view of TI: a first-quarter guide that
+does not fall from the fourth, and a China share that holds near 23% once Beijing rules. For NXP the
+test is the car: automotive sales rose 6.8% from the second quarter to the third and need to keep that
+pace. Both answers arrive within six weeks.
+
+9.5 What to Watch
+
+Guides in January, Beijing in March
+
+Exhibit E. The calendar for analog chips
+
+Date
+
+Event
+
+Why it matters
+
+Late Jan 2027
+
+Texas Instruments, STMicroelectronics Q4
+
+first 2027 guides; TI China share
+
+Early Feb 2027
+
+NXP, onsemi, Microchip results
+
+auto orders; Synaptics timing
+
+Pending
+
+onsemi–Synaptics closing
+
+$5.7bn cash; ‘immediately accretive’
+
+3 Feb 2027
+
+Infineon Q1 FY27 (provisional)
+
+€4.6bn guide; €20bn year
+
+Mid-Feb 2027
+
+Analog Devices Q1 FY27
+
+the $4.4bn guide that cost 17%
+
+By 13 Mar 2027
+
+MOFCOM ruling if extended 18 months
+
+duties on US analog chips
+
+23 Jun 2027
+
+Section 301 rate on Chinese chips rises
+
+level not yet set
+
+Sources: Infineon release of 10 November (date marked provisional); MOFCOM notice of 13 September 2025 and USTR notice of 23
+December 2025 as reported by Tom’s Hardware, SCMP, EY and CBS News. Other dates follow each company’s usual timetable and are
+not confirmed.
+
+reading: the upcycle arrived and is priced. sales +11% to +42%,
+inventories down, capex halved, but the guides are flat. prefer NXP and
+Analog Devices; TI fair at 28x
+Methodology and Source Notes
+Method. This report is based on the results 8-Ks of Texas Instruments (21 October 2026), NXP (27 October), onsemi (2 November),
+Microchip (5 November) and Analog Devices (24 November), their 10-Qs and Analog Devices’ 10-K, STMicroelectronics’ 6-K of 29
+October and Infineon’s release of 10 November, and on XBRL cash-flow data via SEC EDGAR. Deal terms are from the companies’
+8-Ks, 6-Ks and 425 filings. Prices are Yahoo Finance closes to 23 December 2026. Baskets, inventory days, run-rate multiples (nextquarter guide times four), market values and yields are Andra Markets arithmetic. Secondary: the Chinese anti-dumping case (Tom’s
+Hardware, SCMP, People’s Daily) and the Section 301 action (EY, KPMG, CBS News); we have not read the MOFCOM or USTR
+texts. US macro series could not be retrieved from FRED for this report. Data as of 24 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Texas Instruments, Analog Devices, NXP, Microchip, onsemi, STMicroelectronics, Synaptics (SEC EDGAR);
+Infineon; Yahoo Finance; Tom’s Hardware; SCMP; EY; CBS News; Andra Markets 2026-92, 2026-147, 2026-170, 2026-181, 2026286 and 2026-296.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANALOG AND AUTO CHIPS IN 2026
+
+6 OF 6
+
+MCHP −14.2 pts
+against the index

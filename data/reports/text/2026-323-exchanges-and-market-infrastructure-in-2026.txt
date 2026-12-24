@@ -1,0 +1,943 @@
+Andra Markets · Global Markets Research
+Equities · Exchanges and Market Infrastructure
+
+Thematic Research
+Report No. 2026-323 · Thursday, 24 December 2026
+
+Sector Review · CME, ICE, Nasdaq, Cboe, LSEG, Deutsche Börse and HKEX after a year of record volume
+
+The Exchanges in 2026: Fear
+Was the Product, and It Sold
+Well
+A war, two Fed hikes, a 12% fall in the S&P 500 from its October record and a 46% fall in
+Bitcoin all came through the exchanges as volume. CME traded more contracts than ever,
+Cboe sold record numbers of same-day options and the four American exchanges beat the
+market by 16 points. In June the shares lost a fifth of their value in a month on fears of new
+rivals. This report reads the volume, the results, the data businesses, the new fronts and
+what the prices now assume.
+Global Markets Research · Financials Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The four American exchange groups rose 23.7% this year on an equal-weighted
+
+29 Jun: −26.9 pts
+vs the market
+
+average to Wednesday’s close, against 7.8% for the S&P 500, led by Cboe at +48.6%. Deutsche Börse
+rose 45.1% and LSEG 22.5%; Hong Kong Exchanges fell 12.3%. The path was not smooth. After the
+CFTC cleared perpetual crypto futures at a rival venue on 29 May, the four fell 22% in a month and
+trailed the market by 26.9 points on 29 June, before results and record volume brought them back.
+CME’s third-quarter volume was a record and November its second-busiest month ever; Cboe’s index
+options set records on same-day expiries. Volume rises with uncertainty, and 2026 had plenty; the risk
+is that the shares now price it as permanent. We prefer ICE at 21.6 times earnings, where energy and
+data carry the growth, to Cboe after a 49% rise.
+Cboe Global Markets,
+2026
+
++48.6%
+$373.10; high $388.74 on 8
+Dec
+
+CME volume, November
+
+Four US exchanges, equal
+
+Nasdaq index revenue, Q3
+
+39.5m
+
+weight
+
++39%
+
+contracts a day, +19%;
+second-highest month ever
+
++23.7%
+CME, ICE, Nasdaq, Cboe;
+S&P 500 +7.8%
+
+four exchanges
++23.7%;
+S&P +7.8%
+
+prefer ICE
+
+$286m; $141bn of net
+inflows in a year
+
+Exhibit 1. CME Group, Intercontinental Exchange, Nasdaq, Cboe and the S&P 500 in 2026 (31 December 2025 =
+100); four-exchange equal-weighted average minus S&P 500 in points below
+CBOE (R1) 149
+
+CME (R1) 117
+
+ICE (R1) 111
+
+NASDAQ (R1) 118
+
+S&P 500 (R1) 108
+149
+
+140
+120
+118
+117
+111
+108
+
+100
+80
+20
+
+Four exchanges minus S&P 500 (pts)
+
+10 Dec: ahead
+by 20.4 pts
+
+0
+−20
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+Andra Markets
+
+Source: Yahoo Finance daily closes (CME, ICE, NDAQ, CBOE, ^GSPC), 31 December 2025 to 23 December 2026, price only. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH EXCHANGES AND MARKET INFRASTRUCTURE IN 2026 1 OF 6
+
+29 Jun: four
+exchanges −18.2%
+
+1.0 The Shares
+CBOE −9.8%
+1 Jun; −9.5%
+16 Jun
+
+A June scare, then a record
+
+Exchanges are among the few stocks that profit from fear, and the year gave them plenty: a war with
+Iran from March, two Fed hikes in the autumn, a VIX close of 35.9 on 20 November and a fall of
+46.3% in Bitcoin. The four American groups ended Wednesday 23.7% higher on an equal-weighted
+average, but the path ran through a scare. On Friday 29 May the CFTC cleared perpetual crypto futures
+for trading at Kalshi, a prediction-market venue, and investors began to price new, cheaper rivals for
+the incumbents’ derivatives. Cboe fell 9.8% on 1 June and 8.4% the next day; it fell another 9.5% on
+16 June after a CFTC statement and the listing of SpaceX options across rival exchanges. The four
+kept sliding to 29 June, when they stood 18.2% down for the year and 26.9 points behind the S&P 500,
+without a single further cause that we could verify. Results then did what the fears could not: from that
+low CME has risen 46.2%, ICE 46.7%, Nasdaq 48.7% and Cboe 61.2%, while the S&P 500 fell 0.8%.
+
+from 29 Jun:
+CBOE +61.2%
+
+Exhibit 2. Change in share price in 2026 to 23 December, exchange groups and benchmarks (%, local currency)
+Cboe
+Deutsche Börse
+ASX
+Euronext
+Japan Exchange
+LSEG
+SGX
+Nasdaq
+CME
+Tradeweb
+MSCI
+ICE
+S&P 500
+S&P Global
+Hang Seng
+HKEX
+Robinhood
+Coinbase
+
++48.6%
++45.1%
++41.9%
++40.6%
++32.3%
++22.5%
++19.8%
++17.6%
++17.1%
++16.4%
++12.2%
++11.3%
++7.8%
+−5.2%
+−11.8%
+−12.3%
+
+the crypto
+brokers fell;
+the venues rose
+
+−33.0%
+−56.6%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 (30 December for Deutsche Börse and JPX) to 23 December 2026, price only, in
+local currency. Andra Markets arithmetic.
+
+2.0 The Volume
+Q1: 36.2m a day,
+rates 18.7m
+
+Rates and equity contracts led
+
+CME traded an average of 36.2 million contracts a day in the first quarter, 43% more than in the third
+quarter of 2025, as interest-rate futures surged on the war and on doubts over the Fed. The third quarter
+set a record for the season at 29.4 million, and November, with the Fed preparing its second hike and
+the VIX at its high, reached 39.5 million, a record for the month, 19% more than a year earlier and the
+second-highest month in CME’s history. Treasury futures and options set a record at 14.2 million a day,
+equity index contracts another at 11.5 million, and 23 November was the busiest day ever, at 71.5
+million contracts. Cboe’s index options averaged 8.0 million contracts a day in November, 36% more
+than a year earlier and a record, with S&P 500 options at 6.2 million; options that expire the day they
+are bought reached a record 3.6 million a day in October. Every new high in hedging is a new high in
+fees, and the price per contract at CME, $0.679 in the third quarter, has held up as volume grew.
+
+23 Nov: 71.5m
+contracts, a
+single-day record
+
+Exhibit 3. CME Group average daily volume by asset class, third quarter of 2025 to November 2026 (million
+contracts)
+Interest rates
+
+Equity index
+
+Nov: rates
+20.9m, a
+record month
+
+Other
+20.9
+18.7
+
+20.0
+15.0
+
+13.4
+
+10.0
+6.3 5.7
+
+15.1
+
+14.5
+
+13.0
+
+11.5
+7.7
+
+8.7 8.9
+
+8.6
+6.7
+
+6.6
+
+7.7
+
+6.6
+
+7.1
+
+5.0
+0.0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Nov 2026
+
+Sources: CME Group third-quarter 2026 earnings release and quarterly volume tables (Form 8-K, 21 October 2026, via SEC EDGAR);
+November 2026 from CME Group’s monthly volume release as reported by Markets Media (2 December). Other: energy, agriculture,
+metals, FX, crypto and options on them. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH EXCHANGES AND MARKET INFRASTRUCTURE IN 2026 2 OF 6
+
+Exhibit A. The records of 2026
+
+Venue
+
+Measure
+
+Record When
+
+CME Group
+
+contracts traded in one day
+
+71.5m 23 November
+
+CME Group
+
+Treasury futures and options, monthly ADV
+
+14.2m November
+
+CME Group
+
+market data revenue, one quarter
+
+$243m Q3, +20%
+
+Cboe
+
+index options, monthly ADV
+
+8.0m November, +36%
+
+Cboe
+
+SPX options traded in one day
+
+8.3m 5 November
+
+Cboe
+
+same-day (0DTE) SPX options, monthly ADV
+
+3.6m October
+
+ICE
+
+North American power open interest
+
+1.7bn MWh 20 November
+
+HKEX
+
+quarterly profit
+
+HK$5,380m Q2
+
+Sources: CME Group Form 8-K (21 October) via SEC EDGAR and monthly volume release via Markets Media; Cboe monthly volume via
+Mondo Visione; ICE via trade press; HKEX third-quarter results announcement (6 November).
+
+3.0 The Results
+CBOE EPS
++36% in Q3
+
+Double-digit growth almost everywhere
+
+The volume reached the accounts. CME’s third-quarter revenue rose 13% to $1.74 billion and adjusted
+earnings per share 13% to $3.02; ICE’s net revenue rose 15%, with its exchanges up 22% on energy
+contracts, and adjusted EPS 18%; Nasdaq’s net revenue rose 13% and its EPS 18%. Cboe did best,
+with net revenue up 18%, adjusted EPS up 36% and its guidance for organic growth raised to the ‘high
+teens’. In Europe, Deutsche Börse’s net revenue excluding treasury income rose 14% and LSEG’s
+income 8.8% on an organic basis, both raising guidance. Hong Kong was the exception. HKEX had a
+record second quarter on the listings boom (Andra Markets 2026-290), but turnover fell 11% from a
+year earlier in the third and its profit 10% from the second quarter, as mainland buyers through Stock
+Connect traded 30% less. The American exchanges earn from fear; Hong Kong earns from enthusiasm,
+and that cooled.
+
+HKEX: ADT
+−11% in Q3
+
+Exhibit B. Third-quarter 2026 results
+
+Company
+
+Q3 revenue
+
+y/y
+
+Q3 EPS
+
+y/y
+
+CME Group
+
+$1,737m
+
++13%
+
+$3.02 adj.
+
++13%
+
+$9.38 record Q3 ADV 29.4m
+
+ICE
+
+$2,765m
+
++15%
+
+$2.02 adj.
+
++18%
+
+$6.27 exchanges +22%
+
+Nasdaq
+
+$1.5bn
+
++13%
+
+$1.04 adj.
+
++18%
+
+$3.07 index +39%
+
+Cboe
+
+$712m
+
++18%
+
+$3.63 adj.
+
++36%
+
+$10.88 guidance raised
+
+€1,415m
+
++14%
+
+€3.28 cash
+
+Deutsche Börse
+LSEG
+HKEX
+
+9M EPS Note
+
+ex treasury income
+
++8.8% org.
+HK$7,867m
+
++1%
+
+£0.8bn more buybacks
+HK$3.84
+
+−1%
+
+HK$12.20 profit −10% q/q
+
+Sources: third-quarter earnings releases via SEC EDGAR (CME 21 October, Nasdaq 22 October, ICE 29 October, Cboe 30 October);
+HKEX results announcement (6 November); Deutsche Börse release (20 October) via Mondo Visione; LSEG trading update (22 October)
+via AskTraders. Net revenue for ICE, Nasdaq and Cboe; HKEX EPS is basic, from profit attributable.
+
+Exhibit 4. Growth in third-quarter 2026 revenue from a year earlier (%)
++18.0%
+
+Cboe
++15.0%
+
+ICE
+
++14.0%
+
+Deutsche Börse
+
++13.0%
+
+CME Group
+
++13.0%
+
+Nasdaq
++8.8%
+
+LSEG (organic)
+HKEX
+0.0%
+
++1.0%
+
++2.5%
+
++5.0%
+
++7.5%
+
++10.0%
+
++12.5%
+
++15.0%
+
++17.5%
+
++20.0%
+
+Sources: as Exhibit B. Net revenue for ICE, Nasdaq and Cboe; Deutsche Börse excludes treasury income; LSEG is organic income
+excluding recoveries. Not adjusted for currency.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH EXCHANGES AND MARKET INFRASTRUCTURE IN 2026 3 OF 6
+
+Hong Kong
+the laggard
+
+4.0 Data and Indices
+ETF assets on
+Nasdaq indices
+$1.16tn
+
+Volume is the part of the business investors fear will vanish; data and indices are the part they pay for
+because it will not. Nasdaq’s index revenue rose 39% to $286 million in the third quarter, as exchangetraded funds tracking its indices took in $141 billion in a year and their assets reached $1.16 trillion,
+from $829 billion. CME’s market data revenue set a record of $243 million, up 20%; Cboe’s Data
+Vantage set a record of its own, with its growth target raised to the ‘mid teens’; and LSEG’s FTSE
+Russell grew 10.2%, ahead of its Data & Analytics arm at 5.2%. On 29 September Cboe extended its
+exclusive licence to list options on S&P indices to 2051, a contract that underwrites its most profitable
+product for 25 years and includes work on tokenised options. The index owners did not all share the
+gain: MSCI rose 12.2% and S&P Global fell 5.2%, a reminder that an index franchise is not by itself a
+growth story.
+
+5.0 The New Fronts
+ICE: ≈ $2.0bn
+in Polymarket
+
+The steady half of the business
+
+Prediction markets and crypto
+
+The rivals that frightened investors in June have become partners as often as competitors. ICE owns
+about 14% of Polymarket on a fully diluted basis, carried at about $2.0 billion after a $600 million
+round in March, and distributes its odds as data. CME holds a stake in FanDuel Prediction Markets,
+and Cboe launched Cboe Predicts on 23 June and planned contracts on company results from
+November. Robinhood’s prediction markets run above $200 million a year (Andra Markets 2026-297).
+Crypto was the weaker front. Bitcoin closed Wednesday at $46,999, 46.3% lower this year; Coinbase
+fell 56.6% and Robinhood 33.0%. CME’s crypto contracts still traded 163,000 a day in November,
+$7.1 billion of notional, because a falling market needs hedging too. The incumbents gain from crypto
+when it is volatile and lose little when it falls, which is the opposite of the crypto brokers’ position.
+Exhibit C. Where the exchanges stand on the new fronts
+
+Front
+
+What happened in 2026
+
+Who
+
+Prediction markets
+
+ICE ≈ 14% of Polymarket; Cboe Predicts from 23 June
+
+ICE, CME, Cboe
+
+Perpetual crypto futures
+
+CFTC cleared them at Kalshi on 29 May
+
+a new rival
+
+23-hour trading
+
+from 9 p.m. ET Sunday 6 December
+
+Nasdaq, NYSE Arca
+
+Tokenised shares
+
+SEC approved Nasdaq trading on 18 March
+
+Nasdaq, DTC pilot
+
+Tokenised options
+
+within the S&P licence to 2051
+
+Cboe
+
+Digital assets
+
+Digital Liquidity Networks formed
+
+Nasdaq
+
+Sources: ICE Form 10-Q (third quarter) and Cboe Form 8-K (29 September) via SEC EDGAR; Nasdaq third-quarter release; SEC
+Release 34-105047; Associated Press (7 December); Reuters via Kitco (2 June). Kalshi’s approval is secondary.
+
+6.0 Around the Clock
+23/5 from
+6 Dec
+
+ICE closed
+MarketAxess
+18 Dec
+
+Longer hours, tokenised shares
+
+Two changes to how shares trade arrived this year. On Sunday 6 December, at 9 p.m. Eastern time,
+Nasdaq and NYSE Arca began trading listed shares 23 hours a day, five days a week, under rules the
+SEC approved in April; Fidelity is not yet taking part. And on 18 March the SEC let Nasdaq trade
+tokenised versions of listed shares alongside the ordinary ones, settled through the Depository Trust
+Company’s pilot. Neither has yet changed the accounts: night trading is thin and the tokens settle into
+the same clearing system. The exchanges have adopted the new technology before it could be used
+against them, which is what incumbents with clearing houses usually manage to do.
+
+7.0 Deals
+
+S&P licence
+to 2051
+
+Buying data and fixed income
+
+The groups spent their gains on what grows when volume does not. ICE closed its purchase of
+MarketAxess, the electronic bond-trading platform, on 18 December for $167 a share in cash, about
+$5.9 billion, funded with $3.7 billion of notes, a $2.0 billion term loan and commercial paper. LSEG
+agreed to buy Octus, a credit-data provider, for $3.5 billion and Deutsche Börse to buy Allfunds, the
+fund-distribution platform, at €8.80 a share, about €5.3 billion; both expect to complete in the first half
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH EXCHANGES AND MARKET INFRASTRUCTURE IN 2026 4 OF 6
+
+BTC −46.3%;
+COIN −56.6%
+
+of 2027. Cboe sold its Australian exchange, booking a $71.5 million gain, and Nasdaq bought LeveL
+Markets. At CME, Terry Duffy will hand over as chief executive to Lynne Fitzpatrick, now president
+and finance chief, from March 2027 at the earliest.
+Exhibit D. Deals among the exchange groups in 2026
+
+Buyer
+
+Target
+
+Terms
+
+Status
+
+ICE
+
+MarketAxess
+
+$167 a share; ≈ $5.9bn in cash
+
+closed 18 December
+
+Deutsche Börse
+
+Allfunds
+
+€8.80 a share; ≈ €5.3bn
+
+expected H1 2027
+
+LSEG
+
+Octus
+
+$3.535bn in cash
+
+expected H1 2027
+
+Nasdaq
+
+LeveL Markets
+
+not disclosed
+
+completed in Q3
+
+Cboe (seller)
+
+Cboe Australia
+
+gain of $71.5m
+
+completed in Q3
+
+CME: Duffy
+hands over
+in 2027
+
+Sources: ICE Form 8-K (18 December) and Cboe and Nasdaq third-quarter releases via SEC EDGAR; LSEG trading update via
+AskTraders; Deutsche Börse via its release as found by search.
+
+7.5 Valuation
+ICE 21.6x;
+Nasdaq 27.9x
+
+Paying for permanence
+
+On nine months of earnings annualised, the exchanges trade between 22 and 28 times, above the
+market’s own multiple and close to the top of their range. ICE is the cheapest of the Americans at
+21.6 times, with energy and data growing and MarketAxess to add; CME and Cboe sit at about 25.6
+times, and Nasdaq, valued as a software and index company, at 27.9. Deutsche Börse trades at about
+24.7 times its third-quarter cash earnings annualised, and HKEX at 22.0 after its fall. The multiples
+assume that the year’s volumes are the new floor. They will be only if uncertainty stays high; a calm
+2027, with the Fed done and the VIX in the low teens, would leave them a year of earnings ahead of
+the business. The yields offer little cushion: only CME, with its annual variable dividend, and HKEX
+pay more than 3%, and Cboe pays 0.9%. Buybacks add a little: ICE returned $2.5 billion in the first
+nine months and CME about $1 billion in the third quarter alone.
+Exhibit 5. Price to earnings at the close of 23 December 2026, on nine-month 2026 adjusted earnings per share
+annualised (times)
+ICE
+
+21.6x
+
+HKEX
+
+22.0x
+
+ICE the
+cheapest
+American
+
+24.7x
+
+Deutsche Börse
+CME Group
+
+25.6x
+
+Cboe
+
+25.7x
+27.9x
+
+Nasdaq
+0.0x
+
+5.0x
+
+10.0x
+
+15.0x
+
+20.0x
+
+25.0x
+
+S&P 500 +7.8%;
+four +23.7%
+
+30.0x
+
+Sources: Yahoo Finance closes of 23 December; adjusted EPS for the nine months to 30 September 2026 multiplied by 4/3 from the thirdquarter releases (HKEX basic EPS; Deutsche Börse third-quarter cash EPS multiplied by 4). LSEG is omitted: its trading update gives no
+earnings. Andra Markets arithmetic.
+
+Exhibit E. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+From 29 Jun low
+
+P/E, 9M ann.
+
+Dividend yield
+
+CME Group
+
+$319.65
+
++17.1%
+
++46.2%
+
+25.6x
+
+3.6%
+
+ICE
+
+$180.26
+
++11.3%
+
++46.7%
+
+21.6x
+
+1.2%
+
+Nasdaq
+
+$114.24
+
++17.6%
+
++48.7%
+
+27.9x
+
+1.1%
+
+Cboe
+
+$373.10
+
++48.6%
+
++61.2%
+
+25.7x
+
+0.9%
+
+Deutsche Börse
+
+€324.70
+
++45.1%
+
++36.2%
+
+24.7x
+
+1.3%
+
+LSEG
+
+10,965p
+
++22.5%
+
++35.8%
+
+n/a
+
+1.4%
+
+HKEX
+
+HK$357.80
+
+−12.3%
+
+−2.5%
+
+22.0x
+
+3.9%
+
+Sources: Yahoo Finance closes and dividends paid in the past twelve months (CME includes its annual variable dividend); EPS as in
+Exhibit 5. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH EXCHANGES AND MARKET INFRASTRUCTURE IN 2026 5 OF 6
+
+7.6 What to Watch
+
+January volumes, February results
+
+Exhibit F. The calendar for the exchanges
+
+Date
+
+Event
+
+Why it matters
+
+early Jan
+
+December and full-year volumes (CME, Cboe)
+
+whether 2026 closes as a record year
+
+26-27 Jan
+
+FOMC
+
+a pause would calm rates hedging
+
+late Jan to Feb
+
+Fourth-quarter results
+
+first quarter with MarketAxess at ICE
+
+1 Mar 2027 at the earliest
+
+Fitzpatrick succeeds Duffy at CME
+
+first new chief executive since 2016
+
+H1 2027
+
+Allfunds (Deutsche Börse) and Octus (LSEG)
+
+completion of the two European deals
+
+Sources: CME Group Form 8-K (17 June) via SEC EDGAR; Federal Reserve; company releases. Results dates follow each company’s
+usual schedule and are not yet announced.
+
+8.0 Our Reading
+prefer ICE
+
+what would
+change it
+
+Own the toll road, not the traffic jam
+
+2026 showed again why exchanges belong in a portfolio: they rose when the S&P 500 fell from its
+October record, and they turned a war, two Fed hikes and a crypto crash into record volume. It also
+showed their weakness. When a regulator let in a new kind of rival in May, they lost more than a fifth
+of their value in a month. We prefer ICE, the cheapest of the Americans, whose growth comes from
+energy, mortgages and data as much as from volume, and which now owns MarketAxess, a leading
+electronic corporate-bond platform. CME is the purest play on rates uncertainty and is fairly priced at
+25.6 times; Cboe has priced its best year, and its dependence on one family of options, at 25.7 times
+after a 49% rise. HKEX is the contrarian choice, cheaper and down 19.5% from January, for investors
+who expect Hong Kong’s listings to keep coming.
+Two things would change this reading. A quiet first quarter, with the Fed on hold, the ten-year yield
+steady near 5% and the VIX back in the low teens, would show how much of 2026’s volume was
+weather rather than climate, and would hit Cboe and CME harder than ICE. And another regulatory
+opening, for perpetual futures on shares or for prediction markets in financial contracts, would revive
+the June fear that new venues can take share from the incumbents. Exchanges are worth more than the
+market in an uncertain world; at today’s prices they need it to stay uncertain.
+
+reading: a record year priced as the new normal. prefer ice at 21.6x;
+cboe and cme need 2027 to be as nervous as 2026
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 earnings releases and Forms 10-Q of CME Group, Intercontinental Exchange,
+Nasdaq and Cboe Global Markets, Cboe’s S&P licence 8-K (29 September), CME’s chief executive transition 8-K (17 June) and ICE’s
+MarketAxess completion 8-K (18 December), all via SEC EDGAR, and HKEX’s third-quarter results announcement, all read for the
+figures cited. Share prices are Yahoo Finance closes to 23 December, price only, in local currency; price to earnings annualises ninemonth adjusted EPS. Secondary, not checked against the original: LSEG’s trading update (AskTraders), Deutsche Börse’s results
+(Mondo Visione) and the Allfunds terms, CME’s November volumes (Markets Media), Cboe’s November volumes (Mondo Visione),
+ICE’s power open interest (trade press), the start of 23-hour trading (Associated Press), the causes of the June sell-off and Kalshi’s
+approval (Reuters via Kitco, Barchart, TradingKey), and figures carried from Andra Markets 2026-290 and 2026-297. Data as of 24
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. CME Group, Intercontinental Exchange, Nasdaq, Cboe Global Markets (SEC EDGAR); Hong Kong Exchanges
+and Clearing; Deutsche Börse; London Stock Exchange Group; US Securities and Exchange Commission; Markets Media; Mondo
+Visione; AskTraders; Associated Press; Reuters; Yahoo Finance; Andra Markets 2026-290 and 2026-297.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH EXCHANGES AND MARKET INFRASTRUCTURE IN 2026 6 OF 6
+
+risk: a calm
+2027

@@ -1,0 +1,881 @@
+Andra Markets · Global Markets Research
+Rates · Italy and the Euro Area
+
+Thematic Research
+Report No. 2026-306 · Thursday, 24 December 2026
+
+Analysis · BTP yields, the spread to Bunds, OATs and Bonos, the budget, ratings, retail issues, holders and the banks
+
+BTPs in 2026: Cheaper Than
+France, Dearer Than a Year Ago
+Italy began 2026 with its tightest spread to Germany since 2008 and ends it paying 33
+basis points more, yet for the first time in memory it borrows for ten years more cheaply
+than France. The deficit is below 3% of GDP this year and rises above it again in 2027 by
+design. This report reads the yield and the spreads, the budget, the agencies, the savers
+who bought €42 billion of retail bonds, the foreign and domestic holders, the ECB and the
+Italian banks.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The ten-year BTP closed at 4.32% on Wednesday, 107 basis points over the
+
+64bp in Feb
+→ 126 in Oct
+
+Bund, 38 below France’s OAT and 50 above Spain’s Bono. On the ECB’s monthly data Italy paid 74
+basis points over Germany in December 2025 and 64 in February, the least since August 2008; the war
+in Iran, three ECB hikes and France’s budget crisis took the gap to 126 in October, when the ten-year
+averaged 4.68%, its highest since 2023. The deficit fell to 3.1% of GDP in 2025 and the Treasury
+expects 2.9% this year, but the 2027 budget, approved by the Chamber on 22 December, takes it to
+3.4% with defence and energy spending the EU lets it exclude, and debt rises to 138.5%. No agency
+upgraded Italy this year. Savers bought €41.7 billion of retail BTPs and foreigners hold a record share.
+Italy’s credit held; its rates did not.
+10-year BTP, 23 Dec
+
+BTP minus Bund, 10y
+
+Deficit, 2026 and 2027
+
+Retail BTPs sold, 2026
+
+4.32%
+
+107bp
+
+2.9% / 3.4%
+
+€41.7bn
+
+3.55% average, Dec 2025;
+4.68% in Oct
+
+64bp in Feb, least since
+2008; OAT 144bp
+
+of GDP, Treasury plan;
+3.1% in 2025
+
+BTP Valore twice, BTP
+Italia Sì once
+
+Exhibit 1. Ten-year government bond yields: Italy, France and Germany since January 2019 (monthly average, %),
+with Italy minus Germany below (bp)
+ITALY 10Y (R1) 4.50
+
+FRANCE 10Y (R1) 4.81
+
+GERMANY 10Y (R1) 3.29
+
+2022: the ECB hikes; 2026: it hikes again
+
+4.81
+4.50
+
+4.00
+3.29
+
+2.00
+
+0.00
+
+Italy minus Germany, 10-year (bp)
+
+Feb 2026:
+64bp, least
+since 2008
+
+200
+100
+0
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+ECB IRS, MONTHLY, JAN2019-NOV2026
+
+2026
+Andra Markets
+
+Source: ECB Data Portal, long-term interest rates for convergence purposes (IRS dataset), monthly averages, January 2019 to November
+2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BTPS IN 2026
+
+1 OF 6
+
+BTP 4.32%
+spread 107bp
+
+deficit
+2.9% → 3.4%
+
+Oct 2026:
+BTP 4.68%,
+126bp
+
+1.0 The Yield and the Spread
+Dec 2025
+74bp
+
+A round trip, and then some
+
+Italy started the year as the euro area’s favourite recovery story. Three upgrades in 2025, a deficit that
+had fallen from 8.1% of GDP in 2022 to 3.4% in 2024 and a stable government took the ten-year
+spread over the Bund to 64 basis points in February on the ECB’s monthly data, the narrowest since
+August 2008. Then the yield rose for reasons Rome did not control. The war in Iran lifted energy
+prices, the ECB raised its deposit rate in June, September and December to 2.75% (Andra Markets
+2026-276), and in October France’s budget crisis spread to every market that pays a premium over
+Germany. The ten-year BTP averaged 4.68% that month, the highest since October 2023, and the
+spread 126. Italy’s spread doubled without any Italian news; it has since come back to about 100, and
+the yield is 77 basis points above last December’s average of 3.55%, against 44 for the Bund.
+Exhibit 2. Ten-year spreads over Germany: Italy, France and Spain, daily, 16 November to 23 December 2026 (basis
+points)
+Italy
+
+France
+
+Spain
+
+160
+
+Oct avg
+4.68%
+
+Christmas week:
+all wider
+
+144
+
+140
+
+Italy: 99bp low on 9 Dec
+
+120
+
+107
+
+100
+80
+60
+16 Nov
+
+56
+
+23 Nov
+
+30 Nov
+
+7 Dec
+
+14 Dec
+
+21 Dec
+
+Source: Investing.com benchmark ten-year closes, a secondary source. Andra Markets arithmetic. Benchmark spreads differ by a few
+basis points from the ECB’s monthly averages and from the closes ANSA reports (106.2bp on 23 December).
+
+18 → 23 Dec:
+BTP +13bp
+
+The last week has been less kind. Between Friday 18 December and Wednesday the ten-year BTP rose
+13 basis points to 4.32% and the Bund 8, so the spread widened from 102 to 107, the most since 20
+November. ANSA put the close at 106.2 and tied part of the move to a rise in oil. Nothing Italian
+changed: the Chamber passed the budget on Tuesday, and France and Spain widened as well. The
+shorter end is calmer. The two-year BTP yields 3.40%, 65 basis points above the new 2.75% deposit
+rate, which prices about one more ECB hike, and the curve from two to ten years is 92 basis points. At
+these levels the BTP pays for a hike that may not come and for a supply year that will: the Treasury
+plans €340 billion to €355 billion of medium- and long-term bonds in 2027 (section 5.0).
+
+2-year
+3.40%
+
+Exhibit A. Ten-year yields and spreads over Germany, benchmark closes
+
+Market
+
+16 Nov
+
+18 Dec
+
+23 Dec
+
+Spread 16 Nov
+
+Spread 23 Dec
+
+Germany (Bund)
+
+3.384%
+
+3.177%
+
+3.257%
+
+Italy (BTP)
+
+4.468%
+
+4.194%
+
+4.324%
+
+108bp
+
+107bp
+
+France (OAT)
+
+4.959%
+
+4.524%
+
+4.699%
+
+158bp
+
+144bp
+
+Spain (Bono)
+
+3.971%
+
+3.728%
+
+3.821%
+
+59bp
+
+56bp
+
+49bp
+
+38bp
+
+France minus Italy
+Italy 2-year (BTP)
+
+3.326%
+
+3.403%
+
+Source: Investing.com benchmark closes, a secondary source; 16 November to 18 December agree with Andra Markets 2026-267 and
+2026-276. Andra Markets arithmetic.
+
+1.5 Italy Inside France
+FR − IT:
+−365bp, 2011
+
+The old order, reversed
+
+For as long as the euro has existed, France has borrowed more cheaply than Italy. In November 2011,
+at the height of the debt crisis, the gap was 365 basis points in France’s favour on the ECB’s monthly
+series. It closed slowly through the 2010s and quickly after 2024, when France’s deficit stuck near 6%
+of GDP and its governments started to fall. France first paid more than Italy in December 2025, by a
+single basis point; it has paid more every month since August, and 31 basis points more in November.
+On benchmark closes the gap was 49 on 16 November and 38 on Wednesday, after France adopted its
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BTPS IN 2026
+
+2 OF 6
+
++31bp
+in Nov
+
+2027 budgets on 18 December (Andra Markets 2026-248). Italy has the larger debt and the smaller
+deficit, and the market now prices the deficit. Italy expects 2.9% of GDP this year; France reported
+5.1% for 2025.
+Exhibit 3. France minus Italy: the ten-year yield gap since January 2007 (monthly average, basis points; above zero,
+France pays more)
+
+crossed in
+Dec 2025
+
+France minus Italy, 10-year
+50
+
+31
+
+0
+−50
+−100
+−150
+−200
+−250
+−300
+
+−365bp, November 2011
+
+−350
+
+2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+
+Source: ECB Data Portal, long-term interest rates for convergence purposes (IRS dataset), January 2007 to November 2026. Andra
+Markets arithmetic.
+
+2.0 The Deficit and the Debt
+2022: 8.1%
+2025: 3.1%
+
+Below 3% for a year
+
+The fiscal record is the best part of the Italian story, and it is incomplete. Eurostat’s October
+notification puts the deficit at 3.1% of GDP in 2025, down from 3.4% in 2024 and 8.1% in 2022, when
+the Superbonus building credits were at their peak; France’s was 5.1%, Germany’s 2.9%, Spain’s 2.4%
+and the euro area’s 3.0%. Italy ran a primary surplus of 0.8% of GDP last year. Its public finance
+document of October, the DPFP, expects the deficit at 2.9% this year, the first reading below 3% since
+2019 and the figure that should close the EU’s excessive deficit procedure when the 2026 accounts are
+notified in the spring. The debt is going the other way. It was 134.3% of GDP in 2024, 136.7% in 2025
+and is seen at 138.1% this year and 138.5% in 2027, partly because the Superbonus credits are still
+being paid in cash and interest costs are rising. Interest rises from 3.8% of GDP in 2025 to 4.6% by
+2028: the Bank of Italy’s figures show debt of €3,252.8 billion in October, a record. Net spending, the
+variable the new EU rules target, is planned to grow 3.3% in 2027 against a ceiling of 1.9%; without
+the escape-clause spending it is 1.9%, which is how Rome says it stays compliant.
+
+debt 136.7%
+→ 138.5%
+
+Exhibit 4. General government balance, Italy and France, 2019 to 2025 (% of GDP)
+
+Italy
+
+Italy 3.1%,
+France 5.1%
+
+France
+
+0.0
+
+−2.0
+
+−1.5
+−2.4
+−3.1
+
+−3.4
+
+−4.0
+−4.7
+−5.4
+
+−6.0
+
+−5.1
+−5.8
+
+−6.6
+−7.1
+
+−8.0
+
+−8.1
+−8.9
+
+−8.9
+
+−9.4
+
+−10.0
+
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+Source: Eurostat, government deficit and debt (EDP notification, gov_10dd_edpt1), updated 21 October 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BTPS IN 2026
+
+3 OF 6
+
+Exhibit B. Italy’s public finances in the October plan, with and without the 2027 budget
+
+% of GDP
+
+2025
+
+2026
+
+2027
+
+2028
+
+2029
+
+Deficit, with budget (programmatic)
+
+3.1
+
+2.9
+
+3.4
+
+3.2
+
+2.3
+
+Deficit, unchanged policies
+
+3.1
+
+2.9
+
+2.9
+
+2.7
+
+2.2
+
+Primary balance, with budget
+
+0.8
+
+1.2
+
+0.9
+
+1.4
+
+2.4
+
+Interest spending, unchanged policies
+
+3.8
+
+4.2
+
+4.3
+
+4.6
+
+4.6
+
+136.7
+
+138.1
+
+138.5
+
+137.9
+
+136.6
+
+0.6
+
+1.0
+
+0.8
+
+0.9
+
+0.8
+
+Gross debt, with budget
+Real GDP growth, with budget (%)
+
+Source: Ministry of Economy and Finance, Documento programmatico di finanza pubblica 2026 (DPFP), Tavola di sintesi and Tavola
+II.1.4; 2025 is Istat’s outturn. The 2027 and 2028 programmatic deficits include 0.3% of GDP each for defence and for energy under the
+national escape clause.
+
+2.5 The 2027 Budget
+Chamber 210–
+139,
+22 Dec
+
+€26 billion, and a clause
+
+The budget law the cabinet approved on 28 October is worth about €26 billion in 2027, by the
+government’s count. It extends the 33% income-tax band to incomes of €55,000, adds €3.4 billion to
+the health fund, pays a €300 voucher to the over-75s and renews about €9 billion of measures from last
+year. More than €5 billion of the cost comes from banks and insurers, mainly through the tax on
+financial transactions. The Chamber passed it on 22 December by 210 votes to 139 after a confidence
+vote; the Senate must approve the text unchanged by 31 December, which the press expects on about
+29 December. The arithmetic that matters for bonds is in the October plan: unchanged policies give a
+2027 deficit of 2.9% of GDP, and the budget takes it to 3.4%, because Italy activates the EU’s national
+escape clause for 0.3% of GDP of extra defence spending and another 0.3% for energy. The rules allow
+it, and the market will still see a deficit back above 3%, a year after leaving it.
+
+3.0 The Agencies
+S&P BBB+
+outlook +
+
+Upgraded in 2025, waiting in 2026
+
+Italy’s ratings were the story of 2025 and a non-event in 2026. S&P raised Italy to BBB+ in April 2025,
+Fitch followed in September, DBRS lifted it into the A range in October and Moody’s upgraded it to
+Baa2 in November, its first upgrade in 23 years. This year every review was a confirmation. S&P
+moved its outlook to positive on 30 January and affirmed it on 13 November, saying an upgrade could
+follow if Italy cuts its debt ratio or strengthens its external position; Fitch and Moody’s affirmed in
+September with stable outlooks, DBRS in October. The positive outlook at S&P is the only live trigger
+for 2027, and the agency’s own condition, a falling debt ratio, is the one the plan does not meet until
+2028. Italy is still rated below France by every agency, which the market already ignores.
+Exhibit C. Italy’s sovereign ratings at the end of 2026
+
+Agency
+
+Rating
+
+Outlook
+
+Last upgrade
+
+2026 action
+
+S&P Global
+
+BBB+
+
+Positive
+
+Apr 2025
+
+outlook to positive 30 Jan; affirmed 13 Nov
+
+Moody’s
+
+Baa2
+
+Stable
+
+Nov 2025
+
+affirmed 25 Sep
+
+Fitch
+
+BBB+
+
+Stable
+
+Sep 2025
+
+affirmed 13 Mar and 11 Sep
+
+Morningstar DBRS
+
+A (low)
+
+Stable
+
+Oct 2025
+
+confirmed 17 Apr and 16 Oct
+
+Scope
+
+BBB+
+
+Positive
+
+Oct 2025
+
+affirmed 24 Apr and 23 Oct
+
+Sources: Italpress, 13 November 2026 (S&P); Il Sole 24 Ore, 15 May 2026; press reports of the September and October reviews.
+Secondary sources; the agencies’ releases were not checked.
+
+3.5 The Saver as Buyer
+Mar €16.2bn
+Jun €8.8bn
+Oct €16.6bn
+
+banks and
+insurers > €5bn
+
+€41.7 billion in three issues
+
+The Treasury sold three retail issues this year, and each one found a queue. The BTP Valore of 2 to 6
+March raised €16.2 billion from 522,214 orders; the new BTP Italia Sì, which pays 1.60% plus Italian
+inflation and is reserved for retail buyers, raised €8.8 billion in June; and the first double issue in
+October, a BTP Valore and a BTP Valore Insieme that pays a single coupon of 22.70% at maturity,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BTPS IN 2026
+
+4 OF 6
+
+no upgrade
+in 2026
+
+raised €16.6 billion from 560,029 orders, slightly more than October 2025. In all, €41.7 billion. The
+coupons tell the story of the year: the March bond, a six-year, starts at 2.60%; the October bond, a fiveyear, starts at 3.75% and steps up to 4.75%. Retail demand is the cushion that lets Italy pay more
+without a buyers’ strike, and it is costly: the step-ups and loyalty premiums sit above the curve. In 2027
+the Treasury drops the classic BTP Italia.
+
+coupon
+2.60% → 3.75%
+
+Exhibit D. The Treasury’s retail issues in 2026
+
+Issue
+
+Dates
+
+Raised
+
+BTP Valore
+
+2–6 Mar
+
+€16.22bn
+
+522,214 Mar 2032 2.60/3.20/3.80% step-up, 0.8% premium
+
+BTP Italia Sì
+
+15–19 Jun
+
+€8.84bn
+
+281,140 Jun 2031
+
+1.60% plus Italian inflation, 0.6% premium
+
+BTP Valore
+
+19–23 Oct
+
+€12.07bn
+
+385,962 Oct 2031
+
+3.75/4.20/4.75% step-up
+
+BTP Valore Insieme
+
+19–23 Oct
+
+€4.55bn
+
+174,067 Oct 2031
+
+single 22.70% coupon at maturity
+
+Total
+
+Orders Maturity
+
+Terms
+
+€41.69bn 1,363,383
+
+Source: Ministry of Economy and Finance, Department of the Treasury, results releases of 6 March, 19 June and 23 October 2026. Total
+is Andra Markets arithmetic.
+
+4.0 Who Holds the BTPs
+non-residents
+35.8%
+
+Foreigners in, the Bank of Italy out
+
+The buyer that left is the central bank. The Eurosystem stopped reinvesting its pandemic purchases at
+the end of 2024, and the Bank of Italy’s holdings of government bonds fell by €48.4 billion between
+the end of 2025 and August, to €520.2 billion; by October its share of the whole debt was 16.0%, from
+16.2% in September. Foreign investors took its place. At the end of July non-residents held €967
+billion of the €2,701 billion of Italian government securities, 35.8%, up €119 billion in a year.
+Households and firms held €431 billion, 16.0%, a record amount. A market owned more by foreigners
+is more liquid and less loyal: the same funds that bought Italy at 64 basis points sold it in October. The
+retail share is the anchor, and Rome has spent this year paying to build it.
+Exhibit 5. Holders of Italian government securities, end of July 2026 (% of €2,700.6 billion)
+
+19.5%
+
+Bank of Italy
+Households and firms
+
+16.0%
+
+Banks
+
+15.5%
+13.2%
+
+Insurers and funds
+0.0%
+
+€967bn
+abroad
+
+35.8%
+
+Non-residents
+
+Bank of Italy
+−€48bn
+
+5.0%
+
+10.0%
+
+15.0%
+
+20.0%
+
+25.0%
+
+30.0%
+
+35.0%
+
+40.0%
+
+Source: Bank of Italy data as reported by Teleborsa, 15 October 2026, a secondary source; shares are Andra Markets arithmetic on the
+reported amounts. Retail is households and non-financial firms.
+
+4.5 The ECB and the Banks
+€470bn →
+€548bn
+
+Higher rates, more BTPs
+
+Italian banks have bought more government debt, not less, as rates rose. The last time the ECB hiked,
+in 2022, they did the opposite, cutting their holdings from €490.3 billion in June to €454.6 billion in
+December while the spread widened; this time they added, and the ECB’s Transmission Protection
+Instrument, created in July 2022 and never used, sits behind them. On the ECB’s balance sheet
+statistics, Italian banks and money funds held €469.8 billion of euro-area government securities at the
+end of 2024, €531.2 billion a year later and a peak of €559.2 billion in June, and €548.1 billion in
+October, 13.0% of their assets; most of it is Italian, €418.9 billion in July on the Bank of Italy’s figures.
+At a 4.3% yield it is a profitable carry trade funded by deposits that pay far less. The ECB’s hikes help
+the banks’ margins (Andra Markets 2026-265), and the budget takes back part of it with the €5 billion
+levy. On the FTSE MIB, which is up 13.9% this year, UniCredit has gained 15.3%, Banco BPM 10.8%
+and Monte dei Paschi 21.0%, while Intesa Sanpaolo is down 2.3% before dividends. A wider spread is
+a mark-to-market loss for the banks and a test of the levy; at 107 basis points it is neither.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BTPS IN 2026
+
+5 OF 6
+
+UniCredit +15%
+Intesa −2%
+
+Exhibit 6. Italian banks’ holdings of euro-area government debt securities, monthly since January 2019 (€ billion)
+Italian MFIs, euro-area government securities
+550
+
+548
+
++€78bn since
+end-2024
+
+525
+500
+475
+450
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: ECB Data Portal, balance sheet items of Italian MFIs excluding the central bank (BSI dataset, holdings of debt securities issued
+by euro-area general government), January 2019 to October 2026.
+
+5.0 2027 Supply and Our Reading
+€340–355bn
+vs €361bn
+
+Less paper, a wider deficit
+
+The Treasury’s 2027 guidelines, published on 17 December, plan €340 billion to €355 billion of
+medium- and long-term bonds, slightly less than the €361 billion of 2026, against €235 billion of
+maturities and a state borrowing requirement of about €115 billion. The average cost at issue rose to
+3.13% this year from 2.75%, and the average life of the debt slipped to 6.85 years. Italy’s supply is
+falling while Germany’s and France’s are at records (Andra Markets 2026-267), which favours the
+spread. Against it are a deficit above 3% by choice, a debt ratio that rises again and an ECB that may
+hike once more in March. We expect the BTP–Bund spread to trade between 90 and 125 basis points in
+2027 and to stay below France’s, with the ten-year between 4.0% and 4.6%. An S&P upgrade would
+test the low end; a defence-led deficit and a French election in April the high end.
+Exhibit E. Three paths for the ten-year BTP spread into mid-2027
+
+Path
+
+Spread to Bund Trigger
+
+Our odds
+
+Range-bound
+
+90–125bp one more ECB hike, deficit to plan, supply lower
+
+55%
+
+Tighter
+
+75–90bp S&P upgrade, oil lower, France calm into April
+
+25%
+
+Wider
+
+125–160bp French election stress, deficit slippage, energy shock
+
+20%
+
+Source: Andra Markets judgement, set against the ECB monthly series (Exhibit 1) and the Treasury’s 2027 guidelines.
+
+reading: italy kept its credit and lost its rate. below 3% this year, above
+it again in 2027 by choice; a spread of 90-125bp, still inside france,
+with savers and foreigners as the buyers
+Methodology and Source Notes
+Method. Monthly ten-year yields for Italy, France, Spain and Germany and the balance sheet of Italian banks are from the ECB Data
+Portal; the deficit and debt to 2025 from Eurostat’s October notification; the plan to 2029 from the Ministry of Economy and Finance’s
+DPFP 2026; retail issue results and the 2027 issuance guidelines from the Treasury’s own releases; the October debt figure from the
+Bank of Italy; share prices from Yahoo Finance closes of 23 December (Borsa Italiana is closed on 24 December). Daily benchmark
+yields are Investing.com closes, a secondary source; they differ by a few basis points from the ECB series and from ANSA’s closes.
+Secondary and not checked against a primary source: the holders of government securities in July (Bank of Italy data as reported by
+Teleborsa) and the Bank of Italy’s share in October (press reports of its 15 December release); the rating actions (Italpress, Il Sole 24
+Ore and other press reports); the content and size of the 2027 budget and the Chamber vote (Lente Pubblica, Fanpage and other press
+reports); the reason ANSA gave for the move on 22 December. The Senate vote on the budget had not taken place at publication. The
+ranges and odds are the desk’s judgement. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary
+by the desk. This note is analysis, not investment advice.
+Principal sources. European Central Bank (ECB Data Portal); Eurostat; Ministry of Economy and Finance and its Department of the
+Treasury; Bank of Italy; Investing.com; ANSA; Teleborsa; Italpress; Il Sole 24 Ore; Yahoo Finance; Andra Markets 2026-248, 2026265, 2026-267 and 2026-276.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BTPS IN 2026
+
+6 OF 6
+
+cost at issue
+2.75% → 3.13%

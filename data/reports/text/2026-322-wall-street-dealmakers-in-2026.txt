@@ -1,0 +1,938 @@
+Andra Markets · Global Markets Research
+Equities · US Investment Banks
+
+Thematic Research
+Report No. 2026-322 · Thursday, 24 December 2026
+
+Sector Review · Goldman Sachs, Morgan Stanley and the advisory boutiques after a record year for deals
+
+Wall Street’s Dealmakers in
+2026: The Fees Came Back, the
+Buyers Did Not
+Goldman Sachs has reported record revenue for the first nine months, Morgan Stanley’s
+rose 18%, the merger market is near a record and two listings raised more than $150
+billion. Both banks’ shares are down for the year anyway, and the independent advisers
+that live on mergers alone have lost about a quarter. This report reads the deals, the
+trading desks, wealth management, the capital rules and what the prices now assume.
+Global Markets Research · Financials Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Goldman Sachs closed at $815.61 on Wednesday, 7.2% lower this year, and
+
+boutiques
+−26.5%
+
+Morgan Stanley at $167.72, down 5.5%, while the S&P 500 rose 7.8%. Both peaked on 15 July and
+have lost 29% and 27% since. The four advisory boutiques, Evercore, Lazard, PJT Partners and
+Moelis, are down 26.5% on an equal-weighted average. The business did the opposite. Goldman’s
+revenue rose 25% in the first nine months and its investment banking fees 40%; Morgan Stanley’s
+revenue rose 18%; Evercore’s 38%. Global M&A had its best first half on record and Mergermarket
+puts the year at $5.61 trillion. What the market sold was the second half: the Fed’s hikes, a mega-deal
+pause and trading revenue that depends on hedge-fund leverage. We prefer Goldman Sachs at 11 times
+earnings to the boutiques, whose fees have yet to catch up with the deals announced.
+Goldman Sachs, 2026
+
+Boutiques, equal weight
+
+Goldman IB fees, 9M
+
+Global M&A, 2026 to
+
+−7.2%
+
+−26.5%
+
++40%
+
+date
+
+$815.61; −29.2% from 15
+Jul peak; S&P +7.8%
+
+EVR, LAZ, PJT, MC;
+Moelis −35.0%
+
+$9.46bn; equities +57% to
+$19.18bn
+
+MORGAN STANLEY (R1) 94
+
+BOUTIQUES (R1) 74
+
++9%, Mergermarket; H1 a
+record (LSEG)
+
+S&P 500 (R1) 108
+
+120
+108
+
+100
+
+94
+93
+
+80
+
+74
+
+Boutiques minus S&P 500 (pts)
+0
+
+14 Oct: behind
+by 36.7 pts
+
+−20
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (GS, MS, EVR, LAZ, PJT, MC, ^GSPC), 31 December 2025 to 23 December 2026, price only.
+Boutiques: equal-weighted average of Evercore, Lazard, PJT Partners and Moelis. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GS revenue
++25% in 9M
+
+$5.61tn
+
+Exhibit 1. Goldman Sachs, Morgan Stanley, the four advisory boutiques and the S&P 500 in 2026 (31 December 2025
+= 100); boutiques minus S&P 500 in points below
+GOLDMAN SACHS (R1) 93
+
+GS −7.2%;
+S&P +7.8%
+
+WALL STREET’S DEALMAKERS IN 2026
+
+1 OF 6
+
+15 Jul: GS
++31.1%
+
+1.0 The Shares
+since 15 Sep:
+GS −16.5%,
+MS −18.7%
+
+A summer peak, an autumn reversal
+
+The two trading houses had an excellent first half in the market as well as in the accounts. Goldman
+was 31.1% higher on 15 July, when its second-quarter results showed record equities revenue, and
+Morgan Stanley 28.7%. Since the Fed’s first hike on 16 September, Goldman has lost 16.5% and
+Morgan Stanley 18.7%, against 16.0% for the KBW Bank Index and 2.7% for the S&P 500, the pattern
+Andra Markets 2026-186 described for the big banks on 11 December. Both have recovered about 3%
+since that report. The boutiques never had a good year. They led the market by 11.1 points on 21
+January, fell hard in February and March as the Iran war began, and trailed it by 36.7 points on 14
+October. Moelis closed on Wednesday at $44.70, its lowest of the year and 42.5% below January;
+Lazard is down 29.9%, PJT 22.5% and Evercore 18.5%. The investors who pay for mergers alone have
+paid most for the year’s doubts, and the more diversified firms, Jefferies and Piper Sandler included,
+did no better.
+
+MC at a 2026
+low on Wed
+
+Exhibit 2. Change in share price in 2026 to 23 December, investment banks, advisers and benchmarks (%)
++7.8%
+
+S&P 500
+Financials (XLF)
+Broker-dealers (IAI)
+JPMorgan
+Morgan Stanley
+KBW Banks
+Goldman Sachs
+Evercore
+PJT Partners
+Houlihan Lokey
+Lazard
+Jefferies
+Moelis
+Piper Sandler
+
++1.4%
+−4.0%
+−4.1%
+−5.5%
+−6.0%
+−7.2%
+−18.5%
+−22.5%
+
+the pure
+advisers fell
+most
+
+−27.1%
+−29.9%
+−34.2%
+−35.0%
+−35.9%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. KBW Banks is the KBW Nasdaq Bank Index
+(^BKX); IAI is the iShares US Broker-Dealers and Securities Exchanges ETF. Andra Markets arithmetic.
+
+2.0 The Deals
+H1: $2.85tn,
++50% (LSEG)
+
+A record first half, fewer giants since
+
+2026 was a year of large mergers. LSEG Data & Analytics counted $2.85 trillion of announced deals in
+the first half, 50% more than a year earlier and a record, including 48 deals of $10 billion or more
+worth $1.3 trillion, while the number of deals fell 9%. American targets took 54% of the value. The
+third quarter broke the run: $993 billion, 41% less than the second, and LSEG called it ‘a mega-deal
+pause’ (Andra Markets 2026-197). The fourth quarter has refilled it. Mergermarket put the year at
+$5.61 trillion in data released on 17 December, up 9%, and the Wall Street Journal counted 77 deals of
+$10 billion or more, a third of the total. Goldman Sachs advised on 38.4% of first-half volume, ahead
+of Morgan Stanley at 24.2% and JPMorgan at 24.1%. Lazard rose to fifth from 14th. Large deals pay
+advisers well but take a year to close, which is why advisory revenue lags the announcements, and why
+the boutiques’ fees are only now rising.
+Exhibit A. Some of the year’s largest transactions and where they stand
+
+Deal
+
+Terms
+
+Status
+
+Paramount / Warner Bros. Discovery
+
+$110bn; $31 a share in cash
+
+closed 6 Oct
+
+NextEra / Dominion (18 May)
+
+combined EV ≈ $420bn
+
+awaiting regulators
+
+Union Pacific / Norfolk Southern
+
+NSC 17% below terms (11 Dec)
+
+STB ruling late 2027
+
+Marvell / Lumentum (2 Nov)
+
+4.5 MRVL a share, all stock
+
+LITE 13.0% below terms
+
+KONE / TK Elevator
+
+$34bn
+
+pending
+
+ICE / MarketAxess (29 Jul)
+
+$167 a share, $5.9bn in cash
+
+closed 18 Dec
+
+Sources: Andra Markets 2026-22, 2026-197 and 2026-203; NextEra (18 May), Marvell (2 November) and ICE (18 December) filings via
+SEC EDGAR. Lumentum’s gap uses Yahoo closes of 23 December: $643.99 against 4.5 × $164.58.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WALL STREET’S DEALMAKERS IN 2026
+
+2 OF 6
+
+GS share of
+H1 M&A: 38.4%
+
+3.0 The Fees
+GS advisory
+record $1.65bn
+
+Goldman first, the boutiques catching up
+
+The fee pool followed the deals with a lag, and it went first to the biggest adviser. Goldman’s
+investment banking fees were $9.46 billion in the first nine months, 40% more than a year earlier, with
+advisory up 34% to $4.53 billion and a record $1.65 billion in the third quarter; equity underwriting
+rose 73% on the year’s listings and debt underwriting 29% on record investment-grade issuance
+(Andra Markets 2026-222). Morgan Stanley’s banking revenue rose only 2% in the third quarter:
+advisory grew 30%, but equity underwriting fell 19% on fewer IPOs and blocks. The boutiques
+reported the turn later. Evercore’s revenue reached a sixth consecutive quarterly record, $1.17 billion,
+and is up 38% in nine months; Lazard’s advisory had a record third quarter at $470 million after a
+weaker first half; Moelis grew 19% and PJT, whose restructuring work fades when credit is easy, fell
+14% in the quarter but is up 9% in nine months. Revenue is at or near records everywhere; the shares
+are not.
+
+EVR: 6th record
+quarter in a row
+
+Exhibit B. The third quarter of 2026: two banks and four advisers
+
+Company
+
+Q3 revenue
+
+y/y
+
+9M revenue y/y
+
+9M EPS Note
+
+Goldman Sachs
+
+$18.68bn
+
++23%
+
++25%
+
+$55.56 ROE 18.7%; IB fees +21%
+
+Morgan Stanley
+
+$20.34bn
+
++12%
+
++18%
+
+$9.93 ROTCE 22.6%; wealth record
+
+Evercore
+
+$1,169m
+
++12%
+
++38%
+
+$14.77 adj. sixth record quarter in a row
+
+Lazard
+
+$814m
+
++9%
+
++8%
+
+$0.90 adj. advisory $470m, record Q3
+
+Moelis
+
+$426m
+
++19%
+
++12%
+
+$1.87 adj. 13 managing directors hired
+
+PJT Partners
+
+$385m
+
+−14%
+
++9%
+
+$4.92 adj. record nine months
+
+Sources: third-quarter 2026 earnings releases (Form 8-K, Exhibit 99.1) via SEC EDGAR: Goldman Sachs (13 October), Morgan Stanley
+(14 October), Lazard (22 October), Evercore (28 October), PJT Partners (2 November) and Moelis (5 November). U.S. GAAP revenue;
+boutique EPS adjusted as each reports it. Moelis’s adjusted revenue rose 13%.
+
+BAC: Q4 IB
+fees ≈ −10%
+
+The fourth quarter will be softer for the banks than the year. At the Goldman Sachs financial services
+conference on 8-9 December, Bank of America’s Brian Moynihan put the industry’s fourth-quarter
+banking fees 12% to 13% below a strong comparison, while JPMorgan’s Jeremy Barnum guided to a
+rise in the low teens and Goldman’s Denis Coleman spoke of a strong 2027 pipeline (Andra Markets
+2026-186). Goldman’s own banking backlog fell in the third quarter, mainly in advisory. For the
+boutiques the quarter usually matters most, and the October and November announcements will be
+paid when they close, mostly in 2027. The fee cycle is not over; it is moving from the banks to the
+advisers.
+Exhibit 3. Goldman Sachs net revenue by business line, first nine months of 2025 and 2026 ($ billion)
+9M 2025
+
+Q3 equities
+financing +96%
+
+9M 2026
+19.2
+
+20.0
+15.0
+
+12.2
+
+11.4
+
+12.1
+
+10.0
+5.0
+
+3.4
+
+4.5
+1.3
+
+0.0
+
+Advisory
+
+2.2
+
+Equity underwriting
+
+2.1
+
+2.8
+
+Debt underwriting
+
+Equities
+
+FICC
+
+Source: Goldman Sachs third-quarter 2026 earnings release (Form 8-K, Exhibit 99.1, 13 October 2026) via SEC EDGAR, Global
+Banking & Markets segment, nine months ended 30 September.
+
+4.0 The Trading Desks
+GS Q2 equities
+$7.42bn, a record
+
+Prime brokerage carried the year
+
+Trading was bigger than banking at both firms, and it was all equities. Goldman’s equities revenue was
+$19.18 billion in nine months, 57% more than a year earlier, with a record $7.42 billion in the second
+quarter; financing, the lending of cash and stock to hedge funds, rose 96% in the third quarter to a
+record $3.37 billion. Morgan Stanley’s equity revenue rose 44% to $17.25 billion. Bond, currency and
+commodity trading went nowhere: Goldman’s fell 1% in the third quarter and Morgan Stanley’s 7%.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WALL STREET’S DEALMAKERS IN 2026
+
+3 OF 6
+
+This is the part of the year the market trusts least. Financing revenue follows hedge-fund leverage, and
+leverage falls when markets do; the VIX reached 35.9 on 20 November and both stocks fell more than
+5% that day. A record built on prime brokerage is a record with a short memory.
+
+FICC flat:
+GS −1%, MS −7%
+
+Exhibit 4. Change in share price since the Fed’s first hike, 15 September to 23 December 2026 (%)
++2.4%
+
+Evercore
+−2.7%
+
+S&P 500
+−11.9%
+
+Lazard
+
+−12.3%
+
+JPMorgan
+−16.0%
+
+KBW Banks
+Goldman Sachs
+
+−16.5%
+
+PJT Partners
+
+−16.6%
+−18.7%
+
+Morgan Stanley
+
+−21.2%
+
+Bank of America
+Moelis
+
+the trading
+houses fell
+with the banks
+
+−5.1%
+
+Houlihan Lokey
+
+−26.6%
+
+−30.0%
+
+−25.0%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
+Source: Yahoo Finance daily closes, 15 September and 23 December 2026, price only. The Fed raised rates on 16 September and again
+on 9 December (Andra Markets 2026-154). Andra Markets arithmetic.
+
+5.0 Wealth and the Listings
+MS NNA $232bn,
+half from IPOs
+
+The IPOs paid twice
+
+The year’s two giant listings paid the banks twice: once in underwriting fees and again in wealth
+management. Morgan Stanley’s wealth business reported record revenue of $9.07 billion in the third
+quarter and record net new assets of $232 billion, ‘just over half associated with IPO-related flows’,
+the shares that founders and employees deposit after a listing. Goldman’s assets under supervision
+reached a record $4.10 trillion, and its fees from alternatives rose 43%. The listings themselves have
+done well since Andra Markets 2026-197. Anthropic closed at $152.91, 84% above its $83 offer and
+26% above its 11 December close (Andra Markets 2026-285); SpaceX at $154.91, 15% above its $135
+offer; and the Renaissance IPO ETF has risen 8.3% in eight sessions to stand 6.8% higher for the year.
+A rising after-market is what reopens the IPO window for everyone else, and the 2027 pipeline, with
+OpenAI said to be preparing a first-half listing, depends on it. Wealth fees, which rise with markets, are
+the steadier half of the pair.
+
+ANT +84%
+vs offer
+
+Exhibit C. The year’s two giant listings since Andra Markets 2026-197
+
+Security
+
+Offer or base
+
+11 Dec
+
+23 Dec
+
+Since 11 Dec
+
+Against offer
+
+Anthropic (ANT)
+
+$83.00
+
+$121.64
+
+$152.91
+
++25.7%
+
++84.2%
+
+SpaceX (SPCX)
+
+$135.00
+
+$144.76
+
+$154.91
+
++7.0%
+
++14.7%
+
+$45.65 (2025)
+
+$45.02
+
+$48.75
+
++8.3%
+
++6.8% in 2026
+
+6,845.50 (2025)
+
+7,066.17
+
+7,378.44
+
++4.4%
+
++7.8% in 2026
+
+Renaissance IPO ETF
+S&P 500
+
+Sources: Yahoo Finance closes; offer prices from Renaissance Capital as in Andra Markets 2026-197. Anthropic’s high close was $155.07
+on 18 December. Andra Markets arithmetic.
+
+6.0 Capital
+GSIB CET1
+requirement
+−4.1%
+
+Lighter rules, more leverage used
+
+Regulation turned in the dealers’ favour this year. The looser enhanced supplementary leverage ratio,
+final in November 2025, has applied since 1 April, and the trading houses have used the room:
+Goldman’s leverage ratio fell to 4.3% from 5.2% a year earlier and Morgan Stanley’s to 4.8% from
+5.5%, as balance sheets grew to finance hedge funds. On 10 December the regulators finished the
+Basel III endgame, cutting capital requirements for the largest banks by 4.1% from 2028 (Andra
+Markets 2026-186). Goldman’s common equity ratio fell to 12.4% from 14.3% a year earlier, and it
+still bought back $3.0 billion of stock in the third quarter; Morgan Stanley, at 14.9%, bought $1.54
+billion at an average of $212.74, 27% above Wednesday’s close. More leverage and fewer shares raise
+returns in a good year and lower them in a bad one. The boutiques need little capital and pay out most
+of what they earn, and Lazard and Moelis now yield more than 5.8%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WALL STREET’S DEALMAKERS IN 2026
+
+4 OF 6
+
+MS bought at
+$212.74; now
+$167.72
+
+Exhibit D. Capital and leverage at the two trading houses
+
+Measure
+
+Goldman Sachs
+
+Morgan Stanley A year earlier
+
+CET1 ratio, standardized
+
+12.4%
+
+14.9% GS 14.3%; MS 15.1%
+
+Supplementary leverage ratio
+
+4.3%
+
+4.8% GS 5.2%; MS 5.5%
+
+Buybacks, Q3 2026
+
+$3.00bn
+
+$1.54bn MS average $212.74
+
+Tangible book per share
+
+$341.43
+
+$53.96 30 September 2026
+
+Final Basel rule, GSIBs
+
+−4.1%
+
+−4.1% aggregate CET1; from 1 Jan 2028
+
+Sources: third-quarter 2026 earnings releases and presentations via SEC EDGAR; Federal Reserve Board, final capital rules fact sheet
+(10 December 2026), as in Andra Markets 2026-186.
+
+7.0 Valuation
+GS 11.0x;
+LAZ 28.4x
+
+The banks are cheaper than their advisers
+
+On nine months of earnings annualised, Goldman trades at 11.0 times and 2.4 times tangible book for
+an 18.7% return on equity in the third quarter; Morgan Stanley at 12.7 times and 3.1 times tangible
+book for 22.6%. The boutiques are dearer on the same arithmetic: Evercore 14.1 times, Moelis 17.9,
+PJT 19.8 and Lazard 28.4, on earnings held down while it invests under its Lazard 2030 plan; it closed
+the purchase of Campbell Lutyens and launched Lazard CL on 2 November. Annualising flatters the
+banks and penalises the advisers, whose fourth quarter is usually their largest as deals close before
+year-end, so the true gap is smaller. But it runs the wrong way for the story the market tells. Investors
+pay more for advice than for the trading houses that win most of it, while marking down the advisers’
+shares for a deal cycle that their own revenue says is still rising.
+Exhibit 5. Price to earnings at the close of 23 December 2026, on nine-month 2026 earnings per share annualised
+(times)
+11.0x
+
+Goldman Sachs
+
+12.7x
+
+Morgan Stanley
+
+14.1x
+
+Evercore
+
+17.9x
+
+Moelis
+
+19.8x
+
+PJT Partners
+
+28.4x
+
+Lazard
+0.0x
+
+5.0x
+
+10.0x
+
+15.0x
+
+20.0x
+
+25.0x
+
+30.0x
+
+Sources: Yahoo Finance closes of 23 December; diluted EPS for the nine months to 30 September 2026 multiplied by 4/3, from the thirdquarter releases via SEC EDGAR (boutiques on their adjusted basis). Andra Markets arithmetic.
+
+Exhibit E. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+From 2026 high
+
+P/E, 9M ann.
+
+Dividend yield
+
+Goldman Sachs
+
+$815.61
+
+−7.2%
+
+−29.2%
+
+11.0x
+
+2.3%
+
+Morgan Stanley
+
+$167.72
+
+−5.5%
+
+−26.6%
+
+12.7x
+
+2.6%
+
+Evercore
+
+$277.34
+
+−18.5%
+
+−27.6%
+
+14.1x
+
+1.3%
+
+Moelis
+
+$44.70
+
+−35.0%
+
+−42.5%
+
+17.9x
+
+5.8%
+
+PJT Partners
+
+$129.57
+
+−22.5%
+
+−32.3%
+
+19.8x
+
+0.8%
+
+Lazard
+
+$34.05
+
+−29.9%
+
+−40.3%
+
+28.4x
+
+5.9%
+
+Sources: Yahoo Finance closes and dividends paid in the past twelve months; EPS as in Exhibit 5. Andra Markets arithmetic.
+
+7.5 What to Watch
+14 and 19 Jan
+decide it
+
+January sets the 2027 bar
+
+The next four weeks will test each part of the case. The full-year league tables in early January will
+show how much of the year’s announced volume the fourth quarter turned into completed deals.
+Morgan Stanley reports on 14 January and Goldman Sachs on 19 January, and their equities financing
+numbers will show whether hedge funds cut borrowing after the November volatility. The Fed meets
+on 26-27 January after two hikes since September, and the boutiques report from late January, when
+the deals announced since October start to turn into fees.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WALL STREET’S DEALMAKERS IN 2026
+
+5 OF 6
+
+Q4 is the
+boutiques’ quarter
+
+a strong Q4
+would lower the
+advisers’ P/E
+
+Exhibit F. The calendar for Wall Street’s dealmakers
+
+Date
+
+Event
+
+Why it matters
+
+early Jan
+
+LSEG and Dealogic full-year M&A and fees
+
+the year’s final volume and fee tables
+
+14 Jan
+
+Morgan Stanley fourth quarter
+
+wealth flows and the equities run-rate
+
+19 Jan
+
+Goldman Sachs fourth quarter
+
+the backlog, financing after a volatile November
+
+26-27 Jan
+
+FOMC
+
+a third hike would weigh on deal financing
+
+late Jan to Feb
+
+Boutique results
+
+whether fourth-quarter closings lift fees
+
+H1 2027
+
+OpenAI listing (reported)
+
+the next giant fee and wealth inflow
+
+Sources: Morgan Stanley and Goldman Sachs investor-relations calendars as cited in Andra Markets 2026-186; Federal Reserve;
+Business Insider via Andra Markets 2026-197. Boutique dates follow each firm’s usual schedule and are not yet announced.
+
+8.0 Our Reading
+prefer GS
+
+what would
+change it
+
+Own the franchise, not the cycle
+
+2026 was the year the dealmakers’ business came back and their shares did not follow. The deals were
+large, the listings were the largest ever, and Goldman Sachs led the league tables in both. The market
+has priced three risks: a Fed still raising rates, which makes deals harder to finance; an equities trading
+boom that rests on hedge-fund borrowing; and a third-quarter pause in mega-deals that the fourth
+quarter has only partly reversed. We prefer Goldman Sachs, which earns from every part of the cycle
+and trades at 11 times, to Morgan Stanley, the better business at a higher multiple. Among the advisers,
+Evercore has the earnings to justify its price; Lazard’s rerating needs Lazard CL to deliver. Moelis and
+PJT, at or near their lows of the year and paying out most of what they earn, are the cheapest way to
+own a 2027 recovery in sponsor deals, but only for investors who can wait for the fees to arrive.
+Two things would change this reading. A pause by the Fed in January, with the ten-year yield back
+below 5%, would ease financing for sponsors, who need to sell companies they have held for years,
+and that would help the boutiques more than the banks. And a fall in hedge-fund leverage, which the
+fourth-quarter results will show for the first time, would hit Goldman and Morgan Stanley hardest,
+because equities financing is now their largest single source of growth. The advisers are cheap if the
+cycle continues; the trading houses are cheap if it does not, and only Goldman is cheap on both counts.
+A third risk is political: a government that has loosened capital rules this year could tighten them again
+after a bad loss in prime brokerage.
+
+reading: record fees, falling shares. prefer goldman at 11x, which wins
+in either case; the boutiques need the 2027 cycle to arrive on time
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 earnings releases of Goldman Sachs (with its results presentation), Morgan
+Stanley (with its financial supplement), Evercore, Lazard, PJT Partners and Moelis (Form 8-K, Exhibit 99, via SEC EDGAR),
+Lazard’s Campbell Lutyens completion release (2 November), ICE’s MarketAxess completion 8-K (18 December) and the Marvell
+and NextEra merger filings, all read for the figures cited. Share prices are Yahoo Finance closes to 23 December, price only; price to
+earnings annualises nine-month EPS and understates the boutiques’ seasonal fourth quarter. Secondary, not checked against the
+original: LSEG’s first-half M&A data and league-table shares (Investment Executive, 3 July), Mergermarket’s year-to-date total, and
+the Wall Street Journal mega-deal count (The Daily Upside, 18 December), and the third-quarter M&A, KONE and capital-rule
+figures carried from Andra Markets 2026-186 and 2026-197. Data providers count M&A differently and their totals are not
+comparable with each other. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. Goldman Sachs, Morgan Stanley, Evercore, Lazard, PJT Partners, Moelis, Intercontinental Exchange, Marvell
+Technology, NextEra Energy (SEC EDGAR); Federal Reserve Board; LSEG Data & Analytics; Mergermarket; Investment Executive;
+The Daily Upside; Yahoo Finance; Andra Markets 2026-22, 2026-186, 2026-197, 2026-203, 2026-222 and 2026-285.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WALL STREET’S DEALMAKERS IN 2026
+
+6 OF 6
+
+risk: prime
+brokerage

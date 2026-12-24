@@ -1,6 +1,238 @@
 {
   "reports": [
     {
+      "slug": "2026-323-exchanges-and-market-infrastructure-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The Exchanges in 2026: Fear Was the Product, and It Sold Well",
+      "summary": "Four US exchanges rose 24% against 8% for the S&P 500 on record volume, after a June scare over new rivals. Results, data, prediction markets, 23-hour trading and valuation; we prefer ICE at 21.6 times.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-322-wall-street-dealmakers-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Wall Street's Dealmakers in 2026: The Fees Came Back, the Buyers Did Not",
+      "summary": "Goldman and Morgan Stanley lost 7% and 6% in a record year for deals; the four advisory boutiques fell 27%. Fees, trading, wealth, capital rules and valuation; we prefer Goldman at 11 times earnings.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-321-medical-technology-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Medical Technology in 2026: Procedures Grew, the Shares Did Not",
+      "summary": "Device stocks fell 8.1% in 2026 while health care rose 16.1%. Procedures grew, but Boston Scientific cut its guide four times and Insulet halved. We prefer Medtronic and BSX at 15x; Intuitive at 40x.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-320-shale-banked-the-war",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Shale Banked the War: US Producers Enter 2027 Cheaper Than the Majors",
+      "summary": "WTI $81.29 on 23 Dec (+41.6%); 2026 spot avg $87. US output 14.19 mb/d, oil rigs 476. Shale five +28.4% vs majors +34.5%, FCF yields 8-14%. Debt and deals over drilling; we prefer EOG, ConocoPhillips.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-319-us-restaurants",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Coffee Up, Burgers Down: The US Restaurant Chains Into 2027",
+      "summary": "Starbucks' US comps rose 7.7% as McDonald's fell 0.2%; Darden raised its low end to $11.20 on 18 Dec. Value now buys traffic from low-income diners. We prefer Darden at 21.6x to Starbucks at 32.9x.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-318-casinos-and-macau",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Fuller Floors, Smaller Bets: Macau, Las Vegas and the Gaming Shares Into 2027",
+      "summary": "Macau GGR fell 11.0% in November, a sixth straight fall, as visitors rose 4.2%; the Strip is up 3.2% on flat crowds. LVS -45.9% in 2026; at about 7x EBITDA with a 4.1% yield it is our pick over online betting.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-317-qualcomm-and-arm-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Qualcomm and Arm in 2026: One Loses Apple, the Other Starts Making Chips",
+      "summary": "Qualcomm's handset revenue fell 26% in Q4 as Apple uses its own modems; it guides Q1 down 12% and targets $5bn from data centres. Arm grew 27% and is launching its own chip. QCOM -4.0%, ARM +71.6%.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-316-analog-and-auto-chips-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Analog and Auto Chips in 2026: The Upcycle Arrived, the Guides Went Flat",
+      "summary": "Analog chipmakers rose 39.6% in 2026, the same as the AI chips, after doubling by June. Sales grew 11-42% and capex fell, but guides went flat. We prefer NXP and ADI; TI at 28x is fair.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-315-adobe-after-the-quarter",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Adobe After the Quarter: A 3% Guide and a Share at Seven Times Earnings",
+      "summary": "Adobe beat its Q4 guide (revenue $6.87bn, +11%) but guided FY27 ARR about +3% and Creativity flat; EPS +15% rests on buybacks. Shares $205.06, -41.4% in 2026, at 7.3x guided EPS.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-314-us-defence-primes-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "US Defence Primes in 2026: Record Order Books, a Budget That Never Passed",
+      "summary": "Lockheed is up 28.3% and the five US primes 10.0% in 2026 after a rally, a rout and a recovery. Backlogs top $1 trillion and the FY27 budget is on a CR to 19 March; we prefer munitions: LMT and RTX.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-313-the-cac-40-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The CAC 40 in 2026: A Third Year Behind Europe, With Luxury as the Anchor",
+      "summary": "The CAC 40 is up 2.5% in 2026, 8.3 points behind the STOXX 600: luxury cost it about 600 points, the budget crisis took the autumn, and at 13.4x forward its discount only tracks the OAT spread.",
+      "tags": [
+        "equities",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-312-simandou-arrives",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Simandou Arrives as China Steps Back: Iron Ore Ends 2026 Near a Four-Year Low",
+      "summary": "Iron ore $85.75 (SGX) on 23 Dec, near a four-year low; China steel -3.1%, property starts -24.8%, ports 176.7 Mt; Simandou ramps. BHP +27.1%, FMG -38.6%. We see $78-92 in H1 2027.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-311-israel",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Israel in 2026: The Index Held, the Shekel Turned",
+      "summary": "TA-35 +16.8% (+11.3% in dollars) through an Iran war and an election; the shekel lost 16% since June and the BoI paused at 3.25%. We prefer shekel bonds and the big banks and would hedge the dollar.",
+      "tags": [
+        "equities",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-310-south-east-asia",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Cheap for a Reason: South-East Asia's Markets in 2026",
+      "summary": "Jakarta fell 40% and Vietnam 10% despite its upgrade; only Thailand rose. A strong dollar, US tariffs and Indonesia's fiscal doubts set prices. We prefer Indonesian bonds, Thailand and Malaysia.",
+      "tags": [
+        "equities",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-309-the-krone-rose-with-oil-the-krona-fell-with-rates",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The Krone Rose With Oil, the Krona Fell With Rates: Nordic Markets in 2026",
+      "summary": "Krone +11.2% against the euro, krona -3.9%. Norges Bank at 4.50%, the Riksbank at 2.00%, below the ECB all year. Oslo +29% on Equinor's +62%; Novo -16% and salmon prices lower.",
+      "tags": [
+        "fx",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-308-hungary-now-borrows-for-less-than-poland",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Hungary Now Borrows for Less Than Poland: Central Europe's Currencies and Markets in 2026",
+      "summary": "Forint +5.1% against the euro, zloty -4.9%. Hungary's 10y yield fell to 5.44% as Poland's rose to 6.18%. NBP on hold at 3.75%, MNB cut to 5.50%, CNB hiked to 4%; WIG20 +29%. We prefer the forint and Polish banks.",
+      "tags": [
+        "fx",
+        "rates",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-307-munis-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Munis in 2026: A Record Supply Year Ends on Sale",
+      "summary": "Muni index -1.66% in 2026 after September's rout and December tax-loss selling; 10y AAA 3.59%, 72% of Treasuries; 7.55% pre-tax value at the top rate; near-record supply; credit sound, hospitals weak.",
+      "tags": [
+        "rates",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-306-btps-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "BTPs in 2026: Cheaper Than France, Dearer Than a Year Ago",
+      "summary": "10y BTP 4.32%, 107bp over Bunds and 38bp under France; the spread was 64bp in Feb and 126 in Oct. Deficit 2.9% in 2026, 3.4% in the 2027 budget; EUR41.7bn of retail BTPs; foreigners and banks buying.",
+      "tags": [
+        "rates",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-305-priced-past-the-dots",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Priced Past the Dots: The Fed Into 2027, Warsh's Committee and What the Futures Expect",
+      "summary": "Fed funds futures price 2.5 hikes to 4.77% by Sep 2027, above the 4.6% median dot, and 86% odds of a January hike. The real rate is 0.7% vs a neutral 1.4%. We see hikes in January and March, then a hold.",
+      "tags": [
+        "rates",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-304-a-4-3-quarter-a-0-8-nowcast",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "A 4.3% Quarter, a 0.8% Nowcast: The US Economy in 2026 and What Forecasters Expect for 2027",
+      "summary": "US GDP grew 4.3% in Q3 (third estimate, 23 Dec) and AI capex gave 47% of growth, but GDPNow puts Q4 at 0.8%, payrolls are flat and core PCE is 3.4%. Forecasters see 2-2.4% in 2027; we see 1.5%.",
+      "tags": [
+        "macro",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-303-upgraded-and-still-hiking",
       "date": "2026-12-22",
       "type": "research",

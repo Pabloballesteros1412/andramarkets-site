@@ -1,0 +1,807 @@
+Andra Markets · Global Markets Research
+FX · Central Europe
+
+Thematic Research
+Report No. 2026-308 · Thursday, 24 December 2026
+
+Analysis · Poland, Hungary and the Czech Republic at year-end
+
+Hungary Now Borrows for Less
+Than Poland: Central Europe’s
+Currencies and Markets in 2026
+The forint has gained 5% against the euro this year and the zloty has lost 5%, the reverse
+of what most forecasts expected in January. A change of government in Budapest, a 7%
+deficit and a fight over the central bank in Warsaw, and a Czech National Bank that has
+raised rates twice did the sorting. This report reads the currencies, the central banks, the
+bonds, Warsaw’s banks and the budgets.
+Global Markets Research · FX Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The zloty closed at 4.4377 per euro on Wednesday 23 December, 4.9% weaker
+13 Apr:
+forint +3.8%
+
+this year and 13.4% weaker against the dollar; the forint closed at 366.52, 5.1% stronger against the
+euro, and the koruna at 24.43, 0.8% weaker. Hungary voted out Viktor Orbán in April, the forint rose
+3.8% the next day, and the central bank cut four times to 5.50%. Poland runs a deficit of about 7% of
+GDP, lost a notch at Moody’s and is fighting over its central bank governor; the NBP has cut only
+once, to 3.75%. Hungary’s ten-year yield fell from 6.89% to 5.44% between December and November
+while Poland’s rose from 5.21% to 6.18%. The WIG20 is up 29.3% anyway. Our reading: own the
+forint for carry and Polish banks for earnings, keep the zloty underweight until the budget and the NBP
+fight are settled, and expect the CNB to hold.
+EUR/PLN, 23 Dec
+
+EUR/HUF, 23 Dec
+
+Policy rates: NBP / MNB / CNB
+
+close
+
+close
+
+4.4377
+
+366.52
+
+3.75 / 5.50 / 4.00%
+
++5.2% in 2026; zloty
+−4.9%
+
+−4.9% in 2026; forint
++5.1%
+
+one cut / four cuts / two hikes
+
+forint +5.1%
+zloty −4.9%
+
+HU 10y
+below PL
+since May
+
+10-year yield, Nov: PL /
+HU
+
+6.18 / 5.44%
+Dec 2025: 5.21 / 6.89%
+
+Exhibit 1. The zloty, the forint and the koruna against the euro in 2026 (value in euros, 31 December 2025 = 100)
+Forint 105.1
+
+Koruna 99.2
+
+a ten-point
+gap in
+one year
+
+Zloty 95.1
+
+12 Apr: Orbán out
+
+110.0
+107.5
+105.1
+105.0
+
+9 Mar:
+war; forint
+at 394.71
+
+102.5
+100.0
+
+99.2
+
+97.5
+95.1
+95.0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Oct 2026
+Andra Markets
+
+Source: Yahoo Finance daily closes (EURPLN=X, EURHUF=X, EURCZK=X), 31 December 2025 to 23 December 2026. A rise is a
+stronger currency. Rebasing is Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HUNGARY BORROWS FOR LESS THAN POLAND
+
+1 OF 6
+
+1.0 Three Currencies, Three Stories
+348.46 on
+16 Jun:
+the high
+
+One rose, one fell, one sat still
+
+The three currencies began the year together and ended it ten points apart. The forint had the most
+eventful year. War with Iran pushed it to 394.71 per euro on 9 March, its weakest close of 2026, as oil
+jumped and investors sold the region’s highest-yielding and most politically exposed currency. Then
+came the election of 12 April: the forint rose 3.8% on Monday 13 April, to 361.56, and kept climbing
+to 348.46 on 16 June, its strongest since September 2021. It closed at 366.52 on Wednesday. The zloty
+went the other way, slowly: it held between 4.20 and 4.30 until August, then weakened in steps to
+4.4780 on 11 December, its weakest close since 2023. The koruna, as usual, barely moved. Against the
+dollar all three lost ground, the zloty 13.4%, the koruna 9.7% and the forint 4.2%, because the euro
+itself fell 8.9% against the dollar (Andra Markets 2026-194).
+
+1.5 What Carry Paid
+HUF +9.2%
+PLN −3.3%
+CZK +0.7%
+
+The forint paid twice
+
+For a euro investor the forint paid twice, once in spot and once in interest. A position that borrows
+euros near the ECB’s deposit rate and holds forints at the MNB’s base rate has returned 9.2% this year
+on our arithmetic, against 3.3% lost on the same trade in zlotys and 0.7% earned in korunas. The
+interest gap narrowed, from 4.5 points to 2.75 in Hungary and from 2.0 to 1.0 in Poland, as the MNB
+cut and the ECB hiked three times (Andra Markets 2026-276). That is the risk for 2027: the forint’s
+cushion is thinner, and it now depends on Budapest keeping its promises to Brussels.
+
+2.0 Three Central Banks
+MNB: 6.50
+→ 5.50%
+
+daily swing:
+HUF 0.37%
+PLN 0.19%
+CZK 0.09%
+
+A cutter, a hiker and one that hesitates
+
+This year the region’s central banks went three ways. The Magyar Nemzeti Bank, which had held at
+6.50% since September 2024, cut to 6.25% on 24 February and then three times in a row in the
+summer, on 23 June, 21 July and 25 August, to 5.50%, as inflation fell to 1.2% in July, the lowest since
+January 2017. It has held four times since, unanimously on 15 December. The Czech National Bank
+went the other way: with core inflation rising, it raised its two-week repo rate from 3.50% to 3.75% in
+June and to 4.00% on 5 November, by four votes to three, and held 7-0 on 17 December. The National
+Bank of Poland cut once, to 3.75% in March, and has held for nine months while the ECB hiked three
+times. Its governor, Adam Glapiński, put the chance of a hike at 50% after the hold of 2 December, but
+cited slower growth and weak wages.
+
+CNB: 3.50
+→ 4.00%
+
+Exhibit 2. Policy rates of the NBP, the MNB, the CNB and the ECB since January 2025 (%, weekly)
+MNB base rate
+
+NBP reference rate
+
+CNB 2W repo
+
+ECB deposit rate
+
+7.0%
+6.0%
+5.5%
+
+5.0%
+
+ECB up, NBP
+flat: the gap
+shrank to 1pt
+
+4.0%
+3.8%
+
+4.0%
+3.0%
+
+2.8%
+
+2.0%
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: MNB press releases; CNB repo-rate history; ECB Data Portal (deposit facility rate); NBP decisions as reported by the NBP’s
+statements quoted in the press (the NBP site could not be reached). Effective dates.
+
+2.5 Inflation
+PL CPI 3.1%,
+HICP 3.7%
+
+Low in Budapest, sticky in Prague, capped in Warsaw
+
+Inflation explains only part of the split. Poland’s consumer prices rose 3.1% in the year to November
+on the flash estimate, inside the NBP’s 1.5-3.5% band, but the harmonised measure is 3.7% and Mr
+Glapiński said inflation would exceed 4% in the first half of 2027 if the government’s energy price
+support ended. Hungary’s inflation was 2.2% in November, with core at 2.1%, helped by price-margin
+caps that are now being lifted; the MNB expects 1.7% on average this year and 3.6% in 2027, touching
+4% by mid-year, and adopts a 2.5% target from 2028. The Czech number is the one that worries its
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HUNGARY BORROWS FOR LESS THAN POLAND
+
+2 OF 6
+
+MNB sees
+3.6% in 2027
+
+central bank: headline inflation is 2.4%, but core rose to 3.3% in November and services to 4.7%, with
+an 11% rise in the minimum wage due in January.
+Exhibit A. The three central banks in 2026
+
+Central bank
+
+Rate, endMoves in 2026
+2025
+
+Rate
+Latest decision
+now
+
+Next
+
+NBP (Poland)
+
+4.00% −25bp on 4 Mar
+
+3.75% hold, 2 Dec
+
+January
+
+MNB (Hungary)
+
+6.50% −25bp: 24 Feb, 23 Jun, 21 Jul,
+25 Aug
+
+5.50% hold, unanimous, 15
+Dec
+
+January
+
+CNB (Czech
+Rep.)
+
+3.50% +25bp: June; 5 Nov (4-3)
+
+4.00% hold 7-0, 17 Dec
+
+February
+
+ECB (reference)
+
+2.00% +25bp: June, Sept, Dec
+
+2.75% hike, 17 Dec
+
+February
+
+Sources: MNB press releases of 24 February, 23 June, 21 July, 25 August and 15 December 2026; CNB Board decision of 5 November
+and repo-rate history, and Reuters via Yahoo Finance for the 17 December vote; NBP statements as reported by the Warsaw Business
+Journal and Pekao Research; ECB (Andra Markets 2026-276). ‘Next’ dates are the banks’ calendars as published.
+
+Exhibit 3. Harmonised consumer-price inflation in Poland, Hungary and the Czech Republic since January 2024 (% a
+year)
+Poland
+
+Hungary
+
+Czech Republic
+
+6.0%
+
+4.0%
+
+3.7%
+
+Hungary:
+1.6% in July
+
+2.6%
+2.0%
+
+2.0%
+
+0.0%
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: Eurostat HICP (2025 = 100) via FRED (CP0000PLM086NEST, CP0000HUM086NEST, CP0000CZM086NEST), monthly to
+November 2026; annual rates are Andra Markets arithmetic. National CPI measures, which the central banks target, differ: Poland 3.1%,
+Hungary 2.2%, Czech Republic 2.4% in November.
+
+3.0 The Bonds Changed Places
+PL 10y
++97bp
+
+PL − Bund:
+288bp
+
+Budapest below Warsaw
+
+The clearest verdict of the year is in the bond market. In December 2025 Hungary paid 1.68 points
+more than Poland to borrow for ten years. By May the two had crossed, and in November Hungary’s
+ten-year yield averaged 5.44% against Poland’s 6.18%, a gap of 74 basis points the other way.
+Hungary’s yields fell 145 basis points from December, on rate cuts, a new government and the
+prospect of EU money; Poland’s rose 97, more than the Bund’s 49, as the ECB hiked and the deficit
+stayed at about 7% of GDP. Czech yields rose 59 basis points to 5.24%, close to Hungary’s. Poland
+now pays 288 basis points over Germany, against 240 a year ago. The rating agencies have followed:
+Moody’s cut Poland to A3 on 18 September, its lowest rating from that agency since 2002, and S&P
+moved its outlook to negative on 6 November and cut the local-currency rating to A-; Fitch has had
+Poland on negative outlook since September 2025.
+
+HU 10y
+−145bp
+
+Exhibit 4. Ten-year government bond yields of Poland, Hungary, the Czech Republic and Germany since January
+2024 (%, monthly averages)
+Hungary
+
+Poland
+
+Czech Republic
+
+Germany
+
+7.0%
+6.2%
+
+6.0%
+
+5.4%
+5.2%
+
+5.0%
+4.0%
+
+3.3%
+
+3.0%
+2.0%
+
+Hungary: 7.13% in March, 5.44% in November
+
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: OECD long-term interest rates via FRED (IRLTLT01PLM156N, IRLTLT01HUM156N, IRLTLT01CZM156N,
+IRLTLT01DEM156N), monthly averages to November 2026. Spreads in the text are Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HUNGARY BORROWS FOR LESS THAN POLAND
+
+3 OF 6
+
+crossed
+in May
+
+3.5 Poland’s Budget, Defence and EU Money
+
+Borrowing for tanks and for everything
+else
+
+deficit
+~7% of GDP
+
+KPO: €42bn
+by August
+
+Poland’s problem is not the economy, which grew 3.5% in the third quarter, but the budget. President
+Karol Nawrocki signed the 2027 budget on 23 December, with a central-government deficit of PLN
+281.2 billion, while saying he did not endorse it; the general-government deficit is planned at about
+7.1% of GDP for a second year, public debt passed 60% of GDP in 2026, and interest costs rise to PLN
+107 billion next year. Defence takes PLN 198.1 billion, about 4.5% of GDP. Europe pays for part of it.
+Mr Nawrocki vetoed the law for the EU’s SAFE defence loans in March, but the government signed a
+€43.7 billion loan agreement anyway on 8 May and received €6.6 billion on 29 May. The recovery
+fund has paid about €42 billion of Poland’s €54.7 billion; the final €12.7 billion request was approved
+with one of 77 targets in dispute, and the press reports payment this month.
+
+SAFE:
+€43.7bn
+
+Exhibit B. The fiscal and political scorecard, December 2026
+
+Poland
+
+Hungary
+
+Czech Republic
+
+GDP growth, Q3
+(y/y)
+
+3.5%
+
+1.5%
+
+1.7%
+
+Budget deficit, plan
+
+~7.1% of GDP (2026, 2027)
+
+4.9% target for 2027
+
+loosening in 2027
+
+EU money
+
+SAFE €43.7bn; RRF €42bn paid
+
+RRF: 126 of 127 milestones
+met
+
+Ratings (latest move)
+
+Moody’s A3 (Sep); S&P neg. (Nov)
+
+outlooks improving
+
+stable
+
+Politics
+
+NBP governor: Tribunal vote put
+off
+
+Tisza: two-thirds since April
+
+Babiš
+government
+
+Next election
+
+parliament, autumn 2027
+
+2030
+
+2029
+
+Sources: Pekao Research; MNB (15 December); Reuters via Yahoo Finance; Notes from Poland; Pollar; European Commission; Polskie
+Radio; Commerzbank; bne IntelliNews; Polish Ministry of Finance; House of Commons Library.
+
+4.0 The Fight Over the NBP
+Tribunal
+vote: not
+in December
+
+The zloty’s autumn slide coincided with a fight between the government and the central bank. In
+October a parliamentary committee recommended that Mr Glapiński be brought before the State
+Tribunal, which would suspend him; the coalition disputes a Constitutional Tribunal ruling that such a
+vote needs a three-fifths majority. Speaker Włodzimierz Czarzasty said on 1 December that the vote
+would not take place in December. Prime Minister Donald Tusk also refused for weeks to countersign
+four board nominations, leaving the board short of its legal minimum. Commerzbank links the zloty’s
+fall against the euro to this stand-off (Andra Markets 2026-194), and the governor said on 3 December
+that market pressure on the currency would not drive the Council’s decisions. His term runs to June
+2028, past the election due in the autumn of 2027.
+
+4.5 Hungary After Orbán
+141 of
+199 seats
+
+Banks, retailers and Orlen
+
+None of this hurt Polish shares. The WIG20 closed at 4,116.81 on Wednesday, 29.3% above its 2025
+close of 3,184.02, and the broad WIG is up 34.4% at 157,630; with dividends the WIG20 total-return
+ETF has made 35.1%. In dollars the gain shrinks to 14.0% on the iShares MSCI Poland fund, because
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+term ends
+June 2028
+
+Priced for reform, waiting for the money
+
+Péter Magyar’s Tisza won the election of 12 April with 53.2% of the list vote and 141 of 199 seats, a
+two-thirds majority, and he has been prime minister since May. The Commission’s preliminary
+assessment in November found 126 of 127 recovery-plan milestones met, but Commerzbank notes that
+‘actual inflow has still been lagging’. The government promises a deficit of 4.9% of GDP next year
+and below 3% by 2030, and talks of joining the euro early in the next decade. Hungary’s problem is
+now the reverse of Poland’s: the politics have been priced, and the economy, with growth of 1.5% and
+inflation set to double next year, has to deliver.
+
+5.0 Warsaw Did Not Mind
+WIG20
+3,184 →
+4,117
+
+A governor, a tribunal and a board one short
+
+HUNGARY BORROWS FOR LESS THAN POLAND
+
+4 OF 6
+
+euro entry:
+2030-2032?
+
+of the zloty. Budapest’s BUX is up 31.3%, led by MOL, the oil refiner, up 65.6%. The Warsaw leaders
+were consumer names: Allegro, the online marketplace, has gained 143.4%, Pepco 63.7% and LPP, the
+clothing retailer, 55.8%, while Orlen rose 29.7% on refining margins. The losers were KGHM, down
+16.0% as copper fell from its October high, and Dino, the grocer, down 9.6%.
+
+in dollars:
++14.0%
+
+Exhibit 5. Selected Warsaw, Budapest and Prague stocks and indices in 2026 (% price change in local currency, to
+23 December)
+Allegro
+MOL
+Pepco
+LPP
+mBank
+ING Bank Śląski
+BUX (Budapest)
+Orlen
+WIG20 (Warsaw)
+CD Projekt
+Millennium
+PKO BP
+Budimex
+Pekao
+OTP Bank
+Erste (Prague line)
+ČEZ
+Dino
+Komerční banka
+KGHM
+
+−1.6%
+−9.6%
+−14.2%
+−16.0%
+
+−25.0%
+
+0.0%
+
++38.1%
++33.6%
++31.3%
++29.7%
++29.3%
++28.2%
++25.1%
++22.9%
++22.7%
++13.3%
++11.7%
++4.0%
+
++25.0%
+
++50.0%
+
++143.4%
+
++65.6%
++63.7%
++55.8%
+
++75.0%
+
+shops and
+banks up;
+copper down
+
++100.0%
+
++125.0%
+
++150.0%
+
+Sources: Yahoo Finance daily closes in local currency, 31 December 2025 (30 December for Warsaw and Budapest, which were closed on
+the 31st) to 23 December 2026; index closes for end-2025 from xyz.pl (WIG20) and Pénzcentrum (BUX). Price returns, dividends
+excluded. Erste is its Prague listing. Andra Markets arithmetic.
+
+Exhibit 6. Polish banks, the WIG20 and European banks in 2026 (31 December 2025 = 100)
+Polish banks 123
+
+WIG20 TR 135
+
+16 Nov:
++40%
+
+Europe banks 107
+140
+135
+
+130
+123
+
+120
+110
+
+107
+
+100
+90
+80
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes: equal-weighted basket of PKO BP, Pekao, mBank, ING Bank Śląski, Millennium, Alior and
+Handlowy (PLN); Beta ETF WIG20TR (total return, PLN); iShares STOXX Europe 600 Banks (EXV1, EUR). Andra Markets arithmetic.
+
+5.5 Polish Banks
+CIT 19% →
+30%
+
+The banks are the heart of the Warsaw market and the clearest test of the rate story. An equal-weighted
+basket of seven listed lenders has risen 23.1% this year, against 6.9% for the STOXX Europe 600
+Banks ETF, though it is 12% below its peak of 16 November. Their corporate tax rose from 19% to
+30% in January, falling to 26% in 2027 and 23% in 2028, and sector profits in the first ten months fell
+about 9% to PLN 36.6 billion; yet net interest income set a monthly record above PLN 10 billion in
+October. PKO BP, the largest, earned PLN 8.22 billion in nine months, after PLN 1.1 billion of
+provisions for Swiss-franc mortgages, with a return on equity of 19.0%, a Tier 1 ratio of 15.28% and
+loans up 15.3%. A rate held at 3.75% while Europe hikes is good for Polish bank margins, and a hike
+would be better still.
+
+6.0 Our Reading
+EUR/PLN
+4.40-4.55
+by June
+
+Higher tax, higher profits anyway
+
+Paid to wait in Budapest, not yet in Warsaw
+
+Central Europe in 2026 rewarded politics that cut risk and punished budgets that added it; we expect
+the same sorting in 2027, with less room on Hungary’s side. We keep the forint for carry, but with a
+smaller gap over euro rates and inflation set to double, we expect EUR/HUF to hold a 355-370 range
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HUNGARY BORROWS FOR LESS THAN POLAND
+
+5 OF 6
+
+PKO ROE
+19.0%
+
+rather than break lower, and we would add only on a confirmed transfer of EU funds. We stay
+underweight the zloty: the NBP is unlikely to hike before the second quarter, the deficit will not fall
+before the election and the governor’s fate is unresolved; we see EUR/PLN at 4.40-4.55 by June. The
+koruna is the region’s anchor, and we expect the CNB to hold at 4.00%. We prefer the Polish banks to
+the wider WIG20, and would buy Hungarian bonds above 6%.
+Exhibit C. Central Europe into mid-2027: desk scenarios from Wednesday’s closes
+
+EUR/HUF, endQ2
+
+Trigger
+
+55% 4.40-4.55
+
+355-370
+
+deficits as planned; NBP holds
+
+Poland’s risk premium jumps
+
+25% 4.60-4.75
+
+365-380
+
+Tribunal vote; rating cut; NBP
+paralysis
+
+Relief: NBP settled, EU
+money in
+
+20% 4.25-4.35
+
+345-360
+
+board filled; deficit cut; HU
+funds paid
+
+Scenario
+
+Odds
+
+Slow sorting: forint holds,
+zloty drifts
+
+EUR/PLN, endQ2
+
+Source: Andra Markets FX Strategy Desk. Ranges and odds are the desk’s judgement, not market pricing.
+
+Exhibit D. The calendar for Central Europe
+
+Date
+
+Event
+
+What to watch
+
+Early Jan
+
+Polish, Czech and Hungarian December inflation
+
+Hungary’s rise as the margin caps go
+
+January
+
+NBP decision and press conference
+
+the governor’s 50% hike odds
+
+Late Jan
+
+MNB decision
+
+first test of the 2027 inflation path
+
+Early Feb
+
+ECB decision
+
+a fourth hike narrows every carry gap
+
+Q1
+
+Sejm vote on Mr Glapiński and the State Tribunal
+
+suspension; the board’s quorum
+
+Q1
+
+EU recovery-fund payments to Hungary
+
+the first large inflow
+
+Sources: NBP; MNB; CNB; ECB; the Sejm and the European Commission as reported by the press; Andra Markets 2026-194 and 2026276.
+
+reading: the forint for carry, the polish banks for earnings, the zloty
+underweight until warsaw settles its budget and its central bank; the
+koruna stays the anchor
+Methodology and Source Notes
+Method. Exchange rates and share prices are Yahoo Finance daily closes to 23 December 2026, measured from 31 December 2025
+(30 December for the Warsaw and Budapest indices, whose year-end closes come from xyz.pl and Pénzcentrum). MNB and CNB rates
+and Hungarian data are from the two central banks; the ECB deposit rate from the ECB Data Portal; bond yields (OECD) and HICP
+(Eurostat) via FRED. NBP decisions and Polish CPI and GDP, Czech inflation detail and the 17 December vote, Polish budget, SAFE
+and recovery-fund figures, ratings, the Hungarian election and EU milestones, bank-sector profits and the NBP dispute are secondary
+sources as named; PKO BP data are the bank’s own. Carry returns are Andra Markets arithmetic; scenarios are the desk’s judgement.
+Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. Magyar Nemzeti Bank; Czech National Bank; ECB; Eurostat, OECD and FRED; Yahoo Finance; PKO Bank
+Polski; European Commission; Pekao Research; Notes from Poland; Polskie Radio; Commerzbank; Reuters; Andra Markets 2026194, 2026-265 and 2026-276.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HUNGARY BORROWS FOR LESS THAN POLAND
+
+6 OF 6
+
+EUR/HUF
+355-370

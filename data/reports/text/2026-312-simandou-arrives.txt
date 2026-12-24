@@ -1,0 +1,864 @@
+Andra Markets · Global Markets Research
+Commodities · Iron Ore
+
+Thematic Research
+Report No. 2026-312 · Thursday, 24 December 2026
+
+Commodities · Iron ore and the big miners, closes of Wednesday 23 December
+
+Simandou Arrives as China
+Steps Back: Iron Ore Ends 2026
+Near a Four-Year Low
+Iron ore held above $100 for most of the year and fell in the last quarter, to its lowest since
+November 2022, as China made less steel, port stocks swelled and Guinea’s new mine
+began to ship. This report covers the price, China’s steel and property, Simandou, port
+stocks, BHP, Rio Tinto, Vale and Fortescue, the Australian dollar and 2027.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Singapore’s January iron ore contract closed at $85.75 a tonne on 23 December,
+Jan-Nov avg
+≈ $103,
+flat on 2025
+
+a day after touching $84.50, its weakest since November 2022; the spot 61% index fell to $86.90 on 14
+December, more than 20% below its May peak. The year’s average was not weak, about $103 to
+November, the same as 2025: the damage is in the fourth quarter. China made 3.1% less steel in eleven
+months, property investment fell 22.1% and port stocks reached 176.7 million tonnes, while Simandou
+ran at 10 million tonnes a year and Fortescue built 15 million tonnes of unsold stock before settling
+with China’s state buyer on 24 December. The shares split on copper: BHP is up 27.1%, Fortescue
+down 38.6%. We expect $78-92 in the first half of 2027 and prefer the lowest-cost, most diversified
+producer.
+SGX iron ore, Jan
+contract, 23 Dec
+
+China crude steel, JanNov
+
+$85.75
+
+864.0 Mt
+
+$84.50 on 22 Dec, lowest
+since Nov 2022
+
+−3.1% y/y; November
+−2.9% (NBS)
+
+Port stocks, 17 Dec
+
+BHP v Fortescue, 2026
+
+176.7 Mt
+
++27.1%
+
++0.6% on the week
+(Mysteel)
+
+against −38.6%, Sydney
+closes
+
+SGX $84.50
+22 Dec: low
+since Nov 2022
+
+BHP +27.1%
+FMG −38.6%
+
+Exhibit 1. Iron ore, 62% Fe CFR China, front-month futures since January 2025 ($ per tonne), with the Australian
+dollar’s change against the US dollar below (%)
+IRON ORE 62% FE, FRONT MONTH (R1) 89.5
+
+May: $111
+the year’s
+high
+
+115.0
+
+$111.42, mid-May
+
+110.0
+105.0
+100.0
+95.0
+90.0
+89.5
+
+$89.55 on 16 Dec, a two-year low
+AUD/USD, % change since 2 January 2025
+
+10%
+
+AUD −2.9%
+in 2026
+
+0%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+CME VIA YAHOO FINANCE, DAILY, 02JAN2025-16DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (TIO=F), CME iron ore 62% Fe (TSI) front-month futures, which settle on the average of the month, 2 January
+2025 to 16 December 2026, the last day Yahoo publishes; Yahoo Finance (AUDUSD=X) for the lower panel, Andra Markets arithmetic.
+The averaging smooths the series: the spot index was $86.90 on 14 December (Platts, via Reuters).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+IRON ORE IN 2026
+
+1 OF 6
+
+1.0 The Price: A Good Year Until October
+Q2 avg $105
+Q3 avg $97
+(Platts 61%)
+
+Average flat, exit weak
+
+Iron ore’s 2026 was better than its ending. The IMF’s monthly price averaged $102.74 a tonne from
+January to November, almost exactly the $103.36 of the same months of 2025, and it peaked in May at
+$111.63, when costlier freight and fuel from the Gulf war lifted the cost floor and China imported
+briskly. Rio Tinto puts the 61% index at an average of $105 in the second quarter and $97 in the third,
+in a narrow band. The break came in October: the monthly price fell to $94.31 and $93.42 in
+November, the futures dropped below $90 in mid-December, and the spot index fell 2.1% to $86.90 on
+14 December, its lowest since November 2022, Reuters reported. Singapore’s January contract touched
+$84.50 on Tuesday and closed at $85.75 on Wednesday, while Dalian’s most-traded contract rose 1.2%
+to 626.5 yuan. Australia’s Office of the Chief Economist puts the fourth-quarter average at about $90,
+$6 below the third.
+
+Q4 to date
+≈ $90 CFR
+
+Exhibit A. Iron ore’s 2026 in eight prices ($ per tonne, CFR China)
+
+Date or period
+
+Price Measure
+
+What moved it
+
+31 Dec 2025
+
+107.13 CME front month
+
+year-end
+
+Q1 2026
+May
+Q3
+
+106 → 99 (H1) Platts 61%, start-end H1
+111.63 IMF monthly
+
+Feb dip, Simandou’s first sales
+the year’s high; war lifts fuel and freight
+
+97 Platts 61%, average
+
+steel demand −2% y/y (Rio)
+
+October
+
+94.31 IMF monthly
+
+property, mill losses
+
+14 Dec
+
+86.90 Platts 61% spot
+
+lowest since Nov 2022
+
+22 Dec
+
+84.50 SGX January, intraday
+
+port stocks 176.7 Mt
+
+23 Dec
+
+85.75 SGX January, close
+
+restocking hopes; CMRG talks end
+
+Sources: Yahoo Finance (TIO=F); Rio Tinto H1 2026 report and Q3 2026 operations review (Form 6-K); FRED (IMF, PIORECRUSDM,
+62% fines); Reuters via Business Recorder and Kitco for the December prices (secondary). The measures differ in grade and timing and
+are not strictly comparable.
+
+2.0 China: Less Steel, Fewer Buildings
+hot metal
+2.24 Mt/day,
+nine-month low
+
+Property in its fifth year down
+
+Demand fell where it matters most. China produced 864.01 million tonnes of crude steel in the first
+eleven months, 3.1% less than a year earlier, and 753.23 million tonnes of pig iron, 3.0% less, the
+statistics bureau said on 15 December; November’s 67.88 million tonnes were 2.9% lower. Property is
+the reason. Investment in real-estate development fell 22.1% in eleven months, and the floor space of
+new starts, which sets steel orders a year ahead, fell 24.8% (Andra Markets 2026-269 and 2026-290).
+Mills have been squeezed between weak steel prices and costly fuel: about a tenth were profitable from
+mid-September, Mysteel data show, and average daily hot-metal output at surveyed mills fell to 2.24
+million tonnes in the week to 17 December, a nine-month low. Exports softened the blow, running at
+122 million tonnes a year in the third quarter, Rio estimates, though they fell 1.4% in eleven months.
+Imports of ore still rose 2.8%, to about 1.17 billion tonnes, because domestic mines produced less after
+floods and safety inspections; November’s imports fell on a year for a third month.
+
+new starts
+−24.8%
+
+Exhibit 2. China’s property sector, January to November 2026 against a year earlier (%)
+Sales by floor area
+
+−14.6%
+
+Sales by value
+
+−14.7%
+
+Development investment
+
+−22.1%
+
+Funds for developers
+
+−22.5%
+−24.8%
+
+Floor space newly started
+Floor space completed
+
+starts and
+completions
+worst
+
+−13.0%
+
+Floor space under construction
+
+−27.7%
+
+−30.0%
+
+−25.0%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
+Source: National Bureau of Statistics of China, ‘Investment in Real Estate Development from January to November 2026’ (17 December
+2026). Floor space in square metres; investment, funds and sales in yuan.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+IRON ORE IN 2026
+
+2 OF 6
+
+3.0 Supply: Simandou Starts, Stocks Build
+SimFer mine
+92% built,
+end Nov
+
+A new basin and a full port
+
+The first new iron ore basin in a generation began to ship this year. Simandou’s first cargo left Guinea
+in December 2025, Rio Tinto made its first sales in April, and its SimFer mine reached a run-rate of
+about 10 million tonnes a year in the third quarter, when 2.2 million tonnes were shipped to China and
+11.1 million sat in the supply chain. At the end of November the mine was 92% built and the port 95%,
+Rio said on 14 December; it guides to 5-10 million tonnes of Simandou sales this year and
+20-30 million in 2027, with 60 million a year from the second half of 2028. The partner Winning
+Consortium and Baowu mine ships from the same railway, and analysts at CRU, Wood Mackenzie,
+Kpler and Macquarie put the project’s 2026 shipments at 28-31 million tonnes, Reuters reported.
+Meanwhile ore piled up at Chinese ports: 176.66 million tonnes on 17 December by Mysteel’s count,
+and 156.9 million on 4 December in SteelHome’s narrower survey, against 142.2 million a year earlier.
+Fortescue added to it: it expects to ship about 97 million tonnes in the half to December but sell only
+82 million.
+
+Rio 2027:
+20-30 Mt
+from Guinea
+
+Exhibit B. Simandou: from first cargo to 60 million tonnes
+
+When
+
+Milestone
+
+Source
+
+Dec 2025
+
+first shipment from Guinea; 2.3 Mt crushed in 2025
+
+Rio Tinto
+
+Q1 2026
+
+full rail commissioning; a fatality at Simandou in H1
+
+Rio Tinto
+
+April 2026
+
+first sales of SimFer ore in China
+
+Rio Tinto
+
+Q3 2026
+
+≈ 10 Mtpa run-rate; 4.4 Mt shipped in nine months
+
+Rio Tinto
+
+Oct 2026
+
+Guinea exports above 5 Mt in a month for the first time
+
+BIMCO (secondary)
+
+End Nov 2026
+
+SimFer mine 92% and port 95% complete
+
+Rio Tinto
+
+2027
+
+Rio guides to 20-30 Mt of sales (100% basis)
+
+Rio Tinto
+
+H2 2028
+
+SimFer at a 60 Mtpa run-rate; corridor built for 120 Mtpa
+
+Rio Tinto
+
+Sources: Rio Tinto Q3 2026 operations review (14 October), H1 2026 report and year-end investor update (14 December), Form 6-K;
+BIMCO via S&P Global. The 120 Mtpa corridor includes the Winning Consortium Simandou mine, which Rio does not operate.
+
+4.0 The Miners: Volumes Held, Costs Rose, Prices Fell
+
+BHP, Rio Tinto, Vale,
+Fortescue
+
+BHP WAIO
+$19.66/t,
+lowest cost
+
+The four largest seaborne producers kept their volumes and lost margin. BHP’s Western Australia Iron
+Ore mined a record 257 million tonnes in the year to June at a unit cost of $19.66 a tonne, still the
+industry’s lowest, and set mine and port records in the September quarter, but its realised price fell 9%
+to $76.27 a wet tonne (Exhibit 3). Rio Tinto’s Pilbara ran at its strongest first half since 2018, at $25.0
+a tonne, with diesel adding $1.1 a tonne this year. Vale produced 6% less in the third quarter after
+problems at Serra Norte, and a stronger real and fuel pushed its C1 cost up 12% to $23.1 and its all-in
+cost to $60.4; its third-quarter profit fell 53%. Fortescue had the hardest year: China Mineral
+Resources Group, the state buyer, restricted two of its products from July, its quarterly C1 cost rose to
+$21.98 a wet tonne, above its own guidance, and its hematite sold at $80, 82% of the index. BHP had
+settled with the buyer in April and Rio in October; Fortescue settled on 24 December, with no terms
+disclosed and its shipment guidance unchanged.
+
+FMG realised
+82% of index
+
+Exhibit 3. Iron ore unit cash costs: the last full period and the latest quarter or guidance midpoint ($ per tonne)
+Last full period
+30.0
+
+20.0
+
+Latest quarter or guidance midpoint
+25.0
+
+19.7
+
+24.2
+
+21.0
+
+23.1
+
+22.8
+
+FMG and BHP
+rising
+fastest
+
+22.0
+18.7
+
+10.0
+
+0.0
+
+BHP (WAIO)
+
+Rio Tinto (Pilbara)
+
+Vale (C1)
+
+Fortescue (C1)
+
+Sources: BHP (WAIO, FY26 actual, FY27 guidance midpoint), Rio Tinto (Pilbara, H1 2026 actual, 2026 guidance midpoint), Vale (C1,
+Q3 2026 actual, 2027 guidance midpoint) and Fortescue (hematite C1, FY26 and Q1 FY27 actual). Bases differ: BHP, Rio and Fortescue
+per wet tonne FOB; Vale’s C1 excludes third-party ore and freight.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+IRON ORE IN 2026
+
+3 OF 6
+
+Exhibit C. The four big producers: volumes, costs, prices and payouts
+
+BHP (WAIO)
+
+Rio Tinto (Pilbara)
+
+Vale
+
+Fortescue
+
+253-264 Mt FY27
+
+323-338 Mt 2027
+
+325-340 Mt 2027
+
+197-207 Mt FY27
+
+Last full-period cost
+
+$19.66/t FY26
+
+$25.0/t H1 26
+
+≈ $23.5/t 2026
+
+$18.74/wmt FY26
+
+Latest cost or guide
+
+$20.25-21.75
+
+$23.5-25.0
+
+$22.0-23.5 2027
+
+$21.98 Sep q
+
+Latest realised price
+
+$76.27/wmt Sep q
+
+$92.6/dmt H1
+
+$85.1/t Sep q
+
+$80/dmt Sep q
+
+172¢ FY26
+
+211¢ H1 26
+
+$1.7bn paid Q3
+
+A$1.08 FY26
+
+66%
+
+50%
+
+n.a.
+
+65%
+
+4.5% (ADR)
+
+5.9% (ADR)
+
+n.a.
+
+8.0%
+
+Share price, 23 Dec
+
+A$57.81
+
+A$147.82
+
+R$55.10
+
+A$13.52
+
+Change in 2026
+
++27.1%
+
++0.7%
+
+−23.4%
+
+−38.6%
+
+Volume guidance
+
+Latest dividend
+Payout ratio
+Trailing yield, 23 Dec
+
+Sources: BHP FY26 annual report (18 August) and Q1 FY27 operational review (20 October); Rio Tinto H1 2026 report, Q3 review and
+14 December update; Vale Q3 2026 results (29 October) and 1 December guidance, all Form 6-K on SEC EDGAR; Fortescue FY26
+results (20 August), 8 October and 24 December ASX releases. Vale’s full-period cost is its 2026 C1 estimate. BHP’s FY27 and Rio’s 2026
+cost guidance; Sep q is the September quarter. Yields: last two declared dividends over the 23 December close, Andra Markets arithmetic.
+
+5.0 Dividends and Shares: Copper Decided the Year
+BHP copper
+$7.01/lb,
++53%
+
+A 66-point spread
+
+The share prices tracked how much each company depends on iron ore. BHP, whose realised copper
+price rose 53% to $7.01 a pound in the September quarter and which approved the $8.7 billion first
+stage of Vicuña in Argentina with Lundin Mining on 3 December, is up 27.1% in Sydney, though
+14.6% below its 25 August high; it paid 172 cents a share for the year to June, the most in four years.
+Rio Tinto, which lifted its interim dividend 43% on copper and aluminium and plans to return about $2
+billion more from asset sales, is flat. Vale, for which iron ore is about 69% of 2026 EBITDA on its own
+estimate, is down 23.4% in São Paulo. Fortescue, the only pure ore producer of the four, is down
+38.6%, and its final dividend fell 23% to A$0.46; it rose as much as 5.8% to A$14.31 on Thursday
+after the China deal. Smaller and costlier producers fared worse: Mineral Resources is down 18.2%
+and Champion Iron, a Quebec high-grade exporter far from China, 70.9%.
+
+Vale: iron ore
+≈ 69% of
+EBITDA
+
+Exhibit 4. The four big iron ore producers and the S&P/ASX 200 in 2026 (31 December 2025 = 100, local currency),
+with the Australian dollar’s change below (%)
+BHP (R1) 127
+
+RIO TINTO (R1) 101
+
+VALE (R1) 77
+
+FORTESCUE (R1) 61
+
+ASX 200 (R1) 103
+
+BHP high, 25 Aug
+
+copper
+separates
+them
+
+140
+127
+
+120
+
+103
+101
+100
+
+80
+77
+61
+60
+
+AUD/USD, % change since 31 December 2025
+5%
+0%
+−5%
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (BHP.AX, RIO.AX, FMG.AX, VALE3.SA, ^AXJO, AUDUSD=X), 31 December 2025 to 23 December
+2026, Sydney trading days; Vale’s São Paulo close of the same or previous day. Price returns, dividends excluded.
+
+6.0 The Australian Dollar
+AUD −10.3%
+from the
+May high
+
+Rates hold it up, ore does not
+
+The Australian dollar closed at 0.651 US dollars on 23 December, 2.9% lower this year and 10.3%
+below its mid-May high of 0.7255, which came in the same week as iron ore’s. The Reserve Bank’s
+five hikes to 4.85% have not protected it, because the Federal Reserve has also raised rates (Andra
+Markets 2026-179); iron ore has removed the other support. The Office of the Chief Economist, in its
+December quarterly published on 21 December, forecasts the Australian 61% price at $86 FOB for
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+IRON ORE IN 2026
+
+4 OF 6
+
+2026 and $78 for 2027, and iron ore export earnings falling from A$103 billion in 2026-27 to A$77
+billion in 2030-31 in real terms. The ASX 200 is up 2.9%, held back by banks in a housing slump. For
+the miners a weaker currency is a cushion: BHP sets its cost guidance at 0.70 and Rio at 0.67, so each
+cent lower trims their costs in dollars.
+
+ore exports
+A$103bn
+FY27 (OCE)
+
+Exhibit 5. Price return of iron ore, the miners and the Australian dollar in 2026, to 23 December (%)
+BHP (Sydney)
+
++27.1%
+
+BHP (US ADR)
+
++26.4%
+
+S&P/ASX 200
+
++2.9%
+
+Rio Tinto (Sydney)
+
++0.7%
+
+Rio Tinto (US ADR)
+
+−2.2%
+
+Australian dollar
+
+−2.9%
+
+Iron ore, CME front month*
+
+−16.4%
+
+Mineral Resources (Sydney)
+
+−18.2%
+
+Vale (São Paulo)
+
+−23.4%
+
+Vale (US ADR)
+
+−25.3%
+
+diversified
+best, highfreight worst
+
+−38.6%
+
+Fortescue (Sydney)
+−70.9%
+
+Champion Iron (Sydney)
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Sources: Yahoo Finance daily closes in local currency, 31 December 2025 to 23 December 2026 (São Paulo from 30 December 2025).
+*CME front-month futures to 16 December, the last published day. Price returns, dividends excluded.
+
+7.0 Our Reading: 2027
+seaborne
+surplus 12 →
+23 Mt (S&P)
+
+BHP at $85:
+≈ $67/wmt
+realised
+
+More ore, less steel
+
+Next year has more ore and no more steel. Rio’s Simandou guidance alone adds about 17 million
+tonnes at the midpoints, Fortescue has 15 million tonnes of stock to sell, and S&P Global expects the
+seaborne surplus to almost double to 23 million tonnes, with an average price of $91.10; ING expects
+about $90 and the Australian government $78 FOB. BHP expects China’s steel output to plateau near 1
+billion tonnes, and property starts are still falling; India is the one growing buyer, but the Office of the
+Chief Economist expects its imports to rise only from 13 million tonnes this year to 19 million in 2027.
+The floor is cost: Mysteel puts the costliest tenth of supply at $83 and UBS says up to 170 million
+tonnes lose money below $90, so high-cost mines in Brazil, Canada and China should close as they did
+this autumn. We expect $78-92 a tonne in the first half of 2027, with a March stimulus the upside risk.
+We prefer BHP, the lowest-cost producer with the most copper, to Rio, whose Simandou ramp-up adds
+volume into a weak market, and both to Vale and Fortescue, which carry the most iron ore and the
+highest freight or cost risk. What would change our view is port stocks falling for several weeks. The
+risk is that China buys stock before the Lunar New Year and the price rallies into February.
+For the shares the arithmetic is simple. BHP realised 79% of the 61% index last quarter; at $85 CFR
+that is about $67 a wet tonne against a cost guided at $20.25-21.75, plus about $9 of freight and $7 of
+royalties on last year’s figures, which still leaves a wide margin, and copper carries the rest. Fortescue
+sells at a discount, 82% of the index last quarter, and its cost is now above $21; at $78 its hematite
+would fetch about $64 a dry tonne, and its dividend, 8.0% on the trailing figures, would not survive at
+the same payout. Vale’s all-in cost of $58-64 leaves it most exposed to freight, and the real’s strength
+has raised its costs in dollars. Rio has the cushion of copper and $10 billion of asset sales. The
+Australian dollar will follow the rate gap with the Fed more than ore, but
+a price below $80 would take away its terms-of-trade support and keep it under 0.66.
+Exhibit D. Three cases for iron ore in the first half of 2027 (61% Fe CFR China, $ per tonne)
+
+Case
+
+Range
+
+Odds What it takes
+
+For the miners
+
+Weak
+
+70-78
+
+25% ports above 180 Mt; no restocking
+
+FMG, Vale payouts cut
+
+Central
+
+78-92
+
+55% steel flat, high-cost mines close
+
+BHP, Rio margins hold
+
+Strong
+
+92-105
+
+20% March stimulus; Brazil rains
+
+rally led by FMG
+
+Source: Andra Markets estimates. The ranges are for the average price over the half, not single days. Cost-curve references: Mysteel
+(90th percentile, $83.02) and UBS ($90), as reported by Crux Investor and Oilprice.com (secondary).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+IRON ORE IN 2026
+
+5 OF 6
+
+cost floor
+$83-90
+
+FMG at $78:
+cost $21-22,
+price 82%
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Weekly
+
+Mysteel port stocks and hot-metal output
+
+whether the overhang turns
+
+21 Jan 2027
+
+Fortescue December-quarter report
+
+the stock build, CMRG terms
+
+January 2027
+
+Rio and BHP quarterly reports
+
+Simandou tonnes, Pilbara costs
+
+18-19 Feb 2027
+
+Vale 2026 results
+
+the 2027 payout
+
+25 Feb 2027
+
+Fortescue half-year results
+
+the interim dividend
+
+March 2027
+
+China’s National People’s Congress
+
+a property or infrastructure push
+
+Sources: Fortescue ASX release of 24 December 2026; Vale 2027 corporate calendar (Form 6-K, 10 December 2026); Andra Markets
+2026-290. Rio and BHP have not announced their January dates.
+
+reading: the year’s average held, the exit did not. more ore from Guinea
+and Fortescue’s stock meet less Chinese steel; $78-92 in H1 2027. own
+the low-cost copper miner, not the pure ore producer
+Methodology and Source Notes
+Method. Daily iron ore prices are CME 62% Fe front-month futures from Yahoo Finance, which settle on the month’s average and so
+lag the spot index; Yahoo stopped publishing the series on 16 December. Monthly prices are the IMF series on FRED; quarterly 61%
+averages are Platts figures as published by Rio Tinto. The December spot, Singapore and Dalian prices, port stocks (Mysteel,
+SteelHome), hot-metal output, mill profitability, Fortescue’s September-quarter C1 cost, Guinean exports, analysts’ Simandou
+estimates, the S&P Global, ING, UBS and Mysteel forecasts and cost estimates, and Fortescue’s intraday high are from Reuters, Kitco,
+Crux Investor, Oilprice.com and trade press and are secondary. Chinese steel and property data are from the National Bureau of
+Statistics; import figures from customs as reported by SteelOrbis (secondary). Company figures are from BHP, Rio Tinto and Vale
+filings on SEC EDGAR and Fortescue’s ASX releases; CMRG settlements with BHP and Rio and the product restrictions are from
+press reports. Office of the Chief Economist forecasts are as reported by SteelOrbis, as the December quarterly could not be
+downloaded. Share returns are price returns in local currency. Data as of 24 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. CME Group and Yahoo Finance; FRED (IMF); National Bureau of Statistics of China; BHP, Rio Tinto and Vale
+(SEC EDGAR, Form 6-K); Fortescue (ASX); Australian Office of the Chief Economist via SteelOrbis; Reuters via Business Recorder,
+Kitco and Mining.com; S&P Global; Crux Investor; Oilprice.com; SteelOrbis; GMK Center; Mysteel; Andra Markets 2026-179, 2026269, 2026-271 and 2026-290.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+IRON ORE IN 2026
+
+6 OF 6
