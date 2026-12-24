@@ -45,24 +45,13 @@ button:focus-visible,.menu button:focus-visible{outline:1px solid var(--ink);out
 .menu h3{margin:0 0 6px;font-size:12px;font-weight:400;color:var(--ink-3)}
 .menu button{display:block;min-height:28px;text-align:left}
 .small{display:none;padding:32px 20px;color:var(--ink-2)}
-@media(max-width:899px){.desk,.gear{display:none}.small{display:block}}
+@media(max-width:899px){.desk{display:none}.small{display:block}}
 
-/* the gear: Settings, with no word (owner, 24 Dec 2026) */
-.gear{position:relative;flex:none}.gear-b{width:44px;height:44px;padding:0;border:0;background:none;color:#a3a8aa;cursor:pointer;display:grid;place-items:center}
-.gear-b:hover,.gear-b[aria-expanded="true"]{color:#f2f3f3}.gear-i{width:20px;height:20px;fill:currentColor}
-.gear-m{position:absolute;z-index:20;right:0;top:50px;width:296px;padding:18px 20px 10px;background:#000;border:1px solid rgba(242,243,243,.16);font-size:13px;text-align:left}
-.gear-m[hidden]{display:none}.gear-m p{margin:0 0 8px;color:#8a9093;font-size:12px}
-.gear-n{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding-bottom:14px;border-bottom:1px solid rgba(242,243,243,.16)}
-.gear-n button{display:grid;gap:8px;justify-items:start;padding:8px 0 10px;border:0;background:none;color:#a3a8aa;font:inherit;cursor:pointer}
-.gear-n button:hover{color:#f2f3f3}.gear-n button[aria-pressed="true"]{color:#f2f3f3;background:linear-gradient(currentColor,currentColor) left 100%/100% 1px no-repeat}
-.gear-n svg{width:30px;height:21px;fill:none;stroke:currentColor}
-.gear-m a{display:flex;align-items:center;min-height:44px;color:#a3a8aa;text-decoration:none}.gear-m a:hover{color:#f2f3f3}
-.gear button:focus-visible,.gear a:focus-visible{outline:1px solid #f2f3f3;outline-offset:2px}
 </style></head><body>
 <div class="win" aria-hidden="true"><i><b></b><b></b><b></b></i>Andra Desktop</div>
-<div class="top"><a class="brand" href="../../"><img src="../../assets/andra-mark-dark.png" alt="">Andra Markets</a><div style="margin-left:auto"><div class="gear"><button type="button" class="gear-b" aria-label="Settings" aria-expanded="false" aria-controls="gear-m"><svg class="gear-i" viewBox="0 0 256 256" aria-hidden="true"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm109.94-52.79a8,8,0,0,0-3.89-5.4l-29.83-17-.12-33.62a8,8,0,0,0-2.83-6.08,111.91,111.91,0,0,0-36.72-20.67,8,8,0,0,0-6.46.59L128,41.85,97.88,25a8,8,0,0,0-6.47-.6A112.1,112.1,0,0,0,54.73,45.15a8,8,0,0,0-2.83,6.07l-.15,33.65-29.83,17a8,8,0,0,0-3.89,5.4,106.47,106.47,0,0,0,0,41.56,8,8,0,0,0,3.89,5.4l29.83,17,.12,33.62a8,8,0,0,0,2.83,6.08,111.91,111.91,0,0,0,36.72,20.67,8,8,0,0,0,6.46-.59L128,214.15,158.12,231a7.91,7.91,0,0,0,3.9,1,8.09,8.09,0,0,0,2.57-.42,112.1,112.1,0,0,0,36.68-20.73,8,8,0,0,0,2.83-6.07l.15-33.65,29.83-17a8,8,0,0,0,3.89-5.4A106.47,106.47,0,0,0,237.94,107.21Zm-15,34.91-28.57,16.25a8,8,0,0,0-3,3c-.58,1-1.19,2.06-1.81,3.06a7.94,7.94,0,0,0-1.22,4.21l-.15,32.25a95.89,95.89,0,0,1-25.37,14.3L134,199.13a8,8,0,0,0-3.91-1h-.19c-1.21,0-2.43,0-3.64,0a8.08,8.08,0,0,0-4.1,1l-28.84,16.1A96,96,0,0,1,67.88,201l-.11-32.2a8,8,0,0,0-1.22-4.22c-.62-1-1.23-2-1.8-3.06a8.09,8.09,0,0,0-3-3.06l-28.6-16.29a90.49,90.49,0,0,1,0-28.26L61.67,97.63a8,8,0,0,0,3-3c.58-1,1.19-2.06,1.81-3.06a7.94,7.94,0,0,0,1.22-4.21l.15-32.25a95.89,95.89,0,0,1,25.37-14.3L122,56.87a8,8,0,0,0,4.1,1c1.21,0,2.43,0,3.64,0a8.08,8.08,0,0,0,4.1-1l28.84-16.1A96,96,0,0,1,188.12,55l.11,32.2a8,8,0,0,0,1.22,4.22c.62,1,1.23,2,1.8,3.06a8.09,8.09,0,0,0,3,3.06l28.6,16.29A90.49,90.49,0,0,1,222.9,142.12Z"/></svg></button><div class="gear-m" id="gear-m" hidden><p>Split screen</p><div class="gear-n" role="group" aria-label="Split screen"><button type="button" data-n="1" aria-pressed="false"><svg viewBox="0 0 20 14" aria-hidden="true"><path d="M.5.5h19v13H.5z"/></svg>Off</button><button type="button" data-n="2" aria-pressed="false"><svg viewBox="0 0 20 14" aria-hidden="true"><path d="M.5.5h19v13H.5zM10 .5v13"/></svg>Two</button><button type="button" data-n="3" aria-pressed="false"><svg viewBox="0 0 20 14" aria-hidden="true"><path d="M.5.5h19v13H.5zM10 .5v13M10 7h9.5"/></svg>Three</button><button type="button" data-n="4" aria-pressed="true"><svg viewBox="0 0 20 14" aria-hidden="true"><path d="M.5.5h19v13H.5zM10 .5v13M.5 7h19"/></svg>Four</button></div><a href="../../account/">Account settings</a></div></div></div></div>
+<div class="top"><a class="brand" href="../../"><img src="../../assets/andra-mark-dark.png" alt="">Andra Markets</a><div id="gear" style="margin-left:auto"></div></div>
 <main class="desk" id="desk"></main><p class="small">Split screen needs a wider window: open it on a computer or a tablet held sideways.</p>
-<script>
+<script src="gear.js"></script><script>
 var GROUPS={Markets:[["Live Markets","live-markets/"],["Dashboards","dashboards/"],["Fed & Rates","fed-rates/"],["Calendar","calendar/"],["World","world/"],["FX","fx/"],["Companies","companies/"]],
 Research:[["Daily note","reports/"],["Chart of the day","chart-of-the-day/"],["Central banks","central-banks/"],["Recession watch","recession-watch/"],["Market history","market-history/"]],
 Crypto:[["Bitcoin","crypto/bitcoin/"],["Prices","crypto/prices/"],["Compare","crypto/compare/"]],
@@ -75,11 +64,8 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 function nm(p){var h=ALL.filter(function(a){return a[1]===p})[0];return h?h[0]:p}
 function shape(){desk.dataset.n=S.n;desk.style.setProperty("--x",S.x+"%");desk.style.setProperty("--y",S.y+"%");lay.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",+b.dataset.n===S.n)});
  desk.querySelectorAll(".pane").forEach(function(p,i){var f=p.querySelector("iframe");if(i<S.n&&!f.getAttribute("src"))f.src="../../"+S.p[i]})}
-var lay=document.querySelector(".gear-n");
-lay.onclick=function(e){var b=e.target.closest("button");if(!b)return;if(b.dataset.n==="1"){location.href="split-screen-gear.html";return}S.n=+b.dataset.n;unfull();shape();save();gear(false)};
-var gb=document.querySelector(".gear-b"),gm=document.getElementById("gear-m");function gear(o){gm.hidden=!o;gb.setAttribute("aria-expanded",o)}
-gb.onclick=function(){gear(gm.hidden)};document.addEventListener("click",function(e){if(!e.target.closest(".gear"))gear(false)});window.addEventListener("blur",function(){gear(false)});
-document.querySelector(".gear").onkeydown=function(e){if(e.key==="Escape"){gear(false);gb.focus()}};
+var box=document.getElementById("gear");box.appendChild(gearMenu(document,S.n,function(n){if(n===1){location.href="split-screen-gear.html";return}S.n=n;unfull();shape();save()}));
+var lay=box.querySelector(".gear-n");
 function unfull(){desk.classList.remove("full");desk.querySelectorAll(".pane").forEach(function(p){p.classList.remove("is-full");p.querySelector(".max").textContent="Enlarge"})}
 S.p.forEach(function(path,i){
  var p=document.createElement("section");p.className="pane";p.setAttribute("aria-label","Pane "+(i+1));
