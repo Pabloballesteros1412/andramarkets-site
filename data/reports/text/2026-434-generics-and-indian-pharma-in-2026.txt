@@ -1,0 +1,843 @@
+Andra Markets · Global Markets Research
+Equities · Generic Medicines and Indian Pharmaceuticals
+
+Thematic Research
+Report No. 2026-434 · Thursday, 24 December 2026
+
+Sector Review · Generic prices, tariffs, biosimilars, GLP-1 copies, BIOSECURE, results
+
+Generics and Indian Pharma in
+2026: Paid to Leave the Pills
+The companies that sold the most cheap American pills had the worst year in the group,
+and the ones that moved into brands, biosimilars and contract manufacturing had the best.
+Viatris is up 56.8%, Sandoz 46.4% and Teva 29.9%; Dr. Reddy’s, Cipla and Lupin are up
+2% to 6%. This report reads the prices, tariffs, biosimilars, GLP-1 copies, BIOSECURE,
+results and multiples.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. 2026 was the year the generic Revlimid money ran out. Teva’s US generic sales
+
+generics: 0%
+Section 232
+
+fell 39% in the third quarter, Dr. Reddy’s North America 23% and Cipla’s 19%, all mainly on
+lenalidomide, while ordinary price erosion continued. Washington spared the sector: generics are
+exempt from the 100% Section 232 duty, and on 14 December India secured continued tariff-free
+access for its current generic exports. The market paid for escape routes.
+Sandoz’s biosimilars grew 17% and are 34% of its sales; Teva’s three main brands grew 33%; Sun
+Pharma closed its $11.75 billion Organon purchase on 11 December. Semaglutide copies are now sold
+in India, Canada and Brazil, but at prices that make them volume, not profit. We prefer Sandoz and
+Teva to the Indian US-generic exporters, at 30 to 41 times depressed earnings.
+Viatris, 2026 to 23
+Dec
+
++56.8%
+
+Dr. Reddy’s / Cipla / Lupin, 2026
+
++5.8% / +3.5% / +2.1%
+rupees; Nifty Pharma +39.3%, Nifty 50 −2.3%
+
+$19.52; Sandoz
++46.4%, Teva
++29.9%
+
+Teva US generics,
+Q3 2026
+
+−39%
+$718m;
+lenalidomide
+competition
+
+Sun Pharma–
+Organon, closed
+11 Dec
+
+Teva US generics
+−39% in Q3
+
+biosimilars
+34% of Sandoz
+
+$11.75bn
+enterprise value;
+$14.00 a share in
+cash
+
+Exhibit 1. Teva, Viatris, Sandoz, the XLV health-care fund and the S&P 500 in 2026 (31 December 2025 = 100); the
+XLV relative to the S&P 500 below (%)
+S&P 500 108
+
+VIATRIS 157
+
+SANDOZ (CHF) 146
+
+all three peaked
+in mid-November
+
+TEVA 130
+160
+157
+146
+
+140
+
+130
+
+120
+108
+
+100
+
+XLV relative to the S&P 500 (%)
+
+10
+
+health care
++7.7% ahead
+
+0
+−10
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; price returns in local currency (Sandoz in francs on the
+SIX, base 30 December). Lower panel: XLV over S&P 500, minus one. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GENERICS AND INDIAN PHARMA IN 2026
+
+1 OF 6
+
+1.0 The Year the Pill Sellers Lagged
+Divi’s +101.6%
+Laurus +160.0%
+
+Brands and biosimilars won
+
+Generic medicine was a good business to own in 2026 only if you had a way out of it. The three
+Western companies, which have all been moving into brands or biosimilars, beat the XLV health-care
+fund’s 16.1% and the S&P 500’s 7.8% by wide margins, and all three made their highs in midNovember: Teva at $44.50 on 13 November, Viatris at $21.06 on 11 November and Sandoz at CHF
+86.90 on 12 November. (Sandoz had 41.4% to 21 December in 2026-291.) India is the starker split.
+The Nifty Pharma index is up 39.3% while the Nifty 50 is down 2.3% (2026-345), but the big USgeneric exporters barely took part: Dr. Reddy’s is up 5.8%, Cipla 3.5% and Lupin 2.1%. The gains
+came from contract and ingredient makers, Divi’s Laboratories and Laurus Labs, which make
+ingredients for Western drugmakers, and from Sun Pharma, up 25.3% as it bought Organon. In dollars
+the Indian returns are about three points lower: the rupee has weakened from 89.77 to 92.75.
+Exhibit 2. Change in share price in 2026 to 23 December: generic and Indian drugmakers, indices and Novo Nordisk
+(%)
+Laurus Labs
+Divi’s Laboratories
+Amneal
+Aurobindo
+Viatris
+Sandoz
+Zydus
+Nifty Pharma
+Teva
+Sun Pharma
+XLV health care
+S&P 500
+Dr. Reddy’s
+Cipla
+Lupin
+Nifty 50
+Novo Nordisk (ADR)
+
+−22.8%
+
+−2.3%
+
+−50.0%
+
++63.8%
++56.8%
++46.4%
++45.6%
++39.3%
++29.9%
++25.3%
++16.1%
++7.8%
++5.8%
++3.5%
++2.1%
+
+0.0%
+
++50.0%
+
++82.5%
+
++160.0%
+
++101.6%
+
++100.0%
+
++150.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026 (Sandoz from 30 December), price only, local currency:
+Indian shares in rupees on the NSE, Sandoz in francs, others in dollars. Andra Markets arithmetic.
+
+2.0 US Generic Prices: The Revlimid Cliff
+Teva: 5.8% of US
+generic scripts
+
+in dollars:
+rupee −3.2%
+contract makers
+led India
+
+US-generic
+exporters lagged
+
+One drug, three companies
+
+The US market cut prices as usual, and one drug made it worse: lenalidomide, the copy of Revlimid,
+sold under volume-limited settlements from 2022, opened to full competition this year. Teva’s US
+generic and biosimilar sales fell 39% to $718 million in the third quarter, and its share of US generic
+prescriptions slipped to 5.8% from 6.7%. Dr. Reddy’s North America sales fell 23% and Cipla’s 19%
+in rupees, both mainly on lenalidomide; Lupin’s US sales fell 13% from the June quarter as tolvaptan
+and mirabegron lost exclusivity. Underlying erosion is steadier: Sandoz expects its overall prices to fall
+by a mid-single-digit percentage this year, and its generics were flat at constant currency in the quarter.
+The exporters with brands at home cushioned the fall: Dr. Reddy’s India sales grew 17%, Cipla’s 12%
+and Sun’s 17%.
+
+Sandoz: prices
+−mid-single digit
+
+Exhibit 3. Latest quarter: change in US or North American generic sales, year on year (%); Viatris and Sandoz
+global generics
+
+0%
+
+Sandoz, generics (CC)
+−3%
+
+Viatris, generics
+−8%
+
+Sun Pharma, US ($)
+−19%
+
+Cipla, North America (Rs)
+−23%
+
+Dr. Reddy’s, North America (Rs)
+Teva, US generics ($)
+
+Revlimid hit
+the first three
+
++9%
+
+Lupin, US (Rs)
+
+−39%
+
+−40%
+
+−30%
+
+−20%
+
+−10%
+
+0%
+
++10%
+
+Sources: Teva 8-K of 3 November 2026 (US generic products incl. biosimilars, $); Dr. Reddy’s 6-K of 23 October (North America, ₹);
+Cipla Q2 FY27 release of 27 October (North America, ₹); Sun Pharma release of 30 October (US formulations, $); Lupin release of 4
+November (US sales, ₹); Viatris 8-K of 5 November (generics, reported); Sandoz release of 28 October (generics, constant currencies).
+Quarters to September 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GENERICS AND INDIAN PHARMA IN 2026
+
+2 OF 6
+
+3.0 Tariffs: Generics Stay Exempt
+US: 34.5% of
+India’s exports
+
+India keeps its access
+
+The tariff that hangs over branded drugmakers (2026-182, 2026-299) does not reach generics.
+Proclamation 11020 put a 100% Section 232 duty on patented medicines but left generic drugs and
+their ingredients, biosimilars included, out for now, and directed the Commerce Secretary to report
+within a year on whether they need action. That matters most to India, whose drug exports to the US
+were $10.52 billion in 2024-25, 34.5% of its total, according to Pharmexcil. On 14 December, at the
+G20 summit in Miami, India announced an interim trade agreement under which current exports of
+generic drugs and ingredients keep tariff-free access to the US; it takes effect only once the final text is
+signed. The Nifty Pharma index gained 4.9% in the week to 18 December, when Sun rose 4.6% and
+Cipla 4.5%. Two gaps remain: the wording covers current exports, not new launches, and the
+Commerce review is still open.
+
+18 Dec: Sun
++4.6%,
+Cipla +4.5%
+
+Exhibit A. How US tariffs treat generic medicines at the end of 2026
+
+Item
+
+Treatment
+
+Source
+
+Patented medicines, headline
+
+100% under Section 232
+
+Proclamation 11020, Apr 2026
+
+Generic drugs and ingredients
+
+0%, excluded for now
+
+Proclamation 11020
+
+Commerce review of generics
+
+report due within a year
+
+as reported
+
+Indian generic exports
+
+tariff-free access to continue
+
+India, 14–15 Dec 2026
+
+Interim India–US deal in force
+
+only after final text is signed
+
+India, 15 Dec 2026
+
+Sources: Proclamation 11020 (Federal Register 2026-06956) as summarised in Andra Markets 2026-182; Indian Ministry of Commerce
+and Department of Pharmaceuticals statements of 14–15 December 2026 as reported by IANS and The Hans India.
+
+4.0 Biosimilars: The Better Generic
+
+Sandoz leads, everyone follows
+
+Exhibit B. Biosimilar milestones of 2026
+
+Company
+
+Milestone
+
+Date
+
+Sandoz
+
+biosimilars 34% of Q3 sales, +17% CC; Bio100 plan
+
+28 Oct
+
+Teva
+
+Degevma (denosumab) US approval; >$0.8bn biosimilar sales
+
+28 Sep; 2026
+
+Dr. Reddy’s
+
+two denosumab biosimilars approved in the US
+
+5 Dec
+
+Dr. Reddy’s
+
+abatacept: complete response letter; shares −4.2%
+
+18–21 Dec
+
+Cipla
+
+Keytruda biosimilar partnership with Qilu
+
+Q2 FY27
+
+Sources: Sandoz 9M release (28 October 2026); Teva 8-K (3 November 2026); Dr. Reddy’s Forms 6-K of 23 October, 5 and 21 December
+2026; Cipla Q2 FY27 release; Organon 8-K of 11 December 2026.
+
+Bio100: >100
+biosimilars by
+2040
+
+Copies of biologic drugs are where the margin is, because few companies can make them. Sandoz’s
+biosimilar sales grew 17% at constant currency to $998 million in the third quarter and 19% in nine
+months, against flat generics; biosimilars are now 34% of its sales and North America grew 20%. At its
+Capital Markets Day it set out ‘Bio100’, more than 100 biosimilars by 2040, and a core-EBITDA
+margin of 25–27% by 2030, and it guides this year’s margin to 23.0–23.5%. Teva expects more than
+$0.8 billion of biosimilar sales this year and signed a biosimilar deal with Samsung Bioepis. The
+Indian makers are building the same business with more stumbles: Dr. Reddy’s won US approval for
+two denosumab biosimilars on 5 December, but on 18 December the FDA rejected its abatacept,
+sending the shares down 4.2% on 21 December.
+
+5.0 GLP-1 Copies Outside the US
+India: patent
+ended 20 Mar
+
+Volume, not profit
+
+Semaglutide, the molecule in Ozempic and Wegovy, lost patent protection in India on 20 March, and
+copies are now on sale in India, Canada and Brazil while the US and Europe stay protected into the
+2030s (2026-25). The Indian launch was a price war: BioPharma APAC counts about 12 makers that
+launched on 21 March, and by April generics held half the value and four in five injections of the
+semaglutide market, after Novo Nordisk cut its own Indian prices. Dr. Reddy’s had most to gain
+abroad: it launched in Canada in May, won approval in Brazil on 5 November and has approvals in ten
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GENERICS AND INDIAN PHARMA IN 2026
+
+3 OF 6
+
+Teva biosimilars
+> $0.8bn
+
+countries. But on 9 July it disclosed out-of-specification batches traced to the ingredient, the shares fell
+5.9%, it booked a ₹2.4 billion provision and resumed supply only on 30 November. Sandoz has
+Canadian and Brazilian approvals; China has approved no copy. The prize is large in volume and thin
+in price.
+
+DRL provision
+
+₹2.4bn in Q1
+
+Exhibit C. Semaglutide copies outside the United States, December 2026
+
+Market
+
+Status
+
+Who
+
+India
+
+patent ended 20 Mar; half of value by April
+
+about 12 makers incl. Dr. Reddy’s
+
+Canada
+
+generics approved and launched
+
+Dr. Reddy’s (May); Sandoz approved
+
+Brazil
+
+approvals in 2026
+
+Dr. Reddy’s (5 Nov); Sandoz
+
+China
+
+no copy approved
+
+data protection to Apr 2027 (Novo)
+
+Sources: Dr. Reddy’s Forms 6-K (23 October, 5 and 30 November 2026); Sandoz 9M release (28 October 2026); BioPharma APAC,
+‘Semaglutide generics, six months in’; Andra Markets 2026-25.
+
+6.0 Deals: Sun Buys Organon, Viatris Buys Pacira
+27 Apr:
+Sun +7.0%
+
+Sun Pharma agreed on 26 April to pay $14.00 a share in cash for Organon, an enterprise value of
+$11.75 billion, most of it Organon’s $8.6 billion of debt; it closed on 11 December. Organon brings
+$6.2 billion of 2025 revenue and $1.9 billion of adjusted EBITDA in women’s health, established
+brands and biosimilars; the combined company has $12.4 billion of revenue. Sun rose 7.0% on the
+news and is 11.8% above its close of 11 December. Viatris completed its $1.65 billion purchase of
+Pacira, a non-opioid pain business, on 17 November. Teva, at its 11 November R&D Day, set a goal of
+$6–7 billion of innovative-medicine sales by 2030; the shares fell 8.7% on 19 November when its head
+of R&D, Eric Hughes, resigned.
+
+6.5 BIOSECURE: The List That Did Not Come
+OMB list due
+18 Dec: missing
+
+Buying brands
+
+India’s contract makers wait
+
+The BIOSECURE Act, signed on 18 December 2025 in the defence bill, will bar US federal contracts
+and grants from going to ‘biotechnology companies of concern’; that is one reason India’s contract
+makers rose. Its first list was due from the Office of Management and Budget on 18 December; as of
+21 December it had not been published, according to the Korea Biotechnology Industry Organization.
+WuXi AppTec, was added to the Pentagon’s 1260H list on 8 June, won an injunction on 7 August and
+was removed on 10 November. Prohibitions follow rules that could run to 2028, with five years of
+grandfathering. For Divi’s and Laurus, the benefit is a slow shift of orders, not a switch.
+
+7.0 Results and Guidance
+
+West raising, India resetting
+
+Exhibit D. Results for the quarter to September 2026 and guidance
+
+Company
+
+Revenue
+
+Change US or generics
+
+2026 guide
+
+Teva
+
+$4.40bn
+
+−2% US generics −39%
+
+$16.7–17.0bn; EPS $1.92–2.11
+
+Viatris
+
+$3.75bn
+
+0% generics −3%
+
+$14.7–14.9bn; EPS $2.56–2.63
+
+Sandoz
+
+$2.94bn
+
++5% CC generics 0%; bios. +17%
+
++5–6% CC; margin 23–23.5%
+
+Sun Pharma
+
+₹161.0bn
+
++11.8% US $455m, −8.2%
+
+adj. PAT ₹31.6bn in Q2
+
+Dr. Reddy’s
+
+₹86.7bn
+
+−1.5% N. America −23%
+
+PAT ₹9.25bn in Q2
+
+Cipla
+
+₹74.0bn
+
+−2% N. America $172m, −19%
+
+PAT ₹8.78bn, −35%
+
+Lupin
+
+₹77.9bn
+
++14% US $317m, +9.3% (₹)
+
+PAT ₹11.6bn, −22%
+
+Sources: company releases and filings of 23 October to 5 November 2026 (Dr. Reddy’s under IFRS). EPS guides are non-GAAP or
+adjusted; Teva’s includes $0.71 of acquired R&D. The Indian companies give no numerical full-year guide.
+
+Teva brands
++33%
+
+Teva’s third-quarter revenue fell 2% to $4.4 billion, but Austedo, Ajovy and Uzedy grew 33% to $1.1
+billion, its non-GAAP gross margin reached 58.7%; it guides 2026 free cash flow of $2.1–2.4 billion
+and returned to investment grade during the year. Viatris’s revenue was flat at $3.75 billion, about $100
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GENERICS AND INDIAN PHARMA IN 2026
+
+4 OF 6
+
+Organon debt
+$8.6bn
+
+million short of demand because the FDA classified its Nashik plant in India ‘Official Action
+Indicated’; it raised the midpoints of its guide and has returned about $717 million to shareholders this
+year. Sandoz guides sales growth of 5–6% at constant currency. In India, Sun’s sales grew 11.8% while
+its US sales fell 8.2%, and Dr. Reddy’s revenue slipped 1.5% although India grew 17% and emerging
+markets 24%; Cipla’s profit fell 35% and Lupin’s 22% as US exclusivities ended, and only the home
+market grew everywhere.
+
+8.0 Valuation
+VTRS 7.5x,
+TEVA 14.9x
+
+Cipla PAT −35%,
+Lupin −22%
+
+Cheap West, dear India
+
+The multiples run the opposite way to the growth. Viatris trades at 7.5 times the midpoint of its 2026
+adjusted EPS guide and Teva at 20.1 times, or 14.9 times before $0.71 of acquired research charges;
+Sandoz, at $97.90 in dollars, costs 26.9 times its 2025 core EPS of $3.64, a biosimilar premium. The
+Indian exporters look dearer because their earnings are falling: on September-quarter profit annualized,
+Sun trades at 40.9 times adjusted earnings, Cipla at 36.0 times and Dr. Reddy’s at 30.4 times, with
+Lupin at 21.3. Those multiples assume that India and emerging markets replace the Revlimid money.
+Sun is the only one that has bought the replacement, and it now carries Organon’s debt. The 19-turn
+gap between Sandoz and Viatris is the price the market puts on biosimilars. Cash tells the same story:
+Viatris’s free-cash-flow guide of $2.2–2.4 billion is 10% of its market value, Teva’s $2.1–2.4 billion
+under 5%, so one is priced as an annuity and the other as a brand builder. Sandoz pays a dividend of
+CHF 0.80 a share for 2025, a 0.9% yield.
+
+India 21–41x
+
+Exhibit E. Valuation at the close of 23 December 2026
+
+Price
+
+2026
+
+Market value P/E (basis)
+
+Teva
+
+$40.55
+
++29.9%
+
+$47.3bn 20.1x (2026 guide; 14.9x ex IPR&D)
+
+Viatris
+
+$19.52
+
++56.8%
+
+$22.4bn 7.5x (2026 guide)
+
+Sandoz
+
+CHF 84.66
+
++46.4%
+
+≈ $42bn 26.9x (2025 core EPS)
+
+Sun Pharma
+
+₹2,154.0
+
++25.3%
+
+$55.7bn 40.9x (Q2 FY27 adj., ×4)
+
+Dr. Reddy’s
+
+₹1,345.0
+
++5.8%
+
+$12.1bn 30.4x (Q2 FY27, ×4)
+
+Cipla
+
+₹1,564.5
+
++3.5%
+
+$13.6bn 36.0x (Q2 FY27, ×4)
+
+Lupin
+
+₹2,153.3
+
++2.1%
+
+$10.6bn 21.3x (Q2 FY27, ×4)
+
+Sources: Yahoo Finance closes; shares from 10-Q covers (Teva 1,167m, Viatris 1,146m) and exchange data (Sun 2,399m, Dr. Reddy’s
+835m, Cipla 808m, Lupin 457m, Sandoz about 431m); USD/INR 92.75, USD/CHF 0.8648. Andra Markets arithmetic, not consensus.
+
+Exhibit 4. Sun Pharma, Dr. Reddy’s, Cipla, Lupin, the Nifty Pharma and the Nifty 50 in 2026, in rupees (31 December
+2025 = 100); Nifty Pharma relative to the Nifty 50 below (%)
+NIFTY 50 98
+
+NIFTY PHARMA 139
+
+SUN 125
+
+DR. REDDY’S 106
+
+CIPLA 104
+
+Sun pulled away
+in December
+
+LUPIN 102
+140
+139
+130
+
+125
+
+120
+110
+
+106
+104
+102
+100
+98
+
+90
+80
+
+pharma +42.6%
+ahead of the index
+
+Nifty Pharma relative to the Nifty 50 (%)
+
+40
+20
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE (NSE), DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes on the NSE, 31 December 2025 to 23 December 2026. Lower panel: Nifty Pharma over Nifty 50,
+minus one. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GENERICS AND INDIAN PHARMA IN 2026
+
+5 OF 6
+
+8.5 What to Watch
+
+January and April
+
+Exhibit F. The calendar for generics and Indian pharma
+
+Date
+
+Event
+
+Why it matters
+
+Any day
+
+OMB BIOSECURE list
+
+who is named, and whether WuXi is
+
+21 Jan 2027
+
+Dr. Reddy’s Q3 FY27 results
+
+semaglutide restart; post-Revlimid base
+
+Feb 2027
+
+Teva, Viatris, Sandoz FY 2026 and 2027 guides
+
+brands and biosimilars vs. generics
+
+Q1 2027
+
+Viatris’s Nashik plant to restart
+
+about $100m a quarter of supply
+
+By Apr 2027
+
+Commerce review of generic imports
+
+the exemption’s next test
+
+Apr 2027
+
+Chinese semaglutide data protection ends
+
+a closed market opens
+
+Sources: Dr. Reddy’s 6-K (board-meeting notice); Viatris 8-K of 5 November 2026; Proclamation 11020; BioPharma APAC. Results
+months follow each company’s usual schedule and are not confirmed.
+
+9.0 Our Reading
+prefer Sandoz,
+Teva
+
+what would
+change it
+
+Pay for the exit
+
+The lesson of 2026 is that an American generic portfolio is a melting asset that the market values only
+for the cash it throws off while the owner builds something else. Sandoz has the clearest something
+else, a biosimilar franchise growing in the high teens, and we would own it even at 27 times. Teva, at
+15 times before acquired research, pays for a branded neuroscience business growing 33%; its R&D
+departure is a reason to watch, not to sell. Viatris is cheap for good reasons. Among the Indians, we
+like the contract makers’ story but not their prices after a doubling, and we would wait for January
+results before buying the exporters. Sun is the most interesting of them, because Organon makes it a
+global brands company, but its debt and integration will take a year to judge.
+Three things would change this. A Commerce finding against generic imports would hit India first and
+help US makers such as Amneal, up 82.5% this year. A BIOSECURE list naming the WuXi companies
+would bring orders to India’s contract makers sooner than the 2028 rules imply. And if Dr. Reddy’s and
+Sun hold their semaglutide prices in Canada and Brazil in 2027, the Indian multiples would look less
+stretched. Until then, India’s growth is at home.
+
+reading: the market paid for the way out of cheap pills. own sandoz and
+teva for biosimilars and brands; viatris is cheap for a reason; wait on
+the indian exporters until the revlimid hole is filled
+Methodology and Source Notes
+Method. This report is based on Teva’s 8-Ks (3 and 18 November 2026), Viatris’s (8 October, 5 and 17 November), Organon’s (27
+April, 11 December), Dr. Reddy’s Forms 6-K (October to December), Sandoz’s nine-month release and Sun Pharma’s, Cipla’s and
+Lupin’s quarterly releases. Prices are Yahoo Finance closes to 23 December. Multiples use guidance midpoints, Sandoz’s 2025 core
+EPS, or Indian September-quarter profit annualized, and are Andra Markets arithmetic, not consensus. Secondary: the India–US
+interim deal and export figures (IANS, The Hans India, Pharmexcil), the cause of the 18 December moves (HDFC Sky), the
+semaglutide market data (BioPharma APAC), Lupin’s sequential US decline, Sandoz’s 2025 core EPS and share count (EQS copy of
+its release), Indian share counts, the BIOSECURE timeline and WuXi’s 1260H history (Holland & Knight, Cogent Law, Korea
+Biotechnology Industry Organization via BigGo) and the Section 232 treatment of biosimilars. Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Teva, Viatris, Organon, Dr. Reddy’s (SEC EDGAR); Sandoz; Sun Pharma; Cipla; Lupin; Federal Register; IANS;
+The Hans India; HDFC Sky; BioPharma APAC; Holland & Knight; Yahoo Finance; Andra Markets 2026-25, 2026-182, 2026-264,
+2026-291, 2026-299 and 2026-345.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GENERICS AND INDIAN PHARMA IN 2026
+
+6 OF 6
+
+India: wait

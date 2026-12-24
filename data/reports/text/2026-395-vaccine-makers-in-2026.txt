@@ -1,0 +1,960 @@
+Andra Markets · Global Markets Research
+Global Equities · Pharmaceuticals
+
+Thematic Research
+Report No. 2026-395 · Thursday, 24 December 2026
+
+Sector Analysis · Pfizer, Moderna, BioNTech, Novavax, CSL and Sanofi’s vaccines
+
+Vaccine Makers in 2026:
+Washington Shrank the Market,
+Cancer Saved Moderna
+A year of narrower US recommendations cut sales of COVID, pneumonia, RSV and flu
+shots, and the committee that sets them has not met since a court froze it in March. The
+shares did not follow the sales: Moderna is up 754.9% on a melanoma vaccine, while
+BioNTech, holding cash worth most of its price, is down 12.5%. This report reads the
+policy, uptake, sales, pipelines, costs and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Vaccines were the weakest corner of large-company health care in 2026, and the
+
+ACIP frozen
+since 16 Mar
+
+cause was in Washington. Pfizer’s Comirnaty fell 35% in the United States in the third quarter, its
+Prevnar pneumonia shots 11% and Abrysvo for RSV 33%, which Pfizer put down partly to ‘narrower
+vaccine recommendations’; Sanofi’s Beyfortus fell 39.3% in the US on a smaller CDC order, and CSL
+wrote down flu plants for ‘declining vaccination rates’. The market priced the pipelines instead.
+Moderna, worth less than $12 billion in January, is worth $102 billion after its cancer vaccine with
+Merck cut the risk of melanoma returning by 42%. BioNTech, whose €16.2 billion of cash is about
+83% of its share price, is down 12.5% as its founders left. The vaccine business is now a policy risk
+priced as one. We prefer BioNTech and Sanofi; Moderna is priced for success.
+
+US Comirnaty
+−35% in Q3
+
+Moderna
+44x sales
+
+Moderna, 2026 to 23 Dec
+
+Pfizer US Comirnaty, Q3
+
+BioNTech cash, 30 Sep
+
+ACIP meetings in 2026
+
++754.9%
+
+−35%
+
+€16.2bn
+
+0
+
+$252.12; +177.0% on 19
+Aug
+
+Prevnar US −11%;
+Abrysvo US −33%
+
+≈ 83% of the share price
+
+court stay of 16 March;
+appeal pending
+
+Exhibit 1. Pfizer, BioNTech, Sanofi, CSL and the health-care fund in 2026 (31 December 2025 = 100); the five
+vaccine makers relative to health care below (points)
+PFIZER 106.2
+
+BIONTECH 87.5
+
+SANOFI 121.7
+
+CSL 115.3
+
+XLV HEALTH CARE 116.1
+
+CSL halved,
+then doubled
+
+121.7
+120.0
+116.1
+115.3
+106.2
+
+100.0
+
+87.5
+
+80.0
+60.0
+10
+
+Vaccine five minus XLV (pts)
+
+0
+
+−15.2 pts
+on 13 Nov
+
+−10
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, in each listing’s currency (Sanofi in Paris, CSL in Sydney,
+GSK in London); Moderna is in Exhibit 4. Lower panel: equal-weighted Pfizer, BioNTech, Sanofi, CSL and GSK minus XLV. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VACCINE MAKERS IN 2026
+
+1 OF 6
+
+1.0 Washington: Rules by Order and by Court
+17 diseases
+→ 11, 5 Jan
+
+A committee frozen
+
+US vaccine policy was made this year by orders and court rulings rather than by the usual advisory
+vote. On 5 January the acting CDC director cut the routine childhood schedule from 17 diseases to 11
+without a vote of the Advisory Committee on Immunization Practices, whose members Health
+Secretary Robert F. Kennedy Jr. had replaced in 2025. On 16 March Judge Brian Murphy in Boston
+stayed the new schedule, the appointments of 13 committee members and every vote they had taken
+since June 2025; the government appealed only the committee part, the First Circuit heard argument on
+6 October, and we have found no ruling. The committee has not met in 2026; its March, June and
+October meetings were cancelled. In August an executive order restated the 11-disease schedule. At the
+FDA, the biologics centre refused on 3 February even to review Moderna’s flu vaccine, then approved
+it in August, and it approved this season’s COVID vaccines only for people 65 and over and younger
+people at high risk (all secondary except Moderna’s and Pfizer’s filings). Insurers have said they will
+keep covering committee-recommended shots without cost-sharing through 2027. Every rule for 2027
+is provisional, which is why the companies now guide around it.
+
+Murphy stay,
+16 March
+
+Exhibit A. US vaccine policy in 2026: the decisions that moved sales
+
+Date
+
+Decision
+
+Effect on the makers
+
+5 Jan
+
+CDC cuts childhood schedule to 11 diseases
+
+paediatric demand; stayed in March
+
+3 Feb
+
+FDA refuses to file Moderna’s flu vaccine
+
+approved in August as mFLUSIVA
+
+16 Mar
+
+Court stays schedule, 13 ACIP members, votes
+
+no ACIP meeting since; appeal pending
+
+Aug
+
+COVID shots approved for 65+ and high-risk
+
+Comirnaty US −35% in Q3
+
+10 Aug
+
+Executive order on childhood schedule
+
+restates 11 diseases
+
+23 Sep
+
+HHS rewrites COVID clinical guidance
+
+healthy young adults ‘off-label’
+
+Sources: Moderna 8-K of 11 February 2026; Pfizer and BioNTech results of 3 November 2026; the other entries from Contemporary
+Pediatrics (‘A year under revision’), Courthouse News and The Hill (secondary), not checked against the orders.
+
+2.0 Sales: Down Where the Rules Changed
+Pfizer: ‘narrower
+recommendations’
+
+US down, abroad holds
+
+The damage is concentrated in the United States and in the shots whose recommendations changed.
+Pfizer’s third-quarter Comirnaty sales fell 30% to $808 million, 35% in the US, which it explained by
+lower utilization ‘primarily resulting from narrower vaccine recommendations’; Prevnar fell 10% to
+$1.56 billion on lower adult and paediatric vaccination rates, and Abrysvo grew 9% only because
+international sales more than doubled while US sales fell 33%. BioNTech’s revenue fell 15.1% to
+€1.29 billion. Sanofi’s vaccines fell 6.6% to €3.19 billion, with US Beyfortus down 39.3% after a
+smaller CDC order, though flu was mostly a matter of timing. GSK’s vaccines fell 2% (Andra Markets
+2026-368). CSL’s Seqirus sold US$2.03 billion of flu vaccine in the year to June, down 6.2%, and
+expects US immunisation rates to keep falling, ‘at a slower rate than recent seasons’. Moderna is the
+exception: revenue grew 29% in the third quarter, on long-term contracts with Britain, Canada and
+Australia rather than on US demand.
+
+Beyfortus US
+−39.3%
+
+Exhibit 2. Vaccine sales in the latest reported period, change from a year earlier (%)
++29.0%
+
+Moderna, total
+−2.0%
+
+GSK vaccines
+
+−6.2%
+
+Seqirus (FY to Jun)
+
+−11.0%
+
+Prevnar, US
+
+−15.1%
+
+BioNTech, total
+
+−18.8%
+
+Sanofi flu and COVID
+Abrysvo, US
+Comirnaty, US
+Beyfortus, US
+
+−33.0%
+−35.0%
+−39.3%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: Pfizer results 8-K of 3 November 2026 (US sales, Q3); Sanofi Q3 release of 30 October (Beyfortus US; influenza and COVID
+worldwide); BioNTech Q3 release of 3 November (total revenue); Moderna Q3 8-K of 6 November; CSL FY2026 results of 18 August
+(Seqirus, year to June); GSK as in Andra Markets 2026-368. Periods and scopes differ.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VACCINE MAKERS IN 2026
+
+2 OF 6
+
+US shots fell
+most
+
+Exhibit B. Pfizer’s and Sanofi’s vaccines in the third quarter of 2026
+
+Product
+
+Sales Change
+
+Prevnar family (Pfizer)
+
+$1,564m
+
+US
+
+US
+Note
+change
+
+−10% $1,026m
+
+−11% lower adult and child rates
+
+Comirnaty (Pfizer)
+
+$808m
+
+−30%
+
+$562m
+
+−35% narrower recommendations
+
+Abrysvo (Pfizer)
+
+$303m
+
++9%
+
+$141m
+
+−33% international more than
+doubled
+
+Influenza, COVID (Sanofi)
+
+€1,256m
+
+−18.8%
+
+n/a
+
+n/a deliveries shifted to Q4
+
+Polio, pertussis, Heplisav-B
+(Sanofi)
+
+€823m
+
++24.9%
+
+n/a
+
+n/a Heplisav-B now included
+
+Beyfortus (Sanofi)
+
+€631m
+
+−15.4%
+
+€240m
+
+−39.3% smaller CDC order
+
+Sources: Pfizer results 8-K of 3 November 2026 (operational change for worldwide; reported for US); Sanofi Q3 2026 release of 30
+October (constant exchange rates).
+
+3.0 Moderna: From Rescue to Re-rating
++177.0%
+on 19 Aug
+
+One trial, $90 billion
+
+Moderna began the year at $29.49 with falling sales and a US regulator that would not review its flu
+shot, and took a $0.9 billion litigation charge in the first quarter. On 19 August it and Merck said their
+personalised melanoma vaccine, intismeran, had succeeded in Phase 3, and the shares rose 177.0% in a
+day (Andra Markets 2026-260); Merck rose 12.6%. The full results at the ESMO congress in October
+showed a 42% lower risk of recurrence or death with Keytruda than with Keytruda alone; on 22
+October, when partial data appeared online early, the shares fell 17.6% (secondary). The rest of the
+year was repair: mFLUSIVA was approved in August, the flu and COVID combination is approved in
+Europe and Canada, revenue growth for 2026 was raised to 15–25% from up to 10%, and a $3.0 billion
+convertible lifted year-end cash to $8.1–8.3 billion. The norovirus vaccine missed its interim test. At
+$252.12 Moderna is worth $102 billion, about 44 times this year’s sales.
+
+−17.6% on a
+leak, 22 Oct
+
+Exhibit 3. Moderna and Merck in 2026 (31 December 2025 = 100)
+Moderna
+
+Merck
+855
+
+800
+
+×8.5 in
+a year
+
+600
+400
+200
+Jan 2026
+
+131
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Moderna’s high was 269.00 on 9 November (912 on this
+scale). Andra Markets arithmetic.
+
+4.0 BioNTech, Pfizer, Novavax: What Comes Next
+founders out
+30 Nov
+
+Cash, cuts, royalties
+
+BioNTech is the mirror image. Its COVID revenue keeps shrinking, its 2026 guide is €1.7–1.9 billion,
+and its founders, Ugur Sahin and Özlem Türeci, announced in March that they would leave to start a
+new mRNA company, Arife; the shares fell 17.9% that day. They left the board on 30 November, talks
+to hand Arife some of BioNTech’s mRNA rights ended on 11 December, and Guido Oelkers, the chief
+executive of Sobi, starts on 11 January. Meanwhile BioNTech is buying back up to $1.0 billion of
+shares, bought a priority review voucher for $205 million and is betting on pumitamig, its PD-L1 and
+VEGF antibody shared with Bristol Myers Squibb. Pfizer, whose vaccines are now about a sixth of its
+sales, guided on 15 December to 2027 revenue of $58–61 billion and adjusted EPS of $2.70–2.90, with
+about $5 billion lost to generics and more to COVID (Andra Markets 2026-299); its 25-valent
+pneumococcal shot is in Phase 3 and its Lyme vaccine with Valneva is filed in Europe. Novavax is now
+a royalty company: it earned a $125 million milestone when Sanofi began a Phase 3 trial of a flu and
+COVID combination, collects royalties of high teens to low twenties per cent on Sanofi’s sales of its
+COVID shot and is owed $225 million more if the combination launches in the United States; it raised
+its 2026 adjusted revenue guide to about $400 million.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VACCINE MAKERS IN 2026
+
+3 OF 6
+
+Pfizer 2027:
+$58–61bn
+
+Exhibit C. Latest results and guidance
+
+Company (period)
+
+Revenue
+
+Pfizer (Q3)
+
+$16.58bn
+
+Moderna (Q3)
+
+$1.31bn
+
+BioNTech (Q3)
+
+€1.29bn
+
+−15.1% 2026 €1.7–1.9bn
+
+cash €16.2bn
+
+Sanofi vaccines (Q3)
+
+€3.19bn
+
+−6.6% group EPS +mid-teens % CER
+
+pipeline 77 → 61
+
+CSL Seqirus (FY Jun)
+
+US$2.03bn
+
+−6.2% FY27 low single digits
+
+flu plant write-down $191m
+
+$68m
+
+−3% adj. revenue ≈ $400m
+
+$225m on US combo launch
+
+Novavax (Q3)
+
+Change Guide for the year
+flat 2026 $62–64bn; 2027 $58–61bn
++29% 2026 growth 15–25%
+
+Cash or cost note
+2027 SI&A $12–13bn
+2026 R&D ≈ $2.7bn
+
+Sources: results filings of Pfizer (3 November and 15 December), Moderna (6 November), BioNTech (3 November), Sanofi (30 October
+and 9 December) and Novavax (5 November 2026); CSL FY2026 results and statutory accounts of 18 August 2026. Changes are reported,
+not at constant currency, except Sanofi.
+
+Exhibit D. The pipelines that the market is paying for
+
+Company
+
+Product
+
+Stage at 23 December
+
+What it is worth watching
+for
+
+Moderna,
+Merck
+
+intismeran (melanoma)
+
+Phase 3 positive; HR 0.58
+
+filing and more tumour types
+
+Moderna
+
+mFLUSIVA (flu)
+
+US approval Aug; limited
+launch
+
+first full season in 2027–28
+
+Moderna
+
+mRNA-1083 (flu and
+COVID)
+
+approved EU, Canada
+
+FDA guidance on refiling
+
+BioNTech,
+BMS
+
+pumitamig (PD-L1 × VEGF)
+
+late-stage trials
+
+BioNTech’s main value driver
+
+Pfizer
+
+25-valent pneumococcal
+
+Phase 3 in infants
+
+the Prevnar successor
+
+Pfizer, Valneva
+
+Lyme disease vaccine
+
+EMA review since Aug
+
+first Lyme vaccine in decades
+
+Sanofi,
+Novavax
+
+flu and COVID combination
+
+Phase 3 in Europe
+
+US Phase 3 in 2027
+
+Sanofi
+
+VaxRabeo (rabies)
+
+EU approval 19 Nov
+
+travel vaccines
+
+Sources: Moderna Q2 and Q3 2026 8-Ks; BioNTech and Pfizer Q3 releases; Novavax Q3 release; Sanofi 6-K of 27 November 2026.
+
+5.0 Cost Cuts Everywhere
+CSL: US$7.1bn
+impairments
+
+Smaller pipelines, fewer plants
+
+Every company in the group is spending less on vaccines. Moderna cut research spending 27% in the
+third quarter and now expects $2.7 billion for the year, down from its earlier plan. BioNTech booked
+impairments and restructuring from its ‘pipeline prioritization’ and will pass the costs of one Roche
+programme back to Roche from January. Pfizer guides 2027 selling and administrative costs below
+2026’s under its cost realignment programme. Sanofi, now run by Belén Garijo, cut its clinical pipeline
+from 77 projects to 61 and told investors on 9 December that business EPS will be slightly lower in
+2027 as it pays for Insmed, with vaccines one of three core areas. CSL, whose chief executive left in
+February, took US$7.1 billion of impairments, mostly outside vaccines, including US$191 million on
+Seqirus plants, and has named a new chief executive from February (secondary). The industry is sizing
+itself for a smaller US market.
+
+6.0 Valuation: Cash, Yield and Hope
+PFE 9.4x
+2027; yield 6.5%
+
+8.8x to 44x sales
+
+The prices sort the group by how much of it is still vaccines. Pfizer trades at 8.8 times its 2026 adjusted
+EPS guide and 9.4 times 2027’s, with a 6.5% dividend yield; Sanofi at 11.1 times its last four quarters
+of business EPS with a 4.1% yield; CSL at 20.1 times last year’s underlying earnings and about 19
+times this year’s if its 5% growth guide holds; GSK at about 10 times (2026-368). At the other end,
+BioNTech’s cash of €16.2 billion is about $69 a share on its 251 million weighted shares, 83% of the
+$83.29 price, so the market values its oncology pipeline at about $3.6 billion. Moderna, at $102 billion
+and 44 times this year’s sales, is valued like a cancer company with products, which it does not yet
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Sanofi EPS
+down in 2027
+
+VACCINE MAKERS IN 2026
+
+4 OF 6
+
+BNTX: cash
+≈ $69 a share
+
+have. Novavax trades at 3.1 times its revenue guide. The cheapest vaccine exposure is the one least
+exposed to Washington.
+Exhibit 4. Moderna and BioNTech: market value against cash and investments ($bn)
+Market value
+
+BNTX pipeline
+≈ $3.6bn
+
+Cash and investments
+
+102.0
+
+100.0
+
+50.0
+20.9
+
+17.3
+
+8.0
+
+0.0
+
+Moderna
+
+BioNTech
+
+Sources: Yahoo Finance closes of 23 December 2026; Moderna 10-Q cover (404.6m shares) and Q3 8-K (cash $8.0bn at 30 September,
+before $3.0bn of convertible notes are netted); BioNTech Q3 release (€16.2bn; 251m weighted shares), converted at €1 = $1.0703. Andra
+Markets arithmetic.
+
+Exhibit E. The vaccine makers at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+Off 2026 high
+
+Market value
+
+Basis
+
+Multiple
+
+Pfizer
+
+$26.45
+
++6.2%
+
+−14.1%
+
+$151bn
+
+EPS $2.80 (2027)
+
+9.4x P/E
+
+Moderna
+
+$252.12
+
++754.9%
+
+−6.3%
+
+$102bn
+
+sales ≈ $2.3bn (2026)
+
+44x sales
+
+Sanofi (Paris)
+
+€100.66
+
++21.7%
+
+−0.1%
+
+n/a
+
+EPS €9.05 (4 qtrs)
+
+11.1x P/E
+
+CSL (Sydney)
+
+A$199.09
+
++15.3%
+
+−4.7%
+
+n/a
+
+NPATA US$6.43 (FY26)
+
+20.1x P/E
+
+BioNTech (ADS)
+
+$83.29
+
+−12.5%
+
+−30.2%
+
+n/a
+
+cash ≈ $69 a share
+
+1.2x cash
+
+Novavax
+
+$7.62
+
++13.4%
+
+−40.6%
+
+$1.26bn
+
+adj. revenue $400m
+
+3.1x sales
+
+Sources: Yahoo Finance closes (CSL in Australian dollars, converted at A$1 = US$0.6505); shares outstanding from 10-Q covers (Pfizer
+5,699.9m, Moderna 404.6m, Novavax 165.0m); Sanofi’s Q4 2025 business EPS of €1.53 from its release of 29 January (secondary) plus
+€7.52 for nine months; BioNTech cash at €1 = $1.0703. Andra Markets arithmetic, not consensus.
+
+Exhibit 5. Change in share price in 2026 to 23 December: vaccine makers and indices (%)
+Merck
+XBI biotech
+Sanofi (Paris)
+XLV health care
+CSL (Sydney)
+Novavax
+S&P 500
+Pfizer
+GSK (London)
+BioNTech
+
++31.0%
++28.9%
++21.7%
++16.1%
++15.3%
++13.4%
++7.8%
++6.2%
++5.3%
+−12.5%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, in each listing’s currency. Moderna, up 754.9%, is left off
+the scale. Andra Markets arithmetic.
+
+6.5 What Is New Since Our Earlier Reports
+
+Library cross-check
+
+Exhibit F. What has changed since Andra Markets 2026-260, 2026-299 and 2026-368
+
+Company
+
+Earlier report
+
+Then
+
+Now (23 Dec)
+
+Moderna
+
+2026-260 (14 Dec)
+
++670.3% in 2026
+
++754.9%; $102bn
+
+Pfizer
+
+2026-299 (21 Dec)
+
++4.9%; 9.3x 2027
+
++6.2%; 9.4x 2027 at $26.45
+
+BioNTech
+
+not covered
+
+n/a
+
+founders gone; Arife talks ended 11 Dec
+
+CSL
+
+not covered
+
+n/a
+
++15.3%; Seqirus −6.2% in FY26
+
+Sanofi
+
+2026-260 (Insmed bid)
+
+$41.0bn offer
+
+2027 EPS slightly down to fund it
+
+Sources: Andra Markets 2026-260, 2026-299 and 2026-368; Yahoo Finance closes; company filings cited above. Pfizer’s multiple differs
+from 2026-299 only by the share price.
+
+7.0 Our Reading
+prefer BNTX,
+Sanofi
+
+Own the cash, not the hope
+
+Vaccine sales will stay hostage to US policy until the First Circuit rules and a committee meets again,
+and that may not be settled in 2027. We would own the companies where the vaccine risk is small or
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VACCINE MAKERS IN 2026
+
+5 OF 6
+
+Moderna +755%
+off the scale
+
+already paid for. BioNTech is our first choice: the cash covers most of the price, the buyback is running
+and a new management team starts in January. Sanofi, with vaccines about 15% of sales and a full
+pipeline in immunology, is the steadier holding at 11 times. We hold Pfizer for its 6.5% yield but, as in
+2026-299, prefer Merck, which also owns half of intismeran. Moderna has earned its rally, but at 44
+times sales it needs approval of intismeran and more cancer data, and a single leak cost it 17.6% in a
+day; we would not buy it here. CSL is a plasma story in which flu is 13% of revenue.
+We see three outcomes for 2027. If the stay holds, recommendations stay where they were in June
+2025 and demand settles at this year’s lower US level, which the companies’ guides already assume. If
+the court lifts it, the reconstituted committee can narrow COVID, hepatitis B and childhood
+recommendations further, and Pfizer’s and Sanofi’s US vaccine sales would fall again. If the old
+process returns, the US market recovers only slowly. Only the second is not in the prices of the large
+drugmakers, and none of the three changes Moderna’s case, which now rests on cancer.
+
+risk: a court
+ruling
+
+The risk to this view is a ruling. If the First Circuit lifts the stay, the Kennedy committee can vote again
+on the schedule and on COVID, HPV, hepatitis B and RSV shots, and insurers’ coverage promise runs
+only to the end of 2027. A ruling for the government would hit Pfizer, Sanofi and GSK first, and
+BioNTech least.
+
+7.5 What to Watch
+
+January to spring
+
+Exhibit G. The calendar for vaccine makers
+
+Date
+
+Event
+
+Why it matters
+
+Pending
+
+First Circuit ruling on ACIP stay
+
+whether the committee can vote again
+
+11 Jan 2027
+
+Guido Oelkers becomes BioNTech CEO
+
+pipeline and capital choices
+
+Late Jan–Feb
+
+Pfizer, Sanofi, GSK, Moderna Q4 results
+
+2027 vaccine guides
+
+1 Feb 2027
+
+new CSL chief executive starts (secondary)
+
+Seqirus’ place in the group
+
+24–26 Feb 2027
+
+next listed ACIP dates (secondary)
+
+only if the stay is lifted
+
+H1 2027
+
+Sanofi closes Insmed
+
+2027 EPS slightly down
+
+Sources: BioNTech 6-K of 17 December; Sanofi 6-K of 9 December; Novavax Q3 release; CSL appointment and ACIP dates as reported
+(secondary). Results months follow each company’s usual timetable and are not confirmed.
+
+reading: Washington shrank US demand, the court froze the rules, and
+the market paid for cancer, not shots. prefer BioNTech and Sanofi;
+Moderna priced for success
+Methodology and Source Notes
+Method. This report is based on the results filings of Pfizer (3 November and 15 December 2026), Moderna (quarterly 8-Ks, the 11
+February refusal-to-file 8-K and the September financing and officer 8-Ks), BioNTech (6-Ks of 3 August, 3 and 10 November and 11,
+14 and 17 December), Sanofi (Q3 release and the 9 December strategy release), Novavax (Q3 8-K) and CSL (FY2026 results and
+statutory accounts of 18 August 2026). Prices are Yahoo Finance closes to 23 December 2026. Market values and multiples are Andra
+Markets arithmetic, not consensus. Secondary: the January schedule, the court stay and appeal, the executive orders, HHS’s COVID
+guidance, insurers’ coverage pledge and ACIP dates (Contemporary Pediatrics, Courthouse News, The Hill); the 22 October leak and
+the March BioNTech fall’s cause; Arife’s link to the founders; CSL’s new chief executive; Sanofi’s Q4 2025 business EPS. Data as of
+24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. Pfizer, Moderna, Novavax, BioNTech, Sanofi (SEC EDGAR); CSL (ASX); Yahoo Finance; Andra Markets 2026182, 2026-260, 2026-299 and 2026-368.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VACCINE MAKERS IN 2026
+
+6 OF 6
+
+MRNA: priced
+for success
+three outcomes

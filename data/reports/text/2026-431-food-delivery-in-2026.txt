@@ -1,0 +1,952 @@
+Andra Markets · Global Markets Research
+Equities · Food Delivery
+
+Thematic Research
+Report No. 2026-431 · Thursday, 24 December 2026
+
+Sector Review · Delivery apps in the US, Europe and China, closes of Wednesday 23 December
+
+Food Delivery in 2026: Three
+Takeovers, Record Orders and
+Falling Shares
+The delivery apps carried more orders than ever this year and the industry is folding into
+three groups: DoorDash with Deliveroo and Instacart, Uber with Delivery Hero, Prosus
+with Just Eat Takeaway. The buyers’ shares fell, the targets’ rose. This report covers orders,
+take rates, grocery and advertising, the rules for couriers, the third-quarter results, China’s
+subsidy war and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. DoorDash handled 993 million orders in the third quarter, 28% more than a year
+
+Uber has 87%
+of DH
+
+earlier, and Delivery Hero passed one billion for the first time. Growth is now bought: DoorDash
+agreed on 28 October to pay $65 a share for Instacart, about $17 billion, and Uber ended its offer for
+Delivery Hero on 24 November with 87% of the shares. The buyers paid in their prices: DoorDash is
+down 22.9% this year and Uber 25.1%, while Delivery Hero is up 73.1% and Instacart 24.9%. Margins
+are improving everywhere, from 3.1% of order value at DoorDash to Meituan’s return to profit after
+China’s subsidy war, and advertising is lifting take rates as consumer fees fall. The risk is the courier:
+Europe’s platform-work rules were due on 2 December and New York pays $22.13 an hour. At about
+20 times EBITDA, DoorDash is the industry’s best operator at a fair price; Instacart’s 13% spread pays
+for the antitrust risk.
+DoorDash orders, Q3
+
+Instacart offer
+
+Uber’s Delivery Hero
+
+Meituan core profit, Q3
+
+993m
+
+$65
+
+stake
+
+RMB5.7bn
+
++28%; +17% without
+Deliveroo
+
+$56.17 on 23 Dec; ≈ $17bn
+equity
+
+87.1%
+after the offer; €41.50 a
+share
+
+DASH orders
+993m, +28%
+
+buyers down,
+targets up
+
+loss of RMB14.1bn a year
+earlier
+
+Exhibit 1. The delivery groups in 2026 (31 December 2025 = 100, local currency), with DoorDash less Uber (points)
+DHER (R1) 173
+
+CART (R1) 125
+
+S&P 500 (R1) 108
+
+DASH (R1) 77
+
+UBER (R1) 75
+
+MEITUAN (R1) 69
+175
+173
+150
+125
+125
+108
+
+100
+
+77
+75
+75
+69
+
+DoorDash minus Uber (pts)
+0
+
+−20
+
+DASH and
+UBER both
+≈ −24%
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes to 23 December 2026 (Delivery Hero from 30 December 2025, its last session of 2025); non-US
+prices are carried to US trading days. Lower panel: DoorDash index less Uber index. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FOOD DELIVERY IN 2026
+
+1 OF 6
+
+DH doubled
+after Uber’s
+May approach
+
+1.0 Orders: More Than Ever
+US restaurant
+GOV
+accelerated
+
+Demand is not the problem
+
+Whatever the shares say, people ordered more. DoorDash’s third-quarter orders rose 28% to 993
+million and its marketplace order value 36% to $33.9 billion; without Deliveroo, bought in October
+2025, the growth was 17% and 23%. Its US restaurant business accelerated slightly and US grocery
+and retail grew more than twice as fast. Uber’s delivery bookings rose 23% at constant currency to
+$28.5 billion, faster than its rides at 17% (2026-294). Instacart’s orders rose 10% to 91.4 million and
+its order value 15%. Delivery Hero handled 1.001 billion orders, 11.5% more on a like-for-like basis,
+with quick commerce up 39% to 19% of its order value. Even Just Eat Takeaway, shrinking since
+2021, grew orders again in September, Prosus says. Fast-food chains lost traffic this year (2026-319);
+the apps that deliver for them did not.
+Exhibit 2. DoorDash total orders and marketplace order value (GOV), change on a year earlier by quarter (%)
+Total orders
+
+Deliveroo
+adds a third;
+the rest is
+organic
+
+Marketplace GOV
+39
+
+40
+
+37
+
+36
+
+36
+
+32
+
+30
+
+25
+
+27
+
+27
+
+28
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+grocery >2x
+restaurant
+growth
+
+21
+
+20
+10
+0
+
+Q3 2025
+
+Q4 2025
+
+Source: DoorDash third-quarter 2026 release (Form 8-K, 29 October 2026, SEC EDGAR). Deliveroo is included from the fourth quarter
+of 2025; in Q3 2026 growth without it was 17% (orders) and 23% (GOV).
+
+Exhibit A. The third quarter of 2026 side by side
+
+Orders
+
+Value
+
+Growth
+
+Take
+
+Profit
+
+% of value
+
+993m
+
+$33.9bn
+
++36%
+
+13.6%
+
+EBITDA $1.06bn
+
+3.1%
+
+n.d.
+
+$28.5bn
+
++23% cc
+
+19.2%
+
+segment $1.06bn
+
+3.7%
+
+Instacart
+
+91.4m
+
+$10.5bn
+
++15%
+
+10.4%
+
+EBITDA $342m
+
+3.2%
+
+Delivery Hero
+
+1,001m
+
+€13.9bn
+
++13.6%
+
+31.2%*
+
+guide €1.0bn
+
+Meituan core
+
+n.d.
+
+n.d.
+
++16.8%†
+
+DoorDash
+Uber Delivery
+
+RMB5.70bn
+
+7.3%†
+
+Sources: DoorDash (29 October), Uber (4 November) and Instacart (29 October) releases, SEC EDGAR; Delivery Hero trading update
+of 28 October and Meituan results of 27 November as reported by RTTNews and ValueAdd VC (secondary). Profit is adjusted EBITDA,
+Uber’s segment operating income and Meituan’s core local-commerce operating profit; Delivery Hero growth is like-for-like and its profit
+the 2026 guide midpoint. *Includes its own deliveries and quick-commerce goods, not comparable. †Revenue.
+
+2.0 Take Rates, Grocery and Advertising
+
+Fees down, ads up
+
+Exhibit 3. Growth in order value or revenue, third quarter of 2026 on a year earlier (%)
++39.0%
+
+Delivery Hero quick commerce GMV
+
++36.0%
+
+DoorDash GOV
+DoorDash GOV ex-Deliveroo
+
++23.0%
+
+Uber delivery bookings
+
++23.0%
++16.8%
+
+Meituan core revenue
+
++15.0%
+
+Instacart GTV
+
++13.6%
+
+Delivery Hero GMV
+0.0%
+
++5.0% +10.0% +15.0% +20.0% +25.0% +30.0% +35.0% +40.0%
+
+Sources: as in Exhibit A. DoorDash marketplace GOV with and without Deliveroo; Uber delivery gross bookings at constant currency;
+Instacart GTV; Delivery Hero GMV like-for-like and its quick-commerce GMV; Meituan core local commerce revenue (it does not publish
+order value).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FOOD DELIVERY IN 2026
+
+2 OF 6
+
+quick
+commerce
+leads
+
+DashPass:
+fees per order
+−9% in 2 yrs
+
+The share of each order the platforms keep has stopped rising from fees and started rising from
+advertising. DoorDash’s net revenue margin was 13.6%, down from 13.8% because Deliveroo earns
+less per order; its 10-Q says consumer fees fell as a share of order value and were offset by more
+advertising and fewer discounts, and growth in DashPass memberships has cut US restaurant fees per
+order by 9% in two years. Uber Delivery kept 19.2% of bookings as revenue, unchanged. Instacart
+took 10.4%: 7.3% in transaction fees and 3.1% in advertising, which grew 23% to $331 million and is
+most of the profit. Grocery is why the deals happened. DoorDash says grocery delivery ‘still isn’t
+there’, that warehouses it runs for grocers deliver more than ten minutes faster, and that Instacart’s
+scale lets it spread that fixed cost; it sees $500 million or more of yearly synergies, all reinvested in the
+first year.
+
+3.0 Three Groups: the Deals
+Uber: 87.13%
+of DH
+
+Consolidation by cheque
+
+The industry is folding into three groups in the West. DoorDash bought Deliveroo for $3.7 billion in
+October 2025, then agreed on 28 October to buy Instacart for $65 a share, a 26% premium, at least
+75% in cash. Since our Uber report (2026-294) the deal has moved: Tony Xu and his trusts approved
+the share issue by written consent on 11 December, so no DoorDash vote is needed; DoorDash filed its
+S-4 on 14 December and raised its revolving credit to $3.5 billion plus a $1.8 billion term loan on 23
+November. Closing is expected at the end of 2027 or in the first half of 2028, after antitrust review.
+Instacart closed at $56.17, 13.0% short of the value of a full cash-and-stock mix at Wednesday’s
+DoorDash price, a wide gap for a signed deal. Uber’s €41.50 offer for Delivery Hero ended its
+acceptance period on 24 November with 87.13% of the capital, far above the 53% that Prosus’s
+commitment guaranteed; it still needs competition approvals, expected in the second half of 2027.
+Delivery Hero trades 5.2% below the offer. Prosus took Just Eat Takeaway private in 2025.
+Exhibit 4. Delivery Hero and Instacart: share price against the value of the offer for them (%)
+Delivery Hero v €41.50
+0.0%
+
+offer value
+
+−5.0%
+
+−5.2%
+
+−7.5%
+−10.0%
+−11.5%
+
+−12.5%
+−15.0%
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+Sources: Yahoo Finance daily closes, 16 July to 23 December 2026. Delivery Hero against Uber’s €41.50; Instacart from 29 October
+against 75% of $65 in cash plus 25% in stock (0.3372 DoorDash shares at each day’s close). Andra Markets arithmetic.
+
+Exhibit B. The three combinations
+
+Deal
+
+Price
+
+Status, 23 Dec
+
+Spread / note
+
+DoorDash–Deliveroo
+
+$3.72bn
+
+closed 2 Oct 2025
+
+DoorDash–Instacart
+
+$65/share, ≈ $17bn
+
+S-4 filed; DASH consent 11 Dec
+
+13.0% ($63.46)
+
+Uber–Delivery Hero
+
+€41.50, $14.8bn
+
+87.13% tendered; close H2 2027
+
+5.2%
+
+Prosus–Just Eat Takeaway
+
+cash offer, 2025
+
+delisted; investing to regrow
+
+orders growth doubled
+
+orders up from Sep
+
+Sources: DoorDash Forms 8-K of 29 October, 23 November and 14 December 2026, 10-Q for Q3 2026 (Deliveroo consideration); Uber
+8-K of 16 July 2026; Uber’s offer result of 27 November as reported by Vermögenszentrum and Verdict (secondary); Prosus via
+Restaurant Online (secondary). Instacart spread uses 75% cash and 25% stock (0.3372 DoorDash shares) at $174.54.
+
+4.0 Europe: Deliveroo, Just Eat Takeaway, Delivery Hero
+JET orders
+up again
+
+Paying to regrow
+
+Europe’s three delivery companies now belong, or will, to larger groups, and each is being fed to grow.
+Inside DoorDash, Deliveroo’s orders grew in the third quarter at twice the rate of a year earlier, before
+the takeover, and DoorDash says every one of its international brands accelerated. Delivery Hero
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FOOD DELIVERY IN 2026
+
+CART spread
+≈ 13%
+DH gap
+narrowest
+now
+
+Instacart v blended offer
+
+−2.5%
+
+CART gap
+widening
+
+CART ads
++23%
+
+3 OF 6
+
+raised its 2026 guide on 28 October, to like-for-like order-value growth of 10-12%, revenue growth of
+18-20% and adjusted EBITDA of €980 million to €1.02 billion; quick commerce, its dark stores, grew
+39%. Just Eat Takeaway, under Prosus since 2025, is the costliest repair: in the half year to September
+its revenue fell 13% to about $1.7 billion as vouchers were netted against it, and it earned about $34
+million of adjusted EBITDA after $32 million of restructuring and exits. Prosus spent $344 million on
+it and on iFood in Brazil, its group EBITDA fell to $492 million from $530 million, and its shares fell
+4.9% to a year low on 25 November; they are down 34.8% this year.
+
+DH guide
+raised
+
+Exhibit C. Europe in numbers
+
+Measure
+
+Latest
+
+Delivery Hero orders, Q3
+
+1,001m
+
++11.5% LfL first quarter above one billion
+
+Delivery Hero GMV, Q3
+
+€13.9bn
+
++13.6% LfL revenue €4.35bn, +22.0%
+
+DH 2026 adj. EBITDA guide
+
+€0.98-1.02bn
+
+Change Note
+
+raised from €0.96-1.00bn
+
+JET revenue, H1 FY27
+
+≈ $1.7bn
+
+−13% vouchers netted from revenue
+
+JET adj. EBITDA, H1 FY27
+
+≈ $34m
+
+after $32m of restructuring
+
+Prosus ecosystem adj. EBITDA
+
+$492m
+
+−7% after $344m into iFood, JET
+
+Sources: Delivery Hero trading update of 28 October 2026 via RTTNews; Prosus results of 25 November 2026 via Restaurant Online and
+Daily Maverick (secondary; Prosus’s own release not re-read). Prosus’s half year ends on 30 September.
+
+5.0 The Courier
+NYC: $22.13
+an hour
+
+Minimum pay and the EU presumption
+
+The largest cost in delivery is the person on the bike, and the rules are tightening. New York’s
+minimum for app delivery workers is now $22.13 an hour before tips, grocery apps such as Instacart
+came under it in January, and the city said on 21 October that the rule had raised pay by more than $2
+billion since 2023 while weekly restaurant deliveries still grew 29%; DoorDash paid $131.5 million in
+September to settle alleged violations. In Europe the platform-work directive, which presumes a
+courier is an employee where the app controls the work, had to be in national law by 2 December.
+Transposition is uneven: Italy has acted, Germany is still drafting and the Dutch bill has not passed.
+Delivery Hero, Just Eat Takeaway and Deliveroo carry this risk; the American apps carry it through
+New York and the cities that copy it. Instacart has told its shoppers the apps will stay separate for at
+least a year after the merger, a sign of how carefully the combination must be sold to workers.
+
+EU deadline
+2 Dec 2026
+
+Exhibit D. The rules for couriers at the end of 2026
+
+Rule
+
+Where
+
+Status
+
+Who is exposed
+
+Minimum pay $22.13/hour
+
+New York City
+
+in force; up each 1 April
+
+DoorDash, Uber, Instacart
+
+Grocery apps covered
+
+New York City
+
+notices from 26 Jan 2026
+
+Instacart
+
+Platform Work Directive
+
+European Union
+
+deadline 2 Dec; uneven
+
+Delivery Hero, JET, Deliveroo
+
+DoorDash settlement
+
+New York City
+
+$131.5m, Sep 2026
+
+DoorDash
+
+Sources: NYC Department of Consumer and Worker Protection (delivery-worker pages and release of 21 October 2026); Instacart Form
+425 of 9 December 2026 (SEC EDGAR); Directive (EU) 2024/2831 and transposition status from Littler, LexisNexis and DLA Piper
+commentary (secondary).
+
+6.0 China: the Subsidy War Ends, for Now
+S&M RMB27.0bn
+v 33.8bn
+
+Meituan back in profit
+
+China’s delivery war was the most expensive of all. A year ago Meituan’s core local-commerce unit
+lost RMB14.07 billion in a quarter as Alibaba and JD paid customers to try instant delivery (2026244). In the third quarter of 2026 it earned RMB5.70 billion, a 7.3% margin, on revenue up 16.8%;
+group revenue rose 21.6% to RMB115.6 billion and the group made RMB2.07 billion against a loss of
+RMB18.63 billion. Selling and marketing costs fell to RMB27.0 billion from RMB33.8 billion, and
+Keeta, its overseas brand, was profitable in Saudi Arabia for the full quarter. Adjusted profit of
+RMB1.85 billion missed forecasts and the margin slipped from 7.9% in the second quarter, so the
+shares rose only 1.8% on the first trading day. They are 31.0% down this year with the Hong Kong
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FOOD DELIVERY IN 2026
+
+4 OF 6
+
+3690 −31.0%
+in 2026
+
+technology names, but 15.5% above their 25 November low. Peace in China is profitable but not yet
+trusted.
+Exhibit E. Meituan, third quarter of 2026 (RMB billion)
+
+Measure
+
+Q3 2026
+
+Q3 2025 Change / note
+
+Group revenue
+
+115.56
+
+≈ 95.0 +21.6%
+
+Core local commerce revenue
+
+78.28
+
+≈ 67.0 +16.8%
+
+Core local commerce operating profit
+
+5.70
+
+−14.07 margin 7.3% (Q2: 7.9%)
+
+New initiatives operating loss
+
+−1.31
+
+Selling and marketing
+
+27.0
+
+Profit / adjusted profit
+
+2.07 / 1.85
+
+Q2: −1.74; Keeta profitable in Saudi Arabia
+33.8 −20%
+−18.63 adjusted below RMB2.2bn consensus
+
+Source: Meituan results announcement of 27 November 2026, as summarised by ValueAdd VC and RTTNews (secondary; HKEX filing not
+re-read). Prior-year revenues are implied by the reported growth rates (Andra Markets arithmetic).
+
+7.0 Shares, Valuation and Our Reading
+
+Pay for the operator
+
+Exhibit 5. Price change in 2026 to 23 December: delivery, grocery and platform shares (%, local currency)
++73.1%
+
+Delivery Hero (Frankfurt, €)
++47.6%
+
+Eternal, ex-Zomato (Mumbai, INR)
++24.9%
+
+Instacart
++10.7%
+
+Walmart
+
++7.8%
+
+S&P 500
+−22.9%
+
+DoorDash
+
+−25.1%
+
+Uber
+
+−31.0%
+
+Meituan (Hong Kong, HK$)
+
+−34.8%
+
+Prosus (Amsterdam, €)
+Alibaba (Hong Kong, HK$)
+
+−41.3%
+
+Grab
+
+−46.3%
+
+Swiggy (Mumbai, INR)
+
+−46.5%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 (Delivery Hero 30 December) and 23 December 2026; price only. Andra Markets
+arithmetic.
+
+Exhibit F. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Since end-2024
+
+Market value
+
+Measure
+
+DoorDash
+
+$174.54
+
+−22.9%
+
++4.0%
+
+$76.1bn
+
+20.4x 2026 adj. EBITDA
+
+Uber
+
+$61.22
+
+−25.1%
+
++1.5%
+
+$125.0bn
+
+18.2x 2026 EPS
+
+Instacart
+
+$56.17
+
++24.9%
+
++35.6%
+
+$13.3bn
+
+13.0% to the offer
+
+Delivery Hero
+
+€39.33
+
++73.1%
+
++45.0%
+
+5.2% below €41.50
+
+Prosus
+
+€34.44
+
+−34.8%
+
+−10.2%
+
+year low €29.27 on 25 Nov
+
+Meituan
+
+HK$70.95
+
+−31.0%
+
+−53.5%
+
+Q3 adj. profit RMB1.85bn
+
+Sources: Yahoo Finance closes; shares from 10-Q covers and balance sheets (DoorDash 436.0m Class A and B, Instacart 237.1m, Uber
+2,041.9m as in 2026-294). DoorDash 2026 adjusted EBITDA is nine months ($2,728m) plus the midpoint of its fourth-quarter guide
+($1.0bn); Uber EPS $3.37 from 2026-294. Andra Markets arithmetic.
+
+own DASH;
+CART for
+the spread
+
+The market has punished the buyers and rewarded the sold. DoorDash, at about 20 times this year’s
+adjusted EBITDA, has fallen with Uber on the fear that robotaxis and AI agents will change how
+people order, and on the cost of Instacart; we think it is the industry’s best operator, growing order
+value by a fifth without acquisitions, and would own it. Instacart’s 13% spread to a mostly-cash offer is
+a good return for eighteen months if the deal clears, and the risk is real: together the two would lead
+US grocery delivery. Uber is covered in 2026-294; Delivery Hero is now an Uber subsidiary in waiting
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FOOD DELIVERY IN 2026
+
+5 OF 6
+
+targets up,
+buyers down
+
+with 5% left. Meituan is cheaper on the recovery than on the risk that subsidies return. Our reading:
+demand is strong, consolidation will lift margins, and labour rules will take part of the gain.
+Exhibit G. Three outcomes for 2027
+
+Outcome
+
+Odds What it takes
+
+Who gains
+
+Deals clear, margins rise
+
+50% FTC clears Instacart; EU clears Uber–DH
+
+DASH, CART holders, UBER
+
+Remedies and delay
+
+35% divestments; closing slips into 2028
+
+Instacart spread widens
+
+Labour and subsidy shock
+
+15% employee status in EU; China war resumes
+
+none; Meituan, DH hurt most
+
+Source: Andra Markets judgments, not market-implied.
+
+new since
+2026-294
+
+New since our earlier reports: the DoorDash consent, S-4 and financing, which remove the shareholder
+risk from the Instacart deal; the 87% result of Uber’s offer, which leaves only regulators; Meituan’s
+return to profit after the subsidy war described in 2026-244; and the courier rules, which none of our
+reports had covered. Our e-commerce report (2026-332) found the same in marketplaces: advertising is
+the common cushion under take rates. Prices have barely moved since 2026-294 used the closes of 21
+December: Uber is up 1.3% to $61.22, DoorDash down 0.6% from $175.56 and Instacart down 0.2%
+from $56.27.
+Exhibit H. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Early Feb 2027
+
+Uber Q4 results
+
+delivery bookings, DH financing
+
+Feb 2027
+
+DoorDash and Instacart Q4 results
+
+first quarter without ex-Deliveroo data
+
+2027
+
+FTC review of DoorDash–Instacart
+
+the 13% spread
+
+2027
+
+EU and national transposition of platform-work rules
+
+courier costs in Europe
+
+H2 2027
+
+Uber–Delivery Hero closing
+
+competition approvals
+
+1 Apr 2027
+
+New York minimum pay rises
+
+the US benchmark for courier pay
+
+Sources: company filings; NYC DCWP. Results dates follow each company’s usual timing and are not yet announced.
+
+reading: demand is strong and the industry is consolidating into three
+groups. own doordash at 20 times ebitda; hold instacart for the 13%
+spread; the courier is the risk
+Methodology and Source Notes
+Method. US company figures are from the third-quarter 2026 results releases and Forms 10-Q of DoorDash, Uber and Instacart and
+from DoorDash’s and Instacart’s Forms 8-K and 425 on the merger (29 October to 18 December), all on SEC EDGAR. Secondary:
+Delivery Hero’s trading update (RTTNews, Reuters via Euronext), Uber’s offer result (Vermögenszentrum, Verdict), Prosus and Just
+Eat Takeaway figures (Restaurant Online, Daily Maverick), Meituan’s results (ValueAdd VC and Chinese press summaries of the
+HKEX announcement), the May approach for Delivery Hero (The Next Web) and the state of EU transposition (law-firm
+commentary); New York figures are from the city’s own pages. Share prices are Yahoo Finance closes to 23 December 2026, price
+only. Instacart’s spread, market values and multiples are Andra Markets arithmetic. No company in this report has published results
+since the third quarter. Handwritten notes are informal desk commentary. Data as of 24 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. DoorDash, Uber Technologies and Maplebear (SEC EDGAR); NYC Department of Consumer and Worker
+Protection; RTTNews; Reuters; Vermögenszentrum; Verdict; Restaurant Online; ValueAdd VC; Yahoo Finance; Andra Markets 2026244, 2026-294, 2026-319 and 2026-332.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FOOD DELIVERY IN 2026
+
+6 OF 6
+
+watch the
+FTC

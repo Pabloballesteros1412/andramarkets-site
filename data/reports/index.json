@@ -1,6 +1,692 @@
 {
   "reports": [
     {
+      "slug": "2026-443-toys-and-leisure",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Toys and Leisure in 2026: A Record Toy Market, and Mattel Missed It",
+      "summary": "US toy sales rose 20% and toy prices 8.7%. The gains went to games and collectibles: Hasbro rose 31.0%, Funko doubled and Lego grew 21%, while Mattel fell 30.4%. We prefer Hasbro and Brunswick.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-442-data-centre-builders",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The Data-Centre Builders in 2026: Record Backlogs, Half the Gains Given Back",
+      "summary": "Quanta, EMCOR, Comfort Systems, MasTec, Sterling and Fluor hold record backlogs and raised guidance, yet the six-stock basket is 39.6% below its May peak. We prefer EMCOR and Sterling.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-441-ferrari-and-porsche-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Ferrari and Porsche in 2026: One Sold Scarcity, the Other Sold Fewer Cars",
+      "summary": "Ferrari rose 20.9% in 2026 on fewer cars, higher prices and two guidance raises. Porsche delivered 16% fewer cars, lost a third of its China sales and reset its plans. We stay with Ferrari and wait on Porsche.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-440-european-chemicals-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "European Chemicals in 2026: The War Raised Prices Faster Than Gas Raised Costs",
+      "summary": "Europe's chemical shares rose 23.4% in 2026 as the Gulf war let BASF and Evonik raise prices faster than gas costs. Since gas peaked on 30 October they have fallen back; we prefer Akzo Nobel and Air Liquide.",
+      "tags": [
+        "equities",
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-439-the-war-windfall-came-and-went",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The War Windfall Came and Went: US Chemicals in 2026",
+      "summary": "The Iran war widened the US ethane advantage and nearly doubled Dow and LyondellBasell by March; most of it is gone. We prefer LyondellBasell and Air Products, are neutral on Dow and DuPont and avoid Westlake.",
+      "tags": [
+        "equities",
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-438-record-orders-halved-shares",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Record Orders, Halved Shares: Shipbuilding in 2026 Earned More and Was Worth Less",
+      "summary": "Ship orders rose 58% and Korea's yards earned record profits, yet Hanwha Ocean fell 53.5% and HD Hyundai Heavy 44.5% in 2026. We prefer HD Hyundai Heavy and HII and would wait on Hanwha Ocean.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-437-construction-and-cement-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "European Construction and Cement in 2026: The Builders Won, the Cement Makers Paid",
+      "summary": "Skanska rose 30.9% on a record backlog while CRH fell 29.7% and Heidelberg Materials 23.1% on carbon-rule talk, energy costs and a stalled US market. We prefer Heidelberg Materials and Saint-Gobain.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-436-nordic-industrials-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Nordic Industrials in 2026: The Orders Came Back, the Krona Kept Some of the Gain",
+      "summary": "Third-quarter orders rose 40% at ABB, 29% at Atlas Copco and 33% at Wartsila on data centres, chips and mines, and five of eight beat Stockholm's 13.0%. We prefer Volvo and Sandvik to Atlas Copco.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-435-life-science-tools-and-cdmos-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Life-Science Tools and CDMOs in 2026: The V-Shaped Year",
+      "summary": "Tools makers fell a quarter into May, then recovered: Thermo Fisher rose 24.2%, Agilent 35.1% and Danaher 3.4%, while WuXi AppTec doubled despite BIOSECURE. We prefer Agilent and Thermo Fisher.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-434-generics-and-indian-pharma-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Generics and Indian Pharma in 2026: Paid to Leave the Pills",
+      "summary": "Viatris rose 56.8%, Sandoz 46.4% and Teva 29.9% as generics firms moved into brands and biosimilars, while Dr. Reddy's, Cipla and Lupin lagged on the Revlimid cliff. We prefer Sandoz and Teva.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-433-animal-health",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Fewer Visits, Dearer Bills: Animal Health and Pets in 2026",
+      "summary": "Zoetis cut its guide twice as dermatology sales fell 15.7%, while Elanco and IDEXX grew about 10% despite 1.8% fewer vet visits. The six-stock basket fell 12.9%. We prefer Elanco and Chewy.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-432-apparel-retail",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Zara Kept Growing, Shein Stalled: Apparel Retail in 2026",
+      "summary": "Inditex grew 9.4% and Shein 1% as duty-free parcels ended; a seven-retailer basket rose 2.1% against 7.8% for the S&P 500, and tariff refunds flattered 2026. We prefer Inditex and Abercrombie.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-431-food-delivery-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Food Delivery in 2026: Three Takeovers, Record Orders and Falling Shares",
+      "summary": "Orders hit records as delivery folds into three groups: DoorDash with Instacart at $65, Uber with 87% of Delivery Hero, and Prosus with Just Eat Takeaway. The buyers' shares fell and the targets rose.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-430-building-products-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Building Products in 2026: Cooling the Data Centres, Waiting for the Houses",
+      "summary": "Data-centre cooling lifted Trane's backlog 73% and it is buying BAC for $6.75bn, while single-family starts fell 15% with the mortgage rate at 7.15%. Builders FirstSource is down 54%, Masco up 22%.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-429-fewer-hires-richer-floats",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Fewer Hires, Richer Floats: Staffing and Payroll in 2026",
+      "summary": "Temp help turned up after a 20.6% slump and Fed hikes lifted float income, so staffing and payroll stocks beat the market in 2026. We prefer ADP, Randstad and Adecco; Robert Half and ManpowerGroup await January.",
+      "tags": [
+        "equities",
+        "macro"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-428-homework-is-free-now",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Homework Is Free Now: Education and Edtech in 2026",
+      "summary": "AI split education stocks in 2026: Pearson rose 26.8% and Stride 26.5% as Duolingo's users grew 29%, while Chegg's revenue fell 40% and Coursera lost 46.1%. We prefer Duolingo, Pearson and Stride.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-427-hollywood-studios",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Hits Without Profits, Profits Without Hits: The Hollywood Studios in 2026",
+      "summary": "US box office rose 14.5% to $9.98bn and streaming turned profitable, yet Skydance, which bought Warner Bros. Discovery with $87bn of debt, is down 37%. Sony and Lionsgate won on hits; we prefer Sony and Comcast.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-426-social-media-beyond-meta",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Growing Revenue, Shrinking Shares: Social Media Beyond Meta in 2026",
+      "summary": "Snap, Pinterest and Reddit grew revenue 12-53% in 2026 yet their shares fell 21-50% while the S&P 500 rose 7.8%. AI search hit Reddit's traffic, brands cut budgets and child bans spread. We prefer Pinterest.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-425-betting-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Betting in 2026: The Exchanges Grew, the Books Paid",
+      "summary": "Kalshi is valued at $40bn while DraftKings (-49.9%) and Flutter (-66.3%) spent their profits on prediction markets. The CFTC rule starts on 8 February, but the courts favour the states. Wait for the Supreme Court.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-424-evtol-air-taxis-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Air Taxis in 2026: The Year Nobody Paid to Fly",
+      "summary": "No air taxi carried a paying passenger in 2026, and Joby's FAA flight testing starts in H1 2027. Joby fell 72.6%, Archer 61.0% and EHang 80.9% as losses grew. Hold Joby for its cash and Toyota.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-423-drones-money-went-private",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Drones and Defence Technology in 2026: The Money Went Private",
+      "summary": "The Pentagon wants $54.6bn for autonomous warfare, but $53.6bn is unvoted and the money went private. AeroVironment fell 43.2%, Kratos 55.3% and Red Cat 71.5%; Anduril is valued near $90bn. We prefer AeroVironment.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-422-rare-earths-at-the-floor",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Rare Earths in 2026: Priced at the Floor, Traded on Beijing",
+      "summary": "NdPr rose 21% in 2026 and the Pentagon guarantees MP Materials $110/kg, yet MP fell 20.7% and USA Rare Earth 51.1% while Lynas rose 31.2%. We prefer producers with price floors and cash.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-421-european-high-yield-and-loans",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "European High Yield and Loans in 2026: Paid to Wait, Not to Reach",
+      "summary": "Euro high yield ends 2026 at 352bp and 6.64%, with a 0.1% return after three ECB hikes. CCC lagged BB by 217bp and defaults came as distressed exchanges and in loans; we expect about 4% in 2027.",
+      "tags": [
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-420-hong-kong-property-and-hibor",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Hong Kong Property and HIBOR in 2026: The Peg Brought the Fed Home",
+      "summary": "One-month HIBOR rose to 4.15% as the peg imported the Fed's hikes. Home prices rose 6.5% in 2026 but are 1.4% off June, and rents are at a record. Low-debt landlords re-rated; New World is raising HK$24.9bn.",
+      "tags": [
+        "equities",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-419-ratings-and-index-firms-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "AI Paid the Raters and Scared Their Shareholders",
+      "summary": "AI-related borrowing lifted S&P's billed investment-grade issuance 32% and ETF assets lifted index fees, but the five shares rose 5.7% against 7.8% for the S&P 500. We prefer S&P Global and FactSet to MSCI.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-418-coal-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The War Paid Newcastle, Not Appalachia: Coal's Best Year Since 2022",
+      "summary": "Newcastle coal ended 2026 at $157, up 44%, as the Gulf war made gas dear, while US coal burn fell 7% on cheap gas. Peabody fell 43%, Whitehaven rose 10% and Glencore 19%. We prefer Warrior and Whitehaven.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-417-us-gas-lng",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "US Gas in 2026: The Exporters Won, the Producers Paid",
+      "summary": "Henry Hub ends 2026 down 3.9% at $3.54 with storage 227 Bcf above normal, while record LNG exports sell to Europe at 5.9 times the US price. Cheniere rose 59% and Venture Global 67%; EQT and Expand fell.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-416-oil-services",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Oil Services in 2026: Oil Rose by Half, the Service Bill Did Not",
+      "summary": "Brent rose 49% in 2026 but oil service shares only 6-21%. US rigs are up 70 at 612; the growth is offshore and in gas kit, where Baker Hughes has a $46.4bn order book and drillships earn $469,000 a day.",
+      "tags": [
+        "equities",
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-415-diversified-miners-copper-carried-them",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The Diversified Miners in 2026: Copper Carried Them, Iron Ore Did Not",
+      "summary": "BHP rose 27.1% and Vale fell 23.4% in 2026 as copper and coal paid and iron ore slid to $85.75. We prefer BHP and Glencore; Rio Tinto's asset sales are underpriced and Anglo American is a call on Teck.",
+      "tags": [
+        "equities",
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-414-copper-miners-missing-tonnes",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The Copper Miners in 2026: Record Prices, Missing Tonnes, and Shares That Gave It Back",
+      "summary": "Copper averaged a record $13,410 a tonne in 2026 but ended at $11,843, down 5.3%. The miners lost tonnes: Freeport's output fell 16.9% and Ivanhoe cut its 2027 guide. We prefer Freeport and Teck.",
+      "tags": [
+        "equities",
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-413-beverages-volume",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Coke Sold More, Pepsi Charged More: The Beverage Makers in 2026",
+      "summary": "Coca-Cola rose 33.9% on volume while PepsiCo fell 2.7% after a guide cut and a board weighing its CEO; Monster sales +16.7%, Celsius shares -23%. We favour Coca-Cola and Keurig Dr Pepper; PepsiCo is the recovery case.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-412-auto-lenders-used-cars",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The Car Sellers Won, the Lenders Waited: Used Cars and Auto Credit in 2026",
+      "summary": "Wholesale used-car prices held at 208.1 on the Manheim index while retail prices fell 4.9%. CarMax rose 54.7%, Ally fell 16.5% to below book and Car-Mart went bankrupt; subprime ABS delinquencies held at 6.42%.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-411-euro-area-banks-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Euro-Area Banks in 2026: Wider Margins, Smaller Multiples",
+      "summary": "A seven-bank basket rose 7.2% against 7.7% for the Euro Stoxx 50 as the ECB hiked to 2.75% and margins widened to 1.65%. Banks hold EUR4.5tn of sovereign debt, 43% at home. We prefer Intesa and UniCredit.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-410-uk-banks-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "UK Banks in 2026: The Hedge Paid, the Shares Did Not",
+      "summary": "UK banks fell 3.6% while the FTSE 100 rose 9.8%, though hedge income grew (Lloyds GBP5.2bn vs GBP4.0bn). The surcharge doubles to 6% and the FCA dropped its motor scheme. We prefer Barclays at 1.0x book and NatWest.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-409-dutch-equities-the-aex-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The AEX in 2026: Chips and Oil Up, Platforms Down, and a Quiet Switch Since September",
+      "summary": "The AEX is up 19.1% at 1,133.23 on ASML (+37%) and Shell (+45%), while Prosus and Adyen fell more than a third. Since September chips fell and information groups and staples rose. Keep ASML, add ING.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-408-indonesia-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Indonesia in 2026: A 6.25% Rate, an 8% Bond and a Stock Market Down 40%",
+      "summary": "Bank Indonesia hiked five times to 6.25%, the rupiah is 9.2% weaker at 18,401, the 10-year yield is up to 8.15% and the Jakarta Composite is down 40%. We own the bonds at 8% and prefer the large banks to the index.",
+      "tags": [
+        "fx",
+        "rates",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-407-australia-into-2027",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Australia into 2027: Restrictive for a Time, Then the First Cut",
+      "summary": "The RBA is done at 4.85% but cannot cut until the trimmed mean falls; we expect one cut in H2 2027. Australian 10-year yields are below Treasuries, the Aussie is down 2.9% and home values are 8.5% off their peak.",
+      "tags": [
+        "macro",
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-406-canada-into-2027",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Canada into 2027: A Central Bank at Neutral, a Trade Deal at the Five-Yard Line",
+      "summary": "Canadian inflation fell to 2.4% in November with core measures at 1.7-2.0%, and the Bank of Canada is done at 2.75%. Growth is stalling and the US trade deal is unsigned. Hold Canadian bonds, not the loonie.",
+      "tags": [
+        "macro",
+        "fx",
+        "rates"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-405-beauty-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Lipstick Without the Leverage: Beauty in 2026",
+      "summary": "A six-stock beauty basket rose 24.6% against 7.8% for the S&P 500, over half of it from Shiseido. L'Oreal grew 7.7% in Q3 and tariff refunds flattered margins. We prefer L'Oreal and Ulta.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-404-water-and-waste",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Price Rises That Stick: Water and Waste in 2026",
+      "summary": "Waste haulers raised prices 5.3-5.8% and rose 7.8% as the 10-year reached 5.03%. American Water +16.7% on rate cases and its merger; Xylem -28.5% after a guide cut. We prefer Republic and American Water.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-403-towers-and-data-centres-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Full Racks, Flat Towers: Towers and Data Centres in 2026",
+      "summary": "Equinix (+38.6%) and Digital Realty signed record AI leases while towers lost EchoStar and grew by nothing. At a 5.03% Treasury only SBA's AFFO yield clears the bond. We prefer Equinix and American Tower.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-402-european-telecoms-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Fewer Operators, More Cash: European Telecoms in 2026",
+      "summary": "European telecoms rose 17.6% in 2026 on France's four-to-three SFR deal and buyouts in Spain and Britain. T-Mobile US is about 65% of Deutsche Telekom's value. We prefer Orange and Telefonica.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-401-capital-one-after-discover",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Capital One After Discover: Better Credit, Bigger Network, Smaller Price",
+      "summary": "Capital One is down 29.5% in 2026 though card charge-offs fell, network volume rose 25% and it bought back $7.9bn of stock; at about 8x earnings we prefer it to American Express and Synchrony.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-400-consumer-fintech-and-neobanks-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Consumer Fintech and Neobanks in 2026: More Members, Dearer Money",
+      "summary": "SoFi, Chime, Affirm, Klarna, Nu and Upstart grew customers and revenue fast but are down 24.7% on average in 2026 as Fed hikes raised funding costs; we prefer deposit-funded Nu and SoFi.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-399-chip-design-software-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Chip Design Software in 2026: Record Backlogs, a Lost Year and a Bad Tuesday",
+      "summary": "Cadence and Synopsys fell about 10% in 2026 while chip stocks rose 39%, despite raised guides and record backlogs. AI and China fears drove it, with falls of 14% and 11% on 22 December. We prefer Synopsys at 22x.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-398-sap-and-european-software-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "SAP and European Software in 2026: The Backlog Held, the Multiple Did Not",
+      "summary": "European software fell 11% in 2026 while the STOXX 600 rose 11%, though SAP's cloud backlog grew 26%. Multiples fell: SAP from 34x to 28x, Nemetschek from 43x to 21x. We would own SAP.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-397-taiwan-beyond-tsmc-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Taiwan Beyond TSMC: Sales Doubled, Shares Did Not",
+      "summary": "Quanta and Wistron doubled sales and export orders hit a record $131bn, yet Hon Hai and Wistron are down in 2026. MediaTek (+145.5%) and ASE (+98.2%) lead and the TAIEX is up 28.7%. We prefer ASE and Wiwynn.",
+      "tags": [
+        "equities",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-396-japans-exporters-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Japan's Exporters in 2026: A Weak Yen That Paid Less Than It Promised",
+      "summary": "Six Japanese exporters rose 11.5% in 2026, behind the Nikkei's 19.6%, with the dollar at 161.6 yen. Tariffs ate the currency gain and buybacks carried the shares. We prefer Toyota and Hitachi.",
+      "tags": [
+        "equities",
+        "fx"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-395-vaccine-makers-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Vaccine Makers in 2026: Washington Shrank the Market, Cancer Saved Moderna",
+      "summary": "Narrower US vaccine advice cut COVID, pneumonia, RSV and flu sales, and ACIP has been frozen since March. Moderna rose 754.9% on melanoma data; BioNTech's cash is 83% of its price. We prefer BioNTech and Sanofi.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-394-diabetes-devices-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Diabetes Devices in 2026: Sensors Up, Pumps Halved, Medicare Decides",
+      "summary": "Dexcom rose 21.4% on steady sensor growth while Insulet halved on slowing US pump growth. Medicare's 3 December draft to narrow glucose-sensor coverage for type 2 patients is the risk that matters for 2027.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-393-european-defence-stocks-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "European Defence Stocks in 2026: The Money Arrives, the Market Picks",
+      "summary": "Saab rose 41.0% and Rheinmetall fell 47.2% as NATO set a 3.5% target, the EUR 150bn SAFE loans were allocated and Germany approved EUR 60.5bn of projects. We prefer Thales, BAE Systems and Saab on dips.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-392-lvmh-and-hermes-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "LVMH and Hermès in 2026: Two Leaders, One Derating",
+      "summary": "LVMH fell 42.3% and Hermes 43.8% in 2026 though both still grow; LVMH trades at 16x forward earnings and Hermes at 26x. China, the US shopper, tariffs and margins. We prefer Hermes below EUR 1,200.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-391-fewer-cattle-cheaper-pork",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Fewer Cattle, Cheaper Pork: Meat in 2026 and the Packers' Bill",
+      "summary": "Live cattle fell 5.4% and hogs 29.4%. Beef inflation slowed from 16.4% to 3.3% as imports rose and Mexico's border reopened, while November placements were the fewest since 1996. We prefer Tyson to Hormel and Pilgrim's.",
+      "tags": [
+        "commodities",
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-390-stuck-grain-sweet-ethanol",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Stuck Grain, Sweet Ethanol: Wheat, Corn and Sugar at the End of 2026",
+      "summary": "Wheat rose 9.1% but is 28% below its August high, corn 1.5% and sugar 17.7%. Funds are short 206k corn contracts, and biofuel mandates and E15 set a floor. Our H1 2027 ranges: wheat 500-620c, corn 420-500c.",
+      "tags": [
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-389-aramco-and-the-nocs",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Saudi Aramco and the National Oil Companies in 2026: Fewer Barrels, the Same Dividend",
+      "summary": "Aramco rose 10% against 49% for Brent because the war cut its barrels, and its dividend now exceeds its free cash flow. ADNOC Logistics rose 59% on tanker rates, and Petrobras is cheap but political.",
+      "tags": [
+        "equities",
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-388-europes-oil-majors",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "Europe's Oil Majors in 2026: The War Paid, BP Reset, the Discount Stayed",
+      "summary": "The six European majors rose 50% this year, ahead of Exxon and Chevron, on refining, trading and gas, and paid most of it out. BP's new plan puts dividends before buybacks; the shares trade at about half the US multiple.",
+      "tags": [
+        "equities",
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-387-us-trucking-and-freight-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "US Trucking in 2026: Spot Above Contract, Capacity Out and a Broker Merger",
+      "summary": "Truckload prices rose 16.8% and spot van rates 46% as diesel and new rules pushed capacity out; carriers re-priced, C.H. Robinson is buying RXO, and the shares sit 25-35% below their June highs.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-386-the-ipo-market-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The IPO Market in 2026: $230 Billion From 125 Deals, and a Window That Opens on Results",
+      "summary": "125 US IPOs raised a record $230.3bn, 80% of it from Anthropic, SpaceX and SK hynix. The after-market has rallied since 11 December, and 2027 hinges on Anthropic holding up through the January unlocks.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-385-the-alternative-managers-into-2027",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The Alternative Managers into 2027: The 401(k) Door Opens, the Queues Shorten",
+      "summary": "Alternative managers fell 22% on average in 2026 as fees grew. Since 15 December a 401(k) rule went final, credit-fund queues shortened and Blackstone flagged big Q4 exits. We add Apollo to Brookfield and KKR.",
+      "tags": [
+        "equities",
+        "credit"
+      ],
+      "pages": 6
+    },
+    {
+      "slug": "2026-384-the-megabanks-in-2026",
+      "date": "2026-12-24",
+      "type": "research",
+      "title": "The Megabanks in 2026: Deposits Up, Capital Spent, Shares Down",
+      "summary": "JPMorgan, Bank of America, Citi and Wells Fargo grew deposits and interest income and kept losses flat in 2026, yet fell 4-15% as rates rose. Citi and Wells, the self-help stories, are our picks.",
+      "tags": [
+        "equities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-383-ups-and-parcel-delivery-in-2026",
       "date": "2026-12-24",
       "type": "research",

@@ -1,0 +1,879 @@
+Andra Markets · Global Markets Research
+Equities and Rates · Hong Kong
+
+Thematic Research
+Report No. 2026-420 · Thursday, 24 December 2026
+
+Equities · Hong Kong property, closes of Wednesday 23 December
+
+Hong Kong Property and
+HIBOR in 2026: The Peg
+Brought the Fed Home
+Home prices rose for six months and then stopped when the Fed began to hike and the
+currency peg carried the hikes into Hong Kong’s interbank rate. Rents are at a record,
+Central offices are filling, and the landlords with cash are re-rating while New World asks
+for HK$24.9 billion. We read prices, rents, HIBOR and the peg, mortgages, offices and six
+developers and landlords.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. One-month HIBOR fixed at 4.15% on Wednesday, against 1.95% at its March
+
+prices +8.0%
+to June,
+then −1.4%
+
+low and 3.08% at the end of 2025; it is now level with the dollar’s SOFR, after trading 1.7 points
+below it in the spring. That is the peg at work: the Fed has hiked twice since September, the HKMA’s
+base rate followed to 4.50% and HSBC raised its prime rate for the first time in three years. Home
+prices rose 8.0% in the first half on the Rating and Valuation Department’s index, then slipped 1.4% to
+October, while rents rose 6.3% this year to a record. Buyers saw the turn coming: fixed-rate loans went
+from 5% of new mortgages in December to 42% in September. The listed landlords split by balance
+sheet. CK Asset, with net cash, is up 28.7%; Sun Hung Kai cut its net debt by 28%; New World lost
+HK$26.8 billion and is raising HK$24.9 billion at HK$0.90 a share. We prefer the landlords with low
+debt at half of book value, and expect home prices flat to 3% lower in the first half of 2027.
+1-month HIBOR, 23 Dec
+
+Home price index, Oct
+
+Grade A vacancy, Oct
+
+NWD rights issue
+
+4.15%
+
+319.0
+
+12.2%
+
+HK$24.9bn
+
+3.08% at end-2025; 2026
+low 1.95% (24 Mar)
+
++6.5% in 2026; −1.4%
+from June; −19.9% from
+2021 peak
+
+JLL; Central 7.0%;
+Kowloon East 19.3%
+
+11 for 1 at HK$0.90; EGM
+6 January
+
+1m HIBOR
+1.95% → 4.15%
+
+fixed-rate
+loans 5% → 42%
+
+Exhibit 1. One-month HIBOR and the dollar’s SOFR since January 2025 (%), with HIBOR minus SOFR below (bp)
+SOFR (R1) 4.19
+
+1M HIBOR (R1) 4.15
+
+2025: the
+HKMA flooded
+the system
+
+4.19
+4.15
+
+4.00
+3.00
+2.00
+
+1.95%, 24 Mar 2026
+
+0.53%, 17 Jun 2025
+
+1.00
+0
+
+HIBOR minus SOFR (bp)
+
+gap closed:
+−168bp →
+−4bp
+
+−200
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+HKMA, FRED, DAILY, 02JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: HKMA daily interbank liquidity figures (one-month HIBOR fixing, as published by the Hong Kong Association of Banks), 2
+January 2025 to 23 December 2026; Federal Reserve Bank of New York SOFR via FRED (SOFR), carried forward over US holidays.
+Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HONG KONG PROPERTY AND HIBOR
+
+1 OF 6
+
+1.0 HIBOR and the Peg
+base rate
+4.00 → 4.25
+→ 4.50%
+
+weakest
+7.8482,
+20 Oct
+
+The Fed’s hikes, imported
+
+Hong Kong does not set its own interest rates. The dollar has been fixed between HK$7.75 and
+HK$7.85 since 2005, so money flows across the band until local rates are close enough to American
+ones. The HKMA’s base rate follows the Fed’s by formula: it was 4.00% in January, 4.25% after the
+Fed’s first hike in September and 4.50% from 10 December, the day after the second (Andra Markets
+2026-154). Interbank rates took longer. For most of the year one-month HIBOR traded far below the
+dollar’s SOFR, at 1.95% against 3.63% on 24 March, because the banking system was still holding the
+cash the HKMA had created in 2025. Since mid-November it has caught up: the fixing reached 4.21%
+on Tuesday, its highest since December 2024, and 4.15% on Wednesday against SOFR at 4.19%. Part
+of the jump is the usual year-end squeeze; part is the Fed. HSBC raised its prime rate by an eighth of a
+point to 5.125% on 11 December, the first increase in three years, and Hang Seng Bank and Bank of
+China (Hong Kong) followed, the press reports. The banks moved prime by half the Fed’s quarter
+point, which is how they ration the pain.
+The peg held without a fight this year. The Hong Kong dollar traded between 7.7862 on 6 January and
+7.8482 on 20 October on the HKMA’s spot rate, close to the weak side but never on it, and Yahoo puts
+it at 7.834 on Wednesday. The test came in 2025. In May the currency hit the strong end of the band,
+the HKMA sold Hong Kong dollars, and the aggregate balance, the cash banks hold at the HKMA,
+rose to HK$173.5 billion on 6 June. One-month HIBOR fell to 0.53% on 17 June 2025, carry traders
+sold the currency to the weak side, and the HKMA bought it back until the balance was down to about
+HK$54 billion by August. It has stayed there all of 2026, apart from short swings around large share
+offerings, so no money has been withdrawn this year either. With a thin balance and a hiking Fed,
+HIBOR now moves with SOFR, and the slack that made Hong Kong mortgages cheap in 2025 and
+early 2026 is gone.
+
+HSBC prime
+5.125%, first
+rise since 2023
+
+aggregate
+balance
+≈HK$54bn
+
+Exhibit A. Hong Kong’s housing and money market scoreboard
+
+Measure
+
+End-2025
+
+Latest Date
+
+One-month HIBOR fixing
+
+3.08%
+
+4.15% 23 Dec
+
+SOFR
+
+3.87%
+
+4.19% 23 Dec
+
+HKMA base rate
+
+4.00%
+
+4.50% since 10 Dec
+
+HSBC prime rate
+
+5.00%
+
+5.125% since 11 Dec
+
+USD/HKD (HKMA spot)
+
+7.7838
+
+7.8322 30 Nov
+
+RVD home price index (1999 = 100)
+
+299.6
+
+319.0 Oct, provisional
+
+RVD rent index (1999 = 100)
+
+200.5
+
+213.2 (record) Oct, provisional
+
+Rental yield, flats under 40 m²
+
+3.6%
+
+3.6% Oct
+
+New mortgages approved (HK$ bn)
+
+31.2
+
+30.6 Oct; June peak 50.6
+
+Mortgage delinquency ratio
+
+0.14%
+
+0.10% Oct
+
+Sources: HKMA (interbank liquidity, HKD spot rate, residential mortgage survey); FRED (SOFR); Rating and Valuation Department
+(RVD) monthly price, rental and yield tables; HSBC’s prime rate as reported by Reuters via The Star (11 December 2026). October RVD
+figures are provisional.
+
+2.0 Home Prices and Rents
++12.0% from
+Mar 2025;
+−19.9% from
+2021
+
+Six good months, then a pause
+
+Hong Kong’s home prices bottomed in March 2025 after a 28% fall from the 2021 peak, and 2026
+began as the year of recovery. The RVD index rose every month from January to June, by 8.0% in all,
+to 323.4, helped by one-month HIBOR between 2% and 3%, buyers from the mainland and the inflow
+of professionals under the talent schemes. It has edged down since, to 319.0 in October, 6.5% up on the
+year and still 19.9% below September 2021. Centaline’s weekly index, which is more current, fell for
+six weeks to 157.32 in the week to 22 November, a 28-week low and about 3% below its mid-August
+high, the press reports. Two things turned it. The first is rates: HIBOR doubled from March. The
+second is Beijing’s tax rules for mainland residents, effective 24 July, which tax gains on offshore
+trusts and overseas share trading at 20% and reach the wealth that had been buying Hong Kong flats.
+The buyer who made the first half is the buyer who left in the second. The forecasters have followed.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HONG KONG PROPERTY AND HIBOR
+
+2 OF 6
+
+CCL 157.3,
+28-week low
+(22 Nov)
+
+Goldman Sachs cut its 2026 price forecast to 10% from 15% and its 2027 forecast to 4% from 7%;
+Morgan Stanley cut 2026 to 9% from 12% after a soft November; Cushman & Wakefield sees up to
+5% in 2027 if rates are stable.
+Exhibit 2. Private home prices and rents since January 2018 (RVD indices, 1999 = 100), with the rental yield on flats
+under 40 m² below (%)
+Price index
+
+Rent index
+
+Sep 2021 peak
+398.1
+
+400
+350
+319
+
+300
+
+rents: a
+record 213.2
+
+trough Mar 2025: 284.9
+
+250
+
+213
+
+200
+Rental yield, flats under 40 m² (%)
+2.0
+
+0.0
+2018
+
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Rating and Valuation Department, private domestic price and rental indices, all classes, monthly, January 2018 to October 2026
+(August to October provisional); yields for class A units (saleable area under 40 m²).
+
+yield 3.6%
+v. capped
+mortgage ≈3.4%
+
+Rents are the stronger half of the market. The RVD rent index rose in each of the first ten months to a
+record 213.2, 6.3% up on the year, and the arrivals that support prices support rents more: newcomers
+rent before they buy, and students fill the small flats. For a buyer of a flat under 40 square metres the
+gross rental yield is 3.6%, against about 3.4% on a typical HIBOR mortgage, which is HIBOR plus 1.3
+points capped at prime less 1.75 points; the cap binds at today’s HIBOR, so the bank, not the borrower,
+absorbs the rest. Owning still pays a little more than renting on small flats, and the margin has nearly
+gone on the large ones, which yield 2.4%. Dearer mortgages push marginal buyers into renting, so we
+expect rents to keep rising in 2027 while prices stall.
+
+3.0 Mortgages
+
+Buyers fixed before the turn
+
+Exhibit 3. How new mortgages are priced: shares linked to HIBOR, fixed and linked to prime (% of new loans
+approved), with new loans approved below (HK$ billion)
+Linked to HIBOR
+
+Fixed rate
+
+fixed 4.8%
+(Dec) → 42.4%
+(Sep)
+
+Linked to prime
+
+100%
+75%
+53%
+
+50%
+
+prime-linked
+1.3% → 12.9%
+in October
+
+30%
+
+25%
+
+13%
+
+0%
+New loans approved (HK$ bn)
+40
+20
+0
+
+Jan 25
+
+Apr
+
+Jul
+
+Oct
+
+Jan 26
+
+Apr
+
+Jul
+
+Oct
+
+Source: HKMA residential mortgage survey, monthly, January 2025 to October 2026 (shares of new loans approved by number; loans
+approved by value).
+
+approvals
+HK$50.6bn (Jun)
+→ HK$30.6bn
+
+Hong Kong’s homeowners have always borrowed at floating rates, and 2026 is the year they stopped.
+In December 2025, 90% of new mortgages were priced off HIBOR and 4.8% were fixed; by
+September the fixed share was 42.4%, as banks offered two- and three-year fixed rates and buyers took
+them while HIBOR was low. In October, as HIBOR rose to the cap, the share priced off prime jumped
+to 12.9% from 1.3%. The volume of lending peaked with prices: loans approved reached HK$50.6
+billion in June and fell to HK$30.6 billion in October, and new applications have fallen in each month
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HONG KONG PROPERTY AND HIBOR
+
+3 OF 6
+
+delinquency
+0.10%
+
+since June. The stock of mortgages is HK$1,980 billion and the delinquency ratio 0.10%, near the
+lowest on record. The fixed loans delay the pain for 2026 buyers by two or three years, but most of the
+stock, borrowed before this year, floats, and at the cap a 25-point rise in prime adds about 3% to a
+typical monthly payment. The HKMA’s November survey is due by the end of the month.
+
+4.0 Offices
+Prime Central
+rents +19.8%
+(C&W)
+
+Central fills, Kowloon East does not
+
+The office market has split by district. Banks, brokers and law firms have taken space in Central on the
+back of the listing boom, the largest in the world outside New York this year (Andra Markets 2026290), and JLL’s Central vacancy rate fell to 7.0% in October, from 7.8% in August; overall Grade A
+vacancy is 12.2%, the lowest since May 2023. Cushman & Wakefield has prime Central rents up
+19.8% this year and the city average up 8.1% to HK$46.8 a square foot, and forecasts another 5-7% in
+2027. The rest of the market is still oversupplied. Kowloon East is 19.3% vacant and its rents fell 3.2%
+in October alone; Hong Kong East is 14.7% vacant. The RVD’s official Grade A rent index, which
+weights all districts, is flat on the year and 24% below its 2019 peak. A landlord’s results this year
+depended on its address: Sun Hung Kai’s two IFC towers are close to fully let and Swire’s newest
+buildings, Two Taikoo Place and Six Pacific Place, are 80% and 70% let.
+
+RVD Grade A
+rents −24%
+from 2019
+
+Exhibit B. Grade A office vacancy and rents by district
+
+District
+
+Vacancy, Sep
+
+Vacancy, Oct
+
+Rents, Oct m/m Landlords
+
+Central
+
+7.2%
+
+7.0%
+
++2.2% SHKP, Henderson, HK Land
+
+Wanchai / Causeway Bay
+
+10.3%
+
+10.3%
+
++1.0% Hysan, Swire
+
+Tsimshatsui
+
+6.2%
+
+6.0%
+
+stable NWD (Victoria Dockside)
+
+Hong Kong East
+
+14.3%
+
+14.7%
+
+stable Swire (Taikoo Place)
+
+Kowloon East
+
+19.7%
+
+19.3%
+
+−3.2% SHKP, Henderson, Link
+
+Overall Grade A
+
+12.4%
+
+12.2%
+
++0.9%
+
+Source: JLL Hong Kong monthly office releases (26 October and 25 November 2026). ‘Stable’ where JLL reports no material change.
+Landlords are examples, not a full list.
+
+5.0 The Developers and Landlords
+SHKP net
+debt −28%,
+gearing 10.7%
+
+HK$82bn of
+bank loans:
+10% repaid,
+2 years more
+
+Debt decided the year
+
+The results of the six largest names show who could afford the year. Sun Hung Kai Properties, the
+largest, made an underlying profit of HK$22.85 billion in the year to June, up 4.6%, sold HK$40.6
+billion of homes and used the cash to cut net debt by 28% to HK$67.6 billion; gearing fell to 10.7%
+and its average cost of debt to 3.0% from 3.7%. CK Asset had net cash of HK$21.9 billion at the end
+of June after selling its stakes in UK Rails and UK Power Networks, and its underlying profit rose
+5.0% to HK$6.64 billion. Henderson Land’s underlying profit rose 66% to HK$5.07 billion in the first
+half on home sales and land resumed by the government for the Northern Metropolis, with gearing at
+17.9%. Swire Properties’ recurring underlying profit rose 36% as it booked flat sales, while office rents
+were flat. Link REIT, the landlord of the housing-estate malls, is the one hurt by rates and shopping
+habits: rents on renewed leases fell 7.5%, its average borrowing cost rose to 3.29% and its distribution
+per unit was flat at HK$1.2725. The low debt costs are the HIBOR of 2025 and early 2026; floating
+loans now reprice near 4%.
+New World Development is the exception that defines the sector. It lost HK$26.8 billion in the year to
+June, HK$18.3 billion of it on 11 SKIES, the airport retail project it has now handed back, and has
+deferred the distributions on several of its perpetual bonds through 2026, most recently on payments
+due on 16 and 22 December. Its net debt is HK$126.3 billion against cash of HK$17 billion. On 15
+November it proposed a recapitalisation: a rights issue of eleven new shares for each one held at
+HK$0.90, raising HK$24.9 billion, underwritten and backed by the Cheng family’s Chow Tai Fook,
+which owns 45.3%; 10% of HK$82.0 billion of bank loans due between March 2027 and December
+2029 will be repaid and the rest extended by two years, if every lender agrees. The shares closed at
+HK$4.87 before the announcement and at HK$3.02 on Wednesday, cum rights; at that price the
+theoretical ex-rights value is about HK$1.08, which the subscription price undercuts by 16%. The
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HONG KONG PROPERTY AND HIBOR
+
+4 OF 6
+
+CKA: net
+cash HK$21.9bn
+
+TERP at
+Wednesday’s
+close ≈ HK$1.08
+
+equity is being diluted to save the loans; the bondholders’ deferred coupons stay deferred. Shareholders
+vote on 6 January and the shares go ex-rights on 8 January.
+Exhibit C. Results, debt and book value of six Hong Kong developers and landlords (HK$)
+
+Company
+
+Period
+
+Underlying profit
+
+Net debt
+
+Gearing
+
+Debt cost
+
+Book/share
+
+P/B
+
+Sun Hung Kai
+
+FY Jun-26
+
+22.9bn, +4.6%
+
+67.6bn
+
+10.7%
+
+3.0%
+
+218.8
+
+0.48
+
+Henderson Land
+
+1H26
+
+5.07bn, +66%
+
+58.4bn
+
+17.9%
+
+3.30%
+
+67.2
+
+0.42
+
+CK Asset
+
+1H26
+
+6.64bn, +5.0%
+
+cash 21.9bn
+
+n/a
+
+n/a
+
+114.3
+
+0.44
+
+New World
+
+FY Jun-26
+
+loss 26.8bn
+
+126.3bn
+
+n/a
+
+n/a
+
+59.50*
+
+0.19*
+
+Link REIT
+
+1H FY27
+
+DPU 1.27, +0.3%
+
+n/a
+
+23.3%
+
+3.29%
+
+56.99
+
+0.69
+
+Swire Properties
+
+1H26
+
+4.90bn, +11%
+
+40.3bn
+
+14.8%
+
+3.3%
+
+47.08
+
+0.52
+
+Sources: company results announcements on HKEX: SHKP (10 September 2026), Henderson Land (20 August), CK Asset (13 August),
+New World Development (30 September), Link REIT (12 November), Swire Properties (6 August). P/B is the 23 December close over book
+value per share; Henderson’s book value is shareholders’ funds over its weighted average share count; Link’s gearing is net gearing.
+*New World’s book value is before the rights issue, which cuts it to HK$5.78 a share on the company’s adjustment; its P/B is the
+theoretical ex-rights price at the 23 December close over HK$5.78. New World reports a loss; its net profit from recurring operations was
+HK$2.2 billion.
+
+6.0 Valuation
+
+Half of book, and earned
+
+Exhibit 4. Hong Kong developers, landlords and the market in 2026: price change to 23 December (%)
++33.5%
+
+Wharf REIC
+
++28.7%
+
+CK Asset
++16.8%
+
+Swire Properties
+
++13.4%
+
+Link REIT
+
++11.9%
+
+Sun Hung Kai Properties
++1.7%
+
+Sino Land
+HSBC
+
++0.7%
+
+Henderson Land
+
++0.6%
+
+Hang Seng Index
+
+−11.8%
+
+HKEX
+
+−12.3%
+−29.8%
+
+Hang Lung Properties
+New World Development
+
+net cash and
+low gearing
+led
+
+−58.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+NWD −58%;
+low HK$1.82,
+26 Nov
+
+Source: Yahoo Finance daily closes in Hong Kong dollars (0016, 0012, 1113, 0017, 0823, 1972, 0101, 0083, 1997, 0005, 0388.HK and
+^HSI), 31 December 2025 to 23 December 2026. Price returns, before dividends; New World’s price is cum rights.
+
+P/B: 0.42-0.69;
+Link the
+highest
+
+The shares have rewarded the balance sheets. CK Asset rose 28.7%, Swire Properties 16.8%, Link
+13.4% and Sun Hung Kai 11.9%, while the Hang Seng fell 11.8% (Andra Markets 2026-378 uses the
+same close). Henderson is flat; Hang Lung Properties, with its mainland malls, lost 29.8%; New World
+lost 58.0%. Most of the gains came by May, when home prices peaked; Sun Hung Kai is 27.8% below
+its high of 6 May. Even after the rise, the developers trade at about half of book value: Sun Hung Kai
+at 0.48 times its HK$218.8 a share, Henderson at 0.42, CK Asset at 0.44, Swire at 0.52 and Link at
+0.69. Book values rest on valuers’ capitalisation rates set when HIBOR was 2-3%; if rates stay near
+4%, the discount is partly the market writing down the valuations before the valuers do. Trailing
+dividend yields are 3.6-6.4%, Link’s the highest, against 4.15% on one-month money.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HONG KONG PROPERTY AND HIBOR
+
+5 OF 6
+
+HSI −11.8%;
+sector mostly
+up
+
+7.0 What to Watch
+
+The Fed decides for Hong Kong
+
+Exhibit D. What to watch
+
+When
+
+Event
+
+Why it matters
+
+31 Dec
+
+HKMA mortgage survey, November
+
+fixed versus HIBOR; approvals
+
+Late Dec-Jan
+
+RVD prices and rents, November
+
+is the price decline widening?
+
+6 Jan 2027
+
+New World EGM on the rights issue
+
+the vote and the lenders’ consent
+
+8 Jan 2027
+
+New World shares go ex-rights
+
+subscription to 29 January
+
+27-28 Jan 2027
+
+FOMC
+
+a third hike lifts the base rate to 4.75%
+
+Late Feb 2027
+
+Sun Hung Kai interim results; budget
+
+sales, gearing; stamp duties
+
+Mar 2027
+
+Henderson, CK Asset, Swire results
+
+revaluations at 4% money
+
+Sources: New World circular timetable (11 December 2026); HKMA and RVD publication patterns; Federal Reserve 2027 calendar;
+companies’ usual reporting dates, which are indicative.
+
+8.0 Our Reading
+prices 0 to
+−3% in 1H27
+
+Own the balance sheets
+
+Our China reports this week covered mainland property and the Hang Seng (Andra Markets 2026-290
+and 2026-379); this is our first on Hong Kong’s own housing market and landlords, and since Monday
+the Hang Seng has risen 1.7% to 22,593.49. Hong Kong’s recovery was real and rate-dependent, and
+the peg has now taken away the cheap money. We expect home prices flat to 3% lower in the first half
+of 2027 and rents 3-5% higher, with Central offices the one part of commercial property where rents
+still rise. We prefer the landlords that paid down debt in the good months, Sun Hung Kai, CK Asset
+and Swire Properties, at half of book value with yields near 4%, to Link, whose costs rise with every
+roll, and to New World’s equity, which is being rebuilt at the lenders’ price. Our numbers rest on
+HIBOR near 4% through the first half: each quarter point on prime adds about 3% to a capped
+mortgage payment. What would change our view is a Fed that stops hiking, which would bring HIBOR
+down within weeks and revive the spring’s buyers; the risk is a third hike and a weak-side test of the
+peg.
+
+reading: the peg brought the Fed home. prices pause, rents keep rising;
+own the landlords that cut debt at half of book, not the ones
+refinancing into 4% money
+Methodology and Source Notes
+Method. HIBOR is the Hong Kong Association of Banks’ one-month fixing as published in the HKMA’s daily interbank liquidity
+figures, which also give the base rate and the aggregate balance; the HKD spot rate is from the HKMA’s exchange fund statistics (to
+30 November), and the 23 December spot from Yahoo Finance. SOFR is from FRED. House prices, rents and yields are the RVD’s
+monthly tables to October 2026 (August to October provisional); mortgage data are the HKMA’s residential mortgage survey to
+October. Company figures are from results announcements and circulars on HKEX; book value per share is reported except for
+Henderson, where we divide shareholders’ funds by the weighted share count. Share prices are Yahoo Finance closes of 23 December.
+Secondary, not checked against a primary source: HSBC’s and other banks’ prime rates (Reuters via The Star, Longbridge); the
+Centaline index (press); the mainland tax rules (law-firm summaries and press); Goldman Sachs, Morgan Stanley and Cushman &
+Wakefield forecasts and office rents (The Standard, The Star, Cushman & Wakefield release); JLL vacancy (JLL releases). The typical
+mortgage terms (HIBOR plus 1.3 points, capped at prime less 1.75 points) are market convention, not a single bank’s quote, and the
+3% payment effect is our arithmetic. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. HKMA; Hong Kong Association of Banks; Rating and Valuation Department; FRED; HKEX filings of Sun Hung
+Kai Properties, Henderson Land, CK Asset, New World Development, Link REIT and Swire Properties; Yahoo Finance; JLL;
+Cushman & Wakefield; Reuters; The Standard; Longbridge; Andra Markets 2026-154, 2026-290, 2026-378 and 2026-379.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HONG KONG PROPERTY AND HIBOR
+
+6 OF 6
+
+prefer SHKP,
+CKA, Swire;
+avoid NWD
+equity

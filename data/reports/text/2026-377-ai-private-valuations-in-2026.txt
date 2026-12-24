@@ -141,7 +141,7 @@ Until November the most valuable AI companies were priced by their investors. Th
 in June, which had absorbed xAI in February at a value of $125 billion (Andra Markets 2026-29), and
 of Anthropic in November ended that. Anthropic sold shares at $83 on 18 November, about $1.1
 trillion on the 13.37 billion shares outstanding and 15% above its $965 billion private round in May; it
-closed on Wednesday at $152.91, 84.2% above the offer, after a 7.2% fall on Monday and a 10.9% rise
+closed on Wednesday at $152.91, 84.2% above the offer, after a 7.2% fall on Tuesday and a 10.9% rise
 on Wednesday. Our report on its first five weeks (2026-285) put it at $1.99 trillion on 21 December.
 SpaceX is 14.7% above its $135 offer, while Cerebras is 29.6% below its $185. The stocks that trade
 on OpenAI’s fortunes have moved with the news: SoftBank, which owns about 13% of it (2026-243),

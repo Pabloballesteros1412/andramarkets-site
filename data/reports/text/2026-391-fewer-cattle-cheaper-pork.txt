@@ -1,0 +1,870 @@
+Andra Markets · Global Markets Research
+Commodities · Livestock and Meat
+
+Thematic Research
+Report No. 2026-391 · Thursday, 24 December 2026
+
+Commodities · Cattle, hogs and the meat packers, closes of Wednesday 23 December
+
+Fewer Cattle, Cheaper Pork:
+Meat in 2026 and the Packers’
+Bill
+Cattle stayed near record prices on the smallest herd in 75 years, but futures slipped as
+imports rose and Mexico’s border reopened, hogs lost 29% and beef inflation fell from 16%
+to 3%. This report covers live and feeder cattle, lean hogs, the herd cycle, screwworm and
+import policy, beef in the CPI, and the results and valuation of Tyson, JBS, Hormel and
+Pilgrim’s Pride.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Live cattle settled at 219.5 cents a pound on 23 December, 5.4% lower this
+
+beef CPI
++16.4% → +3.3%
+
+year after a 19.7% rise in 2025, and feeder cattle at 324.9 cents, 7.2% lower; lean hogs fell 29.4% to
+60.1 cents. The herd is still shrinking: feedlots placed the fewest cattle for a November since 1996, and
+the USDA expects beef output to fall 4.5% this year and 1.2% in 2027. What took the heat out of beef
+was imports, up 19.5% under wider quotas, and the phased reopening of the Mexican border despite
+more than 240 screwworm cases in the US. Beef and veal prices rose 3.3% in the year to November,
+from 16.4% last December. The packers paid: Tyson’s beef unit lost $654 million and JBS’s North
+American beef broke even at best. We expect live cattle at 205-240 cents in the first half of 2027 and
+prefer Tyson to Hormel and Pilgrim’s Pride.
+Live cattle, front month,
+23 Dec
+
+Lean hogs, front month,
+23 Dec
+
+Beef and veal CPI, Nov,
+y/y
+
+Feedlot placements,
+November
+
+219.5¢
+
+60.1¢
+
++3.3%
+
+1.51m
+
+−5.4% in 2026; −15.1%
+from 30 Apr high
+
+−29.4% in 2026; −41.7%
+from 28 Jul
+
++16.4% in December 2025
+(BLS)
+
+−5%, fewest for a
+November since 1996
+
+cattle −5.4%,
+hogs −29.4%
+
+Tyson beef
+−$654m
+
+Exhibit 1. Live and feeder cattle, CME front-month futures since January 2025 (US cents a pound), with money
+managers’ net position in live cattle below (thousand contracts)
+FEEDER CATTLE (R1) 325
+
+feeders
+380.2¢,
+14 Oct 2025
+
+LIVE CATTLE (R1) 220
+350
+325
+
+300
+250
+220
+
+200
+
+Managed money net position in CME live cattle, thousand contracts
+100
+
+funds: 138k
+→ 31k
+
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+CME VIA YAHOO FINANCE; CFTC, 07JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (LE=F, GF=F), daily settlements, 7 January 2025 to 23 December 2026; the continuous front month rolls
+between contracts. Lower panel: CFTC disaggregated Commitments of Traders, futures only, managed money long minus short, carried
+forward between reports.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEAT AND CATTLE IN 2026
+
+1 OF 6
+
+1.0 Cattle: A Record Market That Cooled
+30 Apr:
+258.5¢,
+the high
+
+Tight supply, softer prices
+
+Cattle prices peaked in the spring and spent the rest of the year easing from a very high level. Live
+cattle reached 258.5 cents on 30 April and feeder cattle 375.9 cents on 14 April, just short of their
+October 2025 record of 380.2. Then three things took the edge off: imports of lean beef under wider
+quotas, the gradual return of Mexican feeder cattle from late August, and plentiful, cheaper pork and
+chicken. Live cattle fell to 210.2 cents on 2 September and closed the year at 219.5, while feeders
+made a 2026 low of 316.0 cents as recently as 16 December. Even so, cattle are dear by any longer
+measure: the USDA puts the 2026 average price of fed steers at $236.31 per hundredweight, 5.3%
+above 2025’s record, though its December report cut 2027 to $235 ‘on reduced packer demand’. The
+funds have noticed: money managers’ net long in live cattle fell from 138,018 contracts on 5 May to
+30,966 on 21 December, the smallest of the year, and in lean hogs they have been net short since June.
+
+steers $236
+2026 avg,
++5.3%
+
+Exhibit A. The herd cycle in numbers
+
+Measure
+
+Latest
+
+A year earlier
+
+All cattle and calves, 1 Jan 2026
+
+86.2m
+
+86.5m
+
+−0.4% Cattle, 30 Jan
+
+Beef cows, 1 Jan 2026
+
+27.6m
+
+27.9m
+
+−1.0% Cattle, 30 Jan
+
+Beef replacement heifers, 1 Jan
+
+4.71m
+
+4.66m
+
++1% first rise since 2021
+
+2025 calf crop
+
+32.9m
+
+33.6m
+
+−2% Cattle, 30 Jan
+
+Cattle on feed, 1 Dec 2026
+
+11.5m
+
+11.7m
+
+−2% Cattle on Feed, 18 Dec
+
+Placements, November
+
+1.51m
+
+1.59m
+
+−5% lowest since 1996
+
+Marketings, November
+
+1.51m
+
+1.52m
+
+−1% Cattle on Feed, 18 Dec
+
+24.90 / 24.61bn lb
+
+26.07bn lb
+
+US beef production, 2026 / 2027
+
+Change Report
+
+−4.5% / −1.2% WASDE, 10 Dec
+
+Sources: USDA NASS, ‘Cattle’ (30 January 2026) and ‘Cattle on Feed’ (18 December 2026), feedlots of 1,000 head or more; USDA
+WASDE-678 (10 December 2026). The year-earlier heifer and calf figures are Andra Markets arithmetic from the published percentage
+changes.
+
+2.0 The Herd: Still Not Rebuilding
+86.2m head,
+a 75-year
+low
+
+Heifers are the tell
+
+High prices should make ranchers keep heifers to breed, and in 2026 they barely did. The USDA’s
+January count found 86.2 million cattle and calves, the fewest in 75 years, 27.6 million beef cows, 1%
+fewer, and 4.71 million beef replacement heifers, up 1%, the first rise since 2021 but far below the
+rates of the last rebuilding in 2015-18. The July count showed beef cows 200,000 lower again and
+heifers held for breeding up 2.7%: stabilising, not rebuilding. The cattle that are not being kept are still
+being fed out, so the shortage shows up first in the feedlots. On 18 December the USDA reported
+1.51 million placements in November, 5% fewer than a year earlier and the lowest for the month since
+the series began in 1996, against a trade estimate of 2.9% more; no weight class beat last year. Fewer
+placements in November mean fewer fed cattle to sell from April to June, which is why the USDA cuts
+beef production again in 2027 and why the second quarter is the tightest of the coming year.
+
+trade expected
+placements
++2.9%
+
+Exhibit 2. US consumer prices of beef and veal, pork, poultry and all food at home, change on a year earlier (%)
+Beef and veal
+
+Pork
+
+Poultry
+
+Food at home
+
+beef: +16.4%
+Dec 2025,
++3.3% Nov
+
+15%
+12%
+10%
+8%
+5%
+3%
+1%
+
+2%
+0%
+−2%
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+−2%
+
+Source: BLS, CPI-U, US city average, not seasonally adjusted (CUUR0000SEFC, SEFD, SEFF, SAF11), from the BLS database, January
+2024 to November 2026. October 2025 and October 2026 are blank because the BLS collected no October 2025 prices. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEAT AND CATTLE IN 2026
+
+2 OF 6
+
+3.0 Beef in the CPI: The Spike Has Passed
+ground beef
+$6.76/lb,
++3.4%
+
+Dear, but no longer rising fast
+
+Beef was the most visible item of 2025’s food inflation and has become one of the quietest of 2026’s.
+The BLS index for beef and veal rose 16.4% in the year to December 2025, was still up 14.8% in April
+and has slowed in every month since that the BLS has published, to 3.3% in November. Ground beef
+averaged $6.76 a pound in November, 3.4% more than a year earlier (Andra Markets 2026-319) and
+slightly below its August peak of $6.92; sirloin steak cost $13.93, up 4.4%, and the steak index rose
+5.5%. The other meats are now a brake: pork prices fell 1.5% and a whole chicken cost $2.01 a pound,
+1.5% less, as both supplies grew. Meats as a whole rose only 1.9%, against 3.1% for all food at home
+and 3.7% for the whole index (Andra Markets 2026-219). The retail price lags the cattle market by
+some months and the packers’ margins absorb the rest, so the fall in futures since April is now reaching
+the shelf; we expect beef inflation of 0-4% through the middle of 2027 unless the second-quarter
+squeeze sends cattle back to their spring highs.
+
+4.0 Screwworm and the Border
+5 ports:
+Del Rio
+25 Jan 2027
+
+chicken
+$2.01/lb,
+−1.5%
+
+Imports did the work
+
+Policy did more than the herd to change the beef market this year. Mexico used to send more than a
+million feeder cattle a year across the border before the United States halted them over the New World
+screwworm, a parasitic fly. In June the fly was found in Texas, and by mid-December more than 240
+cases had been confirmed in Texas, Arizona and New Mexico, with November’s count triple
+October’s, Bloomberg reported. Washington has reopened the border anyway, one port at a time and
+with treatment and inspection of every animal: Douglas on 24 August, Santa Teresa on 24 September,
+Columbus on 26 October, Nogales on 30 November, and Del Rio, Texas, from 25 January; on 23
+December the USDA named Douglas as the site of a sterile-fly dispersal centre. Meat imports moved
+faster. A proclamation of 6 February added 80,000 tonnes to Argentina’s beef quota for 2026, and one
+of 26 August opened a 300,000-tonne quota for lean trimmings from 1 September, of which Brazil is
+the main beneficiary; Brazilian beef is also exempt from the 25% Section 301 duty (Andra Markets
+2026-350). The USDA expects beef imports to rise 19.5% to 6.44 billion pounds this year and to stay
+near that level in 2027.
+
+imports
++19.5% to
+6.44bn lb
+
+Exhibit 3. US beef supply: production and imports, 2025 to 2027 (billion pounds, carcass weight)
+Production
+30.00
+
+Imports
+
+26.07
+
+24.90
+
+24.61
+
+imports fill
+most of the gap
+
+20.00
+
+10.00
+5.39
+
+0.00
+
+2025
+
+6.44
+
+2026 (proj.)
+
+6.28
+
+2027 (proj.)
+
+Source: USDA, WASDE-678, 10 December 2026, US meats supply and use; 2026 and 2027 are projections. Production falls 4.5% in 2026
+and 1.2% in 2027; imports rise 19.5% in 2026 and fall 2.5% in 2027.
+
+5.0 Hogs: Too Many Pigs, Too Few Buyers
+Q4 hogs
+$48/cwt,
+−26%
+
+The cutout fell with exports
+
+Pork had the worst year of the meats. Lean hogs rose to 103.1 cents on 28 July on summer demand and
+fell to 49.9 cents on 25 November, before recovering to 60.1 cents on the February contract. The
+supply is ample and the buyers are scarce. The USDA’s Hogs and Pigs report of 23 December counts
+75.8 million hogs on 1 December, 1% more than a year earlier, a pig crop up 1% and plans to farrow
+2% more sows in the winter and spring. Exports are under pressure from cheaper European and
+Brazilian pork, and domestic demand ‘softened as inflation continued to pressure the American
+consumer’, JBS said in November. The USDA expects barrows and gilts to average $48 per
+hundredweight in the fourth quarter, 26% less than a year earlier, and $59 in 2027. Cheap corn keeps
+feeding margins tolerable, so producers have little reason to cut the herd quickly. The packers feel it in
+price, not volume: Tyson’s average pork price fell 13.6% in its fourth quarter while its pork volume
+rose 15.3%, helped by an extra week.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEAT AND CATTLE IN 2026
+
+3 OF 6
+
+75.8m hogs,
++1%
+
+Exhibit 4. Lean hogs, CME front-month futures since January 2025 (US cents a pound), with money managers’ net
+position below (thousand contracts)
+
+28 Jul:
+103.1¢
+
+LEAN HOGS (R1) 60
+
+100
+80
+60
+60
+
+Managed money net position in CME lean hogs, thousand contracts
+
+100
+0
+
+funds: +128k
+→ −57k
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+CME VIA YAHOO FINANCE; CFTC, 07JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (HE=F), daily settlements, 7 January 2025 to 23 December 2026; the roll from December to February added 4.1
+cents on 15 December. CFTC disaggregated Commitments of Traders, futures only, managed money long minus short, carried forward
+between reports.
+
+Exhibit 5. Tyson, JBS, Hormel, Pilgrim’s Pride, consumer staples and the S&P 500 in 2026 (31 December 2025 =
+100), with live cattle’s change below (%)
+XLP (R1) 114
+
+TSN (R1) 108
+
+JBS (R1) 96
+
+HRL (R1) 78
+
+PPC (R1) 76
+120
+
+114
+108
+
+100
+
+96
+
+80
+78
+76
+
+Live cattle, % change since 31 December 2025
+
+HRL −11.6%
+on 3 Dec
+
+10%
+0%
+−10%
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (TSN, JBS, HRL, PPC, XLP, ^GSPC, LE=F), 31 December 2025 to 23 December 2026. Price
+returns, dividends excluded. XLP is the Consumer Staples Select Sector SPDR fund.
+
+6.0 The Packers: Beef Loses, Chicken Pays
+TSN +8.7%
+on results,
+16 Nov
+
+Danantara:
+$2.5bn for 25%
+of JBS Australia
+
+Tyson, JBS, Hormel, Pilgrim’s Pride
+
+Dear cattle are a cost to the packers, and 2026 showed how large. Tyson’s beef segment lost
+$654 million on an adjusted basis in the year to 3 October, against $275 million in 2025, while chicken
+earned $1.86 billion and prepared foods $1.33 billion; adjusted earnings per share fell 17% to $3.44.
+For fiscal 2027 Tyson guides to a beef result between a $300 million loss and a $100 million profit,
+sales 3.5-5.5% lower as it shrinks its beef network, and adjusted operating income of $1.7-2.15 billion,
+and the shares rose 8.7% on the day. JBS’s North American beef earned a third-quarter adjusted
+EBITDA of minus $2 million, improving from a 2.9% negative margin in July to 3.9% positive in
+September as the border crossings reopened, but its US pork EBITDA fell 83% and group leverage
+rose to 3.54 times. Pilgrim’s Pride, majority-owned by JBS, saw its adjusted EBITDA margin halve to
+6.8% as chicken supply grew 2.2%; JBS has offered 2.086 of its shares for each Pilgrim’s share it does
+not own, worth $28.81 today against a $29.83 share price. Hormel guided to adjusted earnings of
+$1.32-1.42 a share in fiscal 2027, below the $1.44 of 2026, and fell 11.6% on the day.
+JBS is also rearranging itself. On 17 December Australia’s Foreign Investment Review Board approved
+a partnership in which Danantara, the investment arm of Indonesia’s sovereign wealth fund, will put
+$2.5 billion into a joint venture for 25% of it, to which JBS contributes its Australian and New Zealand
+businesses; JBS Australia has raised A$2.4 billion of its own bank financing ahead of the deal. The
+price implies about $10 billion for the venture, new money included, against a group market value of
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEAT AND CATTLE IN 2026
+
+4 OF 6
+
+JBS beef NA:
+−2.9% Jul →
++3.9% Sep
+
+about $15 billion with $19.3 billion of net debt, which is the case for the shares. Wesley Batista Filho
+becomes global chief executive in January, and the Pilgrim’s bid, if it succeeds, would put the whole
+chicken business under JBS for shares rather than cash.
+Exhibit B. The four packers: latest results, guidance and valuation
+
+Tyson (FY Oct)
+
+JBS (Q3)
+
+Hormel (FY Oct)
+
+Pilgrim’s (Q3)
+
+Sales
+
+$56.4bn, +3.6%
+
+$22.7bn, +0.6%
+
+$12.1bn
+
+$4.65bn, −2.2%
+
+Profit measure
+
+adj op inc −14%
+
+EBITDA −36%
+
+adj op inc +4.1%
+
+EBITDA −50%
+
+Beef / pork signal
+
+beef −$654m adj
+
+US beef −$2m
+
+retail vol. −7%
+
+US margin 6.9%
+
+$3.44, −17%
+
+$0.16 v $0.54
+
+$1.44
+
+$0.49 v $1.44
+
+op inc $1.7-2.15bn
+
+none
+
+EPS $1.32-1.42
+
+none
+
+Share price, 23 Dec
+
+$63.10
+
+$13.81
+
+$18.50
+
+$29.83
+
+Change in 2026
+
++7.6%
+
+−4.2%
+
+−21.9%
+
+−23.5%
+
+18.3x trailing
+
+n.m.
+
+13.5x guide
+
+22.3x trailing
+
+3.3%
+
+net debt 3.54x
+
+6.4%
+
+net debt 1.76x
+
+Adjusted EPS
+Guidance
+
+P/E
+Yield / leverage
+
+Sources: Tyson 8-K of 16 November 2026 (53-week year to 3 October); JBS 8-K of 9 November 2026 (IFRS); Hormel 8-K of 3 December
+2026 (year to 25 October); Pilgrim’s Pride 8-K of 28 October 2026; all via SEC EDGAR. Yahoo Finance prices. Pilgrim’s trailing P/E
+uses net income for the twelve months to 27 September ($319m) and 238.1m shares; Hormel’s P/E uses the guidance midpoint; yields use
+the current quarterly dividend annualised.
+
+Exhibit 6. Price return of livestock futures and the meat companies in 2026, to 23 December (%)
++13.8%
+
+Consumer staples (XLP)
+S&P 500
+
++7.8%
+
+Tyson Foods
+
++7.6%
++1.5%
+
+Corn*
+−4.2%
+
+JBS
+
+−5.4%
+
+Live cattle*
+
+−7.2%
+
+Feeder cattle*
+−21.9%
+
+Hormel Foods
+
+−23.5%
+
+Pilgrim’s Pride
+Lean hogs*
+
+hogs and
+chicken worst
+
+−29.4%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. *CME and CBOT continuous front-month futures; rolls
+between contracts affect the change. Price returns, dividends excluded.
+
+7.0 Our Reading: 2027
+LC 205-240¢,
+hogs 55-75¢
+
+chicken
++0.4% y/y:
+the value meat
+
+Tight spring, softer summer
+
+What is new since our December review of the farm markets (Andra Markets 2026-188) is that the
+feedlot data have turned tighter, the border is reopening faster and the funds have mostly left cattle.
+The second quarter of 2027 should bring the fewest fed cattle in years, so we expect
+live cattle at 205-240 cents in the first half, firm into the spring and softer as Mexican feeders and
+imports arrive; a screwworm case that closes the border again is the upside risk, and a recession in beef
+demand the downside. Hogs should hold 55-75 cents on cheap feed and steady supply. Among the
+companies we prefer Tyson, at 18 times trailing earnings: beef losses are shrinking from their worst,
+and chicken and prepared foods carry the group. Hormel looks cheap at 13.5 times guidance with a
+6.4% yield, but it is a turnaround with no growth in 2027 and a higher advertising bill. Pilgrim’s trades
+above JBS’s offer, so it already prices a better bid; JBS itself has the most to gain from a recovery in
+US beef but carries 3.5 times leverage.
+For shoppers and restaurants the message is relief, slowly. Beef will stay the dearest meat in 2027,
+because the cow herd takes two years to rebuild once ranchers decide to keep heifers, and there is no
+sign yet that they have decided. But its price is now rising with general inflation rather than three times
+faster, and chicken, up only 0.4% in a year, and pork, down 1.5%, give buyers somewhere to go. That
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEAT AND CATTLE IN 2026
+
+5 OF 6
+
+Tyson over
+Hormel and
+Pilgrim’s
+
+favours the companies with the most chicken and prepared foods, which is Tyson more than Hormel,
+and restaurant chains whose menus lean on chicken rather than burgers (Andra Markets 2026-319).
+The two things that would change our view are a screwworm outbreak large enough to stop the
+Mexican trade again, which would add 20-30 cents to cattle within weeks, and a consumer slowdown
+deep enough to make even cheaper beef hard to sell; we watch the weekly APHIS count and the Del
+Rio reopening most closely.
+Exhibit C. Three cases for the first half of 2027
+
+Live cattle
+(¢/lb)
+
+Lean hogs
+(¢/lb)
+
+Supply
+returns
+
+190-210
+
+50-60
+
+−2% to 0%
+
+25% Mexican feeders flow, imports
+high
+
+Central
+
+205-240
+
+55-75
+
+0% to 4%
+
+55% tight spring, softer summer
+
+Squeeze
+
+240-270
+
+70-85
+
+5% to 9%
+
+20% screwworm shuts the border again
+
+Case
+
+Beef CPI,
+Odds What it takes
+y/y
+
+Source: Andra Markets estimates. Futures ranges are front-month averages over the half, not single days.
+
+Exhibit D. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Weekly
+
+APHIS screwworm detections
+
+a border that could close again
+
+12 Jan 2027
+
+WASDE and cattle price forecast
+
+2027 beef output −1.2%
+
+13 Jan 2027
+
+US CPI for December
+
+beef and veal at +3.3% y/y
+
+25 Jan 2027
+
+Del Rio, Texas reopens to Mexican cattle
+
+the largest crossing
+
+Late Jan 2027
+
+Cattle on Feed; annual Cattle inventory
+
+whether heifers are being kept
+
+Early Feb 2027
+
+Tyson first-quarter results
+
+the beef loss in the tightest quarter
+
+Feb 2027
+
+Pilgrim’s and JBS fourth-quarter results
+
+chicken margins, US beef
+
+Late Mar 2027
+
+Quarterly Hogs and Pigs
+
+whether sows rise 2% as planned
+
+2027
+
+Pilgrim’s special committee on JBS bid
+
+the exchange ratio
+
+Sources: USDA APHIS and NASS calendars; WASDE 2027 schedule; company filings. The NASS January dates and Tyson’s results date
+had not been published when this report went to press; dates shown are the usual timing.
+
+reading: the herd is still shrinking but imports and mexico took the heat
+out of beef. live cattle 205-240¢, beef inflation 0-4%. own tyson for
+the turn in beef; hormel is cheap for a reason
+Methodology and Source Notes
+Method. Futures and share prices are Yahoo Finance daily settlements and closes to 23 December 2026, price only; continuous frontmonth futures roll between contracts. Herd, feedlot and hog figures are from USDA NASS (‘Cattle’, 30 January 2026; ‘Cattle on
+Feed’, 18 December; ‘Quarterly Hogs and Pigs’, 23 December) and supply, use and price forecasts from WASDE-678 (10 December).
+Consumer prices are BLS CPI indexes and average prices read from the BLS database. Positions are from the CFTC disaggregated
+futures-only file. Company figures are from 8-K results releases on SEC EDGAR. The port reopening dates and the sterile-fly site are
+from USDA APHIS. Secondary and not checked against a primary source: the screwworm case count (Bloomberg via Insurance
+Journal), the July cattle inventory (DTN, Farm Bureau), the trade estimate for placements (DTN), the beef quota proclamations
+(KPMG, MercoPress, Bloomberg Law). Multiples and changes are Andra Markets arithmetic; ranges and odds are the desk’s. Data as
+of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. Yahoo Finance; USDA NASS, APHIS and WASDE-678; BLS; CFTC; Tyson Foods, JBS, Hormel Foods and
+Pilgrim’s Pride (SEC EDGAR); Bloomberg via Insurance Journal; DTN; American Farm Bureau; KPMG; MercoPress; Andra Markets
+2026-188, 2026-219, 2026-319 and 2026-350.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEAT AND CATTLE IN 2026
+
+6 OF 6
+
+watch Del Rio
+and APHIS

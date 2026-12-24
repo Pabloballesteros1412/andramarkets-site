@@ -1,0 +1,818 @@
+Andra Markets · Global Markets Research
+Equities · UK Banks
+
+Thematic Research
+Report No. 2026-410 · Thursday, 24 December 2026
+
+Sector Review · Lloyds, NatWest, Barclays, HSBC and Standard Chartered after the hedge, the hike, the Budget
+and the FCA
+
+UK Banks in 2026: The Hedge
+Paid, the Shares Did Not
+Britain’s banks earned more this year than at any time since before 2008, and the
+reinvestment of their structural hedges guarantees more next year. Their shares are down
+while the FTSE 100 is up almost 10%. This report reads the hedge, the Bank of England,
+the motor-finance redress the FCA dropped last week, the bank surcharge in the Budget,
+capital returns, the third-quarter results and what the market pays for a pound of book.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of the five large UK banks closed on Wednesday
+
+hedge income
++30% (Lloyds)
+
+3.6% lower than at the end of 2025, while the FTSE 100 rose 9.8%; the basket was up 19.4% on 4
+August. Barclays is down 14.2%, NatWest 8.3% and Lloyds 4.2%; HSBC and Standard Chartered are
+up 3.8% and 5.0%. Earnings went the other way. Lloyds made £5.2 billion from its structural hedge in
+nine months against £4.0 billion a year earlier, Barclays £5.4 billion against £4.3 billion, and both say
+2027 will bring more. The Budget doubled the bank surcharge to 6% for fifteen months from January,
+about £1.5 billion in all, and on 15 December the FCA abandoned its £9.1 billion motor-finance
+scheme, which delays the bill without cancelling it. The market sold the multiple, not the profits. We
+prefer Barclays at book value and NatWest for its returns; Lloyds carries the motor risk at the higher
+price.
+UK bank basket, 2026
+
+Lloyds hedge income, 9
+
+−3.6%
+
+Bank surcharge from Jan
+2027
+
+Barclays price / tangible
+
+months
+
+£5.2bn
+
+6%
+
+1.00x
+
+£4.0bn a year ago; >£8bn
+guided for 2027
+
+from 3%, 15 months; ≈
+£1.5bn (OBR)
+
+Lloyds 1.70x; NatWest and
+HSBC 1.66x
+
+FTSE 100 +9.8%; basket
++19.4% on 4 Aug
+
+banks −3.6%,
+FTSE +9.8%
+
+surcharge
+3% → 6%
+
+book
+
+Exhibit 1. The five large UK banks and the FTSE 100 in 2026 (31 December 2025 = 100); banks minus the index in
+points below
+
+UK BANKS, EQUAL-WEIGHTED (R1) 96.4
+
+4 Aug: basket
++19.4%, lead
+9.9 pts
+
+FTSE 100 (R1) 109.8
+120.0
+109.8
+110.0
+
+100.0
+
+96.4
+
+90.0
+10
+
+Banks minus FTSE 100 (pts)
+
+16 Dec: gap
+−15.1 pts, the
+widest
+
+0
+−10
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes for LLOY.L, NWG.L, BARC.L, HSBA.L, STAN.L (equal-weighted, price only) and ^FTSE, 31
+December 2025 to 23 December 2026. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UK BANKS IN 2026
+
+1 OF 6
+
+1.0 A Year That Turned in August
+Barclays
+−23.0% from
+27 Jul high
+
+Up 19%, then below the start
+
+The UK banks led London for seven months. They fell with everything else when the Iran war began,
+to a low on 20 March, and then rose on the prospect of higher rates: by 4 August the basket was 19.4%
+up on the year and 9.9 points ahead of the FTSE 100. The turn came with the Fed’s first hike in
+September and the worries about credit and the financing of AI projects that hit banks everywhere
+(Andra Markets 2026-168 and 2026-186). By 16 December the basket was 15.1 points behind the
+index, the widest gap of the year; Lloyds is 19.6% below its August high, HSBC 23.8% and Barclays
+23.0%. The last five sessions brought a rebound of 6.4% after the Bank of England held rates, which is
+why the losses are smaller than in our FTSE 100 report of 15 December (Andra Markets 2026-254),
+when Barclays was down 15.8%. The fall since August is the same one American and continental
+banks suffered, and it came while every one of the five raised its profits.
+Exhibit 2. Change in 2026 to 23 December: the five UK banks and their benchmarks (%, local currency, price only)
+
+since 16 Dec:
+banks +6.4%,
+FTSE +3.9%
+
++9.8%
+
+FTSE 100
+
++9.8%
+
+FTSE 250
+
+Asia banks
+up, domestic
+banks down
+
++6.9%
+
+European banks (ETF)
+
++5.0%
+
+Standard Chartered
+
++3.8%
+
+HSBC
+−4.2%
+
+Lloyds
+
+−6.0%
+
+KBW Bank Index (US)
+−8.3%
+
+NatWest
+−14.2%
+
+Barclays
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Sources: Yahoo Finance closes, last close of 2025 to 23 December 2026. European banks: iShares STOXX Europe 600 Banks ETF
+(EXV1.DE), a proxy for the index; US banks: KBW Nasdaq Bank Index. Andra Markets arithmetic.
+
+2.0 The Structural Hedge
+Lloyds £246bn,
+life 3.75 yrs
+
+Income locked in for 2027
+
+The hedge is why UK bank earnings are so predictable. Banks treat the part of their current-account
+and equity balances that pays little or no interest as a fixed-rate liability and swap it into fixed-rate
+income for five years or so, so each year about a fifth matures and is reinvested at the going swap rate.
+Swaps written in 2021 at close to zero are now rolling into rates above 4%. Lloyds’ sterling hedge is
+£246 billion with a life of about 3.75 years, and it earned £5.2 billion in nine months, up from £4.0
+billion; Lloyds expects more than £7 billion this year and more than £8 billion in 2027. Barclays’ gross
+hedge contribution was £5.35 billion against £4.31 billion, on a notional of £240.6 billion. NatWest’s
+£203 billion hedge yielded 2.97% in the first half against 2.22% a year earlier, and it expects hedge
+income to rise by more than £1.5 billion this year and more than £1.0 billion in 2027. Most of next
+year’s income growth is already contracted.
+
+NatWest yield
+2.22% → 2.97%
+
+Exhibit 3. Structural hedge income, 2025 and 2026, same period of each year (£ billion)
+2025
+
+2026
+
+6.00
+
+4.00
+
+4.00
+
++£1.0bn to
++£1.2bn a
+year each
+
+5.35
+
+5.20
+4.31
+
+2.97
+2.12
+
+2.00
+
+0.00
+
+Lloyds, 9 months
+
+Barclays, 9 months
+
+NatWest, 6 months
+
+Sources: Lloyds Banking Group Q3 2026 interim management statement (total income from structural hedge balances, nine months);
+Barclays Q3 2026 results (gross structural hedge contributions, nine months); NatWest Group interim results 2026 (total hedge income,
+half year). All via SEC EDGAR (Form 6-K).
+
+3.0 The Bank of England
+5-yr gilt
+3.94% → 4.65%
+
+One hike, a split vote, a February bet
+
+Bank Rate was cut to 3.75% in December 2025 and raised to 4.00% on 5 November, the first rise since
+2023, as the energy shock pushed inflation back up. On 17 December the committee held by five votes
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UK BANKS IN 2026
+
+2 OF 6
+
+to four, with four members wanting 4.25%; swaps price a February hike at about 60% and Bank Rate
+near 4.65% at the end of 2027 (Andra Markets 2026-275). For the banks the five-year rate matters
+more than Bank Rate, because that is where the hedge is reinvested: the five-year gilt yielded 3.94% at
+the end of 2025, touched 5.01% on 17 November, its highest since at least 2016 on the Bank’s curve,
+and was 4.65% on 17 December (Andra Markets 2026-342). The banks plan cautiously: Lloyds’ base
+case keeps Bank Rate at 4.00% through 2027, Barclays’ at about 4.3%. Higher rates also cost them:
+Lloyds’ tangible net assets fell 1.6p a share in the third quarter as longer rates moved its cash-flow
+hedge reserve. A higher curve is good for the hedge and bad for the book, and the hedge is the larger
+effect.
+
+held 5-4
+on 17 Dec
+
+Exhibit 4. The rate the hedge is reinvested at: five-year gilt yield and Bank Rate since January 2021 (%)
+Five-year gilt
+
+Bank Rate
+
+5.0%
+
+4.7%
+4.0%
+
+4.0%
+
+swaps of 2021
+roll from ≈1%
+to ≈4.5%
+
+3.0% NatWest hedge yield, H1 2026
+2.0%
+1.0%
+0.0%
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Sources: Bank of England nominal zero-coupon spot curve (GLC daily data, to 17 December 2026, the latest published) and Bank Rate
+(IUDBEDR), every third business day. NatWest hedge yield from its 2026 interim results. Andra Markets arithmetic.
+
+4.0 Motor Finance
+£9.1bn scheme,
+12.1m loans,
+£829 each
+
+The scheme is gone, the bill is not
+
+The sector’s largest open conduct case changed shape last week. The FCA published its final rules for a
+motor-finance redress scheme on 30 March: £9.1 billion of costs to firms, £7.5 billion of it redress at
+an assumed 75% take-up across 12.1 million agreements, about £829 each. Three lenders and a
+consumer group challenged it, the Upper Tribunal suspended parts of it in the summer and set a
+hearing for February. On 15 December the FCA said defending the scheme was ‘no longer in the
+public interest’ after finding a further data error, that a new industry-wide scheme is ‘very unlikely’,
+and that it will agree redress lender by lender, with consumers to receive at least what the scheme
+offered plus interest. Lloyds, the largest lender, holds a £1.95 billion provision and has taken no charge
+this year; Barclays holds £430 million. Lloyds fell 3.0% that day, but so did the whole sector. The
+amount is roughly known; the timing and the legal route are not, and complaints handled one by one
+through the Ombudsman could cost more to administer than a scheme.
+Exhibit A. Motor finance: from the scheme to the climbdown
+
+Date
+
+Event
+
+What it means
+
+30 Mar 2026
+
+FCA final rules, PS26/3
+
+£9.1bn total; £7.5bn redress at 75% take-up
+
+Q3 2026
+
+Upper Tribunal suspends parts of the scheme
+
+no redress paid; hearing set for Feb 2027
+
+29 Oct 2026
+
+Lloyds Q3: no new charge
+
+provision £1.95bn held
+
+15 Dec 2026
+
+FCA drops its defence of the scheme
+
+redress agreed lender by lender
+
+end Jan 2027
+
+FCA update on the next steps
+
+the shape of each lender’s programme
+
+16 Feb 2027
+
+Proceedings paused until this date
+
+then complaints under normal rules
+
+Sources: FCA, ‘FCA confirms motor finance redress scheme’ (30 March 2026, updated 15 December 2026); Lloyds Banking Group and
+Barclays Q3 2026 results (SEC Form 6-K); Reuters via Investing.com (15 December 2026) for the FCA’s statement and the pause.
+
+5.0 The Bank Tax in the Budget
+Budget day:
+NatWest +2.0%,
+Lloyds +1.7%
+
+Doubled, but for fifteen months
+
+John Healey’s first Budget, on 28 October, raised the banking surcharge, the extra corporation tax on
+bank profits above a £100 million allowance, from 3% to 6% from 1 January 2027 to 31 March 2028,
+to pay for energy support. That takes a large bank’s marginal rate to 31% from 28%. The Treasury’s
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UK BANKS IN 2026
+
+3 OF 6
+
+provisions:
+Lloyds £1.95bn,
+Barclays £430m
+
+costing, certified by the OBR, is £305 million in 2026-27, £950 million in 2027-28 and £220 million in
+2028-29, about £1.5 billion from some 65 banking groups. The shares rose on the day, Lloyds by 1.7%,
+NatWest 2.0% and Standard Chartered 2.4% against 0.1% for the index, because reports had suggested
+a return to 8% or a permanent rise. On our rough arithmetic, three more points on Lloyds’ annualised
+profit cost about £0.25 billion a year, close to three quarters of a point of return on tangible equity,
+against more than £1 billion of extra hedge income. The tax takes a slice of the hedge windfall, not the
+windfall itself, unless ‘temporary’ is extended in 2028.
+
+≈ 0.75 pt of
+RoTE, Lloyds
+
+Exhibit B. The banking surcharge before and after the Budget
+
+Before
+
+1 Jan 2027 to 31 Mar 2028
+
+From 1 Apr 2028
+
+Surcharge rate
+
+3%
+
+6%
+
+3%
+
+Combined rate with 25% corporation tax
+
+28%
+
+31%
+
+28%
+
+£100m
+
+£100m
+
+£100m
+
+£305m (26-27), £950m (27-28)
+
+£220m (28-29)
+
+Allowance
+Yield (Treasury, OBR-certified)
+
+Sources: HM Treasury, ‘Increase in rate of banking surcharge for a temporary period’ (policy paper, 28 October 2026) and Budget 2026;
+Yahoo Finance closes of 27 and 28 October 2026. About 65 banking groups pay the surcharge.
+
+6.0 Results and Capital Returns
+NatWest
+RoTE 20.2%
+
+Record profits, paid out
+
+The third quarter confirmed the trend. Lloyds’ underlying net interest income rose 10% in nine months
+and its statutory profit 42% to £6.6 billion, helped by the absence of last year’s motor charge;
+NatWest’s rose 11.3%, with a 20.2% return on tangible equity. Barclays earned 13.8%, HSBC 18.0%
+and Standard Chartered 15.7% in the quarter, after raising its income guidance. Credit is the cost that is
+rising: Lloyds’ impairment charge rose 50% to £930 million and NatWest’s 31% to £700 million,
+though both remain at 21 to 25 basis points of loans. The banks pay out most of what they earn. Lloyds
+bought back £1.75 billion of shares by September and finished a further £1 billion on 2 December;
+Barclays has announced £2.8 billion of distributions this year and plans more than £15 billion from
+2026 to 2028; HSBC and Standard Chartered are each buying back $1 billion. Basel 3.1 arrives on 1
+January, adding £8-15 billion of risk-weighted assets at Barclays, offset by a lower Pillar 2A charge.
+Capital is not the constraint; sentiment is.
+Exhibit C. The five banks’ results for 2026 so far
+
+NII
+Profit
+growth
+
+Bank
+Lloyds
+
++10% PBT £6.6bn, +42%
+(9M)
+
+RoTE
+
+CET1 TNAV/share Capital returned
+
+17.9% 13.3%
+
+55.4p £1.75bn + £1.0bn
+buybacks
+
+NatWest
+
++11.3% op. profit £6.5bn,
+(9M) +13%
+
+20.2% 13.5%
+
+359p £750m buyback; 12.0p
+interim
+
+Barclays
+
++7% (Q3)* PBT £8.4bn, +15%
+
+13.8% 14.2%
+
+410p £2.8bn, incl. £2.0bn
+buybacks
+
+HSBC
+
++5% (Q3)† PBT $29.2bn,
++26%
+
+18.0% 13.9%
+
+$9.41 $1bn + $1bn; 50%
+payout
+
+Standard
+Chartered
+
++9% (Q3) Q3 PBT $2.3bn,
++29%
+
+15.7% 13.8%
+(Q3)
+
+$17.26 $1.0bn buyback
+
+Sources: Q3 2026 results of Lloyds, NatWest, Barclays and HSBC (SEC Form 6-K) and Standard Chartered (press release, 28 October
+2026). RoTE nine months, annualised, unless shown. *Group NII excluding the investment bank and head office. †Banking NII, reported.
+NatWest’s £750m buyback was announced on 9 February with the Evelyn Partners acquisition.
+
+7.0 Valuation
+return on
+book paid:
+10% to 14%
+
+Barclays at book, the rest at 1.4x to 1.7x
+
+Dividing a bank’s return on tangible equity by the multiple of tangible book its shares trade at gives
+what a buyer earns on the money he pays. On Wednesday’s prices Barclays trades at 1.00 times
+tangible book and earns 13.8%, so a buyer earns 13.9%; NatWest, at 1.66 times and 20.2%, offers
+12.1%; HSBC 10.9%, Lloyds 10.5% at 1.70 times, and Standard Chartered 9.9% on its 14% guide for
+the year. The euro-area leaders offer 13% at Intesa and UniCredit (Andra Markets 2026-265). The
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UK BANKS IN 2026
+
+4 OF 6
+
+Barclays: >£15bn
+to 2028
+
+market charges Barclays for its investment bank and US cards, and Lloyds’ multiple already assumes
+the 2028 return of more than 18% it targets under its Accelerate 2030 plan. The cheapest bank is the
+one with the least hedge, and the dearest is the one with the most motor risk.
+Exhibit 5. Price to tangible net asset value per share, 23 December 2026 (times)
+2.00
+1.70
+
+1.66
+
+1.66
+1.42
+
+1.50
+
+1.00
+
+1.00
+
+Barclays:
+13.9% on
+the price
+RoTE 17.9%,
+20.2%, 18.0%,
+≈14%, 13.8%
+
+0.50
+0.00
+
+NatWest
+
+Lloyds
+
+HSBC
+
+Standard Chartered
+
+Barclays
+
+Sources: Yahoo Finance closes of 23 December 2026; tangible net asset value per share from the Q3 2026 results (Lloyds 55.4p, NatWest
+359p, Barclays 410p, HSBC $9.41, Standard Chartered $17.26); dollar values converted at $1.2798. Andra Markets arithmetic.
+
+Exhibit D. What a buyer earns on the book he pays for
+
+Bank
+
+Price / TNAV
+
+RoTE, 2026
+
+Return on book paid Guided return
+
+Barclays
+
+1.00x
+
+13.8%
+
+13.9% >12% in 2026; >14% in 2028
+
+NatWest
+
+1.66x
+
+20.2%
+
+12.1% >19% in 2026; >18% in 2028
+
+HSBC
+
+1.66x
+
+18.0%
+
+10.9% ≥17% in 2026 to 2028
+
+Lloyds
+
+1.70x
+
+17.9%
+
+10.5% >16% in 2026; >18% in 2028
+
+Standard Chartered
+
+1.42x
+
+≈14% (guide)
+
+9.9% ≈14% in 2026
+
+Sources: Exhibit 5 and Exhibit C; guidance from the banks’ Q3 2026 and H1 2026 results. Return on book paid = RoTE divided by price
+to TNAV (Andra Markets arithmetic).
+
+7.5 HSBC and Standard Chartered
+Hang Seng
+−11.8%; HSBC
++3.8%
+
+The Asian half of the sector
+
+Two of the five are British by listing and Asian by earnings, and they had a different year. HSBC rose
+36% by 3 August and Standard Chartered 28% by 17 September, both well ahead of Hong Kong,
+before the global bank sell-off took most of it back; the Hang Seng index is down 11.8% this year,
+while the two banks are up in London, helped by a pound 5% weaker against the dollar. HSBC finished
+taking Hang Seng Bank private in January and is leaving retail banking in Australia. Its banking net
+interest income was $11.7 billion in the third quarter and it expects at least $46 billion for the year,
+with credit losses of about 45 basis points, many of them in Hong Kong commercial property. On 16
+December it said it will carry its 16% stake in Bank of Communications at fair value from January:
+equity falls by $8.5 billion with no effect on its CET1 ratio, and a $2.1 billion share of profit becomes
+about $1.2 billion of dividends and gains, on its 2025 figures. Standard Chartered raised its income
+guidance in October on wealth management and now expects a 14% return this year. Their shares
+follow Asian rates and markets more than the Bank of England, which is why they did better than the
+domestic three.
+
+BoCom: −$8.5bn
+equity, CET1
+unchanged
+
+Exhibit 6. HSBC, Standard Chartered and the Hang Seng index in 2026 (31 December 2025 = 100)
+HSBC (London)
+
+Standard Chartered (London)
+
+Hang Seng index
+
+banks above
+Hong Kong
+all year
+
+130
+120
+110
+105
+104
+
+100
+90
+Jan 2026
+
+88
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes of HSBA.L and STAN.L (London, pence) and ^HSI (Hong Kong), 31 December 2025 to 23 December
+2026; the Hang Seng is carried forward on London days when Hong Kong was closed. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UK BANKS IN 2026
+
+5 OF 6
+
+8.0 Our Reading
+prefer Barclays,
+NatWest
+
+what would
+change it
+
+Own the hedge at the right price
+
+The UK banks enter 2027 with something few sectors have: income that is largely contracted. The
+hedge adds more than £1 billion a year at each of the three domestic banks, more than the surcharge
+takes, and capital returns continue at 13% CET1 targets. What the market doubts is credit and the
+multiple, and the motor-finance bill now has no date. We prefer Barclays, which trades at book with
+distributions of more than £5 billion a year planned, and NatWest, the highest return in the group and
+the least motor exposure. Lloyds is the purest hedge play but the most exposed to the FCA’s next step,
+and at 1.7 times book it is paid for. HSBC and Standard Chartered trade on Hong Kong and Asian rates
+more than on the UK.
+Three things would change this reading. A fall in five-year swap rates below 4% would slow the hedge
+story for 2028. A rise in arrears as Bank Rate climbs toward 4.5% would turn impairments from 25
+basis points toward 40. And an FCA settlement that lifts redress above the scheme’s £829 per
+agreement would cut into Lloyds’ capital return. The hedge pays; the rest is priced.
+Exhibit E. What to watch, January to February 2027
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan
+
+Surcharge at 6%; Basel 3.1 in force
+
+tax rate 31%; Barclays RWAs +£8-15bn
+
+end Jan
+
+FCA update on motor-finance redress
+
+lender-by-lender terms
+
+28 Jan*
+
+Lloyds full-year results
+
+hedge, 2027 guidance and buyback
+
+4 Feb
+
+Bank of England decision
+
+a hike to 4.25% at about 60%
+
+February
+
+Barclays, NatWest and Standard Chartered results
+
+2027 targets and distributions
+
+16 Feb
+
+Upper Tribunal pause ends
+
+complaints revert to normal rules
+
+23 Feb
+
+HSBC full-year results
+
+BoCom at fair value from 2027
+
+Sources: FCA; Bank of England MPC calendar; HSBC (announced 16 December). *Lloyds’ date as reported; other results dates
+indicative.
+
+reading: the hedge paid, the shares did not. income is contracted into
+2027 and the tax takes only a slice; buy barclays at book and natwest
+for returns, let lloyds wait for the fca
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance daily closes to 23 December 2026, price returns in local currency from the last close of 2025;
+the UK bank basket is an equal-weighted average of the five banks. Bank figures are from the banks’ Q3 2026 and H1 2026 results
+and FY 2025 results of Lloyds, NatWest, Barclays and HSBC furnished to the SEC on Form 6-K; Standard Chartered’s from its Q3
+2026 press release. Gilt yields and Bank Rate are the Bank of England’s, with the nominal curve published to 17 December. Surcharge
+rates and yields are from HM Treasury’s policy paper; motor-finance scheme figures from the FCA. Price to tangible book, return on
+book paid and the surcharge cost to Lloyds are Andra Markets arithmetic; the last ignores the difference between group and taxable
+bank profits. Not checked against a primary source: the FCA’s 15 December reasons, the 16 February pause and the industry
+provisions (Reuters via Investing.com), and the Upper Tribunal’s suspension order. Data as of 24 December 2026. Data as of 24
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Lloyds Banking Group, NatWest Group, Barclays and HSBC Holdings (SEC EDGAR); Standard Chartered; HM
+Treasury; Office for Budget Responsibility; Financial Conduct Authority; Bank of England; Reuters; Yahoo Finance; Andra Markets
+2026-168, 2026-186, 2026-254, 2026-265, 2026-275 and 2026-342.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UK BANKS IN 2026
+
+6 OF 6
+
+Lloyds: wait
+for the FCA

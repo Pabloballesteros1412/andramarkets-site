@@ -1,0 +1,834 @@
+Andra Markets · Global Markets Research
+Macro · Indonesia
+
+Thematic Research
+Report No. 2026-408 · Thursday, 24 December 2026
+
+Country Research · Bank Indonesia, the rupiah, the budget, Danantara, nickel and coal, bonds and the Jakarta
+Composite, closes of Wednesday 23 December
+
+Indonesia in 2026: A 6.25%
+Rate, an 8% Bond and a Stock
+Market Down 40%
+Indonesia grew 5.5% this year with inflation at 3%, and its markets still had one of the
+worst years in the world. Bank Indonesia raised its rate five times to hold the rupiah, tenyear yields rose two points to 8.15%, and the Jakarta Composite lost 40%. This report
+reads the central bank, the currency, the deficit rule and Danantara, the commodity
+exports, the flows, the bonds and the large banks.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Bank Indonesia raised its rate by a quarter point to 6.25% on 16 December, its
+
+10y 8.15%,
++196bp
+
+fifth increase of 2026 and 150 basis points in all, to defend a rupiah that closed on Wednesday at
+18,401 per dollar, 9.2% weaker this year. The ten-year government yield ended at 8.15%, 196 basis
+points higher and near its highest since 2020, and the Jakarta Composite at 5,189.21, down 40.0%. The
+economy is not the problem: growth was 5.47% in the third quarter and inflation 3.01% in November.
+Trust is. The deficit reached 1.8% of GDP by November against a 3% legal cap and a 2.85% outlook,
+the third finance minister in two years took office in September, and Danantara now holds the state
+companies and their dividends. Nickel fell to the year’s low on Jakarta’s own quotas, while coal earned
+more on less. The four large banks fell 23% on average, half as much as the index. The bonds now pay
+for the risk; the index still prices MSCI. We would own local bonds at 8% and the large banks over the
+index, and wait for MSCI before buying the rest.
+Jakarta Composite, 23 Dec
+
+Rupiah per dollar, 23 Dec
+
+BI-Rate
+
+10-year government yield
+
+5,189.21
+
+18,401
+
+6.25%
+
+8.15%
+
+−40.0% in 2026; record
+9,134.70 on 20 Jan
+
+rupiah −9.2%; weakest
+18,428 on 18 Dec
+
++150bp in 2026; CPI
+3.01% in Nov
+
++196bp in 2026; 2-year
+7.76%, +266bp
+
+BI: five hikes,
++150bp
+
+banks −23%,
+JCI −40%
+
+Exhibit 1. Rupiah per dollar since January 2025, with Bank Indonesia’s policy rate below (%)
+
+18 Dec:
+18,428,
+weakest
+
+USD/IDR (R1) 18,401
+18,401
+
+18,000
+
+17,000
+
+16,000
+
+BI-Rate (%)
+
+5.00
+2.50
+0.00
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+YAHOO FINANCE IDR=X, DAILY, 02JAN2025-23DEC2026; BANK INDONESIA
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily USD/IDR, 2 January 2025 to 23 December 2026, cleaned of bad low ticks as in Andra Markets 2026-310
+(quotes more than 1.5% below the highest of the three days either side are replaced by the previous quote); Bank Indonesia releases for
+the BI-Rate. The two June steps are dated from press reports.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDONESIA IN 2026
+
+1 OF 6
+
+5 hikes:
+May, Jun x2,
+Nov, Dec
+
+1.0 Growth Without Confidence
+Q3 GDP
++5.47%
+
+5.5% growth, 3% inflation, a 40% fall
+
+The numbers that usually decide a market are good. Statistics Indonesia put third-quarter growth at
+5.47% on 5 November, up from 5.29% in the second quarter and above forecasts, with government
+consumption up 8.95%; growth for the first nine months was 5.45%. Consumer prices rose 3.01% in
+the year to November and core prices 2.41%, inside Bank Indonesia’s 1.5% to 3.5% band. Bank
+lending grew 13.79%, the manufacturing PMI was 54.84 and reserves were $147.9 billion, 5.2 months
+of imports. Yet the iShares Indonesia fund is down 45.6% in dollars, the worst of any large market we
+track (Andra Markets 2026-310). Investors have priced Indonesia’s institutions, not its economy: the
+MSCI review of ownership and free float, a central bank given a broader mandate and a new governor
+in mid-year, a deficit run close to its legal limit and a sovereign fund that sits outside the budget.
+
+credit
++13.8%
+
+Exhibit A. The Indonesian scoreboard at the end of 2026
+
+Asset
+
+End-2025
+
+23 Dec 2026
+
+Change
+
+Jakarta Composite
+
+8,646.94
+
+5,189.21
+
+−40.0%
+
+iShares MSCI Indonesia fund ($)
+
+18.70
+
+10.18
+
+−45.6%
+
+Rupiah per dollar
+
+16,709
+
+18,401
+
+rupiah −9.2%
+
+BI-Rate
+
+4.75%
+
+6.25%
+
++150bp
+
+2-year government yield
+
+5.10%
+
+7.76%
+
++266bp
+
+5-year government yield
+
+5.67%
+
+8.07%
+
++240bp
+
+10-year government yield
+
+6.19%
+
+8.15%
+
++196bp
+
+LME nickel, cash ($/t)
+
+16,490*
+
+14,740
+
+−10.6%
+
+Brent crude ($/bbl)
+
+60.85
+
+90.65
+
++49.0%
+
+Sources: Yahoo Finance (index, fund, rupiah, Brent futures); AsianBondsOnline (Asian Development Bank) for yields at the close of 23
+December and their change since the end of 2025, from which the end-2025 levels are derived; Bank Indonesia; Andra Markets 2026-352
+for nickel (*end-2025 level implied by its 10.6% fall). Andra Markets arithmetic.
+
+2.0 Bank Indonesia: Five Hikes for One Currency
+
+6.25%, and a real rate above
+three points
+
+20 May: +50bp
+Jun: +25, +25
+18 Nov, 16 Dec
+
+Bank Indonesia held at 4.75% until spring, then raised by half a point on 20 May, by a quarter in an
+unscheduled step on 9 June and by another at its June meeting, to 5.75%, where it stayed through
+October. It moved again on 18 November, to 6.00%, and on 16 December, to 6.25%, with the deposit
+facility at 5.50% and the lending facility at 7.00%. Its statement called the increase ‘a follow-up
+measure to further strengthen efforts to stabilise the Rupiah’, and Governor Destry Damayanti said the
+bank was ‘very focused on stability’ because the Fed looked ‘higher for longer’; only 16 of 37
+economists in Bank Mandiri’s poll had expected the move. With inflation at 3.01%, the real policy rate
+is above three points, among the highest in Asia. It has also sold about $15.7 billion of hedges since
+June. This is a currency defence, not an inflation fight, and it has slowed the rupiah rather than turned
+it: the currency set its weakest close, 18,428, on 18 December, two days after the hike.
+
+2.5 The Bond Market: Two Points Higher
+foreign buyers:
+≈ $4bn
+
+8.15%, the highest since 2020
+
+Government bonds took the year’s adjustment in price. The ten-year yield ended Wednesday at 8.15%,
+196 basis points higher than at the end of 2025, the two-year at 7.76%, 266 points higher, and the fiveyear at 8.07%, the Asian Development Bank’s AsianBondsOnline shows. The Edge reported on 15
+December that the ten-year had reached its highest since April 2020 and was on course for its largest
+annual rise since 2013, and that a dollar investor had lost almost 13% on Indonesian bonds this year,
+the worst in South-East Asia. Foreigners kept buying, almost $4 billion this year by that count and
+nearly two-thirds of it this quarter, but they now hold only about 13% of the market against some 40%
+in 2017. The buyer of last resort is at home: banks, Bank Indonesia and local funds. The curve has
+flattened as the short end followed the policy rate, and the long end now pays about five points over
+inflation.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+real rate
+≈ 3.2 pts
+
+INDONESIA IN 2026
+
+2 OF 6
+
+foreign share
+≈ 13%
+
+Exhibit 2. Indonesian government yields at the end of 2025 and on 23 December 2026 (%)
+31 Dec 2025
+
+2-year
++266bp
+
+23 Dec 2026
+
+6.00
+
+8.15
+
+8.07
+
+7.76
+
+8.00
+
+6.19
+
+5.67
+
+5.10
+
+4.00
+2.00
+0.00
+
+2-year
+
+5-year
+
+10-year
+
+Source: AsianBondsOnline (Asian Development Bank), yields at the close of 23 December 2026 and their change since the end of 2025.
+End-2025 levels derived by Andra Markets.
+
+3.0 The 3% Rule and Danantara
+to Nov:
+1.8% of GDP
+
+A cap kept, a fund outside it
+
+The 3% cap on the deficit, law since 2003, has held. The 2025 deficit was 2.92% of GDP; this year’s
+budget of 2.68% became an outlook of 2.85% in July as energy subsidies rose with oil, and by the end
+of November the deficit was Rp464.7 trillion, 1.8% of GDP, with revenue at 92.6% of its target, the
+finance minister told parliament on 7 December. December spending is always heavy, so the full year
+will land well above that, but the ministry still says inside 2.85%. The minister is new. President
+Prabowo replaced Purbaya Yudhi Sadewa with his deputy, Suahasil Nazara, on 14 September, the third
+finance minister in under two years, and the press read the change as a return to caution. The 2027
+budget, passed on 29 September, sets the deficit at 2.4% of GDP, Rp671.2 trillion, on spending of
+Rp4,106.3 trillion.
+Exhibit B. The fiscal and institutional checklist at the end of 2026
+
+Item
+
+Latest Date
+
+Note
+
+Deficit, 2025
+
+2.92% of GDP Jan 2026
+
+legal cap 3%
+
+Deficit, 2026 budget / outlook
+
+2.68% / 2.85% Jul 2026
+
+Rp689tn / Rp734tn
+
+Deficit, January to November
+
+1.8% of GDP 7 Dec 2026
+
+Rp464.7tn
+
+Deficit, 2027 budget
+
+2.4% of GDP 29 Sep 2026
+
+Rp671.2tn
+
+Finance minister
+Danantara in state accounts
+Moody’s / Fitch / S&P
+
+Suahasil Nazara 14 Sep 2026
+
+replaced Purbaya
+
+equity value FY2026
+
+instead of dividends
+
+Baa2 neg. / BBB neg. / BBB Feb-Jul 2026
+
+MSCI market status
+
+FM no. 3:
+Suahasil, 14 Sep
+
+consultation 15 Oct 2026
+
+unchanged since
+decision by 30 Jun 2027
+
+Sources: Ministry of Finance via Katadata, DDTCNews and Fortune Indonesia (November deficit); Jakarta Post, NST and Kontan (2025
+and 2026); Cabinet Secretariat and RRI (2027 budget); Jakarta Post and Antara (finance minister); Indonesia Business Post (Danantara
+accounts, 8 December); Bank Indonesia and AsianBondsOnline (ratings); MSCI (15 October). Secondary except where noted.
+
+equity, not
+dividends
+
+Danantara is the part of the state the deficit does not measure. The sovereign fund took over the state
+companies and their dividends in 2025, booked a net profit of Rp203.4 trillion for its first nine months
+and is expected to receive up to Rp160 trillion a year of dividends that once went to the budget (Andra
+Markets 2026-310). On 7 December the Finance Ministry told parliament that from the 2026 accounts
+the government will report its equity in Danantara rather than the dividends it receives, with the figures
+due by the end of March 2027. That is more honest about ownership and less transparent about cash.
+Its investment arm expects a 2026 profit of about Rp0.8 trillion against a target of Rp3.4 trillion, the
+Jakarta Post reported on 25 November. None of this breaches the 3% rule, which is precisely why the
+rating agencies, with two negative outlooks, are watching it.
+
+4.0 Nickel and Coal: Volume Against Price
+LME nickel
+$14,740, low
+
+Quotas set the price, the war set coal’s
+
+Indonesia mines half the world’s nickel and sets its price with an ore quota, and this year it showed
+how hard that is. The 2026 quota began at 260 to 270 million tonnes, was raised to 290 to 300 million
+on 29 October when smelters ran short, and LME nickel settled at $14,740 on Wednesday, the year’s
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDONESIA IN 2026
+
+3 OF 6
+
+DIM: Rp0.8tn
+v Rp3.4tn target
+
+low and 10.6% down (Andra Markets 2026-352). On 1 December the ministry proposed 225 to 250
+million tonnes for 2027 and named a target of $18,000 to $19,000 a tonne, but miners have applied for
+about 750 million and nothing has been allocated. Coal went the other way. Exports in the first eleven
+months were about 421 million tonnes, 10.6% fewer than a year earlier, yet worth $29.8 billion, 9.8%
+more, on the energy ministry’s estimate, as the war lifted seaborne prices. Output will be below 700
+million tonnes against 790 million in 2025, and the ministry wants no more than 700 million in 2027
+against applications of 1.4 billion. The coal export duty of 5% to 11% floated a year ago had not, in
+what we read, come into force.
+
+2027 quota
+225-250 Mt
+
+Exhibit C. Indonesia’s two export metals in 2026
+
+Nickel
+
+Coal
+
+2026 quota or target
+
+260-270 Mt ore, raised to 290-300 Mt
+
+about 600 Mt approved by April
+
+2026 output
+
+≈ 265 Mt of ore
+
+below 700 Mt (790 Mt in 2025)
+
+2027 plan
+
+225-250 Mt ore proposed
+
+650-700 Mt; 1.4bn t applied for
+
+Price
+
+LME $14,740, −10.6%, year’s low
+
+exports +9.8% in value, Jan-Nov
+
+Export volume
+
+processed products; ore exports banned
+
+≈ 421 Mt Jan-Nov, −10.6%
+
+Listed producers, 2026
+
+Harita −41%, Vale Indonesia −31%
+
+Adaro Andalan +30%, Bukit Asam +25%
+
+Sources: Energy and Mineral Resources Ministry via Indonesia Business Post, SMM, Mysteel, Katadata, Bisnis Indonesia and Kontan;
+Andra Markets 2026-352 (nickel price, quotas, output); Yahoo Finance closes for the shares. Secondary throughout; the 2027 quotas are
+proposals.
+
+Exhibit 3. Indonesian shares in 2026, in rupiah, with the index and the dollar fund (% change, end-2025 to 23
+December)
+Adaro Andalan
+Bukit Asam
+Indo Tambangraya
+Astra International
+Bank Rakyat Indonesia
+Aneka Tambang
+Merdeka Copper Gold
+Bank Mandiri
+Bank Negara Indonesia
+Bank Central Asia
+Vale Indonesia
+Telkom Indonesia
+Jakarta Composite
+Harita Nickel
+Amman Mineral
+iShares MSCI Indonesia ($)
+Barito Renewables
+
++29.7%
++25.1%
+
+coal up,
+nickel down
+
++13.9%
+−15.7%
+−18.3%
+−19.7%
+−20.0%
+−22.5%
+−24.7%
+−26.3%
+−30.8%
+−37.4%
+−40.0%
+−41.3%
+−44.6%
+−45.6%
+−71.8%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+BREN:
+free-float
+questions
+
+Source: Yahoo Finance closes, 30 December 2025 (Jakarta) and 31 December 2025 (EIDO) to 23 December 2026. Price only. Andra
+Markets arithmetic.
+
+5.0 Flows: Sold in Shares, Bought in Bonds
+Q4: +$5.1bn
+in, −$1.3bn
+shares
+
+Rp106 trillion out of the exchange
+
+The money moved in two directions. Foreign investors sold a net Rp106 trillion of Indonesian shares
+this year across all boards on the exchange’s data to 18 December, against Rp17.3 trillion in all of 2025
+(Andra Markets 2026-310), and the selling has not stopped: Rp3.9 trillion in the week to 18 December,
+CNBC Indonesia counted, led by Bank Rakyat Indonesia and Bank Negara Indonesia, and Rp491
+billion on 22 December. Bank Indonesia counts $5.09 billion of net portfolio inflows in the quarter to
+14 December, mostly into government bonds and global sukuk, against $1.31 billion out of shares. The
+trade surplus that funds the currency has narrowed, to $1.65 billion in October from $3.36 billion in
+September, and the bank sees a current-account deficit of 1.3% to 2.1% of GDP this year. The country
+is financing itself through its bond market, which is why yields, not the index, are the price to watch.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDONESIA IN 2026
+
+4 OF 6
+
+week to 18 Dec:
+−Rp3.9tn
+
+6.0 The Jakarta Composite and the Large Banks
+
+Down 23%, against 40%
+
+Exhibit 4. The four large banks (equal-weighted) against the Jakarta Composite in 2026 (30 December 2025 = 100)
+Four large banks
+
+a 17-point
+gap
+
+Jakarta Composite
+
+100
+90
+
+19 Oct:
+banks’ low
+
+80
+
+77
+
+70
+60
+
+60
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes for BBCA, BBRI, BMRI and BBNI and the IDX Composite, 30 December 2025 to 23 December 2026;
+rebased and averaged by Andra Markets.
+
+Mandiri
++16% profit
+
+The index fell twice as far as its best companies. Bank Central Asia is down 26.3%, Bank Negara
+Indonesia 24.7%, Bank Mandiri 22.5% and Bank Rakyat Indonesia 18.3%, against 40.0% for the
+index; the damage was done by the conglomerate shares whose ownership MSCI questioned, Barito
+Renewables down 71.8% and Amman Mineral 44.6%, and by miners and Telkom. The banks have kept
+earning. Bank-only profit for January to November rose 16% at Mandiri, to Rp51.1 trillion, 6% at BRI
+and 4% at BCA, KabarBursa reported on 19 December, with November slowed by provisions at BCA
+and costs at BRI. The system’s capital ratio is 24.2% and gross bad loans are 2.06%, Bank Indonesia
+says. The banks bottomed with the market on 19 October and have risen 11% to 23% since, while
+foreigners kept selling them.
+
++11% to +23%
+from 19 Oct
+
+Exhibit D. The four large banks at the end of 2026
+
+Bank
+
+Price, 23 Dec (Rp)
+
+2026
+
+From 2026 high
+
+Bank-only profit, Jan-Nov
+
+Bank Central Asia
+
+5,950
+
+−26.3%
+
+−27.2%
+
+Rp54.7tn, +4%
+
+Bank Rakyat Indonesia
+
+2,990
+
+−18.3%
+
+−24.7%
+
+Rp48.3tn, +6%
+
+Bank Mandiri
+
+3,950
+
+−22.5%
+
+−26.5%
+
+Rp51.1tn, +16%
+
+Bank Negara Indonesia
+
+3,290
+
+−24.7%
+
+−28.9%
+
+n/a
+
+5,189.21
+
+−40.0%
+
+−43.2%
+
+Jakarta Composite
+
+Sources: Yahoo Finance closes, 30 December 2025 to 23 December 2026; KabarBursa (19 December 2026) for bank-only monthly
+results, not checked against the banks’ filings. Andra Markets arithmetic.
+
+7.0 Our Reading
+own: IndoGBs
+at 8%
+
+break-even:
+≈ 19,000
+
+The bonds first, the banks second, MSCI last
+
+We stay where we were in our regional report (Andra Markets 2026-310): local government bonds
+before shares. A ten-year yield of 8.15% with inflation at 3% and a central bank at 6.25% pays for a
+great deal of fiscal doubt, the deficit is inside its cap and the 2027 budget is tighter, and the buyers are
+mostly at home. Bank Danamon expects the policy rate to reach 6.75% next year. In shares we prefer
+the large banks to the index. They are growing profits, they have held up twice as well, and their
+capital is high. Coal producers have earned well on the war, but their 2027 quotas and the export duty
+are open questions. We would not buy the nickel names before the RKAB allocations, nor the rest of
+the index before MSCI decides.
+The arithmetic of the bond trade is simple. A ten-year bond at 8.15% pays about 5.1 points over
+headline inflation and 1.9 points over the policy rate, and overnight money (INDONIA) costs 6.52%.
+For a dollar investor the yield gap over a US ten-year at 5.03% is about 3.1 points, so the rupiah could
+weaken by roughly 3% over a year, to about 19,000, before the trade lost money, leaving aside any
+change in price.
+What has changed since our emerging-market review of 11 December (Andra Markets 2026-194) is
+less than the noise suggests. Bank Indonesia has added the quarter point that Goldman Sachs expected
+and ING did not (Andra Markets 2026-173), the rupiah has lost almost nothing more, and the Jakarta
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDONESIA IN 2026
+
+5 OF 6
+
+banks over
+the index
+
+since 2026-194:
+one more hike,
+rupiah flat
+
+Composite is 0.4% above its close of 14 December. The real news is in the bonds, where the ten-year
+rose above 8%, its highest since April 2020, and in the budget, where the November figures put the
+government on course for its 2.85% outlook rather than for the cap. The market has stopped falling
+without starting to recover, which is usually the point at which carry, not equity, gets paid first.
+
+17,500 good,
+19,000 bad
+
+We would judge the year ahead by four numbers. The rupiah, where 17,500 would mean the hikes have
+worked and 19,000 that they have failed; the 2026 deficit in the January outturn, where anything near
+2.85% keeps faith with the rule; the RKAB allocations, which will show whether Jakarta means to cut
+nickel ore to 225 to 250 million tonnes or lets the smelters have more again; and foreign flows into the
+large banks, which have been sold all quarter while their profits grew. Three of the four are decided in
+Jakarta, unlike most of what moved Indonesian assets in 2026.
+Exhibit E. The calendar for Indonesian assets
+
+Date
+
+Event
+
+Why it matters
+
+Early Jan 2027
+
+2026 budget outturn
+
+the deficit against 2.85% and 3%
+
+Early Jan
+
+RKAB 2027 allocations
+
+nickel 225-250 Mt; coal ≤ 700 Mt
+
+Mid Jan
+
+November trade data
+
+the surplus behind the rupiah
+
+January
+
+Bank Indonesia decision
+
+hold at 6.25% or a sixth hike
+
+25 Jan
+
+USTR hearings start
+
+a proposed 18% duty on Indonesia
+
+27 Jan
+
+FOMC
+
+the dollar and US yields
+
+End-Mar
+
+Danantara’s 2026 accounts
+
+equity booked by the state
+
+30 Apr / 30 Jun
+
+MSCI feedback closes / decision
+
+standalone or emerging
+
+Sources: Ministry of Finance; Energy and Mineral Resources Ministry; BPS; USTR (Andra Markets 2026-310); Federal Reserve; MSCI.
+Bank Indonesia’s January date was not confirmed in what we read; dates marked early or mid are estimates.
+
+Two things would change our reading. A deficit above 3% in the January outturn, or a move to change
+the law, would turn the bond trade into a loss and push the rupiah through 19,000. A standalone ruling
+from MSCI in June would lock in the foreign exit from shares. The first is the one to watch:
+Indonesia’s problem in 2026 was trust, and the deficit is where trust is counted.
+
+reading: the economy grew, the institutions were sold. own the bonds at
+8%, prefer the large banks to the index, wait for the nickel quotas and
+for msci
+Methodology and Source Notes
+Method. Index, share, fund, currency and Brent prices are Yahoo Finance closes to Wednesday 23 December 2026, price only; the
+rupiah series is cleaned of bad ticks as in Andra Markets 2026-310, and its 23 December level, 18,401, matches that report
+(AsianBondsOnline gives 18,436). Government yields and their change since the end of 2025 are from AsianBondsOnline; end-2025
+levels are derived. The four-bank index is an equal-weighted average of price changes. Bank Indonesia’s release of 16 December
+(28/271/DKom), its quarterly policy report and the MSCI release of 15 October were read at source. Secondary, not checked against
+the original: the June rate steps (press reports), the poll and the governor’s remarks (Investortrust), third-quarter GDP (BPS via
+Katadata and the press), the deficit to November, bond issuance and the 2027 budget (Katadata, DDTCNews, Bisnis Indonesia,
+Cabinet Secretariat), the finance minister’s appointment (Jakarta Post, Antara), Danantara’s accounts and profit (Indonesia Business
+Post, Jakarta Post, NST), bond-market comments and foreign bond holdings (The Edge), nickel and coal quotas, output and exports
+(ministry statements via SMM, Mysteel, Kontan, Katadata and Bisnis Indonesia), foreign equity flows (IDX data via Andra Markets
+2026-310 and CNBC Indonesia) and bank-only profits (KabarBursa). Data as of 24 December 2026. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Bank Indonesia; AsianBondsOnline (Asian Development Bank); BPS-Statistics Indonesia;
+Ministry of Finance; Energy and Mineral Resources Ministry; Indonesia Stock Exchange; MSCI; Investortrust; Katadata; Kontan;
+Bisnis Indonesia; DDTCNews; CNBC Indonesia; KabarBursa; The Edge; The Jakarta Post; Indonesia Business Post; Antara; SMM;
+Mysteel; Andra Markets 2026-194, 2026-273, 2026-310 and 2026-352.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDONESIA IN 2026
+
+6 OF 6
+
+what would
+change it

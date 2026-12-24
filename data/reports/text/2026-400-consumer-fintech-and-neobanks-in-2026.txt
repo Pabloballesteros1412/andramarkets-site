@@ -1,0 +1,934 @@
+Andra Markets · Global Markets Research
+Equities · Consumer Fintech
+
+Thematic Research
+Report No. 2026-400 · Thursday, 24 December 2026
+
+Sector Review · Members, deposits, buy-now-pay-later credit and funding costs after two Fed hikes
+
+Consumer Fintech and
+Neobanks in 2026: More
+Members, Dearer Money
+SoFi, Chime, Affirm, Klarna, Nu and Upstart all grew their customers and their revenue by
+double digits this year, and four of them made money in the third quarter. Their shares are
+down by a quarter on average, because the Fed raised rates when their plans assumed
+cuts. This report reads members, deposits, the credit in buy-now-pay-later, funding costs,
+the rush for bank charters and what the prices now assume.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Our six consumer fintechs are down 24.7% on average this year to Wednesday’s
+
+2-year:
+3.47% → 4.85%
+
+close, while the S&P 500 rose 7.8%. The spread inside the group is the story. Chime, which earns fees
+on debit cards and lends little from its own balance sheet, is up 34.8%. Upstart, which depends on
+banks and funds to buy its loans, is down 58.3% and SoFi 49.2%, as the two-year Treasury yield rose
+from 3.47% to 4.85% and the Fed lifted its range twice, to 4.00-4.25%. The businesses did not shrink:
+SoFi added a record 1.2 million members and $13.8 billion of deposits in nine months, Nu reached 143
+million customers and Affirm’s volume grew 34%. Credit held, except at the margins. The market is
+pricing the cost of money, not the customer count. We prefer the deposit-funded earners, Nu and SoFi
+at about 15 times earnings, to the lenders that must sell their loans.
+Six consumer fintechs,
+2026
+
+−24.7%
+equal-weight average to 23
+Dec; S&P 500 +7.8%
+
+SoFi deposits, 30 Sep
+
+Affirm funding cost, Sep
+
+Fed funds upper bound
+
+$51.3bn
+
+qtr
+
+4.25%
+
++$13.8bn in 2026; rate
+paid 3.07%, from 3.41%
+
+6.0%
++27 bp in the quarter, after
+four falls
+
+CHYM +34.8%,
+UPST −58.3%
+
+3.75% at end-2025; hikes
+16 Sep and 9 Dec
+
+Exhibit 1. SoFi, Chime, Affirm, Klarna, Nu and Upstart in 2026 (31 December 2025 = 100); the six-stock average
+minus the S&P 500 in points below
+CHYM (R1) 135
+
+AFRM (R1) 93
+
+NU (R1) 79
+
+KLAR (R1) 53
+
+SOFI (R1) 51
+
+UPST (R1) 42
+150
+135
+
+125
+100
+
+93
+79
+
+75
+
+53
+51
+50
+42
+
+Six-stock average minus S&P 500 (pts)
+
+0
+
+13 May: the
+gap at −42 pts
+
+−20
+−40
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (SOFI, CHYM, AFRM, KLAR, NU, UPST, ^GSPC), 31 December 2025 to 23 December 2026, price
+only. Lower panel: equal-weight average of the six rebased prices minus the rebased S&P 500. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+six names
+−24.7%;
+S&P +7.8%
+
+CONSUMER FINTECH AND NEOBANKS IN 2026
+
+1 OF 6
+
+Chime alone
+above 100
+
+1.0 The Shares
+since 15 Sep:
+UPST −27.8%,
+SOFI −22.1%
+
+One winner, three halvings
+
+The group started the year ahead of the market and lost the lead by March. On 5 January the six were
+8.4 points above the S&P 500; by 13 May they were 42.3 points behind, and they ended Wednesday
+32.5 points behind. Three of the six have lost about half their value: Upstart 58.3%, SoFi 49.2% and
+Klarna 47.4%, whose shares fell 26.9% on the day of its fourth-quarter results in February and 22.8%
+on its first-half results in August. Nu is down 20.9%, most of it from Brazil: it fell 17.0% on 26
+October, the day after President Lula won a fourth term (Andra Markets 2026-199). Affirm is down
+7.3%. Chime is the exception, up 34.8% and near its December high. The rate cycle split them. Since
+15 September, the day before the Fed’s first hike, Upstart has lost 27.8% and SoFi 22.1%, while Chime
+is up 0.9% and Klarna 7.9%. The names that hold loans or sell them lost most; the ones that earn fees
+lost least. SoFi’s close of $13.31 is a little above the $13.06 in Andra Markets 2026-298, two sessions
+earlier.
+
+KLAR: −26.9%
+and −22.8% on
+results days
+
+Exhibit 2. Change in share price in 2026 to 23 December: neobanks, lenders, card companies and benchmarks (%)
+Chime
+Visa
+Mastercard
+Block
+S&P 500
+Financials (XLF)
+PayPal
+Affirm
+American Express
+Nu Holdings
+Synchrony
+Capital One
+Robinhood
+Klarna
+SoFi
+Upstart
+
++34.8%
++25.7%
++18.0%
++13.5%
++7.8%
++1.4%
+−3.4%
+−7.3%
+−18.2%
+−20.9%
+−23.9%
+−29.5%
+−33.0%
+
+networks and
+Chime up;
+lenders down
+
+−47.4%
+−49.2%
+−58.3%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. XLF is the financial sector fund. Andra
+Markets arithmetic.
+
+2.0 Members and Results
+SoFi: record
++1.2m members
+
+Growth everywhere, profit in most
+
+Exhibit A puts the third quarter side by side, and it is a strong set. SoFi’s members rose 35% to 17.1
+million and its adjusted revenue 44% to $1.37 billion; it earned $241 million and set a 2027 guide of
+$0.90 a share. Chime’s active members rose 20% to 10.9 million, revenue 32% to $718 million, and it
+made a profit for the third quarter running, $44 million, with its full-year revenue guide raised to
+$2.79-2.80 billion. Nu added 3.7 million customers to 142.6 million and earned a record $1.1 billion, a
+32% return on equity. Affirm’s active consumers rose 19% to 28.7 million and it earned $164 million.
+Klarna grew more slowly, with revenue up 12% to $1.01 billion, and lost $65 million, though its
+adjusted operating income turned positive. Upstart originated a record 574,089 loans, up 34%, but cut
+its full-year guide. Customers kept coming; what changed was the price of funding them.
+Exhibit A. Six consumer fintechs in the third quarter of 2026
+
+Company
+
+y/y
+
+Revenue
+
+y/y
+
+SoFi
+
+17.1m members +35%
+
+$1.37bn adj.
+
++44%
+
+$241m PL charge-offs 2.26%
+
+Chime
+
+10.9m active +20%
+
+$718m
+
++32%
+
+$44m MyPay losses ≈ 1%
+
+Affirm (to Sep)
+
+28.7m active +19%
+
+$1.26bn
+
++35%
+
+$164m 30+ days 2.9%
+
+Klarna
+
+122m active
+
++7%
+
+$1.01bn
+
++12%
+
+−$65m provisions 0.56% of GMV
+
+142.6m +12%
+
+$6.3bn gross
+
++37% FXN
+
+574k loans +34%
+
+$371m
+
++34%
+
+Nu Holdings
+Upstart
+
+Customers
+
+Net income Credit
+
+≈ $1.1bn 90+ NPL 7.3%
+$37m conversion 18.6%
+
+Sources: third-quarter 2026 releases via SEC EDGAR: SoFi (27 October), Upstart (3 November), Chime (4 November), Affirm fiscal first
+quarter 2027 (5 November), Nu (6-K, 12 November), Klarna (6-K, 17 November). Nu’s growth is FX-neutral; its ‘customers’ are all
+account holders. SoFi personal-loan charge-offs include loan sales (≈ 3.4% excluding them).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSUMER FINTECH AND NEOBANKS IN 2026
+
+2 OF 6
+
+Nu: 143m
+customers;
+ROE 32%
+
+Exhibit 4. Revenue growth in the third quarter against the change in share price in 2026 (%)
+Revenue growth, Q3 y/y
+50%
+
+44%
+32%
+
+Share price, 2026
+35%
+
+37%
+
+35%
+
+25%
+
+growth near
+35%, prices
+from +35%
+to −58%
+
+34%
+
+12%
+
+0%
+−7%
+
+−25%
+−50%
+
+−21%
+−47%
+
+−49%
+
+SoFi
+
+−58%
+
+Chime
+
+Klarna
+
+Affirm
+
+Nu
+
+Upstart
+
+Sources: company releases as in Exhibit A (SoFi adjusted net revenue; Nu FX-neutral gross revenue; Affirm quarter to September); Yahoo
+Finance closes, 31 December 2025 to 23 December 2026. Andra Markets arithmetic.
+
+3.0 Deposits and Charters
+deposits:
+SoFi $51.3bn,
+Nu $47.5bn
+
+Everyone wants to be a bank
+
+The year’s clearest trend is the move to own a bank. SoFi, chartered since 2022, grew deposits by
+$13.8 billion in nine months to $51.3 billion, 90% of its liabilities, and pays 145 basis points less on
+them than on its warehouse lines, a saving it puts at $745 million a year. Nu’s deposits rose 19% to
+$47.5 billion at 87% of Brazil’s interbank rate, and Mexico gave it a banking licence this year, raising
+deposit insurance sixteenfold. Klarna, a Swedish bank, funds 88% of its balance sheet with $12.7
+billion of consumer deposits. The others are following. Chime agreed to buy Stride Bank, one of its
+two partner banks, and expects to close in the first half of 2027 with more than $100 million a year of
+after-tax savings. Upstart signed a $200 million revolver in October to bridge the start of Upstart Bank,
+N.A., which still needs regulatory approval. Affirm alone still funds itself in the markets. A deposit is
+the cheapest loan a lender can take, and the Fed’s hikes made it worth more.
+
+Chime: Stride
+Bank, H1 2027
+
+Exhibit B. How the six fund themselves, 30 September 2026
+
+Company
+
+Main funding
+
+Size Cost
+
+Charter
+
+SoFi
+
+member deposits
+
+$51.3bn 3.07% (IB deposits, Q3)
+
+US bank since 2022
+
+Nu
+Holdings
+
+deposits
+
+$47.5bn 87% of interbank rate
+
+Brazil; Mexico bank in
+2026
+
+Klarna
+
+consumer deposits
+
+$12.7bn funding interest $131m,
+Q3
+
+Swedish bank
+
+Chime
+
+partner-bank deposits
+
+n/a no interest on own book
+
+buying Stride Bank
+
+Affirm
+
+ABS, warehouses, forward
+flow
+
+n/a 6.0% average, Sep qtr
+
+none
+
+Upstart
+
+loan buyers, $200m revolver
+
+n/a SOFR + 3.00% (revolver)
+
+Upstart Bank applied
+
+Sources: SoFi, Chime, Affirm and Upstart third-quarter releases and 8-Ks (Chime 8 September; Upstart 20 October) via SEC EDGAR;
+Nu third-quarter release (6-K); Klarna third-quarter earnings release (6-K, Exhibit 99.2). Cost measures differ by company and are not
+comparable line by line.
+
+4.0 Funding Costs
+AFRM: four
+falls, then
++27 bp
+
+Built for cuts, met with hikes
+
+The cost of money fell for most of the year and turned in September. Affirm’s average funding cost
+dropped from about 6.7% in the quarter to September 2025 to 5.8% in March 2026, then rose 27 basis
+points in its latest quarter to 6.0% as the Fed hiked; its letter says the outlook assumes rates keep
+rising. SoFi’s rate on interest-bearing deposits fell from 3.41% to 3.07% and stayed there for three
+quarters, but the September hike counted for only two weeks of the third quarter, and the 9 December
+hike none. The rise will show in the first half of 2027, as it will for the regional banks (Andra Markets
+2026-326). Upstart’s problem is the other side: the funds that buy its loans want higher yields, so it
+approved fewer applicants, its conversion rate fell to 18.6% from 19.4%, and it cut its 2026 revenue
+guide to $1.35 billion from $1.4 billion and adjusted EBITDA to $260 million from $294 million. Each
+hike moves straight into the lender’s cost and only slowly into its loan rates.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSUMER FINTECH AND NEOBANKS IN 2026
+
+3 OF 6
+
+SoFi: 3.07%
+for three
+quarters
+
+Exhibit 3. Affirm’s average funding cost, SoFi’s rate on interest-bearing deposits and the Fed funds upper bound, by
+quarter (%)
+Affirm funding cost
+
+Fed funds upper bound
+
+SoFi interest-bearing deposits
+
+6.00%
+
+6.00%
+
+the Fed
+turned up;
+Affirm too
+
+5.00%
+4.00%
+
+4.00%
+
+3.07%
+
+3.00%
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Affirm shareholder letters (fiscal quarters to September, December, March and September; the June 2026 figure, ≈ 5.7%, is
+Andra Markets arithmetic on the 27 bp rise reported for September); SoFi results releases, average balance tables; Fed funds upper
+bound at quarter-end (FRED, DFEDTARU).
+
+Jan hike:
+≈ 86% priced
+
+The market expects more of the same. Fed funds futures on 23 December priced a January hike with a
+probability of about 86% and about two and a half quarter-point rises by August (Andra Markets 2026305), against the cuts that SoFi and Upstart built into their plans a year ago. That is why the shares
+have moved with the two-year yield rather than with their own results. Exhibit 5 shows the change
+since the day before the first hike: the two that hold or sell consumer loans in the US fell by a fifth or
+more, while the fee earner and the deposit-rich Klarna rose. The September hike was the dividing line.
+Exhibit 5. Change in share price since 15 September 2026, the day before the Fed’s first hike, to 23 December (%)
+10.0%
+
++7.9%
+
+fee earners
+held; lenders
+fell
+
++0.9%
+
+0.0%
+−2.7%
+
+−10.0%
+
+−4.3%
+
+−6.7%
+−17.4%
+
+−20.0%
+
+−22.1%
+
+−30.0%
+
+−27.8%
+
+Klarna
+
+Chime
+
+S&P 500
+
+Affirm
+
+Nu
+
+Capital One
+
+SoFi
+
+Upstart
+
+Source: Yahoo Finance daily closes, 15 September and 23 December 2026, price only. Andra Markets arithmetic.
+
+5.0 Buy Now, Pay Later
+AFRM
+provision
++59%
+
+SoFi crypto:
+$162m gross,
+$1.6m net
+
+Credit holds, provisions rise
+
+Instalment credit is still growing much faster than cards (Andra Markets 2026-272). Affirm’s volume
+rose 34% to $14.4 billion and it guides to more than $65 billion in its fiscal year to June 2027; 2.9% of
+its monthly instalment loans were 30 days late, nine basis points more than a year earlier. Its provision
+for credit losses rose 59% to $259 million, faster than volume, and took 29 basis points off its margin
+over transaction costs. Klarna went the other way: its provisions fell to 0.56% of volume from 0.72%,
+its US volume rose 24% and US Fair Financing, its interest-bearing loans, 73% to $3.6 billion.
+Chime’s pay-advance product, MyPay, lent a record $5.3 billion in the quarter with losses around 1%,
+and SoFi’s personal-loan charge-off rate fell to 2.26% from 2.60%. The weak spot is Brazil, where
+Nu’s loans more than 90 days late rose to 7.3% from 6.9% in a quarter, with the Selic at 13.75%
+(Andra Markets 2026-199). US borrowers are paying; the cost is in the reserves lenders hold for
+growth.
+Two smaller threads run through the results. The first is crypto, which the apps added as Bitcoin fell
+48.6% this year (Andra Markets 2026-298): SoFi booked $161.6 million of crypto revenue in the
+quarter but kept $1.6 million after costs, and Nu launched Nu Global, a stablecoin-based multicurrency account, on 15 October, with customers in 37 countries within weeks (Andra Markets 2026256 on the stablecoin market). The second is expansion abroad: Nu US opened on 10 September with a
+3.5% savings rate and fee-free transfers to Latin America, and Nu caps the cost of both launches at one
+point of its efficiency ratio in 2026 and 2027. Neither is yet large enough to move earnings.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSUMER FINTECH AND NEOBANKS IN 2026
+
+4 OF 6
+
+Klarna US
+Fair Financing
++73%
+
+Exhibit C. Credit at the six, third quarter of 2026 against a year earlier
+
+Company
+
+Measure
+
+Q3 2025
+
+Q3 2026
+
+Change
+
+SoFi
+
+personal-loan net charge-off rate
+
+2.60%
+
+2.26%
+
+−34 bp
+
+SoFi
+
+credit-card net charge-off rate
+
+6.55%
+
+7.77%
+
++122 bp
+
+Affirm
+
+monthly instalment loans 30+ days late
+
+2.8%
+
+2.9%
+
++9 bp
+
+Affirm
+
+provision for credit losses
+
+$163m
+
+$259m
+
++59%
+
+Klarna
+
+provisions, % of GMV
+
+0.72%
+
+0.56%
+
+−16 bp
+
+Nu Holdings
+
+loans 90+ days late (first column: Q2 2026)
+
+6.9%
+
+7.3%
+
++0.4 pts
+
+Upstart
+
+conversion rate (approved and funded)
+
+19.4%
+
+18.6%
+
+−0.8 pts
+
+Sources: SoFi analysis of charge-offs; Affirm FQ1’27 shareholder letter and income statement; Klarna third-quarter press release; Nu
+third-quarter release (quarter-on-quarter comparison, as published); Upstart third-quarter release, key operating metrics, via SEC
+EDGAR. Affirm’s 2.9% excludes Peloton.
+
+6.0 Valuation
+SOFI 14.8x
+2027; NU 14.8x
+
+Lenders on lender multiples
+
+The market now prices most of the group as lenders. SoFi trades at 14.8 times its own 2027 guide and
+1.8 times tangible book, and Nu at 14.8 times its annualised third-quarter earnings for a 32% return on
+equity. Upstart is at 6.9 times its cut 2026 EBITDA guide. Affirm, at about 13.7 times the adjusted
+operating income implied by its fiscal 2027 guide, is priced as a steady grower. Chime is the dearest, at
+25 times its 2026 EBITDA guide and 4.7 times revenue, a fee business valued as one. Klarna, at about
+20 times its 2026 adjusted operating income guide, is cheap only if that profit grows as fast as the
+fourth-quarter guide implies. The discount is largest where funding depends on the Fed, and smallest
+where it does not.
+Exhibit D. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Since 15
+Sep
+
+Market
+Multiple Basis
+value
+
+SoFi
+
+$13.31 −49.2%
+
+−22.1%
+
+≈ $17.3bn
+
+14.8x 2027 EPS guide $0.90
+
+Chime
+
+$33.92 +34.8%
+
++0.9%
+
+≈ $13.0bn
+
+25.0x 2026 adj. EBITDA guide $519524m
+
+Affirm
+
+$68.99
+
+−7.3%
+
+−4.3%
+
+≈ $23.4bn
+
+≈ 13.7x FY27 adj. op. income ≈ $1.7bn
+
+Klarna
+
+$15.22 −47.4%
+
++7.9%
+
+≈ $5.8bn
+
+≈ 20x 2026 adj. op. income $280-300m
+
+Nu
+Holdings
+
+$13.24 −20.9%
+
+−6.7%
+
+≈ $64.6bn
+
+14.8x Q3 diluted EPS $0.22, annualised
+
+Upstart
+
+$18.25 −58.3%
+
+−27.8%
+
+≈ $1.8bn
+
+6.9x 2026 adj. EBITDA guide $260m
+
+Sources: Yahoo Finance closes; shares from 10-Q covers (SoFi 1,297.8m, Chime 383.8m, Affirm 339.0m, Upstart 98.9m) and weighted
+averages for the quarter (Klarna 379.6m, Nu 4,881m diluted); guides from company releases. Affirm’s figure is Andra Markets arithmetic
+on its FY27 guide (GMV >$65.25bn, revenue ≈ 8.49% of GMV, adjusted operating margin >30.75%). Market values exclude net cash or
+debt.
+
+6.5 What to Watch
+26-27 Jan:
+the Fed
+
+January sets the funding bill
+
+The fourth-quarter results from late January will show the first full quarter of the September hike and
+part of the December one in deposit costs and funding spreads. The Fed meets on 26-27 January with a
+third hike in the market’s path (Andra Markets 2026-305). SoFi usually reports in late January, Affirm,
+Upstart and Chime in early February, and Klarna and Nu later in February, when Nu’s numbers will
+show how Brazilian borrowers took the election and a Selic held at 13.75%. Chime’s Stride Bank
+approval and Upstart’s charter, both expected in 2027, are the two regulatory decisions to watch.
+Exhibit E, at the end of this report, lists the signals.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSUMER FINTECH AND NEOBANKS IN 2026
+
+5 OF 6
+
+CHYM 25x
+EBITDA
+
+7.0 Our Reading
+prefer NU,
+SOFI
+
+what would
+change it
+
+Own the deposits
+
+The consumer fintechs had a better year in their accounts than in the market, and what separates the
+winners is funding. We prefer the two that gather their own deposits and earn high returns on them: Nu
+and SoFi, both at about 15 times earnings, Nu with a Brazilian discount that already prices the election
+and SoFi with a deposit base that will cost more in 2027 but less than any market funding. Chime is a
+good business at a full price. Affirm’s credit is clean and its multiple fair; it needs the Fed to stop.
+Upstart and Klarna depend most on outside money and on a turn in rates, and we would wait. On our
+numbers the group’s growth is not in question for 2027; its cost of funds is, and that is set in
+Washington, not in the apps.
+Two things would change this reading. A Fed pause in the first half of 2027 would help the lenders
+most, since their funding costs would stop rising while their loans keep repricing; Upstart and Affirm
+would rerate first. A rise in US delinquency in the holiday quarter, or another step up in Nu’s 90-day
+losses, would hurt the balance-sheet lenders and favour Chime. Members are cheap to find; deposits
+are what they are worth.
+Exhibit E. The signals we watch, where they stand and what they would mean
+
+Signal
+
+Now
+
+Better if
+
+Who it moves
+
+Fed funds target
+
+4.00-4.25%; Jan hike ≈ 86%
+priced
+
+a pause by March
+
+Upstart, Affirm,
+SoFi
+
+Two-year Treasury yield
+
+4.85%, from 3.47%
+
+back below 4.25%
+
+Upstart, SoFi
+
+SoFi deposit rate
+
+3.07% (Q3)
+
+under 3.25% in Q1
+
+SoFi
+
+Nu 90+ day NPL
+
+7.3%, from 6.9%
+
+a fall in Q4
+
+Nu
+
+Affirm 30+ day
+delinquency
+
+2.9%, +9 bp y/y
+
+flat through the
+holidays
+
+Affirm, Klarna
+
+Charter approvals
+
+Stride Bank; Upstart Bank
+pending
+
+approval in H1 2027
+
+Chime, Upstart
+
+Sources: Andra Markets 2026-305 for futures pricing; FRED (DGS2, 22 December); company releases as in Exhibits A, B and C.
+
+reading: the customers came, the money got dearer. own the depositfunded earners, nu and sofi; wait on the lenders that must sell their
+loans until the fed stops
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 releases, shareholder letters and filings of SoFi, Chime, Affirm (fiscal first
+quarter 2027 and earlier letters), Upstart (release and 8-K of 20 October), Nu Holdings (6-K release and financial statements of 12
+November) and Klarna (6-K press and earnings releases and financial statements of 17 November), via SEC EDGAR; Federal Reserve
+data via FRED (Fed funds target, two-year Treasury yield); and Yahoo Finance closes to 23 December, price only. Market values and
+multiples are Andra Markets arithmetic on share counts from filings. Affirm’s June 2026 funding cost is derived from its reported
+quarterly change. Not verified against a primary source: the reasons for single-day share moves (dates matched to company filings and
+to Andra Markets 2026-199), the Selic level carried from Andra Markets 2026-199, and the December rate path carried from 2026305. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. SoFi, Chime, Affirm, Upstart, Nu Holdings and Klarna filings (SEC EDGAR); Federal Reserve and FRED; Yahoo
+Finance; Andra Markets 2026-199, 2026-272, 2026-298, 2026-305, 2026-326.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSUMER FINTECH AND NEOBANKS IN 2026
+
+6 OF 6
+
+avoid UPST
+until the Fed
+pauses

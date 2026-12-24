@@ -1,0 +1,868 @@
+Andra Markets · Global Markets Research
+Equities · Life-Science Tools and Contract Manufacturers
+
+Thematic Research
+Report No. 2026-435 · Thursday, 24 December 2026
+
+Sector Review · Biotech funding, NIH, China, bioprocessing, reshoring, results
+
+Life-Science Tools and CDMOs
+in 2026: The V-Shaped Year
+The tools makers lost up to a quarter of their value by mid-May, then recovered all of it and
+more, as drugmakers spent again while universities did not. Thermo Fisher ends the year
+up 24.2%, Agilent 35.1% and Waters 26.9%; Danaher only 3.4%. Among the contract
+makers, WuXi AppTec doubled despite Washington and Samsung Biologics fell 15.0%.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. 2026 was a year of two halves for the companies that sell instruments,
+
+organic 6%,
+8%, 9%
+
+consumables and manufacturing capacity to drugmakers. By 15 May Thermo Fisher was down 24%
+and Danaher 29%, after a first quarter in which Thermo’s organic growth slowed to 1%, while an NIH
+budget request 13% lower hung over academic demand. Then pharma demand returned: organic
+growth reached 6% at Thermo in the third quarter, 8% at Agilent and 9% at Waters, and biotech
+funding recovered with the XBI up 28.9%. Academic demand stayed flat and Congress has held NIH
+funding level. Danaher lagged after it cut its bioprocessing outlook in July. China was the surprise:
+WuXi AppTec rose 100.4% on 38% revenue growth, though the Pentagon listed it for five months. We
+prefer Agilent and Thermo Fisher at 27 to 28 times 2026 earnings, and would wait on Danaher’s
+bioprocessing.
+Thermo Fisher, 2026 to 23
+Dec
+
+WuXi AppTec (Hong
+Kong), 2026
+
++24.2%
+
++100.4%
+
+$719.78; −24.4% at the 15
+May low
+
+Lonza +32.9%; Samsung
+Biologics −15.0%
+
+NIH, FY2027 request
+
+Thermo Fisher, Q3
+
+−13%
+
+organic growth
+
+$41.5bn; held at $47.5bn
+to 19 Mar 2027
+
+TMO low −24%
+on 15 May
+
+WuXi AppTec
+doubled
+
++6%
+Q1 +1%; Danaher core
++3.0%; Waters +9%
+
+Exhibit 1. Thermo Fisher, Danaher, Agilent, Waters and the S&P 500 in 2026 (31 December 2025 = 100); the XBI
+biotech fund relative to the S&P 500 below (%)
+S&P 500 108
+
+THERMO FISHER 124
+
+DANAHER 103
+
+AGILENT 135
+
+a V: the low
+was 15 May
+
+WATERS 127
+140
+
+135
+127
+124
+
+120
+
+108
+103
+
+100
+
+80
+
+biotech +19.6%
+ahead
+
+XBI relative to the S&P 500 (%)
+20
+10
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, price only. Lower panel: XBI over S&P 500, minus one.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOOLS AND CDMOS IN 2026
+
+1 OF 6
+
+1.0 A Year of Two Halves
+TMO 438.34
+on 15 May
+
+Down a quarter, up a third
+
+The tools makers had a worse spring than the market and a better autumn. Thermo Fisher fell from
+$579.45 to $438.34 on 15 May, and Danaher to $161.91 the same day; Agilent bottomed on 27 March
+and Waters on 12 March. The trough came between a weak first quarter, when Thermo’s organic
+growth slowed to 1% and its shares fell 9.2% on 23 April, and the first signs of a turn, when Agilent
+rose 16.9% on its results on 28 May. From there the results improved. Thermo made a high of $721.63
+on 9 November and is 0.3% below it; the four US names rose between 4.2% and 5.4% together on 16
+December, with no company news, after Deutsche Bank upgraded Waters and BofA wrote of a
+recovery, GuruFocus reported. The year’s winners were the companies most exposed to drug
+development and manufacturing: Charles River and Illumina rose 76.8%, Revvity 63.1%. Danaher,
+with the most bioprocessing, lagged.
+Exhibit 2. Change in share price in 2026 to 23 December: tools makers, contract manufacturers and indices (%)
+WuXi AppTec (HK)
+Pharmaron (HK)
+Charles River
+Illumina
+WuXi AppTec (Shanghai)
+Revvity
+WuXi Biologics
+Agilent
+Lonza
+XBI biotech fund
+Waters
+Thermo Fisher
+Sartorius Stedim
+Avantor
+IQVIA
+Mettler-Toledo
+Bio-Rad
+S&P 500
+Danaher
+Hang Seng
+Samsung Biologics
+
++100.4%
++84.8%
++76.8%
++76.8%
++71.6%
++63.1%
++61.1%
++35.1%
++32.9%
++28.9%
++26.9%
++24.2%
++22.8%
++22.3%
++20.8%
++19.8%
++15.5%
++7.8%
++3.4%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+China’s CROs
+led
+
+Samsung Bio.
+the one loser
+
+−11.8%
+−15.0%
+
+−20.0%
+
+16 Dec: whole
+group +4–5%
+
++100.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026 (Lonza, Sartorius and Samsung Biologics from 30
+December), price only, local currency: WuXi AppTec and Pharmaron in Hong Kong dollars, WuXi AppTec (Shanghai) in yuan, Samsung
+Biologics in won, Lonza in francs, Sartorius in euros, others in dollars. Andra Markets arithmetic.
+
+2.0 Biotech Money and the NIH
+new grants
+−47% proposed
+
+One recovered, one held
+
+The two customers that worried investors in the spring went different ways. Biotech funding
+recovered: the XBI is up 28.9%, against 27.9% when Andra Markets 2026-260 counted 30 IPOs
+raising $8.2 billion and about $170 billion of biotech takeovers to 14 December. Academic money did
+not grow. The administration asked for $41.5 billion for the NIH in fiscal 2027, 13% less than the
+$47.5 billion enacted for 2026, with a 15% cap on indirect costs and, by funding grants for several
+years up front, 47% fewer new awards, the Congressional Research Service calculates. The cap has
+been blocked in court since 2025, and Congress did not follow: the House committee wrote $47.4
+billion, and the stopgap signed on 12 December keeps the NIH at its 2026 level to 19 March 2027,
+after Democrats won both chambers in November. Thermo Fisher says academic and government
+demand was flat in the third quarter, against high single digits for pharma and biotech.
+Exhibit A. NIH funding, fiscal 2026 and 2027
+
+Item
+
+Amount
+
+Change Status
+
+FY2026 enacted (ex ARPA-H)
+
+$47.49bn
+
+in force
+
+FY2027 President’s request
+
+$41.47bn
+
+New competing grants under the request
+FY2027 House committee bill
+Stopgap, H.R. 1520
+
+5,145
+$47.42bn
+FY2026 level
+
+−13% 15% indirect-cost cap
+−47% vs. 9,712; multiyear funding
+0% not enacted
+0% signed 12 Dec; to 19 Mar 2027
+
+Sources: Congressional Research Service, R49530 (3 December 2026); H.R. 1520. Andra Markets arithmetic for the changes.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOOLS AND CDMOS IN 2026
+
+2 OF 6
+
+academic &
+government flat
+
+3.0 China and BIOSECURE
+1260H list:
+8 Jun to 10 Nov
+
+Listed, delisted, doubled
+
+The law written to cut Chinese contract makers out of US drug supply chains has not yet cut anyone.
+The BIOSECURE Act became law on 18 December 2025 in the defence bill and names no companies;
+the first list of ‘biotechnology companies of concern’ was due from the Office of Management and
+Budget on 18 December and had not appeared by 21 December. WuXi AppTec had the harder year: the
+Pentagon added it to its 1260H list of Chinese military companies on 8 June, it sued three days later,
+won a preliminary injunction on 7 August and was removed on 10 November. Its customers stayed.
+Nine-month revenue rose 38.6% to RMB 45.5 billion, adjusted profit 74.4%, the backlog stands at
+RMB 76.7 billion and it raised its 2026 guide to RMB 61.0–61.9 billion. Its Hong Kong shares
+doubled; WuXi Biologics rose 61.1%. Thermo Fisher says its own China sales grew at a low doubledigit rate in the third quarter. Any prohibition would follow rules that could run to 2028, and existing
+contracts have five years of grandfathering.
+
+backlog RMB
+76.7bn
+
+Exhibit 3. Lonza, Samsung Biologics, WuXi AppTec, WuXi Biologics and the Hang Seng in 2026, local currency (31
+December 2025 = 100); WuXi AppTec relative to the Hang Seng below (%)
+HANG SENG 88
+
+WUXI APPTEC 200
+
+WUXI BIOLOGICS 161
+
+LONZA (CHF) 133
+
+SAMSUNG BIO. (KRW) 85
+200
+200
+
+1260H listing
+barely dented it
+
+161
+
+150
+
+133
+
+Samsung: low
+14 Oct
+
+100
+
+88
+85
+
+WuXi AppTec relative to the Hang Seng (%)
+100
+50
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 (Lonza and Samsung Biologics 30 December) to 23 December 2026; WuXi
+names in Hong Kong. Lower panel: WuXi AppTec over Hang Seng, minus one. Andra Markets arithmetic.
+
+4.0 Bioprocessing: Orders Ahead of Revenue
+21 Jul:
+DHR −11.0%
+
+The equipment and consumables used to grow and purify biologic drugs were supposed to lead the
+recovery, and orders did. Danaher’s bioprocessing orders grew in the mid-teens in the second quarter,
+but on 21 July it cut its revenue outlook for the business to mid-single-digit growth from high single
+digits, as a little over $100 million of large shipments slipped into 2027, and narrowed its core growth
+guide to 3–4%. The shares fell 11.0%, the worst day in the group. Its third quarter was better: core
+growth of 3.0%, 5.5% without respiratory testing, and 5.0% in the Biotechnology segment. Thermo
+Fisher still expects bioproduction to grow at a high single to low double-digit rate over the long term.
+Sartorius Stedim, the purest listed bioprocessing play, is up 22.8%. The orders are there; the revenue is
+late.
+
+5.0 Reshoring and Tariffs
+TMO $0.15,
+A $0.13 refunds
+
+Danaher’s timing problem
+
+Refunds now, plants later
+
+The tariff story ended in refunds. After the Supreme Court struck down the emergency tariffs in
+February (2026-177), refunds flattered the third quarter, by $0.15 a share at Thermo Fisher and $0.13
+at Agilent, and Danaher reports a line for refunds passed on to customers. The longer effect is the
+reshoring of drug manufacturing. The 100% Section 232 duty on patented drugs, waived for companies
+with pricing deals (2026-182), has drugmakers pledging US plants, $50 billion from AstraZeneca and
+$30 billion from GSK among them (2026-299). Contract makers bought capacity in place: Samsung
+Biologics paid $353 million for GSK’s plant in Rockville, Maryland, and Lonza expects its Vacaville,
+California site to reach up to CHF 2 billion of sales in the early 2030s. Each new plant needs Thermo’s
+and Danaher’s equipment; the orders come before the buildings.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Biotechnology
+core +5.0%
+
+TOOLS AND CDMOS IN 2026
+
+3 OF 6
+
+Samsung buys
+Rockville, $353m
+
+Exhibit 4. Latest reported growth in revenue (%, basis as stated)
+
+China and Korea
+fastest
+
++38.6%
+
+WuXi AppTec, 9M
++18.5%
+
+Samsung Biologics, Q3
++11.2%
+
+Lonza, H1
+
++9.0%
+
+Waters, Q3 organic
+
++8.3%
+
+Agilent, Q4 core
+
++6.0%
+
+Thermo Fisher, Q3 organic
++3.0%
+
+Danaher, Q3 core
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
++25.0%
+
++30.0%
+
++35.0%
+
++40.0%
+
+Sources: Thermo Fisher 8-K of 21 October (organic, Q3); Danaher 8-K of 21 October (core, Q3); Agilent 8-K of 23 November (core, Q4
+FY26); Waters 8-K of 3 November (organic, Q3); Lonza half-year report (reported, H1); Samsung Biologics, Q3 (reported, via Yonhap);
+WuXi AppTec, nine months (reported, via BioSpectrum).
+
+6.0 Results and Guidance
+WAT guide
+$14.30 →
+$14.65
+
+Danaher and Waters raise
+
+Thermo Fisher’s third-quarter revenue rose 9% to $12.1 billion, adjusted EPS 15% to $6.68, and it
+guides 2026 EPS of $25.13 to $25.43; it gives 2027 guidance on 2 February. Danaher earned $2.11 and
+guides $8.57 to $8.62, up from $8.45 to $8.60 in July, while it absorbs Masimo. Waters, which
+combined with Becton Dickinson’s biosciences and diagnostics business on 9 February, grew its own
+sales 9% and now guides EPS of $14.60 to $14.70, against $14.30 to $14.50 in February; liquid
+chromatography and mass spectrometry are selling to GLP-1 makers, PFAS testers and Indian generic
+companies. Agilent closed fiscal 2026 with core growth of 6.6% and guides 5–7% for fiscal 2027.
+Samsung Biologics raised its 2026 growth guide to 20%, though its quarterly net profit fell 21%,
+Yonhap reported, while operating profit rose 1% to KRW 640 billion.
+
+A: FY27
+core +5–7%
+
+Exhibit B. Latest results and guidance
+
+Company
+
+Period
+
+Revenue
+
+Growth
+
+EPS 2026 guide
+
+Thermo Fisher
+
+Q3
+
+$12.14bn
+
++6% org.
+
+$6.68 EPS $25.13–25.43
+
+Danaher
+
+Q3
+
+$6.6bn
+
++3.0% core
+
+$2.11 EPS $8.57–8.62
+
+Agilent
+
+Q4 FY26
+
+$2.04bn
+
++8.3% core
+
+$6.34 (FY) FY27 EPS $6.73–6.86
+
+Waters
+
+Q3
+
+$1.77bn
+
++9% org.
+
+$4.10 EPS $14.60–14.70
+
+Lonza
+
+H1
+
+CHF 3.37bn
+
++11.2%
+
++11–12% CER; margin 33–34%
+
+Samsung Biologics
+
+Q3
+
+KRW 1,490bn
+
++18.5%
+
+growth about 20%
+
+WuXi AppTec
+
+9M
+
+RMB 45.5bn
+
++38.6%
+
+RMB 61.0–61.9bn
+
+Sources: Forms 8-K of Thermo Fisher and Danaher (21 October), Waters (3 November) and Agilent (23 November 2026); Lonza,
+Samsung Biologics and WuXi AppTec as reported by the companies and by Yonhap and BioSpectrum. EPS adjusted or non-GAAP;
+Agilent’s FY26 EPS includes $0.13 of tariff refunds.
+
+Exhibit 5. Share-price reaction on results days and other big news, 2026 (%, local currency)
++16.9%
+
+Agilent Q2 FY26 (28 May)
+
++13.5%
+
+Waters Q1 (5 May)
++8.7%
+
+Thermo Fisher Q2 (23 Jul)
++5.4%
+
+Thermo Fisher, sector rally (16 Dec)
+
++4.3%
+
+Danaher Q3 (21 Oct)
+−4.9%
+
+Lonza H1 (22 Jul)
+−9.2%
+
+Thermo Fisher Q1 (23 Apr)
+Danaher Q2 (21 Jul)
+Waters Q4 and BD close (9 Feb)
+
+−11.0%
+−13.9%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
+Source: Yahoo Finance closes, change on the previous close. Dates from the companies’ filings; the 16 December move, which had no
+company news, as reported by GuruFocus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOOLS AND CDMOS IN 2026
+
+4 OF 6
+
+the turn came
+with Agilent
+
+6.5 Contract Makers: Buying Capacity
+PolyPeptide:
+CHF 1.46bn
+
+Peptides, plants, projects
+
+The contract makers spent the year buying capacity for the drugs that are short of it. Samsung
+Biologics offered CHF 44.31 a share, about CHF 1.46 billion, for PolyPeptide, a Swiss maker of the
+peptides used in GLP-1 drugs; 97.66% of shares were tendered by 2 November and regulatory
+approvals are pending, and it plans a KRW 3 trillion rights issue. It had won KRW 1.56 trillion of new
+orders by 16 December. Lonza, whose sales grew 21.7% at constant currency to CHF 6.53 billion in
+2025, told investors at its Capital Markets Day to expect 10–13% organic growth and a margin in the
+high 30s in the medium term. WuXi Biologics grew first-half revenue 18.4% and signed 123 new
+projects, even as Senator Jim Banks wrote a letter about it on 3 December and the Treasury proposed
+on 26 October to add biotechnology to its outbound-investment rules. Demand has outrun the politics
+so far. Samsung’s 15.0% fall, after a high of KRW 1,965,000 on 15 January, reflects the cost of that
+expansion more than any lost business; it has lost 5.3% since 14 December (2026-344). Lonza closed
+at its high for the year, CHF 715.0 on 23 December, up 32.9%, against 31.8% to 21 December in Andra
+Markets 2026-291.
+
+Lonza: 10–13%
+mid-term
+
+Exhibit C. The contract makers in 2026
+
+Company
+
+2026 so far
+
+Capacity and deals
+
+Risk
+
+Lonza
+
+H1 sales +11.2%; guide +11–
+12% CER
+
+Vacaville to CHF 2bn sales, early
+2030s
+
+valuation, 47x
+
+Samsung
+Biologics
+
+Q3 sales +18.5%; orders KRW
+1.56trn
+
+Rockville ($353m); PolyPeptide
+(CHF 1.46bn)
+
+rights issue, profit
+
+WuXi AppTec
+
+9M sales +38.6%; backlog
+RMB 76.7bn
+
+guide RMB 61.0–61.9bn
+
+BIOSECURE list
+
+WuXi Biologics
+
+H1 sales +18.4%; 123 new
+projects
+
+BIOSECURE;
+Congress
+
+Sources: Lonza 2025 annual report and half-year report; Samsung Biologics and PolyPeptide announcements, Yonhap; WuXi AppTec and
+WuXi Biologics results as reported by BioSpectrum; Senator Banks’ letter of 3 December 2026.
+
+7.0 Valuation
+27–33x
+
+Full, but not stretched
+
+After the recovery the US tools makers trade at 27 to 33 times this year’s earnings. Agilent is cheapest
+at 27.1 times the midpoint of its fiscal 2027 guide, then Danaher at 27.5 times and Thermo Fisher at
+28.5 times 2026; Waters costs 32.9 times after its 26.9% gain. Lonza, at 47.4 times its 2025 core EPS
+of CHF 15.08, is priced for its 11–12% growth to continue. Danaher is cheap only if bioprocessing
+revenue catches up with its orders in 2027. Thermo Fisher’s market value, $266.7 billion, is now about
+$100 billion more than Danaher’s, nearly double the gap at the start of the year, and its cash supports
+the premium: $4.6 billion of free cash flow in nine months, with net debt at 2.9 times EBITDA after
+buying Clario. We show no multiple for Samsung Biologics or WuXi AppTec, whose comparable
+earnings we could not verify.
+Exhibit D. Valuation at the close of 23 December 2026
+
+Price
+
+2026
+
+Market value P/E (basis)
+
+Thermo Fisher
+
+$719.78
+
++24.2%
+
+$266.7bn 28.5x (2026 guide)
+
+Danaher
+
+$236.64
+
++3.4%
+
+$166.5bn 27.5x (2026 guide)
+
+Agilent
+
+$183.83
+
++35.1%
+
+$51.7bn 27.1x (FY27 guide)
+
+Waters
+
+$481.98
+
++26.9%
+
+$47.4bn 32.9x (2026 guide)
+
+Lonza
+
+CHF 715.0
+
++32.9%
+
+Samsung Biologics
+
+KRW 1,440,000
+
+−15.0%
+
+WuXi AppTec (HK)
+
+HK$198.4
+
++100.4%
+
+47.4x (2025 core EPS)
+
+Sources: Yahoo Finance closes; shares from 10-Q and 10-K covers (Thermo Fisher 370.5m, Danaher 703.5m, Agilent 281.5m, Waters
+98.3m); EPS at guidance midpoints; Lonza full-year 2025 report. Andra Markets arithmetic, not consensus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOOLS AND CDMOS IN 2026
+
+5 OF 6
+
+Lonza 47x
+2025 EPS
+
+8.0 What to Watch
+
+January and February
+
+Exhibit E. The calendar for tools and contract makers
+
+Date
+
+Event
+
+Why it matters
+
+Any day
+
+OMB BIOSECURE list
+
+whether WuXi is named
+
+Late Jan 2027
+
+Lonza, Danaher FY 2026 results
+
+bioprocessing revenue vs. orders
+
+2 Feb 2027
+
+Thermo Fisher 2027 guidance
+
+the group’s base case
+
+Feb 2027
+
+Waters, Agilent Q1 FY27
+
+pharma instrument replacement
+
+By 19 Mar 2027
+
+NIH FY2027 appropriation
+
+academic demand
+
+Pending
+
+PolyPeptide closing (Samsung Biologics)
+
+peptides for GLP-1 drugs
+
+Sources: Thermo Fisher 8-K of 21 October 2026; H.R. 1520; Samsung Biologics and PolyPeptide announcements. Results months follow
+each company’s usual schedule and are not confirmed.
+
+9.0 Our Reading
+prefer Agilent,
+Thermo
+
+what would
+change it
+
+Buy the base, wait on the cycle
+
+2026 showed how much of the tools makers’ value rests on pharma and how little on universities.
+When drug companies spent, on GLP-1 testing, new plants and biotech pipelines, organic growth
+returned to 6–9% while academic demand stayed flat. We prefer Agilent and Thermo Fisher, which
+have the broadest pharma exposure at 27 to 28 times, to Waters, which has earned its premium but
+must now integrate a business as large as itself. We would wait on Danaher until its bioprocessing
+orders turn into revenue. Among the contract makers, WuXi AppTec’s doubling has priced in a
+BIOSECURE list that names no one; Lonza and Samsung Biologics, which gain if it does, are the
+better hedge.
+Three things would change this. An NIH cut enacted in March would turn flat academic demand into a
+decline. An OMB list naming WuXi AppTec or WuXi Biologics would move work to Lonza, Samsung
+and the US makers faster than their plants can absorb it. And a second Section 232 phase or a reversal
+of the pricing deals would slow the plants that drive equipment orders. None is in the price today.
+
+reading: pharma, not academia, pays the tools makers. own agilent and
+thermo fisher at 27 to 28 times; wait on danaher’s bioprocessing; wuxi’s
+doubling assumes biosecure bites no one
+Methodology and Source Notes
+Method. This report is based on the Forms 8-K and 10-Q of Thermo Fisher (23 April, 23 July, 21 October 2026), Danaher (21 April,
+29 April, 21 July, 3 August, 21 October), Agilent (23 November) and Waters (9 February, 3 November); the Congressional Research
+Service report R49530; and Lonza’s 2025 annual report. Prices are Yahoo Finance closes to 23 December; Bio-Techne is left out
+because its price history is incomplete. Multiples use guidance midpoints or Lonza’s 2025 core EPS and are Andra Markets arithmetic,
+not consensus. Secondary: Thermo Fisher’s end-market comments and guide (earnings-call transcript), the July bioprocessing cut
+(Reuters via Investing.com), Lonza’s half-year, Capital Markets Day and Vacaville figures, Samsung Biologics’ results, orders and
+purchases and the PolyPeptide offer (Yonhap, company releases), Senator Banks’ letter, the Treasury proposal, WuXi AppTec’s and
+WuXi Biologics’ results (BioSpectrum), the BIOSECURE timeline and WuXi’s 1260H history (Holland & Knight, Cogent Law,
+Korea Biotechnology Industry Organization via BigGo), the House NIH figure, Danaher’s Masimo price (MedTech Dive) and the
+cause of the 16 December rally (GuruFocus). Data as of 24 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Thermo Fisher, Danaher, Agilent, Waters (SEC EDGAR); Lonza; Samsung Biologics; WuXi AppTec;
+Congressional Research Service; Yonhap; BioSpectrum; Reuters; Holland & Knight; GuruFocus; Yahoo Finance; Andra Markets
+2026-177, 2026-182, 2026-260, 2026-291, 2026-299 and 2026-344.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOOLS AND CDMOS IN 2026
+
+6 OF 6
+
+Danaher: wait

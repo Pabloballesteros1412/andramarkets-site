@@ -1,0 +1,871 @@
+Andra Markets · Global Markets Research
+US Equities · Defence Technology
+
+Thematic Research
+Report No. 2026-423 · Thursday, 24 December 2026
+
+Sector Analysis · AeroVironment, Kratos, Palantir, Anduril, Red Cat, Europe’s drone makers, Pentagon budgets,
+Ukraine, contracts, results and valuation
+
+Drones and Defence Technology
+in 2026: The Money Went
+Private
+The Pentagon asked for $54.6 billion for autonomous warfare next year, 240 times this
+year’s budget, and Ukraine showed what cheap drones can do. Yet the listed drone makers
+had a terrible year: AeroVironment is down 43.2%, Kratos 55.3% and Red Cat 71.5%,
+while Anduril’s private value rose to about $90 billion. This report reads the budgets, the
+contracts, the results, the private marks and the valuations.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. AeroVironment closed on Wednesday at $137.47, down 43.2% this year and
+
+$53.6bn not
+yet voted
+
+65.0% below its January high, but 58.4% above its low of 20 November after a quarter with record
+revenue, a book-to-bill of 2.2 and higher guidance sent it up 33.8% on 9 December. Kratos is down
+55.3% at $33.90, Red Cat 71.5% at $2.26 and Ondas 51.8%, against a 7.8% rise for the S&P 500 and
+16.9% for Palantir. Since our report on the US primes (Andra Markets 2026-314), which used the same
+closes, the question is why a policy so favourable to drones has been so unkind to drone stocks. Our
+answer: nearly all of the new money, $53.6 billion, sits in a reconciliation bill that has not been written,
+and what has been spent went to private firms such as Anduril, Neros and Performance Drone Works,
+and to Ukrainian designs. The demand is real; the listed companies have to prove they will get it,
+contract by contract.
+
+28 May:
+UMAC +57.2%
+
+Anduril
+≈ $90bn
+
+AeroVironment, 2026
+
+DAWG request, FY27
+
+Anduril, Oct tender
+
+AV funded backlog
+
+−43.2%
+
+$54.6bn
+
+≈ $90bn
+
+$2.0bn
+
+$137.47; +58.4% since the
+low of 20 Nov
+
+$53.6bn of it via
+reconciliation; FY26:
+$0.23bn
+
+$61bn in May; $30.5bn in
+June 2025
+
++80% y/y; FY27 revenue
+guide $2.175-2.275bn
+
+1.0 A Year of Two Halves, Both Bad
+
+Highs in January, lows in November
+
+The drone stocks peaked early. AeroVironment and Kratos set their highs on 16 January and Red Cat
+on 22 January, on the expectation that the Pentagon’s order of July 2025 to field small drones in every
+unit would become contracts for American makers. Then came the setbacks: the Space Force stopped
+work on AeroVironment’s $1.7 billion SCAR satellite-antenna contract in January and reopened it to
+competitors on 2 March, when the stock fell 17.4%; on 22 June, the day China put Red Cat on its
+export-control list, the group fell 4% to 11%; and on 4 November, after the midterms gave the
+Democrats the House, it fell 8% to 12% again. The only rally of note came on 28 May, when the Wall
+Street Journal reported that the administration was weighing loans and equity stakes for domestic
+drone makers: Unusual Machines rose 57.2%, Red Cat 32.6%, AeroVironment 18.3% and Kratos
+13.8% in a day. The ETF of US aerospace and defence stocks, ITA, is up 5.2% this year. Since the
+sector low of 20 November every name has bounced, AeroVironment by 58.4%, Palantir 44.8% and
+Kratos 26.1%, but the year still belongs to the primes and to Palantir.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AVAV +33.8%
+on 9 Dec
+
+DRONES AND DEFENCE TECH IN 2026
+
+1 OF 6
+
+4 Nov: KTOS
+−12.3%
+
+Exhibit 1. Drone and defence-technology stocks against the S&P 500 in 2026 (31 December 2025 = 100)
+S&P 500 107.8
+
+ITA 105.2
+
+PLTR 116.9
+
+AVAV 56.8
+
+KTOS 44.7
+
+RCAT 28.5
+
+Palantir the
+exception
+
+225.0
+
+results, 9 Dec: AVAV +33.8%
+
+200.0
+175.0
+150.0
+125.0
+
+116.9
+107.8
+105.2
+
+100.0
+
+Red Cat
+−71.5%
+
+75.0
+56.8
+50.0
+44.7
+
+SCAR reopened, 2 Mar: AVAV −17.4%
+Jan 2026
+
+Apr 2026
+
+28.5
+
+25.0
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, price only. ITA is the iShares US Aerospace and Defense
+ETF. Andra Markets arithmetic.
+
+Exhibit 2. Drone and defence-technology stocks in 2026: change from 31 December 2025 to 23 December 2026 (%,
+local currency)
+
+the pure
+plays last
+
+Elbit Systems
+Parrot
+Palantir
+S&P 500
+ITA (ETF)
+Unusual Machines
+AeroVironment
+DroneShield
+Ondas
+Kratos
+AIRO Group
+Draganfly
+Red Cat
+Swarmer (from IPO)
+
++46.2%
++20.7%
++16.9%
++7.8%
++5.2%
+−8.7%
+−43.2%
+−49.0%
+−51.8%
+−55.3%
+−60.0%
+−68.2%
+−71.5%
+−79.4%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance closes, prices only. Elbit Systems in dollars (Nasdaq); Parrot in euros (Paris); DroneShield in Australian dollars.
+Swarmer from its first close of $31.00 on 17 March, after its listing. Andra Markets arithmetic.
+
+2.0 The Budget: $54.6 Billion, Mostly Unvoted
+FY26 DAWG
+$225.9m
+
+Phase IV:
+$2,300 a unit
+
+The reconciliation gap
+
+On paper drones have never had it better. The fiscal 2027 request gives the Defense Autonomous
+Warfare Group, which absorbed the Replicator programme, $54.6 billion, against $225.9 million this
+year, and counts more than $70 billion across the services for drones and counter-drone systems. The
+catch is the source: $53.6 billion of it, including $39.2 billion for buying and building autonomous
+systems and $14.4 billion for counter-drone defences, would come from a second reconciliation bill,
+the same $350 billion that Andra Markets 2026-314 described as not enacted. Only $1.0 billion is in
+the base request, and the House’s defence authorisation would authorise the group at that $1.0 billion
+and withhold a fifth of it until overdue reports arrive. The Pentagon meanwhile runs on a continuing
+resolution to 19 March, and a Democratic House sits from 3 January. The base budget funds drones in
+the hundreds of millions; the billions need a bill nobody is drafting. The Office of Strategic Capital’s
+request tells the same story: $20.2 billion, of which $20 billion through reconciliation.
+The money that has been appropriated is small and arrives in instalments. The $1.1 billion Drone
+Dominance programme, funded by the 2025 reconciliation law, runs in four phases: about $150 million
+for Phase I this year, at least $300 million for Phase II, $300 million for Phase III from February to
+July 2027 and $345 million for Phase IV from August 2027 to January 2028, when the target price falls
+to $2,300 a drone. The design is deliberate: every six months the Army reopens the competition and
+pays less per aircraft. That suits a buyer that wants volume and a broad supplier base; it does not suit a
+listed company that needs a predictable backlog to justify its multiple. Drone Dominance is a pricediscovery machine, and price discovery is bad news for margins.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DRONES AND DEFENCE TECH IN 2026
+
+2 OF 6
+
+House NDAA:
+$1.0bn
+
+Exhibit 3. Money for the Defense Autonomous Warfare Group: enacted, requested and authorised ($ billion)
+60.0
+
+98% of it
+in a bill
+not written
+
+53.6
+
+40.0
+
+20.0
+
+0.0
+
+0.2
+
+1.0
+
+FY26 enacted
+
+FY27 request: base
+
+1.0
+
+FY27 request: reconciliation
+
+FY27 House NDAA
+
+Sources: Department of War fiscal 2027 budget request as reported by Breaking Defense (21 April 2026) and Defense One; House NDAA
+as summarised by Drone Warfare research (September 2026). The reconciliation share is a request with no bill behind it.
+
+3.0 What Was Actually Bought
+Phase I: avg
+≈ $5,000
+
+deliveries
+late
+
+Cheap, fast and often foreign
+
+The money that was spent this year came from the $1.1 billion that the 2025 reconciliation law set
+aside for the Drone Dominance programme, and it went to small, cheap aircraft bought in
+competitions. In Phase I, at Fort Benning from February, the Army ordered about 24,300 one-way
+attack drones at an average of about $5,000 each from eleven firms. The winner was Skycutter, a
+British company flying a fibre-optic drone built by Ukraine’s SkyFall; second was Neros, a private
+Californian start-up. By 10 September 18,080 of the 22,320 base drones had shipped and only 12,720,
+57%, had been accepted. Phase II, decided in September, projects 60,000 more at $3,250 to $4,500 a
+drone, again won mostly by private firms. None of the listed pure plays in this report placed in the
+published rankings. The Office of Strategic Capital offered Performance Drone Works up to $820
+million on 31 July and Neros up to $450 million on 2 November, with what Neros calls a small stake
+for taxpayers; both are private, and the third candidate the Journal named in May, Unusual Machines,
+has had no deal. The government is building a supplier base, and it is not buying it on Nasdaq.
+
+winner flew a
+Ukrainian drone
+
+Exhibit 4. Drone Dominance Phase I: base drones ordered, shipped and accepted by 10 September 2026 (units)
+22,320
+18,080
+
+20,000
+
+12,720
+
+10,000
+
+0
+
+Ordered
+
+Shipped
+
+Accepted
+
+Source: Drone Dominance programme delivery tracker as compiled by Drone Warfare research (28 September 2026), from Army and
+programme postings. Excludes a 2,000-drone bonus order. Not checked against Army contract records.
+
+4.0 Ukraine’s Lessons, Priced In Dollars
+≈ 3m FPV
+drones in 2025
+
+The procurement follows the war. Ukraine made about three million first-person-view drones in 2025
+and says it can make more than eight million a year; by early 2026 its firms were producing up to
+1,000 interceptor drones a day to shoot down Russian Shaheds, and Kyiv credited drones with 96% of
+the Russian casualties it counted in March. These are Ukrainian figures we cannot verify, but the
+lesson the Pentagon drew is plain: quantity, low unit cost and rapid redesign matter more than
+endurance or polish, and fibre-optic links beat jamming. That favours the makers of cheap airframes
+and of the software that lets many of them fly together, and it explains why Ukrainian technology is
+now being listed in New York. Swarmer, whose autonomy software has flown more than 100,000
+combat missions in Ukraine, listed in March and is buying Ratel Robotics, a Ukrainian maker of
+ground robots with $42.1 million of unaudited revenue in nine months; its shares are 79.4% below
+their first close. Ukraine has made drones a commodity, and commodities earn thin margins.
+
+5.0 The Listed Companies: Results
+AV guide
+raised
+
+Mass beats exquisite
+
+Growth, but not in drones
+
+AeroVironment is the exception that proves the demand. In its quarter to 31 October revenue rose 16%
+to a record $549.5 million, bookings reached $1.2 billion and funded backlog $2.0 billion, 80% more
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DRONES AND DEFENCE TECH IN 2026
+
+3 OF 6
+
+interceptors
+≈ 1,000/day
+
+than a year earlier; it raised its fiscal 2027 guidance to revenue of $2.175-2.275 billion and adjusted
+earnings of $3.50-3.82 a share, from $3.02-3.34 in September. Switchblade loitering munitions and the
+BlueHalo counter-drone business carried it, after $240 million of goodwill write-downs on the space
+unit that lost SCAR. Kratos grew faster, 35.7% to $471.8 million in the third quarter, with a book-tobill of 2.2 and a record $2.65 billion backlog, but the growth came from rockets, hypersonics and
+engines; its unmanned systems revenue fell 14.4% to $74.6 million and that unit’s book-to-bill was 0.8.
+Red Cat’s revenue rose 22% to $11.8 million while it lost $40.4 million, and it withdrew its 2026
+revenue target, which cost the stock 31.7% on 17 November. The listed drone makers are growing; the
+ones that make mostly drones are not yet earning.
+
+KTOS drones
+−14.4%
+
+Exhibit A. Latest results and guidance
+
+Latest
+quarter
+
+Company
+
+Revenue Growth Backlog / orders
+
+Guidance
+FY27 rev $2.175-2.275bn
+(raised)
+
+AeroVironment
+
+to 31 Oct
+2026
+
+$549.5m
+
++16% funded $2.0bn; B/B 2.2
+
+Kratos
+
+to 27 Sep
+2026
+
+$471.8m
+
+Palantir (US
+gov.)
+
+to 30 Sep
+2026
+
+$953m
+
++96% Army EA ceiling $10bn
+
+2026 total rev ≈ $8.53bn
+
+Red Cat
+
+to 30 Sep
+2026
+
+$11.8m
+
++22% cash $242.7m
+
+2026 target withdrawn
+
+Swarmer
+
+to 30 Sep
+2026
+
+n/m
+
+Anduril (private)
+
+2025
+
++35.7% $2.65bn; B/B 2.2
+
+≈ $2.2bn
+
+FY26 $1.78-1.81bn; FY27
+$2.1-2.2bn
+
+n/m Ratel: $42.1m 9M
+(unaudited)
+
+buying Ratel Robotics
+
+n/a Golden Dome
+prototypes
+
+none published
+
+Sources: Forms 8-K, Exhibit 99.1, of AeroVironment (8 December), Kratos (5 November), Red Cat (16 November) and Swarmer (10
+November), via SEC EDGAR; Palantir figures from Andra Markets 2026-280; Anduril revenue as reported in the press with its May round
+(Andra Markets 2026-314). B/B is book-to-bill.
+
+6.0 Palantir and Anduril: The Software Premium
+tender
+$94.80/share
+
+Priced for something else
+
+The defence-technology winners of 2026 sell software and systems, not airframes. Palantir closed at
+$207.83, up 16.9% and 0.6% below its record, worth about $500 billion, roughly 58 times this year’s
+guided revenue (Andra Markets 2026-280); its US government revenue grew 96% to $953 million in
+the third quarter on an Army enterprise agreement with a $10 billion ceiling. Anduril, which builds
+drones, interceptors and the Lattice software that links them, raised $5 billion at $61 billion in May,
+double its value of June 2025, and in October offered employees up to $1.3 billion for their shares at
+$94.80, valuing it at about $90 billion, according to Bloomberg. That is roughly 40 times the $2.2
+billion of revenue it reported for 2025, against about 3 times forward sales for AeroVironment and
+Kratos. Private investors are paying for the platform that will tie the drones together, not for the
+drones; a public market that has marked AeroVironment down 43% will test that price if Anduril lists.
+Exhibit 5. Private marks and public values in defence technology, December 2026 ($ billion)
+
+Anduril ≈
+13x AV
+
+90.0
+
+Anduril (private)
+39.6
+
+Elbit Systems
+18.0
+
+Helsing (private)
+AeroVironment
+
+7.0
+
+Kratos
+
+6.4
+6.4
+
+Tekever (private)
+2.8
+
+Ondas
+DroneShield
+
+0.9
+
+Red Cat
+
+0.3
+
+0.0
+
+20.0
+
+40.0
+
+60.0
+
+80.0
+
+100.0
+
+Sources: Anduril, Bloomberg via Benzinga (October tender); Helsing and Tekever, press reports of their July and September rounds,
+converted at the time; listed companies, Yahoo Finance closes of 23 December and share counts (DroneShield converted at A$1 =
+$0.651). Blue: private, last reported round or tender; black: listed. Palantir, at about $500bn, is left off the scale.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DRONES AND DEFENCE TECH IN 2026
+
+PLTR ≈ 58x
+2026 sales
+
+4 OF 6
+
+7.0 Europe’s Drone Makers
+Helsing
+≈ $18bn
+
+Private, rich and growing
+
+Europe’s drone industry is mostly private, and it raised more money this year than the American listed
+companies are worth. Helsing, the Munich maker of AI software and strike drones, raised a reported
+$1.8 billion at about $18 billion in July; Quantum Systems, which makes reconnaissance drones used
+in Ukraine, was valued at about $8 billion in July; Tekever of Portugal $580 million at $6.4 billion in
+September; and Stark €500 million in June. These are press reports, not filings, but they show where
+European rearmament money is looking for drones. The listed choice is thin: Parrot, the French maker,
+is up 20.7%, while DroneShield, the Australian counter-drone company that sells heavily in Europe, is
+down 49.0%. The larger listed beneficiary is Israel’s Elbit Systems, up 46.2%, a maker of drones
+among much else. Investors who want European drones mostly have to buy them through the primes,
+whose results Andra Markets 2026-314 compared with the US groups.
+
+8.0 Valuation
+AV 37.6x
+adj. EPS
+
+Parrot
++20.7%
+
+Cheaper, but not yet cheap
+
+The fall has made the leaders cheaper without making them cheap. AeroVironment is worth $7.0
+billion, 3.1 times the midpoint of its fiscal 2027 revenue guidance and 37.6 times its adjusted earnings
+guidance; Kratos, at $6.4 billion, trades at 3.0 times its 2027 revenue forecast and 30 times consensus
+earnings for next year. Both are above the US primes at 18 to 25 times trailing earnings (Andra
+Markets 2026-314), and AeroVironment was at three times today’s price in January. Elbit trades at 41
+times forward earnings after its rise. The small caps are priced as options: Red Cat is worth $346
+million with $243 million of cash, Ondas $2.8 billion and Unusual Machines $0.6 billion.
+AeroVironment is the only one whose order book has grown faster than its price has fallen: funded
+backlog up 80% in a year, the shares down 43%.
+
+KTOS 30x
+forward
+
+Exhibit B. Drone and defence-technology stocks at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+From 2026 high
+
+Since 20 Nov
+
+Market value
+
+P/E fwd
+
+AeroVironment
+
+$137.47
+
+−43.2%
+
+−65.0%
+
++58.4%
+
+$7.0bn
+
+37.6x*
+
+Kratos
+
+$33.90
+
+−55.3%
+
+−74.1%
+
++26.1%
+
+$6.4bn
+
+30.4x
+
+Palantir
+
+$207.83
+
++16.9%
+
+−0.6%
+
++44.8%
+
+≈ $500bn
+
+81.7x
+
+Elbit Systems
+
+$844.39
+
++46.2%
+
+−16.8%
+
++28.7%
+
+$39.6bn
+
+41.5x
+
+Ondas
+
+$4.70
+
+−51.8%
+
+−66.5%
+
++25.0%
+
+$2.8bn
+
+n/m
+
+Unusual Machines
+
+$11.63
+
+−8.7%
+
+−65.9%
+
++34.6%
+
+$0.6bn
+
+n/m
+
+Red Cat
+
+$2.26
+
+−71.5%
+
+−87.0%
+
++25.9%
+
+$0.35bn
+
+n/m
+
+A$1.57
+
+−49.0%
+
+−66.9%
+
++51.0%
+
+A$1.45bn
+
+n/m
+
+DroneShield
+
+Sources: Yahoo Finance closes, share counts and consensus forward earnings per share; Palantir’s value on the share count of Andra
+Markets 2026-280. *AeroVironment on the midpoint of its own fiscal 2027 adjusted EPS guidance ($3.66). DroneShield’s close of 20
+November was also its low. n/m where losses are expected. Andra Markets arithmetic.
+
+9.0 What to Watch, and Our Reading
+prefer AV;
+neutral KTOS
+
+Contracts over concepts
+
+We prefer AeroVironment among the listed names: it has the programmes of record, Switchblade and
+counter-drone systems, an order book that grew 80% in a year and guidance it has just raised, and at
+3.1 times sales it no longer needs the $53.6 billion to be voted to justify the price. We are neutral on
+Kratos, a good business whose growth comes from hypersonics and rockets rather than drones, and on
+Palantir, whose government growth is real but whose price already assumes years of it. We would
+avoid the small drone makers until one wins a Drone Dominance phase or an Office of Strategic
+Capital loan; the government has shown that it is happy to fund private competitors instead. The
+calendar is political. The continuing resolution expires on 19 March, the fiscal 2028 request comes in
+the spring, and Phase III of Drone Dominance runs from February. A Ukrainian ceasefire would not
+change the doctrine, but a durable one would slow European orders. Our view would change if
+Congress found a way to fund the autonomy money outside reconciliation, which would make the
+listed names the obvious beneficiaries.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DRONES AND DEFENCE TECH IN 2026
+
+5 OF 6
+
+avoid the
+small caps
+
+Exhibit 6. The rebound from the sector low: change from the close of 20 November to 23 December 2026 (%, local
+currency)
+AeroVironment
+DroneShield
+Palantir
+Unusual Machines
+Elbit Systems
+Kratos
+Red Cat
+Ondas
+ITA (ETF)
+S&P 500
+0.0%
+
++58.4%
++51.0%
++44.8%
++34.6%
++28.7%
++26.1%
++25.9%
++25.0%
++13.8%
++6.8%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
++60.0%
+
+Source: Yahoo Finance closes, prices only. 20 November was the 2026 closing low for AeroVironment, Kratos, Unusual Machines and
+DroneShield. Andra Markets arithmetic.
+
+a bounce,
+not a trend
+
+The rebound of the past month has been broad, which is a reason for caution as much as comfort.
+Every name in Exhibit 6 has beaten the market since 20 November, the weak along with the strong:
+Red Cat, which withdrew its targets, has risen as much as Kratos, and Ondas nearly as much. Only
+AeroVironment rose on news of its own, its results of 8 December. When the whole group moves
+together, it is trading on the budget, not on the companies, and the budget will not be settled before
+March.
+Exhibit C. The calendar for drones and defence technology
+
+Date
+
+Event
+
+Why it matters
+
+3 Jan 2027
+
+New Congress; Democratic House
+
+reconciliation money harder to pass
+
+Feb 2027
+
+Palantir Q4 results; Kratos full year (late Feb)
+
+2027 guidance under a CR
+
+Feb-Jul 2027
+
+Drone Dominance Phase III
+
+about $300m; who wins the orders
+
+Early Mar 2027
+
+AeroVironment fiscal Q3 results
+
+conversion of the $2.0bn backlog
+
+19 Mar 2027
+
+Continuing resolution expires
+
+full-year CR or an FY27 bill
+
+Mar-Apr 2027
+
+Fiscal 2028 budget request
+
+whether autonomy moves into the base
+
+2027
+
+Anduril funding or listing
+
+a public price for the private marks
+
+Sources: Andra Markets 2026-314; Kratos release (5 November); Drone Warfare research on the Drone Dominance phases. Results dates
+follow usual timetables and are not yet confirmed.
+
+reading: the drone budget is real but unvoted, and the spending went
+private. prefer aerovironment, neutral kratos and palantir, avoid the
+small caps
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance daily closes to 23 December 2026, price only; returns run from the close of 31 December
+2025 (Swarmer from its first close on 17 March). Results, backlogs and guidance come from the companies’ Forms 8-K (Exhibit 99.1)
+on SEC EDGAR; Palantir’s from Andra Markets 2026-280. Market values, multiples and returns are Andra Markets arithmetic on
+Yahoo Finance share counts and consensus earnings. Secondary sources, not checked against official texts: the fiscal 2027 request and
+the House NDAA (Breaking Defense, Defense One, Drone Warfare research); the Drone Dominance orders, prices, rankings and
+deliveries (Drone Warfare research); the Office of Strategic Capital loans (press reports); the 28 May Wall Street Journal report and the
+SCAR chronology (Investing.com, The Motley Fool, law-firm filings); Anduril’s tender and revenue (Bloomberg via Benzinga; press);
+the European private rounds (press reports); and Ukraine’s production and casualty claims (Ukrainian officials via Al Jazeera and Just
+Security). Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. AeroVironment; Kratos Defense & Security Solutions; Red Cat Holdings; Swarmer; SEC EDGAR; Yahoo
+Finance; Department of War; Breaking Defense; Defense One; Drone Warfare research; Bloomberg; Benzinga; The Wall Street
+Journal; Investing.com; The Motley Fool; Al Jazeera; Just Security; Andra Markets 2026-280, 2026-314 and 2026-339.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DRONES AND DEFENCE TECH IN 2026
+
+6 OF 6
+
+AV led on
+results

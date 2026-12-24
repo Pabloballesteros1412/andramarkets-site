@@ -1,0 +1,1036 @@
+Andra Markets · Global Markets Research
+Equities · Aerospace and Air Mobility
+
+Thematic Research
+Report No. 2026-424 · Thursday, 24 December 2026
+
+Analysis · Joby, Archer, Vertical Aerospace, Eve and EHang in 2026, closes of Wednesday 23 December
+
+Air Taxis in 2026: The Year
+Nobody Paid to Fly
+2026 was meant to be the year the first air taxis carried paying passengers. None did.
+Dubai moved to 2027, the FAA's final testing starts next year and China stopped approving
+flights after the summer. The five listed makers lost between 61% and 95% of their value
+while spending more than ever. This report reads certification, first flights, cash burn and
+the money raised, the partners (Toyota, Stellantis, Delta, United, Boeing and Embraer),
+results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Not one of the five listed air-taxi makers carried a paying passenger in 2026.
+TIA in
+H1 2027
+
+Joby flew piloted demonstration flights in Dubai on 14 December, but the city now targets commercial
+service in 2027; in the United States, Joby's FAA-credited flight testing (TIA) starts in the first half of
+2027 and the FAA says passengers need it first. EHang, the only maker certified to sell, delivered three
+aircraft in the third quarter, against 100 at the end of 2025. Spending kept rising: Joby and Archer lost
+$386 million of adjusted EBITDA between them in the third quarter, 55% more than a year earlier. The
+shares fell: Joby −72.6%, Archer −61.0%, Eve −70.2%, EHang −80.9% and Vertical −94.6%, against
++7.8% for the S&P 500. The money is there; the timetable is not. Joby, with $2.2 billion of cash and
+Toyota behind it, is the one we would hold; the rest trade on a funding question.
+Joby, 2026
+
+Archer, 2026
+
+−72.6%
+
+−61.0%
+
+$3.62; high $16.30 on 6
+Jan
+
+$2.93; Boeing holds
+155.3m shares
+
+Joby + Archer, Q3 adj.
+EBITDA
+
+Joby, FAA stage 5 (FAA
+side)
+
+−$386m
+
+14%
+
+−$249m a year earlier
+
+4% in February; TIA
+flights H1 2027
+
+Exhibit 1. Joby, Archer, EHang, Eve, Vertical Aerospace and the S&P 500 in 2026 (31 December 2025 = 100), with
+the five makers' average gap to the S&P 500 in points
+JOBY (R1) 27
+
+ACHR (R1) 39
+
+EH (R1) 19
+
+EVEX (R1) 30
+
+EVTL (R1) 5
+
+S&P 500 (R1) 108
+125
+108
+
+100
+75
+50
+
+39
+30
+27
+25
+19
+5
+
+0
+
+gap now
+−83.7 pts
+
+Five makers (equal weight) minus S&P 500 (pts)
+
+0
+−50
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026 (US listings; EHang ADS). Lower panel: equal-weighted
+average of the five makers minus the S&P 500, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EVTOL AIR TAXIS IN 2026
+
+1 OF 6
+
+0 paying
+passengers
+
+Joby −72.6%,
+Vertical −94.6%
+
+5 Jun: payrolls,
+Joby −14.3%
+
+1.0 The Shares: A Year of Selling
+all five
+peaked in
+January
+
+Peak in January, low on 16 December
+
+Every one of the five set its high for the year in January and four of them set the low on 16 December.
+Three things did the damage. Rates first: the war with Iran from late February and the May payrolls
+report, 172,000 jobs against about 80,000 expected, put Fed hikes back on the table, and on 5 June
+Joby fell 14.3%, Archer 13.2% and EHang 14.5% while the S&P 500 lost 2.6%. Then supply: SpaceX
+listed on 12 June, and, as our space report showed (Andra Markets 2026-339), investors sold the
+smaller aerospace stories to buy it; since 11 June Joby is down 61.3% and Archer 44.7%, against 3.0%
+for the Nasdaq. Last came the timetables, each result in November pushing first passengers further out.
+Partners did not rescue the shares: Embraer, which owns 72% of Eve, is down 68.2% in New York and
+Stellantis 70.9%, while Toyota is up 7.1% in Tokyo and Delta 20.5%.
+
+since SpaceX
+listed: Joby
+−61.3%
+
+Exhibit 2. Change in 2026 to 23 December: the air-taxi makers, their partners and the S&P 500 (%)
+Delta Air Lines
+S&P 500
+Toyota
+United Airlines
+Boeing
+Archer
+Embraer
+Eve
+Stellantis
+Joby
+EHang
+Vertical Aerospace
+
++20.5%
+
+makers and
+small partners
+all down
+
++7.8%
++7.1%
+−4.0%
+−25.8%
+−61.0%
+−68.2%
+−70.2%
+−70.9%
+−72.6%
+−80.9%
+−94.6%
+
+−100.0%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, in local currency (Toyota in Tokyo, the rest in New York;
+Embraer is its NYSE ADS). Andra Markets arithmetic; price only.
+
+Exhibit A. The five listed air-taxi makers at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+High (date)
+
+Low (date)
+
+Since 11 Jun
+
+Joby Aviation
+
+$3.62
+
+−72.6%
+
+$16.30 (6 Jan)
+
+$3.35 (16 Dec)
+
+−61.3%
+
+Archer Aviation
+
+$2.93
+
+−61.0%
+
+$9.01 (22 Jan)
+
+$2.62 (16 Dec)
+
+−44.7%
+
+EHang (ADS)
+
+$2.52
+
+−80.9%
+
+$14.99 (12 Jan)
+
+$2.16 (16 Dec)
+
+−63.0%
+
+Eve Holding
+
+$1.19
+
+−70.2%
+
+$4.66 (15 Jan)
+
+$1.07 (16 Dec)
+
+−56.1%
+
+Vertical Aerospace
+
+$0.288
+
+−94.6%
+
+$6.68 (12 Jan)
+
+$0.26 (24 Nov)
+
+−87.0%
+
+7,378.44
+
++7.8%
+
+7,818.93 (6 Oct)
+
+6,343.72 (30 Mar)
+
+−0.2%
+
+S&P 500
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Highs and lows are closing levels. Andra Markets
+arithmetic.
+
+2.0 Certification: The Last Stage Is the Long One
+
+Paperwork done, flight credit
+to come
+
+FAA stage 5:
+4% → 14%
+in 8 months
+
+Joby is furthest along with the FAA, and its own scorecard shows how far it still has to go. The
+company reports how much of each of the five certification stages it and the FAA have closed. Stages
+one to three are done. In stage four, tests and analysis, the FAA's share rose only from 73% in February
+to 78% at the end of October; in stage five, the flight tests for credit, from 4% to 14%. Joby's first
+FAA-conforming aircraft flew in the first quarter and 17 are in production, but the FAA's own pilots
+only start TIA flight testing in the first half of 2027, and the agency has said passengers under the
+White House's pilot programme (eIPP) need ‘substantial’ TIA testing first. Archer says it is in the
+fourth and final phase and holds a special airworthiness certificate for market surveys. Abroad, Eve
+expects Brazilian type certification in 2028, with its first conforming prototype flying in the second
+half of 2027, and Vertical also targets 2028. In the first quarter Joby also passed SR3, the third of four
+major FAA reviews of its test data. No US certificate is likely before 2028.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EVTOL AIR TAXIS IN 2026
+
+2 OF 6
+
+Eve and
+Vertical:
+2028
+
+Exhibit 3. Joby's FAA certification scorecard: share of stages four and five completed, by Joby and by the FAA (%)
+Stage 4, Joby
+
+Stage 4, FAA
+
+Stage 5, Joby
+
+FAA side
+of stage 5
++10 pts
+
+Stage 5, FAA
+
+100
+80
+
+83
+
+82
+
+80
+
+83
+
+78
+
+77
+
+75
+
+73
+
+60
+40
+20
+
+Feb 2026
+
+14
+
+10
+
+6
+
+4
+
+0
+
+25
+
+20
+
+15
+
+12
+
+1 May 2026
+
+31 Jul 2026
+
+30 Oct 2026
+
+Source: Joby shareholder letters of 25 February, 5 May, 5 August and 4 November 2026 (8-K exhibits 99.2 via SEC EDGAR); data as of
+the dates shown. Joby notes that percentages can move back as documents are revised.
+
+Exhibit B. Where each maker stands on certification and first service
+
+Company Aircraft
+
+Certification
+
+First passengers
+
+Joby
+
+S4, piloted, 4
+passengers
+
+FAA stage 5; TIA flights H1 2027
+
+Dubai: piloted tests 14 Dec; service
+2027
+
+Archer
+
+Midnight, piloted
+
+FAA final phase; market-survey
+certificate
+
+eIPP; LA28 Olympics plan
+
+EHang
+
+EH216-S, pilotless, 2
+seats
+
+Chinese TC, PC and OC held
+
+China operations still not approved
+
+Eve
+
+piloted, 4 passengers
+
+ANAC 2028; conforming flight H2
+2027
+
+after 2028
+
+Vertical
+
+VX4, piloted, 4
+passengers
+
+UK CAA target 2028
+
+after 2028
+
+Sources: Joby and Archer third-quarter shareholder letters (4 and 9 November); Eve 10-Q and release of 5 November; EHang release of
+15 December; Vertical releases of 16 April and 13 August 2026, via SEC EDGAR. Dubai flights and the 2027 target from the RTA as
+reported by AIN and AeroTime.
+
+3.0 First Flights: Demonstrations, Not Fares
+EHang: 100 →
+3 aircraft
+a quarter
+
+Dubai slipped, China stalled
+
+In February Joby said it would carry its first passengers in Dubai ‘later this year’. On 14 December it
+flew piloted test flights from Dubai International to Dubai Marina in about ten minutes, and the Roads
+and Transport Authority now targets 2027 for paid service, with bookings through Uber. In the United
+States the FAA picked eight eIPP projects on 9 March, including Joby and Archer, which flew
+demonstrations in New York, Texas, Florida and Los Angeles but carried no fares. China was meant to
+be first: EHang holds every certificate its EH216-S needs and expected commercial operations from
+March. They have not been approved; after an accident involving a light aircraft in June, regulators
+slowed low-altitude approvals, and EHang delivered four aircraft in the first quarter, 36 in the second
+and three in the third, against 100 at the end of 2025. It flies tourists only in trials, in Guangzhou and
+Hefei, and abroad in Sri Lanka.
+
+Dubai:
+2026 → 2027
+
+Exhibit 4. EHang eVTOL aircraft delivered by quarter (units)
+
+3 in Q3,
+revenue
+−85%
+
+100
+
+100
+80
+60
+
+52
+
+46
+36
+
+40
+20
+4
+
+0
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+3
+
+Q2 26
+
+Q3 26
+
+Source: EHang quarterly results releases (6-K exhibits 99.1 via SEC EDGAR). Q3 2025 as restated in the release of 15 December 2026;
+Q4 2025 as first reported on 12 March 2026, before the restatement of the 2025 accounts. EH216 series and VT35.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EVTOL AIR TAXIS IN 2026
+
+3 OF 6
+
+4.0 Cash Burn: Spending More Every Quarter
+Joby + Archer
+−$386m a
+quarter
+
+Losses up by half in a year
+
+The makers are spending as if certification were close. Joby's adjusted EBITDA loss grew every
+quarter, from $133 million a year earlier to $208 million in the third quarter, and Archer's from $116
+million to $179 million. Joby used $195 million of cash in the quarter and guides to $385 million to
+$415 million for the second half; Archer's cash fell $207 million. Revenue is now real at Joby, $55
+million in the quarter, but almost all of it comes from Blade's helicopter flights, bought in 2025, and its
+2026 guide of $135 million to $140 million is about a quarter of its annual cash use. Archer earned $5
+million and guides to $185 million to $205 million of negative adjusted EBITDA for the fourth quarter.
+On 3 December it cut about 20% of its staff, for $150 million to $190 million of yearly savings. Eve
+burns $225 million to $275 million a year, Vertical about $150 million and EHang lost RMB131
+million in the quarter. Only Archer has started to cut.
+
+Archer cut
+≈ 20% of staff
+
+Exhibit 5. Adjusted EBITDA loss by quarter at Joby and Archer ($ million, losses shown as positive amounts)
+Joby
+
+Joby loss
++57% in
+a year
+
+Archer
+208
+
+197
+
+200
+
+179
+
+178
+
+177
+
+172
+
+154
+
+150
+
+138
+
+133
+116
+
+100
+50
+0
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Joby and Archer quarterly results releases and shareholder letters (8-K exhibits via SEC EDGAR), third quarter 2025 to third
+quarter 2026. Company definitions of adjusted EBITDA.
+
+Exhibit C. Third-quarter 2026 results
+
+Company
+
+Revenue
+
+Net loss
+
+Adj. EBITDA
+
+Cash used
+
+Cash, 30 Sep
+
+Joby
+
+$55.1m
+
+$211.8m
+
+−$207.9m
+
+$195m
+
+$2,198m
+
+Archer
+
+$5.1m
+
+$274.6m
+
+−$178.5m
+
+$207m
+
+$1,354m
+
+—
+
+$58.1m
+
+$55.1m (FCF)
+
+$356m
+
+EHang (RMB)
+
+RMB15.1m
+
+RMB131.0m
+
+RMB844.7m
+
+Vertical (H1, £)
+
+—
+
++£18.7m (profit)
+
+$134m (13 Aug)
+
+Eve
+
+Sources: company releases and filings via SEC EDGAR: Joby 4 November, Eve 5 November, Archer 9 November, EHang 15 December
+2026; Vertical's first-half report (operating loss £75.8m; net profit from finance income) and its 13 August release. Archer's cash used is
+the fall in cash and investments; Eve's is free cash flow.
+
+5.0 The Money: Raised Early, Diluted Hard
+Joby raised
+$1.29bn
+in January
+
+Converts, units, a subsidiary sale
+
+Joby raised at the top. In late January, near its high, it sold 52.9 million shares at $11.35 and $690
+million of 0.75% convertible notes due 2032 convertible at $14.19, and added $130 million through its
+at-the-market programme; the converts are now almost four times the share price. Archer's cash came
+in 2025 and its 2026 deal was paid in shares: it gave Boeing 155.3 million shares for Insitu, Wisk and
+SkyGrid (Andra Markets 2026-242), and must sell at least $400 million of stock by the later of 31
+March 2027 or three months after the close, with Boeing buying up to $55 million. Eve drew $193
+million of new loans, including from Brazil's BNDES. Vertical sold units at $1.05 in August, now
+worth a quarter of that, and its lender Mudrick holds about 66% if its notes convert. EHang is selling
+39.9% of its operating company for RMB1.17 billion. Each raise came at a lower price than the last.
+Joby's capped call, bought for $63 million, only offsets dilution between $14.19 and $22.70, so it does
+nothing at today's price; Archer paid some suppliers in shares, $8 million each in March and May and
+8.3 million shares in August.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EVTOL AIR TAXIS IN 2026
+
+4 OF 6
+
+Mudrick
+≈ 66% of
+Vertical
+
+Exhibit D. The main money raised in 2026
+
+Company
+
+Date
+
+Instrument
+
+Amount Terms
+
+Joby
+
+28 Jan
+
+shares at $11.35
+
+$600m 52.9m shares
+
+Joby
+
+28 Jan
+
+0.75% converts 2032
+
+$690m convert at $14.19; cap $22.70
+
+Joby
+
+Jan-Sep
+
+at-the-market sales
+
+$130m gross
+
+Archer
+
+1 Dec
+
+shares to Boeing
+
+Eve
+
+Jan-Sep
+
+new loans, incl. BNDES
+
+Vertical
+
+30 Mar
+
+package incl. equity
+
+Vertical
+
+10 Aug
+
+converts, units, preferred
+
+≈ $100m units at $1.05
+
+EHang
+
+11 Dec
+
+39.9% of operating co.
+
+RMB1.17bn closes ≈ Jan 2027
+
+155.3m sh. plus 2 × 32.3m warrants
+$193m liquidity $470m
+up to $850m $50m equity at signing
+
+Sources: Joby 8-Ks of 28 January and 10-Q; Archer 8-Ks of 9 August and 1 December; Eve 10-Q; Vertical releases of 30 March and 10
+August and Schedule 13D/A of 17 December; EHang 6-K of 15 December 2026, via SEC EDGAR.
+
+6.0 The Partners: Toyota, Boeing, Embraer, the Airlines
+
+Who is still writing
+cheques
+
+Toyota 51%
+of the S4
+factory JV
+
+The partners split in 2026. Toyota went deeper: it has put nearly $650 million into Joby, and on 29 June
+the two formed a joint venture, 51% Toyota, to build the S4; the second $250 million of Toyota's 2024
+commitment still waits on a wider alliance agreement. Delta's 2022 deal with Joby and Uber's booking
+role in Dubai stand. Boeing became Archer's largest holder, worth $455 million at Wednesday's close
+against $461 million when we last looked; it accounts for the stake by the equity method, so Archer's
+losses now pass into Boeing's results. Stellantis went the other way: on 9 August it ended its agreement
+to buy Archer shares and took a small warrant instead. United's conditional order for up to 200 Archer
+aircraft is unchanged. Embraer keeps 72% of Eve. The industrial partners are buying factories and
+know-how, not the shares.
+
+Boeing stake
+≈ $455m
+
+Exhibit E. The strategic partners at the end of 2026
+
+Partner
+
+Maker
+
+Holding or deal
+
+2026 change
+
+Toyota
+
+Joby
+
+≈ $650m invested; 51% of S4 factory JV
+
+JV formed 29 Jun; $250m pending
+
+Delta Air Lines
+
+Joby
+
+$60m of shares (2022); warrants
+
+none
+
+Uber
+
+Joby
+
+investor; books Joby flights
+
+Dubai bookings via Uber
+
+Boeing
+
+Archer
+
+155.3m shares; 2 × 32.3m warrants
+
+closed 1 Dec; ≈ 16.6% of Archer
+
+Stellantis
+
+Archer
+
+1.54m-share penny warrant
+
+share deal ended 9 Aug
+
+United Airlines
+
+Archer
+
+order for up to 200 aircraft
+
+none
+
+Embraer
+
+Eve
+
+≈ 72% of shares
+
+none
+
+Sources: Joby 10-K for 2025 and 10-Q for the third quarter; Archer 8-Ks of 9 August and 1 December and 10-Q; Eve 10-Q; Boeing
+Schedule 13D of 8 December, via SEC EDGAR. Boeing's share is Andra Markets arithmetic on Archer's 4 November share count plus the
+shares issued.
+
+7.0 Valuation: Priced on Cash, Not on Routes
+Joby EV
+≈ $2.2bn
+
+Years of runway, not multiples
+
+With no revenue from air taxis, the useful measure is how long the cash lasts. At $3.62 Joby is worth
+$3.7 billion, $2.2 billion with its cash and debt, and its $2.2 billion covers almost three years at the
+third quarter's pace. Archer is worth $2.7 billion, $1.4 billion net of cash, with about six quarters of
+cash before its promised raise. Eve's $470 million of liquidity lasts to 2028 only on its own plan.
+EHang shows the gap most clearly: its new investors value the operating company at about $440
+million after the deal, so the 60% EHang keeps is worth more than its whole market value of
+$192 million. Vertical is worth about $49 million and is under strategic review. We would hold Joby,
+which has cash, a partner building its aircraft and the clearest FAA path. The risks are a longer TIA
+phase, another rate scare and Joby's own converts. The tests come early: TIA flights in the first half,
+Dubai service and Archer's raise by March.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EVTOL AIR TAXIS IN 2026
+
+5 OF 6
+
+EHang op. co.
+valued above
+the group
+
+Exhibit 6. Cash and short-term investments at Joby and Archer by quarter ($ million)
+Joby
+
+2,500
+
+2,500
+
+2,300
+
+2,198
+
+1,965
+
+2,000
+1,500
+
+Archer −$611m
+in nine
+months
+
+Archer
+
+1,776
+1,561
+
+1,410
+
+1,354
+
+1,000
+500
+0
+
+Dec 2025
+
+Mar 2026
+
+Jun 2026
+
+Sep 2026
+
+Sources: Joby and Archer quarterly results releases and 10-Qs via SEC EDGAR, 31 December 2025 to 30 September 2026. Joby's first
+quarter includes the $1.3 billion raised in January and February; Joby's year-end and quarter-end figures are as rounded in its letters.
+
+watch: TIA,
+Dubai, the
+Archer raise
+
+Three dates decide 2027. The first is the start of TIA flight testing with FAA pilots, which Joby expects
+in the first half: once it begins, passengers under eIPP become possible and the FAA side of stage five
+should move faster than the ten points it gained in 2026. The second is Dubai, where a first paid flight
+would give Joby its first air-taxi revenue. The third is Archer's offering of at least $400 million, due by
+31 March with Boeing taking up to $55 million, which sets the price of the next round for the sector.
+EHang's capital injection should close in January, and Vertical's strategic review could end in a sale or
+a merger. A cut in rates would help all five; a delay at the FAA would hurt all five.
+Exhibit F. Air-taxi valuations at the close of 23 December 2026
+
+Company
+
+Price
+
+Mkt value
+
+Cash
+
+Debt
+
+Cash used, ann.
+
+Years of cash
+
+Joby
+
+$3.62
+
+$3.68bn
+
+$2.20bn
+
+$0.70bn
+
+$0.78bn
+
+≈ 2.8
+
+Archer
+
+$2.93
+
+$2.75bn
+
+$1.35bn
+
+small
+
+$0.83bn
+
+≈ 1.6
+
+Eve
+
+$1.19
+
+$0.41bn
+
+$0.36bn
+
+$0.32bn
+
+$0.23bn
+
+≈ 2 (liquidity)
+
+EHang (ADS)
+
+$2.52
+
+$0.19bn
+
+$0.13bn
+
+Vertical
+
+$0.288
+
+$0.05bn
+
+$0.13bn (Aug)
+
++RMB1.17bn due
+converts
+
+≈ $0.15bn
+
+<1
+
+Sources: Yahoo Finance closes; share counts from filings (Joby 1,016.6m at 2 November; Archer 782.6m at 4 November plus 155.3m to
+Boeing; Eve 348.5m; Vertical 168.6m at 18 August; EHang ≈ 76m ADS derived from loss per share); cash and debt at 30 September.
+Annualised cash use is four times the third quarter (Eve: low end of its range). Andra Markets arithmetic.
+
+reading: no paying passenger in 2026, more spending, lower prices. hold
+joby for its cash and toyota; the others are funding questions
+Methodology and Source Notes
+Method. This report is based on company filings via SEC EDGAR: the quarterly releases, shareholder letters, 10-Qs and 10-Ks of
+Joby Aviation and Archer Aviation; Eve Holding's releases and 10-Q; EHang's 6-K results releases, its NT 20-F and the 6-K on the
+EHang Intelligent capital injection; Vertical Aerospace's 6-K releases, first-half report and the Schedule 13D/A of 17 December; and
+Boeing's Schedule 13D on Archer. Share prices are Yahoo Finance closes to 23 December 2026, price only. Secondary: Joby's Dubai
+flights of 14 December and the RTA's 2027 target (AIN, AeroTime), the June accident and China's slower approvals, the May payrolls
+surprise and the market fall of 5 June (press reports). Market values, years of cash, Boeing's share of Archer and EHang's implied
+valuation (RMB at the release's own rate of 6.70 to the dollar) are Andra Markets arithmetic, and EHang's ADS count is derived from
+its loss per share. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Joby Aviation, Archer Aviation, Eve Holding, EHang Holdings, Vertical Aerospace, Boeing (8-K, 6-K, 10-Q, 10-K,
+13D via SEC EDGAR); AIN; AeroTime; Yahoo Finance; Andra Markets 2026-242 and 2026-339.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EVTOL AIR TAXIS IN 2026
+
+6 OF 6

@@ -1,0 +1,931 @@
+Andra Markets · Global Markets Research
+European Equities · Chemicals
+
+Thematic Research
+Report No. 2026-440 · Thursday, 24 December 2026
+
+Sector Review · BASF, Covestro, Akzo Nobel, Solvay, Syensqo, Evonik, Arkema and Air Liquide
+
+European Chemicals in 2026:
+The War Raised Prices Faster
+Than Gas Raised Costs
+Europe’s chemical shares rose twice as much as the market in a year when their gas cost
+more than doubled. The war in the Gulf shut rival plants and let Europe’s producers raise
+prices, while Germany made less, plants kept closing and Brussels taxed more Chinese
+imports. This report reads gas costs, closures, Chinese competition, third-quarter results
+and valuation for seven companies and Covestro, now owned by ADNOC.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The STOXX Europe 600 chemicals fund closed Wednesday 23.4% higher this
+
+price, not
+volume
+
+year, against 10.8% for the market, although Dutch gas, at €66.51 a megawatt-hour, is up 136%. Prices
+did it: BASF sold 12% dearer in the third quarter and Evonik 10%, so BASF’s core profit rose 15%
+and Evonik’s 40%, both now expecting more for the year. The war also hurt: Solvay’s Saudi peroxide
+plant was shut and it cut its forecast. Volumes did not recover; German chemical output fell 1.5% and
+plants ran below 75% of capacity (VCI). Since the gas price peaked on 30 October BASF has lost
+6.2% and Evonik 11.1%, while Akzo Nobel, a buyer of chemicals, gained 12.7%. The market treats
+Europe’s producers as winners of the war, and is selling them as gas falls. We prefer Akzo Nobel and
+Air Liquide, whose earnings do not depend on the Gulf, to BASF and Evonik.
+STOXX 600 Chemicals
+fund, 2026
+
++23.4%
+to 23 Dec; STOXX Europe
+600 +10.8%
+
+Dutch TTF gas, 23 Dec
+
+BASF Q3 prices
+
+€66.51
+
++12%
+
+per MWh; +136.2% in
+2026; high €103.94
+
+volumes +2%; EBITDA bsi
++15% to €1.6bn
+
+sector +23.4%
+STOXX +10.8%
+
+since 30 Oct:
+BASF −6.2%
+
+German chemical output,
+2026
+
+−1.5%
+producer prices +5%;
+capacity use < 75% (VCI)
+
+Exhibit 1. The STOXX Europe 600 chemicals fund and the STOXX Europe 600 in 2026 (31 December 2025 = 100);
+Dutch TTF gas below (€ per MWh)
+STOXX 600 CHEMICALS FUND 123
+
+war began
+28 Feb
+
+STOXX EUROPE 600 111
+123
+
+120
+111
+
+110
+
+100
+100
+
+Dutch TTF gas, front month (€/MWh)
+
+TTF €103.94
+30 Oct
+
+50
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 30DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes: iShares STOXX Europe 600 Chemicals ETF (Xetra), STOXX Europe 600 index, TTF front-month
+futures with summer-time dates moved to the exchange day. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN CHEMICALS IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+Evonik
++40.0%
+
+Bought as war winners
+
+The sector fund fell to its low of 107.84 on 20 March, three weeks into the war, and then rose to a high
+of 139.20 on 4 December. Of the seven companies here, Evonik rose most, 40.0%, followed by Air
+Liquide at 26.9%, Syensqo 16.9%, BASF and Akzo Nobel 12.9% each and Arkema 5.2%; Solvay fell
+6.4%. Covestro is no longer listed: ADNOC’s XRG squeezed out the last minority shareholders in
+November, and the shares last traded at €60.40 on 11 November. The year had two halves. Until
+October the shares followed the Gulf: producers that could replace lost Middle Eastern supply, such as
+Evonik and BASF, rose with the gas price. Since gas peaked on 30 October they have given part of it
+back while Akzo Nobel, which buys their products, rose. Syensqo is a story of its own, up 86% from a
+March low as its composite materials for aircraft grew strongly, by 27% in the third quarter. Lanxess, a
+more commodity-heavy German group, lost 36.4%. Owning a European plant paid this year only
+where a Gulf plant stopped.
+
+Syensqo +86%
+from March low
+
+Exhibit 2. Change in share price in 2026 to 23 December, local currency: the seven, other European and US chemical
+stocks, indices and gas (%)
+Evonik
+Air Liquide
+STOXX 600 Chemicals fund
+Linde
+Syensqo
+BASF
+Akzo Nobel
+STOXX Europe 600
+Dow
+Wacker Chemie
+LyondellBasell
+Arkema
+Solvay
+Lanxess
+
++40.0%
++26.9%
++23.4%
++18.4%
++16.9%
++12.9%
++12.9%
++10.8%
++10.1%
++9.1%
++8.1%
++5.2%
+
+gas +136%,
+shares +23%
+
+−6.4%
+−36.4%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, price only, last close of 2025 to 23 December 2026. The sector fund is the iShares STOXX Europe
+600 Chemicals ETF. Lanxess, Wacker, Linde, Dow and LyondellBasell are not covered in this report. Andra Markets arithmetic.
+
+2.0 Gas: Europe’s Cost, Six Times America’s
+Q3 TTF
+€63.8 vs €33.0
+
+The bill doubled
+
+Gas is the raw material and the fuel of Europe’s base chemicals, and it got dearer through the year.
+Dutch TTF averaged €40.4 a megawatt-hour in the first quarter, €45.8 in the second, €63.8 in the third
+against €33.0 a year earlier, and €83.6 so far in the fourth. American producers paid far less: Henry
+Hub, converted at each day’s exchange rate, averaged €8.6 in the third quarter, so Europe’s gas cost 7.4
+times America’s, against 3.7 times a year earlier, and 8.3 times so far this quarter. On Wednesday the
+ratio was 5.9, with TTF 36% below its peak and Henry Hub at $3.54 per million BTU. Power followed
+gas: German baseload for 2027 trades near €139 a megawatt-hour (Andra Markets 2026-355), and
+carbon, at about €87 a tonne, adds to the bill for the free permits plants do not receive (2026-354). The
+war doubled Europe’s handicap against the US Gulf Coast, but it removed the Arabian Gulf as a
+competitor at the same time.
+Exhibit 3. Natural gas in Europe and the United States in 2026: Dutch TTF and Henry Hub, front month (€ per
+MWh)
+Dutch TTF
+
+€66.51 vs
+€11.29
+
+Henry Hub, in euros
+
+100
+80
+67
+
+60
+40
+20
+Jan 2026
+
+11
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes of TTF and Henry Hub (NG=F) front-month futures, summer-time dates moved to the exchange day;
+Henry Hub converted from $ per MMBtu at 3.412 MMBtu per MWh and the day’s EUR/USD rate. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN CHEMICALS IN 2026
+
+Q4: 8.3x
+Henry Hub
+
+2 OF 6
+
+3.0 Results: Price, Not Volume
+BASF guide
+€7.4–7.8bn
+
+Four up, one flat, one down
+
+The third quarter shows prices doing the work. BASF’s sales rose 14% to €16.4 billion on prices up
+12% and volumes up 2%, and EBITDA before special items rose 15% to €1.6 billion; on 28 October it
+raised its 2026 range to €7.4–7.8 billion from €6.9–7.7 billion. Evonik’s adjusted EBITDA rose 40% to
+€629 million, with prices up 10%; its Advanced Technologies arm, which it says has gained ‘since the
+outbreak of the war in the Middle East’, lifted its margin to 22.0% from 14.0%, and the group now
+expects the upper half of €2.0–2.2 billion. Arkema raised prices 6.0% to offset ‘the surge in energy
+costs’ and its EBITDA rose 7.0% to €332 million. Akzo Nobel’s organic sales rose 2% on pricing and
+its margin rose for a sixth quarter, to 15.3%. Syensqo grew volumes 7% but its EBITDA was flat at
+€320 million. Solvay is the war’s loser: its peroxide plant at Sadara in Jubail has been shut since the
+spring, the conflict cost it about €25 million in the quarter, and EBITDA fell 25.3% to €173 million.
+Air Liquide grew 3.0% on a comparable basis, with electronics up 12%. Every gain came from price;
+volumes rose 2% at best.
+
+Solvay: Jubail
+−€25m in Q3
+
+Exhibit 4. Third-quarter 2026 EBITDA against the third quarter of 2025 (% change, reported)
+40.0%
+
+Evonik ×1.4
+
++40.0%
+
++15.0%
+
+20.0%
+
++7.0%
++0.8%
+
+0.0%
+
+−0.1%
+
+−20.0%
+−25.3%
+
+Evonik
+
+BASF
+
+Arkema
+
+Akzo Nobel
+
+Syensqo
+
+Solvay
+
+Sources: company third-quarter 2026 releases: BASF (EBITDA before special items, 28 October), Evonik (adjusted EBITDA), Arkema
+(EBITDA, 5 November), Akzo Nobel (adjusted EBITDA, Form 6-K, 21 October), Syensqo (underlying EBITDA, 5 November), Solvay
+(underlying EBITDA, 4 November). Air Liquide reports revenue only for the quarter; Covestro no longer publishes quarterly results to the
+market.
+
+Exhibit A. Third-quarter 2026 results and full-year guidance
+
+Company
+
+Measure
+
+Q3 2026
+
+Change Price; volume
+
+BASF
+
+EBITDA bsi
+
+€1.6bn
+
++15% +12%; +2%
+
+€7.4–7.8bn (raised)
+
+Evonik
+
+adjusted EBITDA
+
+€629m
+
++40% +10%; +2%
+
+upper half of €2.0–2.2bn
+
+Arkema
+
+EBITDA
+
+€332m
+
++7.0% +6.0%; +0.6%
+
+slightly above €1,251m
+
+Akzo Nobel
+
+adjusted EBITDA
+
+€388m
+
++0.8% organic sales +2%
+
+≈ €1.47bn
+
+Syensqo
+
+underlying EBITDA
+
+€320m
+
+−0.1% +2%; +7%
+
+≥ €1.1bn
+
+Solvay
+
+underlying EBITDA
+
+€173m
+
+−25.3% organic sales −3.3%
+
+€720–740m (cut 19 Oct)
+
+Air Liquide
+
+revenue
+
+€7,259m
+
++10.0% comparable +3.0%
+
+EPS +10% ±2% a year to 2030
+
+Covestro
+
+EBITDA, H1
+
+€669m
+
+n/a n/a
+
+2026 guidance
+
+‘significantly above’ 2025
+
+Sources: company releases for the third quarter of 2026 (Akzo Nobel Form 6-K via SEC EDGAR; BASF, Evonik, Arkema, Syensqo, Solvay
+and Air Liquide releases), Arkema full-year 2025 results, Covestro ad hoc release of 9 July 2026. Price and volume effects on sales, as
+each company reports them. Air Liquide’s change is as published, including energy pass-through.
+
+4.0 Closures: Capacity Keeps Leaving
+37 Mt shut
+since 2022
+
+Running below 75%
+
+Higher prices did not bring capacity back. Cefic counted 37 million tonnes of closures announced from
+2022 to 2025, about 9% of European capacity, half of it in nine steam crackers. Germany’s chemical
+association, the VCI, said on 9 December that output fell 1.5% in 2026, the fourth difficult year in a
+row, with petrochemicals down 6%, while producer prices rose 5% and plants ran at under 75% of
+capacity; five crackers have closed in central and western Europe since 2023 and two more, Dow’s at
+Böhlen and TotalEnergies’ older unit at Antwerp, follow by the end of 2027. The companies are still
+cutting. BASF booked €437 million of special items in the third quarter, mostly for restructuring at
+Ludwigshafen, and wrote down its Monomers division by €318 million. Evonik set aside €313 million
+for its cost programme, now extended to 2029, and is selling Oxeno, its C4 business. The VCI expects
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN CHEMICALS IN 2026
+
+3 OF 6
+
+petrochemicals
+−6%
+
+a 0.5% rise in output in 2027, most of it from pharmaceuticals. Europe is earning more on a smaller
+industry, and the windfall has not reversed a single closure.
+Exhibit B. Capacity, closures and restructuring in European chemicals
+
+Item
+
+Figure
+
+Source
+
+Closures announced, 2022–2025
+
+37 Mt, ≈ 9% of capacity; 20,000 jobs Cefic, 28 Jan 2026
+
+German chemical and pharma output, 2026
+
+−1.5%; petrochemicals −6%
+
+VCI, 9 Dec 2026
+
+German capacity utilisation
+
+below 75%
+
+VCI, 9 Dec 2026
+
+Crackers shut since 2023; to close by 2027
+
+five; two more (Böhlen, Antwerp)
+
+VCI; Dow; TotalEnergies
+
+BASF, Q3 special items; Monomers impairment −€437m; €318m
+
+BASF, 28 Oct 2026
+
+Evonik, Q3 restructuring provisions
+
+€313m; programme to 2029
+
+Evonik, Q3 2026
+
+German output forecast, 2027
+
++0.5%, mainly pharma
+
+VCI, 9 Dec 2026
+
+Sources: Cefic and Roland Berger closures radar (28 January 2026); VCI annual balance (9 December 2026, as published by chemie.de);
+BASF and Evonik third-quarter releases; Dow and TotalEnergies closure announcements of 2025.
+
+5.0 China: Duties Rise, Prices Turn
+acrylic esters:
+prices −44%
+
+Brussels taxes the flood
+
+Chinese competition did not ease, but Brussels pushed back harder. On 10 November the Commission
+put provisional duties on acrylic esters, the raw material of paints and adhesives that BASF and
+Arkema make: 22.3–29.0% on Chinese producers, 40.3% on Saudi Arabia and 39.0% on Dow’s US
+exports. Its findings describe the damage: EU prices fell 44% over the period investigated while costs
+fell 26%, imports from the four countries held 30% of the market and the industry’s margin went from
+12% in 2022 to minus 13%. Definitive duties of 29.1–42.3% on Chinese adipic acid followed in May
+and of about 106–114% on Chinese 1,4-butanediol in June. The VCI still speaks of an ‘unchecked
+wave of exports from China’. One thing has changed: China’s factory-gate prices rose 5.3% on the
+year in November, the first rises since 2022 (Andra Markets 2026-379), which narrows the gap that
+dumping cases measure. Duties protect the margin on a few molecules; they do not bring back the
+volume.
+
+BDO duty
+≈ 106–114%
+
+Exhibit C. EU trade defence on chemicals in 2026: selected cases
+
+Duty on
+Who it helps
+China
+
+Product
+
+Countries
+
+Measure; date
+
+Acrylic esters
+
+China, Saudi Arabia, SA,
+US
+
+provisional; 10 Nov 2026
+
+1,4-Butanediol
+
+China, Saudi Arabia, US
+
+definitive; 22 Jun 2026
+
+105.6–113.7% BASF, LyondellBasell
+
+Adipic acid
+
+China
+
+definitive; May 2026
+
+29.1–42.3% producers in DE, FR,
+IT
+
+Polyether
+polyols
+
+China
+
+investigation opened 30
+Jun
+
+22.3–29.0% BASF, Arkema
+
+n/a Covestro, BASF, Dow
+
+Sources: Commission Implementing Regulations (EU) 2026/2512 of 10 November 2026 and 2026/1373 of 22 June 2026 (EUR-Lex);
+European Commission, DG Trade, adipic acid notice (May 2026); polyether polyols initiation as reported. ‘Who it helps’ is the desk’s
+reading of the Union producers named or affected.
+
+6.0 Covestro and the Portfolio Moves
+€59.46 vs
+€62 offer
+
+ADNOC takes it private
+
+Covestro left the market. XRG, ADNOC’s chemicals arm, held 95.1% in January and started a
+squeeze-out; shareholders approved it on 19 May and it took effect in November, at cash compensation
+of €59.46 a share, below the €62 offer of 2024, according to press reports. Before leaving, Covestro
+raised its 2026 outlook on 9 July after first-half EBITDA of €669 million. The rest of the sector
+reshaped itself too. BASF closed the sale of its coatings business to Carlyle on 30 June for about €5.8
+billion in cash and is buying back up to €1.0 billion of shares by April, after €1.5 billion to June. Akzo
+Nobel’s all-share merger with Axalta, approved by both shareholder bodies on 5 August, is expected to
+close early in 2027, and it agreed to sell its South-East Asian paints arm for $1.35 billion, 21 times
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN CHEMICALS IN 2026
+
+4 OF 6
+
+Akzo–Axalta:
+early 2027
+
+EBITDA. Air Liquide set out a €4 billion buyback to 2028, with a first €1 billion tranche due by the
+end of December. Capital is leaving Europe’s plants and returning to shareholders.
+
+7.0 Valuation
+AL €117bn
+vs €78bn
+
+Air Liquide is worth more than the rest
+
+Air Liquide, at €117 billion, is worth more than the other six together, about €78 billion, and trades at
+30 times its first-half recurring profit annualised. The chemical makers are cheap on this year’s
+numbers: on enterprise value to guided 2026 EBITDA, Evonik trades at 5.5 times, Arkema 6.0, Solvay
+6.1 and BASF 7.9, against 9.2 for Syensqo and 9.9 for Akzo Nobel. The low multiples belong to the
+companies whose 2026 profits are most inflated by Gulf prices and whose costs follow gas; the higher
+ones to those that buy raw materials or sell into semiconductors and aircraft. Dividend yields tell the
+same story, with Solvay at 9.6% and Arkema 6.6% against 2.0% for Syensqo. The cheapest names are
+cheap on earnings the war produced.
+Exhibit 5. Enterprise value to guided 2026 EBITDA at the close of 23 December 2026 (times)
+
+war earners
+cheapest
+
+12.0x
+10.0x
+7.9x
+
+8.0x
+6.0x
+
+9.9x
+
+9.2x
+
+5.5x
+
+6.0x
+
+6.1x
+
+Arkema
+
+Solvay
+
+4.0x
+2.0x
+0.0x
+
+Evonik
+
+BASF
+
+Syensqo
+
+Akzo Nobel
+
+Sources: Yahoo Finance closes and shares outstanding (23 December); latest reported net debt (BASF ≈ €16.6bn, 20% below September
+2025 as reported; Evonik at 31 March 2026; Arkema including hybrids); midpoints of company guidance (Evonik €2.15bn, Arkema ≈
+€1.28bn, Syensqo the €1.1bn floor). Andra Markets arithmetic, not consensus.
+
+Exhibit D. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value
+
+Net debt
+
+EV / EBITDA 2026
+
+Dividend yield
+
+Air Liquide
+
+€184.88
+
++26.9%
+
+€117.1bn
+
+€13.5bn
+
+30x P/E*
+
+1.8%
+
+BASF
+
+€50.15
+
++12.9%
+
+€43.2bn
+
+≈ €16.6bn
+
+7.9x
+
+4.5%
+
+Akzo Nobel
+
+€66.82
+
++12.9%
+
+€11.5bn
+
+€3.1bn
+
+9.9x
+
+3.0%
+
+Evonik
+
+€18.71
+
++40.0%
+
+€8.7bn
+
+€3.1bn
+
+5.5x
+
+5.4%
+
+Syensqo
+
+€80.15
+
++16.9%
+
+€8.2bn
+
+€1.9bn
+
+9.2x
+
+2.0%
+
+Arkema
+
+€54.85
+
++5.2%
+
+€4.2bn
+
+€3.5bn
+
+6.0x
+
+6.6%
+
+Solvay
+
+€25.42
+
+−6.4%
+
+€2.7bn
+
+€1.8bn
+
+6.1x
+
+9.6%
+
+Sources: as Exhibit 5. *Air Liquide gives no EBITDA guidance: price to first-half 2026 recurring net profit (€1,923m) annualised.
+Dividend yields are trailing, as reported by Yahoo Finance. Net debt: Akzo Nobel, Syensqo, Solvay and Arkema at 30 September 2026, Air
+Liquide 30 September.
+
+8.0 What to Watch
+
+Gas, duties and a merger
+
+Exhibit E. The calendar for European chemicals
+
+Date
+
+Event
+
+Why it matters
+
+Weekly
+
+TTF and EU gas storage
+
+the cost side into the spring
+
+Early 2027
+
+Akzo Nobel–Axalta merger closes
+
+the €2.5bn special dividend
+
+18 Jan 2027
+
+Solvay interim dividend ex-date (€0.97)
+
+a 9.6% yield on falling EBITDA
+
+February 2027
+
+Full-year results and 2027 guidance
+
+first guidance on lower gas
+
+By end-Apr 2027
+
+BASF completes its €1.0bn buyback tranche
+
+pace of the €4bn programme
+
+By May 2027
+
+Definitive duties on acrylic esters
+
+BASF’s and Arkema’s acrylic margins
+
+Sources: Akzo Nobel (6-K, 21 October 2026), Solvay (third-quarter release), BASF (buyback page), Commission Regulation (EU)
+2026/2512 (provisional duties normally run six months). February dates follow each company’s practice in 2026 and are not confirmed.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN CHEMICALS IN 2026
+
+Evonik 5.5x
+Akzo 9.9x
+
+5 OF 6
+
+9.0 Our Reading
+prefer Akzo,
+Air Liquide
+
+Buy what the war did not make
+
+What is new since our gas and utility reports (2026-68, 2026-355) is that the companies have shown
+who earned the war: BASF and Evonik raised prices faster than gas raised their costs, and the market
+has already started to take that back as TTF fell 36% from its peak. We prefer Akzo Nobel, whose
+margins rise as raw materials ease and whose merger with Axalta closes early in 2027, and Air Liquide,
+which passes energy through under contract, grows in electronics and is buying back €4 billion of
+stock, though at 30 times profit it is a quality price. BASF and Evonik are cheap on 2026 earnings that
+a Gulf peace would cut. Solvay pays 9.6% but depends on Jubail restarting, and Syensqo’s growth in
+composites is real but already priced at 9 times. A European chemical plant is a good business only
+while someone else’s is shut.
+
+BASF, Evonik:
+peak pricing
+
+Exhibit 6. Since the gas peak: change from the close of 30 October to 23 December 2026, local currency (%)
+Akzo Nobel
+Solvay
+Syensqo
+Air Liquide
+STOXX 600 Chemicals fund
+STOXX Europe 600
+Arkema
+BASF
+Evonik
+Dutch TTF gas
+
++12.7%
++6.7%
++4.8%
++2.2%
++1.6%
++1.6%
+−2.1%
+−6.2%
+−11.1%
+−36.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, price only; TTF front-month futures with the summer-time date moved to the exchange day. Andra
+Markets arithmetic.
+
+Exhibit F. Three paths for 2027 and what each does to the group
+
+Path
+
+TTF; Gulf supply
+
+Odds Gains
+
+Loses
+
+Peace holds
+
+€40–55; Gulf plants restart
+
+45% Akzo Nobel, Solvay
+
+Evonik, BASF
+
+Uneasy truce
+
+€55–75; partial supply
+
+35% Air Liquide, Arkema
+
+none badly
+
+Renewed attacks
+
+above €90; supply shut
+
+20% Evonik, BASF
+
+Akzo Nobel, Arkema
+
+Source: Andra Markets Equity Research Desk; odds are the desk’s judgement, not market pricing.
+
+reading: the war let europe’s chemists raise prices faster than gas
+raised costs. that is already being sold; prefer akzo nobel and air liquide
+to basf and evonik
+Methodology and Source Notes
+Method. This report uses the third-quarter 2026 releases of BASF (28 October), Akzo Nobel (Form 6-K, 21 October, SEC EDGAR),
+Air Liquide, Solvay (4 November), Syensqo (5 November), Arkema (5 November) and Evonik, Arkema’s full-year 2025 results, Air
+Liquide’s first-half 2026 results, Covestro’s ad hoc release of 9 July 2026, XRG’s squeeze-out notice of 9 January 2026, BASF’s
+buyback disclosures, Commission Implementing Regulations 2026/2512 and 2026/1373, DG Trade’s adipic acid notice, the Cefic
+closures radar and the VCI annual balance. Prices are Yahoo Finance daily closes to 23 December, price only, with futures dates in
+summer time moved to the exchange day. Multiples are Andra Markets arithmetic. Secondary: Evonik’s results (company release as
+published by chemeurope.com), the VCI figures (chemie.de), Covestro’s €59.46 compensation and €740m 2025 EBITDA (press
+reports), BASF’s September net debt (reported as 20% lower on the year), Yahoo share counts and dividend yields, and the polyether
+polyols case. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. BASF; Akzo Nobel (SEC EDGAR); Air Liquide; Solvay; Syensqo; Evonik; Arkema; Covestro; XRG; European
+Commission (EUR-Lex, DG Trade); Cefic; VCI; Yahoo Finance; Andra Markets 2026-68, 2026-313, 2026-354, 2026-355, 2026-379
+and 2026-381.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN CHEMICALS IN 2026
+
+6 OF 6
+
+buyers up,
+sellers down

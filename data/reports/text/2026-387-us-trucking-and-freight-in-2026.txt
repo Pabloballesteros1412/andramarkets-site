@@ -1,0 +1,959 @@
+Andra Markets · Global Markets Research
+Equities · Trucking and Freight
+
+Thematic Research
+Report No. 2026-387 · Thursday, 24 December 2026
+
+Sector Review · Truckload, less-than-truckload and the brokers, closes of Wednesday 23 December
+
+US Trucking in 2026: Spot
+Above Contract, Capacity Out
+and a Broker Merger
+The freight recession ended in 2026, but not because demand came back. Diesel spiked
+with the war in Iran, Washington pushed drivers and carriers out of the market, and spot
+truckload rates rose above contract for the first time in four years. This report covers rates,
+tonnage, capacity, tariffs, the results of Old Dominion, Saia, XPO, J.B. Hunt, Knight-Swift
+and the brokers, C.H. Robinson’s purchase of RXO, and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Truckload prices rose 16.8% in the year to November and less-than-truckload
+
+spot $3.05
++46% y/y
+
+prices 22.0%, the Bureau of Labor Statistics reports, while freight volume rose only 2.3% (American
+Trucking Associations). This was a supply shock: diesel peaked at $6.53 a gallon in September, more
+than 27,000 drivers were put out of service for failing English tests and a February rule began to retire
+up to 194,000 non-domiciled licences. DAT’s van spot rate averaged $3.05 a mile in November, 46%
+more than a year earlier. The carriers re-priced: Knight-Swift’s adjusted earnings rose 159% in the
+third quarter and Old Dominion’s operating ratio improved 2.8 points to 71.5%. Brokers were
+squeezed until they re-priced too, and on 5 October C.H. Robinson agreed to buy RXO for $5.8 billion.
+The shares have not followed the rates: most of the group is 25-35% below its June high. We prefer the
+truckload carriers, whose 2027 contracts are being reset higher, to the expensive LTL names.
+DAT van spot rate,
+November
+
+$3.05
+a mile; +$0.96 (+46%) on
+a year
+
+Truckload PPI, November
+
+Truck tonnage, November
+
+Diesel, 21 December
+
++16.8%
+
++2.3%
+
+$4.79
+
+on a year; LTL +22.0%
+(BLS)
+
+on a year; +1.3% in 11
+months (ATA)
+
+a gallon; $6.53 peak on 21
+Sep (EIA)
+
+1.0 Rates: Spot Above Contract
+spot ≥ contract
+five months
+
+CHRW + RXO
+vote 12 Jan
+
+The first time since 2022
+
+For three years shippers set the price. In 2026 the carriers did. Producer prices for long-distance
+truckload freight were flat in January and February and then rose in eight of the next nine months, to
+16.8% above a year earlier in November; less-than-truckload prices rose 22.0%, with a jump in April
+when carriers passed on fuel. DAT’s monthly report of 10 December shows how far the spot market
+moved: van, reefer and flatbed spot rates were 43-46% higher than a year earlier, the reefer rate set a
+record of $3.64 a mile, and the reefer spot linehaul rate was above contract for the fifth month this
+year. When spot pays as much as contract, ‘a carrier has less reason to commit trucks at contract
+prices’, DAT’s Dean Croke said, which gives carriers leverage in the 2027 bids. Contract linehaul rates
+are already 17-22% higher. Fuel adds to the bill but not to the margin: surcharges pass diesel through
+with a lag, so carriers lost money while diesel climbed to September and gained it back as it fell, by 88
+cents a gallon from late October, which DAT calls ‘the first real margin relief many small carriers have
+seen in three years’. Reefer, the most seasonal market, led because food shippers cannot wait for a
+truck. The cycle has turned on price, and the contract book, which carries most freight, is still catching
+up.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+a supply
+shock, not
+a demand one
+
+US TRUCKING AND FREIGHT IN 2026
+
+1 OF 6
+
+contract
+linehaul
++17-22%
+
+Exhibit 1. The carriers and brokers against the S&P 500 in 2026 (31 December 2025 = 100), with the US retail
+diesel price below ($ a gallon)
+XPO 143
+
+JBHT 116
+
+KNX 113
+
+ODFL 110
+
+S&P 500 108
+
+SAIA 98
+
+most peak
+in June
+
+CHRW 92
+160
+143
+
+140
+
+120
+116
+113
+110
+108
+100
+98
+92
+80
+
+US retail diesel ($ a gallon)
+
+6.0
+4.0
+
+diesel peak
+$6.53, 21 Sep
+
+2.0
+0.0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, EIA VIA FRED, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (ODFL, SAIA, XPO, JBHT, KNX, CHRW, ^GSPC), 31 December 2025 to 23 December 2026; EIA
+weekly US retail diesel price (GASDESW) via FRED, carried forward between weeks. RXO, up 135%, is shown in Exhibit 4.
+
+Exhibit 2. Truckload and LTL producer prices, Cass freight expenditures and shipments, and diesel, monthly (January
+2024 = 100)
+Diesel
+
+LTL prices
+
+Cass expenditures
+
+Truckload prices
+
+price up a
+third; volume
+up 3%
+
+Cass shipments
+
+160
+153
+
+150
+140
+
+135
+134
+
+130
+
+124
+
+120
+110
+
+103
+
+100
+90
+Jan 24
+
+May 24
+
+Sep 24
+
+Jan 25
+
+May 25
+
+Sep 25
+
+Jan 26
+
+May 26
+
+Sep 26
+
+Sources: BLS producer price indexes for long-distance general freight truckload (PCU484121484121) and LTL (PCU4841224841221);
+Cass Freight Index expenditures (FRGEXPUSM649NCIS) and shipments (FRGSHPUSM649NCIS); EIA retail diesel, monthly average of
+weekly prices; all via FRED, January 2024 to November 2026. Andra Markets rebasing.
+
+Exhibit A. DAT truckload rates, November 2026
+
+Equipment
+Dry van
+Refrigerated
+Flatbed
+Fuel surcharge, van
+
+Spot, all-in
+
+On a year
+
+Spot linehaul
+
+On a year
+
+Contract, all-in
+
+Volume index
+
+$3.05
+
++$0.96
+
+$2.27
+
++$0.61
+
+$3.25
+
+229, +5%
+
+$3.64 (record)
+
++$1.10
+
+$2.79
+
++$0.72
+
+$3.59
+
+178, −3%
+
+$3.52
+
++$1.05
+
+$2.59
+
++$0.63
+
+$3.95
+
+255, +2%
+
+78¢ a mile
+
+Source: DAT Freight & Analytics, November report (10 December 2026). Rates per mile; contract all-in rates include fuel; volume index
+January 2015 = 100, change on a year. Not checked against DAT’s database.
+
+2.0 Volume: Better, Not Booming
+ATA +1.3%
+in 11 months
+
+Heavier shipments
+
+Demand helped at the margin. The ATA’s seasonally adjusted tonnage index rose 1.1% in November to
+115.4, 2.3% above a year earlier, the third rise in a row, and is up 1.3% in eleven months, on course for
+its best year since 2022. Cass counted 6.9% more shipments in November than a year earlier, against a
+weak 2025, while spending on them rose 31.4%. The LTL carriers’ monthly updates show heavier, not
+more, freight: Old Dominion’s tons per day rose 3.2% in November on 4.1% more weight per
+shipment, with 0.8% fewer shipments; Saia’s tonnage rose 6.8% with 3.3% fewer shipments. XPO was
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US TRUCKING AND FREIGHT IN 2026
+
+2 OF 6
+
+the exception, with shipments up 9.7%, taking share. Factory output was 2.4% above a year earlier in
+November, the Federal Reserve reports: a modest recovery, not a boom.
+Exhibit 3. Freight volume measures, November 2026 against November 2025 (%)
++8.6%
+
+XPO LTL tons per day
+Cass shipments
+
++6.9%
+
+Saia LTL tons
+
++6.8%
++5.0%
+
+DAT van volume index
++3.2%
+
+Old Dominion LTL tons
+
++2.3%
+
+ATA truck tonnage
+−0.8%
+
+Old Dominion shipments
+Saia shipments
+
+weight per
+shipment
+up 4-10%
+
+−3.3%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
++6.0%
+
++8.0%
+
++10.0%
+
+Sources: Cass Information Systems via FRED; company November updates (Forms 8-K of 3 and 4 December 2026, SEC EDGAR) for
+XPO, Saia and Old Dominion; DAT (10 December); American Trucking Associations via Transport Topics (22 December). Saia per
+workday.
+
+3.0 Capacity: Fuel and Rules Push Trucks Out
+194,000
+licences at risk
+
+A supply shock
+
+The capacity that kept rates down for three years has left in two ways. The first was fuel. Diesel
+averaged $3.48 a gallon in the first week of January and $4.86 nine weeks later, after the war in Iran
+began, and peaked at $6.53 on 21 September; small carriers buying fuel at the pump and selling on the
+spot market lost money on many loads. The second was regulation. Enforcement of the Englishlanguage rule put more than 27,000 drivers out of service by July, and the federal rule on nondomiciled commercial licences, published on 13 February, will make an estimated 194,000 holders,
+97% of the total, ineligible as their licences come up, the Trucking Association Executives Council
+estimates. Payrolls in truck transportation were 1,473,600 in November, 1.4% below December 2024.
+Knight-Swift says ‘sourcing quality drivers is as challenging as it has been in years’ and that its tender
+rejections run two to three times the market’s.
+
+jobs −1.4%
+since Dec 2024
+
+Exhibit B. What took capacity out of trucking
+
+Measure
+
+Level
+
+Change Source
+
+US retail diesel, peak (21 Sep)
+
+$6.53
+
++88% on 5 Jan EIA
+
+US retail diesel, 21 Dec
+
+$4.79
+
++35% on a year EIA
+
+Drivers out of service, English rule
+
+>27,000
+
+to July 2026 TAEC
+
+Non-domiciled licences to lapse
+
+~194,000
+
+97% of holders TAEC
+
+~500
+
+430 voluntarily TAEC
+
+Truck transportation payrolls, Nov
+
+1,473,600
+
+−1.4% on Dec 2024 BLS
+
+Heavy truck sales, Nov (annual rate)
+
+497,000
+
++44% on a year BEA
+
+Carriers closed or stopped
+
+Sources: EIA via FRED; BLS (CES4348400001) and BEA (HTRUCKSSAAR) via FRED; Trucking Association Executives Council
+progress report of 23 July 2026 as reported by FreightWaves (4 August), secondary and not checked against FMCSA data.
+
+232 truck
+tariff 25%
+
+New trucks are coming back. Heavy truck sales ran at 497,000 a year in November, 44% more than a
+year earlier, although the 25% Section 232 tariff on imported heavy trucks and parts, in force since
+November 2025, raises their cost. Fleets with strong balance sheets are re-equipping to take the freight
+small carriers gave up, which is how capacity returns in the second half of a cycle.
+
+4.0 Tariffs: Less Than Feared
+
+A smaller wall
+
+Tariffs mattered less to trucking than expected. The Supreme Court struck down the IEEPA tariffs in
+February, and the duties that replaced them cover less trade at lower rates: customs receipts equal
+about 7% of imports, down from 12.7% in October 2025 (Andra Markets 2026-177). That removed a
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US TRUCKING AND FREIGHT IN 2026
+
+3 OF 6
+
+duties ~7%
+of imports
+
+drag on import freight just as capacity tightened. The risk has not gone: the Trade Representative
+proposed rates of up to 35% on fourteen economies on 25 November, and border freight still faces the
+new rail export-data rule (2026-337).
+
+5.0 Results: The Carriers Re-Price
+KNX truckload
+OR −7.0 pts
+
+Third quarter
+
+The asset-based carriers turned price into profit. Knight-Swift, the largest truckload fleet, raised
+revenue per loaded mile 9.7% excluding fuel and cut its truckload adjusted operating ratio by
+7.0 points to 89.2%; its adjusted earnings rose to $0.83 a share from $0.32, and it guides $0.78-0.84 for
+the fourth quarter. In LTL, Old Dominion’s revenue rose 13.1% on flat tonnage and its operating ratio
+improved to 71.5%, Saia set records for revenue and tonnage but its ratio worsened to 87.6% as it
+absorbs its new terminals, and XPO’s North American ratio improved 2.6 points to 80.1%, with
+adjusted earnings up 59%. J.B. Hunt is the laggard on margin: revenue rose 20%, but operating income
+only 2%, because its dedicated fleet pays drivers more and its brokerage and truckload units buy
+capacity at spot prices. In a tight market, owning trucks beats renting them.
+
+ODFL 71.5%;
+XPO 80.1%
+
+Exhibit C. Third-quarter 2026 results and the latest monthly data
+
+Company
+
+Revenue Change
+
+Operating ratio
+
+EPS
+
+Change Latest volume
+
+Old
+Dominion
+
+$1.59bn
+
++13.1%
+
+71.5% (−2.8)
+
+$1.65
+
++28.9% Nov tons +3.2%
+
+Saia
+
+$0.98bn
+
++17.0%
+
+87.6% (flat adj.)
+
+$3.41
+
++21.4% Nov tons +6.8%
+adj.
+
+XPO
+
+$2.37bn
+
++12.4%
+
+80.1% NA LTL adj.
+(−2.6)
+
+$1.70
+adj.
+
++58.9% Nov tons +8.6%
+
+J.B. Hunt
+
+$3.68bn
+
++20%
+
+93.3% (+1.3)
+
+$1.82
+
++3% intermodal loads +8%
+
+Knight-Swift
+
+$2.20bn
+
++14.2%
+
+89.3% adj. (−4.5)
+
+$0.83
+adj.
+
++159% Q4 guide $0.78-0.84
+
+C.H.
+Robinson
+
+$5.36bn
+
++29.5%
+
+33.6% margin* (+2.3)
+
+$1.80
+adj.
+
++28.6% NAST volume +3.5%
+
+RXO
+
+$1.87bn
+
++32%
+
+14.6% gross margin*
+
+$0.09
+adj.
+
+from $0.01 truckload +3%; spot
+51%
+
+Sources: company results releases of 15 to 29 October 2026 and November updates of 3 and 4 December (Forms 8-K, SEC EDGAR); J.B.
+Hunt’s ratio is operating income over revenue, Andra Markets arithmetic. *Brokers: C.H. Robinson adjusted operating margin on
+adjusted gross profit; RXO gross margin (16.5% a year earlier). Saia’s change is against 2025 earnings excluding a real-estate gain.
+
+6.0 The Brokers: Squeezed, Then Merged
+spread 0.4%
+
+C.H. Robinson buys RXO
+
+Brokers earn the gap between what shippers pay on contract and what carriers charge on the spot
+market, and 2026 closed it. RXO’s gross margin fell to 14.6% from 16.5% and J.B. Hunt’s brokerage
+margin dipped to 12.5% in the second quarter before recovering to 14.3%. The answer was scale. On 5
+October C.H. Robinson agreed to buy RXO for $17.25 in cash and 0.0856 of its own shares per share,
+with cash or stock elections, worth $30.25 at signing, a 29% premium and $5.8 billion in all. It expects
+about $300 million of cost savings within two years and has a $4.5 billion bridge loan. The proxy of 10
+December sets RXO’s vote for 12 January, with MFN Partners, owner of 17%, pledged in favour;
+closing is expected in the first half of 2027, after US, Canadian and Mexican clearance. On Wednesday
+the standard terms were worth $29.86 against RXO’s $29.75, a spread of 0.4%: the market expects the
+deal to close. Since our railroads report (2026-337) C.H. Robinson has also granted its top three
+executives special awards that pay only if the savings are delivered. C.H. Robinson’s own results show
+why it wants more freight: its truckload adjusted gross profit per load rose 17.0% in the third quarter as
+it re-priced contracts, its North American volume grew 3.5% while the Cass index fell, and average
+headcount was 10.4% lower than a year earlier, which it credits to automating order handling with its
+own AI tools. RXO brings $5.7 billion of revenue (2025) and a truckload book that is now half spot, so
+the combination buys volume at the point in the cycle when brokers’ margins are recovering. The risk
+is integration: broker mergers have often lost customers and carriers in the first year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US TRUCKING AND FREIGHT IN 2026
+
+4 OF 6
+
+$300m
+synergies
+
+Exhibit D. C.H. Robinson’s purchase of RXO
+
+Term
+
+Detail
+
+Standard consideration
+
+$17.25 cash + 0.0856 CHRW share; or $30.25 cash, or 0.1992 share
+
+Value at signing / 23 Dec
+
+$30.25, 29% premium / $29.86 v RXO $29.75
+
+Transaction value
+
+about $5.8bn at announcement
+
+RXO holders’ share of CHRW
+
+about 11.5%
+
+Cost synergies
+
+about $300m a year within two years
+
+Financing; break fee
+
+$4.5bn bridge loan; $175m payable by RXO
+
+Timing
+
+RXO vote 12 Jan 2027; close in H1 2027
+
+Sources: RXO definitive proxy (DEFM14A, 10 December 2026), RXO third-quarter release (29 October) and C.H. Robinson Form 8-K of
+18 December 2026, SEC EDGAR; Yahoo Finance closes. Value on 23 December is Andra Markets arithmetic.
+
+7.0 Shares, Valuation and Our Reading
+
+Rates up, shares down
+
+Exhibit 4. Price return of the carriers, brokers and benchmarks in 2026, to 23 December (%)
++135.4%
+
+RXO (bid for)
++43.2%
+
+XPO
++15.6%
+
+J.B. Hunt
+Knight-Swift
+
++12.9%
+
+Old Dominion
+
++9.7%
+
+S&P 500
+
++7.8%
++7.5%
+
+iShares Transportation (IYT)
+−1.6%
+
+Saia
+C.H. Robinson
+FedEx Freight (since 1 Jun)
+
+most are
+25-35% off
+the June high
+
+−8.3%
+−16.9%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
++100.0% +125.0% +150.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026 (FedEx Freight from its first regular session on 1 June, as
+in Andra Markets 2026-383). Price returns.
+
+LTL ~30x
+trailing
+
+The shares priced the recovery early and then gave much of it back. The group peaked between 8 June
+and 21 July, as spot rates first rose and before diesel’s second surge, and most now stand 25-35%
+below those highs even though rates kept rising. XPO, up 43%, is the winner on share gains; RXO’s
+135% is a takeover; C.H. Robinson is down 8.3% after a 56% rise in 2025. The LTL carriers remain
+the most expensive, Old Dominion and Saia at about 30 times trailing earnings, because they own the
+scarcest assets, terminals. Knight-Swift looks cheapest on what it is now earning: 18 times its fourthquarter guide annualised, with its contract book still re-pricing.
+Exhibit E. Valuation, 23 December
+
+Price
+
+Market value
+
+Trailing P/E
+
+2026
+
+From 2026 high
+
+High
+
+Old Dominion
+
+$172.02
+
+$35.8bn
+
+30.9x
+
++9.7%
+
+−30.8%
+
+9 Jun
+
+Saia
+
+$321.40
+
+$8.6bn
+
+30.4x
+
+−1.6%
+
+−34.0%
+
+11 Jun
+
+XPO
+
+$194.57
+
+$23.0bn
+
+45.9x
+
++43.2%
+
+−14.8%
+
+20 Apr
+
+J.B. Hunt
+
+$224.59
+
+$21.3bn
+
+31.7x
+
++15.6%
+
+−24.7%
+
+16 Jul
+
+Knight-Swift
+
+$59.00
+
+$9.6bn
+
+18.2x*
+
++12.9%
+
+−28.4%
+
+11 Jun
+
+C.H. Robinson
+
+$147.37
+
+$17.5bn
+
+26.5x
+
+−8.3%
+
+−29.6%
+
+21 Jul
+
+RXO
+
+$29.75
+
+$5.1bn
+
+n.m.
+
++135.4%
+
+0.0%
+
+23 Dec
+
+Sources: Yahoo Finance closes; diluted shares and GAAP diluted EPS from SEC XBRL data (nine months of 2026 plus the fourth quarter
+of 2025). *Knight-Swift on four times the midpoint of its fourth-quarter adjusted guide ($0.81); its trailing GAAP multiple is 63x. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US TRUCKING AND FREIGHT IN 2026
+
+5 OF 6
+
+KNX 18x
+Q4 guide
+
+Exhibit F. Three outcomes for 2027
+
+Outcome
+
+Odds What it takes
+
+Who gains
+
+Contract catches
+up
+
+50% bids reset 10-15% higher; capacity stays out
+
+Knight-Swift, J.B. Hunt
+
+Demand recovery
+
+25% tonnage +3-4%; factories pick up
+
+LTL: Old Dominion, Saia,
+XPO
+
+Capacity returns
+
+25% new trucks, cheaper diesel; spot falls below
+contract
+
+brokers: C.H. Robinson
+
+Source: Andra Markets judgments, not market-implied.
+
+new since
+2026-337
+
+What is new since our railroads (2026-337) and UPS (2026-383) reports is the November data: DAT’s
+record reefer rate, ATA’s tonnage rise, the LTL carriers’ monthly updates and RXO’s proxy. They
+confirm the read-across from rail: trucks are re-pricing and intermodal is winning freight. Our reading
+is that 2027 is the year the contract book catches up with spot, which favours carriers with their own
+trucks and drivers. Diesel’s fall since September will help their margins before it helps capacity return.
+We would own Knight-Swift and J.B. Hunt, hold XPO for share gains, and wait for a lower entry in
+Old Dominion and Saia. The risks are a goods recession that takes the tonnage gains back, a faster
+return of capacity as new trucks arrive and diesel falls, and a new round of tariffs on the fourteen
+economies the Trade Representative named. Any of the three would bring spot back below contract and
+hand the margin back to the brokers.
+Exhibit G. What to watch
+
+When
+
+Event
+
+Why it matters
+
+12 Jan
+
+RXO special meeting
+
+the merger vote
+
+Mid-Jan
+
+DAT December rates; J.B. Hunt results
+
+spot against contract; 2027 bids
+
+Late Jan
+
+Knight-Swift, C.H. Robinson, XPO, Old Dominion, Saia results
+
+2027 guidance and pricing
+
+Weekly
+
+EIA diesel price
+
+small-carrier economics
+
+Q1 2027 Shippers’ annual contract bids
+
+how much of spot moves into contract
+
+Monthly
+
+BLS truckload prices; Cass index
+
+whether price still outruns volume
+
+2027
+
+Non-domiciled licence renewals; tariff proposals
+
+capacity and import freight
+
+Sources: RXO proxy (meeting date); DAT; company calendars as in earlier years, not yet confirmed.
+
+reading: the freight recession ended on supply, not demand. rates are up
+a sixth to a half, the shares are a third off their highs. own the
+truckload carriers as contracts reset; the ltl names are dear
+Methodology and Source Notes
+Method. Company figures are from results releases, monthly operating updates and filings on SEC EDGAR (Forms 8-K, 10-Q and
+RXO’s definitive proxy of 10 December 2026) and SEC XBRL data. Producer prices (BLS), Cass indexes, diesel (EIA), payrolls
+(BLS) and heavy truck sales (BEA) are via FRED to November 2026. Share prices are Yahoo Finance closes to 23 December 2026;
+returns are price returns. Secondary: DAT’s November rates (DAT release of 10 December), ATA tonnage (Transport Topics, 22
+December), the TAEC driver and licence counts (FreightWaves, 4 August) and the February date of the Supreme Court ruling and
+tariff figures as compiled in Andra Markets 2026-177. Market values, multiples, the deal spread and returns are Andra Markets
+arithmetic; the fourth quarter has not been reported by any of the companies. Data as of 24 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Old Dominion, Saia, XPO, J.B. Hunt, Knight-Swift, C.H. Robinson and RXO (SEC EDGAR); BLS, BEA, EIA
+and Cass via FRED; DAT Freight & Analytics; American Trucking Associations via Transport Topics; FreightWaves; Yahoo Finance;
+Andra Markets 2026-177, 2026-337 and 2026-383.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US TRUCKING AND FREIGHT IN 2026
+
+6 OF 6

@@ -1,0 +1,1034 @@
+Andra Markets · Global Markets Research
+Equities · Financial data
+
+Thematic Research
+Report No. 2026-419 · Thursday, 24 December 2026
+
+Equities · S&P Global, Moody’s, MSCI, FactSet and LSEG, closes of 23 December
+
+AI Paid the Raters and Scared
+Their Shareholders
+Borrowing for data centres filled the ratings books and record ETF assets swelled index
+fees, yet the five firms that rate, benchmark and sell financial data trailed the market,
+because investors feared AI agents would need fewer of their screens. This report covers
+issuance and ratings revenue, index and ETF fees, data subscriptions, AI risk, results and
+valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The businesses had a strong year; the shares did not. S&P Global’s billed
+
+five +5.7%,
+S&P 500
++7.8%
+
+investment-grade issuance rose 32% to $1.66 trillion in nine months, much of it AI-related, and ETFs
+tracking its indices held $6.5 trillion, 26% more. MSCI’s asset-based fees rose 25%, LSEG raised its
+guidance twice and FactSet’s subscriptions grew 7%. Yet the five shares rose 5.7% on average against
+7.8% for the S&P 500: LSEG 22.5% and MSCI 12.2%, FactSet 4.5%, while S&P Global fell 5.2% and
+Moody’s 5.6%. Anthropic’s plug-ins for its Cowork agent cut them by up to 26% in eight days in
+February, and they bottomed 24.8 points behind the market on 2 October before results brought them
+back. We prefer S&P Global at 26 times earnings and FactSet at 16 times to MSCI at 33 times;
+Moody’s is the purest bet on a record issuance year repeating.
+Five shares, 2026, average
+
++5.7%
+S&P 500 +7.8%; LSEG
++22.5%, Moody’s −5.6%
+
+S&P billed IG issuance,
+9M
+
+ETF assets on S&P DJI
+
+MSCI asset-based fees, Q3
+
+indices
+
+$1.66tn
+
+$6.52tn
+
++24.9%
+
++32% on a year; high yield
+−1%
+
+30 Sep; +26% on a year
+
+MSCI 112
+
+S&P 500 108
+
+FACTSET 104
+
+S&P GLOBAL 95
+
+MOODY’S 94
+130
+122
+
+120
+
+112
+110
+108
+104
+
+3-11 Feb:
+S&P Global
+−25.9%
+
+100
+
+95
+94
+
+90
+80
+70
+
+3 Feb: Cowork plug-ins
+
+60
+
+Five, equal-weighted, minus S&P 500, pts
+
+0
+
+2 Oct:
+−24.8 pts
+
+−10
+−20
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026, 31DEC2025 = 100
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, local currency (LSEG in London); S&P Global’s history is
+adjusted by Yahoo for the Mobility spin-off of 1 July. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+LSEG +22.5%
+Moody’s −5.6%
+
+$246.6m; fee 2.28bp, from
+2.41bp
+
+Exhibit 1. S&P Global, Moody’s, MSCI, FactSet and LSEG in 2026, share prices rebased to 100 at the end of 2025,
+with the five’s equal-weighted average minus the S&P 500 below (points)
+LSEG 122
+
+IG billed
+$1.66tn, +32%
+
+RATINGS AND INDEX FIRMS IN 2026
+
+1 OF 6
+
+LSEG at a
+record close
+10,965p
+
+1.0 The Year: A Scare, Then the Numbers
+TRI −15.8%
+on 3 Feb
+
+Priced as seats, paid as pipes
+
+The year was decided in eight days of February. On 30 January Anthropic released plug-ins for its
+Claude Cowork agent aimed at legal, sales and data work, and on 3 February the market priced them,
+as our software report described (Andra Markets 2026-185): Thomson Reuters fell 15.8%, LSEG
+12.8%, S&P Global 11.3% and FactSet 10.5%, while the S&P 500 lost 0.8%. The fear was simple: if
+an agent can read filings, screen companies and draft a credit memo, a bank needs fewer terminals. A
+week later S&P Global’s 2026 guidance, of 6-8% organic growth, added to it, and the shares fell
+another 9.7% on 10 February, Moody’s 6.8% and MSCI 7.8%. By 11 February S&P Global was
+down 25.9% from 2 February. The rest of the year was a slow argument with the evidence. The five,
+equal-weighted, were 24.8 points behind the S&P 500 on 2 October; third-quarter results, with
+guidance raised at S&P Global and LSEG and record fees at MSCI, then lifted them 18% in a quarter,
+and they end 2.1 points behind. The businesses never showed the damage the shares priced.
+
+S&P 500
+−0.8% that
+day
+
+Exhibit 2. Change in share price on Tuesday 3 February 2026, data, ratings and index companies (%)
+
+−5.8%
+
+ICE
+−6.9%
+
+MSCI
+−8.9%
+
+Moody’s
+
+−9.0%
+
+Morningstar
+−10.1%
+
+Verisk
+
+−10.5%
+
+FactSet
+
+−11.3%
+
+S&P Global
+
+−12.1%
+
+Equifax
+TransUnion
+LSEG (London)
+
+data sold;
+markets
+barely moved
+
+−0.8%
+
+S&P 500
+
+−12.5%
+−12.8%
+
+−14.0%
+
+−12.0%
+
+−10.0%
+
+−8.0%
+
+−6.0%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
+Source: Yahoo Finance daily closes, 2 and 3 February 2026 (LSEG in London). Thomson Reuters, −15.8%, from Andra Markets 2026185.
+
+2.0 Ratings: The AI Build-Out Borrowed
+S&P billed
+IG +32%,
+HY −1%
+
+Investment grade carried it
+
+The irony of the year is that AI, which frightened the shareholders, paid the raters. Companies building
+data centres borrowed in size: US investment-grade issuance passed the 2020 record in early
+November at $1.88 trillion, and the five hyperscalers had sold $277 billion by then (Andra Markets
+2026-222). S&P Global billed $1.66 trillion of investment-grade issuance in nine months, 32% more,
+‘driven by AI-related issuance and M&A’, it says, and Moody’s investment-grade ratings revenue rose
+18% in the third quarter on ‘AI-related financing and hyperscaler investments’. Leveraged finance
+went the other way. As the Fed raised rates, high-yield and loan refinancing slowed (Andra Markets
+2026-223): Moody’s high-yield revenue fell 40% in the third quarter and leveraged-loan revenue 27%,
+so its ratings arm shrank 1% against a record quarter a year earlier, and S&P’s Ratings grew 2%. Over
+nine months both did well, S&P’s Ratings up 11% and Moody’s Investors Service 10%, with operating
+margins of 66% and 64%.
+
+MIS 9M
++10.3%
+
+Exhibit 3. S&P Global billed issuance, nine months to September, 2025 and 2026 ($ billion)
+9M 2025
+
+9M 2026
+
+IG +$402bn;
+all else
++$83bn
+
+2,000
+1,663
+
+1,500
+
+1,533
+
+1,622
+
+1,261
+
+1,000
+446
+
+500
+
+0
+
+Investment grade
+
+440
+
+High yield
+
+Other (loans, structured, government)
+
+Source: S&P Global Form 10-Q for the third quarter of 2026 (SEC EDGAR). Billed issuance excludes frequent-issuer programmes,
+unrated debt and most international public finance. ‘Other’ is bank loans, structured finance and government.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RATINGS AND INDEX FIRMS IN 2026
+
+2 OF 6
+
+Exhibit A. Ratings revenue in the third quarter of 2026
+
+Line
+
+Q3 2026
+
+Change
+
+Nine months
+
+Change
+
+S&P Global Ratings
+
+$1,271m
+
++2%
+
+$3,912m
+
++11%
+
+of which transaction
+
+$677m
+
++1%
+
+$2,135m
+
++13%
+
+of which non-transaction
+
+$594m
+
++4%
+
+$1,777m
+
++8%
+
+Moody’s Investors Service
+
+$1,087m
+
+−1%
+
+$3,500m
+
++10%
+
+corporate finance
+
+$530m
+
+−8%
+
+n.a.
+
+n.a.
+
+structured finance
+
+$153m
+
++5%
+
+n.a.
+
+n.a.
+
+public, project and infrastructure
+
+$179m
+
++11%
+
+n.a.
+
+n.a.
+
+Sources: S&P Global and Moody’s third-quarter releases and Forms 10-Q (21 and 27 October) via SEC EDGAR. Andra Markets
+arithmetic for nine-month changes.
+
+3.0 Indices: Paid on the Asset, Not the Seat
+S&P DJI
+ETF AUM
+$6.52tn
+
+Fees fall, assets rise faster
+
+Index fees are the part of these firms AI cannot obviously reach, because they are charged on assets,
+not users. American ETFs took in about $2.0 trillion in eleven months, by FactSet’s count (Andra
+Markets 2026-361), and the indices they track charged on every dollar. S&P Global’s Indices revenue
+rose 20% to $554 million in the third quarter, with asset-linked fees up 24% and an operating margin
+of 72%; ETFs on its benchmarks held $6.52 trillion at the end of September, 26% more. MSCI’s Index
+segment grew 18.1%, its asset-based fees 24.9% to a record $246.6 million, as ETFs linked to its
+indices reached $2.9 trillion, with $218 billion of inflows and $346 billion of market gains in nine
+months. LSEG’s FTSE Russell grew 10.2%. The catch is the price: MSCI’s fee on that money fell to
+2.28 basis points from 2.41, because new money goes to cheap funds. Assets rise faster than fees fall,
+as long as markets rise, and three-fifths of this year’s gain at MSCI came from prices, not flows.
+
+MSCI fee
+2.41 → 2.28bp
+
+Exhibit 4. Assets in ETFs linked to MSCI equity indices, end of quarter, September 2025 to September 2026 ($
+billion), with MSCI’s fee in basis points
+
++31% in a
+year; fee
+−5%
+
+ETF assets linked to MSCI indices
+3,000
+2,500
+
+2,211
+
+2,341
+
+2,403
+
+Dec 2025 (2.41bp)
+
+Mar 2026 (2.35bp)
+
+2,818
+
+2,905
+
+Jun 2026 (2.28bp)
+
+Sep 2026 (2.28bp)
+
+2,000
+1,500
+1,000
+500
+0
+
+Sep 2025 (2.41bp)
+
+Source: MSCI third-quarter 2026 release, Table 7 (20 October) via SEC EDGAR. Period-end basis-point fee: 2.41 (Sep and Dec 2025),
+2.35 (Mar 2026), 2.28 (Jun and Sep 2026).
+
+4.0 Data and AI: Selling to the Agents
+FDS ASV
++7.0%
+
+The fear has not reached the accounts
+
+The data businesses are where AI could bite, and so far they have grown. FactSet, the most exposed
+because it sells workstations to analysts, reported on 17 December that organic subscription value rose
+7.0% to $2.58 billion in the quarter to November, with retention above 95% and AI products a doubledigit share of new sales; at its November investor day it set targets of about 6% revenue growth and
+10% EPS growth a year to 2029. LSEG’s Data & Analytics grew 5.2%; it sells its data to AI models
+through Microsoft, Amazon and Google, and its third-quarter update said its AI search had 47,000
+users. Moody’s Analytics’ recurring revenue rose 8% to $3.69 billion a year. S&P Global took the
+opposite view of its own platform: on 27 October it began a strategic review, including a possible
+separation, of Capital IQ and associated data businesses, the part most like FactSet, while keeping the
+ratings data. The sellers of proprietary data are selling it to the agents; the sellers of screens are the
+ones at risk.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RATINGS AND INDEX FIRMS IN 2026
+
+3 OF 6
+
+Capital IQ
+under review,
+27 Oct
+
+Exhibit 5. Revenue growth by business line, third quarter of 2026 on a year earlier (%)
+MSCI asset-based fees
+S&P Global Indices
+MSCI Index segment
+Moody’s investment-grade ratings
+LSEG Markets*
+Moody’s public and infrastructure
+LSEG FTSE Russell*
+Moody’s Analytics ARR
+FactSet organic ASV†
+S&P Market Intelligence
+LSEG Data & Analytics*
+S&P Global Ratings
+Moody’s Investors Service
+Moody’s corporate finance
+Moody’s leveraged-loan ratings
+Moody’s high-yield ratings
+
++24.9%
++20.0%
++18.1%
++18.0%
++12.5%
++11.0%
++10.2%
++8.0%
++7.0%
++7.0%
++5.2%
++2.0%
+
+index fees
+top; junk
+bonds bottom
+
+−1.0%
+−8.0%
+−27.0%
+−40.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: third-quarter releases of S&P Global, Moody’s and MSCI and Form 10-Q (SEC EDGAR); FactSet first-quarter fiscal 2027
+release (17 December, quarter to November); LSEG third-quarter trading update (22 October, via press, secondary). *LSEG organic,
+constant currency. †Organic annual subscription value. Moody’s Analytics is annualised recurring revenue.
+
+Exhibit B. What each firm is doing about AI
+
+Company
+
+Move in 2026
+
+Evidence so far
+
+S&P
+Global
+
+review of Capital IQ, possible separation (27 Oct)
+
+keeps RatingsDirect and RatingsXpress
+
+Moody’s
+
+sells data and workflow as recurring analytics
+
+ARR $3.69bn, +8%; Decision Solutions
++10%
+
+MSCI
+
+building for an ‘AI-first world’; bought Compass,
+Vantager
+
+record Analytics net new sales in Q3
+
+FactSet
+
+chief AI officer; AI solutions; FY29 targets
+
+AI a double-digit share of new ASV
+
+LSEG
+
+data via MCP, Microsoft Copilot, Amazon Quick,
+Gemini
+
+AI search 47,000 users (Q3)
+
+Sources: S&P Global (27 October), Moody’s (21 October), MSCI (20 October) and FactSet (10 November and 17 December) releases via
+SEC EDGAR; LSEG H1 interim report (30 July) and Q3 update (22 October, via press, secondary).
+
+5.0 Results and Valuation
+
+Growth at five prices
+
+Exhibit C. Latest quarterly results of the five
+
+S&P Global
+
+Moody’s
+
+MSCI
+
+FactSet*
+
+LSEG†
+
+$3,678m
+
+$2,023m
+
+$892.0m
+
+$643.8m
+
+£2.4bn
+
+Change on a year
+
++7%
+
++1%
+
++12.4%
+
++5.9%
+
++8.8%
+
+Adjusted operating margin
+
+53.5%
+
+52.6%
+
+62.2%‡
+
+37.9%
+
+n.a.
+
+Adjusted diluted EPS
+
+$4.58
+
+$4.14
+
+$5.11
+
+$5.25
+
+244.9p H1
+
+Change on a year
+
++9%
+
++6%
+
++14.3%
+
++16.4%
+
++17.2%
+
+Guidance
+
+raised
+
+reaffirmed
+
+none given
+
+reaffirmed
+
+raised
+
+> $4bn to Sep
+
+$2.6bn to Sep
+
+$627m Q3
+
+$59m Q1
+
+£2.6bn to Sep
+
+Revenue
+
+Buybacks, 2026
+
+Sources: S&P Global (27 October), Moody’s (21 October) and MSCI (20 October) third-quarter releases; FactSet first-quarter fiscal
+2027 release (17 December), all via SEC EDGAR; LSEG H1 2026 interim report (30 July) and Q3 trading update (22 October, via press,
+secondary). *Quarter to 30 November. †Q3 organic income growth; EPS for H1. ‡Adjusted EBITDA margin.
+
+FDS 15.6×
+MSCI 33.1×
+
+The market pays for growth it can see in assets and pays least for subscriptions it cannot. MSCI is
+the dearest at 33 times annualised earnings, because its fees rise with every market gain; FactSet the
+cheapest at 15.6 times its fiscal 2027 guidance, though it has made up a 34% fall to 17 February. S&P
+Global trades at 26.3 times its raised 2026 guidance, having lifted adjusted EPS to $17.70-17.95 and its
+revenue growth to 7.4-8.4%, with three ways to win: ratings, indices and whatever the Capital IQ
+review produces. Moody’s, at 28.8 times, is the purest bet on issuance and the most exposed if 2027
+falls short of 2026’s record. LSEG, at 22 times twice its first-half earnings, closed at a record 10,965p
+on Wednesday, up 34% since September, as its growth guidance rose to at least 8% and it agreed to buy
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RATINGS AND INDEX FIRMS IN 2026
+
+4 OF 6
+
+LSEG 22×
+on H1 × 2
+
+Octus, a credit-data firm, for $3.5 billion (Andra Markets 2026-323). None of the five is cheap on the
+market’s measure; FactSet is cheap on its own.
+Exhibit D. Valuation of the five at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value EPS basis
+
+P/E
+
+S&P Global
+
+$468.76
+
+−5.2%
+
+$135.9bn 2026 guide, $17.70-17.95
+
+26.3×
+
+Moody’s
+
+$481.99
+
+−5.6%
+
+$83.1bn 2026 guide, $16.50-17.00
+
+28.8×
+
+MSCI
+
+$643.56
+
++12.2%
+
+$46.0bn 9M adjusted × 4/3, $19.45
+
+33.1×
+
+FactSet
+
+$303.12
+
++4.5%
+
+$10.7bn FY Aug 2027 guide, $19.25-19.65
+
+15.6×
+
+LSEG
+
+10,965p
+
++22.5%
+
+≈ £54bn H1 adjusted × 2, 489.8p
+
+22.4×
+
+S&P 500
+
+7,378.44
+
++7.8%
+
+Sources: Yahoo Finance closes; shares outstanding from SEC filing covers (S&P Global 289.9m, Moody’s 172.4m, MSCI 71.5m, FactSet
+35.3m) and, for LSEG, its H1 weighted average of 497m; EPS from company guidance or results as shown, at the midpoint. Andra
+Markets arithmetic.
+
+Exhibit 6. Price to earnings at the close of 23 December 2026 (times)
+Price to earnings
+40.0
+
+growth in
+assets costs
+most
+
+33.1
+28.8
+
+30.0
+
+26.3
+
+22.4
+
+20.0
+
+15.6
+
+10.0
+0.0
+
+MSCI
+
+Moody’s
+
+S&P Global
+
+LSEG
+
+FactSet
+
+Sources: as Exhibit D. Earnings on guidance midpoints (S&P Global, Moody’s, FactSet), nine months annualised (MSCI) and the first
+half doubled (LSEG).
+
+6.0 Our Reading: 2027
+IG 2027:
+$1.9-2.4tn
+forecasts
+
+what would
+change it
+
+Refinancing is the floor
+
+Next year’s ratings revenue starts from a record, but the floor is high. Forecasts for 2027 US
+investment-grade issuance run from $1.9 to $2.4 trillion (Andra Markets 2026-222), the hyperscalers
+have not finished building, and a high-yield and loan market that refinanced little this year has more
+maturities to roll. Index fees depend on markets: a 10% fall in equities would cut MSCI’s and S&P’s
+asset-linked fees by roughly as much, a quarter or so later. The AI risk is real but slow, and so far it
+shows in prices paid for screens rather than in renewals. Our central case is 6-8% growth in revenue
+for the group in 2027, as in 2026. We prefer S&P Global, for ratings, indices and a possible separation
+of Capital IQ at 26 times, and FactSet at 16 times as the cheapest bet that AI adds to data rather than
+replaces it; MSCI at 33 times needs markets to keep rising, and Moody’s needs issuance to.
+Two things would change this reading. An AI agent that a large bank adopts in place of its data
+terminals, rather than alongside them, would show first in FactSet’s renewals and LSEG’s Workspace
+numbers, and would make FactSet’s low multiple a trap rather than a bargain. And a sharp fall in
+equities, or a pause in data-centre borrowing, would hit the two strongest lines of 2026 at once:
+MSCI’s and S&P’s asset-linked fees and investment-grade ratings. The ratings and index franchises are
+toll roads; the toll depends on the traffic.
+
+7.0 What Is New Since Our Earlier Reports
+LSEG guide
+6.5-7.5% →
+≥ 8.0%
+
+risk: agents
+cut seats
+
+Guidance moved up
+
+Our exchanges report (Andra Markets 2026-323) noted that MSCI rose and S&P Global fell this year
+and that LSEG’s FTSE Russell outgrew its data arm; this report adds the ratings side and the AI test.
+Since then FactSet’s first fiscal quarter, published on 17 December, showed subscriptions accelerating
+to 7.0% and earnings up 16.4%, and the shares closed at $303.12, 12% below their November high.
+The ETF report (2026-361) found that each dollar pays less; MSCI’s falling fee confirms it. And the
+guidance table below shows that every forecast that changed this year went up, once Mobility is taken
+out of S&P’s.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RATINGS AND INDEX FIRMS IN 2026
+
+5 OF 6
+
+FDS
+17 Dec
+
+Exhibit E. Full-year guidance through 2026
+
+Company
+
+Measure
+
+First guide
+
+Latest guide Date
+
+S&P Global
+
+Organic revenue growth
+
+6.0-8.0%
+
+7.5-8.5% 27 Oct
+
+S&P Global
+
+Adjusted EPS*
+
+$19.40-19.65
+
+$17.70-17.95 27 Oct
+
+Moody’s
+
+Adjusted EPS
+
+n.a.
+
+$16.50-17.00 21 Oct, reaffirmed
+
+Moody’s
+
+MIS revenue growth
+
+n.a.
+
+high single digits 21 Oct, reaffirmed
+
+LSEG
+
+Organic income growth
+
+6.5-7.5%
+
+FactSet (FY Aug 2027)
+
+Organic ASV growth
+
+5.0-6.5%
+
+at least 8.0% 22 Oct
+5.0-6.5% 17 Dec, reaffirmed
+
+Sources: S&P Global releases of 10 February and 27 October; Moody’s release of 21 October; FactSet release of 17 December (SEC
+EDGAR); LSEG H1 interim report (30 July) and Q3 update (22 October, via press, secondary). *The February guide included Mobility,
+spun off on 1 July; the October guide is for continuing operations, so the two are not comparable.
+
+Exhibit F. Three cases for 2027
+
+Case
+
+Revenue growth
+
+Odds What it takes
+
+Best placed
+
+Weak
+
+2-5%
+
+25% issuance −15%, equities fall, seat cuts
+
+LSEG (Markets), FactSet (cheap)
+
+Central
+
+6-8%
+
+50% IG issuance near 2026, flat markets
+
+S&P Global, FactSet
+
+Strong
+
+9-12%
+
+25% rate cuts reopen high yield; ETF boom
+
+Moody’s, MSCI
+
+Source: Andra Markets estimates. Growth is for the five companies’ combined revenue, organic.
+
+Exhibit G. What to watch
+
+When
+
+Event
+
+Why it matters
+
+15 Jan
+
+S&P Global December billed issuance
+
+how 2026 closed, January pace
+
+Late Jan
+
+MSCI fourth quarter
+
+asset-based fees, retention
+
+Late Jan
+
+Federal Reserve’s first 2027 meeting
+
+rates and the high-yield calendar
+
+Feb
+
+S&P Global and Moody’s results; 2027 guidance
+
+issuance and AI in the guide
+
+Late Feb
+
+LSEG full-year results
+
+2027 guide, Octus, buybacks
+
+Mar
+
+FactSet second fiscal quarter
+
+ASV growth against 5.0-6.5% guide
+
+Any time
+
+Capital IQ review outcome
+
+sale or spin-off of S&P’s data unit
+
+Sources: S&P Global monthly data release practice; company calendars; Andra Markets. Results dates are the companies’ usual months
+and are not yet confirmed.
+
+reading: ai sold the bonds and frightened the shares. prefer s&p global
+and factset; msci needs markets, moody’s needs issuance
+Methodology and Source Notes
+Method. Company figures are from S&P Global, Moody’s, MSCI and FactSet releases and Forms 10-Q and 10-K on SEC EDGAR,
+and from LSEG’s H1 2026 interim report. Secondary, not checked against the original: LSEG’s third-quarter trading update (divisional
+growth, guidance, buybacks, AI search users, via press summaries), the Octus price, the US investment-grade issuance total and
+hyperscaler figure (LSEG and Fitch via Andra Markets 2026-222), ETF inflows (FactSet via 2026-361) and Thomson Reuters’ fall on
+3 February (via 2026-185). Share prices are Yahoo Finance closes to 23 December, price only; S&P Global’s history is adjusted by
+Yahoo for the Mobility spin-off. Price to earnings uses guidance midpoints where given and annualised results otherwise. LSEG’s
+market value is approximate. The cases in Exhibit F are our judgement. Data as of 24 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. S&P Global, Moody’s, MSCI and FactSet (SEC EDGAR); LSEG; Hargreaves Lansdown; Yahoo Finance; Andra
+Markets 2026-185, 2026-222, 2026-223, 2026-323 and 2026-361.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RATINGS AND INDEX FIRMS IN 2026
+
+6 OF 6

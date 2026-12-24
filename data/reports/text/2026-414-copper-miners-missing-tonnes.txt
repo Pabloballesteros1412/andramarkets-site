@@ -1,0 +1,1106 @@
+Andra Markets · Global Markets Research
+Equities · Copper Miners
+
+Thematic Research
+Report No. 2026-414 · Thursday, 24 December 2026
+
+Equities · Copper miners, closes of Wednesday 23 December
+
+The Copper Miners in 2026:
+Record Prices, Missing Tonnes,
+and Shares That Gave It Back
+Copper averaged a record $13,410 a tonne this year and the six miners in this report sold
+their third-quarter metal for $6.12 to $6.79 a pound. Yet their shares are flat to down 61%
+on the year, because the mines produced less, diesel cost more and the price has fallen 16%
+below the third-quarter average. This report covers prices, supply, tariffs, costs and byproducts, results, the Anglo-Teck merger and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. LME cash copper settled at $11,843 a tonne on Wednesday 23 December, 5.3%
+
+spot 16%
+below the Q3
+average
+
+lower this year and 20.2% below its August record, yet its 2026 average is 34.8% above 2025’s. The
+miners booked the average and are priced on the exit. Freeport-McMoRan, Southern Copper and Teck
+are up 1.5% to 4.2% in dollars, Antofagasta is down 11.7% in London, First Quantum 23.9% and
+Ivanhoe 60.5% in Toronto. Volume decided the spread: Freeport mined 17% less copper in nine
+months after Grasberg, Ivanhoe cut Kamoa-Kakula twice, Cobre Panamá still waits for a decision, and
+a strike has run at Highland Valley since 24 October. Costs net of by-products range from Southern
+Copper’s 9 cents a pound to Ivanhoe’s $3.00. At today’s price the third-quarter margin falls by 16% to
+26%. Our reading: own Freeport, whose volumes return in 2027, and Teck, the cheapest on earnings
+with the Anglo merger priced as done; Southern Copper is the best business but fully valued, and we
+would wait on Ivanhoe and First Quantum.
+LME cash copper, 2026
+
+Freeport unit net cash
+
+Kamoa-Kakula 2027 guide
+
+Teck against Anglo terms
+
+−5.3%
+
+cost
+
+300-350kt
+
++1.0%
+
+cut from 380-420kt on 3
+Nov; 2026 ≈ 290kt
+
+$48.67 v 1.3301 Anglo
+shares less $4.19 dividend
+
+$11,843/t on 23 Dec; 2026
+average $13,410, +34.8%
+
+$1.68
+per lb, Q4 guide; $2.07 in
+Q3; $1.40 a year ago
+
+2026 avg
+$13,410,
++34.8%
+
+Teck ≈ Anglo
+terms: no deal
+discount
+
+Exhibit 1. The copper miners’ fund and LME copper since January 2025 (2 January 2025 = 100; lower panel: COPX
+relative to copper, %)
+COPPER MINERS, COPX (R1) 159
+
+miners led
+the metal until
+February
+
+LME COPPER, CASH (R1) 136
+
+2026: −14.8% and −5.3%
+
+2025: COPX +88%, LME +44%
+
+250
+200
+159
+150
+136
+
+100
+
+COPX relative to LME copper (%)
+
+relative:
++62.7% on
+25 Feb, now
++16.5%
+
+50
+
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+YAHOO FINANCE; LME VIA WESTMETALL, DAILY, 02JAN2025-23DEC2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of the Global X Copper Miners ETF (COPX), price only; LME official cash settlement via
+Westmetall; days on which both traded, 2 January 2025 to 23 December 2026. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COPPER MINERS IN 2026
+
+1 OF 6
+
+1.0 The Year in Prices
+Q3 avg
+$14,104;
+Dec $11,993
+
+A record average, a weak exit
+
+The copper price had its best year on record and its worst quarter in a decade. LME cash averaged
+$14,104 a tonne in the third quarter, peaked at $14,850 on 17 August and has averaged $13,335 so far
+in the fourth and $11,993 in December (Andra Markets 2026-271). The miners’ fund, COPX, had
+outrun the metal: on 25 February it stood 62.7% ahead of copper since the start of 2025; it is 16.5%
+ahead now and 14.8% down this year. Southern Copper is up 4.2%, Teck 1.6% and Freeport 1.5%,
+each about a third below its late-summer high. The ones whose mines failed fell furthest: Antofagasta
+is down 11.7%, First Quantum 23.9% and Ivanhoe 60.5%. Since our copper report of 16 December,
+LME copper has recovered 2.9% from its low and Freeport and Southern Copper have gained about
+8%, but Teck has lost 3.9% as its merger partner’s Los Bronces mine was shut.
+
+since 2026-271:
+LME +2.9%,
+FCX +7.8%
+
+Exhibit A. The copper miners, the fund and the metal: closes and returns (local currency; price change only)
+
+Security
+
+23 Dec
+
+2025
+
+2026
+
+2026 high (date)
+
+From high
+
+Southern Copper (SCCO, $)
+
+143.69
+
++61.7%
+
++4.2%
+
+217.52 (25 Aug)
+
+−33.9%
+
+Teck Resources (TECK, $)
+
+48.67
+
++18.2%
+
++1.6%
+
+71.97 (8 Sep)
+
+−32.4%
+
+Freeport-McMoRan (FCX, $)
+
+51.53
+
++33.4%
+
++1.5%
+
+79.91 (25 Aug)
+
+−35.5%
+
+Antofagasta (ANTO, pence)
+
+2,896
+
++106.2%
+
+−11.7%
+
+4,455 (25 Feb)
+
+−35.0%
+
+First Quantum (FM, C$)
+
+27.99
+
++98.6%
+
+−23.9%
+
+48.69 (25 Aug)
+
+−42.5%
+
+Ivanhoe Mines (IVN, C$)
+
+6.16
+
+−8.5%
+
+−60.5%
+
+18.81 (28 Jan)
+
+−67.3%
+
+Global X Copper Miners (COPX, $)
+
+61.19
+
++88.0%
+
+−14.8%
+
+96.45 (27 Aug)
+
+−36.6%
+
+LME copper, cash ($/t)
+
+11,843
+
++43.6%
+
+−5.3%
+
+14,850 (17 Aug)
+
+−20.2%
+
+5.41
+
++41.2%
+
+−3.9%
+
+6.80 (9 Sep)
+
+−20.5%
+
+COMEX copper, front month ($/lb)
+
+Sources: Yahoo Finance daily closes to 23 December 2026 (highs are 2026 closing highs); LME official cash settlement via Westmetall.
+Andra Markets arithmetic.
+
+Exhibit 2. Price return in 2026 to 23 December, copper miners and benchmarks (%, local currency)
++7.8%
+
+S&P 500
+
++4.2%
+
+Southern Copper
+Teck (NYSE)
+
++1.6%
+
+Freeport-McMoRan
+
++1.5%
+−11.7%
+−14.8%
+
+Copper miners ETF (COPX)
+−23.9%
+
+First Quantum (Toronto)
+Ivanhoe Mines (Toronto)
+
+lost tonnes,
+lost value
+
+−5.3%
+
+LME copper, cash
+Antofagasta (London)
+
+−60.5%
+
+−70.0%
+
+−60.0%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; LME cash via Westmetall. Price returns, dividends
+excluded.
+
+2.0 Supply: The Mines That Did Not Deliver
+
+Grasberg, Kamoa-Kakula, Panamá,
+Chile
+
+FCX 9M:
+2,280m lb,
+−16.9%
+
+Five of the six produced less than they planned. Freeport’s Grasberg block cave ran at about 67% of its
+pre-accident milling rate in the third quarter; the company still expects 80% in mid-2027 and close to
+full rates by the end of 2027, and its nine-month copper output fell 16.9%. Ivanhoe now expects about
+290,000 tonnes from Kamoa-Kakula this year and on 3 November it cut 2027 to 300,000-350,000
+tonnes at a cash cost of $2.50-3.00 a pound. First Quantum has processed stockpiled ore at Cobre
+Panamá since April, 13,229 tonnes in the third quarter, but the mine itself is still in care and
+maintenance; a government commission reported in September and on 24 November Panama said the
+company had accepted five conditions for talks on a restart. Chile was the other loss: snow and storms
+hit Antofagasta’s Los Pelambres, Teck’s Carmen de Andacollo and BHP’s Escondida, and
+Antofagasta’s nine-month output fell 8.3%. Only Teck grew, by 22.9%, as Quebrada Blanca ran closer
+to design, and now about 1,200 workers have been on strike at Highland Valley since 24 October.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COPPER MINERS IN 2026
+
+2 OF 6
+
+Kamoa 2027:
+300-350kt
+(was 380-420)
+
+Exhibit B. The year’s disruptions and where they stand at 23 December
+
+Mine (owner)
+
+What happened
+
+Status at 23 Dec
+
+Grasberg (Freeport 48.76%)
+
+mud rush, Sep 2025; mill at ≈ 67% in
+Q3
+
+80% mid-2027; PB1S restart mid2027
+
+Kamoa-Kakula (Ivanhoe 39.6%)
+
+2025 seismic event; slower Kakula
+ramp-up
+
+2026 ≈ 290kt; 2027 guide cut 3 Nov
+
+Cobre Panamá (First Quantum
+90%)
+
+shut since Nov 2023; stockpiles from
+Apr
+
+talks on five conditions (24 Nov)
+
+Highland Valley (Teck)
+
+USW Local 7619 strike from 24 Oct
+
+reduced rates; no deal reported
+
+Los Pelambres (Antofagasta
+60%)
+
+July storm; pipeline and desalination
+works
+
+2026 guide 625-655kt kept
+
+Los Bronces (Anglo American)
+
+leach spill 19 Dec; SMA charges 17 Dec
+
+Sernageomin closure order 23 Dec
+
+Sources: Freeport Q3 2026 release and 2 October update (Form 8-K); Ivanhoe Q3 2026 results (3 November); First Quantum Q3 2026
+MD&A; Teck 6-Ks of 21 and 24 October; Antofagasta Q3 production report (15 October). Panama talks (Mining Weekly), the strike’s
+status (Skillings, 12 December) and Los Bronces (SMM, citing Sernageomin and the SMA) are secondary.
+
+Exhibit 3. Copper production, January to September 2026 against a year earlier (%)
++22.9%
+
+Teck
++3.6%
+
+First Quantum
+−2.9%
+
+Southern Copper
+−8.3%
+
+Antofagasta
+Freeport-McMoRan
+
+−16.9%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Sources: Freeport Q3 2026 release (consolidated, recoverable pounds); Southern Copper Q3 release; Antofagasta Q3 production report;
+Teck Q3 release (Quebrada Blanca and Andacollo at 100%); First Quantum Q3 MD&A (including Cobre Panamá stockpiles). Ivanhoe
+changed its reporting basis in 2026 and is excluded.
+
+3.0 Tariffs, Diesel and By-products
+COMEX $86/t
+over LME
+cash
+
+SCCO by-products
+> its whole
+cost
+
+The US tariff mattered more to the price of copper than to the miners. Refined cathode has been
+exempt since the 50% duty on semi-finished products took effect in August 2025, and the Commerce
+Department’s recommendation of 15% on refined copper from 1 January 2027 still had no decision
+behind it on 23 December; COMEX closed at $5.41 a pound, $86 a tonne over LME cash, against a
+premium of $2,866 in July 2025. Freeport, the only large US producer here, sells its American copper
+on COMEX terms, so it gains most if a duty comes. The larger cost was the Gulf war. Diesel averaged
+$1.40 a litre at First Quantum’s Zambian mines in the third quarter against $0.86 a year earlier;
+Antofagasta raised its 2026 cost guidance before credits to $2.60-2.70 a pound, from $2.40-2.60, on
+fuel and sulphuric acid; Ivanhoe raised its 2027 cash cost guide from $2.10-2.50 to $2.50-3.00.
+Indonesia added one of its own: a 10% duty on refined gold exports that Freeport says conflicts with its
+licence.
+By-products did the rest. Gold, silver and molybdenum were dear for most of the year, and the miners
+deduct them from their copper costs. Southern Copper’s by-product credits rose 30.6% in the third
+quarter and took its cash cost to 9 cents a pound, and to one cent for nine months. Antofagasta’s credits
+were $1.53 a pound in nine months, 38% more than a year earlier; Ivanhoe sells the sulphuric acid
+from its smelter at about $900 a tonne. That cushion is shrinking. Freeport realised $4,273 an ounce for
+its gold in the third quarter; COMEX gold is now $3,619 (Andra Markets 2026-366), and every $100
+costs Freeport about a cent a pound. Its fourth-quarter guide of $1.68 a pound rests on gold sales
+deferred from the third quarter, not on lower costs.
+
+4.0 Costs and Margins
+spot $5.37/lb
+v Q3 avg $6.40
+
+What the price did not tell you
+
+Nine cents to three dollars
+
+The six span the whole cost curve. In the third quarter they realised $6.12 to $6.79 a pound. Their costs
+net of by-products ran from Southern Copper’s $0.09 to Ivanhoe’s $3.00, with Antofagasta at $1.38,
+Teck $1.77, Freeport $2.07 and First Quantum $2.59. LME copper is now $5.37 a pound, 16% below
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COPPER MINERS IN 2026
+
+3 OF 6
+
+diesel $1.40/l
+in Zambia,
+$0.86 a year ago
+
+gold now
+$3,619, −15%
+on FCX’s Q3
+
+the third-quarter average, so holding costs where they were, margins fall by 16% for Southern Copper
+and by 22% to 26% for the rest. Every one of them still earns more than $2.30 a pound before tax,
+which is the floor under the shares; First Quantum’s all-in sustaining cost outside Panama, $4.20, and
+Ivanhoe’s falling grades are the places where a lower price would bite.
+Exhibit 4. Realised copper price and cash cost net of by-products, third quarter of 2026 ($ per pound)
+Realised copper price, Q3
+8.00
+
+Net cash cost, Q3
+
+Q3 margin: $3.12 to $6.31 a pound
+6.79
+
+6.40
+
+6.54
+
+6.41
+
+6.37
+
+LME now
+$5.37
+
+6.12
+
+6.00
+4.00
+2.00
+0.00
+
+1.38
+
+3.00
+
+2.59
+
+2.07
+
+1.77
+
+0.09
+
+Southern Copper
+
+Teck
+
+Antofagasta
+
+Freeport
+
+First Quantum
+
+Ivanhoe
+
+Sources: Freeport Q3 release (unit net cash cost); Southern Copper Q3 release (operating cash cost net of by-products; price is the Q3
+LME average, as it does not report a realised price); Teck Q3 release (net cash unit cost); Antofagasta Q3 report (net cash cost); First
+Quantum Q3 MD&A (C1); Ivanhoe Q3 results (Kamoa-Kakula C1). Antofagasta’s price includes $143.5m of provisional-pricing gains;
+Ivanhoe’s sales were mostly priced early in the quarter.
+
+Exhibit C. Margins at today’s price ($ per pound)
+
+Company
+
+Q3 price
+
+Q3 cost
+
+Q3 margin
+
+2026 cost guide
+
+Margin at $5.37
+
+Change
+
+Southern Copper
+
+6.40
+
+0.09
+
+6.31
+
+n.a.
+
+5.28
+
+−16.3%
+
+Teck
+
+6.41
+
+1.77
+
+4.64
+
+1.80-2.00
+
+3.60
+
+−22.4%
+
+Ivanhoe (Kamoa-Kakula)
+
+6.12
+
+3.00
+
+3.12
+
+2.60-3.00
+
+2.37
+
+−24.0%
+
+Freeport-McMoRan
+
+6.54
+
+2.07
+
+4.47
+
+1.90
+
+3.30
+
+−26.1%
+
+Antofagasta
+
+6.79
+
+1.38
+
+5.41
+
+1.15-1.35
+
+3.99
+
+−26.2%
+
+First Quantum
+
+6.37
+
+2.59
+
+3.78
+
+C1, not given
+
+2.78
+
+−26.4%
+
+Sources: as Exhibit 4; 2026 guidance from the same releases. Margin at $5.37 is LME cash of 23 December less the third-quarter cost,
+before tax and royalties; Andra Markets arithmetic.
+
+5.0 Results
+SCCO EBITDA
+margin 64.7%
+
+Record quarters, falling volumes
+
+The third quarter was the best in the accounts for most of the group. Southern Copper made record net
+income of $1.80 billion, up 62.7%, on sales of $4.70 billion. Freeport earned $1.17 billion, 74% more
+than a year earlier, even though it sold 23% less copper. Teck’s adjusted EBITDA nearly doubled to
+C$2.3 billion and it holds C$6.7 billion of cash, C$1.9 billion more than its debt. First Quantum cut net
+debt to $5.3 billion. Antofagasta reports half-yearly: its first-half EBITDA rose 27% to $2.84 billion,
+but net debt rose to $4.0 billion as it builds the second Centinela concentrator. Capital is moving back
+into the ground: Freeport approved a $4.5 billion expansion of Bagdad on 4 November; Southern
+Copper’s Tía María was half built at the end of September, for first copper in 2028; and Freeport’s
+Indonesian unit refinanced its 2027 notes, which it redeems today.
+Exhibit D. The latest quarter or half (millions, reporting currency)
+
+Company
+
+Period
+
+Revenue
+
+EBITDA*
+
+Net income
+
+Copper output
+
+Net debt (cash)
+
+Southern Copper
+
+Q3
+
+$4,697
+
+$3,040
+
+$1,802
+
+232kt
+
+n.a.
+
+Freeport-McMoRan
+
+Q3
+
+$7,546
+
+$2,353 (op.)
+
+$1,174
+
+832m lb
+
+$5,063
+
+Teck Resources
+
+Q3
+
+C$4,517
+
+C$2,305
+
+C$923 (adj.)
+
+116kt
+
+(C$1,899)
+
+Antofagasta
+
+H1
+
+$4,480
+
+$2,840
+
+86¢/share
+
+285kt
+
+$3,970
+
+First Quantum
+
+Q3
+
+$2,086
+
+$844
+
+$207
+
+109kt
+
+$5,309
+
+Ivanhoe Mines
+
+Q3
+
+n.a.
+
+$241
+
+$45
+
+76kt (100%)
+
+cash $643
+
+Sources: Southern Copper (8-K, 20 October), Freeport (8-K, 27 October) and Teck (6-K, 28 October) releases; Antofagasta H1 2026
+results (13 August) as reported by Mining Weekly and Rio Times; First Quantum Q3 MD&A; Ivanhoe Q3 results. *Adjusted EBITDA as
+each reports it; Freeport’s figure is operating income. Freeport’s net debt is total debt less cash.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COPPER MINERS IN 2026
+
+4 OF 6
+
+FCX: PTFI
+refinanced
+$750m at 6.90%
+
+6.0 The Anglo-Teck Merger and Valuation
+1.3301 Anglo
+shares per
+Teck share
+
+A deal priced as done
+
+The largest deal in the industry is waiting on Beijing. Anglo American and Teck agreed in September
+2025 to merge, 1.3301 Anglo shares for each Teck share, with a $4.19 special dividend to Anglo
+holders before completion. Shareholders and every regulator but China’s SAMR have approved it, and
+Reuters reported on 2 October that SAMR wants commitments on copper concentrate supply to
+Chinese smelters. Both companies still target the original window, which ends in March 2027. The
+market has no doubt: on Wednesday’s closes Teck traded 1.0% above the value of 1.3301 Anglo shares
+net of the dividend, and the gap has stayed within nine points either way since the deal was announced.
+That makes Teck a cheap way into the combined company, since on its own earnings it trades at 9.4
+times, but it also means Teck now moves with Anglo’s problems: both have fallen about 4% since 15
+December on Los Bronces.
+
+China wants
+concentrate
+commitments
+
+Exhibit 5. Teck against the value of its Anglo American exchange terms since the merger was announced ($ per Teck
+share; lower panel: premium or discount, %)
+TECK, NYSE (R1) 49
+
+1.3301 ANGLO LESS DIVIDEND (R1) 48
+80
+70
+60
+50
+49
+48
+40
+30
+5
+
+Teck premium (+) or discount (−) to terms (%)
+
+0
+
+−8.9%
+20 Nov 2025
+
+−5
+Oct 2025
+
+Jan 2026
+
+YAHOO FINANCE, DAILY, 08SEP2025-23DEC2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance closes of Teck (NYSE), Anglo American (London, pence) and sterling; implied value is 1.3301 × (Anglo price in
+dollars − $4.19 special dividend), Andra Markets arithmetic. London and New York close at different times, so single days are noisy.
+
+Exhibit E. The six on today’s prices: value, earnings and payout
+
+Company
+
+Market value
+
+EPS, annualised
+
+P/E
+
+Dividend yield
+
+Net debt (cash)*
+
+Southern Copper
+
+$121bn
+
+$8.11 (9M)
+
+17.7x
+
+3.6% + stock
+
+≈ nil
+
+Freeport-McMoRan
+
+$74bn
+
+$2.93 (9M, adj.)
+
+17.6x
+
+1.2%
+
+$5.1bn
+
+Antofagasta
+
+$37bn
+
+$1.72 (H1)
+
+21.6x
+
+≈ 1.6%
+
+$4.0bn
+
+Teck Resources
+
+$24bn
+
+C$7.40 (9M, adj.)
+
+9.4x
+
+0.7%
+
+(C$1.9bn)
+
+First Quantum
+
+$16bn
+
+$1.16 (Q3, adj.)
+
+16.8x
+
+nil
+
+$5.3bn
+
+Ivanhoe Mines
+
+≈ $6bn
+
+n.m.
+
+n.m.
+
+nil
+
+(cash $0.6bn)
+
+Sources: company releases as Exhibit D; Yahoo Finance closes of 23 December; share counts from SEC cover pages (Freeport, Southern
+Copper) and the companies’ reports (Teck, First Quantum, Antofagasta), Ivanhoe’s about 1.42 billion is our estimate. Dividend yields:
+latest declared rate annualised; Antofagasta’s is the interim doubled. *At 30 September (Antofagasta 30 June): debt less cash, and for
+Southern Copper less $3.2bn of short-term investments; Ivanhoe’s excludes the Kamoa-Kakula joint venture’s debt.
+
+7.0 Our Reading
+prefer FCX,
+TECK
+
+Buy the volumes that come back
+
+Copper miners earn the price times the tonnes, and in 2027 the tonnes matter more. We expect copper
+to average $11,000-12,800 in the first half, around today’s level, against a third-quarter average of
+$14,104, so margins fall by about a quarter. What differs is volume. Freeport’s Grasberg should reach
+80% of capacity by mid-2027 and add hundreds of millions of pounds, at a cost already guided down
+to $1.68; Teck has Quebrada Blanca running nearer design and, at 9.4 times earnings, the cheapest
+route into Anglo Teck. We would own both. Southern Copper is the best business in the industry but at
+17.7 times its record earnings it pays for its by-products, which are falling with gold. Antofagasta, at
+21.6 times with debt rising and flat 2027 volumes, is the most expensive. We would wait on Ivanhoe
+until its March mine plan and on First Quantum until Panama decides. The risk to the view is a copper
+price below $10,500, where the high-cost half of the group stops funding its projects.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COPPER MINERS IN 2026
+
+5 OF 6
+
+risk: copper
+below $10,500
+
+the risks are
+volume risks
+
+What would change the view is volume as much as price. A slip in the Grasberg ramp-up beyond mid2027 would leave Freeport with Indonesian costs and too few Indonesian pounds. A refusal by SAMR
+would leave Teck on its own at 9.4 times earnings with C$1.9 billion of net cash, which we would still
+own. For Southern Copper the test is gold and silver, and a duty on refined copper would lift Freeport
+most.
+Exhibit F. Three cases for the first half of 2027: the LME price and the margins of a low- and a high-cost producer ($)
+
+Freeport
+margin/lb
+
+Ivanhoe
+For the shares
+margin/lb
+
+30%
+
+2.69 (−40%)
+
+1.76 (−44%) projects deferred
+
+11,00012,800
+
+50%
+
+3.33 (−26%)
+
+2.40 (−23%) volume growth
+leads
+
+12,80014,500
+
+20%
+
+4.12 (−8%)
+
+3.19 (+2%) high-cost names
+rally
+
+Case
+
+LME $/t Odds
+
+Stocks keep building
+
+10,00011,000
+
+Range trade
+Stocks fall, China
+restocks
+
+Sources: Andra Markets estimates, consistent with the $10,800-12,500 first-quarter range of 2026-271. Margins at the middle of each
+range less third-quarter 2026 cost, with the change from the third-quarter margin; not forecasts.
+
+Exhibit G. What to watch
+
+Date
+
+Event
+
+Why it matters
+
+By 1 Jan 2027
+
+US decision on a 15% duty on refined copper
+
+COMEX premium; Freeport’s US price
+
+Late Dec-Jan
+
+Los Bronces remediation; Highland Valley talks
+
+Anglo Teck volumes; Teck’s 2027 guide
+
+January
+
+Antofagasta Q4 report: 2027 costs and capex
+
+the cost guide after diesel
+
+Late January
+
+Freeport Q4 results and 2027 guidance
+
+Grasberg ramp-up, gold by-products
+
+Q1 2027
+
+SAMR decision on Anglo Teck; Panama talks
+
+the merger closes; Cobre Panamá’s fate
+
+March 2027
+
+Kamoa-Kakula life-of-mine plan
+
+whether 500ktpa is still the goal
+
+Sources: Commerce Department recommendation as reported by CNBC and ING; Antofagasta Q3 report; Freeport’s usual timetable (not
+yet announced); Anglo American and Teck releases; Ivanhoe Q3 results.
+
+reading: a record price met missing tonnes, and the shares now price
+the exit, not the average. own freeport and teck for the volumes that
+come back; southern copper is fully valued; wait on ivanhoe and first
+quantum
+Methodology and Source Notes
+Method. LME prices are official cash settlements as republished by Westmetall; COMEX and share prices are Yahoo Finance closes
+to 23 December 2026, price only, in local currency. Production, realised prices, unit costs, guidance, results, dividends and debt are
+from Freeport’s and Southern Copper’s 8-K and 10-Q filings and Teck’s 6-Ks on SEC EDGAR, Antofagasta’s Q3 production report,
+First Quantum’s Q3 MD&A and Ivanhoe’s Q3 results and production release. Antofagasta’s H1 2026 financials, the Panama talks, the
+Highland Valley strike’s status, SAMR’s request (Reuters), the Los Bronces orders (SMM) and the tariff’s status are from press reports
+and are secondary. Cost measures differ: Freeport, Teck and Antofagasta report net cash costs, First Quantum and Ivanhoe C1,
+Southern Copper operating cash cost. Margins at today’s price hold costs at third-quarter levels and ignore royalties, taxes and byproduct changes. Ivanhoe’s share count and market value are estimates. The Teck spread compares closes struck hours apart. Data as
+of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. London Metal Exchange via Westmetall; Yahoo Finance; Freeport-McMoRan, Southern Copper and Teck (SEC
+EDGAR); Antofagasta, First Quantum and Ivanhoe Mines (company releases); Reuters; Mining Weekly; Skillings; SMM; CNBC;
+ING; Andra Markets 2026-174, 2026-271, 2026-346 and 2026-366.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COPPER MINERS IN 2026
+
+6 OF 6

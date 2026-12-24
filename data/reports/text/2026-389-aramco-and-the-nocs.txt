@@ -1,0 +1,886 @@
+Andra Markets · Global Markets Research
+Equities · National Oil Companies
+
+Thematic Research
+Report No. 2026-389 · Thursday, 24 December 2026
+
+Sector Review · Saudi Aramco, ADNOC’s listed units, Petrobras and the state producers
+
+Saudi Aramco and the National
+Oil Companies in 2026: Fewer
+Barrels, the Same Dividend
+Brent is up 49% this year and Aramco 10%. The war took more of the Gulf’s barrels than it
+added to their price, OPEC+ has frozen its quotas and the Saudi state is borrowing to
+cover a deficit that Aramco’s dividend now exceeds. This report reads output, the dividend,
+the budget and debt, ADNOC’s listed companies, Petrobras after the election and its new
+plan, and what the state producers are worth.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Saudi Aramco closed Wednesday at SAR 26.30, up 10.4% this year against
+
+dividends >
+FCF
+
+49.0% for Brent at $90.65. The reason is volume: Aramco produced 11.05 million barrels of oil
+equivalent a day in the third quarter against 13.3 million a year earlier, because Hormuz was closed or
+contested, and the kingdom’s output averaged 7.9 million barrels a day to September. Price made up
+the rest: adjusted profit rose 9% to $31.2 billion and the base dividend 3.5% to $21.9 billion a quarter,
+but nine months of dividends, $65.7 billion, exceeded free cash flow of $59.1 billion. The dividend is
+now a fiscal transfer, paid partly with Aramco’s balance sheet. Among the others, ADNOC Logistics
+rose 58.6% on tanker rates and Petrobras, up 33.2% for the year, has fallen 30.1% since the eve of
+Brazil’s runoff despite a new $122 billion plan and a special dividend. We would hold Aramco for its
+5.2% yield, prefer ADNOC Gas, and treat Petrobras as cheap for a reason.
+Saudi Aramco, 2026 to 23
+Dec
+
++10.4%
+SAR 26.30; Brent +49.0%
+
+Aramco output, Q3
+
+Aramco 9M dividends
+
+Saudi deficit, 2026 est.
+
+11.05m
+
+$65.7bn
+
+SAR 245bn
+
+boe a day; 13.3m in Q3
+2025
+
+free cash flow $59.1bn
+
+4.9% of GDP; 2027 budget
+SAR 191bn
+
+Aramco +10%
+Brent +49%
+
+PETR4
+−30% since
+the runoff
+
+Exhibit 1. Saudi Aramco, Petrobras and the Saudi and UAE markets in 2026 (31 December 2025 = 100); Brent below
+($ a barrel)
+ARAMCO 110
+
+PETROBRAS PN 133
+
+MSCI UAE 120
+
+Aramco never
+priced the war
+
+MSCI SAUDI 93
+180
+160
+140
+
+133
+
+120
+120
+110
+
+100
+
+93
+
+Brent, front month ($/bbl)
+
+100
+
+$118.35
+31 Mar
+
+50
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Oct 2026
+Andra Markets
+
+Sources: Yahoo Finance daily closes in local currency (Aramco 2222.SR, Petrobras PETR4.SA) and the iShares MSCI Saudi Arabia
+(KSA) and UAE (UAE) ETFs in dollars, price only; Brent front month (BZ=F) with summer-time dates moved to the exchange day. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ARAMCO AND THE NATIONAL OIL COMPANIES
+
+1 OF 6
+
+1.0 The Year in the Shares
+Petro Rabigh
++89%
+
+State producers trailed the oil
+
+The listed state producers had a weaker war than the private majors. Aramco rose 10.4% and the MSCI
+Saudi index fund fell 7.2%, against 49.0% for Brent and 32.3% for Exxon. The Gulf companies that
+gained most were those paid by the disruption rather than by the barrel: Petro Rabigh, the Aramcocontrolled refiner, rose 89.3% on margins, and ADNOC Logistics and Services 58.6% on tanker rates.
+Petrobras rose 33.2% in São Paulo but is 30.1% below its close before the 25 October runoff that reelected Lula (2026-199). In Asia PetroChina rose 15.8% and CNOOC 3.7%, while India’s ONGC,
+which sells crude at state-set prices, fell 9.4%. Since 14 December, when Brent was $84.78 (2026255), Brent has risen 6.9% and Aramco has slipped 0.5%. Where the state sets the volume or the price,
+the shareholder did not get the war.
+
+Exxon
++32%
+
+Exhibit 2. Change in share price in 2026 to 23 December: national oil companies, Gulf markets and Brent (%)
+Petro Rabigh
+ADNOC Logistics & Services
+Brent, front month
+Petrobras PN
+Ecopetrol (ADR)
+MSCI UAE (ETF)
+PetroChina
+Saudi Aramco
+ADNOC Drilling
+YPF (ADR)
+ADNOC Gas
+CNOOC
+ADNOC Distribution
+Sinopec
+SABIC
+MSCI Saudi Arabia (ETF)
+ONGC
+Saudi Aramco Refineries (SASREF)
+
++89.3%
++58.6%
++49.0%
+
+paid by the
+disruption
+
++33.2%
++23.8%
++19.9%
++15.8%
++10.4%
++9.6%
++4.0%
++3.9%
++3.7%
++1.5%
+−0.4%
+−5.1%
+−7.2%
+−9.4%
+−14.4%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
++100.0%
+
+Sources: Yahoo Finance closes, price only, local currency (Ecopetrol and YPF New York ADRs; KSA and UAE iShares ETFs in dollars);
+ADNOC units from stockanalysis.com daily history (Abu Dhabi Securities Exchange), 31 December 2025 to 23 December 2026. Andra
+Markets arithmetic.
+
+2.0 Output Under OPEC+
+liquids
+10.8 → 8.7m
+
+The barrels are coming back
+
+For Aramco the war was a volume shock. Its liquids output fell to 8.7 million barrels a day in the third
+quarter from 10.8 million a year earlier and total hydrocarbons to 11.05 million from 13.3 million, as
+reported from its interim report, because exports had to leave through the East-West pipeline to the Red
+Sea; Aramco says preliminary engineering has begun to lift that line from 7 to 10 million barrels a day.
+The recovery has started: OPEC’s secondary sources put Saudi output at 9.50 million barrels a day in
+November, 308,000 more than in October (2026-255). OPEC+ will not stand in the way. The UAE left
+OPEC and OPEC+ on 1 May, and on 29 November the remaining 21 members kept first-quarter targets
+unchanged and put off 2027 quotas to June while they dispute a capacity audit (2026-150). Aramco’s
+profit in 2027 depends more on getting its barrels out than on the price it gets for them, and the EIA
+expects Brent to average $85.
+
+Nov: 9.50
+mb/d
+
+Exhibit 3. Aramco’s output and realised price, third quarter 2025 and 2026 (million barrels a day; $ a barrel)
+Q3 2025
+15.0
+
+−17% barrels,
++36% price
+
+Q3 2026
+
+13.3
+11.1
+
+10.0
+
+10.8
+
+9.5
+
+8.7
+7.0
+
+5.0
+
+0.0
+
+Hydrocarbons, m boe/d
+
+Liquids, m b/d
+
+Realised crude, $/bbl ÷ 10
+
+Sources: Aramco third-quarter 2026 interim report as reported by Reuters via Zawya (production, realised price); Aramco release of 3
+November 2026. Andra Markets presentation.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ARAMCO AND THE NATIONAL OIL COMPANIES
+
+2 OF 6
+
+3.0 Aramco’s Results and Dividend
+downstream
++234%
+
+Paid in full, partly on credit
+
+Price and refining covered most of the lost volume. Aramco’s realised crude price was $95.2 a barrel in
+the third quarter against $70.1, and its downstream arm earned $10.3 billion of adjusted EBIT,
+234% more, as Gulf refineries outside the conflict zone captured the margins the war created. Adjusted
+net income rose 9% to $31.2 billion; reported profit of $36.3 billion includes the gain on selling its
+stake in Malaysia’s PRefChem to Petronas. Operating cash flow was $38.7 billion and free cash flow
+$28.2 billion, both higher than a year ago, and the board declared a base dividend of $21.9 billion for
+the quarter, 3.5% more. Over nine months, though, the dividend of $65.7 billion exceeded free cash
+flow of $59.1 billion after $35.8 billion of capital spending, and Aramco borrowed $4 billion in
+January on books of more than $21 billion. Gearing is still only 5.5%. Aramco can pay this dividend
+for years; it cannot raise it much without the barrels back.
+
+gearing
+6.2% → 5.5%
+
+Exhibit A. Saudi Aramco, third quarter and first nine months of 2026 ($ billion unless stated)
+
+Measure
+
+Q3 2026
+
+Q3 2025
+
+Change
+
+9M 2026
+
+Net income
+
+36.3
+
+27.0
+
++34.5%
+
+101.5
+
+Adjusted net income
+
+31.2
+
+28.6
+
++9.1%
+
+98.4
+
+Operating cash flow
+
+38.7
+
+36.1
+
++7.2%
+
+94.9
+
+Free cash flow
+
+28.2
+
+23.6
+
++19.5%
+
+59.1
+
+Base dividend declared / paid
+
+21.9
+
+21.2
+
++3.5%
+
+65.7 paid
+
+Realised crude price ($/bbl)
+
+95.2
+
+70.1
+
++35.8%
+
+—
+
+Gearing (%)
+
+5.5
+
+6.2 (30 Jun)
+
+Sources: Aramco third-quarter 2026 release (3 November 2026; adjusted income, cash flow, dividend, gearing); Arab News (net income,
+nine-month figures, capital spending of $35.8bn); Reuters via Zawya (realised price); Andra Markets 2026-255 (nine-month dividends
+paid). Q3 2025 net income and dividend are implied by the reported changes; nine-month operating cash flow is free cash flow plus
+capital spending.
+
+4.0 The Saudi Budget and Its Borrowing
+deficit
+SAR 245bn
+
+The dividend exceeds the deficit
+
+The state needs the dividend more than ever. The Ministry of Finance expects a 2026 deficit of
+SAR 245 billion, 4.9% of GDP, against SAR 165 billion budgeted, and SAR 191 billion in 2027, with
+public debt rising to 35.9% of GDP and financing costs to SAR 93 billion (2026-255). It raised about
+SAR 298 billion to September, including $11.5 billion abroad in January and $3.25 billion of sukuk in
+September, and the debt office closed its December riyal sukuk round on 16 December at SAR 6.2
+billion, smaller than the SAR 7.0 billion of December 2025. The 2027 borrowing plan is due in early
+January. Aramco’s base dividend, $87.6 billion a year, is about SAR 329 billion, and the government
+and the Public Investment Fund own about 97.5% of the company. The dividend alone is larger than
+this year’s deficit, which is why the board will not cut it even when free cash flow falls short.
+
+Dec sukuk:
+SAR 6.2bn
+
+Exhibit 4. Aramco’s dividend and the Saudi state’s needs in 2026 (SAR billion)
+329
+
+321
+
+300
+
+SAR 321bn
+to the state
+
+297
+245
+
+200
+
+100
+
+0
+
+71
+
+Aramco base dividend of which state and PIF
+
+Financing need
+
+Budget deficit
+
+Interest bill
+
+Sources: Aramco (base dividend of $21.9bn a quarter, annualised at SAR 3.75); Ministry of Finance, Budget Statement FY 2027 (deficit,
+financing need of SAR 297bn including principal, financing expenses), as cited in Andra Markets 2026-255. Ownership share is Aramco’s
+published shareholder structure, not verified for this report.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ARAMCO AND THE NATIONAL OIL COMPANIES
+
+3 OF 6
+
+5.0 ADNOC’s Listed Units
+L&S profit
++321%
+
+Abu Dhabi outside OPEC
+
+Abu Dhabi took a different route. Outside OPEC since May, it sells its parent’s output through a family
+of listed subsidiaries, and the market paid for the ones the war helped. ADNOC Logistics and Services
+earned $887 million in the third quarter, 321% more than a year earlier, on revenue up 149% as attacks
+took close to 40% of effective tanker capacity out of the market, and it has raised its 2026 guidance
+four times. ADNOC Gas doubled its net income from the second quarter to $1.34 billion and now
+expects at least $4 billion for the year; its shares are up 3.9% after falling to AED 3.12 in late October.
+ADNOC Drilling earned $1.07 billion in nine months and is up 9.6%; ADNOC Distribution, the fuel
+retailer, 1.5%. The MSCI UAE fund is up 19.9% and set its high on 14 December. The UAE’s exit
+from OPEC lets its companies grow without a quota, and ADNOC Gas is the one priced for it least.
+
+Gas: ≥ $4bn
+in 2026
+
+Exhibit B. ADNOC’s listed oil and gas companies at the close of 23 December 2026
+
+Company
+
+Price,
+AED
+
+2026
+
+ADNOC Gas
+
+3.69
+
++3.9%
+
+$77bn Q3 NI $1.34bn; 2026 ≥
+$4bn
+
+18.2x
+
+4.9%
+
+ADNOC Drilling
+
+5.85
+
++9.6%
+
+$25bn 9M NI $1.07bn
+
+17.6x
+
+5.5%
+
+ADNOC Logistics &
+Services
+
+9.39 +58.6%
+
+$19bn Q3 NI $887m (+321%)
+
+8.7x
+
+1.4%
+
+ADNOC Distribution
+
+3.96
+
+$13bn —
+
+13.9x
+
+5.3%
+
++1.5%
+
+Market
+Latest results
+value
+
+P/E Yield
+
+Sources: stockanalysis.com (ADX closes, shares outstanding, trailing P/E and annual dividends of AED 0.18, 0.32, 0.13 and 0.21);
+company results as reported by World Oil, WAM and Gulf News (October–November 2026). Market values at AED 3.6725 to the dollar.
+Secondary sources throughout; Andra Markets arithmetic.
+
+6.0 Petrobras and the Others
+BP 2027–31:
+$122bn
+
+Cheap, and political
+
+Petrobras had the best operations and the worst politics. Its third-quarter net income was $7.74 billion,
+and $9.3 billion excluding one-offs, 78% more than a year earlier, on free cash flow of $6.6 billion and
+net debt down to $57.8 billion; it raised 2026 production guidance to 3.3–3.4 million barrels of oil
+equivalent a day from 3.1 million. On 23 November it approved a 2027–2031 plan with $122 billion of
+capital spending, oil output of 2.9 million barrels a day and production costs of $31 a barrel, and an
+extraordinary dividend of R$15.6 billion, paid yesterday, on top of R$15.3 billion for the third quarter.
+Yet the shares are 30.1% below their close before the runoff. Investors fear what they saw in 2023: the
+company has extended to June 2027 the period over which its fuel-pricing strategy is judged, and on 14
+December it received R$9.7 billion from the government’s diesel and gasoline subsidy schemes. The
+plan also leans further into Brazil’s own fuel: in the past month Petrobras agreed to buy 42% of a cornethanol producer, Neomille, took back full control of the Tartaruga Verde field and ordered the P-88
+platform for Albacora, which is expected to add about 400 million barrels. Petrobras is paying out as if
+prices were free, and priced as if they will not be.
+Exhibit C. Other state-controlled producers at the close of 23 December 2026
+
+Company
+
+State
+
+Price
+
+2026
+
+Since 30 Oct Note
+
+Petrobras (PN)
+
+Brazil
+
+R$41.04
+
++33.2%
+
+−22.1% market value ≈ $100bn
+
+PetroChina
+
+China
+
+HK$9.70
+
++15.8%
+
+−10.4% H shares; high 30 Apr
+
+CNOOC
+
+China
+
+HK$22.06
+
++3.7%
+
+−10.7% high 23 Mar
+
+Ecopetrol (ADR)
+
+Colombia
+
+$12.40
+
++23.8%
+
+−27.9% high 15 Sep
+
+YPF (ADR)
+
+Argentina
+
+$37.59
+
++4.0%
+
+−20.0% +9.9% since 14 Dec
+
+ONGC
+
+India
+
+₹217.89
+
+−9.4%
+
+−3.3% state-set crude price
+
+Orlen
+
+Poland
+
+zł124.62
+
++29.7%
+
+−14.9% refiner; high 14 Sep
+
+Sources: Yahoo Finance closes, price only; Petrobras third-quarter 2026 results and Material Facts (Forms 6-K, 10 November to 23
+December 2026). Petrobras market value from 7.44bn common shares at R$46.35 and 5.45bn preferred at R$41.04, at R$5.66 to the
+dollar (Andra Markets arithmetic; share split not verified for this report).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ARAMCO AND THE NATIONAL OIL COMPANIES
+
+4 OF 6
+
+R$15.6bn
+extra, 23 Dec
+
+Exhibit 6. Petrobras preferred shares, the Ibovespa and Brent around Brazil’s runoff (23 October 2026 = 100)
+Petrobras PN
+100
+
+Ibovespa
+
+Brent
+
+oil explains
+most of it
+
+runoff, 25 Oct
+
+90
+
+80
+
+81
+78
+
+70
+
+70
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+Source: Yahoo Finance daily closes (PETR4.SA, ^BVSP, BZ=F with summer-time dates moved to the exchange day), 1 September to 23
+December 2026, price only; Petrobras went ex-dividend on 8 December. Andra Markets arithmetic.
+
+PETR4 −30%
+Brent −22%
+
+The election discount is smaller than it looks. From the last close before the runoff, on 23 October,
+Petrobras’s preferred shares have fallen 30.1%, the Ibovespa 18.6% and Brent 22.3%, because the oil
+price peaked the same week. On that arithmetic the political penalty is about eight points, and part of
+that is the R$1.21 special dividend the shares went ex on 8 December. Most of what Petrobras lost
+since October, it lost to the oil price.
+
+7.0 Valuation
+Aramco
+$1.70tn
+
+Paid for the yield
+
+Aramco is worth about $1.70 trillion, more than Exxon, Chevron, Shell, TotalEnergies and BP
+together. It trades at about 14 times the past four quarters of profit and 12.9 times nine months
+annualised, close to Shell’s 2025 multiple, and yields 5.2% on its base dividend: investors price it as a
+sovereign bond with an oil option, paid quarterly by a state that cannot afford to cut it. ADNOC Gas
+and Drilling trade at 18 times with yields near 5%, a premium for long contracts with their parent.
+Petrobras trades at about 3 times nine-month profit annualised and yields about 9%, which prices a
+high chance that the state takes more of the cash through fuel prices or spending. The cheapest state oil
+company is the one investors trust least to keep paying.
+
+PBR 3x
+earnings
+
+Exhibit 5. Dividend yield at the close of 23 December 2026: national oil companies against the majors (%)
+
+5.5%
+
+ADNOC Drilling
+ADNOC Distribution
+
+5.3%
+
+Saudi Aramco
+
+5.2%
+
+ADNOC Gas
+
+4.9%
+
+BP
+
+4.8%
+4.6%
+
+TotalEnergies
+3.4%
+
+Chevron
+
+3.2%
+
+Shell
+
+2.7%
+
+ExxonMobil
+0.0%
+
+Aramco
+above all majors
+
+9.4%
+
+Petrobras
+
+2.0%
+
+4.0%
+
+6.0%
+
+8.0%
+
+10.0%
+
+Sources: Aramco (base dividend annualised, 241.91bn shares from stockanalysis.com); stockanalysis.com (ADNOC units’ annual
+dividends; Petrobras trailing $1.54 a share); latest declared quarterly dividends of BP, Shell and TotalEnergies annualised over 23
+December closes; Exxon and Chevron as in Andra Markets 2026-320. Petrobras’s yield includes extraordinary payments. Andra Markets
+arithmetic.
+
+Exhibit E. Three paths for 2027 and what each does to the state producers
+
+Path
+
+Brent; Saudi output
+
+Odds Gains
+
+Loses
+
+Peace holds
+
+$75–85; 10 mb/d
+
+45% Aramco, ADNOC Gas
+
+ADNOC L&S, Petrobras
+
+Uneasy truce
+
+$85–95; 9.5 mb/d
+
+35% Petrobras, ADNOC Drilling
+
+Saudi budget
+
+New Gulf attacks
+
+$100+; volume lost
+
+20% Petrobras, ADNOC L&S
+
+Aramco, Riyadh
+
+Source: Andra Markets Equity Research Desk; odds are the desk’s judgement, not market pricing. EIA 2027 Brent forecast of $85 as cited
+in Andra Markets 2026-255.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ARAMCO AND THE NATIONAL OIL COMPANIES
+
+5 OF 6
+
+8.0 What to Watch
+
+Barrels, borrowing, the dividend
+
+Exhibit D. The calendar for the national oil companies
+
+Date
+
+Event
+
+Why it matters
+
+Early Jan
+
+Saudi 2027 annual borrowing plan
+
+size and foreign share
+
+12 Jan 2027
+
+EIA Short-Term Energy Outlook
+
+Middle East shut-ins; 2027 Brent
+
+Mid-January
+
+OPEC Monthly Oil Market Report
+
+Saudi output toward 10 mb/d
+
+Feb–Mar
+
+ADNOC units’ and Petrobras’s Q4
+
+2027 dividends; fuel prices
+
+March 2027
+
+Aramco full-year results
+
+2027 dividend; capital spending
+
+June 2027
+
+OPEC+ 2027 quotas; Petrobras review
+
+capacity audit; fuel prices
+
+Sources: EIA release schedule; Petrobras Material Fact of 22 December 2026; OPEC+ statement of 29 November (Andra Markets 2026150, 2026-255). Dates marked early, mid or by month are the usual timing, not announced dates.
+
+9.0 Our Reading
+hold Aramco
+
+two risks
+
+Hold the yield, buy the barrels back
+
+What is new since our Gulf review of 15 December (2026-255) is a war premium that returned without
+helping Aramco, a smaller December sukuk round, and a Petrobras plan and special dividend that the
+market did not reward. We would hold Aramco for a dividend the state cannot afford to cut and the
+recovery in volume that 2027 should bring, but not buy more before the March results show whether
+free cash flow covers it at $85 Brent. ADNOC Gas is our preference in the Gulf: a doubling of
+quarterly profit, a 4.9% yield and a parent outside the quota. ADNOC Logistics has priced a shipping
+windfall that will fade with peace. Petrobras is the cheapest company in this report and the most
+exposed to its owner; we would wait for June’s pricing review before buying. Across the group the
+lesson of 2026 is the same: the war raised the price of oil and lowered the share of it that reached
+minority shareholders, because states took it through lost volume, subsidies or tax. The private majors
+kept more of the windfall, and the market priced them accordingly.
+A durable peace would bring Saudi output back toward 10 million barrels a day and lift Aramco’s cash
+flow faster than the price falls; new attacks on Gulf routes would help Brent and hurt Saudi volume, as
+in 2026, and a larger 2027 borrowing plan in January would tell us the state expects less from Aramco
+than we do. For the state producers the barrel count matters more than the barrel price.
+
+reading: the war cut the gulf’s barrels and kept the dividend. hold
+aramco for the yield, prefer adnoc gas, petrobras is cheap for a reason
+Methodology and Source Notes
+Method. This report uses Aramco’s third-quarter 2026 release, its January 2026 bond announcement, Petrobras’s third-quarter results,
+Business Plan 2027–2031 and Material Facts (Forms 6-K via SEC EDGAR), the Ministry of Finance’s notice on the December 2026
+sukuk round and its FY 2027 budget statement as summarised in Andra Markets 2026-255. Prices are Yahoo Finance daily closes to 23
+December 2026, price only, with Brent dates in summer time moved to the exchange day. Secondary: Aramco’s production, realised
+price, net income and nine-month figures (Reuters via Zawya, Arab News); ADNOC prices, share counts, multiples and dividends
+(stockanalysis.com) and results (World Oil, WAM, Gulf News); Aramco’s share count, trailing profit and ownership; Petrobras’s
+trailing dividend and its common and preferred share split. Multiples and yields are Andra Markets arithmetic, not consensus. Data as
+of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. Saudi Aramco; Ministry of Finance, Saudi Arabia; Petrobras (SEC EDGAR); OPEC; Yahoo Finance;
+stockanalysis.com; Reuters; Arab News; World Oil; WAM; Gulf News; Andra Markets 2026-150, 2026-199, 2026-255 and 2026-320.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ARAMCO AND THE NATIONAL OIL COMPANIES
+
+6 OF 6
+
+prefer
+ADNOC Gas

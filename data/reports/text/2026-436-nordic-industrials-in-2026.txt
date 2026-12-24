@@ -1,0 +1,1061 @@
+Andra Markets · Global Markets Research
+Equities · Nordic industrials
+
+Thematic Research
+Report No. 2026-436 · Thursday, 24 December 2026
+
+Sector Review · Atlas Copco, ABB, Sandvik, Volvo, Kone, Wärtsilä, Epiroc and Assa Abloy, closes of Wednesday
+23 December
+
+Nordic Industrials in 2026: The
+Orders Came Back, the Krona
+Kept Some of the Gain
+ABB’s orders rose 40% in the third quarter, Atlas Copco’s 29% and Wärtsilä’s 33%, on
+data centres, chips and mines. Five of the eight beat the Stockholm market. This report
+covers orders, the krona, tariffs, mining and data centres, results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Nordic engineers had a better year in their order books than in their share
+
+Wärtsilä
+−11.8%,
+Kone +0.6%
+
+prices. In the third quarter ABB took $12.1 billion of orders, 40% more than a year earlier; Atlas
+Copco’s rose 29% on vacuum pumps for chip plants, Wärtsilä’s energy orders doubled on engines for
+data centres and Volvo’s truck orders rose 26%. Five of the eight rose 14-19% in their own currencies,
+against 13.0% for the Stockholm all-share index; Kone is flat as it waits to merge with TK Elevator
+and Wärtsilä is down 11.8%. A strong krona cut translated orders until the autumn. We prefer Volvo at
+18 times trailing earnings and Sandvik at 22 to Atlas Copco at 34.
+ABB orders, third
+quarter
+
+Wärtsilä Energy orders,
+Q3
+
+$12.1bn
+
++121%
+
++40%; book-to-bill 1.24;
+backlog $32.3bn
+
+€1,421m; 1,147 MW, from
+569 MW
+
+Euro in kronor, 23 Dec
+
+Median trailing P/E of
+
+11.246
+
+the eight
+
+low 10.512 on 4 Feb;
+krona −3.9% in 2026
+
+28.0x
+
+ATLAS COPCO (R1) 118
+
+SANDVIK (R1) 116
+
+WÄRTSILÄ (R1) 88
+
+OMXSPI (R1) 113
+
+ABB CHF 88.56, 22 Jun
+
+140
+120
+118
+116
+113
+100
+88
+
+80
+5%
+
+Euro in kronor, % change in 2026
+
+krona strongest
+4 Feb, weakest
+17 Dec
+
+0%
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 30DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (ATCO-A.ST, ABBN.SW in Swiss francs, SAND.ST, WRT1V.HE in euros, ^OMXSPI; EURSEK=X), 30
+December 2025 to 23 December 2026. Price returns in local currency. Andra Markets arithmetic.
+
+1.0 Orders: The Third Quarter Turned
+Atlas vacuum
++87%
+
+Book-to-bill above 1
+
+All eight reported more orders in the third quarter than a year earlier, and five by a fifth or more.
+ABB’s orders rose 40% to $12.1 billion, comparable growth was the same, the book-to-bill ratio was
+1.24 and the backlog reached $32.3 billion, 35% up; Electrification orders rose 70% and 117% in the
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Volvo 18x
+Atlas 34x
+
+Volvo 18.4x; Atlas Copco
+34.5x
+
+Exhibit 1. ABB, Atlas Copco, Sandvik, Wärtsilä and the Stockholm market in 2026 (30 Dec 2025 = 100); below, the
+euro in kronor (% change)
+ABB (R1) 118
+
+ABB orders
++40%
+
+NORDIC INDUSTRIALS IN 2026
+
+1 OF 6
+
+ABB +49.5%
+at its high,
++18.4% now
+
+Americas, and orders from data centres rose by triple digits. Atlas Copco took SEK 52.3 billion, 29%
+more and 25% organically, with North America and Asia each up 39%; Vacuum Technique orders rose
+87% on semiconductors, while compressors grew 6%. Sandvik’s orders rose 17% organically,
+machining 33% as customers bought ahead of tungsten price rises. Wärtsilä’s rose 41% organically and
+its book-to-bill was 1.59. Volvo booked 46,918 trucks, 26% more, with Europe up 22% and North
+America 18%. Epiroc’s orders rose 12% organically. The laggards were the buildings names: Kone’s
+orders rose 5.5% at comparable rates as China fell again, and Assa Abloy’s organic sales grew 4%.
+Atlas Copco expects customer activity to stay at the current level, the only one to guide orders at all.
+
+Kone China
+still falling
+
+Exhibit A. Orders in the third quarter of 2026
+
+Company
+
+Organic Book-to-bill or backlog
+
+Driver
+
++40%
+
++40%* 1.24; backlog $32.3bn
+
+Electrification +70%
+
+SEK 52,338m
+
++29%
+
++25% orders > revenue by 9%
+
+vacuum +87%
+
+Wärtsilä
+
+€2,368m
+
++33%
+
++41% 1.59; book €9.9bn
+
+Energy +121%
+
+Sandvik
+
+SEK 36,948m
+
++20%
+
++17% 0.98
+
+machining +33%
+
+46,918
+
++26%
+
+Epiroc
+
+SEK 17,467m
+
++15%
+
+Kone
+
+€2,293m
+
++7.2%
+
+SEK 40,771m
+
++7%
+
+ABB
+Atlas Copco
+
+Volvo (trucks, units)
+
+Assa Abloy (sales)
+
+Orders
+
+Reported
+
+$12,055m
+
+Europe +22%
++12% 1.04
+
+mining 83% of orders
+
++5.5%* book €9.8bn, +12.5%
++4%
+
+China down
+Americas +6%
+
+Sources: third-quarter 2026 reports of ABB (20 October), Atlas Copco and Sandvik (22 October), Volvo (23 October), Wärtsilä and Assa
+Abloy (27 October), Kone and Epiroc (28 October). *Comparable growth at constant currency. Assa Abloy does not report orders; its row
+shows sales. Book-to-bill is orders over revenue, Andra Markets arithmetic where not reported.
+
+Exhibit 2. Organic or comparable growth in third-quarter orders (%)
++41%
+
+40%
+
+power and
+chips lead,
+buildings lag
+
++40%
+
+30%
+
++26%
+
++25%
+
+20%
+
++17%
++12%
+
+10%
+0%
+
++6%
+
+Wärtsilä
+
+ABB
+
+Volvo trucks
+
+Atlas Copco
+
+Sandvik
+
+Epiroc
+
+Kone
+
++4%
+
+Assa Abloy*
+
+Sources: as Exhibit A. Volvo is the change in heavy and medium truck orders in units; Assa Abloy is organic sales growth because it does
+not report orders.
+
+2.0 The Krona: Strong All Year, Weak in December
+USD/SEK
++7.6% in Q4
+v a year ago
+
+Translation turns
+
+The krona did the Swedish exporters no favours for most of the year. It reached
+10.51 per euro on 4 February, and averaged 10.89 in the first nine months against 11.10 a year earlier;
+against the dollar it averaged 9.38, 5.7% stronger. Translation cut the reported numbers: currency took
+5% off Atlas Copco’s nine-month orders and 4% off Assa Abloy’s nine-month sales. Then it turned.
+The Riksbank raised its rate to 2.00% on 11 November and held it on 16 December, but the ECB raised
+three times to 2.75% (2026-309) and the dollar rallied, so the krona ended Wednesday at 11.246 per
+euro, 3.9% weaker on the year, and at 10.51 per dollar, 12.5% weaker. In the fourth quarter so far the
+dollar has averaged 10.12 kronor, 7.6% more than a year earlier, and Volvo expects currency to add
+about SEK 1.3 billion to fourth-quarter operating income. In euros the Swedish shares did less well
+than in kronor: Atlas Copco is up 13.2% and Sandvik 11.8%, against 18.9% for ABB in euros. The
+swing matters because most of what these companies sell is abroad: Atlas Copco’s orders from North
+America and Asia each rose 39% in the third quarter and Volvo sold 11,150 trucks in North America.
+Kone and Wärtsilä report in euros and ABB in dollars, so for them the krona hardly matters; the euro’s
+8.9% fall against the dollar this year is their translation gain.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORDIC INDUSTRIALS IN 2026
+
+2 OF 6
+
+Volvo: +SEK
+1.3bn FX
+in Q4
+
+Exhibit 3. The krona against the euro and the dollar, 2025-2026 (kronor per unit)
+Euro
+
+US dollar
+
+11.5
+11.2
+
+11.0
+10.5
+
+10.5
+
+8.78 kronor, 28 Jan 2026
+
+10.0
+
+dollar
++20% from
+its Jan low
+
+9.5
+9.0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes (EURSEK=X, USDSEK=X), 2 January 2025 to 23 December 2026. A higher line is a weaker krona.
+
+Exhibit B. Average exchange rates and what the companies reported
+
+Measure
+
+2025
+
+2026
+
+Change
+
+EUR/SEK, third-quarter average
+
+11.12
+
+11.10
+
+−0.2%
+
+USD/SEK, third-quarter average
+
+9.51
+
+9.65
+
++1.4%
+
+EUR/SEK, nine-month average
+
+11.10
+
+10.89
+
+−1.9%
+
+USD/SEK, nine-month average
+
+9.95
+
+9.38
+
+−5.7%
+
+USD/SEK, Q4 average (to 23 Dec)
+
+9.41
+
+10.12
+
++7.6%
+
+Atlas Copco: currency effect on 9M orders
+
+−5%
+
+Assa Abloy: currency effect on 9M sales
+
+−4%
+
+Volvo: currency effect on Q3 / Q4 operating income
+
++SEK 0.97bn / ≈ +1.3bn
+
+Sources: Yahoo Finance daily closes, averages of trading days, Andra Markets arithmetic; Atlas Copco, Assa Abloy and Volvo thirdquarter 2026 reports. A negative change is a stronger krona.
+
+3.0 Tariffs: Refunds Masked the Cost
+Volvo Q3
++SEK 0.2bn
+net
+
+IEEPA refunds
+
+American tariffs cost less this year than the companies feared, because the Supreme Court struck down
+the emergency tariffs on 20 February and ordered refunds (2026-336). Volvo had a
+net tariff gain of SEK 0.2 billion in the third quarter, as SEK 1.2 billion of refunds more than covered
+the duties it still pays; a year earlier tariffs cost it SEK 0.5 billion. It expects a net cost of SEK 0.7
+billion in the fourth quarter to be offset in full by refunds under the Section 232 rules on medium and
+heavy trucks. Atlas Copco’s Industrial Technique margin rose partly on lower tariff costs. Sandvik will
+pass a refund to customers, which cuts fourth-quarter orders and revenue by SEK 0.4 billion but leaves
+profit unchanged. Kone said tariffs and export curbs on some materials still hurt. The 50% duty on
+steel since 6 April is not in these numbers, but it lifts the cost of the steel their American plants buy.
+
+4.0 Mines and Data Centres: Two Engines
+Epiroc
+83% mining
+
+Copper −20% from Sep
+
+Two kinds of customer drove the orders. Miners are the first: Sandvik’s mining orders rose 15% and its
+aftermarket 16%, mining is 52% of its revenue, and in December it took a 38-machine fleet order for
+Jerritt Canyon in Nevada; Epiroc’s mining customers gave it 83% of its orders, including SEK 610
+million from MMG’s Khoemacau copper mine. They ordered while copper rose to $6.80 a pound on 9
+September; it has since fallen 20% to $5.41, 3.9% down on the year, and gold is down 16.6% (2026366), so the large orders of 2027 are less certain than the service work. Data centres are the second.
+ABB’s data-centre orders rose by triple digits; Wärtsilä’s energy orders rose 121%, including a 282
+MW order for an American data centre, though data centres are under half of its energy equipment
+backlog; at Volvo Penta data centres are 32% of the order book; Atlas Copco sells them compressors
+and power. These orders were booked before the 3 November vote against data centres in most local
+ballots (2026-374), which is why the shares fell while the order books grew.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Sandvik
+−SEK 0.4bn
+revenue Q4
+
+NORDIC INDUSTRIALS IN 2026
+
+3 OF 6
+
+Penta: 32% of
+order book
+data centres
+
+Exhibit C. Exposure to mining and to data centres
+
+Data centres and
+electrification
+
+Company
+
+Mining
+
+Sandvik
+
+52% of revenue
+
+mining orders +15%; Rock Processing
+−8%
+
+Epiroc
+
+83% of orders
+
+equipment +16% organic; large orders
+SEK 790m
+
+ABB
+
+process automation
+
+Wärtsilä
+
+Q3 signal
+
+Electrification orders +70%
+
+DC orders up triple digits
+
+Energy orders +121%
+
+1,147 MW ordered; DC < half of backlog
+
+Volvo
+
+construction
+equipment
+
+Penta: DC 32% of order book
+
+Penta margin 21.1%
+
+Atlas
+Copco
+
+Power Technique,
+mining
+
+compressors, power
+
+Power Technique +13% organic
+
+Sources: company third-quarter 2026 reports; Sandvik release on the Jerritt Canyon order (December 2026). Copper is the COMEX
+front-month future (HG=F) via Yahoo Finance; gold as in Andra Markets 2026-366. DC: data centres.
+
+5.0 Results and Guidance
+Sandvik
+EBITA 22.5%
+
+Margins up, EPS mixed
+
+Margins rose almost everywhere; earnings per share did not always follow. Sandvik’s adjusted EBITA
+margin rose to 22.5% from 19.0% and its earnings per share by 63%; Volvo’s adjusted margin rose to
+12.3% and EPS by 43%; Epiroc’s EPS rose 23% and Assa Abloy’s 14%. ABB raised its margin by 160
+basis points to 20.8%, yet its EPS fell 2%, hurt by a currency hedge for its 503 pence a share offer for
+Rotork, and the shares fell 5.0%. Atlas Copco’s adjusted margin was flat at 21.3%, held back by mix
+and currency, and the shares fell 7.7%, the worst results-day move of the eight. Wärtsilä’s EPS fell to
+€0.21 from €0.31, with its storage arm held for sale since June, and the shares fell 8.3%. Kone kept its
+guidance for 4-6% sales growth and a 12.5-12.9% margin and is working through approvals for its
+purchase of TK Elevator, agreed on 29 April for €5 billion in cash and up to 270 million shares, which
+it does not expect to close before the second quarter of 2027. Atlas Copco shut down internet-facing
+systems after a cyber attack on 14 December and has not said what it cost. ABB guides to comparable
+revenue growth in the low teens for 2026 and an operational EBITA margin at least 270 basis points
+higher, helped in the fourth quarter by a property gain of about CHF 240 million; Epiroc expects
+mining demand to stay high.
+Exhibit D. Latest results and guidance
+
+Company
+
+Revenue Q3 Organic
+
+Margin
+
+EPS Q3 (yr
+ago)
+
+Day
+Guidance
+move
+
+ABB
+
+$9,701m
+
++14%*
+
+20.8% op.
+EBITA
+
+$0.65 (0.66)
+
+−5.0% margin up ≥ 270bp in
+2026
+
+Atlas
+Copco
+
+SEK
+47,920m
+
++11%
+
+21.3% adj.
+
+1.58 (1.37)
+
+−7.7% activity at current level
+
+Sandvik
+
+SEK
+37,728m
+
++25%
+
+22.5% adj.
+EBITA
+
+4.60 (2.82)
+
+−4.9% Q4 tariff refund −0.4bn
+
+Volvo
+
+SEK
+119.5bn
+
++7%
+
+12.3% adj.
+
+5.29 (3.71)
+
+−1.1% NA trucks 300k in 2027
+
+Kone
+
+€2,906m
+
++3.8%*
+
+12.7% adj.
+EBIT
+
+€0.52
+
+Wärtsilä
+
+€1,493m
+
++7%†
+
+14.2% comp.
+
+€0.21 (0.31)
+
+−8.3% none numerical
+
+Epiroc
+
+SEK
+16,775m
+
++7%
+
+20.3%
+
+2.00 (1.62)
+
+−1.7% mining demand to stay
+high
+
+Assa Abloy
+
+SEK
+40,771m
+
++4%
+
+17.4%
+
+4.24 (3.73)
+
++2.3% Capital Markets Day
+2027
+
+−3.2% sales +4-6%; 12.512.9%
+
+Sources: company third-quarter 2026 reports (dates as Exhibit A); Yahoo Finance closes for the results-day move. *Comparable growth.
+†Reported growth. Margins as defined by each company.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORDIC INDUSTRIALS IN 2026
+
+4 OF 6
+
+Atlas −7.7%
+on results
+day
+
+6.0 Shares and Valuation
+
+Quality priced high
+
+Exhibit 4. Price return of the eight, peers and indices in 2026, to 23 December (%, local currency)
++19.4%
+
+Volvo
+
++18.4%
+
+ABB (Swiss francs)
+Atlas Copco
+
++17.8%
+
+Alfa Laval
+
++17.6%
+
+OMX Stockholm 30
+
++16.7%
+
+Sandvik
+
++16.4%
++14.2%
+
+Epiroc
+
++13.0%
+
+OMX Stockholm all-share
+SKF
+
++12.3%
+
+Assa Abloy
+
++11.8%
+
+STOXX Europe 600
+
++10.8%
+
+Siemens (euros)
+
++10.2%
+
+Kone and
+Wärtsilä
+the outliers
+
++0.6%
+
+Kone (euros)
+−11.8%
+
+Wärtsilä (euros)
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, 30 December 2025 to 23 December 2026 for Stockholm, Helsinki, Zurich and Xetra listings; 31
+December for the STOXX 600. Price returns.
+
+Volvo 18x,
+yield 2.4%
+
+The market pays for quality and steadiness more than for this year’s orders. Atlas Copco trades at
+34.5 times trailing earnings, Kone at 32, Epiroc at 31 and ABB at 29, on our arithmetic from the
+companies’ reported earnings; Sandvik, whose earnings grew fastest, trades at 22 times adjusted
+earnings and Volvo, the most cyclical, at 18 with a 2.4% ordinary yield. The median of the eight is 28
+times. We prefer Volvo and Sandvik, whose earnings already show the orders, to Atlas Copco and
+Kone, whose multiples assume growth they have not yet shown. ABB is the hardest call: its orders are
+the best in the group and its multiple has fallen to 29 times as the shares lost 21% from June, but its
+data-centre exposure is the one the market now doubts.
+
+Atlas 34.5x
+Kone 31.9x
+
+Exhibit E. Valuation, 23 December
+
+Price
+
+P/E Earnings basis (4 quarters)
+
+Yield
+
+2026
+
+From 2026 high
+
+Atlas Copco A
+
+SEK 195.65
+
+34.5x EPS SEK 5.67
+
+1.5%
+
++17.8%
+
+−8.3%
+
+ABB
+
+CHF 70.10
+
+29.4x EPS $2.76 ≈ CHF 2.39
+
+1.3%
+
++18.4%
+
+−20.8%
+
+Sandvik
+
+SEK 349.90
+
+22.0x adj. EPS SEK 15.87
+
+1.7%
+
++16.4%
+
+−15.0%
+
+Volvo B
+
+SEK 353.20
+
+18.4x EPS SEK 19.21
+
+2.4%
+
++19.4%
+
+−4.9%
+
+Kone B
+
+€60.92
+
+31.9x EPS €1.91
+
+3.0%
+
++0.6%
+
+−4.8%
+
+Wärtsilä
+
+€26.80
+
+26.5x EPS €1.01
+
+2.0%
+
+−11.8%
+
+−32.4%
+
+Epiroc A
+
+SEK 239.80
+
+31.1x EPS SEK 7.70
+
+1.6%
+
++14.2%
+
+−13.8%
+
+Assa Abloy B
+
+SEK 401.10
+
+26.3x EPS SEK 15.26
+
+1.6%
+
++11.8%
+
+−2.3%
+
+Sources: Yahoo Finance closes of 23 December 2026; company reports for nine-month 2026 and full-year and fourth-quarter 2025
+earnings per share; ABB’s dollar EPS converted at 0.865 francs. Yields use the ordinary dividend paid in 2026 (Volvo and Wärtsilä also
+paid extras). Andra Markets arithmetic.
+
+7.0 Our Reading: 2027
+Riksbank:
+hike ‘some
+way into 2027’
+
+Earnings over hope
+
+Three things decide next year. The first is whether data-centre orders survive the political backlash in
+the United States: ABB, Wärtsilä and Volvo Penta booked them in the third quarter, and
+a cut in cloud spending would show up in their first-quarter orders before it shows in revenue. The
+second is the mining cycle: copper has lost a fifth since September and gold has fallen, but Sandvik
+and Epiroc earn more than half their revenue from mines that need spare parts whatever the price. The
+third is the krona: the Riksbank expects to raise its rate again some way into 2027 (2026-309), and a
+krona back towards 10.90 per euro would take back part of the translation gain the fourth quarter is
+getting. Volvo expects the North American truck market to grow from 265,000 to 300,000 next year
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORDIC INDUSTRIALS IN 2026
+
+5 OF 6
+
+NA trucks
+265k → 300k
+
+and Europe’s to edge up. We would own Volvo and Sandvik, hold ABB and Assa Abloy, and wait for
+Atlas Copco’s semiconductor orders and Kone’s merger approvals before paying more than 30 times.
+Exhibit 5. Trailing price-to-earnings multiples on the basis in Exhibit E, 23 December (x)
+40.0
+30.0
+
+26.3
+
+26.5
+
+Assa Abloy
+
+Wärtsilä
+
+29.4
+
+31.1
+
+31.9
+
+Epiroc
+
+Kone
+
+trucks and
+tools cheapest
+
+34.5
+
+22.0
+18.4
+
+20.0
+10.0
+0.0
+
+Volvo
+
+Sandvik
+
+ABB
+
+Atlas Copco
+
+Sources: as Exhibit E. Sandvik on adjusted earnings; the others on reported earnings. Andra Markets arithmetic.
+
+Exhibit F. Three cases for 2027
+
+Case
+
+Odds What it takes
+
+For the group
+
+Weak
+
+25% cloud capex cut; copper below $5; krona 10.80
+
+orders fall; Atlas and ABB de-rate
+
+Central
+
+55% orders hold; trucks recover in America; krona 11.011.3
+
+earnings up high single digits; multiples
+flat
+
+Strong
+
+20% chip and mine capex rise; Kone deal clears early
+
+Atlas and Sandvik lead; Kone re-rates
+
+Source: Andra Markets estimates. Reference points from Volvo’s truck forecasts, Atlas Copco’s outlook and the EUR/SEK range in Andra
+Markets 2026-309.
+
+Exhibit G. What to watch
+
+When
+
+Event
+
+Why it matters
+
+26 Jan 2027
+
+Epiroc fourth-quarter results
+
+mining orders after copper’s fall
+
+Late Jan
+
+Sandvik, Atlas Copco, Volvo and Kone Q4
+
+semiconductor orders; the cyber attack; trucks
+
+Late Jan to early Feb
+
+ABB, Wärtsilä and Assa Abloy Q4
+
+data-centre orders; Energy backlog
+
+Feb
+
+Riksbank decision
+
+a hike would strengthen the krona
+
+H1 2027
+
+Kone-TKE and ABB-Rotork approvals
+
+two deals that change the size of each group
+
+Sources: Epiroc financial calendar; Kone and ABB deal statements. Only Epiroc’s date is confirmed; the other timings are the companies’
+usual calendar.
+
+reading: the orders came back and the multiples were already there.
+own volvo at 18x and sandvik at 22x; atlas copco at 34x and kone at
+32x need more than this year’s orders
+Methodology and Source Notes
+Method. Share prices, exchange rates, copper and indices are Yahoo Finance daily closes to 23 December 2026; returns are price
+returns in local currency from 30 December 2025 (31 December for the STOXX 600). Orders, results, currency and tariff effects are
+from the companies’ third-quarter 2026 reports. Trailing earnings add nine-month 2026 EPS to the fourth quarter of 2025, taken from
+the companies’ full-year 2025 reports; Sandvik’s are adjusted, the rest reported. Multiples, averages and euro returns are Andra
+Markets arithmetic, not consensus. Interest rates and the krona path follow Andra Markets 2026-309; tariffs and the court ruling 2026336; the data-centre vote 2026-374; gold 2026-366. Secondary: the details of Atlas Copco’s cyber incident after its first statement
+come from press reports, and fourth-quarter dates other than Epiroc’s are not confirmed. Data as of 24 December 2026. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; ABB, Atlas Copco, Sandvik, Volvo, Kone, Wärtsilä, Epiroc and Assa Abloy interim reports;
+Sveriges Riksbank; Andra Markets 2026-309, 2026-336, 2026-366 and 2026-374.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORDIC INDUSTRIALS IN 2026
+
+6 OF 6

@@ -1,0 +1,1122 @@
+Andra Markets · Global Markets Research
+Equities · Taiwan
+
+Thematic Research
+Report No. 2026-397 · Thursday, 24 December 2026
+
+Sector Review · Hon Hai, MediaTek, Quanta, Wistron, Wiwynn, Delta and ASE
+
+Taiwan Beyond TSMC: Sales
+Doubled, Shares Did Not
+Quanta and Wistron have doubled their sales this year and Taiwan’s export orders set a
+record of $131 billion in November, yet Hon Hai and Wistron are lower than a year ago
+and Delta is 61% below its May high. Only the chip names, MediaTek and ASE, have kept
+their gains. This report reads the assemblers, the chip suppliers, the TAIEX, the Taiwan
+dollar, the central bank, export controls, tariffs and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Seven companies around TSMC, worth NT$15.9 trillion ($480 billion), had two
+
+assemblers
+−4.8% to +6.4%
+
+different years. The three chip-side names were paid: MediaTek is up 145.5% on its first large AIaccelerator contracts and ASE 98.2% with its plants full, while Delta, the power-supply maker, gave
+back a 162% gain. The four server assemblers, Hon Hai, Quanta, Wistron and Wiwynn, sold 41% to
+100% more and trade between 4.8% lower and 6.4% higher, at 8 to 12 times earnings, because they
+keep 3% to 7% of each dollar as operating profit. The economy has never been hotter: export orders
+rose 79.4% in November, the central bank raised its rate to 2.125% on 17 December and expects
+13.5% growth this year. The risks are in Washington: a chip export law awaiting signature and Section
+301 tariffs of up to 15%. We prefer ASE and Wiwynn; MediaTek is priced for the ramp, and Hon Hai is
+cheap because its margin is.
+Seven names, 2026 to 23
+Dec
+
++35.2%
+equal weight; ex MediaTek
++16.8%; TAIEX +28.7%
+
+TAIEX, 23 Dec
+
+Export orders, November
+
+US dollar in Taiwan
+
+37,271
+
+$131.0bn
+
+dollars
+
+−3.61% on the day;
+−25.2% from 6 Oct high
+
++79.4% on a year; a
+record
+
+TSMC (R1) 133
+
+Taipei close; 31.24 at end2025; TWD −5.6%
+
+SEVEN NAMES (R1) 135
+
+up with AI, down with Nvidia
+
+180
+160
+140
+135
+133
+129
+120
+100
+2.0
+
+USD/TWD, above end-2025 level (31.24)
+
+TWD weakest
+33.19, 26 Nov
+
+1.0
+0.0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of Hon Hai (2317), MediaTek (2454), Quanta (2382), Wistron (3231), Wiwynn (6669), Delta
+Electronics (2308), ASE Technology (3711), TSMC (2330) and the TAIEX, 31 December 2025 to 23 December 2026, price only;
+USD/TWD Yahoo daily bars, dates corrected for the one-day stamp during US daylight saving time. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+orders
+$131bn, +79%
+
+33.10
+
+Exhibit 1. Seven Taiwanese technology names (equal weight), TSMC and the TAIEX in 2026 (31 December 2025 =
+100), with the US dollar in Taiwan dollars against its end-2025 level below
+TAIEX (R1) 129
+
+MediaTek
++145.5%
+ASE +98.2%
+
+TAIWAN BEYOND TSMC
+
+1 OF 6
+
+seven peaked
+5 Oct at 195
+
+1.0 Seven Shares in 2026
+Delta −60.7%
+from 27 May
+
+Chips paid, boxes did not
+
+The TAIEX ended Wednesday at 37,271.13, up 28.7% this year and 25.2% below its record of 6
+October, after falling 3.61% when S&P cut Nvidia’s credit rating to AA-, the day after a 2.16% fall on
+the US chip export bill. Andra Markets 2026-184 read TSMC and the index on 11 December, when the
+TAIEX stood at 36,814; since then it has added 1.2%, through another week of swings. The seven
+names here moved with it, a correlation of 0.92 on daily changes, but split by what they sell. MediaTek
+is up 145.5% and ASE 98.2%, both still a third below October highs. Delta Electronics, which rose
+162% into 27 May on data-centre power, is now up only 2.8%, 60.7% below that high. The assemblers
+never got going: Quanta +6.4%, Wiwynn +2.8%, Wistron −4.7% and Hon Hai −4.8%, as in Andra
+Markets 2026-376. Without MediaTek the seven are up 16.8%, behind the TAIEX. In dollars every
+return is cut by the Taiwan dollar’s 5.6% fall, from 31.24 to 33.10. TSMC, up 33.2%, beat all but the
+two chip names, and the Philadelphia semiconductor index rose 38.8%.
+
+Wednesday:
+TAIEX −3.61%
+
+Exhibit 2. Change in share price in 2026 to 23 December, the seven, TSMC and the TAIEX (%, local currency)
++145.5%
+
+MediaTek
++98.2%
+
+ASE
++33.2%
+
+TSMC
+
+assemblers
+at the bottom
+
++28.7%
+
+TAIEX
++6.4%
+
+Quanta
+
++2.8%
+
+Delta
+
++2.8%
+
+Wiwynn
+Wistron
+
+−4.7%
+
+Hon Hai
+
+−4.8%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
++100.0%
+
++125.0%
+
++150.0%
+
+Source: Yahoo Finance closes, 31 December 2025 and 23 December 2026, price only. Andra Markets arithmetic.
+
+Exhibit 3. The seven one by one in 2026 (31 December 2025 = 100)
+MediaTek
+
+ASE
+
+Delta
+
+Quanta
+
+Wiwynn
+
+Wistron
+
+Delta: 262
+to 103
+
+Hon Hai
+
+350
+300
+250
+
+246
+
+200
+
+198
+
+150
+106
+103
+95
+
+100
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, price only. MediaTek peaked at 370 on 24 September,
+Delta at 262 on 27 May. Andra Markets arithmetic.
+
+Exhibit A. The seven on 23 December 2026 (New Taiwan dollars)
+
+Company
+
+23 Dec
+
+2026
+
+In dollars
+
+From high (date)
+
+Market value
+
+Since 11 Dec
+
+Hon Hai (Foxconn)
+
+219.5
+
+−4.8%
+
+−10.1%
+
+−29.0% (3 Jun)
+
+NT$3.08tn
+
++6.6%
+
+MediaTek
+
+3,510
+
++145.5%
+
++131.8%
+
+−33.6% (24 Sep)
+
+NT$5.59tn
+
++0.7%
+
+Quanta
+
+289.5
+
++6.4%
+
++0.5%
+
+−30.6% (3 Jun)
+
+NT$1.13tn
+
++10.7%
+
+Wistron
+
+143.5
+
+−4.7%
+
+−10.0%
+
+−27.5% (4 Sep)
+
+NT$0.45tn
+
+−3.7%
+
+Wiwynn
+
+1,545
+
++2.8%
+
+−3.0%
+
+−40.9% (1 Sep)
+
+NT$0.86tn
+
++10.4%
+
+Delta Electronics
+
+990
+
++2.8%
+
+−2.9%
+
+−60.7% (27 May)
+
+NT$2.57tn
+
++3.7%
+
+ASE Technology
+
+496.5
+
++98.2%
+
++87.2%
+
+−34.8% (12 Oct)
+
+NT$2.18tn
+
++1.3%
+
+Sources: Yahoo Finance closes; USD/TWD 31.24 on 31 December 2025 and 33.08 on 23 December 2026 (Yahoo; Taipei close 33.096).
+Market value on shares implied by nine-month net income and EPS (TWSE open data). Since 11 Dec: from the date of Andra Markets
+2026-184. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TAIWAN BEYOND TSMC
+
+2 OF 6
+
+2.0 The Assemblers: Volume Without Margin
+Wistron Nov
++99.9%
+
+Two have doubled
+
+The assemblers build the racks of Nvidia chips that cloud companies buy, and their sales show the
+boom without filter. In the eleven months to November Wistron sold NT$3.85 trillion, up 99.6%,
+Quanta NT$3.68 trillion, up 99.1%, Wiwynn NT$1.33 trillion, up 56.7%, and Hon Hai NT$10.24
+trillion, up 41.4%; November alone was up 50% to 100% on a year. Hon Hai told investors in midNovember that it expects AI-rack shipments to grow by a high double-digit percentage in 2027. The
+margins are the catch. In the nine months to September Hon Hai kept 6.1% of sales as gross profit and
+3.7% as operating profit, Quanta 4.9% and 3.0%, Wistron 5.6% and 3.8%; only Wiwynn, which
+designs for a few hyperscalers, reached 8.6% and 7.1%. Much of the price is pass-through: the GPUs
+and the memory that the assemblers buy and resell (Andra Markets 2026-376). Doubling revenue at
+3% margins adds less profit than investors hoped, and the four stand 27% to 41% below their summer
+highs.
+
+Hon Hai: racks
+‘high doubledigit’ in 2027
+
+Exhibit 4. Revenue growth, January to November 2026 and November alone, against the same period of 2025 (%)
+January to November
+100
+
+100
+
+100
+
+99
+
+November
+
+MediaTek: Nov
+ASIC ramp
+
+92
+77
+
+80
+
+62
+
+57
+
+60
+
+41
+
+40
+
+52
+
+49
+37
+
+42
+
+35
+
+20
+0
+
+9
+
+Wistron
+
+Quanta
+
+Wiwynn
+
+Hon Hai
+
+Delta
+
+ASE
+
+MediaTek
+
+Source: Taiwan Stock Exchange open data, monthly revenue (t187ap05_L), November 2026 filings of 10 to 17 December; consolidated,
+New Taiwan dollars. Andra Markets arithmetic.
+
+Exhibit B. Sales and margins: November and the nine months to September 2026
+
+Company
+
+Nov sales
+(NT$bn)
+
+Nov
+y/y
+
+Jan–Nov
+(NT$bn)
+
+9M gross
+margin
+
+9M op.
+margin
+
+9M EPS
+(NT$)
+
+Hon Hai
+
+1,260.8
+
++49.3%
+
+10,235.9
+
+6.1%
+
+3.7%
+
+13.35
+
+Quanta
+
+370.2
+
++91.9%
+
+3,684.9
+
+4.9%
+
+3.0%
+
+20.03
+
+Wistron
+
+560.9
+
++99.9%
+
+3,854.3
+
+5.6%
+
+3.8%
+
+13.54
+
+Wiwynn
+
+171.6
+
++77.1%
+
+1,326.0
+
+8.6%
+
+7.1%
+
+94.04
+
+MediaTek
+
+71.5
+
++52.5%
+
+595.9
+
+46.3%
+
+15.5%
+
+47.94
+
+Delta
+Electronics
+
+72.0
+
++42.4%
+
+686.3
+
+35.5%
+
+17.0%
+
+26.64
+
+ASE
+Technology
+
+95.0
+
++61.6%
+
+792.5
+
+21.2%
+
+11.8%
+
+14.17
+
+Source: Taiwan Stock Exchange open data: monthly revenue (t187ap05_L) and consolidated income statements and EPS for the nine
+months to 30 September 2026 (t187ap06_L_ci, t187ap14_L), read on 24 December. Wistron’s sales include Wiwynn, which it consolidates.
+Andra Markets arithmetic.
+
+3.0 The Chip Side: MediaTek, ASE and Delta
+MediaTek Nov
+sales +30% m/m
+
+Paid for scarcity
+
+The market has paid for whatever is scarce. MediaTek’s sales rose only 9.4% in eleven months, yet its
+shares more than doubled on the promise of custom AI chips for cloud companies; in its November
+filing it said data-centre AI accelerator ASIC revenue ‘ramped up significantly for the first time’, and
+monthly sales jumped 30% to NT$71.5 billion, 52.5% above a year earlier. It keeps 46% of sales as
+gross profit, a phone-chip margin it now has to hold on much larger, lower-margin custom parts. ASE,
+which packages and tests chips, wrote in its filing that ‘market demand far exceeds supply and capacity
+remains fully loaded’; its sales rose 61.6% in November and its operating margin is 11.8%. Delta sells
+power and cooling into the same data centres at a 17% operating margin, the best of the seven, yet its
+shares rose and fell the furthest. Advanced packaging is the bottleneck TSMC and ASE share, which is
+why ASE has held its gains better than the assemblers that sit downstream of it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TAIWAN BEYOND TSMC
+
+3 OF 6
+
+ASE: ‘demand far
+exceeds supply’
+
+Exhibit 5. Gross and operating margin, nine months to September 2026 (%)
+Gross margin
+50.0
+
+Operating margin
+
+assemblers:
+3–7%
+
+46.3
+
+40.0
+
+35.5
+
+30.0
+20.0
+
+15.5
+
+17.0
+
+21.2
+11.8
+
+10.0
+0.0
+
+MediaTek
+
+Delta
+
+ASE
+
+8.6
+
+7.1
+
+6.1
+
+Wiwynn
+
+3.7
+
+Hon Hai
+
+5.6
+
+3.8
+
+Wistron
+
+4.9
+
+3.0
+
+Quanta
+
+Source: Taiwan Stock Exchange open data, consolidated income statements for the nine months to 30 September 2026 (t187ap06_L_ci).
+TSMC shown for scale: 66.8% and 59.0%. Andra Markets arithmetic.
+
+4.0 The Economy, the Bank and the Currency
+CBC 2.125%,
+unanimous
+
+A record, and a hike
+
+The order book is still growing. Export orders reached a record $130.98 billion in November, up
+79.4% and above October’s $123.82 billion (Andra Markets 2026-184); orders for electronic products
+doubled and those from the United States rose 96.9% to $56.01 billion. The Ministry of Economic
+Affairs expects $123.1 to $127.0 billion for December, which would take 2026 to about $1.2 trillion.
+Industrial production rose 29.4% in November. On 17 December the central bank raised its discount
+rate by 12.5 basis points to 2.125%, unanimously, citing inflation spreading to more goods and
+services, and lifted its growth forecast for 2026 to 13.50% after 14.36% in the first three quarters; it
+sees 7.08% in 2027. It eased mortgage rules the same day and raised its forecast of 2026 consumer
+prices to 2.07%, core 2.19%. The hike has not helped the currency: the dollar closed in Taipei at 33.10
+on Wednesday, near November’s 33.19. A weak Taiwan dollar flatters the assemblers’ results in local
+currency, but costs foreign holders 5.6% this year.
+Exhibit C. Taiwan’s economy and markets at a glance
+
+Measure
+
+Latest Period
+
+Earlier Source
+
+Export orders
+
+$130.98bn (+79.4%) November
+
+$123.82bn, Oct MOEA
+
+Export orders, year to date
+
+$1,074bn (+60.9%) Jan–Nov
+
+Dec guide $123–127bn MOEA
+
+Industrial production
+
++29.38% November
+
+33rd month of growth MOEA
+
+Discount rate
+
+2.125% from 18 Dec
+
+2.00% CBC
+
+13.50% / 7.08% 2026 / 2027
+
+14.36%, Q1–Q3 CBC
+
+GDP growth, CBC forecast
+CPI, core CPI
+USD/TWD, Taipei close
+
+2.04%, 2.18% Jan–Nov average
+33.096 23 Dec
+
+alert level 2% CBC
+31.24 at end-2025 CNA, Yahoo
+
+Sources: Central Bank of the Republic of China (Taiwan), Board meeting resolution, 17 December 2026; Ministry of Economic Affairs
+export orders (22 December) and industrial production (23 December) as reported by CNA/Focus Taiwan (secondary); Yahoo Finance.
+
+4.5 Washington: Export Controls and Tariffs
+301 hearings
+25 Jan
+
+Two bills of risk
+
+Two pieces of US policy now weigh on the island. The Export Controls Modernization Act, which
+bundles chip-tracking rules and pressure on allies to tighten their own controls, passed the Senate on
+20 December and the House on 21 December and awaits the President’s signature; the TAIEX fell
+2.16% the next day and the Ministry of Economic Affairs said Taiwanese firms would comply with
+their customers. The assemblers would bear the paperwork of tracing where servers go, as the
+November loophole rule already showed (Andra Markets 2026-124). On trade, Taiwan’s goods have
+paid a 10% ‘forced labour’ duty under Section 301 since 24 July, net of normal rates, while
+semiconductors are exempt under Section 232; the US Trade Representative proposed on 25 November
+to raise Taiwan’s rate to up to 15%, with hearings from 25 January (Andra Markets 2026-144). Goods
+that qualify under the USMCA are exempt, which favours racks finished in Mexico over racks shipped
+from Taiwan. Taipei is hedging too: it signed an economic cooperation pact with Japan on 16
+December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TAIWAN BEYOND TSMC
+
+4 OF 6
+
+growth 13.5%
+in 2026
+
+4.8 What Is New Since Our Last Reads
+fund in since
+6 Nov
+
+Nine sessions of swings
+
+Andra Markets 2026-184 closed on 11 December, the TAIEX’s sixth-largest point fall ever (−5.31%),
+and 2026-376 read the server makers the same week. Since then the index has moved more than 2% on
+six of eight days and ended 1.2% higher. Dealers credited the NT$500 billion National Financial
+Stabilization Fund, authorised to buy since 6 November, with the turn on 16 December, when the
+TAIEX recovered from a fall of more than 1,250 points to close 2.12% up. The central bank hiked the
+next day and the index rose 3.80%. The chip export bill then took 2.16% on Tuesday and Nvidia’s
+downgrade 3.61% on Wednesday, even as foreign investors bought a net NT$10.39 billion that day.
+Among the seven, Quanta (+10.7%) and Wiwynn (+10.4%) have led since 11 December and Wistron
+(−3.7%) has lagged. The volatility is the market’s, not the companies’: November sales, filed in the
+same fortnight, rose 42% to 100% on a year.
+Exhibit 6. TAIEX daily change, 11 to 23 December 2026 (%)
+
+17 Dec: CBC
+hike, +3.80%
+
++3.80
+
+4.00
+
++2.82
+
++2.12
+
+2.00
+
++0.58
+
+foreigners
++NT$10.4bn
+Wednesday
+
++0.44
+
+0.00
+−2.00
+
+−2.16
+
+−2.50
+
+−4.00
+−6.00
+
+−3.61
+−5.31
+
+11 Dec
+
+14 Dec
+
+15 Dec
+
+16 Dec
+
+17 Dec
+
+18 Dec
+
+21 Dec
+
+22 Dec
+
+23 Dec
+
+Source: Yahoo Finance closes of the TAIEX; reasons as reported by CNA/Focus Taiwan (secondary). Andra Markets arithmetic.
+
+Exhibit D. Company news since 11 December
+
+Company
+
+News
+
+Date
+
+Since 11 Dec
+
+Hon Hai
+
+€1.8bn EV joint venture with ElectroMobility Poland (32.6% Hon Hai)
+
+17 Dec
+
+Hon Hai
+
+first CES stand under the group name, AI factories and robots
+
+21 Dec
+
+Quanta
+
+November sales NT$370.2bn, +91.9%
+
+Nov sales
+
++10.7%
+
+Wiwynn
+
+November sales NT$171.6bn, +77.1%
+
+Nov sales
+
++10.4%
+
+MediaTek
+
+AI-accelerator ASIC revenue ‘ramped up significantly’
+
+Nov sales
+
++0.7%
+
+Delta, ASE
+
+November sales +42.4% and +61.6%; ASE ‘fully loaded’
+
+Nov sales
+
++3.7%, +1.3%
+
+All
+
+MOEA: firms will comply with the US export bill
+
+22 Dec
+
+TAIEX +1.2%
+
++6.6%
+
+Sources: TWSE monthly revenue filings and remarks; Hon Hai via CNA/Focus Taiwan (17 and 21 December, secondary); MOEA via CNA
+(22 December); Yahoo Finance closes. Andra Markets arithmetic.
+
+5.0 Valuation and Our Reading
+MediaTek
+55x
+
+ASE and Wiwynn first
+
+On nine months of earnings annualised, the assemblers trade at 7.9 to 12.3 times, MediaTek at
+55 times, Delta at 27.9 and ASE at 26.3, against 19.7 for TSMC. The gap is the margin. We prefer
+ASE, whose capacity is sold out at rising margins and whose gains have held, and Wiwynn, the one
+assembler with a design margin, at 12.3 times. MediaTek needs its ASIC revenue to grow into the
+price, and its first big month is only one month. Hon Hai, at 12.3 times and 1.6 times book, is cheap
+because its margin is 3.7%; its EV joint venture in Poland and its first CES stand under the group name
+in January are not yet earnings. Wistron at 7.9 times is the cheapest way to own the volume. The order
+book says 2027 is another big year; the margins say most of it belongs to Nvidia and TSMC. The scale
+of the mispricing, if it is one, is plain in dollars: MediaTek alone, at $169 billion, is worth more than
+Hon Hai, Quanta, Wiwynn and Wistron together ($167 billion), though those four sold about 30 times
+as much in the eleven months to November. TSMC, at $1.6 trillion, is worth more than three times all
+seven names together. Investors are paying for design and scarcity and treating assembly as a utility;
+the assemblers’ answer is to build more of the rack themselves, from cooling to power shelves, which
+is the margin Delta now earns.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TAIWAN BEYOND TSMC
+
+5 OF 6
+
+Wistron
+7.9x
+
+Exhibit E. Valuation on 23 December 2026
+
+Company
+
+Market value ($bn)
+
+P/E, 9M ann.
+
+P/B
+
+MediaTek
+
+169
+
+54.9x
+
+12.0x
+
+15.5% priced for the ASIC ramp
+
+Hon Hai (Foxconn)
+
+93
+
+12.3x
+
+1.56x
+
+3.7% cheap for its margin
+
+Delta Electronics
+
+78
+
+27.9x
+
+8.08x
+
+17.0% best margin, most volatile
+
+ASE Technology
+
+66
+
+26.3x
+
+5.18x
+
+11.8% prefer: capacity full
+
+Quanta
+
+34
+
+10.8x
+
+3.45x
+
+3.0% volume, thin margin
+
+Wiwynn
+
+26
+
+12.3x
+
+4.80x
+
+7.1% prefer: design margin
+
+Wistron
+
+14
+
+7.9x
+
+1.85x
+
+3.8% cheapest on earnings
+
+1,619
+
+19.7x
+
+7.65x
+
+59.0% Andra Markets 2026-184
+
+TSMC, for scale
+
+Op. margin Our view
+
+Sources: Yahoo Finance closes of 23 December; TWSE open data for nine-month EPS (annualised ×4/3), net asset value per share and
+operating margin; USD/TWD 33.08. Andra Markets arithmetic, not consensus.
+
+Exhibit F. Three paths into the spring, and the dates
+
+Path or date
+
+What happens
+
+Who gains, who
+loses
+
+Odds or
+watch
+
+Orders hold, rules
+manageable
+
+Q1 capex guides rise; law signed as
+passed
+
+ASE, Wiwynn,
+Quanta
+
+45%
+
+Controls bite
+
+tracing slows shipments; 301 at 15%
+
+assemblers, MediaTek
+
+30%
+
+AI spending pause
+
+cloud capex cut; Nvidia credit worries
+
+all seven; Delta most
+
+25%
+
+From 6 Jan
+
+CES; Hon Hai under its group name
+
+AI-factory orders
+
+–
+
+~10 Jan
+
+December sales of all seven
+
+Q4 against guides
+
+–
+
+25 Jan
+
+USTR Section 301 hearings
+
+Taiwan’s rate
+
+–
+
+18 Mar
+
+Central bank meeting
+
+a second hike
+
+–
+
+Sources: Andra Markets judgement; CES (Focus Taiwan, 21 December); TWSE monthly revenue timetable; USTR notice of 25 November
+(Andra Markets 2026-144); central bank 2027 schedule (17 December). Odds are the desk’s view, not market pricing.
+
+What would change our view: an assembler margin above 4% for a full quarter, MediaTek ASIC sales
+that hold the November level, or a narrower export law. Against us: cloud spending cuts in January.
+
+reading: taiwan’s ai year doubled the assemblers’ sales and left their
+prices flat. the market pays for scarcity, not volume. prefer ase and
+wiwynn; mediatek is priced for the ramp
+Methodology and Source Notes
+Method. Share prices, the TAIEX and USD/TWD are Yahoo Finance daily closes to 23 December 2026; dollar bars stamped a day
+early during US daylight saving time were moved to their trading day, and the Taipei close of the Taiwan dollar is from CNA. Monthly
+revenue, nine-month income statements, EPS and net asset value per share are from the Taiwan Stock Exchange’s open data
+(t187ap05_L, t187ap06_L_ci, t187ap07_L_ci, t187ap14_L), read on 24 December; MediaTek’s and ASE’s explanations are the
+remarks filed with their November revenue, translated by us. The central bank’s decision and forecasts are from its press release of 17
+December. Secondary and not checked against the original release: export orders, industrial production, Hon Hai’s 2027 rack
+guidance, its Polish joint venture and CES plans, the export control bill and the daily market moves, all as reported by CNA/Focus
+Taiwan; the US tariff regime as summarised in Andra Markets 2026-144. P/E is nine months annualised, not a forecast. Odds and
+preferences are the desk’s judgement. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by
+the desk. This note is analysis, not investment advice.
+Principal sources. Taiwan Stock Exchange (open data); Central Bank of the Republic of China (Taiwan); Ministry of Economic
+Affairs via CNA/Focus Taiwan; Yahoo Finance; Andra Markets 2026-124, 2026-144, 2026-184 and 2026-376.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TAIWAN BEYOND TSMC
+
+6 OF 6

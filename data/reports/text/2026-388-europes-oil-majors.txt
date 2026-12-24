@@ -1,0 +1,1028 @@
+Andra Markets · Global Markets Research
+European Equities · Oil and Gas
+
+Thematic Research
+Report No. 2026-388 · Thursday, 24 December 2026
+
+Sector Review · Shell, BP, TotalEnergies, Eni, Equinor and Repsol
+
+Europe’s Oil Majors in 2026:
+The War Paid, BP Reset, the
+Discount Stayed
+The six European majors rose by half this year in their home markets, more than Exxon
+and Chevron, because the war paid them through refining, trading and gas as well as
+crude. They handed most of it back in dividends and buybacks, BP rebuilt its balance sheet
+and its strategy, and the shares still trade at about half the American multiple. This report
+reads prices, results, payouts, BP’s reset, transition spending and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of Shell, BP, TotalEnergies, Eni, Equinor and Repsol
+
+BP reset,
+15 Dec
+
+closed Wednesday 50.3% higher this year in local currency, against 34.5% for Exxon and Chevron and
+49.0% for Brent, now $90.65. The third quarter was the richest since 2022: adjusted profit was two to
+almost four times a year earlier at every one of the six, led by refining, where BP’s indicator margin
+was $46.70 a barrel and Repsol’s $36.2. Since our last review (Andra Markets 2026-187) BP has set
+out a new plan: a dividend rising at least 4% a year, buybacks back from $2 billion a year once gearing
+is 15–25%, and costs cut by $6 billion. The shares price that the war ends; they do not price the
+payouts lasting. On 2025 earnings the six trade at 12–15 times, the US pair at 22–30. We prefer
+TotalEnergies and Shell for payouts covered at $70, and would buy BP only after buybacks restart.
+European six, 2026 to 23
+Dec
+
+Brent front month, 23
+Dec
+
++50.3%
+
+$90.65
+
+equal weight, local; Exxon
+and Chevron +34.5%
+
++49.0% in 2026; +6.9%
+since 14 Dec
+
+Q3 adjusted profit, six
+
+BP buybacks, restart
+
+×2.0–3.8
+
+≥ $2bn
+
+on Q3 2025; Shell ×2.0,
+BP ×3.8
+
+a year, once gearing is 15–
+25%
+
+six +50%
+US two +35%
+
+12–15x vs
+22–30x
+
+Exhibit 1. The six European majors and Brent in 2026 (31 December 2025 = 100), with Exxon and Chevron; Dutch
+TTF gas below (€ per MWh)
+BRENT 149
+
+EUROPEAN SIX 150
+
+both peaked
+30 Oct
+
+EXXON + CHEVRON 135
+180
+160
+
+150
+149
+
+140
+
+135
+
+120
+100
+100
+
+Dutch TTF gas, front month (€/MWh)
+
+TTF €103.94
+→ €66.51
+
+50
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes in local currency (London, Paris, Milan, Oslo, Madrid, New York), price only; Brent (BZ=F) and
+TTF front-month futures with summer-time dates moved to the exchange day. Baskets are equal-weighted averages of rebased prices.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S OIL MAJORS IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+Repsol
++76.3%
+
+Ahead of the Americans, behind the oil
+
+Every one of the six beat the American majors this year. Repsol rose 76.3% in Madrid, Equinor 62.1%
+in Oslo, Eni 51.6% in Milan, TotalEnergies 42.2% in Paris, Shell 39.5% in London and BP 30.3%;
+Exxon rose 32.3% and Chevron 36.8%. The two smallest and most refining-heavy, Repsol and Eni, did
+best, and so did Equinor, which sells most of Norway’s gas into Europe. Part of the lead is currency:
+the euro fell 8.9% against the dollar on New York closes and sterling 5.0%, so in dollars Shell’s New
+York shares are up 32.6% and BP’s 23.9%, much like Exxon. All six set their highs between late
+September and 30 October and have since lost 5% (Shell) to 15% (Equinor), about half Brent’s fall
+from its October close. Measured in what investors in Europe spend, the war was the sector’s best year
+since 2022.
+
+in dollars
+8.9% less
+
+Exhibit 2. Change in share price in 2026 to 23 December, local currency: European and US majors, sector funds,
+indices and Brent (%)
+
+all six beat
+Exxon
+
++76.3%
+
+Repsol
+Equinor
+Eni
+Brent, front month
+TotalEnergies
+Shell
+STOXX 600 Oil & Gas ETF
+Chevron
+ExxonMobil
+BP
+STOXX Europe 600
+FTSE 100
+S&P 500
+
++62.1%
++51.6%
++49.0%
++42.2%
++39.5%
++37.9%
++36.8%
++32.3%
++30.3%
++10.8%
++9.8%
++7.8%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
++60.0%
+
++70.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes, price only, 31 December 2025 (30 December for Milan, Oslo and the Xetra-listed sector ETF) to 23
+December 2026. The sector fund is the iShares STOXX Europe 600 Oil & Gas ETF. Andra Markets arithmetic.
+
+2.0 What the War Paid For
+Brent Q3
+$97.0
+
+Refining, trading and gas
+
+The third quarter shows where the money came from. Brent averaged $97.0, 40% more than a year
+earlier by Repsol’s count, yet the gains were largest where crude was not the product. Refining led:
+BP’s indicator margin was $46.70 a barrel against $15.80, TotalEnergies’ European marker $33.20
+against $8.40 (2026-187) and Repsol’s Spanish indicator $36.2 against $8.8. Repsol’s industrial arm
+earned €1.99 billion in the quarter, more than its upstream, customer and power businesses together,
+and Shell’s chemicals and products segment earned $3.9 billion against $0.6 billion. Trading added
+more: BP’s gas marketing result was ‘significantly higher’, and Shell credits trading and optimisation
+for most of its gain over nine months. Gas was the third leg. The integrated model earned on every link
+the war broke, not only on the price of a barrel.
+
+BP RIM
+$15.8 → $46.7
+
+Exhibit 3. Third-quarter adjusted profit in 2026 as a multiple of the third quarter of 2025 (times)
+
+4.0x
+
+3.8x
+
+most from
+refining
+
+3.6x
+3.1x
+
+3.0x
+2.3x
+
+2.2x
+
+TotalEnergies
+
+Eni
+
+2.0x
+
+2.0x
+
+1.0x
+0.0x
+
+BP
+
+Repsol
+
+Equinor
+
+Shell
+
+Sources: company third-quarter 2026 results. Adjusted earnings (Shell), underlying RC profit (BP), adjusted net income (TotalEnergies,
+Equinor, Repsol) and adjusted net profit (Eni), each in its reporting currency. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S OIL MAJORS IN 2026
+
+2 OF 6
+
+Exhibit A. Third-quarter and nine-month results, 2026 against 2025 (billions, reporting currency)
+
+Company
+
+Measure
+
+Q3 2026
+
+Q3 2025
+
+9M 2026
+
+9M 2025
+
+Q3 op. cash flow
+
+Shell
+
+adjusted earnings
+
+$10.81
+
+$5.43
+
+$27.57
+
+$15.27
+
+$21.0
+
+BP
+
+underlying RC profit
+
+$8.46
+
+$2.21
+
+$17.39
+
+$5.94
+
+$14.8
+
+TotalEnergies
+
+adjusted net income
+
+$9.10
+
+$3.98
+
+$20.52
+
+$11.75
+
+$12.3*
+
+Equinor
+
+adjusted net income
+
+$2.86
+
+$0.93
+
+$9.78
+
+$4.39
+
+$8.1†
+
+Eni
+
+adjusted net profit
+
+€2.80
+
+€1.25
+
+€6.44
+
+€3.79
+
+€4.3*
+
+Repsol
+
+adjusted net income
+
+€2.71
+
+€0.75
+
+€5.42
+
+€1.91
+
+€3.5
+
+Sources: third-quarter 2026 results (Shell, BP, TotalEnergies, Equinor and Eni Forms 6-K, 23–30 October 2026; Repsol results report, 29
+October 2026). *Before working capital. †After taxes paid. Equinor’s adjusted net income is after Norway’s 78% petroleum tax.
+
+2.5 Gas: The European Leg
+TTF +136%
+in 2026
+
+Equinor’s year
+
+Gas explains why the Europeans held up better than oil after October. Dutch TTF closed at €66.51 a
+megawatt-hour on Wednesday, 136% above the end of 2025 though 36% below its €103.94 high at the
+end of October (Andra Markets 2026-381). Equinor is the purest exposure: Norwegian production
+earned $10.57 billion of its $12.35 billion adjusted operating income in the third quarter, its liquids
+price averaged $92.3 a barrel, and it raised its 2026 production growth guidance from 3% to about 4%.
+Shell’s integrated gas arm earned $3.04 billion against $2.14 billion a year earlier, and TotalEnergies’
+LNG business more than doubled to $1.9 billion (2026-187). Gas has fallen 5.5% since 14 December
+while Brent rose 6.9%, the first sign that the two windfalls can part. A mild end to the winter would
+cost Equinor more than any other company here.
+
+3.0 Payouts
+Shell $5.0bn
+a quarter
+
+Norway: $10.6bn
+of $12.4bn
+
+Five buy back, one rebuilds
+
+Five of the six spent the windfall on shareholders. Shell raised its quarterly buyback to $5.0 billion
+from $4.2 billion, to be completed by its fourth-quarter results, and paid out $5.3 billion in the quarter.
+TotalEnergies authorised $2.5 billion for the fourth quarter and the same for the first of 2027, and
+raised its interim dividend 5.9% to €0.90. Eni added an extraordinary dividend of €0.46 a share, about
+€1.3 billion, paid in December, and raised its 2026 buyback 12% to €3.8 billion after its gearing fell to
+9%. Equinor lifted its 2026 buyback to up to $3 billion; its fourth tranche has bought 5.46 million
+shares at an average NOK 391.19 to 18 December. Repsol launched a third buyback of €950 million
+and will return about €3 billion in 2026. BP paid its dividend, 8.66 cents a quarter, and used the rest to
+cut net debt from $22.2 billion to $13.9 billion. Buybacks near the top of the cycle are the sector’s way
+of not raising dividends it may not keep.
+Exhibit B. Dividends, buybacks and balance sheets, latest declared
+
+Company
+
+Dividend
+
+Yield Buybacks
+
+Buyback yield
+
+Gearing, 30 Sep
+
+Shell
+
+$0.3906 a quarter
+
+3.2% $5.0bn in Q4
+
+7.3%
+
+16.6%
+
+BP
+
+8.66¢ a quarter
+
+4.8% none since Feb
+
+—
+
+net debt $13.9bn
+
+TotalEnergies
+
+€0.90 a quarter (+5.9%)
+
+4.6% $2.5bn Q4; $2.5bn Q1
+
+5.4%
+
+9.1%
+
+Eni
+
+€1.10 + €0.46 extra
+
+4.5% €3.8bn in 2026
+
+5.3%
+
+9%
+
+Equinor
+
+$0.39 a quarter
+
+4.0% up to $3bn in 2026
+
+3.3%
+
+3.8%
+
+Repsol
+
+€1.051 for 2026 (+8%)
+
+3.7% €1.8bn in 2026
+
+6.0%
+
+6.2%
+
+Sources: third-quarter 2026 releases (Forms 6-K; Repsol results report); Equinor buyback report (6-K, 22 December). Yield: regular
+dividend annualised over the 23 December close (Eni excludes the extra). Buyback yield: latest programme annualised (Shell,
+TotalEnergies) or 2026 total, over market value. Gearing definitions differ; Equinor’s is net debt to capital employed adjusted. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S OIL MAJORS IN 2026
+
+3 OF 6
+
+Eni extra
+€0.46
+
+4.0 BP’s Reset
+15 Dec:
+−2.9%
+
+A dividend first, buybacks later
+
+BP’s strategy update on 15 December, the first under Meg O’Neill, answered the question we left open
+in 2026-187, and the answer was ‘not yet’. The new framework puts the dividend first, with an
+expected increase of at least 4% a share a year, and restarts buybacks at a minimum of $2 billion a year
+only once adjusted gearing, 50% at the end of 2025 on its new definition, is inside a 15–25% range,
+which BP expects by the end of 2027 or earlier if prices stay high. Up to $2 billion a year more is
+possible at its plan prices of $70 Brent and a $15 refining margin. Spending is capped at $13–15 billion
+a year, with about $12 billion to sustain the business and $1–3 billion of growth that must clear a 15%
+return, and the cost base falls from $22 billion to about $16 billion by 2030. The targets are adjusted
+earnings per share growing more than 10% a year from 2025 to 2030 and production growth of 2% a
+year from 2027, after a decline of about 1% a year to then. The shares fell 2.9% on the day, with Shell
+down 2.4% and Brent 1.9%. BP chose to be judged on a balance sheet first and a buyback second.
+
+plan: $70,
+RIM $15
+
+Exhibit 4. BP’s debt: net debt and total financial obligations, end-2025 to end-2026 ($ billion)
+
+−$22bn of
+obligations
+
+57.8
+
+60.0
+
+40.0
+
+35.0
+22.2
+
+20.0
+
+0.0
+
+13.9
+
+Net debt, end-2025
+
+Net debt, 30 Sep 2026
+
+Obligations, end-2025
+
+Obligations, end-2026e
+
+Sources: BP third-quarter 2026 results (6-K, 30 October; net debt) and Strategy and Outlook Update (6-K, 15 December; financial
+obligations are net debt, hybrid bonds, leases and Gulf of America settlement liabilities; end-2026 is the midpoint of BP’s $34–36 billion
+expectation).
+
+Exhibit C. BP’s new targets and frame, set on 15 December 2026
+
+Item
+
+Target or guidance
+
+Baseline
+
+Dividend per share
+
+≥ 4% increase a year
+
+8.66¢ a quarter
+
+Buybacks
+
+≥ $2bn a year once gearing 15–25%; up to $2bn more
+
+suspended since Feb 2026
+
+Adjusted gearing
+
+15–25% through the cycle; end-2027 or earlier
+
+50%, end-2025
+
+Capital spending
+
+$13–15bn a year, 2027–2030; $14–15bn in 2027
+
+$13.5–14.0bn in 2026
+
+Cost base
+
+≈ $16bn by 2030
+
+$22bn in 2025
+
+Adjusted EPS; free cash flow
+
+> 10% and ≈ 10% a year, 2025–2030
+
+at $70 Brent, 2025 real
+
+Upstream production
+
++2% a year, 2027–2030
+
+≈ −1% a year, 2025–2027
+
+Divestments
+
+≈ $9bn in 2026 (Castrol, Aker BP); up to $6bn in 2027
+
+Source: BP Strategy and Outlook Update 2026 and BP outlook and guidance 2026 and 2027 (Forms 6-K, 15 December 2026). Measures
+are BP’s renamed non-IFRS measures from 2027; ROACE and free cash flow are on new definitions and not comparable with BP’s 2025
+targets.
+
+5.0 Transition Spending
+BP: $4.1bn
+impairments
+
+Smaller, sold or spun out
+
+The war accelerated a retreat that began before it. BP took $4.1 billion of impairments in the third
+quarter, mainly on transition businesses, and its new plan leaves low-carbon spending inside $1–3
+billion of growth capital that must earn 15%. Shell agreed to sell its Indian renewables arm Sprng
+Energy for $1.8 billion and its European onshore wind and solar portfolio, while buying ARC
+Resources, a Canadian gas producer. Eni deconsolidated Plenitude after Ares took joint control, cutting
+its stake to 65% so the business can grow on its own balance sheet toward 6.5 gigawatts. The two still
+building are the gas-heavy ones: TotalEnergies’ integrated power arm earned $602 million in the
+quarter and Equinor’s renewable output rose 26%; Repsol’s low-carbon generation earned just €43
+million in nine months. Transition spending is now judged on the same return as oil, and most of it
+does not pass.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S OIL MAJORS IN 2026
+
+4 OF 6
+
+Plenitude
+deconsolidated
+
+6.0 Valuation Against the US Majors
+Europe 4–8x
+war profits
+
+Half the multiple, again
+
+The six are worth about $774 billion together, less than Exxon alone at $649 billion plus a third of
+Chevron. On nine months of 2026 adjusted profit annualised they trade at 4.2 to 8.4 times, against
+about 12 for Exxon and Chevron; on 2025 profit, a year of $69 Brent, at 11.7 to 15.0 times against 21.6
+and 30.3. Part of the gap is honest: the Europeans pay higher taxes, carry more refining and spend on
+businesses that earn less, and Equinor’s and BP’s earnings are more exposed to prices than their size
+suggests. Part is habit: TotalEnergies has the lowest gearing among the large three and a 4.6% dividend
+yield and still trades at 12 times a normal year. BP is the cheapest on 2026 earnings, 4.8 times, because
+those earnings include a refining margin three times its plan. The discount is a price for less certainty,
+and the war did not make the Europeans more certain.
+
+US 12x
+
+Exhibit 5. Price to adjusted earnings: on 2025 and on the first nine months of 2026 annualised (times)
+On 2025
+
+US pair:
+2x the multiple
+
+On 9M 2026, annualised
+30.3
+
+30.0
+25.0
+
+21.6
+
+20.0
+15.0
+
+15.0
+
+14.8
+
+10.0
+
+7.5
+
+14.2
+
+Shell
+
+BP
+
+12.2
+
+11.9
+
+11.7
+8.4
+
+6.8
+
+4.8
+
+5.0
+0.0
+
+14.4
+12.0
+
+7.0
+4.2
+
+TotalEnergies
+
+Eni
+
+Equinor
+
+Repsol
+
+ExxonMobil
+
+Chevron
+
+Sources: Yahoo Finance closes of 23 December 2026; shares from company filings (Shell and BP weighted Q3 averages, TotalEnergies
+and Repsol issued less treasury, Eni and Equinor latest reported); 2025 and nine-month adjusted earnings from company results (Exxon:
+earnings excluding identified items; Chevron: adjusted earnings). Euro earnings at $1.0703. Andra Markets arithmetic, not consensus.
+
+Exhibit D. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value
+
+P/E 2025
+
+P/E 9M26 ann.
+
+Dividend yield
+
+3,821.5p
+
++39.5%
+
+$274bn
+
+14.8x
+
+7.5x
+
+3.2%
+
+TotalEnergies
+
+€79.03
+
++42.2%
+
+$187bn
+
+12.0x
+
+6.8x
+
+4.6%
+
+BP
+
+564.1p
+
++30.3%
+
+$112bn
+
+15.0x
+
+4.8x
+
+4.8%
+
+NOK 384.1
+
++62.1%
+
+$92bn
+
+14.2x
+
+7.0x
+
+4.0%
+
+Eni
+
+€24.47
+
++51.6%
+
+$77bn
+
+14.4x
+
+8.4x
+
+4.5%
+
+Repsol
+
+€28.08
+
++76.3%
+
+$32bn
+
+11.7x
+
+4.2x
+
+3.7%
+
+ExxonMobil
+
+$159.18
+
++32.3%
+
+$649bn
+
+21.6x
+
+11.9x
+
+2.7%
+
+Chevron
+
+$208.50
+
++36.8%
+
+$410bn
+
+30.3x
+
+12.2x
+
+3.4%
+
+Shell
+
+Equinor
+
+Sources: as Exhibit 5; sterling at $1.2798, euro $1.0703 and krone $0.1008 (New York closes, 23 December). Exxon and Chevron values
+and yields as in Andra Markets 2026-320.
+
+7.0 What to Watch
+
+February decides 2027
+
+Exhibit E. The calendar for the European majors
+
+Date
+
+Event
+
+Why it matters
+
+By 1 Feb 2027
+
+Equinor ends its fourth 2026 buyback tranche
+
+size of the 2027 programme
+
+4 Feb 2027
+
+Shell Q4 results and capital markets update
+
+does the $5.0bn quarterly pace survive?
+
+9 Feb 2027
+
+BP Q4 results, first under the new frame
+
+gearing path; hybrid redemption
+
+Early–late Feb
+
+TotalEnergies, Equinor, Repsol, Eni Q4 results
+
+2027 buybacks at lower margins
+
+Weekly
+
+TTF and European gas storage
+
+the gas windfall into the spring
+
+June 2027
+
+OPEC+ sets 2027 quotas
+
+capacity audit; Saudi barrels back
+
+Sources: BP (results date, 6-K of 15 December); Equinor (tranche dates, 6-K of 22 December); Shell date as reported in Andra Markets
+2026-187; OPEC+ statement of 29 November (2026-255). Other dates follow each company’s practice in early 2026 and are not
+confirmed.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S OIL MAJORS IN 2026
+
+5 OF 6
+
+8.0 Our Reading
+prefer TTE,
+Shell
+
+Payouts at $70, not at $90
+
+What is new since 2026-187 is BP’s plan, and a war premium that came back: Brent is 6.9% above its
+14 December close after the attacks on tankers and Saudi terminals (2026-320), and the six have risen
+3.4% to 6.4% with it. We prefer TotalEnergies, with the lowest gearing of the three largest, a growing
+dividend and buybacks set a quarter ahead, and Shell, whose $5 billion a quarter is the largest return in
+the group and which reports first. Eni and Repsol have done most this year and earned most from
+refining, which is the margin falling fastest. Equinor depends on a gas price that is already easing. BP
+is the recovery case, but its plan pays shareholders only once the balance sheet is done, and at 15 times
+2025 earnings the shares are not cheap enough to wait.
+
+BP: wait
+for buybacks
+
+Exhibit 6. Since the war premium returned: change from the close of 14 December to 23 December 2026 (%)
+Brent, front month
+Repsol
+Shell
+Chevron
+ExxonMobil
+Eni
+TotalEnergies
+Equinor
+BP
+Dutch TTF gas
+
+BP lags since
+its update
+
++6.9%
++6.4%
++6.3%
++5.9%
++5.3%
++4.9%
++4.0%
++4.0%
++3.4%
+−5.5%
+
+−6.0%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
++6.0%
+
++8.0%
+
+Source: Yahoo Finance daily closes in local currency, price only; Brent and TTF front-month futures. Andra Markets arithmetic.
+
+Exhibit F. Three paths for 2027 and what each does to the six
+
+Path
+
+Brent; margins
+
+Odds Gains
+
+Loses
+
+Peace holds
+
+$75–85; RIM to $15
+
+45% TotalEnergies, BP
+
+Repsol, Eni
+
+Uneasy truce
+
+$85–95; diesel premium
+
+35% Shell, TotalEnergies
+
+none badly
+
+New Gulf attacks
+
+above $100; gas spikes
+
+20% Equinor, Shell
+
+BP’s plan looks timid
+
+Source: Andra Markets Equity Research Desk; odds are the desk’s judgement, not market pricing. EIA 2027 Brent forecast of $85 as cited
+in Andra Markets 2026-255.
+
+two risks
+
+Peace that holds would take refining margins toward BP’s $15 plan and cut Repsol’s and Eni’s payouts
+first; new attacks on Gulf routes would favour Equinor and Shell. The test is February, when each
+company sets its 2027 buyback on prices well below the third quarter’s.
+
+reading: the war paid the europeans on every link, and they paid it out.
+the discount to the us stays; prefer totalenergies and shell, wait on bp
+Methodology and Source Notes
+Method. This report uses the third-quarter 2026 results of Shell, BP, TotalEnergies, Equinor and Eni (Forms 6-K via SEC EDGAR)
+and Repsol (its results report and press release of 29 October 2026), their fourth-quarter 2025 releases for 2025 earnings, BP’s
+Strategy and Outlook Update and guidance of 15 December 2026, Equinor’s buyback report of 22 December, and Exxon’s and
+Chevron’s fourth-quarter 2025 8-Ks. Prices are Yahoo Finance daily closes to 23 December, price only, with futures dates in summer
+time moved to the exchange day. Multiples use adjusted earnings and are Andra Markets arithmetic. Secondary: Eni’s 2025 adjusted
+profit (Eni release as reported), TotalEnergies’ LNG and refining figures and Shell’s 4 February date (Andra Markets 2026-187), TTF
+context (2026-381), Exxon and Chevron market values (2026-320), and Repsol’s share count from its capital reduction notice. Data as
+of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. Shell, BP, TotalEnergies, Eni, Equinor, ExxonMobil, Chevron (SEC EDGAR); Repsol; Yahoo Finance; Andra
+Markets 2026-187, 2026-255, 2026-320 and 2026-381.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S OIL MAJORS IN 2026
+
+6 OF 6

@@ -1,0 +1,919 @@
+Andra Markets · Global Markets Research
+Global Equities · Medical Technology
+
+Thematic Research
+Report No. 2026-394 · Thursday, 24 December 2026
+
+Sector Analysis · Dexcom, Abbott’s Libre, Insulet, Tandem and MiniMed
+
+Diabetes Devices in 2026:
+Sensors Up, Pumps Halved,
+Medicare Decides
+The makers of glucose sensors and insulin pumps grew sales by 8% to 34% a quarter this
+year, and the weight-loss drugs did not dent the volumes. The shares split anyway: Dexcom
+is up 21.4% and Insulet down 50.1%, and on 3 December a narrower than hoped Medicare
+proposal took 15.9% off Dexcom in a day. This report reads the sensors, the pumps, GLP1, Medicare, results and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Diabetes technology had a year of solid demand and nervous shares. Dexcom’s
+
+Medicare:
+3 December
+
+revenue grew 11% to 15% a quarter and it raised its guide twice, to $5.20–5.25 billion; Abbott’s
+glucose monitors grew 7.7% on a comparable basis in the third quarter; Insulet grew 19.2% and
+MiniMed, the pump business Medtronic floated in March and split off in October, sold 18% more new
+pumps. The market paid for sensors and sold pumps: Dexcom is up 21.4% to Wednesday’s close and
+Insulet down 50.1%, after a growth guide cut and a product recall. Since Andra Markets 2026-321 the
+deciding fact has arrived. Medicare’s contractors proposed on 3 December to cover sensors for type 2
+patients not on insulin only if their sugar is off target after three months of drugs, and Dexcom fell
+15.9%. The pumps now look cheaper than the sensors. We prefer Insulet at 17.8 times to Dexcom at
+27.6, and would watch MiniMed.
+Dexcom, 2026 to 23 Dec
+
+Insulet, 2026 to 23 Dec
+
++21.4%
+
+−50.1%
+
+−15.9% on 3 Dec; 27.6x
+Q3 × 4
+
+sales +19.2% in Q3; 17.8x
+
+MiniMed new pumps sold,
+Oct qtr
+
+Medicare comment period
+
++18%
+
+16 Jan
+
+US > 30%; Fit cleared 16
+Nov
+
+open meeting 6 Jan 2027
+
+ends
+
+sensors +3%,
+pumps −36%
+
+GLP-1 did not
+dent volumes
+
+Exhibit 1. Dexcom, Abbott, Insulet, Tandem and the medical devices fund in 2026 (31 December 2025 = 100); sensor
+makers minus pump makers below (points)
+DEXCOM 121.4
+
+ABBOTT 85.2
+
+INSULET 49.9
+
+TANDEM 78.1
+
+IHI DEVICES 91.9
+
+pumps halved
+from January
+
+125.0
+121.4
+100.0
+
+91.9
+85.2
+78.1
+
+75.0
+
+49.9
+50.0
+
+50
+
+Sensors minus pumps (pts)
+
+25
+0
+
+gap 47.7 pts
+on 24 Sep
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Lower panel: the average of Dexcom and Abbott minus the
+average of Insulet and Tandem, rebased points. IHI: iShares U.S. Medical Devices ETF. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIABETES DEVICES IN 2026
+
+1 OF 6
+
+1.0 A Year Split by the Product
+PODD peak
+7 Jan, $299.17
+
+Sensors up, pumps down
+
+The five companies that make most of the world’s glucose sensors and insulin pumps went in opposite
+directions. Insulet, the maker of the tubeless Omnipod, peaked on 7 January at $299.17 and fell to
+$130.47 on 30 September; it ends the period at $141.85, 50.1% down. Tandem, the second US pump
+maker, is down 21.9% and Beta Bionics, the smallest, 14.0%. Dexcom fell to $57.56 in April, then rose
+60% to its high of $92.34 on 21 August as its sensors gained evidence in type 2 diabetes; it is up
+21.4%. Abbott, whose FreeStyle Libre is the largest sensor franchise, is down 14.8%, for reasons that
+are mostly outside diabetes (Andra Markets 2026-321). MiniMed came to market on 6 March at $20,
+below its $25–28 range, touched $10.80 in May and is back at $20.45. At the widest, on 24 September,
+the sensor pair led the pump pair by 47.7 points. Since 3 December the gap has narrowed for the first
+time in months: Dexcom is 5.3% below its 2 December close and Insulet 5.3% above.
+
+MMED IPO $20;
+now $20.45
+
+Exhibit 2. Change in share price in 2026 to 23 December: diabetes devices, the GLP-1 makers and indices (%)
++23.7%
++21.4%
++16.1%
+
+Eli Lilly
+Dexcom
+Health care (XLV)
+S&P 500
+MiniMed (from IPO)
+Medtronic
+Medical devices (IHI)
+Beta Bionics
+Abbott
+Tandem
+Novo Nordisk
+Insulet
+
+drugs and sensors
+both up
+
++7.8%
++2.3%
+−2.8%
+−8.1%
+−14.0%
+−14.8%
+−21.9%
+−22.8%
+−50.1%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026. MiniMed is measured from its $20 IPO price of 5 March
+2026; Novo Nordisk is its New York listing. Andra Markets arithmetic.
+
+2.0 Sensors: Dexcom Grew, Libre Slowed
+DXCM US
++14% in Q3
+
+Two raises for Dexcom
+
+Dexcom had the steadier year. Revenue grew 15%, 13% and 11% in the first three quarters, 12% each
+time on an organic basis, and the third quarter reached $1.344 billion with US revenue up 14%. It
+started the year guiding $5.16–5.25 billion and has raised the bottom twice, to $5.20–5.25 billion, with
+a non-GAAP operating margin of about 24%. At its investor day on 14 May it promised organic
+growth of 10% or more in every year to 2030 and an operating margin of 29–30% by then, and it has a
+$1.0 billion buyback. The G7 15 Day sensor is rolling out and the CONNECT trial, published in the
+New England Journal of Medicine after the quarter, showed benefits for type 2 patients not on insulin.
+Abbott’s sensors slowed instead: comparable growth in glucose monitors was 12.2% in the last quarter
+of 2025, then 7.6%, 9.5% and 7.7%, and the Diabetes Care division sold $2.19 billion in the third
+quarter, up 6.2%. Abbott won US approval in August for Libre Duo, which reads glucose and ketones,
+and it now supplies the sensors in MiniMed’s and Tandem’s new systems. Dexcom gained share in a
+market that grew more slowly.
+Exhibit 3. Sales growth by quarter in 2026, year on year: Dexcom, Abbott’s glucose monitors, Insulet and Tandem
+(%)
+Dexcom
+
+Abbott CGM
+
+Insulet
+
+Tandem
+
+34%
+
+30%
+24%
+
+20%
+10%
+0%
+
+19%
+15%
+
+13%
+8%
+
+6%
+
+5%
+
+Q1 2026
+
+Q2 2026
+
+14%
+
+11%
+
+10%
+
+8%
+
+Q3 2026
+
+Source: results 8-Ks of Dexcom (30 April, 30 July, 29 October), Abbott (16 April, 16 July, 21 October), Insulet (6 May, 5 August, 4
+November) and Tandem (7 May, 6 August, 5 November 2026). Reported growth; Abbott is comparable growth of continuous glucose
+monitors.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIABETES DEVICES IN 2026
+
+2 OF 6
+
+Libre CGM
+12.2 → 7.7%
+
+Insulet slowing
+from 34%
+
+Exhibit A. Latest quarter and the guide for the year
+
+Company (quarter)
+
+Sales Growth
+
+Margin
+
+Adj.
+Guide for the fiscal year
+EPS
+
+Dexcom (Sep)
+
+$1,344m
+
++11%
+
+25.3% op.
+
+$0.73 $5.20–5.25bn, +12% to +13%
+
+Abbott Diabetes Care
+(Sep)
+
+$2,185m
+
++6.2%
+
+n/a
+
+n/a CGM +7.7% comparable in Q3
+
+Insulet (Sep)
+
+$842m
+
++19.2%
+
+22.0% op.
+
+$1.99 +21% to +22% cc; EPS growth >
+30%
+
+MiniMed (Oct, FY27
+Q2)
+
+$822m
+
++9.4%
+
+17.0%
+EBITDA
+
+n/a organic ≈ +10.5% to Apr 2027
+
+$283.7m
+
++14%
+
+6% EBITDA
+
+Tandem (Sep)
+
+loss $1.065–1.085bn; EBITDA 5–6%
+
+Sources: results 8-Ks of Dexcom (29 October), Abbott (21 October), Insulet (4 November), Tandem (5 November) and MiniMed (24
+November 2026). Margins are non-GAAP operating margin (Dexcom, Insulet) or adjusted EBITDA (MiniMed, Tandem). Dexcom EPS is
+as reported; Andra Markets 2026-321 used $0.72, derived from net income.
+
+3.0 Pumps: Strong Sales, Weak Shares
+US guide
+20–22% →
+17.5–18.5%
+
+The tubeless race
+
+Insulet’s problem was never demand. Revenue grew 33.9% in the first quarter, 23.5% in the second
+and 19.2% in the third, to $842 million, with adjusted earnings per share up 59.9%. But the growth
+came down faster than investors had paid for. In February it guided US Omnipod growth of 20–22%
+for 2026; in August it cut that to 17–19% and the shares fell 20.1% in a day; in November it narrowed
+it to 17.5–18.5% while raising international growth to 32–33%. In between it announced a voluntary
+correction of some Omnipod 5 pods in March, with 18 serious adverse events reported, which the FDA
+classified as a Class I recall in April (secondary). It has since changed its finance chief, appointing
+Todd Trapp from 7 December, and authorized a $1 billion buyback, $400 million of it this quarter. The
+rivals are coming to Insulet’s format: the FDA cleared MiniMed Fit, its first tubeless pump, on 16
+November, with a US launch brought forward to spring 2027, and a tubeless version of Tandem Mobi
+on 12 November, for launch in the first half of 2027.
+
+Class I recall
+in April
+
+Exhibit 4. Insulet: its guide for 2026 US Omnipod revenue growth at each update (midpoint, %)
++25%
+
+total guide
+21–22% cc
+
++21%
+
++20%
+
++18%
+
++18%
+
+August
+
+November
+
++15%
++10%
++5%
++0%
+
+February
+
+Source: Insulet results 8-Ks of 18 February, 5 August and 4 November 2026; the May release kept the February guide (not shown).
+International guide: 24–26% in February, 32–33% in November.
+
+Tandem CEO:
+Bankes, 16 Nov
+
+The two others are turnarounds. Tandem grew 14% in the third quarter after 5% and 6% in the first
+two, as it moved US customers to pharmacy, pay-as-you-go billing, now 15% of US sales, and its
+operating margin rose 8.3 points to −1%; its chief executive, John Sheridan, handed over to Jeannette
+Bankes on 16 November. MiniMed, split from Medtronic on 15 October when Medtronic exchanged
+its last stake for 55.0 million of its own shares, grew 9.4% in the October quarter, with pump sales up
+14.7% and its first positive free cash flow. It will take a one-time $162 million charge owed to
+Blackstone on Fit’s clearance, which cuts its adjusted EBITDA margin guide to about 11.3%, or 16%
+before the charge. Beta Bionics, the smallest, won clearance for a new dosing algorithm on 3
+December and is up 66.7% from its close the day before (secondary).
+
+4.0 GLP-1: Feared, Not Felt
+Lilly +23.7%;
+Novo −22.8%
+
+Volumes kept growing
+
+The fear that the weight-loss drugs would shrink the market for diabetes devices has not shown in the
+numbers. Lilly is up 23.7% this year and Novo Nordisk’s New York shares down 22.8% (Andra
+Markets 2026-25 and 2026-281), and Lilly’s pill was approved in April, yet every device maker grew
+its volumes. Tandem shipped nearly 23,000 pumps in the United States in the third quarter against
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIABETES DEVICES IN 2026
+
+3 OF 6
+
+MMED free cash
+flow +$55m
+
+more than 20,000 a year earlier; MiniMed’s US new pumps sold rose more than 30%; Dexcom’s US
+revenue rose 14%. The evidence is also running the other way: Insulet’s EVOLUTION 3 study found
+that type 2 adults using both a GLP-1 drug and a sensor gained more time in range from fully closedloop insulin delivery, and Dexcom’s CONNECT trial showed sensors help type 2 patients not on
+insulin, many of them on the new drugs. The drugs widen the pool of patients who are measured; the
+risk is to insulin use, and so to pumps, over years rather than quarters.
+
+5.0 Medicare: The 3 December Proposal
+DXCM −15.9%,
+ABT −3.7%
+
+Covered, with conditions
+
+Medicare already pays for sensors for people who use insulin or have repeated low sugar. The market
+had expected its regional contractors to add type 2 patients on any glucose-lowering drug. The draft
+published on 3 December does add them, but only those who are still off target after at least three
+months on one or more non-insulin drugs, measured by an A1c above 7% or by time in range on a
+professional sensor; people who manage with lifestyle alone are left out, and the contractors rated the
+evidence for the wider group as of low to very low certainty (secondary). Dexcom fell 15.9% to $71.54
+that day and Abbott 3.7%; the pump makers moved less. Baird cut Dexcom to neutral and estimated
+the proposal could shrink the non-insulin type 2 market by 30% to 40% against its earlier estimate;
+Dexcom called it ‘a meaningful step’ (both secondary). An open meeting is set for 6 January and
+comments close on 16 January. The draft can still widen, but the market has priced a narrow rule.
+Exhibit 5. The diabetes devices around the Medicare proposal, 17 November to 23 December 2026 (2 December close
+= 100)
+Dexcom
+
+Abbott
+
+Insulet
+
+MiniMed
+
+110
+105
+
+107
+105
+
+100
+
+101
+
+95
+
+95
+
+90
+85
+23 Nov
+
+30 Nov
+
+7 Dec
+
+14 Dec
+
+21 Dec
+
+Source: Yahoo Finance daily closes. Andra Markets arithmetic.
+
+Exhibit B. Medicare and diabetes devices: what is decided and what is not
+
+Rule
+
+What it does
+
+Status
+
+Sensor coverage today
+
+insulin users and those with repeated low sugar
+
+in force
+
+Proposed sensor coverage
+(draft)
+
+adds type 2 not on insulin, off target after 3 months of
+drugs
+
+comments to 16 Jan 2027
+
+Lifestyle-only type 2
+
+excluded from the draft
+
+no studies found by
+contractors
+
+Competitive bidding, final
+rule
+
+sensors and pumps as monthly rentals; national
+remote delivery
+
+from 1 Jan 2028
+
+Brand choice under bidding
+
+suppliers must furnish the brand the doctor orders
+
+in the final rule
+
+Sources: Medicare contractors’ draft as reported by the Motley Fool and Reuters, 3 December 2026 (secondary); CMS calendar-2026
+home health and DMEPOS final rule, Federal Register, 2 December 2025, and CMS fact sheet (summaries read, not the full text).
+
+6.0 Results Days Moved the Shares
+TNDM +32.7%
+on 20 Feb
+
+Guides, recalls, rules
+
+As in the rest of medtech, the year’s moves came on a handful of days, and the guide mattered more
+than the quarter. Tandem rose 32.7% the day after its 2025 results, when it guided 2026 sales to
+$1.065–1.085 billion with a positive EBITDA margin, and has held that guide all year. Insulet’s two
+worst days followed its April recall news and its August guide cut, and Dexcom’s best, up 12.0% on 31
+July, came when it raised its revenue guide for the first time. Only one of the large moves came from
+Washington, and it is the one that is not yet final.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Tandem US pumps
+23k from 20k
+
+DIABETES DEVICES IN 2026
+
+4 OF 6
+
+Baird: market
+−30% to −40%
+
+pumps above,
+Dexcom below
+
+Exhibit C. The largest one-day moves of 2026 and what came before them
+
+Company
+
+Session
+
+Move Trigger
+
+Tandem
+
+20 Feb
+
++32.7% Q4 results and 2026 guide, 19 Feb
+
+Insulet
+
+5 Aug
+
+−20.1% Q2 results; US Omnipod guide cut to 17–19%
+
+Tandem
+
+7 Aug
+
++19.1% Q2 results, 6 Aug
+
+Tandem
+
+8 May
+
+−16.2% Q1 results, 7 May
+
+Dexcom
+
+3 Dec
+
+−15.9% Medicare sensor proposal (secondary)
+
+MiniMed
+
+24 Nov
+
++14.1% FY27 Q2 results; new pumps sold +18%
+
+Insulet
+
+29 Apr
+
+−12.5% Class I recall of Omnipod 5 pods (secondary)
+
+Sources: Yahoo Finance daily closes; results dates from the companies’ 8-Ks (Item 2.02). Triggers marked secondary are from press
+reports. Andra Markets arithmetic.
+
+7.0 Valuation: The Sell-Off Made Pumps Cheap
+PODD 17.8x;
+DXCM 27.6x
+
+1.1x to 5.8x sales
+
+On the third quarter’s adjusted earnings times four, Dexcom trades at 27.6 times and Insulet at 17.8
+times, though Insulet is growing almost twice as fast and has the wider margin outlook; Abbott is at
+19.3 times its 2026 guide (Andra Markets 2026-321). On sales, Dexcom is valued at 5.8 times its 2026
+guide, Insulet at 3.0 times this year’s implied sales, MiniMed at 1.75 times its October quarter
+annualized and Tandem at 1.1 times. Two discounts are visible. Insulet is priced as if the tubeless
+competition of 2027 will take its growth, and Dexcom still carries a premium that assumed a broad
+Medicare rule. MiniMed, at a sixth of Dexcom’s multiple of sales, earns a 16% underlying EBITDA
+margin and is growing pumps 15%.
+
+MMED 1.75x
+sales
+
+Exhibit 6. Market value to sales at the close of 23 December 2026 (times)
+
+2.99x
+
+Insulet
+1.75x
+
+MiniMed
+Tandem
+
+sensors 5.8x;
+pumps 1.1–3.0x
+
+5.75x
+
+Dexcom
+
+1.11x
+
+0 00x
+1 00x
+2 00x
+3 00x
+4 00x
+5 00x
+6 00x
+Sources: Yahoo Finance closes; shares outstanding from the latest 10-Q covers; sales from Dexcom’s and Tandem’s 2026 guidance
+midpoints, Insulet’s 2025 sales grown by its 21.5% guide midpoint, and MiniMed’s October quarter times four. Andra Markets arithmetic.
+
+Exhibit D. The diabetes devices at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+Off 2026 high
+
+Market value
+
+Sales basis
+
+Multiple
+
+Abbott
+
+$106.77
+
+−14.8%
+
+−16.4%
+
+$185bn
+
+EPS $5.53 (2026)
+
+19.3x P/E
+
+Dexcom
+
+$80.56
+
++21.4%
+
+−12.8%
+
+$30.0bn
+
+EPS $2.92 (Q3 × 4)
+
+27.6x P/E
+
+Insulet
+
+$141.85
+
+−50.1%
+
+−52.6%
+
+$9.8bn
+
+EPS $7.96 (Q3 × 4)
+
+17.8x P/E
+
+MiniMed
+
+$20.45
+
++2.3%*
+
+−14.2%
+
+$5.8bn
+
+sales $3.29bn (Q2 × 4)
+
+1.75x sales
+
+Tandem
+
+$17.17
+
+−21.9%
+
+−39.2%
+
+$1.2bn
+
+sales $1.075bn (guide)
+
+1.1x sales
+
+Sources: Yahoo Finance closes; shares outstanding from 10-Q covers (Dexcom 373.0m, Insulet 69.4m, MiniMed 281.3m, Tandem 69.8m,
+Abbott 1,731.9m). *From the $20 IPO price. Abbott’s EPS is its guide midpoint, as in 2026-321. Andra Markets arithmetic, not consensus.
+
+8.0 Our Reading
+prefer PODD;
+watch MMED
+
+Prefer the pumps now
+
+In 2026-321 we said we would wait for Medicare’s sensor rule before buying Dexcom or Insulet. The
+draft is out, and it changes the order. We now prefer Insulet: at 17.8 times earnings it prices in the
+arrival of tubeless rivals, while still growing about 20% with a 22% operating margin and buying back
+its shares. MiniMed is the cheapest way to own the pump cycle and the most exposed to execution; we
+would watch the Fit launch in the spring. Dexcom remains the best sensor business, but at 27.6 times it
+still needs the final rule to be wider than the draft, and we would wait for the comment period to close.
+Tandem, at 1.1 times sales, is an option rather than a holding.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIABETES DEVICES IN 2026
+
+5 OF 6
+
+DXCM: wait
+for the rule
+
+Exhibit E. What has changed since Andra Markets 2026-321 and what we now think
+
+Company
+
+In 2026-321
+
+Since then
+
+Our view now
+
+Dexcom
+
+wait for Medicare
+
+narrow draft; −5.3% since 2 Dec
+
+wait for the final rule
+
+Insulet
+
+wait for Medicare
+
+pumps barely hit; CFO changed
+
+prefer: 17.8x, +19%
+
+MiniMed
+
+split off 15 Oct
+
+Q2 +9.4%; Fit cleared early
+
+watch the spring launch
+
+Tandem
+
+not covered
+
+tubeless Mobi cleared; new CEO
+
+option, not a holding
+
+Abbott
+
+hold at 19.3x
+
+Libre in rivals’ pumps; −3.7% on 3 Dec
+
+hold
+
+Sources: Andra Markets 2026-321 (published 24 December 2026 on the same closes); company 8-Ks of November and December; Yahoo
+Finance closes. Andra Markets views.
+
+risks: bidding
+in 2028
+
+Two risks sit further out. Medicare’s competitive bidding turns sensors and pumps into monthly rentals
+through about ten national suppliers from 2028, which will press on prices. And if the new drugs keep
+patients off insulin for longer, pump growth will slow from the type 2 side first. February’s 2027
+guides will show how much of either the companies expect.
+
+8.5 What to Watch
+
+January to spring
+
+Exhibit F. The calendar for diabetes devices
+
+Date
+
+Event
+
+Why it matters
+
+6 Jan 2027
+
+Medicare contractors’ open meeting
+
+first sign of a wider rule
+
+16 Jan 2027
+
+comment period closes
+
+final coverage decision follows
+
+Feb 2027
+
+Dexcom, Insulet, Tandem Q4 results
+
+2027 guides
+
+Q1 2027
+
+MiniMed books $162m Fit charge
+
+adjusted EBITDA ≈ 11.3%
+
+Spring 2027
+
+MiniMed Fit US launch
+
+first tubeless rival to Omnipod
+
+H1 2027
+
+Tandem Mobi tubeless launch
+
+second tubeless rival
+
+Q1 2027
+
+Beta Bionics Mint patch pump (secondary)
+
+a third tubeless entrant
+
+1 Jan 2028
+
+Medicare competitive bidding starts
+
+rental pricing for sensors and pumps
+
+Sources: MiniMed 8-Ks of 16 and 24 November; Tandem 8-K of 13 November; CMS final rule of 2 December 2025; Medicare draft dates
+as reported (secondary). Results months follow each company’s usual timetable and are not confirmed.
+
+reading: demand held, GLP-1 did not bite, Medicare drew a tight circle.
+prefer Insulet at 17.8x to Dexcom at 27.6x; watch MiniMed’s Fit
+launch
+Methodology and Source Notes
+Method. This report is based on the results 8-Ks of Dexcom, Abbott, Insulet and Tandem for the four quarters to September 2026 and
+of MiniMed for its October quarter, Dexcom’s investor-day 8-K of 14 May, Tandem’s 8-Ks of 13 and 25 November, Insulet’s officer
+and board 8-Ks of November and December, MiniMed’s 8-Ks of 16 October and 16 November and the 10-Q covers for shares
+outstanding. Prices are Yahoo Finance closes to 23 December 2026. Baskets, gaps, market values and multiples are Andra Markets
+arithmetic, not consensus. Secondary: the Medicare draft’s terms, dates and analyst reactions (Motley Fool, Reuters, Baird as
+reported), the Omnipod Class I recall, Beta Bionics’ December news, MiniMed’s IPO range, and the competitive-bidding rule, of
+which we read the CMS fact sheet and summaries, not the full text. Abbott’s P/E and the Lilly and Novo figures are from Andra
+Markets 2026-321, 2026-281 and 2026-25. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary
+by the desk. This note is analysis, not investment advice.
+Principal sources. Dexcom, Abbott, Insulet, Tandem, MiniMed, Medtronic (SEC EDGAR); CMS; Federal Register; Yahoo Finance;
+Andra Markets 2026-25, 2026-281 and 2026-321.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIABETES DEVICES IN 2026
+
+6 OF 6

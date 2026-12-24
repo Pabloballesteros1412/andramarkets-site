@@ -1,0 +1,985 @@
+Andra Markets · Global Markets Research
+Equities · Shipbuilding
+
+Thematic Research
+Report No. 2026-438 · Thursday, 24 December 2026
+
+Equities · Shipyards in Korea, China, Japan and America, closes of Wednesday 23 December
+
+Record Orders, Halved Shares:
+Shipbuilding in 2026 Earned
+More and Was Worth Less
+The world ordered 58% more ships this year, Korea’s yards booked their targets and
+earned record profits, and America’s submarine contracts more than doubled General
+Dynamics’ marine backlog in a quarter. Yet Hanwha Ocean and HD Hyundai Heavy lost
+about half their value. This report covers orders and backlogs, newbuild prices, LNG
+carriers, port fees on Chinese ships, the Korea-US shipbuilding pact, results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Shipowners ordered 91.2 million compensated gross tons in the eleven months
+
+Korea’s three
+≈ $47bn
+booked
+
+to November, 58% more than a year earlier, Clarksons counts, and China took 77.8% of it against
+Korea’s 14.1%. Korea’s three groups booked about $47 billion and are within 6% of their targets; HD
+Korea Shipbuilding earned more operating profit in nine months than in any full year. The shares went
+the other way: Hanwha Ocean is down 53.5% and HD Hyundai Heavy 44.5%, on fears that orders
+have peaked, a lost Canadian submarine bid, a stronger won and a $150 billion US pact that is still on
+paper. China CSSC rose 10.0%. In America, General Dynamics and HII booked record submarine
+work and HII’s backlog rose 62% in nine months. We think Korea’s yards now price a bust that their
+three-year backlogs rule out, prefer HD Hyundai Heavy and HII, and would not pay 27 times earnings
+for Mitsubishi Heavy.
+Global orders, Jan-Nov
+2026
+
+Clarksons newbuild price
+
+Hanwha Ocean, 23 Dec
+
+HII backlog, 30 Sep
+
+index
+
+91.2m CGT
+
+187.33
+
+₩52,800
+
+$86.2bn
+
++58.3%; China 77.8%,
+Korea 14.1%
+
+end-Nov; +23% on Nov
+2021
+
+−53.5% in 2026; −64.8%
+from Feb high
+
++62% on end-2025;
+$32.4bn won in Q3
+
+orders +58%
+China 77.8%
+
+HO −53.5%
+HHI −44.5%
+
+Exhibit 1. Korea’s three shipbuilders and the Kospi since January 2025, rebased to 100 at the end of 2025
+HD HYUNDAI HEAVY 56
+
+HANWHA OCEAN 46
+
+SAMSUNG HEAVY 67
+
+HHI 55.5
+HO 46.5
+SHI 66.9
+
+KOSPI 124
+225
+200
+
+HHI peak, 26 May
+
+175
+150
+124
+125
+
+4 Mar: war
+sell-off; 7 Jul:
+Canada picks
+TKMS
+
+100
+75
+
+67
+56
+50
+46
+
+23 Nov low
+
+25
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-23DEC2026, 30DEC2025 = 100
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (Korea Exchange) for HD Hyundai Heavy Industries (329180), Hanwha Ocean (042660), Samsung
+Heavy Industries (010140) and the Kospi (^KS11), 2 January 2025 to 23 December 2026; 30 December 2025 = 100. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SHIPBUILDING IN 2026
+
+1 OF 6
+
+1.0 Orders: A Boom That China Mostly Won
+China
+70.9m CGT,
++94%
+
+58% more, mostly Chinese
+
+2026 was a boom year for new ship orders, and most of the boom went to China. Clarksons Research
+counts 91.22 million compensated gross tons of orders in the eleven months to November, 58.3% more
+than a year earlier; Chinese yards took 70.93 million, or 77.8%, almost twice their 2025 volume, and
+Korean yards 12.89 million, or 14.1%, up 26% but a smaller share than the 17.7% of a year ago.
+November alone was quieter, 6.02 million tons, of which China took 81%. Three things drove the rush.
+The war with Iran, which began in late February, scattered tanker and gas routes and lifted freight;
+much of the fleet is old; and Europe’s carbon rules push owners towards dual-fuel ships. The work
+piles up: the world order book was 235.07 million tons at the end of November, 68.9% of it in China
+and 16.4% in Korea. Korea chose its orders; China took the rest, and in 2026 the rest was most of the
+market.
+
+Korea
+12.9m CGT,
++26%
+
+Exhibit A. New orders and order books, January to November
+
+Million CGT
+
+Orders 2026
+
+Orders 2025
+
+Change
+
+Share 2026
+
+Order book, Nov
+
+World
+
+91.22
+
+57.61
+
++58.3%
+
+100%
+
+235.07
+
+China
+
+70.93
+
+36.58
+
++93.9%
+
+77.8%
+
+161.91 (68.9%)
+
+South Korea
+
+12.89
+
+10.21
+
++26.2%
+
+14.1%
+
+38.56 (16.4%)
+
+November only: world
+
+6.02
+
+n.a.
+
+n.a.
+
+China 81%
+
+Korea 13.7%
+
+Korea’s three groups, $bn
+
+≈ 47.2
+
+n.a.
+
+n.a.
+
+targets ≈ 94-99%
+
+≈ 3 years of work
+
+Sources: Clarksons Research via SteelOrbis and BigGo Finance (secondary), published 4-5 December; company disclosures via Cyprus
+Shipping News (secondary) for the three Korean groups. CGT weights tonnage by how hard a ship is to build. 2025 orders are implied by
+the stated growth and shares.
+
+2.0 Prices and LNG Carriers: High, but No Longer Rising
+
+A plateau at
+187
+
+LNG carrier
+$245m,
+−1.2% y/y
+
+Ship prices stayed near their highest since 2008 but stopped climbing. Clarksons’ newbuild price index
+ended November at 187.33, 0.13 points higher on the month, about where it was in August and 23%
+above November 2021. The mix moved against Korea: a 174,000 cubic metre LNG carrier, Korea’s
+best product, costs about $245 million, 1.2% less than a year ago; a very large crude carrier, China’s
+volume line, $132 million, 3.5% more; and the biggest container ships, of 22,000-24,000 boxes, $237
+million, 10.2% less. LNG carriers had a strong year after a weak 2025, when Drewry counted only 37
+orders: first-quarter orders alone beat that total. But China won 32 of the 76 large LNG carriers ordered
+by October, against 3 a year earlier, and Korea’s 44 were a smaller lead than ever. Korea still closed the
+year well: Hanwha Ocean signed ten LNG carriers for $2.4 billion on 9 December, its largest single
+merchant contract, HD Korea Shipbuilding three for ₩989 billion and Samsung Heavy one with a
+shuttle tanker. The price index is a plateau, not a peak, while yards are full into 2029.
+Exhibit B. Newbuild prices at the end of November 2026
+
+Ship
+
+Size
+
+Price, $m
+
+Change on a year Who builds most
+
+Clarksons newbuild price index
+
+1988 = 100
+
+187.33
+
+LNG carrier
+
+174,000 m³
+
+245
+
+−1.2% Korea (44 of 76 to
+Oct)
+
+Very large crude carrier
+
+300,000 dwt
+
+132
+
++3.5% China, Korea
+
+Very large container ship
+
+22,000-24,000
+TEU
+
+237
+
+−10.2% China
+
+Hanwha Ocean LNG order, 9
+Dec
+
+10 ships
+
+≈ 240
+each
+
+delivery by H1 2031 Korea
+
+n.a.; +23% on Nov n.a.
+2021
+
+Sources: Clarksons Research via BigGo Finance and Baiguan (secondary); Clarksons via Cyprus Shipping News (secondary) for LNG
+carrier counts; Hanwha Ocean filing via Hellenic Shipping News (secondary). The year-on-year change in the index is not published in
+our sources.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SHIPBUILDING IN 2026
+
+2 OF 6
+
+China 32 of
+76 large LNG
+carriers
+
+3.0 Korea: Record Profits, Halved Shares
+KSOE 9M op.
+profit ₩4.45trn
+> all of 2025
+
+Earnings up, multiples down
+
+Korea’s yards earned more this year than ever, because the ships they now deliver were priced in 2023
+and 2024, near today’s levels. HD Korea Shipbuilding, the holding company of HD Hyundai Heavy
+and HD Hyundai Samho, made ₩1.45 trillion of operating profit in the third quarter, 37.3% more than
+a year ago, at a 17.5% margin, and ₩4.45 trillion in nine months, above its 2025 record of ₩3.9
+trillion. HD Hyundai Heavy, which absorbed HD Hyundai Mipo a year ago, earned ₩899 billion, up
+61.3%; Hanwha Ocean ₩486 billion, up 67.6%, though 15% below forecasts and a third below the
+second quarter; Samsung Heavy ₩338 billion, up 42.1%. A stronger won, which cuts the won value of
+dollar contracts, cost HD Korea Shipbuilding ₩610 billion of currency losses; at 1,336 per dollar it is
+stronger still. Yet the shares halved from their 2026 highs. Hanwha fell 22.7% on 7 July when Canada
+chose Germany’s TKMS for its submarines, and all three fell with the Kospi into the 23 November
+low. Investors sold the order peak, not the profits: the Export-Import Bank of Korea expects world
+orders to fall 27.8% next year.
+
+HHI margin
+15.6%
+
+Exhibit 2. Third-quarter operating profit of Korea’s shipbuilders, 2025 and 2026 (₩ billion)
+Q3 2025
+
+all four
+up 37-68%
+
+1,447
+
+1,500
+1,250
+
+Q3 2026
+
+1,054
+899
+
+1,000
+750
+
+557
+
+500
+
+486
+238
+
+Hanwha Ocean
+
+Samsung Heavy
+
+250
+0
+
+HD Korea Shipbuilding
+
+HD Hyundai Heavy
+
+338
+
+290
+
+Sources: HD Korea Shipbuilding & Offshore Engineering and HD Hyundai Heavy Industries (preliminary results, 28 October, via
+Bizwatch and Baird Maritime), Hanwha Ocean (27 October, via Yonhap and The Korea Times) and Samsung Heavy Industries (29
+October, via Baird Maritime); secondary. 2025 figures are implied by the reported growth rates; HD Hyundai Heavy’s 2026 figure
+includes the former HD Hyundai Mipo.
+
+4.0 Port Fees and the Korea-US Pact
+fees paused
+to 9 Jan 2027
+
+Two policies, both paused
+
+Washington’s two shipbuilding policies, a toll on Chinese ships and a pact with Korea, both spent 2026
+waiting. The Trade Representative’s Section 301 fees, set in April 2025 at $50 a net ton for Chineseowned or Chinese-operated ships and $18 a net ton for Chinese-built ones, rising each year to 2028,
+took effect on 14 October 2025 and were suspended a month later under the Busan truce (Andra
+Markets 2026-74), as were China’s counter-fees and its sanctions on five US units of Hanwha Ocean.
+The suspension now runs to 9 January 2027; Beijing said on 17 December that the truce will be
+extended, but no text has been published (Andra Markets 2026-379). The pact is slower still. Seoul
+promised $150 billion for American shipbuilding in November 2025; in October Korea JoongAng
+Daily found no major US order, with yards and government each waiting for the other to commit
+money, and Hanwha’s $5 billion Philadelphia expansion on hold. The first results are small: Hanwha
+Philly won a $269 million medium landing ship at the end of October, with options for three more, and
+HII is piloting automated welding with HD Hyundai Heavy. August’s presidential memorandum,
+letting yard owners in America build up to two Navy ships at home, matters more than the headline
+sum.
+Exhibit C. Washington’s shipbuilding measures and where they stand
+
+Measure
+
+Terms
+
+Since
+
+Status at 23 Dec
+
+Section 301 fee, Chinese-owned ships
+
+$50 a net ton, $140 by 2028
+
+14 Oct 2025
+
+paused to 9 Jan 2027
+
+Section 301 fee, Chinese-built ships
+
+$18 a net ton or $120 a box
+
+14 Oct 2025
+
+paused, as are China’s fees
+
+Korea’s MASGA pledge
+
+$150bn for US shipbuilding
+
+Nov 2025
+
+no major US order yet
+
+Hanwha Philly landing ship
+
+$269m, 3 more on option
+
+Oct 2026
+
+first US Navy hull award
+
+Sources: USTR Section 301 notices; Andra Markets 2026-74 and 2026-379; Korea JoongAng Daily and The Korea Times (secondary).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SHIPBUILDING IN 2026
+
+3 OF 6
+
+$150bn
+MASGA:
+‘on paper’
+
+Exhibit 3. Price return of shipbuilders in 2026, to 23 December (%)
+Yangzijiang Shipbuilding (Singapore)
+Kospi
+General Dynamics (New York)
+China CSSC Holdings (Shanghai)
+S&P 500
+HD Hyundai Marine Engine (Seoul)
+Huntington Ingalls (New York)
+Mitsubishi Heavy (Tokyo)
+CSSC Offshore & Marine (Shanghai)
+Mitsui E&S (Tokyo)
+HD Korea Shipbuilding (Seoul)
+Samsung Heavy (Seoul)
+HD Hyundai Heavy (Seoul)
+Hanwha Ocean (Seoul)
+
++29.3%
++23.9%
++12.6%
++10.0%
+
+China and
+US navy up,
+Korea down
+
++7.8%
++7.0%
+−6.7%
+−9.0%
+−14.4%
+−30.3%
+−32.8%
+−33.1%
+−44.5%
+−53.5%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes in local currency, 30 December 2025 (Seoul and Tokyo) or 31 December 2025 (Shanghai, Singapore,
+New York) to 23 December 2026. Price returns, dividends excluded.
+
+5.0 America’s Naval Yards and Japan
+GD Marine
+backlog
+$146.9bn
+
+Backlogs, not margins
+
+America’s two naval builders had their best order year on record and their shares split. In the third
+quarter the Navy placed Virginia-class Block VI and Columbia-class Build II submarines: General
+Dynamics booked $93.8 billion of defence orders and its Marine Systems backlog rose to $146.9
+billion from $65.2 billion in June, while HII won $32.4 billion, lifting its backlog to $86.2 billion from
+$53.1 billion at the end of 2025. HII now has about 90% of its expected shipbuilding revenue to 2030
+under contract, earned a 7.4% segment margin in the quarter against 5.6%, and its shares rose 13.2%
+on the day; Newport News’ margin reached 6.9%, Ingalls’ fell to 6.7% on surface combatants.
+Execution is the risk: HII’s shares are still 30% below their March high after a first-quarter report that
+cost 10.2% in a day, and a new finance chief takes over on 1 March. General Dynamics earned a 7.9%
+margin in marine on $5.0 billion of sales. Congress’s stopgap budget added $22 billion for
+shipbuilding to 19 March (Andra Markets 2026-314). In Japan, Mitsubishi Heavy is a gas-turbine,
+nuclear and defence story more than a shipyard: it raised its forecast for the year to March to ¥600
+billion of business profit and ¥440 billion of net income, plans ¥100 billion for commercial-ship
+capacity, and rose 7.8% on 21 December on Tokyo’s new defence plan. It trades at 27 times this year’s
+profit, against 17 for HII.
+
+HII 7.4%
+segment
+margin
+
+Exhibit 4. Four shipbuilders outside Korea in 2026, share prices rebased to 100 at the end of 2025
+GENERAL DYNAMICS 113
+
+CHINA CSSC 110
+
+HII 93
+
+MITSUBISHI HEAVY 91
+
+GD 113
+CSSC 110
+HII 93
+MHI 91
+
+130
+120
+113
+110
+110
+
+100
+93
+91
+90
+
+80
+
+HII +13.2% on Q3
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+70
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026, 31DEC2025 = 100
+
+Andra Markets
+
+Source: Yahoo Finance daily closes in local currency (HII and General Dynamics in New York, China CSSC Holdings in Shanghai,
+Mitsubishi Heavy in Tokyo), 31 December 2025 to 23 December 2026. Andra Markets arithmetic.
+
+6.0 Results and Valuation
+≈ 5× 2026
+op. profit
+
+Korea at single digits
+
+The derating leaves Korea’s yards cheap on what they already earn. HD Hyundai Heavy is worth
+₩29.6 trillion, 7.6 times its operating profit of the second and third quarters annualised; Hanwha
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SHIPBUILDING IN 2026
+
+4 OF 6
+
+Ocean ₩16.1 trillion, 6.6 times; Samsung Heavy ₩13.8 trillion, 10.4 times. SK Securities expects the
+three groups to earn ₩9.8 trillion of operating profit this year and ₩11.8 trillion next, so HD Korea
+Shipbuilding, Hanwha Ocean and Samsung Heavy together trade at about 5 times this year and 4 times
+next, before the holding company’s ₩11.2 trillion of net cash. China CSSC trades at 15 times nine
+months of earnings annualised after a 130% rise in profit; Mitsubishi Heavy at 27 times its own
+forecast; HII at 17 times its last four quarters and General Dynamics at 22. The Korean multiples
+assume that profits fall with orders. They will not soon: ships booked this year deliver in 2028-31 at
+today’s prices, and the backlogs are worth about three years of output. What could break that is the
+currency, a further rise in the won, and Chinese price competition in LNG carriers.
+
+CSSC 15×
+MHI 27×
+
+Exhibit D. Results and valuation of eight shipbuilders
+
+Latest op.
+Change Margin
+profit
+
+Orders or
+backlog
+
+Price, 23
+Dec
+
+2026
+
+Value,
+multiple
+
+HD Korea
+Shipbuilding
+
+₩1,447bn Q3
+
++37.3%
+
+17.5%
+
+$23.13bn,
+99.2%
+
+₩273,500 −32.8%
+
+₩19.3trn,
+3.3×*
+
+HD Hyundai
+Heavy
+
+₩899bn Q3
+
++61.3%
+
+15.6%
+
+in KSOE
+
+₩282,500 −44.5% ₩29.6trn, 7.6×
+
+Hanwha Ocean
+
+₩486bn Q3
+
++67.6%
+
+14.2%
+
+$11.0bn, no
+target
+
+₩52,800 −53.5% ₩16.1trn, 6.6×
+
+Samsung Heavy
+
+₩338bn Q3
+
++42.1%
+
+10.7%
+
+$13.1bn,
+94.2%
+
+₩16,130 −33.1%
+
+₩13.8trn,
+10.4×
+
+China CSSC
+
+¥3.49bn Q3
+net
+
++68.1%
+
+n.a.
+
+n.a.
+
+¥36.60 +10.0%
+
+¥275bn, 15.4×
+P/E
+
+Mitsubishi Heavy
+
+¥249bn H1
+bus.
+
++45%
+
+9.9%
+
+¥14.2trn
+backlog
+
+¥3,493
+
+−9.0% ¥11.7trn, 26.7×
+P/E
+
+HII
+
+$262m Q3
+seg.
+
++46.4%
+
+7.4%
+
+$86.2bn
+backlog
+
+$317.30
+
+−6.7%
+
+$12.5bn, 17.1×
+P/E
+
+General
+Dynamics
+
+$391m Q3
+marine
+
++34.4%
+
+7.9%
+
+$220.3bn
+backlog
+
+$379.17 +12.6%
+
+$102.5bn,
+21.8× P/E
+
+Sources: company releases (HII and General Dynamics Form 8-K, 29-30 October; Mitsubishi Heavy results and presentation, 6
+November); Korean and Chinese results via Bizwatch, Baird Maritime, The Korea Times, Quartr and CLS (secondary); orders via Cyprus
+Shipping News (secondary); Yahoo Finance closes and share counts. Korean multiples: market value over second- and third-quarter
+operating profit annualised; *HD Korea Shipbuilding on nine months annualised, consolidating its subsidiaries’ minorities. CSSC on
+nine-month EPS annualised; Mitsubishi Heavy on its forecast for the year to March 2027; HII and GD on trailing four-quarter EPS.
+
+volume and
+engines: up
+
+Beyond the eight, the market rewarded volume and engines and punished Korea’s big hulls.
+Yangzijiang Shipbuilding, China’s largest private yard, which builds container ships and tankers for
+Western owners, is up 29.3%, and HD Hyundai Marine Engine, which makes the two-stroke engines
+that drive large ships, 7.0%. CSSC Offshore & Marine fell 14.4% and Japan’s Mitsui E&S 30.3%, 52%
+below its March high. Where the order boom went, the shares went too; where the margins went, they
+did not, yet.
+
+7.0 Our Reading: 2027
+orders −20-28%
+in 2027 (KEXIM,
+NH)
+
+Fewer orders, more profit
+
+We expect 2027 to bring fewer orders and higher profits, and the shares to follow the profits once the
+market believes the order decline is a normal one. Our central case is world orders of
+60-70 million CGT, down a quarter, as the Export-Import Bank of Korea forecasts 65 million and NH
+Investment expects Korea’s big yards to book 20.7% less, with offshore work up 68% offsetting fewer
+merchant ships. Newbuild prices should hold within 5% of 187 because yards are full into 2029. The
+port fees are more likely to be paused again on 9 January than revived, which helps China; the KoreaUS pact should produce its first real orders in the first half if Washington and Seoul agree financing;
+and Korea will open bidding for its ₩28.9 trillion nuclear submarine programme in the first half, a
+prize for HD Hyundai Heavy or Hanwha Ocean. The risks are a won near 1,250, a cheap peace that
+empties tanker order books, and China pricing LNG carriers to take more share. We prefer HD
+Hyundai Heavy, with the best margins and its own engine division, and HII, whose margins are rising
+on a locked-in backlog; Hanwha Ocean is the most leveraged to the pact and the cheapest, and we
+would wait for financing; Mitsubishi Heavy is priced for its defence plan.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Korea’s big
+hulls: down
+
+SHIPBUILDING IN 2026
+
+5 OF 6
+
+watch
+9 January
+
+Exhibit E. Korea’s three groups: orders in 2026 and the forecast for 2027
+
+Group
+
+Ships
+
+Orders, $bn
+
+Target, $bn
+
+Achieved Notes
+
+HD Korea Shipbuilding
+
+207
+
+23.13
+
+23.31
+
+99.2% 3 LNG carriers on 3 Dec
+
+Samsung Heavy
+
+51
+
+13.1
+
+13.9
+
+94.2% $8.7bn ships, $4.4bn offshore
+
+Hanwha Ocean
+
+n.a.
+
+≈ 11.0
+
+none
+
+n.a. $11.58bn in 2025
+
+Three groups
+
+n.a.
+
+≈ 47.2
+
+n.a.
+
+n.a. ₩4.75trn booked in December
+
+2027, NH Investment
+
+n.a.
+
+40.7
+
+n.a.
+
+−20.7% ships −37%, offshore +68%
+
+Sources: company disclosures via Cyprus Shipping News and Hellenic Shipping News, to 10-15 December (secondary); NH Investment &
+Securities forecast via Cyprus Shipping News (secondary). Hanwha Ocean publishes no order target.
+
+Exhibit F. Three cases for shipbuilding in 2027
+
+Case
+
+World orders
+
+Slump
+Central
+Second wind
+
+Odds What it takes
+
+Best placed
+
+below 55m CGT
+
+20% peace empties tanker orders, won near 1,250
+
+HII, GD
+
+60-70m CGT
+
+55% prices hold, fees paused, first MASGA orders
+
+HHI, HII
+
+25% LNG and fleet renewal, port fees return
+
+Hanwha Ocean, SHI
+
+above 75m CGT
+
+Source: Andra Markets estimates; Export-Import Bank of Korea and NH Investment & Securities forecasts via Cyprus Shipping News
+(secondary).
+
+Exhibit G. What to watch
+
+When
+
+Event
+
+Why it matters
+
+9 Jan 2027
+
+USTR port-fee suspension ends
+
+extend, or revive fees on Chinese ships
+
+Early Jan
+
+Clarksons full-year orders
+
+China’s share; December LNG carriers
+
+Late Jan-Feb
+
+Korean and Japanese results; HII and GD
+
+2027 order targets; margins
+
+19 Mar 2027
+
+US stopgap budget expires
+
+shipbuilding money for fiscal 2027
+
+H1 2027
+
+Korea’s nuclear submarine bid; MASGA financing
+
+who builds, and the first US orders
+
+Sources: USTR notice; Andra Markets 2026-314; Korea JoongAng Daily and The Korea Times (secondary). Result dates are the
+companies’ usual months, not confirmed.
+
+reading: orders peaked, profits did not. korea’s yards trade at 5-8 times
+profits they have already booked. prefer hd hyundai heavy and hii; wait
+on hanwha; mhi priced for its plan
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes in local currency; returns are price returns from the last close of 2025. HII and
+General Dynamics figures are from their Form 8-K releases and 10-Q filings on SEC EDGAR, Mitsubishi Heavy’s from its results and
+presentation of 6 November. Clarksons order, order book and price data, Drewry’s LNG carrier count, the Korean and Chinese
+company results (which we could not read in their DART and exchange filings), Korean order totals and targets, Korean forecasts for
+2027, the MASGA status, Hanwha’s landing ship award, the August presidential memorandum, Mitsubishi Heavy’s move on 21
+December and Korea’s submarine programme are from trade and press reports (SteelOrbis, BigGo Finance, Baiguan, Cyprus Shipping
+News, Baird Maritime, Bizwatch, The Korea Times, Korea JoongAng Daily, Quartr, CLS, BBN Times) and are secondary. Port-fee
+rates are from the USTR notice of April 2025. Andra Markets 2026-344 put HD Hyundai Heavy’s high in June; the closing high was
+₩745,000 on 26 May, and the 62% fall from it matches. Valuation multiples are Andra Markets arithmetic on the bases stated under
+Exhibit D. The cases in Exhibit F are our judgement. Data as of 24 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; HII and General Dynamics (SEC EDGAR); Mitsubishi Heavy Industries; Clarksons Research via
+SteelOrbis, BigGo Finance and Baiguan; Cyprus Shipping News; Baird Maritime; Bizwatch; SBS Biz; The Korea Times; Korea
+JoongAng Daily; Hellenic Shipping News; Quartr; CLS; USTR; Andra Markets 2026-74, 2026-314, 2026-344 and 2026-379.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SHIPBUILDING IN 2026
+
+6 OF 6
