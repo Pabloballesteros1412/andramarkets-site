@@ -337,7 +337,7 @@
   function fig(a) { return '<dl class="fig">' + a.filter(Boolean).map(function (x, i) { return "<div" + (i ? "" : ' class="v"') + "><dt>" + x[0] + "</dt><dd>" + x[1] + (x[2] ? "<small>" + x[2] + "</small>" : "") + "</dd></div>"; }).join("") + "</dl>"; }
   function blk(t, c, r, k) { return '<section class="blk' + (k ? " " + k : "") + '"><div class="sh"><h2>' + t + "</h2>" + (r || "") + "</div>" + c + "</section>"; }
   function small(t) { return "<small>" + t + "</small>"; }
-  function two() { var a = [].slice.call(arguments).filter(Boolean); return a.length === 1 ? a[0] : '<div class="two' + (a.length === 3 ? " three" : "") + '">' + a.join("") + "</div>"; }
+  function two() { var a = [].slice.call(arguments).filter(Boolean); return a.length < 2 ? a[0] || "" : '<div class="two' + (a.length === 3 ? " three" : "") + '">' + a.join("") + "</div>"; }
   function chips(name, list, on) { return '<div class="chips" role="group">' + list.map(function (x) { return '<button type="button" class="chip" data-set="' + name + '" data-v="' + x[1] + '" aria-pressed="' + (String(x[1]) === String(on)) + '">' + x[0] + "</button>"; }).join("") + "</div>"; }
   // Column names begin with * where a phone has no room for them.
   function tb(head, rows, k) {
@@ -428,11 +428,14 @@
     var rest = list([row("Analysts who say buy", votes && votes[0] + " of " + (votes[0] + votes[1] + votes[2])), row("Their target price", target && esc(unit(h.u)) + num(target, 2)), row("From today's price", target && pc((target / h.px - 1) * 100)),
       us && P.facts.insiders ? row("Its executives, 45 days", deals ? '<span class="lines">' + list([deals[0] && deals[0] + (deals[0] > 1 ? " purchases, " : " purchase, ") + big(deals[1]), deals[2] && deals[2] + (deals[2] > 1 ? " sales, " : " sale, ") + big(deals[3])]).join("<br>") + "</span>" : "No trades") : null, row("Next results", f.nx ? date(f.nx[0]) + (f.nx[1] ? ", expected" : "") : "Not announced")]);
     var mine = list([row("Bought", h.d && date(h.d, true)), row("Shares", (h.q < 0 ? MINUS : "") + (hid ? "••••" : num(h.q, h.q % 1 ? 4 : 0))), row("What you paid", h.c == null ? null : money(h.c)), row("Dividends a year", h.known && money(h.inc)), row("Share of your risk", h.rk == null ? null : share(+h.rk.toFixed(0), 0)), sources().length > 1 && row("At", esc(h.at.join(", ")))]);
-    var wire = h.co ? news[h.co.s] : [];
+    var wire = h.co ? news[h.co.s] : [], own = blk("Your purchase", tb(null, mine));
+    var said = [dear.length > 1 && blk("Is it expensive", tb(null, dear)), firm.length && blk("The business", tb(null, firm)), h.co && rest.length && blk("What others do", tb(null, rest))].filter(Boolean), sheets;
+    // With no news (Yahoo has little on European shares) the purchase takes its place among the others.
+    if (wire && !wire.length) { said.push(own); sheets = said.length > 3 ? two(said[0], said[1]) + two(said[2], said[3]) : two.apply(null, said); }
+    else sheets = two.apply(null, said) + two(own, blk("News", !wire ? none("Loading the news.") : tb(null, wire.slice(0, mine.length).map(function (n) { var d = new Date(n.a * 1000); return ['<a href="' + esc(n.u) + '" target="_blank" rel="noopener" translate="no">' + esc(n.t) + "</a>", q0(n.a ? date(d.toISOString().slice(0, 10)) : "")]; }), "mt nw")));
     return '<div class="sh top">' + (h.co && h.co.g ? logo(h) : "") + "<h2>" + who(h) + '</h2><button type="button" class="back" data-back>Back to your portfolio</button></div>' +
       fig([h.px != null ? ["Price", esc(unit(h.u)) + num(h.px, 2)] : ["Worth", money(h.v)], h.day != null && [dayWord(), pc(h.day, 2)], h.mon != null && ["1 month", pc(h.mon)], h.gain != null && ["Your gain", gained(h.gain)], h.s != null && ["Since bought", pc(h.s)], h.px != null && ["Worth", money(h.v)], ["Weight", share(h.w, 1)]]) + plot() +
-      two(dear.length > 1 && blk("Is it expensive", tb(null, dear)), firm.length && blk("The business", tb(null, firm)), h.co && rest.length && blk("What others do", tb(null, rest))) +
-      two(blk("Your purchase", tb(null, mine)), h.co && blk("News", !wire ? none("Loading the news.") : wire.length ? tb(null, wire.slice(0, mine.length).map(function (n) { var d = new Date(n.a * 1000); return ['<a href="' + esc(n.u) + '" target="_blank" rel="noopener" translate="no">' + esc(n.t) + "</a>", q0(n.a ? date(d.toISOString().slice(0, 10)) : "")]; }), "mt nw") : none("No news now."))) +
+      sheets +
       (page(h.co) ? '<p class="act"><a class="btn" href="' + page(h.co) + '"><span>Everything on ' + who(h) + "</span></a></p>" : "");
   }
   function readNews(h) {
